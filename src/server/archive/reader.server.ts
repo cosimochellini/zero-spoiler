@@ -7,7 +7,7 @@ import { type Reveal, reveal, revealAt, sourceOf } from '~/data/reveal'
 import { archiveIn } from '~/data/source'
 import type { Entity, SeriesArchive } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
+import { absoluteEpisodeOf, type Bookmark } from '~/lib/progress/episode'
 import type { BookmarkSeries } from '~/lib/progress/series'
 import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import type { CoveredRecord, PageUnit, Slot } from '~/lib/view/records'
@@ -80,6 +80,17 @@ export function coveredOf(
     revealedAtEpisode: entity.revealedAtEpisode,
     revealedAtChapter: entity.revealedAtChapter,
   }
+}
+
+/** Where a reader's bookmark stands in its unit: the chapter, or the episode. */
+export function bookmarkPosition(r: Reader): null | number {
+  const { bookmark } = r
+  if (bookmark === null) {
+    return null
+  }
+  return bookmark.mode === 'chapter' ?
+      bookmark.chapter
+    : absoluteEpisodeOf(bookmark, r.archive.series)
 }
 
 /** The reader at this bookmark, drawing pages in this locale. */
@@ -377,12 +388,16 @@ export function bandOf(archive: SeriesArchive, id: string): string | undefined {
     : id
 }
 
-/** Any record a page can be about: ships and fruits are kept apart. */
+/**
+ * Any record a page can be about: ships and fruits are kept apart, and so
+ * are the seasons' pages (#2002).
+ */
 function recordOf(archive: ReaderArchive, id: string): Entity | undefined {
   return (
     archive.getEntity(id)
     ?? archive.getShip(id)
     ?? archive.getFruit(id)
     ?? archive.getAbility(id)
+    ?? archive.seasonPages?.find((page) => page.id === id)
   )
 }

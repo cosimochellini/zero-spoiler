@@ -10,6 +10,7 @@ import { SERIES } from '~/data/series'
 import type { Locale } from '~/i18n/locales'
 import type { SeriesCopy } from '~/i18n/types'
 import {
+  GAME_OF_THRONES_SERIES,
   hasPage,
   HUNTER_X_HUNTER_SERIES,
   ONE_PIECE_SERIES,
@@ -217,11 +218,11 @@ describe('the pages a series declares', () => {
     expect(hasPage(HUNTER_X_HUNTER_SERIES, 'ranks')).toBe(true)
   })
 
-  // One Piece (#2000) and Hunter x Hunter (#2001) open their arc pages;
-  // Game of Thrones answers 404 until #2002 opens its seasons.
+  // One Piece (#2000) and Hunter x Hunter (#2001) open their arc pages,
+  // and Game of Thrones its seasons' (#2002).
   it.each(
-    [ONE_PIECE_SERIES, HUNTER_X_HUNTER_SERIES].flatMap((declared) =>
-      ['arcs', 'arcs/any-id'].map((path) => ({ declared, path })),
+    [ONE_PIECE_SERIES, HUNTER_X_HUNTER_SERIES, GAME_OF_THRONES_SERIES].flatMap(
+      (declared) => ['arcs', 'arcs/any-id'].map((path) => ({ declared, path })),
     ),
   )('answers /$declared.slug/en/$path', async ({ declared, path }) => {
     vi.mocked(seriesDescription).mockResolvedValue(declared)
@@ -232,7 +233,7 @@ describe('the pages a series declares', () => {
     )
   })
 
-  it('gives the arc pages to One Piece and Hunter x Hunter', () => {
+  it('gives the arc pages to every series, seasons for Game of Thrones', () => {
     expect(
       Object.fromEntries(
         SERIES.map(({ description }) => [
@@ -241,7 +242,7 @@ describe('the pages a series declares', () => {
         ]),
       ),
     ).toStrictEqual({
-      'game-of-thrones': false,
+      'game-of-thrones': true,
       'hunter-x-hunter': true,
       'one-piece': true,
     })

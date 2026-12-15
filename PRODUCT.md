@@ -109,7 +109,8 @@ for this project, and no official artwork is used.
 - **Terms.** One word per concept: bookmark, under fog, open, entry, arc. The
   glossary is in the `tone-of-voice` skill. In One Piece a saga groups several
   arcs. In Hunter x Hunter each saga holds one arc of the same name. Game of
-  Thrones has no arcs.
+  Thrones has no arcs: each season of the show has a page instead, and the books
+  have none.
 - **Styling.** StyleX only. Colours, type sizes, spacing and motion come from
   `src/styles/tokens.stylex.ts`.
 

@@ -108,7 +108,10 @@ export function drawingsFor(
 ): Record<string, Stroke[]> {
   return Object.fromEntries(
     ids.flatMap((id) => {
-      const entity = r.archive.getEntity(id)
+      // A season's page is no record, but its tile defers its drawing too.
+      const entity =
+        r.archive.getEntity(id)
+        ?? r.archive.seasonPages?.find((page) => page.id === id)
       return entity !== undefined && r.sees(entity) ?
           [[id, drawingOf(entity, r).strokes]]
         : []

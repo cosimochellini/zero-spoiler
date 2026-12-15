@@ -56,6 +56,17 @@ const PINS: { held: Bookmark[]; id: string; series: string }[] = [
     id: 'kakin-arc',
     held: [{ mode: 'chapter', chapter: 340 }],
   },
+  // Game of Thrones, a season's page (#2002): season 5 starts in "The Wars
+  // to Come" (episode 41) and A Feast for Crows' prologue (site chapter
+  // 226), its first record in the books.
+  {
+    series: 'game-of-thrones',
+    id: 'season-5',
+    held: [
+      { mode: 'episode', episode: 41 },
+      { mode: 'chapter', chapter: 226 },
+    ],
+  },
   // Game of Thrones, a place of the books alone: the judgment at Castle
   // Darry, Eddard III (site chapter 17).
   {
@@ -147,6 +158,26 @@ const BAND_PINS: { held: Bookmark[]; id: string; series: string }[] = [
     series: 'hunter-x-hunter',
     id: 'kakin-arc',
     held: [{ mode: 'chapter', chapter: 340 }],
+  },
+  // Game of Thrones' season 1 is the demo, which ends at episode 10 and
+  // chapter 73, the last of A Game of Thrones (#2002).
+  {
+    series: 'game-of-thrones',
+    id: 'season-1',
+    held: [
+      { mode: 'episode', episode: 10 },
+      { mode: 'chapter', chapter: 73 },
+    ],
+  },
+  // Season 2 is past it: "The North Remembers" (episode 11) and A Clash of
+  // Kings' prologue (site chapter 74).
+  {
+    series: 'game-of-thrones',
+    id: 'season-2',
+    held: [
+      { mode: 'episode', episode: 11 },
+      { mode: 'chapter', chapter: 74 },
+    ],
   },
 ]
 

@@ -83,7 +83,7 @@ export interface ArcBands {
   covered: CoveredRecord[]
   /** The characters whose first appearance lies in the arc's stretch. */
   debuts: CharacterView[]
-  /** The places filed under the arc. */
+  /** The places filed under the arc; a season's, those first seen in it. */
   places: RecordView[]
   /**
    * The devil fruits (One Piece) or Nen abilities (Hunter x Hunter) first
