@@ -6,6 +6,7 @@ import { describe, expect, it, vi } from 'vitest'
 import { toldIn } from '~/data/reveal'
 import type { Entity, SeriesArchive } from '~/data/types'
 import type { Source } from '~/lib/progress/spoiler'
+import { markedIds } from '~/lib/prose/markers'
 import { LOADED_SERIES } from '~/test/series'
 
 // eslint-disable-next-line no-restricted-imports -- The waivers live in docs, beside the other provenance ledgers.
@@ -253,6 +254,41 @@ function idsOf(
   return [...new Set(ids)]
 }
 
+/** The least stories a featured character's chronicle tells. */
+const FEATURED_STORIES = 4
+
+/**
+ * Every character a story of the arc names, its subject included: in each
+ * medium that tells the story, the stories from the arc's gate to the next
+ * arc's. A medium orders a two-medium series' stories its own way.
+ */
+function namedIn(archive: SeriesArchive, id: string): Set<string> {
+  const arc = archive.arcs.find((each) => each.id === id)
+
+  return new Set(
+    UNITS.flatMap((unit) => {
+      const key = unit === 'episode' ? 'revealedAtEpisode' : 'revealedAtChapter'
+      const start = arc?.[key] ?? Infinity
+      const end = Math.min(
+        Infinity,
+        ...archive.arcs
+          .map((each) => each[key])
+          .filter((count) => count > start),
+      )
+
+      return archive.stories
+        .filter(
+          ({ gate }) =>
+            toldIn(gate, unit) && gate[key] >= start && gate[key] < end,
+        )
+        .flatMap(({ character, story }) => [
+          character.id,
+          ...markedIds(story.body.en),
+        ])
+    }),
+  )
+}
+
 /** The rules, each returning the ids that break it. */
 const RULES: Record<string, (filed: Filed) => string[]> = {
   /** Every character has at least one story. */
@@ -295,6 +331,29 @@ const RULES: Record<string, (filed: Filed) => string[]> = {
    * arc after the last that files it breaks the rule, as `arc:field`.
    */
   arcFields: (filed) => arcsOf(filed).flatMap((arcs) => stopped(arcs)),
+
+  /**
+   * Every featured character says what became of them and tells their story
+   * in several stories: the chart puts them in evidence, so a chronicle
+   * cannot be dropped by accident.
+   */
+  featured: ({ archive }) =>
+    archive.featuredCharacters
+      .filter((entity) => {
+        const dossier = archive.dossierOf(entity)
+        return (
+          !holds(dossier?.status)
+          || (dossier?.chronicle?.length ?? 0) < FEATURED_STORIES
+        )
+      })
+      .map(({ id }) => id),
+
+  /** Every lead of an arc is named in a story of that arc, as `arc:lead`. */
+  leadsNamed: ({ archive }) =>
+    Object.entries(archive.leads).flatMap(([arc, leads]) => {
+      const named = namedIn(archive, arc)
+      return leads.filter((id) => !named.has(id)).map((id) => `${arc}:${id}`)
+    }),
 
   /** Every feature a series turns off has the issue or ruling that keeps it off. */
   features: ({ archive }) =>
@@ -467,6 +526,30 @@ describe('the checks themselves', () => {
     const stray = { ...filed, chronicles: [{ [luffy]: [{ stray: true }] }] }
 
     expect(RULES['chronicleAttached']?.(stray)).toStrictEqual([luffy])
+  })
+
+  it('reports a featured character with too few stories', () => {
+    const { archive } = filed
+    const few = archive.characters.filter(
+      (entity) =>
+        (archive.dossierOf(entity)?.chronicle?.length ?? 0) < FEATURED_STORIES,
+    )
+
+    expect(
+      RULES['featured']?.({
+        ...filed,
+        archive: { ...archive, featuredCharacters: few.slice(0, 1) },
+      }),
+    ).toStrictEqual(few.slice(0, 1).map(({ id }) => id))
+  })
+
+  it('reports a lead no story of the arc names', () => {
+    const { archive } = filed
+    const leads = { 'romance-dawn': ['jaygarcia-saturn'] }
+
+    expect(
+      RULES['leadsNamed']?.({ ...filed, archive: { ...archive, leads } }),
+    ).toStrictEqual(['romance-dawn:jaygarcia-saturn'])
   })
 
   it('reports a drawing the merge drops', () => {

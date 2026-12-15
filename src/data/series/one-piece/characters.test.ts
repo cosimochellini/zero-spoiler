@@ -18,7 +18,8 @@ import { FILLER, FILLER_ARCS, LAST_AIRED } from './filler'
  * One Piece's own rules about its characters: its featured list, its
  * bounties and chronicles. The rules every
  * series' characters follow (dossiers, statuses, chronicles, shelves) are
- * in `~/data/archive.test.ts`.
+ * in `~/data/archive.test.ts`; a featured character's status and stories,
+ * and each arc's leads, in `~/data/coverage.test.ts`.
  */
 
 /** Every bounty timeline, named by the character it came from. */
@@ -78,15 +79,6 @@ describe('the featured list', () => {
 })
 
 describe('the dossiers', () => {
-  it('says what became of every featured character', () => {
-    for (const character of featuredCharacters) {
-      expect(
-        dossierOf(character)?.status?.length,
-        character.id,
-      ).toBeGreaterThan(0)
-    }
-  })
-
   it('files every bounty as a whole number of Berry above zero', () => {
     for (const { label, timeline } of BOUNTY_TIMELINES) {
       for (const entry of timeline) {
@@ -98,17 +90,6 @@ describe('the dossiers', () => {
 })
 
 describe('the chronicles', () => {
-  it('tells the story of every featured character, in several stories', () => {
-    // A character the chart puts in evidence has a chronicle, and one of
-    // more than a story or two; a featured character with none is a test
-    // failure, so a chronicle cannot be dropped by accident.
-    for (const character of featuredCharacters) {
-      const chronicle = dossierOf(character)?.chronicle
-
-      expect(chronicle?.length, character.id).toBeGreaterThanOrEqual(4)
-    }
-  })
-
   it('leaves no more than five canon episodes in a row without a story', () => {
     // The home page's "Just happened" is built from the stories, so a run of
     // episodes with none reads as nothing having happened (#1164). Canon is

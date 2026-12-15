@@ -177,11 +177,12 @@ restores the pair’s reached history. Both endpoints and each snapshot are gate
 before names or text reach the client; perspectives remain directed.
 
 Character pages in every series show reached relationships or omit the section
-entirely, including while it loads. The cohort inventories account for every One
-Piece and every archived Hunter x Hunter character through authored selections
-or documented deliberate omissions; Hunter x Hunter characters filed later wait
-under `pending` with the issue that will author them
-(`docs/content-provenance/hunter-x-hunter-relationships.json`). The Game of
+entirely, including while it loads. The cohort inventories account for every
+archived One Piece and Hunter x Hunter character through authored selections or
+documented deliberate omissions; characters filed later wait under `pending`
+with the issue that will author them
+(`docs/content-provenance/one-piece-relationships.json`,
+`docs/content-provenance/hunter-x-hunter-relationships.json`). The Game of
 Thrones inventory accounts for every archived character through authored
 selections or documented deliberate omissions; a character filed later waits
 under `pending` with the issue that will author it
