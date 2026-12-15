@@ -155,6 +155,7 @@ const COMMON = new Set<string>([
   'faq.animeA',
   'faq.animeQ',
   'faq.bookmarkA',
+  'home.arcLink',
   'kind.arc',
   'legal.credits',
   'onboarding.arcs',

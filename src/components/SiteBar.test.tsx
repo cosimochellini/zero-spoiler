@@ -53,7 +53,7 @@ function laidOutAt320(this: HTMLElement): DOMRect {
 }
 
 describe('SiteBar', () => {
-  it('carries the wordmark, three page links, the bookmark and the language control, and nothing else', () => {
+  it('carries the wordmark, five page links, the bookmark and the language control, and nothing else', () => {
     renderWithProviders(<SiteBar />)
 
     const banner = screen.getByRole('banner')
@@ -93,7 +93,7 @@ describe('SiteBar', () => {
       within(banner).getByRole('button', { name: 'Set episode' }),
     ).toHaveTextContent('EP ?')
     // No link row filling the middle: the space is the design.
-    expect(within(banner).getAllByRole('link')).toHaveLength(6)
+    expect(within(banner).getAllByRole('link')).toHaveLength(7)
     expect(within(banner).getAllByRole('button')).toHaveLength(1)
   })
 
@@ -309,11 +309,11 @@ describe('SiteBar', () => {
   it.each([
     {
       series: ONE_PIECE_SERIES,
-      pages: ['Characters', 'Places', 'Fruits', 'Ranks'],
+      pages: ['Characters', 'Places', 'Arcs', 'Fruits', 'Ranks'],
     },
     {
       series: HUNTER_X_HUNTER_SERIES,
-      pages: ['Characters', 'Places', 'Abilities', 'Ranks'],
+      pages: ['Characters', 'Places', 'Arcs', 'Abilities', 'Ranks'],
     },
   ])(
     'links only the pages $series.slug declares',
@@ -332,6 +332,49 @@ describe('SiteBar', () => {
       )
     },
   )
+
+  // Owner, 2026-12-14 (#2003): Game of Thrones' seasons are the show's, so
+  // a reader of the books has no seasons link; every other reader has it.
+  it.each([
+    { bookmark: null, seasons: true },
+    { bookmark: ep(25), seasons: true },
+    { bookmark: { mode: 'season', season: 3, episode: 5 }, seasons: true },
+    { bookmark: { mode: 'chapter', chapter: 100 }, seasons: false },
+  ] as const)(
+    "links Game of Thrones' seasons at $bookmark.mode: $seasons",
+    async ({ bookmark, seasons }) => {
+      await renderUnderSeries(<SiteBar />, {
+        bookmark,
+        path: '/game-of-thrones/it/characters',
+        locale: 'it',
+        series: GAME_OF_THRONES_SERIES,
+      })
+
+      expect(
+        within(screen.getByRole('navigation', { name: 'Pagine' }))
+          .getAllByRole('link')
+          .map((link) => [link.textContent, link.getAttribute('href')]),
+      ).toStrictEqual([
+        ['Personaggi', '/game-of-thrones/it/characters'],
+        ['Luoghi', '/game-of-thrones/it/places'],
+        ...(seasons ? [['Stagioni', '/game-of-thrones/it/arcs']] : []),
+      ])
+    },
+  )
+
+  it('keeps the arcs link for a One Piece manga reader, current on an arc page', async () => {
+    await renderUnderSeries(<SiteBar />, {
+      bookmark: { mode: 'chapter', chapter: 400 },
+      path: '/one-piece/it/arcs/enies-lobby-arc',
+      locale: 'it',
+      series: ONE_PIECE_SERIES,
+    })
+
+    expect(screen.getByRole('link', { name: 'Saghe' })).toHaveAttribute(
+      'aria-current',
+      'page',
+    )
+  })
 
   // Owner, 2026-11-21 (#1442): the bar prints the short name at every
   // width, and the full name follows it, read and not shown.

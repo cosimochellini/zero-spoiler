@@ -3,7 +3,7 @@ import { Link } from '@tanstack/react-router'
 import type { ReactElement } from 'react'
 
 import { ArchivePage } from '~/components/ArchivePage'
-import { useDeclares } from '~/components/useDeclares'
+import { useReadsPage } from '~/components/useReadsPage'
 import { onlyUnder, useSeriesT, useT } from '~/i18n/LocaleContext'
 import { useSeriesParams } from '~/lib/progress/BookmarkContext'
 import { NotFoundPage } from '~/routes/-fallback'
@@ -83,8 +83,8 @@ export function SectionNotFound({
   section,
   title,
 }: SectionNotFoundProps): ReactElement {
-  const declares = useDeclares()
-  if (body === undefined || title === undefined || !declares(section)) {
+  const reads = useReadsPage()
+  if (body === undefined || title === undefined || !reads(section)) {
     return <NotFoundPage />
   }
 

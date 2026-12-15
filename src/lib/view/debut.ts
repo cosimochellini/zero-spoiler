@@ -38,7 +38,8 @@ export interface DebutArc extends RecordLink {
 
 /**
  * The hash of an open arc's shelf on the characters page, which a record's
- * debut links its arc to.
+ * debut links its arc to for a reader with no arc pages (Game of Thrones'
+ * books; the rest go to the arc's own page, #2003).
  */
 export function arcAnchor(arc: string): string {
   return `arc-${arc}`

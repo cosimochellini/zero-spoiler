@@ -2,9 +2,12 @@ import * as stylex from '@stylexjs/stylex'
 
 import {
   color,
+  dur,
+  ease,
   font,
   leading,
   radius,
+  rule,
   space,
   text,
 } from '~/styles/tokens.stylex'
@@ -123,5 +126,39 @@ export const styles = stylex.create({
     lineHeight: leading.body,
     maxWidth: '44ch',
   },
-  actions: { display: 'flex', flexWrap: 'wrap', marginBlockStart: space.xs },
+  actions: {
+    alignItems: 'center',
+    columnGap: space.lg,
+    display: 'flex',
+    flexWrap: 'wrap',
+    marginBlockStart: space.xs,
+    rowGap: space.xs,
+  },
+  // The way on to the arc's own page: second to the bookmark, so the
+  // accent is its word and its arrow, never a border or a fill. The mono
+  // label of the marquee's "See the whole saga" in the weight of the bar's
+  // bookmark mark, at the same 44px.
+  arcLink: {
+    gap: space.xs2,
+    alignItems: 'center',
+    color: { 'default': color.accent, ':hover': color.ink },
+    display: 'inline-flex',
+    fontFamily: font.mono,
+    fontSize: text.xs,
+    fontWeight: 700,
+    letterSpacing: '0.1em',
+    outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
+    outlineOffset: space.xs3,
+    outlineStyle: 'solid',
+    outlineWidth: rule.fine,
+    textDecorationColor: { 'default': color.rule2, ':hover': color.ink },
+    textDecorationLine: 'underline',
+    textDecorationThickness: rule.hair,
+    textTransform: 'uppercase',
+    textUnderlineOffset: '4px',
+    transitionDuration: dur.micro,
+    transitionProperty: 'color, text-decoration-color',
+    transitionTimingFunction: ease.out,
+    minHeight: '44px',
+  },
 })

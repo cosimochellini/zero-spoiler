@@ -36,6 +36,8 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'arc.foggedDescription.book':
     'Una stagione di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le stagioni',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Pagina della stagione',
   'arc.notFoundTitle': 'Stagione non trovata',
   'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.notFoundBody':

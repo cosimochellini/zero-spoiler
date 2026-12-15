@@ -31,6 +31,8 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'arc.foggedDescription.book':
     'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le saghe',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Pagina della saga',
   'arc.notFoundTitle': 'Saga non trovata',
   'arc.notFoundBody':
     'A questo indirizzo non c’è nessuna saga. Le trovi tutte nella pagina Saghe.',

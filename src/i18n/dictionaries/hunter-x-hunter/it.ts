@@ -118,6 +118,8 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'arc.foggedDescription.book':
     'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le saghe',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Pagina della saga',
   'arc.notFoundTitle': 'Saga non trovata',
   'arc.pageTitle': '{name} | Saghe | {series} | Zero Spoiler',
   'arc.notFoundBody':

@@ -665,7 +665,8 @@ gates and scripts) from reader-accessible ones (`OPEN_SERIES` / `archiveOf`). A
 filed but closed series is announced by name, serves no archive and has no
 sitemap entries. Shared engine and server modules use the registry rather than
 importing a series directly. Optional slices are declared through features;
-`hasPage` governs page availability, navigation and sitemap membership.
+`hasPage` governs page availability, navigation and sitemap membership;
+`readsPage` narrows the links to what a reader at a bookmark gets (below).
 
 Arc pages (#1997) are one generic route each series declares
 (`features.arcPages`, open for One Piece since #2000, Hunter x Hunter since
@@ -690,16 +691,26 @@ pages (`src/server/archive/arcs.server.ts`) gate a few dozen arcs per request,
 and the sitemap reads the same table. The table also answers which arc is at a
 point in a unit (`at`, over `route`, every arc the unit tells, saga headings
 included; the later of two that start together), for the home page, a record's
-debut, the filler guide and the saga dialog. Arcs have no social pictures yet
-(#2038). An arc page's title names the index too (`arc.pageTitle`, "Enies Lobby
-| Arcs | One Piece"), because most arcs share their name with a place, whose
-page the name alone titles (#2000). A saga that holds one arc under its own name
-(each of Hunter x Hunter's, and One Piece's Wano) is named neither on the index
-nor on that arc's page (#2001). An arc one source alone tells (Hunter x Hunter's
-Kakin, manga only) is absent for a reader of the other, as any record of one
-source: the index does not count it and its address is the arc's not-found page.
-With no bookmark its page is drawn in chapters at its own first appearance, and
-the sitemap lists it. An open arc's page also lists what first appears in it
+debut, the filler guide and the saga dialog. The arc pages are linked where a
+reader meets arcs (#2003): the bar, after Places ("Arcs", "Seasons"); the home's
+fold, under the arc it names ("Arc page"); a record's debut, whose arc name goes
+to its page; and the welcome block. Every link names an arc already in the page,
+reached by the reader, so its page is open to them. Whether a reader gets arc
+pages at all is decided in the browser, from the public description and the
+bookmark (`readsPage` in `src/lib/progress/series.ts`, read through
+`useReadsPage`): Game of Thrones declares `arcPages: 'show'`, so a book reader
+gets no link, the debut keeps the season's shelf on the characters page, and an
+arc address is the plain 404. `src/server/archive/arcLinks.test.ts` holds that
+answer to the server's copy. Arcs have no social pictures yet (#2038). An arc
+page's title names the index too (`arc.pageTitle`, "Enies Lobby | Arcs | One
+Piece"), because most arcs share their name with a place, whose page the name
+alone titles (#2000). A saga that holds one arc under its own name (each of
+Hunter x Hunter's, and One Piece's Wano) is named neither on the index nor on
+that arc's page (#2001). An arc one source alone tells (Hunter x Hunter's Kakin,
+manga only) is absent for a reader of the other, as any record of one source:
+the index does not count it and its address is the arc's not-found page. With no
+bookmark its page is drawn in chapters at its own first appearance, and the
+sitemap lists it. An open arc's page also lists what first appears in it
 (#1998): the characters whose threshold lies in its stretch (`debutsIn`, the
 query a record page's debut asks too, with no cap), the places filed under it,
 and the devil fruits or Nen abilities first named or shown in the stretch, each

@@ -8,6 +8,7 @@ import {
   type RecordPage,
   SeatLinks,
 } from '~/components/CharacterFacts'
+import { useReadsPage } from '~/components/useReadsPage'
 import { useSeriesT, useT } from '~/i18n/LocaleContext'
 import {
   useBookmarkSeries,
@@ -201,23 +202,36 @@ interface ArcEntryProps {
 }
 
 /**
- * The arc's name, leading to its shelf on the characters page, and its own
- * summary under it.
+ * The arc's name, leading to its own page (#2003), and its own summary under
+ * it. A reader with no arc pages, one of Game of Thrones' books, whose
+ * seasons are the show's, goes to the arc's shelf on the characters page.
+ * The arc is reached, so its page is open: the debut is no later than the
+ * record, which the page shows open.
  */
 function ArcEntry({ arc }: ArcEntryProps): ReactElement {
   const params = useSeriesParams()
+  const reads = useReadsPage()
 
   return (
     <div {...stylex.props(styles.arc)}>
       <h3 {...stylex.props(styles.arcName)}>
-        <Link
-          hash={arcAnchor(arc.id)}
-          params={params}
-          to="/$series/$locale/characters"
-          {...stylex.props(styles.arcLink)}
-        >
-          {arc.name}
-        </Link>
+        {reads('arcs') ?
+          <Link
+            params={{ ...params, id: arc.id }}
+            to="/$series/$locale/arcs/$id"
+            {...stylex.props(styles.arcLink)}
+          >
+            {arc.name}
+          </Link>
+        : <Link
+            hash={arcAnchor(arc.id)}
+            params={params}
+            to="/$series/$locale/characters"
+            {...stylex.props(styles.arcLink)}
+          >
+            {arc.name}
+          </Link>
+        }
       </h3>
       <p {...stylex.props(styles.arcSummary)}>{arc.summary}</p>
     </div>
