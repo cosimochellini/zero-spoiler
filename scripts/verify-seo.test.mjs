@@ -62,6 +62,17 @@ describe('what is wrong with a head', () => {
     expect(problemsOf(path, thrones('Jon Snow | Zero Spoiler'))).toEqual([
       'title lacks "Il Trono di Spade": Jon Snow | Zero Spoiler',
     ])
+    const english = '/game-of-thrones/en/characters/jon-snow'
+    expect(
+      problemsOf(
+        english,
+        page({
+          title: 'Jon Snow | Game of Thrones | Zero Spoiler',
+          ogTitle: 'Jon Snow | Game of Thrones | Zero Spoiler',
+          canonical: `https://zerospoiler.app${english}`,
+        }),
+      ),
+    ).toEqual([])
   })
 
   it('asks no series of the hub', () => {

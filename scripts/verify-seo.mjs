@@ -73,7 +73,8 @@ export function headOf(html) {
 function titleProblems(path, title) {
   const name = path
     .split('/')
-    .map((part) => NAMES.get(part)?.[localeOf(path)])
+    // A path with no locale is held to the English name, as before.
+    .map((part) => NAMES.get(part)?.[localeOf(path) ?? 'en'])
     .find((found) => found !== undefined)
 
   return [
