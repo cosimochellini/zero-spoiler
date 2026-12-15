@@ -1,6 +1,6 @@
 import type { Relationship, Timeline } from '~/data/types'
 
-/** Sources and verified gates: docs/content-provenance/relationships.json. */
+/** Sources and verified gates: docs/content-provenance/one-piece-relationships.json. */
 const retained = {
   bellamySarquiss: {
     character: 'sarquiss',

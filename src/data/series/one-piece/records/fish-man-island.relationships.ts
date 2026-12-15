@@ -696,9 +696,6 @@ const links = {
   },
 } satisfies Record<string, Relationship>
 
-/** All 30 debut characters have supported links; no whole-character omissions. */
-export const fishManIslandRelationshipOmissions: Record<string, string> = {}
-
 /**
  * Original IT/EN wording. Revisions and gate pages are pinned in provenance.
  * Gates are delayed behind both archived endpoints, including Big Mom,
