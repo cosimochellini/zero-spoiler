@@ -1,13 +1,15 @@
 import { describe, expect, it } from 'vitest'
 
-import type { SeriesArchive } from '~/data/types'
+import { seasonPageOf } from '~/data/series/game-of-thrones/archive'
+import { archiveIn } from '~/data/source'
+import type { Entity, SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcIndexView } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
 
-import { arcIndex } from './arcs.server'
+import { arcIndex, arcPage } from './arcs.server'
 import { drawingsFor } from './pages.server'
-import { type Reader, readerFor } from './reader.server'
+import { pageReader, type Reader, readerFor } from './reader.server'
 
 /**
  * The seasons' tiles on the arcs' index (#2002): a tile past the first few
@@ -41,37 +43,73 @@ const tilesOf = (index: ArcIndexView): ArcIndexView['sagas'][number]['arcs'] =>
   index.sagas.flatMap(({ arcs }) => arcs)
 
 /**
- * Game of Thrones with a seventh season filed, so the index has a tile past
- * the ones that ship their drawings: season 6's page again, at episode 61.
+ * Season 7's heading as the show alone will file it: season 6's again, at
+ * episode 63, with every record the show's, so a source of its own.
  */
-function withSeventh(archive: SeriesArchive): SeriesArchive {
-  const pages = archive.seasonPages ?? []
-  const sixth = pages.at(-1)
-  const saga = archive.sagas.at(-1)
-  if (sixth === undefined || saga === undefined) {
+function seventhHeading(archive: SeriesArchive): Entity {
+  const sixth = archive.seasonPages?.at(-1)
+  if (sixth === undefined) {
     throw new Error('no sixth season to copy')
   }
-  const name = { en: 'Season 7', it: 'Stagione 7' }
-  const seventh = {
+  return {
     ...sixth,
     id: 'season-7',
-    name,
+    name: { en: 'Season 7', it: 'Stagione 7' },
     revealedAtChapter: 344,
-    revealedAtEpisode: 61,
+    revealedAtEpisode: 63,
+    source: 'episode',
   }
+}
+
+/**
+ * Game of Thrones with a seventh season filed, so the index has a tile past
+ * the ones that ship their drawings. Its page is made as the six others are.
+ */
+function withSeventh(archive: SeriesArchive): SeriesArchive {
+  const heading = seventhHeading(archive)
   return {
     ...archive,
     sagas: [
       ...archive.sagas,
-      { dossiers: {}, entries: [], heading: seventh, name },
+      { dossiers: {}, entries: [], heading, name: heading.name },
     ],
-    seasonPages: [...pages, seventh],
+    seasonPages: [...(archive.seasonPages ?? []), seasonPageOf(heading)],
   } satisfies SeriesArchive
 }
 
-describe('a season tile whose drawing is left behind', () => {
-  const SEVEN = withSeventh(THRONES)
+const SEVEN = withSeventh(THRONES)
 
+describe('a season the show alone tells', () => {
+  it('has a page with no source, open at the season’s first episode', () => {
+    const page = SEVEN.seasonPages?.at(-1)
+
+    expect(page?.id).toBe('season-7')
+    expect(page?.source).toBeUndefined()
+    expect(page?.revealedAtEpisode).toBe(61)
+  })
+
+  it('meets a visitor as the six before it: counted, covered, its page drawn', () => {
+    const index = indexOf(pageReader(SEVEN, null, { locale: 'en' }))
+    const point = { id: 'season-7', locale: 'en' } as const
+    const r = pageReader(SEVEN, null, point)
+
+    expect(index.filed).toBe(7)
+    expect(index.covered).toHaveLength(6)
+    // The visitor's own copy, whose handles the index minted: not the
+    // show's marked one, as a record the show alone tells is drawn in.
+    expect(r.archive).toBe(archiveIn(SEVEN, null))
+    expect(arcPage('season-7', r)?.detail.slot.open).toBe(true)
+  })
+
+  it('is no page for a book reader', () => {
+    const books = readerFor(SEVEN, chapter(344), 'en')
+
+    expect(arcIndex(books)).toBeUndefined()
+    expect(arcPage('season-7', books)).toBeUndefined()
+  })
+})
+
+describe('a season tile whose drawing is left behind', () => {
   it('is drawn by id for a reader who has the season open', () => {
     const r = readerFor(SEVEN, episode(65), 'en')
     const seventh = tilesOf(indexOf(r)).at(-1)
