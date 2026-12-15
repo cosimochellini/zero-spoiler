@@ -59,7 +59,8 @@ vale solo dentro le prime quattro saghe.
 
 **Il benvenuto.** Appena salvi il segnalibro da questa pagina, la homepage con
 il segnalibro mostra una volta sola il blocco “Cosa puoi fare ora”, con i link a
-Personaggi, Luoghi, Frutti del diavolo e Episodi filler. Non torna al reload.
+Personaggi, Luoghi, Saghe, Frutti del diavolo e Episodi filler. Non torna al
+reload.
 
 Chi ha già un segnalibro non vede più questa pagina. Se lo cancella (“Cancella
 il segnalibro”) torna il cursore.
@@ -69,7 +70,8 @@ avessero visto tutto, quindi indicizzano la homepage con il segnalibro.
 
 In tutte e due restano com’erano:
 
-- la barra in alto, con Personaggi, Luoghi, Frutti, il segnalibro e la lingua;
+- la barra in alto, con Personaggi, Luoghi, Saghe, Frutti, il segnalibro e la
+  lingua;
 - il piè di pagina.
 
 ## Cosa c’è nella pagina, dall’alto in basso
@@ -85,7 +87,11 @@ Il primo blocco, in grande:
   già il suo);
 - la breve descrizione della saga che c’è già sul sito;
 - un tasto per cambiare il segnalibro, che apre la stessa finestra della barra
-  in alto (“A che punto sei?”).
+  in alto (“A che punto sei?”);
+- accanto, il link “Pagina della saga”, alla pagina di quella saga, con tutto
+  quello che vi compare fino al tuo punto. In Il Trono di Spade è “Pagina della
+  stagione”, e chi legge i libri non lo vede: le pagine delle stagioni sono
+  della serie TV.
 
 La saga in cui sei è l’ultima iniziata prima del tuo punto. Si prende sempre la
 saga singola (“Isola di Drum”), non il grande raggruppamento che la contiene
