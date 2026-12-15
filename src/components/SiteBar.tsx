@@ -8,7 +8,7 @@ import { styles } from '~/components/SiteBar.styles'
 import { type PageEntry, usePageLinks } from '~/components/usePageLinks'
 import { useRevealedPage } from '~/components/useRevealedPage'
 import { useLocale, useT } from '~/i18n/LocaleContext'
-import type { TranslationKey } from '~/i18n/types'
+import type { CommonKey, TranslationKey } from '~/i18n/types'
 import { useBookmark, useSeriesParams } from '~/lib/progress/BookmarkContext'
 
 /**
@@ -114,17 +114,19 @@ function SeriesCrumb({ slug }: SeriesCrumbProps): ReactElement {
 
 /**
  * The bar's pages, in its order; the filler guide is reached from the footer.
- * Labelled by the page's own copy: the fruits and the filler guide are One
- * Piece's, the abilities Hunter x Hunter's, the ranks page both's, and only a
- * series that declares a page links it.
+ * Labelled by the page's own copy: the arcs in each series' words (Game of
+ * Thrones' seasons), the fruits and the filler guide One Piece's, the
+ * abilities Hunter x Hunter's, the ranks page both's. Only a page the reader
+ * gets is linked: a reader of Game of Thrones' books has no seasons (#2003).
  */
-const NAV: PageEntry<TranslationKey>[] = [
+const NAV: PageEntry<CommonKey | TranslationKey>[] = [
   {
     page: 'characters',
     to: '/$series/$locale/characters',
     label: 'nav.characters',
   },
   { page: 'places', to: '/$series/$locale/places', label: 'nav.places' },
+  { page: 'arcs', to: '/$series/$locale/arcs', label: 'arcs.title' },
 ]
 
 /** One Piece's own pages in the bar, in its words. */

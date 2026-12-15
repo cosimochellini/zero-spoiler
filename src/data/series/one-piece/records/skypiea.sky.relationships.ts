@@ -1,6 +1,6 @@
 import type { Relationship, Timeline } from '~/data/types'
 
-/** Pinned research: docs/content-provenance/relationships.json and sources.json. */
+/** Pinned research: docs/content-provenance/one-piece-relationships.json and sources.json. */
 const retained = {
   ganPierre: {
     character: 'pierre',

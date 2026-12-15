@@ -9,11 +9,13 @@ import { KAKIN_PLACES } from './records/kakin-places'
 import type { HunterVocabulary } from './records/saga'
 import { TRICK_TOWER_PLACES } from './records/trick-tower'
 import { YORKNEW_CITY_PLACES } from './records/yorknew-city'
-import { ZOLDYCK_PLACES } from './zoldyckPlaces'
+import { ZOLDYCK_PLACES } from './records/zoldyck-places'
 
 /**
  * The log entry of every Hunter x Hunter place, by the place's id, in its own
- * words (`../placeWords`). The Hunter Exam (#760), Heavens Arena (#896) and Yorknew City (#900).
+ * words (`../placeWords`). The Hunter Exam (#760), Heavens Arena (#896),
+ * Yorknew City (#900), Greed Island (#904), Chimera Ant (#908), Election
+ * (#912) and Kakin (#916).
  */
 export const PLACE_DOSSIERS: Record<string, PlaceDossier<HunterVocabulary>> = {
   ...TRICK_TOWER_PLACES,

@@ -10,6 +10,7 @@ import { SERIES } from '~/data/series'
 import type { Locale } from '~/i18n/locales'
 import type { SeriesCopy } from '~/i18n/types'
 import {
+  GAME_OF_THRONES_SERIES,
   hasPage,
   HUNTER_X_HUNTER_SERIES,
   ONE_PIECE_SERIES,
@@ -217,26 +218,34 @@ describe('the pages a series declares', () => {
     expect(hasPage(HUNTER_X_HUNTER_SERIES, 'ranks')).toBe(true)
   })
 
-  // No series opens its arc pages yet (#1997): each answers 404 above, and
-  // a series that declares them, here One Piece with the flag on, has them.
-  it.each(['arcs', 'arcs/any-id'])(
-    'answers /one-piece/en/%s once One Piece declares its arc pages',
-    async (path) => {
-      const opened = {
-        ...ONE_PIECE_SERIES,
-        features: { ...ONE_PIECE_SERIES.features, arcPages: true },
-      }
-      vi.mocked(seriesDescription).mockResolvedValue(opened)
-      vi.mocked(seriesCopy).mockResolvedValue(copyOf(opened, 'en'))
+  // One Piece (#2000) and Hunter x Hunter (#2001) open their arc pages,
+  // and Game of Thrones its seasons' (#2002).
+  it.each(
+    [ONE_PIECE_SERIES, HUNTER_X_HUNTER_SERIES, GAME_OF_THRONES_SERIES].flatMap(
+      (declared) => ['arcs', 'arcs/any-id'].map((path) => ({ declared, path })),
+    ),
+  )('answers /$declared.slug/en/$path', async ({ declared, path }) => {
+    vi.mocked(seriesDescription).mockResolvedValue(declared)
+    vi.mocked(seriesCopy).mockResolvedValue(copyOf(declared, 'en'))
 
-      await expect(isNotFound(`/one-piece/en/${path}`)).resolves.toBe(false)
-    },
-  )
+    await expect(isNotFound(`/${declared.slug}/en/${path}`)).resolves.toBe(
+      false,
+    )
+  })
 
-  it('gives the arc pages to no series yet', () => {
+  it('gives the arc pages to every series, seasons for Game of Thrones', () => {
     expect(
-      SERIES.map(({ description }) => hasPage(description, 'arcs')),
-    ).toStrictEqual(SERIES.map(() => false))
+      Object.fromEntries(
+        SERIES.map(({ description }) => [
+          description.slug,
+          hasPage(description, 'arcs'),
+        ]),
+      ),
+    ).toStrictEqual({
+      'game-of-thrones': true,
+      'hunter-x-hunter': true,
+      'one-piece': true,
+    })
   })
 
   it('gives the abilities page to a series that files the kind', () => {

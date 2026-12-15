@@ -2411,8 +2411,9 @@ export const season5: ThronesSaga = {
 
 /**
  * The log entry of every season-5 place, by the place's id, in its own words
- * (`../placeWords`), as `SEASON_4_PLACES` has season 4's (#1838). A cast
- * group filed later adds its own characters to `filedHere`.
+ * (`../placeWords`), as `SEASON_4_PLACES` has season 4's (#1838). The cast
+ * groups filed later have not all added their characters to `filedHere`
+ * yet: #2082 tracks it.
  */
 export const SEASON_5_PLACES: Record<
   string,

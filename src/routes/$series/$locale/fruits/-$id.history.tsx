@@ -14,8 +14,8 @@ import { spliced } from '~/i18n/spliced'
 import type { TranslationKey } from '~/i18n/types'
 import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
 import type { FruitDetail, FruitHistoryEntry } from '~/lib/view/records'
+import { Band } from '~/routes/$series/$locale/-stage'
 
-import { Band } from './-$id.bands'
 import { styles } from './-$id.styles'
 
 /** The words each kind of entry says. */

@@ -13,7 +13,8 @@ import {
   UNTYPED,
 } from '~/test/abilities'
 import { leaksOf } from '~/test/fog'
-import { heldTo } from '~/test/visitor'
+import type { Unit } from '~/test/gates'
+import { drawnFor, heldTo } from '~/test/visitor'
 
 import { abilityPage, abilitySheet } from './abilities.server'
 import { entityForHandle, handleOf } from './handle.server'
@@ -26,8 +27,6 @@ import { type Reader, readerFor } from './reader.server'
  * The Nen abilities (#923), proven on the fixture (`~/test/abilities`): Hunter
  * x Hunter with two synthetic abilities filed.
  */
-
-type Unit = 'chapter' | 'episode'
 
 const byText = (a: string, b: string): number => a.localeCompare(b)
 
@@ -254,8 +253,10 @@ function leaksAcross(p: Payload): string[] {
     const payload = p.run(bookmark, locale, key)
 
     // A page drawn at a point (`heldTo`) is held to both of its bookmarks.
-    return heldTo(ARCHIVE, { bookmark, key, payload: p }).flatMap((held) =>
-      leaksIn(payload, held, lifted).map(
+    const ask = { bookmark, key, payload: p }
+    const drawn = drawnFor(ARCHIVE, ask)
+    return heldTo(ARCHIVE, ask).flatMap((held) =>
+      leaksIn(payload, held, { drawnFor: drawn, excused: lifted }).map(
         (id) => `${id} via '${key}' @ ${JSON.stringify(bookmark)}`,
       ),
     )

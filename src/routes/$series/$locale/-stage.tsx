@@ -1,7 +1,8 @@
 /**
  * The top of a record's page that sets one drawing under the lights: a
- * devil fruit's, a Nen ability's. A sibling of the route modules; the
- * leading `-` keeps the file out of the generated route tree.
+ * devil fruit's, a Nen ability's, an arc's; and `Band`, each band under it.
+ * A sibling of the route modules; the leading `-` keeps the file out of the
+ * generated route tree.
  */
 import * as stylex from '@stylexjs/stylex'
 import type { ReactElement, ReactNode } from 'react'
@@ -13,8 +14,7 @@ import { useStageVeil } from '~/components/useStageVeil'
 import type { RecordView, Slot } from '~/lib/view/records'
 import { morphPart } from '~/styles/morph'
 
-import { styles as entryStyles } from './characters/-$id.styles'
-import { styles } from './fruits/-$id.styles'
+import { dossierStyles, stageStyles } from './-record.parts.styles'
 
 /** The record whose drawing glows. */
 export interface GlowingArtProps {
@@ -27,7 +27,7 @@ export interface GlowingArtProps {
  */
 export function GlowingArt({ record }: GlowingArtProps): ReactElement {
   return (
-    <div {...stylex.props(styles.glow(tintOf(record.visual.tint)))}>
+    <div {...stylex.props(stageStyles.glow(tintOf(record.visual.tint)))}>
       <OpenArt
         always={false}
         glow
@@ -86,21 +86,21 @@ export function RecordStage<T extends RecordView & { summary: string }>({
   const veil = useStageVeil(slot, peek)
 
   return (
-    <section {...stylex.props(styles.stage, veil.stage)}>
-      <div {...stylex.props(styles.drawing)}>
+    <section {...stylex.props(stageStyles.stage, veil.stage)}>
+      <div {...stylex.props(stageStyles.drawing)}>
         {veil.drawing(<FruitFrame />, art)}
       </div>
 
-      <div {...stylex.props(styles.words)}>
-        <p {...stylex.props(styles.meta)}>
-          <span {...stylex.props(styles.kind)}>{kind}</span>
-          <span {...stylex.props(styles.episode)}>{opensAt}</span>
+      <div {...stylex.props(stageStyles.words)}>
+        <p {...stylex.props(stageStyles.meta)}>
+          <span {...stylex.props(stageStyles.kind)}>{kind}</span>
+          <span {...stylex.props(stageStyles.episode)}>{opensAt}</span>
         </p>
 
         {veil.words(
           <>
-            <h1 {...stylex.props(styles.name)}>{fogged.name}</h1>
-            <p {...stylex.props(styles.summary)}>{fogged.description}</p>
+            <h1 {...stylex.props(stageStyles.name)}>{fogged.name}</h1>
+            <p {...stylex.props(stageStyles.summary)}>{fogged.description}</p>
           </>,
           (record) => {
             return (
@@ -140,21 +140,21 @@ function StageWords({
     <>
       <h1
         {...stylex.props(
-          styles.name,
+          stageStyles.name,
           morph !== undefined && morphPart(morph, record.id, 'name'),
         )}
       >
         {record.name}
       </h1>
       {chips.length === 0 ? null : (
-        <ul {...stylex.props(styles.chips)}>
+        <ul {...stylex.props(stageStyles.chips)}>
           {chips.map((chip) => {
             return (
               <li
                 key={chip.label}
                 {...stylex.props(
-                  styles.chip,
-                  chip.accent === true && styles.sagaChip,
+                  stageStyles.chip,
+                  chip.accent === true && stageStyles.sagaChip,
                 )}
               >
                 {chip.label}
@@ -163,10 +163,39 @@ function StageWords({
           })}
         </ul>
       )}
-      <p {...stylex.props(styles.summary)}>{record.summary}</p>
+      <p {...stylex.props(stageStyles.summary)}>{record.summary}</p>
       {log === undefined ? null : (
-        <p {...stylex.props(entryStyles.entry)}>{log}</p>
+        <p {...stylex.props(dossierStyles.entry)}>{log}</p>
       )}
     </>
+  )
+}
+
+/** What a band holds, its anchor, its title and its lede. */
+export interface BandProps {
+  children: ReactNode
+  id: string
+  lede: string
+  title: string
+}
+
+/** A band under the stage: its heading, its lede and a hairline over both. */
+export function Band({ children, id, lede, title }: BandProps): ReactElement {
+  return (
+    <section
+      aria-labelledby={id}
+      {...stylex.props(stageStyles.band)}
+    >
+      <div {...stylex.props(stageStyles.bandHead)}>
+        <h2
+          id={id}
+          {...stylex.props(stageStyles.sectionTitle)}
+        >
+          {title}
+        </h2>
+        <p {...stylex.props(stageStyles.lede)}>{lede}</p>
+      </div>
+      {children}
+    </section>
   )
 }

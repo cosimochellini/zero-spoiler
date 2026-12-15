@@ -1,10 +1,17 @@
 import { describe, expect, it } from 'vitest'
 
+import { election } from '~/data/series/hunter-x-hunter/records/election'
 import { electionChronicles } from '~/data/series/hunter-x-hunter/records/election.chronicle'
 import type { Entity, Field } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Gated } from '~/lib/progress/spoiler'
-import { bookmarkAt as at, opened, recordIn, sideIn } from '~/test/gates'
+import {
+  bookmarkAt as at,
+  opened,
+  recordIds,
+  recordIn,
+  sideIn,
+} from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { chronicleOf, chronicleRestOf } from './chronicle.server'
@@ -57,6 +64,12 @@ const PLACES: Gate[] = [
 const CASES = [...CHARACTERS, ...PLACES].map(
   ([id, episode, chapter, source]) => ({ id, episode, chapter, source }),
 )
+
+describe('the Election records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(election.entries)).toStrictEqual(recordIds(CASES))
+  })
+})
 
 type FactPin = [
   id: string,

@@ -40,7 +40,7 @@ export function inDemo(gated: Gated, r: Reader): boolean {
 }
 
 /** The thresholds alone, so a step carries no more of its entry than this. */
-function gateOf(gated: Gated): Gated {
+function thresholdsOf(gated: Gated): Gated {
   return {
     revealedAtEpisode: gated.revealedAtEpisode,
     revealedAtChapter: gated.revealedAtChapter,
@@ -56,7 +56,7 @@ export function stepsOf<T, V>(
   const steps: Step<V>[] = []
   for (const entry of entries) {
     if (inDemo(entry.gate, r)) {
-      steps.push({ ...gateOf(entry.gate), value: value(entry.value) })
+      steps.push({ ...thresholdsOf(entry.gate), value: value(entry.value) })
     }
   }
 
@@ -73,7 +73,7 @@ export function demoDrawings(entity: Entity, r: Reader): Step<Drawing>[] {
   const tint = entity.visual.tint
   return [
     {
-      ...gateOf(entity),
+      ...thresholdsOf(entity),
       value: { strokes: r.archive.drawings[entity.visual.art] ?? [], tint },
     },
     ...stepsOf(
@@ -107,7 +107,7 @@ export function demoOf(entity: Entity, r: Reader): DemoEntry {
     id: entity.id,
     kind: entity.kind,
     name: entity.name[locale],
-    ...gateOf(entity),
+    ...thresholdsOf(entity),
     ...roleStepsOf(entity, r),
     affiliation: stepsOf(
       r.archive.datedOf(entity, 'affiliation'),

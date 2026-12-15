@@ -17,10 +17,10 @@ import { serve } from './serve.server'
  * Each function is described once, in `ENDPOINTS`
  * (`./archive/payloads.server`): its input, the bookmark it reads, its
  * projection and whether it answers in plain JSON. The leak sweep asks the
- * same table. A record page and a list (`reads: 'page'`) are drawn through
- * `pageReader`: with no bookmark, at a point the page itself picks, the
- * record's first appearance or the end of the demo, and never at one the
- * request names. The id only says which record the page is about.
+ * same table. A record page and a list (`reads: 'page'`), and an arc page's
+ * bands (`reads: 'band'`), are drawn through `pageReader`: with no bookmark,
+ * at a point the page itself picks, the record's first appearance or the end
+ * of the demo, and never at one the request names. The id only says which record the page is about.
  *
  * Start's compiler needs one literal `createServerFn().validator(...)
  * .handler(...)` per export, so each is written out below and does nothing
@@ -176,3 +176,11 @@ export const loadArc = createServerFn()
 export const liftArc = createServerFn()
   .validator(INPUTS.handled)
   .handler(async ({ data }) => serve(ENDPOINTS.liftArc, data))
+
+export const loadArcStories = createServerFn()
+  .validator(INPUTS.addressed)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadArcStories, data))
+
+export const loadArcBands = createServerFn()
+  .validator(INPUTS.addressed)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadArcBands, data))

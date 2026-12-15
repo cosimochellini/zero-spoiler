@@ -290,7 +290,8 @@
       "Stage 5 drawing (#1852): her costume as a shellfish seller. The handcart heaped with shellfish from “Hardhome” (episode 48), where as Lanna she sells oysters, clams and cockles on the canals (Game of Thrones Wiki, the episode); the wiki’s “Hardhome” page does not name the cart, but “The Dance of Dragons” (49) has her “once again pushing her cart” (Game of Thrones Wiki, the episode), so the cart is drawn from her first scene as Lanna at 48 (owner check: 48 rests on that “once again”), filed with source episode at 48 / 260. The books’ Arya is sent out as Cat in Arya II (Chapter 22, 248), but her selling from a cart is first told in Cat of the Canals (Chapter 34, 260; the episode page’s “In the books”), the chapter that also ends with her back in the temple and blind, so no book bookmark sees the cart; chapter 260 orders the stage. The hidden Needle under the stones comes back at 50 / 260, the costume gone (“Mother’s Mercy”; Cat of the Canals), as the one const NEEDLE_UNDER_STONES. Her blindness at 50 / 260 is a state of the body and is not drawn. Owner checks: whether the cart is a costume stage at all (it follows her Harrenhal cupbearer’s flagon, #1472) and whether the books’ costume should be the show’s alone in the engine; the cart’s shape (two handles, a leg, one spoked wheel), the shellfish and the accent on the handles are drawn by eye. Neither the episodes nor the books were viewed; no frame was checked.",
       "Chronicles (#1868): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses (42, 43, 46, 48, 49 and 50) and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows chapters 6, 22 and 34 (Arya I, Arya II and Cat of the Canals); the chapters’ own text was not read. Show stories at 336 (The Ugly Little Girl of A Dance with Dragons) only order the stories (#852).",
       "Stage 6 role steps (#1953). Shared at 53 / 317: her sight given back, \"Oathbreaker\" (Jaqen gives her water from the temple's well) and The Blind Girl (Chapter 45: she sees a candle flame at the end of the chapter; the Kindly man and Waif pages tell it the same way). Books only at 336, ordered at 49: acolyte, The Ugly Little Girl (Chapter 64, after the poisoned coin for the old man; \"The Dance of Dragons\" lists the chapter). Show only, ordered at 344 because the episode pages list no A Dance with Dragons chapter for these scenes: sent to kill the actress (55, \"The Door\"), gone from the temple after sparing her (56, \"Blood of My Blood\"), herself again and bound for home (58, \"No One\"), back in Westeros at the Twins (60, \"The Winds of Winter\"; ordered at 344 with Lord Walder Frey's death, filed there before, though the episode lists The Prince of Winterfell, Chapter 37, for a northern lord's pies). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter and character pages, show facts from the Game of Thrones Wiki's episode pages.",
-      "Owner check (#1953): no Faceless Men affiliation is filed for her, though the books make her an acolyte at 336."
+      "Owner check (#1953): no Faceless Men affiliation is filed for her, though the books make her an acolyte at 336.",
+      "Stage 6 check (#1987): her show story \"A name on the list\" and her show cards at 49 stay ordered at 336, The Ugly Little Girl, which \"The Dance of Dragons\" (49) lists. Her show drawing stage at 56 (Needle taken back, \"Blood of My Blood\"; Game of Thrones Wiki, Needle) stays ordered at 344: the cached synopses of The Blind Girl (Chapter 45) and The Ugly Little Girl (Chapter 64) never have her take Needle back. The books' own story and cards for 317 and 336 are the chronicle (#1976) and relationship (#1967) children's. The chapters' own text was not read."
     ]
   },
   "bran-stark": {
@@ -3656,13 +3657,17 @@
       "https://gameofthrones.fandom.com/wiki/Meryn_Trant",
       "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy_%28episode%29",
       "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_%28episode%29",
-      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy"
+      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Epilogue",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_64",
+      "https://iceandfire.fandom.com/wiki/Meryn_Trant"
     ],
     "unverified": [
       "Book: if the owner accepts the Appearing list alone, the gate is Eddard I (site 5); the text there may not name him.",
       "Show: the ep 8 synopsis names him, but the name may first be spoken in ep 10 (Joffrey orders 'Ser Meryn' to strike Sansa).",
       "Stage 5 (#1844), show only: role \"Knight of the Kingsguard, escorting Mace Tyrell to Braavos\" at 44 (\"Sons of the Harpy\", Cersei sends him with Mace), ordered at 344, A Dance with Dragons' epilogue, which the episode page lists for the escort. In A Feast for Crows he stays at court (Appearing lists of Chapters 3, 7, 12, 17, 24, 28, 32, 36 and 43), with no change.",
-      "Chronicles (#1868), the show’s alone: the stories rest on the Game of Thrones Wiki’s synopses of “Sons of the Harpy”, “The Dance of Dragons” and “Mother’s Mercy”; the episodes were not viewed. Both are ordered at 344, the Epilogue of A Dance with Dragons, as his Braavos steps are (#852). In A Feast for Crows he has no scene of his own (cached synopses and Appearing lists), so he has no book story."
+      "Chronicles (#1868), the show’s alone: the stories rest on the Game of Thrones Wiki’s synopses of “Sons of the Harpy”, “The Dance of Dragons” and “Mother’s Mercy”; the episodes were not viewed. Both are ordered at 344, the Epilogue of A Dance with Dragons, as his Braavos steps are (#852). In A Feast for Crows he has no scene of his own (cached synopses and Appearing lists), so he has no book story.",
+      "Stage 6 check (#1987): no A Dance with Dragons chapter sends him to Braavos or has him killed, so his show-only role (44), death and death drawing (50), stories and cards stay ordered at 344. In the Epilogue (cached synopsis) Ser Kevan only suggests that Harys Swyft go to Braavos, and Meryn speaks at Kevan's council in King's Landing; the Game of Thrones Wiki's Meryn Trant page says he is still alive where the novels stop. The \"Sons of the Harpy\" page lists the Epilogue for the escort, and \"The Dance of Dragons\" and \"Mother's Mercy\" list only a Winds of Winter sample chapter (Mercy) for his Braavos scenes. The earlier note that an unnamed Kingsguard escorts the master of coin in the Epilogue is not borne out by the cached synopsis. Neither the episodes nor the chapters were read."
     ]
   },
   "boros-blount": {
@@ -4257,7 +4262,8 @@
       "https://gameofthrones.fandom.com/wiki/Unbowed,_Unbent,_Unbroken",
       "https://gameofthrones.fandom.com/wiki/Hardhome_(episode)",
       "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_(episode)",
-      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy"
+      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy",
+      "https://gameofthrones.fandom.com/wiki/No_One"
     ],
     "unverified": [
       "Show: Fandom's S1 biography calls him by name in its ep 10 account; if the owner reads the rule literally, gate = 10.",
@@ -4267,7 +4273,8 @@
       "Stage 2 (#1465): \"Lannister men-at-arms\" at episode 15 (\"now a Lannister man-at-arms\", The Ghost of Harrenhal) and chapter 104 (Arya VII: he rides into Harrenhal with Ser Amory Lorch's men). His farewell and new face (episode 20, Arya IX) change no field.",
       "Stage 5 (#1844), show only: role \"Serving a temple in Braavos\" at 42 (he turns Arya away, then takes her in wearing Jaqen's face), ordered at 232, the chapter the episode adapts; affiliation \"Faceless Men\" at 43, ordered at 248, where \"High Sparrow\" has him say \"Faceless Men most of all\" (quoted on his page). The books' priest is the kindly man, who says he does not know Jaqen's name (A Wiki of Ice and Fire, Kindly man).",
       "Sweep (#1844, owner check): a book reader still sees the affiliation \"Lannister men-at-arms\" from 104 to the end of the stage, although he leaves Harrenhal in A Clash of Kings; no Feast chapter shows him, so no step was added here.",
-      "Chronicles (#1868), the show’s alone: the stories rest on the Game of Thrones Wiki’s season-5 episode synopses (42, 43, 46, 48, 49 and 50); the episodes were not viewed. Each is ordered at the chapter its episode adapts for Arya, 336 for episode 49 (#852)."
+      "Chronicles (#1868), the show’s alone: the stories rest on the Game of Thrones Wiki’s season-5 episode synopses (42, 43, 46, 48, 49 and 50); the episodes were not viewed. Each is ordered at the chapter its episode adapts for Arya, 336 for episode 49 (#852).",
+      "Stage 6 check (#1987): his show story \"No oysters today\" and show cards at 49 stay ordered at 336 (\"The Dance of Dragons\" lists The Ugly Little Girl). His book-only cards at 263 and 268 (Rorge's and Biter's deaths, Brienne VII and VIII) stay ordered at 58: \"No One\" lists Brienne VIII, and no season-6 episode lists Brienne VII. The show's Jaqen has no card for Rorge or Biter, so there is no show side to write; his season-6 show cards are #1967's. In The Ugly Little Girl he is only in Arya's memory (Appearing/mentioned list), so no book story or step is written."
     ]
   },
   "rorge": {
@@ -8989,7 +8996,8 @@
       "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_%28episode%29",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_22",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34",
-      "https://awoiaf.westeros.org/index.php/Brusco"
+      "https://awoiaf.westeros.org/index.php/Brusco",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_64"
     ],
     "unverified": [
       "Show gate 49 (#1844): Lhara's line \"Oh, let her in, Brusco, I'm hungry\", quoted on the Game of Thrones Wiki's Lhara page. The episode was not viewed.",
@@ -8998,7 +9006,8 @@
       "unanchored: episode 49 adapts A Dance with Dragons' chapters for Arya (64 and the sample chapter), far from 260.",
       "Italian: no Italian Wikipedia section; the name is kept.",
       "Drawing (#1852): a wicker basket heaped with shellfish, a cockle fallen beside it. The two media’s Bruscos are different men, so the drawing holds only what both have at his gates, the shellfish Arya sells when she meets him: in “The Dance of Dragons” (49) the doorman tells “Lanna” to sell her oysters somewhere else (Game of Thrones Wiki, Brusco, quoted), and in Cat of the Canals (Chapter 34, site 260) Arya sells the fishmonger’s clams and mollusks (A Wiki of Ice and Fire, Chapter 34 and Brusco). The show’s brothel door and the books’ fishmarket and barrow are each one medium’s and are not drawn. Owner checks: the basket is the show’s, at his gate (“The Dance of Dragons”, 49: she sells her oysters and clams “from a hand basket”, Game of Thrones Wiki, the episode); the books at 260 give no basket, only the shellfish, so the basket is by eye for a book reader; its weave, the shapes of the oysters and clams and the ribbed cockle are drawn by eye. Arya’s own stage at 48 draws her cart, not a basket, so the two stay apart. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye.",
-      "Chronicles (#1868): the book story rests on A Wiki of Ice and Fire’s cached synopsis of A Feast for Crows chapter 34, the show story on the Game of Thrones Wiki’s synopsis of “The Dance of Dragons” (49); neither the chapter’s text nor the episode was viewed. The show story is ordered at 336 (#852)."
+      "Chronicles (#1868): the book story rests on A Wiki of Ice and Fire’s cached synopsis of A Feast for Crows chapter 34, the show story on the Game of Thrones Wiki’s synopsis of “The Dance of Dragons” (49); neither the chapter’s text nor the episode was viewed. The show story is ordered at 336 (#852).",
+      "Stage 6 check (#1987): the show's story \"At the brothel door\" and his show card at 49 stay ordered at 336 (\"The Dance of Dragons\" lists The Ugly Little Girl). The books' Brusco is back in The Ugly Little Girl (Arya returns to his stall as Cat, cached synopsis): that book story and card are #1976's and #1967's. No step changes: his role names neither trade."
     ]
   },
   "walda-frey": {

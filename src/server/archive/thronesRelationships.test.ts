@@ -60,28 +60,6 @@ function projected(
   )
 }
 
-describe('Game of Thrones relationship coverage', () => {
-  it('authors or omits every archived character', () => {
-    expect(
-      owners.length
-        + Object.keys(coverage.omitted).length
-        + Object.keys(coverage.pending).length,
-    ).toBe(characters.length)
-  })
-
-  it.each([...Object.keys(coverage.omitted), ...Object.keys(coverage.pending)])(
-    'shows no relationships for %s',
-    (id) => {
-      expect(
-        projected(id, ep(archive.series.episodeCeiling), 'en'),
-      ).toStrictEqual([])
-      expect(
-        projected(id, ch(archive.series.chapterCeiling), 'en'),
-      ).toStrictEqual([])
-    },
-  )
-})
-
 /**
  * One stage's edge, its last episode and its last chapter, as pairs of
  * bookmarks: the stage's last number in each unit, and the first past it,

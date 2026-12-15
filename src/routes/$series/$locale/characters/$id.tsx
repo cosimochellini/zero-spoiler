@@ -3,7 +3,6 @@ import { createFileRoute } from '@tanstack/react-router'
 import { useServerFn } from '@tanstack/react-start'
 import { lazy, type ReactElement, Suspense, use, useCallback } from 'react'
 
-import { ArchivePage } from '~/components/ArchivePage'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useT } from '~/i18n/LocaleContext'
 import { readPlain } from '~/lib/plain'
@@ -13,7 +12,7 @@ import {
 } from '~/lib/progress/BookmarkContext'
 import type { RelationshipView } from '~/lib/view/relationships'
 import { recordHead } from '~/routes/$locale/-head'
-import { RecordBackLink } from '~/routes/$series/$locale/-back'
+import { RecordBackLink, SectionNotFound } from '~/routes/$series/$locale/-back'
 import { DebutBand } from '~/routes/$series/$locale/-debut'
 import {
   orNotFound,
@@ -132,24 +131,15 @@ function RelationshipsBand({
   )
 }
 
-/**
- * `/characters/<not-a-character>`: says so, and points at the book.
- *
- * The archive shell rather than a page of its own: a not-found page is a
- * heading, a sentence and a way out, which is exactly what the listings open
- * with, and two hand-built copies of that had already drifted into being.
- */
+/** `/characters/<not-a-character>`: says so, and points at the book. */
 function CharacterNotFound(): ReactElement {
   const t = useT()
 
   return (
-    <ArchivePage
-      count={t('character.notFoundBody')}
+    <SectionNotFound
+      body={t('character.notFoundBody')}
+      section="characters"
       title={t('character.notFoundTitle')}
-    >
-      <p>
-        <RecordBackLink section="characters" />
-      </p>
-    </ArchivePage>
+    />
   )
 }

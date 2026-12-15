@@ -1183,7 +1183,10 @@ export const winterfellRedrawn: Redrawings = {
     { episode: 50, chapter: 260, value: NEEDLE_UNDER_STONES },
     // Needle on its point again: she takes it back from the stones in
     // "Blood of My Blood" (episode 56). In the books it is still hidden, so
-    // the stage is the show's alone and chapter 344 only orders it.
+    // the stage is the show's alone and chapter 344 only orders it. #1987:
+    // neither Dance chapter of hers, The Blind Girl (317) or The Ugly
+    // Little Girl (336), has her take it back (A Wiki of Ice and Fire,
+    // Chapters 45 and 64).
     { episode: 56, chapter: 344, source: 'episode', value: NEEDLE },
   ],
 }

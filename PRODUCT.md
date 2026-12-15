@@ -53,7 +53,8 @@ for this project, and no official artwork is used.
 - **Show anyway.** A reader can lift the fog from one entry by hand.
 - **Routes.** `/<locale>` is the hub and holds the legal page.
   `/<series>/<locale>/…` holds a series: home, characters, places and, where the
-  series has them, devil fruits or Nen abilities, ranks and filler episodes.
+  series has them, devil fruits or Nen abilities, ranks, filler episodes and
+  arcs.
 
 ## Capabilities and Constraints
 
@@ -91,7 +92,9 @@ for this project, and no official artwork is used.
     fruits, abilities, ranks, the filler guide) opens the demo stretch, what
     both its last episode and its last chapter have reached, and every record
     page opens the record at its own first appearance, in both units (owner,
-    2026-11-20, #1430, #1432).
+    2026-11-20, #1430, #1432). An arc page's bands and stories open the demo
+    stretch too, once the demo has reached the arc; its header stays at the
+    arc's own first appearance (owner, 2026-12-13, #2043).
 
   Anything else that shows, names or hints at an entry past the bookmark is a
   leak. An arc's name is gated everywhere outside this list.
@@ -106,7 +109,8 @@ for this project, and no official artwork is used.
 - **Terms.** One word per concept: bookmark, under fog, open, entry, arc. The
   glossary is in the `tone-of-voice` skill. In One Piece a saga groups several
   arcs. In Hunter x Hunter each saga holds one arc of the same name. Game of
-  Thrones has no arcs.
+  Thrones has no arcs: each season of the show has a page instead, and the books
+  have none.
 - **Styling.** StyleX only. Colours, type sizes, spacing and motion come from
   `src/styles/tokens.stylex.ts`.
 

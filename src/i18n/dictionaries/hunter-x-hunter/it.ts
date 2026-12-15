@@ -97,14 +97,17 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'dialog.saga': 'Saga · {name}',
   'onboarding.arcs': 'Saghe',
   'characters.sectionFogged': 'Saga nella nebbia',
+  'characters.searchPlaceholder': 'Gon',
   'kind.arc': 'Saga',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Saghe',
   'arcs.pageTitle': 'Saghe | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'Le saghe di Hunter x Hunter nell’ordine della storia, ognuna nascosta fino all’episodio in cui comincia.',
-  'arcs.count': '{count} saghe',
-  'arcs.countOne': '1 saga',
+    'Le saghe di Hunter x Hunter in ordine, con i personaggi, i luoghi e le abilità Nen che compaiono per la prima volta in ognuna. Ogni saga è nascosta fino all’episodio o al capitolo in cui comincia.',
+  'arcs.count':
+    '{count} saghe, nell’ordine della storia. Ognuna si apre all’episodio o al capitolo in cui comincia.',
+  'arcs.countOne':
+    '1 saga. Si apre all’episodio o al capitolo in cui comincia.',
   'arc.foggedName': 'Una saga nella nebbia',
   'arc.foggedTitle': 'Una saga nella nebbia | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':
@@ -116,7 +119,10 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'arc.foggedDescription.book':
     'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le saghe',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Pagina della saga',
   'arc.notFoundTitle': 'Saga non trovata',
+  'arc.pageTitle': '{name} | Saghe | {series} | Zero Spoiler',
   'arc.notFoundBody':
     'A questo indirizzo non c’è nessuna saga. Le trovi tutte nella pagina Saghe.',
   'debut.also': 'Altre prime apparizioni di questa saga',

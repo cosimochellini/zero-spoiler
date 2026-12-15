@@ -101,10 +101,7 @@ export const EXTRA = {
     ],
   },
   'hunter-x-hunter': {
-    prose: [
-      'src/data/series/hunter-x-hunter/places.ts',
-      'src/data/series/hunter-x-hunter/zoldyckPlaces.ts',
-    ],
+    prose: ['src/data/series/hunter-x-hunter/places.ts'],
     slugs: [],
   },
   'game-of-thrones': { prose: [], slugs: [] },
@@ -264,14 +261,14 @@ export function proseCanaries(repositoryRoot, folder) {
     const source = readFileSync(path.join(repositoryRoot, file), 'utf8')
     const phrase = canaryFrom(source)
 
-    // `saga.ts` is the shape of a saga, not a saga, `chronicle.ts` holds the
+    // `saga.ts` is the shape of a saga, not a saga, `media.ts` holds the
     // helpers that build the chronicles' stories, not a story, and a saga
     // that files no dossier and no entry yet holds only its name: no prose,
     // nothing to say.
     if (
       phrase === null
       && (file.endsWith('saga.ts')
-        || file.endsWith('/chronicle.ts')
+        || file.endsWith('/media.ts')
         || NO_ENTRIES.test(source))
     ) {
       return []

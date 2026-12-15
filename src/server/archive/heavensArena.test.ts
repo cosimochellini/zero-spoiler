@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
+import { heavensArena } from '~/data/series/hunter-x-hunter/records/heavens-arena'
 import { LOCALES } from '~/i18n/locales'
 import {
   bookmarkAt as at,
   gateCases,
   opened,
+  recordIds,
   recordIn,
   stageMissedAt,
 } from '~/test/gates'
@@ -26,6 +28,12 @@ const RECORDS = [
   { id: 'riehlvelt', episode: 34, chapter: 59 },
 ]
 const CASES = gateCases(RECORDS, archive.series)
+
+describe('the Heavens Arena records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(heavensArena.entries)).toStrictEqual(recordIds(RECORDS))
+  })
+})
 
 describe.each(CASES)('$id in $locale by $unit', (row) => {
   it('opens the record and drawing at its named scene, never before', () => {

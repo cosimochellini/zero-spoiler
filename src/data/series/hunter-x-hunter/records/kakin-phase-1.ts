@@ -185,7 +185,7 @@ function queen(role: Name, children: Link[]): Dossier {
 }
 
 /** Manga-only introductions; chapter 349 prints the fourteen-prince roster. */
-export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
+export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
   entries: [
     {
       id: 'beyond-netero',

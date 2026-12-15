@@ -1,16 +1,23 @@
 import { screen } from '@testing-library/react'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 
 import { HUNTER_X_HUNTER_SERIES } from '~/lib/progress/series'
-import type { ArcBands as Bands } from '~/lib/view/arcs'
-import { at, character, coveredRecord, record } from '~/test/fixtures'
+import type { ArcStory, ArcBands as Bands } from '~/lib/view/arcs'
+import { at, character, coveredRecord, record, story } from '~/test/fixtures'
 import { renderUnderSeries, renderWithProviders } from '~/test/providers'
 
 import { ArcBands } from './ArcBands'
 
 /** Bands with nothing in them but what a test gives. */
 function bands(over: Partial<Bands> = {}): Bands {
-  return { covered: [], debuts: [], places: [], powers: [], ...over }
+  return {
+    covered: [],
+    debuts: [],
+    places: [],
+    powers: [],
+    stories: { entries: [], rest: 0 },
+    ...over,
+  }
 }
 
 describe('ArcBands', () => {
@@ -80,5 +87,60 @@ describe('ArcBands', () => {
     await expect(
       screen.findByRole('heading', { name: '2 Nen abilities' }),
     ).resolves.toBeVisible()
+  })
+
+  it('heads the stories with their count, each with whose chronicles tell it', () => {
+    renderWithProviders(
+      <ArcBands
+        bands={bands({
+          stories: {
+            entries: [
+              {
+                ...story({
+                  revealedAtEpisode: 316,
+                  title: 'Two Emperors, one sky',
+                }),
+                subjects: [
+                  { id: 'shanks', name: 'Shanks' },
+                  { id: 'edward-newgate', name: 'Whitebeard' },
+                ],
+              },
+            ],
+            rest: 2,
+          },
+        })}
+        loadStories={vi.fn<() => Promise<ArcStory[]>>()}
+      />,
+    )
+
+    expect(screen.getByRole('heading', { name: '3 Stories' })).toBeVisible()
+    expect(screen.getByRole('link', { name: 'Whitebeard' })).toHaveAttribute(
+      'href',
+      '/one-piece/en/characters/edward-newgate',
+    )
+    expect(
+      screen.getByRole('link', { name: 'Shanks' }).parentElement,
+    ).toHaveTextContent('Shanks · Whitebeard')
+    expect(screen.getByRole('button', { name: 'Show more' })).toBeVisible()
+  })
+
+  it('says one story in the singular, and draws no band with none', () => {
+    const { unmount } = renderWithProviders(
+      <ArcBands
+        bands={bands({
+          stories: {
+            entries: [{ ...story({ title: 'Over the fence' }), subjects: [] }],
+            rest: 0,
+          },
+        })}
+      />,
+    )
+
+    expect(screen.getByRole('heading', { name: '1 Story' })).toBeVisible()
+
+    unmount()
+    renderWithProviders(<ArcBands bands={bands()} />)
+
+    expect(screen.queryByRole('heading')).not.toBeInTheDocument()
   })
 })

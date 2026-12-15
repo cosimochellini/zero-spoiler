@@ -123,7 +123,7 @@ const TERPSICHORA: Stroke[] = [
   },
 ]
 
-export const CHIMERA_ANT_PHASE_FIVE_DRAWINGS = {
+export const CHIMERA_ANT_PHASE_5_DRAWINGS = {
   // Neferpitou's head from behind, the cat ears in tint over the mop of
   // wavy white hair: the newborn Royal Guard the reader knows by the ears
   // from the first scene, episode 84 / chapter 198. No face, which would
@@ -158,7 +158,7 @@ export const CHIMERA_ANT_PHASE_FIVE_DRAWINGS = {
   ],
 } satisfies Drawings
 
-export const chimeraAntPhaseFiveRedrawn: Redrawings = {
+export const chimeraAntPhase5Redrawn: Redrawings = {
   neferpitou: [
     // The same head, smaller, with Doctor Blythe sitting beside it on the
     // cord from Neferpitou's tail: Neferpitou decides to fix Kite's body

@@ -226,6 +226,8 @@ export async function renderOnRoute(
 }
 
 export interface SeriesRenderOptions {
+  /** The point the pages stand at; none by default. */
+  bookmark?: Bookmark
   locale?: Locale
   /** The address, under the series' own slug. */
   path: string
@@ -241,7 +243,7 @@ export interface SeriesRenderOptions {
  */
 export async function seriesRouter(
   ui: ReactElement,
-  { locale = 'en', path, series }: SeriesRenderOptions,
+  { bookmark = null, locale = 'en', path, series }: SeriesRenderOptions,
 ): Promise<AnyRouter> {
   const rootRoute = createRootRoute()
   const seriesRoute = createRoute({
@@ -254,7 +256,7 @@ export async function seriesRouter(
         locale={locale}
       >
         <BookmarkProvider
-          initialBookmark={null}
+          initialBookmark={bookmark}
           series={series}
         >
           {ui}

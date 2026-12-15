@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
+import { zevil } from '~/data/series/hunter-x-hunter/records/zevil'
 import { LOCALES } from '~/i18n/locales'
 import {
   bookmarkAt as at,
   gateCases,
   opened,
+  recordIds,
   recordIn,
   sidesOf,
   type Unit,
@@ -47,6 +49,8 @@ const CASES = gateCases(RECORDS, archive.series).map((row) => ({
   ...row,
   mode: row.unit,
 }))
+// The island, named on arrival.
+const ZEVIL_ISLAND: Row = { id: 'zevil-island', episode: 14, chapter: 23 }
 
 // Every applicant who dies after his record opens, and the pair the death
 // is told at; the manga's own records die in chapters only.
@@ -65,6 +69,12 @@ const DEATH_CASES = gateCases(DEATHS, archive.series).map((row) => ({
 }))
 
 describe('the Fourth Phase and its final bracket', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(zevil.entries)).toStrictEqual(
+      recordIds([...RECORDS, ZEVIL_ISLAND]),
+    )
+  })
+
   it.each(CASES)('gates $id in $mode ($locale)', (row) => {
     const entity = archive.getCharacter(row.id)
 
@@ -112,7 +122,7 @@ describe('the Fourth Phase and its final bracket', () => {
   it.each(LOCALES)(
     'opens Zevil on arrival, with a safe dossier (%s)',
     (locale) => {
-      const arrival = sidesOf({ episode: 14, chapter: 23 }, archive.series)
+      const arrival = sidesOf(ZEVIL_ISLAND, archive.series)
       for (const side of arrival) {
         const before = readerFor(archive, side.before, locale)
         const reached = readerFor(archive, side.reached, locale)

@@ -1,6 +1,6 @@
 import type { Relationship, Timeline } from '~/data/types'
 
-/** Wiki revisions: docs/content-provenance/relationships.json, sources.json. */
+/** Wiki revisions: docs/content-provenance/one-piece-relationships.json, sources.json. */
 const retained = {
   koalaTiger: {
     character: 'fisher-tiger',

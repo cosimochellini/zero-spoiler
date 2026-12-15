@@ -6,7 +6,10 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { BookmarkSeries } from '~/lib/progress/series'
 import type { Source } from '~/lib/progress/spoiler'
+import type { Debuted } from '~/lib/view/debut'
+import type { DocumentHead, Slot } from '~/lib/view/records'
 import { abilityPage } from '~/server/archive/abilities.server'
+import { arcPage } from '~/server/archive/arcs.server'
 import { fruitPage } from '~/server/archive/fruitPage.server'
 import { characterPage, drawingsFor } from '~/server/archive/pages.server'
 import { placePage } from '~/server/archive/placePage.server'
@@ -213,21 +216,55 @@ export function recordIn(archive: SeriesArchive, id: string): Entity {
   return record
 }
 
+/** A table's row or a module's record: all `recordIds` reads of either. */
+export interface Listed {
+  id: string
+  kind?: string
+}
+
 /**
- * Whether a record's own page, of whatever kind, is open at a reader. A
- * record of the other source has no page for this reader at all.
+ * The record ids a table lists, or a module files, sorted: the two sides of a
+ * test's "files exactly these records". An arc's own record is left out,
+ * `arcs.test.ts` lists those.
  */
-function slotOpen(id: string, reader: Reader): boolean {
+export function recordIds(rows: Listed[]): string[] {
+  return rows
+    .filter(({ kind }) => kind !== 'arc')
+    .map(({ id }) => id)
+    .toSorted((a, b) => a.localeCompare(b))
+}
+
+/** A record page of any kind, a ship's detail read as any other's. */
+export interface AnyRecordPage {
+  detail: Debuted & { slot: Slot<unknown> }
+  head: DocumentHead
+}
+
+/**
+ * A record's own page, of whatever kind, at a reader, built by its loader
+ * (`recordPage`). `undefined` for an id with no page for this reader: a
+ * record of the other source has none at all.
+ */
+export function recordPageOf(
+  id: string,
+  reader: Reader,
+): AnyRecordPage | undefined {
   const page =
     characterPage(id, reader)
     ?? placePage(id, reader)
     ?? abilityPage(id, reader)
     ?? fruitPage(id, reader)
+    ?? arcPage(id, reader)
   if (page === undefined) {
-    return false
+    return undefined
   }
 
-  return ('ship' in page ? page.ship : page.detail).slot.open
+  return { head: page.head, detail: 'ship' in page ? page.ship : page.detail }
+}
+
+/** Whether a record's own page, of whatever kind, is open at a reader. */
+export function slotOpen(id: string, reader: Reader): boolean {
+  return recordPageOf(id, reader)?.detail.slot.open ?? false
 }
 
 /** The fewest strokes a real drawing has. */

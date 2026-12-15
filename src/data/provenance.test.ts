@@ -3,13 +3,9 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 
 import { toldIn } from '~/data/reveal'
-import { eggheadRelationshipOmissions } from '~/data/series/one-piece/records/egghead.relationships'
-import { thrillerBarkRelationshipOmissions } from '~/data/series/one-piece/records/thriller-bark.relationships'
 import type { Source } from '~/lib/progress/spoiler'
 import { loadedSeries } from '~/test/series'
 
-// eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
-import elbafEvidence from '../../docs/content-provenance/elbaf-relationships.json' with { type: 'json' }
 // eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
 import thronesRelationshipEvidence from '../../docs/content-provenance/game-of-thrones-relationships.json' with { type: 'json' }
 // eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
@@ -19,7 +15,7 @@ import hunterRelationshipEvidence from '../../docs/content-provenance/hunter-x-h
 // eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
 import hunterEvidence from '../../docs/content-provenance/hunter-x-hunter.json' with { type: 'json' }
 // eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
-import relationshipEvidence from '../../docs/content-provenance/relationships.json' with { type: 'json' }
+import onePieceRelationshipEvidence from '../../docs/content-provenance/one-piece-relationships.json' with { type: 'json' }
 // eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
 import manifest from '../../docs/content-provenance/sources.json' with { type: 'json' }
 
@@ -66,6 +62,23 @@ interface Provenance {
 }
 
 const byId = (a: string, b: string): number => a.localeCompare(b)
+
+/** A ledger whose authored entries are bare lists of keys. */
+interface KeyedLedger extends Omit<Ledger, 'authored'> {
+  authored: Record<string, string[]>
+}
+
+function authoredBy(ledger: KeyedLedger): Ledger {
+  return {
+    ...ledger,
+    authored: Object.fromEntries(
+      Object.entries(ledger.authored).map(([id, keys]) => [
+        id,
+        { sources: keys },
+      ]),
+    ),
+  }
+}
 
 function hostOf(url: string): string {
   const parsed = new URL(url)
@@ -165,26 +178,12 @@ const PROVENANCE: Provenance[] = [
   {
     name: 'One Piece',
     slug: 'one-piece',
-    // Its ledger keeps its own files: `relationships.json` maps a character
-    // to the key of their character revision or `null`, and the omissions
-    // are spread over Elbaf's evidence and two arc modules. Nothing pends.
-    relationships: {
-      authored: Object.fromEntries(
-        Object.entries(relationshipEvidence).map(([id, key]) => [
-          id,
-          { sources: key === null ? [] : [key] },
-        ]),
-      ),
-      omitted: {
-        ...elbafEvidence.omitted,
-        ...eggheadRelationshipOmissions,
-        ...thrillerBarkRelationshipOmissions,
-      },
-      pending: {},
-    },
+    // An authored entry is its list of keys: its character revision, or
+    // none.
+    relationships: authoredBy(onePieceRelationshipEvidence),
     // Every key, `en-` or issue-scoped (`issue815-en-`), names this wiki.
     wikis: { '': 'onepiece.fandom.com' },
-    // `null` in `relationships.json`: the timeline's episode and chapter
+    // An authored entry with no key: the timeline's episode and chapter
     // pages are its evidence, and they are pinned like everyone else's.
     uncited: true,
     episodePage: (episode) => `Episode ${String(episode)}`,
@@ -193,14 +192,7 @@ const PROVENANCE: Provenance[] = [
     name: 'Hunter x Hunter',
     slug: 'hunter-x-hunter',
     // An authored entry is its list of keys.
-    relationships: {
-      ...hunterRelationshipEvidence,
-      authored: Object.fromEntries(
-        Object.entries(hunterRelationshipEvidence.authored).map(
-          ([id, keys]) => [id, { sources: keys }],
-        ),
-      ),
-    },
+    relationships: authoredBy(hunterRelationshipEvidence),
     wikis: { 'hxh-': 'hunterxhunter.fandom.com' },
     episodePage: (episode) => `Episode ${String(episode)} (2011)`,
     records: {
@@ -220,8 +212,9 @@ const PROVENANCE: Provenance[] = [
       'got-': 'gameofthrones.fandom.com',
       'iaf-': 'iceandfire.fandom.com',
     },
-    // A Wiki of Ice and Fire refuses scripted requests, so its pages cannot
-    // be pinned by revision until #1009 unblocks: they stay URLs, with why.
+    // A Wiki of Ice and Fire refuses scripted requests: its pages are read
+    // from the Firecrawl cache (#1009) by a reader that keeps no revision
+    // ids, so they cannot be pinned, and stay URLs, with why.
     unpinnable: 'awoiaf.westeros.org',
     // The show's wiki for the show's cards, the two book wikis for the
     // books' (#1477).

@@ -6,11 +6,13 @@
 
 import type {
   CharacterView,
+  ChronicleEntry,
   CoveredRecord,
   DocumentHead,
   PageUnit,
   RecordView,
   Slot,
+  StorySubject,
 } from '~/lib/view/records'
 
 /**
@@ -31,9 +33,14 @@ export interface ArcTileView extends RecordView {
   span?: ArcSpan
 }
 
-/** An open arc as its page draws it: the tile, its saga and the sentence. */
+/**
+ * An open arc as its page draws it: the tile, its saga and the sentence.
+ * `saga` is `null` for a saga that holds the arc alone under its own name
+ * (each of Hunter x Hunter's, and One Piece's Wano), as an index title is
+ * (#2001).
+ */
 export interface ArcView extends ArcTileView {
-  saga: string
+  saga: null | string
   summary: string
 }
 
@@ -76,22 +83,47 @@ export interface ArcBands {
   covered: CoveredRecord[]
   /** The characters whose first appearance lies in the arc's stretch. */
   debuts: CharacterView[]
-  /** The places filed under the arc. */
+  /** The places filed under the arc; a season's, those first seen in it. */
   places: RecordView[]
   /**
    * The devil fruits (One Piece) or Nen abilities (Hunter x Hunter) first
    * named or shown in the stretch; none for a series that files neither.
    */
   powers: RecordView[]
+  /** The chronicle stories told in the stretch, up to the bookmark (#1999). */
+  stories: ArcStories
+  /**
+   * Drawn with no bookmark at the end of the demo, past the arc's own first
+   * appearance where its header stands (#2043): the banner says how far.
+   */
+  demo?: true
 }
 
 /**
- * An arc's own page: the record, or its handle under fog. The bands only
- * with an open arc: a covered page has none, and "Show anyway" lifts the
- * header alone.
+ * One story told in an arc: a chronicle entry, and every character whose
+ * chronicle tells it. A story several chronicles file at the same gate under
+ * the same English title is one event, sent once with all of them.
+ */
+export interface ArcStory extends ChronicleEntry {
+  subjects: StorySubject[]
+}
+
+/**
+ * The stories told in an open arc that the reader has reached, in story
+ * order: the first few whole, and how many more the reader's button asks for
+ * (`loadArcStories`). Only reached stories are counted: a story past the
+ * bookmark is in neither, so this is no count of fog.
+ */
+export interface ArcStories {
+  entries: ArcStory[]
+  rest: number
+}
+
+/**
+ * An arc's own page: the record, or its handle under fog. Its bands are sent
+ * apart (`loadArcBands`, #2043).
  */
 export interface ArcDetail extends PageUnit {
-  bands?: ArcBands
   slot: Slot<ArcView>
 }
 

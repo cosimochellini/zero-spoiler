@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
 import { HUNTER_X_HUNTER_ARCHIVE as ARCHIVE } from '~/data/series/hunter-x-hunter/archive'
+import type { Unit } from '~/test/gates'
 
 import { readerFor } from './reader.server'
 
-type Unit = 'chapter' | 'episode'
 type Pin = [episode: number, chapter: number, value: string, source?: Unit]
 type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 

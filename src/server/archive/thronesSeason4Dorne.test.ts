@@ -2,8 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import { REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
-import { recordIn } from '~/test/gates'
+import { bookmarkAt, recordIn, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -59,7 +58,6 @@ const STEPS: {
   },
 ]
 
-type Unit = 'chapter' | 'episode'
 const UNITS: Unit[] = ['episode', 'chapter']
 
 /** The fourth stage's episodes and site chapters (#1739). */
@@ -67,12 +65,6 @@ const FIRST_EPISODE = 31
 const LAST_EPISODE = 40
 const FIRST_CHAPTER = 197
 const LAST_CHAPTER = 225
-
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
 
 describe.each(
   STEPS.flatMap((step) =>
@@ -84,7 +76,7 @@ describe.each(
   const { id, episode, chapter, unit, locale } = step
   // A page names a step's text as a whole string of its own.
   const shown = (count: number): boolean => {
-    const view: Reader = readerFor(archive, at(unit, count), locale)
+    const view: Reader = readerFor(archive, bookmarkAt(unit, count), locale)
     return JSON.stringify(characterPage(id, view) ?? null).includes(
       JSON.stringify(step[locale]),
     )
@@ -102,7 +94,7 @@ describe('the steps the books tell past the stage', () => {
   it.each(STEPS.filter(({ chapter }) => chapter > LAST_CHAPTER))(
     'keeps “$en” from a reader at the stage’s last chapter',
     ({ id, en }) => {
-      const view = readerFor(archive, at('chapter', LAST_CHAPTER), 'en')
+      const view = readerFor(archive, bookmarkAt('chapter', LAST_CHAPTER), 'en')
 
       expect(JSON.stringify(characterPage(id, view) ?? null)).not.toContain(
         JSON.stringify(en),

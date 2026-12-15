@@ -59,13 +59,16 @@ export function archiveIn(
   return copy
 }
 
-/** Builds one copy; `archiveIn` keeps it. */
-function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
-  const has = (gated: Gated): boolean => toldIn(gated, source)
-  // A record the anime names otherwise goes by that name in an episode
-  // reader's copy, and by its own in any other; no copy carries the other
-  // name, so a chapter reader's payload never holds the anime's.
-  const named = (entity: Entity): Entity => {
+/**
+ * A record as a copy names it. One the anime names otherwise goes by that
+ * name in an episode reader's copy, and by its own in any other; no copy
+ * carries the other name, so a chapter reader's payload never holds the
+ * anime's. Every field of a copy that hands out a record names it so, a
+ * story's subject and a place's native too, so no page resolves a name by
+ * hand (#2048).
+ */
+function namedIn(source: null | Source): (entity: Entity) => Entity {
+  return (entity) => {
     const { episodeName, ...own } = entity
     if (episodeName === undefined) {
       return entity
@@ -73,6 +76,12 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
 
     return source === 'episode' ? { ...own, name: episodeName.name } : own
   }
+}
+
+/** Builds one copy; `archiveIn` keeps it. */
+function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
+  const has = (gated: Gated): boolean => toldIn(gated, source)
+  const named = namedIn(source)
   const kept = (entities: Entity[]): Entity[] => {
     const result: Entity[] = []
     for (const entity of entities) {
@@ -84,6 +93,7 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
   }
   const found = (entity: Entity | undefined): Entity | undefined =>
     entity !== undefined && has(entity) ? named(entity) : undefined
+  const shelves = shelvedIn(archive.bookSections, { has, named, project: kept })
 
   return {
     ...archive,
@@ -98,15 +108,24 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
     // Reordered introductions can belong to a different arc in the manga.
     bookSections:
       source === 'chapter' ?
-        chapterShelves(
-          shelvedIn(archive.bookSections, has, kept),
-          kept(archive.arcs),
-        )
-      : shelvedIn(archive.bookSections, has, kept),
+        chapterShelves(shelves, kept(archive.arcs))
+      : shelves,
     sagas: archive.sagas.map((saga) => ({
       ...saga,
       entries: kept(saga.entries),
     })),
+    // The seasons' pages are the show's: the books get none (#2002).
+    ...(archive.seasonPages !== undefined
+      && source === 'chapter' && { seasonPages: [] }),
+    stories: relinked(archive.stories, (filed) => {
+      const character = found(filed.character)
+      return character === undefined ? undefined : { ...filed, character }
+    }),
+    timelines: relinked(archive.timelines, (owned) => {
+      const owner = found(owned.owner)
+      return owner === undefined ? undefined : { ...owned, owner }
+    }),
+    nativesOf: (id) => toldOf(archive.nativesOf(id), has, named),
     getCharacter: (id) => found(archive.getCharacter(id)),
     getEntity: (id) => found(archive.getEntity(id)),
     getFruit: (id) => found(archive.getFruit(id)),
@@ -121,21 +140,44 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
 }
 
 /**
- * A record's users (a fruit's eaters, an ability's users) as a copy tells
- * them: those its source has, each by the name the copy gives them.
+ * What carries a record (a story, a timeline), each with the record as the
+ * copy gives it (`link`), less those whose record the copy does not have.
  */
-function toldOf(
-  users: Eater[],
+function relinked<T>(items: T[], link: (item: T) => T | undefined): T[] {
+  const result: T[] = []
+  for (const item of items) {
+    const linked = link(item)
+    if (linked !== undefined) {
+      result.push(linked)
+    }
+  }
+  return result
+}
+
+/**
+ * A record's users (a fruit's eaters, an ability's users, a place's natives)
+ * as a copy tells them: those its source has, each by the name the copy gives
+ * them.
+ */
+function toldOf<T extends Eater>(
+  users: T[],
   has: (gated: Gated) => boolean,
   named: (entity: Entity) => Entity,
-): Eater[] {
-  const told: Eater[] = []
+): T[] {
+  const told: T[] = []
   for (const user of users) {
     if (has(user.gate)) {
       told.push({ ...user, entity: named(user.entity) })
     }
   }
   return told
+}
+
+/** How a copy keeps, names and projects the records on its shelves. */
+interface Shelving {
+  has: (entity: Entity) => boolean
+  named: (entity: Entity) => Entity
+  project: (entities: Entity[]) => Entity[]
 }
 
 /**
@@ -149,15 +191,14 @@ function toldOf(
  */
 function shelvedIn(
   sections: BookSection[],
-  has: (entity: Entity) => boolean,
-  project: (entities: Entity[]) => Entity[],
+  { has, named, project }: Shelving,
 ): BookSection[] {
   const shelves: BookSection[] = []
   for (const { arc, characters } of sections) {
     const kept = project(characters)
     const last = shelves.at(-1)
     if (has(arc)) {
-      shelves.push({ arc, characters: kept })
+      shelves.push({ arc: named(arc), characters: kept })
     } else if (last !== undefined) {
       last.characters.push(...kept)
     } else if (kept.length > 0) {

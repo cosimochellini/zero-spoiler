@@ -2,11 +2,7 @@ import type { Eater } from '~/data/features'
 import type { Entity } from '~/data/types'
 import { FACTION_LABELS } from '~/i18n/dictionaries/one-piece/factions'
 import type { Locale } from '~/i18n/locales'
-import {
-  absoluteEpisodeOf,
-  type Bookmark,
-  serialiseBookmark,
-} from '~/lib/progress/episode'
+import { type Bookmark, serialiseBookmark } from '~/lib/progress/episode'
 import type {
   FruitAlbumView,
   FruitPlateCount,
@@ -29,7 +25,7 @@ import type {
 import { handleOf } from './handle.server'
 import { printedFaction } from './printed.server'
 import { characterOf, deferredOf, fruitOf, specimenOf } from './project.server'
-import type { Reader } from './reader.server'
+import { bookmarkPosition, type Reader } from './reader.server'
 import { type SagaStart, sagaStarts } from './sagaLabels.server'
 
 /**
@@ -95,13 +91,6 @@ export function openUsersOf(users: Eater[], r: Reader): Entity[] {
   return users.flatMap((user) => (r.sees(gatedOf(user)) ? [user.entity] : []))
 }
 
-/** Where a bookmark stands in its own unit: the chapter, or the episode. */
-function positionOf(bookmark: NonNullable<Bookmark>, r: Reader): null | number {
-  return bookmark.mode === 'chapter' ?
-      bookmark.chapter
-    : absoluteEpisodeOf(bookmark, r.archive.series)
-}
-
 /**
  * How many of `starts`, the sagas in the reader's unit in route order, the
  * reader has reached: those that open by the bookmark. With no bookmark the
@@ -116,7 +105,7 @@ function sagasReached(
   r: Reader,
 ): null | number {
   if (bookmark !== null) {
-    const at = positionOf(bookmark, r)
+    const at = bookmarkPosition(r)
     return at === null ? null : (
         starts.filter((start) => start.from <= at).length
       )
@@ -160,7 +149,7 @@ function marqueeFruitOf(
  * whole; the rest of the rail's come by id as it scrolls.
  */
 function marqueeOf(bookmark: Bookmark, r: Reader): FruitMarqueeView | null {
-  const starts = sagaStarts(r.mode === 'chapter' ? 'chapter' : 'episode', r)
+  const starts = sagaStarts(r.unit, r)
   const group = (sagasReached(bookmark, starts, r) ?? 0) - 1
   const saga = starts[group]
   const open = r.order(r.archive.fruits).filter((fruit) => r.sees(fruit))
@@ -204,7 +193,7 @@ function sagasOf(
   bookmark: Bookmark,
   r: Reader,
 ): Pick<FruitAlbumView, 'later' | 'sagas'> {
-  const starts = sagaStarts(r.mode === 'chapter' ? 'chapter' : 'episode', r)
+  const starts = sagaStarts(r.unit, r)
   const reached = sagasReached(bookmark, starts, r)
   if (reached === null) {
     return { later: [], sagas: [] }

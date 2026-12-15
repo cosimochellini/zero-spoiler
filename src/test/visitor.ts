@@ -1,7 +1,8 @@
 import type { SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
+import type { Gated } from '~/lib/progress/spoiler'
 import type { Payload } from '~/server/archive/payloads.server'
-import { ownBookmark, pointOf } from '~/server/archive/reader.server'
+import { bandOf, ownBookmark, pointOf } from '~/server/archive/reader.server'
 
 /** One ask of a payload: the bookmark, the key and the payload's sweep rule. */
 export interface HeldToOptions {
@@ -17,27 +18,72 @@ export interface HeldToOptions {
  * its chapter, has not reached; a record page of one source only, nothing
  * a reader of that source at its own threshold has not (#1431); any other
  * page, nothing the bookmark itself has not. The point is `pageReader`'s own
- * (`pointOf`).
+ * (`pointOf`): a record's own lists (`band`, #2043) are held to the demo's
+ * end once the demo has reached the record, else to the record's (`bandOf`).
  */
 export function heldTo(
   archive: SeriesArchive,
-  { bookmark, key, payload }: HeldToOptions,
+  options: HeldToOptions,
 ): Bookmark[] {
-  if (!sweptInFull(payload, bookmark)) {
-    return [bookmark]
-  }
-  const point = pointOf(archive, payload.drawnAt === 'record' ? key : undefined)
+  const point = pointDrawnAt(archive, options)
 
   if (point?.source !== undefined) {
     return [ownBookmark(point, point.source)]
   }
 
   return point === undefined ?
-      [bookmark]
+      [options.bookmark]
     : [
         { mode: 'episode', episode: point.revealedAtEpisode },
         { mode: 'chapter', chapter: point.revealedAtChapter },
       ]
+}
+
+/**
+ * The bookmark whose copy (`~/data/source`) draws a payload asked for at this
+ * one: the bookmark itself, but a one-source record's page drawn with no
+ * bookmark is drawn from that source's copy (`pageReader`), so from the
+ * bookmark `heldTo` holds it to. The leak check names records by it
+ * (`LeakOptions.drawnFor`).
+ */
+export function drawnFor(
+  archive: SeriesArchive,
+  options: HeldToOptions,
+): Bookmark {
+  const point = pointDrawnAt(archive, options)
+
+  return point?.source === undefined ?
+      options.bookmark
+    : ownBookmark(point, point.source)
+}
+
+/** The point a payload is drawn at with no bookmark, if it is one. */
+function pointDrawnAt(
+  archive: SeriesArchive,
+  { bookmark, key, payload }: HeldToOptions,
+): Gated | undefined {
+  return sweptInFull(payload, bookmark) ?
+      pointOf(archive, drawnId(archive, payload.drawnAt, key))
+    : undefined
+}
+
+/** The record a payload is drawn at with no bookmark: none for a list. */
+function drawnId(
+  archive: SeriesArchive,
+  drawnAt: Payload['drawnAt'],
+  key: string,
+): string | undefined {
+  switch (drawnAt) {
+    case 'band': {
+      return bandOf(archive, key)
+    }
+    case 'record': {
+      return key
+    }
+    default: {
+      return undefined
+    }
+  }
 }
 
 /**

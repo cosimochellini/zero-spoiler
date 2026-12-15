@@ -1,21 +1,30 @@
+import { byNumber, byValue } from 'sort-es'
+
 import { arcTableOf, type PagedArc } from '~/data/arcs'
-import type { Entity } from '~/data/types'
-import type { Source } from '~/lib/progress/spoiler'
+import type { Entity, FiledStory, SeriesArchive } from '~/data/types'
 import type {
   ArcBands,
   ArcIndexView,
   ArcPage,
   ArcSagaView,
+  ArcStory,
   ArcTileView,
   ArcView,
 } from '~/lib/view/arcs'
 import type { RecordView } from '~/lib/view/records'
 
-import { debutsIn, firstIn } from './debut.server'
-import { entityForHandle } from './handle.server'
-import { headFor, type HeadKeys } from './head.server'
+import { characterName, CHRONICLE_OPEN, segmentsOf } from './chronicle.server'
+import { debutsIn, firstIn, inSpan } from './debut.server'
+import { handleOf } from './handle.server'
+import type { HeadKeys } from './head.server'
 import { characterOf, deferredOf, recordOf } from './project.server'
-import { pageUnit, type Reader } from './reader.server'
+import {
+  bookmarkPosition,
+  demoPoint,
+  reachedByDemo,
+  type Reader,
+} from './reader.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 
 /**
  * What the arcs' index and an arc's own page are allowed to know (#1997).
@@ -45,11 +54,6 @@ const ARC_HEAD: HeadKeys = {
   pageTitle: 'arc.pageTitle',
 }
 
-/** The unit a reader's spans are counted in: a season reader's is episodes. */
-function unitOf(r: Reader): Source {
-  return r.mode === 'chapter' ? 'chapter' : 'episode'
-}
-
 /** The paged arc behind an entity the table gave, which it always has. */
 function pagedOf(entity: Entity, r: Reader): PagedArc {
   const paged = arcTableOf(r.archive).byId.get(entity.id)
@@ -61,7 +65,7 @@ function pagedOf(entity: Entity, r: Reader): PagedArc {
 
 /** An open arc's tile: the record and its span in the reader's unit. */
 function tileOf(paged: PagedArc, r: Reader): ArcTileView {
-  const span = paged.stretch[unitOf(r)]
+  const span = paged.stretch[r.unit]
   return { ...recordOf(paged.arc, r), ...(span !== undefined && { span }) }
 }
 
@@ -69,7 +73,7 @@ function tileOf(paged: PagedArc, r: Reader): ArcTileView {
 function arcViewOf(paged: PagedArc, r: Reader): ArcView {
   return {
     ...tileOf(paged, r),
-    saga: paged.saga.name[r.locale],
+    saga: titleOf(paged, r),
     summary: paged.arc.summary[r.locale],
   }
 }
@@ -79,14 +83,19 @@ function arcViewOf(paged: PagedArc, r: Reader): ArcView {
  * every covered arc in one list. A saga is named only once one of its arcs
  * is open, and not at all when it holds a single arc under its own name.
  * Past the first few tiles the drawings are left for the page to ask for.
+ * `undefined` for a reader with no arc at all, a book reader of Game of
+ * Thrones, whose seasons are the show's (#2002): the route's 404.
  */
-export function arcIndex(r: Reader): ArcIndexView {
+export function arcIndex(r: Reader): ArcIndexView | undefined {
   const { arcs } = arcTableOf(r.archive)
+  if (arcs.length === 0) {
+    return undefined
+  }
   const { covered, open, total } = r.split(
     arcs.map(({ arc }) => arc),
     (arc) => pagedOf(arc, r),
   )
-  const current = r.bookmark === null ? undefined : open.at(-1)?.arc.id
+  const current = currentOf(open.at(-1), r)
 
   return {
     covered,
@@ -94,6 +103,21 @@ export function arcIndex(r: Reader): ArcIndexView {
     filed: total,
     sagas: sagasOf(open, r),
   }
+}
+
+/**
+ * The arc the bookmark stands in: the last open one, unless the bookmark is
+ * past its end. A Game of Thrones reader in seasons 7 or 8, which have no
+ * page, stands in none; an arc open to the end of the story holds anyone
+ * past its start.
+ */
+function currentOf(last: PagedArc | undefined, r: Reader): string | undefined {
+  const here = bookmarkPosition(r)
+  if (here === null || last === undefined) {
+    return undefined
+  }
+  const span = last.stretch[r.unit]
+  return span === undefined || inSpan(span, here) ? last.arc.id : undefined
 }
 
 /**
@@ -126,33 +150,72 @@ function titleOf(paged: PagedArc, r: Reader): null | string {
 /**
  * An arc's page, or `undefined` for an id that is no arc with a page: the
  * route turns that into its 404. The head keeps the site's card: arcs have
- * no social pictures yet (#2038).
+ * no social pictures yet (#2038). Its bands come apart (`arcBands`): with no
+ * bookmark they are drawn at another point than the header (#2043).
  */
 export function arcPage(id: string, r: Reader): ArcPage | undefined {
-  const paged = arcTableOf(r.archive).byId.get(id)
-  if (paged === undefined) {
+  const page = arcRecord(id, r)
+  if (page === undefined) {
     return undefined
   }
-  const { description, title } = headFor(paged.arc, ARC_HEAD, r)
+  const { head, detail } = recordPage(page, r)
 
-  const slot = r.slot(paged.arc, () => arcViewOf(paged, r))
+  return { head: { description: head.description, title: head.title }, detail }
+}
 
-  return {
-    head: { description, title },
-    detail: {
-      ...pageUnit(r),
-      slot,
-      ...(slot.open && { bands: bandsOf(paged, r) }),
-    },
+/**
+ * An arc's page as its loader describes it, which its lift draws too
+ * (`./peek.server`), or `undefined` for an id that is no arc with a page.
+ */
+export function arcRecord(
+  id: string,
+  r: Reader,
+): RecordPageOptions<'arc', ArcView, object> | undefined {
+  const paged = arcTableOf(r.archive).byId.get(id)
+  return paged === undefined ? undefined : (
+      {
+        kind: 'arc',
+        entity: paged.arc,
+        head: ARC_HEAD,
+        slot: () => arcViewOf(paged, r),
+        open: () => ({}),
+      }
+    )
+}
+
+/**
+ * An open arc's bands, or `undefined` for an id that is no arc with a page
+ * or an arc the reader has not reached: a covered page has none, and "Show
+ * anyway" lifts the header alone.
+ *
+ * Drawn for their own reader (`reads: 'band'`), which with a bookmark is the
+ * page's. With none it stands at the demo's end once the demo has reached the
+ * arc, so a visitor meets what first appears in it up to there, and the
+ * bands say so (`demo`) for the banner; past the demo, at the arc's own first
+ * appearance, as the header (owner, 2026-12-13, #2043). Either way the reader
+ * sees the arc. `demo` asks the reader itself whether it stands at the demo's
+ * end, so a reader drawn at the arc's own point never claims it.
+ */
+export function arcBands(id: string, r: Reader): ArcBands | undefined {
+  const paged = arcTableOf(r.archive).byId.get(id)
+  if (paged === undefined || !r.sees(paged.arc)) {
+    return undefined
   }
+  const { series } = r.archive
+  const demo =
+    r.bookmark === null
+    && reachedByDemo(paged.arc, series)
+    && r.sees(demoPoint(series))
+
+  return { ...bandsOf(paged, r), ...(demo && { demo }) }
 }
 
 /**
  * What first appears in an open arc (#1998), as the reader stands: the
  * characters whose first appearance lies in its stretch (`debutsIn`, the
- * query a record page's debut asks too), the places filed under it, and
- * the fruits or abilities first named or shown in the stretch, all counted
- * in the reader's unit. Each list is split at the bookmark and the covered
+ * query a record page's debut asks too), the places filed under it (a
+ * season's: those first seen in it, #2002), and the fruits or abilities
+ * first named or shown in the stretch, all counted in the reader's unit. Each list is split at the bookmark and the covered
  * entries of all three go to one fog block, in the reader's order. An arc
  * with no stretch in the reader's unit lists no debut and no power.
  *
@@ -165,23 +228,20 @@ export function arcPage(id: string, r: Reader): ArcPage | undefined {
  * report (#1887) ever names this page.
  */
 function bandsOf(paged: PagedArc, r: Reader): ArcBands {
-  const span = paged.stretch[unitOf(r)]
+  const span = paged.stretch[r.unit]
   const debuts = r.split(
     span === undefined ? [] : debutsIn(span, r),
     characterOf,
   )
-  const places = r.split(
-    r.archive.places.filter(
-      (place) => r.archive.placeDossierOf(place)?.arc === paged.arc.id,
-    ),
-    recordOf,
-  )
+  const places = r.split(placesIn(paged, r), recordOf)
   const powers = r.split(
     span === undefined ?
       []
     : firstIn(span, [...r.archive.fruits, ...r.archive.abilities], r),
     recordOf,
   )
+
+  const stories = eventsIn(paged, r)
 
   return {
     covered: [...debuts.covered, ...places.covered, ...powers.covered].toSorted(
@@ -190,7 +250,117 @@ function bandsOf(paged: PagedArc, r: Reader): ArcBands {
     debuts: inlineFirst(debuts.open, INLINE_DEBUTS),
     places: inlineFirst(places.open, INLINE_BAND),
     powers: inlineFirst(powers.open, INLINE_BAND),
+    stories: {
+      entries: stories
+        .slice(0, CHRONICLE_OPEN)
+        .map((event) => arcStoryOf(event, r)),
+      rest: Math.max(0, stories.length - CHRONICLE_OPEN),
+    },
   }
+}
+
+/**
+ * The places of an arc: those filed under it, or a season's, whose series
+ * files places under no arc, those first seen in it (#2002).
+ */
+function placesIn(paged: PagedArc, r: Reader): Entity[] {
+  if (paged.season !== true) {
+    return r.archive.places.filter(
+      (place) => r.archive.placeDossierOf(place)?.arc === paged.arc.id,
+    )
+  }
+  const span = paged.stretch[r.unit]
+  return span === undefined ? [] : firstIn(span, r.archive.places, r)
+}
+
+/** One event told in an arc: the story shown, and whose chronicles tell it. */
+export interface ArcEvent {
+  subjects: Entity[]
+  told: FiledStory
+}
+
+/**
+ * The stories told in an arc's stretch that the reader has reached (#1999),
+ * in story order (the reader's unit, ties in the archive's order), each
+ * event once. A story's date is its gate, the later of its own and its
+ * subject's, so it opens here no sooner than on the character's page.
+ *
+ * Stories several chronicles file at the same gate under the same English
+ * title are one event (owner, #1999): the first in the archive's order is
+ * shown, with every subject. The English title, so both locales merge the
+ * same stories; the whole gate, so an event opens all at once. Covered
+ * stories are left out, count and all, as on a character's page.
+ *
+ * ponytail: the copy's stories are filtered afresh on every request, under
+ * 0.1 ms for the largest copy; only the stories sent are cut into links. A
+ * per-copy table of each arc's events is the upgrade if a killed-request
+ * report (#1887) names the page. Two tellings of one scene under different
+ * titles stay apart until stories carry an explicit shared key.
+ */
+function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
+  const span = paged.stretch[r.unit]
+  if (span === undefined) {
+    return []
+  }
+  const told = r.archive.stories.filter(
+    ({ gate }) => r.sees(gate) && inSpan(span, r.threshold(gate)),
+  )
+  return eventsOf(told).toSorted(
+    byValue(({ told: first }) => r.threshold(first.gate), byNumber()),
+  )
+}
+
+/**
+ * Stories gathered into events, in the order given: one per gate (source
+ * included) and English title, shown as the first one filed. Exported for
+ * its test.
+ */
+export function eventsOf(stories: FiledStory[]): ArcEvent[] {
+  const events: ArcEvent[] = []
+  const byKey = new Map<string, ArcEvent>()
+  for (const filed of stories) {
+    const { revealedAtChapter, revealedAtEpisode, source } = filed.gate
+    const key = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${filed.story.title.en}`
+    const event = byKey.get(key)
+    if (event === undefined) {
+      const first = { subjects: [filed.character], told: filed }
+      byKey.set(key, first)
+      events.push(first)
+    } else {
+      event.subjects.push(filed.character)
+    }
+  }
+  return events
+}
+
+/**
+ * An event as the page prints it, in the reader's language, its markers
+ * resolved as a character's chronicle resolves them. Its subjects come from
+ * the reader's copy, which already names them as the reader's medium does
+ * (`~/data/source`).
+ */
+function arcStoryOf({ subjects, told }: ArcEvent, r: Reader): ArcStory {
+  return {
+    ...told.gate,
+    title: told.story.title[r.locale],
+    body: segmentsOf(told.story.body[r.locale], characterName(r)),
+    subjects: subjects.map(({ id, name }) => ({ id, name: name[r.locale] })),
+  }
+}
+
+/**
+ * The reached stories of an open arc its page left for the reader's button,
+ * cut at the same bookmark. None for an id that is no arc with a page, or an
+ * arc the reader has not reached: its page sends no stories either.
+ */
+export function arcStoriesRest(id: string, r: Reader): ArcStory[] {
+  const paged = arcTableOf(r.archive).byId.get(id)
+
+  return paged === undefined || !r.sees(paged.arc) ?
+      []
+    : eventsIn(paged, r)
+        .slice(CHRONICLE_OPEN)
+        .map((event) => arcStoryOf(event, r))
 }
 
 /** A band's tiles, the drawings past the first few left for the page to ask for. */
@@ -199,12 +369,16 @@ function inlineFirst<T extends RecordView>(open: T[], inline: number): T[] {
 }
 
 /**
- * An arc, as its page draws it, lifted from under the fog by hand. A handle
- * that stands for anything else answers nothing.
+ * Every id a page can leave a drawing behind for, for the sweep: the
+ * records', then the seasons' pages' (#2002).
  */
-export function peekArc(handle: string, r: Reader): ArcView | undefined {
-  const entity = entityForHandle(handle, r.archive)
-  const paged =
-    entity === undefined ? undefined : arcTableOf(r.archive).byId.get(entity.id)
-  return paged === undefined ? undefined : arcViewOf(paged, r)
+export function drawnIds(archive: SeriesArchive): string[] {
+  return [...archive.entities, ...(archive.seasonPages ?? [])].map(
+    ({ id }) => id,
+  )
+}
+
+/** Every handle an arc page can be asked to lift, for the sweep. */
+export function arcHandles(archive: SeriesArchive): string[] {
+  return drawnIds(archive).map((id) => handleOf(id, archive))
 }

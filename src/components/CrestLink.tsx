@@ -20,10 +20,11 @@ import {
   text,
 } from '~/styles/tokens.stylex'
 
-export interface FruitEaterProps {
-  eater: EaterView
+export interface CrestLinkProps {
   highlight: [number, number] | null
   more: number
+  /** The character: a fruit's eater, an ability's user. */
+  person: EaterView
   /** The count of the others, said in full: "and 2 more characters…". */
   said: string
 }
@@ -39,21 +40,21 @@ export interface FruitEaterProps {
  * 1.5 KB of markup, and sixty of them would undo what deferring the strokes
  * saves.
  */
-export function FruitEater({
-  eater,
+export function CrestLink({
+  person,
   highlight,
   more,
   said,
-}: FruitEaterProps): ReactElement {
+}: CrestLinkProps): ReactElement {
   const { locale } = useLocale()
   const { series } = useSeriesParams()
-  const { ref, strokes } = useDrawing(eater.id, eater.visual)
-  const drawn = eater.visual.deferred !== true || strokes.length > 0
+  const { ref, strokes } = useDrawing(person.id, person.visual)
+  const drawn = person.visual.deferred !== true || strokes.length > 0
 
   return (
     <div {...stylex.props(styles.eaters)}>
       <Link
-        params={{ series, locale, id: eater.id }}
+        params={{ series, locale, id: person.id }}
         to="/$series/$locale/characters/$id"
         {...stylex.props(styles.eater)}
       >
@@ -62,13 +63,13 @@ export function FruitEater({
           {...stylex.props(styles.crest)}
         >
           {drawn ?
-            <CharacterCrest visual={{ ...eater.visual, strokes }} />
+            <CharacterCrest visual={{ ...person.visual, strokes }} />
           : null}
         </span>
         <span {...stylex.props(styles.eaterName)}>
           <Marked
             span={highlight}
-            text={eater.name}
+            text={person.name}
           />
         </span>
       </Link>

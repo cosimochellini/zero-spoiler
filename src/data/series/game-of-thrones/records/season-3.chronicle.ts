@@ -1,6 +1,6 @@
 import type { Story, Timeline } from '~/data/types'
 
-import { inBooks, onScreen } from './chronicle'
+import { inBooks, onScreen } from './media'
 
 /**
  * Season 3 and the first part of *A Storm of Swords*: the stories of the
