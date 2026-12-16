@@ -61,7 +61,8 @@
       "harald-karstark": "#1944",
       "barbrey-dustin": "#1944",
       "lyanna-mormont": "#1944",
-      "wylla-manderly": "#1944"
+      "wylla-manderly": "#1944",
+      "night-king": "#1944"
     },
     "deathDrawing": {
       "high-sparrow": "#1946",
@@ -69,7 +70,8 @@
       "lady-crane": "#1954",
       "patrek-of-kings-mountain": "#1948",
       "walda-frey": "#1950",
-      "harald-karstark": "#1950"
+      "harald-karstark": "#1950",
+      "three-eyed-crow": "#1952"
     },
     "leadsNamed": {
       "season-6:cersei-lannister": "#1944",
@@ -84,7 +86,9 @@
       "season-6:sansa-stark": "#1944",
       "season-6:ramsay-snow": "#1944",
       "season-6:lyanna-mormont": "#1944",
-      "season-6:barbrey-dustin": "#1944"
+      "season-6:barbrey-dustin": "#1944",
+      "season-6:bran-stark": "#1944",
+      "season-6:night-king": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",

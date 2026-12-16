@@ -15022,6 +15022,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728418",
       "contentSha256": "55a2f7da1c5c5febff7e460f5b951c2b4c164dcd0e04f704179a593919f152a7"
     },
+    "got-en-Arthur_Dayne-736442.json": {
+      "locale": "en",
+      "title": "Arthur Dayne",
+      "revision": 736442,
+      "revisionDate": "2026-05-29T04:37:21Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Arthur_Dayne",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=736442",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736442",
+      "contentSha256": "3b637c349262d4ed15a873ebf2e529b4a08684500002147d7b7e58b468bbe009"
+    },
     "got-en-Arya_Stark-735758.json": {
       "locale": "en",
       "title": "Arya Stark",
@@ -16122,6 +16132,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728135",
       "contentSha256": "d3ab2803fe316fe8a1bb875315669841510b5c689b2f7fb71579e26671fc0c83"
     },
+    "got-en-Gerold_Hightower-736477.json": {
+      "locale": "en",
+      "title": "Gerold Hightower",
+      "revision": 736477,
+      "revisionDate": "2026-05-29T04:45:47Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Gerold_Hightower",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=736477",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736477",
+      "contentSha256": "5bb9f324797c51cbf3360f5f6462d92cb1014097f9b65118e3254938a91e4fbc"
+    },
     "got-en-Ghita-728139.json": {
       "locale": "en",
       "title": "Ghita",
@@ -16591,6 +16611,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=732491",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=732491",
       "contentSha256": "43817d56ef1170b4803088cbbe10251b51a7e6cb875993464a2caf13b0c26692"
+    },
+    "got-en-Howland_Reed-736441.json": {
+      "locale": "en",
+      "title": "Howland Reed",
+      "revision": 736441,
+      "revisionDate": "2026-05-29T04:37:17Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Howland_Reed",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=736441",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736441",
+      "contentSha256": "e200d82bfe035da14731988df160234e3a62f238e85ef94c3d788e445ee21cef"
     },
     "got-en-Hugh_of_the_Vale-735948.json": {
       "locale": "en",
@@ -17231,6 +17261,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748950",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748950",
       "contentSha256": "4c1a8891ccdb9963a9699ec91969ce4fd6ed000d6bddab43c97cc86db0423db6"
+    },
+    "got-en-Lyanna_Stark-748777.json": {
+      "locale": "en",
+      "title": "Lyanna Stark",
+      "revision": 748777,
+      "revisionDate": "2026-09-17T18:38:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lyanna_Stark",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748777",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748777",
+      "contentSha256": "526331d236098ac15fa994bdf668784380a759a9736ac1ce7b75bfec901cfbfe"
     },
     "got-en-Lysa_Arryn-731301.json": {
       "locale": "en",
@@ -34821,6 +34861,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25729",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25729",
       "contentSha256": "58251f0fb72f01c6f59b56ad743339637e6519c065969516c89f5e82e2c10642"
+    },
+    "iaf-en-Varamyr-23483.json": {
+      "locale": "en",
+      "title": "Varamyr",
+      "revision": 23483,
+      "revisionDate": "2019-10-01T11:57:53Z",
+      "url": "https://iceandfire.fandom.com/wiki/Varamyr",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23483",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23483",
+      "contentSha256": "2234af24981c2bcfa7ba1b4f1c0598096b53a9ef08e37d19e994cf4f01300229"
     },
     "iaf-en-Vardis_Egen-25295.json": {
       "locale": "en",

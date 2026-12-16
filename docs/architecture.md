@@ -666,6 +666,11 @@ from Moat Cailin to Stannis's camp, Davos and Robett Glover at White Harbor,
 Lord Wyman, Asha's capture and Stannis's march. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-north.md`.
 
+Its group beyond the Wall (#1951) files the show's Night King, and steps Bran,
+Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
+inventory is
+`docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1078,15 +1083,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 456                                                                                     |
-| Characters             | 319                                                                                     |
+| Records                | 457                                                                                     |
+| Characters             | 320                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 462, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 463, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1571                                                                                    |
-| Affiliation steps      | 382                                                                                     |
-| Status steps           | 608                                                                                     |
+| Dated timelines        | 1575                                                                                    |
+| Affiliation steps      | 383                                                                                     |
+| Status steps           | 610                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

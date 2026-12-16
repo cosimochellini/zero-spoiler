@@ -18,6 +18,9 @@ export const THRONES_STAGE_6_TITLES = {
   'lyanna-mormont': characters('Lyanna Mormont'),
   'barbrey-dustin': characters('Barbrey Dustin'),
   'arnolf-karstark': characters('Arnolf Karstark'),
+  // #1951, beyond the Wall: the Italian dub's name, Italian Wikipedia's
+  // page of its own.
+  'night-king': 'Re della Notte',
 }
 
 /**

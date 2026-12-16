@@ -330,7 +330,10 @@
       "https://gameofthrones.fandom.com/wiki/The_Children",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
       "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
-      "https://iceandfire.fandom.com/wiki/Bran_I_-_A_Game_of_Thrones"
+      "https://iceandfire.fandom.com/wiki/Bran_I_-_A_Game_of_Thrones",
+      "https://gameofthrones.fandom.com/wiki/Home",
+      "https://gameofthrones.fandom.com/wiki/The_Door",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34"
     ],
     "unverified": [
       "Stages (#1285): the broken tower is his first drawing in both media (owner, 2026-11-15, overturning #854); the Three-Eyed Raven from episode 56 (Fandom infobox ref GOT606), the show's alone, ordered by chapter 344. Episodes not viewed; AWOIAF could not be read in this session (#1285).",
@@ -341,7 +344,8 @@
       "Chronicles (#1666): Italian “il Dono” (the Gift), “il Cuoco Ratto” (the Rat Cook) and “il Cavaliere dell’Albero che Ride” are assumed, not checked against the dub or the Mondadori edition. Bran II (site 168) is adapted by no season-3 episode; episode 24 only orders its book story.",
       "Stage 4 (#1752): status captured at 34 and alive at 35, the show's alone (the mutineers at Craster's Keep take Bran's party in \"Oathkeeper\" and he gets away in \"First of His Name\"); Bran I of A Dance with Dragons (chapter 276) only orders them. Role \"In the cave beneath the great weirwood, beyond the Wall\" at 40 / 285 (\"The Children\"; Bran II of A Dance with Dragons, past the book's stage, #852). Neither the episodes nor the books were viewed.",
       "Chronicles (#1776): the show stories (32 / 276, 34 / 276, 35 / 276, 40 / 285) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed; the book stories (30 / 200) rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords and its cached character pages, or the Ice and Fire Wiki’s; the chapters’ own text was not read.",
-      "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read."
+      "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
+      "Stage 6 (#1951): role \"Pupil of the greenseer in the cave beyond the Wall\" at 52 / 306, both media: in \"Home\" the old man shows him young Ned at Winterfell; in Bran III (Chapter 34) he sees his father through the heart tree; \"Home\" lists Bran III. Show-only roles, ordered at 344: \"Fleeing the cave with Meera Reed, beyond the Wall\" at 55 (\"The Door\") and \"The new Three-Eyed Raven, beyond the Wall\" at 56 (\"Blood of My Blood\", Benjen tells him he must now be the raven). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951)."
     ]
   },
   "rickon-stark": {
@@ -465,11 +469,13 @@
       "https://gameofthrones.fandom.com/wiki/You_Win_or_You_Die",
       "https://gameofthrones.fandom.com/wiki/Blood_of_My_Blood",
       "https://gameofthrones.fandom.com/wiki/Beyond_the_Wall_(episode)",
-      "https://iceandfire.fandom.com/wiki/Bran_IV_-_A_Game_of_Thrones"
+      "https://iceandfire.fandom.com/wiki/Bran_IV_-_A_Game_of_Thrones",
+      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter"
     ],
     "unverified": [
       "Role kept as 'Ranger'; both media call him First Ranger, but it is not checked that the title is given at the gate in each.",
-      "Stages (#1285): missing from episode 7, where his horse comes back without him (Fandom ref GOT107; the audit's episode 5 is wrong), and in the books from Bran IV (site 25), where Yoren tells Robb and Bran at supper that he has gone missing north of the Wall (Ice and Fire Wiki, Bran IV - A Game of Thrones; moved from Jon V, site 42, in #1361); back in episode 56 (Fandom ref GOT606) and dead in episode 66 (Fandom ref GOT706), both the show's alone, ordered by chapter 344. Episodes not viewed; AWOIAF could not be read in this session (#1285)."
+      "Stages (#1285): missing from episode 7, where his horse comes back without him (Fandom ref GOT107; the audit's episode 5 is wrong), and in the books from Bran IV (site 25), where Yoren tells Robb and Bran at supper that he has gone missing north of the Wall (Ice and Fire Wiki, Bran IV - A Game of Thrones; moved from Jon V, site 42, in #1361); back in episode 56 (Fandom ref GOT606) and dead in episode 66 (Fandom ref GOT706), both the show's alone, ordered by chapter 344. Episodes not viewed; AWOIAF could not be read in this session (#1285).",
+      "Stage 6 (#1951): show-only role \"Former ranger, saved by the children of the forest beyond the Wall\" at 56 (\"Blood of My Blood\": a White Walker stabbed him and the children kept him from turning). Chapter 344 only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951)."
     ]
   },
   "grey-wind": {
@@ -8476,7 +8482,11 @@
       "https://awoiaf.westeros.org/index.php/Coldhands",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_46",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_75"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_75",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
+      "https://iceandfire.fandom.com/wiki/Coldhands"
     ],
     "unverified": [
       "Book gate 200 (Bran IV): Jojen asks, \"This ... Coldhands?\", and Gilly answers that it was not his true name (A Wiki of Ice and Fire, Coldhands, quotes cited to Chapter 56). Samwell III (190), where he saves Sam and Gilly unnamed, is a floor. Neither the episodes nor the books were viewed.",
@@ -8485,7 +8495,8 @@
       "Affiliation \"No allegiance\": Sam says he dresses in black like a brother of the Watch, but no chapter in the stage says whom he serves.",
       "Italian: \"Manifredde\", the form the Italian Game of Thrones Wiki uses (Ollo Lophand); the Mondadori translation was not checked.",
       "Drawing (#1760): the great elk he rides, side on, with its antlers as the accent. At his gate Gilly says he brought her and Sam there on his elk (A Wiki of Ice and Fire, Coldhands, quote cited to Chapter 56); the Appearance section has him ride a great elk (Chapter 46). Only the animal is drawn: his black hands and his face, which A Dance with Dragons ties to his being dead, stay out. The elk's shape and antlers are drawn by eye. Books not viewed.",
-      "Chronicles (#1776): the book stories (30 / 200) rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords and its cached character pages, or the Ice and Fire Wiki’s; the chapters’ own text was not read."
+      "Chronicles (#1776): the book stories (30 / 200) rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords and its cached character pages, or the Ice and Fire Wiki’s; the chapters’ own text was not read.",
+      "Stage 6 (#1951): books-only role \"Guide to Bran Stark and his companions beyond the Wall\" at 276 (Bran I of A Dance with Dragons, Chapter 4); \"Oathkeeper\" (34), the first episode to list Bran I, only orders it. Books-only role \"Rider in black, left outside the cave beyond the Wall\" at 285 (Bran II, Chapter 13: the cave's wards keep him out when the others go in); \"Blood of My Blood\" (56), which lists Bran II, only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951)."
     ]
   },
   "cotter-pyke": {
@@ -8515,7 +8526,8 @@
       "https://gameofthrones.fandom.com/wiki/Three-Eyed_Raven",
       "https://gameofthrones.fandom.com/wiki/Leaf",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
-      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34"
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34",
+      "https://gameofthrones.fandom.com/wiki/The_Door"
     ],
     "unverified": [
       "Show gate 40 (\"The Children\"): the synopsis has Bran ask the old man in the roots whether he is the Three-Eyed Raven of his visions, and he says he is; reported, not quoted (owner check). The name is said earlier as the figure Bran and Jojen seek, but he is first seen in the flesh here; the dream figure of earlier seasons was left out by stages 1 to 3.",
@@ -8524,7 +8536,8 @@
       "His later identity, which both media tell after the stage, is not filed.",
       "Drawing (#1760): an empty seat woven of weirwood roots, which come down through the cave's roof and fork into the ground, with one pale root as the accent. The show's old man sits among the roots in \"The Children\" (40); the books bring Bran to him under the great weirwood (Chapters 13 and 34 synopses). Neither the old man nor any bird is drawn: the media name him differently, and his identity stays out of the drawing. An owner check is open on whether the seat reads as roots at 56 px. Episode and books not viewed.",
       "Drawing (#1779, owner ruling): the seat is now a throne of weirwood roots in 3/4 that reads as a seat, with its back, two arms and the front edge of the seat, the shadow under the seat hatched, the roots coming down into it from the cave's roof and the one pale root winding through it as the accent (Q2), because the hanging root loops did not read at 56 px and came close to a face. Still no figure and no bird. Drawn by eye; neither the episode nor the chapters were viewed.",
-      "Chronicles (#1776): the show stories (40 / 306) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed."
+      "Chronicles (#1776): the show stories (40 / 306) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed.",
+      "Stage 6 (#1951): show-only status deceased at 55 (\"The Door\": the Night King kills him in the cave while Bran shares a vision with him). The books leave him alive; chapter 344 only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951)."
     ]
   },
   "mag-the-mighty": {
@@ -9914,6 +9927,37 @@
       "Books only: the show has no Arnolf (the Game of Thrones Wiki's Harald Karstark page: Harald condenses him). \"Oathbreaker\" (episode 53) lists Reek I in its In the books section, so 53 only orders the record.",
       "Italian: the name is kept; the Mondadori form is not checked.",
       "Drawing: the placeholder bust (PERSON) until #1950 draws him."
+    ]
+  },
+  "night-king": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Night_King",
+      "https://gameofthrones.fandom.com/wiki/The_Door",
+      "https://gameofthrones.fandom.com/wiki/Blood_of_My_Blood",
+      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter",
+      "https://gameofthrones.fandom.com/wiki/Leaf"
+    ],
+    "unverified": [
+      "Show gate 55: the Game of Thrones Wiki's notes on \"The Door\" say the episode is the first to call him the Night King in on-screen dialogue; the line itself is not quoted. Lower points, unnamed on screen: \"Oathkeeper\" (34) and \"Hardhome\" (48). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951).",
+      "Show only: the books have no such character (their Night's King is a legend, never on the page). Chapter 344 only orders the record.",
+      "Italian: \"Re della Notte\", Italian Wikipedia's page of that name. Drawing: the shared placeholder bust until the drawing child (#1952).",
+      "Log (#1951 review round 1): it says the children turn a captive man into the first White Walker, not that the man is the Night King; the Game of Thrones Wiki says the episode leaves that unclear and only the \"Inside the Episode\" featurette states it."
+    ]
+  },
+  "leaf": {
+    "pending": true,
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/Leaf",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34",
+      "https://gameofthrones.fandom.com/wiki/Leaf",
+      "https://gameofthrones.fandom.com/wiki/Home",
+      "https://gameofthrones.fandom.com/wiki/The_Door"
+    ],
+    "unverified": [
+      "Pending in both media, not filed (#1951 review round 1). Books: in Bran III of A Dance with Dragons (site 306, Chapter 34) A Wiki of Ice and Fire's Leaf page says Meera calls her Leaf, since the children's true names are too long for a human tongue; the cached chapter synopsis says Bran names her. Both are reported, not a quoted line, so the naming signal is not met; Bran II (285) shows her unnamed. If a quoted line in Bran III says the name, she is filed there. Neither the episodes nor the books were viewed (#1951).",
+      "Show: she appears in \"The Children\" (40) and in \"Home\" (52) to \"The Door\" (55), but no page read has the name said aloud; the Game of Thrones Wiki calls it a name Bran gives her. Pending.",
+      "Italian, if filed: \"Foglia\", not checked against the Mondadori edition."
     ]
   }
 }

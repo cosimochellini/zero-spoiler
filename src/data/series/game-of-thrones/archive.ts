@@ -202,6 +202,10 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'ramsay-snow',
     'lyanna-mormont',
     'barbrey-dustin',
+    // Beyond the Wall (#1951): the boy who learns the greenseer's sight,
+    // and the leader of the dead who comes for him.
+    'bran-stark',
+    'night-king',
   ],
 }
 
