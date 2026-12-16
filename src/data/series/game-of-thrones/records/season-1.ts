@@ -5780,6 +5780,21 @@ export const season1: ThronesSaga = {
           source: 'chapter',
           value: { it: 'Lord di Stokeworth', en: 'Lord of Stokeworth' },
         },
+        // Stage 6 (#1959), the show's alone: he sails home from Dorne with
+        // Jaime in "Mother's Mercy" (episode 50), and the ship reaches King's
+        // Landing in "The Red Woman" (51), where he is not seen; in "Blood of
+        // My Blood" (56) Jaime means to send him for hired killers (Game of
+        // Thrones Wiki, the three episodes). No chapter tells it, so 344
+        // orders it.
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere tornato da Dorne, al servizio di Jaime',
+            en: 'Knight back from Dorne, in Jaime’s service',
+          },
+        },
         // Stage 6 (#1959), the show's alone: he rides with Jaime to Riverrun in
         // "The Broken Man" (episode 57), and is still beside him at the Twins
         // and on the return to King's Landing in "The Winds of Winter" (60)

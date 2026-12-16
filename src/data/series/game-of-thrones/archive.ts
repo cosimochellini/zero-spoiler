@@ -216,7 +216,7 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'quentyn-martell',
     // The Riverlands and the Iron Islands (#1959): the commander sent to
     // retake Riverrun, the uncle who holds it, the daughter who claims her
-    // father's throne, and the brother who claims it against her.
+    // father's throne, and her uncle, who claims it against her.
     'jaime-lannister',
     'brynden-tully',
     'asha-greyjoy',

@@ -51,8 +51,9 @@ Steps in the module that first filed each, as episode / site chapter.
   - Jaime Lannister (`season-1.ts`): roles at 57 / 259 (at the head of the
     siege), 58 / 270 (after the surrender) and 60 / 344 (back in King's
     Landing). His step at 56 is #1983's, and the new ones go on from it.
-  - Bronn (`season-1.ts`): role at 57 / 259, riding with Jaime and the army. It
-    holds through 60.
+  - Bronn (`season-1.ts`): roles at 51 / 344, back from Dorne in Jaime's
+    service, and 57 / 259, riding with Jaime and the army. The second holds
+    through 60.
   - Brienne of Tarth (`season-2.ts`): role at 58 / 344, leaving Riverrun without
     the Tullys. Podrick's role, "Travelling with Brienne of Tarth", still holds.
   - Brynden Tully (`season-1.ts`): roles at 55 / 344 (has retaken Riverrun, as

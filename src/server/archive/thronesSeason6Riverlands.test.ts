@@ -99,6 +99,14 @@ const STEPS: (Text & {
   },
   {
     id: 'bronn',
+    en: 'Knight back from Dorne, in Jaime’s service',
+    it: 'Cavaliere tornato da Dorne, al servizio di Jaime',
+    episode: 51,
+    chapter: 344,
+    source: 'episode',
+  },
+  {
+    id: 'bronn',
     en: 'Knight riding with Jaime and the Lannister army',
     it: 'Cavaliere al seguito di Jaime e dell’esercito Lannister',
     episode: 57,
@@ -320,7 +328,7 @@ const SWEEP: { id: string; roles: [number, string][]; unit: Unit }[] = [
     id: 'bronn',
     unit: 'episode',
     roles: [
-      [51, 'Knight on Jaime’s mission to Dorne'],
+      [51, 'Knight back from Dorne, in Jaime’s service'],
       [57, 'Knight riding with Jaime and the Lannister army'],
     ],
   },
