@@ -727,6 +727,436 @@ export const season6: ThronesSaga = {
         },
       ],
     },
+    // #1957: Tyrion's road and the Golden Company. Every record is the books'
+    // alone; its episode only orders it, as the header says. Logs hold what the
+    // gate chapter and the chapters before it tell (A Wiki of Ice and Fire, the
+    // chapter pages and each character's page).
+    //
+    // Books only. The log is Tyrion III's (280), the gate. His own name is
+    // told first in Tyrion V (Chapter 18, site 290), where Tyrion names him;
+    // The Lost Lord (Chapter 24, 296) has him rejoin the Golden Company, and
+    // The Griffin Reborn (Chapter 61, 333) retake his family's castle. The
+    // greyscale he hides (296, 333) is his secret and changes no field. No
+    // text before 290 says who he is, and the id and name stay "Griff".
+    'griff': {
+      role: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: {
+            it: 'Mercenario a capo di un gruppo in viaggio verso Daenerys Targaryen',
+            en: 'Sellsword leading a party to Daenerys Targaryen',
+          },
+        },
+        {
+          episode: 53,
+          chapter: 290,
+          source: 'chapter',
+          value: {
+            it: 'Jon Connington, lord in esilio ed ex Primo Cavaliere del re',
+            en: 'Jon Connington, exiled lord and former Hand of the King',
+          },
+        },
+        {
+          episode: 54,
+          chapter: 296,
+          source: 'chapter',
+          value: {
+            it: 'Jon Connington, lord in esilio, di nuovo con la Compagnia Dorata',
+            en: 'Jon Connington, exiled lord, back with the Golden Company',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Jon Connington, tornato padrone del Posatoio del Grifone',
+            en: 'Jon Connington, master of Griffin’s Roost again',
+          },
+        },
+      ],
+      log: {
+        it: 'Aspetta a Ghoyan Drohe su una barca pronta a scendere il Rhoyne. Haldon e Duck gli portano Tyrion Lannister, e una lettera di Illyrio Mopatis gli racconta che cosa ha fatto il nano. Tyrion promette di servire Daenerys Targaryen, ma Griff non si fida e lo avverte di tenere a freno la lingua. È stato Griff a nominare Duck cavaliere, e Tyrion dubita che sia un mercenario qualunque.',
+        en: 'He waits at Ghoyan Drohe on a boat ready to go down the Rhoyne. Haldon and Duck bring Tyrion Lannister to him, and a letter from Illyrio Mopatis tells him what the dwarf has done. Tyrion promises to serve Daenerys Targaryen, but Griff does not trust Tyrion and warns him to guard his tongue. It was Griff who knighted Duck, and Tyrion doubts that Griff is an ordinary sellsword.',
+      },
+      status: [
+        { episode: 52, chapter: 280, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: { it: 'Gruppo di Griff', en: 'Griff’s party' },
+        },
+        {
+          episode: 53,
+          chapter: 290,
+          source: 'chapter',
+          value: {
+            it: 'Casa Connington, in esilio',
+            en: 'House Connington, in exile',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: { it: 'Casa Connington', en: 'House Connington' },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion III's (280). In The Griffin Reborn (333)
+    // the castle's maester is dead and he does a maester's work there.
+    'haldon': {
+      role: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: {
+            it: 'Mezzo maestro del gruppo di Griff',
+            en: 'Halfmaester of Griff’s party',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Fa le veci del maestro al Posatoio del Grifone',
+            en: 'Acting maester of Griffin’s Roost',
+          },
+        },
+      ],
+      log: {
+        it: 'Ha studiato alla Cittadella, ma non ha forgiato abbastanza anelli per diventare maestro. Con Duck raggiunge la lettiga di Illyrio Mopatis per accompagnare Tyrion Lannister fino al fiume. Durante il viaggio Haldon e Tyrion si mettono alla prova a vicenda su ciò che hanno imparato dai libri.',
+        en: 'He studied at the Citadel but did not earn enough links to become a maester. With Duck he meets Illyrio Mopatis’s litter, to take Tyrion Lannister on to the river. On the way Haldon and Tyrion each test what the other has learned from books.',
+      },
+      status: [
+        { episode: 52, chapter: 280, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: { it: 'Gruppo di Griff', en: 'Griff’s party' },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion III's (280), where he tells Tyrion his
+    // story; the boy stays unnamed. The Griffin Reborn (333) has him arrive as
+    // the first of the prince's Kingsguard: the prince is told at 290.
+    'duck': {
+      role: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere del gruppo di Griff',
+            en: 'Knight of Griff’s party',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Primo cavaliere della Guardia reale del principe Aegon',
+            en: 'First knight of Prince Aegon’s Kingsguard',
+          },
+        },
+      ],
+      log: {
+        it: 'Figlio di un fabbro dell’Altopiano, ha spezzato le braccia all’erede del suo lord, che gli aveva preso la spada, ed è fuggito oltre il mare Stretto. È entrato nella Compagnia Dorata come apprendista fabbro. Griff ha preso con sé Duck per insegnare l’uso delle armi a un ragazzo, e un anno dopo ha nominato Duck cavaliere. Da allora Duck si fa chiamare ser Rolly Duckfield, dalle anatre che c’erano nel campo quel giorno.',
+        en: 'A blacksmith’s son from the Reach, he broke the arms of his lord’s heir, who had taken his sword, and fled across the narrow sea. He joined the Golden Company as an apprentice smith. Griff took Duck on to teach a boy to fight, and knighted Duck a year later. Duck has called himself Ser Rolly Duckfield since then, after the ducks in the field that day.',
+      },
+      status: [
+        { episode: 52, chapter: 280, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: { it: 'Gruppo di Griff', en: 'Griff’s party' },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Guardia reale del principe Aegon',
+            en: 'Prince Aegon’s Kingsguard',
+          },
+        },
+      ],
+    },
+    // Books only. The log holds what Tyrion IV to VI (286 to 294) tell. The
+    // Griffin Reborn (333) has her in the stormlands. No chapter says who she
+    // was before, so nothing here suggests an answer.
+    'lemore': {
+      role: [
+        {
+          episode: 54,
+          chapter: 294,
+          source: 'chapter',
+          value: {
+            it: 'Septa del gruppo di Griff',
+            en: 'Septa of Griff’s party',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Septa giunta nelle terre della tempesta con la Compagnia Dorata',
+            en: 'Septa come to the stormlands with the Golden Company',
+          },
+        },
+      ],
+      log: {
+        it: 'Sulla barca di Griff insegna la Fede dei Sette al ragazzo che viaggia con loro, e ogni mattina fa il bagno nel fiume. Quando Tyrion Lannister viene ripescato dal Rhoyne, lei gli fa uscire l’acqua dai polmoni. A Selhorys si toglie le vesti da septa e si traveste da figlia di un mercante, per non far pensare a Westeros. Tyrion non riesce a capire chi sia davvero.',
+        en: 'On Griff’s boat she teaches the Faith of the Seven to the boy who travels with them, and she bathes in the river every morning. When Tyrion Lannister is pulled out of the Rhoyne, she forces the water from his lungs. In Selhorys she takes off her septa’s robes and dresses as a merchant’s daughter, so that nobody thinks of Westeros. Tyrion cannot work out who she really is.',
+      },
+      status: [
+        { episode: 54, chapter: 294, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 54,
+          chapter: 294,
+          source: 'chapter',
+          value: { it: 'Gruppo di Griff', en: 'Griff’s party' },
+        },
+      ],
+    },
+    // Books only. Tyrion V (290) tells who he is said to be and Tyrion VI (294)
+    // has him tell the story of the swap; both come before the gate, so the
+    // texts may say it. They say "presented as" and "by his own account": no
+    // chapter proves it. The Griffin Reborn (333) has him land in the
+    // stormlands.
+    'young-griff': {
+      role: [
+        {
+          episode: 54,
+          chapter: 296,
+          source: 'chapter',
+          value: {
+            it: 'Presentato come il principe Aegon Targaryen, figlio di Rhaegar',
+            en: 'Presented as Prince Aegon Targaryen, Rhaegar’s son',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Presentato come il principe Aegon Targaryen, sbarcato nelle terre della tempesta',
+            en: 'Presented as Prince Aegon Targaryen, landed in the stormlands',
+          },
+        },
+      ],
+      log: {
+        it: 'È cresciuto di nascosto a Essos ed è passato per il figlio di Griff. Racconta che Varys lo ha scambiato nella culla con un altro neonato prima del sacco di Approdo del Re. Al campo della Compagnia Dorata Griff lo presenta agli ufficiali come il figlio del principe Rhaegar. Il giovane propone di salpare subito per Westeros, invece di raggiungere Daenerys Targaryen, e gli ufficiali accettano.',
+        en: 'He grew up in hiding in Essos and passed as Griff’s son. He says that Varys swapped him in the cradle for another baby before the sack of King’s Landing. In the Golden Company’s camp Griff presents him to the officers as Prince Rhaegar’s son. The young man proposes to sail for Westeros at once instead of joining Daenerys Targaryen, and the officers agree.',
+      },
+      status: [
+        { episode: 54, chapter: 296, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 54,
+          chapter: 296,
+          source: 'chapter',
+          value: {
+            it: 'Casa Targaryen, a suo dire',
+            en: 'House Targaryen, by his own account',
+          },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion VII's (299), her one scene.
+    'widow-of-the-waterfront': {
+      role: {
+        it: 'Donna d’affari di Volantis, un tempo schiava',
+        en: 'Businesswoman of Volantis, once a slave',
+      },
+      log: {
+        it: 'Un triarca di Volantis l’ha comprata come schiava, l’ha liberata e l’ha sposata. Da quando il marito è morto, lei ne gestisce i moli e i magazzini da un tavolo della Casa del Mercante. Jorah Mormont le chiede un passaggio per raggiungere Daenerys Targaryen. Lei indica a Jorah e al suo prigioniero, Tyrion Lannister, una nave diretta a Qarth, e affida loro un messaggio per la regina: gli schiavi di Volantis la aspettano.',
+        en: 'A triarch of Volantis bought her as a slave, freed her and married her. Since her husband died she has run his docks and storehouses from a table at the Merchant’s House. Jorah Mormont asks her for passage to Daenerys Targaryen. She points Jorah and his captive, Tyrion Lannister, to a ship bound for Qarth, and gives them a message for the queen: the slaves of Volantis are waiting for her.',
+      },
+      status: [
+        { episode: 55, chapter: 299, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 299,
+          source: 'chapter',
+          value: { it: 'Volantis', en: 'Volantis' },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion VIII's (305). Tyrion IX (Chapter 40, 312)
+    // has him swept overboard, and The Iron Suitor (Chapter 56, 328) has the
+    // Iron Fleet find him alive; its captain is not named here.
+    'moqorro': {
+      role: [
+        {
+          episode: 55,
+          chapter: 305,
+          source: 'chapter',
+          value: {
+            it: 'Sacerdote rosso mandato in aiuto di Daenerys Targaryen',
+            en: 'Red priest sent to Daenerys Targaryen',
+          },
+        },
+        {
+          episode: 56,
+          chapter: 312,
+          source: 'chapter',
+          value: {
+            it: 'Sacerdote rosso, caduto in mare durante una tempesta',
+            en: 'Red priest, swept overboard in a storm',
+          },
+        },
+        {
+          episode: 57,
+          chapter: 328,
+          source: 'chapter',
+          value: {
+            it: 'Sacerdote rosso a bordo della Flotta di Ferro',
+            en: 'Red priest aboard the Iron Fleet',
+          },
+        },
+      ],
+      log: {
+        it: 'Il tempio rosso di Volantis lo ha mandato in aiuto di Daenerys Targaryen. Guida le preghiere della sera sulla nave che trasporta Tyrion Lannister e Jorah Mormont. Dice di leggere il futuro nelle fiamme e racconta a Tyrion di averci visto dei draghi, con Tyrion in mezzo a loro.',
+        en: 'The red temple of Volantis has sent him to help Daenerys Targaryen. He leads the evening prayers on the ship that carries Tyrion Lannister and Jorah Mormont. He says he reads the future in the flames, and tells Tyrion he has seen dragons in them, with Tyrion in their midst.',
+      },
+      status: [
+        { episode: 55, chapter: 305, source: 'chapter', value: 'alive' },
+        { episode: 56, chapter: 312, source: 'chapter', value: 'missing' },
+        { episode: 57, chapter: 328, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 305,
+          source: 'chapter',
+          value: {
+            it: 'Tempio rosso di Volantis',
+            en: 'Red temple of Volantis',
+          },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion X's (319). Tyrion XI (Chapter 57, 329)
+    // opens with him dying of the bloody flux, and its synopsis leaves him
+    // dying. The reader first hears that he is dead in The Spurned Suitor
+    // (Chapter 60, 332), from the Tattered Prince to Quentyn (Game of
+    // Thrones Wiki, Yezzan zo Qaggaz, "In the books"; the German Ice and
+    // Fire wiki's synopsis). The last role ends the illness.
+    'yezzan-zo-qaggaz': {
+      role: [
+        {
+          episode: 57,
+          chapter: 319,
+          source: 'chapter',
+          value: {
+            it: 'Saggio Padrone di Yunkai',
+            en: 'Wise Master of Yunkai',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 329,
+          source: 'chapter',
+          value: {
+            it: 'Saggio Padrone di Yunkai, malato di dissenteria',
+            en: 'Wise Master of Yunkai, ill with the bloody flux',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 332,
+          source: 'chapter',
+          value: {
+            it: 'Saggio Padrone di Yunkai',
+            en: 'Wise Master of Yunkai',
+          },
+        },
+      ],
+      log: {
+        it: 'È così grasso che non riesce a stare in piedi, e raccoglie schiavi dal corpo fuori dal comune. Al mercato degli schiavi davanti a Meereen supera l’offerta di un capitano mercenario per Tyrion Lannister e una nana che viaggia con lui, poi compra anche Jorah Mormont. La sera i due nani giostrano per i suoi ospiti. Il suo sorvegliante lo descrive come un padrone gentile.',
+        en: 'He is so fat that he cannot stand, and he collects slaves with unusual bodies. At the slave market outside Meereen he outbids a sellsword captain for Tyrion Lannister and a dwarf girl who travels with him, then buys Jorah Mormont too. That evening the two dwarfs joust for his guests. His overseer calls him a kindly master.',
+      },
+      status: [
+        { episode: 57, chapter: 319, source: 'chapter', value: 'alive' },
+        { episode: 59, chapter: 332, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 57,
+          chapter: 319,
+          source: 'chapter',
+          value: { it: 'Saggi Padroni', en: 'Wise Masters' },
+        },
+      ],
+    },
+    // Books only. The log holds what Daenerys V of A Storm of Swords (201),
+    // Daenerys VI and VIII (308, 322) and Tyrion X and XI (319, 329) tell.
+    'ben-plumm': {
+      role: {
+        it: 'Comandante dei Secondi Figli, al soldo di Yunkai',
+        en: 'Commander of the Second Sons, in Yunkai’s pay',
+      },
+      log: {
+        it: 'Conosciuto come Ben il Marrone, è un mercenario non più giovane che si vanta di avere una goccia di sangue Targaryen. Ha servito Daenerys Targaryen a Meereen, poi è passato a Yunkai con la sua compagnia. Al mercato degli schiavi ha provato invano a comprare Tyrion Lannister. Quando Tyrion fugge con Jorah Mormont fino alle tende della compagnia, Plumm accetta di accoglierli.',
+        en: 'Known as Brown Ben, he is an ageing sellsword who boasts of a drop of Targaryen blood. He served Daenerys Targaryen in Meereen, then went over to Yunkai with his company. At the slave market he tried in vain to buy Tyrion Lannister. When Tyrion escapes with Jorah Mormont to the company’s tents, Plumm agrees to take them in.',
+      },
+      status: [
+        { episode: 58, chapter: 329, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 58,
+          chapter: 329,
+          source: 'chapter',
+          value: { it: 'Secondi Figli', en: 'Second Sons' },
+        },
+      ],
+    },
+    // Books only. The log holds what The Lost Lord (296) and The Griffin
+    // Reborn (333) tell.
+    'harry-strickland': {
+      role: {
+        it: 'Capitano generale della Compagnia Dorata',
+        en: 'Captain-general of the Golden Company',
+      },
+      log: {
+        it: 'Il suo bisnonno perse le terre in una ribellione dei Blackfyre, e lui è nato e cresciuto nella Compagnia Dorata. È più abile con i contratti che in battaglia, e si lamenta delle vesciche ai piedi. Dopo lo sbarco nelle terre della tempesta consiglia di fermarsi al Posatoio del Grifone finché la compagnia non si sarà riunita, ma gli altri decidono di marciare su Capo Tempesta.',
+        en: 'His great-grandfather lost his lands in a Blackfyre rebellion, and he was born and raised in the Golden Company. He is better with contracts than in battle, and complains of the blisters on his feet. After the landing in the stormlands he advises waiting at Griffin’s Roost until the company has gathered, but the others decide to march on Storm’s End.',
+      },
+      status: [
+        { episode: 59, chapter: 333, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: { it: 'Compagnia Dorata', en: 'Golden Company' },
+        },
+      ],
+    },
+    // #1957 end.
   },
   entries: [
     // #1945: King's Landing.
@@ -1322,6 +1752,201 @@ export const season6: ThronesSaga = {
       visual: { art: 'night-king', tint: 'ice' },
     },
     // #1951 end.
+    // #1957: Tyrion's road and the Golden Company, the books' alone. Each gate
+    // is the first chapter where a quoted line says the name and the character
+    // has been seen; its episode, the season-6 one whose "In the books" list
+    // names the chapter or, where none does, the one at the same point of the
+    // stage (51 + 10 × (chapter − 272) ÷ 73, rounded down), only orders it.
+    // "The Door" (55) lists chapters 299 and 305; no season-6 page lists the
+    // others. A person the books first show under another name keeps that name
+    // and id here. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
+    //
+    // Books: Tyrion III (Chapter 8, site 280), Haldon to Illyrio: "He is as
+    // tall as Griff now." (A Wiki of Ice and Fire, Rolly Duckfield, quotes,
+    // citing Chapter 8). He is aboard the boat in the same chapter. Tyrion II
+    // (277) has Illyrio speak of him, in no quote read (owner check). The show
+    // has no Griff. Italian: "Griff", Italian Wikipedia's Tyrion page.
+    {
+      id: 'griff',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 52,
+      revealedAtChapter: 280,
+      name: { it: 'Griff', en: 'Griff' },
+      summary: {
+        it: 'Un mercenario che guida un gruppo lungo il Rhoyne per raggiungere Daenerys Targaryen.',
+        en: 'A sellsword who leads a party down the Rhoyne to reach Daenerys Targaryen.',
+      },
+      visual: { art: 'griff', tint: 'blue' },
+    },
+    // Books: Tyrion III (site 280), Rolly: "Did you hear that, Haldon?" (A Wiki
+    // of Ice and Fire, Rolly Duckfield, quotes, citing Chapter 8), his first
+    // scene. The show has no Haldon. Italian: the name is kept, as Italian
+    // Wikipedia's Tyrion page writes it.
+    {
+      id: 'haldon',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 52,
+      revealedAtChapter: 280,
+      name: { it: 'Haldon', en: 'Haldon' },
+      summary: {
+        it: 'Un guaritore istruito, senza la catena dei maestri, nel gruppo di Griff.',
+        en: 'A learned healer without a maester’s chain, one of Griff’s party.',
+      },
+      visual: { art: 'haldon', tint: 'sand' },
+    },
+    // Books: Tyrion III (site 280), where he tells Tyrion aloud that he is
+    // Duck (A Wiki of Ice and Fire, Rolly Duckfield, his quoted line, citing
+    // Chapter 8). The name scan reads capitals, so the ordinary word in the
+    // season-3 texts is no match. The show has no Duck. Italian: the name is
+    // kept; the Mondadori form is not checked.
+    {
+      id: 'duck',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 52,
+      revealedAtChapter: 280,
+      name: { it: 'Duck', en: 'Duck' },
+      summary: {
+        it: 'Un cavaliere corpulento del gruppo di Griff.',
+        en: 'A brawny knight, one of Griff’s party.',
+      },
+      visual: { art: 'duck', tint: 'orange' },
+    },
+    // Books: Tyrion VI (Chapter 22, site 294), Haldon: "I preferred you in
+    // your septa's robes, Lemore." (A Wiki of Ice and Fire, Lemore, quotes,
+    // citing Chapter 22). She is aboard in Tyrion IV (286), where no quote read
+    // says her name (owner check). The show has no Lemore. Italian: the name is
+    // kept; the Mondadori form is not checked.
+    {
+      id: 'lemore',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 54,
+      revealedAtChapter: 294,
+      name: { it: 'Lemore', en: 'Lemore' },
+      summary: {
+        it: 'Una septa che viaggia con il gruppo di Griff.',
+        en: 'A septa who travels with Griff’s party.',
+      },
+      visual: { art: 'lemore', tint: 'ivory' },
+    },
+    // Books: The Lost Lord (Chapter 24, site 296), where Griff presents him to
+    // the Golden Company and Franklyn Flowers says "seat Prince Aegon upon the
+    // Iron Throne" (A Wiki of Ice and Fire, Franklyn Flowers, quotes, citing
+    // Chapter 24). He keeps the name the book calls him by. No quote read says
+    // "Young Griff": Tyrion III (280) to VI (294) have it only in narration,
+    // so this is the safe later pin (owner check). The show has no Young Griff.
+    // Italian: "Griff il Giovane", Italian Wikipedia's Tyrion page.
+    {
+      id: 'young-griff',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 54,
+      revealedAtChapter: 296,
+      name: { it: 'Griff il Giovane', en: 'Young Griff' },
+      summary: {
+        it: 'Il giovane che viaggia con Griff, presentato alla Compagnia Dorata come il principe Aegon Targaryen.',
+        en: 'The young man who travels with Griff, presented to the Golden Company as Prince Aegon Targaryen.',
+      },
+      visual: { art: 'young-griff', tint: 'blue' },
+    },
+    // Books: Tyrion VII (Chapter 27, site 299), Jorah answers Tyrion: "The
+    // widow of the waterfront." (A Wiki of Ice and Fire, Widow of the
+    // waterfront, quotes, citing Chapter 27). The books give her no other name
+    // (owner check: a title as a record's name, as the waif's is). The show has
+    // no such widow. Italian: ours, unchecked against the Mondadori edition.
+    {
+      id: 'widow-of-the-waterfront',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 299,
+      name: { it: 'Vedova del porto', en: 'Widow of the Waterfront' },
+      summary: {
+        it: 'Una donna d’affari di Volantis che un tempo è stata schiava.',
+        en: 'A businesswoman of Volantis who was once a slave.',
+      },
+      visual: { art: 'widow-of-the-waterfront', tint: 'violet' },
+    },
+    // Books: Tyrion VIII (Chapter 33, site 305), his own prayer: "Lord of
+    // Light, bless your slave Moqorro" (A Wiki of Ice and Fire, Benerro,
+    // quotes, citing Chapter 33), his first scene. The show has no Moqorro.
+    // Italian: Italian Wikipedia's characters page, section "Moqorro".
+    {
+      id: 'moqorro',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 305,
+      name: { it: 'Moqorro', en: 'Moqorro' },
+      summary: {
+        it: 'Un sacerdote rosso di Volantis, in viaggio verso Daenerys Targaryen.',
+        en: 'A red priest of Volantis, on his way to Daenerys Targaryen.',
+      },
+      visual: { art: 'moqorro', tint: 'red' },
+    },
+    // Books: Tyrion X (Chapter 47, site 319), his overseer: "Yezzan is a kindly
+    // and benevolent master." (A Wiki of Ice and Fire, Yezzan zo Qaggaz,
+    // quotes, citing Chapter 47), his first scene. Show: seasons 5 and 6 show
+    // him (47, 48, 54, 59), but the Game of Thrones Wiki files his name as
+    // taken from the books and quotes no line that says it, so the show side
+    // stays pending. Italian: Italian Wikipedia's characters page.
+    {
+      id: 'yezzan-zo-qaggaz',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 57,
+      revealedAtChapter: 319,
+      name: { it: 'Yezzan zo Qaggaz', en: 'Yezzan zo Qaggaz' },
+      summary: {
+        it: 'Un ricco padrone di schiavi di Yunkai.',
+        en: 'A wealthy slave owner from Yunkai.',
+      },
+      visual: { art: 'yezzan-zo-qaggaz', tint: 'ocher' },
+    },
+    // Books: Tyrion XI (Chapter 57, site 329), Tyrion: "I hear you're twice a
+    // turncloak, Plumm." (A Wiki of Ice and Fire, Ben Plumm, quotes, citing
+    // Chapter 57). He appears from Daenerys V of A Storm of Swords (201) on, and
+    // again in 274, 319 and 322, where no quote read says his name (owner
+    // check). The show has no Ben Plumm. Italian: the name is kept, as Italian
+    // Wikipedia's Jorah page writes it ("Ben Plumm il Marrone").
+    {
+      id: 'ben-plumm',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 58,
+      revealedAtChapter: 329,
+      name: { it: 'Ben Plumm', en: 'Ben Plumm' },
+      summary: {
+        it: 'Un capitano mercenario a capo dei Secondi Figli, passato dalla parte di Yunkai.',
+        en: 'A sellsword captain who leads the Second Sons and has gone over to Yunkai.',
+      },
+      visual: { art: 'ben-plumm', tint: 'wine' },
+    },
+    // Books: The Griffin Reborn (Chapter 61, site 333), Prince Aegon to Griff:
+    // "Harry's an old maid, isn't he?" (A Wiki of Ice and Fire, Harry
+    // Strickland, quotes, citing Chapter 61). He is on the page in The Lost Lord
+    // (296), where no quote read says his name (owner check). The show names a
+    // Harry Strickland in season 8, past the stage, so the record is the books'
+    // alone for now (owner check). Italian: Italian Wikipedia's characters
+    // page, section "Harry Strickland".
+    {
+      id: 'harry-strickland',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 59,
+      revealedAtChapter: 333,
+      name: { it: 'Harry Strickland', en: 'Harry Strickland' },
+      summary: {
+        it: 'Il comandante della Compagnia Dorata, nato in esilio.',
+        en: 'The commander of the Golden Company, born in exile.',
+      },
+      visual: { art: 'harry-strickland', tint: 'yellow' },
+    },
+    // #1957 end.
   ],
 }
 

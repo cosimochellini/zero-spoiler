@@ -204,3 +204,48 @@ describe('the episode-126 stories', () => {
     expect(titles(ch(RAIN.chapter))).toContain(title)
   })
 })
+
+/**
+ * The last event Chopper’s “Cherry blossoms in the snow” tells, read off the
+ * wiki’s Episode 91 and Chapter 154 pages (#2143): he is aboard the Going
+ * Merry, the crew’s new doctor.
+ */
+const ABOARD = { episode: 91, chapter: 154 }
+
+/** Chapter 149, where Chopper’s kick knocks Chessmarimo out (the wiki’s page). */
+const KNOCKOUT_CHAPTER = 149
+
+/** The titles of every Chopper story a reader reaches. */
+function choppersTitles(r: Reader): string[] {
+  return [
+    ...chronicleOf(onFile('tony-tony-chopper'), r).entries,
+    ...chronicleRestOf('tony-tony-chopper', r),
+  ].map((entry) => entry.title)
+}
+
+describe('Chopper’s departure from Drum', () => {
+  it('opens at the episode and chapter that put him aboard, not before', () => {
+    const title = 'Cherry blossoms in the snow'
+
+    expect(choppersTitles(ep(ABOARD.episode - 1))).not.toContain(title)
+    expect(choppersTitles(ep(ABOARD.episode))).toContain(title)
+    expect(choppersTitles(ch(ABOARD.chapter - 1))).not.toContain(title)
+    expect(choppersTitles(ch(ABOARD.chapter))).toContain(title)
+  })
+
+  it('opens the Chessmarimo fight at its chapter, 149, not before', () => {
+    const title = 'Seven forms, alone'
+
+    expect(choppersTitles(ch(KNOCKOUT_CHAPTER - 1))).not.toContain(title)
+    expect(choppersTitles(ch(KNOCKOUT_CHAPTER))).toContain(title)
+  })
+
+  it('lists the Chessmarimo fight, chapter 149, before he sails', () => {
+    // Chapter 149 ends the fight (the wiki's Chapter 149 page): a manga
+    // reader at the departure has both stories, latest first.
+    expect(choppersTitles(ch(ABOARD.chapter)).slice(0, 2)).toStrictEqual([
+      'Cherry blossoms in the snow',
+      'Seven forms, alone',
+    ])
+  })
+})

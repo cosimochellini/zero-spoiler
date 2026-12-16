@@ -446,7 +446,7 @@ export const CHRONICLE_SOURCES = {
     },
     420: {
       source: 'https://onepiece.fandom.com/wiki/Episode_420',
-      note: 'Corrected from 419–420 to 420: Usopp lands, is attacked by a beetle, saved by a giant of the island, attacked by man-eating plants, and told the island is the Swindling Forest — all resolves in 420. The giant isn’t a filed character, so he’s described generically.',
+      note: 'Corrected from 419–420 to 420. Cut to what both media show (#2143), checked against Chapter 524 (https://onepiece.fandom.com/wiki/Chapter_524) and Heracles (https://onepiece.fandom.com/wiki/Heracles, Qref chap=524 ep=420): Heracles kills the beetle and introduces himself, a man-eating plant attacks while Usopp looks at a strange fruit, Heracles saves him again. Dropped as anime-only or unconfirmed in the chapter: the echo, eating the beetle on the spot, the bite into the fruit, the swarm of plants, and the Swindling Forest and Greenstone names (Chapter 524 names only the Boin Archipelago; Greenstone is cited only by Episode 420 and an unreferenced Usopp/History line). Heracles is filed at 420/524, so he is named.',
     },
     515: {
       source: 'https://onepiece.fandom.com/wiki/Episode_515',
@@ -614,11 +614,11 @@ export const CHRONICLE_SOURCES = {
     },
     88: {
       source: 'https://onepiece.fandom.com/wiki/Episode_88',
-      note: 'Chopper’s solo fight against Chessmarimo, cycling through Guard, Brain and Arm Point, resolves within this one episode, before he formally joins the crew (ep 95).',
+      note: 'Chopper’s solo fight against Chessmarimo, cycling through Guard, Brain and Arm Point, resolves within this one episode, before he formally joins the crew (91/154). Chapter (#2143): 149, where Chopper’s kick to the chin knocks Chessmarimo out and Luffy, watching, loses Wapol (https://onepiece.fandom.com/wiki/Chapter_149).',
     },
-    95: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_95',
-      note: 'Filed late: the flag (87), the shut-up-and-come line (89), the knives (90), the sakura (91). The dossier files the crew at 91.',
+    91: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_91',
+      note: 'Moved from 95 (#2143): the last event, Chopper aboard the Going Merry as the crew’s doctor, is episode 91 and Chapter 154 (https://onepiece.fandom.com/wiki/Chapter_154); the shut-up-and-come line, the knives and the sakura are episode 90 and Chapters 152–153. Pinned at 154; the chapter table is unchanged by the pin (archive:table). The dossier files the crew at 90/152.',
     },
     162: {
       source: 'https://onepiece.fandom.com/wiki/Episode_162',
@@ -790,7 +790,7 @@ export const CHRONICLE_SOURCES = {
     },
     418: {
       source: 'https://onepiece.fandom.com/wiki/Episode_418',
-      note: "Corrected from the issue's guess of exploring Vegapunk's lab (that starts at ep 508, already told by the existing 514 entry): 418 has Franky flung onto the snow island by Kuma, mistaken for game by a hunter and his grandson, and given an unwanted comic personality shift by tea at the local hospital — resolves within this episode.",
+      note: 'Cut to what both media show (#2143): Chapter 523, pages 16–17 (https://onepiece.fandom.com/wiki/Chapter_523), and episode 418 share the landing on the snow island, the cyborg dog that takes him for prey, the warm clothes he refuses and the dance (Kitton and Taroimo, Qref chap=523 page=16-17 ep=418). The hospital and the tea are anime-only (Episode 418, Anime Notes; Kitton, Anime and Manga Differences), so the story no longer tells them.',
     },
     514: {
       source: 'https://onepiece.fandom.com/wiki/Episode_514',
@@ -852,7 +852,7 @@ export const CHRONICLE_SOURCES = {
     },
     421: {
       source: 'https://onepiece.fandom.com/wiki/Episode_421',
-      note: 'Last episode of the Amazon Lily Arc: Brook, blown away by Kuma’s attack, lands on Namakura Island and is mistaken for a demon by cultists seeking revenge on the Longarm Tribe — resolves fully within this episode.',
+      note: 'Last episode of the Amazon Lily Arc: Brook, blown away by Kuma’s attack, lands on Namakura Island and is mistaken for a demon by cultists seeking revenge on the Longarm Tribe — resolves fully within this episode. Both media (#2143): Chapter 524 (https://onepiece.fandom.com/wiki/Chapter_524) and Brook/History (Qref chap=524 ep=421) show the ritual, the frightened girl, the panties brought for fear the demon goes back, men’s included. The unsourced gratitude and the whole village became the cult.',
     },
     515: {
       source: 'https://onepiece.fandom.com/wiki/Episode_515',

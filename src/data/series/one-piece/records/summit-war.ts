@@ -826,8 +826,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 524,
       name: { it: 'Hercules', en: 'Heracles' },
       summary: {
-        it: 'Un guerriero chiuso in un’armatura a forma di scarabeo, che salva un naufrago da un coleottero gigante, poi si mangia l’insetto e tiene a bada le piante carnivore della sua foresta.',
-        en: 'A warrior sealed in beetle-shaped armour who saves a castaway from a giant beetle, then eats the beetle, and keeps the man-eating plants of his forest at bay.',
+        it: 'Un guerriero chiuso in un’armatura a forma di scarabeo, che salva un naufrago da un coleottero gigante, propone di mangiare l’insetto e poi lo salva di nuovo da una pianta carnivora.',
+        en: 'A warrior sealed in beetle-shaped armour who saves a castaway from a giant beetle, proposes eating it, and saves him again from a man-eating plant.',
       },
       visual: { art: 'heracles', tint: 'green' },
     },
@@ -2931,8 +2931,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Warrior of the Boin Archipelago',
       },
       log: {
-        it: 'Gira per la foresta di Greenstone chiuso in un’armatura da scarabeo, con l’elmo, la maschera e un mantello viola. Salva un naufrago da un coleottero gigante e poi si mangia l’insetto, perché su quest’isola anche il pericolo è cibo. Quando le piante carnivore provano a divorare il nuovo arrivato le respinge senza fatica, e gli spiega che qui bisogna stare sempre in guardia.',
-        en: 'He roams the Greenstone forest sealed in beetle armour, with a helmet, a mask and a purple cape. He saves a castaway from a giant beetle and then eats it, because on this island even danger is food. When the man-eating plants try to swallow the newcomer he drives them off without effort, and tells him that here you keep your guard up at all times.',
+        it: 'Gira per le foreste dell’arcipelago di Boin chiuso in un’armatura da scarabeo, con l’elmo, la maschera e un mantello viola. Salva un naufrago da un coleottero gigante e poi gli propone di mangiare l’insetto, lasciandolo sconvolto. Quando una pianta carnivora prova a divorare il nuovo arrivato, lo salva di nuovo.',
+        en: 'He roams the forests of the Boin Archipelago sealed in beetle armour, with a helmet, a mask and a purple cape. He saves a castaway from a giant beetle and then proposes eating it, to the newcomer’s shock. When a man-eating plant tries to swallow the newcomer, he saves him again.',
       },
       status: [{ episode: 420, value: 'alive' }],
       affiliation: [

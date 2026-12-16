@@ -235,6 +235,9 @@ export const ABILITY_SCENES = {
   'inamura': [107, 253],
   'tornave': [107, 253],
   'big-wall': [107, 254],
+  // Election (#2096).
+  'needle-people': [142, 328],
+  'riders-high': [142, 328],
 }
 
 /**

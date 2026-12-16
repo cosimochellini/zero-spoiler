@@ -57,6 +57,7 @@ import {
   chimeraAntSquadsRedrawn,
 } from './chimera-ant-squads'
 import { ELECTION_DRAWINGS, electionRedrawn } from './election'
+import { ELECTION_ABILITY_DRAWINGS } from './election-abilities'
 import { FINAL_PHASE_DRAWINGS, finalPhaseRedrawn } from './final-phase'
 import { GREED_ISLAND_DRAWINGS, greedIslandRedrawn } from './greed-island'
 import {
@@ -344,6 +345,7 @@ export const DRAWINGS = {
   ...zevilArt,
   ...FINAL_PHASE_DRAWINGS,
   ...ELECTION_DRAWINGS,
+  ...ELECTION_ABILITY_DRAWINGS,
   ...KAKIN_PHASE_1_DRAWINGS,
   ...KAKIN_PHASE_2_DRAWINGS,
   ...KAKIN_PHASE_3_DRAWINGS,

@@ -11,6 +11,23 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // Fixed scene pins for the reviewed dossiers. Each ability value lists the
 // links the character has by then.
 const TIMELINES: Timeline[] = [
+  // Election (#2096).
+  ['illumi', 'nen', [[142, 328, 'unknown']]],
+  ['illumi', 'ability', [[142, 328, 'needle-people']]],
+  ['tsubone', 'nen', [[142, 328, 'unknown']]],
+  ['tsubone', 'ability', [[142, 328, 'riders-high']]],
+  ['amane', 'nen', [[142, 328, 'unknown']]],
+  ['canary', 'nen', [[142, 328, 'unknown']]],
+  ['gotoh', 'nen', [[142, 327, 'unknown']]],
+  ['gel', 'nen', [[137, 321, 'unknown']]],
+  [
+    'leorio-paradinight',
+    'nen',
+    [
+      [140, 325, 'unknown'],
+      [141, 326, 'emitter'],
+    ],
+  ],
   // Greed Island (#2094).
   [
     'gon-freecss',
