@@ -20,7 +20,7 @@ export const CHRONICLE_SOURCES = {
     },
     29: {
       source: 'https://onepiece.fandom.com/wiki/Episode_29',
-      note: 'Luffy’s History page: Gin throws the mask back (chapter 62, ep=27, ep2=28), Luffy punches through the spiked cloak (chapter 63, ep=28), breaks the spear (chapter 64, ep=28), breaks the armour with Bazooka (chapter 65, ep=29), escapes the net and wins with Ozuchi (Krieg gets up once more and Gin knocks him out, so the story says only that he is knocked out), then falls into the sea and Sanji rescues him (chapter 66, ep=29). Episode 29’s summary: Luffy defeats Krieg, destroying his armour. https://onepiece.fandom.com/wiki/Chapter_66',
+      note: 'Luffy’s History page: Gin throws the mask back (chapter 62, ep=27, ep2=28), Luffy punches through the spiked cloak (chapter 63, ep=28), breaks the spear (chapter 64, ep=28), breaks the armour with Bazooka (chapter 65, ep=29), escapes the net and wins with Ozuchi, slamming Krieg down (no page says onto the deck, so the story does not) (Krieg gets up once more and Gin knocks him out, so the story says only that he is knocked out), then falls into the sea and Sanji rescues him (chapter 66, ep=29). Episode 29’s summary: Luffy defeats Krieg, destroying his armour. https://onepiece.fandom.com/wiki/Chapter_66',
     },
     43: {
       source: 'https://onepiece.fandom.com/wiki/Episode_43',
@@ -48,7 +48,7 @@ export const CHRONICLE_SOURCES = {
     },
     83: {
       source: 'https://onepiece.fandom.com/wiki/Episode_83',
-      note: 'Episode 83 and chapter 138: Wapol and two followers attack Luffy, who cannot fight back while carrying Nami and Sanji, the lapahns he helped earlier hold them back, the almost vertical cliff, the climb (three hours in the chapter, an immense struggle in the episode, so the story says hours), the collapse at the top and the rescue, by Chopper in the episode and by a figure the chapter notes name as Chopper. Chess and Kuromarimo open at chapter 147, so they stay unnamed. https://onepiece.fandom.com/wiki/Chapter_138',
+      note: 'Episode 83 and chapter 138: Wapol and two followers attack Luffy, who cannot fight back while carrying Nami and Sanji, the lapahns he helped earlier hold them back, the almost vertical cliff, the climb (three hours in the chapter, an immense struggle in the episode, so the story says hours), the collapse at the top and the rescue. Chapter 138 shows only a furry figure and Chopper is revealed in chapter 139, so the story says “a furry hand” and does not link him. Chess and Kuromarimo open at chapter 147, so they stay unnamed. https://onepiece.fandom.com/wiki/Chapter_138',
     },
     89: {
       source: 'https://onepiece.fandom.com/wiki/Episode_89',
@@ -112,7 +112,7 @@ export const CHRONICLE_SOURCES = {
     },
     409: {
       source: 'https://onepiece.fandom.com/wiki/Episode_409',
-      note: 'Episode 408 (chapter 514): Luffy lands, eats the mushrooms, is found by three Kuja and taken to the village, where they find he is a man. Episode 409 (chapter 515): the island is Amazon Lily, where men may not land; he wakes in a cell, is shot at, breaks out and takes Marguerite to recover his vivre card. Marguerite opens at chapter 518, after this chapter, so she stays “one of the warriors”. https://onepiece.fandom.com/wiki/Chapter_515',
+      note: 'Episode 408 (chapter 514): Luffy lands, eats the mushrooms, is found by three Kuja and taken to the village, where they find he is a man. Episode 409 (chapter 515): the island of the Kuja, where men may not land (the Amazon Lily place opens at chapter 516, so the story does not name it); he wakes in a cell, is shot at, breaks out and takes Marguerite to recover his vivre card. Marguerite opens at chapter 518, after this chapter, so she stays “one of the warriors”. https://onepiece.fandom.com/wiki/Chapter_515',
     },
     413: {
       source: 'https://onepiece.fandom.com/wiki/Episode_413',
@@ -180,7 +180,7 @@ export const CHRONICLE_SOURCES = {
     },
     879: {
       source: 'https://onepiece.fandom.com/wiki/Episode_879',
-      note: 'Episode 879 and chapter 903 (“Fifth Emperor”): Luffy thinks his bounty fell to 150,000,000, Brook counts the zeros and finds 1,500,000,000, the paper calls him a fifth Emperor, and Kaido, Big Mom and Shanks react (Big Mom “incredulous” at the claim she lost in the episode, saying she was never defeated in the chapter). https://onepiece.fandom.com/wiki/Chapter_903',
+      note: 'Episode 879 and chapter 903 (“Fifth Emperor”): Luffy thinks his bounty fell to 150,000,000, Brook counts the zeros and finds 1,500,000,000, the paper calls him a fifth Emperor, and Kaido, Big Mom and Shanks react before Brook counts. Big Mom is incredulous at the claim she lost in the episode and says she was never defeated in the chapter, so the story says she will not believe it. https://onepiece.fandom.com/wiki/Chapter_903',
     },
     916: {
       source: 'https://onepiece.fandom.com/wiki/Episode_916',
@@ -336,7 +336,7 @@ export const CHRONICLE_SOURCES = {
     },
     78: {
       source: 'https://onepiece.fandom.com/wiki/Episode_78',
-      note: 'Episode 78: Nami faints with fever, there is no doctor, she gets up pretending to be well, senses the wind and has the ship change course, and a cyclone appears where they would have been. Chapter 129 ends on her collapse and chapter 130 (“Maximum Speed”) has the fever, Vivi’s urgency over Alabasta, and the cyclone avoided, so the story takes 130. https://onepiece.fandom.com/wiki/Chapter_130',
+      note: 'Episode 78: Nami faints with fever, there is no doctor, she gets up pretending to be well, senses the wind and has the ship change course, and a cyclone appears where they would have been. Chapter 129 ends on her collapse and chapter 130 (“Maximum Speed”) has the fever, Vivi’s urgency over Alabasta, and the cyclone avoided, with Vivi impressed by Nami’s feel for the weather, so the story takes 130. https://onepiece.fandom.com/wiki/Chapter_130',
     },
     84: {
       source: 'https://onepiece.fandom.com/wiki/Episode_84',
@@ -1436,7 +1436,7 @@ export const CHRONICLE_SOURCES = {
     },
     80: {
       source: 'https://onepiece.fandom.com/wiki/Episode_80',
-      note: 'Episode 79 ends on Vivi being shot; episode 80 has her stop Luffy, tell him not everything is settled by fighting, and the villagers’ leader let the crew in. Chapter 132 (“See?”) holds all of it: the shot at Sanji, Vivi wounded, Luffy stopped, the plea for help (the bow is the chapter’s alone, so the title says only that they ask), the chief letting them in. Dalton opens at chapter 135, after this chapter, so he stays “their leader”. https://onepiece.fandom.com/wiki/Chapter_132',
+      note: 'Episode 79 ends on Vivi being shot; the Drum Island place opens at chapter 134, so the story says “a winter island”; episode 80 has her stop Luffy, tell him not everything is settled by fighting, and the villagers’ leader let the crew in. Chapter 132 holds all of it: the shot at Sanji, Vivi wounded, Luffy stopped, the plea for help (the bow is the chapter’s alone, so the title says only that they ask), the chief letting them in. Dalton opens at chapter 135, after this chapter, so he stays unnamed. https://onepiece.fandom.com/wiki/Chapter_132',
     },
     104: {
       source: 'https://onepiece.fandom.com/wiki/Episode_104',
@@ -1512,7 +1512,7 @@ export const CHRONICLE_SOURCES = {
     },
     879: {
       source: 'https://onepiece.fandom.com/wiki/Episode_879',
-      note: 'Episode 879 and chapter 903: Koby is not given his rank, which opens at episode 880. Escorting the Dressrosa and Prodence ships, Koby deflects the submarine’s torpedo, Helmeppo has taken out the pirates, the royals thank a humble Koby, Rebecca hands him the paper with Luffy on it, and she sees through his denial. The flashback to Alvida’s ship in the episode is left out. https://onepiece.fandom.com/wiki/Chapter_903',
+      note: 'Episode 879 and chapter 903: Koby is not given his rank, which opens at episode 880. Escorting the Dressrosa and Prodence ships, Koby deflects the submarine’s torpedo, Helmeppo has taken out the pirates, the royals thank a humble Koby, Rebecca hands him the paper with Luffy on it, and she sees through him: the chapter has her ask whether he is a fan, the episode whether they are friends, so the story says only that she asks about him and Luffy. The flashback to Alvida’s ship in the episode is left out. https://onepiece.fandom.com/wiki/Chapter_903',
     },
     1122: {
       source: 'https://onepiece.fandom.com/wiki/Koby',
