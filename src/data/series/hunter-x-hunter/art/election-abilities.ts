@@ -5,8 +5,8 @@ import { MOTORBIKE } from './election'
 
 /** The abilities first shown in the Election arc (#2096). */
 export const ELECTION_ABILITY_DRAWINGS = {
-  // Three people seen from behind, each with one long needle standing out of
-  // the back of the head, the near needle's round head in tint and short
+  // Three people, each with a single round-headed needle stuck in the head,
+  // as the wiki describes them; the near needle's head in tint and short
   // open lines of aura around it: Needle People, the passers-by Illumi turns
   // into soldiers, episode 142 / chapter 328. No faces.
   'needle-people': [

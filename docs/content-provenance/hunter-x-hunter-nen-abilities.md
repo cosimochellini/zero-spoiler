@@ -189,7 +189,8 @@ Gon, Killua and Biscuit were typed in earlier arcs.
 Read as above, through the English Hunter x Hunter Wiki API: the chapter 319–339
 and episode 137–148 (2011) synopses and each user's page. Licensed page numbers,
 episode timestamps and Italian ability names remain unverified. Each ability
-opens at its first demonstrated use, where the arc also names it.
+opens at its first demonstrated use (#924). Needle People is named in that scene
+too; Rider’s High is named at episode 143 / chapter 329.
 
 | Ability       |                                                           Episode |                                                  Chapter | User                                                                   |
 | ------------- | ----------------------------------------------------------------: | -------------------------------------------------------: | ---------------------------------------------------------------------- |
