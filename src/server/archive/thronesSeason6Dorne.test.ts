@@ -106,6 +106,14 @@ const STEPS: (Text & {
     chapter: 344,
     source: 'episode',
   },
+  {
+    id: 'trystane-martell',
+    en: 'Prince Doran’s son, killed aboard his ship at King’s Landing',
+    it: 'Figlio del principe Doran, ucciso sulla sua nave ad Approdo del Re',
+    episode: 51,
+    chapter: 310,
+    source: 'episode',
+  },
   // "The Broken Man" and "The Winds of Winter".
   {
     id: 'olenna-tyrell',
@@ -492,8 +500,31 @@ describe.each(byUnit(STATUS_STEPS))(
   },
 )
 
+describe('the affiliation of the women who take Dorne', () => {
+  it.each(['ellaria-sand', 'obara-sand'])(
+    'leaves House Martell for %s in the show at 53, never in the books',
+    (id) => {
+      const affiliation = (unit: Unit, count: number): unknown =>
+        archive.latestOf(reader(unit, count), character(id), 'affiliation')
+
+      expect(affiliation('episode', 52)).toMatchObject({ en: 'House Martell' })
+      expect(affiliation('episode', 53)).toMatchObject({ en: 'Dorne' })
+      expect(affiliation('episode', EDGE.episode)).toMatchObject({
+        en: 'Dorne',
+      })
+      expect(affiliation('chapter', EDGE.chapter)).toMatchObject({
+        en: 'House Martell',
+      })
+    },
+  )
+})
+
 describe('the cards at the stage’s edge', () => {
   it.each([
+    [
+      'trystane-martell',
+      'Prince Doran’s son, killed aboard his ship at King’s Landing',
+    ],
     [
       'ellaria-sand',
       'In control of Dorne, allied with House Tyrell and Daenerys Targaryen',

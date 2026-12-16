@@ -581,6 +581,15 @@ export const season3: ThronesSaga = {
           chapter: 182,
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
+        // Stage 6 (#1961), the show's alone, with the role of the same scene:
+        // Jaime tells the small council that the women have overthrown House
+        // Martell, "Oathbreaker" (episode 53; Game of Thrones Wiki).
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Dorne', en: 'Dorne' },
+        },
       ],
       chronicle: season3Chronicles['ellaria-sand'],
     },

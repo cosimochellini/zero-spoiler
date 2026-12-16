@@ -2454,7 +2454,10 @@ export const season2: ThronesSaga = {
         },
         // The books' alone, from here on; the episode of his gate only
         // orders them. He holds the town and dispenses its justice in Brienne
-        // III of A Feast for Crows (site chapter 240).
+        // III of A Feast for Crows (site chapter 240), the first chapter that
+        // shows him in command; that he has taken it is reported earlier, in
+        // Chapter 74 of A Storm of Swords (218), and 235 places him there.
+        // The later pin is kept.
         {
           episode: 56,
           chapter: 240,

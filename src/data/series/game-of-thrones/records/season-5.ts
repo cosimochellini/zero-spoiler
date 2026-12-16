@@ -491,6 +491,16 @@ export const season5: ThronesSaga = {
             en: 'Bound for King’s Landing and a seat on the small council',
           },
         },
+        // Stage 6 (#1961), with his status: the closing role.
+        {
+          episode: 51,
+          chapter: 310,
+          source: 'episode',
+          value: {
+            it: 'Figlio del principe Doran, ucciso sulla sua nave ad Approdo del Re',
+            en: 'Prince Doran’s son, killed aboard his ship at King’s Landing',
+          },
+        },
       ],
       log: {
         it: 'Passeggia nei Giardini dell’Acqua con la principessa Myrcella, la sua promessa sposa. Jaime Lannister e Bronn arrivano a prenderla vestiti da soldati dorniani, con le vesti macchiate di sangue. Trystane mette mano alla spada, e Bronn stende il principe.',
@@ -593,6 +603,15 @@ export const season5: ThronesSaga = {
           episode: 44,
           chapter: 228,
           value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+        // Stage 6 (#1961), the show's alone, with the role of the same scene:
+        // Jaime tells the small council that the women have overthrown House
+        // Martell, "Oathbreaker" (episode 53; Game of Thrones Wiki).
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Dorne', en: 'Dorne' },
         },
       ],
     },

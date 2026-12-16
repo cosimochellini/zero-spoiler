@@ -41,7 +41,11 @@ owner checks or omitted.
   (Cersei I, told by Kevan). He shows the placeholder bust (`PERSON`) until
   #1962 draws him, and is `pending` → #1971 in the relationship registry. His
   name is said from 45 (`nameSaidAt`), for Stannis's cards; Samwell's story at 4
-  / 27, which named him before both gates, now calls Sam a lord's son.
+  / 27, which named him before both gates, now calls Sam a lord's son. Two show
+  stories at 28 / 190, Samwell's and Gilly's, give his first name alone, which
+  the episode itself tells; the leak test reads the full name only. Maidenpool:
+  his taking it is reported at 218 and he is placed there at 235, but 240 is the
+  first chapter that shows him in command, and the later pin is kept.
 
 ## Earlier records stepped
 
@@ -54,6 +58,9 @@ The show's alone:
 - **Ellaria** (`season-3.ts`): Prince Doran's killer at 51 / 344; in control of
   Dorne at 53 / 344 ("Oathbreaker", where Jaime tells the small council); allied
   with House Tyrell and Daenerys at 60 / 344.
+- **Ellaria** and **Obara**: affiliation from House Martell to Dorne at 53 /
+  344, where Jaime says they have overthrown the house.
+- **Trystane** (`season-5.ts`): the closing role at 51 / 310, with his status.
 - **Obara** (`season-5.ts`): Trystane's killer at 51 / 310; in control of Dorne
   with Ellaria at 53 / 344; allied with House Tyrell and Daenerys at 60 / 344.
 - **Olenna** (`season-3.ts`): leaving King's Landing at 57 / 344 ("The Broken
@@ -90,7 +97,10 @@ Checked, not stepped:
 - The waiting pins of section 9 of `game-of-thrones-stage-6-waiting.md` are
   #1991's; not touched here.
 - Sam's and Gilly's visits to Horn Hill, Oldtown and the Citadel in the show are
-  place steps, handed on to #1991 with the notes the waiting list holds for it.
+  place steps, handed on to #1991. The waiting list's notes name only Oldtown
+  and the Citadel: Horn Hill (56) is in `game-of-thrones-season-6-places.md`.
+- Sam's role at the Citadel in the show is written here, at 60 / 344. The
+  waiting list's note on it for #1991 is done; don't write it twice.
 
 ## Pending or owner check
 
@@ -124,8 +134,9 @@ both fandom wikis' pages. None is on file under another id.
 ## Omitted
 
 - **Little Sam**, Gilly's son in the show: an infant, as in the earlier stages.
-- **Descriptors:** the maester at the Citadel's desk and the captain of the
-  Dornish guards in the show.
+- **Descriptors:** the maester at the Citadel's desk, the Archmaester he speaks
+  of (60, not seen and not named) and the captain of the Dornish guards in the
+  show.
 - **Only mentioned:** Symun Fossoway, and Sam's two unnamed sisters.
 - **Alleras**, **Marwyn** and **Pate**: on file from stage 5; _Dance_ has no
   Oldtown chapter.
