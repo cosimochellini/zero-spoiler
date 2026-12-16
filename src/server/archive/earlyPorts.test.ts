@@ -26,7 +26,6 @@ const ORIGINS = [
   { owner: 'genzo', place: 'cocoyasi-village', episode: 32, chapter: 77 },
   { owner: 'bell-mere', place: 'cocoyasi-village', episode: 34, chapter: 78 },
   { owner: 'gold-roger', place: 'loguetown', episode: 49, chapter: 99 },
-  { owner: 'bartolomeo', place: 'loguetown', episode: 726, chapter: 795 },
   { owner: 'tonjit', place: 'long-ring-long-land', episode: 208, chapter: 315 },
 ]
 

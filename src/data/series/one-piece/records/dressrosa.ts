@@ -1423,15 +1423,7 @@ export const dressrosa: OnePieceSaga = {
           },
         },
       ],
-      origin: [
-        // Held to 795, where the table already opens episode 726.
-        {
-          episode: 726,
-          chapter: 795,
-          place: 'loguetown',
-          value: { it: 'Rogue Town, East Blue', en: 'Loguetown, East Blue' },
-        },
-      ],
+      origin: [{ episode: 726, value: { it: 'East Blue', en: 'East Blue' } }],
       epithet: [
         { episode: 636, value: { it: 'Il Cannibale', en: 'the Cannibal' } },
       ],
