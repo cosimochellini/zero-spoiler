@@ -1895,16 +1895,19 @@ export const eastBlueChronicles = {
         },
       },
     },
+    // The cover story of chapters 83–119 tells it; the trip to headquarters
+    // is the cover of chapter 113, adapted in episode 68.
     {
       episode: 68,
+      chapter: 113,
       value: {
         title: {
           it: 'Non congedati, dopotutto',
           en: 'Not dismissed after all',
         },
         body: {
-          it: 'Ora mozzi al 153° Distaccamento di Villa di Conchiglia, Kobi e [[helmeppo|Hermeppo]] puliscono i corridoi dove comandava [[morgan|Morgan]], in attesa di consegnarlo al processo. Morgan si libera delle catene, prende Hermeppo in ostaggio e fugge su una barca rubata. Kobi si getta davanti al cannone della base perché i soldati non sparino sul suo amico, poi nuota fino alla barca e vi sale, dicendo a Morgan che non è più solo. Morgan getta via entrambi i ragazzi, senza la voglia di ucciderli. Pronti a essere congedati, Kobi e Hermeppo vengono invece avvisati: un viceammiraglio in visita li porta al Quartier Generale della Marina per l’addestramento.',
-          en: 'Now chore boys at Shells Town’s 153rd Branch, Koby and [[helmeppo|Helmeppo]] scrub the halls where [[morgan|Morgan]] once ruled, waiting to hand him over for trial. Morgan breaks his chains, seizes Helmeppo hostage, and rows off in a stolen boat. Koby blocks the base’s cannon so soldiers cannot fire on his friend, then swims after the boat and climbs aboard, telling Morgan he is not alone anymore. Morgan flings both boys aside rather than kill them. Braced to be dismissed, Koby and Helmeppo are told instead to pack: a visiting vice admiral is taking them to Marine Headquarters for training.',
+          it: 'Ora mozzi al 153° Distaccamento di Villa di Conchiglia, Kobi e [[helmeppo|Hermeppo]] puliscono i corridoi dove comandava [[morgan|Morgan]], poi salgono sulla nave che deve consegnarlo al processo. Morgan ferisce il viceammiraglio venuto a prenderlo in custodia, prende Hermeppo in ostaggio e fugge su una piccola barca. Kobi non lascia che i marine sparino sul suo amico, e in mare aperto Hermeppo si ribella al padre. Tornati sulla nave della Marina, i due aspettano la punizione. Il viceammiraglio invece li porta con sé al Quartier Generale della Marina.',
+          en: 'Now chore boys at Shells Town’s 153rd Branch, Koby and [[helmeppo|Helmeppo]] scrub the halls where [[morgan|Morgan]] once ruled, then sail on the ship that is to hand him over for trial. Morgan slashes the vice admiral who comes to take him into custody, seizes Helmeppo as a hostage and escapes in a small boat. Koby will not let the Marines fire on his friend, and out at sea Helmeppo turns against his father. Back on the Marine ship, the two of them wait to be punished. Instead the vice admiral takes them with him to Marine Headquarters.',
         },
       },
     },

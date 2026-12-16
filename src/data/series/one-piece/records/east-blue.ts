@@ -1852,6 +1852,22 @@ export const eastBlue: OnePieceSaga = {
           episode: 10,
           value: { it: 'Pirati del Gatto Nero', en: 'Black Cat Pirates' },
         },
+        // The two sources enlist him apart. The manga does it in the cover of
+        // chapter 172, which no episode adapts (its episode only orders it);
+        // the anime first shows him a Marine in episode 128 (its chapter only
+        // orders it).
+        {
+          episode: 128,
+          chapter: 172,
+          source: 'chapter',
+          value: { it: 'Marina', en: 'Marines' },
+        },
+        {
+          episode: 128,
+          chapter: 214,
+          source: 'episode',
+          value: { it: 'Marina', en: 'Marines' },
+        },
       ],
     },
     'merry': {
@@ -2092,20 +2108,31 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 20,
+          chapter: 46,
           value: {
             it: 'Baratie, proprietario e capocuoco',
             en: 'Baratie, owner and head chef',
           },
         },
+        // Krieg tells his past as a pirate captain in chapter 48, episode 23.
         {
-          episode: 21,
+          episode: 23,
+          chapter: 48,
           value: {
             it: 'Ex capitano pirata, adesso cuoco',
             en: 'Former pirate captain, now a chef',
           },
         },
       ],
-      epithet: [{ episode: 21, value: { it: 'Gamba Rossa', en: 'Red Leg' } }],
+      // Krieg names him on the last page of chapter 47 (p. 19); episode 23's
+      // title is the first place the anime surely says it.
+      epithet: [
+        {
+          episode: 23,
+          chapter: 47,
+          value: { it: 'Gamba Rossa', en: 'Red Leg' },
+        },
+      ],
     },
     'gin': {
       chronicle: eastBlueChronicles.gin,
@@ -2699,7 +2726,8 @@ export const eastBlue: OnePieceSaga = {
         },
         // Smoker refuses their promotion in chapter 212. A subordinate first
         // addresses her by her new rank, ensign, in chapter 439 (p. 16),
-        // adapted in episode 324.
+        // adapted in episode 324. The wiki's summary of that chapter says
+        // sergeant, the English edition's word for her old rank (#2151).
         {
           episode: 324,
           chapter: 439,

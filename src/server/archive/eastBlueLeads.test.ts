@@ -4,8 +4,11 @@ import {
   chapterAtEpisode,
   episodeAtChapter,
 } from '~/data/series/one-piece/chapter-table'
+import type { Bookmark } from '~/lib/progress/episode'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
+
+import { readerFor } from './reader.server'
 
 const { archive } = loadedSeries('one-piece')
 
@@ -69,5 +72,39 @@ describe('the East Blue leads’ dated steps', () => {
   it('moves episode 14 to chapter 34 and chapter 33 back to episode 13', () => {
     // Kaya’s 14/34 story is the only pin here that moves the table.
     expect([chapterAtEpisode(14), episodeAtChapter(33)]).toStrictEqual([34, 13])
+  })
+})
+
+function at(unit: 'chapter' | 'episode', count: number): Bookmark {
+  return unit === 'episode' ?
+      { mode: 'episode', episode: count }
+    : { mode: 'chapter', chapter: count }
+}
+
+describe('the East Blue dossier facts checked in #2151', () => {
+  it.each([
+    ['episode', 23],
+    ['chapter', 47],
+  ] as const)('calls Zeff Red Leg from %s %i, not before', (unit, gate) => {
+    const epithet = (count: number): string | undefined =>
+      archive.latestOf(
+        readerFor(archive, at(unit, count), 'en'),
+        recordIn(archive, 'zeff'),
+        'epithet',
+      )?.en
+
+    expect(epithet(gate - 1)).toBeUndefined()
+    expect(epithet(gate)).toBe('Red Leg')
+  })
+
+  it('tells Koby’s trip to headquarters at episode 68 and chapter 113', () => {
+    const story = archive
+      .datedOf(recordIn(archive, 'koby'), 'chronicle')
+      .find(({ value }) => value.title.en === 'Not dismissed after all')
+
+    expect(story?.gate).toMatchObject({
+      revealedAtEpisode: 68,
+      revealedAtChapter: 113,
+    })
   })
 })

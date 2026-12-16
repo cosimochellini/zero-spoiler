@@ -1500,7 +1500,7 @@ export const CHRONICLE_SOURCES = {
     },
     68: {
       source: 'https://onepiece.fandom.com/wiki/Episode_68',
-      note: 'Koby and Helmeppo are chore boys at Shells Town after Morgan’s fall; Morgan is being escorted to a visiting vice admiral’s custody for trial, breaks free and takes Helmeppo hostage, Koby stops the cannon and swims out to talk Morgan down, and the vice admiral — Monkey D. Garp, filed at episode 313 and so left unnamed here — takes both boys to Marine Headquarters instead of dismissing them.',
+      note: 'Koby and Helmeppo are chore boys at Shells Town after Morgan’s fall; Morgan is being escorted to a visiting vice admiral’s custody for trial, slashes him and takes Helmeppo hostage, Koby stops the Marines firing on the boat, Helmeppo turns on his father, and the vice admiral — Monkey D. Garp, filed at episode 313 and so left unnamed here — takes both boys to Marine Headquarters instead of dismissing them. Cut to what both media tell (#2151): the anime’s cannon, Koby’s swim and Morgan throwing both boys off are episode-only (Episode_68 Anime Notes: the manga has Koby hold guns; in the cover story Helmeppo swims back alone); Diary_of_Koby-Meppo: covers 88–96 (escort ship, slash, hostage, escape), 97–101 (Koby obstructs the bombardment), 102–106 (Helmeppo abandons his father and swims back), 108–110 (the apology), 112 (Garp takes them under his wing), 113 (the cover title names headquarters). Chapter: 113, the last event.',
     },
     315: {
       source: 'https://onepiece.fandom.com/wiki/Episode_315',
