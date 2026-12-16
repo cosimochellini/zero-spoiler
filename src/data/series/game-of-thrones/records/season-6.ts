@@ -295,7 +295,7 @@ export const season6: ThronesSaga = {
     // `docs/content-provenance/game-of-thrones-season-6-meereen.md`.
     //
     // Show only: his log is "The Red Woman"'s (episode 51). Two of his
-    // riders bring him Daenerys as a gift; he means to bed her until she
+    // riders bring him Daenerys as a gift; he means to rape her until she
     // says she is Khal Drogo's widow, then frees her and gives his word
     // that no one will harm her; she asks to go back to Meereen, and his
     // wife tells her a khal's widow must stay with the dosh khaleen in
@@ -307,8 +307,8 @@ export const season6: ThronesSaga = {
         en: 'Khal at the head of a Dothraki khalasar',
       },
       log: {
-        it: 'Due dei suoi cavalieri gli portano in dono Daenerys, prigioniera. Moro vuole giacere con lei, finché Daenerys non gli dice di essere la vedova di khal Drogo. Allora le libera le mani e le dà la sua parola che nessuno le farà del male. Daenerys chiede di essere riportata a Meereen, ma la vedova di un khal deve passare il resto dei suoi giorni tra le dosh khaleen, a Vaes Dothrak.',
-        en: 'Two of his riders bring him Daenerys as a gift, a captive. Moro means to bed her, until Daenerys tells him she is Khal Drogo’s widow. Then he frees her hands and gives his word that no one will harm her. Daenerys asks to be taken back to Meereen, but a khal’s widow must spend the rest of her days among the dosh khaleen in Vaes Dothrak.',
+        it: 'Due dei suoi cavalieri gli portano in dono Daenerys, prigioniera. Moro vuole prenderla con la forza, finché Daenerys non gli dice di essere la vedova di khal Drogo. Allora le libera le mani e le dà la sua parola che nessuno le farà del male. Daenerys chiede di essere riportata a Meereen, ma la vedova di un khal deve passare il resto dei suoi giorni tra le dosh khaleen, a Vaes Dothrak.',
+        en: 'Two of his riders bring him Daenerys as a gift, a captive. Moro means to force himself on her, until Daenerys tells him she is Khal Drogo’s widow. Then he frees her hands and gives his word that no one will harm her. Daenerys asks to be taken back to Meereen, but a khal’s widow must spend the rest of her days among the dosh khaleen in Vaes Dothrak.',
       },
       status: [
         { episode: 51, chapter: 344, source: 'episode', value: 'alive' },
@@ -342,8 +342,8 @@ export const season6: ThronesSaga = {
         en: 'Doran Martell’s son, come to Meereen to marry Daenerys',
       },
       log: {
-        it: 'Il principe Doran Martell lo manda in segreto oltre il mare dalla regina Daenerys, con pochi compagni. Tre di loro muoiono in un attacco di corsari durante il viaggio. A Volantis nessuna nave vuole portare a Meereen i superstiti, che si arruolano sotto falso nome nella Compagnia del Vento, una compagnia di mercenari al soldo di Yunkai. Il loro capitano li manda a Meereen fingendo che abbiano disertato. Lì Quentyn mostra a Daenerys un patto segreto, con cui Dorne prometteva la propria sorella Arianne in sposa a Viserys, il fratello di Daenerys, e si offre come marito al posto suo. Daenerys lo respinge: sta per sposare Hizdahr zo Loraq.',
-        en: 'Prince Doran Martell sends him across the sea in secret to Queen Daenerys, with a few companions. Three of them die when corsairs attack their ship on the way. In Volantis no ship will take the survivors to Meereen, so they sign on under false names with the Windblown, a sellsword company in the pay of Yunkai. The company’s captain sends them to Meereen to pose as deserters. There Quentyn shows Daenerys a secret pact by which Dorne promised his sister Arianne to Daenerys’s brother Viserys, and offers himself as her husband in Viserys’s place. Daenerys turns him down: she is to marry Hizdahr zo Loraq.',
+        it: 'Il principe Doran Martell lo manda in segreto oltre il mare dalla regina Daenerys, con pochi compagni. Tre di loro muoiono in un attacco di corsari durante il viaggio. A Volantis nessuna nave vuole portare a Meereen i superstiti, che si arruolano sotto falso nome nella Compagnia del Vento, una compagnia di mercenari al soldo di Yunkai. Il loro capitano li manda a Meereen fingendo che abbiano disertato. Lì Quentyn mostra a Daenerys un patto segreto, con cui Arianne, la sorella di Quentyn, era promessa in sposa a Viserys, il fratello di Daenerys, e si offre come marito al posto suo. Daenerys lo respinge: sta per sposare Hizdahr zo Loraq.',
+        en: 'Prince Doran Martell sends him across the sea in secret to Queen Daenerys, with a few companions. Three of them die when corsairs attack their ship on the way. In Volantis no ship will take the survivors to Meereen, so they sign on under false names with the Windblown, a sellsword company in the pay of Yunkai. The company’s captain sends them to Meereen to pose as deserters. There Quentyn shows Daenerys a secret pact that promised his sister Arianne in marriage to Daenerys’s brother Viserys, and offers himself as her husband in Viserys’s place. Daenerys turns him down: she is to marry Hizdahr zo Loraq.',
       },
       status: [
         { episode: 56, chapter: 315, source: 'chapter', value: 'alive' },
