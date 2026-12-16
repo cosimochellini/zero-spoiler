@@ -145,7 +145,7 @@ export const NEN_ABILITIES: FiledAbilities = {
     }),
     ability(['little-flower', 'Little Flower'], [64, 142, 'vermilion'], {
       en: 'A hand closes on its target, and a blast bursts from the palm. A player who attacks from behind is caught by it in the face.',
-      it: 'Una mano afferra il bersaglio e dal palmo esplode una deflagrazione. Un giocatore che attacca alle spalle ne viene colpito in pieno volto.',
+      it: 'Una mano afferra il bersaglio e dal palmo parte un’esplosione. Un giocatore che attacca alle spalle ne viene colpito in pieno volto.',
     }),
     ability(['countdown-bomb', 'Countdown'], [64, 143, 'vermilion'], {
       en: 'Touching a target while saying a keyword plants a bomb on them. Once the user has explained the rules, the bombs appear on their bodies and their counters start to fall.',
@@ -167,8 +167,8 @@ export const NEN_ABILITIES: FiledAbilities = {
       name: { en: 'Paper', it: 'Carta' },
     },
     ability(['fourteen-devils', '14 Devils'], [69, 161, 'vermilion'], {
-      en: 'Figures made of aura, each with a domed head, take the court as a dodgeball team. One of them acts as the referee.',
-      it: 'Figure fatte di aura, ognuna con una testa a cupola, scendono in campo come squadra di palla avvelenata. Una fa da arbitro.',
+      en: 'Figures made of aura take the court as a dodgeball team. One of them acts as the referee.',
+      it: 'Figure fatte di aura scendono in campo come squadra di palla avvelenata. Una di loro fa da arbitro.',
     }),
     ability(
       ['magical-esthetician', 'Magical Esthetician'],
