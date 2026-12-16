@@ -29612,6 +29612,16 @@
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=425809",
       "contentSha256": "fef7a46549af9a42f7cc7b8ea5027253b998bb7ce46cd638a8b1e445f154fd6a"
     },
+    "hxh-en-Needle_People-353784.json": {
+      "locale": "en",
+      "title": "Needle People",
+      "revision": 353784,
+      "revisionDate": "2023-03-28T01:30:58Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Needle_People",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=353784",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=353784",
+      "contentSha256": "cb46e74db3167b1bc9610553b8575b5646ee06b458908ea1ed9ecbc0b3a061c4"
+    },
     "hxh-en-Neferpitou-425732.json": {
       "locale": "en",
       "title": "Neferpitou",
