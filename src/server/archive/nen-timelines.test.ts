@@ -25,7 +25,11 @@ const TIMELINES: Timeline[] = [
     ],
   ],
   ['biscuit-krueger', 'ability', [[72, 171, 'magical-esthetician']]],
-  ['genthru', 'ability', [[65, 144, 'little-flower countdown', 'chapter']]],
+  [
+    'genthru',
+    'ability',
+    [[65, 144, 'little-flower countdown-bomb', 'chapter']],
+  ],
   ['genthru', 'nen', [[65, 144, 'unknown', 'chapter']]],
   ['razor', 'nen', [[67, 145, 'unknown']]],
   ['razor', 'ability', [[69, 161, 'fourteen-devils']]],

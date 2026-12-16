@@ -196,7 +196,7 @@ export const ABILITY_SCENES = {
   'memory-bomb': [56, 112],
   'scissor-hands': [63, 137],
   'little-flower': [64, 142],
-  'countdown': [64, 143],
+  'countdown-bomb': [64, 143],
   'rock': [65, 145],
   'paper': [65, 145],
   'fourteen-devils': [69, 161],

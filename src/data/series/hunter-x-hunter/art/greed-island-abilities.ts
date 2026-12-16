@@ -85,7 +85,7 @@ export const GREED_ISLAND_ABILITY_DRAWINGS = {
   // hatched, and its counter window in tint, left blank: Countdown, the bombs
   // that appear on the alliance's bodies, episode 64 / chapter 143. No
   // digits.
-  'countdown': [
+  'countdown-bomb': [
     { d: 'M0 118 C44 110 100 102 160 92 M0 170 C46 160 102 148 160 136' },
     {
       d: 'M122 102 l6 -4 M136 100 l6 -4 M150 98 l6 -4 M126 144 l6 -4 M140 142 l6 -4',

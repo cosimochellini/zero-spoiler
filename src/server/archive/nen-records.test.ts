@@ -45,7 +45,7 @@ const ABILITIES: (Pin & { id: string })[] = [
   { id: 'memory-bomb', episode: 56, chapter: 112 },
   { id: 'scissor-hands', episode: 63, chapter: 137 },
   { id: 'little-flower', episode: 64, chapter: 142 },
-  { id: 'countdown', episode: 64, chapter: 143 },
+  { id: 'countdown-bomb', episode: 64, chapter: 143 },
   { id: 'rock', episode: 65, chapter: 145 },
   { id: 'paper', episode: 65, chapter: 145 },
   { id: 'fourteen-devils', episode: 69, chapter: 161 },

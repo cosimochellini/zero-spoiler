@@ -514,7 +514,7 @@ export const greedIsland: HunterSaga = {
           episode: 65,
           chapter: 144,
           source: 'chapter',
-          value: ['little-flower', 'countdown'],
+          value: ['little-flower', 'countdown-bomb'],
         },
       ],
       chronicle: greedIslandChronicles.genthru,

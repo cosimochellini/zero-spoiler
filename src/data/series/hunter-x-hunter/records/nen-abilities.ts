@@ -147,7 +147,7 @@ export const NEN_ABILITIES: FiledAbilities = {
       en: 'A hand closes on its target, and a blast bursts from the palm. A player who attacks from behind is caught by it in the face.',
       it: 'Una mano afferra il bersaglio e dal palmo esplode una deflagrazione. Un giocatore che attacca alle spalle ne viene colpito in pieno volto.',
     }),
-    ability(['countdown', 'Countdown'], [64, 143, 'vermilion'], {
+    ability(['countdown-bomb', 'Countdown'], [64, 143, 'vermilion'], {
       en: 'Touching a target while saying a keyword plants a bomb on them. Once the user has explained the rules, the bombs appear on their bodies and their counters start to fall.',
       it: 'Toccando un bersaglio mentre pronuncia una parola chiave, chi usa l’abilità gli piazza addosso una bomba. Spiegate le regole, le bombe compaiono sui corpi e i loro contatori iniziano a scendere.',
     }),
