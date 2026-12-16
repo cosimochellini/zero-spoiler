@@ -4206,6 +4206,40 @@ export const season1: ThronesSaga = {
             en: 'Escaped from Winterfell, brought to Stannis Baratheon’s camp',
           },
         },
+        // Stage 6 (#1959), the show's alone: he parts from Sansa to go home in
+        // "Home" (episode 52), reaches Pyke and backs his sister for the throne
+        // in "Book of the Stranger" (54), and flees with her after the
+        // kingsmoot in "The Door" (55) (Game of Thrones Wiki, the three
+        // episodes). No chapter tells the first, so 344 orders it; The
+        // Sacrifice (334) and The Wayward Bride (298), which episodes 54 and 55
+        // list, order the others.
+        {
+          episode: 52,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'In viaggio verso casa, alle Isole di Ferro',
+            en: 'On his way home to the Iron Islands',
+          },
+        },
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'episode',
+          value: {
+            it: 'Tornato a Pyke, sostiene la sorella nella successione al padre',
+            en: 'Back at Pyke, backing his sister to succeed their father',
+          },
+        },
+        {
+          episode: 55,
+          chapter: 298,
+          source: 'episode',
+          value: {
+            it: 'Fuggito dalle Isole di Ferro con la sorella',
+            en: 'Fled from the Iron Islands with his sister',
+          },
+        },
         // #1955: the show alone. In "The Broken Man" (57) he and his sister
         // stop over in Volantis with the Iron Fleet, and she tells him she
         // means to take it to Meereen and Daenerys before Euron does,
@@ -4992,6 +5026,63 @@ export const season1: ThronesSaga = {
             en: 'Lord Commander of the Kingsguard, at Riverrun after its surrender',
           },
         },
+        // Stage 6 (#1959), the show's alone: he takes the siege over from the
+        // Freys in "The Broken Man" (episode 57), Riverrun yields to him in "No
+        // One" (58), and he is back in the capital with his army in "The Winds
+        // of Winter" (60) (Game of Thrones Wiki, the three episodes). Jaime V
+        // (259) and Jaime VII (270), which episodes 57 and 58 list, order the
+        // first two; no chapter tells the last, so 344 orders it.
+        {
+          episode: 57,
+          chapter: 259,
+          source: 'episode',
+          value: {
+            it: 'Alla guida dell’esercito Lannister che assedia Delta delle Acque',
+            en: 'At the head of the Lannister army besieging Riverrun',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'episode',
+          value: {
+            it: 'Alla guida dell’esercito Lannister, ha ottenuto la resa di Delta delle Acque',
+            en: 'At the head of the Lannister army, after Riverrun’s surrender',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Alla guida dell’esercito Lannister, tornato ad Approdo del Re',
+            en: 'At the head of the Lannister army, back in King’s Landing',
+          },
+        },
+        // Stage 6 (#1959), the books' alone: he ends the siege of Raventree
+        // Hall in Jaime I of A Dance with Dragons (chapter 320). In Cersei I
+        // (chapter 326) Kevan tells Cersei that he has been missing since
+        // Raventree (A Wiki of Ice and Fire, Chapters 48 and 54). "No One" (58)
+        // and "Blood of My Blood" (56), which list the chapters, only order
+        // them.
+        {
+          episode: 58,
+          chapter: 320,
+          source: 'chapter',
+          value: {
+            it: 'Lord Comandante della Guardia reale, ha posto fine all’assedio di Raventree Hall',
+            en: 'Lord Commander of the Kingsguard, who ended the siege of Raventree Hall',
+          },
+        },
+        {
+          episode: 56,
+          chapter: 326,
+          source: 'chapter',
+          value: {
+            it: 'Lord Comandante della Guardia reale, scomparso nelle Terre dei Fiumi',
+            en: 'Lord Commander of the Kingsguard, missing in the riverlands',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
@@ -5011,6 +5102,9 @@ export const season1: ThronesSaga = {
         // (310), where his 49 story sits, only order them.
         { episode: 46, chapter: 247, source: 'episode', value: 'captured' },
         { episode: 49, chapter: 310, source: 'episode', value: 'alive' },
+        // Stage 6 (#1959), the books' alone: missing, with his role at chapter
+        // 326.
+        { episode: 56, chapter: 326, source: 'chapter', value: 'missing' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
     },
@@ -5033,6 +5127,15 @@ export const season1: ThronesSaga = {
             it: 'Al servizio di Daenerys Targaryen',
             en: 'Daenerys Targaryen’s service',
           },
+        },
+        // #1957, the books' alone: he signs the register of the Second
+        // Sons in Tyrion XII (Chapter 66, site 338), ordered at 60, the
+        // episode at the same point of the stage.
+        {
+          episode: 60,
+          chapter: 338,
+          source: 'chapter',
+          value: { it: 'Secondi Figli', en: 'Second Sons' },
         },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
@@ -5161,8 +5264,9 @@ export const season1: ThronesSaga = {
         // (episode 47), where Yezzan buys Jorah and then Tyrion, and Tyrion
         // X (Chapter 47, site 319), where Yezzan buys Tyrion and Penny and
         // then Jorah (Game of Thrones Wiki, the episode and Malko; A Wiki of
-        // Ice and Fire, Chapter 47). Yezzan is not filed, so the text does
-        // not name him.
+        // Ice and Fire, Chapter 47). Yezzan is filed for the books alone
+        // (#1957), and this step is the show's too, so the text does not name
+        // him.
         {
           episode: 47,
           chapter: 319,
@@ -5171,9 +5275,9 @@ export const season1: ThronesSaga = {
             en: 'Slave, bought by the same master as Jorah Mormont',
           },
         },
-        // The show's alone from here: the books' Tyrion stays a slave of the
-        // Yunkai'i outside Meereen and never meets Daenerys in A Dance with
-        // Dragons. Brought before her, he is spared and kept as her adviser
+        // The show's alone: the books' Tyrion never meets Daenerys in A Dance
+        // with Dragons (his own steps, #1957, close the list). Brought before
+        // her, he is spared and kept as her adviser
         // in "Hardhome" (episode 48; Game of Thrones Wiki, the episode),
         // ordered at Tyrion XII (Chapter 66, site 338), the one Tyrion
         // chapter the episode page lists.
@@ -5223,6 +5327,30 @@ export const season1: ThronesSaga = {
             en: 'Hand of the Queen to Daenerys',
           },
         },
+        // #1957, the books' alone. He leads Jorah and another slave to the
+        // tents of the Second Sons and their commander takes them in: Tyrion
+        // XI (Chapter 57, site 329). He signs the company's register in
+        // Tyrion XII (Chapter 66, site 338; A Wiki of Ice and Fire, both).
+        // No season-6 episode page lists either, so the same point of the
+        // stage orders them.
+        {
+          episode: 58,
+          chapter: 329,
+          source: 'chapter',
+          value: {
+            it: 'Schiavo in fuga, accolto dai Secondi Figli',
+            en: 'Runaway slave, taken in by the Second Sons',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 338,
+          source: 'chapter',
+          value: {
+            it: 'Arruolato nei Secondi Figli, mercenari al soldo di Yunkai',
+            en: 'Enlisted in the Second Sons, sellswords in Yunkai’s pay',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
@@ -5241,9 +5369,11 @@ export const season1: ThronesSaga = {
         // delivered to the queen (A Wiki of Ice and Fire, Chapter 22).
         { episode: 43, chapter: 294, value: 'captured' },
         // The show's alone: Daenerys spares him and takes him into her
-        // service, "Hardhome" (episode 48), ordered at Tyrion XII (338). The
-        // books keep him a slave past the stage.
+        // service, "Hardhome" (episode 48), ordered at Tyrion XII (338).
         { episode: 48, chapter: 338, source: 'episode', value: 'alive' },
+        // #1957, the books' alone: out of his owner's camp in Tyrion XI
+        // (329), as his role step says.
+        { episode: 58, chapter: 329, source: 'chapter', value: 'alive' },
       ],
     },
     'tywin-lannister': {
@@ -5711,6 +5841,35 @@ export const season1: ThronesSaga = {
           source: 'chapter',
           value: { it: 'Lord di Stokeworth', en: 'Lord of Stokeworth' },
         },
+        // Stage 6 (#1959), the show's alone: he sails home from Dorne with
+        // Jaime in "Mother's Mercy" (episode 50), and the ship reaches King's
+        // Landing in "The Red Woman" (51), where he is not seen; in "Blood of
+        // My Blood" (56) Jaime means to send him for hired killers (Game of
+        // Thrones Wiki, the three episodes). No chapter tells it, so 344
+        // orders it.
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere tornato da Dorne, al servizio di Jaime',
+            en: 'Knight back from Dorne, in Jaime’s service',
+          },
+        },
+        // Stage 6 (#1959), the show's alone: he rides with Jaime to Riverrun in
+        // "The Broken Man" (episode 57), and is still beside him at the Twins
+        // and on the return to King's Landing in "The Winds of Winter" (60)
+        // (Game of Thrones Wiki, the two episodes). Jaime V (259), which
+        // episode 57 lists, only orders it.
+        {
+          episode: 57,
+          chapter: 259,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere al seguito di Jaime e dell’esercito Lannister',
+            en: 'Knight riding with Jaime and the Lannister army',
+          },
+        },
       ],
       status: [
         { episode: 4, chapter: 32, value: 'alive' },
@@ -5835,6 +5994,32 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Signore del Guado e di Delta delle Acque',
             en: 'Lord of the Crossing and of Riverrun',
+          },
+        },
+        // Stage 6 (#1959), the show's alone: Petyr Baelish tells Sansa that
+        // Brynden Tully has retaken Riverrun in "The Door" (episode 55), and
+        // Walder hears of the loss in "Blood of My Blood" (56); Edmure yields
+        // the castle to the Lannisters and the Freys in "No One" (58) (Game of
+        // Thrones Wiki, the three episodes). The chapter "The Door" lists for
+        // the talk, Sansa I of A Feast for Crows (236), tells of a siege, not
+        // of a castle retaken, so 344 orders the first; Jaime VII (270), which
+        // episode 58 lists, orders the second.
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Signore del Guado, ha perso Delta delle Acque',
+            en: 'Lord of the Crossing, who has lost Riverrun',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'episode',
+          value: {
+            it: 'Signore del Guado, con Delta delle Acque di nuovo in mano ai Frey',
+            en: 'Lord of the Crossing, with Riverrun back in Frey hands',
           },
         },
       ],
@@ -6331,6 +6516,30 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Disertore della Guardia Reale',
             en: 'Deserter from the Kingsguard',
+          },
+        },
+        // Stage 6 (#1959), the show's alone, with his status at 57: the septon
+        // who nursed him is hanged and his people are killed while he cuts wood
+        // in "The Broken Man" (episode 57), and Beric Dondarrion asks him to
+        // join his men in "No One" (58) (Game of Thrones Wiki, the two
+        // episodes). The septon's name is pending, so the text leaves it out.
+        // No chapter tells either, so 344 orders them.
+        {
+          episode: 57,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Sopravvissuto al massacro della comunità che lo aveva accolto',
+            en: 'Survivor of the massacre of the community that took him in',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Invitato a unirsi alla Fratellanza senza vessilli',
+            en: 'Asked to join the Brotherhood Without Banners',
           },
         },
       ],
@@ -6968,8 +7177,8 @@ export const season1: ThronesSaga = {
             en: 'Slave, bought by the same master as Tyrion Lannister',
           },
         },
-        // The show's alone from here: the books' Jorah stays a slave of the
-        // Yunkai'i past the stage. Daenerys banishes him from the city again,
+        // The show's alone (the books' steps, #1957, close the list).
+        // Daenerys banishes him from the city again,
         // and he goes back to Yezzan of his own will to fight in the pits,
         // in "Hardhome" (episode 48; Game of Thrones Wiki, the episode,
         // Jorah Mormont and Yezzan zo Qaggaz, where Yezzan notes he is now
@@ -7033,6 +7242,29 @@ export const season1: ThronesSaga = {
             en: 'Knight sent by Daenerys to find a cure for his greyscale',
           },
         },
+        // #1957, the books' alone, as Tyrion's steps of the same chapters:
+        // taken in by the Second Sons in Tyrion XI (Chapter 57, site 329),
+        // and on their register in Tyrion XII (Chapter 66, site 338), where
+        // Tyrion signs below his name (the German Ice and Fire wiki's
+        // synopsis; A Wiki of Ice and Fire has him armed by the company).
+        {
+          episode: 58,
+          chapter: 329,
+          source: 'chapter',
+          value: {
+            it: 'Schiavo in fuga, accolto dai Secondi Figli con Tyrion Lannister',
+            en: 'Runaway slave, taken in by the Second Sons with Tyrion Lannister',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 338,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere arruolato nei Secondi Figli, mercenari al soldo di Yunkai',
+            en: 'Knight enlisted in the Second Sons, sellswords in Yunkai’s pay',
+          },
+        },
       ],
       log: {
         it: 'Ha lasciato i Sette Regni e vive in esilio a Essos. Conosce i Dothraki e le loro usanze. A Pentos è tra gli ospiti riuniti intorno a khal Drogo e ai Targaryen.',
@@ -7050,6 +7282,9 @@ export const season1: ThronesSaga = {
         // to the pits by his own choice, "Hardhome" (episode 48), ordered at
         // Tyrion XII (338).
         { episode: 48, chapter: 338, source: 'episode', value: 'alive' },
+        // #1957, the books' alone: out of his owner's camp in Tyrion XI
+        // (329), as his role step says.
+        { episode: 58, chapter: 329, source: 'chapter', value: 'alive' },
         // Dies at Winterfell in "The Long Night" (episode 70), the show's alone.
         { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],
@@ -7061,6 +7296,15 @@ export const season1: ThronesSaga = {
             it: 'Casa Mormont, in esilio',
             en: 'House Mormont, in exile',
           },
+        },
+        // #1957, the books' alone: he signs the register of the Second
+        // Sons in Tyrion XII (Chapter 66, site 338), ordered at 60, the
+        // episode at the same point of the stage.
+        {
+          episode: 60,
+          chapter: 338,
+          source: 'chapter',
+          value: { it: 'Secondi Figli', en: 'Second Sons' },
         },
       ],
     },
@@ -9131,6 +9375,20 @@ export const season1: ThronesSaga = {
           chapter: 35,
           value: { it: 'Cavaliere di Casa Tully', en: 'Knight of House Tully' },
         },
+        // Stage 6 (#1959), the show's alone: Petyr Baelish tells Sansa that he
+        // has retaken Riverrun, in "The Door" (episode 55; Game of Thrones
+        // Wiki, the episode). In the books he never lost it, and the chapter
+        // the episode lists for the talk, Sansa I of A Feast for Crows (236),
+        // tells only of the siege, so 344 orders it.
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere di Casa Tully, ha ripreso Delta delle Acque',
+            en: 'Knight of House Tully, who has retaken Riverrun',
+          },
+        },
         // Stage 5 (#1849): he holds Riverrun against the Lannister and Frey
         // siege, in Jaime V of A Feast for Crows (chapter 259) and "The
         // Broken Man" (episode 57), which lists the chapter; the show's
@@ -9142,6 +9400,18 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Cavaliere di Casa Tully, asserragliato a Delta delle Acque sotto assedio',
             en: 'Knight of House Tully, holding Riverrun against a siege',
+          },
+        },
+        // Stage 6 (#1959), the show's alone, with his status: he stays behind
+        // to fight when the castle yields, in "No One" (episode 58; Game of
+        // Thrones Wiki, the episode). Jaime VI (264) orders it, as his status.
+        {
+          episode: 58,
+          chapter: 264,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere di Casa Tully, caduto alla resa di Delta delle Acque',
+            en: 'Knight of House Tully, fallen at Riverrun’s surrender',
           },
         },
         // The books' alone: Jaime VII (chapter 270), he slips out of

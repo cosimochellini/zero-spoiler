@@ -23,6 +23,10 @@ export const THRONES_STAGE_6_TITLES = {
   'night-king': 'Re della Notte',
   // #1955, the sixth stage's Meereen and Dothraki cast.
   'quentyn-martell': 'Casa Martell#Quentyn Martell',
+  // #1957, Tyrion's road and the Golden Company.
+  'harry-strickland': characters('Harry Strickland'),
+  'moqorro': characters('Moqorro'),
+  'yezzan-zo-qaggaz': characters('Yezzan zo Qaggaz'),
 }
 
 /**
@@ -62,6 +66,17 @@ export const THRONES_STAGE_6_KEPT = {
   'moro': 'Moro',
   'tattered-prince': 'Principe Straccione',
   'skahaz-mo-kandaq': 'Skahaz mo Kandaq',
+  // #1957, Tyrion's road. No Italian Wikipedia section of their own: Griff,
+  // Griff il Giovane, Haldon and Ben Plumm are written so on its Tyrion
+  // Lannister and Jorah Mormont pages; Duck, Lemore and the widow stay
+  // unchecked against the Mondadori edition.
+  'griff': 'Griff',
+  'young-griff': 'Griff il Giovane',
+  'haldon': 'Haldon',
+  'duck': 'Duck',
+  'lemore': 'Lemore',
+  'widow-of-the-waterfront': 'Vedova del porto',
+  'ben-plumm': 'Ben Plumm',
   // #1961, the sixth stage's Dorne and Reach cast. No Italian Wikipedia
   // section: the name is the one its cast list of the series gives.
   'randyll-tarly': 'Randyll Tarly',
