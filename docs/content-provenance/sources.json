@@ -8932,6 +8932,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2004169",
       "contentSha256": "67b5286a5a869a26e0944f5e531554ff15cf4aae84afbc3bf7e50f8204cfda7d"
     },
+    "en-Episode_33.json": {
+      "locale": "en",
+      "title": "Episode 33",
+      "revision": 2094040,
+      "revisionDate": "2025-12-28T15:03:45Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_33",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2094040",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2094040",
+      "contentSha256": "06a81f0a6d6a4614784bf4c73f3060a39c8fb11d0a0a2d446870edef621442b3"
+    },
     "en-Episode_339.json": {
       "locale": "en",
       "title": "Episode 339",

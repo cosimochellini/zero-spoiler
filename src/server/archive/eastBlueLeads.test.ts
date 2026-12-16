@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest'
 
+import {
+  chapterAtEpisode,
+  episodeAtChapter,
+} from '~/data/series/one-piece/chapter-table'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -60,5 +64,10 @@ describe('the East Blue leads’ dated steps', () => {
         rank('koby', 'Marines, captain') ?? Infinity,
       ),
     )
+  })
+
+  it('moves episode 14 to chapter 34 and chapter 33 back to episode 13', () => {
+    // Kaya’s 14/34 story is the only pin here that moves the table.
+    expect([chapterAtEpisode(14), episodeAtChapter(33)]).toStrictEqual([34, 13])
   })
 })
