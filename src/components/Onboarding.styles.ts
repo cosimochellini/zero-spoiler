@@ -10,6 +10,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
   z,
 } from '~/styles/tokens.stylex'
@@ -161,7 +162,7 @@ export const styles = stylex.create({
     outlineOffset: space.xs3,
     outlineStyle: 'solid',
     outlineWidth: rule.fine,
-    height: '44px',
+    height: TAP.target,
     minWidth: 0,
     width: '100%',
   },

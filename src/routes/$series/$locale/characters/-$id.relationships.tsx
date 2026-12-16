@@ -15,6 +15,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
@@ -210,7 +211,7 @@ const relations = stylex.create({
     overflowWrap: 'anywhere',
     textDecorationLine: 'underline',
     textUnderlineOffset: '3px',
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
   stageTitle: {
     margin: 0,

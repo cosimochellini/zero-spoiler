@@ -17,6 +17,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
@@ -120,7 +121,7 @@ const styles = stylex.create({
     transitionDuration: dur.micro,
     transitionProperty: 'color',
     transitionTimingFunction: ease.out,
-    minHeight: '44px',
+    minHeight: TAP.target,
     minWidth: 0,
   },
   crest: { flexShrink: 0, height: '1.75rem', width: '1.75rem' },

@@ -9,6 +9,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
@@ -159,6 +160,6 @@ export const styles = stylex.create({
     transitionDuration: dur.micro,
     transitionProperty: 'color, text-decoration-color',
     transitionTimingFunction: ease.out,
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
 })

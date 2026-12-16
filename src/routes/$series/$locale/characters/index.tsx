@@ -5,8 +5,10 @@ import { ArchivePage } from '~/components/ArchivePage'
 import { CharacterGrid } from '~/components/CharacterGrid'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
+import { parseCharacterParams } from '~/lib/search/characterParams'
 import { seriesPageHead } from '~/routes/$locale/-head'
 import { requirePage } from '~/routes/$series/$locale/-found'
+import { useAddressParams } from '~/routes/$series/$locale/-params'
 import { usePeek } from '~/routes/$series/$locale/-peek'
 import {
   useScrollBackOnceTall,
@@ -18,6 +20,10 @@ import { seen, shelvesShown } from './-seen'
 import { fetchShelves, useShelvesSource } from './-shelves'
 
 export const Route = createFileRoute('/$series/$locale/characters/')({
+  // The query lives in the address, as on the other indexes, so a search can
+  // be shared and survives Back. Typing replaces the entry rather than
+  // pushing one per letter.
+  validateSearch: parseCharacterParams,
   beforeLoad: ({ context }) => {
     requirePage(context.series, 'characters')
   },
@@ -68,6 +74,7 @@ function CharactersPage(): ReactElement {
   useScrollToHashOnce()
 
   const peek = usePeek(liftCharacter)
+  const [params, onParams] = useAddressParams(parseCharacterParams)
 
   // eslint-disable-next-line no-restricted-syntax -- flags in module state, read by the client loader, that the page has committed in the browser, hydration included
   useEffect(shelvesShown, [])
@@ -81,6 +88,9 @@ function CharactersPage(): ReactElement {
       <CharacterGrid
         featuredCovered={page.featuredCovered}
         featuredOpen={page.featuredOpen}
+        onQuery={(q) => {
+          onParams(parseCharacterParams({ q }), true)
+        }}
         onRetry={() => {
           // The loader runs again in the browser and waits for the shelves.
           void router.invalidate({
@@ -88,6 +98,7 @@ function CharactersPage(): ReactElement {
           })
         }}
         peek={peek}
+        query={params.q ?? ''}
         shelfCount={page.shelfCount}
         shelves={source}
       />

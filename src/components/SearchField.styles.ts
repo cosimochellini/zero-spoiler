@@ -9,6 +9,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
@@ -57,13 +58,13 @@ export const searchStyles = stylex.create({
     'transitionProperty': 'background-color, border-color',
     'transitionTimingFunction': ease.out,
     // The same 44px as every button on the site.
-    'minHeight': '44px',
+    'minHeight': TAP.target,
     'minWidth': 0,
     'width': 'min(100%, 22rem)',
     '::-webkit-search-cancel-button': { appearance: 'none' },
     '::placeholder': { color: color.muted, fontWeight: 400 },
   },
-  clearSlot: { display: 'inline-flex', flexShrink: 0, minWidth: '44px' },
+  clearSlot: { display: 'inline-flex', flexShrink: 0, minWidth: TAP.target },
   clearHidden: { visibility: 'hidden' },
   status: {
     color: color.muted,

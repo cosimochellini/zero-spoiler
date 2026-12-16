@@ -9,6 +9,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
@@ -110,8 +111,8 @@ export const styles = stylex.create({
     insetBlockStart: { [SHEET]: space.sm, default: space.md },
     insetInlineEnd: { [SHEET]: space.sm, default: space.md },
     position: 'absolute',
-    height: '44px',
-    width: '44px',
+    height: TAP.target,
+    width: TAP.target,
   },
 
   // The unit: a radio group drawn as one segmented track, with a marker that
@@ -203,7 +204,7 @@ export const styles = stylex.create({
     position: 'relative',
     textAlign: 'center',
     whiteSpace: 'nowrap',
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
 
   group: { gap: space.xs, display: 'grid', justifyItems: 'stretch' },
@@ -239,7 +240,7 @@ export const styles = stylex.create({
     transitionProperty: 'border-color',
     transitionTimingFunction: ease.out,
     maxWidth: '100%',
-    minHeight: '44px',
+    minHeight: TAP.target,
     width: '100%',
   },
 
