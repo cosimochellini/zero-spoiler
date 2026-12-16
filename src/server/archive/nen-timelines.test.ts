@@ -12,7 +12,14 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // links the character has by then.
 const TIMELINES: Timeline[] = [
   // Greed Island (#2094).
-  ['gon-freecss', 'ability', [[65, 145, 'rock paper']]],
+  [
+    'gon-freecss',
+    'ability',
+    [
+      [65, 145, 'rock paper'],
+      [82, 193, 'rock paper scissors'],
+    ],
+  ],
   ['kalluto', 'nen', [[72, 170, 'unknown']]],
   ['binolt', 'ability', [[63, 138, 'scissor-hands']]],
   ['binolt', 'nen', [[63, 138, 'unknown']]],
@@ -24,7 +31,14 @@ const TIMELINES: Timeline[] = [
       [68, 158, 'transmuter', 'chapter'],
     ],
   ],
-  ['biscuit-krueger', 'ability', [[72, 171, 'magical-esthetician']]],
+  [
+    'biscuit-krueger',
+    'ability',
+    [
+      [72, 171, 'magical-esthetician'],
+      [86, 201, 'magical-esthetician piano-massage'],
+    ],
+  ],
   [
     'genthru',
     'ability',
@@ -34,6 +48,55 @@ const TIMELINES: Timeline[] = [
   ['razor', 'nen', [[67, 145, 'unknown']]],
   ['razor', 'ability', [[69, 161, 'fourteen-devils']]],
   ['tsezguerra', 'nen', [[69, 160, 'unknown']]],
+  // Chimera Ant, chapters 186–222 (#2095).
+  ['kite', 'nen', [[76, 192, 'unknown']]],
+  [
+    'kite',
+    'ability',
+    [
+      [76, 193, 'crazy-slots'],
+      [83, 196, 'crazy-slots silent-waltz'],
+    ],
+  ],
+  ['pokkle', 'nen', [[79, 190, 'unknown']]],
+  [
+    'pokkle',
+    'ability',
+    [
+      // Chapter 190 shows both arrows; episode 80 adds the second.
+      [79, 190, 'red-arrow', 'episode'],
+      [80, 190, 'red-arrow orange-arrow'],
+    ],
+  ],
+  ['killua', 'ability', [[81, 191, 'thunderbolt']]],
+  [
+    'rammot',
+    'nen',
+    [
+      [82, 194, 'unknown'],
+      [84, 198, 'enhancer'],
+    ],
+  ],
+  ['neferpitou', 'nen', [[84, 198, 'specialist']]],
+  ['neferpitou', 'ability', [[86, 200, 'doctor-blythe']]],
+  ['palm-siberia', 'nen', [[86, 200, 'enhancer']]],
+  [
+    'shoot-mcmahon',
+    'nen',
+    [
+      [86, 200, 'unknown'],
+      [90, 212, 'manipulator'],
+    ],
+  ],
+  ['shoot-mcmahon', 'ability', [[90, 212, 'hotel-rafflesia']]],
+  ['knov', 'nen', [[86, 202, 'unknown']]],
+  ['knov', 'ability', [[86, 202, 'hide-and-seek']]],
+  ['morel-mackernasey', 'nen', [[86, 202, 'unknown']]],
+  ['morel-mackernasey', 'ability', [[86, 202, 'deep-purple']]],
+  ['knuckle-bine', 'nen', [[87, 203, 'unknown']]],
+  ['knuckle-bine', 'ability', [[90, 210, 'hakoware']]],
+  ['colt', 'nen', [[92, 214, 'unknown']]],
+  ['netero', 'nen', [[92, 215, 'unknown']]],
   [
     'kurapika',
     'ability',
@@ -287,3 +350,12 @@ function valueIn(
     return Array.isArray(value) ? value.join(' ') : value
   }
 }
+
+describe('the chapter table at Rammot’s awakening', () => {
+  // His Nen row (82 / 194) is an anchor of both media: episode 82 adapts
+  // chapter 192 from page 8 to chapter 194, so the table ends it there
+  // (#2095), not at chapter 193.
+  it('ends episode 82 at chapter 194', () => {
+    expect(ARCHIVE.chapterAtEpisode(82)).toBe(194)
+  })
+})

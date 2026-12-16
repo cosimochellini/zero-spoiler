@@ -175,8 +175,6 @@
       "chimera-ant-queen": "#2080"
     },
     "arcFields": {
-      "chimera-ant-arc:nen": "#2095",
-      "chimera-ant-arc:ability": "#2095",
       "election-arc:nen": "#2096",
       "election-arc:ability": "#2096",
       "kakin-arc:nen": "#2097",

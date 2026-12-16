@@ -1,4 +1,10 @@
-import { type Drawings, moved, softened, type Stroke } from '~/data/art/stroke'
+import {
+  accented,
+  type Drawings,
+  moved,
+  softened,
+  type Stroke,
+} from '~/data/art/stroke'
 import { shadow } from '~/lib/svg/primitives'
 
 import { BINOLT_SCISSORS, BISCUIT_COOKIE, DEVIL } from './greed-island'
@@ -23,13 +29,6 @@ export const GON_FIST: Stroke[] = [
     role: 'ambient',
   },
 ]
-
-/** The strokes with the first, the object's outline, put in tint. */
-function accented(strokes: Stroke[]): Stroke[] {
-  return strokes.map((stroke, at) =>
-    at === 0 ? { ...stroke, role: 'accent' } : stroke,
-  )
-}
 
 /**
  * A devil behind the near one, only its round head and shoulders: the

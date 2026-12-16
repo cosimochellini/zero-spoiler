@@ -178,5 +178,66 @@ export const NEN_ABILITIES: FiledAbilities = {
         it: 'Una massaggiatrice fatta di aura, Cookie, allevia la fatica con i suoi massaggi e con una lozione fatta di aura.',
       },
     ),
+    // Chimera Ant, chapters 186–222 (#2095): each opens where the story
+    // first shows it, and none is typed by then. Hide and Seek, Deep Purple
+    // and Doctor Blythe are named only in later chapters, so their
+    // summaries tell what the first scene shows.
+    {
+      // The 2011 anime shows it in Kite's first scene, episode 76, which
+      // adapts chapter 186; the manga waits until chapter 193.
+      ...ability(['crazy-slots', 'Crazy Slots'], [76, 193, 'teal'], {
+        en: 'A weapon made of aura appears in the user’s hands, with a clown’s face at one end. This time it is a gun.',
+        it: 'Nelle mani di chi usa l’abilità compare un’arma fatta di aura, con la faccia di un clown a un’estremità. Questa volta è un’arma da fuoco.',
+      }),
+      unanchored: true,
+    },
+    ability(['red-arrow', 'Red Arrow'], [79, 190, 'teal'], {
+      en: 'The user shoots an arrow made of aura from a sling of aura stretched between two fingers. It strikes an Ant in the head and kills it.',
+      it: 'Chi usa l’abilità scocca una freccia fatta di aura da una fionda d’aura tesa fra due dita. La freccia colpisce una formichimera alla testa e la uccide.',
+    }),
+    ability(['orange-arrow', 'Orange Arrow'], [80, 190, 'teal'], {
+      en: 'The fastest of the user’s arrows of aura. An Ant that can see aura catches it in flight.',
+      it: 'La più veloce delle frecce d’aura di chi la scocca. Una formichimera che vede l’aura la afferra al volo.',
+    }),
+    ability(['thunderbolt', 'Thunderbolt'], [81, 191, 'teal'], {
+      en: 'From a leap, the user brings a bolt of electricity down on his opponent. It leaves the opponent unable to move for a moment.',
+      it: 'Dall’alto di un salto, chi usa l’abilità scarica un fulmine sull’avversario, che per un istante resta paralizzato.',
+    }),
+    {
+      ...ability(['scissors', 'Scissors'], [82, 193, 'teal'], {
+        en: 'A chant ends with two fingers held out, and aura forms a blade along them. The blade cuts an Ant in two.',
+        it: 'Una cantilena termina con due dita tese, lungo le quali l’aura forma una lama. La lama taglia in due una formichimera.',
+      }),
+      name: { en: 'Scissors', it: 'Forbici' },
+      commonWord: true,
+    },
+    ability(['silent-waltz', 'Silent Waltz'], [83, 196, 'teal'], {
+      en: 'The user swings a huge scythe made of aura in a full circle. Everything around him is cut in two, Ants and trees alike.',
+      it: 'Chi usa l’abilità fa compiere un giro completo a un’enorme falce fatta di aura. Tutto ciò che ha intorno viene tagliato in due, formichimere e alberi.',
+    }),
+    ability(['doctor-blythe', 'Doctor Blythe'], [86, 200, 'teal'], {
+      en: 'An ominous aura with a face at its centre takes shape in front of the user, who means to repair a body with it.',
+      it: 'Davanti a chi usa l’abilità prende forma un’aura minacciosa con un volto al centro. Chi la evoca intende riparare un corpo.',
+    }),
+    ability(['piano-massage', 'Piano Massage'], [86, 201, 'teal'], {
+      en: 'Cookie, the masseuse made of aura, massages someone asleep. Half an hour of it gives eight hours’ rest.',
+      it: 'Cookie, la massaggiatrice fatta di aura, massaggia chi dorme. Mezz’ora di massaggio dà il riposo di otto ore.',
+    }),
+    ability(['hide-and-seek', 'Hide and Seek'], [86, 202, 'teal'], {
+      en: 'The user opens a portal in the ground and pulls a large wrapped object out of it.',
+      it: 'Chi usa l’abilità apre un portale nel terreno e ne estrae un grosso oggetto avvolto in un telo.',
+    }),
+    ability(['deep-purple', 'Deep Purple'], [86, 202, 'teal'], {
+      en: 'Smoke blown from a huge pipe takes the shape of dozens of rabbits, which set off towards the enemy.',
+      it: 'Il fumo soffiato da un’enorme pipa prende la forma di decine di conigli, che partono verso il nemico.',
+    }),
+    ability(['hakoware', 'Hakoware'], [90, 210, 'teal'], {
+      en: 'After a punch, a small winged creature clings to the target, with a number on its forehead that keeps rising. The punch does no harm: it lends the target aura, with interest every ten seconds.',
+      it: 'Dopo un pugno, al bersaglio si aggrappa una piccola creatura alata con sulla fronte un numero che continua a salire. Il colpo non fa male: presta aura al bersaglio, con un interesse ogni dieci secondi.',
+    }),
+    ability(['hotel-rafflesia', 'Hotel Rafflesia'], [90, 212, 'teal'], {
+      en: 'After a blow from the user, part of the target’s face is gone, as if swallowed by a dark hole.',
+      it: 'Dopo un colpo di chi usa l’abilità, una parte del volto del bersaglio sparisce, come inghiottita da un buco scuro.',
+    }),
   ],
 }
