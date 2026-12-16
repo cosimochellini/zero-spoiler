@@ -1232,15 +1232,12 @@ export const eastBlue: OnePieceSaga = {
           episode: 68,
           value: { it: 'Marina, tuttofare', en: 'Marines, chore boy' },
         },
-        // Chief petty officer in his infobox (chapter 432 p. 13, episode 314),
-        // the rank Koby's step at 314 words as sergeant major.
+        // Chief petty officer (gunsō) in his infobox (chapter 432 p. 13,
+        // episode 314), one rank below Koby's sergeant major.
         {
           episode: 314,
           chapter: 432,
-          value: {
-            it: 'Marina, sergente maggiore',
-            en: 'Marines, sergeant major',
-          },
+          value: { it: 'Marina, sergente', en: 'Marines, sergeant' },
         },
         {
           episode: 880,
@@ -2407,7 +2404,13 @@ export const eastBlue: OnePieceSaga = {
         it: 'Arlong lo manda a riaccompagnare alla nave un capitano della Marina, e lui gli ride in faccia perché sembra un topo. Quando Arlong gli dice di tenere a freno la lingua, chiede subito scusa. Cucina per la bestia marina della ciurma e la chiama a mangiare con uno squillo di tromba che fa con la bocca.',
         en: 'Arlong sends him to see a Marine captain back to his ship, and he laughs that the captain’s face looks like a mouse’s. When Arlong tells him to watch his tongue, he apologises at once. He cooks for the crew’s sea beast and calls it to its meal with a trumpet blast he makes with his mouth.',
       },
-      status: [{ episode: 31, value: 'alive' }],
+      status: [
+        { episode: 31, value: 'alive' },
+        // Hatchan History: caught by Macro's crew at chap=491 ep=386, freed by
+        // Zoro at chap=493 ep=388.
+        { episode: 386, chapter: 491, value: 'captured' },
+        { episode: 388, chapter: 493, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 31,

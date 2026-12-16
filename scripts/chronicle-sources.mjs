@@ -3864,7 +3864,7 @@ export const CHRONICLE_SOURCES = {
     },
     880: {
       source: 'https://onepiece.fandom.com/wiki/Episode_880',
-      note: 'Added after the verifier (#2150): his lieutenant commander step at 880. Chapter_903: on the way to the Levely the Dressrosa and Prodence ships are attacked by a submarine holding Princess Komane; Captain Koby deflects the torpedo and Lieutenant Commander Helmeppo has beaten the pirates; the royals thank them. Episode_879 tells the same rescue; the story is filed at 880, with the rank step, the later of the two. Komane is not a record and stays a princess. Chapter: 903.',
+      note: 'Added after the verifier (#2150): his lieutenant commander step at 880. Chapter_903: on the way to the Levely the Dressrosa and Prodence ships are attacked by a submarine holding Princess Komane; Captain Koby deflects the torpedo and Lieutenant Commander Helmeppo has beaten the pirates; the royals thank them. Episode_879 tells the same rescue; the story is filed at 880, with the rank step, the later of the two. Komane is not a record and stays a princess. Verifier pass 3: only Koby is thanked. Chapter: 905, not 903: the story names Lieutenant Commander Helmeppo and Captain Koby, and both rank steps are filed at episode 880 without a chapter, so they open at 905, the chapter episode 880 derives. A later gate, and no anchor moves.',
     },
   },
   'morgan': {
@@ -4030,7 +4030,7 @@ export const CHRONICLE_SOURCES = {
     },
     388: {
       source: 'https://onepiece.fandom.com/wiki/Episode_388',
-      note: 'Added after the verifier (#2150). Hatchan History: Qref chap=491 page=6-8, 14 ep=386 (goes after the Macro Pirates, beaten and caught with the Flying Fish Riders), chap=492 page=7-19 ep=387 (inks himself, Sanji’s trick, warns them it is a trap, Nami saves him for Camie’s sake), chap=493 page=2, 7-11 ep=387 ep2=388 (freed by Zoro, punches Macro’s crew out of the base). His takoyaki seller role opens at 386/491. Camie and Pappag (385/493) are linked, so chapter 493. Chapter: 493.',
+      note: 'Added after the verifier (#2150). Hatchan History: Qref chap=491 page=6-8, 14 ep=386 (goes after the Macro Pirates, beaten and caught with the Flying Fish Riders), chap=492 page=7-19 ep=387 (inks himself, Sanji’s trick, warns them it is a trap, Nami saves him for Camie’s sake), chap=493 page=2, 7-11 ep=387 ep2=388 (freed by Zoro, punches Macro’s crew out of the base). His takoyaki seller role opens at 386/491. Camie and Pappag (385/493) are linked, so chapter 493. Verifier pass 3: the Flying Fish Riders stay unnamed (a gang) because Duval opens at 391/497; his status now records the capture at 386/491 and the freeing at 388/493. Chapter: 493.',
     },
     396: {
       source: 'https://onepiece.fandom.com/wiki/Episode_396',

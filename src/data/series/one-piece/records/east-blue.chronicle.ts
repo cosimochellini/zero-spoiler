@@ -2774,12 +2774,12 @@ export const eastBlueChronicles = {
     },
     {
       episode: 880,
-      chapter: 903,
+      chapter: 905,
       value: {
         title: { it: 'Capitano di corvetta', en: 'Lieutenant commander' },
         body: {
-          it: 'Le navi dei reali di Dressrosa e del regno di Prodence sono dirette al Reverie quando un sottomarino pirata, con a bordo una principessa prigioniera, lancia contro di loro un siluro. Mentre il capitano [[koby|Kobi]] lo devia, il capitano di corvetta Hermeppo mette fuori uso il sottomarino, sconfigge i pirati e libera la loro prigioniera. I reali ringraziano i due marine.',
-          en: 'The ships of the Dressrosa and Prodence royals are bound for the Reverie when a pirate submarine, holding a princess captive, fires a torpedo at them. While Captain [[koby|Koby]] turns it aside, Lieutenant Commander Helmeppo disables the submarine, takes out the pirates and frees their prisoner. The royals thank the two Marines.',
+          it: 'Le navi dei reali di Dressrosa e del regno di Prodence sono dirette alla Reverie quando un sottomarino pirata, con a bordo una principessa prigioniera, lancia contro di loro un siluro. Dopo che il capitano [[koby|Kobi]] lo ha deviato, il capitano di corvetta Hermeppo mette fuori uso il sottomarino, sconfigge i pirati e libera la loro prigioniera. I reali ringraziano Kobi.',
+          en: 'The ships of the Dressrosa and Prodence royals are bound for the Reverie when a pirate submarine, holding a princess captive, fires a torpedo at them. After Captain [[koby|Koby]] turns it aside, Lieutenant Commander Helmeppo disables the submarine, takes out the pirates and frees their prisoner. The royals thank Koby.',
         },
       },
     },
@@ -3195,8 +3195,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Di nuovo prigioniero', en: 'Captured again' },
         body: {
-          it: 'Ora Octy vende takoyaki, e i suoi amici sono [[camie|Kayme]], una sirena, e la sua stella marina [[pappag|Pappagu]]. Quando i due spariscono, dà la colpa ai pirati di Macro, va a cercarli da solo e viene catturato da loro e dai Flying Fish Riders. Kayme porta i Cappello di Paglia a salvarlo. Octy si sporca di inchiostro per non farsi riconoscere, ma [[sanji|Sanji]] lo inganna e lo fa confessare, e lui dice loro di lasciarlo lì: è una trappola. [[nami|Nami]] decide di salvarlo lo stesso, perché lo hanno promesso a Kayme. Liberato da [[roronoa-zoro|Zoro]], Octy scaccia a pugni Macro e i suoi uomini dal loro covo.',
-          en: 'Hatchan sells takoyaki now, and his friends are [[camie|Camie]], a mermaid, and her starfish [[pappag|Pappag]]. When the two go missing he blames the Macro Pirates, goes after them alone, and is caught by them and the Flying Fish Riders. Camie brings the Straw Hats to save him. Hatchan smears himself with ink so they will not know him, but [[sanji|Sanji]] tricks him into owning up, and he tells them to leave him: it is a trap. [[nami|Nami]] decides to save him anyway, because they promised Camie. Freed by [[roronoa-zoro|Zoro]], Hatchan punches Macro and his men out of their hideout.',
+          it: 'Ora Octy vende takoyaki, e i suoi amici sono [[camie|Kayme]], una sirena, e la sua stella marina [[pappag|Pappagu]]. Quando i due spariscono, dà la colpa ai pirati di Macro, va a cercarli da solo e viene catturato da loro e da una banda loro alleata. Kayme porta i Cappello di Paglia a salvarlo. Octy si sporca di inchiostro per non farsi riconoscere, ma [[sanji|Sanji]] lo inganna e lo fa confessare, e lui dice loro di lasciarlo lì: è una trappola. [[nami|Nami]] decide di salvarlo lo stesso, perché lo hanno promesso a Kayme. Liberato da [[roronoa-zoro|Zoro]], Octy scaccia a pugni Macro e i suoi uomini dalla base della banda.',
+          en: 'Hatchan sells takoyaki now, and his friends are [[camie|Camie]], a mermaid, and her starfish [[pappag|Pappag]]. When the two go missing he blames the Macro Pirates, goes after them alone, and is caught by them and a gang they work with. Camie brings the Straw Hats to save him. Hatchan smears himself with ink so they will not know him, but [[sanji|Sanji]] tricks him into owning up, and he tells them to leave him: it is a trap. [[nami|Nami]] decides to save him anyway, because they promised Camie. Freed by [[roronoa-zoro|Zoro]], Hatchan punches Macro and his men out of the gang’s base.',
         },
       },
     },

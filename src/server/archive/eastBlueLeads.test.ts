@@ -11,12 +11,7 @@ const { archive } = loadedSeries('one-piece')
  */
 const STEPS = [
   { owner: 'don-krieg', en: 'Defeated, fled', episode: 29, chapter: 67 },
-  {
-    owner: 'helmeppo',
-    en: 'Marines, sergeant major',
-    episode: 314,
-    chapter: 432,
-  },
+  { owner: 'helmeppo', en: 'Marines, sergeant', episode: 314, chapter: 432 },
 ]
 
 describe('the East Blue leads’ dated steps', () => {
@@ -33,4 +28,37 @@ describe('the East Blue leads’ dated steps', () => {
       })
     },
   )
+
+  it('catches Hatchan at 386/491 and frees him at 388/493', () => {
+    expect(
+      archive
+        .datedOf(recordIn(archive, 'hatchan'), 'status')
+        .map(({ gate, value }) => [
+          value,
+          gate.revealedAtEpisode,
+          gate.revealedAtChapter,
+        ]),
+    ).toStrictEqual([
+      ['alive', 31, 74],
+      ['captured', 386, 491],
+      ['alive', 388, 493],
+    ])
+  })
+
+  it('tells Helmeppo’s Reverie rescue no earlier than both ranks it names', () => {
+    const story = archive
+      .datedOf(recordIn(archive, 'helmeppo'), 'chronicle')
+      .find(({ value }) => value.title.en === 'Lieutenant commander')
+    const rank = (owner: string, en: string): number | undefined =>
+      archive
+        .datedOf(recordIn(archive, owner), 'affiliation')
+        .find((entry) => entry.value.en === en)?.gate.revealedAtChapter
+
+    expect(story?.gate.revealedAtChapter).toBeGreaterThanOrEqual(
+      Math.max(
+        rank('helmeppo', 'Marines, lieutenant commander') ?? Infinity,
+        rank('koby', 'Marines, captain') ?? Infinity,
+      ),
+    )
+  })
 })
