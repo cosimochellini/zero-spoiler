@@ -239,5 +239,16 @@ export const NEN_ABILITIES: FiledAbilities = {
       en: 'After a blow from the user, part of the target’s face is gone, as if swallowed by a dark hole.',
       it: 'Dopo un colpo di chi usa l’abilità, una parte del volto del bersaglio sparisce, come inghiottita da un buco scuro.',
     }),
+    // Election (#2096): both open where the story first shows them (#924),
+    // and neither is typed by then. Needle People is named there too; Rider's
+    // High is named at episode 143 / chapter 329.
+    ability(['needle-people', 'Needle People'], [142, 328, 'magenta'], {
+      en: 'Needles charged with aura turn ordinary people into soldiers. Each person struck obeys the user’s orders until they die.',
+      it: 'Aghi carichi di aura trasformano persone comuni in soldati. Chi viene colpito obbedisce agli ordini di chi usa l’abilità fino alla morte.',
+    }),
+    ability(['riders-high', 'Rider’s High'], [142, 328, 'magenta'], {
+      en: 'The user turns into a motorbike. The riders fuel it with their own aura.',
+      it: 'Chi usa l’abilità si trasforma in una motocicletta. Chi la guida la alimenta con la propria aura.',
+    }),
   ],
 }

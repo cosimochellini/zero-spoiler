@@ -402,6 +402,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2130845",
       "contentSha256": "c524005db14c04fcceb00d1ac1beddc0aa41b71ef92d9f3cc6f6b8c40aa7a05b"
     },
+    "en-Brook/History.json": {
+      "locale": "en",
+      "title": "Brook/History",
+      "revision": 2133504,
+      "revisionDate": "2026-09-27T01:11:45Z",
+      "url": "https://onepiece.fandom.com/wiki/Brook/History",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2133504",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133504",
+      "contentSha256": "c3c262e66d8a7e495ec7a4c1d086a5268f6961622d9745319d103ee1e03b2bde"
+    },
     "en-Buckingham_Stussy-821.json": {
       "locale": "en",
       "title": "Buckingham Stussy",
@@ -13592,6 +13602,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2124016",
       "contentSha256": "5b494fe6282dacc679ffa8bda374bbe709d496eb733f30d215232f88ebf3639c"
     },
+    "en-Kitton.json": {
+      "locale": "en",
+      "title": "Kitton",
+      "revision": 1956949,
+      "revisionDate": "2023-09-05T00:14:22Z",
+      "url": "https://onepiece.fandom.com/wiki/Kitton",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1956949",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1956949",
+      "contentSha256": "eed8f5a1e5003296100aa4e729e213193583298902044809514006eb05d8776d"
+    },
     "en-Kong.r2133322.json": {
       "title": "Kong",
       "revision": 2133322,
@@ -15131,6 +15151,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2116856",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2116856",
       "contentSha256": "0c2f8772d4f52fc8321c15b79500a341e25537ac7a80b62609a3ddc872a27cc2"
+    },
+    "en-Taroimo.json": {
+      "locale": "en",
+      "title": "Taroimo",
+      "revision": 1952794,
+      "revisionDate": "2023-08-20T18:10:01Z",
+      "url": "https://onepiece.fandom.com/wiki/Taroimo",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1952794",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1952794",
+      "contentSha256": "126e1856ef544ad4d4d2a43dadfe0bc272a2f0bfe81c8c18c77010518594126c"
     },
     "en-Tashigi.json": {
       "locale": "en",
@@ -17351,6 +17381,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735779",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735779",
       "contentSha256": "8a2c477146ab3617911f45b37662e2883f5a899eae3bd65eee75fdf975a44b4f"
+    },
+    "got-en-Harry_Strickland-728463.json": {
+      "locale": "en",
+      "title": "Harry Strickland",
+      "revision": 728463,
+      "revisionDate": "2026-02-05T08:50:14Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Harry_Strickland",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728463",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728463",
+      "contentSha256": "0c172376b89d368eb8055cdba3ac3be668995013b6284f46eff653967e758ba4"
     },
     "got-en-Hayford-737687.json": {
       "locale": "en",
@@ -30361,6 +30401,16 @@
       "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=425809",
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=425809",
       "contentSha256": "fef7a46549af9a42f7cc7b8ea5027253b998bb7ce46cd638a8b1e445f154fd6a"
+    },
+    "hxh-en-Needle_People-353784.json": {
+      "locale": "en",
+      "title": "Needle People",
+      "revision": 353784,
+      "revisionDate": "2023-03-28T01:30:58Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Needle_People",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=353784",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=353784",
+      "contentSha256": "cb46e74db3167b1bc9610553b8575b5646ee06b458908ea1ed9ecbc0b3a061c4"
     },
     "hxh-en-Neferpitou-425732.json": {
       "locale": "en",

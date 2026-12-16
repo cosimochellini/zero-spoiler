@@ -214,6 +214,9 @@ export const ABILITY_SCENES = {
   'deep-purple': [86, 202],
   'hakoware': [90, 210],
   'hotel-rafflesia': [90, 212],
+  // Election (#2096).
+  'needle-people': [142, 328],
+  'riders-high': [142, 328],
 }
 
 /**

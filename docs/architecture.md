@@ -310,11 +310,14 @@ Chimera Ant files its first chapters' cast in #2095, through chapter 222: Water
 Divination tells Rammot's (Enhancer) and Neferpitou's (Specialist) at chapter
 198, Palm is told an Enhancer (chapter 200) and Shoot a Manipulator (chapter
 212); Kite, Pokkle, Knov, Morel, Knuckle, Colt and Netero stay "not yet known".
-Later arcs' types are filed with their arcs.
+The Election files its cast's in #2096: Killua guesses Leorio is an Emitter
+(chapter 326 / episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
+stay "not yet known". Later arcs' types are filed with their arcs.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
-and Yorknew City at their own gates (#924), those of Greed Island (#2094), and
-those Chimera Ant first shows through chapter 222 (#2095).
+and Yorknew City at their own gates (#924), those of Greed Island (#2094), those
+Chimera Ant first shows through chapter 222 (#2095), and those of the Election
+(#2096).
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -331,8 +334,9 @@ fog band for every covered ability, so a band never says a covered ability's
 type; an ability's own page is its stage and its reached users.
 `hasPage(series, 'abilities')` follows `kinds.includes('ability')`, and Hunter x
 Hunter declares the kind for its Heavens Arena, Yorknew City (#924), Greed
-Island (#2094) and Chimera Ant (#2095) abilities. The synthetic records in
-`src/test/abilities.ts` also exercise the ability pages and their user gates.
+Island (#2094), Chimera Ant (#2095) and Election (#2096) abilities. The
+synthetic records in `src/test/abilities.ts` also exercise the ability pages and
+their user gates.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -688,6 +692,14 @@ Daario's charge in Meereen, Grey Worm and Missandei at her side again and the
 Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand, Hizdahr's
 arrest and Jhogo as a hostage. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-meereen.md`.
+
+Its group on Tyrion's road (#1957) files ten records, all the books' alone:
+Griff, Haldon and Duck (280), Lemore (294), Young Griff (296), the widow of the
+waterfront (299), Moqorro (305), Yezzan zo Qaggaz (319), Ben Plumm (329) and
+Harry Strickland (333). Their drawings wait for #1958. A person the books first
+show under another name keeps that name and id; who it is comes as a dated step.
+It steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -1094,15 +1106,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 431                                                     |
+| Records                   | 433                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 47                                                      |
+| Nen abilities             | 49                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 431, one per record, plus 180 redrawings of 127 records |
+| Line drawings             | 433, one per record, plus 180 redrawings of 127 records |
 | Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1571                                                    |
+| Dated timelines           | 1580                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |
@@ -1111,15 +1123,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 461                                                                                     |
-| Characters             | 324                                                                                     |
+| Records                | 471                                                                                     |
+| Characters             | 334                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 467, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 477, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1585                                                                                    |
-| Affiliation steps      | 387                                                                                     |
-| Status steps           | 620                                                                                     |
+| Dated timelines        | 1612                                                                                    |
+| Affiliation steps      | 402                                                                                     |
+| Status steps           | 635                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

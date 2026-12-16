@@ -1,0 +1,140 @@
+# Game of Thrones, season 6 characters: Tyrion's road and the Golden Company
+
+Research for #1957, Tyrion's road and the Golden Company in the sixth stage
+(#1937, #1940): HBO season 6 (episodes 51–60) and _A Dance with Dragons_,
+prologue to epilogue (site chapters 272–344). The group is almost all the books'
+alone: Tyrion's _Dance_ chapters, from Pentos to the tents outside Meereen, and
+the two chapters of Griff and the Golden Company.
+
+- **Gates.** A character opens at the first explicit naming signal in each
+  medium: the name said aloud or in a caption (owner, 2026-11-21;
+  `filing-records` §2, owner, 2026-11-26, #1145), once the character has been
+  seen. Narration, the credits and a synopsis that reports a naming never count.
+  Each gate cites its naming scene (#1425).
+- **Chapters.** Site chapter = 272 + the book's chapter N. The group's chapters
+  are Tyrion I (273), II (277), III (280), IV (286), V (290), VI (294), The Lost
+  Lord (296), Tyrion VII (299), VIII (305), IX (312), X (319), XI (329), The
+  Griffin Reborn (333) and Tyrion XII (338), and The Spurned Suitor (332) for
+  one step.
+- **Order.** A book-only record's episode only orders it: the first season-6
+  episode whose "In the books" lists the chapter, else the one at the same point
+  of the stage (51 + 10 × (chapter − 272) ÷ 73, rounded down). "The Door" (55)
+  lists 299 and 305; "The Broken Man" (57) lists 328.
+- **Names that hide a person.** A record takes the name and id a reader has at
+  its gate. Who the person is comes as a dated step at the chapter that tells
+  it, and no other record, text, drawing id or test title says it earlier.
+- **Not viewed.** Neither the episodes nor the books were viewed. Book facts
+  come from A Wiki of Ice and Fire's cached chapter synopses and pages; the
+  German Ice and Fire wiki's longer synopses (`eisundfeuer.fandom.com`)
+  corroborate them. Show facts come from the Game of Thrones Wiki. Every open
+  point is under `unverified` in `game-of-thrones.json`.
+
+Counts: 10 filed (all the books' alone), 2 earlier records stepped, 2 pending,
+the rest omitted.
+
+## Filed
+
+Gates as episode / site chapter. Every record shows the placeholder bust
+(`PERSON`) until #1958 draws it, and is `pending` → #1969 in the relationship
+registry. The quotes are from A Wiki of Ice and Fire's character pages.
+
+| Record                    | Gate     | Naming                                                                    |
+| ------------------------- | -------- | ------------------------------------------------------------------------- |
+| `griff`                   | 52 / 280 | Tyrion III, Haldon: "He is as tall as Griff now."                         |
+| `haldon`                  | 52 / 280 | Tyrion III, Rolly: "Did you hear that, Haldon?"                           |
+| `duck`                    | 52 / 280 | Tyrion III, he tells Tyrion aloud that he is Duck (quoted on the page)    |
+| `lemore`                  | 54 / 294 | Tyrion VI, Haldon: "I preferred you in your septa's robes, Lemore."       |
+| `young-griff`             | 54 / 296 | The Lost Lord, Franklyn Flowers: "seat Prince Aegon upon the Iron Throne" |
+| `widow-of-the-waterfront` | 55 / 299 | Tyrion VII, Jorah: "The widow of the waterfront."                         |
+| `moqorro`                 | 55 / 305 | Tyrion VIII, his prayer: "Lord of Light, bless your slave Moqorro"        |
+| `yezzan-zo-qaggaz`        | 57 / 319 | Tyrion X, his overseer: "Yezzan is a kindly and benevolent master."       |
+| `ben-plumm`               | 58 / 329 | Tyrion XI, Tyrion: "I hear you're twice a turncloak, Plumm."              |
+| `harry-strickland`        | 59 / 333 | The Griffin Reborn, Prince Aegon: "Harry's an old maid, isn't he?"        |
+
+- **Griff**: a sellsword leading a party to Daenerys. At 53 / 290 (Tyrion V) his
+  role and affiliation say who he is: Jon Connington, exiled lord and former
+  Hand of the King. Back with the Golden Company at 54 / 296; master of
+  Griffin's Roost at 59 / 333. Lower point: Illyrio speaks of him at 277, in no
+  quote read. The greyscale he hides changes no field.
+- **Haldon**: halfmaester of Griff's party; acting maester of Griffin's Roost at
+  59 / 333.
+- **Duck**: knight of Griff's party; first knight of Prince Aegon's Kingsguard
+  at 59 / 333. Owner check: the record could carry his full name, Rolly
+  Duckfield, which the same chapter tells and the log gives.
+- **Lemore**: septa of Griff's party; in the stormlands at 59 / 333. Lower
+  points: mentioned at 280, on the boat from 286, in no quote read. No chapter
+  says who she was before, and nothing here suggests an answer.
+- **Young Griff**: at his gate he is presented as Prince Aegon Targaryen, which
+  290 and 294 have already told. No quote read says "Young Griff" aloud (he is
+  seen from 280), so 296 is the safe later pin. Owner check: a quoted line at
+  280 would move the gate there and make the identity a step at 290. He lands in
+  the stormlands at 59 / 333. The texts say "presented as" and "by his own
+  account", because no chapter proves it.
+- **The widow of the waterfront**: one scene. Owner check: a title as a record's
+  name, as the waif's is; her given name is unknown.
+- **Moqorro**: swept overboard at 56 / 312 (`missing`), aboard the Iron Fleet at
+  57 / 328 (`alive`). The Meereen group (#1955) leaves him to this one; the
+  prayer on the Benerro page is the naming it did not have. The fleet's captain
+  stays unnamed on his card. Owner check: the chapter synopsis does not say that
+  Tyrion hears the quoted prayer itself.
+- **Yezzan zo Qaggaz**: ill at 58 / 329, `deceased` at 59 / 332. His page cites
+  Tyrion XI (329) for his death, but its synopsis leaves him dying; the Tattered
+  Prince tells Quentyn of it in The Spurned Suitor (332). Show side below.
+- **Ben Plumm**: lower points, in no quote read that names him: seen at 201,
+  274, 319 and 322.
+- **Harry Strickland**: lower points: mentioned at 280, seen at 296. The show
+  names him in season 8, past the stage, so the record is the books' alone for
+  now. Owner check.
+
+## Earlier records stepped
+
+Tyrion Lannister and Jorah Mormont (`season-1.ts`), the books' alone. Before
+these steps a book reader's cards kept both as Yezzan's slaves to the end.
+
+- 58 / 329 (Tyrion XI): role "Runaway slave, taken in by the Second Sons" (with
+  Tyrion, on Jorah's card) and status `alive`.
+- 60 / 338 (Tyrion XII): role "enlisted in the Second Sons, sellswords in
+  Yunkai's pay" and affiliation Second Sons. Both names are on the company's
+  register.
+
+Checked, not stepped:
+
+- Their earlier book-side pins (277 to 319) and Volantis's and Valyria's are
+  #1989's (`game-of-thrones-stage-6-waiting.md`, section 7). None is written
+  here.
+- Their show side in season 6, with Varys's, is the Meereen group's (#1955). The
+  show's other figures of the season-5 road, Malko and Clea, never return, and
+  Kinvara (55) is pending in #1955's inventory.
+- Illyrio Mopatis (`season-1.ts`): he hosts Tyrion at 273 and 277 and hands him
+  to Haldon and Duck at 280; no field changes.
+- Varys's books step at the epilogue (344) was written before, by #1983.
+
+## Pending
+
+- **Penny** (books, 299 to 338). Tyrion and Jorah learn her name in Tyrion VII,
+  but every page read only reports it. First seen, unnamed, at 204. The texts
+  above say "a dwarf girl".
+- **Yezzan zo Qaggaz, show side** (47, 48, 54 and 59). The Game of Thrones Wiki
+  files his name as one the books give and quotes no line that says it.
+
+## Omitted
+
+- **Benerro** (294 on; seen at 299): named in quotes by Haldon, Qavo Nogarys and
+  the widow, but he is only seen preaching from afar, in one passage. Owner
+  check.
+- **The Golden Company's officers** (296, 333): Franklyn Flowers, Lysono Maar,
+  Gorys Edoryen, Tristan Rivers, Laswell Peake, Black Balaq, Marq Mandrake, Malo
+  Jayn, Brendel Byrne and the squire Watkyn. Bit parts in the two chapters.
+- **The boat's owners** (280 to 296): Yandry and Ysilla, with few lines and no
+  quoted naming read.
+- **Yezzan's camp** (319, 329): Nurse and Sweets, named in quotes (Sweets at
+  329), and Scar and Morgo. One or two chapters each, with no part outside the
+  tent. Zahrina, the rival bidder, and Yurkhaz zo Yunzak, the commander, are bit
+  parts.
+- **The Second Sons** (329, 338): Kasporio and Tybero Istarion, called Inkpots,
+  named in quotes; Snatch, Kem, Hammer and Nail. Bit parts.
+- **One scene:** Qavo Nogarys (294).
+- **Only mentioned:** Oppo, Penny's brother; Myles Toyne; Ronald and Ronnet
+  Connington at Griffin's Roost (333).
+- **Other groups:** Victarion Greyjoy and the Iron Fleet (#1959); Daenerys,
+  Meereen and the show's Dothraki (#1955); the places (#1941).
