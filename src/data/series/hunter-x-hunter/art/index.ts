@@ -59,6 +59,10 @@ import {
 import { ELECTION_DRAWINGS, electionRedrawn } from './election'
 import { FINAL_PHASE_DRAWINGS, finalPhaseRedrawn } from './final-phase'
 import { GREED_ISLAND_DRAWINGS, greedIslandRedrawn } from './greed-island'
+import {
+  GON_FIST,
+  GREED_ISLAND_ABILITY_DRAWINGS,
+} from './greed-island-abilities'
 import { HEAVENS_ARENA_DRAWINGS, heavensArenaRedrawn } from './heavens-arena'
 import {
   KAKIN_PHASE_1_DRAWINGS,
@@ -347,6 +351,7 @@ export const DRAWINGS = {
   ...HEAVENS_ARENA_DRAWINGS,
   ...ARENA_ABILITY_DRAWINGS,
   ...YORKNEW_ABILITY_DRAWINGS,
+  ...GREED_ISLAND_ABILITY_DRAWINGS,
   ...CHIMERA_ANT_ABILITY_DRAWINGS,
   ...YORKNEW_CITY_DRAWINGS,
   ...GREED_ISLAND_DRAWINGS,
@@ -1152,27 +1157,6 @@ const HISOKA_FAN_HELD: Stroke[] = [
     role: 'soft',
   },
   HISOKA_SUITS,
-]
-
-/**
- * Gon's clenched right fist from the knuckles, its fingers curled over and
- * the thumb across them, with open rays of aura around it in the muted ink:
- * Rock, the first part of his Jajanken to work. It sits beside the rod, off
- * the object.
- */
-const GON_FIST: Stroke[] = [
-  {
-    d: 'M10 112 Q13 100 20 102 Q24 96 30 100 Q35 95 40 100 Q46 98 47 106 L46 124 C45 134 38 138 29 138 C18 138 11 132 10 122 Z',
-  },
-  {
-    d: 'M20 102 Q19 110 21 114 M30 100 Q29 108 31 113 M40 100 Q39 108 41 113 M11 120 C20 112 32 114 38 122',
-    role: 'soft',
-  },
-  { d: 'M17 137 L16 150 M41 133 L42 146', role: 'soft' },
-  {
-    d: 'M6 96 l-4 -6 M18 90 l-2 -8 M32 88 V79 M46 90 l4 -7 M56 104 l8 -3 M4 132 l-3 5',
-    role: 'ambient',
-  },
 ]
 
 /** Gon's rod with Rock beside it: his drawing from Jajanken on. */

@@ -1423,12 +1423,7 @@ export const dressrosa: OnePieceSaga = {
           },
         },
       ],
-      origin: [
-        {
-          episode: 726,
-          value: { it: 'Loguetown, East Blue', en: 'Loguetown, East Blue' },
-        },
-      ],
+      origin: [{ episode: 726, value: { it: 'East Blue', en: 'East Blue' } }],
       epithet: [
         { episode: 636, value: { it: 'Il Cannibale', en: 'the Cannibal' } },
       ],

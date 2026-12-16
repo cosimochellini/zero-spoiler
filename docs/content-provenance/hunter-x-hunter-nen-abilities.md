@@ -62,6 +62,58 @@ closes. The book’s own closing rule is explained in chapter 99.
   Sun, Ripper Cyclotron and Battle Cantabile first demonstrate their named
   functions in later arcs.
 
+# Greed Island Nen types and abilities (#2094)
+
+Read as above, through the English Hunter x Hunter Wiki API: the chapter 120–185
+and episode 59–75 (2011) synopses and each user's page. Licensed page numbers,
+episode timestamps and Italian ability names remain unverified. Each ability
+opens at its first demonstrated use, as the abilities above do.
+
+| Ability             |                                                         Episode |                                                  Chapter | User                                                                     |
+| ------------------- | --------------------------------------------------------------: | -------------------------------------------------------: | ------------------------------------------------------------------------ |
+| Scissor Hands       | [63](<https://hunterxhunter.fandom.com/wiki/Episode_63_(2011)>) | [137](https://hunterxhunter.fandom.com/wiki/Chapter_137) | [Binolt](https://hunterxhunter.fandom.com/wiki/Binolt)                   |
+| Little Flower       | [64](<https://hunterxhunter.fandom.com/wiki/Episode_64_(2011)>) | [142](https://hunterxhunter.fandom.com/wiki/Chapter_142) | [Genthru](https://hunterxhunter.fandom.com/wiki/Genthru)                 |
+| Countdown           | [64](<https://hunterxhunter.fandom.com/wiki/Episode_64_(2011)>) | [143](https://hunterxhunter.fandom.com/wiki/Chapter_143) | [Genthru](https://hunterxhunter.fandom.com/wiki/Genthru)                 |
+| Rock                | [65](<https://hunterxhunter.fandom.com/wiki/Episode_65_(2011)>) | [145](https://hunterxhunter.fandom.com/wiki/Chapter_145) | [Gon Freecss](https://hunterxhunter.fandom.com/wiki/Gon_Freecss)         |
+| Paper               | [65](<https://hunterxhunter.fandom.com/wiki/Episode_65_(2011)>) | [145](https://hunterxhunter.fandom.com/wiki/Chapter_145) | [Gon Freecss](https://hunterxhunter.fandom.com/wiki/Gon_Freecss)         |
+| 14 Devils           | [69](<https://hunterxhunter.fandom.com/wiki/Episode_69_(2011)>) | [161](https://hunterxhunter.fandom.com/wiki/Chapter_161) | [Razor](https://hunterxhunter.fandom.com/wiki/Razor)                     |
+| Magical Esthetician | [72](<https://hunterxhunter.fandom.com/wiki/Episode_72_(2011)>) | [171](https://hunterxhunter.fandom.com/wiki/Chapter_171) | [Biscuit Krueger](https://hunterxhunter.fandom.com/wiki/Biscuit_Krueger) |
+
+User links wait for the character: Binolt opens at episode 63 / chapter 138,
+Genthru at chapter 144 and only in the manga (#1019).
+
+Paper opens at its first, failed try, which both media show and name. It first
+works in chapter 150. Rock's and Paper's types are told in chapter 146, after
+they open, so neither ability carries one.
+
+## Nen types
+
+| Character       | Shown using Nen                          | Type                                |
+| --------------- | ---------------------------------------- | ----------------------------------- |
+| Biscuit Krueger | 62 / 137 (aura number at ch. 136)        | Transmuter at ch. 158 only (Hisoka) |
+| Binolt          | 63 / 138 (Scissor Hands at ch. 137)      | none in the story (a video game)    |
+| Genthru         | 65 / 144, manga only (Little Flower 142) | none in the story (the Exhibition)  |
+| Razor           | 67 / 145 (aura ball, ep. 65)             | none in the story (the Exhibition)  |
+| Tsezguerra      | 69 / 160 (aura in his feet)              | never told                          |
+| Kalluto         | 72 / 170 (his Zetsu)                     | not told in this arc                |
+
+Gon, Killua and Hisoka were typed in Heavens Arena.
+
+## Other candidates
+
+- Not filed because their users are not records (owner-ruled exclusions in
+  #1032): Abengane's exorcism beast, Goreinu's White and Black Goreinu, Kess's
+  Silent Worker, Bopobo, Montreux, Zeho, Sub and Bara.
+- Razor's Aura Ball and Biscuit's Body Transformation are wiki descriptive
+  names. Piano Massage is first shown in chapter 201, Chimera Ant.
+- Killua's electricity has no name in this arc; his drawing already shows it.
+  Scissors is only discussed (chapter 146).
+- Jispa, Puhat, Kosofftro, Jeitsari, Michael and Jitonoda are never shown using
+  Nen. Eta, Elena, List and Dwun run the game's own systems; the synopses never
+  call it their Nen.
+- Gon, Killua, Hisoka, Machi, Kortopi and Shalnark were shown using Nen in
+  earlier arcs.
+
 # Chimera Ant Nen types and abilities, chapters 186–222 (#2095)
 
 Read as above, through the English Hunter x Hunter Wiki API: the chapter 186–222

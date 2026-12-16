@@ -303,15 +303,18 @@ series' words. It opens only for a character the story has shown using Nen, as
 included, because it does not open at the record's gate. The Heavens Arena cast
 is filed: Water Divination and Wing's lesson tell Gon's, Killua's, Zushi's,
 Wing's, Hisoka's, Gido's and Kastro's types at chapter 60 / episode 35; Sadaso
-and Riehlvelt stay "not yet known". Chimera Ant files its first chapters' cast
-in #2095, through chapter 222: Water Divination tells Rammot's (Enhancer) and
-Neferpitou's (Specialist) at chapter 198, Palm is told an Enhancer (chapter 200)
-and Shoot a Manipulator (chapter 212); Kite, Pokkle, Knov, Morel, Knuckle, Colt
-and Netero stay "not yet known". Later arcs' types are filed with their arcs.
+and Riehlvelt stay "not yet known". Greed Island files its cast's in #2094:
+Biscuit is told a Transmuter in the manga alone (chapter 158), and Binolt,
+Genthru, Razor, Tsezguerra and the returning Kalluto stay "not yet known".
+Chimera Ant files its first chapters' cast in #2095, through chapter 222: Water
+Divination tells Rammot's (Enhancer) and Neferpitou's (Specialist) at chapter
+198, Palm is told an Enhancer (chapter 200) and Shoot a Manipulator (chapter
+212); Kite, Pokkle, Knov, Morel, Knuckle, Colt and Netero stay "not yet known".
+Later arcs' types are filed with their arcs.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
-and Yorknew City at their own gates (#924), and those Chimera Ant first shows
-through chapter 222 (#2095).
+and Yorknew City at their own gates (#924), those of Greed Island (#2094), and
+those Chimera Ant first shows through chapter 222 (#2095).
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -327,9 +330,9 @@ type of the open abilities, a plate of the open ones with no type told, and one
 fog band for every covered ability, so a band never says a covered ability's
 type; an ability's own page is its stage and its reached users.
 `hasPage(series, 'abilities')` follows `kinds.includes('ability')`, and Hunter x
-Hunter declares the kind for its Heavens Arena and Yorknew City abilities
-(#924). The synthetic records in `src/test/abilities.ts` also exercise the
-ability pages and their user gates.
+Hunter declares the kind for its Heavens Arena, Yorknew City (#924) and Greed
+Island (#2094) abilities. The synthetic records in `src/test/abilities.ts` also
+exercise the ability pages and their user gates.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -1073,33 +1076,33 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 742                                                     |
+| Records                   | 746                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
 | Bodies of power           | 15, with 119 seats                                      |
-| Arcs, places, ships       | 34 · 39 · 2                                             |
+| Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 742, one per record, plus 435 redrawings of 241 records |
+| Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
 | Chronicle stories         | 825, for 204 characters                                 |
-| Dated timelines           | 2772                                                    |
+| Dated timelines           | 2773                                                    |
 | Affiliation steps         | 831                                                     |
 | Status steps              | 810                                                     |
-| Origins that link a place | 118                                                     |
+| Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |
 
 ### `hunter-x-hunter`
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 424                                                     |
+| Records                   | 431                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 40                                                      |
+| Nen abilities             | 47                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 424, one per record, plus 176 redrawings of 125 records |
+| Line drawings             | 431, one per record, plus 176 redrawings of 125 records |
 | Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1560                                                    |
+| Dated timelines           | 1569                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |

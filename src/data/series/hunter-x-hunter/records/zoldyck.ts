@@ -405,6 +405,10 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'kalluto': {
+      // He hides from the Troupe in Zetsu and says he found the exorcist
+      // with his ability, chapter 170 (pp. 9–15) and episode 72. The arc
+      // never tells his type.
+      nen: [{ episode: 72, chapter: 170, value: 'unknown' }],
       relationships: zoldyckRelationships.kalluto,
       chronicle: [
         ...zoldyckChronicles.kalluto,

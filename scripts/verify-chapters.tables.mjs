@@ -194,6 +194,13 @@ export const ABILITY_SCENES = {
   'black-voice': [53, 98],
   'gallery-fake': [53, 100],
   'memory-bomb': [56, 112],
+  'scissor-hands': [63, 137],
+  'little-flower': [64, 142],
+  'countdown-bomb': [64, 143],
+  'rock': [65, 145],
+  'paper': [65, 145],
+  'fourteen-devils': [69, 161],
+  'magical-esthetician': [72, 171],
   // Chimera Ant, chapters 186–222 (#2095).
   'crazy-slots': [76, 193],
   'red-arrow': [79, 190],

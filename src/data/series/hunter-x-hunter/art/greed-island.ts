@@ -91,6 +91,47 @@ const BISCUIT_WITH_COOKIE: Stroke[] = [
   shadow(80, 152, 30),
 ]
 
+/**
+ * Binolt's open scissors, steel blades and rounded grips, both grips in tint.
+ * Shared by his drawing and Scissor Hands'.
+ */
+export const BINOLT_SCISSORS: Stroke[] = [
+  { d: 'M74 118 L42 40 Q38 32 44 28 L88 110 Z' },
+  { d: 'M84 118 L124 44 Q130 34 126 28 L72 110 Z' },
+  { d: 'M44 28 L78 108 M126 28 L82 108', role: 'soft' },
+  { d: 'M42 40 L40 44 L70 118 M124 44 L128 46 L88 120', role: 'soft' },
+  { d: 'M74 116 L61 140 M86 116 L98 140' },
+  { d: ellipse(51, 154, 17, 22), role: 'accent' },
+  { d: ellipse(109, 154, 17, 22), role: 'accent' },
+  { d: ellipse(51, 154, 10, 15), role: 'soft' },
+  { d: ellipse(109, 154, 10, 15), role: 'soft' },
+  { d: circle(80, 113, 7), role: 'soft' },
+]
+
+/** The domed head of one of Razor's devils, set with its small balls. */
+const DEVIL_HEAD: Stroke[] = [
+  { d: 'M60 62 C60 34 100 34 100 62 Q80 70 60 62' },
+  {
+    d: `${circle(64, 42, 4)} ${circle(80, 33, 4)} ${circle(96, 42, 4)}`,
+    role: 'soft',
+  },
+]
+
+/**
+ * One of Razor's devils as chapter 161 shows it: the domed head, shoulders
+ * and two white hands. Shared by his 14 Devils stage and the ability's
+ * drawing.
+ */
+export const DEVIL: Stroke[] = [
+  ...DEVIL_HEAD,
+  { d: 'M70 66 L68 76 L38 84 L36 110 M90 66 L92 76 L122 84 L124 110' },
+  {
+    d: 'M36 110 Q44 102 52 106 L56 114 M124 110 Q116 102 108 106 L104 114',
+    role: 'soft',
+  },
+  { d: 'M36 110 Q38 124 50 128 M124 110 Q122 124 110 128', role: 'soft' },
+]
+
 /** Kosofftro's broad-brimmed hat, the arrow motifs on its crown in tint. */
 const KOSOFFTRO_HAT: Stroke[] = [
   { d: ellipse(80, 132, 59, 17) },
@@ -468,16 +509,7 @@ export const GREED_ISLAND_DRAWINGS = {
   // Binolt's scissors from chapter 138 / episode 63: open steel blades,
   // rounded grips and a narrow far edge. No hair or Nen is drawn.
   'binolt': [
-    { d: 'M74 118 L42 40 Q38 32 44 28 L88 110 Z' },
-    { d: 'M84 118 L124 44 Q130 34 126 28 L72 110 Z' },
-    { d: 'M44 28 L78 108 M126 28 L82 108', role: 'soft' },
-    { d: 'M42 40 L40 44 L70 118 M124 44 L128 46 L88 120', role: 'soft' },
-    { d: 'M74 116 L61 140 M86 116 L98 140' },
-    { d: ellipse(51, 154, 17, 22), role: 'accent' },
-    { d: ellipse(109, 154, 17, 22), role: 'accent' },
-    { d: ellipse(51, 154, 10, 15), role: 'soft' },
-    { d: ellipse(109, 154, 10, 15), role: 'soft' },
-    { d: circle(80, 113, 7), role: 'soft' },
+    ...BINOLT_SCISSORS,
     {
       d: 'M77 113 H83 M119 142 l5 -2 M121 154 l5 -2 M119 166 l4 -2',
       role: 'ambient',
@@ -586,22 +618,7 @@ export const greedIslandRedrawn: Redrawings = {
       // Episode 69 / chapter 161: one of the 14 Devils he summons for the
       // dodgeball match holds the same ball: a domed head set with small
       // balls, shoulders and two white hands. No number and no face.
-      value: [
-        ...RAZOR_BALL,
-        ...RAZOR_AURA_BALL,
-        { d: 'M60 62 C60 34 100 34 100 62 Q80 70 60 62' },
-        {
-          d: `${circle(64, 42, 4)} ${circle(80, 33, 4)} ${circle(96, 42, 4)}`,
-          role: 'soft',
-        },
-        { d: 'M70 66 L68 76 L38 84 L36 110 M90 66 L92 76 L122 84 L124 110' },
-        {
-          d: 'M36 110 Q44 102 52 106 L56 114 M124 110 Q116 102 108 106 L104 114',
-          role: 'soft',
-        },
-        { d: 'M36 110 Q38 124 50 128 M124 110 Q122 124 110 128', role: 'soft' },
-        shadow(80, 176, 40),
-      ],
+      value: [...RAZOR_BALL, ...RAZOR_AURA_BALL, ...DEVIL, shadow(80, 176, 40)],
     },
   ],
   'puhat': [

@@ -1,4 +1,4 @@
-import { type Drawings, moved, softened, type Stroke } from '~/data/art/stroke'
+import { accented, type Drawings, moved, softened } from '~/data/art/stroke'
 import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
 import {
@@ -12,13 +12,6 @@ import {
 import { DOCTOR_BLYTHE } from './chimera-ant-phase-5'
 import { KITE_CARBINE, RAINBOW_HEAD } from './chimera-ant-returning'
 import { BISCUIT_COOKIE } from './greed-island'
-
-/** The strokes with the first, the object's outline, put in tint. */
-function accented(strokes: Stroke[]): Stroke[] {
-  return strokes.map((stroke, at) =>
-    at === 0 ? { ...stroke, role: 'accent' } : stroke,
-  )
-}
 
 /** The abilities first shown in Chimera Ant chapters 186–222 (#2095). */
 export const CHIMERA_ANT_ABILITY_DRAWINGS = {

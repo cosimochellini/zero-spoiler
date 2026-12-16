@@ -592,9 +592,14 @@ const earlyExam: HunterSaga = {
       ],
       // The water overflows.
       nen: wingsPupil('enhancer'),
-      // Chimera Ant (#2095): Scissors cuts an Ant in two, chapter 193 and
-      // episode 82.
-      ability: [{ episode: 82, chapter: 193, value: ['scissors'] }],
+      ability: [
+        // Rock shatters a boulder and Paper fails on its first try, chapter
+        // 145 and episode 65.
+        { episode: 65, chapter: 145, value: ['rock', 'paper'] },
+        // Chimera Ant (#2095): Scissors cuts an Ant in two, chapter 193 and
+        // episode 82.
+        { episode: 82, chapter: 193, value: ['rock', 'paper', 'scissors'] },
+      ],
       affiliation: [
         { episode: 1, value: APPLICANT },
         {

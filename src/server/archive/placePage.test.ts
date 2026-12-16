@@ -137,7 +137,7 @@ describe('a place’s own page', () => {
   )
 
   it('counts its stop in the reader’s order', () => {
-    expect(pageOf('water-seven', ep(650)).detail.index).toBe(13)
+    expect(pageOf('water-seven', ep(650)).detail.index).toBe(17)
   })
 
   it('ends the route at the reader’s last stop', () => {

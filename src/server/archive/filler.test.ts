@@ -180,7 +180,7 @@ describe('the filler page', () => {
   it('groups the skip ranges by saga, named at every bookmark', () => {
     const none = fillerPage(null, 'it').skipGroups
 
-    expect(none[0]?.name).toBe('Loguetown')
+    expect(none[0]?.name).toBe('Rogue Town')
     expect(none.at(-1)?.name).toBe('Saga del Paese di Wano')
     expect(fillerPage(ep(200), 'it').skipGroups).toStrictEqual(none)
     expect(rangesOf(ep(200))).toStrictEqual(rangesOf(null))

@@ -43,6 +43,13 @@ const ABILITIES: (Pin & { id: string })[] = [
   { id: 'black-voice', episode: 53, chapter: 98 },
   { id: 'gallery-fake', episode: 53, chapter: 100 },
   { id: 'memory-bomb', episode: 56, chapter: 112 },
+  { id: 'scissor-hands', episode: 63, chapter: 137 },
+  { id: 'little-flower', episode: 64, chapter: 142 },
+  { id: 'countdown-bomb', episode: 64, chapter: 143 },
+  { id: 'rock', episode: 65, chapter: 145 },
+  { id: 'paper', episode: 65, chapter: 145 },
+  { id: 'fourteen-devils', episode: 69, chapter: 161 },
+  { id: 'magical-esthetician', episode: 72, chapter: 171 },
   // Chimera Ant, chapters 186–222 (#2095). Crazy Slots opens in the 2011
   // anime's first Kite scene, chapter 193 in the manga.
   { id: 'crazy-slots', episode: 76, chapter: 193 },

@@ -120,7 +120,7 @@ export const FILLER: FillerEntry[] = [
     },
     summary: {
       en: 'Luffy gets his first wanted poster and the news reaches his friends, his old enemies and Shanks, while Fullbody attacks the Going Merry. The crew then sails for Loguetown.',
-      it: 'Rufy riceve il primo manifesto di taglia e la notizia raggiunge amici, vecchi nemici e Shanks, mentre Fullbody assalta la Going Merry. Poi la ciurma salpa per Loguetown.',
+      it: 'Rufy riceve il primo manifesto di taglia e la notizia raggiunge amici, vecchi nemici e Shanks, mentre Fullbody assalta la Going Merry. Poi la ciurma salpa per Rogue Town.',
     },
   },
   {
@@ -133,7 +133,7 @@ export const FILLER: FillerEntry[] = [
     },
     summary: {
       en: 'As the crew sails toward Loguetown, Buggy, launched away by Luffy, crosses several islands, befriends a man living among rare animals and allies with Alvida.',
-      it: 'Mentre la ciurma naviga verso Loguetown, Bagy, scagliato via da Rufy, attraversa varie isole, fa amicizia con un uomo tra animali rari e si allea con Alvida.',
+      it: 'Mentre la ciurma naviga verso Rogue Town, Bagy, scagliato via da Rufy, attraversa varie isole, fa amicizia con un uomo tra animali rari e si allea con Alvida.',
     },
   },
   {
@@ -146,7 +146,7 @@ export const FILLER: FillerEntry[] = [
     },
     summary: {
       en: 'Buggy and Alvida free the Buggy Pirates from the cannibal Kumate tribe and sail after Luffy, while the crew nears Loguetown.',
-      it: 'Bagy e Alvida liberano i pirati di Bagy dalla tribù cannibale dei Kumate e salpano all’inseguimento di Rufy, mentre la ciurma si avvicina a Loguetown.',
+      it: 'Bagy e Alvida liberano i pirati di Bagy dalla tribù cannibale dei Kumate e salpano all’inseguimento di Rufy, mentre la ciurma si avvicina a Rogue Town.',
     },
   },
   {
