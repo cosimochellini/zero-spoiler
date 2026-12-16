@@ -212,8 +212,8 @@ const ROLE_STEPS: Step[] = [
     id: 'yezzan-zo-qaggaz',
     en: 'Wise Master of Yunkai',
     it: 'Saggio Padrone di Yunkai',
-    episode: 60,
-    chapter: 338,
+    episode: 59,
+    chapter: 332,
   },
   {
     id: 'tyrion-lannister',
@@ -310,8 +310,8 @@ const STATUS_STEPS: {
     id: 'yezzan-zo-qaggaz',
     before: 'alive',
     value: 'deceased',
-    episode: 60,
-    chapter: 338,
+    episode: 59,
+    chapter: 332,
   },
   {
     id: 'tyrion-lannister',

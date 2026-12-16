@@ -862,10 +862,11 @@ export const season6: ThronesSaga = {
       ],
     },
     // Books only. The log is Tyrion X's (319). Tyrion XI (Chapter 57, 329)
-    // opens with him dying of the bloody flux. A Wiki of Ice and Fire's
-    // Yezzan page cites that chapter for his death, its synopsis leaves him
-    // dying, and the German Ice and Fire wiki has Tyrion hear of it in Tyrion
-    // XII (338): the later pin holds. The last role ends the illness.
+    // opens with him dying of the bloody flux, and its synopsis leaves him
+    // dying. The reader first hears that he is dead in The Spurned Suitor
+    // (Chapter 60, 332), from the Tattered Prince to Quentyn (Game of
+    // Thrones Wiki, Yezzan zo Qaggaz, "In the books"; the German Ice and
+    // Fire wiki's synopsis). The last role ends the illness.
     'yezzan-zo-qaggaz': {
       role: [
         {
@@ -887,8 +888,8 @@ export const season6: ThronesSaga = {
           },
         },
         {
-          episode: 60,
-          chapter: 338,
+          episode: 59,
+          chapter: 332,
           source: 'chapter',
           value: {
             it: 'Saggio Padrone di Yunkai',
@@ -902,7 +903,7 @@ export const season6: ThronesSaga = {
       },
       status: [
         { episode: 57, chapter: 319, source: 'chapter', value: 'alive' },
-        { episode: 60, chapter: 338, source: 'chapter', value: 'deceased' },
+        { episode: 59, chapter: 332, source: 'chapter', value: 'deceased' },
       ],
       affiliation: [
         {

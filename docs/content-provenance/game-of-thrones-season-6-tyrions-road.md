@@ -14,7 +14,8 @@ the two chapters of Griff and the Golden Company.
 - **Chapters.** Site chapter = 272 + the book's chapter N. The group's chapters
   are Tyrion I (273), II (277), III (280), IV (286), V (290), VI (294), The Lost
   Lord (296), Tyrion VII (299), VIII (305), IX (312), X (319), XI (329), The
-  Griffin Reborn (333) and Tyrion XII (338).
+  Griffin Reborn (333) and Tyrion XII (338), and The Spurned Suitor (332) for
+  one step.
 - **Order.** A book-only record's episode only orders it: the first season-6
   episode whose "In the books" lists the chapter, else the one at the same point
   of the stage (51 + 10 × (chapter − 272) ÷ 73, rounded down). "The Door" (55)
@@ -76,9 +77,9 @@ registry. The quotes are from A Wiki of Ice and Fire's character pages.
   on the Benerro page is the naming it did not have. The fleet's captain stays
   unnamed: he is #1959's to file. Owner check: the chapter synopsis does not say
   that Tyrion hears the quoted prayer itself.
-- **Yezzan zo Qaggaz**: ill at 58 / 329, `deceased` at 60 / 338. His page cites
-  Tyrion XI (329) for his death, but its synopsis leaves him dying; Tyrion
-  recalls it in Tyrion XII, so the later pin holds. Show side below.
+- **Yezzan zo Qaggaz**: ill at 58 / 329, `deceased` at 59 / 332. His page cites
+  Tyrion XI (329) for his death, but its synopsis leaves him dying; the Tattered
+  Prince tells Quentyn of it in The Spurned Suitor (332). Show side below.
 - **Ben Plumm**: lower points, in no quote read that names him: seen at 201,
   274, 319 and 322.
 - **Harry Strickland**: lower points: mentioned at 280, seen at 296. The show
