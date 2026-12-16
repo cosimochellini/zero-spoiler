@@ -1232,9 +1232,15 @@ export const eastBlue: OnePieceSaga = {
           episode: 68,
           value: { it: 'Marina, tuttofare', en: 'Marines, chore boy' },
         },
+        // Chief petty officer in his infobox (chapter 432 p. 13, episode 314),
+        // the rank Koby's step at 314 words as sergeant major.
         {
           episode: 314,
-          value: { it: 'Marina, tenente', en: 'Marines, lieutenant' },
+          chapter: 432,
+          value: {
+            it: 'Marina, sergente maggiore',
+            en: 'Marines, sergeant major',
+          },
         },
         {
           episode: 880,
@@ -2245,8 +2251,11 @@ export const eastBlue: OnePieceSaga = {
             en: 'Krieg Pirates, admiral of a fifty-ship armada',
           },
         },
+        // Chapter 66 / episode 29: Gin knocks him out and the crew retreats
+        // in the Baratie's boat (chapter 67).
         {
-          episode: 30,
+          episode: 29,
+          chapter: 67,
           value: { it: 'Sconfitto, in fuga', en: 'Defeated, fled' },
         },
       ],

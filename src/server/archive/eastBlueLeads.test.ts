@@ -1,0 +1,36 @@
+import { describe, expect, it } from 'vitest'
+
+import { recordIn } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
+
+const { archive } = loadedSeries('one-piece')
+
+/**
+ * The dated steps the East Blue leads' chronicles moved or corrected (#2128),
+ * each with the gate its pin opens it at.
+ */
+const STEPS = [
+  { owner: 'don-krieg', en: 'Defeated, fled', episode: 29, chapter: 67 },
+  {
+    owner: 'helmeppo',
+    en: 'Marines, sergeant major',
+    episode: 314,
+    chapter: 432,
+  },
+]
+
+describe('the East Blue leads’ dated steps', () => {
+  it.each(STEPS)(
+    'opens $owner’s “$en” at episode $episode and chapter $chapter',
+    ({ chapter, en, episode, owner }) => {
+      const step = archive
+        .datedOf(recordIn(archive, owner), 'affiliation')
+        .find((entry) => entry.value.en === en)
+
+      expect(step?.gate).toMatchObject({
+        revealedAtEpisode: episode,
+        revealedAtChapter: chapter,
+      })
+    },
+  )
+})

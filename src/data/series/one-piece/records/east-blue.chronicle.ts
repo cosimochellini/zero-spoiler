@@ -2502,7 +2502,7 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Laugh Tale', en: 'Laugh Tale' },
         body: {
-          it: 'La ciurma di Roger sa ormai come raggiungere l’ultima isola. Poco prima della partenza [[buggy|Bagy]] si ammala con la febbre alta, e lui e [[shanks|Shanks]] devono restare indietro. Gli altri salpano e trovano l’isola che nessuno tocca da secoli. Quello che c’è laggiù fa scoppiare a ridere Roger e i suoi, e lui chiama l’isola Laugh Tale. La notizia fa il giro del mondo: i pirati di Roger hanno conquistato la Rotta Maggiore, e lui è il primo Re dei Pirati della storia.',
+          it: 'La ciurma di Roger sa ormai come raggiungere l’ultima isola. Poco prima della partenza [[buggy|Bagy]] si ammala, con la febbre alta, e lui e [[shanks|Shanks]] devono restare indietro. Gli altri salpano e trovano l’isola che nessuno tocca da secoli. Quello che c’è laggiù fa scoppiare a ridere Roger e i suoi, e lui chiama l’isola Laugh Tale. La notizia fa il giro del mondo: i pirati di Roger hanno conquistato la Rotta Maggiore, e lui è il primo Re dei Pirati della storia.',
           en: 'Roger’s crew now knows the way to the last island. Just before they set out, [[buggy|Buggy]] falls ill with a high fever, and he and [[shanks|Shanks]] have to stay behind. The others sail on and find the island no one has touched in centuries. What they find there makes Roger and his crew burst out laughing, and he names the island Laugh Tale. The news goes round the world: the Roger Pirates have conquered the Grand Line, and he is the first Pirate King in history.',
         },
       },
@@ -2513,8 +2513,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'La ciurma si scioglie', en: 'The crew disbands' },
         body: {
-          it: 'Roger torna a prendere [[shanks|Shanks]] e [[buggy|Bagy]] sull’isola dove erano rimasti, ma sa che gli resta poco: una malattia lo sta uccidendo. La Marina e gli altri pirati gli danno la caccia più che mai, e lui decide di sciogliere la ciurma. Scioglie la ciurma su un’isola, e il suo primo ufficiale, [[silvers-rayleigh|Rayleigh]], prende la nave per riportare a casa ciascuno dei suoi uomini. Il primo a scendere è [[kozuki-oden|Oden]], nel suo paese, Wano.',
-          en: 'Roger goes back for [[shanks|Shanks]] and [[buggy|Buggy]] on the island where they stayed behind, but he knows he has little time left: an illness is killing him. The Marines and other pirates are hunting him harder than ever, and he decides to disband his crew. He breaks up the crew on an island, and his first mate, [[silvers-rayleigh|Rayleigh]], takes the ship to carry each of his men home. The first ashore is [[kozuki-oden|Oden]], in his own country, Wano.',
+          it: 'Roger torna a prendere [[shanks|Shanks]] e [[buggy|Bagy]] sull’isola dove erano rimasti, ma sa che gli resta poco: una malattia lo sta uccidendo. Scioglie la ciurma ed è il primo a lasciare la nave, su un’isola; il suo primo ufficiale, [[silvers-rayleigh|Rayleigh]], la prende per riportare a casa gli altri. Il primo a tornare è [[kozuki-oden|Oden]], nel suo paese, Wano.',
+          en: 'Roger goes back for [[shanks|Shanks]] and [[buggy|Buggy]] on the island where they stayed behind, but he knows he has little time left: an illness is killing him. He disbands his crew and is the first to leave the ship, on an island; his first mate, [[silvers-rayleigh|Rayleigh]], takes it on to carry the others home. The first he brings home is [[kozuki-oden|Oden]], to his own country, Wano.',
         },
       },
     },
@@ -2548,7 +2548,7 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Lontano dal padre', en: 'Away from his father' },
         body: {
-          it: 'Dopo l’arresto del padre, Hermeppo è diventato mozzo alla base di Sheltz Town, a lavorare accanto a [[koby|Kobi]], e dà la colpa di tutto a Rufy. Quando [[morgan|Morgan]] viene consegnato per la corte marziale, Hermeppo è a bordo della nave di scorta e piange al pensiero che suo padre possa essere giustiziato. Poi Morgan ferisce il viceammiraglio che lo prende in custodia, si libera, prende in ostaggio il proprio figlio e fugge su una piccola barca. In mare aperto Hermeppo smette di obbedirgli, e riesce a tornare sulla nave della Marina.',
+          it: 'Dopo l’arresto del padre, Hermeppo è diventato tuttofare alla base di Sheltz Town, a lavorare accanto a [[koby|Kobi]], e dà la colpa di tutto a Rufy. Quando [[morgan|Morgan]] viene consegnato per la corte marziale, Hermeppo è a bordo della nave di scorta e piange al pensiero che suo padre possa essere giustiziato. Poi Morgan ferisce il viceammiraglio che lo prende in custodia, si libera, prende in ostaggio il proprio figlio e fugge su una piccola barca. In mare aperto Hermeppo smette di obbedirgli, e riesce a tornare sulla nave della Marina.',
           en: 'Since his father’s arrest, Helmeppo has been a chore boy at the Shells Town base, working beside [[koby|Koby]], and he blames Luffy for it all. When [[morgan|Morgan]] is handed over for his court-martial, Helmeppo is on the escort ship, crying at the thought that his father may be executed. Then Morgan slashes the vice admiral taking him into custody, breaks free, seizes his own son as a hostage and escapes in a small boat. Out at sea, Helmeppo stops obeying him, and makes it back to the Marine ship.',
         },
       },
@@ -2559,8 +2559,19 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'E tu chi sei?', en: 'And you are?' },
         body: {
-          it: 'Da quando [[monkey-d-garp|Garp]] li ha portati al Quartier Generale, Hermeppo e [[koby|Kobi]] si allenano sotto di lui. A Water Seven Garp li manda contro i pirati che gli bloccano la strada, e [[roronoa-zoro|Zoro]] e [[monkey-d-luffy|Rufy]] li battono in un attimo. Rufy e Zoro riconoscono subito Kobi, ma non hanno idea di chi sia Hermeppo finché non è lui a dirlo, e solo allora si ricordano del figlio viziato di Sheltz Town. Prima di andarsene, i due giovani marine promettono a Rufy di rivederlo nel Nuovo Mondo, più forti.',
-          en: 'Since [[monkey-d-garp|Garp]] took them to headquarters, Helmeppo and [[koby|Koby]] have been training under him. At Water Seven, Garp sends them against the pirates in his way, and [[roronoa-zoro|Zoro]] and [[monkey-d-luffy|Luffy]] beat them in moments. Luffy and Zoro recognise Koby at once, but have no idea who Helmeppo is until he tells them, and only then remember the spoiled brat from Shells Town. Before they leave, the two young Marines promise Luffy they will meet him again in the New World, stronger.',
+          it: 'Da quando [[monkey-d-garp|Garp]] li ha portati al Quartier Generale, Hermeppo e [[koby|Kobi]] si allenano sotto di lui. A Water Seven Garp li manda contro i pirati che gli bloccano la strada, e [[roronoa-zoro|Zoro]] e [[monkey-d-luffy|Rufy]] li battono in un attimo. Kobi deve dire a Rufy chi è; né Rufy né Zoro hanno idea di chi sia Hermeppo finché non è lui a dirlo, e solo allora si ricordano del figlio viziato di Sheltz Town. Prima di andarsene, i due giovani marine promettono a Rufy di rivederlo nel Nuovo Mondo, più forti.',
+          en: 'Since [[monkey-d-garp|Garp]] took them to headquarters, Helmeppo and [[koby|Koby]] have been training under him. At Water Seven, Garp sends them against the pirates in his way, and [[roronoa-zoro|Zoro]] and [[monkey-d-luffy|Luffy]] beat them in moments. Koby has to tell Luffy who he is; neither Luffy nor Zoro has any idea who Helmeppo is until he tells them, and only then do they remember the spoiled brat from Shells Town. Before they leave, the two young Marines promise Luffy they will meet him again in the New World, stronger.',
+        },
+      },
+    },
+    {
+      episode: 880,
+      chapter: 903,
+      value: {
+        title: { it: 'Capitano di corvetta', en: 'Lieutenant commander' },
+        body: {
+          it: 'Le navi dei reali di Dressrosa e del regno di Prodence sono dirette al Reverie quando un sottomarino pirata, con a bordo una principessa prigioniera, lancia contro di loro un siluro. Mentre il capitano [[koby|Kobi]] lo devia, il capitano di corvetta Hermeppo mette fuori uso il sottomarino, sconfigge i pirati e libera la loro prigioniera. I reali ringraziano i due marine.',
+          en: 'The ships of the Dressrosa and Prodence royals are bound for the Reverie when a pirate submarine, holding a princess captive, fires a torpedo at them. While Captain [[koby|Koby]] turns it aside, Lieutenant Commander Helmeppo disables the submarine, takes out the pirates and frees their prisoner. The royals thank the two Marines.',
         },
       },
     },
@@ -2572,8 +2583,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'La statua', en: 'The statue' },
         body: {
-          it: 'Il capitano Morgan governa Sheltz Town da tiranno, dalla sua base della Marina, e fa innalzare sul tetto una statua gigantesca di se stesso. [[monkey-d-luffy|Rufy]] si lancia fin lassù e, nella foga, la fa crollare. Quando vede [[koby|Kobi]] che slega [[roronoa-zoro|Zoro]] nel cortile, Morgan ordina ai suoi uomini di sparare su tutti e due.',
-          en: 'Captain Morgan rules Shells Town as a tyrant from his Marine base, and has a giant statue of himself raised on its roof. [[monkey-d-luffy|Luffy]] launches himself up there and, in the rush, brings it crashing down. When Morgan sees [[koby|Koby]] untying [[roronoa-zoro|Zoro]] in the yard, he orders his men to shoot them both.',
+          it: 'Il capitano Morgan governa Sheltz Town da tiranno, dalla sua base della Marina, e fa innalzare sul tetto una statua gigantesca di se stesso. [[monkey-d-luffy|Rufy]] si lancia fin lassù e, nella foga, la fa crollare. Intanto [[koby|Kobi]] viene sorpreso nel cortile mentre slega [[roronoa-zoro|Zoro]].',
+          en: 'Captain Morgan rules Shells Town as a tyrant from his Marine base, and has a giant statue of himself raised on its roof. [[monkey-d-luffy|Luffy]] launches himself up there and, in the rush, brings it crashing down. Meanwhile [[koby|Koby]] is caught in the yard untying [[roronoa-zoro|Zoro]].',
         },
       },
     },
@@ -2583,8 +2594,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Mano d’ascia', en: 'The axe hand' },
         body: {
-          it: 'Con [[roronoa-zoro|Zoro]] libero e armato, i soldati di Morgan non possono nulla contro lui e [[monkey-d-luffy|Rufy]], ma il capitano ordina di attaccare lo stesso. Poi scende in campo lui: al posto della mano destra ha la lama di un’ascia. Rufy ha la meglio, finché [[helmeppo|Hermeppo]] non prende in ostaggio [[koby|Kobi]] con una pistola. Mentre Rufy colpisce suo figlio, Morgan cerca di prenderlo alle spalle, e Zoro lo abbatte. I suoi stessi uomini festeggiano la sua sconfitta.',
-          en: 'With [[roronoa-zoro|Zoro]] free and armed, Morgan’s soldiers can do nothing against him and [[monkey-d-luffy|Luffy]], but the captain orders them to attack anyway. Then he joins the fight himself: in place of his right hand he has an axe blade. Luffy has the upper hand, until [[helmeppo|Helmeppo]] takes [[koby|Koby]] hostage at gunpoint. While Luffy punches his son, Morgan goes for Luffy’s back, and Zoro cuts him down. His own men celebrate his defeat.',
+          it: 'Con [[roronoa-zoro|Zoro]] libero e armato, i soldati di Morgan non possono nulla contro lui e [[monkey-d-luffy|Rufy]], ma il capitano ordina di attaccare lo stesso. Poi scende in campo lui: al posto della mano destra ha la lama di un’ascia. Rufy ha la meglio, finché [[helmeppo|Hermeppo]] non prende in ostaggio [[koby|Kobi]] con una pistola. Mentre Rufy colpisce suo figlio, Morgan cerca di prenderlo alle spalle, e Zoro lo abbatte. I suoi stessi uomini festeggiano la sua sconfitta e lo arrestano.',
+          en: 'With [[roronoa-zoro|Zoro]] free and armed, Morgan’s soldiers can do nothing against him and [[monkey-d-luffy|Luffy]], but the captain orders them to attack anyway. Then he joins the fight himself: in place of his right hand he has an axe blade. Luffy has the upper hand, until [[helmeppo|Helmeppo]] takes [[koby|Koby]] hostage at gunpoint. While Luffy punches his son, Morgan goes for Luffy’s back, and Zoro cuts him down. His own men celebrate his defeat and arrest him.',
         },
       },
     },
@@ -2607,7 +2618,7 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Lasciateli a me', en: 'Leave them to me' },
         body: {
-          it: 'Una banda di briganti di montagna ha catturato [[monkey-d-luffy|Rufy]] davanti al locale del Villaggio di Foosha, e la ciurma del Rosso è tornata per lui. Quando il loro capo, [[higuma|Higuma]], ordina ai suoi di attaccare, Benn Beckman dice a [[shanks|Shanks]] di lasciarli a lui: basta lui da solo. E da solo, con il suo fucile, mette fuori combattimento tutta la banda. Higuma resta solo davanti ai pirati che aveva deriso, finché non lancia una bomba fumogena e fugge portandosi via Rufy.',
+          it: 'Una banda di banditi di montagna ha catturato [[monkey-d-luffy|Rufy]] davanti al locale del Villaggio di Foosha, e la ciurma del Rosso è tornata per lui. Quando il loro capo, [[higuma|Higuma]], ordina ai suoi di attaccare, Benn Beckman dice a [[shanks|Shanks]] di lasciarli a lui: basta lui da solo. E da solo, con il suo fucile, mette fuori combattimento tutta la banda. Higuma resta solo davanti ai pirati che aveva deriso, finché non lancia una bomba fumogena e fugge portandosi via Rufy.',
           en: 'A gang of mountain bandits has seized [[monkey-d-luffy|Luffy]] outside the bar in Foosha Village, and the Red Hair Pirates have come back for him. When their leader, [[higuma|Higuma]], orders his men to attack, Benn Beckman tells [[shanks|Shanks]] to leave them to him: he is enough on his own. And on his own, with his rifle, he beats the whole gang. Higuma is left alone facing the pirates he mocked, until he throws a smoke bomb and escapes, taking Luffy with him.',
         },
       },
@@ -2642,8 +2653,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Il padre di Usop', en: 'Usopp’s father' },
         body: {
-          it: '[[monkey-d-luffy|Rufy]] chiede a [[usopp|Usop]] se suo padre si chiama Yasop, e Usop resta di stucco: come fa a saperlo? Rufy lo ha conosciuto da bambino, al Villaggio di Foosha. Yasop era il cecchino della ciurma di [[shanks|Shanks]]: gli piaceva mostrare a Rufy la sua mira, e gli parlava spesso di suo figlio, un bambino della sua età. Rufy è sicuro che navighi ancora con Shanks. Usop stenta a crederci, e dice di essere fiero di suo padre.',
-          en: '[[monkey-d-luffy|Luffy]] asks [[usopp|Usopp]] whether his father is called Yasopp, and Usopp is stunned: how could he know? Luffy met him as a boy, in Foosha Village. Yasopp was the sharpshooter of [[shanks|Shanks]]’s crew: he liked to show Luffy his aim, and he often talked to him about his son, a boy his own age. Luffy is sure he still sails with Shanks. Usopp can hardly believe it, and says he is proud of his father.',
+          it: '[[monkey-d-luffy|Rufy]] chiede a [[usopp|Usop]] se suo padre si chiama Yasop, e Usop resta di stucco: come fa a saperlo? Rufy lo ha conosciuto da bambino, al Villaggio di Foosha. Yasop era il cecchino della ciurma di [[shanks|Shanks]]: gli piaceva mostrare a Rufy la sua mira, e gli parlava spesso di suo figlio, un bambino della sua età.',
+          en: '[[monkey-d-luffy|Luffy]] asks [[usopp|Usopp]] whether his father is called Yasopp, and Usopp is stunned: how could he know? Luffy met him as a boy, in Foosha Village. Yasopp was the sharpshooter of [[shanks|Shanks]]’s crew: he liked to show Luffy his aim, and he often talked to him about his son, a boy his own age.',
         },
       },
     },
@@ -2677,7 +2688,7 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Il bandito e il bambino', en: 'The bandit and the boy' },
         body: {
-          it: 'Higuma, un brigante di montagna con una taglia di otto milioni di berry, entra nel locale del Villaggio di Foosha in cerca di alcol e scopre che la ciurma di [[shanks|Shanks]] l’ha già finito tutto. Fracassa la bottiglia che Shanks gli offre e, visto che il pirata resta calmo, gli rovescia addosso uno scaffale intero e se ne va, dando ai pirati dei vigliacchi. Giorni dopo torna, e [[monkey-d-luffy|Rufy]] lo attacca per gli insulti a Shanks. I pirati rientrano, e [[benn-beckman|Beckman]] sbaraglia da solo tutta la sua banda. Higuma fugge in barca con Rufy, lo getta in mare, e un mostro marino lo inghiotte in un boccone.',
+          it: 'Higuma, un bandito di montagna con una taglia di otto milioni di berry, entra nel locale del Villaggio di Foosha in cerca di alcol e scopre che la ciurma di [[shanks|Shanks]] l’ha già finito tutto. Fracassa la bottiglia che Shanks gli offre e, visto che il pirata resta calmo, gli rovescia addosso uno scaffale intero e se ne va, dando ai pirati dei vigliacchi. Giorni dopo torna, e [[monkey-d-luffy|Rufy]] lo attacca per gli insulti a Shanks. I pirati rientrano, e [[benn-beckman|Beckman]] sbaraglia da solo tutta la sua banda. Higuma fugge in barca con Rufy, lo butta in mare con un calcio, e un mostro marino inghiotte il bandito in un boccone.',
           en: 'Higuma, a mountain bandit with a bounty of eight million berries, walks into the bar in Foosha Village looking for drink and finds that [[shanks|Shanks]]’s crew has drunk it all. He smashes the bottle Shanks offers him and, when the pirate stays calm, pours a whole shelf over him and leaves, calling the pirates cowards. Days later he is back, and [[monkey-d-luffy|Luffy]] goes for him over his insults to Shanks. The pirates return, and [[benn-beckman|Beckman]] beats his whole gang alone. Higuma escapes by boat with Luffy, kicks him into the sea, and a sea monster swallows the bandit whole.',
         },
       },
@@ -2690,8 +2701,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Il domatore', en: 'The beast tamer' },
         body: {
-          it: '[[buggy|Bagy]] manda Moji, il domatore della sua ciurma, a catturare [[roronoa-zoro|Zoro]]. Lungo la strada Moji trova [[monkey-d-luffy|Rufy]] chiuso in una gabbia e gli scatena contro il suo leone, [[richie|Richi]]: la carica spacca la gabbia e scaraventa Rufy attraverso una casa, senza fargli niente. Il leone dà fuoco al negozio di cibo per animali che il cane [[chouchou|Shushu]] difende. Rufy torna e stende il leone, e Moji rientra da Bagy giusto in tempo per avvertirlo che il ragazzo ha mangiato un Frutto del Diavolo, prima che Rufy arrivi a sfidarlo.',
-          en: '[[buggy|Buggy]] sends Mohji, his crew’s beast tamer, to capture [[roronoa-zoro|Zoro]]. On the way Mohji finds [[monkey-d-luffy|Luffy]] locked in a cage and sets his lion, [[richie|Richie]], on him: the charge smashes the cage and knocks Luffy through a house without hurting him. The lion burns down the pet-food shop that the dog [[chouchou|Chouchou]] guards. Luffy comes back and knocks the lion out, and Mohji gets back to Buggy just in time to warn him that the boy has eaten a Devil Fruit, before Luffy arrives to challenge him.',
+          it: '[[buggy|Bagy]] manda Moji, il domatore della sua ciurma, a catturare [[roronoa-zoro|Zoro]]. Lungo la strada Moji trova [[monkey-d-luffy|Rufy]] chiuso in una gabbia e gli scatena contro il suo leone, [[richie|Richi]]: la carica spacca la gabbia e scaraventa Rufy attraverso una casa, senza fargli niente. Il negozio di cibo per animali che il cane [[chouchou|Shushu]] difende va a fuoco. Rufy torna e sconfigge il leone e Moji, e Moji torna da Bagy a riferire la sconfitta.',
+          en: '[[buggy|Buggy]] sends Mohji, his crew’s beast tamer, to capture [[roronoa-zoro|Zoro]]. On the way Mohji finds [[monkey-d-luffy|Luffy]] locked in a cage and sets his lion, [[richie|Richie]], on him: the charge smashes the cage and knocks Luffy through a house without hurting him. The pet-food shop that the dog [[chouchou|Chouchou]] guards goes up in flames. Luffy comes back and beats the lion and Mohji, and Mohji returns to Buggy to report his defeat.',
         },
       },
     },
@@ -2714,8 +2725,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Lo spadaccino acrobata', en: 'The acrobat swordsman' },
         body: {
-          it: 'Quando [[monkey-d-luffy|Rufy]] rimanda una Palla di Bagy contro i pirati di [[buggy|Bagy]], Kabaji si salva usando come scudo il leone [[richie|Richi]]. Poi va a prendersi Rufy, e [[roronoa-zoro|Zoro]] si mette in mezzo. Kabaji combatte su un monociclo, gli sputa fuoco in faccia e colpisce di continuo la sua ferita. Quando Bagy manda una mano volante a tenere fermo Zoro, Rufy lo impedisce. Zoro si taglia da solo il fianco, per dimostrare che la ferita non conta, e abbatte Kabaji con l’Oni Giri. A terra, Kabaji dice di essere stato battuto da ladruncoli; Zoro risponde che sono pirati.',
-          en: 'When [[monkey-d-luffy|Luffy]] sends a Buggy Ball back into [[buggy|Buggy]]’s pirates, Cabaji survives by holding up the lion [[richie|Richie]] as a shield. Then he comes for Luffy, and [[roronoa-zoro|Zoro]] steps in. Cabaji fights on a unicycle, breathes fire in his face and strikes at his wound again and again. When Buggy sends a floating hand to hold Zoro still, Luffy stops it. Zoro cuts his own side, to show the wound means nothing, and brings Cabaji down with Oni Giri. On the ground, Cabaji says he lost to common thieves; Zoro answers that they are pirates.',
+          it: 'Quando [[monkey-d-luffy|Rufy]] rimanda una Palla di Bagy contro i pirati di [[buggy|Bagy]], Kabaji si salva usando come scudo il leone [[richie|Richi]]. Poi va a prendersi Rufy, e [[roronoa-zoro|Zoro]] si mette in mezzo. Kabaji combatte su un monociclo, gli sputa fuoco in faccia e colpisce di continuo la sua ferita. Zoro si taglia da solo il fianco, per dimostrare che la ferita non conta. Quando Bagy manda una mano volante a tenere fermo Zoro, Rufy lo impedisce, e Zoro abbatte Kabaji con l’Oni Giri. A terra, Kabaji dice di essere stato battuto da ladruncoli; Zoro risponde che sono pirati.',
+          en: 'When [[monkey-d-luffy|Luffy]] sends a Buggy Ball back into [[buggy|Buggy]]’s pirates, Cabaji survives by holding up the lion [[richie|Richie]] as a shield. Then he comes for Luffy, and [[roronoa-zoro|Zoro]] steps in. Cabaji fights on a unicycle, breathes fire in his face and strikes at his wound again and again. Zoro cuts his own side, to show the wound means nothing. When Buggy sends a floating hand to hold Zoro still, Luffy stops it, and Zoro brings Cabaji down with Oni Giri. On the ground, Cabaji says he lost to common thieves; Zoro answers that they are pirates.',
         },
       },
     },
@@ -2749,8 +2760,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Tre anni', en: 'Three years' },
         body: {
-          it: 'Dal vecchio [[merry|Merry]], ferito, Kaya scopre la verità: il suo maggiordomo Klahadore è il pirata [[kuro|Kuro]], e vuole ucciderla per il suo patrimonio. Corre alla costa nord, dove si sta combattendo, e offre a Kuro tutti i suoi soldi purché lasci in pace il villaggio. Lui rifiuta: vuole più dei soldi. Kaya gli punta contro una pistola, ma Kuro le ricorda i tre anni passati al suo fianco, aspettando di ucciderla, finché lei non la lascia cadere in lacrime. Poi [[monkey-d-luffy|Rufy]] lo manda a terra con un pugno.',
-          en: 'From the wounded [[merry|Merry]], Kaya learns the truth: her butler Klahadore is the pirate [[kuro|Kuro]], and he means to kill her for her fortune. She runs to the north coast, where the fighting is, and offers Kuro all her money if he will leave the village alone. He refuses: he wants more than money. Kaya points a pistol at him, but Kuro reminds her of the three years he spent at her side, waiting to kill her, until she drops it in tears. Then [[monkey-d-luffy|Luffy]] knocks him to the ground with a punch.',
+          it: 'Dal vecchio [[merry|Merry]], ferito, Kaya scopre la verità: il suo maggiordomo Klahadore è il pirata [[kuro|Kuro]], e vuole ucciderla per il suo patrimonio. Corre al pendio a nord, dove si sta combattendo, e offre a Kuro tutti i suoi soldi purché lasci in pace il villaggio. Lui rifiuta: vuole più dei soldi. Kaya gli punta contro una pistola, ma Kuro le ricorda i tre anni passati al suo fianco, aspettando di ucciderla, e la pistola finisce a terra. Poi [[monkey-d-luffy|Rufy]] lo manda a terra con un pugno.',
+          en: 'From the wounded [[merry|Merry]], Kaya learns the truth: her butler Klahadore is the pirate [[kuro|Kuro]], and he means to kill her for her fortune. She runs to the north slope, where the fighting is, and offers Kuro all her money if he will leave the village alone. He refuses: he wants more than money. Kaya points a pistol at him, but Kuro reminds her of the three years he spent at her side, waiting to kill her, and the pistol ends up on the ground. Then [[monkey-d-luffy|Luffy]] knocks him to the ground with a punch.',
         },
       },
     },
@@ -2760,8 +2771,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Una nave in regalo', en: 'A ship as a gift' },
         body: {
-          it: 'I bambini della ciurma di [[usopp|Usop]] nascondono Kaya nel bosco, ma [[jango|Jango]] la trova. Quando lui minaccia i bambini, Kaya giura che si ucciderà se non li lascia stare: senza la sua firma sul testamento, Kuro non avrebbe nulla. Jango la costringe a firmare e alza la lama su di lei; i bambini lo colpiscono con una pala, poi arrivano [[roronoa-zoro|Zoro]] e Usop, e Usop lo abbatte con un colpo solo. Quando i pirati se ne sono andati, Kaya e [[merry|Merry]] regalano alla ciurma una nave.',
-          en: 'The children of [[usopp|Usopp]]’s crew hide Kaya in the forest, but [[jango|Jango]] finds her. When he threatens the boys, Kaya swears she will kill herself unless he leaves them alone: without her signature on the will, Kuro would get nothing. Jango forces her to sign and raises his blade over her; the boys ram him with a shovel, then [[roronoa-zoro|Zoro]] and Usopp arrive, and Usopp brings him down with a single shot. Once the pirates are gone, Kaya and [[merry|Merry]] give the crew a ship.',
+          it: 'I bambini della ciurma di [[usopp|Usop]] nascondono Kaya nel bosco, ma [[jango|Jango]] la trova. Quando lui minaccia i bambini, Kaya giura che si ucciderà se non li lascia stare: senza la sua firma sul testamento, Kuro non avrebbe nulla. Jango la costringe a firmare e si prepara a ucciderla; i bambini lo colpiscono con una pala, poi arrivano [[roronoa-zoro|Zoro]] e Usop, e Usop lo abbatte con un colpo solo. Quando i pirati se ne sono andati, Kaya e [[merry|Merry]] regalano alla ciurma una nave.',
+          en: 'The children of [[usopp|Usopp]]’s crew hide Kaya in the forest, but [[jango|Jango]] finds her. When he threatens the boys, Kaya swears she will kill herself unless he leaves them alone: without her signature on the will, Kuro would get nothing. Jango forces her to sign and moves in to kill her; the boys ram him with a shovel, then [[roronoa-zoro|Zoro]] and Usopp arrive, and Usopp brings him down with a single shot. Once the pirates are gone, Kaya and [[merry|Merry]] give the crew a ship.',
         },
       },
     },
@@ -2863,11 +2874,11 @@ export const eastBlueChronicles = {
     },
     {
       episode: 28,
-      chapter: 63,
+      chapter: 62,
       value: {
-        title: { it: 'L’uomo demone', en: 'The Man-Demon' },
+        title: { it: 'L’Uomo Demone', en: 'The Man-Demon' },
         body: {
-          it: 'Nella battaglia per il Baratie, Gin prende in ostaggio [[zeff|Zef]], così [[sanji|Sanji]] non può difendersi mentre [[pearl|Pearl]] lo picchia. Poi abbatte Pearl lui stesso: Sanji è suo. [[don-krieg|Don Creek]] rivela che il suo comandante in battaglia è chiamato l’uomo demone. Gin inchioda Sanji a terra, ma non riesce a finirlo: Sanji è l’unico che sia mai stato gentile con lui. Supplica Creek di risparmiare il ristorante. Creek risponde con una bomba di gas velenoso; Gin lancia la propria maschera a [[monkey-d-luffy|Rufy]] e respira il veleno.',
+          it: 'Nella battaglia per il Baratie, Gin prende in ostaggio [[zeff|Zef]], così [[sanji|Sanji]] non può difendersi mentre [[pearl|Pearl]] lo picchia. Poi abbatte Pearl lui stesso: Sanji è suo. [[don-krieg|Don Creek]] rivela che il suo comandante in battaglia è chiamato l’Uomo Demone. Gin inchioda Sanji a terra, ma non riesce a finirlo: Sanji è l’unico che sia mai stato gentile con lui. Supplica Creek di risparmiare il ristorante. Creek risponde con una bomba di gas velenoso; Gin lancia la propria maschera a [[monkey-d-luffy|Rufy]] e respira il veleno.',
           en: 'In the battle for the Baratie, Gin takes [[zeff|Zeff]] hostage, so that [[sanji|Sanji]] cannot fight back while [[pearl|Pearl]] beats him. Then Gin knocks Pearl down himself: Sanji is his. [[don-krieg|Don Krieg]] reveals that his battle commander is known as the Man-Demon. Gin pins Sanji to the deck but cannot finish him: Sanji is the only person who was ever kind to him. He begs Krieg to spare the restaurant. Krieg answers with a poison gas bomb; Gin throws his own mask to [[monkey-d-luffy|Luffy]] and breathes the poison.',
         },
       },
@@ -2930,8 +2941,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'L’armatura in frantumi', en: 'The armour shatters' },
         body: {
-          it: 'Don Creek scaglia contro [[monkey-d-luffy|Rufy]] tutto quello che ha, a cominciare dalla sua grande lancia. Rufy ne spezza la punta, poi manda in frantumi la sua armatura d’oro. L’ultimo trucco di Creek è una rete che cattura Rufy a mezz’aria, perché il ragazzo di gomma affoghi; Rufy libera braccia e gambe e lo stende con un ultimo colpo, poi cade in mare, e [[sanji|Sanji]] si tuffa a riprenderlo. Quando Creek si rialza, fuori di sé, è [[gin|Gin]] a metterlo fuori combattimento e a portarlo via.',
-          en: 'Don Krieg throws everything he has at [[monkey-d-luffy|Luffy]], starting with his great battle spear. Luffy breaks its tip, then shatters his golden armour. Krieg’s last trick is a net that catches Luffy in mid-air, so that the rubber boy will drown; Luffy frees his arms and legs and knocks him out with one last blow, then falls into the sea, and [[sanji|Sanji]] dives in after him. When Krieg gets back up, out of his mind, it is [[gin|Gin]] who knocks him out and carries him away.',
+          it: 'Don Creek scaglia contro [[monkey-d-luffy|Rufy]] tutto quello che ha, fino alla sua arma più potente, una grande lancia. Rufy ne spezza la punta, poi manda in frantumi la sua armatura d’oro. L’ultimo trucco di Creek è una rete che cattura Rufy a mezz’aria, perché il ragazzo di gomma affoghi; Rufy libera braccia e gambe e lo stende con un ultimo colpo, poi cade in mare, e [[sanji|Sanji]] si tuffa a riprenderlo. Quando Creek si rialza, fuori di sé, è [[gin|Gin]] a metterlo fuori combattimento e a portarlo via.',
+          en: 'Don Krieg throws everything he has at [[monkey-d-luffy|Luffy]], down to his ultimate weapon, a great battle spear. Luffy breaks its tip, then shatters his golden armour. Krieg’s last trick is a net that catches Luffy in mid-air, so that the rubber boy will drown; Luffy frees his arms and legs and knocks him out with one last blow, then falls into the sea, and [[sanji|Sanji]] dives in after him. When Krieg gets back up, out of his mind, it is [[gin|Gin]] who knocks him out and carries him away.',
         },
       },
     },
@@ -2971,6 +2982,17 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 388,
+      chapter: 493,
+      value: {
+        title: { it: 'Di nuovo prigioniero', en: 'Captured again' },
+        body: {
+          it: 'Ora Octy vende takoyaki, e i suoi amici sono [[camie|Kayme]], una sirena, e la sua stella marina [[pappag|Pappagu]]. Quando i due spariscono, dà la colpa ai pirati di Macro, va a cercarli da solo e viene catturato da loro e dai Flying Fish Riders. Kayme porta i Cappello di Paglia a salvarlo. Octy si sporca di inchiostro per non farsi riconoscere, ma [[sanji|Sanji]] lo inganna e lo fa confessare, e lui dice loro di lasciarlo lì: è una trappola. [[nami|Nami]] decide di salvarlo lo stesso, perché lo hanno promesso a Kayme. Liberato da [[roronoa-zoro|Zoro]], Octy scaccia a pugni Macro e i suoi uomini dal loro covo.',
+          en: 'Hatchan sells takoyaki now, and his friends are [[camie|Camie]], a mermaid, and her starfish [[pappag|Pappag]]. When the two go missing he blames the Macro Pirates, goes after them alone, and is caught by them and the Flying Fish Riders. Camie brings the Straw Hats to save him. Hatchan smears himself with ink so they will not know him, but [[sanji|Sanji]] tricks him into owning up, and he tells them to leave him: it is a trap. [[nami|Nami]] decides to save him anyway, because they promised Camie. Freed by [[roronoa-zoro|Zoro]], Hatchan punches Macro and his men out of their hideout.',
+        },
+      },
+    },
+    {
       episode: 396,
       chapter: 502,
       value: {
@@ -2989,8 +3011,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'La sorella di Nami', en: 'Nami’s sister' },
         body: {
-          it: 'Nojiko porta [[usopp|Usop]] a casa sua prima che lo trovino gli uomini-pesce, e gli dice quello che lui non vuole sentire: [[nami|Nami]] lavora per [[arlong|Arlong]], e Nojiko è sua sorella. Ogni abitante paga ad Arlong un tributo ogni mese per restare vivo, e un villaggio che non poteva pagare è già stato distrutto. Nascosta con Usop, Nojiko vede Arlong arrivare per uccidere [[genzo|Genzo]], colpevole di tenere delle armi, finché Usop non colpisce Arlong con la sua fionda.',
-          en: 'Nojiko takes [[usopp|Usopp]] home before the fish-men find him, and tells him what he does not want to hear: [[nami|Nami]] works for [[arlong|Arlong]], and Nojiko is her sister. Every villager pays Arlong a tribute each month to stay alive, and one village that could not pay has already been destroyed. Hiding with Usopp, Nojiko watches Arlong come to kill [[genzo|Genzo]] for keeping weapons, until Usopp hits Arlong with his slingshot.',
+          it: 'Nojiko porta [[usopp|Usop]] a casa sua prima che lo trovino gli uomini-pesce, e gli dice quello che lui non vuole sentire: [[nami|Nami]] lavora per [[arlong|Arlong]], e Nojiko è sua sorella. Ogni abitante paga ad Arlong un tributo ogni mese per restare vivo, e un villaggio è già stato distrutto perché uno dei suoi abitanti non poteva pagare. Nascosta con Usop, Nojiko vede Arlong arrivare per uccidere [[genzo|Genzo]], colpevole di tenere delle armi, finché Usop non colpisce Arlong con la sua fionda.',
+          en: 'Nojiko takes [[usopp|Usopp]] home before the fish-men find him, and tells him what he does not want to hear: [[nami|Nami]] works for [[arlong|Arlong]], and Nojiko is her sister. Every villager pays Arlong a tribute each month to stay alive, and one village has already been destroyed because one of its people could not pay. Hiding with Usopp, Nojiko watches Arlong come to kill [[genzo|Genzo]] for keeping weapons, until Usopp hits Arlong with his slingshot.',
         },
       },
     },
@@ -3011,8 +3033,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Respirare sott’acqua', en: 'Breath under water' },
         body: {
-          it: '[[arlong|Arlong]] ha gettato [[monkey-d-luffy|Rufy]], bloccato in un blocco di cemento, sul fondo della vasca di Arlong Park. Nojiko e [[genzo|Genzo]] si tuffano: gli tirano il collo fino alla superficie perché possa respirare, e a turno provano a liberarlo dalla pietra. Quando [[sanji|Sanji]] si immerge per spezzarla, [[hatchan|Octy]] lo insegue; Nojiko si mette in mezzo ai suoi pugni, e le ferite che gli ha lasciato [[roronoa-zoro|Zoro]] si riaprono. Sanji libera Rufy.',
-          en: '[[arlong|Arlong]] has thrown [[monkey-d-luffy|Luffy]], stuck in a block of concrete, to the bottom of the pool at Arlong Park. Nojiko and [[genzo|Genzo]] dive in: they stretch his neck up to the surface so he can breathe, and take turns trying to free him from the stone. When [[sanji|Sanji]] dives down to break it, [[hatchan|Hatchan]] goes after him; Nojiko puts herself in the way of his punches, and the wounds [[roronoa-zoro|Zoro]] gave him open again. Sanji frees Luffy.',
+          it: '[[arlong|Arlong]] ha gettato [[monkey-d-luffy|Rufy]], bloccato in un blocco di cemento, sul fondo della vasca di Arlong Park. Nojiko e [[genzo|Genzo]] si tuffano: gli tirano il collo fino alla superficie perché possa respirare, e a turno provano a liberarlo dalla pietra. Quando [[sanji|Sanji]] si immerge per spezzarla, [[hatchan|Octy]] lo insegue; Nojiko si mette in mezzo per fare scudo a Sanji, e le ferite che gli ha lasciato [[roronoa-zoro|Zoro]] si riaprono. Sanji libera Rufy.',
+          en: '[[arlong|Arlong]] has thrown [[monkey-d-luffy|Luffy]], stuck in a block of concrete, to the bottom of the pool at Arlong Park. Nojiko and [[genzo|Genzo]] dive in: they stretch his neck up to the surface so he can breathe, and take turns trying to free him from the stone. When [[sanji|Sanji]] dives down to break it, [[hatchan|Hatchan]] goes after him; Nojiko puts herself between them to shield Sanji, and the wounds [[roronoa-zoro|Zoro]] gave him open again. Sanji frees Luffy.',
         },
       },
     },
@@ -3087,7 +3109,7 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Il prezzo di una madre', en: 'A mother’s price' },
         body: {
-          it: 'Gli uomini-pesce trovano la casa di Bellmer dal fumo della sua cucina. Quando [[arlong|Arlong]] bussa, lei lo atterra e gli punta il fucile in bocca; lui ne addenta la canna e le schiaccia il braccio a terra. Arlong pretende un tributo da ogni adulto e da ogni bambino dell’isola, e Bellmer non ha abbastanza per pagare per tutte e tre. Potrebbe salvarsi dicendo di non avere figlie. Invece paga per [[nami|Nami]] e [[nojiko|Nojiko]], le chiama sue figlie, e Arlong le spara davanti a loro.',
+          it: 'Gli uomini-pesce trovano la casa di Bellmer seguendo il fumo della sua cucina. Quando [[arlong|Arlong]] bussa, lei lo atterra e gli punta il fucile in bocca; lui ne addenta la canna e le schiaccia il braccio a terra. Arlong pretende un tributo da ogni adulto e da ogni bambino dell’isola, e Bellmer non ha abbastanza per pagare per tutte e tre. Potrebbe salvarsi dicendo di non avere figlie. Invece paga per [[nami|Nami]] e [[nojiko|Nojiko]], le chiama sue figlie, e Arlong le spara davanti a loro.',
           en: 'The fish-men find Bell-mère’s house by the smoke from her kitchen. When [[arlong|Arlong]] knocks, she knocks him down and puts her rifle in his mouth; he bites into the barrel and smashes her arm against the ground. Arlong demands a tribute for every adult and every child on the island, and Bell-mère does not have enough to pay for all three of them. She could save herself by saying she has no daughters. Instead she pays for [[nami|Nami]] and [[nojiko|Nojiko]], calls them her daughters, and Arlong shoots her in front of them.',
         },
       },
@@ -3100,8 +3122,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Refurtiva', en: 'Stolen goods' },
         body: {
-          it: 'Nezumi, capitano della Marina, prende soldi da [[arlong|Arlong]] per chiudere un occhio sul suo dominio. Su soffiata di Arlong, arriva con i suoi uomini a casa di [[nami|Nami]] per sequestrare il denaro che lei ha nascosto, che lui chiama refurtiva: da marine, dice, deve confiscarlo. [[genzo|Genzo]] e [[nojiko|Nojiko]] assistono furiosi, e Nami capisce chi lo ha mandato.',
-          en: 'Nezumi, a Marine captain, takes money from [[arlong|Arlong]] to look the other way. On Arlong’s tip, he comes with his men to [[nami|Nami]]’s house to seize the money she has hidden there, which he calls stolen goods: as a Marine, he says, he must confiscate it. [[genzo|Genzo]] and [[nojiko|Nojiko]] look on in fury, and Nami realises who sent him.',
+          it: 'Nezumi, capitano della Marina, prende soldi da [[arlong|Arlong]] per chiudere un occhio sul suo dominio. Su soffiata di Arlong, arriva con i suoi uomini a casa di [[nami|Nami]] per sequestrare il denaro che lei ha nascosto, che lui chiama refurtiva: da marine, dice, deve confiscarlo.',
+          en: 'Nezumi, a Marine captain, takes money from [[arlong|Arlong]] to look the other way. On Arlong’s tip, he comes with his men to [[nami|Nami]]’s house to seize the money she has hidden there, which he calls stolen goods: as a Marine, he says, he must confiscate it.',
         },
       },
     },
@@ -3111,8 +3133,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Vendetta', en: 'Revenge' },
         body: {
-          it: '[[arlong|Arlong]] è caduto, e Nezumi arriva alle rovine di Arlong Park per reclamare le ricchezze dei pirati per la Marina. I Cappello di Paglia non hanno pazienza con lui: lui e i suoi uomini vengono battuti, e deve promettere di restituire il denaro rubato alla gente. Al sicuro, Nezumi giura vendetta su [[monkey-d-luffy|Rufy]]. Tornato alla sua base, denuncia il pirata ai suoi superiori e chiede una taglia alta sulla sua testa.',
-          en: '[[arlong|Arlong]] has fallen, and Nezumi arrives at the ruins of Arlong Park to claim the pirates’ riches for the Marines. The Straw Hats have no patience for him: he and his men are beaten, and he has to promise to give the stolen money back to the people. Once out of reach, Nezumi swears revenge on [[monkey-d-luffy|Luffy]]. Back at his base, he reports the pirate to his superiors and asks for a high bounty on his head.',
+          it: '[[arlong|Arlong]] è caduto, e Nezumi arriva alle rovine di Arlong Park per reclamare le ricchezze dei pirati per la Marina. I Cappello di Paglia non hanno pazienza con lui: lui e i suoi uomini vengono battuti, e deve promettere di restituire il denaro rubato alla gente. Al sicuro, Nezumi giura vendetta su [[monkey-d-luffy|Rufy]]. Tornato alla sua base, denuncia il pirata ai suoi superiori e chiede che venga messa una taglia sulla sua testa.',
+          en: '[[arlong|Arlong]] has fallen, and Nezumi arrives at the ruins of Arlong Park to claim the pirates’ riches for the Marines. The Straw Hats have no patience for him: he and his men are beaten, and he has to promise to give the stolen money back to the people. Once out of reach, Nezumi swears revenge on [[monkey-d-luffy|Luffy]]. Back at his base, he reports the pirate to his superiors and asks for him to be put on the wanted list.',
         },
       },
     },
@@ -3124,7 +3146,7 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Le spade famose', en: 'The famous swords' },
         body: {
-          it: 'A Rogue Town, una giovane donna con gli occhiali abbatte da sola due pirati con un colpo, poi inciampa e le cadono gli occhiali. [[roronoa-zoro|Zoro]] glieli raccoglie e resta di sasso: ha la faccia di [[kuina|Kuina]], l’amica d’infanzia che ha perso. È Tashigi, al servizio di [[smoker|Smoker]]. All’armeria riconosce a colpo d’occhio la Wado Ichimonji di Zoro come una spada di grande qualità, e gli confida il suo sogno: riprendere tutte le spade famose dalle mani dei criminali. Poi vede la spada maledetta che Zoro sceglie risparmiargli il braccio.',
+          it: 'A Rogue Town, una giovane donna con gli occhiali abbatte da sola due pirati con un colpo, poi inciampa e le cadono gli occhiali. [[roronoa-zoro|Zoro]] glieli raccoglie e resta di sasso: ha la faccia di [[kuina|Kuina]], l’amica d’infanzia che ha perso. È Tashigi, al servizio di [[smoker|Smoker]]. All’armeria riconosce a colpo d’occhio la Wado Ichimonji di Zoro come una spada di grande qualità, e gli confida il suo sogno: riprendere tutte le spade famose dalle mani dei criminali. Poi guarda la spada maledetta scelta da Zoro risparmiargli il braccio.',
           en: 'In Loguetown, a young woman in glasses fells two pirates on her own with one stroke, then trips and drops her glasses. [[roronoa-zoro|Zoro]] picks them up for her and freezes: she has the face of [[kuina|Kuina]], the childhood friend he lost. She is Tashigi, who serves under [[smoker|Smoker]]. At the arms shop she recognises Zoro’s Wado Ichimonji at a glance as one of the great swords, and tells him her dream: to take every famous sword back from the criminals who carry them. Then she watches the cursed sword Zoro chooses spare his arm.',
         },
       },
@@ -3148,6 +3170,28 @@ export const eastBlueChronicles = {
         body: {
           it: 'Quando la pioggia torna ad Alabasta e [[crocodile|Crocodile]] precipita sconfitto, Tashigi arresta davanti a tutti il membro della Flotta dei Sette privo di sensi e gli toglie il titolo. I Cappello di Paglia vengono trovati addormentati in una strada; lei ordina ai suoi uomini di non toccarli. Il giorno dopo fa rapporto a [[smoker|Smoker]] in lacrime: ha aiutato i pirati e li ha lasciati andare, e non sa più cosa sia la giustizia. Lui le dice di diventare più forte. Il Quartier Generale vuole premiarli entrambi con una promozione per la cattura di Crocodile, e Smoker è furioso per l’insabbiamento.',
           en: 'When the rain returns to Alabasta and [[crocodile|Crocodile]] falls from the sky beaten, Tashigi arrests the unconscious Warlord in front of everyone and strips him of his title. The Straw Hats are found asleep in a street; she orders her men not to touch them. The next day she reports to [[smoker|Smoker]] in tears: she helped the pirates and let them go, and she no longer knows what justice is. He tells her to get stronger. Headquarters wants to reward them both with a promotion for bringing Crocodile down, and Smoker is furious at the cover-up.',
+        },
+      },
+    },
+    {
+      episode: 324,
+      chapter: 439,
+      value: {
+        title: { it: 'La caccia continua', en: 'The hunt goes on' },
+        body: {
+          it: 'Su un’isola della Rotta Maggiore, [[smoker|Smoker]] ha appena catturato un pirata e non ha faticato per niente. Tashigi gli porta i nuovi manifesti di taglia dei Cappello di Paglia. Smoker le dice che ormai i pirati di tutto il mondo sanno chi sono, e che lui metterà in gioco il proprio orgoglio per schiacciarli nel Nuovo Mondo.',
+          en: 'On an island in the Grand Line, [[smoker|Smoker]] has just caught a pirate and found it no trouble at all. Tashigi brings him the Straw Hats’ new wanted posters. Smoker tells her that pirates the world over now know who they are, and that he will stake his pride on crushing them in the New World.',
+        },
+      },
+    },
+    {
+      episode: 572,
+      chapter: 652,
+      value: {
+        title: { it: 'Il capitano Tashigi', en: 'Captain Tashigi' },
+        body: {
+          it: 'Due anni dopo, Tashigi è capitano e serve alla base G-5 con [[smoker|Smoker]], ora viceammiraglio. Vicino alla Linea Rossa la loro nave affronta i pirati che risalgono dal mare, e lei devia con la spada una palla di cannone. Due dei suoi uomini la acclamano; lei si mette a sgridarli, ma con gli occhiali sulla fronte rimprovera l’albero maestro, poi li accusa di non rispettarla perché è una donna. Smoker, che sta interrogando dei pirati catturati, le dice di fare silenzio.',
+          en: 'Two years later Tashigi is a captain, serving at the G-5 base with [[smoker|Smoker]], now a vice admiral. Near the Red Line their ship takes on pirates rising up from the sea, and she turns an incoming cannonball aside with her sword. Two of her men cheer; she starts to scold them, but with her glasses on her forehead she scolds the mast, then accuses them of not respecting her because she is a woman. Smoker, busy questioning captured pirates, tells her to be quiet.',
         },
       },
     },
