@@ -671,6 +671,16 @@ Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
 inventory is
 `docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
 
+Its Meereen group (#1955) files Khal Moro, the show's alone (51, ordered at
+344), and three records the books have alone: the Tattered Prince (297), Skahaz
+mo Kandaq (295) and Quentyn Martell (278). Their drawings wait for #1956. In the
+show it steps Daenerys's captivity among the Dothraki and her return at their
+head, Tyrion as her Hand, Varys's errand to Westeros, Jorah's search for a cure,
+Daario's charge in Meereen, Grey Worm and Missandei at her side again and the
+Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand, Hizdahr's
+arrest and Jhogo as a hostage. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-meereen.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1083,15 +1093,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 457                                                                                     |
-| Characters             | 320                                                                                     |
+| Records                | 461                                                                                     |
+| Characters             | 324                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 463, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 467, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1575                                                                                    |
-| Affiliation steps      | 383                                                                                     |
-| Status steps           | 610                                                                                     |
+| Dated timelines        | 1585                                                                                    |
+| Affiliation steps      | 387                                                                                     |
+| Status steps           | 620                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

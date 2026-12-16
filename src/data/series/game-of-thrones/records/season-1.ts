@@ -4206,6 +4206,32 @@ export const season1: ThronesSaga = {
             en: 'Escaped from Winterfell, brought to Stannis Baratheon’s camp',
           },
         },
+        // #1955: the show alone. In "The Broken Man" (57) he and his sister
+        // stop over in Volantis with the Iron Fleet, and she tells him she
+        // means to take it to Meereen and Daenerys before Euron does,
+        // ordered at The Iron Suitor (Chapter 56, site 328), which the
+        // episode lists. In "Battle of the Bastards" (59) the two offer
+        // Daenerys their ships in Meereen, and she agrees to back his
+        // sister's claim on terms; no Dance chapter tells it, so 344 orders
+        // it (Game of Thrones Wiki, the two episodes and Theon Greyjoy).
+        {
+          episode: 57,
+          chapter: 328,
+          source: 'episode',
+          value: {
+            it: 'Al fianco della sorella, diretto a Meereen con la Flotta di Ferro',
+            en: 'At his sister’s side, bound for Meereen with the Iron Fleet',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Al fianco della sorella, alleato di Daenerys Targaryen',
+            en: 'At his sister’s side, allied with Daenerys Targaryen',
+          },
+        },
       ],
       // Stage 4 (#1753): the name his captor gives him. In "Mhysa" (episode
       // 30) Ramsay tells him he smells and gives him the name, and beats him
@@ -5148,6 +5174,30 @@ export const season1: ThronesSaga = {
             en: 'Adviser to Daenerys Targaryen, helping run Meereen in the queen’s absence',
           },
         },
+        // #1955: the show alone. Daenerys comes back to Meereen on Drogon in
+        // "No One" (58), ordered at The Queen's Hand (Chapter 70, site 342),
+        // which the episode lists, and he advises her on the masters' fleet
+        // in "Battle of the Bastards" (59). She names him Hand of the Queen
+        // in "The Winds of Winter" (60), which no Dance chapter tells, so
+        // 344 orders it (Game of Thrones Wiki, the three episodes).
+        {
+          episode: 58,
+          chapter: 342,
+          source: 'episode',
+          value: {
+            it: 'Consigliere della regina Daenerys a Meereen',
+            en: 'Adviser to Queen Daenerys in Meereen',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Primo Cavaliere della regina Daenerys',
+            en: 'Hand of the Queen to Daenerys',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
@@ -5868,6 +5918,20 @@ export const season1: ThronesSaga = {
             en: 'Knight in Daenerys’s service',
           },
         },
+        // #1955: the books alone (the show's Barristan dies at 44). In The
+        // Queen's Hand (Chapter 70, site 342) he heads, as the queen's Hand,
+        // the council that rules Meereen until Daenerys returns (A Wiki of
+        // Ice and Fire, Chapter 70). "No One" (58), the first season-6
+        // episode that lists the chapter, only orders it.
+        {
+          episode: 58,
+          chapter: 342,
+          source: 'chapter',
+          value: {
+            it: 'Primo Cavaliere della regina, a capo del consiglio che governa Meereen',
+            en: 'Hand of the Queen, at the head of the council ruling Meereen',
+          },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 3 and site
       // chapter 16, which meet him in different scenes (the Red Keep on screen,
@@ -6083,6 +6147,29 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Ex maestro dei sussurri, giunto a Meereen per affiancare Tyrion Lannister',
             en: 'Former master of whisperers, come to Meereen to join Tyrion Lannister',
+          },
+        },
+        // #1955: the show alone, ordered at 344: no Dance chapter tells it.
+        // In "No One" (58) he leaves Meereen on a secret errand, to find
+        // Daenerys friends in Westeros; in "The Winds of Winter" (60) he
+        // stands beside her on the flagship as her fleet sails west (Game of
+        // Thrones Wiki, the two episodes and Varys).
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Ex maestro dei sussurri, partito per Westeros in cerca di alleati per Daenerys',
+            en: 'Former master of whisperers, gone to Westeros to find Daenerys allies',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Consigliere di Daenerys, in viaggio con la sua flotta verso Westeros',
+            en: 'Adviser to Daenerys, sailing west with her fleet',
           },
         },
         // Stage 6 (#1983), the books' own: he comes out of hiding in the Red
@@ -6651,6 +6738,40 @@ export const season1: ThronesSaga = {
             en: 'Queen of Meereen, flown out of the city on Drogon’s back',
           },
         },
+        // #1955: the show alone, ordered at 344, since no Dance chapter
+        // tells her Dothraki captivity or her return. "The Red Woman" (51):
+        // two riders bring her to Khal Moro as a gift. "Book of the Stranger"
+        // (54): she burns the khals in the temple of the dosh khaleen, and
+        // the Dothraki of Vaes Dothrak bow to her. "The Winds of Winter"
+        // (60): she names Tyrion her Hand and sails for Westeros with her
+        // fleet (Game of Thrones Wiki, the three episodes and Moro).
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Regina di Meereen, prigioniera di khal Moro',
+            en: 'Queen of Meereen, captive of Khal Moro',
+          },
+        },
+        {
+          episode: 54,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Regina di Meereen, alla guida dei khalasar dothraki',
+            en: 'Queen of Meereen, at the head of the Dothraki khalasars',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Regina in viaggio verso Westeros con la sua flotta',
+            en: 'Queen sailing for Westeros with her fleet',
+          },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
       // chapter 4. Show: the Pentos synopsis of season 1 episode 1 (GOT101):
@@ -6669,6 +6790,11 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 1, chapter: 4, value: 'alive' },
+        // #1955: the show alone, ordered at 344. Khal Moro's riders hold her
+        // from "The Red Woman" (51) to "Book of the Stranger" (54), where she
+        // walks out of the burning temple free (Game of Thrones Wiki).
+        { episode: 51, chapter: 344, source: 'episode', value: 'captured' },
+        { episode: 54, chapter: 344, source: 'episode', value: 'alive' },
         // Dies in "The Iron Throne" (episode 73), the show's alone.
         { episode: 73, chapter: 344, source: 'episode', value: 'deceased' },
       ],
@@ -6855,6 +6981,31 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Cavaliere bandito, partito con Daario Naharis in cerca di Daenerys',
             en: 'Banished knight, gone with Daario Naharis in search of Daenerys',
+          },
+        },
+        // #1955: the show alone, ordered at 344: no Dance chapter tells it.
+        // In "Book of the Stranger" (54) he and Daario steal into Vaes
+        // Dothrak and find her there (Game of Thrones Wiki, the episode).
+        {
+          episode: 54,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito, ha ritrovato Daenerys a Vaes Dothrak',
+            en: 'Banished knight, reunited with Daenerys in Vaes Dothrak',
+          },
+        },
+        // #1955: the show alone, ordered at 344: no Dance chapter tells it.
+        // In "The Door" (55) he shows Daenerys his greyscale and means to
+        // leave her, and she commands him to find a cure and come back to
+        // her (Game of Thrones Wiki, the episode and Jorah Mormont).
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere mandato da Daenerys a cercare una cura per il morbo grigio',
+            en: 'Knight sent by Daenerys to find a cure for his greyscale',
           },
         },
       ],
@@ -9859,12 +10010,31 @@ export const season1: ThronesSaga = {
             en: 'Daenerys’s bloodrider',
           },
         },
+        // #1955: the books alone. In Daenerys VIII (Chapter 50, site 322) he
+        // is one of the seven hostages she gives the Yunkai'i for the peace;
+        // The Queensguard (327) calls them prisoners, and he is still held
+        // in The Kingbreaker (339) (A Wiki of Ice and Fire, Chapters 50, 55
+        // and 67). "Book of the Stranger" (54), which lists Chapter 50,
+        // only orders it and his status.
+        {
+          episode: 54,
+          chapter: 322,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere di sangue di Daenerys, ostaggio degli Yunkai’i',
+            en: 'Daenerys’s bloodrider, a hostage of the Yunkai’i',
+          },
+        },
       ],
       log: {
         it: 'È uno dei guerrieri dothraki incaricati di proteggere Daenerys. Quando Viserys la minaccia, gli getta la frusta al collo e lo trascina a terra.',
         en: 'He is one of the Dothraki warriors charged with protecting Daenerys. When Viserys threatens her, his whip catches Viserys around the neck and pulls him to the ground.',
       },
-      status: [{ episode: 3, chapter: 24, value: 'alive' }],
+      status: [
+        { episode: 3, chapter: 24, value: 'alive' },
+        // #1955: the books alone, as his role step.
+        { episode: 54, chapter: 322, source: 'chapter', value: 'captured' },
+      ],
       affiliation: [
         {
           episode: 3,

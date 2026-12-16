@@ -206,6 +206,14 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // and the leader of the dead who comes for him.
     'bran-stark',
     'night-king',
+    // Meereen and the Dothraki (#1955): the queen the Dothraki take and
+    // who returns at their head, her adviser who keeps the city, the khal
+    // who takes her in the show, and the prince of Dorne who comes to wed
+    // her in the books.
+    'daenerys-targaryen',
+    'tyrion-lannister',
+    'moro',
+    'quentyn-martell',
   ],
 }
 
