@@ -268,25 +268,15 @@ export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
     },
   ],
   // Morel's man-sized pipe lying on the table, the bowl's rim in tint, its
-  // smoke rising into two small rabbits, and his pince-nez sunglasses
-  // beside it, smaller: Knov draws the pipe out of a portal for him and its
-  // smoke forms rabbits sent towards the nest, episode 86 / chapter 202.
+  // smoke rising, and his pince-nez sunglasses beside it, smaller: Knov
+  // draws the pipe out of a portal for him, episode 86 / chapter 202. The
+  // rabbits his smoke forms are his Nen, a later stage.
   'morel-mackernasey': [
     ...MOREL_PIPE,
     ...moved(MOREL_PINCE_NEZ, 'translate(6 34) scale(0.5)'),
     {
       d: 'M130 106 Q122 96 130 86 Q138 76 128 66 Q120 58 126 50',
       role: 'ambient',
-    },
-    {
-      d: SMOKE_RABBIT,
-      role: 'ambient',
-      transform: 'translate(104 64) scale(1.5)',
-    },
-    {
-      d: SMOKE_RABBIT,
-      role: 'ambient',
-      transform: 'translate(136 46) scale(1.5)',
     },
   ],
   // Knuckle's white overcoat standing as if worn, the golden rings on it in
@@ -332,6 +322,24 @@ export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
     shadow(80, 174, 54),
   ],
 } satisfies Drawings
+
+/**
+ * Morel's pipe with its smoke formed into two small rabbits, sent towards
+ * the nest: Deep Purple, episode 86 / chapter 202.
+ */
+const MOREL_RABBITS: Stroke[] = [
+  ...CHIMERA_ANT_HUNTERS_DRAWINGS['morel-mackernasey'],
+  {
+    d: SMOKE_RABBIT,
+    role: 'ambient',
+    transform: 'translate(104 64) scale(1.5)',
+  },
+  {
+    d: SMOKE_RABBIT,
+    role: 'ambient',
+    transform: 'translate(136 46) scale(1.5)',
+  },
+]
 
 /** Their later stages, each with its true chapter pin. */
 export const chimeraAntHuntersRedrawn: Redrawings = {
@@ -392,6 +400,15 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
         shadow(80, 186, 50),
       ],
     },
+  ],
+  'morel-mackernasey': [
+    // The smoke rabbits, in each medium from its own showing. Episode 86,
+    // the record's own, shows them (chapter 202, pages 2-10), so an episode
+    // reader has them from the start; the manga opens Morel at chapter 199
+    // and shows them only at chapter 202, so a chapter reader keeps the
+    // plain smoke until then.
+    { episode: 86, chapter: 202, source: 'episode', value: MOREL_RABBITS },
+    { episode: 86, chapter: 202, source: 'chapter', value: MOREL_RABBITS },
   ],
   'knuckle-bine': [
     // The same coat with A.P.R., Hakoware's small winged mascot, hovering

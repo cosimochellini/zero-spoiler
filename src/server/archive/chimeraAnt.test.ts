@@ -1666,6 +1666,7 @@ const REDRAWN = [
   { id: 'palm-siberia', unit: 'episode', gate: 123, change: 'reborn' },
   { id: 'palm-siberia', unit: 'episode', gate: 124, change: 'Black Widow' },
   { id: 'palm-siberia', unit: 'chapter', gate: 293, change: 'Black Widow' },
+  { id: 'morel-mackernasey', unit: 'chapter', gate: 202, change: 'rabbits' },
   { id: 'knuckle-bine', unit: 'episode', gate: 90, change: 'A.P.R.' },
   { id: 'knuckle-bine', unit: 'chapter', gate: 210, change: 'A.P.R.' },
   { id: 'shoot-mcmahon', unit: 'episode', gate: 90, change: 'hands' },
@@ -1713,6 +1714,16 @@ describe('the first Chimera Ant redraw stages (#1326)', () => {
     // Widow, as episode 124 does.
     expect(drawnAt('palm-siberia', at('chapter', 293), locale)).toStrictEqual(
       drawnAt('palm-siberia', at('episode', 124), locale),
+    )
+    // Episode 86, Morel's own, shows his smoke rabbits; the manga waits
+    // for chapter 202.
+    expect(
+      drawnAt('morel-mackernasey', at('episode', 86), locale),
+    ).toStrictEqual(drawnAt('morel-mackernasey', at('chapter', 202), locale))
+    expect(
+      drawnAt('morel-mackernasey', at('episode', 86), locale),
+    ).not.toStrictEqual(
+      drawnAt('morel-mackernasey', at('chapter', 201), locale),
     )
     // Gyro's coat is the manga's alone.
     expect(drawnAt('gyro', at('episode', 148), locale)).toStrictEqual(
