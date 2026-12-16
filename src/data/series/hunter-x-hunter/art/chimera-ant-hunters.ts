@@ -121,7 +121,7 @@ const KNUCKLE_COAT: Stroke[] = [
  * the left and the bowl's rim in tint, its far side hatched. Both of Morel's
  * drawings keep it.
  */
-const MOREL_PIPE: Stroke[] = [
+export const MOREL_PIPE: Stroke[] = [
   { d: 'M116 112 Q116 150 132 154 Q148 150 148 112', role: 'soft' },
   { d: ellipse(132, 112, 16, 5), role: 'accent' },
   { d: 'M117 132 L18 135 M117 144 L18 141 M18 135 L8 137 L18 141' },
@@ -153,7 +153,7 @@ const MOREL_PINCE_NEZ: Stroke[] = [
 ]
 
 /** A small smoke rabbit sitting up, facing right, its feet at 0 0. */
-const SMOKE_RABBIT =
+export const SMOKE_RABBIT =
   'M-9 0 Q-13 -10 -4 -13 Q2 -18 6 -14 Q9 -10 4 -8 Q3 -3 6 0 Z M1 -16 L-2 -27 Q0 -29 3 -17 M3 -16 L6 -26 Q8 -26 6 -15'
 
 /**
@@ -176,7 +176,7 @@ const SHOOT_ROBE: Stroke[] = [
 ]
 
 /** One of Shoot's floating hands, open, its fingers up, at 0 0. */
-const SHOOT_HAND =
+export const SHOOT_HAND =
   'M-7 8 Q-9 -2 -7 -8 Q-5 -10 -4 -6 V-14 Q-2 -16 0 -14 V-7 V-15 Q2 -17 4 -15 V-6 Q6 -12 8 -10 Q9 -2 6 8 Z'
 
 /**
@@ -237,6 +237,49 @@ const KNOV_JACKET: Stroke[] = [
   { d: 'M40 96 l6 -5 M40 112 l6 -5', role: 'ambient' },
 ]
 
+/**
+ * A portal of Knov's Hide and Seek on the ground: symbols drawn in a circle,
+ * its edge in tint and the opening hatched. Shared by his drawing and the
+ * ability's.
+ */
+export const KNOV_PORTAL: Stroke[] = [
+  { d: ellipse(116, 168, 36, 10), role: 'accent' },
+  { d: ellipse(116, 168, 26, 6), role: 'soft' },
+  {
+    d: 'M100 170 l6 -4 M110 172 l8 -6 M122 172 l8 -6 M132 170 l4 -3',
+    role: 'ambient',
+  },
+  {
+    d: 'M78 166 l3 -3 l3 3 M88 178 h5 M104 182 l2 -4 l2 4 M126 182 v-4 h4 M142 178 l4 -2 M152 168 v-4 M146 158 l-4 -1 M122 157 h4 M100 158 l3 -2 M84 160 h-3',
+    role: 'soft',
+  },
+]
+
+/**
+ * A.P.R., Hakoware's small winged mascot, seen from behind: no face and no
+ * number. Shared by Knuckle's stage and the ability's drawing.
+ */
+export const APR: Stroke[] = [
+  { d: ellipse(136, 26, 11, 10) },
+  {
+    d: 'M126 22 Q116 12 112 20 Q118 22 126 28 M146 22 Q156 12 158 20 Q154 22 146 28',
+    role: 'soft',
+  },
+  { d: 'M132 38 l-2 6 M140 38 l2 6', role: 'ambient' },
+]
+
+/**
+ * The birdcage of Shoot's Hotel Rafflesia standing on its round base, in
+ * tint. Shared by his stage and the ability's drawing.
+ */
+export const SHOOT_CAGE: Stroke[] = [
+  {
+    d: `M116 150 V128 Q116 112 130 112 Q144 112 144 128 V150 M123 114 V150 M130 112 V150 M137 114 V150 ${ellipse(130, 150, 14, 3)}`,
+    role: 'accent',
+  },
+  { d: 'M116 132 H144', role: 'soft' },
+]
+
 /** The Hunters of Chimera Ant phase 2 (#1021). */
 export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
   // Palm's kitchen knife lying on the table, its edge in tint and its spine
@@ -253,20 +296,7 @@ export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
   // ground, its edge in tint and the opening hatched. He opens one in the
   // ground to hand Morel his pipe, episode 86 / chapter 202. No glasses or
   // face.
-  'knov': [
-    ...KNOV_JACKET,
-    shadow(62, 146, 40),
-    { d: ellipse(116, 168, 36, 10), role: 'accent' },
-    { d: ellipse(116, 168, 26, 6), role: 'soft' },
-    {
-      d: 'M100 170 l6 -4 M110 172 l8 -6 M122 172 l8 -6 M132 170 l4 -3',
-      role: 'ambient',
-    },
-    {
-      d: 'M78 166 l3 -3 l3 3 M88 178 h5 M104 182 l2 -4 l2 4 M126 182 v-4 h4 M142 178 l4 -2 M152 168 v-4 M146 158 l-4 -1 M122 157 h4 M100 158 l3 -2 M84 160 h-3',
-      role: 'soft',
-    },
-  ],
+  'knov': [...KNOV_JACKET, shadow(62, 146, 40), ...KNOV_PORTAL],
   // Morel's man-sized pipe lying on the table, the bowl's rim in tint, its
   // smoke rising into two small rabbits, and his pince-nez sunglasses
   // beside it, smaller: Knov draws the pipe out of a portal for him and its
@@ -397,19 +427,7 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
     // The same coat with A.P.R., Hakoware's small winged mascot, hovering
     // beside it, seen from behind: it clings to Gon after Knuckle's first
     // punch, episode 90 / chapter 210. No face and no number.
-    {
-      episode: 90,
-      chapter: 210,
-      value: [
-        ...KNUCKLE_COAT,
-        { d: ellipse(136, 26, 11, 10) },
-        {
-          d: 'M126 22 Q116 12 112 20 Q118 22 126 28 M146 22 Q156 12 158 20 Q154 22 146 28',
-          role: 'soft',
-        },
-        { d: 'M132 38 l-2 6 M140 38 l2 6', role: 'ambient' },
-      ],
-    },
+    { episode: 90, chapter: 210, value: [...KNUCKLE_COAT, ...APR] },
   ],
   'shoot-mcmahon': [
     // The same robe with its left sleeve taken off: the empty shoulder, and
@@ -427,11 +445,7 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
           d: SHOOT_HAND,
           transform: 'translate(130 102) rotate(180) scale(1.4)',
         },
-        {
-          d: `M116 150 V128 Q116 112 130 112 Q144 112 144 128 V150 M123 114 V150 M130 112 V150 M137 114 V150 ${ellipse(130, 150, 14, 3)}`,
-          role: 'accent',
-        },
-        { d: 'M116 132 H144', role: 'soft' },
+        ...SHOOT_CAGE,
         shadow(86, 170, 64),
       ],
     },

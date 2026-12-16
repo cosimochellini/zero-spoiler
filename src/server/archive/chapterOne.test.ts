@@ -95,6 +95,20 @@ const CHRONICLE_CHAPTERS: Record<number, number> = {
 /** Kite's later stages: Crazy Slots, his death and his return (#1325). */
 const STAGE_CHAPTERS: Record<number, number> = { 82: 193, 85: 199, 136: 316 }
 
+/**
+ * Kite's Nen (#2095): the anime shows Crazy Slots at episode 76, the manga
+ * his aura at chapter 192 and Crazy Slots at 193; Silent Waltz at 83/196.
+ */
+const NEN_CHAPTERS: Partial<Record<string, Record<number, number>>> = {
+  nen: { 76: 192 },
+  ability: { 76: 193, 83: 196 },
+}
+
+/** The pinned chapter of a Nen entry or a drawing stage at this episode. */
+function laterChapter(field: string, episode: number): number | undefined {
+  return NEN_CHAPTERS[field]?.[episode] ?? STAGE_CHAPTERS[episode]
+}
+
 /** A dated entry with the episode it is filed at. */
 interface EpisodeEntry extends GingEntry {
   episode: number
@@ -112,7 +126,9 @@ function expectedChapter(
   if (field === 'role' && entry.episode === 93) {
     return 217
   }
-  return STAGE_CHAPTERS[entry.episode] ?? (waitsForGing(field, entry) ? 66 : 1)
+  return (
+    laterChapter(field, entry.episode) ?? (waitsForGing(field, entry) ? 66 : 1)
+  )
 }
 
 describe('chapter-one pins', () => {

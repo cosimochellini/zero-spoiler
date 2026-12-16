@@ -18,6 +18,7 @@ import type { Stroke } from '~/lib/view/records'
 
 import { ARENA_ABILITY_DRAWINGS, GUM_BANDS } from './arena-abilities'
 import { CHAPTER_ONE_DRAWINGS } from './chapter-one'
+import { CHIMERA_ANT_ABILITY_DRAWINGS } from './chimera-ant-abilities'
 import {
   CHIMERA_ANT_HUNTERS_DRAWINGS,
   chimeraAntHuntersRedrawn,
@@ -351,6 +352,7 @@ export const DRAWINGS = {
   ...ARENA_ABILITY_DRAWINGS,
   ...YORKNEW_ABILITY_DRAWINGS,
   ...GREED_ISLAND_ABILITY_DRAWINGS,
+  ...CHIMERA_ANT_ABILITY_DRAWINGS,
   ...YORKNEW_CITY_DRAWINGS,
   ...GREED_ISLAND_DRAWINGS,
   // A Hunter licence lying tilted, seen from its back: a card like a credit
