@@ -72,13 +72,15 @@ export const ARC_LEADS: Record<string, string[]> = {
     'dracule-mihawk',
     'shanks',
   ],
+  'reverse-mountain': ['monkey-d-luffy', 'nami', 'crocus'],
   'whisky-peak-arc': [
     'monkey-d-luffy',
     'roronoa-zoro',
     'nami',
     'nefertari-vivi',
+    'igaram',
   ],
-  'little-garden-arc': ['sanji', 'mr-3'],
+  'little-garden-arc': ['sanji', 'mr-3', 'brogy'],
   'drum-island-arc': [
     'monkey-d-luffy',
     'nami',
@@ -206,6 +208,7 @@ export const ARC_LEADS: Record<string, string[]> = {
   ],
   'amazon-lily-arc': [
     'monkey-d-luffy',
+    'boa-hancock',
     'bartholomew-kuma',
     'portgas-d-ace',
     'marshall-d-teach',
