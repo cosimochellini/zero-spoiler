@@ -228,34 +228,30 @@ const EDGE = { episode: 60, chapter: 344 }
 /**
  * What each stepped card shows at every bookmark of the stage, by medium: the
  * role from each number on, up to the next. No card keeps a role past the
- * step that ends it. `last` stops before the steps another group files: the
- * Greyjoys' from episode 57 are Meereen's (#1955).
+ * step that ends it. The Greyjoys' from episode 57 are Meereen's (#1955).
  */
-const SWEEP: {
-  id: string
-  last?: number
-  roles: [number, string][]
-  unit: Unit
-}[] = [
+const SWEEP: { id: string; roles: [number, string][]; unit: Unit }[] = [
   {
     id: 'theon-greyjoy',
     unit: 'episode',
-    last: 56,
     roles: [
       [51, 'Leapt from the walls of Winterfell with Ramsay’s wife'],
       [52, 'On his way home to the Iron Islands'],
       [54, 'Back at Pyke, backing his sister to succeed their father'],
       [55, 'Fled from the Iron Islands with his sister'],
+      [57, 'At his sister’s side, bound for Meereen with the Iron Fleet'],
+      [59, 'At his sister’s side, allied with Daenerys Targaryen'],
     ],
   },
   {
     id: 'asha-greyjoy',
     unit: 'episode',
-    last: 56,
     roles: [
       [51, 'Ironborn captain'],
       [52, 'Ironborn captain, set on succeeding her father'],
       [55, 'Ironborn captain, fled with much of the Iron Fleet'],
+      [57, 'Ironborn captain, bound for Meereen with the Iron Fleet'],
+      [59, 'Ironborn captain, allied with Daenerys Targaryen'],
     ],
   },
   {
@@ -460,10 +456,10 @@ describe.each(STATUS_STEPS)(
 
 describe('every card through the stage', () => {
   it.each(SWEEP)('$id by $unit shows each role in turn', (row) => {
-    const { id, last, roles, unit } = row
+    const { id, roles, unit } = row
     const first = unit === 'episode' ? 51 : 272
 
-    for (let count = first; count <= (last ?? EDGE[unit]); count += 1) {
+    for (let count = first; count <= EDGE[unit]; count += 1) {
       const now = roles.findLast(([from]) => from <= count)?.[1]
 
       const role = archive.latestOf(reader(unit, count), character(id), 'role')

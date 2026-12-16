@@ -2910,6 +2910,32 @@ export const season2: ThronesSaga = {
             en: 'Ironborn captain, fled with much of the Iron Fleet',
           },
         },
+        // #1955: the show alone. In "The Broken Man" (57) she and Theon stop
+        // over in Volantis with the Iron Fleet, and she tells him she means
+        // to take it to Meereen and Daenerys before Euron does, ordered at
+        // The Iron Suitor (Chapter 56, site 328), which the episode
+        // lists. In "Battle of the Bastards" (59) the two offer Daenerys
+        // their ships in Meereen, and she agrees to back her claim to the
+        // Iron Islands on terms; no Dance chapter tells it, so 344 orders it
+        // (Game of Thrones Wiki, the two episodes and Yara Greyjoy).
+        {
+          episode: 57,
+          chapter: 328,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, diretta a Meereen con la Flotta di Ferro',
+            en: 'Ironborn captain, bound for Meereen with the Iron Fleet',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, alleata di Daenerys Targaryen',
+            en: 'Ironborn captain, allied with Daenerys Targaryen',
+          },
+        },
       ],
       log: {
         it: 'Incontra Theon al suo ritorno senza dirgli chi è, e cavalca con lui fino a Pyke. Lì il padre mostra di fidarsi più di lei che del figlio.',

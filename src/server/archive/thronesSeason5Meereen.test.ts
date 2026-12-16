@@ -429,25 +429,44 @@ describe('the stage’s edge', () => {
   )
 
   it.each(LOCALES)(
-    'shows a reader of the show at 50 and 51 Daenerys flown from Meereen, in %s',
+    'shows a reader of the show at 50 Daenerys flown from Meereen, and at 51 her next role, in %s',
     (locale) => {
-      for (const count of [EDGE.episode, EDGE.episode + 1]) {
-        expect(
-          shows(
-            { id: 'daenerys-targaryen', unit: 'episode', count, locale },
-            locale === 'en' ?
-              'Queen of Meereen, flown out of the city on Drogon’s back'
-            : 'Regina di Meereen, volata via dalla città in groppa a Drogon',
-          ),
-        ).toBe(true)
-        expect(
-          archive.latestOf(
-            reader('episode', count, locale),
-            character('hizdahr-zo-loraq'),
-            'status',
-          ),
-        ).toBe('deceased')
-      }
+      const flown =
+        locale === 'en' ?
+          'Queen of Meereen, flown out of the city on Drogon’s back'
+        : 'Regina di Meereen, volata via dalla città in groppa a Drogon'
+      const at = (count: number) =>
+        ({ id: 'daenerys-targaryen', unit: 'episode', count, locale }) as const
+
+      expect(shows(at(EDGE.episode), flown)).toBe(true)
+      // The sixth stage's role (#1955) takes its place.
+      expect(shows(at(EDGE.episode + 1), flown)).toBe(false)
+      expect(
+        shows(
+          at(EDGE.episode + 1),
+          locale === 'en' ?
+            'Queen of Meereen, captive of Khal Moro'
+          : 'Regina di Meereen, prigioniera di khal Moro',
+        ),
+      ).toBe(true)
+    },
+  )
+
+  it.each(
+    LOCALES.flatMap((locale) => [
+      { locale, count: EDGE.episode },
+      { locale, count: EDGE.episode + 1 },
+    ]),
+  )(
+    'shows a reader of the show at $count Hizdahr dead, in $locale',
+    ({ locale, count }) => {
+      expect(
+        archive.latestOf(
+          reader('episode', count, locale),
+          character('hizdahr-zo-loraq'),
+          'status',
+        ),
+      ).toBe('deceased')
     },
   )
 })
