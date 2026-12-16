@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { REDRAWINGS } from '~/data/series/hunter-x-hunter/art'
 import { chimeraAnt } from '~/data/series/hunter-x-hunter/records/chimera-ant'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
@@ -1734,6 +1735,23 @@ describe('the first Chimera Ant redraw stages (#1326)', () => {
     const mangaReader = readerFor(archive, at('chapter', 340), locale)
 
     expect(opened('kurt', mangaReader)).toBe(false)
+  })
+})
+
+describe('Morel’s smoke rabbits (#2148)', () => {
+  it('files them at their pair in each medium', () => {
+    // Chapter 202 (pages 2-10) shows them, and episode 86 adapts it: one
+    // stage the anime tells at Morel's own episode, one the manga tells.
+    expect(
+      REDRAWINGS['morel-mackernasey']?.map(({ chapter, episode, source }) => ({
+        chapter,
+        episode,
+        source,
+      })),
+    ).toStrictEqual([
+      { episode: 86, chapter: 202, source: 'episode' },
+      { episode: 86, chapter: 202, source: 'chapter' },
+    ])
   })
 })
 
