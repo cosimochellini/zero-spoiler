@@ -305,14 +305,19 @@ is filed: Water Divination and Wing's lesson tell Gon's, Killua's, Zushi's,
 Wing's, Hisoka's, Gido's and Kastro's types at chapter 60 / episode 35; Sadaso
 and Riehlvelt stay "not yet known". Greed Island files its cast's in #2094:
 Biscuit is told a Transmuter in the manga alone (chapter 158), and Binolt,
-Genthru, Razor, Tsezguerra and the returning Kalluto stay "not yet known". The
-Election files its cast's in #2096: Killua guesses Leorio is an Emitter in the
-anime alone (episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
+Genthru, Razor, Tsezguerra and the returning Kalluto stay "not yet known".
+Chimera Ant files its first chapters' cast in #2095, through chapter 222: Water
+Divination tells Rammot's (Enhancer) and Neferpitou's (Specialist) at chapter
+198, Palm is told an Enhancer (chapter 200) and Shoot a Manipulator (chapter
+212); Kite, Pokkle, Knov, Morel, Knuckle, Colt and Netero stay "not yet known".
+The Election files its cast's in #2096: Killua guesses Leorio is an Emitter in
+the anime alone (episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
 stay "not yet known". Later arcs' types are filed with their arcs.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
-and Yorknew City at their own gates (#924), and those of Greed Island (#2094)
-and the Election (#2096).
+and Yorknew City at their own gates (#924), those of Greed Island (#2094), those
+Chimera Ant first shows through chapter 222 (#2095), and those of the Election
+(#2096).
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -329,8 +334,9 @@ fog band for every covered ability, so a band never says a covered ability's
 type; an ability's own page is its stage and its reached users.
 `hasPage(series, 'abilities')` follows `kinds.includes('ability')`, and Hunter x
 Hunter declares the kind for its Heavens Arena, Yorknew City (#924), Greed
-Island (#2094) and Election (#2096) abilities. The synthetic records in
-`src/test/abilities.ts` also exercise the ability pages and their user gates.
+Island (#2094), Chimera Ant (#2095) and Election (#2096) abilities. The
+synthetic records in `src/test/abilities.ts` also exercise the ability pages and
+their user gates.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -1081,8 +1087,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
-| Chronicle stories         | 825, for 204 characters                                 |
-| Dated timelines           | 2773                                                    |
+| Chronicle stories         | 855, for 206 characters                                 |
+| Dated timelines           | 2775                                                    |
 | Affiliation steps         | 831                                                     |
 | Status steps              | 810                                                     |
 | Origins that link a place | 124                                                     |
@@ -1092,15 +1098,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 421                                                     |
+| Records                   | 433                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 37                                                      |
+| Nen abilities             | 49                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 421, one per record, plus 176 redrawings of 125 records |
+| Line drawings             | 433, one per record, plus 176 redrawings of 125 records |
 | Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1559                                                    |
+| Dated timelines           | 1578                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |

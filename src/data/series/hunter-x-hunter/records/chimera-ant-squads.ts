@@ -236,6 +236,14 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     rammot: {
+      // His aura swells after Gon's punch and he says he feels reborn,
+      // chapter 194 and episode 82 (#2095).
+      // His Water Divination water overflows and the Royal Guard calls him
+      // an Enhancer, chapter 198 and episode 84.
+      nen: [
+        { episode: 82, chapter: 194, value: 'unknown' },
+        { episode: 84, chapter: 198, value: 'enhancer' },
+      ],
       chronicle: [
         ...chimeraAntPhase1Chronicles.rammot,
         ...chimeraAntPhase2Chronicles.rammot,

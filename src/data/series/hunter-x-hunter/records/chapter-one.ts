@@ -65,6 +65,17 @@ export const chapterOne: Pick<HunterSaga, 'dossiers' | 'entries'> = {
   ],
   dossiers: {
     kite: {
+      // Chimera Ant (#2095). The 2011 anime shows Crazy Slots in his first
+      // scene, episode 76; the manga first shows his aura and En in chapter
+      // 192 and Crazy Slots in chapter 193. The record is unanchored, so
+      // these pairs order the entries and vouch for nothing.
+      nen: [{ episode: 76, chapter: 192, value: 'unknown' }],
+      ability: [
+        { episode: 76, chapter: 193, value: ['crazy-slots'] },
+        // The scythe cuts down the Ants around him, chapter 196 and
+        // episode 83.
+        { episode: 83, chapter: 196, value: ['crazy-slots', 'silent-waltz'] },
+      ],
       relationships: [
         ...chapterOneRelationships.kite,
         // Each medium keeps its own rows and adds Neferpitou.

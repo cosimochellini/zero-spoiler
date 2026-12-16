@@ -664,8 +664,17 @@ export const greedIsland: HunterSaga = {
         // 68 leaves the line out.
         { episode: 68, chapter: 158, source: 'chapter', value: 'transmuter' },
       ],
-      // She shows Killua Cookie, chapter 171 and episode 72.
-      ability: [{ episode: 72, chapter: 171, value: ['magical-esthetician'] }],
+      ability: [
+        // She shows Killua Cookie, chapter 171 and episode 72.
+        { episode: 72, chapter: 171, value: ['magical-esthetician'] },
+        // Chimera Ant (#2095): Cookie's Piano Massage rests Gon and Killua,
+        // chapter 201 and episode 86.
+        {
+          episode: 86,
+          chapter: 201,
+          value: ['magical-esthetician', 'piano-massage'],
+        },
+      ],
       chronicle: [
         ...greedIslandChronicles['biscuit-krueger'],
         ...chimeraAntPhase2Chronicles['biscuit-krueger'],
