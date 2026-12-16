@@ -210,8 +210,8 @@ const GYRO_CARTRIDGES: Stroke[] = [
 
 /**
  * Knov's black suit jacket in 3/4, as if worn: the near side and its sleeve,
- * the far side turning away and hatched, the white shirt's collar, the blue
- * tie between the lapels, and the two buttons.
+ * the far side turning away and hatched, the white shirt's collar and the
+ * two buttons. The tie between the lapels is `KNOV_TIE`.
  */
 const KNOV_JACKET: Stroke[] = [
   { d: 'M58 30 L30 42 L16 112 L30 116 L36 76 L38 136 H96' },

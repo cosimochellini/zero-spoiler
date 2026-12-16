@@ -1729,16 +1729,22 @@ describe('the first Chimera Ant redraw stages (#1326)', () => {
   })
 })
 
-// The Nen #2148 and #2152 take out of two first drawings, each found by
-// its literal path: one of the rabbits Morel's smoke forms, and the edge of
-// Knov's portal. Chapter 202 (pages 2-10) shows both, and episode 86, each
-// record's own, adapts it; the manga opens Morel at 199 and Knov at 200.
+// The Nen #2148 and #2152 take out of two first drawings, each stroke
+// found by its literal path: the two rabbits Morel's smoke forms, and the
+// four strokes of Knov's portal (edge, inner ring, hatching, symbols).
+// Chapter 202 (pages 2-10) shows both, and episode 86, each record's own,
+// adapts it; the manga opens Morel at 199 and Knov at 200.
 const RABBIT =
   'M-9 0 Q-13 -10 -4 -13 Q2 -18 6 -14 Q9 -10 4 -8 Q3 -3 6 0 Z M1 -16 L-2 -27 Q0 -29 3 -17 M3 -16 L6 -26 Q8 -26 6 -15'
-const PORTAL_EDGE = 'M80 168 a36 10 0 1 0 72 0 a36 10 0 1 0 -72 0'
+const PORTAL = [
+  'M80 168 a36 10 0 1 0 72 0 a36 10 0 1 0 -72 0',
+  'M90 168 a26 6 0 1 0 52 0 a26 6 0 1 0 -52 0',
+  'M100 170 l6 -4 M110 172 l8 -6 M122 172 l8 -6 M132 170 l4 -3',
+  'M78 166 l3 -3 l3 3 M88 178 h5 M104 182 l2 -4 l2 4 M126 182 v-4 h4 M142 178 l4 -2 M152 168 v-4 M146 158 l-4 -1 M122 157 h4 M100 158 l3 -2 M84 160 h-3',
+]
 const NEN_SHOWN = [
-  { id: 'morel-mackernasey', d: RABBIT, count: 2, before: [199, 200, 201] },
-  { id: 'knov', d: PORTAL_EDGE, count: 1, before: [200, 201] },
+  { id: 'morel-mackernasey', paths: [RABBIT, RABBIT], before: [199, 200, 201] },
+  { id: 'knov', paths: PORTAL, before: [200, 201] },
 ] as const
 
 describe('Nen shown in chapter 202, not before (#2148, #2152)', () => {
@@ -1760,17 +1766,22 @@ describe('Nen shown in chapter 202, not before (#2148, #2152)', () => {
 
   it.each(NEN_SHOWN)(
     'draws $id’s Nen from episode 86 and chapter 202 only',
-    ({ id, d, count, before }) => {
+    ({ id, paths, before }) => {
+      const all = new Set<string>(paths)
+      const shown = [...paths].toSorted((a, b) => a.localeCompare(b))
+
       for (const locale of LOCALES) {
-        const marks = (bookmark: Bookmark): number | undefined =>
-          drawnAt(id, bookmark, locale)?.filter((stroke) => stroke.d === d)
-            .length
+        const marks = (bookmark: Bookmark): string[] | undefined =>
+          drawnAt(id, bookmark, locale)
+            ?.map((stroke) => stroke.d)
+            .filter((d) => all.has(d))
+            .toSorted((a, b) => a.localeCompare(b))
 
         for (const chapter of before) {
-          expect(marks(at('chapter', chapter))).toBe(0)
+          expect(marks(at('chapter', chapter))).toStrictEqual([])
         }
-        expect(marks(at('chapter', 202))).toBe(count)
-        expect(marks(at('episode', 86))).toBe(count)
+        expect(marks(at('chapter', 202))).toStrictEqual(shown)
+        expect(marks(at('episode', 86))).toStrictEqual(shown)
       }
     },
   )
