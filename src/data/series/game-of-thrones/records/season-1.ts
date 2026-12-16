@@ -4206,6 +4206,40 @@ export const season1: ThronesSaga = {
             en: 'Escaped from Winterfell, brought to Stannis Baratheon’s camp',
           },
         },
+        // Stage 6 (#1959), the show's alone: he parts from Sansa to go home in
+        // "Home" (episode 52), reaches Pyke and backs his sister for the throne
+        // in "Book of the Stranger" (54), and flees with her after the
+        // kingsmoot in "The Door" (55) (Game of Thrones Wiki, the three
+        // episodes). No chapter tells the first, so 344 orders it; The
+        // Sacrifice (334) and The Wayward Bride (298), which episodes 54 and 55
+        // list, order the others.
+        {
+          episode: 52,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'In viaggio verso casa, alle Isole di Ferro',
+            en: 'On his way home to the Iron Islands',
+          },
+        },
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'episode',
+          value: {
+            it: 'Tornato a Pyke, sostiene la sorella nella successione al padre',
+            en: 'Back at Pyke, backing his sister to succeed their father',
+          },
+        },
+        {
+          episode: 55,
+          chapter: 298,
+          source: 'episode',
+          value: {
+            it: 'Fuggito dalle Isole di Ferro con la sorella',
+            en: 'Fled from the Iron Islands with his sister',
+          },
+        },
         // #1955: the show alone. In "The Broken Man" (57) he and his sister
         // stop over in Volantis with the Iron Fleet, and she tells him she
         // means to take it to Meereen and Daenerys before Euron does,
@@ -4967,6 +5001,63 @@ export const season1: ThronesSaga = {
             en: 'Lord Commander of the Kingsguard, at Riverrun after its surrender',
           },
         },
+        // Stage 6 (#1959), the show's alone: he takes the siege over from the
+        // Freys in "The Broken Man" (episode 57), Riverrun yields to him in "No
+        // One" (58), and he is back in the capital with his army in "The Winds
+        // of Winter" (60) (Game of Thrones Wiki, the three episodes). Jaime V
+        // (259) and Jaime VII (270), which episodes 57 and 58 list, order the
+        // first two; no chapter tells the last, so 344 orders it.
+        {
+          episode: 57,
+          chapter: 259,
+          source: 'episode',
+          value: {
+            it: 'Alla guida dell’esercito Lannister che assedia Delta delle Acque',
+            en: 'At the head of the Lannister army besieging Riverrun',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'episode',
+          value: {
+            it: 'Alla guida dell’esercito Lannister, ha ottenuto la resa di Delta delle Acque',
+            en: 'At the head of the Lannister army, after Riverrun’s surrender',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Alla guida dell’esercito Lannister, tornato ad Approdo del Re',
+            en: 'At the head of the Lannister army, back in King’s Landing',
+          },
+        },
+        // Stage 6 (#1959), the books' alone: he ends the siege of Raventree
+        // Hall in Jaime I of A Dance with Dragons (chapter 320). In Cersei I
+        // (chapter 326) Kevan tells Cersei that he has been missing since
+        // Raventree (A Wiki of Ice and Fire, Chapters 48 and 54). "No One" (58)
+        // and "Blood of My Blood" (56), which list the chapters, only order
+        // them.
+        {
+          episode: 58,
+          chapter: 320,
+          source: 'chapter',
+          value: {
+            it: 'Lord Comandante della Guardia reale, ha posto fine all’assedio di Raventree Hall',
+            en: 'Lord Commander of the Kingsguard, who ended the siege of Raventree Hall',
+          },
+        },
+        {
+          episode: 56,
+          chapter: 326,
+          source: 'chapter',
+          value: {
+            it: 'Lord Comandante della Guardia reale, scomparso nelle Terre dei Fiumi',
+            en: 'Lord Commander of the Kingsguard, missing in the riverlands',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
@@ -4986,6 +5077,9 @@ export const season1: ThronesSaga = {
         // (310), where his 49 story sits, only order them.
         { episode: 46, chapter: 247, source: 'episode', value: 'captured' },
         { episode: 49, chapter: 310, source: 'episode', value: 'alive' },
+        // Stage 6 (#1959), the books' alone: missing, with his role at chapter
+        // 326.
+        { episode: 56, chapter: 326, source: 'chapter', value: 'missing' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
     },
@@ -5722,6 +5816,35 @@ export const season1: ThronesSaga = {
           source: 'chapter',
           value: { it: 'Lord di Stokeworth', en: 'Lord of Stokeworth' },
         },
+        // Stage 6 (#1959), the show's alone: he sails home from Dorne with
+        // Jaime in "Mother's Mercy" (episode 50), and the ship reaches King's
+        // Landing in "The Red Woman" (51), where he is not seen; in "Blood of
+        // My Blood" (56) Jaime means to send him for hired killers (Game of
+        // Thrones Wiki, the three episodes). No chapter tells it, so 344
+        // orders it.
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere tornato da Dorne, al servizio di Jaime',
+            en: 'Knight back from Dorne, in Jaime’s service',
+          },
+        },
+        // Stage 6 (#1959), the show's alone: he rides with Jaime to Riverrun in
+        // "The Broken Man" (episode 57), and is still beside him at the Twins
+        // and on the return to King's Landing in "The Winds of Winter" (60)
+        // (Game of Thrones Wiki, the two episodes). Jaime V (259), which
+        // episode 57 lists, only orders it.
+        {
+          episode: 57,
+          chapter: 259,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere al seguito di Jaime e dell’esercito Lannister',
+            en: 'Knight riding with Jaime and the Lannister army',
+          },
+        },
       ],
       status: [
         { episode: 4, chapter: 32, value: 'alive' },
@@ -5846,6 +5969,32 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Signore del Guado e di Delta delle Acque',
             en: 'Lord of the Crossing and of Riverrun',
+          },
+        },
+        // Stage 6 (#1959), the show's alone: Petyr Baelish tells Sansa that
+        // Brynden Tully has retaken Riverrun in "The Door" (episode 55), and
+        // Walder hears of the loss in "Blood of My Blood" (56); Edmure yields
+        // the castle to the Lannisters and the Freys in "No One" (58) (Game of
+        // Thrones Wiki, the three episodes). The chapter "The Door" lists for
+        // the talk, Sansa I of A Feast for Crows (236), tells of a siege, not
+        // of a castle retaken, so 344 orders the first; Jaime VII (270), which
+        // episode 58 lists, orders the second.
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Signore del Guado, ha perso Delta delle Acque',
+            en: 'Lord of the Crossing, who has lost Riverrun',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'episode',
+          value: {
+            it: 'Signore del Guado, con Delta delle Acque di nuovo in mano ai Frey',
+            en: 'Lord of the Crossing, with Riverrun back in Frey hands',
           },
         },
       ],
@@ -6342,6 +6491,30 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Disertore della Guardia Reale',
             en: 'Deserter from the Kingsguard',
+          },
+        },
+        // Stage 6 (#1959), the show's alone, with his status at 57: the septon
+        // who nursed him is hanged and his people are killed while he cuts wood
+        // in "The Broken Man" (episode 57), and Beric Dondarrion asks him to
+        // join his men in "No One" (58) (Game of Thrones Wiki, the two
+        // episodes). The septon's name is pending, so the text leaves it out.
+        // No chapter tells either, so 344 orders them.
+        {
+          episode: 57,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Sopravvissuto al massacro della comunità che lo aveva accolto',
+            en: 'Survivor of the massacre of the community that took him in',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Invitato a unirsi alla Fratellanza senza vessilli',
+            en: 'Asked to join the Brotherhood Without Banners',
           },
         },
       ],
@@ -9153,6 +9326,20 @@ export const season1: ThronesSaga = {
           chapter: 35,
           value: { it: 'Cavaliere di Casa Tully', en: 'Knight of House Tully' },
         },
+        // Stage 6 (#1959), the show's alone: Petyr Baelish tells Sansa that he
+        // has retaken Riverrun, in "The Door" (episode 55; Game of Thrones
+        // Wiki, the episode). In the books he never lost it, and the chapter
+        // the episode lists for the talk, Sansa I of A Feast for Crows (236),
+        // tells only of the siege, so 344 orders it.
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere di Casa Tully, ha ripreso Delta delle Acque',
+            en: 'Knight of House Tully, who has retaken Riverrun',
+          },
+        },
         // Stage 5 (#1849): he holds Riverrun against the Lannister and Frey
         // siege, in Jaime V of A Feast for Crows (chapter 259) and "The
         // Broken Man" (episode 57), which lists the chapter; the show's
@@ -9164,6 +9351,18 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Cavaliere di Casa Tully, asserragliato a Delta delle Acque sotto assedio',
             en: 'Knight of House Tully, holding Riverrun against a siege',
+          },
+        },
+        // Stage 6 (#1959), the show's alone, with his status: he stays behind
+        // to fight when the castle yields, in "No One" (episode 58; Game of
+        // Thrones Wiki, the episode). Jaime VI (264) orders it, as his status.
+        {
+          episode: 58,
+          chapter: 264,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere di Casa Tully, caduto alla resa di Delta delle Acque',
+            en: 'Knight of House Tully, fallen at Riverrun’s surrender',
           },
         },
         // The books' alone: Jaime VII (chapter 270), he slips out of

@@ -218,6 +218,13 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // takes him down the Rhoyne, and the young man in that party's charge.
     'griff',
     'young-griff',
+    // The Riverlands and the Iron Islands (#1959): the commander sent to
+    // retake Riverrun, the uncle who holds it, the daughter who claims her
+    // father's throne, and her uncle, who claims it against her.
+    'jaime-lannister',
+    'brynden-tully',
+    'asha-greyjoy',
+    'euron-greyjoy',
   ],
 }
 
