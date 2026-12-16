@@ -527,6 +527,21 @@ describe.each(LOADED_SERIES)(
       }
     })
 
+    it('opens a Nen row no earlier than its record', () => {
+      // A character shown using Nen before the story names them takes the
+      // row at their own threshold (#2094): an entry below it would never
+      // show, so a pin there would hold nothing.
+      for (const { character, label, timeline } of NEN) {
+        const early = timeline.filter(
+          ({ chapter = Infinity, episode }) =>
+            episode < character.revealedAtEpisode
+            || chapter < character.revealedAtChapter,
+        )
+
+        expect(early, label).toStrictEqual([])
+      }
+    })
+
     it('allows only confirmed reincarnations after death', () => {
       // Reina, Kurt and Kite return as Chimera Ants. Each retains the earlier death
       // and starts a new life only when the story identifies the reincarnation.
