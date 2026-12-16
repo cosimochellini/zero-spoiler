@@ -288,13 +288,17 @@ seventeen phase-3 names (Babimyna at 371 through Ridge at 383) and moves
 Cleapatro, Coventoba, Hinrigh and Morena to their earlier naming scenes. #1144
 files twelve phase-4 names (Salkov at 386, ten of the guards at 389 and Connelly
 at 393), moves Kanjidol to 386, and adds Luini's death at 393 and Theta's brand
-at 385 as stages. Gyro is unanchored at 78 / 203. Silva, Killua's father, is
-named in episode 24 but in chapter 95 in the manga, so his record is unanchored
-at 24 / 95 (#834), as is Chrollo, shown from chapter 71 but named in the
-episodes only from 53 and filed at 54 / 71 (#900); Kikyo is named only in
-credits and supplements, and Hishita only in chapter 329 (#912). Every Hunter
-Exam character has a chronicle (#762); the Heavens Arena characters get theirs
-in #898. Records are not added from unnamed appearances or supplemental names.
+at 385 as stages. #2080 writes the stories those twelve lacked (19, manga-only),
+with Noko's (manga-only, chapter 64), Michael's (manga-only, chapter 148) and
+three for the Chimera Ant Queen through her death at 92 / 215, so every Hunter x
+Hunter character now has a chronicle. Gyro is unanchored at 78 / 203. Silva,
+Killua's father, is named in episode 24 but in chapter 95 in the manga, so his
+record is unanchored at 24 / 95 (#834), as is Chrollo, shown from chapter 71 but
+named in the episodes only from 53 and filed at 54 / 71 (#900); Kikyo is named
+only in credits and supplements, and Hishita only in chapter 329 (#912). Every
+Hunter Exam character has a chronicle (#762); the Heavens Arena characters get
+theirs in #898. Records are not added from unnamed appearances or supplemental
+names.
 
 A Hunter x Hunter character's Nen type is a dated field of its own (`nen`,
 `Series.features.nen`, #922), shown as a row of the character's facts in the
@@ -1101,8 +1105,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
 | Line drawings             | 431, one per record, plus 176 redrawings of 125 records |
-| Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1569                                                    |
+| Chronicle stories         | 1075, for 333 characters                                |
+| Dated timelines           | 1584                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |

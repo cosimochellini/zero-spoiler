@@ -158,6 +158,21 @@ const FIRST_STORIES: [id: string, chapter: number][] = [
   ['kako', 411],
   ['shimanu', 414],
   ...['saquelle', 'kanjidol'].map((id): [string, number] => [id, 415]),
+  // #1144's names, written by #2080.
+  ['salkov', 386],
+  ...[
+    'bharate',
+    'rice',
+    'javietti',
+    'odessa',
+    'gadeau',
+    'macne',
+    'scairt',
+    'umanma',
+    'nukuocon',
+    'cavic',
+  ].map((id): [string, number] => [id, 389]),
+  ['connelly', 393],
 ]
 
 const STORIES = Object.entries(kakinChronicles).flatMap(([id, stories]) =>

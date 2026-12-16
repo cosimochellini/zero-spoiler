@@ -29,14 +29,11 @@ const STORIES = new Set(
   AUTHORED.flatMap(([, stories]) => stories.map((row) => row.value)),
 )
 /**
- * The Queen is filed later, for the ranks page (#1447), with no chronicle
- * (owner, 2026-11-22), so she has no opening story to ask for.
+ * The Queen, filed later for the ranks page (#1447), has her chronicle since
+ * #2080, so she is held to an opening story like the rest of the cast.
  */
 const CAST = chimeraAnt.entries.filter(
-  (entry) =>
-    entry.kind === 'character'
-    && entry.revealedAtChapter <= 318
-    && entry.id !== 'chimera-ant-queen',
+  (entry) => entry.kind === 'character' && entry.revealedAtChapter <= 318,
 )
 
 const GYRO_REBIRTH = chimeraAntPhase2Chronicles.gyro.find(
@@ -108,6 +105,21 @@ function titlesAt(row: Boundary, date: number, locale: Locale): string[] {
  */
 const PINS: (Pin & { id: string; title: string })[] = [
   { id: 'kite', title: 'The species survey', episode: 77, chapter: 186 },
+  // The Queen's three stories (#2080): her gate, the King's birth and her
+  // death, each in both media.
+  { id: 'chimera-ant-queen', title: 'New prey', episode: 77, chapter: 187 },
+  {
+    id: 'chimera-ant-queen',
+    title: 'The King’s birth',
+    episode: 91,
+    chapter: 213,
+  },
+  {
+    id: 'chimera-ant-queen',
+    title: 'The King’s name',
+    episode: 92,
+    chapter: 215,
+  },
   { id: 'knov', title: 'Palm’s teacher', episode: 86, chapter: 200 },
   // The manga's telling; the anime tells the cave rescue instead.
   {
