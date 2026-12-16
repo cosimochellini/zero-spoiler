@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { REDRAWINGS } from '~/data/series/one-piece/art'
+import { DRAWINGS, REDRAWINGS } from '~/data/series/one-piece/art'
 import { gateCases, opened, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -78,6 +78,15 @@ describe('the ports of the early arcs', () => {
       [52, 99],
       [777, 823],
     ])
+  })
+
+  it('draws the broken scaffold at 52 and the first drawing again at 777', () => {
+    const [broken, rebuilt] = REDRAWINGS['loguetown'] ?? []
+
+    expect(broken?.value).not.toBe(DRAWINGS.loguetown)
+    expect(broken?.value).not.toBe(DRAWINGS['loguetown-arc'])
+    expect(JSON.stringify(broken?.value)).toContain('M92 2 L78 36')
+    expect(rebuilt?.value).toBe(DRAWINGS.loguetown)
   })
 
   it('links Aladine back to Praline from her own gate', () => {

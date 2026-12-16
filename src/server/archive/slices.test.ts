@@ -856,8 +856,9 @@ describe('a record drawn again later in the story', () => {
     ['going-merry', 5, 'first'],
     // The Sunny's coating stripped at Fish-Man Island.
     ['thousand-sunny', 1, 'first'],
-    // Loguetown's platform rebuilt.
+    // Loguetown's platform rebuilt, on the arc's drawing and the place's.
     ['loguetown-arc', 1, 'first'],
+    ['loguetown', 1, 'first'],
     // Bepo's boiler suit back after the yukata, and again after Sulong.
     ['bepo', 1, 'first'],
     ['bepo', 3, 'first'],

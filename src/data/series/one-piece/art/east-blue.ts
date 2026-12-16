@@ -2159,9 +2159,6 @@ export const eastBlueArt = {
     { d: 'M22 146 V112 M22 114 h14 v26 h-14', role: 'soft' },
     ...SEA,
   ],
-  // The town from the sea: its roofs and a low arcade on the quay, and above
-  // them the scaffold tower of the execution platform in 3/4, cross-braced,
-  // its far face hatched. Roger dies on it at the start of episode 1.
   // The scaffold close, from the quay: its legs and cross-bracing, the far
   // face hatched, and the deck with its rail on top, in the accent, between
   // a house on either side of the square. Luffy goes to see it in episode 48
@@ -2207,6 +2204,9 @@ export const eastBlueArt = {
     },
     ...SEA,
   ],
+  // The town from the sea: its roofs and a low arcade on the quay, and above
+  // them the scaffold tower of the execution platform in 3/4, cross-braced,
+  // its far face hatched. Roger dies on it at the start of episode 1.
   'loguetown-arc': [
     { d: 'M65 128 L72 44 M95 128 L88 44 M103 124 L98 39', role: 'accent' },
     {
