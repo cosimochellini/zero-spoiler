@@ -1006,10 +1006,10 @@ export const eastBlueChronicles = {
     {
       episode: 420,
       value: {
-        title: { it: 'La foresta imbrogliona', en: 'The swindling forest' },
+        title: { it: 'Salvato due volte', en: 'Saved twice' },
         body: {
-          it: 'Scaraventato lontano dalla ciurma dal potere di [[bartholomew-kuma|Orso Bartholomew]], Usop si ritrova solo in una giungla che gli restituisce solo eco alle sue grida, finché uno scarabeo gigante non gli piomba addosso. Un uomo enorme lo salva uccidendolo e mangiandoselo lì per lì, poi si presenta senza troppi complimenti. Affamato, Usop prova a mordere un frutto qualunque, ma una pianta carnivora gli si avventa contro, e altre la seguono a sciami; l’uomo le scaccia via come fossero mosche. Solo allora gli rivela dove si trova davvero: la Foresta Imbrogliona, sull’isola di Greenstone, nell’arcipelago di Boin.',
-          en: 'Flung far from the crew by [[bartholomew-kuma|Bartholomew Kuma]]’s power, Usopp finds himself alone in a jungle that only echoes his own screams back at him, until a giant beetle drops on him. An enormous man saves him by killing it and eating it on the spot, then introduces himself without much ceremony. Starving, Usopp tries to bite into a random fruit, but a man-eating plant lunges at him, and more follow in a swarm; the man swats them away like flies. Only then does he tell Usopp where he really is: the Swindling Forest, on Greenstone Island, in the Boin Archipelago.',
+          it: 'Scaraventato lontano dalla ciurma dal potere di [[bartholomew-kuma|Orso Bartholomew]], Usop si ritrova nella foresta di Greenstone, su un’isola dell’arcipelago di Boin, e uno scarabeo gigante lo prende di mira. [[heracles|Hercules]], un uomo chiuso in un’armatura da scarabeo, lo uccide e si presenta. Mentre Usop si distrae con uno strano frutto, una pianta carnivora gli si avventa contro, e Hercules lo salva una seconda volta.',
+          en: 'Flung far from the crew by [[bartholomew-kuma|Bartholomew Kuma]]’s power, Usopp finds himself in the Greenstone forest, on an island of the Boin Archipelago, and a giant beetle goes for him. [[heracles|Heracles]], a man sealed in beetle armour, kills it and introduces himself. While Usopp is distracted by a strange fruit, a man-eating plant lunges at him, and Heracles saves him a second time.',
         },
       },
     },

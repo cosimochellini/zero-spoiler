@@ -204,3 +204,29 @@ describe('the episode-126 stories', () => {
     expect(titles(ch(RAIN.chapter))).toContain(title)
   })
 })
+
+/**
+ * The last event Chopper’s “Cherry blossoms in the snow” tells, read off the
+ * wiki’s Episode 91 and Chapter 154 pages (#2143): he is aboard the Going
+ * Merry, the crew’s new doctor.
+ */
+const ABOARD = { episode: 91, chapter: 154 }
+
+/** The titles of every Chopper story a reader reaches. */
+function choppersTitles(r: Reader): string[] {
+  return [
+    ...chronicleOf(onFile('tony-tony-chopper'), r).entries,
+    ...chronicleRestOf('tony-tony-chopper', r),
+  ].map((entry) => entry.title)
+}
+
+describe('Chopper’s departure from Drum', () => {
+  it('opens at the episode and chapter that put him aboard, not before', () => {
+    const title = 'Cherry blossoms in the snow'
+
+    expect(choppersTitles(ep(ABOARD.episode - 1))).not.toContain(title)
+    expect(choppersTitles(ep(ABOARD.episode))).toContain(title)
+    expect(choppersTitles(ch(ABOARD.chapter - 1))).not.toContain(title)
+    expect(choppersTitles(ch(ABOARD.chapter))).toContain(title)
+  })
+})
