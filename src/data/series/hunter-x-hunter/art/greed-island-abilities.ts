@@ -6,8 +6,8 @@ import { BINOLT_SCISSORS, BISCUIT_COOKIE, DEVIL } from './greed-island'
 /**
  * Gon's clenched right fist from the knuckles, its fingers curled over and
  * the thumb across them, with open rays of aura around it in the muted ink:
- * Rock, the first part of his Jajanken to work. It sits beside the rod, off
- * the object.
+ * Rock, the first part of his Jajanken to work. Gon's drawing sets it at the
+ * bottom left, beside his rod (`GON_ROCK` in `./index`).
  */
 export const GON_FIST: Stroke[] = [
   {
@@ -42,36 +42,41 @@ const OTHER_DEVIL: Stroke[] = [
 
 export const GREED_ISLAND_ABILITY_DRAWINGS = {
   // A hand from the white cuff of a cloak, its cross-shaped symbol in tint,
-  // closed on a forearm, with the blast bursting between its fingers in open
-  // rays: Little Flower, which the Bomber turns on the player who attacks
-  // him from behind, episode 64 / chapter 142.
+  // closed on the target's throat, with the blast bursting between its
+  // fingers in open rays: Little Flower, which the Bomber turns on Jispa's
+  // face (chapter 142) and on a throat (chapter 143), episode 64. No face:
+  // the throat runs off the box at both ends.
   'little-flower': [
-    // The target's forearm across the box, behind the hand, its far side
-    // hatched.
-    { d: 'M0 120 L56 112 M114 102 L160 94 M0 168 L58 158 M116 144 L160 134' },
+    // The throat, upright across the box, its near edge hidden by the hand
+    // and its far side hatched.
+    { d: 'M88 0 V64 M88 152 V200 M140 0 V200', role: 'soft' },
     {
-      d: 'M124 104 l6 -4 M138 102 l6 -4 M150 100 l6 -4 M6 122 l6 -4',
+      d: 'M140 24 l6 -4 M140 44 l6 -4 M140 164 l6 -4 M140 184 l6 -4',
       role: 'ambient',
     },
-    // The sleeve and cuff, from the top left.
-    { d: 'M8 18 L40 58 M40 4 L72 44' },
-    { d: 'M40 58 Q60 60 72 44 Q52 42 40 58', role: 'soft' },
-    {
-      d: 'M51 48 H56 V44 H61 V48 H66 V53 H61 V57 H56 V53 H51 Z',
-      role: 'accent',
-    },
-    // The back of the hand, laid on the arm, and four fingers curled round
-    // its near side.
-    { d: 'M44 62 C50 80 56 96 60 110 M72 46 C86 64 100 82 112 100' },
-    {
-      d: 'M60 110 Q58 132 66 150 Q70 156 74 150 L72 112 M72 112 Q74 134 80 150 Q84 156 88 150 L86 110 M86 110 Q88 132 94 148 Q98 154 102 148 L100 106 M100 106 Q102 126 106 140 Q110 146 113 140 L112 100',
-    },
-    { d: 'M66 104 Q74 98 80 104 M92 100 Q100 94 106 100', role: 'soft' },
-    // The blast bursting between the fingers, open rays.
-    {
-      d: 'M78 156 L70 196 M92 156 L98 194 M64 152 L36 186 M108 148 L138 178 M58 140 L20 160 M116 136 L152 152',
-      role: 'ambient',
-    },
+    ...moved(
+      [
+        // The sleeve and cuff, from the bottom left.
+        { d: 'M8 18 L40 58 M40 4 L72 44' },
+        { d: 'M40 58 Q60 60 72 44 Q52 42 40 58', role: 'soft' },
+        {
+          d: 'M51 48 H56 V44 H61 V48 H66 V53 H61 V57 H56 V53 H51 Z',
+          role: 'accent',
+        },
+        // The back of the hand and four fingers curled round the throat.
+        { d: 'M44 62 C50 80 56 96 60 110 M72 46 C86 64 100 82 112 100' },
+        {
+          d: 'M60 110 Q58 132 66 150 Q70 156 74 150 L72 112 M72 112 Q74 134 80 150 Q84 156 88 150 L86 110 M86 110 Q88 132 94 148 Q98 154 102 148 L100 106 M100 106 Q102 126 106 140 Q110 146 113 140 L112 100',
+        },
+        { d: 'M66 104 Q74 98 80 104 M92 100 Q100 94 106 100', role: 'soft' },
+        // The blast bursting between the fingers, open rays.
+        {
+          d: 'M78 156 L70 196 M92 156 L98 194 M64 152 L36 186 M108 148 L138 178 M58 140 L20 160 M116 136 L152 152',
+          role: 'ambient',
+        },
+      ],
+      'translate(-4 4) rotate(-90 80 100)',
+    ),
   ],
   // A bomb conjured on its target, a round body seen 3/4 with its far side
   // hatched, and its counter window in tint, left blank: Countdown, the bombs
@@ -130,7 +135,7 @@ export const GREED_ISLAND_ABILITY_DRAWINGS = {
     { d: 'M2 150 H158', role: 'ambient' },
     shadow(80, 160, 60),
   ],
-  // Gon's open right hand from the cuff of his jacket, palm out, the hand in
+  // Gon's open hand from the cuff of his jacket, fingers spread, the hand in
   // tint and a few short open lines where the aura should leave it: Paper,
   // which does nothing on its first try, episode 65 / chapter 145.
   'paper': [
@@ -151,15 +156,12 @@ export const GREED_ISLAND_ABILITY_DRAWINGS = {
       role: 'ambient',
     },
   ],
-  // Cookie's two hands, the near one in tint, with drops of her aura lotion
-  // as open lines: Magical Esthetician, which Biscuit shows Killua, episode
-  // 72 / chapter 171. No figure, no face and nothing under the hands.
+  // Cookie's plain hand from her Greed Island stage, in tint, with drops of
+  // her aura lotion as open lines: Magical Esthetician, which Biscuit shows
+  // Killua, episode 72 / chapter 171. No figure, no face and nothing under
+  // the hand.
   'magical-esthetician': [
-    ...moved(accented(BISCUIT_COOKIE), 'translate(-140 38) scale(1.4)'),
-    ...moved(
-      softened(BISCUIT_COOKIE.slice(0, 2)),
-      'translate(300 30) scale(-1.4 1.4)',
-    ),
+    ...moved(accented(BISCUIT_COOKIE), 'translate(-144 2) scale(1.7)'),
   ],
   // Binolt's scissors, one grip in tint, closing on a lock of hair with
   // its cut end and a few loose strands: Scissor Hands, the hair he cuts
