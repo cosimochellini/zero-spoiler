@@ -108,16 +108,28 @@ export const BINOLT_SCISSORS: Stroke[] = [
   { d: circle(80, 113, 7), role: 'soft' },
 ]
 
-/**
- * The domed head of one of Razor's devils, set with its small balls.
- * Shared by his 14 Devils stage and the ability's drawing.
- */
-export const DEVIL_HEAD: Stroke[] = [
+/** The domed head of one of Razor's devils, set with its small balls. */
+const DEVIL_HEAD: Stroke[] = [
   { d: 'M60 62 C60 34 100 34 100 62 Q80 70 60 62' },
   {
     d: `${circle(64, 42, 4)} ${circle(80, 33, 4)} ${circle(96, 42, 4)}`,
     role: 'soft',
   },
+]
+
+/**
+ * One of Razor's devils as chapter 161 shows it: the domed head, shoulders
+ * and two white hands. Shared by his 14 Devils stage and the ability's
+ * drawing.
+ */
+export const DEVIL: Stroke[] = [
+  ...DEVIL_HEAD,
+  { d: 'M70 66 L68 76 L38 84 L36 110 M90 66 L92 76 L122 84 L124 110' },
+  {
+    d: 'M36 110 Q44 102 52 106 L56 114 M124 110 Q116 102 108 106 L104 114',
+    role: 'soft',
+  },
+  { d: 'M36 110 Q38 124 50 128 M124 110 Q122 124 110 128', role: 'soft' },
 ]
 
 /** Kosofftro's broad-brimmed hat, the arrow motifs on its crown in tint. */
@@ -606,18 +618,7 @@ export const greedIslandRedrawn: Redrawings = {
       // Episode 69 / chapter 161: one of the 14 Devils he summons for the
       // dodgeball match holds the same ball: a domed head set with small
       // balls, shoulders and two white hands. No number and no face.
-      value: [
-        ...RAZOR_BALL,
-        ...RAZOR_AURA_BALL,
-        ...DEVIL_HEAD,
-        { d: 'M70 66 L68 76 L38 84 L36 110 M90 66 L92 76 L122 84 L124 110' },
-        {
-          d: 'M36 110 Q44 102 52 106 L56 114 M124 110 Q116 102 108 106 L104 114',
-          role: 'soft',
-        },
-        { d: 'M36 110 Q38 124 50 128 M124 110 Q122 124 110 128', role: 'soft' },
-        shadow(80, 176, 40),
-      ],
+      value: [...RAZOR_BALL, ...RAZOR_AURA_BALL, ...DEVIL, shadow(80, 176, 40)],
     },
   ],
   'puhat': [

@@ -1,7 +1,7 @@
 import { type Drawings, moved, softened, type Stroke } from '~/data/art/stroke'
 import { shadow } from '~/lib/svg/primitives'
 
-import { BINOLT_SCISSORS, BISCUIT_COOKIE, DEVIL_HEAD } from './greed-island'
+import { BINOLT_SCISSORS, BISCUIT_COOKIE, DEVIL } from './greed-island'
 
 /**
  * Gon's clenched right fist from the knuckles, its fingers curled over and
@@ -31,22 +31,13 @@ function accented(strokes: Stroke[]): Stroke[] {
   )
 }
 
-/** A whole devil standing, head to feet, centred on x 80. */
-const DEVIL: Stroke[] = [
-  ...accented(DEVIL_HEAD),
-  // Shoulders, arms hanging open, torso and legs.
-  {
-    d: 'M68 66 Q60 70 50 74 Q42 78 40 92 L36 118 M92 66 Q100 70 110 74 Q118 78 120 92 L124 118',
-  },
-  {
-    d: 'M68 66 L66 120 Q66 128 70 132 L68 172 H78 L80 136 L82 172 H92 L90 132 Q94 128 94 120 L92 66',
-  },
-  {
-    d: 'M36 118 Q32 126 38 130 Q44 128 42 120 M124 118 Q128 126 122 130 Q116 128 118 120',
-    role: 'soft',
-  },
-  { d: 'M68 96 Q80 100 92 96 M66 120 Q80 124 94 120', role: 'soft' },
-  { d: 'M88 72 l5 -3 M89 84 l4 -2 M89 108 l4 -2', role: 'ambient' },
+/**
+ * A devil behind the near one, only its round head and shoulders: the
+ * story does not show that the others share its domed head.
+ */
+const OTHER_DEVIL: Stroke[] = [
+  { d: 'M68 50 C68 34 92 34 92 50 C92 62 68 62 68 50 Z' },
+  { d: 'M54 96 Q56 70 80 68 Q104 70 106 96' },
 ]
 
 export const GREED_ISLAND_ABILITY_DRAWINGS = {
@@ -55,8 +46,9 @@ export const GREED_ISLAND_ABILITY_DRAWINGS = {
   // rays: Little Flower, which the Bomber turns on the player who attacks
   // him from behind, episode 64 / chapter 142.
   'little-flower': [
-    // The target's forearm across the box, its far side hatched.
-    { d: 'M0 120 C44 112 100 104 160 94 M0 168 C46 158 102 146 160 134' },
+    // The target's forearm across the box, behind the hand, its far side
+    // hatched.
+    { d: 'M0 120 L56 112 M114 102 L160 94 M0 168 L58 158 M116 144 L160 134' },
     {
       d: 'M124 104 l6 -4 M138 102 l6 -4 M150 100 l6 -4 M6 122 l6 -4',
       role: 'ambient',
@@ -81,41 +73,50 @@ export const GREED_ISLAND_ABILITY_DRAWINGS = {
       role: 'ambient',
     },
   ],
-  // A bomb conjured on a forearm, a round body seen 3/4 with its far side
+  // A bomb conjured on its target, a round body seen 3/4 with its far side
   // hatched, and its counter window in tint, left blank: Countdown, the bombs
   // that appear on the alliance's bodies, episode 64 / chapter 143. No
-  // digits.
+  // digits, and no body part: where each bomb sits is not drawn.
   'countdown-bomb': [
-    { d: 'M0 118 C44 110 100 102 160 92 M0 170 C46 160 102 148 160 136' },
-    {
-      d: 'M122 102 l6 -4 M136 100 l6 -4 M150 98 l6 -4 M126 144 l6 -4 M140 142 l6 -4',
-      role: 'ambient',
-    },
-    // The bomb, a round body seen 3/4 sitting on the arm.
-    { d: 'M44 118 C40 76 60 52 84 52 C108 52 126 74 122 110' },
-    { d: 'M44 118 Q84 132 122 110', role: 'soft' },
-    { d: 'M104 60 Q122 80 118 106', role: 'soft' },
-    { d: 'M108 112 l6 -6 M114 98 l6 -6 M116 84 l5 -5', role: 'ambient' },
-    // Its counter window, blank.
-    {
-      d: 'M58 80 Q58 76 62 76 H100 Q104 76 104 80 V94 Q104 98 100 98 H62 Q58 98 58 94 Z',
-      role: 'accent',
-    },
-    { d: 'M62 102 L60 112 M100 102 L102 112', role: 'soft' },
-    // The flare of its conjuring, open lines.
-    { d: 'M84 40 V28 M62 46 l-6 -8 M106 46 l6 -8', role: 'ambient' },
+    ...moved(
+      [
+        { d: 'M44 118 C40 76 60 52 84 52 C108 52 126 74 122 110' },
+        { d: 'M44 118 Q84 132 122 110' },
+        { d: 'M104 60 Q122 80 118 106', role: 'soft' },
+        { d: 'M108 112 l6 -6 M114 98 l6 -6 M116 84 l5 -5', role: 'ambient' },
+        // Its counter window, blank.
+        {
+          d: 'M58 80 Q58 76 62 76 H100 Q104 76 104 80 V94 Q104 98 100 98 H62 Q58 98 58 94 Z',
+          role: 'accent',
+        },
+        // The flare of its conjuring, open lines.
+        { d: 'M84 40 V28 M62 46 l-6 -8 M106 46 l6 -8', role: 'ambient' },
+      ],
+      'translate(-3 18)',
+    ),
+    shadow(80, 160, 46),
   ],
-  // Two of Razor's devils standing on the court, the near one's domed head in
-  // tint and a smaller one behind: 14 Devils, the team he summons for the
-  // dodgeball match, episode 69 / chapter 161. No number and no face.
+  // One of Razor's devils as his chapter 161 stage draws it, head in tint,
+  // with two more behind it as plain heads and shoulders: 14 Devils, the
+  // team he summons for the dodgeball match, episode 69 / chapter 161. No
+  // number and no face.
   'fourteen-devils': [
     ...moved(
-      softened(DEVIL),
-      'translate(130 82) scale(0.56) translate(-80 -100)',
+      softened(OTHER_DEVIL),
+      'translate(28 70) scale(0.5) translate(-80 -70)',
     ),
-    ...moved(DEVIL, 'translate(-18 14)'),
+    ...moved(
+      softened(OTHER_DEVIL),
+      'translate(132 70) scale(0.5) translate(-80 -70)',
+    ),
+    ...moved(
+      DEVIL.map((stroke, at) =>
+        at === 0 ? { ...stroke, role: 'accent' as const } : stroke,
+      ),
+      'translate(0 34)',
+    ),
     { d: 'M4 186 H156', role: 'ambient', dashed: true },
-    shadow(62, 190, 34),
+    shadow(80, 174, 40),
   ],
   // Gon's clenched fist with its open rays of aura, its outline in tint, and
   // the boulder it splits in the badlands: Rock, episode 65 / chapter 145.
@@ -150,20 +151,15 @@ export const GREED_ISLAND_ABILITY_DRAWINGS = {
       role: 'ambient',
     },
   ],
-  // Cookie's two hands pressing down on a massage couch, the near hand in
-  // tint, with drops of her aura lotion as open lines: Magical Esthetician,
-  // which Biscuit shows Killua, episode 72 / chapter 171. No figure and no
-  // face.
+  // Cookie's two hands, the near one in tint, with drops of her aura lotion
+  // as open lines: Magical Esthetician, which Biscuit shows Killua, episode
+  // 72 / chapter 171. No figure, no face and nothing under the hands.
   'magical-esthetician': [
     ...moved(accented(BISCUIT_COOKIE), 'translate(-140 38) scale(1.4)'),
     ...moved(
       softened(BISCUIT_COOKIE.slice(0, 2)),
       'translate(300 30) scale(-1.4 1.4)',
     ),
-    { d: 'M6 150 Q80 138 154 150', role: 'soft' },
-    { d: 'M6 150 L10 166 H150 L154 150', role: 'soft' },
-    { d: 'M30 164 l6 -4 M70 164 l6 -4 M110 164 l6 -4', role: 'ambient' },
-    shadow(80, 180, 60),
   ],
   // Binolt's scissors, one grip in tint, closing on a lock of hair with
   // its cut end and a few loose strands: Scissor Hands, the hair he cuts
