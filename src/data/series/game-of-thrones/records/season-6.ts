@@ -285,6 +285,221 @@ export const season6: ThronesSaga = {
         },
       ],
     },
+    // #1949: Winterfell and the North. The show's records (Wolkan, Harald
+    // Karstark, Lyanna Mormont) are the show's alone: no chapter tells them,
+    // so chapter 344 only orders them. The books' records (Wylla Manderly,
+    // Barbrey Dustin, Arnolf Karstark) are the books' alone; each one's
+    // episode only orders it, as the entries below say. Logs hold what the
+    // gate and the scenes before it tell (Game of Thrones Wiki, the season-6
+    // episode and character pages; A Wiki of Ice and Fire, the chapter and
+    // character pages).
+    //
+    // Show only: "The Red Woman" (51). He asks Ramsay whether to bury
+    // Myranda's body or burn it (Game of Thrones Wiki, Wolkan and "The Red
+    // Woman"). The log holds no more: "Home" (52) is past his gate.
+    'wolkan': {
+      role: {
+        it: 'Maestro al servizio di Casa Bolton',
+        en: 'Maester in House Bolton’s service',
+      },
+      log: {
+        it: 'È il maestro dei Bolton a Grande Inverno. Dopo la morte di Myranda chiede a Ramsay Bolton se seppellirla o bruciarla, ma Ramsay ha altri piani per il corpo.',
+        en: 'He is the Boltons’ maester at Winterfell. After Myranda’s death he asks Ramsay Bolton whether to bury her or burn her, but Ramsay has other plans for the body.',
+      },
+      status: [
+        { episode: 51, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Bolton', en: 'House Bolton' },
+        },
+      ],
+    },
+    // Show only: "Home" (52) and "Oathbreaker" (53). He turned from the
+    // Starks when Robb beheaded his father, counsels the Boltons against
+    // Jon Snow, stands by while Ramsay kills Roose, and is at Winterfell when
+    // the Smalljon brings Rickon and Osha (Game of Thrones Wiki, Harald
+    // Karstark, "Home" and "Oathbreaker"). He dies in "Battle of the
+    // Bastards" (59), the show's alone: he leads the Bolton cavalry, which
+    // Ramsay's own archers shoot into, and is killed in the press (Game of
+    // Thrones Wiki, Harald Karstark and "Battle of the Bastards", Deaths).
+    // Chapter 344 orders it.
+    'harald-karstark': {
+      role: [
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord di Karhold, alleato dei Bolton',
+            en: 'Lord of Karhold, sworn to the Boltons',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord di Karhold, caduto combattendo per i Bolton',
+            en: 'Lord of Karhold, fallen fighting for the Boltons',
+          },
+        },
+      ],
+      log: {
+        it: 'È il figlio di Rickard Karstark e il nuovo capo di Casa Karstark. Ha voltato le spalle agli Stark quando Robb Stark ha fatto decapitare Rickard, e ora sta con i Bolton. A Grande Inverno consiglia di non lasciare vivo Jon Snow, e non muove un dito quando Ramsay Bolton uccide Roose Bolton. È presente quando Smalljon Umber offre a Ramsay l’alleanza degli Umber.',
+        en: 'He is Rickard Karstark’s son and the new head of House Karstark. He turned his back on the Starks when Robb Stark had Rickard beheaded, and now stands with the Boltons. At Winterfell he warns against leaving Jon Snow alive, and does nothing when Ramsay Bolton kills Roose Bolton. He is there when Smalljon Umber offers Ramsay the Umbers’ alliance.',
+      },
+      status: [
+        { episode: 53, chapter: 344, source: 'episode', value: 'alive' },
+        { episode: 59, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Karstark', en: 'House Karstark' },
+        },
+      ],
+    },
+    // Show only: "The Broken Man" (57). She rules Bear Island after her
+    // mother Maege fell fighting for Robb Stark, questions Jon, Sansa and
+    // Davos, then pledges her sixty-two fighting men (Game of Thrones Wiki,
+    // Lyanna Mormont and "The Broken Man").
+    'lyanna-mormont': {
+      role: { it: 'Lady dell’Isola dell’Orso', en: 'Lady of Bear Island' },
+      log: {
+        it: 'È una bambina di dieci anni e governa l’Isola dell’Orso da quando sua madre, Maege Mormont, è morta combattendo per Robb Stark. Jon Snow, Sansa Stark e Davos Seaworth vanno da lei a chiedere uomini contro Ramsay Bolton. Lyanna li mette alla prova con domande dure, poi promette i sessantadue combattenti che le restano.',
+        en: 'She is a girl of ten who has ruled Bear Island since her mother, Maege Mormont, died fighting for Robb Stark. Jon Snow, Sansa Stark and Davos Seaworth come to ask her for men against Ramsay Bolton. Lyanna questions them hard, then pledges the sixty-two fighting men she has left.',
+      },
+      status: [
+        { episode: 57, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 57,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Mormont', en: 'House Mormont' },
+        },
+      ],
+    },
+    // Books only: Davos III (291) and Davos IV (301). Betrothed to Little
+    // Walder Frey under the terms of White Harbor's pardon, she speaks up for
+    // Stannis before the court, refuses the match and recalls the Manderlys'
+    // oaths to the Starks until her mother leads her out; Lord Wyman later
+    // tells Davos how brave she was (A Wiki of Ice and Fire, Chapters 19 and
+    // 29 and Wylla Manderly).
+    'wylla-manderly': {
+      role: {
+        it: 'Nipote di lord Wyman Manderly',
+        en: 'Granddaughter of Lord Wyman Manderly',
+      },
+      log: {
+        it: 'È promessa sposa a Little Walder Frey, secondo i patti che hanno riportato Porto Bianco nella pace del re. Quando Davos Seaworth chiede a lord Wyman Manderly di schierarsi con Stannis Baratheon, Wylla prende la parola davanti a tutta la corte per Stannis. Dice che non sposerà Little Walder e ricorda i giuramenti dei Manderly agli Stark, finché sua madre non la porta via dalla sala. Più tardi lord Wyman dice a Davos che Wylla è stata coraggiosa.',
+        en: 'She is betrothed to Little Walder Frey under the terms that brought White Harbor back into the king’s peace. When Davos Seaworth asks Lord Wyman Manderly to side with Stannis Baratheon, Wylla speaks up for Stannis before the whole court. She says she will not marry Little Walder and recalls the Manderlys’ oaths to the Starks, until her mother takes her from the hall. Later Lord Wyman tells Davos that Wylla was brave.',
+      },
+      status: [
+        { episode: 60, chapter: 301, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 60,
+          chapter: 301,
+          source: 'chapter',
+          value: { it: 'Casa Manderly', en: 'House Manderly' },
+        },
+      ],
+    },
+    // Books only: Reek III (304). She hosts the Boltons at Barrowton and
+    // will not have Ramsay at Barrow Hall; Roose says she was fond of his
+    // late son Domeric, whose death she lays at Ramsay's door. Roose brings
+    // Theon to her at Barrow Hall (A Wiki of Ice and Fire, Chapter 32 and
+    // Barbrey Dustin). Her grudge against Eddard Stark is not in the log:
+    // the cached Reek III page does not tell it, and the Ice and Fire Wiki
+    // cites it to The Turncloak (313). No role or affiliation step fits
+    // it, so it is left to the North's chronicle (owner check: A Wiki of
+    // Ice and Fire's Barbrey page, not cached, cites it to Chapter 32).
+    'barbrey-dustin': {
+      role: {
+        it: 'Lady di Città delle Tombe, vedova di lord Dustin',
+        en: 'Lady of Barrowton, widow of Lord Dustin',
+      },
+      log: {
+        it: 'Ospita i Bolton a Città delle Tombe, ma non vuole Ramsay Bolton nella sua sala. Voleva bene a Domeric, il figlio legittimo di Roose Bolton, e accusa Ramsay della morte di Domeric. Roose le porta Theon Greyjoy, e lei chiede a Roose se Theon sia impazzito.',
+        en: 'She hosts the Boltons at Barrowton, but will not have Ramsay Bolton in her hall. She was fond of Domeric, Roose Bolton’s trueborn son, and blames Ramsay for Domeric’s death. Roose brings Theon Greyjoy to her, and she asks Roose whether Theon has gone mad.',
+      },
+      status: [
+        { episode: 55, chapter: 304, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 304,
+          source: 'chapter',
+          value: { it: 'Casa Dustin', en: 'House Dustin' },
+        },
+      ],
+    },
+    // Books only. Jon I (275): Stannis, who has had no homage from the
+    // north save the Karstarks', names him to Jon. Reek I (284): he sits
+    // with Ramsay and Hother Umber at the Dreadfort and knows Theon for
+    // Stark's ward. Reek III (304): Roose tells Ramsay the Karstarks mean to
+    // betray Stannis. The Sacrifice (334): he joins the snowbound king at
+    // the crofters' village with his men (A Wiki of Ice and Fire, Chapters
+    // 3, 12, 32 and 62 and Arnolf Karstark). The log holds what 284 tells;
+    // the rest are role steps, each ordered as its record is.
+    'arnolf-karstark': {
+      role: [
+        {
+          episode: 53,
+          chapter: 284,
+          source: 'chapter',
+          value: { it: 'Castellano di Karhold', en: 'Castellan of Karhold' },
+        },
+        // No season-6 episode lists Reek III: 55, at the same point of the
+        // stage, orders it.
+        {
+          episode: 55,
+          chapter: 304,
+          source: 'chapter',
+          value: {
+            it: 'Castellano di Karhold, in segreto alleato dei Bolton contro Stannis Baratheon',
+            en: 'Castellan of Karhold, secretly allied with the Boltons against Stannis Baratheon',
+          },
+        },
+        // "Book of the Stranger" (54) is the first episode to list The
+        // Sacrifice.
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'chapter',
+          value: {
+            it: 'Castellano di Karhold, al campo di Stannis Baratheon e in segreto alleato dei Bolton',
+            en: 'Castellan of Karhold, in Stannis Baratheon’s camp and secretly allied with the Boltons',
+          },
+        },
+      ],
+      log: {
+        it: 'È lo zio di Rickard Karstark e governa Karhold. Stannis Baratheon conta sui Karstark, l’unica casa del Nord che gli abbia reso omaggio. Alla Forte Terrore siede con Ramsay Bolton e Hother Umber, e riconosce in Theon Greyjoy il pupillo degli Stark.',
+        en: 'He is Rickard Karstark’s uncle and holds Karhold. Stannis Baratheon counts on the Karstarks, the one northern house to have done him homage. At the Dreadfort he sits with Ramsay Bolton and Hother Umber, and knows Theon Greyjoy for the Starks’ ward.',
+      },
+      status: [
+        { episode: 53, chapter: 284, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 53,
+          chapter: 284,
+          source: 'chapter',
+          value: { it: 'Casa Karstark', en: 'House Karstark' },
+        },
+      ],
+    },
+    // #1949 end.
     // #1955: Meereen and the Dothraki. Moro is the show's alone; Quentyn
     // Martell, the Tattered Prince and Skahaz mo Kandaq are the books'
     // alone. A book-only record's episode only orders it: the first
@@ -897,6 +1112,129 @@ export const season6: ThronesSaga = {
       visual: { art: 'griffins-roost', tint: 'azure' },
     },
     // #1941 end.
+    // #1949: Winterfell and the North. A record's gate is the first episode
+    // or chapter where it is seen once a quoted line (or a letter) has said
+    // its name, whether or not it was there to hear it. A show record has
+    // no chapter that tells it, so 344 only orders it. A book record's
+    // episode, the season-6 episode whose "In
+    // the books" list first names the chapter or, where none does, the one
+    // at the same point of the stage (51 + 10 × (chapter − 272) ÷ 73,
+    // rounded down), only orders it. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-6-north.md`.
+    //
+    // Show: "Kill the Boy" (episode 45), Roose: "Maester Wolkan says it
+    // looks like a boy" (Game of Thrones Wiki, "Kill the Boy", quotes). He
+    // is first seen in "The Red Woman" (51), which is the gate. No text
+    // dated before 51 says his name, so no `nameSaidAt`. "Home" (52) has
+    // Ramsay say it again. The books have no Wolkan.
+    {
+      id: 'wolkan',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 51,
+      revealedAtChapter: 344,
+      name: { it: 'Wolkan', en: 'Wolkan' },
+      summary: {
+        it: 'Il maestro al servizio dei Bolton a Grande Inverno.',
+        en: 'The maester who serves the Boltons at Winterfell.',
+      },
+      visual: { art: 'wolkan', tint: 'ocher' },
+    },
+    // Show: "Oathbreaker" (episode 53), Smalljon Umber to him: "And you,
+    // Lord Karstark" (Game of Thrones Wiki, Harald Karstark, quotes). No
+    // line read says
+    // "Harald": the surname with his title is the signal (owner check). He
+    // is first seen in "Home" (52), named only in the synopsis. The books
+    // have no Harald; their Karstarks are other people.
+    {
+      id: 'harald-karstark',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 53,
+      revealedAtChapter: 344,
+      name: { it: 'Harald Karstark', en: 'Harald Karstark' },
+      summary: {
+        it: 'Il figlio di Rickard Karstark, nuovo signore di Karhold.',
+        en: 'Rickard Karstark’s son, the new lord of Karhold.',
+      },
+      visual: { art: 'harald-karstark', tint: 'ice' },
+    },
+    // Show: "The Broken Man" (episode 57), Jon Snow to her: "Lady Lyanna"
+    // (Game of Thrones Wiki, Lyanna Mormont, quotes). Stannis reads her name aloud in "The House
+    // of Black and White" (42), where she is only a letter. The books only
+    // mention her.
+    {
+      id: 'lyanna-mormont',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 57,
+      revealedAtChapter: 344,
+      name: { it: 'Lyanna Mormont', en: 'Lyanna Mormont' },
+      summary: {
+        it: 'La giovanissima lady dell’Isola dell’Orso.',
+        en: 'The young lady of Bear Island.',
+      },
+      visual: { art: 'lyanna-mormont', tint: 'green' },
+    },
+    // Books: Davos IV (site chapter 301), Lord Wyman to Davos: "Wylla. Did
+    // you see how brave she was?" (A Wiki of Ice and Fire, Wylla Manderly,
+    // quotes, citing Chapter 29). She speaks in the court in Davos III
+    // (291), where no quote read says her name (owner check). "The Winds of
+    // Winter" (60) is the first episode to list Davos IV. The show has no
+    // Wylla. Italian: the name is kept.
+    {
+      id: 'wylla-manderly',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 60,
+      revealedAtChapter: 301,
+      name: { it: 'Wylla Manderly', en: 'Wylla Manderly' },
+      summary: {
+        it: 'Una nipote di lord Wyman Manderly, a Porto Bianco.',
+        en: 'A granddaughter of Lord Wyman Manderly, at White Harbor.',
+      },
+      visual: { art: 'wylla-manderly', tint: 'green' },
+    },
+    // Books: Reek III (site chapter 304), Roose to Ramsay: "Lady Barbrey is
+    // a woman who knows how to nurse a grievance." (A Wiki of Ice and Fire,
+    // Barbrey Dustin, quotes, citing Chapter 32). No season-6 episode lists
+    // Reek III; 55 is at the same point of the stage. The show has no
+    // Barbrey. Italian: the name is kept.
+    {
+      id: 'barbrey-dustin',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 304,
+      name: { it: 'Barbrey Dustin', en: 'Barbrey Dustin' },
+      summary: {
+        it: 'La vedova che governa Città delle Tombe.',
+        en: 'The widow who rules Barrowton.',
+      },
+      visual: { art: 'barbrey-dustin', tint: 'lavender' },
+    },
+    // Books: Jon I (site chapter 275), Stannis to Jon: "Is Arnolf Karstark
+    // the only man of honor in the north?" (A Wiki of Ice and Fire, Arnolf
+    // Karstark, quotes, citing Chapter 3). He is first seen in Reek I (284),
+    // at Ramsay's side at the Dreadfort, where he speaks and knows Theon
+    // for Stark's ward: that is the gate. "Oathbreaker" (episode 53) lists Reek I
+    // in its In the books section, so 53 orders it. A Feast for Crows
+    // has him only in its appendix, which does not count. The show has no
+    // Arnolf. Italian: the name is kept.
+    {
+      id: 'arnolf-karstark',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 53,
+      revealedAtChapter: 284,
+      name: { it: 'Arnolf Karstark', en: 'Arnolf Karstark' },
+      summary: {
+        it: 'Lo zio di Rickard Karstark, castellano di Karhold.',
+        en: 'Rickard Karstark’s uncle, the castellan of Karhold.',
+      },
+      visual: { art: 'arnolf-karstark', tint: 'ivory' },
+    },
+    // #1949 end.
   ],
 }
 

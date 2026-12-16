@@ -1,0 +1,187 @@
+# Game of Thrones, season 6 characters: Winterfell and the North
+
+Research for #1949, the Winterfell and North group of the sixth stage (#1937,
+#1940): HBO season 6 (episodes 51–60) and _A Dance with Dragons_, prologue to
+epilogue (site chapters 272–344). In the show the group is the Boltons at
+Winterfell, Sansa's escape with Theon and Brienne, Rickon and Osha, the Umbers
+and Karstarks, Lyanna Mormont and the northern houses, the battle for Winterfell
+and the knights of the Vale. In the books it is Reek's chapters (the Dreadfort,
+Moat Cailin, Barrowton, Winterfell and the wedding), Stannis's march with Asha
+to the crofters' village, and Davos at Sisterton and White Harbor.
+
+- **Gates.** A character opens at the first explicit naming signal in each
+  medium: the name said aloud, in quoted speech, a letter or a caption (owner,
+  2026-11-21; `filing-records` §2, owner, 2026-11-26, #1145). Narration and the
+  credits never count. A quoted line that says the name counts whether or not
+  the character is there to hear it; an unnamed sight is a floor, so the gate is
+  the first sight once the name has been said (Wolkan, Arnolf Karstark), or the
+  first naming after the first sight (Wylla Manderly). Each gate cites its
+  naming scene (#1425). A name only a transcript gives stays pending.
+- **Chapters.** Site chapter = 272 + the book's chapter N (A Wiki of Ice and
+  Fire's `A_Dance_with_Dragons-Chapter_N`). The group's chapters are Davos I (9,
+  281), Reek I (12, 284), Davos II (15, 287), Davos III (19, 291), Reek II (20,
+  292), The Wayward Bride (26, 298), Davos IV (29, 301), Reek III (32, 304), The
+  Prince of Winterfell (37, 309), The Turncloak (41, 313), The King's Prize (42,
+  314), A Ghost in Winterfell (46, 318), Theon I (51, 323) and The Sacrifice
+  (62, 334).
+- **Episodes.** The North's scenes run through all ten episodes: "The Red Woman"
+  (51), "Home" (52), "Oathbreaker" (53), "Book of the Stranger" (54), "The Door"
+  (55), "Blood of My Blood" (56), "The Broken Man" (57), "No One" (58), "Battle
+  of the Bastards" (59) and "The Winds of Winter" (60).
+- **One-medium records and steps.** A book-only record or step takes as its
+  episode the first season-6 episode whose "In the books" list names its
+  chapter: 51 for Theon I, 53 for Reek I, 54 for The Sacrifice, 57 for Davos III
+  and The King's Prize, 60 for Davos IV and The Prince of Winterfell. Where no
+  episode lists the chapter, it is the episode at the same point of the stage,
+  51 + ⌊10 × (chapter − 272) ÷ 73⌋: 53 for Reek II (292), 55 for Reek III (304).
+  A step on a record whose show gate is later takes that gate instead (Wyman
+  Manderly, 60). A show-only record or step that no chapter tells is ordered at
+  344, the epilogue; one whose episode adapts a chapter of the scene is ordered
+  there (Theon's escape in "The Red Woman", 323). The other number only orders
+  it.
+- **Not viewed.** Neither the episodes nor the books were viewed. Book facts
+  come from A Wiki of Ice and Fire's chapter pages (cached in the main
+  checkout's `.gate/firecrawl/`) and its character pages for Wylla Manderly,
+  Barbrey Dustin, Arnolf Karstark, Hother Umber, Godric Borrell, Alysane Mormont
+  and Rowan (read through the Firecrawl tool; Wylla's, Godric's and Rowan's are
+  now cached, the other four were read from the scrape's own result, which the
+  hook did not save), and from the Ice and Fire Wiki; show facts from the Game
+  of Thrones Wiki's season-6 episode and character pages. Every open point is
+  under `unverified` in `game-of-thrones.json`.
+
+Counts: 6 filed (3 show only, 3 books only), 13 earlier records stepped, 8
+pending, the rest omitted or left to another group.
+
+## Filed
+
+Gates as episode / site chapter. Each record is one medium's alone: its other
+number only orders it. Each shows the placeholder bust (`PERSON`) until #1950
+draws it, and is `pending` → #1965 in the relationship registry.
+
+| Record            | Medium | Gate and naming                                                                                                       | Lower points (owner check)                                               |
+| ----------------- | ------ | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| `wolkan`          | show   | 51 / 344, "The Red Woman", first sight; named at 45, "Kill the Boy": Roose, "Maester Wolkan says it looks like a boy" | none: the name at 45 comes before any sight                              |
+| `harald-karstark` | show   | 53 / 344, "Oathbreaker": Smalljon Umber, "And you, Lord Karstark"                                                     | 52, "Home": seen, named in the synopsis only; no line read says "Harald" |
+| `lyanna-mormont`  | show   | 57 / 344, "The Broken Man": Jon Snow, "Lady Lyanna"                                                                   | none: Stannis reads her name at 42, where she is only a letter           |
+| `wylla-manderly`  | books  | 60 / 301, Davos IV: Lord Wyman, "Wylla. Did you see how brave she was?"                                               | 291, Davos III: speaks before the court, no quote read names her         |
+| `barbrey-dustin`  | books  | 55 / 304, Reek III: Roose, "Lady Barbrey is a woman who knows how to nurse a grievance."                              | none in the cached chapters                                              |
+| `arnolf-karstark` | books  | 53 / 284, Reek I, first sight; named at 275, Jon I: Stannis, "Is Arnolf Karstark the only man of honor in the north?" | none: the name at 275 comes before any sight                             |
+
+- **Wolkan**: maester in House Bolton's service, alive. "Home" (52) has Ramsay
+  say his name again. No text dated before 51 names him, so no `nameSaidAt`. The
+  books have no Wolkan.
+- **Harald Karstark**: Rickard Karstark's son, lord of Karhold, sworn to the
+  Boltons, alive. His gate rests on "Lord Karstark", the surname with his title,
+  as Yohn Royce's rested on "Lord Royce" (owner check). He dies in "Battle of
+  the Bastards" (59): `deceased` and a closing role step there, the show's
+  alone. The books have no Harald.
+- **Lyanna Mormont**: lady of Bear Island, House Mormont, alive. The books only
+  mention her.
+- **Wylla Manderly**: Lord Wyman's granddaughter, House Manderly, alive. The
+  show has no Wylla.
+- **Barbrey Dustin**: lady of Barrowton, widow of Lord Dustin, House Dustin,
+  alive. Her grudge against Eddard Stark is not filed. The cached Reek III page
+  does not tell it, and the Ice and Fire Wiki cites it to The Turncloak (313).
+  No role or affiliation step fits it, so it is left to the North's chronicle
+  (owner check: A Wiki of Ice and Fire's Barbrey page, not cached, cites it to
+  Chapter 32). The show has no Barbrey.
+- **Arnolf Karstark**: castellan of Karhold, House Karstark, alive. In Reek I he
+  speaks and knows Theon for Stark's ward. Role steps: secretly allied with the
+  Boltons at 55 / 304 (Reek III), in Stannis's camp at 54 / 334 (The Sacrifice).
+  A Feast for Crows has him only in its appendix. The show has no Arnolf.
+
+Italian: Lyanna Mormont, Barbrey Dustin and Arnolf Karstark have sections on
+Italian Wikipedia's character list (`THRONES_STAGE_6_TITLES`); Wolkan, Harald
+Karstark and Wylla Manderly are kept as they are (`THRONES_STAGE_6_KEPT`).
+
+## Earlier records stepped
+
+Steps in the module that first filed each, as episode / site chapter.
+
+- **Show only**, ordered at 344 unless the line says otherwise:
+  - Sansa Stark (`season-1.ts`): roles at 51 (fled with Brienne's protection),
+    54 (with Jon, set on taking back Winterfell) and 59 (back at Winterfell).
+  - Brienne of Tarth (`season-2.ts`): roles at 51 (Sansa's sworn sword) and 55
+    (sent to Riverrun).
+  - Ramsay Snow (`season-2.ts`): roles "Lord Bolton, master of Winterfell" at 52
+    and "Lord Bolton, defeated at Winterfell" at 59.
+  - Walda Frey (`season-5.ts`): `deceased` at 52.
+  - Rickon Stark and Osha (`season-1.ts`): `captured` at 53, with Osha's role
+    "Prisoner at Winterfell with Rickon Stark".
+  - Theon Greyjoy (`season-1.ts`): `alive` at 51, ordered at 323 (Theon I, which
+    "The Red Woman" lists).
+- **Books only**:
+  - Theon Greyjoy: role "Escaped from Winterfell, brought to Stannis Baratheon's
+    camp" and `alive` at 54 / 334.
+  - Jeyne Poole (`season-1.ts`): her role becomes a timeline, with steps at 53 /
+    292, 60 / 309, 51 / 323 and 54 / 334, and `alive` at 54 / 334.
+  - Davos Seaworth (`season-2.ts`): `imprisoned` at 57 / 291, `alive` and a role
+    at 60 / 301.
+  - Wyman Manderly (`season-2.ts`): his role becomes a timeline, with steps at
+    60 / 291 and 60 / 301.
+  - Robett Glover (`season-1.ts`): his role becomes a timeline, with a step at
+    60 / 301.
+  - Asha Greyjoy (`season-2.ts`): role and `captured` at 57 / 314.
+  - Stannis Baratheon (`season-2.ts`): role "snowbound short of Winterfell" at
+    54 / 334.
+
+Left to the check child (#1985), which owns the group's pins already filed in
+seasons 1–5 and the held-back notes of its section: Sansa's show status after
+the leap (captured since 47), Ramsay's books wedding step (309), Walda's books
+pregnancy (323), the Smalljon's show gate (53), Robett Glover's and Wyman
+Manderly's show gates (57, 60), and the first visits and falls of White Harbor,
+the Dreadfort, Barrowton, Bear Island, Moat Cailin and Winterfell. Jon's "King
+in the North" role at 60 and his House Stark affiliation at 53 are the Wall's
+(#1947).
+
+Checked, not stepped: Roose's show death (52) and Ramsay's, Rickon's and Osha's
+(59, 59, 54) are filed already; Davos I (281) changes no field of Davos's; Lord
+Wyman's wound in Theon I (323) changes no field; Petyr Baelish's and Robin
+Arryn's season-6 scenes (54, 59) and Yohn Royce's command at the battle (59) are
+not stepped (owner check: no role or status change was read for them); Mance
+Rayder as Abel at Winterfell (309–323) is the Wall's record, and his disguise is
+not a record of its own.
+
+## Pending or owner check
+
+- **Godric Borrell** (books, Davos I, 281). The quotes read are his own lines;
+  the naming is Davos's thoughts. Pending.
+- **Alysane Mormont** (books, The King's Prize, 314; The Sacrifice, 334). "The
+  She-Bear" and "Alysane of House Mormont" are Asha's thoughts; no quote read
+  says her name. Pending.
+- **Rowan, Holly, Squirrel, Frenya, Myrtle and Willow** (books, the spearwives,
+  The Turncloak to Theon I, 313–323). No quote read says their names. Pending.
+- **Justin Massey** (books, first seen in Jon II, 279, at the Wall). No quote
+  read says his name; the Wall group's chapters and this group's both have him.
+  Pending.
+- **Wynafryd Manderly and Leona Woolfield** (books, Davos III, 291). Wylla's
+  sister and mother stand with her before the court; Lord Wyman speaks of Lady
+  Leona by name in Davos IV (301). No quote read names Wynafryd. Bit parts; not
+  filed (owner check).
+- **Theomore** (books, Davos III, 291). The court's maester, whom Wylla calls on
+  by name. A bit part; not filed (owner check).
+
+## Omitted
+
+- Named and seen in earlier books, so their gate would fall before the stage and
+  open the heading early: Hother "Whoresbane" Umber and Mors "Crowfood" Umber (A
+  Clash of Kings, Bran II, 90), Hosteen and Aenys Frey and Ser Jared Frey (A
+  Game of Thrones), Ondrew Locke and Richard Horpe (A Clash of Kings) and Kyra
+  (A Clash of Kings). Big Walder and Little Walder Frey, Steelshanks Walton and
+  Wex Pyke are filed already.
+- Only mentioned: Harrion Karstark, Domeric Bolton, Willam Dustin, Wylis
+  Manderly, Lady Sybelle Glover.
+- Bit parts: Ramsay's Bastard's Boys (Damon Dance-for-Me, Skinner, Sour Alyn,
+  Yellow Dick, Ben Bones, Grunt, Luton, Alyn); the Moat Cailin ironborn (Adrack
+  Humble, Dagon Codd, Ralf Kenning); the Frey envoys at White Harbor (Rhaegar
+  and Symond Frey); Ser Marlon Manderly, Ser Bartimus, Garth and Therry at White
+  Harbor; Harwood Stout, Roger, Rickard and Roose Ryswell, Lord Slate, Medrick,
+  Rhodry and Maester Henly at Winterfell; Morgan Liddle, Artos Flint, Hugo "Big
+  Bucket" Wull, Clayton Suggs, Corliss Penny and Bryen Farring on Stannis's
+  march; the show's Lord Cerwyn (60) and Ser Vance Corbray.
+- Unnamed: Walda's newborn son, the Bolton hunters, the crofters.
+- Other groups' records: Jon Snow, Davos's and Tormund's show steps, Melisandre,
+  Edd and the wildlings at Castle Black, and Godry Farring, omitted there
+  (#1947); Tycho Nestoris (show gate 36, Braavos and the Wall); Theon's show
+  side from episode 54 and Yara (#1959, then #1955 from 57); Brienne's and
+  Podrick's show side from 57 (#1959).

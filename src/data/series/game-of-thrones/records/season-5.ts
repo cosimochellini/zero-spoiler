@@ -756,7 +756,14 @@ export const season5: ThronesSaga = {
         it: 'È una nipote di lord Walder Frey. Roose Bolton l’ha scelta in sposa perché lord Walder ha offerto a Roose in dote il peso della ragazza in argento.',
         en: 'She is a granddaughter of Lord Walder Frey. Roose Bolton chose her as his bride because Lord Walder offered Roose her weight in silver as a dowry.',
       },
-      status: [{ episode: 45, chapter: 304, value: 'alive' }],
+      status: [
+        { episode: 45, chapter: 304, value: 'alive' },
+        // Stage 6 (#1949), the show's alone: Ramsay has his dogs kill her
+        // and her newborn son once he has killed Roose, in "Home" (episode
+        // 52) (Game of Thrones Wiki, Walda Bolton and "Home"). The books
+        // leave her alive; chapter 344 orders it.
+        { episode: 52, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 45,

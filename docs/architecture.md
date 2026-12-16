@@ -657,6 +657,15 @@ is sent to kill, her break with the temple, her return to her name and her
 revenge at the Twins. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-braavos.md`.
 
+Its Winterfell and North group (#1949) files three records of each medium's
+alone. The show's are Wolkan (51), Harald Karstark (53) and Lyanna Mormont (57).
+The books' are Wylla Manderly (301), Barbrey Dustin (304) and Arnolf Karstark
+(284). Their drawings wait for #1950. It steps the Bolton household, Sansa,
+Brienne, Theon, Rickon and Osha in the show, and in the books Jeyne Poole's road
+from Moat Cailin to Stannis's camp, Davos and Robett Glover at White Harbor,
+Lord Wyman, Asha's capture and Stannis's march. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-north.md`.
+
 Its Meereen group (#1955) files Khal Moro, the show's alone (51, ordered at
 344), and three records the books have alone: the Tattered Prince (297), Skahaz
 mo Kandaq (295) and Quentyn Martell (315). Their drawings wait for #1956. In the
@@ -1079,15 +1088,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 454                                                                                     |
-| Characters             | 317                                                                                     |
+| Records                | 460                                                                                     |
+| Characters             | 323                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 460, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 466, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1563                                                                                    |
-| Affiliation steps      | 380                                                                                     |
-| Status steps           | 601                                                                                     |
+| Dated timelines        | 1580                                                                                    |
+| Affiliation steps      | 386                                                                                     |
+| Status steps           | 617                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

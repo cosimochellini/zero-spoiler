@@ -162,7 +162,8 @@ const GOBLET: Stroke[] = [
 
 /**
  * What a sixth-stage person shows until its drawing child draws it (#1942,
- * #1946 for King's Landing, #1948 for the Wall):
+ * #1946 for King's Landing, #1948 for the Wall, #1950 for Winterfell and the
+ * North, #1954 for Braavos):
  * a bust with a blank head and no face, the collar in the record's tint. It
  * stands for nobody, so it tells a reader nothing.
  */
@@ -219,8 +220,9 @@ const PERSON: Stroke[] = [
  * by #1857: Hyle Hunt, Nimble Dick, with his grave, Genna Lannister, Emmon
  * Frey and Daven Lannister in `riverlands.ts`, and Euron Greyjoy in
  * `ironborn.ts`. The sixth stage's King's Landing (#1945), Wall (#1947),
- * Braavos (#1953) and Meereen (#1955) casts show `PERSON` until their
- * drawing children (#1946, #1948, #1954, #1956) draw them.
+ * Braavos (#1953), Winterfell and North (#1949) and Meereen (#1955) casts
+ * show `PERSON` until their drawing children (#1946, #1948, #1954, #1950,
+ * #1956) draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -258,6 +260,13 @@ export const DRAWINGS = {
   'gerrick-kingsblood': PERSON,
   // #1953: the sixth stage's Braavos cast, until #1954 draws it.
   'lady-crane': PERSON,
+  // #1949: the sixth stage's Winterfell and North cast, until #1950 draws it.
+  'wolkan': PERSON,
+  'harald-karstark': PERSON,
+  'lyanna-mormont': PERSON,
+  'wylla-manderly': PERSON,
+  'barbrey-dustin': PERSON,
+  'arnolf-karstark': PERSON,
   // #1955: the sixth stage's Meereen and Dothraki cast, until #1956 draws it.
   'moro': PERSON,
   'quentyn-martell': PERSON,
