@@ -1155,8 +1155,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Salvato due volte', en: 'Saved twice' },
         body: {
-          it: 'Scaraventato lontano dalla ciurma dal potere di [[bartholomew-kuma|Orso Bartholomew]], Usop si ritrova nella foresta di Greenstone, su un’isola dell’arcipelago di Boin, e uno scarabeo gigante lo prende di mira. [[heracles|Hercules]], un uomo chiuso in un’armatura da scarabeo, lo uccide e si presenta. Mentre Usop si distrae con uno strano frutto, una pianta carnivora gli si avventa contro, e Hercules lo salva una seconda volta.',
-          en: 'Flung far from the crew by [[bartholomew-kuma|Bartholomew Kuma]]’s power, Usopp finds himself in the Greenstone forest, on an island of the Boin Archipelago, and a giant beetle goes for him. [[heracles|Heracles]], a man sealed in beetle armour, kills it and introduces himself. While Usopp is distracted by a strange fruit, a man-eating plant lunges at him, and Heracles saves him a second time.',
+          it: 'Scaraventato lontano dalla ciurma dal potere di [[bartholomew-kuma|Orso Bartholomew]], Usop si ritrova in una giungla su un’isola dell’arcipelago di Boin, e uno scarabeo gigante lo prende di mira. [[heracles|Hercules]], un uomo chiuso in un’armatura da scarabeo, lo uccide e si presenta. Mentre Usop si distrae con uno strano frutto, una pianta carnivora gli si avventa contro, e Hercules lo salva una seconda volta.',
+          en: 'Flung far from the crew by [[bartholomew-kuma|Bartholomew Kuma]]’s power, Usopp finds himself in a jungle on an island of the Boin Archipelago, and a giant beetle goes for him. [[heracles|Heracles]], a man sealed in beetle armour, kills it and introduces himself. While Usopp is distracted by a strange fruit, a man-eating plant lunges at him, and Heracles saves him a second time.',
         },
       },
     },

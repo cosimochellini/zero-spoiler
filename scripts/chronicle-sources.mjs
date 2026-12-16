@@ -446,7 +446,7 @@ export const CHRONICLE_SOURCES = {
     },
     420: {
       source: 'https://onepiece.fandom.com/wiki/Episode_420',
-      note: 'Corrected from 419–420 to 420. Cut to what both media show (#2143), checked against Chapter 524 (https://onepiece.fandom.com/wiki/Chapter_524) and Heracles (https://onepiece.fandom.com/wiki/Heracles, Qref chap=524 ep=420): Heracles kills the beetle and introduces himself, a man-eating plant attacks while Usopp looks at a strange fruit, Heracles saves him again. Dropped as anime-only or unconfirmed in the chapter: the echo, eating the beetle on the spot, the bite into the fruit, the swarm of plants and the Swindling Forest name. Heracles is filed at 420/524, so he is named.',
+      note: 'Corrected from 419–420 to 420. Cut to what both media show (#2143), checked against Chapter 524 (https://onepiece.fandom.com/wiki/Chapter_524) and Heracles (https://onepiece.fandom.com/wiki/Heracles, Qref chap=524 ep=420): Heracles kills the beetle and introduces himself, a man-eating plant attacks while Usopp looks at a strange fruit, Heracles saves him again. Dropped as anime-only or unconfirmed in the chapter: the echo, eating the beetle on the spot, the bite into the fruit, the swarm of plants, and the Swindling Forest and Greenstone names (Chapter 524 names only the Boin Archipelago; Greenstone is cited only by Episode 420 and an unreferenced Usopp/History line). Heracles is filed at 420/524, so he is named.',
     },
     515: {
       source: 'https://onepiece.fandom.com/wiki/Episode_515',
@@ -618,7 +618,7 @@ export const CHRONICLE_SOURCES = {
     },
     91: {
       source: 'https://onepiece.fandom.com/wiki/Episode_91',
-      note: 'Moved from 95 (#2143): the last event, Chopper aboard the Going Merry as the crew’s doctor, is episode 91 and Chapter 154 (https://onepiece.fandom.com/wiki/Chapter_154); the shut-up-and-come line, the knives and the sakura are episode 90 and Chapters 152–153. Pinned at 154; the chapter table is unchanged by the pin (archive:table). The dossier files the crew at 91.',
+      note: 'Moved from 95 (#2143): the last event, Chopper aboard the Going Merry as the crew’s doctor, is episode 91 and Chapter 154 (https://onepiece.fandom.com/wiki/Chapter_154); the shut-up-and-come line, the knives and the sakura are episode 90 and Chapters 152–153. Pinned at 154; the chapter table is unchanged by the pin (archive:table). The dossier files the crew at 90/152.',
     },
     162: {
       source: 'https://onepiece.fandom.com/wiki/Episode_162',
