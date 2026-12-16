@@ -1078,6 +1078,7 @@ export const eastBlue: OnePieceSaga = {
       bounty: [{ episode: 1113, value: 500_000_000 }],
     },
     'alvida': {
+      chronicle: eastBlueChronicles.alvida,
       relationships: eastBlueRelationships.alvida,
       role: {
         it: 'Capitano dei Pirati di Alvida',
@@ -1112,6 +1113,7 @@ export const eastBlue: OnePieceSaga = {
       devilFruit: [{ episode: 52, chapter: 98, value: ['slip-slip-fruit'] }],
     },
     'gold-roger': {
+      chronicle: eastBlueChronicles['gold-roger'],
       relationships: eastBlueRelationships['gold-roger'],
       role: { it: 'Re dei Pirati', en: 'King of the Pirates' },
       log: {
@@ -1196,6 +1198,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'helmeppo': {
+      chronicle: eastBlueChronicles.helmeppo,
       relationships: eastBlueRelationships.helmeppo,
       role: [
         {
@@ -1251,6 +1254,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'morgan': {
+      chronicle: eastBlueChronicles.morgan,
       relationships: eastBlueRelationships.morgan,
       role: [
         {
@@ -1386,6 +1390,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'benn-beckman': {
+      chronicle: eastBlueChronicles['benn-beckman'],
       relationships: eastBlueRelationships['benn-beckman'],
       role: {
         it: 'Primo ufficiale dei Pirati del Rosso',
@@ -1425,6 +1430,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'yasopp': {
+      chronicle: eastBlueChronicles.yasopp,
       relationships: eastBlueRelationships.yasopp,
       role: { it: 'Tiratore scelto', en: 'Sniper' },
       log: {
@@ -1453,6 +1459,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'higuma': {
+      chronicle: eastBlueChronicles.higuma,
       relationships: eastBlueRelationships.higuma,
       role: { it: 'Capo dei banditi di montagna', en: 'Mountain bandit boss' },
       log: {
@@ -1590,6 +1597,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'mohji': {
+      chronicle: eastBlueChronicles.mohji,
       relationships: eastBlueRelationships.mohji,
       role: {
         it: 'Domatore dei Pirati di Bagy',
@@ -1662,6 +1670,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'cabaji': {
+      chronicle: eastBlueChronicles.cabaji,
       relationships: eastBlueRelationships.cabaji,
       role: { it: 'Acrobata e spadaccino', en: 'Acrobat and swordsman' },
       log: {
@@ -1767,6 +1776,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'kaya': {
+      chronicle: eastBlueChronicles.kaya,
       relationships: eastBlueRelationships.kaya,
       role: { it: 'Erede della villa', en: 'Heiress of the mansion' },
       log: {
@@ -1793,6 +1803,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'kuro': {
+      chronicle: eastBlueChronicles.kuro,
       relationships: eastBlueRelationships.kuro,
       role: {
         it: 'Capitano dei Pirati del Gatto Nero',
@@ -1825,6 +1836,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'jango': {
+      chronicle: eastBlueChronicles.jango,
       relationships: eastBlueRelationships.jango,
       role: { it: 'Ipnotizzatore', en: 'Hypnotist' },
       log: {
@@ -2066,6 +2078,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'zeff': {
+      chronicle: eastBlueChronicles.zeff,
       relationships: eastBlueRelationships.zeff,
       role: { it: 'Proprietario del Baratie', en: 'Owner of the Baratie' },
       log: {
@@ -2092,6 +2105,7 @@ export const eastBlue: OnePieceSaga = {
       epithet: [{ episode: 21, value: { it: 'Gamba Rossa', en: 'Red Leg' } }],
     },
     'gin': {
+      chronicle: eastBlueChronicles.gin,
       relationships: eastBlueRelationships.gin,
       role: [
         {
@@ -2212,6 +2226,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'don-krieg': {
+      chronicle: eastBlueChronicles['don-krieg'],
       relationships: eastBlueRelationships['don-krieg'],
       role: {
         it: 'Ammiraglio della flotta di Creek',
@@ -2360,6 +2375,7 @@ export const eastBlue: OnePieceSaga = {
       bounty: [{ episode: 31, value: 20_000_000 }],
     },
     'hatchan': {
+      chronicle: eastBlueChronicles.hatchan,
       relationships: eastBlueRelationships.hatchan,
       role: [
         {
@@ -2455,6 +2471,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'nojiko': {
+      chronicle: eastBlueChronicles.nojiko,
       relationships: eastBlueRelationships.nojiko,
       role: { it: 'Sorella di Nami', en: 'Nami’s sister' },
       log: {
@@ -2481,6 +2498,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'genzo': {
+      chronicle: eastBlueChronicles.genzo,
       relationships: eastBlueRelationships.genzo,
       role: { it: 'Poliziotto del villaggio', en: 'Village sheriff' },
       log: {
@@ -2507,6 +2525,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'bell-mere': {
+      chronicle: eastBlueChronicles['bell-mere'],
       relationships: eastBlueRelationships['bell-mere'],
       role: {
         it: 'Madre adottiva di Nojiko e Nami',
@@ -2550,6 +2569,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'nezumi': {
+      chronicle: eastBlueChronicles.nezumi,
       relationships: eastBlueRelationships.nezumi,
       role: { it: 'Capitano della Marina', en: 'Marine captain' },
       log: {
@@ -2657,6 +2677,7 @@ export const eastBlue: OnePieceSaga = {
       devilFruit: [{ episode: 53, chapter: 100, value: ['smoke-smoke-fruit'] }],
     },
     'tashigi': {
+      chronicle: eastBlueChronicles.tashigi,
       relationships: eastBlueRelationships.tashigi,
       role: [
         {
