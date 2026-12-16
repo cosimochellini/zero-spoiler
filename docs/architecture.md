@@ -778,6 +778,15 @@ entries they have not reached. `src/server.ts` is the Worker entry: it adds a
 `Link` header for the stylesheet and the fonts the root route preloads, which
 Cloudflare replays as a `103 Early Hints`.
 
+### Chronicles
+
+Hunter x Hunter and Game of Thrones give every character a chronicle. One Piece
+gives one to every arc lead (`leads.ts`, `archive.leads`) and to every character
+who holds a seat on the Ranks page at any point (`features.power`); its bit
+parts may go untold (owner, 2026-12-16, #2073). The `chronicle` rule of
+`src/data/coverage.test.ts` holds both, and a gap is waived by character in
+`docs/content-provenance/coverage.json` with the issue that fills it.
+
 ### Bookmark sync
 
 A reader can keep one bookmark per series on several devices (#1560). "More

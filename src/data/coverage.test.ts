@@ -7,6 +7,7 @@ import { toldIn } from '~/data/reveal'
 import type { Entity, SeriesArchive } from '~/data/types'
 import type { Source } from '~/lib/progress/spoiler'
 import { markedIds } from '~/lib/prose/markers'
+import { FIXTURE_BODY, THRONE } from '~/test/power'
 import { LOADED_SERIES } from '~/test/series'
 
 // eslint-disable-next-line no-restricted-imports -- The waivers live in docs, beside the other provenance ledgers.
@@ -289,13 +290,45 @@ function namedIn(archive: SeriesArchive, id: string): Set<string> {
   )
 }
 
+/**
+ * The series whose chronicle rule holds only an arc's leads and whoever
+ * holds a seat on the Ranks page; its bit parts may go untold (owner,
+ * 2026-12-16, #2073). Every other series tells every character.
+ */
+const LEADS_AND_SEATS = new Set(['one-piece'])
+
+/** Every lead of an arc and every character a seat of power has held. */
+function leadsAndSeats(archive: SeriesArchive): Set<string> {
+  const holders = (archive.features.power?.bodies ?? []).flatMap((body) =>
+    body.seats.flatMap((seat) =>
+      seat.holders.flatMap(({ value }) => value ?? []),
+    ),
+  )
+  const must = new Set(Object.values(archive.leads).flat())
+  for (const id of holders) {
+    must.add(id)
+  }
+
+  return must
+}
+
 /** The rules, each returning the ids that break it. */
 const RULES: Record<string, (filed: Filed) => string[]> = {
-  /** Every character has at least one story. */
-  chronicle: ({ archive }) =>
-    archive.characters
-      .filter((entity) => !holds(archive.dossierOf(entity)?.chronicle))
-      .map(({ id }) => id),
+  /** Every character the series must tell has at least one story. */
+  chronicle: ({ archive }) => {
+    const told =
+      LEADS_AND_SEATS.has(archive.series.slug) ?
+        leadsAndSeats(archive)
+      : undefined
+
+    return archive.characters
+      .filter(
+        (entity) =>
+          (told?.has(entity.id) ?? true)
+          && !holds(archive.dossierOf(entity)?.chronicle),
+      )
+      .map(({ id }) => id)
+  },
 
   /**
    * Every story a chronicle module exports reaches its character's dossier;
@@ -526,6 +559,20 @@ describe('the checks themselves', () => {
   }
   const luffy = 'monkey-d-luffy'
 
+  /** The first character with no story that a test picks. */
+  function untold(
+    archive: SeriesArchive,
+    picks: (entity: Entity) => boolean,
+  ): Entity {
+    const found = archive.characters.find(
+      (entity) => picks(entity) && !holds(archive.dossierOf(entity)?.chronicle),
+    )
+    if (found === undefined) {
+      throw new Error('One Piece tells every such character')
+    }
+    return found
+  }
+
   it('reports a story that reaches no dossier', () => {
     const stray = { ...filed, chronicles: [{ [luffy]: [{ stray: true }] }] }
 
@@ -598,6 +645,36 @@ describe('the checks themselves', () => {
     expect(
       RULES['leadsNamed']?.({ ...filed, archive: { ...archive, leads } }),
     ).toStrictEqual(['romance-dawn:jaygarcia-saturn'])
+  })
+
+  it("holds One Piece's chronicles to its leads and seat holders", () => {
+    const { archive } = filed
+    const must = leadsAndSeats(archive)
+    const { id } = untold(archive, (entity) => !must.has(entity.id))
+    const alone = { ...archive, leads: {}, features: {} }
+    const seat = { ...THRONE, holders: [{ episode: 1, chapter: 1, value: id }] }
+    const seated = {
+      ...alone,
+      features: { power: { bodies: [{ ...FIXTURE_BODY, seats: [seat] }] } },
+    }
+
+    expect(RULES['chronicle']?.(filed)).not.toContain(id)
+    expect(RULES['chronicle']?.({ ...filed, archive: alone })).toStrictEqual([])
+    expect(
+      RULES['chronicle']?.({
+        ...filed,
+        archive: { ...alone, leads: { 'romance-dawn': [id] } },
+      }),
+    ).toStrictEqual([id])
+    expect(RULES['chronicle']?.({ ...filed, archive: seated })).toStrictEqual([
+      id,
+    ])
+    expect(
+      RULES['chronicle']?.({
+        ...filed,
+        archive: { ...alone, series: { ...archive.series, slug: 'other' } },
+      }),
+    ).toContain(id)
   })
 
   it('reports a drawing the merge drops', () => {
