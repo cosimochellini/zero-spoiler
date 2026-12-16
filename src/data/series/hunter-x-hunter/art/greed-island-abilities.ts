@@ -156,12 +156,17 @@ export const GREED_ISLAND_ABILITY_DRAWINGS = {
       role: 'ambient',
     },
   ],
-  // Cookie's plain hand from her Greed Island stage, in tint, with drops of
-  // her aura lotion as open lines: Magical Esthetician, which Biscuit shows
-  // Killua, episode 72 / chapter 171. No figure, no face and nothing under
-  // the hand.
+  // Cookie's plain hand from her Greed Island stage, in tint, with open
+  // lines of aura and drops of her aura lotion: Magical Esthetician, which
+  // Biscuit shows Killua, episode 72 / chapter 171. No figure, no face and
+  // nothing under the hand.
   'magical-esthetician': [
     ...moved(accented(BISCUIT_COOKIE), 'translate(-144 2) scale(1.7)'),
+    // Open lines of aura either side of the palm, as Rock's fist has.
+    {
+      d: 'M30 104 l-8 -4 M28 124 l-9 1 M134 104 l8 -4 M136 124 l9 1',
+      role: 'ambient',
+    },
   ],
   // Binolt's scissors, one grip in tint, closing on a lock of hair with
   // its cut end and a few loose strands: Scissor Hands, the hair he cuts
