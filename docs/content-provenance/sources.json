@@ -392,6 +392,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2130845",
       "contentSha256": "c524005db14c04fcceb00d1ac1beddc0aa41b71ef92d9f3cc6f6b8c40aa7a05b"
     },
+    "en-Brook/History.json": {
+      "locale": "en",
+      "title": "Brook/History",
+      "revision": 2133504,
+      "revisionDate": "2026-09-27T01:11:45Z",
+      "url": "https://onepiece.fandom.com/wiki/Brook/History",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2133504",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133504",
+      "contentSha256": "c3c262e66d8a7e495ec7a4c1d086a5268f6961622d9745319d103ee1e03b2bde"
+    },
     "en-Buckingham_Stussy-821.json": {
       "locale": "en",
       "title": "Buckingham Stussy",
@@ -9052,6 +9062,16 @@
       "contentSha256": "870c454ab5a328221a2b94e97e9fdc1f2896fe531d356a056879ccff1803586c",
       "locale": "en"
     },
+    "en-Episode_418.json": {
+      "locale": "en",
+      "title": "Episode 418",
+      "revision": 2105398,
+      "revisionDate": "2026-03-06T17:40:26Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_418",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2105398",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2105398",
+      "contentSha256": "383af01674e8a6bb3d67cd5b6aeb050b1510f04498a37ac3fcc23b9ddb026e2a"
+    },
     "en-Episode_420.r2120086.json": {
       "title": "Episode 420",
       "revision": 2120086,
@@ -12942,6 +12962,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2124016",
       "contentSha256": "5b494fe6282dacc679ffa8bda374bbe709d496eb733f30d215232f88ebf3639c"
     },
+    "en-Kitton.json": {
+      "locale": "en",
+      "title": "Kitton",
+      "revision": 1956949,
+      "revisionDate": "2023-09-05T00:14:22Z",
+      "url": "https://onepiece.fandom.com/wiki/Kitton",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1956949",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1956949",
+      "contentSha256": "eed8f5a1e5003296100aa4e729e213193583298902044809514006eb05d8776d"
+    },
     "en-Kong.r2133322.json": {
       "title": "Kong",
       "revision": 2133322,
@@ -14401,6 +14431,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2116856",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2116856",
       "contentSha256": "0c2f8772d4f52fc8321c15b79500a341e25537ac7a80b62609a3ddc872a27cc2"
+    },
+    "en-Taroimo.json": {
+      "locale": "en",
+      "title": "Taroimo",
+      "revision": 1952794,
+      "revisionDate": "2023-08-20T18:10:01Z",
+      "url": "https://onepiece.fandom.com/wiki/Taroimo",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1952794",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1952794",
+      "contentSha256": "126e1856ef544ad4d4d2a43dadfe0bc272a2f0bfe81c8c18c77010518594126c"
     },
     "en-Tashigi.json": {
       "locale": "en",
