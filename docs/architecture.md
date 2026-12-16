@@ -671,6 +671,13 @@ Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
 inventory is
 `docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
 
+Its Riverlands and Iron Islands group (#1959) files no new record: no quoted
+line read names the show's septon Ray or the books' Hoster Blackwood. It steps
+Theon, Yara, Jaime, Bronn, Brienne, Brynden Tully, Walder Frey and Sandor
+Clegane in the show, and in the books Jaime and Brienne through Jaime's one
+chapter (320) and the report of Cersei I (326). Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-riverlands-and-iron-islands.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1091,7 +1098,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Chronicle stories      | 2485, for 304 characters                                                                |
 | Dated timelines        | 1575                                                                                    |
 | Affiliation steps      | 383                                                                                     |
-| Status steps           | 610                                                                                     |
+| Status steps           | 612                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

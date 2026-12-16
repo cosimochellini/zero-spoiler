@@ -2199,6 +2199,32 @@ export const season2: ThronesSaga = {
             en: 'Sworn sword of Sansa Stark, sent to Riverrun',
           },
         },
+        // Stage 6 (#1959), the show's alone: Brynden Tully refuses her, and she
+        // leaves Riverrun by boat with Podrick as it yields, in "No One"
+        // (episode 58; Game of Thrones Wiki, the episode). No chapter tells it,
+        // so 344 orders it.
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark, ripartita da Delta delle Acque senza i Tully',
+            en: 'Sworn sword of Sansa Stark, leaving Riverrun without the Tullys',
+          },
+        },
+        // Stage 6 (#1959), the books' alone: she comes to Jaime at Pennytree
+        // and says she has found Sansa, in Jaime I of A Dance with Dragons
+        // (chapter 320; A Wiki of Ice and Fire, Chapter 48). The text gives it
+        // as her word. "No One" (58), which lists the chapter, only orders it.
+        {
+          episode: 58,
+          chapter: 320,
+          source: 'chapter',
+          value: {
+            it: 'Arrivata da Jaime Lannister, dice di aver trovato Sansa Stark',
+            en: 'Come to Jaime Lannister, saying she has found Sansa Stark',
+          },
+        },
       ],
       log: {
         it: 'Vince il torneo di re Renly battendo Loras Tyrell, e come ricompensa chiede un posto nella sua guardia.',
@@ -2232,6 +2258,9 @@ export const season2: ThronesSaga = {
         // Ice and Fire, Chapter 42). "No One" (58), which lists the chapter,
         // only orders it.
         { episode: 58, chapter: 268, source: 'chapter', value: 'captured' },
+        // Stage 6 (#1959), the books' alone: she rides to Jaime at Pennytree,
+        // with her role at chapter 320.
+        { episode: 58, chapter: 320, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -2854,6 +2883,31 @@ export const season2: ThronesSaga = {
           value: {
             it: 'Capitana degli uomini di ferro, prigioniera di Stannis Baratheon',
             en: 'Ironborn captain, Stannis Baratheon’s captive',
+          },
+        },
+        // Stage 6 (#1959), the show's alone: after Balon's death she means to
+        // rule, and Aeron tells her the kingsmoot chooses, in "Home" (episode
+        // 52); she loses it to Euron and flees with Theon and much of the Iron
+        // Fleet in "The Door" (55) (Game of Thrones Wiki, the two episodes).
+        // The Prophet (227) and The Wayward Bride (298), which the episodes
+        // list, only order them. These are the show side of her books steps at
+        // 237 to 255.
+        {
+          episode: 52,
+          chapter: 227,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, decisa a succedere al padre',
+            en: 'Ironborn captain, set on succeeding her father',
+          },
+        },
+        {
+          episode: 55,
+          chapter: 298,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, fuggita con gran parte della Flotta di Ferro',
+            en: 'Ironborn captain, fled with much of the Iron Fleet',
           },
         },
       ],

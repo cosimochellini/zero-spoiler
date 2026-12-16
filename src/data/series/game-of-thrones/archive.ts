@@ -206,6 +206,13 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // and the leader of the dead who comes for him.
     'bran-stark',
     'night-king',
+    // The Riverlands and the Iron Islands (#1959): the commander sent to
+    // retake Riverrun, the uncle who holds it, the daughter who claims her
+    // father's throne, and the brother who claims it against her.
+    'jaime-lannister',
+    'brynden-tully',
+    'asha-greyjoy',
+    'euron-greyjoy',
   ],
 }
 

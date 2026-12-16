@@ -88,7 +88,11 @@
       "season-6:lyanna-mormont": "#1944",
       "season-6:barbrey-dustin": "#1944",
       "season-6:bran-stark": "#1944",
-      "season-6:night-king": "#1944"
+      "season-6:night-king": "#1944",
+      "season-6:jaime-lannister": "#1944",
+      "season-6:brynden-tully": "#1944",
+      "season-6:asha-greyjoy": "#1944",
+      "season-6:euron-greyjoy": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
