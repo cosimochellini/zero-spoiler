@@ -1667,6 +1667,7 @@ const REDRAWN = [
   { id: 'palm-siberia', unit: 'episode', gate: 123, change: 'reborn' },
   { id: 'palm-siberia', unit: 'episode', gate: 124, change: 'Black Widow' },
   { id: 'palm-siberia', unit: 'chapter', gate: 293, change: 'Black Widow' },
+  { id: 'knov', unit: 'chapter', gate: 202, change: 'portal' },
   { id: 'morel-mackernasey', unit: 'chapter', gate: 202, change: 'rabbits' },
   { id: 'knuckle-bine', unit: 'episode', gate: 90, change: 'A.P.R.' },
   { id: 'knuckle-bine', unit: 'chapter', gate: 210, change: 'A.P.R.' },
@@ -1716,16 +1717,6 @@ describe('the first Chimera Ant redraw stages (#1326)', () => {
     expect(drawnAt('palm-siberia', at('chapter', 293), locale)).toStrictEqual(
       drawnAt('palm-siberia', at('episode', 124), locale),
     )
-    // Episode 86, Morel's own, shows his smoke rabbits; the manga waits
-    // for chapter 202.
-    expect(
-      drawnAt('morel-mackernasey', at('episode', 86), locale),
-    ).toStrictEqual(drawnAt('morel-mackernasey', at('chapter', 202), locale))
-    expect(
-      drawnAt('morel-mackernasey', at('episode', 86), locale),
-    ).not.toStrictEqual(
-      drawnAt('morel-mackernasey', at('chapter', 201), locale),
-    )
     // Gyro's coat is the manga's alone.
     expect(drawnAt('gyro', at('episode', 148), locale)).toStrictEqual(
       drawnAt('gyro', at('episode', 78), locale),
@@ -1738,21 +1729,51 @@ describe('the first Chimera Ant redraw stages (#1326)', () => {
   })
 })
 
-describe('Morel’s smoke rabbits (#2148)', () => {
-  it('files them at their pair in each medium', () => {
-    // Chapter 202 (pages 2-10) shows them, and episode 86 adapts it: one
-    // stage the anime tells at Morel's own episode, one the manga tells.
-    expect(
-      REDRAWINGS['morel-mackernasey']?.map(({ chapter, episode, source }) => ({
-        chapter,
-        episode,
-        source,
-      })),
-    ).toStrictEqual([
-      { episode: 86, chapter: 202, source: 'episode' },
-      { episode: 86, chapter: 202, source: 'chapter' },
-    ])
-  })
+// The Nen #2148 and #2152 take out of two first drawings, each found by
+// its literal path: one of the rabbits Morel's smoke forms, and the edge of
+// Knov's portal. Chapter 202 (pages 2-10) shows both, and episode 86, each
+// record's own, adapts it; the manga opens Morel at 199 and Knov at 200.
+const RABBIT =
+  'M-9 0 Q-13 -10 -4 -13 Q2 -18 6 -14 Q9 -10 4 -8 Q3 -3 6 0 Z M1 -16 L-2 -27 Q0 -29 3 -17 M3 -16 L6 -26 Q8 -26 6 -15'
+const PORTAL_EDGE = 'M80 168 a36 10 0 1 0 72 0 a36 10 0 1 0 -72 0'
+const NEN_SHOWN = [
+  { id: 'morel-mackernasey', d: RABBIT, count: 2, before: [199, 200, 201] },
+  { id: 'knov', d: PORTAL_EDGE, count: 1, before: [200, 201] },
+] as const
+
+describe('Nen shown in chapter 202, not before (#2148, #2152)', () => {
+  it.each(NEN_SHOWN)(
+    'files $id’s stages at 86/202 in each medium',
+    ({ id }) => {
+      expect(
+        REDRAWINGS[id]?.map(({ chapter, episode, source }) => ({
+          chapter,
+          episode,
+          source,
+        })),
+      ).toStrictEqual([
+        { episode: 86, chapter: 202, source: 'episode' },
+        { episode: 86, chapter: 202, source: 'chapter' },
+      ])
+    },
+  )
+
+  it.each(NEN_SHOWN)(
+    'draws $id’s Nen from episode 86 and chapter 202 only',
+    ({ id, d, count, before }) => {
+      for (const locale of LOCALES) {
+        const marks = (bookmark: Bookmark): number | undefined =>
+          drawnAt(id, bookmark, locale)?.filter((stroke) => stroke.d === d)
+            .length
+
+        for (const chapter of before) {
+          expect(marks(at('chapter', chapter))).toBe(0)
+        }
+        expect(marks(at('chapter', 202))).toBe(count)
+        expect(marks(at('episode', 86))).toBe(count)
+      }
+    },
+  )
 })
 
 describe('Chimera Ant captives', () => {
