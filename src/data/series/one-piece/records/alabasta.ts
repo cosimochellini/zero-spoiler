@@ -1095,9 +1095,10 @@ export const alabasta: OnePieceSaga = {
         // Episode 73 adapts chapter 120, where Mr. 3 locks his feet in wax and
         // pins him to the ground (#2144).
         { episode: 73, chapter: 120, value: 'captured' },
-        // Episode 76 adapts chapter 126, where he has pulled free of the wax
-        // swords through his hands and feet.
-        { episode: 76, chapter: 126, value: 'alive' },
+        // Chapter 126 shows him free of the wax swords through his hands and
+        // feet. No summary of episode 76 shows him free; episode 77 opens on
+        // him mourning Dorry, so the anime frees him there (#2144).
+        { episode: 77, chapter: 126, value: 'alive' },
       ],
       affiliation: [
         {

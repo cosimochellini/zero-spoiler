@@ -2072,6 +2072,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2054053",
       "contentSha256": "2ac5dfa0dd8df03361ebfbebb09ba2b8757388bc4ee7712e73303cdfaa251396"
     },
+    "en-Chapter_121.json": {
+      "locale": "en",
+      "title": "Chapter 121",
+      "revision": 2102259,
+      "revisionDate": "2026-02-15T00:58:29Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_121",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2102259",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2102259",
+      "contentSha256": "fbdf51e92ee7be5c5c074c86e15e360b313602e2bf2613ec314db35f2a61c053"
+    },
     "en-Chapter_122.json": {
       "locale": "en",
       "title": "Chapter 122",
@@ -10792,6 +10802,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2098034",
       "contentSha256": "026599b450a04ecdd6292749f358e284348cecdef439e1874e7c56d7775b1de4"
     },
+    "en-Episode_73.json": {
+      "locale": "en",
+      "title": "Episode 73",
+      "revision": 2046260,
+      "revisionDate": "2025-01-25T00:44:46Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_73",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2046260",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2046260",
+      "contentSha256": "6e6ea69a5398d2b4b48ffeb14d643dc73a85cfd93ec45e2fb49ea8029d65caec"
+    },
     "en-Episode_730.r2021384.json": {
       "title": "Episode 730",
       "revision": 2021384,
@@ -13742,6 +13762,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2121701",
       "contentSha256": "1e0cd7df0851a58b369fa9acb289352957cee5d63c347785be7e0c21b3eb8007"
     },
+    "en-Little_Garden_Arc.json": {
+      "locale": "en",
+      "title": "Little Garden Arc",
+      "revision": 2136323,
+      "revisionDate": "2026-10-24T10:33:01Z",
+      "url": "https://onepiece.fandom.com/wiki/Little_Garden_Arc",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2136323",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2136323",
+      "contentSha256": "fb18f20f7b3be324a2794ce12aa7010bf815d1d932be3a2c74b70d078c365623"
+    },
     "en-Little_Oars_Jr..r2125783.json": {
       "title": "Little Oars Jr.",
       "revision": 2125783,
@@ -14581,6 +14611,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2135942",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135942",
       "contentSha256": "8b310d050130e1dbf93852d89430847f492bdaf8b5d32c792b2aeceb8c1593c2"
+    },
+    "en-Roronoa_Zoro/History.json": {
+      "locale": "en",
+      "title": "Roronoa Zoro/History",
+      "revision": 2120880,
+      "revisionDate": "2026-06-10T03:22:36Z",
+      "url": "https://onepiece.fandom.com/wiki/Roronoa_Zoro/History",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2120880",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2120880",
+      "contentSha256": "fb3bed80e998d9493194bbf811507230acb1a78b77365056b9d98344b8f5eecc"
     },
     "en-Rosward_Charlos.r2131374.json": {
       "title": "Rosward Charlos",
