@@ -21,6 +21,10 @@ export const THRONES_STAGE_6_TITLES = {
   // #1951, beyond the Wall: the Italian dub's name, Italian Wikipedia's
   // page of its own.
   'night-king': 'Re della Notte',
+  // #1957, Tyrion's road and the Golden Company.
+  'harry-strickland': characters('Harry Strickland'),
+  'moqorro': characters('Moqorro'),
+  'yezzan-zo-qaggaz': characters('Yezzan zo Qaggaz'),
 }
 
 /**
@@ -52,4 +56,15 @@ export const THRONES_STAGE_6_KEPT = {
   'wolkan': 'Wolkan',
   'harald-karstark': 'Harald Karstark',
   'wylla-manderly': 'Wylla Manderly',
+  // #1957, Tyrion's road. No Italian Wikipedia section of their own: Griff,
+  // Griff il Giovane, Haldon and Ben Plumm are written so on its Tyrion
+  // Lannister and Jorah Mormont pages; Duck, Lemore and the widow stay
+  // unchecked against the Mondadori edition.
+  'griff': 'Griff',
+  'young-griff': 'Griff il Giovane',
+  'haldon': 'Haldon',
+  'duck': 'Duck',
+  'lemore': 'Lemore',
+  'widow-of-the-waterfront': 'Vedova del porto',
+  'ben-plumm': 'Ben Plumm',
 }

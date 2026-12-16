@@ -671,6 +671,14 @@ Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
 inventory is
 `docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
 
+Its group on Tyrion's road (#1957) files ten records, all the books' alone:
+Griff, Haldon and Duck (280), Lemore (294), Young Griff (296), the widow of the
+waterfront (299), Moqorro (305), Yezzan zo Qaggaz (319), Ben Plumm (329) and
+Harry Strickland (333). Their drawings wait for #1958. A person the books first
+show under another name keeps that name and id; who it is comes as a dated step.
+It steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1083,15 +1091,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 457                                                                                     |
-| Characters             | 320                                                                                     |
+| Records                | 467                                                                                     |
+| Characters             | 330                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 463, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 473, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1575                                                                                    |
-| Affiliation steps      | 383                                                                                     |
-| Status steps           | 610                                                                                     |
+| Dated timelines        | 1602                                                                                    |
+| Affiliation steps      | 398                                                                                     |
+| Status steps           | 625                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

@@ -62,7 +62,17 @@
       "barbrey-dustin": "#1944",
       "lyanna-mormont": "#1944",
       "wylla-manderly": "#1944",
-      "night-king": "#1944"
+      "night-king": "#1944",
+      "griff": "#1944",
+      "haldon": "#1944",
+      "duck": "#1944",
+      "lemore": "#1944",
+      "young-griff": "#1944",
+      "widow-of-the-waterfront": "#1944",
+      "moqorro": "#1944",
+      "yezzan-zo-qaggaz": "#1944",
+      "ben-plumm": "#1944",
+      "harry-strickland": "#1944"
     },
     "deathDrawing": {
       "high-sparrow": "#1946",
@@ -71,7 +81,8 @@
       "patrek-of-kings-mountain": "#1948",
       "walda-frey": "#1950",
       "harald-karstark": "#1950",
-      "three-eyed-crow": "#1952"
+      "three-eyed-crow": "#1952",
+      "yezzan-zo-qaggaz": "#1958"
     },
     "leadsNamed": {
       "season-6:cersei-lannister": "#1944",
@@ -88,7 +99,9 @@
       "season-6:lyanna-mormont": "#1944",
       "season-6:barbrey-dustin": "#1944",
       "season-6:bran-stark": "#1944",
-      "season-6:night-king": "#1944"
+      "season-6:night-king": "#1944",
+      "season-6:griff": "#1944",
+      "season-6:young-griff": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",

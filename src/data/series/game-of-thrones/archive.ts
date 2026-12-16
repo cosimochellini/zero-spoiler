@@ -206,6 +206,10 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // and the leader of the dead who comes for him.
     'bran-stark',
     'night-king',
+    // Tyrion's road (#1957), the books' alone: the captain of the party that
+    // takes him down the Rhoyne, and the young man in that party's charge.
+    'griff',
+    'young-griff',
   ],
 }
 
