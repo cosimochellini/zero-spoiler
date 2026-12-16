@@ -164,7 +164,7 @@ const STEPS: (Text & {
   {
     id: 'brienne-of-tarth',
     en: 'Come to Jaime Lannister, saying she has found Sansa Stark',
-    it: 'Arrivata da Jaime Lannister, dice di aver trovato Sansa Stark',
+    it: 'Ha raggiunto Jaime Lannister e dice di aver trovato Sansa Stark',
     episode: 58,
     chapter: 320,
     source: 'chapter',
@@ -316,6 +316,23 @@ const SWEEP: { id: string; roles: [number, string][]; unit: Unit }[] = [
       [58, 'Lord of the Crossing, with Riverrun back in Frey hands'],
     ],
   },
+  {
+    id: 'bronn',
+    unit: 'episode',
+    roles: [
+      [51, 'Knight on Jaime’s mission to Dorne'],
+      [57, 'Knight riding with Jaime and the Lannister army'],
+    ],
+  },
+  {
+    id: 'sandor-clegane',
+    unit: 'episode',
+    roles: [
+      [51, 'Deserter from the Kingsguard'],
+      [57, 'Survivor of the massacre of the community that took him in'],
+      [58, 'Asked to join the Brotherhood Without Banners'],
+    ],
+  },
 ]
 
 function at(unit: Unit, count: number): Bookmark {
@@ -465,6 +482,18 @@ describe('every card through the stage', () => {
       const role = archive.latestOf(reader(unit, count), character(id), 'role')
 
       expect(role, `${unit} ${String(count)}`).toMatchObject({ en: now })
+    }
+  })
+
+  // Statuses filed by earlier stages, on which the steps here rest.
+  it.each([
+    { id: 'sandor-clegane', pin: 57, before: 'presumed-dead', value: 'alive' },
+    { id: 'brynden-tully', pin: 58, before: 'alive', value: 'deceased' },
+  ])('$id turns $value at episode $pin, with the role', (row) => {
+    expect(statusOf(row.id, reader('episode', row.pin - 1))).toBe(row.before)
+
+    for (let count = row.pin; count <= EDGE.episode; count += 1) {
+      expect(statusOf(row.id, reader('episode', count))).toBe(row.value)
     }
   })
 

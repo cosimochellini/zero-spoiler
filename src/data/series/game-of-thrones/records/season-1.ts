@@ -5924,9 +5924,10 @@ export const season1: ThronesSaga = {
         // Brynden Tully has retaken Riverrun in "The Door" (episode 55), and
         // Walder hears of the loss in "Blood of My Blood" (56); Edmure yields
         // the castle to the Lannisters and the Freys in "No One" (58) (Game of
-        // Thrones Wiki, the three episodes). No chapter tells the first, so 344
-        // orders it; Jaime VII (270), which episode 58 lists, orders the
-        // second.
+        // Thrones Wiki, the three episodes). The chapter "The Door" lists for
+        // the talk, Sansa I of A Feast for Crows (236), tells of a siege, not
+        // of a castle retaken, so 344 orders the first; Jaime VII (270), which
+        // episode 58 lists, orders the second.
         {
           episode: 55,
           chapter: 344,
@@ -9241,7 +9242,9 @@ export const season1: ThronesSaga = {
         },
         // Stage 6 (#1959), the show's alone: Petyr Baelish tells Sansa that he
         // has retaken Riverrun, in "The Door" (episode 55; Game of Thrones
-        // Wiki, the episode). In the books he never lost it, so 344 orders it.
+        // Wiki, the episode). In the books he never lost it, and the chapter
+        // the episode lists for the talk, Sansa I of A Feast for Crows (236),
+        // tells only of the siege, so 344 orders it.
         {
           episode: 55,
           chapter: 344,

@@ -2221,7 +2221,7 @@ export const season2: ThronesSaga = {
           chapter: 320,
           source: 'chapter',
           value: {
-            it: 'Arrivata da Jaime Lannister, dice di aver trovato Sansa Stark',
+            it: 'Ha raggiunto Jaime Lannister e dice di aver trovato Sansa Stark',
             en: 'Come to Jaime Lannister, saying she has found Sansa Stark',
           },
         },

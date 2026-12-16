@@ -21,9 +21,11 @@ chapter, at Raventree Hall and Pennytree.
   "Blood of My Blood" (56), "The Broken Man" (57), "No One" (58) and "The Winds
   of Winter" (60).
 - **Order.** A show-only step takes the chapter its episode's "In the books"
-  list gives for the scene, else 344. A book-only step takes the first season-6
-  episode that lists its chapter: 58 for Jaime I, 56 for Cersei I. The other
-  number only orders it.
+  list gives for the scene, else 344. "The Door" lists _A Feast for Crows_ Sansa
+  I (236) for Petyr Baelish's news of Riverrun, but that chapter tells of the
+  siege, not of the castle retaken, so the two steps that rest on it sit at 344.
+  A book-only step takes the first season-6 episode that lists its chapter: 58
+  for Jaime I, 56 for Cersei I. The other number only orders it.
 - **Not viewed.** Neither the episodes nor the books were viewed. Show facts
   come from the Game of Thrones Wiki's season-6 episode pages and character
   pages. Book facts come from A Wiki of Ice and Fire's cached Dance chapter
@@ -74,7 +76,7 @@ so the row does not give away his return before episode 57.
 ## Left to the check child (#1990)
 
 It owns section 8 of `game-of-thrones-stage-6-waiting.md`. None of its pins is
-written here.
+written here, but the show side of four of its rows is: don't write it twice.
 
 - Euron's show crown. "The Door" (55) crowns him in the episode of his show
   gate, where a second step cannot sit; `season-5` role[1] waits for it. Until
@@ -84,7 +86,9 @@ written here.
   drawing stage, story and relationship card of the group.
 - `asha-greyjoy` role[2] and role[3] (55 / 245 and 55 / 255): their show side is
   written here, at 52 and 55, because Meereen's inventory (#1955) leaves Yara to
-  this group up to 56. Don't write it twice.
+  this group up to 56.
+- `brynden-tully` role[2] and `jaime-lannister` role[3] (both 58 / 270): their
+  show side is the roles written here at 58 / 264 and 58 / 270.
 
 ## Checked, not stepped
 
