@@ -65,7 +65,7 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'character.chronicleLede':
     'Le sue vicende fino al tuo segnalibro, dalla più recente. Ogni parte inizia dall’episodio o dal capitolo in cui avviene.',
   'credits.coverage':
-    'Nessuna voce del Trono di Spade ha ancora una verifica documentata delle fonti, quindi qui sotto non ne compare nessuna. I numeri di capitolo sono confrontati con A Wiki of Ice and Fire, quelli di episodio con la Game of Thrones Wiki, i nomi italiani con Wikipedia in italiano.',
+    'Per il Trono di Spade non è ancora stata accreditata nessuna verifica delle fonti: finché qualcuno non le verificherà, nessuno dei riferimenti qui sotto lo riguarda. I numeri di capitolo sono confrontati con A Wiki of Ice and Fire, quelli di episodio con la Game of Thrones Wiki, i nomi italiani con Wikipedia in italiano.',
   'credits.otherTerms':
     'I fatti e le citazioni presi da una fonte non autorizzano a copiarne testi, immagini o un’intera raccolta. I titoli ufficiali e il materiale del Trono di Spade non vengono offerti come contenuti di proprietà del progetto.',
   'credits.source.wiki-en':

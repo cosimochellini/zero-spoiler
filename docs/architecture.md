@@ -925,7 +925,8 @@ point, not its neighbours in the story (`placeMapStretch.ts`); a sea place is
 framed alone. With no route there are no stops to count, so the maps number
 places in the series' own words: `useChartWords` on the places page (the stop
 labels, the peek, the map's label and the count under it), `useBandWords` on a
-place's page. One Piece keeps the shared "Stop N of M".
+place's page. Each series' copy words the number as `place.order`: One Piece's
+"Stop N of M", "Place N of M" for Hunter x Hunter and Game of Thrones (#2076).
 
 **Region pages.** A world may set two flags (`mapWorld.ts`); only Game of
 Thrones' sets them (owner, #1921). `placeNames: 'region-only'` writes no place's

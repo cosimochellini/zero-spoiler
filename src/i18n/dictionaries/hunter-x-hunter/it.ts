@@ -130,13 +130,14 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'places.arc': 'Saga',
   'places.saga': 'Saga',
   'chart.seeSaga': 'La tua saga',
+  'place.order': 'Luogo {index} di {total}',
   'characters.count':
     '{count} personaggi, nell’ordine in cui compaiono nell’anime. Quelli nella nebbia non compaiono nei risultati della ricerca.',
   'characters.featuredLede': 'I personaggi chiave della storia.',
   'character.chronicleLede':
     'Le sue vicende fino al tuo segnalibro, dalla più recente. Ogni parte inizia dall’episodio in cui avviene.',
   'credits.coverage':
-    'Nessuna voce di Hunter x Hunter ha ancora una verifica documentata delle fonti, quindi qui sotto non ne compare nessuna. I numeri di episodio e di capitolo sono confrontati con la Hunter x Hunter Wiki inglese, i nomi italiani con Wikipedia in italiano.',
+    'Per Hunter x Hunter non è ancora stata accreditata nessuna verifica delle fonti: finché qualcuno non le verificherà, nessuno dei riferimenti qui sotto lo riguarda. I numeri di episodio e di capitolo sono confrontati con la Hunter x Hunter Wiki inglese, i nomi italiani con Wikipedia in italiano.',
   'credits.otherTerms':
     'I fatti e le citazioni presi da una fonte non autorizzano a copiarne testi, immagini o un’intera raccolta. I titoli ufficiali e il materiale di Hunter x Hunter non vengono offerti come contenuti di proprietà del progetto.',
   'credits.source.wiki-en':

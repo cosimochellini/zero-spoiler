@@ -11,7 +11,7 @@ import { SERVER_MANIFEST } from './archive-server-gate.mjs'
 import { isMain } from './is-main.mjs'
 
 /** @typedef {{ value: string, open: boolean }} Bookmark */
-/** @typedef {{ id: string, label: string, bookmarks: Bookmark[] }} Row */
+/** @typedef {{ id: string, series: string, label: string, bookmarks: Bookmark[] }} Row */
 /** @typedef {{ label: string, image: string | null }} Cell */
 /** @typedef {import('puppeteer-core').Browser} Browser */
 /** @typedef {import('puppeteer-core').Page} Page */
@@ -22,18 +22,29 @@ const TIMEOUT = 30_000
 
 /**
  * Resolve every id before starting Chrome or preview, using the site's gates.
+ * Every series files its redrawings in the same shape, so `--series <slug>`
+ * picks the archive; One Piece when it is left out.
  * @param {string[]} args CLI arguments.
  * @returns {Promise<Row[]>} One row for each redrawing, in archive order.
  */
 export async function shotRows(args) {
-  const { positionals } = parseArgs({ args, allowPositionals: true })
+  const { positionals, values } = parseArgs({
+    args,
+    allowPositionals: true,
+    options: { series: { type: 'string', default: 'one-piece' } },
+  })
   if (positionals.length === 0) {
-    throw new Error('Usage: npm run art:shots -- <id> [<id>…]')
+    throw new Error(
+      'Usage: npm run art:shots -- [--series <slug>] <id> [<id>…]',
+    )
   }
-  const { getEntity } = await importArchive('data/series/one-piece/entities.ts')
-  const { datedOf } = await importArchive('data/series/one-piece/dated.ts')
+  const { SERIES, filedArchiveOf } = await importArchive('data/series/index.ts')
+  if (SERIES.every(({ slug }) => slug !== values.series)) {
+    const known = SERIES.map(({ slug }) => slug).join(', ')
+    throw new Error(`--series ${values.series} is not one of ${known}`)
+  }
+  const { datedOf, getEntity, series } = await filedArchiveOf(values.series)
   const { parseBookmark } = await importArchive('lib/progress/episode.ts')
-  const { ONE_PIECE_BOOKMARK } = await importArchive('lib/progress/series.ts')
   const { reveal } = await importArchive('data/reveal.ts')
   return positionals.flatMap((id) => {
     const entity = getEntity(id)
@@ -46,7 +57,13 @@ export async function shotRows(args) {
     }
     return stages.map(({ episode, chapter, gate }) => ({
       id,
-      label: `${id} · ep ${episode} / c${gate.revealedAtChapter}${chapter === undefined ? ' (derived)' : ''}`,
+      series: series.slug,
+      label: [
+        `${id} · ep ${episode} / c${gate.revealedAtChapter}`,
+        chapter === undefined ? ' (derived)' : '',
+        // A stage one medium tells alone keeps the old drawing in the other.
+        gate.source === undefined ? '' : ` (${gate.source} only)`,
+      ].join(''),
       bookmarks: [
         String(episode - 1),
         String(episode),
@@ -54,10 +71,7 @@ export async function shotRows(args) {
         `c${gate.revealedAtChapter}`,
       ].map((value) => ({
         value,
-        open: reveal(
-          parseBookmark(value, ONE_PIECE_BOOKMARK),
-          ONE_PIECE_BOOKMARK,
-        ).sees(entity),
+        open: reveal(parseBookmark(value, series), series).sees(entity),
       })),
     }))
   })
@@ -158,7 +172,7 @@ export function scrollUntilMounted(target) {
 export async function captureBookmark(browser, origin, row, bookmark) {
   await using context = await browser.createBrowserContext()
   await context.setCookie({
-    name: 'zs_one-piece',
+    name: `zs_${row.series}`,
     value: bookmark.value,
     url: origin,
     path: '/',
@@ -168,9 +182,9 @@ export async function captureBookmark(browser, origin, row, bookmark) {
   await page.emulateMediaFeatures([
     { name: 'prefers-reduced-motion', value: 'reduce' },
   ])
-  await navigate(page, `${origin}/one-piece/en/characters/${row.id}`)
+  await navigate(page, `${origin}/${row.series}/en/characters/${row.id}`)
   const crest = bookmark.open ? await drawingShot(page, `main ${ART}`) : null
-  await navigate(page, `${origin}/one-piece/en/characters`)
+  await navigate(page, `${origin}/${row.series}/en/characters`)
   // Featured characters also have crest links; only a tile's SVG is a direct child of its frame.
   const tile =
     bookmark.open ?
@@ -289,7 +303,7 @@ export async function artShots(args) {
     logLevel: 'error',
     preview: { host: '127.0.0.1', port: 0, open: false },
   })
-  return runCapture(server, executablePath, rows, args)
+  return runCapture(server, executablePath, rows)
 }
 
 /**
@@ -297,10 +311,9 @@ export async function artShots(args) {
  * @param {import('vite').PreviewServer} server Owned preview server.
  * @param {string} executablePath Installed Chrome.
  * @param {Row[]} rows Stages.
- * @param {string[]} ids Validated ids for the filename.
  * @returns {Promise<string>} Output file.
  */
-async function runCapture(server, executablePath, rows, ids) {
+async function runCapture(server, executablePath, rows) {
   const controller = new AbortController()
   const stop = () => {
     controller.abort()
@@ -318,7 +331,7 @@ async function runCapture(server, executablePath, rows, ids) {
       handleSIGINT: false,
       handleSIGTERM: false,
     })
-    return await saveShots(browser, server, rows, ids)
+    return await saveShots(browser, server, rows)
   } finally {
     process.removeListener('SIGINT', stop)
     process.removeListener('SIGTERM', stop)
@@ -330,17 +343,17 @@ async function runCapture(server, executablePath, rows, ids) {
  * Write evidence from a preview that has bound an actual ephemeral port.
  * @param {Browser} browser Chrome.
  * @param {import('vite').PreviewServer} server Preview.
- * @param {Row[]} rows Stages.
- * @param {string[]} ids Validated ids.
+ * @param {Row[]} rows Stages, whose ids name the file.
  * @returns {Promise<string>} Output file.
  */
-async function saveShots(browser, server, rows, ids) {
+async function saveShots(browser, server, rows) {
   const address = server.httpServer.address()
   if (address === null || typeof address === 'string') {
     throw new Error('Preview did not bind a TCP port')
   }
   const directory = path.join(ROOT, '.gate', 'shots')
   mkdirSync(directory, { recursive: true })
+  const ids = [...new Set(rows.map(({ id }) => id))]
   const file = path.join(directory, `${ids.join('+')}.png`)
   await captureRows(browser, `http://127.0.0.1:${address.port}`, rows, file)
   return file

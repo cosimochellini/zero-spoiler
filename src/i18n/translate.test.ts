@@ -163,6 +163,7 @@ const COMMON = new Set<string>([
   'onboarding.lede',
   'onboarding.places',
   'onboarding.tailTitle',
+  'place.order',
   'places.allSagas',
   'places.arc',
   'places.count',

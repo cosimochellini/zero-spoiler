@@ -139,9 +139,15 @@ itself here:
   research: the main checkout's `.gate/firecrawl/` cache, then these two
   wikis' APIs, then the Firecrawl tool. A Wiki of Ice and Fire refuses
   scripted requests.
-- `wiki:pairs`, `archive:table` and `art:shots` read One Piece only. Check
-  every pair by hand against both wikis and the owner's own copies of the
-  books and the show, or mark it "not viewed" in the PR.
+- `wiki:pairs` and `archive:table` read One Piece only. Check every pair by
+  hand against both wikis and the owner's own copies of the books and the
+  show, or mark it "not viewed" in the PR.
+- For a character's redrawings, run `npm run build`, then
+  `npm run art:shots -- --series game-of-thrones <id> [<id>…]` and read the
+  grid as `one-piece.md` describes. Its chapter cells are absolute chapters,
+  as the site files them. A stage one medium tells alone is labelled
+  "(chapter only)" or "(episode only)": the other medium's cells keep the
+  drawing before it.
 
 ## World map
 

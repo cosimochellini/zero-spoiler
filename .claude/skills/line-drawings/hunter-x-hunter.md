@@ -79,8 +79,12 @@ anime viewer who has finished never sees it.
 - The Hunter x Hunter Wiki API (`https://hunterxhunter.fandom.com/api.php`):
   `|manga debut` and `|anime debut` (the `Episode N (2011)` entry) give a
   record's pair, the `Chapter N` and `Episode N (2011)` pages its scene.
-- `wiki:pairs`, `archive:table` and `art:shots` read One Piece only. Check each
-  stage's episode and chapter pair by hand against the wiki and the series'
-  chapter table, and say so in the PR; never report "no changes" from One
-  Piece's dump. `src/data/archive.test.ts` holds the pin within the record's
-  chapter and the dial.
+- `wiki:pairs` and `archive:table` read One Piece only. Check each stage's
+  episode and chapter pair by hand against the wiki and the series' chapter
+  table, and say so in the PR; never report "no changes" from One Piece's
+  dump. `src/data/archive.test.ts` holds the pin within the record's chapter
+  and the dial.
+- For a character's redrawings, run `npm run build`, then
+  `npm run art:shots -- --series hunter-x-hunter <id> [<id>…]` and read the
+  grid as `one-piece.md` describes. A stage only the manga tells is labelled
+  "(chapter only)": its episode cells keep the drawing before it.

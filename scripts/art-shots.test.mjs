@@ -28,7 +28,12 @@ vi.mock('puppeteer-core', () => ({ launch: vi.fn() }))
 vi.mock('vite', () => ({ preview: vi.fn() }))
 
 const origin = 'http://127.0.0.1:4321'
-const row = { id: 'karoo', label: 'karoo stage', bookmarks: [] }
+const row = {
+  id: 'karoo',
+  series: 'one-piece',
+  label: 'karoo stage',
+  bookmarks: [],
+}
 // The file gate:archive reads after every build: checking it keeps art:shots off a stale path.
 const built = path.join(ROOT, SERVER_MANIFEST)
 
@@ -122,8 +127,38 @@ describe('stage planning from the real archive', () => {
     ])
   })
 
+  // Every series files its redrawings in the same shape (#2076).
+  it('plans another series’ stages, its medium-only ones marked', async () => {
+    const kite = await shotRows(['--series', 'hunter-x-hunter', 'kite'])
+    const thrones = await shotRows([
+      '--series',
+      'game-of-thrones',
+      'bran-stark',
+    ])
+
+    expect(
+      [...kite, ...thrones].map(({ series, label }) => ({ series, label })),
+    ).toEqual([
+      { series: 'hunter-x-hunter', label: 'kite · ep 82 / c193' },
+      { series: 'hunter-x-hunter', label: 'kite · ep 85 / c199' },
+      { series: 'hunter-x-hunter', label: 'kite · ep 136 / c316' },
+      {
+        series: 'game-of-thrones',
+        label: 'bran-stark · ep 56 / c344 (episode only)',
+      },
+    ])
+    expect(thrones[0].bookmarks.map(({ value }) => value)).toEqual([
+      '55',
+      '56',
+      'c343',
+      'c344',
+    ])
+  })
+
   it.each([
     { args: [], message: /Usage:/u },
+    { args: ['--series', 'naruto', 'karoo'], message: /--series naruto/u },
+    { args: ['--series', 'hunter-x-hunter', 'karoo'], message: /karoo/u },
     { args: ['--unknown'], message: /Unknown option/u },
     { args: ['not-a-record'], message: /Expected a character id/u },
     { args: ['going-merry'], message: /Expected a character id/u },
@@ -185,6 +220,25 @@ describe('bookmark capture', () => {
       { label: 'tile · 92', image: 'data:image/png;base64,png' },
     ])
     expect(context.close).toHaveBeenCalledOnce()
+  })
+
+  it('reads another series’ pages under its own cookie', async () => {
+    const { browser, context, page } = captureFixture()
+
+    await captureBookmark(
+      browser,
+      origin,
+      { ...row, id: 'kite', series: 'hunter-x-hunter' },
+      { value: '82', open: false },
+    )
+
+    expect(context.setCookie).toHaveBeenCalledWith(
+      expect.objectContaining({ name: 'zs_hunter-x-hunter', value: '82' }),
+    )
+    expect(page.goto.mock.calls.map(([url]) => url)).toEqual([
+      `${origin}/hunter-x-hunter/en/characters/kite`,
+      `${origin}/hunter-x-hunter/en/characters`,
+    ])
   })
 
   it('creates a fresh context for each bookmark and closes both', async () => {

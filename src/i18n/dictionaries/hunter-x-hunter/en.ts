@@ -132,13 +132,15 @@ export const hunterXHunterEn = {
   'places.arc': 'Arc',
   'places.saga': 'Saga',
   'chart.seeSaga': 'Your saga',
+  // A world with no route and no map has places, not stops (#2076).
+  'place.order': 'Place {index} of {total}',
   'characters.count':
     '{count} characters, in the order they appear in the anime. Characters under fog do not show up in search.',
   'characters.featuredLede': 'The key characters of the story.',
   'character.chronicleLede':
     'What happens to them up to your bookmark, latest first. Each part starts at the episode where it takes place.',
   'credits.coverage':
-    'No Hunter x Hunter entry has a documented source review yet, so none is listed below. Hunter x Hunter’s episode and chapter numbers are checked against the English Hunter x Hunter Wiki, and its Italian names against Italian Wikipedia.',
+    'No source review has been credited for Hunter x Hunter yet, so none of the references below are for it until someone reviews its sources. Hunter x Hunter’s episode and chapter numbers are checked against the English Hunter x Hunter Wiki, and its Italian names against Italian Wikipedia.',
   'credits.otherTerms':
     'Facts and citations taken from a source do not grant permission to copy its prose, images or an entire compilation. Official titles and Hunter x Hunter material are not offered as project-owned content.',
   'credits.source.wiki-en':

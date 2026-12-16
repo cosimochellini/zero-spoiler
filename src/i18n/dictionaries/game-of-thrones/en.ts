@@ -74,7 +74,7 @@ export const gameOfThronesEn = {
   'character.chronicleLede':
     'What happens to them up to your bookmark, latest first. Each part starts at the episode or chapter where it takes place.',
   'credits.coverage':
-    'No Game of Thrones entry has a documented source review yet, so none is listed below. Game of Thrones’ chapter numbers are checked against A Wiki of Ice and Fire, its episode numbers against the Game of Thrones Wiki, and its Italian names against Italian Wikipedia.',
+    'No source review has been credited for Game of Thrones yet, so none of the references below are for it until someone reviews its sources. Game of Thrones’ chapter numbers are checked against A Wiki of Ice and Fire, its episode numbers against the Game of Thrones Wiki, and its Italian names against Italian Wikipedia.',
   'credits.otherTerms':
     'Facts and citations taken from a source do not grant permission to copy its prose, images or an entire compilation. Official titles and Game of Thrones material are not offered as project-owned content.',
   'credits.source.wiki-en':
