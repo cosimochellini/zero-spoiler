@@ -124,8 +124,10 @@ export const chimeraAnt: HunterSaga = {
     },
     'neferpitou': {
       // Rammot feels the Royal Guard's aura in chapter 197, before chapter
-      // 198 names Neferpitou: pinned at the gate (#2095).
-      nen: [{ episode: 84, chapter: 198, value: 'unknown' }],
+      // 198 names Neferpitou: pinned at the gate. Its Water Divination leaf
+      // breaks apart and Peggy calls it a Specialist, chapter 198 and
+      // episode 84 (#2095).
+      nen: [{ episode: 84, chapter: 198, value: 'specialist' }],
       // An aura with a face forms as Neferpitou decides to fix Kite's
       // body, chapter 200 and episode 86.
       ability: [{ episode: 86, chapter: 200, value: ['doctor-blythe'] }],

@@ -304,10 +304,10 @@ included, because it does not open at the record's gate. The Heavens Arena cast
 is filed: Water Divination and Wing's lesson tell Gon's, Killua's, Zushi's,
 Wing's, Hisoka's, Gido's and Kastro's types at chapter 60 / episode 35; Sadaso
 and Riehlvelt stay "not yet known". Chimera Ant files its first chapters' cast
-in #2095, through chapter 222: Palm is told an Enhancer (chapter 200) and Shoot
-a Manipulator (chapter 212); Kite, Pokkle, Rammot, Neferpitou, Knov, Morel,
-Knuckle, Colt and Netero stay "not yet known". Later arcs' types are filed with
-their arcs.
+in #2095, through chapter 222: Water Divination tells Rammot's (Enhancer) and
+Neferpitou's (Specialist) at chapter 198, Palm is told an Enhancer (chapter 200)
+and Shoot a Manipulator (chapter 212); Kite, Pokkle, Knov, Morel, Knuckle, Colt
+and Netero stay "not yet known". Later arcs' types are filed with their arcs.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
 and Yorknew City at their own gates (#924), and those Chimera Ant first shows

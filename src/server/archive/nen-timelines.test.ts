@@ -33,8 +33,15 @@ const TIMELINES: Timeline[] = [
   ],
   ['killua', 'ability', [[81, 191, 'thunderbolt']]],
   ['gon-freecss', 'ability', [[82, 193, 'scissors']]],
-  ['rammot', 'nen', [[82, 194, 'unknown']]],
-  ['neferpitou', 'nen', [[84, 198, 'unknown']]],
+  [
+    'rammot',
+    'nen',
+    [
+      [82, 194, 'unknown'],
+      [84, 198, 'enhancer'],
+    ],
+  ],
+  ['neferpitou', 'nen', [[84, 198, 'specialist']]],
   ['neferpitou', 'ability', [[86, 200, 'doctor-blythe']]],
   ['palm-siberia', 'nen', [[86, 200, 'enhancer']]],
   [

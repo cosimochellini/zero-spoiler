@@ -194,8 +194,8 @@ export const NEN_ABILITIES: FiledAbilities = {
       it: 'Dopo un pugno, al bersaglio si aggrappa una piccola creatura alata con sulla fronte un numero che continua a salire. Il colpo non fa male: presta aura al bersaglio, con un interesse ogni dieci secondi.',
     }),
     ability(['hotel-rafflesia', 'Hotel Rafflesia'], [90, 212, 'teal'], {
-      en: 'After a blow from the user, part of the target’s face is gone, as if swallowed by a dark hole. A birdcage floats beside the user.',
-      it: 'Dopo un colpo di chi usa l’abilità, una parte del volto del bersaglio sparisce, come inghiottita da un buco scuro. Accanto a chi la usa fluttua una gabbia per uccelli.',
+      en: 'After a blow from the user, part of the target’s face is gone, as if swallowed by a dark hole.',
+      it: 'Dopo un colpo di chi usa l’abilità, una parte del volto del bersaglio sparisce, come inghiottita da un buco scuro.',
     }),
   ],
 }

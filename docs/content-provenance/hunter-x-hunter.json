@@ -4780,7 +4780,7 @@
       "Manga panels, licensed episode timestamps and Italian dub audio unviewed.",
       "#1330: the first drawing is the head from behind, the cat ears and wavy white hair from the Appearance section (debut chapter 197 / episode 84). Doctor Blythe at episode 86 / chapter 200 (Pitou decides to fix Kite and an aura with a face forms); the puppeteer at episode 88 (Kite's body controlled for training, episode caption) / chapter 222 (the puppeteer appears above Kite); Terpsichora at episode 111 / chapter 264 (activated against Netero; episode 111 adapts chapter 264 from page 3); the death keeps 131 / 307. The doll's look beyond 'a giant doll', the puppeteer's look beyond 'clownesque' and Terpsichora beyond its fingertip strings are not described on the wiki and are kept to outlines; frames not viewed.",
       "#2095 Nen type and abilities: dated from the chapter and episode synopses through the Wiki API; manga pages and 2011 anime frames/timestamps not viewed.",
-      "#2095 Rammot feels the Royal Guard's aura in Chapter 197 / Episode 84, before Chapter 198 names Neferpitou: pinned at the gate. The type (Specialization) is not told by Chapter 222."
+      "#2095 Rammot feels the Royal Guard's aura in Chapter 197 / Episode 84, before Chapter 198 names Neferpitou: pinned at the gate. Specialist at 84 / 198: its Water Divination leaf breaks apart and Peggy calls it a Specialist (Chapter 198); Episode 84 tells the same."
     ]
   },
   "spinner-clow": {
@@ -5337,13 +5337,15 @@
       "https://hunterxhunter.fandom.com/wiki/Rammot?oldid=424144",
       "https://it.wikipedia.org/wiki/Formichimere?oldid=153421611",
       "https://hunterxhunter.fandom.com/wiki/Chapter_194",
-      "https://hunterxhunter.fandom.com/wiki/Episode_82_(2011)"
+      "https://hunterxhunter.fandom.com/wiki/Episode_82_(2011)",
+      "https://hunterxhunter.fandom.com/wiki/Chapter_198",
+      "https://hunterxhunter.fandom.com/wiki/Episode_84_(2011)"
     ],
     "unverified": [
       "Manga panels, licensed episode timestamps and Italian dub audio unviewed.",
       "Italian name Lamot (#1503): Italian Wikipedia renamed the section from Rammot in revision https://it.wikipedia.org/wiki/Formichimere?oldid=153421611 (2026-11-18). The 2011 Italian dub was not viewed.",
       "#2095 Nen type and abilities: dated from the chapter and episode synopses through the Wiki API; manga pages and 2011 anime frames/timestamps not viewed.",
-      "#2095 Chapter 194: aura swells round him and he feels reborn; Episode 82 ends with his pores bursting open and his aura released."
+      "#2095 Chapter 194: aura swells round him and he feels reborn; Episode 82 ends with his pores bursting open and his aura released. Enhancer at 84 / 198: his Water Divination water overflows and the Royal Guard calls him an Enhancer (Chapter 198, Episode 84)."
     ]
   },
   "yunju": {
@@ -8290,7 +8292,7 @@
       "Licensed manga page and 2011 episode timestamp not viewed.",
       "Italian ability name not verified; the English name is kept.",
       "Opened at Chapter 200, where an aura with a face forms as Neferpitou decides to fix Kite (the wiki cites Chapter 200 for the creation of Doctor Blythe); the name is first given in Chapter 250. Episode 86's summary says only that Pitou decides to \"fix\" Kite, so the episode side follows Neferpitou's own stage at 86 / 200 and needs a frame check.",
-      "#2095 drawing: the doll of Neferpitou's stage (shared DOCTOR_BLYTHE) enlarged, no face, with a scalpel and a curved needle from the wiki's \"countless medical tools\". Frame not viewed."
+      "#2095 drawing: the doll of Neferpitou's stage (shared DOCTOR_BLYTHE) enlarged, no face, with the cord from its tail. No medical tools: the wiki describes them only from later chapters (250, 300). Frame not viewed."
     ]
   },
   "piano-massage": {
@@ -8363,7 +8365,7 @@
       "Licensed manga page and 2011 episode timestamp not viewed.",
       "Italian ability name not verified; the English name is kept.",
       "Opened at the first effect, Chapter 212 / Episode 90, where part of Killua's face vanishes after Shoot's blow; the cage is first seen in Chapter 211 and named Hotel Rafflesia in Chapter 222 / Episode 95.",
-      "#2095 drawing: the birdcage of Shoot's stage (shared SHOOT_CAGE) hanging from one of his floating hands (shared SHOOT_HAND), a dark swirl inside. Frame not viewed."
+      "#2095 drawing: the birdcage of Shoot's stage (shared SHOOT_CAGE) hanging empty from one of his floating hands (shared SHOOT_HAND). Nothing is drawn inside: what the cage holds is told only in Chapter 222 / Episode 95, and at Chapter 212 Killua still wonders what it is for. Frame not viewed."
     ]
   }
 }

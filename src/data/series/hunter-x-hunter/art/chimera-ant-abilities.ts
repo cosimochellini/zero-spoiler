@@ -127,10 +127,10 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     { d: 'M4 162 H156', role: 'ambient', dashed: true },
   ],
   // Doctor Blythe, the giant doll Neferpitou conjures, sitting with no
-  // face, its head in tint, the cord from Neferpitou's tail running to it,
-  // and a scalpel and a curved needle at its feet: the aura that takes
-  // shape as Neferpitou decides to fix Kite's body, episode 86 / chapter
-  // 200.
+  // face, its head in tint, the cord from Neferpitou's tail running to
+  // it: the aura that takes shape as Neferpitou decides to fix Kite's
+  // body, episode 86 / chapter 200. No tools: the wiki describes them only
+  // from later chapters.
   'doctor-blythe': [
     ...moved(
       accented(DOCTOR_BLYTHE.slice(0, 3)),
@@ -138,8 +138,6 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     ),
     { d: 'M96 122 l7 -5 M98 136 l7 -5 M96 150 l6 -4', role: 'ambient' },
     { d: 'M98 150 C124 156 146 146 156 118', role: 'soft' },
-    { d: 'M14 184 L52 176 L53 179 L16 187 Z M52 176 L66 174 L53 179' },
-    { d: 'M100 184 Q108 174 124 178', role: 'soft' },
     shadow(72, 180, 50),
   ],
   // One of Cookie's hands pressing on a sleeper's back, its outline in
@@ -217,18 +215,15 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     { d: 'M124 132 l6 -4 M138 130 l6 -4 M150 128 l6 -4', role: 'ambient' },
     { d: 'M40 40 Q34 30 40 20 M120 40 Q126 30 120 20', role: 'ambient' },
   ],
-  // The birdcage of Hotel Rafflesia, in tint, hanging from one of Shoot's
-  // floating hands, with a dark swirl inside it: after his blow, part of
-  // Killua's face is gone as if into a dark hole, episode 90 / chapter
-  // 212.
+  // The birdcage of Hotel Rafflesia, in tint and empty, hanging from one
+  // of Shoot's floating hands: the ability first shows at episode 90 /
+  // chapter 212, where part of Killua's face is gone after Shoot's blow.
+  // What the cage holds is told only at chapter 222 / episode 95, so
+  // nothing is drawn inside it.
   'hotel-rafflesia': [
     ...moved(SHOOT_CAGE, 'translate(80 112) scale(2.6) translate(-130 -131)'),
     { d: SHOOT_HAND, transform: 'translate(80 24) rotate(180) scale(1.8)' },
     { d: `${circle(80, 56, 4)} M80 40 V52`, role: 'soft' },
-    {
-      d: 'M90 120 C92 106 70 104 68 118 C66 130 86 134 88 122 C90 114 76 112 76 120',
-      role: 'ambient',
-    },
     { d: 'M100 80 l6 -4 M104 110 l6 -4 M104 140 l6 -4', role: 'ambient' },
     shadow(80, 176, 44),
   ],

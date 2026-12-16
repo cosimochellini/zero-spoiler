@@ -91,23 +91,24 @@ pair vouches for nothing in the chapter table. Doctor Blythe, Hide and Seek and
 Deep Purple open where the first scene shows them (an aura with a face, a portal
 in the ground, smoke rabbits) and are named only in chapters 250, 246 and 244.
 Hotel Rafflesia opens at its first effect, chapter 212, where part of Killua's
-face vanishes; the cage is seen in chapter 211 and named in chapter 222.
+face vanishes; the cage is seen in chapter 211 and named in chapter 222, which
+also tells what it holds, so the drawing keeps the cage empty.
 
 ## Nen types
 
-| Character  | Shown using Nen                              | Type                               |
-| ---------- | -------------------------------------------- | ---------------------------------- |
-| Kite       | 76 / 192 (Crazy Slots in ep. 76, En ch. 192) | not told by chapter 222            |
-| Pokkle     | 79 / 190 (Red Arrow)                         | none in the story (a databook)     |
-| Rammot     | 82 / 194 (his aura awakens)                  | never told                         |
-| Neferpitou | 84 / 198 (aura at ch. 197, before the gate)  | not told by chapter 222            |
-| Palm       | 86 / 200 (Hatsu overflows her coffee)        | Enhancer at 86 / 200 (Gon's guess) |
-| Shoot      | 86 / 200 (the tile fused into his palm)      | Manipulator at 90 / 212 (Killua)   |
-| Knov       | 86 / 202 (the portal)                        | not told by chapter 222            |
-| Morel      | 86 / 202 (the smoke rabbits)                 | not told by chapter 222            |
-| Knuckle    | 87 / 203 (Ko against Gon's Rock)             | not told by chapter 222            |
-| Colt       | 92 / 214 (aura at ch. 198, before the gate)  | never told                         |
-| Netero     | 92 / 215 (his aura fills the room)           | not told by chapter 222            |
+| Character  | Shown using Nen                              | Type                                      |
+| ---------- | -------------------------------------------- | ----------------------------------------- |
+| Kite       | 76 / 192 (Crazy Slots in ep. 76, En ch. 192) | not told by chapter 222                   |
+| Pokkle     | 79 / 190 (Red Arrow)                         | none in the story (a databook)            |
+| Rammot     | 82 / 194 (his aura awakens)                  | Enhancer at 84 / 198 (Water Divination)   |
+| Neferpitou | 84 / 198 (aura at ch. 197, before the gate)  | Specialist at 84 / 198 (Water Divination) |
+| Palm       | 86 / 200 (Hatsu overflows her coffee)        | Enhancer at 86 / 200 (Gon's guess)        |
+| Shoot      | 86 / 200 (the tile fused into his palm)      | Manipulator at 90 / 212 (Killua)          |
+| Knov       | 86 / 202 (the portal)                        | not told by chapter 222                   |
+| Morel      | 86 / 202 (the smoke rabbits)                 | not told by chapter 222                   |
+| Knuckle    | 87 / 203 (Ko against Gon's Rock)             | not told by chapter 222                   |
+| Colt       | 92 / 214 (aura at ch. 198, before the gate)  | never told                                |
+| Netero     | 92 / 215 (his aura fills the room)           | not told by chapter 222                   |
 
 Gon, Killua and Biscuit were typed in earlier arcs.
 
