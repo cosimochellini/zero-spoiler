@@ -445,3 +445,12 @@ describe('the chapter table at Rammot’s awakening', () => {
     expect(ARCHIVE.chapterAtEpisode(82)).toBe(194)
   })
 })
+
+describe('the chapter table at Flutter’s first abilities', () => {
+  // His Nen and ability rows (100 / 237) are anchors of both media: episode
+  // 100 adapts chapters 235 to 237, so the table ends it there (#2146), not
+  // at chapter 235.
+  it('ends episode 100 at chapter 237', () => {
+    expect(ARCHIVE.chapterAtEpisode(100)).toBe(237)
+  })
+})
