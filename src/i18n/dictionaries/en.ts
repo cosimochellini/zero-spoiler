@@ -344,7 +344,6 @@ export const enDictionary = {
 
   'places.title': 'Places',
   'places.pageTitle': 'Places | {series} | Zero Spoiler',
-  'places.stage': 'Stop {index} of {total}',
   'places.foggedName': 'A place under fog',
   'places.foggedDescription.episode':
     'A {series} place that first appears in episode {threshold}. Set your bookmark to read about it.',
