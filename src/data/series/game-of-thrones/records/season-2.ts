@@ -2856,9 +2856,10 @@ export const season2: ThronesSaga = {
             en: 'Ironborn captain, Stannis Baratheon’s captive',
           },
         },
-        // #1955: the show alone. In "The Broken Man" (57) she and Theon have
-        // taken the Iron Fleet to Essos and stop over in Volantis, ordered
-        // at The Iron Suitor (Chapter 56, site 328), which the episode
+        // #1955: the show alone. In "The Broken Man" (57) she and Theon stop
+        // over in Volantis with the Iron Fleet, and she tells him she means
+        // to take it to Meereen and Daenerys before Euron does, ordered at
+        // The Iron Suitor (Chapter 56, site 328), which the episode
         // lists. In "Battle of the Bastards" (59) the two offer Daenerys
         // their ships in Meereen, and she agrees to back her claim to the
         // Iron Islands on terms; no Dance chapter tells it, so 344 orders it
@@ -2868,8 +2869,8 @@ export const season2: ThronesSaga = {
           chapter: 328,
           source: 'episode',
           value: {
-            it: 'Capitana degli uomini di ferro, salpata per Essos con la Flotta di Ferro',
-            en: 'Ironborn captain, gone to Essos with the Iron Fleet',
+            it: 'Capitana degli uomini di ferro, diretta a Meereen con la Flotta di Ferro',
+            en: 'Ironborn captain, bound for Meereen with the Iron Fleet',
           },
         },
         {

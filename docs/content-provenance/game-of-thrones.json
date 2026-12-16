@@ -672,8 +672,7 @@
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
       "Chronicles (#1870): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the A Dance with Dragons chapters that order them (309, 318, 323) only order them (#852).",
       "Stage 6 (#1949): status alive at 51, the show's alone (\"The Red Woman\": Brienne saves him and Sansa from the Bolton hunters), ordered at 323 (Theon I, which the episode lists). Books only: status alive and role \"Escaped from Winterfell, brought to Stannis Baratheon’s camp\" at 334 (The Sacrifice, Chapter 62: Tycho Nestoris's party brings him and the girl he leapt with to the crofters' village; Theon I ends in the leap), ordered at 54, the first episode to list the chapter. Owner check: The Winds of Winter's sample chapter has him held in chains there; within A Dance with Dragons no page read says he is a prisoner, so no captive status is filed. His show side past 53 is the Iron Islands group's.",
-      "Stage 6 steps (#1955), the show's alone: \"gone to Essos with the Iron Fleet\" at 57 / 328 (\"The Broken Man\", the stop-over in Volantis; ordered at The Iron Suitor, Chapter 56, which the episode lists); \"allied with Daenerys Targaryen\" at 59 / 344 (\"Battle of the Bastards\", the two offer her their ships and she agrees to back his sister's claim on terms). The texts avoid the show's name for his sister. Neither the episodes nor the books were viewed; show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's cached chapter pages.",
-      "Owner check (#1955): the wiki pages read do not say that the fleet sails for Meereen in \"The Broken Man\" itself, so the 57 step says Essos."
+      "Stage 6 steps (#1955), the show's alone: \"bound for Meereen with the Iron Fleet\" at 57 / 328 (\"The Broken Man\", the stop-over in Volantis; ordered at The Iron Suitor, Chapter 56, which the episode lists); \"allied with Daenerys Targaryen\" at 59 / 344 (\"Battle of the Bastards\", the two offer her their ships and she agrees to back his sister's claim on terms). The texts avoid the show's name for his sister. Neither the episodes nor the books were viewed; show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's cached chapter pages."
     ]
   },
   "luwin": {
@@ -5798,7 +5797,7 @@
       "Stage 5 (#1849): the Italian texts (the role texts at 237, 245 and 255) are mine, unchecked against the dub or the Mondadori edition.",
       "Chronicles (#1873): the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows chapters 11, 18, 19 and 29 (The Kraken’s Daughter, The Iron Captain, The Drowned Man and The Reaver); the chapters’ own text was not read.",
       "Stage 6 (#1949), books only: role \"Ironborn captain, Stannis Baratheon’s captive\" and status captured at 314 (The King's Prize, Chapter 42: chained in the baggage train on the march to Winterfell), the first chapter that has her held, the safe later pin; The Wayward Bride (Chapter 26, 298) ends with her struck down in the wolfswood. \"The Broken Man\" (57), the first episode to list The King's Prize, orders both. Owner check: a Jon chapter between 298 and 314 may report her capture first; none of the cached synopses read says so.",
-      "Stage 6 steps (#1955), the show's alone: \"gone to Essos with the Iron Fleet\" at 57 / 328 (\"The Broken Man\", ordered at The Iron Suitor, Chapter 56, which the episode lists); \"allied with Daenerys Targaryen\" at 59 / 344 (\"Battle of the Bastards\"). Neither the episodes nor the books were viewed; show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's cached chapter pages.",
+      "Stage 6 steps (#1955), the show's alone: \"bound for Meereen with the Iron Fleet\" at 57 / 328 (\"The Broken Man\", ordered at The Iron Suitor, Chapter 56, which the episode lists); \"allied with Daenerys Targaryen\" at 59 / 344 (\"Battle of the Bastards\"). Neither the episodes nor the books were viewed; show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's cached chapter pages.",
       "Owner check (#1955): the show side holds \"Ironborn captain\" from 12 to 57; the show's kingsmoot (\"The Door\", 55) is the Iron Islands group's to step."
     ]
   },
@@ -10062,6 +10061,7 @@
     "sources": [
       "https://awoiaf.westeros.org/index.php/Skahaz_mo_Kandaq",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_2",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_11",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_16",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_23",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",

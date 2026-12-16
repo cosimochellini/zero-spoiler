@@ -4207,7 +4207,8 @@ export const season1: ThronesSaga = {
           },
         },
         // #1955: the show alone. In "The Broken Man" (57) he and his sister
-        // have taken the Iron Fleet to Essos and stop over in Volantis,
+        // stop over in Volantis with the Iron Fleet, and she tells him she
+        // means to take it to Meereen and Daenerys before Euron does,
         // ordered at The Iron Suitor (Chapter 56, site 328), which the
         // episode lists. In "Battle of the Bastards" (59) the two offer
         // Daenerys their ships in Meereen, and she agrees to back his
@@ -4218,8 +4219,8 @@ export const season1: ThronesSaga = {
           chapter: 328,
           source: 'episode',
           value: {
-            it: 'Al fianco della sorella, salpato per Essos con la Flotta di Ferro',
-            en: 'At his sister’s side, gone to Essos with the Iron Fleet',
+            it: 'Al fianco della sorella, diretto a Meereen con la Flotta di Ferro',
+            en: 'At his sister’s side, bound for Meereen with the Iron Fleet',
           },
         },
         {

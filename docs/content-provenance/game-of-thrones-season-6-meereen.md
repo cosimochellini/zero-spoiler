@@ -72,9 +72,9 @@ The show's alone:
   55 / 344.
 - **Daario** (`season-3.ts`): back at her side at 54 / 344; left in Meereen at
   60 / 344.
-- **Asha**, the show's Yara (`season-2.ts`), and **Theon** (`season-1.ts`): gone
-  to Essos with the Iron Fleet at 57 / 328; allied with Daenerys at 59 / 344.
-  Their show side to episode 56 is the Iron Islands group's (#1959).
+- **Asha**, the show's Yara (`season-2.ts`), and **Theon** (`season-1.ts`):
+  bound for Meereen with the Iron Fleet at 57 / 328; allied with Daenerys at 59
+  / 344. Their show side to episode 56 is the Iron Islands group's (#1959).
 
 The books' alone:
 

@@ -669,7 +669,7 @@ export const season6: ThronesSaga = {
     // followers do the same; at the queen's command he founds a city watch
     // of shaven men and freedmen in brass masks against the Sons of the
     // Harpy, and he urges her to answer the Harpy's killings with blood (A
-    // Wiki of Ice and Fire, Chapters 2, 16 and 23, and Skahaz mo Kandaq).
+    // Wiki of Ice and Fire, Chapters 2, 11, 16 and 23, and Skahaz mo Kandaq).
     'skahaz-mo-kandaq': {
       role: [
         {

@@ -210,8 +210,8 @@ const STEPS: (Text & {
   // The stop in Volantis; The Iron Suitor only orders it.
   {
     id: 'asha-greyjoy',
-    en: 'Ironborn captain, gone to Essos with the Iron Fleet',
-    it: 'Capitana degli uomini di ferro, salpata per Essos con la Flotta di Ferro',
+    en: 'Ironborn captain, bound for Meereen with the Iron Fleet',
+    it: 'Capitana degli uomini di ferro, diretta a Meereen con la Flotta di Ferro',
     episode: 57,
     chapter: 328,
     source: 'episode',
@@ -226,8 +226,8 @@ const STEPS: (Text & {
   },
   {
     id: 'theon-greyjoy',
-    en: 'At his sister’s side, gone to Essos with the Iron Fleet',
-    it: 'Al fianco della sorella, salpato per Essos con la Flotta di Ferro',
+    en: 'At his sister’s side, bound for Meereen with the Iron Fleet',
+    it: 'Al fianco della sorella, diretto a Meereen con la Flotta di Ferro',
     episode: 57,
     chapter: 328,
     source: 'episode',
