@@ -17322,6 +17322,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735779",
       "contentSha256": "8a2c477146ab3617911f45b37662e2883f5a899eae3bd65eee75fdf975a44b4f"
     },
+    "got-en-Harry_Strickland-728463.json": {
+      "locale": "en",
+      "title": "Harry Strickland",
+      "revision": 728463,
+      "revisionDate": "2026-02-05T08:50:14Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Harry_Strickland",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728463",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728463",
+      "contentSha256": "0c172376b89d368eb8055cdba3ac3be668995013b6284f46eff653967e758ba4"
+    },
     "got-en-Hayford-737687.json": {
       "locale": "en",
       "title": "Hayford",
