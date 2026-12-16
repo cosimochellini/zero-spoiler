@@ -62,4 +62,7 @@ export const THRONES_STAGE_6_KEPT = {
   'moro': 'Moro',
   'tattered-prince': 'Principe Straccione',
   'skahaz-mo-kandaq': 'Skahaz mo Kandaq',
+  // #1961, the sixth stage's Dorne and Reach cast. No Italian Wikipedia
+  // section: the name is the one its cast list of the series gives.
+  'randyll-tarly': 'Randyll Tarly',
 }

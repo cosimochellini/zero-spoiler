@@ -214,6 +214,13 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'tyrion-lannister',
     'moro',
     'quentyn-martell',
+    // Dorne and the Reach (#1961): the woman who takes Dorne in the show, the
+    // prince who plans in secret in the books, the brother of the Watch who
+    // reaches the Citadel in the show, and the Tyrells' matriarch.
+    'ellaria-sand',
+    'doran-martell',
+    'samwell-tarly',
+    'olenna-tyrell',
   ],
 }
 

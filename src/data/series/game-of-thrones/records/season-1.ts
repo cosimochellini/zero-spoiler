@@ -4666,6 +4666,31 @@ export const season1: ThronesSaga = {
             en: 'Brother of the Night’s Watch, at the Citadel to train as a maester',
           },
         },
+        // Stage 6 (#1961), the show's alone. His father lets Gilly and the
+        // baby stay at Horn Hill and turns him out; he leaves by night with
+        // them and the family sword, "Blood of My Blood" (episode 56). He is
+        // let into the Citadel's library, "The Winds of Winter" (episode 60;
+        // Game of Thrones Wiki, the two episodes). No Dance chapter tells
+        // either, and Samwell V (271) comes before his step at 56, so
+        // chapter 344 orders both.
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Confratello dei Guardiani della notte, diretto alla Cittadella con la spada del padre',
+            en: 'Brother of the Night’s Watch, bound for the Citadel with his father’s sword',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Confratello dei Guardiani della notte, ammesso alla biblioteca della Cittadella',
+            en: 'Brother of the Night’s Watch, admitted to the Citadel’s library',
+          },
+        },
       ],
       log: {
         it: 'Arriva a Castello Nero grasso, impacciato e incapace di combattere. Alliser Thorne lo umilia nel cortile, e Jon prende le sue difese. Racconta che è stato suo padre a mandarlo alla Barriera.',
@@ -8647,6 +8672,30 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Cavaliere della Guardia reale mandato a Dorne',
             en: 'Knight of the Kingsguard sent to Dorne',
+          },
+        },
+        // Stage 6 (#1961), the books' alone: he brings the skull to Sunspear
+        // and feasts with Prince Doran in The Watcher (site chapter 310); in
+        // the epilogue (344) he is hunting Darkstar (A Wiki of Ice and Fire,
+        // Chapter 38 and Balon Swann). "The Red Woman" (episode 51) lists
+        // the first and "The Winds of Winter" (episode 60) the second; they
+        // only order them.
+        {
+          episode: 51,
+          chapter: 310,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Guardia reale, ospite del principe Doran a Lancia del Sole',
+            en: 'Knight of the Kingsguard, Prince Doran’s guest at Sunspear',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Guardia reale, a caccia di Gerold Dayne a Dorne',
+            en: 'Knight of the Kingsguard, hunting Gerold Dayne in Dorne',
           },
         },
       ],

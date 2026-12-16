@@ -681,6 +681,14 @@ Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand, Hizdahr's
 arrest and Jhogo as a hostage. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-meereen.md`.
 
+Its Dorne and Reach group (#1961) files Randyll Tarly, in season 2 where his
+book gate falls (56 / 96); his drawing waits for #1962. In the show it steps
+Ellaria's rise in Dorne with Obara and the deaths it brings, Olenna's alliance,
+and Sam's and Gilly's road by Horn Hill to the Citadel; in the books, the
+errands Prince Doran gives the Sand Snakes and Ser Balon's hunt for Gerold
+Dayne. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1093,15 +1101,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 461                                                                                     |
-| Characters             | 324                                                                                     |
+| Records                | 462                                                                                     |
+| Characters             | 325                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 467, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 468, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1585                                                                                    |
-| Affiliation steps      | 387                                                                                     |
-| Status steps           | 620                                                                                     |
+| Dated timelines        | 1593                                                                                    |
+| Affiliation steps      | 388                                                                                     |
+| Status steps           | 624                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->
