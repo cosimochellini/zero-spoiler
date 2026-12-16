@@ -130,6 +130,6 @@ and "the septa who locked her in" / "la septa che l’ha chiusa dentro".
   Dorna Swyft, Garth Tyrell, Willas Tyrell (Epilogue).
 - **Other groups:** Randyll Tarly (on the epilogue's council and Margaery's
   custodian in the books, first seen in the show at Horn Hill in "Blood of My
-  Blood"; Dorne and the Reach, #1961, which files the Tarlys); Aerys II in
+  Blood"; Dorne and the Reach, #1961, which files Randyll Tarly); Aerys II in
   Bran's visions (Beyond the Wall, #1951); Myrcella's funeral and the Dornish
   steps (#1961).

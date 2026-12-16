@@ -708,6 +708,14 @@ Clegane in the show, and in the books Jaime and Brienne through Jaime's one
 chapter (320) and the report of Cersei I (326). Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-riverlands-and-iron-islands.md`.
 
+Its Dorne and Reach group (#1961) files Randyll Tarly, in season 2 where his
+book gate falls (56 / 96); his drawing waits for #1962. In the show it steps
+Ellaria's rise in Dorne with Obara and the deaths it brings, Olenna's alliance,
+and Sam's and Gilly's road by Horn Hill to the Citadel; in the books, the
+errands Prince Doran gives the Sand Snakes and Ser Balon's hunt for Gerold
+Dayne. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1130,15 +1138,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 471                                                                                     |
-| Characters             | 334                                                                                     |
+| Records                | 472                                                                                     |
+| Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 477, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1612                                                                                    |
-| Affiliation steps      | 402                                                                                     |
-| Status steps           | 637                                                                                     |
+| Dated timelines        | 1620                                                                                    |
+| Affiliation steps      | 405                                                                                     |
+| Status steps           | 641                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

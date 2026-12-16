@@ -197,7 +197,8 @@
       "moqorro": "#1944",
       "yezzan-zo-qaggaz": "#1944",
       "ben-plumm": "#1944",
-      "harry-strickland": "#1944"
+      "harry-strickland": "#1944",
+      "randyll-tarly": "#1944"
     },
     "deathDrawing": {
       "high-sparrow": "#1946",
@@ -209,7 +210,10 @@
       "three-eyed-crow": "#1952",
       "moro": "#1956",
       "quentyn-martell": "#1956",
-      "yezzan-zo-qaggaz": "#1958"
+      "yezzan-zo-qaggaz": "#1958",
+      "doran-martell": "#1962",
+      "areo-hotah": "#1962",
+      "trystane-martell": "#1962"
     },
     "leadsNamed": {
       "season-6:cersei-lannister": "#1944",
@@ -236,7 +240,11 @@
       "season-6:moro": "#1944",
       "season-6:quentyn-martell": "#1944",
       "season-6:griff": "#1944",
-      "season-6:young-griff": "#1944"
+      "season-6:young-griff": "#1944",
+      "season-6:ellaria-sand": "#1944",
+      "season-6:doran-martell": "#1944",
+      "season-6:samwell-tarly": "#1944",
+      "season-6:olenna-tyrell": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",

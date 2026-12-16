@@ -1,0 +1,144 @@
+# Game of Thrones, season 6 characters: Dorne and the Reach
+
+Research for #1961, the Dorne and Reach group of the sixth stage (#1937, #1940):
+HBO season 6 (episodes 51–60) and _A Dance with Dragons_, prologue to epilogue
+(site chapters 272–344). In the show the group is Ellaria's coup, the Sand
+Snakes, Olenna's alliance, and Sam and Gilly at Horn Hill and the Citadel; in
+the books, Areo Hotah's _Dance_ chapter and Prince Doran's household.
+
+- **Gates.** A character opens at the first explicit naming signal in each
+  medium: the name said aloud or in a caption (owner, 2026-11-21;
+  `filing-records` §2), or at the first sight where that comes later. Narration,
+  the credits and a synopsis that reports a naming never count. Each gate cites
+  its naming scene (#1425). A name only a transcript gives stays pending.
+- **Chapters.** Site chapter = 272 + the book's chapter N. The group's one
+  _Dance_ chapter is The Watcher (Chapter 38, site 310); Cersei I (326) and the
+  epilogue (344) tell of Ser Balon, Lady Nym and Lord Tarly.
+- **Order.** A book-only step takes the first season-6 episode whose "In the
+  books" lists its chapter ("The Red Woman", 51, for 310; "The Winds of Winter",
+  60, for 344), and never one before its record's. A show-only step takes the
+  chapter its episode lists for the scene, or 344 where none tells it, and never
+  one before the step it follows.
+- **Not viewed.** Neither the episodes nor the books were viewed. Book facts
+  come from A Wiki of Ice and Fire's chapter and character pages and the Ice and
+  Fire Wiki; show facts from the Game of Thrones Wiki's episode and character
+  pages. Every open point is under `unverified` in `game-of-thrones.json`.
+
+Counts: 1 filed (both media), 12 earlier records stepped, the rest pending,
+owner checks or omitted.
+
+## Filed
+
+| Record          | Gate    | Naming                                                                                                                                                                                                                                         |
+| --------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `randyll-tarly` | 56 / 96 | Show: Stannis to Sam in "Kill the Boy" (45), "Your father is Randyll Tarly"; first seen in "Blood of My Blood" (56). Books: Renly to him in Catelyn II of _A Clash of Kings_ (Chapter 22, site 96), "Go softly, Lord Randyll", his first scene |
+
+- **Randyll Tarly** (`season-2.ts`, where his book gate falls, as Mace Tyrell's
+  32 / 139 is): House Tarly, lord of Horn Hill. Stage 2 left him out as a small
+  part, and stage 5 noted that filing him needs an earlier gate. The books'
+  alone, ordered at 56: in command at Maidenpool at 240 (Brienne III); marching
+  on King's Landing at 269 (Cersei X, told by Qyburn); master of laws at 326
+  (Cersei I, told by Kevan). He shows the placeholder bust (`PERSON`) until
+  #1962 draws him, and is `pending` → #1971 in the relationship registry. His
+  name is said from 45 (`nameSaidAt`), for Stannis's cards; Samwell's story at 4
+  / 27, which named him before both gates, now calls Sam a lord's son. Two show
+  stories at 28 / 190, Samwell's and Gilly's, give his first name alone, which
+  the episode itself tells; the leak test reads the full name only. Maidenpool:
+  his taking it is reported at 218 and he is placed there at 235, but 240 is the
+  first chapter that shows him in command, and the later pin is kept.
+
+## Earlier records stepped
+
+The show's alone:
+
+- **Doran** and **Areo Hotah** (`season-5.ts`): `deceased` at 51 / 344 ("The Red
+  Woman"). The books leave both alive.
+- **Trystane** (`season-5.ts`): `deceased` at 51 / 310, the chapter "The Red
+  Woman" lists for the plot on his life.
+- **Ellaria** (`season-3.ts`): Prince Doran's killer at 51 / 344; in control of
+  Dorne at 53 / 344 ("Oathbreaker", where Jaime tells the small council); allied
+  with House Tyrell and Daenerys at 60 / 344.
+- **Ellaria** and **Obara**: affiliation from House Martell to Dorne at 53 /
+  344, where Jaime says they have overthrown the house.
+- **Trystane** (`season-5.ts`): the closing role at 51 / 310, with his status.
+- **Obara** (`season-5.ts`): Trystane's killer at 51 / 310; in control of Dorne
+  with Ellaria at 53 / 344; allied with House Tyrell and Daenerys at 60 / 344.
+- **Olenna** (`season-3.ts`): leaving King's Landing at 57 / 344 ("The Broken
+  Man"); allied with Dorne and Daenerys at 60 / 344.
+- **Samwell** (`season-1.ts`): bound for the Citadel with his father's sword at
+  56 / 344; admitted to the Citadel's library at 60 / 344. "The Winds of Winter"
+  lists Samwell V (271) for it, but a step may not come before the one at 56.
+- **Gilly** (`season-2.ts`): bound for Horn Hill at 53 / 271 ("Oathbreaker"
+  lists Samwell V); gone from Horn Hill at 56 / 344; in Oldtown at 60 / 344.
+
+The books' alone:
+
+- **Obara** (`season-5.ts`): charged with leading Ser Balon to High Hermitage at
+  51 / 310.
+- **Nymeria** (`season-5.ts`): chosen for Dorne's seat on the small council at
+  51 / 310.
+- **Tyene** (`season-5.ts`): charged with getting close to the High Septon at 51
+  / 310.
+- **Balon Swann** (`season-1.ts`): Doran's guest at Sunspear at 51 / 310;
+  hunting Gerold Dayne at 60 / 344.
+- **Gerold Dayne** (`season-5.ts`): hunted by Ser Balon at 60 / 344.
+
+Checked, not stepped:
+
+- Arianne (books): free at 310, a waiting pin of #1991; still her father's heir.
+- Doran and Areo (books): their roles hold at 310.
+- Ellaria (books): at the feast of 310; her role holds.
+- Varys (show, 60): in Dorne with Olenna and Ellaria, then with the fleet; his
+  step at 60 is the Meereen group's (#1955).
+- Mace and Margaery: King's Landing's (#1945, #1983).
+- Myrcella: dead in the show since 50; her books' role at 310 is #1991's pin.
+- Olenna beside the small council (53) and the march on the sept (54, 56): no
+  change of role.
+- The waiting pins of section 9 of `game-of-thrones-stage-6-waiting.md` are
+  #1991's; not touched here.
+- Sam's and Gilly's visits to Horn Hill, Oldtown and the Citadel in the show are
+  place steps, handed on to #1991. The waiting list's notes name only Oldtown
+  and the Citadel: Horn Hill (56) is in `game-of-thrones-season-6-places.md`.
+- Sam's role at the Citadel in the show is written here, at 60 / 344. The
+  waiting list's note on it for #1991 is done; don't write it twice.
+
+## Pending or owner check
+
+Show:
+
+- **Dickon Tarly** (56 on): named aloud only in season 7 on the pages read
+  ("Eastwatch", Daenerys to him and his father). In the books he is named in
+  speech from _A Game of Thrones_ on but never seen.
+- **Melessa Tarly** and **Talla Tarly** (56): no page read quotes a line that
+  says either name. The books only mention them.
+- **Caleotte** (51; books 228 on): in synopses and credits only, in both media;
+  his one quoted line does not say his name.
+- **Nymeria** and **Tyene**, the show's side: no line quoted to episode 60 says
+  either full name ("Nym" at 44 is stage 5's owner check). Both stay the books'
+  alone, so a show reader reads of "the Sand Snakes".
+
+Books:
+
+- **Ricasso**, **Manfrey Martell** and **Alyse Ladybright** (228 on) and the
+  guests at the feast of 310: no quoted naming read.
+- **Daemon Sand** (182 on): named in speech only in a preview chapter of _The
+  Winds of Winter_, outside the stage.
+- **Elia, Obella, Dorea and Loreza Sand**: Ellaria names them aloud at 310, but
+  no page read shows any of them in a scene before _The Winds of Winter_.
+- **Trystane**, the books' side: A Wiki of Ice and Fire marks every book,
+  _Dance_ included, as a mention only.
+
+Every pending name was searched for in quoted speech across the whole cache and
+both fandom wikis' pages. None is on file under another id.
+
+## Omitted
+
+- **Little Sam**, Gilly's son in the show: an infant, as in the earlier stages.
+- **Descriptors:** the maester at the Citadel's desk, the Archmaester he speaks
+  of (60, not seen and not named) and the captain of the Dornish guards in the
+  show.
+- **Only mentioned:** Symun Fossoway, and Sam's two unnamed sisters.
+- **Alleras**, **Marwyn** and **Pate**: on file from stage 5; _Dance_ has no
+  Oldtown chapter.
+- **Other groups:** Quentyn Martell, at 278 (Meereen, #1955); Jon Connington,
+  whom Doran hears of (#1957); places (#1941).
