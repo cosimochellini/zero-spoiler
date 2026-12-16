@@ -500,6 +500,37 @@ export const season6: ThronesSaga = {
       ],
     },
     // #1949 end.
+    // #1951: beyond the Wall.
+    // Show only. The gate texts hold what "The Door" (episode 55) shows:
+    // Bran's vision of the children of the forest turning a captive man
+    // into the first White Walker, the mark he leaves on Bran's arm in
+    // another vision, and his march on the cave (Game of Thrones Wiki,
+    // Night King and "The Door").
+    // That the captive man is the Night King himself is left out: the
+    // wiki says the episode leaves it unclear, and only the "Inside the
+    // Episode" featurette states it.
+    'night-king': {
+      role: {
+        it: 'Capo degli Estranei e dell’esercito dei morti',
+        en: 'Leader of the White Walkers and the army of the dead',
+      },
+      log: {
+        it: 'Guida gli Estranei e l’esercito dei morti oltre la Barriera. In una visione del passato lontano, Bran Stark vede i figli della foresta legare un uomo a un albero-diga e trasformarlo nel primo Estraneo. In un’altra visione Bran gli si avvicina troppo, e lui lo afferra per il braccio e gli lascia un segno. Grazie a quel segno trova la grotta dove Bran si nasconde e ci porta il suo esercito.',
+        en: 'He leads the White Walkers and the army of the dead beyond the Wall. In a vision of the distant past, Bran Stark sees the children of the forest bind a man to a weirwood and turn him into the first White Walker. In another vision Bran comes too close to him, and he grabs Bran’s arm and leaves a mark on it. The mark lets him find the cave where Bran is hiding, and he brings his army there.',
+      },
+      status: [
+        { episode: 55, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Estranei', en: 'White Walkers' },
+        },
+      ],
+    },
+    // #1951 end.
     // #1955: Meereen and the Dothraki. Moro is the show's alone; Quentyn
     // Martell, the Tattered Prince and Skahaz mo Kandaq are the books'
     // alone. A book-only record's episode only orders it: the first
@@ -1235,6 +1266,31 @@ export const season6: ThronesSaga = {
       visual: { art: 'arnolf-karstark', tint: 'ivory' },
     },
     // #1949 end.
+    // #1951: beyond the Wall. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
+    //
+    // Show: "The Door" (episode 55), the first episode to say the name on
+    // screen: the Game of Thrones Wiki's notes on the episode say the
+    // dialogue never used it before. He is seen unnamed from "Oathkeeper"
+    // (34) and at Hardhome (48), floors only. The books have no such
+    // figure (their Night's King is a legend, not a character on the page),
+    // so the record is the show's alone; no chapter tells it, so chapter
+    // 344 only orders it. Italian: Italian Wikipedia's page "Re della
+    // Notte".
+    {
+      id: 'night-king',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 344,
+      name: { it: 'Re della Notte', en: 'Night King' },
+      summary: {
+        it: 'Il capo degli Estranei, al comando dell’esercito dei morti.',
+        en: 'The leader of the White Walkers, at the head of the army of the dead.',
+      },
+      visual: { art: 'night-king', tint: 'ice' },
+    },
+    // #1951 end.
   ],
 }
 

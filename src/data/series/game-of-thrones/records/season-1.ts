@@ -3662,6 +3662,43 @@ export const season1: ThronesSaga = {
             en: 'In the cave beneath the great weirwood, beyond the Wall',
           },
         },
+        // #1951. He learns to look into the past through the weirwoods:
+        // "Home" (episode 52), where the old man shows him young Ned at
+        // Winterfell, and Bran III (chapter 306), where he sees his father
+        // at the godswood's heart tree. "Home" lists Bran III among the
+        // chapters it adapts (Game of Thrones Wiki, "Home"; A Wiki of Ice
+        // and Fire, Chapter 34).
+        {
+          episode: 52,
+          chapter: 306,
+          value: {
+            it: 'Allievo del veggente verde nella grotta oltre la Barriera',
+            en: 'Pupil of the greenseer in the cave beyond the Wall',
+          },
+        },
+        // #1951, the show's alone: the dead overrun the cave and Meera drags
+        // him away on a sled in "The Door" (episode 55); his uncle Benjen
+        // tells him he is now the Three-Eyed Raven in "Blood of My Blood"
+        // (episode 56) (Game of Thrones Wiki, both episodes). The books keep
+        // him in the cave; chapter 344 only orders both.
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'In fuga dalla grotta con Meera Reed, oltre la Barriera',
+            en: 'Fleeing the cave with Meera Reed, beyond the Wall',
+          },
+        },
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Il nuovo Corvo con tre occhi, oltre la Barriera',
+            en: 'The new Three-Eyed Raven, beyond the Wall',
+          },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
       // chapter 2. Show: season 1 episode 1 (GOT101): Bran’s first execution,
@@ -3904,10 +3941,30 @@ export const season1: ThronesSaga = {
     'benjen-stark': {
       relationships: season1Relationships['benjen-stark'],
       chronicle: season1Chronicles['benjen-stark'],
-      role: {
-        it: 'Ranger dei Guardiani della notte',
-        en: 'Ranger of the Night’s Watch',
-      },
+      role: [
+        {
+          episode: 1,
+          chapter: 6,
+          value: {
+            it: 'Ranger dei Guardiani della notte',
+            en: 'Ranger of the Night’s Watch',
+          },
+        },
+        // #1951, the show's alone: he saves Bran and Meera from the dead in
+        // "Blood of My Blood" (episode 56) and tells them a White Walker
+        // stabbed him and the children of the forest kept him from turning
+        // (Game of Thrones Wiki, Benjen Stark and "Blood of My Blood"). The
+        // books never bring him back; chapter 344 only orders it.
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Ex ranger, salvato dai figli della foresta oltre la Barriera',
+            en: 'Former ranger, saved by the children of the forest beyond the Wall',
+          },
+        },
+      ],
       log: {
         it: 'Scende dalla Barriera a Grande Inverno durante la visita del re. Al banchetto parla con Jon, che gli chiede di portarlo con sé sulla Barriera.',
         en: 'He comes down from the Wall to Winterfell during the king’s visit. At the feast he talks with Jon, who asks to go back to the Wall with him.',
