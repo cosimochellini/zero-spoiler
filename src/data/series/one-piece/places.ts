@@ -104,6 +104,39 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     },
     filedHere: ['sanji', 'dracule-mihawk', 'fullbody', 'carne', 'patty'],
   },
+  'cocoyasi-village': {
+    region: 'east-blue',
+    form: 'village',
+    arc: 'arlong-park',
+    landmark: { it: 'Il campo di mandarini', en: 'The mandarin grove' },
+    log: {
+      it: 'La ciurma arriva su quest’isola cercando Nami, che è partita con la sua nave, e la trova in mano ad Arlong. Un villaggio vicino è stato raso al suolo, con le case capovolte, perché non ha pagato; questo gli versa un tributo ogni mese per restare in piedi. Ai suoi margini, una casa tra i mandarini è quella dove Nami è cresciuta.',
+      en: 'The crew comes to this island looking for Nami, who left with its ship, and finds it run by Arlong. A village nearby has been flattened, its houses turned upside down, because it did not pay; this one pays him a tribute every month to be left standing. At its edge, a house among mandarin trees is where Nami grew up.',
+    },
+    filedHere: ['arlong', 'nojiko', 'genzo', 'bell-mere', 'nezumi'],
+  },
+  'loguetown': {
+    region: 'east-blue',
+    form: 'town',
+    arc: 'loguetown-arc',
+    landmark: { it: 'Il patibolo', en: 'The execution platform' },
+    log: {
+      it: 'La città dell’inizio e della fine: qui Gold Roger è nato, e qui è stato giustiziato davanti a una folla. È l’ultima città dell’East Blue prima della Rotta Maggiore, e la ciurma ci fa tappa prima di puntare al suo ingresso.',
+      en: 'The town of the beginning and the end: Gold Roger was born here, and executed here before a crowd. It is the last town in the East Blue before the Grand Line, and the crew stops here before making for its entrance.',
+    },
+    filedHere: ['smoker', 'tashigi'],
+  },
+  'twin-cape': {
+    region: 'grand-line',
+    form: 'region',
+    arc: 'reverse-mountain',
+    landmark: { it: 'I due fari', en: 'The two lighthouses' },
+    log: {
+      it: 'Ai piedi della Reverse Mountain, dove la corrente che ha portato la nave in cima alla montagna la fa scendere nella Rotta Maggiore. Un vecchio custodisce uno dei due fari e si prende cura di una balena che sbatte la testa contro la scogliera, in attesa di una ciurma entrata nella Rotta Maggiore cinquant’anni fa e mai tornata.',
+      en: 'At the foot of Reverse Mountain, where the current that carried the ship up the mountain brings it down into the Grand Line. An old man keeps one of the two lighthouses and looks after a whale that rams its head against the cliff, waiting for a crew that sailed into the Grand Line fifty years ago and never came back.',
+    },
+    filedHere: ['laboon', 'crocus', 'mr-9'],
+  },
   'whisky-peak': {
     region: 'grand-line',
     form: 'town',
@@ -264,6 +297,29 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'The crew comes ashore on a beach made of cloud, where a winged girl and her father give it lunch and explain dials before anyone mentions the entry fee it never paid. The White Berets then find a crime in everything it does and declare the whole crew criminals of the second class. When three of them walk down Lovely Street, the island’s one shopping street, the residents step out of their way.',
     },
     filedHere: ['su', 'conis', 'pagaya', 'mckinley'],
+  },
+  'long-ring-long-land': {
+    region: 'grand-line',
+    form: 'island',
+    arc: 'long-ring-long-land-arc',
+    landmark: {
+      it: 'Il cavallo dal collo lungo nella prateria',
+      en: 'The long-necked horse on the grassland',
+    },
+    log: {
+      it: 'Un’isola piatta di grandi praterie, dove gli alberi, il bambù e gli animali crescono tutti in lunghezza. La ciurma sbarca e incontra un cavallo dal collo e dalle zampe lunghissimi, e un vecchio che ha passato dieci anni in cima a dei trampoli di bambù.',
+      en: 'A flat island of wide grassland where the trees, the bamboo and the animals all grow long. The crew goes ashore and meets a horse with a neck and legs far too long, and an old man who has spent ten years on bamboo stilts.',
+    },
+    filedHere: [
+      'tonjit',
+      'foxy',
+      'porche',
+      'hamburg',
+      'itomimizu',
+      'pickles',
+      'big-pan',
+      'kuzan',
+    ],
   },
   'water-seven': {
     region: 'grand-line',

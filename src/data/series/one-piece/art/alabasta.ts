@@ -340,6 +340,37 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
+  // The two lighthouses at the foot of Reverse Mountain, seen from the
+  // Grand Line: the cliff of the Red Line cut by the channel the sea comes
+  // down, a cape on either side, the near lighthouse in 3/4 with its lamp
+  // room in the accent and the far one small across the water (62).
+  'twin-cape': [
+    { d: 'M-4 40 H56 L66 74 M94 74 L104 40 H164' },
+    {
+      d: 'M8 44 v14 M20 44 v20 M32 44 v12 M44 44 v18 M116 44 v16 M128 44 v12 M140 44 v20 M152 44 v14',
+      role: 'ambient',
+    },
+    { d: 'M66 74 L62 124 M94 74 L98 124', role: 'soft' },
+    {
+      d: 'M72 84 l3 10 M84 80 l2 12 M78 100 l2 10 M88 104 l1 10 M74 112 l1 8',
+      role: 'ambient',
+    },
+    {
+      d: 'M-4 150 V124 Q24 112 52 120 L62 124 L66 150 M164 150 V126 Q138 114 108 122 L98 124 L94 150',
+    },
+    { d: 'M20 118 L24 70 H38 L42 118' },
+    { d: 'M22.6 102 H39.4 M23.8 86 H38.2 M29 118 v-10 h5 v10', role: 'soft' },
+    { d: 'M20 70 H42 M24 70 V58 H38 V70 M22 58 L31 50 L40 58', role: 'accent' },
+    {
+      d: 'M38 110 l3 -2 M38.5 96 l3 -2 M37.8 82 l3 -2 M2 132 l6 -4 M150 134 l6 -4',
+      role: 'ambient',
+    },
+    {
+      d: 'M126 120 L128 96 H136 L138 120 M125 96 H139 M128 96 V89 H136 V96 M126.5 89 L132 84 L137.5 89',
+    },
+    ...SEA,
+  ],
+
   // The whale side on with his head against the cliff of the Red Line, the
   // scars criss-crossing his forehead, the spout going up and his flukes
   // out of the water behind (62).
