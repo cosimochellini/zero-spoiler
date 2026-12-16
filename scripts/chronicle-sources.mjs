@@ -14,6 +14,14 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_8',
       note: 'Buggy fires a Buggy Ball, Luffy deflects it with his rubber body; Buggy splits into pieces (Bara Bara Festival) trying to reclaim his treasure from Nami, she ropes his limbs, Luffy finishes him with Gomu Gomu no Bazooka and sends him flying out of Orange Town. All resolved within episode 8, the last of the Orange Town Arc.',
     },
+    17: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_17',
+      note: 'Episode 16 ends on Shakushi cutting through the Black Cats and Luffy; episode 17 has Luffy pin Kuro with his rubber body, knock him out with Gomu Gomu no Kane, and send the crew off with him. Luffy’s History page cites the slash and the headbutt at chapter 39 (ep=16, ep2=17) and Kuro thrown back to his crew, who run, at chapter 40 (ep=17), so the story takes 40. https://onepiece.fandom.com/wiki/Chapter_40',
+    },
+    29: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_29',
+      note: 'Luffy’s History page: Gin throws the mask back (chapter 62, ep=27, ep2=28), Luffy punches through the spiked cloak (chapter 63, ep=28), breaks the spear (chapter 64, ep=28), breaks the armour with Bazooka (chapter 65, ep=29), escapes the net and wins with Ozuchi, slamming Krieg down (no page says onto the deck, so the story does not) (Krieg gets up once more and Gin knocks him out, so the story says only that he is knocked out), then falls into the sea and Sanji rescues him (chapter 66, ep=29). Episode 29’s summary: Luffy defeats Krieg, destroying his armour. https://onepiece.fandom.com/wiki/Chapter_66',
+    },
     43: {
       source: 'https://onepiece.fandom.com/wiki/Episode_43',
       note: 'Candidate was episode 43-44 (Qref ep=43,44). The map-room smashing and Arlong Park’s collapse (Kiribachi broken, maps and furniture destroyed, Gomu Gomu no Ono through the floors, building collapses, Luffy declares Nami crew) all happen within episode 43 itself; episode 44 is only the village’s celebration and departure the next day, so the story is filed at 43, not 44.',
@@ -26,9 +34,25 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_52',
       note: 'Cabaji slams a set of stocks down on Luffy, trapping him; Buggy declares the execution. Luffy’s last words are that he’ll become Pirate King, and lightning strikes Buggy and the platform an instant before the blade lands — all within episode 52, confirming the Qref ep=52 candidate. Corrected after review: an earlier pass had Buggy himself lock Luffy in the stocks, contradicting this same PR’s own buggy episode-52 story, which correctly credits Cabaji.',
     },
+    63: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_63',
+      note: 'Crocus’s account, the mast, the draw, the rematch and the painted Jolly Roger are all episode 63, which adapts chapters 104 and 105 (box). The Crocus page cites the promise at chapter 104 and the painting at chapter 105, both with ep=63, so the story takes chapter 105, which is also Laboon’s and Crocus’s own chapter. https://onepiece.fandom.com/wiki/Chapter_104',
+    },
+    66: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_66',
+      note: 'Episode 66, which adapts chapters 110 to 112 (box): Luffy finds the beaten bounty hunters, believes Zoro attacked their hosts and fights him; the two officer agents are caught in the crossfire and, when they interfere, both Straw Hats send them flying (chapter 112). Nami stops the fight in episode 67. Mr. 5, Miss Valentine and Vivi open at chapter 114, after this chapter, so they stay unnamed. https://onepiece.fandom.com/wiki/Chapter_112',
+    },
     73: {
       source: 'https://onepiece.fandom.com/wiki/Episode_73',
       note: 'Episode 73 shows the blow and the wax trap. Chapter 119 ends at the slip; Chapter 120 shows Brogy land the blow and get caught in the wax. https://onepiece.fandom.com/wiki/Chapter_120',
+    },
+    83: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_83',
+      note: 'Episode 83 and chapter 138: Wapol and two followers attack Luffy, who cannot fight back while carrying Nami and Sanji, the lapahns he helped earlier hold them back, the almost vertical cliff, the climb (three hours in the chapter, an immense struggle in the episode, so the story says hours), the collapse at the top and the rescue. Chapter 138 shows only a furry figure and Chopper is revealed in chapter 139, so the story says “a furry hand” and does not link him. Chess and Kuromarimo open at chapter 147, so they stay unnamed. https://onepiece.fandom.com/wiki/Chapter_138',
+    },
+    89: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_89',
+      note: 'Episode 89: Wapol chases Nami and Luffy stops him, the stolen armoury key, the cannon full of birds, the World Government threat, the mouth cannon, and the Bazooka after Wapol goes for Hiluluk’s flag. Chapter 150 has Nami saved, the key and the birds; chapter 151 has the threat, the cannon, the flag and the punch that sends Wapol out of sight, so the story takes 151. Chopper’s story at episode 95 tells the flag from his side, filed late with his joining. https://onepiece.fandom.com/wiki/Chapter_151',
     },
     111: {
       source: 'https://onepiece.fandom.com/wiki/Episode_111',
@@ -53,6 +77,10 @@ export const CHRONICLE_SOURCES = {
     228: {
       source: 'https://onepiece.fandom.com/wiki/Episode_228',
       note: 'Candidate 227–228. Aokiji freezes Robin at the end of 227; in 228 Luffy slides her to Usopp and Chopper, fights alone, is frozen by Ice Time and left on the ground (Aokiji cites his debt for Crocodile), and later Chopper reports both hearts beating again. Freeze and recovery are both in 228.',
+    },
+    238: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_238',
+      note: 'Episode 238, which adapts chapters 335 to 337 (box): Franky’s grudge over his house and gang, the money already spent, fire breath, swimming (so no Devil Fruit), the fist on a chain, the cyborg reveal, the brawl at the shipyard, Galley-La stepping in, Paulie and Lucci attacking Luffy, and Paulie saying a Straw Hat tried to kill Iceburg. Chapter 336 has the cyborg reveal and chapter 337 the Galley-La attack and Paulie’s accusation, so the story takes 337. https://onepiece.fandom.com/wiki/Chapter_337',
     },
     273: {
       source: 'https://onepiece.fandom.com/wiki/Episode_273',
@@ -81,6 +109,10 @@ export const CHRONICLE_SOURCES = {
     405: {
       source: 'https://onepiece.fandom.com/wiki/Episode_405',
       note: "Zoro's disappearance is 404, but this story is Luffy watching the rest of the crew vanish one by one and despairing over failing to save them; that account, ending with his own capture, closes the Sabaody Archipelago Arc at 405. Second pass: the paw-swipe order is Brook, then Usopp, then Sanji, not Usopp before Brook — corrected.",
+    },
+    409: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_409',
+      note: 'Episode 408 (chapter 514): Luffy lands, eats the mushrooms, is found by three Kuja and taken to the village, where they find he is a man. Episode 409 (chapter 515): the island of the Kuja, where men may not land (the Amazon Lily place opens at chapter 516, so the story does not name it); he wakes in a cell, is shot at, breaks out and takes Marguerite to recover his vivre card. Marguerite opens at chapter 518, after this chapter, so she stays “one of the warriors”. https://onepiece.fandom.com/wiki/Chapter_515',
     },
     413: {
       source: 'https://onepiece.fandom.com/wiki/Episode_413',
@@ -146,6 +178,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_869',
       note: 'Per the wiki’s own Observation Haki article, Luffy unlocks Future Vision at chapter 894 / episode 869 specifically against Katakuri — a precise episode, not the vague 870 candidate. Chapter (#169): 894, the last event: Luffy’s Observation Haki matches Katakuri’s; they trade blows evenly (Chapter_894: Luffy’s Observation Haki at last catches up with Katakuri’s and the fight against the Sweet Commander evens out (Observation Haki Qref chap=894 ep=869)).',
     },
+    879: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_879',
+      note: 'Episode 879 and chapter 903 (“Fifth Emperor”): Luffy thinks his bounty fell to 150,000,000, Brook counts the zeros and finds 1,500,000,000, the paper calls him a fifth Emperor, and Kaido, Big Mom and Shanks react before Brook counts. Big Mom is incredulous at the claim she lost in the episode and says she was never defeated in the chapter, so the story says she will not believe it. https://onepiece.fandom.com/wiki/Chapter_903',
+    },
     916: {
       source: 'https://onepiece.fandom.com/wiki/Episode_916',
       note: 'Candidate 914–915 (Qref ep=914,915), moved to 916 because the story includes the prison: ep 914 has the Elephant Gun that grounds Kaido and Speed’s account of Tama; ep 915 the Gear Fourth barrage and Raimei Hakke; only ep 916 has the unconscious Conqueror’s Haki knocking out the guards, Hawkins arresting him, Udon and the cell next to Kid (History Qref chap=924 ep=915, ep2=916). Luffy has no other story at 916. Tama’s survival (Inuarashi, ep 916) is left out: Luffy does not know it. Oden’s name kept out (filed 960): the story says only the ruined castle on the hill. Chapter (#169): 924, the last event: Unconscious Conqueror’s Haki drops the guards; Luffy jailed at Udon next to Kid, both swearing revenge (Chapter_924: Kid is in the next cell and both vow revenge on Kaido (Luffy/History/Wano Qref chap=924 ep=915)).',
@@ -195,6 +231,14 @@ export const CHRONICLE_SOURCES = {
     65: {
       source: 'https://onepiece.fandom.com/wiki/Episode_65',
       note: 'The full Whisky Peak rooftop fight — Miss Monday, Mr. 9, the wine barrel — resolves within this one episode.',
+    },
+    74: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_74',
+      note: 'Episode 74 adapts chapters 121 and 122 (box): Mr. 3’s candle set turning Zoro, Nami and Vivi into wax statues, Brogy restrained, and the episode ends as Luffy, Usopp and Karoo arrive while Zoro is about to cut off his legs. Chapter 122 ends the same way. The wax swords through Brogy’s hands are chapter 122 alone in the summaries read, so the story says only that he is held down. https://onepiece.fandom.com/wiki/Chapter_122',
+    },
+    83: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_83',
+      note: 'Episode 83: Vivi and Usopp find Zoro after the avalanche, they reach Bighorn, Wapol’s soldiers keep the villagers from unearthing Dalton, Zoro takes a soldier’s coat and the villagers thank him (episode 81 has him start training to keep warm). Chapter 139 holds the same: an almost naked Zoro training when the avalanche struck, the guards in the way, one beaten and his warm clothes taken. https://onepiece.fandom.com/wiki/Chapter_139',
     },
     119: {
       source: 'https://onepiece.fandom.com/wiki/Episode_119',
@@ -286,6 +330,18 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_45',
       note: 'Celebration and Nami’s permanent boarding (ep 44), the first poster (ep 45).',
     },
+    63: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_63',
+      note: 'Episode 63 and chapter 105: the useless compass, Crocus on the Log Pose, the one the pair left on the ship broken in Luffy and Sanji’s scuffle, Nami kicking both, Crocus’s own Log Pose given in thanks, and the ride to the pair’s home town. Mr. 9 opens at chapter 107, after this chapter, so the pair stay “the two strangers”, and Whisky Peak (episode 64, chapter 106) stays “their home town”. https://onepiece.fandom.com/wiki/Chapter_105',
+    },
+    78: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_78',
+      note: 'Episode 78: Nami faints with fever, there is no doctor, she gets up pretending to be well, senses the wind and has the ship change course, and a cyclone appears where they would have been. Chapter 129 ends on her collapse and chapter 130 (“Maximum Speed”) has the fever, Vivi’s urgency over Alabasta, and the cyclone avoided, with Vivi impressed by Nami’s feel for the weather, so the story takes 130. https://onepiece.fandom.com/wiki/Chapter_130',
+    },
+    84: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_84',
+      note: 'Episode 84, which adapts chapters 139 and 140 (box): Kureha tells Nami she would have died in two more days and must stay three more, Chopper looks after her, Nami asks him to be the crew’s doctor, he declines, and Kureha explains it will not be easy and tells his past. In chapter 140 Nami’s request, Chopper’s refusal and Kureha’s explanation all fall in the same chapter. https://onepiece.fandom.com/wiki/Chapter_140',
+    },
     118: {
       source: 'https://onepiece.fandom.com/wiki/Episode_118',
       note: 'Candidate was episode 117, no Qref; 117 only has Nami testing party-trick moves against Miss Doublefinger, and Tornado Tempo — the move that actually ends the fight — is not thrown until 118. Corrected to 118.',
@@ -309,6 +365,10 @@ export const CHRONICLE_SOURCES = {
     387: {
       source: 'https://onepiece.fandom.com/wiki/Episode_387',
       note: 'Episode 387 and https://onepiece.fandom.com/wiki/Chapter_492 identify the captive, show the mermaid’s capture and Nami’s decision. The cage is cut in 388. The mermaid is unnamed here because Camie’s chapter gate is 493.',
+    },
+    418: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_418',
+      note: 'Episode 418 and chapter 523: Nami lands on Weatheria, a sky island where the weather is studied as a science, and an old man’s Wind Knots, meant to cheer her up, annoy her (in the manga the gust knocks her over and she hits him). Haredas opens at episode 508, so he stays “an old man”. Her later story at episode 517 tells what she learns there. https://onepiece.fandom.com/wiki/Chapter_523',
     },
     517: {
       source: 'https://onepiece.fandom.com/wiki/Episode_517',
@@ -348,6 +408,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_40',
       note: 'No Qref citation for this beat; verified directly. Usopp fakes death with a ketchup bomb (Ketchup Boshi) to fool Chew, then burns and hammers him down; all resolved within episode 40.',
     },
+    76: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_76',
+      note: 'Episode 76: Usopp burns the painted shirt with a flaming shot, Karoo drags the oiled rope round the candle set, Luffy lights it with Mr. 3’s hair, the others are freed, Zoro beats Mr. 5 and Nami and Vivi beat Miss Valentine. In the manga the tea is chapter 124, the rope and the fire chapter 125, and the freeing and both defeats chapter 126 (“Zoro defeats Mr. 5 with Usopp’s help”), so the story takes 126. https://onepiece.fandom.com/wiki/Chapter_126',
+    },
     115: {
       source: 'https://onepiece.fandom.com/wiki/Episode_115',
       note: 'Candidate was the 113–114 range, no Qref. Episode 114\'s own Short Summary says the tide is only "beginning to turn" for Usopp and Chopper, not that they win; a line in its Long Summary claiming an earlier defeat conflicts with that and with 115\'s own Short Summary, which says they "finally manage to defeat" the pair — read as a wiki inconsistency, since an episode\'s Short Summary is the more reliable single statement of what it resolves. Corrected to 115.',
@@ -382,7 +446,7 @@ export const CHRONICLE_SOURCES = {
     },
     420: {
       source: 'https://onepiece.fandom.com/wiki/Episode_420',
-      note: 'Corrected from 419–420 to 420: Usopp lands, is attacked by a beetle, saved by a giant of the island, attacked by man-eating plants, and told the island is the Swindling Forest — all resolves in 420. The giant isn’t a filed character, so he’s described generically.',
+      note: 'Corrected from 419–420 to 420. Cut to what both media show (#2143), checked against Chapter 524 (https://onepiece.fandom.com/wiki/Chapter_524) and Heracles (https://onepiece.fandom.com/wiki/Heracles, Qref chap=524 ep=420): Heracles kills the beetle and introduces himself, a man-eating plant attacks while Usopp looks at a strange fruit, Heracles saves him again. Dropped as anime-only or unconfirmed in the chapter: the echo, eating the beetle on the spot, the bite into the fruit, the swarm of plants, and the Swindling Forest and Greenstone names (Chapter 524 names only the Boin Archipelago; Greenstone is cited only by Episode 420 and an unreferenced Usopp/History line). Heracles is filed at 420/524, so he is named.',
     },
     515: {
       source: 'https://onepiece.fandom.com/wiki/Episode_515',
@@ -550,11 +614,11 @@ export const CHRONICLE_SOURCES = {
     },
     88: {
       source: 'https://onepiece.fandom.com/wiki/Episode_88',
-      note: 'Chopper’s solo fight against Chessmarimo, cycling through Guard, Brain and Arm Point, resolves within this one episode, before he formally joins the crew (ep 95).',
+      note: 'Chopper’s solo fight against Chessmarimo, cycling through Guard, Brain and Arm Point, resolves within this one episode, before he formally joins the crew (91/154). Chapter (#2143): 149, where Chopper’s kick to the chin knocks Chessmarimo out and Luffy, watching, loses Wapol (https://onepiece.fandom.com/wiki/Chapter_149).',
     },
-    95: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_95',
-      note: 'Filed late: the flag (87), the shut-up-and-come line (89), the knives (90), the sakura (91). The dossier files the crew at 91.',
+    91: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_91',
+      note: 'Moved from 95 (#2143): the last event, Chopper aboard the Going Merry as the crew’s doctor, is episode 91 and Chapter 154 (https://onepiece.fandom.com/wiki/Chapter_154); the shut-up-and-come line, the knives and the sakura are episode 90 and Chapters 152–153. Pinned at 154; the chapter table is unchanged by the pin (archive:table). The dossier files the crew at 90/152.',
     },
     162: {
       source: 'https://onepiece.fandom.com/wiki/Episode_162',
@@ -726,7 +790,7 @@ export const CHRONICLE_SOURCES = {
     },
     418: {
       source: 'https://onepiece.fandom.com/wiki/Episode_418',
-      note: "Corrected from the issue's guess of exploring Vegapunk's lab (that starts at ep 508, already told by the existing 514 entry): 418 has Franky flung onto the snow island by Kuma, mistaken for game by a hunter and his grandson, and given an unwanted comic personality shift by tea at the local hospital — resolves within this episode.",
+      note: 'Cut to what both media show (#2143): Chapter 523, pages 16–17 (https://onepiece.fandom.com/wiki/Chapter_523), and episode 418 share the landing on the snow island, the cyborg dog that takes him for prey, the warm clothes he refuses and the dance (Kitton and Taroimo, Qref chap=523 page=16-17 ep=418). The hospital and the tea are anime-only (Episode 418, Anime Notes; Kitton, Anime and Manga Differences), so the story no longer tells them.',
     },
     514: {
       source: 'https://onepiece.fandom.com/wiki/Episode_514',
@@ -788,7 +852,7 @@ export const CHRONICLE_SOURCES = {
     },
     421: {
       source: 'https://onepiece.fandom.com/wiki/Episode_421',
-      note: 'Last episode of the Amazon Lily Arc: Brook, blown away by Kuma’s attack, lands on Namakura Island and is mistaken for a demon by cultists seeking revenge on the Longarm Tribe — resolves fully within this episode.',
+      note: 'Last episode of the Amazon Lily Arc: Brook, blown away by Kuma’s attack, lands on Namakura Island and is mistaken for a demon by cultists seeking revenge on the Longarm Tribe — resolves fully within this episode. Both media (#2143): Chapter 524 (https://onepiece.fandom.com/wiki/Chapter_524) and Brook/History (Qref chap=524 ep=421) show the ritual, the frightened girl, the panties brought for fear the demon goes back, men’s included. The unsourced gratitude and the whole village became the cult.',
     },
     515: {
       source: 'https://onepiece.fandom.com/wiki/Episode_515',
@@ -1018,6 +1082,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_738',
       note: 'Corrected from the candidate’s 746: the Sabo wiki page Qrefs the Vivre Card scene to chapter 794 / episode 737–738; Episode_738’s own short summary confirms Sabo gives a Vivre Card of Luffy to the Straw Hats. Chapter (#169): 794, the last event: Sabo gives Zoro a Vivre Card, entrusts Luffy to the crew and leaves on a flock of birds (Chapter_794 has the Vivre Card given to Zoro and the exit on the birds (Sabo Qref c794 chap=794 ep=737)).',
     },
+    888: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_888',
+      note: 'Episode 888 and chapter 908: Sabo infiltrates disguised as a guard (chapter 905), Rosward rides and hurts Kuma at will, the commanders keep Sabo from getting worked up in the cave Morley made, say Kuma would not be himself even if freed and that the Government made an example of him, and Sabo answers success or death. In the episode Karasu catches him as he charges; the chapter says only that they keep him from getting worked up, so the story says he wants to go after them. https://onepiece.fandom.com/wiki/Chapter_908',
+    },
     1120: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1120',
       note: 'Corrected from the candidate’s 1116, which is only the start of the Momoiro Island meeting: the Imu/First-Twenty theory is Qref’d to chapter 1086 / episode 1120, confirmed by that episode’s own short summary, in which Ivankov reasons that Imu is Nerona Imu of the First Twenty. Corrected again after review (round 4 of PR #66): an earlier pass had the theory go unvoiced by all three, contradicting the episode’s own summary and the sibling monkey-d-dragon entry at the same episode; Ivankov now voices the suspicion in both stories, as the wiki does. Chapter (#169): 1086, the last event: Sabo reports Lulusia’s destruction and Im; Ivankov suspects Im is one of the First Twenty (Chapter_1086: the same deduction by Ivankov (Qref chap=1086 ep=1120)).',
@@ -1165,6 +1233,10 @@ export const CHRONICLE_SOURCES = {
     838: {
       source: 'https://onepiece.fandom.com/wiki/Episode_838',
       note: "Matches the issue's candidate exactly. The flashback (started 836) resolves by 838's end: Carmel, the other children and the table vanish without explanation the night before the planned sale, and Streusen seizes the opportunity to shape Linlin's ambitions. Second pass: the story originally stated the sale to Cipher Pol as the confirmed cause, but the source (episode 837) leaves the disappearance itself unexplained — the sale was only the plan for the following day, and the Charlotte Linlin wiki page itself calls it a mysterious disappearance; corrected to match. #409 audit: Episode 837 has Carmel take the children from Elbaph to another island, where the giants build a new Sheep's House, before the birthday; the story now says so.",
+    },
+    887: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_887',
+      note: 'Episode 887 and chapter 907: Big Mom calls Kaido to say she is going to Wano for Luffy’s head, Kaido objects with his own grudge, she insists they cooperate as in the old days (the episode summary has her propose an alliance), and New Marineford intercepts the call. https://onepiece.fandom.com/wiki/Chapter_907',
     },
     946: {
       source: 'https://onepiece.fandom.com/wiki/Episode_946',
@@ -1362,6 +1434,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_67',
       note: 'Threshold entry. Her real name slips out to the Unluckies, and the crew of five agrees to escort her home, both within this episode.',
     },
+    80: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_80',
+      note: 'Episode 79 ends on Vivi being shot; the Drum Island place opens at chapter 134, so the story says “a winter island”; episode 80 has her stop Luffy, tell him not everything is settled by fighting, and the villagers’ leader let the crew in. Chapter 132 holds all of it: the shot at Sanji, Vivi wounded, Luffy stopped, the plea for help (the bow is the chapter’s alone, so the title says only that they ask), the chief letting them in. Dalton opens at chapter 135, after this chapter, so he stays unnamed. https://onepiece.fandom.com/wiki/Chapter_132',
+    },
     104: {
       source: 'https://onepiece.fandom.com/wiki/Episode_104',
       note: 'Baroque Works learns Mr. 0 is Crocodile, and the Long Summary confirms the Luffy/Vivi argument and his line about risking their lives together.',
@@ -1373,6 +1449,10 @@ export const CHRONICLE_SOURCES = {
     129: {
       source: 'https://onepiece.fandom.com/wiki/Episode_129',
       note: 'Bon Kurei’s decoy, the harbour farewell and the crew’s silent answer with the X-marked arms are all in this episode’s Long Summary.',
+    },
+    885: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_885',
+      note: 'Episode 885: Vivi, Rebecca and Shirahoshi talk about Luffy, Wapol (ruler of another kingdom) has an unpleasant encounter with Vivi, and Dalton and Kureha arrive for a happy reunion; the episode notes say Dalton scares Wapol away. Chapter 906 holds the same: Wapol mocks Vivi and her father, Dalton and Kureha step in, and Dalton transforms and tells Wapol they stand on the same footing as kings. https://onepiece.fandom.com/wiki/Chapter_906',
     },
     886: {
       source: 'https://onepiece.fandom.com/wiki/Episode_886',
@@ -1429,6 +1509,10 @@ export const CHRONICLE_SOURCES = {
     488: {
       source: 'https://onepiece.fandom.com/wiki/Episode_488',
       note: 'Corrected after review from 489 to 488: episode 488’s own Long Summary has Koby yelling that it’s enough, Akainu moving to execute him, and Shanks stopping the blow with his sword (then picking up the Straw Hat and announcing he will end the war) all resolving within it — episode 489 covers a disjoint later scene. Consistent with the shanks chronicle’s own episode-489 story, which covers what happens next.',
+    },
+    879: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_879',
+      note: 'Episode 879 and chapter 903: Koby is not given his rank, which opens at episode 880. Escorting the Dressrosa and Prodence ships, Koby deflects the submarine’s torpedo, Helmeppo has taken out the pirates, the royals thank a humble Koby, Rebecca hands him the paper with Luffy on it, and she sees through him: the chapter has her ask whether he is a fan, the episode whether they are friends, so the story says only that she asks about him and Luffy. The flashback to Alvida’s ship in the episode is left out. https://onepiece.fandom.com/wiki/Chapter_903',
     },
     1122: {
       source: 'https://onepiece.fandom.com/wiki/Koby',
@@ -3662,6 +3746,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_71',
       note: 'Episode_71 short summary: Nami and Usopp meet Brogy, who asks for alcohol, beheads the T. rex that bit him, introduces himself as Elbaph’s strongest warrior, treats them as guests and roasts dinosaur meat while they play dead; elsewhere Dorry tells Luffy about the duel that has lasted a hundred years and resumes whenever the volcano erupts. Chapter_116, which the episode adapts, gives the same scenes. The record opens here, so the chronicle opens here.',
     },
+    77: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_77',
+      note: 'Episode 77: Brogy mourns Dorry, Dorry wakes up, and the giants kill the Island Eater as it swallows the Going Merry, opening the way to Alabasta. In the manga Dorry wakes in chapter 127 and the strike through the fish is chapter 129 (“a powerful attack which pierces the monster from end to end”), so the story takes 129. The weapons breaking is told at the start of episode 78, so it is left out. https://onepiece.fandom.com/wiki/Chapter_129',
+    },
     1180: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1180',
       note: 'Episode_1180 short summary: Im (spelled Imu on the wiki), noting that Elbaph has had no king since Harald died, decides to turn Dorry and Brogy into demons, the nearby members of the Giant Warrior Pirates are transformed too and all are ordered to kill Jarul, who refuses to flee. Chapter_1150 (pages 2 to 15): the magic circle, Brogy grabbing Gunko’s body, Im shooting off his hand, the magic circle binding him to a pact that trades lifespan for immortality and strength, and Im speaking through Gunko’s body. The Brogy page says his left hand; the chapter says hand, and the story follows the chapter. Dorry has no chronicle of his own: his transformation is told in this story.',
@@ -3677,6 +3765,14 @@ export const CHRONICLE_SOURCES = {
     '410:516': {
       source: 'https://onepiece.fandom.com/wiki/Chapter_516',
       note: 'Added by #1829. Chapter_516 and Episode_410 both: the warship kept off by the treaty after killing a Sea King, the summons for Ace’s execution in a week or the loss of her title, the refusal, the demand for the cargo, forgiven because she is beautiful, the crew turned to stone, the vice admiral alone holding out with a knife in his hand, two days. Momonga stays unnamed, since his record opens at chapter 523.',
+    },
+    '415': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_415',
+      note: 'Episode 415: the choice between a ship and the statues, Luffy choosing the women, the mark shown at the palace, the news of the World Noble, the sisters’ past as slaves, Luffy not thinking less of her, and the ship lent. Chapter 521 (“Hoof of the Celestial Dragon”) holds the same. Nyon reads the news in the manga but opens at chapter 522, after this chapter, so she is left out. https://onepiece.fandom.com/wiki/Chapter_521',
+    },
+    '417': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_417',
+      note: 'Episode 417: Nyon gets Hancock up by saying Luffy wants to see her, Luffy asks her to answer the summons so he can reach Impel Down, she agrees to her family’s shock, Nyon names the love sickness, and they board Momonga’s ship. Chapter 522 has the illness, the request, the sisters’ protest and the love sickness; chapter 523 has her board Momonga’s ship with Luffy hidden, so the story takes 523, also Momonga’s chapter. Impel Down opens at episode 422 (chapter 525), so the story says “the great prison”. https://onepiece.fandom.com/wiki/Chapter_523',
     },
   },
   'arlong': {
@@ -3719,6 +3815,328 @@ export const CHRONICLE_SOURCES = {
     '982:980': {
       source: 'https://onepiece.fandom.com/wiki/Chapter_978',
       note: 'Added by #1829. Chapter_977-978 / Episode_982: Queen’s concert and the Tobiroppo not answering his call, the six introduced apart, Ulti and Page One, who would replace Queen, Drake asked, Who’s-Who telling the two to be quiet, why all six were summoned, an order from Kaido. The meeting with Kaido (chapter 979) is left out.',
+    },
+  },
+  'alvida': {
+    1: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1',
+      note: 'Threshold entry (#2128). Alvida History, Qref chap=2 ep=1: she keeps Koby as her cabin boy, Luffy defies her vanity and Koby joins him, her strongest blow bounces off his rubber body and a Gomu Gomu no Pistol knocks her out. Koby’s answer and the hag line are Chapter_2 and Episode_1. Chapter: 2, the record’s own; the manga tells it in chapter 2 (Episode_1 Anime Notes: the episode is based on chapter 2). The flight into the sea is left out, as the two media stage the knock-out differently.',
+    },
+    53: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_53',
+      note: 'Alvida History, Qref chap=98 page=5-11 ep=52: she finds Luffy at Roger’s scaffold, declares her love and has him trapped; Qref chap=99 ep=52: the lightning; Qref chap=100 page=4-7, 22 ep=53: Smoker catches her and Buggy in a net that drains their powers, they get free and resolve to follow Luffy. The Slip-Slip Fruit opens at 52/98; the story says only that she ate a Devil Fruit. Chapter: 100, the last event (the net and the resolve).',
+    },
+    422: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_422',
+      note: 'Long Summary: Momonga’s ship, carrying the hidden Luffy, passes Buggy’s ship; the crew wants to free Buggy and gives the rescue up after Alvida weighs in. Chapter_525: Alvida tells the crew the ship cannot reach the prison, and they agree to give Buggy up. The two media word her reasons differently (Calm Belt and Gates of Justice in the manga, a small boat in the anime), so the story says only that she points out how impossible it is. Chapter: 525.',
+    },
+  },
+  'gold-roger': {
+    1: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1',
+      note: 'Threshold entry (#2128). Chapter_1 opens on the narration of Roger’s execution and last words, and Episode_1 opens on the same scene. Nothing past chapter 1 is told. Chapter: 1, the record’s own.',
+    },
+    968: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_968',
+      note: 'Long Summary: Buggy falls ill with a fever, he and Shanks stay behind; the crew finds the island untouched for centuries, Roger names it Laugh Tale, the news calls him the first Pirate King. Chapter_967 tells the same, ending on the laughter and the name. Joy Boy opens at 1148/1115 and is left out; the straw hat handed to Shanks is in the episode summary only and is left out. Chapter: 967. Verifier (#2150): Italian wording only.',
+    },
+    969: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_969',
+      note: 'Long Summary: Roger picks up Shanks and Buggy, is dying of an illness, disbands the crew; Rayleigh takes the ship to bring the crew home, Oden first to Wano. Chapter_968 tells the disbanding and Oden’s return. Crocus’s medicine is left out. Chapter: 968. Verifier (#2150): the Marines and other pirates closing in is the anime’s addition and is cut; Roger leaves the ship first, on an island, and Rayleigh takes the others home (Chapter_968).',
+    },
+  },
+  'helmeppo': {
+    2: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_2',
+      note: 'Threshold entry (#2128). Long Summary: Helmeppo destroys Rika’s onigiri, the one-month deal, he reveals he will execute Zoro anyway and Luffy assaults him. Helmeppo History Qref name=debut and chap=4 ep=2. Rika (2/4) is linked, so chapter 4, the record’s own.',
+    },
+    3: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_3',
+      note: 'Helmeppo History: Qref chap=4 ep=2 (Luffy takes him captive), chap=5 ep=2 (dragged as a guide and human shield, he faints). Long Summary of Episode_3 and Chapter_6: he holds Koby hostage at gunpoint, Luffy punches him, Zoro cuts Morgan down from behind. Chapter: 6, the last event.',
+    },
+    68: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_68',
+      note: 'Long Summary: chore boys at the base, Helmeppo blames Luffy and cries on the escort ship fearing his father’s execution; Morgan slashes Garp, breaks his chains, takes Helmeppo hostage and escapes in a small boat; Helmeppo refuses to obey him. Helmeppo History: cover stories 88-97 (escape) and 102-119; Morgan History Qref cover=106 ep=68: Helmeppo, soaking wet, returns to Garp’s ship. Garp opens at 313/431, so he stays the vice admiral. The trip to headquarters (up to cover 119) is told in the 315 story instead. Chapter: 106, the last event. Verifier (#2150): Italian wording only (tuttofare).',
+    },
+    315: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_315',
+      note: 'Helmeppo History, Qref name=c432 and chap=433 ep=315: he and Koby attack Zoro and Luffy at Water Seven and are beaten; Luffy and Zoro do not know who Helmeppo is until he reminds them; the two promise to meet Luffy again in the New World, stronger. History (cover 102-119): Garp took both to Marine Headquarters to train them. Chapter: 433. Verifier (#2150): Koby has to tell Luffy who he is too (Chapter_432).',
+    },
+    880: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_880',
+      note: 'Added after the verifier (#2150): his lieutenant commander step at 880. Chapter_903: on the way to the Levely the Dressrosa and Prodence ships are attacked by a submarine holding Princess Komane; Captain Koby deflects the torpedo and Lieutenant Commander Helmeppo has beaten the pirates; the royals thank them. Episode_879 tells the same rescue; the story is filed at 880, with the rank step, the later of the two. Komane is not a record and stays a princess. Verifier pass 3: only Koby is thanked. Chapter: 905, not 903: the story names Lieutenant Commander Helmeppo and Captain Koby, and both rank steps are filed at episode 880 without a chapter, so they open at 905, the chapter episode 880 derives. A later gate, and no anchor moves.',
+    },
+  },
+  'morgan': {
+    2: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_2',
+      note: 'Threshold entry (#2128). Long Summary: the tyrannical Captain Morgan has a statue of himself raised on the roof, Luffy destroys it, Koby is seen untying Zoro. Chapter_4 tells the statue and ends as Koby is spotted. Verifier (#2150): the order to fire is chapter 5 in the manga, so the story ends on Koby caught in the yard and the pin stays at chapter 4, which leaves the derived chapter of episode 2 where it was. The Rika order and the death sentence are left out. Chapter: 4.',
+    },
+    3: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_3',
+      note: 'Long Summary: Morgan orders his men on, joins with his axe hand, Helmeppo holds Koby hostage, Zoro cuts Morgan down as he attacks Luffy from behind. Morgan History Qref chap=7 ep=3: his defeat is immediately celebrated by his own troops. Chapter: 7. Verifier (#2150): his imprisoned status and dismissal sit at 3/7, so the story now tells the arrest too (Long Summary: the Marines discharge and arrest their own captain).',
+    },
+    68: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_68',
+      note: 'Long Summary: the escort ship, Garp’s sleep, the slash, the broken chains, Helmeppo as hostage and the escape in a small boat. Morgan History: Qref cover=92, 93 and 96, all ep=68 (presented shackled, slashes Garp, sails off in a lifeboat with Helmeppo). Garp stays the vice admiral (opens at 313/431). Chapter: 96, the pin his alive status already holds.',
+    },
+  },
+  'benn-beckman': {
+    4: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_4',
+      note: 'Threshold entry (#2128). Benn Beckman History and Higuma History, Qref chap=1 ep=4 page=30-40: he tells Shanks to leave the bandits to him and beats them alone; Higuma escapes with a smoke bomb, taking Luffy. Where his cigarette lands differs between the media and is left out. Chapter: 1, the record’s own. Verifier (#2150): Italian wording only.',
+    },
+    488: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_488',
+      note: 'Long Summary: Kizaru almost finishes Luffy, Benn Beckman holds him at gunpoint, Shanks has stopped Akainu’s blow at Koby and picks up the straw hat to end the war. Chapter_579 tells the same (Beckman threatens to shoot if Kizaru moves). Chapter: 579.',
+    },
+    1081: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1081',
+      note: 'Long Summary: the crew wants to see Luffy, Shanks decides not to meet him, Bartolomeo burned the Red Hair flag on their territory, the crew heads for the One Piece. Chapter_1054: Shanks looks at Luffy’s new poster and tells Benn Beckman it is time to claim the One Piece. Chapter: 1054.',
+    },
+  },
+  'yasopp': {
+    9: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_9',
+      note: 'Threshold entry (#2128). Long Summary: Luffy deduces Usopp is the son of Yasopp of Shanks’ crew. Chapter_25: Luffy asks whether his father is Yasopp, met him in Foosha Village, his favourite of the crew; flashback of the shooting and the talk of his son; Usopp says he is proud of his father. Yasopp History Qref name=c25nr2. The apple shot is told only as showing his aim. Chapter: 25, the record’s own. Verifier (#2150): the talk on the cliff, where Luffy is sure Yasopp still sails with Shanks and Usopp says he is proud of him, is episode 10 and is cut.',
+    },
+    1081: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1081',
+      note: 'Long Summary: everyone except Yasopp, afraid to face Usopp, wants to see Luffy; Shanks decides not to meet him. Yasopp History Qref name=c1054: not mentally ready to reunite with his son. Chapter: 1054.',
+    },
+    1156: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1156',
+      note: 'Long Summary: Bartolomeo burns the Red Hair flag, drinks the poison he was told to give Luffy, the poison is fake, Yasopp destroys the Barto Club ship with one shot, the crew’s status unknown. Chapter_1126 tells the same, as a flashback a month earlier. Gartel Island is not a record and is left unnamed. Chapter: 1126.',
+    },
+  },
+  'higuma': {
+    4: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_4',
+      note: 'Threshold entry (#2128). Higuma History, Qref chap=1 ep=4 page=13-18 (bar, smashed bottle, shelf, cowards), page=23-24 and 39 (return, Luffy attacks), page=25-29 and 30-40 (the pirates return, Beckman beats the gang, smoke bomb, the dinghy, Luffy kicked overboard, the sea monster). The bounty of 8,000,000 is his own boast in chapter 1. The Lord of the Coast opens at 504 and is called only a sea monster. Chapter: 1. Verifier (#2150): Italian wording only.',
+    },
+  },
+  'mohji': {
+    6: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_6',
+      note: 'Threshold entry (#2128). Mohji History: Qref chap=12 ep=6 (sent after Zoro, Richie smashes the cage and Luffy through a building), chap=13 ep=6 (the pet shop burns, Luffy beats Richie), chap=15 ep=6 (he warns Buggy about the Devil Fruit before Luffy arrives). Chapter: 21, the record’s own. Verifier (#2150): who sets the shop alight differs between the media, so the story says only that it goes up in flames; in the manga Mohji faints before he can warn Buggy, so he only returns to report his defeat.',
+    },
+    53: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_53',
+      note: 'Mohji History, Qref chap=99 ep=52 (sent to burn the ship) and chap=100 ep=53 (the rain stops it, Usopp finds him, he rejoins the crew after the escape). How Mohji is put out of action differs (he slips in the manga, Marines fire on him in the anime), so the story says only that he gets nothing done. Chapter: 100.',
+    },
+  },
+  'cabaji': {
+    7: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_7',
+      note: 'Threshold entry (#2128). Cabaji History: Richie as a shield against the returned Buggy Ball, the unicycle, fire breath and strikes at the wound (Qref chap=16 ep=7), Luffy stops Buggy’s hand, Zoro cuts his own side, Oni Giri, common thieves and pirates (Qref chap=17 ep=7). Chapter: 21, the record’s own. Verifier (#2150): Zoro cuts his own side before Buggy’s hand, so the two are reordered.',
+    },
+    52: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_52',
+      note: 'Long Summary: Cabaji slams the stocks down on Luffy; Buggy declares the execution; lightning strikes the platform. Chapter_98: Cabaji traps Luffy; Chapter_99: the lightning. The question about Zoro is in Chapter_98 and Episode_52. Chapter: 99, the last event.',
+    },
+  },
+  'kaya': {
+    9: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_9',
+      note: 'Threshold entry (#2128). Long Summary: Kaya, protected by Klahadore after her parents’ deaths; Usopp, the only one who makes her happy, is barred but sneaks in; the crew follow and Klahadore confronts them for trespassing. Kaya History Qref name=debut and chap=24 ep=9. Chapter: 24, the record’s own.',
+    },
+    14: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_14',
+      note: 'Kaya History Qref chap=31 ep=13: Merry reveals the truth. Long Summary of Episode_14: she arrives at the north slope, offers her fortune, Kuro refuses (he wants peace), she aims a pistol and he talks down her guard with their three years; Luffy’s Gomu Gomu no Pistol floors Kuro. Chapter_34: Kaya appears, Kuro will not negotiate. Chapter: 34, the last event (one above the derived 33). Verifier (#2150): the pistol is dropped in the manga and taken by Usopp in the anime, so the story says only that it ends up on the ground, and drops the tears; north slope, not coast.',
+    },
+    17: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_17',
+      note: 'Kaya History: Qref chap=35 ep=15 (the children flee with her), chap=39 ep=17 (Jango forces the will, the shovel, Zoro cuts a branch, Usopp’s shot), chap=41 ep=17 (Kaya presents the ship). The Going Merry opens at 18/41 and is left unnamed; the doctor wish is left out. Chapter: 41. Verifier (#2150): Jango raising his blade over her was not on the pages; he moves in to kill her.',
+    },
+  },
+  'kuro': {
+    12: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_12',
+      note: 'Threshold entry (#2128). Chapter_26 and Episode_10: Klahadore is Captain Kuro, supposedly executed three years ago, planning with Jango to kill Kaya for her fortune; Chapter_27: Usopp’s warning is not believed. Chapter_28 and Episode_12: on the night before the attack he finds the third-anniversary glasses made for him, crushes them in front of Merry, the Cat Claws, Merry cut down. Merry opens at 13/31 and is called only the old servant. Chapter: 28, the record’s own.',
+    },
+    17: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_17',
+      note: 'Kuro History and Chapter_37 to Chapter_40: Luffy breaks one glove’s blades with a rock, Kuro rejects his crew and vows to kill them, Jango included, attacks them, Luffy wraps him and headbutts him, throws him to his crew, who leave. Episode_17 tells the end (Gomu Gomu no Kane, the crew carries him off). Chapter: 40.',
+    },
+  },
+  'jango': {
+    10: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_10',
+      note: 'Threshold entry (#2128). Jango History and Chapter_26: the moonwalking hypnotist puts the children and himself to sleep, meets Klahadore on the shore, the accident and the will; Luffy falls asleep and drops off the cliff. Kuro opens at 12/28 and is not named. Chapter: 26, the record’s own.',
+    },
+    17: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_17',
+      note: 'Chapter_30 and Episode_13: the hypnosis of the beaten crew and of Luffy. Jango History and Kaya History Qref chap=39 ep=17: he forces Kaya to sign, Zoro cuts a branch, Usopp’s shot. The later Marine cover story is not told. Chapter: 39.',
+    },
+  },
+  'zeff': {
+    20: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_20',
+      note: 'Threshold entry (#2128). Long Summary: Luffy deflects the Marines’ cannonball, it blasts a hole in the Baratie’s roof and injures Zeff; with no money Luffy must work a year as chore boy and Zeff refuses to negotiate. Chapter_44: Zeff will not shorten the term. Chapter: 46, the record’s own.',
+    },
+    23: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_23',
+      note: 'Episode_22 and Chapter_47: Krieg’s guns open fire and Zeff gives the food. Long Summary of Episode_23: Zeff calls the Krieg Pirates defeated in the Grand Line, Krieg recognises a former pirate who fought only with his legs and retired after losing one, demands his logbook. Chapter_48 adds the restaurant. The refusal is manga-told only and left out; the epithet is left out. Don Krieg (22/50) is linked, so chapter 50.',
+    },
+    30: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_30',
+      note: 'Chapter_67: the cooks and Zeff call Sanji’s soup bad, Zeff asks Luffy to take Sanji, Sanji overhears. Chapter_68 and Episode_30: Sanji agrees, kneels and thanks Zeff, who sends him off. Sanji 26 story: Zeff gave his leg to keep him alive. Chapter: 68.',
+    },
+  },
+  'gin': {
+    21: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_21',
+      note: 'Threshold entry (#2128). Gin History, Qref name=Starve and name=Luffy: starved three days, fights past the guards, Patty throws him out, Sanji feeds him, he warns Luffy off the Grand Line; Qref chap=45 ep=21: he returns to his ship. Don Krieg opens at 22/50 and is not named. Chapter: 47, the record’s own.',
+    },
+    28: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_28',
+      note: 'Gin History: Qref chap=56 ep=26 (Zeff hostage), Tonfa and Demon (Pearl struck down, battle commander, Man-Demon), Gin vs. Sanji (he cannot kill Sanji), Poison (MH5, the mask thrown to Luffy). Episode_28 is the poison. Chapter: 62, the chapter of the poison gas (Verifier (#2150), moved from 63; the chapter table does not move).',
+    },
+    29: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_29',
+      note: 'Long Summary: Gin strikes Krieg down, orders the retreat, promises to meet Luffy’s crew on the Grand Line, the Baratie’s supply ship. Chapter_66: Gin knocks Krieg out with a punch to the stomach; Chapter_67: the message to Sanji for Luffy. His death is not told (status presumed dead). Chapter: 67.',
+    },
+    1150: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1150',
+      note: 'Gin History and Don Krieg History, Qref name=c1117 (chap=1117 page=2 ep=1150): two years later Gin, Krieg and Pearl are on Hachinosu listening to Vegapunk’s broadcast. Chapter_1117: pirates on Hachinosu talk of treasure on the sea floor. Matches his alive status at 1150/1117. Chapter: 1117.',
+    },
+  },
+  'don-krieg': {
+    22: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_22',
+      note: 'Threshold entry (#2128). Long Summary: Krieg enters with Gin begging for food, Sanji gives rice, Krieg betrays the Baratie, demands food for a hundred men and the ship, Patty’s explosive fails on his armour, guns emerge, Zeff gives the food. Gin History Qref chap=46 ep=22: he attacks Sanji. Chapter: 50, the record’s own.',
+    },
+    23: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_23',
+      note: 'Chapter_49: Krieg shoots a crewman who objects to the Grand Line, the galleon is cut in half. Long Summary of Episode_23: the fleet destroyed by a single man. Mihawk opens at 24/50 and is called only the swordsman who destroyed the fleet. Chapter: 50, the record’s own.',
+    },
+    29: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_29',
+      note: 'Long Summary: the Daisenso, both Bazookas shattering the armour, the net, the final blow, Sanji’s rescue, Gin knocks him out and escorts him away. Chapter_64 to Chapter_66 tell the same; Chapter_67 the departure. Chapter: 67. Verifier (#2150): the great battle spear is the last of his weapons, not the first. His affiliation step Defeated, fled moves from episode 30 to 29/67 to open with this story.',
+    },
+  },
+  'hatchan': {
+    31: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_31',
+      note: 'Threshold entry (#2128). Hatchan History, Qref name=debut (chap=69 page=15-16 ep=31): Arlong calls him to ferry the Marines, he laughs at the captain’s mouse face, Arlong scolds him, the Octopus Pot. Nezumi opens at 36/84 and is not named. Chapter: 74, the record’s own.',
+    },
+    33: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_33',
+      note: 'Hatchan History: Qref chap=73 page=2-5, 14 ep=33 (roasting a pig, takes Zoro for a guest, the ride to Cocoyasi) and chap=74 page=5-14 ep=33 (swears revenge, realises who the guest was). Kuroobi opens at 36/75 and is not named. Chapter: 74.',
+    },
+    39: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_39',
+      note: 'Hatchan History Qref chap=84 ep=39: the advantage over the wounded Zoro, the collapsing pillar, six swords, Johnny’s and Yosaku’s swords. Chapter_85: Zoro defeats him. Chapter: 85.',
+    },
+    388: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_388',
+      note: 'Added after the verifier (#2150). Hatchan History: Qref chap=491 page=6-8, 14 ep=386 (goes after the Macro Pirates, beaten and caught with the Flying Fish Riders), chap=492 page=7-19 ep=387 (inks himself, Sanji’s trick, warns them it is a trap, Nami saves him for Camie’s sake), chap=493 page=2, 7-11 ep=387 ep2=388 (freed by Zoro, punches Macro’s crew out of the base). His takoyaki seller role opens at 386/491. Camie and Pappag (385/493) are linked, so chapter 493. Verifier pass 3: the Flying Fish Riders stay unnamed (a gang) because Duval opens at 391/497; his status now records the capture at 386/491 and the freeing at 388/493. Chapter: 493.',
+    },
+    396: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_396',
+      note: 'Long Summary: Camie sold to Charlos for 500,000,000, Hatchan restrains Luffy with all his arms and is revealed as a fish-man, Charlos shoots him, he apologises and speaks of making amends to Nami, Luffy punches Charlos. Chapter_502 tells the same. Chapter: 502.',
+    },
+  },
+  'nojiko': {
+    32: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_32',
+      note: 'Threshold entry (#2128). Long Summary: Usopp brought to Nojiko’s house, told of Nami’s allegiance, Nojiko her adopted sister, the monthly tribute and Gosa Village, Arlong confronts Genzo, Usopp shoots him with the slingshot. Nojiko History Qref chap=70 and 71 ep=32. Chapter: 77, the record’s own. Verifier (#2150): Gosa Village was destroyed because one of its people could not pay.',
+    },
+    37: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_37',
+      note: 'Nojiko History Qref chap=80 ep=37: shot in the back trying to stop Nami attacking Nezumi; she joins the village’s revolt. Nezumi History Qref chap=76 page=19 ep=34 (Arlong’s tip). Nezumi (36/84) is linked, so chapter 84.',
+    },
+    41: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_41',
+      note: 'Nojiko History: Qref chap=84 and 85 ep=39 (diving with Genzo, stretching his neck, taking turns at the rock), chap=89 ep=41 (Hatchan attacks Sanji, Nojiko shields him, his wounds reopen, Luffy freed). Chapter: 89. Verifier (#2150): she puts herself between Hatchan and Sanji to shield him.',
+    },
+  },
+  'genzo': {
+    32: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_32',
+      note: 'Threshold entry (#2128). Long Summary: Arlong confronts Genzo for a weapon, decides to execute him, Usopp shoots Arlong, Arlong lifts a house and slams it into the next. Genzo History Qref chap=72 ep=32; Chapter_72: to remind the village resistance is useless. Chapter: 77, the record’s own.',
+    },
+    37: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_37',
+      note: 'Genzo History: Qref chap=79 ep=36 (two pistols, Kuroobi’s scars), chap=81 ep=37 (banished Nami, learned her plan from Nojiko, kept it secret, reveals it to her), name=Enough patience (the march). Chapter: 81.',
+    },
+    44: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_44',
+      note: 'Genzo History: Qref chap=95 ep=44 (the pinwheel made baby Nami laugh; the promise at Bell-mère’s grave; the pinwheel left on the grave). Chapter: 95.',
+    },
+  },
+  'bell-mere': {
+    34: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_34',
+      note: 'Threshold entry (#2128). Long Summary (end): Nami tells the crew to leave, Luffy sleeps in the road, Nojiko talks with Nami then goes to the crew; Nami and Nojiko were raised in Cocoyasi Village by Bell-mère. Nothing later is told. Chapter: 78, the record’s own.',
+    },
+    35: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_35',
+      note: 'Long Summary: Bell-mère the Marine found the girls overseas and adopted them, the mikan grove, eating only mikans, the hand-me-down, Nami runs off, the favourite meal, Arlong invades. Bell-mère History Qref name=c77 (chap=77 ep=35): the slap over the dress. The villagers’ protest (ch 79, ep 36) is left out. Bell-mère (34/78) record chapter, so 78.',
+    },
+    36: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_36',
+      note: 'Bell-mère History, Arrival of Arlong: she knocks Arlong down, the rifle in his mouth, he chews the barrel and smashes her arm; she pays for the girls and Arlong kills her. Chapter_78: she sacrificed herself rather than deny the girls. Short Summary of Episode_36: Arlong killed Bell-mère. Chapter: 78. Verifier (#2150): Italian wording only.',
+    },
+  },
+  'nezumi': {
+    36: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_36',
+      note: 'Threshold entry (#2128). Nezumi History: monthly bribes, Arlong’s tip (Qref chap=76 page=19 ep=34), commandeers Genzo to Nami’s house (Qref name=c80, chap=80 ep=36,37), the hoard as stolen property. Short Summary of Episode_36: Nezumi comes to seize her property. The shot at Nojiko and the 93,000,000 are episode 37 and left to Nojiko’s story. Chapter: 84, the record’s own. Verifier (#2150): Nami realising who sent him is episode 37, and Genzo’s and Nojiko’s fury is not on the episode 36 page: that sentence is cut.',
+    },
+    43: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_43',
+      note: 'Nezumi History Qref name=c94: beaten trying to claim Arlong’s riches, made to return the money, swears revenge on Luffy, reports him to his superiors. Long Summary of Episode_43: the crew orders the money returned; he reports Luffy and requests a high bounty. The 30,000,000 is episode 45 / chapter 96 and left out. Chapter: 94. Verifier (#2150): a high bounty is the anime’s wording; the story says only that he asks for Luffy to be put on the wanted list.',
+    },
+  },
+  'tashigi': {
+    49: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_49',
+      note: 'Threshold entry (#2128). Tashigi History Qref name=debut: fells two pirates in one stroke, trips, Zoro returns her glasses and sees Kuina; Qref chap=97 ep=49: the Wado Ichimonji, the dream of recovering famous blades, the Kitetsu toss. The janitor scene is anime-only (Non-Canon block) and left out. Chapter: 99, the record’s own. Verifier (#2150): Italian wording only.',
+    },
+    53: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_53',
+      note: 'Chapter_100: Tashigi calls Zoro a liar and means to take the Wado, is easily beaten, demands why he will not kill her, sure it is because she is a woman; she resolves to chase Zoro. Long Summary of Episode_53: the duel for lying, Zoro beats her quickly, Tashigi decides to go to the Grand Line. Chapter: 100.',
+    },
+    127: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_127',
+      note: 'Tashigi History Qref chap=211 ep=127: the public arrest, title stripped. Long Summary of Episode_127 and Chapter_212: she orders her men to leave the sleeping Straw Hats alone, reports to Smoker in tears, Smoker tells her to get stronger, Headquarters credits them with promotions (Qref name=pre-timeskip promotion, chap=212 page=18 ep=127), Smoker is angry at the cover-up. Hina opens at 128/217 and is not named. Chapter: 212.',
+    },
+    324: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_324',
+      note: 'Added after the verifier (#2150), at her ensign step. Tashigi History Qref chap=439 page=16-17 ep=324: Smoker, after a pirate bust, is handed the Straw Hats’ new posters by Tashigi, says pirates everywhere know them now and stakes his pride on crushing them in the New World. Long Summary of Episode_324: Smoker gets the new posters from Tashigi after a pirate bust. Her rank is not named in the story (Chapter_439’s summary calls her a sergeant, her step says ensign). Chapter: 439.',
+    },
+    572: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_572',
+      note: 'Added after the verifier (#2150), at her captain step. Tashigi History Qref chap=652 page=17 ep=572: after the timeskip Captain Tashigi and Vice Admiral Smoker run G-5, fight pirate ships near the Red Line, she deflects a cannonball, scolds the mast with her glasses on her forehead and her men for disrespecting her as a woman, Smoker tells her to be quiet during his interrogation. Smoker’s vice admiral step is pinned at 572/652. Chapter: 652.',
+    },
+  },
+  'crocus': {
+    62: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_62',
+      note: 'Threshold entry. Episode 62 adapts chapters 102 and 103: the whale swallows the Going Merry, Crocus introduces himself as keeper of the Twin Cape lighthouse, sedates Laboon with the syringe, blocks the two hunters’ shots with his body while Luffy knocks them out, and ends on the fifty-year wait. Chapter 103 holds the same events (Crocus page, Reverse Mountain Arc: “Crocus used his own body to block their shots”). The story declares chapter 105, Crocus’s own, since no entry may open before its record. Mr. 9 opens at chapter 107, so the two hunters stay unnamed. https://onepiece.fandom.com/wiki/Chapter_103',
+    },
+    400: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_400',
+      note: 'Episode 400 and chapter 506: at Shakky’s bar Rayleigh reveals he was Roger’s first mate, Roger’s incurable illness four years before his death, Crocus asked at the entrance of the Grand Line to keep it in check, three years aboard until the Grand Line was conquered, and Crocus joining to find the Rumbar Pirates, Brook’s crew (Crocus page, chap=506, ep=400). Shakky is not named. Brook’s tears are the episode’s alone, so they are left out. https://onepiece.fandom.com/wiki/Chapter_506',
+    },
+  },
+  'igaram': {
+    64: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_64',
+      note: 'Threshold entry. Episode 64: the welcome as Igarappoi, the drinking contest Nami and Zoro win, Usopp’s stories, Sanji with the women, Luffy eating, then Igaram ordering the crew taken alive to avoid the 30% cut, and Zoro on the rooftop. Chapters 106 and 107 hold the same (Igaram page: debut as Igarappoi, chap=106 ep=64; Mr. 8 and Miss Monday introduced, chap=107 ep=64), and Zoro names Baroque Works in chapter 107. The events end in chapter 107; the story declares Igaram’s own chapter, 114, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_107',
+    },
+    66: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_66',
+      note: 'Igaram page, Whisky Peak Arc: cut down by Zoro (chap=109, ep=65); gets up, Mr. 5 and Miss Valentine arrive for the spies, Igaram attacks and tells Vivi to run, Mr. 5 defeats him with an explosion (chap=110, ep=65); begs Zoro to protect Vivi with a reward from the kingdom, and Nami asks for a billion (chap=110, ep=66). Episode 66 opens on the explosion and holds the plea and the price. The events end in chapter 110; the story declares Igaram’s own chapter, 114, since no entry may open before its record. Vivi opens at episode 67, so she stays “the princess”. https://onepiece.fandom.com/wiki/Chapter_110',
+    },
+    67: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_67',
+      note: 'Episode 67 and chapter 113, pages 13–17 (Igaram page, ep=67): Igaram returns dressed as Vivi with three dummies, explains the decoy plan with the Eternal Pose while Vivi follows the Log Pose with the crew, Luffy agrees, and the ship explodes after he sets sail; Luffy then hurries the crew to the Going Merry (episode 67; chapter 114 has them leave in a hurry). The events end in chapter 113; the story declares Igaram’s own chapter, 114, since no entry may open before its record. Who blew it up is said only by Miss All Sunday, who opens later, so the story does not say. https://onepiece.fandom.com/wiki/Chapter_113',
+    },
+    111: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_111',
+      note: 'Igaram page, Arabasta Arc: he survived the incident at Whisky Peak and hurried back to stop the civil war (chap=180, page=8, ep=111). Chapter 180 has the rebels riding towards Alubarna and the crew crossing the Sandora to reach it; episode 111 shows Igaram still alive while the crew races for Alubarna. Where he is seen (Nanohana in the chapter) is left out. https://onepiece.fandom.com/wiki/Chapter_180',
     },
   },
 }

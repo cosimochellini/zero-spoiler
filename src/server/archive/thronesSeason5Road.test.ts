@@ -2,19 +2,17 @@ import { describe, expect, it } from 'vitest'
 
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
+import type { Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
-import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
   throw new Error('Season 5 tests require Game of Thrones')
 }
 const { archive } = series
-
-type Unit = 'chapter' | 'episode'
 
 /** Text in both locales. */
 interface Text {
@@ -156,6 +154,8 @@ const STATUSES: {
   chapter: number
   episode: number
   id: string
+  /** #1957: the count where the other medium's own step says the same. */
+  otherTellsAt?: number
   source?: Unit
   value: string
 }[] = [
@@ -165,6 +165,8 @@ const STATUSES: {
     id: 'tyrion-lannister',
     episode: 48,
     chapter: 338,
+    // #1957: the books free him at Tyrion XI.
+    otherTellsAt: 329,
     source: 'episode',
     value: 'alive',
   },
@@ -172,6 +174,8 @@ const STATUSES: {
     id: 'jorah-mormont',
     episode: 48,
     chapter: 338,
+    // #1957: the books free him at Tyrion XI.
+    otherTellsAt: 329,
     source: 'episode',
     value: 'alive',
   },
@@ -225,17 +229,6 @@ const UNITS: Unit[] = ['episode', 'chapter']
 
 /** The fifth stage's last chapter (#1834). */
 const EDGE_CHAPTER = 271
-
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
 
 /** The other medium. */
 function otherOf(unit: Unit): Unit {
@@ -374,15 +367,26 @@ describe('the steps one medium alone tells', () => {
 
   it.each(STATUSES.filter(({ source }) => source !== undefined))(
     'never gives $id $value at $chapter to a reader of the other medium',
-    ({ id, value, source = 'episode', ...step }) => {
+    ({ id, value, source = 'episode', otherTellsAt, ...step }) => {
       const other = otherOf(source)
-      const status = (count: number): unknown =>
-        archive.latestOf(reader(other, count), character(id), 'status')
+      const pin = countIn(step, other)
+      const before = archive.latestOf(
+        reader(other, Math.min(pin, (otherTellsAt ?? pin + 1) - 1)),
+        character(id),
+        'status',
+      )
+      const filed = archive.sagas
+        .flatMap((saga) => saga.dossiers[id]?.status ?? [])
+        .filter(({ episode, chapter }) => {
+          return episode === step.episode && chapter === step.chapter
+        })
 
-      // A release to `alive` matches the books' own state, so the step is
-      // read where the other medium has the character held: its own
-      // ordering number, inside the captivity that medium tells.
-      expect(status(countIn(step, other))).not.toBe(value)
+      // A release to `alive` matches the books' own state, so it is read
+      // where the other medium has the character held: the step's ordering
+      // number, or the last count before that medium's own release. Where
+      // the release comes first, only the filed source tells the two apart.
+      expect(before).not.toBe(value)
+      expect(filed.map((entry) => entry.source)).toStrictEqual([source])
     },
   )
 

@@ -1,6 +1,5 @@
-import { useElementScrollRestoration } from '@tanstack/react-router'
 import { createIsomorphicFn } from '@tanstack/react-start'
-import { useEffect, useRef, useSyncExternalStore } from 'react'
+import { useEffect, useSyncExternalStore } from 'react'
 
 import type { Album } from '~/components/SpecimenBands'
 import type { Locale } from '~/i18n/locales'
@@ -118,8 +117,6 @@ export function useFruitAlbum(): FruitAlbumResult {
     }
   }, [key, locale, series])
 
-  useRestoredScroll(album)
-
   return {
     album,
     retry:
@@ -131,35 +128,4 @@ export function useFruitAlbum(): FruitAlbumResult {
         }
       : undefined,
   }
-}
-
-/**
- * Puts the window back where the reader left it once the plates are in.
- *
- * The router restores the position when the page renders, which on a reload
- * is before the album: the page is too short then, and the position is cut
- * to its foot. So it is set again when the album comes, if the page still
- * stands above it, and an address with a saga's anchor scrolls to it. An
- * album already here on the first render needs neither.
- */
-function useRestoredScroll(album: Album | null): void {
-  const saved = useElementScrollRestoration({
-    getElement: () => globalThis.window,
-  })
-  const waitedRef = useRef(album === null)
-
-  // eslint-disable-next-line no-restricted-syntax -- window scroll once the album arrives from the network
-  useEffect(() => {
-    // eslint-disable-next-line react-you-might-not-need-an-effect/no-event-handler -- the album arrives from the network, not from an event, and the scroll has to follow the plates it waits for.
-    if (album === null || !waitedRef.current) {
-      return
-    }
-    waitedRef.current = false
-    const { hash } = globalThis.location
-    if (saved !== undefined && saved.scrollY > globalThis.scrollY) {
-      globalThis.scrollTo(saved.scrollX, saved.scrollY)
-    } else if (saved === undefined && hash.length > 1) {
-      document.querySelector(`#${CSS.escape(hash.slice(1))}`)?.scrollIntoView()
-    }
-  }, [album, saved])
 }

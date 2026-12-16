@@ -15,14 +15,17 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'dialog.saga': '',
   'onboarding.arcs': 'Stagioni',
   'characters.sectionFogged': 'Stagione nella nebbia',
+  'characters.searchPlaceholder': 'Waymar Royce',
   'kind.arc': 'Stagione',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Stagioni',
   'arcs.pageTitle': 'Stagioni | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'Le stagioni del Trono di Spade in ordine, ognuna nascosta fino all’episodio in cui comincia.',
-  'arcs.count': '{count} stagioni',
-  'arcs.countOne': '1 stagione',
+    'Le stagioni del Trono di Spade in ordine, con i personaggi e i luoghi che compaiono per la prima volta in ognuna. Ogni stagione è nascosta fino all’episodio in cui comincia.',
+  'arcs.count':
+    '{count} stagioni della serie, in ordine. Ognuna si apre all’episodio in cui comincia.',
+  'arcs.countOne':
+    '1 stagione della serie. Si apre all’episodio in cui comincia.',
   'arc.foggedName': 'Una stagione nella nebbia',
   'arc.foggedTitle': 'Una stagione nella nebbia | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':
@@ -34,7 +37,10 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'arc.foggedDescription.book':
     'Una stagione di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le stagioni',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Pagina della stagione',
   'arc.notFoundTitle': 'Stagione non trovata',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.notFoundBody':
     'A questo indirizzo non c’è nessuna stagione. Le trovi tutte nella pagina Stagioni.',
   'debut.also': 'Altre prime apparizioni di questa stagione',
@@ -59,7 +65,7 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'character.chronicleLede':
     'Le sue vicende fino al tuo segnalibro, dalla più recente. Ogni parte inizia dall’episodio o dal capitolo in cui avviene.',
   'credits.coverage':
-    'Nessuna voce del Trono di Spade ha ancora una verifica documentata delle fonti, quindi qui sotto non ne compare nessuna. I numeri di capitolo sono confrontati con A Wiki of Ice and Fire, quelli di episodio con la Game of Thrones Wiki, i nomi italiani con Wikipedia in italiano.',
+    'Per il Trono di Spade non c’è ancora una verifica documentata delle fonti, quindi nessuno dei riferimenti qui sotto lo riguarda. I numeri di capitolo sono confrontati con A Wiki of Ice and Fire, quelli di episodio con la Game of Thrones Wiki, i nomi italiani con Wikipedia in italiano.',
   'credits.otherTerms':
     'I fatti e le citazioni presi da una fonte non autorizzano a copiarne testi, immagini o un’intera raccolta. I titoli ufficiali e il materiale del Trono di Spade non vengono offerti come contenuti di proprietà del progetto.',
   'credits.source.wiki-en':

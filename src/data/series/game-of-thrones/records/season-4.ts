@@ -184,10 +184,45 @@ export const season4: ThronesSaga = {
     'coldhands': {
       relationships: season4Relationships.coldhands,
       chronicle: season4Chronicles.coldhands,
-      role: {
-        it: 'Cavaliere vestito di nero oltre la Barriera',
-        en: 'Rider in black beyond the Wall',
-      },
+      role: [
+        {
+          episode: 30,
+          chapter: 200,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere vestito di nero oltre la Barriera',
+            en: 'Rider in black beyond the Wall',
+          },
+        },
+        // #1951, books only: he leads Bran Stark, the Reeds and Hodor
+        // through the haunted forest toward the three-eyed crow in Bran I
+        // of A Dance with Dragons (chapter 276) (A Wiki of Ice and Fire,
+        // Chapter 4).
+        // "Oathkeeper" (episode 34), the first episode to list Bran I, only
+        // orders it.
+        {
+          episode: 34,
+          chapter: 276,
+          source: 'chapter',
+          value: {
+            it: 'Guida di Bran Stark e dei suoi compagni oltre la Barriera',
+            en: 'Guide to Bran Stark and his companions beyond the Wall',
+          },
+        },
+        // #1951, books only: the wards of the cave keep him out, and he
+        // stays outside when the others go down into it, in Bran II
+        // (chapter 285) (A Wiki of Ice and Fire, Chapter 13). "Blood of My
+        // Blood" (episode 56), which lists Bran II, only orders it.
+        {
+          episode: 56,
+          chapter: 285,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere vestito di nero, rimasto fuori dalla grotta oltre la Barriera',
+            en: 'Rider in black, left outside the cave beyond the Wall',
+          },
+        },
+      ],
       log: {
         it: 'Salva Samwell Tarly, Gilly e il suo bambino dai morti nel bosco, con i suoi corvi, e li porta sul suo alce fino alla Porta Nera sotto il Forte della Notte, che lui non può attraversare. Sam e Gilly lo chiamano così perché ha le mani fredde come il ghiaccio. Veste di nero come un confratello dei Guardiani della notte ed è pallido come un non-morto, ma parla e non ha gli occhi azzurri. Jojen Reed dice a Sam che è Bran Stark la persona che lui cerca.',
         en: 'He saves Samwell Tarly, Gilly and her baby from the dead in the woods, with his ravens, and brings them on his elk to the Black Gate beneath the Nightfort, which he cannot pass. Sam and Gilly call him that because his hands are cold as ice. He dresses in black like a brother of the Night’s Watch and is pale as a wight, but he speaks and his eyes are not blue. Jojen Reed tells Sam that Bran Stark is the one he is looking for.',
@@ -280,7 +315,14 @@ export const season4: ThronesSaga = {
         it: 'Un vecchio seduto tra le radici di un albero-diga, che gli sono cresciute attorno e dentro il corpo, in fondo a una grotta oltre la Barriera. I figli della foresta vivono con lui. Bran Stark lo ha visto nei suoi sogni, e lui gli dice di averlo osservato per tutta la vita.',
         en: 'An old man seated among the roots of a weirwood, which have grown around and through his body, deep in a cave beyond the Wall. The children of the forest live with him. Bran Stark has seen him in his dreams, and he tells Bran he has watched him all his life.',
       },
-      status: [{ episode: 40, chapter: 306, value: 'alive' }],
+      status: [
+        { episode: 40, chapter: 306, value: 'alive' },
+        // #1951, the show's alone: the Night King kills him in the cave
+        // while Bran is still in a vision with him, in "The Door" (episode
+        // 55) (Game of Thrones Wiki, Three-Eyed Raven and "The Door"). The
+        // books leave him alive in the cave; chapter 344 only orders it.
+        { episode: 55, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 40,
@@ -518,8 +560,9 @@ export const season4: ThronesSaga = {
 
 /**
  * The log entry of every season-4 place, by the place's id, in its own words
- * (`../placeWords`), as `SEASON_3_PLACES` has season 3's (#1743). A cast
- * group filed later adds its own characters to `filedHere`.
+ * (`../placeWords`), as `SEASON_3_PLACES` has season 3's (#1743). The cast
+ * groups filed later have not added their characters to `filedHere` yet:
+ * #2082 tracks it.
  */
 export const SEASON_4_PLACES: Record<
   string,

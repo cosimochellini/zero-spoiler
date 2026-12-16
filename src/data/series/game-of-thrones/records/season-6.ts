@@ -285,6 +285,878 @@ export const season6: ThronesSaga = {
         },
       ],
     },
+    // #1949: Winterfell and the North. The show's records (Wolkan, Harald
+    // Karstark, Lyanna Mormont) are the show's alone: no chapter tells them,
+    // so chapter 344 only orders them. The books' records (Wylla Manderly,
+    // Barbrey Dustin, Arnolf Karstark) are the books' alone; each one's
+    // episode only orders it, as the entries below say. Logs hold what the
+    // gate and the scenes before it tell (Game of Thrones Wiki, the season-6
+    // episode and character pages; A Wiki of Ice and Fire, the chapter and
+    // character pages).
+    //
+    // Show only: "The Red Woman" (51). He asks Ramsay whether to bury
+    // Myranda's body or burn it (Game of Thrones Wiki, Wolkan and "The Red
+    // Woman"). The log holds no more: "Home" (52) is past his gate.
+    'wolkan': {
+      role: {
+        it: 'Maestro al servizio di Casa Bolton',
+        en: 'Maester in House Bolton’s service',
+      },
+      log: {
+        it: 'È il maestro dei Bolton a Grande Inverno. Dopo la morte di Myranda chiede a Ramsay Bolton se seppellirla o bruciarla, ma Ramsay ha altri piani per il corpo.',
+        en: 'He is the Boltons’ maester at Winterfell. After Myranda’s death he asks Ramsay Bolton whether to bury her or burn her, but Ramsay has other plans for the body.',
+      },
+      status: [
+        { episode: 51, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Bolton', en: 'House Bolton' },
+        },
+      ],
+    },
+    // Show only: "Home" (52) and "Oathbreaker" (53). He turned from the
+    // Starks when Robb beheaded his father, counsels the Boltons against
+    // Jon Snow, stands by while Ramsay kills Roose, and is at Winterfell when
+    // the Smalljon brings Rickon and Osha (Game of Thrones Wiki, Harald
+    // Karstark, "Home" and "Oathbreaker"). He dies in "Battle of the
+    // Bastards" (59), the show's alone: he leads the Bolton cavalry, which
+    // Ramsay's own archers shoot into, and is killed in the press (Game of
+    // Thrones Wiki, Harald Karstark and "Battle of the Bastards", Deaths).
+    // Chapter 344 orders it.
+    'harald-karstark': {
+      role: [
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord di Karhold, alleato dei Bolton',
+            en: 'Lord of Karhold, sworn to the Boltons',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord di Karhold, caduto combattendo per i Bolton',
+            en: 'Lord of Karhold, fallen fighting for the Boltons',
+          },
+        },
+      ],
+      log: {
+        it: 'È il figlio di Rickard Karstark e il nuovo capo di Casa Karstark. Ha voltato le spalle agli Stark quando Robb Stark ha fatto decapitare Rickard, e ora sta con i Bolton. A Grande Inverno consiglia di non lasciare vivo Jon Snow, e non muove un dito quando Ramsay Bolton uccide Roose Bolton. È presente quando Smalljon Umber offre a Ramsay l’alleanza degli Umber.',
+        en: 'He is Rickard Karstark’s son and the new head of House Karstark. He turned his back on the Starks when Robb Stark had Rickard beheaded, and now stands with the Boltons. At Winterfell he warns against leaving Jon Snow alive, and does nothing when Ramsay Bolton kills Roose Bolton. He is there when Smalljon Umber offers Ramsay the Umbers’ alliance.',
+      },
+      status: [
+        { episode: 53, chapter: 344, source: 'episode', value: 'alive' },
+        { episode: 59, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Karstark', en: 'House Karstark' },
+        },
+      ],
+    },
+    // Show only: "The Broken Man" (57). She rules Bear Island after her
+    // mother Maege fell fighting for Robb Stark, questions Jon, Sansa and
+    // Davos, then pledges her sixty-two fighting men (Game of Thrones Wiki,
+    // Lyanna Mormont and "The Broken Man").
+    'lyanna-mormont': {
+      role: { it: 'Lady dell’Isola dell’Orso', en: 'Lady of Bear Island' },
+      log: {
+        it: 'È una bambina di dieci anni e governa l’Isola dell’Orso da quando sua madre, Maege Mormont, è morta combattendo per Robb Stark. Jon Snow, Sansa Stark e Davos Seaworth vanno da lei a chiedere uomini contro Ramsay Bolton. Lyanna li mette alla prova con domande dure, poi promette i sessantadue combattenti che le restano.',
+        en: 'She is a girl of ten who has ruled Bear Island since her mother, Maege Mormont, died fighting for Robb Stark. Jon Snow, Sansa Stark and Davos Seaworth come to ask her for men against Ramsay Bolton. Lyanna questions them hard, then pledges the sixty-two fighting men she has left.',
+      },
+      status: [
+        { episode: 57, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 57,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Mormont', en: 'House Mormont' },
+        },
+      ],
+    },
+    // Books only: Davos III (291) and Davos IV (301). Betrothed to Little
+    // Walder Frey under the terms of White Harbor's pardon, she speaks up for
+    // Stannis before the court, refuses the match and recalls the Manderlys'
+    // oaths to the Starks until her mother leads her out; Lord Wyman later
+    // tells Davos how brave she was (A Wiki of Ice and Fire, Chapters 19 and
+    // 29 and Wylla Manderly).
+    'wylla-manderly': {
+      role: {
+        it: 'Nipote di lord Wyman Manderly',
+        en: 'Granddaughter of Lord Wyman Manderly',
+      },
+      log: {
+        it: 'È promessa sposa a Little Walder Frey, secondo i patti che hanno riportato Porto Bianco nella pace del re. Quando Davos Seaworth chiede a lord Wyman Manderly di schierarsi con Stannis Baratheon, Wylla prende la parola davanti a tutta la corte per Stannis. Dice che non sposerà Little Walder e ricorda i giuramenti dei Manderly agli Stark, finché sua madre non la porta via dalla sala. Più tardi lord Wyman dice a Davos che Wylla è stata coraggiosa.',
+        en: 'She is betrothed to Little Walder Frey under the terms that brought White Harbor back into the king’s peace. When Davos Seaworth asks Lord Wyman Manderly to side with Stannis Baratheon, Wylla speaks up for Stannis before the whole court. She says she will not marry Little Walder and recalls the Manderlys’ oaths to the Starks, until her mother takes her from the hall. Later Lord Wyman tells Davos that Wylla was brave.',
+      },
+      status: [
+        { episode: 60, chapter: 301, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 60,
+          chapter: 301,
+          source: 'chapter',
+          value: { it: 'Casa Manderly', en: 'House Manderly' },
+        },
+      ],
+    },
+    // Books only: Reek III (304). She hosts the Boltons at Barrowton and
+    // will not have Ramsay at Barrow Hall; Roose says she was fond of his
+    // late son Domeric, whose death she lays at Ramsay's door. Roose brings
+    // Theon to her at Barrow Hall (A Wiki of Ice and Fire, Chapter 32 and
+    // Barbrey Dustin). Her grudge against Eddard Stark is not in the log:
+    // the cached Reek III page does not tell it, and the Ice and Fire Wiki
+    // cites it to The Turncloak (313). No role or affiliation step fits
+    // it, so it is left to the North's chronicle (owner check: A Wiki of
+    // Ice and Fire's Barbrey page, not cached, cites it to Chapter 32).
+    'barbrey-dustin': {
+      role: {
+        it: 'Lady di Città delle Tombe, vedova di lord Dustin',
+        en: 'Lady of Barrowton, widow of Lord Dustin',
+      },
+      log: {
+        it: 'Ospita i Bolton a Città delle Tombe, ma non vuole Ramsay Bolton nella sua sala. Voleva bene a Domeric, il figlio legittimo di Roose Bolton, e accusa Ramsay della morte di Domeric. Roose le porta Theon Greyjoy, e lei chiede a Roose se Theon sia impazzito.',
+        en: 'She hosts the Boltons at Barrowton, but will not have Ramsay Bolton in her hall. She was fond of Domeric, Roose Bolton’s trueborn son, and blames Ramsay for Domeric’s death. Roose brings Theon Greyjoy to her, and she asks Roose whether Theon has gone mad.',
+      },
+      status: [
+        { episode: 55, chapter: 304, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 304,
+          source: 'chapter',
+          value: { it: 'Casa Dustin', en: 'House Dustin' },
+        },
+      ],
+    },
+    // Books only. Jon I (275): Stannis, who has had no homage from the
+    // north save the Karstarks', names him to Jon. Reek I (284): he sits
+    // with Ramsay and Hother Umber at the Dreadfort and knows Theon for
+    // Stark's ward. Reek III (304): Roose tells Ramsay the Karstarks mean to
+    // betray Stannis. The Sacrifice (334): he joins the snowbound king at
+    // the crofters' village with his men (A Wiki of Ice and Fire, Chapters
+    // 3, 12, 32 and 62 and Arnolf Karstark). The log holds what 284 tells;
+    // the rest are role steps, each ordered as its record is.
+    'arnolf-karstark': {
+      role: [
+        {
+          episode: 53,
+          chapter: 284,
+          source: 'chapter',
+          value: { it: 'Castellano di Karhold', en: 'Castellan of Karhold' },
+        },
+        // No season-6 episode lists Reek III: 55, at the same point of the
+        // stage, orders it.
+        {
+          episode: 55,
+          chapter: 304,
+          source: 'chapter',
+          value: {
+            it: 'Castellano di Karhold, in segreto alleato dei Bolton contro Stannis Baratheon',
+            en: 'Castellan of Karhold, secretly allied with the Boltons against Stannis Baratheon',
+          },
+        },
+        // "Book of the Stranger" (54) is the first episode to list The
+        // Sacrifice.
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'chapter',
+          value: {
+            it: 'Castellano di Karhold, al campo di Stannis Baratheon e in segreto alleato dei Bolton',
+            en: 'Castellan of Karhold, in Stannis Baratheon’s camp and secretly allied with the Boltons',
+          },
+        },
+      ],
+      log: {
+        it: 'È lo zio di Rickard Karstark e governa Karhold. Stannis Baratheon conta sui Karstark, l’unica casa del Nord che gli abbia reso omaggio. Alla Forte Terrore siede con Ramsay Bolton e Hother Umber, e riconosce in Theon Greyjoy il pupillo degli Stark.',
+        en: 'He is Rickard Karstark’s uncle and holds Karhold. Stannis Baratheon counts on the Karstarks, the one northern house to have done him homage. At the Dreadfort he sits with Ramsay Bolton and Hother Umber, and knows Theon Greyjoy for the Starks’ ward.',
+      },
+      status: [
+        { episode: 53, chapter: 284, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 53,
+          chapter: 284,
+          source: 'chapter',
+          value: { it: 'Casa Karstark', en: 'House Karstark' },
+        },
+      ],
+    },
+    // #1949 end.
+    // #1951: beyond the Wall.
+    // Show only. The gate texts hold what "The Door" (episode 55) shows:
+    // Bran's vision of the children of the forest turning a captive man
+    // into the first White Walker, the mark he leaves on Bran's arm in
+    // another vision, and his march on the cave (Game of Thrones Wiki,
+    // Night King and "The Door").
+    // That the captive man is the Night King himself is left out: the
+    // wiki says the episode leaves it unclear, and only the "Inside the
+    // Episode" featurette states it.
+    'night-king': {
+      role: {
+        it: 'Capo degli Estranei e dell’esercito dei morti',
+        en: 'Leader of the White Walkers and the army of the dead',
+      },
+      log: {
+        it: 'Guida gli Estranei e l’esercito dei morti oltre la Barriera. In una visione del passato lontano, Bran Stark vede i figli della foresta legare un uomo a un albero-diga e trasformarlo nel primo Estraneo. In un’altra visione Bran gli si avvicina troppo, e lui lo afferra per il braccio e gli lascia un segno. Grazie a quel segno trova la grotta dove Bran si nasconde e ci porta il suo esercito.',
+        en: 'He leads the White Walkers and the army of the dead beyond the Wall. In a vision of the distant past, Bran Stark sees the children of the forest bind a man to a weirwood and turn him into the first White Walker. In another vision Bran comes too close to him, and he grabs Bran’s arm and leaves a mark on it. The mark lets him find the cave where Bran is hiding, and he brings his army there.',
+      },
+      status: [
+        { episode: 55, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Estranei', en: 'White Walkers' },
+        },
+      ],
+    },
+    // #1951 end.
+    // #1955: Meereen and the Dothraki. Moro is the show's alone; Quentyn
+    // Martell, the Tattered Prince and Skahaz mo Kandaq are the books'
+    // alone. A book-only record's episode only orders it: the first
+    // season-6 episode whose "In the books" list names its gate chapter or,
+    // where none does, the one at the same point of the stage (51 + 10 ×
+    // (chapter − 272) ÷ 73, rounded down); a later step never takes an
+    // episode before its record's. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-6-meereen.md`.
+    //
+    // Show only: his log is "The Red Woman"'s (episode 51). Two of his
+    // riders bring him Daenerys as a gift; he means to rape her until she
+    // says she is Khal Drogo's widow, then frees her and gives his word
+    // that no one will harm her; she asks to go back to Meereen, and his
+    // wife tells her a khal's widow must stay with the dosh khaleen in
+    // Vaes Dothrak (Game of Thrones Wiki, Moro and "The Red Woman"). No
+    // Dance chapter tells it, so chapter 344 orders every entry.
+    'moro': {
+      role: {
+        it: 'Khal a capo di un khalasar dothraki',
+        en: 'Khal at the head of a Dothraki khalasar',
+      },
+      log: {
+        it: 'Due dei suoi cavalieri gli portano in dono Daenerys, prigioniera. Moro vuole prenderla con la forza, finché Daenerys non gli dice di essere la vedova di khal Drogo. Allora le libera le mani e le dà la sua parola che nessuno le farà del male. Daenerys chiede di essere riportata a Meereen, ma la vedova di un khal deve passare il resto dei suoi giorni tra le dosh khaleen, a Vaes Dothrak.',
+        en: 'Two of his riders bring him Daenerys as a gift, a captive. Moro means to force himself on her, until Daenerys tells him she is Khal Drogo’s widow. Then he frees her hands and gives his word that no one will harm her. Daenerys asks to be taken back to Meereen, but a khal’s widow must spend the rest of her days among the dosh khaleen in Vaes Dothrak.',
+      },
+      status: [
+        { episode: 51, chapter: 344, source: 'episode', value: 'alive' },
+        // "Book of the Stranger" (episode 54): Daenerys tips the braziers
+        // over in the temple of the dosh khaleen and he burns with the
+        // other khals (Game of Thrones Wiki, Moro and the episode's
+        // Deaths).
+        { episode: 54, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Khalasar di Moro', en: 'Moro’s khalasar' },
+        },
+      ],
+    },
+    // Books only: his log is The Merchant's Man's (278). He is the Prince of
+    // Dorne's son, sent by his father to Daenerys, whom he means to marry;
+    // corsairs kill three of his companions on the way, and in Volantis,
+    // disguised as a wine merchant's servant, he finds one ship that will
+    // take him, whose captain he does not trust (A Wiki of Ice and Fire,
+    // Chapter 6).
+    'quentyn-martell': {
+      role: [
+        {
+          episode: 51,
+          chapter: 278,
+          source: 'chapter',
+          value: {
+            it: 'Figlio di Doran Martell, in viaggio per sposare Daenerys',
+            en: 'Doran Martell’s son, travelling to marry Daenerys',
+          },
+        },
+        // The Windblown (Chapter 25, site 297): he and his two companions
+        // have joined the sellsword company under false names to reach
+        // Slaver's Bay. No season-6 episode lists the chapter; 54, at the
+        // same point of the stage, orders it.
+        {
+          episode: 54,
+          chapter: 297,
+          source: 'chapter',
+          value: {
+            it: 'Arruolato sotto falso nome nella Compagnia del Vento per raggiungere Daenerys',
+            en: 'Enlisted in the Windblown under a false name to reach Daenerys',
+          },
+        },
+        // Daenerys VII (Chapter 43, site 315): he tells her who he is and
+        // shows her a marriage pact between Dorne and her house, and she
+        // refuses to marry him. Ordered at 56 in the same way.
+        {
+          episode: 56,
+          chapter: 315,
+          source: 'chapter',
+          value: {
+            it: 'Figlio del principe di Dorne, respinto da Daenerys come marito',
+            en: 'Son of the Prince of Dorne, turned down by Daenerys as a husband',
+          },
+        },
+      ],
+      log: {
+        it: 'È il figlio di Doran Martell, il principe di Dorne, che lo manda da Daenerys a Meereen. Quentyn intende sposarla. Durante il viaggio per mare un attacco di corsari uccide tre dei suoi compagni. A Volantis si finge il servo di un mercante di vino e cerca una nave per Meereen, ma con la guerra alle porte quasi nessuno vuole andarci. L’unico capitano disposto a portarlo chiede tre volte il prezzo, e Quentyn è certo che voglia ucciderlo o venderlo come schiavo. Pensa anche di tornare a Dorne, ma sente di dover obbedire al padre.',
+        en: 'He is the son of Doran Martell, the Prince of Dorne, who sends him to Daenerys in Meereen. Quentyn means to marry her. On the voyage an attack by corsairs kills three of his companions. In Volantis he poses as a wine merchant’s servant and looks for a ship to Meereen, but with war coming hardly anyone will sail there. The one captain willing to take him asks three times the fare, and Quentyn is sure the man means to kill or enslave him. He thinks of going back to Dorne, but feels he must obey his father.',
+      },
+      status: [
+        { episode: 51, chapter: 278, source: 'chapter', value: 'alive' },
+        // The Queen's Hand (Chapter 70, site 342): he dies in the queen's
+        // bed three days after Rhaegal's fire burns him in the dragons' pit
+        // (The Dragontamer, Chapter 68, 340), and the chapter is the first
+        // to tell his death (A Wiki of Ice and Fire, Chapters 68 and 70).
+        // "No One" (58), which lists Chapter 70, only orders it.
+        { episode: 58, chapter: 342, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 51,
+          chapter: 278,
+          source: 'chapter',
+          value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+      ],
+    },
+    // Books only: his log is The Windblown's (297). A Pentoshi noble, he
+    // leads the Windblown for Yunkai against Astapor, and before the march
+    // on Meereen picks some of his Westerosi men to feign desertion to
+    // Daenerys, so the company stands with the winners either way (A Wiki
+    // of Ice and Fire, Chapter 25 and Tattered Prince).
+    'tattered-prince': {
+      role: {
+        it: 'Capitano della Compagnia del Vento',
+        en: 'Captain of the Windblown',
+      },
+      log: {
+        it: 'È un nobile di Pentos e guida la Compagnia del Vento, una compagnia di mercenari al soldo di Yunkai, contro Astapor. Prima della marcia su Meereen sceglie alcuni dei suoi uomini venuti da Westeros e li manda a fingere di disertare per passare dalla parte di Daenerys. Così la compagnia starà con i vincitori, chiunque vinca.',
+        en: 'He is a nobleman of Pentos who leads the Windblown, a sellsword company in the pay of Yunkai, against Astapor. Before the march on Meereen he picks some of his men from Westeros and sends them to pose as deserters to Daenerys’s side. That way the company will stand with the winners, whoever wins.',
+      },
+      status: [
+        { episode: 54, chapter: 297, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 54,
+          chapter: 297,
+          source: 'chapter',
+          value: { it: 'Compagnia del Vento', en: 'Windblown' },
+        },
+      ],
+    },
+    // Books only: his log holds what Daenerys I to IV (274 to 295) tell. He
+    // shaves his head to show he has left the old Meereen behind, and his
+    // followers do the same; at the queen's command he founds a city watch
+    // of shaven men and freedmen in brass masks against the Sons of the
+    // Harpy, and he urges her to answer the Harpy's killings with blood (A
+    // Wiki of Ice and Fire, Chapters 2, 11, 16 and 23, and Skahaz mo Kandaq).
+    'skahaz-mo-kandaq': {
+      role: [
+        {
+          episode: 58,
+          chapter: 295,
+          source: 'chapter',
+          value: {
+            it: 'Comandante della guardia cittadina di Meereen',
+            en: 'Commander of Meereen’s city watch',
+          },
+        },
+        // Daenerys VIII (Chapter 50, site 322): Hizdahr has dismissed him and
+        // given the city watch to his own cousin, Marghaz (A Wiki of Ice and Fire, Chapter 50).
+        // "Book of the Stranger" (54) lists the chapter, but a step takes
+        // no episode before its record's, so 58 orders it.
+        {
+          episode: 58,
+          chapter: 322,
+          source: 'chapter',
+          value: {
+            it: 'Ex comandante della guardia cittadina di Meereen, destituito da Hizdahr',
+            en: 'Former commander of Meereen’s city watch, dismissed by Hizdahr',
+          },
+        },
+        // The Queen's Hand (Chapter 70, site 342): with Hizdahr held, he
+        // keeps the city secure for Ser Barristan, who heads a council
+        // ruling it as the queen's Hand (A Wiki of Ice and Fire, Chapters
+        // 67 and 70). "No One" (58), which lists the chapter, orders it.
+        {
+          episode: 58,
+          chapter: 342,
+          source: 'chapter',
+          value: {
+            it: 'Alleato di ser Barristan, tiene Meereen fino al ritorno della regina',
+            en: 'Ser Barristan’s ally, holding Meereen until the queen returns',
+          },
+        },
+      ],
+      log: {
+        it: 'È uno dei nobili di Meereen al servizio della regina Daenerys. Si è rasato il capo per mostrare di aver lasciato indietro la vecchia Meereen, e i suoi seguaci hanno fatto lo stesso. Per ordine della regina fonda una guardia cittadina di uomini rasati e liberti, con maschere di ottone, per dare la caccia ai Figli dell’Arpia. Insiste perché la regina risponda col sangue alle uccisioni dell’Arpia.',
+        en: 'He is one of the nobles of Meereen who serve Queen Daenerys. He has shaved his head to show he has left the old Meereen behind, and his followers have done the same. At the queen’s command he founds a city watch of shaven-headed men and freedmen, masked in brass, to hunt the Sons of the Harpy. He presses the queen to answer the Harpy’s killings with blood.',
+      },
+      status: [
+        { episode: 58, chapter: 295, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 58,
+          chapter: 295,
+          source: 'chapter',
+          value: {
+            it: 'Al servizio di Daenerys Targaryen',
+            en: 'Daenerys Targaryen’s service',
+          },
+        },
+      ],
+    },
+    // #1957: Tyrion's road and the Golden Company. Every record is the books'
+    // alone; its episode only orders it, as the header says. Logs hold what the
+    // gate chapter and the chapters before it tell (A Wiki of Ice and Fire, the
+    // chapter pages and each character's page).
+    //
+    // Books only. The log is Tyrion III's (280), the gate. His own name is
+    // told first in Tyrion V (Chapter 18, site 290), where Tyrion names him;
+    // The Lost Lord (Chapter 24, 296) has him rejoin the Golden Company, and
+    // The Griffin Reborn (Chapter 61, 333) retake his family's castle. The
+    // greyscale he hides (296, 333) is his secret and changes no field. No
+    // text before 290 says who he is, and the id and name stay "Griff".
+    'griff': {
+      role: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: {
+            it: 'Mercenario a capo di un gruppo in viaggio verso Daenerys Targaryen',
+            en: 'Sellsword leading a party to Daenerys Targaryen',
+          },
+        },
+        {
+          episode: 53,
+          chapter: 290,
+          source: 'chapter',
+          value: {
+            it: 'Jon Connington, lord in esilio ed ex Primo Cavaliere del re',
+            en: 'Jon Connington, exiled lord and former Hand of the King',
+          },
+        },
+        {
+          episode: 54,
+          chapter: 296,
+          source: 'chapter',
+          value: {
+            it: 'Jon Connington, lord in esilio, di nuovo con la Compagnia Dorata',
+            en: 'Jon Connington, exiled lord, back with the Golden Company',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Jon Connington, tornato padrone del Posatoio del Grifone',
+            en: 'Jon Connington, master of Griffin’s Roost again',
+          },
+        },
+      ],
+      log: {
+        it: 'Aspetta a Ghoyan Drohe su una barca pronta a scendere il Rhoyne. Haldon e Duck gli portano Tyrion Lannister, e una lettera di Illyrio Mopatis gli racconta che cosa ha fatto il nano. Tyrion promette di servire Daenerys Targaryen, ma Griff non si fida e lo avverte di tenere a freno la lingua. È stato Griff a nominare Duck cavaliere, e Tyrion dubita che sia un mercenario qualunque.',
+        en: 'He waits at Ghoyan Drohe on a boat ready to go down the Rhoyne. Haldon and Duck bring Tyrion Lannister to him, and a letter from Illyrio Mopatis tells him what the dwarf has done. Tyrion promises to serve Daenerys Targaryen, but Griff does not trust Tyrion and warns him to guard his tongue. It was Griff who knighted Duck, and Tyrion doubts that Griff is an ordinary sellsword.',
+      },
+      status: [
+        { episode: 52, chapter: 280, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: { it: 'Gruppo di Griff', en: 'Griff’s party' },
+        },
+        {
+          episode: 53,
+          chapter: 290,
+          source: 'chapter',
+          value: {
+            it: 'Casa Connington, in esilio',
+            en: 'House Connington, in exile',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: { it: 'Casa Connington', en: 'House Connington' },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion III's (280). In The Griffin Reborn (333)
+    // the castle's maester is dead and he does a maester's work there.
+    'haldon': {
+      role: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: {
+            it: 'Mezzo maestro del gruppo di Griff',
+            en: 'Halfmaester of Griff’s party',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Fa le veci del maestro al Posatoio del Grifone',
+            en: 'Acting maester of Griffin’s Roost',
+          },
+        },
+      ],
+      log: {
+        it: 'Ha studiato alla Cittadella, ma non ha forgiato abbastanza anelli per diventare maestro. Con Duck raggiunge la lettiga di Illyrio Mopatis per accompagnare Tyrion Lannister fino al fiume. Durante il viaggio Haldon e Tyrion si mettono alla prova a vicenda su ciò che hanno imparato dai libri.',
+        en: 'He studied at the Citadel but did not earn enough links to become a maester. With Duck he meets Illyrio Mopatis’s litter, to take Tyrion Lannister on to the river. On the way Haldon and Tyrion each test what the other has learned from books.',
+      },
+      status: [
+        { episode: 52, chapter: 280, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: { it: 'Gruppo di Griff', en: 'Griff’s party' },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion III's (280), where he tells Tyrion his
+    // story; the boy stays unnamed. The Griffin Reborn (333) has him arrive as
+    // the first of the prince's Kingsguard: the prince is told at 290.
+    'duck': {
+      role: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere del gruppo di Griff',
+            en: 'Knight of Griff’s party',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Primo cavaliere della Guardia reale del principe Aegon',
+            en: 'First knight of Prince Aegon’s Kingsguard',
+          },
+        },
+      ],
+      log: {
+        it: 'Figlio di un fabbro dell’Altopiano, ha spezzato le braccia all’erede del suo lord, che gli aveva preso la spada, ed è fuggito oltre il mare Stretto. È entrato nella Compagnia Dorata come apprendista fabbro. Griff ha preso con sé Duck per insegnare l’uso delle armi a un ragazzo, e un anno dopo ha nominato Duck cavaliere. Da allora Duck si fa chiamare ser Rolly Duckfield, dalle anatre che c’erano nel campo quel giorno.',
+        en: 'A blacksmith’s son from the Reach, he broke the arms of his lord’s heir, who had taken his sword, and fled across the narrow sea. He joined the Golden Company as an apprentice smith. Griff took Duck on to teach a boy to fight, and knighted Duck a year later. Duck has called himself Ser Rolly Duckfield since then, after the ducks in the field that day.',
+      },
+      status: [
+        { episode: 52, chapter: 280, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 52,
+          chapter: 280,
+          source: 'chapter',
+          value: { it: 'Gruppo di Griff', en: 'Griff’s party' },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Guardia reale del principe Aegon',
+            en: 'Prince Aegon’s Kingsguard',
+          },
+        },
+      ],
+    },
+    // Books only. The log holds what Tyrion IV to VI (286 to 294) tell. The
+    // Griffin Reborn (333) has her in the stormlands. No chapter says who she
+    // was before, so nothing here suggests an answer.
+    'lemore': {
+      role: [
+        {
+          episode: 54,
+          chapter: 294,
+          source: 'chapter',
+          value: {
+            it: 'Septa del gruppo di Griff',
+            en: 'Septa of Griff’s party',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Septa giunta nelle terre della tempesta con la Compagnia Dorata',
+            en: 'Septa come to the stormlands with the Golden Company',
+          },
+        },
+      ],
+      log: {
+        it: 'Sulla barca di Griff insegna la Fede dei Sette al ragazzo che viaggia con loro, e ogni mattina fa il bagno nel fiume. Quando Tyrion Lannister viene ripescato dal Rhoyne, lei gli fa uscire l’acqua dai polmoni. A Selhorys si toglie le vesti da septa e si traveste da figlia di un mercante, per non far pensare a Westeros. Tyrion non riesce a capire chi sia davvero.',
+        en: 'On Griff’s boat she teaches the Faith of the Seven to the boy who travels with them, and she bathes in the river every morning. When Tyrion Lannister is pulled out of the Rhoyne, she forces the water from his lungs. In Selhorys she takes off her septa’s robes and dresses as a merchant’s daughter, so that nobody thinks of Westeros. Tyrion cannot work out who she really is.',
+      },
+      status: [
+        { episode: 54, chapter: 294, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 54,
+          chapter: 294,
+          source: 'chapter',
+          value: { it: 'Gruppo di Griff', en: 'Griff’s party' },
+        },
+      ],
+    },
+    // Books only. Tyrion V (290) tells who he is said to be and Tyrion VI (294)
+    // has him tell the story of the swap; both come before the gate, so the
+    // texts may say it. They say "presented as" and "by his own account": no
+    // chapter proves it. The Griffin Reborn (333) has him land in the
+    // stormlands.
+    'young-griff': {
+      role: [
+        {
+          episode: 54,
+          chapter: 296,
+          source: 'chapter',
+          value: {
+            it: 'Presentato come il principe Aegon Targaryen, figlio di Rhaegar',
+            en: 'Presented as Prince Aegon Targaryen, Rhaegar’s son',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: {
+            it: 'Presentato come il principe Aegon Targaryen, sbarcato nelle terre della tempesta',
+            en: 'Presented as Prince Aegon Targaryen, landed in the stormlands',
+          },
+        },
+      ],
+      log: {
+        it: 'È cresciuto di nascosto a Essos ed è passato per il figlio di Griff. Racconta che Varys lo ha scambiato nella culla con un altro neonato prima del sacco di Approdo del Re. Al campo della Compagnia Dorata Griff lo presenta agli ufficiali come il figlio del principe Rhaegar. Il giovane propone di salpare subito per Westeros, invece di raggiungere Daenerys Targaryen, e gli ufficiali accettano.',
+        en: 'He grew up in hiding in Essos and passed as Griff’s son. He says that Varys swapped him in the cradle for another baby before the sack of King’s Landing. In the Golden Company’s camp Griff presents him to the officers as Prince Rhaegar’s son. The young man proposes to sail for Westeros at once instead of joining Daenerys Targaryen, and the officers agree.',
+      },
+      status: [
+        { episode: 54, chapter: 296, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 54,
+          chapter: 296,
+          source: 'chapter',
+          value: {
+            it: 'Casa Targaryen, a suo dire',
+            en: 'House Targaryen, by his own account',
+          },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion VII's (299), her one scene.
+    'widow-of-the-waterfront': {
+      role: {
+        it: 'Donna d’affari di Volantis, un tempo schiava',
+        en: 'Businesswoman of Volantis, once a slave',
+      },
+      log: {
+        it: 'Un triarca di Volantis l’ha comprata come schiava, l’ha liberata e l’ha sposata. Da quando il marito è morto, lei ne gestisce i moli e i magazzini da un tavolo della Casa del Mercante. Jorah Mormont le chiede un passaggio per raggiungere Daenerys Targaryen. Lei indica a Jorah e al suo prigioniero, Tyrion Lannister, una nave diretta a Qarth, e affida loro un messaggio per la regina: gli schiavi di Volantis la aspettano.',
+        en: 'A triarch of Volantis bought her as a slave, freed her and married her. Since her husband died she has run his docks and storehouses from a table at the Merchant’s House. Jorah Mormont asks her for passage to Daenerys Targaryen. She points Jorah and his captive, Tyrion Lannister, to a ship bound for Qarth, and gives them a message for the queen: the slaves of Volantis are waiting for her.',
+      },
+      status: [
+        { episode: 55, chapter: 299, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 299,
+          source: 'chapter',
+          value: { it: 'Volantis', en: 'Volantis' },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion VIII's (305). Tyrion IX (Chapter 40, 312)
+    // has him swept overboard, and The Iron Suitor (Chapter 56, 328) has the
+    // Iron Fleet find him alive; its captain is not named here.
+    'moqorro': {
+      role: [
+        {
+          episode: 55,
+          chapter: 305,
+          source: 'chapter',
+          value: {
+            it: 'Sacerdote rosso mandato in aiuto di Daenerys Targaryen',
+            en: 'Red priest sent to Daenerys Targaryen',
+          },
+        },
+        {
+          episode: 56,
+          chapter: 312,
+          source: 'chapter',
+          value: {
+            it: 'Sacerdote rosso, caduto in mare durante una tempesta',
+            en: 'Red priest, swept overboard in a storm',
+          },
+        },
+        {
+          episode: 57,
+          chapter: 328,
+          source: 'chapter',
+          value: {
+            it: 'Sacerdote rosso a bordo della Flotta di Ferro',
+            en: 'Red priest aboard the Iron Fleet',
+          },
+        },
+      ],
+      log: {
+        it: 'Il tempio rosso di Volantis lo ha mandato in aiuto di Daenerys Targaryen. Guida le preghiere della sera sulla nave che trasporta Tyrion Lannister e Jorah Mormont. Dice di leggere il futuro nelle fiamme e racconta a Tyrion di averci visto dei draghi, con Tyrion in mezzo a loro.',
+        en: 'The red temple of Volantis has sent him to help Daenerys Targaryen. He leads the evening prayers on the ship that carries Tyrion Lannister and Jorah Mormont. He says he reads the future in the flames, and tells Tyrion he has seen dragons in them, with Tyrion in their midst.',
+      },
+      status: [
+        { episode: 55, chapter: 305, source: 'chapter', value: 'alive' },
+        { episode: 56, chapter: 312, source: 'chapter', value: 'missing' },
+        { episode: 57, chapter: 328, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 305,
+          source: 'chapter',
+          value: {
+            it: 'Tempio rosso di Volantis',
+            en: 'Red temple of Volantis',
+          },
+        },
+      ],
+    },
+    // Books only. The log is Tyrion X's (319). Tyrion XI (Chapter 57, 329)
+    // opens with him dying of the bloody flux, and its synopsis leaves him
+    // dying. The reader first hears that he is dead in The Spurned Suitor
+    // (Chapter 60, 332), from the Tattered Prince to Quentyn (Game of
+    // Thrones Wiki, Yezzan zo Qaggaz, "In the books"; the German Ice and
+    // Fire wiki's synopsis). The last role ends the illness.
+    'yezzan-zo-qaggaz': {
+      role: [
+        {
+          episode: 57,
+          chapter: 319,
+          source: 'chapter',
+          value: {
+            it: 'Saggio Padrone di Yunkai',
+            en: 'Wise Master of Yunkai',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 329,
+          source: 'chapter',
+          value: {
+            it: 'Saggio Padrone di Yunkai, malato di dissenteria',
+            en: 'Wise Master of Yunkai, ill with the bloody flux',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 332,
+          source: 'chapter',
+          value: {
+            it: 'Saggio Padrone di Yunkai',
+            en: 'Wise Master of Yunkai',
+          },
+        },
+      ],
+      log: {
+        it: 'È così grasso che non riesce a stare in piedi, e raccoglie schiavi dal corpo fuori dal comune. Al mercato degli schiavi davanti a Meereen supera l’offerta di un capitano mercenario per Tyrion Lannister e una nana che viaggia con lui, poi compra anche Jorah Mormont. La sera i due nani giostrano per i suoi ospiti. Il suo sorvegliante lo descrive come un padrone gentile.',
+        en: 'He is so fat that he cannot stand, and he collects slaves with unusual bodies. At the slave market outside Meereen he outbids a sellsword captain for Tyrion Lannister and a dwarf girl who travels with him, then buys Jorah Mormont too. That evening the two dwarfs joust for his guests. His overseer calls him a kindly master.',
+      },
+      status: [
+        { episode: 57, chapter: 319, source: 'chapter', value: 'alive' },
+        { episode: 59, chapter: 332, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 57,
+          chapter: 319,
+          source: 'chapter',
+          value: { it: 'Saggi Padroni', en: 'Wise Masters' },
+        },
+      ],
+    },
+    // Books only. The log holds what Daenerys V of A Storm of Swords (201),
+    // Daenerys VI and VIII (308, 322) and Tyrion X and XI (319, 329) tell.
+    'ben-plumm': {
+      role: {
+        it: 'Comandante dei Secondi Figli, al soldo di Yunkai',
+        en: 'Commander of the Second Sons, in Yunkai’s pay',
+      },
+      log: {
+        it: 'Conosciuto come Ben il Marrone, è un mercenario non più giovane che si vanta di avere una goccia di sangue Targaryen. Ha servito Daenerys Targaryen a Meereen, poi è passato a Yunkai con la sua compagnia. Al mercato degli schiavi ha provato invano a comprare Tyrion Lannister. Quando Tyrion fugge con Jorah Mormont fino alle tende della compagnia, Plumm accetta di accoglierli.',
+        en: 'Known as Brown Ben, he is an ageing sellsword who boasts of a drop of Targaryen blood. He served Daenerys Targaryen in Meereen, then went over to Yunkai with his company. At the slave market he tried in vain to buy Tyrion Lannister. When Tyrion escapes with Jorah Mormont to the company’s tents, Plumm agrees to take them in.',
+      },
+      status: [
+        { episode: 58, chapter: 329, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 58,
+          chapter: 329,
+          source: 'chapter',
+          value: { it: 'Secondi Figli', en: 'Second Sons' },
+        },
+      ],
+    },
+    // Books only. The log holds what The Lost Lord (296) and The Griffin
+    // Reborn (333) tell.
+    'harry-strickland': {
+      role: {
+        it: 'Capitano generale della Compagnia Dorata',
+        en: 'Captain-general of the Golden Company',
+      },
+      log: {
+        it: 'Il suo bisnonno perse le terre in una ribellione dei Blackfyre, e lui è nato e cresciuto nella Compagnia Dorata. È più abile con i contratti che in battaglia, e si lamenta delle vesciche ai piedi. Dopo lo sbarco nelle terre della tempesta consiglia di fermarsi al Posatoio del Grifone finché la compagnia non si sarà riunita, ma gli altri decidono di marciare su Capo Tempesta.',
+        en: 'His great-grandfather lost his lands in a Blackfyre rebellion, and he was born and raised in the Golden Company. He is better with contracts than in battle, and complains of the blisters on his feet. After the landing in the stormlands he advises waiting at Griffin’s Roost until the company has gathered, but the others decide to march on Storm’s End.',
+      },
+      status: [
+        { episode: 59, chapter: 333, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 59,
+          chapter: 333,
+          source: 'chapter',
+          value: { it: 'Compagnia Dorata', en: 'Golden Company' },
+        },
+      ],
+    },
+    // #1957 end.
   },
   entries: [
     // #1945: King's Landing.
@@ -477,6 +1349,90 @@ export const season6: ThronesSaga = {
       },
       visual: { art: 'lady-crane', tint: 'vermilion' },
     },
+    // #1955: Meereen and the Dothraki.
+    // Show: "The Red Woman" (episode 51), where he tells Daenerys she is
+    // a "slave of Khal Moro" (Game of Thrones Wiki, "The Red Woman",
+    // quotes); it is his first scene. The books' Moro is a khal of A Game
+    // of Thrones whom stage 1 left out as a bit part and who has no scene
+    // of his own, so the record is the show's alone. The episode adapts no
+    // Dance chapter for the Dothraki, so chapter 344 orders it. Italian:
+    // the name is kept, as Italian Wikipedia's cast list gives it.
+    {
+      id: 'moro',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 51,
+      revealedAtChapter: 344,
+      name: { it: 'Moro', en: 'Moro' },
+      summary: {
+        it: 'Un khal dothraki i cui cavalieri catturano Daenerys.',
+        en: 'A Dothraki khal whose riders take Daenerys captive.',
+      },
+      visual: { art: 'moro', tint: 'ocher' },
+    },
+    // Books: named aloud before he is seen, in A Feast for Crows: Doran,
+    // "Quentyn is the only coin Lord Ormond will accept" (site chapter 247),
+    // and Arianne, "Was it the day that Quentyn was born" (266) (A Wiki of
+    // Ice and Fire, Doran Martell and Arianne Martell, quotes, citing
+    // Chapters 21 and 40). He is first seen in The Merchant's Man (site
+    // chapter 278), his own point of view, so he opens there. The show has
+    // no Quentyn. Episode 51, at the same point of the stage, only orders
+    // him: no season-6 episode lists Chapter 6. Italian: Italian
+    // Wikipedia's Casa Martell.
+    {
+      id: 'quentyn-martell',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 51,
+      revealedAtChapter: 278,
+      name: { it: 'Quentyn Martell', en: 'Quentyn Martell' },
+      summary: {
+        it: 'Un principe di Dorne in viaggio verso Meereen per sposare Daenerys.',
+        en: 'A prince of Dorne travelling to Meereen to marry Daenerys.',
+      },
+      visual: { art: 'quentyn-martell', tint: 'orange' },
+    },
+    // Books: a sellsword in Volantis says "You'll ride to battle with the
+    // Tattered Prince" in The Merchant's Man (278) (A Wiki of Ice and
+    // Fire, Tattered Prince, quotes, citing Chapter 6). He is first seen in
+    // The Windblown (site chapter 297), where he picks the Westerosi men
+    // he sends to Meereen (Chapter 25 and Tattered Prince), so he opens
+    // there. The show has no Tattered Prince. Episode 54, at the same
+    // point of the stage, only orders him. Italian: "Principe Straccione",
+    // Italian Wikipedia's form (Secondi Figli).
+    {
+      id: 'tattered-prince',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 54,
+      revealedAtChapter: 297,
+      name: { it: 'Principe Straccione', en: 'Tattered Prince' },
+      summary: {
+        it: 'Il capitano della Compagnia del Vento, una compagnia di mercenari al soldo di Yunkai.',
+        en: 'The captain of the Windblown, a sellsword company in the pay of Yunkai.',
+      },
+      visual: { art: 'tattered-prince', tint: 'lavender' },
+    },
+    // Books: Daenerys IV (site chapter 295), Hizdahr to Daenerys: "I do not
+    // doubt that Skahaz would soon have me confessing" (A Wiki of Ice and
+    // Fire, Skahaz mo Kandaq, quotes, citing Chapter 23). He is first seen
+    // in Daenerys I (274), named there in narration on the pages read
+    // (owner check). The show has no Skahaz. "No One" (58), the first
+    // season-6 episode that lists Chapter 23, only orders him. Italian:
+    // the name is kept; Italian Wikipedia has no section for him.
+    {
+      id: 'skahaz-mo-kandaq',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 58,
+      revealedAtChapter: 295,
+      name: { it: 'Skahaz mo Kandaq', en: 'Skahaz mo Kandaq' },
+      summary: {
+        it: 'Un nobile di Meereen che si è rasato il capo per servire la regina Daenerys.',
+        en: 'A nobleman of Meereen who has shaved his head to serve Queen Daenerys.',
+      },
+      visual: { art: 'skahaz-mo-kandaq', tint: 'teal' },
+    },
     // #1941: the sixth stage's places. Each is a place a scene of the stage
     // is set in for the first time, gated at the chapter whose scene is set
     // there (the 2026-11-13 rule: a point-of-view character's close-third
@@ -648,6 +1604,349 @@ export const season6: ThronesSaga = {
       visual: { art: 'griffins-roost', tint: 'azure' },
     },
     // #1941 end.
+    // #1949: Winterfell and the North. A record's gate is the first episode
+    // or chapter where it is seen once a quoted line (or a letter) has said
+    // its name, whether or not it was there to hear it. A show record has
+    // no chapter that tells it, so 344 only orders it. A book record's
+    // episode, the season-6 episode whose "In
+    // the books" list first names the chapter or, where none does, the one
+    // at the same point of the stage (51 + 10 × (chapter − 272) ÷ 73,
+    // rounded down), only orders it. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-6-north.md`.
+    //
+    // Show: "Kill the Boy" (episode 45), Roose: "Maester Wolkan says it
+    // looks like a boy" (Game of Thrones Wiki, "Kill the Boy", quotes). He
+    // is first seen in "The Red Woman" (51), which is the gate. No text
+    // dated before 51 says his name, so no `nameSaidAt`. "Home" (52) has
+    // Ramsay say it again. The books have no Wolkan.
+    {
+      id: 'wolkan',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 51,
+      revealedAtChapter: 344,
+      name: { it: 'Wolkan', en: 'Wolkan' },
+      summary: {
+        it: 'Il maestro al servizio dei Bolton a Grande Inverno.',
+        en: 'The maester who serves the Boltons at Winterfell.',
+      },
+      visual: { art: 'wolkan', tint: 'ocher' },
+    },
+    // Show: "Oathbreaker" (episode 53), Smalljon Umber to him: "And you,
+    // Lord Karstark" (Game of Thrones Wiki, Harald Karstark, quotes). No
+    // line read says
+    // "Harald": the surname with his title is the signal (owner check). He
+    // is first seen in "Home" (52), named only in the synopsis. The books
+    // have no Harald; their Karstarks are other people.
+    {
+      id: 'harald-karstark',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 53,
+      revealedAtChapter: 344,
+      name: { it: 'Harald Karstark', en: 'Harald Karstark' },
+      summary: {
+        it: 'Il figlio di Rickard Karstark, nuovo signore di Karhold.',
+        en: 'Rickard Karstark’s son, the new lord of Karhold.',
+      },
+      visual: { art: 'harald-karstark', tint: 'ice' },
+    },
+    // Show: "The Broken Man" (episode 57), Jon Snow to her: "Lady Lyanna"
+    // (Game of Thrones Wiki, Lyanna Mormont, quotes). Stannis reads her name aloud in "The House
+    // of Black and White" (42), where she is only a letter. The books only
+    // mention her.
+    {
+      id: 'lyanna-mormont',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 57,
+      revealedAtChapter: 344,
+      name: { it: 'Lyanna Mormont', en: 'Lyanna Mormont' },
+      summary: {
+        it: 'La giovanissima lady dell’Isola dell’Orso.',
+        en: 'The young lady of Bear Island.',
+      },
+      visual: { art: 'lyanna-mormont', tint: 'green' },
+    },
+    // Books: Davos IV (site chapter 301), Lord Wyman to Davos: "Wylla. Did
+    // you see how brave she was?" (A Wiki of Ice and Fire, Wylla Manderly,
+    // quotes, citing Chapter 29). She speaks in the court in Davos III
+    // (291), where no quote read says her name (owner check). "The Winds of
+    // Winter" (60) is the first episode to list Davos IV. The show has no
+    // Wylla. Italian: the name is kept.
+    {
+      id: 'wylla-manderly',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 60,
+      revealedAtChapter: 301,
+      name: { it: 'Wylla Manderly', en: 'Wylla Manderly' },
+      summary: {
+        it: 'Una nipote di lord Wyman Manderly, a Porto Bianco.',
+        en: 'A granddaughter of Lord Wyman Manderly, at White Harbor.',
+      },
+      visual: { art: 'wylla-manderly', tint: 'green' },
+    },
+    // Books: Reek III (site chapter 304), Roose to Ramsay: "Lady Barbrey is
+    // a woman who knows how to nurse a grievance." (A Wiki of Ice and Fire,
+    // Barbrey Dustin, quotes, citing Chapter 32). No season-6 episode lists
+    // Reek III; 55 is at the same point of the stage. The show has no
+    // Barbrey. Italian: the name is kept.
+    {
+      id: 'barbrey-dustin',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 304,
+      name: { it: 'Barbrey Dustin', en: 'Barbrey Dustin' },
+      summary: {
+        it: 'La vedova che governa Città delle Tombe.',
+        en: 'The widow who rules Barrowton.',
+      },
+      visual: { art: 'barbrey-dustin', tint: 'lavender' },
+    },
+    // Books: Jon I (site chapter 275), Stannis to Jon: "Is Arnolf Karstark
+    // the only man of honor in the north?" (A Wiki of Ice and Fire, Arnolf
+    // Karstark, quotes, citing Chapter 3). He is first seen in Reek I (284),
+    // at Ramsay's side at the Dreadfort, where he speaks and knows Theon
+    // for Stark's ward: that is the gate. "Oathbreaker" (episode 53) lists Reek I
+    // in its In the books section, so 53 orders it. A Feast for Crows
+    // has him only in its appendix, which does not count. The show has no
+    // Arnolf. Italian: the name is kept.
+    {
+      id: 'arnolf-karstark',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 53,
+      revealedAtChapter: 284,
+      name: { it: 'Arnolf Karstark', en: 'Arnolf Karstark' },
+      summary: {
+        it: 'Lo zio di Rickard Karstark, castellano di Karhold.',
+        en: 'Rickard Karstark’s uncle, the castellan of Karhold.',
+      },
+      visual: { art: 'arnolf-karstark', tint: 'ivory' },
+    },
+    // #1949 end.
+    // #1951: beyond the Wall. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
+    //
+    // Show: "The Door" (episode 55), the first episode to say the name on
+    // screen: the Game of Thrones Wiki's notes on the episode say the
+    // dialogue never used it before. He is seen unnamed from "Oathkeeper"
+    // (34) and at Hardhome (48), floors only. The books have no such
+    // figure (their Night's King is a legend, not a character on the page),
+    // so the record is the show's alone; no chapter tells it, so chapter
+    // 344 only orders it. Italian: Italian Wikipedia's page "Re della
+    // Notte".
+    {
+      id: 'night-king',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 344,
+      name: { it: 'Re della Notte', en: 'Night King' },
+      summary: {
+        it: 'Il capo degli Estranei, al comando dell’esercito dei morti.',
+        en: 'The leader of the White Walkers, at the head of the army of the dead.',
+      },
+      visual: { art: 'night-king', tint: 'ice' },
+    },
+    // #1951 end.
+    // #1957: Tyrion's road and the Golden Company, the books' alone. Each gate
+    // is the first chapter where a quoted line says the name and the character
+    // has been seen; its episode, the season-6 one whose "In the books" list
+    // names the chapter or, where none does, the one at the same point of the
+    // stage (51 + 10 × (chapter − 272) ÷ 73, rounded down), only orders it.
+    // "The Door" (55) lists chapters 299 and 305; no season-6 page lists the
+    // others. A person the books first show under another name keeps that name
+    // and id here. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
+    //
+    // Books: Tyrion III (Chapter 8, site 280), Haldon to Illyrio: "He is as
+    // tall as Griff now." (A Wiki of Ice and Fire, Rolly Duckfield, quotes,
+    // citing Chapter 8). He is aboard the boat in the same chapter. Tyrion II
+    // (277) has Illyrio speak of him, in no quote read (owner check). The show
+    // has no Griff. Italian: "Griff", Italian Wikipedia's Tyrion page.
+    {
+      id: 'griff',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 52,
+      revealedAtChapter: 280,
+      name: { it: 'Griff', en: 'Griff' },
+      summary: {
+        it: 'Un mercenario che guida un gruppo lungo il Rhoyne per raggiungere Daenerys Targaryen.',
+        en: 'A sellsword who leads a party down the Rhoyne to reach Daenerys Targaryen.',
+      },
+      visual: { art: 'griff', tint: 'blue' },
+    },
+    // Books: Tyrion III (site 280), Rolly: "Did you hear that, Haldon?" (A Wiki
+    // of Ice and Fire, Rolly Duckfield, quotes, citing Chapter 8), his first
+    // scene. The show has no Haldon. Italian: the name is kept, as Italian
+    // Wikipedia's Tyrion page writes it.
+    {
+      id: 'haldon',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 52,
+      revealedAtChapter: 280,
+      name: { it: 'Haldon', en: 'Haldon' },
+      summary: {
+        it: 'Un guaritore istruito, senza la catena dei maestri, nel gruppo di Griff.',
+        en: 'A learned healer without a maester’s chain, one of Griff’s party.',
+      },
+      visual: { art: 'haldon', tint: 'sand' },
+    },
+    // Books: Tyrion III (site 280), where he tells Tyrion aloud that he is
+    // Duck (A Wiki of Ice and Fire, Rolly Duckfield, his quoted line, citing
+    // Chapter 8). The name scan reads capitals, so the ordinary word in the
+    // season-3 texts is no match. The show has no Duck. Italian: the name is
+    // kept; the Mondadori form is not checked.
+    {
+      id: 'duck',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 52,
+      revealedAtChapter: 280,
+      name: { it: 'Duck', en: 'Duck' },
+      summary: {
+        it: 'Un cavaliere corpulento del gruppo di Griff.',
+        en: 'A brawny knight, one of Griff’s party.',
+      },
+      visual: { art: 'duck', tint: 'orange' },
+    },
+    // Books: Tyrion VI (Chapter 22, site 294), Haldon: "I preferred you in
+    // your septa's robes, Lemore." (A Wiki of Ice and Fire, Lemore, quotes,
+    // citing Chapter 22). She is aboard in Tyrion IV (286), where no quote read
+    // says her name (owner check). The show has no Lemore. Italian: the name is
+    // kept; the Mondadori form is not checked.
+    {
+      id: 'lemore',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 54,
+      revealedAtChapter: 294,
+      name: { it: 'Lemore', en: 'Lemore' },
+      summary: {
+        it: 'Una septa che viaggia con il gruppo di Griff.',
+        en: 'A septa who travels with Griff’s party.',
+      },
+      visual: { art: 'lemore', tint: 'ivory' },
+    },
+    // Books: The Lost Lord (Chapter 24, site 296), where Griff presents him to
+    // the Golden Company and Franklyn Flowers says "seat Prince Aegon upon the
+    // Iron Throne" (A Wiki of Ice and Fire, Franklyn Flowers, quotes, citing
+    // Chapter 24). He keeps the name the book calls him by. No quote read says
+    // "Young Griff": Tyrion III (280) to VI (294) have it only in narration,
+    // so this is the safe later pin (owner check). The show has no Young Griff.
+    // Italian: "Griff il Giovane", Italian Wikipedia's Tyrion page.
+    {
+      id: 'young-griff',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 54,
+      revealedAtChapter: 296,
+      name: { it: 'Griff il Giovane', en: 'Young Griff' },
+      summary: {
+        it: 'Il giovane che viaggia con Griff, presentato alla Compagnia Dorata come il principe Aegon Targaryen.',
+        en: 'The young man who travels with Griff, presented to the Golden Company as Prince Aegon Targaryen.',
+      },
+      visual: { art: 'young-griff', tint: 'blue' },
+    },
+    // Books: Tyrion VII (Chapter 27, site 299), Jorah answers Tyrion: "The
+    // widow of the waterfront." (A Wiki of Ice and Fire, Widow of the
+    // waterfront, quotes, citing Chapter 27). The books give her no other name
+    // (owner check: a title as a record's name, as the waif's is). The show has
+    // no such widow. Italian: ours, unchecked against the Mondadori edition.
+    {
+      id: 'widow-of-the-waterfront',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 299,
+      name: { it: 'Vedova del porto', en: 'Widow of the Waterfront' },
+      summary: {
+        it: 'Una donna d’affari di Volantis che un tempo è stata schiava.',
+        en: 'A businesswoman of Volantis who was once a slave.',
+      },
+      visual: { art: 'widow-of-the-waterfront', tint: 'violet' },
+    },
+    // Books: Tyrion VIII (Chapter 33, site 305), his own prayer: "Lord of
+    // Light, bless your slave Moqorro" (A Wiki of Ice and Fire, Benerro,
+    // quotes, citing Chapter 33), his first scene. The show has no Moqorro.
+    // Italian: Italian Wikipedia's characters page, section "Moqorro".
+    {
+      id: 'moqorro',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 305,
+      name: { it: 'Moqorro', en: 'Moqorro' },
+      summary: {
+        it: 'Un sacerdote rosso di Volantis, in viaggio verso Daenerys Targaryen.',
+        en: 'A red priest of Volantis, on his way to Daenerys Targaryen.',
+      },
+      visual: { art: 'moqorro', tint: 'red' },
+    },
+    // Books: Tyrion X (Chapter 47, site 319), his overseer: "Yezzan is a kindly
+    // and benevolent master." (A Wiki of Ice and Fire, Yezzan zo Qaggaz,
+    // quotes, citing Chapter 47), his first scene. Show: seasons 5 and 6 show
+    // him (47, 48, 54, 59), but the Game of Thrones Wiki files his name as
+    // taken from the books and quotes no line that says it, so the show side
+    // stays pending. Italian: Italian Wikipedia's characters page.
+    {
+      id: 'yezzan-zo-qaggaz',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 57,
+      revealedAtChapter: 319,
+      name: { it: 'Yezzan zo Qaggaz', en: 'Yezzan zo Qaggaz' },
+      summary: {
+        it: 'Un ricco padrone di schiavi di Yunkai.',
+        en: 'A wealthy slave owner from Yunkai.',
+      },
+      visual: { art: 'yezzan-zo-qaggaz', tint: 'ocher' },
+    },
+    // Books: Tyrion XI (Chapter 57, site 329), Tyrion: "I hear you're twice a
+    // turncloak, Plumm." (A Wiki of Ice and Fire, Ben Plumm, quotes, citing
+    // Chapter 57). He appears from Daenerys V of A Storm of Swords (201) on, and
+    // again in 274, 319 and 322, where no quote read says his name (owner
+    // check). The show has no Ben Plumm. Italian: the name is kept, as Italian
+    // Wikipedia's Jorah page writes it ("Ben Plumm il Marrone").
+    {
+      id: 'ben-plumm',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 58,
+      revealedAtChapter: 329,
+      name: { it: 'Ben Plumm', en: 'Ben Plumm' },
+      summary: {
+        it: 'Un capitano mercenario a capo dei Secondi Figli, passato dalla parte di Yunkai.',
+        en: 'A sellsword captain who leads the Second Sons and has gone over to Yunkai.',
+      },
+      visual: { art: 'ben-plumm', tint: 'wine' },
+    },
+    // Books: The Griffin Reborn (Chapter 61, site 333), Prince Aegon to Griff:
+    // "Harry's an old maid, isn't he?" (A Wiki of Ice and Fire, Harry
+    // Strickland, quotes, citing Chapter 61). He is on the page in The Lost Lord
+    // (296), where no quote read says his name (owner check). The show names a
+    // Harry Strickland in season 8, past the stage, so the record is the books'
+    // alone for now (owner check). Italian: Italian Wikipedia's characters
+    // page, section "Harry Strickland".
+    {
+      id: 'harry-strickland',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 59,
+      revealedAtChapter: 333,
+      name: { it: 'Harry Strickland', en: 'Harry Strickland' },
+      summary: {
+        it: 'Il comandante della Compagnia Dorata, nato in esilio.',
+        en: 'The commander of the Golden Company, born in exile.',
+      },
+      visual: { art: 'harry-strickland', tint: 'yellow' },
+    },
+    // #1957 end.
   ],
 }
 
@@ -659,8 +1958,8 @@ export const SEASON_6_PLACES: Record<
   string,
   PlaceDossier<ThronesVocabulary>
 > = {
-  // #1941: the sixth stage's places. A cast group filed later adds its own
-  // characters to `filedHere`.
+  // #1941: the sixth stage's places. The cast groups filed later have not
+  // added their characters to `filedHere` yet: #2082 tracks it.
   'ghoyan-drohe': {
     form: 'ruin',
     region: 'essos',

@@ -11,6 +11,10 @@ import { seriesPageHead } from '~/routes/$locale/-head'
 import { requirePage } from '~/routes/$series/$locale/-found'
 import { useAddressParams } from '~/routes/$series/$locale/-params'
 import {
+  useScrollBackOnceTall,
+  useScrollToHashOnce,
+} from '~/routes/$series/$locale/-scrollBack'
+import {
   primeAlbum,
   useFruitAlbum,
 } from '~/routes/$series/$locale/fruits/-album'
@@ -76,6 +80,10 @@ function FruitsPage(): ReactElement {
   const t = useSeriesOnlyT('one-piece')
   const { filed, marquee, plates } = Route.useLoaderData()
   const { album, retry } = useFruitAlbum()
+  // A reload deep in the album: back where the reader was once the plates
+  // are in; a fresh visit to a saga's anchor: at it (`../-scrollBack`).
+  useScrollBackOnceTall(true)
+  useScrollToHashOnce()
 
   const [params, onParams] = useAddressParams(parseFruitParams)
   const countKey = COUNT_KEY[params.view ?? 'type']

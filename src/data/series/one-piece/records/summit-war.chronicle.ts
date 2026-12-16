@@ -574,6 +574,17 @@ export const summitWarChronicles = {
       },
     },
     {
+      episode: 888,
+      chapter: 908,
+      value: {
+        title: { it: 'Riuscire o morire', en: 'Success or death' },
+        body: {
+          it: 'Sabo entra a Mary Geoise travestito da guardia. Nel territorio dei Nobili Mondiali [[bartholomew-kuma|Orso Bartholomew]] è ormai uno schiavo: [[rosward|Sant Roswald]] gli va in groppa e lo colpisce quando gli pare. Sabo vuole lanciarsi contro di loro. In una cavità che [[morley|Morley]] ha scavato sotto il territorio, Morley, [[karasu|Karasu]] e [[lindbergh|Lindbergh]] lo trattengono. Anche liberandolo, dicono, Orso non tornerebbe mai più quello di prima, e il Governo ne ha fatto un esempio. Sabo risponde che se proveranno a salvarlo ci sono solo due possibilità: riuscire o morire.',
+          en: 'Sabo slips into Mary Geoise disguised as a guard. In the domain of the World Nobles, [[bartholomew-kuma|Bartholomew Kuma]] is now a slave: [[rosward|Saint Roswald]] rides him and strikes him whenever he likes. Sabo wants to go after them. In a hollow [[morley|Morley]] has dug under the domain, Morley, [[karasu|Karasu]] and [[lindbergh|Lindbergh]] hold him back. Even if they freed Kuma, they say, he would never be himself again, and the Government has made an example of him. Sabo answers that if they try to rescue him, there are only two outcomes: success or death.',
+        },
+      },
+    },
+    {
       episode: 1120,
       chapter: 1086,
       value: {
@@ -619,6 +630,28 @@ export const summitWarChronicles = {
         body: {
           it: 'Una nave da guerra della Marina aspetta al largo dell’isola delle donne, tenuta a distanza da un trattato, dopo aver ucciso un Re del Mare lungo la strada. Il suo viceammiraglio è venuto per l’Imperatrice Pirata: come membro della Flotta dei Sette deve rispondere alla chiamata per l’esecuzione di [[portgas-d-ace|Ace]], comandante della seconda divisione di [[edward-newgate|Barbabianca]], fra una settimana, o perderà il titolo. Boa Hancock esce sul ponte. Non vuole perdere il titolo e non vuole nemmeno andare, e pretende tutto il carico della nave della Marina. I marinai cominciano a consegnarlo. La sua ciurma dice che qualunque cosa faccia le viene perdonata, perché è bella. Lei trasforma in pietra gli uomini della nave; resiste soltanto il viceammiraglio, con un coltello piantato nella propria mano. Le concede due giorni.',
           en: 'A Marine warship waits off the island of women, kept at a distance by a treaty, after killing a Sea King on the way. Its vice admiral has come for the Pirate Empress: as one of the Seven Warlords she must answer the call for the execution of [[portgas-d-ace|Ace]], [[edward-newgate|Whitebeard]]’s second division commander, a week from now, or lose her title. Boa Hancock comes out on deck. She does not want to lose the title and will not go either, and she asks for all the cargo on the Marine ship. The sailors start to hand it over. Her crew says that whatever she does, she is forgiven, because she is beautiful. She turns the men on the ship to stone; the vice admiral alone holds out, a knife driven into his own hand. He gives her two days.',
+        },
+      },
+    },
+    {
+      episode: 415,
+      chapter: 521,
+      value: {
+        title: { it: 'Il marchio sulla schiena', en: 'The mark on her back' },
+        body: {
+          it: 'Hancock offre a [[monkey-d-luffy|Rufy]] una scelta: una nave per lasciare l’isola, oppure che le donne che lei ha pietrificato tornino com’erano. Rufy sceglie le donne senza esitare un istante. Nel palazzo lei gli mostra il marchio sulla schiena e gli chiede dove l’ha già visto. Poi vengono a sapere che Rufy ha preso a pugni un Nobile Mondiale. Hancock gli dice la verità: da ragazze lei e le sue sorelle, [[boa-sandersonia|Sandersonia]] e [[boa-marigold|Marigold]], sono state vendute come schiave ai Nobili Mondiali, e quel marchio è il loro. Rufy non la stima di meno per questo. Hancock sorride, dice che lui le piace e gli presta la sua nave.',
+          en: 'Hancock offers [[monkey-d-luffy|Luffy]] a choice: a ship to leave the island, or the women she turned to stone brought back. Luffy asks for the women without a moment’s doubt. In the palace she shows him the mark on her back and asks where he has seen it before. Then they learn that Luffy punched a World Noble. Hancock tells him the truth: as girls, she and her sisters, [[boa-sandersonia|Sandersonia]] and [[boa-marigold|Marigold]], were sold as slaves to the World Nobles, and the mark is theirs. Luffy does not think any less of her. Hancock smiles, says she likes him, and lends him her ship.',
+        },
+      },
+    },
+    {
+      episode: 417,
+      chapter: 523,
+      value: {
+        title: { it: 'Mal d’amore', en: 'Love sickness' },
+        body: {
+          it: 'Hancock è a letto con una malattia a cui nessuno sa dare un nome. Quando [[nyon|Nyon]] le dice che [[monkey-d-luffy|Rufy]] vuole vederla, si alza subito. Rufy le chiede di rispondere alla convocazione della Marina, così che lui possa viaggiare con lei fino alla grande prigione e salvare suo fratello [[portgas-d-ace|Ace]]. Le sorelle protestano, ma Hancock dice che andrà volentieri ovunque lui voglia. Nyon dà un nome alla malattia: mal d’amore. Hancock parte sulla nave da guerra di [[momonga|Momonga]], con Rufy nascosto a bordo.',
+          en: 'Hancock lies in bed with an illness no one can name. When [[nyon|Nyon]] tells her that [[monkey-d-luffy|Luffy]] wants to see her, she gets up at once. Luffy asks her to answer the Marines’ summons, so that he can travel with her to the great prison and save his brother [[portgas-d-ace|Ace]]. Her sisters protest, but Hancock says she will gladly go wherever he wishes. Nyon names the illness: love sickness. Hancock sails off on [[momonga|Momonga]]’s warship, with Luffy hidden aboard.',
         },
       },
     },

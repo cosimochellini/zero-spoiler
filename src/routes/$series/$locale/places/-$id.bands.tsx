@@ -18,7 +18,7 @@ import { onlyUnder, useSeriesT, useT } from '~/i18n/LocaleContext'
 import { useThreshold } from '~/lib/progress/BookmarkContext'
 import type { PlaceDetail, PlaceDrawing, VisitView } from '~/lib/view/places'
 import type { RecordView, Slot } from '~/lib/view/records'
-import { styles as page } from '~/routes/$series/$locale/characters/-$id.styles'
+import { dossierStyles as page } from '~/routes/$series/$locale/-record.parts.styles'
 import {
   color,
   font,
@@ -60,21 +60,21 @@ interface BandWords {
 }
 
 /**
- * The band's words. Game of Thrones has no route: its places are numbered
- * as places, not stops, and its map frames what lies around the place, so
- * it says so in its own words (#1737).
+ * The band's words. Each series numbers its places in its own words
+ * (`place.order`): One Piece's route has stops, and a world with no route
+ * has places (#1737, #2076). Game of Thrones' map frames what lies around
+ * the place, so it says so in its own words.
  */
 function useBandWords({ index, total }: PlaceDetail): BandWords {
   const t = useT()
+  const own = useSeriesT()
   const thrones = useSeriesT('game-of-thrones')
-  const position = { index: index + 1, total }
 
-  return thrones === undefined ?
-      { lede: t('place.mapLede'), stage: t('places.stage', position) }
-    : {
-        lede: thrones('place.mapAround'),
-        stage: thrones('place.order', position),
-      }
+  return {
+    lede:
+      thrones === undefined ? t('place.mapLede') : thrones('place.mapAround'),
+    stage: own('place.order', { index: index + 1, total }),
+  }
 }
 
 /** A place's page. */

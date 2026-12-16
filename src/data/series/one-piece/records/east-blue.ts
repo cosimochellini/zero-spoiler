@@ -20,7 +20,7 @@ const SYRUP_VILLAGE = {
 }
 
 const COCOYASI_VILLAGE = {
-  it: 'Villaggio di Cocoyashi, East Blue',
+  it: 'Coconut Village, East Blue',
   en: 'Cocoyasi Village, East Blue',
 }
 
@@ -729,6 +729,22 @@ export const eastBlue: OnePieceSaga = {
       visual: { art: 'arlong', tint: 'teal' },
     },
     {
+      id: 'cocoyasi-village',
+      kind: 'place',
+      revealedAtEpisode: 32,
+      revealedAtChapter: 71,
+      // Episode 32 names it in its title card. In chapter 71 Arlong says the
+      // long-nosed human is probably in the village, and Usopp learns the
+      // ship landed near it: the wiki's first, chapter 70, shows the village
+      // without its name.
+      name: { it: 'Coconut Village', en: 'Cocoyasi Village' },
+      summary: {
+        it: 'Un villaggio dell’East Blue che compra la propria vita da Arlong con un tributo ogni mese, con ai margini il campo di mandarini dove è cresciuta Nami.',
+        en: 'An East Blue village that buys its life from Arlong with a tribute every month, with the mandarin grove at its edge where Nami grew up.',
+      },
+      visual: { art: 'cocoyasi-village', tint: 'orange' },
+    },
+    {
       id: 'hatchan',
       kind: 'character',
       revealedAtEpisode: 31,
@@ -801,7 +817,7 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 78,
       name: { it: 'Bellmer', en: 'Bell-mère' },
       summary: {
-        it: 'La donna che ha accolto due orfane, Nojiko e Nami, e le ha cresciute in una casa tra i mandarini di Cocoyashi, e che nessuna delle due dimenticherà mai.',
+        it: 'La donna che ha accolto due orfane, Nojiko e Nami, e le ha cresciute in una casa tra i mandarini di Coconut Village, e che nessuna delle due dimenticherà mai.',
         en: 'The woman who took in two orphan girls, Nojiko and Nami, and brought them up in a house among the mandarin trees of Cocoyasi, and whom neither of them will ever forget.',
       },
       visual: { art: 'bell-mere', tint: 'orange' },
@@ -813,7 +829,7 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 84,
       name: { it: 'Nezumi', en: 'Nezumi' },
       summary: {
-        it: 'Un capitano della Marina con i baffi da topo, che arriva a Cocoyashi per requisire per il governo il denaro che Nami ha nascosto, perché rubato.',
+        it: 'Un capitano della Marina con i baffi da topo, che arriva a Coconut Village per requisire per il governo il denaro che Nami ha nascosto, perché rubato.',
         en: 'A Marine captain with a rat’s whiskers, who comes to Cocoyasi to claim the money Nami has hidden for the government, as stolen goods.',
       },
       visual: { art: 'nezumi', tint: 'sand' },
@@ -831,14 +847,30 @@ export const eastBlue: OnePieceSaga = {
       visual: { art: 'momoo', tint: 'sand' },
     },
     {
-      id: 'loguetown',
+      id: 'loguetown-arc',
       kind: 'arc',
       revealedAtEpisode: 45,
       revealedAtChapter: 96,
-      name: { it: 'Loguetown', en: 'Loguetown' },
+      name: { it: 'Rogue Town', en: 'Loguetown' },
       summary: {
         it: 'La città dell’inizio e della fine, dove Gold Roger è nato e dove è stato giustiziato, ultima tappa prima della Rotta Maggiore.',
         en: 'The town of the beginning and the end, where Gold Roger was born and where he was executed, and the last stop before the Grand Line.',
+      },
+      visual: { art: 'loguetown-arc', tint: 'wine' },
+    },
+    {
+      id: 'loguetown',
+      kind: 'place',
+      revealedAtEpisode: 45,
+      revealedAtChapter: 96,
+      // Named where the arc opens: in chapter 96 Nami tells the crew the
+      // island ahead is Loguetown, and in episode 45 the crew choose it as
+      // their stop before the Grand Line. Chapter 1 shows its square without
+      // a name.
+      name: { it: 'Rogue Town', en: 'Loguetown' },
+      summary: {
+        it: 'L’ultima città dell’East Blue prima della Rotta Maggiore, dove Gold Roger è nato e dove è stato giustiziato sul patibolo della piazza.',
+        en: 'The last town in the East Blue before the Grand Line, where Gold Roger was born and where he was executed on the scaffold in its square.',
       },
       visual: { art: 'loguetown', tint: 'wine' },
     },
@@ -1046,6 +1078,7 @@ export const eastBlue: OnePieceSaga = {
       bounty: [{ episode: 1113, value: 500_000_000 }],
     },
     'alvida': {
+      chronicle: eastBlueChronicles.alvida,
       relationships: eastBlueRelationships.alvida,
       role: {
         it: 'Capitano dei Pirati di Alvida',
@@ -1080,6 +1113,7 @@ export const eastBlue: OnePieceSaga = {
       devilFruit: [{ episode: 52, chapter: 98, value: ['slip-slip-fruit'] }],
     },
     'gold-roger': {
+      chronicle: eastBlueChronicles['gold-roger'],
       relationships: eastBlueRelationships['gold-roger'],
       role: { it: 'Re dei Pirati', en: 'King of the Pirates' },
       log: {
@@ -1098,9 +1132,12 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       origin: [
+        // Held to 99, where the table already opens episode 49.
         {
           episode: 49,
-          value: { it: 'Loguetown, East Blue', en: 'Loguetown, East Blue' },
+          chapter: 99,
+          place: 'loguetown',
+          value: { it: 'Rogue Town, East Blue', en: 'Loguetown, East Blue' },
         },
       ],
       epithet: [
@@ -1161,6 +1198,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'helmeppo': {
+      chronicle: eastBlueChronicles.helmeppo,
       relationships: eastBlueRelationships.helmeppo,
       role: [
         {
@@ -1194,9 +1232,12 @@ export const eastBlue: OnePieceSaga = {
           episode: 68,
           value: { it: 'Marina, tuttofare', en: 'Marines, chore boy' },
         },
+        // Chief petty officer (gunsō) in his infobox (chapter 432 p. 13,
+        // episode 314), one rank below Koby's sergeant major.
         {
           episode: 314,
-          value: { it: 'Marina, tenente', en: 'Marines, lieutenant' },
+          chapter: 432,
+          value: { it: 'Marina, sergente', en: 'Marines, sergeant' },
         },
         {
           episode: 880,
@@ -1216,6 +1257,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'morgan': {
+      chronicle: eastBlueChronicles.morgan,
       relationships: eastBlueRelationships.morgan,
       role: [
         {
@@ -1351,6 +1393,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'benn-beckman': {
+      chronicle: eastBlueChronicles['benn-beckman'],
       relationships: eastBlueRelationships['benn-beckman'],
       role: {
         it: 'Primo ufficiale dei Pirati del Rosso',
@@ -1390,6 +1433,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'yasopp': {
+      chronicle: eastBlueChronicles.yasopp,
       relationships: eastBlueRelationships.yasopp,
       role: { it: 'Tiratore scelto', en: 'Sniper' },
       log: {
@@ -1418,6 +1462,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'higuma': {
+      chronicle: eastBlueChronicles.higuma,
       relationships: eastBlueRelationships.higuma,
       role: { it: 'Capo dei banditi di montagna', en: 'Mountain bandit boss' },
       log: {
@@ -1535,12 +1580,14 @@ export const eastBlue: OnePieceSaga = {
         { episode: 44, chapter: 95, value: STRAW_HATS },
       ],
       origin: [
+        // Nojiko tells Usopp that Nami grew up in her house in chapter 71,
+        // episode 32; held to 77 with the village's other natives, where the
+        // table already opens episode 32.
         {
-          episode: 31,
-          value: {
-            it: 'Villaggio di Cocoyashi, East Blue',
-            en: 'Cocoyasi Village, East Blue',
-          },
+          episode: 32,
+          chapter: 77,
+          place: 'cocoyasi-village',
+          value: COCOYASI_VILLAGE,
         },
       ],
       epithet: [
@@ -1553,6 +1600,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'mohji': {
+      chronicle: eastBlueChronicles.mohji,
       relationships: eastBlueRelationships.mohji,
       role: {
         it: 'Domatore dei Pirati di Bagy',
@@ -1625,6 +1673,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'cabaji': {
+      chronicle: eastBlueChronicles.cabaji,
       relationships: eastBlueRelationships.cabaji,
       role: { it: 'Acrobata e spadaccino', en: 'Acrobat and swordsman' },
       log: {
@@ -1730,6 +1779,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'kaya': {
+      chronicle: eastBlueChronicles.kaya,
       relationships: eastBlueRelationships.kaya,
       role: { it: 'Erede della villa', en: 'Heiress of the mansion' },
       log: {
@@ -1756,6 +1806,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'kuro': {
+      chronicle: eastBlueChronicles.kuro,
       relationships: eastBlueRelationships.kuro,
       role: {
         it: 'Capitano dei Pirati del Gatto Nero',
@@ -1788,6 +1839,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'jango': {
+      chronicle: eastBlueChronicles.jango,
       relationships: eastBlueRelationships.jango,
       role: { it: 'Ipnotizzatore', en: 'Hypnotist' },
       log: {
@@ -2029,6 +2081,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'zeff': {
+      chronicle: eastBlueChronicles.zeff,
       relationships: eastBlueRelationships.zeff,
       role: { it: 'Proprietario del Baratie', en: 'Owner of the Baratie' },
       log: {
@@ -2055,6 +2108,7 @@ export const eastBlue: OnePieceSaga = {
       epithet: [{ episode: 21, value: { it: 'Gamba Rossa', en: 'Red Leg' } }],
     },
     'gin': {
+      chronicle: eastBlueChronicles.gin,
       relationships: eastBlueRelationships.gin,
       role: [
         {
@@ -2175,6 +2229,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'don-krieg': {
+      chronicle: eastBlueChronicles['don-krieg'],
       relationships: eastBlueRelationships['don-krieg'],
       role: {
         it: 'Ammiraglio della flotta di Creek',
@@ -2193,8 +2248,11 @@ export const eastBlue: OnePieceSaga = {
             en: 'Krieg Pirates, admiral of a fifty-ship armada',
           },
         },
+        // Chapter 66 / episode 29: Gin knocks him out and the crew retreats
+        // in the Baratie's boat (chapter 67).
         {
-          episode: 30,
+          episode: 29,
+          chapter: 67,
           value: { it: 'Sconfitto, in fuga', en: 'Defeated, fled' },
         },
       ],
@@ -2323,6 +2381,7 @@ export const eastBlue: OnePieceSaga = {
       bounty: [{ episode: 31, value: 20_000_000 }],
     },
     'hatchan': {
+      chronicle: eastBlueChronicles.hatchan,
       relationships: eastBlueRelationships.hatchan,
       role: [
         {
@@ -2345,7 +2404,13 @@ export const eastBlue: OnePieceSaga = {
         it: 'Arlong lo manda a riaccompagnare alla nave un capitano della Marina, e lui gli ride in faccia perché sembra un topo. Quando Arlong gli dice di tenere a freno la lingua, chiede subito scusa. Cucina per la bestia marina della ciurma e la chiama a mangiare con uno squillo di tromba che fa con la bocca.',
         en: 'Arlong sends him to see a Marine captain back to his ship, and he laughs that the captain’s face looks like a mouse’s. When Arlong tells him to watch his tongue, he apologises at once. He cooks for the crew’s sea beast and calls it to its meal with a trumpet blast he makes with his mouth.',
       },
-      status: [{ episode: 31, value: 'alive' }],
+      status: [
+        { episode: 31, value: 'alive' },
+        // Hatchan History: caught by Macro's crew at chap=491 ep=386, freed by
+        // Zoro at chap=493 ep=388.
+        { episode: 386, chapter: 491, value: 'captured' },
+        { episode: 388, chapter: 493, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 31,
@@ -2382,7 +2447,7 @@ export const eastBlue: OnePieceSaga = {
         en: 'Arlong Pirates officer',
       },
       log: {
-        it: 'Quando Zoro si libera, sospetta che sia stata Nami a lasciarlo andare. Ha frugato nella sua stanza e trovato una mappa dell’isola con il villaggio di Cocoyashi segnato, e la mostra ad Arlong. Quando una nave da guerra della Marina viene ad attaccare il parco, esce con Octy e Pciù e la affonda.',
+        it: 'Quando Zoro si libera, sospetta che sia stata Nami a lasciarlo andare. Ha frugato nella sua stanza e trovato una mappa dell’isola con Coconut Village segnato, e la mostra ad Arlong. Quando una nave da guerra della Marina viene ad attaccare il parco, esce con Octy e Pciù e la affonda.',
         en: 'When Zoro gets free, he suspects Nami of letting him go. He has searched her room and found a map of the island with Cocoyasi Village marked on it, and he shows it to Arlong. When a Marine warship comes to attack the park, he goes out with Hatchan and Chew and sinks it.',
       },
       status: [
@@ -2418,6 +2483,7 @@ export const eastBlue: OnePieceSaga = {
       ],
     },
     'nojiko': {
+      chronicle: eastBlueChronicles.nojiko,
       relationships: eastBlueRelationships.nojiko,
       role: { it: 'Sorella di Nami', en: 'Nami’s sister' },
       log: {
@@ -2434,9 +2500,17 @@ export const eastBlue: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 32, value: COCOYASI_VILLAGE }],
+      origin: [
+        {
+          episode: 32,
+          chapter: 77,
+          place: 'cocoyasi-village',
+          value: COCOYASI_VILLAGE,
+        },
+      ],
     },
     'genzo': {
+      chronicle: eastBlueChronicles.genzo,
       relationships: eastBlueRelationships.genzo,
       role: { it: 'Poliziotto del villaggio', en: 'Village sheriff' },
       log: {
@@ -2448,21 +2522,29 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 32,
           value: {
-            it: 'Villaggio di Cocoyashi, poliziotto',
+            it: 'Coconut Village, poliziotto',
             en: 'Cocoyasi Village, sheriff',
           },
         },
       ],
-      origin: [{ episode: 32, value: COCOYASI_VILLAGE }],
+      origin: [
+        {
+          episode: 32,
+          chapter: 77,
+          place: 'cocoyasi-village',
+          value: COCOYASI_VILLAGE,
+        },
+      ],
     },
     'bell-mere': {
+      chronicle: eastBlueChronicles['bell-mere'],
       relationships: eastBlueRelationships['bell-mere'],
       role: {
         it: 'Madre adottiva di Nojiko e Nami',
         en: 'Nojiko’s and Nami’s foster mother',
       },
       log: {
-        it: 'Nojiko e Nami erano orfane, e lei le ha cresciute nella casa tra i mandarini, dove le tre vivevano felici a Cocoyashi. Nojiko racconta a Usop che chi le ha adottate è morto. Alla ciurma dice che nessuna delle due sorelle la dimenticherà mai, e che tutto risale a otto anni prima.',
+        it: 'Nojiko e Nami erano orfane, e lei le ha cresciute nella casa tra i mandarini, dove le tre vivevano felici a Coconut Village. Nojiko racconta a Usop che chi le ha adottate è morto. Alla ciurma dice che nessuna delle due sorelle la dimenticherà mai, e che tutto risale a otto anni prima.',
         en: 'Nojiko and Nami were orphans, and she brought them up in the house among the mandarin trees, where the three of them lived happily in Cocoyasi. Nojiko tells Usopp that their foster parent is dead. She tells the crew that neither sister will ever forget her, and that it all goes back to eight years ago.',
       },
       status: [
@@ -2489,9 +2571,17 @@ export const eastBlue: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 34, value: COCOYASI_VILLAGE }],
+      origin: [
+        {
+          episode: 34,
+          chapter: 78,
+          place: 'cocoyasi-village',
+          value: COCOYASI_VILLAGE,
+        },
+      ],
     },
     'nezumi': {
+      chronicle: eastBlueChronicles.nezumi,
       relationships: eastBlueRelationships.nezumi,
       role: { it: 'Capitano della Marina', en: 'Marine captain' },
       log: {
@@ -2567,7 +2657,7 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'È il capitano della Marina al comando della base di Loguetown, la città dove il Re dei Pirati nacque e fu giustiziato e da cui ogni pirata dell’East Blue parte per la Rotta Maggiore. Nessuno dei pirati che ha inseguito è arrivato al mare aperto: per strada, due di loro si lamentano che ha arrestato il loro capitano e messo fine al loro viaggio.',
+        it: 'È il capitano della Marina al comando della base di Rogue Town, la città dove il Re dei Pirati nacque e fu giustiziato e da cui ogni pirata dell’East Blue parte per la Rotta Maggiore. Nessuno dei pirati che ha inseguito è arrivato al mare aperto: per strada, due di loro si lamentano che ha arrestato il loro capitano e messo fine al loro viaggio.',
         en: 'He is the Marine captain who commands the base at Loguetown, the town where the Pirate King was born and executed and from which every East Blue pirate sets out for the Grand Line. None of the pirates he has chased has reached open water: in the street, two of them complain that he has arrested their captain and ended their voyage.',
       },
       status: [{ episode: 49, value: 'alive' }],
@@ -2599,6 +2689,7 @@ export const eastBlue: OnePieceSaga = {
       devilFruit: [{ episode: 53, chapter: 100, value: ['smoke-smoke-fruit'] }],
     },
     'tashigi': {
+      chronicle: eastBlueChronicles.tashigi,
       relationships: eastBlueRelationships.tashigi,
       role: [
         {
@@ -2621,7 +2712,7 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Serve a Loguetown agli ordini di un capitano che fuma due sigari alla volta, e lo segue con una katana al fianco. Riconosce una spada pregiata a colpo d’occhio e si è messa in testa di strapparle tutte alle mani sbagliate. Cade, perde gli occhiali e chiede scusa, e nessuno dei suoi uomini si permette di riderne.',
+        it: 'Serve a Rogue Town agli ordini di un capitano che fuma due sigari alla volta, e lo segue con una katana al fianco. Riconosce una spada pregiata a colpo d’occhio e si è messa in testa di strapparle tutte alle mani sbagliate. Cade, perde gli occhiali e chiede scusa, e nessuno dei suoi uomini si permette di riderne.',
         en: 'She serves at Loguetown under a captain who smokes two cigars at once, and follows him with a katana at her side. She knows a fine sword at a glance and has decided to take every one of them out of the wrong hands. She trips, loses her glasses and apologises, and none of her men would dare laugh.',
       },
       status: [{ episode: 49, value: 'alive' }],
@@ -2655,7 +2746,7 @@ export const eastBlue: OnePieceSaga = {
         en: 'Head of the Revolutionary Army',
       },
       log: {
-        it: 'Garp lo nomina una volta sola, a denti stretti, davanti a un nipote che non sapeva nemmeno di avere un padre: è a capo dell’Armata Rivoluzionaria ed è l’uomo più ricercato dal Governo Mondiale. A Loguetown, sotto la pioggia, un incappucciato aveva fermato la lama sopra la testa di Rufy e se n’era andato senza dire il proprio nome. Era lui.',
+        it: 'Garp lo nomina una volta sola, a denti stretti, davanti a un nipote che non sapeva nemmeno di avere un padre: è a capo dell’Armata Rivoluzionaria ed è l’uomo più ricercato dal Governo Mondiale. A Rogue Town, sotto la pioggia, un incappucciato aveva fermato la lama sopra la testa di Rufy e se n’era andato senza dire il proprio nome. Era lui.',
         en: 'Garp names him once, through his teeth, in front of a grandson who did not know he had a father at all: he leads the Revolutionary Army and is the man the World Government wants most. At Loguetown, in the rain, a hooded figure stopped the blade above Luffy’s head and walked away without giving a name. It was him.',
       },
       status: [{ episode: 314, value: 'alive' }],

@@ -88,6 +88,13 @@ export const finalPhase: HunterSaga = {
         },
       ],
       status: [{ episode: 20, chapter: 35, value: 'alive' }],
+      // He charges needles with his aura and turns passers-by into Needle
+      // People, chapter 328 and episode 142 (#2096). His Nen shows earlier
+      // (the corpses he controls in chapter 100 / episode 53, the drivers and
+      // his aura at 326 / 141); the later pin is a conservative choice. His
+      // type is never told by chapter 339.
+      nen: [{ episode: 142, chapter: 328, value: 'unknown' }],
+      ability: [{ episode: 142, chapter: 328, value: ['needle-people'] }],
       affiliation: [
         {
           episode: 20,

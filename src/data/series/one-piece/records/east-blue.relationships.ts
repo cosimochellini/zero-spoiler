@@ -648,7 +648,7 @@ const retained = {
     type: { en: 'Superior', it: 'Superiore' },
     summary: {
       en: 'Tashigi follows Smoker from Loguetown to pursue Luffy’s crew.',
-      it: 'Tashigi segue Smoker da Loguetown per inseguire la ciurma di Rufy.',
+      it: 'Tashigi segue Smoker da Rogue Town per inseguire la ciurma di Rufy.',
     },
   },
   tashigiRoronoaZoroOpposingSwordsman: {
@@ -664,7 +664,7 @@ const retained = {
     type: { en: 'Son', it: 'Figlio' },
     summary: {
       en: 'Garp reveals that Dragon is Luffy’s father and the man who helped him escape Loguetown.',
-      it: 'Garp rivela che Dragon è il padre di Rufy e l’uomo che lo ha aiutato a fuggire da Loguetown.',
+      it: 'Garp rivela che Dragon è il padre di Rufy e l’uomo che lo ha aiutato a fuggire da Rogue Town.',
     },
   },
   monkeyDDragonEmporioIvankovRevolutionaryComrade: {
@@ -784,7 +784,7 @@ const retained = {
   },
 } satisfies Record<string, Relationship>
 
-/** Directed, dated selections; evidence in relationships.json and sources.json. */
+/** Directed, dated selections; evidence in one-piece-relationships.json and sources.json. */
 export const eastBlueRelationships = {
   'monkey-d-luffy': [
     // Source-specific openings: chapter 1 introduces Shanks before Koby, while the
@@ -2819,7 +2819,7 @@ export const eastBlueRelationships = {
           type: { en: 'Pirate he pursues', it: 'Pirata che insegue' },
           summary: {
             en: 'Smoker tries to arrest Luffy in Loguetown.',
-            it: 'Smoker tenta di arrestare Rufy a Loguetown.',
+            it: 'Smoker tenta di arrestare Rufy a Rogue Town.',
           },
         },
         retained.smokerTashigiSubordinate,

@@ -28,7 +28,10 @@ import type {
  * timeline, and its gate is the later of its own and its record's: no call
  * site can read a timeline without the record behind it, because none is
  * handed one. The home page's stories and a place's natives are views of the
- * same facts, gated the same way.
+ * same facts, gated the same way. A feature's dated entries (a fruit's
+ * redrawing, a place's visit, a body's description, a seat's holding) come
+ * with their gates from `withFeatures` (`~/data/features`) instead, and the
+ * reader's archive has no `gateOf`, so no page composes a gate by hand.
  *
  * Two steps, because the chapter table is built from the timelines as they
  * are filed (`anchorsOf`), and every gate is then read off that table

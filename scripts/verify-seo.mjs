@@ -10,15 +10,15 @@
 // check`: it needs a server.
 import process from 'node:process'
 
+import { importArchive } from './archive-loader.mjs'
 import { isMain } from './is-main.mjs'
 
 const SITE = 'Zero Spoiler'
-/** Series slug → the name its titles carry. */
-const SERIES = new Map([
-  ['game-of-thrones', 'Game of Thrones'],
-  ['hunter-x-hunter', 'Hunter x Hunter'],
-  ['one-piece', 'One Piece'],
-])
+const { SERIES } = await importArchive('data/series/index.ts')
+/** Series slug → the name its titles carry in each locale, as the site fills `{series}`. */
+const NAMES = new Map(
+  SERIES.map(({ slug, description }) => [slug, description.name]),
+)
 const LOCALES = ['it', 'en']
 const BATCH = 16
 
@@ -63,8 +63,9 @@ export function headOf(html) {
 }
 
 /**
- * Whether a title names the series the path belongs to; a path of no series
- * (the hub, the legal page) names none.
+ * Whether a title names the series the path belongs to, in the path's
+ * language ("Il Trono di Spade" on an Italian page); a path of no series (the
+ * hub, the legal page) names none.
  * @param {string} path The page's path.
  * @param {string} title The page's title.
  * @returns {string[]} The sentences for a missing name.
@@ -72,7 +73,8 @@ export function headOf(html) {
 function titleProblems(path, title) {
   const name = path
     .split('/')
-    .map((part) => SERIES.get(part))
+    // A path with no locale is held to the English name, as before.
+    .map((part) => NAMES.get(part)?.[localeOf(path) ?? 'en'])
     .find((found) => found !== undefined)
 
   return [

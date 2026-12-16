@@ -54,26 +54,30 @@ gates.
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
   own first appearance (an arc's page too), and a list (characters, places, a
   region's page, fruits, abilities, ranks, the filler guide, the arcs' index) at
-  the end of the demo, each with `revealAt` (`src/data/reveal.ts`): what a
-  reader at the point's episode and one at its chapter would both see. The
-  reader keeps the null bookmark and the null-bookmark archive copy, so its
-  handles are the ones “Show anyway” resolves. A record of one source only is in
-  no such copy, so its page is drawn as a reader of its source sees it at its
-  own threshold in that source (#1431), the other unit's number, which only
-  orders it, left out. Its reader keeps the null bookmark and is handed that
-  source's copy, whose handles carry the source (`c:1a`, `hunter-x-hunter:e:1a`;
-  `markedCopy` in `src/server/archive/handle.server.ts`). With no bookmark,
-  “Show anyway” resolves a marked handle in the copy it names (`liftReader`);
-  under a bookmark a marked handle is no handle and fails closed. A page about a
-  record only the manga or the books tell says so (`detail.unit`), and the
-  browser prints its thresholds, and opens the bookmark form, in chapters. Lists
-  keep the null copy. A bookmark or a trial gets its own reader, unchanged. Each
-  such payload says so (`reads: 'page'`, or `reads: 'list'` for a list keyed by
-  a word that is no record id, in `src/server/archive/payloads.server.ts`, hence
-  its `drawnAt`), and the leak sweep reads every key of it with no bookmark, in
-  both locales, held to both of its points, or, for a record of one source only,
-  to the one bookmark of its source at its threshold (`heldTo` in
-  `src/test/visitor.ts`, with pins beside it in `visitor.test.ts`).
+  the end of the demo. An arc page's bands and stories stand at the later of the
+  two (`bandOf`, #2043): the demo's end once the demo has reached the arc, else
+  the arc's own first appearance. Each is drawn with `revealAt`
+  (`src/data/reveal.ts`): what a reader at the point's episode and one at its
+  chapter would both see. The reader keeps the null bookmark and the
+  null-bookmark archive copy, so its handles are the ones “Show anyway”
+  resolves. A record of one source only is in no such copy, so its page is drawn
+  as a reader of its source sees it at its own threshold in that source (#1431),
+  the other unit's number, which only orders it, left out. Its reader keeps the
+  null bookmark and is handed that source's copy, whose handles carry the source
+  (`c:1a`, `hunter-x-hunter:e:1a`; `markedCopy` in
+  `src/server/archive/handle.server.ts`). With no bookmark, “Show anyway”
+  resolves a marked handle in the copy it names (`liftReader`); under a bookmark
+  a marked handle is no handle and fails closed. A page about a record only the
+  manga or the books tell says so (`detail.unit`), and the browser prints its
+  thresholds, and opens the bookmark form, in chapters. Lists keep the null
+  copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
+  says so (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is
+  no record id, or `reads: 'band'` for an arc page's bands, in
+  `src/server/archive/payloads.server.ts`, hence its `drawnAt`), and the leak
+  sweep reads every key of it with no bookmark, in both locales, held to both of
+  its points, or, for a record of one source only, to the one bookmark of its
+  source at its threshold (`heldTo` in `src/test/visitor.ts`, with pins beside
+  it in `visitor.test.ts`).
 - An open record page ends with its first appearance (#1828, `debutOf` in
   `src/server/archive/debut.server.ts`): the arc (a season in Game of Thrones)
   and its summary, the places that file the record, the seats it holds and up to
@@ -84,6 +88,14 @@ gates.
   band's lede names. A covered page sends none. `payloads.test.ts` holds every
   record's at its gate, one point earlier and at the unit's last bookmark, and
   checks its arc; `debut.test.ts` pins a page per series.
+- Every record page (a character, place, ship, fruit, ability or arc) is built
+  by `recordPage` (`src/server/archive/recordPage.server.ts`, #2053): its head,
+  its slot and, only while the reader sees the record, its extras (log, facts,
+  chronicle, chart, drawings, visits, natives, history, saga, debut). A covered
+  page gets the covered defaults written once there (`COVERED`) and shows only
+  its unit and, on a place, its index and total. `recordPage.test.ts` holds
+  every record page of every series, one unit before its record, to exactly
+  that.
 - Drawings, search aliases, relationships, place labels and source credits use
   the same gates as prose. Later information belongs in dated entries.
 - A record's social pictures (`public/og/`, [Social pictures](#social-pictures))
@@ -165,11 +177,12 @@ restores the pair’s reached history. Both endpoints and each snapshot are gate
 before names or text reach the client; perspectives remain directed.
 
 Character pages in every series show reached relationships or omit the section
-entirely, including while it loads. The cohort inventories account for every One
-Piece and every archived Hunter x Hunter character through authored selections
-or documented deliberate omissions; Hunter x Hunter characters filed later wait
-under `pending` with the issue that will author them
-(`docs/content-provenance/hunter-x-hunter-relationships.json`). The Game of
+entirely, including while it loads. The cohort inventories account for every
+archived One Piece and Hunter x Hunter character through authored selections or
+documented deliberate omissions; characters filed later wait under `pending`
+with the issue that will author them
+(`docs/content-provenance/one-piece-relationships.json`,
+`docs/content-provenance/hunter-x-hunter-relationships.json`). The Game of
 Thrones inventory accounts for every archived character through authored
 selections or documented deliberate omissions; a character filed later waits
 under `pending` with the issue that will author it
@@ -290,10 +303,21 @@ series' words. It opens only for a character the story has shown using Nen, as
 included, because it does not open at the record's gate. The Heavens Arena cast
 is filed: Water Divination and Wing's lesson tell Gon's, Killua's, Zushi's,
 Wing's, Hisoka's, Gido's and Kastro's types at chapter 60 / episode 35; Sadaso
-and Riehlvelt stay "not yet known". Later arcs' types are filed with their arcs.
+and Riehlvelt stay "not yet known". Greed Island files its cast's in #2094:
+Biscuit is told a Transmuter in the manga alone (chapter 158), and Binolt,
+Genthru, Razor, Tsezguerra and the returning Kalluto stay "not yet known".
+Chimera Ant files its first chapters' cast in #2095, through chapter 222: Water
+Divination tells Rammot's (Enhancer) and Neferpitou's (Specialist) at chapter
+198, Palm is told an Enhancer (chapter 200) and Shoot a Manipulator (chapter
+212); Kite, Pokkle, Knov, Morel, Knuckle, Colt and Netero stay "not yet known".
+The Election files its cast's in #2096: Killua guesses Leorio is an Emitter
+(chapter 326 / episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
+stay "not yet known". Later arcs' types are filed with their arcs.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
-and Yorknew City at their own gates (#924).
+and Yorknew City at their own gates (#924), those of Greed Island (#2094), those
+Chimera Ant first shows through chapter 222 (#2095), and those of the Election
+(#2096).
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -309,9 +333,10 @@ type of the open abilities, a plate of the open ones with no type told, and one
 fog band for every covered ability, so a band never says a covered ability's
 type; an ability's own page is its stage and its reached users.
 `hasPage(series, 'abilities')` follows `kinds.includes('ability')`, and Hunter x
-Hunter declares the kind for its Heavens Arena and Yorknew City abilities
-(#924). The synthetic records in `src/test/abilities.ts` also exercise the
-ability pages and their user gates.
+Hunter declares the kind for its Heavens Arena, Yorknew City (#924), Greed
+Island (#2094), Chimera Ant (#2095) and Election (#2096) abilities. The
+synthetic records in `src/test/abilities.ts` also exercise the ability pages and
+their user gates.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -645,6 +670,53 @@ is sent to kill, her break with the temple, her return to her name and her
 revenge at the Twins. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-braavos.md`.
 
+Its Winterfell and North group (#1949) files three records of each medium's
+alone. The show's are Wolkan (51), Harald Karstark (53) and Lyanna Mormont (57).
+The books' are Wylla Manderly (301), Barbrey Dustin (304) and Arnolf Karstark
+(284). Their drawings wait for #1950. It steps the Bolton household, Sansa,
+Brienne, Theon, Rickon and Osha in the show, and in the books Jeyne Poole's road
+from Moat Cailin to Stannis's camp, Davos and Robett Glover at White Harbor,
+Lord Wyman, Asha's capture and Stannis's march. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-north.md`.
+
+Its group beyond the Wall (#1951) files the show's Night King, and steps Bran,
+Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
+inventory is
+`docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
+
+Its Meereen group (#1955) files Khal Moro, the show's alone (51, ordered at
+344), and three records the books have alone: the Tattered Prince (297), Skahaz
+mo Kandaq (295) and Quentyn Martell (278). Their drawings wait for #1956. In the
+show it steps Daenerys's captivity among the Dothraki and her return at their
+head, Tyrion as her Hand, Varys's errand to Westeros, Jorah's search for a cure,
+Daario's charge in Meereen, Grey Worm and Missandei at her side again and the
+Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand, Hizdahr's
+arrest and Jhogo as a hostage. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-meereen.md`.
+
+Its group on Tyrion's road (#1957) files ten records, all the books' alone:
+Griff, Haldon and Duck (280), Lemore (294), Young Griff (296), the widow of the
+waterfront (299), Moqorro (305), Yezzan zo Qaggaz (319), Ben Plumm (329) and
+Harry Strickland (333). Their drawings wait for #1958. A person the books first
+show under another name keeps that name and id; who it is comes as a dated step.
+It steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
+
+Its Riverlands and Iron Islands group (#1959) files no new record: no quoted
+line read names the show's septon Ray or the books' Hoster Blackwood. It steps
+Theon, Yara, Jaime, Bronn, Brienne, Brynden Tully, Walder Frey and Sandor
+Clegane in the show, and in the books Jaime and Brienne through Jaime's one
+chapter (320) and the report of Cersei I (326). Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-riverlands-and-iron-islands.md`.
+
+Its Dorne and Reach group (#1961) files Randyll Tarly, in season 2 where his
+book gate falls (56 / 96); his drawing waits for #1962. In the show it steps
+Ellaria's rise in Dorne with Obara and the deaths it brings, Olenna's alliance,
+and Sam's and Gilly's road by Horn Hill to the Citadel; in the books, the
+errands Prince Doran gives the Sand Snakes and Ser Balon's hunt for Gerold
+Dayne. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -654,27 +726,71 @@ gates and scripts) from reader-accessible ones (`OPEN_SERIES` / `archiveOf`). A
 filed but closed series is announced by name, serves no archive and has no
 sitemap entries. Shared engine and server modules use the registry rather than
 importing a series directly. Optional slices are declared through features;
-`hasPage` governs page availability, navigation and sitemap membership.
+`hasPage` governs page availability, navigation and sitemap membership;
+`readsPage` narrows the links to what a reader at a bookmark gets (below).
 
 Arc pages (#1997) are one generic route each series declares
-(`features.arcPages`, off for every series until #2000, #2001 and #2002 open
-them): `/{series}/{locale}/arcs`, the open arcs saga by saga and every covered
-one in one fog block, and `/arcs/{id}`, an arc record's page. Only arc records
-have one: a saga's own heading (Game of Thrones' seasons) waits for #2002, and
-an arc that starts where the next one starts in every unit gets none (One
-Piece's `east-blue`, the saga filed as an arc, #2037). `arcTableOf`
+(`features.arcPages`, open for One Piece since #2000, Hunter x Hunter since
+#2001 and Game of Thrones' seasons since #2002): `/{series}/{locale}/arcs`, the
+open arcs saga by saga and every covered one in one fog block, and `/arcs/{id}`,
+an arc's page. Arc records have one, except an arc that starts where the next
+one starts in every unit (One Piece's `east-blue`, the saga filed as an arc,
+#2037). Game of Thrones files no arc record. Each of its seasons has a page
+under its heading's id (`SeriesArchive.seasonPages`). The page opens at the
+season's first episode in the show's table and runs over that season's episodes,
+so season 5 is episodes 41–50, though its heading opens at its first record,
+episode 42 (#2065). A season page is show material: a book reader's copy
+(`~/data/source`) has none, so the index and every season page are a 404 for
+that reader, and no handle stands for one. A reader with no bookmark keeps them,
+gated in both units as on every page he lands on: the index opens season 1,
+whose bands open to the demo's end. Season pages come after the records in the
+handle table, so no record's ordinal moves. A season lists the places first seen
+in it, since the series files places under no arc. `arcTableOf`
 (`src/data/arcs.ts`) holds each arc's saga and its stretch in each unit, from
 its start to the point before the next arc, once per copy of the archive; the
 pages (`src/server/archive/arcs.server.ts`) gate a few dozen arcs per request,
-and the sitemap reads the same table. Arcs have no social pictures yet (#2038).
-An open arc's page also lists what first appears in it (#1998): the characters
-whose threshold lies in its stretch (`debutsIn`, the query a record page's debut
-asks too, with no cap), the places filed under it, and the devil fruits or Nen
-abilities first named or shown in the stretch, each counted in the reader's
-unit. Each list is split at the bookmark and every covered entry of all three is
-one fog block. A covered arc's page has no bands, and "Show anyway" lifts its
-header alone. With no bookmark the page is drawn at the arc's own first
-appearance, so its bands are fog.
+and the sitemap reads the same table. The table also answers which arc is at a
+point in a unit (`at`, over `route`, every arc the unit tells, saga headings
+included; the later of two that start together), for the home page, a record's
+debut, the filler guide and the saga dialog. The arc pages are linked where a
+reader meets arcs (#2003): the bar, after Places ("Arcs", "Seasons"); the home's
+fold, under the arc it names ("Arc page"); a record's debut, whose arc name goes
+to its page; and the welcome block. Every link names an arc already in the page,
+reached by the reader, so its page is open to them. Whether a reader gets arc
+pages at all is decided in the browser, from the public description and the
+bookmark (`readsPage` in `src/lib/progress/series.ts`, read through
+`useReadsPage`): Game of Thrones declares `arcPages: 'show'`, so a book reader
+gets no link, the debut keeps the season's shelf on the characters page, and an
+arc address is the plain 404. `src/server/archive/arcLinks.test.ts` holds that
+answer to the server's copy. Arcs have no social pictures yet (#2038). An arc
+page's title names the index too (`arc.pageTitle`, "Enies Lobby | Arcs | One
+Piece"), because most arcs share their name with a place, whose page the name
+alone titles (#2000). A saga that holds one arc under its own name (each of
+Hunter x Hunter's, and One Piece's Wano) is named neither on the index nor on
+that arc's page (#2001). An arc one source alone tells (Hunter x Hunter's Kakin,
+manga only) is absent for a reader of the other, as any record of one source:
+the index does not count it and its address is the arc's not-found page. With no
+bookmark its page is drawn in chapters at its own first appearance, and the
+sitemap lists it. An open arc's page also lists what first appears in it
+(#1998): the characters whose threshold lies in its stretch (`debutsIn`, the
+query a record page's debut asks too, with no cap), the places filed under it,
+and the devil fruits or Nen abilities first named or shown in the stretch, each
+counted in the reader's unit. Each list is split at the bookmark and every
+covered entry of all three is one fog block. A covered arc's page has no bands,
+and "Show anyway" lifts its header alone. The bands come apart from the page
+(`loadArcBands`, awaited beside `loadArc`): with no bookmark the header stands
+at the arc's own first appearance, and the bands, the stories below them
+included, at the demo's end once the demo has reached the arc in both units;
+past the demo, and for an arc one source alone tells, at the arc's own first
+appearance (owner, 2026-12-13, #2043). The banner then says how far the bands
+open (`visitor.arc`). Under the bands come the chronicle stories told in the arc
+(#1999): every story the reader has reached whose gate lies in the stretch, in
+the reader's unit, in story order. Stories several chronicles file at the same
+gate under the same English title are one event, sent once with every character
+whose chronicle tells it. Markers resolve as on a character's chronicle. The
+first five come with the page and the rest through `loadArcStories` on the
+reader's click. A covered story is in no list and no count, as on a character's
+page, so the fog block counts the bands alone.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -697,6 +813,15 @@ the bookmark the reader had, so a link from someone further ahead can open
 entries they have not reached. `src/server.ts` is the Worker entry: it adds a
 `Link` header for the stylesheet and the fonts the root route preloads, which
 Cloudflare replays as a `103 Early Hints`.
+
+### Chronicles
+
+Hunter x Hunter and Game of Thrones must give every character a chronicle. One
+Piece must give one to every arc lead (`leads.ts`, `archive.leads`) and to every
+character who holds a seat on the Ranks page at any point (`features.power`);
+its bit parts may go untold (owner, 2026-12-16, #2073). The `chronicle` rule of
+`src/data/coverage.test.ts` holds both, and a gap is waived by character in
+`docs/content-provenance/coverage.json` with the issue that fills it.
 
 ### Bookmark sync
 
@@ -811,6 +936,9 @@ place's page. One engine draws every map (`SeaChart*`, `PlaceMap`,
   outline tells a reader where the story goes. Game of Thrones' is one
   (`src/components/maps/game-of-thrones/`).
 
+Hunter x Hunter has no map for now (owner, 2026-12-01, #1732, #1733): its places
+page is the index alone.
+
 **Loading.** Each world is a chunk of its own (`WORLDS`,
 `src/components/maps/index.ts`), so a reader downloads their own series' world
 only. The places routes' `beforeLoad` (`beforePlacesLoad`, `places/-world.ts`)
@@ -842,7 +970,8 @@ point, not its neighbours in the story (`placeMapStretch.ts`); a sea place is
 framed alone. With no route there are no stops to count, so the maps number
 places in the series' own words: `useChartWords` on the places page (the stop
 labels, the peek, the map's label and the count under it), `useBandWords` on a
-place's page. One Piece keeps the shared "Stop N of M".
+place's page. Each series' copy words the number as `place.order`: One Piece's
+"Stop N of M", "Place N of M" for Hunter x Hunter and Game of Thrones (#2076).
 
 **Region pages.** A world may set two flags (`mapWorld.ts`); only Game of
 Thrones' sets them (owner, #1921). `placeNames: 'region-only'` writes no place's
@@ -906,7 +1035,8 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   Start's compiler needs one per export. The sweep, the dump and the JSON
   round-trip checks read the same entry. A new entry goes at the end of the
   table, after the deployed ones, so One Piece's sweep and dump stay byte for
-  byte: `loadArcs`, `loadArc` and `liftArc` (#1997) are the last.
+  byte: `loadArcs`, `loadArc` and `liftArc` (#1997), then `loadArcStories`
+  (#1999) and `loadArcBands` (#2043), are the last.
 - Register new prose outside a series' `records/` in its `EXTRA.prose` entry in
   `scripts/archive-gate.mjs` and in `textsOf` in `src/data/leaks.test.ts`, using
   the page's actual gate.
@@ -974,33 +1104,33 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 742                                                     |
+| Records                   | 746                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
 | Bodies of power           | 15, with 119 seats                                      |
-| Arcs, places, ships       | 34 · 39 · 2                                             |
+| Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 742, one per record, plus 435 redrawings of 241 records |
-| Chronicle stories         | 825, for 204 characters                                 |
-| Dated timelines           | 2772                                                    |
+| Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
+| Chronicle stories         | 918, for 227 characters                                 |
+| Dated timelines           | 2796                                                    |
 | Affiliation steps         | 831                                                     |
-| Status steps              | 810                                                     |
-| Origins that link a place | 118                                                     |
+| Status steps              | 812                                                     |
+| Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |
 
 ### `hunter-x-hunter`
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 412                                                     |
+| Records                   | 433                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 28                                                      |
+| Nen abilities             | 49                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 412, one per record, plus 176 redrawings of 125 records |
+| Line drawings             | 433, one per record, plus 180 redrawings of 127 records |
 | Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1539                                                    |
+| Dated timelines           | 1580                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |
@@ -1009,15 +1139,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 450                                                                                     |
-| Characters             | 313                                                                                     |
+| Records                | 472                                                                                     |
+| Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 456, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1557                                                                                    |
-| Affiliation steps      | 376                                                                                     |
-| Status steps           | 596                                                                                     |
+| Dated timelines        | 1623                                                                                    |
+| Affiliation steps      | 405                                                                                     |
+| Status steps           | 645                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

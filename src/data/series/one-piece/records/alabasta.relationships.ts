@@ -1,6 +1,6 @@
 import type { Relationship, Timeline } from '~/data/types'
 
-/** Revisions: docs/content-provenance/relationships.json and sources.json. */
+/** Revisions: docs/content-provenance/one-piece-relationships.json and sources.json. */
 const retained = {
   laboonCrocus: {
     character: 'crocus',
@@ -23,7 +23,7 @@ const retained = {
     type: { en: 'Patient', it: 'Paziente' },
     summary: {
       en: 'Crocus cares for Laboon at Twin Cape and treats the injuries caused by the whale’s attempts to break through the cliff.',
-      it: 'Crocus si prende cura di Lovon a Capo Gemello e cura le ferite che la balena si procura contro la scogliera.',
+      it: 'Crocus si prende cura di Lovon ai Promontori Gemelli e cura le ferite che la balena si procura contro la scogliera.',
     },
   },
   mr9Vivi: {
@@ -647,7 +647,7 @@ const retained = {
     type: { en: 'Friend he awaits', it: 'Amico che aspetta' },
     summary: {
       en: 'Brook is one of the musicians who left Laboon at Twin Cape and promised to return.',
-      it: 'Brook è uno dei musicisti che hanno lasciato Lovon a Capo Gemello promettendo di tornare.',
+      it: 'Brook è uno dei musicisti che hanno lasciato Lovon ai Promontori Gemelli promettendo di tornare.',
     },
   },
   crocusRoger: {

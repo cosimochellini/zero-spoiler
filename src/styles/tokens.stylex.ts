@@ -231,6 +231,13 @@ export const z = stylex.defineVars({
 })
 
 /**
+ * The least size of anything a finger presses: a control's height, and the
+ * width of a square one (DESIGN.md, "keep controls at least 44px tall").
+ * Owner, 2026-12-16 (#2077).
+ */
+export const TAP = stylex.defineConsts({ target: '44px' })
+
+/**
  * The site bar's heights, rows of 2.75rem with `space.xs2` above and below
  * them, and the widths its rows fold at. A series bar carries the series'
  * name and pages besides the wordmark, so it folds them under below
@@ -244,7 +251,7 @@ export const z = stylex.defineVars({
  * rem, so they follow the reader's text size, and hold the widest bookmark at
  * the default text size but Game of Thrones' book chapter ("IN PROVA / EP
  * 37" in Italian; "B1 · CH 72" is wider, #1558). Each height is its rows of
- * `TAP` (src/components/SiteBar.styles.ts) and the padding, which
+ * `TAP.target` and the padding, which
  * src/styles/bar.test.ts checks. `SiteBar` lays out from these, and `pin` and
  * `seriesBarPin` in src/styles/sticky.ts set `pin.bar` to match.
  */

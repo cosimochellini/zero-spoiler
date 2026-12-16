@@ -3,7 +3,7 @@ import { Link } from '@tanstack/react-router'
 import type { ReactElement } from 'react'
 
 import { ArchivePage } from '~/components/ArchivePage'
-import { useDeclares } from '~/components/useDeclares'
+import { useReadsPage } from '~/components/useReadsPage'
 import { onlyUnder, useSeriesT, useT } from '~/i18n/LocaleContext'
 import { useSeriesParams } from '~/lib/progress/BookmarkContext'
 import { NotFoundPage } from '~/routes/-fallback'
@@ -67,24 +67,28 @@ export function RecordBackLink({ section }: RecordBackLinkProps): ReactElement {
 /** The section a missing record belongs to, and its index's words. */
 export interface SectionNotFoundProps {
   body: string | undefined
-  section: 'abilities' | 'arcs' | 'fruits'
+  section: keyof typeof BACK
   title: string | undefined
 }
 
 /**
- * `/fruits/<not-a-fruit>`, `/abilities/<not-an-ability>` or
- * `/arcs/<not-an-arc>`: says so, and
- * points at the index. A series without the page gets the site's not-found
- * page, with no link back to it; so does a page whose words are not on this
- * series' page.
+ * Every record page's not-found page (`/characters/<not-a-character>`,
+ * `/places/<not-a-place>` and a region's, `/fruits/…`, `/abilities/…`,
+ * `/arcs/…`): says so, and points at the index.
+ *
+ * The archive shell rather than a page of its own: a not-found page is a
+ * heading, a sentence and a way out, which is exactly what the listings open
+ * with, and hand-built copies of that had already drifted into being. A
+ * series without the page gets the site's not-found page, with no link back
+ * to it; so does a page whose words are not on this series' page.
  */
 export function SectionNotFound({
   body,
   section,
   title,
 }: SectionNotFoundProps): ReactElement {
-  const declares = useDeclares()
-  if (body === undefined || title === undefined || !declares(section)) {
+  const reads = useReadsPage()
+  if (body === undefined || title === undefined || !reads(section)) {
     return <NotFoundPage />
   }
 

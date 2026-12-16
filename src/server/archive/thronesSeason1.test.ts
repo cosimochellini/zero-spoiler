@@ -6,7 +6,6 @@ import { season1 } from '~/data/series/game-of-thrones/records/season-1'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
 import {
-  bookmarkAt,
   drawnIn,
   gateCases,
   opened,
@@ -16,6 +15,7 @@ import {
   unlisted,
 } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
+import { reader } from '~/test/thrones'
 
 import { homePage } from './home.server'
 import { onboardingPage } from './onboarding.server'
@@ -1041,11 +1041,6 @@ const STEPS: {
     source: 'chapter',
   },
 ]
-
-/** An English reader at this count of this unit. */
-function reader(unit: Unit, count: number): Reader {
-  return readerFor(archive, bookmarkAt(unit, count), 'en')
-}
 
 /** Each record in each locale and in each unit that tells it, at its gate. */
 const GATES = gateCases(RECORDS, archive.series)

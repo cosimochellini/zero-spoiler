@@ -1,7 +1,5 @@
 import { describe, expect, it } from 'vitest'
 
-import { dressrosa } from '~/data/series/one-piece/records/dressrosa'
-import { dressrosaRelationships } from '~/data/series/one-piece/records/dressrosa.relationships'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
@@ -13,8 +11,6 @@ import {
 const ep = (episode: number): Bookmark => ({ mode: 'episode', episode })
 const ch = (chapter: number): Bookmark => ({ mode: 'chapter', chapter })
 
-const owners = dressrosa.entries.filter(({ kind }) => kind === 'character')
-
 /** Public page projection, including covered owners and source filtering. */
 function projected(
   id: string,
@@ -23,27 +19,6 @@ function projected(
 ): RelationshipView[] {
   return withoutDrawings(relationshipsPage(id, bookmark, locale))
 }
-
-describe('Dressrosa relationship coverage', () => {
-  it('accounts for exactly the current debut cohort', () => {
-    expect(
-      [...Object.keys(dressrosaRelationships), 'mansherry'].toSorted((a, b) =>
-        a.localeCompare(b),
-      ),
-    ).toStrictEqual(
-      owners.map(({ id }) => id).toSorted((a, b) => a.localeCompare(b)),
-    )
-  })
-
-  it.each(owners)(
-    'authors at least one supported selection for $id',
-    (owner) => {
-      const selections = dressrosa.dossiers[owner.id]?.relationships
-
-      expect(selections?.length).toBeGreaterThan(0)
-    },
-  )
-})
 
 describe.each(LOCALES)('Dressrosa story revelations in %s', (locale) => {
   const fiance = locale === 'en' ? 'Fiancé' : 'Fidanzato'

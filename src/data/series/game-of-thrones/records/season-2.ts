@@ -330,6 +330,27 @@ export const season2: ThronesSaga = {
       },
       visual: { art: 'mace-tyrell', tint: 'acid' },
     },
+    // #1961. Books: Catelyn II (site chapter 96), Renly tells him, "Go
+    // softly, Lord Randyll" (A Wiki of Ice and Fire, Randyll Tarly, quotes,
+    // citing Chapter 22), his first scene. Show: Stannis names him to Sam in
+    // "Kill the Boy" (episode 45), "Your father is Randyll Tarly" (Game of
+    // Thrones Wiki, Battle of Ashford); he is first seen in "Blood of My
+    // Blood" (episode 56), the later of the two. Filed here for his book
+    // gate, as Mace Tyrell above.
+    {
+      id: 'randyll-tarly',
+      kind: 'character',
+      // Stannis's line to Sam in "Kill the Boy", which Stannis's cards tell.
+      nameSaidAt: 45,
+      revealedAtEpisode: 56,
+      revealedAtChapter: 96,
+      name: { it: 'Randyll Tarly', en: 'Randyll Tarly' },
+      summary: {
+        it: 'Il lord di Collina del Corno, padre di Samwell Tarly.',
+        en: 'The lord of Horn Hill, Samwell Tarly’s father.',
+      },
+      visual: { art: 'randyll-tarly', tint: 'green' },
+    },
     // Books only: Davos II (site chapter 116), he rides out of Storm's End
     // to parley with Stannis; Catelyn II and III only mention him. The show
     // skips the siege; episode 14 only orders him.
@@ -1791,6 +1812,20 @@ export const season2: ThronesSaga = {
             en: 'Claimant to the Iron Throne, defeated by the Boltons before Winterfell',
           },
         },
+        // Stage 6 (#1949), books only: snowbound for weeks at a crofters'
+        // village between the lakes, three days short of Winterfell, his
+        // host starving, in The Sacrifice (chapter 334) (A Wiki of Ice and
+        // Fire, Chapter 62). "Book of the Stranger" (54), the first episode
+        // to list the chapter, orders it.
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'chapter',
+          value: {
+            it: 'Pretendente al Trono di Spade, bloccato dalla neve prima di Grande Inverno',
+            en: 'Claimant to the Iron Throne, snowbound short of Winterfell',
+          },
+        },
       ],
       log: {
         it: 'Da Roccia del Drago rivendica il Trono di Spade come erede di Robert, ma pochi lord si schierano con lui. La sacerdotessa rossa Melisandre ha la sua fiducia.',
@@ -1921,6 +1956,21 @@ export const season2: ThronesSaga = {
             en: 'Knight in Jon Snow’s service',
           },
         },
+        // Stage 6 (#1949), books only: in Davos IV (chapter 301) Lord Wyman
+        // Manderly, who has faked his execution, asks him as the price of
+        // White Harbor's support to bring back Rickon Stark, and Wex marks
+        // on a map where the boy went (A Wiki of Ice and Fire, Chapter 29).
+        // "The Winds of Winter" (60), the first episode to list the chapter,
+        // orders it.
+        {
+          episode: 60,
+          chapter: 301,
+          source: 'chapter',
+          value: {
+            it: 'Primo Cavaliere di re Stannis, mandato da lord Wyman Manderly a cercare Rickon Stark',
+            en: 'Hand of King Stannis, sent by Lord Wyman Manderly to find Rickon Stark',
+          },
+        },
       ],
       log: {
         it: 'È tra gli uomini più fidati di Stannis Baratheon, e uno dei pochi che gli parlano con franchezza.',
@@ -1945,6 +1995,14 @@ export const season2: ThronesSaga = {
         // Stannis frees him: "Second Sons" (episode 28, GOT308) and Davos
         // IV (chapter 180), where Axell brings him before the king.
         { episode: 28, chapter: 180, value: 'alive' },
+        // Stage 6 (#1949), books only: Lord Wyman has him dragged to the
+        // Wolf's Den as a traitor in Davos III (chapter 291), and Robett
+        // Glover takes him out of it to Lord Wyman in Davos IV (chapter 301)
+        // (A Wiki of Ice and Fire, Chapters 19 and 29). The first episodes
+        // to list the chapters, "The Broken Man" (57) and "The Winds of
+        // Winter" (60), order them.
+        { episode: 57, chapter: 291, source: 'chapter', value: 'imprisoned' },
+        { episode: 60, chapter: 301, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -2138,6 +2196,56 @@ export const season2: ThronesSaga = {
             en: 'Waiting near Winterfell for a signal from Sansa Stark',
           },
         },
+        // Stage 6 (#1949), the show's alone: she and Podrick save Sansa and
+        // Theon from the Bolton hunters, and Sansa accepts her service, in
+        // "The Red Woman" (episode 51); at Castle Black Sansa sends her to
+        // Riverrun to ask Brynden Tully for his men, in "The Door" (episode
+        // 55) (Game of Thrones Wiki, Brienne of Tarth and both episode
+        // pages). No chapter tells either, so chapter 344 orders them.
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark',
+            en: 'Sworn sword of Sansa Stark',
+          },
+        },
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark, mandata a Delta delle Acque',
+            en: 'Sworn sword of Sansa Stark, sent to Riverrun',
+          },
+        },
+        // Stage 6 (#1959), the show's alone: Brynden Tully refuses her, and she
+        // leaves Riverrun by boat with Podrick as it yields, in "No One"
+        // (episode 58; Game of Thrones Wiki, the episode). No chapter tells it,
+        // so 344 orders it.
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark, ripartita da Delta delle Acque senza i Tully',
+            en: 'Sworn sword of Sansa Stark, leaving Riverrun without the Tullys',
+          },
+        },
+        // Stage 6 (#1959), the books' alone: she comes to Jaime at Pennytree
+        // and says she has found Sansa, in Jaime I of A Dance with Dragons
+        // (chapter 320; A Wiki of Ice and Fire, Chapter 48). The text gives it
+        // as her word. "No One" (58), which lists the chapter, only orders it.
+        {
+          episode: 58,
+          chapter: 320,
+          source: 'chapter',
+          value: {
+            it: 'Ha raggiunto Jaime Lannister e dice di aver trovato Sansa Stark',
+            en: 'Come to Jaime Lannister, saying she has found Sansa Stark',
+          },
+        },
       ],
       log: {
         it: 'Vince il torneo di re Renly battendo Loras Tyrell, e come ricompensa chiede un posto nella sua guardia.',
@@ -2171,6 +2279,9 @@ export const season2: ThronesSaga = {
         // Ice and Fire, Chapter 42). "No One" (58), which lists the chapter,
         // only orders it.
         { episode: 58, chapter: 268, source: 'chapter', value: 'captured' },
+        // Stage 6 (#1959), the books' alone: she rides to Jaime at Pennytree,
+        // with her role at chapter 320.
+        { episode: 58, chapter: 320, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -2355,6 +2466,71 @@ export const season2: ThronesSaga = {
           episode: 32,
           chapter: 139,
           value: { it: 'Casa Tyrell', en: 'House Tyrell' },
+        },
+      ],
+    },
+    // #1961: filed with the sixth stage, which first shows him, in the season
+    // his book gate falls in, as Mace Tyrell above. His log holds at both
+    // gates: Sam tells Jon of the choice in "Cripples, Bastards, and Broken
+    // Things" (episode 4) and in Jon IV of A Game of Thrones (site chapter
+    // 27; Game of Thrones Wiki and A Wiki of Ice and Fire, Randyll Tarly).
+    'randyll-tarly': {
+      role: [
+        {
+          episode: 56,
+          chapter: 96,
+          value: { it: 'Lord di Collina del Corno', en: 'Lord of Horn Hill' },
+        },
+        // The books' alone, from here on; the episode of his gate only
+        // orders them. He holds the town and dispenses its justice in Brienne
+        // III of A Feast for Crows (site chapter 240), the first chapter that
+        // shows him in command; that he has taken it is reported earlier, in
+        // Chapter 74 of A Storm of Swords (218), and 235 places him there.
+        // The later pin is kept.
+        {
+          episode: 56,
+          chapter: 240,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Collina del Corno, al comando a Maidenpool',
+            en: 'Lord of Horn Hill, in command at Maidenpool',
+          },
+        },
+        // Qyburn tells Cersei that he is marching on the capital, Cersei X
+        // (site chapter 269).
+        {
+          episode: 56,
+          chapter: 269,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Collina del Corno, in marcia su Approdo del Re',
+            en: 'Lord of Horn Hill, marching on King’s Landing',
+          },
+        },
+        // Kevan tells Cersei that he is the new justiciar, the post of
+        // master of laws, Cersei I of A Dance with Dragons (site chapter
+        // 326), which "Blood of My Blood" lists; he still holds it in the
+        // epilogue (344).
+        {
+          episode: 56,
+          chapter: 326,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Collina del Corno e maestro delle leggi',
+            en: 'Lord of Horn Hill and master of laws',
+          },
+        },
+      ],
+      log: {
+        it: 'È il padre di Samwell Tarly, il suo primogenito. Lo ha costretto a scegliere tra i Guardiani della notte e la morte, perché Collina del Corno andasse a un figlio minore. Sam ha scelto la Barriera.',
+        en: 'He is the father of Samwell Tarly, his eldest son. He made Sam choose between the Night’s Watch and death, so that Horn Hill would go to a younger son. Sam chose the Wall.',
+      },
+      status: [{ episode: 56, chapter: 96, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 56,
+          chapter: 96,
+          value: { it: 'Casa Tarly', en: 'House Tarly' },
         },
       ],
     },
@@ -2780,12 +2956,83 @@ export const season2: ThronesSaga = {
             en: 'Ironborn captain, fled from the Iron Islands',
           },
         },
+        // Stage 6 (#1949), books only: Stannis's northmen take her in the
+        // wolfswood at the end of The Wayward Bride (chapter 298); The
+        // King's Prize (chapter 314) is the first chapter that has her held,
+        // chained in the baggage train on the march to Winterfell (A Wiki of
+        // Ice and Fire, Chapters 26 and 42), the safe later pin. "The Broken
+        // Man" (57), the first episode to list it, orders it.
+        {
+          episode: 57,
+          chapter: 314,
+          source: 'chapter',
+          value: {
+            it: 'Capitana degli uomini di ferro, prigioniera di Stannis Baratheon',
+            en: 'Ironborn captain, Stannis Baratheon’s captive',
+          },
+        },
+        // Stage 6 (#1959), the show's alone: after Balon's death she means to
+        // rule, and Aeron tells her the kingsmoot chooses, in "Home" (episode
+        // 52); she loses it to Euron and flees with Theon and much of the Iron
+        // Fleet in "The Door" (55) (Game of Thrones Wiki, the two episodes).
+        // The Prophet (227) and The Wayward Bride (298), which the episodes
+        // list, only order them. These are the show side of her books steps at
+        // 237 to 255.
+        {
+          episode: 52,
+          chapter: 227,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, decisa a succedere al padre',
+            en: 'Ironborn captain, set on succeeding her father',
+          },
+        },
+        {
+          episode: 55,
+          chapter: 298,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, fuggita con gran parte della Flotta di Ferro',
+            en: 'Ironborn captain, fled with much of the Iron Fleet',
+          },
+        },
+        // #1955: the show alone. In "The Broken Man" (57) she and Theon stop
+        // over in Volantis with the Iron Fleet, and she tells him she means
+        // to take it to Meereen and Daenerys before Euron does, ordered at
+        // The Iron Suitor (Chapter 56, site 328), which the episode
+        // lists. In "Battle of the Bastards" (59) the two offer Daenerys
+        // their ships in Meereen, and she agrees to back her claim to the
+        // Iron Islands on terms; no Dance chapter tells it, so 344 orders it
+        // (Game of Thrones Wiki, the two episodes and Yara Greyjoy).
+        {
+          episode: 57,
+          chapter: 328,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, diretta a Meereen con la Flotta di Ferro',
+            en: 'Ironborn captain, bound for Meereen with the Iron Fleet',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, alleata di Daenerys Targaryen',
+            en: 'Ironborn captain, allied with Daenerys Targaryen',
+          },
+        },
       ],
       log: {
         it: 'Incontra Theon al suo ritorno senza dirgli chi è, e cavalca con lui fino a Pyke. Lì il padre mostra di fidarsi più di lei che del figlio.',
         en: 'She meets Theon when he comes home without telling him who she is, and rides with him to Pyke. There their father shows he trusts her more than his son.',
       },
-      status: [{ episode: 12, chapter: 98, value: 'alive' }],
+      status: [
+        { episode: 12, chapter: 98, value: 'alive' },
+        // Stage 6 (#1949), books only: held by Stannis from The King's Prize
+        // (chapter 314), as her role says.
+        { episode: 57, chapter: 314, source: 'chapter', value: 'captured' },
+      ],
       affiliation: [
         {
           episode: 12,
@@ -3041,6 +3288,32 @@ export const season2: ThronesSaga = {
             en: 'Ramsay Bolton, Sansa Stark’s husband',
           },
         },
+        // Stage 6 (#1949), the show's alone: he stabs Roose Bolton to death
+        // once Walda has borne a son, tells Walda he is Lord Bolton now, and
+        // has her and the baby killed, in "Home" (episode 52) (Game of
+        // Thrones Wiki, Ramsay Bolton and "Home"). No chapter tells it, so
+        // chapter 344 orders it.
+        {
+          episode: 52,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord Bolton, signore di Grande Inverno',
+            en: 'Lord Bolton, master of Winterfell',
+          },
+        },
+        // The show alone: Jon's and Sansa's host takes Winterfell back in
+        // "Battle of the Bastards" (episode 59), where he dies. Chapter 344
+        // orders it, with his status.
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord Bolton, sconfitto a Grande Inverno',
+            en: 'Lord Bolton, defeated at Winterfell',
+          },
+        },
       ],
       log: {
         it: 'I suoi uomini tolgono Grande Inverno agli uomini di ferro e la danno alle fiamme.',
@@ -3107,7 +3380,39 @@ export const season2: ThronesSaga = {
     'wyman-manderly': {
       relationships: season2Relationships['wyman-manderly'],
       chronicle: season2Chronicles['wyman-manderly'],
-      role: { it: 'Lord di Porto Bianco', en: 'Lord of White Harbor' },
+      role: [
+        {
+          episode: 60,
+          chapter: 90,
+          value: { it: 'Lord di Porto Bianco', en: 'Lord of White Harbor' },
+        },
+        // Stage 6 (#1949), books only: in Davos III (chapter 291) he has
+        // made his peace with the Iron Throne, betrothed his granddaughters
+        // to Freys and sends Stannis's envoy to the Wolf's Den; in Davos IV
+        // (chapter 301) he tells Davos in secret that the show was for the
+        // Freys, while his son Wylis is a Lannister hostage, and that the
+        // North remembers (A Wiki of Ice and Fire, Chapters 19 and 29). "The
+        // Winds of Winter" (60), his show gate, lists both chapters and
+        // orders them.
+        {
+          episode: 60,
+          chapter: 291,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Porto Bianco, fedele a re Tommen',
+            en: 'Lord of White Harbor, pledged to King Tommen',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 301,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Porto Bianco, in segreto contro i Frey e i Bolton',
+            en: 'Lord of White Harbor, secretly working against the Freys and the Boltons',
+          },
+        },
+      ],
       log: {
         it: 'Va a Grande Inverno per incontrare lo Stark che la tiene, e gli offre il suo sostegno.',
         en: 'He travels to Winterfell to meet the Stark who holds it, and offers his support.',
@@ -3361,6 +3666,40 @@ export const season2: ThronesSaga = {
           value: {
             it: 'Figlia di Craster, giunta a Vecchia Città con Samwell Tarly',
             en: 'Craster’s daughter, come to Oldtown with Samwell Tarly',
+          },
+        },
+        // Stage 6 (#1961), the show's alone. Aboard ship Sam tells her he is
+        // taking her to Horn Hill, "Oathbreaker" (episode 53), which lists
+        // Samwell V (271) for the scene; he takes her away again the night
+        // they arrive, "Blood of My Blood" (episode 56); they reach Oldtown
+        // in "The Winds of Winter" (episode 60; Game of Thrones Wiki, the
+        // three episodes). No Dance chapter tells the last two, so chapter
+        // 344 orders them.
+        {
+          episode: 53,
+          chapter: 271,
+          source: 'episode',
+          value: {
+            it: 'Figlia di Craster, in viaggio verso Collina del Corno con Samwell Tarly',
+            en: 'Craster’s daughter, bound for Horn Hill with Samwell Tarly',
+          },
+        },
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Figlia di Craster, ripartita da Collina del Corno con Samwell Tarly',
+            en: 'Craster’s daughter, gone from Horn Hill with Samwell Tarly',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Figlia di Craster, a Vecchia Città con Samwell Tarly',
+            en: 'Craster’s daughter, in Oldtown with Samwell Tarly',
           },
         },
       ],

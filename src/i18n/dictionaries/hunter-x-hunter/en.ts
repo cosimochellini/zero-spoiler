@@ -97,14 +97,19 @@ export const hunterXHunterEn = {
   'dialog.saga': 'Arc · {name}',
   'onboarding.arcs': 'Arcs',
   'characters.sectionFogged': 'Arc under fog',
+  // The search field's example: a character open at the first episode
+  // and chapter, so it names no one a reader has not met (#2089).
+  'characters.searchPlaceholder': 'Gon',
   'kind.arc': 'Arc',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Arcs',
   'arcs.pageTitle': 'Arcs | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'Hunter x Hunter arcs in story order, each hidden until the episode where it starts.',
-  'arcs.count': '{count} arcs',
-  'arcs.countOne': '1 arc',
+    'Hunter x Hunter arcs in story order, with the characters, places and Nen abilities that first appear in each. Every arc is hidden until the episode or chapter where it starts.',
+  // "Or chapter": Kakin is told by the manga alone (#2001).
+  'arcs.count':
+    '{count} arcs, in story order. Each one opens at the episode or chapter where it starts.',
+  'arcs.countOne': '1 arc. It opens at the episode or chapter where it starts.',
   'arc.foggedName': 'An arc under fog',
   'arc.foggedTitle': 'An arc under fog | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':
@@ -116,7 +121,10 @@ export const hunterXHunterEn = {
   'arc.foggedDescription.book':
     'A {series} arc that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'arc.back': 'All arcs',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Arc page',
   'arc.notFoundTitle': 'Arc not found',
+  'arc.pageTitle': '{name} | Arcs | {series} | Zero Spoiler',
   'arc.notFoundBody':
     'There is no arc at this address. The arcs page lists all of them.',
   'debut.also': 'Also first seen in this arc',
@@ -124,13 +132,15 @@ export const hunterXHunterEn = {
   'places.arc': 'Arc',
   'places.saga': 'Saga',
   'chart.seeSaga': 'Your saga',
+  // A world with no route and no map has places, not stops (#2076).
+  'place.order': 'Place {index} of {total}',
   'characters.count':
     '{count} characters, in the order they appear in the anime. Characters under fog do not show up in search.',
   'characters.featuredLede': 'The key characters of the story.',
   'character.chronicleLede':
     'What happens to them up to your bookmark, latest first. Each part starts at the episode where it takes place.',
   'credits.coverage':
-    'No Hunter x Hunter entry has a documented source review yet, so none is listed below. Hunter x Hunter’s episode and chapter numbers are checked against the English Hunter x Hunter Wiki, and its Italian names against Italian Wikipedia.',
+    'No documented source review covers Hunter x Hunter yet, so none of the references below are for it. Hunter x Hunter’s episode and chapter numbers are checked against the English Hunter x Hunter Wiki, and its Italian names against Italian Wikipedia.',
   'credits.otherTerms':
     'Facts and citations taken from a source do not grant permission to copy its prose, images or an entire compilation. Official titles and Hunter x Hunter material are not offered as project-owned content.',
   'credits.source.wiki-en':

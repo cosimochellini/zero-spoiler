@@ -20,6 +20,12 @@ import { settleStyles } from '~/styles/settle'
 
 import { AbilityStage, UsersBand } from './-$id.stage'
 
+// The bands under the first in DOM order. The back link and the first band
+// are the page's header, there from the first frame. Named rather than
+// counted at the call, so a band inserted in the middle is one edit here and
+// not three down the page.
+const BAND = { users: 0, debut: 1 } as const
+
 export const Route = createFileRoute('/$series/$locale/abilities/$id')({
   beforeLoad: ({ context }) => {
     requirePage(context.series, 'abilities')
@@ -60,12 +66,12 @@ function AbilityPage(): ReactElement {
           />
         </div>
 
-        <div {...stylex.props(settleStyles.band, settleStyles.at(0))}>
+        <div {...stylex.props(settleStyles.band, settleStyles.at(BAND.users))}>
           <UsersBand slot={detail.slot} />
         </div>
 
         <DebutBand
-          band={1}
+          band={BAND.debut}
           detail={detail}
         />
       </main>

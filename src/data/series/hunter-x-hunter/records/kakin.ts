@@ -1,8 +1,8 @@
 import type { Story, Timeline } from '~/data/types'
 
-import { KAKIN_PHASE_ONE } from './kakin-phase-1'
-import { KAKIN_PHASE_TWO } from './kakin-phase-2'
-import { KAKIN_PHASE_THREE } from './kakin-phase-3'
+import { KAKIN_PHASE_1 } from './kakin-phase-1'
+import { KAKIN_PHASE_2 } from './kakin-phase-2'
+import { KAKIN_PHASE_3 } from './kakin-phase-3'
 import { KAKIN_PHASE_4 } from './kakin-phase-4'
 import { KAKIN_PHASE_5 } from './kakin-phase-5'
 import { KAKIN_PLACE_ENTRIES } from './kakin-places'
@@ -34,9 +34,9 @@ function chronicled(dossiers: HunterSaga['dossiers']): HunterSaga['dossiers'] {
 export const kakin: HunterSaga = {
   name: { it: 'Cakin', en: 'Kakin' },
   dossiers: chronicled({
-    ...KAKIN_PHASE_ONE.dossiers,
-    ...KAKIN_PHASE_TWO.dossiers,
-    ...KAKIN_PHASE_THREE.dossiers,
+    ...KAKIN_PHASE_1.dossiers,
+    ...KAKIN_PHASE_2.dossiers,
+    ...KAKIN_PHASE_3.dossiers,
     ...KAKIN_PHASE_4.dossiers,
     ...KAKIN_PHASE_5.dossiers,
   }),
@@ -54,9 +54,9 @@ export const kakin: HunterSaga = {
       },
       visual: { art: 'kakin-arc', tint: 'violet' },
     },
-    ...KAKIN_PHASE_ONE.entries,
-    ...KAKIN_PHASE_TWO.entries,
-    ...KAKIN_PHASE_THREE.entries,
+    ...KAKIN_PHASE_1.entries,
+    ...KAKIN_PHASE_2.entries,
+    ...KAKIN_PHASE_3.entries,
     ...KAKIN_PHASE_4.entries,
     ...KAKIN_PHASE_5.entries,
     ...KAKIN_PLACE_ENTRIES,

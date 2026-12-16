@@ -40,6 +40,12 @@ export interface Reveal {
   sees: (gated: Gated) => boolean
   /** A record's threshold in the reader's unit. */
   threshold: (gated: Gated) => number
+  /**
+   * The unit the reader counts in, as a source: a season reader, and one
+   * with no bookmark, count episodes. Not `sourceOf(bookmark)`: a page drawn
+   * for a record of one source only has no bookmark and may count chapters.
+   */
+  unit: Source
 }
 
 /** Whether a record may be shown at this bookmark; see `Reveal.sees`. */
@@ -91,6 +97,7 @@ export function reveal(bookmark: Bookmark, series: BookmarkSeries): Reveal {
     mode,
     sees: (gated) => has(gated) && isRevealed(gated, bookmark, series),
     threshold: (gated) => thresholdIn(gated, mode),
+    unit: mode === 'chapter' ? 'chapter' : 'episode',
   }
 }
 

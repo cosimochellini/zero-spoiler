@@ -53,6 +53,17 @@ export const wholeCakeChronicles = {
       },
     },
     {
+      episode: 887,
+      chapter: 907,
+      value: {
+        title: { it: 'Una chiamata a Kaido', en: 'A call to Kaido' },
+        body: {
+          it: 'Big Mom chiama [[kaido|Kaido]] con un lumacofono. Sta andando a Wano per prendersi lei la testa di [[monkey-d-luffy|Rufy]], e gli dice di non mettersi in mezzo. Kaido rifiuta: anche lui ce l’ha con Rufy e vuole ucciderlo con le proprie mani. Invece di tirarsi indietro, Big Mom gli propone di lavorare insieme, come facevano tanto tempo fa. A New Marineford la Marina ascolta tutta la telefonata.',
+          en: 'Big Mom calls [[kaido|Kaido]] on a Den Den Mushi. She is going to Wano to take [[monkey-d-luffy|Luffy]]’s head herself, and she tells him to keep out of her way. Kaido refuses: he has a grudge of his own against Luffy and means to kill him himself. Instead of backing down, Big Mom proposes that the two of them work together, as they did long ago. At New Marineford the Marines are listening to the whole call.',
+        },
+      },
+    },
+    {
       episode: 946,
       value: {
         title: {

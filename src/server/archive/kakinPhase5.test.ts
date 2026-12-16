@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
+import { KAKIN_PHASE_5 } from '~/data/series/hunter-x-hunter/records/kakin-phase-5'
 import { LOCALES } from '~/i18n/locales'
-import { opened, recordIn } from '~/test/gates'
+import { opened, recordIds, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage, drawingsFor, relationshipsPage } from './pages.server'
@@ -24,7 +25,24 @@ const RECORDS = [
   { id: 'saquelle', chapter: 413 },
   // #1144: Benjamin has Balsamilco send for him at 386.
   { id: 'kanjidol', chapter: 386 },
+  // #1141–#1143: filed with this phase, named in an earlier window; their
+  // first relationships stay at the later chapters that tell them.
+  { id: 'oito-hui-guo-rou', chapter: 350 },
+  { id: 'bill', chapter: 360 },
+  { id: 'balsamilco', chapter: 363 },
+  { id: 'hashito', chapter: 366 },
+  { id: 'sakata', chapter: 366 },
+  { id: 'cleapatro', chapter: 371 },
+  { id: 'coventoba', chapter: 374 },
+  { id: 'hinrigh', chapter: 378 },
+  { id: 'morena', chapter: 378 },
 ]
+describe('Kakin phase 5’s records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(KAKIN_PHASE_5.entries)).toStrictEqual(recordIds(RECORDS))
+  })
+})
+
 const RELATIONSHIPS = [
   { id: 'makaha', chapter: 401, targets: ['longhi', 'beyond-netero'] },
   { id: 'hashito', chapter: 402, targets: ['zhang-lei-hui-guo-rou'] },

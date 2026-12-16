@@ -90,32 +90,6 @@ export const summitWar: OnePieceSaga = {
       visual: { art: 'jinbe', tint: 'blue' },
     },
     {
-      id: 'marineford-arc',
-      kind: 'arc',
-      revealedAtEpisode: 457,
-      revealedAtChapter: 550,
-      // Momonga names Marineford at 410, long before the war takes the story there.
-      nameSaidAt: 410,
-      name: { it: 'Marineford', en: 'Marineford' },
-      summary: {
-        it: 'La Marina e i pirati più forti del mondo si trovano nello stesso porto, nello stesso giorno.',
-        en: 'The Marines and the strongest pirates in the world end up in the same harbour on the same day.',
-      },
-      visual: { art: 'marineford-arc', tint: 'blue' },
-    },
-    {
-      id: 'post-war',
-      kind: 'arc',
-      revealedAtEpisode: 490,
-      revealedAtChapter: 581,
-      name: { it: 'Dopoguerra', en: 'Post-War' },
-      summary: {
-        it: 'La guerra è finita e il mondo festeggia la vittoria della Marina, mentre i pirati contro cui è stata combattuta tornano a muoversi su tutti i mari.',
-        en: 'The war is over and the world celebrates a Marine victory, while the pirates it was fought against start moving again across every sea.',
-      },
-      visual: { art: 'post-war', tint: 'ivory' },
-    },
-    {
       id: 'sabaody',
       kind: 'arc',
       revealedAtEpisode: 385,
@@ -150,6 +124,32 @@ export const summitWar: OnePieceSaga = {
         en: 'The prison of the World Government, a tower sinking into the sea one marked level after another, out of which nobody has ever walked.',
       },
       visual: { art: 'impel-down-arc', tint: 'wine' },
+    },
+    {
+      id: 'marineford-arc',
+      kind: 'arc',
+      revealedAtEpisode: 457,
+      revealedAtChapter: 550,
+      // Momonga names Marineford at 410, long before the war takes the story there.
+      nameSaidAt: 410,
+      name: { it: 'Marineford', en: 'Marineford' },
+      summary: {
+        it: 'La Marina e i pirati più forti del mondo si trovano nello stesso porto, nello stesso giorno.',
+        en: 'The Marines and the strongest pirates in the world end up in the same harbour on the same day.',
+      },
+      visual: { art: 'marineford-arc', tint: 'blue' },
+    },
+    {
+      id: 'post-war',
+      kind: 'arc',
+      revealedAtEpisode: 490,
+      revealedAtChapter: 581,
+      name: { it: 'Dopoguerra', en: 'Post-War' },
+      summary: {
+        it: 'La guerra è finita e il mondo festeggia la vittoria della Marina, mentre i pirati contro cui è stata combattuta tornano a muoversi su tutti i mari.',
+        en: 'The war is over and the world celebrates a Marine victory, while the pirates it was fought against start moving again across every sea.',
+      },
+      visual: { art: 'post-war', tint: 'ivory' },
     },
     {
       id: 'camie',
@@ -826,8 +826,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 524,
       name: { it: 'Hercules', en: 'Heracles' },
       summary: {
-        it: 'Un guerriero chiuso in un’armatura a forma di scarabeo, che salva un naufrago da un coleottero gigante, poi si mangia l’insetto e tiene a bada le piante carnivore della sua foresta.',
-        en: 'A warrior sealed in beetle-shaped armour who saves a castaway from a giant beetle, then eats the beetle, and keeps the man-eating plants of his forest at bay.',
+        it: 'Un guerriero chiuso in un’armatura a forma di scarabeo, che salva un naufrago da un coleottero gigante, propone di mangiare l’insetto e poi lo salva di nuovo da una pianta carnivora.',
+        en: 'A warrior sealed in beetle-shaped armour who saves a castaway from a giant beetle, proposes eating it, and saves him again from a man-eating plant.',
       },
       visual: { art: 'heracles', tint: 'green' },
     },
@@ -2931,8 +2931,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Warrior of the Boin Archipelago',
       },
       log: {
-        it: 'Gira per la foresta di Greenstone chiuso in un’armatura da scarabeo, con l’elmo, la maschera e un mantello viola. Salva un naufrago da un coleottero gigante e poi si mangia l’insetto, perché su quest’isola anche il pericolo è cibo. Quando le piante carnivore provano a divorare il nuovo arrivato le respinge senza fatica, e gli spiega che qui bisogna stare sempre in guardia.',
-        en: 'He roams the Greenstone forest sealed in beetle armour, with a helmet, a mask and a purple cape. He saves a castaway from a giant beetle and then eats it, because on this island even danger is food. When the man-eating plants try to swallow the newcomer he drives them off without effort, and tells him that here you keep your guard up at all times.',
+        it: 'Gira per le foreste dell’arcipelago di Boin chiuso in un’armatura da scarabeo, con l’elmo, la maschera e un mantello viola. Salva un naufrago da un coleottero gigante e poi gli propone di mangiare l’insetto, lasciandolo sconvolto. Quando una pianta carnivora prova a divorare il nuovo arrivato, lo salva di nuovo.',
+        en: 'He roams the forests of the Boin Archipelago sealed in beetle armour, with a helmet, a mask and a purple cape. He saves a castaway from a giant beetle and then proposes eating it, to the newcomer’s shock. When a man-eating plant tries to swallow the newcomer, he saves him again.',
       },
       status: [{ episode: 420, value: 'alive' }],
       affiliation: [

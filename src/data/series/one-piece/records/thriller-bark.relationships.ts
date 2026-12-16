@@ -18,7 +18,7 @@ const links = {
     },
     summary: {
       en: 'Brook keeps his promise to return to Laboon, the whale his old crew left at Twin Cape.',
-      it: 'Brook mantiene la promessa di tornare da Lovoon, la balena che la sua vecchia ciurma ha lasciato al Promontorio Futago.',
+      it: 'Brook mantiene la promessa di tornare da Lovoon, la balena che la sua vecchia ciurma ha lasciato ai Promontori Gemelli.',
     },
   },
   brookLaboonAlive: {
@@ -26,7 +26,7 @@ const links = {
     type: { en: 'Friend waiting for him', it: 'Amico che lo aspetta' },
     summary: {
       en: 'Luffy tells Brook that Laboon is alive and still waiting at Twin Cape. Brook wants to return to him.',
-      it: 'Rufy racconta a Brook che Lovoon è vivo e lo aspetta ancora al Promontorio Futago. Brook vuole tornare da lui.',
+      it: 'Rufy racconta a Brook che Lovoon è vivo e lo aspetta ancora ai Promontori Gemelli. Brook vuole tornare da lui.',
     },
   },
   brookYorki: {
@@ -429,7 +429,7 @@ const links = {
     },
     summary: {
       en: 'Yorki’s crew leaves Laboon with Crocus at Twin Cape and promises to return.',
-      it: 'La ciurma di Yooki lascia Lovoon con Crocus al Promontorio Futago e promette di tornare.',
+      it: 'La ciurma di Yooki lascia Lovoon con Crocus ai Promontori Gemelli e promette di tornare.',
     },
   },
   hildonChopper: {
@@ -894,12 +894,6 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
-
-/** The dining-room attack supplies no sustained personal link to select. */
-export const thrillerBarkRelationshipOmissions = {
-  buhichuck:
-    'His dining-room ambush offers no developed personal relationship; no link is invented from a single attack.',
-}
 
 export const thrillerBarkRelationships = {
   'brook': [

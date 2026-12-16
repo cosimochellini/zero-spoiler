@@ -5,7 +5,7 @@ import { type ReactElement, useSyncExternalStore } from 'react'
 import { Button } from '~/components/ui/Button'
 import { type PageEntry, usePageLinks } from '~/components/usePageLinks'
 import { useLocale, useT } from '~/i18n/LocaleContext'
-import type { TranslationKey } from '~/i18n/types'
+import type { CommonKey, TranslationKey } from '~/i18n/types'
 import { useSeriesParams } from '~/lib/progress/BookmarkContext'
 import {
   dismissWelcome,
@@ -19,17 +19,19 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
 /** Every page the welcome can point to; a series shows those it declares. */
-const PAGES: PageEntry<TranslationKey>[] = [
+const PAGES: PageEntry<CommonKey | TranslationKey>[] = [
   {
     page: 'characters',
     to: '/$series/$locale/characters',
     label: 'nav.characters',
   },
   { page: 'places', to: '/$series/$locale/places', label: 'places.title' },
+  { page: 'arcs', to: '/$series/$locale/arcs', label: 'arcs.title' },
 ]
 
 /** One Piece's own pages, in its words. */
@@ -156,7 +158,7 @@ const styles = stylex.create({
     outlineStyle: 'solid',
     outlineWidth: rule.fine,
     whiteSpace: 'nowrap',
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
   dismiss: { color: color.muted },
 })

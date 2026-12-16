@@ -10,6 +10,7 @@ import {
   pin,
   rule,
   space,
+  TAP,
   text,
   z,
 } from '~/styles/tokens.stylex'
@@ -22,8 +23,6 @@ const WIDE = '@media (min-width: 40rem)'
 // the name and the pages fold under, as on a phone, where the name keeps its
 // width and the pages scroll sideways.
 const ROOMY = BAR.seriesWide
-// The least height of every control in the bar, the wordmark's included.
-const TAP = '44px'
 // Where the wordmark takes a row of its own above the controls: on a series
 // page, beside the bookmark and the language; then, narrower still, where the
 // two controls each take a row (`BAR`, src/styles/tokens.stylex.ts). The
@@ -154,7 +153,7 @@ export const styles = stylex.create({
     textTransform: 'none',
     whiteSpace: 'nowrap',
     maxWidth: '100%',
-    minHeight: TAP,
+    minHeight: TAP.target,
     minWidth: 0,
   },
   seriesText: { overflow: 'hidden', textOverflow: 'ellipsis' },
@@ -221,7 +220,7 @@ export const styles = stylex.create({
     textTransform: 'uppercase',
     // A wordmark is one line or it is not a wordmark.
     whiteSpace: 'nowrap',
-    minHeight: TAP,
+    minHeight: TAP.target,
   },
 
   // The same voice as the language switch beside it; the current page is
@@ -254,6 +253,6 @@ export const styles = stylex.create({
     transitionProperty: 'color',
     transitionTimingFunction: ease.out,
     whiteSpace: 'nowrap',
-    minHeight: TAP,
+    minHeight: TAP.target,
   },
 })

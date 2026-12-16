@@ -11,13 +11,24 @@ interface HandleTable {
 }
 const tables = new WeakMap<object, HandleTable>()
 
-/** Build one canonical episode order for each loaded archive. */
-function tableOf(
-  archive: Pick<SeriesArchive, 'entities' | 'series'>,
-): HandleTable {
+/** What a handle table is read from: a copy of an archive, or the whole one. */
+export type HandleSource = Pick<
+  SeriesArchive,
+  'entities' | 'seasonPages' | 'series'
+>
+
+/**
+ * Build one canonical episode order for each loaded archive: its records,
+ * then the seasons' pages the copy has (#2002), after them so that no
+ * record's ordinal moves.
+ */
+function tableOf(archive: HandleSource): HandleTable {
   let table = tables.get(archive)
   if (table === undefined) {
-    const canonical = orderByMode(archive.entities, 'episode')
+    const canonical = [
+      ...orderByMode(archive.entities, 'episode'),
+      ...(archive.seasonPages ?? []),
+    ]
     table = {
       canonical,
       index: new Map(canonical.map((entity, at) => [entity.id, at])),
@@ -75,23 +86,20 @@ function seriesPrefixOf(archive: Pick<SeriesArchive, 'series'>): string {
 }
 
 /** The series' namespace, and the mark of a marked copy. */
-function prefixOf(archive: Pick<SeriesArchive, 'entities' | 'series'>): string {
+function prefixOf(archive: HandleSource): string {
   const mark = marks.get(archive)
   return `${seriesPrefixOf(archive)}${mark === undefined ? '' : MARKS[mark]}`
 }
 
 /** A handle names an ordinal only inside the archive that minted it. */
-export function indexHandle(
-  index: number,
-  archive: Pick<SeriesArchive, 'entities' | 'series'>,
-): string {
+export function indexHandle(index: number, archive: HandleSource): string {
   return `${prefixOf(archive)}${index.toString(RADIX)}`
 }
 
 /** A foreign, malformed or out-of-range token fails closed. */
 export function handleIndex(
   handle: string,
-  archive: Pick<SeriesArchive, 'entities' | 'series'>,
+  archive: HandleSource,
 ): number | undefined {
   const prefix = prefixOf(archive)
   if (!handle.startsWith(prefix)) {
@@ -109,10 +117,7 @@ export function handleIndex(
  * once a record of one source only is filed, a handle is numbered within
  * that copy and may stand for another record in the other source's.
  */
-export function handleOf(
-  id: string,
-  archive: Pick<SeriesArchive, 'entities' | 'series'>,
-): string {
+export function handleOf(id: string, archive: HandleSource): string {
   const at = tableOf(archive).index.get(id)
   if (at === undefined) {
     throw new Error(`No record is filed under ${id}, so it has no handle`)
@@ -123,7 +128,7 @@ export function handleOf(
 /** Only this archive's handles can resolve through its table. */
 export function entityForHandle(
   handle: string,
-  archive: Pick<SeriesArchive, 'entities' | 'series'>,
+  archive: HandleSource,
 ): Entity | undefined {
   const at = handleIndex(handle, archive)
   return at === undefined ? undefined : tableOf(archive).canonical.at(at)

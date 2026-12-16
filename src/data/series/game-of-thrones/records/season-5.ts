@@ -407,7 +407,13 @@ export const season5: ThronesSaga = {
         it: 'La gotta gli ha tolto l’uso delle gambe. Non vuole la guerra per la morte del fratello Oberyn, ucciso in un processo per singolar tenzone: per la legge non è un omicidio. Chi era più vicino a Oberyn vuole vendetta sui Lannister, e Doran la nega.',
         en: 'Gout has taken the use of his legs. He will not go to war over the death of his brother Oberyn, who was killed in a trial by combat: by law, that is no murder. Those closest to Oberyn want vengeance on the Lannisters, and Doran refuses them.',
       },
-      status: [{ episode: 44, chapter: 228, value: 'alive' }],
+      status: [
+        { episode: 44, chapter: 228, value: 'alive' },
+        // Stage 6 (#1961), the show alone: Ellaria stabs him in "The Red
+        // Woman" (episode 51; Game of Thrones Wiki, the episode). The books
+        // leave him alive, so chapter 344 only orders it.
+        { episode: 51, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 44,
@@ -443,7 +449,13 @@ export const season5: ThronesSaga = {
         it: 'Areo sta sempre accanto al principe Doran Martell e porta un’ascia dal lungo manico. Sbarra la strada a chi il principe non vuole vedere, finché il principe non gli dice di lasciarlo passare.',
         en: 'He stands at Prince Doran Martell’s side, armed with a longaxe. He bars the way to anyone the prince does not wish to see, until the prince tells him to let them pass.',
       },
-      status: [{ episode: 46, chapter: 228, value: 'alive' }],
+      status: [
+        { episode: 46, chapter: 228, value: 'alive' },
+        // Stage 6 (#1961), the show alone: Tyene stabs him in the back in
+        // "The Red Woman" (episode 51; Game of Thrones Wiki, the episode).
+        // The books leave him alive, so chapter 344 only orders it.
+        { episode: 51, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 46,
@@ -479,6 +491,16 @@ export const season5: ThronesSaga = {
             en: 'Bound for King’s Landing and a seat on the small council',
           },
         },
+        // Stage 6 (#1961), with his status: the closing role.
+        {
+          episode: 51,
+          chapter: 310,
+          source: 'episode',
+          value: {
+            it: 'Figlio del principe Doran, ucciso sulla sua nave ad Approdo del Re',
+            en: 'Prince Doran’s son, killed aboard his ship at King’s Landing',
+          },
+        },
       ],
       log: {
         it: 'Passeggia nei Giardini dell’Acqua con la principessa Myrcella, la sua promessa sposa. Jaime Lannister e Bronn arrivano a prenderla vestiti da soldati dorniani, con le vesti macchiate di sangue. Trystane mette mano alla spada, e Bronn stende il principe.',
@@ -486,6 +508,11 @@ export const season5: ThronesSaga = {
       },
       status: [
         { episode: 46, chapter: 247, source: 'episode', value: 'alive' },
+        // Stage 6 (#1961): Obara kills him aboard his ship in "The Red
+        // Woman" (episode 51), which lists The Watcher of A Dance with
+        // Dragons (site chapter 310) for the plot on his life; it only
+        // orders it (Game of Thrones Wiki, the episode).
+        { episode: 51, chapter: 310, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {
@@ -499,10 +526,59 @@ export const season5: ThronesSaga = {
     'obara-sand': {
       relationships: season5Relationships['obara-sand'],
       chronicle: season5Chronicles['obara-sand'],
-      role: {
-        it: 'Figlia bastarda maggiore di Oberyn Martell',
-        en: 'Oberyn Martell’s eldest bastard daughter',
-      },
+      role: [
+        {
+          episode: 44,
+          chapter: 228,
+          value: {
+            it: 'Figlia bastarda maggiore di Oberyn Martell',
+            en: 'Oberyn Martell’s eldest bastard daughter',
+          },
+        },
+        // Stage 6 (#1961). The show: she kills Trystane in "The Red Woman"
+        // (episode 51), which lists The Watcher (site chapter 310) for the
+        // plot on his life. The books: in The Watcher Prince Doran gives her
+        // the task of leading Ser Balon to Darkstar (A Wiki of Ice and Fire,
+        // Chapter 38).
+        {
+          episode: 51,
+          chapter: 310,
+          source: 'episode',
+          value: {
+            it: 'Figlia bastarda maggiore di Oberyn Martell, ha ucciso il principe Trystane',
+            en: 'Oberyn Martell’s eldest bastard daughter, who killed Prince Trystane',
+          },
+        },
+        {
+          episode: 51,
+          chapter: 310,
+          source: 'chapter',
+          value: {
+            it: 'Figlia di Oberyn Martell, incaricata di guidare ser Balon Swann ad Alto Eremo',
+            en: 'Daughter of Oberyn Martell, charged with leading Ser Balon Swann to High Hermitage',
+          },
+        },
+        // The show's alone, as Ellaria's steps: "Oathbreaker" (episode 53)
+        // and "The Winds of Winter" (episode 60).
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Serpe delle Sabbie, al potere a Dorne con Ellaria Sand',
+            en: 'Sand Snake, in control of Dorne with Ellaria Sand',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Serpe delle Sabbie, alleata di Casa Tyrell e di Daenerys Targaryen',
+            en: 'Sand Snake, allied with House Tyrell and Daenerys Targaryen',
+          },
+        },
+      ],
       log: {
         it: 'È la prima delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Vuole la guerra contro i Lannister per vendicare il padre, e non ha pazienza per la prudenza dello zio, il principe Doran.',
         en: 'She is the first of Oberyn Martell’s bastard daughters, the Sand Snakes. She wants war on the Lannisters to avenge her father, and has no patience for the caution of her uncle, Prince Doran.',
@@ -528,6 +604,15 @@ export const season5: ThronesSaga = {
           chapter: 228,
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
+        // Stage 6 (#1961), the show's alone, with the role of the same scene:
+        // Jaime tells the small council that the women have overthrown House
+        // Martell, "Oathbreaker" (episode 53; Game of Thrones Wiki).
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Dorne', en: 'Dorne' },
+        },
       ],
     },
     // Books only: The Captain of Guards (228). The Spear Tower holds her
@@ -538,10 +623,30 @@ export const season5: ThronesSaga = {
     'nymeria-sand': {
       relationships: season5Relationships['nymeria-sand'],
       chronicle: season5Chronicles['nymeria-sand'],
-      role: {
-        it: 'Figlia bastarda di Oberyn Martell',
-        en: 'Bastard daughter of Oberyn Martell',
-      },
+      role: [
+        {
+          episode: 42,
+          chapter: 228,
+          source: 'chapter',
+          value: {
+            it: 'Figlia bastarda di Oberyn Martell',
+            en: 'Bastard daughter of Oberyn Martell',
+          },
+        },
+        // Stage 6 (#1961): Prince Doran sends her to King's Landing with
+        // Myrcella, to take the seat on the council, in The Watcher (site
+        // chapter 310; A Wiki of Ice and Fire, Chapter 38). Episode 51 only
+        // orders it.
+        {
+          episode: 51,
+          chapter: 310,
+          source: 'chapter',
+          value: {
+            it: 'Figlia di Oberyn Martell, scelta per il seggio di Dorne nel concilio ristretto',
+            en: 'Daughter of Oberyn Martell, chosen for Dorne’s seat on the small council',
+          },
+        },
+      ],
       log: {
         it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie, e la chiamano lady Nym. Per vendicare il padre non vuole eserciti: le bastano quattro vite, lord Tywin, la regina Cersei, ser Jaime e re Tommen.',
         en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes, and is called Lady Nym. To avenge her father she wants no armies: four lives will do, Lord Tywin, Queen Cersei, Ser Jaime and King Tommen.',
@@ -563,10 +668,29 @@ export const season5: ThronesSaga = {
     'tyene-sand': {
       relationships: season5Relationships['tyene-sand'],
       chronicle: season5Chronicles['tyene-sand'],
-      role: {
-        it: 'Figlia bastarda di Oberyn Martell',
-        en: 'Bastard daughter of Oberyn Martell',
-      },
+      role: [
+        {
+          episode: 42,
+          chapter: 228,
+          source: 'chapter',
+          value: {
+            it: 'Figlia bastarda di Oberyn Martell',
+            en: 'Bastard daughter of Oberyn Martell',
+          },
+        },
+        // Stage 6 (#1961): Prince Doran sends her to King's Landing to get
+        // close to the new High Septon, in The Watcher (site chapter 310; A
+        // Wiki of Ice and Fire, Chapter 38). Episode 51 only orders it.
+        {
+          episode: 51,
+          chapter: 310,
+          source: 'chapter',
+          value: {
+            it: 'Figlia di Oberyn Martell, incaricata di avvicinarsi all’Alto Septon',
+            en: 'Daughter of Oberyn Martell, charged with getting close to the High Septon',
+          },
+        },
+      ],
       log: {
         it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella al principe Trystane, figlio di Doran, e di incoronare Myrcella regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
         en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes. She urges her uncle Doran to wed Princess Myrcella to his son Trystane and crown Myrcella queen, as Dornish law allows: the Lannisters would march on Dorne and bleed in its passes.',
@@ -635,10 +759,29 @@ export const season5: ThronesSaga = {
     'gerold-dayne': {
       relationships: season5Relationships['gerold-dayne'],
       chronicle: season5Chronicles['gerold-dayne'],
-      role: {
-        it: 'Cavaliere di Alto Eremo, detto Stella Nera',
-        en: 'Knight of High Hermitage, called Darkstar',
-      },
+      role: [
+        {
+          episode: 46,
+          chapter: 247,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere di Alto Eremo, detto Stella Nera',
+            en: 'Knight of High Hermitage, called Darkstar',
+          },
+        },
+        // Stage 6 (#1961): Ser Balon is hunting him in the epilogue of A
+        // Dance with Dragons (site chapter 344; A Wiki of Ice and Fire,
+        // Balon Swann). Episode 60 only orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere di Alto Eremo, detto Stella Nera, braccato da ser Balon Swann',
+            en: 'Knight of High Hermitage, called Darkstar, hunted by Ser Balon Swann',
+          },
+        },
+      ],
       log: {
         it: 'È un cavaliere di Casa Dayne, cugino del celebre ser Arthur Dayne. Gerold si unisce al piano della principessa Arianne per incoronare la principessa Myrcella, ma dice ad Arianne che non andrà come Arianne spera. Quando gli uomini di Areo Hotah tendono la trappola sul Sangue Verde, Gerold fugge.',
         en: 'He is a knight of House Dayne, a cousin of the famous Ser Arthur Dayne. Gerold joins Princess Arianne’s plan to crown Princess Myrcella, but tells Arianne it will not go as Arianne hopes. When Areo Hotah’s men spring their trap on the Greenblood, Gerold escapes.',
@@ -756,7 +899,14 @@ export const season5: ThronesSaga = {
         it: 'È una nipote di lord Walder Frey. Roose Bolton l’ha scelta in sposa perché lord Walder ha offerto a Roose in dote il peso della ragazza in argento.',
         en: 'She is a granddaughter of Lord Walder Frey. Roose Bolton chose her as his bride because Lord Walder offered Roose her weight in silver as a dowry.',
       },
-      status: [{ episode: 45, chapter: 304, value: 'alive' }],
+      status: [
+        { episode: 45, chapter: 304, value: 'alive' },
+        // Stage 6 (#1949), the show's alone: Ramsay has his dogs kill her
+        // and her newborn son once he has killed Roose, in "Home" (episode
+        // 52) (Game of Thrones Wiki, Walda Bolton and "Home"). The books
+        // leave her alive; chapter 344 orders it.
+        { episode: 52, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 45,
@@ -851,6 +1001,14 @@ export const season5: ThronesSaga = {
         // lives through Daenerys IX (site 324), the chapter the episode
         // adapts, which only orders it.
         { episode: 49, chapter: 324, source: 'episode', value: 'deceased' },
+        // #1955: the books alone. In The Kingbreaker (Chapter 67, site 339)
+        // Ser Barristan seizes him in his chambers to hold him until the
+        // queen returns; The Queen's Hand (Chapter 70, site 342) first has
+        // him held, with a mob demanding his release (A Wiki of Ice and
+        // Fire, Chapters 67 and 70), so the step takes the later chapter.
+        // "No One" (58), the first season-6 episode that lists Chapter 70,
+        // only orders it.
+        { episode: 58, chapter: 342, source: 'chapter', value: 'captured' },
       ],
       affiliation: [
         {
@@ -2412,8 +2570,9 @@ export const season5: ThronesSaga = {
 
 /**
  * The log entry of every season-5 place, by the place's id, in its own words
- * (`../placeWords`), as `SEASON_4_PLACES` has season 4's (#1838). A cast
- * group filed later adds its own characters to `filedHere`.
+ * (`../placeWords`), as `SEASON_4_PLACES` has season 4's (#1838). The cast
+ * groups filed later have not all added their characters to `filedHere`
+ * yet: #2082 tracks it.
  */
 export const SEASON_5_PLACES: Record<
   string,

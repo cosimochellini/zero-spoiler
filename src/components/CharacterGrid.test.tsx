@@ -1,5 +1,6 @@
 import { screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
+import { type ReactElement, useState } from 'react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import type { Locale } from '~/i18n/locales'
@@ -24,7 +25,24 @@ import {
 } from '~/test/fixtures'
 import { renderWithProviders, settle } from '~/test/providers'
 
-import { CharacterGrid } from './CharacterGrid'
+import { CharacterGrid, type CharacterGridProps } from './CharacterGrid'
+
+/** The grid with its query held here, as the page holds it in the address. */
+function Grid({
+  query: initial = '',
+  ...props
+}: Omit<CharacterGridProps, 'onQuery' | 'query'>
+  & Partial<Pick<CharacterGridProps, 'query'>>): ReactElement {
+  const [query, setQuery] = useState(initial)
+
+  return (
+    <CharacterGrid
+      {...props}
+      onQuery={setQuery}
+      query={query}
+    />
+  )
+}
 
 const luffy = searchable({
   id: 'monkey-d-luffy',
@@ -97,6 +115,7 @@ interface BookOptions {
   featuredCovered?: CoveredRecord[]
   featuredOpen?: SearchableCharacter[]
   locale?: Locale
+  query?: string
   shelves?: ShelfView[]
 }
 
@@ -105,14 +124,16 @@ function book({
   featuredCovered = [robinCovered],
   featuredOpen = [luffy, nami],
   locale = 'en',
+  query = '',
   shelves = [eastBlue, alabasta],
 }: BookOptions = {}): void {
   renderWithProviders(
-    <CharacterGrid
+    <Grid
       featuredCovered={featuredCovered}
       featuredOpen={featuredOpen}
       onRetry={vi.fn<() => void>()}
       peek={peekPending()}
+      query={query}
       shelfCount={shelves.length}
       shelves={shelves}
     />,
@@ -130,7 +151,7 @@ const revealedArc = { ...eastBlueArc, name: 'A later arc', role: '' }
 /** A manga reader can reach a character before the arc's own heading opens. */
 function chapterBook(peek: (handle: string) => Promise<CharacterView>): void {
   renderWithProviders(
-    <CharacterGrid
+    <Grid
       featuredCovered={[]}
       featuredOpen={[]}
       onRetry={vi.fn<() => void>()}
@@ -331,6 +352,18 @@ describe('CharacterGrid', () => {
 
     expect(within(past!).getByText('From episode 300')).toBeVisible()
     expect(within(past!).queryByRole('list')).not.toBeInTheDocument()
+  })
+
+  it('opens on the query the address holds, filtered', () => {
+    book({ query: 'nami' })
+
+    expect(screen.getByRole('searchbox')).toHaveValue('nami')
+    expect(
+      screen.getByRole('button', { name: 'Search characters. “nami”' }),
+    ).toBeInTheDocument()
+    expect(
+      screen.queryByRole('link', { name: /Luffy/u }),
+    ).not.toBeInTheDocument()
   })
 
   it('pins the search in a control bar whose folded row reads the query', async () => {
@@ -591,7 +624,7 @@ describe('CharacterGrid', () => {
   it('does not fold while the shelves are still on their way', async () => {
     const user = userEvent.setup()
     renderWithProviders(
-      <CharacterGrid
+      <Grid
         featuredCovered={[robinCovered]}
         featuredOpen={[luffy, nami]}
         onRetry={vi.fn<() => void>()}
@@ -623,7 +656,7 @@ describe('CharacterGrid', () => {
       )
     })
     renderWithProviders(
-      <CharacterGrid
+      <Grid
         featuredCovered={[robinCovered]}
         featuredOpen={[luffy, nami]}
         onRetry={vi.fn<() => void>()}
@@ -687,7 +720,7 @@ describe('CharacterGrid', () => {
     'reserves the shelves’ height, and stays usable, while they are $when',
     ({ shelves }) => {
       renderWithProviders(
-        <CharacterGrid
+        <Grid
           featuredCovered={[robinCovered]}
           featuredOpen={[luffy, nami]}
           onRetry={vi.fn<() => void>()}
@@ -710,7 +743,7 @@ describe('CharacterGrid', () => {
     const user = userEvent.setup()
     const onRetry = vi.fn<() => void>()
     renderWithProviders(
-      <CharacterGrid
+      <Grid
         featuredCovered={[robinCovered]}
         featuredOpen={[luffy, nami]}
         onRetry={onRetry}

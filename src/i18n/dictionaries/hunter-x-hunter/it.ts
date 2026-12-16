@@ -97,14 +97,17 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'dialog.saga': 'Saga · {name}',
   'onboarding.arcs': 'Saghe',
   'characters.sectionFogged': 'Saga nella nebbia',
+  'characters.searchPlaceholder': 'Gon',
   'kind.arc': 'Saga',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Saghe',
   'arcs.pageTitle': 'Saghe | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'Le saghe di Hunter x Hunter nell’ordine della storia, ognuna nascosta fino all’episodio in cui comincia.',
-  'arcs.count': '{count} saghe',
-  'arcs.countOne': '1 saga',
+    'Le saghe di Hunter x Hunter in ordine, con i personaggi, i luoghi e le abilità Nen che compaiono per la prima volta in ognuna. Ogni saga è nascosta fino all’episodio o al capitolo in cui comincia.',
+  'arcs.count':
+    '{count} saghe, nell’ordine della storia. Ognuna si apre all’episodio o al capitolo in cui comincia.',
+  'arcs.countOne':
+    '1 saga. Si apre all’episodio o al capitolo in cui comincia.',
   'arc.foggedName': 'Una saga nella nebbia',
   'arc.foggedTitle': 'Una saga nella nebbia | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':
@@ -116,7 +119,10 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'arc.foggedDescription.book':
     'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le saghe',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Pagina della saga',
   'arc.notFoundTitle': 'Saga non trovata',
+  'arc.pageTitle': '{name} | Saghe | {series} | Zero Spoiler',
   'arc.notFoundBody':
     'A questo indirizzo non c’è nessuna saga. Le trovi tutte nella pagina Saghe.',
   'debut.also': 'Altre prime apparizioni di questa saga',
@@ -124,13 +130,14 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'places.arc': 'Saga',
   'places.saga': 'Saga',
   'chart.seeSaga': 'La tua saga',
+  'place.order': 'Luogo {index} di {total}',
   'characters.count':
     '{count} personaggi, nell’ordine in cui compaiono nell’anime. Quelli nella nebbia non compaiono nei risultati della ricerca.',
   'characters.featuredLede': 'I personaggi chiave della storia.',
   'character.chronicleLede':
     'Le sue vicende fino al tuo segnalibro, dalla più recente. Ogni parte inizia dall’episodio in cui avviene.',
   'credits.coverage':
-    'Nessuna voce di Hunter x Hunter ha ancora una verifica documentata delle fonti, quindi qui sotto non ne compare nessuna. I numeri di episodio e di capitolo sono confrontati con la Hunter x Hunter Wiki inglese, i nomi italiani con Wikipedia in italiano.',
+    'Per Hunter x Hunter non c’è ancora una verifica documentata delle fonti, quindi nessuno dei riferimenti qui sotto lo riguarda. I numeri di episodio e di capitolo sono confrontati con la Hunter x Hunter Wiki inglese, i nomi italiani con Wikipedia in italiano.',
   'credits.otherTerms':
     'I fatti e le citazioni presi da una fonte non autorizzano a copiarne testi, immagini o un’intera raccolta. I titoli ufficiali e il materiale di Hunter x Hunter non vengono offerti come contenuti di proprietà del progetto.',
   'credits.source.wiki-en':

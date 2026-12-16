@@ -1149,7 +1149,7 @@ export const KAKIN_PHASE_4_DRAWINGS = {
 } satisfies Drawings
 
 /** The Kakin records of phase 4 whose drawing changes in chapters 371–420 (#1156, #1158). */
-export const kakinPhaseFourRedrawn: Redrawings = {
+export const kakinPhase4Redrawn: Redrawings = {
   'lynch-fullbokko': [
     // The same head and shoulders (`LYNCH`), fallen to the floor, without
     // Body and Soul's lines: Bonolenov, whom her punch unmasked as a fake

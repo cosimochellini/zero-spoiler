@@ -644,7 +644,7 @@ export const KAKIN_PHASE_5_DRAWINGS = {
 } satisfies Drawings
 
 /** The phase 5 records whose drawing changes in Kakin's chapters (#1158). */
-export const kakinPhaseFiveRedrawn: Redrawings = {
+export const kakinPhase5Redrawn: Redrawings = {
   hinrigh: [
     // The handgun turned into a snake (`HINRIGH_BIOHAZARD`): Biohazard, first
     // shown when he fights the soldiers on Tier 3, chapter 390.

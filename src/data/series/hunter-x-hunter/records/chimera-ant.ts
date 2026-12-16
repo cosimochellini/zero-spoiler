@@ -4,12 +4,12 @@ import { CHIMERA_ANT_HUNTERS } from './chimera-ant-hunters'
 import { CHIMERA_ANT_NGL } from './chimera-ant-ngl'
 import { chimeraAntPhase1Chronicles } from './chimera-ant-phase-1.chronicle'
 import { chimeraAntPhase2Chronicles } from './chimera-ant-phase-2.chronicle'
+import { CHIMERA_ANT_PHASE_3 } from './chimera-ant-phase-3'
 import { chimeraAntPhase3Chronicles } from './chimera-ant-phase-3.chronicle'
+import { CHIMERA_ANT_PHASE_4 } from './chimera-ant-phase-4'
 import { chimeraAntPhase4Chronicles } from './chimera-ant-phase-4.chronicle'
+import { CHIMERA_ANT_PHASE_5 } from './chimera-ant-phase-5'
 import { chimeraAntPhase5Chronicles } from './chimera-ant-phase-5.chronicle'
-import { CHIMERA_ANT_PHASE_FIVE } from './chimera-ant-phase-five'
-import { CHIMERA_ANT_PHASE_FOUR } from './chimera-ant-phase-four'
-import { CHIMERA_ANT_PHASE_THREE } from './chimera-ant-phase-three'
 import { CHIMERA_ANT_PLACE_RECORDS } from './chimera-ant-places'
 import { CHIMERA_ANT_ROYALS } from './chimera-ant-royals'
 import { CHIMERA_ANT_SQUADS } from './chimera-ant-squads'
@@ -96,9 +96,9 @@ const surveyDossier: HunterSaga['dossiers'][string] = {
 export const chimeraAnt: HunterSaga = {
   name: { it: 'Formichimere', en: 'Chimera Ant' },
   dossiers: {
-    ...CHIMERA_ANT_PHASE_FIVE.dossiers,
-    ...CHIMERA_ANT_PHASE_FOUR.dossiers,
-    ...CHIMERA_ANT_PHASE_THREE.dossiers,
+    ...CHIMERA_ANT_PHASE_5.dossiers,
+    ...CHIMERA_ANT_PHASE_4.dossiers,
+    ...CHIMERA_ANT_PHASE_3.dossiers,
     ...CHIMERA_ANT_HUNTERS.dossiers,
     ...CHIMERA_ANT_NGL.dossiers,
     ...CHIMERA_ANT_ROYALS.dossiers,
@@ -123,6 +123,14 @@ export const chimeraAnt: HunterSaga = {
       ],
     },
     'neferpitou': {
+      // Rammot feels the Royal Guard's aura in chapter 197, before chapter
+      // 198 names Neferpitou: pinned at the gate. Its Water Divination leaf
+      // breaks apart and Peggy calls it a Specialist, chapter 198 and
+      // episode 84 (#2095).
+      nen: [{ episode: 84, chapter: 198, value: 'specialist' }],
+      // An aura with a face forms as Neferpitou decides to fix Kite's
+      // body, chapter 200 and episode 86.
+      ability: [{ episode: 86, chapter: 200, value: ['doctor-blythe'] }],
       chronicle: [
         ...chimeraAntPhase1Chronicles.neferpitou,
         ...chimeraAntPhase2Chronicles.neferpitou,
@@ -191,9 +199,9 @@ export const chimeraAnt: HunterSaga = {
     },
   },
   entries: [
-    ...CHIMERA_ANT_PHASE_FIVE.entries,
-    ...CHIMERA_ANT_PHASE_FOUR.entries,
-    ...CHIMERA_ANT_PHASE_THREE.entries,
+    ...CHIMERA_ANT_PHASE_5.entries,
+    ...CHIMERA_ANT_PHASE_4.entries,
+    ...CHIMERA_ANT_PHASE_3.entries,
     ...CHIMERA_ANT_HUNTERS.entries,
     ...CHIMERA_ANT_NGL.entries,
     ...CHIMERA_ANT_ROYALS.entries,

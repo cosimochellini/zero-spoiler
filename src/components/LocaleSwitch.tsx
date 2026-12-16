@@ -13,6 +13,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
@@ -152,8 +153,8 @@ const styles = stylex.create({
     transitionDuration: dur.micro,
     transitionProperty: 'color, border-color',
     transitionTimingFunction: ease.out,
-    minHeight: '44px',
-    minWidth: '44px',
+    minHeight: TAP.target,
+    minWidth: TAP.target,
   },
   code: {
     fontFamily: font.mono,

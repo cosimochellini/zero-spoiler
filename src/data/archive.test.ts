@@ -2,6 +2,7 @@ import { byNumber, byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
 import { vouches } from '~/data/chapterTable'
+import type { PowerBody } from '~/data/features'
 import { toldIn } from '~/data/reveal'
 import { archiveIn } from '~/data/source'
 import type {
@@ -288,6 +289,54 @@ function visitsOf(archive: SeriesArchive): PlaceVisits[] {
   })
 }
 
+/** A dated fact outside the timelines, with its sources and its records'. */
+interface OwnedSources {
+  label: string
+  sources: (Source | undefined)[]
+}
+
+/** A body's description versions, seats and holdings, with their sources. */
+function bodySources(body: PowerBody): OwnedSources[] {
+  return [
+    ...body.description.map((version) => ({
+      label: `${body.id} description @${String(version.episode)}`,
+      sources: [version.source, body.source],
+    })),
+    ...body.seats.flatMap(({ holders, title, told }) => [
+      {
+        label: `${body.id} ${title.en} told`,
+        sources: [told.source, body.source],
+      },
+      ...holders.map((holding) => ({
+        label: `${body.id} ${title.en} @${String(holding.episode)}`,
+        sources: [holding.source, told.source, body.source],
+      })),
+    ]),
+  ]
+}
+
+/** Every visit, fruit redrawing, description and holding, with its sources. */
+function ownedSources(archive: SeriesArchive): OwnedSources[] {
+  const { fruits, power } = archive.features
+  const redrawings = Object.entries(fruits?.fruitRedrawn ?? {})
+
+  return [
+    ...visitsOf(archive).flatMap(({ place, visits }) =>
+      visits.map((visit) => ({
+        label: `${place.id} visit @${String(visit.episode)}`,
+        sources: [visit.source, place.source],
+      })),
+    ),
+    ...redrawings.flatMap(([id, entries]) =>
+      entries.map((entry) => ({
+        label: `${id} redrawing @${String(entry.episode)}`,
+        sources: [entry.source, fruits?.getFruit(id)?.source],
+      })),
+    ),
+    ...(power?.bodies ?? []).flatMap((body) => bodySources(body)),
+  ]
+}
+
 describe.each(LOADED_SERIES)(
   'the dated facts of $slug',
   ({ archive, slug }) => {
@@ -314,6 +363,11 @@ describe.each(LOADED_SERIES)(
       (c) => archive.dossierOf(c)?.status,
     )
     const NEN = casesOf(archive, 'nen', (c) => archive.dossierOf(c)?.nen)
+    const ABILITIES = casesOf(
+      archive,
+      'ability',
+      (c) => archive.dossierOf(c)?.ability,
+    )
     const ROLES = casesOf(archive, 'role', (c) => {
       const role = archive.dossierOf(c)?.role
 
@@ -487,6 +541,24 @@ describe.each(LOADED_SERIES)(
       }
     })
 
+    it('opens a Nen row or an ability link no earlier than its record', () => {
+      // A character shown using Nen before the story names them takes the
+      // row at their own threshold (#2094): an entry below it would never
+      // show, so a pin there would hold nothing. A user's ability link is
+      // read the same way (it opens at the later of the two).
+      for (const cases of [NEN, ABILITIES]) {
+        for (const { character, label, timeline } of cases) {
+          const early = timeline.filter(
+            ({ chapter = Infinity, episode }) =>
+              episode < character.revealedAtEpisode
+              || chapter < character.revealedAtChapter,
+          )
+
+          expect(early, label).toStrictEqual([])
+        }
+      }
+    })
+
     it('allows only confirmed reincarnations after death', () => {
       // Reina, Kurt and Kite return as Chimera Ants. Each retains the earlier death
       // and starts a new life only when the story identifies the reincarnation.
@@ -621,6 +693,22 @@ describe.each(LOADED_SERIES)(
           && owner.source !== undefined
           && entry.source !== owner.source,
       ).map(({ label }) => label)
+
+      expect(crossed).toStrictEqual([])
+    })
+
+    it('tells no other dated fact by a source its record does not', () => {
+      // A visit, a fruit's redrawing, a body's description and a seat's
+      // holding open at the later of their own gate and their records', so
+      // their sources may only agree (`withFeatures` throws otherwise); a
+      // seat told by one source sits in a body told by both or by the same.
+      const crossed = ownedSources(archive)
+        .filter(({ sources }) => {
+          const told = new Set(sources.filter(Boolean))
+
+          return told.size > 1
+        })
+        .map(({ label }) => label)
 
       expect(crossed).toStrictEqual([])
     })

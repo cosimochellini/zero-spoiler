@@ -44620,7 +44620,8 @@ export const season1Relationships = {
     },
     // Stage 5 (#1860), the show's alone: sent to Braavos with Mace
     // ("Sons of the Harpy", 44) and killed there ("Mother's Mercy", 50),
-    // ordered at 344 as his steps are. His last cards stay.
+    // ordered at 344 as his steps are. His last cards stay. #1987: no
+    // Dance chapter tells either; the books keep him in King's Landing.
     {
       episode: 44,
       chapter: 344,
@@ -46507,7 +46508,8 @@ export const season1Relationships = {
       ],
     },
     // Stage 5, the books (#1865): Rorge dies in Brienne VII (263) and Biter
-    // in Brienne VIII (268).
+    // in Brienne VIII (268). Episode 58, "No One", lists Brienne VIII and
+    // orders both; the show's Jaqen has no card for either (#1987).
     {
       episode: 58,
       chapter: 263,

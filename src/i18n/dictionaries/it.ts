@@ -88,6 +88,8 @@ export const itDictionary: Dictionary = {
 
   'visitor.record':
     'Vedi {name} com’era alla prima apparizione ({at}). Il resto rimane nella nebbia.',
+  'visitor.arc':
+    'Vedi {name} com’era alla prima apparizione ({at}). Quello che vi compare per la prima volta è visibile fino all’episodio {episode} e al capitolo {chapter}. Il resto rimane nella nebbia.',
   'visitor.list':
     'Senza segnalibro è visibile solo l’inizio della storia. Il resto rimane nella nebbia.',
   'visitor.listEmpty':
@@ -341,7 +343,6 @@ export const itDictionary: Dictionary = {
 
   'places.title': 'Luoghi',
   'places.pageTitle': 'Luoghi | {series} | Zero Spoiler',
-  'places.stage': 'Tappa {index} di {total}',
   'places.foggedName': 'Un luogo nella nebbia',
   'places.foggedDescription.episode':
     'Un luogo di {series} che compare per la prima volta nell’episodio {threshold}. Imposta il segnalibro per leggerne la voce.',
@@ -396,7 +397,8 @@ export const itDictionary: Dictionary = {
   'arc.opensAt.chapter': 'Comincia nel capitolo {threshold}',
   'arc.opensAt.book': 'Comincia nel libro {book}, capitolo {chapter}',
   'arc.debuts': 'Prime apparizioni',
-  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
+  'arc.stories': 'Storie',
+  'arc.story': 'Storia',
   'arc.span.episode': 'Episodi',
   'arc.span.season': 'Episodi',
   'arc.span.chapter': 'Capitoli',

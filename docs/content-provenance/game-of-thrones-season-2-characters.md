@@ -296,11 +296,11 @@ azure, as her accent is not red.
   Seaworth (Stannis's squire in Davos I; the show has no Devan), Allard and Dale
   Seaworth (Davos I and III; the show folds Davos's sons into Matthos), Bryen
   Farring, Randyll Tarly (one line in Catelyn II and counsel in Catelyn III–IV;
-  the show has him from season 6), Mathis Rowan, Colen of Greenpools, Emmon Cuy
-  (killed in "The Ghost of Harrenhal"; Rainbow Guard in Catelyn IV), Parmen
-  Crane, Bryce Caron, Jon and Tanton Fossoway, Guyard Morrigen, Ronnet
-  Connington, Eldon Estermont, Arwyn Oakheart, Mark Mullendore, Josua and Elyas
-  Willum, Steffon Varner.
+  the show has him from season 6; filed at 56 / 96 by #1961), Mathis Rowan,
+  Colen of Greenpools, Emmon Cuy (killed in "The Ghost of Harrenhal"; Rainbow
+  Guard in Catelyn IV), Parmen Crane, Bryce Caron, Jon and Tanton Fossoway,
+  Guyard Morrigen, Ronnet Connington, Eldon Estermont, Arwyn Oakheart, Mark
+  Mullendore, Josua and Elyas Willum, Steffon Varner.
 - **Background lords on Dragonstone:** Ardrian Celtigar, Monford Velaryon, Duram
   Bar Emmon, Guncer Sunglass.
 - **Catelyn's escort:** Perwyn Frey, Lucas Blackwood, Robin Flint, Shadd.

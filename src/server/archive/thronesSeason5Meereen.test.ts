@@ -4,10 +4,10 @@ import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus, Stroke } from '~/lib/view/records'
-import { sidesOf } from '~/test/gates'
+import { sidesOf, slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
@@ -18,8 +18,6 @@ if (series === undefined) {
   throw new Error('Season 5 tests require Game of Thrones')
 }
 const { archive } = series
-
-type Unit = 'chapter' | 'episode'
 
 /** Text in both locales. */
 interface Text {
@@ -145,17 +143,6 @@ const UNITS: Unit[] = ['episode', 'chapter']
 /** The fifth stage's last episode and chapter (#1834). */
 const EDGE = { episode: 50, chapter: 271 }
 
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
-
 /** The other medium. */
 function otherOf(unit: Unit): Unit {
   return unit === 'episode' ? 'chapter' : 'episode'
@@ -204,11 +191,6 @@ const GATES = byUnit(RECORDS).flatMap((record) =>
 
 const byText = (a: string, b: string): number => a.localeCompare(b)
 
-function opened(id: string, view: Reader): boolean {
-  const page = characterPage(id, view)
-  return page !== undefined && 'detail' in page && page.detail.slot.open
-}
-
 function character(id: string): Entity {
   const record = archive.getCharacter(id)
   if (record === undefined) {
@@ -248,14 +230,14 @@ describe('the fifth season’s Meereen cast', () => {
   it.each(GATES)(
     'opens $id at its named scene by $unit in $locale',
     ({ id, gate, locale, unit }) => {
-      expect(opened(id, reader(unit, gate, locale))).toBe(true)
+      expect(slotOpen(id, reader(unit, gate, locale))).toBe(true)
     },
   )
 
   it.each(GATES)(
     'keeps $id closed one $unit before it in $locale',
     ({ id, gate, locale, unit }) => {
-      expect(opened(id, reader(unit, gate - 1, locale))).toBe(false)
+      expect(slotOpen(id, reader(unit, gate - 1, locale))).toBe(false)
     },
   )
 
@@ -384,10 +366,13 @@ describe('the stage’s edge', () => {
     (locale) => {
       // His book gate is A Dance with Dragons' Daenerys I (274).
       expect(
-        opened('hizdahr-zo-loraq', reader('chapter', EDGE.chapter, locale)),
+        slotOpen('hizdahr-zo-loraq', reader('chapter', EDGE.chapter, locale)),
       ).toBe(false)
       expect(
-        opened('hizdahr-zo-loraq', reader('chapter', EDGE.chapter + 1, locale)),
+        slotOpen(
+          'hizdahr-zo-loraq',
+          reader('chapter', EDGE.chapter + 1, locale),
+        ),
       ).toBe(false)
     },
   )
@@ -396,10 +381,13 @@ describe('the stage’s edge', () => {
     'opens Hizdahr for a reader of the show at 50 and 51, in %s',
     (locale) => {
       expect(
-        opened('hizdahr-zo-loraq', reader('episode', EDGE.episode, locale)),
+        slotOpen('hizdahr-zo-loraq', reader('episode', EDGE.episode, locale)),
       ).toBe(true)
       expect(
-        opened('hizdahr-zo-loraq', reader('episode', EDGE.episode + 1, locale)),
+        slotOpen(
+          'hizdahr-zo-loraq',
+          reader('episode', EDGE.episode + 1, locale),
+        ),
       ).toBe(true)
     },
   )
@@ -441,25 +429,44 @@ describe('the stage’s edge', () => {
   )
 
   it.each(LOCALES)(
-    'shows a reader of the show at 50 and 51 Daenerys flown from Meereen, in %s',
+    'shows a reader of the show at 50 Daenerys flown from Meereen, and at 51 her next role, in %s',
     (locale) => {
-      for (const count of [EDGE.episode, EDGE.episode + 1]) {
-        expect(
-          shows(
-            { id: 'daenerys-targaryen', unit: 'episode', count, locale },
-            locale === 'en' ?
-              'Queen of Meereen, flown out of the city on Drogon’s back'
-            : 'Regina di Meereen, volata via dalla città in groppa a Drogon',
-          ),
-        ).toBe(true)
-        expect(
-          archive.latestOf(
-            reader('episode', count, locale),
-            character('hizdahr-zo-loraq'),
-            'status',
-          ),
-        ).toBe('deceased')
-      }
+      const flown =
+        locale === 'en' ?
+          'Queen of Meereen, flown out of the city on Drogon’s back'
+        : 'Regina di Meereen, volata via dalla città in groppa a Drogon'
+      const at = (count: number) =>
+        ({ id: 'daenerys-targaryen', unit: 'episode', count, locale }) as const
+
+      expect(shows(at(EDGE.episode), flown)).toBe(true)
+      // The sixth stage's role (#1955) takes its place.
+      expect(shows(at(EDGE.episode + 1), flown)).toBe(false)
+      expect(
+        shows(
+          at(EDGE.episode + 1),
+          locale === 'en' ?
+            'Queen of Meereen, captive of Khal Moro'
+          : 'Regina di Meereen, prigioniera di khal Moro',
+        ),
+      ).toBe(true)
+    },
+  )
+
+  it.each(
+    LOCALES.flatMap((locale) => [
+      { locale, count: EDGE.episode },
+      { locale, count: EDGE.episode + 1 },
+    ]),
+  )(
+    'shows a reader of the show at $count Hizdahr dead, in $locale',
+    ({ locale, count }) => {
+      expect(
+        archive.latestOf(
+          reader('episode', count, locale),
+          character('hizdahr-zo-loraq'),
+          'status',
+        ),
+      ).toBe('deceased')
     },
   )
 })

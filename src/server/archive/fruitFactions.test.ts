@@ -47,7 +47,7 @@ function openEatersOf(at: Reveal, fruit: Entity): Entity[] {
  * reached, read straight off the dossier: `[null]` with none reached. An
  * entry opens at the later of its own pin and its eater's; one with no
  * chapter at the chapter its episode reaches. Stated here, not read through
- * the engine's `gateOf`, so the two check each other.
+ * the engine's `datedOf`, so the two check each other.
  */
 function reachedFactions(at: Reveal, eater: Entity): (Faction | null)[] {
   const entry = (CHARACTER_DOSSIERS[eater.id]?.affiliation ?? []).findLast(

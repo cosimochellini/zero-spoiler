@@ -1,5 +1,5 @@
+import { arcTableOf } from '~/data/arcs'
 import type { ReaderArchive } from '~/data/features'
-import { orderByMode } from '~/data/order'
 import { toldIn } from '~/data/reveal'
 import type { LocalizedText } from '~/data/types'
 import type { SagaRow, SagaTable } from '~/lib/progress/sagaLabel'
@@ -61,9 +61,7 @@ function tableFor(r: Reader): NonNullable<ReturnType<typeof cached.get>> {
  * unit in the dialog is never shown an arc that unit does not have.
  */
 function rowsIn(mode: 'chapter' | 'episode', r: Reader): SagaRow[] {
-  const told = r.archive.arcs.filter((arc) => toldIn(arc, mode))
-
-  return orderByMode(told, mode).map((arc) => ({
+  return arcTableOf(r.archive).route[mode].map((arc) => ({
     from: thresholdIn(arc, mode),
     name: arc.name[r.locale],
   }))

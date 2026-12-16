@@ -91,7 +91,7 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 105,
       name: { it: 'Lovon', en: 'Laboon' },
       summary: {
-        it: 'Una balena grande come un’isola che aspetta davanti alla Montagna Inversa, con la fronte piena di cicatrici perché la sbatte contro la scogliera.',
+        it: 'Una balena grande come un’isola che aspetta davanti alla Reverse Mountain, con la fronte piena di cicatrici perché la sbatte contro la scogliera.',
         en: 'A whale the size of an island waiting at Reverse Mountain, his forehead scarred from beating it against the cliff.',
       },
       visual: { art: 'laboon', tint: 'ivory' },
@@ -103,10 +103,24 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 105,
       name: { it: 'Crocus', en: 'Crocus' },
       summary: {
-        it: 'Il guardiano del faro di Capo Gemello, un vecchio con la camicia a fiori che vive dentro la balena di cui si prende cura.',
+        it: 'Il guardiano del faro dei Promontori Gemelli, un vecchio con la camicia a fiori che vive dentro la balena di cui si prende cura.',
         en: 'The keeper of the Twin Cape lighthouse, an old man in a flowered shirt who lives inside the whale he looks after.',
       },
       visual: { art: 'crocus', tint: 'teal' },
+    },
+    {
+      id: 'twin-cape',
+      kind: 'place',
+      revealedAtEpisode: 62,
+      revealedAtChapter: 105,
+      // Gated with Crocus, whose summary names his lighthouse: he introduces
+      // himself as its keeper in chapter 103, so 105 is the safe later pin.
+      name: { it: 'Promontori Gemelli', en: 'Twin Cape' },
+      summary: {
+        it: 'I due fari ai piedi della Reverse Mountain, uno per lato del canale da cui le navi scendono nella Rotta Maggiore. Un vecchio ne custodisce uno, e lì una balena aspetta da cinquant’anni.',
+        en: 'The two lighthouses at the foot of Reverse Mountain, one on each side of the channel that brings ships down into the Grand Line. An old man keeps one of them, and a whale has waited there for fifty years.',
+      },
+      visual: { art: 'twin-cape', tint: 'teal' },
     },
     {
       id: 'mr-9',
@@ -739,11 +753,11 @@ export const alabasta: OnePieceSaga = {
     'laboon': {
       relationships: alabastaRelationships.laboon,
       role: {
-        it: 'Balena della Montagna Inversa',
+        it: 'Balena della Reverse Mountain',
         en: 'Whale of Reverse Mountain',
       },
       log: {
-        it: 'Da cinquant’anni resta ferma davanti alla Montagna Inversa e sbatte la testa contro la scogliera, lanciando un richiamo a cui nessuno risponde. È grande quanto un’isola e ha la fronte coperta di cicatrici che non si chiudono. Il vecchio che vive dentro di lei dice che aspetta una ciurma partita per la Rotta Maggiore e mai tornata.',
+        it: 'Da cinquant’anni resta ferma davanti alla Reverse Mountain e sbatte la testa contro la scogliera, lanciando un richiamo a cui nessuno risponde. È grande quanto un’isola e ha la fronte coperta di cicatrici che non si chiudono. Il vecchio che vive dentro di lei dice che aspetta una ciurma partita per la Rotta Maggiore e mai tornata.',
         en: 'For fifty years he has held station in front of Reverse Mountain, beating his head against the cliff and calling out to nobody who answers. He is the size of an island and his forehead is covered in scars that never close. The old man who lives inside him says he is waiting for a crew that sailed the Grand Line and never came back.',
       },
       status: [{ episode: 62, value: 'alive' }],
@@ -751,7 +765,7 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 62,
           value: {
-            it: 'Nessuna: aspetta una ciurma alla Montagna Inversa',
+            it: 'Nessuna: aspetta una ciurma alla Reverse Mountain',
             en: 'None: waits at Reverse Mountain for a crew',
           },
         },
@@ -770,18 +784,19 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 62,
           value: {
-            it: 'Guardiano del faro di Capo Gemello',
+            it: 'Guardiano del faro dei Promontori Gemelli',
             en: 'Keeper of the Twin Cape lighthouse',
           },
         },
         {
           episode: 400,
           value: {
-            it: 'Guardiano del faro di Capo Gemello; un tempo medico di bordo dei Pirati di Roger',
+            it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
             en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
           },
         },
       ],
+      chronicle: alabastaChronicles.crocus,
     },
     'mr-9': {
       relationships: alabastaRelationships['mr-9'],
@@ -854,6 +869,7 @@ export const alabasta: OnePieceSaga = {
         },
       ],
       origin: [{ episode: 67, value: ALABASTA }],
+      chronicle: alabastaChronicles.igaram,
     },
     'miss-monday': {
       relationships: alabastaRelationships['miss-monday'],

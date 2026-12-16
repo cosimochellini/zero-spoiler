@@ -136,5 +136,119 @@ export const NEN_ABILITIES: FiledAbilities = {
       en: 'A bullet fired from a revolver can carry a memory. The person it hits receives that memory.',
       it: 'Un proiettile sparato da una rivoltella può trasportare un ricordo. Chi viene colpito riceve quel ricordo.',
     }),
+    // Greed Island (#2094): each opens where the story first shows it, and
+    // none is typed by then. Rock's type is told one chapter after it opens,
+    // Paper's after its first try fails.
+    ability(['scissor-hands', 'Scissor Hands'], [63, 137, 'vermilion'], {
+      en: 'The user cuts a lock of someone’s hair with his scissors and eats it. It tells him about that person’s body and strength.',
+      it: 'Chi usa l’abilità taglia con le forbici una ciocca di capelli e la mangia. Così scopre il corpo e la forza della persona a cui appartiene.',
+    }),
+    ability(['little-flower', 'Little Flower'], [64, 142, 'vermilion'], {
+      en: 'A hand closes on its target, and a blast bursts from the palm. A player who attacks from behind is caught by it in the face.',
+      it: 'Una mano afferra il bersaglio e dal palmo parte un’esplosione. Un giocatore che attacca alle spalle ne viene colpito in pieno volto.',
+    }),
+    ability(['countdown-bomb', 'Countdown'], [64, 143, 'vermilion'], {
+      en: 'Touching a target while saying a keyword plants a bomb on them. Once the user has explained the rules, the bombs appear on their bodies and their counters start to fall.',
+      it: 'Toccando un bersaglio mentre pronuncia una parola chiave, chi usa l’abilità gli piazza addosso una bomba. Spiegate le regole, le bombe compaiono sui corpi e i loro contatori iniziano a scendere.',
+    }),
+    {
+      ...ability(['rock', 'Rock'], [65, 145, 'vermilion'], {
+        en: 'Aura gathers in a clenched fist during a short chant. The punch that follows shatters a boulder.',
+        it: 'Durante una breve cantilena l’aura si raccoglie nel pugno chiuso. Il colpo che segue frantuma un masso.',
+      }),
+      name: { en: 'Rock', it: 'Sasso' },
+      commonWord: true,
+    },
+    {
+      ...ability(['paper', 'Paper'], [65, 145, 'vermilion'], {
+        en: 'The same chant ends with an open palm meant to launch aura. On the first try, nothing comes out.',
+        it: 'La stessa cantilena termina con il palmo aperto, che dovrebbe lanciare l’aura. Al primo tentativo non succede nulla.',
+      }),
+      name: { en: 'Paper', it: 'Carta' },
+    },
+    ability(['fourteen-devils', '14 Devils'], [69, 161, 'vermilion'], {
+      en: 'Figures made of aura take the court as a dodgeball team. One of them acts as the referee.',
+      it: 'Figure fatte di aura scendono in campo come squadra di palla avvelenata. Una di loro fa da arbitro.',
+    }),
+    ability(
+      ['magical-esthetician', 'Magical Esthetician'],
+      [72, 171, 'vermilion'],
+      {
+        en: 'A masseuse formed of aura, called Cookie, relieves fatigue with her massages and a lotion made of aura.',
+        it: 'Una massaggiatrice fatta di aura, Cookie, allevia la fatica con i suoi massaggi e con una lozione fatta di aura.',
+      },
+    ),
+    // Chimera Ant, chapters 186–222 (#2095): each opens where the story
+    // first shows it, and none is typed by then. Hide and Seek, Deep Purple
+    // and Doctor Blythe are named only in later chapters, so their
+    // summaries tell what the first scene shows.
+    {
+      // The 2011 anime shows it in Kite's first scene, episode 76, which
+      // adapts chapter 186; the manga waits until chapter 193.
+      ...ability(['crazy-slots', 'Crazy Slots'], [76, 193, 'teal'], {
+        en: 'A weapon made of aura appears in the user’s hands, with a clown’s face at one end. This time it is a gun.',
+        it: 'Nelle mani di chi usa l’abilità compare un’arma fatta di aura, con la faccia di un clown a un’estremità. Questa volta è un’arma da fuoco.',
+      }),
+      unanchored: true,
+    },
+    ability(['red-arrow', 'Red Arrow'], [79, 190, 'teal'], {
+      en: 'The user shoots an arrow made of aura from a sling of aura stretched between two fingers. It strikes an Ant in the head and kills it.',
+      it: 'Chi usa l’abilità scocca una freccia fatta di aura da una fionda d’aura tesa fra due dita. La freccia colpisce una formichimera alla testa e la uccide.',
+    }),
+    ability(['orange-arrow', 'Orange Arrow'], [80, 190, 'teal'], {
+      en: 'The fastest of the user’s arrows of aura. An Ant that can see aura catches it in flight.',
+      it: 'La più veloce delle frecce d’aura di chi la scocca. Una formichimera che vede l’aura la afferra al volo.',
+    }),
+    ability(['thunderbolt', 'Thunderbolt'], [81, 191, 'teal'], {
+      en: 'From a leap, the user brings a bolt of electricity down on his opponent. It leaves the opponent unable to move for a moment.',
+      it: 'Dall’alto di un salto, chi usa l’abilità scarica un fulmine sull’avversario, che per un istante resta paralizzato.',
+    }),
+    {
+      ...ability(['scissors', 'Scissors'], [82, 193, 'teal'], {
+        en: 'A chant ends with two fingers held out, and aura forms a blade along them. The blade cuts an Ant in two.',
+        it: 'Una cantilena termina con due dita tese, lungo le quali l’aura forma una lama. La lama taglia in due una formichimera.',
+      }),
+      name: { en: 'Scissors', it: 'Forbici' },
+      commonWord: true,
+    },
+    ability(['silent-waltz', 'Silent Waltz'], [83, 196, 'teal'], {
+      en: 'The user swings a huge scythe made of aura in a full circle. Everything around him is cut in two, Ants and trees alike.',
+      it: 'Chi usa l’abilità fa compiere un giro completo a un’enorme falce fatta di aura. Tutto ciò che ha intorno viene tagliato in due, formichimere e alberi.',
+    }),
+    ability(['doctor-blythe', 'Doctor Blythe'], [86, 200, 'teal'], {
+      en: 'An ominous aura with a face at its centre takes shape in front of the user, who means to repair a body with it.',
+      it: 'Davanti a chi usa l’abilità prende forma un’aura minacciosa con un volto al centro. Chi la evoca intende riparare un corpo.',
+    }),
+    ability(['piano-massage', 'Piano Massage'], [86, 201, 'teal'], {
+      en: 'Cookie, the masseuse made of aura, massages someone asleep. Half an hour of it gives eight hours’ rest.',
+      it: 'Cookie, la massaggiatrice fatta di aura, massaggia chi dorme. Mezz’ora di massaggio dà il riposo di otto ore.',
+    }),
+    ability(['hide-and-seek', 'Hide and Seek'], [86, 202, 'teal'], {
+      en: 'The user opens a portal in the ground and pulls a large wrapped object out of it.',
+      it: 'Chi usa l’abilità apre un portale nel terreno e ne estrae un grosso oggetto avvolto in un telo.',
+    }),
+    ability(['deep-purple', 'Deep Purple'], [86, 202, 'teal'], {
+      en: 'Smoke blown from a huge pipe takes the shape of dozens of rabbits, which set off towards the enemy.',
+      it: 'Il fumo soffiato da un’enorme pipa prende la forma di decine di conigli, che partono verso il nemico.',
+    }),
+    ability(['hakoware', 'Hakoware'], [90, 210, 'teal'], {
+      en: 'After a punch, a small winged creature clings to the target, with a number on its forehead that keeps rising. The punch does no harm: it lends the target aura, with interest every ten seconds.',
+      it: 'Dopo un pugno, al bersaglio si aggrappa una piccola creatura alata con sulla fronte un numero che continua a salire. Il colpo non fa male: presta aura al bersaglio, con un interesse ogni dieci secondi.',
+    }),
+    ability(['hotel-rafflesia', 'Hotel Rafflesia'], [90, 212, 'teal'], {
+      en: 'After a blow from the user, part of the target’s face is gone, as if swallowed by a dark hole.',
+      it: 'Dopo un colpo di chi usa l’abilità, una parte del volto del bersaglio sparisce, come inghiottita da un buco scuro.',
+    }),
+    // Election (#2096): both open where the story first shows them (#924),
+    // and neither is typed by then. Needle People is named there too; Rider's
+    // High is named at episode 143 / chapter 329.
+    ability(['needle-people', 'Needle People'], [142, 328, 'magenta'], {
+      en: 'Needles charged with aura turn ordinary people into soldiers. Each person struck obeys the user’s orders until they die.',
+      it: 'Aghi carichi di aura trasformano persone comuni in soldati. Chi viene colpito obbedisce agli ordini di chi usa l’abilità fino alla morte.',
+    }),
+    ability(['riders-high', 'Rider’s High'], [142, 328, 'magenta'], {
+      en: 'The user turns into a motorbike. The riders fuel it with their own aura.',
+      it: 'Chi usa l’abilità si trasforma in una motocicletta. Chi la guida la alimenta con la propria aura.',
+    }),
   ],
 }

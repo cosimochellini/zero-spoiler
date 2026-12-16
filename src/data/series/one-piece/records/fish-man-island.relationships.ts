@@ -567,6 +567,14 @@ const links = {
       it: 'Aladin sostiene la decisione di Jinbe di lasciare Big Mom e unirsi alla ciurma di Rufy.',
     },
   },
+  aladinePralineWife: {
+    character: 'praline',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'Aladine is married to Praline, one of Big Mom’s daughters, who would choose him over her mother.',
+      it: 'Aladin è sposato con Praline, una delle figlie di Big Mom, che tra lui e la madre sceglierebbe lui.',
+    },
+  },
   aladineWadatsumiCrewmate: {
     character: 'wadatsumi',
     type: { en: 'Crewmate', it: 'Compagno di ciurma' },
@@ -696,14 +704,10 @@ const links = {
   },
 } satisfies Record<string, Relationship>
 
-/** All 30 debut characters have supported links; no whole-character omissions. */
-export const fishManIslandRelationshipOmissions: Record<string, string> = {}
-
 /**
  * Original IT/EN wording. Revisions and gate pages are pinned in provenance.
  * Gates are delayed behind both archived endpoints, including Big Mom,
  * Mjosgard, Koala and the named officers. This also covers reordered scenes.
- * Praline has no archived character record, so Aladine's marriage is omitted.
  * Wadatsumi's cover-story reconciliation is chapter-only; the anime waits
  * for his appearance with Jinbe in Totto Land.
  */
@@ -1924,6 +1928,7 @@ export const fishManIslandRelationships = {
         links.aladineFisherTigerCaptainHeTriesToSave,
         links.aladineJinbeCaptainHeSupports,
         links.aladineWadatsumiCrewmate,
+        links.aladinePralineWife,
       ],
     },
     {
@@ -1933,6 +1938,7 @@ export const fishManIslandRelationships = {
         links.aladineFisherTigerCaptainHeTriesToSave,
         links.aladineJinbeCaptainHeSupports,
         links.aladineWadatsumiCrewmate,
+        links.aladinePralineWife,
         {
           character: 'monkey-d-luffy',
           type: {

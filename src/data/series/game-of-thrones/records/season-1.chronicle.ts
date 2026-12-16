@@ -1,6 +1,6 @@
 import type { Story, Timeline } from '~/data/types'
 
-import { inBooks, inBoth, onScreen } from './chronicle'
+import { inBooks, inBoth, onScreen } from './media'
 
 /**
  * Season 1 and *A Game of Thrones*: the stories of the Essos cast (#1360),
@@ -2332,8 +2332,8 @@ export const season1Chronicles = {
       [4, 27],
       { it: 'Un codardo dichiarato', en: 'A self-confessed coward' },
       {
-        it: 'Samwell Tarly arriva a Castello Nero per unirsi ai Guardiani della notte: è grasso, molle e non sa combattere. È il figlio di lord Randyll Tarly. Nel cortile ser [[alliser-thorne|Alliser Thorne]] lo deride e gli aizza contro le altre reclute, finché [[jon-snow|Jon Snow]] non si mette in mezzo. Sam si dichiara apertamente un codardo. Più tardi Sam racconta a Jon che suo padre non voleva Sam come erede, e gli ha dato una scelta: prendere il nero o morire in un incidente di caccia. Jon convince le altre reclute ad andarci piano con Sam negli addestramenti. Solo [[rast|Rast]] rifiuta, finché Jon non va da lui di notte e lo spaventa con il suo meta-lupo, [[ghost-direwolf|Spettro]]. Da allora nessuno se la prende più con Sam nel cortile, e lui e Jon diventano amici.',
-        en: 'Samwell Tarly arrives at Castle Black to join the Night’s Watch, fat, soft and unable to fight. He is the son of Lord Randyll Tarly. In the yard Ser [[alliser-thorne|Alliser Thorne]] mocks him and sets the other recruits on him, until [[jon-snow|Jon Snow]] stands in their way. Sam openly calls himself a coward. Later he tells Jon that his father did not want him as his heir, and gave him a choice: take the black, or die in a hunting accident. Jon persuades the other recruits to go easy on Sam in training. Only [[rast|Rast]] refuses, until Jon goes to him at night and frightens him with his direwolf, [[ghost-direwolf|Ghost]]. From then on no one goes after Sam in the yard, and he and Jon become friends.',
+        it: 'Samwell Tarly arriva a Castello Nero per unirsi ai Guardiani della notte: è grasso, molle e non sa combattere. È il figlio di un lord. Nel cortile ser [[alliser-thorne|Alliser Thorne]] lo deride e gli aizza contro le altre reclute, finché [[jon-snow|Jon Snow]] non si mette in mezzo. Sam si dichiara apertamente un codardo. Più tardi Sam racconta a Jon che suo padre non voleva Sam come erede, e gli ha dato una scelta: prendere il nero o morire in un incidente di caccia. Jon convince le altre reclute ad andarci piano con Sam negli addestramenti. Solo [[rast|Rast]] rifiuta, finché Jon non va da lui di notte e lo spaventa con il suo meta-lupo, [[ghost-direwolf|Spettro]]. Da allora nessuno se la prende più con Sam nel cortile, e lui e Jon diventano amici.',
+        en: 'Samwell Tarly arrives at Castle Black to join the Night’s Watch, fat, soft and unable to fight. He is a lord’s son. In the yard Ser [[alliser-thorne|Alliser Thorne]] mocks him and sets the other recruits on him, until [[jon-snow|Jon Snow]] stands in their way. Sam openly calls himself a coward. Later he tells Jon that his father did not want him as his heir, and gave him a choice: take the black, or die in a hunting accident. Jon persuades the other recruits to go easy on Sam in training. Only [[rast|Rast]] refuses, until Jon goes to him at night and frightens him with his direwolf, [[ghost-direwolf|Ghost]]. From then on no one goes after Sam in the yard, and he and Jon become friends.',
       },
     ),
     inBoth(

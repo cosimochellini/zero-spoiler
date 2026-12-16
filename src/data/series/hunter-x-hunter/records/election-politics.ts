@@ -514,6 +514,11 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       epithet: [
         { episode: 137, chapter: 321, value: { it: 'Serpente', en: 'Snake' } },
       ],
+      // Her arm turns into a snake as she threatens Pariston, episode 137
+      // (her wiki page puts it in chapter 319, before chapter 321 names her):
+      // pinned at her gate. Her Nen stops Kanzai in episode 138 / chapter 321
+      // (#2096).
+      nen: [{ episode: 137, chapter: 321, value: 'unknown' }],
       relationships: [
         {
           episode: 138,

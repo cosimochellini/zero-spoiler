@@ -626,6 +626,25 @@ const ARLONG_PARK_SHORE: Stroke[] = [
   ...SEA.slice(1),
 ]
 
+/**
+ * Loguetown's square seen from the quay: a house either side, the scaffold's
+ * base, the quay's edge and the sea, standing or under the wreck.
+ */
+const LOGUETOWN_SQUARE: Stroke[] = [
+  { d: `${house(2, 24, 112, 98)} ${house(134, 24, 116, 102)}`, role: 'soft' },
+  { d: 'M44 150 V144 H112 V150' },
+  { d: 'M-4 150 H164', role: 'ambient' },
+  ...SEA,
+]
+
+/** The scaffold's deck in 3/4, its rail round it: where Roger died. */
+const LOGUETOWN_DECK: Stroke[] = [
+  {
+    d: 'M56 64 H98 L110 56 H68 Z M56 64 V58 M98 64 V58 M110 56 V50 M56 58 H98 L110 50 M68 56 V50 H110',
+    role: 'accent',
+  },
+]
+
 export const eastBlueArt = {
   // Luffy's dinghy setting out, seen in 3/4 from off the bow: the near and far
   // gunwales with the inside of the far side and a thwart, a plank along the
@@ -2140,10 +2159,55 @@ export const eastBlueArt = {
     { d: 'M22 146 V112 M22 114 h14 v26 h-14', role: 'soft' },
     ...SEA,
   ],
+  // The scaffold close, from the quay: its legs and cross-bracing, the far
+  // face hatched, and the deck with its rail on top, in the accent, between
+  // a house on either side of the square. Luffy goes to see it in episode 48
+  // (ch. 96); Roger died on it.
+  'loguetown': [
+    { d: 'M54 144 L62 64 M98 144 L92 64 M110 138 L104 58' },
+    {
+      d: 'M56.6 117 L94.4 91 M96 117 L59.2 91 M59.2 91 L92.6 64 M94.4 91 L62 64 M56.6 117 H96 M59.2 91 H94.4',
+      role: 'soft',
+    },
+    {
+      d: 'M100 132 l8 -6 M99 114 l7 -6 M97 96 l7 -6 M96 78 l7 -6',
+      role: 'ambient',
+    },
+    ...LOGUETOWN_DECK,
+    ...LOGUETOWN_SQUARE,
+  ],
+  // Mandarin trees at the edge of the village, their round crowns hatched on
+  // the far side and the fruit in the accent, and the small house behind
+  // them where Nami grew up (32, ch. 71).
+  'cocoyasi-village': [
+    { d: 'M0 150 H160', role: 'ambient' },
+    { d: house(112, 34, 118, 102) },
+    { d: 'M115 124 h7 v7 h-7 z', role: 'soft' },
+    {
+      d: 'M14 110 C8 94 20 80 34 82 C40 70 60 72 62 86 C72 92 68 112 56 116 C48 122 22 120 14 110 Z',
+    },
+    {
+      d: 'M36 150 V118 M44 150 V118 M40 128 l-8 -8 M41 126 l7 -7',
+      role: 'soft',
+    },
+    {
+      d: 'M72 116 C68 104 76 94 86 96 C92 88 106 90 106 100 C112 106 108 118 100 120 C94 124 78 124 72 116 Z',
+    },
+    { d: 'M86 150 V122 M92 150 V122', role: 'soft' },
+    {
+      d: 'M58 92 l5 -3 M60 102 l6 -3 M58 112 l5 -3 M102 104 l4 -2 M100 113 l5 -3 M146 130 l4 -3 M146 142 l4 -3',
+      role: 'ambient',
+    },
+    {
+      d: `${circle(26, 98, 2.6)} ${circle(40, 90, 2.6)} ${circle(50, 104, 2.6)} ${circle(30, 110, 2.6)} ${circle(84, 104, 2.6)} ${circle(96, 100, 2.6)} ${circle(90, 112, 2.6)}`,
+      role: 'accent',
+    },
+    ...SEA,
+  ],
   // The town from the sea: its roofs and a low arcade on the quay, and above
   // them the scaffold tower of the execution platform in 3/4, cross-braced,
   // its far face hatched. Roger dies on it at the start of episode 1.
-  'loguetown': [
+  'loguetown-arc': [
     { d: 'M65 128 L72 44 M95 128 L88 44 M103 124 L98 39', role: 'accent' },
     {
       d: 'M68 44 H92 l10 -5 H78 Z M68 44 v4 H92 v-4 M92 48 l10 -5 v-4',
@@ -2489,7 +2553,7 @@ const SMOKER_SMOKE: Stroke[] = [
 ]
 
 /** Loguetown's houses, arcade, quay and sea, under the scaffold or its wreck. */
-const LOGUETOWN_TOWN: Stroke[] = eastBlueArt.loguetown.slice(4)
+const LOGUETOWN_TOWN: Stroke[] = eastBlueArt['loguetown-arc'].slice(4)
 
 /** The cigars and the smoke grown into a fist, over the whole jitte. */
 const SMOKER_SMOKE_JITTE: Stroke[] = [
@@ -2845,7 +2909,7 @@ export const eastBlueRedrawn: Redrawings = {
       ],
     },
   ],
-  'loguetown': [
+  'loguetown-arc': [
     // The scaffold struck by lightning and thrown down in episode 52 (ch. 99):
     // its legs snapped, the platform and a beam fallen, the town below standing.
     {
@@ -2861,7 +2925,7 @@ export const eastBlueRedrawn: Redrawings = {
           role: 'soft',
         },
         ...moved(
-          eastBlueArt.loguetown.slice(1, 2),
+          eastBlueArt['loguetown-arc'].slice(1, 2),
           'translate(-36 84) rotate(-22 85 44)',
         ),
         { d: 'M24 130 L56 104', role: 'accent' },
@@ -2871,6 +2935,29 @@ export const eastBlueRedrawn: Redrawings = {
     },
     // The first drawing again: the platform rebuilt over the two years, as
     // it stands when the town is next seen, in 777 (ch. 823 p. 6).
+    { episode: 777, chapter: 823, value: eastBlueArt['loguetown-arc'] },
+  ],
+  'loguetown': [
+    // The scaffold struck by lightning in episode 52 (ch. 99): its legs
+    // snapped at the stumps and charred, the deck fallen on the square, the
+    // bolt above.
+    {
+      episode: 52,
+      chapter: 99,
+      value: [
+        {
+          d: 'M54 144 L57 112 l3 5 l2 -8 l2 6 M98 144 L96 104 l-3 6 l-2 -7 M110 138 L108 118 l-3 4',
+        },
+        { d: 'M56.6 117 L76 103 M96 117 L84 109 M56.6 117 H96', role: 'soft' },
+        ...moved(LOGUETOWN_DECK, 'translate(-14 80) rotate(-8 83 57)'),
+        { d: 'M100 132 l8 -6 M99 114 l7 -6', role: 'ambient' },
+        { d: 'M118 140 L150 126 M122 146 L148 134', role: 'soft' },
+        { d: 'M92 2 L78 36 H90 L74 70 L104 30 H92 L106 2 Z' },
+        ...LOGUETOWN_SQUARE,
+      ],
+    },
+    // The first drawing again: the scaffold rebuilt over the two years, as
+    // the town is next seen in 777 (ch. 823 p. 6).
     { episode: 777, chapter: 823, value: eastBlueArt.loguetown },
   ],
   // The mop gone, the bucket still there: a patterned bandanna knotted into a

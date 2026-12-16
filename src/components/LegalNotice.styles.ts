@@ -1,6 +1,14 @@
 import * as stylex from '@stylexjs/stylex'
 
-import { color, font, leading, rule, space, text } from '~/styles/tokens.stylex'
+import {
+  color,
+  font,
+  leading,
+  rule,
+  space,
+  TAP,
+  text,
+} from '~/styles/tokens.stylex'
 
 /** Running text: 60 to 75 characters a line in this face (a `ch` is wider than its average letter). */
 const MEASURE = '48ch'
@@ -67,7 +75,7 @@ export const styles = stylex.create({
   contentsLink: {
     alignItems: 'center',
     display: 'inline-flex',
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
   section: { fontWeight: 700 },
   link: {

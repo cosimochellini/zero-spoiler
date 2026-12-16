@@ -623,6 +623,14 @@ export const zevil: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     pokkle: {
+      // Chimera Ant (#2095): Red Arrow kills an Ant, episode 79 and chapter
+      // 190; the Orange Arrow is caught in chapter 190, which episode 80
+      // adapts.
+      nen: [{ episode: 79, chapter: 190, value: 'unknown' }],
+      ability: [
+        { episode: 79, chapter: 190, value: ['red-arrow'] },
+        { episode: 80, chapter: 190, value: ['red-arrow', 'orange-arrow'] },
+      ],
       relationships: [
         ...zevilRelationships.pokkle,
         {

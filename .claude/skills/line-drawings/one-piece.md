@@ -100,8 +100,8 @@ about ten spoilers: Bon Clay (#1264), Apoo (#1271), Bonney (#1272), Cracker
 ## Filing a stage
 
 - The entry goes in the `<saga>Redrawn` timeline of the saga that first drew
-  the record. A saga's first redrawing is also spread into `REDRAWINGS` and
-  added to `src/data/series/one-piece/art/index.test.ts`.
+  the record. A saga's first redrawing is also spread into `REDRAWINGS`;
+  `artIds` in `src/data/coverage.test.ts` fails when the merge drops one.
 - `src/server/archive/slices.test.ts` walks every stage from the data
   (episode − 1, episode, no bookmark, chapter − 1, chapter), so a stage needs
   no test of its own; a stage that is an earlier drawing again gets a row in
@@ -133,7 +133,8 @@ about ten spoilers: Bon Clay (#1264), Apoo (#1271), Bonney (#1272), Cracker
   verification". The PR body includes the mapping diff, with an explicit "no
   changes" when empty, and the separate counts.
 - **Stage screenshots.** For characters with redrawings, run `npm run build`
-  then `npm run art:shots -- <id> [<id>…]`. It needs installed Chrome
+  then `npm run art:shots -- <id> [<id>…]` (`--series <slug>` for another
+  series; One Piece when left out). It needs installed Chrome
   (`CHROME_PATH` overrides its executable) and manages its own preview server.
   Read `.gate/shots/<ids-joined-with-+>.png`: each redrawing has four crest
   cells then four tile cells, at episode − 1, episode, chapter − 1 and
