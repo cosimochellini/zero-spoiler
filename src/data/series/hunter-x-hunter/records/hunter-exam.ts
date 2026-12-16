@@ -592,6 +592,9 @@ const earlyExam: HunterSaga = {
       ],
       // The water overflows.
       nen: wingsPupil('enhancer'),
+      // Rock shatters a boulder and Paper fails on its first try, chapter 145
+      // and episode 65.
+      ability: [{ episode: 65, chapter: 145, value: ['rock', 'paper'] }],
       affiliation: [
         { episode: 1, value: APPLICANT },
         {

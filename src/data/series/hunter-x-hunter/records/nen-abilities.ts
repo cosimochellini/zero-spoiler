@@ -136,5 +136,47 @@ export const NEN_ABILITIES: FiledAbilities = {
       en: 'A bullet fired from a revolver can carry a memory. The person it hits receives that memory.',
       it: 'Un proiettile sparato da una rivoltella può trasportare un ricordo. Chi viene colpito riceve quel ricordo.',
     }),
+    // Greed Island (#2094): each opens where the story first shows it, and
+    // none is typed by then. Rock's type is told one chapter after it opens,
+    // Paper's after its first try fails.
+    ability(['scissor-hands', 'Scissor Hands'], [63, 137, 'vermilion'], {
+      en: 'The user cuts a lock of someone’s hair with his scissors and eats it. It tells him about that person’s body and strength.',
+      it: 'Chi usa l’abilità taglia con le forbici una ciocca di capelli e la mangia. Così scopre il corpo e la forza della persona a cui appartiene.',
+    }),
+    ability(['little-flower', 'Little Flower'], [64, 142, 'vermilion'], {
+      en: 'A hand closes on its target, and a blast bursts from the palm. A player who attacks from behind is caught by it in the face.',
+      it: 'Una mano afferra il bersaglio e dal palmo esplode una deflagrazione. Un giocatore che attacca alle spalle ne viene colpito in pieno volto.',
+    }),
+    ability(['countdown', 'Countdown'], [64, 143, 'vermilion'], {
+      en: 'Touching a target while saying a keyword plants a bomb on them. Once the user has explained the rules, the bombs appear on their bodies and their counters start to fall.',
+      it: 'Toccando un bersaglio mentre pronuncia una parola chiave, chi usa l’abilità gli piazza addosso una bomba. Spiegate le regole, le bombe compaiono sui corpi e i loro contatori iniziano a scendere.',
+    }),
+    {
+      ...ability(['rock', 'Rock'], [65, 145, 'vermilion'], {
+        en: 'Aura gathers in a clenched fist during a short chant. The punch that follows shatters a boulder.',
+        it: 'Durante una breve cantilena l’aura si raccoglie nel pugno chiuso. Il colpo che segue frantuma un masso.',
+      }),
+      name: { en: 'Rock', it: 'Sasso' },
+      commonWord: true,
+    },
+    {
+      ...ability(['paper', 'Paper'], [65, 145, 'vermilion'], {
+        en: 'The same chant ends with an open palm meant to launch aura. On the first try, nothing comes out.',
+        it: 'La stessa cantilena termina con il palmo aperto, che dovrebbe lanciare l’aura. Al primo tentativo non succede nulla.',
+      }),
+      name: { en: 'Paper', it: 'Carta' },
+    },
+    ability(['fourteen-devils', '14 Devils'], [69, 161, 'vermilion'], {
+      en: 'Figures made of aura, each with a domed head, take the court as a dodgeball team. One of them acts as the referee.',
+      it: 'Figure fatte di aura, ognuna con una testa a cupola, scendono in campo come squadra di palla avvelenata. Una fa da arbitro.',
+    }),
+    ability(
+      ['magical-esthetician', 'Magical Esthetician'],
+      [72, 171, 'vermilion'],
+      {
+        en: 'A masseuse formed of aura, called Cookie, relieves fatigue with her massages and a lotion made of aura.',
+        it: 'Una massaggiatrice fatta di aura, Cookie, allevia la fatica con i suoi massaggi e con una lozione fatta di aura.',
+      },
+    ),
   ],
 }

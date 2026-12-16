@@ -11,6 +11,25 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // Fixed scene pins for the reviewed dossiers. Each ability value lists the
 // links the character has by then.
 const TIMELINES: Timeline[] = [
+  // Greed Island (#2094).
+  ['gon-freecss', 'ability', [[65, 145, 'rock paper']]],
+  ['kalluto', 'nen', [[72, 170, 'unknown']]],
+  ['binolt', 'ability', [[63, 138, 'scissor-hands']]],
+  ['binolt', 'nen', [[63, 138, 'unknown']]],
+  [
+    'biscuit-krueger',
+    'nen',
+    [
+      [62, 137, 'unknown'],
+      [68, 158, 'transmuter', 'chapter'],
+    ],
+  ],
+  ['biscuit-krueger', 'ability', [[72, 171, 'magical-esthetician']]],
+  ['genthru', 'ability', [[65, 144, 'little-flower countdown', 'chapter']]],
+  ['genthru', 'nen', [[65, 144, 'unknown', 'chapter']]],
+  ['razor', 'nen', [[67, 145, 'unknown']]],
+  ['razor', 'ability', [[69, 161, 'fourteen-devils']]],
+  ['tsezguerra', 'nen', [[69, 160, 'unknown']]],
   [
     'kurapika',
     'ability',
