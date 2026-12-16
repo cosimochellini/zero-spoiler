@@ -31,6 +31,7 @@ export const alabastaChronicles = {
     },
     {
       episode: 88,
+      chapter: 149,
       value: {
         title: { it: 'Sette forme, da solo', en: 'Seven forms, alone' },
         body: {
@@ -40,7 +41,8 @@ export const alabastaChronicles = {
       },
     },
     {
-      episode: 95,
+      episode: 91,
+      chapter: 154,
       value: {
         title: { it: 'Ciliegi nella neve', en: 'Cherry blossoms in the snow' },
         body: {
