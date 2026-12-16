@@ -64,6 +64,9 @@ const ABILITIES: (Pin & { id: string })[] = [
   { id: 'deep-purple', episode: 86, chapter: 202 },
   { id: 'hakoware', episode: 90, chapter: 210 },
   { id: 'hotel-rafflesia', episode: 90, chapter: 212 },
+  // Election (#2096).
+  { id: 'needle-people', episode: 142, chapter: 328 },
+  { id: 'riders-high', episode: 142, chapter: 328 },
 ]
 
 const boundaries = gateCases(ABILITIES, ARCHIVE.series).map((row) => ({

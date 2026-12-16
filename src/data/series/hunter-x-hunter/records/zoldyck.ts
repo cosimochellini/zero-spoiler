@@ -266,6 +266,9 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         en: 'She introduces herself to Killua as an apprentice butler and refuses his offer of friendship because she is his servant. When Gon reaches the estate, she strikes him back with her staff every time he crosses the line in front of her. Eventually she asks him to help Killua.',
       },
       status: [{ episode: 24, chapter: 42, value: 'alive' }],
+      // With Amane she fuels Tsubone's motorbike with her own aura, chapter
+      // 328 and episode 142 (#2096).
+      nen: [{ episode: 142, chapter: 328, value: 'unknown' }],
       affiliation: [
         {
           episode: 24,
@@ -297,6 +300,10 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { episode: 25, chapter: 43, value: 'alive' },
         { episode: 142, chapter: 327, value: 'deceased' },
       ],
+      // He fires coins charged with aura at Hisoka, chapter 327; episode 142
+      // shows him use Gyo in the same fight, where episode 141's coins carry
+      // no aura (#2096).
+      nen: [{ episode: 142, chapter: 327, value: 'unknown' }],
       affiliation: [
         {
           episode: 25,

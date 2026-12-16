@@ -517,6 +517,11 @@ export const ELECTION_RESCUE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
       status: [{ episode: 140, chapter: 324, value: 'alive' }],
+      // Rider's High: she turns into a motorbike that Amane and Canary fuel
+      // with their aura, chapter 328 and episode 142 (#2096). Her type is
+      // not told in the story by chapter 339.
+      nen: [{ episode: 142, chapter: 328, value: 'unknown' }],
+      ability: [{ episode: 142, chapter: 328, value: ['riders-high'] }],
       relationships: [
         {
           episode: 140,
@@ -576,6 +581,9 @@ export const ELECTION_RESCUE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
       status: [{ episode: 140, chapter: 324, value: 'alive' }],
+      // With Canary she fuels Tsubone's motorbike with her own aura, chapter
+      // 328 and episode 142 (#2096).
+      nen: [{ episode: 142, chapter: 328, value: 'unknown' }],
       relationships: [
         {
           episode: 140,
