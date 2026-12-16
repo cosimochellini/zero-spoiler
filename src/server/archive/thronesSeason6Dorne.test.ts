@@ -507,14 +507,13 @@ describe('the affiliation of the women who take Dorne', () => {
       const affiliation = (unit: Unit, count: number): unknown =>
         archive.latestOf(reader(unit, count), character(id), 'affiliation')
 
-      expect(affiliation('episode', 52)).toMatchObject({ en: 'House Martell' })
-      expect(affiliation('episode', 53)).toMatchObject({ en: 'Dorne' })
-      expect(affiliation('episode', EDGE.episode)).toMatchObject({
-        en: 'Dorne',
-      })
-      expect(affiliation('chapter', EDGE.chapter)).toMatchObject({
-        en: 'House Martell',
-      })
+      const martell = { en: 'House Martell', it: 'Casa Martell' }
+      const dorne = { en: 'Dorne', it: 'Dorne' }
+
+      expect(affiliation('episode', 52)).toStrictEqual(martell)
+      expect(affiliation('episode', 53)).toStrictEqual(dorne)
+      expect(affiliation('episode', EDGE.episode)).toStrictEqual(dorne)
+      expect(affiliation('chapter', EDGE.chapter)).toStrictEqual(martell)
     },
   )
 })
