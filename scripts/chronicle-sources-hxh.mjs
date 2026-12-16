@@ -4863,7 +4863,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
     '148:418': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_418',
-      note: 'Chapter 418: the body bag with another guard and his doubts over its weight and the smell, the will (no funeral, sendoffs or viewings, the last asked for if Benjamin killed him), the aide’s blame and Salkov’s answer, the soldier’s threat of arrest, the corporal’s announcement (body kept until 6 a.m., Salkov alone carries the coffin), and his warning to Theta not to open it a second time. Vantine has no record and stays unnamed.',
+      note: 'Chapter 418: the body bag with another guard and his doubts over its weight and the smell, the will (no funeral, sendoffs or viewings, the viewings barred at the prince’s request in case Benjamin killed him), the aide’s blame and Salkov’s answer, the soldier’s threat of arrest, the corporal’s announcement (body kept until 6 a.m., Salkov alone carries the coffin), and Salkov’s own warning to Theta not to open it a second time. Vantine has no record and stays unnamed.',
     },
   },
   'bharate': {
@@ -4964,6 +4964,10 @@ export const HUNTER_X_HUNTER_SOURCES = {
     77: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_77_(2011)',
       note: 'Episode 77 and chapters 186–187: the cave, fish and a bat, bigger prey needed to recover and give birth to the King (186; episodes 76–77), rows of eggs on the ceiling and the order to the soldiers (187; dozens in episode 77), the two children taken by a crab-like soldier and eaten, and her wanting more. Her record’s gate. Also read: Chapter 186, Chapter 187, Episode 76 (2011).',
+    },
+    78: {
+      source: 'https://hunterxhunter.fandom.com/wiki/Episode_78_(2011)',
+      note: 'Episode 78 and chapter 188: the telepathic summons of the Squadron Leaders, her focus on bearing the King, the request for names and her leave to do as they wish, her fascination with their individuality and her question about human blood, and the three large eggs on the ceiling she will name herself. The ant who asks has no record and Colt and Zazan open later, so no one is named; the nest’s log tells the same scene at this gate and already uses the term Squadron Leaders. Also read: Chapter 188.',
     },
     91: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_91_(2011)',

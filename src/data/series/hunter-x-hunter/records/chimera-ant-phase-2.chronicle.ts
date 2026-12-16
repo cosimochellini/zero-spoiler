@@ -887,7 +887,7 @@ export const chimeraAntPhase2Chronicles = {
       value: {
         title: { it: 'La nascita del re', en: 'The King’s birth' },
         body: {
-          it: 'La regina entra in travaglio. Il re si apre la strada da solo, squarciandole il ventre e ferendola gravemente, poi la ignora e chiede da mangiare. Un comandante di divisione che corre da lei viene ucciso dalla sua coda. Quando un altro comandante supplica [[neferpitou|Neferpito]] di curarla, la guardia reale risponde che, ora che il re è nato, lei non serve più. Quel comandante va allora da [[morel-mackernasey|Morau]] e [[knov|Nobu]] con una bandiera bianca e chiede agli Hunter di salvarla.',
+          it: 'La regina entra in travaglio. Il re si apre la strada da solo, squarciandole il ventre e ferendola gravemente, poi la ignora e chiede da mangiare. Un comandante di divisione che corre da lei viene ucciso dalla coda del re. Quando un altro comandante supplica [[neferpitou|Neferpito]] di curarla, la guardia reale risponde che, ora che il re è nato, lei non serve più. Quel comandante va allora da [[morel-mackernasey|Morau]] e [[knov|Nobu]] con una bandiera bianca e chiede agli Hunter di salvarla.',
           en: 'The Queen goes into labour. The King forces his way out, tearing open her womb and gravely wounding her, then ignores her and demands food. A Squadron Leader who runs to her side is killed by his tail. When another Squadron Leader begs [[neferpitou|Neferpitou]] to heal her, the Royal Guard answers that now that the King is born, she is no longer needed. That Squadron Leader then goes to [[morel-mackernasey|Morel]] and [[knov|Knov]] under a white flag and asks the Hunters to save her.',
         },
       },

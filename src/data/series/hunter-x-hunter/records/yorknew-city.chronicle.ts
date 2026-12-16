@@ -1058,9 +1058,9 @@ export const yorknewCityChronicles = {
       chapter: 64,
       source: 'chapter',
       value: {
-        title: { it: 'L’unica altra bambina', en: 'The only other child' },
+        title: { it: 'L’unica bambina dell’isola', en: 'The only other child' },
         body: {
-          it: 'Noko vive sull’Isola Balena. È in prima fila tra la folla quando [[gon-freecss|Gon]] porta a [[mito-freecss|Myto]] il pesce più grande della palude, e al molo, sorridente, il giorno in cui lui parte. Tornato sull’isola con [[killua|Killua]], Gon gli racconta che l’isola è un approdo per pescatori lontani da casa, dove poche persone vivono stabilmente, e che l’unica altra bambina è Noko.',
+          it: 'Noko vive sull’Isola Balena. È in prima fila tra la folla quando [[gon-freecss|Gon]] porta a [[mito-freecss|Myto]] il pesce più grande della palude, e al molo, sorridente, il giorno in cui lui parte. Tornato sull’isola con [[killua|Killua]], Gon gli racconta che l’isola è un approdo per pescatori lontani da casa, dove poche persone vivono stabilmente, e che, oltre a lui, l’unica bambina dell’isola è Noko.',
           en: 'Noko lives on Whale Island. She is at the front of the crowd when [[gon-freecss|Gon]] brings the swamp’s biggest fish to [[mito-freecss|Mito]], and at the docks, smiling, on the day he leaves. Back on the island with [[killua|Killua]], Gon tells him that the island is an outpost for fishermen far from home, where few people live for good, and that the only other child there is Noko.',
         },
       },

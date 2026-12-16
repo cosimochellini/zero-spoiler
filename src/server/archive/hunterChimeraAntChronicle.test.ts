@@ -105,9 +105,15 @@ function titlesAt(row: Boundary, date: number, locale: Locale): string[] {
  */
 const PINS: (Pin & { id: string; title: string })[] = [
   { id: 'kite', title: 'The species survey', episode: 77, chapter: 186 },
-  // The Queen's three stories (#2080): her gate, the King's birth and her
-  // death, each in both media.
+  // The Queen's four stories (#2080): her gate, the Squadron Leaders'
+  // names, the King's birth and her death, each in both media.
   { id: 'chimera-ant-queen', title: 'New prey', episode: 77, chapter: 187 },
+  {
+    id: 'chimera-ant-queen',
+    title: 'Names for the Squadron Leaders',
+    episode: 78,
+    chapter: 188,
+  },
   {
     id: 'chimera-ant-queen',
     title: 'The King’s birth',
