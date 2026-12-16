@@ -409,6 +409,10 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       // with his ability, chapter 170 (pp. 9–15) and episode 72. The arc
       // never tells his type.
       nen: [{ episode: 72, chapter: 170, value: 'unknown' }],
+      // Dance of the Serpent's Bite, chapter 226 and episode 96 (#2146).
+      ability: [
+        { episode: 96, chapter: 226, value: ['dance-of-the-serpents-bite'] },
+      ],
       relationships: zoldyckRelationships.kalluto,
       chronicle: [
         ...zoldyckChronicles.kalluto,

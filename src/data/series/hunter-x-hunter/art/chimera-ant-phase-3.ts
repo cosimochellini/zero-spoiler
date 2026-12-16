@@ -119,13 +119,26 @@ const MELEORON_BRANCH: Stroke[] = [
 ]
 const MELEORON_TAIL = 'M60 4 C60 34 62 64 66 96 M76 4 C76 34 78 62 82 92'
 const MELEORON_SHADOW = shadow(84, 180, 32)
+/**
+ * The tail fading out, its lower half broken open lines and the curl gone,
+ * the half still seen in tint: his Perfect Plan stage and the ability's
+ * drawing keep it.
+ */
+export const MELEORON_FADING: Stroke[] = [
+  ...MELEORON_BRANCH,
+  { d: MELEORON_TAIL, role: 'accent' },
+  {
+    d: 'M66 96 L67.5 101 M70 107 L72 112 M82 92 L84.5 97 M88 104 L90 110 M93 117 L94 122',
+    role: 'ambient',
+  },
+]
 
 /**
  * Ikalgo's air rifle, the Fleadom, aimed up and to the right: barrel,
  * muzzle, sight, trigger guard and stock, the stock's far side hatched.
  * His first drawing and his disguise in Flutter's body both draw it.
  */
-const IKALGO_RIFLE: Stroke[] = [
+export const IKALGO_RIFLE: Stroke[] = [
   { d: 'M70.1 87.8 L124.9 46 M74.3 93.3 L129.1 51.5' },
   { d: 'M124.9 46 A1.6 3 -37.3 1 1 129.1 51.5 A1.6 3 -37.3 1 1 124.9 46' },
   { d: 'M114 54.4 L110.5 49.8 L114.1 47 L117.6 51.6', role: 'soft' },
@@ -158,7 +171,7 @@ const IKALGO_TENTACLE: Stroke[] = [
   },
 ]
 /** The bullet-shaped flea leaving the muzzle, with its motion lines. */
-const IKALGO_FLEA: Stroke[] = [
+export const IKALGO_FLEA: Stroke[] = [
   {
     d: 'M138 40.4 Q140 31.6 152.6 29.2 Q147 40.7 138 40.4 Z M143.8 40.3 L145.4 46.3 M148.3 36.8 L152.7 40.7',
     role: 'soft',
@@ -606,15 +619,7 @@ export const chimeraAntPhase3Redrawn: Redrawings = {
     {
       episode: 102,
       chapter: 242,
-      value: [
-        ...MELEORON_BRANCH,
-        { d: MELEORON_TAIL, role: 'accent' },
-        {
-          d: 'M66 96 L67.5 101 M70 107 L72 112 M82 92 L84.5 97 M88 104 L90 110 M93 117 L94 122',
-          role: 'ambient',
-        },
-        MELEORON_SHADOW,
-      ],
+      value: [...MELEORON_FADING, MELEORON_SHADOW],
     },
   ],
   bloster: [

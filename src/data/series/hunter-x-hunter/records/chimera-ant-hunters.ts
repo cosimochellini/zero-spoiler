@@ -233,7 +233,11 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       // He opens a portal in the ground and pulls out Morel's pipe, chapter
       // 202 and episode 86; chapter 246 names it Hide and Seek (#2095).
       nen: [{ episode: 86, chapter: 202, value: 'unknown' }],
-      ability: [{ episode: 86, chapter: 202, value: ['hide-and-seek'] }],
+      // Scream cuts off an Ant's head, chapter 251 and episode 106 (#2146).
+      ability: [
+        { episode: 86, chapter: 202, value: ['hide-and-seek'] },
+        { episode: 106, chapter: 251, value: ['hide-and-seek', 'scream'] },
+      ],
       chronicle: [
         ...chimeraAntPhase2Chronicles.knov,
         ...chimeraAntPhase3Chronicles.knov,
