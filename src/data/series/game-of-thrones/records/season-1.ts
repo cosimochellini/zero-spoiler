@@ -3375,6 +3375,41 @@ export const season1: ThronesSaga = {
             en: 'Leapt from the walls of Winterfell with Theon Greyjoy',
           },
         },
+        // Stage 6 (#1949), the show's alone: Brienne of Tarth saves her and
+        // Theon from the Bolton hunters and swears herself to Sansa in "The
+        // Red Woman" (episode 51); she reaches Jon Snow at Castle Black in
+        // "Book of the Stranger" (episode 54) and talks him into taking back
+        // Winterfell; she enters Winterfell after the Boltons' defeat in
+        // "Battle of the Bastards" (episode 59) (Game of Thrones Wiki, Sansa
+        // Stark and the three episode pages). The books keep her in the Vale;
+        // no chapter tells these, so chapter 344 orders them.
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Fuggita da Grande Inverno, sotto la protezione di Brienne di Tarth',
+            en: 'Fled from Winterfell, under Brienne of Tarth’s protection',
+          },
+        },
+        {
+          episode: 54,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Con Jon Snow, decisa a riprendersi Grande Inverno',
+            en: 'With Jon Snow, set on taking back Winterfell',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Tornata a Grande Inverno dopo la sconfitta dei Bolton',
+            en: 'Back at Winterfell after the Boltons’ defeat',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Il re propone a suo padre di darla in sposa al principe ereditario.',
@@ -3686,6 +3721,12 @@ export const season1: ThronesSaga = {
         // in Theon IV (chapter 124), the books' alone.
         { episode: 16, chapter: 120, source: 'chapter', value: 'captured' },
         { episode: 17, chapter: 124, source: 'chapter', value: 'alive' },
+        // Stage 6 (#1949), the show's alone: Smalljon Umber brings him and
+        // Osha to Ramsay at Winterfell as prisoners, with Shaggydog's head,
+        // in "Oathbreaker" (episode 53) (Game of Thrones Wiki, Rickon Stark
+        // and "Oathbreaker"). The books leave him on Skagos; chapter 344
+        // orders it.
+        { episode: 53, chapter: 344, source: 'episode', value: 'captured' },
         { episode: 59, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -4092,6 +4133,22 @@ export const season1: ThronesSaga = {
             en: 'Leapt from the walls of Winterfell with Ramsay’s wife',
           },
         },
+        // Stage 6 (#1949), books only: Tycho Nestoris's party, come by way
+        // of Winterfell, brings him and the girl he leapt with to Stannis
+        // Baratheon's camp at the crofters' village in The Sacrifice
+        // (chapter 334), where Asha does not know him until he names
+        // himself (A Wiki of Ice and Fire, Chapter 62). "Book of the
+        // Stranger" (54), the first episode to list the chapter, orders it.
+        // His show side past episode 53 is the Iron Islands group's.
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'chapter',
+          value: {
+            it: 'Fuggito da Grande Inverno, portato al campo di Stannis Baratheon',
+            en: 'Escaped from Winterfell, brought to Stannis Baratheon’s camp',
+          },
+        },
       ],
       // Stage 4 (#1753): the name his captor gives him. In "Mhysa" (episode
       // 30) Ramsay tells him he smells and gives him the name, and beats him
@@ -4116,6 +4173,15 @@ export const season1: ThronesSaga = {
         // in Catelyn VI (chapter 193), at the role's pin; the show has had
         // him captive since episode 20, so episode 30 only orders it.
         { episode: 30, chapter: 193, source: 'chapter', value: 'captured' },
+        // Stage 6 (#1949), the show's alone: Brienne of Tarth saves him and
+        // Sansa from the Bolton hunters in "The Red Woman" (episode 51),
+        // which adapts Theon I (323) and orders it (Game of Thrones Wiki,
+        // "The Red Woman").
+        { episode: 51, chapter: 323, source: 'episode', value: 'alive' },
+        // Stage 6 (#1949), books only: Theon I (323) ends in the leap; he is
+        // next seen alive, out of Ramsay's hands, in The Sacrifice (chapter
+        // 334), ordered at 54 like his role.
+        { episode: 54, chapter: 334, source: 'chapter', value: 'alive' },
         { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -4279,6 +4345,17 @@ export const season1: ThronesSaga = {
             en: 'On the run with Rickon Stark',
           },
         },
+        // The show alone: handed to Ramsay with Rickon in "Oathbreaker"
+        // (episode 53), with her status. Chapter 344 orders it.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Prigioniera a Grande Inverno con Rickon Stark',
+            en: 'Prisoner at Winterfell with Rickon Stark',
+          },
+        },
       ],
       log: {
         it: 'Con un gruppo di fuorilegge assale Bran mentre cavalca fuori da Grande Inverno. Quando i suoi compagni vengono uccisi, si arrende a Robb. Robb la porta al castello come prigioniera.',
@@ -4289,6 +4366,10 @@ export const season1: ThronesSaga = {
         { episode: 6, chapter: 38, value: 'captured' },
         // Free once she flees Winterfell with the boys, at the role's pin.
         { episode: 16, chapter: 124, value: 'alive' },
+        // Stage 6 (#1949), the show's alone: Smalljon Umber hands her and
+        // Rickon to Ramsay at Winterfell in "Oathbreaker" (episode 53) (Game
+        // of Thrones Wiki, Osha and "Oathbreaker"). Chapter 344 orders it.
+        { episode: 53, chapter: 344, source: 'episode', value: 'captured' },
         { episode: 54, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -6901,10 +6982,64 @@ export const season1: ThronesSaga = {
     'jeyne-poole': {
       relationships: season1Relationships['jeyne-poole'],
       chronicle: season1Chronicles['jeyne-poole'],
-      role: {
-        it: 'Figlia dell’intendente di Grande Inverno',
-        en: 'Daughter of the steward of Winterfell',
-      },
+      role: [
+        {
+          episode: 1,
+          chapter: 8,
+          source: 'chapter',
+          value: {
+            it: 'Figlia dell’intendente di Grande Inverno',
+            en: 'Daughter of the steward of Winterfell',
+          },
+        },
+        // Stage 6 (#1949), the books' alone (the show never names her after
+        // season 1). Theon knows the bride brought to Ramsay Bolton as Arya
+        // Stark for Jeyne at Moat Cailin in Reek II (chapter 292); Ramsay
+        // weds her at Winterfell under that name in The Prince of Winterfell
+        // (chapter 309); she leaps from the walls with Theon in Theon I
+        // (chapter 323), and Tycho Nestoris's party brings them both to
+        // Stannis Baratheon's camp in The Sacrifice (chapter 334) (A Wiki of
+        // Ice and Fire, Chapters 20, 37, 51 and 62). Each episode only orders
+        // its step: the first season-6 episode to list the chapter (60 for
+        // 309, 51 for 323, 54 for 334) or, for Reek II, which none lists, 53,
+        // at the same point of the stage.
+        {
+          episode: 53,
+          chapter: 292,
+          source: 'chapter',
+          value: {
+            it: 'Fatta passare per Arya Stark e promessa a Ramsay Bolton',
+            en: 'Passed off as Arya Stark and promised to Ramsay Bolton',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 309,
+          source: 'chapter',
+          value: {
+            it: 'Moglie di Ramsay Bolton con il nome di Arya Stark',
+            en: 'Ramsay Bolton’s wife under the name of Arya Stark',
+          },
+        },
+        {
+          episode: 51,
+          chapter: 323,
+          source: 'chapter',
+          value: {
+            it: 'Saltata dalle mura di Grande Inverno con Theon Greyjoy',
+            en: 'Leapt from the walls of Winterfell with Theon Greyjoy',
+          },
+        },
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'chapter',
+          value: {
+            it: 'Portata con Theon Greyjoy al campo di Stannis Baratheon',
+            en: 'Brought with Theon Greyjoy to Stannis Baratheon’s camp',
+          },
+        },
+      ],
       log: {
         it: 'Cuce accanto a Sansa alla lezione di ricamo della septa Mordane e chiacchiera con lei mentre lavorano. È la sua amica più cara.',
         en: 'She sews beside Sansa at Septa Mordane’s needlework lesson and talks with her while they work. She is Sansa’s closest friend.',
@@ -6913,6 +7048,9 @@ export const season1: ThronesSaga = {
         { episode: 1, chapter: 8, value: 'alive' },
         // Locked in a tower room with Sansa after the attack (#1361).
         { episode: 8, chapter: 52, source: 'chapter', value: 'captured' },
+        // Stage 6 (#1949): out of Ramsay's hands in The Sacrifice (chapter
+        // 334), ordered at 54 like her role.
+        { episode: 54, chapter: 334, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -7236,7 +7374,27 @@ export const season1: ThronesSaga = {
     'robett-glover': {
       relationships: season1Relationships['robett-glover'],
       chronicle: season1Chronicles['robett-glover'],
-      role: { it: 'Membro di Casa Glover', en: 'Member of House Glover' },
+      role: [
+        {
+          episode: 57,
+          chapter: 54,
+          value: { it: 'Membro di Casa Glover', en: 'Member of House Glover' },
+        },
+        // Stage 6 (#1949), books only: at White Harbor he takes Davos
+        // Seaworth from the Wolf's Den to Lord Wyman Manderly in secret and
+        // tells him what the Boltons have done, in Davos IV (chapter 301) (A
+        // Wiki of Ice and Fire, Chapter 29). "The Winds of Winter" (60), the
+        // first episode to list the chapter, orders it.
+        {
+          episode: 60,
+          chapter: 301,
+          source: 'chapter',
+          value: {
+            it: 'Membro di Casa Glover, in segreto con lord Wyman Manderly a Porto Bianco',
+            en: 'Member of House Glover, in Lord Wyman Manderly’s secret counsels at White Harbor',
+          },
+        },
+      ],
       log: {
         it: 'Appartiene a Casa Glover, una casata del Nord.',
         en: 'He belongs to House Glover, a house of the North.',

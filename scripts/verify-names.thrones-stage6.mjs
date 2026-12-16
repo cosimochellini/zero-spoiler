@@ -6,12 +6,19 @@
  * `./verify-names.thrones-stage5.mjs` does.
  */
 
+import { characters } from './verify-names.thrones.mjs'
+
 /**
  * Each sixth-stage character's Italian Wikipedia page, as `Page#Section` for
  * a section.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_6_TITLES = {}
+export const THRONES_STAGE_6_TITLES = {
+  // #1949, the sixth stage's Winterfell and North cast.
+  'lyanna-mormont': characters('Lyanna Mormont'),
+  'barbrey-dustin': characters('Barbrey Dustin'),
+  'arnolf-karstark': characters('Arnolf Karstark'),
+}
 
 /**
  * Sixth-stage names kept after a hand check found no Italian page; see
@@ -36,4 +43,10 @@ export const THRONES_STAGE_6_KEPT = {
   // #1953, the sixth stage's Braavos cast. No Italian Wikipedia section: the
   // name is the one Italian Wikipedia's cast list of the series gives.
   'lady-crane': 'Lady Crane',
+  // #1949, the sixth stage's Winterfell and North cast. No Italian Wikipedia
+  // section: the names stay as they are until the dub's (Wolkan, Harald) or
+  // the Mondadori edition's (Wylla) forms are checked.
+  'wolkan': 'Wolkan',
+  'harald-karstark': 'Harald Karstark',
+  'wylla-manderly': 'Wylla Manderly',
 }

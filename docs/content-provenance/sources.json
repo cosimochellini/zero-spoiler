@@ -16322,6 +16322,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735718",
       "contentSha256": "31439b92ed5441640f9f76b67d5c174c94ab88187c23b5038f83d68c220a9fba"
     },
+    "got-en-Harald_Karstark-728202.json": {
+      "locale": "en",
+      "title": "Harald Karstark",
+      "revision": 728202,
+      "revisionDate": "2026-02-05T06:57:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Harald_Karstark",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728202",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728202",
+      "contentSha256": "2da2976f7cd8da18bbe42153c4c61e6d871ed9a65f8f234e5c28f71db26f09ed"
+    },
     "got-en-Hardhome-740213.json": {
       "locale": "en",
       "title": "Hardhome",
@@ -17211,6 +17221,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=736973",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736973",
       "contentSha256": "4ef997bea38e00a6d5c303d8e7cc60a7d04f33d6bc10829e6fa956cea669bde9"
+    },
+    "got-en-Lyanna_Mormont-748950.json": {
+      "locale": "en",
+      "title": "Lyanna Mormont",
+      "revision": 748950,
+      "revisionDate": "2026-10-03T01:13:57Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lyanna_Mormont",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748950",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748950",
+      "contentSha256": "4c1a8891ccdb9963a9699ec91969ce4fd6ed000d6bddab43c97cc86db0423db6"
     },
     "got-en-Lysa_Arryn-731301.json": {
       "locale": "en",
@@ -20161,6 +20181,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=667566",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=667566",
       "contentSha256": "d6cbf0c2eaa3beb858fbe3d541c6b660a1daa6cb691ceb08e354e94f04767b2f"
+    },
+    "got-en-Wolkan-728645.json": {
+      "locale": "en",
+      "title": "Wolkan",
+      "revision": 728645,
+      "revisionDate": "2026-02-05T16:20:56Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Wolkan",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728645",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728645",
+      "contentSha256": "55f4f161900856ad6259a35bc0a6a99b6e929a1c9946603588cb9bc1d4d5d003"
     },
     "got-en-Wun_Weg_Wun_Dar_Wun-728547.json": {
       "locale": "en",
@@ -31902,6 +31932,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26981",
       "contentSha256": "016c366bf43927c45e6a4a6ff9e431b7bc9ca1d641be3112e3df84a7c0671588"
     },
+    "iaf-en-Barbrey_Dustin-27225.json": {
+      "locale": "en",
+      "title": "Barbrey Dustin",
+      "revision": 27225,
+      "revisionDate": "2025-02-11T17:18:09Z",
+      "url": "https://iceandfire.fandom.com/wiki/Barbrey_Dustin",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27225",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27225",
+      "contentSha256": "0888d1df1c3afbf1d7cfb7977d2793bd432c992f81f2078bd759e24a3602a530"
+    },
     "iaf-en-Barra-21115.json": {
       "locale": "en",
       "title": "Barra",
@@ -34951,6 +34991,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25256",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25256",
       "contentSha256": "e4136894b291717e4837ea7a52d5632ddb2e62214c09c29fb7f09f5d1fc16500"
+    },
+    "iaf-en-Wylla_Manderly-23807.json": {
+      "locale": "en",
+      "title": "Wylla Manderly",
+      "revision": 23807,
+      "revisionDate": "2020-06-22T16:54:03Z",
+      "url": "https://iceandfire.fandom.com/wiki/Wylla_Manderly",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23807",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23807",
+      "contentSha256": "e22c7bda683e877bc27ae4756e026f1e4d346eb9999a2a6bf27845d6a67497fe"
     },
     "iaf-en-Xaro_Xhoan_Daxos-23687.json": {
       "locale": "en",

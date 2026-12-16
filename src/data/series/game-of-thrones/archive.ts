@@ -195,6 +195,13 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'arya-stark',
     'waif',
     'lady-crane',
+    // Winterfell and the North (#1949): the sister who takes back her home,
+    // the lord who holds it against her, the girl who rules Bear Island in
+    // the show, and the widow who rules Barrowton in the books.
+    'sansa-stark',
+    'ramsay-snow',
+    'lyanna-mormont',
+    'barbrey-dustin',
   ],
 }
 
