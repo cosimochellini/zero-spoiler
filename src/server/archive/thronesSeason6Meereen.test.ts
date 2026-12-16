@@ -52,12 +52,12 @@ const RECORDS: {
   },
   {
     id: 'quentyn-martell',
-    episode: 56,
-    chapter: 315,
+    episode: 51,
+    chapter: 278,
     source: 'chapter',
     role: {
-      en: 'Doran Martell’s son, come to Meereen to marry Daenerys',
-      it: 'Figlio di Doran Martell, venuto a Meereen per sposare Daenerys',
+      en: 'Doran Martell’s son, travelling to marry Daenerys',
+      it: 'Figlio di Doran Martell, in viaggio per sposare Daenerys',
     },
     affiliation: { en: 'House Martell', it: 'Casa Martell' },
     status: 'alive',
@@ -240,6 +240,32 @@ const STEPS: (Text & {
     chapter: 344,
     source: 'episode',
   },
+  // The Windblown and Daenerys VII, the books' alone.
+  {
+    id: 'quentyn-martell',
+    en: 'Enlisted in the Windblown under a false name to reach Daenerys',
+    it: 'Arruolato sotto falso nome nella Compagnia del Vento per raggiungere Daenerys',
+    episode: 54,
+    chapter: 297,
+    source: 'chapter',
+  },
+  {
+    id: 'quentyn-martell',
+    en: 'Son of the Prince of Dorne, turned down by Daenerys as a husband',
+    it: 'Figlio del principe di Dorne, respinto da Daenerys come marito',
+    episode: 56,
+    chapter: 315,
+    source: 'chapter',
+  },
+  // Daenerys VIII, the books' alone.
+  {
+    id: 'jhogo',
+    en: 'Daenerys’s bloodrider, a hostage of the Yunkai’i',
+    it: 'Cavaliere di sangue di Daenerys, ostaggio degli Yunkai’i',
+    episode: 54,
+    chapter: 322,
+    source: 'chapter',
+  },
   // The Queen's Hand, the books' alone.
   {
     id: 'barristan-selmy',
@@ -251,8 +277,8 @@ const STEPS: (Text & {
   },
   {
     id: 'skahaz-mo-kandaq',
-    en: 'Former commander of Meereen’s city watch, replaced by Hizdahr',
-    it: 'Ex comandante della guardia cittadina di Meereen, sostituito da Hizdahr',
+    en: 'Former commander of Meereen’s city watch, dismissed by Hizdahr',
+    it: 'Ex comandante della guardia cittadina di Meereen, destituito da Hizdahr',
     episode: 58,
     chapter: 322,
     source: 'chapter',
@@ -309,6 +335,14 @@ const STATUS_STEPS: {
     value: 'deceased',
     episode: 58,
     chapter: 342,
+    source: 'chapter',
+  },
+  {
+    id: 'jhogo',
+    before: 'alive',
+    value: 'captured',
+    episode: 54,
+    chapter: 322,
     source: 'chapter',
   },
   {
@@ -525,6 +559,16 @@ describe('the steps one medium alone tells', () => {
           'status',
         ),
       ).toBe('alive')
+    }
+  })
+
+  it('keeps Jhogo’s captivity from a reader of the show', () => {
+    for (const view of [
+      reader('episode', 54),
+      reader('episode', EDGE.episode),
+      otherAtTheEnd('chapter'),
+    ]) {
+      expect(archive.latestOf(view, character('jhogo'), 'status')).toBe('alive')
     }
   })
 

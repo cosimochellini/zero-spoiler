@@ -27,7 +27,7 @@ Victarion's _Dance_ chapters.
   show facts from the Game of Thrones Wiki's episode and character pages. Every
   open point is under `unverified` in `game-of-thrones.json`.
 
-Counts: 4 filed (1 the show's alone, 3 the books' alone), 11 earlier records
+Counts: 4 filed (1 the show's alone, 3 the books' alone), 12 earlier records
 stepped, the rest pending, owner checks or omitted.
 
 ## Filed
@@ -36,26 +36,26 @@ Gates as episode / site chapter. Every record shows the placeholder bust
 (`PERSON`) until #1956 draws it, and is `pending` → #1968 in the relationship
 registry.
 
-| Record                          | Gate     | Naming                                                                                                                              |
-| ------------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| `moro` (show only)              | 51 / 344 | "The Red Woman", his own line: "slave of Khal Moro"                                                                                 |
-| `quentyn-martell` (books only)  | 56 / 315 | Daenerys VII (Chapter 43), Daenerys: "Tell me, Prince Quentyn, are you enchanted?"                                                  |
-| `tattered-prince` (books only)  | 54 / 297 | named at 278 by a sellsword in Volantis: "You'll ride to battle with the Tattered Prince"; first seen in The Windblown (Chapter 25) |
-| `skahaz-mo-kandaq` (books only) | 58 / 295 | Daenerys IV (Chapter 23), Hizdahr: "I do not doubt that Skahaz would soon have me confessing"                                       |
+| Record                          | Gate     | Naming                                                                                                                                                                                                 |
+| ------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `moro` (show only)              | 51 / 344 | "The Red Woman", his own line: "slave of Khal Moro"                                                                                                                                                    |
+| `quentyn-martell` (books only)  | 51 / 278 | named in _A Feast for Crows_: Doran, "Quentyn is the only coin Lord Ormond will accept" (247), and Arianne, "Was it the day that Quentyn was born" (266); first seen in The Merchant's Man (Chapter 6) |
+| `tattered-prince` (books only)  | 54 / 297 | named at 278 by a sellsword in Volantis: "You'll ride to battle with the Tattered Prince"; first seen in The Windblown (Chapter 25)                                                                    |
+| `skahaz-mo-kandaq` (books only) | 58 / 295 | Daenerys IV (Chapter 23), Hizdahr: "I do not doubt that Skahaz would soon have me confessing"                                                                                                          |
 
 - **Moro**: khal, his own khalasar, `deceased` at 54 / 344 ("Book of the
   Stranger"). The books' Khal Moro is a bit part of _A Game of Thrones_ that
   stage 1 left out; owner check whether he opens a book side.
-- **Quentyn Martell**: House Martell, `deceased` at 58 / 342 (The Queen's Hand,
-  the first chapter to tell it; he is burned at 340). Owner check: he is the
-  point of view of 278 and 297, where only narration names him on the pages
-  read.
+- **Quentyn Martell**: House Martell. His log and summary are 278's; enlisted in
+  the Windblown at 54 / 297, turned down by Daenerys at 56 / 315, `deceased` at
+  58 / 342 (The Queen's Hand, the first chapter to tell it; he is burned at
+  340).
 - **Tattered Prince**: captain of the Windblown, alive through the stage.
   Italian: "Principe Straccione", Italian Wikipedia's Secondi Figli page.
-- **Skahaz mo Kandaq**: commander of the city watch at 295; replaced at 322
-  (Daenerys VIII); Ser Barristan's ally, holding the city, at 342. Owner check:
-  first seen at 274 (Daenerys I), where only narration names him on the pages
-  read.
+- **Skahaz mo Kandaq**: commander of the city watch at 295; dismissed by Hizdahr
+  at 322 (Daenerys VIII; the command goes to Hizdahr's cousin Marghaz); Ser
+  Barristan's ally, holding the city, at 342. Owner check: first seen at 274
+  (Daenerys I), where only narration names him on the pages read.
 
 ## Earlier records stepped
 
@@ -83,6 +83,8 @@ The books' alone:
 - **Hizdahr** (`season-5.ts`): `captured` at 58 / 342. Barristan seizes him in
   The Kingbreaker (339), whose synopsis ends before the cell; The Queen's Hand
   speaks of his arrest, so the later chapter holds.
+- **Jhogo** (`season-1.ts`): a hostage of the Yunkai'i, `captured`, at 54 / 322
+  (Daenerys VIII); still held at 339.
 
 Checked, not stepped:
 
@@ -91,8 +93,7 @@ Checked, not stepped:
 - Drogon, Rhaegal and Viserion: their roles hold in both media.
 - Strong Belwas (books): poisoned at the pit (324) and on his feet in the
   council at 342; no status step.
-- Jhogo (books): a hostage of the Yunkai'i from 322, with Daario. Daario's books
-  side is #1988's; owner check whether Jhogo takes the same step.
+- Daario's books side, a hostage from 322 like Jhogo, is #1988's waiting pin.
 - The waiting pins of section 6 of `game-of-thrones-stage-6-waiting.md`,
   Hizdahr's books wedding among them, are #1988's; not touched here.
 
@@ -103,8 +104,7 @@ Show:
 - **Kinvara** (55): no page read quotes a line that says her name. The books
   have no Kinvara.
 - **Qhono** (60 on): named aloud only in season 7 on the pages read.
-- **Belicho Paenymion** and **Razdal mo Eraz** (54, 59): in synopses and credits
-  only.
+- **Belicho Paenymion** (54, 59): in synopses and credits only.
 - **Vala** (51 on): her page says season 6 gives her a name; no line is quoted.
 - **Ornela** (54): in synopses only.
 
@@ -112,14 +112,18 @@ Books:
 
 - **Gerris Drinkwater** and **Archibald Yronwood** (278 on): the quotes read say
   only "Drink", "Arch" and "Greenguts"; their naming at 315 is reported.
-- **Moqorro** (first seen at 305): the quotes read do not say his name; the crew
-  calls him the Black Flame.
 - **Reznak mo Reznak** (274 on): no quoted naming read.
 - **Galazza Galare** (274 on): the quotes say only her title, the Green Grace.
 - **Jhaqo** (343): in the synopsis only.
 - **Groleo, Marselen, Symon Stripeback, Yurkhaz zo Yunzak, Bloodbeard, Denzo
   D'han, Pretty Meris, Caggo, Kerwin, Khrazz, Hero and Marghaz zo Loraq**: bit
   parts with no quoted naming read.
+
+Every pending name was searched for in quoted speech across the whole cache, not
+only on its own page: A Wiki of Ice and Fire's chapter and character pages and
+both fandom wikis' pages read for the stage. Gerris speaks in one quote without
+being named, Galazza is named only in narration and in attributions, and Hero
+only in an editor's bracket. None is on file under another id.
 
 ## Omitted
 
@@ -134,3 +138,7 @@ Books:
   Second Sons, the Unsullied.
 - **Other groups:** Yezzan zo Qaggaz in both media, with Tyrion's road (#1957);
   places (#1941).
+- **Already filed:** Razdal mo Eraz (show 54, 59) is `grazdan-mo-eraz`
+  (`season-3.ts`), the show's name for the same envoy, with his end at 59.
+- **Filed by Tyrion's road (#1957):** Moqorro, books only, at 305, with his
+  steps in Victarion's service.

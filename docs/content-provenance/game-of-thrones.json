@@ -4747,11 +4747,15 @@
       "https://gameofthrones.fandom.com/wiki/Kovarro",
       "https://it.wikipedia.org/wiki/Dothraki#Jhogo",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12",
-      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_48"
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_48",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_55",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_67"
     ],
     "unverified": [
       "Show: AWOIAF says he is renamed Kovarro; Fandom redirects Jhogo to Rakharo and matches Kovarro to the book’s Rakharo. Filed as the books’ alone, with Kovarro left to a later stage.",
-      "Italian name rests on Italian Wikipedia alone."
+      "Italian name rests on Italian Wikipedia alone.",
+      "Stage 6 steps (#1955), the books' alone: status captured and role \"a hostage of the Yunkai'i\" at 322 (Daenerys VIII, Chapter 50: one of seven hostages given for the peace), ordered at 54 (\"Book of the Stranger\" lists the chapter). He is still held in The Queensguard (Chapter 55) and The Kingbreaker (Chapter 67). The chapters' text was not read."
     ]
   },
   "quaro": {
@@ -10019,6 +10023,8 @@
   },
   "quentyn-martell": {
     "sources": [
+      "https://awoiaf.westeros.org/index.php/Doran_Martell",
+      "https://awoiaf.westeros.org/index.php/Arianne_Martell",
       "https://awoiaf.westeros.org/index.php/Quentyn_Martell",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_6",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_25",
@@ -10029,10 +10035,10 @@
       "https://it.wikipedia.org/wiki/Casa_Martell"
     ],
     "unverified": [
-      "Book gate 315 (#1955): Daenerys VII (Chapter 43), Daenerys: \"Tell me, Prince Quentyn, are you enchanted?\" (A Wiki of Ice and Fire, Quentyn Martell, quotes; read through the Firecrawl tool). The chapter's text was not read.",
-      "Owner check: he is the point of view of The Merchant's Man (Chapter 6, site 278) and The Windblown (Chapter 25, site 297), where narration names him; no quoted line read says his name there.",
-      "Books only: the show has no Quentyn. Episode 56, the season-6 episode at the same point of the stage, only orders him, since no season-6 episode's \"In the books\" list names Chapter 43.",
-      "Status deceased at 342: The Queen's Hand (Chapter 70), dead after three days of the burns Rhaegal gave him in The Dragontamer (Chapter 68, site 340); \"No One\" lists Chapter 70 and orders it. His log stops at 315.",
+      "Book gate 278 (#1955): named aloud in A Feast for Crows before he is seen: Doran, \"Quentyn is the only coin Lord Ormond will accept\" (Chapter 21, site 247; A Wiki of Ice and Fire, Doran Martell, quotes), and Arianne, \"Was it the day that Quentyn was born\" (Chapter 40, site 266; Arianne Martell, quotes). First seen in The Merchant's Man (Chapter 6, site 278), so the record opens at the later of the two. The chapters' text was not read.",
+      "Role steps: enlisted in the Windblown under a false name at 297 (The Windblown, Chapter 25), ordered at 54; turned down by Daenerys as a husband at 315 (Daenerys VII, Chapter 43), ordered at 56. No season-6 episode lists either chapter, so each takes the episode at the same point of the stage.",
+      "Books only: the show has no Quentyn. Episode 51, the season-6 episode at the same point of the stage, only orders him, since no season-6 episode's \"In the books\" list names Chapter 6.",
+      "Status deceased at 342: The Queen's Hand (Chapter 70), dead after three days of the burns Rhaegal gave him in The Dragontamer (Chapter 68, site 340); \"No One\" lists Chapter 70 and orders it. His log stops at 278.",
       "Italian: \"Quentyn Martell\", Italian Wikipedia's Casa Martell section.",
       "Drawing: the placeholder bust (PERSON) until #1956 draws him."
     ]
@@ -10067,7 +10073,7 @@
       "Book gate 295 (#1955): Daenerys IV (Chapter 23), Hizdahr: \"I do not doubt that Skahaz would soon have me confessing\" (A Wiki of Ice and Fire, Skahaz mo Kandaq, quotes; read through the Firecrawl tool). The chapter's text was not read.",
       "Owner check: he is first seen in Daenerys I (Chapter 2, site 274), named there by narration on the pages read.",
       "Books only: the show has no Skahaz. \"No One\" (58), the first season-6 episode that lists Chapter 23, orders the record.",
-      "Role steps: replaced at the city watch by Hizdahr's cousin at 322 (Daenerys VIII, Chapter 50; \"Book of the Stranger\" lists it, but the step takes no episode before its record's 58); Ser Barristan's ally at 342 (The Queen's Hand, Chapter 70, which tells the city held after Hizdahr's arrest).",
+      "Role steps: dismissed from the city watch by Hizdahr, who gives it to his cousin Marghaz, at 322 (Daenerys VIII, Chapter 50; \"Book of the Stranger\" lists it, but the step takes no episode before its record's 58); Ser Barristan's ally at 342 (The Queen's Hand, Chapter 70, which tells the city held after Hizdahr's arrest).",
       "Italian: the name is kept.",
       "Drawing: the placeholder bust (PERSON) until #1956 draws him."
     ]

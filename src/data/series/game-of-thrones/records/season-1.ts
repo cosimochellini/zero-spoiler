@@ -10009,12 +10009,31 @@ export const season1: ThronesSaga = {
             en: 'Daenerys’s bloodrider',
           },
         },
+        // #1955: the books alone. In Daenerys VIII (Chapter 50, site 322) he
+        // is one of the seven hostages she gives the Yunkai'i for the peace;
+        // The Queensguard (327) calls them prisoners, and he is still held
+        // in The Kingbreaker (339) (A Wiki of Ice and Fire, Chapters 50, 55
+        // and 67). "Book of the Stranger" (54), which lists Chapter 50,
+        // only orders it and his status.
+        {
+          episode: 54,
+          chapter: 322,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere di sangue di Daenerys, ostaggio degli Yunkai’i',
+            en: 'Daenerys’s bloodrider, a hostage of the Yunkai’i',
+          },
+        },
       ],
       log: {
         it: 'È uno dei guerrieri dothraki incaricati di proteggere Daenerys. Quando Viserys la minaccia, gli getta la frusta al collo e lo trascina a terra.',
         en: 'He is one of the Dothraki warriors charged with protecting Daenerys. When Viserys threatens her, his whip catches Viserys around the neck and pulls him to the ground.',
       },
-      status: [{ episode: 3, chapter: 24, value: 'alive' }],
+      status: [
+        { episode: 3, chapter: 24, value: 'alive' },
+        // #1955: the books alone, as his role step.
+        { episode: 54, chapter: 322, source: 'chapter', value: 'captured' },
+      ],
       affiliation: [
         {
           episode: 3,

@@ -573,26 +573,55 @@ export const season6: ThronesSaga = {
         },
       ],
     },
-    // Books only: his log holds what The Merchant's Man (278), The
-    // Windblown (297) and Daenerys VII (315) tell. Corsairs kill three of
-    // his companions on the way; in Volantis no ship will take the rest to
-    // Meereen, so they join the Windblown under false names, and the
-    // company's captain sends them to Daenerys as feigned turncloaks. In
-    // Meereen he shows her a secret pact by which Viserys was to wed his
-    // sister Arianne, and offers himself instead; she is to wed Hizdahr
-    // (A Wiki of Ice and Fire, Chapters 6, 25 and 43, and Quentyn
-    // Martell).
+    // Books only: his log is The Merchant's Man's (278). He is the Prince of
+    // Dorne's son, sent by his father to Daenerys, whom he means to marry;
+    // corsairs kill three of his companions on the way, and in Volantis,
+    // disguised as a wine merchant's servant, he finds one ship that will
+    // take him, whose captain he does not trust (A Wiki of Ice and Fire,
+    // Chapter 6).
     'quentyn-martell': {
-      role: {
-        it: 'Figlio di Doran Martell, venuto a Meereen per sposare Daenerys',
-        en: 'Doran Martell’s son, come to Meereen to marry Daenerys',
-      },
+      role: [
+        {
+          episode: 51,
+          chapter: 278,
+          source: 'chapter',
+          value: {
+            it: 'Figlio di Doran Martell, in viaggio per sposare Daenerys',
+            en: 'Doran Martell’s son, travelling to marry Daenerys',
+          },
+        },
+        // The Windblown (Chapter 25, site 297): he and his two companions
+        // have joined the sellsword company under false names to reach
+        // Slaver's Bay. No season-6 episode lists the chapter; 54, at the
+        // same point of the stage, orders it.
+        {
+          episode: 54,
+          chapter: 297,
+          source: 'chapter',
+          value: {
+            it: 'Arruolato sotto falso nome nella Compagnia del Vento per raggiungere Daenerys',
+            en: 'Enlisted in the Windblown under a false name to reach Daenerys',
+          },
+        },
+        // Daenerys VII (Chapter 43, site 315): he tells her who he is and
+        // shows her a marriage pact between Dorne and her house, and she
+        // refuses to marry him. Ordered at 56 in the same way.
+        {
+          episode: 56,
+          chapter: 315,
+          source: 'chapter',
+          value: {
+            it: 'Figlio del principe di Dorne, respinto da Daenerys come marito',
+            en: 'Son of the Prince of Dorne, turned down by Daenerys as a husband',
+          },
+        },
+      ],
       log: {
-        it: 'Il principe Doran Martell lo manda in segreto oltre il mare dalla regina Daenerys, con pochi compagni. Tre di loro muoiono in un attacco di corsari durante il viaggio. A Volantis nessuna nave vuole portare a Meereen i superstiti, che si arruolano sotto falso nome nella Compagnia del Vento, una compagnia di mercenari al soldo di Yunkai. Il loro capitano li manda a Meereen fingendo che abbiano disertato. Lì Quentyn mostra a Daenerys un patto segreto, con cui Arianne, la sorella di Quentyn, era promessa in sposa a Viserys, il fratello di Daenerys, e si offre come marito al posto suo. Daenerys lo respinge: sta per sposare Hizdahr zo Loraq.',
-        en: 'Prince Doran Martell sends him across the sea in secret to Queen Daenerys, with a few companions. Three of them die when corsairs attack their ship on the way. In Volantis no ship will take the survivors to Meereen, so they sign on under false names with the Windblown, a sellsword company in the pay of Yunkai. The company’s captain sends them to Meereen to pose as deserters. There Quentyn shows Daenerys a secret pact that promised his sister Arianne in marriage to Daenerys’s brother Viserys, and offers himself as her husband in Viserys’s place. Daenerys turns him down: she is to marry Hizdahr zo Loraq.',
+        it: 'È il figlio di Doran Martell, il principe di Dorne, che lo manda da Daenerys a Meereen. Quentyn intende sposarla. Durante il viaggio per mare un attacco di corsari uccide tre dei suoi compagni. A Volantis si finge il servo di un mercante di vino e cerca una nave per Meereen, ma con la guerra alle porte quasi nessuno vuole andarci. L’unico capitano disposto a portarlo chiede tre volte il prezzo, e Quentyn è certo che voglia ucciderlo o venderlo come schiavo. Pensa anche di tornare a Dorne, ma sente di dover obbedire al padre.',
+        en: 'He is the son of Doran Martell, the Prince of Dorne, who sends him to Daenerys in Meereen. Quentyn means to marry her. On the voyage an attack by corsairs kills three of his companions. In Volantis he poses as a wine merchant’s servant and looks for a ship to Meereen, but with war coming hardly anyone will sail there. The one captain willing to take him asks three times the fare, and Quentyn is sure the man means to kill or enslave him. He thinks of going back to Dorne, but feels he must obey his father.',
       },
       status: [
-        { episode: 56, chapter: 315, source: 'chapter', value: 'alive' },
+        { episode: 51, chapter: 278, source: 'chapter', value: 'alive' },
         // The Queen's Hand (Chapter 70, site 342): he dies in the queen's
         // bed three days after Rhaegal's fire burns him in the dragons' pit
         // (The Dragontamer, Chapter 68, 340), and the chapter is the first
@@ -602,8 +631,8 @@ export const season6: ThronesSaga = {
       ],
       affiliation: [
         {
-          episode: 56,
-          chapter: 315,
+          episode: 51,
+          chapter: 278,
           source: 'chapter',
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
@@ -652,8 +681,8 @@ export const season6: ThronesSaga = {
             en: 'Commander of Meereen’s city watch',
           },
         },
-        // Daenerys VIII (Chapter 50, site 322): Hizdahr has given the city
-        // watch to his own cousin (A Wiki of Ice and Fire, Chapter 50).
+        // Daenerys VIII (Chapter 50, site 322): Hizdahr has dismissed him and
+        // given the city watch to his own cousin, Marghaz (A Wiki of Ice and Fire, Chapter 50).
         // "Book of the Stranger" (54) lists the chapter, but a step takes
         // no episode before its record's, so 58 orders it.
         {
@@ -661,8 +690,8 @@ export const season6: ThronesSaga = {
           chapter: 322,
           source: 'chapter',
           value: {
-            it: 'Ex comandante della guardia cittadina di Meereen, sostituito da Hizdahr',
-            en: 'Former commander of Meereen’s city watch, replaced by Hizdahr',
+            it: 'Ex comandante della guardia cittadina di Meereen, destituito da Hizdahr',
+            en: 'Former commander of Meereen’s city watch, dismissed by Hizdahr',
           },
         },
         // The Queen's Hand (Chapter 70, site 342): with Hizdahr held, he
@@ -911,23 +940,25 @@ export const season6: ThronesSaga = {
       },
       visual: { art: 'moro', tint: 'ocher' },
     },
-    // Books: Daenerys VII (site chapter 315), Daenerys to him: "Tell me,
-    // Prince Quentyn, are you enchanted?" (A Wiki of Ice and Fire, Quentyn
-    // Martell, quotes, citing Chapter 43). He is the point of view of The
-    // Merchant's Man (278) and The Windblown (297), where no quoted line
-    // read says his name (owner check). The show has no Quentyn. Episode
-    // 56, at the same point of the stage, only orders him: no season-6
-    // episode lists Chapter 43. Italian: Italian Wikipedia's Casa Martell.
+    // Books: named aloud before he is seen, in A Feast for Crows: Doran,
+    // "Quentyn is the only coin Lord Ormond will accept" (site chapter 247),
+    // and Arianne, "Was it the day that Quentyn was born" (266) (A Wiki of
+    // Ice and Fire, Doran Martell and Arianne Martell, quotes, citing
+    // Chapters 21 and 40). He is first seen in The Merchant's Man (site
+    // chapter 278), his own point of view, so he opens there. The show has
+    // no Quentyn. Episode 51, at the same point of the stage, only orders
+    // him: no season-6 episode lists Chapter 6. Italian: Italian
+    // Wikipedia's Casa Martell.
     {
       id: 'quentyn-martell',
       kind: 'character',
       source: 'chapter',
-      revealedAtEpisode: 56,
-      revealedAtChapter: 315,
+      revealedAtEpisode: 51,
+      revealedAtChapter: 278,
       name: { it: 'Quentyn Martell', en: 'Quentyn Martell' },
       summary: {
-        it: 'Un principe di Dorne che attraversa il mare per chiedere la mano della regina Daenerys.',
-        en: 'A prince of Dorne who crosses the sea to seek Queen Daenerys’s hand.',
+        it: 'Un principe di Dorne in viaggio verso Meereen per sposare Daenerys.',
+        en: 'A prince of Dorne travelling to Meereen to marry Daenerys.',
       },
       visual: { art: 'quentyn-martell', tint: 'orange' },
     },
