@@ -9,7 +9,15 @@
  */
 import * as stylex from '@stylexjs/stylex'
 
-import { color, dur, ease, rule, space, text } from '~/styles/tokens.stylex'
+import {
+  color,
+  dur,
+  ease,
+  rule,
+  space,
+  TAP,
+  text,
+} from '~/styles/tokens.stylex'
 
 /** The page grid and the back link, shared by every record page. */
 export const recordStyles = stylex.create({
@@ -47,6 +55,6 @@ export const recordStyles = stylex.create({
     transitionProperty: 'color, text-decoration-color',
     transitionTimingFunction: ease.out,
     whiteSpace: 'nowrap',
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
 })

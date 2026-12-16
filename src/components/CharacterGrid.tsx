@@ -5,7 +5,6 @@ import {
   use,
   useDeferredValue,
   useId,
-  useState,
 } from 'react'
 
 import { CatalogueSection } from '~/components/CatalogueSection'
@@ -54,9 +53,13 @@ export interface CharacterGridProps {
   /** The characters in evidence: the ones drawn as crests. */
   featuredCovered: CoveredRecord[]
   featuredOpen: SearchableCharacter[]
+  /** Moves the query; the page keeps it in the address. */
+  onQuery: (query: string) => void
   /** Asks for the shelves again after a failed call. */
   onRetry: () => void
   peek: (handle: string) => Promise<CharacterView>
+  /** The query as typed, read from the address. */
+  query: string
   /**
    * The shelves, asked for once the page is up. The crests are above the
    * fold and there are thirty-six of them; the shelves are three hundred and
@@ -90,11 +93,12 @@ export function CharacterGrid({
   featuredCovered,
   shelves,
   shelfCount,
+  onQuery,
   onRetry,
   peek,
+  query,
 }: CharacterGridProps): ReactElement {
   const fieldId = useId()
-  const [query, setQuery] = useState('')
   const trimmed = query.trim()
   // The field is never deferred; the lists behind it are.
   const needle = useDeferredValue(foldName(trimmed))
@@ -104,7 +108,7 @@ export function CharacterGrid({
     <div {...stylex.props(styles.book)}>
       <CharacterSearch
         fieldId={fieldId}
-        onQuery={setQuery}
+        onQuery={onQuery}
         query={query}
         status={
           <SearchStatus
@@ -118,7 +122,7 @@ export function CharacterGrid({
       {unmatched === null ? null : (
         <CharactersNoMatch
           fieldId={fieldId}
-          onQuery={setQuery}
+          onQuery={onQuery}
           sections={unmatched}
         />
       )}

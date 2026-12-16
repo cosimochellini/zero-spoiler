@@ -32,9 +32,12 @@ describe('the site bar', () => {
     // The bar's padding above and below its rows (`SiteBar.styles.ts`).
     const space = tokens.slice(tokens.indexOf('export const space'))
     const padding = 2 * rem(value(space, 'xs2'))
-    // A row is the least height of a control, the TAP of the bar's styles, at
-    // the default text size.
-    const tap = value(read('../components/SiteBar.styles.ts'), 'TAP')
+    // A row is the least height of a control, `TAP.target`, at the default
+    // text size.
+    const tap = value(
+      tokens.slice(tokens.indexOf('export const TAP')),
+      'target',
+    )
     const row = Number(tap.replace('px', '')) / 16
 
     for (const [key, rows] of [
