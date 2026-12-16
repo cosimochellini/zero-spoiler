@@ -17,9 +17,9 @@ chapter, at Raventree Hall and Pennytree.
   Cersei I, which reports on him, 326 (Chapter 54). _A Feast for Crows_ chapters
   that order a show step: The Prophet (227), Jaime V (259), Jaime VI (264),
   Jaime VII (270).
-- **Episodes.** "Home" (52), "Book of the Stranger" (54), "The Door" (55),
-  "Blood of My Blood" (56), "The Broken Man" (57), "No One" (58) and "The Winds
-  of Winter" (60).
+- **Episodes.** "The Red Woman" (51), "Home" (52), "Book of the Stranger" (54),
+  "The Door" (55), "Blood of My Blood" (56), "The Broken Man" (57), "No One"
+  (58) and "The Winds of Winter" (60).
 - **Order.** A show-only step takes the chapter its episode's "In the books"
   list gives for the scene, else 344. "The Door" lists _A Feast for Crows_ Sansa
   I (236) for Petyr Baelish's news of Riverrun, but that chapter tells of the
