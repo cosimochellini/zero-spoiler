@@ -549,7 +549,7 @@ export const season6: ThronesSaga = {
           chapter: 280,
           source: 'chapter',
           value: {
-            it: 'Mercenario alla guida di un gruppo diretto da Daenerys Targaryen',
+            it: 'Mercenario a capo di un gruppo in viaggio verso Daenerys Targaryen',
             en: 'Sellsword leading a party to Daenerys Targaryen',
           },
         },
@@ -636,8 +636,8 @@ export const season6: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Ha studiato alla Cittadella, ma non ha forgiato abbastanza anelli per diventare maestro. Con Duck raggiunge la lettiga di Illyrio Mopatis per accompagnare Tyrion Lannister fino al fiume. Durante il viaggio Haldon e Tyrion mettono alla prova ciò che l’altro ha imparato dai libri.',
-        en: 'He studied at the Citadel but did not earn enough links to become a maester. With Duck he meets Illyrio Mopatis’s litter, to take Tyrion Lannister on to the river. On the way Haldon and Tyrion test what the other has learned from books.',
+        it: 'Ha studiato alla Cittadella, ma non ha forgiato abbastanza anelli per diventare maestro. Con Duck raggiunge la lettiga di Illyrio Mopatis per accompagnare Tyrion Lannister fino al fiume. Durante il viaggio Haldon e Tyrion si mettono alla prova a vicenda su ciò che hanno imparato dai libri.',
+        en: 'He studied at the Citadel but did not earn enough links to become a maester. With Duck he meets Illyrio Mopatis’s litter, to take Tyrion Lannister on to the river. On the way Haldon and Tyrion each test what the other has learned from books.',
       },
       status: [
         { episode: 52, chapter: 280, source: 'chapter', value: 'alive' },
@@ -676,8 +676,8 @@ export const season6: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Figlio di un fabbro dell’Altopiano, ha spezzato le braccia all’erede del suo lord, che gli aveva preso la spada, ed è fuggito oltre il mare Stretto. È entrato nella Compagnia Dorata come apprendista fabbro. Griff lo ha preso con sé per insegnare l’uso delle armi a un ragazzo, e un anno dopo lo ha nominato cavaliere. Si fa chiamare ser Rolly Duckfield, dalle anatre che c’erano nel campo quel giorno.',
-        en: 'A blacksmith’s son from the Reach, he broke the arms of his lord’s heir, who had taken his sword, and fled across the narrow sea. He joined the Golden Company as an apprentice smith. Griff took him on to teach a boy to fight, and knighted him a year later. He calls himself Ser Rolly Duckfield, after the ducks in the field that day.',
+        it: 'Figlio di un fabbro dell’Altopiano, ha spezzato le braccia all’erede del suo lord, che gli aveva preso la spada, ed è fuggito oltre il mare Stretto. È entrato nella Compagnia Dorata come apprendista fabbro. Griff ha preso con sé Duck per insegnare l’uso delle armi a un ragazzo, e un anno dopo ha nominato Duck cavaliere. Si fa chiamare ser Rolly Duckfield, dalle anatre che c’erano nel campo quel giorno.',
+        en: 'A blacksmith’s son from the Reach, he broke the arms of his lord’s heir, who had taken his sword, and fled across the narrow sea. He joined the Golden Company as an apprentice smith. Griff took Duck on to teach a boy to fight, and knighted Duck a year later. He calls himself Ser Rolly Duckfield, after the ducks in the field that day.',
       },
       status: [
         { episode: 52, chapter: 280, source: 'chapter', value: 'alive' },
@@ -725,8 +725,8 @@ export const season6: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Sulla barca di Griff insegna la Fede dei Sette al ragazzo che viaggia con loro, e ogni mattina fa il bagno nel fiume. Quando Tyrion Lannister viene ripescato dal Rhoyne, lei gli fa uscire l’acqua dai polmoni. A Selhorys toglie le vesti da septa e si traveste da figlia di un mercante, per non far pensare a Westeros. Tyrion non riesce a capire chi sia davvero.',
-        en: 'On Griff’s boat she teaches the Faith of the Seven to the boy who travels with them, and she bathes in the river every morning. When Tyrion Lannister is pulled out of the Rhoyne, she forces the water from his lungs. In Selhorys she puts off her septa’s robes and dresses as a merchant’s daughter, so that nobody thinks of Westeros. Tyrion cannot work out who she really is.',
+        it: 'Sulla barca di Griff insegna la Fede dei Sette al ragazzo che viaggia con loro, e ogni mattina fa il bagno nel fiume. Quando Tyrion Lannister viene ripescato dal Rhoyne, lei gli fa uscire l’acqua dai polmoni. A Selhorys si toglie le vesti da septa e si traveste da figlia di un mercante, per non far pensare a Westeros. Tyrion non riesce a capire chi sia davvero.',
+        en: 'On Griff’s boat she teaches the Faith of the Seven to the boy who travels with them, and she bathes in the river every morning. When Tyrion Lannister is pulled out of the Rhoyne, she forces the water from his lungs. In Selhorys she takes off her septa’s robes and dresses as a merchant’s daughter, so that nobody thinks of Westeros. Tyrion cannot work out who she really is.',
       },
       status: [
         { episode: 54, chapter: 294, source: 'chapter', value: 'alive' },
@@ -792,8 +792,8 @@ export const season6: ThronesSaga = {
         en: 'Businesswoman of Volantis, once a slave',
       },
       log: {
-        it: 'Un triarca di Volantis l’ha comprata come schiava, l’ha liberata e l’ha sposata. Da quando il marito è morto, lei ne gestisce i moli e le navi da un tavolo della Casa del Mercante. Jorah Mormont le chiede un passaggio per raggiungere Daenerys Targaryen. Lei indica a Jorah e al suo prigioniero, Tyrion Lannister, una nave diretta a Qarth, e affida loro un messaggio per la regina: gli schiavi di Volantis la aspettano.',
-        en: 'A triarch of Volantis bought her as a slave, freed her and married her. Since her husband died she has run his docks and ships from a table at the Merchant’s House. Jorah Mormont asks her for passage to Daenerys Targaryen. She points Jorah and his captive, Tyrion Lannister, to a ship bound for Qarth, and gives them a message for the queen: the slaves of Volantis are waiting for her.',
+        it: 'Un triarca di Volantis l’ha comprata come schiava, l’ha liberata e l’ha sposata. Da quando il marito è morto, lei ne gestisce i moli e i magazzini da un tavolo della Casa del Mercante. Jorah Mormont le chiede un passaggio per raggiungere Daenerys Targaryen. Lei indica a Jorah e al suo prigioniero, Tyrion Lannister, una nave diretta a Qarth, e affida loro un messaggio per la regina: gli schiavi di Volantis la aspettano.',
+        en: 'A triarch of Volantis bought her as a slave, freed her and married her. Since her husband died she has run his docks and storehouses from a table at the Merchant’s House. Jorah Mormont asks her for passage to Daenerys Targaryen. She points Jorah and his captive, Tyrion Lannister, to a ship bound for Qarth, and gives them a message for the queen: the slaves of Volantis are waiting for her.',
       },
       status: [
         { episode: 55, chapter: 299, source: 'chapter', value: 'alive' },
@@ -817,7 +817,7 @@ export const season6: ThronesSaga = {
           chapter: 305,
           source: 'chapter',
           value: {
-            it: 'Sacerdote rosso mandato da Daenerys Targaryen',
+            it: 'Sacerdote rosso mandato in aiuto di Daenerys Targaryen',
             en: 'Red priest sent to Daenerys Targaryen',
           },
         },

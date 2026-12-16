@@ -5119,8 +5119,9 @@ export const season1: ThronesSaga = {
         // (episode 47), where Yezzan buys Jorah and then Tyrion, and Tyrion
         // X (Chapter 47, site 319), where Yezzan buys Tyrion and Penny and
         // then Jorah (Game of Thrones Wiki, the episode and Malko; A Wiki of
-        // Ice and Fire, Chapter 47). Yezzan is not filed, so the text does
-        // not name him.
+        // Ice and Fire, Chapter 47). Yezzan is filed for the books alone
+        // (#1957), and this step is the show's too, so the text does not name
+        // him.
         {
           episode: 47,
           chapter: 319,

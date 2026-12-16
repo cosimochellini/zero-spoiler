@@ -37,7 +37,7 @@ const RECORDS: {
     chapter: 280,
     role: {
       en: 'Sellsword leading a party to Daenerys Targaryen',
-      it: 'Mercenario alla guida di un gruppo diretto da Daenerys Targaryen',
+      it: 'Mercenario a capo di un gruppo in viaggio verso Daenerys Targaryen',
     },
     affiliation: { en: 'Griff’s party', it: 'Gruppo di Griff' },
   },
@@ -97,7 +97,7 @@ const RECORDS: {
     chapter: 305,
     role: {
       en: 'Red priest sent to Daenerys Targaryen',
-      it: 'Sacerdote rosso mandato da Daenerys Targaryen',
+      it: 'Sacerdote rosso mandato in aiuto di Daenerys Targaryen',
     },
     affiliation: {
       en: 'Red temple of Volantis',
