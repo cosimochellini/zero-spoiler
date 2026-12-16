@@ -624,7 +624,8 @@ inventory is
 
 The stage's places (#1838) add the places a scene is set in and one that both
 media name and neither visits, each with its own drawing and a point on the map:
-the House of Black and White and the Water Gardens in both media; Hardhome and
+the House of Black and White and the Water Gardens in both media; Hardhome in
+the show alone until stage 6 (#1984) opens its books' side at Jon VIII (311);
 Castle Stokeworth in the show alone; in the books alone Pebbleton, Hammerhorn,
 Old Wyk and Ten Towers in the Iron Islands, Duskendale, Hayford, Sow's Horn and
 the Whispers in the Crownlands, Shandystone and the Greenblood in Dorne, the
@@ -1142,11 +1143,11 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1620                                                                                    |
+| Dated timelines        | 1623                                                                                    |
 | Affiliation steps      | 405                                                                                     |
-| Status steps           | 641                                                                                     |
+| Status steps           | 645                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->
