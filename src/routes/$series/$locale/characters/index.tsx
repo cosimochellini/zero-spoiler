@@ -57,6 +57,21 @@ export const Route = createFileRoute('/$series/$locale/characters/')({
 })
 
 /**
+ * The query in the address, and the way to move it. A keystroke replaces the
+ * entry, so Back leaves the page rather than stepping through the letters.
+ */
+function useAddressQuery(): [string, (query: string) => void] {
+  const [params, onParams] = useAddressParams(parseCharacterParams)
+
+  return [
+    params.q ?? '',
+    (q) => {
+      onParams(parseCharacterParams({ q }), true)
+    },
+  ]
+}
+
+/**
  * The characters page, a catalogue.
  *
  * A signal book: the brand line and a count, then the featured crests on one
@@ -74,7 +89,7 @@ function CharactersPage(): ReactElement {
   useScrollToHashOnce()
 
   const peek = usePeek(liftCharacter)
-  const [params, onParams] = useAddressParams(parseCharacterParams)
+  const [query, onQuery] = useAddressQuery()
 
   // eslint-disable-next-line no-restricted-syntax -- flags in module state, read by the client loader, that the page has committed in the browser, hydration included
   useEffect(shelvesShown, [])
@@ -88,9 +103,7 @@ function CharactersPage(): ReactElement {
       <CharacterGrid
         featuredCovered={page.featuredCovered}
         featuredOpen={page.featuredOpen}
-        onQuery={(q) => {
-          onParams(parseCharacterParams({ q }), true)
-        }}
+        onQuery={onQuery}
         onRetry={() => {
           // The loader runs again in the browser and waits for the shelves.
           void router.invalidate({
@@ -98,7 +111,7 @@ function CharactersPage(): ReactElement {
           })
         }}
         peek={peek}
-        query={params.q ?? ''}
+        query={query}
         shelfCount={page.shelfCount}
         shelves={source}
       />
