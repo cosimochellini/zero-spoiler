@@ -301,7 +301,7 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     shadow(80, 184, 40),
   ],
   // A huge round boulder in tint, banded like the planet Jupiter, its far
-  // side hatched, coming down on a crater with open lines of its fall above
+  // side hatched, rushing over a crater with open lines of motion behind
   // it: Battle Cantabile: Jupiter, episode 96 / chapter 227.
   'battle-cantabile-jupiter': [
     { d: circle(80, 92, 46), role: 'accent' },
@@ -313,7 +313,7 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
       d: 'M112 112 l8 -6 M104 124 l8 -6 M94 132 l8 -6 M118 96 l6 -4',
       role: 'ambient',
     },
-    { d: 'M56 30 V12 M80 22 V4 M104 30 V12', role: 'ambient' },
+    { d: 'M24 74 H6 M28 92 H4 M24 110 H6', role: 'ambient' },
     { d: ellipse(80, 160, 66, 12), role: 'soft' },
     {
       d: 'M14 160 l-8 -4 M146 160 l8 -4 M40 170 l-4 8 M120 170 l4 8',
@@ -421,7 +421,7 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
   ],
   // The bullet-shaped flea of Ikalgo's rifle close up, in tint, with its
   // motion lines, and the rifle small behind it: Fleadom, fired at Killua
-  // from a cliff, episode 100 / chapter 236.
+  // from a high cliff, episode 100 / chapter 236.
   'fleadom': [
     ...moved(
       accented(IKALGO_FLEA.slice(0, 1)),
@@ -460,8 +460,8 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
   ],
   // A cave's ceiling with its stalactites and, from the tip of one, an
   // octopus tentacle hanging in tint, its suckers soft, over the ripples
-  // of the lake below: Ikalgo, out of the body he moved, after the lake's
-  // creatures tear it apart, episode 101 / chapter 238.
+  // of the lake below: Ikalgo, out of the body he moved once it was
+  // struck down, as the fight in the cave ends, episode 101 / chapter 238.
   'living-dead-dolls': [
     { d: 'M0 8 H160', role: 'soft' },
     {

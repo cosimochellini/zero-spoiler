@@ -1780,7 +1780,7 @@
       "#1019 final inventory disposition: existing-record. Existing character record phinks; retain its current gate and medium restriction. Appearance metadata supplies no alternate-medium naming proof.",
       "#1335: pharaoh nemes with the uraeus and necklace (Phinks/Appearance) in 3/4; no stripes, which the wiki does not give. Stage 96 / 226: Ripper Cyclotron, the arm wound before the punch (Phinks/Abilities; Chapter 226 page lists Episodes 96 and 97; Episode 96 shows the punch). Alternating outfits are no stage (owner ruling). Frames not viewed.",
       "#2146 Nen type and abilities: dated from the chapter and episode synopses through the Wiki API; manga pages and 2011 anime frames/timestamps not viewed.",
-      "#2146: the Nen row opens at Chapter 225 / Episode 96, where he readies Ripper Cyclotron; an earlier use in Yorknew City was not checked."
+      "#2146: the Nen row opens at Chapter 225 / Episode 96, where he readies Ripper Cyclotron. His first use is earlier, Zetsu in Yorknew City (Chapter 90); a later row is allowed and is kept, while Feitan gets none. Both earlier Yorknew rows are #2154."
     ]
   },
   "shalnark": {
@@ -8549,7 +8549,7 @@
     "unverified": [
       "Licensed manga page and 2011 episode timestamp not viewed.",
       "Italian ability name not verified; the English name is kept.",
-      "Opened where the boulder that looks like Jupiter crushes the Ant and leaves a crater, Chapter 227 / Episode 96.",
+      "Opened where the boulder that looks like Jupiter is conjured round Bonolenov, chases the Ant, crushes it and leaves a crater, Chapter 227 / Episode 96. Nothing says it falls, so the drawing's lines are motion, not a fall (wiki verifier, #2146).",
       "#2146 drawing: a round boulder banded like the planet Jupiter over a crater; the bands follow the name and the wiki's 'appearance similar to the planet Jupiter'. Frame not viewed."
     ]
   },
@@ -8642,7 +8642,7 @@
     "unverified": [
       "Licensed manga page and 2011 episode timestamp not viewed.",
       "Italian ability name not verified; the English name is kept.",
-      "Opened where the flea bullets first strike Killua and the shooter names the rifle, Chapter 236 / Episode 100.",
+      "Opened where the flea bullets first strike Killua, fired from a large rifle on a high cliff and named by the shooter, Chapter 236 / Episode 100. The air rifle and the wounds that do not stop bleeding are told only in Chapter 237, so the summary leaves them out (wiki verifier, #2146).",
       "#2146 drawing: the flea of Ikalgo's first drawing (shared IKALGO_FLEA) close up in tint, and his rifle (IKALGO_RIFLE) small behind it. Frame not viewed."
     ]
   },
@@ -8686,7 +8686,7 @@
     "unverified": [
       "Licensed manga page and 2011 episode timestamp not viewed.",
       "Italian ability name not verified; the English name is kept.",
-      "Named only in Chapter 269. Opened at Chapter 238 / Episode 101, where the lake's creatures eat the host body and the octopus Ikalgo climbs out of it; the 'man' at the rifle in Chapter 236 is not yet shown to be a host, so the later gate is kept.",
+      "Named only in Chapter 269. Chapter 237 already shows the host: Ikalgo comes out of the body when it is struck down. Opened at Chapter 238 / Episode 101, Ikalgo's record gate, where that scene ends; the summary tells only that the user comes out when the body is struck down (wiki verifier, #2146).",
       "#2146 drawing: a cave ceiling with stalactites and Ikalgo's tentacle hanging from one over the lake; the body itself is not drawn. Frame not viewed."
     ]
   },

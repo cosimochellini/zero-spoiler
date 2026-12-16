@@ -274,8 +274,8 @@ export const NEN_ABILITIES: FiledAbilities = {
       ['battle-cantabile-jupiter', 'Battle Cantabile: Jupiter'],
       [96, 227, 'teal'],
       {
-        en: 'Another piece of the same dance calls down a huge boulder that looks like the planet Jupiter. It crushes the opponent and leaves a crater.',
-        it: 'Un altro brano della stessa danza fa cadere un enorme macigno simile al pianeta Giove, che schiaccia l’avversario e lascia un cratere.',
+        en: 'Another piece of the same dance calls up a huge boulder that looks like the planet Jupiter. It chases the opponent, crushes them and leaves a crater.',
+        it: 'Un altro brano della stessa danza evoca un enorme macigno simile al pianeta Giove, che insegue l’avversario, lo schiaccia e lascia un cratere.',
       },
     ),
     ability(['love-shower', 'Love Shower'], [97, 227, 'teal'], {
@@ -291,8 +291,8 @@ export const NEN_ABILITIES: FiledAbilities = {
       it: 'Una palla simile a un piccolo sole si alza sopra l’avversario e lo brucia lentamente a morte. Più chi usa l’abilità è stato ferito, più brucia.',
     }),
     ability(['fleadom', 'Fleadom'], [100, 236, 'teal'], {
-      en: 'From a cliff far away, an air rifle fires fleas shaped like bullets. The wounds they leave do not stop bleeding.',
-      it: 'Da una scogliera lontana, un fucile ad aria spara pulci a forma di proiettile. Le ferite che lasciano non smettono di sanguinare.',
+      en: 'From far away on a high cliff, a large rifle fires fleas shaped like bullets.',
+      it: 'Da lontano, in cima a un’alta scogliera, un grosso fucile spara pulci a forma di proiettile.',
     }),
     ability(
       ['satellite-dragonflies', 'Satellite Dragonflies'],
@@ -307,8 +307,8 @@ export const NEN_ABILITIES: FiledAbilities = {
       it: 'Chi usa l’abilità vede attraverso gli occhi delle sue libellule, da molti punti di vista insieme, e indica la posizione del bersaglio con le coordinate di una griglia.',
     }),
     ability(['living-dead-dolls', 'Living Dead Dolls'], [101, 238, 'teal'], {
-      en: 'The user hides inside a human body and moves it as if it were his own. When the body is torn apart, he climbs out of it.',
-      it: 'Chi usa l’abilità si nasconde dentro un corpo umano e lo muove come se fosse il suo. Quando il corpo viene fatto a pezzi, ne esce.',
+      en: 'The user hides inside a human body and moves it as if it were his own. When the body is struck down, he comes out of it.',
+      it: 'Chi usa l’abilità si nasconde dentro un corpo umano e lo muove come se fosse il suo. Quando il corpo viene colpito a morte, ne esce.',
     }),
     ability(['perfect-plan', 'Perfect Plan'], [102, 242, 'teal'], {
       en: 'While the user holds his breath, nobody notices him, not even someone touching him.',

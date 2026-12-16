@@ -220,11 +220,11 @@ gives for its scene. Ripper Cyclotron is readied at the end of chapter 225 and
 lands in chapter 226, where it opens. Feitan's Pain Packer and its Rising Sun
 are two abilities on his page, both first shown in chapter 229.
 
-Living Dead Dolls is named only in chapter 269. It opens at chapter 238 /
-episode 101, where the lake's creatures eat the body Ikalgo moved and he climbs
-out of it; the man at the rifle in chapter 236 is not yet shown to be a body he
-moves. Satellite Dragonflies opens with Super Eye in chapter 237, the first
-chapter the wiki cites for Flutter's sight through his dragonflies.
+Living Dead Dolls is named only in chapter 269. Chapter 237 already shows the
+host: Ikalgo comes out of the body when it is struck down. The ability opens at
+chapter 238 / episode 101, Ikalgo's record gate, where that scene ends.
+Satellite Dragonflies opens with Super Eye in chapter 237, the first chapter the
+wiki cites for Flutter's sight through his dragonflies.
 
 Hagya uses Rental Pod to borrow Flutter's two abilities in chapter 248 and
 episode 104, and Grachan's Inamura in chapter 253; Grachan has no record, so
@@ -248,10 +248,12 @@ episode 106, so his rows are pinned there.
 | Komugi    | 108 / 257 (the King says she has awakened to Nen)  | not told by chapter 260 |
 | Meruem    | 108, anime only (a surge of aura)                  | not told by chapter 260 |
 
-Kalluto, Shalnark and Knov already had a Nen row. Feitan first uses Nen in
-Yorknew City, which files no row for him, so none is filed here either. Meruem's
-row is the anime's alone: episode 108 has him release a surge of aura as he
-plays Komugi, and no synopsis of chapters 257–260 does.
+Kalluto, Shalnark and Knov already had a Nen row. Phinks first uses Nen in
+Yorknew City (Zetsu, chapter 90); his row opens later, at chapter 225, which is
+allowed, while Feitan gets none. Both earlier Yorknew rows are #2154. Feitan
+first uses Nen in Yorknew City, which files no row for him, so none is filed
+here either. Meruem's row is the anime's alone: episode 108 has him release a
+surge of aura as he plays Komugi, and no synopsis of chapters 257–260 does.
 
 ## Other candidates
 
