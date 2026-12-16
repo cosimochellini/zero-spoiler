@@ -350,3 +350,12 @@ function valueIn(
     return Array.isArray(value) ? value.join(' ') : value
   }
 }
+
+describe('the chapter table at Rammot’s awakening', () => {
+  // His Nen row (82 / 194) is an anchor of both media: episode 82 adapts
+  // chapter 192 from page 8 to chapter 194, so the table ends it there
+  // (#2095), not at chapter 193.
+  it('ends episode 82 at chapter 194', () => {
+    expect(ARCHIVE.chapterAtEpisode(82)).toBe(194)
+  })
+})
