@@ -303,10 +303,13 @@ series' words. It opens only for a character the story has shown using Nen, as
 included, because it does not open at the record's gate. The Heavens Arena cast
 is filed: Water Divination and Wing's lesson tell Gon's, Killua's, Zushi's,
 Wing's, Hisoka's, Gido's and Kastro's types at chapter 60 / episode 35; Sadaso
-and Riehlvelt stay "not yet known". Later arcs' types are filed with their arcs.
+and Riehlvelt stay "not yet known". Greed Island files its cast's in #2094:
+Biscuit is told a Transmuter in the manga alone (chapter 158), and Binolt,
+Genthru, Razor, Tsezguerra and the returning Kalluto stay "not yet known". Later
+arcs' types are filed with their arcs.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
-and Yorknew City at their own gates (#924).
+and Yorknew City at their own gates (#924), and those of Greed Island (#2094).
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -322,9 +325,9 @@ type of the open abilities, a plate of the open ones with no type told, and one
 fog band for every covered ability, so a band never says a covered ability's
 type; an ability's own page is its stage and its reached users.
 `hasPage(series, 'abilities')` follows `kinds.includes('ability')`, and Hunter x
-Hunter declares the kind for its Heavens Arena and Yorknew City abilities
-(#924). The synthetic records in `src/test/abilities.ts` also exercise the
-ability pages and their user gates.
+Hunter declares the kind for its Heavens Arena, Yorknew City (#924) and Greed
+Island (#2094) abilities. The synthetic records in `src/test/abilities.ts` also
+exercise the ability pages and their user gates.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -1075,8 +1078,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
-| Chronicle stories         | 888, for 225 characters                                 |
-| Dated timelines           | 2794                                                    |
+| Chronicle stories         | 918, for 227 characters                                 |
+| Dated timelines           | 2796                                                    |
 | Affiliation steps         | 831                                                     |
 | Status steps              | 810                                                     |
 | Origins that link a place | 124                                                     |
@@ -1086,15 +1089,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 412                                                     |
+| Records                   | 419                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 28                                                      |
+| Nen abilities             | 35                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 412, one per record, plus 176 redrawings of 125 records |
+| Line drawings             | 419, one per record, plus 176 redrawings of 125 records |
 | Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1539                                                    |
+| Dated timelines           | 1550                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |

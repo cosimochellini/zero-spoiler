@@ -354,6 +354,11 @@ describe.each(LOADED_SERIES)(
       (c) => archive.dossierOf(c)?.status,
     )
     const NEN = casesOf(archive, 'nen', (c) => archive.dossierOf(c)?.nen)
+    const ABILITIES = casesOf(
+      archive,
+      'ability',
+      (c) => archive.dossierOf(c)?.ability,
+    )
     const ROLES = casesOf(archive, 'role', (c) => {
       const role = archive.dossierOf(c)?.role
 
@@ -523,6 +528,24 @@ describe.each(LOADED_SERIES)(
             values.filter((value, at) => value === values[at - 1]),
             label,
           ).toStrictEqual([])
+        }
+      }
+    })
+
+    it('opens a Nen row or an ability link no earlier than its record', () => {
+      // A character shown using Nen before the story names them takes the
+      // row at their own threshold (#2094): an entry below it would never
+      // show, so a pin there would hold nothing. A user's ability link is
+      // read the same way (it opens at the later of the two).
+      for (const cases of [NEN, ABILITIES]) {
+        for (const { character, label, timeline } of cases) {
+          const early = timeline.filter(
+            ({ chapter = Infinity, episode }) =>
+              episode < character.revealedAtEpisode
+              || chapter < character.revealedAtChapter,
+          )
+
+          expect(early, label).toStrictEqual([])
         }
       }
     })
