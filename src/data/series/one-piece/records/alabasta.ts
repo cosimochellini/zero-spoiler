@@ -103,10 +103,24 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 105,
       name: { it: 'Crocus', en: 'Crocus' },
       summary: {
-        it: 'Il guardiano del faro di Capo Gemello, un vecchio con la camicia a fiori che vive dentro la balena di cui si prende cura.',
+        it: 'Il guardiano del faro dei Promontori Gemelli, un vecchio con la camicia a fiori che vive dentro la balena di cui si prende cura.',
         en: 'The keeper of the Twin Cape lighthouse, an old man in a flowered shirt who lives inside the whale he looks after.',
       },
       visual: { art: 'crocus', tint: 'teal' },
+    },
+    {
+      id: 'twin-cape',
+      kind: 'place',
+      revealedAtEpisode: 62,
+      revealedAtChapter: 105,
+      // Gated with Crocus, whose summary names his lighthouse: he introduces
+      // himself as its keeper in chapter 103, so 105 is the safe later pin.
+      name: { it: 'Promontori Gemelli', en: 'Twin Cape' },
+      summary: {
+        it: 'I due fari ai piedi della Reverse Mountain, uno per lato del canale da cui le navi scendono nella Rotta Maggiore. Un vecchio ne custodisce uno, e lì una balena aspetta da cinquant’anni.',
+        en: 'The two lighthouses at the foot of Reverse Mountain, one on each side of the channel that brings ships down into the Grand Line. An old man keeps one of them, and a whale has waited there for fifty years.',
+      },
+      visual: { art: 'twin-cape', tint: 'teal' },
     },
     {
       id: 'mr-9',
@@ -770,14 +784,14 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 62,
           value: {
-            it: 'Guardiano del faro di Capo Gemello',
+            it: 'Guardiano del faro dei Promontori Gemelli',
             en: 'Keeper of the Twin Cape lighthouse',
           },
         },
         {
           episode: 400,
           value: {
-            it: 'Guardiano del faro di Capo Gemello; un tempo medico di bordo dei Pirati di Roger',
+            it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
             en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
           },
         },
