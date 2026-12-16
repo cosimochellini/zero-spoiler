@@ -276,6 +276,9 @@ group heads scroll instead, and the row names the group in view (#1380). A run
 of covered entries on a list, the landing's shelves or the hub's tour is one
 block at every width (`FogRun`, #1827): a dashed band of drifting fog that says
 how many and the next thresholds. It replaced the phone fold of #1381 and #1592.
+The places index is the exception: its covered stops are one line under the open
+ones (`FogLine` in `places/-index.tsx`), because one line suits a map's index
+(owner, 2026-12-16, #2077).
 
 Breakpoints are `min-width` queries in rem, written where they are used; there
 is no named scale. Three exceptions: `max-width: 39.99rem` for the bottom
@@ -343,6 +346,12 @@ plus a drawing's stroke drawing itself in. No layout property is animated. A
 page's title does not settle in with the bands, because it is the largest paint.
 Under `prefers-reduced-motion` spatial motion becomes a crossfade.
 
+A character's or a fruit's drawing and name travel from the tile the reader
+clicked to the record's page (`src/styles/morph.ts`); every other page
+crossfades. Abilities and arcs carry no transition because no tile morphs into
+their page (`-stage.tsx`), and place pages carry none because a map tile is not
+a drawing (owner, 2026-12-16, #2077).
+
 ## Exceptions to the impeccable skill
 
 These owner rulings override the impeccable skill and its craft floor. Every
@@ -368,8 +377,8 @@ pass, review and audit keeps them and reports none of them as a defect.
 - **Do** mark a link inside text with an underline. The accent sits within 3:1
   of the inks in every set, so colour alone cannot.
 - **Do** space siblings with `gap` in new work; see Layout for today's state.
-- **Do** keep controls at least 44px tall; a link in a list or a ledger is one
-  too (#1379). A link inside running text is the exception.
+- **Do** keep controls at least 44px tall (`TAP.target`); a link in a list or a
+  ledger is one too (#1379). A link inside running text is the exception.
 - **Do** keep running text to a measure of 52 to 66ch. In Instrument Sans a line
   holds about 1.4 characters per `ch`, so the 60 to 75 characters a line the
   impeccable skill asks for is about 44 to 54ch. The legal page sets 48ch, about

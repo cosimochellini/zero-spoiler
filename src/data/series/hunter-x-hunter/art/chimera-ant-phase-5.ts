@@ -90,7 +90,7 @@ const PITOU_SMALL = 'translate(96 120) scale(0.7) translate(-80 -104)'
  * low on the left with no face, and the cord that ties it to Neferpitou's
  * tail running to it from below.
  */
-const DOCTOR_BLYTHE: Stroke[] = [
+export const DOCTOR_BLYTHE: Stroke[] = [
   { d: circle(30, 112, 19) },
   { d: 'M20 129 C14 140 14 152 18 160 H42 C46 152 46 140 40 129' },
   {

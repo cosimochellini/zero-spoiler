@@ -5,8 +5,10 @@ import { ArchivePage } from '~/components/ArchivePage'
 import { CharacterGrid } from '~/components/CharacterGrid'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
+import { parseCharacterParams } from '~/lib/search/characterParams'
 import { seriesPageHead } from '~/routes/$locale/-head'
 import { requirePage } from '~/routes/$series/$locale/-found'
+import { useAddressParams } from '~/routes/$series/$locale/-params'
 import { usePeek } from '~/routes/$series/$locale/-peek'
 import {
   useScrollBackOnceTall,
@@ -18,6 +20,10 @@ import { seen, shelvesShown } from './-seen'
 import { fetchShelves, useShelvesSource } from './-shelves'
 
 export const Route = createFileRoute('/$series/$locale/characters/')({
+  // The query lives in the address, as on the other indexes, so a search can
+  // be shared and survives Back. Typing replaces the entry rather than
+  // pushing one per letter.
+  validateSearch: parseCharacterParams,
   beforeLoad: ({ context }) => {
     requirePage(context.series, 'characters')
   },
@@ -51,6 +57,21 @@ export const Route = createFileRoute('/$series/$locale/characters/')({
 })
 
 /**
+ * The query in the address, and the way to move it. A keystroke replaces the
+ * entry, so Back leaves the page rather than stepping through the letters.
+ */
+function useAddressQuery(): [string, (query: string) => void] {
+  const [params, onParams] = useAddressParams(parseCharacterParams)
+
+  return [
+    params.q ?? '',
+    (q) => {
+      onParams(parseCharacterParams({ q }), true)
+    },
+  ]
+}
+
+/**
  * The characters page, a catalogue.
  *
  * A signal book: the brand line and a count, then the featured crests on one
@@ -68,6 +89,7 @@ function CharactersPage(): ReactElement {
   useScrollToHashOnce()
 
   const peek = usePeek(liftCharacter)
+  const [query, onQuery] = useAddressQuery()
 
   // eslint-disable-next-line no-restricted-syntax -- flags in module state, read by the client loader, that the page has committed in the browser, hydration included
   useEffect(shelvesShown, [])
@@ -81,6 +103,7 @@ function CharactersPage(): ReactElement {
       <CharacterGrid
         featuredCovered={page.featuredCovered}
         featuredOpen={page.featuredOpen}
+        onQuery={onQuery}
         onRetry={() => {
           // The loader runs again in the browser and waits for the shelves.
           void router.invalidate({
@@ -88,6 +111,7 @@ function CharactersPage(): ReactElement {
           })
         }}
         peek={peek}
+        query={query}
         shelfCount={page.shelfCount}
         shelves={source}
       />

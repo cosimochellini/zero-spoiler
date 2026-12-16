@@ -45,4 +45,14 @@ export function softened(strokes: Stroke[]): Stroke[] {
   })
 }
 
+/**
+ * The same strokes with the first, the object's outline, put in tint: an
+ * ability drawing that reuses its user's stage geometry (#2094, #2095).
+ */
+export function accented(strokes: Stroke[]): Stroke[] {
+  return strokes.map((stroke, at) =>
+    at === 0 ? { ...stroke, role: 'accent' } : stroke,
+  )
+}
+
 export { type Stroke } from '~/lib/view/records'

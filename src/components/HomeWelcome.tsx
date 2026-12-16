@@ -19,6 +19,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
@@ -157,7 +158,7 @@ const styles = stylex.create({
     outlineStyle: 'solid',
     outlineWidth: rule.fine,
     whiteSpace: 'nowrap',
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
   dismiss: { color: color.muted },
 })

@@ -195,10 +195,14 @@ describe.each(LOADED)('every index of $series.slug', (archive) => {
         <CharacterGrid
           featuredCovered={page.featuredCovered}
           featuredOpen={page.featuredOpen}
+          onQuery={() => {
+            // No query is typed here.
+          }}
           onRetry={() => {
             // Nothing to ask again: the shelves are here.
           }}
           peek={peekPending()}
+          query=""
           shelfCount={page.shelfCount}
           shelves={shelvesPage(r)}
         />,

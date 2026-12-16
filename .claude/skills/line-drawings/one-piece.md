@@ -133,7 +133,8 @@ about ten spoilers: Bon Clay (#1264), Apoo (#1271), Bonney (#1272), Cracker
   verification". The PR body includes the mapping diff, with an explicit "no
   changes" when empty, and the separate counts.
 - **Stage screenshots.** For characters with redrawings, run `npm run build`
-  then `npm run art:shots -- <id> [<id>…]`. It needs installed Chrome
+  then `npm run art:shots -- <id> [<id>…]` (`--series <slug>` for another
+  series; One Piece when left out). It needs installed Chrome
   (`CHROME_PATH` overrides its executable) and manages its own preview server.
   Read `.gate/shots/<ids-joined-with-+>.png`: each redrawing has four crest
   cells then four tile cells, at episode − 1, episode, chapter − 1 and

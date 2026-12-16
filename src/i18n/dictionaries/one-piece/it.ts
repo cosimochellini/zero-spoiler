@@ -42,6 +42,7 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'places.arc': 'Saga',
   'places.saga': 'Saga',
   'chart.seeSaga': 'La tua saga',
+  'place.order': 'Tappa {index} di {total}',
   'characters.count':
     '{count} personaggi, nell’ordine in cui compaiono nell’anime. Quelli nella nebbia non compaiono nei risultati della ricerca.',
   'characters.featuredLede':

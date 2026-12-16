@@ -24,6 +24,15 @@ export const ISLES: Record<string, string> = {
     'M-20 8C-19-1-12-8-2-11C6-13 14-10 19-4C21 2 17 10 8 12C-2 13-20 14-20 8ZM-8-1L0-8L8-4',
   // The Baratie: the restaurant ship shaped like a fish.
   'baratie': 'M-18 0C-12-9 6-10 14-2L21-8V8L14 2C6 10-12 9-18 0ZM-9-1H5',
+  // Cocoyasi Village: a long island, the village's mandarin trees on it.
+  'cocoyasi-village':
+    'M-21 5C-20-4-11-9 0-9C11-9 21-5 21 3C21 10 11 12 0 12C-11 12-21 11-21 5ZM-10 0C-10-4-4-4-4 0C-4 3-10 3-10 0M2 0C2-4 8-4 8 0C8 3 2 3 2 0',
+  // Loguetown: an island of roofs, the scaffold standing in its square.
+  'loguetown':
+    'M-20 6C-20-2-11-7 0-7C11-7 20-2 20 6C20 11 11 12 0 12C-11 12-20 11-20 6ZM-4 -2V-16H4V-2M-6-16H6M-14 0L-11-4L-8 0M8 0L11-4L14 0',
+  // Twin Cape: two capes at the foot of the mountain, a lighthouse on each.
+  'twin-cape':
+    'M-21 12V-6L-6 4V12ZM21 12V-6L6 4V12ZM-14-1V-10H-11V-1M11-1V-10H14V-1',
   // Cactus Island: rounded peaks over Whisky Peak's town.
   'whisky-peak':
     'M-20 10C-20 3-17 1-14 1V-8C-14-13-8-13-8-8V0H-4V-12C-4-17 3-17 3-12V0H7V-7C7-12 13-12 13-7V2C17 2 20 5 20 10Z',
@@ -46,6 +55,9 @@ export const ISLES: Record<string, string> = {
   // Angel Island: a town on the cloud.
   'angel-island':
     'M-21 6C-23 0-17-4-12-1C-10-6-3-7 0-3C3-7 10-6 12-1C17-4 23 0 21 6C17 10-17 10-21 6ZM-5-3V-7H5V-3',
+  // Long Ring Long Land: a long, flat island, its trees stretched tall.
+  'long-ring-long-land':
+    'M-22 6C-18 2 18 2 22 6C18 10-18 10-22 6ZM-10 4V-14M-10-14C-12-10-12-6-10-4M4 4V-18M4-18C2-12 2-6 4-4M14 5V-8',
   // Water Seven: the round city on the water, the fountain at its top.
   'water-seven':
     'M-20 0C-20-11-11-16 0-16C11-16 20-11 20 0C20 11 11 16 0 16C-11 16-20 11-20 0ZM-10 0C-10-6-6-9 0-9C6-9 10-6 10 0C10 6 6 9 0 9C-6 9-10 6-10 0ZM0-9V-16',

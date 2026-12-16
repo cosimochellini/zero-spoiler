@@ -9,6 +9,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
   z,
 } from '~/styles/tokens.stylex'
@@ -84,8 +85,8 @@ export const styles = stylex.create({
     insetBlockStart: space.xs,
     insetInlineEnd: space.xs,
     position: 'absolute',
-    height: '44px',
-    width: '44px',
+    height: TAP.target,
+    width: TAP.target,
   },
 
   // The stop's number, over the card, clear of the ✕.
@@ -96,7 +97,7 @@ export const styles = stylex.create({
     fontVariantNumeric: 'tabular-nums',
     fontWeight: 700,
     letterSpacing: '0.1em',
-    paddingInlineEnd: '44px',
+    paddingInlineEnd: TAP.target,
     textTransform: 'uppercase',
     minHeight: '1lh',
   },
@@ -145,6 +146,6 @@ export const styles = stylex.create({
     transitionDuration: dur.micro,
     transitionProperty: 'color',
     transitionTimingFunction: ease.out,
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
 })

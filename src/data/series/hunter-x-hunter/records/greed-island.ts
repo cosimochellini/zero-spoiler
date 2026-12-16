@@ -504,6 +504,19 @@ export const greedIsland: HunterSaga = {
       ],
     },
     'genthru': {
+      // He blows up Jispa's face with Little Flower in chapter 142 and
+      // explains Countdown in chapter 143, before chapter 144 names him; the
+      // anime never names him (#1019). His type is told only outside the
+      // story.
+      nen: [{ episode: 65, chapter: 144, source: 'chapter', value: 'unknown' }],
+      ability: [
+        {
+          episode: 65,
+          chapter: 144,
+          source: 'chapter',
+          value: ['little-flower', 'countdown-bomb'],
+        },
+      ],
       chronicle: greedIslandChronicles.genthru,
       relationships: greedIslandRelationships.genthru,
       role: { it: 'Capo del Boomer', en: 'Bomber leader' },
@@ -560,6 +573,13 @@ export const greedIsland: HunterSaga = {
       ],
     },
     'razor': {
+      // He spikes a ball of aura into the Troupe's boat, chapter 145 and
+      // episode 65, before episode 67 names him: pinned at his gate. The
+      // story never tells his type.
+      nen: [{ episode: 67, chapter: 145, value: 'unknown' }],
+      // He summons his devils for the dodgeball match, chapter 161 and
+      // episode 69.
+      ability: [{ episode: 69, chapter: 161, value: ['fourteen-devils'] }],
       chronicle: greedIslandChronicles.razor,
       relationships: greedIslandRelationships.razor,
       role: { it: 'Creatore di Greed Island', en: 'Greed Island creator' },
@@ -636,6 +656,25 @@ export const greedIsland: HunterSaga = {
     },
 
     'biscuit-krueger': {
+      nen: [
+        // She shows Gon and Killua a number drawn in aura, chapter 136 and
+        // episode 62, before chapter 137 names her: pinned at her gate.
+        { episode: 62, chapter: 137, value: 'unknown' },
+        // Hisoka judges her a Transmuter on meeting her, chapter 158; episode
+        // 68 leaves the line out.
+        { episode: 68, chapter: 158, source: 'chapter', value: 'transmuter' },
+      ],
+      ability: [
+        // She shows Killua Cookie, chapter 171 and episode 72.
+        { episode: 72, chapter: 171, value: ['magical-esthetician'] },
+        // Chimera Ant (#2095): Cookie's Piano Massage rests Gon and Killua,
+        // chapter 201 and episode 86.
+        {
+          episode: 86,
+          chapter: 201,
+          value: ['magical-esthetician', 'piano-massage'],
+        },
+      ],
       chronicle: [
         ...greedIslandChronicles['biscuit-krueger'],
         ...chimeraAntPhase2Chronicles['biscuit-krueger'],
@@ -780,6 +819,11 @@ export const greedIsland: HunterSaga = {
       ],
     },
     'binolt': {
+      // He cuts and eats Biscuit's hair in chapter 137 and episode 63, a
+      // chapter before he is named: pinned at his gate. The story never
+      // tells his type.
+      nen: [{ episode: 63, chapter: 138, value: 'unknown' }],
+      ability: [{ episode: 63, chapter: 138, value: ['scissor-hands'] }],
       chronicle: greedIslandChronicles.binolt,
       relationships: greedIslandRelationships.binolt,
       role: {
@@ -882,6 +926,9 @@ export const greedIsland: HunterSaga = {
       ],
     },
     'tsezguerra': {
+      // He leaps with aura in his feet to prove his worth, chapter 160 and
+      // episode 69. The story never tells his type.
+      nen: [{ episode: 69, chapter: 160, value: 'unknown' }],
       chronicle: greedIslandChronicles.tsezguerra,
       relationships: greedIslandRelationships.tsezguerra,
       role: [

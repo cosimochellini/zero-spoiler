@@ -18,6 +18,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
@@ -249,7 +250,7 @@ const styles = stylex.create({
     justifySelf: 'start',
     letterSpacing: '0.12em',
     textTransform: 'uppercase',
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
   // One row that scrolls on its own and snaps to a tile, inside the page's
   // width: the page itself never scrolls sideways.

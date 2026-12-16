@@ -35,7 +35,7 @@ export const waterSeven: OnePieceSaga = {
   name: { it: 'Saga di Water Seven', en: 'Water Seven Saga' },
   entries: [
     {
-      id: 'long-ring-long-land',
+      id: 'long-ring-long-land-arc',
       kind: 'arc',
       revealedAtEpisode: 207,
       revealedAtChapter: 304,
@@ -45,7 +45,7 @@ export const waterSeven: OnePieceSaga = {
         it: 'Un’isola lunghissima e sottile, dove alberi e animali sono stirati per il lungo e una ciurma sfida chi approda a una gara con gli uomini in palio.',
         en: 'A very long, very thin island where the trees and the animals are stretched out lengthwise, and a crew challenges whoever lands to a contest for crewmates.',
       },
-      visual: { art: 'long-ring-long-land', tint: 'acid' },
+      visual: { art: 'long-ring-long-land-arc', tint: 'acid' },
     },
     {
       id: 'foxy',
@@ -102,6 +102,20 @@ export const waterSeven: OnePieceSaga = {
         en: 'An old man who built the tallest stilts in the world, found out at the top that he was afraid of heights, and spent ten years up there until a passing pirate broke the bamboo.',
       },
       visual: { art: 'tonjit', tint: 'sand' },
+    },
+    {
+      id: 'long-ring-long-land',
+      kind: 'place',
+      revealedAtEpisode: 207,
+      revealedAtChapter: 305,
+      // Episode 207 names it in its title card; in chapter 305 Tonjit says
+      // its name, where 304 only shows the island.
+      name: { it: 'Long Ring Long Land', en: 'Long Ring Long Land' },
+      summary: {
+        it: 'Un’isola piatta ed erbosa della Rotta Maggiore dove tutto cresce in lunghezza: il bambù, gli alberi, gli animali.',
+        en: 'A flat, grassy island on the Grand Line where everything grows long: the bamboo, the trees, the animals.',
+      },
+      visual: { art: 'long-ring-long-land', tint: 'acid' },
     },
     {
       id: 'itomimizu',
@@ -766,8 +780,12 @@ export const waterSeven: OnePieceSaga = {
         },
       ],
       origin: [
+        // Held to 315, where the table already opens episode 208: chapter 305
+        // tells his tribe, but a pin there would move the table.
         {
           episode: 208,
+          chapter: 315,
+          place: 'long-ring-long-land',
           value: {
             it: 'Long Ring Long Land, Rotta Maggiore',
             en: 'Long Ring Long Land, Grand Line',
