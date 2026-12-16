@@ -303,10 +303,15 @@ series' words. It opens only for a character the story has shown using Nen, as
 included, because it does not open at the record's gate. The Heavens Arena cast
 is filed: Water Divination and Wing's lesson tell Gon's, Killua's, Zushi's,
 Wing's, Hisoka's, Gido's and Kastro's types at chapter 60 / episode 35; Sadaso
-and Riehlvelt stay "not yet known". Later arcs' types are filed with their arcs.
+and Riehlvelt stay "not yet known". Chimera Ant files its first chapters' cast
+in #2095, through chapter 222: Palm is told an Enhancer (chapter 200) and Shoot
+a Manipulator (chapter 212); Kite, Pokkle, Rammot, Neferpitou, Knov, Morel,
+Knuckle, Colt and Netero stay "not yet known". Later arcs' types are filed with
+their arcs.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
-and Yorknew City at their own gates (#924).
+and Yorknew City at their own gates (#924), and those Chimera Ant first shows
+through chapter 222 (#2095).
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -1086,15 +1091,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 412                                                     |
+| Records                   | 424                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 28                                                      |
+| Nen abilities             | 40                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 412, one per record, plus 176 redrawings of 125 records |
+| Line drawings             | 424, one per record, plus 176 redrawings of 125 records |
 | Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1539                                                    |
+| Dated timelines           | 1560                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |

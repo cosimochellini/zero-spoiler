@@ -636,6 +636,9 @@ export const greedIsland: HunterSaga = {
     },
 
     'biscuit-krueger': {
+      // Chimera Ant (#2095): Cookie's Piano Massage rests Gon and Killua,
+      // chapter 201 and episode 86.
+      ability: [{ episode: 86, chapter: 201, value: ['piano-massage'] }],
       chronicle: [
         ...greedIslandChronicles['biscuit-krueger'],
         ...chimeraAntPhase2Chronicles['biscuit-krueger'],

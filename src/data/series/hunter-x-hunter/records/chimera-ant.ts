@@ -123,6 +123,12 @@ export const chimeraAnt: HunterSaga = {
       ],
     },
     'neferpitou': {
+      // Rammot feels the Royal Guard's aura in chapter 197, before chapter
+      // 198 names Neferpitou: pinned at the gate (#2095).
+      nen: [{ episode: 84, chapter: 198, value: 'unknown' }],
+      // An aura with a face forms as Neferpitou decides to fix Kite's
+      // body, chapter 200 and episode 86.
+      ability: [{ episode: 86, chapter: 200, value: ['doctor-blythe'] }],
       chronicle: [
         ...chimeraAntPhase1Chronicles.neferpitou,
         ...chimeraAntPhase2Chronicles.neferpitou,

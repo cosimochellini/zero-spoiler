@@ -73,7 +73,7 @@ const BISCUIT_GEM: Stroke[] = [
  * the masseuse Biscuit forms out of aura, with drops of her aura lotion as
  * open lines. No figure and no face.
  */
-const BISCUIT_COOKIE: Stroke[] = [
+export const BISCUIT_COOKIE: Stroke[] = [
   {
     d: 'M126 14 V40 Q116 44 112 54 Q111 59 116 57 L125 50 V66 Q128 72 131 66 V70 Q134 76 137 70 V69 Q140 75 143 69 V66 Q146 71 149 65 V40 L152 14',
   },

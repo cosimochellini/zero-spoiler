@@ -194,6 +194,19 @@ export const ABILITY_SCENES = {
   'black-voice': [53, 98],
   'gallery-fake': [53, 100],
   'memory-bomb': [56, 112],
+  // Chimera Ant, chapters 186–222 (#2095).
+  'crazy-slots': [76, 193],
+  'red-arrow': [79, 190],
+  'orange-arrow': [80, 190],
+  'thunderbolt': [81, 191],
+  'scissors': [82, 193],
+  'silent-waltz': [83, 196],
+  'doctor-blythe': [86, 200],
+  'piano-massage': [86, 201],
+  'hide-and-seek': [86, 202],
+  'deep-purple': [86, 202],
+  'hakoware': [90, 210],
+  'hotel-rafflesia': [90, 212],
 }
 
 /**

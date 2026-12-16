@@ -11,6 +11,50 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // Fixed scene pins for the reviewed dossiers. Each ability value lists the
 // links the character has by then.
 const TIMELINES: Timeline[] = [
+  // Chimera Ant, chapters 186–222 (#2095).
+  ['kite', 'nen', [[76, 192, 'unknown']]],
+  [
+    'kite',
+    'ability',
+    [
+      [76, 193, 'crazy-slots'],
+      [83, 196, 'crazy-slots silent-waltz'],
+    ],
+  ],
+  ['pokkle', 'nen', [[79, 190, 'unknown']]],
+  [
+    'pokkle',
+    'ability',
+    [
+      // Chapter 190 shows both arrows; episode 80 adds the second.
+      [79, 190, 'red-arrow', 'episode'],
+      [80, 190, 'red-arrow orange-arrow'],
+    ],
+  ],
+  ['killua', 'ability', [[81, 191, 'thunderbolt']]],
+  ['gon-freecss', 'ability', [[82, 193, 'scissors']]],
+  ['rammot', 'nen', [[82, 194, 'unknown']]],
+  ['neferpitou', 'nen', [[84, 198, 'unknown']]],
+  ['neferpitou', 'ability', [[86, 200, 'doctor-blythe']]],
+  ['palm-siberia', 'nen', [[86, 200, 'enhancer']]],
+  [
+    'shoot-mcmahon',
+    'nen',
+    [
+      [86, 200, 'unknown'],
+      [90, 212, 'manipulator'],
+    ],
+  ],
+  ['shoot-mcmahon', 'ability', [[90, 212, 'hotel-rafflesia']]],
+  ['biscuit-krueger', 'ability', [[86, 201, 'piano-massage']]],
+  ['knov', 'nen', [[86, 202, 'unknown']]],
+  ['knov', 'ability', [[86, 202, 'hide-and-seek']]],
+  ['morel-mackernasey', 'nen', [[86, 202, 'unknown']]],
+  ['morel-mackernasey', 'ability', [[86, 202, 'deep-purple']]],
+  ['knuckle-bine', 'nen', [[87, 203, 'unknown']]],
+  ['knuckle-bine', 'ability', [[90, 210, 'hakoware']]],
+  ['colt', 'nen', [[92, 214, 'unknown']]],
+  ['netero', 'nen', [[92, 215, 'unknown']]],
   [
     'kurapika',
     'ability',

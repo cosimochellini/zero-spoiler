@@ -592,6 +592,9 @@ const earlyExam: HunterSaga = {
       ],
       // The water overflows.
       nen: wingsPupil('enhancer'),
+      // Chimera Ant (#2095): Scissors cuts an Ant in two, chapter 193 and
+      // episode 82.
+      ability: [{ episode: 82, chapter: 193, value: ['scissors'] }],
       affiliation: [
         { episode: 1, value: APPLICANT },
         {
@@ -1494,6 +1497,9 @@ const earlyExam: HunterSaga = {
       ],
       // The water turns sweet.
       nen: wingsPupil('transmuter'),
+      // Chimera Ant (#2095): Thunderbolt stuns Rammot, chapter 191 and
+      // episode 81.
+      ability: [{ episode: 81, chapter: 191, value: ['thunderbolt'] }],
       affiliation: [
         {
           episode: 4,
@@ -1786,6 +1792,10 @@ const earlyExam: HunterSaga = {
       ],
     },
     'netero': {
+      // Chimera Ant (#2095): he fills the room with his aura before going
+      // in to save the Queen, chapter 215 and episode 92, the first scene
+      // the synopses show him using it in.
+      nen: [{ episode: 92, chapter: 215, value: 'unknown' }],
       relationships: [
         ...NETERO_ROWS,
         {
