@@ -31,6 +31,7 @@ export const alabastaChronicles = {
     },
     {
       episode: 88,
+      chapter: 149,
       value: {
         title: { it: 'Sette forme, da solo', en: 'Seven forms, alone' },
         body: {

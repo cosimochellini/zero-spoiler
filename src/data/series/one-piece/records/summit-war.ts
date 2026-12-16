@@ -827,7 +827,7 @@ export const summitWar: OnePieceSaga = {
       name: { it: 'Hercules', en: 'Heracles' },
       summary: {
         it: 'Un guerriero chiuso in un’armatura a forma di scarabeo, che salva un naufrago da un coleottero gigante, propone di mangiare l’insetto e poi lo salva di nuovo da una pianta carnivora.',
-        en: 'A warrior sealed in beetle-shaped armour who saves a castaway from a giant beetle, offers to eat it, and saves him again from a man-eating plant.',
+        en: 'A warrior sealed in beetle-shaped armour who saves a castaway from a giant beetle, proposes eating it, and saves him again from a man-eating plant.',
       },
       visual: { art: 'heracles', tint: 'green' },
     },
@@ -2932,7 +2932,7 @@ export const summitWar: OnePieceSaga = {
       },
       log: {
         it: 'Gira per le foreste dell’arcipelago di Boin chiuso in un’armatura da scarabeo, con l’elmo, la maschera e un mantello viola. Salva un naufrago da un coleottero gigante e poi gli propone di mangiare l’insetto, lasciandolo sconvolto. Quando una pianta carnivora prova a divorare il nuovo arrivato, lo salva di nuovo.',
-        en: 'He roams the forests of the Boin Archipelago sealed in beetle armour, with a helmet, a mask and a purple cape. He saves a castaway from a giant beetle and then suggests they eat it, to the newcomer’s shock. When a man-eating plant tries to swallow the newcomer, he saves him again.',
+        en: 'He roams the forests of the Boin Archipelago sealed in beetle armour, with a helmet, a mask and a purple cape. He saves a castaway from a giant beetle and then proposes eating it, to the newcomer’s shock. When a man-eating plant tries to swallow the newcomer, he saves him again.',
       },
       status: [{ episode: 420, value: 'alive' }],
       affiliation: [

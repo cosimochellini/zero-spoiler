@@ -614,7 +614,7 @@ export const CHRONICLE_SOURCES = {
     },
     88: {
       source: 'https://onepiece.fandom.com/wiki/Episode_88',
-      note: 'Chopper’s solo fight against Chessmarimo, cycling through Guard, Brain and Arm Point, resolves within this one episode, before he formally joins the crew (ep 95).',
+      note: 'Chopper’s solo fight against Chessmarimo, cycling through Guard, Brain and Arm Point, resolves within this one episode, before he formally joins the crew (91/154). Chapter (#2143): 149, where Chopper’s kick to the chin knocks Chessmarimo out and Luffy, watching, loses Wapol (https://onepiece.fandom.com/wiki/Chapter_149).',
     },
     91: {
       source: 'https://onepiece.fandom.com/wiki/Episode_91',

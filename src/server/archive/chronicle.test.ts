@@ -212,6 +212,9 @@ describe('the episode-126 stories', () => {
  */
 const ABOARD = { episode: 91, chapter: 154 }
 
+/** Chapter 149, where Chopper’s kick knocks Chessmarimo out (the wiki’s page). */
+const KNOCKOUT_CHAPTER = 149
+
 /** The titles of every Chopper story a reader reaches. */
 function choppersTitles(r: Reader): string[] {
   return [
@@ -228,5 +231,21 @@ describe('Chopper’s departure from Drum', () => {
     expect(choppersTitles(ep(ABOARD.episode))).toContain(title)
     expect(choppersTitles(ch(ABOARD.chapter - 1))).not.toContain(title)
     expect(choppersTitles(ch(ABOARD.chapter))).toContain(title)
+  })
+
+  it('opens the Chessmarimo fight at its chapter, 149, not before', () => {
+    const title = 'Seven forms, alone'
+
+    expect(choppersTitles(ch(KNOCKOUT_CHAPTER - 1))).not.toContain(title)
+    expect(choppersTitles(ch(KNOCKOUT_CHAPTER))).toContain(title)
+  })
+
+  it('lists the Chessmarimo fight, chapter 149, before he sails', () => {
+    // Chapter 149 ends the fight (the wiki's Chapter 149 page): a manga
+    // reader at the departure has both stories, latest first.
+    expect(choppersTitles(ch(ABOARD.chapter)).slice(0, 2)).toStrictEqual([
+      'Cherry blossoms in the snow',
+      'Seven forms, alone',
+    ])
   })
 })
