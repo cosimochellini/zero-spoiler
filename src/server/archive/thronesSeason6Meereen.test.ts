@@ -562,13 +562,15 @@ describe('the steps one medium alone tells', () => {
     }
   })
 
-  it('keeps Jhogo’s captivity from a reader of the show', () => {
+  it('keeps Jhogo, the books’ alone, and his captivity from a reader of the show', () => {
     for (const view of [
-      reader('episode', 54),
       reader('episode', EDGE.episode),
       otherAtTheEnd('chapter'),
     ]) {
-      expect(archive.latestOf(view, character('jhogo'), 'status')).toBe('alive')
+      expect(slotOpen('jhogo', view)).toBe(false)
+      expect(
+        archive.latestOf(view, character('jhogo'), 'status'),
+      ).toBeUndefined()
     }
   })
 
