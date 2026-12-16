@@ -11,6 +11,29 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // Fixed scene pins for the reviewed dossiers. Each ability value lists the
 // links the character has by then.
 const TIMELINES: Timeline[] = [
+  // Greed Island (#2094).
+  ['gon-freecss', 'ability', [[65, 145, 'rock paper']]],
+  ['kalluto', 'nen', [[72, 170, 'unknown']]],
+  ['binolt', 'ability', [[63, 138, 'scissor-hands']]],
+  ['binolt', 'nen', [[63, 138, 'unknown']]],
+  [
+    'biscuit-krueger',
+    'nen',
+    [
+      [62, 137, 'unknown'],
+      [68, 158, 'transmuter', 'chapter'],
+    ],
+  ],
+  ['biscuit-krueger', 'ability', [[72, 171, 'magical-esthetician']]],
+  [
+    'genthru',
+    'ability',
+    [[65, 144, 'little-flower countdown-bomb', 'chapter']],
+  ],
+  ['genthru', 'nen', [[65, 144, 'unknown', 'chapter']]],
+  ['razor', 'nen', [[67, 145, 'unknown']]],
+  ['razor', 'ability', [[69, 161, 'fourteen-devils']]],
+  ['tsezguerra', 'nen', [[69, 160, 'unknown']]],
   [
     'kurapika',
     'ability',
@@ -218,19 +241,49 @@ describe.each(TIMELINES)('%s’s %s timeline', (id, field, pins) => {
   )
 
   it.each(cases)('changes at $unit $at', ({ unit, at, before, after }) => {
-    const owner = ownerOf(id)
-
-    const valueAt = (count: number): unknown => {
-      const bookmark =
-        unit === 'episode' ?
-          { mode: 'episode' as const, episode: count }
-        : { mode: 'chapter' as const, chapter: count }
-      const reader = readerFor(ARCHIVE, bookmark, 'en')
-      const value = reader.archive.latestOf(reader, owner, field)
-      return Array.isArray(value) ? value.join(' ') : value
-    }
+    const valueAt = valueIn(id, field, unit)
 
     expect(valueAt(at - 1)).toStrictEqual(before)
     expect(valueAt(at)).toStrictEqual(after)
   })
+
+  // A pin one medium alone tells must not reach the other: there the value
+  // at the same scene is still the one that medium's own pins give.
+  const held = pins
+    .filter((pin) => pin[3] !== undefined)
+    .map(([episode, chapter, value, source]) => {
+      const unit: Unit = source === 'episode' ? 'chapter' : 'episode'
+      const countOf = (pin: Pin): number =>
+        unit === 'episode' ? pin[0] : pin[1]
+      const at = unit === 'episode' ? episode : chapter
+      const shown = pins.filter(
+        (pin) =>
+          (pin[3] === undefined || pin[3] === unit) && countOf(pin) <= at,
+      )
+
+      return { unit, at, value, still: shown.at(-1)?.[2] }
+    })
+
+  it.each(held)('keeps $value out of $unit $at', ({ unit, at, still }) => {
+    expect(valueIn(id, field, unit)(at)).toStrictEqual(still)
+  })
 })
+
+/** What a reader at `count` of one medium sees in a character's field. */
+function valueIn(
+  id: string,
+  field: Timeline[1],
+  unit: Unit,
+): (count: number) => unknown {
+  const owner = ownerOf(id)
+
+  return (count) => {
+    const bookmark =
+      unit === 'episode' ?
+        { mode: 'episode' as const, episode: count }
+      : { mode: 'chapter' as const, chapter: count }
+    const reader = readerFor(ARCHIVE, bookmark, 'en')
+    const value = reader.archive.latestOf(reader, owner, field)
+    return Array.isArray(value) ? value.join(' ') : value
+  }
+}

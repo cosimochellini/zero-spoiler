@@ -796,6 +796,7 @@ export const alabasta: OnePieceSaga = {
           },
         },
       ],
+      chronicle: alabastaChronicles.crocus,
     },
     'mr-9': {
       relationships: alabastaRelationships['mr-9'],
@@ -868,6 +869,7 @@ export const alabasta: OnePieceSaga = {
         },
       ],
       origin: [{ episode: 67, value: ALABASTA }],
+      chronicle: alabastaChronicles.igaram,
     },
     'miss-monday': {
       relationships: alabastaRelationships['miss-monday'],
