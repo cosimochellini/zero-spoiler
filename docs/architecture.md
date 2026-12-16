@@ -780,10 +780,10 @@ Cloudflare replays as a `103 Early Hints`.
 
 ### Chronicles
 
-Hunter x Hunter and Game of Thrones give every character a chronicle. One Piece
-gives one to every arc lead (`leads.ts`, `archive.leads`) and to every character
-who holds a seat on the Ranks page at any point (`features.power`); its bit
-parts may go untold (owner, 2026-12-16, #2073). The `chronicle` rule of
+Hunter x Hunter and Game of Thrones must give every character a chronicle. One
+Piece must give one to every arc lead (`leads.ts`, `archive.leads`) and to every
+character who holds a seat on the Ranks page at any point (`features.power`);
+its bit parts may go untold (owner, 2026-12-16, #2073). The `chronicle` rule of
 `src/data/coverage.test.ts` holds both, and a gap is waived by character in
 `docs/content-provenance/coverage.json` with the issue that fills it.
 

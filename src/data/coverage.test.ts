@@ -652,7 +652,15 @@ describe('the checks themselves', () => {
     const must = leadsAndSeats(archive)
     const { id } = untold(archive, (entity) => !must.has(entity.id))
     const alone = { ...archive, leads: {}, features: {} }
-    const seat = { ...THRONE, holders: [{ episode: 1, chapter: 1, value: id }] }
+    // A past holder counts: the seat passes on, and then falls vacant.
+    const seat = {
+      ...THRONE,
+      holders: [
+        { episode: 1, chapter: 1, value: id },
+        { episode: 2, chapter: 2, value: luffy },
+        { episode: 3, chapter: 3, value: null },
+      ],
+    }
     const seated = {
       ...alone,
       features: { power: { bodies: [{ ...FIXTURE_BODY, seats: [seat] }] } },
@@ -669,6 +677,14 @@ describe('the checks themselves', () => {
     expect(RULES['chronicle']?.({ ...filed, archive: seated })).toStrictEqual([
       id,
     ])
+    // The other series keep every character.
+    const as = (slug: string): string[] | undefined =>
+      RULES['chronicle']?.({
+        ...filed,
+        archive: { ...alone, series: { ...archive.series, slug } },
+      })
+    expect(as('hunter-x-hunter')).toContain(id)
+    expect(as('game-of-thrones')).toContain(id)
     expect(
       RULES['chronicle']?.({
         ...filed,
