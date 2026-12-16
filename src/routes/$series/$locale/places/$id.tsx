@@ -73,6 +73,10 @@ function unitOf(page: PlaceUnit | ShipUnit): PageUnit {
  * generic, and nothing places or draws it: the stop number and the episode
  * stay, because "stop 23 of 39, episode 336" is the promise and not the
  * spoiler.
+ *
+ * Nothing travels into this page, unlike a character's or a fruit's
+ * (`src/styles/morph.ts`): a map tile is not a drawing, so the page
+ * crossfades like any other (owner, 2026-12-16, #2077).
  */
 function PlacePage(): ReactElement {
   const page = Route.useLoaderData()

@@ -343,7 +343,6 @@ export const itDictionary: Dictionary = {
 
   'places.title': 'Luoghi',
   'places.pageTitle': 'Luoghi | {series} | Zero Spoiler',
-  'places.stage': 'Tappa {index} di {total}',
   'places.foggedName': 'Un luogo nella nebbia',
   'places.foggedDescription.episode':
     'Un luogo di {series} che compare per la prima volta nell’episodio {threshold}. Imposta il segnalibro per leggerne la voce.',

@@ -13,32 +13,29 @@ export interface ChartWords {
 }
 
 /**
- * The map's words. One Piece's map follows a route, so its places are stops;
- * Game of Thrones has no route, so it counts places in its own words, on the
- * places page as on a place's page (#1737, #1810). The shared keys stay as
- * they are, and with them every other series' copy.
+ * The map's words. Each series numbers its places in its own words
+ * (`place.order`): One Piece's map follows a route, so its places are stops;
+ * Game of Thrones has no route, so it counts places, on the places page as on
+ * a place's page (#1737, #1810), and its fog line counts places too.
  */
 export function useChartWords(): ChartWords {
   const t = useT()
+  const own = useSeriesT()
   const thrones = useSeriesT('game-of-thrones')
 
   return useMemo(
-    () =>
-      thrones === undefined ?
-        {
-          fog: (count) =>
-            count === 1 ? t('chart.fogOne') : t('chart.fog', { count }),
-          stage: (index, total) => t('places.stage', { index, total }),
-          title: t('chart.title'),
-        }
-      : {
-          fog: (count) =>
+    () => ({
+      fog:
+        thrones === undefined ?
+          (count) =>
+            count === 1 ? t('chart.fogOne') : t('chart.fog', { count })
+        : (count) =>
             count === 1 ?
               thrones('chart.fogPlacesOne')
             : thrones('chart.fogPlaces', { count }),
-          stage: (index, total) => thrones('place.order', { index, total }),
-          title: t('chart.title'),
-        },
-    [t, thrones],
+      stage: (index, total) => own('place.order', { index, total }),
+      title: t('chart.title'),
+    }),
+    [own, t, thrones],
   )
 }

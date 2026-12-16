@@ -471,6 +471,9 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'colt': {
+      // Aura shows round his hand in chapter 198, long before chapter 214
+      // names him: pinned at his gate (#2095).
+      nen: [{ episode: 92, chapter: 214, value: 'unknown' }],
       chronicle: [
         ...chimeraAntPhase2Chronicles.colt,
         ...chimeraAntPhase5Chronicles.colt,

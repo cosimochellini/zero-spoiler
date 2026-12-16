@@ -126,6 +126,9 @@ const rows = {
 export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
   dossiers: {
     'palm-siberia': {
+      // Her Hatsu makes the coffee overflow and Gon realizes she is an
+      // Enhancer like him, chapter 200 and episode 86 (#2095).
+      nen: [{ episode: 86, chapter: 200, value: 'enhancer' }],
       chronicle: [
         ...chimeraAntPhase2Chronicles['palm-siberia'],
         ...chimeraAntPhase3Chronicles['palm-siberia'],
@@ -227,6 +230,10 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'knov': {
+      // He opens a portal in the ground and pulls out Morel's pipe, chapter
+      // 202 and episode 86; chapter 246 names it Hide and Seek (#2095).
+      nen: [{ episode: 86, chapter: 202, value: 'unknown' }],
+      ability: [{ episode: 86, chapter: 202, value: ['hide-and-seek'] }],
       chronicle: [
         ...chimeraAntPhase2Chronicles.knov,
         ...chimeraAntPhase3Chronicles.knov,
@@ -307,6 +314,10 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'morel-mackernasey': {
+      // His pipe's smoke forms rabbits, chapter 202 and episode 86; chapter
+      // 244 names it Deep Purple (#2095).
+      nen: [{ episode: 86, chapter: 202, value: 'unknown' }],
+      ability: [{ episode: 86, chapter: 202, value: ['deep-purple'] }],
       chronicle: [
         ...chimeraAntPhase2Chronicles['morel-mackernasey'],
         ...chimeraAntPhase3Chronicles['morel-mackernasey'],
@@ -432,6 +443,12 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'knuckle-bine': {
+      // He guards against Gon's Rock with Ko, chapter 203 and episode 87
+      // (#2095).
+      nen: [{ episode: 87, chapter: 203, value: 'unknown' }],
+      // A.P.R. clings to Gon after the first punch, chapter 210 and episode
+      // 90.
+      ability: [{ episode: 90, chapter: 210, value: ['hakoware'] }],
       chronicle: [
         ...chimeraAntPhase2Chronicles['knuckle-bine'],
         ...chimeraAntPhase4Chronicles['knuckle-bine'],
@@ -513,6 +530,17 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'shoot-mcmahon': {
+      nen: [
+        // He fuses his half of the tile into his palm, chapter 200 and
+        // episode 86 (#2095).
+        { episode: 86, chapter: 200, value: 'unknown' },
+        // Killua deduces with Gyo that he is a Manipulator, chapter 212 and
+        // episode 90.
+        { episode: 90, chapter: 212, value: 'manipulator' },
+      ],
+      // Part of Killua's face vanishes after a blow, chapter 212 and episode
+      // 90; chapter 222 names the cage Hotel Rafflesia.
+      ability: [{ episode: 90, chapter: 212, value: ['hotel-rafflesia'] }],
       chronicle: [
         ...chimeraAntPhase2Chronicles['shoot-mcmahon'],
         ...chimeraAntPhase4Chronicles['shoot-mcmahon'],

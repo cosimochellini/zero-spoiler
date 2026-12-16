@@ -9,6 +9,7 @@ import {
   radius,
   rule,
   space,
+  TAP,
   text,
 } from '~/styles/tokens.stylex'
 
@@ -190,7 +191,7 @@ const styles = stylex.create({
     transitionProperty: 'color, border-color, background-color, transform',
     transitionTimingFunction: ease.out,
     whiteSpace: 'nowrap',
-    minHeight: '44px',
+    minHeight: TAP.target,
   },
   chip: {
     borderColor: {
@@ -218,7 +219,7 @@ const styles = stylex.create({
       ':active:not(:has(:disabled))': color.paper3,
     },
     outlineOffset: `calc(-1 * ${rule.fine})`,
-    minWidth: '44px',
+    minWidth: TAP.target,
   },
   // No fill: the underline and the ink mark the pick (#1591).
   segmentPicked: {

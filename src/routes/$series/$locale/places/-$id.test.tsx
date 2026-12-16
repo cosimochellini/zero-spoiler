@@ -329,20 +329,40 @@ describe('a place on the map', () => {
     expect(screen.queryByText('Later visits')).not.toBeInTheDocument()
   })
 
-  // Only a series with the world map titles the band with it.
+  // Only a series with the world map titles the band with it. Hunter x
+  // Hunter has no route, so it numbers places, not stops (#2076).
   it.each([
-    { series: ONE_PIECE_SERIES, title: 'On the map', onTheMap: 1 },
-    { series: HUNTER_X_HUNTER_SERIES, title: 'Stop 5 of 39', onTheMap: 0 },
-  ])(
+    {
+      series: ONE_PIECE_SERIES,
+      locale: 'en',
+      title: 'On the map',
+      stage: 'Stop 5 of 39',
+      onTheMap: 1,
+    },
+    {
+      series: HUNTER_X_HUNTER_SERIES,
+      locale: 'en',
+      title: 'Place 5 of 39',
+      stage: 'Place 5 of 39',
+      onTheMap: 0,
+    },
+    {
+      series: HUNTER_X_HUNTER_SERIES,
+      locale: 'it',
+      title: 'Luogo 5 di 39',
+      stage: 'Luogo 5 di 39',
+      onTheMap: 0,
+    },
+  ] as const)(
     'is titled $title on $series.slug',
-    async ({ series, title, onTheMap }) => {
+    async ({ series, locale, title, stage, onTheMap }) => {
       await renderUnderSeries(
         <MapBand detail={{ ...detailOf(), chart: null }} />,
-        { path: `/${series.slug}/en/places/baratie`, series },
+        { locale, path: `/${series.slug}/${locale}/places/baratie`, series },
       )
 
       expect(screen.getByRole('heading', { level: 2 })).toHaveTextContent(title)
-      expect(screen.getAllByText('Stop 5 of 39')).toHaveLength(1)
+      expect(screen.getAllByText(stage)).toHaveLength(1)
       expect(screen.queryAllByText('On the map')).toHaveLength(onTheMap)
     },
   )

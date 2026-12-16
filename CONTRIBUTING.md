@@ -118,9 +118,9 @@ comments, and it refuses a page that carries `data-impeccable-ignore`.
   series cookie; check before/at changed episode and chapter gates. Capture
   visual evidence and close browser/preview. Docs/tooling need no browser flow
   or parity run; `npm run check` itself still needs Chrome, for `gate:design`.
-- **Drawings:** inspect `npm run art:sheet -- <id>` output. For One Piece
-  character redrawings, build and run `npm run art:shots -- <id>`; inspect the
-  gate screenshots. Keep generated evidence out of commits.
+- **Drawings:** inspect `npm run art:sheet -- <id>` output. For character
+  redrawings, build and run `npm run art:shots -- [--series <slug>] <id>`;
+  inspect the gate screenshots. Keep generated evidence out of commits.
 
 ## Sources and rights
 

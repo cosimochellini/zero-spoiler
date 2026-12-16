@@ -613,6 +613,20 @@ export const alabastaChronicles = {
       },
     },
     {
+      episode: 80,
+      chapter: 132,
+      value: {
+        title: {
+          it: 'Chiedere invece di combattere',
+          en: 'Asking instead of fighting',
+        },
+        body: {
+          it: 'Su un’isola invernale, dove la ciurma spera di trovare un medico per [[nami|Nami]], gli abitanti armati intimano ai pirati di andarsene, e uno di loro spara a [[sanji|Sanji]]. Bibi impedisce a Sanji di reagire e viene colpita lei. [[monkey-d-luffy|Rufy]] è pronto ad attaccarli tutti, ma Bibi lo trattiene e gli dice che non tutto si risolve combattendo. Lei e Rufy chiedono invece aiuto agli abitanti. Il loro capo li lascia sbarcare.',
+          en: 'On a winter island, where the crew hopes to find a doctor for [[nami|Nami]], armed villagers order the pirates to leave, and one of them fires at [[sanji|Sanji]]. Vivi stops Sanji from hitting back and is shot herself. [[monkey-d-luffy|Luffy]] is ready to attack them all, but Vivi holds him back and tells him that not everything has to be settled with a fight. She and Luffy ask the villagers for help instead. Their leader lets them come ashore.',
+        },
+      },
+    },
+    {
       episode: 104,
       value: {
         title: {
@@ -645,6 +659,17 @@ export const alabastaChronicles = {
         body: {
           it: "[[bon-clay|Bon Kure]] attira su di sé la flotta della Marina che insegue la Going Merry, comprando la fuga della ciurma al prezzo della propria cattura. Bibi ha scelto di restare a ricostruire il suo regno invece di salpare con i pirati che l'hanno salvato, e arriva al porto solo per chiedere loro un'ultima cosa: se dovessero rivedersi, la considererebbero ancora un'amica? [[monkey-d-luffy|Rufy]] apre la bocca per rispondere ad alta voce, ma [[nami|Nami]] lo ferma: i marine in ascolto lo prenderebbero come una confessione. Così tutta la ciurma alza insieme il braccio sinistro, una X disegnata su ogni palmo, senza dire una parola.",
           en: '[[bon-clay|Bon Clay]] draws off the Marine fleet chasing the Going Merry, buying the crew’s escape at the cost of his own capture. Vivi has chosen to stay behind and rebuild her kingdom rather than sail on with the pirates who saved it, and she comes to the harbour only to ask them one last thing: if they ever meet again, will they still call her a friend? [[monkey-d-luffy|Luffy]] opens his mouth to answer aloud, but [[nami|Nami]] stops him: the watching Marines would hear it as a confession. So the whole crew raises its left arm together, an X inked across each palm, and says nothing at all.',
+        },
+      },
+    },
+    {
+      episode: 885,
+      chapter: 906,
+      value: {
+        title: { it: 'Vecchi amici di Drum', en: 'Old friends from Drum' },
+        body: {
+          it: 'Nella sala dove i reali si incontrano prima della Reverie, Bibi parla di [[monkey-d-luffy|Rufy]] con [[rebecca|Rebecca]] e [[shirahoshi|Shirahoshi]], altre due principesse i cui paesi sono stati aiutati dalla sua ciurma. Poi arriva [[wapol|Wapol]], ora re di un altro paese, e la tratta con arroganza. Da Drum arrivano [[dalton|Dolton]] e [[kureha|Kureha]]. Dolton, che ora è re anche lui, tiene testa al suo vecchio padrone. Bibi è felice di rivederli tutti e due.',
+          en: 'In the hall where the royals meet before the Reverie, Vivi talks about [[monkey-d-luffy|Luffy]] with [[rebecca|Rebecca]] and [[shirahoshi|Shirahoshi]], two more princesses whose countries his crew has helped. Then [[wapol|Wapol]] turns up, now the king of another country, and he is rude to her. [[dalton|Dalton]] and [[kureha|Kureha]] arrive from Drum. Dalton, a king himself now, stands up to his old master. Vivi is happy to see the two of them again.',
         },
       },
     },
@@ -767,6 +792,17 @@ export const alabastaChronicles = {
       },
     },
     {
+      episode: 77,
+      chapter: 129,
+      value: {
+        title: { it: 'Dori si risveglia', en: 'Dorry wakes up' },
+        body: {
+          it: 'Brogi piange su [[dorry|Dori]], convinto di averlo ucciso in un duello truccato da qualcun altro. Poi Dori si risveglia: il colpo di Brogi lo ha soltanto stordito. I due giganti salutano la ciurma dalla riva. Quando l’enorme pesce che sorveglia l’uscita da Little Garden inghiotte la Going Merry, colpiscono insieme con le loro armi consumate e squarciano il pesce da un capo all’altro, aprendo alla nave una strada dritta verso il mare. La ciurma riparte verso Alabasta, e i giganti la guardano allontanarsi.',
+          en: 'Brogy weeps over [[dorry|Dorry]], whom he believes he has killed in a duel someone rigged. Then Dorry wakes up: Brogy’s blow only knocked him out. The two giants see the crew off from the shore. When the huge fish that guards the way out of Little Garden swallows the Going Merry, they strike together with their worn weapons and cut the fish open from end to end, giving the ship a straight path out to sea. The crew sails on towards Alabasta, and the giants watch them go.',
+        },
+      },
+    },
+    {
       episode: 1180,
       chapter: 1150,
       value: {
@@ -774,6 +810,82 @@ export const alabastaChronicles = {
         body: {
           it: '[[im|Im]], che parla attraverso il corpo di [[manmayer-gunko|Gunko]], osserva che Erbaf non ha un re da quando [[harald|Harald]] è morto e decide che [[dorry|Dori]] e Brogi saranno i nuovi re di Erbaf, come demoni. Brogi afferra il corpo di Gunko, e Im gli spara via una mano, apre un cerchio magico sotto i suoi piedi e lo lega a sé: immortalità e una forza immensa in cambio di parte della sua vita. Brogi esce dal cerchio trasformato in un demone, e anche Dori si trasforma, insieme ai membri dei Pirati Guerrieri Giganti che sono vicini. Ricevono l’ordine di uccidere [[jarul|Jarl]], che si rifiuta di scappare.',
           en: '[[im|Im]], speaking through the body of [[manmayer-gunko|Gunko]], notes that Elbaph has had no king since [[harald|Harald]] died and decides that [[dorry|Dorry]] and Brogy will be Elbaph’s new kings, as demons. Brogy grabs Gunko’s body, and Im shoots off his hand, opens a magic circle beneath his feet and binds him to Im: immortality and immense strength in exchange for part of his lifespan. Brogy comes out of the circle a demon, and Dorry is transformed too, together with the nearby members of the Giant Warrior Pirates. They are ordered to kill [[jarul|Jarul]], who refuses to run away.',
+        },
+      },
+    },
+  ],
+  'crocus': [
+    {
+      episode: 62,
+      chapter: 105,
+      value: {
+        title: {
+          it: 'Un guardiano del faro dentro una balena',
+          en: 'A lighthouse keeper inside a whale',
+        },
+        body: {
+          it: 'La balena ai piedi di Reverse Mountain inghiotte la Going Merry intera, e nel suo stomaco la ciurma trova un’isoletta sotto quello che sembra un cielo aperto. Ci vive un vecchio che si presenta come Crocus, il guardiano del faro dei Promontori Gemelli. Quando la balena comincia a sbattere la testa contro la Red Line, lui va in una stanza dove una siringa gigante gli permette di sedarla. Due sconosciuti armati di bazooka sono entrati per uccidere la balena e prenderne la carne. Crocus si prende il colpo con il proprio corpo, e [[monkey-d-luffy|Rufy]] li mette fuori combattimento tutti e due. La balena è [[laboon|Lovon]], e Crocus racconta che da cinquant’anni aspetta una ciurma di pirati.',
+          en: 'The whale at the foot of Reverse Mountain swallows the Going Merry whole, and in its stomach the crew finds a small island under what looks like open sky. On it lives an old man who introduces himself as Crocus, the keeper of the Twin Cape lighthouse. When the whale starts ramming its head against the Red Line, he goes to a room where a giant syringe lets him sedate it. Two strangers with bazookas have got inside to kill the whale for its meat. Crocus takes their shot with his own body, and [[monkey-d-luffy|Luffy]] knocks them both out. The whale is [[laboon|Laboon]], and Crocus says it has been waiting fifty years for a crew of pirates.',
+        },
+      },
+    },
+    {
+      episode: 400,
+      chapter: 506,
+      value: {
+        title: {
+          it: 'Il medico della ciurma di Roger',
+          en: 'The doctor of Roger’s crew',
+        },
+        body: {
+          it: 'Tornati al bar sull’Arcipelago Sabaody, [[silvers-rayleigh|Rayleigh]] racconta alla ciurma gli anni in cui navigava come vicecapitano di [[gold-roger|Gold Roger]]. Quattro anni prima di morire, Roger si è ammalato di un male che nessuno sapeva curare, e la sua ciurma ha chiesto a Crocus, all’ingresso della Rotta Maggiore, di unirsi a loro. Crocus ha tenuto a bada la malattia come medico di bordo per tre anni, finché non hanno attraversato tutta la Rotta Maggiore. Si era unito a loro, dice Rayleigh, per cercare un’altra ciurma: quella di [[brook|Brook]], che aveva lasciato [[laboon|Lovon]] al capo.',
+          en: 'Back at the bar on the Sabaody Archipelago, [[silvers-rayleigh|Rayleigh]] tells the crew about the years he sailed as [[gold-roger|Gold Roger]]’s first mate. Four years before his death, Roger fell ill with a disease no one could cure, and his crew asked Crocus, at the entrance to the Grand Line, to come with them. Crocus kept the illness in check as their ship’s doctor for three years, until they had crossed the whole Grand Line. He joined them, Rayleigh says, to look for another crew: [[brook|Brook]]’s, the one that left [[laboon|Laboon]] at the cape.',
+        },
+      },
+    },
+  ],
+  'igaram': [
+    {
+      episode: 64,
+      chapter: 114,
+      value: {
+        title: { it: 'Benvenuti a Whisky Peak', en: 'Welcome to Whisky Peak' },
+        body: {
+          it: 'Igaram, che si fa chiamare Igarappoi, accoglie la ciurma a Whisky Peak, e tutta la città organizza un banchetto per i pirati. [[nami|Nami]] e [[roronoa-zoro|Zoro]] battono gli abitanti a chi beve di più, [[usopp|Usop]] racconta le sue storie, [[sanji|Sanji]] si siede tra le donne e [[monkey-d-luffy|Rufy]] mangia. Quando la ciurma è crollata, Igaram smette di recitare. È Mr. Eight della Baroque Works, e la città è piena di cacciatori di taglie. Ordina di prendere i pirati vivi, perché un capitano morto vale meno dei trenta milioni di berry che pendono sulla testa di Rufy. Poi Zoro, che non si è mai addormentato, li chiama dall’alto di un tetto.',
+          en: 'Igaram, calling himself Igarappoi, welcomes the crew to Whisky Peak, and the whole town throws a feast for the pirates. [[nami|Nami]] and [[roronoa-zoro|Zoro]] outdrink the townspeople, [[usopp|Usopp]] tells his stories, [[sanji|Sanji]] sits among the women and [[monkey-d-luffy|Luffy]] eats. Once the crew has passed out, Igaram drops the act. He is Mr. 8 of Baroque Works, and the town is full of bounty hunters. He orders the pirates taken alive, because a dead captain is worth less than the thirty million berries on Luffy’s head. Then Zoro, who never fell asleep, calls down to them from a rooftop.',
+        },
+      },
+    },
+    {
+      episode: 66,
+      chapter: 114,
+      value: {
+        title: { it: 'Una richiesta al nemico', en: 'A request to the enemy' },
+        body: {
+          it: 'Messo al tappeto da [[roronoa-zoro|Zoro]], Igaram si rimette in piedi e si trova alle spalle due agenti ufficiali della Baroque Works, [[mr-5|Mr. Five]] e [[miss-valentine|Miss Valentine]]. Sono venuti a uccidere le spie che un regno ha infiltrato nell’organizzazione: Igaram e la principessa che serve. Igaram attacca Mr. Five e le grida di scappare, e Mr. Five lo abbatte con un’esplosione. Ferito gravemente, afferra la gamba di Zoro e lo supplica di proteggere la principessa al posto suo, promettendo che il suo regno lo ricompenserà. Da un tetto, [[nami|Nami]] fa il suo prezzo: un miliardo di berry.',
+          en: 'Cut down by [[roronoa-zoro|Zoro]], Igaram gets back on his feet and finds two officer agents of Baroque Works behind him, [[mr-5|Mr. 5]] and [[miss-valentine|Miss Valentine]]. They have come to kill the spies a kingdom slipped into the organisation: Igaram and the princess he serves. Igaram attacks Mr. 5 and shouts to her to run, and Mr. 5 brings him down with an explosion. Badly hurt, he grabs Zoro’s leg and begs him to protect the princess in his place, promising that her kingdom will reward him. From a rooftop, [[nami|Nami]] names her price: a billion berries.',
+        },
+      },
+    },
+    {
+      episode: 67,
+      chapter: 114,
+      value: {
+        title: { it: 'La nave esca', en: 'The decoy ship' },
+        body: {
+          it: 'Igaram torna dalla ciurma travestito da [[nefertari-vivi|Bibi]], con tre manichini vestiti come i Cappelli di Paglia. Ora che il segreto della principessa è venuto fuori, la Baroque Works le manderà dietro i suoi sicari. Il suo piano è puntare dritto su Alabasta con l’Eternal Pose della principessa e attirare gli inseguitori su di sé, mentre lei viaggia con i pirati di isola in isola seguendo il Log Pose. [[monkey-d-luffy|Rufy]] accetta di riportarla a casa. Igaram la saluta al porto e salpa. Pochi istanti dopo la sua nave esplode in una palla di fuoco, e Rufy corre a radunare la ciurma sulla Going Merry.',
+          en: 'Igaram comes back to the crew dressed as [[nefertari-vivi|Vivi]], carrying three dummies dressed as the Straw Hats. Now that the princess’s secret is out, Baroque Works will send assassins after her. His plan is to sail straight for Alabasta with her Eternal Pose and draw the pursuers onto himself, while she travels with the pirates from island to island along the Log Pose. [[monkey-d-luffy|Luffy]] agrees to take her home. Igaram says goodbye at the harbour and sets sail. Moments later his ship blows up in a ball of fire, and Luffy runs to get the crew aboard the Going Merry.',
+        },
+      },
+    },
+    {
+      episode: 111,
+      chapter: 180,
+      value: {
+        title: { it: 'Ancora vivo', en: 'Still alive' },
+        body: {
+          it: 'L’esplosione che ha distrutto la nave di Igaram mentre lasciava Whisky Peak non lo ha ucciso. È riuscito a tornare ad Alabasta. Mentre i ribelli marciano verso la capitale, e la ciurma corre per portarci [[nefertari-vivi|Bibi]] in tempo per fermarli, Igaram sa di dover fare in fretta anche lui, se vuole fermare la guerra civile prima che sia troppo tardi.',
+          en: 'The explosion that blew up Igaram’s ship as he sailed from Whisky Peak did not kill him. He has made it back to Alabasta. While the rebels ride towards the capital, and the crew races to bring [[nefertari-vivi|Vivi]] there in time to stop them, Igaram knows he has to hurry too, if the civil war is to be stopped before it is too late.',
         },
       },
     },

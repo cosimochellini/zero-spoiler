@@ -11,6 +11,109 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // Fixed scene pins for the reviewed dossiers. Each ability value lists the
 // links the character has by then.
 const TIMELINES: Timeline[] = [
+  // Election (#2096).
+  ['illumi', 'nen', [[142, 328, 'unknown']]],
+  ['illumi', 'ability', [[142, 328, 'needle-people']]],
+  ['tsubone', 'nen', [[142, 328, 'unknown']]],
+  ['tsubone', 'ability', [[142, 328, 'riders-high']]],
+  ['amane', 'nen', [[142, 328, 'unknown']]],
+  ['canary', 'nen', [[142, 328, 'unknown']]],
+  ['gotoh', 'nen', [[142, 327, 'unknown']]],
+  ['gel', 'nen', [[137, 321, 'unknown']]],
+  [
+    'leorio-paradinight',
+    'nen',
+    [
+      [140, 325, 'unknown'],
+      [141, 326, 'emitter'],
+    ],
+  ],
+  // Greed Island (#2094).
+  [
+    'gon-freecss',
+    'ability',
+    [
+      [65, 145, 'rock paper'],
+      [82, 193, 'rock paper scissors'],
+    ],
+  ],
+  ['kalluto', 'nen', [[72, 170, 'unknown']]],
+  ['binolt', 'ability', [[63, 138, 'scissor-hands']]],
+  ['binolt', 'nen', [[63, 138, 'unknown']]],
+  [
+    'biscuit-krueger',
+    'nen',
+    [
+      [62, 137, 'unknown'],
+      [68, 158, 'transmuter', 'chapter'],
+    ],
+  ],
+  [
+    'biscuit-krueger',
+    'ability',
+    [
+      [72, 171, 'magical-esthetician'],
+      [86, 201, 'magical-esthetician piano-massage'],
+    ],
+  ],
+  [
+    'genthru',
+    'ability',
+    [[65, 144, 'little-flower countdown-bomb', 'chapter']],
+  ],
+  ['genthru', 'nen', [[65, 144, 'unknown', 'chapter']]],
+  ['razor', 'nen', [[67, 145, 'unknown']]],
+  ['razor', 'ability', [[69, 161, 'fourteen-devils']]],
+  ['tsezguerra', 'nen', [[69, 160, 'unknown']]],
+  // Chimera Ant, chapters 186–222 (#2095).
+  ['kite', 'nen', [[76, 192, 'unknown']]],
+  [
+    'kite',
+    'ability',
+    [
+      [76, 193, 'crazy-slots'],
+      [83, 196, 'crazy-slots silent-waltz'],
+    ],
+  ],
+  ['pokkle', 'nen', [[79, 190, 'unknown']]],
+  [
+    'pokkle',
+    'ability',
+    [
+      // Chapter 190 shows both arrows; episode 80 adds the second.
+      [79, 190, 'red-arrow', 'episode'],
+      [80, 190, 'red-arrow orange-arrow'],
+    ],
+  ],
+  ['killua', 'ability', [[81, 191, 'thunderbolt']]],
+  [
+    'rammot',
+    'nen',
+    [
+      [82, 194, 'unknown'],
+      [84, 198, 'enhancer'],
+    ],
+  ],
+  ['neferpitou', 'nen', [[84, 198, 'specialist']]],
+  ['neferpitou', 'ability', [[86, 200, 'doctor-blythe']]],
+  ['palm-siberia', 'nen', [[86, 200, 'enhancer']]],
+  [
+    'shoot-mcmahon',
+    'nen',
+    [
+      [86, 200, 'unknown'],
+      [90, 212, 'manipulator'],
+    ],
+  ],
+  ['shoot-mcmahon', 'ability', [[90, 212, 'hotel-rafflesia']]],
+  ['knov', 'nen', [[86, 202, 'unknown']]],
+  ['knov', 'ability', [[86, 202, 'hide-and-seek']]],
+  ['morel-mackernasey', 'nen', [[86, 202, 'unknown']]],
+  ['morel-mackernasey', 'ability', [[86, 202, 'deep-purple']]],
+  ['knuckle-bine', 'nen', [[87, 203, 'unknown']]],
+  ['knuckle-bine', 'ability', [[90, 210, 'hakoware']]],
+  ['colt', 'nen', [[92, 214, 'unknown']]],
+  ['netero', 'nen', [[92, 215, 'unknown']]],
   [
     'kurapika',
     'ability',
@@ -218,19 +321,58 @@ describe.each(TIMELINES)('%s’s %s timeline', (id, field, pins) => {
   )
 
   it.each(cases)('changes at $unit $at', ({ unit, at, before, after }) => {
-    const owner = ownerOf(id)
-
-    const valueAt = (count: number): unknown => {
-      const bookmark =
-        unit === 'episode' ?
-          { mode: 'episode' as const, episode: count }
-        : { mode: 'chapter' as const, chapter: count }
-      const reader = readerFor(ARCHIVE, bookmark, 'en')
-      const value = reader.archive.latestOf(reader, owner, field)
-      return Array.isArray(value) ? value.join(' ') : value
-    }
+    const valueAt = valueIn(id, field, unit)
 
     expect(valueAt(at - 1)).toStrictEqual(before)
     expect(valueAt(at)).toStrictEqual(after)
+  })
+
+  // A pin one medium alone tells must not reach the other: there the value
+  // at the same scene is still the one that medium's own pins give.
+  const held = pins
+    .filter((pin) => pin[3] !== undefined)
+    .map(([episode, chapter, value, source]) => {
+      const unit: Unit = source === 'episode' ? 'chapter' : 'episode'
+      const countOf = (pin: Pin): number =>
+        unit === 'episode' ? pin[0] : pin[1]
+      const at = unit === 'episode' ? episode : chapter
+      const shown = pins.filter(
+        (pin) =>
+          (pin[3] === undefined || pin[3] === unit) && countOf(pin) <= at,
+      )
+
+      return { unit, at, value, still: shown.at(-1)?.[2] }
+    })
+
+  it.each(held)('keeps $value out of $unit $at', ({ unit, at, still }) => {
+    expect(valueIn(id, field, unit)(at)).toStrictEqual(still)
+  })
+})
+
+/** What a reader at `count` of one medium sees in a character's field. */
+function valueIn(
+  id: string,
+  field: Timeline[1],
+  unit: Unit,
+): (count: number) => unknown {
+  const owner = ownerOf(id)
+
+  return (count) => {
+    const bookmark =
+      unit === 'episode' ?
+        { mode: 'episode' as const, episode: count }
+      : { mode: 'chapter' as const, chapter: count }
+    const reader = readerFor(ARCHIVE, bookmark, 'en')
+    const value = reader.archive.latestOf(reader, owner, field)
+    return Array.isArray(value) ? value.join(' ') : value
+  }
+}
+
+describe('the chapter table at Rammot’s awakening', () => {
+  // His Nen row (82 / 194) is an anchor of both media: episode 82 adapts
+  // chapter 192 from page 8 to chapter 194, so the table ends it there
+  // (#2095), not at chapter 193.
+  it('ends episode 82 at chapter 194', () => {
+    expect(ARCHIVE.chapterAtEpisode(82)).toBe(194)
   })
 })
