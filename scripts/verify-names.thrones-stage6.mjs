@@ -21,6 +21,8 @@ export const THRONES_STAGE_6_TITLES = {
   // #1951, beyond the Wall: the Italian dub's name, Italian Wikipedia's
   // page of its own.
   'night-king': 'Re della Notte',
+  // #1955, the sixth stage's Meereen and Dothraki cast.
+  'quentyn-martell': 'Casa Martell#Quentyn Martell',
   // #1957, Tyrion's road and the Golden Company.
   'harry-strickland': characters('Harry Strickland'),
   'moqorro': characters('Moqorro'),
@@ -56,6 +58,14 @@ export const THRONES_STAGE_6_KEPT = {
   'wolkan': 'Wolkan',
   'harald-karstark': 'Harald Karstark',
   'wylla-manderly': 'Wylla Manderly',
+  // #1955, the sixth stage's Meereen and Dothraki cast. No Italian Wikipedia
+  // section. Moro is the form Italian Wikipedia's cast list of the series
+  // gives ("Khal Moro"); "Principe Straccione" is Italian Wikipedia's own,
+  // from its Secondi Figli page; Skahaz stays as it is until the Mondadori
+  // form is checked.
+  'moro': 'Moro',
+  'tattered-prince': 'Principe Straccione',
+  'skahaz-mo-kandaq': 'Skahaz mo Kandaq',
   // #1957, Tyrion's road. No Italian Wikipedia section of their own: Griff,
   // Griff il Giovane, Haldon and Ben Plumm are written so on its Tyrion
   // Lannister and Jorah Mormont pages; Duck, Lemore and the widow stay

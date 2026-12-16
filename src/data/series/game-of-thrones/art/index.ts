@@ -163,7 +163,7 @@ const GOBLET: Stroke[] = [
 /**
  * What a sixth-stage person shows until its drawing child draws it (#1942,
  * #1946 for King's Landing, #1948 for the Wall, #1950 for Winterfell and the
- * North, #1954 for Braavos, #1958 for Tyrion's road):
+ * North, #1954 for Braavos):
  * a bust with a blank head and no face, the collar in the record's tint. It
  * stands for nobody, so it tells a reader nothing.
  */
@@ -220,9 +220,9 @@ const PERSON: Stroke[] = [
  * by #1857: Hyle Hunt, Nimble Dick, with his grave, Genna Lannister, Emmon
  * Frey and Daven Lannister in `riverlands.ts`, and Euron Greyjoy in
  * `ironborn.ts`. The sixth stage's King's Landing (#1945), Wall (#1947),
- * Braavos (#1953), Winterfell and North (#1949), beyond the Wall (#1951) and
- * Tyrion's road (#1957) casts show `PERSON` until their drawing children
- * (#1946, #1948, #1954, #1950, #1952, #1958) draw them.
+ * Braavos (#1953), Winterfell and North (#1949), beyond the Wall (#1951),
+ * Meereen (#1955) and Tyrion's road (#1957) casts show `PERSON` until their
+ * drawing children (#1946, #1948, #1954, #1950, #1952, #1956, #1958) draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -269,6 +269,11 @@ export const DRAWINGS = {
   'arnolf-karstark': PERSON,
   // #1951: the sixth stage's cast beyond the Wall, until #1952 draws it.
   'night-king': PERSON,
+  // #1955: the sixth stage's Meereen and Dothraki cast, until #1956 draws it.
+  'moro': PERSON,
+  'quentyn-martell': PERSON,
+  'tattered-prince': PERSON,
+  'skahaz-mo-kandaq': PERSON,
   // #1957: the sixth stage's cast on Tyrion's road, until #1958 draws it.
   'griff': PERSON,
   'haldon': PERSON,

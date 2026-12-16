@@ -531,6 +531,202 @@ export const season6: ThronesSaga = {
       ],
     },
     // #1951 end.
+    // #1955: Meereen and the Dothraki. Moro is the show's alone; Quentyn
+    // Martell, the Tattered Prince and Skahaz mo Kandaq are the books'
+    // alone. A book-only record's episode only orders it: the first
+    // season-6 episode whose "In the books" list names its gate chapter or,
+    // where none does, the one at the same point of the stage (51 + 10 ×
+    // (chapter − 272) ÷ 73, rounded down); a later step never takes an
+    // episode before its record's. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-6-meereen.md`.
+    //
+    // Show only: his log is "The Red Woman"'s (episode 51). Two of his
+    // riders bring him Daenerys as a gift; he means to rape her until she
+    // says she is Khal Drogo's widow, then frees her and gives his word
+    // that no one will harm her; she asks to go back to Meereen, and his
+    // wife tells her a khal's widow must stay with the dosh khaleen in
+    // Vaes Dothrak (Game of Thrones Wiki, Moro and "The Red Woman"). No
+    // Dance chapter tells it, so chapter 344 orders every entry.
+    'moro': {
+      role: {
+        it: 'Khal a capo di un khalasar dothraki',
+        en: 'Khal at the head of a Dothraki khalasar',
+      },
+      log: {
+        it: 'Due dei suoi cavalieri gli portano in dono Daenerys, prigioniera. Moro vuole prenderla con la forza, finché Daenerys non gli dice di essere la vedova di khal Drogo. Allora le libera le mani e le dà la sua parola che nessuno le farà del male. Daenerys chiede di essere riportata a Meereen, ma la vedova di un khal deve passare il resto dei suoi giorni tra le dosh khaleen, a Vaes Dothrak.',
+        en: 'Two of his riders bring him Daenerys as a gift, a captive. Moro means to force himself on her, until Daenerys tells him she is Khal Drogo’s widow. Then he frees her hands and gives his word that no one will harm her. Daenerys asks to be taken back to Meereen, but a khal’s widow must spend the rest of her days among the dosh khaleen in Vaes Dothrak.',
+      },
+      status: [
+        { episode: 51, chapter: 344, source: 'episode', value: 'alive' },
+        // "Book of the Stranger" (episode 54): Daenerys tips the braziers
+        // over in the temple of the dosh khaleen and he burns with the
+        // other khals (Game of Thrones Wiki, Moro and the episode's
+        // Deaths).
+        { episode: 54, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Khalasar di Moro', en: 'Moro’s khalasar' },
+        },
+      ],
+    },
+    // Books only: his log is The Merchant's Man's (278). He is the Prince of
+    // Dorne's son, sent by his father to Daenerys, whom he means to marry;
+    // corsairs kill three of his companions on the way, and in Volantis,
+    // disguised as a wine merchant's servant, he finds one ship that will
+    // take him, whose captain he does not trust (A Wiki of Ice and Fire,
+    // Chapter 6).
+    'quentyn-martell': {
+      role: [
+        {
+          episode: 51,
+          chapter: 278,
+          source: 'chapter',
+          value: {
+            it: 'Figlio di Doran Martell, in viaggio per sposare Daenerys',
+            en: 'Doran Martell’s son, travelling to marry Daenerys',
+          },
+        },
+        // The Windblown (Chapter 25, site 297): he and his two companions
+        // have joined the sellsword company under false names to reach
+        // Slaver's Bay. No season-6 episode lists the chapter; 54, at the
+        // same point of the stage, orders it.
+        {
+          episode: 54,
+          chapter: 297,
+          source: 'chapter',
+          value: {
+            it: 'Arruolato sotto falso nome nella Compagnia del Vento per raggiungere Daenerys',
+            en: 'Enlisted in the Windblown under a false name to reach Daenerys',
+          },
+        },
+        // Daenerys VII (Chapter 43, site 315): he tells her who he is and
+        // shows her a marriage pact between Dorne and her house, and she
+        // refuses to marry him. Ordered at 56 in the same way.
+        {
+          episode: 56,
+          chapter: 315,
+          source: 'chapter',
+          value: {
+            it: 'Figlio del principe di Dorne, respinto da Daenerys come marito',
+            en: 'Son of the Prince of Dorne, turned down by Daenerys as a husband',
+          },
+        },
+      ],
+      log: {
+        it: 'È il figlio di Doran Martell, il principe di Dorne, che lo manda da Daenerys a Meereen. Quentyn intende sposarla. Durante il viaggio per mare un attacco di corsari uccide tre dei suoi compagni. A Volantis si finge il servo di un mercante di vino e cerca una nave per Meereen, ma con la guerra alle porte quasi nessuno vuole andarci. L’unico capitano disposto a portarlo chiede tre volte il prezzo, e Quentyn è certo che voglia ucciderlo o venderlo come schiavo. Pensa anche di tornare a Dorne, ma sente di dover obbedire al padre.',
+        en: 'He is the son of Doran Martell, the Prince of Dorne, who sends him to Daenerys in Meereen. Quentyn means to marry her. On the voyage an attack by corsairs kills three of his companions. In Volantis he poses as a wine merchant’s servant and looks for a ship to Meereen, but with war coming hardly anyone will sail there. The one captain willing to take him asks three times the fare, and Quentyn is sure the man means to kill or enslave him. He thinks of going back to Dorne, but feels he must obey his father.',
+      },
+      status: [
+        { episode: 51, chapter: 278, source: 'chapter', value: 'alive' },
+        // The Queen's Hand (Chapter 70, site 342): he dies in the queen's
+        // bed three days after Rhaegal's fire burns him in the dragons' pit
+        // (The Dragontamer, Chapter 68, 340), and the chapter is the first
+        // to tell his death (A Wiki of Ice and Fire, Chapters 68 and 70).
+        // "No One" (58), which lists Chapter 70, only orders it.
+        { episode: 58, chapter: 342, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 51,
+          chapter: 278,
+          source: 'chapter',
+          value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+      ],
+    },
+    // Books only: his log is The Windblown's (297). A Pentoshi noble, he
+    // leads the Windblown for Yunkai against Astapor, and before the march
+    // on Meereen picks some of his Westerosi men to feign desertion to
+    // Daenerys, so the company stands with the winners either way (A Wiki
+    // of Ice and Fire, Chapter 25 and Tattered Prince).
+    'tattered-prince': {
+      role: {
+        it: 'Capitano della Compagnia del Vento',
+        en: 'Captain of the Windblown',
+      },
+      log: {
+        it: 'È un nobile di Pentos e guida la Compagnia del Vento, una compagnia di mercenari al soldo di Yunkai, contro Astapor. Prima della marcia su Meereen sceglie alcuni dei suoi uomini venuti da Westeros e li manda a fingere di disertare per passare dalla parte di Daenerys. Così la compagnia starà con i vincitori, chiunque vinca.',
+        en: 'He is a nobleman of Pentos who leads the Windblown, a sellsword company in the pay of Yunkai, against Astapor. Before the march on Meereen he picks some of his men from Westeros and sends them to pose as deserters to Daenerys’s side. That way the company will stand with the winners, whoever wins.',
+      },
+      status: [
+        { episode: 54, chapter: 297, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 54,
+          chapter: 297,
+          source: 'chapter',
+          value: { it: 'Compagnia del Vento', en: 'Windblown' },
+        },
+      ],
+    },
+    // Books only: his log holds what Daenerys I to IV (274 to 295) tell. He
+    // shaves his head to show he has left the old Meereen behind, and his
+    // followers do the same; at the queen's command he founds a city watch
+    // of shaven men and freedmen in brass masks against the Sons of the
+    // Harpy, and he urges her to answer the Harpy's killings with blood (A
+    // Wiki of Ice and Fire, Chapters 2, 11, 16 and 23, and Skahaz mo Kandaq).
+    'skahaz-mo-kandaq': {
+      role: [
+        {
+          episode: 58,
+          chapter: 295,
+          source: 'chapter',
+          value: {
+            it: 'Comandante della guardia cittadina di Meereen',
+            en: 'Commander of Meereen’s city watch',
+          },
+        },
+        // Daenerys VIII (Chapter 50, site 322): Hizdahr has dismissed him and
+        // given the city watch to his own cousin, Marghaz (A Wiki of Ice and Fire, Chapter 50).
+        // "Book of the Stranger" (54) lists the chapter, but a step takes
+        // no episode before its record's, so 58 orders it.
+        {
+          episode: 58,
+          chapter: 322,
+          source: 'chapter',
+          value: {
+            it: 'Ex comandante della guardia cittadina di Meereen, destituito da Hizdahr',
+            en: 'Former commander of Meereen’s city watch, dismissed by Hizdahr',
+          },
+        },
+        // The Queen's Hand (Chapter 70, site 342): with Hizdahr held, he
+        // keeps the city secure for Ser Barristan, who heads a council
+        // ruling it as the queen's Hand (A Wiki of Ice and Fire, Chapters
+        // 67 and 70). "No One" (58), which lists the chapter, orders it.
+        {
+          episode: 58,
+          chapter: 342,
+          source: 'chapter',
+          value: {
+            it: 'Alleato di ser Barristan, tiene Meereen fino al ritorno della regina',
+            en: 'Ser Barristan’s ally, holding Meereen until the queen returns',
+          },
+        },
+      ],
+      log: {
+        it: 'È uno dei nobili di Meereen al servizio della regina Daenerys. Si è rasato il capo per mostrare di aver lasciato indietro la vecchia Meereen, e i suoi seguaci hanno fatto lo stesso. Per ordine della regina fonda una guardia cittadina di uomini rasati e liberti, con maschere di ottone, per dare la caccia ai Figli dell’Arpia. Insiste perché la regina risponda col sangue alle uccisioni dell’Arpia.',
+        en: 'He is one of the nobles of Meereen who serve Queen Daenerys. He has shaved his head to show he has left the old Meereen behind, and his followers have done the same. At the queen’s command he founds a city watch of shaven-headed men and freedmen, masked in brass, to hunt the Sons of the Harpy. He presses the queen to answer the Harpy’s killings with blood.',
+      },
+      status: [
+        { episode: 58, chapter: 295, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 58,
+          chapter: 295,
+          source: 'chapter',
+          value: {
+            it: 'Al servizio di Daenerys Targaryen',
+            en: 'Daenerys Targaryen’s service',
+          },
+        },
+      ],
+    },
     // #1957: Tyrion's road and the Golden Company. Every record is the books'
     // alone; its episode only orders it, as the header says. Logs hold what the
     // gate chapter and the chapters before it tell (A Wiki of Ice and Fire, the
@@ -1152,6 +1348,90 @@ export const season6: ThronesSaga = {
         en: 'An actress in a company of players in Braavos.',
       },
       visual: { art: 'lady-crane', tint: 'vermilion' },
+    },
+    // #1955: Meereen and the Dothraki.
+    // Show: "The Red Woman" (episode 51), where he tells Daenerys she is
+    // a "slave of Khal Moro" (Game of Thrones Wiki, "The Red Woman",
+    // quotes); it is his first scene. The books' Moro is a khal of A Game
+    // of Thrones whom stage 1 left out as a bit part and who has no scene
+    // of his own, so the record is the show's alone. The episode adapts no
+    // Dance chapter for the Dothraki, so chapter 344 orders it. Italian:
+    // the name is kept, as Italian Wikipedia's cast list gives it.
+    {
+      id: 'moro',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 51,
+      revealedAtChapter: 344,
+      name: { it: 'Moro', en: 'Moro' },
+      summary: {
+        it: 'Un khal dothraki i cui cavalieri catturano Daenerys.',
+        en: 'A Dothraki khal whose riders take Daenerys captive.',
+      },
+      visual: { art: 'moro', tint: 'ocher' },
+    },
+    // Books: named aloud before he is seen, in A Feast for Crows: Doran,
+    // "Quentyn is the only coin Lord Ormond will accept" (site chapter 247),
+    // and Arianne, "Was it the day that Quentyn was born" (266) (A Wiki of
+    // Ice and Fire, Doran Martell and Arianne Martell, quotes, citing
+    // Chapters 21 and 40). He is first seen in The Merchant's Man (site
+    // chapter 278), his own point of view, so he opens there. The show has
+    // no Quentyn. Episode 51, at the same point of the stage, only orders
+    // him: no season-6 episode lists Chapter 6. Italian: Italian
+    // Wikipedia's Casa Martell.
+    {
+      id: 'quentyn-martell',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 51,
+      revealedAtChapter: 278,
+      name: { it: 'Quentyn Martell', en: 'Quentyn Martell' },
+      summary: {
+        it: 'Un principe di Dorne in viaggio verso Meereen per sposare Daenerys.',
+        en: 'A prince of Dorne travelling to Meereen to marry Daenerys.',
+      },
+      visual: { art: 'quentyn-martell', tint: 'orange' },
+    },
+    // Books: a sellsword in Volantis says "You'll ride to battle with the
+    // Tattered Prince" in The Merchant's Man (278) (A Wiki of Ice and
+    // Fire, Tattered Prince, quotes, citing Chapter 6). He is first seen in
+    // The Windblown (site chapter 297), where he picks the Westerosi men
+    // he sends to Meereen (Chapter 25 and Tattered Prince), so he opens
+    // there. The show has no Tattered Prince. Episode 54, at the same
+    // point of the stage, only orders him. Italian: "Principe Straccione",
+    // Italian Wikipedia's form (Secondi Figli).
+    {
+      id: 'tattered-prince',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 54,
+      revealedAtChapter: 297,
+      name: { it: 'Principe Straccione', en: 'Tattered Prince' },
+      summary: {
+        it: 'Il capitano della Compagnia del Vento, una compagnia di mercenari al soldo di Yunkai.',
+        en: 'The captain of the Windblown, a sellsword company in the pay of Yunkai.',
+      },
+      visual: { art: 'tattered-prince', tint: 'lavender' },
+    },
+    // Books: Daenerys IV (site chapter 295), Hizdahr to Daenerys: "I do not
+    // doubt that Skahaz would soon have me confessing" (A Wiki of Ice and
+    // Fire, Skahaz mo Kandaq, quotes, citing Chapter 23). He is first seen
+    // in Daenerys I (274), named there in narration on the pages read
+    // (owner check). The show has no Skahaz. "No One" (58), the first
+    // season-6 episode that lists Chapter 23, only orders him. Italian:
+    // the name is kept; Italian Wikipedia has no section for him.
+    {
+      id: 'skahaz-mo-kandaq',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 58,
+      revealedAtChapter: 295,
+      name: { it: 'Skahaz mo Kandaq', en: 'Skahaz mo Kandaq' },
+      summary: {
+        it: 'Un nobile di Meereen che si è rasato il capo per servire la regina Daenerys.',
+        en: 'A nobleman of Meereen who has shaved his head to serve Queen Daenerys.',
+      },
+      visual: { art: 'skahaz-mo-kandaq', tint: 'teal' },
     },
     // #1941: the sixth stage's places. Each is a place a scene of the stage
     // is set in for the first time, gated at the chapter whose scene is set
