@@ -53,7 +53,7 @@ function own(label: string): string {
  * from its copy and the seas' names the page came with, when it sent none.
  */
 export function usePlaceLabels(
-  words?: PlaceWordsView,
+  words: PlaceWordsView | undefined,
   seas: Partial<Record<string, string>> = {},
 ): PlaceLabels {
   const onePiece = useSeriesT('one-piece')

@@ -845,6 +845,20 @@ export const season3: ThronesSaga = {
             en: 'Wildling chief, freed by Jon Snow to bring the free folk south',
           },
         },
+        // Stage 6 (#1947), the show's alone: he brings the free folk to Castle
+        // Black to free Jon's loyal brothers in "Home" (episode 52), and in
+        // "The Door" (episode 55) sits at Jon's war council and rides out
+        // with Jon to raise an army against the Boltons (Game of Thrones
+        // Wiki, Tormund and "The Door"). Chapter 344 orders it.
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, in marcia con Jon Snow',
+            en: 'Wildling chief, marching with Jon Snow',
+          },
+        },
       ],
       log: {
         it: 'È nella tenda di Mance Rayder quando Jon Snow viene portato davanti al Re oltre la Barriera.',
@@ -944,7 +958,39 @@ export const season3: ThronesSaga = {
     },
     'val': {
       relationships: season3Relationships.val,
-      role: { it: 'Sorella di Dalla', en: 'Dalla’s sister' },
+      role: [
+        {
+          episode: 21,
+          chapter: 151,
+          source: 'chapter',
+          value: { it: 'Sorella di Dalla', en: 'Dalla’s sister' },
+        },
+        // Stage 6 (#1947), books only: Jon sends her into the haunted forest
+        // to find Tormund Giantsbane and offer him shelter south of the Wall
+        // in Jon VIII (chapter 311), and she rides back with Tormund's terms:
+        // the horn sounds for her at the end of Jon X, and in Jon XI
+        // (chapter 325) she goes with Jon to Queen Selyse (A Wiki of Ice and
+        // Fire, Chapters 39, 49 and 53). Their episodes, at the same point
+        // of the stage, only order them.
+        {
+          episode: 56,
+          chapter: 311,
+          source: 'chapter',
+          value: {
+            it: 'Sorella di Dalla, mandata da Jon Snow a cercare Tormund oltre la Barriera',
+            en: 'Dalla’s sister, sent by Jon Snow to find Tormund beyond the Wall',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 325,
+          source: 'chapter',
+          value: {
+            it: 'Sorella di Dalla, tornata a Castello Nero con la gente di Tormund',
+            en: 'Dalla’s sister, back at Castle Black with Tormund’s people',
+          },
+        },
+      ],
       log: {
         it: 'È nella tenda di Mance Rayder con la sorella Dalla e con Jarl, il suo amante, quando Jon Snow viene portato davanti al re.',
         en: 'She is in Mance Rayder’s tent with her sister Dalla and Jarl, her lover, when Jon Snow is brought before the king.',
@@ -958,6 +1004,9 @@ export const season3: ThronesSaga = {
         // where she asks to bring the boy to Mance, so the safe later pin
         // is there. Episode 40 only orders it.
         { episode: 40, chapter: 219, source: 'chapter', value: 'captured' },
+        // Stage 6 (#1947): Jon lets her ride out of Castle Black on her word
+        // to come back, in Jon VIII (chapter 311).
+        { episode: 56, chapter: 311, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -2935,8 +2984,8 @@ export const season3: ThronesSaga = {
  * (`../placeWords`), as `SEASON_2_PLACES` has season 2's (#1630).
  * `filedHere` names the characters first met there; where the two media
  * meet one at different places, the show's place has them, and the book's
- * when the show's is not filed (a road or a camp). A cast group filed later
- * adds its own characters here.
+ * when the show's is not filed (a road or a camp). The cast groups filed
+ * later have not all added their characters here yet: #2082 tracks it.
  */
 export const SEASON_3_PLACES: Record<
   string,

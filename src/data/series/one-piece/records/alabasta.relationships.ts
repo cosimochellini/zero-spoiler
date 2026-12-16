@@ -1,6 +1,6 @@
 import type { Relationship, Timeline } from '~/data/types'
 
-/** Revisions: docs/content-provenance/relationships.json and sources.json. */
+/** Revisions: docs/content-provenance/one-piece-relationships.json and sources.json. */
 const retained = {
   laboonCrocus: {
     character: 'crocus',

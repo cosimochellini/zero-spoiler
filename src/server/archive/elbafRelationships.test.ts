@@ -1,7 +1,5 @@
 import { describe, expect, it } from 'vitest'
 
-import { elbaf } from '~/data/series/one-piece/records/elbaf'
-import { elbafRelationships } from '~/data/series/one-piece/records/elbaf.relationships'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
@@ -10,13 +8,8 @@ import {
   withoutDrawings,
 } from '~/test/archive'
 
-// eslint-disable-next-line no-restricted-imports -- The cohort omissions live beside the factual evidence.
-import coverage from '../../../docs/content-provenance/elbaf-relationships.json' with { type: 'json' }
-
 const ep = (episode: number): Bookmark => ({ mode: 'episode', episode })
 const ch = (chapter: number): Bookmark => ({ mode: 'chapter', chapter })
-
-const owners = elbaf.entries.filter(({ kind }) => kind === 'character')
 
 /** Public page projection, including covered owners and source filtering. */
 function projected(
@@ -26,31 +19,6 @@ function projected(
 ): RelationshipView[] {
   return withoutDrawings(relationshipsPage(id, bookmark, locale))
 }
-
-describe('Elbaf relationship coverage', () => {
-  it('accounts for exactly the current debut cohort', () => {
-    expect(
-      [
-        ...Object.keys(elbafRelationships),
-        ...Object.keys(coverage.omitted),
-      ].toSorted((a, b) => a.localeCompare(b)),
-    ).toStrictEqual(
-      owners.map(({ id }) => id).toSorted((a, b) => a.localeCompare(b)),
-    )
-  })
-
-  it.each(owners.filter(({ id }) => !Object.hasOwn(coverage.omitted, id)))(
-    'authors at least one supported selection for $id',
-    (owner) => {
-      expect(elbaf.dossiers[owner.id]?.relationships?.length).toBeGreaterThan(0)
-    },
-  )
-
-  it.each(Object.keys(coverage.omitted))('omits relationships for %s', (id) => {
-    expect(elbaf.dossiers[id]?.relationships).toBeUndefined()
-    expect(projected(id, ch(coverage.through.chapter), 'en')).toStrictEqual([])
-  })
-})
 
 describe.each(LOCALES)('Elbaf verified revelations in %s', (locale) => {
   function pair(

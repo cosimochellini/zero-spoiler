@@ -4,22 +4,20 @@ import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
 import { circle } from '~/lib/svg/primitives'
-import { recordIn, sidesOf } from '~/test/gates'
+import { recordIn, sidesOf, slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
-import { type Reader, readerFor } from './reader.server'
+import { readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
   throw new Error('Season 5 tests require Game of Thrones')
 }
 const { archive } = series
-
-type Unit = 'chapter' | 'episode'
 
 /** Text in both locales. */
 interface Text {
@@ -245,17 +243,6 @@ const UNITS: Unit[] = ['episode', 'chapter']
 /** The fifth stage's last episode and chapter (#1834). */
 const EDGE = { episode: 50, chapter: 271 }
 
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
-
 /** The other medium. */
 function otherOf(unit: Unit): Unit {
   return unit === 'episode' ? 'chapter' : 'episode'
@@ -304,11 +291,6 @@ const GATES = byUnit(RECORDS).flatMap((record) =>
 
 const byText = (a: string, b: string): number => a.localeCompare(b)
 
-function opened(id: string, view: Reader): boolean {
-  const page = characterPage(id, view)
-  return page !== undefined && 'detail' in page && page.detail.slot.open
-}
-
 function character(id: string): Entity {
   const record = archive.getCharacter(id)
   if (record === undefined) {
@@ -348,14 +330,14 @@ describe('the fifth season’s Winterfell cast', () => {
   it.each(GATES)(
     'opens $id at its named scene by $unit in $locale',
     ({ id, gate, locale, unit }) => {
-      expect(opened(id, reader(unit, gate, locale))).toBe(true)
+      expect(slotOpen(id, reader(unit, gate, locale))).toBe(true)
     },
   )
 
   it.each(GATES)(
     'keeps $id closed one $unit before it in $locale',
     ({ id, gate, locale, unit }) => {
-      expect(opened(id, reader(unit, gate - 1, locale))).toBe(false)
+      expect(slotOpen(id, reader(unit, gate - 1, locale))).toBe(false)
     },
   )
 
@@ -379,7 +361,7 @@ describe('the fifth season’s Winterfell cast', () => {
       const other = otherOf(source)
       const view = reader(other, endOf(other))
 
-      expect(opened(id, view)).toBe(false)
+      expect(slotOpen(id, view)).toBe(false)
     },
   )
 })
@@ -391,10 +373,10 @@ describe('the stage’s edge', () => {
       // Her book gate is A Dance with Dragons' Reek III (304), past the
       // stage.
       expect(
-        opened('walda-frey', reader('chapter', EDGE.chapter, locale)),
+        slotOpen('walda-frey', reader('chapter', EDGE.chapter, locale)),
       ).toBe(false)
       expect(
-        opened('walda-frey', reader('chapter', EDGE.chapter + 1, locale)),
+        slotOpen('walda-frey', reader('chapter', EDGE.chapter + 1, locale)),
       ).toBe(false)
     },
   )
@@ -403,10 +385,10 @@ describe('the stage’s edge', () => {
     'opens Lothor and Walda by the stage’s edge in their media, in %s',
     (locale) => {
       expect(
-        opened('lothor-brune', reader('chapter', EDGE.chapter, locale)),
+        slotOpen('lothor-brune', reader('chapter', EDGE.chapter, locale)),
       ).toBe(true)
       expect(
-        opened('walda-frey', reader('episode', EDGE.episode, locale)),
+        slotOpen('walda-frey', reader('episode', EDGE.episode, locale)),
       ).toBe(true)
     },
   )
@@ -529,9 +511,14 @@ describe('the steps one medium alone tells', () => {
       for (const locale of LOCALES) {
         const text = locale === 'en' ? en : italian
 
-        for (const count of [countIn(step, other), endOf(other)]) {
-          expect(shows({ id, unit: other, count, locale }, text)).toBe(false)
-        }
+        const atStep = countIn(step, other)
+
+        expect(shows({ id, unit: other, count: atStep, locale }, text)).toBe(
+          false,
+        )
+        expect(
+          shows({ id, unit: other, count: endOf(other), locale }, text),
+        ).toBe(false)
       }
     },
   )
@@ -541,11 +528,11 @@ describe('the steps one medium alone tells', () => {
     ({ id, value, source = 'episode', ...step }) => {
       const other = otherOf(source)
 
-      for (const count of [countIn(step, other), endOf(other)]) {
-        expect(
-          archive.latestOf(reader(other, count), character(id), 'status'),
-        ).not.toBe(value)
-      }
+      const atStep = reader(other, countIn(step, other))
+      const atEnd = reader(other, endOf(other))
+
+      expect(archive.latestOf(atStep, character(id), 'status')).not.toBe(value)
+      expect(archive.latestOf(atEnd, character(id), 'status')).not.toBe(value)
     },
   )
 })

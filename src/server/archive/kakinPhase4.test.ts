@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
+import { KAKIN_PHASE_4 } from '~/data/series/hunter-x-hunter/records/kakin-phase-4'
 import { LOCALES } from '~/i18n/locales'
-import { opened, recordIn } from '~/test/gates'
+import { opened, recordIds, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage, drawingsFor, relationshipsPage } from './pages.server'
@@ -63,6 +64,12 @@ const RECORDS = [
   { id: 'all-faiths-church', chapter: 395, place: true },
   { id: 'uga-forest', chapter: 396, place: true },
 ]
+describe('Kakin phase 4’s records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(KAKIN_PHASE_4.entries)).toStrictEqual(recordIds(RECORDS))
+  })
+})
+
 const RELATIONSHIPS = [
   { id: 'tajao', chapter: 384, target: 'phinks' },
   { id: 'famule', chapter: 389, target: 'basho' },

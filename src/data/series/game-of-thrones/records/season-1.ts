@@ -3375,6 +3375,41 @@ export const season1: ThronesSaga = {
             en: 'Leapt from the walls of Winterfell with Theon Greyjoy',
           },
         },
+        // Stage 6 (#1949), the show's alone: Brienne of Tarth saves her and
+        // Theon from the Bolton hunters and swears herself to Sansa in "The
+        // Red Woman" (episode 51); she reaches Jon Snow at Castle Black in
+        // "Book of the Stranger" (episode 54) and talks him into taking back
+        // Winterfell; she enters Winterfell after the Boltons' defeat in
+        // "Battle of the Bastards" (episode 59) (Game of Thrones Wiki, Sansa
+        // Stark and the three episode pages). The books keep her in the Vale;
+        // no chapter tells these, so chapter 344 orders them.
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Fuggita da Grande Inverno, sotto la protezione di Brienne di Tarth',
+            en: 'Fled from Winterfell, under Brienne of Tarth’s protection',
+          },
+        },
+        {
+          episode: 54,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Con Jon Snow, decisa a riprendersi Grande Inverno',
+            en: 'With Jon Snow, set on taking back Winterfell',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Tornata a Grande Inverno dopo la sconfitta dei Bolton',
+            en: 'Back at Winterfell after the Boltons’ defeat',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Il re propone a suo padre di darla in sposa al principe ereditario.',
@@ -3457,6 +3492,79 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Resa cieca nel tempio di Braavos',
             en: 'Struck blind in the temple in Braavos',
+          },
+        },
+        // Stage 6 (#1953). Her sight comes back after her training blind:
+        // "Oathbreaker" (episode 53), where Jaqen gives her water from the
+        // temple's well, and The Blind Girl (chapter 317), where she sees a
+        // candle flame at the end of the chapter (A Wiki of Ice and Fire,
+        // Chapter 45, Kindly man and Waif; Game of Thrones Wiki,
+        // "Oathbreaker", which adapts it).
+        {
+          episode: 53,
+          chapter: 317,
+          value: {
+            it: 'In addestramento nel tempio di Braavos, con la vista restituita',
+            en: 'Training in the temple in Braavos, her sight given back',
+          },
+        },
+        // The books alone: after her first killing, the poisoned coin for
+        // the old man, the kindly man gives her an acolyte's robe, in The
+        // Ugly Little Girl (chapter 336; A Wiki of Ice and Fire, Chapter 64,
+        // Kindly man and Waif). "The Dance of Dragons" (episode 49), which
+        // adapts the chapter for the old man, only orders it.
+        {
+          episode: 49,
+          chapter: 336,
+          source: 'chapter',
+          value: {
+            it: 'Accolita del tempio di Braavos',
+            en: 'Acolyte of the temple in Braavos',
+          },
+        },
+        // The show alone, ordered at chapter 344: the episode pages list no
+        // Dance chapter for these scenes (Game of Thrones Wiki, Arya Stark
+        // and each episode). Jaqen gives her the actress to kill in "The
+        // Door" (55); she spares Lady Crane and leaves the temple with Needle
+        // in "Blood of My Blood" (56).
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Mandata dal tempio di Braavos a uccidere un’attrice',
+            en: 'Sent by the temple in Braavos to kill an actress',
+          },
+        },
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Fuggita dal tempio di Braavos dopo aver risparmiato l’attrice',
+            en: 'Gone from the temple in Braavos after sparing the actress',
+          },
+        },
+        // "No One" (58): she kills the waif, tells Jaqen who she is and says
+        // she is going home. "The Winds of Winter" (60): at the Twins she
+        // takes revenge on Lord Walder Frey for her mother and brother,
+        // ordered at 344 with his death, which an earlier stage filed there.
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Di nuovo Arya Stark, diretta a casa',
+            en: 'Arya Stark once more, bound for home',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Tornata a Westeros per vendicare la sua famiglia',
+            en: 'Back in Westeros, avenging her family',
           },
         },
       ],
@@ -3650,6 +3758,12 @@ export const season1: ThronesSaga = {
         // in Theon IV (chapter 124), the books' alone.
         { episode: 16, chapter: 120, source: 'chapter', value: 'captured' },
         { episode: 17, chapter: 124, source: 'chapter', value: 'alive' },
+        // Stage 6 (#1949), the show's alone: Smalljon Umber brings him and
+        // Osha to Ramsay at Winterfell as prisoners, with Shaggydog's head,
+        // in "Oathbreaker" (episode 53) (Game of Thrones Wiki, Rickon Stark
+        // and "Oathbreaker"). The books leave him on Skagos; chapter 344
+        // orders it.
+        { episode: 53, chapter: 344, source: 'episode', value: 'captured' },
         { episode: 59, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -3738,6 +3852,27 @@ export const season1: ThronesSaga = {
             en: 'Lord Commander of the Night’s Watch',
           },
         },
+        // Stage 6 (#1947), the show's alone: after hanging his murderers he
+        // gives Edd his cloak and Castle Black and says his watch is ended,
+        // in "Oathbreaker" (episode 53); the northern lords hail him King in
+        // the North at Winterfell in "The Winds of Winter" (episode 60) (Game
+        // of Thrones Wiki, both episode pages). The books leave him for dead
+        // in Jon XIII; no chapter tells either, so chapter 344 orders both.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Ex Lord Comandante dei Guardiani della notte',
+            en: 'Former Lord Commander of the Night’s Watch',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Re del Nord', en: 'King in the North' },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
       // chapter 2. Show: season 1 episode 1 (GOT101): Jon’s praise for Bran, the
@@ -3791,6 +3926,15 @@ export const season1: ThronesSaga = {
           episode: 3,
           chapter: 20,
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+        // Stage 6 (#1947), the show's alone: he leaves the Watch in
+        // "Oathbreaker" (episode 53) and raises the North for House Stark;
+        // chapter 344 orders it, as it does his role.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
     },
@@ -4046,6 +4190,22 @@ export const season1: ThronesSaga = {
             en: 'Leapt from the walls of Winterfell with Ramsay’s wife',
           },
         },
+        // Stage 6 (#1949), books only: Tycho Nestoris's party, come by way
+        // of Winterfell, brings him and the girl he leapt with to Stannis
+        // Baratheon's camp at the crofters' village in The Sacrifice
+        // (chapter 334), where Asha does not know him until he names
+        // himself (A Wiki of Ice and Fire, Chapter 62). "Book of the
+        // Stranger" (54), the first episode to list the chapter, orders it.
+        // His show side past episode 53 is the Iron Islands group's.
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'chapter',
+          value: {
+            it: 'Fuggito da Grande Inverno, portato al campo di Stannis Baratheon',
+            en: 'Escaped from Winterfell, brought to Stannis Baratheon’s camp',
+          },
+        },
       ],
       // Stage 4 (#1753): the name his captor gives him. In "Mhysa" (episode
       // 30) Ramsay tells him he smells and gives him the name, and beats him
@@ -4070,6 +4230,15 @@ export const season1: ThronesSaga = {
         // in Catelyn VI (chapter 193), at the role's pin; the show has had
         // him captive since episode 20, so episode 30 only orders it.
         { episode: 30, chapter: 193, source: 'chapter', value: 'captured' },
+        // Stage 6 (#1949), the show's alone: Brienne of Tarth saves him and
+        // Sansa from the Bolton hunters in "The Red Woman" (episode 51),
+        // which adapts Theon I (323) and orders it (Game of Thrones Wiki,
+        // "The Red Woman").
+        { episode: 51, chapter: 323, source: 'episode', value: 'alive' },
+        // Stage 6 (#1949), books only: Theon I (323) ends in the leap; he is
+        // next seen alive, out of Ramsay's hands, in The Sacrifice (chapter
+        // 334), ordered at 54 like his role.
+        { episode: 54, chapter: 334, source: 'chapter', value: 'alive' },
         { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -4233,6 +4402,17 @@ export const season1: ThronesSaga = {
             en: 'On the run with Rickon Stark',
           },
         },
+        // The show alone: handed to Ramsay with Rickon in "Oathbreaker"
+        // (episode 53), with her status. Chapter 344 orders it.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Prigioniera a Grande Inverno con Rickon Stark',
+            en: 'Prisoner at Winterfell with Rickon Stark',
+          },
+        },
       ],
       log: {
         it: 'Con un gruppo di fuorilegge assale Bran mentre cavalca fuori da Grande Inverno. Quando i suoi compagni vengono uccisi, si arrende a Robb. Robb la porta al castello come prigioniera.',
@@ -4243,6 +4423,10 @@ export const season1: ThronesSaga = {
         { episode: 6, chapter: 38, value: 'captured' },
         // Free once she flees Winterfell with the boys, at the role's pin.
         { episode: 16, chapter: 124, value: 'alive' },
+        // Stage 6 (#1949), the show's alone: Smalljon Umber hands her and
+        // Rickon to Ramsay at Winterfell in "Oathbreaker" (episode 53) (Game
+        // of Thrones Wiki, Osha and "Oathbreaker"). Chapter 344 orders it.
+        { episode: 53, chapter: 344, source: 'episode', value: 'captured' },
         { episode: 54, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -4686,6 +4870,15 @@ export const season1: ThronesSaga = {
           chapter: 5,
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
+        // Stage 6 (#1983), the show's alone: out of the Kingsguard, he
+        // serves his house and his king away from the capital, "Blood of My
+        // Blood" (episode 56), with his role step above.
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
       ],
       log: {
         it: 'È un cavaliere della Guardia reale, al servizio del re. Arriva a Grande Inverno con la corte, accanto alla sorella, la regina.',
@@ -4720,6 +4913,20 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Lord Comandante della Guardia reale, mandato a porre fine all’assedio di Delta delle Acque',
             en: 'Lord Commander of the Kingsguard, sent to end the siege of Riverrun',
+          },
+        },
+        // Stage 6 (#1983), the show's alone: after the standoff at the Great
+        // Sept, Tommen strips him of his place in the Kingsguard and he is
+        // ordered to help the Freys retake Riverrun, in "Blood of My Blood"
+        // (episode 56; Game of Thrones Wiki, the episode). The books keep him
+        // Lord Commander; chapter 344 orders it, as his drawing stage.
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Rimosso dalla Guardia reale, mandato a riprendere Delta delle Acque',
+            en: 'Dismissed from the Kingsguard, sent to retake Riverrun',
           },
         },
         // Jaime VII (chapter 270): Riverrun yields without a battle
@@ -5878,6 +6085,19 @@ export const season1: ThronesSaga = {
             en: 'Former master of whisperers, come to Meereen to join Tyrion Lannister',
           },
         },
+        // Stage 6 (#1983), the books' own: he comes out of hiding in the Red
+        // Keep and kills Ser Kevan, in A Dance with Dragons' epilogue (site
+        // chapter 344; A Wiki of Ice and Fire, Epilogue). "The Winds of
+        // Winter" (episode 60), which adapts the epilogue, only orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'chapter',
+          value: {
+            it: 'Ex maestro dei sussurri, tornato in segreto nella Fortezza Rossa',
+            en: 'Former master of whisperers, back in the Red Keep in secret',
+          },
+        },
       ],
       log: {
         it: 'Siede nel Concilio ristretto come maestro dei sussurri, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
@@ -5920,6 +6140,19 @@ export const season1: ThronesSaga = {
             en: 'Former member of the small council',
           },
         },
+        // Stage 6 (#1983), the books' own: he tells the dying Kevan that he
+        // works for a Targaryen's return to the throne, in A Dance with
+        // Dragons' epilogue (site chapter 344; A Wiki of Ice and Fire,
+        // Epilogue). Episode 60, which adapts the epilogue, only orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'chapter',
+          value: {
+            it: 'Sostenitore di Casa Targaryen',
+            en: 'Supporter of House Targaryen',
+          },
+        },
       ],
     },
     'pycelle': {
@@ -5941,7 +6174,12 @@ export const season1: ThronesSaga = {
         // Lancel the queen may have him, though not back on the council
         // (#1617).
         { episode: 14, chapter: 103, value: 'alive' },
-        { episode: 60, chapter: 344, source: 'episode', value: 'deceased' },
+        // Killed in both media (#1983): Qyburn's little birds in "The Winds
+        // of Winter" (episode 60), and in A Dance with Dragons' epilogue
+        // (site chapter 344) Ser Kevan, struck by Varys's crossbow bolt, sees
+        // him dead at his table. The episode adapts the epilogue (Game of
+        // Thrones Wiki, the episode; A Wiki of Ice and Fire, Epilogue).
+        { episode: 60, chapter: 344, value: 'deceased' },
       ],
       affiliation: [
         {
@@ -6801,10 +7039,64 @@ export const season1: ThronesSaga = {
     'jeyne-poole': {
       relationships: season1Relationships['jeyne-poole'],
       chronicle: season1Chronicles['jeyne-poole'],
-      role: {
-        it: 'Figlia dell’intendente di Grande Inverno',
-        en: 'Daughter of the steward of Winterfell',
-      },
+      role: [
+        {
+          episode: 1,
+          chapter: 8,
+          source: 'chapter',
+          value: {
+            it: 'Figlia dell’intendente di Grande Inverno',
+            en: 'Daughter of the steward of Winterfell',
+          },
+        },
+        // Stage 6 (#1949), the books' alone (the show never names her after
+        // season 1). Theon knows the bride brought to Ramsay Bolton as Arya
+        // Stark for Jeyne at Moat Cailin in Reek II (chapter 292); Ramsay
+        // weds her at Winterfell under that name in The Prince of Winterfell
+        // (chapter 309); she leaps from the walls with Theon in Theon I
+        // (chapter 323), and Tycho Nestoris's party brings them both to
+        // Stannis Baratheon's camp in The Sacrifice (chapter 334) (A Wiki of
+        // Ice and Fire, Chapters 20, 37, 51 and 62). Each episode only orders
+        // its step: the first season-6 episode to list the chapter (60 for
+        // 309, 51 for 323, 54 for 334) or, for Reek II, which none lists, 53,
+        // at the same point of the stage.
+        {
+          episode: 53,
+          chapter: 292,
+          source: 'chapter',
+          value: {
+            it: 'Fatta passare per Arya Stark e promessa a Ramsay Bolton',
+            en: 'Passed off as Arya Stark and promised to Ramsay Bolton',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 309,
+          source: 'chapter',
+          value: {
+            it: 'Moglie di Ramsay Bolton con il nome di Arya Stark',
+            en: 'Ramsay Bolton’s wife under the name of Arya Stark',
+          },
+        },
+        {
+          episode: 51,
+          chapter: 323,
+          source: 'chapter',
+          value: {
+            it: 'Saltata dalle mura di Grande Inverno con Theon Greyjoy',
+            en: 'Leapt from the walls of Winterfell with Theon Greyjoy',
+          },
+        },
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'chapter',
+          value: {
+            it: 'Portata con Theon Greyjoy al campo di Stannis Baratheon',
+            en: 'Brought with Theon Greyjoy to Stannis Baratheon’s camp',
+          },
+        },
+      ],
       log: {
         it: 'Cuce accanto a Sansa alla lezione di ricamo della septa Mordane e chiacchiera con lei mentre lavorano. È la sua amica più cara.',
         en: 'She sews beside Sansa at Septa Mordane’s needlework lesson and talks with her while they work. She is Sansa’s closest friend.',
@@ -6813,6 +7105,9 @@ export const season1: ThronesSaga = {
         { episode: 1, chapter: 8, value: 'alive' },
         // Locked in a tower room with Sansa after the attack (#1361).
         { episode: 8, chapter: 52, source: 'chapter', value: 'captured' },
+        // Stage 6 (#1949): out of Ramsay's hands in The Sacrifice (chapter
+        // 334), ordered at 54 like her role.
+        { episode: 54, chapter: 334, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -7136,7 +7431,27 @@ export const season1: ThronesSaga = {
     'robett-glover': {
       relationships: season1Relationships['robett-glover'],
       chronicle: season1Chronicles['robett-glover'],
-      role: { it: 'Membro di Casa Glover', en: 'Member of House Glover' },
+      role: [
+        {
+          episode: 57,
+          chapter: 54,
+          value: { it: 'Membro di Casa Glover', en: 'Member of House Glover' },
+        },
+        // Stage 6 (#1949), books only: at White Harbor he takes Davos
+        // Seaworth from the Wolf's Den to Lord Wyman Manderly in secret and
+        // tells him what the Boltons have done, in Davos IV (chapter 301) (A
+        // Wiki of Ice and Fire, Chapter 29). "The Winds of Winter" (60), the
+        // first episode to list the chapter, orders it.
+        {
+          episode: 60,
+          chapter: 301,
+          source: 'chapter',
+          value: {
+            it: 'Membro di Casa Glover, in segreto con lord Wyman Manderly a Porto Bianco',
+            en: 'Member of House Glover, in Lord Wyman Manderly’s secret counsels at White Harbor',
+          },
+        },
+      ],
       log: {
         it: 'Appartiene a Casa Glover, una casata del Nord.',
         en: 'He belongs to House Glover, a house of the North.',
@@ -7586,10 +7901,12 @@ export const season1: ThronesSaga = {
           },
         },
         // Stage 5 (#1844), the show's alone: Cersei sends him with Mace
-        // Tyrell to the Iron Bank in "Sons of the Harpy" (episode 44). In
-        // the books an unnamed Kingsguard escorts the new master of coin to
-        // Braavos in A Dance with Dragons' epilogue (chapter 344), the
-        // chapter the episode page lists, which only orders it.
+        // Tyrell to the Iron Bank in "Sons of the Harpy" (episode 44). The
+        // episode page lists A Dance with Dragons' epilogue (chapter 344),
+        // which only orders it. #1987, checked against stage 6: no Dance
+        // chapter sends him. In the epilogue Ser Kevan only suggests that
+        // Harys Swyft go to Braavos, and Meryn sits at Kevan's council in
+        // King's Landing (A Wiki of Ice and Fire, Epilogue).
         {
           episode: 44,
           chapter: 344,
@@ -7608,7 +7925,9 @@ export const season1: ThronesSaga = {
         { episode: 8, chapter: 30, value: 'alive' },
         // Arya kills him in Braavos in "Mother's Mercy" (episode 50). The
         // show's alone: in the books he is alive, so chapter 344 only orders
-        // it.
+        // it. #1987: alive through the books' last chapter too, at Kevan's
+        // council in the epilogue; episodes 49 and 50 list only a Winds of
+        // Winter sample chapter for his scenes.
         { episode: 50, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -8334,6 +8653,21 @@ export const season1: ThronesSaga = {
           chapter: 326,
           source: 'episode',
           value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
+        },
+        // Stage 6 (#1983), the books' own: he is back in King's Landing as
+        // Lord Regent, visits Cersei in her cell and tells her Mace Tyrell is
+        // Hand, in Cersei I of A Dance with Dragons (site chapter 326; A
+        // Wiki of Ice and Fire, Chapter 54 and Epilogue; Ice and Fire Wiki,
+        // Kevan Lannister). Episode 48, which adapts the chapter for him,
+        // only orders it.
+        {
+          episode: 48,
+          chapter: 326,
+          source: 'chapter',
+          value: {
+            it: 'Lord reggente per re Tommen',
+            en: 'Lord Regent for King Tommen',
+          },
         },
       ],
       log: {
@@ -9958,6 +10292,31 @@ export const SEASON_1_PLACES: Record<
       en: 'A crowd fills the plaza before the sept when a prisoner is brought out to confess on its steps. A statue of King Baelor stands in the plaza.',
     },
     filedHere: [],
+    // Stage 6 (#1983). Cersei's walk of atonement starts here: "Mother's
+    // Mercy" (episode 50) and Cersei II of A Dance with Dragons (site
+    // chapter 337, Chapter 65), the pair of her release step. The sept
+    // burns in "The Winds of Winter" (episode 60; Game of Thrones Wiki,
+    // the episode and Great Sept of Baelor), the show's alone: the books
+    // leave it standing, so chapter 344 orders it, as its drawing stage.
+    visits: [
+      {
+        episode: 50,
+        chapter: 337,
+        value: {
+          it: 'Cersei parte dal tempio per la camminata dell’espiazione verso la Fortezza Rossa, nuda davanti alla folla.',
+          en: 'Cersei sets out from the sept on her walk of atonement to the Red Keep, naked before the crowd.',
+        },
+      },
+      {
+        episode: 60,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Durante un processo, l’altofuoco nascosto sotto il tempio esplode e lo distrugge con tutti quelli che sono dentro.',
+          en: 'During a trial, wildfire hidden beneath the sept explodes and destroys it with everyone inside.',
+        },
+      },
+    ],
   },
   'riverrun': {
     form: 'castle',

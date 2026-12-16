@@ -19,8 +19,8 @@ import type {
   FruitView,
   Slot,
 } from '~/lib/view/records'
-
-import { styles } from './-$id.styles'
+import { stageStyles as styles } from '~/routes/$series/$locale/-record.parts.styles'
+import { Band } from '~/routes/$series/$locale/-stage'
 
 /** The three lines a streamed band says: its title, its lede, and its wait. */
 interface BandWords {
@@ -202,35 +202,6 @@ function StreamedBand({
         {children}
       </Suspense>
     </Band>
-  )
-}
-
-/** What a band holds, its anchor, its title and its lede. */
-export interface BandProps {
-  children: ReactNode
-  id: string
-  lede: string
-  title: string
-}
-
-/** A band under the stage: its heading, its lede and a hairline over both. */
-export function Band({ children, id, lede, title }: BandProps): ReactElement {
-  return (
-    <section
-      aria-labelledby={id}
-      {...stylex.props(styles.band)}
-    >
-      <div {...stylex.props(styles.bandHead)}>
-        <h2
-          id={id}
-          {...stylex.props(styles.sectionTitle)}
-        >
-          {title}
-        </h2>
-        <p {...stylex.props(styles.lede)}>{lede}</p>
-      </div>
-      {children}
-    </section>
   )
 }
 

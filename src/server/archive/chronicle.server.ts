@@ -48,8 +48,11 @@ export function segmentsOf(text: string, resolve: ResolveName): ProseSegment[] {
   })
 }
 
-/** A filed character's name in one locale, for the markers to resolve against. */
-function characterName(r: Reader): ResolveName {
+/**
+ * A filed character's name in one locale, for the markers to resolve
+ * against: a character's chronicle, and the stories on an arc's page.
+ */
+export function characterName(r: Reader): ResolveName {
   return (id) => r.archive.getCharacter(id)?.name[r.locale]
 }
 

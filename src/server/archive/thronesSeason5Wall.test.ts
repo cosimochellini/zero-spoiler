@@ -3,10 +3,10 @@ import { describe, expect, it } from 'vitest'
 import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
-import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
-import { sidesOf } from '~/test/gates'
+import { LOCALES } from '~/i18n/locales'
+import { sidesOf, slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
@@ -17,8 +17,6 @@ if (series === undefined) {
   throw new Error('Season 5 tests require Game of Thrones')
 }
 const { archive } = series
-
-type Unit = 'chapter' | 'episode'
 
 /** A text in both locales. */
 interface Text {
@@ -274,27 +272,9 @@ const EDGE = { episode: 50, chapter: 271 }
 /** The first episode and chapter of the next stage. */
 const NEXT = { episode: 51, chapter: 272 }
 
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
-
 /** The other medium. */
 function other(source: Unit): Unit {
   return source === 'episode' ? 'chapter' : 'episode'
-}
-
-/** The reader of the other medium at its last count. */
-function otherAtTheEnd(source: Unit, locale: Locale = 'en'): Reader {
-  return source === 'episode' ?
-      reader('chapter', archive.series.chapterCeiling, locale)
-    : reader('episode', archive.series.episodeCeiling, locale)
 }
 
 /** A row with its medium named. */
@@ -327,11 +307,6 @@ const RECORD_ROWS = byUnit(RECORDS).flatMap((row) =>
 )
 
 const byText = (a: string, b: string): number => a.localeCompare(b)
-
-function opened(id: string, view: Reader): boolean {
-  const page = characterPage(id, view)
-  return page !== undefined && 'detail' in page && page.detail.slot.open
-}
 
 function character(id: string): Entity {
   const record = archive.getCharacter(id)
@@ -366,9 +341,9 @@ describe('the fifth season’s Wall cast', () => {
     (record) => {
       const gate = countOf(record, record.unit)
 
-      expect(opened(record.id, reader(record.unit, gate, record.locale))).toBe(
-        true,
-      )
+      expect(
+        slotOpen(record.id, reader(record.unit, gate, record.locale)),
+      ).toBe(true)
     },
   )
 
@@ -378,7 +353,7 @@ describe('the fifth season’s Wall cast', () => {
       const gate = countOf(record, record.unit)
 
       expect(
-        opened(record.id, reader(record.unit, gate - 1, record.locale)),
+        slotOpen(record.id, reader(record.unit, gate - 1, record.locale)),
       ).toBe(false)
     },
   )
@@ -401,16 +376,16 @@ describe('the fifth season’s Wall cast', () => {
     ({ id, source = 'episode' }) => {
       const unit = other(source)
 
-      expect(opened(id, otherAtTheEnd(source))).toBe(false)
-      expect(opened(id, reader(unit, EDGE[unit]))).toBe(false)
+      expect(slotOpen(id, otherAtTheEnd(source))).toBe(false)
+      expect(slotOpen(id, reader(unit, EDGE[unit]))).toBe(false)
     },
   )
 
   it.each(byUnit(RECORDS))(
     'opens $id by $unit at the stage’s edge and the next stage’s start',
     ({ id, unit }) => {
-      expect(opened(id, reader(unit, EDGE[unit]))).toBe(true)
-      expect(opened(id, reader(unit, NEXT[unit]))).toBe(true)
+      expect(slotOpen(id, reader(unit, EDGE[unit]))).toBe(true)
+      expect(slotOpen(id, reader(unit, NEXT[unit]))).toBe(true)
     },
   )
 })
@@ -480,12 +455,12 @@ describe('the steps one medium alone tells', () => {
       // never sees the state it ends.
       const unit = other(source)
 
-      for (const view of [
-        reader(unit, countOf(step, unit)),
-        otherAtTheEnd(source),
-      ]) {
-        expect(archive.latestOf(view, character(id), 'status')).not.toBe(before)
-      }
+      const own = reader(unit, countOf(step, unit))
+
+      expect(archive.latestOf(own, character(id), 'status')).not.toBe(before)
+      expect(
+        archive.latestOf(otherAtTheEnd(source), character(id), 'status'),
+      ).not.toBe(before)
     },
   )
 

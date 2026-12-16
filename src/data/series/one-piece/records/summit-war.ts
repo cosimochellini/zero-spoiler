@@ -90,32 +90,6 @@ export const summitWar: OnePieceSaga = {
       visual: { art: 'jinbe', tint: 'blue' },
     },
     {
-      id: 'marineford-arc',
-      kind: 'arc',
-      revealedAtEpisode: 457,
-      revealedAtChapter: 550,
-      // Momonga names Marineford at 410, long before the war takes the story there.
-      nameSaidAt: 410,
-      name: { it: 'Marineford', en: 'Marineford' },
-      summary: {
-        it: 'La Marina e i pirati più forti del mondo si trovano nello stesso porto, nello stesso giorno.',
-        en: 'The Marines and the strongest pirates in the world end up in the same harbour on the same day.',
-      },
-      visual: { art: 'marineford-arc', tint: 'blue' },
-    },
-    {
-      id: 'post-war',
-      kind: 'arc',
-      revealedAtEpisode: 490,
-      revealedAtChapter: 581,
-      name: { it: 'Dopoguerra', en: 'Post-War' },
-      summary: {
-        it: 'La guerra è finita e il mondo festeggia la vittoria della Marina, mentre i pirati contro cui è stata combattuta tornano a muoversi su tutti i mari.',
-        en: 'The war is over and the world celebrates a Marine victory, while the pirates it was fought against start moving again across every sea.',
-      },
-      visual: { art: 'post-war', tint: 'ivory' },
-    },
-    {
       id: 'sabaody',
       kind: 'arc',
       revealedAtEpisode: 385,
@@ -150,6 +124,32 @@ export const summitWar: OnePieceSaga = {
         en: 'The prison of the World Government, a tower sinking into the sea one marked level after another, out of which nobody has ever walked.',
       },
       visual: { art: 'impel-down-arc', tint: 'wine' },
+    },
+    {
+      id: 'marineford-arc',
+      kind: 'arc',
+      revealedAtEpisode: 457,
+      revealedAtChapter: 550,
+      // Momonga names Marineford at 410, long before the war takes the story there.
+      nameSaidAt: 410,
+      name: { it: 'Marineford', en: 'Marineford' },
+      summary: {
+        it: 'La Marina e i pirati più forti del mondo si trovano nello stesso porto, nello stesso giorno.',
+        en: 'The Marines and the strongest pirates in the world end up in the same harbour on the same day.',
+      },
+      visual: { art: 'marineford-arc', tint: 'blue' },
+    },
+    {
+      id: 'post-war',
+      kind: 'arc',
+      revealedAtEpisode: 490,
+      revealedAtChapter: 581,
+      name: { it: 'Dopoguerra', en: 'Post-War' },
+      summary: {
+        it: 'La guerra è finita e il mondo festeggia la vittoria della Marina, mentre i pirati contro cui è stata combattuta tornano a muoversi su tutti i mari.',
+        en: 'The war is over and the world celebrates a Marine victory, while the pirates it was fought against start moving again across every sea.',
+      },
+      visual: { art: 'post-war', tint: 'ivory' },
     },
     {
       id: 'camie',

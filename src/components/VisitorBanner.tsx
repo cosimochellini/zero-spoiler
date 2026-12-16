@@ -4,7 +4,11 @@ import type { ReactElement } from 'react'
 import { EpisodeMark } from '~/components/EpisodeMark'
 import { stripStyles } from '~/components/Strip.styles'
 import { useT } from '~/i18n/LocaleContext'
-import { useBookmark, useThreshold } from '~/lib/progress/BookmarkContext'
+import {
+  useBookmark,
+  useBookmarkSeries,
+  useThreshold,
+} from '~/lib/progress/BookmarkContext'
 import type { RecordView, Slot } from '~/lib/view/records'
 import { space } from '~/styles/tokens.stylex'
 
@@ -18,6 +22,11 @@ export interface VisitorBannerProps {
   slot?: Slot<
     Pick<RecordView, 'name' | 'revealedAtChapter' | 'revealedAtEpisode'>
   >
+  /**
+   * An arc page whose bands open up to the end of the demo (#2043): the
+   * banner says how far, past the arc's own first appearance.
+   */
+  toDemo?: boolean
 }
 
 /**
@@ -36,9 +45,10 @@ export interface VisitorBannerProps {
 export function VisitorBanner({
   nothingOpen = false,
   slot,
+  toDemo,
 }: VisitorBannerProps): null | ReactElement {
   const t = useT()
-  const threshold = useThreshold()
+  const recordWords = useRecordWords(toDemo === true)
   const { bookmark } = useBookmark()
 
   if (bookmark !== null || slot?.open === false) {
@@ -51,17 +61,40 @@ export function VisitorBanner({
       {...stylex.props(stripStyles.strip, slot === undefined && styles.list)}
     >
       <p {...stylex.props(stripStyles.words)}>
-        {slot === undefined ?
-          t(listKey)
-        : t('visitor.record', {
-            name: slot.record.name,
-            at: threshold('chart.opensAt', slot.record),
-          })
-        }
+        {slot === undefined ? t(listKey) : recordWords(slot.record)}
       </p>
       <EpisodeMark placement="fold" />
     </div>
   )
+}
+
+/** What a record page's banner says of its record, by its own first point. */
+type RecordWords = (
+  record: Pick<RecordView, 'name' | 'revealedAtChapter' | 'revealedAtEpisode'>,
+) => string
+
+/**
+ * The banner's sentence over a record page: the record at its first
+ * appearance, and on an arc page whose bands open to the demo's end, how far
+ * they open (#2043). Both units: an entry opens there only once both have
+ * reached it.
+ */
+function useRecordWords(toDemo: boolean): RecordWords {
+  const t = useT()
+  const threshold = useThreshold()
+  const { demoLastChapter, demoLastEpisode } = useBookmarkSeries()
+
+  return (record) => {
+    const at = threshold('chart.opensAt', record)
+    return toDemo ?
+        t('visitor.arc', {
+          at,
+          chapter: demoLastChapter,
+          episode: demoLastEpisode,
+          name: record.name,
+        })
+      : t('visitor.record', { at, name: record.name })
+  }
 }
 
 const styles = stylex.create({

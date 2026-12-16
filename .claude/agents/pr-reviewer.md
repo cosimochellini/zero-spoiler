@@ -69,8 +69,10 @@ these commands. Measure runs on a same-repo head only
    - in head: `npm run build`, then `npm run gate:archive` and
      `npm run gate:design`;
    - size: `npm run build` in base too, then from head
-     `PR_BODY="$(gh pr view <n> --json body -q .body)" node scripts/client-budget.mjs <dir>/base/dist/client <dir>/head/dist/client`,
-     so an accepted `client-budget:` line counts;
+     `PR_BODY="$(gh pr view <n> --json body -q .body)" node scripts/client-budget.mjs <dir>/base/<client> <dir>/head/<client>`,
+     where `<client>` is `.cloudflare/output/v1/workers/default/assets`, or
+     `dist/client` in a base from before #2036, so an accepted `client-budget:`
+     line counts;
    - payload parity: in head,
      `TMPDIR=<dir> npm run archive:parity -- --series <slug>` for each affected
      series, with `--base-dir <dir>/base` when the base worktree exists (without
@@ -80,7 +82,7 @@ these commands. Measure runs on a same-repo head only
      identical and different lines and one truncated sample of the first change;
      exit 2 is a wrong flag, a failed setup or dump, no line compared, or a
      signal (SIGINT, SIGTERM, SIGHUP) that stopped the run;
-   - scripts you write in `<dir>` that only read `dist/` or source.
+   - scripts you write in `<dir>` that only read the build or source.
 4. Always, a failed measurement included: `/usr/bin/git worktree remove --force`
    on `<dir>/head`, any `<dir>/base` and any `<dir>/archive-parity-*/base` a
    stopped parity run left, then `rm -rf <dir>`, each path written out

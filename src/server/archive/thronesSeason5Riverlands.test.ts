@@ -4,10 +4,10 @@ import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
 import type { Stroke } from '~/lib/view/records'
-import { sidesOf } from '~/test/gates'
+import { sidesOf, slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
@@ -18,8 +18,6 @@ if (series === undefined) {
   throw new Error('Season 5 tests require Game of Thrones')
 }
 const { archive } = series
-
-type Unit = 'chapter' | 'episode'
 
 /** A text in both locales. */
 interface Text {
@@ -419,27 +417,9 @@ const EDGE = { episode: 50, chapter: 271 }
 /** The first episode and chapter of the next stage. */
 const NEXT = { episode: 51, chapter: 272 }
 
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
-
 /** The other medium. */
 function other(source: Unit): Unit {
   return source === 'episode' ? 'chapter' : 'episode'
-}
-
-/** The reader of the other medium at its last count. */
-function otherAtTheEnd(source: Unit, locale: Locale = 'en'): Reader {
-  return source === 'episode' ?
-      reader('chapter', archive.series.chapterCeiling, locale)
-    : reader('episode', archive.series.episodeCeiling, locale)
 }
 
 /** A row with its medium named. */
@@ -472,11 +452,6 @@ const RECORD_ROWS = byUnit(RECORDS).flatMap((row) =>
 )
 
 const byText = (a: string, b: string): number => a.localeCompare(b)
-
-function opened(id: string, view: Reader): boolean {
-  const page = characterPage(id, view)
-  return page !== undefined && 'detail' in page && page.detail.slot.open
-}
 
 function character(id: string): Entity {
   const record = archive.getCharacter(id)
@@ -516,9 +491,9 @@ describe('the fifth season’s Riverlands and Iron Islands cast', () => {
     (record) => {
       const gate = countOf(record, record.unit)
 
-      expect(opened(record.id, reader(record.unit, gate, record.locale))).toBe(
-        true,
-      )
+      expect(
+        slotOpen(record.id, reader(record.unit, gate, record.locale)),
+      ).toBe(true)
     },
   )
 
@@ -528,7 +503,7 @@ describe('the fifth season’s Riverlands and Iron Islands cast', () => {
       const gate = countOf(record, record.unit)
 
       expect(
-        opened(record.id, reader(record.unit, gate - 1, record.locale)),
+        slotOpen(record.id, reader(record.unit, gate - 1, record.locale)),
       ).toBe(false)
     },
   )
@@ -551,24 +526,28 @@ describe('the fifth season’s Riverlands and Iron Islands cast', () => {
     ({ id, source = 'episode' }) => {
       const unit = other(source)
 
-      expect(opened(id, otherAtTheEnd(source))).toBe(false)
-      expect(opened(id, reader(unit, EDGE[unit]))).toBe(false)
+      expect(slotOpen(id, otherAtTheEnd(source))).toBe(false)
+      expect(slotOpen(id, reader(unit, EDGE[unit]))).toBe(false)
     },
   )
 
   it.each(byUnit(RECORDS).filter((row) => withinStage(row, row.unit)))(
     'opens $id by $unit at the stage’s edge and the next stage’s start',
     ({ id, unit }) => {
-      expect(opened(id, reader(unit, EDGE[unit]))).toBe(true)
-      expect(opened(id, reader(unit, NEXT[unit]))).toBe(true)
+      expect(slotOpen(id, reader(unit, EDGE[unit]))).toBe(true)
+      expect(slotOpen(id, reader(unit, NEXT[unit]))).toBe(true)
     },
   )
 
   it('keeps Euron closed to a show reader at the stage’s edge and after it', () => {
     // His show threshold is season 6's (#852): nothing of it reaches the
     // stage.
-    expect(opened('euron-greyjoy', reader('episode', EDGE.episode))).toBe(false)
-    expect(opened('euron-greyjoy', reader('episode', NEXT.episode))).toBe(false)
+    expect(slotOpen('euron-greyjoy', reader('episode', EDGE.episode))).toBe(
+      false,
+    )
+    expect(slotOpen('euron-greyjoy', reader('episode', NEXT.episode))).toBe(
+      false,
+    )
   })
 })
 
@@ -716,11 +695,20 @@ describe.each(byUnit(AFFILIATION_STEPS))(
 )
 
 describe('the stage’s edge', () => {
+  it('holds brienne-of-tarth’s show role at episode 50, until the next stage’s first step', () => {
+    // Season 6 swears her to Sansa in its first episode (#1949), so episode
+    // 51 shows that step instead.
+    const text = 'Waiting near Winterfell for a signal from Sansa Stark'
+
+    expect(
+      shows('brienne-of-tarth', reader('episode', EDGE.episode), text),
+    ).toBe(true)
+    expect(
+      shows('brienne-of-tarth', reader('episode', NEXT.episode), text),
+    ).toBe(false)
+  })
+
   it.each([
-    {
-      id: 'brienne-of-tarth',
-      text: 'Waiting near Winterfell for a signal from Sansa Stark',
-    },
     { id: 'podrick-payne', text: 'Travelling with Brienne of Tarth' },
     {
       id: 'edmure-tully',
@@ -791,15 +779,20 @@ describe('the stage’s edge', () => {
   )
 
   it('keeps Brienne and Podrick alive for a show reader at episode 50', () => {
-    for (const id of ['brienne-of-tarth', 'podrick-payne']) {
-      expect(
-        archive.latestOf(
-          reader('episode', EDGE.episode),
-          character(id),
-          'status',
-        ),
-      ).toBe('alive')
-    }
+    expect(
+      archive.latestOf(
+        reader('episode', EDGE.episode),
+        character('brienne-of-tarth'),
+        'status',
+      ),
+    ).toBe('alive')
+    expect(
+      archive.latestOf(
+        reader('episode', EDGE.episode),
+        character('podrick-payne'),
+        'status',
+      ),
+    ).toBe('alive')
   })
 })
 

@@ -1,6 +1,6 @@
 import type { Story, Timeline } from '~/data/types'
 
-import { inBooks, inBoth, onScreen } from './chronicle'
+import { inBooks, inBoth, onScreen } from './media'
 
 /**
  * Season 1 and *A Game of Thrones*: the stories of the Essos cast (#1360),

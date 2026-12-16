@@ -1,6 +1,6 @@
 import type { Story, Timeline } from '~/data/types'
 
-import { inBooks, onScreen } from './chronicle'
+import { inBooks, onScreen } from './media'
 
 /**
  * Season 5 and *A Feast for Crows*: the stories of the characters the fifth

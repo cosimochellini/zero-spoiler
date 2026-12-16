@@ -2,19 +2,17 @@ import { describe, expect, it } from 'vitest'
 
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
+import type { Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
-import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
   throw new Error('Season 5 tests require Game of Thrones')
 }
 const { archive } = series
-
-type Unit = 'chapter' | 'episode'
 
 /** Text in both locales. */
 interface Text {
@@ -182,6 +180,8 @@ const AFFILIATIONS: {
   chapter: number
   episode: number
   id: string
+  /** #1983: the count where the other medium's own step says the same. */
+  otherTellsAt?: number
   source?: Unit
   value: Text
 }[] = [
@@ -200,6 +200,8 @@ const AFFILIATIONS: {
     episode: 41,
     chapter: 233,
     source: 'episode',
+    // #1983: the books say it in A Dance with Dragons' epilogue.
+    otherTellsAt: 344,
     value: {
       en: 'Supporter of House Targaryen',
       it: 'Sostenitore di Casa Targaryen',
@@ -221,17 +223,6 @@ const UNITS: Unit[] = ['episode', 'chapter']
 
 /** The fifth stage's last chapter (#1834). */
 const EDGE_CHAPTER = 271
-
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
 
 /** The other medium. */
 function otherOf(unit: Unit): Unit {
@@ -358,9 +349,12 @@ describe('the steps one medium alone tells', () => {
       for (const locale of LOCALES) {
         const text = locale === 'en' ? en : italian
 
-        for (const count of [countIn(step, other), endOf(other)]) {
-          expect(shows({ id, unit: other, count, locale }, text)).toBe(false)
-        }
+        expect(
+          shows({ id, unit: other, count: countIn(step, other), locale }, text),
+        ).toBe(false)
+        expect(
+          shows({ id, unit: other, count: endOf(other), locale }, text),
+        ).toBe(false)
       }
     },
   )
@@ -381,11 +375,12 @@ describe('the steps one medium alone tells', () => {
 
   it.each(AFFILIATIONS.filter(({ source }) => source !== undefined))(
     'never gives $id “$value.en” to a reader of the other medium',
-    ({ id, value, source = 'episode', ...step }) => {
+    ({ id, value, source = 'episode', otherTellsAt, ...step }) => {
       const other = otherOf(source)
+      const last = (otherTellsAt ?? endOf(other) + 1) - 1
 
       for (const locale of LOCALES) {
-        for (const count of [countIn(step, other), endOf(other)]) {
+        for (const count of [countIn(step, other), last]) {
           expect(
             archive.latestOf(
               reader(other, count, locale),

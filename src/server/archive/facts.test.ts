@@ -145,18 +145,15 @@ describe('the facts a bookmark reaches', () => {
       expect(page).not.toContain(locale === 'en' ? 'gambling' : 'gioco')
       expect(page).not.toContain('indecent')
 
-      for (const reader of [
-        ep(232, locale),
-        readerFor({ mode: 'chapter', chapter: 327 }, locale),
-      ]) {
-        expect(chronicleOf(paulie, reader).entries).toContainEqual(
-          expect.objectContaining({
-            revealedAtEpisode: 232,
-            revealedAtChapter: 327,
-            title,
-          }),
-        )
-      }
+      const entry: unknown = expect.objectContaining({
+        revealedAtEpisode: 232,
+        revealedAtChapter: 327,
+        title,
+      })
+      const after = readerFor({ mode: 'chapter', chapter: 327 }, locale)
+
+      expect(chronicleOf(paulie, ep(232, locale)).entries).toContainEqual(entry)
+      expect(chronicleOf(paulie, after).entries).toContainEqual(entry)
     }
   })
 
@@ -177,18 +174,15 @@ describe('the facts a bookmark reaches', () => {
         })
         expect(JSON.stringify(page)).not.toContain('Rob Lucci')
       }
-      for (const reader of [
-        ep(232, locale),
-        readerFor({ mode: 'chapter', chapter: 327 }, locale),
-      ]) {
-        expect(chronicleOf(lucci, reader).entries).toContainEqual(
-          expect.objectContaining({
-            revealedAtEpisode: 232,
-            revealedAtChapter: 327,
-            title: 'Rob Lucci',
-          }),
-        )
-      }
+      const entry: unknown = expect.objectContaining({
+        revealedAtEpisode: 232,
+        revealedAtChapter: 327,
+        title: 'Rob Lucci',
+      })
+      const after = readerFor({ mode: 'chapter', chapter: 327 }, locale)
+
+      expect(chronicleOf(lucci, ep(232, locale)).entries).toContainEqual(entry)
+      expect(chronicleOf(lucci, after).entries).toContainEqual(entry)
     }
   })
 

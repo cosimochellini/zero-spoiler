@@ -24,6 +24,7 @@ import {
 } from './seasons'
 import {
   type BookmarkSeries,
+  GAME_OF_THRONES_SERIES,
   HUNTER_X_HUNTER_SERIES,
   linkedSeries,
   ONE_PIECE_BOOKMARK,
@@ -93,10 +94,10 @@ describe('the series candidate in a route', () => {
   })
 })
 
-/** A registry of the two filed series, both open. */
+/** A registry of the three filed series, all open. */
 function filed(slug: string): null | Series {
   return (
-    [HUNTER_X_HUNTER_SERIES, ONE_PIECE_SERIES].find(
+    [GAME_OF_THRONES_SERIES, HUNTER_X_HUNTER_SERIES, ONE_PIECE_SERIES].find(
       (series) => series.slug === slug,
     ) ?? null
   )
@@ -111,9 +112,21 @@ describe('the series a link parameter sets the bookmark of', () => {
     '/hunter-x-hunter/en/abilities',
     '/hunter-x-hunter/en/abilities/any-ability',
     '/hunter-x-hunter/it/ranks',
+    // Its arc pages, open since #2001: Kakin's too, which only a chapter
+    // reader has.
+    '/hunter-x-hunter/en/arcs',
+    '/hunter-x-hunter/it/arcs/kakin-arc',
   ])('is Hunter x Hunter on %s, a page it declares', (path) => {
     expect(linkedSeries(path, filed)).toBe(HUNTER_X_HUNTER_SERIES)
   })
+
+  // Its seasons' pages, open since #2002.
+  it.each(['/game-of-thrones/en/arcs', '/game-of-thrones/it/arcs/season-2'])(
+    'is Game of Thrones on %s, a page it declares',
+    (path) => {
+      expect(linkedSeries(path, filed)).toBe(GAME_OF_THRONES_SERIES)
+    },
+  )
 
   it.each([
     '/hunter-x-hunter/en/fruits',
@@ -142,8 +155,32 @@ describe('the series a link parameter sets the bookmark of', () => {
     // A region's page, on a series with a world map (#1921): its route
     // answers 404 where the map gives regions no page, as for a junk id.
     '/one-piece/en/places/regions/east-blue',
+    // Its arc pages, open since #2000.
+    '/one-piece/en/arcs',
+    '/one-piece/en/arcs/enies-lobby-arc',
   ])('is One Piece on %s', (path) => {
     expect(linkedSeries(path, filed)).toBe(ONE_PIECE_SERIES)
+  })
+})
+
+describe('the arc pages a series declares (#1997)', () => {
+  /** One Piece, as it reads once it opens its arc pages. */
+  const opened: Series = {
+    ...ONE_PIECE_SERIES,
+    features: { ...ONE_PIECE_SERIES.features, arcPages: true },
+  }
+
+  it.each(['/one-piece/en/arcs', '/one-piece/it/arcs/enies-lobby-arc'])(
+    'carries the bookmark on %s once the series declares them',
+    (path) => {
+      expect(linkedSeries(path, () => opened)).toBe(opened)
+    },
+  )
+
+  it('carries none under an arc page', () => {
+    expect(
+      linkedSeries('/one-piece/en/arcs/enies-lobby-arc/extra', () => opened),
+    ).toBeNull()
   })
 })
 

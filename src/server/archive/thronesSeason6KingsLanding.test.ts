@@ -4,21 +4,19 @@ import type { DRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season6 } from '~/data/series/game-of-thrones/records/season-6'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
+import { slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
-import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
   throw new Error('Season 6 tests require Game of Thrones')
 }
 const { archive } = series
-
-type Unit = 'chapter' | 'episode'
 
 /**
  * Each season-6 King's Landing record's gate in each medium, as filed
@@ -89,12 +87,14 @@ const STEPS: {
     chapter: 344,
     source: 'episode',
   },
+  // #1983: re-pinned from the epilogue to Cersei I, where Ser Kevan's
+  // regency ends his governing with Pycelle.
   {
     id: 'harys-swyft',
     en: 'Master of coin',
     it: 'Maestro del conio',
-    episode: 60,
-    chapter: 344,
+    episode: 48,
+    chapter: 326,
     source: 'chapter',
   },
 ]
@@ -137,24 +137,6 @@ const UNITS: Unit[] = ['episode', 'chapter']
 /** The sixth stage's last episode and chapter (#1937). */
 const EDGE = { episode: 60, chapter: 344 }
 
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
-
-/** The reader of the other medium at its last count. */
-function otherAtTheEnd(source: Unit): Reader {
-  return source === 'episode' ?
-      reader('chapter', archive.series.chapterCeiling)
-    : reader('episode', archive.series.episodeCeiling)
-}
-
 /** A row with its medium named. */
 type ByUnitResult<T> = T & { unit: Unit }
 
@@ -180,11 +162,6 @@ const GATES = byUnit(RECORDS).flatMap((record) =>
 
 const byText = (a: string, b: string): number => a.localeCompare(b)
 
-function opened(id: string, view: Reader): boolean {
-  const page = characterPage(id, view)
-  return page !== undefined && 'detail' in page && page.detail.slot.open
-}
-
 function character(id: string): Entity {
   const record = archive.getCharacter(id)
   if (record === undefined) {
@@ -205,14 +182,14 @@ describe('the sixth season’s King’s Landing cast', () => {
   it.each(GATES)(
     'opens $id at its named scene by $unit in $locale',
     ({ id, gate, locale, unit }) => {
-      expect(opened(id, reader(unit, gate, locale))).toBe(true)
+      expect(slotOpen(id, reader(unit, gate, locale))).toBe(true)
     },
   )
 
   it.each(GATES)(
     'keeps $id closed one $unit before it in $locale',
     ({ id, gate, locale, unit }) => {
-      expect(opened(id, reader(unit, gate - 1, locale))).toBe(false)
+      expect(slotOpen(id, reader(unit, gate - 1, locale))).toBe(false)
     },
   )
 
@@ -233,14 +210,14 @@ describe('the sixth season’s King’s Landing cast', () => {
   it.each(RECORDS.filter(({ source }) => source !== undefined))(
     'never opens the one-medium $id to a reader of the other',
     ({ id, source = 'episode' }) => {
-      expect(opened(id, otherAtTheEnd(source))).toBe(false)
+      expect(slotOpen(id, otherAtTheEnd(source))).toBe(false)
     },
   )
 
   it.each(byUnit(RECORDS))(
     'opens $id by $unit by the stage’s edge',
     ({ id, unit }) => {
-      expect(opened(id, reader(unit, EDGE[unit]))).toBe(true)
+      expect(slotOpen(id, reader(unit, EDGE[unit]))).toBe(true)
     },
   )
 })

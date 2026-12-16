@@ -10,6 +10,7 @@ import {
   opPeekPort as peekPort,
   opPlacesPage as placesPage,
 } from '~/test/archive'
+import type { Unit } from '~/test/gates'
 import { loadedSeries, ONE_PIECE_LOADED as ONE_PIECE } from '~/test/series'
 
 import { type PlacePage, placePage } from './placePage.server'
@@ -89,8 +90,8 @@ describe('the sea chart in the places payload', () => {
     })
   })
 
-  it('has no point for a record that is not a place', () => {
-    expect(peekPort(handleOf('monkey-d-luffy'), 'en', null)?.chart).toBeNull()
+  it('lifts nothing for a record that is not a place', () => {
+    expect(peekPort(handleOf('monkey-d-luffy'), 'en', null)).toBeUndefined()
   })
 })
 
@@ -193,8 +194,6 @@ const REGION_PINS = [
   },
 ] as const
 
-type Unit = 'chapter' | 'episode'
-
 const byText = (a: string, b: string): number => a.localeCompare(b)
 
 /** A bookmark `at` in a unit; nothing set before its first. */
@@ -215,8 +214,8 @@ function landsOpenAt(unit: Unit, at: number): string[] {
 }
 
 /** The ids of the regions a page sends, in order. */
-function sentIds(regions: MapRegionView[] | undefined): string[] {
-  return (regions ?? []).map(({ id }) => id).toSorted(byText)
+function sentIds(regions: MapRegionView[] = []): string[] {
+  return regions.map(({ id }) => id).toSorted(byText)
 }
 
 const REGION_CASES = REGION_PINS.flatMap((pin) =>

@@ -68,7 +68,7 @@ import { byNumber, byValue } from 'sort-es'
 import { serverCopies } from './archive-gate.copy.mjs'
 import { descriptionCanaries, powerCanaries } from './archive-gate.power.mjs'
 import { importArchive } from './archive-loader.mjs'
-import { checkServer } from './archive-server-gate.mjs'
+import { checkServer, CLIENT_BUILD } from './archive-server-gate.mjs'
 
 const EXIT_FOUND = 1
 const EXIT_UNUSABLE = 2
@@ -101,10 +101,7 @@ export const EXTRA = {
     ],
   },
   'hunter-x-hunter': {
-    prose: [
-      'src/data/series/hunter-x-hunter/places.ts',
-      'src/data/series/hunter-x-hunter/zoldyckPlaces.ts',
-    ],
+    prose: ['src/data/series/hunter-x-hunter/places.ts'],
     slugs: [],
   },
   'game-of-thrones': { prose: [], slugs: [] },
@@ -179,9 +176,7 @@ function clientChunks(clientDir) {
     .filter((name) => name.endsWith('.js'))
     .map((name) => ({
       name,
-      // fallow-ignore-next-line security-sink -- name is a file the build wrote to its own assets folder, listed by readdirSync.
       bytes: statSync(path.join(assets, name)).size,
-      // fallow-ignore-next-line security-sink -- As above.
       text: readFileSync(path.join(assets, name), 'utf8'),
     }))
 }
@@ -225,7 +220,7 @@ export function judge(chunks, canaries) {
 function report(verdict) {
   for (const hit of verdict.found) {
     console.error(
-      `archive-gate: ${hit.file} reached the browser — found in dist/client/assets/${hit.chunk}\n  “${hit.phrase.slice(0, QUOTE_LENGTH)}…”`,
+      `archive-gate: ${hit.file} reached the browser — found in ${CLIENT_BUILD}/assets/${hit.chunk}\n  “${hit.phrase.slice(0, QUOTE_LENGTH)}…”`,
     )
   }
 }
@@ -239,7 +234,6 @@ function report(verdict) {
  */
 function modulesIn(repositoryRoot, dir) {
   try {
-    // fallow-ignore-next-line security-sink -- The root is this script’s directory or a test fixture; dir is a series folder named in the repository's own series list.
     return readdirSync(path.join(repositoryRoot, dir))
       .filter((name) => name.endsWith('.ts') && !name.endsWith('.test.ts'))
       .map((name) => `${dir}/${name}`)
@@ -264,18 +258,17 @@ export function proseCanaries(repositoryRoot, folder) {
   }
 
   return [...sagas, ...(EXTRA[folder]?.prose ?? [])].flatMap((file) => {
-    // fallow-ignore-next-line security-sink -- The root is this script’s directory or a test fixture; file is a module of a series folder named in the repository's own series list, or one of its listed extras.
     const source = readFileSync(path.join(repositoryRoot, file), 'utf8')
     const phrase = canaryFrom(source)
 
-    // `saga.ts` is the shape of a saga, not a saga, `chronicle.ts` holds the
+    // `saga.ts` is the shape of a saga, not a saga, `media.ts` holds the
     // helpers that build the chronicles' stories, not a story, and a saga
     // that files no dossier and no entry yet holds only its name: no prose,
     // nothing to say.
     if (
       phrase === null
       && (file.endsWith('saga.ts')
-        || file.endsWith('/chronicle.ts')
+        || file.endsWith('/media.ts')
         || NO_ENTRIES.test(source))
     ) {
       return []
@@ -313,7 +306,6 @@ export function slugCanaries(repositoryRoot, folder) {
   }
 
   return [...drawings, ...(EXTRA[folder]?.slugs ?? [])].flatMap((file) => {
-    // fallow-ignore-next-line security-sink -- The root is this script’s directory or a test fixture; file is a module of a series' art folder named in the repository's own series list, or one of its listed extras.
     const source = readFileSync(path.join(repositoryRoot, file), 'utf8')
     const phrase = slugsFrom(source)[0] ?? pathFrom(source)
 
@@ -331,7 +323,6 @@ export function sourceCanaries(repositoryRoot) {
   const file = 'docs/content-provenance/sources.json'
   try {
     const manifest = JSON.parse(
-      // fallow-ignore-next-line security-sink -- The root is this script’s directory or a test fixture; file is a fixed repository path, never request input.
       readFileSync(path.join(repositoryRoot, file), 'utf8'),
     )
     return Object.values(manifest.sources).map(({ revisionUrl }) => ({
@@ -370,7 +361,7 @@ export async function officialCanaries(series) {
  */
 function readBuild(repositoryRoot) {
   try {
-    return clientChunks(path.join(repositoryRoot, 'dist', 'client'))
+    return clientChunks(path.join(repositoryRoot, CLIENT_BUILD))
   } catch {
     return []
   }

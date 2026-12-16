@@ -10,9 +10,10 @@ import type {
 
 import { debutOf } from './debut.server'
 import { gatedOf, SIBLING_COUNT } from './fruits.server'
-import { headFor, type HeadKeys } from './head.server'
+import type { HeadKeys } from './head.server'
 import { fruitOf } from './project.server'
-import { pageUnit, type Reader } from './reader.server'
+import type { Reader } from './reader.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 import { sagaOf } from './sagaLabels.server'
 
 /**
@@ -40,6 +41,18 @@ export interface FruitPage {
  * RPC boundary is only an error.
  */
 export function fruitPage(id: string, r: Reader): FruitPage | undefined {
+  const page = fruitRecord(id, r)
+  return page === undefined ? undefined : recordPage(page, r)
+}
+
+/**
+ * A fruit's page as its loader describes it, which its lift draws too
+ * (`./peek.server`), or `undefined` for an id that is no fruit.
+ */
+export function fruitRecord(
+  id: string,
+  r: Reader,
+): RecordPageOptions<'fruit', FruitView, object> | undefined {
   const entity = r.archive.getFruit(id)
   const form = entity === undefined ? undefined : r.archive.fruitFormOf(entity)
   if (entity === undefined || form === undefined) {
@@ -47,39 +60,33 @@ export function fruitPage(id: string, r: Reader): FruitPage | undefined {
   }
 
   return {
-    head: headFor(entity, FRUIT_HEAD, r),
-    detail: {
-      ...pageUnit(r),
-      slot: r.slot(entity, (seen) => fruitOf(seen, form, r)),
-      ...storyOf(entity, r),
-      ...debutOf(entity, r),
-    },
+    kind: 'fruit',
+    entity,
+    head: FRUIT_HEAD,
+    slot: (seen) => fruitOf(seen, form, r),
+    open: () => ({ ...storyOf(entity, r), ...debutOf(entity, r) }),
   }
 }
 
-/** What a page tells of a fruit beyond its name, empty while it is covered. */
+/** What a page tells of an open fruit beyond its name. */
 type FruitStory = Pick<
   FruitDetail,
   'drawings' | 'history' | 'log' | 'saga' | 'sagaRail'
 >
 
 /**
- * The saga the fruit is first named in, its drawings, its history, its log
- * and its saga's rail. Under fog the lists are empty, the saga is `null` and
- * there is no log: a covered fruit's saga is not named, nor anything that
- * would place it.
+ * The saga an open fruit is first named in, its drawings, its history, its
+ * log and its saga's rail. A covered fruit's page has none of them
+ * (`COVERED`): its saga is not named, nor anything that would place it.
  */
 function storyOf(entity: Entity, r: Reader): FruitStory {
-  if (!r.sees(entity)) {
-    return { drawings: [], history: [], saga: null, sagaRail: [] }
-  }
   const log = r.archive.fruitLogOf(entity)?.[r.locale]
 
   return {
     drawings: drawingsOf(entity, r),
     history: historyOf(entity, r),
     ...(log !== undefined && { log }),
-    saga: sagaOf(unitOf(r), r.threshold(entity), r)?.name[r.locale] ?? null,
+    saga: sagaOf(r.unit, r.threshold(entity), r)?.name[r.locale] ?? null,
     sagaRail: sagaRailOf(entity, r),
   }
 }
@@ -87,14 +94,14 @@ function storyOf(entity: Entity, r: Reader): FruitStory {
 /**
  * The drawings of an open fruit the reader has reached, oldest first: the
  * fruit and its power, then each redrawing whose gate, the later of its own
- * and the fruit's (`gateOf`), the reader has passed. The same entries
+ * and the fruit's (`withFeatures`), the reader has passed. The same entries
  * `drawingOf` picks the last of, so the last here is the drawing the stage
  * already holds. Empty while only the first is reached: there is nothing to
  * switch between, and the page then sends the one drawing it always did.
  */
 function drawingsOf(entity: Entity, r: Reader): FruitDrawing[] {
   const reached = (r.archive.fruitRedrawn[entity.id] ?? []).filter((entry) =>
-    r.sees(r.archive.gateOf(entry, entity)),
+    r.sees(entry.gate),
   )
   if (reached.length === 0) {
     return []
@@ -104,11 +111,6 @@ function drawingsOf(entity: Entity, r: Reader): FruitDrawing[] {
     { look: 'power', strokes: r.archive.drawings[entity.visual.art] ?? [] },
     ...reached.map(({ look, value }) => ({ look, strokes: value })),
   ]
-}
-
-/** The unit the sagas are counted in: a season reader counts episodes. */
-function unitOf(r: Reader): 'chapter' | 'episode' {
-  return r.mode === 'chapter' ? 'chapter' : 'episode'
 }
 
 /**
@@ -173,10 +175,9 @@ const SAGA_RAIL_FLOOR = 2
  * never here, so the rail counts nothing past the bookmark.
  */
 function sagaRailOf(entity: Entity, r: Reader): Slot<FruitView>[] {
-  const saga = sagaOf(unitOf(r), r.threshold(entity), r)
+  const saga = sagaOf(r.unit, r.threshold(entity), r)
   const same = r.archive.fruits.filter(
-    (fruit) =>
-      r.sees(fruit) && sagaOf(unitOf(r), r.threshold(fruit), r) === saga,
+    (fruit) => r.sees(fruit) && sagaOf(r.unit, r.threshold(fruit), r) === saga,
   )
   const near = r.nearest(entity, same, SIBLING_COUNT)
   if (near.length < SAGA_RAIL_FLOOR) {

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { loadMapWorld } from '~/components/maps'
+import { arcTableOf } from '~/data/arcs'
 import { SERIES } from '~/data/series'
 import { characters } from '~/data/series/one-piece/characters'
 import { fruits } from '~/data/series/one-piece/fruits'
@@ -15,7 +16,8 @@ import { hasRegionPages, regionPagesOf, sitemapXml } from './sitemap.server'
 /** The series filed but not open: none once every series has opened. */
 const CLOSED = SERIES.filter(({ open }) => !open)
 
-const SECTION_COUNT = 6
+/** One Piece's indexes: its home, characters, fruits, places, filler, ranks and arcs. */
+const SECTION_COUNT = 7
 const LOCALE_COUNT = 2
 
 const document = await sitemapXml()
@@ -108,12 +110,16 @@ function thronesRegionWords(): string[] {
 }
 
 /** The region words whose page opens with no bookmark, as `loadRegion` draws it. */
-function regionsOpenToVisitor(locale: 'en' | 'it'): string[] {
+function regionsOpenToVisitor(locale: 'en' | 'it'): Set<string> {
   const { archive } = loadedSeries('game-of-thrones')
-  return thronesRegionWords().filter(
-    (id) =>
-      regionPage(id, readerAt('list', archive, { bookmark: null, id, locale }))
-      !== null,
+  return new Set(
+    thronesRegionWords().filter(
+      (id) =>
+        regionPage(
+          id,
+          readerAt('list', archive, { bookmark: null, id, locale }),
+        ) !== null,
+    ),
   )
 }
 
@@ -173,11 +179,12 @@ describe('the sitemap', () => {
           `${SITE_ORIGIN}/hunter-x-hunter/${locale}${path}`,
         )
       }
-      for (const path of ['fruits', 'filler']) {
-        expect(locations()).not.toContain(
-          `${SITE_ORIGIN}/hunter-x-hunter/${locale}/${path}`,
-        )
-      }
+      expect(locations()).not.toContain(
+        `${SITE_ORIGIN}/hunter-x-hunter/${locale}/fruits`,
+      )
+      expect(locations()).not.toContain(
+        `${SITE_ORIGIN}/hunter-x-hunter/${locale}/filler`,
+      )
     }
   })
 
@@ -245,9 +252,77 @@ describe('the sitemap', () => {
         + characters.length
         + fruits.length
         + places.length
-        + ships.length)
+        + ships.length
+        + arcTableOf(loadedSeries('one-piece').archive).arcs.length)
         * LOCALE_COUNT,
     )
+  })
+
+  it('lists One Piece’s arc pages with no picture (#2000)', () => {
+    const entries = document.split('<url>')
+    for (const locale of ['en', 'it']) {
+      expect(locations()).toContain(`${SITE_ORIGIN}/one-piece/${locale}/arcs`)
+      const page = `${SITE_ORIGIN}/one-piece/${locale}/arcs/enies-lobby-arc`
+      expect(locations()).toContain(page)
+      expect(
+        entries.find((entry) => entry.includes(`<loc>${page}</loc>`)),
+      ).not.toContain('<image:')
+      // The East Blue Saga, filed as an arc, has no page (#2037).
+      expect(locations()).not.toContain(
+        `${SITE_ORIGIN}/one-piece/${locale}/arcs/east-blue`,
+      )
+    }
+    expect(
+      locations().filter((url) => url.includes('/one-piece/en/arcs/')),
+    ).toHaveLength(33)
+  })
+
+  it('lists Game of Thrones’ six seasons with no picture, show material as it is (#2002)', () => {
+    const entries = document.split('<url>')
+    for (const locale of ['en', 'it']) {
+      expect(locations()).toContain(
+        `${SITE_ORIGIN}/game-of-thrones/${locale}/arcs`,
+      )
+      const pages = locations().filter((url) =>
+        url.includes(`/game-of-thrones/${locale}/arcs/`),
+      )
+
+      expect(pages).toStrictEqual(
+        [1, 2, 3, 4, 5, 6].map(
+          (season) =>
+            `${SITE_ORIGIN}/game-of-thrones/${locale}/arcs/season-${String(season)}`,
+        ),
+      )
+      for (const page of pages) {
+        const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
+
+        expect(entry, page).toContain('hreflang="x-default"')
+        expect(entry, page).not.toContain('<image:')
+      }
+    }
+  })
+
+  it('lists Hunter x Hunter’s arc pages with no picture, Kakin’s too (#2001)', () => {
+    const entries = document.split('<url>')
+    for (const locale of ['en', 'it']) {
+      expect(locations()).toContain(
+        `${SITE_ORIGIN}/hunter-x-hunter/${locale}/arcs`,
+      )
+      // Kakin, told by the manga alone, opens with no bookmark in chapters
+      // (#1431).
+      for (const id of ['hunter-exam-arc', 'kakin-arc']) {
+        const page = `${SITE_ORIGIN}/hunter-x-hunter/${locale}/arcs/${id}`
+        const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
+
+        expect(entry, page).toContain('hreflang="x-default"')
+        expect(entry, page).not.toContain('<image:')
+      }
+      expect(
+        locations().filter((url) =>
+          url.includes(`/hunter-x-hunter/${locale}/arcs/`),
+        ),
+      ).toHaveLength(7)
+    }
   })
 
   it('carries both ships’ pages, in both languages', () => {
@@ -354,18 +429,18 @@ describe('the sitemap', () => {
   })
 
   it('lists a region exactly when its page opens with no bookmark', () => {
-    for (const locale of ['en', 'it'] as const) {
-      expect(new Set(listedRegions('game-of-thrones', locale))).toStrictEqual(
-        new Set(regionsOpenToVisitor(locale)),
-      )
-    }
+    expect(new Set(listedRegions('game-of-thrones', 'en'))).toStrictEqual(
+      regionsOpenToVisitor('en'),
+    )
+    expect(new Set(listedRegions('game-of-thrones', 'it'))).toStrictEqual(
+      regionsOpenToVisitor('it'),
+    )
   })
 
   it('lists no region page for a series whose map draws its own regions, or has none', () => {
     for (const series of ['one-piece', 'hunter-x-hunter']) {
-      for (const locale of ['en', 'it']) {
-        expect(listedRegions(series, locale)).toStrictEqual([])
-      }
+      expect(listedRegions(series, 'en')).toStrictEqual([])
+      expect(listedRegions(series, 'it')).toStrictEqual([])
     }
   })
 

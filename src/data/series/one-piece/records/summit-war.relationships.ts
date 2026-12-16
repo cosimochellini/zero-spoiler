@@ -1,10 +1,7 @@
 import type { Relationship, Timeline } from '~/data/types'
 
-import { majorRelationships } from './summit-war.major.relationships'
-import { supportingRelationships } from './summit-war.supporting.relationships'
-
-/** All 71 debut characters have supported links; no whole-character omissions. */
-export const summitWarRelationshipOmissions: Record<string, string> = {}
+import { majorRelationships } from './summit-war-major.relationships'
+import { supportingRelationships } from './summit-war-supporting.relationships'
 
 export const summitWarRelationships = {
   ...majorRelationships,

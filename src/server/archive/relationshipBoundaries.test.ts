@@ -174,9 +174,10 @@ describe.each(LOADED_SERIES)('$slug relationships', (series) => {
       'sweeps $owner at $mode $date and the bookmark before',
       ({ mode, date }) => {
         // Before a gate at 1 there is no bookmark but none (`null`).
-        for (const count of [Math.max(date - 1, 1), date]) {
-          expect(swept).toContain(JSON.stringify(at(mode, count)))
-        }
+        const before = at(mode, Math.max(date - 1, 1))
+
+        expect(swept).toContain(JSON.stringify(before))
+        expect(swept).toContain(JSON.stringify(at(mode, date)))
       },
     )
   })

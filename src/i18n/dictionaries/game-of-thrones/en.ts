@@ -17,7 +17,36 @@ export const gameOfThronesEn = {
   'dialog.saga': '',
   'onboarding.arcs': 'Seasons',
   'characters.sectionFogged': 'Season under fog',
+  // The search field's example: a character open at the first episode
+  // and chapter, so it names no one a reader has not met (#2089).
+  'characters.searchPlaceholder': 'Waymar Royce',
   'kind.arc': 'Season',
+  // The arcs' index and an arc's own page (#1997), in the series' words.
+  'arcs.title': 'Seasons',
+  'arcs.pageTitle': 'Seasons | {series} | Zero Spoiler',
+  'arcs.pageDescription':
+    'Game of Thrones seasons in order, with the characters and places that first appear in each. Every season is hidden until the episode where it starts.',
+  'arcs.count':
+    '{count} seasons of the show, in order. Each one opens at the episode where it starts.',
+  'arcs.countOne':
+    '1 season of the show. It opens at the episode where it starts.',
+  'arc.foggedName': 'A season under fog',
+  'arc.foggedTitle': 'A season under fog | {series} | Zero Spoiler',
+  'arc.foggedDescription.episode':
+    'A {series} season that starts in episode {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.season':
+    'A {series} season that starts in {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.chapter':
+    'A {series} season that starts in chapter {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.book':
+    'A {series} season that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
+  'arc.back': 'All seasons',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Season page',
+  'arc.notFoundTitle': 'Season not found',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
+  'arc.notFoundBody':
+    'There is no season at this address. The seasons page lists all of them.',
   'debut.also': 'Also first seen in this season',
   'places.allSagas': 'All seasons',
   'places.arc': 'Season',

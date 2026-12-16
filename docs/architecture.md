@@ -52,10 +52,13 @@ gates.
   and a person get the same records (#1430). The places map's orientation is the
   one thing the `User-Agent` decides (below). `pageReader`
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
-  own first appearance, and a list (characters, places, a region's page, fruits,
-  abilities, ranks, the filler guide) at the end of the demo, each with
-  `revealAt` (`src/data/reveal.ts`): what a reader at the point's episode and
-  one at its chapter would both see. The reader keeps the null bookmark and the
+  own first appearance (an arc's page too), and a list (characters, places, a
+  region's page, fruits, abilities, ranks, the filler guide, the arcs' index) at
+  the end of the demo. An arc page's bands and stories stand at the later of the
+  two (`bandOf`, #2043): the demo's end once the demo has reached the arc, else
+  the arc's own first appearance. Each is drawn with `revealAt`
+  (`src/data/reveal.ts`): what a reader at the point's episode and one at its
+  chapter would both see. The reader keeps the null bookmark and the
   null-bookmark archive copy, so its handles are the ones “Show anyway”
   resolves. A record of one source only is in no such copy, so its page is drawn
   as a reader of its source sees it at its own threshold in that source (#1431),
@@ -68,12 +71,13 @@ gates.
   manga or the books tell says so (`detail.unit`), and the browser prints its
   thresholds, and opens the bookmark form, in chapters. Lists keep the null
   copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
-  says so (`reads: 'page'`, or `reads: 'list'` for a list keyed by a word that
-  is no record id, in `src/server/archive/payloads.server.ts`, hence its
-  `drawnAt`), and the leak sweep reads every key of it with no bookmark, in both
-  locales, held to both of its points, or, for a record of one source only, to
-  the one bookmark of its source at its threshold (`heldTo` in
-  `src/test/visitor.ts`, with pins beside it in `visitor.test.ts`).
+  says so (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is
+  no record id, or `reads: 'band'` for an arc page's bands, in
+  `src/server/archive/payloads.server.ts`, hence its `drawnAt`), and the leak
+  sweep reads every key of it with no bookmark, in both locales, held to both of
+  its points, or, for a record of one source only, to the one bookmark of its
+  source at its threshold (`heldTo` in `src/test/visitor.ts`, with pins beside
+  it in `visitor.test.ts`).
 - An open record page ends with its first appearance (#1828, `debutOf` in
   `src/server/archive/debut.server.ts`): the arc (a season in Game of Thrones)
   and its summary, the places that file the record, the seats it holds and up to
@@ -84,6 +88,14 @@ gates.
   band's lede names. A covered page sends none. `payloads.test.ts` holds every
   record's at its gate, one point earlier and at the unit's last bookmark, and
   checks its arc; `debut.test.ts` pins a page per series.
+- Every record page (a character, place, ship, fruit, ability or arc) is built
+  by `recordPage` (`src/server/archive/recordPage.server.ts`, #2053): its head,
+  its slot and, only while the reader sees the record, its extras (log, facts,
+  chronicle, chart, drawings, visits, natives, history, saga, debut). A covered
+  page gets the covered defaults written once there (`COVERED`) and shows only
+  its unit and, on a place, its index and total. `recordPage.test.ts` holds
+  every record page of every series, one unit before its record, to exactly
+  that.
 - Drawings, search aliases, relationships, place labels and source credits use
   the same gates as prose. Later information belongs in dated entries.
 - A record's social pictures (`public/og/`, [Social pictures](#social-pictures))
@@ -165,11 +177,12 @@ restores the pair’s reached history. Both endpoints and each snapshot are gate
 before names or text reach the client; perspectives remain directed.
 
 Character pages in every series show reached relationships or omit the section
-entirely, including while it loads. The cohort inventories account for every One
-Piece and every archived Hunter x Hunter character through authored selections
-or documented deliberate omissions; Hunter x Hunter characters filed later wait
-under `pending` with the issue that will author them
-(`docs/content-provenance/hunter-x-hunter-relationships.json`). The Game of
+entirely, including while it loads. The cohort inventories account for every
+archived One Piece and Hunter x Hunter character through authored selections or
+documented deliberate omissions; characters filed later wait under `pending`
+with the issue that will author them
+(`docs/content-provenance/one-piece-relationships.json`,
+`docs/content-provenance/hunter-x-hunter-relationships.json`). The Game of
 Thrones inventory accounts for every archived character through authored
 selections or documented deliberate omissions; a character filed later waits
 under `pending` with the issue that will author it
@@ -629,6 +642,30 @@ media and the books' Robert Strong. Unella is the show's first season-6 record,
 so the heading opens for show readers at episode 51; the drawings wait for
 #1946.
 
+Its Wall group (#1947) files six records, all the books' alone, from Jon's
+chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
+Patrek of King's Mountain (321) and Gerrick Kingsblood (341); their drawings
+wait for #1948. It steps Val and Cotter Pyke in the books, and in the show Jon's
+return to House Stark and his crown, Edd's command of Castle Black, Davos's and
+Tormund's service with Jon, Melisandre's banishment and Olly's hanging. Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-wall.md`.
+
+Its Braavos group (#1953) files Lady Crane, the show's alone (55, ordered at
+344); her drawing waits for #1954. It steps Arya's role in both media: her sight
+given back (53 / 317), the books' acolyte (336), and in the show the actress she
+is sent to kill, her break with the temple, her return to her name and her
+revenge at the Twins. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-braavos.md`.
+
+Its Winterfell and North group (#1949) files three records of each medium's
+alone. The show's are Wolkan (51), Harald Karstark (53) and Lyanna Mormont (57).
+The books' are Wylla Manderly (301), Barbrey Dustin (304) and Arnolf Karstark
+(284). Their drawings wait for #1950. It steps the Bolton household, Sansa,
+Brienne, Theon, Rickon and Osha in the show, and in the books Jeyne Poole's road
+from Moat Cailin to Stannis's camp, Davos and Robett Glover at White Harbor,
+Lord Wyman, Asha's capture and Stannis's march. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-north.md`.
+
 Its group beyond the Wall (#1951) files the show's Night King, and steps Bran,
 Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
 inventory is
@@ -643,7 +680,71 @@ gates and scripts) from reader-accessible ones (`OPEN_SERIES` / `archiveOf`). A
 filed but closed series is announced by name, serves no archive and has no
 sitemap entries. Shared engine and server modules use the registry rather than
 importing a series directly. Optional slices are declared through features;
-`hasPage` governs page availability, navigation and sitemap membership.
+`hasPage` governs page availability, navigation and sitemap membership;
+`readsPage` narrows the links to what a reader at a bookmark gets (below).
+
+Arc pages (#1997) are one generic route each series declares
+(`features.arcPages`, open for One Piece since #2000, Hunter x Hunter since
+#2001 and Game of Thrones' seasons since #2002): `/{series}/{locale}/arcs`, the
+open arcs saga by saga and every covered one in one fog block, and `/arcs/{id}`,
+an arc's page. Arc records have one, except an arc that starts where the next
+one starts in every unit (One Piece's `east-blue`, the saga filed as an arc,
+#2037). Game of Thrones files no arc record. Each of its seasons has a page
+under its heading's id (`SeriesArchive.seasonPages`). The page opens at the
+season's first episode in the show's table and runs over that season's episodes,
+so season 5 is episodes 41–50, though its heading opens at its first record,
+episode 42 (#2065). A season page is show material: a book reader's copy
+(`~/data/source`) has none, so the index and every season page are a 404 for
+that reader, and no handle stands for one. A reader with no bookmark keeps them,
+gated in both units as on every page he lands on: the index opens season 1,
+whose bands open to the demo's end. Season pages come after the records in the
+handle table, so no record's ordinal moves. A season lists the places first seen
+in it, since the series files places under no arc. `arcTableOf`
+(`src/data/arcs.ts`) holds each arc's saga and its stretch in each unit, from
+its start to the point before the next arc, once per copy of the archive; the
+pages (`src/server/archive/arcs.server.ts`) gate a few dozen arcs per request,
+and the sitemap reads the same table. The table also answers which arc is at a
+point in a unit (`at`, over `route`, every arc the unit tells, saga headings
+included; the later of two that start together), for the home page, a record's
+debut, the filler guide and the saga dialog. The arc pages are linked where a
+reader meets arcs (#2003): the bar, after Places ("Arcs", "Seasons"); the home's
+fold, under the arc it names ("Arc page"); a record's debut, whose arc name goes
+to its page; and the welcome block. Every link names an arc already in the page,
+reached by the reader, so its page is open to them. Whether a reader gets arc
+pages at all is decided in the browser, from the public description and the
+bookmark (`readsPage` in `src/lib/progress/series.ts`, read through
+`useReadsPage`): Game of Thrones declares `arcPages: 'show'`, so a book reader
+gets no link, the debut keeps the season's shelf on the characters page, and an
+arc address is the plain 404. `src/server/archive/arcLinks.test.ts` holds that
+answer to the server's copy. Arcs have no social pictures yet (#2038). An arc
+page's title names the index too (`arc.pageTitle`, "Enies Lobby | Arcs | One
+Piece"), because most arcs share their name with a place, whose page the name
+alone titles (#2000). A saga that holds one arc under its own name (each of
+Hunter x Hunter's, and One Piece's Wano) is named neither on the index nor on
+that arc's page (#2001). An arc one source alone tells (Hunter x Hunter's Kakin,
+manga only) is absent for a reader of the other, as any record of one source:
+the index does not count it and its address is the arc's not-found page. With no
+bookmark its page is drawn in chapters at its own first appearance, and the
+sitemap lists it. An open arc's page also lists what first appears in it
+(#1998): the characters whose threshold lies in its stretch (`debutsIn`, the
+query a record page's debut asks too, with no cap), the places filed under it,
+and the devil fruits or Nen abilities first named or shown in the stretch, each
+counted in the reader's unit. Each list is split at the bookmark and every
+covered entry of all three is one fog block. A covered arc's page has no bands,
+and "Show anyway" lifts its header alone. The bands come apart from the page
+(`loadArcBands`, awaited beside `loadArc`): with no bookmark the header stands
+at the arc's own first appearance, and the bands, the stories below them
+included, at the demo's end once the demo has reached the arc in both units;
+past the demo, and for an arc one source alone tells, at the arc's own first
+appearance (owner, 2026-12-13, #2043). The banner then says how far the bands
+open (`visitor.arc`). Under the bands come the chronicle stories told in the arc
+(#1999): every story the reader has reached whose gate lies in the stretch, in
+the reader's unit, in story order. Stories several chronicles file at the same
+gate under the same English title are one event, sent once with every character
+whose chronicle tells it. Markers resolve as on a character's chronicle. The
+first five come with the page and the rest through `loadArcStories` on the
+reader's click. A covered story is in no list and no count, as on a character's
+page, so the fog block counts the bands alone.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -702,20 +803,25 @@ module that knows the store is KV.
 An open record page's head points `og:image` at a wide card
 (`/og/<series>/<locale>/<id>.png`, 1200×630: drawing, name, one line, site
 name). Its JSON-LD and its sitemap entry point at a square icon
-(`/og/<series>/<id>.png`, 600×600). A covered page and every other page keep
-`/og-card.png`. `npm run og:images` draws both pictures in Chrome, on the
-developer's machine. They are committed under `public/og/` and served as static
-assets, so the Worker never draws one. Each picture uses the record's first
-drawing, never a redrawing, and prints the name and one line of the page a link
-preview fetches with no bookmark (`pageReader`, drawn at the record's first
-appearance in both media): a character's epithet, else its role; a fruit's type;
-an ability's Nen type, else its kind; a place's form and region; a ship's kind.
-So a card says what the page's title says, the record's own name where the anime
-names it otherwise (Hagya, not Leol, which the manga gives only at chapter 240),
-and `scripts/og-images.test.mjs` holds the two equal for every such record and
-every record of one source only, whose page and card are its source's reader's
-at the record's threshold. Re-run the script after changing a record, a first
-drawing or the card layout. It draws only what changed.
+(`/og/<series>/<id>.png`, 600×600). A covered record page and every other page
+of a series show that series' card (`/og/site/<series>/<locale>.png`: its hub
+emblem, its name, a bookmark ribbon with placeholder tiles under fog after it,
+and chips for what else follows the bookmark), and the hub's pages that carry
+social tags show the hub's (`/og/site/<locale>.png`, with every open series'
+tile); `siteImage` names them. `npm run og:images` draws every picture in
+Chrome, on the developer's machine. They are committed under `public/og/` and
+served as static assets, so the Worker never draws one. Each picture uses the
+record's first drawing, never a redrawing, and prints the name and one line of
+the page a link preview fetches with no bookmark (`pageReader`, drawn at the
+record's first appearance in both media): a character's epithet, else its role;
+a fruit's type; an ability's Nen type, else its kind; a place's form and region;
+a ship's kind. So a card says what the page's title says, the record's own name
+where the anime names it otherwise (Hagya, not Leol, which the manga gives only
+at chapter 240), and `scripts/og-images.test.mjs` holds the two equal for every
+such record and every record of one source only, whose page and card are its
+source's reader's at the record's threshold. Re-run the script after changing a
+record, a first drawing, a layout, a hub emblem, a theme, a series' name, the
+site cards' words or a font. It draws only what changed.
 `scripts/og-images.test.mjs` fails while a picture is missing, stale or
 orphaned.
 
@@ -774,6 +880,9 @@ place's page. One engine draws every map (`SeaChart*`, `PlaceMap`,
   and the framing; its type forbids regions and decor, since a region's id or
   outline tells a reader where the story goes. Game of Thrones' is one
   (`src/components/maps/game-of-thrones/`).
+
+Hunter x Hunter has no map for now (owner, 2026-12-01, #1732, #1733): its places
+page is the index alone.
 
 **Loading.** Each world is a chunk of its own (`WORLDS`,
 `src/components/maps/index.ts`), so a reader downloads their own series' world
@@ -870,7 +979,8 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   Start's compiler needs one per export. The sweep, the dump and the JSON
   round-trip checks read the same entry. A new entry goes at the end of the
   table, after the deployed ones, so One Piece's sweep and dump stay byte for
-  byte: `loadRegion` (#1921) is the last.
+  byte: `loadArcs`, `loadArc` and `liftArc` (#1997), then `loadArcStories`
+  (#1999) and `loadArcBands` (#2043), are the last.
 - Register new prose outside a series' `records/` in its `EXTRA.prose` entry in
   `scripts/archive-gate.mjs` and in `textsOf` in `src/data/leaks.test.ts`, using
   the page's actual gate.
@@ -915,8 +1025,9 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   `gate:archive` walks the static imports of every runtime chunk of the server
   build except Start's server-function chunks (`?tss-serverfn-split`) and fails
   if one reaches such a chunk, `src/server/archive/`, `serve.server.ts`,
-  `copy.server.ts` or `sources.server.ts`. It reads a chunk's modules from its
-  `//#region` lines and its source map's `sources`, because Rolldown gives some
+  `copy.server.ts` or `sources.server.ts`. It reads a chunk's modules from the
+  line Rolldown writes before each (`//#region <id>` before Rolldown 1.4,
+  `// <id>` since) and its source map's `sources`, because Rolldown gives some
   modules no region of their own. So every reached chunk but Start's virtual
   ones needs a readable map (`environments.ssr.build.sourcemap` in
   `vite.config.ts`); a missing or unreadable one leaves the gate unusable.
@@ -972,15 +1083,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 444                                                                                     |
-| Characters             | 307                                                                                     |
+| Records                | 457                                                                                     |
+| Characters             | 320                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 450, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
+| Line drawings          | 463, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1540                                                                                    |
-| Affiliation steps      | 367                                                                                     |
-| Status steps           | 583                                                                                     |
-| Later visits to places | 34                                                                                      |
+| Dated timelines        | 1575                                                                                    |
+| Affiliation steps      | 383                                                                                     |
+| Status steps           | 610                                                                                     |
+| Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

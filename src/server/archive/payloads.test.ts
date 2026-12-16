@@ -27,15 +27,15 @@ import {
   opPlacesPage as placesPage,
 } from '~/test/archive'
 import { leaksOf } from '~/test/fog'
+import { recordPageOf } from '~/test/gates'
 import {
   type LoadedSeries as ListedSeries,
   loadedSeries,
   ONE_PIECE_LOADED,
   LOADED_SERIES as SERIES,
 } from '~/test/series'
-import { heldTo, sweptInFull } from '~/test/visitor'
+import { drawnFor, heldTo, sweptInFull } from '~/test/visitor'
 
-import { debutOf } from './debut.server'
 import { readerAt } from './endpoint.server'
 import { fruitAlbum } from './fruits.server'
 import { entityForHandle } from './handle.server'
@@ -93,6 +93,7 @@ function byDesignOf({
     liftPort: lifted,
     liftShip: lifted,
     liftAbility: lifted,
+    liftArc: lifted,
   }
 }
 
@@ -246,11 +247,14 @@ describe.each(SERIES)('every payload of $slug', (series) => {
         const keys = keysAt(asked, { at, bookmark })
         for (const key of keys) {
           const payload = run(bookmark, locale, key)
-          const held = heldTo(series.archive, { bookmark, key, payload: asked })
+          const ask = { bookmark, key, payload: asked }
+          const held = heldTo(series.archive, ask)
+          const drawn = drawnFor(series.archive, ask)
           for (const fog of held) {
-            const leaked = leaksIn(payload, fog, (entity) =>
-              excuse(entity, key, fog),
-            )
+            const leaked = leaksIn(payload, fog, {
+              drawnFor: drawn,
+              excused: (entity) => excuse(entity, key, fog),
+            })
             leaks.push(
               ...leaked.map(
                 (id) =>
@@ -1192,16 +1196,18 @@ function arcFailures(
   ]
 }
 
-/** A record page's debut at a bookmark, as the page's reader draws it. */
+/** A record page's debut at a bookmark, as its page draws it. */
 function debutAt(
   { archive }: ListedSeries,
   record: Entity,
   bookmark: Bookmark,
 ): Debuted {
-  return debutOf(
-    record,
+  const debut = recordPageOf(
+    record.id,
     pageReader(archive, bookmark, { id: record.id, locale: 'en' }),
-  )
+  )?.detail.debut
+
+  return debut === undefined ? {} : { debut }
 }
 
 /** A record's point one unit earlier in this source. */

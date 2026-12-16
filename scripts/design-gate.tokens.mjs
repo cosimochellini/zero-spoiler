@@ -54,7 +54,6 @@ async function saveAndScan(root, directory, served, detect) {
     `  token scan: server markup only; built in the browser and not checked: ${unseen.join(', ') || 'none'}\n`,
   )
   for (const file of DESIGN_CONTEXT) {
-    // fallow-ignore-next-line security-sink -- the repository's root and the constant DESIGN_CONTEXT, into the folder made above
     cpSync(path.join(root, file), path.join(directory, file))
   }
   const addresses = new Map()
@@ -63,7 +62,6 @@ async function saveAndScan(root, directory, served, detect) {
     [CANARY, CANARY_PAGE],
   ]
   const files = pages.map(([address, html], index) => {
-    // fallow-ignore-next-line security-sink -- the folder made above and a number
     const file = path.join(directory, `${index}.html`)
     writeFileSync(file, html)
     const url = pathToFileURL(file).href
@@ -89,7 +87,6 @@ async function saveAndScan(root, directory, served, detect) {
  * @returns {Promise<object[]>} The token findings, under page addresses.
  */
 export async function scanTokens(root, served, detect) {
-  // fallow-ignore-next-line security-sink -- the system's temporary folder and a constant prefix
   const directory = mkdtempSync(path.join(os.tmpdir(), 'design-gate-'))
   const remove = () => {
     rmSync(directory, { recursive: true, force: true })

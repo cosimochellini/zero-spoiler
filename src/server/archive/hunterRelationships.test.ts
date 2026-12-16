@@ -6,8 +6,6 @@ import type { RelationshipView } from '~/lib/view/relationships'
 import { withoutDrawings } from '~/test/archive'
 import { loadedSeries } from '~/test/series'
 
-// eslint-disable-next-line no-restricted-imports -- The omissions live beside the factual evidence.
-import coverage from '../../../docs/content-provenance/hunter-x-hunter-relationships.json' with { type: 'json' }
 import { relationshipsPage } from './pages.server'
 import { readerFor } from './reader.server'
 
@@ -15,11 +13,6 @@ const { archive } = loadedSeries('hunter-x-hunter')
 
 const ep = (episode: number): Bookmark => ({ mode: 'episode', episode })
 const ch = (chapter: number): Bookmark => ({ mode: 'chapter', chapter })
-
-const characters = archive.entities.filter(({ kind }) => kind === 'character')
-const owners = characters.filter(
-  (owner) => archive.datedOf(owner, 'relationships').length > 0,
-)
 
 /** The page projection a reader at this bookmark receives. */
 function projected(
@@ -31,28 +24,6 @@ function projected(
     relationshipsPage(id, readerFor(archive, bookmark, locale)),
   )
 }
-
-describe('Hunter x Hunter relationship coverage', () => {
-  it('authors or omits every archived character', () => {
-    expect(
-      owners.length
-        + Object.keys(coverage.omitted).length
-        + Object.keys(coverage.pending).length,
-    ).toBe(characters.length)
-  })
-
-  it.each([...Object.keys(coverage.omitted), ...Object.keys(coverage.pending)])(
-    'shows no relationships for %s',
-    (id) => {
-      for (const bookmark of [
-        ep(archive.series.episodeCeiling),
-        ch(archive.series.chapterCeiling),
-      ]) {
-        expect(projected(id, bookmark, 'en')).toStrictEqual([])
-      }
-    },
-  )
-})
 
 describe.each(LOCALES)(
   'Hunter x Hunter verified revelations in %s',

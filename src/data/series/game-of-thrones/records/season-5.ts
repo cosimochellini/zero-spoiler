@@ -255,11 +255,14 @@ export const season5: ThronesSaga = {
         // Stage 6 (#1945): he sits as master of coin on Ser Kevan's small
         // council and reports the treasury empty, in A Dance with Dragons'
         // epilogue (site chapter 344; A Wiki of Ice and Fire, Epilogue; Ice
-        // and Fire Wiki, Harys Swyft). Episode 60, which adapts the
-        // epilogue, only orders it.
+        // and Fire Wiki, Harys Swyft). #1983 pins it at Cersei I (site
+        // chapter 326, Chapter 54), where Ser Kevan is back as Lord Regent
+        // with Mace Tyrell as Hand, so the realm is no longer his and
+        // Pycelle's to govern; he keeps the treasury he held from chapter
+        // 265. Episode 48, which adapts Cersei I, only orders it.
         {
-          episode: 60,
-          chapter: 344,
+          episode: 48,
+          chapter: 326,
           source: 'chapter',
           value: { it: 'Maestro del conio', en: 'Master of coin' },
         },
@@ -753,7 +756,14 @@ export const season5: ThronesSaga = {
         it: 'È una nipote di lord Walder Frey. Roose Bolton l’ha scelta in sposa perché lord Walder ha offerto a Roose in dote il peso della ragazza in argento.',
         en: 'She is a granddaughter of Lord Walder Frey. Roose Bolton chose her as his bride because Lord Walder offered Roose her weight in silver as a dowry.',
       },
-      status: [{ episode: 45, chapter: 304, value: 'alive' }],
+      status: [
+        { episode: 45, chapter: 304, value: 'alive' },
+        // Stage 6 (#1949), the show's alone: Ramsay has his dogs kill her
+        // and her newborn son once he has killed Roose, in "Home" (episode
+        // 52) (Game of Thrones Wiki, Walda Bolton and "Home"). The books
+        // leave her alive; chapter 344 orders it.
+        { episode: 52, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 45,
@@ -898,6 +908,11 @@ export const season5: ThronesSaga = {
       },
       status: [
         { episode: 43, chapter: 279, source: 'episode', value: 'alive' },
+        // Stage 6 (#1947): Jon hangs him with Alliser Thorne, Othell
+        // Yarwyck and Bowen Marsh in "Oathbreaker" (episode 53) (Game of
+        // Thrones Wiki, Olly and "Oathbreaker"). Chapter 344 orders it, as
+        // it does theirs.
+        { episode: 53, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {
@@ -2396,8 +2411,9 @@ export const season5: ThronesSaga = {
 
 /**
  * The log entry of every season-5 place, by the place's id, in its own words
- * (`../placeWords`), as `SEASON_4_PLACES` has season 4's (#1838). A cast
- * group filed later adds its own characters to `filedHere`.
+ * (`../placeWords`), as `SEASON_4_PLACES` has season 4's (#1838). The cast
+ * groups filed later have not all added their characters to `filedHere`
+ * yet: #2082 tracks it.
  */
 export const SEASON_5_PLACES: Record<
   string,

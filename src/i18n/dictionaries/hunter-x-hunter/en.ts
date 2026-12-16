@@ -97,7 +97,36 @@ export const hunterXHunterEn = {
   'dialog.saga': 'Arc · {name}',
   'onboarding.arcs': 'Arcs',
   'characters.sectionFogged': 'Arc under fog',
+  // The search field's example: a character open at the first episode
+  // and chapter, so it names no one a reader has not met (#2089).
+  'characters.searchPlaceholder': 'Gon',
   'kind.arc': 'Arc',
+  // The arcs' index and an arc's own page (#1997), in the series' words.
+  'arcs.title': 'Arcs',
+  'arcs.pageTitle': 'Arcs | {series} | Zero Spoiler',
+  'arcs.pageDescription':
+    'Hunter x Hunter arcs in story order, with the characters, places and Nen abilities that first appear in each. Every arc is hidden until the episode or chapter where it starts.',
+  // "Or chapter": Kakin is told by the manga alone (#2001).
+  'arcs.count':
+    '{count} arcs, in story order. Each one opens at the episode or chapter where it starts.',
+  'arcs.countOne': '1 arc. It opens at the episode or chapter where it starts.',
+  'arc.foggedName': 'An arc under fog',
+  'arc.foggedTitle': 'An arc under fog | {series} | Zero Spoiler',
+  'arc.foggedDescription.episode':
+    'A {series} arc that starts in episode {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.season':
+    'A {series} arc that starts in {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.chapter':
+    'A {series} arc that starts in chapter {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.book':
+    'A {series} arc that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
+  'arc.back': 'All arcs',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Arc page',
+  'arc.notFoundTitle': 'Arc not found',
+  'arc.pageTitle': '{name} | Arcs | {series} | Zero Spoiler',
+  'arc.notFoundBody':
+    'There is no arc at this address. The arcs page lists all of them.',
   'debut.also': 'Also first seen in this arc',
   'places.allSagas': 'All sagas',
   'places.arc': 'Arc',

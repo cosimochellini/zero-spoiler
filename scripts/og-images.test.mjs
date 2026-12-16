@@ -124,6 +124,28 @@ describe('the committed pictures', () => {
     expect(squares).toHaveLength(records.length)
     expect(missing).toStrictEqual([])
   })
+
+  it('are there for every page without its own card: the hub’s and each open series’, in every locale', async () => {
+    const [{ OPEN_SERIES }, { LOCALES }, { siteImage }] = await Promise.all(
+      ['data/series/index.ts', 'i18n/locales.ts', 'lib/seo/socialImage.ts'].map(
+        (module) => importArchive(module),
+      ),
+    )
+    const files = new Set(loaded.pictures.map((picture) => picture.file))
+    const slugs = [undefined, ...OPEN_SERIES.map(({ slug }) => slug)]
+    const missing = []
+    for (const locale of LOCALES) {
+      for (const slug of slugs) {
+        const file = siteImage(locale, slug)
+        if (!files.has(file)) {
+          missing.push(file)
+        }
+      }
+    }
+
+    expect(slugs).toHaveLength(4)
+    expect(missing).toStrictEqual([])
+  })
 })
 
 describe('what a card prints under the name', () => {

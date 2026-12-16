@@ -12,7 +12,10 @@ const COPY = copyOf(ONE_PIECE_SERIES, 'en')
 
 type Head = (input: {
   loaderData: undefined | { head: DocumentHead }
-  match: { context: { copy: SeriesCopy }; pathname: string }
+  match: {
+    context: { copy: SeriesCopy; series: { slug: string } }
+    pathname: string
+  }
   params: { locale: string; series: string }
 }) => {
   links?: { href: string; rel: string }[]
@@ -33,7 +36,10 @@ function headFor(head: DocumentHead): ReturnType<Head> {
 
   return describeHead({
     loaderData: { head },
-    match: { context: { copy: COPY }, pathname: '/one-piece/en/places/jaya' },
+    match: {
+      context: { copy: COPY, series: { slug: 'one-piece' } },
+      pathname: '/one-piece/en/places/jaya',
+    },
     params: { locale: 'en', series: 'one-piece' },
   })
 }

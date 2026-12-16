@@ -62,7 +62,6 @@ export function eagerScripts(manifest) {
  */
 function clientBytes(directory) {
   const manifest = JSON.parse(
-    // fallow-ignore-next-line security-sink -- directory is a build folder named on the command line.
     readFileSync(path.join(directory, '.vite', 'manifest.json'), 'utf8'),
   )
   const files = eagerScripts(manifest)
@@ -70,7 +69,6 @@ function clientBytes(directory) {
     throw new Error(`no entry scripts in ${directory}`)
   }
   return files.reduce(
-    // fallow-ignore-next-line security-sink -- a file the build's own manifest names.
     (total, file) => total + statSync(path.join(directory, file)).size,
     0,
   )

@@ -3,14 +3,21 @@ import { describe, expect, it } from 'vitest'
 import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season3 } from '~/data/series/game-of-thrones/records/season-3'
 import type { Entity } from '~/data/types'
-import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
-import { drawnIn, recordIn, sidesOf, unlisted } from '~/test/gates'
+import { LOCALES } from '~/i18n/locales'
+import {
+  drawnIn,
+  recordIn,
+  sidesOf,
+  slotOpen,
+  type Unit,
+  unlisted,
+} from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
-import { type Reader, readerFor } from './reader.server'
+import { readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
@@ -18,33 +25,9 @@ if (series === undefined) {
 }
 const { archive } = series
 
-type Unit = 'chapter' | 'episode'
 const UNITS: Unit[] = ['episode', 'chapter']
 
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
-
-/** The reader of the other medium at its last count. */
-function otherAtTheEnd(source: Unit): Reader {
-  return source === 'episode' ?
-      reader('chapter', archive.series.chapterCeiling)
-    : reader('episode', archive.series.episodeCeiling)
-}
-
 const byText = (a: string, b: string): number => a.localeCompare(b)
-
-function opened(id: string, view: Reader): boolean {
-  const page = characterPage(id, view)
-  return page !== undefined && 'detail' in page && page.detail.slot.open
-}
 
 function character(id: string): Entity {
   const record = archive.getCharacter(id)
@@ -274,21 +257,21 @@ describe('the third season’s Brotherhood cast', () => {
   it.each(BROTHERHOOD_GATES)(
     'opens $id at its named scene by $unit in $locale',
     ({ id, gate, locale, unit }) => {
-      expect(opened(id, reader(unit, gate, locale))).toBe(true)
+      expect(slotOpen(id, reader(unit, gate, locale))).toBe(true)
     },
   )
 
   it.each(BROTHERHOOD_GATES)(
     'keeps $id closed one $unit before it in $locale',
     ({ id, gate, locale, unit }) => {
-      expect(opened(id, reader(unit, gate - 1, locale))).toBe(false)
+      expect(slotOpen(id, reader(unit, gate - 1, locale))).toBe(false)
     },
   )
 
   it.each(BROTHERHOOD_RECORDS.filter(({ source }) => source !== undefined))(
     'never opens the one-medium $id to a reader of the other',
     ({ id, source = 'episode' }) => {
-      expect(opened(id, otherAtTheEnd(source))).toBe(false)
+      expect(slotOpen(id, otherAtTheEnd(source))).toBe(false)
     },
   )
 
@@ -423,7 +406,7 @@ describe('the Brotherhood stages one medium alone tells', () => {
   it.each(STAGES.filter(({ source }) => source !== undefined))(
     'never opens $id to a reader of the other medium',
     ({ id, source = 'episode' }) => {
-      expect(opened(id, otherAtTheEnd(source))).toBe(false)
+      expect(slotOpen(id, otherAtTheEnd(source))).toBe(false)
     },
   )
 })

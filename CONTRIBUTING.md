@@ -50,10 +50,10 @@ without the lock; CI runs its steps on their own and never takes it. Regenerate
 counts with `docs:counts` and chronicle evidence with `docs:chronicle` when
 their inputs change. CI measures the client JavaScript the entry loads: the
 build's entry and what it imports statically, from
-`dist/client/.vite/manifest.json`. A chunk reached only through a dynamic
-`import()` does not count. Growth over 2,048 bytes needs a standalone
-`client-budget: <reason>` in the PR body; leak checks remain blocking and scan
-every chunk.
+`.cloudflare/output/v1/workers/default/assets/.vite/manifest.json`. A chunk
+reached only through a dynamic `import()` does not count. Growth over 2,048
+bytes needs a standalone `client-budget: <reason>` in the PR body; leak checks
+remain blocking and scan every chunk.
 
 `gate:design` serves the build and scans its pages with impeccable's detector at
 390 and 1440 px wide. It needs Chrome, Chromium or Edge; set
@@ -215,11 +215,12 @@ floor on the source count, so nothing else needs bumping. Beside it, each ledger
 below is checked by `src/data/provenance.test.ts`, which describes every series
 once and runs the same checks over all of them:
 
-- `relationships.json` maps each One Piece character with a `relationships`
-  timeline to the `sources.json` key of their character revision, or `null`. A
-  test fails when a timeline has no key, a key is stale, or an entry's episode
-  or chapter page is not pinned. A one-source entry's other number only orders
-  it and needs no page.
+- `one-piece-relationships.json` lists every archived One Piece character once:
+  under `authored`, with the `sources.json` key of their character revision or
+  no key, under `omitted`, with the reason, or under `pending`, with the issue
+  that will author it. A test fails when a timeline has no entry, a key is
+  stale, or an entry's episode or chapter page is not pinned. A one-source
+  entry's other number only orders it and needs no page.
 - `hunter-x-hunter.json` and `game-of-thrones.json` list, per record id, the
   pages read (`sources`) and the checks nobody has made yet (`unverified`).
   Every archived record has an entry; one marked `pending: true` is research for
@@ -239,8 +240,10 @@ once and runs the same checks over all of them:
   holds the `got-` and `iaf-` keys of the revisions read; each key must be
   pinned from the wiki its prefix names, so a page of the same title on the
   other wiki is no evidence. The A Wiki of Ice and Fire pages read stay URLs in
-  the entry's `unpinned`, with its `reason`, until #1009 unblocks: that host
-  alone may appear there.
+  the entry's `unpinned`, with its `reason`: that site refuses scripted
+  requests, and #1009 closed with a reader of the Firecrawl cache
+  (`scripts/awoiaf-cache.mjs`), which keeps no revision ids. That host alone may
+  appear there.
 
 The same test reads every other file in `docs/content-provenance/` and fails on
 a `?oldid=` URL from a series' wiki that `sources.json` does not pin at that

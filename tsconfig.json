@@ -1,12 +1,17 @@
 {
-  "include": ["src", "vite.config.ts", "vitest.config.ts", "doctor.config.ts"],
+  "include": [
+    "src",
+    "vite.config.ts",
+    "vitest.config.ts",
+    "doctor.config.ts",
+    "cloudflare.config.ts"
+  ],
   "exclude": [
     "node_modules",
-    "dist",
+    ".cloudflare",
     "coverage",
     ".tanstack",
     ".output",
-    ".wrangler",
     ".gate"
   ],
   "compilerOptions": {

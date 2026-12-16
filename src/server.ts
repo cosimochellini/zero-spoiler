@@ -45,5 +45,5 @@ const worker = {
     ),
 }
 
-// eslint-disable-next-line import-x/no-default-export -- workerd runs the default export of the module wrangler.jsonc's `main` names.
+// eslint-disable-next-line import-x/no-default-export -- workerd runs the default export of the module cloudflare.config.ts's `entrypoint` names.
 export default worker

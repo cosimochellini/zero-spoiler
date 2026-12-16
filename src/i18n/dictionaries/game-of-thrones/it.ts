@@ -15,7 +15,34 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'dialog.saga': '',
   'onboarding.arcs': 'Stagioni',
   'characters.sectionFogged': 'Stagione nella nebbia',
+  'characters.searchPlaceholder': 'Waymar Royce',
   'kind.arc': 'Stagione',
+  // The arcs' index and an arc's own page (#1997), in the series' words.
+  'arcs.title': 'Stagioni',
+  'arcs.pageTitle': 'Stagioni | {series} | Zero Spoiler',
+  'arcs.pageDescription':
+    'Le stagioni del Trono di Spade in ordine, con i personaggi e i luoghi che compaiono per la prima volta in ognuna. Ogni stagione è nascosta fino all’episodio in cui comincia.',
+  'arcs.count':
+    '{count} stagioni della serie, in ordine. Ognuna si apre all’episodio in cui comincia.',
+  'arcs.countOne':
+    '1 stagione della serie. Si apre all’episodio in cui comincia.',
+  'arc.foggedName': 'Una stagione nella nebbia',
+  'arc.foggedTitle': 'Una stagione nella nebbia | {series} | Zero Spoiler',
+  'arc.foggedDescription.episode':
+    'Una stagione di {series} che comincia nell’episodio {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.season':
+    'Una stagione di {series} che comincia in {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.chapter':
+    'Una stagione di {series} che comincia nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.book':
+    'Una stagione di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
+  'arc.back': 'Tutte le stagioni',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Pagina della stagione',
+  'arc.notFoundTitle': 'Stagione non trovata',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
+  'arc.notFoundBody':
+    'A questo indirizzo non c’è nessuna stagione. Le trovi tutte nella pagina Stagioni.',
   'debut.also': 'Altre prime apparizioni di questa stagione',
   'places.allSagas': 'Tutte le stagioni',
   'places.arc': 'Stagione',

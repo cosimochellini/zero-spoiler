@@ -10,6 +10,7 @@ import { SERIES } from '~/data/series'
 import type { Locale } from '~/i18n/locales'
 import type { SeriesCopy } from '~/i18n/types'
 import {
+  GAME_OF_THRONES_SERIES,
   hasPage,
   HUNTER_X_HUNTER_SERIES,
   ONE_PIECE_SERIES,
@@ -18,15 +19,17 @@ import {
 } from '~/lib/progress/series'
 import { Route as SeriesRoute } from '~/routes/$series'
 import { Route as SeriesLocaleRoute } from '~/routes/$series/$locale'
+import { Route as AbilitiesRoute } from '~/routes/$series/$locale/abilities'
 import { Route as AbilityRoute } from '~/routes/$series/$locale/abilities/$id'
-import { Route as AbilitiesRoute } from '~/routes/$series/$locale/abilities/index'
+import { Route as ArcsRoute } from '~/routes/$series/$locale/arcs'
+import { Route as ArcRoute } from '~/routes/$series/$locale/arcs/$id'
+import { Route as CharactersRoute } from '~/routes/$series/$locale/characters'
 import { Route as CharacterRoute } from '~/routes/$series/$locale/characters/$id'
-import { Route as CharactersRoute } from '~/routes/$series/$locale/characters/index'
 import { Route as FillerRoute } from '~/routes/$series/$locale/filler'
+import { Route as FruitsRoute } from '~/routes/$series/$locale/fruits'
 import { Route as FruitRoute } from '~/routes/$series/$locale/fruits/$id'
-import { Route as FruitsRoute } from '~/routes/$series/$locale/fruits/index'
+import { Route as PlacesRoute } from '~/routes/$series/$locale/places'
 import { Route as PlaceRoute } from '~/routes/$series/$locale/places/$id'
-import { Route as PlacesRoute } from '~/routes/$series/$locale/places/index'
 import { Route as RegionRoute } from '~/routes/$series/$locale/places/regions/$region'
 import { Route as RanksRoute } from '~/routes/$series/$locale/ranks'
 import { seriesCopy, seriesDescription } from '~/routes/-series'
@@ -95,6 +98,8 @@ const PAGE_ROUTES: {
   { page: 'ranks', path: 'ranks', route: RanksRoute },
   { page: 'abilities', path: 'abilities', route: AbilitiesRoute },
   { page: 'abilities', path: 'abilities/$id', route: AbilityRoute },
+  { page: 'arcs', path: 'arcs', route: ArcsRoute },
+  { page: 'arcs', path: 'arcs/$id', route: ArcRoute },
 ]
 
 const root = createRootRouteWithContext<{ series: null | Series }>()()
@@ -211,6 +216,36 @@ describe('the pages a series declares', () => {
     expect(hasPage(HUNTER_X_HUNTER_SERIES, 'places')).toBe(true)
     // Open before its first body is filed (#1442).
     expect(hasPage(HUNTER_X_HUNTER_SERIES, 'ranks')).toBe(true)
+  })
+
+  // One Piece (#2000) and Hunter x Hunter (#2001) open their arc pages,
+  // and Game of Thrones its seasons' (#2002).
+  it.each(
+    [ONE_PIECE_SERIES, HUNTER_X_HUNTER_SERIES, GAME_OF_THRONES_SERIES].flatMap(
+      (declared) => ['arcs', 'arcs/any-id'].map((path) => ({ declared, path })),
+    ),
+  )('answers /$declared.slug/en/$path', async ({ declared, path }) => {
+    vi.mocked(seriesDescription).mockResolvedValue(declared)
+    vi.mocked(seriesCopy).mockResolvedValue(copyOf(declared, 'en'))
+
+    await expect(isNotFound(`/${declared.slug}/en/${path}`)).resolves.toBe(
+      false,
+    )
+  })
+
+  it('gives the arc pages to every series, seasons for Game of Thrones', () => {
+    expect(
+      Object.fromEntries(
+        SERIES.map(({ description }) => [
+          description.slug,
+          hasPage(description, 'arcs'),
+        ]),
+      ),
+    ).toStrictEqual({
+      'game-of-thrones': true,
+      'hunter-x-hunter': true,
+      'one-piece': true,
+    })
   })
 
   it('gives the abilities page to a series that files the kind', () => {

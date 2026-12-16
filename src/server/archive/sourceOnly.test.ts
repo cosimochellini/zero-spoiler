@@ -12,6 +12,7 @@ import { ONE_PIECE_LOADED } from '~/test/series'
 import { plant } from '~/test/sourceOnly'
 import { handlesIn, isMarked, unmarked } from '~/test/visitor'
 
+import { fillerPage } from './filler.server'
 import { entityForHandle, handleOf } from './handle.server'
 import { landingPage } from './home.server'
 import { characterPage, charactersPage } from './pages.server'
@@ -171,10 +172,11 @@ describe.each(SOURCES)('a record of the %s alone', (source) => {
       // The planting adds no page, so the two lists match one for one.
       const real = before[index] ?? mine
 
-      // Its own page, which opens with no bookmark (#1431), is held below.
+      // Its own page, which opens with no bookmark (#1431), is held below,
+      // and an arc's bands with it (`band`, at the arc's own point, #2043).
+      const ownPage = mine.drawnAt === 'record' || mine.drawnAt === 'band'
       const asks = asksOf(mine, real, others).filter(
-        ({ bookmark, key }) =>
-          bookmark !== null || mine.drawnAt !== 'record' || !twins.has(key),
+        ({ bookmark, key }) => bookmark !== null || !ownPage || !twins.has(key),
       )
       const changed = asks.flatMap(({ bookmark, key, locale }) => {
         const sent = JSON.stringify(mine.run(bookmark, locale, key))
@@ -265,6 +267,25 @@ describe.each(SOURCES)('a record of the %s alone', (source) => {
     },
   )
 
+  // An arc's bands stand at the arc's own point too: no demo reaches a
+  // record of one source only (#2043).
+  it('opens its arc’s bands for a reader with no bookmark as its own reader at its threshold', () => {
+    const { id } = twin.arc
+    const bands = payloadNamed(after, 'loadArcBands')
+    const visited = bands.run(null, 'en', id)
+    const owned = bands.run(
+      at(source, ownThreshold(twin.arc, source)),
+      'en',
+      id,
+    )
+
+    expect(owned).not.toBeNull()
+    expect(unmarked(visited)).toBe(JSON.stringify(owned))
+    expect(
+      handlesIn(visited).filter((handle) => !isMarked(handle)),
+    ).toStrictEqual([])
+  })
+
   it('lifts every handle its page covers, with no bookmark, to the record it covered, and none under a bookmark', () => {
     const visitor = pageReader(planted.archive, null, {
       id: twin.place.id,
@@ -324,9 +345,24 @@ describe.each(SOURCES)('a record of the %s alone', (source) => {
     const otherCeiling = at(other, ceilingOf(other))
     const ownCeiling = at(source, ceilingOf(source))
 
-    expect(leaks(named, otherCeiling, byDesign)).toStrictEqual([twin.arc.id])
-    expect(leaks(named, null, byDesign)).toStrictEqual([twin.arc.id])
-    expect(leaks(named, ownCeiling, byDesign)).toStrictEqual([])
+    expect(leaks(named, otherCeiling, { excused: byDesign })).toStrictEqual([
+      twin.arc.id,
+    ])
+    expect(leaks(named, null, { excused: byDesign })).toStrictEqual([
+      twin.arc.id,
+    ])
+    expect(leaks(named, ownCeiling, { excused: byDesign })).toStrictEqual([])
+  })
+})
+
+describe('the filler guide, beside an arc the anime does not tell', () => {
+  it('keys no group by it, even for a chapter reader (owner, 2026-12-14)', () => {
+    const { archive, twin } = plant(BASE, 'chapter')
+    const last = at('chapter', ceilingOf('chapter'))
+    const page = fillerPage(readerFor(archive, last, 'en'))
+
+    expect(page.groups.length).toBeGreaterThan(0)
+    expect(names(page.groups)).not.toContain(twin.arc.name.en)
   })
 })
 
