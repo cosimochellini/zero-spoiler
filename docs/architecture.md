@@ -693,6 +693,14 @@ Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand, Hizdahr's
 arrest and Jhogo as a hostage. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-meereen.md`.
 
+Its group on Tyrion's road (#1957) files ten records, all the books' alone:
+Griff, Haldon and Duck (280), Lemore (294), Young Griff (296), the widow of the
+waterfront (299), Moqorro (305), Yezzan zo Qaggaz (319), Ben Plumm (329) and
+Harry Strickland (333). Their drawings wait for #1958. A person the books first
+show under another name keeps that name and id; who it is comes as a dated step.
+It steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1115,15 +1123,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 461                                                                                     |
-| Characters             | 324                                                                                     |
+| Records                | 471                                                                                     |
+| Characters             | 334                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 467, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 477, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1585                                                                                    |
-| Affiliation steps      | 387                                                                                     |
-| Status steps           | 620                                                                                     |
+| Dated timelines        | 1612                                                                                    |
+| Affiliation steps      | 402                                                                                     |
+| Status steps           | 635                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->
