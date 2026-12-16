@@ -140,7 +140,7 @@ export const hunterXHunterEn = {
   'character.chronicleLede':
     'What happens to them up to your bookmark, latest first. Each part starts at the episode where it takes place.',
   'credits.coverage':
-    'No source review has been credited for Hunter x Hunter yet, so none of the references below are for it until someone reviews its sources. Hunter x Hunter’s episode and chapter numbers are checked against the English Hunter x Hunter Wiki, and its Italian names against Italian Wikipedia.',
+    'No documented source review covers Hunter x Hunter yet, so none of the references below are for it. Hunter x Hunter’s episode and chapter numbers are checked against the English Hunter x Hunter Wiki, and its Italian names against Italian Wikipedia.',
   'credits.otherTerms':
     'Facts and citations taken from a source do not grant permission to copy its prose, images or an entire compilation. Official titles and Hunter x Hunter material are not offered as project-owned content.',
   'credits.source.wiki-en':

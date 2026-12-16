@@ -31,6 +31,7 @@ const origin = 'http://127.0.0.1:4321'
 const row = {
   id: 'karoo',
   series: 'one-piece',
+  cookie: 'zs_one-piece',
   label: 'karoo stage',
   bookmarks: [],
 }
@@ -228,7 +229,12 @@ describe('bookmark capture', () => {
     await captureBookmark(
       browser,
       origin,
-      { ...row, id: 'kite', series: 'hunter-x-hunter' },
+      {
+        ...row,
+        id: 'kite',
+        series: 'hunter-x-hunter',
+        cookie: 'zs_hunter-x-hunter',
+      },
       { value: '82', open: false },
     )
 

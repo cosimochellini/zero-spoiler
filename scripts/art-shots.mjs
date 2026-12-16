@@ -11,7 +11,7 @@ import { SERVER_MANIFEST } from './archive-server-gate.mjs'
 import { isMain } from './is-main.mjs'
 
 /** @typedef {{ value: string, open: boolean }} Bookmark */
-/** @typedef {{ id: string, series: string, label: string, bookmarks: Bookmark[] }} Row */
+/** @typedef {{ id: string, series: string, cookie: string, label: string, bookmarks: Bookmark[] }} Row */
 /** @typedef {{ label: string, image: string | null }} Cell */
 /** @typedef {import('puppeteer-core').Browser} Browser */
 /** @typedef {import('puppeteer-core').Page} Page */
@@ -58,6 +58,7 @@ export async function shotRows(args) {
     return stages.map(({ episode, chapter, gate }) => ({
       id,
       series: series.slug,
+      cookie: series.cookie,
       label: [
         `${id} · ep ${episode} / c${gate.revealedAtChapter}`,
         chapter === undefined ? ' (derived)' : '',
@@ -172,7 +173,7 @@ export function scrollUntilMounted(target) {
 export async function captureBookmark(browser, origin, row, bookmark) {
   await using context = await browser.createBrowserContext()
   await context.setCookie({
-    name: `zs_${row.series}`,
+    name: row.cookie,
     value: bookmark.value,
     url: origin,
     path: '/',

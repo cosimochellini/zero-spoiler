@@ -147,7 +147,8 @@ itself here:
   grid as `one-piece.md` describes. Its chapter cells are absolute chapters,
   as the site files them. A stage one medium tells alone is labelled
   "(chapter only)" or "(episode only)": the other medium's cells keep the
-  drawing before it.
+  drawing before it, or read "Not yet open" when that medium has not met
+  the character.
 
 ## World map
 

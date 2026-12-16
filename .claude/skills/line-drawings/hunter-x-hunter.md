@@ -87,4 +87,5 @@ anime viewer who has finished never sees it.
 - For a character's redrawings, run `npm run build`, then
   `npm run art:shots -- --series hunter-x-hunter <id> [<id>…]` and read the
   grid as `one-piece.md` describes. A stage only the manga tells is labelled
-  "(chapter only)": its episode cells keep the drawing before it.
+  "(chapter only)": its episode cells keep the drawing before it, or read
+  "Not yet open" when the anime has not met the character.

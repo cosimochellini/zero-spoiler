@@ -137,7 +137,7 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'character.chronicleLede':
     'Le sue vicende fino al tuo segnalibro, dalla più recente. Ogni parte inizia dall’episodio in cui avviene.',
   'credits.coverage':
-    'Per Hunter x Hunter non è ancora stata accreditata nessuna verifica delle fonti: finché qualcuno non le verificherà, nessuno dei riferimenti qui sotto lo riguarda. I numeri di episodio e di capitolo sono confrontati con la Hunter x Hunter Wiki inglese, i nomi italiani con Wikipedia in italiano.',
+    'Per Hunter x Hunter non c’è ancora una verifica documentata delle fonti, quindi nessuno dei riferimenti qui sotto lo riguarda. I numeri di episodio e di capitolo sono confrontati con la Hunter x Hunter Wiki inglese, i nomi italiani con Wikipedia in italiano.',
   'credits.otherTerms':
     'I fatti e le citazioni presi da una fonte non autorizzano a copiarne testi, immagini o un’intera raccolta. I titoli ufficiali e il materiale di Hunter x Hunter non vengono offerti come contenuti di proprietà del progetto.',
   'credits.source.wiki-en':
