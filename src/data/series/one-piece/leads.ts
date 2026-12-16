@@ -62,7 +62,7 @@ export const ARC_LEADS: Record<string, string[]> = {
     'nezumi',
     'hatchan',
   ],
-  'loguetown': [
+  'loguetown-arc': [
     'monkey-d-luffy',
     'roronoa-zoro',
     'smoker',
@@ -122,7 +122,7 @@ export const ARC_LEADS: Record<string, string[]> = {
     'conis',
     'aisa',
   ],
-  'long-ring-long-land': [
+  'long-ring-long-land-arc': [
     'monkey-d-luffy',
     'tony-tony-chopper',
     'nico-robin',

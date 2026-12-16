@@ -163,7 +163,7 @@ export const waterSevenArt = {
   // The long, flat island seen from the sea, its low cliff hatched, and the
   // tall thin trees standing up out of the grass like everything else here
   // stretched out of shape; the tallest in the accent (207).
-  'long-ring-long-land': [
+  'long-ring-long-land-arc': [
     { d: 'M-4 128 C30 124 120 122 164 126' },
     { d: 'M-4 136 C40 140 120 140 164 134 M-4 128 V146 M164 126 V146' },
     {
@@ -186,6 +186,33 @@ export const waterSevenArt = {
       d: 'M14 124 q4 -6 8 0 M56 123 q3 -5 6 0 M96 123 q4 -6 8 0',
       role: 'soft',
     },
+    ...SEA.slice(1),
+  ],
+
+  // A horse with a neck and legs stretched far too long, side on and
+  // facing left, the neck and head in the accent with the mane down its
+  // back, on the flat grass between two stretched trees: the first animal
+  // the crew meets ashore (207).
+  'long-ring-long-land': [
+    { d: 'M-4 150 H164', role: 'ambient' },
+    {
+      d: 'M62 88 C58 70 52 50 46 34 L32 48 Q27 48 27 43 L42 24 Q48 18 54 22 C60 42 68 62 76 80',
+      role: 'accent',
+    },
+    { d: 'M50 22 l1 -7 l4 7', role: 'soft' },
+    {
+      d: 'M62 88 C64 80 104 78 112 86 C116 96 108 102 96 102 H78 C68 102 60 98 62 88 Z',
+    },
+    { d: 'M72 100 L70 150 M78 102 L79 150 M100 101 L102 150 M106 98 L110 150' },
+    { d: 'M112 86 q12 4 10 26 M114 90 q6 6 4 18', role: 'soft' },
+    {
+      d: 'M56 26 q6 2 4 8 M60 40 q6 2 4 8 M64 54 q6 2 4 8 M68 68 q6 2 4 8',
+      role: 'soft',
+    },
+    { d: 'M100 100 l6 -6 M90 102 l6 -6', role: 'ambient' },
+    { d: 'M134 150 V126 C128 114 129 70 138 40 C147 70 148 114 142 126 V150' },
+    { d: 'M18 150 V134 C15 128 15 112 20 100 C25 112 25 128 22 134 V150' },
+    { d: 'M30 148 q4 -6 8 0 M120 148 q3 -5 6 0', role: 'soft' },
     ...SEA.slice(1),
   ],
 
