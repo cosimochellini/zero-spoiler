@@ -217,6 +217,18 @@ export const ABILITY_SCENES = {
   // Election (#2096).
   'needle-people': [142, 328],
   'riders-high': [142, 328],
+  // Kakin, chapters 340–370 (#2097): the first two shown in the Election,
+  // the rest manga-only at episode 148.
+  'cross-game': [138, 321],
+  'priest-staff': [138, 321],
+  'the-sun-and-moon': [148, 351],
+  'double-face': [148, 351],
+  'order-stamp': [148, 352],
+  'convert-hands': [148, 352],
+  'steal-chain': [148, 361],
+  'stealth-dolphin': [148, 361],
+  'secret-window': [148, 366],
+  'little-eye': [148, 361],
 }
 
 /**

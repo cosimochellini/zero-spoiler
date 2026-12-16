@@ -312,12 +312,17 @@ Divination tells Rammot's (Enhancer) and Neferpitou's (Specialist) at chapter
 212); Kite, Pokkle, Knov, Morel, Knuckle, Colt and Netero stay "not yet known".
 The Election files its cast's in #2096: Killua guesses Leorio is an Emitter
 (chapter 326 / episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
-stay "not yet known". Later arcs' types are filed with their arcs.
+stay "not yet known". Kakin files its first chapters' cast in #2097, through
+chapter 370, in the manga alone: Sayird is told an Emitter (chapter 361), and
+Mizaistom and Saiyu (from the Election's episode 138 / chapter 321), Marione,
+Ging, Golem, Vincent, Bill, Musse, Tserriednich, Oito and Furykov stay "not yet
+known". Later chapters' types are filed in #2162.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
 and Yorknew City at their own gates (#924), those of Greed Island (#2094), those
-Chimera Ant first shows through chapter 222 (#2095), and those of the Election
-(#2096).
+Chimera Ant first shows through chapter 222 (#2095), those of the Election
+(#2096), and those Kakin first shows through chapter 370 (#2097), with the two
+the Election shows before Kakin names them.
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -334,9 +339,9 @@ fog band for every covered ability, so a band never says a covered ability's
 type; an ability's own page is its stage and its reached users.
 `hasPage(series, 'abilities')` follows `kinds.includes('ability')`, and Hunter x
 Hunter declares the kind for its Heavens Arena, Yorknew City (#924), Greed
-Island (#2094), Chimera Ant (#2095) and Election (#2096) abilities. The
-synthetic records in `src/test/abilities.ts` also exercise the ability pages and
-their user gates.
+Island (#2094), Chimera Ant (#2095), Election (#2096) and Kakin (#2097)
+abilities. The synthetic records in `src/test/abilities.ts` also exercise the
+ability pages and their user gates.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -1098,15 +1103,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 433                                                     |
+| Records                   | 443                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 49                                                      |
+| Nen abilities             | 59                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 433, one per record, plus 180 redrawings of 127 records |
+| Line drawings             | 443, one per record, plus 180 redrawings of 127 records |
 | Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1580                                                    |
+| Dated timelines           | 1597                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |

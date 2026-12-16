@@ -153,11 +153,7 @@
       "michael": "#2080",
       "chimera-ant-queen": "#2080"
     },
-    "arcFields": {
-      "kakin-arc:nen": "#2097",
-      "kakin-arc:ability": "#2097",
-      "kakin-arc:epithet": "#2100"
-    },
+    "arcFields": { "kakin-arc:epithet": "#2100" },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factions": "#2022",

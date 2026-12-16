@@ -674,6 +674,9 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       status: [
         { episode: 148, chapter: 343, source: 'chapter', value: 'alive' },
       ],
+      // After two hours of meditation he moves his aura at will in Theta's
+      // first lesson, chapter 366 (#2097).
+      nen: [{ ...at(366), value: 'unknown' }],
       relationships: [
         {
           episode: 148,
@@ -897,6 +900,10 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       status: [
         { episode: 148, chapter: 347, source: 'chapter', value: 'alive' },
       ],
+      // It conjures the guns of Muherr's men and the heavy gun on its own
+      // shoulder, chapter 347 (#2097). Ging calls it a symbiotic-type user,
+      // which is not a Nen type.
+      nen: [{ ...at(347), value: 'unknown' }],
       relationships: [
         {
           episode: 148,
@@ -1197,23 +1204,27 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    'marione': teamMember(
-      343,
-      {
-        it: 'Ging chiede chi sia il più forte della stanza e guarda lei, seduta in un angolo.',
-        en: 'Ging asks who is the strongest in the room and looks at her, sitting in a corner.',
-      },
-      [
+    'marione': {
+      ...teamMember(
+        343,
         {
-          character: 'ging-freecss',
-          type: { it: 'Nuovo arrivato', en: 'Newcomer' },
-          summary: {
-            it: 'Ging la indica come la più forte della squadra.',
-            en: 'Ging singles her out as the strongest in the team.',
-          },
+          it: 'Ging chiede chi sia il più forte della stanza e guarda lei, seduta in un angolo.',
+          en: 'Ging asks who is the strongest in the room and looks at her, sitting in a corner.',
         },
-      ],
-    ),
+        [
+          {
+            character: 'ging-freecss',
+            type: { it: 'Nuovo arrivato', en: 'Newcomer' },
+            summary: {
+              it: 'Ging la indica come la più forte della squadra.',
+              en: 'Ging singles her out as the strongest in the team.',
+            },
+          },
+        ],
+      ),
+      // She uses Ren as Ging challenges the room, chapter 343 (#2097).
+      nen: [{ ...at(343), value: 'unknown' }],
+    },
     'usamen': {
       ...USAMEN,
       relationships: [
