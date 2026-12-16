@@ -879,4 +879,30 @@ export const chimeraAntPhase2Chronicles = {
       },
     },
   ],
+  'chimera-ant-queen': [
+    // Chapters 212–213 and episode 91. Colt (214 / 92) is not yet named.
+    {
+      episode: 91,
+      chapter: 213,
+      value: {
+        title: { it: 'La nascita del re', en: 'The King’s birth' },
+        body: {
+          it: 'La regina entra in travaglio. Il re si apre la strada da solo, squarciandole il ventre e ferendola gravemente, poi la ignora e chiede da mangiare. Un comandante di divisione che corre da lei viene ucciso dalla sua coda. Quando un altro comandante supplica [[neferpitou|Neferpito]] di curarla, la guardia reale risponde che, ora che il re è nato, lei non serve più. Quel comandante va allora da [[morel-mackernasey|Morau]] e [[knov|Nobu]] con una bandiera bianca e chiede agli Hunter di salvarla.',
+          en: 'The Queen goes into labour. The King forces his way out, tearing open her womb and gravely wounding her, then ignores her and demands food. A Squadron Leader who runs to her side is killed by his tail. When another Squadron Leader begs [[neferpitou|Neferpitou]] to heal her, the Royal Guard answers that now that the King is born, she is no longer needed. That Squadron Leader then goes to [[morel-mackernasey|Morel]] and [[knov|Knov]] under a white flag and asks the Hunters to save her.',
+        },
+      },
+    },
+    // Chapter 215 and episode 92, where her status turns to deceased.
+    {
+      episode: 92,
+      chapter: 215,
+      value: {
+        title: { it: 'Il nome del re', en: 'The King’s name' },
+        body: {
+          it: 'Un’équipe di chirurghi chiamata dagli Hunter cerca di salvare la regina. [[colt|Coluto]] offre i propri organi, ma sono troppo diversi dai suoi. Parlando telepaticamente, la regina chiede del figlio, e Coluto le dice che è nato sano. Lei è contenta di aver compiuto il suo destino e sa che sta morendo. La sua ultima richiesta è che il figlio conosca il nome che ha scelto per lui: [[meruem|Meruem]], la luce che illumina ogni cosa. Muore pensando a lui.',
+          en: 'A team of surgeons called in by the Hunters tries to save the Queen. [[colt|Colt]] offers his own organs, but they are too different from hers. Speaking telepathically, the Queen asks about her son, and Colt tells her that he was born healthy. She is glad to have fulfilled her purpose and knows that she is dying. Her last request is that her son be told the name she chose for him: [[meruem|Meruem]], the light that illuminates all. She dies thinking of him.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>

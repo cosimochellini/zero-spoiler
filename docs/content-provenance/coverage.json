@@ -136,23 +136,6 @@
     "features": { "nen": "ruling:#921" }
   },
   "hunter-x-hunter": {
-    "chronicle": {
-      "salkov": "#2080",
-      "bharate": "#2080",
-      "rice": "#2080",
-      "javietti": "#2080",
-      "odessa": "#2080",
-      "gadeau": "#2080",
-      "macne": "#2080",
-      "scairt": "#2080",
-      "umanma": "#2080",
-      "nukuocon": "#2080",
-      "cavic": "#2080",
-      "connelly": "#2080",
-      "noko": "#2080",
-      "michael": "#2080",
-      "chimera-ant-queen": "#2080"
-    },
     "arcFields": {
       "election-arc:nen": "#2096",
       "election-arc:ability": "#2096",

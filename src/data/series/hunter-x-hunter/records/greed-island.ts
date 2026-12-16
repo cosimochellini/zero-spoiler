@@ -632,8 +632,8 @@ export const greedIsland: HunterSaga = {
         },
       ],
     },
-    // No chronicle yet: stories go through the chronicle verification log.
     'michael': {
+      chronicle: greedIslandChronicles.michael,
       role: {
         it: 'Guida per la sede dell’esame',
         en: 'Guide to the exam site',

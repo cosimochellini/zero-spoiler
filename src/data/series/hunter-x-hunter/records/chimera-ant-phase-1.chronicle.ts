@@ -642,4 +642,18 @@ export const chimeraAntPhase1Chronicles = {
       },
     },
   ],
+  'chimera-ant-queen': [
+    // Chapters 186–187 and episodes 76–77.
+    {
+      episode: 77,
+      chapter: 187,
+      value: {
+        title: { it: 'Una nuova preda', en: 'New prey' },
+        body: {
+          it: 'Ferita, la regina si rifugia in una grotta e mangia pesci, poi un pipistrello, ma per riprendersi e dare alla luce il re le servono prede più grandi. Presto file di sue uova pendono dal soffitto della grotta, e ai soldati che ne nascono ordina di portarle altro cibo. Uno di loro cattura due bambini nel bosco e glieli porta. Lei li mangia, soddisfatta di questo nuovo cibo, e ne vuole ancora.',
+          en: 'Injured, the Queen shelters in a cave and eats fish, then a bat, but she needs bigger prey to recover and give birth to the King. Soon rows of her eggs hang from the cave’s ceiling, and she orders the soldiers that hatch from them to bring her more food. One of them captures two children in the woods and brings them to her. She eats them, pleased with this new food, and wants more.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>
