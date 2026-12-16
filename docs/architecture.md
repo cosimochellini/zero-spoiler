@@ -1087,10 +1087,10 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
-| Chronicle stories         | 855, for 206 characters                                 |
-| Dated timelines           | 2775                                                    |
+| Chronicle stories         | 918, for 227 characters                                 |
+| Dated timelines           | 2796                                                    |
 | Affiliation steps         | 831                                                     |
-| Status steps              | 810                                                     |
+| Status steps              | 812                                                     |
 | Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |
 
@@ -1104,9 +1104,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 451, one per record, plus 176 redrawings of 125 records |
+| Line drawings             | 451, one per record, plus 180 redrawings of 127 records |
 | Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1591                                                    |
+| Dated timelines           | 1593                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |
