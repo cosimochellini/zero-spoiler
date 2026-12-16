@@ -35,7 +35,7 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Kuro va al tappeto', en: 'Kuro goes down' },
         body: {
-          it: 'Sul pendio sopra la costa nord, [[kuro|Kuro]], il maggiordomo che voleva il patrimonio di [[kaya|Kaya]], affronta Rufy con i suoi artigli, muovendosi troppo in fretta per essere visto e colpendo anche la propria ciurma quando gli sta tra i piedi. Rufy si prende una sciabolata sul petto, ma afferra Kuro e lo stringe con braccia e gambe così che non possa muoversi. Poi tira indietro la testa e la sbatte contro quella di Kuro. Kuro va al tappeto. Rufy lo rilancia ai Pirati del Gatto Nero, che portano via il loro capitano dal villaggio.',
+          it: 'Sul pendio sopra la costa nord, [[kuro|Kuro]], il maggiordomo che voleva il patrimonio di [[kaya|Kaya]], affronta Rufy con i suoi artigli, muovendosi troppo in fretta per essere visto e colpendo anche la propria ciurma quando gli sta tra i piedi. Rufy si prende un’artigliata sul petto, ma afferra Kuro e lo stringe con braccia e gambe così che non possa muoversi. Poi tira indietro la testa e la sbatte contro quella di Kuro. Kuro va al tappeto. Rufy lo rilancia ai Pirati del Gatto Nero, che portano via il loro capitano dal villaggio.',
           en: 'On the slope above the north coast, [[kuro|Kuro]], the butler who wanted [[kaya|Kaya]]’s fortune, fights Luffy with his Cat Claws, moving too fast to be seen and cutting through his own crew when they are in the way. Luffy takes a slash across the chest, but he grabs Kuro and wraps his arms and legs around him so that he cannot move. Then he pulls his head back and smashes it into Kuro’s. Kuro goes down. Luffy throws him back to the Black Cat Pirates, and they carry their captain away from the village.',
         },
       },
@@ -49,8 +49,8 @@ export const eastBlueChronicles = {
           en: 'Krieg’s armour breaks',
         },
         body: {
-          it: '[[gin|Gin]] rilancia a Rufy la maschera antigas che lui gli ha dato e respira lui stesso il gas velenoso di [[don-krieg|Don Creek]]. Furioso perché Creek ha gasato un suo uomo, Rufy carica sotto una pioggia di punte e sfonda con un pugno il mantello chiodato di Creek. Spezza la lama della sua lancia esplosiva, risale un albero tra le esplosioni e frantuma la sua armatura d’acciaio con un Gomu Gomu no Bazooka. Creek lo avvolge in una rete di ferro per annegarlo. Rufy libera le gambe, gli stringe la testa con i piedi e lo schianta sul ponte del Baratie. Creek non si rialza, e [[sanji|Sanji]] tira fuori Rufy dal mare.',
-          en: '[[gin|Gin]] throws back the gas mask Luffy gave him and breathes in [[don-krieg|Don Krieg]]’s poison gas himself. Angry that Krieg would gas his own man, Luffy charges through a hail of spikes and punches straight through Krieg’s spiked cloak. He shatters the blade of Krieg’s exploding spear, runs up a mast through the blasts, and breaks Krieg’s steel armour with a Gomu Gomu no Bazooka. Krieg wraps him in an iron net to drown him. Luffy frees his legs, grips Krieg’s head with his feet and slams him into the deck of the Baratie. Krieg stays down, and [[sanji|Sanji]] pulls Luffy out of the sea.',
+          it: '[[gin|Gin]] rilancia a Rufy la maschera antigas che lui gli ha dato e respira lui stesso il gas velenoso di [[don-krieg|Don Creek]]. Furioso perché Creek ha gasato un suo uomo, Rufy carica sotto una pioggia di punte e sfonda con un pugno il mantello chiodato di Creek. Spezza la lama della sua lancia esplosiva, risale un albero tra le esplosioni e frantuma la sua armatura d’acciaio con un Gomu Gomu no Bazooka. Creek lo avvolge in una rete di ferro per annegarlo. Rufy libera le gambe, gli stringe la testa con i piedi e lo schianta sul ponte del Baratie. Creek perde i sensi, e [[sanji|Sanji]] tira fuori Rufy dal mare.',
+          en: '[[gin|Gin]] throws back the gas mask Luffy gave him and breathes in [[don-krieg|Don Krieg]]’s poison gas himself. Angry that Krieg would gas his own man, Luffy charges through a hail of spikes and punches straight through Krieg’s spiked cloak. He shatters the blade of Krieg’s exploding spear, runs up a mast through the blasts, and breaks Krieg’s steel armour with a Gomu Gomu no Bazooka. Krieg wraps him in an iron net to drown him. Luffy frees his legs, grips Krieg’s head with his feet and slams him into the deck of the Baratie. Krieg is knocked out, and [[sanji|Sanji]] pulls Luffy out of the sea.',
         },
       },
     },
@@ -108,8 +108,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Rufy contro Zoro', en: 'Luffy against Zoro' },
         body: {
-          it: 'Rufy si sveglia nella notte e trova gli abitanti che [[roronoa-zoro|Zoro]] ha messo al tappeto. Si convince che Zoro abbia aggredito le persone che li hanno sfamati, e non lo lascia spiegare: si scaglia contro il suo spadaccino con tutte le sue forze. Zoro, che sta cercando di tenere due agenti della Baroque Works lontani dalla ragazza a cui danno la caccia, deve invece schivare i pugni del suo capitano. I due agenti finiscono in mezzo allo scontro. Quando provano ancora a intromettersi, Rufy e Zoro li scaraventano via insieme, e tornano a battersi tra loro.',
-          en: 'Luffy wakes in the night and finds the townspeople [[roronoa-zoro|Zoro]] has cut down. He decides that Zoro attacked the people who fed them, and he will not let him explain: he goes at his own swordsman with everything he has. Zoro, who is trying to keep two Baroque Works agents away from the girl they are hunting, has to dodge his captain’s punches instead. The two agents end up in the middle of the fight. When they try once more to interfere, Luffy and Zoro send them flying together, and turn back to each other.',
+          it: 'Rufy si sveglia nella notte e trova gli abitanti che [[roronoa-zoro|Zoro]] ha messo al tappeto. Si convince che Zoro abbia aggredito le persone che li hanno sfamati, e non lo lascia spiegare: si scaglia contro il suo spadaccino con tutte le sue forze. Zoro, che sta cercando di tenere due agenti della Baroque Works lontani dalla ragazza a cui danno la caccia, deve invece schivare i pugni del suo capitano. I due agenti finiscono in mezzo allo scontro. Quando provano ancora a intromettersi, Rufy e Zoro li scaraventano via insieme.',
+          en: 'Luffy wakes in the night and finds the townspeople [[roronoa-zoro|Zoro]] has cut down. He decides that Zoro attacked the people who fed them, and he will not let him explain: he goes at his own swordsman with everything he has. Zoro, who is trying to keep two Baroque Works agents away from the girl they are hunting, has to dodge his captain’s punches instead. The two agents end up in the middle of the fight. When they try once more to interfere, Luffy and Zoro send them flying together.',
         },
       },
     },
@@ -125,6 +125,17 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 83,
+      chapter: 138,
+      value: {
+        title: { it: 'Su per la parete', en: 'Up the cliff' },
+        body: {
+          it: 'Con [[nami|Nami]] malata e [[sanji|Sanji]] ferito sulla schiena, Rufy si dirige verso il castello dove vive [[kureha|Kureha]], l’unico medico dell’isola. Lungo la strada [[wapol|Wapol]] e due dei suoi uomini lo attaccano, e Rufy non può reagire senza mettere in pericolo i due che porta. Un branco di lapahn, per ripagarlo di averne salvato uno poco prima, trattiene Wapol. Ai piedi della montagna la parete è quasi verticale. Rufy la scala lo stesso, e dopo ore di arrampicata arriva in cima. Lì crolla, e mentre sta per cadere giù dal bordo, [[tony-tony-chopper|Chopper]] lo afferra.',
+          en: 'With [[nami|Nami]] sick and [[sanji|Sanji]] injured on his back, Luffy heads for the castle where [[kureha|Kureha]], the island’s only doctor, lives. [[wapol|Wapol]] and two of his men attack him on the way, and Luffy cannot fight back without putting the two he carries at risk. A herd of lapahns, repaying him for saving one of them earlier, holds Wapol back. At the foot of the mountain the cliff is almost vertical. Luffy climbs it anyway, and after hours of climbing he reaches the top. There he collapses, and as he is about to fall back over the edge, [[tony-tony-chopper|Chopper]] catches him.',
+        },
+      },
+    },
+    {
       episode: 89,
       chapter: 151,
       value: {
@@ -133,7 +144,7 @@ export const eastBlueChronicles = {
           en: 'A flag Wapol may not touch',
         },
         body: {
-          it: 'Dentro il castello [[wapol|Wapol]] se la prende con [[nami|Nami]], e Rufy lo ferma. Wapol corre all’armeria per mangiarne le armi, ma Nami gli ha già rubato la chiave, e il grande cannone sul tetto è pieno soltanto di uccelli. Messo alle strette, avverte Rufy che colpire un re è un crimine contro il Governo Mondiale. A Rufy non importa. Wapol gli spara un cannone dalla propria bocca, e Rufy esce dal fumo illeso. Poi Wapol allunga la mano verso la bandiera di [[hiluluk|Hirurukù]] sul castello. Rufy gli dice che non ha il diritto di toccarla e lo spedisce lontano con un Gomu Gomu no Bazooka.',
+          it: 'Dentro il castello [[wapol|Wapol]] se la prende con [[nami|Nami]], e Rufy lo ferma. Wapol corre all’armeria per mangiarne le armi, ma Nami gli ha già rubato la chiave, e il grande cannone sul tetto è pieno soltanto di uccelli. Messo alle strette, avverte Rufy che colpire un re è un crimine contro il Governo Mondiale. A Rufy non importa. Wapol gli spara una cannonata dalla bocca, e Rufy esce dal fumo illeso. Poi Wapol allunga la mano verso la bandiera di [[hiluluk|Hirurukù]] sul castello. Rufy gli dice che non ha il diritto di toccarla e lo spedisce lontano con un Gomu Gomu no Bazooka.',
           en: 'Inside the castle [[wapol|Wapol]] goes after [[nami|Nami]], and Luffy stops him. Wapol runs for the armoury to eat its weapons, but Nami has already stolen the key, and the great cannon on the roof holds nothing but birds. Cornered, he warns Luffy that striking a king is a crime against the World Government. Luffy does not care. Wapol fires a cannon from his own mouth, and Luffy comes out of the smoke unhurt. Then Wapol reaches for [[hiluluk|Hiluluk]]’s flag on the castle. Luffy tells him he has no right to touch it and sends him flying with a Gomu Gomu no Bazooka.',
         },
       },
@@ -523,8 +534,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Un miliardo e mezzo', en: 'One and a half billion' },
         body: {
-          it: 'Il giornale arriva sulla Thousand Sunny con i nuovi manifesti delle taglie. Rufy legge il suo e ci resta malissimo: conta centocinquanta milioni di berry, meno di prima. [[brook|Brook]] guarda di nuovo e conta bene gli zeri. È un miliardo e cinquecento milioni. Il giornale chiama Rufy il quinto Imperatore. In giro per il mondo gli Imperatori leggono la stessa notizia. [[kaido|Kaido]] è furioso, [[charlotte-linlin|Big Mom]] dice di non essere mai stata sconfitta, e [[shanks|Shanks]] sorride e dice che forse si rivedranno presto.',
-          en: 'The newspaper reaches the Thousand Sunny with the new bounty posters. Luffy reads his own and is crushed: he counts one hundred and fifty million berries, less than before. [[brook|Brook]] looks again and counts the zeros properly. It is one billion five hundred million. The paper calls Luffy a fifth Emperor of the Sea. Around the world the Emperors read the same news. [[kaido|Kaido]] is angry, [[charlotte-linlin|Big Mom]] says she was never beaten, and [[shanks|Shanks]] smiles and says they may meet again soon.',
+          it: 'Il giornale esce con i nuovi manifesti delle taglie e chiama Rufy il quinto Imperatore. In giro per il mondo gli Imperatori leggono la notizia. [[kaido|Kaido]] è furioso, [[charlotte-linlin|Big Mom]] dice di non essere mai stata sconfitta, e [[shanks|Shanks]] sorride e dice che forse si rivedranno presto. Sulla Thousand Sunny, Rufy legge il suo manifesto e ci resta malissimo: conta centocinquanta milioni di berry, meno di prima. [[brook|Brook]] guarda di nuovo e conta bene gli zeri. È un miliardo e cinquecento milioni.',
+          en: 'The newspaper comes out with the new bounty posters and calls Luffy a fifth Emperor of the Sea. Around the world the Emperors read the news. [[kaido|Kaido]] is angry, [[charlotte-linlin|Big Mom]] says she was never beaten, and [[shanks|Shanks]] smiles and says they may meet again soon. On the Thousand Sunny, Luffy reads his own poster and is crushed: he counts one hundred and fifty million berries, less than before. [[brook|Brook]] looks again and counts the zeros properly. It is one billion five hundred million.',
         },
       },
     },
@@ -1696,7 +1707,7 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Altri due giorni', en: 'Two more days' },
         body: {
-          it: 'Nami si sveglia nel castello in cima alla montagna più alta di Drum. [[kureha|Kureha]] le dice che la febbre è scesa, che fra due giorni la malattia l’avrebbe uccisa e che deve restare altri tre giorni per rimettersi. A occuparsi di lei c’è [[tony-tony-chopper|Chopper]], una renna che parla e scappa da tutti. Quando lui torna nella sua stanza, Nami gli chiede di unirsi alla ciurma come medico. Lui rifiuta. Kureha le dice che non sarà facile convincerlo, e le spiega perché.',
+          it: 'Nami si sveglia nel castello in cima alla montagna più alta di Drum. [[kureha|Kureha]] le dice che la febbre è scesa, che altri due giorni e la malattia l’avrebbe uccisa e che deve restare altri tre giorni per rimettersi. A occuparsi di lei c’è [[tony-tony-chopper|Chopper]], una renna che parla e scappa da tutti. Quando lui torna nella sua stanza, Nami gli chiede di unirsi alla ciurma come medico. Lui rifiuta. Kureha le dice che non sarà facile convincerlo, e le spiega perché.',
           en: 'Nami wakes up in the castle on top of the Drum Rockies. [[kureha|Kureha]] tells her that the fever has come down, that in two more days the illness would have killed her, and that she has to stay three more days to recover. Looking after her is [[tony-tony-chopper|Chopper]], a reindeer who talks and runs away from everyone. When he comes back to her room, Nami asks him to join the crew as its doctor. He refuses. Kureha tells her he will not be easy to win over, and tells her why.',
         },
       },
@@ -1932,8 +1943,8 @@ export const eastBlueChronicles = {
           en: 'The newspaper from Rebecca',
         },
         body: {
-          it: 'Mentre scorta le navi di Dressrosa e di Prodence verso la Reverie, il capitano Kobi devia un siluro lanciato da un sottomarino pirata, e [[helmeppo|Hermeppo]] mette fuori combattimento i pirati. I reali lo ringraziano, e lui insiste di non aver fatto niente di speciale. Poi vede la faccia di [[monkey-d-luffy|Rufy]] sul giornale che [[rebecca|Rebecca]] tiene in mano. Lei glielo passa, e lui si commuove leggendo quello che Rufy ha fatto. Quando Rebecca gli chiede se è un ammiratore di Rufy, Kobi prova a negarlo, e lei capisce subito come stanno le cose.',
-          en: 'Escorting the ships of Dressrosa and Prodence to the Reverie, Captain Koby turns aside a torpedo fired from a pirate submarine, while [[helmeppo|Helmeppo]] puts the pirates out of action. The royals thank him, and he insists he did nothing special. Then he sees [[monkey-d-luffy|Luffy]]’s face on the newspaper [[rebecca|Rebecca]] is holding. She hands it to him, and he is moved as he reads what Luffy has done. When Rebecca asks if he is a fan of Luffy’s, Koby tries to deny it, and she sees straight through him.',
+          it: 'Mentre scorta le navi di Dressrosa e di Prodence verso la Reverie, Kobi devia un siluro lanciato da un sottomarino pirata, e [[helmeppo|Hermeppo]] mette fuori combattimento i pirati. I reali lo ringraziano, e lui insiste di non aver fatto niente di speciale. Poi vede la faccia di [[monkey-d-luffy|Rufy]] sul giornale che [[rebecca|Rebecca]] tiene in mano. Lei glielo passa, e lui si commuove leggendo quello che Rufy ha fatto. Quando Rebecca gli chiede se è un ammiratore di Rufy, Kobi prova a negarlo, e lei capisce subito come stanno le cose.',
+          en: 'Escorting the ships of Dressrosa and Prodence to the Reverie, Koby turns aside a torpedo fired from a pirate submarine, while [[helmeppo|Helmeppo]] puts the pirates out of action. The royals thank him, and he insists he did nothing special. Then he sees [[monkey-d-luffy|Luffy]]’s face on the newspaper [[rebecca|Rebecca]] is holding. She hands it to him, and he is moved as he reads what Luffy has done. When Rebecca asks if he is a fan of Luffy’s, Koby tries to deny it, and she sees straight through him.',
         },
       },
     },

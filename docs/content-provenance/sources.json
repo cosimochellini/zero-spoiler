@@ -1332,6 +1332,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2066567",
       "contentSha256": "245d8bcaceb74a62a6141a18e037cbb7200c809cb1eefe1c188afc08eee4db87"
     },
+    "en-Chapter_110.json": {
+      "locale": "en",
+      "title": "Chapter 110",
+      "revision": 2020719,
+      "revisionDate": "2024-08-23T17:28:33Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_110",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2020719",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2020719",
+      "contentSha256": "58970d9493bb96ede5755341ec4d3f3798b71e84ca99bbda93a32508a98f9d6b"
+    },
     "en-Chapter_1101-2031353.json": {
       "locale": "en",
       "title": "Chapter 1101",
@@ -2092,6 +2102,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2111519",
       "contentSha256": "e4dc1ebe113badaa8c8d2b4ec2a296024e565eb376e30daee2bb6db0b34449d6"
     },
+    "en-Chapter_138.json": {
+      "locale": "en",
+      "title": "Chapter 138",
+      "revision": 1946881,
+      "revisionDate": "2023-07-30T14:05:54Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_138",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1946881",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1946881",
+      "contentSha256": "e631f5926be5e798f29d27adf693a2b613fb8897abfcf29436e0f0a41b0181e6"
+    },
     "en-Chapter_139.json": {
       "locale": "en",
       "title": "Chapter 139",
@@ -2341,6 +2361,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2069824",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2069824",
       "contentSha256": "42a7d06d2a0be6cadc13cd1eb2d6b23869a691bd7c2befb88dda5568864cf547"
+    },
+    "en-Chapter_180.json": {
+      "locale": "en",
+      "title": "Chapter 180",
+      "revision": 2119149,
+      "revisionDate": "2026-05-30T19:00:50Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_180",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2119149",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2119149",
+      "contentSha256": "528c4a72f5d7241028031d9099af4051924c9ce35814fc466112d88315327f71"
     },
     "en-Chapter_183-814.json": {
       "locale": "en",

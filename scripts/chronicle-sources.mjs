@@ -20,7 +20,7 @@ export const CHRONICLE_SOURCES = {
     },
     29: {
       source: 'https://onepiece.fandom.com/wiki/Episode_29',
-      note: 'Luffy’s History page: Gin throws the mask back (chapter 62, ep=27, ep2=28), Luffy punches through the spiked cloak (chapter 63, ep=28), breaks the spear (chapter 64, ep=28), breaks the armour with Bazooka (chapter 65, ep=29), escapes the net and wins with Ozuchi, then falls into the sea and Sanji rescues him (chapter 66, ep=29). Episode 29’s summary: Luffy defeats Krieg, destroying his armour. https://onepiece.fandom.com/wiki/Chapter_66',
+      note: 'Luffy’s History page: Gin throws the mask back (chapter 62, ep=27, ep2=28), Luffy punches through the spiked cloak (chapter 63, ep=28), breaks the spear (chapter 64, ep=28), breaks the armour with Bazooka (chapter 65, ep=29), escapes the net and wins with Ozuchi (Krieg gets up once more and Gin knocks him out, so the story says only that he is knocked out), then falls into the sea and Sanji rescues him (chapter 66, ep=29). Episode 29’s summary: Luffy defeats Krieg, destroying his armour. https://onepiece.fandom.com/wiki/Chapter_66',
     },
     43: {
       source: 'https://onepiece.fandom.com/wiki/Episode_43',
@@ -45,6 +45,10 @@ export const CHRONICLE_SOURCES = {
     73: {
       source: 'https://onepiece.fandom.com/wiki/Episode_73',
       note: 'Episode 73 shows the blow and the wax trap. Chapter 119 ends at the slip; Chapter 120 shows Brogy land the blow and get caught in the wax. https://onepiece.fandom.com/wiki/Chapter_120',
+    },
+    83: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_83',
+      note: 'Episode 83 and chapter 138: Wapol and two followers attack Luffy, who cannot fight back while carrying Nami and Sanji, the lapahns he helped earlier hold them back, the almost vertical cliff, the climb (three hours in the chapter, an immense struggle in the episode, so the story says hours), the collapse at the top and the rescue, by Chopper in the episode and by a figure the chapter notes name as Chopper. Chess and Kuromarimo open at chapter 147, so they stay unnamed. https://onepiece.fandom.com/wiki/Chapter_138',
     },
     89: {
       source: 'https://onepiece.fandom.com/wiki/Episode_89',
@@ -1432,7 +1436,7 @@ export const CHRONICLE_SOURCES = {
     },
     80: {
       source: 'https://onepiece.fandom.com/wiki/Episode_80',
-      note: 'Episode 79 ends on Vivi being shot; episode 80 has her stop Luffy, tell him not everything is settled by fighting, and the villagers’ leader let the crew in. Chapter 132 (“See?”) holds all of it: the shot at Sanji, Vivi wounded, Luffy stopped, the bow and the plea for help, the chief letting them in. Dalton opens at chapter 135, after this chapter, so he stays “their leader”. https://onepiece.fandom.com/wiki/Chapter_132',
+      note: 'Episode 79 ends on Vivi being shot; episode 80 has her stop Luffy, tell him not everything is settled by fighting, and the villagers’ leader let the crew in. Chapter 132 (“See?”) holds all of it: the shot at Sanji, Vivi wounded, Luffy stopped, the plea for help (the bow is the chapter’s alone, so the title says only that they ask), the chief letting them in. Dalton opens at chapter 135, after this chapter, so he stays “their leader”. https://onepiece.fandom.com/wiki/Chapter_132',
     },
     104: {
       source: 'https://onepiece.fandom.com/wiki/Episode_104',
@@ -1508,7 +1512,7 @@ export const CHRONICLE_SOURCES = {
     },
     879: {
       source: 'https://onepiece.fandom.com/wiki/Episode_879',
-      note: 'Episode 879 and chapter 903: escorting the Dressrosa and Prodence ships, Koby deflects the submarine’s torpedo, Helmeppo has taken out the pirates, the royals thank a humble Koby, Rebecca hands him the paper with Luffy on it, and she sees through his denial. The flashback to Alvida’s ship in the episode is left out. https://onepiece.fandom.com/wiki/Chapter_903',
+      note: 'Episode 879 and chapter 903: Koby is not given his rank, which opens at episode 880. Escorting the Dressrosa and Prodence ships, Koby deflects the submarine’s torpedo, Helmeppo has taken out the pirates, the royals thank a humble Koby, Rebecca hands him the paper with Luffy on it, and she sees through his denial. The flashback to Alvida’s ship in the episode is left out. https://onepiece.fandom.com/wiki/Chapter_903',
     },
     1122: {
       source: 'https://onepiece.fandom.com/wiki/Koby',
@@ -3818,15 +3822,27 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_62',
       note: 'Threshold entry. Episode 62 adapts chapters 102 and 103: the whale swallows the Going Merry, Crocus introduces himself as keeper of the Twin Cape lighthouse, sedates Laboon with the syringe, blocks the two hunters’ shots with his body while Luffy knocks them out, and ends on the fifty-year wait. Chapter 103 holds the same events (Crocus page, Reverse Mountain Arc: “Crocus used his own body to block their shots”). The story declares chapter 105, Crocus’s own, since no entry may open before its record. Mr. 9 opens at chapter 107, so the two hunters stay unnamed. https://onepiece.fandom.com/wiki/Chapter_103',
     },
+    400: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_400',
+      note: 'Episode 400 and chapter 506: at Shakky’s bar Rayleigh reveals he was Roger’s first mate, Roger’s incurable illness four years before his death, Crocus asked at the entrance of the Grand Line to keep it in check, three years aboard until the Grand Line was conquered, and Crocus joining to find the Rumbar Pirates, Brook’s crew (Crocus page, chap=506, ep=400). Shakky is not named. Brook’s tears are the episode’s alone, so they are left out. https://onepiece.fandom.com/wiki/Chapter_506',
+    },
   },
   'igaram': {
     64: {
       source: 'https://onepiece.fandom.com/wiki/Episode_64',
       note: 'Threshold entry. Episode 64: the welcome as Igarappoi, the drinking contest Nami and Zoro win, Usopp’s stories, Sanji with the women, Luffy eating, then Igaram ordering the crew taken alive to avoid the 30% cut, and Zoro on the rooftop. Chapters 106 and 107 hold the same (Igaram page: debut as Igarappoi, chap=106 ep=64; Mr. 8 and Miss Monday introduced, chap=107 ep=64), and Zoro names Baroque Works in chapter 107. The events end in chapter 107; the story declares Igaram’s own chapter, 114, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_107',
     },
+    66: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_66',
+      note: 'Igaram page, Whisky Peak Arc: cut down by Zoro (chap=109, ep=65); gets up, Mr. 5 and Miss Valentine arrive for the spies, Igaram attacks and tells Vivi to run, Mr. 5 defeats him with an explosion (chap=110, ep=65); begs Zoro to protect Vivi with a reward from the kingdom, and Nami asks for a billion (chap=110, ep=66). Episode 66 opens on the explosion and holds the plea and the price. The events end in chapter 110; the story declares Igaram’s own chapter, 114, since no entry may open before its record. Vivi opens at episode 67, so she stays “the princess”. https://onepiece.fandom.com/wiki/Chapter_110',
+    },
     67: {
       source: 'https://onepiece.fandom.com/wiki/Episode_67',
       note: 'Episode 67 and chapter 113, pages 13–17 (Igaram page, ep=67): Igaram returns dressed as Vivi with three dummies, explains the decoy plan with the Eternal Pose while Vivi follows the Log Pose with the crew, Luffy agrees, and the ship explodes after he sets sail; Luffy then hurries the crew to the Going Merry (episode 67; chapter 114 has them leave in a hurry). The events end in chapter 113; the story declares Igaram’s own chapter, 114, since no entry may open before its record. Who blew it up is said only by Miss All Sunday, who opens later, so the story does not say. https://onepiece.fandom.com/wiki/Chapter_113',
+    },
+    111: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_111',
+      note: 'Igaram page, Arabasta Arc: he survived the incident at Whisky Peak and hurried back to stop the civil war (chap=180, page=8, ep=111). Chapter 180 has the rebels riding towards Alubarna and the crew crossing the Sandora to reach it; episode 111 shows Igaram still alive while the crew races for Alubarna. Where he is seen (Nanohana in the chapter) is left out. https://onepiece.fandom.com/wiki/Chapter_180',
     },
   },
 }

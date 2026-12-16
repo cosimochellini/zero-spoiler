@@ -617,8 +617,8 @@ export const alabastaChronicles = {
       chapter: 132,
       value: {
         title: {
-          it: 'Un inchino invece di una battaglia',
-          en: 'A bow instead of a fight',
+          it: 'Chiedere invece di combattere',
+          en: 'Asking instead of fighting',
         },
         body: {
           it: 'Sull’Isola di Drum, dove la ciurma spera di trovare un medico per [[nami|Nami]], gli abitanti armati intimano ai pirati di andarsene, e uno di loro spara a [[sanji|Sanji]]. Bibi impedisce a Sanji di reagire e viene colpita lei. [[monkey-d-luffy|Rufy]] è pronto ad attaccarli tutti, ma Bibi lo trattiene e gli dice che non tutto si risolve combattendo. Lei e Rufy chiedono invece aiuto agli abitanti. Il loro capo li lascia sbarcare.',
@@ -829,6 +829,20 @@ export const alabastaChronicles = {
         },
       },
     },
+    {
+      episode: 400,
+      chapter: 506,
+      value: {
+        title: {
+          it: 'Il medico della ciurma di Roger',
+          en: 'The doctor of Roger’s crew',
+        },
+        body: {
+          it: 'Tornati al bar sull’Arcipelago Sabaody, [[silvers-rayleigh|Rayleigh]] racconta alla ciurma gli anni in cui navigava come vicecapitano di [[gold-roger|Gold Roger]]. Quattro anni prima di morire, Roger si è ammalato di un male che nessuno sapeva curare, e la sua ciurma ha chiesto a Crocus, all’ingresso della Rotta Maggiore, di unirsi a loro. Crocus ha tenuto a bada la malattia come medico di bordo per tre anni, finché non hanno attraversato tutta la Rotta Maggiore. Si era unito a loro, dice Rayleigh, per cercare un’altra ciurma: quella di [[brook|Brook]], che aveva lasciato [[laboon|Lovon]] al capo.',
+          en: 'Back at the bar on the Sabaody Archipelago, [[silvers-rayleigh|Rayleigh]] tells the crew about the years he sailed as [[gold-roger|Gold Roger]]’s first mate. Four years before his death, Roger fell ill with a disease no one could cure, and his crew asked Crocus, at the entrance to the Grand Line, to come with them. Crocus kept the illness in check as their ship’s doctor for three years, until they had crossed the whole Grand Line. He joined them, Rayleigh says, to look for another crew: [[brook|Brook]]’s, the one that left [[laboon|Laboon]] at the cape.',
+        },
+      },
+    },
   ],
   'igaram': [
     {
@@ -843,13 +857,35 @@ export const alabastaChronicles = {
       },
     },
     {
+      episode: 66,
+      chapter: 114,
+      value: {
+        title: { it: 'Una richiesta al nemico', en: 'A request to the enemy' },
+        body: {
+          it: 'Messo al tappeto da [[roronoa-zoro|Zoro]], Igaram si rimette in piedi e si trova alle spalle due agenti ufficiali della Baroque Works, [[mr-5|Mr. Five]] e [[miss-valentine|Miss Valentine]]. Sono venuti a uccidere le spie che un regno ha infiltrato nell’organizzazione: Igaram e la principessa che serve. Igaram attacca Mr. Five e le grida di scappare, e Mr. Five lo abbatte con un’esplosione. Ferito gravemente, afferra la gamba di Zoro e lo supplica di proteggere la principessa al posto suo, promettendo che il suo regno lo ricompenserà. Da un tetto, [[nami|Nami]] fa il suo prezzo: un miliardo di berry.',
+          en: 'Cut down by [[roronoa-zoro|Zoro]], Igaram gets back on his feet and finds two officer agents of Baroque Works behind him, [[mr-5|Mr. 5]] and [[miss-valentine|Miss Valentine]]. They have come to kill the spies a kingdom slipped into the organisation: Igaram and the princess he serves. Igaram attacks Mr. 5 and shouts to her to run, and Mr. 5 brings him down with an explosion. Badly hurt, he grabs Zoro’s leg and begs him to protect the princess in his place, promising that her kingdom will reward him. From a rooftop, [[nami|Nami]] names her price: a billion berries.',
+        },
+      },
+    },
+    {
       episode: 67,
       chapter: 114,
       value: {
         title: { it: 'La nave esca', en: 'The decoy ship' },
         body: {
-          it: 'Igaram torna dalla ciurma vestito da [[nefertari-vivi|Bibi]], con tre manichini vestiti da Cappelli di Paglia. Ora che il segreto della principessa è venuto fuori, la Baroque Works le manderà dietro i suoi sicari. Il suo piano è puntare dritto su Alabasta con il suo Eternal Pose e attirare gli inseguitori su di sé, mentre lei viaggia con i pirati di isola in isola seguendo il Log Pose. [[monkey-d-luffy|Rufy]] accetta di riportarla a casa. Igaram la saluta al porto e salpa. Pochi istanti dopo la sua nave esplode in una palla di fuoco, e Rufy corre a radunare la ciurma sulla Going Merry.',
+          it: 'Igaram torna dalla ciurma vestito da [[nefertari-vivi|Bibi]], con tre manichini vestiti da Cappelli di Paglia. Ora che il segreto della principessa è venuto fuori, la Baroque Works le manderà dietro i suoi sicari. Il suo piano è puntare dritto su Alabasta con l’Eternal Pose della principessa e attirare gli inseguitori su di sé, mentre lei viaggia con i pirati di isola in isola seguendo il Log Pose. [[monkey-d-luffy|Rufy]] accetta di riportarla a casa. Igaram la saluta al porto e salpa. Pochi istanti dopo la sua nave esplode in una palla di fuoco, e Rufy corre a radunare la ciurma sulla Going Merry.',
           en: 'Igaram comes back to the crew dressed as [[nefertari-vivi|Vivi]], carrying three dummies dressed as the Straw Hats. Now that the princess’s secret is out, Baroque Works will send assassins after her. His plan is to sail straight for Alabasta with her Eternal Pose and draw the pursuers onto himself, while she travels with the pirates from island to island along the Log Pose. [[monkey-d-luffy|Luffy]] agrees to take her home. Igaram says goodbye at the harbour and sets sail. Moments later his ship blows up in a ball of fire, and Luffy runs to get the crew aboard the Going Merry.',
+        },
+      },
+    },
+    {
+      episode: 111,
+      chapter: 180,
+      value: {
+        title: { it: 'Ancora vivo', en: 'Still alive' },
+        body: {
+          it: 'L’esplosione che ha distrutto la nave di Igaram mentre lasciava Whisky Peak non lo ha ucciso. È riuscito a tornare ad Alabasta. Mentre i ribelli marciano verso la capitale, e la ciurma corre per portarci [[nefertari-vivi|Bibi]] in tempo per fermarli, Igaram sa di dover fare in fretta anche lui, se vuole fermare la guerra civile prima che sia troppo tardi.',
+          en: 'The explosion that blew up Igaram’s ship as he sailed from Whisky Peak did not kill him. He has made it back to Alabasta. While the rebels ride towards the capital, and the crew races to bring [[nefertari-vivi|Vivi]] there in time to stop them, Igaram knows he has to hurry too, if the civil war is to be stopped before it is too late.',
         },
       },
     },
