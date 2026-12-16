@@ -3397,8 +3397,8 @@ export const season1: ThronesSaga = {
           chapter: 344,
           source: 'episode',
           value: {
-            it: 'Con Jon Snow a Castello Nero, decisa a riprendersi Grande Inverno',
-            en: 'With Jon Snow at Castle Black, set on taking back Winterfell',
+            it: 'Con Jon Snow, decisa a riprendersi Grande Inverno',
+            en: 'With Jon Snow, set on taking back Winterfell',
           },
         },
         {

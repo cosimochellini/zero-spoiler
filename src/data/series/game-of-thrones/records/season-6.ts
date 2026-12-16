@@ -455,7 +455,7 @@ export const season6: ThronesSaga = {
     'arnolf-karstark': {
       role: [
         {
-          episode: 52,
+          episode: 53,
           chapter: 284,
           source: 'chapter',
           value: { it: 'Castellano di Karhold', en: 'Castellan of Karhold' },
@@ -488,11 +488,11 @@ export const season6: ThronesSaga = {
         en: 'He is Rickard Karstark’s uncle and holds Karhold. Stannis Baratheon counts on the Karstarks, the one northern house to have done him homage. At the Dreadfort he sits with Ramsay Bolton and Hother Umber, and knows Theon Greyjoy for the Starks’ ward.',
       },
       status: [
-        { episode: 52, chapter: 284, source: 'chapter', value: 'alive' },
+        { episode: 53, chapter: 284, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
-          episode: 52,
+          episode: 53,
           chapter: 284,
           source: 'chapter',
           value: { it: 'Casa Karstark', en: 'House Karstark' },
@@ -968,15 +968,15 @@ export const season6: ThronesSaga = {
     // the only man of honor in the north?" (A Wiki of Ice and Fire, Arnolf
     // Karstark, quotes, citing Chapter 3). He is first seen in Reek I (284),
     // at Ramsay's side at the Dreadfort, where he speaks and knows Theon
-    // for Stark's ward: that is the gate. No season-6 episode lists Reek I,
-    // so 52, at the same point of the stage, orders it. A Feast for Crows
+    // for Stark's ward: that is the gate. "Oathbreaker" (episode 53) lists Reek I
+    // in its In the books section, so 53 orders it. A Feast for Crows
     // has him only in its appendix, which does not count. The show has no
     // Arnolf. Italian: the name is kept.
     {
       id: 'arnolf-karstark',
       kind: 'character',
       source: 'chapter',
-      revealedAtEpisode: 52,
+      revealedAtEpisode: 53,
       revealedAtChapter: 284,
       name: { it: 'Arnolf Karstark', en: 'Arnolf Karstark' },
       summary: {

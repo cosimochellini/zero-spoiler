@@ -3123,7 +3123,7 @@ export const season2: ThronesSaga = {
           },
         },
         // Stage 6 (#1949), the show's alone: he stabs Roose Bolton to death
-        // once Walda has borne a son, tells Walda "I am Lord Bolton", and
+        // once Walda has borne a son, tells Walda he is Lord Bolton now, and
         // has her and the baby killed, in "Home" (episode 52) (Game of
         // Thrones Wiki, Ramsay Bolton and "Home"). No chapter tells it, so
         // chapter 344 orders it.

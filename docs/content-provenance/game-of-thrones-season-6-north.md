@@ -30,15 +30,15 @@ to the crofters' village, and Davos at Sisterton and White Harbor.
   of the Bastards" (59) and "The Winds of Winter" (60).
 - **One-medium records and steps.** A book-only record or step takes as its
   episode the first season-6 episode whose "In the books" list names its
-  chapter: 51 for Theon I, 54 for The Sacrifice, 57 for Davos III and The King's
-  Prize, 60 for Davos IV and The Prince of Winterfell. Where no episode lists
-  the chapter, it is the episode at the same point of the stage, 51 + ⌊10 ×
-  (chapter − 272) ÷ 73⌋: 52 for Reek I (284), 53 for Reek II (292), 55 for Reek
-  III (304). A step on a record whose show gate is later takes that gate instead
-  (Wyman Manderly, 60). A show-only record or step that no chapter tells is
-  ordered at 344, the epilogue; one whose episode adapts a chapter of the scene
-  is ordered there (Theon's escape in "The Red Woman", 323). The other number
-  only orders it.
+  chapter: 51 for Theon I, 53 for Reek I, 54 for The Sacrifice, 57 for Davos III
+  and The King's Prize, 60 for Davos IV and The Prince of Winterfell. Where no
+  episode lists the chapter, it is the episode at the same point of the stage,
+  51 + ⌊10 × (chapter − 272) ÷ 73⌋: 53 for Reek II (292), 55 for Reek III (304).
+  A step on a record whose show gate is later takes that gate instead (Wyman
+  Manderly, 60). A show-only record or step that no chapter tells is ordered at
+  344, the epilogue; one whose episode adapts a chapter of the scene is ordered
+  there (Theon's escape in "The Red Woman", 323). The other number only orders
+  it.
 - **Not viewed.** Neither the episodes nor the books were viewed. Book facts
   come from A Wiki of Ice and Fire's chapter pages (cached in the main
   checkout's `.gate/firecrawl/`) and its character pages for Wylla Manderly,
@@ -65,7 +65,7 @@ draws it, and is `pending` → #1965 in the relationship registry.
 | `lyanna-mormont`  | show   | 57 / 344, "The Broken Man": Jon Snow, "Lady Lyanna"                                                                   | none: Stannis reads her name at 42, where she is only a letter           |
 | `wylla-manderly`  | books  | 60 / 301, Davos IV: Lord Wyman, "Wylla. Did you see how brave she was?"                                               | 291, Davos III: speaks before the court, no quote read names her         |
 | `barbrey-dustin`  | books  | 55 / 304, Reek III: Roose, "Lady Barbrey is a woman who knows how to nurse a grievance."                              | none in the cached chapters                                              |
-| `arnolf-karstark` | books  | 52 / 284, Reek I, first sight; named at 275, Jon I: Stannis, "Is Arnolf Karstark the only man of honor in the north?" | none: the name at 275 comes before any sight                             |
+| `arnolf-karstark` | books  | 53 / 284, Reek I, first sight; named at 275, Jon I: Stannis, "Is Arnolf Karstark the only man of honor in the north?" | none: the name at 275 comes before any sight                             |
 
 - **Wolkan**: maester in House Bolton's service, alive. "Home" (52) has Ramsay
   say his name again. No text dated before 51 names him, so no `nameSaidAt`. The
@@ -100,12 +100,14 @@ Steps in the module that first filed each, as episode / site chapter.
 
 - **Show only**, ordered at 344 unless the line says otherwise:
   - Sansa Stark (`season-1.ts`): roles at 51 (fled with Brienne's protection),
-    54 (with Jon at Castle Black) and 59 (back at Winterfell).
+    54 (with Jon, set on taking back Winterfell) and 59 (back at Winterfell).
   - Brienne of Tarth (`season-2.ts`): roles at 51 (Sansa's sworn sword) and 55
     (sent to Riverrun).
-  - Ramsay Snow (`season-2.ts`): role "Lord Bolton, master of Winterfell" at 52.
+  - Ramsay Snow (`season-2.ts`): roles "Lord Bolton, master of Winterfell" at 52
+    and "Lord Bolton, defeated at Winterfell" at 59.
   - Walda Frey (`season-5.ts`): `deceased` at 52.
-  - Rickon Stark and Osha (`season-1.ts`): `captured` at 53.
+  - Rickon Stark and Osha (`season-1.ts`): `captured` at 53, with Osha's role
+    "Prisoner at Winterfell with Rickon Stark".
   - Theon Greyjoy (`season-1.ts`): `alive` at 51, ordered at 323 (Theon I, which
     "The Red Woman" lists).
 - **Books only**:

@@ -97,7 +97,7 @@ const RECORDS: {
   },
   {
     id: 'arnolf-karstark',
-    episode: 52,
+    episode: 53,
     chapter: 284,
     source: 'chapter',
     role: { en: 'Castellan of Karhold', it: 'Castellano di Karhold' },
@@ -126,8 +126,8 @@ const STEPS: (Text & {
   },
   {
     id: 'sansa-stark',
-    en: 'With Jon Snow at Castle Black, set on taking back Winterfell',
-    it: 'Con Jon Snow a Castello Nero, decisa a riprendersi Grande Inverno',
+    en: 'With Jon Snow, set on taking back Winterfell',
+    it: 'Con Jon Snow, decisa a riprendersi Grande Inverno',
     episode: 54,
     chapter: 344,
     source: 'episode',
