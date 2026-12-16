@@ -310,8 +310,8 @@ Chimera Ant files its first chapters' cast in #2095, through chapter 222: Water
 Divination tells Rammot's (Enhancer) and Neferpitou's (Specialist) at chapter
 198, Palm is told an Enhancer (chapter 200) and Shoot a Manipulator (chapter
 212); Kite, Pokkle, Knov, Morel, Knuckle, Colt and Netero stay "not yet known".
-The Election files its cast's in #2096: Killua guesses Leorio is an Emitter in
-the anime alone (episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
+The Election files its cast's in #2096: Killua guesses Leorio is an Emitter
+(chapter 326 / episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
 stay "not yet known". Later arcs' types are filed with their arcs.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena

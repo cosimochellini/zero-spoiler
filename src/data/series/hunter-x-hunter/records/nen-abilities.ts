@@ -246,8 +246,8 @@ export const NEN_ABILITIES: FiledAbilities = {
       it: 'Aghi carichi di aura trasformano persone comuni in soldati. Chi viene colpito obbedisce agli ordini di chi usa l’abilità fino alla morte.',
     }),
     ability(['riders-high', 'Rider’s High'], [142, 328, 'magenta'], {
-      en: 'The user turns into a motorbike. The riders fuel it with their own aura, which tires them more than running would.',
-      it: 'Chi usa l’abilità si trasforma in una motocicletta. Chi la guida la alimenta con la propria aura, una fatica maggiore della corsa.',
+      en: 'The user turns into a motorbike. The riders fuel it with their own aura.',
+      it: 'Chi usa l’abilità si trasforma in una motocicletta. Chi la guida la alimenta con la propria aura.',
     }),
   ],
 }

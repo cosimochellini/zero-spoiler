@@ -202,15 +202,15 @@ English name: the site's Italian text never names them.
 
 ## Nen types
 
-| Character | Shown using Nen                                  | Type                                     |
-| --------- | ------------------------------------------------ | ---------------------------------------- |
-| Gel       | 137 / 321 (snake arm, ep. 137; named at ch. 321) | not told by chapter 339                  |
-| Leorio    | 140 / 325 (his punch comes up under Ging)        | Emitter at ep. 141 only (Killua's guess) |
-| Gotoh     | 142 / 327 (coins with aura; Gyo in ep. 142)      | none in the story (an omnibus)           |
-| Illumi    | 142 / 328 (needles charged with Nen)             | not told by chapter 339                  |
-| Tsubone   | 142 / 328 (Rider's High)                         | not told in the story (owner check)      |
-| Amane     | 142 / 328 (her aura fuels the motorbike)         | not told by chapter 339                  |
-| Canary    | 142 / 328 (her aura fuels the motorbike)         | not told by chapter 339                  |
+| Character | Shown using Nen                                  | Type                                  |
+| --------- | ------------------------------------------------ | ------------------------------------- |
+| Gel       | 137 / 321 (snake arm, ep. 137; named at ch. 321) | not told by chapter 339               |
+| Leorio    | 140 / 325 (his punch comes up under Ging)        | Emitter at 141 / 326 (Killua's guess) |
+| Gotoh     | 142 / 327 (coins with aura; Gyo in ep. 142)      | none in the story (an omnibus)        |
+| Illumi    | 142 / 328 (needles charged with Nen)             | not told by chapter 339               |
+| Tsubone   | 142 / 328 (Rider's High)                         | not told in the story (owner check)   |
+| Amane     | 142 / 328 (her aura fuels the motorbike)         | not told by chapter 339               |
+| Canary    | 142 / 328 (her aura fuels the motorbike)         | not told by chapter 339               |
 
 Killua, Hisoka, Kite, Morel and Knov were shown using Nen in earlier arcs.
 
@@ -230,9 +230,10 @@ Killua, Hisoka, Kite, Morel and Knov were shown using Nen in earlier arcs.
 - Not filed as Nen: Alluka's and Nanika's wishes. The story never calls them Nen
   in this arc, and who Nanika is stays a reveal. Cluck's birds deliver the
   ballots (chapter 320) with nothing telling it is Nen.
-- Illumi's earlier needles: the Hunter Exam disguise (chapter 35 / episode 20)
-  comes before the story introduces Nen and never calls it Nen; the controlled
-  drivers and the killing intent of chapter 326 / episode 141 are told as Nen
-  only in chapter 328.
+- Illumi's row opens at 142 / 328 by a conservative choice. His Nen shows
+  earlier, through the corpses he controls in Yorknew City (chapter 100 /
+  episode 53) and the drivers and his aura at 326 / 141, but no earlier row is
+  filed here.
+- Leorio's Ten in Yorknew City (manga, chapter 76) is tracked in #2154.
 - Pariston, Cheadle, Botobai, Ginta, Ging and Kurapika are not shown using Nen
   in this arc.

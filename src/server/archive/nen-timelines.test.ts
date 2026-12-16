@@ -25,7 +25,7 @@ const TIMELINES: Timeline[] = [
     'nen',
     [
       [140, 325, 'unknown'],
-      [141, 326, 'emitter', 'episode'],
+      [141, 326, 'emitter'],
     ],
   ],
   // Greed Island (#2094).

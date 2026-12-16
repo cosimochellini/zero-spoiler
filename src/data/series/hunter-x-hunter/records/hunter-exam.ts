@@ -875,11 +875,12 @@ const earlyExam: HunterSaga = {
       status: [{ episode: 1, value: 'alive' }],
       nen: [
         // His punch through the podium comes up under Ging, chapter 325 and
-        // episode 140 (#2096).
+        // episode 140 (#2096). The manga's Ten in Yorknew City, chapter 76,
+        // is #2154.
         { episode: 140, chapter: 325, value: 'unknown' },
-        // Killua, watching the conference, guesses he is an Emitter in
-        // episode 141; chapter 326's synopsis leaves the line out.
-        { episode: 141, chapter: 326, source: 'episode', value: 'emitter' },
+        // Killua, watching the conference, guesses he is an Emitter, episode
+        // 141 / chapter 326.
+        { episode: 141, chapter: 326, value: 'emitter' },
       ],
       affiliation: [
         { episode: 1, value: APPLICANT },
