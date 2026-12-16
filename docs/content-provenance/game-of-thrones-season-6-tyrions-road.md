@@ -73,10 +73,10 @@ registry. The quotes are from A Wiki of Ice and Fire's character pages.
 - **The widow of the waterfront**: one scene. Owner check: a title as a record's
   name, as the waif's is; her given name is unknown.
 - **Moqorro**: swept overboard at 56 / 312 (`missing`), aboard the Iron Fleet at
-  57 / 328 (`alive`). The Meereen group (#1955) lists him as pending; the prayer
-  on the Benerro page is the naming it did not have. The fleet's captain stays
-  unnamed: he is #1959's to file. Owner check: the chapter synopsis does not say
-  that Tyrion hears the quoted prayer itself.
+  57 / 328 (`alive`). The Meereen group (#1955) leaves him to this one; the
+  prayer on the Benerro page is the naming it did not have. The fleet's captain
+  stays unnamed on his card. Owner check: the chapter synopsis does not say that
+  Tyrion hears the quoted prayer itself.
 - **Yezzan zo Qaggaz**: ill at 58 / 329, `deceased` at 59 / 332. His page cites
   Tyrion XI (329) for his death, but its synopsis leaves him dying; the Tattered
   Prince tells Quentyn of it in The Spurned Suitor (332). Show side below.

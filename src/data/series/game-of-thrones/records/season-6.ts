@@ -872,8 +872,8 @@ export const season6: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Figlio di un fabbro dell’Altopiano, ha spezzato le braccia all’erede del suo lord, che gli aveva preso la spada, ed è fuggito oltre il mare Stretto. È entrato nella Compagnia Dorata come apprendista fabbro. Griff ha preso con sé Duck per insegnare l’uso delle armi a un ragazzo, e un anno dopo ha nominato Duck cavaliere. Si fa chiamare ser Rolly Duckfield, dalle anatre che c’erano nel campo quel giorno.',
-        en: 'A blacksmith’s son from the Reach, he broke the arms of his lord’s heir, who had taken his sword, and fled across the narrow sea. He joined the Golden Company as an apprentice smith. Griff took Duck on to teach a boy to fight, and knighted Duck a year later. He calls himself Ser Rolly Duckfield, after the ducks in the field that day.',
+        it: 'Figlio di un fabbro dell’Altopiano, ha spezzato le braccia all’erede del suo lord, che gli aveva preso la spada, ed è fuggito oltre il mare Stretto. È entrato nella Compagnia Dorata come apprendista fabbro. Griff ha preso con sé Duck per insegnare l’uso delle armi a un ragazzo, e un anno dopo ha nominato Duck cavaliere. Da allora Duck si fa chiamare ser Rolly Duckfield, dalle anatre che c’erano nel campo quel giorno.',
+        en: 'A blacksmith’s son from the Reach, he broke the arms of his lord’s heir, who had taken his sword, and fled across the narrow sea. He joined the Golden Company as an apprentice smith. Griff took Duck on to teach a boy to fight, and knighted Duck a year later. Duck has called himself Ser Rolly Duckfield since then, after the ducks in the field that day.',
       },
       status: [
         { episode: 52, chapter: 280, source: 'chapter', value: 'alive' },
@@ -1094,7 +1094,7 @@ export const season6: ThronesSaga = {
         },
       ],
       log: {
-        it: 'È così grasso che non riesce a stare in piedi, e raccoglie schiavi dal corpo fuori dal comune. Al mercato degli schiavi davanti a Meereen offre più di un capitano mercenario per Tyrion Lannister e una nana che viaggia con lui, poi compra anche Jorah Mormont. La sera i due nani giostrano per i suoi ospiti. Il suo sorvegliante lo descrive come un padrone gentile.',
+        it: 'È così grasso che non riesce a stare in piedi, e raccoglie schiavi dal corpo fuori dal comune. Al mercato degli schiavi davanti a Meereen supera l’offerta di un capitano mercenario per Tyrion Lannister e una nana che viaggia con lui, poi compra anche Jorah Mormont. La sera i due nani giostrano per i suoi ospiti. Il suo sorvegliante lo descrive come un padrone gentile.',
         en: 'He is so fat that he cannot stand, and he collects slaves with unusual bodies. At the slave market outside Meereen he outbids a sellsword captain for Tyrion Lannister and a dwarf girl who travels with him, then buys Jorah Mormont too. That evening the two dwarfs joust for his guests. His overseer calls him a kindly master.',
       },
       status: [
