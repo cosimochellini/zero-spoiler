@@ -201,6 +201,9 @@ export const ABILITY_SCENES = {
   'paper': [65, 145],
   'fourteen-devils': [69, 161],
   'magical-esthetician': [72, 171],
+  // Election (#2096).
+  'needle-people': [142, 328],
+  'riders-high': [142, 328],
 }
 
 /**

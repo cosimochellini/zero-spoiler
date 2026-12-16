@@ -178,5 +178,15 @@ export const NEN_ABILITIES: FiledAbilities = {
         it: 'Una massaggiatrice fatta di aura, Cookie, allevia la fatica con i suoi massaggi e con una lozione fatta di aura.',
       },
     ),
+    // Election (#2096): both open where the story first shows and names them,
+    // and neither is typed by then.
+    ability(['needle-people', 'Needle People'], [142, 328, 'magenta'], {
+      en: 'Needles charged with aura turn ordinary people into soldiers. Each person struck obeys the user’s orders until they die.',
+      it: 'Aghi carichi di aura trasformano persone comuni in soldati. Chi viene colpito obbedisce agli ordini di chi usa l’abilità fino alla morte.',
+    }),
+    ability(['riders-high', 'Rider’s High'], [142, 328, 'magenta'], {
+      en: 'The user turns into a motorbike. The riders fuel it with their own aura, which tires them more than running would.',
+      it: 'Chi usa l’abilità si trasforma in una motocicletta. Chi la guida la alimenta con la propria aura, una fatica maggiore della corsa.',
+    }),
   ],
 }
