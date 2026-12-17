@@ -74,16 +74,6 @@ const STEPS: {
     chapter: 161,
     source: 'chapter',
   },
-  // "Oathkeeper" and Brienne II of A Feast for Crows.
-  {
-    id: 'podrick-payne',
-    field: 'affiliation',
-    was: 'House Payne, in House Lannister’s service',
-    en: 'House Payne',
-    it: 'Casa Payne',
-    episode: 34,
-    chapter: 235,
-  },
   // Cersei VIII of A Feast for Crows, with the role already there.
   {
     id: 'bronn',
@@ -193,13 +183,14 @@ describe('Euron on his brother’s throne', () => {
   const opening = 'Ironborn captain, who has taken his brother Balon’s throne'
 
   it('tells every show reader from episode 55 that he holds it', () => {
-    const roles = bookmarksOf('episode').flatMap((bookmark) => {
-      const role = seen('euron-greyjoy', 'role', bookmark)
-      return role === undefined ? [] : [role]
-    })
+    const roles = bookmarksOf('episode').map((bookmark) =>
+      seen('euron-greyjoy', 'role', bookmark),
+    )
 
-    expect(roles).not.toHaveLength(0)
-    for (const role of roles) {
+    expect(
+      roles.slice(0, 54).filter((role) => role !== undefined),
+    ).toHaveLength(0)
+    for (const role of roles.slice(54)) {
       expect(role).toMatchObject({ en: opening })
     }
   })

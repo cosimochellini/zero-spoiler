@@ -9374,13 +9374,6 @@ export const season1: ThronesSaga = {
             en: 'House Payne, in House Lannister’s service',
           },
         },
-        // He leaves with Brienne at the pins of his role (#1990): Tyrion,
-        // whom he served, has no household left.
-        {
-          episode: 34,
-          chapter: 235,
-          value: { it: 'Casa Payne', en: 'House Payne' },
-        },
       ],
     },
     'stevron-frey': {
@@ -11033,8 +11026,8 @@ export const SEASON_1_PLACES: Record<
         episode: 57,
         chapter: 259,
         value: {
-          it: 'I Frey assediano il castello, che Brynden Tully tiene contro di loro. Jaime Lannister arriva con un esercito per mettere fine all’assedio.',
-          en: 'The Freys besiege the castle, which Brynden Tully holds against them. Jaime Lannister arrives with an army to bring the siege to an end.',
+          it: 'I Frey assediano il castello, che Brynden Tully tiene contro di loro. Jaime Lannister arriva con delle truppe per mettere fine all’assedio.',
+          en: 'The Freys besiege the castle, which Brynden Tully holds against them. Jaime Lannister arrives with troops to bring the siege to an end.',
         },
       },
       {

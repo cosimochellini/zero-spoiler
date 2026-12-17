@@ -86,7 +86,6 @@ as episode / site chapter; in a one-medium step the other number only orders it.
 | `riverrun`      | visits: the siege and the surrender, both                              | 57 / 259, 58 / 270 |
 | `rolph-spicer`  | role "Lord of Castamere, Jeyne Westerling's uncle", books              | 58 / 270           |
 | `harwin`        | role "Outlaw of the Brotherhood Without Banners", books                | 22 / 161           |
-| `podrick-payne` | affiliation "House Payne", both                                        | 34 / 235           |
 | `bronn`         | affiliation "House Stokeworth", books                                  | 44 / 262           |
 
 - **Euron.** "The Door" (55) crowns him in the episode of his show gate, where a
@@ -111,6 +110,9 @@ as episode / site chapter; in a one-medium step the other number only orders it.
   Roslin's and Podrick's show roles hold. Balon's death at 52 and Walder's,
   Lothar's and Walder Rivers's at 60 are filed already; like Robb's and Roose's,
   Walder's last role stays.
+- Podrick's affiliation, in House Lannister's service, stays after he leaves
+  with Brienne (34 / 235): no page read says he leaves that service (owner
+  check).
 - Daven and Genna Lannister, Emmon Frey, Addam Marbrand and Hyle Hunt in the
   books: no _Dance_ chapter read changes a field. Catelyn is only thought of in
   Jaime I. Euron's and Victarion's _Dance_ side is Meereen's (#1955), Asha's and
