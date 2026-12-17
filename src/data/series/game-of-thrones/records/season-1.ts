@@ -5309,11 +5309,23 @@ export const season1: ThronesSaga = {
             en: 'Fugitive, on his way east to Daenerys Targaryen',
           },
         },
+        // #1989: the books alone, the pair of his captured status. In Tyrion VI
+        // (Chapter 22, site 294) a man he does not know takes him prisoner in
+        // Selhorys (A Wiki of Ice and Fire, Chapter 22). No season-6 episode
+        // lists the chapter, so 54, at the same point of the stage, orders it.
+        {
+          episode: 54,
+          chapter: 294,
+          source: 'chapter',
+          value: {
+            it: 'Prigioniero di uno sconosciuto, catturato a Selhorys',
+            en: 'A stranger’s captive, seized in Selhorys',
+          },
+        },
         // Jorah's captive: "High Sparrow" (episode 43), where Jorah seizes
-        // him on the Long Bridge of Volantis, and Tyrion VII (Chapter 27,
-        // site 299), where Tyrion tells his captor he knows him for Ser Jorah
-        // Mormont. Tyrion VI (294) has an unnamed man seize him in Selhorys,
-        // so the role names Jorah only from 299; the status opens at 294.
+        // him in Volantis, and Tyrion VII (Chapter 27, site 299), where Tyrion
+        // tells his captor he knows him for Ser Jorah Mormont; until then the
+        // books' role above names no one.
         {
           episode: 43,
           chapter: 299,
@@ -11453,7 +11465,9 @@ export const SEASON_1_PLACES: Record<
     // #1838: the first visit, the show's alone, "Kill the Boy" (episode
     // 45). The books' Tyrion never sails through the ruins; Tyrion V of A
     // Dance with Dragons (site chapter 290), the stone men on the Rhoyne,
-    // which the episode adapts, only orders it.
+    // which the episode adapts, only orders it. #1989: in Tyrion VIII (305)
+    // the books' ship only passes in sight of the coast, so no visit of
+    // theirs is filed.
     visits: [
       {
         episode: 45,
@@ -11546,18 +11560,41 @@ export const SEASON_1_PLACES: Record<
       en: 'It is one of the Free Cities, across the Narrow Sea.',
     },
     filedHere: [],
-    // #1838: the first visit, the show's alone, "High Sparrow" (episode
-    // 43). The books' Tyrion crosses the Long Bridge in Tyrion VII of A
-    // Dance with Dragons (site chapter 299), past the stage; that chapter,
-    // which the episode adapts, only orders it.
+    // #1838: the show's first visit, "High Sparrow" (episode 43), ordered at
+    // Tyrion VI of A Dance with Dragons (site chapter 294). The episode lists
+    // Tyrion VI and VII (299), and 299 is the books' own visit. #1989, the
+    // books' alone: Quentyn seeks a ship in
+    // The Merchant's Man (278), the books' first scene here, and Jorah brings
+    // Tyrion in Tyrion VII (299; A Wiki of Ice and Fire, Chapters 6 and 27).
+    // A place's visits run in order in both units, each at numbers of its
+    // own, so 42 orders the first, before the show's 43, and "The Door" (55),
+    // which lists Chapter 27, the second.
     visits: [
       {
+        episode: 42,
+        chapter: 278,
+        source: 'chapter',
+        value: {
+          it: 'Quentyn Martell cerca qui una nave per Meereen, fingendosi il servo di un mercante di vino.',
+          en: 'Quentyn Martell looks here for a ship to Meereen, posing as a wine merchant’s servant.',
+        },
+      },
+      {
         episode: 43,
-        chapter: 299,
+        chapter: 294,
         source: 'episode',
         value: {
           it: 'Tyrion Lannister e Varys si fermano qui sulla strada per Meereen e attraversano i mercati del Ponte Lungo. In un bordello, Jorah Mormont cattura Tyrion.',
           en: 'Tyrion Lannister and Varys stop here on the road to Meereen and walk the markets of the Long Bridge. In a brothel, Jorah Mormont seizes Tyrion.',
+        },
+      },
+      {
+        episode: 55,
+        chapter: 299,
+        source: 'chapter',
+        value: {
+          it: 'Jorah Mormont porta qui Tyrion Lannister, suo prigioniero, e cerca un passaggio per Meereen. La vedova del porto indica loro una nave.',
+          en: 'Jorah Mormont brings Tyrion Lannister here as his captive and looks for passage to Meereen. The widow of the waterfront points them to a ship.',
         },
       },
     ],
