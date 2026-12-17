@@ -8,6 +8,7 @@ import { styles } from '~/components/CharacterGrid.styles'
 import { CharacterSearch } from '~/components/CharacterSearch'
 import {
   CharacterShelves,
+  type Shelves,
   type ShelvesSource,
 } from '~/components/CharacterShelves'
 import { FogBand, type FogTitles } from '~/components/FogBand'
@@ -91,12 +92,8 @@ export function CharacterGrid({
   const trimmed = query.trim()
   // The field is never deferred; the lists behind it are.
   const needle = useDeferredValue(foldName(trimmed))
-  const landed = useLandedShelves(shelves)
-  // The shelves include the featured characters, each exactly once.
-  const open =
-    Array.isArray(landed) ? landed.flatMap((section) => section.open) : []
-  const count = needle === '' ? open.length : matchesIn(open, needle).length
-  const unmatched = Array.isArray(landed) && needle !== '' && count === 0
+  const results = searchSummary(useLandedShelves(shelves), needle)
+  const unmatched = results !== null && results.unmatched
 
   return (
     <div {...stylex.props(styles.book)}>
@@ -104,20 +101,11 @@ export function CharacterGrid({
         fieldId={fieldId}
         onQuery={onQuery}
         query={query}
-        status={
-          Array.isArray(landed) ?
-            <SearchCount
-              count={count}
-              total={open.length}
-            />
-          : <StatusPending />
-        }
+        status={searchStatus(results)}
       />
 
       {unmatched ?
-        <CharactersNoMatch
-          count={landed.reduce((sum, shelf) => sum + shelf.covered.length, 0)}
-        />
+        <CharactersNoMatch count={results.covered} />
       : null}
 
       <SearchResults folded={unmatched}>
@@ -164,8 +152,16 @@ function CharactersNoMatch({ count }: CharactersNoMatchProps): ReactElement {
   )
 }
 
-/** The count's place while the shelves are on their way, or did not come. */
-function StatusPending(): ReactElement {
+/** Reserve the count's place until the shelves arrive. */
+function searchStatus(results: null | SearchSummary): ReactElement {
+  if (results !== null) {
+    return (
+      <SearchCount
+        count={results.count}
+        total={results.total}
+      />
+    )
+  }
   return (
     <p
       aria-busy="true"
@@ -180,6 +176,29 @@ const ANNOUNCE_DELAY_MS = 250
 interface SearchCountProps {
   count: number
   total: number
+}
+
+interface SearchSummary extends SearchCountProps {
+  covered: number
+  unmatched: boolean
+}
+
+// The shelves include the featured characters, each exactly once.
+function searchSummary(
+  sections: null | Shelves,
+  needle: string,
+): null | SearchSummary {
+  if (!Array.isArray(sections)) {
+    return null
+  }
+  const open = sections.flatMap((section) => section.open)
+  const count = needle === '' ? open.length : matchesIn(open, needle).length
+  const unmatched = needle !== '' && count === 0
+  const covered =
+    unmatched ?
+      sections.reduce((sum, shelf) => sum + shelf.covered.length, 0)
+    : 0
+  return { count, total: open.length, unmatched, covered }
 }
 
 function SearchCount({ count, total }: SearchCountProps): ReactElement {
