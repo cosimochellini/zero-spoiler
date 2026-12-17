@@ -33,7 +33,7 @@ const POUF_COCOON: Stroke[] = [
 ]
 
 /** The scales of his wings scattered round him, in open dots. */
-const POUF_SCALES: Stroke = {
+export const POUF_SCALES: Stroke = {
   d: dots([
     [30, 96],
     [20, 110],
@@ -55,7 +55,7 @@ const POUF_SCALES: Stroke = {
  * hair hatched, and the collar of the blue overcoat below. No face. Every
  * stage keeps it.
  */
-const PITOU_HEAD: Stroke[] = [
+export const PITOU_HEAD: Stroke[] = [
   {
     d: 'M80 44 C98 44 112 52 118 64 Q128 72 124 84 Q132 94 126 106 Q130 118 120 122 Q112 130 104 122 Q96 132 88 124 Q80 132 72 124 Q64 132 56 122 Q48 130 40 122 Q30 118 34 106 Q28 94 36 84 Q32 72 42 64 C48 52 62 44 80 44 Z',
   },
@@ -113,7 +113,7 @@ const PITOU_PUPPETEER: Stroke = {
  * Terpsichora: the fingertips of the monstrous ballerina above, and the
  * strings that join them to Neferpitou's body.
  */
-const TERPSICHORA: Stroke[] = [
+export const TERPSICHORA: Stroke[] = [
   {
     d: 'M22 2 C20 12 16 18 10 26 C8 30 12 32 15 29 L22 22 C20 30 18 38 20 44 C22 48 26 46 26 42 L29 30 C30 38 32 44 36 48 C39 50 42 47 40 43 L36 30 C40 36 44 40 49 41 C53 42 53 38 50 36 L40 24 C44 18 48 10 48 2',
   },
