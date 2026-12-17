@@ -4208,7 +4208,7 @@ export const CHRONICLE_SOURCES = {
     },
     451: {
       source: 'https://onepiece.fandom.com/wiki/Episode_451',
-      note: 'Chapter 548 and episode 451 (Bentham page, Impel Down Arc): the Gates of Justice open from inside, Bon Clay disguised as Magellan, Jinbe telling Luffy, the snail call farewell (“go and save your brother”), and Bon Clay turning to face the real chief warden. His fate is not stated: the unknown status step at episode 451, chapter 548 covers it. https://onepiece.fandom.com/wiki/Chapter_548',
+      note: 'Chapter 548 and episode 451 (Bentham page, Impel Down Arc): the Gates of Justice open from inside, Bon Clay disguised as Magellan giving the order and cornered by the real Magellan in the control room, Jinbe telling Luffy, the snail call farewell (“go and save your brother”), and Bon Clay turning to face the real chief warden. Smashing the controls is in the episode 451 summary only, so it is left out. His fate is not stated: the unknown status step at episode 451, chapter 548 covers it. https://onepiece.fandom.com/wiki/Chapter_548',
     },
   },
   'wapol': {
