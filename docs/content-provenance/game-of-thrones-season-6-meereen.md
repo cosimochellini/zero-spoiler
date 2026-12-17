@@ -102,15 +102,15 @@ Checked, not stepped:
 The books' sides and shared steps stage 5 held back, as episode / site chapter.
 A book step's episode only orders it.
 
-| Record               | Step                                                                     | Pin                          |
-| -------------------- | ------------------------------------------------------------------------ | ---------------------------- |
-| `barristan-selmy`    | role "Lord Commander of Daenerys's Queensguard", books                   | 51 / 274                     |
-| `daenerys-targaryen` | role "Queen ruling Meereen, wife of Hizdahr zo Loraq", books             | 56 / 315                     |
-| `daenerys-targaryen` | role "Queen of Meereen, found by the Dothraki in the Dothraki Sea", both | 50 / 343                     |
-| `hizdahr-zo-loraq`   | roles as her husband, as king alone and deposed, books                   | 56 / 315, 58 / 327, 58 / 342 |
-| `daario-naharis`     | role and status as a hostage of the Yunkai'i, books                      | 54 / 322                     |
-| `grey-worm`          | role "Commander of the Unsullied, on the council ruling Meereen", books  | 58 / 342                     |
-| `meereen`            | visits: the besiegers' trebuchets (books) and the masters' fleet (show)  | 57 / 342, 58 / 344           |
+| Record               | Step                                                                     | Pin                                    |
+| -------------------- | ------------------------------------------------------------------------ | -------------------------------------- |
+| `barristan-selmy`    | role "Lord Commander of Daenerys's Queensguard", books                   | 51 / 274                               |
+| `daenerys-targaryen` | role "Queen ruling Meereen, wife of Hizdahr zo Loraq", books             | 56 / 315                               |
+| `daenerys-targaryen` | role "Queen of Meereen, found by the Dothraki in the Dothraki Sea", both | 50 / 343                               |
+| `hizdahr-zo-loraq`   | roles as her husband, as king, as king alone and deposed, books          | 56 / 315, 57 / 322, 58 / 327, 58 / 342 |
+| `daario-naharis`     | role and status as a hostage of the Yunkai'i, books                      | 54 / 322                               |
+| `grey-worm`          | role "Commander of the Unsullied, on the council ruling Meereen", books  | 58 / 342                               |
+| `meereen`            | visits: the besiegers' trebuchets (books) and the masters' fleet (show)  | 57 / 342, 58 / 344                     |
 
 ## Pending or owner check
 

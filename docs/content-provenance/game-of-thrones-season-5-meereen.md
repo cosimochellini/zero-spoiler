@@ -99,7 +99,8 @@ Checked and not stepped:
   Daenerys's service". The books' Barristan lives; his _A Dance with Dragons_
   posts are filed in stage 6 (#1955, #1988).
 - **Daenerys in the Dothraki Sea** ("Mother's Mercy", 50; Daenerys X, site 343):
-  a khalasar finds her. A scene, not a role; the step at 49 still holds.
+  a khalasar finds her. This stage left it as a scene; #1988 filed it as her
+  role at 50 / 343, in both media.
 - **Grey Worm's wounds** (44) and **Drogon's** (49, 50): no status says wounded.
 - **Rhaegal and Viserion**: they burn and eat a master in "Kill the Boy" (45);
   no field changes.

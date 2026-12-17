@@ -1015,11 +1015,12 @@ export const season5: ThronesSaga = {
         },
         // Stage 6 (#1988), the books' alone: the show's Hizdahr dies at 49,
         // still her betrothed. Daenerys weds him in Daenerys VII of A Dance
-        // with Dragons (site 315); he rules as king once she is gone, in The
-        // Queensguard (327); Ser Barristan has put him aside in The Queen's
-        // Hand (342), the pair of his `captured` step (A Wiki of Ice and
-        // Fire, Chapters 43, 55 and 70). No season-6 episode lists the first
-        // two, so 56 and 58, at the same point of the stage, order them.
+        // with Dragons (site 315); he is crowned by Daenerys VIII (322) and
+        // rules alone once she is gone, in The Queensguard (327); Ser
+        // Barristan has put him aside in The Queen's Hand (342), the pair of
+        // his `captured` step (A Wiki of Ice and Fire, Chapters 43, 50, 55
+        // and 70, and Hizdahr zo Loraq). 56, 57 and 58, at the same point of
+        // the stage, order the first three, in the books' own order.
         {
           episode: 56,
           chapter: 315,
@@ -1027,6 +1028,15 @@ export const season5: ThronesSaga = {
           value: {
             it: 'Marito della regina Daenerys',
             en: 'Queen Daenerys’s husband',
+          },
+        },
+        {
+          episode: 57,
+          chapter: 322,
+          source: 'chapter',
+          value: {
+            it: 'Re di Meereen, marito della regina Daenerys',
+            en: 'King of Meereen, Queen Daenerys’s husband',
           },
         },
         {

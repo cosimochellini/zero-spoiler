@@ -67,10 +67,20 @@ const ROLES: {
     chapter: 322,
     source: 'chapter',
   },
-  // The Queensguard: the king without his queen.
+  // Daenerys VIII: he is king by now.
   {
     id: 'hizdahr-zo-loraq',
     was: 'Queen Daenerys’s husband',
+    en: 'King of Meereen, Queen Daenerys’s husband',
+    it: 'Re di Meereen, marito della regina Daenerys',
+    episode: 57,
+    chapter: 322,
+    source: 'chapter',
+  },
+  // The Queensguard: the king without his queen.
+  {
+    id: 'hizdahr-zo-loraq',
+    was: 'King of Meereen, Queen Daenerys’s husband',
     en: 'King of Meereen, ruling the city without Daenerys',
     it: 'Re di Meereen, al governo della città senza Daenerys',
     episode: 58,
