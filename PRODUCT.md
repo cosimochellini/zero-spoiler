@@ -66,8 +66,8 @@ for this project, and no official artwork is used.
   still a leak." `docs/architecture.md#spoiler-contract` is the authority, and
   the code is the ground truth.
 - **Public by design: do not remove, and do not copy to other pages.**
-  - The filler guide's group names (canon arcs and filler arcs), ranges, strip
-    and counts (owner, 2026-10-10, confirmed 2026-11-17).
+  - The filler guide's filler arc names, ranges, strip and counts. Canon arc
+    names stay under fog until the bookmark reaches them.
   - The home's filler warning (owner, 2026-10-12).
   - The arc named under the bookmark's number, in the dialog and the dial's
     "further" form. Its table is sent at any bookmark: where every arc of the

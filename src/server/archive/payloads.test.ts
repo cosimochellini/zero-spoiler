@@ -84,7 +84,6 @@ function byDesignOf({
       && entity.revealedAtChapter <= demoLastChapter,
     // The saga names are always shown, so a reader can find their way by them
     // (owner, 2026-10-12).
-    loadFiller: isArc,
     loadSagaLabels: isArc,
     liftCharacter: lifted,
     liftDossier: lifted,

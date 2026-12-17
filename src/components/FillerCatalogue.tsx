@@ -254,7 +254,9 @@ function ArcLabel({ count, name }: ArcLabelProps): ReactElement {
       >
         ▸
       </span>
-      <span {...stylex.props(styles.arcName)}>{name}</span>
+      <span {...stylex.props(styles.arcName)}>
+        {name === '' ? t('characters.sectionFogged') : name}
+      </span>
       <span {...stylex.props(styles.arcCount)}>
         {count === 1 ? t('filler.entriesOne') : t('filler.entries', { count })}
       </span>
