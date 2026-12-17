@@ -643,6 +643,11 @@ export const yorknewCity: HunterSaga = {
         ...electionChronicles['ging-freecss'],
         ...kakinChronicles['ging-freecss'],
       ],
+      // He shapes bubbles of aura for Beyond's team in a game of Pip-Play,
+      // chapter 346 (#2097). His type is never told by chapter 370.
+      nen: [
+        { episode: 148, chapter: 346, value: 'unknown', source: 'chapter' },
+      ],
       role: [
         {
           episode: 37,
@@ -1465,6 +1470,40 @@ export const yorknewCity: HunterSaga = {
             'indoor-fish',
             'fun-fun-cloth',
             'lovely-ghostwriter',
+          ],
+        },
+        // Against Hisoka he uses Shalnark's Black Voice and shows The Sun
+        // and Moon and Double Face, chapter 351, then Kortopi's Gallery
+        // Fake, Order Stamp and Convert Hands, chapter 352 (#2097).
+        {
+          episode: 148,
+          chapter: 351,
+          source: 'chapter',
+          value: [
+            'skill-hunter',
+            'indoor-fish',
+            'fun-fun-cloth',
+            'lovely-ghostwriter',
+            'black-voice',
+            'the-sun-and-moon',
+            'double-face',
+          ],
+        },
+        {
+          episode: 148,
+          chapter: 352,
+          source: 'chapter',
+          value: [
+            'skill-hunter',
+            'indoor-fish',
+            'fun-fun-cloth',
+            'lovely-ghostwriter',
+            'black-voice',
+            'the-sun-and-moon',
+            'double-face',
+            'gallery-fake',
+            'order-stamp',
+            'convert-hands',
           ],
         },
       ],

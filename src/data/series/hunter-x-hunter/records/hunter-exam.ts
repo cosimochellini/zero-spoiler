@@ -932,6 +932,22 @@ const earlyExam: HunterSaga = {
             'judgment-chain',
           ],
         },
+        // Steal Chain takes Sayird's ability, and Emperor Time calls up
+        // Stealth Dolphin to hold it, chapter 361 (#2097).
+        {
+          episode: 148,
+          chapter: 361,
+          source: 'chapter',
+          value: [
+            'dowsing-chain',
+            'chain-jail',
+            'emperor-time',
+            'holy-chain',
+            'judgment-chain',
+            'steal-chain',
+            'stealth-dolphin',
+          ],
+        },
       ],
       nen: [
         { episode: 39, chapter: 67, value: 'unknown', source: 'chapter' },

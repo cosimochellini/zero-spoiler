@@ -11,6 +11,24 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // Fixed scene pins for the reviewed dossiers. Each ability value lists the
 // links the character has by then.
 const TIMELINES: Timeline[] = [
+  // Kakin, chapters 340–370 (#2097).
+  ['mizaistom-nana', 'nen', [[138, 326, 'unknown']]],
+  ['mizaistom-nana', 'ability', [[138, 326, 'cross-game']]],
+  ['saiyu', 'nen', [[138, 321, 'unknown']]],
+  ['saiyu', 'ability', [[138, 321, 'priest-staff']]],
+  ['marione', 'nen', [[148, 344, 'unknown', 'chapter']]],
+  ['ging-freecss', 'nen', [[148, 346, 'unknown', 'chapter']]],
+  ['golem', 'nen', [[148, 347, 'unknown', 'chapter']]],
+  ['sayird', 'nen', [[148, 361, 'emitter', 'chapter']]],
+  ['sayird', 'ability', [[148, 361, 'little-eye', 'chapter']]],
+  ['vincent', 'nen', [[148, 364, 'unknown', 'chapter']]],
+  ['bill', 'nen', [[148, 364, 'unknown', 'chapter']]],
+  ['musse', 'nen', [[148, 366, 'unknown', 'chapter']]],
+  ['musse', 'ability', [[148, 366, 'secret-window', 'chapter']]],
+  ['tserriednich-hui-guo-rou', 'nen', [[148, 366, 'unknown', 'chapter']]],
+  ['oito-hui-guo-rou', 'ability', [[148, 367, 'little-eye', 'chapter']]],
+  ['oito-hui-guo-rou', 'nen', [[148, 369, 'unknown', 'chapter']]],
+  ['furykov', 'nen', [[148, 370, 'unknown', 'chapter']]],
   // Election (#2096).
   ['illumi', 'nen', [[142, 328, 'unknown']]],
   ['illumi', 'ability', [[142, 328, 'needle-people']]],
@@ -196,6 +214,12 @@ const TIMELINES: Timeline[] = [
         84,
         'dowsing-chain chain-jail emperor-time holy-chain judgment-chain',
       ],
+      [
+        148,
+        361,
+        'dowsing-chain chain-jail emperor-time holy-chain judgment-chain steal-chain stealth-dolphin',
+        'chapter',
+      ],
     ],
   ],
   [
@@ -353,6 +377,18 @@ const TIMELINES: Timeline[] = [
       [54, 97, 'skill-hunter indoor-fish', 'chapter'],
       [54, 99, 'skill-hunter indoor-fish fun-fun-cloth', 'chapter'],
       [54, 104, 'skill-hunter indoor-fish fun-fun-cloth lovely-ghostwriter'],
+      [
+        148,
+        351,
+        'skill-hunter indoor-fish fun-fun-cloth lovely-ghostwriter black-voice the-sun-and-moon double-face',
+        'chapter',
+      ],
+      [
+        148,
+        352,
+        'skill-hunter indoor-fish fun-fun-cloth lovely-ghostwriter black-voice the-sun-and-moon double-face gallery-fake order-stamp convert-hands',
+        'chapter',
+      ],
     ],
   ],
   [

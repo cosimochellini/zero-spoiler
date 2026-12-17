@@ -443,6 +443,10 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { episode: 148, chapter: 363, source: 'chapter', value: 'alive' },
         { episode: 148, chapter: 364, source: 'chapter', value: 'deceased' },
       ],
+      // He readies an ability in his left palm against Bill before
+      // Kurapika's chain takes it, chapter 364; it is named only at
+      // chapter 373 (#2097).
+      nen: [{ ...at(364), value: 'unknown' }],
       relationships: [
         {
           episode: 148,
@@ -606,6 +610,9 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       status: [
         { episode: 148, chapter: 370, source: 'chapter', value: 'alive' },
       ],
+      // He shows Ren in chapter 369, before he is named; the row opens at
+      // his gate, chapter 370, where he reads Kurapika's Ten (#2097).
+      nen: [{ ...at(370), value: 'unknown' }],
       relationships: [
         {
           episode: 148,
@@ -1032,6 +1039,10 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         // Arrested by the royal army for the three killings (361).
         { ...at(361), value: 'captured' },
       ],
+      // Bill tells Kurapika he is an Emitter, and Kurapika's chain drains his
+      // aura and takes Little Eye, his ability, chapter 361 (#2097).
+      nen: [{ ...at(361), value: 'emitter' }],
+      ability: [{ ...at(361), value: ['little-eye'] }],
       relationships: [
         {
           ...at(360),
