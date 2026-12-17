@@ -54,6 +54,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_89',
       note: 'Episode 89: Wapol chases Nami and Luffy stops him, the stolen armoury key, the cannon full of birds, the World Government threat, the mouth cannon, and the Bazooka after Wapol goes for Hiluluk’s flag. Chapter 150 has Nami saved, the key and the birds; chapter 151 has the threat, the cannon, the flag and the punch that sends Wapol out of sight, so the story takes 151. Chopper’s story at episode 95 tells the flag from his side, filed late with his joining. https://onepiece.fandom.com/wiki/Chapter_151',
     },
+    106: {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_169',
+      note: 'Chapter 169: Luffy enters the casino demanding that Crocodile show himself, Smoker runs in after him, Luffy deals with the security and the crew is escorted to the VIP room. Episode 106: they shout for Crocodile, Smoker chases them in and the security cannot contain them. The Rain Dinners page has the Koala Mercenaries try to stop Luffy (Qref chap=169 ep=106). Episode 106 and chapter 169 both tell the trap: the casino staff lead them to a VIP room, they fall into a seastone cage and Smoker falls with them (Smoker page, Qref chap=169 page=7 ep=106), Smoker explains seastone as the sea in solid form (Seastone page, Qref chap=169 page=11 ep=106) and Crocodile greets his captives (Crocodile/History, Qref chap=169 page=11-13 ep=106). The story and the captured step share 106/169 (#2160). Vivi’s arrival and Crocodile’s fruit are chapter 170, so the story stops before them. https://onepiece.fandom.com/wiki/Episode_106',
+    },
     111: {
       source: 'https://onepiece.fandom.com/wiki/Episode_111',
       note: 'Candidate was the 110–111 range; 110 ends on the hook impaling Luffy, but Crocodile burying him in the quicksand and leaving happens in 111, so the story is filed there.',
@@ -240,6 +244,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_83',
       note: 'Episode 83: Vivi and Usopp find Zoro after the avalanche, they reach Bighorn, Wapol’s soldiers keep the villagers from unearthing Dalton, Zoro takes a soldier’s coat and the villagers thank him (episode 81 has him start training to keep warm). Chapter 139 holds the same: an almost naked Zoro training when the avalanche struck, the guards in the way, one beaten and his warm clothes taken. https://onepiece.fandom.com/wiki/Chapter_139',
     },
+    106: {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_169',
+      note: 'Chapter 168 (episode 105 tells the same): the crew splits up in Rainbase and Zoro runs at the sight of Tashigi; Luffy, Zoro, Nami and Usopp reach the casino with Smoker behind them. Chapter 169 notes: Marine handcuffs and cells are seastone, and the Seastone page cites Smoker on Marine prisons at chap=169 page=11 ep=106. How Zoro meets Nami and Usopp differs (he beats the agents chasing them in the chapter, they find him at the casino in the episode), so the story leaves it out. The trap, the cage, Smoker’s seastone line and Crocodile’s greeting are sourced in monkey-d-luffy’s 106 note; the story shares 106/169 with the captured step (#2160) and stops before chapter 170. https://onepiece.fandom.com/wiki/Episode_106',
+    },
     119: {
       source: 'https://onepiece.fandom.com/wiki/Episode_119',
       note: 'Mr. 1 begins turning to steel at the end of episode 118; Zoro’s realisation about the breath of all things and his defeat of Mr. 1 both happen within 119.',
@@ -334,6 +342,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_63',
       note: 'Episode 63 and chapter 105: the useless compass, Crocus on the Log Pose, the one the pair left on the ship broken in Luffy and Sanji’s scuffle, Nami kicking both, Crocus’s own Log Pose given in thanks, and the ride to the pair’s home town. Mr. 9 opens at chapter 107, after this chapter, so the pair stay “the two strangers”, and Whisky Peak (episode 64, chapter 106) stays “their home town”. https://onepiece.fandom.com/wiki/Chapter_105',
     },
+    74: {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_121',
+      note: 'Chapter 121 short summary: Nami and Zoro have been captured thanks to Mr. 3’s wax traps; Mr. 5 and Miss Valentine deliver Vivi to Mr. 3, who builds the candle stand that will turn the three into wax figures; Brogy learns how his duel was rigged, tries to stand and is hit by Mr. 5’s bombs. Episode 74 tells the same (Mr. 3 explains the rigging himself, so the story says only that Brogy learns it). Nami/History, Qref chap=121 ep=74. Shares 74/121 with her captured step (#2160). Zoro’s attempt to cut off his legs and the rescuers’ arrival are chapter 122, so the story stops before them; how Nami fell into the trap (chapter 119) is not told in either medium, so the story does not say. https://onepiece.fandom.com/wiki/Episode_74',
+    },
     78: {
       source: 'https://onepiece.fandom.com/wiki/Episode_78',
       note: 'Episode 78: Nami faints with fever, there is no doctor, she gets up pretending to be well, senses the wind and has the ship change course, and a cyclone appears where they would have been. Chapter 129 ends on her collapse and chapter 130 (“Maximum Speed”) has the fever, Vivi’s urgency over Alabasta, and the cyclone avoided, with Vivi impressed by Nami’s feel for the weather, so the story takes 130. https://onepiece.fandom.com/wiki/Chapter_130',
@@ -341,6 +353,10 @@ export const CHRONICLE_SOURCES = {
     84: {
       source: 'https://onepiece.fandom.com/wiki/Episode_84',
       note: 'Episode 84, which adapts chapters 139 and 140 (box): Kureha tells Nami she would have died in two more days and must stay three more, Chopper looks after her, Nami asks him to be the crew’s doctor, he declines, and Kureha explains it will not be easy and tells his past. In chapter 140 Nami’s request, Chopper’s refusal and Kureha’s explanation all fall in the same chapter. https://onepiece.fandom.com/wiki/Chapter_140',
+    },
+    106: {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_169',
+      note: 'Chapter 168 and episode 105: the crew splits up to lose the Marines, Nami runs with Usopp (Baroque Works agents chase them in the chapter, Marines in the episode, so the story says neither), and Vivi is separated from them. Where they meet the others differs (Zoro finds them in the street in the chapter, they find him at the casino in the episode), so the story gives no place. Chapter 169 has Crocodile name Vivi as the one he awaits, but episode 106 has him wait for a guest of honour and names her only when she arrives, so the story says only that he waits for a guest of honour (review round 1, #2167). The trap, the cage, Smoker’s seastone line and Crocodile’s greeting are sourced in monkey-d-luffy’s 106 note; the story shares 106/169 with the captured step (#2160) and stops before chapter 170. https://onepiece.fandom.com/wiki/Episode_106',
     },
     118: {
       source: 'https://onepiece.fandom.com/wiki/Episode_118',
@@ -411,6 +427,10 @@ export const CHRONICLE_SOURCES = {
     76: {
       source: 'https://onepiece.fandom.com/wiki/Episode_76',
       note: 'Episode 76: Usopp burns the painted shirt with a flaming shot, Karoo drags the oiled rope round the candle set, Luffy lights it with Mr. 3’s hair, the others are freed, Zoro beats Mr. 5 and Nami and Vivi beat Miss Valentine. In the manga the tea is chapter 124, the rope and the fire chapter 125, and the freeing and both defeats chapter 126 (“Zoro defeats Mr. 5 with Usopp’s help”), so the story takes 126. https://onepiece.fandom.com/wiki/Chapter_126',
+    },
+    106: {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_169',
+      note: 'Chapter 168 and episode 105: Luffy and Usopp go for water and walk into the bar where Smoker and Tashigi sit (Crocodile/History, Qref chap=168 page=19 ep=105); the chase splits the crew, and Usopp reaches the casino with Nami. The trap, the cage, Smoker’s seastone line and Crocodile’s greeting are sourced in monkey-d-luffy’s 106 note; the story shares 106/169 with the captured step (#2160) and stops before chapter 170. https://onepiece.fandom.com/wiki/Episode_106',
     },
     115: {
       source: 'https://onepiece.fandom.com/wiki/Episode_115',
@@ -1584,9 +1604,13 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_53',
       note: 'Smoker is about to finish Luffy when a mysterious figure (unidentified on-screen) releases a strong gust of wind, saving Luffy and letting the crew escape Loguetown by sea. The figure is Dragon, but his identity is not revealed at this point, so the story leaves him unnamed.',
     },
+    106: {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_169',
+      note: 'Chapter 169: Smoker runs into the casino after Luffy and falls into the cage with them; the chapter notes say the cell bars and his jitte are seastone and that Marine handcuffs and cells are made of it. Episode 106 has him hit Luffy with the seastone tip of his jitte and explain the same. The trap, the cage, Smoker’s seastone line and Crocodile’s greeting are sourced in monkey-d-luffy’s 106 note; the story shares 106/169 with the captured step (#2160) and stops before chapter 170. https://onepiece.fandom.com/wiki/Episode_106',
+    },
     109: {
       source: 'https://onepiece.fandom.com/wiki/Episode_109',
-      note: 'Crocodile’s underwater base floods; the Straw Hats and Smoker escape the cell together. Episode 108’s summary confirms the room fills with water on a timer, and Luffy tells Zoro to save Smoker as they flee.',
+      note: 'Crocodile’s underwater base floods; the Straw Hats and Smoker escape the cell together. Episode 108’s summary confirms the room fills with water on a timer, and Luffy tells Zoro to save Smoker as they flee. Pinned at chapter 176, where Mr. 3’s wax key opens the cage and Zoro carries Smoker out on Luffy’s order: the story and his alive step share 109/176 (#2160). Rewritten after the independent verifier (#2167): Chapter 176 short summary has everyone swim to the surface, Smoker carried by Zoro, Smoker ask why, Zoro answer that it was Luffy’s order, and Smoker not arrest them; episode 109’s long summary has him let the Straw Hats off after Luffy tells Zoro to save him. Why he lets them go differs (annoyed by Luffy’s illogical behaviour in the chapter, his view of Luffy changing in the episode, surprised on Smoker/History), so the story gives no feeling (review round 1, #2167). Crocodile leaves the flooding room in chapter 174 and episode 108 (Arabasta Arc, Qref c174 ep=108). Eaters already know they cannot swim, so the story does not have him discover it. https://onepiece.fandom.com/wiki/Chapter_176',
     },
     127: {
       source: 'https://onepiece.fandom.com/wiki/Episode_127',
