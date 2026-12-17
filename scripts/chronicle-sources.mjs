@@ -4195,7 +4195,7 @@ export const CHRONICLE_SOURCES = {
     },
     '150:231': {
       source: 'https://onepiece.fandom.com/wiki/Episode_150',
-      note: 'Chapter 231 and episode 150: Bellamy’s crew beats Cricket, Masira and Shoujou and takes the gold, “no right”, Bellamy’s “grow up, dreams do not come true”, Cricket’s chicken retort, the crew finding them beaten, “forget the gold”, the alliance will still refit the ship, Luffy leaving for Mock Town, Zoro’s “you would need a sword”. Who struck whom is left general. https://onepiece.fandom.com/wiki/Chapter_231',
+      note: 'Chapter 231 and episode 150: Bellamy’s crew beats Cricket, Masira and Shoujou and takes the gold, Cricket’s protest that they have no right, Bellamy telling him to grow up because dreams do not come true, Cricket’s chicken retort, the crew finding them beaten, Cricket telling them to forget the gold, the alliance will still refit the ship, Luffy leaving for Mock Town, Zoro warning that stopping him would take a sword. Who struck whom is left general. https://onepiece.fandom.com/wiki/Chapter_231',
     },
     '152:235': {
       source: 'https://onepiece.fandom.com/wiki/Episode_152',
@@ -4279,7 +4279,7 @@ export const CHRONICLE_SOURCES = {
     },
     '171:261': {
       source: 'https://onepiece.fandom.com/wiki/Episode_171',
-      note: 'Chapters 260–261 and episode 171: “stop, it is useless”, the breath dial and burn bazooka through a tree, the kick, the simultaneous bazookas, both thrown back, “are you dead”, “no”, Luffy gone, strength saved for Enel. Nola stays unnamed. https://onepiece.fandom.com/wiki/Chapter_261',
+      note: 'Chapters 260–261 and episode 171: Luffy calling the shots useless, the breath dial and burn bazooka through a tree, the kick, the simultaneous bazookas, both thrown back, Wyper asking whether Luffy is dead and Luffy denying it, Luffy gone, strength saved for Enel. Nola stays unnamed. https://onepiece.fandom.com/wiki/Chapter_261',
     },
     '187:292': {
       source: 'https://onepiece.fandom.com/wiki/Episode_187',
