@@ -14,10 +14,11 @@ The stage-5 rules (`game-of-thrones-season-5-places.md`), with the issue's
 scope:
 
 - **What is filed.** A place a scene of the stage is set in for the first time,
-  in either medium. Places only named stay out (#1941), and so does a place a
-  medium visits without naming it. Roads and camps are not filed; rooms,
-  buildings and gates inside a filed place fold into it; regions stay regions.
-  Places filed in earlier stages are not filed again.
+  in either medium. A place a medium visits without naming it stays out. #1941
+  left out the places only named; the owner reversed that (#2074, 2026-12-16),
+  and "Named only (#2110)" below searches them as stages 1 to 5 did. Roads and
+  camps are not filed; rooms, buildings and gates inside a filed place fold into
+  it; regions stay regions. Places filed in earlier stages are not filed again.
 - **Gates.** A place opens in each medium at its first explicit naming signal
   inside the stage: a name said aloud or a caption, and for places a POV
   character's close-third narration (the 2026-11-13 rule). A chapter page's
@@ -85,6 +86,83 @@ Little Rhoyne to Volantis, around the Rhoyne's own point. The Isle of Cedars
 stands on the map's own island. The map draws no island for the Three Sisters,
 so Sisterton stands on the Vale's shore of the Bite (owner check). No region
 gains its first place, in either medium.
+
+## Named only (#2110): none filed
+
+The places season 6 and _A Dance with Dragons_ both name without visiting them,
+searched under #2074 (owner, 2026-12-16) with the stage-1 to stage-5 rule
+(#1035, `filing-records` §2): a place both media name inside the stage, gated at
+its first naming in each medium, `filedHere: []`; a region stays a region. A
+place only one medium names is left out, as every earlier stage left it out
+(season 1 #1035, season 2 #1476, season 5 #1838): none filed a one-medium
+named-only place as a `source` record.
+
+**Search.** Book side: the Place row and the synopsis of every cached chapter
+page of A Wiki of Ice and Fire from the prologue (272) to the epilogue (344),
+and their "Mentions" rows, which name no place on their own. Show side: the
+Locations and Mentions of the ten season 6 Appearances pages, and the premise,
+synopsis and quotes of the ten episode pages (pinned since #1941). Each name one
+side gives was crossed with the other, and each book-side name was checked on
+its Game of Thrones Wiki page for a season 6 citation (`GOT601` to `GOT610`).
+
+**Result.** No place passes: season 6 names on screen only two places no stage
+has filed, and _A Dance with Dragons_ names neither in a Place row or a
+synopsis. The places both media name in the stage were all filed in stages 1
+to 6. The issue files no record, so no map point, drawing or test.
+
+### Out, with the reason
+
+- **Named on screen, the books' Mentions only**: the Jade Sea. The show names it
+  in "Home" (52), Balon to Euron of "a storm on the Jade Sea" (the place page's
+  `GOT602`, the episode's quotes). Tyrion II (277) and The Merchant's Man (278)
+  list it only under Mentions (owner check: their text may name it).
+- **Named on screen only**: Castle Cerwyn, Sansa to Jon in "The Broken Man"
+  (57), "If we went down to Castle Cerwyn" (the place page's `GOT607`). No
+  chapter page of the stage lists the castle; Jon IV (289) has only House
+  Cerwyn, under Mentions.
+- **Visited on screen, never named there; the books name it**: the Tower of Joy
+  (53, 60; The Turncloak, 313, Lady Dustin's grievance) and Sea Dragon Point
+  (55, the kingsmoot; The Wayward Bride, 298). One medium names each, and the
+  show's visit unnamed does not count (#1941); owner check. Runestone (54): no
+  chapter of the stage names it.
+- **Visited, #1941's rules**: the cave of the three-eyed raven (Bran II, 285,
+  the Place row; the show's never named, a descriptor), the crofters' village
+  (The King's Prize, 314, and The Sacrifice, 334), Dragonstone in the Dothraki
+  sea (343, named like the island), the Summer Sea (305, the ship), the Sorrows
+  (290, folded into Chroyane). Deepwood Motte is filed (stage 2, #1476) and the
+  stage visits it: The Wayward Bride (298) is set there and Jon VII (307)
+  reports it retaken, and the show visits it in "The Broken Man" (57). Its visit
+  is not filed, and #1941 hands earlier places' visits to #1939 (owner check,
+  also raised in #2187).
+- **Roads**: the Valyrian road (277), the demon road (278), the kingsroad.
+- **Inside filed places**: on the show's side, the Long Bridge and the Red
+  Temple (Volantis), the Temple of the Dosh Khaleen and the Godsway (Vaes
+  Dothrak), the Great Pyramid and the Horse Gate (Meereen), the Hall of Faces
+  (the House of Black and White), the Titan of Braavos and Sheelba Square
+  (Braavos; the square is the show's alone), the Black Cells, the throne room,
+  Maegor's Holdfast, the Tower of the Hand and the Guildhall (the Red Keep and
+  King's Landing), the Hightower (Oldtown), Mormont Keep (Bear Island); in the
+  books, Barrow Hall (Barrowton), Breakwater (Sisterton), the New Castle, the
+  Wolf's Den and the Merman's Court (White Harbor), Daznak's Pit and the
+  fighting pits (Meereen), the Merchant's House (Volantis), Pynto's, the Inn of
+  the Green Eel and the Purple Harbor (Braavos), Pisswater Bend (King's
+  Landing), Hardin's Tower and the King's Tower (Castle Black), and Winterfell's
+  halls and godswood.
+- **A house, not its seat**: Hornwood. The show names House Hornwood among Jon's
+  allies (55, 57), never the castle; the books list the house under Mentions.
+- **Named in the books only**: no season 6 Appearances or episode page names
+  them, and their Game of Thrones Wiki pages cite no season 6 episode (or the
+  wiki has none). Andalos (277), the Disputed Lands (278), Greyguard and Icemark
+  (279), the Little Rhoyne (280), Ny Sar (286, only passed), New Ghis (299),
+  Oldcastle, Ramsgate, the Sheepshead Hills, Skagos, the White Knife and Widow's
+  Watch (301), Long Lake (303), Deep Lake, Fair Isle, the Long Barrow and Sable
+  Hall (307), High Hermitage (310), the Gulf of Grief (312), the Rills (313),
+  the valley of the Thenns (321), the Worm River (327), Summerhall (339) and the
+  Skahazadhan (343).
+- **Regions and lands**: Slaver's Bay, Dorne, the North, the Riverlands, the
+  Vale, the Westerlands, the Reach, the Stormlands, the Crownlands, the Iron
+  Islands, the Gift, beyond the Wall, Essos and Westeros; Cape Wrath, the Three
+  Sisters and Sweetsister (#1941); the Land of Always Winter.
 
 ## Open points
 
