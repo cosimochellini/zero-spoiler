@@ -1436,7 +1436,9 @@
       "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_(episode)",
       "https://gameofthrones.fandom.com/wiki/Unbowed,_Unbent,_Unbroken",
       "https://gameofthrones.fandom.com/wiki/The_Gift",
-      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy"
+      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_38",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Epilogue"
     ],
     "unverified": [
       "Episode gate 1 is Fandom’s first appearance; no source quotes her name said aloud in season 1 episode 1 (or 2). Check when the show first names her.",
@@ -1444,8 +1446,9 @@
       "Necklace (#1286): first shown in “The House of Black and White” (episode 42, Fandom synopsis and trivia: Cersei knows the lion pendant as Myrcella’s), not in episode 41 as the audit had it; the books have no such necklace, so the stage is the show’s alone, ordered at chapter 344; episode not viewed.",
       "Death (#1286): “Mother’s Mercy” (episode 50, Fandom DeathEp, ref GOT510); the books leave her alive, so the stage and the status are the show’s alone, ordered at chapter 344; episode not viewed.",
       "Stage-2 step (#1463): sent to Dorne at 16 / 115, from the Game of Thrones Wiki's \"The Old Gods and the New\" (Tyrion IX).",
-      "Stage 5 (#1843): wounded in the plot to crown her at 247, books only (The Queenmaker, Chapter 21: blood streams down her arms; episode 46 orders it); scarred at 266, books only (The Princess in the Tower, Chapter 40: Gerold Dayne’s blow left a scar on her face; episode 49 orders it). Sent home to King’s Landing at 49 / 310: Doran agrees in “The Dance of Dragons”; the books tell it in The Watcher of A Dance with Dragons (Chapter 38, site 310, the episode page’s “In the books” list), a later book threshold kept (#852). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire’s cached chapter synopses and Character Lists, show facts from the Game of Thrones Wiki.",
-      "Chronicles (#1867): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (The Captain of Guards, The Soiled Knight, The Queenmaker and The Princess in the Tower); the chapters’ own text was not read. Show stories past site 271 (The Watcher of A Dance with Dragons, 310, and Myrcella’s death step, 344) only order the stories (#852)."
+      "Stage 5 (#1843): wounded in the plot to crown her at 247, books only (The Queenmaker, Chapter 21: blood streams down her arms; episode 46 orders it); scarred at 266, books only (The Princess in the Tower, Chapter 40: Gerold Dayne’s blow left a scar on her face; episode 49 orders it). Called home to King’s Landing (reworded by #1991) at 49 / 310: Doran agrees in “The Dance of Dragons”; the books tell it in The Watcher of A Dance with Dragons (Chapter 38, site 310, the episode page’s “In the books” list), a later book threshold kept (#852). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire’s cached chapter synopses and Character Lists, show facts from the Game of Thrones Wiki.",
+      "Chronicles (#1867): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (The Captain of Guards, The Soiled Knight, The Queenmaker and The Princess in the Tower); the chapters’ own text was not read. Show stories past site 271 (The Watcher of A Dance with Dragons, 310, and Myrcella’s death step, 344) only order the stories (#852).",
+      "Stage 6 (#1991): the role at 49 / 310 now reads \"Princess called home to King's Landing\". At 310 Ser Balon asks for her and Doran charges Nymeria with taking her (The Watcher, Chapter 38). In the epilogue (344) the council speaks of her coming marriage, so her show death at 50 stays ordered at 344. Neither the episodes nor the books were viewed (#1991)."
     ]
   },
   "tommen-baratheon": {
@@ -3216,13 +3219,15 @@
       "https://gameofthrones.fandom.com/wiki/Lord_Snow",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_21",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#La_Cittadella",
-      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_45"
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_45",
+      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter"
     ],
     "unverified": [
       "Show gate: Aemon's line in episode 3 (Fandom ref GOT103); not viewed.",
       "Book gate: Tyrion III, Mormont tells Tyrion that Aemon has had letters from the Citadel; checked against the text.",
       "Form: the seat of an order, the Order of Maesters (owner, #1250); Oldtown, where it stands, is not named in season 1.",
-      "Visit 50 / 271 (#1838), the books' alone: Samwell V, Sam arrives and Alleras takes him to Marwyn. The show's Sam arrives in season 6; episode 50 only orders it."
+      "Visit 50 / 271 (#1838), the books' alone: Samwell V, Sam arrives and Alleras takes him to Marwyn. Episode 50 only orders it.",
+      "Visit 60 / 344 (#1991), the show's alone: \"The Winds of Winter\", Sam is let into the library and Gilly and the baby are kept out. The episode lists Samwell V (271), which the books' visit holds, so 344 orders it, as it does Sam's role of the scene. Neither the episodes nor the books were viewed (#1991)."
     ]
   },
   "horn-hill": {
@@ -3230,11 +3235,13 @@
       "https://gameofthrones.fandom.com/wiki/Horn_Hill",
       "https://gameofthrones.fandom.com/wiki/Cripples,_Bastards,_and_Broken_Things",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_26",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco",
+      "https://gameofthrones.fandom.com/wiki/Blood_of_My_Blood"
     ],
     "unverified": [
       "Show gate: Sam's line in episode 4 (Fandom ref GOT104); not viewed.",
-      "Italian: \"Collina del Corno\" is the books' form; Italian Wikipedia does not name it, and the dub form is unconfirmed (owner, #1249)."
+      "Italian: \"Collina del Corno\" is the books' form; Italian Wikipedia does not name it, and the dub form is unconfirmed (owner, #1249).",
+      "Visit 56 / 344 (#1991), the show's alone: \"Blood of My Blood\", Sam brings Gilly and the baby, and leaves with them by night. No chapter goes there, so 344 orders it. Neither the episodes nor the books were viewed (#1991)."
     ]
   },
   "dragonstone": {
@@ -7289,13 +7296,15 @@
       "https://iceandfire.fandom.com/wiki/Prologue_-_A_Clash_of_Kings",
       "https://iceandfire.fandom.com/wiki/Oldtown",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Vecchia_Citt%C3%A0",
-      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Prologue"
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Prologue",
+      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter"
     ],
     "unverified": [
       "Show gate 11: \"The North Remembers\"'s Appearances page lists Oldtown among the places mentioned; the line is not quoted. Neither the episodes nor the books were viewed.",
       "Book gate 74 (the prologue): the Ice and Fire Wiki's chapter page lists Oldtown among the places mentioned.",
       "Italian: \"Vecchia Città\", Italian Wikipedia's places page.",
-      "Visit 41 / 226 (#1838), the books' alone: the prologue, Pate at the Quill and Tankard and the alchemist in the alley. The show reaches the city in season 6; episode 41 only orders it. The inn folds into the city."
+      "Visit 41 / 226 (#1838), the books' alone: the prologue, Pate at the Quill and Tankard and the alchemist in the alley. Episode 41 only orders it. The inn folds into the city.",
+      "Visit 60 / 344 (#1991), the show's alone: \"The Winds of Winter\", Sam and Gilly arrive as the white ravens fly. Chapter 344 only orders it, as it does Gilly's role of the scene. Neither the episodes nor the books were viewed (#1991)."
     ]
   },
   "missandei": {
@@ -7972,7 +7981,8 @@
       "Drawing (#1646): the stump of the hand he lost for thieving in Tyrosh, as Chett remembers it in the prologue (144); A Dance with Dragons' Bran I has it bound in leather (A Wiki of Ice and Fire, Ollo Lophand). The sleeve, its cuff and the leather's crossing are drawn by eye; the leather is A Dance with Dragons' detail. Qhorin Halfhand's hand is the precedent for a body part as the object.",
       "Stages (#1646): his death, 276, the books' alone: Coldhands' ravens kill the deserters in the haunted forest, and Summer finds the largest of five black-clad bodies, its hand missing and the stump bound in leather, its throat slashed, in Bran I of A Dance with Dragons (chapter 4, site 276; A Wiki of Ice and Fire, Ollo Lophand). The arm is laid down on its side. Status deceased at 276; \"First of His Name\" (episode 35), where the show ends the mutineers at Craster's Keep, only orders it. Owner check: the chapter does not name him, and the identification is the wiki's.",
       "Drawing (#1667): the arm now rests on its elbow in 3/4, the sleeve along the ground and the bound stump raised with its cut end as an ellipse, because the upright forearm read as a bottle at 56 px. The death stage keeps the earlier arm laid on its side. Drawn by eye.",
-      "Chronicles (#1664): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read."
+      "Chronicles (#1664): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
+      "Stage 6 check (#1991): his death at 276 rests on his A Wiki of Ice and Fire page, which names him as the largest of the five bodies with a missing hand; the cached synopsis of Bran I (Chapter 4) does not name him. Neither the books nor the episodes were viewed."
     ]
   },
   "clubfoot-karl": {
@@ -9172,14 +9182,16 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_40",
       "https://iceandfire.fandom.com/wiki/Arianne_Martell",
       "https://awoiaf.westeros.org/index.php/Nymeria_Sand",
-      "https://awoiaf.westeros.org/index.php/Arianne_Martell"
+      "https://awoiaf.westeros.org/index.php/Arianne_Martell",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_38"
     ],
     "unverified": [
       "Book gate 228: The Captain of Guards (Chapter 2): Princess Arianne greets her father in the Old Palace. The line that names her is not quoted on the page (no scene-level quote seen); The Soiled Knight (Chapter 13, 239) is the next candidate. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire’s cached chapter synopses and Character Lists, show facts from the Game of Thrones Wiki.",
       "Steps: captured at 247 (The Queenmaker, Chapter 21: Areo Hotah’s men take her on the Greenblood); her father’s heir at 266 (The Princess in the Tower, Chapter 40: Doran tells her Dorne will be hers, and keeps her in the Spear Tower). Free at 310: Doran has her released from the Spear Tower with Obara, Nym and Tyene in The Watcher of A Dance with Dragons (Chapter 38; A Wiki of Ice and Fire, Nymeria Sand, citing ADWD 38), a later book threshold kept (#852). Episodes 42, 46 and 49 only order them. The show has no Arianne.",
       "Italian: Italian Wikipedia, Casa Martell#Arianne Martell; “Palazzo Vecchio” renders the Old Palace and has no form there, the Mondadori form not checked.",
       "Drawing (#1851), the books’ alone as the record is: her headband of copper suns, in 3/4. A Wiki of Ice and Fire’s Arianne Martell page cites The Captain of Guards (Chapter 2, site 228) for “a headband of copper suns” (her copper snake armlet is The Soiled Knight’s, 239, and not drawn). Owner checks: the number of suns (five), their rays and the band’s depth are drawn by eye. Her capture (247) is a state of the body and her heir step (266) a role; neither is a stage. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye.",
-      "Chronicles (#1867): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (The Captain of Guards, The Soiled Knight, The Queenmaker and The Princess in the Tower); the chapters’ own text was not read. Show stories past site 271 (The Watcher of A Dance with Dragons, 310, and Myrcella’s death step, 344) only order the stories (#852)."
+      "Chronicles (#1867): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (The Captain of Guards, The Soiled Knight, The Queenmaker and The Princess in the Tower); the chapters’ own text was not read. Show stories past site 271 (The Watcher of A Dance with Dragons, 310, and Myrcella’s death step, 344) only order the stories (#852).",
+      "Stage 6 (#1991), pins checked, none moved: free at 310, where she sits beside her father at the feast and stays with him after the Sand Snakes leave (A Wiki of Ice and Fire, Arianne Martell). Her role as his heir holds to the end of A Dance with Dragons. Neither the episodes nor the books were viewed (#1991)."
     ]
   },
   "gerold-dayne": {

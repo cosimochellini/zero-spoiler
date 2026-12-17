@@ -4647,8 +4647,10 @@ export const SEASON_2_PLACES: Record<
     },
     filedHere: [],
     // #1838: the first visit, the books' alone, the prologue of A Feast for
-    // Crows (site chapter 226). The show reaches the city in season 6,
-    // past the stage; episode 41, which orders Pate, only orders it.
+    // Crows (site chapter 226); episode 41, which orders Pate, only orders
+    // it. #1991: the show's own, "The Winds of Winter" (episode 60; Game of
+    // Thrones Wiki), ordered at 344 as Gilly's role of the same scene is and
+    // the Citadel's visit must be, though the episode lists Samwell V (271).
     visits: [
       {
         episode: 41,
@@ -4657,6 +4659,15 @@ export const SEASON_2_PLACES: Record<
         value: {
           it: 'Pate, un novizio della Cittadella, aspetta tutta la notte un alchimista in una locanda. All’alba, in un vicolo, Pate consegna all’alchimista una chiave rubata in cambio di una moneta d’oro.',
           en: 'Pate, a novice of the Citadel, waits all night at an inn for an alchemist. At dawn, in an alley, Pate hands the alchemist a stolen key for a gold coin.',
+        },
+      },
+      {
+        episode: 60,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Samwell Tarly e Gilly arrivano in città con il bambino, mentre decine di corvi bianchi annunciano l’inverno.',
+          en: 'Samwell Tarly and Gilly reach the city with her baby, as dozens of white ravens announce the winter.',
         },
       },
     ],

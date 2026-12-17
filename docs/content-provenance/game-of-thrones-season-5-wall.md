@@ -110,8 +110,8 @@ Steps in the module that first filed each, as episode / site chapter.
   to let him go to Oldtown in Aemon's place; Samwell I: Jon sends him by sea
   with Gilly and Aemon). The books alone add "Brother of the Night's Watch, at
   the Citadel to train as a maester" at 271 (Samwell V, where Alleras takes him
-  to Marwyn), ordered at 50 as Alleras and Marwyn are; the show reaches the
-  Citadel in season 6.
+  to Marwyn), ordered at 50 as Alleras and Marwyn are; the show's own step is at
+  60 (#1961).
 - Gilly (`season-2.ts`), role "Craster's daughter, leaving the Wall with Samwell
   Tarly" at 50 / 231 (the same scenes).
 - Aemon (`season-1.ts`), the books' alone: his single role becomes a timeline,

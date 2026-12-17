@@ -746,7 +746,9 @@ book gate falls (56 / 96); his drawing waits for #1962. In the show it steps
 Ellaria's rise in Dorne with Obara and the deaths it brings, Olenna's alliance,
 and Sam's and Gilly's road by Horn Hill to the Citadel; in the books, the
 errands Prince Doran gives the Sand Snakes and Ser Balon's hunt for Gerold
-Dayne. Its inventory is
+Dayne. The check of the earlier records (#1991) adds the show's first visits to
+Horn Hill (56), Oldtown and the Citadel (60), and rewords Myrcella's shared role
+at 49 / 310. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
@@ -1180,6 +1182,6 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Dated timelines        | 1632                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
-| Later visits to places | 47                                                                                      |
+| Later visits to places | 50                                                                                      |
 
 <!-- End of the generated counts. -->
