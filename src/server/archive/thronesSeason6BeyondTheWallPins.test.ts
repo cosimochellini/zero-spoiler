@@ -33,6 +33,14 @@ const STEPS: {
     episode: 40,
     chapter: 285,
   },
+  // "The Old Gods and the New" and Theon IV of A Clash of Kings.
+  {
+    id: 'hodor',
+    en: 'On the run with Bran and Rickon Stark',
+    it: 'In fuga con Bran e Rickon Stark',
+    episode: 16,
+    chapter: 124,
+  },
   // "Dark Wings, Dark Words" and Bran VII of A Clash of Kings.
   {
     id: 'hodor',
@@ -59,8 +67,11 @@ const STEPS: {
   },
 ]
 
-/** The crow opens where Bran meets him, in "The Children" and Bran II. */
-const CROW = { id: 'three-eyed-crow', episode: 40, chapter: 285 }
+/**
+ * The crow opens in "The Children" and, in the books, at Bran III: no quote
+ * read says his name in Bran II (285), where Bran meets him.
+ */
+const CROW = { id: 'three-eyed-crow', episode: 40, chapter: 306 }
 
 /**
  * The show's own status steps of the inventory, by the episode that tells
@@ -146,6 +157,15 @@ function statusAt(id: string, unit: Unit, count: number): unknown {
   )
 }
 
+/** The affiliation a reader at this bookmark sees on the crow. */
+function crowAffiliation(bookmark: Bookmark): unknown {
+  return archive.latestOf(
+    readerFor(archive, bookmark, 'en'),
+    character(CROW.id),
+    'affiliation',
+  )
+}
+
 /** The crow's whole page for a reader at this bookmark, as JSON. */
 function crowPage(bookmark: Bookmark): string {
   return JSON.stringify(
@@ -166,7 +186,7 @@ describe.each(
 
 describe('the three-eyed crow in both media', () => {
   it.each(gateCases([CROW], archive.series))(
-    'opens by $unit in $locale where Bran meets him, not one before',
+    'opens by $unit in $locale at its gate, not one before',
     ({ before, locale, reached }) => {
       expect(opened(CROW.id, readerFor(archive, before, locale))).toBe(false)
       expect(opened(CROW.id, readerFor(archive, reached, locale))).toBe(true)
@@ -179,7 +199,27 @@ describe('the three-eyed crow in both media', () => {
     expect(crowPage(otherCeiling('chapter'))).not.toContain('Brynden')
   })
 
+  it('opens on screen as a greenseer, alive and sworn to no one', () => {
+    const gate = bookmarkAt('episode', CROW.episode)
+
+    expect(statusAt(CROW.id, 'episode', CROW.episode)).toBe('alive')
+    expect(roleAt(CROW.id, gate)).toStrictEqual({
+      en: 'Greenseer in the cave beyond the Wall',
+      it: 'Veggente verde nella grotta oltre la Barriera',
+    })
+    expect(crowAffiliation(gate)).toStrictEqual({
+      en: 'No allegiance',
+      it: 'Nessuna fedeltà',
+    })
+  })
+
   it('is alive in the cave to the end of the books', () => {
+    const gate = bookmarkAt('chapter', CROW.chapter)
+
+    expect(crowAffiliation(gate)).toStrictEqual({
+      en: 'No allegiance',
+      it: 'Nessuna fedeltà',
+    })
     expect(statusAt(CROW.id, 'chapter', CROW.chapter)).toBe('alive')
     expect(statusAt(CROW.id, 'chapter', DANCE.last)).toBe('alive')
   })

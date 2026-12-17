@@ -1893,7 +1893,7 @@ const STORIES: Row[] = [
     id: 'three-eyed-crow',
     medium: 'show',
     episode: 40,
-    chapter: 285,
+    chapter: 306,
     title: 'Among the roots',
   },
   {
@@ -2082,7 +2082,7 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   { id: 'coldhands', episode: 30, chapter: 200 },
   { id: 'karl-tanner', episode: 34, chapter: 276 },
   { id: 'cotter-pyke', episode: 40, chapter: 222 },
-  { id: 'three-eyed-crow', episode: 40, chapter: 285 },
+  { id: 'three-eyed-crow', episode: 40, chapter: 306 },
   { id: 'mag-the-mighty', episode: 40, chapter: 208 },
 ]
 

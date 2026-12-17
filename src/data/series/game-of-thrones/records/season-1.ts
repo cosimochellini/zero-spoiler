@@ -4408,9 +4408,19 @@ export const season1: ThronesSaga = {
             en: 'Servant at Winterfell',
           },
         },
-        // #1986: Winterfell is behind him once he carries Bran north, at
-        // Bran's own steps: "Dark Wings, Dark Words" (episode 22) and Bran
-        // VII of A Clash of Kings (chapter 143).
+        // #1986: he slips out of Winterfell with the boys and Osha, at her
+        // own step: "The Old Gods and the New" (episode 16) and Theon IV of
+        // A Clash of Kings (chapter 124).
+        {
+          episode: 16,
+          chapter: 124,
+          value: {
+            it: 'In fuga con Bran e Rickon Stark',
+            en: 'On the run with Bran and Rickon Stark',
+          },
+        },
+        // #1986: he carries Bran north, at Bran's own step: "Dark Wings,
+        // Dark Words" (episode 22) and Bran VII (chapter 143).
         {
           episode: 22,
           chapter: 143,

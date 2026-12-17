@@ -67,7 +67,7 @@ const RECORDS: {
     chapter: 222,
     source: 'chapter',
   },
-  { id: 'three-eyed-crow', module: 'season-4', episode: 40, chapter: 285 },
+  { id: 'three-eyed-crow', module: 'season-4', episode: 40, chapter: 306 },
   { id: 'mag-the-mighty', module: 'season-3', episode: 40, chapter: 159 },
 ]
 
@@ -279,8 +279,8 @@ describe('the fourth season’s Wall and beyond cast', () => {
   it('gives an episode reader the show’s name for the three-eyed crow', () => {
     expect(crowPage('episode', 40)).toContain('"Three-Eyed Raven"')
     expect(crowPage('episode', 40)).not.toContain('"Three-Eyed Crow"')
-    expect(crowPage('chapter', 285)).toContain('"Three-Eyed Crow"')
-    expect(crowPage('chapter', 285)).not.toContain('"Three-Eyed Raven"')
+    expect(crowPage('chapter', 306)).toContain('"Three-Eyed Crow"')
+    expect(crowPage('chapter', 306)).not.toContain('"Three-Eyed Raven"')
   })
 })
 
@@ -401,7 +401,7 @@ const OWN_DRAWINGS: { gate: number; id: ArtId; unit: Unit }[] = [
   { id: 'coldhands', unit: 'chapter', gate: 200 },
   { id: 'cotter-pyke', unit: 'chapter', gate: 222 },
   { id: 'three-eyed-crow', unit: 'episode', gate: 40 },
-  { id: 'three-eyed-crow', unit: 'chapter', gate: 285 },
+  { id: 'three-eyed-crow', unit: 'chapter', gate: 306 },
   { id: 'mag-the-mighty', unit: 'chapter', gate: 159 },
 ]
 
