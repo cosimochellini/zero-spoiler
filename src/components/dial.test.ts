@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import {
+  GAME_OF_THRONES_SERIES,
   HUNTER_X_HUNTER_SERIES,
   ONE_PIECE_BOOKMARK,
 } from '~/lib/progress/series'
@@ -37,20 +38,38 @@ describe('the onboarding dial', () => {
     })
   })
 
+  it('restarts the GoT dial when switching between reordered storylines', () => {
+    const chapters = [38, 42]
+    expect(
+      switchUnit(
+        { mode: 'episode', value: 1 },
+        chapters,
+        GAME_OF_THRONES_SERIES,
+      ),
+    ).toStrictEqual({ mode: 'chapter', value: 1 })
+    expect(
+      switchUnit(
+        { mode: 'chapter', value: 42 },
+        chapters,
+        GAME_OF_THRONES_SERIES,
+      ),
+    ).toStrictEqual({ mode: 'episode', value: 1 })
+  })
+
   it('switches units without moving the story forward', () => {
-    expect(switchUnit({ mode: 'episode', value: 3 }, CHAPTER_AT)).toStrictEqual(
-      { mode: 'chapter', value: 7 },
-    )
-    expect(switchUnit({ mode: 'chapter', value: 6 }, CHAPTER_AT)).toStrictEqual(
-      { mode: 'episode', value: 2 },
-    )
-    expect(switchUnit({ mode: 'chapter', value: 1 }, CHAPTER_AT)).toStrictEqual(
-      { mode: 'episode', value: 1 },
-    )
+    expect(
+      switchUnit({ mode: 'episode', value: 3 }, CHAPTER_AT, ONE_PIECE_BOOKMARK),
+    ).toStrictEqual({ mode: 'chapter', value: 7 })
+    expect(
+      switchUnit({ mode: 'chapter', value: 6 }, CHAPTER_AT, ONE_PIECE_BOOKMARK),
+    ).toStrictEqual({ mode: 'episode', value: 2 })
+    expect(
+      switchUnit({ mode: 'chapter', value: 1 }, CHAPTER_AT, ONE_PIECE_BOOKMARK),
+    ).toStrictEqual({ mode: 'episode', value: 1 })
     // Episodes 3 and 4 both reach chapter 7: a round trip from 3 stays at 3.
-    expect(switchUnit({ mode: 'chapter', value: 7 }, CHAPTER_AT)).toStrictEqual(
-      { mode: 'episode', value: 3 },
-    )
+    expect(
+      switchUnit({ mode: 'chapter', value: 7 }, CHAPTER_AT, ONE_PIECE_BOOKMARK),
+    ).toStrictEqual({ mode: 'episode', value: 3 })
   })
 
   it('reads the latest step it has reached, in its own unit', () => {

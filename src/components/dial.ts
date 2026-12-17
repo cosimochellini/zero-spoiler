@@ -44,13 +44,22 @@ export function dialLast(
 }
 
 /**
- * The same moment in the other unit. `chapterAt` is the chapter each episode
+ * Convert where the story order permits it. `chapterAt` is the chapter each episode
  * reaches. Going back, the dial lands on the first episode that reaches the
  * chapter, so a round trip from episode 45 never comes back later than 45
  * when several episodes share a chapter; with none reaching it exactly, on
  * the last episode that does not pass it.
  */
-export function switchUnit(point: DialPoint, chapterAt: number[]): DialPoint {
+export function switchUnit(
+  point: DialPoint,
+  chapterAt: number[],
+  series: BookmarkSeries,
+): DialPoint {
+  // The show reorders book events, so the furthest adapted chapter can spoil either direction.
+  if (series.slug === 'game-of-thrones') {
+    return { mode: point.mode === 'episode' ? 'chapter' : 'episode', value: 1 }
+  }
+
   if (point.mode === 'episode') {
     return { mode: 'chapter', value: chapterAt[point.value - 1] ?? 1 }
   }
