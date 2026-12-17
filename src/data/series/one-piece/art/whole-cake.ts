@@ -953,7 +953,7 @@ export const wholeCakeArt = {
   // 786.
   'charlotte-pudding': [...PUDDING_TEA, shadow(80, 176, 70)],
 
-  // Her tribute of sweets as a dripping cake crowned by her bicorne.
+  // Her tribute of sweets (571) as a dripping cake crowned by the bicorne she wears at 786.
   'charlotte-linlin': [
     ...moved(BIG_MOM_BICORNE, 'translate(0 -35)'),
     {

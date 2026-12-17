@@ -171,7 +171,7 @@ export const thrillerBarkArt = {
     ...SEA.slice(1),
   ],
 
-  // His top hat and violin, the bow beside the strings. No shadow until
+  // His top hat and violin from 338 (ch. 443). No shadow until
   // he gets it back at 362 (ch. 467).
   'brook': [
     ...moved(BROOK_VIOLIN, 'translate(-8 0) rotate(16 78 100)'),
