@@ -2,7 +2,6 @@ import {
   type Drawings,
   moved,
   type Redrawings,
-  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import { ellipse, shadow } from '~/lib/svg/primitives'
@@ -94,8 +93,8 @@ const HAGYA_FOOT: Stroke[] = [
 
 /**
  * The small device of Rental Pod in 3/4, its outline in tint, the display
- * soft and the side hatched, with a receipt printing out of its top. The
- * ability's drawing and Hagya's stage keep it.
+ * soft and the side hatched, with a receipt printing out of its top: the
+ * ability's drawing. Hagya's own drawings leave it out (owner, #1330).
  */
 export const RENTAL_POD: Stroke[] = [
   {
@@ -245,25 +244,9 @@ export const CHIMERA_ANT_SQUADS_DRAWINGS = {
   ],
 } satisfies Drawings
 
-// Hagya's foot with the device of Rental Pod standing small and plain
-// beside it, a receipt printing out of its top: he first uses it in
-// chapter 248, which episode 104 adapts before episode 106 opens him.
-const HAGYA_RENTAL_POD: Stroke[] = [
-  ...HAGYA_FOOT,
-  ...moved(
-    softened(RENTAL_POD),
-    'translate(138 160) scale(0.42) translate(-81 -160)',
-  ),
-  { d: 'M4 163 H156', role: 'ambient', dashed: true },
-  shadow(76, 173, 64),
-]
-
 /** Their later stages, each with its true chapter pin. */
 export const chimeraAntSquadsRedrawn: Redrawings = {
   hagya: [
-    // Filed once per medium, as Knov's portal is (#2157).
-    { episode: 106, chapter: 248, source: 'episode', value: HAGYA_RENTAL_POD },
-    { episode: 106, chapter: 248, source: 'chapter', value: HAGYA_RENTAL_POD },
     // The same foot in its sandal laid on its side on the stone floor:
     // Morel's smoke fills Leol's lungs and he sinks and drowns, episode 107
     // / chapter 254. The wave he rides is his borrowed Nen, so it is not

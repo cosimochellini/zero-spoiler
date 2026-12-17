@@ -3536,10 +3536,10 @@ held to: every story below has a row, and every row below has a story.
 
 ## Flutter (`flutter`, threshold ep 100)
 
-| Entry (en title)           | Episode | Fandom page that settles it                              | Note                                                  |
-| -------------------------- | ------: | -------------------------------------------------------- | ----------------------------------------------------- |
-| Eyes above the forest      |     100 | https://hunterxhunter.fandom.com/wiki/Episode_100_(2011) | Checked Chapter 235, Chapter 236, Episode 100 (2011). |
-| Reconnaissance interrupted |     104 | https://hunterxhunter.fandom.com/wiki/Episode_104_(2011) | Checked Chapter 246, Chapter 248, Episode 104 (2011). |
+| Entry (en title)           | Episode | Fandom page that settles it                              | Note                                                                                                                                  |
+| -------------------------- | ------: | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Eyes above the forest      |     100 | https://hunterxhunter.fandom.com/wiki/Episode_100_(2011) | Checked Chapter 235, Chapter 236, Episode 100 (2011). #2157: the dragonflies, first shown in Chapter 237, are left out of this story. |
+| Reconnaissance interrupted |     104 | https://hunterxhunter.fandom.com/wiki/Episode_104_(2011) | Checked Chapter 246, Chapter 248, Episode 104 (2011).                                                                                 |
 
 ## Remora (`remora`, threshold ep 101)
 

@@ -1733,11 +1733,10 @@ describe('the first Chimera Ant redraw stages (#1326)', () => {
 // found by its literal path: the two rabbits Morel's smoke forms and the
 // four strokes of Knov's portal (edge, inner ring, hatching, symbols),
 // chapter 202, which episode 86, each record's own, adapts; Flutter's
-// dragonflies, chapter 237, in episode 100, his own; and Rental Pod's
-// device beside Hagya's foot, chapter 248, which episode 104 adapts before
-// episode 106 opens him. Each of these is filed once per medium. Zazan's
-// Queen Shot (96/224) and Pike's Love Shower (chapter 227, his record the
-// manga's) are one stage each.
+// dragonflies, chapter 237, in episode 100, his own. Each of these is
+// filed once per medium. Zazan's Queen Shot (96/224) and Pike's Love
+// Shower (chapter 227, his record the manga's) are one stage each. Each
+// mark leaves again with the death that redraws the record.
 const RABBIT =
   'M-9 0 Q-13 -10 -4 -13 Q2 -18 6 -14 Q9 -10 4 -8 Q3 -3 6 0 Z M1 -16 L-2 -27 Q0 -29 3 -17 M3 -16 L6 -26 Q8 -26 6 -15'
 const PORTAL = [
@@ -1748,8 +1747,6 @@ const PORTAL = [
 ]
 const DRAGONFLIES =
   'M14 30 l14 -7 M19 27.5 q-4 -6 -8 -3 M19 27.5 q2 -7 6 -6 M98 24 l14 -7 M103 21.5 q-4 -6 -8 -3 M103 21.5 q2 -7 6 -6 M120 36 l14 -7 M125 33.5 q-4 -6 -8 -3 M125 33.5 q2 -7 6 -6'
-const RENTAL_POD_BODY =
-  'M60 70 H96 Q100 70 100 74 V156 Q100 160 96 160 H60 Q56 160 56 156 V74 Q56 70 60 70 Z'
 const QUEEN_SHOT =
   'M150 64 l8 -5 M152 82 h9 M148 100 l8 5 M130 108 l3 8 M98 122 l-3 7'
 const LOVE_SHOWER = [
@@ -1765,6 +1762,7 @@ const NEN_SHOWN = [
     paths: [RABBIT, RABBIT],
     before: [ch(199), ch(200), ch(201)],
     shown: [ch(202), ep(86)],
+    after: [],
     stages: ['86/202 episode', '86/202 chapter'],
   },
   {
@@ -1772,6 +1770,7 @@ const NEN_SHOWN = [
     paths: PORTAL,
     before: [ch(200), ch(201)],
     shown: [ch(202), ep(86)],
+    after: [],
     stages: ['86/202 episode', '86/202 chapter'],
   },
   {
@@ -1779,20 +1778,15 @@ const NEN_SHOWN = [
     paths: [DRAGONFLIES],
     before: [ch(235), ch(236)],
     shown: [ch(237), ep(100)],
+    after: [ch(262), ep(110)],
     stages: ['100/237 episode', '100/237 chapter', '110/262'],
-  },
-  {
-    id: 'hagya',
-    paths: [RENTAL_POD_BODY],
-    before: [ch(192), ch(247)],
-    shown: [ch(248), ep(106)],
-    stages: ['106/248 episode', '106/248 chapter', '107/254'],
   },
   {
     id: 'zazan',
     paths: [QUEEN_SHOT],
     before: [ch(189), ch(223), ep(84), ep(95)],
     shown: [ch(224), ep(96)],
+    after: [ch(229), ep(97)],
     stages: ['96/224', '97/229'],
   },
   {
@@ -1800,6 +1794,7 @@ const NEN_SHOWN = [
     paths: LOVE_SHOWER,
     before: [ch(190), ch(226)],
     shown: [ch(227)],
+    after: [ch(228)],
     stages: ['97/227 chapter', '97/228 chapter'],
   },
 ] as const
@@ -1815,7 +1810,7 @@ describe('Nen drawn from the pair that shows it (#2148, #2152, #2157)', () => {
 
   it.each(NEN_SHOWN)(
     'draws $id’s Nen from its stage only',
-    ({ id, paths, before, shown }) => {
+    ({ id, paths, before, shown, after }) => {
       const all = new Set<string>(paths)
       const drawn = [...paths].toSorted((a, b) => a.localeCompare(b))
 
@@ -1827,6 +1822,9 @@ describe('Nen drawn from the pair that shows it (#2148, #2152, #2157)', () => {
             .toSorted((a, b) => a.localeCompare(b))
 
         for (const bookmark of before) {
+          expect(marks(bookmark)).toStrictEqual([])
+        }
+        for (const bookmark of after) {
           expect(marks(bookmark)).toStrictEqual([])
         }
         for (const bookmark of shown) {
@@ -2231,7 +2229,7 @@ describe('Chimera Ant dated facts', () => {
     { id: 'meruem', episode: 103, chapter: 257 },
     { id: 'meruem', episode: 108, chapter: 258 },
     { id: 'neferpitou', episode: 109, chapter: 259 },
-    { id: 'flutter', episode: 100, chapter: 235, source: 'chapter' },
+    { id: 'flutter', episode: 100, chapter: 237, source: 'chapter' },
     { id: 'flutter', episode: 101, chapter: 238 },
     { id: 'flutter', episode: 106, chapter: 252, source: 'episode' },
     { id: 'ikalgo', episode: 101, chapter: 241 },
