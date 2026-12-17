@@ -105,6 +105,8 @@ site chapter. No pin moved.
   My Blood"; no chapter goes there), and to Oldtown and the Citadel at 60 / 344
   ("The Winds of Winter"). That episode lists Samwell V (271), but the books'
   visit to the Citadel holds that chapter, and two visits cannot share one.
+  Oldtown's 271 is free, but its visit stays at 344 with the Citadel's and
+  Gilly's role, the same scene.
 - **Myrcella**, 49 / 310, both media: her role now reads "Princess called home
   to King's Landing". It said "sent home", but in neither medium has she left by
   then. In the books Nymeria Sand is to take her, not Trystane.
@@ -115,7 +117,11 @@ site chapter. No pin moved.
   necklace's (42). In the epilogue she is alive and the council speaks of her
   wedding.
 - **Ollo Lophand**, 276: the largest of the five bodies Summer finds, with a
-  missing hand.
+  missing hand. The chapter's synopsis does not name him; his own page does.
+- **Cards left stale for #1971.** In the show from 51, Doran's, Ellaria's and
+  Obara's cards still tell the betrothal and Ellaria's pardon; in the books from
+  310, Myrcella's, Nymeria's and Tyene's cards still hold Arianne and the Sand
+  Snakes in the Spear Tower.
 - **Stories and cards:** the order only; their other side is the chronicle's
   (#1980) and the relationships' (#1971).
 

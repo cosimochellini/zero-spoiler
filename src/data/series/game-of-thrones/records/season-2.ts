@@ -4649,7 +4649,8 @@ export const SEASON_2_PLACES: Record<
     // #1838: the first visit, the books' alone, the prologue of A Feast for
     // Crows (site chapter 226); episode 41, which orders Pate, only orders
     // it. #1991: the show's own, "The Winds of Winter" (episode 60; Game of
-    // Thrones Wiki), ordered at 344 as Gilly's role of the same scene is.
+    // Thrones Wiki), ordered at 344 as Gilly's role of the same scene is and
+    // the Citadel's visit must be, though the episode lists Samwell V (271).
     visits: [
       {
         episode: 41,
