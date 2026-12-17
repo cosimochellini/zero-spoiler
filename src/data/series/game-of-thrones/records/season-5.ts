@@ -889,12 +889,41 @@ export const season5: ThronesSaga = {
     // Walder offered her weight in silver ("The Rains of Castamere", episode
     // 29, Roose to Catelyn; Jaime V, chapter 181, Roose to Jaime and
     // Brienne). Her show pregnancy ("Kill the Boy", 45) is the show's alone
-    // at the gate: the books tell it in A Dance with Dragons' Theon I
-    // (chapter 323), so it waits for stage 6.
+    // at the gate, and the opening role serves both media; the books tell it
+    // in A Dance with Dragons' Theon I (chapter 323), a step of their own.
     'walda-frey': {
       relationships: season5Relationships['walda-frey'],
       chronicle: season5Chronicles['walda-frey'],
-      role: { it: 'Moglie di Roose Bolton', en: 'Roose Bolton’s wife' },
+      // Stage 6 (#1985). In the books Theon sees that she is with child in
+      // Theon I (A Wiki of Ice and Fire, Walda Frey (daughter of Merrett));
+      // "The Red Woman" (51), the first season-6 episode to list the chapter,
+      // orders it. The show has her and her newborn son killed in "Home"
+      // (52), as her status there.
+      role: [
+        {
+          episode: 45,
+          chapter: 304,
+          value: { it: 'Moglie di Roose Bolton', en: 'Roose Bolton’s wife' },
+        },
+        {
+          episode: 51,
+          chapter: 323,
+          source: 'chapter',
+          value: {
+            it: 'Moglie di Roose Bolton, in attesa di un figlio',
+            en: 'Roose Bolton’s wife, expecting a child',
+          },
+        },
+        {
+          episode: 52,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Moglie di Roose Bolton, uccisa con il figlio appena nato',
+            en: 'Roose Bolton’s wife, killed with her newborn son',
+          },
+        },
+      ],
       log: {
         it: 'È una nipote di lord Walder Frey. Roose Bolton l’ha scelta in sposa perché lord Walder ha offerto a Roose in dote il peso della ragazza in argento.',
         en: 'She is a granddaughter of Lord Walder Frey. Roose Bolton chose her as his bride because Lord Walder offered Roose her weight in silver as a dowry.',

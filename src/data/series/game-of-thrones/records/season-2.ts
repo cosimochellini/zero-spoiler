@@ -3277,8 +3277,7 @@ export const season2: ThronesSaga = {
         // godswood of Winterfell in "Unbowed, Unbent, Unbroken" (episode
         // 46). The books' bride is another girl, in The Prince of
         // Winterfell of A Dance with Dragons (chapter 309), the chapter the
-        // episode page lists for the wedding, which only orders it; the
-        // books' own step waits for stage 6.
+        // episode page lists for the wedding, which only orders it.
         {
           episode: 46,
           chapter: 309,
@@ -3314,6 +3313,19 @@ export const season2: ThronesSaga = {
             en: 'Lord Bolton, defeated at Winterfell',
           },
         },
+        // Stage 6 (#1985), books only: he weds Jeyne Poole, whom the Boltons
+        // present as Arya Stark, in The Prince of Winterfell (chapter 309) (A
+        // Wiki of Ice and Fire, Chapter 37). "The Winds of Winter" (60), the
+        // first season-6 episode to list the chapter, orders it, as her step.
+        {
+          episode: 60,
+          chapter: 309,
+          source: 'chapter',
+          value: {
+            it: 'Ramsay Bolton, marito di Jeyne Poole, fatta passare per Arya Stark',
+            en: 'Ramsay Bolton, husband of Jeyne Poole, passed off as Arya Stark',
+          },
+        },
       ],
       log: {
         it: 'I suoi uomini tolgono Grande Inverno agli uomini di ferro e la danno alle fiamme.',
@@ -3337,7 +3349,27 @@ export const season2: ThronesSaga = {
     'big-walder-frey': {
       relationships: season2Relationships['big-walder-frey'],
       chronicle: season2Chronicles['big-walder-frey'],
-      role: { it: 'Pupillo a Grande Inverno', en: 'Ward at Winterfell' },
+      role: [
+        {
+          episode: 13,
+          chapter: 90,
+          source: 'chapter',
+          value: { it: 'Pupillo a Grande Inverno', en: 'Ward at Winterfell' },
+        },
+        // Stage 6 (#1985): at the Dreadfort both Walders serve Ramsay as
+        // squires in Reek I of A Dance with Dragons (chapter 284; A Wiki of
+        // Ice and Fire, Walder Frey (son of Merrett)). "Oathbreaker" (53), the
+        // first season-6 episode to list the chapter, orders it.
+        {
+          episode: 53,
+          chapter: 284,
+          source: 'chapter',
+          value: {
+            it: 'Scudiero di Ramsay Bolton',
+            en: 'Squire to Ramsay Bolton',
+          },
+        },
+      ],
       log: {
         it: 'Lui e il cugino Little Walder sono pupilli a Grande Inverno, secondo il patto tra Robb Stark e lord Walder Frey.',
         en: 'He and his cousin Little Walder are wards at Winterfell, under the pact between Robb Stark and Lord Walder Frey.',
@@ -3355,7 +3387,27 @@ export const season2: ThronesSaga = {
     'little-walder-frey': {
       relationships: season2Relationships['little-walder-frey'],
       chronicle: season2Chronicles['little-walder-frey'],
-      role: { it: 'Pupillo a Grande Inverno', en: 'Ward at Winterfell' },
+      role: [
+        {
+          episode: 13,
+          chapter: 90,
+          source: 'chapter',
+          value: { it: 'Pupillo a Grande Inverno', en: 'Ward at Winterfell' },
+        },
+        // Stage 6 (#1985): at the Dreadfort both Walders serve Ramsay as
+        // squires in Reek I of A Dance with Dragons (chapter 284; A Wiki of
+        // Ice and Fire, Walder Frey (son of Merrett)). "Oathbreaker" (53), the
+        // first season-6 episode to list the chapter, orders it.
+        {
+          episode: 53,
+          chapter: 284,
+          source: 'chapter',
+          value: {
+            it: 'Scudiero di Ramsay Bolton',
+            en: 'Squire to Ramsay Bolton',
+          },
+        },
+      ],
       log: {
         it: 'Lui e il cugino Big Walder sono pupilli a Grande Inverno, secondo il patto tra Robb Stark e lord Walder Frey.',
         en: 'He and his cousin Big Walder are wards at Winterfell, under the pact between Robb Stark and Lord Walder Frey.',
@@ -4450,7 +4502,8 @@ export const SEASON_2_PLACES: Record<
     filedHere: [],
     // Visited (#1630): "Mhysa" names the castle Theon is held in, where his
     // captor names him Reek; the books tell the same in Reek I (A Dance with
-    // Dragons, site chapter 284), past the stage (#852).
+    // Dragons, site chapter 284), their first scene at the castle (checked,
+    // #1985).
     visits: [
       {
         episode: 30,
