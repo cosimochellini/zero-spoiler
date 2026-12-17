@@ -20,7 +20,6 @@ const STAGES = [
   { id: 'sumidori', chapter: 386, change: 'first' },
   { id: 'yokotani', chapter: 394, change: 'first' },
   { id: 'pariston-hill', chapter: 340, change: 'allegiance to Beyond' },
-  { id: 'mizaistom-nana', chapter: 343, change: 'Cross Game' },
   { id: 'ging-freecss', chapter: 347, change: 'remote punch' },
   { id: 'saiyu', chapter: 348, change: 'spy for Beyond' },
   { id: 'nasubi-hui-guo-rou', chapter: 349, change: 'beast' },
@@ -43,6 +42,10 @@ const STAGES = [
   { id: 'luzurus-hui-guo-rou', chapter: 362, change: 'beast' },
   { id: 'sale-sale-hui-guo-rou', chapter: 362, change: 'beast' },
   { id: 'vincent', chapter: 364, change: 'death' },
+  { id: 'bill', chapter: 364, change: 'Ken' },
+  { id: 'tserriednich-hui-guo-rou', chapter: 366, change: 'aura' },
+  { id: 'oito-hui-guo-rou', chapter: 367, change: 'Little Eye' },
+  { id: 'oito-hui-guo-rou', chapter: 369, change: 'Little Eye ended' },
   { id: 'marayam-hui-guo-rou', chapter: 366, change: 'beast' },
   { id: 'momoze-hui-guo-rou', chapter: 368, change: 'death' },
   { id: 'hanzo', chapter: 372, change: 'Hanzo Skill 4' },
@@ -159,6 +162,27 @@ describe('Neon’s presumed death', () => {
     expect(statusAt('neon-nostrade', inEpisode(148), locale)).toBe('alive')
   })
 })
+
+// The Election's reveal stages, shown in both media (#2162): Cross Game at
+// episode 138 / chapter 321, pinned at Mizaistom's chapter, and Priest Staff.
+const ELECTION_STAGES = [
+  { id: 'mizaistom-nana', episode: 138, chapter: 326, change: 'Cross Game' },
+  { id: 'saiyu', episode: 139, chapter: 321, change: 'Priest Staff' },
+]
+
+describe.each(ELECTION_STAGES)(
+  '$id’s $change drawing',
+  ({ id, episode, chapter }) => {
+    it.each(LOCALES)('changes at its pair, never before, in %s', (locale) => {
+      expect(drawingAt(id, inEpisode(episode), locale)).not.toStrictEqual(
+        drawingAt(id, inEpisode(episode - 1), locale),
+      )
+      expect(drawingAt(id, inChapter(chapter), locale)).not.toStrictEqual(
+        drawingAt(id, inChapter(chapter - 1), locale),
+      )
+    })
+  },
+)
 
 describe.each(STAGES)('$id’s $change drawing', ({ id, chapter }) => {
   it.each(LOCALES)('changes at its chapter, never before, in %s', (locale) => {

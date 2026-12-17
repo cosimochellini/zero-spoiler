@@ -356,10 +356,11 @@ describe('the slice of the archive a page is given', () => {
   })
 
   it('reaches back to the arc before when this one has no story yet', () => {
-    // Jaya opens at 144, and its first story concludes later than that.
-    const home = homePage(ep(144), 'en')
+    // The post-war arc opens at 490, and its first story concludes later
+    // than that. (Jaya, the example until #2130, now opens on Masira's story.)
+    const home = homePage(ep(490), 'en')
 
-    expect(home.saga.id).toBe('jaya-arc')
+    expect(home.saga.id).toBe('post-war')
     expect(home.before).toBe(true)
     expect(home.stories.length).toBeGreaterThan(0)
   })

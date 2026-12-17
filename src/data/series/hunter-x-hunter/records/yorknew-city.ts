@@ -746,6 +746,10 @@ export const yorknewCity: HunterSaga = {
           value: { it: 'Scorta di Kachow', en: 'Kacho’s bodyguards' },
         },
       ],
+      // Her flute calms Kurapika and the other bodyguards before Uvogin is
+      // taken, the first Nen the story shows her use, episode 44 / chapter
+      // 77 (#2162). Her type is told only outside the story.
+      nen: [{ episode: 44, chapter: 77, value: 'unknown' }],
     },
     'basho': {
       ability: [{ episode: 40, chapter: 68, value: ['great-hiker'] }],

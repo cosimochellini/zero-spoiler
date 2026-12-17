@@ -637,8 +637,27 @@ export const kakinPhase2Redrawn: Redrawings = {
   sayird: [
     // The same hair and suit with the beast gone: it crawls out of his ear
     // and escapes into a vent once Kurapika's chain drains his aura, chapter
-    // 361. Arrested by the royal army in that chapter, he keeps the drawing.
-    { episode: 148, chapter: 361, source: 'chapter', value: SAYIRD },
+    // 361. In its place a small insect inside the open lines of a ball of
+    // aura: Little Eye, his ability, which Bill describes and Stealth
+    // Dolphin names in the same chapter (#2162). Bill says only "an insect",
+    // so no kind is drawn. Arrested by the royal army in that chapter, he
+    // keeps the drawing.
+    {
+      episode: 148,
+      chapter: 361,
+      source: 'chapter',
+      value: [
+        ...SAYIRD,
+        {
+          d: `${ellipse(130, 120, 5, 8)} ${circle(130, 108, 3.5)} M127 105 Q122 98 118 98 M133 105 Q138 98 142 98`,
+        },
+        {
+          d: 'M125 116 L117 112 M125 120 L116 122 M125 124 L118 130 M135 116 L143 112 M135 120 L144 122 M135 124 L142 130',
+          role: 'soft',
+        },
+        { d: circle(130, 116, 22), role: 'ambient' },
+      ],
+    },
   ],
   longhi: [
     // A sheet and a pen made of aura over the same ponytail made small, a

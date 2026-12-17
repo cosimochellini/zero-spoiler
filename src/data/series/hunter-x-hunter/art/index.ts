@@ -65,7 +65,12 @@ import {
   GREED_ISLAND_ABILITY_DRAWINGS,
 } from './greed-island-abilities'
 import { HEAVENS_ARENA_DRAWINGS, heavensArenaRedrawn } from './heavens-arena'
-import { KAKIN_ABILITY_DRAWINGS, MIZAISTOM_CARD } from './kakin-abilities'
+import {
+  HANZO_SUIT,
+  KAKIN_ABILITY_DRAWINGS,
+  MIZAISTOM_CARD,
+  SAIYU_STAFF,
+} from './kakin-abilities'
 import {
   KAKIN_PHASE_1_DRAWINGS,
   kakinPhase1Beasts,
@@ -304,30 +309,6 @@ const HANZO_BANDANA: Stroke[] = [
   },
   { d: 'M72 124 L52 144 M98 126 L118 148', role: 'soft' },
   { d: 'M80 101 l8 8', role: 'soft' },
-]
-
-/**
- * Hanzo's Kakin look in three-quarter view, from the collar down: the black
- * suit's shoulders and notched lapels, the shirt collar, and the tie in the
- * record's tint, the far side of the suit hatched. No bandana: the wiki
- * gives the bodyguard's look as the suit and tie alone.
- */
-const HANZO_SUIT: Stroke[] = [
-  {
-    d: 'M58 30 C38 36 20 46 14 62 L6 192 M86 30 C104 34 124 42 132 58 L140 192',
-  },
-  { d: 'M60 36 L42 100 L56 106 L72 168 L90 104 L102 98 L84 36' },
-  { d: 'M58 30 L64 56 L72 46 L80 56 L86 30', role: 'soft' },
-  {
-    d: 'M66 50 L78 50 L76 62 L68 62 Z M68 62 L63 126 L72 138 L81 125 L76 62',
-    role: 'accent',
-  },
-  { d: 'M42 100 L48 84 M102 98 L98 84', role: 'soft' },
-  {
-    d: 'M116 70 l10 -6 M118 90 l12 -7 M120 110 l12 -7 M122 130 l12 -7 M124 150 l12 -7 M96 118 l6 -6 M92 138 l6 -6',
-    role: 'ambient',
-  },
-  { d: 'M22 70 L18 192', role: 'soft' },
 ]
 
 export const DRAWINGS = {
@@ -1435,6 +1416,21 @@ const BONOLENOV_BANDAGE_LOOSE: Stroke[] = [
 const KAKIN = { episode: 148, source: 'chapter' } as const
 
 /**
+ * Saiyu's headband and tail without the shadow, the headband's two lines
+ * one mark in tint, for his stages.
+ */
+const SAIYU_HEADBAND: Stroke[] = [
+  {
+    d: ELECTION_DRAWINGS.saiyu
+      .slice(0, 2)
+      .map(({ d }) => d)
+      .join(' '),
+    role: 'accent',
+  },
+  ...ELECTION_DRAWINGS.saiyu.slice(2, -1),
+]
+
+/**
  * Returning records whose drawing changes in Kakin, chapters 340–420 (#1154,
  * #1156, #1158). Bonolenov's and Chrollo's earlier Hatsu stages live here
  * with their Kakin ones (#1337). Hisoka's chapter 357 stage lives with his
@@ -1479,12 +1475,14 @@ const kakinReturningRedrawn: Redrawings = {
     },
   ],
   'mizaistom-nana': [
-    // The same hat, made small, and before it the warning card he shows
-    // three men before their movements are restrained: the first ability
-    // he shows, Cross Game, chapter 343. Nothing is written on the card.
+    // The same hat, made small, and before it the warning card: the first
+    // ability he shows, Cross Game, held up to Kanzai at the Election
+    // meeting, episode 138 / chapter 321, so pinned at his own chapter, 326
+    // (#2162). The manga names it in chapter 343. Nothing is written on
+    // the card.
     {
-      ...KAKIN,
-      chapter: 343,
+      episode: 138,
+      chapter: 326,
       value: [
         ...moved(
           ELECTION_DRAWINGS['mizaistom-nana'],
@@ -1524,9 +1522,27 @@ const kakinReturningRedrawn: Redrawings = {
     },
   ],
   'saiyu': [
-    // The same headband and tail, seen on a monitor: Kurapika, watching the
-    // Zodiacs through a hidden camera, finds that Saiyu is Beyond's
-    // informant, chapter 348. Beyond's side has no emblem to draw.
+    // The same headband and tail made small, and behind them his long staff
+    // lying at a slant: the first ability he shows, Priest Staff, which
+    // stops Kanzai at the Election meeting, chapter 321. The Episode 138
+    // page does not show the staff and the wiki files its only staff
+    // screenshot under Episode 139, so the anime gate is 139 (#2162). The
+    // manga names it in chapter 349.
+    {
+      episode: 139,
+      chapter: 321,
+      value: [
+        ...moved(SAIYU_STAFF, 'translate(160 0) scale(-1 1)'),
+        ...moved(
+          SAIYU_HEADBAND,
+          'translate(56 132) scale(0.62) translate(-80 -116)',
+        ),
+        shadow(70, 186, 56),
+      ],
+    },
+    // The same headband, tail and staff, seen on a monitor: Kurapika,
+    // watching the Zodiacs through a hidden camera, finds that Saiyu is
+    // Beyond's informant, chapter 348. Beyond's side has no emblem to draw.
     {
       ...KAKIN,
       chapter: 348,
@@ -1534,8 +1550,9 @@ const kakinReturningRedrawn: Redrawings = {
         { d: 'M18 28 H142 V132 H18 Z' },
         { d: 'M26 36 H134 V124 H26 Z', role: 'soft' },
         { d: 'M70 132 L62 152 H98 L90 132' },
+        ...moved(SAIYU_STAFF.slice(0, 2), 'translate(84 46) scale(0.42)'),
         ...moved(
-          ELECTION_DRAWINGS.saiyu.slice(0, -1),
+          SAIYU_HEADBAND,
           'translate(80 82) scale(0.62) translate(-80 -116)',
         ),
         {

@@ -925,4 +925,583 @@ export const skypieaChronicles = {
       },
     },
   ],
+  // The Skypiea leads and seat holders that had no chronicle (#2130).
+  'masira': [
+    {
+      episode: 144,
+      chapter: 222,
+      value: {
+        title: {
+          it: 'Tutto quello che affonda qui',
+          en: 'Everything that sinks here',
+        },
+        body: {
+          it: 'Una nave cade dal cielo e affonda accanto alla Going Merry, e poco dopo arriva una ciurma che canta, venuta a riportarla a galla. Il loro capitano si presenta come Masira, il Re dei Recuperi: tutto quello che affonda nelle sue acque è suo. La ciurma di Cappello di Paglia tace sui tre uomini che ha già mandato giù, e Masira, felice di avere un pubblico, si mette in mostra. I suoi uomini sistemano la culla e Masira riempie d’aria il relitto, mentre uno dopo l’altro i suoi uomini risalgono malconci. Masira si tuffa a vedere di persona e dentro la nave trova [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[sanji|Sanji]]. Rufy gli dice che sembra una scimmia, e Masira la prende come un complimento. Poi una tartaruga gigante inghiotte l’intera nave.',
+          en: 'A ship falls out of the sky and sinks beside the Going Merry, and soon a singing crew arrives to raise it. Their captain introduces himself as Masira, the Salvage King: anything that sinks in his waters belongs to him. The Straw Hats keep quiet about the three men they have already sent down, and Masira, glad to have an audience, sets out to impress them. His crew sets the cradle and Masira fills the wreck with air, while one after another his men come back up beaten. Masira dives to see for himself and finds [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] inside the ship. Luffy tells him he looks like a monkey, and Masira takes it as a compliment. Then a giant turtle swallows the whole ship.',
+        },
+      },
+    },
+    {
+      episode: 145,
+      chapter: 222,
+      value: {
+        title: { it: 'Giù dalla nave', en: 'Over the side' },
+        body: {
+          it: 'La tartaruga gigante riemerge accanto alla Going Merry, e gli uomini di Masira gridano il nome del loro capitano, ancora là sotto. Poi, in pieno giorno, il cielo diventa buio come di notte. [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[sanji|Sanji]] tornano a galla, e la ciurma vuole andarsene subito. Masira salta a bordo e non li lascia partire. Poi uno dei suoi uomini indica il cielo. Nell’oscurità si muovono figure gigantesche, abbastanza grandi da coprire il sole, e tutti scappano. Solo più tardi la ciurma si accorge che Masira è ancora a bordo, e lo butta in mare.',
+          en: 'The giant turtle surfaces beside the Going Merry, and Masira’s men shout for their captain, who is still down below. Then, in the middle of the day, the sky turns as dark as night. [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] come back up, and the crew wants to leave at once. Masira jumps aboard and will not let them leave. Then one of his men points at the sky. Huge figures are moving in the darkness, big enough to block out the sun, and everyone flees. Only later does the crew notice that Masira is still aboard, and they kick him over the side.',
+        },
+      },
+    },
+    {
+      episode: 149,
+      chapter: 230,
+      value: {
+        title: { it: 'Un uccello d’oro', en: 'A bird of gold' },
+        body: {
+          it: 'Dopo cena, a casa di [[montblanc-cricket|Cricket]], il vecchio sub mostra alla ciurma di Cappello di Paglia l’oro ripescato dal fondo del mare, e parla del South Bird. Allora Masira e [[shoujou|Orangutan]] si accorgono di essersi dimenticati di dire una cosa: alla ciurma serve un South Bird vivo. Un South Bird guarda sempre verso sud, e nessun Log Pose indica un punto in mare aperto. La ciurma corre a cercarne uno nella foresta, al buio. Intanto, alla casa, l’alleanza si trova davanti la ciurma di [[bellamy|Bellamy]], venuta a rubare l’oro.',
+          en: 'After dinner at [[montblanc-cricket|Cricket]]’s house, the old diver shows the Straw Hats the gold he has brought up from the seabed, and talks about the South Bird. Then Masira and [[shoujou|Shoujou]] realise they forgot to mention something: the crew needs a live South Bird. A South Bird always faces south, and no Log Pose points at a spot in the open sea. The crew rushes off to find one in the dark forest. Meanwhile, back at the house, the alliance finds itself facing [[bellamy|Bellamy]]’s crew, come to steal the gold.',
+        },
+      },
+    },
+    {
+      episode: 195,
+      chapter: 303,
+      value: {
+        title: { it: 'Un sogno nuovo', en: 'A new dream' },
+        body: {
+          it: 'Su Jaya, ora che la campana d’oro ha suonato dal cielo, [[montblanc-cricket|Cricket]] dice a Masira e a [[shoujou|Orangutan]] che la loro ricerca in fondo al mare è finita. La città d’oro di cui scriveva il suo antenato non è mai stata sul fondale: per tutto quel tempo galleggiava nel cielo. L’Alleanza Saruyama però non si scioglie. I suoi tre membri andranno dietro a un sogno nuovo.',
+          en: 'On Jaya, now that the golden bell has rung out of the sky, [[montblanc-cricket|Cricket]] tells Masira and [[shoujou|Shoujou]] that their search beneath the sea is over. The city of gold his ancestor wrote about was never on the seabed: all that time it was floating in the sky. The Saruyama Alliance is not breaking up, though. Its three members are going after a new dream.',
+        },
+      },
+    },
+  ],
+  'shoujou': [
+    {
+      episode: 147,
+      chapter: 226,
+      value: {
+        title: { it: 'Un pedaggio per passare', en: 'A toll to pass' },
+        body: {
+          it: 'Nella baia di Jaya, Orangutan cerca un banco di pesci con il suo sonar, e l’eco gli rimanda invece una nave: la Going Merry. Le va incontro. [[monkey-d-luffy|Rufy]] gli dice che ha una faccia strana, e lui lascia correre. Quando Rufy gli chiede di spostarsi, risponde che quel tratto di mare è suo, e chi vuole passare deve pagare. [[usopp|Usop]] nota che [[masira|Masira]] diceva lo stesso. Rufy ammette che l’hanno spedito lontano con un calcio, ma gli ricorda che non è morto. Orangutan giura di vendicare suo fratello e scatena un urlo di onde sonore che fa a pezzi la sua nave e colpisce anche la Going Merry.',
+          en: 'In the bay of Jaya, Shoujou sweeps the water with his sonar for a school of fish, and the echo brings back a ship instead: the Going Merry. He goes out to meet her. [[monkey-d-luffy|Luffy]] tells him he has a weird face, and he lets it go. When Luffy asks him to move, he answers that this stretch of sea is his, and anyone who wants to pass must pay. [[usopp|Usopp]] notes that [[masira|Masira]] said the same. Luffy admits they kicked Masira away, but reminds him Masira is not dead. Shoujou swears to avenge his brother and lets loose a roar of sound that wrecks his own ship and batters the Going Merry too.',
+        },
+      },
+    },
+    {
+      episode: 148,
+      chapter: 229,
+      value: {
+        title: { it: 'Dei bravi ragazzi', en: 'Good guys after all' },
+        body: {
+          it: 'Orangutan e [[masira|Masira]] irrompono in casa di [[montblanc-cricket|Cricket]] chiedendo che cosa stiano facendo al vecchio. Trovano la ciurma di Cappello di Paglia che lo cura, e invece di combattere scoppiano a piangere: quegli stranieri sono dei bravi ragazzi. I due si presentano come l’Alleanza Saruyama. Cricket, di nuovo sveglio, racconta come li ha conosciuti: sono semplicemente fan del libro illustrato sul suo antenato. Poi Cricket esce a parlare con loro e chiede se gli stranieri gli piacciono. Orangutan e Masira decidono di aiutarli a raggiungere il cielo.',
+          en: 'Shoujou and [[masira|Masira]] burst into [[montblanc-cricket|Cricket]]’s house demanding to know what is being done to the old man. They find the Straw Hats nursing him, and instead of fighting they burst into tears: these strangers are good guys. The two introduce themselves as the Saruyama Alliance. Cricket, awake again, tells how he came to know them: they are simply fans of the picture book about his ancestor. Then Cricket goes outside to talk with them and asks whether they like the strangers. Shoujou and Masira decide to help them reach the sky.',
+        },
+      },
+    },
+    {
+      episode: 152,
+      chapter: 236,
+      value: {
+        title: { it: 'Dentro il vortice', en: 'Into the whirlpool' },
+        body: {
+          it: 'L’Alleanza Saruyama prende il mare insieme alla Going Merry, appena rimessa a nuovo, verso la grande nuvola, e la ciurma punta la nave dentro l’enorme vortice che si apre sotto di essa. [[nami|Nami]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] supplicano di tornare indietro; [[monkey-d-luffy|Rufy]] non ne vuole sapere. Il vortice sprofonda nel fondale, e su una zattera arriva [[marshall-d-teach|Barbanera]] a reclamare la testa di Rufy. Poi il mare sotto la Going Merry esplode verso l’alto e la porta in cielo, mentre la zattera va in pezzi e Orangutan la guarda salire.',
+          en: 'The Saruyama Alliance puts to sea alongside the freshly refitted Going Merry, heading for the great cloud, and the crew steers the ship into the huge whirlpool that opens beneath it. [[nami|Nami]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] beg to turn back; [[monkey-d-luffy|Luffy]] will not hear of it. The whirlpool sinks into the seabed, and [[marshall-d-teach|Blackbeard]] arrives on a raft to claim Luffy’s head. Then the sea beneath the Going Merry bursts upward and carries her into the sky, while the raft is smashed to pieces and Shoujou watches her rise.',
+        },
+      },
+    },
+  ],
+  'montblanc-cricket': [
+    {
+      episode: 148,
+      chapter: 229,
+      value: {
+        title: {
+          it: 'La castagna nell’acqua',
+          en: 'The chestnut in the water',
+        },
+        body: {
+          it: 'La ciurma di Cappello di Paglia va a cercare l’uomo di cui [[nico-robin|Robin]] ha sentito parlare a Mock Town, e trova un grande castello che si rivela un pannello dipinto davanti a una casetta. Mentre [[nami|Nami]] sfoglia un vecchio libro illustrato trovato lì, l’uomo emerge dal mare, trascina sott’acqua [[monkey-d-luffy|Rufy]] e li prende per ladri d’oro. Spara a [[sanji|Sanji]], lo manca, poi crolla a terra. [[tony-tony-chopper|Chopper]] riconosce il male dei sub: a forzare così, dice, rischia la vita. Quando si sveglia, Cricket chiede scusa. Racconta di discendere dal bugiardo del libro, che in realtà era un uomo onesto, e di essersi fatto pirata per sfuggire alle risate. Poi passa a Nami il diario di bordo dell’esploratore, che parla di un’isola nel cielo.',
+          en: 'The Straw Hats go looking for the man [[nico-robin|Robin]] heard about in Mock Town, and find a grand castle that turns out to be a painted board in front of a small house. While [[nami|Nami]] leafs through an old picture book she finds there, the man himself surfaces from the sea, drags [[monkey-d-luffy|Luffy]] under and takes them for gold thieves. He fires at [[sanji|Sanji]], misses, and collapses. [[tony-tony-chopper|Chopper]] recognises the divers’ sickness: pushing himself like this, he says, could kill him. When he wakes, Cricket apologises. He tells them he descends from the liar in the book, who was really an honest man, and that he became a pirate to get away from the laughter. Then he hands Nami the explorer’s logbook, which speaks of an island in the sky.',
+        },
+      },
+    },
+    {
+      episode: 150,
+      chapter: 231,
+      value: {
+        title: {
+          it: 'Nessun diritto su quell’oro',
+          en: 'No right to the gold',
+        },
+        body: {
+          it: 'Mentre la ciurma di Cappello di Paglia dà la caccia a un South Bird nella foresta, [[bellamy|Bellamy]] e i suoi uomini arrivano a casa di Cricket per l’oro. Bellamy e i suoi uomini mettono a terra Cricket, [[masira|Masira]] e [[shoujou|Orangutan]]. Cricket dice che non hanno nessun diritto di toccarlo, e loro se lo prendono lo stesso. Andandosene, Bellamy gli dice di crescere: i sogni non si avverano. Cricket risponde che un pollo che non ha il fegato di battersi per un sogno non può fargli la lezione sui pirati. Quando la ciurma torna e li trova a terra, Cricket dice soltanto che l’oro non conta: l’alleanza preparerà comunque la Going Merry. [[monkey-d-luffy|Rufy]] parte da solo per Mock Town, e [[roronoa-zoro|Zoro]] avverte Cricket che per fermarlo gli servirebbe una spada.',
+          en: 'While the Straw Hats hunt a South Bird in the forest, [[bellamy|Bellamy]] and his crew come to Cricket’s house for the gold. Bellamy and his crew beat Cricket, [[masira|Masira]] and [[shoujou|Shoujou]]. Cricket tells them they have no right to touch it, and they take it anyway. On his way out, Bellamy tells him to grow up: dreams do not come true. Cricket answers that a chicken with no guts to fight for a dream has no business lecturing him about pirates. When the Straw Hats come back and find them beaten, Cricket only says the gold does not matter: the alliance will get the Going Merry ready all the same. [[monkey-d-luffy|Luffy]] sets off alone for Mock Town, and [[roronoa-zoro|Zoro]] warns Cricket that he would need a sword to stop him.',
+        },
+      },
+    },
+    {
+      episode: 152,
+      chapter: 235,
+      value: {
+        title: {
+          it: 'Nessuno ha dimostrato il contrario',
+          en: 'Nobody has proved otherwise',
+        },
+        body: {
+          it: '[[monkey-d-luffy|Rufy]] torna da Mock Town con l’oro che [[bellamy|Bellamy]] aveva preso, più tardi di quanto [[nami|Nami]] vorrebbe, e lo restituisce a Cricket. Mentre era via, [[masira|Masira]] e [[shoujou|Orangutan]] hanno preparato la Going Merry per il viaggio verso l’alto. Mentre la ciurma salpa verso il Knock Up Stream, Cricket chiama Rufy. L’isola nel cielo e la città d’oro saranno anche sogni, gli dice, e la gente ci riderà sopra, ma nessuno ha mai dimostrato che non esistano. Poi la Going Merry prende il largo.',
+          en: '[[monkey-d-luffy|Luffy]] gets back from Mock Town with the gold [[bellamy|Bellamy]] took, later than [[nami|Nami]] would like, and gives it back to Cricket. While he was away, [[masira|Masira]] and [[shoujou|Shoujou]] refitted the Going Merry for the trip up. As the crew sets sail for the Knock Up Stream, Cricket calls after Luffy. The island in the sky and the city of gold may be dreams, he says, and people may laugh at them, but nobody has ever proved that they do not exist. Then the Going Merry heads out to sea.',
+        },
+      },
+    },
+    {
+      episode: 193,
+      chapter: 299,
+      value: {
+        title: { it: 'Ombre sulle nuvole', en: 'Shadows on the clouds' },
+        body: {
+          it: 'Su Jaya, Cricket e l’Alleanza Saruyama sentono suonare una campana da qualche parte molto in alto. [[masira|Masira]] dice che il suono viene dal cielo, e [[shoujou|Orangutan]] capisce finalmente un vecchio enigma: perché i giganti che hanno visto compaiono sempre insieme alla grande nuvola. Cricket lo spiega: quando qualcuno sta in piedi lassù e copre il sole, la sua ombra sulla nebbia sembra quella di un gigante. La campana è la prova che la città d’oro esiste e galleggia nel cielo, e che il suo antenato non era un bugiardo. Poi Cricket scoppia in lacrime: la ciurma di Cappello di Paglia è viva, lassù.',
+          en: 'On Jaya, Cricket and the Saruyama Alliance hear a bell ringing somewhere high above. [[masira|Masira]] says the sound comes from the sky, and [[shoujou|Shoujou]] finally understands an old puzzle: why the giants they have seen always appear together with the great cloud. Cricket explains: when someone stands up there and blocks the sun, their shadow on the mist below looks like a giant’s. The bell is proof that the city of gold exists and floats in the sky, and that his ancestor was no liar. Then Cricket breaks down in tears: the Straw Hats are alive up there.',
+        },
+      },
+    },
+  ],
+  'gan-fall': [
+    {
+      episode: 153,
+      chapter: 241,
+      value: {
+        title: { it: 'Offerto dalla casa', en: 'On the house' },
+        body: {
+          it: 'Sul Mare Bianco, il vecchio cavaliere che ha appena scacciato l’assalitore mascherato atterra sulla Going Merry e squadra la ciurma. Vengono dal Mare Blu, dice, e a quest’altezza chi viene da laggiù riesce a malapena a muoversi. Il Mare Bianco è pieno di pericoli: lui aiuterà chiunque lo chiami con il suo fischietto, a cinque milioni di extol a chiamata. Quando sente che sono saliti con il Knock Up Stream, chiede se hanno perso qualcuno per strada. Chi arriva fin lassù in un modo così pericoloso si è guadagnato il suo rispetto. Lascia loro il fischietto e se ne va.',
+          en: 'On the White Sea, the old knight who has just driven off the masked attacker lands on the Going Merry and looks the crew over. They are from the Blue Sea, he says, and at this height people from down there can barely move. The White Sea is full of danger: he will help anyone who calls him with his whistle, for five million extol a call. When he hears they came up on the Knock Up Stream, he asks whether they lost anyone on the way. Anyone who comes up by such a dangerous route has earned his respect. He leaves them the whistle and flies off.',
+        },
+      },
+    },
+    {
+      episode: 162,
+      chapter: 248,
+      value: {
+        title: {
+          it: 'Gente che non segue le regole',
+          en: 'People who do not follow the rules',
+        },
+        body: {
+          it: 'Gan Foll ha portato [[conis|Konis]] e [[pagaya|Pagaya]] a casa sua per proteggerli. Lì spiega che cosa sono gli stranieri del Mare Blu: pirati, gente che lui preferisce chiamare “persone che non seguono le regole”. Parla della guerra con gli Shandia, e della pace che aveva quasi raggiunto quando era ancora Dio, prima che il Dio di oggi invadesse il paese. Ricorda un’antica leggenda: quando nacque l’isola di Dio si udì un canto bellissimo, e con quel canto cominciò la guerra. Gan Foll crede che, quando si sentirà di nuovo, la guerra finirà. Poi vede [[pierre|Pierre]] agitarsi, indossa l’armatura e vola via. Arriva proprio mentre un sacerdote su un grande uccello attacca [[tony-tony-chopper|Chopper]], e lo affronta.',
+          en: 'Gan Fall has brought [[conis|Conis]] and [[pagaya|Pagaya]] to his home to keep them safe. There he tells them what the strangers from the Blue Sea are: pirates, though he prefers to call them “people who do not follow the rules”. He speaks of the war with the Shandia, and of the peace he had nearly made while he was still God, before the present one invaded the country. He remembers an old legend: when God’s island was born a beautiful song was heard, and with that song the war began. Gan Fall believes that when it is heard again, the war will end. Then he sees [[pierre|Pierre]] growing restless, puts on his armour and flies off. He arrives just as a priest on a great bird attacks [[tony-tony-chopper|Chopper]], and takes him on.',
+        },
+      },
+    },
+    {
+      episode: 164,
+      chapter: 250,
+      value: {
+        title: { it: 'Nel mare di nuvole', en: 'Into the sea of clouds' },
+        body: {
+          it: 'All’altare, lo scontro con il sacerdote sul grande uccello volge al peggio per Gan Foll. Sconfitto, precipita nel mare di nuvole, e [[tony-tony-chopper|Chopper]] si tuffa per salvarlo, anche se non sa nuotare. Anche [[pierre|Pierre]] finisce in acqua. Il vecchio cavaliere ha perso i sensi, e nemmeno l’uccello sa nuotare: i tre affondano insieme, mentre il sacerdote se ne va a caccia degli altri intrusi.',
+          en: 'At the altar, the fight with the priest on the great bird goes against Gan Fall. Beaten, he falls into the sea of clouds, and [[tony-tony-chopper|Chopper]] dives in to save him, even though he cannot swim. [[pierre|Pierre]] ends up in the water too. The old knight is unconscious, and the bird cannot swim either: the three of them sink together, while the priest goes off after the other intruders.',
+        },
+      },
+    },
+    {
+      episode: 168,
+      chapter: 256,
+      value: {
+        title: { it: 'Sei anni fa', en: 'Six years ago' },
+        body: {
+          it: 'Sulla Going Merry, Gan Foll racconta a [[nami|Nami]], [[sanji|Sanji]] e [[usopp|Usop]] che cosa è successo sei anni fa. [[enel|Ener]] è arrivato con un esercito, ha battuto i suoi soldati e gli Shandia e si è preso Upper Yard. Con mille pretesti trasforma la gente in criminali, e spinge gli altri ad aiutare a catturarli. Gli Shandia hanno attaccato la ciurma, pensa, perché l’hanno presa per soldati di Dio in fuga su una nave del Mare Blu. Ricorda anche un incontro con [[wyper|Wiper]] dei tempi in cui era Dio: offrì la pace, e Wiper non volle sentire niente di meno della restituzione di tutta la loro terra. Gan Foll non poteva dargliela, perché la gente del cielo che ci vive non ha colpe.',
+          en: 'On the Going Merry, Gan Fall tells [[nami|Nami]], [[sanji|Sanji]] and [[usopp|Usopp]] what happened six years ago. [[enel|Enel]] came with an army, defeated both his soldiers and the Shandia, and took Upper Yard. He finds any excuse to make people outlaws, and pushes everyone else to help catch them. The Shandia attacked the crew, he guesses, because they took them for God’s soldiers escaping on a Blue Sea ship. He also remembers a meeting with [[wyper|Wyper]] from his days as God: he offered peace, and Wyper would accept nothing short of getting all their land back. Gan Fall could not give it, because the sky people who live on it now are not to blame.',
+        },
+      },
+    },
+    {
+      episode: 180,
+      chapter: 274,
+      value: {
+        title: { it: 'Un titolo, non un dio', en: 'A title, not a god' },
+        body: {
+          it: 'Tra le rovine dell’antica città, [[enel|Ener]] dice agli ultimi rimasti in piedi dove andrà: a Fairy Vearth, una terra con vearth senza limiti, dopo aver distrutto Skypiea. Gan Foll risponde che Dio è soltanto un titolo, dato a chi governa questo paese. Allora Ener gli dice che cosa è successo ai suoi vecchi soldati, costretti a lavorare per lui per sei anni: quando hanno scoperto il suo piano si sono ribellati, e lui lascia intendere che serviranno dei funerali. Gan Foll lo carica con la lancia, ed Ener lo abbatte con un fulmine. A Gan Foll torna in mente il giorno in cui Ener gli prese il posto.',
+          en: 'In the ruins of the old city, [[enel|Enel]] tells the last fighters standing where he is going: to Fairy Vearth, a land of endless vearth, once he has destroyed Skypiea. Gan Fall answers that God is only a title, given to whoever governs this country. Then Enel tells him what became of his old soldiers, forced to work for him for six years: when they learned of his plan they rebelled, and he hints that there will be funerals to hold. Gan Fall charges him with his lance, and Enel strikes him down with lightning. The day Enel took his place comes back to Gan Fall.',
+        },
+      },
+    },
+    {
+      episode: 193,
+      chapter: 300,
+      value: {
+        title: { it: 'Si torna a casa', en: 'Going home' },
+        body: {
+          it: 'Sconfitto [[enel|Ener]], Gan Foll trova gli uomini che Ener ha tenuto ai lavori forzati per sei anni e dice loro che è finita: possono tornare a casa dalle loro famiglie. Ma la terra del cielo è distrutta, come lo fu quella degli Shandia tanto tempo fa, e il [[shandia-chief|capo degli Shandia]] si chiede se una guerra di quattrocento anni possa davvero finire così. Quando [[wyper|Wiper]] si sveglia tra le rovine, accanto a lui ci sono Gan Foll e il capo. Fuori, attorno a un grande fuoco, la gente del cielo e gli Shandia stanno già festeggiando insieme.',
+          en: 'With [[enel|Enel]] beaten, Gan Fall finds the men Enel kept at forced labour for six years and tells them it is over: they can go home to their families. But the sky people’s homeland is destroyed, as the Shandia’s was long ago, and the [[shandia-chief|Shandia chief]] wonders whether a war of four hundred years can really end like this. When [[wyper|Wyper]] wakes in the ruins, Gan Fall and the chief are beside him. Outside, around a great fire, the sky people and the Shandia are already celebrating together.',
+        },
+      },
+    },
+  ],
+  'conis': [
+    {
+      episode: 155,
+      chapter: 242,
+      value: {
+        title: { it: 'La ragazza con l’arpa', en: 'The girl with the harp' },
+        body: {
+          it: 'Su una spiaggia di nuvole, la ciurma di Cappello di Paglia incontra una ragazza con le ali che suona l’arpa. Li saluta e si presenta: è Konis, e la sua volpe è [[su|Suu]]. Suo padre, [[pagaya|Pagaya]], arriva su un waver, una piccola barca che va senza vento. [[monkey-d-luffy|Rufy]] prova a guidarlo e finisce nel mare di nuvole, mentre [[nami|Nami]] lo porta come se ci fosse cresciuta sopra. Konis porta gli altri a casa a mangiare e spiega come funzionano i dial. Quando Nami non torna, si preoccupa. Là fuori c’è Upper Yard, la terra proibita dove vive Dio, e lì nessuno deve mai mettere piede.',
+          en: 'On a beach of cloud, the Straw Hats meet a girl with wings who is playing a harp. She greets them and introduces herself as Conis; her fox is [[su|Su]]. Her father, [[pagaya|Pagaya]], arrives on a Waver, a small boat that sails without wind. [[monkey-d-luffy|Luffy]] tries it and flips into the sea of clouds, while [[nami|Nami]] rides it as if she had grown up on one. Conis takes the others home for a meal and shows them how dials work. When Nami does not come back, she grows worried. Out there is Upper Yard, the forbidden land where God lives, and no one must ever set foot there.',
+        },
+      },
+    },
+    {
+      episode: 158,
+      chapter: 244,
+      value: {
+        title: {
+          it: 'Quello che le era stato ordinato',
+          en: 'What she was told to do',
+        },
+        body: {
+          it: 'Konis accompagna [[monkey-d-luffy|Rufy]], [[sanji|Sanji]] e [[usopp|Usop]] attraverso Angel Island fino al porto, da dove una barca li porterà a Upper Yard. La gente li evita o li guarda con sospetto: ormai sono criminali. Al porto Rufy si accorge che Konis trema. Lei crolla e lo confessa: è stata lei a chiamare la creatura che ha trascinato via la Going Merry con il resto della ciurma, perché se non l’avesse fatto la sua vita sarebbe stata in pericolo. Piange e chiede perdono. Un fulmine si abbatte sul punto in cui si trovano, e [[gan-fall|Gan Foll]] porta via lei e Rufy appena in tempo.',
+          en: 'Conis leads [[monkey-d-luffy|Luffy]], [[sanji|Sanji]] and [[usopp|Usopp]] across Angel Island to the port, where a boat will take them to Upper Yard. People avoid them or eye them with suspicion: the strangers are criminals now. At the port Luffy notices that Conis is trembling. She breaks down and confesses: she called the creature that dragged the Going Merry away with the rest of the crew, because if she had not, her own life would have been in danger. She cries and begs forgiveness. A bolt of lightning strikes the spot where they stand, and [[gan-fall|Gan Fall]] snatches her and Luffy away just in time.',
+        },
+      },
+    },
+    {
+      episode: 178,
+      chapter: 272,
+      value: {
+        title: { it: 'Il fulmine su suo padre', en: 'Lightning on her father' },
+        body: {
+          it: 'Konis e suo padre, [[pagaya|Pagaya]], trovano uno dei soldati che [[enel|Ener]] ha costretto a lavorare per lui, ferito gravemente. Il soldato li avverte: Ener vuole far precipitare Skypiea nel Mare Blu e fuggire su un’arca volante. Un attimo dopo un fulmine si abbatte su di loro. Pagaya fa appena in tempo a spingere via la figlia, e il fulmine colpisce lui e il soldato. Konis grida il nome di suo padre.',
+          en: 'Conis and her father, [[pagaya|Pagaya]], find one of the soldiers [[enel|Enel]] forced to work for him, badly wounded. The soldier warns them: Enel means to send Skypiea crashing into the Blue Sea and escape on a flying ark. A moment later lightning comes down on them. Pagaya just manages to push his daughter clear, and the bolt strikes him and the soldier. Conis screams for her father.',
+        },
+      },
+    },
+    {
+      episode: 182,
+      chapter: 279,
+      value: {
+        title: { it: 'Nessun dio', en: 'No god at all' },
+        body: {
+          it: 'Konis attraversa il Mare Bianco fino ad Angel Island su un waver. I White Berets le tirano addosso per fermarla, e lei travolge il loro capitano, [[mckinley|McKinley]]. Dice alla folla di andare a Cloud End e fuggire nel Mare Blu, perché [[enel|Ener]] vuole distruggere il paese. Quando non le credono, grida che per lei Ener non è un dio, e tutti scappano, in attesa del castigo. Il castigo non arriva. Konis racconta che un soldato è fuggito da Upper Yard per rivelare il piano di Ener, e che lui e suo padre sono stati puniti per questo. Non possono aspettare un miracolo, dice: devono decidere da soli di salvarsi. Allora McKinley manda la gente verso Cloud End, e Konis gli lascia l’evacuazione.',
+          en: 'Conis crosses the White Sea to Angel Island on a Waver. The White Berets shoot at her to stop her, and she runs straight over their captain, [[mckinley|McKinley]]. She tells the crowd to go to Cloud End and escape to the Blue Sea, because [[enel|Enel]] means to destroy the country. When they do not believe her, she shouts that she does not accept Enel as a god, and everyone runs, waiting for the punishment. It does not come. Conis tells them that a soldier escaped Upper Yard to reveal Enel’s plan, and that he and her father were punished for it. They cannot wait for a miracle, she says: they have to decide to save themselves. Then McKinley sends the people on to Cloud End, and Conis leaves the evacuation to him.',
+        },
+      },
+    },
+    {
+      episode: 193,
+      chapter: 300,
+      value: {
+        title: { it: 'Caduto nel Mare Bianco', en: 'Fallen to the White Sea' },
+        body: {
+          it: 'Sconfitto [[enel|Ener]], Konis torna con [[monkey-d-luffy|Rufy]] e [[nami|Nami]] alle rovine dove gli altri li aspettano, con un sacco enorme di cibo preso nelle dispense dei sacerdoti. Quando le chiedono di suo padre, racconta che ha cercato di proteggerla da Ener e ha preso il colpo al posto suo. Proprio allora compare [[pagaya|Pagaya]]: è vivo. È caduto nel Mare Bianco e qualcuno lo ha salvato. Porta notizie: chi era fuggito a Cloud End sta tornando, e dato che Angel Island non c’è più, tutti vengono sull’isola di Dio. Più tardi, quando [[wyper|Wiper]] si sveglia tra le rovine, Konis è accanto a lui.',
+          en: 'Once [[enel|Enel]] is beaten, Conis comes back with [[monkey-d-luffy|Luffy]] and [[nami|Nami]] to the ruins where the others are waiting, carrying a huge sack of food from the priests’ stores. When they ask about her father, she tells them he tried to protect her from Enel and took the blow in her place. Just then [[pagaya|Pagaya]] appears: he is alive. He fell into the White Sea and was saved. He brings news: the people who fled to Cloud End are coming back, and since Angel Island is gone, everyone is heading for God’s island. Later, when [[wyper|Wyper]] wakes in the ruins, Conis is beside him.',
+        },
+      },
+    },
+  ],
+  'aisa': [
+    {
+      episode: 163,
+      chapter: 250,
+      value: {
+        title: {
+          it: 'Terra dalla foresta proibita',
+          en: 'Soil from the forbidden forest',
+        },
+        body: {
+          it: 'Aisa torna attraverso le nuvole al villaggio nascosto degli Shandia dopo aver raccolto terra su Upper Yard. Un guerriero la sorprende mentre rientra di nascosto e la avverte che, se continua ad andarci, ci lascerà la pelle. Nel villaggio i guerrieri parlano del vecchio cavaliere che è stato visto combattere su Upper Yard. Per [[wyper|Wiper]] è un nemico, come il Dio che lassù governa adesso: finché qualcuno siederà lassù come Dio, gli Shandia combatteranno.',
+          en: 'Aisa comes home across the clouds to the Shandia’s hidden village after gathering soil on Upper Yard. A warrior catches her sneaking in and warns her that if she keeps going there, she will end up dead. In the village the warriors are talking about the old knight seen fighting on Upper Yard. To [[wyper|Wyper]] he is an enemy, like the god who rules up there now: as long as anyone sits up there as God, the Shandia will fight.',
+        },
+      },
+    },
+    {
+      episode: 164,
+      chapter: 251,
+      value: {
+        title: { it: 'Due voci si spengono', en: 'Two voices go quiet' },
+        body: {
+          it: 'In mezzo alla riunione dei guerrieri, Aisa grida: ha sentito due voci spegnersi nella foresta. Lei sente le voci anche da molto lontano. [[wyper|Wiper]] esulta: è il momento di attaccare. Mentre i guerrieri partono, Aisa dice a una di loro che il sacerdote non l’ha battuto il cavaliere ma altra gente, gente forte, che è anche lei nella foresta. La guerriera le chiede il suo sacchetto e promette di riempirglielo di terra di Upper Yard. Aisa non vuole darlo, perché dentro c’è il suo tesoro, ma alla fine il sacchetto parte con lei.',
+          en: 'In the middle of the warriors’ meeting, Aisa screams: she has felt two voices in the forest go silent. She can hear voices from very far away. [[wyper|Wyper]] is delighted: the time to strike is now. As the warriors set out, Aisa tells one of them that it was not the knight who beat the priest but other people, strong ones, who are in the forest too. The warrior asks for her little bag and promises to fill it with soil from Upper Yard. Aisa does not want to give it up, because her treasure is inside, but in the end the bag goes with her.',
+        },
+      },
+    },
+    {
+      episode: 176,
+      chapter: 269,
+      value: {
+        title: { it: 'Una piccola guerriera', en: 'A warrior child' },
+        body: {
+          it: 'Sulla Going Merry, Aisa cerca di partire da sola per Upper Yard a salvare la sua gente, e [[nami|Nami]] la tira indietro: non starà a guardare mentre uccidono una bambina. Aisa risponde che è una guerriera. Poi accanto a loro si alza un serpente gigante che si agita come impazzito, e le due fuggono sul waver. Salgono lungo il fagiolo gigante con i soldati di Dio alle calcagna e sbucano dalle nuvole in mezzo a una battaglia. [[wyper|Wiper]], [[roronoa-zoro|Zoro]] e [[gan-fall|Gan Foll]] respingono i soldati. Poi Wiper prende la mira su Nami, convinto che abbia rapito Aisa. Gan Foll toglie le due ragazze dalla traiettoria, e il serpente inghiotte tutti e quattro in un boccone.',
+          en: 'On the Going Merry, Aisa tries to set off alone into Upper Yard to save her people, and [[nami|Nami]] pulls her back: she will not watch a child get killed. Aisa says she is a warrior. Then a giant snake rears up near them, thrashing wildly, and the two of them flee on the Waver. They ride up the giant beanstalk with God’s soldiers on their heels and burst out of the clouds into the middle of a fight. [[wyper|Wyper]], [[roronoa-zoro|Zoro]] and [[gan-fall|Gan Fall]] drive the soldiers off. Then Wyper takes aim at Nami, sure she has carried Aisa off. Gan Fall pulls both girls out of the line of fire, and the snake swallows all four of them in one bite.',
+        },
+      },
+    },
+    {
+      episode: 181,
+      chapter: 277,
+      value: {
+        title: { it: 'Fuori dal serpente', en: 'Out of the snake' },
+        body: {
+          it: 'Aisa, [[monkey-d-luffy|Rufy]] e [[pierre|Pierre]] escono finalmente dal serpente gigante attraverso la sua bocca spalancata in uno sbadiglio, e si ritrovano in mezzo a rovine antiche. Aisa capisce dove sono: nella terra dei suoi antenati. Lì vicino giacciono sconfitti [[roronoa-zoro|Zoro]], [[nico-robin|Robin]], [[tony-tony-chopper|Chopper]] e [[gan-fall|Gan Foll]], e in una buca nel terreno c’è [[wyper|Wiper]]. Solo [[enel|Ener]] può aver fatto una cosa simile, dice Aisa. Robin si riprende e racconta che Ener vuole distruggere tutta Skypiea. Aisa sente due voci, quella di Ener e quella di [[nami|Nami]], e sa dove stanno andando. Rufy le chiede di portarlo da loro.',
+          en: 'Aisa, [[monkey-d-luffy|Luffy]] and [[pierre|Pierre]] finally get out of the giant snake through its mouth as it yawns, and find themselves among ancient ruins. Aisa understands where they are: her people’s homeland. Nearby lie [[roronoa-zoro|Zoro]], [[nico-robin|Robin]], [[tony-tony-chopper|Chopper]] and [[gan-fall|Gan Fall]], all beaten, and in a hole in the ground lies [[wyper|Wyper]]. Only [[enel|Enel]] could have done this, Aisa says. Robin comes round and tells them Enel means to destroy all of Skypiea. Aisa can hear two voices, Enel’s and [[nami|Nami]]’s, and knows where they are going. Luffy asks her to take him there.',
+        },
+      },
+    },
+    {
+      episode: 195,
+      chapter: 302,
+      value: {
+        title: { it: 'L’unica a salutarli', en: 'The only goodbye' },
+        body: {
+          it: 'La ciurma di Cappello di Paglia scappa via prima che gli Shandia e la gente del cielo possano consegnarle il regalo d’addio, la colonna d’oro spezzata del campanile. Nessuno sa se i pirati abbiano capito quanto tutti siano loro grati. Solo Aisa è riuscita a salutarli prima che partissero. La guerra è finita, e sull’isola c’è la pace.',
+          en: 'The Straw Hats run off before the Shandia and the sky people can hand over their parting gift, the broken golden pillar of the belfry. Nobody knows whether the pirates understood how grateful everyone is. Only Aisa managed to say goodbye to them before they left. The war is over, and the island is at peace.',
+        },
+      },
+    },
+  ],
+  'wyper': [
+    {
+      episode: 163,
+      chapter: 249,
+      value: {
+        title: { it: 'L’assalitore mascherato', en: 'The masked attacker' },
+        body: {
+          it: 'Sul Mare Bianco, un uomo mascherato arriva sulle nuvole con i pattini ai piedi e un bazooka, mette a terra tre uomini della Going Merry e prende la mira sulla nave, finché un vecchio cavaliere su un grosso uccello lo scaccia. Nel villaggio nascosto degli Shandia l’uomo con la maschera si rivela: è Wiper, un guerriero. Con gli altri parla del vecchio cavaliere, che è stato visto combattere su Upper Yard. Per lui è un nemico quanto il Dio che lassù governa adesso, e finché qualcuno siederà lassù come Dio, gli Shandia combatteranno.',
+          en: 'Out on the White Sea, a masked man comes over the clouds on skates with a bazooka, knocks down three of the Going Merry’s crew and takes aim at the ship, until an old knight on a big bird drives him off. In the Shandia’s hidden village the man in the mask is revealed: Wyper, a warrior. With the others he talks about the old knight, seen fighting on Upper Yard. To him the knight is as much an enemy as the god who rules up there now, and as long as anyone sits up there as God, the Shandia will fight.',
+        },
+      },
+    },
+    {
+      episode: 166,
+      chapter: 253,
+      value: {
+        title: { it: 'Un sacchetto di terra', en: 'A bag of soil' },
+        body: {
+          it: 'Un guerriero resta gravemente ferito, e Wiper deve ripiegare con gli Shandia per curare i feriti. Quella notte, al villaggio, se la prende con la guerriera che il ferito stava proteggendo: si è distratta, dice, per colpa del sacchetto che stava riempiendo di terra per [[aisa|Aisa]]. Le strappa il sacchetto, e lei lo supplica in lacrime di ridarglielo. Allora arriva il ferito, butta a terra il sacchetto e dice che può ancora combattere: una volta battuto Dio non servirà più tenere da conto un sacchetto di terra, e gli Shandia potranno tornare nella casa che hanno perso quattrocento anni fa.',
+          en: 'One of the warriors is badly hurt, and Wyper reluctantly falls back with the Shandia to treat the wounded. That night, back in the village, he turns on the woman the injured man was protecting: she lost her focus, he says, because of the little bag she was filling with soil for [[aisa|Aisa]]. He snatches the bag from her, and she tearfully begs to have it back. Then the injured man appears, knocks the bag to the ground and says he can still fight: once God is beaten there will be no need to treasure a little bag of soil, and the Shandia can go back to the home they lost four hundred years ago.',
+        },
+      },
+    },
+    {
+      episode: 169,
+      chapter: 256,
+      value: {
+        title: { it: 'Il prezzo di un colpo', en: 'The price of one blow' },
+        body: {
+          it: 'Gli Shandia entrano nella foresta di Upper Yard e si ritrovano tutti intrappolati in fili di nuvola troppo sottili per vederli, tutti tranne Wiper. Il sacerdote che ha teso la trappola gli piomba addosso dall’alto in sella al suo uccello, con la lancia puntata. All’ultimo momento Wiper getta via il bazooka e si lascia trafiggere, così da avere le mani libere. Afferra il sacerdote, gli appoggia una mano sul petto e scarica il suo Reject Dial. Il sacerdote crolla a terra, e [[enel|Ener]] commenta che ha sottovalutato le armi del cielo.',
+          en: 'The Shandia enter the forest of Upper Yard and find themselves caught in strings of cloud too thin to see, all except Wyper. The priest who set the trap swoops down on him from his bird, lance first. At the last moment Wyper throws his bazooka aside and lets the lance run him through, to keep his hands free. He grabs the priest, sets a hand on his chest and fires his Reject Dial. The priest drops to the ground, and [[enel|Enel]] remarks that he underestimated the weapons of the sky.',
+        },
+      },
+    },
+    {
+      episode: 171,
+      chapter: 261,
+      value: {
+        title: { it: 'Bazooka contro bazooka', en: 'Bazooka against bazooka' },
+        body: {
+          it: 'Nel cuore di Upper Yard, Wiper si scontra con [[monkey-d-luffy|Rufy]]. Rufy gli dice di smetterla, i suoi colpi sono inutili, così Wiper carica un altro dial e trasforma la sua arma in un burn bazooka, che apre un buco enorme in un albero. Si scambiano calci e colpi finché ognuno lancia all’altro il suo bazooka: il pugno di Rufy e il colpo di Wiper vanno a segno nello stesso istante, e tutti e due finiscono scaraventati all’indietro. Wiper si rialza e grida a Rufy se è morto. Rufy risponde di no, e un attimo dopo è sparito. In ogni caso, Wiper vuole conservare le forze per [[enel|Ener]].',
+          en: 'Deep in Upper Yard, Wyper fights [[monkey-d-luffy|Luffy]]. Luffy tells him to stop, his shots are useless, so Wyper loads another dial and turns his weapon into a burn bazooka that blows a huge hole through a tree. They trade kicks and blows until each throws his own bazooka at the other: Luffy’s punch and Wyper’s shot land at the same moment, and both men are thrown back. Wyper gets up and shouts to ask whether Luffy is dead. Luffy answers that he is not, and a moment later he is gone. Either way, Wyper means to save his strength for [[enel|Enel]].',
+        },
+      },
+    },
+    {
+      episode: 181,
+      chapter: 276,
+      value: {
+        title: { it: 'Per gli antenati', en: 'For the ancestors' },
+        body: {
+          it: 'Tra le rovine della città d’oro, Wiper colpisce [[enel|Ener]] con il Reject Dial, premendogli contro l’agalmatolite fissata ai suoi pattini, e il cuore di Ener si ferma. Ma Ener lo fa ripartire con la sua stessa elettricità, e si rialza. Wiper gli dice che gli Shandia hanno cercato quella terra per quattrocento anni, ed Ener lo abbatte con un enorme uccello fatto di fulmini. Wiper si rimette in piedi lo stesso. Quando Ener gli chiede perché, risponde che lo fa per i suoi antenati, ed Ener lo colpisce di nuovo con un fulmine ancora più grande.',
+          en: 'In the ruins of the city of gold, Wyper strikes [[enel|Enel]] with the Reject Dial, pressing the seastone on his skates against him, and Enel’s heart stops. But Enel restarts it with his own electricity and gets up again. Wyper tells him the Shandia have searched for this land for four hundred years, and Enel strikes him down with a huge bird made of lightning. Wyper gets back on his feet anyway. When Enel asks him why, he answers that he does it for his ancestors, and Enel strikes him again with an even greater bolt.',
+        },
+      },
+    },
+    {
+      episode: 187,
+      chapter: 292,
+      value: {
+        title: { it: 'La terra distrutta', en: 'The land destroyed' },
+        body: {
+          it: 'I fulmini di [[enel|Ener]] stanno facendo a pezzi Upper Yard. [[nico-robin|Robin]] dice agli altri di andarsene presto, ma Wiper non si muove: resta a guardare la distruzione della terra della sua gente. Ricorda quello che il vecchio capo gli raccontava da bambino: il loro antenato [[kalgara|Calgara]] aveva un motivo in più per riprendersi questa terra e far suonare la sua campana d’oro. Quattrocento anni fa aveva stretto amicizia con un uomo venuto dal mare, un esploratore di nome [[montblanc-noland|Noland]].',
+          en: '[[enel|Enel]]’s lightning is tearing Upper Yard apart. [[nico-robin|Robin]] tells the others they must leave soon, but Wyper does not move: he stays to watch his people’s land being destroyed. He remembers what the old chief told him as a boy: their ancestor [[kalgara|Kalgara]] had one more reason to win back this land and ring its golden bell. Four hundred years ago he had made a friend who came from the sea, an explorer named [[montblanc-noland|Noland]].',
+        },
+      },
+    },
+    {
+      episode: 191,
+      chapter: 296,
+      value: {
+        title: { it: 'Il nome del discendente', en: 'The descendant’s name' },
+        body: {
+          it: '[[roronoa-zoro|Zoro]] taglia uno spicchio del fagiolo gigante prima che un fulmine lo abbatta, e il fagiolo resta in piedi. Wiper è furioso che [[monkey-d-luffy|Rufy]] voglia suonare la campana d’oro: solo un discendente di [[kalgara|Calgara]] può farlo. Allora [[nico-robin|Robin]] gli racconta di un esploratore che disse di aver trovato una città d’oro e fu chiamato bugiardo, e di un discendente che ha rischiato la vita per cercarla. Rufy vuole che la campana gli dica che la città esiste. Wiper chiede il nome del discendente: [[montblanc-cricket|Cricket]]. In lacrime, chiede se l’esploratore era [[montblanc-noland|Noland]]. Poi scansa [[usopp|Usop]], salta sul fagiolo e lo trapassa con il suo Reject Dial, e alla fine il fagiolo crolla.',
+          en: '[[roronoa-zoro|Zoro]] cuts a wedge out of the giant beanstalk before lightning strikes him down, and the beanstalk still stands. Wyper is angry that [[monkey-d-luffy|Luffy]] means to ring the golden bell: only a descendant of [[kalgara|Kalgara]] may do that. Then [[nico-robin|Robin]] tells him about an explorer who said he had found a city of gold and was called a liar, and about a descendant who has risked his life looking for it. Luffy wants the bell to tell him the city exists. Wyper asks the descendant’s name: [[montblanc-cricket|Cricket]]. In tears, he asks whether the explorer was [[montblanc-noland|Noland]]. Then he pushes [[usopp|Usopp]] aside, leaps onto the beanstalk and punches a hole through it with his Reject Dial, and at last it falls.',
+        },
+      },
+    },
+  ],
+  'kalgara': [
+    {
+      episode: 187,
+      chapter: 292,
+      value: {
+        title: { it: 'La punizione del dio', en: 'God’s punishment' },
+        body: {
+          it: 'Quattrocento anni fa, lo straniero [[montblanc-noland|Noland]] ha ucciso il grande serpente che gli Shandia venerano, e Calgara lo vuole morto. Al consiglio dice al capo che, se avvertirà la minima minaccia da quell’uomo, non aspetterà la sera dopo per ucciderlo, e se ne va infuriato. Il mattino seguente un terremoto scuote l’isola. Calgara sale su una roccia a guardare i danni e trova Noland incastrato in una spaccatura del terreno. Il dio lo ha punito, gli dice. Quando Noland risponde che deve uscire di lì e correre al villaggio, Calgara resta a guardarlo provare.',
+          en: 'Four hundred years ago, the stranger [[montblanc-noland|Noland]] has killed the great snake the Shandia worship, and Kalgara wants him dead. At the council he tells the chief that if he feels the slightest threat from the man, he will not wait until the next evening to kill him, and storms out. The next morning an earthquake shakes the island. Kalgara climbs a rock to see the damage and finds Noland trapped in a crack in the ground. God has punished him, Kalgara tells him. When Noland answers that he must get out and hurry to the village, Kalgara stays to watch him try.',
+        },
+      },
+    },
+    {
+      episode: 188,
+      chapter: 292,
+      value: {
+        title: {
+          it: 'La città mostrata a un amico',
+          en: 'The city shown to a friend',
+        },
+        body: {
+          it: 'Al tramonto [[montblanc-noland|Noland]] è ancora intrappolato e i suoi uomini stanno per essere bruciati. Calgara gli grida che la ragazza che ha salvato è sua figlia, [[mousse|Musse]]: la voce del loro dio è assoluta, anche sopra la famiglia. Noland gli risponde che la loro maledizione è una malattia, e che lui ha con sé la cura. Quando un altro serpente gigante si lancia su Noland, Calgara lo uccide. La cura salva il villaggio, e Calgara e Noland diventano grandi amici. Calgara lo porta nella città d’oro e lascia che i suoi uomini prendano tutto l’oro che riescono a portare: gli Shandia proteggono solo la pietra ai piedi della campana. Un mese dopo, all’improvviso, Calgara non vuole più vedere Noland.',
+          en: 'At sunset [[montblanc-noland|Noland]] is still trapped and his crew is about to be burned. Kalgara shouts that the girl he saved is his own daughter, [[mousse|Mousse]]: the voice of their god is absolute, even over family. Noland answers that their curse is a disease, and that he has the cure with him. When another giant snake goes for Noland, Kalgara kills it. The cure saves the village, and Kalgara and Noland become close friends. Kalgara takes him to the city of gold and lets his crew take all the gold they can carry: all the Shandia guard is the stone at the foot of the bell. A month later, without warning, Kalgara refuses to see Noland ever again.',
+        },
+      },
+    },
+    {
+      episode: 189,
+      chapter: 292,
+      value: {
+        title: { it: 'Il cielo si apre', en: 'The sky opens' },
+        body: {
+          it: 'Dopo la partenza di [[montblanc-noland|Noland]], Calgara suona ogni giorno la campana d’oro insieme a [[seto|Set]]. Noland non ha un viaggio facile, dice, ma finché la campana suonerà tornerà. Un giorno il cielo si oscura e la terra trema. Calgara manda Set al villaggio, poi il Knock Up Stream scaglia la città nel cielo, e la campana suona sopra le nuvole. Il dio del cielo vuole quella terra, e i suoi guerrieri arrivano a prendersela. Calgara li affronta per difendere la sua casa, pensando a Noland, e a come fargli sapere che è ancora lì.',
+          en: 'After [[montblanc-noland|Noland]] leaves, Kalgara rings the golden bell every day with [[seto|Seto]]. It is no easy trip for Noland, he says, but as long as the bell rings he will come back. One day the sky goes dark and the ground shakes. Kalgara sends Seto back to the village, then the Knock Up Stream hurls the city into the sky, and the bell rings out above the clouds. The god of the sky wants that land, and his warriors come to take it. Kalgara fights them to defend his home, thinking of Noland, and of how to let him know he is still there.',
+        },
+      },
+    },
+    {
+      episode: 195,
+      chapter: 302,
+      value: {
+        title: { it: 'Davanti a Calgara', en: 'Before Kalgara' },
+        body: {
+          it: 'Quattrocento anni dopo che Calgara promise di continuare a suonare la campana d’oro per [[montblanc-noland|Noland]], la campana ha suonato di nuovo su Skypiea, e [[nico-robin|Robin]] ha letto la pietra che il suo popolo custodiva. L’antico dovere degli Shandia è compiuto. [[wyper|Wiper]] e i guerrieri si riuniscono davanti alla statua di Calgara. La guerra è finita e sull’isola c’è la pace, ma gli giurano che terranno vivo il loro orgoglio e non lasceranno mai più che il fuoco di Shandora si spenga.',
+          en: 'Four hundred years after Kalgara promised to keep ringing the golden bell for [[montblanc-noland|Noland]], it has rung again over Skypiea, and [[nico-robin|Robin]] has read the stone his people guarded. The Shandia’s ancient duty is done. [[wyper|Wyper]] and the warriors gather before Kalgara’s statue. The war is over and the island is at peace, but they swear to him that they will keep their pride and never again let the fire of Shandora go out.',
+        },
+      },
+    },
+  ],
+  'montblanc-noland': [
+    {
+      episode: 187,
+      chapter: 292,
+      value: {
+        title: { it: 'Dietro il suono di una campana', en: 'Following a bell' },
+        body: {
+          it: 'Quattrocento anni fa Noland, esploratore del North Blue, è sorpreso da una tempesta sulla Rotta Maggiore quando sente in lontananza il suono di una campana e punta la prua da quella parte. La ciurma trova un’isola, e nella foresta un giovane, [[seto|Set]], segnato da una febbre che sta uccidendo il suo villaggio. Gli Shandia stanno per offrire una ragazza, [[mousse|Musse]], al loro dio serpente, e Noland si arrampica sull’altare e taglia la testa al serpente. [[kalgara|Calgara]] lo affronta e lo trafigge alle spalle. Noland dice che i loro sacrifici sono una vergogna e chiede tempo per guarire il villaggio. Il capo gli concede fino alla sera dopo.',
+          en: 'Four hundred years ago Noland, an explorer from the North Blue, is caught in a storm on the Grand Line when he hears a bell in the distance and steers toward it. His crew finds an island, and in the forest a young man, [[seto|Seto]], marked by a fever that is killing his village. The Shandia are about to offer a girl, [[mousse|Mousse]], to their snake god, and Noland climbs the altar and cuts off the snake’s head. [[kalgara|Kalgara]] fights him and spears him from behind. Noland tells them their sacrifices are a disgrace and asks for time to cure the village. The chief gives him until the next evening.',
+        },
+      },
+    },
+    {
+      episode: 189,
+      chapter: 292,
+      value: {
+        title: {
+          it: 'L’uomo che chiamarono bugiardo',
+          en: 'The man they called a liar',
+        },
+        body: {
+          it: 'Noland scopre dal suo medico perché gli Shandia gli hanno voltato le spalle: gli alberi che la ciurma ha abbattuto ospitavano le anime dei loro antenati. Pieno di vergogna, ordina di lasciare l’oro sulla spiaggia. Mentre la nave salpa, la campana d’oro suona, e [[kalgara|Calgara]] corre sulla spiaggia gridandogli di tornare: continueranno a suonarla perché possa ritrovarli. Noland giura che tornerà. Cinque anni dopo ci torna con il suo re e i soldati del re, e dove c’era il villaggio trova solo mezza casa. Il re lo chiama bugiardo. Sei mesi dopo, davanti alla folla, un uomo che non ha mai navigato con lui giura che la sua storia era una menzogna. Noland pensa solo a Calgara.',
+          en: 'Noland learns from his doctor why the Shandia have turned on him: the trees his crew cut down held the souls of their ancestors. Ashamed, he orders the gold left on the beach. As his ship sails, the golden bell rings, and [[kalgara|Kalgara]] runs onto the beach shouting for him to come back: they will keep ringing it so he can find them. Noland swears he will. Five years later he returns with his king and the king’s soldiers, and where the village stood he finds only half a house. The king calls him a liar. Six months later, before the crowd, a man who never sailed with him swears his story was a lie. Noland’s only thought is for Kalgara.',
+        },
+      },
+    },
+    {
+      episode: 643,
+      chapter: 713,
+      value: {
+        title: { it: 'Una statua a Green Bit', en: 'A statue on Green Bit' },
+        body: {
+          it: 'Nel regno dei nani sotto Green Bit, [[usopp|Usop]] mostra a [[nico-robin|Robin]] una statua con la scritta “eroe” e le chiede se non le ricorda il libro illustrato di Jaya. È Noland. [[leo|Leo]] racconta la storia: quattrocento anni fa, proprio in questo giorno, Noland arrivò sulla loro isola, combatté contro gli uomini che la stavano devastando e guidò i loro antenati alla vittoria. Da allora i nani lo venerano. Usop aveva detto loro di essere un suo discendente, una bugia che ha salvato Robin, e ora lo chiamano Usoland e vogliono che il loro nuovo eroe li guidi contro [[donquixote-doflamingo|Do Flamingo]].',
+          en: 'In the dwarves’ kingdom under Green Bit, [[usopp|Usopp]] shows [[nico-robin|Robin]] a statue marked “hero” and asks whether it reminds her of the picture book from Jaya. It is Noland. [[leo|Leo]] tells the story: four hundred years ago, on this very day, Noland came to their island, fought the humans who were ravaging it and led their ancestors to victory. The dwarves have revered him ever since. Usopp had told them he was Noland’s descendant, a lie that saved Robin, so now they call him Usoland, and they want their new hero to lead them against [[donquixote-doflamingo|Doflamingo]].',
+        },
+      },
+    },
+  ],
+  'marco': [
+    {
+      episode: 316,
+      chapter: 434,
+      value: {
+        title: { it: 'Sta’ zitto', en: 'Shut up' },
+        body: {
+          it: '[[shanks|Shanks]] sta arrivando sulla nave di [[edward-newgate|Barbabianca]]. Marco, comandante della prima divisione, dice ai più giovani di stare indietro, perché non reggeranno; poco dopo i membri più deboli dell’equipaggio crollano svenuti uno dopo l’altro. Marco resta tranquillo e dice agli altri di non fare storie. Shanks si scusa: la nave di Barbabianca è pur sempre una nave nemica, ed è stato solo prudente. Marco gli rimprovera quello che ha fatto, e Shanks, riconoscendolo, gli propone di unirsi alla sua ciurma. Marco gli dice di stare zitto.',
+          en: '[[shanks|Shanks]] is coming aboard [[edward-newgate|Whitebeard]]’s ship. Marco, commander of the first division, tells the younger men to stay back, because they will not last; soon the weaker members of the crew collapse unconscious one after another. Marco stays calm and tells the others not to make a fuss. Shanks apologises: Whitebeard’s ship is still an enemy ship, and he was only being careful. Marco scolds him for what he has done, and Shanks, recognising him, asks him to join his crew. Marco tells him to shut up.',
+        },
+      },
+    },
+    {
+      episode: 463,
+      chapter: 554,
+      value: {
+        title: { it: 'Fiamme azzurre', en: 'Blue flames' },
+        body: {
+          it: 'A Marineford, [[borsalino|Kizaru]] scaglia una pioggia di luce contro [[edward-newgate|Barbabianca]]. Marco la prende al suo posto, avvolto da fiamme azzurre, e resta in piedi, tra lo stupore dei marine, che si ripetono le voci sul suo potere. Poi vola dritto contro Kizaru e con un calcio lo butta giù dal cielo. L’ammiraglio non sembra nemmeno ferito, e ordina ai giganti della Marina di prepararsi all’attacco.',
+          en: 'At Marineford, [[borsalino|Kizaru]] fires a storm of light at [[edward-newgate|Whitebeard]]. Marco takes it instead, wrapped in blue flames, and is still standing, to the marines’ amazement, as they repeat the rumours about his power. Then he flies straight at Kizaru and kicks him down out of the sky. The admiral seems unhurt, and orders the Marine giants to ready an attack.',
+        },
+      },
+    },
+    {
+      episode: 467,
+      chapter: 558,
+      value: {
+        title: { it: 'Non lasciarlo morire', en: 'Do not let him die' },
+        body: {
+          it: 'A Marineford, Marco corre da [[edward-newgate|Barbabianca]] a riferire che i marine vogliono giustiziare [[portgas-d-ace|Ace]] prima del previsto. Barbabianca lo sa già e gli dice di stare calmo: [[sengoku|Sengoku]] non lascerebbe mai trapelare un piano così facilmente, quindi la mossa serve solo a scuoterli. Poi [[monkey-d-luffy|Rufy]] scaraventa via un gigante della Marina e grida che salverà Ace anche a costo di morire. Divertito, Barbabianca dice a Marco che, se quel ragazzo muore, non glielo perdonerà.',
+          en: 'At Marineford, Marco hurries to [[edward-newgate|Whitebeard]] to report that the marines mean to execute [[portgas-d-ace|Ace]] ahead of time. Whitebeard already knows, and tells him to stay calm: [[sengoku|Sengoku]] would never let such a plan be overheard so easily, so the move is only meant to rattle them. Then [[monkey-d-luffy|Luffy]] sends a Marine giant flying and shouts that he will save Ace even if it kills him. Amused, Whitebeard tells Marco that if the boy dies, he will not forgive him.',
+        },
+      },
+    },
+    {
+      episode: 476,
+      chapter: 567,
+      value: {
+        title: { it: 'Garp sbarra la strada', en: 'Garp in the way' },
+        body: {
+          it: '[[kuzan|Aokiji]] ha inchiodato a terra [[monkey-d-luffy|Rufy]], ed è Marco a scaraventarlo via. Poco dopo Marco vola verso il patibolo di [[portgas-d-ace|Ace]] nella forma della fenice, per arrivare a lui. [[monkey-d-garp|Garp]] gli sbarra la strada. Ai Pirati di Barbabianca dice che, se vogliono salvare Ace, dovranno prima passare sul suo corpo.',
+          en: '[[kuzan|Aokiji]] has [[monkey-d-luffy|Luffy]] pinned down, and it is Marco who knocks him away. Soon after, Marco flies for [[portgas-d-ace|Ace]]’s scaffold in his phoenix form, trying to reach him. [[monkey-d-garp|Garp]] blocks his way. He tells the Whitebeard Pirates that if they want to save Ace, they will have to get past him first.',
+        },
+      },
+    },
+    {
+      episode: 484,
+      chapter: 575,
+      value: {
+        title: { it: 'Al posto di Ace', en: 'In Ace’s place' },
+        body: {
+          it: '[[portgas-d-ace|Ace]] è morto, e [[monkey-d-luffy|Rufy]] è in ginocchio accanto a lui, la mente spezzata dal dolore. [[sakazuki|Akainu]] viene a finire anche lui. Marco si getta in mezzo e grida a [[jinbe|Jinbe]] di prendere Rufy e andarsene. Rufy è tutto quello che resta della volontà di Ace, dice Marco: i Pirati di Barbabianca lo proteggeranno al posto suo, e lasciarlo morire sarebbe una vergogna per tutti loro. Poi [[edward-newgate|Barbabianca]] arriva alle spalle di Akainu e lo abbatte.',
+          en: '[[portgas-d-ace|Ace]] is dead, and [[monkey-d-luffy|Luffy]] kneels beside him, his mind broken by the shock. [[sakazuki|Akainu]] comes to finish him too. Marco throws himself in the admiral’s way and shouts at [[jinbe|Jinbe]] to take Luffy and go. Luffy is all that is left of Ace’s will, Marco says: the Whitebeard Pirates will protect him in Ace’s place, and letting him die would shame them all. Then [[edward-newgate|Whitebeard]] comes up behind Akainu and strikes him down.',
+        },
+      },
+    },
+    {
+      episode: 773,
+      chapter: 820,
+      value: {
+        title: {
+          it: 'Disperso dopo Barbanera',
+          en: 'Missing after Blackbeard',
+        },
+        body: {
+          it: 'Su Zou, [[nekomamushi|Gatto-vipera]] racconta alla ciurma di Cappello di Paglia che i visoni raccolgono forze per una guerra contro [[kaido|Kaido]], e che stanno cercando Marco, perché potrebbe aiutarli. [[monkey-d-luffy|Rufy]] ricorda il nome ma non la faccia, finché gli altri non lo aiutano. Un anno fa, spiegano i visoni, Marco ha guidato quel che restava dei Pirati di Barbabianca contro [[marshall-d-teach|Barbanera]]. Sono stati travolti, e da allora sono spariti. Rufy vuole ritrovarli, per ringraziarli di averlo salvato a Marineford.',
+          en: 'On Zou, [[nekomamushi|Nekomamushi]] tells the Straw Hats that the minks are gathering strength for a war against [[kaido|Kaido]], and that they are looking for Marco, who could help them. [[monkey-d-luffy|Luffy]] remembers the name but not the face, until the others help him. A year ago, the minks explain, Marco led what was left of the Whitebeard Pirates against [[marshall-d-teach|Blackbeard]]. They were crushed, and they have been missing ever since. Luffy wants to find them again, to thank them for saving him at Marineford.',
+        },
+      },
+    },
+    {
+      episode: 890,
+      chapter: 909,
+      value: {
+        title: { it: 'L’isola del vecchio', en: 'The old man’s island' },
+        body: {
+          it: 'Due anni dopo Marineford, Marco fa il medico sull’isola dove è cresciuto [[edward-newgate|Barbabianca]]. [[nekomamushi|Gatto-vipera]], in viaggio verso Wano, si ferma da lui. Marco gli racconta dell’isola: Barbabianca ci è cresciuto, e l’isola era troppo povera per allearsi con il Governo Mondiale, così lui le mandava denaro. Dopo che [[marshall-d-teach|Barbanera]] ha ucciso il vecchio, Marco ha voluto combattere contro di lui per vendetta. Ora [[edward-weevil|Weeble]] dà la caccia a chiunque abbia avuto legami con Barbabianca e dice di essere suo figlio; Marco non sa se sia vero, ma sa che la madre di Weeble navigava con Barbabianca trenta o quarant’anni fa. Per il bene dell’isola non può andare a Wano, e affida a Gatto-vipera un messaggio per [[monkey-d-luffy|Rufy]].',
+          en: 'Two years after Marineford, Marco works as a doctor on the island where [[edward-newgate|Whitebeard]] grew up. [[nekomamushi|Nekomamushi]], on his way to Wano, stops to see him. Marco tells him about the island: Whitebeard grew up there, and the island was too poor to ally with the World Government, so he sent it money. After [[marshall-d-teach|Blackbeard]] killed the old man, Marco wanted to fight him for revenge. Now [[edward-weevil|Weevil]] is hunting anyone tied to Whitebeard and claims to be his son; Marco does not know if that is true, but he knows Weevil’s mother sailed with Whitebeard thirty or forty years ago. For the island’s sake he cannot go to Wano, so he gives Nekomamushi a message for [[monkey-d-luffy|Luffy]].',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>
