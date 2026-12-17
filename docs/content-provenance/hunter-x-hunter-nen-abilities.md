@@ -183,3 +183,58 @@ Gon, Killua and Biscuit were typed in earlier arcs.
   chapter 217 shows him eating a Nen user rather than using Nen; Illumi's needle
   in Killua (chapter 219), an ability of an earlier arc; and every ability and
   type first shown from chapter 223 on.
+
+# Election Nen types and abilities (#2096)
+
+Read as above, through the English Hunter x Hunter Wiki API: the chapter 319–339
+and episode 137–148 (2011) synopses and each user's page. Licensed page numbers,
+episode timestamps and Italian ability names remain unverified. Each ability
+opens at its first demonstrated use (#924). Needle People is named in that scene
+too; Rider’s High is named at episode 143 / chapter 329.
+
+| Ability       |                                                           Episode |                                                  Chapter | User                                                                   |
+| ------------- | ----------------------------------------------------------------: | -------------------------------------------------------: | ---------------------------------------------------------------------- |
+| Needle People | [142](<https://hunterxhunter.fandom.com/wiki/Episode_142_(2011)>) | [328](https://hunterxhunter.fandom.com/wiki/Chapter_328) | [Illumi Zoldyck](https://hunterxhunter.fandom.com/wiki/Illumi_Zoldyck) |
+| Rider’s High  | [142](<https://hunterxhunter.fandom.com/wiki/Episode_142_(2011)>) | [328](https://hunterxhunter.fandom.com/wiki/Chapter_328) | [Tsubone](https://hunterxhunter.fandom.com/wiki/Tsubone)               |
+
+Rider's High opens at the motorbike of chapter 328 / episode 142; the glider of
+chapter 329 / episode 143 is a later shape of the same ability. Both keep the
+English name: the site's Italian text never names them.
+
+## Nen types
+
+| Character | Shown using Nen                                  | Type                                  |
+| --------- | ------------------------------------------------ | ------------------------------------- |
+| Gel       | 137 / 321 (snake arm, ep. 137; named at ch. 321) | not told by chapter 339               |
+| Leorio    | 140 / 325 (his punch comes up under Ging)        | Emitter at 141 / 326 (Killua's guess) |
+| Gotoh     | 142 / 327 (coins with aura; Gyo in ep. 142)      | none in the story (an omnibus)        |
+| Illumi    | 142 / 328 (needles charged with Nen)             | not told by chapter 339               |
+| Tsubone   | 142 / 328 (Rider's High)                         | not told in the story (owner check)   |
+| Amane     | 142 / 328 (her aura fuels the motorbike)         | not told by chapter 339               |
+| Canary    | 142 / 328 (her aura fuels the motorbike)         | not told by chapter 339               |
+
+Killua, Hisoka, Kite, Morel and Knov were shown using Nen in earlier arcs.
+
+## Other candidates
+
+- Wiki descriptive names, not named in the story: Leorio's Remote Punch, Gel's
+  Snake Arm, Cluck's Bird Manipulation, Illumi's Body Alteration, Hypnotic Spell
+  and Corpse Control. Gotoh's coins have no name in the story (Coin Gatling is a
+  video game card).
+- Shown here, named in a later arc (left to #2097): Saiyu's staff and
+  Mizaistom's yellow card, both used to stop Kanzai in chapter 321 /
+  episode 138. Neither scene tells that it is Nen, so neither character has a
+  Nen row yet.
+- First shown in an earlier arc: Killua's Godspeed and Speed of Lightning
+  (Chimera Ant, #2147), Hisoka's Bungee Gum and Kite's Crazy Slots (named again
+  in chapter 335).
+- Not filed as Nen: Alluka's and Nanika's wishes. The story never calls them Nen
+  in this arc, and who Nanika is stays a reveal. Cluck's birds deliver the
+  ballots (chapter 320) with nothing telling it is Nen.
+- Illumi's row opens at 142 / 328 by a conservative choice. His Nen shows
+  earlier, through the corpses he controls in Yorknew City (chapter 100 /
+  episode 53) and the drivers and his aura at 326 / 141, but no earlier row is
+  filed here.
+- Leorio's Ten in Yorknew City (manga, chapter 76) is tracked in #2154.
+- Pariston, Cheadle, Botobai, Ginta, Ging and Kurapika are not shown using Nen
+  in this arc.

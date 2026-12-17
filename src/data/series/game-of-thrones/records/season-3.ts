@@ -323,10 +323,41 @@ export const season3: ThronesSaga = {
     // #1634: King's Landing.
     'olenna-tyrell': {
       relationships: season3Relationships['olenna-tyrell'],
-      role: {
-        it: 'Nonna di Margaery Tyrell',
-        en: 'Margaery Tyrell’s grandmother',
-      },
+      role: [
+        {
+          episode: 22,
+          chapter: 150,
+          value: {
+            it: 'Nonna di Margaery Tyrell',
+            en: 'Margaery Tyrell’s grandmother',
+          },
+        },
+        // Stage 6 (#1961), the show's alone, ordered at 344: no Dance
+        // chapter has a scene of hers. Margaery slips her a drawn rose and
+        // tells her to go home, and she tells Cersei she is leaving, "The
+        // Broken Man" (episode 57). In mourning, she meets Ellaria in Dorne
+        // and sides with Daenerys, whose fleet sails with ships of the
+        // Reach, "The Winds of Winter" (episode 60; Game of Thrones Wiki,
+        // the two episodes).
+        {
+          episode: 57,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Nonna di Margaery Tyrell, in partenza da Approdo del Re per Alto Giardino',
+            en: 'Margaery Tyrell’s grandmother, leaving King’s Landing for Highgarden',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lady di Casa Tyrell, alleata di Dorne e di Daenerys Targaryen',
+            en: 'Lady of House Tyrell, allied with Dorne and Daenerys Targaryen',
+          },
+        },
+      ],
       log: {
         it: 'Invita Sansa Stark a mangiare con lei e con Margaery, e la incalza perché dica la verità su re Joffrey. Sansa le confida a bassa voce che è un mostro.',
         en: 'She asks Sansa Stark to eat with her and Margaery, and presses her to tell the truth about King Joffrey. Sansa whispers that he is a monster.',
@@ -495,6 +526,39 @@ export const season3: ThronesSaga = {
             en: 'Oberyn Martell’s paramour, bent on avenging him',
           },
         },
+        // Stage 6 (#1961), the show's alone: no book tells the coup, so
+        // chapter 344 orders each. She stabs Prince Doran in "The Red Woman"
+        // (episode 51). Jaime tells the small council that the same women
+        // have taken control of Dorne in "Oathbreaker" (episode 53). Olenna
+        // and Varys join her in "The Winds of Winter" (episode 60; Game of
+        // Thrones Wiki, the three episodes and Ellaria Sand).
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Amante di Oberyn Martell, ha ucciso il principe Doran',
+            en: 'Oberyn Martell’s paramour, who killed Prince Doran',
+          },
+        },
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Al potere a Dorne con le Serpi delle Sabbie',
+            en: 'In control of Dorne with the Sand Snakes',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Al potere a Dorne, alleata di Casa Tyrell e di Daenerys Targaryen',
+            en: 'In control of Dorne, allied with House Tyrell and Daenerys Targaryen',
+          },
+        },
       ],
       log: {
         it: 'Segue il principe Oberyn ad Approdo del Re per le nozze del re.',
@@ -516,6 +580,15 @@ export const season3: ThronesSaga = {
           episode: 32,
           chapter: 182,
           value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+        // Stage 6 (#1961), the show's alone, with the role of the same scene:
+        // Jaime tells the small council that the women have overthrown House
+        // Martell, "Oathbreaker" (episode 53; Game of Thrones Wiki).
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Dorne', en: 'Dorne' },
         },
       ],
       chronicle: season3Chronicles['ellaria-sand'],
@@ -834,7 +907,41 @@ export const season3: ThronesSaga = {
     // #1638: the Wall and beyond.
     'mance-rayder': {
       relationships: season3Relationships['mance-rayder'],
-      role: { it: 'Re oltre la Barriera', en: 'King-Beyond-the-Wall' },
+      role: [
+        {
+          episode: 21,
+          chapter: 151,
+          value: { it: 'Re oltre la Barriera', en: 'King-Beyond-the-Wall' },
+        },
+        // #1984, the books' alone: in Melisandre I of A Dance with Dragons
+        // (site chapter 303) she lifts the glamour, and the Lord of Bones at
+        // her side is Mance (A Wiki of Ice and Fire, Chapter 31), the pair of
+        // his status step. No season-6 episode lists the chapter, so 55, at
+        // the same point of the stage, only orders it.
+        {
+          episode: 55,
+          chapter: 303,
+          source: 'chapter',
+          value: {
+            it: 'Ex Re oltre la Barriera, sotto le sembianze del Lord delle Ossa',
+            en: 'Former King-Beyond-the-Wall, disguised as the Lord of Bones',
+          },
+        },
+        // #1984, the books' alone: by Jon VII (site chapter 307) he has left
+        // Castle Black with six spearwives to find the girl Melisandre saw,
+        // as Jon recalls (A Wiki of Ice and Fire, Chapter 35). The text says
+        // only that he has gone south. 55, at the same point of the stage,
+        // only orders it.
+        {
+          episode: 55,
+          chapter: 307,
+          source: 'chapter',
+          value: {
+            it: 'Ex Re oltre la Barriera, partito verso sud con sei mogli di lancia',
+            en: 'Former King-Beyond-the-Wall, gone south with six spearwives',
+          },
+        },
+      ],
       log: {
         it: 'Jon Snow viene portato nella sua tenda e all’inizio scambia un altro uomo per il re. Mance sa che Jon ha ucciso Qhorin il Monco, e gli chiede perché vuole lasciare i Guardiani della notte.',
         en: 'Jon Snow is brought into his tent and at first takes another man for the king. Mance knows that Jon killed Qhorin Halfhand, and asks him why he wants to leave the Night’s Watch.',
@@ -909,6 +1016,21 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Capo dei bruti, in marcia con Jon Snow',
             en: 'Wildling chief, marching with Jon Snow',
+          },
+        },
+        // #1984, the books' alone: in Jon XI of A Dance with Dragons (site
+        // chapter 325) Jon treats with him at Castle Black, and his people
+        // are let through the Wall for hostages and their valuables (A Wiki
+        // of Ice and Fire, Chapter 53). No season-6 episode lists the
+        // chapter, so 58, at the same point of the stage, only orders it,
+        // as it does Val's step in the same scene.
+        {
+          episode: 58,
+          chapter: 325,
+          source: 'chapter',
+          value: {
+            it: 'Capo dei bruti, alleato di Jon Snow per portare la sua gente a sud della Barriera',
+            en: 'Wildling chief, allied with Jon Snow to bring his people south of the Wall',
           },
         },
       ],

@@ -15,7 +15,7 @@ import type {
   Visit,
 } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import { type Source, thresholdIn } from '~/lib/progress/spoiler'
+import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import { markedIds, tokenize } from '~/lib/prose/markers'
 import { expectedOf, LOADED_SERIES } from '~/test/series'
 
@@ -128,9 +128,10 @@ function names(entry: Dated<unknown>, record: Entity): boolean {
   ].some((name) => text.includes(name))
 }
 
-/** A dated entry a reader opens, with the chapter of its gate. */
+/** A dated entry a reader opens, with its gate and that gate's chapter. */
 interface OpenedCase extends DatedCase {
   chapter: number
+  gate: Gated
 }
 
 /** Every entry a reader opens, with its gate, labelled. */
@@ -141,6 +142,7 @@ function openedCases(archive: SeriesArchive): OpenedCase[] {
       .map((entry) => ({
         chapter: entry.gate.revealedAtChapter,
         entry,
+        gate: entry.gate,
         label: `${owner.id}.${field} @${String(entry.episode)}`,
         owner,
       }))
@@ -180,13 +182,20 @@ function openingOf(
       }
 }
 
-/** Every dated entry that names an unanchored record before its chapter. */
+/**
+ * Every dated entry a chapter reader meets that names an unanchored record
+ * before its chapter. An entry the episodes alone tell is never met there
+ * (#1984: a show story ordered by a chapter below Hardhome's book gate).
+ */
 function unanchoredLeaks(archive: SeriesArchive): string[] {
   const unanchored = archive.entities.filter(
     (entity) => entity.unanchored === true,
   )
+  const metByChapter = openedCases(archive).filter(({ gate }) =>
+    toldIn(gate, 'chapter'),
+  )
 
-  return openedCases(archive).flatMap(({ chapter, entry, label, owner }) => {
+  return metByChapter.flatMap(({ chapter, entry, label, owner }) => {
     return unanchored
       .filter((record) => chapter < record.revealedAtChapter)
       .filter((record) => owner.id !== record.id && names(entry, record))

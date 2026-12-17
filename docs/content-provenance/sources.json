@@ -402,6 +402,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2130845",
       "contentSha256": "c524005db14c04fcceb00d1ac1beddc0aa41b71ef92d9f3cc6f6b8c40aa7a05b"
     },
+    "en-Brook/History.json": {
+      "locale": "en",
+      "title": "Brook/History",
+      "revision": 2133504,
+      "revisionDate": "2026-09-27T01:11:45Z",
+      "url": "https://onepiece.fandom.com/wiki/Brook/History",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2133504",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133504",
+      "contentSha256": "c3c262e66d8a7e495ec7a4c1d086a5268f6961622d9745319d103ee1e03b2bde"
+    },
     "en-Buckingham_Stussy-821.json": {
       "locale": "en",
       "title": "Buckingham Stussy",
@@ -13582,6 +13592,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2124016",
       "contentSha256": "5b494fe6282dacc679ffa8bda374bbe709d496eb733f30d215232f88ebf3639c"
     },
+    "en-Kitton.json": {
+      "locale": "en",
+      "title": "Kitton",
+      "revision": 1956949,
+      "revisionDate": "2023-09-05T00:14:22Z",
+      "url": "https://onepiece.fandom.com/wiki/Kitton",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1956949",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1956949",
+      "contentSha256": "eed8f5a1e5003296100aa4e729e213193583298902044809514006eb05d8776d"
+    },
     "en-Kong.r2133322.json": {
       "title": "Kong",
       "revision": 2133322,
@@ -15142,6 +15162,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2116856",
       "contentSha256": "0c2f8772d4f52fc8321c15b79500a341e25537ac7a80b62609a3ddc872a27cc2"
     },
+    "en-Taroimo.json": {
+      "locale": "en",
+      "title": "Taroimo",
+      "revision": 1952794,
+      "revisionDate": "2023-08-20T18:10:01Z",
+      "url": "https://onepiece.fandom.com/wiki/Taroimo",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1952794",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1952794",
+      "contentSha256": "126e1856ef544ad4d4d2a43dadfe0bc272a2f0bfe81c8c18c77010518594126c"
+    },
     "en-Tashigi.json": {
       "locale": "en",
       "title": "Tashigi",
@@ -16092,6 +16122,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=722972",
       "contentSha256": "dc3e3735a9b41c285fa9cbf3ca074daf4a7dc08a1df5968b23ed9e0c52b19f98"
     },
+    "got-en-Battle_of_Ashford-734788.json": {
+      "locale": "en",
+      "title": "Battle of Ashford",
+      "revision": 734788,
+      "revisionDate": "2026-05-11T07:35:57Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Battle_of_Ashford",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=734788",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=734788",
+      "contentSha256": "6206fb83ecb058d6965b77ac79aad6e3306f6e8940037eef03025b093b844371"
+    },
     "got-en-Battle_of_the_Bastards-740225.json": {
       "locale": "en",
       "title": "Battle of the Bastards",
@@ -16442,6 +16482,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748924",
       "contentSha256": "1be21507802774425de7d861fa7087ead81beae306abc95a1b5fc9e9de2ea99d"
     },
+    "got-en-Caleotte-727989.json": {
+      "locale": "en",
+      "title": "Caleotte",
+      "revision": 727989,
+      "revisionDate": "2026-02-05T04:42:45Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Caleotte",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=727989",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727989",
+      "contentSha256": "9cffbb8fd0dd700d3081a751fd359c1a945c18485ae094571c2ece94f25b1636"
+    },
     "got-en-Camello-727990.json": {
       "locale": "en",
       "title": "Camello",
@@ -16532,6 +16582,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720619",
       "contentSha256": "6d9a479da0359fe978f5cb2228ca2dbf8b288d4a9910107d247f47d499a36f5a"
     },
+    "got-en-Citadel_maester-727998.json": {
+      "locale": "en",
+      "title": "Citadel maester",
+      "revision": 727998,
+      "revisionDate": "2026-02-05T04:44:00Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Citadel_maester",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=727998",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727998",
+      "contentSha256": "17c71bcaff6ab9a49de36fdf1c30c9dcbacc105d7347424d919641362b06c5be"
+    },
     "got-en-Clarenzo-728000.json": {
       "locale": "en",
       "title": "Clarenzo",
@@ -16561,6 +16621,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728006",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728006",
       "contentSha256": "576ed30de6216fe73950ca9a8a0762d847ac4978f182e73b6bd47572cac8b4d0"
+    },
+    "got-en-Coup_in_Dorne-716161.json": {
+      "locale": "en",
+      "title": "Coup in Dorne",
+      "revision": 716161,
+      "revisionDate": "2025-12-31T15:18:15Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Coup_in_Dorne",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=716161",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=716161",
+      "contentSha256": "40725b1225d9a4adf809191091c7916a6ad1e7d5d424219165999ef5abb7a5ca"
     },
     "got-en-Crag-699018.json": {
       "locale": "en",
@@ -16721,6 +16791,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728259",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728259",
       "contentSha256": "c92c81a9aef1577ebc26856ff67dda4033deb7019de3f93fbbf799b08e35399f"
+    },
+    "got-en-Dickon_Tarly-736325.json": {
+      "locale": "en",
+      "title": "Dickon Tarly",
+      "revision": 736325,
+      "revisionDate": "2026-05-24T06:18:05Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Dickon_Tarly",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=736325",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736325",
+      "contentSha256": "18a3951d0ac66393589ac24a06cf8c4f9f3f6d4f1e0075c03304481d4a0e5745"
     },
     "got-en-Dim_Dalba-742950.json": {
       "locale": "en",
@@ -16902,6 +16982,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748954",
       "contentSha256": "cca0429c052442c77bef03116c9747d703217ba52dc9b22471dbd362a9a526a0"
     },
+    "got-en-Execution-703794.json": {
+      "locale": "en",
+      "title": "Execution",
+      "revision": 703794,
+      "revisionDate": "2024-08-12T04:55:35Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Execution",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=703794",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=703794",
+      "contentSha256": "0b2d866af97b4ccdd302e3f892c3bf40c13f7ad3ee2ef28502aa7c99cc59a261"
+    },
     "got-en-Faircastle-689353.json": {
       "locale": "en",
       "title": "Faircastle",
@@ -17081,6 +17171,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=741637",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=741637",
       "contentSha256": "b93158665b916f0f9901e8cda79f206364923b3cbe0818fa3c3b2151016809bd"
+    },
+    "got-en-Gatins-749113.json": {
+      "locale": "en",
+      "title": "Gatins",
+      "revision": 749113,
+      "revisionDate": "2026-10-19T05:27:21Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Gatins",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749113",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749113",
+      "contentSha256": "124a452bf2633ffc05c1c2ffae926eacbe6ec0c7e93d2ae3bc65099ef750c932"
     },
     "got-en-Gendry_Baratheon-745079.json": {
       "locale": "en",
@@ -17352,6 +17452,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742944",
       "contentSha256": "1fe4e646e2fa4ce620c7f8619aa75b13b2428c4b8e721ebc498914687a336215"
     },
+    "got-en-Harrag-728166.json": {
+      "locale": "en",
+      "title": "Harrag",
+      "revision": 728166,
+      "revisionDate": "2026-02-05T05:41:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Harrag",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728166",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728166",
+      "contentSha256": "cd21dcba58b21c3475449a87536efded353ea3a18e3357c6919a1de4e86615b3"
+    },
     "got-en-Harrenhal-735779.json": {
       "locale": "en",
       "title": "Harrenhal",
@@ -17361,6 +17471,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735779",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735779",
       "contentSha256": "8a2c477146ab3617911f45b37662e2883f5a899eae3bd65eee75fdf975a44b4f"
+    },
+    "got-en-Harry_Strickland-728463.json": {
+      "locale": "en",
+      "title": "Harry Strickland",
+      "revision": 728463,
+      "revisionDate": "2026-02-05T08:50:14Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Harry_Strickland",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728463",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728463",
+      "contentSha256": "0c172376b89d368eb8055cdba3ac3be668995013b6284f46eff653967e758ba4"
     },
     "got-en-Hayford-737687.json": {
       "locale": "en",
@@ -17381,6 +17501,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=683252",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=683252",
       "contentSha256": "d75be5e296b835dfaaf248d61294658945e2a113166375139f2d66f7665ea525"
+    },
+    "got-en-Heartsbane-717426.json": {
+      "locale": "en",
+      "title": "Heartsbane",
+      "revision": 717426,
+      "revisionDate": "2026-01-02T00:22:15Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Heartsbane",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717426",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717426",
+      "contentSha256": "69e612e1ef08a395f0e9c3eea9f751dd7823a8ed97ce01072a24ad3667e96dcb"
     },
     "got-en-High_Heart-699428.json": {
       "locale": "en",
@@ -17561,6 +17691,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=744731",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=744731",
       "contentSha256": "611394f51fe3e9cb1df0178e728437241ef0170f782d74574ff76d93c13e400e"
+    },
+    "got-en-House_Tarly-735437.json": {
+      "locale": "en",
+      "title": "House Tarly",
+      "revision": 735437,
+      "revisionDate": "2026-05-12T10:24:27Z",
+      "url": "https://gameofthrones.fandom.com/wiki/House_Tarly",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735437",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735437",
+      "contentSha256": "270a1dfb2fff95922e7e440dc9a89997a2ebf1592f5b47be694a64e107024d20"
     },
     "got-en-House_of_Black_and_White-740205.json": {
       "locale": "en",
@@ -17942,6 +18082,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748510",
       "contentSha256": "f510d2c08224f47259bca463e4c3f4c50a86dfc85e114600a87f45445806c0fd"
     },
+    "got-en-Kingsmoot-719654.json": {
+      "locale": "en",
+      "title": "Kingsmoot",
+      "revision": 719654,
+      "revisionDate": "2026-01-05T06:03:37Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Kingsmoot",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=719654",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=719654",
+      "contentSha256": "0b4e4abcee66f1997a6b9782d1fcccd253ed5285ac6d99b1c633c8b10c772dcd"
+    },
     "got-en-Kinvara-728215.json": {
       "locale": "en",
       "title": "Kinvara",
@@ -17971,6 +18121,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=737683",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=737683",
       "contentSha256": "52932510ed988c261b438bbf4988f45aadafa85c35211278c6ec9ddb933adb1f"
+    },
+    "got-en-Kitty_Frey-728074.json": {
+      "locale": "en",
+      "title": "Kitty Frey",
+      "revision": 728074,
+      "revisionDate": "2026-02-05T05:01:13Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Kitty_Frey",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728074",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728074",
+      "contentSha256": "fc611b64511faee1c1980f18ed439b1ba2af0b52b1620fe4dc93dfc1ca813300"
     },
     "got-en-Kovarro-689005.json": {
       "locale": "en",
@@ -18041,6 +18201,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=706122",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=706122",
       "contentSha256": "a6aac413f077d4e4eb7cfb8c5b510d35a75d6be717c7d580ac4374dfd0073ead"
+    },
+    "got-en-Lead_Dornish_guard-728231.json": {
+      "locale": "en",
+      "title": "Lead Dornish guard",
+      "revision": 728231,
+      "revisionDate": "2026-02-05T07:05:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lead_Dornish_guard",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728231",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728231",
+      "contentSha256": "4cd1d82f8411ba87c65b93c55bd89b3dc7857329943031d21a9f4592311f7262"
     },
     "got-en-Leaf-749165.json": {
       "locale": "en",
@@ -18492,6 +18662,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728170",
       "contentSha256": "73de85e962e09096231c74eca224410d5e85b55c4566f110efb4ba609de26f2d"
     },
+    "got-en-Melessa_Tarly-731310.json": {
+      "locale": "en",
+      "title": "Melessa Tarly",
+      "revision": 731310,
+      "revisionDate": "2026-02-22T16:58:25Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Melessa_Tarly",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=731310",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=731310",
+      "contentSha256": "ef08c906da455f72dd3de0a3afe8717265596884f093e8afcd4b2615d19d8786"
+    },
     "got-en-Melisandre-728276.json": {
       "locale": "en",
       "title": "Melisandre",
@@ -18671,6 +18851,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735770",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735770",
       "contentSha256": "6815c75053dcf4a23d85aa30f484da0ac53a5875a7c3aef5246902c7da6707f4"
+    },
+    "got-en-Morgan-728317.json": {
+      "locale": "en",
+      "title": "Morgan",
+      "revision": 728317,
+      "revisionDate": "2026-02-05T07:25:07Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Morgan",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728317",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728317",
+      "contentSha256": "59a64488fbdefb6d8f1f4f19a6df4a5f344adab828e1459d206bafcb8a3f3ce0"
     },
     "got-en-Morgan_(Two_Swords)-728292.json": {
       "locale": "en",
@@ -19291,6 +19481,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=707721",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=707721",
       "contentSha256": "ea56a622c56598697591684d87ddbc8062d044493a2f011fbed6179a2fe1d1d1"
+    },
+    "got-en-Ray-749820.json": {
+      "locale": "en",
+      "title": "Ray",
+      "revision": 749820,
+      "revisionDate": "2026-12-13T19:47:20Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Ray",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749820",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749820",
+      "contentSha256": "319ac54420a9aa6a77ef49f8860646d9aa477d6e4c7603fa811143aca9bf3147"
     },
     "got-en-Razdal_mo_Eraz-728052.json": {
       "locale": "en",
@@ -19942,6 +20142,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728451",
       "contentSha256": "03d02af51ca4d0a57f46a9fa45c596c8e2356d62ab8c8d6b3a84f4cc70fbf512"
     },
+    "got-en-Steve-728453.json": {
+      "locale": "en",
+      "title": "Steve",
+      "revision": 728453,
+      "revisionDate": "2026-02-05T08:47:55Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Steve",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728453",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728453",
+      "contentSha256": "c92527e8336628043f03adc4c1139fe13e9e737b306e43bd224a805670292ee6"
+    },
     "got-en-Stevron_Frey-728127.json": {
       "locale": "en",
       "title": "Stevron Frey",
@@ -20082,6 +20292,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720211",
       "contentSha256": "d6afd55c122fac121c7ad139bb5dad6a624088716de01b50858034df3c085521"
     },
+    "got-en-Symun_Fossoway-728686.json": {
+      "locale": "en",
+      "title": "Symun Fossoway",
+      "revision": 728686,
+      "revisionDate": "2026-02-06T04:51:12Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Symun_Fossoway",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728686",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728686",
+      "contentSha256": "d996a4b51607d2c6ad00e57d903b230c958dce40d5d8010c47af4529f6e09608"
+    },
     "got-en-Syrio_Forel-728063.json": {
       "locale": "en",
       "title": "Syrio Forel",
@@ -20101,6 +20321,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728450",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728450",
       "contentSha256": "0cffab6b5061220a10b90d7e6df411c70718f9ee30a8b334b4a4c9ce05a533f3"
+    },
+    "got-en-Talla_Tarly-748095.json": {
+      "locale": "en",
+      "title": "Talla Tarly",
+      "revision": 748095,
+      "revisionDate": "2026-08-16T06:59:03Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Talla_Tarly",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748095",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748095",
+      "contentSha256": "0a9afe9d63765c1176cdfc7ce8cd73721a94a2b0e5b59acd841a1285ce01e035"
     },
     "got-en-Tanda_Stokeworth-728816.json": {
       "locale": "en",
@@ -30372,6 +30602,16 @@
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=425809",
       "contentSha256": "fef7a46549af9a42f7cc7b8ea5027253b998bb7ce46cd638a8b1e445f154fd6a"
     },
+    "hxh-en-Needle_People-353784.json": {
+      "locale": "en",
+      "title": "Needle People",
+      "revision": 353784,
+      "revisionDate": "2023-03-28T01:30:58Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Needle_People",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=353784",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=353784",
+      "contentSha256": "cb46e74db3167b1bc9610553b8575b5646ee06b458908ea1ed9ecbc0b3a061c4"
+    },
     "hxh-en-Neferpitou-425732.json": {
       "locale": "en",
       "title": "Neferpitou",
@@ -32762,6 +33002,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24730",
       "contentSha256": "29663ef0f17345b6c8ad9c80af34e5910469ca9bd543fac4b250e8ab4bbbe778"
     },
+    "iaf-en-Aeron_Greyjoy-22718.json": {
+      "locale": "en",
+      "title": "Aeron Greyjoy",
+      "revision": 22718,
+      "revisionDate": "2019-02-21T21:03:57Z",
+      "url": "https://iceandfire.fandom.com/wiki/Aeron_Greyjoy",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=22718",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=22718",
+      "contentSha256": "eef09ed625c50c072ba54afac7890d4a79cc702a2d404a06dcbb7b469bb4341b"
+    },
     "iaf-en-Aggo-24776.json": {
       "locale": "en",
       "title": "Aggo",
@@ -33072,6 +33322,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24875",
       "contentSha256": "a304dc71746bb72db914d567482a4d81fd2d04cab62fb85c3f5f6d7b4270d179"
     },
+    "iaf-en-Bethany_Blackwood-18234.json": {
+      "locale": "en",
+      "title": "Bethany Blackwood",
+      "revision": 18234,
+      "revisionDate": "2017-02-11T10:58:31Z",
+      "url": "https://iceandfire.fandom.com/wiki/Bethany_Blackwood",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=18234",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=18234",
+      "contentSha256": "7015c1bbb23775be44775b8f660dde03dfd32916304361637ba2576592cee763"
+    },
     "iaf-en-Biter-15570.json": {
       "locale": "en",
       "title": "Biter",
@@ -33211,6 +33471,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26157",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26157",
       "contentSha256": "1d12c73db3000b8968debc87c8f0a4193662d3bde7e80bf81ac8398652ed7195"
+    },
+    "iaf-en-Brynden_Blackwood-18226.json": {
+      "locale": "en",
+      "title": "Brynden Blackwood",
+      "revision": 18226,
+      "revisionDate": "2017-02-08T10:40:49Z",
+      "url": "https://iceandfire.fandom.com/wiki/Brynden_Blackwood",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=18226",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=18226",
+      "contentSha256": "c3fb62fdbb2f2e9ea4c12c95b7787b6d3c7b6d26d91eebfa3df46629a42265c7"
     },
     "iaf-en-Brynden_Rivers-27247.json": {
       "locale": "en",
@@ -33531,6 +33801,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=7408",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=7408",
       "contentSha256": "5e8b1d57539cb5245b8e882139d41a7b874f8880046f1646f0e6a35d58d5750b"
+    },
+    "iaf-en-Dickon_Tarly-23121.json": {
+      "locale": "en",
+      "title": "Dickon Tarly",
+      "revision": 23121,
+      "revisionDate": "2019-05-09T04:38:30Z",
+      "url": "https://iceandfire.fandom.com/wiki/Dickon_Tarly",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23121",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23121",
+      "contentSha256": "cec465b20f59e55f054226fc1d31213f908655d97f84de611783b9277d8132bd"
     },
     "iaf-en-Donal_Noye-24934.json": {
       "locale": "en",
@@ -33952,6 +34232,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16400",
       "contentSha256": "cf4d95dfe5a97ec943567acc4e3b1a741d6db45728ff2e91abf4b62c90b94311"
     },
+    "iaf-en-Hardhome-25583.json": {
+      "locale": "en",
+      "title": "Hardhome",
+      "revision": 25583,
+      "revisionDate": "2022-08-27T22:03:19Z",
+      "url": "https://iceandfire.fandom.com/wiki/Hardhome",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25583",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25583",
+      "contentSha256": "3500a59adad718b24bc555a2f9e931e5361cdc412033125abaaf7f6db0265b2e"
+    },
     "iaf-en-Harrold_Hardyng-27089.json": {
       "locale": "en",
       "title": "Harrold Hardyng",
@@ -34012,6 +34302,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27087",
       "contentSha256": "35e94709f9180bb865b7e277300dc1f8ab2181f4d6f9cd70cb6caeeb251a4540"
     },
+    "iaf-en-Hoster_Blackwood-27139.json": {
+      "locale": "en",
+      "title": "Hoster Blackwood",
+      "revision": 27139,
+      "revisionDate": "2025-02-11T15:18:29Z",
+      "url": "https://iceandfire.fandom.com/wiki/Hoster_Blackwood",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27139",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27139",
+      "contentSha256": "00abebaec6ea2866f0afe1094804d7888d2548cb085fd9151a19d92182fbc873"
+    },
     "iaf-en-Hoster_Tully-22486.json": {
       "locale": "en",
       "title": "Hoster Tully",
@@ -34031,6 +34331,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27264",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27264",
       "contentSha256": "7d75006ca2083ccf83d78ebc0b254782ef9917da5055b2e4a49be2e3585d6e84"
+    },
+    "iaf-en-House_Blackwood-26247.json": {
+      "locale": "en",
+      "title": "House Blackwood",
+      "revision": 26247,
+      "revisionDate": "2022-12-12T21:54:32Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Blackwood",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26247",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26247",
+      "contentSha256": "ecd68f511e838ddb6051507c656df48bb51777858e773b71dea3769728fc8beb"
     },
     "iaf-en-House_Byrch-22151.json": {
       "locale": "en",
@@ -34412,6 +34722,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27148",
       "contentSha256": "c6cdde4821da1c539921899ddb3f9747e237c04b42ca26cd1287ff2e08172089"
     },
+    "iaf-en-Jonos_Bracken-27151.json": {
+      "locale": "en",
+      "title": "Jonos Bracken",
+      "revision": 27151,
+      "revisionDate": "2025-02-11T15:32:11Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jonos_Bracken",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27151",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27151",
+      "contentSha256": "3033119437412e0117444c6d84af76064d8a18b6bcee6fbfc4b8282381646d09"
+    },
     "iaf-en-Jorah_Mormont-24790.json": {
       "locale": "en",
       "title": "Jorah Mormont",
@@ -34731,6 +35051,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26078",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26078",
       "contentSha256": "f6b9e71e4d28050ab079a018dc79ca02d2d6e2ddac618f5270d88ff45040a367"
+    },
+    "iaf-en-Melessa_Florent-18053.json": {
+      "locale": "en",
+      "title": "Melessa Florent",
+      "revision": 18053,
+      "revisionDate": "2017-01-20T03:47:26Z",
+      "url": "https://iceandfire.fandom.com/wiki/Melessa_Florent",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=18053",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=18053",
+      "contentSha256": "8c5c18bde3ba0a4d67a8c1437b9c67e1305f548a1aff0f5ccf2fdae23b450a79"
     },
     "iaf-en-Melisandre-26257.json": {
       "locale": "en",
@@ -35702,6 +36032,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27051",
       "contentSha256": "acacb6a3870e3a510effaf04ef5dcf0123c941179e6545ac3b31c9a23b9f99c4"
     },
+    "iaf-en-Talla_Tarly-23721.json": {
+      "locale": "en",
+      "title": "Talla Tarly",
+      "revision": 23721,
+      "revisionDate": "2020-04-21T18:00:07Z",
+      "url": "https://iceandfire.fandom.com/wiki/Talla_Tarly",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23721",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23721",
+      "contentSha256": "1b21000afbe138126a380b21d8b396ed1573395065c37e7bf901b0b0390e0424"
+    },
     "iaf-en-Tanda_Stokeworth-26160.json": {
       "locale": "en",
       "title": "Tanda Stokeworth",
@@ -35921,6 +36261,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27362",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27362",
       "contentSha256": "0b04dc5d686e16411a4e18e8b7aacf6c2fc1da0982062078fb354f476ea2011a"
+    },
+    "iaf-en-Tytos_Blackwood-27210.json": {
+      "locale": "en",
+      "title": "Tytos Blackwood",
+      "revision": 27210,
+      "revisionDate": "2025-02-11T16:54:33Z",
+      "url": "https://iceandfire.fandom.com/wiki/Tytos_Blackwood",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27210",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27210",
+      "contentSha256": "ed207dd26fed1032c29843647be394e30186c155cf5928436e96cb2ca2eda64f"
     },
     "iaf-en-Tywin_Lannister-25324.json": {
       "locale": "en",
