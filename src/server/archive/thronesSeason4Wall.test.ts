@@ -103,7 +103,7 @@ const STEPS: {
   },
   {
     id: 'bran-stark',
-    en: 'In the cave beneath the great weirwood, beyond the Wall',
+    en: 'In the cave of the children of the forest, beyond the Wall',
     episode: 40,
     chapter: 285,
   },

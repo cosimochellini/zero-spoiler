@@ -171,8 +171,8 @@ Steps in the module that first filed each, as episode / site chapter.
   Black; Samwell IV: back at Castle Black, nursing Mance's son).
 - Bran Stark (`season-1.ts`): `captured` at 34 and `alive` at 35, the show's
   alone (the mutineers at Craster's Keep; chapter 276 orders them); role in the
-  cave beneath the great weirwood, beyond the Wall, at 40 / 285 ("The Children";
-  _A Dance with Dragons_' Bran II, #852).
+  cave of the children of the forest, beyond the Wall, at 40 / 285 ("The
+  Children"; _A Dance with Dragons_' Bran II, #852; reworded by #1986).
 - Hodor (`season-1.ts`), Meera Reed and Jojen Reed (`season-2.ts`): `captured`
   at 34 and `alive` at 35, the show's alone, as Bran's.
 
