@@ -2,6 +2,7 @@ import {
   type Drawings,
   moved,
   type Redrawings,
+  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import { ellipse, shadow } from '~/lib/svg/primitives'
@@ -89,6 +90,23 @@ const HAGYA_FOOT: Stroke[] = [
     role: 'ambient',
   },
   { d: 'M96 138 l6 -4 M100 146 l6 -4', role: 'ambient' },
+]
+
+/**
+ * The small device of Rental Pod in 3/4, its outline in tint, the display
+ * soft and the side hatched, with a receipt printing out of its top. The
+ * ability's drawing and Hagya's stage keep it.
+ */
+export const RENTAL_POD: Stroke[] = [
+  {
+    d: 'M60 70 H96 Q100 70 100 74 V156 Q100 160 96 160 H60 Q56 160 56 156 V74 Q56 70 60 70 Z',
+    role: 'accent',
+  },
+  { d: 'M60 70 L66 64 H102 Q106 64 106 68 V150 L100 156 M100 74 L105 67' },
+  { d: 'M62 78 H94 V110 H62 Z', role: 'soft' },
+  { d: 'M68 67 L70 18 H94 L92 67', role: 'soft' },
+  { d: 'M70 18 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4', role: 'soft' },
+  { d: 'M101 96 l4 -4 M101 116 l4 -4 M101 136 l4 -4', role: 'ambient' },
 ]
 
 /**
@@ -227,9 +245,25 @@ export const CHIMERA_ANT_SQUADS_DRAWINGS = {
   ],
 } satisfies Drawings
 
+// Hagya's foot with the device of Rental Pod standing small and plain
+// beside it, a receipt printing out of its top: he first uses it in
+// chapter 248, which episode 104 adapts before episode 106 opens him.
+const HAGYA_RENTAL_POD: Stroke[] = [
+  ...HAGYA_FOOT,
+  ...moved(
+    softened(RENTAL_POD),
+    'translate(138 160) scale(0.42) translate(-81 -160)',
+  ),
+  { d: 'M4 163 H156', role: 'ambient', dashed: true },
+  shadow(76, 173, 64),
+]
+
 /** Their later stages, each with its true chapter pin. */
 export const chimeraAntSquadsRedrawn: Redrawings = {
   hagya: [
+    // Filed once per medium, as Knov's portal is (#2157).
+    { episode: 106, chapter: 248, source: 'episode', value: HAGYA_RENTAL_POD },
+    { episode: 106, chapter: 248, source: 'chapter', value: HAGYA_RENTAL_POD },
     // The same foot in its sandal laid on its side on the stone floor:
     // Morel's smoke fills Leol's lungs and he sinks and drowns, episode 107
     // / chapter 254. The wave he rides is his borrowed Nen, so it is not
@@ -248,6 +282,35 @@ export const chimeraAntSquadsRedrawn: Redrawings = {
     },
   ],
   pike: [
+    // The same spider made small, hanging from the ceiling on his strand
+    // in tint, and under him the net of silk he casts, closing in a dome
+    // with its threads open: Love Shower catches Shizuku, chapter 227. His
+    // record is the manga's, so this stage is too.
+    {
+      episode: 97,
+      chapter: 227,
+      source: 'chapter',
+      value: [
+        ...moved(
+          CHIMERA_ANT_SQUADS_DRAWINGS.pike.slice(0, -1),
+          'translate(80 0) scale(0.5) translate(-80 0)',
+        ),
+        {
+          d: 'M80 88 C56 100 34 130 26 170 M80 88 C104 100 126 130 134 170',
+          role: 'soft',
+        },
+        {
+          d: 'M80 88 C72 120 68 146 66 172 M80 88 V174 M80 88 C88 120 92 146 94 172',
+          role: 'ambient',
+        },
+        {
+          d: 'M52 112 Q80 122 108 112 M36 142 Q80 156 124 142',
+          role: 'ambient',
+        },
+        { d: 'M4 176 H156', role: 'ambient', dashed: true },
+        shadow(80, 186, 56),
+      ],
+    },
     // The spider fallen on his back, the abdomen shrivelled and the legs
     // folded up, his strand slack on the ground in tint: Shizuku's vacuum
     // drains his blood through twenty-nine wounds, chapter 228 / episode
@@ -281,6 +344,21 @@ export const chimeraAntSquadsRedrawn: Redrawings = {
     },
   ],
   zazan: [
+    // The same tail with open lines round the stinger: Queen Shot, which
+    // she stings into a captured man's neck to make him her servant,
+    // chapter 224 and episode 96.
+    {
+      episode: 96,
+      chapter: 224,
+      value: [
+        ...ZAZAN_TAIL,
+        {
+          d: 'M150 64 l8 -5 M152 82 h9 M148 100 l8 5 M130 108 l3 8 M98 122 l-3 7',
+          role: 'ambient',
+        },
+        ...CHIMERA_ANT_SQUADS_DRAWINGS.zazan.slice(ZAZAN_TAIL.length),
+      ],
+    },
     // The tail she tears off herself, lying alone on the ground, the
     // stinger in tint at its end and the torn root ragged: she rips it out
     // in her rage before she transforms, and Feitan's Rising Sun burns her
