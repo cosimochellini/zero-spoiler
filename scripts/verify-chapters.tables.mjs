@@ -250,6 +250,19 @@ export const ABILITY_SCENES = {
   'stealth-dolphin': [148, 361],
   'secret-window': [148, 366],
   'little-eye': [148, 361],
+  // Kakin, chapters 371–383 (#2162), manga-only at episode 148.
+  'the-touch': [148, 368],
+  'hanzo-skill-4': [148, 372],
+  'benjamin-baton': [148, 373],
+  'cats-name': [148, 373],
+  'air-blow': [148, 373],
+  'magical-worm': [148, 374],
+  'contagion': [148, 378],
+  'predator': [148, 381],
+  'stand-by-me': [148, 381],
+  'culdcept': [148, 382],
+  'grimmel-the-dissonance': [148, 382],
+  'without-you': [148, 383],
 }
 
 /**

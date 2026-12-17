@@ -100,6 +100,24 @@ const ABILITIES: (Pin & { id: string })[] = [
   { id: 'stealth-dolphin', episode: 148, chapter: 361, source: 'chapter' },
   { id: 'secret-window', episode: 148, chapter: 366, source: 'chapter' },
   { id: 'little-eye', episode: 148, chapter: 361, source: 'chapter' },
+  // Kakin, chapters 371–383 (#2162), all manga-only at episode 148.
+  { id: 'the-touch', episode: 148, chapter: 368, source: 'chapter' },
+  { id: 'hanzo-skill-4', episode: 148, chapter: 372, source: 'chapter' },
+  { id: 'benjamin-baton', episode: 148, chapter: 373, source: 'chapter' },
+  { id: 'cats-name', episode: 148, chapter: 373, source: 'chapter' },
+  { id: 'air-blow', episode: 148, chapter: 373, source: 'chapter' },
+  { id: 'magical-worm', episode: 148, chapter: 374, source: 'chapter' },
+  { id: 'contagion', episode: 148, chapter: 378, source: 'chapter' },
+  { id: 'predator', episode: 148, chapter: 381, source: 'chapter' },
+  { id: 'stand-by-me', episode: 148, chapter: 381, source: 'chapter' },
+  { id: 'culdcept', episode: 148, chapter: 382, source: 'chapter' },
+  {
+    id: 'grimmel-the-dissonance',
+    episode: 148,
+    chapter: 382,
+    source: 'chapter',
+  },
+  { id: 'without-you', episode: 148, chapter: 383, source: 'chapter' },
 ]
 
 const boundaries = gateCases(ABILITIES, ARCHIVE.series).map((row) => ({

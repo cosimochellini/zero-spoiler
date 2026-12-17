@@ -28,7 +28,7 @@ const KAKIN = { episode: 148, source: 'chapter' } as const
  * thorns standing out of it. She wears it in her first appearance, chapter
  * 378.
  */
-const MORENA_CROWN: Stroke[] = [
+export const MORENA_CROWN: Stroke[] = [
   {
     d: 'M20 110 C22 96 50 88 80 88 C110 88 138 96 140 110 C138 124 110 134 80 134 C50 134 22 124 20 110 Z',
     role: 'accent',
@@ -51,7 +51,7 @@ const MORENA_CROWN: Stroke[] = [
  * Contagion, the ability she passes on with a kiss, drawn as open lines of
  * aura round the crown: it has no object of its own.
  */
-const CONTAGION: Stroke = {
+export const CONTAGION: Stroke = {
   d: 'M10 92 C14 74 30 62 48 56 M150 92 C146 74 130 62 112 56 M8 128 C14 146 30 156 48 160 M152 128 C146 146 130 156 112 160 M64 46 C74 42 86 42 96 46',
   role: 'ambient',
 }
@@ -61,7 +61,7 @@ const CONTAGION: Stroke = {
  * other fingers curled under the index: Culdcept is begun by framing a
  * rectangle between two such corners.
  */
-const SHIKAKU_HAND: Stroke[] = [
+export const SHIKAKU_HAND: Stroke[] = [
   {
     d: 'M41 92 Q41 85 45.5 85 Q50 85 50 92 V125 H86 Q92 125 92 129.5 Q92 134 86 134 H56 Q62 138 58 144 Q62 149 56 153 Q52 157 46 156 L36 162 C30 150 28 134 41 120 Z',
   },
@@ -79,13 +79,13 @@ const SHIKAKU_HANDS: Stroke[] = [
 ]
 
 /** The card's plane in 3/4, tipped back to the right. */
-const SHIKAKU_TILT = 'matrix(1 -0.12 0.16 1 -12 10)'
+export const SHIKAKU_TILT = 'matrix(1 -0.12 0.16 1 -12 10)'
 
 /**
  * Rihan's left hand held up, palm in, the fingers together and the thumb
  * out from the palm: he focuses his aura between his two hands.
  */
-const RIHAN_HAND: Stroke[] = [
+export const RIHAN_HAND: Stroke[] = [
   {
     d: 'M44 112 C38 92 38 66 44 46 Q48 36 56 40 C60 56 60 70 58 80 C64 76 72 78 70 86 C68 94 60 98 58 104 L58 112',
   },
@@ -650,12 +650,12 @@ export const KAKIN_PHASE_5_DRAWINGS = {
 
 /** The phase 5 records whose drawing changes in Kakin's chapters (#1158). */
 export const kakinPhase5Redrawn: Redrawings = {
-  hinrigh: [
+  'hinrigh': [
     // The handgun turned into a snake (`HINRIGH_BIOHAZARD`): Biohazard, first
     // shown when he fights the soldiers on Tier 3, chapter 390.
     { ...KAKIN, chapter: 390, value: HINRIGH_BIOHAZARD },
   ],
-  balsamilco: [
+  'balsamilco': [
     // The same box made small, its vials now soft, under Halkenburg's mark,
     // the pinion, in tint: Halkenburg's soul takes over Balsamilco's body
     // when his arrow hits him at the courthouse, chapter 403.
@@ -671,13 +671,60 @@ export const kakinPhase5Redrawn: Redrawings = {
     // and proves he is himself again, chapter 417: his first drawing again.
     { ...KAKIN, chapter: 417, value: BALSAMILCO_BOX },
   ],
-  bill: [
+  'oito-hui-guo-rou': [
+    // The same kimono and baby made small, and above them a cockroach seen
+    // from above inside the open lines of a ball of aura: on loan from
+    // Kurapika, Little Eye catches the cockroach she spots on the wall, and
+    // she steers it through the vents, chapter 367 (#2162).
+    {
+      ...KAKIN,
+      chapter: 367,
+      value: [
+        ...moved(KAKIN_PHASE_5_DRAWINGS['oito-hui-guo-rou'], BESIDE_THE_BEAST),
+        {
+          d: `${ellipse(80, 70, 14, 24)} ${ellipse(80, 40, 10, 7)} M74 36 C66 24 54 18 42 18 M86 36 C94 24 106 18 118 18`,
+        },
+        {
+          d: 'M67 58 L52 50 L46 40 M66 70 L48 72 L40 66 M67 82 L52 94 L48 106 M93 58 L108 50 L114 40 M94 70 L112 72 L120 66 M93 82 L108 94 L112 106',
+        },
+        { d: 'M80 48 V92 M70 62 Q80 66 90 62', role: 'soft' },
+        { d: circle(80, 66, 46), role: 'ambient' },
+      ],
+    },
+    // Her first drawing again: Tserriednich's Guardian Spirit Beast eats the
+    // cockroach in the vents and Little Eye ends, chapter 369 (#2162).
+    {
+      ...KAKIN,
+      chapter: 369,
+      value: KAKIN_PHASE_5_DRAWINGS['oito-hui-guo-rou'],
+    },
+  ],
+  'bill': [
+    // The same hair and collar, with open lines of aura round them and four
+    // flattened bullets dropping beside him: his Ken stops Vincent's bullets
+    // at close range, the first Nen the story shows him use, chapter 364
+    // (#2162). No glow.
+    {
+      ...KAKIN,
+      chapter: 364,
+      value: [
+        ...KAKIN_PHASE_5_DRAWINGS.bill,
+        {
+          d: 'M30 60 C22 84 22 118 30 142 M130 70 C138 92 138 120 132 142',
+          role: 'ambient',
+        },
+        {
+          d: `${ellipse(146, 96, 4, 2.5)} ${ellipse(150, 116, 4, 2.5)} ${ellipse(144, 134, 4, 2.5)} ${ellipse(152, 152, 4, 2.5)}`,
+          role: 'soft',
+        },
+      ],
+    },
     // The seed sprouting in its glass of water (`BILL_GLASS`), the shoot and
     // its two leaves in tint: Erigeron, which he shows on a seed for each
     // student Kurapika calls in, chapter 388 (named in 360, #1142).
     { ...KAKIN, chapter: 388, value: BILL_GLASS },
   ],
-  musse: [
+  'musse': [
     // The same jacket shoulder, empty, the owl gone, and his handgun dropped
     // below it in tint: Camilla's Cat's Name crushes the life out of him and
     // Benjamin inherits Secret Window, chapter 373. Camilla picks the gun up
@@ -695,7 +742,7 @@ export const kakinPhase5Redrawn: Redrawings = {
       ],
     },
   ],
-  morena: [
+  'morena': [
     // The same crown of thorns and the lines of Contagion made smaller, and
     // under the crown the curve of her brow with two parallel scars in
     // tint: the mark every Carnival Orphan is given at birth (no face is
@@ -722,7 +769,7 @@ export const kakinPhase5Redrawn: Redrawings = {
       ],
     },
   ],
-  shikaku: [
+  'shikaku': [
     // The same hands made smaller and dropped below where the card was, and
     // the card's frame left in broken pieces, in tint: his body, with
     // Sumidori's soul in it, shoots itself at the door of Room 1007,
@@ -741,7 +788,7 @@ export const kakinPhase5Redrawn: Redrawings = {
       ],
     },
   ],
-  rihan: [
+  'rihan': [
     // The same queue made small, and above it his two hands held up facing
     // each other, the aura he focuses between them drawn as open lines: he
     // conjures Predator, which swallows Salé-salé's Guardian Spirit Beast

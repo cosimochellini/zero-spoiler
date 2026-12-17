@@ -447,6 +447,9 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       // Kurapika's chain takes it, chapter 364; it is named only at
       // chapter 373 (#2097).
       nen: [{ ...at(364), value: 'unknown' }],
+      // He readies it in his left palm against Bill at 364; the story names
+      // it Air Blow only at 373, when Benjamin inherits it (#2162).
+      ability: [{ ...at(373), value: ['air-blow'] }],
       relationships: [
         {
           episode: 148,

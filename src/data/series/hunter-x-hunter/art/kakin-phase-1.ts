@@ -335,7 +335,7 @@ const PORTRAIT: Stroke[] = [
  * Kacho's headphones in 3/4: the band in tint, the near cup's
  * shell and depth, the far cup showing its cushion, hatched.
  */
-const KACHO_HEADPHONES: Stroke[] = [
+export const KACHO_HEADPHONES: Stroke[] = [
   { d: 'M34 120 C28 56 132 56 126 120', role: 'accent' },
   { d: 'M42 120 C38 68 122 68 118 120' },
   { d: 'M58 76 Q80 68 102 76 M56 82 Q80 74 104 82', role: 'soft' },
@@ -352,7 +352,7 @@ const KACHO_HEADPHONES: Stroke[] = [
  * true ellipses and the water in each at its own height, the rim she plays
  * in tint with open lines where it rings, the table's top seen from above.
  */
-const FUGETSU_HARP: Stroke[] = [
+export const FUGETSU_HARP: Stroke[] = [
   {
     d: 'M6 156 L28 134 H154 L134 156 Z M6 156 V162 H134 V156 M134 162 L154 140 V134',
   },
@@ -951,6 +951,73 @@ const DHARMACHAKRA: Stroke[] = [
 ]
 
 /** A manga-only stage of a Kakin record. */
+/**
+ * Benjamin's right palm held up, three stars in tint below its fingers and
+ * open lines round the two that hold an inherited ability: Benjamin Baton.
+ * His stage and the ability's drawing keep it.
+ */
+export const BENJAMIN_PALM: Stroke[] = [
+  {
+    d: 'M56 112 L52 50 Q52 44 57 44 Q62 44 62 50 V72 M62 72 V34 Q62 28 67 28 Q72 28 72 34 V70 M72 70 V26 Q72 20 77 20 Q82 20 82 26 V70 M82 70 V32 Q82 26 87 26 Q92 26 92 32 V80 C100 72 110 70 114 76 Q116 82 110 86 C102 94 100 102 98 112',
+  },
+  {
+    d: `${star(61, 86, 4.5, 2)} ${star(77, 84, 4.5, 2)} ${star(93, 88, 4.5, 2)}`,
+    role: 'accent',
+  },
+  {
+    d: 'M77 76 v-3 M71 80 l-3 -2 M83 80 l3 -2 M93 80 v-3 M87 84 l-3 -2 M99 84 l3 -2',
+    role: 'ambient',
+  },
+  { d: 'M60 96 Q76 104 96 92 M62 60 h10 M72 52 h10 M82 56 h10', role: 'soft' },
+]
+
+/** The drop of life falling from the tip of the cat's tail. */
+export const CAT_DROP = 'M136 60 C133 64 133 68 136 68 C139 68 139 64 136 60 Z'
+
+/**
+ * The huge cat of Cat's Name, its tail tip turned white and a drop falling
+ * from it. Camilla's stage and the ability's drawing keep it. No face.
+ */
+export const CAMILLA_CAT: Stroke[] = [
+  {
+    d: 'M42 108 C34 78 42 52 58 44 L56 18 L72 34 Q80 32 88 34 L104 18 L102 44 C118 52 126 78 118 108',
+  },
+  { d: 'M60 30 L64 38 M100 30 L96 38', role: 'soft' },
+  { d: 'M118 100 C142 94 150 66 136 50' },
+  { d: 'M136 50 C130 44 132 36 138 38 C144 40 144 48 136 50', role: 'soft' },
+  { d: CAT_DROP },
+  { d: 'M50 70 l-6 4 M48 84 l-6 4 M112 70 l6 4 M114 84 l6 4', role: 'ambient' },
+]
+
+/**
+ * The small rounded door of the playground tunnel set in a wall, its
+ * handle on the left: the door of Fugetsu's Guardian Spirit Beast, Magical
+ * Worm. Her stage and the ability's drawing keep it.
+ */
+export const FUGETSU_DOOR: Stroke[] = [
+  { d: 'M48 108 V52 C48 26 112 26 112 52 V108' },
+  { d: 'M56 108 V56 C56 36 104 36 104 56 V108', role: 'soft' },
+  { d: circle(64, 80, 3) },
+  { d: 'M6 108 H154', role: 'ambient' },
+  { d: 'M104 62 l6 -4 M104 78 l6 -4 M104 94 l6 -4', role: 'ambient' },
+]
+
+/**
+ * The bow Halkenburg's aura forms, drawn, with the arrow of his guards'
+ * aura on its string and open lines round it: Grimmel the Dissonance. His
+ * stage and the ability's drawing keep it.
+ */
+export const HALKENBURG_BOW: Stroke[] = [
+  { d: 'M60 12 C34 34 34 88 60 110' },
+  { d: 'M60 12 L106 61 L60 110', role: 'soft' },
+  { d: 'M110 61 H14 M14 61 l10 -6 M14 61 l10 6' },
+  { d: 'M110 61 l8 -6 M110 61 l8 6 M102 61 l8 -6 M102 61 l8 6', role: 'soft' },
+  {
+    d: 'M40 30 l-6 -4 M36 92 l-6 4 M126 48 l6 -4 M126 74 l6 4',
+    role: 'ambient',
+  },
+]
+
 const KAKIN = { episode: 148, source: 'chapter' } as const
 
 /** The Kakin records of phase 1 whose drawing changes in chapters 340–412 (#1154, #1156, #1333). */
@@ -1083,14 +1150,7 @@ export const kakinPhase1Redrawn: Redrawings = {
     {
       ...KAKIN,
       chapter: 374,
-      value: [
-        ...moved(FUGETSU_HARP, BESIDE_THE_BEAST),
-        { d: 'M48 108 V52 C48 26 112 26 112 52 V108' },
-        { d: 'M56 108 V56 C56 36 104 36 104 56 V108', role: 'soft' },
-        { d: circle(64, 80, 3) },
-        { d: 'M6 108 H154', role: 'ambient' },
-        { d: 'M104 62 l6 -4 M104 78 l6 -4 M104 94 l6 -4', role: 'ambient' },
-      ],
+      value: [...moved(FUGETSU_HARP, BESIDE_THE_BEAST), ...FUGETSU_DOOR],
     },
   ],
 }
@@ -1159,24 +1219,7 @@ export const kakinPhase1Beasts: Redrawings = {
     {
       ...KAKIN,
       chapter: 373,
-      value: [
-        ...moved(BENJAMIN_JACKET, BESIDE_THE_BEAST),
-        {
-          d: 'M56 112 L52 50 Q52 44 57 44 Q62 44 62 50 V72 M62 72 V34 Q62 28 67 28 Q72 28 72 34 V70 M72 70 V26 Q72 20 77 20 Q82 20 82 26 V70 M82 70 V32 Q82 26 87 26 Q92 26 92 32 V80 C100 72 110 70 114 76 Q116 82 110 86 C102 94 100 102 98 112',
-        },
-        {
-          d: `${star(61, 86, 4.5, 2)} ${star(77, 84, 4.5, 2)} ${star(93, 88, 4.5, 2)}`,
-          role: 'accent',
-        },
-        {
-          d: 'M77 76 v-3 M71 80 l-3 -2 M83 80 l3 -2 M93 80 v-3 M87 84 l-3 -2 M99 84 l3 -2',
-          role: 'ambient',
-        },
-        {
-          d: 'M60 96 Q76 104 96 92 M62 60 h10 M72 52 h10 M82 56 h10',
-          role: 'soft',
-        },
-      ],
+      value: [...moved(BENJAMIN_JACKET, BESIDE_THE_BEAST), ...BENJAMIN_PALM],
     },
   ],
   'camilla-hui-guo-rou': [
@@ -1216,23 +1259,7 @@ export const kakinPhase1Beasts: Redrawings = {
     {
       ...KAKIN,
       chapter: 373,
-      value: [
-        ...moved(CAMILLA_UPDO, BESIDE_THE_BEAST),
-        {
-          d: 'M42 108 C34 78 42 52 58 44 L56 18 L72 34 Q80 32 88 34 L104 18 L102 44 C118 52 126 78 118 108',
-        },
-        { d: 'M60 30 L64 38 M100 30 L96 38', role: 'soft' },
-        { d: 'M118 100 C142 94 150 66 136 50' },
-        {
-          d: 'M136 50 C130 44 132 36 138 38 C144 40 144 48 136 50',
-          role: 'soft',
-        },
-        { d: 'M136 60 C133 64 133 68 136 68 C139 68 139 64 136 60 Z' },
-        {
-          d: 'M50 70 l-6 4 M48 84 l-6 4 M112 70 l6 4 M114 84 l6 4',
-          role: 'ambient',
-        },
-      ],
+      value: [...moved(CAMILLA_UPDO, BESIDE_THE_BEAST), ...CAMILLA_CAT],
     },
   ],
   'zhang-lei-hui-guo-rou': [
@@ -1289,6 +1316,21 @@ export const kakinPhase1Beasts: Redrawings = {
           role: 'soft',
         },
         { d: 'M98 64 l5 -3 M104 74 l5 -3 M96 78 l5 -3', role: 'ambient' },
+      ],
+    },
+    // The same jar, and his aura rising round it in open lines: after two
+    // hours of meditation in Theta's first lesson he moves his aura at will,
+    // the first Nen the story shows him use, chapter 366 (#2162). No glow.
+    {
+      ...KAKIN,
+      chapter: 366,
+      value: [
+        ...SCARLET_EYES_JAR,
+        shadow(80, 166, 40),
+        {
+          d: 'M36 154 C28 126 42 104 32 76 M124 154 C132 126 118 104 128 76 M62 46 C68 34 60 24 66 12 M98 46 C92 34 100 24 94 12',
+          role: 'ambient',
+        },
       ],
     },
     // The same jar, and behind it its likeness in the muted ink where it
@@ -1449,20 +1491,7 @@ export const kakinPhase1Beasts: Redrawings = {
     {
       ...KAKIN,
       chapter: 382,
-      value: [
-        ...moved(HALKENBURG_PISTOL, BESIDE_THE_BEAST),
-        { d: 'M60 12 C34 34 34 88 60 110' },
-        { d: 'M60 12 L106 61 L60 110', role: 'soft' },
-        { d: 'M110 61 H14 M14 61 l10 -6 M14 61 l10 6' },
-        {
-          d: 'M110 61 l8 -6 M110 61 l8 6 M102 61 l8 -6 M102 61 l8 6',
-          role: 'soft',
-        },
-        {
-          d: 'M40 30 l-6 -4 M36 92 l-6 4 M126 48 l6 -4 M126 74 l6 4',
-          role: 'ambient',
-        },
-      ],
+      value: [...moved(HALKENBURG_PISTOL, BESIDE_THE_BEAST), ...HALKENBURG_BOW],
     },
     // The same pistol dropped and lying upside down on the floor, and no
     // bow: his body dies in the Tier 3 hospital and the ship is told,

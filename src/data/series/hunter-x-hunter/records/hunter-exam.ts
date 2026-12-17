@@ -1412,6 +1412,20 @@ const earlyExam: HunterSaga = {
           },
         },
       ],
+      // Kakin (#2162): Hanzo Skill 4, the double he sends out while his body
+      // sleeps, is the first Nen the story shows him use, chapter 372. His
+      // type is told only outside the story.
+      nen: [
+        { episode: 148, chapter: 372, source: 'chapter', value: 'unknown' },
+      ],
+      ability: [
+        {
+          episode: 148,
+          chapter: 372,
+          source: 'chapter',
+          value: ['hanzo-skill-4'],
+        },
+      ],
     },
     'nicholas': {
       relationships: hunterExamRelationships.nicholas,
