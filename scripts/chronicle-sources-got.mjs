@@ -9001,9 +9001,9 @@ export const GAME_OF_THRONES_SOURCES = {
     },
   },
   'three-eyed-crow': {
-    '40:306': {
+    '40:285': {
       source: EPISODE_40,
-      note: 'Show, his gate: the Beyond the Wall synopsis (GOT410): the Children of the Forest, the old man in the roots, Bran asking if he is the Three-Eyed Raven of his visions and his answer, the watching of their lives, Jojen knowing he would die, Bran never to walk again but to fly. The man’s other name in the synopsis is not used. Ordered at Bran III of A Dance with Dragons (site 306), his chapter gate (#852).',
+      note: 'Show, his gate: the Beyond the Wall synopsis (GOT410): the Children of the Forest, the old man in the roots, Bran asking if he is the Three-Eyed Raven of his visions and his answer, the watching of their lives, Jojen knowing he would die, Bran never to walk again but to fly. The man’s other name in the synopsis is not used. Ordered at Bran II of A Dance with Dragons (site 285), his chapter gate (#852, #1986), which the episode lists.',
     },
   },
   'mag-the-mighty': {

@@ -48,13 +48,13 @@ Jon Snow, Mance Rayder and Bran Stark join the season's cast row
 Gates as episode / site chapter. A `source` record gives the other number only
 to order it.
 
-| Record                              | Show                                                                                                                                                         | Books                                                                                                                                                                    |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `karl-tanner` (show only)           | 34, "Oathkeeper": his own boast names him as the man from Gin Alley drinking from Lord Commander Mormont's skull (Game of Thrones Wiki, Karl Tanner, quotes) | none: the books' Karl is Clubfoot Karl, a record of his own (#1638); 276, _A Dance with Dragons_' Bran I, which these episodes adapt for the mutineers' end, orders him  |
-| `coldhands` (books only)            | none: the show has no Coldhands; 30, which adapts Bran IV, orders him                                                                                        | 200, Bran IV: Jojen asks, "This ... Coldhands?", and Gilly says it is only what she and Sam call him (A Wiki of Ice and Fire, Coldhands, quotes cited to Chapter 56)     |
-| `cotter-pyke` (books only)          | none in season 4; 40 orders him                                                                                                                              | 222, Samwell V: Ser Denys names Cotter Pyke by name, as a man violent since boyhood, in quoted speech (A Wiki of Ice and Fire, Cotter Pyke, quotes cited to Chapter 78)  |
-| `three-eyed-crow`                   | 40, "The Children": Bran asks the old man in the roots if he is the Three-Eyed Raven of his visions, and he says he is (synopsis, reported; owner check)     | 306, _A Dance with Dragons_' Bran III, a safe later pin past the stage (#852): Bran II (285) takes Bran to him, naming him in narration only; no quote read (unverified) |
-| `mag-the-mighty` (in `season-3.ts`) | 40, "The Children": Mance tells Jon that the giant who never came out of the tunnel was Mag the Mighty, the giants' king (synopsis, reported; owner check)   | 159, Jon II: Tormund tells Jon, "That was Mag Mar Tun Doh Weg. Mag the Mighty" (A Wiki of Ice and Fire, Mag Mar Tun Doh Weg, quotes cited to Chapter 15)                 |
+| Record                              | Show                                                                                                                                                         | Books                                                                                                                                                                   |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `karl-tanner` (show only)           | 34, "Oathkeeper": his own boast names him as the man from Gin Alley drinking from Lord Commander Mormont's skull (Game of Thrones Wiki, Karl Tanner, quotes) | none: the books' Karl is Clubfoot Karl, a record of his own (#1638); 276, _A Dance with Dragons_' Bran I, which these episodes adapt for the mutineers' end, orders him |
+| `coldhands` (books only)            | none: the show has no Coldhands; 30, which adapts Bran IV, orders him                                                                                        | 200, Bran IV: Jojen asks, "This ... Coldhands?", and Gilly says it is only what she and Sam call him (A Wiki of Ice and Fire, Coldhands, quotes cited to Chapter 56)    |
+| `cotter-pyke` (books only)          | none in season 4; 40 orders him                                                                                                                              | 222, Samwell V: Ser Denys names Cotter Pyke by name, as a man violent since boyhood, in quoted speech (A Wiki of Ice and Fire, Cotter Pyke, quotes cited to Chapter 78) |
+| `three-eyed-crow`                   | 40, "The Children": Bran asks the old man in the roots if he is the Three-Eyed Raven of his visions, and he says he is (synopsis, reported; owner check)     | 285, _A Dance with Dragons_' Bran II: Bran meets him there (moved from the safe later 306 by #1986); the name is said before, in Bran I (276)                           |
+| `mag-the-mighty` (in `season-3.ts`) | 40, "The Children": Mance tells Jon that the giant who never came out of the tunnel was Mag the Mighty, the giants' king (synopsis, reported; owner check)   | 159, Jon II: Tormund tells Jon, "That was Mag Mar Tun Doh Weg. Mag the Mighty" (A Wiki of Ice and Fire, Mag Mar Tun Doh Weg, quotes cited to Chapter 15)                |
 
 - Karl Tanner: role leader of the mutineers at Craster's Keep, Night's Watch,
   alive at 34; `deceased` at 35 ("First of His Name": Jon drives Longclaw
@@ -171,8 +171,8 @@ Steps in the module that first filed each, as episode / site chapter.
   Black; Samwell IV: back at Castle Black, nursing Mance's son).
 - Bran Stark (`season-1.ts`): `captured` at 34 and `alive` at 35, the show's
   alone (the mutineers at Craster's Keep; chapter 276 orders them); role in the
-  cave beneath the great weirwood, beyond the Wall, at 40 / 285 ("The Children";
-  _A Dance with Dragons_' Bran II, #852).
+  cave of the children of the forest, beyond the Wall, at 40 / 285 ("The
+  Children"; _A Dance with Dragons_' Bran II, #852; reworded by #1986).
 - Hodor (`season-1.ts`), Meera Reed and Jojen Reed (`season-2.ts`): `captured`
   at 34 and `alive` at 35, the show's alone, as Bran's.
 

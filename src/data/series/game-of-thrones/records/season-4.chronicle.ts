@@ -104,7 +104,7 @@ import { inBooks, onScreen } from './media'
  *
  * The Wall and beyond (#1776) files four new characters here: Karl Tanner,
  * the show's, Coldhands and Cotter Pyke, the books', and the three-eyed
- * crow, who opens on screen at 40 and in the books only at 306; Mag the
+ * crow, who opens on screen at 40 and in the books only at 285; Mag the
  * Mighty's stories go in `season-3.chronicle.ts` and the returning cast's
  * in the module that first filed each. The media tell the stage in
  * different scenes: Craster's Keep, Karl and the show's battle and deaths
@@ -114,11 +114,11 @@ import { inBooks, onScreen } from './media'
  * the road north and Craster's Keep (32, 34, 35), Jon VII, 199, for the
  * raids (33, 38) and the deaths of 39, Jon VIII, 208, for the rest of the
  * battle, Jon X and XI, 217 and 220, for 40, Davos I of A Dance with
- * Dragons, 281, for Braavos (36), Bran II, 285, and Bran III, 306, for the
- * cave (#852), and Jojen's show death at its pair, 40 / 344. A book story sits at the episode that
- * adapts its chapter, or at the step it tells. The show's Thenn leader stays
- * unnamed (the record named Styr is the books'), and so do Locke, Olly and
- * the child of the forest; Mag is named only from episode 40.
+ * Dragons, 281, for Braavos (36), Bran II, 285, for the cave (#852, #1986),
+ * and Jojen's show death at its pair, 40 / 344. A book story sits at the
+ * episode that adapts its chapter, or at the step it tells. The show's Thenn
+ * leader stays unnamed (the record named Styr is the books'), and so do
+ * Locke, Olly and the child of the forest; Mag is named only from episode 40.
  *
  * The Dreadfort (#1777) files no new character either: Theon's and Roose's
  * stories go in `season-1.chronicle.ts`, Ramsay's and Yara's in
@@ -256,7 +256,7 @@ export const season4Chronicles = {
   ],
   'three-eyed-crow': [
     onScreen(
-      [40, 306],
+      [40, 285],
       { it: 'Tra le radici', en: 'Among the roots' },
       {
         it: 'Il Corvo con tre occhi è apparso a [[bran-stark|Bran]] nelle visioni. Quando Bran, [[meera-reed|Meera]] e [[hodor|Hodor]] raggiungono la grotta sotto il grande albero del cuore, una bambina dei Figli della Foresta li conduce da lui: un vecchio seduto tra le radici dell’albero-diga, che gli sono cresciute intorno e attraverso il corpo. Dice di averli osservati per tutta la vita. Dice a Meera che [[jojen-reed|Jojen]] sapeva che sarebbe morto per portare lì Bran, e dice a Bran che Bran non camminerà mai più, ma volerà.',

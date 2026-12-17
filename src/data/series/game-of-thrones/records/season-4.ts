@@ -301,22 +301,42 @@ export const season4: ThronesSaga = {
       ],
     },
     // Both media: his log is what "The Children" (episode 40) shows and Bran
-    // II of A Dance with Dragons (chapter 285) tells, both past the book's
-    // stage for the record's book gate (#852): a child of the forest leads
-    // Bran's party down through the roots to him.
+    // II of A Dance with Dragons (chapter 285) tells, his gate in each: a
+    // child of the forest leads Bran's party down through the roots to him.
     'three-eyed-crow': {
       relationships: season4Relationships['three-eyed-crow'],
       chronicle: season4Chronicles['three-eyed-crow'],
-      role: {
-        it: 'Veggente verde nella grotta oltre la Barriera',
-        en: 'Greenseer in the cave beyond the Wall',
-      },
+      role: [
+        {
+          episode: 40,
+          chapter: 285,
+          value: {
+            it: 'Veggente verde nella grotta oltre la Barriera',
+            en: 'Greenseer in the cave beyond the Wall',
+          },
+        },
+        // #1986, the books' alone: he tells Bran the name his mother gave
+        // him and that he was once a lord, in Bran III of A Dance with
+        // Dragons (chapter 306) (A Wiki of Ice and Fire, Chapter 34 and
+        // Brynden Rivers, quote cited to it). "Home" (episode 52), which
+        // lists Bran III, only orders it. Which lord he was stays out: no
+        // quote read from the chapter has him say it.
+        {
+          episode: 52,
+          chapter: 306,
+          source: 'chapter',
+          value: {
+            it: 'Veggente verde nella grotta oltre la Barriera, un tempo un lord di nome Brynden',
+            en: 'Greenseer in the cave beyond the Wall, once a lord named Brynden',
+          },
+        },
+      ],
       log: {
         it: 'Un vecchio seduto tra le radici di un albero-diga, che gli sono cresciute attorno e dentro il corpo, in fondo a una grotta oltre la Barriera. I figli della foresta vivono con lui. Bran Stark lo ha visto nei suoi sogni, e lui gli dice di averlo osservato per tutta la vita.',
         en: 'An old man seated among the roots of a weirwood, which have grown around and through his body, deep in a cave beyond the Wall. The children of the forest live with him. Bran Stark has seen him in his dreams, and he tells Bran he has watched him all his life.',
       },
       status: [
-        { episode: 40, chapter: 306, value: 'alive' },
+        { episode: 40, chapter: 285, value: 'alive' },
         // #1951, the show's alone: the Night King kills him in the cave
         // while Bran is still in a vision with him, in "The Door" (episode
         // 55) (Game of Thrones Wiki, Three-Eyed Raven and "The Door"). The
@@ -326,7 +346,7 @@ export const season4: ThronesSaga = {
       affiliation: [
         {
           episode: 40,
-          chapter: 306,
+          chapter: 285,
           value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
         },
       ],
@@ -458,13 +478,14 @@ export const season4: ThronesSaga = {
     // Show: "The Children" (episode 40), Bran crawls to the old man in the
     // roots and asks if he is the Three-Eyed Raven of his visions, and he
     // says he is (Game of Thrones Wiki, synopsis; reported, an owner check).
-    // Books: the three-eyed crow of Bran's dreams is met in the flesh only
-    // in A Dance with Dragons, past the stage (#852). Bran II (chapter 285)
-    // takes Bran to him, naming him in narration; no quote read says the
-    // name there, so the gate takes the safe later Bran III (chapter 306),
-    // where he teaches Bran (unverified). The books never call him a raven
-    // and the show never a crow, so the record keeps the books' name and an
-    // episode reader gets the show's (`episodeName`, past the last
+    // Books (#1986, moved from Bran III, 306): the three-eyed crow of Bran's
+    // dreams is met in the flesh in Bran II of A Dance with Dragons (chapter
+    // 285), where he speaks to Bran from his seat of roots. His name is said
+    // aloud before that, in Bran I (276): Meera asks Coldhands who he is. The
+    // gate waits for the man himself (A Wiki of Ice and Fire, Three-eyed
+    // crow, quotes cited to Chapters 4 and 13). The books never call him a
+    // raven and the show never a crow, so the record keeps the books' name
+    // and an episode reader gets the show's (`episodeName`, past the last
     // chapter).
     {
       id: 'three-eyed-crow',
@@ -474,7 +495,7 @@ export const season4: ThronesSaga = {
         chapter: 345,
       },
       revealedAtEpisode: 40,
-      revealedAtChapter: 306,
+      revealedAtChapter: 285,
       name: { it: 'Corvo con tre occhi', en: 'Three-Eyed Crow' },
       summary: {
         it: 'Un vecchio che vive tra le radici di un albero-diga, in una grotta oltre la Barriera.',

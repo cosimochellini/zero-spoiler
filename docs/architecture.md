@@ -698,7 +698,8 @@ Lord Wyman, Asha's capture and Stannis's march. Its inventory is
 Its group beyond the Wall (#1951) files the show's Night King, and steps Bran,
 Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
 inventory is
-`docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
+`docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`. #1986
+checked the group's earlier pins: the crow's books' side opens at Bran II (285).
 
 Its Meereen group (#1955) files Khal Moro, the show's alone (51, ordered at
 344), and three records the books have alone: the Tattered Prince (297), Skahaz
@@ -1161,7 +1162,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1623                                                                                    |
+| Dated timelines        | 1625                                                                                    |
 | Affiliation steps      | 405                                                                                     |
 | Status steps           | 645                                                                                     |
 | Later visits to places | 36                                                                                      |

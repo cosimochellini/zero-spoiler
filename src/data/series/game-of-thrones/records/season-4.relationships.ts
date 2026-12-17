@@ -607,13 +607,13 @@ export const season4Relationships = {
       value: [wall.cpJon223, wall.cpSam222, wall.cpJanos223, wall.cpStannis223],
     },
   ],
-  // The show: "The Children" (40), his gate. His book gate, Bran III of A
-  // Dance with Dragons (chapter 306), is past the stage and only orders the
-  // entry (#852).
+  // The show: "The Children" (40), his gate. His book gate, Bran II of A
+  // Dance with Dragons (chapter 285), which the episode adapts, orders the
+  // entry (#852, #1986).
   'three-eyed-crow': [
     {
       episode: 40,
-      chapter: 306,
+      chapter: 285,
       source: 'episode',
       value: [wall.tcBran40, wall.tcJojen40, wall.tcMeera40, wall.tcHodor40],
     },

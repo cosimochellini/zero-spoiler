@@ -16442,6 +16442,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735776",
       "contentSha256": "b41afd24c0b8890c9262742cba8fc476f03e96915d4e2130230e8538228e09d2"
     },
+    "got-en-Beyond_the_Wall_(episode)-749411.json": {
+      "locale": "en",
+      "title": "Beyond the Wall (episode)",
+      "revision": 749411,
+      "revisionDate": "2026-11-16T10:14:33Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Beyond_the_Wall_%28episode%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749411",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749411",
+      "contentSha256": "1cfa81fa9223ca3c2befd3299d2ebc25cdc242823b939583c9dd602eb11fa77a"
+    },
     "got-en-Bianca-727962.json": {
       "locale": "en",
       "title": "Bianca",
@@ -33552,6 +33562,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25348",
       "contentSha256": "eca91c782761e1a8964788c82da61975f88cdea929ec0e769910d87d1833b4db"
     },
+    "iaf-en-Benjen_Stark-24421.json": {
+      "locale": "en",
+      "title": "Benjen Stark",
+      "revision": 24421,
+      "revisionDate": "2021-02-11T19:58:16Z",
+      "url": "https://iceandfire.fandom.com/wiki/Benjen_Stark",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24421",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24421",
+      "contentSha256": "4f3535008f8a3f932f1e3bdcd5ab522d1b6b142137e782b9f5c67dd877bb70d0"
+    },
     "iaf-en-Beric_Dondarrion-24875.json": {
       "locale": "en",
       "title": "Beric Dondarrion",
@@ -33671,6 +33691,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24685",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24685",
       "contentSha256": "edff3c77d555add9cd19c0bf25db0a746e2bb57550ef64ef6728235f45162f22"
+    },
+    "iaf-en-Bran_Stark-24424.json": {
+      "locale": "en",
+      "title": "Bran Stark",
+      "revision": 24424,
+      "revisionDate": "2021-02-11T20:36:36Z",
+      "url": "https://iceandfire.fandom.com/wiki/Bran_Stark",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24424",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24424",
+      "contentSha256": "7656da8a8773497af36f174da83f473cd2e5559ace0587d6a08e08d973a75691"
     },
     "iaf-en-Bran_V_-_A_Game_of_Thrones-27475.json": {
       "locale": "en",
@@ -34532,6 +34562,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26320",
       "contentSha256": "a8f9ebb4e3a069e595f43a07b1e6241f35c5809cfa12cab1c9ccfb1407184d04"
     },
+    "iaf-en-Hodor-24796.json": {
+      "locale": "en",
+      "title": "Hodor",
+      "revision": 24796,
+      "revisionDate": "2021-04-11T11:22:22Z",
+      "url": "https://iceandfire.fandom.com/wiki/Hodor",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24796",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24796",
+      "contentSha256": "38d45533b5d02ae542b7623d9f0d41366221acf75c203b992f65dba826bb388d"
+    },
     "iaf-en-Horton_Redfort-27087.json": {
       "locale": "en",
       "title": "Horton Redfort",
@@ -34902,6 +34942,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27368",
       "contentSha256": "ba507d0239abd22e75e3eaf6bd2e2c7bec3c9836046b8ef160e9f07c7f498517"
     },
+    "iaf-en-Jojen_Reed-27441.json": {
+      "locale": "en",
+      "title": "Jojen Reed",
+      "revision": 27441,
+      "revisionDate": "2025-05-16T02:06:10Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jojen_Reed",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27441",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27441",
+      "contentSha256": "8e206814ca148b55ab25cbfd59760b9e0060598e0581335e43ada7bca7ff0b62"
+    },
     "iaf-en-Jon_III_-_A_Game_of_Thrones-24705.json": {
       "locale": "en",
       "title": "Jon III - A Game of Thrones",
@@ -35271,6 +35321,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26963",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26963",
       "contentSha256": "633e75279479c9958c42895a8aad7e5c9ed02132af4c43685b0c30b140bdee71"
+    },
+    "iaf-en-Meera_Reed-26589.json": {
+      "locale": "en",
+      "title": "Meera Reed",
+      "revision": 26589,
+      "revisionDate": "2024-01-26T23:44:19Z",
+      "url": "https://iceandfire.fandom.com/wiki/Meera_Reed",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26589",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26589",
+      "contentSha256": "c49cce6e665d45683be150a9a3d406a640896d3d52113ed88675f646553a0b96"
     },
     "iaf-en-Meereen-27478.json": {
       "locale": "en",
@@ -36222,6 +36282,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27382",
       "contentSha256": "06426de4e855f7a4dde9d1890a46a65e2a09070a8d27c9e9e07b0137b16ea0a6"
     },
+    "iaf-en-Summer-13248.json": {
+      "locale": "en",
+      "title": "Summer",
+      "revision": 13248,
+      "revisionDate": "2015-05-18T01:47:00Z",
+      "url": "https://iceandfire.fandom.com/wiki/Summer",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=13248",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=13248",
+      "contentSha256": "03071e2fb5bba4dc296b75c3990188435fc3f46aaabb7828b965ded813900c4f"
+    },
     "iaf-en-Sunspear-24506.json": {
       "locale": "en",
       "title": "Sunspear",
@@ -36361,6 +36431,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27065",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27065",
       "contentSha256": "a688c96589a5a80988909ca8279ee444fe8b7ded7086d359c463f383dc566b1d"
+    },
+    "iaf-en-Three-Eyed_Crow-26801.json": {
+      "locale": "en",
+      "title": "Three-Eyed Crow",
+      "revision": 26801,
+      "revisionDate": "2024-07-07T09:46:49Z",
+      "url": "https://iceandfire.fandom.com/wiki/Three-Eyed_Crow",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26801",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26801",
+      "contentSha256": "ea408e131bc3d721545331a62ae70e191c1455d7c17f00f578b474d434d9d1fb"
     },
     "iaf-en-Timeon-15537.json": {
       "locale": "en",

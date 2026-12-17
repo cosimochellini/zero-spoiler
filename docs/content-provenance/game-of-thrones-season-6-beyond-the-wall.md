@@ -78,7 +78,12 @@ pin of #1986's inventory (`game-of-thrones-stage-6-waiting.md`, section 4).
 Left to the check child (#1986), which owns the group's pins already filed in
 seasons 1–5 and their book-side counterparts: Benjen's return at 56, Hodor's and
 Summer's deaths at 55, Jojen's, Meera's and Bran's earlier show pins ordered in
-_Dance_, the crow's gate and the drawing stages.
+_Dance_, the crow's gate and the drawing stages. #1986 checked them all: it
+moved the crow's book gate from 306 to 285 (Bran II, where Bran meets him),
+stepped his role at 306, the books' alone ("Greenseer in the cave beyond the
+Wall, once a lord named Brynden"), stepped Hodor's role with Bran's (22 / 143
+and 40 / 285), and took the show's single great tree out of Bran's shared role
+at 40 / 285.
 
 Checked, not stepped: Meera's role ("Daughter of Howland Reed") holds through
 the stage in both media; Hodor's youth as Wylis ("Home", 52, and "The Door", 55)
@@ -137,8 +142,7 @@ visions change none of their fields.
 - Named by Bran in narration, one line each: Ash, Scales, Black Knife,
   Snowylocks and Coals (Bran III).
 - Only mentioned: Haggon, Bump, Meha and Varamyr's animals (the prologue);
-  Brynden, the name the crow says he once had (Bran III, 306), is reported
-  speech only, so the crow's record does not carry it; any later step for it is
-  the crow's waiting-pin owner's (#1986).
+  Brynden, the name the crow says he once had (Bran III, 306), is not a record:
+  it is the crow's books-only role step at 306 (#1986).
 - Other groups' records: Jon, Edd, Tormund and Melisandre (#1947); Sansa, Theon,
   Rickon, Osha and the Boltons (#1949).

@@ -664,11 +664,10 @@ const GREAT_ELK: Stroke[] = [
  * the shadow under the seat hatched and one pale root winding down through
  * it the accent (#1779). Bran finds the old
  * man among the roots in "The Children" (episode 40); the books bring Bran
- * to him in the cave under the great weirwood in Bran II of A Dance with
- * Dragons (chapter 285), and the record opens where he teaches Bran, Bran
- * III (chapter 306). The seat is drawn empty, without the old man or any
- * bird: the media name him differently, and the roots tell nothing of who
- * he is.
+ * to him in the cave under the weirwoods in Bran II of A Dance with Dragons
+ * (chapter 285), where the record opens (#1986). The seat is drawn empty,
+ * without the old man or any bird: the media name him differently, and the
+ * roots tell nothing of who he is.
  */
 const ROOT_SEAT: Stroke[] = [
   { d: 'M6 16 Q80 6 154 16' },
