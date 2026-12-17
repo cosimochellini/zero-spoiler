@@ -95,6 +95,7 @@ export const chimeraAntPhase3Chronicles = {
     },
   ],
   'flutter': [
+    // No dragonfly here: chapter 237 first shows them (#2157).
     {
       episode: 100,
       chapter: 235,
@@ -104,8 +105,8 @@ export const chimeraAntPhase3Chronicles = {
           en: 'Eyes above the forest',
         },
         body: {
-          it: 'Flatta sorveglia [[killua|Killua]] dall’alto e lo segue quando si rifugia nella vegetazione. Il ragazzo spera di costringerlo ad abbassarsi per colpirlo con gli yo-yo. Flatta riesce invece a vederlo anche nel nascondiglio. Le sue libellule raccolgono informazioni e lui ordina ai compagni di catturare il bersaglio nella foresta.',
-          en: 'Flutter watches [[killua|Killua]] from above and follows him into the vegetation. The boy hopes to make him descend within reach of his yo-yos. Flutter can still see him in hiding. His dragonflies gather information, and he orders his companions to capture their target inside the forest.',
+          it: 'Flatta sorveglia [[killua|Killua]] dall’alto e lo segue quando si rifugia nella vegetazione. Il ragazzo spera di costringerlo ad abbassarsi per colpirlo con gli yo-yo. Flatta riesce invece a vederlo anche nel nascondiglio e ordina ai compagni di catturare il bersaglio nella foresta.',
+          en: 'Flutter watches [[killua|Killua]] from above and follows him into the vegetation. The boy hopes to make him descend within reach of his yo-yos. Flutter can still see him in hiding, and he orders his companions to capture their target inside the forest.',
         },
       },
     },
