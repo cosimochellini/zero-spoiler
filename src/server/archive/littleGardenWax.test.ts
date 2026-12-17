@@ -6,23 +6,31 @@ import { loadedSeries } from '~/test/series'
 const { archive } = loadedSeries('one-piece')
 
 /**
- * The status steps Mr. 3's wax trap adds (#2144), as value, episode and
- * chapter. No episode 76 summary shows Brogy free, so the anime frees him at
- * 77, where he mourns Dorry.
+ * The status steps Mr. 3's wax trap adds (#2144), as value, episode, chapter
+ * and the media that tell it. No episode 76 summary shows Brogy free, so the
+ * anime frees him at 77, where he mourns Dorry.
  */
 const CAUGHT = [
-  { owner: 'brogy', caught: ['captured', 73, 120], freed: ['alive', 77, 126] },
+  {
+    owner: 'brogy',
+    caught: ['captured', 73, 120, 'both'],
+    freed: ['alive', 77, 126, 'both'],
+  },
   {
     owner: 'nefertari-vivi',
-    caught: ['captured', 73, 120],
-    freed: ['alive', 76, 126],
+    caught: ['captured', 73, 120, 'both'],
+    freed: ['alive', 76, 126, 'both'],
   },
   {
     owner: 'roronoa-zoro',
-    caught: ['captured', 74, 121],
-    freed: ['alive', 76, 126],
+    caught: ['captured', 74, 121, 'both'],
+    freed: ['alive', 76, 126, 'both'],
   },
-  { owner: 'nami', caught: ['captured', 74, 121], freed: ['alive', 76, 126] },
+  {
+    owner: 'nami',
+    caught: ['captured', 74, 121, 'both'],
+    freed: ['alive', 76, 126, 'both'],
+  },
 ]
 
 describe('the Little Garden wax trap', () => {
@@ -35,6 +43,7 @@ describe('the Little Garden wax trap', () => {
           value,
           gate.revealedAtEpisode,
           gate.revealedAtChapter,
+          gate.source ?? 'both',
         ])
       const at = steps.findIndex(([value]) => value === 'captured')
 
