@@ -4164,6 +4164,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_104',
       note: 'Chapter 166 and episode 104 (Galdino page, Arabasta Arc): Mr. 3 sneaks into the meeting at Rain Dinners for another chance, gives away that the Straw Hats and Vivi are alive, and Crocodile dries him up and feeds him to the Bananawani. Death is not stated: the dossier’s presumed-dead step at episode 104, chapter 166 already covers it. Rain Dinners is not a record. https://onepiece.fandom.com/wiki/Chapter_166',
     },
+    424: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_424',
+      note: 'Chapter 527 and episode 424 (Galdino page, Impel Down Arc): Mr. 3 sits in his cell on Level 2, the Wild Beast Hell, as the beasts grow wilder, while Luffy and Buggy fall towards that level. The chapter has him unafraid and the episode has him despairing, so the story says only that he sits and waits. How he got there (chapter 528) and his release by Buggy (episode 425) are left out: the imprisoned step opens at episode 424, chapter 527, and no release step exists before episode 451. https://onepiece.fandom.com/wiki/Chapter_527',
+    },
     449: {
       source: 'https://onepiece.fandom.com/wiki/Episode_449',
       note: 'Chapter 546 and episode 449 (Galdino page, Impel Down Arc): the Candle Wall against Magellan’s Hydra, Luffy staying behind with Mr. 3 and some prisoners, and the wax coating on Luffy’s fists and feet so he can hit the poison man. The cannon wall and Crocodile’s comments are left out. The events end in chapter 546. https://onepiece.fandom.com/wiki/Chapter_546',
@@ -4198,6 +4202,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_432',
       note: 'Chapters 530 and 531, episode 432 (Bentham page, Impel Down Arc): dancing lessons in his Level 3 cell, Buggy and Mr. 3 finding him, then Bon Clay in Zoro’s face beside Luffy against the sphinx, the reunion, and both heading down, he to meet someone on Level 5. Ivankov opens at episode 438, so that someone stays unnamed. The imprisoned step opens at episode 431, chapter 530. https://onepiece.fandom.com/wiki/Chapter_531',
     },
+    441: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_441',
+      note: 'Chapters 536 to 539, episodes 437 to 441 (Bentham page, Impel Down Arc): disguised as Hannyabal, Bon Clay takes Buggy and Mr. 3 down to Level 5 as transfer prisoners, looking for the poisoned Luffy and for the miracle worker; the wolves surround them, Buggy and Mr. 3 run, Bon Clay fights them and reaches Luffy’s cell bloodied; they are taken to Level 5.5, where he cheers Luffy for hours until he collapses, and Luffy recovers and thanks him (chapter 539, episode 441). Ivankov and Inazuma open at chapter 540 and 541, so they stay unnamed (“someone said to work miracles”), and Newkama Land, not a record, is “the hidden refuge”. The story declares chapter 539, below the derived 543 for episode 441. https://onepiece.fandom.com/wiki/Chapter_539',
+    },
     451: {
       source: 'https://onepiece.fandom.com/wiki/Episode_451',
       note: 'Chapter 548 and episode 451 (Bentham page, Impel Down Arc): the Gates of Justice open from inside, Bon Clay disguised as Magellan, Jinbe telling Luffy, the snail call farewell (“go and save your brother”), and Bon Clay turning to face the real chief warden. His fate is not stated: the unknown status step at episode 451, chapter 548 covers it. https://onepiece.fandom.com/wiki/Chapter_548',
@@ -4218,7 +4226,7 @@ export const CHRONICLE_SOURCES = {
     },
     89: {
       source: 'https://onepiece.fandom.com/wiki/Episode_89',
-      note: 'Chapters 150 and 151, episode 89: Wapol slips into the castle, attacks Nami and Luffy saves her, the armoury key gone because Nami stole it, the Bliking cannon full of Chopper’s birds, the threat of the World Government, the cannon from his mouth, and the punch that sends him out of sight after he reaches for the flag. The narrow stairway, eating himself thin and the deputy-king offer are left out, as the chapter does not hold them. The deposed step opens at episode 89, chapter 151. https://onepiece.fandom.com/wiki/Chapter_151',
+      note: 'Chapters 150 and 151, episode 89: Wapol slips into the castle, attacks Nami and Luffy saves her, the armoury key gone because Nami stole it, the Bliking cannon full of Chopper’s birds, the threat of the World Government, the cannon from his mouth, and the punch that sends him out of sight after he reaches for the flag. Eating himself thin on the stairway (chapter 150, episode 89) and the deputy-king offer (chapter 151, episode 89) are left out to keep the story within length. The deposed step opens at episode 89, chapter 151. https://onepiece.fandom.com/wiki/Chapter_151',
     },
     885: {
       source: 'https://onepiece.fandom.com/wiki/Episode_885',
@@ -4254,7 +4262,7 @@ export const CHRONICLE_SOURCES = {
   'hiluluk': {
     85: {
       source: 'https://onepiece.fandom.com/wiki/Episode_85',
-      note: 'Threshold entry. Chapters 141 to 143, episode 85 (Hiriluk page): a quack hunted under Wapol’s doctor ban, the wounded reindeer, stripping to show he is unarmed, the talking reindeer named Chopper, the hat, the cherry-blossom story, the gunfire that drives Chopper away so he will not see him die, and Kureha’s verdict. The thief’s identity and numbers (days left, years together) are left out. The events end in chapter 143, Hiluluk’s own. https://onepiece.fandom.com/wiki/Chapter_143',
+      note: 'Threshold entry. Chapters 141 to 143, episode 85 (Hiriluk page): a quack hunted under Wapol’s doctor ban, the wounded reindeer, stripping to show he is unarmed, the talking reindeer named Chopper, the hat, the cherry-blossom story, the gunfire that drives Chopper away so he will not see him die, and Kureha’s verdict. The thief’s identity and the number of days Kureha gives him are left out; the year he keeps Chopper is told. The events end in chapter 143, Hiluluk’s own. https://onepiece.fandom.com/wiki/Chapter_143',
     },
     86: {
       source: 'https://onepiece.fandom.com/wiki/Episode_86',
@@ -4277,6 +4285,10 @@ export const CHRONICLE_SOURCES = {
     127: {
       source: 'https://onepiece.fandom.com/wiki/Episode_127',
       note: 'Chapters 210 and 211, episode 127: Cobra sees Luffy beat Crocodile through the rock and thanks him, Luffy gets him out of the collapsing tomb, Cobra carries Luffy to the crew, the rain, the armies stopping on learning the Nanohana king was a fake, and Cobra’s call to rebuild together. Who else Luffy carried (Robin, gated later) and Kappa are left out. The alive step opens at episode 127, chapter 211. https://onepiece.fandom.com/wiki/Chapter_211',
+    },
+    957: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_957',
+      note: 'Chapter 956 and episode 957: the news that the Warlord system is abolished, proposed at the Levely by Cobra and Riku Doldo III, whose countries suffered under Warlords, and carried by the member nations’ vote; the former Warlords are now pursued by the Marines. Riku Doldo III is open from episode 659, chapter 727. The story declares chapter 956, below the derived 962 for episode 957. https://onepiece.fandom.com/wiki/Chapter_956',
     },
     1081: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1081',

@@ -947,8 +947,8 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Acceso dai suoi capelli', en: 'Lit by his own hair' },
         body: {
-          it: '[[nefertari-vivi|Bibi]], [[nami|Nami]] e [[roronoa-zoro|Zoro]] si stanno trasformando in statue di cera sul candelabro gigante di Mr. Three, quando lui si chiude in un’armatura di cera per affrontare [[monkey-d-luffy|Rufy]]. [[usopp|Usop]] e [[karoo|Karl]] fanno girare intorno al candelabro una corda imbevuta d’olio. Rufy afferra Mr. Three per i capelli a forma di tre, che bruciano come uno stoppino, e li usa per dare fuoco alla corda. Le fiamme sciolgono la cera, e Bibi, Nami e Zoro ne escono vivi. Mr. Three scappa nella foresta, ma Rufy lo insegue e lo mette al tappeto. Intanto [[sanji|Sanji]], partito a cercare gli altri, si imbatte nella sua casa di cera.',
-          en: '[[nefertari-vivi|Vivi]], [[nami|Nami]] and [[roronoa-zoro|Zoro]] are turning into wax statues on Mr. 3’s giant candle stand when he shuts himself inside a suit of wax armour to fight [[monkey-d-luffy|Luffy]]. [[usopp|Usopp]] and [[karoo|Karoo]] run an oil-soaked rope around the stand. Luffy grabs Mr. 3 by his three-shaped hair, which burns like a wick, and uses it to set the rope alight. The fire melts the wax, and Vivi, Nami and Zoro walk out of the flames. Mr. 3 runs off into the forest, but Luffy chases him down and knocks him out. Meanwhile [[sanji|Sanji]], out looking for the others, stumbles on his house of wax.',
+          it: '[[nefertari-vivi|Bibi]], [[nami|Nami]] e [[roronoa-zoro|Zoro]] si stanno trasformando in statue di cera sul candelabro gigante di Mr. Three, quando lui si chiude in un’armatura di cera per affrontare [[monkey-d-luffy|Rufy]]. [[usopp|Usop]] e [[karoo|Karl]] fanno girare intorno al candelabro una corda imbevuta d’olio. Rufy afferra Mr. Three per i capelli a forma di tre, che bruciano come uno stoppino, e li usa per dare fuoco alla corda. Le fiamme sciolgono la cera, e Bibi, Nami e Zoro ne escono vivi. Mr. Three scappa nella foresta, ma Rufy lo insegue e lo batte. Intanto [[sanji|Sanji]], partito a cercare gli altri, si imbatte nella sua casa di cera.',
+          en: '[[nefertari-vivi|Vivi]], [[nami|Nami]] and [[roronoa-zoro|Zoro]] are turning into wax statues on Mr. 3’s giant candle stand when he shuts himself inside a suit of wax armour to fight [[monkey-d-luffy|Luffy]]. [[usopp|Usopp]] and [[karoo|Karoo]] run an oil-soaked rope around the stand. Luffy grabs Mr. 3 by his three-shaped hair, which burns like a wick, and uses it to set the rope alight. The fire melts the wax, and Vivi, Nami and Zoro walk out of the flames. Mr. 3 runs off into the forest, but Luffy chases him down and beats him. Meanwhile [[sanji|Sanji]], out looking for the others, stumbles on his house of wax.',
         },
       },
     },
@@ -960,6 +960,20 @@ export const alabastaChronicles = {
         body: {
           it: 'Mr. Three si infila nella riunione degli agenti ufficiali a Rain Dinners subito dopo che il capo, Mr. Zero, ha rivelato di essere [[crocodile|Crocodile]]. È venuto a chiedere un’altra occasione. Chiedendola, si lascia sfuggire che i Cappelli di Paglia e [[nefertari-vivi|Bibi]] sono ancora vivi, mentre il capo li credeva morti. Crocodile non gliela concede. Lo afferra per il collo, gli prosciuga tutta l’acqua dal corpo e lo getta nella fossa dei suoi Bananawani, i coccodrilli giganti tenuti sotto il casinò.',
           en: 'Mr. 3 slips into the officer agents’ meeting at Rain Dinners just after the boss, Mr. 0, has shown them that he is [[crocodile|Crocodile]]. He has come to ask for another chance. In asking, he gives away that the Straw Hats and [[nefertari-vivi|Vivi]] are still alive, though the boss believed them dead. Crocodile does not give him the chance. He grabs Mr. 3 by the neck, drains the water out of his body and drops him into the pit of his Bananawani, the giant crocodiles kept under the casino.',
+        },
+      },
+    },
+    {
+      episode: 424,
+      chapter: 527,
+      value: {
+        title: {
+          it: 'Una cella nell’inferno delle belve',
+          en: 'A cell in the Wild Beast Hell',
+        },
+        body: {
+          it: 'Mr. Three è prigioniero a Impel Down, il grande carcere del Governo Mondiale sotto il mare. La sua cella è al secondo livello, l’inferno delle belve, dove animali enormi si aggirano tra i corridoi. Oggi le belve sono più agitate del solito e ruggiscono davanti alle sbarre. Mr. Three non può fare altro che restare seduto dietro le sbarre e aspettare. Molto più in alto, [[monkey-d-luffy|Rufy]] e [[buggy|Bagy]] stanno precipitando di livello in livello verso il suo piano.',
+          en: 'Mr. 3 is a prisoner in Impel Down, the World Government’s great prison beneath the sea. His cell is on the second level, the Wild Beast Hell, where huge animals prowl the corridors. Today the beasts are wilder than usual and roar in front of the bars. Mr. 3 can do nothing but sit behind the bars and wait. Far above him, [[monkey-d-luffy|Luffy]] and [[buggy|Buggy]] are falling level by level towards his floor.',
         },
       },
     },
@@ -983,8 +997,8 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Una chiave per Ace', en: 'A key for Ace' },
         body: {
-          it: 'A Marineford, uno dei boia sul patibolo di [[portgas-d-ace|Ace]] è Mr. Three travestito. Messo fuori combattimento con gli altri, rinviene proprio quando [[monkey-d-luffy|Rufy]] arriva in cima con la chiave delle manette di Ace. [[borsalino|Kizaru]] la spezza con un raggio di luce, e [[sengoku|Sengoku]] si trasforma in un Buddha gigante per schiacciarli. Il patibolo crolla, e mentre precipitano la Marina apre il fuoco su di loro. In caduta, Mr. Three modella una nuova chiave di cera e la mette in mano a Rufy.',
-          en: 'At Marineford, one of the executioners on [[portgas-d-ace|Ace]]’s scaffold is Mr. 3 in disguise. Knocked out with the others, he comes to just as [[monkey-d-luffy|Luffy]] reaches the top with the key to Ace’s handcuffs. [[borsalino|Kizaru]] shatters the key with a beam of light, and [[sengoku|Sengoku]] turns into a giant Buddha to crush them. The scaffold collapses, and as they fall the Marines open fire on them. In mid-air, Mr. 3 shapes a new key out of wax and puts it in Luffy’s hand.',
+          it: 'A Marineford, uno dei boia sul patibolo di [[portgas-d-ace|Ace]] è Mr. Three travestito. Messo fuori combattimento con gli altri, rinviene proprio quando [[monkey-d-luffy|Rufy]] arriva in cima con la chiave delle manette di Ace. [[borsalino|Kizaru]] la spezza con un raggio di luce, [[sengoku|Sengoku]] si trasforma in un Buddha gigante per schiacciarli e il patibolo crolla sotto il fuoco della Marina. In mezzo a tutto questo, Mr. Three modella una nuova chiave di cera e la mette in mano a Rufy.',
+          en: 'At Marineford, one of the executioners on [[portgas-d-ace|Ace]]’s scaffold is Mr. 3 in disguise. Knocked out with the others, he comes to just as [[monkey-d-luffy|Luffy]] reaches the top with the key to Ace’s handcuffs. [[borsalino|Kizaru]] shatters the key with a beam of light, [[sengoku|Sengoku]] turns into a giant Buddha to crush them, and the scaffold comes down under the Marines’ fire. In the middle of it all, Mr. 3 shapes a new key out of wax and puts it in Luffy’s hand.',
         },
       },
     },
@@ -994,7 +1008,7 @@ export const alabastaChronicles = {
       episode: 78,
       chapter: 133,
       value: {
-        title: { it: 'Mandato da Mr. Three', en: 'Sent after Mr. 3' },
+        title: { it: 'Mandato contro Mr. Three', en: 'Sent after Mr. 3' },
         body: {
           it: 'Ad Alabasta una nave è pronta a salpare, e il suo capitano viene chiamato a bordo. È Mr. Two Bon Kure di Baroque Works, un ballerino con un cappotto a forma di cigno e scarpe da danza a punta. I suoi ordini lo mandano a Little Garden, dove [[mr-3|Mr. Three]] è andato a uccidere la principessa e i pirati che viaggiano con lei. Bon Kure non è mandato ad aiutarlo. Il suo compito è occuparsi proprio di Mr. Three.',
           en: 'In Alabasta, a ship is ready to sail and its captain is called aboard. He is Bon Clay of Baroque Works, known as Mr. 2: a dancer in a swan coat and pointed ballet shoes. His orders send him to Little Garden, where [[mr-3|Mr. 3]] went to kill the princess and the pirates travelling with her. Bon Clay is not being sent to help him. His job is to deal with Mr. 3 himself.',
@@ -1066,12 +1080,23 @@ export const alabastaChronicles = {
       },
     },
     {
+      episode: 441,
+      chapter: 539,
+      value: {
+        title: { it: 'Un tifo lungo ore', en: 'Hours of cheering' },
+        body: {
+          it: 'Travestito da [[hannyabal|Hannyabal]], il vicedirettore, Bon Kure scende all’inferno del gelo, il quinto livello di Impel Down, con [[buggy|Bagy]] e [[mr-3|Mr. Three]] come finti prigionieri. Cerca [[monkey-d-luffy|Rufy]], avvelenato da [[magellan|Magellan]] e senza antidoto, e qualcuno che si dice capace di fare miracoli. Quando i lupi della prigione li circondano, Bagy e Mr. Three scappano, e Bon Kure li affronta da solo. Arriva alla cella di Rufy coperto di sangue e mezzo congelato, e i due vengono portati nel rifugio nascosto di chi cercava. Lì Bon Kure fa il tifo per Rufy per ore, durante la cura, finché non crolla sfinito. Rufy si rialza guarito e lo ringrazia.',
+          en: 'Disguised as [[hannyabal|Hannyabal]], the vice warden, Bon Clay goes down to the Freezing Hell, the fifth level of Impel Down, with [[buggy|Buggy]] and [[mr-3|Mr. 3]] as his pretend prisoners. He is looking for [[monkey-d-luffy|Luffy]], poisoned by [[magellan|Magellan]] and beyond any antidote, and for someone said to work miracles. When the prison’s wolves surround them, Buggy and Mr. 3 run, and Bon Clay fights them alone. He reaches Luffy’s cell covered in blood and half frozen, and the two are taken to the hidden refuge of the one he was looking for. There Bon Clay cheers Luffy on for hours through the treatment, until he collapses from exhaustion. Luffy gets up healed and thanks him.',
+        },
+      },
+    },
+    {
       episode: 451,
       chapter: 548,
       value: {
         title: { it: 'Le Porte della Giustizia', en: 'The Gates of Justice' },
         body: {
-          it: 'I prigionieri evasi si sono impadroniti di una nave della Marina, ma davanti a loro le Porte della Giustizia restano chiuse, e si possono aprire solo da dentro Impel Down. Poi le porte si aprono. Bon Kure non è a bordo: è rimasto indietro con la faccia di [[magellan|Magellan]] per dare l’ordine e distruggere i comandi. [[jinbe|Jinbe]] lo dice a [[monkey-d-luffy|Rufy]] e gli dà una piccola lumaca telefonica per chiamarlo. Il vero Magellan ha già scoperto Bon Kure. Rufy lo ringrazia e lo saluta, e Bon Kure, in lacrime, gli dice di andare a salvare suo fratello. Le porte si chiudono dietro la nave, e Bon Kure si volta ad affrontare il direttore.',
+          it: 'I prigionieri evasi si sono impadroniti di una nave della Marina, ma davanti a loro le Porte della Giustizia restano chiuse, e si possono aprire solo da dentro Impel Down. Poi le porte si aprono. Bon Kure non è a bordo: è rimasto indietro con la faccia di [[magellan|Magellan]] per dare l’ordine e distruggere i comandi. [[jinbe|Jinbe]] lo dice a [[monkey-d-luffy|Rufy]] e gli dà un piccolo lumacofono per chiamarlo. Il vero Magellan ha già scoperto Bon Kure. Rufy lo ringrazia e lo saluta, e Bon Kure, in lacrime, gli dice di andare a salvare suo fratello. Le porte si chiudono dietro la nave, e Bon Kure si volta ad affrontare il direttore.',
           en: 'The escaped prisoners have seized a Marine ship, but the Gates of Justice stand shut in front of them, and they can be opened only from inside Impel Down. Then the gates open. Bon Clay is not aboard: he has stayed behind with [[magellan|Magellan]]’s face to give the order and smash the controls. [[jinbe|Jinbe]] tells [[monkey-d-luffy|Luffy]], and hands him a small transponder snail to call him with. The real Magellan has already found Bon Clay out. Luffy thanks him and says goodbye, and Bon Clay, in tears, tells him to go and save his brother. The gates close behind the ship, and Bon Clay turns to face the chief warden.',
         },
       },
@@ -1175,7 +1200,7 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Pazienti al castello', en: 'Patients in the castle' },
         body: {
-          it: '[[nami|Nami]] si sveglia nel castello sulla vetta, e Kureha le dice che era a due giorni dalla morte per una malattia portata dal morso di un insetto: dovrà restare altri tre giorni. [[monkey-d-luffy|Rufy]] e [[sanji|Sanji]] sono già in piedi e inseguono per il castello il suo assistente per mangiarlo, e Kureha a sua volta insegue loro. Rufy le chiede di unirsi alla ciurma, e lei rifiuta. Quando Nami chiede a [[tony-tony-chopper|Chopper]] di diventare il loro medico, Kureha le dice che non ha niente in contrario, ma che non sarà facile. Scacciato dal branco per il naso blu e preso per un mostro dagli uomini, la renna è sempre stata sola.',
+          it: '[[nami|Nami]] si sveglia nel castello sulla vetta, e Kureha le dice che era a due giorni dalla morte per una malattia portata dal morso di un insetto: dovrà restare altri tre giorni. [[monkey-d-luffy|Rufy]] e [[sanji|Sanji]] sono già in piedi e inseguono per il castello il suo assistente per mangiarlo, e Kureha a sua volta insegue loro. Rufy le chiede di unirsi alla ciurma, e lei rifiuta. Quando Nami chiede a [[tony-tony-chopper|Chopper]] di diventare il loro medico, Kureha le dice che non ha niente in contrario, ma che non sarà facile. Scacciato dal branco per il naso blu e preso per un mostro dagli uomini, Chopper è sempre stato solo.',
           en: '[[nami|Nami]] wakes up in the castle on the peak, and Kureha tells her she was two days from dying of a disease carried by an insect bite; she has to stay three more days. [[monkey-d-luffy|Luffy]] and [[sanji|Sanji]] are already up and chasing her assistant around the castle to eat him, and Kureha chases them in turn. Luffy asks her to join his crew, and she refuses. When Nami asks [[tony-tony-chopper|Chopper]] to become their doctor, Kureha tells her she has nothing against it, but that it will not be easy. Driven out of his herd for his blue nose and taken for a monster by people, the reindeer has always been alone.',
         },
       },
@@ -1186,7 +1211,7 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Veleno nella zuppa', en: 'Poison in the soup' },
         body: {
-          it: 'Anni fa, Kureha e [[hiluluk|Hirurukù]] erano gli ultimi medici liberi dell’isola, e lei gli aveva detto che gli restava poco da vivere. Qualche giorno dopo trova [[tony-tony-chopper|Chopper]] a casa di Hirurukù, fiero della zuppa di funghi che lo ha guarito. Quel fungo è velenoso. Kureha gli spiega che nessuna medicina cura tutte le malattie, e che un cuore gentile non salva nessuno senza le conoscenze per farlo. Hirurukù è già salito al castello, dove [[wapol|Wapol]] gli ha teso una trappola, e lì muore. La renna diventa allieva di Kureha, e lei le insegna la medicina.',
+          it: 'Anni fa, Kureha e [[hiluluk|Hirurukù]] erano gli ultimi medici liberi dell’isola, e lei gli aveva detto che gli restava poco da vivere. Qualche giorno dopo trova [[tony-tony-chopper|Chopper]] a casa di Hirurukù, fiero della zuppa di funghi che lo ha guarito. Quel fungo è velenoso. Kureha gli spiega che nessuna medicina cura tutte le malattie, e che un cuore gentile non salva nessuno senza le conoscenze per farlo. Hirurukù è già salito al castello, dove [[wapol|Wapol]] gli ha teso una trappola, e lì muore. Chopper diventa allievo di Kureha, e lei gli insegna la medicina.',
           en: 'Years ago, Kureha and [[hiluluk|Hiluluk]] were the last free doctors on the island, and she had told him he had little time left to live. Days later she finds [[tony-tony-chopper|Chopper]] at Hiluluk’s home, proud of the mushroom soup that cured him. The mushroom is poisonous. Kureha tells the reindeer that no medicine cures every disease, and that a kind heart saves nobody without the knowledge to go with it. Hiluluk has already gone up to the castle, where [[wapol|Wapol]] has laid a trap for him, and he dies there. The reindeer becomes Kureha’s pupil, and she teaches him medicine.',
         },
       },
@@ -1224,7 +1249,7 @@ export const alabastaChronicles = {
           en: 'The quack and the reindeer',
         },
         body: {
-          it: 'Hirurukù è un ciarlatano in fuga dai soldati di [[wapol|Wapol]], che danno la caccia a ogni medico non al servizio del re, e le sue cure lasciano i pazienti peggio di prima. Un giorno d’inverno trova nella neve una renna ferita dalle fucilate degli abitanti. La renna lo colpisce, e Hirurukù si spoglia nel gelo per mostrarle che non ha armi. La porta a casa, la sente parlare senza spaventarsi, la chiama [[tony-tony-chopper|Chopper]], le regala un cappello e le racconta di un malato guarito alla vista dei ciliegi in fiore. Un anno dopo la caccia via a fucilate. Hirurukù sta morendo, e non vuole che lei lo veda.',
+          it: 'Hirurukù è un ciarlatano in fuga dai soldati di [[wapol|Wapol]], che danno la caccia a ogni medico non al servizio del re, e le sue cure lasciano i pazienti peggio di prima. Un giorno d’inverno trova nella neve un animale ferito dalle fucilate degli abitanti: una renna. L’animale lo colpisce, e Hirurukù si spoglia nel gelo per mostrargli che non ha armi. Lo porta a casa, lo sente parlare senza spaventarsi, lo chiama [[tony-tony-chopper|Chopper]], gli regala un cappello e gli racconta di un malato guarito alla vista dei ciliegi in fiore. Un anno dopo lo caccia via a fucilate. Hirurukù sta morendo, e non vuole che Chopper lo veda.',
           en: 'Hiluluk is a quack on the run from [[wapol|Wapol]]’s soldiers, who hunt down every doctor not in the king’s service, and his treatments leave his patients worse than before. One winter day he finds a reindeer in the snow, wounded by the villagers’ guns. The reindeer strikes him, so Hiluluk strips naked in the cold to show he carries no weapon. He takes him home, hears him talk without being afraid, names him [[tony-tony-chopper|Chopper]], gives him a hat and tells him of a sick man cured by the sight of cherry blossoms. A year later he chases the reindeer away with gunfire. Hiluluk is dying, and he does not want him to see it.',
         },
       },
@@ -1283,6 +1308,20 @@ export const alabastaChronicles = {
         body: {
           it: 'Nella tomba reale sotto Alubarna, Cobra guarda [[monkey-d-luffy|Rufy]] rialzarsi nonostante il veleno e scagliare [[crocodile|Crocodile]] attraverso la roccia fino al cielo. Lo ringrazia. La tomba comincia a crollare, e Rufy trova la forza di portare Cobra in superficie prima di svenire; Cobra lo porta in braccio per il resto della strada, fino ai Cappelli di Paglia e a sua figlia. In città è arrivata la pioggia, gli eserciti hanno posato le armi, e tutti hanno saputo che il re visto a Nanohana era un impostore. Cobra dice al suo popolo di lasciarsi alle spalle quello che è successo e di ricostruire il paese insieme.',
           en: 'In the royal tomb under Alubarna, Cobra watches [[monkey-d-luffy|Luffy]] get back up despite the poison and beat [[crocodile|Crocodile]] up through the solid rock and into the sky. He thanks him. The tomb starts to collapse, and Luffy finds the strength to carry Cobra to the surface before he passes out; Cobra carries him the rest of the way, to the Straw Hats and his daughter. In the city the rain has come, the armies have laid down their weapons, and everyone has learned that the king seen in Nanohana was an impostor. Cobra tells his people to put what happened behind them and rebuild the country together.',
+        },
+      },
+    },
+    {
+      episode: 957,
+      chapter: 956,
+      value: {
+        title: {
+          it: 'La fine della Flotta dei Sette',
+          en: 'The end of the Warlords',
+        },
+        body: {
+          it: 'La notizia arriva in tutto il mondo dalla Reverie: il sistema della Flotta dei Sette è stato abolito. Dietro la proposta ci sono due re i cui paesi hanno sofferto per mano di quei pirati: Cobra, con l’Alabasta che [[crocodile|Crocodile]] ha quasi distrutto, e [[riku-doldo-iii|Riku Dold III]] di Dressrosa. La maggioranza dei re ha votato con loro. Gli ex membri della Flotta dei Sette perdono la protezione del Governo Mondiale e tornano a essere pirati come tutti gli altri, ricercati dalla Marina.',
+          en: 'The news reaches the whole world from the Reverie: the Seven Warlords system has been abolished. Behind the proposal are two kings whose countries suffered at the hands of those pirates: Cobra, whose Alabasta [[crocodile|Crocodile]] nearly destroyed, and [[riku-doldo-iii|Riku Doldo III]] of Dressrosa. A majority of the kings voted with them. The former Warlords lose the World Government’s protection and become pirates like any others, hunted by the Marines.',
         },
       },
     },

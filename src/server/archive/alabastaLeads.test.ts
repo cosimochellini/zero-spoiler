@@ -17,6 +17,12 @@ const STORIES = [
   { owner: 'mr-3', en: 'No second chance', episode: 104, chapter: 166 },
   {
     owner: 'mr-3',
+    en: 'A cell in the Wild Beast Hell',
+    episode: 424,
+    chapter: 527,
+  },
+  {
+    owner: 'mr-3',
     en: 'A wall against the poison',
     episode: 449,
     chapter: 546,
@@ -43,6 +49,7 @@ const STORIES = [
     episode: 432,
     chapter: 531,
   },
+  { owner: 'bon-clay', en: 'Hours of cheering', episode: 441, chapter: 539 },
   { owner: 'bon-clay', en: 'The Gates of Justice', episode: 451, chapter: 548 },
   { owner: 'wapol', en: 'The man who eats ships', episode: 79, chapter: 133 },
   { owner: 'wapol', en: 'Back on Drum', episode: 82, chapter: 136 },
@@ -95,6 +102,12 @@ const STORIES = [
     en: 'Out of the tomb',
     episode: 127,
     chapter: 211,
+  },
+  {
+    owner: 'nefertari-cobra',
+    en: 'The end of the Warlords',
+    episode: 957,
+    chapter: 956,
   },
   {
     owner: 'nefertari-cobra',

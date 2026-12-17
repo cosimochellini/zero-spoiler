@@ -3672,6 +3672,16 @@
       "contentSha256": "6d913739b4e143eb5ee25477420ecdd99bcbdd2242df0d592ff816042923d3d9",
       "locale": "en"
     },
+    "en-Chapter_527.json": {
+      "locale": "en",
+      "title": "Chapter 527",
+      "revision": 1947313,
+      "revisionDate": "2023-07-30T14:25:16Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_527",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947313",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947313",
+      "contentSha256": "d23bdb52962e99cc57287079b5fb6fdaf3105cb5c0680ada11572403e64c8029"
+    },
     "en-Chapter_529-814.json": {
       "locale": "en",
       "title": "Chapter 529",
@@ -9612,6 +9622,16 @@
       "contentSha256": "040d5cfd19e0156225da15a2502ceb4438c1505e93ad4749295d35151f32badf",
       "locale": "en"
     },
+    "en-Episode_424.json": {
+      "locale": "en",
+      "title": "Episode 424",
+      "revision": 1979242,
+      "revisionDate": "2023-12-13T01:12:44Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_424",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1979242",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1979242",
+      "contentSha256": "51e577eafbbb9d2d67faabc8e31a31db446700e804c128f1395d3a255a8aebde"
+    },
     "en-Episode_425-814.json": {
       "locale": "en",
       "title": "Episode 425",
@@ -9751,6 +9771,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1959776",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1959776",
       "contentSha256": "642fc539bee023c779707ccde7d598e0e7885a41b81b3cbb836dcaf41c94ec4a"
+    },
+    "en-Episode_440.json": {
+      "locale": "en",
+      "title": "Episode 440",
+      "revision": 2070424,
+      "revisionDate": "2025-07-01T02:38:03Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_440",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2070424",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2070424",
+      "contentSha256": "06c552608aa92f655fb2e3c0ed7bc2fa503f0cfba61b82a76b70e3874e1d9feb"
     },
     "en-Episode_441.json": {
       "locale": "en",
