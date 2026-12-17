@@ -226,6 +226,10 @@ const KING_KOMUGI_GUEST: Relationship = {
 export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
   dossiers: {
     'chimera-ant-queen': {
+      chronicle: [
+        ...chimeraAntPhase1Chronicles['chimera-ant-queen'],
+        ...chimeraAntPhase2Chronicles['chimera-ant-queen'],
+      ],
       relationships: [
         // Colt is named at chapter 214 and Meruem at 215, both in episode
         // 92; she dies in the chapter that names her son.

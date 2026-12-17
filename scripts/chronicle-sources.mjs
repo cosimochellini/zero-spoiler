@@ -1434,6 +1434,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_67',
       note: 'Threshold entry. Her real name slips out to the Unluckies, and the crew of five agrees to escort her home, both within this episode.',
     },
+    73: {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_120',
+      note: 'Chapter_120 long summary: Mr. 5 and Miss Valentine come out of the woods with a beaten Karoo (Episode_73: they hit him repeatedly; why is the chapter’s alone, so left out), Usopp and Vivi attack, Vivi attacks Mr. 5, he overwhelms her with an explosion and grabs her by the neck, and says he will not kill her but take her to Mr. 3 on his orders (the chapter notes say the pair “capture Vivi”). Episode_73 short summary: the two Officer Agents quickly defeat Usopp and Vivi; Episode_74 starts at chapter 121 page 2 (box), so episode 73 holds the rest of chapter 120. Nami History (Qref chap=120 ep=73) and Vivi History (Qref chap=120 chap2=121 ep=73 ep2=74) agree. Her captured status opens at 73 / 120 (#2144). https://onepiece.fandom.com/wiki/Episode_73',
+    },
     80: {
       source: 'https://onepiece.fandom.com/wiki/Episode_80',
       note: 'Episode 79 ends on Vivi being shot; the Drum Island place opens at chapter 134, so the story says “a winter island”; episode 80 has her stop Luffy, tell him not everything is settled by fighting, and the villagers’ leader let the crew in. Chapter 132 holds all of it: the shot at Sanji, Vivi wounded, Luffy stopped, the plea for help (the bow is the chapter’s alone, so the title says only that they ask), the chief letting them in. Dalton opens at chapter 135, after this chapter, so he stays unnamed. https://onepiece.fandom.com/wiki/Chapter_132',
@@ -3742,15 +3746,19 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'brogy': {
-    71: {
+    '71': {
       source: 'https://onepiece.fandom.com/wiki/Episode_71',
       note: 'Episode_71 short summary: Nami and Usopp meet Brogy, who asks for alcohol, beheads the T. rex that bit him, introduces himself as Elbaph’s strongest warrior, treats them as guests and roasts dinosaur meat while they play dead; elsewhere Dorry tells Luffy about the duel that has lasted a hundred years and resumes whenever the volcano erupts. Chapter_116, which the episode adapts, gives the same scenes. The record opens here, so the chronicle opens here.',
     },
-    77: {
+    '76:126': {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_126',
+      note: 'Chapter alone (#2144). Chapter_122: Mr. 3 drives four wax swords through Brogy’s hands and feet (the anime uses wax shackles instead: Little Garden Arc page, Brogy Breaking Free). Chapter_125 and Chapter_126 long summaries: Luffy lights the oiled rope with Mr. 3’s burning hair, the fire frees Nami, Vivi and Zoro, Nami and Vivi beat Miss Valentine and Zoro beats Mr. 5, then Brogy, having freed himself from the wax swords, approaches the Straw Hats and says two enemies are yet to be beaten. No summary of Episode_76 shows him free (he is only in its cast list), so the story is the chapter’s alone, ordered at episode 76, and his alive status opens at 77 / 126, where Episode_77 opens with him mourning Dorry. https://onepiece.fandom.com/wiki/Episode_76',
+    },
+    '77': {
       source: 'https://onepiece.fandom.com/wiki/Episode_77',
       note: 'Episode 77: Brogy mourns Dorry, Dorry wakes up, and the giants kill the Island Eater as it swallows the Going Merry, opening the way to Alabasta. In the manga Dorry wakes in chapter 127 and the strike through the fish is chapter 129 (“a powerful attack which pierces the monster from end to end”), so the story takes 129. The weapons breaking is told at the start of episode 78, so it is left out. https://onepiece.fandom.com/wiki/Chapter_129',
     },
-    1180: {
+    '1180': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1180',
       note: 'Episode_1180 short summary: Im (spelled Imu on the wiki), noting that Elbaph has had no king since Harald died, decides to turn Dorry and Brogy into demons, the nearby members of the Giant Warrior Pirates are transformed too and all are ordered to kill Jarul, who refuses to flee. Chapter_1150 (pages 2 to 15): the magic circle, Brogy grabbing Gunko’s body, Im shooting off his hand, the magic circle binding him to a pact that trades lifespan for immortality and strength, and Im speaking through Gunko’s body. The Brogy page says his left hand; the chapter says hand, and the story follows the chapter. Dorry has no chronicle of his own: his transformation is told in this story.',
     },

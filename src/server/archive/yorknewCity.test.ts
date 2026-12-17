@@ -66,6 +66,14 @@ describe('the Yorknew City records', () => {
   it('files exactly these records', () => {
     expect(recordIds(yorknewCity.entries)).toStrictEqual(recordIds(RECORDS))
   })
+
+  // #2080: Noko's story, told where chapter 64 / episode 37 show it.
+  it('tells Noko’s story at chapter 64 and episode 37, from the manga', () => {
+    const [story] =
+      archive.dossierOf(recordIn(archive, 'noko'))?.chronicle ?? []
+
+    expect(story).toMatchObject({ episode: 37, chapter: 64, source: 'chapter' })
+  })
 })
 
 describe.each(CASES)('$id in $locale by $unit', (row) => {
