@@ -1004,14 +1004,57 @@ export const season5: ThronesSaga = {
         // episode and Hizdahr zo Loraq); in Daenerys V (site 302) the peace
         // he promised holds, he is "her betrothed", and she resolves to
         // marry him (A Wiki of Ice and Fire, Chapter 30). Daenerys IV (295)
-        // only makes the match hang on ninety days of peace. The books'
-        // wedding is past this step and waits for stage 6.
+        // only makes the match hang on ninety days of peace.
         {
           episode: 45,
           chapter: 302,
           value: {
             it: 'Promesso sposo della regina Daenerys',
             en: 'Queen Daenerys’s betrothed',
+          },
+        },
+        // Stage 6 (#1988), the books' alone: the show's Hizdahr dies at 49,
+        // still her betrothed. Daenerys weds him in Daenerys VII of A Dance
+        // with Dragons (site 315); he is crowned by Daenerys VIII (322) and
+        // rules alone once she is gone, in The Queensguard (327); Ser
+        // Barristan has put him aside in The Queen's Hand (342), the pair of
+        // his `captured` step (A Wiki of Ice and Fire, Chapters 43, 50, 55
+        // and 70, and Hizdahr zo Loraq). 56, 57 and 58, at the same point of
+        // the stage, order the first three, in the books' own order.
+        {
+          episode: 56,
+          chapter: 315,
+          source: 'chapter',
+          value: {
+            it: 'Marito della regina Daenerys',
+            en: 'Queen Daenerys’s husband',
+          },
+        },
+        {
+          episode: 57,
+          chapter: 322,
+          source: 'chapter',
+          value: {
+            it: 'Re di Meereen, marito della regina Daenerys',
+            en: 'King of Meereen, Queen Daenerys’s husband',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 327,
+          source: 'chapter',
+          value: {
+            it: 'Re di Meereen, al governo della città senza Daenerys',
+            en: 'King of Meereen, ruling the city without Daenerys',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 342,
+          source: 'chapter',
+          value: {
+            it: 'Re di Meereen deposto da ser Barristan',
+            en: 'King of Meereen, deposed by Ser Barristan',
           },
         },
       ],

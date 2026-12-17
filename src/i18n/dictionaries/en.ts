@@ -252,7 +252,7 @@ export const enDictionary = {
   'characters.searchClear': 'Clear search',
   'characters.searchOpen': 'Search',
   'characters.shown': 'Showing {count} of {total} open characters',
-  'characters.noMatch': 'No open character matches “{query}”.',
+  'characters.noMatch': 'No open characters match.',
   'characters.foggedTitle': '{count} under fog',
   'characters.foggedHint':
     'Their names are hidden, so search does not find them. Move your bookmark forward to see them.',

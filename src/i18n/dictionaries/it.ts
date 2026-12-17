@@ -247,7 +247,7 @@ export const itDictionary: Dictionary = {
   'characters.searchClear': 'Cancella la ricerca',
   'characters.searchOpen': 'Cerca',
   'characters.shown': 'Risultati: {count} su {total} personaggi visibili',
-  'characters.noMatch': 'Nessun personaggio visibile corrisponde a “{query}”.',
+  'characters.noMatch': 'Nessun personaggio visibile corrisponde alla ricerca.',
   'characters.foggedTitle': '{count} nella nebbia',
   'characters.foggedHint':
     'I loro nomi sono nascosti, quindi la ricerca non li trova. Sposta avanti il segnalibro per vederli.',

@@ -1,4 +1,4 @@
-import { screen, within } from '@testing-library/react'
+import { screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { type ReactElement, useState } from 'react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
@@ -569,10 +569,12 @@ describe('CharacterGrid', () => {
 
     // A covered character's name finds nothing, exactly as a name nobody
     // has would: the open results are empty, the crests and the shelves fold
-    // away, and the page says so in the reader's words.
-    const none = await screen.findByText('No open character matches “robin”.')
+    // away, and the page says so without confirming the name.
+    const none = screen.getByText('No open characters match.')
 
     expect(none).toBeVisible()
+    expect(screen.getByText('Showing 0 of 2 open characters')).toBeVisible()
+    expect(screen.getByRole('button', { name: 'Clear search' })).toBeVisible()
     expect(screen.queryByRole('region')).not.toBeInTheDocument()
     // Folded, not unmounted, and the covered card is as it was.
     expect(screen.getByText('1 under fog')).not.toBeVisible()
@@ -586,7 +588,7 @@ describe('CharacterGrid', () => {
     await user.type(screen.getByRole('searchbox'), 'zzz')
 
     expect(screen.queryByRole('region')).not.toBeInTheDocument()
-    expect(screen.getByText('Clear search')).toBeVisible()
+    expect(screen.getByText('No open characters match.')).toBeVisible()
     // The shelves' covered characters, counted; no bookmark here, so: set one.
     expect(
       screen.getByText(
@@ -603,7 +605,9 @@ describe('CharacterGrid', () => {
 
     expect(fogBand()).toHaveTextContent('1 under fog')
     expect(shelf(/Arc under fog/u)).toBeVisible()
-    expect(screen.queryByText('Clear search')).not.toBeInTheDocument()
+    expect(
+      screen.queryByText('No open characters match.'),
+    ).not.toBeInTheDocument()
   })
 
   it('unfolds the crests and the shelves when the query is cleared', async () => {
@@ -612,13 +616,18 @@ describe('CharacterGrid', () => {
 
     const field = screen.getByRole('searchbox')
     await user.type(field, 'zzz')
-    await user.click(screen.getByText('Clear search'))
+    await user.click(screen.getByRole('button', { name: 'Clear search' }))
 
     expect(field).toHaveValue('')
     expect(field).toHaveFocus()
+    expect(
+      screen.getByText('Showing 2 of 2 open characters', { selector: 'p' }),
+    ).toBeVisible()
     expect(fogBand()).toBeVisible()
     expect(shelf(/East Blue Saga/u)).toBeVisible()
-    expect(screen.queryByText('Clear search')).not.toBeInTheDocument()
+    expect(
+      screen.queryByText('No open characters match.'),
+    ).not.toBeInTheDocument()
   })
 
   it('does not fold while the shelves are still on their way', async () => {
@@ -639,7 +648,9 @@ describe('CharacterGrid', () => {
     // The shelves hold every open character: until they land, nothing says
     // the query has no match.
     expect(fogBand()).toBeVisible()
-    expect(screen.queryByText('Clear search')).not.toBeInTheDocument()
+    expect(
+      screen.queryByText('No open characters match.'),
+    ).not.toBeInTheDocument()
   })
 
   it('folds once the shelves it was waiting for land', async () => {
@@ -669,12 +680,14 @@ describe('CharacterGrid', () => {
 
     await user.type(screen.getByRole('searchbox'), 'zzz')
 
-    expect(screen.queryByText('Clear search')).not.toBeInTheDocument()
+    expect(
+      screen.queryByText('No open characters match.'),
+    ).not.toBeInTheDocument()
 
     landing.dispatchEvent(new Event('land'))
-    await screen.findByText('Clear search')
+    await screen.findByText('No open characters match.')
 
-    expect(screen.getByText('Clear search')).toBeVisible()
+    expect(screen.getByText('No open characters match.')).toBeVisible()
     expect(screen.queryByRole('region')).not.toBeInTheDocument()
   })
 
@@ -684,13 +697,23 @@ describe('CharacterGrid', () => {
 
     await user.type(screen.getByRole('searchbox'), 'na')
 
-    // Not yet: the announcement waits 250ms after the last keystroke, so a
-    // screen reader hears one count and not one per letter.
-    expect(screen.getByText('Showing 2 of 2 open characters')).toBeVisible()
+    const words = 'Showing 1 of 2 open characters'
+    expect(screen.getByText(words)).toBeVisible()
+    const status = screen.getByRole('status')
+    expect(status).toHaveTextContent('Showing 2 of 2 open characters')
+    await waitFor(() => {
+      expect(status).toHaveTextContent(words)
+    })
+  })
 
-    const announced = await screen.findByText('Showing 1 of 2 open characters')
-
-    expect(announced).toBeVisible()
+  it('omits the fog explanation when every character is open', async () => {
+    const user = userEvent.setup()
+    book({ featuredCovered: [], shelves: [eastBlue] })
+    await user.type(screen.getByRole('searchbox'), 'zzz')
+    expect(screen.getByText('No open characters match.')).toBeVisible()
+    expect(
+      screen.queryByText(/Their names are hidden/u),
+    ).not.toBeInTheDocument()
   })
 
   it('clears the search from the button beside the field', async () => {

@@ -151,6 +151,19 @@ export const season3: ThronesSaga = {
             en: 'Commander of Queen Daenerys’s Unsullied',
           },
         },
+        // #1988: the books alone. With Hizdahr held, he sits on the council
+        // that rules Meereen for the queen in The Queen's Hand (site 342; A
+        // Wiki of Ice and Fire, Chapter 70 and Grey Worm). "No One" (58),
+        // which lists the chapter, only orders it.
+        {
+          episode: 58,
+          chapter: 342,
+          source: 'chapter',
+          value: {
+            it: 'Comandante degli Immacolati, nel consiglio che governa Meereen',
+            en: 'Commander of the Unsullied, on the council ruling Meereen',
+          },
+        },
       ],
       log: {
         it: 'Quando Daenerys libera gli Immacolati, loro scelgono i propri ufficiali, e lui è tra questi. Gli schiavisti davano agli Immacolati nomi da schiavi; Daenerys li lascia scegliere, e lui tiene il nome che aveva il giorno in cui lei lo ha liberato.',
@@ -273,12 +286,31 @@ export const season3: ThronesSaga = {
             en: 'Captain of the Second Sons, left to keep the peace in Meereen',
           },
         },
+        // #1988: the books alone. In Daenerys VIII of A Dance with Dragons
+        // (site 322) he is one of the seven hostages given to the Yunkai'i
+        // for the peace, as Jhogo is; he is still held in The Queen's Hand
+        // (342) (A Wiki of Ice and Fire, Chapter 50 and Daario Naharis).
+        // "Book of the Stranger" (54), which lists Chapter 50, only orders
+        // it and his status.
+        {
+          episode: 54,
+          chapter: 322,
+          source: 'chapter',
+          value: {
+            it: 'Capitano dei Corvi della Tempesta, ostaggio degli Yunkai’i',
+            en: 'Captain of the Stormcrows, a hostage of the Yunkai’i',
+          },
+        },
       ],
       log: {
         it: 'La sua compagnia è al soldo di Yunkai, contro Daenerys. Va al suo accampamento con gli altri capi della compagnia, poi li uccide e le porta le loro teste. Le giura fedeltà con la sua spada, e i suoi uomini con lui.',
         en: 'His company is paid by Yunkai to fight Daenerys. He comes to her camp with the company’s other leaders, then kills them and brings her their heads. He swears his sword to her, and his men with it.',
       },
-      status: [{ episode: 28, chapter: 186, value: 'alive' }],
+      status: [
+        { episode: 28, chapter: 186, value: 'alive' },
+        // #1988: the books alone, as his role step.
+        { episode: 54, chapter: 322, source: 'chapter', value: 'captured' },
+      ],
       // The show makes him an officer of the Second Sons; the books, a
       // captain of the Stormcrows (Game of Thrones Wiki, "Second Sons").
       affiliation: [
@@ -3476,6 +3508,31 @@ export const SEASON_3_PLACES: Record<
         value: {
           it: 'Gli uomini che Daenerys manda dentro attraverso le fogne le aprono la strada, e la città cade nelle sue mani.',
           en: 'The men Daenerys sends in through the sewers open the way for her, and the city falls to her.',
+        },
+      },
+      // Stage 6 (#1988), attacked in each medium its own way. Books: in The
+      // Queen's Hand (site 342) the besiegers' trebuchets fling corpses into
+      // the city (A Wiki of Ice and Fire, Chapter 70). "No One" (58) lists
+      // the chapter but is the show's own visit, and a visit takes an episode
+      // of its own, so 57 orders this one. Show: the masters' fleet bombards
+      // the city in "No One" (58; Game of Thrones Wiki, the episode), the
+      // pair of the drawing stage; 344 orders it.
+      {
+        episode: 57,
+        chapter: 342,
+        source: 'chapter',
+        value: {
+          it: 'Gli Yunkai’i accampati fuori dalle mura cominciano a lanciare cadaveri dentro la città con i trabocchi. Ser Barristan Selmy prepara con il consiglio un attacco contro di loro.',
+          en: 'The Yunkai’i camped outside the walls begin to fling corpses into the city with their trebuchets. Ser Barristan Selmy and the council are planning an attack on them.',
+        },
+      },
+      {
+        episode: 58,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Una flotta mandata da Astapor, Yunkai e Volantis bombarda la città con i trabocchi per riprendersi gli schiavi liberati. Durante l’attacco Daenerys Targaryen torna in groppa a Drogon.',
+          en: 'A fleet from Astapor, Yunkai and Volantis bombards the city with trebuchets to take back the freed slaves. During the attack Daenerys Targaryen comes back on Drogon.',
         },
       },
     ],
