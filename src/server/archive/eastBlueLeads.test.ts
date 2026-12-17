@@ -100,11 +100,23 @@ describe('the East Blue dossier facts checked in #2151', () => {
   it('tells Koby’s trip to headquarters at episode 68 and chapter 113', () => {
     const story = archive
       .datedOf(recordIn(archive, 'koby'), 'chronicle')
-      .find(({ value }) => value.title.en === 'Not dismissed after all')
+      .find(({ value }) => value.title.en === 'Taken under his wing')
 
     expect(story?.gate).toMatchObject({
       revealedAtEpisode: 68,
       revealedAtChapter: 113,
     })
+  })
+
+  it('tells Jango’s enlistment at chapter 172 (manga only) and 128/214', () => {
+    const gates = archive
+      .datedOf(recordIn(archive, 'jango'), 'chronicle')
+      .filter(({ gate }) => gate.revealedAtEpisode === 128)
+      .map(({ gate }) => gate)
+
+    expect(gates).toStrictEqual([
+      { revealedAtEpisode: 128, revealedAtChapter: 172, source: 'chapter' },
+      { revealedAtEpisode: 128, revealedAtChapter: 214 },
+    ])
   })
 })

@@ -1901,13 +1901,10 @@ export const eastBlueChronicles = {
       episode: 68,
       chapter: 113,
       value: {
-        title: {
-          it: 'Non congedati, dopotutto',
-          en: 'Not dismissed after all',
-        },
+        title: { it: 'Presi sotto la sua ala', en: 'Taken under his wing' },
         body: {
-          it: 'Ora mozzi al 153° Distaccamento di Villa di Conchiglia, Kobi e [[helmeppo|Hermeppo]] puliscono i corridoi dove comandava [[morgan|Morgan]], poi salgono sulla nave che deve consegnarlo al processo. Morgan ferisce il viceammiraglio venuto a prenderlo in custodia, prende Hermeppo in ostaggio e fugge su una piccola barca. Kobi non lascia che i marine sparino sul suo amico, e in mare aperto Hermeppo si ribella al padre. Tornati sulla nave della Marina, i due aspettano la punizione. Il viceammiraglio invece li porta con sé al Quartier Generale della Marina.',
-          en: 'Now chore boys at Shells Town’s 153rd Branch, Koby and [[helmeppo|Helmeppo]] scrub the halls where [[morgan|Morgan]] once ruled, then sail on the ship that is to hand him over for trial. Morgan slashes the vice admiral who comes to take him into custody, seizes Helmeppo as a hostage and escapes in a small boat. Koby will not let the Marines fire on his friend, and out at sea Helmeppo turns against his father. Back on the Marine ship, the two of them wait to be punished. Instead the vice admiral takes them with him to Marine Headquarters.',
+          it: 'Ora mozzi al 153° Distaccamento di Sheltz Town, Kobi e [[helmeppo|Hermeppo]] sbrigano le faccende nella base dove comandava [[morgan|Morgan]], poi salgono sulla nave che deve consegnarlo al processo. Morgan ferisce il viceammiraglio venuto a prenderlo in custodia, prende Hermeppo in ostaggio e fugge su una piccola barca. Kobi non lascia che i marine sparino sul suo amico, e in mare aperto Hermeppo si ribella al padre. Quando Hermeppo è di nuovo a bordo della nave della Marina, i due aspettano la punizione. Il viceammiraglio invece li porta con sé al Quartier Generale della Marina.',
+          en: 'Now chore boys at Shells Town’s 153rd Branch, Koby and [[helmeppo|Helmeppo]] do the chores in the base where [[morgan|Morgan]] once ruled, then sail on the ship that is to hand him over for trial. Morgan slashes the vice admiral who comes to take him into custody, seizes Helmeppo as a hostage and escapes in a small boat. Koby will not let the Marines fire on his friend, and out at sea Helmeppo turns against his father. Once Helmeppo is back aboard the Marine ship, the two of them wait to be punished. Instead the vice admiral takes them with him to Marine Headquarters.',
         },
       },
     },
@@ -3032,6 +3029,37 @@ export const eastBlueChronicles = {
         body: {
           it: 'Sul pendio a nord, Jango fa oscillare l’anello e convince i Pirati del Gatto Nero, ormai battuti, di essere più forti che mai; [[monkey-d-luffy|Rufy]], che guarda, cade sotto lo stesso incantesimo e si scaglia contro di loro. Più tardi [[kuro|Kuro]] manda Jango a uccidere [[kaya|Kaya]]. Lui la trova nel bosco, la costringe a firmare il testamento e sta per ucciderla quando arrivano [[usopp|Usop]] e [[roronoa-zoro|Zoro]]: Zoro toglie di mezzo i rami, e Usop lo stende con un colpo solo.',
           en: 'On the north slope, Jango swings his ring and convinces the beaten Black Cat Pirates that they are stronger than ever; [[monkey-d-luffy|Luffy]], watching, falls under the same spell and tears into them. Later [[kuro|Kuro]] sends Jango to kill [[kaya|Kaya]]. He finds her in the forest, forces her to sign the will and is about to kill her when [[usopp|Usopp]] and [[roronoa-zoro|Zoro]] arrive: Zoro clears the branches out of the way, and Usopp knocks him out with a single shot.',
+        },
+      },
+    },
+    // Manga only: the cover story of chapters 126–172, which no episode
+    // adapts (its episode only orders it). The captain is Hina, who opens at
+    // 128/217, so she is not named.
+    {
+      episode: 128,
+      chapter: 172,
+      source: 'chapter',
+      value: {
+        title: {
+          it: 'Dalla forca alla Marina',
+          en: 'From the gallows to the Marines',
+        },
+        body: {
+          it: 'Jango si risveglia dopo lo scontro e vede la nave dei Pirati del Gatto Nero allontanarsi senza di lui. Cacciato dal Villaggio di Shirop dai [[ninjin-piiman-and-tamanegi|Pirati di Usop]], raggiunge l’isola più alla moda dell’East Blue, dove i marine girano con il suo manifesto da ricercato. Travestito, si iscrive a una gara di ballo e in finale batte uno sconosciuto: è [[fullbody|Fullbody]], un marine. Quando dei pirati prendono in ostaggio una ragazza, Jango torna indietro a combattere al suo fianco, e Fullbody lo arresta. Al Quartier Generale lo condannano all’impiccagione, finché Fullbody non balla una supplica per il suo amico: Jango viene assolto e Fullbody degradato. Tutti e due perdono la testa per una capitana della Marina che passa di lì e si arruolano come reclute ai suoi ordini.',
+          en: 'Jango wakes after the fight to see the Black Cat Pirates’ ship sailing away without him. Chased out of Syrup Village by the [[ninjin-piiman-and-tamanegi|Usopp Pirates]], he sails to the trendiest island in the East Blue, where the Marines carry his wanted poster. In disguise he enters a dance contest and beats a stranger in the final: the stranger is [[fullbody|Fullbody]], a Marine. When pirates take a girl hostage, Jango comes back to fight them at his side, and Fullbody arrests him. Headquarters sentences him to hang, until Fullbody dances a plea for his friend: Jango is acquitted and Fullbody demoted. Both of them fall for a Marine captain walking past and join the Marines as recruits under her.',
+        },
+      },
+    },
+    // Both media tell this scene, at chapter 214 and episode 128; it is the
+    // anime's first sight of him as a Marine.
+    {
+      episode: 128,
+      chapter: 214,
+      value: {
+        title: { it: 'In divisa ad Alabasta', en: 'In uniform in Alabasta' },
+        body: {
+          it: 'Ad Alabasta Jango ricompare in divisa da marine accanto a [[fullbody|Fullbody]]. I due hanno appena catturato una nave pirata e ballano sul ponte per festeggiare.',
+          en: 'In Alabasta, Jango turns up in a Marine uniform beside [[fullbody|Fullbody]]. The two of them have just taken a pirate ship, and they dance on its deck to celebrate.',
         },
       },
     },
