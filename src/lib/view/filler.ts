@@ -45,7 +45,7 @@ export type FillerSlot =
 
 /**
  * A run of rows. A whole filler arc is a run with its name; anything else is
- * a run with no name at all. Saga names are always shown.
+ * a run with no name at all. Filler arc names are always shown.
  */
 export interface FillerRun {
   name: string | undefined
@@ -53,7 +53,7 @@ export interface FillerRun {
 }
 
 /**
- * The rows that fall inside one canon arc, and the arc's name. `current`
+ * The rows that fall inside one canon arc, and its name (empty under fog). `current`
  * marks the arc the reader is in, the one the page opens.
  */
 export interface FillerGroup extends Gated {
@@ -68,7 +68,7 @@ export interface SkipRange {
   last: number
 }
 
-/** The runs to skip inside one canon arc, and the arc's name. */
+/** The runs to skip inside one canon arc, and its name (empty under fog). */
 export interface SkipGroup extends Gated {
   name: string
   ranges: SkipRange[]

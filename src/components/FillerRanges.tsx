@@ -33,7 +33,7 @@ export interface FillerRangesProps {
  * saga's name pinned to the top of the screen while its runs scroll under
  * it. Each run links down to its first row in the catalogue, opening the
  * saga there if it is closed. Numbers only, so they are on the page at every
- * bookmark, and so are the saga names.
+ * bookmark. The saga name waits until the reader reaches it.
  */
 export function FillerRanges({
   groups,
@@ -54,7 +54,7 @@ export function FillerRanges({
               id={`skip-${String(first)}`}
               {...stylex.props(stickyStyles.bar, styles.saga)}
             >
-              {group.name}
+              {group.name === '' ? t('characters.sectionFogged') : group.name}
             </h3>
             <ol {...stylex.props(styles.ranges)}>
               {group.ranges.map((range) => {

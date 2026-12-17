@@ -250,7 +250,7 @@ export function OnboardingControls({
   )
 }
 
-/** Anime episodes or manga chapters, keeping the dial at the same moment. */
+/** Switch between episodes and chapters. */
 function UnitSwitch({
   chapterAt,
   onPoint,
@@ -272,7 +272,7 @@ function UnitSwitch({
             aria-pressed={point.mode === mode}
             onClick={() => {
               if (point.mode !== mode) {
-                onPoint(switchUnit(point, chapterAt))
+                onPoint(switchUnit(point, chapterAt, series))
               }
             }}
             sx={[styles.clearsDial, point.mode === mode && styles.unitOn]}

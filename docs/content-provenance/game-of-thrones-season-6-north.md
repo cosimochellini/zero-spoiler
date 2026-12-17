@@ -125,14 +125,25 @@ Steps in the module that first filed each, as episode / site chapter.
   - Stannis Baratheon (`season-2.ts`): role "snowbound short of Winterfell" at
     54 / 334.
 
-Left to the check child (#1985), which owns the group's pins already filed in
-seasons 1–5 and the held-back notes of its section: Sansa's show status after
-the leap (captured since 47), Ramsay's books wedding step (309), Walda's books
-pregnancy (323), the Smalljon's show gate (53), Robett Glover's and Wyman
-Manderly's show gates (57, 60), and the first visits and falls of White Harbor,
-the Dreadfort, Barrowton, Bear Island, Moat Cailin and Winterfell. Jon's "King
-in the North" role at 60 and his House Stark affiliation at 53 are the Wall's
-(#1947).
+The check child (#1985), which owns the group's pins already filed in seasons
+1–5, filed these, as episode / site chapter:
+
+- **Show only**, ordered at 344: Sansa's status `alive` at 51; Walda "killed
+  with her newborn son" at 52; at 59 the Smalljon "fallen fighting for the
+  Boltons" and Wolkan's service ended with the Boltons' defeat (role and
+  affiliation); Robett Glover "sworn to Jon Snow, King in the North" at 60.
+- **Books only**: both Walders "Squire to Ramsay Bolton" at 53 / 284, Ramsay
+  "husband of Jeyne Poole, passed off as Arya Stark" at 60 / 309, Walda
+  "expecting a child" at 51 / 323.
+- **Places**: visits in the books to White Harbor (53 / 287), Moat Cailin (53
+  / 292) and Barrowton (55 / 304), in the show to Bear Island (57) and
+  Winterfell (59). The Dreadfort's (30 / 284) was filed already.
+- **Show gates checked and kept**: the Smalljon (53), Robett Glover (57), Lord
+  Wyman (60). A record opens on one role for both media, so what the show tells
+  at the gate itself is left to their show stories.
+
+Jon's "King in the North" role at 60 and his House Stark affiliation at 53 are
+the Wall's (#1947).
 
 Checked, not stepped: Roose's show death (52) and Ramsay's, Rickon's and Osha's
 (59, 59, 54) are filed already; Davos I (281) changes no field of Davos's; Lord

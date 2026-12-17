@@ -192,7 +192,8 @@
       "Stage 5 (#1846), split by medium. Show only: \"Brought to Winterfell to marry Ramsay Bolton\" at 43, ordered at 292 (Reek II, which the episode page lists); \"Ramsay Bolton’s wife\" at 46, ordered at 309 (The Prince of Winterfell); \"Leapt from the walls of Winterfell with Theon Greyjoy\" at 50, ordered at 323 (Theon I). The books’ Boltons wed another girl, in A Dance with Dragons: those thresholds are kept and their stories wait (#852). Books only: \"Hidden in the Vale as Alayne Stone, meant by Petyr Baelish for Harrold Hardyng\" at 267 (Alayne II, Chapter 41: the marriage contract, her approval to win first), ordered at 41, the first episode that lists the chapter. Not stepped (owner check): a show status for the room she is locked in from 47 and for the jump at 50, whose outcome is the next season’s. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire’s cached chapter synopses and character pages and the Ice and Fire Wiki, show facts from the Game of Thrones Wiki.",
       "Drawing (#1854): no stage-5 stage. Her show steps (Winterfell, 43; Ramsay’s wife, 46; the leap from the walls, 50) touch nothing of her embroidery hoop, and nothing of what is done to her is drawn; the leap ends unresolved, with no status step. Her books’ Alayne chapters of A Feast for Crows (249, 267) dye her hair, which never touches the hoop; #1757’s owner check (a disguise stage at 38 / 249) stands.",
       "Chronicles (#1870): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the A Dance with Dragons chapters that order them (292, 309, 318, 323) only order them (#852); the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (Sansa I, Alayne I and II); the chapters’ own text was not read.",
-      "Stage 6 (#1949), show only: roles \"Fled from Winterfell, under Brienne of Tarth’s protection\" at 51 (\"The Red Woman\": Brienne saves her and Theon from the Bolton hunters and Sansa accepts her service), \"With Jon Snow, set on taking back Winterfell\" at 54 (\"Book of the Stranger\") and \"Back at Winterfell after the Boltons’ defeat\" at 59 (\"Battle of the Bastards\"). The books keep her in the Vale; chapter 344 orders them. Her show status after the leap (captured since 47) is the check child's (#1985), as the stage-6 waiting-pins inventory's held-back notes say. Episodes not viewed."
+      "Stage 6 (#1949), show only: roles \"Fled from Winterfell, under Brienne of Tarth’s protection\" at 51 (\"The Red Woman\": Brienne saves her and Theon from the Bolton hunters and Sansa accepts her service), \"With Jon Snow, set on taking back Winterfell\" at 54 (\"Book of the Stranger\") and \"Back at Winterfell after the Boltons’ defeat\" at 59 (\"Battle of the Bastards\"). The books keep her in the Vale; chapter 344 orders them. Her show status after the leap (captured since 47) is the check child's (#1985), as the stage-6 waiting-pins inventory's held-back notes say. Episodes not viewed.",
+      "Stage 6 (#1985), show only: status `alive` at 51, ordered by 344 (\"The Red Woman\": Brienne kills the Bolton hunters), the pair of her role there; it closes the captivity filed at 47. Episode not viewed."
     ]
   },
   "arya-stark": {
@@ -2526,7 +2527,8 @@
       "https://gameofthrones.fandom.com/wiki/The_Old_Gods_and_the_New",
       "https://iceandfire.fandom.com/wiki/Bran_I_-_A_Game_of_Thrones",
       "https://gameofthrones.fandom.com/wiki/House_Stark",
-      "https://iceandfire.fandom.com/wiki/Catelyn_I_-_A_Game_of_Thrones"
+      "https://iceandfire.fandom.com/wiki/Catelyn_I_-_A_Game_of_Thrones",
+      "https://gameofthrones.fandom.com/wiki/Battle_of_the_Bastards_(episode)"
     ],
     "unverified": [
       "Cersei and Jaime are first seen in the show in King's Landing (ep 1, at Jon Arryn's body) but are named at Winterfell, where both records open; filed here.",
@@ -2537,7 +2539,8 @@
       "Book gate set at Bran I (site 2), not Catelyn I (site 3): the characters who open there are named as of Winterfell, and the chapter rides out from it; the first scene inside the walls is Catelyn I.",
       "Stages (#1236): the show's stages are dated from Fandom refs (sacked GOT210, rebuilt GOT503, damaged in the battle with the dead GOT803, the show's alone, ordered by chapter 344); episodes not viewed.",
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
-      "First drawing (#1893): the direwolf banner on the keep at episode 1 is drawn from the wikis' sigil lines (Jon in \"Winter Is Coming\", Bran I) and the Game of Thrones Wiki's Winterfell tapestry images (\"Winterfell\", \"House Stark\"), not from viewing the episode. Bran I names no godswood or heart tree (Ice and Fire Wiki), so the heart tree moved to the rebuilt stage (ep 43, ch 309)."
+      "First drawing (#1893): the direwolf banner on the keep at episode 1 is drawn from the wikis' sigil lines (Jon in \"Winter Is Coming\", Bran I) and the Game of Thrones Wiki's Winterfell tapestry images (\"Winterfell\", \"House Stark\"), not from viewing the episode. Bran I names no godswood or heart tree (Ice and Fire Wiki), so the heart tree moved to the rebuilt stage (ep 43, ch 309).",
+      "Visit (#1985), show only: taken back from the Boltons at 59, ordered by 344. Episode not viewed."
     ]
   },
   "pentos": {
@@ -2847,12 +2850,14 @@
       "https://gameofthrones.fandom.com/wiki/Moat_Cailin",
       "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Moat_Cailin",
-      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose"
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_20"
     ],
     "unverified": [
       "Season 1 sets the matching scene (ep 8, Catelyn meets Robb's army) \"in the Neck\" without naming Moat Cailin, so the show gate is season 4.",
       "Name first said in episode 15, no nameSaidAt filed (no text needs it): first named in \"The Ghost of Harrenhal\" (season 2 episode 5, Fandom ref GOT205).",
-      "Naming (#1741): Roose tells Ramsay to \"ride for Moat Cailin\" in \"The Lion and the Rose\" (episode 32, quoted); the name was said earlier, in episode 15, so the place opens at its first visit, episode 38."
+      "Naming (#1741): Roose tells Ramsay to \"ride for Moat Cailin\" in \"The Lion and the Rose\" (episode 32, quoted); the name was said earlier, in episode 15, so the place opens at its first visit, episode 38.",
+      "Visit (#1985), books only: the ironborn surrender in Reek II (292, Chapter 20); 53, at the same point of the stage, orders it. The show tells it at 38, the place's own show gate, where no later visit can sit. Rests on A Wiki of Ice and Fire's cached chapter synopsis; the chapter's own text was not read."
     ]
   },
   "bear-island": {
@@ -2860,11 +2865,13 @@
       "https://gameofthrones.fandom.com/wiki/Bear_Island",
       "https://gameofthrones.fandom.com/wiki/Winter_Is_Coming",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_12",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Isola_dell'Orso"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Isola_dell'Orso",
+      "https://gameofthrones.fandom.com/wiki/The_Broken_Man"
     ],
     "unverified": [
       "Show gate: Jorah's line in episode 1 is taken from a fan transcript matched to the Fandom ref GOT101; the episode was not viewed.",
-      "Book gate: Eddard II, where Ned recalls riding to Bear Island; checked against the text, not against the wiki's footnotes alone. No earlier chapter names it (Daenerys II, a lead, does not)."
+      "Book gate: Eddard II, where Ned recalls riding to Bear Island; checked against the text, not against the wiki's footnotes alone. No earlier chapter names it (Daenerys II, a lead, does not).",
+      "Visit (#1985), show only: Jon, Sansa and Davos before Lyanna Mormont at 57, ordered by 344. Episode not viewed."
     ]
   },
   "eastwatch": {
@@ -2901,10 +2908,12 @@
       "https://gameofthrones.fandom.com/wiki/White_Harbor",
       "https://gameofthrones.fandom.com/wiki/A_Golden_Crown",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_14",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Porto_Bianco"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Porto_Bianco",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_15"
     ],
     "unverified": [
-      "Show gate: Ros's line in episode 6, from a fan transcript matched to the Fandom ref GOT106."
+      "Show gate: Ros's line in episode 6, from a fan transcript matched to the Fandom ref GOT106.",
+      "Visit (#1985), books only: Davos II (287, Chapter 15); 53, at the same point of the stage, orders it. Rests on A Wiki of Ice and Fire's cached chapter synopsis; the chapter's own text was not read."
     ]
   },
   "the-neck": {
@@ -3366,13 +3375,15 @@
       "https://gameofthrones.fandom.com/it/wiki/Jon_Umber_(il_Piccolo)",
       "https://gameofthrones.fandom.com/wiki/Battle_of_the_Bastards",
       "https://iceandfire.fandom.com/wiki/Red_Wedding",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
+      "https://gameofthrones.fandom.com/wiki/Oathbreaker"
     ],
     "unverified": [
       "factsAtGate: the two media share almost nothing at the gate (book: Robb's guard in 298 AC; show: lord of Last Hearth in S6). Keep facts minimal.",
       "Italian Fandom calls him \"Jon Umber il Piccolo\"; it.wikipedia's cast list \"Smalljon Umber\".",
       "Death (#1288): Tormund kills him in Battle of the Bastards (episode 59, Fandom DeathEp), and the Boltons' men at the Red Wedding in Catelyn VII, A Storm of Swords 51 (site 195, Bookref on the Game of Thrones Wiki's Red Wedding page). Chapter not read on A Wiki of Ice and Fire; episode not viewed. To check: https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51.",
-      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Stage 6 (#1985): show gate 53 checked, \"Oathbreaker\", his first scene; Ramsay calls him by his title and surname (the episode page's quotes), and no quote read says \"Smalljon\" (owner check). His role becomes a timeline: show only, \"Lord of Last Hearth, fallen fighting for the Boltons\" at 59, with his death. His pact with Ramsay (53) sits at his gate, where the one opening role serves both media, so it waits for his show story. Neither the episodes nor the chapters were read or viewed."
     ]
   },
   "rickard-karstark": {
@@ -3481,11 +3492,14 @@
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://gameofthrones.fandom.com/it/wiki/Robett_Glover",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_29",
-      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter"
+      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter",
+      "https://gameofthrones.fandom.com/wiki/The_Broken_Man",
+      "https://gameofthrones.fandom.com/wiki/Deepwood_Motte"
     ],
     "unverified": [
       "factsAtGate: the two media share little at the gate.",
-      "Stage 6 (#1949), books only: role \"Member of House Glover, in Lord Wyman Manderly’s secret counsels at White Harbor\" at 301 (Davos IV, Chapter 29: he takes Davos from the Wolf's Den to Lord Wyman in secret and tells him of the Boltons' crimes). \"The Winds of Winter\" (60), the first episode to list the chapter, orders it. His show steps (refusing Jon at 57, hailing him at 60) are not filed: his record's show gate at 57 is the check child's pin (#1985)."
+      "Stage 6 (#1949), books only: role \"Member of House Glover, in Lord Wyman Manderly’s secret counsels at White Harbor\" at 301 (Davos IV, Chapter 29: he takes Davos from the Wolf's Den to Lord Wyman in secret and tells him of the Boltons' crimes). \"The Winds of Winter\" (60), the first episode to list the chapter, orders it. His show steps (refusing Jon at 57, hailing him at 60) are not filed: his record's show gate at 57 is the check child's pin (#1985).",
+      "Stage 6 (#1985): show gate 57 checked, \"The Broken Man\", his first scene, at Deepwood Motte; no quote read has his name said (owner check). Show only, role \"Master of Deepwood Motte, sworn to Jon Snow, King in the North\" at 60 (\"The Winds of Winter\"), ordered by 344. His refusal at 57 sits at his gate, where the one opening role serves both media, so it waits for his show story. Neither the episodes nor the chapters were read or viewed."
     ]
   },
   "maege-mormont": {
@@ -6109,7 +6123,8 @@
       "https://gameofthrones.fandom.com/wiki/Hardhome_(episode)",
       "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_(episode)",
       "https://gameofthrones.fandom.com/wiki/Home",
-      "https://gameofthrones.fandom.com/wiki/Battle_of_the_Bastards_(episode)"
+      "https://gameofthrones.fandom.com/wiki/Battle_of_the_Bastards_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_37"
     ],
     "unverified": [
       "Book gate 140 (Theon VI): the Dreadfort leader takes off his helm and tells Theon his name is Ramsay Snow. Owner check: from Bran V (109) he is at Winterfell as the captive Reek, under that name; Bran II (90) and Bran IV (102) name him only in talk of his crimes. Neither the episodes nor the books were viewed; book chapters are from A Wiki of Ice and Fire's chapter summaries and character lists, read through Firecrawl, which do not say whether a name is said in speech or narration.",
@@ -6126,7 +6141,8 @@
       "Chronicles (#1777): the show stories of episodes 32, 36 and 38 rest on the Game of Thrones Wiki’s Ramsay Bolton, Theon Greyjoy, Roose Bolton and Yara Greyjoy pages and the three episode synopses, ordered at Reek I and II (sites 284 and 292), past the stage (#852); the episodes were not viewed. The book story rests on A Wiki of Ice and Fire’s cached synopsis of A Storm of Swords chapter 72 (Jaime IX, site 216), at episode 38 as his legitimisation step is (#1788); the chapter’s own text was not read.",
       "Stage 5 (#1846), show only: \"Ramsay Bolton, Sansa Stark’s husband\" at 46, ordered at 309 (The Prince of Winterfell, the wedding the episode page lists). The books’ bride is another girl; that step waits for stage 6. Not stepped: his raid on Stannis’s camp (49) and the battle (50), which change no field.",
       "Chronicles (#1870): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the A Dance with Dragons chapters that order them (304, 309, 318, 323, 334) only order them (#852).",
-      "Stage 6 (#1949), show only: role \"Lord Bolton, master of Winterfell\" at 52 (\"Home\": he stabs Roose once Walda has borne a son, tells Walda he is Lord Bolton now and has her and the baby killed), and \"Lord Bolton, defeated at Winterfell\" at 59, with his death (\"Battle of the Bastards\"). No chapter tells either; chapter 344 orders them. The books' own wedding step (309) is the check child's (#1985). Episode not viewed."
+      "Stage 6 (#1949), show only: role \"Lord Bolton, master of Winterfell\" at 52 (\"Home\": he stabs Roose once Walda has borne a son, tells Walda he is Lord Bolton now and has her and the baby killed), and \"Lord Bolton, defeated at Winterfell\" at 59, with his death (\"Battle of the Bastards\"). No chapter tells either; chapter 344 orders them. The books' own wedding step (309) is the check child's (#1985). Episode not viewed.",
+      "Stage 6 (#1985), books only: role \"Ramsay Bolton, husband of Jeyne Poole, passed off as Arya Stark\" at 309 (The Prince of Winterfell, Chapter 37). \"The Winds of Winter\" (60), the first season-6 episode to list the chapter, orders it, as Jeyne's step. Neither the episodes nor the chapters were read or viewed."
     ]
   },
   "big-walder-frey": {
@@ -6136,14 +6152,17 @@
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_21",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_35",
       "https://iceandfire.fandom.com/wiki/Template:A_Clash_of_Kings",
-      "https://awoiaf.westeros.org/index.php/Big_Walder_Frey"
+      "https://awoiaf.westeros.org/index.php/Big_Walder_Frey",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_12",
+      "https://awoiaf.westeros.org/index.php/Walder_Frey_(son_of_Merrett)"
     ],
     "unverified": [
       "Book gate 90 (Bran II): A Wiki of Ice and Fire lists him as appearing; Bran I (78) only mentions the Walders' coming. Neither the episodes nor the books were viewed; book chapters are from A Wiki of Ice and Fire's chapter summaries and character lists, read through Firecrawl, which do not say whether a name is said in speech or narration.",
       "Show: the show has no Frey wards at Winterfell, so the record is the books' alone; episode 13 only orders it.",
       "Italian: Big Walder Frey kept until the Mondadori form is checked.",
       "Drawing (#1473): a closed helm with a castle crest, \"Walder's crest is shaped like a castle\", Bran II (chapter 90, A Wiki of Ice and Fire). Neither the episodes nor the books were viewed; drawn by eye from the wikis.",
-      "Chronicle (#1487): the 90 story recaps facts Bran I (site 78) tells: the names, the fifty-two days and the half foot."
+      "Chronicle (#1487): the 90 story recaps facts Bran I (site 78) tells: the names, the fifty-two days and the half foot.",
+      "Stage 6 (#1985), books only: role \"Squire to Ramsay Bolton\" at 284 (Reek I: A Wiki of Ice and Fire, Walder Frey (son of Merrett), citing Chapter 12); \"Oathbreaker\" (53), the first season-6 episode to list the chapter, orders it. Neither the episodes nor the chapters were read or viewed."
     ]
   },
   "little-walder-frey": {
@@ -6154,7 +6173,9 @@
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_35",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_50",
       "https://iceandfire.fandom.com/wiki/Template:A_Clash_of_Kings",
-      "https://awoiaf.westeros.org/index.php/Little_Walder_Frey"
+      "https://awoiaf.westeros.org/index.php/Little_Walder_Frey",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_12",
+      "https://awoiaf.westeros.org/index.php/Walder_Frey_(son_of_Merrett)"
     ],
     "unverified": [
       "Book gate 90 (Bran II): A Wiki of Ice and Fire lists him as appearing; Bran I (78) only mentions the Walders' coming. Neither the episodes nor the books were viewed; book chapters are from A Wiki of Ice and Fire's chapter summaries and character lists, read through Firecrawl, which do not say whether a name is said in speech or narration.",
@@ -6162,7 +6183,8 @@
       "Italian: Little Walder Frey kept until the Mondadori form is checked.",
       "Drawing (#1473): a closed helm with a crest of silk streamers, Bran II (chapter 90, A Wiki of Ice and Fire). Neither the episodes nor the books were viewed; drawn by eye from the wikis.",
       "Death stage (#1473): his frozen body is found in a snowbank, A Dance with Dragons, Theon I (chapter 51, site 323); episode 50 orders it, where the show's Winterfell reaches the same days (an owner check).",
-      "Chronicle (#1487): at 109, whether he asks if he himself might be lord; the Bran V summary is ambiguous about who says it."
+      "Chronicle (#1487): at 109, whether he asks if he himself might be lord; the Bran V summary is ambiguous about who says it.",
+      "Stage 6 (#1985), books only: role \"Squire to Ramsay Bolton\" at 284 (Reek I: A Wiki of Ice and Fire, Walder Frey (son of Merrett), citing Chapter 12); \"Oathbreaker\" (53), the first season-6 episode to list the chapter, orders it. Neither the episodes nor the chapters were read or viewed."
     ]
   },
   "wyman-manderly": {
@@ -6184,7 +6206,8 @@
       "nameSaidAt 29: Wendel Manderly's season-1 story, books only, names his father; the books name him from Catelyn's landing (chapter 56), which that story orders at episode 29.",
       "Italian: Wyman Manderly (Italian Wikipedia's characters list).",
       "Drawing (#1473): the litter he is carried in, Bran II (chapter 90): \"so fat he can no longer ride a horse\" (A Wiki of Ice and Fire). The show's Wyman (episode 60) has no object of his own. Neither the episodes nor the books were viewed; drawn by eye from the wikis.",
-      "Stage 6 (#1949), books only: his role becomes a timeline. \"Lord of White Harbor, pledged to King Tommen\" at 291 (Davos III, Chapter 19: he has made his peace with the Iron Throne, betrothed his granddaughters to Freys and sends Stannis's envoy to the Wolf's Den) and \"Lord of White Harbor, secretly working against the Freys and the Boltons\" at 301 (Davos IV, Chapter 29: he tells Davos the court was a show for the Freys while Wylis is a Lannister hostage). \"The Winds of Winter\" (60), his show gate, lists both chapters and orders them. His wound at Hosteen Frey's hands (Theon I, 323) changes no field."
+      "Stage 6 (#1949), books only: his role becomes a timeline. \"Lord of White Harbor, pledged to King Tommen\" at 291 (Davos III, Chapter 19: he has made his peace with the Iron Throne, betrothed his granddaughters to Freys and sends Stannis's envoy to the Wolf's Den) and \"Lord of White Harbor, secretly working against the Freys and the Boltons\" at 301 (Davos IV, Chapter 29: he tells Davos the court was a show for the Freys while Wylis is a Lannister hostage). \"The Winds of Winter\" (60), his show gate, lists both chapters and orders them. His wound at Hosteen Frey's hands (Theon I, 323) changes no field.",
+      "Stage 6 (#1985): show gate 60 checked, his one episode. That he kneels to Jon there is not a step: it sits at his gate, where the one opening role serves both media."
     ]
   },
   "donella-hornwood": {
@@ -7110,13 +7133,15 @@
       "https://gameofthrones.fandom.com/wiki/The_Old_Gods_and_the_New",
       "https://awoiaf.westeros.org/index.php/Dreadfort",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Forte_Terrore",
-      "https://gameofthrones.fandom.com/wiki/Mhysa"
+      "https://gameofthrones.fandom.com/wiki/Mhysa",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_12"
     ],
     "unverified": [
       "Show gate 16: \"The Old Gods and the New\"'s Appearances page lists it among the places mentioned; the line is not quoted. Neither the episodes nor the books were viewed.",
       "Book gate 90 (Bran II): Lady Hornwood learns that men are massing at the Dreadfort. AWOIAF footnotes cite claims, not first namings; the book gate is the earliest A Clash of Kings chapter they cite, not checked against the text.",
       "nameSaidAt 14: a books-only story of Roose Bolton (chapter 54) names it; the book names it in that chapter (Bran VI; A Wiki of Ice and Fire's Dreadfort page cites A Game of Thrones, Chapter 53).",
-      "Visit 30 / 284 (#1630): \"Mhysa\" names the Dreadfort as the castle Theon is held in (Yara's speech) and Ramsay names him Reek; the books tell the same in Reek I (A Dance with Dragons, site 284), the episode page's In the books list. The show's earlier captivity scenes (22-27) never name the place. Not viewed."
+      "Visit 30 / 284 (#1630): \"Mhysa\" names the Dreadfort as the castle Theon is held in (Yara's speech) and Ramsay names him Reek; the books tell the same in Reek I (A Dance with Dragons, site 284), the episode page's In the books list. The show's earlier captivity scenes (22-27) never name the place. Not viewed.",
+      "Visit 30 / 284 checked (#1985): Reek I (Chapter 12) is the books' first scene at the castle."
     ]
   },
   "seagard": {
@@ -8755,14 +8780,16 @@
       "https://gameofthrones.fandom.com/wiki/The_Children",
       "https://gameofthrones.fandom.com/wiki/The_Children/Appearances",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_55",
-      "https://gameofthrones.fandom.com/it/wiki/Citt%C3%A0_delle_Tombe"
+      "https://gameofthrones.fandom.com/it/wiki/Citt%C3%A0_delle_Tombe",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_32"
     ],
     "unverified": [
       "Show gate 40 (#1743): Maester Aemon's eulogy names White Harbor and Barrowton (\"The Children\", quoted on the episode page). The show first named it in \"The Ghost of Harrenhal\" (episode 15, GOT205). Neither the episodes nor the books were viewed.",
       "Book gate 199 (Jon VII): A Wiki of Ice and Fire's chapter page lists it among the places mentioned; the line is not read (owner check).",
       "Italian \"Città delle Tombe\", the Italian Game of Thrones Wiki's page; the dub form is unconfirmed.",
       "Drawing: a timber hall on a great barrow with houses at its foot, from the Italian Game of Thrones Wiki's description (the town built around the hill of Barrow Hall); never shown on screen. Drawn by eye.",
-      "Drawing (#1779, owner ruling): the three small arcs centred on the barrow under the hall read as closed eyes at 56 px, so they become grass tufts on its left flank and a stone at its foot, off the centre line. Drawn by eye."
+      "Drawing (#1779, owner ruling): the three small arcs centred on the barrow under the hall read as closed eyes at 56 px, so they become grass tufts on its left flank and a stone at its foot, off the centre line. Drawn by eye.",
+      "Visit (#1985), books only: Reek III (304, Chapter 32); 55, at the same point of the stage, orders it. Rests on A Wiki of Ice and Fire's cached chapter synopsis; the chapter's own text was not read."
     ]
   },
   "saltpans": {
@@ -9211,7 +9238,8 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_37",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
-      "https://gameofthrones.fandom.com/wiki/Home"
+      "https://gameofthrones.fandom.com/wiki/Home",
+      "https://awoiaf.westeros.org/index.php/Walda_Frey_(daughter_of_Merrett)"
     ],
     "unverified": [
       "Show gate 45 (#1846): \"Kill the Boy\", Roose at dinner, \"Walda and I have some good news as well\" (the episode page’s quotes). She is on screen from \"The Lion and the Rose\" (32) and greets Sansa in \"High Sparrow\" (43), named there in the synopses only. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire’s cached chapter synopses and character pages and the Ice and Fire Wiki, show facts from the Game of Thrones Wiki.",
@@ -9220,7 +9248,8 @@
       "nameSaidAt 20: Roose’s relationship notes and his book chronicle at 181 say \"Walda Frey\" before the record opens. Italian: Italian Wikipedia’s section \"Walda Frey\".",
       "Drawing (#1854): a merchant’s balance, the pan heaped with silver coins sunk low and the empty pan raised, for the dowry both media tell before her gates: Lord Walder offered Roose her weight in silver (“The Rains of Castamere”, episode 29, Roose to Catelyn: “promised me the girl’s weight in silver as a dowry”, Game of Thrones Wiki, Walda Bolton, quoted; Catelyn VII, A Storm of Swords Chapter 51, site 195, Walda to Ser Wendel: “offered Roose his bride’s weight in silver as a dowry”, Ice and Fire Wiki, Walda Frey (daughter of Merrett), quoted). Not drawn: her show pregnancy (45), the books’ only in A Dance with Dragons (Theon I, 323); the books’ tarts and pink lace (Reek III, 304, and Catelyn VII), each one medium’s; anything of her looks. Owner checks: the balance itself is a composition (neither medium shows a weighing), and its post, base, pans, the beam’s tilt and the heap of six coins are drawn by eye. The silver is uncoloured (one tint per record; pink as filed). Grade B+. Neither the episodes nor the books were viewed; no frame was checked.",
       "Chronicles (#1870): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the A Dance with Dragons chapters that order them (309) only order them (#852).",
-      "Stage 6 (#1949), show only: status deceased at 52 (\"Home\": once Ramsay has killed Roose, he sends for her and her newborn son and has his dogs kill them). The books leave her alive; chapter 344 orders it. This files the death the note above left past the stage. Her books-side pregnancy (323) is the check child's (#1985)."
+      "Stage 6 (#1949), show only: status deceased at 52 (\"Home\": once Ramsay has killed Roose, he sends for her and her newborn son and has his dogs kill them). The books leave her alive; chapter 344 orders it. This files the death the note above left past the stage. Her books-side pregnancy (323) is the check child's (#1985).",
+      "Stage 6 (#1985): her role becomes a timeline. Books only, \"Roose Bolton’s wife, expecting a child\" at 323 (Theon I: A Wiki of Ice and Fire, Walda Frey (daughter of Merrett), citing Chapter 51), ordered at 51. Show only, \"Roose Bolton’s wife, killed with her newborn son\" at 52, with her status. Her show pregnancy (45) is told by her chronicle alone: a record opens on one role for both media. Neither the episodes nor the chapters were read or viewed."
     ]
   },
   "lothor-brune": {
@@ -10035,13 +10064,15 @@
       "https://gameofthrones.fandom.com/wiki/Wolkan",
       "https://gameofthrones.fandom.com/wiki/The_Red_Woman",
       "https://gameofthrones.fandom.com/wiki/Home",
-      "https://gameofthrones.fandom.com/wiki/Kill_the_Boy"
+      "https://gameofthrones.fandom.com/wiki/Kill_the_Boy",
+      "https://gameofthrones.fandom.com/wiki/Battle_of_the_Bastards_(episode)"
     ],
     "unverified": [
       "Show gate 51 (#1949): \"The Red Woman\", where he is first seen, asking Ramsay whether to bury Myranda's body or burn it (Game of Thrones Wiki, Wolkan). His name is said before that, in \"Kill the Boy\" (45), Roose at dinner: \"Maester Wolkan says it looks like a boy\" (the episode page's quotes); the gate is his first sight after it. No text dated before 51 says his name, so no nameSaidAt is filed. \"Home\" (52) has Ramsay say it again. Neither the episodes nor the books were viewed.",
       "Show only: the books have no Wolkan, so chapter 344 only orders the record and its steps.",
       "Italian: the name is kept; Italian Wikipedia has no section for him.",
-      "Drawing: the placeholder bust (PERSON) until #1950 draws him."
+      "Drawing: the placeholder bust (PERSON) until #1950 draws him.",
+      "Stage 6 (#1985), show only: role \"Maester in House Bolton’s service until its defeat\" and affiliation \"Formerly of House Bolton\" at 59 (\"Battle of the Bastards\"), ordered by 344. He has no scene in 53–60 (Game of Thrones Wiki, Wolkan): the steps follow from the Boltons' defeat, not from a scene of his (owner check). His service to House Stark is season 7's and is not told."
     ]
   },
   "harald-karstark": {

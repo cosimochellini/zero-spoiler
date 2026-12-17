@@ -16612,6 +16612,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720429",
       "contentSha256": "79170d1a3001bfe8961178a79f0c55d4fd2a7f0437e9ecc988ecf7a6c28d63f0"
     },
+    "got-en-Bear_Island-749139.json": {
+      "locale": "en",
+      "title": "Bear Island",
+      "revision": 749139,
+      "revisionDate": "2026-10-23T19:12:03Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Bear_Island",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749139",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749139",
+      "contentSha256": "1caaa32c519da9310935d405230102ae0c0c62d6e47dd806ef11a1ed752e8847"
+    },
     "got-en-Belicho_Paenymion-728349.json": {
       "locale": "en",
       "title": "Belicho Paenymion",
@@ -19492,6 +19502,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723689",
       "contentSha256": "3e4b84bb06f27e2562335591d3e2daec7b654ae3ee177bad4cfa3b7eaeb1070c"
     },
+    "got-en-Oathkeeper-749462.json": {
+      "locale": "en",
+      "title": "Oathkeeper",
+      "revision": 749462,
+      "revisionDate": "2026-11-29T12:49:53Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Oathkeeper",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749462",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749462",
+      "contentSha256": "3a93fd602384c269c993a59135860aa0472b904f80358cd1f88878ca12744a4c"
+    },
     "got-en-Oathkeeper_(episode)-729801.json": {
       "locale": "en",
       "title": "Oathkeeper (episode)",
@@ -21742,6 +21762,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729385",
       "contentSha256": "b38d0636047e3be5b9d617d32e38e4e2dbb5c0670232ae23835beb380e5a4eec"
     },
+    "got-en-Walda_Frey-676025.json": {
+      "locale": "en",
+      "title": "Walda Frey",
+      "revision": 676025,
+      "revisionDate": "2024-04-16T10:57:57Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Walda_Frey",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=676025",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=676025",
+      "contentSha256": "d46c7980edb3d53443cb197985a10025e4a8d4428a59b5c9d71538c0ed7deb01"
+    },
     "got-en-Walder_Frey-728091.json": {
       "locale": "en",
       "title": "Walder Frey",
@@ -21761,6 +21791,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728400",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728400",
       "contentSha256": "6e8b6245a4c1209d4aeeb69f78b4dedeab1974635a8b56c7b9fc87e9bf1d1458"
+    },
+    "got-en-Walk_of_Punishment-740181.json": {
+      "locale": "en",
+      "title": "Walk of Punishment",
+      "revision": 740181,
+      "revisionDate": "2026-06-27T12:18:04Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740181",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740181",
+      "contentSha256": "01b1bcf152bc899e49ddd91fa38100157ade32f67da7ff936760288111aefd9b"
     },
     "got-en-Walk_of_Punishment_(episode)-737648.json": {
       "locale": "en",
@@ -34332,6 +34372,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27115",
       "contentSha256": "31e7fb3ec8784b61fba0aab3388298559ebe5b3cb3c52603614120f06478b7b3"
     },
+    "iaf-en-Dreadfort-21492.json": {
+      "locale": "en",
+      "title": "Dreadfort",
+      "revision": 21492,
+      "revisionDate": "2018-03-02T11:40:20Z",
+      "url": "https://iceandfire.fandom.com/wiki/Dreadfort",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=21492",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=21492",
+      "contentSha256": "71f897efc5fef867ff55fc132718c893718cae591e4e9545c9bbd3c3b4dc3c6d"
+    },
     "iaf-en-Drogon-22196.json": {
       "locale": "en",
       "title": "Drogon",
@@ -35102,6 +35152,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24931",
       "contentSha256": "c51d5d25bcefcb383b5caf92445c2557ad806c7dc6b27d33d190f43a4080e9ae"
     },
+    "iaf-en-Jeyne_Poole-27449.json": {
+      "locale": "en",
+      "title": "Jeyne Poole",
+      "revision": 27449,
+      "revisionDate": "2025-05-19T03:57:13Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jeyne_Poole",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27449",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27449",
+      "contentSha256": "6f93e44eda841695faef9ace787348e45c3dd20ed022f82762424a33bdd3e85b"
+    },
     "iaf-en-Jeyne_Westerling-20116.json": {
       "locale": "en",
       "title": "Jeyne Westerling",
@@ -35602,6 +35662,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23341",
       "contentSha256": "a7323cbc9295f852ce47119a43a0db62f30f49905711942afa3fc3308cbb7905"
     },
+    "iaf-en-Moat_Cailin-24522.json": {
+      "locale": "en",
+      "title": "Moat Cailin",
+      "revision": 24522,
+      "revisionDate": "2021-02-21T21:39:04Z",
+      "url": "https://iceandfire.fandom.com/wiki/Moat_Cailin",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24522",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24522",
+      "contentSha256": "9930450e99f2022b8fcd00175ef62d2271ffb2202ce3ce6959e22277abcae544"
+    },
     "iaf-en-Mole's_Town-23890.json": {
       "locale": "en",
       "title": "Mole's Town",
@@ -36001,6 +36071,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27295",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27295",
       "contentSha256": "6a0958ecf4550c9c6814d997bbfeea07cb17e6b8dfa4842768efbf60747a7f69"
+    },
+    "iaf-en-Ramsay_Bolton-24635.json": {
+      "locale": "en",
+      "title": "Ramsay Bolton",
+      "revision": 24635,
+      "revisionDate": "2021-03-26T17:13:40Z",
+      "url": "https://iceandfire.fandom.com/wiki/Ramsay_Bolton",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24635",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24635",
+      "contentSha256": "a7485787c995119972559316649253613815fe15cc84745ec2bdb69b2584a52c"
     },
     "iaf-en-Randyll_Tarly-27053.json": {
       "locale": "en",
@@ -36612,6 +36692,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25045",
       "contentSha256": "e06686227ef0badfbe0faff45e9ec40aabb7cccbd6e41b161da4d5e1c36ad5ff"
     },
+    "iaf-en-Theon_Greyjoy-25089.json": {
+      "locale": "en",
+      "title": "Theon Greyjoy",
+      "revision": 25089,
+      "revisionDate": "2021-12-09T05:42:57Z",
+      "url": "https://iceandfire.fandom.com/wiki/Theon_Greyjoy",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25089",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25089",
+      "contentSha256": "5460370f60c84e34210cc04c7682a5e6e4059414987408b84b7f2d8658a15282"
+    },
     "iaf-en-Thoren_Smallwood-23858.json": {
       "locale": "en",
       "title": "Thoren Smallwood",
@@ -36942,6 +37032,26 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26333",
       "contentSha256": "f994945bb72a448fcb25601e9c0ba959cfb6dd4d72e1a86ca618aa0da74cbab0"
     },
+    "iaf-en-Walder_Frey_(son_of_Jammos)-23823.json": {
+      "locale": "en",
+      "title": "Walder Frey (son of Jammos)",
+      "revision": 23823,
+      "revisionDate": "2020-06-22T19:29:00Z",
+      "url": "https://iceandfire.fandom.com/wiki/Walder_Frey_%28son_of_Jammos%29",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23823",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23823",
+      "contentSha256": "d830eaf1caed693d913fe9bb03fca3db5fd77051f090154caf4e8a9e9e57d62c"
+    },
+    "iaf-en-Walder_Frey_(son_of_Merrett)-23821.json": {
+      "locale": "en",
+      "title": "Walder Frey (son of Merrett)",
+      "revision": 23821,
+      "revisionDate": "2020-06-22T19:28:05Z",
+      "url": "https://iceandfire.fandom.com/wiki/Walder_Frey_%28son_of_Merrett%29",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23821",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23821",
+      "contentSha256": "07910fa50f47bcd4f52954f3369c97f7afb2f38f87922c8ad9a9142d587041f8"
+    },
     "iaf-en-Walder_Rivers-21399.json": {
       "locale": "en",
       "title": "Walder Rivers",
@@ -36981,6 +37091,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27069",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27069",
       "contentSha256": "d9b40651ef1bddbb294fc4edbcabf8135de03a1fae72df44392d2d5cd464e3a7"
+    },
+    "iaf-en-White_Harbor-9205.json": {
+      "locale": "en",
+      "title": "White Harbor",
+      "revision": 9205,
+      "revisionDate": "2013-05-25T11:35:16Z",
+      "url": "https://iceandfire.fandom.com/wiki/White_Harbor",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=9205",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=9205",
+      "contentSha256": "15be32208b2cfb00a33a231671c074605a9483845d2dc9026165d61f4fa97d5d"
     },
     "iaf-en-Whitetree-15833.json": {
       "locale": "en",
