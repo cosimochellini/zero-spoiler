@@ -3653,16 +3653,17 @@ export const season1: ThronesSaga = {
           },
         },
         // Stage 4 (#1752): a child of the forest leads him into the cave
-        // beneath the great weirwood, to the old man rooted in it: "The
-        // Children" (episode 40) and Bran II of A Dance with Dragons
-        // (chapter 285), past the book's stage, which keeps its later
-        // chapter (#852).
+        // where her people live, to the old man rooted in it: "The Children"
+        // (episode 40) and Bran II of A Dance with Dragons (chapter 285).
+        // #1986: the books' cave lies under a hill with a grove of
+        // weirwoods, not one great tree as the show's, so the text names
+        // neither (A Wiki of Ice and Fire, Cave of the three-eyed crow).
         {
           episode: 40,
           chapter: 285,
           value: {
-            it: 'Nella grotta sotto il grande albero-diga, oltre la Barriera',
-            en: 'In the cave beneath the great weirwood, beyond the Wall',
+            it: 'Nella grotta dei figli della foresta, oltre la Barriera',
+            en: 'In the cave of the children of the forest, beyond the Wall',
           },
         },
         // #1951. He learns to look into the past through the weirwoods:
@@ -4401,7 +4402,60 @@ export const season1: ThronesSaga = {
     'hodor': {
       relationships: season1Relationships.hodor,
       chronicle: season1Chronicles.hodor,
-      role: { it: 'Servitore di Grande Inverno', en: 'Servant at Winterfell' },
+      role: [
+        {
+          episode: 4,
+          chapter: 25,
+          value: {
+            it: 'Servitore di Grande Inverno',
+            en: 'Servant at Winterfell',
+          },
+        },
+        // #1986: he slips out of Winterfell with the boys and Osha, at her
+        // own step: "The Old Gods and the New" (episode 16) and Theon IV of
+        // A Clash of Kings (chapter 124).
+        {
+          episode: 16,
+          chapter: 124,
+          value: {
+            it: 'In fuga con Bran e Rickon Stark',
+            en: 'On the run with Bran and Rickon Stark',
+          },
+        },
+        // #1986: he carries Bran north, at Bran's own step: "Dark Wings,
+        // Dark Words" (episode 22) and Bran VII (chapter 143).
+        {
+          episode: 22,
+          chapter: 143,
+          value: {
+            it: 'In viaggio verso nord con Bran Stark',
+            en: 'On the road north with Bran Stark',
+          },
+        },
+        // #1986: he passes the Wall with Bran, at Bran's own step: "Mhysa"
+        // (episode 30) and Bran IV of A Storm of Swords (chapter 200).
+        {
+          episode: 30,
+          chapter: 200,
+          value: {
+            it: 'Oltre la Barriera con Bran Stark',
+            en: 'Beyond the Wall with Bran Stark',
+          },
+        },
+        // #1986: "The Children" (episode 40), where he carries Bran to the
+        // old man in the roots, and Bran II of A Dance with Dragons (chapter
+        // 285), where he fights the dead with Bran in his mind and goes down
+        // into the cave (Game of Thrones Wiki, "The Children"; A Wiki of Ice
+        // and Fire, Hodor). The books leave him there.
+        {
+          episode: 40,
+          chapter: 285,
+          value: {
+            it: 'Con Bran Stark nella grotta dei figli della foresta, oltre la Barriera',
+            en: 'With Bran Stark in the cave of the children of the forest, beyond the Wall',
+          },
+        },
+      ],
       log: {
         it: 'È altissimo e forte, ma semplice, e l’unica parola che dice è “Hodor”. Porta in braccio Bran, che non può camminare, fino alla sala grande per incontrare Tyrion Lannister.',
         en: 'He is very tall and strong but simple, and the only word he says is “Hodor”. He carries Bran, who cannot walk, down to the great hall to meet Tyrion Lannister.',
