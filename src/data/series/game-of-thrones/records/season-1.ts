@@ -4429,6 +4429,16 @@ export const season1: ThronesSaga = {
             en: 'On the road north with Bran Stark',
           },
         },
+        // #1986: he passes the Wall with Bran, at Bran's own step: "Mhysa"
+        // (episode 30) and Bran IV of A Storm of Swords (chapter 200).
+        {
+          episode: 30,
+          chapter: 200,
+          value: {
+            it: 'Oltre la Barriera con Bran Stark',
+            en: 'Beyond the Wall with Bran Stark',
+          },
+        },
         // #1986: "The Children" (episode 40), where he carries Bran to the
         // old man in the roots, and Bran II of A Dance with Dragons (chapter
         // 285), where he fights the dead with Bran in his mind and goes down

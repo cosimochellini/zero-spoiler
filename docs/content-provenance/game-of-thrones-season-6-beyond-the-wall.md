@@ -82,9 +82,9 @@ _Dance_, the crow's gate and the drawing stages. #1986 checked them all. It kept
 the crow's book gate at 306, the safe later chapter: Bran meets him in Bran II
 (285), but no quote read says his name there. It stepped his role at 306, the
 books' alone ("Greenseer in the cave beyond the Wall, once a lord named
-Brynden"), stepped Hodor's role with Osha's (16 / 124) and Bran's (22 / 143 and
-40 / 285), and took the show's single great tree out of Bran's shared role at 40
-/ 285.
+Brynden"), stepped Hodor's role with Osha's (16 / 124) and Bran's (22 / 143, 30
+/ 200 and 40 / 285), and took the show's single great tree out of Bran's shared
+role at 40 / 285.
 
 Checked, not stepped: Meera's role ("Daughter of Howland Reed") holds through
 the stage in both media; Hodor's youth as Wylis ("Home", 52, and "The Door", 55)

@@ -49,6 +49,15 @@ const STEPS: {
     episode: 22,
     chapter: 143,
   },
+  // "Mhysa" and Bran IV of A Storm of Swords.
+  {
+    id: 'hodor',
+    en: 'Beyond the Wall with Bran Stark',
+    it: 'Oltre la Barriera con Bran Stark',
+    episode: 30,
+    chapter: 200,
+  },
+  // "The Children" and Bran II of A Dance with Dragons.
   {
     id: 'hodor',
     en: 'With Bran Stark in the cave of the children of the forest, beyond the Wall',
