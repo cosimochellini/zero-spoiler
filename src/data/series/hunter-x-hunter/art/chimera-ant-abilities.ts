@@ -796,20 +796,20 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     { d: 'M124 30 l12 -6 M128 52 l14 -2 M126 74 l12 4', role: 'ambient' },
     { d: 'M4 184 H156', role: 'ambient', dashed: true },
   ],
-  // Two of the bodhisattva's giant palms closing on each other from either
-  // side, the near one in tint: Third Hand, its clap on the King, episode
-  // 122 / chapter 290.
+  // Two of the bodhisattva's giant palms, fingers up, turned to face each
+  // other and about to meet palm to palm, the near one in tint: Third Hand,
+  // its clap on the King, episode 122 / chapter 290.
   'third-hand': [
     ...moved(
       accented(BODHISATTVA_PALM),
-      `translate(40 100) rotate(90) scale(0.9) ${PALM_AT_ORIGIN}`,
+      `translate(56 100) scale(0.65 1.3) ${PALM_AT_ORIGIN}`,
     ),
     ...moved(
       BODHISATTVA_PALM,
-      `matrix(-1 0 0 1 160 0) translate(40 100) rotate(90) scale(0.9) ${PALM_AT_ORIGIN}`,
+      `matrix(-1 0 0 1 160 0) translate(56 100) scale(0.65 1.3) ${PALM_AT_ORIGIN}`,
     ),
     {
-      d: 'M80 66 V54 M80 134 V146 M70 62 l-4 -8 M90 62 l4 -8 M70 138 l-4 8 M90 138 l4 8',
+      d: 'M80 44 V30 M80 156 V170 M73 48 l-6 -9 M87 48 l6 -9 M73 152 l-6 9 M87 152 l6 9',
       role: 'ambient',
     },
     { d: 'M4 184 H156', role: 'ambient', dashed: true },

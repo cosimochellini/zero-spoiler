@@ -316,14 +316,17 @@ Divination tells Rammot's (Enhancer) and Neferpitou's (Specialist) at chapter
 212); Kite, Pokkle, Knov, Morel, Knuckle, Colt and Netero stay "not yet known".
 #2146 files chapters 223–260: Zazan, Bonolenov, Phinks, Pike (in the manga
 alone), Flutter, Ikalgo, Meleoron, Cheetu, Shaiapouf, Hagya and Komugi stay "not
-yet known", and so does Meruem, whose row is the anime's alone (episode 108).
-The Election files its cast's in #2096: Killua guesses Leorio is an Emitter
-(chapter 326 / episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
-stay "not yet known". Kakin files its first chapters' cast in #2097, through
-chapter 370, in the manga alone: Sayird is told an Emitter (chapter 361), and
-Mizaistom and Saiyu (from the Election's episode 138 / chapter 321), Marione,
-Ging, Golem, Vincent, Bill, Musse, Tserriednich, Oito and Furykov stay "not yet
-known". Later chapters' types are filed in #2162.
+yet known", and so does Meruem, whose row is the anime's (episode 108). #2147
+files chapters 261–318: Menthuthuyoupi (112/267), Welfin (115/276) and Bloster
+(118/279) open as "not yet known", and Meruem gets the manga's own "not yet
+known" row at chapter 267, beside the anime's at episode 108. The Election files
+its cast's in #2096: Killua guesses Leorio is an Emitter (chapter 326 / episode
+141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary stay "not yet known".
+Kakin files its first chapters' cast in #2097, through chapter 370, in the manga
+alone: Sayird is told an Emitter (chapter 361), and Mizaistom and Saiyu (from
+the Election's episode 138 / chapter 321), Marione, Ging, Golem, Vincent, Bill,
+Musse, Tserriednich, Oito and Furykov stay "not yet known". Later chapters'
+types are filed in #2162.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
 and Yorknew City at their own gates (#924), those of Greed Island (#2094), those
