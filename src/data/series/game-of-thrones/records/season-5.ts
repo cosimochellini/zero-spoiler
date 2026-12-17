@@ -1360,9 +1360,10 @@ export const season5: ThronesSaga = {
     // after years away; the books' The Iron Captain (244) has him come to Old
     // Wyk for the kingsmoot, almost three years after Balon banished him
     // (Game of Thrones Wiki, Euron Greyjoy and "The Door"; A Wiki of Ice and
-    // Fire, Chapter 18). His opening role is a captain's in both, since the
-    // show crowns him in the gate episode itself; the books' crown is a
-    // dated step.
+    // Fire, Chapter 18). His opening role tells the throne without the crown
+    // (#1990): the show crowns him in the gate episode itself, and in the
+    // books he already sits in the Seastone Chair before the kingsmoot
+    // (Chapters 1 and 18). The books' crown is a dated step.
     'euron-greyjoy': {
       relationships: season5Relationships['euron-greyjoy'],
       chronicle: season5Chronicles['euron-greyjoy'],
@@ -1371,8 +1372,8 @@ export const season5: ThronesSaga = {
           episode: 55,
           chapter: 244,
           value: {
-            it: 'Capitano degli uomini di ferro',
-            en: 'Ironborn captain',
+            it: 'Capitano degli uomini di ferro, salito sul trono del fratello Balon',
+            en: 'Ironborn captain, who has taken his brother Balon’s throne',
           },
         },
         // The Drowned Man (245): the captains acclaim him king (A Wiki of
@@ -2386,8 +2387,8 @@ export const season5: ThronesSaga = {
     // captain to Nagga's Hill on Old Wyk, where the old kings were chosen
     // (A Wiki of Ice and Fire, Chapter 1, synopsis: a paraphrase of his
     // call, owner check). The kingsmoot is held there in The Drowned Man
-    // (245). The show holds it in season 6, past the stage, and names no
-    // Old Wyk in season 5; episode 41 only orders it.
+    // (245). The show holds its kingsmoot in "The Door" (55), where no line
+    // read says the place (#1990); episode 41 only orders it.
     {
       id: 'old-wyk',
       kind: 'place',
@@ -2557,9 +2558,9 @@ export const season5: ThronesSaga = {
     // (A Wiki of Ice and Fire, Chapter 25, synopsis: a paraphrase, owner
     // check). Cersei III (238) lists it among the places mentioned only
     // (owner check). Brienne reaches it in Brienne VI (257). The show
-    // first goes there in season 6, past the stage; episode 43, which
-    // adapts the chapters before and after Brienne V (24 and 28), only
-    // orders it.
+    // never names it: the villagers of "The Broken Man" (57) live in an
+    // unnamed place of their own (#1990). Episode 43, which adapts the
+    // chapters before and after Brienne V (24 and 28), only orders it.
     {
       id: 'quiet-isle',
       kind: 'place',

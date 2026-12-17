@@ -74,28 +74,39 @@ Steps in the module that first filed each, as episode / site chapter.
 Leads for the season-6 row: Jaime, Brynden, Asha and Euron. Sandor is left out,
 so the row does not give away his return before episode 57.
 
-## Left to the check child (#1990)
+## The check of the earlier records (#1990)
 
-It owns section 8 of `game-of-thrones-stage-6-waiting.md`. None of its pins is
-written here, but the show side of four of its rows is: don't write it twice.
+Section 8 of `game-of-thrones-stage-6-waiting.md`, checked row by row. Written,
+as episode / site chapter; in a one-medium step the other number only orders it.
 
-- Euron's show crown. "The Door" (55) crowns him in the episode of his show
-  gate, where a second step cannot sit; `season-5` role[1] waits for it. Until
-  then a show reader sees "Ironborn captain" through 60.
-- The show gates of Aeron, Euron, Lothar Frey and Walder Rivers; Edmure's show
-  side of role[3] and role[4]; the show's Lem; Old Wyk and the Quiet Isle; every
-  drawing stage, story and relationship card of the group.
-- `asha-greyjoy` role[2] and role[3] (55 / 245 and 55 / 255): their show side is
-  written here, at 52 and 55, because Meereen's inventory (#1955) leaves Yara to
-  this group up to 56.
-- `brynden-tully` role[2] and `jaime-lannister` role[3] (both 58 / 270): their
-  show side is the roles written here at 58 / 264 and 58 / 270.
+| Record          | Step                                                                   | Pin                |
+| --------------- | ---------------------------------------------------------------------- | ------------------ |
+| `euron-greyjoy` | opening role reworded: he "has taken his brother Balon's throne", both | 55 / 244           |
+| `edmure-tully`  | roles: has yielded Riverrun, then back in a cell of the Freys, show    | 58 / 270, 60 / 344 |
+| `riverrun`      | visits: the siege and the surrender, both                              | 57 / 259, 58 / 270 |
+| `rolph-spicer`  | role "Lord of Castamere, Jeyne Westerling's uncle", books              | 58 / 270           |
+| `harwin`        | role "Outlaw of the Brotherhood Without Banners", books                | 22 / 161           |
+| `podrick-payne` | affiliation "House Payne", both                                        | 34 / 235           |
+| `bronn`         | affiliation "House Stokeworth", books                                  | 44 / 262           |
+
+- **Euron.** "The Door" (55) crowns him in the episode of his show gate, where a
+  second step cannot sit, so the opening role says it without the crown. The
+  books' king at 245 stays a book step (owner check).
+- **Confirmed.** The show gates of Aeron and Euron (55) and of Lothar Frey and
+  Walder Rivers (60); every drawing stage. The show's Lem (57, 58) is unnamed in
+  dialogue, its kingsmoot names no place and it never names the Quiet Isle, so
+  Lem, Old Wyk and the Quiet Isle stay the books' alone.
+- **Already on the card from #1959.** The show side of `asha-greyjoy` role[2]
+  and role[3] (52 and 55), `brynden-tully` role[2] (58 / 264) and
+  `jaime-lannister` role[3] (58 / 270).
+- **Left.** The other medium's stories are #1979's and its cards #1970's; only
+  their order was checked here.
 
 ## Checked, not stepped
 
 - Edmure Tully: "a prisoner of the Freys" holds in the show at 56, when Walder
-  brings him out, and at 60, when Walder says he is back in a cell. Between the
-  two, at 58, he yields Riverrun as Jaime's captive (#1990's row).
+  brings him out. #1990 steps him at 58, when he yields Riverrun, and at 60,
+  when Walder says he is back in a cell.
 - Beric Dondarrion and Thoros at 58 lead the Brotherhood as filed. Aeron's,
   Roslin's and Podrick's show roles hold. Balon's death at 52 and Walder's,
   Lothar's and Walder Rivers's at 60 are filed already; like Robb's and Roose's,
