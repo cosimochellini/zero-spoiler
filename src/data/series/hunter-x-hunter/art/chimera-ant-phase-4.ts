@@ -56,6 +56,19 @@ export const NETERO_GETA: Stroke[] = [
   { d: 'M34 109 l6 4 M118 104 l8 -3', role: 'ambient' },
 ]
 
+/**
+ * The open palm of Netero's bodhisattva, fingers up, and the crease across
+ * it, in the muted ink: his stage at chapter 264 and the drawings of his
+ * abilities share it.
+ */
+export const BODHISATTVA_PALM: Stroke[] = [
+  {
+    d: 'M70 84 L67 56 C62 52 56 45 51 38 C48 33 53 29 57 32 L67 42 L69 18 C69 13 76 13 76 18 L77 40 M77 40 L78 11 C78 6 85 6 85 11 L86 40 M86 40 L88 15 C88 10 95 10 95 15 L93 43 M93 43 L98 25 C99 20 105 21 104 26 L98 52 L97 75',
+    role: 'ambient',
+  },
+  { d: 'M71 60 C78 55 86 57 93 52', role: 'ambient' },
+]
+
 export const CHIMERA_ANT_PHASE_4_DRAWINGS = {
   // Taragetter's two dark forewings lying over his shoulders and down his
   // spine to the small of his back, seen from behind and a little to the
@@ -148,15 +161,7 @@ export const chimeraAntPhase4Redrawn: Redrawings = {
     {
       episode: 111,
       chapter: 264,
-      value: [
-        {
-          d: 'M70 84 L67 56 C62 52 56 45 51 38 C48 33 53 29 57 32 L67 42 L69 18 C69 13 76 13 76 18 L77 40 M77 40 L78 11 C78 6 85 6 85 11 L86 40 M86 40 L88 15 C88 10 95 10 95 15 L93 43 M93 43 L98 25 C99 20 105 21 104 26 L98 52 L97 75',
-          role: 'ambient',
-        },
-        { d: 'M71 60 C78 55 86 57 93 52', role: 'ambient' },
-        ...NETERO_GETA,
-        shadow(82, 163, 44),
-      ],
+      value: [...BODHISATTVA_PALM, ...NETERO_GETA, shadow(82, 163, 44)],
     },
     // His own object at rest, not a scene from the show: one single-tooth
     // geta, his object since the Hunter Exam, upturned on broken ground, its

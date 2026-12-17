@@ -11,11 +11,52 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // Fixed scene pins for the reviewed dossiers. Each ability value lists the
 // links the character has by then.
 const TIMELINES: Timeline[] = [
+  // Kakin, chapters 371–383 (#2162).
+  ['babimyna', 'nen', [[148, 371, 'unknown', 'chapter']]],
+  ['hanzo', 'nen', [[148, 372, 'unknown', 'chapter']]],
+  ['hanzo', 'ability', [[148, 372, 'hanzo-skill-4', 'chapter']]],
+  ['tuffdy', 'nen', [[148, 372, 'unknown', 'chapter']]],
+  ['tuffdy', 'ability', [[148, 372, 'the-touch', 'chapter']]],
+  ['benjamin-hui-guo-rou', 'nen', [[148, 373, 'unknown', 'chapter']]],
+  [
+    'benjamin-hui-guo-rou',
+    'ability',
+    [[148, 373, 'benjamin-baton air-blow secret-window', 'chapter']],
+  ],
+  ['camilla-hui-guo-rou', 'nen', [[148, 373, 'unknown', 'chapter']]],
+  ['camilla-hui-guo-rou', 'ability', [[148, 373, 'cats-name', 'chapter']]],
+  ['vincent', 'ability', [[148, 373, 'air-blow', 'chapter']]],
+  ['fugetsu-hui-guo-rou', 'ability', [[148, 374, 'magical-worm', 'chapter']]],
+  [
+    'tserriednich-hui-guo-rou',
+    'nen',
+    [
+      [148, 366, 'unknown', 'chapter'],
+      [148, 376, 'specialist', 'chapter'],
+    ],
+  ],
+  ['morena', 'nen', [[148, 378, 'unknown', 'chapter']]],
+  ['morena', 'ability', [[148, 378, 'contagion', 'chapter']]],
+  ['luini', 'nen', [[148, 378, 'unknown', 'chapter']]],
+  ['rihan', 'nen', [[148, 381, 'unknown', 'chapter']]],
+  ['rihan', 'ability', [[148, 381, 'predator', 'chapter']]],
+  ['yushohi', 'nen', [[148, 381, 'unknown', 'chapter']]],
+  ['yushohi', 'ability', [[148, 381, 'stand-by-me', 'chapter']]],
+  ['shikaku', 'nen', [[148, 382, 'unknown', 'chapter']]],
+  ['shikaku', 'ability', [[148, 382, 'culdcept', 'chapter']]],
+  ['halkenburg-hui-guo-rou', 'nen', [[148, 382, 'unknown', 'chapter']]],
+  [
+    'halkenburg-hui-guo-rou',
+    'ability',
+    [[148, 382, 'grimmel-the-dissonance', 'chapter']],
+  ],
+  ['kacho-hui-guo-rou', 'ability', [[148, 383, 'without-you', 'chapter']]],
+  ['melody', 'nen', [[44, 77, 'unknown']]],
   // Kakin, chapters 340–370 (#2097).
   ['mizaistom-nana', 'nen', [[138, 326, 'unknown']]],
   ['mizaistom-nana', 'ability', [[138, 326, 'cross-game']]],
-  ['saiyu', 'nen', [[138, 321, 'unknown']]],
-  ['saiyu', 'ability', [[138, 321, 'priest-staff']]],
+  ['saiyu', 'nen', [[139, 321, 'unknown']]],
+  ['saiyu', 'ability', [[139, 321, 'priest-staff']]],
   ['marione', 'nen', [[148, 344, 'unknown', 'chapter']]],
   ['ging-freecss', 'nen', [[148, 346, 'unknown', 'chapter']]],
   ['golem', 'nen', [[148, 347, 'unknown', 'chapter']]],
@@ -25,7 +66,6 @@ const TIMELINES: Timeline[] = [
   ['bill', 'nen', [[148, 364, 'unknown', 'chapter']]],
   ['musse', 'nen', [[148, 366, 'unknown', 'chapter']]],
   ['musse', 'ability', [[148, 366, 'secret-window', 'chapter']]],
-  ['tserriednich-hui-guo-rou', 'nen', [[148, 366, 'unknown', 'chapter']]],
   ['oito-hui-guo-rou', 'ability', [[148, 367, 'little-eye', 'chapter']]],
   ['oito-hui-guo-rou', 'nen', [[148, 369, 'unknown', 'chapter']]],
   ['furykov', 'nen', [[148, 370, 'unknown', 'chapter']]],
@@ -103,7 +143,6 @@ const TIMELINES: Timeline[] = [
       [80, 190, 'red-arrow orange-arrow'],
     ],
   ],
-  ['killua', 'ability', [[81, 191, 'thunderbolt']]],
   [
     'rammot',
     'nen',
@@ -113,7 +152,6 @@ const TIMELINES: Timeline[] = [
     ],
   ],
   ['neferpitou', 'nen', [[84, 198, 'specialist']]],
-  ['neferpitou', 'ability', [[86, 200, 'doctor-blythe']]],
   ['palm-siberia', 'nen', [[86, 200, 'enhancer']]],
   [
     'shoot-mcmahon',
@@ -126,7 +164,6 @@ const TIMELINES: Timeline[] = [
   ['shoot-mcmahon', 'ability', [[90, 212, 'hotel-rafflesia']]],
   ['knov', 'nen', [[86, 202, 'unknown']]],
   ['morel-mackernasey', 'nen', [[86, 202, 'unknown']]],
-  ['morel-mackernasey', 'ability', [[86, 202, 'deep-purple']]],
   ['knuckle-bine', 'nen', [[87, 203, 'unknown']]],
   ['knuckle-bine', 'ability', [[90, 210, 'hakoware']]],
   ['colt', 'nen', [[92, 214, 'unknown']]],
@@ -161,7 +198,6 @@ const TIMELINES: Timeline[] = [
   ['flutter', 'nen', [[100, 237, 'unknown']]],
   ['flutter', 'ability', [[100, 237, 'satellite-dragonflies super-eye']]],
   ['ikalgo', 'nen', [[101, 238, 'unknown']]],
-  ['ikalgo', 'ability', [[101, 238, 'fleadom living-dead-dolls']]],
   ['meleoron', 'nen', [[102, 242, 'unknown']]],
   [
     'meleoron',
@@ -201,7 +237,97 @@ const TIMELINES: Timeline[] = [
     ],
   ],
   ['komugi', 'nen', [[108, 257, 'unknown']]],
-  ['meruem', 'nen', [[108, 257, 'unknown', 'episode']]],
+  [
+    'meruem',
+    'nen',
+    [
+      [108, 257, 'unknown', 'episode'],
+      // The manga shows his aura first at chapter 267 (#2147).
+      [112, 267, 'unknown', 'chapter'],
+    ],
+  ],
+  // Chimera Ant, chapters 261–318 (#2147).
+  [
+    'zeno',
+    'ability',
+    [
+      [52, 99, 'dragon-head dragon-lance'],
+      [111, 263, 'dragon-head dragon-lance dragon-dive'],
+    ],
+  ],
+  [
+    'neferpitou',
+    'ability',
+    [
+      [86, 200, 'doctor-blythe'],
+      [111, 264, 'doctor-blythe terpsichora'],
+    ],
+  ],
+  [
+    'netero',
+    'ability',
+    [
+      [111, 264, 'hundred-type-guanyin-bodhisattva'],
+      // Episode 122 shows both hands; chapter 288 the first alone.
+      [122, 288, 'hundred-type-guanyin-bodhisattva first-hand', 'chapter'],
+      [122, 290, 'hundred-type-guanyin-bodhisattva first-hand third-hand'],
+      [
+        125,
+        291,
+        'hundred-type-guanyin-bodhisattva first-hand third-hand ninety-ninth-hand',
+      ],
+      [
+        126,
+        297,
+        'hundred-type-guanyin-bodhisattva first-hand third-hand ninety-ninth-hand zero-hand',
+      ],
+    ],
+  ],
+  ['menthuthuyoupi', 'nen', [[112, 267, 'unknown']]],
+  [
+    'shaiapouf',
+    'ability',
+    [
+      [113, 270, 'spiritual-message'],
+      [120, 284, 'spiritual-message beelzebub'],
+    ],
+  ],
+  [
+    'morel-mackernasey',
+    'ability',
+    [
+      [86, 202, 'deep-purple'],
+      [113, 270, 'deep-purple smoky-jail'],
+    ],
+  ],
+  [
+    'ikalgo',
+    'ability',
+    [
+      [101, 238, 'fleadom living-dead-dolls'],
+      [115, 273, 'fleadom living-dead-dolls satellite-dragonflies'],
+      [118, 279, 'fleadom living-dead-dolls satellite-dragonflies super-eye'],
+    ],
+  ],
+  ['welfin', 'nen', [[115, 276, 'unknown']]],
+  ['welfin', 'ability', [[115, 276, 'missileman']]],
+  ['bloster', 'nen', [[118, 279, 'unknown']]],
+  [
+    'killua',
+    'ability',
+    [
+      [81, 191, 'thunderbolt'],
+      [119, 281, 'thunderbolt whirlwind speed-of-lightning'],
+    ],
+  ],
+  [
+    'palm-siberia',
+    'ability',
+    [
+      [124, 293, 'black-widow'],
+      [128, 301, 'black-widow wink-blue'],
+    ],
+  ],
   [
     'kurapika',
     'ability',
@@ -240,7 +366,6 @@ const TIMELINES: Timeline[] = [
       [35, 60, 'transmuter'],
     ],
   ],
-  ['zeno', 'ability', [[52, 99, 'dragon-head dragon-lance']]],
   ['zeno', 'nen', [[52, 99, 'unknown']]],
   [
     'gido',

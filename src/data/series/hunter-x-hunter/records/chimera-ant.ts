@@ -130,7 +130,12 @@ export const chimeraAnt: HunterSaga = {
       nen: [{ episode: 84, chapter: 198, value: 'specialist' }],
       // An aura with a face forms as Neferpitou decides to fix Kite's
       // body, chapter 200 and episode 86.
-      ability: [{ episode: 86, chapter: 200, value: ['doctor-blythe'] }],
+      // Terpsichora, as Neferpitou leaps at Netero, chapter 264 and episode
+      // 111 (#2147).
+      ability: [
+        { episode: 86, chapter: 200, value: ['doctor-blythe'] },
+        { episode: 111, chapter: 264, value: ['doctor-blythe', 'terpsichora'] },
+      ],
       chronicle: [
         ...chimeraAntPhase1Chronicles.neferpitou,
         ...chimeraAntPhase2Chronicles.neferpitou,

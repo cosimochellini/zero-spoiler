@@ -85,13 +85,29 @@ const ABILITIES: (Pin & { id: string })[] = [
   { id: 'inamura', episode: 107, chapter: 253 },
   { id: 'tornave', episode: 107, chapter: 253 },
   { id: 'big-wall', episode: 107, chapter: 254 },
+  // Chimera Ant, chapters 261–318 (#2147).
+  { id: 'dragon-dive', episode: 111, chapter: 263 },
+  { id: 'terpsichora', episode: 111, chapter: 264 },
+  { id: 'hundred-type-guanyin-bodhisattva', episode: 111, chapter: 264 },
+  { id: 'smoky-jail', episode: 113, chapter: 270 },
+  { id: 'spiritual-message', episode: 113, chapter: 270 },
+  { id: 'missileman', episode: 115, chapter: 276 },
+  { id: 'whirlwind', episode: 119, chapter: 281 },
+  { id: 'speed-of-lightning', episode: 119, chapter: 281 },
+  { id: 'beelzebub', episode: 120, chapter: 284 },
+  { id: 'first-hand', episode: 122, chapter: 288 },
+  { id: 'third-hand', episode: 122, chapter: 290 },
+  { id: 'ninety-ninth-hand', episode: 125, chapter: 291 },
+  { id: 'black-widow', episode: 124, chapter: 293 },
+  { id: 'zero-hand', episode: 126, chapter: 297 },
+  { id: 'wink-blue', episode: 128, chapter: 301 },
   // Election (#2096).
   { id: 'needle-people', episode: 142, chapter: 328 },
   { id: 'riders-high', episode: 142, chapter: 328 },
   // Kakin, chapters 340–370 (#2097). Cross Game and Priest Staff are shown
   // in the Election, both media; the rest in the manga alone.
   { id: 'cross-game', episode: 138, chapter: 321 },
-  { id: 'priest-staff', episode: 138, chapter: 321 },
+  { id: 'priest-staff', episode: 139, chapter: 321 },
   { id: 'the-sun-and-moon', episode: 148, chapter: 351, source: 'chapter' },
   { id: 'double-face', episode: 148, chapter: 351, source: 'chapter' },
   { id: 'order-stamp', episode: 148, chapter: 352, source: 'chapter' },
@@ -100,6 +116,24 @@ const ABILITIES: (Pin & { id: string })[] = [
   { id: 'stealth-dolphin', episode: 148, chapter: 361, source: 'chapter' },
   { id: 'secret-window', episode: 148, chapter: 366, source: 'chapter' },
   { id: 'little-eye', episode: 148, chapter: 361, source: 'chapter' },
+  // Kakin, chapters 371–383 (#2162), all manga-only at episode 148.
+  { id: 'the-touch', episode: 148, chapter: 368, source: 'chapter' },
+  { id: 'hanzo-skill-4', episode: 148, chapter: 372, source: 'chapter' },
+  { id: 'benjamin-baton', episode: 148, chapter: 373, source: 'chapter' },
+  { id: 'cats-name', episode: 148, chapter: 373, source: 'chapter' },
+  { id: 'air-blow', episode: 148, chapter: 373, source: 'chapter' },
+  { id: 'magical-worm', episode: 148, chapter: 374, source: 'chapter' },
+  { id: 'contagion', episode: 148, chapter: 378, source: 'chapter' },
+  { id: 'predator', episode: 148, chapter: 381, source: 'chapter' },
+  { id: 'stand-by-me', episode: 148, chapter: 381, source: 'chapter' },
+  { id: 'culdcept', episode: 148, chapter: 382, source: 'chapter' },
+  {
+    id: 'grimmel-the-dissonance',
+    episode: 148,
+    chapter: 382,
+    source: 'chapter',
+  },
+  { id: 'without-you', episode: 148, chapter: 383, source: 'chapter' },
 ]
 
 const boundaries = gateCases(ABILITIES, ARCHIVE.series).map((row) => ({

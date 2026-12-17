@@ -319,6 +319,10 @@ const FILINGS: Filing[] = [
       }),
     ],
     later: {
+      // Culdcept, his card of aura against Halkenburg's arrow, chapter 382
+      // (#2162). He is told a Manipulator only at 388.
+      ability: [{ ...at(382), value: ['culdcept'] }],
+      nen: [{ ...at(382), value: 'unknown' }],
       status: [
         { ...at(382), value: 'alive' },
         { ...at(386), value: 'deceased' },
@@ -415,6 +419,12 @@ const FILINGS: Filing[] = [
         },
       ),
     ],
+    // Contagion, passed with a kiss at her gate, chapter 378 (#2162). She
+    // is told a Specialist only at 408.
+    later: {
+      ability: [{ ...at(378), value: ['contagion'] }],
+      nen: [{ ...at(378), value: 'unknown' }],
+    },
   },
   {
     id: 'risnorth',
@@ -552,6 +562,11 @@ const FILINGS: Filing[] = [
         en: 'Benjamin orders him sent in if the princes have not reached Room 1001 by 2:30 p.m.',
       }),
     ],
+    // He describes Predator at 374 and first conjures it at 381 (#2162).
+    later: {
+      ability: [{ ...at(381), value: ['predator'] }],
+      nen: [{ ...at(381), value: 'unknown' }],
+    },
   },
   {
     id: 'saquelle',

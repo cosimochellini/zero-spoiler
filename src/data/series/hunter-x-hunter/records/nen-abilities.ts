@@ -350,6 +350,74 @@ export const NEN_ABILITIES: FiledAbilities = {
       en: 'The water under the user swells into a giant wave that crashes down on the opponent and holds them under.',
       it: 'L’acqua sotto chi usa l’abilità si gonfia in un’onda gigantesca che si abbatte sull’avversario e lo tiene sott’acqua.',
     }),
+    // Chimera Ant, chapters 261–318 (#2147): each opens where the story
+    // first shows it, and none is typed by then. Godspeed is the name of
+    // Whirlwind and Speed of Lightning together; the bodhisattva's hands are
+    // its named strikes, as Rock and Paper are the chant's.
+    ability(['dragon-dive', 'Dragon Dive'], [111, 263, 'teal'], {
+      en: 'A huge dragon of aura diving on its target breaks apart into many smaller dragons, which rain down on everything below.',
+      it: 'Un enorme drago d’aura in picchiata sul bersaglio si spezza in tanti draghi più piccoli, che piovono su tutto ciò che sta sotto.',
+    }),
+    ability(['terpsichora', 'Terpsichora'], [111, 264, 'teal'], {
+      en: 'The user leaps at an enemy in the sky. From activation to attack, the ability takes a tenth of a second.',
+      it: 'Chi usa l’abilità balza verso un nemico in cielo. Dall’attivazione all’attacco passa un decimo di secondo.',
+    }),
+    ability(
+      ['hundred-type-guanyin-bodhisattva', '100-Type Guanyin Bodhisattva'],
+      [111, 264, 'teal'],
+      {
+        en: 'The user brings his hands together as if in prayer. In less than a tenth of a second, a giant palm strikes out of an opening in the air and sends the opponent flying.',
+        it: 'Chi usa l’abilità congiunge le mani come in preghiera. In meno di un decimo di secondo, un palmo gigantesco colpisce da un varco nell’aria e scaglia lontano l’avversario.',
+      },
+    ),
+    ability(['smoky-jail', 'Smoky Jail'], [113, 270, 'teal'], {
+      en: 'A wall of smoke closes round the user and his opponent. The opponent cannot fly out through it.',
+      it: 'Un muro di fumo si chiude attorno a chi usa l’abilità e al suo avversario, che non riesce a uscirne in volo.',
+    }),
+    ability(['spiritual-message', 'Spiritual Message'], [113, 270, 'teal'], {
+      en: 'Shut inside a wall of smoke, the user lands in front of his opponent and turns this ability on him.',
+      it: 'Chiuso dentro un muro di fumo, chi usa l’abilità atterra davanti al suo avversario e la rivolge contro di lui.',
+    }),
+    ability(['missileman', 'Missileman'], [115, 276, 'teal'], {
+      en: 'A launcher loaded with missiles appears on the user’s back. He uses it to find people and get information out of them.',
+      it: 'Sulla schiena di chi usa l’abilità compare un lanciamissili carico. Gli serve a trovare le persone e a strappare loro informazioni.',
+    }),
+    ability(['whirlwind', 'Whirlwind'], [119, 281, 'teal'], {
+      en: 'One of the two functions of Godspeed: electricity in the user’s aura moves his body by itself, in answer to what an opponent does, faster than he could think.',
+      it: 'Una delle due funzioni di Godspeed: l’elettricità dell’aura muove da sola il corpo di chi la usa, in risposta alle mosse dell’avversario, più in fretta di quanto potrebbe pensare.',
+    }),
+    ability(['speed-of-lightning', 'Speed of Lightning'], [119, 281, 'teal'], {
+      en: 'The other function of Godspeed: his whole body charged with electricity, the user moves faster than his limits allow. The charge runs out quickly.',
+      it: 'L’altra funzione di Godspeed: con tutto il corpo carico di elettricità, chi la usa si muove più veloce di quanto i suoi limiti consentano. La carica si esaurisce presto.',
+    }),
+    ability(['beelzebub', 'Beelzebub'], [120, 284, 'teal'], {
+      en: 'The user leaps into the air and breaks into hundreds of small copies of himself. When they are struck apart, the pieces come back together.',
+      it: 'Chi usa l’abilità salta in aria e si scompone in centinaia di piccole copie di sé stesso. Quando vengono colpite, i pezzi si ricompongono.',
+    }),
+    ability(['first-hand', 'First Hand'], [122, 288, 'teal'], {
+      en: 'After the user’s hands meet in prayer, he makes a chopping motion, and the bodhisattva strikes the opponent with the edge of a giant hand.',
+      it: 'Dopo aver congiunto le mani in preghiera, chi usa l’abilità fa il gesto di un taglio, e il bodhisattva colpisce l’avversario con il taglio di una mano gigantesca.',
+    }),
+    ability(['third-hand', 'Third Hand'], [122, 290, 'teal'], {
+      en: 'The user claps, and two of the bodhisattva’s giant hands close on the opponent from either side.',
+      it: 'Chi usa l’abilità batte le mani, e due mani gigantesche del bodhisattva si chiudono sull’avversario dai due lati.',
+    }),
+    ability(['ninety-ninth-hand', 'Ninety-Ninth Hand'], [125, 291, 'teal'], {
+      en: 'Holding his hands in a sign, the user has the bodhisattva strike with all its hands at once, again and again. The blows sink the ground under the opponent.',
+      it: 'Tenendo le mani in un segno, chi usa l’abilità fa colpire il bodhisattva con tutte le sue mani insieme, ancora e ancora. I colpi sprofondano il terreno sotto l’avversario.',
+    }),
+    ability(['black-widow', 'Black Widow'], [124, 293, 'teal'], {
+      en: 'The user’s hair grows and covers her whole body, taking the shape of a dress and a wide-brimmed hat. Wrapped in it, she charges and lands blow after blow.',
+      it: 'I capelli di chi usa l’abilità crescono e le coprono tutto il corpo, prendendo la forma di un abito e di un cappello a tesa larga. Avvolta da essi, carica e colpisce senza sosta.',
+    }),
+    ability(['zero-hand', 'Zero Hand'], [126, 297, 'teal'], {
+      en: 'The bodhisattva appears behind the opponent and holds him gently between two of its hands. Then all of the user’s aura bursts out of it in one enormous blast.',
+      it: 'Il bodhisattva compare alle spalle dell’avversario e lo stringe con delicatezza fra due mani. Poi tutta l’aura di chi usa l’abilità esplode in un’unica, enorme vampata.',
+    }),
+    ability(['wink-blue', 'Wink Blue'], [128, 301, 'teal'], {
+      en: 'The user can watch anyone she has seen with her own eye, wherever they are. It shows her an enemy coming before he arrives.',
+      it: 'Chi usa l’abilità può osservare chiunque abbia visto con il proprio occhio, ovunque si trovi. Così vede arrivare un nemico prima che giunga.',
+    }),
     // Election (#2096): both open where the story first shows them (#924),
     // and neither is typed by then. Needle People is named there too; Rider's
     // High is named at episode 143 / chapter 329.
@@ -362,14 +430,16 @@ export const NEN_ABILITIES: FiledAbilities = {
       it: 'Chi usa l’abilità si trasforma in una motocicletta. Chi la guida la alimenta con la propria aura.',
     }),
     // Shown in the Election (#2097): Mizaistom's warning card and Saiyu's
-    // staff, which stop Kanzai at the meeting, episode 138 / chapter 321.
-    // Neither is named or called Nen there; the manga names both in Kakin,
+    // staff, which stop Kanzai at the meeting, chapter 321: episode 138 for
+    // the card, 139 for the staff, since the Episode 138 page does not show
+    // it and the wiki files its only screenshot under 139 (#2162). Neither
+    // is named or called Nen there; the manga names both in Kakin,
     // Cross Game at chapter 343 and the staff at chapter 349.
     ability(['cross-game', 'Cross Game'], [138, 321, 'magenta'], {
       en: 'The user holds up a card to warn a colleague who is about to lash out, as a referee would.',
       it: 'Chi usa l’abilità mostra un cartellino per ammonire un collega che sta per aggredire qualcuno, come farebbe un arbitro.',
     }),
-    ability(['priest-staff', 'Priest Staff'], [138, 321, 'magenta'], {
+    ability(['priest-staff', 'Priest Staff'], [139, 321, 'magenta'], {
       en: 'A long staff in the user’s hands stops a colleague who is about to attack.',
       it: 'Un lungo bastone nelle mani di chi usa l’abilità ferma un collega che sta per aggredire qualcuno.',
     }),
@@ -410,6 +480,66 @@ export const NEN_ABILITIES: FiledAbilities = {
     mangaAbility(['little-eye', 'Little Eye'], [361, 'blue'], {
       en: 'A ball of aura catches a small creature, such as an insect. The user then steers it and sees and hears what it does.',
       it: 'Una sfera d’aura cattura una piccola creatura, come un insetto. Chi usa l’abilità la guida e vede e sente ciò che vede e sente lei.',
+    }),
+    // Kakin, chapters 371–383 (#2162): manga-only, each where the story
+    // first shows it, and none filed with a type, since the story tells
+    // none by 383. The Touch is shown at 368 (named 372), Magical Worm at
+    // 374 (named 383), Stand by Me at 381 (named 414) and Grimmel the
+    // Dissonance at 382 (named 403), so their summaries tell what the first
+    // scene shows. Predator is described at 374 and first shown at 381.
+    // Magical Worm and Without You are Guardian Spirit Beasts' abilities,
+    // filed on the twin each beast belongs to.
+    mangaAbility(['the-touch', 'The Touch'], [368, 'blue'], {
+      en: 'A bodyguard smothers the Twelfth Prince in her bedroom while her guards are outside the door.',
+      it: 'Una guardia del corpo soffoca il dodicesimo principe nella sua camera, mentre le sue guardie sono fuori dalla porta.',
+    }),
+    mangaAbility(['hanzo-skill-4', 'Hanzo Skill 4'], [372, 'blue'], {
+      en: 'The user sends out a double of himself that floats and passes through walls while his body sleeps. Touching the body ends it.',
+      it: 'Chi usa l’abilità manda fuori un proprio doppio, che fluttua e attraversa i muri mentre il corpo dorme. Basta toccare il corpo per farlo svanire.',
+    }),
+    mangaAbility(['benjamin-baton', 'Benjamin Baton'], [373, 'blue'], {
+      en: 'When a sworn soldier of the user’s private army dies, his ability passes to the user. It shows as a star on the user’s right palm.',
+      it: 'Quando muore un soldato che ha giurato fedeltà all’esercito privato di chi usa l’abilità, la sua abilità passa a lui. Appare come una stella sul palmo della mano destra.',
+    }),
+    mangaAbility(['cats-name', 'Cat’s Name'], [373, 'blue'], {
+      en: 'Once the user is killed, a huge cat appears behind the killer and crushes the life out of him. A drop from its tail brings the user back.',
+      it: 'Quando chi usa l’abilità viene ucciso, un gatto enorme compare alle spalle dell’assassino e gli spreme via la vita. Una goccia dalla sua coda riporta in vita chi usa l’abilità.',
+    }),
+    mangaAbility(['air-blow', 'Air Blow'], [373, 'blue'], {
+      en: 'An ability readied in the left palm, meant to break a guard that stops bullets. Little more is known of it.',
+      it: 'Un’abilità preparata nel palmo sinistro, pensata per spezzare una difesa che ferma i proiettili. Di più non si sa.',
+    }),
+    mangaAbility(['magical-worm', 'Magical Worm'], [374, 'blue'], {
+      en: 'A small door like the one of a playground tunnel appears in the wall. Crawling through it takes the user to another room.',
+      it: 'Sul muro compare una porticina come quella di un tunnel da parco giochi. Strisciandoci dentro, chi la usa arriva in un’altra stanza.',
+    }),
+    mangaAbility(['contagion', 'Contagion'], [378, 'blue'], {
+      en: 'The user kisses each of her followers to share her ability with them. Every killing raises a follower’s level and aura.',
+      it: 'Chi usa l’abilità bacia uno a uno i suoi seguaci per condividerla con loro. Ogni uccisione fa salire il livello e l’aura di un seguace.',
+    }),
+    mangaAbility(['predator', 'Predator'], [381, 'blue'], {
+      en: 'The user studies another ability unaided until a creature that preys on it grows inside him. Breathed out, it swallows a Guardian Spirit Beast.',
+      it: 'Chi usa l’abilità studia da solo un’altra abilità, finché dentro di lui cresce una creatura che se ne nutre. Una volta esalata, inghiotte una bestia guardiana.',
+    }),
+    mangaAbility(['stand-by-me', 'Stand by Me'], [381, 'blue'], {
+      en: 'A tiny orb with four wings and a needle clings to its target. Only Nen users hear it buzz.',
+      it: 'Una minuscola sfera con quattro ali e un ago si attacca al bersaglio. Solo chi usa il Nen la sente ronzare.',
+    }),
+    mangaAbility(['culdcept', 'Culdcept'], [382, 'blue'], {
+      en: 'The user frames a rectangle between his fingers, and a card of aura forms there, darker with each step. It is meant to take another user’s ability.',
+      it: 'Chi usa l’abilità incornicia un rettangolo fra le dita, e lì si forma una carta d’aura che si scurisce a ogni passaggio. Serve a prendere l’abilità di un altro.',
+    }),
+    mangaAbility(
+      ['grimmel-the-dissonance', 'Grimmel the Dissonance'],
+      [382, 'blue'],
+      {
+        en: 'The user’s aura forms a bow, and his followers’ aura an arrow that pierces every defence. The man it hits gets up obeying the user.',
+        it: 'L’aura di chi usa l’abilità forma un arco, e quella dei suoi seguaci una freccia che trapassa ogni difesa. L’uomo colpito si rialza ai suoi ordini.',
+      },
+    ),
+    mangaAbility(['without-you', 'Without You'], [383, 'blue'], {
+      en: 'When one of two twins dies, a Guardian Spirit Beast takes her form and stays at her sister’s side.',
+      it: 'Quando una di due gemelle muore, una bestia guardiana ne prende l’aspetto e resta accanto alla sorella.',
     }),
   ],
 }

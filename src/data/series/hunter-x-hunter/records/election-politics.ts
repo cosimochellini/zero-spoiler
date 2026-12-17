@@ -859,11 +859,12 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       epithet: [
         { episode: 137, chapter: 321, value: { it: 'Scimmia', en: 'Monkey' } },
       ],
-      // His long staff stops Kanzai at the meeting, episode 138 / chapter
-      // 321; chapter 349 tells that he conjures it, but not his type
-      // (#2097).
-      nen: [{ episode: 138, chapter: 321, value: 'unknown' }],
-      ability: [{ episode: 138, chapter: 321, value: ['priest-staff'] }],
+      // His long staff stops Kanzai at the meeting, chapter 321; chapter 349
+      // tells that he conjures it, but not his type (#2097). The Episode 138
+      // page does not show the staff and the wiki files its only staff
+      // screenshot under Episode 139, so the anime gate is 139 (#2162).
+      nen: [{ episode: 139, chapter: 321, value: 'unknown' }],
+      ability: [{ episode: 139, chapter: 321, value: ['priest-staff'] }],
       relationships: [
         {
           episode: 138,

@@ -55,9 +55,30 @@ const PALM_CUP: Stroke[] = [
  * Palm's crystal ball, its rim, and the glint on the glass. The ball on its
  * merman and the orb on her forehead are both drawn from it.
  */
-const PALM_BALL: Stroke[] = [
+export const PALM_BALL: Stroke[] = [
   { d: circle(0, 0, 10), role: 'accent' },
   { d: 'M-6 -2 Q-5 -6 -1 -7', role: 'soft' },
+]
+
+/**
+ * Black Widow: her hair wrapped into a wide-brimmed hat and a long dress,
+ * its strands soft and the far side hatched. Her stage and the ability's
+ * drawing share it.
+ */
+export const BLACK_WIDOW: Stroke[] = [
+  { d: `${ellipse(80, 44, 46, 9)} M58 42 Q60 22 80 20 Q100 22 102 42` },
+  { d: 'M38 46 Q80 54 122 46', role: 'soft' },
+  {
+    d: 'M62 52 Q60 70 66 80 Q50 120 34 170 Q80 180 126 170 Q110 120 94 80 Q100 70 98 52',
+  },
+  {
+    d: 'M70 82 Q62 104 66 124 Q56 146 54 168 M80 84 Q74 106 82 128 Q74 150 80 174 M90 82 Q98 104 94 124 Q104 146 106 168 M66 80 Q80 86 94 80',
+    role: 'soft',
+  },
+  {
+    d: 'M104 120 l6 -4 M108 136 l7 -5 M112 152 l7 -5 M66 30 l4 -4',
+    role: 'ambient',
+  },
 ]
 
 /**
@@ -427,19 +448,7 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
       chapter: 293,
       value: [
         ...moved(PALM_BALL, 'translate(80 64) scale(0.8)'),
-        { d: `${ellipse(80, 44, 46, 9)} M58 42 Q60 22 80 20 Q100 22 102 42` },
-        { d: 'M38 46 Q80 54 122 46', role: 'soft' },
-        {
-          d: 'M62 52 Q60 70 66 80 Q50 120 34 170 Q80 180 126 170 Q110 120 94 80 Q100 70 98 52',
-        },
-        {
-          d: 'M70 82 Q62 104 66 124 Q56 146 54 168 M80 84 Q74 106 82 128 Q74 150 80 174 M90 82 Q98 104 94 124 Q104 146 106 168 M66 80 Q80 86 94 80',
-          role: 'soft',
-        },
-        {
-          d: 'M104 120 l6 -4 M108 136 l7 -5 M112 152 l7 -5 M66 30 l4 -4',
-          role: 'ambient',
-        },
+        ...BLACK_WIDOW,
         shadow(80, 186, 50),
       ],
     },

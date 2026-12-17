@@ -339,6 +339,13 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
     'zeno': {
       ability: [
         { episode: 52, chapter: 99, value: ['dragon-head', 'dragon-lance'] },
+        // Dragon Dive breaks his dragon into the swarm that rains on the
+        // palace, chapter 263 and episode 111 (#2147).
+        {
+          episode: 111,
+          chapter: 263,
+          value: ['dragon-head', 'dragon-lance', 'dragon-dive'],
+        },
       ],
       nen: [{ episode: 52, chapter: 99, value: 'unknown' }],
       relationships: zoldyckRelationships.zeno,

@@ -368,7 +368,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'hunter-x-hunter/dolle-harbor@first': [2, OLD],
   'hunter-x-hunter/tonpa@first': [2, OLD],
   'hunter-x-hunter/hanzo@first': [2, OLD],
-  'hunter-x-hunter/saiyu@c348': [2, OLD],
   'hunter-x-hunter/teradein-neutral@143': [2, OLD],
   'hunter-x-hunter/benjamin-hui-guo-rou@c373': [2, OLD],
   'hunter-x-hunter/zhang-lei-hui-guo-rou@c374': [2, OLD],

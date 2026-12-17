@@ -2,7 +2,24 @@ import { accented, type Drawings, moved, softened } from '~/data/art/stroke'
 import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
-import { MUSSE_OWL } from './kakin-phase-5'
+import {
+  BENJAMIN_PALM,
+  CAMILLA_CAT,
+  CAT_DROP,
+  FUGETSU_DOOR,
+  FUGETSU_HARP,
+  HALKENBURG_BOW,
+  KACHO_HEADPHONES,
+} from './kakin-phase-1'
+import { BESIDE_THE_BEAST } from './kakin-phase-2'
+import { STINGER_BALL } from './kakin-phase-3'
+import {
+  CONTAGION,
+  MORENA_CROWN,
+  MUSSE_OWL,
+  SHIKAKU_HAND,
+  SHIKAKU_TILT,
+} from './kakin-phase-5'
 import { BANDITS_SECRET, CHAIN_LINKS, CHAIN_RING } from './yorknew-abilities'
 
 /**
@@ -14,6 +31,46 @@ export const MIZAISTOM_CARD: Stroke[] = [
   { d: 'M86 52 L136 44 L148 120 L98 128 Z' },
   { d: 'M98 128 L100 132 L150 124 L148 120', role: 'soft' },
   { d: 'M94 62 L132 56 L142 114 L104 120 Z', role: 'soft' },
+]
+
+/**
+ * Saiyu's long staff lying at a slant, the near end seen as an ellipse and
+ * its underside hatched. His stage and the ability's drawing keep it.
+ */
+export const SAIYU_STAFF: Stroke[] = [
+  {
+    d: 'M31.6 172.7 L137.6 32.7 A4.5 2 37.1 0 0 130.4 27.3 L24.4 167.3 A4.5 2 37.1 0 0 31.6 172.7 Z',
+  },
+  { d: 'M24.4 167.3 A4.5 2 37.1 0 1 31.6 172.7', role: 'soft' },
+  {
+    d: 'M50 152 l6 4 M68 128 l6 4 M86 104 l6 4 M104 80 l6 4 M122 56 l6 4',
+    role: 'ambient',
+  },
+]
+
+/**
+ * Hanzo's Kakin look in three-quarter view, from the collar down: the black
+ * suit's shoulders and notched lapels, the shirt collar, and the tie in the
+ * record's tint, the far side of the suit hatched. No bandana: the wiki
+ * gives the bodyguard's look as the suit and tie alone. His stages and the
+ * drawing of Hanzo Skill 4 keep it.
+ */
+export const HANZO_SUIT: Stroke[] = [
+  {
+    d: 'M58 30 C38 36 20 46 14 62 L6 192 M86 30 C104 34 124 42 132 58 L140 192',
+  },
+  { d: 'M60 36 L42 100 L56 106 L72 168 L90 104 L102 98 L84 36' },
+  { d: 'M58 30 L64 56 L72 46 L80 56 L86 30', role: 'soft' },
+  {
+    d: 'M66 50 L78 50 L76 62 L68 62 Z M68 62 L63 126 L72 138 L81 125 L76 62',
+    role: 'accent',
+  },
+  { d: 'M42 100 L48 84 M102 98 L98 84', role: 'soft' },
+  {
+    d: 'M116 70 l10 -6 M118 90 l12 -7 M120 110 l12 -7 M122 130 l12 -7 M124 150 l12 -7 M96 118 l6 -6 M92 138 l6 -6',
+    role: 'ambient',
+  },
+  { d: 'M22 70 L18 192', role: 'soft' },
 ]
 
 /**
@@ -39,7 +96,7 @@ const PALMS: Stroke[] = [
   ...moved(HAND, 'translate(120 172)'),
 ]
 
-/** The abilities first shown in Kakin chapters 340–370 (#2097). */
+/** The abilities first shown in Kakin chapters 340–383 (#2097, #2162). */
 export const KAKIN_ABILITY_DRAWINGS = {
   // Mizaistom's warning card held up at a slant, in tint, with open lines
   // round it: he shows it to Kanzai at the meeting, episode 138 / chapter
@@ -59,15 +116,7 @@ export const KAKIN_ABILITY_DRAWINGS = {
   // seen as an ellipse and its underside hatched: it stops Kanzai at the
   // meeting, episode 138 / chapter 321. Nothing is drawn on it.
   'priest-staff': [
-    {
-      d: 'M31.6 172.7 L137.6 32.7 A4.5 2 37.1 0 0 130.4 27.3 L24.4 167.3 A4.5 2 37.1 0 0 31.6 172.7 Z',
-      role: 'accent',
-    },
-    { d: 'M24.4 167.3 A4.5 2 37.1 0 1 31.6 172.7', role: 'soft' },
-    {
-      d: 'M50 152 l6 4 M68 128 l6 4 M86 104 l6 4 M104 80 l6 4 M122 56 l6 4',
-      role: 'ambient',
-    },
+    ...accented(SAIYU_STAFF),
     { d: 'M142 22 l8 -6 M148 36 l10 -2', role: 'ambient' },
     { d: 'M4 178 H156', role: 'ambient', dashed: true },
     shadow(80, 186, 56),
@@ -187,6 +236,185 @@ export const KAKIN_ABILITY_DRAWINGS = {
     },
     {
       d: 'M30 60 q-8 12 -4 26 M130 60 q8 12 4 26 M48 166 q14 10 32 8 M112 166 q-14 10 -32 8',
+      role: 'ambient',
+    },
+  ],
+  // Kakin, chapters 371–383 (#2162).
+
+  // A bed in 3/4, its pillow and blanket soft, and an open hand in tint
+  // rising over it with open lines round it: The Touch, the double a
+  // bodyguard sends out while he lies in bed, which smothers Momoze in
+  // chapter 368. Nothing is drawn of who lies there.
+  'the-touch': [
+    { d: 'M20 132 L96 112 L146 126 L70 148 Z' },
+    { d: 'M20 132 V144 L70 162 V148 M70 162 L146 140 V126' },
+    {
+      d: 'M30 132 C26 124 40 118 52 121 C62 124 60 132 52 134 C44 136 34 138 30 132 Z M64 136 C84 128 104 134 128 126',
+      role: 'soft',
+    },
+    { d: 'M24 146 V170 M68 162 V186 M142 142 V164' },
+    ...accented(moved(HAND, 'translate(86 106) scale(0.8)')),
+    {
+      d: 'M44 44 l-10 -4 M40 66 h-12 M124 40 l10 -6 M126 64 h12',
+      role: 'ambient',
+    },
+    shadow(82, 190, 64),
+  ],
+  // Hanzo's suit floating clear of the ground, its outline in tint and the
+  // tie soft, with open lines where it flickers: Hanzo Skill 4, the double
+  // of himself he sends out through walls while his body sleeps, chapter
+  // 372.
+  'hanzo-skill-4': [
+    ...moved(
+      accented(softened(HANZO_SUIT)),
+      'translate(80 88) scale(0.74) translate(-73 -111)',
+    ),
+    { d: 'M14 52 l-6 -6 M10 96 h-8 M146 52 l6 -6 M150 96 h8', role: 'ambient' },
+    shadow(80, 186, 36),
+  ],
+  // Benjamin's right palm held up to us, the three stars below its fingers
+  // in tint and open lines round the two that hold an inherited ability:
+  // Benjamin Baton, chapter 373. Which fingers the stars sit under is a
+  // frame check.
+  'benjamin-baton': moved(
+    BENJAMIN_PALM,
+    'translate(80 100) scale(1.5) translate(-83 -66)',
+  ),
+  // The huge cat side on, its tail tip turned white and the drop of life
+  // falling from it in tint: Cat's Name, which crushes Musse and brings
+  // Camilla back, chapter 373. Its pose is a frame check. No face.
+  'cats-name': [
+    ...moved(
+      CAMILLA_CAT.map((stroke) =>
+        stroke.d === CAT_DROP ? { ...stroke, role: 'accent' as const } : stroke,
+      ),
+      'translate(80 94) scale(1.25) translate(-90 -63)',
+    ),
+    shadow(80, 166, 58),
+  ],
+  // A left palm held out to us in tint, with open lines pushing out from
+  // it: Air Blow, which Vincent readies in his left palm against Bill,
+  // chapter 364, named when Benjamin inherits it, chapter 373. What it
+  // does is not shown.
+  'air-blow': [
+    ...accented(moved(HAND, 'translate(90 178) scale(1.3)')),
+    {
+      d: 'M28 64 C16 88 16 120 28 144 M138 64 C150 88 150 120 138 144',
+      role: 'ambient',
+    },
+    { d: 'M40 40 C60 26 100 26 120 40', role: 'ambient' },
+  ],
+  // The small rounded door of the playground tunnel set in a wall, its
+  // outline in tint and the handle on the left: Magical Worm, the door of
+  // Fugetsu's Guardian Spirit Beast, which first appears to her in chapter
+  // 374 (named in 383).
+  'magical-worm': [
+    ...accented(
+      moved(
+        FUGETSU_DOOR.slice(0, 3),
+        'translate(80 112) scale(1.5) translate(-80 -67)',
+      ),
+    ),
+    {
+      d: 'M116 70 l9 -6 M116 94 l9 -6 M116 118 l9 -6 M116 142 l9 -6',
+      role: 'ambient',
+    },
+    { d: 'M4 174 H156', role: 'ambient' },
+  ],
+  // Morena's crown of thorns made small, in tint, before two rows of plain
+  // figures, with the open lines of Contagion round them: she kisses each
+  // of her twenty-two followers to pass on her ability, chapter 378. No
+  // faces.
+  'contagion': [
+    ...moved(MORENA_CROWN, 'translate(80 152) scale(0.6) translate(-80 -110)'),
+    {
+      d: `${circle(26, 52, 6)} ${circle(44, 52, 6)} ${circle(62, 52, 6)} ${circle(80, 52, 6)} ${circle(98, 52, 6)} ${circle(116, 52, 6)} ${circle(134, 52, 6)}`,
+      role: 'soft',
+    },
+    {
+      d: 'M17 74 Q26 60 35 74 M35 74 Q44 60 53 74 M53 74 Q62 60 71 74 M71 74 Q80 60 89 74 M89 74 Q98 60 107 74 M107 74 Q116 60 125 74 M125 74 Q134 60 143 74',
+      role: 'soft',
+    },
+    {
+      d: `${circle(35, 90, 7)} ${circle(57, 90, 7)} ${circle(80, 90, 7)} ${circle(103, 90, 7)} ${circle(125, 90, 7)}`,
+    },
+    {
+      d: 'M24 116 Q35 98 46 116 M46 116 Q57 98 68 116 M69 116 Q80 98 91 116 M92 116 Q103 98 114 116 M114 116 Q125 98 136 116',
+    },
+    CONTAGION,
+    shadow(80, 182, 44),
+  ],
+  // Two hands held up facing each other, in tint, the aura focused between
+  // them drawn as open lines: Predator, which Rihan breathes out to swallow
+  // Salé-salé's Guardian Spirit Beast, chapter 381. The Predator's shape
+  // is a frame check, so it is not drawn.
+  'predator': moved(
+    [
+      {
+        d: 'M44 112 C38 92 38 66 44 46 Q48 36 56 40 C60 56 60 70 58 80 C64 76 72 78 70 86 C68 94 60 98 58 104 L58 112 M116 112 C122 92 122 66 116 46 Q112 36 104 40 C100 56 100 70 102 80 C96 76 88 78 90 86 C92 94 100 98 102 104 L102 112',
+        role: 'accent',
+      },
+      {
+        d: 'M46 58 Q52 56 58 60 M44 72 Q50 70 58 74 M114 58 Q108 56 102 60 M116 72 Q110 70 102 74',
+        role: 'soft',
+      },
+      {
+        d: 'M68 62 C74 52 86 52 92 62 M64 78 C72 68 88 68 96 78 M68 94 C74 86 86 86 92 94 M80 50 C76 40 84 32 80 20',
+        role: 'ambient',
+      },
+      { d: 'M42 112 H60 M100 112 H118', role: 'soft' },
+    ],
+    'translate(80 104) scale(1.4) translate(-80 -70)',
+  ),
+  // A Stinger Ball made large: the orb in tint, its four wings and the
+  // needle under it, with open lines for the buzz only Nen users hear:
+  // Stand by Me, which Yushohi starts by attaching one to Fugetsu, chapter
+  // 381 (named in 414).
+  'stand-by-me': [
+    ...moved(STINGER_BALL, 'translate(80 86) scale(3.4) translate(-128 -60)'),
+    {
+      d: 'M20 132 q-6 -8 0 -16 M12 138 q-10 -14 0 -28 M140 132 q6 -8 0 -16 M148 138 q10 -14 0 -28',
+      role: 'ambient',
+    },
+    shadow(80, 180, 26),
+  ],
+  // Shikaku's two hands made small framing a larger card of aura, the
+  // card in tint and hatched both ways as it darkens: Culdcept, which he
+  // forms against Halkenburg's arrow, chapter 382.
+  'culdcept': moved(
+    [
+      ...moved(SHIKAKU_HAND, 'matrix(0.7 0 0 0.7 9 48.5)'),
+      ...moved(SHIKAKU_HAND, 'matrix(-0.7 0 0 -0.7 151 127.5)'),
+      { d: 'M44 40 H116 V136 H44 Z', role: 'accent' },
+      {
+        d: 'M48 64 l20 -20 M48 92 l48 -48 M48 120 l64 -64 M64 132 l48 -48 M92 132 l20 -20',
+        role: 'ambient',
+      },
+      {
+        d: 'M52 44 l20 20 M80 44 l32 32 M48 68 l44 44 M48 104 l28 28',
+        role: 'ambient',
+      },
+    ],
+    SHIKAKU_TILT,
+  ),
+  // The bow of Halkenburg's aura drawn, in tint, the arrow of his guards'
+  // aura on its string and open lines round it: Grimmel the Dissonance,
+  // first shot at Shikaku, chapter 382 (named in 403).
+  'grimmel-the-dissonance': accented(
+    moved(HALKENBURG_BOW, 'translate(80 100) scale(1.2) translate(-70 -61)'),
+  ),
+  // Kacho's headphones, their band in tint, above Fugetsu's glass harp made
+  // small, with open lines round the headphones: Without You, by which
+  // Kacho's Guardian Spirit Beast takes her form when she dies and stays by
+  // her sister, chapter 383. No face.
+  'without-you': [
+    ...moved(softened(FUGETSU_HARP), BESIDE_THE_BEAST),
+    ...moved(
+      KACHO_HEADPHONES,
+      'translate(80 80) scale(0.72) translate(-80 -104)',
+    ),
+    {
+      d: 'M22 56 l-8 -4 M20 86 h-10 M138 56 l8 -4 M140 86 h10',
       role: 'ambient',
     },
   ],

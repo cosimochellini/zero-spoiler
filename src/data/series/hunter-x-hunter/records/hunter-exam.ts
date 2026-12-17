@@ -1412,6 +1412,20 @@ const earlyExam: HunterSaga = {
           },
         },
       ],
+      // Kakin (#2162): Hanzo Skill 4, the double he sends out while his body
+      // sleeps, is the first Nen the story shows him use, chapter 372. His
+      // type is told only outside the story.
+      nen: [
+        { episode: 148, chapter: 372, source: 'chapter', value: 'unknown' },
+      ],
+      ability: [
+        {
+          episode: 148,
+          chapter: 372,
+          source: 'chapter',
+          value: ['hanzo-skill-4'],
+        },
+      ],
     },
     'nicholas': {
       relationships: hunterExamRelationships.nicholas,
@@ -1529,7 +1543,16 @@ const earlyExam: HunterSaga = {
       nen: wingsPupil('transmuter'),
       // Chimera Ant (#2095): Thunderbolt stuns Rammot, chapter 191 and
       // episode 81.
-      ability: [{ episode: 81, chapter: 191, value: ['thunderbolt'] }],
+      // Godspeed's two functions, Whirlwind and Speed of Lightning, against
+      // Youpi, chapter 281 and episode 119 (#2147).
+      ability: [
+        { episode: 81, chapter: 191, value: ['thunderbolt'] },
+        {
+          episode: 119,
+          chapter: 281,
+          value: ['thunderbolt', 'whirlwind', 'speed-of-lightning'],
+        },
+      ],
       affiliation: [
         {
           episode: 4,
@@ -1826,6 +1849,54 @@ const earlyExam: HunterSaga = {
       // in to save the Queen, chapter 215 and episode 92, the first scene
       // the synopses show him using it in.
       nen: [{ episode: 92, chapter: 215, value: 'unknown' }],
+      // Chimera Ant (#2147): the bodhisattva's palm strikes Pitou away,
+      // chapter 264 and episode 111; then its First and Third Hands against
+      // the King, chapters 288 and 290, both in episode 122, so the first is
+      // the manga's alone; the Ninety-Ninth Hand, chapter 291 and episode
+      // 125; and the Zero Hand, chapter 297 and episode 126.
+      ability: [
+        {
+          episode: 111,
+          chapter: 264,
+          value: ['hundred-type-guanyin-bodhisattva'],
+        },
+        {
+          episode: 122,
+          chapter: 288,
+          source: 'chapter',
+          value: ['hundred-type-guanyin-bodhisattva', 'first-hand'],
+        },
+        {
+          episode: 122,
+          chapter: 290,
+          value: [
+            'hundred-type-guanyin-bodhisattva',
+            'first-hand',
+            'third-hand',
+          ],
+        },
+        {
+          episode: 125,
+          chapter: 291,
+          value: [
+            'hundred-type-guanyin-bodhisattva',
+            'first-hand',
+            'third-hand',
+            'ninety-ninth-hand',
+          ],
+        },
+        {
+          episode: 126,
+          chapter: 297,
+          value: [
+            'hundred-type-guanyin-bodhisattva',
+            'first-hand',
+            'third-hand',
+            'ninety-ninth-hand',
+            'zero-hand',
+          ],
+        },
+      ],
       relationships: [
         ...NETERO_ROWS,
         {

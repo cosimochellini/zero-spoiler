@@ -129,6 +129,12 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       // Her Hatsu makes the coffee overflow and Gon realizes she is an
       // Enhancer like him, chapter 200 and episode 86 (#2095).
       nen: [{ episode: 86, chapter: 200, value: 'enhancer' }],
+      // Black Widow against Killua, chapter 293 and episode 124; Wink Blue
+      // shows her Pouf's clone coming, chapter 301 and episode 128 (#2147).
+      ability: [
+        { episode: 124, chapter: 293, value: ['black-widow'] },
+        { episode: 128, chapter: 301, value: ['black-widow', 'wink-blue'] },
+      ],
       chronicle: [
         ...chimeraAntPhase2Chronicles['palm-siberia'],
         ...chimeraAntPhase3Chronicles['palm-siberia'],
@@ -321,7 +327,12 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       // His pipe's smoke forms rabbits, chapter 202 and episode 86; chapter
       // 244 names it Deep Purple (#2095).
       nen: [{ episode: 86, chapter: 202, value: 'unknown' }],
-      ability: [{ episode: 86, chapter: 202, value: ['deep-purple'] }],
+      // Smoky Jail shuts Pouf in with him, chapter 270 and episode 113
+      // (#2147).
+      ability: [
+        { episode: 86, chapter: 202, value: ['deep-purple'] },
+        { episode: 113, chapter: 270, value: ['deep-purple', 'smoky-jail'] },
+      ],
       chronicle: [
         ...chimeraAntPhase2Chronicles['morel-mackernasey'],
         ...chimeraAntPhase3Chronicles['morel-mackernasey'],

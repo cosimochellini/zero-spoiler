@@ -390,6 +390,17 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       // He offers to keep watch with his own En while Pitou operates,
       // chapter 250 and episode 105 (#2146).
       nen: [{ episode: 105, chapter: 250, value: 'unknown' }],
+      // Spiritual Message on Morel inside the smoke, chapter 270 and
+      // episode 113; Beelzebub, the hundreds of small copies he breaks into,
+      // chapter 284 and episode 120 (#2147).
+      ability: [
+        { episode: 113, chapter: 270, value: ['spiritual-message'] },
+        {
+          episode: 120,
+          chapter: 284,
+          value: ['spiritual-message', 'beelzebub'],
+        },
+      ],
       chronicle: [
         ...chimeraAntPhase2Chronicles.shaiapouf,
         ...chimeraAntPhase3Chronicles.shaiapouf,
@@ -428,6 +439,10 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'menthuthuyoupi': {
+      // Episode 112 has him shape-shift by his Nen ability on the stairs;
+      // chapter 267 first tells his aura, which Knuckle cannot measure
+      // (#2147). Chapter 266 grows his arms without naming Nen.
+      nen: [{ episode: 112, chapter: 267, value: 'unknown' }],
       chronicle: [
         ...chimeraAntPhase2Chronicles.menthuthuyoupi,
         ...chimeraAntPhase4Chronicles.menthuthuyoupi,
@@ -550,9 +565,12 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
     },
     'meruem': {
       // The anime has him release a surge of aura as he plays Komugi,
-      // episode 108; the manga's chapters 257–260 do not (#2146).
+      // episode 108; the manga's chapters 257–260 do not (#2146). The
+      // manga's row opens where Pitou feels the full weight of his aura over
+      // the wounded Komugi, chapter 267 (#2147).
       nen: [
         { episode: 108, chapter: 257, value: 'unknown', source: 'episode' },
+        { episode: 112, chapter: 267, value: 'unknown', source: 'chapter' },
       ],
       chronicle: [
         ...chimeraAntPhase2Chronicles.meruem,
