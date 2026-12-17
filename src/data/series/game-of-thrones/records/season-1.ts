@@ -11026,16 +11026,16 @@ export const SEASON_1_PLACES: Record<
         episode: 57,
         chapter: 259,
         value: {
-          it: 'I Frey assediano il castello, che Brynden Tully tiene contro di loro. Jaime Lannister arriva con delle truppe per mettere fine all’assedio.',
-          en: 'The Freys besiege the castle, which Brynden Tully holds against them. Jaime Lannister arrives with troops to bring the siege to an end.',
+          it: 'I Frey assediano il castello, che Brynden Tully tiene contro di loro. Jaime Lannister arriva per mettere fine all’assedio.',
+          en: 'The Freys besiege the castle, which Brynden Tully holds against them. Jaime Lannister arrives to bring the siege to an end.',
         },
       },
       {
         episode: 58,
         chapter: 270,
         value: {
-          it: 'Edmure Tully torna nel castello e ordina alla guarnigione di arrendersi. Il castello passa ai Lannister e ai Frey senza una battaglia.',
-          en: 'Edmure Tully goes back into the castle and orders the garrison to yield. The castle passes to the Lannisters and the Freys without a battle.',
+          it: 'Edmure Tully viene rimandato nel castello e lo cede. Delta delle Acque passa ai Lannister e ai Frey senza una battaglia.',
+          en: 'Edmure Tully is sent back into the castle and yields it. Riverrun passes to the Lannisters and the Freys without a battle.',
         },
       },
     ],

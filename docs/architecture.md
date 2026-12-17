@@ -729,8 +729,9 @@ Clegane in the show, and in the books Jaime and Brienne through Jaime's one
 chapter (320) and the report of Cersei I (326). Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-riverlands-and-iron-islands.md`.
 The check of the earlier records (#1990) rewords Euron's opening role to hold
-after his crowning, steps Edmure in the show (58 and 60), and adds the siege and
-the surrender of Riverrun as visits in both media.
+after his crowning, steps Edmure in the show (58 and 60) and Rolph Spicer,
+Harwin and Bronn in the books (270, 161 and 262), and adds the siege and the
+surrender of Riverrun as visits in both media.
 
 Its Dorne and Reach group (#1961) files Randyll Tarly, in season 2 where his
 book gate falls (56 / 96); his drawing waits for #1962. In the show it steps

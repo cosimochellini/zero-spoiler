@@ -88,9 +88,16 @@ const STEPS: {
 ]
 
 /** The siege and the surrender of Riverrun, in both media. */
-const VISITS: { chapter: number; en: string; episode: number }[] = [
-  { episode: 57, chapter: 259, en: 'The Freys besiege the castle' },
-  { episode: 58, chapter: 270, en: 'orders the garrison to yield' },
+const VISITS: {
+  chapter: number
+  episode: number
+  locale: 'en' | 'it'
+  text: string
+}[] = [
+  { episode: 57, chapter: 259, locale: 'en', text: 'The Freys besiege' },
+  { episode: 57, chapter: 259, locale: 'it', text: 'I Frey assediano' },
+  { episode: 58, chapter: 270, locale: 'en', text: 'the castle and yields it' },
+  { episode: 58, chapter: 270, locale: 'it', text: 'nel castello e lo cede' },
 ]
 
 /**
@@ -139,9 +146,9 @@ function seen(id: string, field: Field, bookmark: Bookmark): unknown {
 }
 
 /** Riverrun's page as this reader is sent it. */
-function riverrunAt(bookmark: Bookmark): string {
+function riverrunAt(bookmark: Bookmark, locale: 'en' | 'it'): string {
   return JSON.stringify(
-    placePage('riverrun', readerFor(archive, bookmark, 'en')) ?? null,
+    placePage('riverrun', readerFor(archive, bookmark, locale)) ?? null,
   )
 }
 
@@ -217,8 +224,11 @@ describe('the siege of Riverrun', () => {
     VISITS.flatMap((visit) =>
       sidesOf(visit, archive.series).map((side) => ({ ...visit, ...side })),
     ),
-  )('tells “$en” at its $unit, not one before', ({ before, en, reached }) => {
-    expect(riverrunAt(before)).not.toContain(en)
-    expect(riverrunAt(reached)).toContain(en)
-  })
+  )(
+    'tells “$text” at its $unit, not one before',
+    ({ before, locale, reached, text }) => {
+      expect(riverrunAt(before, locale)).not.toContain(text)
+      expect(riverrunAt(reached, locale)).toContain(text)
+    },
+  )
 })
