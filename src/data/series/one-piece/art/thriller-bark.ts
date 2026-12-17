@@ -9,28 +9,27 @@ import { circle, dots, ellipse, SEA, shadow } from '~/lib/svg/primitives'
 /** Perona's parasol, tipped as if over her shoulder. */
 const PARASOL_TILT = 'rotate(-24 80 112)'
 
-/**
- * Brook's violin standing in 3/4, the rib on its far side hatched. The 517
- * drawing keeps it and lays the guitar across it.
- */
+/** Brook's violin, with the C-bouts cut deep enough to read on a tile. */
 const BROOK_VIOLIN: Stroke[] = [
   {
-    d: 'M78 64 C60 64 52 74 56 90 C60 96 62 100 58 106 C48 116 48 140 62 148 C70 153 86 153 94 148 C108 140 108 116 98 106 C94 100 96 96 100 90 C104 74 96 64 78 64 Z',
+    d: 'M74 70 C54 66 40 83 48 101 L54 101 Q67 114 44 123 L49 127 C28 155 52 172 78 172 C104 172 128 155 107 127 L112 123 Q89 114 102 101 L108 101 C116 83 102 66 82 70',
   },
   {
-    d: 'M83 65 C101 65 109 75 105 91 C101 97 99 101 103 107 C113 117 113 141 99 149 C95 151.4 90 153 86 153.6',
+    d: 'M99 73 Q122 81 114 105 L108 105 Q102 113 115 119 M114 130 C132 156 111 178 79 178',
+    role: 'soft',
   },
   {
-    d: 'M101 76 l5 -1.5 M104.5 116 l5 -1.5 M105.5 128 l5 -1.5 M103 140 l5 -1.5',
+    d: 'M110 88 l6 2 M109 98 l6 2 M116 143 l6 2 M114 154 l5 3 M107 163 l5 4',
     role: 'ambient',
   },
-  { d: 'M74 64 V30 M82 64 V30' },
-  { d: 'M74 30 C72 20 78 16 82 20 C86 24 80 28 78 24' },
-  { d: 'M74 36 h-6 M82 36 h6 M74 44 h-6 M82 44 h6' },
-  { d: 'M76.5 40 V136 M79.5 40 V136', role: 'ambient' },
-  { d: 'M70 122 h16', role: 'soft' },
-  { d: 'M74 136 L72 147 H84 L82 136 Z', role: 'soft' },
-  { d: 'M66 104 q-5 10 3 20 M90 104 q5 10 -3 20', role: 'accent' },
+  { d: 'M72 96 L74 33 Q68 16 80 15 C94 15 88 32 80 24 M82 34 L84 96 H72' },
+  { d: 'M73 40 h-9 M83 40 h9 M73 51 h-9 M83 51 h9' },
+  { d: 'M78 40 V144', role: 'ambient' },
+  { d: 'M68 134 Q78 130 88 134 M71 144 H85 L81 166 H75 Z', role: 'soft' },
+  {
+    d: 'M65 108 C55 104 70 137 55 134 M91 108 C101 104 86 137 101 134 M58 120 h7 M91 120 h7',
+    role: 'accent',
+  },
 ]
 
 /** The plate flying off the top of the stack. */
@@ -172,16 +171,21 @@ export const thrillerBarkArt = {
     ...SEA.slice(1),
   ],
 
-  // His violin in 3/4, the rib showing on the far side and hatched, the bow
-  // laid across it; the f-holes take the colour. He plays it from 338. No
-  // shadow under it: Moria took his, and ch. 443 (ep 338) shows it gone. In
-  // `thrillerBarkRedrawn` the shadow is back from 362 and the Soul King's
-  // guitar lies across the same violin from 517.
+  // His top hat and violin, the bow beside the strings. No shadow until
+  // he gets it back at 362 (ch. 467).
   'brook': [
-    ...BROOK_VIOLIN,
-    { d: 'M26 176 L134 44' },
-    { d: 'M30 180 L138 48', role: 'ambient' },
-    { d: 'M28 178 l4 4 M134 44 l4 4', role: 'soft' },
+    ...moved(BROOK_VIOLIN, 'translate(-8 0) rotate(16 78 100)'),
+    ...moved(
+      [
+        { d: ellipse(36, 34, 20, 6) },
+        { d: 'M16 34 L20 61 Q36 68 52 61 L56 34 M19 52 Q36 59 53 52' },
+        { d: 'M19 57 C-8 59 17 75 36 73 C55 75 80 59 53 57' },
+        { d: 'M23 41 l1 7 M30 43 l1 7', role: 'ambient' },
+      ],
+      'translate(-3 -10) rotate(-18 36 50)',
+    ),
+    { d: 'M104 174 Q125 98 149 37 L154 44 L146 46' },
+    { d: 'M154 44 L114 161 L108 159 M115 157 L110 172 L105 170', role: 'soft' },
   ],
 
   // Her parasol, open and tilted in 3/4: the dome with two small devil
@@ -759,9 +763,6 @@ const SHADOW_STRIP = MORIA_SCISSORS.slice(8)
 const COAT_FALLEN =
   'translate(80 140) rotate(-86) scale(0.74) translate(-80 -91)'
 
-/** Brook's violin, moved up and right to make room for the guitar. */
-const VIOLIN_UP = 'translate(10 -6)'
-
 /** The mast mansion, laid on its side behind the wall. */
 const TOPPLED = 'rotate(15 81 40)'
 /**
@@ -808,9 +809,6 @@ const LOLA_HAT_AND_VEIL: Stroke[] = [
 ]
 /** The real Lola, moved left and made smaller to leave room for the flag. */
 const BESIDE_THE_FLAG = 'translate(-10 10) scale(0.86)'
-
-/** Brook's guitar, drawn lying flat and tilted to where the bow lay. */
-const GUITAR = 'translate(-6 6) rotate(-50 80 110)'
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const thrillerBarkRedrawn: Redrawings = {
@@ -921,53 +919,62 @@ export const thrillerBarkRedrawn: Redrawings = {
     },
   ],
 
-  // The same violin and bow with a shadow beneath them again: Zoro beats
-  // Ryuma and Brook's shadow comes home at 362 (ch. 467). Then the same
-  // violin, still upright, the Soul King's guitar laid across it where the
-  // bow was: a shark's head for a body, jaws open on its teeth, gills and two
-  // fins for horns, and the shadow under both. He plays it at his farewell
-  // concert at 517 (ch. 598).
+  // The shadow returns after Ryuma's defeat. At his farewell concert
+  // (517, ch. 598) he wears heart shades and plays his shark guitar.
   'brook': [
     {
       episode: 362,
       chapter: 467,
-      value: [...thrillerBarkArt.brook, shadow(84, 166, 32)],
+      value: [...thrillerBarkArt.brook, shadow(70, 185, 48)],
     },
     {
       episode: 517,
       chapter: 598,
       value: [
-        ...BROOK_VIOLIN.map((stroke) => ({ ...stroke, transform: VIOLIN_UP })),
-        {
-          d: 'M54 104 C44 94 24 88 8 92 C0 94 -8 100 -10 106 L16 111 L0 119 C8 129 38 128 54 116',
-          transform: GUITAR,
-        },
-        {
-          d: 'M-6 107 l2 4 l2 -3.4 l2 4 l2 -3.2 l2 4 l2 -3 l2 3.6 M3 117 l1 -4 l2 3 l1 -4 l2 3 l1 -4 l2 2.6',
-          role: 'soft',
-          transform: GUITAR,
-        },
-        { d: 'M14 96 q-2 4 0 8', role: 'soft', transform: GUITAR },
-        {
-          d: 'M26 96 q-3 11 0 24 M33 95 q-3 12 0 26 M40 96 q-3 11 0 24',
-          role: 'soft',
-          transform: GUITAR,
-        },
-        {
-          d: 'M44 98 C48 92 50 86 52 78 L56 104 M44 122 C48 128 50 132 54 140 L56 116',
-          transform: GUITAR,
-        },
-        { d: 'M54 107 H144 M54 113 H144', transform: GUITAR },
-        {
-          d: 'M72 107 v6 M88 107 v6 M104 107 v6 M120 107 v6',
-          role: 'ambient',
-          transform: GUITAR,
-        },
-        {
-          d: 'M144 106 L148 102 H162 Q168 110 162 118 H148 L144 114',
-          transform: GUITAR,
-        },
-        shadow(80, 172, 46),
+        ...moved(
+          [
+            {
+              d: 'M46 47 C20 15 1 36 17 47 C1 58 20 79 46 47 Z M46 47 C72 15 91 36 75 47 C91 58 72 79 46 47 Z',
+              role: 'accent',
+            },
+            {
+              d: 'M39 47 Q25 31 19 39 M53 47 Q67 31 73 39 M17 47 H6 L9 42 M75 47 H86 L83 42',
+              role: 'soft',
+            },
+          ],
+          'rotate(-12 46 47)',
+        ),
+        ...moved(
+          [
+            {
+              d: 'M-5 -80 L-7 -91 Q-3 -102 12 -106 Q19 -107 21 -101 Q12 -100 5 -80 Z',
+            },
+            {
+              d: 'M-6 -94 l-3 -3 M-2 -98 l-3 -4 M2 -101 l-2 -4 M7 -104 l-2 -4 M12 -106 l-1 -4 M17 -105 v-4',
+            },
+            { d: 'M-5 -80 L-6 2 H6 L5 -80' },
+            {
+              d: 'M-5 -70 h10 M-5 -59 h10 M-5 -48 h10 M-6 -38 h12 M-6 -29 h12 M-6 -21 h12 M-6 -13 h12 M-6 -6 h12',
+              role: 'ambient',
+            },
+            {
+              d: 'M-6 0 Q-13 -6 -15 -23 C-24 0 -12 8 -16 19 Q-23 32 -22 45 Q-24 70 -13 86 L-13 100 Q-7 99 -2 89 L0 61 L11 80 Q18 72 21 51 M22 41 Q22 31 16 19 C12 8 24 0 15 -23 Q13 -6 6 0',
+            },
+            {
+              d: 'M-21 36 Q-27 42 -35 42 Q-31 50 -22 51 M16 43 Q25 42 32 35 Q31 48 18 53',
+            },
+            { d: 'M-7 8 H7 M-8 15 H8' },
+            { d: circle(0, 29, 7) },
+            { d: 'M0 -79 V35', role: 'ambient' },
+            {
+              d: 'M-10 45 Q0 37 10 45 M-10 52 Q0 44 10 52 M-10 59 Q0 51 10 59',
+            },
+            { d: circle(-9, 67, 3) },
+            { d: 'M0 66 L5 71 L0 76 L10 79 L-1 84', role: 'soft' },
+          ],
+          'translate(78 98) rotate(36)',
+        ),
+        shadow(65, 186, 49),
       ],
     },
   ],

@@ -105,8 +105,7 @@ const LU_FELD_CIGAR_TILT = 'rotate(-30 80 106)'
 /**
  * The pink bicorne Big Mom wears, in three quarters: the trim along its
  * crest, the ruffled fastener on its side, the back panel showing past the
- * front. Napoleon is drawn as it, and her own drawing sets it down small
- * beside her sweets.
+ * front. Napoleon is drawn as it, and it crowns her cake.
  */
 const BIG_MOM_BICORNE: Stroke[] = [
   {
@@ -128,24 +127,6 @@ const BIG_MOM_BICORNE: Stroke[] = [
     role: 'soft',
   },
 ]
-
-/**
- * The bicorne set down small at the foot of Big Mom's heap of sweets, plain:
- * its trim loses the accent, which goes to the sweets, and the hatching,
- * which would close up at that size.
- */
-function setDownByTheSweets(hat: Stroke[]): Stroke[] {
-  const transform = 'translate(96 118) rotate(12 30 60) scale(0.4)'
-  const plain: Stroke[] = []
-
-  for (const { role, ...stroke } of hat) {
-    if (role !== 'ambient') {
-      plain.push({ ...stroke, ...(role === 'soft' && { role }), transform })
-    }
-  }
-
-  return plain
-}
 
 /**
  * Zunesha side on, wading and facing left: the head with its trunk raised,
@@ -972,37 +953,21 @@ export const wholeCakeArt = {
   // 786.
   'charlotte-pudding': [...PUDDING_TEA, shadow(80, 176, 70)],
 
-  // A heap of the sweets she demands, a wrapped candy, a cupcake and a
-  // lollipop on top, and her bicorne set down at its foot, small and plain:
-  // the same hat Napoleon is drawn as. Her tribute of sweets is the first
-  // thing told of her (571); she rules over her heap at 786.
+  // Her tribute of sweets as a dripping cake crowned by her bicorne.
   'charlotte-linlin': [
+    ...moved(BIG_MOM_BICORNE, 'translate(0 -35)'),
     {
-      d: 'M6 160 C10 140 18 128 30 122 C28 108 38 98 50 100 C54 82 72 74 86 80 C98 70 118 76 120 92 C134 94 142 108 138 122 C136 134 128 142 116 148',
+      d: 'M80 68 C90 64 84 54 76 58 C64 64 73 81 86 76 C104 69 92 44 74 50 C52 57 59 87 81 86',
     },
+    { d: 'M23 104 V154 C23 177 137 177 137 154 V104' },
     {
-      d: `${ellipse(42, 128, 11, 8)} M31 128 l-12 -9 v18 z M53 128 l12 -9 v18 z`,
-      role: 'accent',
-    },
-    {
-      d: `${circle(96, 56, 14)} M96 56 m-7 0 a7 7 0 1 1 7 7 M96 70 V96`,
-      role: 'accent',
-    },
-    {
-      d: 'M64 156 l-6 -28 h40 l-6 28 Z M58 128 C54 108 104 108 98 128',
-      role: 'accent',
-    },
-    { d: 'M68 132 l2 22 M78 132 v22 M88 132 l-2 22', role: 'soft' },
-    {
-      d: 'M14 152 h22 v10 h-22 Z M108 104 C108 96 126 96 126 104 C126 110 108 110 108 104 M110 110 C110 116 124 116 124 110',
+      d: 'M23 115 C23 127 39 118 39 136 C39 148 53 148 53 135 C53 124 64 125 64 134 C64 142 76 142 76 134 C76 124 91 124 91 141 C91 157 106 157 106 138 C106 119 117 137 122 123 Q137 123 137 114',
       role: 'soft',
     },
-    {
-      d: 'M30 140 l6 -6 M40 146 l8 -8 M120 118 l6 -6 M124 128 l8 -8',
-      role: 'ambient',
-    },
-    ...setDownByTheSweets(BIG_MOM_BICORNE),
-    shadow(80, 180, 68),
+    { d: 'M23 148 C40 162 120 162 137 148', role: 'soft' },
+    { d: 'M30 133 v11 M129 130 v14', role: 'ambient' },
+    { d: 'M23 149 C-41 188 201 188 137 149' },
+    shadow(80, 188, 60),
   ],
 
   // His candy cane, the top a flat spiral like a lollipop, in three
@@ -3220,11 +3185,8 @@ export const wholeCakeRedrawn: Redrawings = {
     },
   ],
 
-  // The heap of sweets and the bicorne all plain, and beside them a soul,
-  // pink like smoke, narrowing to a point as it is pulled away (the accent),
-  // a sign of the power rather than the scene: she takes Moscato's lifespan
-  // with Soul Pocus at 789 (ch. 829 p. 13-14). The true chapter is below her
-  // record's 831, so it is pinned there.
+  // Soul Pocus takes Moscato's lifespan at 789 (ch. 829 p. 13-14).
+  // Pinned to her record's first chapter, 831.
   'charlotte-linlin': [
     {
       episode: 789,
@@ -3232,13 +3194,10 @@ export const wholeCakeRedrawn: Redrawings = {
       value: [
         ...softened(wholeCakeArt['charlotte-linlin']),
         {
-          d: 'M32 118 C14 108 12 90 24 80 C34 72 26 60 18 54 C14 44 22 34 30 30 C36 24 40 16 44 6 M60 104 C50 98 48 88 54 80 C60 72 54 62 46 56 C42 50 42 40 44 30 C44 22 44 14 44 6',
+          d: 'M19 63 C-10 48 27 32 12 9 C44 29 22 37 29 45 Q35 40 34 32 Q43 54 19 63 Z',
           role: 'accent',
         },
-        {
-          d: 'M30 96 C34 92 38 86 36 80 M28 62 C32 58 36 52 36 46',
-          role: 'soft',
-        },
+        { d: 'M18 52 Q14 46 21 38', role: 'soft' },
       ],
     },
   ],
