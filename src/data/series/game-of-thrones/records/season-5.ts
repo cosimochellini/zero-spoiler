@@ -1004,14 +1004,57 @@ export const season5: ThronesSaga = {
         // episode and Hizdahr zo Loraq); in Daenerys V (site 302) the peace
         // he promised holds, he is "her betrothed", and she resolves to
         // marry him (A Wiki of Ice and Fire, Chapter 30). Daenerys IV (295)
-        // only makes the match hang on ninety days of peace. The books'
-        // wedding is past this step and waits for stage 6.
+        // only makes the match hang on ninety days of peace.
         {
           episode: 45,
           chapter: 302,
           value: {
             it: 'Promesso sposo della regina Daenerys',
             en: 'Queen Daenerys’s betrothed',
+          },
+        },
+        // Stage 6 (#1988), the books' alone: the show's Hizdahr dies at 49,
+        // still her betrothed. Daenerys weds him in Daenerys VII of A Dance
+        // with Dragons (site 315); he is crowned by Daenerys VIII (322) and
+        // rules alone once she is gone, in The Queensguard (327); Ser
+        // Barristan has put him aside in The Queen's Hand (342), the pair of
+        // his `captured` step (A Wiki of Ice and Fire, Chapters 43, 50, 55
+        // and 70, and Hizdahr zo Loraq). 56, 57 and 58, at the same point of
+        // the stage, order the first three, in the books' own order.
+        {
+          episode: 56,
+          chapter: 315,
+          source: 'chapter',
+          value: {
+            it: 'Marito della regina Daenerys',
+            en: 'Queen Daenerys’s husband',
+          },
+        },
+        {
+          episode: 57,
+          chapter: 322,
+          source: 'chapter',
+          value: {
+            it: 'Re di Meereen, marito della regina Daenerys',
+            en: 'King of Meereen, Queen Daenerys’s husband',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 327,
+          source: 'chapter',
+          value: {
+            it: 'Re di Meereen, al governo della città senza Daenerys',
+            en: 'King of Meereen, ruling the city without Daenerys',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 342,
+          source: 'chapter',
+          value: {
+            it: 'Re di Meereen deposto da ser Barristan',
+            en: 'King of Meereen, deposed by Ser Barristan',
           },
         },
       ],
@@ -1360,9 +1403,10 @@ export const season5: ThronesSaga = {
     // after years away; the books' The Iron Captain (244) has him come to Old
     // Wyk for the kingsmoot, almost three years after Balon banished him
     // (Game of Thrones Wiki, Euron Greyjoy and "The Door"; A Wiki of Ice and
-    // Fire, Chapter 18). His opening role is a captain's in both, since the
-    // show crowns him in the gate episode itself; the books' crown is a
-    // dated step.
+    // Fire, Chapter 18). His opening role tells the throne without the crown
+    // (#1990): the show crowns him in the gate episode itself, and in the
+    // books he already sits in the Seastone Chair before the kingsmoot
+    // (Chapters 1 and 18). The books' crown is a dated step.
     'euron-greyjoy': {
       relationships: season5Relationships['euron-greyjoy'],
       chronicle: season5Chronicles['euron-greyjoy'],
@@ -1371,8 +1415,8 @@ export const season5: ThronesSaga = {
           episode: 55,
           chapter: 244,
           value: {
-            it: 'Capitano degli uomini di ferro',
-            en: 'Ironborn captain',
+            it: 'Capitano degli uomini di ferro, salito sul trono del fratello Balon',
+            en: 'Ironborn captain, who has taken his brother Balon’s throne',
           },
         },
         // The Drowned Man (245): the captains acclaim him king (A Wiki of
@@ -2386,8 +2430,8 @@ export const season5: ThronesSaga = {
     // captain to Nagga's Hill on Old Wyk, where the old kings were chosen
     // (A Wiki of Ice and Fire, Chapter 1, synopsis: a paraphrase of his
     // call, owner check). The kingsmoot is held there in The Drowned Man
-    // (245). The show holds it in season 6, past the stage, and names no
-    // Old Wyk in season 5; episode 41 only orders it.
+    // (245). The show holds its kingsmoot in "The Door" (55), where no line
+    // read says the place (#1990); episode 41 only orders it.
     {
       id: 'old-wyk',
       kind: 'place',
@@ -2557,9 +2601,9 @@ export const season5: ThronesSaga = {
     // (A Wiki of Ice and Fire, Chapter 25, synopsis: a paraphrase, owner
     // check). Cersei III (238) lists it among the places mentioned only
     // (owner check). Brienne reaches it in Brienne VI (257). The show
-    // first goes there in season 6, past the stage; episode 43, which
-    // adapts the chapters before and after Brienne V (24 and 28), only
-    // orders it.
+    // never names it: the villagers of "The Broken Man" (57) live in an
+    // unnamed place of their own (#1990). Episode 43, which adapts the
+    // chapters before and after Brienne V (24 and 28), only orders it.
     {
       id: 'quiet-isle',
       kind: 'place',

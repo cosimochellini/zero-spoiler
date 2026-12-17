@@ -163,8 +163,8 @@ Payne (no change of role the stage tells).
 - **Euron, book lower points.** Theon names him aloud in A Clash of Kings (98)
   and Robb in A Storm of Swords (189); The Prophet (227) reports his return in
   narration. The gate is his first appearance (244).
-- **Euron, show role.** A show reader at 55 sees "Ironborn captain" after the
-  crowning, until stage 6 adds the show's own step.
+- **Euron, show role.** The show crowns him at 55, his gate, where no second
+  step can sit. #1990 reworded the opening role to hold after the crowning.
 - **Nimble Dick, lower point.** Brienne II (235): a dwarf brother sends Brienne
   to look for him, reported, not quoted. If that counts, the gate is 235.
   Whether the record should be "Dick Crabb" is also open.
@@ -224,8 +224,8 @@ Group steps checked, with no stage added:
 - **Roles:** Jaime at Riverrun (253, 270), Brynden's escape (270), Emmon as lord
   (270), Daven (270), Addam (253), Asha at the kingsmoot and in flight (237,
   245, 255), Victarion sent east (255) and Euron as king (245). No page read
-  crowns Euron in A Feast for Crows, and the show's crowning at 55 waits for
-  stage 6.
+  crowns Euron in A Feast for Crows, and the show's crowning at 55 is told by
+  his opening role (#1990).
 - **Already drawn:** Rorge's death (263), Biter's (268), Beric's (268), Ryman
   Frey's (270), Lem's helm (268).
 

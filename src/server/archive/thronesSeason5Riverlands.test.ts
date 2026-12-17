@@ -44,7 +44,10 @@ const RECORDS: {
     id: 'euron-greyjoy',
     episode: 55,
     chapter: 244,
-    role: { en: 'Ironborn captain', it: 'Capitano degli uomini di ferro' },
+    role: {
+      en: 'Ironborn captain, who has taken his brother Balon’s throne',
+      it: 'Capitano degli uomini di ferro, salito sul trono del fratello Balon',
+    },
     affiliation: { en: 'House Greyjoy', it: 'Casa Greyjoy' },
     status: 'alive',
   },

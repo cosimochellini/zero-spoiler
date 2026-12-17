@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex'
-import type { ReactElement, ReactNode } from 'react'
+import { type ReactElement, type ReactNode, useRef } from 'react'
 
 import { searchStyles as styles } from '~/components/SearchField.styles'
 import { Button } from '~/components/ui/Button'
@@ -45,6 +45,7 @@ export function SearchField({
   query,
   status,
 }: SearchFieldProps): ReactElement {
+  const inputRef = useRef<HTMLInputElement>(null)
   return (
     <search {...stylex.props(styles.search)}>
       <label
@@ -61,6 +62,7 @@ export function SearchField({
             onQuery(event.target.value)
           }}
           placeholder={placeholder}
+          ref={inputRef}
           spellCheck={false}
           type="search"
           value={query}
@@ -71,6 +73,7 @@ export function SearchField({
           label={clearLabel}
           onClear={() => {
             onQuery('')
+            inputRef.current?.focus()
           }}
         />
       </div>

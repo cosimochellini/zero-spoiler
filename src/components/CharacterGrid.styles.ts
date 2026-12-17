@@ -10,6 +10,14 @@ import { color, font, leading, rule, space, text } from '~/styles/tokens.stylex'
  * move.
  */
 export const styles = stylex.create({
+  announcement: {
+    overflow: 'hidden',
+    clipPath: 'inset(50%)',
+    position: 'absolute',
+    whiteSpace: 'nowrap',
+    height: '1px',
+    width: '1px',
+  },
   book: { gap: space.xl2, display: 'grid' },
 
   // The two parts of the book, each with an inventory heading: the crests,
