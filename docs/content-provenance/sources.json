@@ -20112,6 +20112,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736322",
       "contentSha256": "de54b7b7c46ecc6f2379464558b9e6d725d328a3c8a588269a569c60480c6fe1"
     },
+    "got-en-Riverrun-717711.json": {
+      "locale": "en",
+      "title": "Riverrun",
+      "revision": 717711,
+      "revisionDate": "2026-01-02T06:59:54Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Riverrun",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717711",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717711",
+      "contentSha256": "2a9385dd6b01e1ffd535e9f52732a09479347c71da9fd244c06523da6a5c4df5"
+    },
     "got-en-Robar_Royce-721531.json": {
       "locale": "en",
       "title": "Robar Royce",
@@ -35792,6 +35802,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27477",
       "contentSha256": "fa4c91732cada9207a3ab33d3605e38dad39fb65e27a1729405f1e4a6239cb04"
     },
+    "iaf-en-Old_Wyk-18777.json": {
+      "locale": "en",
+      "title": "Old Wyk",
+      "revision": 18777,
+      "revisionDate": "2017-04-26T12:42:31Z",
+      "url": "https://iceandfire.fandom.com/wiki/Old_Wyk",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=18777",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=18777",
+      "contentSha256": "8a55c861dde4c12e15235459f902997873cef5ad2eac6da2f5dbc2f7d8a14332"
+    },
     "iaf-en-Oldtown-20989.json": {
       "locale": "en",
       "title": "Oldtown",
@@ -36061,6 +36081,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27197",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27197",
       "contentSha256": "366c6a78df46de5c59b782c83c47377c9456022b654b7a40611ab94585491549"
+    },
+    "iaf-en-Quiet_Isle-16676.json": {
+      "locale": "en",
+      "title": "Quiet Isle",
+      "revision": 16676,
+      "revisionDate": "2016-06-30T21:02:14Z",
+      "url": "https://iceandfire.fandom.com/wiki/Quiet_Isle",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16676",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16676",
+      "contentSha256": "cabf607509c53f0b9dd4dd27988ccd129915d5ad0a3904ecd829a45e1d4a3c44"
     },
     "iaf-en-Qyburn-27013.json": {
       "locale": "en",

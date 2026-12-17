@@ -3464,7 +3464,7 @@ export const season5Relationships = {
   ],
   // The books: The Iron Captain (244), his gate; The Drowned Man (245);
   // The Reaver (255). His show gate is "The Door" (55), and his show cards
-  // wait for stage 6.
+  // are #1970's.
   'euron-greyjoy': [
     {
       episode: 55,
