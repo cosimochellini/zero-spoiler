@@ -337,11 +337,12 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       // He spies for Hagya's squad from chapter 235 / episode 100 and
       // guides Ikalgo's shots in chapter 238 / episode 101, but the anime
       // opens Hagya only at 106 (chapter 252's scene): each medium keeps
-      // its own snapshots, so no entry vouches for a false pair.
+      // its own snapshots, so no entry vouches for a false pair. The card
+      // tells of his dragonflies, first shown in chapter 237 (#2157).
       relationships: [
         {
           episode: 100,
-          chapter: 235,
+          chapter: 237,
           source: 'chapter',
           value: [flutterRows.hagya],
         },

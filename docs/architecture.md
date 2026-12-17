@@ -1123,8 +1123,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
-| Chronicle stories         | 964, for 237 characters                                 |
-| Dated timelines           | 2806                                                    |
+| Chronicle stories         | 999, for 243 characters                                 |
+| Dated timelines           | 2812                                                    |
 | Affiliation steps         | 833                                                     |
 | Status steps              | 820                                                     |
 | Origins that link a place | 124                                                     |
@@ -1140,7 +1140,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 463, one per record, plus 180 redrawings of 127 records |
+| Line drawings             | 463, one per record, plus 184 redrawings of 127 records |
 | Chronicle stories         | 1076, for 333 characters                                |
 | Dated timelines           | 1634                                                    |
 | Affiliation steps         | 508                                                     |
