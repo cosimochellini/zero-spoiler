@@ -55,6 +55,16 @@ const MOVED: Moved[] = [
     'Marines, ensign',
   ],
   ['wapol', 89, 151, 'King of Drum, in exile', 'Deposed'],
+  // #2151: Krieg tells Zeff's past at ch 48 / ep 23. Jango enlists in the
+  // cover of ch 172 and is first seen a Marine in ep 128, one entry each.
+  [
+    'zeff',
+    23,
+    48,
+    'Baratie, owner and head chef',
+    'Former pirate captain, now a chef',
+  ],
+  ['jango', 128, 172, 'Black Cat Pirates', 'Marines'],
   ['mr-3', 512, 593, 'Former Baroque Works officer agent', 'Buggy’s crew'],
   [
     'marco',
