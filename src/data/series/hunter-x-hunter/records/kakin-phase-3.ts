@@ -65,6 +65,9 @@ const FILINGS: Filing[] = [
         en: 'He tells him not to interfere with his mission.',
       }),
     ],
+    // His En covers Woble's quarters at 367, before he is named; the row
+    // opens at his gate (#2162).
+    later: { nen: [{ ...at(371), value: 'unknown' }] },
   },
   {
     id: 'tuffdy',
@@ -96,6 +99,12 @@ const FILINGS: Filing[] = [
         en: 'Hanzo narrows the suspects in the murder down to the two of them.',
       }),
     ],
+    // The Touch, his double, smothers Momoze at 368, before he is named;
+    // his row and link open at his gate (#2162).
+    later: {
+      ability: [{ ...at(372), value: ['the-touch'] }],
+      nen: [{ ...at(372), value: 'unknown' }],
+    },
   },
   {
     id: 'nagmum',
@@ -313,6 +322,9 @@ const FILINGS: Filing[] = [
     ],
     // Nobunaga kills him in the Cha-R office (393, #1144).
     later: {
+      // He opens the ceiling of the warehouse with his ability to spy on
+      // the Troupe, chapter 378 (#2162).
+      nen: [{ ...at(378), value: 'unknown' }],
       status: [
         { ...at(378), value: 'alive' },
         { ...at(393), value: 'deceased' },
@@ -429,6 +441,11 @@ const FILINGS: Filing[] = [
         en: 'He attaches a Stinger Ball to her, but she teleports away.',
       }),
     ],
+    // The Stinger Ball on Fugetsu starts Stand by Me, chapter 381 (#2162).
+    later: {
+      ability: [{ ...at(381), value: ['stand-by-me'] }],
+      nen: [{ ...at(381), value: 'unknown' }],
+    },
   },
   {
     id: 'gantai',

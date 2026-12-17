@@ -633,10 +633,19 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
     },
   ],
   dossiers: {
-    'benjamin-hui-guo-rou': prince(
-      { it: 'Primo principe di Cakin', en: 'First Prince of Kakin' },
-      mother('unma-hui-guo-rou', { it: 'Unma', en: 'Unma' }),
-    ),
+    'benjamin-hui-guo-rou': {
+      ...prince(
+        { it: 'Primo principe di Cakin', en: 'First Prince of Kakin' },
+        mother('unma-hui-guo-rou', { it: 'Unma', en: 'Unma' }),
+      ),
+      // His Ken stops Camilla's bullets, and Benjamin Baton shows the two
+      // abilities he has inherited from Vincent and Musse, chapter 373
+      // (#2162).
+      ability: [
+        { ...at(373), value: ['benjamin-baton', 'air-blow', 'secret-window'] },
+      ],
+      nen: [{ ...at(373), value: 'unknown' }],
+    },
     'camilla-hui-guo-rou': {
       ...prince(
         { it: 'Secondo principe di Cakin', en: 'Second Prince of Kakin' },
@@ -649,6 +658,10 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { ...ROSTER, chapter: 373, value: 'captured' },
         { ...ROSTER, chapter: 376, value: 'alive' },
       ],
+      // Cat's Name brings her back after Musse shoots her, chapter 373
+      // (#2162).
+      ability: [{ ...at(373), value: ['cats-name'] }],
+      nen: [{ ...at(373), value: 'unknown' }],
     },
     'zhang-lei-hui-guo-rou': prince(
       { it: 'Terzo principe di Cakin', en: 'Third Prince of Kakin' },
@@ -676,7 +689,12 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
       // After two hours of meditation he moves his aura at will in Theta's
       // first lesson, chapter 366 (#2097).
-      nen: [{ ...at(366), value: 'unknown' }],
+      // The water of his divination boils and turns foul: a Specialist,
+      // chapter 376 (#2162).
+      nen: [
+        { ...at(366), value: 'unknown' },
+        { ...at(376), value: 'specialist' },
+      ],
       relationships: [
         {
           episode: 148,
@@ -741,6 +759,10 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { ...ROSTER, chapter: 389, value: 'captured' },
         { ...ROSTER, chapter: 404, value: 'deceased' },
       ],
+      // His aura forms the bow of Grimmel the Dissonance against Shikaku,
+      // chapter 382 (#2162).
+      ability: [{ ...at(382), value: ['grimmel-the-dissonance'] }],
+      nen: [{ ...at(382), value: 'unknown' }],
     },
     'kacho-hui-guo-rou': {
       ...prince(
@@ -753,11 +775,21 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { ...ROSTER, value: 'alive' },
         { ...ROSTER, chapter: 383, value: 'deceased' },
       ],
+      // Her Guardian Spirit Beast's Without You takes her form when she
+      // dies, chapter 383 (#2162). The beast is parasitic Nen, so she has no
+      // Nen row (#2097).
+      ability: [{ ...at(383), value: ['without-you'] }],
     },
-    'fugetsu-hui-guo-rou': prince(
-      { it: 'Undicesimo principe di Cakin', en: 'Eleventh Prince of Kakin' },
-      mother('seiko-hui-guo-rou', { it: 'Seiko', en: 'Seiko' }),
-    ),
+    'fugetsu-hui-guo-rou': {
+      ...prince(
+        { it: 'Undicesimo principe di Cakin', en: 'Eleventh Prince of Kakin' },
+        mother('seiko-hui-guo-rou', { it: 'Seiko', en: 'Seiko' }),
+      ),
+      // Her Guardian Spirit Beast's door, Magical Worm, first appears to her
+      // at 374 (named at 383, #2162). The beast is parasitic Nen, so she has
+      // no Nen row (#2097).
+      ability: [{ ...at(374), value: ['magical-worm'] }],
+    },
     'momoze-hui-guo-rou': {
       ...sevantiChild(
         { it: 'Dodicesimo principe di Cakin', en: 'Twelfth Prince of Kakin' },

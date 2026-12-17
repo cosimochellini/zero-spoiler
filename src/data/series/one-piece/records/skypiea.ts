@@ -571,6 +571,7 @@ export const skypiea: OnePieceSaga = {
 
   dossiers: {
     'masira': {
+      chronicle: skypieaChronicles.masira,
       relationships: skypieaRelationships.masira,
       role: {
         it: 'Capitano e recuperatore di relitti',
@@ -598,6 +599,7 @@ export const skypiea: OnePieceSaga = {
       ],
     },
     'shoujou': {
+      chronicle: skypieaChronicles.shoujou,
       relationships: skypieaRelationships.shoujou,
       role: { it: 'Capitano pirata', en: 'Pirate captain' },
       log: {
@@ -739,6 +741,7 @@ export const skypiea: OnePieceSaga = {
       ],
     },
     'montblanc-cricket': {
+      chronicle: skypieaChronicles['montblanc-cricket'],
       relationships: skypieaRelationships['montblanc-cricket'],
       role: { it: 'Sub di Jaya', en: 'Diver of Jaya' },
       log: {
@@ -1123,6 +1126,7 @@ export const skypiea: OnePieceSaga = {
       bounty: [{ episode: 151, value: 94_000_000 }],
     },
     'marco': {
+      chronicle: skypieaChronicles.marco,
       relationships: skypieaRelationships.marco,
       role: [
         {
@@ -1203,6 +1207,7 @@ export const skypiea: OnePieceSaga = {
       ],
     },
     'gan-fall': {
+      chronicle: skypieaChronicles['gan-fall'],
       relationships: skypieaRelationships['gan-fall'],
       role: [
         {
@@ -1262,6 +1267,7 @@ export const skypiea: OnePieceSaga = {
       devilFruit: [{ episode: 153, value: ['horse-horse-fruit'] }],
     },
     'wyper': {
+      chronicle: skypieaChronicles.wyper,
       relationships: skypieaRelationships.wyper,
       role: {
         it: 'Capo dei guerrieri shandia',
@@ -1350,6 +1356,7 @@ export const skypiea: OnePieceSaga = {
       origin: [{ episode: 165, value: SKY_ISLAND }],
     },
     'aisa': {
+      chronicle: skypieaChronicles.aisa,
       relationships: skypieaRelationships.aisa,
       role: { it: 'Bambina shandia', en: 'Shandia child' },
       log: {
@@ -1385,6 +1392,7 @@ export const skypiea: OnePieceSaga = {
       ],
     },
     'conis': {
+      chronicle: skypieaChronicles.conis,
       relationships: skypieaRelationships.conis,
       role: { it: 'Abitante di Angel Beach', en: 'Resident of Angel Beach' },
       log: {
@@ -1665,6 +1673,7 @@ export const skypiea: OnePieceSaga = {
       chronicle: skypieaChronicles['shandia-chief'],
     },
     'montblanc-noland': {
+      chronicle: skypieaChronicles['montblanc-noland'],
       relationships: skypieaRelationships['montblanc-noland'],
       role: {
         it: 'Esploratore e capitano di nave',
@@ -1696,6 +1705,7 @@ export const skypiea: OnePieceSaga = {
       epithet: [{ episode: 187, value: { it: 'Il Bugiardo', en: 'the Liar' } }],
     },
     'kalgara': {
+      chronicle: skypieaChronicles.kalgara,
       relationships: skypieaRelationships.kalgara,
       role: {
         it: 'Grande guerriero shandia',

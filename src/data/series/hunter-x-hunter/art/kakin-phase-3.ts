@@ -95,6 +95,18 @@ const PIANO: Stroke[] = [
 /** The keyboard in 3/4 at the piano's left end, under its fallboard. */
 const PIANO_KEYBED = 'M8 114 L32 106 V116 L8 124 Z'
 
+/**
+ * A Stinger Ball: the insect-sized orb in tint with its four wings and the
+ * needle under it. Yushohi's drawing and the ability's drawing keep it.
+ */
+export const STINGER_BALL: Stroke[] = [
+  { d: 'M122 58 A6 6 0 1 0 134 58 A6 6 0 1 0 122 58', role: 'accent' },
+  {
+    d: 'M124 53 C116 42 108 46 118 54 M132 53 C140 42 148 46 138 54 M124 63 C116 72 110 68 119 62 M132 63 C140 72 146 68 137 62 M128 64 L128 76',
+    role: 'soft',
+  },
+]
+
 export const KAKIN_PHASE_3_DRAWINGS = {
   // A telephone on its base, the receiver in tint resting on the cradle and
   // its coiled cord down the side: Vergei is first heard over the phone,
@@ -491,11 +503,7 @@ export const KAKIN_PHASE_3_DRAWINGS = {
       d: 'M42.5 86 A2.5 2.5 0 1 0 47.5 86 A2.5 2.5 0 1 0 42.5 86 M45 88.5 q-4 4 0 8 q4 4 0 8 q-4 4 0 8',
       role: 'soft',
     },
-    { d: 'M122 58 A6 6 0 1 0 134 58 A6 6 0 1 0 122 58', role: 'accent' },
-    {
-      d: 'M124 53 C116 42 108 46 118 54 M132 53 C140 42 148 46 138 54 M124 63 C116 72 110 68 119 62 M132 63 C140 72 146 68 137 62 M128 64 L128 76',
-      role: 'soft',
-    },
+    ...STINGER_BALL,
     { d: ARMY_COLLAR },
     ...TURNED_BODY,
   ],

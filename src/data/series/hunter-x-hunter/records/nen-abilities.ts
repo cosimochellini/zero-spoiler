@@ -430,14 +430,16 @@ export const NEN_ABILITIES: FiledAbilities = {
       it: 'Chi usa l’abilità si trasforma in una motocicletta. Chi la guida la alimenta con la propria aura.',
     }),
     // Shown in the Election (#2097): Mizaistom's warning card and Saiyu's
-    // staff, which stop Kanzai at the meeting, episode 138 / chapter 321.
-    // Neither is named or called Nen there; the manga names both in Kakin,
+    // staff, which stop Kanzai at the meeting, chapter 321: episode 138 for
+    // the card, 139 for the staff, since the Episode 138 page does not show
+    // it and the wiki files its only screenshot under 139 (#2162). Neither
+    // is named or called Nen there; the manga names both in Kakin,
     // Cross Game at chapter 343 and the staff at chapter 349.
     ability(['cross-game', 'Cross Game'], [138, 321, 'magenta'], {
       en: 'The user holds up a card to warn a colleague who is about to lash out, as a referee would.',
       it: 'Chi usa l’abilità mostra un cartellino per ammonire un collega che sta per aggredire qualcuno, come farebbe un arbitro.',
     }),
-    ability(['priest-staff', 'Priest Staff'], [138, 321, 'magenta'], {
+    ability(['priest-staff', 'Priest Staff'], [139, 321, 'magenta'], {
       en: 'A long staff in the user’s hands stops a colleague who is about to attack.',
       it: 'Un lungo bastone nelle mani di chi usa l’abilità ferma un collega che sta per aggredire qualcuno.',
     }),
@@ -478,6 +480,66 @@ export const NEN_ABILITIES: FiledAbilities = {
     mangaAbility(['little-eye', 'Little Eye'], [361, 'blue'], {
       en: 'A ball of aura catches a small creature, such as an insect. The user then steers it and sees and hears what it does.',
       it: 'Una sfera d’aura cattura una piccola creatura, come un insetto. Chi usa l’abilità la guida e vede e sente ciò che vede e sente lei.',
+    }),
+    // Kakin, chapters 371–383 (#2162): manga-only, each where the story
+    // first shows it, and none filed with a type, since the story tells
+    // none by 383. The Touch is shown at 368 (named 372), Magical Worm at
+    // 374 (named 383), Stand by Me at 381 (named 414) and Grimmel the
+    // Dissonance at 382 (named 403), so their summaries tell what the first
+    // scene shows. Predator is described at 374 and first shown at 381.
+    // Magical Worm and Without You are Guardian Spirit Beasts' abilities,
+    // filed on the twin each beast belongs to.
+    mangaAbility(['the-touch', 'The Touch'], [368, 'blue'], {
+      en: 'A bodyguard smothers the Twelfth Prince in her bedroom while her guards are outside the door.',
+      it: 'Una guardia del corpo soffoca il dodicesimo principe nella sua camera, mentre le sue guardie sono fuori dalla porta.',
+    }),
+    mangaAbility(['hanzo-skill-4', 'Hanzo Skill 4'], [372, 'blue'], {
+      en: 'The user sends out a double of himself that floats and passes through walls while his body sleeps. Touching the body ends it.',
+      it: 'Chi usa l’abilità manda fuori un proprio doppio, che fluttua e attraversa i muri mentre il corpo dorme. Basta toccare il corpo per farlo svanire.',
+    }),
+    mangaAbility(['benjamin-baton', 'Benjamin Baton'], [373, 'blue'], {
+      en: 'When a sworn soldier of the user’s private army dies, his ability passes to the user. It shows as a star on the user’s right palm.',
+      it: 'Quando muore un soldato che ha giurato fedeltà all’esercito privato di chi usa l’abilità, la sua abilità passa a lui. Appare come una stella sul palmo della mano destra.',
+    }),
+    mangaAbility(['cats-name', 'Cat’s Name'], [373, 'blue'], {
+      en: 'Once the user is killed, a huge cat appears behind the killer and crushes the life out of him. A drop from its tail brings the user back.',
+      it: 'Quando chi usa l’abilità viene ucciso, un gatto enorme compare alle spalle dell’assassino e gli spreme via la vita. Una goccia dalla sua coda riporta in vita chi usa l’abilità.',
+    }),
+    mangaAbility(['air-blow', 'Air Blow'], [373, 'blue'], {
+      en: 'An ability readied in the left palm, meant to break a guard that stops bullets. Little more is known of it.',
+      it: 'Un’abilità preparata nel palmo sinistro, pensata per spezzare una difesa che ferma i proiettili. Di più non si sa.',
+    }),
+    mangaAbility(['magical-worm', 'Magical Worm'], [374, 'blue'], {
+      en: 'A small door like the one of a playground tunnel appears in the wall. Crawling through it takes the user to another room.',
+      it: 'Sul muro compare una porticina come quella di un tunnel da parco giochi. Strisciandoci dentro, chi la usa arriva in un’altra stanza.',
+    }),
+    mangaAbility(['contagion', 'Contagion'], [378, 'blue'], {
+      en: 'The user kisses each of her followers to share her ability with them. Every killing raises a follower’s level and aura.',
+      it: 'Chi usa l’abilità bacia uno a uno i suoi seguaci per condividerla con loro. Ogni uccisione fa salire il livello e l’aura di un seguace.',
+    }),
+    mangaAbility(['predator', 'Predator'], [381, 'blue'], {
+      en: 'The user studies another ability unaided until a creature that preys on it grows inside him. Breathed out, it swallows a Guardian Spirit Beast.',
+      it: 'Chi usa l’abilità studia da solo un’altra abilità, finché dentro di lui cresce una creatura che se ne nutre. Una volta esalata, inghiotte una bestia guardiana.',
+    }),
+    mangaAbility(['stand-by-me', 'Stand by Me'], [381, 'blue'], {
+      en: 'A tiny orb with four wings and a needle clings to its target. Only Nen users hear it buzz.',
+      it: 'Una minuscola sfera con quattro ali e un ago si attacca al bersaglio. Solo chi usa il Nen la sente ronzare.',
+    }),
+    mangaAbility(['culdcept', 'Culdcept'], [382, 'blue'], {
+      en: 'The user frames a rectangle between his fingers, and a card of aura forms there, darker with each step. It is meant to take another user’s ability.',
+      it: 'Chi usa l’abilità incornicia un rettangolo fra le dita, e lì si forma una carta d’aura che si scurisce a ogni passaggio. Serve a prendere l’abilità di un altro.',
+    }),
+    mangaAbility(
+      ['grimmel-the-dissonance', 'Grimmel the Dissonance'],
+      [382, 'blue'],
+      {
+        en: 'The user’s aura forms a bow, and his followers’ aura an arrow that pierces every defence. The man it hits gets up obeying the user.',
+        it: 'L’aura di chi usa l’abilità forma un arco, e quella dei suoi seguaci una freccia che trapassa ogni difesa. L’uomo colpito si rialza ai suoi ordini.',
+      },
+    ),
+    mangaAbility(['without-you', 'Without You'], [383, 'blue'], {
+      en: 'When one of two twins dies, a Guardian Spirit Beast takes her form and stays at her sister’s side.',
+      it: 'Quando una di due gemelle muore, una bestia guardiana ne prende l’aspetto e resta accanto alla sorella.',
     }),
   ],
 }
