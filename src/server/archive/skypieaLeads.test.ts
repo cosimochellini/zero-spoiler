@@ -51,11 +51,18 @@ const STORIES = [
     episode: 162,
     chapter: 248,
   },
+  {
+    owner: 'gan-fall',
+    en: 'Into the sea of clouds',
+    episode: 164,
+    chapter: 250,
+  },
   { owner: 'gan-fall', en: 'Six years ago', episode: 168, chapter: 256 },
   { owner: 'gan-fall', en: 'A title, not a god', episode: 180, chapter: 274 },
   { owner: 'gan-fall', en: 'Going home', episode: 193, chapter: 300 },
   { owner: 'conis', en: 'The girl with the harp', episode: 155, chapter: 242 },
   { owner: 'conis', en: 'What she was told to do', episode: 158, chapter: 244 },
+  { owner: 'conis', en: 'Lightning on her father', episode: 178, chapter: 272 },
   { owner: 'conis', en: 'No god at all', episode: 182, chapter: 279 },
   { owner: 'conis', en: 'Fallen to the White Sea', episode: 193, chapter: 300 },
   {
@@ -70,16 +77,19 @@ const STORIES = [
   { owner: 'aisa', en: 'The only goodbye', episode: 195, chapter: 302 },
   { owner: 'wyper', en: 'The masked attacker', episode: 163, chapter: 249 },
   { owner: 'wyper', en: 'A bag of soil', episode: 166, chapter: 253 },
+  { owner: 'wyper', en: 'The price of one blow', episode: 169, chapter: 256 },
   { owner: 'wyper', en: 'Bazooka against bazooka', episode: 171, chapter: 261 },
+  { owner: 'wyper', en: 'For the ancestors', episode: 181, chapter: 276 },
   { owner: 'wyper', en: 'The land destroyed', episode: 187, chapter: 292 },
   { owner: 'wyper', en: 'The descendant’s name', episode: 191, chapter: 296 },
-  { owner: 'kalgara', en: 'The gods’ punishment', episode: 187, chapter: 292 },
+  { owner: 'kalgara', en: 'God’s punishment', episode: 187, chapter: 292 },
   {
     owner: 'kalgara',
     en: 'The city shown to a friend',
     episode: 188,
     chapter: 292,
   },
+  { owner: 'kalgara', en: 'The sky opens', episode: 189, chapter: 292 },
   { owner: 'kalgara', en: 'Before Kalgara', episode: 195, chapter: 302 },
   {
     owner: 'montblanc-noland',
@@ -104,6 +114,12 @@ const STORIES = [
   { owner: 'marco', en: 'Do not let him die', episode: 467, chapter: 558 },
   { owner: 'marco', en: 'Garp in the way', episode: 476, chapter: 567 },
   { owner: 'marco', en: 'In Ace’s place', episode: 484, chapter: 575 },
+  {
+    owner: 'marco',
+    en: 'Missing after Blackbeard',
+    episode: 773,
+    chapter: 820,
+  },
   { owner: 'marco', en: 'The old man’s island', episode: 890, chapter: 909 },
 ]
 

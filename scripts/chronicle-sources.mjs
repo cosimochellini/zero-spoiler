@@ -4311,7 +4311,7 @@ export const CHRONICLE_SOURCES = {
   'masira': {
     '144:222': {
       source: 'https://onepiece.fandom.com/wiki/Episode_144',
-      note: 'Threshold entry. Chapters 219–220 and episode 144: the ship falls from the sky, the Masira Pirates arrive singing, Masira the Salvage King claims what sinks in his waters, Nami flatters him, the cradle and the air, his men beaten below, Masira dives and meets Luffy, Zoro and Sanji, the monkey compliment, the giant turtle swallowing the ship. The sea-serpent fight below is left out. The events end in chapter 220; The story declares Masira’s own chapter, 222, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_220',
+      note: 'Threshold entry. Chapters 219–220 and episode 144: the ship falls from the sky, the Masira Pirates arrive singing, Masira the Salvage King claims what sinks in his waters, the crew keeps quiet about the three men below while Masira shows off, the cradle, Masira filling the wreck with air, his men beaten below, Masira dives and meets Luffy, Zoro and Sanji, the monkey compliment, the giant turtle swallowing the ship. The sea-serpent fight below is left out. The events end in chapter 220; The story declares Masira’s own chapter, 222, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_220',
     },
     '145:222': {
       source: 'https://onepiece.fandom.com/wiki/Episode_145',
@@ -4319,7 +4319,7 @@ export const CHRONICLE_SOURCES = {
     },
     '149:230': {
       source: 'https://onepiece.fandom.com/wiki/Episode_149',
-      note: 'Chapter 230 and episode 149: Cricket shows the gold after dinner, Masira brings out the golden South Bird, the alliance realises it forgot to tell the crew it needs a live South Bird (it always faces south; no Log Pose points at the open sea), the crew hunts in the dark forest, and the Bellamy Pirates arrive at the house to steal the gold. The refit of the Going Merry is not shown at this point in both media, so it is left out. https://onepiece.fandom.com/wiki/Chapter_230',
+      note: 'Chapter 230 and episode 149: Cricket shows the gold after dinner and talks of the South Bird, the alliance realises it forgot to tell the crew it needs a live South Bird (it always faces south; no Log Pose points at the open sea), the crew hunts in the dark forest, and the Bellamy Pirates arrive at the house to steal the gold. The refit of the Going Merry and the golden South Bird statue are not confirmed in both media at this point, so they are left out. https://onepiece.fandom.com/wiki/Chapter_230',
     },
     '195:303': {
       source: 'https://onepiece.fandom.com/wiki/Episode_195',
@@ -4329,11 +4329,11 @@ export const CHRONICLE_SOURCES = {
   'shoujou': {
     '147:226': {
       source: 'https://onepiece.fandom.com/wiki/Episode_147',
-      note: 'Threshold entry. Chapter 226 (Shoujou Qref chap=226 page=8-9 and 15-16, ep=147) and episode 147: the search sonar finds the Going Merry, the weird face he does not mind, his boast of matching Crocodile and being courted for the Seven Warlords, the toll for his waters, “just like Masira”, Luffy kicked Masira away but he is not dead, Shoujou swears revenge for his brother and the Havoc Sonar wrecks his own ship and batters the Merry. The 25 years of uncut hair is left out. https://onepiece.fandom.com/wiki/Chapter_226',
+      note: 'Threshold entry. Chapter 226 (Shoujou Qref chap=226 page=8-9 and 15-16, ep=147) and episode 147: the search sonar finds the Going Merry, the weird face he does not mind, the toll for his waters, “just like Masira”, Luffy kicked Masira away but he is not dead, Shoujou swears revenge for his brother and the Havoc Sonar wrecks his own ship and batters the Merry. His boast about Crocodile and the Seven Warlords and the 25 years of uncut hair are left out, the boast because the verifier could not confirm it in the episode. https://onepiece.fandom.com/wiki/Chapter_226',
     },
     '148:229': {
       source: 'https://onepiece.fandom.com/wiki/Episode_148',
-      note: 'Chapter 228 and episode 148: Masira and Shoujou hear the gunshot, burst in, find the crew nursing Cricket and cry that they are good guys, the Saruyama Alliance named, Shoujou kicking Masira to test how easy it is, Cricket saying they are fans of the picture book, Cricket asking them outside whether they like the strangers, the alliance deciding to help. The events end in chapter 228; the story declares Cricket’s own chapter, 229, since a story may not link a record it opens before. https://onepiece.fandom.com/wiki/Chapter_228',
+      note: 'Chapter 228 and episode 148: Masira and Shoujou burst in, find the crew nursing Cricket and cry that they are good guys, the Saruyama Alliance named, Cricket saying they are fans of the picture book, Cricket asking them outside whether they like the strangers, the alliance deciding to help. The events end in chapter 228; the story declares Cricket’s own chapter, 229, since a story may not link a record it opens before. https://onepiece.fandom.com/wiki/Chapter_228',
     },
     '152:236': {
       source: 'https://onepiece.fandom.com/wiki/Episode_152',
@@ -4347,7 +4347,7 @@ export const CHRONICLE_SOURCES = {
     },
     '150:231': {
       source: 'https://onepiece.fandom.com/wiki/Episode_150',
-      note: 'Chapter 231 and episode 150: Bellamy’s crew beats Cricket, Masira and Shoujou and takes the gold, Cricket’s protest that they have no right, Bellamy telling him to grow up because dreams do not come true, Cricket’s chicken retort, the crew finding them beaten, Cricket telling them to forget the gold, the alliance will still refit the ship, Luffy leaving for Mock Town, Zoro warning that stopping him would take a sword. Who struck whom is left general. https://onepiece.fandom.com/wiki/Chapter_231',
+      note: 'Chapter 231 and episode 150: Bellamy and his crew beat Cricket, Masira and Shoujou and take the gold, Cricket’s protest that they have no right, Bellamy telling him to grow up because dreams do not come true, Cricket’s chicken retort, the crew finding them beaten, Cricket telling them to forget the gold, the alliance will still refit the ship, Luffy leaving for Mock Town, Zoro warning that stopping him would take a sword. https://onepiece.fandom.com/wiki/Chapter_231',
     },
     '152:235': {
       source: 'https://onepiece.fandom.com/wiki/Episode_152',
@@ -4355,7 +4355,7 @@ export const CHRONICLE_SOURCES = {
     },
     '193:299': {
       source: 'https://onepiece.fandom.com/wiki/Episode_193',
-      note: 'Chapter 299 and episode 193: the bell heard on Jaya, Masira saying it comes from the sky, Shoujou understanding why the giants appear with the cloud, Cricket explaining the shadows, the bell as proof the city floats in the sky and Noland was no liar, Cricket crying that the Straw Hats are alive (Kalgara Qref chap=299 ep=193). https://onepiece.fandom.com/wiki/Chapter_299',
+      note: 'Chapter 299 and episode 193: the bell heard on Jaya, Masira saying it comes from the sky, then Shoujou understanding why the giants appear with the cloud, Cricket explaining the shadows, the bell as proof the city floats in the sky and Noland was no liar, Cricket crying that the Straw Hats are alive (Kalgara Qref chap=299 ep=193). Luffy’s shadow on the clouds is left out: the verifier could not confirm it in the episode. https://onepiece.fandom.com/wiki/Chapter_299',
     },
   },
   'gan-fall': {
@@ -4369,25 +4369,29 @@ export const CHRONICLE_SOURCES = {
     },
     '168:256': {
       source: 'https://onepiece.fandom.com/wiki/Episode_168',
-      note: 'Chapters 255–256 and episode 168: Enel’s arrival six years ago with an army, God’s Army and the Shandia beaten, Upper Yard taken, outlaws made on any excuse and the people pushed to catch them, the Knight of the Sky helping them escape, the Shandia mistaking the crew for God’s soldiers escaping on a Blue Sea ship, the flashback of the failed peace with Wyper who wants all the land back. The pumpkin juice and the hundred heads are left out. https://onepiece.fandom.com/wiki/Chapter_256',
+      note: 'Chapters 255–256 and episode 168: Enel’s arrival six years ago with an army, God’s Army and the Shandia beaten, Upper Yard taken, outlaws made on any excuse and the people pushed to catch them, the Shandia mistaking the crew for God’s soldiers escaping on a Blue Sea ship, the flashback of the failed peace with Wyper who wants all the land back. The pumpkin juice, the hundred heads and his motive for becoming the Knight of the Sky are left out, the motive because the verifier could not confirm it in the episode. https://onepiece.fandom.com/wiki/Chapter_256',
     },
     '180:274': {
       source: 'https://onepiece.fandom.com/wiki/Episode_180',
-      note: 'Chapter 274 and episode 180: Enel’s Fairy Vearth and the plan to destroy Skypiea, “God is only a title”, the 650 followers forced to labour who rebelled when they learned the plan and the hinted funerals, the lance charge dodged, the lightning, the flashback of being cast out. The volts are left out, and the story does not say the followers died, since they are found alive in chapter 300. https://onepiece.fandom.com/wiki/Chapter_274',
+      note: 'Chapter 274 and episode 180: Enel’s Fairy Vearth and the plan to destroy Skypiea, “God is only a title”, the 650 followers forced to labour who rebelled when they learned the plan and the hinted funerals, the lance charge and the lightning, the flashback of being cast out. The order of the charge and the flashback differs between the media, so the story keeps them apart. The volts are left out, and the story does not say the followers died, since they are found alive in chapter 300. https://onepiece.fandom.com/wiki/Chapter_274',
     },
     '193:300': {
       source: 'https://onepiece.fandom.com/wiki/Episode_193',
       note: 'Chapter 300 and episode 193: Gan Fall freeing the people Enel kept at forced labour for six years and sending them home, the homeland destroyed like the Shandia’s, the chief wondering whether the 400-year war can end so easily, Wyper waking with Gan Fall and the chief beside him, the celebration outside. His return as God (episode 195) is told only in the anime and is already a dated role step, so the chronicle leaves it out. https://onepiece.fandom.com/wiki/Chapter_300',
     },
+    '164:250': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_164',
+      note: 'Added after the independent verifier (#2130). Chapter 250 and episode 164: Gan Fall beaten by the priest, falling into the sea of clouds unconscious, Chopper diving after him though he cannot swim, Pierre in the water too, the priest going after the other intruders (manga). The strings and the lance wound (chapter 249) are not confirmed in episode 163, which only says he lost, so they are left out; so is the South Bird rescue, which comes later in the manga. Shura opens at chapter 260 and stays unnamed. https://onepiece.fandom.com/wiki/Chapter_250',
+    },
   },
   'conis': {
     '155:242': {
       source: 'https://onepiece.fandom.com/wiki/Episode_155',
-      note: 'Threshold entry. Chapters 239–240 and episode 155: Angel Beach, the harp, Conis and Su, Pagaya on the Waver that sails without wind, Luffy flipping into the sea of clouds, Nami riding it at once, the meal and the dials at home, Nami missing near the forbidden island where God lives. God stays unnamed. The events end in chapter 240; The story declares Conis’s own chapter, 242, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_240',
+      note: 'Threshold entry. Chapters 239–240 and episode 155: Angel Beach, the harp, Conis introducing herself, Su (named by a caption in the manga), Pagaya on the Waver that sails without wind, Luffy flipping into the sea of clouds, Nami riding it at once, the meal and the dials at home, Nami missing near the forbidden island where God lives. God stays unnamed. The events end in chapter 240; The story declares Conis’s own chapter, 242, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_240',
     },
     '158:244': {
       source: 'https://onepiece.fandom.com/wiki/Episode_158',
-      note: 'Chapter 244 and episode 158: through Angel Island to the port, people avoiding the criminals, Luffy noticing her trembling, the confession that she called the creature that took the Going Merry because her life was at stake, Luffy scolding her for risking herself, the lightning, Gan Fall saving her and Luffy. The creature (shrimp or lobster by medium) stays unnamed. https://onepiece.fandom.com/wiki/Chapter_244',
+      note: 'Chapter 244 and episode 158: through Angel Island to the port, people avoiding the criminals, Luffy noticing her trembling, the confession that she called the creature that took the Going Merry because her life was at stake, the lightning, Gan Fall saving her and Luffy. The creature (shrimp or lobster by medium) stays unnamed, and Luffy’s scolding is left out because the verifier could not confirm it in the episode. https://onepiece.fandom.com/wiki/Chapter_244',
     },
     '182:279': {
       source: 'https://onepiece.fandom.com/wiki/Episode_182',
@@ -4396,6 +4400,10 @@ export const CHRONICLE_SOURCES = {
     '193:300': {
       source: 'https://onepiece.fandom.com/wiki/Episode_193',
       note: 'Chapter 300 and episode 193: Conis returns with Luffy and Nami and the food from the priests’ stores, tells of her father taking Enel’s blow, Pagaya alive after falling to the White Sea, the news that the evacuees are returning to God’s island, Conis beside Wyper when he wakes (Wyper Qref chap=300 ep=193). Pagaya’s alive step sits at 193/300. https://onepiece.fandom.com/wiki/Chapter_300',
+    },
+    '178:272': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_178',
+      note: 'Added after the independent verifier (#2130). Chapter 272 and episode 178: the wounded soldier Enel forced to work, Enel’s plan to send the island down and escape on a flying ark, the lightning, Pagaya pushing Conis clear, the bolt striking him and the soldier, Conis crying out for him. It pairs with Pagaya’s presumed-dead step at 178/272. Where Conis falls (toward the Going Merry in the anime) is left out. https://onepiece.fandom.com/wiki/Chapter_272',
     },
   },
   'aisa': {
@@ -4427,11 +4435,11 @@ export const CHRONICLE_SOURCES = {
     },
     '166:253': {
       source: 'https://onepiece.fandom.com/wiki/Episode_166',
-      note: 'Chapter 253 and episode 166: a warrior hurt, the retreat to treat the wounded, Wyper blaming the woman for the soil bag, the bag snatched and begged for, the injured man knocking it down and saying that once God is beaten the bag will not matter and they can go home after 400 years. Enel opens at chapter 256, so he is “God”; Kamakiri, Laki, Ohm and Holy stay unnamed. https://onepiece.fandom.com/wiki/Chapter_253',
+      note: 'Chapter 253 and episode 166: a warrior hurt, the retreat to treat the wounded, back in the village Wyper blaming the woman for the soil bag, the bag snatched and begged for, the injured man knocking it down and saying that once God is beaten the bag will not matter and they can go home after 400 years. Enel opens at chapter 256, so he is “God”; Kamakiri, Laki, Ohm and Holy stay unnamed. https://onepiece.fandom.com/wiki/Chapter_253',
     },
     '171:261': {
       source: 'https://onepiece.fandom.com/wiki/Episode_171',
-      note: 'Chapters 260–261 and episode 171: Luffy calling the shots useless, the breath dial and burn bazooka through a tree, the kick, the simultaneous bazookas, both thrown back, Wyper asking whether Luffy is dead and Luffy denying it, Luffy gone, strength saved for Enel. Nola stays unnamed. https://onepiece.fandom.com/wiki/Chapter_261',
+      note: 'Chapters 260–261 and episode 171: Luffy calling the shots useless, the breath dial and burn bazooka through a tree, the kick, the simultaneous bazookas, both thrown back, Wyper asking whether Luffy is dead and Luffy denying it, Luffy gone, strength saved for Enel either way (the media order the last two beats differently). Nola stays unnamed. https://onepiece.fandom.com/wiki/Chapter_261',
     },
     '187:292': {
       source: 'https://onepiece.fandom.com/wiki/Episode_187',
@@ -4441,11 +4449,19 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_191',
       note: 'Chapter 296 and episode 191: Zoro’s wedge and the lightning, Wyper’s anger that Luffy would ring the bell, Robin’s tale of the explorer and the descendant, “Cricket”, “Noland” in tears, Usopp pushed aside, the Reject Dial, the beanstalk falling. https://onepiece.fandom.com/wiki/Chapter_296',
     },
+    '169:256': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_169',
+      note: 'Added after the independent verifier (#2130). Chapter 256 and episode 169: the Shandia caught in the string clouds except Wyper, the priest on his bird, Wyper dropping his weapon to take the lance and keep his hands free, the Reject Dial into the priest’s chest, Enel’s remark that the priest underestimated sky weapons (episode; the manga shows the narrator’s count instead). Shura opens at chapter 260, so the priest stays unnamed. https://onepiece.fandom.com/wiki/Chapter_256',
+    },
+    '181:276': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_181',
+      note: 'Added after the independent verifier (#2130). Chapters 275–276 and episode 181: the seastone and the Reject Dial stop Enel’s heart, he restarts it with his own electricity, Wyper’s 400 years, the lightning bird, Wyper standing again “for his ancestors”, the larger bolt that strikes him down. The seastone is on his skates (the jet dials in chapter 276). https://onepiece.fandom.com/wiki/Chapter_276',
+    },
   },
   'kalgara': {
     '187:292': {
       source: 'https://onepiece.fandom.com/wiki/Episode_187',
-      note: 'Threshold entry. Chapters 287–288 and episode 187: Noland kills the snake god, the council, Kalgara vowing to kill him at the first sign of trouble, the earthquake, Noland wedged in a crevice, “God did this to you”, Kalgara staying to watch. The events end in chapter 288; The story declares Kalgara’s own chapter, 292, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_288',
+      note: 'Threshold entry. Chapters 287–288 and episode 187: Noland kills the snake god, the council, Kalgara vowing to kill him at the first sign of trouble, the earthquake, Noland wedged in a crevice, “God did this to you”, Kalgara staying to watch. One god, the snake Kashigami, so the story says God, not the gods. The events end in chapter 288; The story declares Kalgara’s own chapter, 292, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_288',
     },
     '188:292': {
       source: 'https://onepiece.fandom.com/wiki/Episode_188',
@@ -4453,7 +4469,11 @@ export const CHRONICLE_SOURCES = {
     },
     '195:302': {
       source: 'https://onepiece.fandom.com/wiki/Episode_195',
-      note: 'Chapter 302 and episode 195: the duty fulfilled after Robin read the stone, Wyper and the warriors before Kalgara’s statue, the pledge to keep their pride and never let the fire of Shandora go out (Wyper Qref chap=302 ep=195). https://onepiece.fandom.com/wiki/Chapter_302',
+      note: 'Chapter 302 and episode 195: the duty fulfilled after Robin read the stone, Wyper and the warriors before Kalgara’s statue (the manga places it in the village, the episode on Upper Yard, so the story names no place), the pledge to keep their pride and never let the fire of Shandora go out (Wyper Qref chap=302 ep=195). https://onepiece.fandom.com/wiki/Chapter_302',
+    },
+    '189:292': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_189',
+      note: 'Added after the independent verifier (#2130). Chapter 292 and episode 189: Kalgara ringing the bell with Seto, trusting Noland to return while it rings, the sky going dark, Seto sent to the village, the Knock Up Stream hurling Shandora into the sky, the bell heard in the sky, the God of Skypiea claiming the land and his warriors arriving, Kalgara fighting for his home and thinking of letting Noland know he is there. His vow to relight the fire of Shandora is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_292',
     },
   },
   'montblanc-noland': {
@@ -4467,17 +4487,17 @@ export const CHRONICLE_SOURCES = {
     },
     '643:713': {
       source: 'https://onepiece.fandom.com/wiki/Episode_643',
-      note: 'Chapter 713 and episode 643: Usopp shows Robin the “hero” statue, Noland recognised, Leo tells how Noland came 400 years ago this very day and led the dwarves’ ancestors against the humans ravaging their island, Usopp’s claim to be his descendant, “Usoland” and the fight against Doflamingo. https://onepiece.fandom.com/wiki/Chapter_713',
+      note: 'Chapter 713 and episode 643: Usopp shows Robin the “hero” statue, Noland recognised, Leo tells how Noland came 400 years ago this very day and led the dwarves’ ancestors against the humans ravaging their island, Usopp’s claim to be his descendant, the lie that saved Robin, “Usoland” and the fight against Doflamingo. https://onepiece.fandom.com/wiki/Chapter_713',
     },
   },
   'marco': {
     '316:434': {
       source: 'https://onepiece.fandom.com/wiki/Episode_316',
-      note: 'Threshold entry. Chapter 434 and episode 316: Marco warns the younger crew, Shanks’s Haki fells them, Marco unfazed, his rebuke, Shanks’s offer and the refusal, Shanks’s apology. Jozu opens at episode 463 and is left out. https://onepiece.fandom.com/wiki/Chapter_434',
+      note: 'Threshold entry. Chapter 434 and episode 316: Marco warns the younger crew, the weaker members collapse, Marco unfazed, Shanks’s apology (Whitebeard’s is still an enemy ship), Marco’s rebuke, Shanks’s offer and the refusal, in the manga’s order. Jozu opens at episode 463 and is left out. https://onepiece.fandom.com/wiki/Chapter_434',
     },
     '463:554': {
       source: 'https://onepiece.fandom.com/wiki/Episode_463',
-      note: 'Chapters 553–554 and episode 463: Marco takes Kizaru’s light for Whitebeard and stands, the marines on the rumours, the phoenix, the kick that downs Kizaru, Kizaru unhurt ordering the giants. The devil fruit and phoenix pins sit at 463/554. https://onepiece.fandom.com/wiki/Chapter_554',
+      note: 'Chapters 553–554 and episode 463: Marco takes Kizaru’s light for Whitebeard, wrapped in blue flames, and stands, the marines on the rumours, the phoenix, the kick that downs Kizaru, Kizaru unhurt ordering the giants. The commanders’ breakthrough and the bird shape at the moment of the hit are anime-only, so the story leaves them out. The devil fruit and phoenix pins sit at 463/554. https://onepiece.fandom.com/wiki/Chapter_554',
     },
     '467:558': {
       source: 'https://onepiece.fandom.com/wiki/Episode_467',
@@ -4485,7 +4505,7 @@ export const CHRONICLE_SOURCES = {
     },
     '476:567': {
       source: 'https://onepiece.fandom.com/wiki/Episode_476',
-      note: 'Chapters 566–567 and episodes 475–476: Aokiji’s ice saber through Luffy, Marco knocking him away, the phoenix flight to the scaffold, Garp blocking him: “get past me first”. https://onepiece.fandom.com/wiki/Chapter_567',
+      note: 'Chapters 566–567 and episodes 475–476: Aokiji with Luffy pinned down (the episode does not show the saber through him), Marco knocking him away, the phoenix flight to the scaffold, Garp blocking him: “get past me first”. https://onepiece.fandom.com/wiki/Chapter_567',
     },
     '484:575': {
       source: 'https://onepiece.fandom.com/wiki/Episode_484',
@@ -4493,7 +4513,11 @@ export const CHRONICLE_SOURCES = {
     },
     '890:909': {
       source: 'https://onepiece.fandom.com/wiki/Episode_890',
-      note: 'Chapter 909 (pages 2–7) and episode 890: Marco a doctor on Whitebeard’s home island, Nekomamushi on his way to Wano, the orphan and the poor island outside the World Government that Whitebeard funded, revenge on Blackbeard, Weevil hunting Whitebeard’s ties and claiming to be his son, Buckin (not a record, unnamed) sailing with Whitebeard decades ago, Marco staying and sending Luffy a message. https://onepiece.fandom.com/wiki/Chapter_909',
+      note: 'Chapter 909 (pages 2–7) and episode 890: Marco a doctor on Whitebeard’s home island, Nekomamushi on his way to Wano, the poor island outside the World Government that Whitebeard funded, revenge on Blackbeard, Weevil hunting Whitebeard’s ties and claiming to be his son, Buckin (not a record, unnamed, called Weevil’s mother) sailing with Whitebeard decades ago, Marco staying and sending Luffy a message. https://onepiece.fandom.com/wiki/Chapter_909',
+    },
+    '773:820': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_773',
+      note: 'Added after the independent verifier (#2130): the role and affiliation step at 773/820 had no story. Chapter 820 pages 12–15 and episode 773 (Marco Qref name=c820 chap=820 page=12-15 ep=773): on Zou the minks are gathering strength for the war against Kaido and looking for Marco, Luffy remembers the name only with help (Robin in the manga, the whole crew in the anime), the remnants led by Marco against Blackbeard a year ago, crushed and missing, Luffy wanting to thank them for Marineford. Inuarashi, who tells it in the manga, is kept as “the minks”. https://onepiece.fandom.com/wiki/Chapter_820',
     },
   },
 }

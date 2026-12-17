@@ -2802,6 +2802,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1978435",
       "contentSha256": "cdb9ef91b9fa9de5da325447c1dd06ed8e589a54e7e29e77eaec933d174e1b19"
     },
+    "en-Chapter_250.json": {
+      "locale": "en",
+      "title": "Chapter 250",
+      "revision": 1947006,
+      "revisionDate": "2023-07-30T14:11:14Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_250",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947006",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947006",
+      "contentSha256": "67e945385331f4fbc1ab6e93e0c5300211644922f6e0fa603f4dc9154e1b5284"
+    },
     "en-Chapter_26.json": {
       "locale": "en",
       "title": "Chapter 26",
@@ -2831,6 +2841,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2080709",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2080709",
       "contentSha256": "151405a6479ec9f443fc124a2fcf5f004c6659a4af139948d82e765bf82d13f1"
+    },
+    "en-Chapter_276.json": {
+      "locale": "en",
+      "title": "Chapter 276",
+      "revision": 2081249,
+      "revisionDate": "2025-09-21T01:12:21Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_276",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2081249",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2081249",
+      "contentSha256": "2eb331718fc043098b1479e8c09eeb112c405f37df39a3bf1017a020eb8d7228"
     },
     "en-Chapter_28.json": {
       "locale": "en",
