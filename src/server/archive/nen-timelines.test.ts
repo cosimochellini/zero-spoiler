@@ -143,7 +143,6 @@ const TIMELINES: Timeline[] = [
       [80, 190, 'red-arrow orange-arrow'],
     ],
   ],
-  ['killua', 'ability', [[81, 191, 'thunderbolt']]],
   [
     'rammot',
     'nen',
@@ -153,7 +152,6 @@ const TIMELINES: Timeline[] = [
     ],
   ],
   ['neferpitou', 'nen', [[84, 198, 'specialist']]],
-  ['neferpitou', 'ability', [[86, 200, 'doctor-blythe']]],
   ['palm-siberia', 'nen', [[86, 200, 'enhancer']]],
   [
     'shoot-mcmahon',
@@ -166,7 +164,6 @@ const TIMELINES: Timeline[] = [
   ['shoot-mcmahon', 'ability', [[90, 212, 'hotel-rafflesia']]],
   ['knov', 'nen', [[86, 202, 'unknown']]],
   ['morel-mackernasey', 'nen', [[86, 202, 'unknown']]],
-  ['morel-mackernasey', 'ability', [[86, 202, 'deep-purple']]],
   ['knuckle-bine', 'nen', [[87, 203, 'unknown']]],
   ['knuckle-bine', 'ability', [[90, 210, 'hakoware']]],
   ['colt', 'nen', [[92, 214, 'unknown']]],
@@ -201,7 +198,6 @@ const TIMELINES: Timeline[] = [
   ['flutter', 'nen', [[100, 237, 'unknown']]],
   ['flutter', 'ability', [[100, 237, 'satellite-dragonflies super-eye']]],
   ['ikalgo', 'nen', [[101, 238, 'unknown']]],
-  ['ikalgo', 'ability', [[101, 238, 'fleadom living-dead-dolls']]],
   ['meleoron', 'nen', [[102, 242, 'unknown']]],
   [
     'meleoron',
@@ -241,7 +237,97 @@ const TIMELINES: Timeline[] = [
     ],
   ],
   ['komugi', 'nen', [[108, 257, 'unknown']]],
-  ['meruem', 'nen', [[108, 257, 'unknown', 'episode']]],
+  [
+    'meruem',
+    'nen',
+    [
+      [108, 257, 'unknown', 'episode'],
+      // The manga shows his aura first at chapter 267 (#2147).
+      [112, 267, 'unknown', 'chapter'],
+    ],
+  ],
+  // Chimera Ant, chapters 261–318 (#2147).
+  [
+    'zeno',
+    'ability',
+    [
+      [52, 99, 'dragon-head dragon-lance'],
+      [111, 263, 'dragon-head dragon-lance dragon-dive'],
+    ],
+  ],
+  [
+    'neferpitou',
+    'ability',
+    [
+      [86, 200, 'doctor-blythe'],
+      [111, 264, 'doctor-blythe terpsichora'],
+    ],
+  ],
+  [
+    'netero',
+    'ability',
+    [
+      [111, 264, 'hundred-type-guanyin-bodhisattva'],
+      // Episode 122 shows both hands; chapter 288 the first alone.
+      [122, 288, 'hundred-type-guanyin-bodhisattva first-hand', 'chapter'],
+      [122, 290, 'hundred-type-guanyin-bodhisattva first-hand third-hand'],
+      [
+        125,
+        291,
+        'hundred-type-guanyin-bodhisattva first-hand third-hand ninety-ninth-hand',
+      ],
+      [
+        126,
+        297,
+        'hundred-type-guanyin-bodhisattva first-hand third-hand ninety-ninth-hand zero-hand',
+      ],
+    ],
+  ],
+  ['menthuthuyoupi', 'nen', [[112, 267, 'unknown']]],
+  [
+    'shaiapouf',
+    'ability',
+    [
+      [113, 270, 'spiritual-message'],
+      [120, 284, 'spiritual-message beelzebub'],
+    ],
+  ],
+  [
+    'morel-mackernasey',
+    'ability',
+    [
+      [86, 202, 'deep-purple'],
+      [113, 270, 'deep-purple smoky-jail'],
+    ],
+  ],
+  [
+    'ikalgo',
+    'ability',
+    [
+      [101, 238, 'fleadom living-dead-dolls'],
+      [115, 273, 'fleadom living-dead-dolls satellite-dragonflies'],
+      [118, 279, 'fleadom living-dead-dolls satellite-dragonflies super-eye'],
+    ],
+  ],
+  ['welfin', 'nen', [[115, 276, 'unknown']]],
+  ['welfin', 'ability', [[115, 276, 'missileman']]],
+  ['bloster', 'nen', [[118, 279, 'unknown']]],
+  [
+    'killua',
+    'ability',
+    [
+      [81, 191, 'thunderbolt'],
+      [119, 281, 'thunderbolt whirlwind speed-of-lightning'],
+    ],
+  ],
+  [
+    'palm-siberia',
+    'ability',
+    [
+      [124, 293, 'black-widow'],
+      [128, 301, 'black-widow wink-blue'],
+    ],
+  ],
   [
     'kurapika',
     'ability',
@@ -280,7 +366,6 @@ const TIMELINES: Timeline[] = [
       [35, 60, 'transmuter'],
     ],
   ],
-  ['zeno', 'ability', [[52, 99, 'dragon-head dragon-lance']]],
   ['zeno', 'nen', [[52, 99, 'unknown']]],
   [
     'gido',

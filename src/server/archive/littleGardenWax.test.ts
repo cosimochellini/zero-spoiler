@@ -61,6 +61,11 @@ describe('the Little Garden wax trap’s stories', () => {
       gate: { revealedAtEpisode: 73, revealedAtChapter: 120 },
     },
     {
+      owner: 'nami',
+      en: 'On the candle stand',
+      gate: { revealedAtEpisode: 74, revealedAtChapter: 121 },
+    },
+    {
       owner: 'brogy',
       en: 'Free of the wax',
       gate: {

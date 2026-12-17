@@ -50,7 +50,7 @@ site.
   one. Each arc has a page with the characters, places and devil fruits that
   first appear in it.
 - **Hunter x Hunter**, from the Hunter Exam to Kakin, up to its latest chapter:
-  about 330 characters, 91 Nen abilities and 40 places. The abilities page
+  about 330 characters, 106 Nen abilities and 40 places. The abilities page
   groups the Nen abilities by Nen type. The Ranks page shows who holds the ranks
   in five groups, such as the Hunter Association. Each arc has a page with the
   characters, places and Nen abilities that first appear in it.

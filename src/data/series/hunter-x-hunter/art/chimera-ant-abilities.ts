@@ -9,8 +9,10 @@ import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 
 import {
   APR,
+  BLACK_WIDOW,
   KNOV_PORTAL,
   MOREL_PIPE,
+  PALM_BALL,
   SHOOT_CAGE,
   SHOOT_HAND,
   SMOKE_RABBIT,
@@ -19,11 +21,20 @@ import {
   IKALGO_FLEA,
   IKALGO_RIFLE,
   MELEORON_FADING,
+  WELFIN_MISSILEMAN,
 } from './chimera-ant-phase-3'
-import { DOCTOR_BLYTHE } from './chimera-ant-phase-5'
+import { BODHISATTVA_PALM, NETERO_GETA } from './chimera-ant-phase-4'
+import {
+  DOCTOR_BLYTHE,
+  PITOU_HEAD,
+  POUF_SCALES,
+  TERPSICHORA,
+} from './chimera-ant-phase-5'
 import { KITE_CARBINE, RAINBOW_HEAD } from './chimera-ant-returning'
+import { POUF_WINGS } from './chimera-ant-royals'
 import { ZAZAN_TAIL } from './chimera-ant-squads'
 import { BISCUIT_COOKIE } from './greed-island'
+import { DRAGON_HEAD } from './yorknew-abilities'
 import {
   BONOLENOV_SPEAR,
   PHINKS_FIST,
@@ -53,6 +64,15 @@ const DRAGONFLY: Stroke[] = [
   },
 ]
 
+/**
+ * One of Shaiapouf's small winged copies at the origin, a stalk and two
+ * wings: Beelzebub and Wink Blue draw it. No face.
+ */
+const POUF_COPY = 'M0 0 v9 M0 2 q-8 -7 -9 1 q3 4 9 -1 q8 -7 9 1 q-3 4 -9 -1'
+
+/** The bodhisattva's palm laid about its own centre, to be moved. */
+const PALM_AT_ORIGIN = 'translate(-77 -45)'
+
 /** A surfboard of Inamura, its rail and fin: three drawings keep it. */
 const SURFBOARD: Stroke[] = [
   { d: 'M0 -70 C16 -50 18 40 0 70 C-18 40 -16 -50 0 -70 Z', role: 'accent' },
@@ -60,8 +80,8 @@ const SURFBOARD: Stroke[] = [
 ]
 
 /**
- * The abilities first shown in Chimera Ant chapters 186–222 (#2095) and
- * 223–260 (#2146).
+ * The abilities first shown in Chimera Ant chapters 186–222 (#2095),
+ * 223–260 (#2146) and 261–318 (#2147).
  */
 export const CHIMERA_ANT_ABILITY_DRAWINGS = {
   // Pokkle's arrow of aura flying up to the right, its head in tint as on
@@ -597,5 +617,265 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     ...moved(SURFBOARD, 'translate(96 22) rotate(70) scale(0.4)'),
     { d: 'M150 64 l6 -6 M146 50 l8 -2 M136 36 l6 -6', role: 'ambient' },
     { d: 'M60 188 Q90 180 120 188 Q140 194 158 186', role: 'ambient' },
+  ],
+  // Zeno's aura dragon diving head first, its horns in tint, a smaller
+  // dragon falling beside it and the palace's roofs below: Dragon Dive,
+  // which breaks the dragon apart over the palace, episode 111 / chapter
+  // 263. No eye.
+  'dragon-dive': [
+    ...moved(
+      DRAGON_HEAD,
+      'translate(84 92) rotate(142) scale(0.85) translate(-80 -100)',
+    ),
+    ...moved(
+      softened(DRAGON_HEAD.slice(0, 5)),
+      'translate(28 56) rotate(142) scale(0.32) translate(-80 -100)',
+    ),
+    {
+      d: 'M4 184 H34 V168 L42 158 L50 168 V184 H96 V166 Q108 150 120 166 V184 H156',
+      role: 'ambient',
+    },
+  ],
+  // The fingertips of Terpsichora, the puppet behind Neferpitou, in tint,
+  // their strings running down to Neferpitou's head, as on its stage:
+  // Neferpitou leaps at Netero in the sky, episode 111 / chapter 264. No
+  // face.
+  'terpsichora': [
+    ...moved(accented(TERPSICHORA.slice(0, 1)), 'translate(10 6) scale(1.5)'),
+    ...moved(TERPSICHORA.slice(1), 'translate(10 6) scale(1.5)'),
+    ...moved(
+      softened(PITOU_HEAD.slice(0, 3)),
+      'translate(144 146) scale(0.3) translate(-80 -86)',
+    ),
+    { d: 'M18 108 l-8 6 M30 126 l-8 6 M100 34 l8 -6', role: 'ambient' },
+    { d: 'M4 188 H156', role: 'ambient', dashed: true },
+  ],
+  // The bodhisattva's open palm in tint, striking out of a ring in the air,
+  // with Netero's geta small below it: 100-Type Guanyin Bodhisattva sends
+  // Neferpitou flying, episode 111 / chapter 264.
+  'hundred-type-guanyin-bodhisattva': [
+    ...moved(
+      accented(BODHISATTVA_PALM),
+      `translate(80 72) scale(1.5) ${PALM_AT_ORIGIN}`,
+    ),
+    { d: ellipse(80, 134, 30, 8), role: 'soft' },
+    {
+      d: 'M24 60 H8 M28 80 H6 M136 60 H152 M132 80 H154 M30 40 l-10 -8 M130 40 l10 -8',
+      role: 'ambient',
+    },
+    ...moved(
+      softened(NETERO_GETA.slice(0, 4)),
+      'translate(80 168) scale(0.34) translate(-82 -115)',
+    ),
+    shadow(80, 186, 30),
+  ],
+  // A wall of smoke closing into a dome over the floor, its outline in
+  // tint, and Morel's pipe small inside it: Smoky Jail shuts Shaiapouf in
+  // the throne room with him, episode 113 / chapter 270.
+  'smoky-jail': [
+    {
+      d: 'M14 170 Q6 150 18 138 Q10 116 28 104 Q26 80 48 74 Q54 52 80 54 Q106 52 112 74 Q134 80 132 104 Q150 116 142 138 Q154 150 146 170',
+      role: 'accent',
+    },
+    {
+      d: 'M34 160 Q28 140 40 128 Q36 108 52 98 Q56 80 80 78 Q104 80 108 98 Q124 108 120 128 Q132 140 126 160',
+      role: 'soft',
+    },
+    ...moved(
+      softened(MOREL_PIPE.slice(0, 4)),
+      'translate(80 150) scale(0.46) translate(-78 -135)',
+    ),
+    { d: 'M70 50 Q64 40 72 30 M92 50 Q98 38 90 26', role: 'ambient' },
+    { d: 'M4 170 H156', role: 'ambient' },
+    shadow(80, 182, 70),
+  ],
+  // Shaiapouf's two pairs of wings, the near pair in tint, with the scales
+  // shed from them drifting round as open dots: Spiritual Message, which he
+  // turns on Morel inside the smoke, episode 113 / chapter 270.
+  'spiritual-message': [
+    ...moved(
+      accented(POUF_WINGS),
+      'translate(80 84) scale(0.9) translate(-78 -88)',
+    ),
+    POUF_SCALES,
+    {
+      d: 'M100 70 l8 -2 M108 92 l10 0 M100 116 l8 4 M118 60 l6 -4 M120 128 l6 4',
+      role: 'ambient',
+    },
+  ],
+  // Welfin's launcher, its four missiles' tips in tint, two of them flying
+  // off on their trails: Missileman, which he readies when he senses
+  // Meleoron, episode 115 / chapter 276. No face on the launcher's head.
+  'missileman': [
+    ...moved(
+      WELFIN_MISSILEMAN,
+      'translate(80 104) scale(1.5) translate(-80 -128)',
+    ),
+    {
+      d: 'M50 44 Q44 30 52 18 M110 44 Q116 30 108 18',
+      role: 'ambient',
+      dashed: true,
+    },
+    { d: 'M48 18 L52 10 L56 18 M104 18 L108 10 L112 18', role: 'soft' },
+    shadow(80, 172, 50),
+  ],
+  // A hand, in tint, closed round a fish-shaped dart the moment it touches,
+  // electricity crackling round it: Whirlwind, which Killua first used to
+  // catch the Ortho Siblings' last dart and names against Youpi, episode
+  // 119 / chapter 281.
+  'whirlwind': [
+    {
+      d: 'M54 90 Q52 70 68 66 L100 64 Q114 64 114 78 V104 Q114 118 100 120 L72 122 Q56 122 54 108 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M68 66 Q62 78 68 86 M82 65 Q76 78 82 87 M96 64 Q90 78 96 88 M58 98 Q76 92 100 98',
+      role: 'soft',
+    },
+    { d: 'M76 122 L72 176 M104 120 L110 176' },
+    { d: 'M54 88 Q38 82 28 92 Q38 102 54 96 M28 92 L16 84 L18 100 Z' },
+    { d: 'M114 92 H132 M128 88 L134 92 L128 96', role: 'soft' },
+    {
+      d: 'M42 62 l6 6 l-6 4 l6 6 M124 52 l-6 6 l6 4 l-6 6 M130 110 l8 4 l-4 6 M40 120 l-8 2 l4 6',
+      role: 'ambient',
+    },
+  ],
+  // A bolt of lightning lying level, in tint, with long speed lines trailing
+  // it over the ground: Speed of Lightning, Killua faster than his limits
+  // against Youpi, episode 119 / chapter 281.
+  'speed-of-lightning': [
+    {
+      d: 'M150 80 L106 96 L112 84 L64 104 L70 92 L14 116 L58 110 L52 122 L100 104 L94 116 Z',
+      role: 'accent',
+    },
+    { d: 'M106 96 L112 98 M64 104 L70 106', role: 'soft' },
+    {
+      d: 'M60 72 H20 M92 64 H40 M70 140 H12 M100 132 H50 M130 124 H90',
+      role: 'ambient',
+    },
+    { d: 'M150 70 l6 -6 M154 92 l6 4 M140 62 l2 -8', role: 'ambient' },
+    { d: 'M4 164 H156', role: 'ambient', dashed: true },
+  ],
+  // Several of Shaiapouf's small winged copies scattering, the largest in
+  // tint and the rest soft or muted: Beelzebub, which breaks him into
+  // hundreds of them, episode 120 / chapter 284. No faces.
+  'beelzebub': [
+    { d: POUF_COPY, role: 'accent', transform: 'translate(80 72) scale(3.6)' },
+    {
+      d: 'M30 40 v16.2 M30 43.6 q-14.4 -12.6 -16.2 1.8 q5.4 7.2 16.2 -1.8 q14.4 -12.6 16.2 1.8 q-5.4 7.2 -16.2 -1.8 M128 34 v14.4 M128 37.2 q-12.8 -11.2 -14.4 1.6 q4.8 6.4 14.4 -1.6 q12.8 -11.2 14.4 1.6 q-4.8 6.4 -14.4 -1.6 M44 128 v13.5 M44 131 q-12 -10.5 -13.5 1.5 q4.5 6 13.5 -1.5 q12 -10.5 13.5 1.5 q-4.5 6 -13.5 -1.5 M122 120 v15.3 M122 123.4 q-13.6 -11.9 -15.3 1.7 q5.1 6.8 15.3 -1.7 q13.6 -11.9 15.3 1.7 q-5.1 6.8 -15.3 -1.7',
+      role: 'soft',
+    },
+    {
+      d: 'M24 86 v10.8 M24 88.4 q-9.6 -8.4 -10.8 1.2 q3.6 4.8 10.8 -1.2 q9.6 -8.4 10.8 1.2 q-3.6 4.8 -10.8 -1.2 M140 78 v11.7 M140 80.6 q-10.4 -9.1 -11.7 1.3 q3.9 5.2 11.7 -1.3 q10.4 -9.1 11.7 1.3 q-3.9 5.2 -11.7 -1.3 M60 24 v8.1 M60 25.8 q-7.2 -6.3 -8.1 0.9 q2.7 3.6 8.1 -0.9 q7.2 -6.3 8.1 0.9 q-2.7 3.6 -8.1 -0.9 M100 18 v7.2 M100 19.6 q-6.4 -5.6 -7.2 0.8 q2.4 3.2 7.2 -0.8 q6.4 -5.6 7.2 0.8 q-2.4 3.2 -7.2 -0.8',
+      role: 'ambient',
+    },
+    {
+      d: 'M80 160 v9 M80 162 q-8 -7 -9 1 q3 4 9 -1 q8 -7 9 1 q-3 4 -9 -1 M108 150 v7.2 M108 151.6 q-6.4 -5.6 -7.2 0.8 q2.4 3.2 7.2 -0.8 q6.4 -5.6 7.2 0.8 q-2.4 3.2 -7.2 -0.8 M52 168 v6.3 M52 169.4 q-5.6 -4.9 -6.3 0.7 q2.1 2.8 6.3 -0.7 q5.6 -4.9 6.3 0.7 q-2.1 2.8 -6.3 -0.7',
+      role: 'ambient',
+    },
+    { d: 'M64 112 l-8 8 M96 112 l8 8 M80 116 v10', role: 'ambient' },
+  ],
+  // The edge of a giant hand coming down, in tint, its fingers together
+  // and the thumb folded, over open ground: First Hand, the
+  // bodhisattva's chop at the King, episode 122 / chapter 288.
+  'first-hand': [
+    {
+      d: 'M62 14 L100 14 L102 92 Q104 124 90 146 Q80 156 70 146 Q58 124 58 92 Z',
+      role: 'accent',
+      transform: 'rotate(-16 80 80)',
+    },
+    {
+      d: 'M70 116 Q70 136 74 146 M80 114 Q80 136 82 150 M90 116 Q92 134 88 146',
+      role: 'soft',
+      transform: 'rotate(-16 80 80)',
+    },
+    {
+      d: 'M100 62 Q116 72 112 92 Q108 100 102 96',
+      transform: 'rotate(-16 80 80)',
+    },
+    { d: 'M124 30 l12 -6 M128 52 l14 -2 M126 74 l12 4', role: 'ambient' },
+    { d: 'M4 184 H156', role: 'ambient', dashed: true },
+  ],
+  // Two of the bodhisattva's giant palms, fingers up, turned to face each
+  // other and about to meet palm to palm, the near one in tint: Third Hand,
+  // its clap on the King, episode 122 / chapter 290.
+  'third-hand': [
+    ...moved(
+      accented(BODHISATTVA_PALM),
+      `translate(56 100) scale(0.65 1.3) ${PALM_AT_ORIGIN}`,
+    ),
+    ...moved(
+      BODHISATTVA_PALM,
+      `matrix(-1 0 0 1 160 0) translate(56 100) scale(0.65 1.3) ${PALM_AT_ORIGIN}`,
+    ),
+    {
+      d: 'M80 44 V30 M80 156 V170 M73 48 l-6 -9 M87 48 l6 -9 M73 152 l-6 9 M87 152 l6 9',
+      role: 'ambient',
+    },
+    { d: 'M4 184 H156', role: 'ambient', dashed: true },
+  ],
+  // The bodhisattva's palms raining down fingers first, one in tint, into a
+  // crater opening under them: Ninety-Ninth Hand, all its hands at once on
+  // the King, episode 125 / chapter 291.
+  'ninety-ninth-hand': [
+    ...moved(
+      accented(BODHISATTVA_PALM),
+      `translate(80 120) rotate(180) scale(0.55) ${PALM_AT_ORIGIN}`,
+    ),
+    ...moved(
+      BODHISATTVA_PALM,
+      `translate(38 76) rotate(170) scale(0.45) ${PALM_AT_ORIGIN}`,
+    ),
+    ...moved(
+      BODHISATTVA_PALM,
+      `translate(122 76) rotate(190) scale(0.45) ${PALM_AT_ORIGIN}`,
+    ),
+    ...moved(
+      BODHISATTVA_PALM,
+      `translate(80 40) rotate(180) scale(0.4) ${PALM_AT_ORIGIN}`,
+    ),
+    {
+      d: 'M4 166 Q40 162 50 176 Q80 196 110 176 Q120 162 156 166',
+      role: 'soft',
+    },
+    { d: 'M36 182 l-6 6 M124 182 l6 6 M60 190 l-2 8', role: 'ambient' },
+  ],
+  // Palm's hair wrapped into a dress and a wide-brimmed hat, the brim in
+  // tint, the orb on her forehead plain under it, as on her stage: Black
+  // Widow, in which she charges Killua, episode 124 / chapter 293. No face.
+  'black-widow': [
+    ...moved(softened(PALM_BALL), 'translate(80 64) scale(0.8)'),
+    ...accented(BLACK_WIDOW),
+    shadow(80, 186, 50),
+  ],
+  // Two of the bodhisattva's giant palms raised side by side round
+  // something unseen, the near one in tint, and the blast coming down
+  // between them in open lines: Zero Hand, episode 126 / chapter 297. No face.
+  'zero-hand': [
+    ...moved(
+      accented(BODHISATTVA_PALM),
+      `translate(50 116) rotate(-6) ${PALM_AT_ORIGIN}`,
+    ),
+    ...moved(
+      BODHISATTVA_PALM,
+      `matrix(-1 0 0 1 160 0) translate(50 116) rotate(-6) ${PALM_AT_ORIGIN}`,
+    ),
+    {
+      d: 'M80 112 V178 M76 118 L68 178 M84 118 L92 178 M72 124 L58 176 M88 124 L102 176',
+      role: 'ambient',
+    },
+    { d: 'M4 184 H156', role: 'ambient', dashed: true },
+    shadow(80, 194, 40),
+  ],
+  // Palm's orb large, its rim in tint, and inside it, small, one of
+  // Shaiapouf's winged copies she is watching: Wink Blue, which shows her
+  // his copy coming, episode 128 / chapter 301. No eye.
+  'wink-blue': [
+    ...moved(PALM_BALL, 'translate(80 96) scale(5)'),
+    { d: POUF_COPY, role: 'soft', transform: 'translate(86 92) scale(2.4)' },
+    {
+      d: 'M14 96 H24 M136 96 H146 M80 30 V40 M80 152 V162 M34 50 l7 7 M126 50 l-7 7',
+      role: 'ambient',
+    },
   ],
 } satisfies Drawings

@@ -502,6 +502,27 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       nen: [{ episode: 101, chapter: 238, value: 'unknown' }],
       ability: [
         { episode: 101, chapter: 238, value: ['fleadom', 'living-dead-dolls'] },
+        // Moving Flutter's body, he searches the basement through its
+        // Satellite Dragonflies, chapter 273 and episode 115, as Hagya
+        // borrowed them (#2147).
+        {
+          episode: 115,
+          chapter: 273,
+          value: ['fleadom', 'living-dead-dolls', 'satellite-dragonflies'],
+        },
+        // He sees Bloster through a dragonfly, chapter 279, and episode 118
+        // names Super Eye with the dragonflies: the later pair of both
+        // media (#2147).
+        {
+          episode: 118,
+          chapter: 279,
+          value: [
+            'fleadom',
+            'living-dead-dolls',
+            'satellite-dragonflies',
+            'super-eye',
+          ],
+        },
       ],
       chronicle: [
         ...chimeraAntPhase3Chronicles.ikalgo,
@@ -632,6 +653,10 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     welfin: {
+      // Missileman, which he readies when he senses Meleoron, chapter 276
+      // and episode 115 (#2147).
+      nen: [{ episode: 115, chapter: 276, value: 'unknown' }],
+      ability: [{ episode: 115, chapter: 276, value: ['missileman'] }],
       chronicle: [
         ...chimeraAntPhase3Chronicles.welfin,
         ...chimeraAntPhase4Chronicles.welfin,
@@ -673,6 +698,9 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     bloster: {
+      // He tears Flutter's body apart with shots from his claws, chapter
+      // 279 and episode 118 (#2147).
+      nen: [{ episode: 118, chapter: 279, value: 'unknown' }],
       chronicle: [
         ...chimeraAntPhase3Chronicles.bloster,
         ...chimeraAntPhase4Chronicles.bloster,

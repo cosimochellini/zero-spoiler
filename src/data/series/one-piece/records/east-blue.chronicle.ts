@@ -150,6 +150,20 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 106,
+      chapter: 169,
+      value: {
+        title: {
+          it: 'La sala VIP è una trappola',
+          en: 'The VIP room is a trap',
+        },
+        body: {
+          it: 'Rufy irrompe nel casinò di [[crocodile|Crocodile]] a Rainbase gridando il suo nome, con [[smoker|Smoker]] alle calcagna. Le guardie non riescono a fermarlo, e il personale accompagna la ciurma in una sala VIP. È una trappola: cadono in una gabbia, e Smoker cade con loro. Smoker spiega che le sbarre sono di agalmatolite, il mare in forma solida, che toglie le forze a chi ha mangiato un frutto del diavolo come fa il mare. Poi Crocodile entra e li saluta da fuori.',
+          en: 'Luffy bursts into [[crocodile|Crocodile]]’s casino in Rainbase shouting for him, with [[smoker|Smoker]] right behind. The guards cannot stop him, and the staff lead the crew to a VIP room. It is a trap: they fall into a cage, and Smoker falls with them. Smoker explains that the bars are seastone, the sea in solid form, which drains a devil fruit eater the way the sea does. Then Crocodile walks in and greets them from outside the bars.',
+        },
+      },
+    },
+    {
       episode: 111,
       value: {
         title: {
@@ -704,6 +718,17 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 106,
+      chapter: 169,
+      value: {
+        title: { it: 'In gabbia con un marine', en: 'Locked in with a Marine' },
+        body: {
+          it: 'Per le strade di Rainbase Zoro scappa da [[tashigi|Tashigi]] invece di affrontarla, e finisce al casinò di [[crocodile|Crocodile]]. Entra con [[monkey-d-luffy|Rufy]], [[nami|Nami]] e [[usopp|Usop]], e [[smoker|Smoker]] li segue. Il personale li accompagna in una sala VIP, ed è una trappola: cadono tutti in una gabbia, capitano della Marina compreso. Smoker spiega che le sbarre sono di agalmatolite, la pietra con cui la Marina costruisce le sue prigioni. Crocodile li saluta dall’altra parte.',
+          en: 'In the streets of Rainbase Zoro runs from [[tashigi|Tashigi]] rather than fight her, and ends up at [[crocodile|Crocodile]]’s casino. He goes in with [[monkey-d-luffy|Luffy]], [[nami|Nami]] and [[usopp|Usopp]], and [[smoker|Smoker]] follows them. The staff lead them to a VIP room, and it is a trap: they all fall into a cage, the Marine captain included. Smoker tells them the bars are seastone, the stone the Marines build their prisons from. Crocodile greets them from the other side.',
+        },
+      },
+    },
+    {
       episode: 119,
       value: {
         title: {
@@ -1051,6 +1076,17 @@ export const eastBlueChronicles = {
         body: {
           it: '[[nami|Nami]], [[roronoa-zoro|Zoro]] e [[nefertari-vivi|Bibi]] sono quasi del tutto coperti di cera, e [[monkey-d-luffy|Rufy]] beve il tè con [[miss-goldenweek|Miss Golden Week]], prigioniero del colore che lei gli ha dipinto addosso. Usop spara un proiettile infuocato che brucia la vernice sulla camicia di Rufy. Messo a terra da [[mr-5|Mr. Five]] e [[miss-valentine|Miss Valentine]], riesce comunque a far correre [[karoo|Karl]] attorno al candelabro con una corda, e la impregna d’olio. Rufy le dà fuoco con i capelli in fiamme di [[mr-3|Mr. Three]], e il fuoco scioglie la cera. Liberato, Zoro sconfigge Mr. Five con l’aiuto di Usop, e Nami e Bibi sconfiggono Miss Valentine.',
           en: '[[nami|Nami]], [[roronoa-zoro|Zoro]] and [[nefertari-vivi|Vivi]] are almost covered in wax, and [[monkey-d-luffy|Luffy]] sits drinking tea with [[miss-goldenweek|Miss Goldenweek]], held by the colour she painted on him. Usopp shoots a flaming pellet that burns the paint off Luffy’s shirt. Beaten down by [[mr-5|Mr. 5]] and [[miss-valentine|Miss Valentine]], he still has [[karoo|Karoo]] run around the candle stand dragging a rope, and soaks it in oil. Luffy sets it alight with [[mr-3|Mr. 3]]’s burning hair, and the fire melts the wax. Freed, Zoro beats Mr. 5 with Usopp’s help, and Nami and Vivi beat Miss Valentine.',
+        },
+      },
+    },
+    {
+      episode: 106,
+      chapter: 169,
+      value: {
+        title: { it: 'Prima l’acqua, poi la gabbia', en: 'Water, then a cage' },
+        body: {
+          it: 'Mandato con [[monkey-d-luffy|Rufy]] a prendere acqua a Rainbase, Usop entra in un bar e ci trova seduti [[smoker|Smoker]] e [[tashigi|Tashigi]]. La fuga dalla Marina divide la ciurma. Usop arriva al casinò di [[crocodile|Crocodile]] con [[nami|Nami]], e una volta dentro lui, Rufy, [[roronoa-zoro|Zoro]] e Nami vengono accompagnati in una sala VIP che si rivela una trappola: cadono in una gabbia, e Smoker con loro. Le sbarre sono di agalmatolite, dice Smoker. Crocodile li saluta da fuori.',
+          en: 'Sent with [[monkey-d-luffy|Luffy]] to fetch water in Rainbase, Usopp walks into a bar and finds [[smoker|Smoker]] and [[tashigi|Tashigi]] sitting there. The run from the Marines splits up the crew. Usopp reaches [[crocodile|Crocodile]]’s casino with [[nami|Nami]], and once inside he, Luffy, [[roronoa-zoro|Zoro]] and Nami are shown to a VIP room that turns out to be a trap: they fall into a cage, and Smoker with them. The bars are seastone, Smoker says. Crocodile greets them from outside.',
         },
       },
     },
@@ -1691,6 +1727,17 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 74,
+      chapter: 121,
+      value: {
+        title: { it: 'Sul candelabro', en: 'On the candle stand' },
+        body: {
+          it: 'Nami e [[roronoa-zoro|Zoro]] sono bloccati nella cera di [[mr-3|Mr. Three]], presi dalle sue trappole. [[mr-5|Mr. Five]] e [[miss-valentine|Miss Valentine]] portano [[nefertari-vivi|Bibi]], e Mr. Three mette tutti e tre su un candelabro gigante che li ricopre di cera, trasformandoli piano piano in statue. Accanto a loro [[brogy|Brogi]] scopre che Mr. Three ha truccato il suo duello e prova a liberarsi dalla cera che lo tiene a terra. Le bombe di Mr. Five lo rimandano giù.',
+          en: 'Nami and [[roronoa-zoro|Zoro]] are stuck in [[mr-3|Mr. 3]]’s wax, caught by his traps. [[mr-5|Mr. 5]] and [[miss-valentine|Miss Valentine]] bring in [[nefertari-vivi|Vivi]], and Mr. 3 sets the three of them on a giant candle stand that covers them in wax, slowly turning them into statues. Beside them, [[brogy|Brogy]] learns that Mr. 3 rigged his duel and tries to break free of the wax holding him down. Mr. 5’s bombs knock him back to the ground.',
+        },
+      },
+    },
+    {
       episode: 78,
       chapter: 130,
       value: {
@@ -1709,6 +1756,20 @@ export const eastBlueChronicles = {
         body: {
           it: 'Nami si sveglia nel castello in cima alla montagna più alta di Drum. [[kureha|Kureha]] le dice che la febbre è scesa, che altri due giorni e la malattia l’avrebbe uccisa e che deve restare altri tre giorni per rimettersi. A occuparsi di lei c’è [[tony-tony-chopper|Chopper]], una renna che parla e scappa da tutti. Quando lui torna da lei, Nami gli chiede di unirsi alla ciurma come medico. Lui rifiuta. Kureha le dice che non sarà facile convincerlo, e le spiega perché.',
           en: 'Nami wakes up in the castle on top of the Drum Rockies. [[kureha|Kureha]] tells her that the fever has come down, that in two more days the illness would have killed her, and that she has to stay three more days to recover. Looking after her is [[tony-tony-chopper|Chopper]], a reindeer who talks and runs away from everyone. When he comes back to her room, Nami asks him to join the crew as its doctor. He refuses. Kureha tells her he will not be easy to win over, and tells her why.',
+        },
+      },
+    },
+    {
+      episode: 106,
+      chapter: 169,
+      value: {
+        title: {
+          it: 'L’ospite che Crocodile aspetta',
+          en: 'The guest Crocodile is waiting for',
+        },
+        body: {
+          it: 'Quando la ciurma si divide per seminare la Marina per le strade di Rainbase, Nami scappa con [[usopp|Usop]], e ritrovano gli altri. Dentro il casinò di [[crocodile|Crocodile]], con [[smoker|Smoker]] ancora alle calcagna di [[monkey-d-luffy|Rufy]], il personale li manda in una sala VIP, e finiscono in una gabbia. Ci cade anche Smoker. [[nefertari-vivi|Bibi]] li ha persi durante la fuga. Crocodile, salutandoli da fuori, dice di aspettare un ospite d’onore.',
+          en: 'When the crew splits up in the streets of Rainbase to lose the Marines, Nami runs with [[usopp|Usopp]], and they meet up with the others. Inside [[crocodile|Crocodile]]’s casino, with [[smoker|Smoker]] still chasing [[monkey-d-luffy|Luffy]], the staff send them to a VIP room, and they fall into a cage. Smoker lands in it too. [[nefertari-vivi|Vivi]] has lost them in the chase. Crocodile, greeting them from outside the bars, says he is waiting for a guest of honour.',
         },
       },
     },
@@ -2142,12 +2203,27 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 106,
+      chapter: 169,
+      value: {
+        title: {
+          it: 'In gabbia con i pirati',
+          en: 'In the cage with the pirates',
+        },
+        body: {
+          it: 'Smoker insegue [[monkey-d-luffy|Rufy]] nel casinò di [[crocodile|Crocodile]] e segue i pirati fino a una sala VIP. È una trappola, e cade nella gabbia insieme a loro. Le sbarre le conosce: agalmatolite, il mare in forma solida, che toglie le forze a chi ha mangiato un frutto del diavolo come il mare stesso. Le prigioni della Marina sono fatte di questa pietra, e anche la punta della sua jitte. Crocodile li saluta tutti da fuori: il capitano della Marina è suo prigioniero quanto i pirati.',
+          en: 'Smoker chases [[monkey-d-luffy|Luffy]] into [[crocodile|Crocodile]]’s casino and follows the pirates to a VIP room. It is a trap, and he falls into the cage with them. He knows the bars: seastone, the sea in solid form, which drains a devil fruit eater like the sea itself. The Marines build their prisons from it, and the tip of his own jitte is made of it too. Crocodile greets them all from outside: the Marine captain is as much his prisoner as the pirates.',
+        },
+      },
+    },
+    {
       episode: 109,
+      chapter: 176,
       value: {
         title: { it: 'Salvato da un pirata', en: 'Saved by a pirate' },
         body: {
-          it: 'Quando [[crocodile|Crocodile]] allaga la stanza ed esce lasciando che l’acqua finisca il lavoro, Smoker scopre l’unica cosa che il suo fumo non sa fare: nuotare. Affonda insieme agli altri, inutile nel proprio corpo, finché un braccio non lo aggancia e lo trascina su per la scala allagata fino all’aria aperta. È [[roronoa-zoro|Zoro]], uno dei pirati stessi che era venuto ad arrestare, ad aver appena speso le proprie forze per tenere a galla un capitano della Marina. Smoker non dice nulla mentre esce. Odia ogni secondo in cui gli deve l’aria nei polmoni, e odia ancora di più che sia stato [[monkey-d-luffy|Rufy]] a dire a Zoro di disturbarsi.',
-          en: 'When [[crocodile|Crocodile]] floods the chamber and walks out to let the water finish the job, Smoker discovers the one thing his smoke cannot do: swim. He sinks with the rest of them, useless in his own body, until an arm hooks under his and hauls him up through the flooding stairwell into open air. It is [[roronoa-zoro|Zoro]], one of the pirates he came to arrest, who has just spent his own strength keeping a Marine captain from drowning. Smoker says nothing on the way out. He hates owing him the air in his lungs, and hates more that [[monkey-d-luffy|Luffy]] was the one who told Zoro to bother.',
+          it: 'Quando [[crocodile|Crocodile]] allaga la stanza ed esce lasciando che l’acqua finisca il lavoro, Smoker è indifeso come ogni mangiatore di un frutto del diavolo: non sa nuotare. Le pareti cedono, e mentre i pirati nuotano verso la superficie, [[roronoa-zoro|Zoro]] lo porta fuori dall’acqua. Smoker gli chiede perché. È stato un ordine di [[monkey-d-luffy|Rufy]], risponde Zoro. Smoker per questa volta li lascia andare.',
+          en: 'When [[crocodile|Crocodile]] floods the chamber and walks out to let the water finish the job, Smoker is as helpless in it as any devil fruit eater: he cannot swim. The walls give way, and while the pirates swim for the surface, [[roronoa-zoro|Zoro]] carries him out of the water. Smoker asks him why. It was an order from [[monkey-d-luffy|Luffy]], Zoro says. Smoker lets them go this once.',
         },
       },
     },

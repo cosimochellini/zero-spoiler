@@ -938,6 +938,13 @@ export const eastBlue: OnePieceSaga = {
       },
       status: [
         { episode: 1, chapter: 1, value: 'alive' },
+        // Episode 106 adapts chapter 169: the casino’s VIP room is a trap,
+        // and he falls into Crocodile’s seastone cage with the crew and
+        // Smoker (p. 7) (#2160).
+        { episode: 106, chapter: 169, value: 'captured' },
+        // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
+        // opens.
+        { episode: 109, chapter: 176, value: 'alive' },
         // Episode 1070 adapts chapter 1043: Kaido's last blow drops him on
         // the roof of the Skull Dome, and Kaido announces to the island that
         // Straw Hat Luffy is dead (p. 8–10).
@@ -1173,12 +1180,25 @@ export const eastBlue: OnePieceSaga = {
         en: 'People in the town flinch at his name. For nine days he has been tied to a post in the yard of the base without food: he stopped Helmeppo’s wolf from attacking a little girl, and Helmeppo had him tied up with a promise to let him go if he lasted a month. When a stranger in a straw hat asks him to join his crew, he refuses: he will not become a pirate, because he has something of his own to do.',
       },
       status: [
-        { episode: 2, value: 'alive' },
+        // Tied to a post in the base yard for a month on Helmeppo’s terms,
+        // serving a sentence like the other prisoners first seen held (Jinbe,
+        // Hyogoro, Loki) (#2160).
+        { episode: 2, value: 'imprisoned' },
+        // Chapter 6 and episode 3: Luffy brings back his swords and he gets
+        // off the post.
+        { episode: 3, chapter: 6, value: 'alive' },
         // Episode 74 adapts chapter 121, where Mr. 5 tells Luffy he has caught
         // him and Nami and they sit in Mr. 3’s wax on the candle stand (#2144).
         { episode: 74, chapter: 121, value: 'captured' },
         // Episode 76 adapts chapter 126, where the burning wax frees him.
         { episode: 76, chapter: 126, value: 'alive' },
+        // Episode 106 adapts chapter 169: the casino’s VIP room is a trap,
+        // and he falls into Crocodile’s seastone cage with the crew and
+        // Smoker (p. 7) (#2160).
+        { episode: 106, chapter: 169, value: 'captured' },
+        // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
+        // opens.
+        { episode: 109, chapter: 176, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1579,6 +1599,13 @@ export const eastBlue: OnePieceSaga = {
         { episode: 74, chapter: 121, value: 'captured' },
         // Episode 76 adapts chapter 126, where the burning wax frees her.
         { episode: 76, chapter: 126, value: 'alive' },
+        // Episode 106 adapts chapter 169: the casino’s VIP room is a trap,
+        // and she falls into Crocodile’s seastone cage with the crew and
+        // Smoker (p. 7) (#2160).
+        { episode: 106, chapter: 169, value: 'captured' },
+        // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
+        // opens.
+        { episode: 109, chapter: 176, value: 'alive' },
         // Episode 1177 adapts chapter 1147, where Gunko brings her to Sommers
         // bound in arrows (#1554). Only the manga has freed her yet (ch. 1173).
         { episode: 1177, chapter: 1147, value: 'captured' },
@@ -1742,6 +1769,13 @@ export const eastBlue: OnePieceSaga = {
         // Episode 34 adapts chapter 76: he walks back into Cocoyasi soaked,
         // and she had stabbed her own hand instead (p. 10).
         { episode: 34, chapter: 76, value: 'alive' },
+        // Episode 106 adapts chapter 169: the casino’s VIP room is a trap,
+        // and he falls into Crocodile’s seastone cage with the crew and
+        // Smoker (p. 7) (#2160).
+        { episode: 106, chapter: 169, value: 'captured' },
+        // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
+        // opens.
+        { episode: 109, chapter: 176, value: 'alive' },
         // Episode 1177 adapts chapter 1147: beaten on Colon's ship, he is
         // held in Gunko's arrows with Nami's group (#1554); the manga frees
         // them at chapter 1173, which no episode has adapted yet.
@@ -2699,7 +2733,14 @@ export const eastBlue: OnePieceSaga = {
         it: 'È il capitano della Marina al comando della base di Rogue Town, la città dove il Re dei Pirati nacque e fu giustiziato e da cui ogni pirata dell’East Blue parte per la Rotta Maggiore. Nessuno dei pirati che ha inseguito è arrivato al mare aperto: per strada, due di loro si lamentano che ha arrestato il loro capitano e messo fine al loro viaggio.',
         en: 'He is the Marine captain who commands the base at Loguetown, the town where the Pirate King was born and executed and from which every East Blue pirate sets out for the Grand Line. None of the pirates he has chased has reached open water: in the street, two of them complain that he has arrested their captain and ended their voyage.',
       },
-      status: [{ episode: 49, value: 'alive' }],
+      status: [
+        { episode: 49, value: 'alive' },
+        // Episode 106 adapts chapter 169: he chases Luffy into the casino and
+        // falls into Crocodile’s seastone cage with the crew (p. 7) (#2160).
+        { episode: 106, chapter: 169, value: 'captured' },
+        // Episode 109 adapts chapter 176: Mr. 3’s wax key opens the cage.
+        { episode: 109, chapter: 176, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 49,
