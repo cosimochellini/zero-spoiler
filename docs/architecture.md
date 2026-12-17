@@ -624,7 +624,8 @@ inventory is
 
 The stage's places (#1838) add the places a scene is set in and one that both
 media name and neither visits, each with its own drawing and a point on the map:
-the House of Black and White and the Water Gardens in both media; Hardhome and
+the House of Black and White and the Water Gardens in both media; Hardhome in
+the show alone until stage 6 (#1984) opens its books' side at Jon VIII (311);
 Castle Stokeworth in the show alone; in the books alone Pebbleton, Hammerhorn,
 Old Wyk and Ten Towers in the Iron Islands, Duskendale, Hayford, Sow's Horn and
 the Whispers in the Crownlands, Shandystone and the Greenblood in Dorne, the
@@ -700,6 +701,21 @@ Harry Strickland (333). Their drawings wait for #1958. A person the books first
 show under another name keeps that name and id; who it is comes as a dated step.
 It steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
 inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
+
+Its Riverlands and Iron Islands group (#1959) files no new record: no quoted
+line read names the show's septon Ray or the books' Hoster Blackwood. It steps
+Theon, Yara, Jaime, Bronn, Brienne, Brynden Tully, Walder Frey and Sandor
+Clegane in the show, and in the books Jaime and Brienne through Jaime's one
+chapter (320) and the report of Cersei I (326). Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-riverlands-and-iron-islands.md`.
+
+Its Dorne and Reach group (#1961) files Randyll Tarly, in season 2 where his
+book gate falls (56 / 96); his drawing waits for #1962. In the show it steps
+Ellaria's rise in Dorne with Obara and the deaths it brings, Olenna's alliance,
+and Sam's and Gilly's road by Horn Hill to the Citadel; in the books, the
+errands Prince Doran gives the Sand Snakes and Ser Balon's hunt for Gerold
+Dayne. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -1123,15 +1139,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 471                                                                                     |
-| Characters             | 334                                                                                     |
+| Records                | 472                                                                                     |
+| Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 477, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1612                                                                                    |
-| Affiliation steps      | 402                                                                                     |
-| Status steps           | 635                                                                                     |
+| Dated timelines        | 1623                                                                                    |
+| Affiliation steps      | 405                                                                                     |
+| Status steps           | 645                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

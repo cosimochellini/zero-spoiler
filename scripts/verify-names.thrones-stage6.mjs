@@ -77,4 +77,7 @@ export const THRONES_STAGE_6_KEPT = {
   'lemore': 'Lemore',
   'widow-of-the-waterfront': 'Vedova del porto',
   'ben-plumm': 'Ben Plumm',
+  // #1961, the sixth stage's Dorne and Reach cast. No Italian Wikipedia
+  // section: the name is the one its cast list of the series gives.
+  'randyll-tarly': 'Randyll Tarly',
 }

@@ -2762,16 +2762,42 @@ const WATER_GARDENS: Stroke[] = [
 ]
 
 /**
- * Hardhome as "Hardhome" (episode 48), the show's alone, leaves it: the
- * village opens in the episode that overruns it, so its one drawing is the
- * village after the attack (#1874). The palisade of logs broken, two stakes
+ * Hardhome before any attack (#1984): a big thatched hut seen at three
+ * quarters and a smaller one beside it, smoke rising from the big roof,
+ * on a stony beach under a headland. Both media set it on the coast, by
+ * cliffs in the books (Jon VIII, chapter 311, where the books first name
+ * it, says only that the free folk make for it) and before the mountains in
+ * the show. The books never show it overrun, so a book reader keeps this
+ * drawing. The big hut's long side and the headland's face are hatched; the
+ * accent is the thatched roof. Drawn by eye.
+ */
+const HARDHOME: Stroke[] = [
+  { d: 'M8 116 L20 70 L34 60 L46 74 L58 64 L70 78', role: 'ambient' },
+  { d: 'M18 80 l6 4 M24 94 l6 4 M16 106 l6 4', role: 'ambient' },
+  { d: 'M62 138 V110 L80 92 L98 110 V138 Z' },
+  { d: 'M98 110 L124 100 V128 L98 138' },
+  { d: 'M58 112 L80 88 L106 80 L128 98', role: 'accent' },
+  { d: 'M74 138 V120 H86 V138', role: 'soft' },
+  { d: 'M104 114 l8 -3 M104 124 l8 -3 M112 120 l8 -3', role: 'ambient' },
+  { d: 'M24 138 V120 L36 108 L48 120 V138' },
+  { d: 'M20 122 L36 104 L52 122', role: 'soft' },
+  { d: 'M104 76 Q98 68 104 62 Q110 56 106 48', role: 'soft' },
+  { d: 'M10 142 H150', role: 'ambient', dashed: true },
+  { d: 'M32 148 h4 M66 150 h5 M120 148 h4 M138 151 h3', role: 'soft' },
+  ...SEA,
+]
+
+/**
+ * Hardhome as "Hardhome" (episode 48) leaves it, the show's alone: a stage
+ * at the show's own gate (#1874, #1984), since the show overruns the
+ * village in the episode it opens in. The palisade of logs broken, two stakes
  * standing, two snapped and one leaning, its gate fallen flat on the
  * stones; a hut burning; the longboat pulling off the beach, oars in the
  * water. No figure and no dead are drawn. Which stakes break and how the
  * hut burns are drawn by eye. The hut's far slope is hatched; the accent is
  * the broken palisade.
  */
-const HARDHOME: Stroke[] = [
+const HARDHOME_OVERRUN: Stroke[] = [
   {
     d: 'M20 132 V92 L24 86 L28 92 V132 M36 132 V90 L40 84 L44 90 V132 M52 132 V114 L55 108 L57 113 L60 110 V132 M70 132 L84 98 L90 96 L90 104 L78 132 M88 132 V120 L91 116 L93 121 L96 118 V132',
     role: 'accent',
@@ -3949,6 +3975,12 @@ export const placesRedrawn: Redrawings = {
       source: 'chapter',
       value: HOUSE_OF_THE_UNDYING_BURNING,
     },
+  ],
+  // #1984: overrun by the dead in "Hardhome" (episode 48), its show gate,
+  // as a stage the show alone tells (#1683): the books never show the
+  // village after the attack, and chapter 344 only orders it.
+  'hardhome': [
+    { episode: 48, chapter: 344, source: 'episode', value: HARDHOME_OVERRUN },
   ],
   'great-sept-of-baelor': [
     {
