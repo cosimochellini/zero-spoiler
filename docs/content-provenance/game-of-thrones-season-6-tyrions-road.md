@@ -122,8 +122,8 @@ book step's episode only orders it.
 
 - **Volantis's order.** A place's visits run in order in both units, each at
   numbers of its own. The books' first visit therefore takes 42, not a season-6
-  episode, and the show's moves to Tyrion VI (294), which "High Sparrow" lists
-  for the brothel.
+  episode, and the show's moves to Tyrion VI (294): "High Sparrow" lists Tyrion
+  VI and VII (299), and 299 is now the books' own visit.
 - **Valyria** takes no books' visit: in Tyrion VIII (305) the ship only passes
   in sight of the coast.
 - Every other pin of the section stands.

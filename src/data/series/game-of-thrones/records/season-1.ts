@@ -5309,12 +5309,7 @@ export const season1: ThronesSaga = {
             en: 'Fugitive, on his way east to Daenerys Targaryen',
           },
         },
-        // Jorah's captive: "High Sparrow" (episode 43), where Jorah seizes
-        // him on the Long Bridge of Volantis, and Tyrion VII (Chapter 27,
-        // site 299), where Tyrion tells his captor he knows him for Ser Jorah
-        // Mormont. Tyrion VI (294) has an unnamed man seize him in Selhorys,
-        // so the role names Jorah only from 299; the status opens at 294.
-        // #1989: the books alone, the pair of that status. In Tyrion VI
+        // #1989: the books alone, the pair of his captured status. In Tyrion VI
         // (Chapter 22, site 294) a man he does not know takes him prisoner in
         // Selhorys (A Wiki of Ice and Fire, Chapter 22). No season-6 episode
         // lists the chapter, so 54, at the same point of the stage, orders it.
@@ -5327,6 +5322,10 @@ export const season1: ThronesSaga = {
             en: 'A stranger’s captive, seized in Selhorys',
           },
         },
+        // Jorah's captive: "High Sparrow" (episode 43), where Jorah seizes
+        // him in Volantis, and Tyrion VII (Chapter 27, site 299), where Tyrion
+        // tells his captor he knows him for Ser Jorah Mormont; until then the
+        // books' role above names no one.
         {
           episode: 43,
           chapter: 299,
@@ -11450,8 +11449,9 @@ export const SEASON_1_PLACES: Record<
     },
     filedHere: [],
     // #1838: the show's first visit, "High Sparrow" (episode 43), ordered at
-    // Tyrion VI of A Dance with Dragons (site chapter 294), which the episode
-    // lists for the brothel. #1989, the books' alone: Quentyn seeks a ship in
+    // Tyrion VI of A Dance with Dragons (site chapter 294). The episode lists
+    // Tyrion VI and VII (299), and 299 is the books' own visit. #1989, the
+    // books' alone: Quentyn seeks a ship in
     // The Merchant's Man (278), the books' first scene here, and Jorah brings
     // Tyrion in Tyrion VII (299; A Wiki of Ice and Fire, Chapters 6 and 27).
     // A place's visits run in order in both units, each at numbers of its
