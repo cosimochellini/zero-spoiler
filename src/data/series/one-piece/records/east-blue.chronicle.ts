@@ -1768,8 +1768,8 @@ export const eastBlueChronicles = {
           en: 'The guest Crocodile is waiting for',
         },
         body: {
-          it: 'Quando la ciurma si divide per seminare la Marina per le strade di Rainbase, Nami scappa con [[usopp|Usop]], e ritrovano gli altri davanti al casinò di [[crocodile|Crocodile]]. Dentro, con [[smoker|Smoker]] ancora alle calcagna di [[monkey-d-luffy|Rufy]], il personale li manda in una sala VIP, e finiscono in una gabbia. Ci cade anche Smoker. [[nefertari-vivi|Bibi]] li ha persi durante la fuga, e Crocodile, salutandoli da fuori, dice che è lei l’ospite che sta aspettando.',
-          en: 'When the crew splits up in the streets of Rainbase to lose the Marines, Nami runs with [[usopp|Usopp]], and they meet the others again in front of [[crocodile|Crocodile]]’s casino. Inside, with [[smoker|Smoker]] still chasing [[monkey-d-luffy|Luffy]], the staff send them to a VIP room, and they fall into a cage. Smoker lands in it too. [[nefertari-vivi|Vivi]] has lost them in the chase, and Crocodile, greeting them from outside the bars, says she is the guest he is waiting for.',
+          it: 'Quando la ciurma si divide per seminare la Marina per le strade di Rainbase, Nami scappa con [[usopp|Usop]], e ritrovano gli altri. Dentro il casinò di [[crocodile|Crocodile]], con [[smoker|Smoker]] ancora alle calcagna di [[monkey-d-luffy|Rufy]], il personale li manda in una sala VIP, e finiscono in una gabbia. Ci cade anche Smoker. [[nefertari-vivi|Bibi]] li ha persi durante la fuga. Crocodile, salutandoli da fuori, dice di aspettare un ospite d’onore.',
+          en: 'When the crew splits up in the streets of Rainbase to lose the Marines, Nami runs with [[usopp|Usopp]], and they meet up with the others. Inside [[crocodile|Crocodile]]’s casino, with [[smoker|Smoker]] still chasing [[monkey-d-luffy|Luffy]], the staff send them to a VIP room, and they fall into a cage. Smoker lands in it too. [[nefertari-vivi|Vivi]] has lost them in the chase. Crocodile, greeting them from outside the bars, says he is waiting for a guest of honour.',
         },
       },
     },
@@ -2222,8 +2222,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Salvato da un pirata', en: 'Saved by a pirate' },
         body: {
-          it: 'Quando [[crocodile|Crocodile]] allaga la stanza ed esce lasciando che l’acqua finisca il lavoro, Smoker è indifeso come ogni mangiatore di un frutto del diavolo: non sa nuotare. Le pareti cedono, e mentre i pirati nuotano verso la superficie, [[roronoa-zoro|Zoro]] lo porta fuori dall’acqua. Smoker gli chiede perché. È stato un ordine di [[monkey-d-luffy|Rufy]], risponde Zoro. Irritato da un ordine così poco logico del capitano pirata, Smoker per questa volta li lascia andare.',
-          en: 'When [[crocodile|Crocodile]] floods the chamber and walks out to let the water finish the job, Smoker is as helpless in it as any devil fruit eater: he cannot swim. The walls give way, and while the pirates swim for the surface, [[roronoa-zoro|Zoro]] carries him out of the water. Smoker asks him why. It was an order from [[monkey-d-luffy|Luffy]], Zoro says. Annoyed by the pirate captain’s illogical order, Smoker lets them go this once.',
+          it: 'Quando [[crocodile|Crocodile]] allaga la stanza ed esce lasciando che l’acqua finisca il lavoro, Smoker è indifeso come ogni mangiatore di un frutto del diavolo: non sa nuotare. Le pareti cedono, e mentre i pirati nuotano verso la superficie, [[roronoa-zoro|Zoro]] lo porta fuori dall’acqua. Smoker gli chiede perché. È stato un ordine di [[monkey-d-luffy|Rufy]], risponde Zoro. Smoker per questa volta li lascia andare.',
+          en: 'When [[crocodile|Crocodile]] floods the chamber and walks out to let the water finish the job, Smoker is as helpless in it as any devil fruit eater: he cannot swim. The walls give way, and while the pirates swim for the surface, [[roronoa-zoro|Zoro]] carries him out of the water. Smoker asks him why. It was an order from [[monkey-d-luffy|Luffy]], Zoro says. Smoker lets them go this once.',
         },
       },
     },
