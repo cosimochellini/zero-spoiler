@@ -88,6 +88,23 @@ export const TROUPE_SPIDER: Stroke[] = [
   },
 ]
 
+/**
+ * Kalluto's paper fan held open, its leaf in tint, its ribs and the two
+ * guards: his Dance of the Serpent's Bite stage and the ability's drawing
+ * keep it.
+ */
+export const KALLUTO_FAN: Stroke[] = [
+  {
+    d: 'M110.2 174.3 L84.5 169.7 A36 36 0 0 1 126.3 140.5 L121.7 166.2 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M110.9 171.8 L87.4 160.8 M112.3 169.6 L92.4 152.9 M114.3 167.8 L99.4 146.5 M116.6 166.6 L107.7 142.2 M119.1 166 L116.9 140.1',
+    role: 'soft',
+  },
+  { d: 'M120 176 L110.2 174.3 M120 176 L121.7 166.2' },
+]
+
 /** The spider set beside Kalluto's far sleeve, off the garment. */
 const KALLUTO_SPIDER = moved(TROUPE_SPIDER, 'translate(142 26) scale(0.8)')
 
@@ -379,15 +396,7 @@ export const zoldyckRedrawn: Redrawings = {
       value: [
         ...softened(KALLUTO_FURISODE),
         ...KALLUTO_SPIDER,
-        {
-          d: 'M110.2 174.3 L84.5 169.7 A36 36 0 0 1 126.3 140.5 L121.7 166.2 Z',
-          role: 'accent',
-        },
-        {
-          d: 'M110.9 171.8 L87.4 160.8 M112.3 169.6 L92.4 152.9 M114.3 167.8 L99.4 146.5 M116.6 166.6 L107.7 142.2 M119.1 166 L116.9 140.1',
-          role: 'soft',
-        },
-        { d: 'M120 176 L110.2 174.3 M120 176 L121.7 166.2' },
+        ...KALLUTO_FAN,
         {
           d: 'M130 138 C150 126 154 104 138 92 C126 84 132 66 150 60',
           role: 'soft',

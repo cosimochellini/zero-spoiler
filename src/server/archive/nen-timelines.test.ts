@@ -107,13 +107,83 @@ const TIMELINES: Timeline[] = [
   ],
   ['shoot-mcmahon', 'ability', [[90, 212, 'hotel-rafflesia']]],
   ['knov', 'nen', [[86, 202, 'unknown']]],
-  ['knov', 'ability', [[86, 202, 'hide-and-seek']]],
   ['morel-mackernasey', 'nen', [[86, 202, 'unknown']]],
   ['morel-mackernasey', 'ability', [[86, 202, 'deep-purple']]],
   ['knuckle-bine', 'nen', [[87, 203, 'unknown']]],
   ['knuckle-bine', 'ability', [[90, 210, 'hakoware']]],
   ['colt', 'nen', [[92, 214, 'unknown']]],
   ['netero', 'nen', [[92, 215, 'unknown']]],
+  // Chimera Ant, chapters 223–260 (#2146).
+  ['zazan', 'nen', [[96, 224, 'unknown']]],
+  ['zazan', 'ability', [[96, 224, 'queen-shot']]],
+  ['bonolenov', 'nen', [[96, 225, 'unknown']]],
+  [
+    'bonolenov',
+    'ability',
+    [
+      // Episode 96 shows both pieces; chapter 225 the first alone.
+      [96, 225, 'battle-cantabile-prologue', 'chapter'],
+      [96, 227, 'battle-cantabile-prologue battle-cantabile-jupiter'],
+    ],
+  ],
+  ['phinks', 'nen', [[96, 225, 'unknown']]],
+  ['phinks', 'ability', [[96, 226, 'ripper-cyclotron']]],
+  ['kalluto', 'ability', [[96, 226, 'dance-of-the-serpents-bite']]],
+  [
+    'shalnark',
+    'ability',
+    [
+      [53, 98, 'black-voice'],
+      [96, 227, 'black-voice autopilot'],
+    ],
+  ],
+  ['pike', 'nen', [[97, 227, 'unknown', 'chapter']]],
+  ['pike', 'ability', [[97, 227, 'love-shower', 'chapter']]],
+  ['feitan', 'ability', [[97, 229, 'pain-packer rising-sun']]],
+  ['flutter', 'nen', [[100, 237, 'unknown']]],
+  ['flutter', 'ability', [[100, 237, 'satellite-dragonflies super-eye']]],
+  ['ikalgo', 'nen', [[101, 238, 'unknown']]],
+  ['ikalgo', 'ability', [[101, 238, 'fleadom living-dead-dolls']]],
+  ['meleoron', 'nen', [[102, 242, 'unknown']]],
+  [
+    'meleoron',
+    'ability',
+    [
+      [102, 242, 'perfect-plan', 'chapter'],
+      [102, 243, 'perfect-plan gods-accomplice'],
+    ],
+  ],
+  ['cheetu', 'nen', [[103, 245, 'unknown']]],
+  ['shaiapouf', 'nen', [[105, 250, 'unknown']]],
+  ['hagya', 'nen', [[106, 248, 'unknown']]],
+  [
+    'hagya',
+    'ability',
+    [
+      [106, 248, 'rental-pod satellite-dragonflies super-eye'],
+      [
+        107,
+        253,
+        'rental-pod satellite-dragonflies super-eye inamura tornave',
+        'chapter',
+      ],
+      [
+        107,
+        254,
+        'rental-pod satellite-dragonflies super-eye inamura tornave big-wall',
+      ],
+    ],
+  ],
+  [
+    'knov',
+    'ability',
+    [
+      [86, 202, 'hide-and-seek'],
+      [106, 251, 'hide-and-seek scream'],
+    ],
+  ],
+  ['komugi', 'nen', [[108, 257, 'unknown']]],
+  ['meruem', 'nen', [[108, 257, 'unknown', 'episode']]],
   [
     'kurapika',
     'ability',
@@ -248,7 +318,6 @@ const TIMELINES: Timeline[] = [
       [44, 76, 'emitter', 'chapter'],
     ],
   ],
-  ['shalnark', 'ability', [[53, 98, 'black-voice']]],
   [
     'shalnark',
     'nen',
@@ -374,5 +443,14 @@ describe('the chapter table at Rammot’s awakening', () => {
   // (#2095), not at chapter 193.
   it('ends episode 82 at chapter 194', () => {
     expect(ARCHIVE.chapterAtEpisode(82)).toBe(194)
+  })
+})
+
+describe('the chapter table at Flutter’s first abilities', () => {
+  // His Nen and ability rows (100 / 237) are anchors of both media: episode
+  // 100 adapts chapters 235 to 237, so the table ends it there (#2146), not
+  // at chapter 235.
+  it('ends episode 100 at chapter 237', () => {
+    expect(ARCHIVE.chapterAtEpisode(100)).toBe(237)
   })
 })

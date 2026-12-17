@@ -232,6 +232,22 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
   ],
   dossiers: {
     meleoron: {
+      // Perfect Plan, chapter 242, and God's Accomplice, chapter 243, both
+      // in episode 102 (#2146).
+      nen: [{ episode: 102, chapter: 242, value: 'unknown' }],
+      ability: [
+        {
+          episode: 102,
+          chapter: 242,
+          value: ['perfect-plan'],
+          source: 'chapter',
+        },
+        {
+          episode: 102,
+          chapter: 243,
+          value: ['perfect-plan', 'gods-accomplice'],
+        },
+      ],
       chronicle: [
         ...chimeraAntPhase3Chronicles.meleoron,
         ...chimeraAntPhase4Chronicles.meleoron,
@@ -307,6 +323,16 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       status: [{ episode: 97, chapter: 227, value: 'alive' }],
     },
     flutter: {
+      // Satellite Dragonflies and Super Eye guide Ikalgo's shots, chapter
+      // 237 and episode 100 (#2146).
+      nen: [{ episode: 100, chapter: 237, value: 'unknown' }],
+      ability: [
+        {
+          episode: 100,
+          chapter: 237,
+          value: ['satellite-dragonflies', 'super-eye'],
+        },
+      ],
       chronicle: chimeraAntPhase3Chronicles.flutter,
       // He spies for Hagya's squad from chapter 235 / episode 100 and
       // guides Ikalgo's shots in chapter 238 / episode 101, but the anime
@@ -382,6 +408,9 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       status: [{ episode: 96, chapter: 226, value: 'deceased' }],
     },
     komugi: {
+      // The King sees that she has awakened to Nen as she plays, chapter 257
+      // and episode 108 (#2146).
+      nen: [{ episode: 108, chapter: 257, value: 'unknown' }],
       chronicle: [
         ...chimeraAntPhase3Chronicles.komugi,
         ...chimeraAntPhase4Chronicles.komugi,
@@ -466,6 +495,13 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       status: [{ episode: 101, chapter: 238, value: 'alive' }],
     },
     ikalgo: {
+      // Fleadom from chapter 236 and Living Dead Dolls's host body, chapter
+      // 238; both are pinned at his gate, chapter 238 and episode 101
+      // (#2146).
+      nen: [{ episode: 101, chapter: 238, value: 'unknown' }],
+      ability: [
+        { episode: 101, chapter: 238, value: ['fleadom', 'living-dead-dolls'] },
+      ],
       chronicle: [
         ...chimeraAntPhase3Chronicles.ikalgo,
         ...chimeraAntPhase4Chronicles.ikalgo,
