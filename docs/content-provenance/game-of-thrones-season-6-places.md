@@ -145,5 +145,8 @@ steps and this issue leaves to the check of the earlier records:
 - places taken, sacked or destroyed: Moat Cailin (Reek II, 292, the books'
   taking), Winterfell (59, the show), the Great Sept of Baelor (60, the show),
   which also asks a drawing stage;
+- #1985 filed the North's: White Harbor (53 / 287), Moat Cailin (53 / 292) and
+  Barrowton (55 / 304) in the books, Bear Island (57) and Winterfell (59) in the
+  show; the Dreadfort's visit was already at 30 / 284;
 - Hardhome's book side: the books name it in Jon's chapters of _A Dance with
   Dragons_, and its record is the show's alone (`source: 'episode'`).

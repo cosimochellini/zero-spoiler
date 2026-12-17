@@ -3424,9 +3424,12 @@ export const season1: ThronesSaga = {
         { episode: 33, chapter: 205, value: 'alive' },
         // Stage 5 (#1870), show only: locked in her bedchamber since the
         // wedding, "The Gift" (episode 47), ordered at A Ghost in
-        // Winterfell (318) like her story there. Where the leap of episode
-        // 50 lands her is left to stage 6.
+        // Winterfell (318) like her story there.
         { episode: 47, chapter: 318, source: 'episode', value: 'captured' },
+        // Stage 6 (#1985), show only: out of the Boltons' hands once Brienne
+        // kills the men sent after her, in "The Red Woman" (episode 51), as
+        // her role there; chapter 344 orders it.
+        { episode: 51, chapter: 344, source: 'episode', value: 'alive' },
       ],
       affiliation: [
         {
@@ -7703,7 +7706,30 @@ export const season1: ThronesSaga = {
     'smalljon-umber': {
       relationships: season1Relationships['smalljon-umber'],
       chronicle: season1Chronicles['smalljon-umber'],
-      role: { it: 'Figlio di Greatjon Umber', en: 'Son of Greatjon Umber' },
+      // Stage 6 (#1985), show only past the gate: he dies fighting for Ramsay
+      // in "Battle of the Bastards" (episode 59) (Game of Thrones Wiki,
+      // Smalljon Umber). Chapter 344 orders it. His alliance with Ramsay is
+      // told in "Oathbreaker" (53), his gate, where the one opening role
+      // serves both media.
+      role: [
+        {
+          episode: 53,
+          chapter: 64,
+          value: {
+            it: 'Figlio di Greatjon Umber',
+            en: 'Son of Greatjon Umber',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord dell’Ultimo Focolare, caduto combattendo per i Bolton',
+            en: 'Lord of Last Hearth, fallen fighting for the Boltons',
+          },
+        },
+      ],
       log: {
         it: 'È il figlio di Greatjon Umber e un guerriero di Casa Umber. La sua casata tiene l’Ultimo Focolare, nell’estremo nord del Nord.',
         en: 'He is Greatjon Umber’s son and a fighter of House Umber. His house holds Last Hearth, in the far north of the North.',
@@ -7888,6 +7914,20 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Membro di Casa Glover, in segreto con lord Wyman Manderly a Porto Bianco',
             en: 'Member of House Glover, in Lord Wyman Manderly’s secret counsels at White Harbor',
+          },
+        },
+        // Stage 6 (#1985), show only: master of Deepwood Motte since his
+        // brother's death, he refuses Jon his men in "The Broken Man" (57),
+        // his gate, then asks Jon's pardon and hails him in "The Winds of
+        // Winter" (60) (Game of Thrones Wiki, Robett Glover and the episode's
+        // synopsis). Chapter 344 orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Signore di Deepwood Motte, fedele a Jon Snow, Re del Nord',
+            en: 'Master of Deepwood Motte, sworn to Jon Snow, King in the North',
           },
         },
       ],
@@ -10561,6 +10601,20 @@ export const SEASON_1_PLACES: Record<
       'robert-baratheon',
       'sandor-clegane',
     ],
+    // Stage 6 (#1985), the show's alone: taken back from the Boltons in
+    // "Battle of the Bastards" (episode 59; Game of Thrones Wiki). No chapter
+    // tells it, so chapter 344 orders it.
+    visits: [
+      {
+        episode: 59,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'L’esercito di Jon Snow e i cavalieri della Valle sconfiggono Ramsay Bolton davanti alle mura e gli tolgono il castello. Gli stendardi degli Stark tornano a Grande Inverno.',
+          en: 'Jon Snow’s host and the knights of the Vale defeat Ramsay Bolton outside the walls and take the castle from him. The Stark banners return to Winterfell.',
+        },
+      },
+    ],
   },
   'pentos': {
     form: 'city',
@@ -10915,6 +10969,22 @@ export const SEASON_1_PLACES: Record<
       en: 'Only a few towers of the old fortress still stand, but whoever holds them commands the causeway through the swamps. An army coming up from the south cannot pass while they are held against it.',
     },
     filedHere: [],
+    // Stage 6 (#1985), the books' first sight of it taken: Reek II of A Dance
+    // with Dragons (site chapter 292; A Wiki of Ice and Fire, Chapter 20).
+    // The show tells the same surrender in "The Mountain and the Viper"
+    // (episode 38), the place's own show gate, where no later visit can sit;
+    // episode 53, at the same point of the stage, only orders this one.
+    visits: [
+      {
+        episode: 53,
+        chapter: 292,
+        source: 'chapter',
+        value: {
+          it: 'Ramsay Bolton manda Theon Greyjoy a promettere agli uomini di ferro della guarnigione che avranno salva la vita. Gli uomini di ferro si arrendono, e Ramsay li fa uccidere lo stesso.',
+          en: 'Ramsay Bolton sends Theon Greyjoy in to promise the ironborn garrison their lives. The ironborn surrender, and Ramsay has them killed all the same.',
+        },
+      },
+    ],
   },
   'bear-island': {
     form: 'island',
@@ -10928,6 +10998,19 @@ export const SEASON_1_PLACES: Record<
       en: 'It is the land of House Mormont, in the sea west of the North. Its lord answers to the Starks of Winterfell.',
     },
     filedHere: [],
+    // Stage 6 (#1985), the show's alone: "The Broken Man" (episode 57; Game of
+    // Thrones Wiki). No chapter goes there, so chapter 344 orders it.
+    visits: [
+      {
+        episode: 57,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Jon Snow, Sansa Stark e Davos Seaworth chiedono alla giovane lady Lyanna Mormont di combattere con loro contro i Bolton. Lei promette sessantadue uomini.',
+          en: 'Jon Snow, Sansa Stark and Davos Seaworth ask young Lady Lyanna Mormont to fight with them against the Boltons. She promises sixty-two men.',
+        },
+      },
+    ],
   },
   'eastwatch': {
     form: 'castle',
@@ -10984,6 +11067,20 @@ export const SEASON_1_PLACES: Record<
       en: 'It is the North’s port city, at the mouth of a river. Anyone in the North who wants to go south by sea looks for a ship here.',
     },
     filedHere: [],
+    // Stage 6 (#1985), the books' alone: Davos II of A Dance with Dragons
+    // (site chapter 287; A Wiki of Ice and Fire, Chapter 15). No season-6
+    // episode lists it; 53, at the same point of the stage, orders it.
+    visits: [
+      {
+        episode: 53,
+        chapter: 287,
+        source: 'chapter',
+        value: {
+          it: 'Davos Seaworth sbarca in città per portare lord Wyman Manderly dalla parte di Stannis Baratheon, e scopre che i Frey sono arrivati prima di lui.',
+          en: 'Davos Seaworth lands in the city to win Lord Wyman Manderly over to Stannis Baratheon, and learns that the Freys have got there before him.',
+        },
+      },
+    ],
   },
   'the-neck': {
     form: 'marsh',

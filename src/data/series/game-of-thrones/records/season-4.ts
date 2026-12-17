@@ -617,6 +617,20 @@ export const SEASON_4_PLACES: Record<
     },
     log: { it: 'È una città del Nord.', en: 'It is a town in the North.' },
     filedHere: [],
+    // Stage 6 (#1985), the books' alone: Reek III of A Dance with Dragons
+    // (site chapter 304; A Wiki of Ice and Fire, Chapter 32). No season-6
+    // episode lists it; 55, at the same point of the stage, orders it.
+    visits: [
+      {
+        episode: 55,
+        chapter: 304,
+        source: 'chapter',
+        value: {
+          it: 'I Bolton si sono stabiliti in città con i loro uomini. Roose Bolton porta Theon Greyjoy, che ora chiamano Reek, da lady Barbrey Dustin.',
+          en: 'The Boltons have settled in the town with their men. Roose Bolton takes Theon Greyjoy, now called Reek, to Lady Barbrey Dustin.',
+        },
+      },
+    ],
   },
   saltpans: {
     form: 'town',
