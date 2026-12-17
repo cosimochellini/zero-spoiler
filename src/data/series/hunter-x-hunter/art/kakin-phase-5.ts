@@ -85,7 +85,7 @@ export const SHIKAKU_TILT = 'matrix(1 -0.12 0.16 1 -12 10)'
  * Rihan's left hand held up, palm in, the fingers together and the thumb
  * out from the palm: he focuses his aura between his two hands.
  */
-export const RIHAN_HAND: Stroke[] = [
+const RIHAN_HAND: Stroke[] = [
   {
     d: 'M44 112 C38 92 38 66 44 46 Q48 36 56 40 C60 56 60 70 58 80 C64 76 72 78 70 86 C68 94 60 98 58 104 L58 112',
   },
