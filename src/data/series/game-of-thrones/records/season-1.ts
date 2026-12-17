@@ -6204,6 +6204,19 @@ export const season1: ThronesSaga = {
             en: 'Knight in Daenerys’s service',
           },
         },
+        // #1988: the books alone. In Daenerys I of A Dance with Dragons (site
+        // 274) he is Lord Commander of her Queensguard (A Wiki of Ice and
+        // Fire, Chapter 2). No season-6 episode lists the chapter, so 51, at
+        // the same point of the stage, orders it.
+        {
+          episode: 51,
+          chapter: 274,
+          source: 'chapter',
+          value: {
+            it: 'Lord comandante della Guardia della Regina di Daenerys',
+            en: 'Lord Commander of Daenerys’s Queensguard',
+          },
+        },
         // #1955: the books alone (the show's Barristan dies at 44). In The
         // Queen's Hand (Chapter 70, site 342) he heads, as the queen's Hand,
         // the council that rules Meereen until Daenerys returns (A Wiki of
@@ -7035,6 +7048,19 @@ export const season1: ThronesSaga = {
             en: 'Queen ruling Meereen, betrothed to Hizdahr zo Loraq',
           },
         },
+        // #1988, the books' alone: the wedding, in Daenerys VII of A Dance
+        // with Dragons (site 315; A Wiki of Ice and Fire, Chapter 43). The
+        // show's Hizdahr dies before one. No season-6 episode lists the
+        // chapter, so 56, at the same point of the stage, orders it.
+        {
+          episode: 56,
+          chapter: 315,
+          source: 'chapter',
+          value: {
+            it: 'Regina al governo di Meereen, moglie di Hizdahr zo Loraq',
+            en: 'Queen ruling Meereen, wife of Hizdahr zo Loraq',
+          },
+        },
         // #1847: Drogon comes down into the great fighting pit, and she
         // climbs on his back and flies out of Meereen: "The Dance of
         // Dragons" (episode 49) and Daenerys IX of A Dance with Dragons
@@ -7046,6 +7072,20 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Regina di Meereen, volata via dalla città in groppa a Drogon',
             en: 'Queen of Meereen, flown out of the city on Drogon’s back',
+          },
+        },
+        // #1988: in "Mother's Mercy" (episode 50) a khalasar surrounds her in
+        // the grass where Drogon has brought her; in Daenerys X (site 343) a
+        // khal finds her there with fifty of his riders (Game of Thrones
+        // Wiki, the episode, which lists the chapter; A Wiki of Ice and Fire,
+        // Chapter 71). The media differ on whose riders they are, so the
+        // text does not say.
+        {
+          episode: 50,
+          chapter: 343,
+          value: {
+            it: 'Regina di Meereen, trovata dai Dothraki nel Mare Dothraki',
+            en: 'Queen of Meereen, found by the Dothraki in the Dothraki Sea',
           },
         },
         // #1955: the show alone, ordered at 344, since no Dance chapter

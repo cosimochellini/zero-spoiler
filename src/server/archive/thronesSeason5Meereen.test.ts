@@ -429,7 +429,7 @@ describe('the stage’s edge', () => {
   )
 
   it.each(LOCALES)(
-    'shows a reader of the show at 50 Daenerys flown from Meereen, and at 51 her next role, in %s',
+    'shows a reader of the show at 49 Daenerys flown from Meereen, and at 50 and 51 her next roles, in %s',
     (locale) => {
       const flown =
         locale === 'en' ?
@@ -438,9 +438,18 @@ describe('the stage’s edge', () => {
       const at = (count: number) =>
         ({ id: 'daenerys-targaryen', unit: 'episode', count, locale }) as const
 
-      expect(shows(at(EDGE.episode), flown)).toBe(true)
-      // The sixth stage's role (#1955) takes its place.
-      expect(shows(at(EDGE.episode + 1), flown)).toBe(false)
+      expect(shows(at(EDGE.episode - 1), flown)).toBe(true)
+      // The Dothraki find her in "Mother's Mercy" (#1988), and the sixth
+      // stage's role (#1955) takes its place.
+      expect(shows(at(EDGE.episode), flown)).toBe(false)
+      expect(
+        shows(
+          at(EDGE.episode),
+          locale === 'en' ?
+            'Queen of Meereen, found by the Dothraki in the Dothraki Sea'
+          : 'Regina di Meereen, trovata dai Dothraki nel Mare Dothraki',
+        ),
+      ).toBe(true)
       expect(
         shows(
           at(EDGE.episode + 1),
