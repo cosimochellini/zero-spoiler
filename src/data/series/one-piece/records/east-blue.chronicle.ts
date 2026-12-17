@@ -1903,8 +1903,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Presi sotto la sua ala', en: 'Taken under his wing' },
         body: {
-          it: 'Ora mozzi al 153° Distaccamento di Sheltz Town, Kobi e [[helmeppo|Hermeppo]] sbrigano le faccende nella base dove comandava [[morgan|Morgan]], poi salgono sulla nave che deve consegnarlo al processo. Morgan ferisce il viceammiraglio venuto a prenderlo in custodia, prende Hermeppo in ostaggio e fugge su una piccola barca. Kobi non lascia che i marine sparino sul suo amico, e in mare aperto Hermeppo si ribella al padre. Quando Hermeppo è di nuovo a bordo della nave della Marina, i due aspettano la punizione. Il viceammiraglio invece li porta con sé al Quartier Generale della Marina.',
-          en: 'Now chore boys at Shells Town’s 153rd Branch, Koby and [[helmeppo|Helmeppo]] do the chores in the base where [[morgan|Morgan]] once ruled, then sail on the ship that is to hand him over for trial. Morgan slashes the vice admiral who comes to take him into custody, seizes Helmeppo as a hostage and escapes in a small boat. Koby will not let the Marines fire on his friend, and out at sea Helmeppo turns against his father. Once Helmeppo is back aboard the Marine ship, the two of them wait to be punished. Instead the vice admiral takes them with him to Marine Headquarters.',
+          it: 'Ora mozzi al 153° Distaccamento di Sheltz Town, Kobi e [[helmeppo|Hermeppo]] sbrigano le faccende nella base dove comandava [[morgan|Morgan]], poi salgono sulla nave che deve consegnarlo al processo. Morgan ferisce il viceammiraglio venuto a prenderlo in custodia, prende Hermeppo in ostaggio e fugge su una piccola barca. Kobi non lascia che i marine sparino sul suo amico, e in mare aperto Hermeppo si ribella al padre. Quando Hermeppo è di nuovo a bordo della nave della Marina, i due attendono la decisione del viceammiraglio, che li porta con sé al Quartier Generale della Marina.',
+          en: 'Now chore boys at Shells Town’s 153rd Branch, Koby and [[helmeppo|Helmeppo]] do the chores in the base where [[morgan|Morgan]] once ruled, then sail on the ship that is to hand him over for trial. Morgan slashes the vice admiral who comes to take him into custody, seizes Helmeppo as a hostage and escapes in a small boat. Koby will not let the Marines fire on his friend, and out at sea Helmeppo turns against his father. Once Helmeppo is back aboard the Marine ship, the two of them wait for the vice admiral’s word. He takes them with him to Marine Headquarters.',
         },
       },
     },
@@ -3056,10 +3056,10 @@ export const eastBlueChronicles = {
       episode: 128,
       chapter: 214,
       value: {
-        title: { it: 'In divisa ad Alabasta', en: 'In uniform in Alabasta' },
+        title: { it: 'In divisa da marine', en: 'In Marine uniform' },
         body: {
-          it: 'Ad Alabasta Jango ricompare in divisa da marine accanto a [[fullbody|Fullbody]]. I due hanno appena catturato una nave pirata e ballano sul ponte per festeggiare. L’ipnotizzatore che un tempo tramava per [[kuro|Kuro]] ora serve la Marina. Poco lontano la loro unità si prepara a catturare la ciurma di [[monkey-d-luffy|Rufy]] prima che lasci il regno, ma un marine riferisce che la Going Merry è sparita.',
-          en: 'In Alabasta, Jango turns up in a Marine uniform beside [[fullbody|Fullbody]]. The two of them have just taken a pirate ship, and they dance on its deck to celebrate. The hypnotist who once plotted for [[kuro|Kuro]] now serves the Marines. Nearby, their unit is getting ready to catch [[monkey-d-luffy|Luffy]]’s crew before it leaves the kingdom, but a Marine reports that the Going Merry has vanished.',
+          it: 'Jango ricompare in divisa da marine accanto a [[fullbody|Fullbody]]. I due hanno appena catturato una nave nemica e ballano per festeggiare. L’ipnotizzatore che un tempo tramava per [[kuro|Kuro]] ora serve la Marina. La loro unità si prepara a catturare la ciurma di [[monkey-d-luffy|Rufy]], ma un marine riferisce che la nave della ciurma è sparita.',
+          en: 'Jango turns up in a Marine uniform beside [[fullbody|Fullbody]]. The two of them have just captured an enemy ship, and they dance to celebrate. The hypnotist who once plotted for [[kuro|Kuro]] now serves the Marines. Their unit is getting ready to capture [[monkey-d-luffy|Luffy]]’s crew, but a Marine reports that the crew’s ship has gone missing.',
         },
       },
     },

@@ -3982,7 +3982,7 @@ export const CHRONICLE_SOURCES = {
     },
     '128:214': {
       source: 'https://onepiece.fandom.com/wiki/Episode_128',
-      note: 'Both media (#2151). Episode_128 Long Summary: two Marines appear on a ship, Jango, turned traitor to piracy, and Fullbody; they have taken down a pirate ship and dance in victory. Chapter_214: Jango and Fullbody are seen dancing after capturing an enemy ship. Alabasta is where the scene is set in both. Episode_128: all harbours are blockaded but the Going Merry has gone missing; Chapter_214: a Marine reports the Straw Hats’ ship missing as their unit prepares to capture them. Hina (128/217) is left out. Chapter: 214.',
+      note: 'Both media (#2151). Episode_128 Long Summary: two Marines appear on a ship, Jango, turned traitor to piracy, and Fullbody; they have taken down a pirate ship and dance in victory. Chapter_214: Jango and Fullbody are seen dancing after capturing an enemy ship. Chapter_214 does not place the scene, so the story names no place and no deck. Episode_128: the Going Merry has gone missing; Chapter_214: a Marine reports the Straw Hats’ ship missing as Hina speaks of getting ready to capture them (review round 1: no aim beyond capture). Hina (128/217) is left out. Chapter: 214.',
     },
   },
   'zeff': {

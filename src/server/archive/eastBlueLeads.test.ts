@@ -5,6 +5,7 @@ import {
   episodeAtChapter,
 } from '~/data/series/one-piece/chapter-table'
 import type { Bookmark } from '~/lib/progress/episode'
+import type { Gated } from '~/lib/progress/spoiler'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -81,6 +82,13 @@ function at(unit: 'chapter' | 'episode', count: number): Bookmark {
     : { mode: 'chapter', chapter: count }
 }
 
+/** The gate of one chronicle story, found by its English title. */
+function storyGate(owner: string, title: string): Gated | undefined {
+  return archive
+    .datedOf(recordIn(archive, owner), 'chronicle')
+    .find(({ value }) => value.title.en === title)?.gate
+}
+
 describe('the East Blue dossier facts checked in #2151', () => {
   it.each([
     ['episode', 23],
@@ -97,26 +105,27 @@ describe('the East Blue dossier facts checked in #2151', () => {
     expect(epithet(gate)).toBe('Red Leg')
   })
 
-  it('tells Koby’s trip to headquarters at episode 68 and chapter 113', () => {
-    const story = archive
-      .datedOf(recordIn(archive, 'koby'), 'chronicle')
-      .find(({ value }) => value.title.en === 'Taken under his wing')
-
-    expect(story?.gate).toMatchObject({
+  it('tells Koby’s trip to headquarters at 68/113, in both media', () => {
+    expect(storyGate('koby', 'Taken under his wing')).toStrictEqual({
       revealedAtEpisode: 68,
       revealedAtChapter: 113,
     })
   })
 
-  it('tells Jango’s enlistment at chapter 172 (manga only) and 128/214', () => {
-    const gates = archive
-      .datedOf(recordIn(archive, 'jango'), 'chronicle')
-      .filter(({ gate }) => gate.revealedAtEpisode === 128)
-      .map(({ gate }) => gate)
-
-    expect(gates).toStrictEqual([
-      { revealedAtEpisode: 128, revealedAtChapter: 172, source: 'chapter' },
-      { revealedAtEpisode: 128, revealedAtChapter: 214 },
-    ])
+  it.each([
+    {
+      title: 'From the gallows to the Marines',
+      gate: {
+        revealedAtEpisode: 128,
+        revealedAtChapter: 172,
+        source: 'chapter',
+      },
+    },
+    {
+      title: 'In Marine uniform',
+      gate: { revealedAtEpisode: 128, revealedAtChapter: 214 },
+    },
+  ])('tells Jango’s “$title” at its pin and source', ({ gate, title }) => {
+    expect(storyGate('jango', title)).toStrictEqual(gate)
   })
 })
