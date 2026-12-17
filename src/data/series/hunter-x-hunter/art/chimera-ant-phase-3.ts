@@ -63,7 +63,7 @@ const WELFIN_HAIR: Stroke[] = [
  * Missileman on his back: the launcher, its shrunken head drawn as a knob,
  * and its four limbs, each holding a missile, the tips in tint.
  */
-const WELFIN_MISSILEMAN: Stroke[] = [
+export const WELFIN_MISSILEMAN: Stroke[] = [
   { d: `${ellipse(80, 130, 15, 19)} ${circle(80, 106, 5)}` },
   { d: 'M68 124 Q80 129 92 124 M69 140 Q80 145 91 140', role: 'soft' },
   {

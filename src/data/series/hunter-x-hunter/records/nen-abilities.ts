@@ -350,6 +350,74 @@ export const NEN_ABILITIES: FiledAbilities = {
       en: 'The water under the user swells into a giant wave that crashes down on the opponent and holds them under.',
       it: 'L’acqua sotto chi usa l’abilità si gonfia in un’onda gigantesca che si abbatte sull’avversario e lo tiene sott’acqua.',
     }),
+    // Chimera Ant, chapters 261–318 (#2147): each opens where the story
+    // first shows it, and none is typed by then. Godspeed is the name of
+    // Whirlwind and Speed of Lightning together; the bodhisattva's hands are
+    // its named strikes, as Rock and Paper are the chant's.
+    ability(['dragon-dive', 'Dragon Dive'], [111, 263, 'teal'], {
+      en: 'A huge dragon of aura diving on its target breaks apart into dozens of smaller dragons, which rain down on everything below.',
+      it: 'Un enorme drago d’aura in picchiata sul bersaglio si spezza in decine di draghi più piccoli, che piovono su tutto ciò che sta sotto.',
+    }),
+    ability(['terpsichora', 'Terpsichora'], [111, 264, 'teal'], {
+      en: 'The user leaps at an enemy in the sky. From activation to attack, the ability takes a tenth of a second.',
+      it: 'Chi usa l’abilità balza verso un nemico in cielo. Dall’attivazione all’attacco passa un decimo di secondo.',
+    }),
+    ability(
+      ['hundred-type-guanyin-bodhisattva', '100-Type Guanyin Bodhisattva'],
+      [111, 264, 'teal'],
+      {
+        en: 'The user brings his hands together as if in prayer. In less than a tenth of a second, a giant palm strikes out of an opening in the air and sends the opponent flying.',
+        it: 'Chi usa l’abilità congiunge le mani come in preghiera. In meno di un decimo di secondo, un palmo gigantesco colpisce da un varco nell’aria e scaglia lontano l’avversario.',
+      },
+    ),
+    ability(['smoky-jail', 'Smoky Jail'], [113, 270, 'teal'], {
+      en: 'A wall of smoke closes round the user and his opponent. The opponent cannot fly out through it.',
+      it: 'Un muro di fumo si chiude attorno a chi usa l’abilità e al suo avversario, che non riesce a uscirne in volo.',
+    }),
+    ability(['spiritual-message', 'Spiritual Message'], [113, 270, 'teal'], {
+      en: 'Shut inside a wall of smoke, the user lands in front of his opponent and turns this ability on him.',
+      it: 'Chiuso dentro un muro di fumo, chi usa l’abilità atterra davanti al suo avversario e la rivolge contro di lui.',
+    }),
+    ability(['missileman', 'Missileman'], [115, 276, 'teal'], {
+      en: 'A launcher loaded with missiles appears on the user’s back. He uses it to find people and get information out of them.',
+      it: 'Sulla schiena di chi usa l’abilità compare un lanciamissili carico. Gli serve a trovare le persone e a strappare loro informazioni.',
+    }),
+    ability(['whirlwind', 'Whirlwind'], [119, 281, 'teal'], {
+      en: 'One of the two functions of Godspeed: electricity in the user’s aura moves his body by itself, in answer to what an opponent does, faster than he could think.',
+      it: 'Una delle due funzioni di Godspeed: l’elettricità dell’aura muove da sola il corpo di chi la usa, in risposta alle mosse dell’avversario, più in fretta di quanto potrebbe pensare.',
+    }),
+    ability(['speed-of-lightning', 'Speed of Lightning'], [119, 281, 'teal'], {
+      en: 'The other function of Godspeed: his whole body charged with electricity, the user moves faster than his limits allow. The charge runs out quickly.',
+      it: 'L’altra funzione di Godspeed: con tutto il corpo carico di elettricità, chi la usa si muove più veloce di quanto i suoi limiti consentano. La carica si esaurisce presto.',
+    }),
+    ability(['beelzebub', 'Beelzebub'], [120, 284, 'teal'], {
+      en: 'The user leaps into the air and breaks into hundreds of small copies of himself. When they are struck apart, the pieces come back together.',
+      it: 'Chi usa l’abilità salta in aria e si scompone in centinaia di piccole copie di sé stesso. Quando vengono colpite, i pezzi si ricompongono.',
+    }),
+    ability(['first-hand', 'First Hand'], [122, 288, 'teal'], {
+      en: 'After the user’s hands meet in prayer, he makes a chopping motion, and the bodhisattva strikes the opponent with the edge of a giant hand.',
+      it: 'Dopo aver congiunto le mani in preghiera, chi usa l’abilità fa il gesto di un taglio, e il bodhisattva colpisce l’avversario con il taglio di una mano gigantesca.',
+    }),
+    ability(['third-hand', 'Third Hand'], [122, 290, 'teal'], {
+      en: 'The user claps, and two of the bodhisattva’s giant hands close on the opponent from either side.',
+      it: 'Chi usa l’abilità batte le mani, e due mani gigantesche del bodhisattva si chiudono sull’avversario dai due lati.',
+    }),
+    ability(['ninety-ninth-hand', 'Ninety-Ninth Hand'], [125, 291, 'teal'], {
+      en: 'Holding his hands in a sign, the user has the bodhisattva strike with all its hands at once, again and again. The blows sink the ground under the opponent.',
+      it: 'Tenendo le mani in un segno, chi usa l’abilità fa colpire il bodhisattva con tutte le sue mani insieme, ancora e ancora. I colpi sprofondano il terreno sotto l’avversario.',
+    }),
+    ability(['black-widow', 'Black Widow'], [124, 293, 'teal'], {
+      en: 'The user’s hair grows and covers her whole body, taking the shape of a dress and a wide-brimmed hat. Wrapped in it, she charges and lands blow after blow.',
+      it: 'I capelli di chi usa l’abilità crescono e le coprono tutto il corpo, prendendo la forma di un abito e di un cappello a tesa larga. Avvolta da essi, carica e colpisce senza sosta.',
+    }),
+    ability(['zero-hand', 'Zero Hand'], [126, 297, 'teal'], {
+      en: 'The bodhisattva appears behind the opponent and holds him gently between two of its hands. Then all of the user’s aura bursts out of it in one enormous blast.',
+      it: 'Il bodhisattva compare alle spalle dell’avversario e lo stringe con delicatezza fra due mani. Poi tutta l’aura di chi usa l’abilità esplode in un’unica, enorme vampata.',
+    }),
+    ability(['wink-blue', 'Wink Blue'], [128, 301, 'teal'], {
+      en: 'The user can watch anyone she has seen with her own eye, wherever they are. It shows her an enemy coming before he arrives.',
+      it: 'Chi usa l’abilità può osservare chiunque abbia visto con il proprio occhio, ovunque si trovi. Così vede arrivare un nemico prima che giunga.',
+    }),
     // Election (#2096): both open where the story first shows them (#924),
     // and neither is typed by then. Needle People is named there too; Rider's
     // High is named at episode 143 / chapter 329.

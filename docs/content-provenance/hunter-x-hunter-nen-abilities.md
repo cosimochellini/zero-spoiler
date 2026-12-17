@@ -269,6 +269,75 @@ surge of aura as he plays Komugi, and no synopsis of chapters 257–260 does.
   Spiritual Message, both from chapter 261; and every ability first shown from
   chapter 261 on.
 
+# Chimera Ant Nen types and abilities, chapters 261–318 (#2147)
+
+Read as above, through the English Hunter x Hunter Wiki API: the chapter 257–318
+and episode 105–137 (2011) synopses and each user's page. Licensed page numbers,
+episode timestamps and Italian ability names remain unverified. Each ability
+opens at its first demonstrated use, even where a later chapter names it.
+
+| Ability                      |                                                           Episode |                                                  Chapter | User                                                             |
+| ---------------------------- | ----------------------------------------------------------------: | -------------------------------------------------------: | ---------------------------------------------------------------- |
+| Dragon Dive                  | [111](<https://hunterxhunter.fandom.com/wiki/Episode_111_(2011)>) | [263](https://hunterxhunter.fandom.com/wiki/Chapter_263) | [Zeno](https://hunterxhunter.fandom.com/wiki/Zeno_Zoldyck)       |
+| Terpsichora                  | [111](<https://hunterxhunter.fandom.com/wiki/Episode_111_(2011)>) | [264](https://hunterxhunter.fandom.com/wiki/Chapter_264) | [Neferpitou](https://hunterxhunter.fandom.com/wiki/Neferpitou)   |
+| 100-Type Guanyin Bodhisattva | [111](<https://hunterxhunter.fandom.com/wiki/Episode_111_(2011)>) | [264](https://hunterxhunter.fandom.com/wiki/Chapter_264) | [Netero](https://hunterxhunter.fandom.com/wiki/Isaac_Netero)     |
+| Smoky Jail                   | [113](<https://hunterxhunter.fandom.com/wiki/Episode_113_(2011)>) | [270](https://hunterxhunter.fandom.com/wiki/Chapter_270) | [Morel](https://hunterxhunter.fandom.com/wiki/Morel_Mackernasey) |
+| Spiritual Message            | [113](<https://hunterxhunter.fandom.com/wiki/Episode_113_(2011)>) | [270](https://hunterxhunter.fandom.com/wiki/Chapter_270) | [Shaiapouf](https://hunterxhunter.fandom.com/wiki/Shaiapouf)     |
+| Missileman                   | [115](<https://hunterxhunter.fandom.com/wiki/Episode_115_(2011)>) | [276](https://hunterxhunter.fandom.com/wiki/Chapter_276) | [Welfin](https://hunterxhunter.fandom.com/wiki/Welfin)           |
+| Whirlwind                    | [119](<https://hunterxhunter.fandom.com/wiki/Episode_119_(2011)>) | [281](https://hunterxhunter.fandom.com/wiki/Chapter_281) | [Killua](https://hunterxhunter.fandom.com/wiki/Killua_Zoldyck)   |
+| Speed of Lightning           | [119](<https://hunterxhunter.fandom.com/wiki/Episode_119_(2011)>) | [281](https://hunterxhunter.fandom.com/wiki/Chapter_281) | [Killua](https://hunterxhunter.fandom.com/wiki/Killua_Zoldyck)   |
+| Beelzebub                    | [120](<https://hunterxhunter.fandom.com/wiki/Episode_120_(2011)>) | [284](https://hunterxhunter.fandom.com/wiki/Chapter_284) | [Shaiapouf](https://hunterxhunter.fandom.com/wiki/Shaiapouf)     |
+| First Hand                   | [122](<https://hunterxhunter.fandom.com/wiki/Episode_122_(2011)>) | [288](https://hunterxhunter.fandom.com/wiki/Chapter_288) | [Netero](https://hunterxhunter.fandom.com/wiki/Isaac_Netero)     |
+| Third Hand                   | [122](<https://hunterxhunter.fandom.com/wiki/Episode_122_(2011)>) | [290](https://hunterxhunter.fandom.com/wiki/Chapter_290) | [Netero](https://hunterxhunter.fandom.com/wiki/Isaac_Netero)     |
+| Ninety-Ninth Hand            | [125](<https://hunterxhunter.fandom.com/wiki/Episode_125_(2011)>) | [291](https://hunterxhunter.fandom.com/wiki/Chapter_291) | [Netero](https://hunterxhunter.fandom.com/wiki/Isaac_Netero)     |
+| Black Widow                  | [124](<https://hunterxhunter.fandom.com/wiki/Episode_124_(2011)>) | [293](https://hunterxhunter.fandom.com/wiki/Chapter_293) | [Palm](https://hunterxhunter.fandom.com/wiki/Palm_Siberia)       |
+| Zero Hand                    | [126](<https://hunterxhunter.fandom.com/wiki/Episode_126_(2011)>) | [297](https://hunterxhunter.fandom.com/wiki/Chapter_297) | [Netero](https://hunterxhunter.fandom.com/wiki/Isaac_Netero)     |
+| Wink Blue                    | [128](<https://hunterxhunter.fandom.com/wiki/Episode_128_(2011)>) | [301](https://hunterxhunter.fandom.com/wiki/Chapter_301) | [Palm](https://hunterxhunter.fandom.com/wiki/Palm_Siberia)       |
+
+Zeno names Dragon Dive in chapter 264, but the dragon already breaks into its
+swarm over the palace in chapter 263, where it opens. Netero's bodhisattva and
+its hands are filed as he names them in the fight: 100-Type Guanyin Bodhisattva
+on Neferpitou, then First, Third, Ninety-Ninth and Zero Hand on the King.
+Episodes 121–126 adapt chapters 287–298 out of order: episode 122 shows the
+First and Third Hand together, so the First Hand's own step is the manga's
+(chapter 288). Zero Hand is named as a threat in chapter 292 and shown in 297.
+
+Spiritual Message is named in chapter 261 and used in chapter 270; the scales he
+spreads over the crowd in chapter 259 were read as description in #2146. Bugs
+form a figure in chapter 279, but Shaiapouf breaks into his copies, the scene
+his drawing already dates, in chapter 284, so Beelzebub opens there. Godspeed is
+the name of Whirlwind and Speed of Lightning together; both are filed, as Rock
+and Paper are. Wink Blue is told in chapter 300 and shown in chapter 301, where
+episode 128 names it; the manga names it in chapter 304.
+
+Ikalgo searches the basement through Flutter's Satellite Dragonflies in chapter
+273 and episode 115, moving Flutter's body; the borrowed ability is listed on
+him, as Hagya's is. Super Eye is not shown in his hands.
+
+## Nen types
+
+| Character      | Shown using Nen                             | Type                    |
+| -------------- | ------------------------------------------- | ----------------------- |
+| Menthuthuyoupi | 112 / 267 (Knuckle cannot measure his aura) | not told by chapter 318 |
+| Meruem         | 112 / 267, manga's own step                 | not told by chapter 318 |
+| Welfin         | 115 / 276 (Missileman)                      | not told by chapter 318 |
+| Bloster        | 118 / 279 (shoots Flutter's body apart)     | not told by chapter 318 |
+
+Netero's, Zeno's, Neferpitou's, Shaiapouf's, Morel's, Palm's, Killua's and
+Ikalgo's rows were already filed; no type is told in the story in these
+chapters. Meruem's anime row stays at episode 108; chapter 267 is the first
+chapter whose synopsis shows his aura.
+
+## Other candidates
+
+- Wiki descriptive names, not named in the story: Menthuthuyoupi's Rage Blast,
+  Metamorphosis and Rage Incarnate, Meruem's Aura Synthesis and Photon, and
+  Neferpitou's puppeteering.
+- Named but never shown: Cheetu's Monroe Walk (chapter 261).
+- Users with no record: Hina and Shidore. Knuckle's A.P.R. is part of Hakoware.
+- Killua's Lightning Palm (Greed Island) and Silva's Yorknew Nen are older and
+  out of this range.
+
 # Election Nen types and abilities (#2096)
 
 Read as above, through the English Hunter x Hunter Wiki API: the chapter 319–339
