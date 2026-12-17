@@ -504,11 +504,24 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { episode: 101, chapter: 238, value: ['fleadom', 'living-dead-dolls'] },
         // Moving Flutter's body, he searches the basement through its
         // Satellite Dragonflies, chapter 273 and episode 115, as Hagya
-        // borrowed them (#2147). Super Eye is not shown in his hands.
+        // borrowed them (#2147).
         {
           episode: 115,
           chapter: 273,
           value: ['fleadom', 'living-dead-dolls', 'satellite-dragonflies'],
+        },
+        // He sees Bloster through a dragonfly, chapter 279, and episode 118
+        // names Super Eye with the dragonflies: the later pair of both
+        // media (#2147).
+        {
+          episode: 118,
+          chapter: 279,
+          value: [
+            'fleadom',
+            'living-dead-dolls',
+            'satellite-dragonflies',
+            'super-eye',
+          ],
         },
       ],
       chronicle: [

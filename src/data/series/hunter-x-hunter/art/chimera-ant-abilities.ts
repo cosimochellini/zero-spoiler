@@ -776,7 +776,7 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     { d: 'M64 112 l-8 8 M96 112 l8 8 M80 116 v10', role: 'ambient' },
   ],
   // The edge of a giant hand coming down, in tint, its fingers together
-  // and the thumb folded, and the ground split under it: First Hand, the
+  // and the thumb folded, over open ground: First Hand, the
   // bodhisattva's chop at the King, episode 122 / chapter 288.
   'first-hand': [
     {
@@ -794,11 +794,7 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
       transform: 'rotate(-16 80 80)',
     },
     { d: 'M124 30 l12 -6 M128 52 l14 -2 M126 74 l12 4', role: 'ambient' },
-    {
-      d: 'M6 176 L50 170 L62 182 L80 166 L96 184 L108 172 L154 178',
-      role: 'soft',
-    },
-    { d: 'M80 166 L76 190 M62 182 L56 194', role: 'ambient' },
+    { d: 'M4 184 H156', role: 'ambient', dashed: true },
   ],
   // Two of the bodhisattva's giant palms closing on each other from either
   // side, the near one in tint: Third Hand, its clap on the King, episode
@@ -853,8 +849,8 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     shadow(80, 186, 50),
   ],
   // Two of the bodhisattva's giant palms raised side by side round
-  // something unseen, the near one in tint, and the blast bursting up out
-  // of them in open lines: Zero Hand, episode 126 / chapter 297. No face.
+  // something unseen, the near one in tint, and the blast coming down
+  // between them in open lines: Zero Hand, episode 126 / chapter 297. No face.
   'zero-hand': [
     ...moved(
       accented(BODHISATTVA_PALM),
@@ -865,7 +861,7 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
       `matrix(-1 0 0 1 160 0) translate(50 116) rotate(-6) ${PALM_AT_ORIGIN}`,
     ),
     {
-      d: 'M80 76 V24 M72 76 L58 34 M88 76 L102 34 M66 80 L38 54 M94 80 L122 54',
+      d: 'M80 112 V178 M76 118 L68 178 M84 118 L92 178 M72 124 L58 176 M88 124 L102 176',
       role: 'ambient',
     },
     { d: 'M4 184 H156', role: 'ambient', dashed: true },

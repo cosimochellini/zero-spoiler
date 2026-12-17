@@ -266,6 +266,7 @@ const TIMELINES: Timeline[] = [
     [
       [101, 238, 'fleadom living-dead-dolls'],
       [115, 273, 'fleadom living-dead-dolls satellite-dragonflies'],
+      [118, 279, 'fleadom living-dead-dolls satellite-dragonflies super-eye'],
     ],
   ],
   ['welfin', 'nen', [[115, 276, 'unknown']]],

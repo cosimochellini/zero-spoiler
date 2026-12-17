@@ -312,16 +312,19 @@ episode 128 names it; the manga names it in chapter 304.
 
 Ikalgo searches the basement through Flutter's Satellite Dragonflies in chapter
 273 and episode 115, moving Flutter's body; the borrowed ability is listed on
-him, as Hagya's is. Super Eye is not shown in his hands.
+him, as Hagya's is. Super Eye follows at chapter 279 and episode 118, where
+episode 118 names it and chapter 279 has him see Bloster through a dragonfly;
+his wiki page cites chapter 273 for it, and the later pair of both media is
+kept.
 
 ## Nen types
 
-| Character      | Shown using Nen                             | Type                    |
-| -------------- | ------------------------------------------- | ----------------------- |
-| Menthuthuyoupi | 112 / 267 (Knuckle cannot measure his aura) | not told by chapter 318 |
-| Meruem         | 112 / 267, manga's own step                 | not told by chapter 318 |
-| Welfin         | 115 / 276 (Missileman)                      | not told by chapter 318 |
-| Bloster        | 118 / 279 (shoots Flutter's body apart)     | not told by chapter 318 |
+| Character      | Shown using Nen                             | Type                                        |
+| -------------- | ------------------------------------------- | ------------------------------------------- |
+| Menthuthuyoupi | 112 / 267 (Knuckle cannot measure his aura) | not told by chapter 318                     |
+| Meruem         | 112 / 267, manga's own step                 | not told by chapter 318                     |
+| Welfin         | 115 / 276 (Missileman)                      | not told by chapter 318 (a hope at ch. 295) |
+| Bloster        | 118 / 279 (shoots Flutter's body apart)     | not told by chapter 318                     |
 
 Netero's, Zeno's, Neferpitou's, Shaiapouf's, Morel's, Palm's, Killua's and
 Ikalgo's rows were already filed; no type is told in the story in these

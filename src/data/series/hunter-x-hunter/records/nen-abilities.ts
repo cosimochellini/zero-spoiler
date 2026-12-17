@@ -355,8 +355,8 @@ export const NEN_ABILITIES: FiledAbilities = {
     // Whirlwind and Speed of Lightning together; the bodhisattva's hands are
     // its named strikes, as Rock and Paper are the chant's.
     ability(['dragon-dive', 'Dragon Dive'], [111, 263, 'teal'], {
-      en: 'A huge dragon of aura diving on its target breaks apart into dozens of smaller dragons, which rain down on everything below.',
-      it: 'Un enorme drago d’aura in picchiata sul bersaglio si spezza in decine di draghi più piccoli, che piovono su tutto ciò che sta sotto.',
+      en: 'A huge dragon of aura diving on its target breaks apart into many smaller dragons, which rain down on everything below.',
+      it: 'Un enorme drago d’aura in picchiata sul bersaglio si spezza in tanti draghi più piccoli, che piovono su tutto ciò che sta sotto.',
     }),
     ability(['terpsichora', 'Terpsichora'], [111, 264, 'teal'], {
       en: 'The user leaps at an enemy in the sky. From activation to attack, the ability takes a tenth of a second.',
