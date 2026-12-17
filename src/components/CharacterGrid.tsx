@@ -1,11 +1,5 @@
 import * as stylex from '@stylexjs/stylex'
-import {
-  type ReactElement,
-  Suspense,
-  use,
-  useDeferredValue,
-  useId,
-} from 'react'
+import { type ReactElement, useDeferredValue, useId } from 'react'
 
 import { CatalogueSection } from '~/components/CatalogueSection'
 import { CharacterCard } from '~/components/CharacterCard'
@@ -14,20 +8,16 @@ import { styles } from '~/components/CharacterGrid.styles'
 import { CharacterSearch } from '~/components/CharacterSearch'
 import {
   CharacterShelves,
-  type Shelves,
   type ShelvesSource,
 } from '~/components/CharacterShelves'
 import { FogBand, type FogTitles } from '~/components/FogBand'
 import { FogRun } from '~/components/FogRun'
 import { fogNote } from '~/components/fogWords'
 import { matchesIn } from '~/components/recordMatches'
-import {
-  SearchNoMatch,
-  SearchResults,
-  SearchStatus as StatusLine,
-} from '~/components/SearchField'
+import { SearchResults } from '~/components/SearchField'
 import { searchStyles } from '~/components/SearchField.styles'
 import { useLandedShelves } from '~/components/useLandedShelves'
+import { useSettled } from '~/components/useSettled'
 import { useSeriesT, useT } from '~/i18n/LocaleContext'
 import { useBookmark } from '~/lib/progress/BookmarkContext'
 import { useOpenEntries } from '~/lib/progress/openEntries'
@@ -36,7 +26,6 @@ import type {
   CharacterView,
   CoveredRecord,
   SearchableCharacter,
-  ShelfView,
 } from '~/lib/view/records'
 
 /** What the signal book's fog band calls itself at each count. */
@@ -80,8 +69,8 @@ export interface CharacterGridProps {
  * name, so the fogged cards sit in a band of their own below the crests, and
  * the fogged tiles stay on their shelves, and neither moves while the query
  * has a match: typing filters the open pages and leaves the fog exactly as
- * it was. With no match the crests and the shelves fold away behind one line
- * and a button that clears the query (#1376). Whether they fold depends on
+ * it was. With no match the crests and the shelves fold away behind a message
+ * and the fog note (#1376). Whether they fold depends on
  * open names only, so it confirms nothing about a covered one.
  *
  * The names arrive folded, so a keystroke costs one folded query and a few
@@ -102,7 +91,12 @@ export function CharacterGrid({
   const trimmed = query.trim()
   // The field is never deferred; the lists behind it are.
   const needle = useDeferredValue(foldName(trimmed))
-  const unmatched = useUnmatched(needle, featuredOpen, shelves)
+  const landed = useLandedShelves(shelves)
+  // The shelves include the featured characters, each exactly once.
+  const open =
+    Array.isArray(landed) ? landed.flatMap((section) => section.open) : []
+  const count = needle === '' ? open.length : matchesIn(open, needle).length
+  const unmatched = Array.isArray(landed) && needle !== '' && count === 0
 
   return (
     <div {...stylex.props(styles.book)}>
@@ -111,23 +105,22 @@ export function CharacterGrid({
         onQuery={onQuery}
         query={query}
         status={
-          <SearchStatus
-            needle={needle}
-            query={trimmed}
-            shelves={shelves}
-          />
+          Array.isArray(landed) ?
+            <SearchCount
+              count={count}
+              total={open.length}
+            />
+          : <StatusPending />
         }
       />
 
-      {unmatched === null ? null : (
+      {unmatched ?
         <CharactersNoMatch
-          fieldId={fieldId}
-          onQuery={onQuery}
-          sections={unmatched}
+          count={landed.reduce((sum, shelf) => sum + shelf.covered.length, 0)}
         />
-      )}
+      : null}
 
-      <SearchResults folded={unmatched !== null}>
+      <SearchResults folded={unmatched}>
         <FeaturedCrests
           covered={featuredCovered}
           fieldId={fieldId}
@@ -150,53 +143,24 @@ export function CharacterGrid({
   )
 }
 
-/**
- * The shelves, once they are here, when the query matches no open character;
- * `null` while it matches one, or while the shelves that hold every open
- * character are still on their way.
- */
-function useUnmatched(
-  needle: string,
-  featuredOpen: SearchableCharacter[],
-  shelves: ShelvesSource,
-): null | ShelfView[] {
-  const landed = useLandedShelves(shelves)
-  if (needle === '' || !Array.isArray(landed)) {
-    return null
-  }
-  const open = [...featuredOpen, ...landed.flatMap((section) => section.open)]
-
-  return matchesIn(open, needle).length === 0 ? landed : null
+interface CharactersNoMatchProps {
+  count: number
 }
 
-/** The shelves the fog is counted on, and the query the button clears. */
-interface CharactersNoMatchProps extends Pick<SearchCountProps, 'sections'> {
-  fieldId: string
-  onQuery: (query: string) => void
-}
-
-/**
- * What stands in for the crests and the shelves while the query has no
- * match: the button that clears it, and how many characters are under fog.
- */
-function CharactersNoMatch({
-  fieldId,
-  onQuery,
-  sections,
-}: CharactersNoMatchProps): ReactElement {
+function CharactersNoMatch({ count }: CharactersNoMatchProps): ReactElement {
   const t = useT()
   const { bookmark } = useBookmark()
-  const count = sections.reduce((sum, shelf) => sum + shelf.covered.length, 0)
+  const note = fogNote(t, CHARACTER_FOG, { bookmark, count })
 
   return (
-    <SearchNoMatch
-      clearLabel={t('characters.searchClear')}
-      fieldId={fieldId}
-      note={fogNote(t, CHARACTER_FOG, { bookmark, count })}
-      onClear={() => {
-        onQuery('')
-      }}
-    />
+    <div {...stylex.props(searchStyles.noMatch)}>
+      <p {...stylex.props(searchStyles.statusNoMatch)}>
+        {t('characters.noMatch')}
+      </p>
+      {note === undefined ? null : (
+        <p {...stylex.props(searchStyles.noMatchNote)}>{note}</p>
+      )}
+    </div>
   )
 }
 
@@ -211,85 +175,34 @@ function StatusPending(): ReactElement {
   )
 }
 
-/** The folded query the count is of, and the query as typed. */
-interface StatusAsked {
-  needle: string
-  query: string
+const ANNOUNCE_DELAY_MS = 250
+
+interface SearchCountProps {
+  count: number
+  total: number
 }
 
-/** The query, and the shelves, however far along they are. */
-interface SearchStatusProps extends StatusAsked {
-  shelves: ShelvesSource
-}
-
-/**
- * The line under the field. The count is over every open character, so it
- * cannot be said until the shelves have landed. Its own boundary, so the
- * field beside it never suspends: an input that unmounts mid-word loses the
- * word and the focus with it.
- */
-function SearchStatus({ shelves, ...asked }: SearchStatusProps): ReactElement {
-  return shelves === null ?
-      <StatusPending />
-    : <Suspense fallback={<StatusPending />}>
-        <LandedStatus
-          shelves={shelves}
-          {...asked}
-        />
-      </Suspense>
-}
-
-/** The query, and the shelves once the browser has asked for them. */
-interface LandedStatusProps extends StatusAsked {
-  shelves: Promise<Shelves> | Shelves
-}
-
-/**
- * How many open characters the query answers, out of how many there are.
- * Reads the shelves, so it lives inside the boundary.
- */
-function LandedStatus({
-  shelves,
-  needle,
-  query,
-}: LandedStatusProps): ReactElement {
-  const sections = shelves instanceof Promise ? use(shelves) : shelves
-
-  return sections === 'failed' ?
-      <StatusPending />
-    : <SearchCount
-        needle={needle}
-        query={query}
-        sections={sections}
-      />
-}
-
-/** The query, and the shelves it is counted over. */
-interface SearchCountProps extends StatusAsked {
-  sections: ShelfView[]
-}
-
-/** The count itself, once the shelves are here. */
-function SearchCount({
-  sections,
-  needle,
-  query,
-}: SearchCountProps): ReactElement {
+function SearchCount({ count, total }: SearchCountProps): ReactElement {
   const t = useT()
-  const open = sections.flatMap((section) => section.open)
-  useOpenEntries(open.length)
-  const count = matchesIn(open, needle).length
-  const empty = query !== '' && count === 0
+  useOpenEntries(total)
+  const words = t('characters.shown', { count, total })
+  const announcement = useSettled(words, ANNOUNCE_DELAY_MS)
 
   return (
-    <StatusLine
-      noMatch={empty}
-      words={
-        empty ?
-          t('characters.noMatch', { query })
-        : t('characters.shown', { count, total: open.length })
-      }
-    />
+    <>
+      <p
+        aria-hidden="true"
+        {...stylex.props(searchStyles.status)}
+      >
+        {words}
+      </p>
+      <span
+        role="status"
+        {...stylex.props(styles.announcement)}
+      >
+        {announcement}
+      </span>
+    </>
   )
 }
 
