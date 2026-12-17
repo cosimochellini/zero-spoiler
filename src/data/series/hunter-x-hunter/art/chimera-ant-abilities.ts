@@ -1,5 +1,11 @@
-import { accented, type Drawings, moved, softened } from '~/data/art/stroke'
-import { circle, ellipse, shadow } from '~/lib/svg/primitives'
+import {
+  accented,
+  type Drawings,
+  moved,
+  softened,
+  type Stroke,
+} from '~/data/art/stroke'
+import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 
 import {
   APR,
@@ -9,11 +15,54 @@ import {
   SHOOT_HAND,
   SMOKE_RABBIT,
 } from './chimera-ant-hunters'
+import {
+  IKALGO_FLEA,
+  IKALGO_RIFLE,
+  MELEORON_FADING,
+} from './chimera-ant-phase-3'
 import { DOCTOR_BLYTHE } from './chimera-ant-phase-5'
 import { KITE_CARBINE, RAINBOW_HEAD } from './chimera-ant-returning'
+import { ZAZAN_TAIL } from './chimera-ant-squads'
 import { BISCUIT_COOKIE } from './greed-island'
+import {
+  BONOLENOV_SPEAR,
+  PHINKS_FIST,
+  SHALNARK_ANTENNA,
+  SHALNARK_PHONE,
+} from './yorknew-city'
+import { KALLUTO_FAN } from './zoldyck'
 
-/** The abilities first shown in Chimera Ant chapters 186–222 (#2095). */
+/**
+ * A dragonfly seen from above, its body and head, the fore wings in tint
+ * and the hind wings plain: Satellite Dragonflies and Super Eye draw it.
+ */
+const DRAGONFLY: Stroke[] = [
+  {
+    d: 'M80 56 C62 44 28 40 14 48 C20 58 56 62 80 60 M80 56 C98 44 132 40 146 48 C140 58 104 62 80 60',
+    role: 'accent',
+  },
+  {
+    d: 'M80 66 C62 62 28 68 18 80 C28 86 60 78 80 70 M80 66 C98 62 132 68 142 80 C132 86 100 78 80 70',
+  },
+  {
+    d: `M77 46 Q75 54 77 62 L78 130 Q80 134 82 130 L83 62 Q85 54 83 46 Z ${circle(80, 40, 6)}`,
+  },
+  {
+    d: 'M78 82 H82 M78 94 H82 M78 106 H82 M78 118 H82 M40 50 Q48 54 60 54 M120 50 Q112 54 100 54',
+    role: 'soft',
+  },
+]
+
+/** A surfboard of Inamura, its rail and fin: three drawings keep it. */
+const SURFBOARD: Stroke[] = [
+  { d: 'M0 -70 C16 -50 18 40 0 70 C-18 40 -16 -50 0 -70 Z', role: 'accent' },
+  { d: 'M0 -66 V66 M4 62 C10 40 12 -40 4 -64', role: 'soft' },
+]
+
+/**
+ * The abilities first shown in Chimera Ant chapters 186–222 (#2095) and
+ * 223–260 (#2146).
+ */
 export const CHIMERA_ANT_ABILITY_DRAWINGS = {
   // Pokkle's arrow of aura flying up to the right, its head in tint as on
   // his own stage, the shaft in open muted lines and flames bursting from
@@ -219,5 +268,339 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     { d: `${circle(80, 56, 4)} M80 40 V52`, role: 'soft' },
     { d: 'M100 80 l6 -4 M104 110 l6 -4 M104 140 l6 -4', role: 'ambient' },
     shadow(80, 176, 44),
+  ],
+  // Zazan's stinger close up, the bulb and barb in tint as on her own
+  // drawing, a drop at the barb's point and open lines round it: Queen
+  // Shot, which turns a captured human into her servant, episode 96 /
+  // chapter 224.
+  'queen-shot': [
+    ...moved(ZAZAN_TAIL, 'translate(84 96) scale(1.3) translate(-100 -76)'),
+    {
+      d: 'M64 152 C60 158 60 164 65 164 C70 164 70 158 64 152 Z',
+      role: 'soft',
+    },
+    {
+      d: 'M146 70 l10 -4 M148 92 h10 M144 114 l9 5 M100 54 l-4 -9 M118 50 l2 -10',
+      role: 'ambient',
+    },
+  ],
+  // Bonolenov's spear standing upright, in tint as on his stage, and on
+  // both sides of it the open lines of the music his dance plays: Battle
+  // Cantabile: Prologue, episode 96 / chapter 225. No body.
+  'battle-cantabile-prologue': [
+    ...moved(BONOLENOV_SPEAR, 'translate(-23 -4)'),
+    {
+      d: 'M58 60 Q50 70 58 80 M48 52 Q36 70 48 88 M38 44 Q22 70 38 96',
+      role: 'ambient',
+    },
+    {
+      d: 'M100 92 Q108 102 100 112 M110 84 Q122 102 110 120 M120 76 Q136 102 120 128',
+      role: 'ambient',
+    },
+    { d: 'M4 174 H156', role: 'ambient', dashed: true },
+    shadow(80, 184, 40),
+  ],
+  // A huge round boulder in tint, banded like the planet Jupiter, its far
+  // side hatched, rushing over a crater with open lines of motion behind
+  // it: Battle Cantabile: Jupiter, episode 96 / chapter 227.
+  'battle-cantabile-jupiter': [
+    { d: circle(80, 92, 46), role: 'accent' },
+    {
+      d: 'M37 76 Q80 88 123 76 M35 98 Q80 110 125 98 M42 118 Q80 128 118 118',
+      role: 'soft',
+    },
+    {
+      d: 'M112 112 l8 -6 M104 124 l8 -6 M94 132 l8 -6 M118 96 l6 -4',
+      role: 'ambient',
+    },
+    { d: 'M24 74 H6 M28 92 H4 M24 110 H6', role: 'ambient' },
+    { d: ellipse(80, 160, 66, 12), role: 'soft' },
+    {
+      d: 'M14 160 l-8 -4 M146 160 l8 -4 M40 170 l-4 8 M120 170 l4 8',
+      role: 'ambient',
+    },
+  ],
+  // Phinks's fist and forearm, the fist's outline in tint, with the open
+  // lines of his arm's turns wound round it: Ripper Cyclotron, which kills
+  // an Ant at the fifteenth turn, episode 96 / chapter 226.
+  'ripper-cyclotron': [
+    ...moved(
+      accented(PHINKS_FIST),
+      'translate(80 108) scale(1.6) translate(-118 -130)',
+    ),
+    { d: 'M30 128 C14 96 34 50 80 44 C120 40 148 70 140 104', role: 'ambient' },
+    {
+      d: 'M24 150 C10 120 16 84 36 62 M136 128 C146 148 140 168 124 180',
+      role: 'ambient',
+    },
+    shadow(80, 192, 40),
+  ],
+  // Kalluto's paper fan held open, its leaf in tint as on his stage, and
+  // a stream of confetti winding up from it: Dance of the Serpent's Bite,
+  // which cuts an Ant apart, episode 96 / chapter 226.
+  'dance-of-the-serpents-bite': [
+    ...moved(KALLUTO_FAN, 'translate(64 150) scale(2) translate(-110 -165)'),
+    {
+      d: 'M90 98 C112 80 142 76 140 54 C138 34 110 40 112 22 C113 12 124 6 136 6',
+      role: 'soft',
+    },
+    {
+      d: 'M100 86 l4 2 M120 76 l3 3 M138 68 l4 -1 M134 42 l3 3 M116 34 l4 -1 M110 16 l3 3 M128 10 l4 1 M146 52 l3 2',
+      role: 'ambient',
+    },
+    shadow(70, 186, 40),
+  ],
+  // One of Shalnark's antennas, tip down, in tint, with open lines of aura
+  // bursting round it, and his phone small beside it: he stabs it into
+  // himself and turns Autopilot on, episode 96 / chapter 227.
+  'autopilot': [
+    ...moved(accented(SHALNARK_ANTENNA), 'translate(70 150) scale(2.4)'),
+    {
+      d: 'M24 52 l-10 -6 M116 52 l10 -6 M14 96 h-10 M126 96 h10 M24 140 l-10 6 M70 4 V-6',
+      role: 'ambient',
+    },
+    ...moved(softened(SHALNARK_PHONE), 'translate(100 104) scale(0.45)'),
+    shadow(80, 180, 50),
+  ],
+  // A net of silk hanging from the ceiling and closing in a dome, its
+  // outline in tint, its threads and rings soft: Love Shower, which Pike
+  // casts over Shizuku, episode 97 / chapter 227.
+  'love-shower': [
+    {
+      d: 'M14 166 C20 110 44 50 80 14 C116 50 140 110 146 166',
+      role: 'accent',
+    },
+    {
+      d: 'M80 14 C66 70 58 120 56 168 M80 14 V170 M80 14 C94 70 102 120 104 168',
+      role: 'soft',
+    },
+    {
+      d: 'M42 66 Q80 80 118 66 M28 108 Q80 126 132 108 M18 146 Q80 166 142 146',
+      role: 'soft',
+    },
+    { d: 'M0 10 H160', role: 'soft' },
+    { d: 'M10 6 l6 -6 M40 6 l6 -6 M110 6 l6 -6 M140 6 l6 -6', role: 'ambient' },
+    { d: 'M4 172 H156', role: 'ambient', dashed: true },
+    shadow(80, 182, 64),
+  ],
+  // The three inverted crosses of Feitan's suit, as a symbol, the middle
+  // one in tint, with open lines of aura rising round them: Pain Packer,
+  // which covers him once he is hurt, episode 97 / chapter 229.
+  'pain-packer': [
+    {
+      d: 'M76 26 H84 V116 H100 V124 H84 V160 H76 V124 H60 V116 H76 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M38 46 H46 V124 H58 V131 H46 V160 H38 V131 H26 V124 H38 Z M114 46 H122 V124 H134 V131 H122 V160 H114 V131 H102 V124 H114 Z',
+    },
+    { d: 'M84 26 l3 3 V113 M122 46 l3 3 V121', role: 'soft' },
+    {
+      d: 'M14 150 Q8 120 16 92 Q22 70 14 44 M146 150 Q152 120 144 92 Q138 70 146 44',
+      role: 'ambient',
+    },
+    { d: 'M4 166 H156', role: 'ambient', dashed: true },
+    shadow(80, 176, 60),
+  ],
+  // A small sun in tint rising over the ground, its rays and the heat
+  // under it in open lines: Rising Sun, which burns Zazan to death,
+  // episode 97 / chapter 229.
+  'rising-sun': [
+    { d: circle(80, 66, 30), role: 'accent' },
+    { d: circle(80, 66, 20), role: 'soft' },
+    {
+      d: 'M80 26 V12 M80 106 V120 M40 66 H26 M120 66 H134 M52 38 l-10 -10 M108 38 l10 -10 M52 94 l-10 10 M108 94 l10 10',
+      role: 'ambient',
+    },
+    {
+      d: 'M44 140 Q52 132 60 140 Q68 148 76 140 Q84 132 92 140 Q100 148 108 140 Q116 132 124 140',
+      role: 'ambient',
+    },
+    { d: 'M4 156 H156', role: 'ambient', dashed: true },
+    shadow(80, 168, 50),
+  ],
+  // The bullet-shaped flea of Ikalgo's rifle close up, in tint, with its
+  // motion lines, and the rifle small behind it: Fleadom, fired at Killua
+  // from a high cliff, episode 100 / chapter 236.
+  'fleadom': [
+    ...moved(
+      accented(IKALGO_FLEA.slice(0, 1)),
+      'translate(104 70) scale(3.6) translate(-145 -36)',
+    ),
+    { d: 'M78 112 L92 98 M70 100 L84 86 M88 124 L100 112', role: 'ambient' },
+    ...moved(softened(IKALGO_RIFLE), 'translate(-6 96) scale(0.62)'),
+  ],
+  // A dragonfly flying, its fore wings in tint, another small behind it
+  // and the treetops below: Satellite Dragonflies, which keep watch from
+  // above, episode 100 / chapter 237.
+  'satellite-dragonflies': [
+    ...DRAGONFLY,
+    ...moved(softened(DRAGONFLY.slice(0, 3)), 'translate(116 2) scale(0.3)'),
+    {
+      d: 'M4 172 Q14 156 26 166 Q36 150 50 164 Q62 152 74 166 Q86 154 98 166 Q112 150 124 164 Q136 154 146 166 Q152 160 156 164',
+      role: 'soft',
+    },
+    {
+      d: 'M20 176 l6 -4 M60 176 l6 -4 M100 176 l6 -4 M140 176 l6 -4',
+      role: 'ambient',
+    },
+  ],
+  // A dragonfly high above a grid laid on the ground in perspective, its
+  // fore wings in tint, the dashed lines of its sight falling on one
+  // square: Super Eye, which shows Killua's position as coordinates,
+  // episode 100 / chapter 237.
+  'super-eye': [
+    ...moved(DRAGONFLY, 'translate(80 18) scale(0.6) translate(-80 -40)'),
+    {
+      d: 'M36 120 H124 L156 186 H4 Z M58 120 L40 186 M80 120 V186 M102 120 L120 186 M28 136 H132 M18 158 H142',
+      role: 'soft',
+    },
+    { d: 'M80 72 L92 146 M80 72 L108 146', role: 'ambient', dashed: true },
+    { d: 'M88 136 H110 L116 158 H90 Z', role: 'ambient' },
+  ],
+  // A cave's ceiling with its stalactites and, from the tip of one, an
+  // octopus tentacle hanging in tint, its suckers soft, over the ripples
+  // of the lake below: Ikalgo, out of the body he moved once it was
+  // struck down, as the fight in the cave ends, episode 101 / chapter 238.
+  'living-dead-dolls': [
+    { d: 'M0 8 H160', role: 'soft' },
+    {
+      d: 'M14 8 L24 40 L34 8 M56 8 L70 58 L84 8 M112 8 L120 36 L128 8 M140 8 L146 26 L152 8',
+    },
+    {
+      d: 'M66 52 C58 76 78 90 68 112 C58 134 74 152 94 142 C106 134 100 118 88 122 M74 54 C70 78 88 92 78 114 C70 130 80 140 92 134',
+      role: 'accent',
+    },
+    {
+      d: dots([
+        [64, 80],
+        [66, 96],
+        [60, 116],
+        [64, 132],
+      ]),
+      role: 'soft',
+    },
+    {
+      d: 'M14 166 Q30 160 46 166 M60 174 Q80 166 100 174 M112 164 Q128 158 146 164',
+      role: 'ambient',
+    },
+    { d: `${circle(108, 154, 3)} ${circle(116, 144, 2)}`, role: 'ambient' },
+  ],
+  // Meleoron's tail fading out over its branch, the half still seen in
+  // tint, as on his stage: Perfect Plan, which hides him while he holds
+  // his breath, episode 102 / chapter 242.
+  'perfect-plan': [
+    ...moved(
+      MELEORON_FADING,
+      'translate(80 96) scale(1.25) translate(-76 -64)',
+    ),
+    shadow(84, 186, 36),
+  ],
+  // A small bird in tint on Meleoron's branch, and a finger touching it,
+  // both inside the same open lines: God's Accomplice, which hides whoever
+  // he touches, episode 102 / chapter 243. No face.
+  'gods-accomplice': [
+    { d: 'M0 132 Q80 118 160 104 M0 144 Q80 130 160 116' },
+    {
+      d: 'M24 140 l5 -4 M64 134 l5 -4 M112 126 l5 -4 M144 120 l5 -4',
+      role: 'ambient',
+    },
+    {
+      d: 'M74 102 C74 82 98 74 112 84 L126 78 L120 92 C124 108 110 118 94 118 C84 118 74 112 74 102 Z M74 106 L50 116 L56 102',
+      role: 'accent',
+    },
+    { d: 'M92 118 V126 M102 118 V124 M84 110 Q92 114 100 112', role: 'soft' },
+    {
+      d: 'M0 76 H52 Q64 76 64 88 Q64 100 52 100 H0 M48 78 Q56 80 56 88 Q56 96 48 98',
+      role: 'soft',
+    },
+    {
+      d: 'M10 66 Q70 50 116 62 Q138 70 132 96 M10 110 Q40 118 66 114',
+      role: 'ambient',
+    },
+  ],
+  // The small device of Rental Pod in 3/4, its outline in tint, the
+  // display soft and the side hatched, with a receipt printing out of its
+  // top: Leol borrows Flutter's abilities with it, episode 104 / chapter
+  // 248.
+  'rental-pod': [
+    {
+      d: 'M60 70 H96 Q100 70 100 74 V156 Q100 160 96 160 H60 Q56 160 56 156 V74 Q56 70 60 70 Z',
+      role: 'accent',
+    },
+    { d: 'M60 70 L66 64 H102 Q106 64 106 68 V150 L100 156 M100 74 L105 67' },
+    { d: 'M62 78 H94 V110 H62 Z', role: 'soft' },
+    { d: 'M68 67 L70 18 H94 L92 67', role: 'soft' },
+    { d: 'M70 18 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4', role: 'soft' },
+    { d: 'M101 96 l4 -4 M101 116 l4 -4 M101 136 l4 -4', role: 'ambient' },
+    shadow(80, 176, 40),
+  ],
+  // Two hands held palm to palm and opened, and between them a portal of
+  // Hide and Seek standing upright, its edge in tint: Scream, which Knov
+  // closes round an Ant's head, episode 106 / chapter 251.
+  'scream': [
+    ...moved(
+      KNOV_PORTAL,
+      'translate(80 104) rotate(90) scale(1.2) translate(-116 -168)',
+    ),
+    {
+      d: 'M22 182 L30 130 Q24 96 34 74 Q40 64 46 72 L52 100 Q60 114 58 136 L56 182 M138 182 L130 130 Q136 96 126 74 Q120 64 114 72 L108 100 Q100 114 102 136 L104 182',
+    },
+    { d: 'M34 120 Q42 116 50 122 M126 120 Q118 116 110 122', role: 'soft' },
+  ],
+  // A surfboard standing on its tail in tint, a small trident harpoon
+  // beside it and rain falling across both, a wave rising behind: Inamura,
+  // episode 107 / chapter 253.
+  'inamura': [
+    ...moved(SURFBOARD, 'translate(70 104) rotate(-12)'),
+    {
+      d: 'M120 48 V176 M112 48 V60 Q120 64 128 60 V48 M120 40 V60',
+      role: 'soft',
+    },
+    {
+      d: 'M14 20 l-6 12 M40 10 l-6 12 M108 12 l-6 12 M140 22 l-6 12 M22 70 l-6 12 M146 80 l-6 12',
+      role: 'ambient',
+    },
+    {
+      d: 'M2 178 C30 166 52 186 80 176 C108 166 130 186 158 176',
+      role: 'soft',
+    },
+    shadow(80, 190, 50),
+  ],
+  // A whirlpool turning in on itself and, above its centre, the trident
+  // harpoon pointing down in tint: Tornave, the move Leol calls his own,
+  // episode 107 / chapter 253.
+  'tornave': [
+    {
+      d: 'M14 136 C14 110 146 110 146 136 C146 158 34 160 34 138 C34 122 126 122 126 138 C126 150 56 152 56 140 C56 132 104 132 104 140 C104 146 80 146 80 142',
+    },
+    {
+      d: 'M80 12 V100 M68 100 H92 M68 100 V112 L64 106 M80 100 V122 M92 100 V112 L96 106',
+      role: 'accent',
+    },
+    {
+      d: 'M14 136 C18 152 40 164 80 166 M146 136 C142 152 120 164 80 166',
+      role: 'soft',
+    },
+    {
+      d: 'M8 120 l-6 -6 M152 120 l6 -6 M20 108 l-4 -8 M140 108 l4 -8',
+      role: 'ambient',
+    },
+    shadow(80, 180, 60),
+  ],
+  // A giant wave curling over, a surfboard in tint riding its crest:
+  // Big Wall, which holds Morel under the water, episode 107 / chapter
+  // 254.
+  'big-wall': [
+    {
+      d: 'M4 182 C8 120 36 54 96 34 C136 22 158 44 150 64 C140 52 122 54 118 68 C114 86 128 98 142 96',
+    },
+    {
+      d: 'M24 182 C30 130 54 80 100 62 M44 182 C50 146 70 110 104 92',
+      role: 'soft',
+    },
+    ...moved(SURFBOARD, 'translate(96 22) rotate(70) scale(0.4)'),
+    { d: 'M150 64 l6 -6 M146 50 l8 -2 M136 36 l6 -6', role: 'ambient' },
+    { d: 'M60 188 Q90 180 120 188 Q140 194 158 186', role: 'ambient' },
   ],
 } satisfies Drawings

@@ -873,6 +873,15 @@ const earlyExam: HunterSaga = {
         en: 'He will not tell the captain why he is taking the exam, then admits it is for money and what money buys. Kurapika’s manner gets under his skin, and when he insults Kurapika’s clan the two go up on deck in the storm to fight. The duel ends when Katzo is thrown overboard and Gon dives to catch him: Leorio and Kurapika grab Gon by the legs, and afterwards the two make up.',
       },
       status: [{ episode: 1, value: 'alive' }],
+      nen: [
+        // His punch through the podium comes up under Ging, chapter 325 and
+        // episode 140 (#2096). The manga's Ten in Yorknew City, chapter 76,
+        // is #2154.
+        { episode: 140, chapter: 325, value: 'unknown' },
+        // Killua, watching the conference, guesses he is an Emitter, episode
+        // 141 / chapter 326.
+        { episode: 141, chapter: 326, value: 'emitter' },
+      ],
       affiliation: [
         { episode: 1, value: APPLICANT },
         {

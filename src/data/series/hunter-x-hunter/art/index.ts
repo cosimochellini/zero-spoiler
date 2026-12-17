@@ -57,6 +57,7 @@ import {
   chimeraAntSquadsRedrawn,
 } from './chimera-ant-squads'
 import { ELECTION_DRAWINGS, electionRedrawn } from './election'
+import { ELECTION_ABILITY_DRAWINGS } from './election-abilities'
 import { FINAL_PHASE_DRAWINGS, finalPhaseRedrawn } from './final-phase'
 import { GREED_ISLAND_DRAWINGS, greedIslandRedrawn } from './greed-island'
 import {
@@ -86,6 +87,7 @@ import {
 } from './yorknew-abilities'
 import {
   BONOLENOV_GLOVE,
+  BONOLENOV_SPEAR,
   KORTOPI_VASE,
   NEON_PEN,
   NEON_SHEETS,
@@ -343,6 +345,7 @@ export const DRAWINGS = {
   ...zevilArt,
   ...FINAL_PHASE_DRAWINGS,
   ...ELECTION_DRAWINGS,
+  ...ELECTION_ABILITY_DRAWINGS,
   ...KAKIN_PHASE_1_DRAWINGS,
   ...KAKIN_PHASE_2_DRAWINGS,
   ...KAKIN_PHASE_3_DRAWINGS,
@@ -1408,18 +1411,6 @@ const CHROLLO_DISGUISE: Stroke[] = [
   { d: 'M38 76 l5 10 M122 76 l-5 10', role: 'soft' },
   { d: 'M96 112 l8 -6 M98 136 l8 -6 M98 160 l8 -6', role: 'ambient' },
   shadow(80, 188, 52),
-]
-
-/**
- * The long spear Bonolenov conjures with Battle Cantabile: Prologue,
- * standing upright, its blade and shaft in tint.
- */
-const BONOLENOV_SPEAR: Stroke[] = [
-  {
-    d: 'M101 46 L106 178 M100 46 C93 38 93 20 101 6 C109 20 109 38 102 46 Z',
-    role: 'accent',
-  },
-  { d: 'M101 12 V40 M97 52 H105 M97 57 H106', role: 'soft' },
 ]
 
 /**

@@ -31,6 +31,7 @@ export const alabastaChronicles = {
     },
     {
       episode: 88,
+      chapter: 149,
       value: {
         title: { it: 'Sette forme, da solo', en: 'Seven forms, alone' },
         body: {
@@ -40,7 +41,8 @@ export const alabastaChronicles = {
       },
     },
     {
-      episode: 95,
+      episode: 91,
+      chapter: 154,
       value: {
         title: { it: 'Ciliegi nella neve', en: 'Cherry blossoms in the snow' },
         body: {
@@ -613,6 +615,17 @@ export const alabastaChronicles = {
       },
     },
     {
+      episode: 73,
+      chapter: 120,
+      value: {
+        title: { it: 'Catturata da Mr. Five', en: 'Caught by Mr. 5' },
+        body: {
+          it: 'Mentre [[monkey-d-luffy|Rufy]] è bloccato sotto una roccia, [[mr-5|Mr. Five]] e [[miss-valentine|Miss Valentine]] escono dal bosco con [[karoo|Karl]], che hanno pestato. Bibi e [[usopp|Usop]] li attaccano, ma i due agenti li sconfiggono in fretta. Mr. Five mette Bibi a terra con un’esplosione e la afferra per il collo: non la ucciderà, dice, ma la porterà da [[mr-3|Mr. Three]].',
+          en: 'While [[monkey-d-luffy|Luffy]] lies pinned under a rock, [[mr-5|Mr. 5]] and [[miss-valentine|Miss Valentine]] come out of the woods with [[karoo|Karoo]], whom they have beaten. Vivi and [[usopp|Usopp]] go for them, but the two agents soon put them down. Mr. 5 floors Vivi with a blast and grabs her by the neck: he will not kill her, he says, but take her to [[mr-3|Mr. 3]].',
+        },
+      },
+    },
+    {
       episode: 80,
       chapter: 132,
       value: {
@@ -788,6 +801,20 @@ export const alabastaChronicles = {
         body: {
           it: 'A Little Garden un gigante chiede a [[nami|Nami]] e [[usopp|Usop]] dell’alcol. Un dinosauro lo morde alle spalle, e lui gli stacca la testa e dice di chiamarsi Brogi, il guerriero più forte di Erbaf. Chiama i due suoi ospiti, e loro sono così spaventati che fanno i morti. A casa sua arrostisce carne di dinosauro per loro. È nel mezzo di un duello che dura da cent’anni contro un altro gigante, [[dorry|Dori]], e ogni volta che il vulcano dell’isola erutta i due si affrontano di nuovo.',
           en: 'On Little Garden a giant asks [[nami|Nami]] and [[usopp|Usopp]] for alcohol. A dinosaur bites him from behind, and he cuts off its head and says his name is Brogy, the strongest warrior of Elbaph. He calls the two his guests, and they are so frightened that they play dead. At his home he roasts dinosaur meat for them. He is in the middle of a duel that has lasted a hundred years against another giant, [[dorry|Dorry]], and each time the island’s volcano erupts the two face each other again.',
+        },
+      },
+    },
+    {
+      // Chapter 126 alone: no summary of episode 76 shows him free, and the
+      // wax swords are the manga's (#2144).
+      episode: 76,
+      chapter: 126,
+      source: 'chapter',
+      value: {
+        title: { it: 'Libero dalla cera', en: 'Free of the wax' },
+        body: {
+          it: '[[mr-3|Mr. Three]] ha inchiodato Brogi a terra con spade di cera piantate nelle mani e nei piedi, mentre [[nami|Nami]], [[roronoa-zoro|Zoro]] e [[nefertari-vivi|Bibi]] diventano piano piano statue di cera sul suo candelabro. [[monkey-d-luffy|Rufy]] dà fuoco al candelabro con i capelli in fiamme di Mr. Three, e il fuoco libera i tre, che sconfiggono [[mr-5|Mr. Five]] e [[miss-valentine|Miss Valentine]]. Brogi si libera dalle spade e raggiunge la ciurma: restano ancora due nemici.',
+          en: '[[mr-3|Mr. 3]] has pinned Brogy to the ground with wax swords through his hands and feet, while [[nami|Nami]], [[roronoa-zoro|Zoro]] and [[nefertari-vivi|Vivi]] slowly turn into wax statues on his candle stand. [[monkey-d-luffy|Luffy]] sets the stand alight with Mr. 3’s burning hair, and the fire frees the three, who beat [[mr-5|Mr. 5]] and [[miss-valentine|Miss Valentine]]. Brogy pulls himself free of the swords and walks over to the Straw Hats: two enemies are still standing.',
         },
       },
     },

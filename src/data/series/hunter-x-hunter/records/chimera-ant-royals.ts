@@ -279,6 +279,9 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'cheetu': {
+      // He fights Morel with the Nen Pouf gave him, chapter 245 and episode
+      // 103 (#2146).
+      nen: [{ episode: 103, chapter: 245, value: 'unknown' }],
       chronicle: [
         ...chimeraAntPhase1Chronicles.cheetu,
         ...chimeraAntPhase2Chronicles.cheetu,
@@ -384,6 +387,9 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       affiliation: [{ episode: 79, chapter: 189, value: SERVING_THE_QUEEN }],
     },
     'shaiapouf': {
+      // He offers to keep watch with his own En while Pitou operates,
+      // chapter 250 and episode 105 (#2146).
+      nen: [{ episode: 105, chapter: 250, value: 'unknown' }],
       chronicle: [
         ...chimeraAntPhase2Chronicles.shaiapouf,
         ...chimeraAntPhase3Chronicles.shaiapouf,
@@ -543,6 +549,11 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'meruem': {
+      // The anime has him release a surge of aura as he plays Komugi,
+      // episode 108; the manga's chapters 257–260 do not (#2146).
+      nen: [
+        { episode: 108, chapter: 257, value: 'unknown', source: 'episode' },
+      ],
       chronicle: [
         ...chimeraAntPhase2Chronicles.meruem,
         ...chimeraAntPhase3Chronicles.meruem,

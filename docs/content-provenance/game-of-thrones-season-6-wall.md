@@ -97,12 +97,15 @@ Steps in the module that first filed each, as episode / site chapter.
   at 56 / 311 (Jon VIII), ending the captivity filed at 219; "Dalla's sister,
   back at Castle Black with Tormund's people" at 58 / 325 (Jon XI).
 - Cotter Pyke (`season-4.ts`), the books' alone: his role becomes a timeline;
-  "…, sailing with the fleet to rescue the free folk" at 57 / 321 (Jon X) and
-  "…, stranded with the free folk beyond the Wall" at 58 / 330 (Jon XII).
+  "…, sailing with the fleet to Hardhome to rescue the free folk" at 57 / 321
+  (Jon X) and "…, stranded at Hardhome with the free folk" at 58 / 330 (Jon
+  XII). #1984 named Hardhome in both once it opened Hardhome's books' side
+  at 311.
 
 Left to the check child (#1984), which owns the Wall's pins already filed in
 seasons 1–5 and their book-side counterparts: Tormund's book alliance at 325,
-Alliser's ranging at 300, Mance's role at 303 and Bowen's mutiny step.
+Alliser's ranging at 300, Mance's role at 303 and Bowen's mutiny step. #1984
+filed all four, with Hardhome's books' side.
 
 Checked, not stepped: Jon's death (50 / 341, books `presumed-dead`) and return
 (52, show) were filed before; Alliser's, Othell's and Bowen's hangings at 53 /

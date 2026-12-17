@@ -220,9 +220,10 @@ const PERSON: Stroke[] = [
  * by #1857: Hyle Hunt, Nimble Dick, with his grave, Genna Lannister, Emmon
  * Frey and Daven Lannister in `riverlands.ts`, and Euron Greyjoy in
  * `ironborn.ts`. The sixth stage's King's Landing (#1945), Wall (#1947),
- * Braavos (#1953), Winterfell and North (#1949), beyond the Wall (#1951)
- * and Meereen (#1955) casts show `PERSON` until their drawing children
- * (#1946, #1948, #1954, #1950, #1952, #1956) draw them.
+ * Braavos (#1953), Winterfell and North (#1949), beyond the Wall (#1951),
+ * Meereen (#1955), Tyrion's road (#1957) and Dorne and Reach (#1961) casts
+ * show `PERSON` until their drawing children (#1946, #1948, #1954, #1950,
+ * #1952, #1956, #1958, #1962) draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -274,6 +275,19 @@ export const DRAWINGS = {
   'quentyn-martell': PERSON,
   'tattered-prince': PERSON,
   'skahaz-mo-kandaq': PERSON,
+  // #1957: the sixth stage's cast on Tyrion's road, until #1958 draws it.
+  'griff': PERSON,
+  'haldon': PERSON,
+  'duck': PERSON,
+  'lemore': PERSON,
+  'young-griff': PERSON,
+  'widow-of-the-waterfront': PERSON,
+  'moqorro': PERSON,
+  'yezzan-zo-qaggaz': PERSON,
+  'ben-plumm': PERSON,
+  'harry-strickland': PERSON,
+  // #1961: the sixth stage's Dorne and Reach cast, until #1962 draws it.
+  'randyll-tarly': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

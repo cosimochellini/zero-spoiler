@@ -210,18 +210,14 @@ const GYRO_CARTRIDGES: Stroke[] = [
 
 /**
  * Knov's black suit jacket in 3/4, as if worn: the near side and its sleeve,
- * the far side turning away and hatched, the white shirt's collar, the blue
- * tie between the lapels, and the two buttons.
+ * the far side turning away and hatched, the white shirt's collar and the
+ * two buttons. The tie between the lapels is `KNOV_TIE`.
  */
 const KNOV_JACKET: Stroke[] = [
   { d: 'M58 30 L30 42 L16 112 L30 116 L36 76 L38 136 H96' },
   { d: 'M88 30 L108 38 L120 106 L110 110 L104 74 L104 132 L96 136' },
   { d: 'M58 30 L64 54 L56 62 L78 106 L76 136 M88 30 L92 52 L86 58 L78 106' },
   { d: 'M62 30 L68 42 L74 34 L80 42 L86 30 Q74 36 62 30' },
-  {
-    d: 'M70 40 L77 40 L76 47 L72 47 Z M72 47 L69 86 L74 94 L78 86 L76 47',
-    role: 'soft',
-  },
   {
     d: `${dots([
       [76, 114],
@@ -237,10 +233,14 @@ const KNOV_JACKET: Stroke[] = [
   { d: 'M40 96 l6 -5 M40 112 l6 -5', role: 'ambient' },
 ]
 
+/** Knov's blue tie, its knot and blade, between the jacket's lapels. */
+const KNOV_TIE =
+  'M70 40 L77 40 L76 47 L72 47 Z M72 47 L69 86 L74 94 L78 86 L76 47'
+
 /**
  * A portal of Knov's Hide and Seek on the ground: symbols drawn in a circle,
- * its edge in tint and the opening hatched. Shared by his drawing and the
- * ability's.
+ * its edge in tint and the opening hatched. Shared by his portal stage and
+ * the ability's drawing.
  */
 export const KNOV_PORTAL: Stroke[] = [
   { d: ellipse(116, 168, 36, 10), role: 'accent' },
@@ -291,32 +291,24 @@ export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
     ...PALM_KNIFE,
     ...moved(softened(PALM_CUP), 'translate(78 4) scale(0.56)'),
   ],
-  // Knov's black suit jacket in 3/4, the tie soft between the lapels, and
-  // before it a portal of Hide and Seek: symbols drawn in a circle on the
-  // ground, its edge in tint and the opening hatched. He opens one in the
-  // ground to hand Morel his pipe, episode 86 / chapter 202. No glasses or
-  // face.
-  'knov': [...KNOV_JACKET, shadow(62, 146, 40), ...KNOV_PORTAL],
+  // Knov's black suit jacket in 3/4, its blue tie in tint between the
+  // lapels: the suit he wears beside Netero from chapter 199 / episode 85.
+  // The portals of his Nen are a later stage. No glasses or face.
+  'knov': [
+    ...KNOV_JACKET,
+    { d: KNOV_TIE, role: 'accent' },
+    shadow(62, 146, 40),
+  ],
   // Morel's man-sized pipe lying on the table, the bowl's rim in tint, its
-  // smoke rising into two small rabbits, and his pince-nez sunglasses
-  // beside it, smaller: Knov draws the pipe out of a portal for him and its
-  // smoke forms rabbits sent towards the nest, episode 86 / chapter 202.
+  // smoke rising, and his pince-nez sunglasses beside it, smaller: Knov
+  // draws the pipe out of a portal for him, episode 86 / chapter 202. The
+  // rabbits his smoke forms are his Nen, a later stage.
   'morel-mackernasey': [
     ...MOREL_PIPE,
     ...moved(MOREL_PINCE_NEZ, 'translate(6 34) scale(0.5)'),
     {
       d: 'M130 106 Q122 96 130 86 Q138 76 128 66 Q120 58 126 50',
       role: 'ambient',
-    },
-    {
-      d: SMOKE_RABBIT,
-      role: 'ambient',
-      transform: 'translate(104 64) scale(1.5)',
-    },
-    {
-      d: SMOKE_RABBIT,
-      role: 'ambient',
-      transform: 'translate(136 46) scale(1.5)',
     },
   ],
   // Knuckle's white overcoat standing as if worn, the golden rings on it in
@@ -362,6 +354,35 @@ export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
     shadow(80, 174, 54),
   ],
 } satisfies Drawings
+
+/**
+ * Morel's pipe with its smoke formed into two small rabbits, sent towards
+ * the nest: Deep Purple, episode 86 / chapter 202.
+ */
+const MOREL_RABBITS: Stroke[] = [
+  ...CHIMERA_ANT_HUNTERS_DRAWINGS['morel-mackernasey'],
+  {
+    d: SMOKE_RABBIT,
+    role: 'ambient',
+    transform: 'translate(104 64) scale(1.5)',
+  },
+  {
+    d: SMOKE_RABBIT,
+    role: 'ambient',
+    transform: 'translate(136 46) scale(1.5)',
+  },
+]
+
+/**
+ * Knov's jacket, the tie now soft, and before it a portal of Hide and Seek:
+ * he opens one to hand Morel his pipe, episode 86 / chapter 202.
+ */
+const KNOV_PORTAL_OPEN: Stroke[] = [
+  ...KNOV_JACKET,
+  { d: KNOV_TIE, role: 'soft' },
+  shadow(62, 146, 40),
+  ...KNOV_PORTAL,
+]
 
 /** Their later stages, each with its true chapter pin. */
 export const chimeraAntHuntersRedrawn: Redrawings = {
@@ -422,6 +443,24 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
         shadow(80, 186, 50),
       ],
     },
+  ],
+  'knov': [
+    // The portal, in each medium from its own showing. Episode 86, the
+    // record's own, shows it (chapter 202, pages 2-10), so an episode
+    // reader has it from the start; the manga opens Knov at chapter 200 and
+    // shows it only at chapter 202, so a chapter reader keeps the suit alone
+    // until then.
+    { episode: 86, chapter: 202, source: 'episode', value: KNOV_PORTAL_OPEN },
+    { episode: 86, chapter: 202, source: 'chapter', value: KNOV_PORTAL_OPEN },
+  ],
+  'morel-mackernasey': [
+    // The smoke rabbits, in each medium from its own showing. Episode 86,
+    // the record's own, shows them (chapter 202, pages 2-10), so an episode
+    // reader has them from the start; the manga opens Morel at chapter 199
+    // and shows them only at chapter 202, so a chapter reader keeps the
+    // plain smoke until then.
+    { episode: 86, chapter: 202, source: 'episode', value: MOREL_RABBITS },
+    { episode: 86, chapter: 202, source: 'chapter', value: MOREL_RABBITS },
   ],
   'knuckle-bine': [
     // The same coat with A.P.R., Hakoware's small winged mascot, hovering

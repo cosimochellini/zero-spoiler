@@ -16,6 +16,10 @@ const CHIMERA_ANTS = { it: 'Formichimere', en: 'Chimera Ants' }
 export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
   dossiers: {
     zazan: {
+      // She turns a captured man into her servant with Queen Shot,
+      // chapter 224 and episode 96 (#2146).
+      nen: [{ episode: 96, chapter: 224, value: 'unknown' }],
+      ability: [{ episode: 96, chapter: 224, value: ['queen-shot'] }],
       chronicle: [
         ...chimeraAntPhase1Chronicles.zazan,
         ...chimeraAntPhase2Chronicles.zazan,
@@ -98,6 +102,17 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     pike: {
+      // He catches Shizuku with Love Shower, chapter 227 and episode 97; his
+      // record is the manga's, so his rows are too (#2146).
+      nen: [{ episode: 97, chapter: 227, value: 'unknown', source: 'chapter' }],
+      ability: [
+        {
+          episode: 97,
+          chapter: 227,
+          value: ['love-shower'],
+          source: 'chapter',
+        },
+      ],
       chronicle: [
         ...chimeraAntPhase1Chronicles.pike,
         ...chimeraAntPhase3Chronicles.pike,
@@ -149,6 +164,42 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     hagya: {
+      // Rental Pod borrows Flutter's two abilities, chapter 248 and episode
+      // 104; Grachan's Inamura, with Tornave, chapter 253, and Big Wall,
+      // chapter 254, all in episode 107. His rows are pinned at the
+      // anime's gate, episode 106 (#2146).
+      nen: [{ episode: 106, chapter: 248, value: 'unknown' }],
+      ability: [
+        {
+          episode: 106,
+          chapter: 248,
+          value: ['rental-pod', 'satellite-dragonflies', 'super-eye'],
+        },
+        {
+          episode: 107,
+          chapter: 253,
+          value: [
+            'rental-pod',
+            'satellite-dragonflies',
+            'super-eye',
+            'inamura',
+            'tornave',
+          ],
+          source: 'chapter',
+        },
+        {
+          episode: 107,
+          chapter: 254,
+          value: [
+            'rental-pod',
+            'satellite-dragonflies',
+            'super-eye',
+            'inamura',
+            'tornave',
+            'big-wall',
+          ],
+        },
+      ],
       chronicle: [
         ...chimeraAntPhase1Chronicles.hagya,
         ...chimeraAntPhase2Chronicles.hagya,

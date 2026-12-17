@@ -183,3 +183,143 @@ Gon, Killua and Biscuit were typed in earlier arcs.
   chapter 217 shows him eating a Nen user rather than using Nen; Illumi's needle
   in Killua (chapter 219), an ability of an earlier arc; and every ability and
   type first shown from chapter 223 on.
+
+# Chimera Ant Nen types and abilities, chapters 223–260 (#2146)
+
+Read as above, through the English Hunter x Hunter Wiki API: the chapter 223–262
+and episode 92–112 (2011) synopses and each user's page. Licensed page numbers,
+episode timestamps and Italian ability names remain unverified. Each ability
+opens at its first demonstrated use, even where a later chapter names it.
+
+| Ability                     |                                                           Episode |                                                  Chapter | User                                                                     |
+| --------------------------- | ----------------------------------------------------------------: | -------------------------------------------------------: | ------------------------------------------------------------------------ |
+| Queen Shot                  |   [96](<https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)>) | [224](https://hunterxhunter.fandom.com/wiki/Chapter_224) | [Zazan](https://hunterxhunter.fandom.com/wiki/Zazan)                     |
+| Battle Cantabile: Prologue  |   [96](<https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)>) | [225](https://hunterxhunter.fandom.com/wiki/Chapter_225) | [Bonolenov](https://hunterxhunter.fandom.com/wiki/Bonolenov_Ndongo)      |
+| Ripper Cyclotron            |   [96](<https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)>) | [226](https://hunterxhunter.fandom.com/wiki/Chapter_226) | [Phinks](https://hunterxhunter.fandom.com/wiki/Phinks_Magcub)            |
+| Dance of the Serpent’s Bite |   [96](<https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)>) | [226](https://hunterxhunter.fandom.com/wiki/Chapter_226) | [Kalluto Zoldyck](https://hunterxhunter.fandom.com/wiki/Kalluto_Zoldyck) |
+| Autopilot                   |   [96](<https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)>) | [227](https://hunterxhunter.fandom.com/wiki/Chapter_227) | [Shalnark](https://hunterxhunter.fandom.com/wiki/Shalnark)               |
+| Battle Cantabile: Jupiter   |   [96](<https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)>) | [227](https://hunterxhunter.fandom.com/wiki/Chapter_227) | [Bonolenov](https://hunterxhunter.fandom.com/wiki/Bonolenov_Ndongo)      |
+| Love Shower                 |   [97](<https://hunterxhunter.fandom.com/wiki/Episode_97_(2011)>) | [227](https://hunterxhunter.fandom.com/wiki/Chapter_227) | [Pike](https://hunterxhunter.fandom.com/wiki/Pike)                       |
+| Pain Packer                 |   [97](<https://hunterxhunter.fandom.com/wiki/Episode_97_(2011)>) | [229](https://hunterxhunter.fandom.com/wiki/Chapter_229) | [Feitan](https://hunterxhunter.fandom.com/wiki/Feitan_Portor)            |
+| Rising Sun                  |   [97](<https://hunterxhunter.fandom.com/wiki/Episode_97_(2011)>) | [229](https://hunterxhunter.fandom.com/wiki/Chapter_229) | [Feitan](https://hunterxhunter.fandom.com/wiki/Feitan_Portor)            |
+| Fleadom                     | [100](<https://hunterxhunter.fandom.com/wiki/Episode_100_(2011)>) | [236](https://hunterxhunter.fandom.com/wiki/Chapter_236) | [Ikalgo](https://hunterxhunter.fandom.com/wiki/Ikalgo)                   |
+| Satellite Dragonflies       | [100](<https://hunterxhunter.fandom.com/wiki/Episode_100_(2011)>) | [237](https://hunterxhunter.fandom.com/wiki/Chapter_237) | [Flutter](https://hunterxhunter.fandom.com/wiki/Flutter)                 |
+| Super Eye                   | [100](<https://hunterxhunter.fandom.com/wiki/Episode_100_(2011)>) | [237](https://hunterxhunter.fandom.com/wiki/Chapter_237) | [Flutter](https://hunterxhunter.fandom.com/wiki/Flutter)                 |
+| Living Dead Dolls           | [101](<https://hunterxhunter.fandom.com/wiki/Episode_101_(2011)>) | [238](https://hunterxhunter.fandom.com/wiki/Chapter_238) | [Ikalgo](https://hunterxhunter.fandom.com/wiki/Ikalgo)                   |
+| Perfect Plan                | [102](<https://hunterxhunter.fandom.com/wiki/Episode_102_(2011)>) | [242](https://hunterxhunter.fandom.com/wiki/Chapter_242) | [Meleoron](https://hunterxhunter.fandom.com/wiki/Meleoron)               |
+| God’s Accomplice            | [102](<https://hunterxhunter.fandom.com/wiki/Episode_102_(2011)>) | [243](https://hunterxhunter.fandom.com/wiki/Chapter_243) | [Meleoron](https://hunterxhunter.fandom.com/wiki/Meleoron)               |
+| Rental Pod                  | [104](<https://hunterxhunter.fandom.com/wiki/Episode_104_(2011)>) | [248](https://hunterxhunter.fandom.com/wiki/Chapter_248) | [Hagya (Leol)](https://hunterxhunter.fandom.com/wiki/Leol)               |
+| Scream                      | [106](<https://hunterxhunter.fandom.com/wiki/Episode_106_(2011)>) | [251](https://hunterxhunter.fandom.com/wiki/Chapter_251) | [Knov](https://hunterxhunter.fandom.com/wiki/Knov)                       |
+| Inamura                     | [107](<https://hunterxhunter.fandom.com/wiki/Episode_107_(2011)>) | [253](https://hunterxhunter.fandom.com/wiki/Chapter_253) | [Hagya (Leol)](https://hunterxhunter.fandom.com/wiki/Leol)               |
+| Tornave                     | [107](<https://hunterxhunter.fandom.com/wiki/Episode_107_(2011)>) | [253](https://hunterxhunter.fandom.com/wiki/Chapter_253) | [Hagya (Leol)](https://hunterxhunter.fandom.com/wiki/Leol)               |
+| Big Wall                    | [107](<https://hunterxhunter.fandom.com/wiki/Episode_107_(2011)>) | [254](https://hunterxhunter.fandom.com/wiki/Chapter_254) | [Hagya (Leol)](https://hunterxhunter.fandom.com/wiki/Leol)               |
+
+Episode 96 adapts chapters 224 to 227 and episode 97 chapters 225 to 229, so the
+Troupe's fights split across both: each ability opens in the episode the wiki
+gives for its scene. Ripper Cyclotron is readied at the end of chapter 225 and
+lands in chapter 226, where it opens. Feitan's Pain Packer and its Rising Sun
+are two abilities on his page, both first shown in chapter 229.
+
+Living Dead Dolls is named only in chapter 269. Chapter 237 already shows the
+host: Ikalgo comes out of the body when it is struck down. The ability opens at
+chapter 238 / episode 101, Ikalgo's record gate, where that scene ends.
+Satellite Dragonflies opens with Super Eye in chapter 237, the first chapter the
+wiki cites for Flutter's sight through his dragonflies.
+
+Hagya uses Rental Pod to borrow Flutter's two abilities in chapter 248 and
+episode 104, and Grachan's Inamura in chapter 253; Grachan has no record, so
+Inamura, Tornave and Big Wall are filed on Hagya alone. The anime opens Hagya at
+episode 106, so his rows are pinned there.
+
+## Nen types
+
+| Character | Shown using Nen                                    | Type                    |
+| --------- | -------------------------------------------------- | ----------------------- |
+| Zazan     | 96 / 224 (Queen Shot)                              | never told (a databook) |
+| Bonolenov | 96 / 225 (Battle Cantabile: Prologue)              | not told by chapter 260 |
+| Phinks    | 96 / 225 (readies Ripper Cyclotron)                | not told by chapter 260 |
+| Pike      | 97 / 227, manga only (Love Shower)                 | never told              |
+| Flutter   | 100 / 237 (Super Eye)                              | never told              |
+| Ikalgo    | 101 / 238 (Fleadom at ch. 236, before the gate)    | not told by chapter 260 |
+| Meleoron  | 102 / 242 (Perfect Plan)                           | not told by chapter 260 |
+| Cheetu    | 103 / 245 (the Nen Pouf gave him)                  | never told              |
+| Shaiapouf | 105 / 250 (his own En)                             | not told by chapter 260 |
+| Hagya     | 106 / 248 (Rental Pod, pinned at the anime's gate) | not told by chapter 260 |
+| Komugi    | 108 / 257 (the King says she has awakened to Nen)  | not told by chapter 260 |
+| Meruem    | 108, anime only (a surge of aura)                  | not told by chapter 260 |
+
+Kalluto, Shalnark and Knov already had a Nen row. Phinks first uses Nen in
+Yorknew City (Zetsu, chapter 90); his row opens later, at chapter 225, which is
+allowed, while Feitan gets none. Both earlier Yorknew rows are #2154. Feitan
+first uses Nen in Yorknew City, which files no row for him, so none is filed
+here either. Meruem's row is the anime's alone: episode 108 has him release a
+surge of aura as he plays Komugi, and no synopsis of chapters 257–260 does.
+
+## Other candidates
+
+- Wiki descriptive names, not named in the story: Zazan's Monster Queen Form
+  (chapter 228), Kalluto's Surveillance Paper Dolls, Cheetu's tag game and
+  conjured crossbow (chapters 245 and 248), Komugi's Gungi skill, Neferpitou's
+  puppeteering and Shaiapouf's scales (chapter 259).
+- Users with no record: Grachan, whose Inamura Hagya borrows; the Ortho
+  Siblings, Bat, Hollow, the Small Beetle and Hina, whose abilities in these
+  chapters are not filed.
+- Left to the next filing (#2147): Godspeed, which Killua names only in thought
+  in chapter 260 and first shows in chapter 281; Monroe Walk and Morel's
+  Spiritual Message, both from chapter 261; and every ability first shown from
+  chapter 261 on.
+
+# Election Nen types and abilities (#2096)
+
+Read as above, through the English Hunter x Hunter Wiki API: the chapter 319–339
+and episode 137–148 (2011) synopses and each user's page. Licensed page numbers,
+episode timestamps and Italian ability names remain unverified. Each ability
+opens at its first demonstrated use (#924). Needle People is named in that scene
+too; Rider’s High is named at episode 143 / chapter 329.
+
+| Ability       |                                                           Episode |                                                  Chapter | User                                                                   |
+| ------------- | ----------------------------------------------------------------: | -------------------------------------------------------: | ---------------------------------------------------------------------- |
+| Needle People | [142](<https://hunterxhunter.fandom.com/wiki/Episode_142_(2011)>) | [328](https://hunterxhunter.fandom.com/wiki/Chapter_328) | [Illumi Zoldyck](https://hunterxhunter.fandom.com/wiki/Illumi_Zoldyck) |
+| Rider’s High  | [142](<https://hunterxhunter.fandom.com/wiki/Episode_142_(2011)>) | [328](https://hunterxhunter.fandom.com/wiki/Chapter_328) | [Tsubone](https://hunterxhunter.fandom.com/wiki/Tsubone)               |
+
+Rider's High opens at the motorbike of chapter 328 / episode 142; the glider of
+chapter 329 / episode 143 is a later shape of the same ability. Both keep the
+English name: the site's Italian text never names them.
+
+## Nen types
+
+| Character | Shown using Nen                                  | Type                                  |
+| --------- | ------------------------------------------------ | ------------------------------------- |
+| Gel       | 137 / 321 (snake arm, ep. 137; named at ch. 321) | not told by chapter 339               |
+| Leorio    | 140 / 325 (his punch comes up under Ging)        | Emitter at 141 / 326 (Killua's guess) |
+| Gotoh     | 142 / 327 (coins with aura; Gyo in ep. 142)      | none in the story (an omnibus)        |
+| Illumi    | 142 / 328 (needles charged with Nen)             | not told by chapter 339               |
+| Tsubone   | 142 / 328 (Rider's High)                         | not told in the story (owner check)   |
+| Amane     | 142 / 328 (her aura fuels the motorbike)         | not told by chapter 339               |
+| Canary    | 142 / 328 (her aura fuels the motorbike)         | not told by chapter 339               |
+
+Killua, Hisoka, Kite, Morel and Knov were shown using Nen in earlier arcs.
+
+## Other candidates
+
+- Wiki descriptive names, not named in the story: Leorio's Remote Punch, Gel's
+  Snake Arm, Cluck's Bird Manipulation, Illumi's Body Alteration, Hypnotic Spell
+  and Corpse Control. Gotoh's coins have no name in the story (Coin Gatling is a
+  video game card).
+- Shown here, named in a later arc (left to #2097): Saiyu's staff and
+  Mizaistom's yellow card, both used to stop Kanzai in chapter 321 /
+  episode 138. Neither scene tells that it is Nen, so neither character has a
+  Nen row yet.
+- First shown in an earlier arc: Killua's Godspeed and Speed of Lightning
+  (Chimera Ant, #2147), Hisoka's Bungee Gum and Kite's Crazy Slots (named again
+  in chapter 335).
+- Not filed as Nen: Alluka's and Nanika's wishes. The story never calls them Nen
+  in this arc, and who Nanika is stays a reveal. Cluck's birds deliver the
+  ballots (chapter 320) with nothing telling it is Nen.
+- Illumi's row opens at 142 / 328 by a conservative choice. His Nen shows
+  earlier, through the corpses he controls in Yorknew City (chapter 100 /
+  episode 53) and the drivers and his aura at 326 / 141, but no earlier row is
+  filed here.
+- Leorio's Ten in Yorknew City (manga, chapter 76) is tracked in #2154.
+- Pariston, Cheadle, Botobai, Ginta, Ging and Kurapika are not shown using Nen
+  in this arc.

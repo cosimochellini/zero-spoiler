@@ -214,6 +214,24 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'tyrion-lannister',
     'moro',
     'quentyn-martell',
+    // Tyrion's road (#1957), the books' alone: the captain of the party that
+    // takes him down the Rhoyne, and the young man in that party's charge.
+    'griff',
+    'young-griff',
+    // The Riverlands and the Iron Islands (#1959): the commander sent to
+    // retake Riverrun, the uncle who holds it, the daughter who claims her
+    // father's throne, and her uncle, who claims it against her.
+    'jaime-lannister',
+    'brynden-tully',
+    'asha-greyjoy',
+    'euron-greyjoy',
+    // Dorne and the Reach (#1961): the woman who takes Dorne in the show, the
+    // prince who plans in secret in the books, the brother of the Watch who
+    // reaches the Citadel in the show, and the Tyrells' matriarch.
+    'ellaria-sand',
+    'doran-martell',
+    'samwell-tarly',
+    'olenna-tyrell',
   ],
 }
 
