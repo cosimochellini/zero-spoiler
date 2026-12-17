@@ -107,7 +107,7 @@ const ABILITIES: (Pin & { id: string })[] = [
   // Kakin, chapters 340–370 (#2097). Cross Game and Priest Staff are shown
   // in the Election, both media; the rest in the manga alone.
   { id: 'cross-game', episode: 138, chapter: 321 },
-  { id: 'priest-staff', episode: 138, chapter: 321 },
+  { id: 'priest-staff', episode: 139, chapter: 321 },
   { id: 'the-sun-and-moon', episode: 148, chapter: 351, source: 'chapter' },
   { id: 'double-face', episode: 148, chapter: 351, source: 'chapter' },
   { id: 'order-stamp', episode: 148, chapter: 352, source: 'chapter' },

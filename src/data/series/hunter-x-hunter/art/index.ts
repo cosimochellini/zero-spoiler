@@ -1524,10 +1524,12 @@ const kakinReturningRedrawn: Redrawings = {
   'saiyu': [
     // The same headband and tail made small, and behind them his long staff
     // lying at a slant: the first ability he shows, Priest Staff, which
-    // stops Kanzai at the Election meeting, episode 138 / chapter 321
-    // (#2162). The manga names it in chapter 349.
+    // stops Kanzai at the Election meeting, chapter 321. The Episode 138
+    // page does not show the staff and the wiki files its only staff
+    // screenshot under Episode 139, so the anime gate is 139 (#2162). The
+    // manga names it in chapter 349.
     {
-      episode: 138,
+      episode: 139,
       chapter: 321,
       value: [
         ...moved(SAIYU_STAFF, 'translate(160 0) scale(-1 1)'),

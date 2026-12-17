@@ -407,7 +407,7 @@ Chapters 371–383 are filed in #2162, chapters 384–420 in #2173.
 | Ability          | Episode |                                                  Chapter | User                                                                       |
 | ---------------- | ------: | -------------------------------------------------------: | -------------------------------------------------------------------------- |
 | Cross Game       |     138 | [321](https://hunterxhunter.fandom.com/wiki/Chapter_321) | [Mizaistom Nana](https://hunterxhunter.fandom.com/wiki/Mizaistom_Nana)     |
-| Priest Staff     |     138 | [321](https://hunterxhunter.fandom.com/wiki/Chapter_321) | [Saiyu](https://hunterxhunter.fandom.com/wiki/Saiyu)                       |
+| Priest Staff     |     139 | [321](https://hunterxhunter.fandom.com/wiki/Chapter_321) | [Saiyu](https://hunterxhunter.fandom.com/wiki/Saiyu)                       |
 | The Sun and Moon |   manga | [351](https://hunterxhunter.fandom.com/wiki/Chapter_351) | [Chrollo Lucilfer](https://hunterxhunter.fandom.com/wiki/Chrollo_Lucilfer) |
 | Double Face      |   manga | [351](https://hunterxhunter.fandom.com/wiki/Chapter_351) | Chrollo                                                                    |
 | Order Stamp      |   manga | [352](https://hunterxhunter.fandom.com/wiki/Chapter_352) | Chrollo                                                                    |
@@ -422,7 +422,9 @@ staff stopping Kanzai, episode 138 / chapter 321 (#924, the owner's comment on
 #2097). Neither scene calls them Nen; the manga names Cross Game at chapter 343
 and the staff (如意棒, Nyoi-bō, which the wiki renders Priest Staff) at
 chapter 349. Each user's entry and Nen row open at the same scene, pinned at the
-user's gate: 138 / 326 for Mizaistom, 138 / 321 for Saiyu. Chrollo also uses
+user's gate: 138 / 326 for Mizaistom, 139 / 321 for Saiyu. #2162 moved Saiyu's
+anime gate from 138 to 139: the Episode 138 page does not show the staff, and
+the wiki files its only staff screenshot under Episode 139. Chrollo also uses
 Black Voice (351) and Gallery Fake (352), already filed. Little Eye opens where
 Kurapika takes it from Sayird and Stealth Dolphin names it (chapter 361); Oito,
 who holds it on loan from chapter 364, first uses it at 367. Bill calls it
@@ -434,7 +436,7 @@ filed.
 | Character    | Shown using Nen                                   | Type                               |
 | ------------ | ------------------------------------------------- | ---------------------------------- |
 | Mizaistom    | 138 / 321 (warning card), pinned at his gate, 326 | not told by chapter 370            |
-| Saiyu        | 138 / 321 (staff)                                 | not told (chapter 349: "conjures") |
+| Saiyu        | 139 / 321 (staff; anime gate moved in #2162)      | not told (chapter 349: "conjures") |
 | Marione      | 344 (battle stance)                               | not told                           |
 | Ging         | 346 (Pip-Play)                                    | not told                           |
 | Golem        | 347 (conjured guns)                               | not told ("symbiotic" is no type)  |

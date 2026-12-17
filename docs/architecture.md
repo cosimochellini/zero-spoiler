@@ -324,12 +324,12 @@ its cast's in #2096: Killua guesses Leorio is an Emitter (chapter 326 / episode
 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary stay "not yet known".
 Kakin files its first chapters' cast in #2097, through chapter 370, in the manga
 alone: Sayird is told an Emitter (chapter 361), and Mizaistom and Saiyu (from
-the Election's episode 138 / chapter 321), Marione, Ging, Golem, Vincent, Bill,
-Musse, Tserriednich, Oito and Furykov stay "not yet known". #2162 files chapters
-371–383: Tserriednich is told a Specialist (chapter 376), and Babimyna, Hanzo,
-Tuffdy, Benjamin, Camilla, Morena, Luini, Rihan, Yushohi, Shikaku and Halkenburg
-stay "not yet known"; it also gives Melody her Yorknew row (episode 44 / chapter
-77). Later chapters' types are filed in #2173.
+the Election's chapter 321, episodes 138 and 139), Marione, Ging, Golem,
+Vincent, Bill, Musse, Tserriednich, Oito and Furykov stay "not yet known". #2162
+files chapters 371–383: Tserriednich is told a Specialist (chapter 376), and
+Babimyna, Hanzo, Tuffdy, Benjamin, Camilla, Morena, Luini, Rihan, Yushohi,
+Shikaku and Halkenburg stay "not yet known"; it also gives Melody her Yorknew
+row (episode 44 / chapter 77). Later chapters' types are filed in #2173.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
 and Yorknew City at their own gates (#924), those of Greed Island (#2094), those

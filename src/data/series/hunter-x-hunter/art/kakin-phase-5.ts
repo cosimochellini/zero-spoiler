@@ -701,9 +701,8 @@ export const kakinPhase5Redrawn: Redrawings = {
   ],
   'bill': [
     // The same hair and collar, with open lines of aura round them and four
-    // flattened bullets dropping beside him: his Ken stops Vincent's bullets
-    // at close range, the first Nen the story shows him use, chapter 364
-    // (#2162). No glow.
+    // plain bullets dropping beside him: his Ken blocks Vincent's bullets,
+    // the first Nen the story shows him use, chapter 364 (#2162). No glow.
     {
       ...KAKIN,
       chapter: 364,
@@ -714,7 +713,7 @@ export const kakinPhase5Redrawn: Redrawings = {
           role: 'ambient',
         },
         {
-          d: `${ellipse(146, 96, 4, 2.5)} ${ellipse(150, 116, 4, 2.5)} ${ellipse(144, 134, 4, 2.5)} ${ellipse(152, 152, 4, 2.5)}`,
+          d: 'M140 94 h6 q4 0 4 2.5 q0 2.5 -4 2.5 h-6 Z M145 114 h6 q4 0 4 2.5 q0 2.5 -4 2.5 h-6 Z M139 132 h6 q4 0 4 2.5 q0 2.5 -4 2.5 h-6 Z M146 150 h6 q4 0 4 2.5 q0 2.5 -4 2.5 h-6 Z',
           role: 'soft',
         },
       ],

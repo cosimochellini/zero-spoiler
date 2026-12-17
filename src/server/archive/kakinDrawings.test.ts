@@ -167,7 +167,7 @@ describe('Neon’s presumed death', () => {
 // episode 138 / chapter 321, pinned at Mizaistom's chapter, and Priest Staff.
 const ELECTION_STAGES = [
   { id: 'mizaistom-nana', episode: 138, chapter: 326, change: 'Cross Game' },
-  { id: 'saiyu', episode: 138, chapter: 321, change: 'Priest Staff' },
+  { id: 'saiyu', episode: 139, chapter: 321, change: 'Priest Staff' },
 ]
 
 describe.each(ELECTION_STAGES)(

@@ -430,14 +430,16 @@ export const NEN_ABILITIES: FiledAbilities = {
       it: 'Chi usa l’abilità si trasforma in una motocicletta. Chi la guida la alimenta con la propria aura.',
     }),
     // Shown in the Election (#2097): Mizaistom's warning card and Saiyu's
-    // staff, which stop Kanzai at the meeting, episode 138 / chapter 321.
-    // Neither is named or called Nen there; the manga names both in Kakin,
+    // staff, which stop Kanzai at the meeting, chapter 321: episode 138 for
+    // the card, 139 for the staff, since the Episode 138 page does not show
+    // it and the wiki files its only screenshot under 139 (#2162). Neither
+    // is named or called Nen there; the manga names both in Kakin,
     // Cross Game at chapter 343 and the staff at chapter 349.
     ability(['cross-game', 'Cross Game'], [138, 321, 'magenta'], {
       en: 'The user holds up a card to warn a colleague who is about to lash out, as a referee would.',
       it: 'Chi usa l’abilità mostra un cartellino per ammonire un collega che sta per aggredire qualcuno, come farebbe un arbitro.',
     }),
-    ability(['priest-staff', 'Priest Staff'], [138, 321, 'magenta'], {
+    ability(['priest-staff', 'Priest Staff'], [139, 321, 'magenta'], {
       en: 'A long staff in the user’s hands stops a colleague who is about to attack.',
       it: 'Un lungo bastone nelle mani di chi usa l’abilità ferma un collega che sta per aggredire qualcuno.',
     }),
@@ -488,8 +490,8 @@ export const NEN_ABILITIES: FiledAbilities = {
     // Magical Worm and Without You are Guardian Spirit Beasts' abilities,
     // filed on the twin each beast belongs to.
     mangaAbility(['the-touch', 'The Touch'], [368, 'blue'], {
-      en: 'A bodyguard smothers a princess in her bedroom while her guards are outside the door.',
-      it: 'Una guardia del corpo soffoca una principessa nella sua camera, mentre le sue guardie sono fuori dalla porta.',
+      en: 'A bodyguard smothers the Twelfth Prince in her bedroom while her guards are outside the door.',
+      it: 'Una guardia del corpo soffoca il dodicesimo principe nella sua camera, mentre le sue guardie sono fuori dalla porta.',
     }),
     mangaAbility(['hanzo-skill-4', 'Hanzo Skill 4'], [372, 'blue'], {
       en: 'The user sends out a double of himself that floats and passes through walls while his body sleeps. Touching the body ends it.',

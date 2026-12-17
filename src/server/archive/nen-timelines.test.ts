@@ -55,8 +55,8 @@ const TIMELINES: Timeline[] = [
   // Kakin, chapters 340–370 (#2097).
   ['mizaistom-nana', 'nen', [[138, 326, 'unknown']]],
   ['mizaistom-nana', 'ability', [[138, 326, 'cross-game']]],
-  ['saiyu', 'nen', [[138, 321, 'unknown']]],
-  ['saiyu', 'ability', [[138, 321, 'priest-staff']]],
+  ['saiyu', 'nen', [[139, 321, 'unknown']]],
+  ['saiyu', 'ability', [[139, 321, 'priest-staff']]],
   ['marione', 'nen', [[148, 344, 'unknown', 'chapter']]],
   ['ging-freecss', 'nen', [[148, 346, 'unknown', 'chapter']]],
   ['golem', 'nen', [[148, 347, 'unknown', 'chapter']]],
