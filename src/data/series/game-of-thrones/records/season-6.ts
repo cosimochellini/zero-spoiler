@@ -298,10 +298,29 @@ export const season6: ThronesSaga = {
     // Myranda's body or burn it (Game of Thrones Wiki, Wolkan and "The Red
     // Woman"). The log holds no more: "Home" (52) is past his gate.
     'wolkan': {
-      role: {
-        it: 'Maestro al servizio di Casa Bolton',
-        en: 'Maester in House Bolton’s service',
-      },
+      // His service ends with the Boltons, beaten at Winterfell in "Battle of
+      // the Bastards" (59) (#1985). He has no scene after "Home" (52) in the
+      // season, so nothing is told of what he does next.
+      role: [
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Maestro al servizio di Casa Bolton',
+            en: 'Maester in House Bolton’s service',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Maestro al servizio di Casa Bolton fino alla sua sconfitta',
+            en: 'Maester in House Bolton’s service until its defeat',
+          },
+        },
+      ],
       log: {
         it: 'È il maestro dei Bolton a Grande Inverno. Dopo la morte di Myranda chiede a Ramsay Bolton se seppellirla o bruciarla, ma Ramsay ha altri piani per il corpo.',
         en: 'He is the Boltons’ maester at Winterfell. After Myranda’s death he asks Ramsay Bolton whether to bury her or burn her, but Ramsay has other plans for the body.',
@@ -315,6 +334,15 @@ export const season6: ThronesSaga = {
           chapter: 344,
           source: 'episode',
           value: { it: 'Casa Bolton', en: 'House Bolton' },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Un tempo di Casa Bolton',
+            en: 'Formerly of House Bolton',
+          },
         },
       ],
     },
