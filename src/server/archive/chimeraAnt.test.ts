@@ -1729,11 +1729,14 @@ describe('the first Chimera Ant redraw stages (#1326)', () => {
   })
 })
 
-// The Nen #2148 and #2152 take out of two first drawings, each stroke
-// found by its literal path: the two rabbits Morel's smoke forms, and the
-// four strokes of Knov's portal (edge, inner ring, hatching, symbols).
-// Chapter 202 (pages 2-10) shows both, and episode 86, each record's own,
-// adapts it; the manga opens Morel at 199 and Knov at 200.
+// The Nen #2148, #2152 and #2157 keep out of first drawings, each stroke
+// found by its literal path: the two rabbits Morel's smoke forms and the
+// four strokes of Knov's portal (edge, inner ring, hatching, symbols),
+// chapter 202, which episode 86, each record's own, adapts; Flutter's
+// dragonflies, chapter 237, in episode 100, his own. Each of these is
+// filed once per medium. Zazan's Queen Shot (96/224) and Pike's Love
+// Shower (chapter 227, his record the manga's) are one stage each. Each
+// mark leaves again with the death that redraws the record.
 const RABBIT =
   'M-9 0 Q-13 -10 -4 -13 Q2 -18 6 -14 Q9 -10 4 -8 Q3 -3 6 0 Z M1 -16 L-2 -27 Q0 -29 3 -17 M3 -16 L6 -26 Q8 -26 6 -15'
 const PORTAL = [
@@ -1742,33 +1745,74 @@ const PORTAL = [
   'M100 170 l6 -4 M110 172 l8 -6 M122 172 l8 -6 M132 170 l4 -3',
   'M78 166 l3 -3 l3 3 M88 178 h5 M104 182 l2 -4 l2 4 M126 182 v-4 h4 M142 178 l4 -2 M152 168 v-4 M146 158 l-4 -1 M122 157 h4 M100 158 l3 -2 M84 160 h-3',
 ]
+const DRAGONFLIES =
+  'M14 30 l14 -7 M19 27.5 q-4 -6 -8 -3 M19 27.5 q2 -7 6 -6 M98 24 l14 -7 M103 21.5 q-4 -6 -8 -3 M103 21.5 q2 -7 6 -6 M120 36 l14 -7 M125 33.5 q-4 -6 -8 -3 M125 33.5 q2 -7 6 -6'
+const QUEEN_SHOT =
+  'M150 64 l8 -5 M152 82 h9 M148 100 l8 5 M130 108 l3 8 M98 122 l-3 7'
+const LOVE_SHOWER = [
+  'M80 88 C56 100 34 130 26 170 M80 88 C104 100 126 130 134 170',
+  'M80 88 C72 120 68 146 66 172 M80 88 V174 M80 88 C88 120 92 146 94 172',
+  'M52 112 Q80 122 108 112 M36 142 Q80 156 124 142',
+]
+const ch = (count: number): Bookmark => at('chapter', count)
+const ep = (count: number): Bookmark => at('episode', count)
 const NEN_SHOWN = [
-  { id: 'morel-mackernasey', paths: [RABBIT, RABBIT], before: [199, 200, 201] },
-  { id: 'knov', paths: PORTAL, before: [200, 201] },
+  {
+    id: 'morel-mackernasey',
+    paths: [RABBIT, RABBIT],
+    before: [ch(199), ch(200), ch(201)],
+    shown: [ch(202), ep(86)],
+    after: [],
+    stages: ['86/202 episode', '86/202 chapter'],
+  },
+  {
+    id: 'knov',
+    paths: PORTAL,
+    before: [ch(200), ch(201)],
+    shown: [ch(202), ep(86)],
+    after: [],
+    stages: ['86/202 episode', '86/202 chapter'],
+  },
+  {
+    id: 'flutter',
+    paths: [DRAGONFLIES],
+    before: [ch(235), ch(236)],
+    shown: [ch(237), ep(100)],
+    after: [ch(262), ep(110)],
+    stages: ['100/237 episode', '100/237 chapter', '110/262'],
+  },
+  {
+    id: 'zazan',
+    paths: [QUEEN_SHOT],
+    before: [ch(189), ch(223), ep(84), ep(95)],
+    shown: [ch(224), ep(96)],
+    after: [ch(229), ep(97)],
+    stages: ['96/224', '97/229'],
+  },
+  {
+    id: 'pike',
+    paths: LOVE_SHOWER,
+    before: [ch(190), ch(226)],
+    shown: [ch(227)],
+    after: [ch(228)],
+    stages: ['97/227 chapter', '97/228 chapter'],
+  },
 ] as const
 
-describe('Nen shown in chapter 202, not before (#2148, #2152)', () => {
-  it.each(NEN_SHOWN)(
-    'files $id’s stages at 86/202 in each medium',
-    ({ id }) => {
-      expect(
-        REDRAWINGS[id]?.map(({ chapter, episode, source }) => ({
-          chapter,
-          episode,
-          source,
-        })),
-      ).toStrictEqual([
-        { episode: 86, chapter: 202, source: 'episode' },
-        { episode: 86, chapter: 202, source: 'chapter' },
-      ])
-    },
-  )
+describe('Nen drawn from the pair that shows it (#2148, #2152, #2157)', () => {
+  it.each(NEN_SHOWN)('files $id’s stages', ({ id, stages }) => {
+    expect(
+      REDRAWINGS[id]?.map(({ chapter, episode, source }) =>
+        [[episode, chapter].join('/'), source].filter(Boolean).join(' '),
+      ),
+    ).toStrictEqual(stages)
+  })
 
   it.each(NEN_SHOWN)(
-    'draws $id’s Nen from episode 86 and chapter 202 only',
-    ({ id, paths, before }) => {
+    'draws $id’s Nen from its stage only',
+    ({ id, paths, before, shown, after }) => {
       const all = new Set<string>(paths)
-      const shown = [...paths].toSorted((a, b) => a.localeCompare(b))
+      const drawn = [...paths].toSorted((a, b) => a.localeCompare(b))
 
       for (const locale of LOCALES) {
         const marks = (bookmark: Bookmark): string[] | undefined =>
@@ -1777,11 +1821,60 @@ describe('Nen shown in chapter 202, not before (#2148, #2152)', () => {
             .filter((d) => all.has(d))
             .toSorted((a, b) => a.localeCompare(b))
 
-        for (const chapter of before) {
-          expect(marks(at('chapter', chapter))).toStrictEqual([])
+        for (const bookmark of before) {
+          expect(marks(bookmark)).toStrictEqual([])
         }
-        expect(marks(at('chapter', 202))).toStrictEqual(shown)
-        expect(marks(at('episode', 86))).toStrictEqual(shown)
+        for (const bookmark of after) {
+          expect(marks(bookmark)).toStrictEqual([])
+        }
+        for (const bookmark of shown) {
+          expect(marks(bookmark)).toStrictEqual(drawn)
+        }
+      }
+    },
+  )
+})
+
+// Flutter's texts name his dragonflies only once chapter 237 shows them
+// (#2157): his page at chapters 235–236 (the record opens at episode 100,
+// which adapts 237 too) has no word for them, and the Hagya card that
+// tells of them opens at chapter 237 in the manga and episode 106 in the
+// anime, which meets Hagya only there.
+const DRAGONFLY_WORD = /dragonfl|libellul/iu
+
+describe('Flutter’s dragonflies in his texts (#2157)', () => {
+  it.each(LOCALES)(
+    'keeps them off his page and cards before chapter 237 in %s',
+    (locale) => {
+      for (const bookmark of [ch(235), ch(236)]) {
+        const reader = readerFor(archive, bookmark, locale)
+        const page = characterPage('flutter', reader)
+        const cards = archive.latestOf(
+          reader,
+          recordIn(archive, 'flutter'),
+          'relationships',
+        )
+
+        expect(page).toBeDefined()
+        expect(JSON.stringify(page)).not.toMatch(DRAGONFLY_WORD)
+        expect(JSON.stringify(cards ?? [])).not.toMatch(DRAGONFLY_WORD)
+      }
+    },
+  )
+
+  it.each(LOCALES)(
+    'names them on his Hagya card from its gate in %s',
+    (locale) => {
+      for (const bookmark of [ch(237), ep(106)]) {
+        const card = archive
+          .latestOf(
+            readerFor(archive, bookmark, locale),
+            recordIn(archive, 'flutter'),
+            'relationships',
+          )
+          ?.find(({ character }) => character === 'hagya')
+
+        expect(card?.summary[locale]).toMatch(DRAGONFLY_WORD)
       }
     },
   )
@@ -2181,7 +2274,7 @@ describe('Chimera Ant dated facts', () => {
     { id: 'meruem', episode: 103, chapter: 257 },
     { id: 'meruem', episode: 108, chapter: 258 },
     { id: 'neferpitou', episode: 109, chapter: 259 },
-    { id: 'flutter', episode: 100, chapter: 235, source: 'chapter' },
+    { id: 'flutter', episode: 100, chapter: 237, source: 'chapter' },
     { id: 'flutter', episode: 101, chapter: 238 },
     { id: 'flutter', episode: 106, chapter: 252, source: 'episode' },
     { id: 'ikalgo', episode: 101, chapter: 241 },

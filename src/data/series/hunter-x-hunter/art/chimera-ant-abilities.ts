@@ -290,15 +290,10 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
     shadow(80, 176, 44),
   ],
   // Zazan's stinger close up, the bulb and barb in tint as on her own
-  // drawing, a drop at the barb's point and open lines round it: Queen
-  // Shot, which turns a captured human into her servant, episode 96 /
-  // chapter 224.
+  // drawing, and open lines round it: Queen Shot, which turns a captured
+  // human into her servant, episode 96 / chapter 224.
   'queen-shot': [
     ...moved(ZAZAN_TAIL, 'translate(84 96) scale(1.3) translate(-100 -76)'),
-    {
-      d: 'M64 152 C60 158 60 164 65 164 C70 164 70 158 64 152 Z',
-      role: 'soft',
-    },
     {
       d: 'M146 70 l10 -4 M148 92 h10 M144 114 l9 5 M100 54 l-4 -9 M118 50 l2 -10',
       role: 'ambient',
