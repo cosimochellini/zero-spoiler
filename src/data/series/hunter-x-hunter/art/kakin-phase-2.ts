@@ -256,6 +256,29 @@ const SAYIRD_BEAST: Stroke[] = [
   { d: 'M134 126 C144 128 150 120 146 112', role: 'soft' },
 ]
 
+/** The sheet and pen Longhi makes of aura, chapter 401. */
+export const MOONLIGHT_ACT: Stroke[] = [
+  { d: 'M26 30 L108 16 L124 88 L42 102 Z' },
+  { d: 'M42 102 L44 108 L126 94 L124 88', role: 'soft' },
+  { d: 'M56 84 L112 74', role: 'soft' },
+  { d: 'M120 30 L146 92 L142 98 L138 88 L114 34 Z M138 88 L142 98' },
+  {
+    d: 'M16 24 q-6 8 0 16 M134 14 q8 4 8 14 M150 62 q6 8 2 16 M30 112 q8 6 16 4',
+    role: 'ambient',
+  },
+]
+
+/** The tree on Furykov’s laptop, chapter 415. */
+export const COMBO_MASTER: Stroke[] = [
+  { d: 'M34 20 L126 20 L122 92 L38 92 Z' },
+  { d: 'M30 96 H130 L126 102 H34 Z', role: 'soft' },
+  {
+    d: 'M80 82 V62 M80 70 l-8 -6 M80 66 l8 -6 M80 82 l-8 6 M80 82 l8 6 M80 64 C64 64 56 54 60 46 C58 36 70 30 80 32 C90 30 102 36 100 46 C104 54 96 64 80 64',
+    role: 'accent',
+  },
+  { d: 'M110 30 l8 -6 M112 50 l8 -6 M112 70 l8 -6', role: 'ambient' },
+]
+
 export const KAKIN_PHASE_2_DRAWINGS = {
   // The Black Whale 1 in 3/4 from the bow, on the water: the hull, the
   // five tiers its habitable areas are split into stepped up the ship with
@@ -668,17 +691,7 @@ export const kakinPhase2Redrawn: Redrawings = {
       episode: 148,
       chapter: 401,
       source: 'chapter',
-      value: [
-        ...moved(LONGHI, BESIDE_THE_BEAST),
-        { d: 'M26 30 L108 16 L124 88 L42 102 Z' },
-        { d: 'M42 102 L44 108 L126 94 L124 88', role: 'soft' },
-        { d: 'M56 84 L112 74', role: 'soft' },
-        { d: 'M120 30 L146 92 L142 98 L138 88 L114 34 Z M138 88 L142 98' },
-        {
-          d: 'M16 24 q-6 8 0 16 M134 14 q8 4 8 14 M150 62 q6 8 2 16 M30 112 q8 6 16 4',
-          role: 'ambient',
-        },
-      ],
+      value: [...moved(LONGHI, BESIDE_THE_BEAST), ...MOONLIGHT_ACT],
     },
   ],
   furykov: [
@@ -690,16 +703,7 @@ export const kakinPhase2Redrawn: Redrawings = {
       episode: 148,
       chapter: 415,
       source: 'chapter',
-      value: [
-        ...moved(softened(FURYKOV), BESIDE_THE_BEAST),
-        { d: 'M34 20 L126 20 L122 92 L38 92 Z' },
-        { d: 'M30 96 H130 L126 102 H34 Z', role: 'soft' },
-        {
-          d: 'M80 82 V62 M80 70 l-8 -6 M80 66 l8 -6 M80 82 l-8 6 M80 82 l8 6 M80 64 C64 64 56 54 60 46 C58 36 70 30 80 32 C90 30 102 36 100 46 C104 54 96 64 80 64',
-          role: 'accent',
-        },
-        { d: 'M110 30 l8 -6 M112 50 l8 -6 M112 70 l8 -6', role: 'ambient' },
-      ],
+      value: [...moved(softened(FURYKOV), BESIDE_THE_BEAST), ...COMBO_MASTER],
     },
   ],
   vincent: [

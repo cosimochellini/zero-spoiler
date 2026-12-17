@@ -134,6 +134,19 @@ const ABILITIES: (Pin & { id: string })[] = [
     source: 'chapter',
   },
   { id: 'without-you', episode: 148, chapter: 383, source: 'chapter' },
+  { id: 'laplace-devil', episode: 148, chapter: 385, source: 'chapter' },
+  { id: 'erigeron', episode: 148, chapter: 388, source: 'chapter' },
+  { id: 'bloody-mary', episode: 148, chapter: 390, source: 'chapter' },
+  { id: 'body-and-soul', episode: 148, chapter: 390, source: 'chapter' },
+  { id: 'biohazard', episode: 148, chapter: 390, source: 'chapter' },
+  { id: 'fistful-of-weapons', episode: 148, chapter: 391, source: 'chapter' },
+  { id: 'la-vie-en-rose', episode: 148, chapter: 392, source: 'chapter' },
+  { id: 'sweet-home', episode: 148, chapter: 399, source: 'chapter' },
+  { id: 'lsdf', episode: 148, chapter: 399, source: 'chapter' },
+  { id: 'moonlight-act', episode: 148, chapter: 401, source: 'chapter' },
+  { id: 'metamorphosen', episode: 148, chapter: 405, source: 'chapter' },
+  { id: 'love-dial-6700', episode: 148, chapter: 406, source: 'chapter' },
+  { id: 'combo-master', episode: 148, chapter: 415, source: 'chapter' },
 ]
 
 const boundaries = gateCases(ABILITIES, ARCHIVE.series).map((row) => ({
@@ -152,6 +165,18 @@ describe('the filed Hunter x Hunter Nen abilities', () => {
         .toSorted((a, b) => a.localeCompare(b)),
     )
   })
+
+  it.each(ABILITIES)(
+    'pins both dates for $id',
+    ({ id, episode, chapter, source }) => {
+      const ability = recordIn(ARCHIVE, id)
+      expect([
+        ability.revealedAtEpisode,
+        ability.revealedAtChapter,
+        ability.source,
+      ]).toStrictEqual([episode, chapter, source])
+    },
+  )
 
   it.each(boundaries)(
     'opens $ability.id at its $unit gate ($locale)',

@@ -184,6 +184,20 @@ describe.each(ELECTION_STAGES)(
   },
 )
 
+describe('Kakin redrawings', () => {
+  it.each(STAGES.filter(({ change }) => change !== 'first'))(
+    'pins $id’s $change stage at the anime ceiling',
+    ({ id, chapter }) => {
+      const steps = archive.timelines.find(
+        (row) => row.owner.id === id && row.field === 'redrawing',
+      )?.timeline
+      expect(steps).toContainEqual(
+        expect.objectContaining({ episode: 148, chapter, source: 'chapter' }),
+      )
+    },
+  )
+})
+
 describe.each(STAGES)('$id’s $change drawing', ({ id, chapter }) => {
   it.each(LOCALES)('changes at its chapter, never before, in %s', (locale) => {
     expect(drawingAt(id, inChapter(chapter), locale)).toBeDefined()

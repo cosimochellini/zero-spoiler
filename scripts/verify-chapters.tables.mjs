@@ -279,6 +279,19 @@ export const ABILITY_SCENES = {
   'culdcept': [148, 382],
   'grimmel-the-dissonance': [148, 382],
   'without-you': [148, 383],
+  'laplace-devil': [148, 385],
+  'erigeron': [148, 388],
+  'bloody-mary': [148, 390],
+  'body-and-soul': [148, 390],
+  'biohazard': [148, 390],
+  'fistful-of-weapons': [148, 391],
+  'la-vie-en-rose': [148, 392],
+  'sweet-home': [148, 399],
+  'lsdf': [148, 399],
+  'moonlight-act': [148, 401],
+  'metamorphosen': [148, 405],
+  'love-dial-6700': [148, 406],
+  'combo-master': [148, 415],
 }
 
 /**

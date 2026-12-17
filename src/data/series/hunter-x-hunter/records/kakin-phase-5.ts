@@ -223,6 +223,7 @@ const FILINGS: Filing[] = [
   {
     // Named at 363, when Benjamin sends for him (#1142).
     id: 'balsamilco',
+    later: { nen: [{ ...at(417), value: 'unknown' }] },
     chapter: 363,
     met: 403,
     name: { it: 'Balsamilco', en: 'Balsamilco' },
@@ -322,7 +323,10 @@ const FILINGS: Filing[] = [
       // Culdcept, his card of aura against Halkenburg's arrow, chapter 382
       // (#2162). He is told a Manipulator only at 388.
       ability: [{ ...at(382), value: ['culdcept'] }],
-      nen: [{ ...at(382), value: 'unknown' }],
+      nen: [
+        { ...at(382), value: 'unknown' },
+        { ...at(388), value: 'manipulator' },
+      ],
       status: [
         { ...at(382), value: 'alive' },
         { ...at(386), value: 'deceased' },
@@ -377,6 +381,10 @@ const FILINGS: Filing[] = [
   {
     // Named at 378, as the Xi-Yu underboss (#1143).
     id: 'hinrigh',
+    later: {
+      ability: [{ ...at(390), value: ['biohazard'] }],
+      nen: [{ ...at(390), value: 'conjurer' }],
+    },
     chapter: 378,
     name: { it: 'Hinrigh', en: 'Hinrigh' },
     summary: {
@@ -423,7 +431,10 @@ const FILINGS: Filing[] = [
     // is told a Specialist only at 408.
     later: {
       ability: [{ ...at(378), value: ['contagion'] }],
-      nen: [{ ...at(378), value: 'unknown' }],
+      nen: [
+        { ...at(378), value: 'unknown' },
+        { ...at(408), value: 'specialist' },
+      ],
     },
   },
   {
@@ -519,7 +530,13 @@ const FILINGS: Filing[] = [
     ],
     // His Ken stops Vincent's bullets, chapter 364. He is told an Enhancer
     // only at chapter 388 (#2097).
-    later: { nen: [{ ...at(364), value: 'unknown' }] },
+    later: {
+      ability: [{ ...at(388), value: ['erigeron'] }],
+      nen: [
+        { ...at(364), value: 'unknown' },
+        { ...at(388), value: 'enhancer' },
+      ],
+    },
   },
   {
     id: 'shimanu',
@@ -570,6 +587,7 @@ const FILINGS: Filing[] = [
   },
   {
     id: 'saquelle',
+    later: { nen: [{ ...at(415), value: 'unknown' }] },
     chapter: 413,
     name: { it: 'Saquelle', en: 'Saquelle' },
     summary: {
@@ -614,6 +632,7 @@ const FILINGS: Filing[] = [
   {
     // Named at 374, in his caption as he hands over the coin (#1143).
     id: 'coventoba',
+    later: { nen: [{ ...at(417), value: 'unknown' }] },
     chapter: 374,
     met: 417,
     name: { it: 'Coventoba', en: 'Coventoba' },

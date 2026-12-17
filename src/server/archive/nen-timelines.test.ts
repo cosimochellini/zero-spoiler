@@ -11,6 +11,49 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // Fixed scene pins for the reviewed dossiers. Each ability value lists the
 // links the character has by then.
 const TIMELINES: Timeline[] = [
+  // Kakin, chapters 384–420 (#2173).
+  [
+    'tserriednich-hui-guo-rou',
+    'ability',
+    [[148, 385, 'laplace-devil', 'chapter']],
+  ],
+  ['longhi', 'ability', [[148, 401, 'moonlight-act', 'chapter']]],
+  ['longhi', 'nen', [[148, 400, 'unknown', 'chapter']]],
+  ['furykov', 'ability', [[148, 415, 'combo-master', 'chapter']]],
+  ['theta', 'nen', [[148, 385, 'unknown', 'chapter']]],
+  ['salkov', 'nen', [[148, 386, 'unknown', 'chapter']]],
+  ['zakuro-custard', 'ability', [[148, 390, 'bloody-mary', 'chapter']]],
+  ['zakuro-custard', 'nen', [[148, 390, 'manipulator', 'chapter']]],
+  ['lynch-fullbokko', 'ability', [[148, 390, 'body-and-soul', 'chapter']]],
+  ['lynch-fullbokko', 'nen', [[148, 390, 'emitter', 'chapter']]],
+  ['padaille', 'ability', [[148, 391, 'fistful-of-weapons', 'chapter']]],
+  ['padaille', 'nen', [[148, 391, 'conjurer', 'chapter']]],
+  ['misha-hao', 'ability', [[148, 392, 'la-vie-en-rose', 'chapter']]],
+  ['misha-hao', 'nen', [[148, 392, 'unknown', 'chapter']]],
+  ['terebellum', 'ability', [[148, 399, 'sweet-home', 'chapter']]],
+  ['terebellum', 'nen', [[148, 399, 'emitter', 'chapter']]],
+  ['yokotani', 'ability', [[148, 399, 'lsdf', 'chapter']]],
+  ['yokotani', 'nen', [[148, 399, 'conjurer', 'chapter']]],
+  ['hinrigh', 'ability', [[148, 390, 'biohazard', 'chapter']]],
+  ['hinrigh', 'nen', [[148, 390, 'conjurer', 'chapter']]],
+  ['bill', 'ability', [[148, 388, 'erigeron', 'chapter']]],
+  ['balsamilco', 'nen', [[148, 417, 'unknown', 'chapter']]],
+  ['coventoba', 'nen', [[148, 417, 'unknown', 'chapter']]],
+  ['beyond-netero', 'nen', [[148, 401, 'unknown', 'chapter']]],
+  ['ladiolus', 'nen', [[148, 386, 'unknown', 'chapter']]],
+  ['ladiolus', 'ability', [[148, 388, 'erigeron', 'chapter']]],
+  ['maor', 'nen', [[148, 388, 'unknown', 'chapter']]],
+  ['maor', 'ability', [[148, 388, 'erigeron', 'chapter']]],
+  ['satobi', 'nen', [[148, 388, 'unknown', 'chapter']]],
+  ['satobi', 'ability', [[148, 388, 'erigeron', 'chapter']]],
+  ['yuri', 'nen', [[148, 388, 'unknown', 'chapter']]],
+  ['yuri', 'ability', [[148, 388, 'erigeron', 'chapter']]],
+  ['renko', 'nen', [[148, 397, 'unknown', 'chapter']]],
+  ['voconte', 'nen', [[148, 393, 'emitter', 'chapter']]],
+  ['tevelares', 'nen', [[148, 405, 'enhancer', 'chapter']]],
+  ['quorolle', 'nen', [[148, 405, 'emitter', 'chapter']]],
+  ['daemon', 'nen', [[148, 405, 'unknown', 'chapter']]],
+  ['saquelle', 'nen', [[148, 415, 'unknown', 'chapter']]],
   // Kakin, chapters 371–383 (#2162).
   ['babimyna', 'nen', [[148, 371, 'unknown', 'chapter']]],
   ['hanzo', 'nen', [[148, 372, 'unknown', 'chapter']]],
@@ -35,14 +78,35 @@ const TIMELINES: Timeline[] = [
       [148, 376, 'specialist', 'chapter'],
     ],
   ],
-  ['morena', 'nen', [[148, 378, 'unknown', 'chapter']]],
+  [
+    'morena',
+    'nen',
+    [
+      [148, 378, 'unknown', 'chapter'],
+      [148, 408, 'specialist', 'chapter'],
+    ],
+  ],
   ['morena', 'ability', [[148, 378, 'contagion', 'chapter']]],
-  ['luini', 'nen', [[148, 378, 'unknown', 'chapter']]],
+  [
+    'luini',
+    'nen',
+    [
+      [148, 378, 'unknown', 'chapter'],
+      [148, 393, 'emitter', 'chapter'],
+    ],
+  ],
   ['rihan', 'nen', [[148, 381, 'unknown', 'chapter']]],
   ['rihan', 'ability', [[148, 381, 'predator', 'chapter']]],
   ['yushohi', 'nen', [[148, 381, 'unknown', 'chapter']]],
   ['yushohi', 'ability', [[148, 381, 'stand-by-me', 'chapter']]],
-  ['shikaku', 'nen', [[148, 382, 'unknown', 'chapter']]],
+  [
+    'shikaku',
+    'nen',
+    [
+      [148, 382, 'unknown', 'chapter'],
+      [148, 388, 'manipulator', 'chapter'],
+    ],
+  ],
   ['shikaku', 'ability', [[148, 382, 'culdcept', 'chapter']]],
   ['halkenburg-hui-guo-rou', 'nen', [[148, 382, 'unknown', 'chapter']]],
   [
@@ -63,12 +127,26 @@ const TIMELINES: Timeline[] = [
   ['sayird', 'nen', [[148, 361, 'emitter', 'chapter']]],
   ['sayird', 'ability', [[148, 361, 'little-eye', 'chapter']]],
   ['vincent', 'nen', [[148, 364, 'unknown', 'chapter']]],
-  ['bill', 'nen', [[148, 364, 'unknown', 'chapter']]],
+  [
+    'bill',
+    'nen',
+    [
+      [148, 364, 'unknown', 'chapter'],
+      [148, 388, 'enhancer', 'chapter'],
+    ],
+  ],
   ['musse', 'nen', [[148, 366, 'unknown', 'chapter']]],
   ['musse', 'ability', [[148, 366, 'secret-window', 'chapter']]],
   ['oito-hui-guo-rou', 'ability', [[148, 367, 'little-eye', 'chapter']]],
   ['oito-hui-guo-rou', 'nen', [[148, 369, 'unknown', 'chapter']]],
-  ['furykov', 'nen', [[148, 370, 'unknown', 'chapter']]],
+  [
+    'furykov',
+    'nen',
+    [
+      [148, 370, 'unknown', 'chapter'],
+      [148, 413, 'specialist', 'chapter'],
+    ],
+  ],
   // Election (#2096).
   ['illumi', 'nen', [[142, 328, 'unknown']]],
   ['illumi', 'ability', [[142, 328, 'needle-people']]],
@@ -179,6 +257,12 @@ const TIMELINES: Timeline[] = [
       // Episode 96 shows both pieces; chapter 225 the first alone.
       [96, 225, 'battle-cantabile-prologue', 'chapter'],
       [96, 227, 'battle-cantabile-prologue battle-cantabile-jupiter'],
+      [
+        148,
+        405,
+        'battle-cantabile-prologue battle-cantabile-jupiter metamorphosen',
+        'chapter',
+      ],
     ],
   ],
   ['phinks', 'nen', [[96, 225, 'unknown']]],
@@ -514,6 +598,12 @@ const TIMELINES: Timeline[] = [
         'skill-hunter indoor-fish fun-fun-cloth lovely-ghostwriter black-voice the-sun-and-moon double-face gallery-fake order-stamp convert-hands',
         'chapter',
       ],
+      [
+        148,
+        406,
+        'skill-hunter indoor-fish fun-fun-cloth lovely-ghostwriter black-voice the-sun-and-moon double-face gallery-fake order-stamp convert-hands love-dial-6700',
+        'chapter',
+      ],
     ],
   ],
   [
@@ -539,6 +629,15 @@ function ownerOf(
 }
 
 describe.each(TIMELINES)('%s’s %s timeline', (id, field, pins) => {
+  it('pins both dates of each step', () => {
+    const steps = ARCHIVE.timelines.find(
+      (row) => row.owner.id === id && row.field === field,
+    )?.timeline
+    expect(
+      steps?.map(({ episode, chapter }) => [episode, chapter]),
+    ).toStrictEqual(pins.map(([episode, chapter]) => [episode, chapter]))
+  })
+
   const cases = UNITS.flatMap((unit) =>
     pins
       .filter((pin) => pin[3] === undefined || pin[3] === unit)

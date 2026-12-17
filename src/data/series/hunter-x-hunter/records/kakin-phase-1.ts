@@ -671,6 +671,7 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       }),
     ),
     'tserriednich-hui-guo-rou': {
+      ability: [{ ...at(385), value: ['laplace-devil'] }],
       role: { it: 'Quarto principe di Cakin', en: 'Fourth Prince of Kakin' },
       log: {
         it: 'Mizaistom mostra la sua immagine a Kurapika. Ha trovato il proprietario degli occhi durante i controlli sui passeggeri della spedizione.',
@@ -835,6 +836,7 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'beyond-netero': {
+      nen: [{ ...at(401), value: 'unknown' }],
       role: { it: 'Capo della spedizione', en: 'Expedition leader' },
       log: {
         it: 'Nel video annuncia che accoglierà chiunque voglia partecipare al viaggio. I membri dello Zodiaco non sapevano che Netero avesse un figlio.',
