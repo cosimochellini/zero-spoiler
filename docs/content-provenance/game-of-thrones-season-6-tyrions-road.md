@@ -100,14 +100,33 @@ these steps a book reader's cards kept both as Yezzan's slaves to the end.
 Checked, not stepped:
 
 - Their earlier book-side pins (277 to 319) and Volantis's and Valyria's are
-  #1989's (`game-of-thrones-stage-6-waiting.md`, section 7). None is written
-  here.
+  #1989's (below).
 - Their show side in season 6, with Varys's, is the Meereen group's (#1955). The
   show's other figures of the season-5 road, Malko and Clea, never return, and
   Kinvara (55) is pending in #1955's inventory.
 - Illyrio Mopatis (`season-1.ts`): he hosts Tyrion at 273 and 277 and hands him
   to Haldon and Duck at 280; no field changes.
 - Varys's books step at the epilogue (344) was written before, by #1983.
+
+## The waiting pins (#1989)
+
+Section 7 of `game-of-thrones-stage-6-waiting.md`, as episode / site chapter. A
+book step's episode only orders it.
+
+| Record             | Step                                                        | Pin      |
+| ------------------ | ----------------------------------------------------------- | -------- |
+| `tyrion-lannister` | role "A stranger's captive, seized in Selhorys", books      | 54 / 294 |
+| `volantis`         | visit: Quentyn looks for a ship (The Merchant's Man), books | 42 / 278 |
+| `volantis`         | visit: Jorah brings Tyrion (Tyrion VII), books              | 55 / 299 |
+| `volantis`         | the show's visit, ordered at 294 instead of 299             | 43 / 294 |
+
+- **Volantis's order.** A place's visits run in order in both units, each at
+  numbers of its own. The books' first visit therefore takes 42, not a season-6
+  episode, and the show's moves to Tyrion VI (294): "High Sparrow" lists Tyrion
+  VI and VII (299), and 299 is now the books' own visit.
+- **Valyria** takes no books' visit: in Tyrion VIII (305) the ship only passes
+  in sight of the coast.
+- Every other pin of the section stands.
 
 ## Pending
 
