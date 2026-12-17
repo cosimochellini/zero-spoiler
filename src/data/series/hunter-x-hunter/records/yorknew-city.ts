@@ -609,6 +609,7 @@ export const yorknewCity: HunterSaga = {
   ],
   dossiers: {
     'noko': {
+      chronicle: yorknewCityChronicles.noko,
       relationships: yorknewCityRelationships.noko,
       role: { it: 'Bambina dell’Isola Balena', en: 'Girl on Whale Island' },
       log: {

@@ -3278,4 +3278,187 @@ export const kakinChronicles = {
       },
     ),
   ],
+  // #1144's names (chapters 386–393), written by #2080.
+  'salkov': [
+    told(
+      386,
+      { it: 'Nessuna traccia di sangue', en: 'No trace of blood' },
+      {
+        it: 'Salkov è una delle guardie del corpo di [[tserriednich-hui-guo-rou|Tserriednich]]: lui e [[theta|Teta]] sono gli unici a conoscere il Nen. Dopo il tentativo fallito di lei contro il principe, la veglia e le dice che prenderà il suo posto. Con il luminol esamina il punto in cui lei ha visto il corpo del principe, e non trova sangue. Poi prende in mano l’addestramento Nen di Tserriednich: il principe sta già lavorando sui quattro principi fondamentali e sull’entrare più in fretta in Zetsu, e dice che i due si batteranno quando scenderà sotto il secondo. Salkov è preoccupato da quanto in fretta impara.',
+        en: 'Salkov is one of [[tserriednich-hui-guo-rou|Tserriednich]]’s bodyguards: he and [[theta|Theta]] are the only ones who know Nen. After her failed attempt on the prince, he watches over her and tells her he will take over. He tests with luminol the spot where she saw the prince’s body, and finds no blood. Then he takes over Tserriednich’s Nen training: the prince is already working on the four major principles and on entering Zetsu faster, and says that the two of them will spar once he gets under one second. Salkov is worried by how fast he learns.',
+      },
+    ),
+    told(
+      404,
+      {
+        it: 'Sotto i tre secondi e mezzo',
+        en: 'Under three and a half seconds',
+      },
+      {
+        it: 'L’undicesimo giorno [[tserriednich-hui-guo-rou|Tserriednich]] si allena correndo sul tapis roulant e giocando al telefono, e Salkov lo cronometra: entra in Zetsu in 9,67 secondi. Salkov, che usa lo Zetsu dalla nascita, pensa che il principe impari in un giorno ciò che a lui richiede sei mesi. Se quello che gli ha detto [[theta|Teta]] è vero, ragiona, Tserriednich deve attivare un’abilità mentre è in Zetsu; altrimenti è stata la bestia del principe a manipolarla. Vedendolo mantenere uno Zetsu perfetto mentre corre, gioca e parla, per poco non lascia trasparire la sua invidia. Più tardi il cronometro segna meno di tre secondi e mezzo, dopo appena tre giorni. Il principe giura di scendere sotto il secondo anche a costo di metterci due settimane, e Salkov teme ciò che gli farà quando si batteranno.',
+        en: 'On the eleventh day [[tserriednich-hui-guo-rou|Tserriednich]] trains while jogging on a treadmill and playing on his phone, and Salkov times him: he enters Zetsu in 9.67 seconds. Salkov, who has used Zetsu since birth, thinks that the prince learns in a day what takes him six months. If what [[theta|Theta]] told him is true, he reasons, Tserriednich must activate an ability while in Zetsu; otherwise the prince’s beast manipulated her. Watching him keep a flawless Zetsu while he runs, plays and talks, he almost lets his jealousy show. Later the timer reads under three and a half seconds, after only three days. The prince vows to get under one second even if it takes two weeks, and Salkov fears what he will do to him when they spar.',
+      },
+    ),
+    told(
+      417,
+      { it: 'In ginocchio nella stanza 1004', en: 'Kneeling in Room 1004' },
+      {
+        it: 'Alla dichiarazione della legge marziale speciale, [[tserriednich-hui-guo-rou|Tserriednich]] continua ad allenarsi nello Zetsu senza reagire. Mentre gli uomini di Benjamin si avvicinano, Salkov ricorda come il principe si sia fatto dare la sua pistola e gli abbia spiegato che avrebbe finto di morire: doveva nascondere il corpo a tutti, riferire esattamente ciò che vedeva e tacere sull’abilità del principe. Intuisce che è lo Zetsu ad attivarla e decide di scoprirla per [[theta|Teta]]. [[benjamin-hui-guo-rou|Benjamin]] sfonda la porta, lo trova in ginocchio, spara a Tserriednich e gli schiaccia la testa. Salkov si chiede se il corpo, e perfino Benjamin, siano veri. Benjamin gli ordina di riferire esattamente ciò che ha visto, come voleva il principe. Salkov decide di controllare se la ferita sul viso di Teta, visibile solo a chi usa il Nen, c’è ancora.',
+        en: 'When special martial law is declared, [[tserriednich-hui-guo-rou|Tserriednich]] keeps training in Zetsu without reacting. As Benjamin’s men close in, Salkov recalls how the prince took his gun and told him that he would fake his death: Salkov was to secure the body without letting anyone see it, report exactly what he saw and keep the prince’s ability secret. Salkov guesses that Zetsu triggers it, and resolves to uncover it for [[theta|Theta]]’s sake. [[benjamin-hui-guo-rou|Benjamin]] kicks in the door, finds him kneeling, shoots Tserriednich and crushes his head. Salkov wonders whether the body is fake, and even whether Benjamin is real. Benjamin orders him to report exactly what he saw, as the prince had said. Salkov decides to check whether the wound on Theta’s face, which only Nen users can see, is still there.',
+      },
+    ),
+    told(
+      418,
+      { it: 'Il testamento', en: 'The last will' },
+      {
+        it: 'Con un’altra guardia, Salkov chiude in un sacco il cadavere del principe, e si chiede se possa essere un’illusione, visti il peso e l’odore di sangue. Poi legge il testamento di [[tserriednich-hui-guo-rou|Tserriednich]]: niente funerale, niente commiati e nessuna visita alla salma, che il principe ha vietato nel caso fosse [[benjamin-hui-guo-rou|Benjamin]] a ucciderlo. Appena finisce, un altro degli uomini del principe gli dà la colpa della morte, e Salkov risponde che non si poteva fare nulla, finché un soldato minaccia di arrestarli tutti. Un caporale annuncia che la salma resterà nella stanza 1004 fino alle sei del mattino seguente, e che sarà solo Salkov a trasportare la bara. Salkov dice a [[theta|Teta]] di non aprire la bara e di non disobbedire per la seconda volta alle ultime volontà del principe.',
+        en: 'With another guard, Salkov loads the prince’s corpse into a body bag, and wonders whether it can be an illusion, given its weight and the smell of blood. Then he reads out [[tserriednich-hui-guo-rou|Tserriednich]]’s last will: no funeral, no farewells and no viewing of the body, which the prince asked for in case [[benjamin-hui-guo-rou|Benjamin]] killed him. When he finishes, another of the prince’s men blames him for the death, and Salkov answers that nothing could have been done, until a soldier threatens to arrest them all. A corporal announces that the body will stay in Room 1004 until six the next morning, and that Salkov alone will carry the coffin. Salkov tells [[theta|Theta]] not to open the coffin and defy the prince’s last wishes a second time.',
+      },
+    ),
+  ],
+  'bharate': [
+    told(
+      389,
+      { it: 'Nel resoconto di Kanjidol', en: 'In Kanjidol’s report' },
+      {
+        it: 'Bharate è una delle guardie di [[luzurus-hui-guo-rou|Loozlus]]. Il nono giorno è seduto a un tavolo accanto a [[famule|Famule]] negli alloggi del principe quando dalla stanza di [[halkenburg-hui-guo-rou|Harkenburg]] torna il tremito d’aura. Quando suona il campanello scatta in piedi per sorvegliare la porta. Fuori [[shikaku|Shikaku]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], si spara, l’aura svanisce e Bharate si guarda intorno confuso. Più tardi [[kanjidol|Kanjidol]] lo nomina tra i presenti nel suo resoconto a Benjamin e [[balsamilco|Balsamilco]].',
+        en: 'Bharate is one of [[luzurus-hui-guo-rou|Luzurus]]’ guards. On the ninth day he sits at a table beside [[famule|Famule]] in the prince’s quarters when the rumbling of aura from [[halkenburg-hui-guo-rou|Halkenburg]]’s room returns. When the doorbell rings he jumps up to guard the door. Outside, [[shikaku|Shikaku]], one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers, shoots himself, the aura stops, and Bharate looks around in confusion. Later [[kanjidol|Kanjidol]] names him among those present in his report to Benjamin and [[balsamilco|Balsamilco]].',
+      },
+    ),
+    told(
+      414,
+      {
+        it: 'Due soldati davanti alla 1009',
+        en: 'Two soldiers outside Room 1009',
+      },
+      {
+        it: 'Il dodicesimo giorno Bharate fa la guardia davanti alla stanza 1007 con [[rice|Rice]]. Nota due soldati di [[benjamin-hui-guo-rou|Benjamin]] fermi in modo strano davanti alla stanza 1009, gli alloggi di [[halkenburg-hui-guo-rou|Harkenburg]], e li indica a Rice. Rice entra a riferirlo a [[luzurus-hui-guo-rou|Loozlus]], che ne deduce che la legge marziale speciale sta per cominciare.',
+        en: 'On the twelfth day Bharate stands guard outside Room 1007 with [[rice|Rice]]. He notices two of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers standing strangely outside Room 1009, [[halkenburg-hui-guo-rou|Halkenburg]]’s quarters, and points them out to Rice. Rice goes in to report it to [[luzurus-hui-guo-rou|Luzurus]], who concludes that special martial law is about to begin.',
+      },
+    ),
+  ],
+  'rice': [
+    told(
+      389,
+      { it: 'Lo sparo alla porta', en: 'The shot at the door' },
+      {
+        it: 'Rice è uno dei soldati della regina [[duazul-hui-guo-rou|Duazul]] assegnati a [[luzurus-hui-guo-rou|Loozlus]]. Il nono giorno risponde al campanello dal citofono e chiede a [[shikaku|Shikaku]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], che cosa voglia. Shikaku fa il saluto, grida la sua fedeltà a Benjamin e si spara alla testa. Rice è sconvolto, e quando [[javietti|Javietti]] accorre armato gli dice che Shikaku si è semplicemente sparato. Quando più tardi [[kanjidol|Kanjidol]] gli chiede di ripetere il racconto, Rice si è calmato, ma non sa spiegare perché Shikaku si sia ucciso davanti alla stanza 1007.',
+        en: 'Rice is one of Queen [[duazul-hui-guo-rou|Duazul]]’s soldiers, posted with [[luzurus-hui-guo-rou|Luzurus]]. On the ninth day he answers the doorbell over the intercom and asks [[shikaku|Shikaku]], one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers, what he wants. Shikaku salutes, shouts his loyalty to Benjamin and shoots himself in the head. Rice is shaken, and when [[javietti|Javietti]] runs up armed, he tells him that Shikaku simply shot himself. When [[kanjidol|Kanjidol]] later asks him to go over it again, Rice has calmed down, but cannot say why Shikaku killed himself in front of Room 1007.',
+      },
+    ),
+    told(
+      415,
+      { it: 'Sparito con il principe', en: 'Gone with the prince' },
+      {
+        it: 'Il dodicesimo giorno, dopo che [[bharate|Bharate]] gli ha indicato due soldati di [[benjamin-hui-guo-rou|Benjamin]] davanti alla stanza 1009, Rice entra a riferirlo. [[basho|Basho]] si offre di ascoltarlo, perché [[luzurus-hui-guo-rou|Loozlus]] dorme, ma il principe dice di essere sveglio. Rice gli riferisce che i due hanno fucili automatici e che negli alloggi di [[halkenburg-hui-guo-rou|Harkenburg]] potrebbe succedere qualcosa. Loozlus annuncia che la legge marziale speciale sta cominciando e ordina alle sue guardie di non opporre resistenza; poi chiama Rice per parlargli da solo. Alla dichiarazione della legge marziale, le guardie si accorgono che Loozlus e Rice non sono più nella stanza 1007.',
+        en: 'On the twelfth day, after [[bharate|Bharate]] points out two of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers outside Room 1009, Rice goes in to report it. [[basho|Basho]] offers to hear him, since [[luzurus-hui-guo-rou|Luzurus]] is asleep, but the prince says that he is awake. Rice tells him that the two men have automatic rifles and that something may be happening in [[halkenburg-hui-guo-rou|Halkenburg]]’s quarters. Luzurus announces that special martial law is beginning and orders his guards not to resist; then he calls Rice over to speak with him alone. When martial law is declared, the guards find that Luzurus and Rice are no longer in Room 1007.',
+      },
+    ),
+  ],
+  'javietti': [
+    told(
+      389,
+      { it: 'Di guardia nel soggiorno', en: 'On guard in the living room' },
+      {
+        it: 'Javietti è uno dei soldati della regina [[duazul-hui-guo-rou|Duazul]] assegnati a [[luzurus-hui-guo-rou|Loozlus]]. Il nono giorno, dopo uno sparo davanti alla porta, corre armato da [[rice|Rice]] e pretende di sapere cosa sia successo; Rice gli risponde che [[shikaku|Shikaku]] si è semplicemente sparato alla testa. Javietti e le altre guardie esaminano il luogo. Più tardi [[kanjidol|Kanjidol]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], lo nomina nel suo resoconto: al momento dello sparo lui e Rice erano di guardia nel soggiorno.',
+        en: 'Javietti is one of Queen [[duazul-hui-guo-rou|Duazul]]’s soldiers, posted with [[luzurus-hui-guo-rou|Luzurus]]. On the ninth day, after a shot at the door, he runs to [[rice|Rice]] armed and demands to know what happened; Rice tells him that [[shikaku|Shikaku]] simply shot himself in the head. Javietti and the other guards examine the spot. Later [[kanjidol|Kanjidol]], one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers, names him in his report: at the time of the shot, he and Rice were on guard in the living room.',
+      },
+    ),
+    told(
+      411,
+      { it: 'Il secondo corso', en: 'The second class' },
+      {
+        it: 'Il dodicesimo giorno Javietti partecipa con [[satobi|Satobi]] al secondo ciclo di lezioni di Nen di [[kurapika|Kurapika]]. Quando chiede se mandare un’altra guardia significhi che il Nen è davvero così potente, Satobi conferma e gli sussurra che [[luzurus-hui-guo-rou|Loozlus]] vuole aspettare che i guai con la mafia si calmino: chiunque diventi re, verranno riorganizzati, e il Nen allargherà le loro possibilità. Javietti è d’accordo e propone di mettersi in contatto con le guardie di [[camilla-hui-guo-rou|Camilla]] presenti. I due osservano una cameriera, chiedendosi se sia una spia.',
+        en: 'On the twelfth day Javietti joins [[kurapika|Kurapika]]’s second round of Nen classes with [[satobi|Satobi]]. When he asks whether sending another guard means that Nen is that powerful, Satobi agrees and whispers that [[luzurus-hui-guo-rou|Luzurus]] wants to wait until the trouble with the mafia settles down: whoever becomes king, they will face a reshuffle, and Nen will widen their options. Javietti agrees and suggests getting in touch with [[camilla-hui-guo-rou|Camilla]]’s guards there. The two eye a maid, wondering whether she is a spy.',
+      },
+    ),
+  ],
+  'odessa': [
+    told(
+      389,
+      { it: 'Addormentato durante lo sparo', en: 'Asleep during the shot' },
+      {
+        it: 'Odessa è uno dei soldati della regina [[duazul-hui-guo-rou|Duazul]] assegnati a [[luzurus-hui-guo-rou|Loozlus]]. Quando [[shikaku|Shikaku]] si spara davanti alla porta, dorme nella sala di riposo con [[gadeau|Gadeau]], [[macne|Macne]] e [[scairt|Scairt]]. [[kanjidol|Kanjidol]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], sospetta che Odessa e Gadeau abbiano approfittato della confusione per fare qualcosa agli altri due, ma decide di non interrogarli per non destare sospetti. [[basho|Basho]] dice a Kanjidol che gli uomini di Duazul potrebbero tramare qualcosa e nascondere di saper usare il Nen.',
+        en: 'Odessa is one of Queen [[duazul-hui-guo-rou|Duazul]]’s soldiers, posted with [[luzurus-hui-guo-rou|Luzurus]]. When [[shikaku|Shikaku]] shoots himself at the door, he is asleep in the break room with [[gadeau|Gadeau]], [[macne|Macne]] and [[scairt|Scairt]]. [[kanjidol|Kanjidol]], one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers, suspects that Odessa and Gadeau used the confusion to do something to the other two, but decides not to question them, so as not to rouse suspicion. [[basho|Basho]] tells Kanjidol that Duazul’s men may be plotting something and hiding that they can use Nen.',
+      },
+    ),
+  ],
+  'gadeau': [
+    told(
+      389,
+      { it: 'Il sospetto di Kanjidol', en: 'Kanjidol’s suspicion' },
+      {
+        it: 'Gadeau è uno dei soldati della regina [[duazul-hui-guo-rou|Duazul]] assegnati a [[luzurus-hui-guo-rou|Loozlus]]. [[kanjidol|Kanjidol]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], pensa che la morte di [[shikaku|Shikaku]] davanti alla porta possa essere stata un diversivo. Gadeau e [[odessa|Odessa]] dormivano nella sala di riposo con [[macne|Macne]] e [[scairt|Scairt]], e Kanjidol sospetta che i due abbiano approfittato della confusione per manipolare Macne e fargli uccidere Loozlus. Decide di aspettare e osservare invece di interrogarli. [[basho|Basho]] propone di sorvegliare Macne e Scairt, ma Loozlus è contrario.',
+        en: 'Gadeau is one of Queen [[duazul-hui-guo-rou|Duazul]]’s soldiers, posted with [[luzurus-hui-guo-rou|Luzurus]]. [[kanjidol|Kanjidol]], one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers, reasons that [[shikaku|Shikaku]]’s death at the door may have been a diversion. Gadeau and [[odessa|Odessa]] were asleep in the break room with [[macne|Macne]] and [[scairt|Scairt]], and Kanjidol suspects that the two used the confusion to manipulate Macne into killing Luzurus. He decides to wait and watch rather than question them. [[basho|Basho]] proposes watching Macne and Scairt, but Luzurus is against it.',
+      },
+    ),
+    told(
+      411,
+      { it: 'Una promozione più rapida', en: 'A quicker promotion' },
+      {
+        it: 'Il dodicesimo giorno Gadeau partecipa al secondo ciclo di lezioni di Nen di [[kurapika|Kurapika]] come rappresentante in più di [[luzurus-hui-guo-rou|Loozlus]], insieme a [[satobi|Satobi]] e [[javietti|Javietti]], ed entra nel corso introduttivo. Disprezza l’ordine di Satobi di restare uniti e aspettare: vuole prendere di mira [[woble-hui-guo-rou|Woble]] e guadagnarsi una promozione.',
+        en: 'On the twelfth day Gadeau joins [[kurapika|Kurapika]]’s second round of Nen classes as an extra representative of [[luzurus-hui-guo-rou|Luzurus]], with [[satobi|Satobi]] and [[javietti|Javietti]], and is placed in the introductory class. He scorns Satobi’s orders to stay together and wait it out: he means to go after [[woble-hui-guo-rou|Woble]] and win himself a promotion.',
+      },
+    ),
+  ],
+  'macne': [
+    told(
+      389,
+      { it: 'Sotto osservazione', en: 'Under watch' },
+      {
+        it: 'Macne è una delle guardie di [[luzurus-hui-guo-rou|Loozlus]]. Quando [[shikaku|Shikaku]] si spara davanti alla porta, Macne dorme nella sala di riposo con [[scairt|Scairt]] e due soldati della regina [[duazul-hui-guo-rou|Duazul]], [[odessa|Odessa]] e [[gadeau|Gadeau]]. [[kanjidol|Kanjidol]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], sospetta che i due lo abbiano manipolato per fargli uccidere il principe, visto che quel pomeriggio Macne sarà di guardia da lui, e decide di non intervenire. [[basho|Basho]] dice a Kanjidol che Macne e Scairt andrebbero tenuti sotto osservazione, ma Loozlus non è d’accordo.',
+        en: 'Macne is one of [[luzurus-hui-guo-rou|Luzurus]]’ guards. When [[shikaku|Shikaku]] shoots himself at the door, Macne is asleep in the break room with [[scairt|Scairt]] and two of Queen [[duazul-hui-guo-rou|Duazul]]’s soldiers, [[odessa|Odessa]] and [[gadeau|Gadeau]]. [[kanjidol|Kanjidol]], one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers, suspects that the two manipulated Macne into killing the prince, since Macne is to guard him that afternoon, and decides not to interfere. [[basho|Basho]] tells Kanjidol that Macne and Scairt should be put under watch, but Luzurus disagrees.',
+      },
+    ),
+  ],
+  'scairt': [
+    told(
+      389,
+      { it: 'Un anno per vedere il Nen', en: 'A year to see Nen' },
+      {
+        it: 'Scairt è un Hunter di guardia a [[luzurus-hui-guo-rou|Loozlus]]. Il primo giorno del viaggio, quando il principe chiede quanto ci voglia per imparare il Nen, risponde che serve circa un anno solo per vederlo, e Loozlus rinuncia all’idea. Il nono giorno Scairt dorme nella sala di riposo con [[macne|Macne]] e due soldati della regina [[duazul-hui-guo-rou|Duazul]] quando [[shikaku|Shikaku]] si spara davanti alla porta. [[kanjidol|Kanjidol]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], dubita che quei due abbiano potuto fare qualcosa a Macne senza svegliare l’Hunter. [[basho|Basho]] propone di tenere Scairt e Macne sotto osservazione, ma Loozlus non è d’accordo.',
+        en: 'Scairt is a Hunter guarding [[luzurus-hui-guo-rou|Luzurus]]. On the first day of the voyage, when the prince asks how long it takes to learn Nen, he answers that it takes about a year just to see it, and Luzurus gives up the idea. On the ninth day Scairt is asleep in the break room with [[macne|Macne]] and two of Queen [[duazul-hui-guo-rou|Duazul]]’s soldiers when [[shikaku|Shikaku]] shoots himself at the door. [[kanjidol|Kanjidol]], one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers, doubts that the two could have done anything to Macne without waking the Hunter. [[basho|Basho]] proposes putting Scairt and Macne under watch, but Luzurus disagrees.',
+      },
+    ),
+  ],
+  'umanma': [
+    told(
+      389,
+      { it: 'L’esorcista di Camilla', en: 'Camilla’s exorcist' },
+      {
+        it: 'Umanma è una delle guardie di [[camilla-hui-guo-rou|Camilla]]. Quando Camilla è partita all’inseguimento dopo l’attacco di [[musse|Musse]], Umanma ha cercato di fermarla. Ora, con Camilla sotto sorveglianza, la capitana delle guardie le riunisce per discutere se [[shikaku|Shikaku]], che si è sparato, potesse lanciare lo stesso tipo di maledizione dei soldati reietti di Camilla. Umanma è un’esorcista Nen, e la capitana le chiede di tenersi pronta a esorcizzare Camilla se una maledizione la colpisse, a rischio della vita. Umanma accetta.',
+        en: 'Umanma is one of [[camilla-hui-guo-rou|Camilla]]’s guards. When Camilla set out in pursuit after [[musse|Musse]]’s attack, Umanma tried to stop her. Now, with Camilla under watch, the captain of the guards gathers them to discuss whether [[shikaku|Shikaku]], who shot himself, could cast the same kind of curse as Camilla’s outcast soldiers. Umanma is a Nen exorcist, and the captain asks her to stand by to exorcise Camilla if a curse reaches her, at the risk of her life. Umanma accepts.',
+      },
+    ),
+  ],
+  'nukuocon': [
+    told(
+      389,
+      { it: 'Un nuovo compito', en: 'A new task' },
+      {
+        it: 'Nukuocon fa parte dei soldati di [[camilla-hui-guo-rou|Camilla]]. Il principe ha accolto nel suo esercito i reietti di Cakin, che la servono come assassini capaci di uccidere con le maledizioni, ciascuno assegnato a un principe rivale. Il bersaglio di Nukuocon era [[sale-sale-hui-guo-rou|Saresare]], che è già morto. In una riunione sul suicidio di [[shikaku|Shikaku]], la capitana delle guardie di Camilla affida a Nukuocon e a [[cavic|Cavic]], il cui bersaglio è stato a sua volta ucciso, un nuovo compito: scoprire se gli altri schieramenti hanno degli esorcisti. Il compito non deve creare problemi a Camilla.',
+        en: 'Nukuocon is one of [[camilla-hui-guo-rou|Camilla]]’s soldiers. The prince took Kakin’s outcasts into her army, and they serve her as curse assassins, each assigned to a rival prince. Nukuocon’s target was [[sale-sale-hui-guo-rou|Salé-salé]], who is already dead. At a meeting on [[shikaku|Shikaku]]’s suicide, the captain of Camilla’s guards gives Nukuocon and [[cavic|Cavic]], whose target has also been killed, a new task: finding out whether the other camps have exorcists. The task must cause Camilla no trouble.',
+      },
+    ),
+  ],
+  'cavic': [
+    told(
+      389,
+      { it: 'In cerca di esorcisti', en: 'Looking for exorcists' },
+      {
+        it: 'Cavic fa parte dei soldati di [[camilla-hui-guo-rou|Camilla]], i reietti che il principe ha preso nel suo esercito come assassini che uccidono con le maledizioni. Il bersaglio di Cavic era [[momoze-hui-guo-rou|Momoze]], che è già stata uccisa. In una riunione sul suicidio di [[shikaku|Shikaku]], la capitana delle guardie di Camilla manda Cavic e [[nukuocon|Nukuocon]], il cui bersaglio è a sua volta morto, a scoprire se gli altri schieramenti hanno degli esorcisti.',
+        en: 'Cavic is one of [[camilla-hui-guo-rou|Camilla]]’s soldiers, the outcasts the prince took into her army as curse assassins. Cavic’s target was [[momoze-hui-guo-rou|Momoze]], who has already been killed. At a meeting on [[shikaku|Shikaku]]’s suicide, the captain of Camilla’s guards sends Cavic and [[nukuocon|Nukuocon]], whose target is also dead, to find out whether the other camps have exorcists.',
+      },
+    ),
+  ],
+  'connelly': [
+    told(
+      393,
+      { it: 'Il denaro per il caporale', en: 'The money for the corporal' },
+      {
+        it: 'Connelly è un luogotenente degli Xi-Yu. In precedenza [[hinrigh|Hinrigh]] gli aveva ordinato di cercare [[hisoka|Hisoka]] nella lista dei passeggeri e di chiedere alla regina [[tang-zhao-li-hui-guo-rou|Towchowrai]] di far controllare all’esercito documenti e biglietti. Ora un caporale, [[maizan|Maizan]], offre di vendere alla mafia la posizione del covo degli Heil-Ly, e Connelly arriva con un sacchetto di carta pieno di soldi. Con Hinrigh e [[ken-i-wang|Ken’i]] dei Cha-R va alla stanza 3101, dove il caporale entra per perquisirla e sparisce.',
+        en: 'Connelly is a Xi-Yu lieutenant. Earlier, [[hinrigh|Hinrigh]] ordered him to search the passenger list for [[hisoka|Hisoka]] and to ask Queen [[tang-zhao-li-hui-guo-rou|Tang Zhao Li]] to have the army check papers and tickets. Now a corporal, [[maizan|Maizan]], offers to sell the mafia the location of the Heil-Ly’s hideout, and Connelly arrives with a paper bag full of money. With Hinrigh and [[ken-i-wang|Ken’i]] of the Cha-R, he goes to Room 3101, where the corporal enters to search it and vanishes.',
+      },
+    ),
+  ],
 } satisfies Record<string, Timeline<Story>>
