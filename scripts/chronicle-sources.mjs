@@ -1610,7 +1610,7 @@ export const CHRONICLE_SOURCES = {
     },
     109: {
       source: 'https://onepiece.fandom.com/wiki/Episode_109',
-      note: 'Crocodile’s underwater base floods; the Straw Hats and Smoker escape the cell together. Episode 108’s summary confirms the room fills with water on a timer, and Luffy tells Zoro to save Smoker as they flee. Pinned at chapter 176, where Mr. 3’s wax key opens the cage and Zoro carries Smoker out on Luffy’s order: the story and his alive step share 109/176 (#2160). https://onepiece.fandom.com/wiki/Chapter_176',
+      note: 'Crocodile’s underwater base floods; the Straw Hats and Smoker escape the cell together. Episode 108’s summary confirms the room fills with water on a timer, and Luffy tells Zoro to save Smoker as they flee. Pinned at chapter 176, where Mr. 3’s wax key opens the cage and Zoro carries Smoker out on Luffy’s order: the story and his alive step share 109/176 (#2160). Rewritten after the independent verifier (#2167): Chapter 176 short summary has everyone swim to the surface, Smoker carried by Zoro, Smoker ask why, Zoro answer that it was Luffy’s order, and Smoker, annoyed by the illogical behaviour, not arrest them; episode 109’s long summary has him let the Straw Hats off after Luffy tells Zoro to save him. Crocodile leaves the flooding room in chapter 174 and episode 108 (Arabasta Arc, Qref c174 ep=108). Eaters already know they cannot swim, so the story does not have him discover it. https://onepiece.fandom.com/wiki/Chapter_176',
     },
     127: {
       source: 'https://onepiece.fandom.com/wiki/Episode_127',
