@@ -3058,8 +3058,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'In divisa ad Alabasta', en: 'In uniform in Alabasta' },
         body: {
-          it: 'Ad Alabasta Jango ricompare in divisa da marine accanto a [[fullbody|Fullbody]]. I due hanno appena catturato una nave pirata e ballano sul ponte per festeggiare.',
-          en: 'In Alabasta, Jango turns up in a Marine uniform beside [[fullbody|Fullbody]]. The two of them have just taken a pirate ship, and they dance on its deck to celebrate.',
+          it: 'Ad Alabasta Jango ricompare in divisa da marine accanto a [[fullbody|Fullbody]]. I due hanno appena catturato una nave pirata e ballano sul ponte per festeggiare. L’ipnotizzatore che un tempo tramava per [[kuro|Kuro]] ora serve la Marina. Poco lontano la loro unità si prepara a catturare la ciurma di [[monkey-d-luffy|Rufy]] prima che lasci il regno, ma un marine riferisce che la Going Merry è sparita.',
+          en: 'In Alabasta, Jango turns up in a Marine uniform beside [[fullbody|Fullbody]]. The two of them have just taken a pirate ship, and they dance on its deck to celebrate. The hypnotist who once plotted for [[kuro|Kuro]] now serves the Marines. Nearby, their unit is getting ready to catch [[monkey-d-luffy|Luffy]]’s crew before it leaves the kingdom, but a Marine reports that the Going Merry has vanished.',
         },
       },
     },
