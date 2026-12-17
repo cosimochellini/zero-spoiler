@@ -402,12 +402,12 @@ Read as above, through the English Hunter x Hunter Wiki API: the chapter 321–3
 synopses, Episode 138 (2011) and each user's page. Kakin is the manga's alone,
 so every row and ability but the first two is `source: 'chapter'` at
 episode 148. Licensed page numbers and Italian ability names remain unverified.
-Chapters 371–420 are left to #2162.
+Chapters 371–383 are filed in #2162, chapters 384–420 in #2173.
 
 | Ability          | Episode |                                                  Chapter | User                                                                       |
 | ---------------- | ------: | -------------------------------------------------------: | -------------------------------------------------------------------------- |
 | Cross Game       |     138 | [321](https://hunterxhunter.fandom.com/wiki/Chapter_321) | [Mizaistom Nana](https://hunterxhunter.fandom.com/wiki/Mizaistom_Nana)     |
-| Priest Staff     |     138 | [321](https://hunterxhunter.fandom.com/wiki/Chapter_321) | [Saiyu](https://hunterxhunter.fandom.com/wiki/Saiyu)                       |
+| Priest Staff     |     139 | [321](https://hunterxhunter.fandom.com/wiki/Chapter_321) | [Saiyu](https://hunterxhunter.fandom.com/wiki/Saiyu)                       |
 | The Sun and Moon |   manga | [351](https://hunterxhunter.fandom.com/wiki/Chapter_351) | [Chrollo Lucilfer](https://hunterxhunter.fandom.com/wiki/Chrollo_Lucilfer) |
 | Double Face      |   manga | [351](https://hunterxhunter.fandom.com/wiki/Chapter_351) | Chrollo                                                                    |
 | Order Stamp      |   manga | [352](https://hunterxhunter.fandom.com/wiki/Chapter_352) | Chrollo                                                                    |
@@ -422,7 +422,9 @@ staff stopping Kanzai, episode 138 / chapter 321 (#924, the owner's comment on
 #2097). Neither scene calls them Nen; the manga names Cross Game at chapter 343
 and the staff (如意棒, Nyoi-bō, which the wiki renders Priest Staff) at
 chapter 349. Each user's entry and Nen row open at the same scene, pinned at the
-user's gate: 138 / 326 for Mizaistom, 138 / 321 for Saiyu. Chrollo also uses
+user's gate: 138 / 326 for Mizaistom, 139 / 321 for Saiyu. #2162 moved Saiyu's
+anime gate from 138 to 139: the Episode 138 page does not show the staff, and
+the wiki files its only staff screenshot under Episode 139. Chrollo also uses
 Black Voice (351) and Gallery Fake (352), already filed. Little Eye opens where
 Kurapika takes it from Sayird and Stealth Dolphin names it (chapter 361); Oito,
 who holds it on loan from chapter 364, first uses it at 367. Bill calls it
@@ -434,7 +436,7 @@ filed.
 | Character    | Shown using Nen                                   | Type                               |
 | ------------ | ------------------------------------------------- | ---------------------------------- |
 | Mizaistom    | 138 / 321 (warning card), pinned at his gate, 326 | not told by chapter 370            |
-| Saiyu        | 138 / 321 (staff)                                 | not told (chapter 349: "conjures") |
+| Saiyu        | 139 / 321 (staff; anime gate moved in #2162)      | not told (chapter 349: "conjures") |
 | Marione      | 344 (battle stance)                               | not told                           |
 | Ging         | 346 (Pip-Play)                                    | not told                           |
 | Golem        | 347 (conjured guns)                               | not told ("symbiotic" is no type)  |
@@ -457,11 +459,79 @@ arcs.
   ultrasound and aura bullets, Golem's conjured guns.
 - No record for the user: Silent Majority (chapters 369–370), whose user is
   unnamed; The Sun and Moon's first owner, an elder of Meteor City.
-- Named after chapter 370 (left to #2162): Vincent's Air Blow (named at 373),
+- Named after chapter 370 (filed in #2162): Vincent's Air Blow (named at 373),
   and every ability first shown from chapter 371 on.
 - Told, not shown, by chapter 370: Benjamin and Balsamilco can use Nen (chapter
   363), Belerainte raises her hand as a Nen user (370). Babimyna's En
-  (chapter 367) comes before his record opens at 371, so his row is left to
-  #2162.
+  (chapter 367) comes before his record opens at 371, so #2162 files his row
+  at 371.
 - Guardian Spirit Beasts are parasitic Nen that feeds on the princes; they are
   not the princes using Nen.
+
+# Kakin Nen types and abilities, chapters 371–383 (#2162)
+
+Read as above, through the English Hunter x Hunter Wiki API: the chapter 360–383
+synopses and each user's page. Every row and ability is `source: 'chapter'` at
+episode 148. Licensed page numbers and Italian ability names remain unverified.
+More than 20 abilities qualify across chapters 371–420, so the issue splits at
+383; chapters 384–420 are left to #2173.
+
+| Ability                | Episode |                                                  Chapter | User                                                                           |
+| ---------------------- | ------: | -------------------------------------------------------: | ------------------------------------------------------------------------------ |
+| The Touch              |   manga | [368](https://hunterxhunter.fandom.com/wiki/Chapter_368) | [Tuffdy](https://hunterxhunter.fandom.com/wiki/Tuffdy), from his record at 372 |
+| Hanzo Skill 4          |   manga | [372](https://hunterxhunter.fandom.com/wiki/Chapter_372) | [Hanzo](https://hunterxhunter.fandom.com/wiki/Hanzo)                           |
+| Benjamin Baton         |   manga | [373](https://hunterxhunter.fandom.com/wiki/Chapter_373) | [Benjamin](https://hunterxhunter.fandom.com/wiki/Benjamin_Hui_Guo_Rou)         |
+| Cat's Name             |   manga | [373](https://hunterxhunter.fandom.com/wiki/Chapter_373) | [Camilla](https://hunterxhunter.fandom.com/wiki/Camilla_Hui_Guo_Rou)           |
+| Air Blow               |   manga | [373](https://hunterxhunter.fandom.com/wiki/Chapter_373) | [Vincent](https://hunterxhunter.fandom.com/wiki/Vincent); Benjamin from 373    |
+| Magical Worm           |   manga | [374](https://hunterxhunter.fandom.com/wiki/Chapter_374) | [Fugetsu](https://hunterxhunter.fandom.com/wiki/Fugetsu_Hui_Guo_Rou)           |
+| Contagion              |   manga | [378](https://hunterxhunter.fandom.com/wiki/Chapter_378) | [Morena](https://hunterxhunter.fandom.com/wiki/Morena_Prudo)                   |
+| Predator               |   manga | [381](https://hunterxhunter.fandom.com/wiki/Chapter_381) | [Rihan](https://hunterxhunter.fandom.com/wiki/Rihan)                           |
+| Stand by Me            |   manga | [381](https://hunterxhunter.fandom.com/wiki/Chapter_381) | [Yushohi](https://hunterxhunter.fandom.com/wiki/Yushohi)                       |
+| Culdcept               |   manga | [382](https://hunterxhunter.fandom.com/wiki/Chapter_382) | [Shikaku](https://hunterxhunter.fandom.com/wiki/Shikaku)                       |
+| Grimmel the Dissonance |   manga | [382](https://hunterxhunter.fandom.com/wiki/Chapter_382) | [Halkenburg](https://hunterxhunter.fandom.com/wiki/Halkenburg_Hui_Guo_Rou)     |
+| Without You            |   manga | [383](https://hunterxhunter.fandom.com/wiki/Chapter_383) | [Kacho](https://hunterxhunter.fandom.com/wiki/Kacho_Hui_Guo_Rou)               |
+
+The Touch smothers Momoze in chapter 368, before its user is named. Its entry
+opens with Tuffdy at 372, where Hanzo meets it. Benjamin's three stars hold the
+abilities of the guards he inherits from: Benjamin Baton itself, Vincent's Air
+Blow and Musse's Secret Window, all from 373. Air Blow opens at 373, where it is
+named; Vincent readies it at 364 but nothing shows what it does. Predator is
+told at 374 and first used at 381. Stand by Me starts at 381 with a Stinger Ball
+attached to Fugetsu; the wiki's "Stinger Ball" is the orb, and the manga names
+the ability at 414. Grimmel the Dissonance is first shot at 382 and named
+at 403. Magical Worm and Without You belong to the twins' Guardian Spirit
+Beasts, filed on the princes with no Nen row (#2097, decision 7), as Cat's Name
+and Benjamin Baton are not: Camilla and Benjamin cast theirs themselves.
+
+## Nen types
+
+| Character    | Shown using Nen                              | Type                             |
+| ------------ | -------------------------------------------- | -------------------------------- |
+| Babimyna     | 367 (En), pinned at his record, 371          | not told by chapter 383          |
+| Hanzo        | 372 (Hanzo Skill 4)                          | not told in the story            |
+| Tuffdy       | 372 (The Touch), at his record               | not told                         |
+| Benjamin     | 373 (Benjamin Baton)                         | not told                         |
+| Camilla      | 373 (Cat's Name)                             | not told                         |
+| Tserriednich | 366 (first lesson)                           | Specialist at 376 (Theta's test) |
+| Morena       | 378 (Contagion)                              | Specialist only at 408, past 383 |
+| Luini        | 378 (teleports away)                         | not told by chapter 383          |
+| Rihan        | 381 (Predator)                               | not told                         |
+| Yushohi      | 381 (Stand by Me)                            | not told                         |
+| Shikaku      | 382 (Culdcept)                               | Manipulator only at 388          |
+| Halkenburg   | 382 (Grimmel the Dissonance)                 | not told                         |
+| Melody       | Yorknew, episode 44 / chapter 77 (her flute) | Emitter only in an exhibition    |
+
+Hanzo's Transmuter and Melody's Emitter come from Togashi's exhibition, not the
+story, so neither is filed (#922). Melody's row opens with her flute stage, the
+first scene the story shows her use Nen. Fugetsu and Kacho get no row: the
+beast's ability is not the prince using Nen.
+
+## Other candidates
+
+- Told, not shown: Keeney's En (chapter 377, before his record opens at 381).
+- Unnamed: Luini's teleportation (378), so only his row is filed.
+- No record for the user: Silent Majority's user.
+- First shown after chapter 383 (left to #2173): Laplace Devil (385, named at
+  419), Metamorphosen (named at 377, first shown at 405), and every ability from
+  384 on; the types of Bill (388), Shikaku (388), Luini (393), Morena (408) and
+  Furykov (413); Theta's row (384).
