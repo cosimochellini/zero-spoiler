@@ -158,11 +158,37 @@ const FIRST_STORIES: [id: string, chapter: number][] = [
   ['kako', 411],
   ['shimanu', 414],
   ...['saquelle', 'kanjidol'].map((id): [string, number] => [id, 415]),
+  // #1144's names, written by #2080.
+  ['salkov', 386],
+  ...[
+    'bharate',
+    'rice',
+    'javietti',
+    'odessa',
+    'gadeau',
+    'macne',
+    'scairt',
+    'umanma',
+    'nukuocon',
+    'cavic',
+  ].map((id): [string, number] => [id, 389]),
+  ['connelly', 393],
 ]
 
 const STORIES = Object.entries(kakinChronicles).flatMap(([id, stories]) =>
   stories.map((story) => ({ id, story })),
 )
+
+// #2080's later stories, each at the chapter its scene is shown in.
+const STORY_PINS: [id: string, title: string, chapter: number][] = [
+  ['salkov', 'Under three and a half seconds', 404],
+  ['salkov', 'Kneeling in Room 1004', 417],
+  ['salkov', 'The last will', 418],
+  ['bharate', 'Two soldiers outside Room 1009', 414],
+  ['rice', 'Gone with the prince', 415],
+  ['javietti', 'The second class', 411],
+  ['gadeau', 'A quicker promotion', 411],
+]
 
 /** Includes the lazy continuation when an older story has left the first page. */
 function chronicleTitles(owner: Entity, reader: Reader): string[] {
@@ -181,6 +207,14 @@ describe('the Kakin chronicles, chapters 340–420', () => {
       expect(first?.chapter).toBe(chapter)
     },
   )
+
+  it.each(STORY_PINS)('tells %s’s “%s” at chapter %i', (id, title, chapter) => {
+    const pinned = STORIES.find(
+      (entry) => entry.id === id && entry.story.value.title.en === title,
+    )
+
+    expect(pinned?.story.chapter).toBe(chapter)
+  })
 
   it('tells every story in the manga alone, inside the window', () => {
     for (const { id, story } of STORIES) {

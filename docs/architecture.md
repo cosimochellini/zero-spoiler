@@ -256,45 +256,49 @@ full cast reconciliation in the phase 5 inventory. The Chimera Ant Queen, left
 out of the phases as a title, is filed for the ranks page (#1447), where she
 holds the Chimera Ants' top seat. Chimera Ant chronicles (#910) cover all 46
 newly filed characters and 17 returning characters through episode 136 / chapter
-318, with 255 bilingual timeline entries and source-specific versions. Election
-(#912) files named characters and visited places through chapter 339 and episode
-148, drawn in #913 with five stages (three deaths, two ability reveals).
-Election chronicles (#914) add 91 bilingual stories for all 28 new characters
-and 15 returning characters, with separate source restrictions for anime-only
-records and scenes, and a manga-only item trade. Kakin (#916) is manga-only and
-files in five phases; phase 1 (#1134) covers chapters 340–357 and phase 2
-(#1135) chapters 358–370 and phase 3 (#1136) chapters 371–383, phase 4 (#1137)
-chapters 384–400 and phase 5 (#1138) chapters 401–420, the last published.
-Phases 1 and 2 are drawn in #1154, with 22 manga-only stages through chapter 370
-(eleven princes' Guardian Spirit Beasts, four deaths, four returning records'
-reveals, Hisoka's return, and Chrollo's disguise and its end); phases 3 and 4
-are drawn in #1156, with 14 more stages through chapter 400 (eight abilities
-first shown, five deaths or presumed deaths, Kacho's with her beast taking her
-form, and Salé-salé's lost beast); phase 5 is drawn in #1158, with 9 more stages
-through chapter 420 (four reveals of identity or allegiance, two abilities first
-shown, and three deaths). Kakin chronicles for chapters 340–370 (#1155) add 99
-manga-only stories for the 45 characters filed there and 20 returning
-characters; all sit at episode 148, so the home ledger and the uniqueness test
-key a story by its chapter as well. Chapters 371–400 (#1157) add 120 more for
-the 40 characters filed there and 44 returning ones, and chapters 401–420
-(#1159) 84 for the 22 filed there and 37 returning ones. #1141 files eight
-phase-1 names at the scenes the owner checked (Nasubi at 340 through Nugui at
-349), with their drawings and 11 stories, moves Oito to 350 with a story there,
-and files the Kakin Empire at chapter 186, manga-only. The candidates whose
-naming it left unverified are resolved by the stack of #1142–#1144. #1142 files
-four phase-2 names (Woody at 359 through Kurton at 361) and moves Bill, Vergei,
-Balsamilco, Hashito and Sakata to their earlier naming scenes. #1143 files
-seventeen phase-3 names (Babimyna at 371 through Ridge at 383) and moves
-Cleapatro, Coventoba, Hinrigh and Morena to their earlier naming scenes. #1144
-files twelve phase-4 names (Salkov at 386, ten of the guards at 389 and Connelly
-at 393), moves Kanjidol to 386, and adds Luini's death at 393 and Theta's brand
-at 385 as stages. Gyro is unanchored at 78 / 203. Silva, Killua's father, is
-named in episode 24 but in chapter 95 in the manga, so his record is unanchored
-at 24 / 95 (#834), as is Chrollo, shown from chapter 71 but named in the
-episodes only from 53 and filed at 54 / 71 (#900); Kikyo is named only in
-credits and supplements, and Hishita only in chapter 329 (#912). Every Hunter
-Exam character has a chronicle (#762); the Heavens Arena characters get theirs
-in #898. Records are not added from unnamed appearances or supplemental names.
+318, with 255 bilingual timeline entries and source-specific versions, plus four
+for the Chimera Ant Queen (#2080). Election (#912) files named characters and
+visited places through chapter 339 and episode 148, drawn in #913 with five
+stages (three deaths, two ability reveals). Election chronicles (#914) add 91
+bilingual stories for all 28 new characters and 15 returning characters, with
+separate source restrictions for anime-only records and scenes, and a manga-only
+item trade. Kakin (#916) is manga-only and files in five phases; phase 1 (#1134)
+covers chapters 340–357 and phase 2 (#1135) chapters 358–370 and phase 3 (#1136)
+chapters 371–383, phase 4 (#1137) chapters 384–400 and phase 5 (#1138) chapters
+401–420, the last published. Phases 1 and 2 are drawn in #1154, with 22
+manga-only stages through chapter 370 (eleven princes' Guardian Spirit Beasts,
+four deaths, four returning records' reveals, Hisoka's return, and Chrollo's
+disguise and its end); phases 3 and 4 are drawn in #1156, with 14 more stages
+through chapter 400 (eight abilities first shown, five deaths or presumed
+deaths, Kacho's with her beast taking her form, and Salé-salé's lost beast);
+phase 5 is drawn in #1158, with 9 more stages through chapter 420 (four reveals
+of identity or allegiance, two abilities first shown, and three deaths). Kakin
+chronicles for chapters 340–370 (#1155) add 99 manga-only stories for the 45
+characters filed there and 20 returning characters; all sit at episode 148, so
+the home ledger and the uniqueness test key a story by its chapter as well.
+Chapters 371–400 (#1157) add 120 more for the 40 characters filed there and 44
+returning ones, and chapters 401–420 (#1159) 84 for the 22 filed there and 37
+returning ones. #1141 files eight phase-1 names at the scenes the owner checked
+(Nasubi at 340 through Nugui at 349), with their drawings and 11 stories, moves
+Oito to 350 with a story there, and files the Kakin Empire at chapter 186,
+manga-only. The candidates whose naming it left unverified are resolved by the
+stack of #1142–#1144. #1142 files four phase-2 names (Woody at 359 through
+Kurton at 361) and moves Bill, Vergei, Balsamilco, Hashito and Sakata to their
+earlier naming scenes. #1143 files seventeen phase-3 names (Babimyna at 371
+through Ridge at 383) and moves Cleapatro, Coventoba, Hinrigh and Morena to
+their earlier naming scenes. #1144 files twelve phase-4 names (Salkov at 386,
+ten of the guards at 389 and Connelly at 393), moves Kanjidol to 386, and adds
+Luini's death at 393 and Theta's brand at 385 as stages. #2080 writes the
+stories those twelve lacked (19, manga-only), with Noko's (manga-only, chapter
+64), Michael's (manga-only, chapter 148) and four for the Chimera Ant Queen
+through her death at 92 / 215, so every Hunter x Hunter character now has a
+chronicle. Gyro is unanchored at 78 / 203. Silva, Killua's father, is named in
+episode 24 but in chapter 95 in the manga, so his record is unanchored at 24 /
+95 (#834), as is Chrollo, shown from chapter 71 but named in the episodes only
+from 53 and filed at 54 / 71 (#900); Kikyo is named only in credits and
+supplements, and Hishita only in chapter 329 (#912). Every Hunter Exam character
+has a chronicle (#762); the Heavens Arena characters get theirs in #898. Records
+are not added from unnamed appearances or supplemental names.
 
 A Hunter x Hunter character's Nen type is a dated field of its own (`nen`,
 `Series.features.nen`, #922), shown as a row of the character's facts in the
@@ -1137,8 +1141,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
 | Line drawings             | 463, one per record, plus 180 redrawings of 127 records |
-| Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1619                                                    |
+| Chronicle stories         | 1076, for 333 characters                                |
+| Dated timelines           | 1634                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |

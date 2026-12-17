@@ -4848,4 +4848,134 @@ export const HUNTER_X_HUNTER_SOURCES = {
       note: 'Chapters 404, 415 and 417: Kurapika on the person hiding the first coin (404); the panic in Room 1003 over the coin (415); the report on the manipulation and the request to be detained, the refusal, Gyo, taking up arms, the coins’ capabilities at “10”, and the order to keep holding his (417).',
     },
   },
+  'salkov': {
+    '148:386': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_386',
+      note: 'Chapter 386 with Salkov’s page: the luminol test with no blood where Theta saw the body, his surprise that the prince already works on the four major principles, the faster Zetsu, the spar promised under one second, and his worry. Background from Chapter 362 (he and Theta the only Nen users among the bodyguards) and Chapter 385 (he watches over Theta after her failed attempt and says he will take over). Gate 386 is #1144’s owner-checked naming.',
+    },
+    '148:404': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_404',
+      note: 'Chapters 402 and 404: 9.67 seconds on the treadmill while the prince plays on his phone, Zetsu since birth, a day against six months, the two explanations of Theta’s testimony (an ability in Zetsu, or her manipulation by the beast) and the jealousy (402); under 3.5 seconds in three days, the vow to get under one second within ten days or two weeks, and his fear of the spar (404). The jester-beast theory is left out. Also read: Chapter 402.',
+    },
+    '148:417': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_417',
+      note: 'Chapters 415–417: no reaction to the martial-law announcement (415); the remembered handover of the gun and the plan to feign death, with its three instructions, Zetsu as the trigger, and his resolve for Theta’s sake, the kicked door, Salkov kneeling with his hands up and the shot (416); the head crushed under the boot, his doubts about the body and about Benjamin, the order to report exactly what he saw, the echo of the prince’s words, and the wound on Theta’s face only Nen users see (417). Benjamin’s order to escort him and Danjin to the Justice Bureau is left out: he is free in Room 1004 at 418, and the phase 4 inventory files no captured step. Also read: Chapter 415, Chapter 416.',
+    },
+    '148:418': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_418',
+      note: 'Chapter 418: the body bag with another guard and his doubts over its weight and the smell, the will (no funeral, sendoffs or viewings, the viewings barred at the prince’s request in case Benjamin killed him), the aide’s blame and Salkov’s answer, the soldier’s threat of arrest, the corporal’s announcement (body kept until 6 a.m., Salkov alone carries the coffin), and Salkov’s own warning to Theta not to open it a second time. Vantine has no record and stays unnamed.',
+    },
+  },
+  'bharate': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 386 with Bharate’s page: at the table beside Famule when the aura from Room 1009 returns, up to guard the door at the doorbell, the shot and his confusion. Chapter 389: Kanjidol’s report goes over everyone present; #1144’s owner check places Bharate’s naming there. Also read: Chapter 386.',
+    },
+    '148:414': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_414',
+      note: 'Chapter 414: Bharate and Rice on guard outside Room 1007, the two soldiers of Benjamin outside Room 1009, Rice reporting inside and Luzurus concluding that special martial law is beginning. The twelfth day comes from Bharate’s page.',
+    },
+  },
+  'rice': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 386 with Rice’s and Javietti’s pages: the intercom, the salute and the shout for Benjamin, the shot to the head, Rice shaken, Javietti armed and Rice’s answer. Chapter 389, from Rice’s page: calm when Kanjidol asks for his account again, with no explanation for the place. Gate 389 is #1144’s owner-checked naming in Kanjidol’s report. Also read: Chapter 386.',
+    },
+    '148:415': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_415',
+      note: 'Chapters 414 and 415: Rice reporting, Basho offering to listen while Luzurus sleeps, the prince awake, the automatic rifles outside Room 1009, the start of special martial law and the order not to resist, Rice called aside (414); Luzurus and Rice gone from Room 1007 when martial law is declared (415). No status changes: Luzurus files none for leaving either. Also read: Chapter 414.',
+    },
+  },
+  'javietti': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 386 with Javietti’s page: armed, he runs to Rice and demands what happened, hears that Shikaku simply shot himself, and the guards examine the spot. Chapter 389, from Javietti’s page and #1144’s owner check: named in Kanjidol’s report, on guard in the living room with Rice at the time. Also read: Chapter 386.',
+    },
+    '148:411': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_411',
+      note: 'Chapter 411: Javietti with Satobi at the second round of classes, the question about the extra guard, Satobi’s whispered reasons (Luzurus waits for the mafia trouble to settle, a reshuffle whoever becomes king, Nen for their future), the contact with Camilla’s guards and the maid they suspect. The twelfth day comes from Javietti’s page; his staying in the class (412) is left out.',
+    },
+  },
+  'odessa': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 389 with Odessa’s page: asleep in the break room with Gadeau, Macne and Scairt, Kanjidol’s suspicion of Odessa and Gadeau, his choice not to question them, and Basho’s warning that Duazul’s men may be plotting and hiding Nen. Gate 389 is #1144’s owner-checked naming by Basho.',
+    },
+  },
+  'gadeau': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 389 with Gadeau’s page: the diversion theory, the four asleep in the break room, the suspicion that Macne was manipulated to kill Luzurus, waiting rather than questioning, and Basho’s proposal that Luzurus rejects. Gate 389 is #1144’s owner-checked naming by Basho.',
+    },
+    '148:411': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_411',
+      note: 'Chapter 411 with Gadeau’s page: the extra representative of Luzurus, placed in the introductory class, contempt for Satobi’s order to stay together and wait, and his aim to target Woble for a promotion. The twelfth day comes from the page; the spelling Gateau at 411 is left to the record, which keeps Gadeau.',
+    },
+  },
+  'macne': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 389 with Macne’s page: asleep with Scairt, Odessa and Gadeau, Kanjidol’s guess that Macne was manipulated to kill Luzurus, his guard shift that afternoon, Kanjidol’s choice not to interfere, and Basho’s proposal that Luzurus rejects. His report at 415 that the prince is gone is a bare appearance and has no story.',
+    },
+  },
+  'scairt': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 389 with Scairt’s page: asleep with Macne and two of Duazul’s soldiers, Kanjidol’s doubt that the two could act without waking the Hunter, and Basho’s proposal that Luzurus rejects. Background from Chapter 362: the year it takes to see Nen and Luzurus giving up the idea, on the first day per Scairt’s page. Also read: Chapter 362.',
+    },
+  },
+  'umanma': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 389 with Umanma’s page: Camilla under watch, the meeting on whether Shikaku used the Have-Nots’ kind of curse, the Nen exorcist on standby and Umanma’s acceptance at the risk of her life. Background from Chapter 373: Camilla’s guards try to talk her out of pursuing. The captain (Sarahell) has no record and stays unnamed. Also read: Chapter 373.',
+    },
+  },
+  'nukuocon': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 389 with Nukuocon’s page: the Have-Nots as curse assassins assigned to rival princes, Salé-salé already dead (382), and the new task with Cavic to find the other camps’ exorcists, without trouble for Camilla. The trial speech of Chapter 376 is left out: its synopsis gives it to Nukuocon, but its notes give it to the captain of the guards.',
+    },
+  },
+  'cavic': {
+    '148:389': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_389',
+      note: 'Chapter 389 with Cavic’s page: one of Camilla’s Have-Not curse assassins, Momoze already killed (368), and the reassignment with Nukuocon to find the other camps’ exorcists.',
+    },
+  },
+  'connelly': {
+    '148:393': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_393',
+      note: 'Chapter 393: the corporal’s offer on the Heil-Ly hideout, Connelly, a Xi-Yu lieutenant, with the paper bag of money, Room 3101 with Hinrigh and Ken’i, and the corporal vanishing inside; Hinrigh names Corporal Maizan here. Background from Chapter 378 and Connelly’s page: Hinrigh’s orders to search the manifest and to have the Queen order ID and ticket checks. Also read: Chapter 378.',
+    },
+  },
+  'noko': {
+    37: {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_64',
+      note: 'Manga only (the record’s source). Chapter 64: back on Whale Island, Gon tells Killua the island is an outpost for fishermen far from home with few permanent residents, and the only other child is a girl named Noko. Chapter 1, from Noko’s page: at the front of the crowd for the swamp’s biggest fish, and smiling at the docks when Gon leaves (the 2011 anime has her crying). Her mentions at 205 and her picture at 414 are bare appearances.',
+    },
+  },
+  'michael': {
+    66: {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_148',
+      note: 'Manga only (the record’s source; episode 66’s synopsis shows only a man). Chapter 148: the Kiriko disguised as humans, apartment 503 and the intercom, 603, the card for a shop by the station, the cashier, the door and the lift down to the exam site.',
+    },
+  },
+  'chimera-ant-queen': {
+    77: {
+      source: 'https://hunterxhunter.fandom.com/wiki/Episode_77_(2011)',
+      note: 'Episode 77 and chapters 186–187: the cave, fish and a bat, bigger prey needed to recover and give birth to the King (186; episodes 76–77), rows of eggs on the ceiling and the order to the soldiers (187; dozens in episode 77), the two children taken by a crab-like soldier and eaten, and her wanting more. Her record’s gate. Also read: Chapter 186, Chapter 187, Episode 76 (2011).',
+    },
+    78: {
+      source: 'https://hunterxhunter.fandom.com/wiki/Episode_78_(2011)',
+      note: 'Episode 78 and chapter 188: the telepathic summons of the Squadron Leaders, her focus on bearing the King, the request for names and her leave to do as they wish, her fascination with their individuality and her question about human blood, and the three large eggs on the ceiling she will name herself. The ant who asks has no record and Colt and Zazan open later, so no one is named; the nest’s log tells the same scene at this gate and already uses the term Squadron Leaders. Also read: Chapter 188.',
+    },
+    91: {
+      source: 'https://hunterxhunter.fandom.com/wiki/Episode_91_(2011)',
+      note: 'Episode 91 and chapters 212–213: labour (212), the King tearing his way out and her grave wounds, his demand for food, the Squadron Leader killed by his tail as he runs to her, Neferpitou’s answer that she is of no use now, and the white flag to Morel and Knov to save her (213). Colt and Peggy are not named: Colt opens at 214 / 92 and Peggy is the manga’s alone. Also read: Chapter 212, Chapter 213.',
+    },
+    92: {
+      source: 'https://hunterxhunter.fandom.com/wiki/Episode_92_(2011)',
+      note: 'Episode 92 and chapter 215: the surgeons, Colt’s offered organs, the telepathic question about her son and Colt’s answer, her purpose fulfilled, the name Meruem and its meaning, and her death; her deceased status sits at the same pair. Colt’s lie about herbs is the manga’s alone and left out. Also read: Chapter 215.',
+    },
+  },
 }
