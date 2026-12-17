@@ -695,8 +695,9 @@ The books' are Wylla Manderly (301), Barbrey Dustin (304) and Arnolf Karstark
 (284). Their drawings wait for #1950. It steps the Bolton household, Sansa,
 Brienne, Theon, Rickon and Osha in the show, and in the books Jeyne Poole's road
 from Moat Cailin to Stannis's camp, Davos and Robett Glover at White Harbor,
-Lord Wyman, Asha's capture and Stannis's march. Its inventory is
-`docs/content-provenance/game-of-thrones-season-6-north.md`.
+Lord Wyman, Asha's capture and Stannis's march. The check of the earlier records
+(#1985) adds the held-back steps and first visits to five northern places. Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-north.md`.
 
 Its group beyond the Wall (#1951) files the show's Night King, and steps Bran,
 Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
@@ -1169,9 +1170,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1623                                                                                    |
-| Affiliation steps      | 405                                                                                     |
-| Status steps           | 646                                                                                     |
-| Later visits to places | 38                                                                                      |
+| Dated timelines        | 1628                                                                                    |
+| Affiliation steps      | 406                                                                                     |
+| Status steps           | 647                                                                                     |
+| Later visits to places | 43                                                                                      |
 
 <!-- End of the generated counts. -->

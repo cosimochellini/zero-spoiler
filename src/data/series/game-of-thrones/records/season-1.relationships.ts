@@ -36663,7 +36663,7 @@ export const season1Relationships = {
     },
   ],
   // Smalljon opens in the books at Catelyn X (chapter 64) and in the show
-  // only in season 6.
+  // only in "Oathbreaker" (episode 53), checked in #1985.
   'greatjon-umber': [
     { episode: 8, chapter: 54, value: [north.gjRobb, north.gjGreyWind] },
     {
