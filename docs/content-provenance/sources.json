@@ -2452,6 +2452,26 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2020746",
       "contentSha256": "73a975a4abc83fbde0326d2eeaeb3fbaef4afd7b04742e689e6c879b93ce7a6c"
     },
+    "en-Chapter_173.json": {
+      "locale": "en",
+      "title": "Chapter 173",
+      "revision": 2120665,
+      "revisionDate": "2026-06-09T12:05:52Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_173",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2120665",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2120665",
+      "contentSha256": "b2403bb539baead5bfb833160850e6ff3c016cc5ff60482e808d6245abd7e063"
+    },
+    "en-Chapter_174.json": {
+      "locale": "en",
+      "title": "Chapter 174",
+      "revision": 2068888,
+      "revisionDate": "2025-06-27T23:15:33Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_174",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2068888",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2068888",
+      "contentSha256": "d408c1fdfd2d6bd16b2441ae63bcbf96a83aeda6f991299402e47cb383b794aa"
+    },
     "en-Chapter_175.json": {
       "locale": "en",
       "title": "Chapter 175",
@@ -7642,6 +7662,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2101306",
       "contentSha256": "0e28575f261659c56af450c0edc13371c4274bf7720384976130c20c68190d8c"
     },
+    "en-Episode_107.json": {
+      "locale": "en",
+      "title": "Episode 107",
+      "revision": 1784470,
+      "revisionDate": "2021-03-14T21:07:18Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_107",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1784470",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1784470",
+      "contentSha256": "2693d96212a3dc577fc3b664f4316ef01c1e1f2e8e5c7ac48edfe1c944fbc9c1"
+    },
     "en-Episode_1070-821.json": {
       "locale": "en",
       "title": "Episode 1070",
@@ -7701,6 +7731,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2123921",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2123921",
       "contentSha256": "d17eebe40c19061f5d8d6232e110d84b2723793ac4a75d858035717a405aec90"
+    },
+    "en-Episode_108.json": {
+      "locale": "en",
+      "title": "Episode 108",
+      "revision": 2121165,
+      "revisionDate": "2026-06-13T17:37:05Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_108",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2121165",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2121165",
+      "contentSha256": "46734f9759ded29f2094a0d8c50e9fd64063abef4b56ce29efb1ad52c3fb8799"
     },
     "en-Episode_1080.json": {
       "locale": "en",
@@ -15131,6 +15171,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2134070",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2134070",
       "contentSha256": "6d6ea88b5cb11955e9784cb15a482870f0be0b6805e7bb1d8fd2689ba8bafd34"
+    },
+    "en-Smoker/History.json": {
+      "locale": "en",
+      "title": "Smoker/History",
+      "revision": 2140751,
+      "revisionDate": "2026-12-10T15:29:57Z",
+      "url": "https://onepiece.fandom.com/wiki/Smoker/History",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2140751",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2140751",
+      "contentSha256": "ce3f28eb505e401e21fd41713c88d98547c87f3f1333c42f90fb2c7c53b4f5f1"
     },
     "en-Solitaire.json": {
       "locale": "en",
