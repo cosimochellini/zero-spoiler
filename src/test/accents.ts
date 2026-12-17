@@ -167,7 +167,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/nekomamushi@first': [2, OLD],
   'one-piece/whole-cake-island-arc@first': [2, OLD],
   'one-piece/vito@first': [2, OLD],
-  'one-piece/charlotte-linlin@first': [3, OLD],
   'one-piece/charlotte-perospero@first': [2, OLD],
   'one-piece/morgans@first': [2, OLD],
   'one-piece/vinsmoke-niji@first': [2, OLD],
