@@ -96,7 +96,7 @@ It has its own drawing, a point on the map and `filedHere: []`.
 | Place          | Episode | Chapter | Source  | Step                                                     |
 | -------------- | ------- | ------- | ------- | -------------------------------------------------------- |
 | `braavos`      | 42      | 232     | both    | Arya arrives by ship, a boat takes her to the temple     |
-| `volantis`     | 43      | 299     | episode | Tyrion and Varys on the Long Bridge; Jorah seizes Tyrion |
+| `volantis`     | 43      | 294     | episode | Tyrion and Varys on the Long Bridge; Jorah seizes Tyrion |
 | `valyria`      | 45      | 290     | episode | Jorah sails Tyrion through the ruins; the stone men      |
 | `the-citadel`  | 50      | 271     | chapter | Sam arrives and is taken to Marwyn                       |
 | `oldtown`      | 41      | 226     | chapter | the prologue: Pate, the alchemist, the stolen key        |
@@ -161,7 +161,7 @@ Game of Thrones Wiki place it.
 
 ### Ordering numbers
 
-- Hardhome (341) and the Volantis (299) and Valyria (290) visits are the show's
+- Hardhome (341) and the Volantis (294) and Valyria (290) visits are the show's
   alone, ordered by the chapters of _A Dance with Dragons_ their episodes adapt;
   nothing from that book is told.
 - The books-only places take the episode that adapts their chapter, or the

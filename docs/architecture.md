@@ -720,6 +720,8 @@ Harry Strickland (333). Their drawings wait for #1958. A person the books first
 show under another name keeps that name and id; who it is comes as a dated step.
 It steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
 inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
+The waiting pins of the earlier seasons (#1989) add, in the books, Tyrion's
+capture in Selhorys (294) and two visits to Volantis (278 and 299).
 
 Its Riverlands and Iron Islands group (#1959) files no new record: no quoted
 line read names the show's septon Ray or the books' Hoster Blackwood. It steps
@@ -1167,6 +1169,6 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Dated timelines        | 1623                                                                                    |
 | Affiliation steps      | 405                                                                                     |
 | Status steps           | 645                                                                                     |
-| Later visits to places | 36                                                                                      |
+| Later visits to places | 38                                                                                      |
 
 <!-- End of the generated counts. -->

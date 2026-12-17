@@ -63,7 +63,8 @@ const VISITS: {
   source?: 'chapter' | 'episode'
 }[] = [
   { id: 'braavos', episode: 42, chapter: 232 },
-  { id: 'volantis', episode: 43, chapter: 299, source: 'episode' },
+  // #1989: ordered at Tyrion VI, before the books' own visit at 299.
+  { id: 'volantis', episode: 43, chapter: 294, source: 'episode' },
   { id: 'valyria', episode: 45, chapter: 290, source: 'episode' },
   { id: 'the-citadel', episode: 50, chapter: 271, source: 'chapter' },
   { id: 'oldtown', episode: 41, chapter: 226, source: 'chapter' },
