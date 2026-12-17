@@ -971,6 +971,7 @@ export const alabasta: OnePieceSaga = {
       chronicle: alabastaChronicles['nefertari-vivi'],
     },
     'mr-3': {
+      chronicle: alabastaChronicles['mr-3'],
       relationships: alabastaRelationships['mr-3'],
       role: [
         { episode: 70, chapter: 120, value: BW_AGENT_ROLE },
@@ -1126,6 +1127,7 @@ export const alabasta: OnePieceSaga = {
       ],
     },
     'wapol': {
+      chronicle: alabastaChronicles.wapol,
       relationships: alabastaRelationships.wapol,
       role: [
         {
@@ -1211,6 +1213,7 @@ export const alabasta: OnePieceSaga = {
       devilFruit: [{ episode: 79, value: ['munch-munch-fruit'] }],
     },
     'bon-clay': {
+      chronicle: alabastaChronicles['bon-clay'],
       relationships: alabastaRelationships['bon-clay'],
       role: BW_AGENT_ROLE,
       log: {
@@ -1307,6 +1310,7 @@ export const alabasta: OnePieceSaga = {
       ],
     },
     'kureha': {
+      chronicle: alabastaChronicles.kureha,
       relationships: alabastaRelationships.kureha,
       role: { it: 'Dottoressa di Drum', en: 'Doctor of Drum' },
       log: {
@@ -1383,6 +1387,7 @@ export const alabasta: OnePieceSaga = {
       ],
     },
     'hiluluk': {
+      chronicle: alabastaChronicles.hiluluk,
       relationships: alabastaRelationships.hiluluk,
       role: { it: 'Ciarlatano', en: 'Quack doctor' },
       log: {
@@ -1562,6 +1567,7 @@ export const alabasta: OnePieceSaga = {
       chronicle: alabastaChronicles.crocodile,
     },
     'nefertari-cobra': {
+      chronicle: alabastaChronicles['nefertari-cobra'],
       relationships: alabastaRelationships['nefertari-cobra'],
       role: { it: 'Re di Alabasta', en: 'King of Alabasta' },
       log: {
