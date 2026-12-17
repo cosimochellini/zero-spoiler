@@ -992,6 +992,11 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 43, chapter: 74, value: TROUPE }],
     },
     'feitan': {
+      // Pain Packer and its Rising Sun burn Zazan, chapter 229 and episode
+      // 97 (#2146). His Nen row waits for Yorknew's.
+      ability: [
+        { episode: 97, chapter: 229, value: ['pain-packer', 'rising-sun'] },
+      ],
       relationships: yorknewCityRelationships.feitan,
       chronicle: [
         ...yorknewCityChronicles.feitan,
@@ -1081,6 +1086,10 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 45, chapter: 77, value: TROUPE }],
     },
     'phinks': {
+      // He readies Ripper Cyclotron in chapter 225 and kills an Ant with
+      // it in chapter 226, both in episode 96 (#2146).
+      nen: [{ episode: 96, chapter: 225, value: 'unknown' }],
+      ability: [{ episode: 96, chapter: 226, value: ['ripper-cyclotron'] }],
       relationships: yorknewCityRelationships.phinks,
       chronicle: [
         ...yorknewCityChronicles.phinks,
@@ -1116,7 +1125,11 @@ export const yorknewCity: HunterSaga = {
       ],
     },
     'shalnark': {
-      ability: [{ episode: 53, chapter: 98, value: ['black-voice'] }],
+      // Autopilot, chapter 227 and episode 96 (#2146).
+      ability: [
+        { episode: 53, chapter: 98, value: ['black-voice'] },
+        { episode: 96, chapter: 227, value: ['black-voice', 'autopilot'] },
+      ],
       nen: [
         { episode: 53, chapter: 98, value: 'unknown' },
         { episode: 54, chapter: 102, value: 'manipulator', source: 'chapter' },
@@ -1381,6 +1394,22 @@ export const yorknewCity: HunterSaga = {
       ],
     },
     'bonolenov': {
+      // Battle Cantabile: Prologue, chapter 225, and Jupiter, chapter 227,
+      // both in episode 96 (#2146).
+      nen: [{ episode: 96, chapter: 225, value: 'unknown' }],
+      ability: [
+        {
+          episode: 96,
+          chapter: 225,
+          value: ['battle-cantabile-prologue'],
+          source: 'chapter',
+        },
+        {
+          episode: 96,
+          chapter: 227,
+          value: ['battle-cantabile-prologue', 'battle-cantabile-jupiter'],
+        },
+      ],
       chronicle: [
         ...yorknewCityChronicles.bonolenov,
         ...chimeraAntPhase3Chronicles.bonolenov,
