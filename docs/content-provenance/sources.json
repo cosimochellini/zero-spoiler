@@ -17042,6 +17042,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720619",
       "contentSha256": "6d9a479da0359fe978f5cb2228ca2dbf8b288d4a9910107d247f47d499a36f5a"
     },
+    "got-en-Citadel-715793.json": {
+      "locale": "en",
+      "title": "Citadel",
+      "revision": 715793,
+      "revisionDate": "2025-12-29T00:03:50Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Citadel",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=715793",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=715793",
+      "contentSha256": "efd5ac237efbe99c02375367fa16edf14079a0c414cb5f70fc2e087083ccf634"
+    },
     "got-en-Citadel_maester-727998.json": {
       "locale": "en",
       "title": "Citadel maester",
@@ -18061,6 +18071,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=702761",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=702761",
       "contentSha256": "39c0d5d51ef0ce73a9960a29c9d547aa0a56aa2be5626b27ce078458f6f9ae24"
+    },
+    "got-en-Horn_Hill-717704.json": {
+      "locale": "en",
+      "title": "Horn Hill",
+      "revision": 717704,
+      "revisionDate": "2026-01-02T06:53:59Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Horn_Hill",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717704",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717704",
+      "contentSha256": "f46f7dc2c06db6f9e9d2e3167a0a9502ae15ff483adb3964987ec947434009a4"
     },
     "got-en-Hoster_Tully-737689.json": {
       "locale": "en",

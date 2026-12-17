@@ -109,9 +109,9 @@ Steps in the module that first filed each, as episode / site chapter.
   at 247, books only (The Queenmaker: blood streams down her arms; 46 orders
   it); "Princess scarred in a plot to crown her" at 266, books only (The
   Princess in the Tower: Gerold Dayne's blow has left a scar on her face; 49
-  orders it); "Princess sent home to King's Landing" at 49 / 310 ("The Dance of
-  Dragons"; the books' The Watcher, a later threshold kept). Her show death at
-  50 / 344 was filed earlier.
+  orders it); "Princess called home to King's Landing" (reworded by #1991) at 49
+  / 310 ("The Dance of Dragons"; the books' The Watcher, a later threshold
+  kept). Her show death at 50 / 344 was filed earlier.
 - Arys Oakheart (`season-1.ts`, books only): his role becomes a timeline;
   "Princess Myrcella's sworn shield in Dorne" at 239 (The Soiled Knight; 42
   orders it). His death at 247 was filed earlier.

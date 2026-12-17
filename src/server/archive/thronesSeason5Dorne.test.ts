@@ -106,7 +106,7 @@ const STEPS: {
   },
   {
     id: 'myrcella-baratheon',
-    en: 'Princess sent home to King’s Landing',
+    en: 'Princess called home to King’s Landing',
     episode: 49,
     chapter: 310,
   },
@@ -515,7 +515,7 @@ describe('the stage’s edge', () => {
       JSON.stringify('Princess scarred in a plot to crown her'),
     )
     expect(page).not.toContain(
-      JSON.stringify('Princess sent home to King’s Landing'),
+      JSON.stringify('Princess called home to King’s Landing'),
     )
   })
 })
