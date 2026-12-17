@@ -26,6 +26,8 @@ const CAST = [
   'list',
   'eta',
   'elena',
+  // Written by #2080: the manga's alone.
+  'michael',
 ] as const
 
 function characterFor(id: string): Entity {

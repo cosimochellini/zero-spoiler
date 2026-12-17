@@ -551,4 +551,19 @@ export const greedIslandChronicles = {
       },
     },
   ],
+  // Episode 66 shows only a man; the manga's alone, at his own gate.
+  'michael': [
+    {
+      episode: 66,
+      chapter: 148,
+      source: 'chapter',
+      value: {
+        title: { it: 'L’appartamento 603', en: 'Apartment 603' },
+        body: {
+          it: 'Due [[kiriko|Kiriko]] travestiti da esseri umani accompagnano [[killua|Killua]] nella città dell’Esame Hunter e gli dicono di chiedere al citofono dell’appartamento 503 se lì abita Michael. La voce al citofono lo manda al 603. Michael dà a Killua una tessera e gli dice di usarla per comprare qualcosa in un negozio vicino alla stazione. Alla cassa indicano a Killua una porta, e un ascensore lo porta giù fino alla sede dell’esame.',
+          en: 'Two [[kiriko|Kiriko]] disguised as humans lead [[killua|Killua]] to the town of the Hunter Exam and tell him to ask at the intercom of apartment 503 whether Michael lives there. The voice on the intercom sends him to 603. Michael gives Killua a card and tells him to use it to buy something at a shop by the station. The cashier points Killua to a door, and a lift takes him down to the exam site.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>

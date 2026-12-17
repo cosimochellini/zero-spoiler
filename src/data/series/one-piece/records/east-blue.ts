@@ -1172,7 +1172,14 @@ export const eastBlue: OnePieceSaga = {
         it: 'In città la gente trasale a sentire il suo nome. Da nove giorni è legato a un palo nel cortile della base senza mangiare: ha fermato il lupo di Hermeppo che aggrediva una bambina, e Hermeppo lo ha fatto legare promettendogli di lasciarlo andare se resiste un mese. Quando uno sconosciuto con un cappello di paglia gli chiede di entrare nella sua ciurma, rifiuta: non diventerà un pirata, perché ha qualcosa di suo da fare.',
         en: 'People in the town flinch at his name. For nine days he has been tied to a post in the yard of the base without food: he stopped Helmeppo’s wolf from attacking a little girl, and Helmeppo had him tied up with a promise to let him go if he lasted a month. When a stranger in a straw hat asks him to join his crew, he refuses: he will not become a pirate, because he has something of his own to do.',
       },
-      status: [{ episode: 2, value: 'alive' }],
+      status: [
+        { episode: 2, value: 'alive' },
+        // Episode 74 adapts chapter 121, where Mr. 5 tells Luffy he has caught
+        // him and Nami and they sit in Mr. 3’s wax on the candle stand (#2144).
+        { episode: 74, chapter: 121, value: 'captured' },
+        // Episode 76 adapts chapter 126, where the burning wax frees him.
+        { episode: 76, chapter: 126, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 2,
@@ -1567,6 +1574,11 @@ export const eastBlue: OnePieceSaga = {
       },
       status: [
         { episode: 5, value: 'alive' },
+        // Episode 74 adapts chapter 121, where Mr. 5 tells Luffy he has caught
+        // her and Zoro and they sit in Mr. 3’s wax on the candle stand (#2144).
+        { episode: 74, chapter: 121, value: 'captured' },
+        // Episode 76 adapts chapter 126, where the burning wax frees her.
+        { episode: 76, chapter: 126, value: 'alive' },
         // Episode 1177 adapts chapter 1147, where Gunko brings her to Sommers
         // bound in arrows (#1554). Only the manga has freed her yet (ch. 1173).
         { episode: 1177, chapter: 1147, value: 'captured' },
