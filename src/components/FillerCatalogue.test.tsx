@@ -59,7 +59,7 @@ const groups: FillerGroup[] = [
   {
     ...at(144),
     current: false,
-    name: 'Skypiea',
+    name: '',
     runs: [{ name: undefined, rows: [covered(196, '3'), covered(197, '4')] }],
   },
 ]
@@ -123,7 +123,7 @@ describe('FillerCatalogue', () => {
         '2 more entries later in the story · next at episodes 196, 197',
       ),
     ).toBeInTheDocument()
-    expect(screen.getByText('Skypiea')).toBeInTheDocument()
+    expect(screen.getByText('Arc under fog')).toBeInTheDocument()
   })
 })
 
@@ -195,7 +195,7 @@ describe('FillerRanges', () => {
       <FillerRanges
         groups={[
           { ...at(45), name: 'Loguetown', ranges: [{ first: 54, last: 60 }] },
-          { ...at(92), name: 'Alabasta', ranges: [{ first: 102, last: 102 }] },
+          { ...at(92), name: '', ranges: [{ first: 102, last: 102 }] },
         ]}
         mode="season"
       />,
@@ -206,7 +206,7 @@ describe('FillerRanges', () => {
     expect(screen.getByText('S01E54–S01E60')).toBeInTheDocument()
     expect(screen.getByText('7 episodes')).toBeInTheDocument()
     expect(screen.getByText('1 episode')).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Alabasta' })).toBeVisible()
+    expect(screen.getByRole('heading', { name: 'Arc under fog' })).toBeVisible()
     expect(screen.getByText('S04E10').closest('a')).toHaveAttribute(
       'href',
       '#ep-102',

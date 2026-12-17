@@ -1,6 +1,5 @@
 import type { FillerArc, ReaderArchive } from '~/data/features'
 import type { Entity } from '~/data/types'
-import type { Locale } from '~/i18n/locales'
 import type {
   FillerGroup,
   FillerMark,
@@ -33,9 +32,8 @@ import type { Reader } from './reader.server'
  *
  * The skip ranges and the strip are numbers and kinds only. They are sent
  * whatever the bookmark, because "episodes 54–60 are filler" names nothing.
- * The names of the sagas, canon and filler, are always shown too (owner,
- * 2026-10-10): a reader finds their way by them, and the titles and plots
- * under them still wait for the bookmark.
+ * Filler arc names stay public. Canon arc names wait for the bookmark
+ * in both the catalogue and the skip ranges.
  */
 
 const byArc = new WeakMap<ReaderArchive, Chunk<Entity | undefined, Indexed>[]>()
@@ -74,8 +72,8 @@ function runOf(
 }
 
 /** A canon arc's name, in the page's locale. */
-function arcName(arc: Entity | undefined, locale: Locale): string {
-  return arc?.name[locale] ?? ''
+function arcName(arc: Entity | undefined, look: Looker): string {
+  return arc !== undefined && look.sees(arc) ? arc.name[look.locale] : ''
 }
 
 /** The catalogue: one group per canon arc, the reader's own one current. */
@@ -88,7 +86,7 @@ function groupsFor(look: Looker): FillerGroup[] {
     return {
       ...arcGateOf(chunk.key),
       current: at === current,
-      name: arcName(chunk.key, look.locale),
+      name: arcName(chunk.key, look),
       runs: chunkBy(chunk.items, (item) => fillerArcOf(item, look)).map((run) =>
         runOf(run, look),
       ),
@@ -103,11 +101,7 @@ function skipGroupsFor(look: Looker): SkipGroup[] {
   for (const { key, items } of chunksFor(look)) {
     const ranges = skipRangesOf(items.map((item) => item.entry))
     if (ranges.length > 0) {
-      groups.push({
-        ...arcGateOf(key),
-        name: arcName(key, look.locale),
-        ranges,
-      })
+      groups.push({ ...arcGateOf(key), name: arcName(key, look), ranges })
     }
   }
 

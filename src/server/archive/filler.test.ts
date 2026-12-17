@@ -99,13 +99,13 @@ describe('consecutive filler chunks', () => {
 })
 
 describe('the filler page', () => {
-  it('covers every row without a bookmark, and still names every saga', () => {
+  it('covers every row without a bookmark, including canon arc names', () => {
     const page = fillerPage(null, 'en')
     const runNames = page.groups.flatMap((group) => runNamesOf(group))
 
     expect(slots(page)).toHaveLength(FILLER.length)
     expect(slots(page).every((slot) => !slot.open)).toBe(true)
-    expect(page.groups.every((group) => group.name !== '')).toBe(true)
+    expect(page.groups.every((group) => group.name === '')).toBe(true)
     expect(runNames).toContain('G-8')
     expect(runNames).toContain('Uta’s Past')
   })
@@ -177,13 +177,16 @@ describe('the filler page', () => {
     }
   })
 
-  it('groups the skip ranges by saga, named at every bookmark', () => {
-    const none = fillerPage(null, 'it').skipGroups
+  it('keeps skip links but withholds future canon names across the guide', () => {
+    const page = fillerPage(ep(45), 'en')
+    const payload = JSON.stringify(page)
 
-    expect(none[0]?.name).toBe('Rogue Town')
-    expect(none.at(-1)?.name).toBe('Saga del Paese di Wano')
-    expect(fillerPage(ep(200), 'it').skipGroups).toStrictEqual(none)
-    expect(rangesOf(ep(200))).toStrictEqual(rangesOf(null))
+    expect(payload).not.toContain('Enies Lobby')
+    expect(payload).toContain('G-8')
+    expect(page.skipGroups.at(-1)?.name).toBe('')
+    expect(page.skipGroups[0]?.ranges).toContainEqual({ first: 54, last: 60 })
+    expect(rangesOf(ep(45))).toStrictEqual(rangesOf(ep(LAST_AIRED)))
+    expect(fillerPage(ep(200), 'it').skipGroups[0]?.name).toBe('Rogue Town')
   })
 
   it('opens the reader’s own saga and no other', () => {
