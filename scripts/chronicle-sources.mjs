@@ -446,7 +446,7 @@ export const CHRONICLE_SOURCES = {
     },
     420: {
       source: 'https://onepiece.fandom.com/wiki/Episode_420',
-      note: 'Corrected from 419–420 to 420: Usopp lands, is attacked by a beetle, saved by a giant of the island, attacked by man-eating plants, and told the island is the Swindling Forest — all resolves in 420. The giant isn’t a filed character, so he’s described generically.',
+      note: 'Corrected from 419–420 to 420. Cut to what both media show (#2143), checked against Chapter 524 (https://onepiece.fandom.com/wiki/Chapter_524) and Heracles (https://onepiece.fandom.com/wiki/Heracles, Qref chap=524 ep=420): Heracles kills the beetle and introduces himself, a man-eating plant attacks while Usopp looks at a strange fruit, Heracles saves him again. Dropped as anime-only or unconfirmed in the chapter: the echo, eating the beetle on the spot, the bite into the fruit, the swarm of plants, and the Swindling Forest and Greenstone names (Chapter 524 names only the Boin Archipelago; Greenstone is cited only by Episode 420 and an unreferenced Usopp/History line). Heracles is filed at 420/524, so he is named.',
     },
     515: {
       source: 'https://onepiece.fandom.com/wiki/Episode_515',
@@ -614,11 +614,11 @@ export const CHRONICLE_SOURCES = {
     },
     88: {
       source: 'https://onepiece.fandom.com/wiki/Episode_88',
-      note: 'Chopper’s solo fight against Chessmarimo, cycling through Guard, Brain and Arm Point, resolves within this one episode, before he formally joins the crew (ep 95).',
+      note: 'Chopper’s solo fight against Chessmarimo, cycling through Guard, Brain and Arm Point, resolves within this one episode, before he formally joins the crew (91/154). Chapter (#2143): 149, where Chopper’s kick to the chin knocks Chessmarimo out and Luffy, watching, loses Wapol (https://onepiece.fandom.com/wiki/Chapter_149).',
     },
-    95: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_95',
-      note: 'Filed late: the flag (87), the shut-up-and-come line (89), the knives (90), the sakura (91). The dossier files the crew at 91.',
+    91: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_91',
+      note: 'Moved from 95 (#2143): the last event, Chopper aboard the Going Merry as the crew’s doctor, is episode 91 and Chapter 154 (https://onepiece.fandom.com/wiki/Chapter_154); the shut-up-and-come line, the knives and the sakura are episode 90 and Chapters 152–153. Pinned at 154; the chapter table is unchanged by the pin (archive:table). The dossier files the crew at 90/152.',
     },
     162: {
       source: 'https://onepiece.fandom.com/wiki/Episode_162',
@@ -790,7 +790,7 @@ export const CHRONICLE_SOURCES = {
     },
     418: {
       source: 'https://onepiece.fandom.com/wiki/Episode_418',
-      note: "Corrected from the issue's guess of exploring Vegapunk's lab (that starts at ep 508, already told by the existing 514 entry): 418 has Franky flung onto the snow island by Kuma, mistaken for game by a hunter and his grandson, and given an unwanted comic personality shift by tea at the local hospital — resolves within this episode.",
+      note: 'Cut to what both media show (#2143): Chapter 523, pages 16–17 (https://onepiece.fandom.com/wiki/Chapter_523), and episode 418 share the landing on the snow island, the cyborg dog that takes him for prey, the warm clothes he refuses and the dance (Kitton and Taroimo, Qref chap=523 page=16-17 ep=418). The hospital and the tea are anime-only (Episode 418, Anime Notes; Kitton, Anime and Manga Differences), so the story no longer tells them.',
     },
     514: {
       source: 'https://onepiece.fandom.com/wiki/Episode_514',
@@ -852,7 +852,7 @@ export const CHRONICLE_SOURCES = {
     },
     421: {
       source: 'https://onepiece.fandom.com/wiki/Episode_421',
-      note: 'Last episode of the Amazon Lily Arc: Brook, blown away by Kuma’s attack, lands on Namakura Island and is mistaken for a demon by cultists seeking revenge on the Longarm Tribe — resolves fully within this episode.',
+      note: 'Last episode of the Amazon Lily Arc: Brook, blown away by Kuma’s attack, lands on Namakura Island and is mistaken for a demon by cultists seeking revenge on the Longarm Tribe — resolves fully within this episode. Both media (#2143): Chapter 524 (https://onepiece.fandom.com/wiki/Chapter_524) and Brook/History (Qref chap=524 ep=421) show the ritual, the frightened girl, the panties brought for fear the demon goes back, men’s included. The unsourced gratitude and the whole village became the cult.',
     },
     515: {
       source: 'https://onepiece.fandom.com/wiki/Episode_515',
@@ -1433,6 +1433,10 @@ export const CHRONICLE_SOURCES = {
     67: {
       source: 'https://onepiece.fandom.com/wiki/Episode_67',
       note: 'Threshold entry. Her real name slips out to the Unluckies, and the crew of five agrees to escort her home, both within this episode.',
+    },
+    73: {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_120',
+      note: 'Chapter_120 long summary: Mr. 5 and Miss Valentine come out of the woods with a beaten Karoo (Episode_73: they hit him repeatedly; why is the chapter’s alone, so left out), Usopp and Vivi attack, Vivi attacks Mr. 5, he overwhelms her with an explosion and grabs her by the neck, and says he will not kill her but take her to Mr. 3 on his orders (the chapter notes say the pair “capture Vivi”). Episode_73 short summary: the two Officer Agents quickly defeat Usopp and Vivi; Episode_74 starts at chapter 121 page 2 (box), so episode 73 holds the rest of chapter 120. Nami History (Qref chap=120 ep=73) and Vivi History (Qref chap=120 chap2=121 ep=73 ep2=74) agree. Her captured status opens at 73 / 120 (#2144). https://onepiece.fandom.com/wiki/Episode_73',
     },
     80: {
       source: 'https://onepiece.fandom.com/wiki/Episode_80',
@@ -3742,15 +3746,19 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'brogy': {
-    71: {
+    '71': {
       source: 'https://onepiece.fandom.com/wiki/Episode_71',
       note: 'Episode_71 short summary: Nami and Usopp meet Brogy, who asks for alcohol, beheads the T. rex that bit him, introduces himself as Elbaph’s strongest warrior, treats them as guests and roasts dinosaur meat while they play dead; elsewhere Dorry tells Luffy about the duel that has lasted a hundred years and resumes whenever the volcano erupts. Chapter_116, which the episode adapts, gives the same scenes. The record opens here, so the chronicle opens here.',
     },
-    77: {
+    '76:126': {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_126',
+      note: 'Chapter alone (#2144). Chapter_122: Mr. 3 drives four wax swords through Brogy’s hands and feet (the anime uses wax shackles instead: Little Garden Arc page, Brogy Breaking Free). Chapter_125 and Chapter_126 long summaries: Luffy lights the oiled rope with Mr. 3’s burning hair, the fire frees Nami, Vivi and Zoro, Nami and Vivi beat Miss Valentine and Zoro beats Mr. 5, then Brogy, having freed himself from the wax swords, approaches the Straw Hats and says two enemies are yet to be beaten. No summary of Episode_76 shows him free (he is only in its cast list), so the story is the chapter’s alone, ordered at episode 76, and his alive status opens at 77 / 126, where Episode_77 opens with him mourning Dorry. https://onepiece.fandom.com/wiki/Episode_76',
+    },
+    '77': {
       source: 'https://onepiece.fandom.com/wiki/Episode_77',
       note: 'Episode 77: Brogy mourns Dorry, Dorry wakes up, and the giants kill the Island Eater as it swallows the Going Merry, opening the way to Alabasta. In the manga Dorry wakes in chapter 127 and the strike through the fish is chapter 129 (“a powerful attack which pierces the monster from end to end”), so the story takes 129. The weapons breaking is told at the start of episode 78, so it is left out. https://onepiece.fandom.com/wiki/Chapter_129',
     },
-    1180: {
+    '1180': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1180',
       note: 'Episode_1180 short summary: Im (spelled Imu on the wiki), noting that Elbaph has had no king since Harald died, decides to turn Dorry and Brogy into demons, the nearby members of the Giant Warrior Pirates are transformed too and all are ordered to kill Jarul, who refuses to flee. Chapter_1150 (pages 2 to 15): the magic circle, Brogy grabbing Gunko’s body, Im shooting off his hand, the magic circle binding him to a pact that trades lifespan for immortality and strength, and Im speaking through Gunko’s body. The Brogy page says his left hand; the chapter says hand, and the story follows the chapter. Dorry has no chronicle of his own: his transformation is told in this story.',
     },

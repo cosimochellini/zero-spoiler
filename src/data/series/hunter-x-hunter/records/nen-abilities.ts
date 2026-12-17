@@ -251,6 +251,105 @@ export const NEN_ABILITIES: FiledAbilities = {
       en: 'After a blow from the user, part of the target’s face is gone, as if swallowed by a dark hole.',
       it: 'Dopo un colpo di chi usa l’abilità, una parte del volto del bersaglio sparisce, come inghiottita da un buco scuro.',
     }),
+    // Chimera Ant, chapters 223–260 (#2146): each opens where the story
+    // first shows it, and none is typed by then. Living Dead Dolls is named
+    // only in chapter 269, so its summary tells what the first scene shows.
+    ability(['queen-shot', 'Queen Shot'], [96, 224, 'teal'], {
+      en: 'A sting in the neck injects Chimera Ant genes into a captured human. He turns into a hybrid at once and swears loyalty to the user.',
+      it: 'Una puntura al collo inietta i geni delle formichimere in un umano catturato. Lui si trasforma subito in un ibrido e giura fedeltà a chi usa l’abilità.',
+    }),
+    ability(
+      ['battle-cantabile-prologue', 'Battle Cantabile: Prologue'],
+      [96, 225, 'teal'],
+      {
+        en: 'The user dances, and music sounds from the holes pierced through his body. The melody turns into strength, and he strikes with a spear he conjures.',
+        it: 'Chi usa l’abilità danza, e dai fori che gli attraversano il corpo esce musica. La melodia diventa forza, e lui colpisce con una lancia che evoca.',
+      },
+    ),
+    ability(['ripper-cyclotron', 'Ripper Cyclotron'], [96, 226, 'teal'], {
+      en: 'The user winds his arm round and round, counting the turns. The more turns, the harder the punch: at fifteen, it kills an Ant.',
+      it: 'Chi usa l’abilità fa ruotare il braccio contando i giri. Più giri, più forte il pugno: a quindici uccide una formichimera.',
+    }),
+    ability(
+      ['dance-of-the-serpents-bite', 'Dance of the Serpent’s Bite'],
+      [96, 226, 'teal'],
+      {
+        en: 'A paper fan whips up a wind that carries confetti onto the opponent. Moved by the user’s aura, the paper cuts the opponent apart.',
+        it: 'Un ventaglio di carta solleva un vento che porta coriandoli addosso all’avversario. Mossi dall’aura di chi usa l’abilità, i pezzi di carta lo fanno a pezzi.',
+      },
+    ),
+    ability(['autopilot', 'Autopilot'], [96, 227, 'teal'], {
+      en: 'The user stabs one of his own antennas into himself and switches it to autopilot from his phone. Bursting with aura, he does not remember what he does, and afterwards his body aches for days.',
+      it: 'Chi usa l’abilità si pianta addosso una delle sue antenne e la mette in pilota automatico dal cellulare. Pieno di aura, non ricorda ciò che fa, e dopo il corpo gli fa male per giorni.',
+    }),
+    ability(
+      ['battle-cantabile-jupiter', 'Battle Cantabile: Jupiter'],
+      [96, 227, 'teal'],
+      {
+        en: 'Another piece of the same dance calls up a huge boulder that looks like the planet Jupiter. It chases the opponent, crushes them and leaves a crater.',
+        it: 'Un altro brano della stessa danza evoca un enorme macigno simile al pianeta Giove, che insegue l’avversario, lo schiaccia e lascia un cratere.',
+      },
+    ),
+    ability(['love-shower', 'Love Shower'], [97, 227, 'teal'], {
+      en: 'From the ceiling, the user casts a net of silk that closes on the target from every side.',
+      it: 'Dal soffitto, chi usa l’abilità lancia una rete di seta che si chiude sul bersaglio da ogni lato.',
+    }),
+    ability(['pain-packer', 'Pain Packer'], [97, 229, 'teal'], {
+      en: 'Once he is hurt, the user’s aura surges and a suit covers him from head to toe. The pain he has taken is paid back as heat.',
+      it: 'Quando viene ferito, l’aura di chi usa l’abilità cresce e una tuta lo copre dalla testa ai piedi. Il dolore subito viene restituito sotto forma di calore.',
+    }),
+    ability(['rising-sun', 'Rising Sun'], [97, 229, 'teal'], {
+      en: 'A ball like a small sun rises over the opponent and slowly burns them to death. The more the user has been hurt, the hotter it burns.',
+      it: 'Una palla simile a un piccolo sole si alza sopra l’avversario e lo brucia lentamente a morte. Più chi usa l’abilità è stato ferito, più brucia.',
+    }),
+    ability(['fleadom', 'Fleadom'], [100, 236, 'teal'], {
+      en: 'From far away on a high cliff, a large rifle fires fleas shaped like bullets.',
+      it: 'Da lontano, in cima a un’alta scogliera, un grosso fucile spara pulci a forma di proiettile.',
+    }),
+    ability(
+      ['satellite-dragonflies', 'Satellite Dragonflies'],
+      [100, 237, 'teal'],
+      {
+        en: 'Dragonflies fly out over the area the user watches from high above.',
+        it: 'Delle libellule volano sulla zona che chi usa l’abilità sorveglia dall’alto.',
+      },
+    ),
+    ability(['super-eye', 'Super Eye'], [100, 237, 'teal'], {
+      en: 'The user sees through the eyes of his dragonflies, from many points of view at once, and gives the target’s position as coordinates on a grid.',
+      it: 'Chi usa l’abilità vede attraverso gli occhi delle sue libellule, da molti punti di vista insieme, e indica la posizione del bersaglio con le coordinate di una griglia.',
+    }),
+    ability(['living-dead-dolls', 'Living Dead Dolls'], [101, 238, 'teal'], {
+      en: 'The user hides inside a human body and moves it as if it were his own. When the body is struck down, he comes out of it.',
+      it: 'Chi usa l’abilità si nasconde dentro un corpo umano e lo muove come se fosse il suo. Quando il corpo viene colpito a morte, ne esce.',
+    }),
+    ability(['perfect-plan', 'Perfect Plan'], [102, 242, 'teal'], {
+      en: 'While the user holds his breath, nobody notices him, not even someone touching him.',
+      it: 'Finché chi usa l’abilità trattiene il respiro, nessuno si accorge di lui, nemmeno chi lo sta toccando.',
+    }),
+    ability(['gods-accomplice', 'God’s Accomplice'], [102, 243, 'teal'], {
+      en: 'While the user holds his breath, whoever he touches goes unnoticed too.',
+      it: 'Finché chi usa l’abilità trattiene il respiro, anche chi lui tocca passa inosservato.',
+    }),
+    ability(['rental-pod', 'Rental Pod'], [104, 248, 'teal'], {
+      en: 'A small device with a display holds the names of those whose abilities the user may borrow. Through it, he borrows one and uses it as his own for a while.',
+      it: 'Un piccolo dispositivo con un display contiene i nomi di chi può prestare un’abilità a chi lo usa. Tramite il dispositivo, lui ne prende in prestito una e la usa come propria per un po’.',
+    }),
+    ability(['scream', 'Scream'], [106, 251, 'teal'], {
+      en: 'The user puts his hands together and opens a portal between them. It closes round an Ant’s head and cuts it off.',
+      it: 'Chi usa l’abilità congiunge le mani e apre un portale fra di esse. Il portale si chiude attorno alla testa di una formichimera e la stacca.',
+    }),
+    ability(['inamura', 'Inamura'], [107, 253, 'teal'], {
+      en: 'On rainy days only: a small harpoon and a surfboard appear in the user’s hands, and a flood of water bursts in for him to ride.',
+      it: 'Solo nei giorni di pioggia: nelle mani di chi usa l’abilità compaiono un piccolo arpione e una tavola da surf, e irrompe un’ondata d’acqua da cavalcare.',
+    }),
+    ability(['tornave', 'Tornave'], [107, 253, 'teal'], {
+      en: 'The water turns into a whirlpool whose current holds the opponent and spins them round.',
+      it: 'L’acqua forma un vortice la cui corrente trattiene l’avversario e lo fa girare su sé stesso.',
+    }),
+    ability(['big-wall', 'Big Wall'], [107, 254, 'teal'], {
+      en: 'The water under the user swells into a giant wave that crashes down on the opponent and holds them under.',
+      it: 'L’acqua sotto chi usa l’abilità si gonfia in un’onda gigantesca che si abbatte sull’avversario e lo tiene sott’acqua.',
+    }),
     // Election (#2096): both open where the story first shows them (#924),
     // and neither is typed by then. Needle People is named there too; Rider's
     // High is named at episode 143 / chapter 329.

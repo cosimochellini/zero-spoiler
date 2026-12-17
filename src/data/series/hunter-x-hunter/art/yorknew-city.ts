@@ -319,6 +319,19 @@ const VASE_DEPTH: Stroke = {
 }
 
 /**
+ * The long spear Bonolenov conjures with Battle Cantabile: Prologue,
+ * standing upright, its blade and shaft in tint. His Battle Cantabile
+ * stages and the ability's drawing keep it.
+ */
+export const BONOLENOV_SPEAR: Stroke[] = [
+  {
+    d: 'M101 46 L106 178 M100 46 C93 38 93 20 101 6 C109 20 109 38 102 46 Z',
+    role: 'accent',
+  },
+  { d: 'M101 12 V40 M97 52 H105 M97 57 H106', role: 'soft' },
+]
+
+/**
  * One of Bonolenov's boxing gloves lying on its side, its thumb and cuff:
  * his first drawing and his Battle Cantabile stage keep it.
  */
@@ -641,6 +654,35 @@ const PHINKS_NEMES: Stroke[] = [
     role: 'soft',
   },
   { d: 'M100 80 l8 -5 M101 94 l8 -5 M103 106 l6 -4', role: 'ambient' },
+]
+
+/**
+ * Phinks's fist from the front, its knuckles and folded thumb soft, and
+ * the forearm under it: his Ripper Cyclotron stage and the ability's
+ * drawing keep it.
+ */
+export const PHINKS_FIST: Stroke[] = [
+  {
+    d: 'M94 112 C94 104 106 104 106 112 C106 104 118 104 118 112 C118 104 130 104 130 112 C130 104 142 104 142 112 V134 C142 144 132 148 118 148 C104 148 94 144 94 134 Z',
+  },
+  {
+    d: 'M106 112 V122 M118 112 V122 M130 112 V122 M94 128 C104 124 114 126 120 132',
+    role: 'soft',
+  },
+  { d: 'M104 147 L100 176 M132 147 L136 176' },
+]
+
+/**
+ * One of Shalnark's antennas, tip down at the origin, a demon's head with
+ * spread wings at its top: his Autopilot stage and the ability's drawing
+ * keep it.
+ */
+export const SHALNARK_ANTENNA: Stroke[] = [
+  { d: 'M0 0 L-2 -40 H2 Z' },
+  {
+    d: 'M-5 -40 C-6 -48 6 -48 5 -40 M-4 -46 L-7 -52 L-2 -48 M4 -46 L7 -52 L2 -48 M-4 -44 C-10 -50 -18 -50 -22 -46 C-18 -44 -16 -42 -16 -40 C-12 -42 -8 -42 -5 -41 M4 -44 C10 -50 18 -50 22 -46 C18 -44 16 -42 16 -40 C12 -42 8 -42 5 -41',
+    role: 'soft',
+  },
 ]
 
 export const YORKNEW_CITY_DRAWINGS = {
@@ -1260,16 +1302,7 @@ export const yorknewCityRedrawn: Redrawings = {
       chapter: 227,
       value: [
         ...SHALNARK_GEAR,
-        ...moved(
-          [
-            { d: 'M0 0 L-2 -40 H2 Z' },
-            {
-              d: 'M-5 -40 C-6 -48 6 -48 5 -40 M-4 -46 L-7 -52 L-2 -48 M4 -46 L7 -52 L2 -48 M-4 -44 C-10 -50 -18 -50 -22 -46 C-18 -44 -16 -42 -16 -40 C-12 -42 -8 -42 -5 -41 M4 -44 C10 -50 18 -50 22 -46 C18 -44 16 -42 16 -40 C12 -42 8 -42 5 -41',
-              role: 'soft',
-            },
-          ],
-          'translate(44 96) scale(1.3)',
-        ),
+        ...moved(SHALNARK_ANTENNA, 'translate(44 96) scale(1.3)'),
         {
           d: 'M18 34 l-8 -6 M70 34 l8 -6 M14 62 h-10 M74 62 h10 M24 86 l-8 6 M64 86 l8 6 M44 14 v-10',
           role: 'ambient',
@@ -1313,14 +1346,7 @@ export const yorknewCityRedrawn: Redrawings = {
           PHINKS_NEMES,
           'translate(46 70) scale(0.55) translate(-80 -88)',
         ),
-        {
-          d: 'M94 112 C94 104 106 104 106 112 C106 104 118 104 118 112 C118 104 130 104 130 112 C130 104 142 104 142 112 V134 C142 144 132 148 118 148 C104 148 94 144 94 134 Z',
-        },
-        {
-          d: 'M106 112 V122 M118 112 V122 M130 112 V122 M94 128 C104 124 114 126 120 132',
-          role: 'soft',
-        },
-        { d: 'M104 147 L100 176 M132 147 L136 176' },
+        ...PHINKS_FIST,
         {
           d: 'M84 104 C78 80 122 66 148 86 M154 104 C160 126 154 148 144 158 M86 152 C78 142 76 132 78 120',
           role: 'ambient',

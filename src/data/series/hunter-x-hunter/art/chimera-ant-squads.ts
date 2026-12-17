@@ -91,6 +91,30 @@ const HAGYA_FOOT: Stroke[] = [
   { d: 'M96 138 l6 -4 M100 146 l6 -4', role: 'ambient' },
 ]
 
+/**
+ * Zazan's scorpion tail arched over, its rings soft, the bulb and barbed
+ * stinger in tint and the underside hatched. Her drawing, her death and
+ * Queen Shot's drawing keep it.
+ */
+export const ZAZAN_TAIL: Stroke[] = [
+  { d: 'M26 146 C20 102 34 52 74 38 C100 30 122 38 128 56' },
+  { d: 'M56 148 C50 110 58 72 80 62 C96 56 108 60 114 68' },
+  {
+    d: 'M25 124 Q40 118 53 126 M28 100 Q42 94 54 102 M38 78 Q50 74 60 84 M54 54 Q64 56 70 68 M78 38 Q82 50 84 62 M102 34 Q102 46 100 58',
+    role: 'soft',
+  },
+  {
+    d: 'M128 56 C142 64 142 88 128 96 C118 100 108 90 114 68 M121 98 C116 110 104 114 92 112 C102 108 108 102 112 94',
+    role: 'accent',
+  },
+  { d: 'M122 66 Q130 72 130 84', role: 'soft' },
+  {
+    d: 'M58 138 l6 -3 M58 122 l6 -3 M60 106 l6 -3 M64 90 l6 -3 M72 76 l6 -4',
+    role: 'ambient',
+  },
+  { d: 'M116 86 l5 -4 M120 92 l5 -4', role: 'ambient' },
+]
+
 /** The colony’s squad leaders and officers (#1021). */
 export const CHIMERA_ANT_SQUADS_DRAWINGS = {
   // Zazan's scorpion tail arched over from the small of her back, its
@@ -99,22 +123,7 @@ export const CHIMERA_ANT_SQUADS_DRAWINGS = {
   // Cheetu reports on, chapter 189, and who stings Pokkle, episode 80. No
   // heart is drawn on the bulb.
   zazan: [
-    { d: 'M26 146 C20 102 34 52 74 38 C100 30 122 38 128 56' },
-    { d: 'M56 148 C50 110 58 72 80 62 C96 56 108 60 114 68' },
-    {
-      d: 'M25 124 Q40 118 53 126 M28 100 Q42 94 54 102 M38 78 Q50 74 60 84 M54 54 Q64 56 70 68 M78 38 Q82 50 84 62 M102 34 Q102 46 100 58',
-      role: 'soft',
-    },
-    {
-      d: 'M128 56 C142 64 142 88 128 96 C118 100 108 90 114 68 M121 98 C116 110 104 114 92 112 C102 108 108 102 112 94',
-      role: 'accent',
-    },
-    { d: 'M122 66 Q130 72 130 84', role: 'soft' },
-    {
-      d: 'M58 138 l6 -3 M58 122 l6 -3 M60 106 l6 -3 M64 90 l6 -3 M72 76 l6 -4',
-      role: 'ambient',
-    },
-    { d: 'M116 86 l5 -4 M120 92 l5 -4', role: 'ambient' },
+    ...ZAZAN_TAIL,
     { d: 'M10 156 Q40 140 74 154', role: 'soft' },
     { d: 'M4 160 H156', role: 'ambient', dashed: true },
     shadow(80, 170, 50),
@@ -283,7 +292,7 @@ export const chimeraAntSquadsRedrawn: Redrawings = {
       value: [
         ...moved(
           [
-            ...CHIMERA_ANT_SQUADS_DRAWINGS.zazan.slice(0, 7),
+            ...ZAZAN_TAIL,
             {
               d: 'M26 146 l4 6 l4 -5 l4 6 l4 -5 l4 6 l4 -5 l4 6 l3 -5',
               role: 'soft',

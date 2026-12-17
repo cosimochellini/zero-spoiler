@@ -31,7 +31,9 @@ const PLACES: {
 }[] = [
   { id: 'house-of-black-and-white', episode: 42, chapter: 232 },
   { id: 'water-gardens', episode: 42, chapter: 228 },
-  { id: 'hardhome', episode: 48, chapter: 341, source: 'episode' },
+  // #1984: the books' side opens at Jon VIII of A Dance with Dragons, where
+  // Jon names it to his officers.
+  { id: 'hardhome', episode: 48, chapter: 311 },
   { id: 'castle-stokeworth', episode: 42, chapter: 250, source: 'episode' },
   { id: 'pebbleton', episode: 41, chapter: 227, source: 'chapter' },
   { id: 'hammerhorn', episode: 41, chapter: 227, source: 'chapter' },

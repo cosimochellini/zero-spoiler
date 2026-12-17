@@ -310,6 +310,9 @@ Chimera Ant files its first chapters' cast in #2095, through chapter 222: Water
 Divination tells Rammot's (Enhancer) and Neferpitou's (Specialist) at chapter
 198, Palm is told an Enhancer (chapter 200) and Shoot a Manipulator (chapter
 212); Kite, Pokkle, Knov, Morel, Knuckle, Colt and Netero stay "not yet known".
+#2146 files chapters 223–260: Zazan, Bonolenov, Phinks, Pike (in the manga
+alone), Flutter, Ikalgo, Meleoron, Cheetu, Shaiapouf, Hagya and Komugi stay "not
+yet known", and so does Meruem, whose row is the anime's alone (episode 108).
 The Election files its cast's in #2096: Killua guesses Leorio is an Emitter
 (chapter 326 / episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
 stay "not yet known". Kakin files its first chapters' cast in #2097, through
@@ -320,9 +323,9 @@ known". Later chapters' types are filed in #2162.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
 and Yorknew City at their own gates (#924), those of Greed Island (#2094), those
-Chimera Ant first shows through chapter 222 (#2095), those of the Election
-(#2096), and those Kakin first shows through chapter 370 (#2097), with the two
-the Election shows before Kakin names them.
+Chimera Ant first shows through chapter 222 (#2095) and through chapter 260
+(#2146), those of the Election (#2096), and those Kakin first shows through
+chapter 370 (#2097), with the two the Election shows before Kakin names them.
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -339,7 +342,7 @@ fog band for every covered ability, so a band never says a covered ability's
 type; an ability's own page is its stage and its reached users.
 `hasPage(series, 'abilities')` follows `kinds.includes('ability')`, and Hunter x
 Hunter declares the kind for its Heavens Arena, Yorknew City (#924), Greed
-Island (#2094), Chimera Ant (#2095), Election (#2096) and Kakin (#2097)
+Island (#2094), Chimera Ant (#2095, #2146), Election (#2096) and Kakin (#2097)
 abilities. The synthetic records in `src/test/abilities.ts` also exercise the
 ability pages and their user gates.
 
@@ -629,7 +632,8 @@ inventory is
 
 The stage's places (#1838) add the places a scene is set in and one that both
 media name and neither visits, each with its own drawing and a point on the map:
-the House of Black and White and the Water Gardens in both media; Hardhome and
+the House of Black and White and the Water Gardens in both media; Hardhome in
+the show alone until stage 6 (#1984) opens its books' side at Jon VIII (311);
 Castle Stokeworth in the show alone; in the books alone Pebbleton, Hammerhorn,
 Old Wyk and Ten Towers in the Iron Islands, Duskendale, Hayford, Sow's Horn and
 the Whispers in the Crownlands, Shandystone and the Greenblood in Dorne, the
@@ -697,6 +701,29 @@ Daario's charge in Meereen, Grey Worm and Missandei at her side again and the
 Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand, Hizdahr's
 arrest and Jhogo as a hostage. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-meereen.md`.
+
+Its group on Tyrion's road (#1957) files ten records, all the books' alone:
+Griff, Haldon and Duck (280), Lemore (294), Young Griff (296), the widow of the
+waterfront (299), Moqorro (305), Yezzan zo Qaggaz (319), Ben Plumm (329) and
+Harry Strickland (333). Their drawings wait for #1958. A person the books first
+show under another name keeps that name and id; who it is comes as a dated step.
+It steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
+
+Its Riverlands and Iron Islands group (#1959) files no new record: no quoted
+line read names the show's septon Ray or the books' Hoster Blackwood. It steps
+Theon, Yara, Jaime, Bronn, Brienne, Brynden Tully, Walder Frey and Sandor
+Clegane in the show, and in the books Jaime and Brienne through Jaime's one
+chapter (320) and the report of Cersei I (326). Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-riverlands-and-iron-islands.md`.
+
+Its Dorne and Reach group (#1961) files Randyll Tarly, in season 2 where his
+book gate falls (56 / 96); his drawing waits for #1962. In the show it steps
+Ellaria's rise in Dorne with Obara and the deaths it brings, Olenna's alliance,
+and Sam's and Gilly's road by Horn Hill to the Citadel; in the books, the
+errands Prince Doran gives the Sand Snakes and Ser Balon's hunt for Gerold
+Dayne. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -1092,10 +1119,10 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
-| Chronicle stories         | 918, for 227 characters                                 |
+| Chronicle stories         | 920, for 227 characters                                 |
 | Dated timelines           | 2796                                                    |
 | Affiliation steps         | 831                                                     |
-| Status steps              | 812                                                     |
+| Status steps              | 820                                                     |
 | Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |
 
@@ -1103,15 +1130,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 443                                                     |
+| Records                   | 463                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 59                                                      |
+| Nen abilities             | 79                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 443, one per record, plus 180 redrawings of 127 records |
+| Line drawings             | 463, one per record, plus 180 redrawings of 127 records |
 | Chronicle stories         | 1051, for 318 characters                                |
-| Dated timelines           | 1597                                                    |
+| Dated timelines           | 1619                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |
@@ -1120,15 +1147,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 461                                                                                     |
-| Characters             | 324                                                                                     |
+| Records                | 472                                                                                     |
+| Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 467, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1585                                                                                    |
-| Affiliation steps      | 387                                                                                     |
-| Status steps           | 620                                                                                     |
+| Dated timelines        | 1623                                                                                    |
+| Affiliation steps      | 405                                                                                     |
+| Status steps           | 645                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

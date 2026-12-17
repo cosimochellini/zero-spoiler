@@ -91,7 +91,7 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 105,
       name: { it: 'Lovon', en: 'Laboon' },
       summary: {
-        it: 'Una balena grande come un’isola che aspetta davanti alla Montagna Inversa, con la fronte piena di cicatrici perché la sbatte contro la scogliera.',
+        it: 'Una balena grande come un’isola che aspetta davanti alla Reverse Mountain, con la fronte piena di cicatrici perché la sbatte contro la scogliera.',
         en: 'A whale the size of an island waiting at Reverse Mountain, his forehead scarred from beating it against the cliff.',
       },
       visual: { art: 'laboon', tint: 'ivory' },
@@ -753,11 +753,11 @@ export const alabasta: OnePieceSaga = {
     'laboon': {
       relationships: alabastaRelationships.laboon,
       role: {
-        it: 'Balena della Montagna Inversa',
+        it: 'Balena della Reverse Mountain',
         en: 'Whale of Reverse Mountain',
       },
       log: {
-        it: 'Da cinquant’anni resta ferma davanti alla Montagna Inversa e sbatte la testa contro la scogliera, lanciando un richiamo a cui nessuno risponde. È grande quanto un’isola e ha la fronte coperta di cicatrici che non si chiudono. Il vecchio che vive dentro di lei dice che aspetta una ciurma partita per la Rotta Maggiore e mai tornata.',
+        it: 'Da cinquant’anni resta ferma davanti alla Reverse Mountain e sbatte la testa contro la scogliera, lanciando un richiamo a cui nessuno risponde. È grande quanto un’isola e ha la fronte coperta di cicatrici che non si chiudono. Il vecchio che vive dentro di lei dice che aspetta una ciurma partita per la Rotta Maggiore e mai tornata.',
         en: 'For fifty years he has held station in front of Reverse Mountain, beating his head against the cliff and calling out to nobody who answers. He is the size of an island and his forehead is covered in scars that never close. The old man who lives inside him says he is waiting for a crew that sailed the Grand Line and never came back.',
       },
       status: [{ episode: 62, value: 'alive' }],
@@ -765,7 +765,7 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 62,
           value: {
-            it: 'Nessuna: aspetta una ciurma alla Montagna Inversa',
+            it: 'Nessuna: aspetta una ciurma alla Reverse Mountain',
             en: 'None: waits at Reverse Mountain for a crew',
           },
         },
@@ -940,6 +940,11 @@ export const alabasta: OnePieceSaga = {
       },
       status: [
         { episode: 67, value: 'alive' },
+        // Episode 73 adapts chapter 120, where Mr. 5 grabs her by the neck to
+        // take her to Mr. 3, who sets her in his wax (#2144).
+        { episode: 73, chapter: 120, value: 'captured' },
+        // Episode 76 adapts chapter 126, where the burning wax frees her.
+        { episode: 76, chapter: 126, value: 'alive' },
         // Ch 1054 / ep 1081: reported missing after the Levely.
         { episode: 1081, chapter: 1054, value: 'missing' },
         // Ch 1074 / ep 1106: seen aboard Morgans’s airship.
@@ -1085,7 +1090,16 @@ export const alabasta: OnePieceSaga = {
         it: 'Ha una barba a forma di lama d’ascia e una risata che si sente dall’altra parte dell’isola, e porta un’ascia che nessun uomo riuscirebbe a sollevare. Ogni volta che il vulcano erutta scende nel campo di battaglia e affronta lo stesso avversario, come fa da cento anni.',
         en: 'He has a beard shaped like an axe blade and a laugh you can hear from the far side of the island, and he carries an axe no man could lift. Every time the volcano erupts he walks down to the field and faces the same opponent, as he has for a hundred years.',
       },
-      status: [{ episode: 71, value: 'alive' }],
+      status: [
+        { episode: 71, value: 'alive' },
+        // Episode 73 adapts chapter 120, where Mr. 3 locks his feet in wax and
+        // pins him to the ground (#2144).
+        { episode: 73, chapter: 120, value: 'captured' },
+        // Chapter 126 shows him free of the wax swords through his hands and
+        // feet. No summary of episode 76 shows him free; episode 77 opens on
+        // him mourning Dorry, so the anime frees him there (#2144).
+        { episode: 77, chapter: 126, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 71,

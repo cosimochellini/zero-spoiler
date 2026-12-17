@@ -244,9 +244,9 @@ Group steps checked, with no stage added:
   of Kings), Ronnet Connington, Kennos of Kayce, Dermot of the Rainwood, Bonifer
   Hasty, Ser Forley Prester, Lord Clement Piper, Karyl Vance and Maester Vyman.
 - **Earlier books' figures not filed before:** Randyll Tarly (A Clash of Kings;
-  the show's season 6), Shagwell (A Clash of Kings and A Storm of Swords),
-  Sybell Spicer and Amerei Frey (A Storm of Swords). Filing them needs earlier
-  gates.
+  the show's season 6; filed at 56 / 96 by #1961), Shagwell (A Clash of Kings
+  and A Storm of Swords), Sybell Spicer and Amerei Frey (A Storm of Swords).
+  Filing them needs earlier gates.
 - **Descriptors:** the gravedigger of the Quiet Isle (never told who he is), the
   proprietor of the Stinking Goose, the septon of the sparrows.
 - **Animals:** Dog, the Hound's horse Stranger.
