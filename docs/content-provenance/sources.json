@@ -2102,6 +2102,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2066985",
       "contentSha256": "daca77761cf1897c0492ebf60e80ad81593308d08e8b33a62ef1bfcedb4f62ad"
     },
+    "en-Chapter_125.json": {
+      "locale": "en",
+      "title": "Chapter 125",
+      "revision": 2066986,
+      "revisionDate": "2025-06-05T23:34:16Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_125",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2066986",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2066986",
+      "contentSha256": "6edd3c34601f4b18d2cfd8d9d4173009e6ac90f50f7633340f99d046ca639f7f"
+    },
     "en-Chapter_126-814.json": {
       "locale": "en",
       "title": "Chapter 126",
@@ -10881,6 +10891,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021980",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021980",
       "contentSha256": "5030f788d44288a046f6da6bddc08b79a2840a2eb811de48b3167b1b54157efe"
+    },
+    "en-Episode_75.json": {
+      "locale": "en",
+      "title": "Episode 75",
+      "revision": 2006136,
+      "revisionDate": "2024-06-03T00:20:26Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_75",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2006136",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2006136",
+      "contentSha256": "bf77a5a18aad5d02bc24b6d1ec22fd61a0167ea6b5d7aa5bef06e40515110827"
     },
     "en-Episode_751-821.json": {
       "locale": "en",
