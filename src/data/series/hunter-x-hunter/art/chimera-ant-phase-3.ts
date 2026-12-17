@@ -96,6 +96,44 @@ const FLUTTER_WING_VEINS: Stroke = {
 }
 
 /**
+ * Flutter's back: his two pairs of transparent wings spread over the Korean
+ * collar and the baggy shoulders of his loose top, the fore pair in tint, the
+ * veins soft and the far side of the top hatched. Both his living drawings
+ * keep it.
+ */
+const FLUTTER_BACK: Stroke[] = [
+  {
+    d: 'M68 60 C52 62 36 70 28 84 C20 102 20 128 24 152 L40 154 C42 136 44 120 46 108 V166 H114 V108 C116 120 118 136 120 154 L136 152 C140 128 140 102 132 84 C124 70 108 62 92 60',
+  },
+  { d: 'M68 62 V54 Q80 50 92 54 V62 Q80 58 68 62 Z' },
+  {
+    d: 'M58 68 Q54 90 58 112 M102 68 Q106 90 102 112 M30 120 Q34 136 32 150 M130 120 Q126 136 128 150',
+    role: 'soft',
+  },
+  {
+    d: 'M120 98 l8 -5 M122 114 l9 -6 M124 130 l9 -6 M104 142 l8 -5 M104 158 l8 -5',
+    role: 'ambient',
+  },
+  {
+    d: 'M74 84 C60 64 34 48 10 46 C4 52 14 60 30 66 C46 72 62 80 74 90 M86 84 C100 64 126 48 150 46 C156 52 146 60 130 66 C114 72 98 80 86 90',
+    role: 'accent',
+  },
+  {
+    d: 'M74 94 C58 98 32 108 14 122 C10 130 26 130 40 124 C54 116 66 106 74 100 M86 94 C102 98 128 108 146 122 C150 130 134 130 120 124 C106 116 94 106 86 100',
+  },
+  {
+    d: 'M73 87 C54 66 32 54 12 49 M50 64 L46 71 M32 55 L28 62 M87 87 C106 66 128 54 148 49 M110 64 L114 71 M128 55 L132 62 M73 97 C54 104 34 114 16 124 M50 106 L48 115 M87 97 C106 104 126 114 144 124 M110 106 L112 115',
+    role: 'soft',
+  },
+]
+/** Three of his Satellite Dragonflies flying out over him. */
+const FLUTTER_DRAGONFLIES: Stroke = {
+  d: 'M14 30 l14 -7 M19 27.5 q-4 -6 -8 -3 M19 27.5 q2 -7 6 -6 M98 24 l14 -7 M103 21.5 q-4 -6 -8 -3 M103 21.5 q2 -7 6 -6 M120 36 l14 -7 M125 33.5 q-4 -6 -8 -3 M125 33.5 q2 -7 6 -6',
+  role: 'ambient',
+}
+const FLUTTER_SHADOW = shadow(80, 182, 50)
+
+/**
  * The branch Meleoron's tail hangs in front of, with its leafy twig and
  * the hatching under it; the tail's upper half with its rings. His drawings
  * keep them.
@@ -317,39 +355,9 @@ export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
   // Flutter's two pairs of transparent wings spread from his back over the
   // Korean collar and the baggy shoulders of his loose top, seen from
   // behind, the fore pair in tint, the veins soft and the far side of the
-  // top hatched, and three of his Satellite Dragonflies flying out: the
-  // Ant who watches Killua from high above in chapter 235 and sends the
-  // dragonflies after him in episode 100. No face.
-  'flutter': [
-    {
-      d: 'M68 60 C52 62 36 70 28 84 C20 102 20 128 24 152 L40 154 C42 136 44 120 46 108 V166 H114 V108 C116 120 118 136 120 154 L136 152 C140 128 140 102 132 84 C124 70 108 62 92 60',
-    },
-    { d: 'M68 62 V54 Q80 50 92 54 V62 Q80 58 68 62 Z' },
-    {
-      d: 'M58 68 Q54 90 58 112 M102 68 Q106 90 102 112 M30 120 Q34 136 32 150 M130 120 Q126 136 128 150',
-      role: 'soft',
-    },
-    {
-      d: 'M120 98 l8 -5 M122 114 l9 -6 M124 130 l9 -6 M104 142 l8 -5 M104 158 l8 -5',
-      role: 'ambient',
-    },
-    {
-      d: 'M74 84 C60 64 34 48 10 46 C4 52 14 60 30 66 C46 72 62 80 74 90 M86 84 C100 64 126 48 150 46 C156 52 146 60 130 66 C114 72 98 80 86 90',
-      role: 'accent',
-    },
-    {
-      d: 'M74 94 C58 98 32 108 14 122 C10 130 26 130 40 124 C54 116 66 106 74 100 M86 94 C102 98 128 108 146 122 C150 130 134 130 120 124 C106 116 94 106 86 100',
-    },
-    {
-      d: 'M73 87 C54 66 32 54 12 49 M50 64 L46 71 M32 55 L28 62 M87 87 C106 66 128 54 148 49 M110 64 L114 71 M128 55 L132 62 M73 97 C54 104 34 114 16 124 M50 106 L48 115 M87 97 C106 104 126 114 144 124 M110 106 L112 115',
-      role: 'soft',
-    },
-    {
-      d: 'M14 30 l14 -7 M19 27.5 q-4 -6 -8 -3 M19 27.5 q2 -7 6 -6 M98 24 l14 -7 M103 21.5 q-4 -6 -8 -3 M103 21.5 q2 -7 6 -6 M120 36 l14 -7 M125 33.5 q-4 -6 -8 -3 M125 33.5 q2 -7 6 -6',
-      role: 'ambient',
-    },
-    shadow(80, 182, 50),
-  ],
+  // top hatched: the Ant who watches Killua from high above in chapter 235
+  // and episode 100. No face, and no dragonflies, which are his Nen.
+  'flutter': [...FLUTTER_BACK, FLUTTER_SHADOW],
   // A bull's two horns on the poll of his head in 3/4, thick at the base
   // with their rings soft, the near horn's tip in tint and the far horn,
   // turning away, hatched beneath, a few curls of hair between them: the
@@ -562,9 +570,21 @@ export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
   ],
 } satisfies Drawings
 
+/** Flutter with his dragonflies out, his Nen's stage. */
+const FLUTTER_WATCHING: Stroke[] = [
+  ...FLUTTER_BACK,
+  FLUTTER_DRAGONFLIES,
+  FLUTTER_SHADOW,
+]
+
 /** The phase's drawings that change with the story. */
 export const chimeraAntPhase3Redrawn: Redrawings = {
   flutter: [
+    // The same back with three Satellite Dragonflies flying out: Super Eye
+    // sees through them, chapter 237, which episode 100, his own, adapts.
+    // Filed once per medium, as Knov's portal is (#2157).
+    { episode: 100, chapter: 237, source: 'episode', value: FLUTTER_WATCHING },
+    { episode: 100, chapter: 237, source: 'chapter', value: FLUTTER_WATCHING },
     // His wings folded and still on the ground, the fore wing in tint, no
     // body: after Knov's ambush his corpse first shows among
     // the Extermination Team in Knov's dimension, chapter 262 and episode

@@ -4179,4 +4179,156 @@ export const CHRONICLE_SOURCES = {
       note: 'Igaram page, Arabasta Arc: he survived the incident at Whisky Peak and hurried back to stop the civil war (chap=180, page=8, ep=111). Chapter 180 has the rebels riding towards Alubarna and the crew crossing the Sandora to reach it; episode 111 shows Igaram still alive while the crew races for Alubarna. Where he is seen (Nanohana in the chapter) is left out. https://onepiece.fandom.com/wiki/Chapter_180',
     },
   },
+  'mr-3': {
+    70: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_70',
+      note: 'Threshold entry. Chapter 117 (Galdino page, debut chap=117 ep=70): on holiday with Miss Goldenweek, the orders she has stared at for days say Mr. 5 is beaten, and he sets out to teach the culprits a lesson. Episode 70 holds the same. The Earl Grey and Kyuka Island are left out (the tea brand is the episode’s alone). The events end in chapter 117; the story declares Mr. 3’s own chapter, 120, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_117',
+    },
+    73: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_73',
+      note: 'Chapters 118 to 120, episodes 71 to 73 (Galdino page, Little Garden Arc): the wax house, the second chance for Mr. 5 and Miss Valentine, the giants’ bounties, the explosion in Dorry’s drink as his plan, then Brogy’s feet set in wax and the giant pinned for a work of art. The events end in chapter 120, the record’s own. Officer agent is not said, since that affiliation step opens at episode 91. https://onepiece.fandom.com/wiki/Chapter_120',
+    },
+    76: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_76',
+      note: 'Chapters 125 and 126, episodes 75 and 76: the Candle Champion, Usopp and Karoo’s oiled rope, Luffy lighting it with Mr. 3’s burning hair, Nami, Vivi and Zoro freed, Mr. 3 run down in the forest, Sanji finding the wax house. The forest of wax duplicates is the chapter’s alone (episode 76 has only the chase), so it is left out; the call from Mr. 0 is left out too. The events end in chapter 126. https://onepiece.fandom.com/wiki/Chapter_126',
+    },
+    104: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_104',
+      note: 'Chapter 166 and episode 104 (Galdino page, Arabasta Arc): Mr. 3 sneaks into the meeting at Rain Dinners for another chance, gives away that the Straw Hats and Vivi are alive, and Crocodile dries him up and feeds him to the Bananawani. Death is not stated: the dossier’s presumed-dead step at episode 104, chapter 166 already covers it. Rain Dinners is not a record. https://onepiece.fandom.com/wiki/Chapter_166',
+    },
+    424: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_424',
+      note: 'Chapter 527 and episode 424 (Galdino page, Impel Down Arc): Mr. 3 sits in his cell on Level 2, the Wild Beast Hell, as the beasts grow wilder, while Luffy and Buggy fall towards that level. The chapter has him unafraid and the episode has him despairing, so the story says only that he sits and waits. How he got there (chapter 528) and his release by Buggy (episode 425) are left out: the imprisoned step opens at episode 424, chapter 527, and no release step exists before episode 451. https://onepiece.fandom.com/wiki/Chapter_527',
+    },
+    449: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_449',
+      note: 'Chapter 546 and episode 449 (Galdino page, Impel Down Arc): the Candle Wall against Magellan’s Hydra, Luffy staying behind with Mr. 3 and some prisoners, and the wax coating on Luffy’s fists and feet so he can hit the poison man. The cannon wall and Crocodile’s comments are left out. The events end in chapter 546. https://onepiece.fandom.com/wiki/Chapter_546',
+    },
+    480: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_480',
+      note: 'Chapter 571 and episode 480 (Galdino page, Marineford Arc): Mr. 3 disguised as one of Ace’s executioners, Kizaru breaking the key, Sengoku’s Buddha form, the collapsing scaffold under fire, and the wax key made in mid-air and handed to Luffy. The story stops before the cuffs open, because Ace has no status step for his release (imprisoned runs until his death step at episode 483). His line about avenging Bon Clay and the Candle Wall against Sengoku’s blow are left out, as the episode is not confirmed to hold them. https://onepiece.fandom.com/wiki/Chapter_571',
+    },
+  },
+  'bon-clay': {
+    78: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_78',
+      note: 'Threshold entry. Chapter 129 (Bentham page, debut) and episode 78: Mr. 2 is dispatched to Little Garden to deal with Mr. 3, and on Sandy Island an alarm tells him his crew is ready to sail. The events end in chapter 129; the story declares Bon Clay’s own chapter, 133, since no entry may open before its record. Mr. 3 is open from episode 70, chapter 120. https://onepiece.fandom.com/wiki/Chapter_129',
+    },
+    92: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_92',
+      note: 'Chapter 156 and episode 92 (Bentham page, Arabasta Arc): fished out of the sea in the steam, the Mane Mane power shown by touching faces with his right hand, every face copied but Sanji’s, the parting as friends and the reveal as Mr. 2 Bon Clay, an officer agent. Cobra’s face among the copies and the bandage countermeasure (chapter 157) are left out. The clone devil fruit step opens at episode 92, chapter 156. https://onepiece.fandom.com/wiki/Chapter_156',
+    },
+    107: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_107',
+      note: 'Chapters 171 and 172, episode 107 (Bentham page, chap=172 ep=107): with the king carried off, Bon Clay as Cobra orders Nanohana destroyed, Kohza is shot, a ship with Mr. 1 and Miss Doublefinger aboard crashes into the harbour, the town burns, Kappa sees the impostor and is struck down by Mr. 1 and Miss Doublefinger, and Kohza orders the march on Alubarna. Kappa and the Billions are not named. The events end in chapter 172. https://onepiece.fandom.com/wiki/Chapter_172',
+    },
+    116: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_116',
+      note: 'Chapters 187 to 189, episodes 115 and 116 (Bentham page, Arabasta Arc): the kick-for-kick fight in Alubarna, the Nami face that stops Sanji, Sanji seeing that Bon Clay must take back his own face to attack, the defeat and the handshake. The goggles and the chase of Vivi before the fight are left out. The events end in chapter 189. https://onepiece.fandom.com/wiki/Chapter_189',
+    },
+    129: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_129',
+      note: 'Chapters 214 and 215, episode 129: the call saying he took the ship and is their friend, the Marine fleet, the crew’s promise to meet a friend at the eastern harbour, Bon Clay taking Luffy’s face while his men dress as the crew, the decoy, and the Straw Hats swearing never to forget them. Hina opens at chapter 217, after this pair, and stays unnamed. That he leaves Baroque Works is not said, since the dossier has no such affiliation step. Jango and Fullbody are left out. The events end in chapter 215. https://onepiece.fandom.com/wiki/Chapter_215',
+    },
+    432: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_432',
+      note: 'Chapters 530 and 531, episode 432 (Bentham page, Impel Down Arc): dancing lessons in his Level 3 cell, Buggy and Mr. 3 finding him, then Bon Clay in Zoro’s face beside Luffy against the sphinx, the reunion, and both heading down, he to meet someone on Level 5. Ivankov opens at episode 438, so that someone stays unnamed. The imprisoned step opens at episode 431, chapter 530. https://onepiece.fandom.com/wiki/Chapter_531',
+    },
+    441: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_441',
+      note: 'Chapters 536 to 539, episodes 437 to 441 (Bentham page, Impel Down Arc): disguised as Hannyabal, Bon Clay takes Buggy and Mr. 3 down to Level 5 as transfer prisoners, looking for the poisoned Luffy and for the miracle worker; the wolves surround them, Buggy and Mr. 3 run, Bon Clay fights them and reaches Luffy’s cell bloodied; they are taken to Level 5.5, where he cheers Luffy for hours until he collapses, and Luffy recovers and thanks him (chapter 539, episode 441). Ivankov and Inazuma open at chapter 540 and 541, so they stay unnamed (“someone said to work miracles”), and Newkama Land, not a record, is “the hidden refuge”. The story declares chapter 539, below the derived 543 for episode 441. https://onepiece.fandom.com/wiki/Chapter_539',
+    },
+    451: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_451',
+      note: 'Chapter 548 and episode 451 (Bentham page, Impel Down Arc): the Gates of Justice open from inside, Bon Clay disguised as Magellan giving the order and cornered by the real Magellan in the control room, Jinbe telling Luffy, the snail call farewell (“go and save your brother”), and Bon Clay turning to face the real chief warden. Smashing the controls is in the episode 451 summary only, so it is left out. His fate is not stated: the unknown status step at episode 451, chapter 548 covers it. https://onepiece.fandom.com/wiki/Chapter_548',
+    },
+  },
+  'wapol': {
+    79: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_79',
+      note: 'Threshold entry. Chapter 131 (Wapol page, debut chap=131 page=6 ep=79) and episode 79: the Bliking boards the Going Merry, Wapol asks for Drum Kingdom, eats a meat skewer sword and all, a crewman explains his devil fruit, he eats the ship, and Luffy sends him flying. The events end in chapter 131; the story declares Wapol’s own chapter, 133, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_131',
+    },
+    82: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_82',
+      note: 'Chapters 135 and 136, episodes 81 and 82: the watchmen beaten on the coast, the turn to Bighorn on seeing the Going Merry, Kureha living in his castle, Dalton’s blow and the personal doctors (Isshi-20) putting Wapol back together. The chapter has a beheading, the episode a chest slash, so the story says only that Dalton cuts him down. Dalton shielding the villagers and the avalanche are left out, as the episode does not hold them at this point. Chapter 137 would push the table, so the story stops at chapter 136. https://onepiece.fandom.com/wiki/Chapter_136',
+    },
+    87: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_87',
+      note: 'Chapter 147 and episode 87 (Wapol page, chap=147 ep=87), with chapter 141 for the arrival: Hiluluk’s flag on the castle, Luffy’s punch, the Munch-Munch house form, Chess and Kuromarimo fused into one fighter, the flag shot down and Luffy holding it up under fire. The fused fighter’s name is not a record and is left out. The events end in chapter 147. https://onepiece.fandom.com/wiki/Chapter_147',
+    },
+    89: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_89',
+      note: 'Chapters 150 and 151, episode 89: Wapol slips into the castle, attacks Nami and Luffy saves her, the armoury key gone because Nami stole it, the Bliking cannon full of Chopper’s birds, the threat of the World Government, the cannon from his mouth, and the punch that sends him out of sight after he reaches for the flag. Eating himself thin on the stairway (chapter 150, episode 89) and the deputy-king offer (chapter 151, episode 89) are left out to keep the story within length. The deposed step opens at episode 89, chapter 151. https://onepiece.fandom.com/wiki/Chapter_151',
+    },
+    885: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_885',
+      note: 'Chapter 906, pages 11 to 14, and episode 885 (Wapol page, c906): Wapol and his queen at the Reverie, mocking Vivi, Dalton and Kureha stepping in, “servant”, Dalton transforming and saying they are on the same footing, then turning to Vivi. Kinderella is not a record and stays unnamed; the Black Drum role step opens at episode 885, chapter 906. https://onepiece.fandom.com/wiki/Chapter_906',
+    },
+    1119: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+      note: 'Chapter 1085, pages 12 and 16 to 17, and episode 1119 (Wapol page, c1085): Wapol eavesdrops, sees Im kill Cobra, runs, crashes through walls, Vivi jumps into his mouth to escape, and his wife believes he is eloping. Vivi’s captivity by CP0 and Kalifa are left out, as Vivi has no status step for it. The Five Elders are a group, not a record, and no single elder is named. https://onepiece.fandom.com/wiki/Chapter_1085',
+    },
+  },
+  'kureha': {
+    82: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_82',
+      note: 'Threshold entry. Chapter 134 and episode 81 (Kureha page, debut): the dying boy in a tavern, the outrageous fee and the boy’s thanks; chapter 135 and episode 81 have her gone before Dalton, Vivi and Usopp arrive; chapter 136 and episode 82 have Wapol learn she lives in his castle. The fee’s items and the one per cent discount are the episode’s alone, and Cocoa Weed is not named. Chopper opens at chapter 134 but episode 83, so he stays “a strange little creature”. The story declares Kureha’s own chapter, 136. https://onepiece.fandom.com/wiki/Chapter_136',
+    },
+    84: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_84',
+      note: 'Chapters 139 and 140, episode 84: Nami two days from death by a bug-borne disease and three more days of treatment, Luffy and Sanji chasing Chopper to eat him, Luffy asking her to join and her refusal, and her warning to Nami that it will not be easy, with Chopper shunned for his blue nose and taken for a monster. Hiluluk opens at episode 85 and stays out. The events end in chapter 140. https://onepiece.fandom.com/wiki/Chapter_140',
+    },
+    86: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_86',
+      note: 'Chapters 143 to 145, episodes 85 and 86 (Kureha page, Drum Island Arc): she tells Hiluluk he has little time, finds Chopper proud of the soup, says the mushroom is poison and that good intentions are nothing without knowledge, Hiluluk dies at the castle trap, and Chopper becomes her pupil. Hiluluk’s two requests and her striking Chopper are left out. The deceased step for Hiluluk opens at episode 86, chapter 145. https://onepiece.fandom.com/wiki/Chapter_145',
+    },
+    91: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_91',
+      note: 'Chapters 153 and 154, episodes 90 and 91: Chopper says he is leaving, she chases him with weapons, he escapes on her sleigh, the cannons fire Hiluluk’s powder and the snow turns pink, and under it with Dalton she is shown Luffy’s poster and speaks of the will of D. and Gol D. Roger. Ace, who left the poster, is left out. The events end in chapter 154. https://onepiece.fandom.com/wiki/Chapter_154',
+    },
+    324: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_324',
+      note: 'Chapter 440 and episode 324: Dalton, now king, calls Kureha down and shows her the new posters; he thinks Chopper’s 50-berry bounty is a mistake, and she is glad to see his face. Dalton’s king step opens at episode 324, chapter 440. The Sakura Kingdom is not named. https://onepiece.fandom.com/wiki/Chapter_440',
+    },
+  },
+  'hiluluk': {
+    85: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_85',
+      note: 'Threshold entry. Chapters 141 to 143, episode 85 (Hiriluk page): a quack hunted under Wapol’s doctor ban, the wounded reindeer, stripping to show he is unarmed, the talking reindeer named Chopper, the hat, the cherry-blossom story, the gunfire that drives Chopper away so he will not see him die, and Kureha’s verdict. The thief’s identity and the number of days Kureha gives him are left out; the year he keeps Chopper is told. The events end in chapter 143, Hiluluk’s own. https://onepiece.fandom.com/wiki/Chapter_143',
+    },
+    86: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_86',
+      note: 'Chapters 144 and 145, episode 86 (Hiriluk page, trap): the mushroom soup, the rumour of sick royal doctors that draws him into a trap, “a man dies when he is forgotten”, the explosive drink, the hat left behind and Wapol laughing. The deceased step opens at episode 86, chapter 145. The Isshi-20 are not named; Dalton stopping Chopper is left out. https://onepiece.fandom.com/wiki/Chapter_145',
+    },
+    90: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_90',
+      note: 'Chapter 153 and episode 90: Hiluluk’s dream of cherry blossoms on an island of snow, his request that Kureha carry on his research (chapter 144), Chopper’s departure, and the castle cannons firing his powder until the mountain looks like a sakura tree. Whether the thief in his story was Hiluluk himself is left out. The events end in chapter 153. https://onepiece.fandom.com/wiki/Chapter_153',
+    },
+  },
+  'nefertari-cobra': {
+    93: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_93',
+      note: 'Threshold entry. Chapter 142 and episode 91 (Wapol page, Intro-Flashback chap=142 page=5 ep=91): Cobra rebukes Wapol at the Levely, Wapol strikes Vivi and calls it an accident, Vivi stops Igaram and takes the blame, then cries alone with him. Chapter 155 and episode 92 bring the palace news of Crocodile driving pirates off. Vivi’s age (ten in the chapter) and the Dragon warning are left out. The story declares Cobra’s own chapter, 160. https://onepiece.fandom.com/wiki/Chapter_155',
+    },
+    118: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_118',
+      note: 'Chapters 192 and 193, episode 118: Cobra pinned in his palace before Vivi, Crocodile asking for Pluton, Cobra shocked he knows the name, the bomb in the square, the question about the poneglyph, and Cobra agreeing to guide him. The captured step opens at episode 107, chapter 172. Miss All Sunday is not named. The events end in chapter 193. https://onepiece.fandom.com/wiki/Chapter_193',
+    },
+    127: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_127',
+      note: 'Chapters 210 and 211, episode 127: Cobra sees Luffy beat Crocodile through the rock and thanks him, Luffy gets him out of the collapsing tomb, Cobra carries Luffy to the crew, the rain, the armies stopping on learning the Nanohana king was a fake, and Cobra’s call to rebuild together. Who else Luffy carried (Robin, gated later) and Kappa are left out. The alive step opens at episode 127, chapter 211. https://onepiece.fandom.com/wiki/Chapter_211',
+    },
+    957: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_957',
+      note: 'Chapter 956 and episode 957: the news that the Warlord system is abolished, proposed at the Levely by Cobra and Riku Doldo III, whose countries suffered under Warlords, and carried by the member nations’ vote; the former Warlords are now pursued by the Marines. Riku Doldo III is open from episode 659, chapter 727. The story declares chapter 956, below the derived 962 for episode 957. https://onepiece.fandom.com/wiki/Chapter_956',
+    },
+    1081: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1081',
+      note: 'Chapter 1054 and episode 1081: at Marine Headquarters, Sakazuki, with Kizaru present, hears from the criminal affairs chief that the Revolutionary Army attacked Mary Geoise, Cobra was killed at the Reverie, Sabo is blamed and hailed by rebels, and Vivi has vanished. Kurouma is not a record and stays unnamed. The deceased step opens at episode 1081, chapter 1054; Vivi’s missing step at the same pair. https://onepiece.fandom.com/wiki/Chapter_1054',
+    },
+    1119: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+      note: 'Chapters 1084 and 1085, episode 1119 (Nefertari Cobra page, Egghead Arc): Cobra’s audience about Lili and the D., Im on the empty throne, the full name Nefertari D. Lili, the stab, Sabo’s attack and the photograph, the message for Luffy and Vivi that the Nefertari carry the D., and Im killing him. No single elder is named (Saturn is open, the others open at episode 1120), and the photograph is left out. The events end in chapter 1085. https://onepiece.fandom.com/wiki/Chapter_1085',
+    },
+  },
 }

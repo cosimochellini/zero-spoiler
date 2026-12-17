@@ -134,6 +134,27 @@ const MUSSE_JACKET: Stroke[] = [
 ]
 
 /**
+ * The owl-shaped bird of Secret Window, in tint, its wings folded and its
+ * claws on the jacket's shoulder: his drawing and the ability's keep it.
+ */
+export const MUSSE_OWL: Stroke[] = [
+  {
+    d: 'M100 128 C90 114 90 96 96 86 C92 74 102 62 115 62 C128 62 138 74 134 86 C140 96 140 114 130 128 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M96 92 C90 104 94 120 104 130 M134 92 C140 104 136 120 126 130',
+    role: 'soft',
+  },
+  {
+    d: 'M108 96 l3 3 l3 -3 M116 96 l3 3 l3 -3 M110 106 l3 3 l3 -3 M118 106 l3 3 l3 -3 M114 116 l3 3 l3 -3',
+    role: 'soft',
+  },
+  { d: 'M108 128 l-2 6 M112 128 v6 M118 128 v6 M122 128 l2 6' },
+  { d: 'M128 70 l4 -3 M132 100 l4 -3 M132 112 l4 -3', role: 'ambient' },
+]
+
+/**
  * A seed sprouting in a glass of water, the shoot and its two leaves in
  * tint: what Bill's Erigeron does to a seed.
  */
@@ -312,23 +333,7 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   // An owl-shaped bird of Secret Window perched on the shoulder of Musse's
   // Kakin army zipper jacket, in tint, its wings folded: Musse uses it to
   // eavesdrop in chapter 366. No eyes, no beak.
-  'musse': [
-    ...MUSSE_JACKET,
-    {
-      d: 'M100 128 C90 114 90 96 96 86 C92 74 102 62 115 62 C128 62 138 74 134 86 C140 96 140 114 130 128 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M96 92 C90 104 94 120 104 130 M134 92 C140 104 136 120 126 130',
-      role: 'soft',
-    },
-    {
-      d: 'M108 96 l3 3 l3 -3 M116 96 l3 3 l3 -3 M110 106 l3 3 l3 -3 M118 106 l3 3 l3 -3 M114 116 l3 3 l3 -3',
-      role: 'soft',
-    },
-    { d: 'M108 128 l-2 6 M112 128 v6 M118 128 v6 M122 128 l2 6' },
-    { d: 'M128 70 l4 -3 M132 100 l4 -3 M132 112 l4 -3', role: 'ambient' },
-  ],
+  'musse': [...MUSSE_JACKET, ...MUSSE_OWL],
 
   // The small box Balsamilco opens with a sequence of buttons, the three
   // vials of TSK-17 inside in tint, chapter 402 (named in 363, #1142).

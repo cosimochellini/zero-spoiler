@@ -1,12 +1,6 @@
 {
   "one-piece": {
     "chronicle": {
-      "mr-3": "#2129",
-      "bon-clay": "#2129",
-      "wapol": "#2129",
-      "kureha": "#2129",
-      "hiluluk": "#2129",
-      "nefertari-cobra": "#2129",
       "masira": "#2130",
       "shoujou": "#2130",
       "montblanc-cricket": "#2130",
@@ -136,11 +130,7 @@
     "features": { "nen": "ruling:#921" }
   },
   "hunter-x-hunter": {
-    "arcFields": {
-      "kakin-arc:nen": "#2097",
-      "kakin-arc:ability": "#2097",
-      "kakin-arc:epithet": "#2100"
-    },
+    "arcFields": { "kakin-arc:epithet": "#2100" },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factions": "#2022",

@@ -323,3 +323,73 @@ Killua, Hisoka, Kite, Morel and Knov were shown using Nen in earlier arcs.
 - Leorio's Ten in Yorknew City (manga, chapter 76) is tracked in #2154.
 - Pariston, Cheadle, Botobai, Ginta, Ging and Kurapika are not shown using Nen
   in this arc.
+
+# Kakin Nen types and abilities, chapters 340–370 (#2097)
+
+Read as above, through the English Hunter x Hunter Wiki API: the chapter 321–370
+synopses, Episode 138 (2011) and each user's page. Kakin is the manga's alone,
+so every row and ability but the first two is `source: 'chapter'` at
+episode 148. Licensed page numbers and Italian ability names remain unverified.
+Chapters 371–420 are left to #2162.
+
+| Ability          | Episode |                                                  Chapter | User                                                                       |
+| ---------------- | ------: | -------------------------------------------------------: | -------------------------------------------------------------------------- |
+| Cross Game       |     138 | [321](https://hunterxhunter.fandom.com/wiki/Chapter_321) | [Mizaistom Nana](https://hunterxhunter.fandom.com/wiki/Mizaistom_Nana)     |
+| Priest Staff     |     138 | [321](https://hunterxhunter.fandom.com/wiki/Chapter_321) | [Saiyu](https://hunterxhunter.fandom.com/wiki/Saiyu)                       |
+| The Sun and Moon |   manga | [351](https://hunterxhunter.fandom.com/wiki/Chapter_351) | [Chrollo Lucilfer](https://hunterxhunter.fandom.com/wiki/Chrollo_Lucilfer) |
+| Double Face      |   manga | [351](https://hunterxhunter.fandom.com/wiki/Chapter_351) | Chrollo                                                                    |
+| Order Stamp      |   manga | [352](https://hunterxhunter.fandom.com/wiki/Chapter_352) | Chrollo                                                                    |
+| Convert Hands    |   manga | [352](https://hunterxhunter.fandom.com/wiki/Chapter_352) | Chrollo                                                                    |
+| Steal Chain      |   manga | [361](https://hunterxhunter.fandom.com/wiki/Chapter_361) | [Kurapika](https://hunterxhunter.fandom.com/wiki/Kurapika)                 |
+| Stealth Dolphin  |   manga | [361](https://hunterxhunter.fandom.com/wiki/Chapter_361) | Kurapika                                                                   |
+| Little Eye       |   manga | [361](https://hunterxhunter.fandom.com/wiki/Chapter_361) | [Sayird](https://hunterxhunter.fandom.com/wiki/Sayird); Oito from 367      |
+| Secret Window    |   manga | [366](https://hunterxhunter.fandom.com/wiki/Chapter_366) | [Musse](https://hunterxhunter.fandom.com/wiki/Musse)                       |
+
+Cross Game and Priest Staff open where the Election first shows the card and the
+staff stopping Kanzai, episode 138 / chapter 321 (#924, the owner's comment on
+#2097). Neither scene calls them Nen; the manga names Cross Game at chapter 343
+and the staff (如意棒, Nyoi-bō, which the wiki renders Priest Staff) at
+chapter 349. Each user's entry and Nen row open at the same scene, pinned at the
+user's gate: 138 / 326 for Mizaistom, 138 / 321 for Saiyu. Chrollo also uses
+Black Voice (351) and Gallery Fake (352), already filed. Little Eye opens where
+Kurapika takes it from Sayird and Stealth Dolphin names it (chapter 361); Oito,
+who holds it on loan from chapter 364, first uses it at 367. Bill calls it
+Emitter work that involves Manipulation, which names no one type, so none is
+filed.
+
+## Nen types
+
+| Character    | Shown using Nen                                   | Type                               |
+| ------------ | ------------------------------------------------- | ---------------------------------- |
+| Mizaistom    | 138 / 321 (warning card), pinned at his gate, 326 | not told by chapter 370            |
+| Saiyu        | 138 / 321 (staff)                                 | not told (chapter 349: "conjures") |
+| Marione      | 344 (battle stance)                               | not told                           |
+| Ging         | 346 (Pip-Play)                                    | not told                           |
+| Golem        | 347 (conjured guns)                               | not told ("symbiotic" is no type)  |
+| Sayird       | 361 (Steal Chain drains his aura)                 | Emitter at 361 (Bill)              |
+| Vincent      | 364 (readies his ability against Bill)            | not told                           |
+| Bill         | 364 (Ken against Vincent's bullets)               | Enhancer only at 388, past 370     |
+| Musse        | 366 (Secret Window)                               | not told                           |
+| Tserriednich | 366 (first lesson with Theta)                     | Specialist only at 376, past 370   |
+| Oito         | 369 (Kurapika tells her she can use Nen)          | not told                           |
+| Furykov      | 369 (Ren, unnamed), pinned at his gate, 370       | Specialist only at 413, past 370   |
+
+Chrollo, Hisoka, Kurapika, Machi and Biscuit were typed or shown in earlier
+arcs.
+
+## Other candidates
+
+- Described but never shown: Saiyu's Three Monkeys (chapter 349) and Kurton's
+  ability to turn into a vehicle (chapter 361, he is already dead).
+- Wiki descriptive names, not named in the story: Ging's remote punch,
+  ultrasound and aura bullets, Golem's conjured guns.
+- No record for the user: Silent Majority (chapters 369–370), whose user is
+  unnamed; The Sun and Moon's first owner, an elder of Meteor City.
+- Named after chapter 370 (left to #2162): Vincent's Air Blow (named at 373),
+  and every ability first shown from chapter 371 on.
+- Told, not shown, by chapter 370: Benjamin and Balsamilco can use Nen (chapter
+  363), Belerainte raises her hand as a Nen user (370). Babimyna's En
+  (chapter 367) comes before his record opens at 371, so his row is left to
+  #2162.
+- Guardian Spirit Beasts are parasitic Nen that feeds on the princes; they are
+  not the princes using Nen.

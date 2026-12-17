@@ -640,6 +640,12 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
       status: [{ episode: 137, chapter: 326, value: 'alive' }],
       epithet: [{ episode: 137, chapter: 326, value: { it: 'Bue', en: 'Ox' } }],
+      // He shows Kanzai a warning card at the meeting, episode 138 / chapter
+      // 321, before chapter 326 names him; Cross Game opens there, so the
+      // row does too, pinned at his gate. Never typed by chapter 370
+      // (#2097).
+      nen: [{ episode: 138, chapter: 326, value: 'unknown' }],
+      ability: [{ episode: 138, chapter: 326, value: ['cross-game'] }],
       relationships: [
         {
           episode: 144,
@@ -853,6 +859,11 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       epithet: [
         { episode: 137, chapter: 321, value: { it: 'Scimmia', en: 'Monkey' } },
       ],
+      // His long staff stops Kanzai at the meeting, episode 138 / chapter
+      // 321; chapter 349 tells that he conjures it, but not his type
+      // (#2097).
+      nen: [{ episode: 138, chapter: 321, value: 'unknown' }],
+      ability: [{ episode: 138, chapter: 321, value: ['priest-staff'] }],
       relationships: [
         {
           episode: 138,

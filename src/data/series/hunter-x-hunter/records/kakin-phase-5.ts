@@ -38,7 +38,7 @@ export interface Filing {
   chapter: number
   id: ArtId
   /** Dated changes after the gate. */
-  later?: Pick<Dossier, 'status'>
+  later?: Pick<Dossier, 'ability' | 'nen' | 'status'>
   links: Relationship[]
   /** The chapter of its exchanges, when it is later than the gate. */
   met?: number
@@ -118,6 +118,11 @@ const FILINGS: Filing[] = [
         { ...at(350), value: 'alive' },
         { ...at(415), value: 'captured' },
       ],
+      // Kurapika lends her Little Eye, which she first uses on a cockroach,
+      // chapter 367; he tells her that it has woken her own Nen, chapter
+      // 369 (#2097).
+      ability: [{ ...at(367), value: ['little-eye'] }],
+      nen: [{ ...at(369), value: 'unknown' }],
     },
   },
   {
@@ -209,6 +214,10 @@ const FILINGS: Filing[] = [
         { ...at(366), value: 'alive' },
         { ...at(373), value: 'deceased' },
       ],
+      // He overhears Camilla through her door with the owl of Secret Window
+      // on his shoulder, chapter 366 (#2097).
+      ability: [{ ...at(366), value: ['secret-window'] }],
+      nen: [{ ...at(366), value: 'unknown' }],
     },
   },
   {
@@ -498,6 +507,9 @@ const FILINGS: Filing[] = [
         },
       ),
     ],
+    // His Ken stops Vincent's bullets, chapter 364. He is told an Enhancer
+    // only at chapter 388 (#2097).
+    later: { nen: [{ ...at(364), value: 'unknown' }] },
   },
   {
     id: 'shimanu',

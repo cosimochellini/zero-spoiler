@@ -917,4 +917,435 @@ export const alabastaChronicles = {
       },
     },
   ],
+  // The Alabasta leads and seat holders that had no chronicle (#2129).
+  'mr-3': [
+    {
+      episode: 70,
+      chapter: 120,
+      value: {
+        title: { it: 'Ordini in vacanza', en: 'Orders on holiday' },
+        body: {
+          it: 'Mr. Three è in vacanza su un’isola con la sua socia [[miss-goldenweek|Miss Golden Week]]: beve tè e le dice di godersi il riposo. Lei risponde che si annoia. Il foglio che fissa da giorni si rivela essere il loro nuovo ordine del capo, e da lì lui scopre che [[mr-5|Mr. Five]] è stato sconfitto. Non si stupisce: per lui Mr. Five è uno sciocco che si è fidato troppo dei poteri del suo frutto del diavolo. Decide di andare a cercare chi lo ha battuto, per insegnargli cosa significa mettersi contro la loro organizzazione.',
+          en: 'Mr. 3 is on holiday on an island with his partner [[miss-goldenweek|Miss Goldenweek]], drinking tea and telling her to enjoy the time off. She says she is bored. The sheet of paper she has been staring at for days turns out to be their next orders from the boss, and from it he learns that [[mr-5|Mr. 5]] has been beaten. He is not surprised: to him Mr. 5 is a fool who trusted too much in the powers of his devil fruit. He decides to go after whoever beat him and teach them what it means to make an enemy of their organisation.',
+        },
+      },
+    },
+    {
+      episode: 73,
+      chapter: 120,
+      value: {
+        title: { it: 'Un’opera d’arte di cera', en: 'A work of art in wax' },
+        body: {
+          it: 'A Little Garden, Mr. Three si è costruito una casa di cera in mezzo alla giungla. [[mr-5|Mr. Five]] e [[miss-valentine|Miss Valentine]], che non sono riusciti a uccidere [[nefertari-vivi|Bibi]], lo trovano lì a bere tè, e lui offre loro una seconda occasione. Il suo bersaglio è più grosso dei pirati: i due giganti, sulle cui teste pende ancora la taglia di cento anni fa. L’esplosione nella bevanda di [[dorry|Dori]] faceva parte del suo piano. Quando [[brogy|Brogi]] abbatte Dori e piange per la vittoria, Mr. Three si fa avanti, si presenta e gli indica i piedi, già bloccati nella cera. Poi lo inchioda a terra e annuncia che ne farà un’opera d’arte.',
+          en: 'On Little Garden, Mr. 3 has built himself a house of wax in the middle of the jungle. [[mr-5|Mr. 5]] and [[miss-valentine|Miss Valentine]], who failed to kill [[nefertari-vivi|Vivi]], find him there drinking tea, and he offers them a second chance. His target is bigger than the pirates: the two giants, whose bounties from a hundred years ago are still valid. The explosion in [[dorry|Dorry]]’s drink was part of his plan. When [[brogy|Brogy]] fells Dorry and weeps over his victory, Mr. 3 steps out, introduces himself and points at the giant’s feet, already locked in wax. Then he pins him to the ground and announces that he will make a work of art out of him.',
+        },
+      },
+    },
+    {
+      episode: 76,
+      chapter: 126,
+      value: {
+        title: { it: 'Acceso dai suoi capelli', en: 'Lit by his own hair' },
+        body: {
+          it: '[[nefertari-vivi|Bibi]], [[nami|Nami]] e [[roronoa-zoro|Zoro]] si stanno trasformando in statue di cera sul candelabro gigante di Mr. Three, quando lui si chiude in un’armatura di cera per affrontare [[monkey-d-luffy|Rufy]]. [[usopp|Usop]] e [[karoo|Karl]] fanno girare intorno al candelabro una corda imbevuta d’olio. Rufy afferra Mr. Three per i capelli a forma di tre, che bruciano come uno stoppino, e li usa per dare fuoco alla corda. Le fiamme sciolgono la cera, e Bibi, Nami e Zoro ne escono vivi. Mr. Three scappa nella foresta, ma Rufy lo insegue e lo batte. Intanto [[sanji|Sanji]], partito a cercare gli altri, si imbatte nella sua casa di cera.',
+          en: '[[nefertari-vivi|Vivi]], [[nami|Nami]] and [[roronoa-zoro|Zoro]] are turning into wax statues on Mr. 3’s giant candle stand when he shuts himself inside a suit of wax armour to fight [[monkey-d-luffy|Luffy]]. [[usopp|Usopp]] and [[karoo|Karoo]] run an oil-soaked rope around the stand. Luffy grabs Mr. 3 by his three-shaped hair, which burns like a wick, and uses it to set the rope alight. The fire melts the wax, and Vivi, Nami and Zoro walk out of the flames. Mr. 3 runs off into the forest, but Luffy chases him down and beats him. Meanwhile [[sanji|Sanji]], out looking for the others, stumbles on his house of wax.',
+        },
+      },
+    },
+    {
+      episode: 104,
+      chapter: 166,
+      value: {
+        title: { it: 'Nessuna seconda occasione', en: 'No second chance' },
+        body: {
+          it: 'Mr. Three si infila nella riunione degli agenti ufficiali a Rain Dinners subito dopo che il capo, Mr. Zero, ha rivelato di essere [[crocodile|Crocodile]]. È venuto a chiedere un’altra occasione. Chiedendola, si lascia sfuggire che i Cappelli di Paglia e [[nefertari-vivi|Bibi]] sono ancora vivi, mentre il capo li credeva morti. Crocodile non gliela concede. Lo afferra per il collo, gli prosciuga tutta l’acqua dal corpo e lo getta nella fossa dei suoi Bananawani, i coccodrilli giganti tenuti sotto il casinò.',
+          en: 'Mr. 3 slips into the officer agents’ meeting at Rain Dinners just after the boss, Mr. 0, has shown them that he is [[crocodile|Crocodile]]. He has come to ask for another chance. In asking, he gives away that the Straw Hats and [[nefertari-vivi|Vivi]] are still alive, though the boss believed them dead. Crocodile does not give him the chance. He grabs Mr. 3 by the neck, drains the water out of his body and drops him into the pit of his Bananawani, the giant crocodiles kept under the casino.',
+        },
+      },
+    },
+    {
+      episode: 424,
+      chapter: 527,
+      value: {
+        title: {
+          it: 'Una cella nell’inferno delle bestie demoniache',
+          en: 'A cell in the Wild Beast Hell',
+        },
+        body: {
+          it: 'Mr. Three è prigioniero a Impel Down, il grande carcere del Governo Mondiale sotto il mare. La sua cella è al secondo livello, l’inferno delle bestie demoniache, dove animali enormi si aggirano tra i corridoi. Oggi le belve sono più agitate del solito e ruggiscono davanti alle sbarre. Mr. Three non può fare altro che restare seduto dietro le sbarre e aspettare. Molto più in alto, [[monkey-d-luffy|Rufy]] e [[buggy|Bagy]] stanno precipitando di livello in livello verso il suo piano.',
+          en: 'Mr. 3 is a prisoner in Impel Down, the World Government’s great prison beneath the sea. His cell is on the second level, the Wild Beast Hell, where huge animals prowl the corridors. Today the beasts are wilder than usual and roar in front of the bars. Mr. 3 can do nothing but sit behind the bars and wait. Far above him, [[monkey-d-luffy|Luffy]] and [[buggy|Buggy]] are falling level by level towards his floor.',
+        },
+      },
+    },
+    {
+      episode: 449,
+      chapter: 546,
+      value: {
+        title: {
+          it: 'Un muro contro il veleno',
+          en: 'A wall against the poison',
+        },
+        body: {
+          it: 'I prigionieri in fuga da Impel Down sono vicini all’uscita quando li raggiunge [[magellan|Magellan]], il direttore del carcere. La sua idra di veleno si abbatte su [[monkey-d-luffy|Rufy]], e Mr. Three alza un muro di cera che il veleno non riesce ad attraversare. Rufy resta indietro a trattenere il direttore, con Mr. Three e qualche altro prigioniero al suo fianco. Poi Rufy chiede a Mr. Three qualcosa di più: uno strato di cera su pugni e piedi. Così Rufy può finalmente colpire Magellan senza toccare il veleno.',
+          en: 'The prisoners breaking out of Impel Down are close to the exit when [[magellan|Magellan]], the chief warden, catches up with them. His poison hydra comes down on [[monkey-d-luffy|Luffy]], and Mr. 3 throws up a wall of wax that the poison cannot get through. Luffy stays behind to hold the warden back, with Mr. 3 and a few other prisoners beside him. Then Luffy asks Mr. 3 for more: a coat of wax over his fists and feet. With it, Luffy can finally hit Magellan without touching the poison.',
+        },
+      },
+    },
+    {
+      episode: 480,
+      chapter: 571,
+      value: {
+        title: { it: 'Una chiave per Ace', en: 'A key for Ace' },
+        body: {
+          it: 'A Marineford, uno dei boia sul patibolo di [[portgas-d-ace|Ace]] è Mr. Three travestito. Messo fuori combattimento con gli altri, rinviene proprio quando [[monkey-d-luffy|Rufy]] arriva in cima con la chiave delle manette di Ace. [[borsalino|Kizaru]] la spezza con un raggio di luce, [[sengoku|Sengoku]] si trasforma in un Buddha gigante per schiacciarli e il patibolo crolla sotto il fuoco della Marina. In mezzo a tutto questo, Mr. Three modella una nuova chiave di cera e la mette in mano a Rufy.',
+          en: 'At Marineford, one of the executioners on [[portgas-d-ace|Ace]]’s scaffold is Mr. 3 in disguise. Knocked out with the others, he comes to just as [[monkey-d-luffy|Luffy]] reaches the top with the key to Ace’s handcuffs. [[borsalino|Kizaru]] shatters the key with a beam of light, [[sengoku|Sengoku]] turns into a giant Buddha to crush them, and the scaffold comes down under the Marines’ fire. In the middle of it all, Mr. 3 shapes a new key out of wax and puts it in Luffy’s hand.',
+        },
+      },
+    },
+  ],
+  'bon-clay': [
+    {
+      episode: 78,
+      chapter: 133,
+      value: {
+        title: { it: 'Mandato contro Mr. Three', en: 'Sent after Mr. 3' },
+        body: {
+          it: 'Ad Alabasta una nave è pronta a salpare, e il suo capitano viene chiamato a bordo. È Mr. Two Bon Kure di Baroque Works, un ballerino con un cappotto a forma di cigno e scarpe da danza a punta. I suoi ordini lo mandano a Little Garden, dove [[mr-3|Mr. Three]] è andato a uccidere la principessa e i pirati che viaggiano con lei. Bon Kure non è mandato ad aiutarlo. Il suo compito è occuparsi proprio di Mr. Three.',
+          en: 'In Alabasta, a ship is ready to sail and its captain is called aboard. He is Bon Clay of Baroque Works, known as Mr. 2: a dancer in a swan coat and pointed ballet shoes. His orders send him to Little Garden, where [[mr-3|Mr. 3]] went to kill the princess and the pirates travelling with her. Bon Clay is not being sent to help him. His job is to deal with Mr. 3 himself.',
+        },
+      },
+    },
+    {
+      episode: 92,
+      chapter: 156,
+      value: {
+        title: {
+          it: 'Un amico ripescato dal mare',
+          en: 'A friend fished out of the sea',
+        },
+        body: {
+          it: 'In una nube di vapore vulcanico, [[monkey-d-luffy|Rufy]] e [[usopp|Usop]] ripescano dal mare un uomo che sta annegando: un ballerino vestito da cigno, che ha mangiato un frutto del diavolo e non sa nuotare. Mentre aspetta la sua nave, mostra alla ciurma il suo potere: gli basta toccare il viso di qualcuno con la mano destra per prendere quella faccia come sua. Copia tutti tranne [[sanji|Sanji]], che è in cucina, e Rufy, Usop e [[tony-tony-chopper|Chopper]] lo adorano. Quando la sua nave viene a prenderlo se ne va da amico, e i suoi uomini lo salutano come Mr. Two Bon Kure. La ciurma capisce di aver appena regalato le proprie facce a un agente ufficiale di Baroque Works.',
+          en: 'In a cloud of volcanic steam, [[monkey-d-luffy|Luffy]] and [[usopp|Usopp]] pull a drowning man out of the sea: a dancer dressed as a swan, who ate a devil fruit and cannot swim. While he waits for his ship, he shows the crew his power: a touch of his right hand on someone’s face, and he can take that face as his own. He copies every one of them except [[sanji|Sanji]], who is in the kitchen, and Luffy, Usopp and [[tony-tony-chopper|Chopper]] are delighted with him. When his ship comes for him he leaves as their friend, and his men hail him as Mr. 2 Bon Clay. The crew realises they have just given their faces to an officer agent of Baroque Works.',
+        },
+      },
+    },
+    {
+      episode: 107,
+      chapter: 172,
+      value: {
+        title: {
+          it: 'Il re che incendia Nanohana',
+          en: 'The king who burns Nanohana',
+        },
+        body: {
+          it: 'Con il vero re portato via dal palazzo, Bon Kure entra nel porto di Nanohana con la faccia di [[nefertari-cobra|Cobra]] e una scorta di guardie armate. Parlando da re, annuncia che Nanohana deve essere distrutta. [[kohza|Kosa]], il capo dei ribelli, arriva ad affrontarlo e viene colpito da una delle guardie. Una nave si schianta nel porto con a bordo [[mr-1|Mr. One]] e [[miss-doublefinger|Miss Double Finger]], e la città va in fiamme. Un ragazzino che ha capito l’inganno viene abbattuto da Mr. One e Miss Double Finger prima di poterlo dire a qualcuno. Ferito, Kosa ordina ai ribelli di marciare su Alubarna.',
+          en: 'With the real king carried off from the palace, Bon Clay walks into the port of Nanohana wearing [[nefertari-cobra|Cobra]]’s face, with an escort of armed guards. Speaking as the king, he announces that Nanohana is to be destroyed. [[kohza|Kohza]], the rebel leader, comes to face him and is shot by one of the guards. A ship crashes into the harbour with [[mr-1|Mr. 1]] and [[miss-doublefinger|Miss Doublefinger]] aboard, and the town goes up in flames. A boy who sees through the disguise is struck down by Mr. 1 and Miss Doublefinger before he can tell anyone. Wounded, Kohza orders the rebels to march on Alubarna.',
+        },
+      },
+    },
+    {
+      episode: 116,
+      chapter: 189,
+      value: {
+        title: { it: 'La faccia di Nami', en: 'Nami’s face' },
+        body: {
+          it: 'Nelle strade di Alubarna, Bon Kure e [[sanji|Sanji]] si affrontano calcio contro calcio, e nessuno dei due cede. Bon Kure trova il punto debole di Sanji: ogni volta che prende la faccia di [[nami|Nami]], Sanji non riesce a colpirlo. Ma Sanji si accorge che per attaccare Bon Kure deve tornare alla sua faccia, e aspetta quei momenti. Alla fine Bon Kure finisce a terra e si dichiara sconfitto, convinto che Baroque Works lo ucciderà per aver perso. Sanji gli tende la mano per il bel combattimento. Bon Kure la stringe in lacrime: questa, pensa, è l’amicizia che nasce dalla lotta.',
+          en: 'In the streets of Alubarna, Bon Clay and [[sanji|Sanji]] fight kick for kick, and neither gives way. Bon Clay finds Sanji’s weak spot: whenever he takes [[nami|Nami]]’s face, Sanji cannot bring himself to hit him. But Sanji notices that Bon Clay has to switch back to his own face to attack, and he waits for those moments. In the end Bon Clay is knocked flat and admits defeat, sure that Baroque Works will kill him for losing. Sanji offers him his hand for a good fight. Bon Clay takes it, in tears: this, he tells himself, is the friendship of a fight.',
+        },
+      },
+    },
+    {
+      episode: 129,
+      chapter: 215,
+      value: {
+        title: { it: 'Amici fino in fondo', en: 'Friends to the end' },
+        body: {
+          it: 'Bon Kure chiama i Cappelli di Paglia per dire che ha la loro nave. Ha nascosto la Going Merry alla Marina, che blocca la costa, e lo ha fatto, dice, perché sono amici. La mattina dopo una flotta della Marina li circonda in mare, e Bon Kure li supplica di scappare finché possono. Loro rifiutano: hanno promesso di incontrare un’amica al porto orientale. Allora lui prende la faccia di [[monkey-d-luffy|Rufy]], i suoi uomini si travestono da resto della ciurma, e la Marina insegue la nave sbagliata mentre la Going Merry si allontana. Poi Bon Kure e i suoi salgono all’arrembaggio delle navi della Marina. Guardandoli da lontano, Rufy e gli altri piangono e giurano di non dimenticarli mai.',
+          en: 'Bon Clay calls the Straw Hats to tell them he has their ship. He has hidden the Going Merry from the Marines who are blocking the coast, and he did it, he says, because they are friends. The next morning a Marine fleet surrounds them at sea, and Bon Clay begs them to escape while they can. They refuse: they have promised to meet a friend at the eastern harbour. So he takes [[monkey-d-luffy|Luffy]]’s face, his men dress up as the rest of the crew, and the Marines chase the wrong ship while the Going Merry gets away. Then Bon Clay and his men board the Marine ships to fight. Watching from afar, Luffy and the others cry and swear never to forget them.',
+        },
+      },
+    },
+    {
+      episode: 432,
+      chapter: 531,
+      value: {
+        title: {
+          it: 'Danze all’inferno della fame',
+          en: 'Dancing in the Starvation Hell',
+        },
+        body: {
+          it: 'Al terzo livello di Impel Down, dove il calore sale dal piano di sotto e ai prigionieri non si dà quasi niente da mangiare, Bon Kure insegna a ballare ai suoi compagni di cella. [[buggy|Bagy]] e [[mr-3|Mr. Three]], in fuga dentro la prigione, trovano la sua cella, e Mr. Three preferirebbe lasciarlo lì dentro. Poco dopo, fuori dalla cella, Bon Kure compare al fianco di [[monkey-d-luffy|Rufy]] con la faccia di [[roronoa-zoro|Zoro]], e insieme battono la sfinge che lo insegue. Poi mostra la sua vera faccia, e i due amici festeggiano il loro incontro. Tutti e due vanno più giù: Rufy per liberare suo fratello, Bon Kure per trovare qualcuno che vuole vedere.',
+          en: 'On the third level of Impel Down, where the heat rises from below and prisoners are given almost nothing to eat, Bon Clay is teaching his cellmates to dance. [[buggy|Buggy]] and [[mr-3|Mr. 3]], on the run inside the prison, find his cell, and Mr. 3 would rather leave him in it. Soon after, out of the cell, Bon Clay turns up at [[monkey-d-luffy|Luffy]]’s side wearing [[roronoa-zoro|Zoro]]’s face, and together they beat the sphinx that is chasing Luffy. Then he shows his own face, and the two friends celebrate meeting again. Both are heading further down: Luffy to free his brother, Bon Clay to find someone he wants to see.',
+        },
+      },
+    },
+    {
+      episode: 441,
+      chapter: 539,
+      value: {
+        title: { it: 'Un tifo lungo ore', en: 'Hours of cheering' },
+        body: {
+          it: 'Travestito da [[hannyabal|Hannyabal]], il vicedirettore, Bon Kure scende all’inferno ghiacciato, il quinto livello di Impel Down, con [[buggy|Bagy]] e [[mr-3|Mr. Three]] come finti prigionieri. Cerca [[monkey-d-luffy|Rufy]], avvelenato da [[magellan|Magellan]] e senza antidoto, e qualcuno che si dice capace di fare miracoli. Quando i lupi della prigione li circondano, Bagy e Mr. Three scappano, e Bon Kure li affronta da solo. Arriva alla cella di Rufy coperto di sangue e mezzo congelato, e i due vengono portati nel rifugio nascosto di chi cercava. Lì Bon Kure fa il tifo per Rufy per ore, durante la cura, finché non crolla sfinito. Rufy si rialza guarito e lo ringrazia.',
+          en: 'Disguised as [[hannyabal|Hannyabal]], the vice warden, Bon Clay goes down to the Freezing Hell, the fifth level of Impel Down, with [[buggy|Buggy]] and [[mr-3|Mr. 3]] as his pretend prisoners. He is looking for [[monkey-d-luffy|Luffy]], poisoned by [[magellan|Magellan]] and beyond any antidote, and for someone said to work miracles. When the prison’s wolves surround them, Buggy and Mr. 3 run, and Bon Clay fights them alone. He reaches Luffy’s cell covered in blood and half frozen, and the two are taken to the hidden refuge of the one he was looking for. There Bon Clay cheers Luffy on for hours through the treatment, until he collapses from exhaustion. Luffy gets up healed and thanks him.',
+        },
+      },
+    },
+    {
+      episode: 451,
+      chapter: 548,
+      value: {
+        title: { it: 'Le Porte della Giustizia', en: 'The Gates of Justice' },
+        body: {
+          it: 'I prigionieri evasi si sono impadroniti di una nave della Marina, ma davanti a loro le Porte della Giustizia restano chiuse, e si possono aprire solo da dentro Impel Down. Poi le porte si aprono. Bon Kure non è a bordo: è rimasto indietro con la faccia di [[magellan|Magellan]] per dare l’ordine. [[jinbe|Jinbe]] lo dice a [[monkey-d-luffy|Rufy]] e gli dà un piccolo lumacofono per chiamarlo. Il vero Magellan ha già scoperto Bon Kure. Rufy lo ringrazia e lo saluta, e Bon Kure, in lacrime, gli dice di andare a salvare suo fratello. Le porte si chiudono dietro la nave, e Bon Kure si volta ad affrontare il direttore.',
+          en: 'The escaped prisoners have seized a Marine ship, but the Gates of Justice stand shut in front of them, and they can be opened only from inside Impel Down. Then the gates open. Bon Clay is not aboard: he has stayed behind with [[magellan|Magellan]]’s face to give the order. [[jinbe|Jinbe]] tells [[monkey-d-luffy|Luffy]], and hands him a small transponder snail to call him with. The real Magellan has already found Bon Clay out. Luffy thanks him and says goodbye, and Bon Clay, in tears, tells him to go and save his brother. The gates close behind the ship, and Bon Clay turns to face the chief warden.',
+        },
+      },
+    },
+  ],
+  'wapol': [
+    {
+      episode: 79,
+      chapter: 133,
+      value: {
+        title: {
+          it: 'L’uomo che mangia le navi',
+          en: 'The man who eats ships',
+        },
+        body: {
+          it: 'Una nave chiamata Bliking emerge accanto alla Going Merry, e i suoi uomini salgono a bordo e circondano la ciurma. Il loro capitano, un uomo con la mascella di latta, vuole sapere la rotta per il Regno di Drum, e a bordo nessuno sa dirgliela. Intanto mangia uno spiedo di carne, spada compresa, e uno dei suoi spiega che il suo frutto del diavolo gli permette di mangiare qualunque cosa. Poi comincia a mangiarsi la nave. [[monkey-d-luffy|Rufy]] perde la pazienza e lo spedisce lontano in mare con un colpo, e la ciurma del Bliking si ritira a ripescare il suo capitano.',
+          en: 'A ship called the Bliking surfaces beside the Going Merry, and its men board her and surround the crew. Their captain, a man with a tin-plate jaw, wants the way to Drum Kingdom, and nobody on board can tell him. While he waits he eats a skewer of meat, sword and all, and one of his men explains that his devil fruit lets him eat anything. Then he starts eating the ship. [[monkey-d-luffy|Luffy]] loses his temper and sends him flying far out to sea with one blow, and the Bliking’s crew pulls back to fish their captain out.',
+        },
+      },
+    },
+    {
+      episode: 82,
+      chapter: 136,
+      value: {
+        title: { it: 'Di nuovo a Drum', en: 'Back on Drum' },
+        body: {
+          it: 'Wapol è di nuovo sull’isola di Drum. I suoi uomini battono le sentinelle sulla costa, e lui si dirige verso il suo castello finché non avvista la Going Merry. Allora marcia su Bighorn per vendicarsi dei Cappelli di Paglia, e lì viene a sapere che la dottoressa [[kureha|Kureha]] vive nel suo castello. Poi arriva di corsa [[dalton|Dolton]], un tempo capitano della sua guardia, e lo abbatte con la sua lama. Ma Wapol si è tenuto per sé i venti migliori medici del regno, e i suoi dottori personali lo rimettono insieme sul posto. Dolton si prepara a combattere di nuovo.',
+          en: 'Wapol is back on Drum Island. His men beat the watchmen on the coast, and he heads for his castle until he spots the Going Merry. Then he marches on Bighorn to take his revenge on the Straw Hats, and there he learns that the doctor [[kureha|Kureha]] is living in his castle. [[dalton|Dalton]], once the captain of his guard, comes running and cuts him down with his blade. But Wapol kept the kingdom’s twenty best doctors for himself, and his personal doctors put him back together on the spot. Dalton gets ready to fight him again.',
+        },
+      },
+    },
+    {
+      episode: 87,
+      chapter: 147,
+      value: {
+        title: {
+          it: 'Una bandiera sul suo castello',
+          en: 'A flag on his castle',
+        },
+        body: {
+          it: 'Wapol torna finalmente al suo castello con i suoi uomini [[chess|Scacco]] e [[kuromarimo|Kuromarino]], e trova una bandiera pirata dove prima sventolava la sua. [[kureha|Kureha]] e [[tony-tony-chopper|Chopper]] gli dicono che ora il castello è la tomba di [[hiluluk|Hirurukù]], e [[monkey-d-luffy|Rufy]] gli tira un pugno in faccia. Wapol risponde con il suo frutto del diavolo: si trasforma in una casa con due cannoni al posto delle braccia, ingoia Scacco e Kuromarino e li fa uscire fusi in un solo combattente, poi abbatte a cannonate la bandiera di Hirurukù. Rufy si arrampica sulla torre, rimette in piedi la bandiera e la tiene su mentre Wapol gli spara di nuovo.',
+          en: 'Wapol finally reaches his castle with his men [[chess|Chess]] and [[kuromarimo|Kuromarimo]], and finds a pirate flag flying where his own used to be. [[kureha|Kureha]] and [[tony-tony-chopper|Chopper]] tell him the castle is now [[hiluluk|Hiluluk]]’s grave, and [[monkey-d-luffy|Luffy]] punches him in the face. Wapol answers with his devil fruit: he turns into a house with cannons for arms, swallows Chess and Kuromarimo and lets them out fused into a single fighter, then shoots down Hiluluk’s flag. Luffy climbs the tower, puts the flag back up and holds it there while Wapol fires at him again.',
+        },
+      },
+    },
+    {
+      episode: 89,
+      chapter: 151,
+      value: {
+        title: { it: 'Fuori dal regno', en: 'Out of the kingdom' },
+        body: {
+          it: 'Mentre [[tony-tony-chopper|Chopper]] combatte, Wapol sparisce nel castello. Attacca [[nami|Nami]], che lo ha urtato poco prima, e [[monkey-d-luffy|Rufy]] la salva. Il suo piano è mangiare tutte le armi dell’armeria e diventare un’arma vivente, ma la chiave non c’è più: Nami gliel’ha rubata nell’urto, convinta che aprisse il tesoro. In cima al castello la sua ultima carta, un cannone gigante, è piena degli uccelli amici di Chopper. Afferrato da Rufy, Wapol minaccia l’ira del Governo Mondiale e gli spara con un cannone uscito dalla bocca. Rufy lo scaglia sul tetto, accanto alla bandiera pirata, e quando Wapol allunga la mano per tirarla giù lo spedisce lontano con un pugno.',
+          en: 'While [[tony-tony-chopper|Chopper]] fights, Wapol slips away into the castle. He attacks [[nami|Nami]], who bumped into him earlier, and [[monkey-d-luffy|Luffy]] saves her. His plan is to eat every weapon in the armoury and turn himself into a living weapon, but the key is gone: Nami stole it in that bump, thinking it opened the treasure room. At the top of the castle his last card, a giant cannon, is full of Chopper’s bird friends. Grabbed by Luffy, Wapol threatens him with the wrath of the World Government and fires a cannon out of his mouth. Luffy throws him up onto the roof beside the pirate flag, and when Wapol reaches out to pull it down, Luffy punches him out of sight.',
+        },
+      },
+    },
+    {
+      episode: 885,
+      chapter: 906,
+      value: {
+        title: { it: 'Un re alla Reverie', en: 'A king at the Reverie' },
+        body: {
+          it: 'Wapol arriva a Mary Geoise per la Reverie da re di un paese tutto suo, il Regno di Black Drum, con la regina al suo fianco. Va dritto da [[nefertari-vivi|Bibi]] per prenderla in giro. Intervengono [[dalton|Dolton]], ora re dell’isola di Drum, e [[kureha|Kureha]], che salutano Bibi come una vecchia amica. Wapol prova a rimettere Dolton al suo posto chiamandolo servo, ma Dolton si trasforma in bisonte e gli torreggia sopra: qui sono tutti e due re. Poi gli volta le spalle e parla con Bibi.',
+          en: 'Wapol arrives at Mary Geoise for the Reverie as king of a country of his own, the Black Drum Kingdom, with his queen at his side. He goes straight to [[nefertari-vivi|Vivi]] to mock her. [[dalton|Dalton]], now king of Drum Island, and [[kureha|Kureha]] step in and greet Vivi as an old friend. Wapol tries to put Dalton back in his place by calling him a servant, but Dalton turns into a bison and towers over him: here they are both kings. Then he turns his back on Wapol and talks with Vivi.',
+        },
+      },
+    },
+    {
+      episode: 1119,
+      chapter: 1085,
+      value: {
+        title: {
+          it: 'Quello che ha visto dal muro',
+          en: 'What he saw through the wall',
+        },
+        body: {
+          it: 'Durante la Reverie, Wapol spia da un buco nel muro l’udienza tra [[nefertari-cobra|Cobra]] e i Cinque Astri di Saggezza. E vede [[im|Im]] uccidere Cobra. Sa che quello che ha visto può costargli la vita, e scappa. Si apre la strada mangiando un muro dopo l’altro, e in una delle stanze in cui irrompe trova [[nefertari-vivi|Bibi]]. Lei gli salta in bocca e fugge con lui. Lungo la strada incrociano sua moglie, convinta che Wapol stia scappando con un’altra donna.',
+          en: 'During the Reverie, Wapol spies through a hole in a wall on the audience between [[nefertari-cobra|Cobra]] and the Five Elders. He sees [[im|Im]] kill Cobra. He knows that what he has seen can cost him his life, and he runs. He eats his way through wall after wall, and in one of the rooms he bursts into he finds [[nefertari-vivi|Vivi]]. She jumps into his mouth and flees with him. On the way out they run into his wife, who is sure Wapol is running off with another woman.',
+        },
+      },
+    },
+  ],
+  'kureha': [
+    {
+      episode: 82,
+      chapter: 136,
+      value: {
+        title: {
+          it: 'La dottoressa che scende quando le va',
+          en: 'The doctor who comes down when she likes',
+        },
+        body: {
+          it: 'Kureha è l’unica dottoressa rimasta sull’isola di Drum. Vive nel castello sulla vetta più alta e scende nei villaggi solo quando le va, con una strana creaturina come assistente. In una taverna di un villaggio salva un bambino che stava morendo, poi chiede un compenso che lascia il padre e i vicini senza parole. Solo il bambino la ringrazia. Quando [[dalton|Dolton]], [[nefertari-vivi|Bibi]] e [[usopp|Usop]] arrivano al villaggio a cercarla, se n’è già andata. Intanto [[wapol|Wapol]], tornato sull’isola, scopre che lei si è stabilita nel suo castello.',
+          en: 'Kureha is the only doctor left on Drum Island. She lives in the castle on the highest peak and comes down to the villages only when she feels like it, with a strange little creature as her assistant. In a village tavern she saves a dying boy, then demands a fee that leaves his father and the neighbours speechless. Only the boy thanks her. By the time [[dalton|Dalton]], [[nefertari-vivi|Vivi]] and [[usopp|Usopp]] reach the village to fetch her, she has already left. Meanwhile [[wapol|Wapol]], back on the island, learns that she has made his castle her home.',
+        },
+      },
+    },
+    {
+      episode: 84,
+      chapter: 140,
+      value: {
+        title: { it: 'Pazienti al castello', en: 'Patients in the castle' },
+        body: {
+          it: '[[nami|Nami]] si sveglia nel castello sulla vetta, e Kureha le dice che era a due giorni dalla morte per una malattia portata dal morso di un insetto: dovrà restare altri tre giorni. [[monkey-d-luffy|Rufy]] e [[sanji|Sanji]] sono già in piedi e inseguono per il castello il suo assistente per mangiarlo, e Kureha a sua volta insegue loro. Rufy le chiede di unirsi alla ciurma, e lei rifiuta. Quando Nami chiede a [[tony-tony-chopper|Chopper]] di diventare il loro medico, Kureha le dice che non ha niente in contrario, ma che non sarà facile. Scacciato dal branco per il naso blu e preso per un mostro dagli uomini, Chopper è sempre stato solo.',
+          en: '[[nami|Nami]] wakes up in the castle on the peak, and Kureha tells her she was two days from dying of a disease carried by an insect bite; she has to stay three more days. [[monkey-d-luffy|Luffy]] and [[sanji|Sanji]] are already up and chasing her assistant around the castle to eat him, and Kureha chases them in turn. Luffy asks her to join his crew, and she refuses. When Nami asks [[tony-tony-chopper|Chopper]] to become their doctor, Kureha tells her she has nothing against it, but that it will not be easy. Driven out of his herd for his blue nose and taken for a monster by people, the reindeer has always been alone.',
+        },
+      },
+    },
+    {
+      episode: 86,
+      chapter: 145,
+      value: {
+        title: { it: 'Veleno nella zuppa', en: 'Poison in the soup' },
+        body: {
+          it: 'Anni fa, Kureha e [[hiluluk|Hirurukù]] erano gli ultimi medici liberi dell’isola, e lei gli aveva detto che gli restava poco da vivere. Qualche giorno dopo trova [[tony-tony-chopper|Chopper]] a casa di Hirurukù, fiero della zuppa di funghi che lo ha guarito. Quel fungo è velenoso. Kureha gli spiega che nessuna medicina cura tutte le malattie, e che un cuore gentile non salva nessuno senza le conoscenze per farlo. Hirurukù è già salito al castello, dove [[wapol|Wapol]] gli ha teso una trappola, e lì muore. Chopper diventa allievo di Kureha, e lei gli insegna la medicina.',
+          en: 'Years ago, Kureha and [[hiluluk|Hiluluk]] were the last free doctors on the island, and she had told him he had little time left to live. Days later she finds [[tony-tony-chopper|Chopper]] at Hiluluk’s home, proud of the mushroom soup that cured him. The mushroom is poisonous. Kureha tells the reindeer that no medicine cures every disease, and that a kind heart saves nobody without the knowledge to go with it. Hiluluk has already gone up to the castle, where [[wapol|Wapol]] has laid a trap for him, and he dies there. The reindeer becomes Kureha’s pupil, and she teaches him medicine.',
+        },
+      },
+    },
+    {
+      episode: 91,
+      chapter: 154,
+      value: {
+        title: { it: 'Neve rosa', en: 'Pink snow' },
+        body: {
+          it: 'Quando [[tony-tony-chopper|Chopper]] le dice che parte per fare il pirata, Kureha lo insegue per il castello lanciandogli addosso armi, finché lui non scappa con i Cappelli di Paglia sulla sua slitta. Allora fa sparare in cielo i cannoni del castello, caricati con la polvere di [[hiluluk|Hirurukù]]. La neve sull’isola diventa rosa, come fiori di ciliegio. Seduta lì sotto con [[dalton|Dolton]], vede l’avviso di taglia di [[monkey-d-luffy|Rufy]]. Leggendo il suo nome completo dice che la volontà della D. è ancora viva, e che il vero nome del Re dei Pirati non era Gold Roger, ma Gol D. Roger.',
+          en: 'When [[tony-tony-chopper|Chopper]] tells her he is leaving to be a pirate, Kureha chases him through the castle throwing weapons at him, until he escapes with the Straw Hats on her own sleigh. Then she has the castle’s cannons fired into the sky, loaded with [[hiluluk|Hiluluk]]’s powder. The snow over the island turns pink, like cherry blossoms. Sitting under it with [[dalton|Dalton]], she is shown [[monkey-d-luffy|Luffy]]’s wanted poster. Reading his full name, she says that the will of D. is still alive, and that the Pirate King’s real name was not Gold Roger but Gol D. Roger.',
+        },
+      },
+    },
+    {
+      episode: 324,
+      chapter: 440,
+      value: {
+        title: { it: 'Un avviso dal mare', en: 'A poster from the sea' },
+        body: {
+          it: 'Kureha scende dal castello quando [[dalton|Dolton]] la manda a chiamare. Ora lui è il re dell’isola, e ha in mano i nuovi avvisi di taglia dei Cappelli di Paglia. Tra questi c’è quello di [[tony-tony-chopper|Chopper]]. Dolton è sicuro che la Marina abbia sbagliato: sulla sua testa ci sono cinquanta berry. A Kureha la cifra non importa. È contenta solo di rivedere la sua faccia.',
+          en: 'Kureha comes down from the castle when [[dalton|Dalton]] sends for her. He is the island’s king now, and he has the Straw Hats’ new wanted posters in his hands. Among them is [[tony-tony-chopper|Chopper]]’s. Dalton is sure the Marines have made a mistake: the bounty on him is fifty berries. Kureha does not care about the figure. She is just glad to see his face again.',
+        },
+      },
+    },
+  ],
+  'hiluluk': [
+    {
+      episode: 85,
+      chapter: 143,
+      value: {
+        title: {
+          it: 'Il ciarlatano e la renna',
+          en: 'The quack and the reindeer',
+        },
+        body: {
+          it: 'Hirurukù è un ciarlatano in fuga dai soldati di [[wapol|Wapol]], che danno la caccia a ogni medico non al servizio del re, e le sue cure lasciano i pazienti peggio di prima. Un giorno d’inverno trova nella neve un animale ferito dalle fucilate degli abitanti: una renna. L’animale lo colpisce, e Hirurukù si spoglia nel gelo per mostrargli che non ha armi. Lo porta a casa, lo sente parlare senza spaventarsi, lo chiama [[tony-tony-chopper|Chopper]], gli regala un cappello e gli racconta di un malato guarito alla vista dei ciliegi in fiore. Un anno dopo lo caccia via a fucilate. Hirurukù sta morendo, e non vuole che Chopper lo veda.',
+          en: 'Hiluluk is a quack on the run from [[wapol|Wapol]]’s soldiers, who hunt down every doctor not in the king’s service, and his treatments leave his patients worse than before. One winter day he finds a reindeer in the snow, wounded by the villagers’ guns. The reindeer strikes him, so Hiluluk strips naked in the cold to show he carries no weapon. He takes him home, hears him talk without being afraid, names him [[tony-tony-chopper|Chopper]], gives him a hat and tells him of a sick man cured by the sight of cherry blossoms. A year later he chases the reindeer away with gunfire. Hiluluk is dying, and he does not want him to see it.',
+        },
+      },
+    },
+    {
+      episode: 86,
+      chapter: 145,
+      value: {
+        title: { it: 'Quando un uomo muore', en: 'When a man dies' },
+        body: {
+          it: '[[tony-tony-chopper|Chopper]] torna dalle montagne malconcio, con un fungo raccolto per Hirurukù. Hirurukù mangia la zuppa, commosso. Quando si sparge la voce che i medici personali di [[wapol|Wapol]] si sono ammalati, sale al castello per curarli, e trova ad aspettarlo una trappola e un plotone d’esecuzione. Hirurukù dice ai soldati di non sprecare i proiettili. Un uomo muore, dice, solo quando viene dimenticato. Beve una delle sue medicine fallite, che esplode, e di lui resta soltanto il cappello. Wapol ride.',
+          en: '[[tony-tony-chopper|Chopper]] comes back from the mountains battered, with a mushroom he picked for Hiluluk. Hiluluk eats the soup, moved. When word spreads that [[wapol|Wapol]]’s personal doctors have fallen ill, he goes up to the castle to treat them, and finds a trap and a firing squad waiting. Hiluluk tells the soldiers not to waste their bullets. A man dies, he says, only when he is forgotten. He drinks one of his own failed medicines, which explodes, and nothing is left of him but his hat. Wapol laughs.',
+        },
+      },
+    },
+    {
+      episode: 90,
+      chapter: 153,
+      value: {
+        title: { it: 'Ciliegi su Drum', en: 'Cherry blossoms on Drum' },
+        body: {
+          it: 'Hirurukù voleva far fiorire i ciliegi su un’isola di neve, convinto che quella vista potesse guarire il cuore malato del suo paese. Prima di morire aveva chiesto a [[kureha|Kureha]] di portare avanti la sua ricerca. Anni dopo la sua morte, [[tony-tony-chopper|Chopper]] lascia l’isola di Drum da pirata. Kureha fa caricare i cannoni del castello con la polvere di Hirurukù e li fa sparare in cielo. Sulla montagna cade neve rosa, finché non sembra un enorme ciliegio in fiore. Tutta l’isola alza gli occhi, e Chopper piange.',
+          en: 'Hiluluk wanted to make cherry trees bloom on an island of snow, sure that the sight could cure the sickness in his country’s heart. Before he died he had asked [[kureha|Kureha]] to carry on his research. Years after his death, [[tony-tony-chopper|Chopper]] leaves Drum Island as a pirate. Kureha has the castle’s cannons loaded with Hiluluk’s powder and fired into the sky. Pink snow falls on the mountain until it looks like a giant cherry tree in bloom. The whole island looks up, and Chopper cries.',
+        },
+      },
+    },
+  ],
+  'nefertari-cobra': [
+    {
+      episode: 93,
+      chapter: 160,
+      value: {
+        title: { it: 'Il re di Alabasta', en: 'The king of Alabasta' },
+        body: {
+          it: 'Cobra è il re di Alabasta. Anni fa, a una riunione mondiale dei re, rimproverò [[wapol|Wapol]], re di Drum, perché aveva liquidato con un’alzata di spalle un pericolo di cui tutti venivano avvertiti. Wapol si vendicò colpendo la figlia di Cobra, [[nefertari-vivi|Bibi]], ancora bambina, e spacciandolo per un incidente. Bibi fermò [[igaram|Igaram]], furioso, e si prese la colpa, e pianse solo più tardi, da sola con lui. Oggi, nel suo palazzo, Cobra riceve la notizia che il membro della Flotta dei Sette [[crocodile|Crocodile]] ha cacciato da Nanohana una ciurma di pirati. Il popolo acclama Crocodile come un eroe.',
+          en: 'Cobra is the king of Alabasta. Years ago, at a world meeting of kings, he rebuked [[wapol|Wapol]], king of Drum, for shrugging off a danger everyone was being warned about. Wapol took his revenge by striking Cobra’s young daughter, [[nefertari-vivi|Vivi]], and calling it an accident. Vivi held back an angry [[igaram|Igaram]] and took the blame herself, and cried only later, alone with him. Now, in his palace, Cobra receives word that the Warlord [[crocodile|Crocodile]] has driven a pirate crew out of Nanohana. The people cheer Crocodile as a hero.',
+        },
+      },
+    },
+    {
+      episode: 118,
+      chapter: 193,
+      value: {
+        title: { it: 'La domanda di Crocodile', en: 'Crocodile’s question' },
+        body: {
+          it: 'Cobra è prigioniero nel suo stesso palazzo, inchiodato a un muro sotto gli occhi di [[nefertari-vivi|Bibi]], e [[crocodile|Crocodile]] vuole da lui una cosa sola: dove si trova Pluton, un’arma antica che si dice capace di cancellare un’isola. Cobra è sconvolto che conosca quel nome, e gli risponde che nessuno sa nemmeno se l’arma esista davvero. Allora Crocodile rivela una bomba nascosta nella piazza dove i due eserciti stanno per scontrarsi, e gli chiede invece dove sia il Poneglyph. Cobra, senza più speranze, accetta di portarlo lì.',
+          en: 'Cobra is a prisoner in his own palace, pinned to a wall with [[nefertari-vivi|Vivi]] there to see it, and [[crocodile|Crocodile]] wants only one thing from him: the location of Pluton, an ancient weapon said to be able to wipe out an island. Cobra is shocked that he knows the name, and tells him nobody even knows whether the weapon exists. Crocodile then reveals a bomb hidden in the square where the two armies are about to clash, and asks instead where the poneglyph is. Cobra, with no hope left, agrees to take him there.',
+        },
+      },
+    },
+    {
+      episode: 127,
+      chapter: 211,
+      value: {
+        title: { it: 'Fuori dalla tomba', en: 'Out of the tomb' },
+        body: {
+          it: 'Nella tomba reale sotto Alubarna, Cobra guarda [[monkey-d-luffy|Rufy]] rialzarsi nonostante il veleno e scagliare [[crocodile|Crocodile]] attraverso la roccia fino al cielo. Lo ringrazia. La tomba comincia a crollare, e Rufy trova la forza di portare Cobra in superficie prima di svenire; Cobra lo porta in braccio per il resto della strada, fino ai Cappelli di Paglia e a sua figlia. In città è arrivata la pioggia, gli eserciti hanno posato le armi, e tutti hanno saputo che il re visto a Nanohana era un impostore. Cobra dice al suo popolo di lasciarsi alle spalle quello che è successo e di ricostruire il paese insieme.',
+          en: 'In the royal tomb under Alubarna, Cobra watches [[monkey-d-luffy|Luffy]] get back up despite the poison and beat [[crocodile|Crocodile]] up through the solid rock and into the sky. He thanks him. The tomb starts to collapse, and Luffy finds the strength to carry Cobra to the surface before he passes out; Cobra carries him the rest of the way, to the Straw Hats and his daughter. In the city the rain has come, the armies have laid down their weapons, and everyone has learned that the king seen in Nanohana was an impostor. Cobra tells his people to put what happened behind them and rebuild the country together.',
+        },
+      },
+    },
+    {
+      episode: 957,
+      chapter: 956,
+      value: {
+        title: {
+          it: 'La fine della Flotta dei Sette',
+          en: 'The end of the Warlords',
+        },
+        body: {
+          it: 'La notizia arriva in tutto il mondo dalla Reverie: il sistema della Flotta dei Sette è stato abolito. Dietro la proposta ci sono due re i cui paesi hanno sofferto per mano di quei pirati: Cobra, con l’Alabasta che [[crocodile|Crocodile]] ha quasi distrutto, e [[riku-doldo-iii|Riku Dold III]] di Dressrosa. La maggioranza dei re ha votato con loro. Gli ex membri della Flotta dei Sette perdono la protezione del Governo Mondiale e tornano a essere pirati come tutti gli altri, ricercati dalla Marina.',
+          en: 'The news reaches the whole world from the Reverie: the Seven Warlords system has been abolished. Behind the proposal are two kings whose countries suffered at the hands of those pirates: Cobra, whose Alabasta [[crocodile|Crocodile]] nearly destroyed, and [[riku-doldo-iii|Riku Doldo III]] of Dressrosa. A majority of the kings voted with them. The former Warlords lose the World Government’s protection and become pirates like any others, hunted by the Marines.',
+        },
+      },
+    },
+    {
+      episode: 1081,
+      chapter: 1054,
+      value: {
+        title: { it: 'Notizie dalla Reverie', en: 'News from the Reverie' },
+        body: {
+          it: 'Al quartier generale della Marina, il grandammiraglio [[sakazuki|Sakazuki]] e [[borsalino|Kizaru]] fanno il punto su quello che è successo alla Reverie. L’Armata Rivoluzionaria ha attaccato Mary Geoise, e durante la Reverie Cobra, il re di Alabasta, è stato ucciso. L’uomo accusato del suo omicidio è [[sabo|Sabo]], e la notizia lo ha reso un eroe per i ribelli di tutto il mondo. Nello stesso momento è sparita anche la figlia di Cobra, [[nefertari-vivi|Bibi]].',
+          en: 'At Marine Headquarters, Fleet Admiral [[sakazuki|Sakazuki]] and [[borsalino|Kizaru]] go over what happened at the Reverie. The Revolutionary Army attacked Mary Geoise, and during the Reverie Cobra, the king of Alabasta, was killed. The man blamed for his murder is [[sabo|Sabo]], and the news has made him a hero to rebels all over the world. Cobra’s daughter [[nefertari-vivi|Vivi]] disappeared at the same time.',
+        },
+      },
+    },
+    {
+      episode: 1119,
+      chapter: 1085,
+      value: {
+        title: { it: 'Il nome nella lettera', en: 'The name in the letter' },
+        body: {
+          it: 'Alla Reverie, Cobra ha chiesto di vedere da solo i Cinque Astri di Saggezza, davanti al trono vuoto. Chiede che fine abbia fatto la sua antenata [[nefertari-lili|Nefertari Lili]], l’unica dei sovrani fondatori che rifiutò di diventare un Nobile Mondiale, e che cosa significhi la D. nel suo nome. Compare [[im|Im]] e si siede sul trono. La D., dice Im, è il nome del loro nemico, ed è stata Lili a spargere i Poneglyph per il mondo. Quando gli chiedono il nome completo di lei, Cobra sa che non uscirà vivo da quella stanza e lo pronuncia: Nefertari D. Lili. Im lo trafigge. [[sabo|Sabo]], che ascoltava di nascosto, prova a salvarlo. Cobra gli chiede di lasciarlo lì e di portare un messaggio a [[monkey-d-luffy|Rufy]] e [[nefertari-vivi|Bibi]]: tutta la famiglia Nefertari porta la D. Poi Im lo uccide.',
+          en: 'At the Reverie, Cobra has asked to see the Five Elders alone, before the empty throne. He asks what became of his ancestor [[nefertari-lili|Nefertari Lili]], the one founding monarch who refused to become a World Noble, and what the D. in her name means. [[im|Im]] appears and sits on the throne. The D., Im says, is the name of their enemy, and it was Lili who spread the poneglyphs across the world. Asked for her full name, Cobra knows he will not leave the room alive and gives it: Nefertari D. Lili. Im runs him through. [[sabo|Sabo]], who has been listening, tries to save him. Cobra makes him leave him behind and take a message to [[monkey-d-luffy|Luffy]] and [[nefertari-vivi|Vivi]]: the whole Nefertari family carries the D. Then Im kills him.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>
