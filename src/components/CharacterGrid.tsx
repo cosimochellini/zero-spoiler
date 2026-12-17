@@ -93,7 +93,6 @@ export function CharacterGrid({
   // The field is never deferred; the lists behind it are.
   const needle = useDeferredValue(foldName(trimmed))
   const results = searchSummary(useLandedShelves(shelves), needle)
-  const unmatched = results !== null && results.unmatched
 
   return (
     <div {...stylex.props(styles.book)}>
@@ -104,11 +103,9 @@ export function CharacterGrid({
         status={searchStatus(results)}
       />
 
-      {unmatched ?
-        <CharactersNoMatch count={results.covered} />
-      : null}
+      <CharactersNoMatch results={results} />
 
-      <SearchResults folded={unmatched}>
+      <SearchResults folded={results?.unmatched ?? false}>
         <FeaturedCrests
           covered={featuredCovered}
           fieldId={fieldId}
@@ -132,12 +129,18 @@ export function CharacterGrid({
 }
 
 interface CharactersNoMatchProps {
-  count: number
+  results: null | SearchSummary
 }
 
-function CharactersNoMatch({ count }: CharactersNoMatchProps): ReactElement {
+function CharactersNoMatch({
+  results,
+}: CharactersNoMatchProps): null | ReactElement {
   const t = useT()
   const { bookmark } = useBookmark()
+  if (results?.unmatched !== true) {
+    return null
+  }
+  const count = results.covered
   const note = fogNote(t, CHARACTER_FOG, { bookmark, count })
 
   return (
