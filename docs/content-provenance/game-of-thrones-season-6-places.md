@@ -149,6 +149,6 @@ steps and this issue leaves to the check of the earlier records:
   Barrowton (55 / 304) in the books, Bear Island (57) and Winterfell (59) in the
   show; the Dreadfort's visit was already at 30 / 284;
 - #1991 filed the Reach's, the show's alone: Horn Hill (56 / 344), Oldtown and
-  the Citadel (60 / 271);
+  the Citadel (60 / 344);
 - Hardhome's book side: the books name it in Jon's chapters of _A Dance with
   Dragons_, and its record is the show's alone (`source: 'episode'`).

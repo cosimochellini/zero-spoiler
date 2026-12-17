@@ -4649,7 +4649,7 @@ export const SEASON_2_PLACES: Record<
     // #1838: the first visit, the books' alone, the prologue of A Feast for
     // Crows (site chapter 226); episode 41, which orders Pate, only orders
     // it. #1991: the show's own, "The Winds of Winter" (episode 60; Game of
-    // Thrones Wiki), which lists Samwell V (271), where the books' Sam lands.
+    // Thrones Wiki), ordered at 344 as Gilly's role of the same scene is.
     visits: [
       {
         episode: 41,
@@ -4662,7 +4662,7 @@ export const SEASON_2_PLACES: Record<
       },
       {
         episode: 60,
-        chapter: 271,
+        chapter: 344,
         source: 'episode',
         value: {
           it: 'Samwell Tarly e Gilly arrivano in città con il bambino, mentre decine di corvi bianchi annunciano l’inverno.',

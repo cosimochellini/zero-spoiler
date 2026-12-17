@@ -102,8 +102,9 @@ The check of section 9 of `game-of-thrones-stage-6-waiting.md`, as episode /
 site chapter. No pin moved.
 
 - **Places, the show's alone:** first visits to Horn Hill at 56 / 344 ("Blood of
-  My Blood"; no chapter goes there), and to Oldtown and the Citadel at 60 / 271
-  ("The Winds of Winter", which lists Samwell V).
+  My Blood"; no chapter goes there), and to Oldtown and the Citadel at 60 / 344
+  ("The Winds of Winter"). That episode lists Samwell V (271), but the books'
+  visit to the Citadel holds that chapter, and two visits cannot share one.
 - **Myrcella**, 49 / 310, both media: her role now reads "Princess called home
   to King's Landing". It said "sent home", but in neither medium has she left by
   then. In the books Nymeria Sand is to take her, not Trystane.

@@ -18,8 +18,7 @@ const { archive } = loadedSeries('game-of-thrones')
 
 /**
  * The show's first visits: "Blood of My Blood" (56), which no chapter tells,
- * and "The Winds of Winter" (60), which lists Samwell V of A Feast for Crows
- * (site chapter 271).
+ * and "The Winds of Winter" (60), ordered as Sam's and Gilly's roles there.
  */
 const VISITS: {
   chapter: number
@@ -42,7 +41,7 @@ const VISITS: {
     en: 'Samwell Tarly and Gilly reach the city with her baby, as dozens of white ravens announce the winter.',
     it: 'Samwell Tarly e Gilly arrivano in città con il bambino, mentre decine di corvi bianchi annunciano l’inverno.',
     episode: 60,
-    chapter: 271,
+    chapter: 344,
     source: 'episode',
   },
   {
@@ -50,7 +49,7 @@ const VISITS: {
     en: 'Samwell Tarly reports to train as a maester and is let into the library. Gilly and her baby have to stay outside.',
     it: 'Samwell Tarly si presenta per diventare maestro e viene ammesso alla biblioteca. Gilly e il bambino devono restare fuori.',
     episode: 60,
-    chapter: 271,
+    chapter: 344,
     source: 'episode',
   },
 ]

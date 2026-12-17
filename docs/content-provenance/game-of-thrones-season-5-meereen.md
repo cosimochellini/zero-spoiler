@@ -57,7 +57,7 @@ Gates as episode / site chapter. The new record is drawn by #1855 (see "Drawings
     Boy" Daenerys tells him in his cell that she will marry him; in Daenerys V
     (Chapter 30) he is "her betrothed" and she resolves to marry him. Daenerys
     IV (295) makes the match hang on ninety days of peace, so the later pin is
-    taken. The books' wedding waits for stage 6.
+    taken. The books' wedding is filed in stage 6 (#1988).
   - Status `deceased` at 49, show only: the Sons of the Harpy stab him at the
     great pit in "The Dance of Dragons". The books' Hizdahr lives through
     Daenerys IX (324), which orders the step.
@@ -97,9 +97,10 @@ Checked and not stepped:
   344, was filed before this stage (#1287), and the new test checks it at its
   pin and keeps it from book readers. He dies with his role "Knight in
   Daenerys's service". The books' Barristan lives; his _A Dance with Dragons_
-  posts wait for stage 6.
+  posts are filed in stage 6 (#1955, #1988).
 - **Daenerys in the Dothraki Sea** ("Mother's Mercy", 50; Daenerys X, site 343):
-  a khalasar finds her. A scene, not a role; the step at 49 still holds.
+  a khalasar finds her. This stage left it as a scene; #1988 filed it as her
+  role at 50 / 343, in both media.
 - **Grey Worm's wounds** (44) and **Drogon's** (49, 50): no status says wounded.
 - **Rhaegal and Viserion**: they burn and eat a master in "Kill the Boy" (45);
   no field changes.

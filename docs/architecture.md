@@ -712,7 +712,12 @@ head, Tyrion as her Hand, Varys's errand to Westeros, Jorah's search for a cure,
 Daario's charge in Meereen, Grey Worm and Missandei at her side again and the
 Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand, Hizdahr's
 arrest and Jhogo as a hostage. Its inventory is
-`docs/content-provenance/game-of-thrones-season-6-meereen.md`.
+`docs/content-provenance/game-of-thrones-season-6-meereen.md`. The waiting pins
+of the earlier seasons (#1988) add, in the books, Ser Barristan's Queensguard
+(274), Daenerys's wedding to Hizdahr (315) and his reign without her (327 and
+342), Daario as a hostage (322) and Grey Worm on the ruling council (342); in
+both media, the Dothraki finding Daenerys (50 / 343); and Meereen's two sieges
+as visits.
 
 Its group on Tyrion's road (#1957) files ten records, all the books' alone:
 Griff, Haldon and Duck (280), Lemore (294), Young Griff (296), the widow of the
@@ -1169,7 +1174,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Chronicle stories      | 2485, for 304 characters                                                                |
 | Dated timelines        | 1630                                                                                    |
 | Affiliation steps      | 406                                                                                     |
-| Status steps           | 646                                                                                     |
-| Later visits to places | 44                                                                                      |
+| Status steps           | 647                                                                                     |
+| Later visits to places | 46                                                                                      |
 
 <!-- End of the generated counts. -->
