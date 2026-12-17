@@ -290,6 +290,17 @@ interface FurtherFormProps {
   save: (next: NonNullable<Bookmark>) => void
 }
 
+function revealFurtherForm(form: HTMLFormElement | null): void {
+  if (form === null) {
+    return
+  }
+
+  form.scrollIntoView({ block: 'nearest' })
+  form
+    .querySelector<HTMLInputElement>('input[inputmode="numeric"]')
+    ?.focus({ preventScroll: true })
+}
+
 /** The bookmark fields, inline: the same draft the dialog edits. */
 function FurtherForm({ id, save }: FurtherFormProps): ReactElement {
   const t = useT()
@@ -308,6 +319,7 @@ function FurtherForm({ id, save }: FurtherFormProps): ReactElement {
     <form
       id={id}
       onSubmit={onSubmit}
+      ref={revealFurtherForm}
       {...stylex.props(styles.form)}
     >
       <UnitFields

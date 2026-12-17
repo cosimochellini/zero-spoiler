@@ -3,7 +3,10 @@ import userEvent from '@testing-library/user-event'
 import type { ReactElement } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 
-import { HUNTER_X_HUNTER_SERIES } from '~/lib/progress/series'
+import {
+  GAME_OF_THRONES_SERIES,
+  HUNTER_X_HUNTER_SERIES,
+} from '~/lib/progress/series'
 import type { CharacterView } from '~/lib/view/records'
 import { formProps } from '~/test/bookmarkForm'
 import { at, coveredSlot, peekPending } from '~/test/fixtures'
@@ -11,7 +14,7 @@ import { renderWithProviders } from '~/test/providers'
 
 import { BookmarkForm } from './BookmarkForm'
 import type { DialPoint } from './dial'
-import { OnboardingDial } from './OnboardingDial'
+import { OnboardingControls, OnboardingDial } from './OnboardingDial'
 import { SpoilerVeil } from './SpoilerVeil'
 
 /** Hunter x Hunter's pages, rendered before the series opens (#793). */
@@ -75,5 +78,26 @@ describe('the bookmark controls of Hunter x Hunter', () => {
     expect(
       screen.getByRole('button', { name: /Under fog until S02E12/u }),
     ).toBeInTheDocument()
+  })
+})
+
+describe('Game of Thrones onboarding', () => {
+  it('reveals the bookmark form and focuses the episode past season one', async () => {
+    const user = userEvent.setup()
+    const scroll = vi.spyOn(Element.prototype, 'scrollIntoView')
+    renderWithProviders(
+      <OnboardingControls
+        chapterAt={[1]}
+        onPoint={vi.fn<(next: DialPoint) => void>()}
+        point={{ mode: 'episode', value: 1 }}
+      />,
+      { path: '/game-of-thrones/en', series: GAME_OF_THRONES_SERIES },
+    )
+
+    await user.click(screen.getByRole('button', { name: 'I’m further on' }))
+
+    const field = screen.getByRole('textbox')
+    expect(field).toHaveFocus()
+    expect(scroll.mock.contexts).toContain(field.closest('form'))
   })
 })
