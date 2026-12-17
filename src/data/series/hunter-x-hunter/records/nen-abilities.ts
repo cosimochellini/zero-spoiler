@@ -275,7 +275,9 @@ export const NEN_ABILITIES: FiledAbilities = {
       it: 'Un lungo bastone nelle mani di chi usa l’abilità ferma un collega che sta per aggredire qualcuno.',
     }),
     // Kakin, chapters 340–370 (#2097): manga-only, each where the story
-    // first shows it, and none typed by then. Little Eye opens where
+    // first shows it, and none filed with a type. Bill calls Little Eye
+    // Emitter work that involves Manipulation, which names no one type;
+    // the others are not typed by then. Little Eye opens where
     // Kurapika takes it from Sayird and Stealth Dolphin names it, chapter
     // 361; Oito first uses it at 367.
     mangaAbility(['the-sun-and-moon', 'The Sun and Moon'], [351, 'blue'], {

@@ -17,8 +17,8 @@ export const MIZAISTOM_CARD: Stroke[] = [
 ]
 
 /**
- * The back of a hand held up, fingers spread a little and the thumb out to
- * the left, cut at the wrist, the wrist at the origin.
+ * A hand held up, fingers spread a little and the thumb out to the left,
+ * cut at the wrist, the wrist at the origin.
  */
 const HAND: Stroke[] = [
   {
@@ -27,9 +27,17 @@ const HAND: Stroke[] = [
   { d: 'M-18 -62 Q-15 -58 -12 -62 M-8 -62 Q-5 -58 -2 -62', role: 'soft' },
 ]
 
-/** Where the two hands stand: the viewer's left one mirrored. */
-const LEFT_HAND_AT = 'translate(40 172) scale(-1 1)'
-const RIGHT_HAND_AT = 'translate(120 172)'
+/** Two hands held up seen from the front, backs to us: thumbs out. */
+const BACKS: Stroke[] = [
+  ...moved(HAND, 'translate(40 172)'),
+  ...moved(HAND, 'translate(120 172) scale(-1 1)'),
+]
+
+/** Two hands held up seen from the front, palms to us: thumbs in. */
+const PALMS: Stroke[] = [
+  ...moved(HAND, 'translate(40 172) scale(-1 1)'),
+  ...moved(HAND, 'translate(120 172)'),
+]
 
 /** The abilities first shown in Kakin chapters 340–370 (#2097). */
 export const KAKIN_ABILITY_DRAWINGS = {
@@ -64,12 +72,12 @@ export const KAKIN_ABILITY_DRAWINGS = {
     { d: 'M4 178 H156', role: 'ambient', dashed: true },
     shadow(80, 186, 56),
   ],
-  // The backs of Chrollo's two hands held up, a moon with a minus on the
-  // right one and a sun with a plus on the left one, the sun and moon in
-  // tint: The Sun and Moon, which he shows Hisoka, chapter 351. No book.
+  // The backs of Chrollo's two hands held up to us, thumbs out, a sun with
+  // a plus on his left hand (the viewer's right) and a moon with a minus
+  // on his right, the sun and moon in tint: The Sun and Moon, which he
+  // shows Hisoka, chapter 351. No book.
   'the-sun-and-moon': [
-    ...moved(HAND, LEFT_HAND_AT),
-    ...moved(HAND, RIGHT_HAND_AT),
+    ...BACKS,
     {
       d: `M44 125.7 A11 11 0 1 0 44 146.3 A8.5 8.5 0 1 1 44 125.7 Z ${circle(120, 136, 10)}`,
       role: 'accent',
@@ -106,17 +114,17 @@ export const KAKIN_ABILITY_DRAWINGS = {
     { d: 'M4 156 H156', role: 'ambient', dashed: true },
     shadow(80, 162, 50),
   ],
-  // Chrollo's two palms held up, the right one on the viewer's left with
-  // an arrow up in an empty ring, the left one with an arrow down in a
-  // ring hatched dark, both rings in tint: Convert Hands, chapter 352.
+  // Chrollo's two palms held up to us, thumbs in: on his right hand (the
+  // viewer's left) an arrow up in an empty ring, on his left an open white
+  // arrow down in a ring hatched dark, since a drawing has no fills; both
+  // rings in tint: Convert Hands, chapter 352.
   'convert-hands': [
-    ...moved(HAND, 'translate(40 172)'),
-    ...moved(HAND, 'translate(120 172) scale(-1 1)'),
+    ...PALMS,
     { d: `${circle(38, 136, 11)} ${circle(122, 136, 11)}`, role: 'accent' },
     { d: 'M38 144 V130 M33 134 L38 128 L43 134' },
-    { d: 'M122 128 V142 M117 138 L122 144 L127 138' },
+    { d: 'M120 128 V136 H116 L122 144 L128 136 H124 V128 Z' },
     {
-      d: 'M114 132 l5 -5 M113 140 l8 -8 M117 144 l3 -3 M125 140 l4 -4 M126 132 l4 -4',
+      d: 'M113 131 l5 -5 M112 138 l6 -6 M112 144 l4 -4 M117 147 l2 -2 M126 130 l3 -3 M126 136 l5 -5 M127 142 l4 -4 M124 147 l5 -5',
       role: 'ambient',
     },
   ],
@@ -164,26 +172,21 @@ export const KAKIN_ABILITY_DRAWINGS = {
       role: 'ambient',
     },
   ],
-  // A cockroach seen from above, its body in tint, its antennae out and
-  // six legs spread, with open lines of the ball of aura that catches it:
-  // Little Eye, Sayird's ability, which Kurapika takes from him in chapter
-  // 361 and Oito first uses on a cockroach in chapter 367.
+  // A small insect seen from above, its round abdomen in tint, a head
+  // with two short antennae and six legs from its middle, with open lines
+  // of the ball of aura that catches it: Little Eye, Sayird's ability,
+  // which Kurapika takes from him in chapter 361. Bill says only that it
+  // takes an insect, so no kind is drawn.
   'little-eye': [
+    { d: ellipse(80, 122, 18, 26), role: 'accent' },
+    { d: `${ellipse(80, 86, 12, 10)} ${circle(80, 66, 8)}` },
+    { d: 'M66 116 H94 M64 128 H96 M68 140 H92', role: 'soft' },
+    { d: 'M76 59 C72 50 66 44 58 42 M84 59 C88 50 94 44 102 42', role: 'soft' },
     {
-      d: 'M62 84 C62 72 98 72 98 84 C100 92 100 108 98 126 C96 144 88 152 80 152 C72 152 64 144 62 126 C60 108 60 92 62 84 Z',
-      role: 'accent',
-    },
-    { d: 'M62 86 C70 90 90 90 98 86 M80 90 V150', role: 'soft' },
-    { d: 'M74 74 C74 66 86 66 86 74' },
-    {
-      d: 'M76 67 C70 50 58 36 44 30 M84 67 C90 50 102 36 116 30',
-      role: 'soft',
+      d: 'M69 82 L54 74 L46 62 M68 88 L50 92 L40 86 M70 94 L56 108 L50 124 M91 82 L106 74 L114 62 M92 88 L110 92 L120 86 M90 94 L104 108 L110 124',
     },
     {
-      d: 'M62 94 L44 88 L36 100 M61 108 L40 112 L30 128 M63 124 L46 140 L40 160 M98 94 L116 88 L124 100 M99 108 L120 112 L130 128 M97 124 L114 140 L120 160',
-    },
-    {
-      d: 'M24 62 q-8 10 -4 22 M136 62 q8 10 4 22 M42 172 q14 10 30 8 M118 172 q-14 10 -30 8',
+      d: 'M30 60 q-8 12 -4 26 M130 60 q8 12 4 26 M48 166 q14 10 32 8 M112 166 q-14 10 -32 8',
       role: 'ambient',
     },
   ],

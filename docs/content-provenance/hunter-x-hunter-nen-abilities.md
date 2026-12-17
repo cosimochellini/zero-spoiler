@@ -268,7 +268,9 @@ chapter 349. Each user's entry and Nen row open at the same scene, pinned at the
 user's gate: 138 / 326 for Mizaistom, 138 / 321 for Saiyu. Chrollo also uses
 Black Voice (351) and Gallery Fake (352), already filed. Little Eye opens where
 Kurapika takes it from Sayird and Stealth Dolphin names it (chapter 361); Oito,
-who holds it on loan from chapter 364, first uses it on a cockroach at 367.
+who holds it on loan from chapter 364, first uses it at 367. Bill calls it
+Emitter work that involves Manipulation, which names no one type, so none is
+filed.
 
 ## Nen types
 
@@ -276,7 +278,7 @@ who holds it on loan from chapter 364, first uses it on a cockroach at 367.
 | ------------ | ------------------------------------------------- | ---------------------------------- |
 | Mizaistom    | 138 / 321 (warning card), pinned at his gate, 326 | not told by chapter 370            |
 | Saiyu        | 138 / 321 (staff)                                 | not told (chapter 349: "conjures") |
-| Marione      | 343 (Ren, from her page)                          | not told                           |
+| Marione      | 344 (battle stance)                               | not told                           |
 | Ging         | 346 (Pip-Play)                                    | not told                           |
 | Golem        | 347 (conjured guns)                               | not told ("symbiotic" is no type)  |
 | Sayird       | 361 (Steal Chain drains his aura)                 | Emitter at 361 (Bill)              |

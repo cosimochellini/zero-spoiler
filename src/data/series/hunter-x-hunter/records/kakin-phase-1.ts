@@ -1222,8 +1222,9 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           },
         ],
       ),
-      // She uses Ren as Ging challenges the room, chapter 343 (#2097).
-      nen: [{ ...at(343), value: 'unknown' }],
+      // She takes her battle stance when two of the team decide to fight
+      // Ging, chapter 344; at 343 she only sits in a corner (#2097).
+      nen: [{ ...at(344), value: 'unknown' }],
     },
     'usamen': {
       ...USAMEN,

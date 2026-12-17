@@ -16,7 +16,7 @@ const TIMELINES: Timeline[] = [
   ['mizaistom-nana', 'ability', [[138, 326, 'cross-game']]],
   ['saiyu', 'nen', [[138, 321, 'unknown']]],
   ['saiyu', 'ability', [[138, 321, 'priest-staff']]],
-  ['marione', 'nen', [[148, 343, 'unknown', 'chapter']]],
+  ['marione', 'nen', [[148, 344, 'unknown', 'chapter']]],
   ['ging-freecss', 'nen', [[148, 346, 'unknown', 'chapter']]],
   ['golem', 'nen', [[148, 347, 'unknown', 'chapter']]],
   ['sayird', 'nen', [[148, 361, 'emitter', 'chapter']]],
