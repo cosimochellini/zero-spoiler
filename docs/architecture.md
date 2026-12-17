@@ -733,6 +733,10 @@ Theon, Yara, Jaime, Bronn, Brienne, Brynden Tully, Walder Frey and Sandor
 Clegane in the show, and in the books Jaime and Brienne through Jaime's one
 chapter (320) and the report of Cersei I (326). Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-riverlands-and-iron-islands.md`.
+The check of the earlier records (#1990) rewords Euron's opening role to hold
+after his crowning, steps Edmure in the show (58 and 60) and Rolph Spicer,
+Harwin and Bronn in the books (270, 161 and 262), and adds the siege and the
+surrender of Riverrun as visits in both media.
 
 Its Dorne and Reach group (#1961) files Randyll Tarly, in season 2 where his
 book gate falls (56 / 96); his drawing waits for #1962. In the show it steps
@@ -1170,9 +1174,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1630                                                                                    |
-| Affiliation steps      | 406                                                                                     |
+| Dated timelines        | 1632                                                                                    |
+| Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
-| Later visits to places | 43                                                                                      |
+| Later visits to places | 45                                                                                      |
 
 <!-- End of the generated counts. -->

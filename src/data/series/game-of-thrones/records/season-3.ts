@@ -680,7 +680,30 @@ export const season3: ThronesSaga = {
     },
     'rolph-spicer': {
       relationships: season3Relationships['rolph-spicer'],
-      role: { it: 'Zio di Jeyne Westerling', en: 'Jeyne Westerling’s uncle' },
+      role: [
+        {
+          episode: 23,
+          chapter: 158,
+          source: 'chapter',
+          value: {
+            it: 'Zio di Jeyne Westerling',
+            en: 'Jeyne Westerling’s uncle',
+          },
+        },
+        // Stage 6's check (#1990), the books' alone: Jaime tells Lady Sybell
+        // that her brother has been named Lord of Castamere, in Jaime VII of
+        // A Feast for Crows (chapter 270; A Wiki of Ice and Fire, Chapter
+        // 44), the pin of his drawing stage. "No One" (58) only orders it.
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Castamere, zio di Jeyne Westerling',
+            en: 'Lord of Castamere, Jeyne Westerling’s uncle',
+          },
+        },
+      ],
       log: {
         it: 'Arriva a Delta delle Acque al seguito di Robb Stark, con la sorella lady Sybell e i figli di lei. Vento Grigio ringhia ogni volta che lui si avvicina, e Catelyn Stark convince Robb ad allontanarlo con un incarico.',
         en: 'He comes to Riverrun in Robb Stark’s company with his sister, Lady Sybell, and her children. Grey Wind growls whenever he comes near, and Catelyn Stark persuades Robb to send him away on an errand.',
@@ -2620,7 +2643,8 @@ export const season3: ThronesSaga = {
     },
     // Books: Arya II (site chapter 157), the same scene; Arya hits him in
     // the face with a tankard at the inn. The show's Lem appears only in
-    // season 6, where no line says his name; episode 22 orders him.
+    // season 6 ("The Broken Man", 57, and "No One", 58), where no line says
+    // his name (checked again for #1990); episode 22 orders him.
     {
       id: 'lem',
       kind: 'character',

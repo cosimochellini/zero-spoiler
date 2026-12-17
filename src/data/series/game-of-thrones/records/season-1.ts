@@ -5801,6 +5801,13 @@ export const season1: ThronesSaga = {
           chapter: 41,
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
+        // The books' alone (#1990), at the pin of his lordship below.
+        {
+          episode: 44,
+          chapter: 262,
+          source: 'chapter',
+          value: { it: 'Casa Stokeworth', en: 'House Stokeworth' },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 4 and site
       // chapter 32. Show: season 1 episode 4 (GOT104): the sellsword Bronn at
@@ -8851,7 +8858,23 @@ export const season1: ThronesSaga = {
     'harwin': {
       relationships: season1Relationships.harwin,
       chronicle: season1Chronicles.harwin,
-      role: { it: 'Guardia di Casa Stark', en: 'Guard of House Stark' },
+      role: [
+        {
+          episode: 1,
+          chapter: 2,
+          value: { it: 'Guardia di Casa Stark', en: 'Guard of House Stark' },
+        },
+        // The books' alone (#1990), at the pin of his affiliation (#1636).
+        {
+          episode: 22,
+          chapter: 161,
+          source: 'chapter',
+          value: {
+            it: 'Fuorilegge della Fratellanza senza vessilli',
+            en: 'Outlaw of the Brotherhood Without Banners',
+          },
+        },
+      ],
       log: {
         it: 'Cavalca con il seguito di Eddard Stark all’esecuzione del disertore. Quando i ragazzi trovano i cuccioli di meta-lupo, dice che non si possono tenere.',
         en: 'He rides with Eddard Stark’s party to the deserter’s execution. When the boys find the direwolf pups, he says they cannot be kept.',
@@ -9453,7 +9476,7 @@ export const season1: ThronesSaga = {
         // Jaime has him cut loose in the Frey camp, sends Ryman Frey back to
         // the Twins and keeps Edmure in his own pavilion (A Wiki of Ice and
         // Fire, Chapter 38). "No One" (58), which lists the chapter, only
-        // orders it; the show keeps him the Freys' prisoner through 50.
+        // orders it. The show's own step is at 270 below.
         {
           episode: 58,
           chapter: 264,
@@ -9474,6 +9497,30 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Figlio di lord Hoster Tully, mandato prigioniero a Castel Granito',
             en: 'Son of Lord Hoster Tully, sent as a prisoner to Casterly Rock',
+          },
+        },
+        // The show's alone (#1990): Jaime lets him into Riverrun, and he
+        // orders the garrison to yield, in "No One" (58). Jaime VII (270),
+        // where the books' castle yields, only orders it.
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'episode',
+          value: {
+            it: 'Figlio di lord Hoster Tully, ha ceduto Delta delle Acque ai Lannister',
+            en: 'Son of Lord Hoster Tully, who has yielded Riverrun to the Lannisters',
+          },
+        },
+        // The show's alone (#1990): Walder Frey says he is back in a cell,
+        // in "The Winds of Winter" (60; Game of Thrones Wiki, Edmure Tully).
+        // No chapter tells it, so 344 orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Figlio di lord Hoster Tully, di nuovo in cella presso i Frey',
+            en: 'Son of Lord Hoster Tully, back in a cell of the Freys',
           },
         },
       ],
@@ -11010,6 +11057,28 @@ export const SEASON_1_PLACES: Record<
       en: 'When the rivers run high, the castle stands on an island. Boats come in through a water gate under the walls.',
     },
     filedHere: [],
+    // Stage 6's check (#1990), each told by both media. The siege: "The
+    // Broken Man" (57) and Jaime V of A Feast for Crows (site chapter 259; A
+    // Wiki of Ice and Fire, Chapter 33). The surrender: "No One" (58) and
+    // Jaime VII (270; Chapter 44), the pins of the place's drawing stage.
+    visits: [
+      {
+        episode: 57,
+        chapter: 259,
+        value: {
+          it: 'I Frey assediano il castello, che Brynden Tully tiene contro di loro. Jaime Lannister arriva per mettere fine all’assedio.',
+          en: 'The Freys besiege the castle, which Brynden Tully holds against them. Jaime Lannister arrives to bring the siege to an end.',
+        },
+      },
+      {
+        episode: 58,
+        chapter: 270,
+        value: {
+          it: 'Edmure Tully viene rimandato nel castello e lo cede. Delta delle Acque passa ai Lannister e ai Frey senza una battaglia.',
+          en: 'Edmure Tully is sent back into the castle and yields it. Riverrun passes to the Lannisters and the Freys without a battle.',
+        },
+      },
+    ],
   },
   'moles-town': {
     form: 'town',
