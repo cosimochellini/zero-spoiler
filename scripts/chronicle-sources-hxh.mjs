@@ -3109,7 +3109,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'flutter': {
     100: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_100_(2011)',
-      note: 'Checked Chapter 235, Chapter 236, Episode 100 (2011).',
+      note: 'Checked Chapter 235, Chapter 236, Episode 100 (2011). #2157: the dragonflies, first shown in Chapter 237, are left out of this story.',
     },
     104: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_104_(2011)',

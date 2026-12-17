@@ -65,6 +65,7 @@ import {
   GREED_ISLAND_ABILITY_DRAWINGS,
 } from './greed-island-abilities'
 import { HEAVENS_ARENA_DRAWINGS, heavensArenaRedrawn } from './heavens-arena'
+import { KAKIN_ABILITY_DRAWINGS, MIZAISTOM_CARD } from './kakin-abilities'
 import {
   KAKIN_PHASE_1_DRAWINGS,
   kakinPhase1Beasts,
@@ -351,6 +352,7 @@ export const DRAWINGS = {
   ...KAKIN_PHASE_3_DRAWINGS,
   ...KAKIN_PHASE_4_DRAWINGS,
   ...KAKIN_PHASE_5_DRAWINGS,
+  ...KAKIN_ABILITY_DRAWINGS,
   ...HEAVENS_ARENA_DRAWINGS,
   ...ARENA_ABILITY_DRAWINGS,
   ...YORKNEW_ABILITY_DRAWINGS,
@@ -1488,9 +1490,7 @@ const kakinReturningRedrawn: Redrawings = {
           ELECTION_DRAWINGS['mizaistom-nana'],
           'translate(48 150) scale(0.62) translate(-80 -150)',
         ),
-        { d: 'M86 52 L136 44 L148 120 L98 128 Z' },
-        { d: 'M98 128 L100 132 L150 124 L148 120', role: 'soft' },
-        { d: 'M94 62 L132 56 L142 114 L104 120 Z', role: 'soft' },
+        ...MIZAISTOM_CARD,
         {
           d: 'M76 40 Q70 34 74 26 M70 60 Q60 58 56 50 M156 52 Q160 44 156 36 M158 132 Q164 126 162 118',
           role: 'ambient',

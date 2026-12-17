@@ -248,6 +248,36 @@ export const chimeraAntSquadsRedrawn: Redrawings = {
     },
   ],
   pike: [
+    // The same spider made small, up at the ceiling, his strand in tint as
+    // in his first drawing, and under him the net of silk he casts from
+    // there, closing in a dome with its threads open: he goes up to the
+    // ceiling and catches Shizuku with Love Shower, chapter 227. His record
+    // is the manga's, so this stage is too.
+    {
+      episode: 97,
+      chapter: 227,
+      source: 'chapter',
+      value: [
+        ...moved(
+          CHIMERA_ANT_SQUADS_DRAWINGS.pike.slice(0, -1),
+          'translate(80 0) scale(0.5) translate(-80 0)',
+        ),
+        {
+          d: 'M80 88 C56 100 34 130 26 170 M80 88 C104 100 126 130 134 170',
+          role: 'soft',
+        },
+        {
+          d: 'M80 88 C72 120 68 146 66 172 M80 88 V174 M80 88 C88 120 92 146 94 172',
+          role: 'ambient',
+        },
+        {
+          d: 'M52 112 Q80 122 108 112 M36 142 Q80 156 124 142',
+          role: 'ambient',
+        },
+        { d: 'M4 176 H156', role: 'ambient', dashed: true },
+        shadow(80, 186, 56),
+      ],
+    },
     // The spider fallen on his back, the abdomen shrivelled and the legs
     // folded up, his strand slack on the ground in tint: Shizuku's vacuum
     // drains his blood through twenty-nine wounds, chapter 228 / episode
@@ -281,6 +311,21 @@ export const chimeraAntSquadsRedrawn: Redrawings = {
     },
   ],
   zazan: [
+    // The same tail with open lines round the stinger: Queen Shot, which
+    // she stings into a captured man's neck to make him her servant,
+    // chapter 224 and episode 96.
+    {
+      episode: 96,
+      chapter: 224,
+      value: [
+        ...ZAZAN_TAIL,
+        {
+          d: 'M150 64 l8 -5 M152 82 h9 M148 100 l8 5 M130 108 l3 8 M98 122 l-3 7',
+          role: 'ambient',
+        },
+        ...CHIMERA_ANT_SQUADS_DRAWINGS.zazan.slice(ZAZAN_TAIL.length),
+      ],
+    },
     // The tail she tears off herself, lying alone on the ground, the
     // stinger in tint at its end and the torn root ragged: she rips it out
     // in her rage before she transforms, and Feitan's Rising Sun burns her

@@ -1504,7 +1504,7 @@ export const CHRONICLE_SOURCES = {
     },
     68: {
       source: 'https://onepiece.fandom.com/wiki/Episode_68',
-      note: 'Koby and Helmeppo are chore boys at Shells Town after Morgan’s fall; Morgan is being escorted to a visiting vice admiral’s custody for trial, breaks free and takes Helmeppo hostage, Koby stops the cannon and swims out to talk Morgan down, and the vice admiral — Monkey D. Garp, filed at episode 313 and so left unnamed here — takes both boys to Marine Headquarters instead of dismissing them.',
+      note: 'Koby and Helmeppo are chore boys at Shells Town after Morgan’s fall; Morgan is being escorted to a visiting vice admiral’s custody for trial, slashes him and takes Helmeppo hostage, Koby stops the Marines firing on the boat, Helmeppo turns on his father, and the vice admiral — Monkey D. Garp, filed at episode 313 and so left unnamed here — takes both boys to Marine Headquarters instead of dismissing them. Cut to what both media tell (#2151): the anime’s cannon, Koby’s swim and Morgan throwing both boys off are episode-only (Episode_68 Anime Notes: the manga has Koby hold guns; in the cover story Helmeppo swims back alone); Diary_of_Koby-Meppo: covers 88–96 (escort ship, slash, hostage, escape), 97–101 (Koby obstructs the bombardment), 102–106 (Helmeppo abandons his father and swims back), 108–110 (the apology), 112 (Garp takes them under his wing, the story’s title), 113 (the cover title names headquarters). Only Helmeppo leaves the ship in the manga, so the story has him alone come back aboard; the dismissal threat is anime-only and stays out of the title (#2151 verifier). Chapter: 113, the last event.',
     },
     315: {
       source: 'https://onepiece.fandom.com/wiki/Episode_315',
@@ -3968,13 +3968,21 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'jango': {
-    10: {
+    '10': {
       source: 'https://onepiece.fandom.com/wiki/Episode_10',
       note: 'Threshold entry (#2128). Jango History and Chapter_26: the moonwalking hypnotist puts the children and himself to sleep, meets Klahadore on the shore, the accident and the will; Luffy falls asleep and drops off the cliff. Kuro opens at 12/28 and is not named. Chapter: 26, the record’s own.',
     },
-    17: {
+    '17': {
       source: 'https://onepiece.fandom.com/wiki/Episode_17',
       note: 'Chapter_30 and Episode_13: the hypnosis of the beaten crew and of Luffy. Jango History and Kaya History Qref chap=39 ep=17: he forces Kaya to sign, Zoro cuts a branch, Usopp’s shot. The later Marine cover story is not told. Chapter: 39.',
+    },
+    '128:chapter': {
+      source: 'https://onepiece.fandom.com/wiki/Jango%27s_Dance_Paradise',
+      note: 'Manga only (#2151): Jango’s Dance Paradise, covers 126–172, no episode. Long Summary: he wakes to find the Black Cat ship sailing away (126–127), the Usopp Pirates chase him out of Syrup Village (129–131), Mirror Ball Island, the East Blue’s trendiest city, with Marines carrying his poster (135–136), disguise and dance contest won against an unknown man (138–146), the Tulip Pirates and the hostage girl, Jango comes back, they win together and Fullbody arrests him (151–163), Headquarters sentences him to hang, Fullbody’s plea dance, acquittal and demotion (164–168), both smitten by a female officer (171) and recruits under Captain Hina (Chapter_172 cover). Hina opens at 128/217 and is a Marine captain here. Chapter: 172, the last event.',
+    },
+    '128:214': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_128',
+      note: 'Both media (#2151). Episode_128 Long Summary: two Marines appear on a ship, Jango, turned traitor to piracy, and Fullbody; they have taken down a pirate ship and dance in victory. Chapter_214: Jango and Fullbody are seen dancing after capturing an enemy ship. Chapter_214 does not place the scene, so the story names no place and no deck. Episode_128: the Going Merry has gone missing; Chapter_214: a Marine reports the Straw Hats’ ship missing as Hina speaks of getting ready to capture them (review round 1: no aim beyond capture). Hina (128/217) is left out. Chapter: 214.',
     },
   },
   'zeff': {
