@@ -2432,6 +2432,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1946917",
       "contentSha256": "6d91ba02591cbefccf576ad89d90dcd1b6be0bf3ddab17aa30c622ed5726d731"
     },
+    "en-Chapter_172.json": {
+      "locale": "en",
+      "title": "Chapter 172",
+      "revision": 2020746,
+      "revisionDate": "2024-08-23T18:16:12Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_172",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2020746",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2020746",
+      "contentSha256": "73a975a4abc83fbde0326d2eeaeb3fbaef4afd7b04742e689e6c879b93ce7a6c"
+    },
     "en-Chapter_179.json": {
       "locale": "en",
       "title": "Chapter 179",
@@ -2631,6 +2641,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2092524",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2092524",
       "contentSha256": "dfd6fba00ea86a2bc1e9fe5d504632653ff184c84966618d3c7ccfcc0b75857d"
+    },
+    "en-Chapter_214.json": {
+      "locale": "en",
+      "title": "Chapter 214",
+      "revision": 2120245,
+      "revisionDate": "2026-06-05T04:45:19Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_214",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2120245",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2120245",
+      "contentSha256": "5a002de98703c6e7eb927a2a7d8c7a90052007c31b51d601955232cfee4da5cd"
     },
     "en-Chapter_215-814.json": {
       "locale": "en",
@@ -3121,6 +3141,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2131691",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2131691",
       "contentSha256": "468a82e6f20b0ed713747c9148b8542628983f954b756b663ef36a68b34f332e"
+    },
+    "en-Chapter_45.json": {
+      "locale": "en",
+      "title": "Chapter 45",
+      "revision": 2082934,
+      "revisionDate": "2025-10-04T19:52:54Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_45",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2082934",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2082934",
+      "contentSha256": "8d2ed5d5cea8c252ec28c8a6edf4d07f4d6f2df1e552802b46970b06039de7b0"
     },
     "en-Chapter_452.json": {
       "locale": "en",
@@ -6851,6 +6881,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2087016",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2087016",
       "contentSha256": "a73c67658f5010f22fd7ccad24b68e7932c2fc57c4e21228a48aab6eba9b58a2"
+    },
+    "en-Diary_of_Koby-Meppo.json": {
+      "locale": "en",
+      "title": "Diary of Koby-Meppo",
+      "revision": 2136322,
+      "revisionDate": "2026-10-24T10:28:29Z",
+      "url": "https://onepiece.fandom.com/wiki/Diary_of_Koby-Meppo",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2136322",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2136322",
+      "contentSha256": "2514dd05fed80e9eddfd05d67f9c16ff351b1ecef722c80e2b2f2b2633095c93"
     },
     "en-Disco.r2110368.json": {
       "title": "Disco",
@@ -13341,6 +13381,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2119924",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2119924",
       "contentSha256": "6acbcd84b277009bb83266835b55f6a423cd152c7010c0de0394b6696b0fb5b5"
+    },
+    "en-Jango's_Dance_Paradise.json": {
+      "locale": "en",
+      "title": "Jango's Dance Paradise",
+      "revision": 2113126,
+      "revisionDate": "2026-04-20T04:29:49Z",
+      "url": "https://onepiece.fandom.com/wiki/Jango's_Dance_Paradise",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2113126",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2113126",
+      "contentSha256": "92f32d699704b22457838b66a0cf45e384683ae56cd6ee2bb027ebbb389bd435"
     },
     "en-Jango.json": {
       "locale": "en",

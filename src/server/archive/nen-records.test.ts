@@ -88,6 +88,18 @@ const ABILITIES: (Pin & { id: string })[] = [
   // Election (#2096).
   { id: 'needle-people', episode: 142, chapter: 328 },
   { id: 'riders-high', episode: 142, chapter: 328 },
+  // Kakin, chapters 340–370 (#2097). Cross Game and Priest Staff are shown
+  // in the Election, both media; the rest in the manga alone.
+  { id: 'cross-game', episode: 138, chapter: 321 },
+  { id: 'priest-staff', episode: 138, chapter: 321 },
+  { id: 'the-sun-and-moon', episode: 148, chapter: 351, source: 'chapter' },
+  { id: 'double-face', episode: 148, chapter: 351, source: 'chapter' },
+  { id: 'order-stamp', episode: 148, chapter: 352, source: 'chapter' },
+  { id: 'convert-hands', episode: 148, chapter: 352, source: 'chapter' },
+  { id: 'steal-chain', episode: 148, chapter: 361, source: 'chapter' },
+  { id: 'stealth-dolphin', episode: 148, chapter: 361, source: 'chapter' },
+  { id: 'secret-window', episode: 148, chapter: 366, source: 'chapter' },
+  { id: 'little-eye', episode: 148, chapter: 361, source: 'chapter' },
 ]
 
 const boundaries = gateCases(ABILITIES, ARCHIVE.series).map((row) => ({

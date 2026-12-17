@@ -17,6 +17,18 @@ function ability(
   }
 }
 
+/** An ability the manga alone shows: Kakin's, at episode 148 (#2097). */
+function mangaAbility(
+  [id, name]: [string, string],
+  [chapter, tint]: [number, Entity['visual']['tint']],
+  summary: Entity['summary'],
+): Entity {
+  return {
+    ...ability([id, name], [148, chapter, tint], summary),
+    source: 'chapter',
+  }
+}
+
 export const NEN_ABILITIES: FiledAbilities = {
   nen: { 'emperor-time': 'specialist' },
   records: [
@@ -348,6 +360,56 @@ export const NEN_ABILITIES: FiledAbilities = {
     ability(['riders-high', 'Rider’s High'], [142, 328, 'magenta'], {
       en: 'The user turns into a motorbike. The riders fuel it with their own aura.',
       it: 'Chi usa l’abilità si trasforma in una motocicletta. Chi la guida la alimenta con la propria aura.',
+    }),
+    // Shown in the Election (#2097): Mizaistom's warning card and Saiyu's
+    // staff, which stop Kanzai at the meeting, episode 138 / chapter 321.
+    // Neither is named or called Nen there; the manga names both in Kakin,
+    // Cross Game at chapter 343 and the staff at chapter 349.
+    ability(['cross-game', 'Cross Game'], [138, 321, 'magenta'], {
+      en: 'The user holds up a card to warn a colleague who is about to lash out, as a referee would.',
+      it: 'Chi usa l’abilità mostra un cartellino per ammonire un collega che sta per aggredire qualcuno, come farebbe un arbitro.',
+    }),
+    ability(['priest-staff', 'Priest Staff'], [138, 321, 'magenta'], {
+      en: 'A long staff in the user’s hands stops a colleague who is about to attack.',
+      it: 'Un lungo bastone nelle mani di chi usa l’abilità ferma un collega che sta per aggredire qualcuno.',
+    }),
+    // Kakin, chapters 340–370 (#2097): manga-only, each where the story
+    // first shows it, and none filed with a type. Bill calls Little Eye
+    // Emitter work that involves Manipulation, which names no one type;
+    // the others are not typed by then. Little Eye opens where
+    // Kurapika takes it from Sayird and Stealth Dolphin names it, chapter
+    // 361; Oito first uses it at 367.
+    mangaAbility(['the-sun-and-moon', 'The Sun and Moon'], [351, 'blue'], {
+      en: 'A sun on the back of one hand and a moon on the other mark whatever the user touches. When a sun and a moon meet, they explode.',
+      it: 'Un sole sul dorso di una mano e una luna sull’altra marchiano ciò che chi usa l’abilità tocca. Quando un sole e una luna si incontrano, esplodono.',
+    }),
+    mangaAbility(['double-face', 'Double Face'], [351, 'blue'], {
+      en: 'A bookmark keeps one ability of the user’s book in use even with the book closed, so both hands stay free.',
+      it: 'Un segnalibro tiene attiva un’abilità del libro di chi la usa anche a libro chiuso, così entrambe le mani restano libere.',
+    }),
+    mangaAbility(['order-stamp', 'Order Stamp'], [352, 'blue'], {
+      en: 'A stamp on the forehead of a puppet, such as a copy of a person, makes it carry out a simple spoken order.',
+      it: 'Un timbro sulla fronte di un fantoccio, come la copia di una persona, gli fa eseguire un semplice ordine dato a voce.',
+    }),
+    mangaAbility(['convert-hands', 'Convert Hands'], [352, 'blue'], {
+      en: 'A mark on each palm: one hand gives whoever it touches the user’s looks, the other gives the user theirs. Touched with both, the two swap.',
+      it: 'Un segno su ciascun palmo: una mano dà a chi tocca l’aspetto di chi usa l’abilità, l’altra dà a chi la usa l’aspetto dell’altro. Con entrambe, i due si scambiano.',
+    }),
+    mangaAbility(['steal-chain', 'Steal Chain'], [361, 'blue'], {
+      en: 'A chain that ends in a syringe pierces the target, drains their aura and takes one of their abilities.',
+      it: 'Una catena che termina con una siringa trafigge il bersaglio, ne prosciuga l’aura e gli sottrae una delle sue abilità.',
+    }),
+    mangaAbility(['stealth-dolphin', 'Stealth Dolphin'], [361, 'blue'], {
+      en: 'A small dolphin of aura holds an ability taken from someone else. It names the ability and explains how it works.',
+      it: 'Un piccolo delfino d’aura custodisce un’abilità sottratta a qualcun altro. Ne dice il nome e spiega come funziona.',
+    }),
+    mangaAbility(['secret-window', 'Secret Window'], [366, 'blue'], {
+      en: 'A small owl of aura perched on the user’s shoulder overhears a conversation through a closed door.',
+      it: 'Una piccola civetta d’aura appollaiata sulla spalla di chi usa l’abilità ascolta una conversazione attraverso una porta chiusa.',
+    }),
+    mangaAbility(['little-eye', 'Little Eye'], [361, 'blue'], {
+      en: 'A ball of aura catches a small creature, such as an insect. The user then steers it and sees and hears what it does.',
+      it: 'Una sfera d’aura cattura una piccola creatura, come un insetto. Chi usa l’abilità la guida e vede e sente ciò che vede e sente lei.',
     }),
   ],
 }

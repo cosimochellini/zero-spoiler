@@ -319,12 +319,17 @@ alone), Flutter, Ikalgo, Meleoron, Cheetu, Shaiapouf, Hagya and Komugi stay "not
 yet known", and so does Meruem, whose row is the anime's alone (episode 108).
 The Election files its cast's in #2096: Killua guesses Leorio is an Emitter
 (chapter 326 / episode 141), and Gel, Gotoh, Illumi, Tsubone, Amane and Canary
-stay "not yet known". Later arcs' types are filed with their arcs.
+stay "not yet known". Kakin files its first chapters' cast in #2097, through
+chapter 370, in the manga alone: Sayird is told an Emitter (chapter 361), and
+Mizaistom and Saiyu (from the Election's episode 138 / chapter 321), Marione,
+Ging, Golem, Vincent, Bill, Musse, Tserriednich, Oito and Furykov stay "not yet
+known". Later chapters' types are filed in #2162.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
 and Yorknew City at their own gates (#924), those of Greed Island (#2094), those
 Chimera Ant first shows through chapter 222 (#2095) and through chapter 260
-(#2146), and those of the Election (#2096).
+(#2146), those of the Election (#2096), and those Kakin first shows through
+chapter 370 (#2097), with the two the Election shows before Kakin names them.
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -341,9 +346,9 @@ fog band for every covered ability, so a band never says a covered ability's
 type; an ability's own page is its stage and its reached users.
 `hasPage(series, 'abilities')` follows `kinds.includes('ability')`, and Hunter x
 Hunter declares the kind for its Heavens Arena, Yorknew City (#924), Greed
-Island (#2094), Chimera Ant (#2095, #2146) and Election (#2096) abilities. The
-synthetic records in `src/test/abilities.ts` also exercise the ability pages and
-their user gates.
+Island (#2094), Chimera Ant (#2095, #2146), Election (#2096) and Kakin (#2097)
+abilities. The synthetic records in `src/test/abilities.ts` also exercise the
+ability pages and their user gates.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -1118,9 +1123,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
-| Chronicle stories         | 920, for 227 characters                                 |
+| Chronicle stories         | 922, for 227 characters                                 |
 | Dated timelines           | 2796                                                    |
-| Affiliation steps         | 831                                                     |
+| Affiliation steps         | 833                                                     |
 | Status steps              | 820                                                     |
 | Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |
@@ -1129,15 +1134,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 453                                                     |
+| Records                   | 463                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 69                                                      |
+| Nen abilities             | 79                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 453, one per record, plus 184 redrawings of 127 records |
+| Line drawings             | 463, one per record, plus 184 redrawings of 127 records |
 | Chronicle stories         | 1076, for 333 characters                                |
-| Dated timelines           | 1617                                                    |
+| Dated timelines           | 1634                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |

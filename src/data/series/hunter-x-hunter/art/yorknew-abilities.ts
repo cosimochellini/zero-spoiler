@@ -67,13 +67,13 @@ export const DRAGON_HEAD: Stroke[] = [
 ]
 
 /** The ring a chain of Kurapika's hangs from, seen a little from above. */
-const CHAIN_RING: Stroke[] = [
+export const CHAIN_RING: Stroke[] = [
   { d: ellipse(80, 40, 11, 4.5), role: 'soft' },
   { d: 'M69 40 V44 C72 50 88 50 91 44 V40' },
 ]
 
 /** Five links hanging from the ring, each face on and edge on in turn. */
-const CHAIN_LINKS: Stroke[] = [
+export const CHAIN_LINKS: Stroke[] = [
   {
     d: 'M79.7 45.8 A6.5 3.4 80.9 1 0 81.7 58.8 A6.5 3.4 80.9 1 0 79.7 45.8 M82.5 63.1 A6.6 3.4 79.6 1 0 84.9 75.9 A6.6 3.4 79.6 1 0 82.5 63.1 M85.7 80.3 A6.5 3.4 80.4 1 0 87.9 93.2 A6.5 3.4 80.4 1 0 85.7 80.3 M88.5 97.4 A6.5 3.4 81.7 1 0 90.4 110.4 A6.5 3.4 81.7 1 0 88.5 97.4 M91 114.7 A6.5 3.4 81.6 1 0 92.9 127.6 A6.5 3.4 81.6 1 0 91 114.7',
   },
