@@ -22,7 +22,7 @@ import {
 } from './chimera-ant-phase-3'
 import { DOCTOR_BLYTHE } from './chimera-ant-phase-5'
 import { KITE_CARBINE, RAINBOW_HEAD } from './chimera-ant-returning'
-import { RENTAL_POD, ZAZAN_TAIL } from './chimera-ant-squads'
+import { ZAZAN_TAIL } from './chimera-ant-squads'
 import { BISCUIT_COOKIE } from './greed-island'
 import {
   BONOLENOV_SPEAR,
@@ -518,7 +518,18 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
   // display soft and the side hatched, with a receipt printing out of its
   // top: Leol borrows Flutter's abilities with it, episode 104 / chapter
   // 248.
-  'rental-pod': [...RENTAL_POD, shadow(80, 176, 40)],
+  'rental-pod': [
+    {
+      d: 'M60 70 H96 Q100 70 100 74 V156 Q100 160 96 160 H60 Q56 160 56 156 V74 Q56 70 60 70 Z',
+      role: 'accent',
+    },
+    { d: 'M60 70 L66 64 H102 Q106 64 106 68 V150 L100 156 M100 74 L105 67' },
+    { d: 'M62 78 H94 V110 H62 Z', role: 'soft' },
+    { d: 'M68 67 L70 18 H94 L92 67', role: 'soft' },
+    { d: 'M70 18 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4', role: 'soft' },
+    { d: 'M101 96 l4 -4 M101 116 l4 -4 M101 136 l4 -4', role: 'ambient' },
+    shadow(80, 176, 40),
+  ],
   // Two hands held palm to palm and opened, and between them a portal of
   // Hide and Seek standing upright, its edge in tint: Scream, which Knov
   // closes round an Ant's head, episode 106 / chapter 251.

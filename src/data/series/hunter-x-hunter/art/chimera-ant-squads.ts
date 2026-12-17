@@ -92,23 +92,6 @@ const HAGYA_FOOT: Stroke[] = [
 ]
 
 /**
- * The small device of Rental Pod in 3/4, its outline in tint, the display
- * soft and the side hatched, with a receipt printing out of its top: the
- * ability's drawing. Hagya's own drawings leave it out (owner, #1330).
- */
-export const RENTAL_POD: Stroke[] = [
-  {
-    d: 'M60 70 H96 Q100 70 100 74 V156 Q100 160 96 160 H60 Q56 160 56 156 V74 Q56 70 60 70 Z',
-    role: 'accent',
-  },
-  { d: 'M60 70 L66 64 H102 Q106 64 106 68 V150 L100 156 M100 74 L105 67' },
-  { d: 'M62 78 H94 V110 H62 Z', role: 'soft' },
-  { d: 'M68 67 L70 18 H94 L92 67', role: 'soft' },
-  { d: 'M70 18 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4', role: 'soft' },
-  { d: 'M101 96 l4 -4 M101 116 l4 -4 M101 136 l4 -4', role: 'ambient' },
-]
-
-/**
  * Zazan's scorpion tail arched over, its rings soft, the bulb and barbed
  * stinger in tint and the underside hatched. Her drawing, her death and
  * Queen Shot's drawing keep it.
@@ -265,10 +248,11 @@ export const chimeraAntSquadsRedrawn: Redrawings = {
     },
   ],
   pike: [
-    // The same spider made small, hanging from the ceiling on his strand
-    // in tint, and under him the net of silk he casts, closing in a dome
-    // with its threads open: Love Shower catches Shizuku, chapter 227. His
-    // record is the manga's, so this stage is too.
+    // The same spider made small, up at the ceiling, his strand in tint as
+    // in his first drawing, and under him the net of silk he casts from
+    // there, closing in a dome with its threads open: he goes up to the
+    // ceiling and catches Shizuku with Love Shower, chapter 227. His record
+    // is the manga's, so this stage is too.
     {
       episode: 97,
       chapter: 227,

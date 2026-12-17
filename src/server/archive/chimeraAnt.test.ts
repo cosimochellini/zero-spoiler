@@ -1835,6 +1835,51 @@ describe('Nen drawn from the pair that shows it (#2148, #2152, #2157)', () => {
   )
 })
 
+// Flutter's texts name his dragonflies only once chapter 237 shows them
+// (#2157): his page at chapters 235–236 (the record opens at episode 100,
+// which adapts 237 too) has no word for them, and the Hagya card that
+// tells of them opens at chapter 237 in the manga and episode 106 in the
+// anime, which meets Hagya only there.
+const DRAGONFLY_WORD = /dragonfl|libellul/iu
+
+describe('Flutter’s dragonflies in his texts (#2157)', () => {
+  it.each(LOCALES)(
+    'keeps them off his page and cards before chapter 237 in %s',
+    (locale) => {
+      for (const bookmark of [ch(235), ch(236)]) {
+        const reader = readerFor(archive, bookmark, locale)
+        const page = characterPage('flutter', reader)
+        const cards = archive.latestOf(
+          reader,
+          recordIn(archive, 'flutter'),
+          'relationships',
+        )
+
+        expect(page).toBeDefined()
+        expect(JSON.stringify(page)).not.toMatch(DRAGONFLY_WORD)
+        expect(JSON.stringify(cards ?? [])).not.toMatch(DRAGONFLY_WORD)
+      }
+    },
+  )
+
+  it.each(LOCALES)(
+    'names them on his Hagya card from its gate in %s',
+    (locale) => {
+      for (const bookmark of [ch(237), ep(106)]) {
+        const card = archive
+          .latestOf(
+            readerFor(archive, bookmark, locale),
+            recordIn(archive, 'flutter'),
+            'relationships',
+          )
+          ?.find(({ character }) => character === 'hagya')
+
+        expect(card?.summary[locale]).toMatch(DRAGONFLY_WORD)
+      }
+    },
+  )
+})
+
 describe('Chimera Ant captives', () => {
   it.each(['knuckle-bine', 'meleoron'])('gates the captivity of %s', (id) => {
     for (const locale of LOCALES) {
