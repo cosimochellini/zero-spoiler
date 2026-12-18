@@ -35,7 +35,7 @@ export const season6Chronicles = {
       { it: 'Il desiderio di confessare', en: 'A wish to confess' },
       {
         it: 'La septa Unella è una delle septa che tengono sveglia [[cersei-lannister|Cersei]] nella sua cella del Grande Tempio, a ogni ora, intimandole di confessare. Alla fine Cersei cede e dice a Unella di voler confessare i suoi peccati all’Alto Septon. Unella è tra le septa che conducono Cersei davanti all’[[high-sparrow|Alto Passero]], il quale chiede a Unella di restare e mettere per iscritto la confessione. Quando a Cersei vengono concesse visite, Unella manda a chiamare lo zio di Cersei, ser [[kevan-lannister|Kevan]].',
-        en: 'Septa Unella is one of the septas who keep [[cersei-lannister|Cersei]] awake in her cell in the Great Sept, at every hour, telling her to confess. At last Cersei gives in and tells Unella that she wishes to confess her sins to the High Septon. Unella is among the septas who bring Cersei before the [[high-sparrow|High Sparrow]], who asks Unella to stay and record the confession. When Cersei is allowed visitors, Unella summons her uncle, Ser [[kevan-lannister|Kevan]].',
+        en: 'Septa Unella is one of the septas who keep [[cersei-lannister|Cersei]] awake in her cell in the Great Sept, at every hour, telling her to confess. At last Cersei gives in and tells Unella that she wishes to confess her sins to the High Septon. Unella is among the septas who bring Cersei before the [[high-sparrow|High Sparrow]], who asks Unella to stay and record the confession. When Cersei is allowed visitors, Unella summons Cersei’s uncle, Ser [[kevan-lannister|Kevan]].',
       },
     ),
     onScreen(
@@ -74,8 +74,8 @@ export const season6Chronicles = {
       [57, 344],
       { it: 'Un’amica e una maestra', en: 'A friend and teacher' },
       {
-        it: 'Ora la septa Unella sorveglia [[margaery-tyrell|Margaery]] a ogni ora, anche quando viene a trovarla la nonna, [[olenna-tyrell|Olenna]]. Olenna insulta la septa e minaccia di chiamare le guardie, ma Unella non se ne va, e le segue in un’altra stanza. Margaery difende Unella come una vera amica e maestra, e quando Margaery dice di essere devota alla Fede, Unella quasi sorride. Unella non vede Margaery far scivolare in mano a Olenna il disegno di una rosa.',
-        en: 'Septa Unella now watches over [[margaery-tyrell|Margaery]] at every hour, even when Margaery’s grandmother, [[olenna-tyrell|Olenna]], comes to see her. Olenna insults the septa and threatens to call her guards, but Unella will not leave, and follows them into another room. Margaery defends Unella as a true friend and teacher, and when Margaery says she is devoted to the Faith, Unella almost smiles. Unella does not see Margaery slip a drawing of a rose into Olenna’s hand.',
+        it: 'Ora la septa Unella sorveglia [[margaery-tyrell|Margaery]] a ogni ora, anche quando viene a trovarla la nonna, [[olenna-tyrell|Olenna]]. Olenna insulta la septa, e quando porta Margaery in un’altra stanza Unella le segue. Olenna minaccia di chiamare le guardie, ma Unella non se ne va. Margaery difende Unella come una vera amica e maestra, e quando Margaery dice di essere devota alla Fede, Unella quasi sorride. Unella non vede Margaery far scivolare in mano a Olenna il disegno di una rosa.',
+        en: 'Septa Unella now watches over [[margaery-tyrell|Margaery]] at every hour, even when Margaery’s grandmother, [[olenna-tyrell|Olenna]], comes to see her. Olenna insults the septa, and when Olenna takes Margaery into another room, Unella follows them. Olenna threatens to call her guards, but Unella will not leave. Margaery defends Unella as a true friend and teacher, and when Margaery says she is devoted to the Faith, Unella almost smiles. Unella does not see Margaery slip a drawing of a rose into Olenna’s hand.',
       },
     ),
     onScreen(
@@ -92,8 +92,8 @@ export const season6Chronicles = {
       [50, 337],
       { it: 'Il campione della regina', en: 'The queen’s champion' },
       {
-        it: 'Ser Robert Strong è il più recente cavaliere della Guardia reale, un gigante alto otto piedi con armatura e mantello bianchi. Quando [[cersei-lannister|Cersei]] crolla nel cortile della Fortezza Rossa al termine della camminata dell’espiazione, lui la solleva tra le braccia. [[qyburn|Qyburn]] glielo presenta come il campione suo e di suo figlio, e spiega che ser Robert ha fatto un sacro voto di silenzio. Cersei ne è molto compiaciuta.',
-        en: 'Ser Robert Strong is the newest knight of the Kingsguard, a giant eight feet tall in white armour and cloak. When [[cersei-lannister|Cersei]] collapses in the yard of the Red Keep at the end of her walk of atonement, he lifts her in his arms. [[qyburn|Qyburn]] presents him to her as her champion and her son’s, and explains that Ser Robert has taken a holy vow of silence. Cersei is greatly pleased.',
+        it: 'Ser Robert Strong è il più recente cavaliere della Guardia reale, un gigante alto otto piedi con armatura e mantello bianchi. Quando [[cersei-lannister|Cersei]] crolla nel cortile della Fortezza Rossa al termine della camminata dell’espiazione, lui la solleva tra le braccia. [[qyburn|Qyburn]] glielo presenta come il campione della regina e del re suo figlio, e spiega che ser Robert ha fatto voto di silenzio. Cersei ne è molto compiaciuta.',
+        en: 'Ser Robert Strong is the newest knight of the Kingsguard, a giant eight feet tall in white armour and cloak. When [[cersei-lannister|Cersei]] collapses in the yard of the Red Keep at the end of her walk of atonement, he lifts her in his arms. [[qyburn|Qyburn]] presents him to her as her champion and her son’s, and explains that Ser Robert has taken a vow of silence. Cersei is greatly pleased.',
       },
     ),
     inBooks(

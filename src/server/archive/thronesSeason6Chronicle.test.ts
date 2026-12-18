@@ -375,6 +375,13 @@ const STORIES: Row[] = [
   },
   {
     id: 'margaery-tyrell',
+    medium: 'books',
+    episode: 56,
+    chapter: 326,
+    title: 'Into Lord Tarly’s custody',
+  },
+  {
+    id: 'margaery-tyrell',
     medium: 'show',
     episode: 57,
     chapter: 344,

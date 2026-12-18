@@ -1887,6 +1887,14 @@ export const season2Chronicles = {
         en: 'Margaery waits in the Great Sept for the trials, with her father, [[mace-tyrell|Mace]]. Her brother [[loras-tyrell|Loras]] confesses and has the seven-pointed star carved into his forehead, and she holds Mace back from stopping it. When [[cersei-lannister|Cersei]] and King [[tommen-baratheon|Tommen]] do not come, Margaery warns the [[high-sparrow|High Sparrow]] that it is a trap: Cersei would never stay away unless she meant to escape the consequences. He does not listen. Margaery tells everyone to leave, but the Faith Militant block the doors. Wildfire bursts through the floor, and the sept is destroyed with everyone inside.',
       },
     ),
+    inBooks(
+      [56, 326],
+      { it: 'Affidata a lord Tarly', en: 'Into Lord Tarly’s custody' },
+      {
+        it: 'Lord [[randyll-tarly|Randyll Tarly]] è il primo dei lord dei Tyrell a raggiungere Approdo del Re. Tutti gli uomini accusati insieme a Margaery, tranne il [[blue-bard|Bardo Blu]], hanno negato le accuse o ritrattato, quindi le prove contro di lei e le sue cugine sono deboli, e l’[[high-sparrow|Alto Passero]] accetta di affidarle a lord Tarly, che giura di riportarle per il processo. Il padre di Margaery, [[mace-tyrell|Mace Tyrell]], ora Primo Cavaliere, non guiderà il suo esercito contro i mercenari del sud finché Margaery non sarà stata processata.',
+        en: 'Lord [[randyll-tarly|Randyll Tarly]] is the first of the Tyrell lords to reach King’s Landing. Every man accused with Margaery except the [[blue-bard|Blue Bard]] has denied the charges or recanted, so the case against her and her cousins is weak, and the [[high-sparrow|High Sparrow]] agrees to hand them over to Lord Tarly, who swears to bring them back for the trial. Her father, [[mace-tyrell|Mace Tyrell]], now Hand, will not lead his army against the sellswords in the south until Margaery has been tried.',
+      },
+    ),
   ],
   'mace-tyrell': [
     inBooks(

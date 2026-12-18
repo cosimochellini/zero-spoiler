@@ -243,9 +243,13 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: EPISODE_54,
       note: 'Show: the King’s Landing synopsis (GOT604): Unella leading Margaery to the High Sparrow, the question of what she would do if released, family and Tommen, attachment and sin, the cobbler’s youth of drink and women and his conversion, the Book of the Stranger that Unella read at her, the visit to Loras and her plea that he stay strong. No book chapter adapts the scene, so 344 orders it.',
     },
-    '56:326': {
+    '56:episode': {
       source: EPISODE_56,
       note: 'Show: the King’s Landing synopsis (GOT606): Tommen’s visit and Margaery’s contrite talk of her vanity in helping the poor, the Tyrell army with Mace, Olenna and Jaime, no walk because Margaery brought another into the Faith, Tommen joining her and the High Sparrow and proclaiming crown and Faith united. Cersei I (326), which the episode page lists for Margaery’s release, orders it, as her status step of 56 / 326 is.',
+    },
+    '56:chapter': {
+      source: KL6_326,
+      note: 'Books: Cersei I (site 326), cached synopsis (the case against the Tyrell girls admitted weak, Mace as Hand, the sellswords in the south left until his daughter’s case is settled), and A Wiki of Ice and Fire’s Margaery Tyrell page, read through the Firecrawl tool and citing Cersei I: Randyll Tarly first to reach the city, the accused men denying or recanting except the half-mad Blue Bard, the High Sparrow handing Margaery and her cousins to Tarly, who swears to return them for the trial. Blood of My Blood (56) lists Cersei I and orders it, as her shared status step of 56 / 326 is; added after the independent check (#1972).',
     },
     '57:344': {
       source: EPISODE_57,
