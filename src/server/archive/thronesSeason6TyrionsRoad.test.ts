@@ -1,15 +1,16 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season6 } from '~/data/series/game-of-thrones/records/season-6'
 import type { CharacterDossier, Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
-import { slotOpen } from '~/test/gates'
+import { sidesOf, slotOpen } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
-import type { Reader } from './reader.server'
+import { type Reader, readerFor } from './reader.server'
 
 const { archive } = loadedSeries('game-of-thrones')
 
@@ -523,8 +524,8 @@ describe('the names the party travels under', () => {
     expect(pageOf('griff', reader('chapter', TOLD))).toContain('Connington')
   })
 
-  // The drawing child (#1958) will give each a drawing of its own; its key,
-  // the record's id and its name stay the ones the reader first meets.
+  // Each has a drawing of its own (#1958); its key, the record's id and its
+  // name stay the ones the reader first meets.
   it.each([
     { id: 'griff', en: 'Griff', italian: 'Griff' },
     { id: 'young-griff', en: 'Young Griff', italian: 'Griff il Giovane' },
@@ -541,3 +542,103 @@ describe('the season’s leads', () => {
     )
   })
 })
+
+/** Whether the drawings are keyed by this record id. */
+function isArtId(id: string): id is keyof typeof DRAWINGS {
+  return Object.hasOwn(DRAWINGS, id)
+}
+
+/** A record id the drawings are keyed by, or the table is wrong. */
+function artId(id: string): keyof typeof DRAWINGS {
+  if (!isArtId(id)) {
+    throw new Error(`${id} has no drawing`)
+  }
+  return id
+}
+
+/**
+ * The new records with a stage, by the stages this test pins (`STAGES`
+ * below): who Griff is, and Yezzan's death.
+ */
+const STAGED = new Set<string>(['griff', 'yezzan-zo-qaggaz'])
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1958).
+    const own = DRAWINGS[artId(id)]
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === own)
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // No other step of the group changes how any of them looks: roles,
+  // affiliations, Moqorro lost at sea and found, and the landing in the
+  // stormlands leave the drawing as it is (#1958).
+  it.each(RECORDS.filter(({ id }) => !STAGED.has(id)))(
+    'keeps $id’s first drawing to the books’ last chapter',
+    ({ id }) => {
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(
+        drawingOf(character(id), reader('chapter', EDGE.chapter)).strokes,
+      ).toStrictEqual(DRAWINGS[artId(id)])
+    },
+  )
+})
+
+/**
+ * Every stage the group's drawing child adds (#1958), pinned by hand, with
+ * its index among the record's stages. Both are the books' alone, so the
+ * engine reads them by chapter, and the episode only orders them. Tyrion
+ * works out who Griff is in Tyrion V of A Dance with Dragons (chapter 290),
+ * ordered by episode 53 as his role step is; Yezzan's death is told in The
+ * Spurned Suitor (chapter 332), ordered by episode 59 as his status is.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  index: number
+  source: 'chapter'
+}[] = [
+  { id: 'griff', episode: 53, chapter: 290, source: 'chapter', index: 0 },
+  {
+    id: 'yezzan-zo-qaggaz',
+    episode: 59,
+    chapter: 332,
+    source: 'chapter',
+    index: 0,
+  },
+]
+
+describe('the stages this test pins', () => {
+  it.each(STAGES)('gives $id the one stage this test pins', ({ id }) => {
+    expect(REDRAWINGS[id]).toHaveLength(1)
+  })
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, index, before, reached }) => {
+    it.each(LOCALES)('at its pin, not one before, in %s', (locale) => {
+      const owner = character(id)
+      const stage = REDRAWINGS[id]?.[index]
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, before, locale)).strokes,
+      ).toStrictEqual(DRAWINGS[id])
+      expect(
+        drawingOf(owner, readerFor(archive, reached, locale)).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)

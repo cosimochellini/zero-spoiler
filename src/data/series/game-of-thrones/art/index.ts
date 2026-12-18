@@ -17,6 +17,7 @@ import { NORTH_DRAWINGS, northRedrawn } from './north'
 import { OLDTOWN_DRAWINGS, oldtownRedrawn } from './oldtown'
 import { PLACE_DRAWINGS, placesRedrawn } from './places'
 import { RIVERLANDS_DRAWINGS, riverlandsRedrawn } from './riverlands'
+import { ROAD_DRAWINGS, roadRedrawn } from './road'
 import { SEASON_DRAWINGS } from './seasons'
 import { SOUTH_DRAWINGS, southRedrawn } from './south'
 import { REFORGED, STORMLANDS_DRAWINGS, stormlandsRedrawn } from './stormlands'
@@ -221,11 +222,12 @@ const PERSON: Stroke[] = [
  * `ironborn.ts`. The sixth stage's King's Landing cast (#1945) is drawn in
  * `court.ts` (#1946). Its Wall cast (#1947) is drawn by #1948: Leathers,
  * Alys Karstark and Patrek of King's Mountain in `wall.ts`, and Wun Weg Wun
- * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its Braavos
- * (#1953), Winterfell and North (#1949), beyond the Wall (#1951), Meereen
- * (#1955), Tyrion's road (#1957) and Dorne and Reach (#1961) casts show
- * `PERSON` until their drawing children (#1954, #1950, #1952, #1956, #1958,
- * #1962) draw them.
+ * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its cast on
+ * Tyrion's road and the Golden Company (#1957) is drawn in `road.ts`
+ * (#1958). Its Braavos (#1953), Winterfell and North (#1949), beyond the
+ * Wall (#1951), Meereen (#1955) and Dorne and Reach (#1961) casts show
+ * `PERSON` until their drawing children (#1954, #1950, #1952, #1956, #1962)
+ * draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -247,6 +249,7 @@ export const DRAWINGS = {
   ...DORNE_DRAWINGS,
   ...BRAAVOS_DRAWINGS,
   ...OLDTOWN_DRAWINGS,
+  ...ROAD_DRAWINGS,
   'eddard-stark': ICE_STANDING,
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
@@ -267,17 +270,6 @@ export const DRAWINGS = {
   'quentyn-martell': PERSON,
   'tattered-prince': PERSON,
   'skahaz-mo-kandaq': PERSON,
-  // #1957: the sixth stage's cast on Tyrion's road, until #1958 draws it.
-  'griff': PERSON,
-  'haldon': PERSON,
-  'duck': PERSON,
-  'lemore': PERSON,
-  'young-griff': PERSON,
-  'widow-of-the-waterfront': PERSON,
-  'moqorro': PERSON,
-  'yezzan-zo-qaggaz': PERSON,
-  'ben-plumm': PERSON,
-  'harry-strickland': PERSON,
   // #1961: the sixth stage's Dorne and Reach cast, until #1962 draws it.
   'randyll-tarly': PERSON,
 } satisfies Drawings
@@ -314,6 +306,7 @@ export const REDRAWINGS: Redrawings = {
   ...brotherhoodRedrawn,
   ...dorneRedrawn,
   ...oldtownRedrawn,
+  ...roadRedrawn,
   'eddard-stark': [
     {
       episode: 9,

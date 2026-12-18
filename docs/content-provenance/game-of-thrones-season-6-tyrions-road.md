@@ -34,9 +34,9 @@ the rest omitted.
 
 ## Filed
 
-Gates as episode / site chapter. Every record shows the placeholder bust
-(`PERSON`) until #1958 draws it, and is `pending` → #1969 in the relationship
-registry. The quotes are from A Wiki of Ice and Fire's character pages.
+Gates as episode / site chapter. Every record has its own drawing (#1958,
+below), and is `pending` → #1969 in the relationship registry. The quotes are
+from A Wiki of Ice and Fire's character pages.
 
 | Record                    | Gate     | Naming                                                                    |
 | ------------------------- | -------- | ------------------------------------------------------------------------- |
@@ -157,3 +157,39 @@ book step's episode only orders it.
   Connington at Griffin's Roost (333).
 - **Other groups:** Victarion Greyjoy and the Iron Fleet (#1959); Daenerys,
   Meereen and the show's Dothraki (#1955); the places (#1941).
+
+## Drawings (#1958)
+
+Each record's placeholder bust is replaced by a drawing of its own, in
+`art/road.ts`; the group's one reveal and one death in the stage are drawn as
+stages. Neither the books nor the episodes were viewed: every shape is drawn by
+eye from A Wiki of Ice and Fire's pages (cached; Jon Connington and Cyvasse read
+through the Firecrawl tool) and the Ice and Fire Wiki's House Connington.
+
+| Record                    | Drawing                                                        | Accent      |
+| ------------------------- | -------------------------------------------------------------- | ----------- |
+| `griff`                   | A red wolf's hide, head and all, hung by its head (Tyrion III) | hide        |
+| `haldon`                  | A rack of flasks, a pot, herbs and scrolls (his cabin, 286)    | flask       |
+| `duck`                    | A longsword on its point, a smith's hammer leaning on it (280) | hammer head |
+| `lemore`                  | A septa's robe hung up, seven-banded belt, crystal (294)       | crystal     |
+| `young-griff`             | A shield with the three-headed dragon (The Lost Lord, 296)     | dragon      |
+| `widow-of-the-waterfront` | A jade fan and a silver goblet on her table (299)              | fan         |
+| `moqorro`                 | His scarlet robe hung up, his dragon-headed iron staff (305)   | robe        |
+| `yezzan-zo-qaggaz`        | A gilded slave collar with two little bells (319)              | band        |
+| `ben-plumm`               | A cyvasse board with the dragon piece (319, 329)               | dragon      |
+| `harry-strickland`        | An elephant, the beast he is fond of (The Lost Lord, 296)      | ear         |
+
+Stages, both the books' alone:
+
+- Griff, 53 / 290: the hide moved aside and a shield with a griffin of House
+  Connington hung beside it (Tyrion V, where Tyrion works out who he is).
+- Yezzan, 59 / 332: the collar lying open on the ground, its clasp and bells
+  loose (The Spurned Suitor, where his death is told).
+
+Tints: Griff's moves from blue to red, for the red wolf's hide; Lemore's from
+ivory to lavender, since ivory did not show at tile size; Ben Plumm's from wine
+to teal, since no mark of his is red (owner checks). Checked with no stage:
+every role and affiliation step of the group (Griff at 296 and 333, Haldon,
+Duck, Lemore and Young Griff at 333, Tyrion and Jorah at 294, 329 and 338);
+Moqorro lost at sea (312) and found (328); Yezzan's illness (329); Griff's
+greyscale (296), a sickness he hides that touches no drawn object.

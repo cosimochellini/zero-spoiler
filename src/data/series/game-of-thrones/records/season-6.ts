@@ -1806,6 +1806,8 @@ export const season6: ThronesSaga = {
     // citing Chapter 8). He is aboard the boat in the same chapter. Tyrion II
     // (277) has Illyrio speak of him, in no quote read (owner check). The show
     // has no Griff. Italian: "Griff", Italian Wikipedia's Tyrion page.
+    // Tint: red, the red wolf's hide his drawing shows (#1958); the blue of
+    // his dyed hair cannot be drawn without a head.
     {
       id: 'griff',
       kind: 'character',
@@ -1817,7 +1819,7 @@ export const season6: ThronesSaga = {
         it: 'Un mercenario che guida un gruppo lungo il Rhoyne per raggiungere Daenerys Targaryen.',
         en: 'A sellsword who leads a party down the Rhoyne to reach Daenerys Targaryen.',
       },
-      visual: { art: 'griff', tint: 'blue' },
+      visual: { art: 'griff', tint: 'red' },
     },
     // Books: Tyrion III (site 280), Rolly: "Did you hear that, Haldon?" (A Wiki
     // of Ice and Fire, Rolly Duckfield, quotes, citing Chapter 8), his first
@@ -1859,6 +1861,8 @@ export const season6: ThronesSaga = {
     // citing Chapter 22). She is aboard in Tyrion IV (286), where no quote read
     // says her name (owner check). The show has no Lemore. Italian: the name is
     // kept; the Mondadori form is not checked.
+    // Tint: lavender (#1958); ivory, the ink itself, did not show on her
+    // drawing's crystal at tile size.
     {
       id: 'lemore',
       kind: 'character',
@@ -1870,7 +1874,7 @@ export const season6: ThronesSaga = {
         it: 'Una septa che viaggia con il gruppo di Griff.',
         en: 'A septa who travels with Griff’s party.',
       },
-      visual: { art: 'lemore', tint: 'ivory' },
+      visual: { art: 'lemore', tint: 'lavender' },
     },
     // Books: The Lost Lord (Chapter 24, site 296), where Griff presents him to
     // the Golden Company and Franklyn Flowers says "seat Prince Aegon upon the
@@ -1952,6 +1956,8 @@ export const season6: ThronesSaga = {
     // again in 274, 319 and 322, where no quote read says his name (owner
     // check). The show has no Ben Plumm. Italian: the name is kept, as Italian
     // Wikipedia's Jorah page writes it ("Ben Plumm il Marrone").
+    // Tint: teal (#1958); his drawing, a cyvasse board, has no red mark, so
+    // wine stays off him (`game-of-thrones.md`, Palette).
     {
       id: 'ben-plumm',
       kind: 'character',
@@ -1963,7 +1969,7 @@ export const season6: ThronesSaga = {
         it: 'Un capitano mercenario a capo dei Secondi Figli, passato dalla parte di Yunkai.',
         en: 'A sellsword captain who leads the Second Sons and has gone over to Yunkai.',
       },
-      visual: { art: 'ben-plumm', tint: 'wine' },
+      visual: { art: 'ben-plumm', tint: 'teal' },
     },
     // Books: The Griffin Reborn (Chapter 61, site 333), Prince Aegon to Griff:
     // "Harry's an old maid, isn't he?" (A Wiki of Ice and Fire, Harry

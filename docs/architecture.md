@@ -730,9 +730,10 @@ as visits.
 Its group on Tyrion's road (#1957) files ten records, all the books' alone:
 Griff, Haldon and Duck (280), Lemore (294), Young Griff (296), the widow of the
 waterfront (299), Moqorro (305), Yezzan zo Qaggaz (319), Ben Plumm (329) and
-Harry Strickland (333). Their drawings wait for #1958. A person the books first
-show under another name keeps that name and id; who it is comes as a dated step.
-It steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
+Harry Strickland (333); #1958 draws them in `art/road.ts`, with Griff's true
+name (290) and Yezzan's death (332) as stages. A person the books first show
+under another name keeps that name and id; who it is comes as a dated step. It
+steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
 inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
 The waiting pins of the earlier seasons (#1989) add, in the books, Tyrion's
 capture in Selhorys (294) and two visits to Volantis (278 and 299); the show's
@@ -1185,9 +1186,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 287 redrawings of 203 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 289 redrawings of 205 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1638                                                                                    |
+| Dated timelines        | 1640                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |
