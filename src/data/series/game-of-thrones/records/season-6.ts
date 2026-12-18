@@ -1348,6 +1348,8 @@ export const season6: ThronesSaga = {
     // Wall in Jon XII (330), with no quoted naming read (owner check). The
     // show has no Gerrick. Italian: the name is kept; the Mondadori form is
     // not checked.
+    // Tint: ivory, the ermine half-cape his drawing shows (#1948); no red
+    // mark is drawn, so red stays off him (`game-of-thrones.md`, Palette).
     {
       id: 'gerrick-kingsblood',
       kind: 'character',
@@ -1359,7 +1361,7 @@ export const season6: ThronesSaga = {
         it: 'Un bruto che si dice discendente di Raymun Barbarossa, re oltre la Barriera.',
         en: 'A wildling who claims descent from Raymun Redbeard, a King-Beyond-the-Wall.',
       },
-      visual: { art: 'gerrick-kingsblood', tint: 'red' },
+      visual: { art: 'gerrick-kingsblood', tint: 'ivory' },
     },
     // #1953: Braavos. Show: "The Door" (episode 55), where Jaqen names Arya's
     // target, an actress "who calls herself Lady Crane" (Game of Thrones

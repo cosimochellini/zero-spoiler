@@ -636,8 +636,12 @@ const STAGES: {
 ]
 
 describe('the stages this test pins', () => {
-  it('gives Olly the one stage this test pins, and no other', () => {
-    expect(REDRAWINGS['olly']).toHaveLength(1)
+  it('keeps Olly’s mutiny dagger before his hanging', () => {
+    // His hanging in "Oathbreaker" (53) is the sixth stage's (#1948),
+    // pinned in the season-6 Wall test.
+    expect(REDRAWINGS['olly']?.map(({ episode }) => episode)).toStrictEqual([
+      50, 53,
+    ])
   })
 
   it('gives Xhondo the one stage this test pins, and no other', () => {

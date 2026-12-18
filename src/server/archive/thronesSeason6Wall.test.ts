@@ -1,15 +1,16 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season6 } from '~/data/series/game-of-thrones/records/season-6'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
-import { slotOpen, type Unit } from '~/test/gates'
+import { sidesOf, slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
-import type { Reader } from './reader.server'
+import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
@@ -566,3 +567,122 @@ describe('the season’s leads', () => {
     )
   })
 })
+
+/** Whether the drawings are keyed by this record id. */
+function isArtId(id: string): id is keyof typeof DRAWINGS {
+  return Object.hasOwn(DRAWINGS, id)
+}
+
+/** A record id the drawings are keyed by, or the table is wrong. */
+function artId(id: string): keyof typeof DRAWINGS {
+  if (!isArtId(id)) {
+    throw new Error(`${id} has no drawing`)
+  }
+  return id
+}
+
+/** The reader at the end of this medium, who has reached all of it. */
+function atTheEnd(unit: Unit): Reader {
+  return unit === 'chapter' ?
+      reader('chapter', archive.series.chapterCeiling)
+    : reader('episode', archive.series.episodeCeiling)
+}
+
+/**
+ * The new records with a stage, by the stages this test pins (`STAGES`
+ * below): Ser Patrek's death at Hardin's Tower.
+ */
+const STAGED = new Set<string>(['patrek-of-kings-mountain'])
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1948).
+    const own = DRAWINGS[artId(id)]
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === own)
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // No other step of the group changes how any of them looks: roles,
+  // affiliations and the wedding leave the drawing as it is (#1948).
+  it.each(byUnit(RECORDS.filter(({ id }) => !STAGED.has(id))))(
+    'keeps $id’s first drawing by $unit to the end of that medium',
+    ({ id, unit }) => {
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(drawingOf(character(id), atTheEnd(unit)).strokes).toStrictEqual(
+        DRAWINGS[artId(id)],
+      )
+    },
+  )
+})
+
+/**
+ * Every stage the group's drawing child adds (#1948), pinned by hand, with
+ * the medium the engine reads it in, its index among the record's stages
+ * and the drawing a reader one before it sees. Ser Patrek dies in Jon XIII
+ * of A Dance with Dragons (chapter 341), the books' alone, ordered by "The
+ * Broken Man" (episode 57). Olly is hanged in "Oathbreaker" (episode 53),
+ * the show's alone, ordered by the books' last chapter (344); before it he
+ * shows the mutiny's dagger (50 / 341).
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  index: number
+  source: Unit
+}[] = [
+  {
+    id: 'patrek-of-kings-mountain',
+    episode: 57,
+    chapter: 341,
+    source: 'chapter',
+    index: 0,
+  },
+  { id: 'olly', episode: 53, chapter: 344, source: 'episode', index: 1 },
+]
+
+/** The drawing a reader sees just before a record's stage at this index. */
+function drawingBefore(id: keyof typeof DRAWINGS, index: number): unknown {
+  return index === 0 ? DRAWINGS[id] : REDRAWINGS[id]?.[index - 1]?.value
+}
+
+describe('the stages this test pins', () => {
+  it('gives Ser Patrek the one stage this test pins, and no other', () => {
+    expect(REDRAWINGS['patrek-of-kings-mountain']).toHaveLength(1)
+  })
+
+  it('keeps Olly’s hanging after the mutiny', () => {
+    expect(REDRAWINGS['olly']?.map(({ episode }) => episode)).toStrictEqual([
+      50, 53,
+    ])
+  })
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, index, before, reached }) => {
+    it.each(LOCALES)('at its pin, not one before, in %s', (locale) => {
+      const owner = character(id)
+      const stage = REDRAWINGS[id]?.[index]
+      const earlier = drawingBefore(id, index)
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, before, locale)).strokes,
+      ).toStrictEqual(earlier)
+      expect(
+        drawingOf(owner, readerFor(archive, reached, locale)).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)

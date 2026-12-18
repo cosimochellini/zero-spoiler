@@ -5,7 +5,7 @@ import {
   softened,
   type Stroke,
 } from '~/data/art/stroke'
-import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
+import { circle, dots, ellipse, shadow, star } from '~/lib/svg/primitives'
 
 import { DRAGON_SIGIL } from './essos'
 
@@ -1216,10 +1216,116 @@ const MALLISTER_SHIELD: Stroke[] = [
 ]
 
 /**
+ * Leathers: his stone axe stood on the butt of its haft, the stone blade
+ * lashed across the top with thongs, for the wildling Jon makes
+ * master-at-arms of Castle Black in Jon VIII of A Dance with Dragons
+ * (chapter 311), where Jon tells Bowen Marsh that Leathers is as dangerous
+ * with a stone axe as most knights are with steel (A Wiki of Ice and Fire,
+ * Leathers, citing Chapter 39). The blade's shape, the knob behind it and
+ * the lashing are drawn by eye. The accent is the blade's edge. The record
+ * is the books'.
+ */
+const LEATHERS_AXE: Stroke[] = [
+  { d: 'M66 40 L86 150 Q90 154 94 148 L74 38 Q70 32 66 40' },
+  { d: 'M78 110 l4 -1 M74 86 l4 -1', role: 'soft' },
+  { d: 'M67 50 L38 42 M38 80 L72 70' },
+  { d: 'M38 42 Q26 61 38 80', role: 'accent' },
+  { d: 'M74 50 Q88 52 92 60 Q88 68 76 68' },
+  {
+    d: 'M62 50 L80 66 M64 66 L80 50 M64 72 L80 70 M66 76 L81 74',
+    role: 'soft',
+  },
+  { d: 'M44 74 l3 -4 M52 73 l3 -4 M60 71 l3 -4', role: 'ambient' },
+  { d: 'M30 150 H130', role: 'ambient', dashed: true },
+  shadow(88, 156, 30),
+]
+
+/**
+ * Alys Karstark: the ditch Melisandre has set burning in the yard of Castle
+ * Black, with its flames standing up out of it, for the bride who leaps it
+ * with Sigorn at their wedding in Jon X of A Dance with Dragons (chapter
+ * 321), her gate (A Wiki of Ice and Fire, Alys Karstark and Sigorn, citing
+ * Chapter 49). Nothing she carries is told, and her house's sunburst is
+ * already Rickard's, so the wedding's fire stands in. The ditch's length
+ * and the flames' shapes are drawn by eye. The accent is the tallest
+ * flame. The record is the books'.
+ */
+const BURNING_DITCH: Stroke[] = [
+  { d: 'M16 132 Q80 142 144 128' },
+  { d: 'M28 114 Q82 122 134 110' },
+  { d: 'M16 132 Q14 122 28 114 M144 128 Q146 116 134 110', role: 'soft' },
+  {
+    d: 'M58 122 Q48 100 60 84 Q60 98 68 96 Q64 78 78 60 Q82 80 90 90 Q94 80 92 72 Q106 92 100 110 Q98 118 92 124',
+    role: 'accent',
+  },
+  { d: 'M30 120 Q26 106 34 98 Q36 108 42 106 Q42 112 46 122', role: 'soft' },
+  {
+    d: 'M110 120 Q108 106 116 94 Q118 104 126 104 Q128 112 124 120',
+    role: 'soft',
+  },
+  { d: 'M70 118 Q66 106 74 98 M84 118 Q88 108 84 100', role: 'soft' },
+  {
+    d: 'M24 128 l4 -4 M40 130 l4 -4 M120 128 l4 -4 M134 126 l4 -4',
+    role: 'ambient',
+  },
+  {
+    d: 'M8 148 Q40 142 80 150 Q120 156 152 146',
+    role: 'ambient',
+    dashed: true,
+  },
+  shadow(80, 160, 60),
+]
+
+/**
+ * A knight's sleeveless surcoat, its far edge hatched, with the blue
+ * five-pointed star of Ser Patrek's arms on the breast, as the accent.
+ */
+const STAR_SURCOAT: Stroke[] = [
+  { d: 'M56 40 Q66 48 76 40 L90 44 Q92 56 88 62 V150 H44 V62 Q40 56 42 44 Z' },
+  { d: star(66, 88, 17, 7), role: 'accent' },
+  { d: 'M66 118 V150 M44 142 H88', role: 'soft' },
+  { d: 'M50 70 Q48 110 52 140 M82 70 Q84 110 80 140', role: 'soft' },
+]
+/**
+ * Patrek of King's Mountain: his surcoat of cloth-of-silver with the blue
+ * star hung from a peg, and his sword drawn and stood beside it, for the
+ * knight who rides in with Queen Selyse and draws on the giant in Jon IX
+ * of A Dance with Dragons (chapter 316) and is named in Jon X (chapter
+ * 321; A Wiki of Ice and Fire, Patrek of King's Mountain: a blue
+ * five-pointed star on white). The peg, the cut and the sword are drawn
+ * by eye. The accent is the star. The record is the books'.
+ */
+const PATREK_SURCOAT: Stroke[] = [
+  { d: circle(66, 26, 3) },
+  { d: 'M58 42 L66 29 L74 42', role: 'soft' },
+  ...STAR_SURCOAT,
+  {
+    d: 'M89 76 l4 -3 M89 94 l4 -3 M89 112 l4 -3 M89 130 l4 -3',
+    role: 'ambient',
+  },
+  ...moved(
+    softened(STEEL_SWORD),
+    'translate(122 152) rotate(10) scale(0.72) translate(-80 -150)',
+  ),
+  { d: 'M16 152 H148', role: 'ambient', dashed: true },
+  shadow(80, 158, 58),
+]
+
+/** The round shield fallen flat on the ground, its boss and planks. */
+const FALLEN_SHIELD: Stroke[] = [
+  { d: ellipse(80, 122, 46, 13) },
+  { d: 'M34 122 V126 A46 13 0 0 0 126 126 V122', role: 'soft' },
+  { d: ellipse(80, 121, 7, 3) },
+  { d: 'M54 111 Q52 122 56 133 M106 111 Q108 122 104 133', role: 'soft' },
+  { d: 'M40 130 l3 3 M118 130 l3 3', role: 'ambient' },
+]
+
+/**
  * The first season's Night's Watch (#1052), the second season's rangers
  * (#1474), the third season's brothers of Chett's plot (#1646), the
- * fourth stage's Karl Tanner and Cotter Pyke (#1760) and the fifth stage's
- * Olly and Denys Mallister (#1853), keyed by record id.
+ * fourth stage's Karl Tanner and Cotter Pyke (#1760), the fifth stage's
+ * Olly and Denys Mallister (#1853) and the sixth stage's Leathers, Alys
+ * Karstark and Patrek of King's Mountain (#1948), keyed by record id.
  */
 export const WALL_DRAWINGS = {
   'jeor-mormont': BEAR,
@@ -1259,6 +1365,9 @@ export const WALL_DRAWINGS = {
   'cotter-pyke': BRIGANTINE,
   'olly': OLLY_SHIELD,
   'denys-mallister': MALLISTER_SHIELD,
+  'leathers': LEATHERS_AXE,
+  'alys-karstark': BURNING_DITCH,
+  'patrek-of-kings-mountain': PATREK_SURCOAT,
 } satisfies Drawings
 
 /** The Night's Watch drawn again later in the story. */
@@ -1451,6 +1560,23 @@ export const wallRedrawn: Redrawings = {
       episode: 50,
       chapter: 341,
       value: [...softened(OLLY_SHIELD), ...OLLY_DAGGER],
+    },
+    // The shield fallen flat on the ground and the sword lying before it,
+    // the dagger gone, the accent back on the sword's grip: Jon has him
+    // hanged with the other mutineers in "Oathbreaker" (episode 53; Game of
+    // Thrones Wiki, Olly, GOT603). The record is the show's, and no chapter
+    // tells it, so chapter 344, the books' last, orders it.
+    {
+      episode: 53,
+      chapter: 344,
+      value: [
+        ...FALLEN_SHIELD,
+        ...moved(
+          PRACTICE_SWORD,
+          'translate(84 150) rotate(-84) scale(0.62) translate(-80 -90)',
+        ),
+        { d: 'M10 160 H150', role: 'ambient', dashed: true },
+      ],
     },
   ],
   'othell-yarwyck': [
@@ -1712,6 +1838,30 @@ export const wallRedrawn: Redrawings = {
         },
         ...moved(KARL_DAGGER, 'translate(6 8)'),
         { d: 'M8 162 H152', role: 'ambient', dashed: true },
+      ],
+    },
+  ],
+  // #1948: the sixth stage's Wall cast.
+  'patrek-of-kings-mountain': [
+    // The surcoat fallen flat on the ground, the star still on it, and the
+    // sword dropped before it: Wun Wun tears off his sword arm and smashes
+    // him against Hardin's Tower in Jon XIII of A Dance with Dragons
+    // (chapter 341; A Wiki of Ice and Fire, Patrek of King's Mountain and
+    // Wun Weg Wun Dar Wun, citing Chapter 69). The record is the books';
+    // "The Broken Man" (episode 57), which lists the chapter, orders it.
+    {
+      episode: 57,
+      chapter: 341,
+      value: [
+        ...moved(
+          STAR_SURCOAT,
+          'translate(76 122) rotate(-90) translate(-66 -95)',
+        ),
+        ...moved(
+          softened(STEEL_SWORD),
+          'translate(82 152) rotate(-94) scale(0.6) translate(-80 -90)',
+        ),
+        { d: 'M10 158 H150', role: 'ambient', dashed: true },
       ],
     },
   ],
