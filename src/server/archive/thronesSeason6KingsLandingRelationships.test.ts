@@ -2,19 +2,19 @@ import { describe, expect, it } from 'vitest'
 
 import { LOCALES } from '~/i18n/locales'
 import {
-  cardOn,
-  lastCountOf,
-  otherUnit,
+  checkPins,
   people,
+  pinnedSteps,
   type RelationshipPin,
+  stageSixSteps,
 } from '~/test/thronesRelationships'
 
 // The sixth stage in King's Landing (#1963): one step per row, in the unit
 // that tells it, and the count of the other medium that orders its entry.
-// The words are new at the pin, so a pin moved one either way fails: one
-// earlier shows them a step too soon, one later not yet. Every step is told
-// in one medium alone, so the words never show in the other, neither at the
-// count that orders the entry nor at the other medium's end.
+// `checkPins` checks each row at its pin, one count before it, and in the
+// other medium; that last check means something only for an owner both
+// media tell, so the books-only owners get their own empty-page check below.
+// Every stage-6 entry of an owner listed here has a row.
 const PINS: RelationshipPin[] = [
   {
     owner: 'unella',
@@ -834,38 +834,59 @@ const PINS: RelationshipPin[] = [
     order: 60,
     words: { en: 'no news of Jaime', it: 'non ha notizie di Jaime' },
   },
+  {
+    owner: 'kevan-lannister',
+    person: 'tommen-baratheon',
+    unit: 'chapter',
+    at: 344,
+    order: 60,
+    words: { en: 'as much time as he can', it: 'più tempo possibile' },
+  },
+  {
+    owner: 'kevan-lannister',
+    person: 'robert-strong',
+    unit: 'chapter',
+    at: 344,
+    order: 60,
+    words: {
+      en: 'Margaery’s place as queen',
+      it: 'posto di Margaery come regina',
+    },
+  },
 ]
+
+/** The group's books-only owners. */
+const BOOKS_ONLY = [
+  'blue-bard',
+  'falyse-stokeworth',
+  'harys-swyft',
+  'orton-merryweather',
+  'osney-kettleblack',
+]
+
+describe('Game of Thrones sixth-stage King’s Landing pin table', () => {
+  it.each([...new Set(PINS.map(({ owner }) => owner))])(
+    'lists a row for every stage-6 entry of %s',
+    (owner) => {
+      expect(
+        pinnedSteps(PINS, owner).toSorted((a, b) => a.localeCompare(b)),
+      ).toStrictEqual(
+        stageSixSteps(owner).toSorted((a, b) => a.localeCompare(b)),
+      )
+    },
+  )
+})
 
 describe.each(LOCALES)(
   'Game of Thrones sixth-stage King’s Landing relationships in %s',
   (locale) => {
-    it.each(PINS)(
-      'opens $owner’s step on $person at $unit $at',
-      ({ owner, person, unit, at, words }) => {
-        expect(
-          cardOn([owner, person], [unit, at - 1], locale) ?? '',
-        ).not.toContain(words[locale])
-        expect(cardOn([owner, person], [unit, at], locale)).toContain(
-          words[locale],
-        )
-      },
-    )
+    checkPins(PINS, locale)
 
-    it.each(PINS)(
-      'keeps $owner’s step on $person at $unit $at out of the other medium',
-      ({ owner, person, unit, order, words }) => {
-        const other = otherUnit(unit)
-
-        expect(
-          cardOn([owner, person], [other, order], locale) ?? '',
-          `${other} ${String(order)}`,
-        ).not.toContain(words[locale])
-        expect(
-          cardOn([owner, person], [other, lastCountOf(other)], locale) ?? '',
-          `${other} end`,
-        ).not.toContain(words[locale])
-      },
-    )
+    it.each(BOOKS_ONLY)('gives %s no page for a show reader', (owner) => {
+      for (const count of [51, 60, 73]) {
+        expect(people(owner, ['episode', count], locale)).toStrictEqual([])
+      }
+    })
 
     it('opens Unella at her first episode and chapter', () => {
       expect(people('unella', ['episode', 50], locale)).toStrictEqual([])

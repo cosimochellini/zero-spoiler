@@ -31702,8 +31702,8 @@ const kingsLanding6 = {
     character: 'tommen-baratheon',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Her son, the king. On the day of her trial Cersei has the Mountain keep Tommen in the king’s chambers. When Tommen learns that Margaery died in the Great Sept, he steps from a window to his death, and Cersei has his body burned.',
-      it: 'Il figlio, il re. Il giorno del processo Cersei fa trattenere Tommen nelle stanze del re dalla Montagna. Quando Tommen scopre che Margaery è morta nel Grande Tempio di Baelor, si getta da una finestra, e Cersei ne fa bruciare il corpo.',
+      en: 'Her son, the king. On the day of her trial the Mountain keeps Tommen in the king’s chambers. When Tommen learns that Margaery died in the Great Sept, he steps from a window to his death, and Cersei has his body burned.',
+      it: 'Il figlio, il re. Il giorno del processo la Montagna trattiene Tommen nelle stanze del re. Quando Tommen scopre che Margaery è morta nel Grande Tempio di Baelor, si getta da una finestra, e Cersei ne fa bruciare il corpo.',
     },
   },
   cerQyburn60: {
@@ -31939,8 +31939,8 @@ const kingsLanding6 = {
     character: 'cersei-lannister',
     type: { en: 'Mother', it: 'Madre' },
     summary: {
-      en: 'His mother, who keeps him away from the Great Sept on the day of her trial.',
-      it: 'La madre, che il giorno del processo lo tiene lontano dal Grande Tempio di Baelor.',
+      en: 'His mother, who stays away from her own trial. The Mountain keeps Tommen in the king’s chambers while the court gathers in the Great Sept.',
+      it: 'La madre, che non si presenta al proprio processo. La Montagna trattiene Tommen nelle stanze del re mentre la corte si riunisce nel Grande Tempio di Baelor.',
     },
   },
   tomGregor60: {
@@ -32275,16 +32275,8 @@ const kingsLanding6 = {
     character: 'varys',
     type: { en: 'Killer', it: 'Assassino' },
     summary: {
-      en: 'The former master of whisperers, back in the Red Keep in secret. Varys shoots Kevan with a crossbow and has his little birds finish the work: Kevan was uniting the realm behind Tommen.',
-      it: 'L’ex maestro dei sussurri, tornato in segreto nella Fortezza Rossa. Varys colpisce Kevan con una balestra e lascia finire il lavoro ai suoi uccelletti: Kevan stava riunendo il regno attorno a Tommen.',
-    },
-  },
-  kevPycelle344: {
-    character: 'pycelle',
-    type: { en: 'Grand Maester', it: 'Gran Maestro' },
-    summary: {
-      en: 'The Grand Maester, who fears Lord Tyrell and asks Kevan for guards. Called to Pycelle’s chambers that night, Kevan finds him dead.',
-      it: 'Il Gran Maestro, che teme lord Tyrell e chiede a Kevan delle guardie. Chiamato quella notte nelle stanze di Pycelle, Kevan lo trova morto.',
+      en: 'The former master of whisperers, back in the Red Keep in secret. Called to Pycelle’s chambers, Kevan finds the Grand Maester already dead. Varys shoots Kevan with a crossbow and has the little birds finish the work: Kevan was uniting the realm behind Tommen.',
+      it: 'L’ex maestro dei sussurri, tornato in segreto nella Fortezza Rossa. Chiamato nelle stanze di Pycelle, Kevan trova il Gran Maestro già morto. Varys colpisce Kevan con una balestra e lascia finire il lavoro agli uccelletti: Kevan stava riunendo il regno attorno a Tommen.',
     },
   },
   kevCersei344: {
@@ -32295,20 +32287,28 @@ const kingsLanding6 = {
       it: 'La nipote, calma dopo la camminata. Kevan cena con lei e Tommen, e intende rimandarla a Castel Granito dopo il processo.',
     },
   },
-  kevMace344: {
-    character: 'mace-tyrell',
-    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
-    summary: {
-      en: 'The Hand, whose demands Kevan has come to resent as Cersei did. Mace wants Margaery spared a trial; Kevan will not defy the Faith.',
-      it: 'Il Primo Cavaliere, di cui Kevan ha cominciato a mal sopportare le pretese, come faceva Cersei. Mace vorrebbe evitare il processo a Margaery; Kevan non sfida la Fede.',
-    },
-  },
   kevLancel344: {
     character: 'lancel-lannister',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
       en: 'His son, one of the Warrior’s Sons. Kevan thinks of raising Lancel to the Kingsguard to draw him from his new piety.',
       it: 'Il figlio, tra i Figli del Guerriero. Kevan pensa di farlo entrare nella Guardia reale per distoglierlo dalla nuova devozione.',
+    },
+  },
+  kevTommen344: {
+    character: 'tommen-baratheon',
+    type: { en: 'Great-nephew', it: 'Pronipote' },
+    summary: {
+      en: 'The young king, whom Kevan lets spend as much time as he can with Cersei before her trial. Kevan dines with them both.',
+      it: 'Il giovane re, a cui Kevan lascia passare con Cersei più tempo possibile prima del processo. Kevan cena con tutti e due.',
+    },
+  },
+  kevRobertStrong344: {
+    character: 'robert-strong',
+    type: { en: 'Cersei’s champion', it: 'Campione di Cersei' },
+    summary: {
+      en: 'Cersei’s champion in her trial by combat. Kevan shares the council’s doubts about the knight, but silences Mace: if Cersei loses, Margaery’s place as queen is in question too.',
+      it: 'Il campione di Cersei nel processo per combattimento. Kevan condivide i dubbi del concilio sul cavaliere, ma zittisce Mace: se Cersei perde, anche il posto di Margaery come regina è in discussione.',
     },
   },
   // Pycelle, the show: "Oathbreaker" (53) and "The Winds of Winter" (60),
@@ -32380,7 +32380,7 @@ const kingsLanding6 = {
   },
   pycMargaery326: {
     character: 'margaery-tyrell',
-    type: { en: 'Queen he visits', it: 'Regina che visita' },
+    type: { en: 'Queen', it: 'Regina' },
     summary: {
       en: 'The young queen, awaiting her trial. The High Septon admits that the case against her is weak.',
       it: 'La giovane regina, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
@@ -32398,8 +32398,8 @@ const kingsLanding6 = {
     character: 'kevan-lannister',
     type: { en: 'Lord Regent', it: 'Lord reggente' },
     summary: {
-      en: 'The Lord Regent. Afraid of Lord Tyrell, Pycelle asks Kevan for guards and is turned down. That night a summons in Pycelle’s name brings Kevan to the Grand Maester’s chambers, where Varys kills him.',
-      it: 'Il lord reggente. Per paura di lord Tyrell, Pycelle gli chiede delle guardie e Kevan rifiuta. Quella notte una chiamata a nome di Pycelle porta Kevan nelle stanze del Gran Maestro, dove Varys lo uccide.',
+      en: 'The Lord Regent. Afraid of Lord Tyrell, Pycelle asks Kevan for guards and is turned down. That night a summons in Pycelle’s name brings Kevan to the Grand Maester’s chambers, where Varys kills Kevan.',
+      it: 'Il lord reggente. Per paura di lord Tyrell, Pycelle gli chiede delle guardie e Kevan rifiuta. Quella notte una chiamata a nome di Pycelle porta Kevan nelle stanze del Gran Maestro, dove Varys uccide Kevan.',
     },
   },
   pycMace344: {
@@ -32465,8 +32465,8 @@ const kingsLanding6 = {
     character: 'cersei-lannister',
     type: { en: 'Queen he guards', it: 'Regina che protegge' },
     summary: {
-      en: 'The queen, who sets him to keep Tommen in the king’s chambers on the day of her trial, and has him stand beside the Iron Throne when she is crowned.',
-      it: 'La regina, che il giorno del processo gli fa trattenere Tommen nelle stanze del re, e lo vuole accanto al Trono di Spade quando viene incoronata.',
+      en: 'The queen, who stays away from her trial while the Mountain keeps Tommen in the king’s chambers. He stands beside the Iron Throne when she is crowned.',
+      it: 'La regina, che non si presenta al processo mentre la Montagna trattiene Tommen nelle stanze del re. Quando Cersei viene incoronata, la Montagna è accanto al Trono di Spade.',
     },
   },
   greUnella60: {
@@ -32572,16 +32572,16 @@ const kingsLanding6 = {
     character: 'tommen-baratheon',
     type: { en: 'King and son', it: 'Re e figlio' },
     summary: {
-      en: 'The boy king, who sides with the Faith, strips Jaime of his place in the Kingsguard and sends him away from King’s Landing.',
-      it: 'Il giovane re, che si schiera con la Fede, rimuove Jaime dalla Guardia reale e lo manda via da Approdo del Re.',
+      en: 'The boy king, who sides with the Faith, strips Jaime of his place in the Kingsguard and sends Jaime away from King’s Landing.',
+      it: 'Il giovane re, che si schiera con la Fede, rimuove Jaime dalla Guardia reale e manda Jaime via da Approdo del Re.',
     },
   },
   jaiCersei56: {
     character: 'cersei-lannister',
     type: { en: 'Sister and lover', it: 'Sorella e amante' },
     summary: {
-      en: 'His twin, who sends him to retake Riverrun rather than attack the High Sparrow. In her trial by combat, she says, the Mountain will fight for her.',
-      it: 'La gemella, che lo manda a riprendere Delta delle Acque invece di attaccare l’Alto Passero. Al processo per combattimento, dice Cersei, sarà la Montagna a battersi per lei.',
+      en: 'His twin, who talks Jaime out of attacking the High Sparrow and into going to Riverrun. In her trial by combat, Cersei says, the Mountain will fight for her.',
+      it: 'La gemella, che convince Jaime a non attaccare l’Alto Passero e a partire per Delta delle Acque. Al processo per combattimento, dice Cersei, sarà la Montagna a battersi per lei.',
     },
   },
   jaiHighSparrow56: {
@@ -47062,7 +47062,7 @@ export const season1Relationships = {
       value: [
         kingsLanding6.kevCersei337,
         kingsLanding6.kevRobertStrong337,
-        kingsLanding6.kevMace326,
+        kingsLanding6.kevTommen326,
         kingsLanding6.kevJaime326,
         kingsLanding6.kevLancel337,
       ],
@@ -47073,9 +47073,9 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         kingsLanding6.kevVarys344,
-        kingsLanding6.kevPycelle344,
+        kingsLanding6.kevTommen344,
         kingsLanding6.kevCersei344,
-        kingsLanding6.kevMace344,
+        kingsLanding6.kevRobertStrong344,
         kingsLanding6.kevLancel344,
       ],
     },

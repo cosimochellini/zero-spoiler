@@ -18,9 +18,9 @@ Kevan's epilogue in the books.
 - **Dated steps** pin both numbers and stop at episode 60 / chapter 344. A step
   one medium alone tells carries `source`; its other number only orders it: the
   chapter its episode adapts (the Game of Thrones Wiki's "In the books" lists:
-  "The Dance of Dragons" (48) and "Blood of My Blood" (56) list Cersei I, "The
-  Winds of Winter" (60) the Epilogue), or the episode that adapts a book
-  chapter.
+  "Hardhome" (48), "Mother's Mercy" (50) and "Blood of My Blood" (56) list
+  Cersei I, "The Winds of Winter" (60) the Epilogue), or the episode that adapts
+  a book chapter.
 - **The waiting pins** of the group's earlier records (Cersei's walk, Kevan's
   regency and death, Pycelle, Varys's book side, the show deaths at 60 already
   filed) are #1983's, listed in section 1 of
@@ -140,7 +140,7 @@ and "the septa who locked her in" / "la septa che l’ha chiusa dentro".
 cards. Unella's and Robert Strong's are in `season-6.relationships.ts`; a
 returning owner's stay in the module that filed it, in a `kingsLanding6` block.
 The KL row of `STAGE_6_GROUPS` lists them;
-`thronesSeason6KingsLandingRelationships.test.ts` checks 94 steps, in both
+`thronesSeason6KingsLandingRelationships.test.ts` checks 96 steps, in both
 locales, at each pin and one before, and keeps each out of the other medium. Its
 helpers are in `src/test/thronesRelationships.ts`.
 

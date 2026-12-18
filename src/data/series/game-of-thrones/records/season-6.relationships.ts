@@ -59,7 +59,7 @@ const kingsLanding = {
   },
   unMargaery57: {
     character: 'margaery-tyrell',
-    type: { en: 'Prisoner', it: 'Prigioniera' },
+    type: { en: 'Queen under watch', it: 'Regina sorvegliata' },
     summary: {
       en: 'The young queen, who now speaks as a convert and is back beside the king. Unella sits in on her every meeting. When Olenna insults the septa, Margaery defends Unella as a true friend and teacher.',
       it: 'La giovane regina, che ora parla da convertita ed è tornata accanto al re. Unella assiste a ogni suo incontro. Quando Olenna insulta la septa, Margaery difende Unella come una vera amica e maestra.',
