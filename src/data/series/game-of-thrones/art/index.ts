@@ -7,7 +7,7 @@ import {
 import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
-import { BRAAVOS_DRAWINGS } from './braavos'
+import { BRAAVOS_DRAWINGS, braavosRedrawn } from './braavos'
 import { BROTHERHOOD_DRAWINGS, brotherhoodRedrawn } from './brotherhood'
 import { COURT_DRAWINGS, courtRedrawn } from './court'
 import { DORNE_DRAWINGS, dorneRedrawn } from './dorne'
@@ -163,7 +163,7 @@ const GOBLET: Stroke[] = [
 /**
  * What a sixth-stage person shows until its drawing child draws it (#1942,
  * #1946 for King's Landing, #1948 for the Wall, #1950 for Winterfell and the
- * North, #1954 for Braavos):
+ * North):
  * a bust with a blank head and no face, the collar in the record's tint. It
  * stands for nobody, so it tells a reader nothing.
  */
@@ -219,11 +219,12 @@ const PERSON: Stroke[] = [
  * `essos.ts` (#1855). Its Riverlands and Iron Islands cast (#1849) is drawn
  * by #1857: Hyle Hunt, Nimble Dick, with his grave, Genna Lannister, Emmon
  * Frey and Daven Lannister in `riverlands.ts`, and Euron Greyjoy in
- * `ironborn.ts`. The sixth stage's King's Landing (#1945), Wall (#1947),
- * Braavos (#1953), Winterfell and North (#1949), beyond the Wall (#1951),
- * Meereen (#1955), Tyrion's road (#1957) and Dorne and Reach (#1961) casts
- * show `PERSON` until their drawing children (#1946, #1948, #1954, #1950,
- * #1952, #1956, #1958, #1962) draw them.
+ * `ironborn.ts`. The sixth stage's Braavos cast (#1953), Lady Crane, is
+ * drawn in `braavos.ts` (#1954). Its King's Landing (#1945), Wall (#1947),
+ * Winterfell and North (#1949), beyond the Wall (#1951), Meereen (#1955),
+ * Tyrion's road (#1957) and Dorne and Reach (#1961) casts show `PERSON`
+ * until their drawing children (#1946, #1948, #1950, #1952, #1956, #1958,
+ * #1962) draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -259,8 +260,6 @@ export const DRAWINGS = {
   'sigorn': PERSON,
   'patrek-of-kings-mountain': PERSON,
   'gerrick-kingsblood': PERSON,
-  // #1953: the sixth stage's Braavos cast, until #1954 draws it.
-  'lady-crane': PERSON,
   // #1949: the sixth stage's Winterfell and North cast, until #1950 draws it.
   'wolkan': PERSON,
   'harald-karstark': PERSON,
@@ -322,6 +321,7 @@ export const REDRAWINGS: Redrawings = {
   ...brotherhoodRedrawn,
   ...dorneRedrawn,
   ...oldtownRedrawn,
+  ...braavosRedrawn,
   'eddard-stark': [
     {
       episode: 9,

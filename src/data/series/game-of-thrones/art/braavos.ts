@@ -1,4 +1,4 @@
-import type { Drawings, Stroke } from '~/data/art/stroke'
+import type { Drawings, Redrawings, Stroke } from '~/data/art/stroke'
 import { ellipse, SEA, shadow } from '~/lib/svg/primitives'
 
 /** The ground Brusco's basket stands on. */
@@ -104,9 +104,88 @@ const SHELLFISH_BASKET: Stroke[] = [
   shadow(80, 156, 62),
 ]
 
-/** The fifth stage's Braavos cast (#1844), drawn by #1852. */
+/** The scalloped valance across the top of Lady Crane's stage. */
+const VALANCE: Stroke = {
+  d: 'M12 30 H148 V40 Q142 48 134 40 Q126 48 118 40 Q110 48 102 40 Q94 48 86 40 Q78 48 70 40 Q62 48 54 40 Q46 48 38 40 Q30 48 22 40 Q16 46 12 40 Z',
+}
+
+/**
+ * The stage's boards in 3/4, their planks soft and the skirt's far end
+ * hatched, with the bottle of rum and its cup standing on them.
+ */
+const BOARDS_AND_RUM: Stroke[] = [
+  { d: 'M6 138 L16 126 H144 L154 138 Z' },
+  { d: 'M6 138 V152 H154 V138' },
+  {
+    d: 'M42 126 L38 138 M66 126 L64 138 M94 126 L96 138 M118 126 L122 138',
+    role: 'soft',
+  },
+  { d: 'M118 150 l8 -9 M130 150 l8 -9 M142 150 l8 -9', role: 'ambient' },
+  { d: 'M72 134 Q69 114 76 108 V96 H84 V108 Q91 114 88 134 Q80 137 72 134 Z' },
+  { d: 'M77 96 V91 H83 V96' },
+  { d: 'M73 120 Q80 123 87 120', role: 'soft' },
+  { d: 'M96 122 L99 134 Q104 136 109 134 L112 122' },
+  { d: ellipse(104, 122, 8, 2.5), role: 'soft' },
+  shadow(80, 160, 74),
+]
+
+/**
+ * Lady Crane: a theatre stage with its curtains drawn back, and a bottle of
+ * rum and a cup on the boards. In "The Door" (episode 55) Jaqen names Arya's
+ * target, an actress who plays in the theatre in Sheelba Square; Arya
+ * watches the play, where she plays Cersei, and overhears that she is the
+ * only one of the company who drinks rum (Game of Thrones Wiki, Lady Crane
+ * and Sheelba Square). The valance, the tied-back curtains, the bottle and
+ * the cup are drawn by eye. The show's alone, as her record is. The accent
+ * is the curtains' drawn-back edges.
+ */
+const OPEN_STAGE: Stroke[] = [
+  VALANCE,
+  { d: 'M16 44 V126 M144 44 V126' },
+  {
+    d: 'M56 46 Q46 78 24 92 Q32 108 34 126 M104 46 Q114 78 136 92 Q128 108 126 126',
+    role: 'accent',
+  },
+  {
+    d: 'M16 90 Q20 95 26 92 M144 90 Q140 95 134 92 M28 48 Q26 72 20 88 M40 48 Q36 74 24 90 M132 48 Q134 72 140 88 M120 48 Q124 74 136 90',
+    role: 'soft',
+  },
+  ...BOARDS_AND_RUM,
+]
+
+/**
+ * The fifth stage's Braavos cast (#1844), drawn by #1852, and the sixth
+ * stage's (#1953), drawn by #1954.
+ */
 export const BRAAVOS_DRAWINGS = {
   'waif': POISON_FLAGON,
   'ternesio-terys': TITANS_DAUGHTER,
   'brusco': SHELLFISH_BASKET,
+  'lady-crane': OPEN_STAGE,
 } satisfies Drawings
+
+/** The Braavos cast drawn again later in the story. */
+export const braavosRedrawn: Redrawings = {
+  'lady-crane': [
+    // The curtains let down and closed across the stage, the bottle and
+    // the cup still on the boards before them: the waif kills her in "No
+    // One" (episode 58; Game of Thrones Wiki, Lady Crane). The show's
+    // alone, as her record is; chapter 344 only orders it. How she dies is
+    // not drawn (#1954).
+    {
+      episode: 58,
+      chapter: 344,
+      value: [
+        VALANCE,
+        { d: 'M16 44 Q12 90 8 126 M144 44 Q148 90 152 126' },
+        { d: 'M78 46 Q76 68 77 90 M82 46 Q84 68 83 90', role: 'accent' },
+        {
+          d: 'M8 126 Q18 120 28 127 Q40 120 52 127 Q62 120 72 125 M112 125 Q122 120 132 127 Q142 120 152 126',
+          role: 'soft',
+        },
+        { d: 'M40 46 Q28 88 40 124 M120 46 Q132 88 120 124', role: 'soft' },
+        ...BOARDS_AND_RUM,
+      ],
+    },
+  ],
+}

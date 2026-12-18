@@ -38,9 +38,8 @@ checks, the rest omitted.
 
 ## Filed
 
-Gates as episode / site chapter. The record shows the placeholder bust
-(`PERSON`) until #1954 draws it, and is `pending` → #1967 in the relationship
-registry.
+Gates as episode / site chapter. The record is drawn by #1954 (see Drawings
+below), and is `pending` → #1967 in the relationship registry.
 
 | Record                   | Show gate and naming                                                                                                    | Books                                |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
@@ -88,6 +87,28 @@ Checked, not stepped:
 - Arya's waiting pins (her story and cards at 49 / 336, her drawing stage at 56
   / 344), Brusco's, Jaqen's and Meryn Trant's are #1987's
   (`game-of-thrones-stage-6-waiting.md`, Braavos); not touched here.
+
+## Drawings (#1954)
+
+In `art/braavos.ts`; the sheet is
+`docs/media/thrones-stage6-braavos-drawings.png`. Neither the episodes nor the
+books were viewed, and every shape is drawn by eye.
+
+| Record       | Drawing or stage                                                                                                                      | Pair                |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| `lady-crane` | A theatre stage, its curtains drawn back, a bottle of rum and a cup on the boards: the actress of Sheelba Square who alone drinks rum | gate, 55            |
+| `lady-crane` | Her death: the curtains let down and closed, the bottle and the cup unchanged                                                         | 58, show only (344) |
+
+Her tint moves from vermilion to magenta: the red tints go only to a mark that
+is red in the show (#851), and no page read gives the curtains' colour.
+
+Steps checked with no stage: Arya's sight given back (53 / 317) is a state of
+the body; the books' acolyte (336) and her show roles at 55, 56 and 58 leave
+Needle as it is, and its show-only return at 56 is already drawn; the Cat
+costume of The Ugly Little Girl (336) begins and ends inside the chapter, as
+#1852 found for chapter 260; her disguise at the Twins (60) is a borrowed face
+and changes no object of hers. Jaqen, the waif and Brusco have no step that
+changes a drawing.
 
 ## Pending or owner check
 
