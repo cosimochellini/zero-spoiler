@@ -2371,8 +2371,8 @@ export const season2: ThronesSaga = {
         // books' hands her to Lord Randyll Tarly's custody until her trial,
         // as Kevan tells Cersei in Cersei I of A Dance with Dragons (site
         // chapter 326), which the episode adapts (Game of Thrones Wiki,
-        // "Blood of My Blood"; A Wiki of Ice and Fire, Margaery Tyrell, read
-        // through Firecrawl, and Chapter 54).
+        // "Blood of My Blood"; A Wiki of Ice and Fire, Chapter 54, and its
+        // cached Elinor, Alla and Megga Tyrell pages, which cite it; #1972).
         { episode: 56, chapter: 326, value: 'alive' },
         // The show alone: she dies in the wildfire under the Great Sept in
         // "The Winds of Winter" (episode 60); the books leave her alive, so

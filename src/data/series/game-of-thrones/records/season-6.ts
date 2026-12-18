@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
 import { season6Relationships } from './season-6.relationships'
+import { season6Chronicles } from './season-6.chronicle'
 
 /**
  * Season 6 of the show and *A Dance with Dragons*: the sixth stage (#1937),
@@ -43,6 +44,7 @@ export const season6: ThronesSaga = {
     // queen" is true at both.
     'unella': {
       relationships: season6Relationships.unella, // #1963
+      chronicle: season6Chronicles.unella, // #1972
       role: { it: 'Septa della Fede', en: 'Septa of the Faith' },
       log: {
         it: 'È una septa della Fede al servizio del Grande Tempio di Baelor, ad Approdo del Re. Sorveglia una regina rinchiusa nelle celle del tempio e le ripete che prima di tutto deve confessare i propri peccati.',
@@ -72,6 +74,7 @@ export const season6: ThronesSaga = {
     // are only Kevan's thoughts.
     'robert-strong': {
       relationships: season6Relationships['robert-strong'], // #1963
+      chronicle: season6Chronicles['robert-strong'], // #1972
       role: {
         it: 'Cavaliere della Guardia reale, campione della regina',
         en: 'Knight of the Kingsguard, the queen’s champion',

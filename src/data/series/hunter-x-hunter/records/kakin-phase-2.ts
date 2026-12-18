@@ -615,7 +615,11 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
       // He shows Ren in chapter 369, before he is named; the row opens at
       // his gate, chapter 370, where he reads Kurapika's Ten (#2097).
-      nen: [{ ...at(370), value: 'unknown' }],
+      ability: [{ ...at(415), value: ['combo-master'] }],
+      nen: [
+        { ...at(370), value: 'unknown' },
+        { ...at(413), value: 'specialist' },
+      ],
       relationships: [
         {
           episode: 148,
@@ -638,7 +642,11 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'illardia': classmate(ELEVENTH_MAIDS, 'ladiolus'),
-    'ladiolus': classmate(ELEVENTH_MAIDS, 'illardia'),
+    'ladiolus': {
+      ...classmate(ELEVENTH_MAIDS, 'illardia'),
+      nen: [{ ...at(386), value: 'unknown' }],
+      ability: [{ ...at(388), value: ['erigeron'] }],
+    },
     'loberry': {
       role: { it: 'Domestica del decimo principe', en: 'Tenth Prince’s maid' },
       log: {
@@ -680,6 +688,8 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'longhi': {
+      ability: [{ ...at(401), value: ['moonlight-act'] }],
+      nen: [{ ...at(400), value: 'unknown' }],
       role: { it: 'Guardia del quinto principe', en: 'Fifth Prince’s guard' },
       log: {
         it: 'Partecipa al corso di Nen con l’incarico di reclutare l’insegnante. Discute con il collega come trattare in segreto.',
@@ -718,6 +728,8 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'maor': {
+      nen: [{ ...at(388), value: 'unknown' }],
+      ability: [{ ...at(388), value: ['erigeron'] }],
       role: { it: 'Guardia del quinto principe', en: 'Fifth Prince’s guard' },
       log: {
         it: 'Partecipa al corso di Nen con l’incarico di reclutare l’insegnante. Discute con la collega come trattare in segreto.',
@@ -834,6 +846,8 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'satobi': {
+      nen: [{ ...at(388), value: 'unknown' }],
+      ability: [{ ...at(388), value: ['erigeron'] }],
       role: {
         it: 'Guardia del settimo principe',
         en: 'Seventh Prince’s guard',
@@ -921,6 +935,8 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
     },
     'yuhirai': classmate(NINTH_GUARDS, 'shedule'),
     'yuri': {
+      nen: [{ ...at(388), value: 'unknown' }],
+      ability: [{ ...at(388), value: ['erigeron'] }],
       role: { it: 'Domestica del decimo principe', en: 'Tenth Prince’s maid' },
       log: {
         it: 'Partecipa al corso di Nen. Non vede la donna che spaventa la collega e cerca di capire cosa stia succedendo.',

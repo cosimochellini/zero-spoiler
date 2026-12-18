@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { chimeraAntPhase3Chronicles } from './chimera-ant-phase-3.chronicle'
 import { electionChronicles } from './election.chronicle'
 import { greedIslandReturningChronicles } from './greed-island-returning.chronicle'
+import { at } from './kakin-phase-5'
 import { kakinChronicles } from './kakin.chronicle'
 import type { HunterSaga, HunterVocabulary } from './saga'
 import { yorknewCityChronicles } from './yorknew-city.chronicle'
@@ -1419,6 +1420,14 @@ export const yorknewCity: HunterSaga = {
           chapter: 227,
           value: ['battle-cantabile-prologue', 'battle-cantabile-jupiter'],
         },
+        {
+          ...at(405),
+          value: [
+            'battle-cantabile-prologue',
+            'battle-cantabile-jupiter',
+            'metamorphosen',
+          ],
+        },
       ],
       chronicle: [
         ...yorknewCityChronicles.bonolenov,
@@ -1508,6 +1517,22 @@ export const yorknewCity: HunterSaga = {
             'gallery-fake',
             'order-stamp',
             'convert-hands',
+          ],
+        },
+        {
+          ...at(406),
+          value: [
+            'skill-hunter',
+            'indoor-fish',
+            'fun-fun-cloth',
+            'lovely-ghostwriter',
+            'black-voice',
+            'the-sun-and-moon',
+            'double-face',
+            'gallery-fake',
+            'order-stamp',
+            'convert-hands',
+            'love-dial-6700',
           ],
         },
       ],

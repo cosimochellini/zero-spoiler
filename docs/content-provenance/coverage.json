@@ -131,8 +131,6 @@
   },
   "game-of-thrones": {
     "chronicle": {
-      "robert-strong": "#1944",
-      "unella": "#1944",
       "lady-crane": "#1944",
       "wun-weg-wun-dar-wun": "#1944",
       "leathers": "#1944",
@@ -179,9 +177,6 @@
       "trystane-martell": "#1962"
     },
     "leadsNamed": {
-      "season-6:cersei-lannister": "#1944",
-      "season-6:tommen-baratheon": "#1944",
-      "season-6:unella": "#1944",
       "season-6:jon-snow": "#1944",
       "season-6:melisandre": "#1944",
       "season-6:alys-karstark": "#1944",
@@ -194,20 +189,14 @@
       "season-6:barbrey-dustin": "#1944",
       "season-6:bran-stark": "#1944",
       "season-6:night-king": "#1944",
-      "season-6:jaime-lannister": "#1944",
       "season-6:brynden-tully": "#1944",
       "season-6:asha-greyjoy": "#1944",
       "season-6:euron-greyjoy": "#1944",
       "season-6:daenerys-targaryen": "#1944",
-      "season-6:tyrion-lannister": "#1944",
       "season-6:moro": "#1944",
       "season-6:quentyn-martell": "#1944",
-      "season-6:griff": "#1944",
-      "season-6:young-griff": "#1944",
-      "season-6:ellaria-sand": "#1944",
       "season-6:doran-martell": "#1944",
-      "season-6:samwell-tarly": "#1944",
-      "season-6:olenna-tyrell": "#1944"
+      "season-6:samwell-tarly": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",

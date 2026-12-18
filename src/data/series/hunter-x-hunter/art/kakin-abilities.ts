@@ -10,17 +10,26 @@ import {
   FUGETSU_HARP,
   HALKENBURG_BOW,
   KACHO_HEADPHONES,
+  LAPLACE_DEVIL,
 } from './kakin-phase-1'
-import { BESIDE_THE_BEAST } from './kakin-phase-2'
+import { BESIDE_THE_BEAST, COMBO_MASTER, MOONLIGHT_ACT } from './kakin-phase-2'
 import { STINGER_BALL } from './kakin-phase-3'
 import {
+  KAKIN_PHASE_4_DRAWINGS,
+  LSDF_PUPPET,
+  SWEET_HOME,
+} from './kakin-phase-4'
+import {
+  BILL_GLASS,
   CONTAGION,
+  HINRIGH_BIOHAZARD,
   MORENA_CROWN,
   MUSSE_OWL,
   SHIKAKU_HAND,
   SHIKAKU_TILT,
 } from './kakin-phase-5'
 import { BANDITS_SECRET, CHAIN_LINKS, CHAIN_RING } from './yorknew-abilities'
+import { YORKNEW_CITY_DRAWINGS } from './yorknew-city'
 
 /**
  * Mizaistom's warning card held up at a slant, its edge seen below and a
@@ -418,4 +427,97 @@ export const KAKIN_ABILITY_DRAWINGS = {
       role: 'ambient',
     },
   ],
+  // The two positions of the prince’s jar, chapter 385.
+  'laplace-devil': LAPLACE_DEVIL,
+  // Bill’s sprouting seed, chapter 388.
+  'erigeron': BILL_GLASS,
+  // The blood bags above a trail of drops, chapter 390.
+  'bloody-mary': [
+    ...moved(
+      softened(KAKIN_PHASE_4_DRAWINGS['zakuro-custard']),
+      'translate(0 6) scale(0.7)',
+    ),
+    {
+      d: 'M78 158 Q60 178 80 182 Q98 180 78 158 Z M108 132 Q92 152 108 154 Q124 152 108 132 Z M134 100 Q122 116 134 118 Q146 116 134 100 Z',
+      role: 'accent',
+    },
+    { d: 'M74 172 l2 -4 M105 145 l2 -4', role: 'soft' },
+    { d: 'M86 142 l8 -10 M112 120 l8 -12 M136 88 l4 -10', role: 'ambient' },
+  ],
+  // Lynch’s fist and the voice her punch draws out, chapter 390.
+  'body-and-soul': [
+    {
+      d: 'M12 128 L48 108 L64 80 Q68 72 76 74 L110 84 Q118 88 114 98 L108 108 Q106 114 100 114 L94 124 Q92 128 84 128 Q80 140 58 140 L24 158',
+      role: 'accent',
+    },
+    {
+      d: 'M48 108 Q60 116 58 140 M100 114 L84 110 M96 102 L104 84 M84 98 L92 80 M72 94 L80 76',
+      role: 'soft',
+    },
+    { d: 'M62 112 L76 96 L96 102 Q102 104 96 110 L84 110 L78 120' },
+    { d: 'M32 146 l10 -10 M44 142 l8 -8 M66 134 l6 -6', role: 'ambient' },
+    {
+      d: 'M108 62 Q118 48 110 34 M122 70 Q140 48 126 26 M136 78 Q156 54 144 32',
+      role: 'ambient',
+    },
+    shadow(74, 174, 50),
+  ],
+  // The handgun becoming a snake, chapter 390.
+  'biohazard': HINRIGH_BIOHAZARD,
+  // The hammer at the end of Padaille’s sleeve, chapter 391.
+  'fistful-of-weapons': KAKIN_PHASE_4_DRAWINGS.padaille,
+  // Misha’s jacket above Padaille’s hammer hand, chapter 392.
+  'la-vie-en-rose': [
+    ...moved(
+      KAKIN_PHASE_4_DRAWINGS['misha-hao'],
+      'translate(28 0) scale(0.65)',
+    ),
+    ...moved(
+      softened(KAKIN_PHASE_4_DRAWINGS.padaille),
+      'translate(16 72) scale(0.68)',
+    ),
+  ],
+  // A blade transferred to the can, chapter 399.
+  'sweet-home': accented(moved(SWEET_HOME, 'translate(-38 12) scale(1.3)')),
+  // Two of the guards closing in on the intruders, chapter 399.
+  'lsdf': [
+    ...accented(moved(LSDF_PUPPET, 'translate(-10 16) scale(1.3)')),
+    ...moved(LSDF_PUPPET, 'matrix(-1.3 0 0 1.3 170 16)'),
+    shadow(80, 182, 62),
+  ],
+  // Longhi’s contract and pen, chapter 401.
+  'moonlight-act': accented(moved(MOONLIGHT_ACT, 'translate(0 36)')),
+  // Hisoka’s card over Bonolenov’s bandages, chapter 405.
+  'metamorphosen': [
+    ...moved(
+      softened(YORKNEW_CITY_DRAWINGS.bonolenov),
+      'translate(4 76) scale(0.62)',
+    ),
+    { d: 'M66 22 L138 46 L108 134 L36 110 Z' },
+    {
+      d: 'M70 30 L130 50 L104 126 L44 106 Z M138 46 L142 50 L112 138 L36 114 L36 110',
+      role: 'soft',
+    },
+    {
+      d: 'M92 54 C84 68 64 66 66 82 Q68 92 82 86 L74 98 L88 102 L86 88 Q98 104 106 88 C110 78 94 68 92 54 Z',
+      role: 'accent',
+    },
+  ],
+  // Chrollo’s open book and the phone it produces, chapter 406.
+  'love-dial-6700': [
+    ...moved(softened(BANDITS_SECRET), 'translate(0 2) scale(0.62)'),
+    {
+      d: 'M92 62 L134 54 Q140 54 140 60 L152 148 Q152 154 146 156 L104 164 Q98 164 98 158 L86 70 Q86 64 92 62 Z',
+      role: 'accent',
+    },
+    { d: 'M94 76 L134 68 L140 108 L100 116 Z M106 68 L122 65' },
+    {
+      d: 'M106 126 l6 -1 M118 124 l6 -1 M130 122 l6 -1 M108 136 l6 -1 M120 134 l6 -1 M132 132 l6 -1 M110 146 l6 -1 M122 144 l6 -1 M134 142 l6 -1',
+      role: 'soft',
+    },
+    { d: 'M108 96 l12 -16 M116 100 l8 -10', role: 'ambient' },
+    shadow(92, 178, 54),
+  ],
+  // The tree on the laptop lid, chapter 415.
+  'combo-master': moved(COMBO_MASTER, 'translate(-16 24) scale(1.2)'),
 } satisfies Drawings
