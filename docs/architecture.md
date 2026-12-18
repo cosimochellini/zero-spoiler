@@ -669,6 +669,12 @@ Sisters, Raventree Hall and Pennytree in the Riverlands, the Isle of Cedars and
 Griffin's Roost. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-places.md`.
 
+The search for the places both media only name (#2110, under the owner's ruling
+in #2074) files none: season 6 names on screen only the Jade Sea and Castle
+Cerwyn among places no stage has filed, regions and places inside a filed place
+aside, and no chapter of _A Dance with Dragons_ names either in a Place row or a
+synopsis. The same inventory lists each candidate with its reason.
+
 Its King's Landing group (#1945) files the first characters, Unella in both
 media and the books' Robert Strong. Unella is the show's first season-6 record,
 so the heading opens for show readers at episode 51; the drawings wait for

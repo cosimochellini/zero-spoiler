@@ -16372,6 +16372,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721740",
       "contentSha256": "2b1c787acf2e800e3fe0defba053be0da62219e76497d2afa6d3f38d538ef16b"
     },
+    "got-en-Andalos-740285.json": {
+      "locale": "en",
+      "title": "Andalos",
+      "revision": 740285,
+      "revisionDate": "2026-06-27T13:00:16Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Andalos",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740285",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740285",
+      "contentSha256": "c5588002844ad16a31a01d6f0a30c703745e404301d02704df352ac51e7303db"
+    },
     "got-en-Anguy-735803.json": {
       "locale": "en",
       "title": "Anguy",
@@ -16982,6 +16992,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=715743",
       "contentSha256": "3689070d3fc8df3cef92be97866598c84c1afd7b9e9e8a4b94091a63fd64c8d2"
     },
+    "got-en-Castle_Cerwyn-674871.json": {
+      "locale": "en",
+      "title": "Castle Cerwyn",
+      "revision": 674871,
+      "revisionDate": "2024-03-30T01:03:08Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Castle_Cerwyn",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=674871",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=674871",
+      "contentSha256": "44c79a83d3487b39b7961d7073913b39ffa75b6d25139d1c133198a00479f53c"
+    },
     "got-en-Castle_Stokeworth-719845.json": {
       "locale": "en",
       "title": "Castle Stokeworth",
@@ -17242,6 +17262,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736903",
       "contentSha256": "18854ae47a746feffe21b17cdc684ab4a829f881ad27b7dfdaf2cfb556ccdc83"
     },
+    "got-en-Deep_Lake-674867.json": {
+      "locale": "en",
+      "title": "Deep Lake",
+      "revision": 674867,
+      "revisionDate": "2024-03-30T01:01:19Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Deep_Lake",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=674867",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=674867",
+      "contentSha256": "69b9615508ff39f85baed9261f7fa6c02d4e87fa7ed72e912600224701384c86"
+    },
     "got-en-Deepwood_Motte-722975.json": {
       "locale": "en",
       "title": "Deepwood Motte",
@@ -17281,6 +17311,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742950",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742950",
       "contentSha256": "c7c8be2aa2e9974ec169930b5c1a6000e22153286bf3afef2294431824347268"
+    },
+    "got-en-Disputed_Lands-720704.json": {
+      "locale": "en",
+      "title": "Disputed Lands",
+      "revision": 720704,
+      "revisionDate": "2026-01-07T12:02:56Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Disputed_Lands",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720704",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720704",
+      "contentSha256": "0fcb888dbd8195dbce771c3e09d74e55143f7e07de6095fc7273e6f5a38bfa99"
     },
     "got-en-Donnel_Waynwood-728534.json": {
       "locale": "en",
@@ -17461,6 +17501,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=703794",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=703794",
       "contentSha256": "0b2d866af97b4ccdd302e3f892c3bf40c13f7ad3ee2ef28502aa7c99cc59a261"
+    },
+    "got-en-Fair_Isle-720380.json": {
+      "locale": "en",
+      "title": "Fair Isle",
+      "revision": 720380,
+      "revisionDate": "2026-01-06T12:28:25Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Fair_Isle",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720380",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720380",
+      "contentSha256": "f5f39e7e9e005fb2df0bdb0885ae90a6c6a3ccabaa831ad3af78b904c0d7e9ba"
     },
     "got-en-Faircastle-689353.json": {
       "locale": "en",
@@ -17842,6 +17892,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=674902",
       "contentSha256": "3930603c72d7099425e51f075619c1ddacb31fbae56457a755e4a44774a42817"
     },
+    "got-en-Gulf_of_Grief-680007.json": {
+      "locale": "en",
+      "title": "Gulf of Grief",
+      "revision": 680007,
+      "revisionDate": "2024-05-20T14:36:43Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Gulf_of_Grief",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=680007",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=680007",
+      "contentSha256": "aec8aaa980b08ca5ec878cd235ce78861fda7074f93a70573843c03fb5399ae7"
+    },
     "got-en-Halder-728162.json": {
       "locale": "en",
       "title": "Halder",
@@ -17992,6 +18052,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=699428",
       "contentSha256": "97051df9a13404f277fa129108b863800e8a4449d0b736dedc5426dfb9ad64f9"
     },
+    "got-en-High_Hermitage-660013.json": {
+      "locale": "en",
+      "title": "High Hermitage",
+      "revision": 660013,
+      "revisionDate": "2024-01-12T00:44:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/High_Hermitage",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=660013",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=660013",
+      "contentSha256": "1f001a94970adba47495e77f05436e639d474817b8dda4d11fefe0778c607c85"
+    },
     "got-en-High_Septon-746332.json": {
       "locale": "en",
       "title": "High Septon",
@@ -18081,6 +18151,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717704",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717704",
       "contentSha256": "f46f7dc2c06db6f9e9d2e3167a0a9502ae15ff483adb3964987ec947434009a4"
+    },
+    "got-en-Hornwood-674856.json": {
+      "locale": "en",
+      "title": "Hornwood",
+      "revision": 674856,
+      "revisionDate": "2024-03-30T00:55:04Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Hornwood",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=674856",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=674856",
+      "contentSha256": "1be74fb25eccd63a8639a97341685790648c0cbd8f8e35cb335d851c83889de3"
     },
     "got-en-Hoster_Tully-737689.json": {
       "locale": "en",
@@ -18311,6 +18391,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728191",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728191",
       "contentSha256": "f7382c25c8d0f074258d06f1808ce60842137aa31609f981daec7813a067c8e6"
+    },
+    "got-en-Jade_Sea-658767.json": {
+      "locale": "en",
+      "title": "Jade Sea",
+      "revision": 658767,
+      "revisionDate": "2024-01-07T12:32:03Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Jade_Sea",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=658767",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=658767",
+      "contentSha256": "cba9a4306c7dd5aab218538cd2888f31e12ed5518fc79d1c70ae83bfd0b295c2"
     },
     "got-en-Jaime_Lannister-736465.json": {
       "locale": "en",
@@ -18782,6 +18872,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729365",
       "contentSha256": "d50b17d84d4c9a256e689dd425e39ac50db8bc0e9eda6237c04afe4ef5b032d2"
     },
+    "got-en-Long_Barrow-671284.json": {
+      "locale": "en",
+      "title": "Long Barrow",
+      "revision": 671284,
+      "revisionDate": "2024-03-18T07:58:12Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Long_Barrow",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=671284",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=671284",
+      "contentSha256": "70a41f90bfd71e0e5265f2937f08172fee38f7731781584325413fb52dec459f"
+    },
     "got-en-Long_Bridge-723088.json": {
       "locale": "en",
       "title": "Long Bridge",
@@ -18791,6 +18891,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723088",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723088",
       "contentSha256": "a0fff3e1e60bc1175d9ea6faccb78c3a41722bbb7f825ac1a74377205fe17da1"
+    },
+    "got-en-Long_Lake-658273.json": {
+      "locale": "en",
+      "title": "Long Lake",
+      "revision": 658273,
+      "revisionDate": "2024-01-05T10:25:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Long_Lake",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=658273",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=658273",
+      "contentSha256": "6a24aad860be1158dffd1514a3515bda4898bd7447f9ec605fd8b94908dd1f0e"
     },
     "got-en-Loras_Tyrell-735762.json": {
       "locale": "en",
@@ -19452,6 +19562,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=739917",
       "contentSha256": "2632372f58e2ff5ebb391f8b8df5d66f8ad24f1b65d3e5f9cd2d3b6f31e57189"
     },
+    "got-en-New_Ghis-680371.json": {
+      "locale": "en",
+      "title": "New Ghis",
+      "revision": 680371,
+      "revisionDate": "2024-05-22T22:28:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/New_Ghis",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=680371",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=680371",
+      "contentSha256": "df28e42768f73312296d9055c8e8c524ebcbcdbd2cd1fdd930afc6b826b05a3b"
+    },
     "got-en-Night_King-728334.json": {
       "locale": "en",
       "title": "Night King",
@@ -19491,6 +19611,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728327",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728327",
       "contentSha256": "8effa480124b85761da7d9fe3132804083a4ed316f379ed90d2fc376a78320fd"
+    },
+    "got-en-Ny_Sar-720621.json": {
+      "locale": "en",
+      "title": "Ny Sar",
+      "revision": 720621,
+      "revisionDate": "2026-01-07T00:04:14Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Ny_Sar",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720621",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720621",
+      "contentSha256": "643dcffeb9dab0aedd3572c4dfeeb416b976b8e626d554bfa3340136e6795923"
     },
     "got-en-Nymeria_Sand-735730.json": {
       "locale": "en",
@@ -19591,6 +19721,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720278",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720278",
       "contentSha256": "54b650436b48e94082a8408a150c82a8adf38278f1dd56edd8cb2309880b36d6"
+    },
+    "got-en-Oldcastle-674854.json": {
+      "locale": "en",
+      "title": "Oldcastle",
+      "revision": 674854,
+      "revisionDate": "2024-03-30T00:52:43Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Oldcastle",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=674854",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=674854",
+      "contentSha256": "e6a60be397e740460a3b3d246b2e3227b3f27f6ef70d50db5a3c7d797364ca01"
     },
     "got-en-Oldstones-708373.json": {
       "locale": "en",
@@ -19942,6 +20082,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749437",
       "contentSha256": "59063795de13b58698be8b7f47228742fe19378629d278a647d0e69a978c5893"
     },
+    "got-en-Ramsgate-674873.json": {
+      "locale": "en",
+      "title": "Ramsgate",
+      "revision": 674873,
+      "revisionDate": "2024-03-30T01:03:48Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Ramsgate",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=674873",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=674873",
+      "contentSha256": "723408e261faee3cac75a450183319cb2821eafaaca0c4e90563748bf75de724"
+    },
     "got-en-Randyll_Tarly-731311.json": {
       "locale": "en",
       "title": "Randyll Tarly",
@@ -20111,6 +20261,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=736322",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736322",
       "contentSha256": "de54b7b7c46ecc6f2379464558b9e6d725d328a3c8a588269a569c60480c6fe1"
+    },
+    "got-en-Rills-667408.json": {
+      "locale": "en",
+      "title": "Rills",
+      "revision": 667408,
+      "revisionDate": "2024-02-22T23:58:16Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Rills",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=667408",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=667408",
+      "contentSha256": "23ac9b3994c559057a8ee476b226f9c1d7455e216f7f883717703de451165d25"
     },
     "got-en-Riverrun-717711.json": {
       "locale": "en",
@@ -20532,6 +20692,26 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=706800",
       "contentSha256": "d0d884d2dc567bbb3f431048507795084af23d7526d415bdc1b2a027c921f4db"
     },
+    "got-en-Skagos-720338.json": {
+      "locale": "en",
+      "title": "Skagos",
+      "revision": 720338,
+      "revisionDate": "2026-01-06T11:40:02Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Skagos",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720338",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720338",
+      "contentSha256": "92b0e764442cdf6cafd899a132934098ee8f4250ec82f4c59992ec2d9d7326dc"
+    },
+    "got-en-Skahazadhan-720836.json": {
+      "locale": "en",
+      "title": "Skahazadhan",
+      "revision": 720836,
+      "revisionDate": "2026-01-07T13:43:49Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Skahazadhan",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720836",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720836",
+      "contentSha256": "9d79db966a9d58ed3c9007a865eeaf7a9c1af281ac81057440ff57ffbaa782c2"
+    },
     "got-en-Skirling_Pass-658806.json": {
       "locale": "en",
       "title": "Skirling Pass",
@@ -20732,6 +20912,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723222",
       "contentSha256": "037843d43f96f8dce24f6cf5a513ce30f541c64fd0706f1143aa58c3c71b3eec"
     },
+    "got-en-Stormlands-744819.json": {
+      "locale": "en",
+      "title": "Stormlands",
+      "revision": 744819,
+      "revisionDate": "2026-07-25T16:11:05Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Stormlands",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=744819",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=744819",
+      "contentSha256": "d39bb29fd817861be4708576ed438db5862f18cbacedf9015b43878ac490dce8"
+    },
     "got-en-Styr-728466.json": {
       "locale": "en",
       "title": "Styr",
@@ -20781,6 +20971,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=658770",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=658770",
       "contentSha256": "dbeb70ab88434196ceb59c509fe49703e27ccfc9e8f77e0ff0983f92d2a5877c"
+    },
+    "got-en-Summerhall-748210.json": {
+      "locale": "en",
+      "title": "Summerhall",
+      "revision": 748210,
+      "revisionDate": "2026-08-18T06:07:11Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Summerhall",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748210",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748210",
+      "contentSha256": "ea3bdfe80f82366af910da6f2a1ff6e65b9f8e3e0a73cf60b9ee679b58df2c50"
     },
     "got-en-Sunspear-720211.json": {
       "locale": "en",
@@ -21362,6 +21562,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740156",
       "contentSha256": "77e324209b70ffc11b7aafa24694892ce2440d572188d1d75cf213d9747e37be"
     },
+    "got-en-Thenn-671583.json": {
+      "locale": "en",
+      "title": "Thenn",
+      "revision": 671583,
+      "revisionDate": "2024-03-18T11:32:08Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Thenn",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=671583",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=671583",
+      "contentSha256": "8a8c16578cfa07c161a9c20f8a2a91711db597eb61e0e21f98840daa5cc3a391"
+    },
     "got-en-Theon_Greyjoy-744837.json": {
       "locale": "en",
       "title": "Theon Greyjoy",
@@ -21411,6 +21621,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748437",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748437",
       "contentSha256": "cd5ea9e026dff41304bce5490ae2063087cf507b7d8eea06c35a23a74128a00a"
+    },
+    "got-en-Three_Sisters-720324.json": {
+      "locale": "en",
+      "title": "Three Sisters",
+      "revision": 720324,
+      "revisionDate": "2026-01-06T01:13:23Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Three_Sisters",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720324",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720324",
+      "contentSha256": "c0c17944d6efa04dbe133a56c306a377f2d3a2bee351c816c5ba89a5001db47a"
     },
     "got-en-Tickler-728490.json": {
       "locale": "en",
@@ -21952,6 +22172,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=719848",
       "contentSha256": "7f1960d4b8d191d7c10638b0a9dbafbeee775586efb9b15c8050ed2705a56498"
     },
+    "got-en-White_Knife-658306.json": {
+      "locale": "en",
+      "title": "White Knife",
+      "revision": 658306,
+      "revisionDate": "2024-01-05T11:03:53Z",
+      "url": "https://gameofthrones.fandom.com/wiki/White_Knife",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=658306",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=658306",
+      "contentSha256": "d8a2a2bf3540656e4fd3e6d16274252cf42d3240f5ca111b715dcbfb0359df60"
+    },
     "got-en-White_Rat-728538.json": {
       "locale": "en",
       "title": "White Rat",
@@ -21961,6 +22191,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728538",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728538",
       "contentSha256": "1bcad07d045a911c0023084c97003bc2befe75bf93f3e945163bc241471052ac"
+    },
+    "got-en-Widow's_Watch-683253.json": {
+      "locale": "en",
+      "title": "Widow's Watch",
+      "revision": 683253,
+      "revisionDate": "2024-06-02T00:40:12Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Widow's_Watch",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=683253",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=683253",
+      "contentSha256": "e854a5e1846280505fed7ee0dbcd3ce15cc9eee6fc848509fab845109b007e2f"
     },
     "got-en-Willem_Lannister-728229.json": {
       "locale": "en",
@@ -22041,6 +22281,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728645",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728645",
       "contentSha256": "55f4f161900856ad6259a35bc0a6a99b6e929a1c9946603588cb9bc1d4d5d003"
+    },
+    "got-en-Worm_River-720842.json": {
+      "locale": "en",
+      "title": "Worm River",
+      "revision": 720842,
+      "revisionDate": "2026-01-07T13:46:55Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Worm_River",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720842",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720842",
+      "contentSha256": "7194e24843a0801791f753fa604d2a3e105c23eac3f2852d4cdd460175a8049e"
     },
     "got-en-Wun_Weg_Wun_Dar_Wun-728547.json": {
       "locale": "en",
@@ -35121,6 +35371,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26530",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26530",
       "contentSha256": "ec4348f337b56719078ee6f433f8de7a879a2a4e3ac8559b68e317e7322c4a22"
+    },
+    "iaf-en-Jade_Sea-10792.json": {
+      "locale": "en",
+      "title": "Jade Sea",
+      "revision": 10792,
+      "revisionDate": "2014-03-10T13:04:26Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jade_Sea",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=10792",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=10792",
+      "contentSha256": "bb079e8daaec295313a57efb4fcdfee296cc6482be0fb36b486706d851900c16"
     },
     "iaf-en-Jaime_I_-_A_Feast_for_Crows-16922.json": {
       "locale": "en",
