@@ -25,7 +25,7 @@ scope:
   "Mentions" row is not a naming signal; a book naming needs the chapter's Place
   row or its synopsis. Each gate below takes the chapter whose scene is set
   there, and lists any lower point as an owner check.
-- **One medium.** A place only one medium names in the stage is a `source`
+- **One medium.** A place only one medium visits in the stage is a `source`
   record; its other number, the season-6 episode that adapts its chapter or the
   stage's episode at the same point, only orders it.
 - **Earlier places.** Visits, sacks and drawing stages on places filed in stages
@@ -106,16 +106,19 @@ side gives was crossed with the other, and each book-side name was checked on
 its Game of Thrones Wiki page for a season 6 citation (`GOT601` to `GOT610`).
 
 **Result.** No place passes: season 6 names on screen only two places no stage
-has filed, and _A Dance with Dragons_ names neither in a Place row or a
-synopsis. The places both media name in the stage were all filed in stages 1
-to 6. The issue files no record, so no map point, drawing or test.
+has filed, regions and places inside a filed place aside, and _A Dance with
+Dragons_ names neither in a Place row or a synopsis. The places both media name
+in the stage were all filed in stages 1 to 6. The issue files no record, so no
+map point, drawing or test.
 
 ### Out, with the reason
 
 - **Named on screen, the books' Mentions only**: the Jade Sea. The show names it
   in "Home" (52), Balon to Euron of "a storm on the Jade Sea" (the place page's
   `GOT602`, the episode's quotes). Tyrion II (277) and The Merchant's Man (278)
-  list it only under Mentions (owner check: their text may name it).
+  list it only under Mentions (owner check: their text may name it). Stages 3
+  and 4 filed some places on a Mentions row, with an owner check (Meereen,
+  Naath, Barrowton); by that precedent it would open at 52 / 277.
 - **Named on screen only**: Castle Cerwyn, Sansa to Jon in "The Broken Man"
   (57), "If we went down to Castle Cerwyn" (the place page's `GOT607`). No
   chapter page of the stage lists the castle; Jon IV (289) has only House
@@ -133,7 +136,9 @@ to 6. The issue files no record, so no map point, drawing or test.
   stage visits it: The Wayward Bride (298) is set there and Jon VII (307)
   reports it retaken, and the show visits it in "The Broken Man" (57). Its visit
   is not filed, and #1941 hands earlier places' visits to #1939 (owner check,
-  also raised in #2187).
+  also raised in #2187). The Rhoyne, filed named-only in stage 5, is likewise
+  visited in Tyrion IV (286, its Place row) with no visit filed; #1989 did not
+  take it (owner check).
 - **Roads**: the Valyrian road (277), the demon road (278), the kingsroad.
 - **Inside filed places**: on the show's side, the Long Bridge and the Red
   Temple (Volantis), the Temple of the Dosh Khaleen and the Godsway (Vaes
@@ -156,9 +161,8 @@ to 6. The issue files no record, so no map point, drawing or test.
   (279), the Little Rhoyne (280), Ny Sar (286, only passed), New Ghis (299),
   Oldcastle, Ramsgate, the Sheepshead Hills, Skagos, the White Knife and Widow's
   Watch (301), Long Lake (303), Deep Lake, Fair Isle, the Long Barrow and Sable
-  Hall (307), High Hermitage (310), the Gulf of Grief (312), the Rills (313),
-  the valley of the Thenns (321), the Worm River (327), Summerhall (339) and the
-  Skahazadhan (343).
+  Hall (307), High Hermitage (310), the Rills (313), the valley of the Thenns
+  (321), the Worm River (327), Summerhall (339) and the Skahazadhan (343).
 - **Regions and lands**: Slaver's Bay, Dorne, the North, the Riverlands, the
   Vale, the Westerlands, the Reach, the Stormlands, the Crownlands, the Iron
   Islands, the Gift, beyond the Wall, Essos and Westeros; Cape Wrath, the Three

@@ -671,9 +671,9 @@ Griffin's Roost. Its inventory is
 
 The search for the places both media only name (#2110, under the owner's ruling
 in #2074) files none: season 6 names on screen only the Jade Sea and Castle
-Cerwyn among places no stage has filed, and no chapter of _A Dance with Dragons_
-names either in a Place row or a synopsis. The same inventory lists each
-candidate with its reason.
+Cerwyn among places no stage has filed, regions and places inside a filed place
+aside, and no chapter of _A Dance with Dragons_ names either in a Place row or a
+synopsis. The same inventory lists each candidate with its reason.
 
 Its King's Landing group (#1945) files the first characters, Unella in both
 media and the books' Robert Strong. Unella is the show's first season-6 record,
