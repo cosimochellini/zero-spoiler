@@ -691,10 +691,10 @@ banishment and Olly's hanging. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
 Its Braavos group (#1953) files Lady Crane, the show's alone (55, ordered at
-344); her drawing waits for #1954. It steps Arya's role in both media: her sight
-given back (53 / 317), the books' acolyte (336), and in the show the actress she
-is sent to kill, her break with the temple, her return to her name and her
-revenge at the Twins. Its inventory is
+344); #1954 draws her, with her death (58) as a stage. It steps Arya's role in
+both media: her sight given back (53 / 317), the books' acolyte (336), and in
+the show the actress she is sent to kill, her break with the temple, her return
+to her name and her revenge at the Twins. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-braavos.md`.
 
 Its Winterfell and North group (#1949) files three records of each medium's
@@ -733,13 +733,14 @@ Its group on Tyrion's road (#1957) files ten records, all the books' alone:
 Griff, Haldon and Duck (280), Lemore (294), Young Griff (296), the widow of the
 waterfront (299), Moqorro (305), Yezzan zo Qaggaz (319), Ben Plumm (329) and
 Harry Strickland (333); #1958 draws them in `art/road.ts`, with Griff's true
-name (290) and Yezzan's death (332) as stages. A person the books first show
-under another name keeps that name and id; who it is comes as a dated step. It
-steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
-inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
-The waiting pins of the earlier seasons (#1989) add, in the books, Tyrion's
-capture in Selhorys (294) and two visits to Volantis (278 and 299); the show's
-own visit (43) is now ordered at 294.
+name (290), Yezzan's death (332) and Moqorro's new robe (335) as stages. A
+person the books first show under another name keeps that name and id; who it is
+comes as a dated step. It steps Tyrion and Jorah into the Second Sons in the
+books (329 and 338). Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`. The waiting
+pins of the earlier seasons (#1989) add, in the books, Tyrion's capture in
+Selhorys (294) and two visits to Volantis (278 and 299); the show's own visit
+(43) is now ordered at 294.
 
 Its Riverlands and Iron Islands group (#1959) files no new record: no quoted
 line read names the show's septon Ray or the books' Hoster Blackwood. It steps
@@ -1188,9 +1189,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 292 redrawings of 208 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 291 redrawings of 207 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1643                                                                                    |
+| Dated timelines        | 1642                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |

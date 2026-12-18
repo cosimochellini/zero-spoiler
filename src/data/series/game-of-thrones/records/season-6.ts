@@ -1386,7 +1386,7 @@ export const season6: ThronesSaga = {
         it: 'Un’attrice di una compagnia teatrale di Braavos.',
         en: 'An actress in a company of players in Braavos.',
       },
-      visual: { art: 'lady-crane', tint: 'vermilion' },
+      visual: { art: 'lady-crane', tint: 'magenta' },
     },
     // #1955: Meereen and the Dothraki.
     // Show: "The Red Woman" (episode 51), where he tells Daenerys she is

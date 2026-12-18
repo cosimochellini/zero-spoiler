@@ -7,7 +7,7 @@ import {
 import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
-import { BRAAVOS_DRAWINGS } from './braavos'
+import { BRAAVOS_DRAWINGS, braavosRedrawn } from './braavos'
 import { BROTHERHOOD_DRAWINGS, brotherhoodRedrawn } from './brotherhood'
 import { COURT_DRAWINGS, courtRedrawn } from './court'
 import { DORNE_DRAWINGS, dorneRedrawn } from './dorne'
@@ -163,7 +163,7 @@ const GOBLET: Stroke[] = [
 
 /**
  * What a sixth-stage person shows until its drawing child draws it (#1942,
- * #1954 for Braavos):
+ * one drawing child for each cast group):
  * a bust with a blank head and no face, the collar in the record's tint. It
  * stands for nobody, so it tells a reader nothing.
  */
@@ -223,11 +223,11 @@ const PERSON: Stroke[] = [
  * `court.ts` (#1946). Its Wall cast (#1947) is drawn by #1948: Leathers,
  * Alys Karstark and Patrek of King's Mountain in `wall.ts`, and Wun Weg Wun
  * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its Winterfell
- * and North cast (#1949) is drawn in `north.ts` by #1950. Its cast on
- * Tyrion's road and the Golden Company (#1957) is drawn in `road.ts`
- * (#1958). Its Braavos (#1953), beyond the Wall (#1951), Meereen (#1955)
- * and Dorne and Reach (#1961) casts show `PERSON` until their drawing
- * children (#1954, #1952, #1956, #1962) draw them.
+ * and North cast (#1949) is drawn in `north.ts` by #1950, its Braavos
+ * cast (#1953), Lady Crane, in `braavos.ts` by #1954, and its cast on
+ * Tyrion's road and the Golden Company (#1957) in `road.ts` by #1958. A
+ * sixth-stage cast whose drawing child has not landed shows `PERSON` until
+ * it does.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -254,8 +254,6 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
-  // #1953: the sixth stage's Braavos cast, until #1954 draws it.
-  'lady-crane': PERSON,
   // #1951: the sixth stage's cast beyond the Wall, until #1952 draws it.
   'night-king': PERSON,
   // #1955: the sixth stage's Meereen and Dothraki cast, until #1956 draws it.
@@ -300,6 +298,7 @@ export const REDRAWINGS: Redrawings = {
   ...dorneRedrawn,
   ...oldtownRedrawn,
   ...roadRedrawn,
+  ...braavosRedrawn,
   'eddard-stark': [
     {
       episode: 9,
