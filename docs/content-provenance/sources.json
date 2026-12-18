@@ -18202,6 +18202,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735786",
       "contentSha256": "07b37eee18392e37102510e929dc9a70d60ac959fdd2b76549088db1bb1ae0ac"
     },
+    "got-en-House_Karstark-735783.json": {
+      "locale": "en",
+      "title": "House Karstark",
+      "revision": 735783,
+      "revisionDate": "2026-05-14T14:30:55Z",
+      "url": "https://gameofthrones.fandom.com/wiki/House_Karstark",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735783",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735783",
+      "contentSha256": "fe7686a1e6a32a097c6dd9cd5929bf85f8673d8501be0ab6dd539d61ee4e0435"
+    },
     "got-en-House_Mallister-749094.json": {
       "locale": "en",
       "title": "House Mallister",
@@ -35151,6 +35161,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26247",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26247",
       "contentSha256": "ecd68f511e838ddb6051507c656df48bb51777858e773b71dea3769728fc8beb"
+    },
+    "iaf-en-House_Bolton-27418.json": {
+      "locale": "en",
+      "title": "House Bolton",
+      "revision": 27418,
+      "revisionDate": "2025-05-13T23:47:29Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Bolton",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27418",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27418",
+      "contentSha256": "0dcf6a6aa6fd0f77a8e441cfa0a3c6b6e3973c77e706ed3e34cf973119131821"
     },
     "iaf-en-House_Byrch-22151.json": {
       "locale": "en",

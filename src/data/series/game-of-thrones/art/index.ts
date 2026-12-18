@@ -162,7 +162,7 @@ const GOBLET: Stroke[] = [
 
 /**
  * What a sixth-stage person shows until its drawing child draws it (#1942,
- * #1950 for Winterfell and the North, #1954 for Braavos):
+ * #1954 for Braavos):
  * a bust with a blank head and no face, the collar in the record's tint. It
  * stands for nobody, so it tells a reader nothing.
  */
@@ -221,11 +221,12 @@ const PERSON: Stroke[] = [
  * `ironborn.ts`. The sixth stage's King's Landing cast (#1945) is drawn in
  * `court.ts` (#1946). Its Wall cast (#1947) is drawn by #1948: Leathers,
  * Alys Karstark and Patrek of King's Mountain in `wall.ts`, and Wun Weg Wun
- * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its Meereen and
- * Dothraki cast (#1955) is drawn in `essos.ts` (#1956). Its Braavos
- * (#1953), Winterfell and North (#1949), beyond the Wall (#1951), Tyrion's
- * road (#1957) and Dorne and Reach (#1961) casts show `PERSON` until their
- * drawing children (#1954, #1950, #1952, #1958, #1962) draw them.
+ * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its Winterfell
+ * and North cast (#1949) is drawn in `north.ts` by #1950, and its Meereen
+ * and Dothraki cast (#1955) in `essos.ts` by #1956. Its Braavos (#1953),
+ * beyond the Wall (#1951), Tyrion's road (#1957) and Dorne and Reach
+ * (#1961) casts show `PERSON` until their drawing children (#1954, #1952,
+ * #1958, #1962) draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -253,13 +254,6 @@ export const DRAWINGS = {
   'daenerys-targaryen': DRAGON_EGG,
   // #1953: the sixth stage's Braavos cast, until #1954 draws it.
   'lady-crane': PERSON,
-  // #1949: the sixth stage's Winterfell and North cast, until #1950 draws it.
-  'wolkan': PERSON,
-  'harald-karstark': PERSON,
-  'lyanna-mormont': PERSON,
-  'wylla-manderly': PERSON,
-  'barbrey-dustin': PERSON,
-  'arnolf-karstark': PERSON,
   // #1951: the sixth stage's cast beyond the Wall, until #1952 draws it.
   'night-king': PERSON,
   // #1957: the sixth stage's cast on Tyrion's road, until #1958 draws it.
