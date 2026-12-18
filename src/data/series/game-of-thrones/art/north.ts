@@ -731,11 +731,140 @@ const SILVER_BALANCE: Stroke[] = [
 ]
 
 /**
+ * Wolkan: a raven's letter lying open, its ends curling, its lines of
+ * writing soft and its seal in the accent, inside a loop of a maester's
+ * chain. He is the Boltons' maester at Winterfell, who asks Ramsay what to
+ * do with Myranda's body in "The Red Woman" (episode 51) and whom Ramsay
+ * sets to send ravens to the northern houses in "Home" (episode 52). The
+ * show's alone. The sheet's far edge is hatched.
+ */
+const RAVEN_LETTER: Stroke[] = [
+  {
+    d: `${ellipse(32, 120, 6, 3.5)} ${ellipse(48, 132, 6, 3.5)} ${ellipse(68, 138, 6, 3.5)} ${ellipse(92, 138, 6, 3.5)} ${ellipse(112, 132, 6, 3.5)} ${ellipse(128, 120, 6, 3.5)}`,
+  },
+  {
+    d: 'M36 125 l7 4 M53 135 l9 2 M74 138.5 h12 M98 137 l9 -2 M117 129 l7 -4',
+    role: 'soft',
+  },
+  { d: 'M44 92 L108 80 L116 104 L52 116 Z' },
+  {
+    d: 'M44 92 Q36 98 42 104 Q48 106 48 100 M108 80 Q114 72 120 78 Q122 84 114 86',
+    role: 'soft',
+  },
+  { d: 'M56 96 L100 88 M58 103 L96 96', role: 'soft' },
+  { d: circle(88, 108, 6), role: 'accent' },
+  { d: 'M104 100 l5 -3 M106 94 l5 -3', role: 'ambient' },
+  shadow(80, 146, 56),
+]
+
+/**
+ * The Karstark banner hanging from its crossbar on a staff: the white
+ * sunburst, in the accent, on a field hatched because it is black, as
+ * Rickard's shield has it. Harald's first drawing and his end share it.
+ */
+const KARSTARK_BANNER: Stroke[] = [
+  { d: 'M46 34 H114 V116 L80 132 L46 116 Z' },
+  { d: 'M51 39 H109 V113 L80 126 L51 113 Z', role: 'soft' },
+  {
+    d: `${circle(80, 74, 9)} M80 61 V52 M80 87 V96 M67 74 H58 M93 74 H102 M71 65 L65 59 M89 83 L95 89 M89 65 L95 59 M71 83 L65 89`,
+    role: 'accent',
+  },
+  { d: 'M40 34 H120 M80 34 V20' },
+  { d: circle(80, 16, 4), role: 'soft' },
+  {
+    d: 'M100 46 l6 -3 M100 60 l6 -3 M100 92 l6 -3 M100 106 l6 -3 M56 100 l6 -3',
+    role: 'ambient',
+  },
+  { d: 'M77 131 V152 M83 131 V152' },
+]
+
+/**
+ * Lyanna Mormont: her letter to Stannis lying open, rolled at both ends,
+ * its two short lines of writing in the accent and its seal broken. Stannis
+ * reads it out to Jon in "The House of Black and White" (episode 42), and
+ * the record opens on Bear Island in "The Broken Man" (episode 57). The
+ * show's alone. The far roll is hatched.
+ */
+const SHORT_REPLY: Stroke[] = [
+  { d: 'M40 70 H120 M40 128 H120' },
+  { d: `${ellipse(40, 99, 7, 29)} ${ellipse(120, 99, 7, 29)}` },
+  { d: 'M38 74 Q40 99 38 124 M118 74 Q120 99 118 124', role: 'soft' },
+  { d: 'M54 88 H106 M54 100 H94', role: 'accent' },
+  { d: circle(98, 116, 6), role: 'soft' },
+  { d: 'M124 80 l4 -3 M124 94 l4 -3 M124 108 l4 -3', role: 'ambient' },
+  shadow(80, 142, 54),
+]
+
+/**
+ * Wylla Manderly: a girl seen from behind, her hair in one long braid down
+ * her back, the braid in the accent: it is dyed green, as Davos sees it in
+ * the Merman's Court in Davos III of A Dance with Dragons (chapter 291),
+ * and the record opens in Davos IV (chapter 301). The books' alone. Seen
+ * from behind, the head has no face to draw. The far shoulder is hatched.
+ */
+const GREEN_BRAID: Stroke[] = [
+  { d: circle(80, 50, 19) },
+  { d: 'M70 36 Q76 54 79 68 M90 36 Q84 54 81 68 M80 32 V66', role: 'soft' },
+  {
+    d: 'M80 68 Q90 74 80 80 Q70 86 80 92 Q90 98 80 104 Q70 110 80 116 Q90 122 80 128 M80 68 Q70 74 80 80 Q90 86 80 92 Q70 98 80 104 Q90 110 80 116 Q70 122 80 128 M76 128 H84 M78 132 L74 142 M80 132 V144 M82 132 L86 142',
+    role: 'accent',
+  },
+  { d: 'M70 70 Q44 78 40 110 L38 150 M90 70 Q116 78 120 110 L122 150' },
+  { d: 'M70 70 Q80 76 90 70', role: 'soft' },
+  { d: 'M104 92 l6 -3 M108 108 l6 -3 M110 124 l6 -3', role: 'ambient' },
+  shadow(80, 154, 46),
+]
+
+/**
+ * Barbrey Dustin: her banner flying from its staff, with the two crossed
+ * longaxes of House Dustin and the spiked crown between their points in the
+ * accent. Theon sees it over Barrow Hall in Reek III of A Dance with
+ * Dragons (chapter 304), where the record opens. Her banner quarters these
+ * arms with her father's horse's head, which is left off so the arms read
+ * at tile size. The books' alone. The far fold is hatched.
+ */
+const DUSTIN_BANNER: Stroke[] = [
+  { d: 'M28 22 V152 M33 22 V152' },
+  { d: circle(30.5, 17, 4), role: 'soft' },
+  {
+    d: 'M33 28 Q58 20 86 28 Q112 36 138 28 L134 64 L140 100 Q112 108 86 100 Q58 92 33 100',
+  },
+  { d: 'M60 96 L110 34 M110 96 L60 34' },
+  {
+    d: 'M112 31 L100 46 Q118 62 127 42 Q124 30 112 31 Z M48 31 L60 46 Q42 62 33 42 Q36 30 48 31 Z',
+  },
+  { d: 'M75 48 V36 L80 42 L85 32 L90 42 L95 36 V48 Z', role: 'accent' },
+  { d: 'M110 34 Q108 70 112 104', role: 'soft' },
+  { d: 'M120 44 l6 -3 M120 60 l6 -3 M120 80 l6 -3', role: 'ambient' },
+  shadow(31, 156, 18),
+]
+
+/**
+ * Arnolf Karstark's letter to Stannis, folded and sealed with the Karstark
+ * sunburst in the accent. In Jon I of A Dance with Dragons (chapter 275)
+ * House Karstark alone has declared for Stannis, by answer to his demand;
+ * the record opens at Ramsay's side at the Dreadfort in Reek I (chapter
+ * 284). The books' alone. The packet's near edge is hatched. His first
+ * drawing and his stage share it.
+ */
+const SUNBURST_LETTER: Stroke[] = [
+  { d: 'M24 100 L100 76 L138 102 L62 128 Z' },
+  { d: 'M24 100 V106 L62 134 L138 108 V102', role: 'soft' },
+  { d: 'M24 100 L81 102 L138 102 M62 128 L81 102 L100 76', role: 'soft' },
+  {
+    d: `${ellipse(81, 102, 9, 6)} M81 94 V89 M81 108 V113 M70 102 H65 M92 102 H97 M73 97 L69 94 M89 107 L93 110 M89 97 L93 94 M73 107 L69 110`,
+    role: 'accent',
+  },
+  { d: 'M108 112 l6 -3 M118 108 l6 -3 M96 118 l6 -3', role: 'ambient' },
+]
+
+/**
  * The first season's northern household and bannermen (#1054), the second
  * stage's Winterfell and northern cast (#1473), the third stage's Myranda
  * (#1649), the fourth stage's Coldhands and three-eyed crow, Bran's road
- * beyond the Wall (#1760), and the fifth stage's Walda Frey (#1846, drawn
- * by #1854), keyed by record id.
+ * beyond the Wall (#1760), the fifth stage's Walda Frey (#1846, drawn by
+ * #1854) and the sixth stage's Winterfell and North cast (#1949, drawn by
+ * #1950), keyed by record id.
  */
 export const NORTH_DRAWINGS = {
   'hullen': HULLEN,
@@ -771,6 +900,12 @@ export const NORTH_DRAWINGS = {
   'coldhands': GREAT_ELK,
   'three-eyed-crow': ROOT_SEAT,
   'walda-frey': SILVER_BALANCE,
+  'wolkan': RAVEN_LETTER,
+  'harald-karstark': [...KARSTARK_BANNER, shadow(80, 156, 26)],
+  'lyanna-mormont': SHORT_REPLY,
+  'wylla-manderly': GREEN_BRAID,
+  'barbrey-dustin': DUSTIN_BANNER,
+  'arnolf-karstark': [...SUNBURST_LETTER, shadow(80, 146, 58)],
 } satisfies Drawings
 
 /** The northern household drawn again later in the story. */
@@ -1232,6 +1367,73 @@ export const northRedrawn: Redrawings = {
         ),
         ...moved(HUNTING_ARROW, 'translate(-14 56) rotate(16 100 92)'),
         { d: 'M8 166 H152', role: 'ambient', dashed: true },
+      ],
+    },
+  ],
+  'walda-frey': [
+    // The balance knocked over on the ground, its pans apart and the silver
+    // spilled: Ramsay has her and her newborn son killed in "Home" (episode
+    // 52). The show's alone; in the books she is alive, so the last chapter
+    // orders it. How she dies is not drawn.
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        { d: ellipse(130, 132, 6, 22) },
+        { d: 'M126 128 H44 V136 H126' },
+        {
+          d: 'M56 136 l3 -4 M76 136 l3 -4 M96 136 l3 -4 M116 136 l3 -4',
+          role: 'ambient',
+        },
+        { d: `${circle(50, 132, 4)} M46 132 H36`, role: 'soft' },
+        { d: 'M22 148 L104 144' },
+        { d: `${ellipse(30, 146, 14, 3.4)} M16 146 Q30 130 44 146` },
+        { d: 'M104 144 Q114 134 120 146 Q112 152 104 144', role: 'soft' },
+        {
+          d: `${ellipse(58, 152, 6, 2)} ${ellipse(74, 154, 6, 2)} ${ellipse(90, 151, 5, 1.8)} ${ellipse(66, 147, 5, 1.8)} ${ellipse(136, 154, 5, 1.8)}`,
+          role: 'accent',
+        },
+        { d: 'M8 158 H152', role: 'ambient', dashed: true },
+      ],
+    },
+  ],
+  'harald-karstark': [
+    // The banner fallen on its side on the ground, the sunburst still on
+    // it: he falls in the battle for Winterfell in "Battle of the Bastards"
+    // (episode 59). The record is the show's alone, so the last chapter
+    // orders it. How he dies is not drawn.
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...moved(
+          KARSTARK_BANNER,
+          'translate(0 150) scale(1 0.62) translate(0 -150) translate(0 56) rotate(-82 80 80)',
+        ),
+        { d: 'M8 156 H152', role: 'ambient', dashed: true },
+      ],
+    },
+  ],
+  'arnolf-karstark': [
+    // A second letter tucked under the first, its seal the cross of the
+    // Bolton banner: in Reek III of A Dance with Dragons (chapter 304) Roose
+    // tells Ramsay that the Karstarks baited Stannis's trap and that Arnolf
+    // will turn on him at Winterfell. The record is the books' alone; 55,
+    // at the same point of the stage, orders it.
+    {
+      episode: 55,
+      chapter: 304,
+      source: 'chapter',
+      value: [
+        { d: 'M70 128 L128 110 L150 126 L92 144 Z' },
+        {
+          d: `${ellipse(124, 126, 7, 4.5)} M119 123 L129 129 M129 123 L119 129`,
+          role: 'soft',
+        },
+        ...SUNBURST_LETTER,
+        shadow(84, 152, 64),
       ],
     },
   ],

@@ -699,12 +699,14 @@ revenge at the Twins. Its inventory is
 Its Winterfell and North group (#1949) files three records of each medium's
 alone. The show's are Wolkan (51), Harald Karstark (53) and Lyanna Mormont (57).
 The books' are Wylla Manderly (301), Barbrey Dustin (304) and Arnolf Karstark
-(284). Their drawings wait for #1950. It steps the Bolton household, Sansa,
-Brienne, Theon, Rickon and Osha in the show, and in the books Jeyne Poole's road
-from Moat Cailin to Stannis's camp, Davos and Robett Glover at White Harbor,
-Lord Wyman, Asha's capture and Stannis's march. The check of the earlier records
-(#1985) adds the held-back steps and first visits to five northern places. Its
-inventory is `docs/content-provenance/game-of-thrones-season-6-north.md`.
+(284). #1950 draws them in `north.ts`, with Walda's and Harald's ends in the
+show and Arnolf's pact with the Boltons in the books. It steps the Bolton
+household, Sansa, Brienne, Theon, Rickon and Osha in the show, and in the books
+Jeyne Poole's road from Moat Cailin to Stannis's camp, Davos and Robett Glover
+at White Harbor, Lord Wyman, Asha's capture and Stannis's march. The check of
+the earlier records (#1985) adds the held-back steps and first visits to five
+northern places. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-north.md`.
 
 Its group beyond the Wall (#1951) files the show's Night King, and steps Bran,
 Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
@@ -1184,9 +1186,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 286 redrawings of 204 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1636                                                                                    |
+| Dated timelines        | 1639                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |
