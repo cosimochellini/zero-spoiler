@@ -11,6 +11,13 @@ const TURNED_LEFT = 'translate(0 8) rotate(-28 80 92)'
 const TURNED_RIGHT = 'translate(0 8) rotate(28 80 92)'
 
 /**
+ * The fan of blades rising behind the Iron Throne's seat, tallest in the
+ * middle, as season 1's drawing has it; Cersei's crowning redraws it.
+ */
+export const THRONE_BLADES =
+  'M77.4 98 L80 12 L82.6 98 M70.4 98.2 L67 22 L75.6 97.8 M84.4 97.8 L93 22 L89.6 98.2 M64.4 98.5 L55 34 L69.6 97.5 M90.4 97.5 L105 34 L95.6 98.5 M59.6 99 L43 50 L64.4 97 M95.6 97 L117 50 L100.4 99 M56 99.7 L33 68 L60 96.3 M100 96.3 L127 68 L104 99.7'
+
+/**
  * Game of Thrones' seasons, drawn for the home page's frame (#1601). A
  * season files no arc record: its heading (`Saga.heading`) stands for it,
  * keyed by `season-N`, and the home draws the one the reader is in.
@@ -25,10 +32,7 @@ export const SEASON_DRAWINGS = {
    * the fan of blades; the steel is hatched where it turns away.
    */
   'season-1': [
-    {
-      d: 'M77.4 98 L80 12 L82.6 98 M70.4 98.2 L67 22 L75.6 97.8 M84.4 97.8 L93 22 L89.6 98.2 M64.4 98.5 L55 34 L69.6 97.5 M90.4 97.5 L105 34 L95.6 98.5 M59.6 99 L43 50 L64.4 97 M95.6 97 L117 50 L100.4 99 M56 99.7 L33 68 L60 96.3 M100 96.3 L127 68 L104 99.7',
-      role: 'accent',
-    },
+    { d: THRONE_BLADES, role: 'accent' },
     {
       d: 'M74 86 H86 M66.2 86.5 L78.2 85.6 M81.8 85.6 L93.8 86.5',
       role: 'soft',

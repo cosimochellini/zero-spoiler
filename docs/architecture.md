@@ -678,8 +678,8 @@ synopsis. The same inventory lists each candidate with its reason.
 
 Its King's Landing group (#1945) files the first characters, Unella in both
 media and the books' Robert Strong. Unella is the show's first season-6 record,
-so the heading opens for show readers at episode 51; the drawings wait for
-#1946.
+so the heading opens for show readers at episode 51; #1946 draws them, with the
+High Sparrow's death and Cersei's crowning, both the show's alone.
 
 Its Wall group (#1947) files six records, all the books' alone, from Jon's
 chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
@@ -1184,9 +1184,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 283 redrawings of 201 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 285 redrawings of 202 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1636                                                                                    |
+| Dated timelines        | 1637                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |
