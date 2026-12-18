@@ -85,22 +85,45 @@ The books' alone:
 
 Checked, not stepped:
 
-- Arianne (books): free at 310, a waiting pin of #1991; still her father's heir.
+- Arianne (books): free at 310, checked by #1991; still her father's heir.
 - Doran and Areo (books): their roles hold at 310.
 - Ellaria (books): at the feast of 310; her role holds.
 - Varys (show, 60): in Dorne with Olenna and Ellaria, then with the fleet; his
   step at 60 is the Meereen group's (#1955).
 - Mace and Margaery: King's Landing's (#1945, #1983).
-- Myrcella: dead in the show since 50; her books' role at 310 is #1991's pin.
+- Myrcella: dead in the show since 50; her role at 49 / 310 is #1991's (below).
 - Olenna beside the small council (53) and the march on the sept (54, 56): no
   change of role.
-- The waiting pins of section 9 of `game-of-thrones-stage-6-waiting.md` are
-  #1991's; not touched here.
-- Sam's and Gilly's visits to Horn Hill, Oldtown and the Citadel in the show are
-  place steps, handed on to #1991. The waiting list's notes name only Oldtown
-  and the Citadel: Horn Hill (56) is in `game-of-thrones-season-6-places.md`.
-- Sam's role at the Citadel in the show is written here, at 60 / 344. The
-  waiting list's note on it for #1991 is done; don't write it twice.
+- Sam's role at the Citadel in the show is written here, at 60 / 344.
+
+## The earlier records' waiting pins (#1991)
+
+The check of section 9 of `game-of-thrones-stage-6-waiting.md`, as episode /
+site chapter. No pin moved.
+
+- **Places, the show's alone:** first visits to Horn Hill at 56 / 344 ("Blood of
+  My Blood"; no chapter goes there), and to Oldtown and the Citadel at 60 / 344
+  ("The Winds of Winter"). That episode lists Samwell V (271), but the books'
+  visit to the Citadel holds that chapter, and two visits cannot share one.
+  Oldtown's 271 is free, but its visit stays at 344 with the Citadel's and
+  Gilly's role, the same scene.
+- **Myrcella**, 49 / 310, both media: her role now reads "Princess called home
+  to King's Landing". It said "sent home", but in neither medium has she left by
+  then. In the books Nymeria Sand is to take her, not Trystane.
+- **Freed at 310** (The Watcher): Arianne, Obara, Nymeria and Tyene, as A Wiki
+  of Ice and Fire's page on each says. Obara's show side (49) is the pardon in
+  the courtyard.
+- **The show's alone at 344:** Myrcella's death and its drawing (50), and her
+  necklace's (42). In the epilogue she is alive and the council speaks of her
+  wedding.
+- **Ollo Lophand**, 276: the largest of the five bodies Summer finds, with a
+  missing hand. The chapter's synopsis does not name him; his own page does.
+- **Cards left stale for #1971.** In the show from 51, Doran's, Ellaria's and
+  Obara's cards still tell the betrothal and Ellaria's pardon; in the books from
+  310, Myrcella's, Nymeria's and Tyene's cards still hold Arianne and the Sand
+  Snakes in the Spear Tower.
+- **Stories and cards:** the order only; their other side is the chronicle's
+  (#1980) and the relationships' (#1971).
 
 ## Pending or owner check
 

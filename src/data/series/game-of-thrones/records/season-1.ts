@@ -4747,7 +4747,7 @@ export const season1: ThronesSaga = {
         // Samwell V (chapter 271), where Alleras takes him to Archmaester
         // Marwyn. No season-5 episode adapts the chapter, so the season's
         // last episode, 50, only orders it, as it does Alleras and Marwyn.
-        // The show brings him to the Citadel in season 6.
+        // The show's own step is at 60, below.
         {
           episode: 50,
           chapter: 271,
@@ -5597,16 +5597,19 @@ export const season1: ThronesSaga = {
             en: 'Princess scarred in a plot to crown her',
           },
         },
-        // Prince Doran agrees to send her home to King's Landing, with his
-        // son as her escort: "The Dance of Dragons" (episode 49). The books
-        // tell it in The Watcher of A Dance with Dragons (site chapter 310),
-        // so that later pin stands (#852).
+        // #1991, both sides: the crown asks for her back and Prince Doran
+        // agrees. The show sends his son with her, "The Dance of Dragons"
+        // (episode 49). In the books Ser Balon Swann brings the request and
+        // Doran charges Nymeria Sand with taking her, The Watcher of A Dance
+        // with Dragons (site chapter 310; A Wiki of Ice and Fire, Chapter
+        // 38). She has not left yet in either, so the text says only that
+        // she is called home, which holds after she sails too.
         {
           episode: 49,
           chapter: 310,
           value: {
-            it: 'Principessa rimandata ad Approdo del Re',
-            en: 'Princess sent home to King’s Landing',
+            it: 'Principessa richiamata ad Approdo del Re',
+            en: 'Princess called home to King’s Landing',
           },
         },
       ],
@@ -11679,8 +11682,10 @@ export const SEASON_1_PLACES: Record<
     },
     filedHere: [],
     // #1838: the first visit, the books' alone, Samwell V (site chapter
-    // 271). The show's Sam reaches it in season 6, past the stage; episode
-    // 50, which orders Alleras and Marwyn, only orders it.
+    // 271); episode 50, which orders Alleras and Marwyn, only orders it.
+    // #1991: the show's own, "The Winds of Winter" (episode 60; Game of
+    // Thrones Wiki). It lists Samwell V, but two visits cannot share a
+    // chapter, so 344 orders it, as it does Sam's role of the same scene.
     visits: [
       {
         episode: 50,
@@ -11689,6 +11694,15 @@ export const SEASON_1_PLACES: Record<
         value: {
           it: 'Samwell Tarly arriva per diventare maestro, e un accolito lo porta dall’arcimaestro Marwyn.',
           en: 'Samwell Tarly arrives to train as a maester, and an acolyte takes him to Archmaester Marwyn.',
+        },
+      },
+      {
+        episode: 60,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Samwell Tarly si presenta per diventare maestro e viene ammesso alla biblioteca. Gilly e il bambino devono restare fuori.',
+          en: 'Samwell Tarly reports to train as a maester and is let into the library. Gilly and her baby have to stay outside.',
         },
       },
     ],
@@ -11705,6 +11719,19 @@ export const SEASON_1_PLACES: Record<
       en: 'It is the seat of House Tarly, in the south of the realm. Its lord’s eldest son has been sent to the Wall.',
     },
     filedHere: [],
+    // #1991: the first visit, the show's alone, "Blood of My Blood" (episode
+    // 56; Game of Thrones Wiki). No chapter goes there, so 344 orders it.
+    visits: [
+      {
+        episode: 56,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Samwell Tarly porta Gilly e il bambino dalla sua famiglia. Lord Randyll accetta di tenere loro due ma caccia il figlio, e nella notte Samwell riparte con entrambi e con la spada di famiglia.',
+          en: 'Samwell Tarly brings Gilly and her baby to his family. Lord Randyll lets the two of them stay but turns his son out, and that night Samwell leaves with them both and the family sword.',
+        },
+      },
+    ],
   },
   'dragonstone': {
     form: 'castle',
