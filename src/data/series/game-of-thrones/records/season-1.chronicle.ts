@@ -4601,6 +4601,47 @@ export const season1Chronicles = {
         en: 'Riverrun is in Lannister hands, but [[edmure-tully|Edmure]] has helped [[brynden-tully|Brynden Tully]] escape, and [[emmon-frey|Lord Emmon]] demands Edmure’s head. Jaime refuses, and sends Edmure west to Casterly Rock as a prisoner, with Lady Sybell and her daughter [[jeyne-westerling|Jeyne]]. Edwyn Frey tells Jaime that Edwyn’s father, [[ryman-frey|Ryman]], has been hanged by Lady Stoneheart’s outlaws near Fairmarket. Jaime lets two of Riverrun’s knights join the Night’s Watch. Ryman’s singer reveals himself as [[tom-of-sevenstreams|Tom of Sevenstreams]]. In the morning a letter arrives from [[cersei-lannister|Cersei]], written by [[qyburn|Qyburn]]. Jaime has it put in the fire.',
       },
     ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [51, 344],
+      { it: 'Ritorno con Myrcella', en: 'Home with Myrcella' },
+      {
+        it: 'Jaime torna da Dorne per mare con il corpo di [[myrcella-baratheon|Myrcella]]. [[cersei-lannister|Cersei]] corre al porto incontro alla figlia, e trova Jaime cupo accanto al sudario. Nella Fortezza Rossa Cersei gli chiede quando abbia visto per la prima volta un cadavere, e Jaime risponde che era quello della loro madre. Lei gli racconta la profezia che una strega le fece da ragazza. Jaime la liquida come una sciocchezza.',
+        en: 'Jaime sails back from Dorne with the body of [[myrcella-baratheon|Myrcella]]. [[cersei-lannister|Cersei]] runs down to the harbour to meet her daughter, and finds Jaime grim-faced beside the shroud. In the Red Keep Cersei asks him when he first saw a dead body, and Jaime answers that it was their mother’s. She tells him of the prophecy a witch made to her as a girl. Jaime dismisses the prophecy as nonsense.',
+      },
+    ),
+    onScreen(
+      [52, 344],
+      { it: 'Una minaccia nel tempio', en: 'A threat in the sept' },
+      {
+        it: 'Al funerale di [[myrcella-baratheon|Myrcella]] nel Grande Tempio, re [[tommen-baratheon|Tommen]] dice a Jaime di incolpare la madre della morte del principe [[trystane-martell|Trystane]], ma di non essere arrabbiato con lei, e Jaime lo convince ad andare a scusarsi con [[cersei-lannister|Cersei]]. Quando entra l’[[high-sparrow|Alto Passero]], Jaime lo minaccia: perché Cersei deve essere punita per i suoi peccati, quando Jaime ha ucciso il re che aveva giurato di proteggere? L’Alto Passero non mostra paura di morire. Se Jaime lo ucciderà, dice, molti passeri moriranno combattendo, e non avrà importanza: da soli non sono nulla, ma insieme possono rovesciare un impero.',
+        en: 'At [[myrcella-baratheon|Myrcella]]’s funeral in the Great Sept, King [[tommen-baratheon|Tommen]] tells Jaime that he blames their mother for Prince [[trystane-martell|Trystane]]’s death but is not angry with her, and Jaime persuades him to go and apologise to [[cersei-lannister|Cersei]]. When the [[high-sparrow|High Sparrow]] comes in, Jaime threatens him: why should Cersei be punished for her sins when Jaime killed the king he swore to protect? The High Sparrow shows no fear of death. If Jaime kills him, he says, many sparrows will die fighting, and it will not matter: alone they are nothing, but together they can overthrow an empire.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Un posto nel concilio', en: 'A seat on the council' },
+      {
+        it: 'Jaime va con [[cersei-lannister|Cersei]] e ser [[gregor-clegane|Gregor]] al concilio ristretto, presieduto da ser [[kevan-lannister|Kevan]] come Primo Cavaliere, con il Gran Maestro [[pycelle|Pycelle]], lord [[mace-tyrell|Mace Tyrell]] e lady [[olenna-tyrell|Olenna]]. Quando gli chiedono che cosa ci faccia lì, Jaime rivendica un seggio come Lord Comandante della Guardia reale, e Pycelle ammette che un Lord Comandante sedette nel concilio, sotto il Re Folle. Jaime esorta Kevan ad agire contro [[ellaria-sand|Ellaria Sand]] e le Serpi delle Sabbie, che hanno preso Dorne. Kevan e il concilio escono dalla sala piuttosto che sedere con loro.',
+        en: 'Jaime goes with [[cersei-lannister|Cersei]] and Ser [[gregor-clegane|Gregor]] to the small council, where Ser [[kevan-lannister|Kevan]] presides as Hand, with Grand Maester [[pycelle|Pycelle]], Lord [[mace-tyrell|Mace Tyrell]] and Lady [[olenna-tyrell|Olenna]]. Asked why he is there, Jaime claims a seat as Lord Commander of the Kingsguard, and Pycelle grants that a Lord Commander once sat on the council, under the Mad King. Jaime urges Kevan to act against [[ellaria-sand|Ellaria Sand]] and the Sand Snakes, who have taken Dorne. Kevan and the council walk out of the hall rather than sit with them.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'L’esercito dei Tyrell', en: 'The Tyrell army' },
+      {
+        it: '[[cersei-lannister|Cersei]] dice a Jaime, [[kevan-lannister|Kevan]] e [[olenna-tyrell|Olenna]] che l’[[high-sparrow|Alto Passero]] vuole costringere [[margaery-tyrell|Margaery]] alla camminata dell’espiazione. Jaime propone una soluzione. Re [[tommen-baratheon|Tommen]] ha vietato a Kevan di mandare i soldati Lannister contro il Grande Tempio, ma non di farsi da parte mentre l’esercito dei Tyrell entra in città. I Tyrell circonderanno il tempio e spaventeranno i passeri finché non libereranno Margaery e [[loras-tyrell|Loras]] senza versare sangue, e quando Tommen lo saprà ne sarà contento. Kevan accetta dopo che Cersei gli ricorda che i passeri gli hanno preso il figlio.',
+        en: '[[cersei-lannister|Cersei]] tells Jaime, [[kevan-lannister|Kevan]] and [[olenna-tyrell|Olenna]] that the [[high-sparrow|High Sparrow]] means to make [[margaery-tyrell|Margaery]] walk in atonement. Jaime proposes a way. King [[tommen-baratheon|Tommen]] has forbidden Kevan to send the Lannister soldiers against the Great Sept, but not to stand aside while the Tyrell army marches into the city. The Tyrells will surround the sept and frighten the sparrows into releasing Margaery and [[loras-tyrell|Loras]] with no blood shed, and by the time Tommen hears of it he will be glad. Kevan agrees once Cersei reminds him that the sparrows took his son.',
+      },
+    ),
+    onScreen(
+      [56, 326],
+      { it: 'Fuori dalla Guardia reale', en: 'Out of the Kingsguard' },
+      {
+        it: 'Jaime aspetta lord [[mace-tyrell|Mace Tyrell]], che guida l’esercito dei Tyrell attraverso la città con un discorso pomposo, e insieme marciano sul Grande Tempio, con lady [[olenna-tyrell|Olenna]] in lettiga. Jaime pretende che l’[[high-sparrow|Alto Passero]] liberi [[margaery-tyrell|Margaery]] e [[loras-tyrell|Loras]]. L’Alto Passero risponde che non ci sarà nessuna camminata dell’espiazione: Margaery ha espiato portando un’altra anima alla Fede. Re [[tommen-baratheon|Tommen]] esce dal tempio e proclama unite la Corona e la Fede. Nella sala del trono Tommen caccia Jaime dalla Guardia reale e lo manda ad aiutare [[walder-frey|Walder Frey]] a riprendere Delta delle Acque.',
+        en: 'Jaime waits for Lord [[mace-tyrell|Mace Tyrell]], who leads the Tyrell army through the city with a pompous speech, and together they march on the Great Sept, with Lady [[olenna-tyrell|Olenna]] in a litter. Jaime demands that the [[high-sparrow|High Sparrow]] release [[margaery-tyrell|Margaery]] and [[loras-tyrell|Loras]]. The High Sparrow answers that there will be no walk of atonement: Margaery has atoned by bringing another into the Faith. King [[tommen-baratheon|Tommen]] comes out of the sept and proclaims the crown and the Faith united. In the throne room Tommen dismisses Jaime from the Kingsguard, and sends him to help [[walder-frey|Walder Frey]] retake Riverrun.',
+      },
+    ),
   ],
   'tywin-lannister': [
     onScreen(
@@ -4961,6 +5002,63 @@ export const season1Chronicles = {
       {
         it: 'Kevan lascia Approdo del Re con il corteo che porta verso ovest il feretro del fratello [[tywin-lannister|Tywin]]. Per un tratto [[jaime-lannister|Jaime]] cavalca al suo fianco, e parlano della scorreria dei fuorilegge a Saltpans. Jaime avverte Kevan di non mettersi contro [[sandor-clegane|Sandor Clegane]] o [[beric-dondarrion|Beric Dondarrion]], e gli dice che Kevan sarebbe stato un buon Primo Cavaliere. Kevan lo respinge con freddezza, e gli fa capire di sapere di Jaime e Cersei.',
         en: 'Kevan leaves King’s Landing with the procession taking his brother [[tywin-lannister|Tywin]]’s casket west. [[jaime-lannister|Jaime]] rides beside him for a while, and they talk of the outlaws’ raid on the Saltpans. Jaime warns Kevan not to go after [[sandor-clegane|Sandor Clegane]] or [[beric-dondarrion|Beric Dondarrion]], and tells Kevan that Kevan would have made a good Hand. Kevan coolly rejects him, and lets Jaime know that he knows about Jaime and Cersei.',
+      },
+    ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [53, 344],
+      { it: 'Il concilio di Kevan', en: 'Kevan’s council' },
+      {
+        it: 'Come Primo Cavaliere, Kevan presiede il concilio ristretto, con il Gran Maestro [[pycelle|Pycelle]] e lord [[mace-tyrell|Mace Tyrell]], mentre lady [[olenna-tyrell|Olenna]] è presente per chiedere la liberazione di [[margaery-tyrell|Margaery]] e [[loras-tyrell|Loras]]. [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]] e ser [[gregor-clegane|Gregor]] entrano senza essere invitati. Cersei accusa Kevan di non tenere alla figlia [[myrcella-baratheon|Myrcella]], e Jaime lo esorta ad agire contro [[ellaria-sand|Ellaria Sand]] e le Serpi delle Sabbie, che hanno preso Dorne. Contrariato, Kevan guida il concilio fuori dalla sala piuttosto che sedere con loro.',
+        en: 'As Hand, Kevan presides over the small council, with Grand Maester [[pycelle|Pycelle]] and Lord [[mace-tyrell|Mace Tyrell]], while Lady [[olenna-tyrell|Olenna]] attends to plead for [[margaery-tyrell|Margaery]] and [[loras-tyrell|Loras]]. [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]] and Ser [[gregor-clegane|Gregor]] walk in uninvited. Cersei accuses Kevan of not caring about her daughter [[myrcella-baratheon|Myrcella]], and Jaime urges him to act against [[ellaria-sand|Ellaria Sand]] and the Sand Snakes, who have taken Dorne. Displeased, Kevan leads the council out of the hall rather than sit with them.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Un piano contro i passeri', en: 'A plan against the sparrows' },
+      {
+        it: 'Kevan è riunito con [[olenna-tyrell|Olenna]] e [[jaime-lannister|Jaime]] quando irrompe [[cersei-lannister|Cersei]]. All’inizio Kevan è ostile, ma Cersei rivela che l’[[high-sparrow|Alto Passero]] prepara per [[margaery-tyrell|Margaery]] una camminata dell’espiazione. Jaime propone che l’esercito dei Tyrell marci sul Grande Tempio mentre i soldati di Kevan, a cui re [[tommen-baratheon|Tommen]] ha vietato di muoversi contro il tempio, si limitano a farsi da parte. Kevan teme ciò che accadrebbe se il piano fallisse. Cersei gli fa cambiare idea ricordandogli che i passeri gli hanno preso l’unico figlio rimasto, [[lancel-lannister|Lancel]].',
+        en: 'Kevan is meeting [[olenna-tyrell|Olenna]] and [[jaime-lannister|Jaime]] when [[cersei-lannister|Cersei]] bursts in. He is hostile at first, but Cersei tells them that the [[high-sparrow|High Sparrow]] plans a walk of atonement for [[margaery-tyrell|Margaery]]. Jaime proposes that the Tyrell army march on the Great Sept while Kevan’s soldiers, whom King [[tommen-baratheon|Tommen]] has forbidden to move against the sept, simply stand aside. Kevan fears what will happen if the plan fails. Cersei changes his mind by reminding him that the sparrows took his last remaining son, [[lancel-lannister|Lancel]].',
+      },
+    ),
+    onScreen(
+      [58, 344],
+      { it: 'La galleria', en: 'The gallery' },
+      {
+        it: 'La sala del trono è piena per un annuncio reale. [[cersei-lannister|Cersei]] arriva con [[qyburn|Qyburn]] e ser [[gregor-clegane|Gregor]] e chiede a Kevan perché non sia stata avvertita. Kevan non le permette di stare accanto al figlio e la manda in galleria tra le dame di corte, che si affrettano ad allontanarsi da lei. Poi re [[tommen-baratheon|Tommen]] annuncia che Cersei e [[loras-tyrell|Loras]] saranno processati nel Grande Tempio davanti a sette septon, e che il processo per combattimento è vietato nei Sette Regni.',
+        en: 'The throne room is full for a royal announcement. [[cersei-lannister|Cersei]] arrives with [[qyburn|Qyburn]] and Ser [[gregor-clegane|Gregor]] and asks Kevan why she was not told. Kevan does not let her stand beside her son and sends her up to the gallery among the ladies of the court, who hurry away from her. King [[tommen-baratheon|Tommen]] then announces that Cersei and [[loras-tyrell|Loras]] will be tried in the Great Sept before seven septons, and that trial by combat is forbidden in the Seven Kingdoms.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Il giorno dei processi', en: 'The day of the trials' },
+      {
+        it: 'Kevan va al Grande Tempio per i processi, con [[margaery-tyrell|Margaery]], lord [[mace-tyrell|Mace Tyrell]] e una folla di popolani. [[loras-tyrell|Loras]] confessa, rinuncia al proprio nome e ad Alto Giardino, e si fa incidere sulla fronte la stella a sette punte. Né [[cersei-lannister|Cersei]] né re [[tommen-baratheon|Tommen]] arrivano. Margaery avverte che è una trappola, ma il Credo Militante sbarra le porte. L’altofuoco nascosto sotto il tempio sfonda il pavimento, e Kevan muore con tutti quelli che sono dentro.',
+        en: 'Kevan goes to the Great Sept for the trials, with [[margaery-tyrell|Margaery]], Lord [[mace-tyrell|Mace Tyrell]] and a crowd of smallfolk. [[loras-tyrell|Loras]] confesses, renounces his name and Highgarden, and has the seven-pointed star carved into his forehead. Neither [[cersei-lannister|Cersei]] nor King [[tommen-baratheon|Tommen]] comes. Margaery warns that it is a trap, but the Faith Militant block the doors. Wildfire hidden beneath the sept bursts through the floor, and Kevan dies with everyone inside.',
+      },
+    ),
+    inBooks(
+      [56, 326],
+      { it: 'Le notizie di Kevan', en: 'Kevan’s news' },
+      {
+        it: 'Kevan è tornato ad Approdo del Re per governare per re [[tommen-baratheon|Tommen]]. Quando l’Alto Septon concede visite a [[cersei-lannister|Cersei]], Kevan va nella sua cella, adirato perché ha corrotto suo figlio [[lancel-lannister|Lancel]], ma risponde alle sue domande. [[jaime-lannister|Jaime]] è sparito con una donna nelle terre dei fiumi. [[mace-tyrell|Mace Tyrell]], che ha portato un esercito in città quando la figlia è stata arrestata, ora è Primo Cavaliere, e lord [[randyll-tarly|Randyll Tarly]] è il giustiziere. [[myrcella-baratheon|Myrcella]] ha perso un orecchio a Dorne e ser [[arys-oakheart|Arys Oakheart]] è morto. Cersei chiede a Kevan di far dare il mantello bianco a un uomo che [[qyburn|Qyburn]] presenterà.',
+        en: 'Kevan is back in King’s Landing to govern for King [[tommen-baratheon|Tommen]]. When the High Septon allows [[cersei-lannister|Cersei]] visitors, Kevan comes to her cell, angry that she corrupted his son [[lancel-lannister|Lancel]], but he answers her questions. [[jaime-lannister|Jaime]] has vanished with a woman in the riverlands. [[mace-tyrell|Mace Tyrell]], who brought an army to the city when his daughter was seized, is now Hand, and Lord [[randyll-tarly|Randyll Tarly]] is justiciar. [[myrcella-baratheon|Myrcella]] has lost an ear in Dorne and Ser [[arys-oakheart|Arys Oakheart]] is dead. Cersei asks Kevan to have the white cloak given to a man [[qyburn|Qyburn]] will present.',
+      },
+    ),
+    inBooks(
+      [50, 337],
+      { it: 'Ai cancelli del castello', en: 'At the castle gates' },
+      {
+        it: 'Kevan non sfiderà la Fede per liberare la nipote, [[cersei-lannister|Cersei]], così lei lascia il Grande Tempio con una camminata dell’espiazione, nuda per la città fino alla Fortezza Rossa. Kevan la aspetta quando lei entra barcollando nel cortile, in lacrime, e crolla. Ordina che venga coperta e portata via. Un gigante con l’armatura e il mantello bianco della Guardia reale la solleva, e [[qyburn|Qyburn]] lo presenta come il campione della regina, ser [[robert-strong|Robert Strong]].',
+        en: 'Kevan will not defy the Faith to free his niece, [[cersei-lannister|Cersei]], so she leaves the Great Sept by a walk of atonement, naked through the city to the Red Keep. Kevan is waiting when she staggers into the yard in tears and collapses. He orders her covered and taken away. A giant in the armour and white cloak of the Kingsguard lifts her, and [[qyburn|Qyburn]] presents him as the queen’s champion, Ser [[robert-strong|Robert Strong]].',
+      },
+    ),
+    inBooks(
+      [60, 344],
+      { it: 'Un corvo bianco', en: 'A white raven' },
+      {
+        it: 'Come lord reggente, Kevan tiene un concilio ristretto con [[mace-tyrell|Mace Tyrell]], ora Primo Cavaliere, [[randyll-tarly|Randyll Tarly]], [[harys-swyft|Harys Swift]] e [[pycelle|Pycelle]]. [[griff|Jon Connington]] è sbarcato nelle terre della tempesta con un pretendente, e Kevan insiste che il campione di [[cersei-lannister|Cersei]], ser [[robert-strong|Robert Strong]], deve vincere il processo. Quella notte Pycelle lo manda a chiamare. Nelle stanze di Pycelle Kevan vede un corvo bianco, il segno che l’inverno è arrivato, e viene colpito da un dardo di balestra; Pycelle è già morto. [[varys|Varys]] esce dall’ombra: Kevan teneva unito il regno troppo bene per il principe che Varys vuole incoronare. Gli uccelletti di Varys lo finiscono.',
+        en: 'As Lord Regent, Kevan holds a small council with [[mace-tyrell|Mace Tyrell]], now Hand, [[randyll-tarly|Randyll Tarly]], [[harys-swyft|Harys Swyft]] and [[pycelle|Pycelle]]. [[griff|Jon Connington]] has landed in the stormlands with a pretender, and Kevan insists that [[cersei-lannister|Cersei]]’s champion, Ser [[robert-strong|Robert Strong]], must win her trial. That night Pycelle sends for him. In Pycelle’s chambers Kevan sees a white raven, the sign that winter has come, and is struck by a crossbow bolt; Pycelle is already dead. [[varys|Varys]] steps out of the shadows: Kevan was holding the realm together too well for the prince Varys means to crown. Varys’s little birds finish him.',
       },
     ),
   ],
@@ -5482,6 +5580,95 @@ export const season1Chronicles = {
       {
         it: 'La Fede rinchiude [[margaery-tyrell|Margaery]] e le sue cugine per adulterio e alto tradimento. Cersei va nella cella di Margaery e finge di volerla aiutare, ma Margaery non le crede e la caccia. Sotto il tempio l’[[high-sparrow|Alto Passero]] le mostra [[osney-kettleblack|Osney]], incatenato e frustato. Ora Osney dice di non aver mai toccato Margaery: la regina con cui è stato è Cersei, ed è stata Cersei a ordinargli di uccidere il vecchio Alto Septon. Cersei fugge, ma alcune septa la raggiungono, la spogliano e la chiudono in una cella. Dopo due giorni senza sonno [[qyburn|Qyburn]] le dice che sarà processata per omicidio, tradimento e fornicazione. Cersei gli fa scrivere a [[jaime-lannister|Jaime]] di venire a salvarla.',
         en: 'The Faith locks up [[margaery-tyrell|Margaery]] and her cousins for adultery and treason. Cersei visits Margaery’s cell and pretends to help, but Margaery sees through her and sends her out. Below the sept the [[high-sparrow|High Sparrow]] shows Cersei [[osney-kettleblack|Osney]], chained and whipped. Osney now says he never touched Margaery: the queen he lay with is Cersei, and Cersei ordered him to kill the old High Septon. Cersei runs, but septas catch her, strip her and shut her in a cell. After two sleepless days [[qyburn|Qyburn]] tells her she will be tried for murder, treason and fornication. Cersei has him write to [[jaime-lannister|Jaime]] begging him to come and save her.',
+      },
+    ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [51, 344],
+      { it: 'Una nave da Dorne', en: 'A ship from Dorne' },
+      {
+        it: 'Una serva annuncia a Cersei che è arrivata una nave da Dorne, e lei corre al porto incontro alla figlia. Trova invece [[jaime-lannister|Jaime]], cupo, accanto a un corpo avvolto in un sudario, e capisce che [[myrcella-baratheon|Myrcella]] è morta. Più tardi, nella Fortezza Rossa, Cersei chiede a Jaime quando abbia visto per la prima volta un cadavere. Ricorda l’orrore provato davanti a quello della loro madre. Racconta a Jaime la profezia che una strega le fece da ragazza, e lui la liquida come una sciocchezza.',
+        en: 'A servant tells Cersei that a ship from Dorne has arrived, and she runs down to the harbour to meet her daughter. Instead she finds [[jaime-lannister|Jaime]], grim-faced beside a shrouded body, and understands that [[myrcella-baratheon|Myrcella]] is dead. Later, in the Red Keep, Cersei asks Jaime when he first saw a dead body. She remembers the horror she felt at the sight of their mother’s. She tells Jaime the prophecy a witch made to her as a girl, and he dismisses it as nonsense.',
+      },
+    ),
+    onScreen(
+      [52, 344],
+      { it: 'Lontana dal funerale', en: 'Kept from the funeral' },
+      {
+        it: 'Re [[tommen-baratheon|Tommen]] ha ordinato che la madre resti chiusa nella Fortezza Rossa, temendo che il Credo Militante la arresti di nuovo se mette piede nel tempio, e così Cersei non può assistere al funerale di [[myrcella-baratheon|Myrcella]] nel Grande Tempio di Baelor. Poi Tommen va nelle stanze di Cersei e si scusa per non essere stato più forte mentre lei era prigioniera. Si rimprovera di aver lasciato che l’[[high-sparrow|Alto Passero]] la rinchiudesse, e dice che avrebbe dovuto abbattere il tempio con l’Alto Passero dentro. Le chiede di aiutarlo a essere un re forte. Cersei non dice nulla, e lo abbraccia.',
+        en: 'King [[tommen-baratheon|Tommen]] has ordered his mother confined to the Red Keep, fearing that the Faith Militant will arrest her again if she sets foot in the sept, so Cersei cannot attend [[myrcella-baratheon|Myrcella]]’s funeral in the Great Sept. Afterwards Tommen comes to her rooms and apologises for not being stronger while she was a prisoner. He regrets letting the [[high-sparrow|High Sparrow]] lock her away and says he should have torn down the sept with the High Sparrow inside. He asks her to help him be a strong king. Cersei says nothing, and embraces him.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Uccelletti', en: 'Little birds' },
+      {
+        it: 'Cersei va con [[jaime-lannister|Jaime]] e ser [[gregor-clegane|Gregor]] da [[qyburn|Qyburn]], che si sta conquistando i bambini che un tempo spiavano per [[varys|Varys]]. Vuole che i suoi uccelletti raccolgano notizie da Dorne, da Alto Giardino, dal Nord e da ovunque si complotti contro di loro. Poi irrompe nel concilio ristretto di ser [[kevan-lannister|Kevan]], ora Primo Cavaliere. Quando Cersei dice di essere la regina, lady [[olenna-tyrell|Olenna]] le risponde che la regina è la moglie del re, [[margaery-tyrell|Margaery]]. Cersei accusa Kevan di non tenere alla figlia [[myrcella-baratheon|Myrcella]], e Kevan guida il concilio fuori dalla sala.',
+        en: 'Cersei comes with [[jaime-lannister|Jaime]] and Ser [[gregor-clegane|Gregor]] to [[qyburn|Qyburn]], who is winning over the children who once spied for [[varys|Varys]]. She wants his little birds to gather word from Dorne, Highgarden, the North and anywhere else people are plotting against them. Then she walks in on the small council of Ser [[kevan-lannister|Kevan]], now Hand. When Cersei says she is the queen, Lady [[olenna-tyrell|Olenna]] answers that the queen is the king’s wife, [[margaery-tyrell|Margaery]]. Cersei accuses Kevan of not caring about her daughter [[myrcella-baratheon|Myrcella]], and Kevan leads the council out of the hall.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Il segreto dell’Alto Passero', en: 'The High Sparrow’s secret' },
+      {
+        it: 'Cersei trova il Gran Maestro [[pycelle|Pycelle]] che consiglia a re [[tommen-baratheon|Tommen]] di assecondare la Fede, e lo manda via. Sola con il figlio, gli ricorda come i passeri l’hanno umiliata e fa leva sul suo amore per [[margaery-tyrell|Margaery]], finché Tommen le rivela ciò che l’[[high-sparrow|Alto Passero]] gli ha confidato: Margaery dovrà compiere la camminata dell’espiazione. Cersei porta la notizia a [[kevan-lannister|Kevan]], [[olenna-tyrell|Olenna]] e [[jaime-lannister|Jaime]]. Jaime propone che l’esercito dei Tyrell marci sul Grande Tempio mentre i soldati di Kevan si fanno da parte. Kevan esita, finché Cersei non gli ricorda che i passeri gli hanno preso il figlio, [[lancel-lannister|Lancel]].',
+        en: 'Cersei finds Grand Maester [[pycelle|Pycelle]] advising King [[tommen-baratheon|Tommen]] to accommodate the Faith, and sends Pycelle away. Alone with her son, she reminds him how the sparrows humiliated her and plays on his love for [[margaery-tyrell|Margaery]], until Tommen tells her what the [[high-sparrow|High Sparrow]] has confided to him: Margaery is to make a walk of atonement. Cersei takes the news to [[kevan-lannister|Kevan]], [[olenna-tyrell|Olenna]] and [[jaime-lannister|Jaime]]. Jaime proposes that the Tyrell army march on the Great Sept while Kevan’s soldiers stand aside. Kevan hesitates until Cersei reminds him that the sparrows took his son, [[lancel-lannister|Lancel]].',
+      },
+    ),
+    onScreen(
+      [56, 326],
+      { it: 'Vai a Delta delle Acque', en: 'Go to Riverrun' },
+      {
+        it: 'La marcia dell’esercito dei Tyrell sul Grande Tempio è fallita: re [[tommen-baratheon|Tommen]] si è schierato con l’[[high-sparrow|Alto Passero]] e ha cacciato [[jaime-lannister|Jaime]] dalla Guardia reale. Jaime ha l’ordine di aiutare [[walder-frey|Walder Frey]] a riprendere Delta delle Acque, ma dice a Cersei che preferirebbe far assoldare a [[bronn|Bronn]] degli assassini, assaltare il tempio e uccidere l’Alto Passero. Cersei gli dice di andare invece a Delta delle Acque: un attacco al tempio lo farebbe uccidere e rovinerebbe tutto ciò per cui lavorano. Per il processo non ha bisogno di lui, perché sarà un processo per combattimento e lei ha ser [[gregor-clegane|Gregor]]. Si baciano.',
+        en: 'The Tyrell army’s march on the Great Sept has failed: King [[tommen-baratheon|Tommen]] has stood with the [[high-sparrow|High Sparrow]] and dismissed [[jaime-lannister|Jaime]] from the Kingsguard. Jaime is ordered to help [[walder-frey|Walder Frey]] retake Riverrun, but tells Cersei he would rather have [[bronn|Bronn]] hire killers, storm the sept and kill the High Sparrow. Cersei tells him to go to Riverrun instead: an attack on the sept would get him killed and ruin everything they are working for. She does not need him for her trial, which will be a trial by combat, and she has Ser [[gregor-clegane|Gregor]]. They kiss.',
+      },
+    ),
+    onScreen(
+      [57, 344],
+      { it: 'Nessun amico', en: 'No friends left' },
+      {
+        it: 'Cersei chiede a [[olenna-tyrell|Olenna Tyrell]] di restare ad Approdo del Re per il bene di [[margaery-tyrell|Margaery]] e di [[loras-tyrell|Loras]], ancora prigioniero. Olenna risponde che è tutta opera di Cersei: è stata Cersei a lasciar riarmare il Credo Militante e a fargli arrestare i nipoti di Olenna. Cersei ammette che i passeri sono stati un errore, ma dice che i Lannister e i Tyrell hanno bisogno della loro alleanza più che mai. Olenna rifiuta. A Cersei non restano né influenza né sostegno, le dice, ed è circondata da nemici. Olenna lascerà la città appena possibile, e la disfatta totale di Cersei è la sua unica consolazione.',
+        en: 'Cersei asks [[olenna-tyrell|Olenna Tyrell]] to stay in King’s Landing for the sake of [[margaery-tyrell|Margaery]] and of [[loras-tyrell|Loras]], who is still a prisoner. Olenna answers that all of it is Cersei’s doing: Cersei let the Faith Militant arm again and arrest Olenna’s grandchildren. Cersei admits that the sparrows were a mistake, but says that the Lannisters and the Tyrells need their alliance more than ever. Olenna refuses. Cersei has no influence and no support left, Olenna tells her, and is surrounded by enemies. Olenna will leave the city as soon as she can, and Cersei’s utter defeat is her one consolation.',
+      },
+    ),
+    onScreen(
+      [58, 344],
+      { it: 'Sette septon', en: 'Seven septons' },
+      {
+        it: 'Il Credo Militante viene fatto entrare nella Fortezza Rossa, e fratello [[lancel-lannister|Lancel]] dice a Cersei che l’[[high-sparrow|Alto Passero]] vuole vederla al tempio. Lei rifiuta: le era stato promesso di poter restare nella Fortezza Rossa fino al processo. Quando un passero colpisce ser [[gregor-clegane|Gregor]], Gregor gli strappa la testa, e gli altri si ritirano. Nella sala del trono ser [[kevan-lannister|Kevan]] non permette a Cersei di stare accanto al figlio, e la manda in galleria. Re [[tommen-baratheon|Tommen]] vieta il processo per combattimento: Cersei e [[loras-tyrell|Loras]] saranno giudicati da sette septon. Poi [[qyburn|Qyburn]] le dice che una vecchia voce su cui lei gli aveva chiesto di indagare è molto più di una voce.',
+        en: 'The Faith Militant are let into the Red Keep, and Brother [[lancel-lannister|Lancel]] tells Cersei that the [[high-sparrow|High Sparrow]] wishes to see her in the sept. She refuses: she was promised that she could stay in the Red Keep until her trial. When a sparrow strikes Ser [[gregor-clegane|Gregor]], Gregor tears his head off, and the others stand down. In the throne room Ser [[kevan-lannister|Kevan]] will not let Cersei stand beside her son, and sends her to the gallery. King [[tommen-baratheon|Tommen]] forbids trial by combat: she and [[loras-tyrell|Loras]] will face seven septons. Afterwards [[qyburn|Qyburn]] tells her an old rumour she asked about is much more than a rumour.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Regina dei Sette Regni', en: 'Queen of the Seven Kingdoms' },
+      {
+        it: 'Il giorno del processo Cersei resta nella Fortezza Rossa. L’altofuoco nascosto sotto il Grande Tempio esplode e uccide [[margaery-tyrell|Margaery]], [[loras-tyrell|Loras]], [[mace-tyrell|Mace]], [[kevan-lannister|Kevan]] e l’[[high-sparrow|Alto Passero]], e Cersei sorride alla finestra. Fa legare [[unella|Unella]] a un tavolo, dice alla septa di aver distrutto il tempio e di averne goduto, e la lascia a ser [[gregor-clegane|Gregor]]. Poi re [[tommen-baratheon|Tommen]] si getta da una finestra. Cersei fa bruciare il corpo del figlio e seppellirne le ceneri dove sorgeva il tempio. Nella sala del trono [[qyburn|Qyburn]], ora suo Primo Cavaliere, la incorona regina dei Sette Regni, e lei guarda soltanto [[jaime-lannister|Jaime]], appena tornato.',
+        en: 'On the day of her trial Cersei stays in the Red Keep. Wildfire hidden beneath the Great Sept explodes, killing [[margaery-tyrell|Margaery]], [[loras-tyrell|Loras]], [[mace-tyrell|Mace]], [[kevan-lannister|Kevan]] and the [[high-sparrow|High Sparrow]], and Cersei smiles at her window. She has [[unella|Unella]] strapped to a table, tells the septa that she destroyed the sept and enjoyed it, and leaves her to Ser [[gregor-clegane|Gregor]]. Then King [[tommen-baratheon|Tommen]] steps out of a window. Cersei has his body burned and the ashes buried where the sept stood. In the throne room [[qyburn|Qyburn]], now her Hand, crowns her Queen of the Seven Kingdoms, and she looks only at [[jaime-lannister|Jaime]], just returned.',
+      },
+    ),
+    inBooks(
+      [56, 326],
+      { it: 'Una confessione a metà', en: 'A partial confession' },
+      {
+        it: 'Cersei è ancora prigioniera della Fede, tenuta sveglia a ogni ora da septa che le ordinano di confessare, tra cui [[unella|Unella]]. Sfinita, chiede di confessarsi all’Alto Septon. Davanti all’[[high-sparrow|Alto Passero]] ammette di essere andata a letto con il cugino [[lancel-lannister|Lancel]] e con i fratelli Kettleblack, per legare a sé uomini che le servivano a proteggere i figli. L’accusa di incesto la chiama una menzogna diffusa da [[stannis-baratheon|Stannis]]. Il resto sarà giudicato in un processo. Lo zio [[kevan-lannister|Kevan]] va a trovarla: [[jaime-lannister|Jaime]] è sparito con una donna, [[myrcella-baratheon|Myrcella]] ha perso un orecchio a Dorne e [[mace-tyrell|Mace Tyrell]] ora è Primo Cavaliere.',
+        en: 'Cersei is still a prisoner of the Faith, kept awake at every hour by septas, [[unella|Unella]] among them, who tell her to confess. Worn out, she asks to confess to the High Septon. Before the [[high-sparrow|High Sparrow]] she admits to lying with her cousin [[lancel-lannister|Lancel]] and with the Kettleblack brothers, to bind men she needed to protect her children. The charge of incest she calls a lie spread by [[stannis-baratheon|Stannis]]. The rest will be judged at a trial. Her uncle [[kevan-lannister|Kevan]] visits her: [[jaime-lannister|Jaime]] has vanished with a woman, [[myrcella-baratheon|Myrcella]] has lost an ear in Dorne, and [[mace-tyrell|Mace Tyrell]] is now Hand.',
+      },
+    ),
+    inBooks(
+      [50, 337],
+      { it: 'Nuda per la città', en: 'Naked through the city' },
+      {
+        it: 'Lo zio non sfiderà la Fede, così Cersei lascia il Grande Tempio con una camminata dell’espiazione. All’alba le sorelle silenziose la spogliano e le radono ogni pelo dal corpo, e una scorta di Figli del Guerriero, tra cui il cugino [[lancel-lannister|Lancel]], la conduce fuori mentre le septa gridano i suoi peccati alla folla. Cersei cammina nuda fino alla Fortezza Rossa. All’inizio ignora gli insulti e la sporcizia, ma quando lo scherno si volge al suo corpo comincia a vedere tra la folla volti del passato. Piange, corre e crolla oltre i cancelli. [[qyburn|Qyburn]] le presenta il suo campione, ser [[robert-strong|Robert Strong]], un gigante che la solleva.',
+        en: 'Her uncle will not defy the Faith, so Cersei leaves the Great Sept by a walk of atonement. At dawn silent sisters strip her and shave every hair from her body, and an escort of the Warrior’s Sons, her cousin [[lancel-lannister|Lancel]] among them, leads her out while septas cry her sins to the crowd. She walks naked to the Red Keep. At first she ignores the insults and the filth, but as the mockery turns to her body she sees faces from her past in the crowd. She weeps, runs, and collapses inside the gates. [[qyburn|Qyburn]] presents her champion, Ser [[robert-strong|Robert Strong]], a giant who lifts her up.',
+      },
+    ),
+    inBooks(
+      [60, 344],
+      { it: 'A cena con lo zio', en: 'Supper with her uncle' },
+      {
+        it: 'Cersei attende il processo nelle sue stanze, dove lo zio [[kevan-lannister|Kevan]] cena con lei e con re [[tommen-baratheon|Tommen]]. Dopo la camminata è calma e guardinga. Chiede con umiltà che [[taena-merryweather|Taena Merryweather]] possa tornare a servirla dopo il processo, e che il figlio di Taena venga a corte come compagno di Tommen. Chiede notizie dei fratelli, ma Kevan non ne ha né di [[jaime-lannister|Jaime]] né di [[tyrion-lannister|Tyrion]]. Le dice di aver fatto imprigionare i fratelli Kettleblack ancora liberi, per essere andati a letto con una regina. Se confesseranno andranno alla Barriera, altrimenti affronteranno ser [[robert-strong|Robert Strong]].',
+        en: 'Cersei waits for her trial in her chambers, where her uncle [[kevan-lannister|Kevan]] dines with her and King [[tommen-baratheon|Tommen]]. Since her walk she is calm and guarded. She asks humbly that [[taena-merryweather|Taena Merryweather]] may attend her again after the trial, and that Taena’s son come to court as a companion for Tommen. She asks after her brothers, but Kevan has no news of [[jaime-lannister|Jaime]] or [[tyrion-lannister|Tyrion]]. He tells her that he has imprisoned the Kettleblack brothers still free, for lying with a queen. If they confess they will go to the Wall; if not, they will face Ser [[robert-strong|Robert Strong]].',
       },
     ),
   ],
@@ -6111,6 +6298,63 @@ export const season1Chronicles = {
         en: 'At dinner Tommen tells his mother [[cersei-lannister|Cersei]] that [[margaery-tyrell|Margaery]] keeps urging him to attend court. Cersei answers that she would like to see Margaery’s tongue torn out. Tommen shouts at her. To punish the outburst, Cersei orders that his whipping boy be lashed, and not by a knight, as is usual, but by Tommen himself, with Ser [[boros-blount|Boros Blount]] there to see that it is done.',
       },
     ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [52, 344],
+      { it: 'Le scuse', en: 'An apology' },
+      {
+        it: 'Tommen ha ordinato che la madre, [[cersei-lannister|Cersei]], resti chiusa nella Fortezza Rossa per timore che il Credo Militante la arresti di nuovo nel tempio, così lei non può assistere al funerale di [[myrcella-baratheon|Myrcella]]. Al funerale Tommen dice a [[jaime-lannister|Jaime]] di incolpare Cersei della morte del principe [[trystane-martell|Trystane]], ma di non essere arrabbiato con lei, e Jaime lo convince ad andare da Cersei. Tommen si scusa con la madre per non essere stato più forte mentre era prigioniera. Avrebbe dovuto abbattere il tempio con l’[[high-sparrow|Alto Passero]] dentro, dice, e le chiede di aiutarlo a essere forte. Cersei lo abbraccia.',
+        en: 'Tommen has ordered his mother, [[cersei-lannister|Cersei]], confined to the Red Keep for fear that the Faith Militant will arrest her again in the sept, so she misses [[myrcella-baratheon|Myrcella]]’s funeral. At the funeral he tells [[jaime-lannister|Jaime]] that he blames Cersei for Prince [[trystane-martell|Trystane]]’s death but is not angry with her, and Jaime persuades him to go to her. Tommen apologises to Cersei for not being stronger while she was a prisoner. He should have torn down the sept with the [[high-sparrow|High Sparrow]] inside, he says, and he asks her to help him be strong. Cersei embraces him.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'La volontà dei Sette', en: 'The will of the Seven' },
+      {
+        it: 'Arrabbiato, Tommen va con la sua Guardia reale dall’[[high-sparrow|Alto Passero]] a pretendere che la madre, [[cersei-lannister|Cersei]], possa visitare la tomba di [[myrcella-baratheon|Myrcella]] nel Grande Tempio. L’Alto Passero rifiuta: Cersei non è stata assolta dalle altre accuse. Tommen lo accusa di presunzione, visto che Cersei ha già espiato. L’Alto Passero loda l’amore di Cersei per il figlio come l’amore della Madre, dice di eseguire soltanto la volontà dei Sette ed esorta Tommen a cercare in loro la saggezza. Tommen se ne va meno arrabbiato, e meno sicuro.',
+        en: 'Angry, Tommen goes with his Kingsguard to the [[high-sparrow|High Sparrow]] to demand that his mother, [[cersei-lannister|Cersei]], may visit [[myrcella-baratheon|Myrcella]]’s resting place in the Great Sept. The High Sparrow refuses: Cersei has not been cleared of the other charges against her. Tommen calls him self-righteous, since Cersei has already atoned. The High Sparrow praises Cersei’s love for her son as the love of the Mother, says he only carries out the will of the Seven and urges Tommen to turn to them for wisdom. Tommen leaves less angry, and less certain.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'La camminata di Margaery', en: 'The walk Margaery faces' },
+      {
+        it: 'Il Gran Maestro [[pycelle|Pycelle]] consiglia a Tommen di assecondare l’[[high-sparrow|Alto Passero]] e il Credo Militante, finché non entra [[cersei-lannister|Cersei]], che manda via Pycelle. Tommen dice alla madre che la Corona non deve inimicarsi ancora i passeri, per paura che facciano del male a [[margaery-tyrell|Margaery]]. Cersei gli ricorda come l’hanno umiliata, fa leva sul suo amore per Margaery e dice che l’Alto Passero non rispetta né re né regine. Allora Tommen le rivela un segreto che l’Alto Passero gli ha confidato: Margaery dovrà compiere la camminata dell’espiazione.',
+        en: 'Grand Maester [[pycelle|Pycelle]] advises Tommen to accommodate the [[high-sparrow|High Sparrow]] and the Faith Militant, until [[cersei-lannister|Cersei]] comes in and sends Pycelle away. Tommen tells his mother that the crown should not antagonise the sparrows further, for fear they will harm [[margaery-tyrell|Margaery]]. Cersei reminds him how they humiliated her, plays on his love for Margaery, and says that the High Sparrow respects no king or queen. Tommen then tells her a secret the High Sparrow has shared with him: Margaery is to make a walk of atonement.',
+      },
+    ),
+    onScreen(
+      [56, 326],
+      { it: 'La Corona e la Fede', en: 'The crown and the Faith' },
+      {
+        it: 'L’[[high-sparrow|Alto Passero]] permette a Tommen di vedere [[margaery-tyrell|Margaery]] in cella, e Tommen si sorprende nel sentirla parlare bene dell’Alto Passero e con rimorso della sua vanità passata. Si accorge di essere d’accordo con lei. Quando l’esercito dei Tyrell raggiunge il Grande Tempio per fermare la camminata dell’espiazione di Margaery, Tommen esce dal tempio con la Guardia reale, che ora porta sul petto la stella a sette punte, e dichiara che la Corona e la Fede sono i due pilastri del regno. La folla esulta. Poi, nella sala del trono, caccia [[jaime-lannister|Jaime]] dalla Guardia reale: un attacco alla Fede è un attacco alla Corona.',
+        en: 'The [[high-sparrow|High Sparrow]] lets Tommen see [[margaery-tyrell|Margaery]] in her cell, and Tommen is surprised to hear her speak well of the High Sparrow and with regret of her past vanity. He finds that he agrees with her. When the Tyrell army reaches the Great Sept to stop Margaery’s walk of atonement, Tommen comes out of the sept with his Kingsguard, the seven-pointed star now on their breastplates, and declares that the crown and the Faith are the two pillars of the realm. The crowd cheers. In the throne room he then dismisses [[jaime-lannister|Jaime]] from the Kingsguard: an attack on the Faith is an attack on the crown.',
+      },
+    ),
+    onScreen(
+      [58, 344],
+      { it: 'Un annuncio reale', en: 'A royal announcement' },
+      {
+        it: 'Nella sala del trono, davanti a una folla, re Tommen fa un annuncio. [[kevan-lannister|Kevan]] ha tenuto lontana da lui la madre, [[cersei-lannister|Cersei]], e l’ha mandata in galleria. La Corona e la Fede sono i due pilastri che reggono il mondo, dice, e se uno cade cade anche l’altro. I processi di [[loras-tyrell|Loras Tyrell]] e di Cersei si terranno nel Grande Tempio il primo giorno della Festa della Madre. Dopo aver pregato e riflettuto, Tommen vieta il processo per combattimento nei Sette Regni: Loras e Cersei saranno giudicati da sette septon, come nei primi tempi della Fede.',
+        en: 'In the throne room, before a crowd, King Tommen makes an announcement. [[kevan-lannister|Kevan]] has kept his mother, [[cersei-lannister|Cersei]], from his side and sent her to the gallery. The crown and the Faith are the two pillars that hold up the world, he says, and if one falls so does the other. The trials of [[loras-tyrell|Loras Tyrell]] and of Cersei will be held in the Great Sept on the first day of the Festival of the Mother. After prayer and reflection, Tommen forbids trial by combat in the Seven Kingdoms: Loras and Cersei will be judged by seven septons, as in the Faith’s earlier days.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'La finestra', en: 'The window' },
+      {
+        it: 'Il giorno dei processi, ser [[gregor-clegane|Gregor]] impedisce a Tommen di lasciare le sue stanze per andare al Grande Tempio. Dalla finestra Tommen vede il tempio esplodere nell’altofuoco. Quando gli dicono dei morti, tra cui la moglie [[margaery-tyrell|Margaery]], si toglie la corona, la posa e con calma si getta dalla finestra. La madre, [[cersei-lannister|Cersei]], fa bruciare il suo corpo e seppellirne le ceneri dove sorgeva il tempio, perché riposi con il fratello, la sorella e il nonno.',
+        en: 'On the day of the trials, Ser [[gregor-clegane|Gregor]] keeps Tommen from leaving his rooms for the Great Sept. From his window Tommen watches the sept explode in wildfire. Told of the dead, his wife [[margaery-tyrell|Margaery]] among them, he takes off his crown, sets it down and calmly steps out of the window to his death. His mother, [[cersei-lannister|Cersei]], has his body burned and his ashes buried where the sept stood, so that he may rest with his brother, his sister and his grandfather.',
+      },
+    ),
+    inBooks(
+      [60, 344],
+      { it: 'Tempo con la madre', en: 'Time with his mother' },
+      {
+        it: 'Tommen non partecipa al concilio ristretto del prozio [[kevan-lannister|Kevan]], il lord reggente. Kevan ritiene più gentile lasciare che il ragazzo passi più tempo possibile con la madre, [[cersei-lannister|Cersei]], prima del processo. Quella sera Kevan cena con entrambi nelle stanze di Cersei. Cersei chiede che il figlio di [[taena-merryweather|Taena Merryweather]] venga portato a corte come compagno di Tommen. Durante il pasto una novizia viene a dire a Kevan che il Gran Maestro [[pycelle|Pycelle]] lo sta cercando.',
+        en: 'Tommen is not at the small council of his great-uncle [[kevan-lannister|Kevan]], the Lord Regent. Kevan thinks it kinder to let the boy spend as much time as he can with his mother, [[cersei-lannister|Cersei]], before her trial. That evening Kevan dines with them both in Cersei’s chambers. Cersei asks that [[taena-merryweather|Taena Merryweather]]’s son be brought to court as a companion for Tommen. During the meal a novice comes to tell Kevan that Grand Maester [[pycelle|Pycelle]] is asking for him.',
+      },
+    ),
   ],
   'lancel-lannister': [
     onScreen(
@@ -6232,6 +6476,31 @@ export const season1Chronicles = {
       {
         it: 'Lancel ora è lord di Darry, ma prega e dorme nel tempio del castello e digiuna dalla morte del vecchio Alto Septon. Quando arriva [[jaime-lannister|Jaime]], tre passeri armati sbarrano il tempio, e Lancel lo fa entrare. Lancel racconta che il padre [[kevan-lannister|Kevan]] è partito dopo un litigio. Lancel non consumerà il proprio matrimonio. Confessa di aver servito il vino che portò alla morte di re [[robert-baratheon|Robert]], e di essere stato a letto con [[cersei-lannister|Cersei]]. Lancel vuole rinunciare a Darry e andare ad Approdo del Re a pronunciare i voti come uno dei Figli del Guerriero.',
         en: 'Lancel is now Lord of Darry, but he prays and sleeps in the castle sept and has fasted since the old High Septon died. When [[jaime-lannister|Jaime]] arrives, three armed sparrows bar the sept, and Lancel lets him in. Lancel says that his father [[kevan-lannister|Kevan]] left after they quarrelled. Lancel will not consummate his own marriage. He confesses that he served the wine that led to King [[robert-baratheon|Robert]]’s death, and that he slept with [[cersei-lannister|Cersei]]. Lancel means to give up Darry and go to King’s Landing to swear his vows as one of the Warrior’s Sons.',
+      },
+    ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [58, 344],
+      { it: 'Un ordine, non una richiesta', en: 'A command, not a request' },
+      {
+        it: 'Lancel guida il Credo Militante nella Fortezza Rossa e dice a [[cersei-lannister|Cersei]] che l’[[high-sparrow|Alto Passero]] vuole parlarle nel Grande Tempio. Cersei rifiuta, e Lancel la avverte che è un ordine, non una richiesta. Lei dice che l’Alto Passero le ha promesso di poter restare nella Fortezza Rossa fino al processo; Lancel risponde che nessuna promessa del genere è stata fatta. Quando ser [[gregor-clegane|Gregor]] strappa la testa a uno dei passeri, Lancel e i suoi uomini si ritirano.',
+        en: 'Lancel leads the Faith Militant into the Red Keep and tells [[cersei-lannister|Cersei]] that the [[high-sparrow|High Sparrow]] wishes to speak with her in the Great Sept. Cersei refuses, and Lancel warns her that it is a command, not a request. She says that the High Sparrow promised she could stay in the Red Keep until her trial; Lancel answers that no such promise was made. When Ser [[gregor-clegane|Gregor]] tears the head off one of the sparrows, Lancel and his men stand down.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Sotto il tempio', en: 'Beneath the sept' },
+      {
+        it: 'Il giorno dei processi, Lancel dice all’[[high-sparrow|Alto Passero]] che [[cersei-lannister|Cersei]] non ha lasciato la Fortezza Rossa, e viene mandato a prenderla. Un bambino, uno degli uccelletti di [[qyburn|Qyburn]], lo attira nei cunicoli sotto il Grande Tempio e lo pugnala alla schiena. Senza più l’uso delle gambe, Lancel trova una riserva di altofuoco con accanto tre candele che si consumano. Striscia verso le candele per spegnerle, ma l’altofuoco si accende prima che le raggiunga.',
+        en: 'On the day of the trials, Lancel tells the [[high-sparrow|High Sparrow]] that [[cersei-lannister|Cersei]] has not left the Red Keep, and is sent to fetch her. A child, one of [[qyburn|Qyburn]]’s little birds, lures him down into the tunnels beneath the Great Sept and stabs him in the back. Unable to move his legs, Lancel finds a cache of wildfire with three candles burning down beside it. He crawls toward them to put them out, but the wildfire ignites before he reaches them.',
+      },
+    ),
+    inBooks(
+      [50, 337],
+      { it: 'La scorta della regina', en: 'The queen’s escort' },
+      {
+        it: 'Lancel, ora uno dei Figli del Guerriero, fa parte della scorta che conduce la cugina [[cersei-lannister|Cersei]] fuori dal Grande Tempio per la camminata dell’espiazione, con grande disgusto di lei. Rasata e spogliata, Cersei viene portata nel cortile mentre le septa gridano i suoi peccati alla folla. Poi cammina nuda per la città fino alla Fortezza Rossa, dove crolla oltre i cancelli e [[qyburn|Qyburn]] le presenta il suo nuovo campione.',
+        en: 'Lancel, now one of the Warrior’s Sons, is part of the escort that leads his cousin [[cersei-lannister|Cersei]] out of the Great Sept for her walk of atonement, much to her disgust. Shorn and stripped, she is brought to the courtyard while septas call out her sins to the crowd. Then she walks naked through the city to the Red Keep, where she collapses inside the gates and [[qyburn|Qyburn]] presents her new champion.',
       },
     ),
   ],
@@ -6966,6 +7235,15 @@ export const season1Chronicles = {
         en: 'In Meereen, after [[daenerys-targaryen|Daenerys]] has flown away on [[drogon|Drogon]], [[daario-naharis|Daario Naharis]] leaves [[tyrion-lannister|Tyrion]] to keep the city in order with [[grey-worm|Grey Worm]] and [[missandei|Missandei]]. As Tyrion watches Daario and [[jorah-mormont|Jorah Mormont]] ride out to search for Daenerys, Varys calmly walks up to Tyrion and teases Tyrion for abandoning Varys in Volantis. Varys is pleased to see Tyrion already settling into a role that suits Tyrion. Varys reminds Tyrion that Tyrion has experience running a city full of people trying to kill each other, and lets Tyrion understand that Varys and his informers are there to help.',
       },
     ),
+    // The sixth stage, King’s Landing (#1972).
+    inBooks(
+      [60, 344],
+      { it: 'Di nuovo nella Fortezza Rossa', en: 'Back in the Red Keep' },
+      {
+        it: 'Varys è tornato in segreto nella Fortezza Rossa. Quando il lord reggente, [[kevan-lannister|Kevan]], risponde a una convocazione nelle stanze del Gran Maestro [[pycelle|Pycelle]], Varys lo colpisce al petto con un dardo di balestra; Pycelle è già morto. Varys dice a Kevan, morente, di non volergli male, ma Kevan stava rimediando ai danni di [[cersei-lannister|Cersei]] e tenendo unito il regno attorno a re [[tommen-baratheon|Tommen]]. La sua morte metterà i Tyrell e Cersei gli uni contro l’altra, mentre il principe [[young-griff|Aegon]], che Kevan crede ucciso in fasce, conquista il regno. Varys ha cresciuto Aegon nella convinzione che regnare sia un dovere, non un diritto. Poi chiama i suoi uccelletti a finire Kevan.',
+        en: 'Varys is back in the Red Keep in secret. When the Lord Regent, [[kevan-lannister|Kevan]], answers a summons to Grand Maester [[pycelle|Pycelle]]’s chambers, Varys shoots him in the chest with a crossbow; Pycelle is already dead. Varys tells the dying Kevan that he bears him no ill will, but Kevan was undoing [[cersei-lannister|Cersei]]’s harm and holding the realm together behind King [[tommen-baratheon|Tommen]]. His death will set the Tyrells and Cersei against each other while Prince [[young-griff|Aegon]], whom Kevan believes killed as a babe, wins the realm. Varys has raised Aegon to know that ruling is a duty, not a right. Then he calls his little birds to finish Kevan.',
+      },
+    ),
   ],
   'pycelle': [
     inBoth(
@@ -7134,6 +7412,42 @@ export const season1Chronicles = {
       {
         it: 'Una septa si presenta a corte per annunciare che [[margaery-tyrell|Margaery]] e le sue cugine sono trattenute nel Grande Tempio di Baelor. Davanti alla septa Pycelle ammette a malincuore che Margaery gli ha fatto preparare spesso il tè della luna. Poi la Fede imprigiona anche [[cersei-lannister|Cersei]]. Ora sono Pycelle e [[harys-swyft|Harys Swift]] a governare il regno: escludono [[qyburn|Qyburn]] dal concilio ristretto e mandano a chiamare [[kevan-lannister|Kevan Lannister]] perché assuma la reggenza.',
         en: 'A septa comes to court to announce that [[margaery-tyrell|Margaery]] and her cousins are held at the Great Sept. Pycelle reluctantly admits before the septa that Margaery has often had him mix moon tea. Then the Faith imprisons [[cersei-lannister|Cersei]] as well. Pycelle and [[harys-swyft|Harys Swyft]] now govern the realm: they take [[qyburn|Qyburn]] off the small council and send for [[kevan-lannister|Kevan Lannister]] to take up the regency.',
+      },
+    ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [53, 344],
+      {
+        it: 'Un Lord Comandante nel concilio',
+        en: 'A Lord Commander on the council',
+      },
+      {
+        it: 'Al concilio ristretto Pycelle si lamenta di [[qyburn|Qyburn]] e dei suoi esperimenti. Ser [[kevan-lannister|Kevan]] presiede come Primo Cavaliere, con Pycelle e lord [[mace-tyrell|Mace Tyrell]], mentre lady [[olenna-tyrell|Olenna]] perora la causa dei nipoti. [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]] e ser [[gregor-clegane|Gregor]] entrano, e Pycelle sobbalza. Quando Jaime rivendica un seggio come Lord Comandante della Guardia reale, Pycelle ammette che un Lord Comandante sedette nel concilio, ma solo sotto il Re Folle. Kevan e il concilio escono.',
+        en: 'At the small council Pycelle complains about [[qyburn|Qyburn]] and his experiments. Ser [[kevan-lannister|Kevan]] presides as Hand, with Pycelle and Lord [[mace-tyrell|Mace Tyrell]], while Lady [[olenna-tyrell|Olenna]] pleads for her grandchildren. [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]] and Ser [[gregor-clegane|Gregor]] walk in, startling Pycelle. When Jaime claims a seat as Lord Commander of the Kingsguard, Pycelle grants that a Lord Commander once sat on the council, but only under the Mad King. Kevan and the council walk out.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Consigli al re', en: 'Advice for the king' },
+      {
+        it: 'Pycelle sta consigliando a re [[tommen-baratheon|Tommen]] di assecondare l’[[high-sparrow|Alto Passero]] e il Credo Militante quando entra [[cersei-lannister|Cersei]]. La regina madre chiede a Pycelle di lasciarla sola con il figlio, con il pretesto di sapere delle ultime riunioni del concilio ristretto, e Pycelle se ne va. Sola con Tommen, Cersei lo mette contro l’Alto Passero e scopre che [[margaery-tyrell|Margaery]] dovrà compiere la camminata dell’espiazione.',
+        en: 'Pycelle is advising King [[tommen-baratheon|Tommen]] to accommodate the [[high-sparrow|High Sparrow]] and the Faith Militant when [[cersei-lannister|Cersei]] walks in. She asks Pycelle to leave her alone with her son, on the pretext of hearing about the latest meetings of the small council, and Pycelle goes. Alone with Tommen, Cersei turns him against the High Sparrow and learns that [[margaery-tyrell|Margaery]] is to make a walk of atonement.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Il sussurro di un bambino', en: 'A child’s whisper' },
+      {
+        it: 'Mentre Pycelle si avvia ai processi nel Grande Tempio, un bambino lo ferma e gli sussurra qualcosa all’orecchio. Pycelle segue un altro degli uccelletti di [[qyburn|Qyburn]] in una stanza, dove Qyburn lo aspetta. Qyburn si scusa con Pycelle per il disturbo. Poi una folla di bambini circonda Pycelle e lo pugnala più e più volte, finché non muore.',
+        en: 'As Pycelle sets out for the trials in the Great Sept, a small child stops him and whispers in his ear. Pycelle follows another of [[qyburn|Qyburn]]’s little birds into a room, where Qyburn is waiting. Qyburn apologises to Pycelle for the inconvenience. Then a crowd of children surrounds Pycelle and stabs him again and again until he is dead.',
+      },
+    ),
+    inBooks(
+      [60, 344],
+      { it: 'La paura dei Tyrell', en: 'Afraid of the Tyrells' },
+      {
+        it: 'Pycelle siede nel concilio ristretto del lord reggente, [[kevan-lannister|Kevan]]. Propone di comprare la Compagnia Dorata, ma [[harys-swyft|Harys Swift]] risponde che il tesoro è quasi vuoto. Dopo la riunione Pycelle chiede a Kevan delle guardie, temendo che [[mace-tyrell|Mace Tyrell]] voglia fargli del male per il ruolo che ha avuto nelle accuse di [[cersei-lannister|Cersei]] contro [[margaery-tyrell|Margaery]]. Kevan non gli dà retta. Quella notte una convocazione a nome di Pycelle porta Kevan nelle sue stanze, dove Kevan trova il Gran Maestro morto al tavolo e [[varys|Varys]] che lo aspetta con una balestra.',
+        en: 'Pycelle sits on the small council of the Lord Regent, [[kevan-lannister|Kevan]]. He suggests buying off the Golden Company, but [[harys-swyft|Harys Swyft]] answers that the treasury is nearly empty. After the meeting Pycelle asks Kevan for guards, afraid that [[mace-tyrell|Mace Tyrell]] means him harm for his part in [[cersei-lannister|Cersei]]’s charges against [[margaery-tyrell|Margaery]]. Kevan dismisses his fears. That night a summons in Pycelle’s name brings Kevan to his chambers, where Kevan finds the Grand Maester dead at his table and [[varys|Varys]] waiting with a crossbow.',
       },
     ),
   ],
@@ -8255,6 +8569,23 @@ export const season1Chronicles = {
         en: 'Lord [[aurane-waters|Aurane Waters]] comes back from Dragonstone with word that the fortress has fallen. Loras was grievously wounded in the assault: boiling oil was poured on him from the walls, and he lies dying. Aurane holds Loras responsible for turning the battle into a massacre, in which thousands of the crown’s soldiers died storming the keep. [[cersei-lannister|Cersei]] carries the news to Loras’s sister [[margaery-tyrell|Margaery]] herself, and Margaery orders Cersei out.',
       },
     ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [54, 344],
+      { it: 'Il futuro di casa Tyrell', en: 'The future of House Tyrell' },
+      {
+        it: 'L’[[high-sparrow|Alto Passero]] permette a [[margaery-tyrell|Margaery]] di visitare il fratello in cella. Margaery trova Loras disteso a terra, abbattuto. Ha perso la volontà di resistere, vuole solo che la prigionia finisca e la implora di aiutarlo. Margaery dice a Loras di restare forte, perché è il futuro di casa Tyrell, e lo avverte che l’Alto Passero sta cercando di usarli per spezzarsi a vicenda.',
+        en: 'The [[high-sparrow|High Sparrow]] lets [[margaery-tyrell|Margaery]] visit her brother in his cell. She finds Loras lying dejected on the floor. He has lost the will to resist, wants only for his imprisonment to end, and begs her to help him. Margaery tells Loras to stay strong, because he is the future of House Tyrell, and warns him that the High Sparrow is trying to use them to break each other.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Fratello della Fede', en: 'Brother of the Faith' },
+      {
+        it: 'Loras viene portato davanti all’[[high-sparrow|Alto Passero]] nel Grande Tempio per il processo. Invece di affrontarlo, confessa le sue colpe e chiede di dedicare la vita alla Fede. Quando gli dicono che dovrà rinunciare al nome della famiglia e ad Alto Giardino, Loras accetta in lacrime. I passeri gli incidono sulla fronte la stella a sette punte mentre il padre, [[mace-tyrell|Mace]], cerca di raggiungerlo e la sorella, [[margaery-tyrell|Margaery]], trattiene Mace. Poco dopo l’altofuoco esplode sotto il tempio e lo distrugge con tutti quelli che sono dentro.',
+        en: 'Loras is brought before the [[high-sparrow|High Sparrow]] in the Great Sept for his trial. Instead of standing trial, he confesses his crimes and asks to devote his life to the Faith. Told that this means giving up his family name and his claim to Highgarden, Loras agrees in tears. The sparrows carve the seven-pointed star into his forehead while his father, [[mace-tyrell|Mace]], tries to reach him and his sister, [[margaery-tyrell|Margaery]], holds Mace back. Soon after, wildfire beneath the sept explodes and destroys it with everyone inside.',
+      },
+    ),
   ],
   'masha-heddle': [
     inBoth(
@@ -8465,6 +8796,31 @@ export const season1Chronicles = {
       {
         it: 'Le urla di Gregor si sentono in tutta la Fortezza Rossa, dalle stanze del Gran Maestro [[pycelle|Pycelle]]. Gregor è stato ferito da una lancia avvelenata durante il duello, e [[tywin-lannister|Tywin]] ha ordinato a Pycelle di guarirlo, perché a ucciderlo sia il boia del re e non il veleno. Tywin spera così di placare Dorne e casa Martell, che con ogni probabilità saranno indignati per la morte del principe Oberyn. Anche [[jaime-lannister|Jaime]], nel cortile, sente le urla.',
         en: 'Gregor’s screams carry through the Red Keep from Grand Maester [[pycelle|Pycelle]]’s solar. Gregor was wounded by a poisoned spear in the fight, and [[tywin-lannister|Tywin]] has ordered Pycelle to heal him, so that the king’s headsman can execute him rather than let the poison kill him. Tywin hopes this will placate Dorne and House Martell, who are likely to be outraged by Prince Oberyn’s death. [[jaime-lannister|Jaime]] hears the screams from the yard outside.',
+      },
+    ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [52, 344],
+      { it: 'Fuori dalla taverna', en: 'Outside the tavern' },
+      {
+        it: 'In una taverna di Approdo del Re, un ubriaco si vanta di aver schernito [[cersei-lannister|Cersei]] durante la camminata dell’espiazione, tra le risate degli altri avventori. Quando esce a orinare contro un muro, ser Gregor, ora la guardia silenziosa di Cersei, lo affronta e lo uccide sbattendogli la testa contro il muro. Poi Gregor torna al fianco di Cersei.',
+        en: 'In a tavern in King’s Landing, a drunk man boasts of having taunted [[cersei-lannister|Cersei]] during her walk of atonement, to the great amusement of the other drinkers. When he goes outside to relieve himself against a wall, Ser Gregor, now Cersei’s silent guard, confronts him and kills him by smashing his head against the wall. Then Gregor goes back to Cersei’s side.',
+      },
+    ),
+    onScreen(
+      [58, 344],
+      { it: 'Contro il Credo Militante', en: 'Against the Faith Militant' },
+      {
+        it: 'Il Credo Militante entra nella Fortezza Rossa per portare [[cersei-lannister|Cersei]] dall’[[high-sparrow|Alto Passero]], guidato da fratello [[lancel-lannister|Lancel]]. Cersei si rifiuta di andare, e ser Gregor sbarra loro la strada. Lancel dice a Cersei di ordinare a Gregor di farsi da parte, o ci sarà violenza, ma lei non lo fa. Uno dei passeri colpisce Gregor al petto, trapassandogli l’armatura senza che sembri ferito, e Gregor strappa la testa all’uomo. Lancel e i suoi uomini si ritirano.',
+        en: 'The Faith Militant come into the Red Keep to take [[cersei-lannister|Cersei]] to the [[high-sparrow|High Sparrow]], led by Brother [[lancel-lannister|Lancel]]. Cersei refuses to go, and Ser Gregor stands in their way. Lancel tells Cersei to order Gregor aside or there will be violence, but she will not. One of the sparrows strikes Gregor in the chest, piercing his armour without seeming to harm him, and Gregor rips the man’s head off. Lancel and his men stand down.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Dietro la porta', en: 'Behind the door' },
+      {
+        it: 'Il giorno dei processi, ser Gregor impedisce a re [[tommen-baratheon|Tommen]] di lasciare le sue stanze per andare al Grande Tempio. Dopo la distruzione del tempio, [[cersei-lannister|Cersei]] fa visita alla septa [[unella|Unella]], legata a un tavolo in una cella della Fortezza Rossa, e le dice che non morirà ancora per molto tempo. Poi Cersei fa entrare Gregor. Gregor si toglie l’elmo, Unella urla davanti a ciò che vede, e Cersei chiude la porta su entrambi.',
+        en: 'On the day of the trials, Ser Gregor keeps King [[tommen-baratheon|Tommen]] from leaving his rooms for the Great Sept. After the sept is destroyed, [[cersei-lannister|Cersei]] visits Septa [[unella|Unella]], strapped to a table in a cell of the Red Keep, and tells her that she will not die for a long time. Then Cersei lets Gregor in. He takes off his helmet, Unella screams at what she sees, and Cersei shuts the door on them both.',
       },
     ),
   ],

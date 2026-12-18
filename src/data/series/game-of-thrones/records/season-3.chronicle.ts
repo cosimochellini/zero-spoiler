@@ -583,6 +583,39 @@ export const season3Chronicles = {
         en: 'At the wake for [[tywin-lannister|Lord Tywin]] in the Great Sept, Olenna stands with her son [[mace-tyrell|Mace]] when [[cersei-lannister|Cersei]] tells him that the post of master of coin, meant for his uncle Garth, has gone to [[gyles-rosby|Gyles Rosby]]. Olenna remarks on the terrible smell in the sept. Cersei would like nothing better than to be rid of the clever old woman, but Olenna says she will not leave until her granddaughter [[margaery-tyrell|Margaery]] is wed to [[tommen-baratheon|Tommen]].',
       },
     ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [53, 344],
+      { it: 'La regina legittima', en: 'The rightful queen' },
+      {
+        it: 'Olenna partecipa al concilio ristretto di ser [[kevan-lannister|Kevan]] per chiedere la liberazione dei nipoti, [[margaery-tyrell|Margaery]] e [[loras-tyrell|Loras]]. [[cersei-lannister|Cersei]] entra con [[jaime-lannister|Jaime]] e ser [[gregor-clegane|Gregor]], e rivendica il suo posto di regina. Olenna la corregge: la regina è quella sposata con il re, ed è Margaery. Quando Cersei e Jaime avanzano le loro pretese, Kevan e il concilio escono dalla sala.',
+        en: 'Olenna attends the small council of Ser [[kevan-lannister|Kevan]] to press for the release of her grandchildren, [[margaery-tyrell|Margaery]] and [[loras-tyrell|Loras]]. [[cersei-lannister|Cersei]] walks in with [[jaime-lannister|Jaime]] and Ser [[gregor-clegane|Gregor]], and claims her place as the queen. Olenna corrects her: the queen is the one married to the king, and that is Margaery. When Cersei and Jaime press their own demands, Kevan and the council walk out of the hall.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Meglio il loro sangue', en: 'Better their blood' },
+      {
+        it: 'Olenna è con ser [[kevan-lannister|Kevan]] e [[jaime-lannister|Jaime]] quando [[cersei-lannister|Cersei]] rivela che l’[[high-sparrow|Alto Passero]] vuole costringere [[margaery-tyrell|Margaery]] alla camminata dell’espiazione. Olenna inorridisce. Jaime propone che l’esercito dei Tyrell entri in città e circondi il Grande Tempio mentre i soldati Lannister si fanno da parte. Olenna accetta: qualunque cosa facciano, si verserà sangue, e allora è meglio che sia quello dei passeri anziché il loro.',
+        en: 'Olenna is with Ser [[kevan-lannister|Kevan]] and [[jaime-lannister|Jaime]] when [[cersei-lannister|Cersei]] tells them that the [[high-sparrow|High Sparrow]] means to make [[margaery-tyrell|Margaery]] walk in atonement. Olenna is horrified. Jaime proposes that the Tyrell army march into the city and surround the Great Sept while the Lannister soldiers stand aside. Olenna agrees: blood will be shed whatever they do, so it had better be the sparrows’ blood than their own.',
+      },
+    ),
+    onScreen(
+      [56, 326],
+      { it: 'Battuti', en: 'Beaten' },
+      {
+        it: 'Olenna arriva al Grande Tempio in lettiga con l’esercito dei Tyrell, guidato dal figlio, [[mace-tyrell|Mace]], e da ser [[jaime-lannister|Jaime]], per fermare la camminata dell’espiazione di [[margaery-tyrell|Margaery]]. L’[[high-sparrow|Alto Passero]] annuncia che Margaery ha espiato portando un’altra anima alla Fede, e re [[tommen-baratheon|Tommen]] esce dal tempio per proclamare unite la Corona e la Fede. Quando Mace chiede che cosa stia succedendo, Olenna risponde disgustata che l’Alto Passero li ha battuti.',
+        en: 'Olenna comes to the Great Sept in a litter with the Tyrell army, led by her son, [[mace-tyrell|Mace]], and Ser [[jaime-lannister|Jaime]], to stop [[margaery-tyrell|Margaery]]’s walk of atonement. The [[high-sparrow|High Sparrow]] announces that Margaery has atoned by bringing another into the Faith, and King [[tommen-baratheon|Tommen]] comes out of the sept to proclaim the crown and the Faith united. When Mace asks what is happening, Olenna answers in disgust that the High Sparrow has beaten them.',
+      },
+    ),
+    onScreen(
+      [57, 344],
+      { it: 'Lasciare la capitale', en: 'Leaving the capital' },
+      {
+        it: 'Olenna incontra la nipote [[margaery-tyrell|Margaery]] sotto gli occhi della septa [[unella|Unella]], che Olenna insulta. Margaery difende la septa, parla della misericordia degli dèi e si rifiuta di lasciare re [[tommen-baratheon|Tommen]] per tornare ad Alto Giardino. Esorta invece Olenna a tornare a casa, e le fa scivolare in mano un foglio. Da sola, Olenna vi trova disegnata una rosa. Più tardi [[cersei-lannister|Cersei]] chiede a Olenna di restare e salvare la loro alleanza. Olenna accusa Cersei di aver armato la Fede, le dice che non le resta nessun amico e annuncia che lascerà la città appena possibile.',
+        en: 'Olenna meets her granddaughter [[margaery-tyrell|Margaery]] under the eyes of Septa [[unella|Unella]], whom Olenna insults. Margaery defends the septa, speaks of the gods’ mercy and refuses to leave King [[tommen-baratheon|Tommen]]’s side for Highgarden. She urges Olenna to go home instead, and slips a paper into her hand. Alone, Olenna finds a rose drawn on it. Later [[cersei-lannister|Cersei]] asks Olenna to stay and save their alliance. Olenna blames Cersei for arming the Faith, tells her that she has no friends left, and says she will leave the city as soon as she can.',
+      },
+    ),
   ],
   'megga-tyrell': [
     inBooks(
@@ -1367,6 +1400,39 @@ export const season3Chronicles = {
       {
         it: 'Dopo due giorni in cui a [[cersei-lannister|Cersei]] è stato impedito di dormire, Qyburn va da lei in cella. Non può riportarla a casa: sarà processata per omicidio, tradimento e fornicazione, dallo stesso tribunale di [[margaery-tyrell|Margaery]]. Qyburn ha consegnato il [[blue-bard|Bardo Blu]] alla Fede, e sotto la loro tortura il cantore canta ancora la canzone che gli hanno insegnato Qyburn e Cersei. Dalla caduta di Cersei, Qyburn è stato escluso dal concilio ristretto, ma dirige ancora gli informatori. Qyburn dice che il proprio campione è pronto, e su ordine di Cersei scrive a [[jaime-lannister|Jaime]], supplicandolo di venire a salvarla.',
         en: 'After two days in which [[cersei-lannister|Cersei]] has been kept from sleep in her cell, Qyburn comes to her. He cannot take her home: she will be tried for murder, treason and fornication, by the same court as [[margaery-tyrell|Margaery]]. Qyburn has handed the [[blue-bard|Blue Bard]] to the Faith, and under their torture the singer still sings the song Qyburn and Cersei taught him. Since her fall, Qyburn has been put off the small council, though he still runs the whisperers. Qyburn says his champion is ready, and at Cersei’s bidding he writes to [[jaime-lannister|Jaime]], begging Jaime to come and save her.',
+      },
+    ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [53, 344],
+      { it: 'Gli uccelletti di Varys', en: 'Varys’s birds' },
+      {
+        it: 'Qyburn si conquista i bambini che un tempo spiavano per [[varys|Varys]] con prugne candite di Dorne. [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]] e ser [[gregor-clegane|Gregor]] lo raggiungono, e Cersei ordina a Qyburn di far raccogliere ai suoi uccelletti notizie da Dorne, da Alto Giardino e dal Nord, e da ovunque si complotti contro di loro. Al concilio ristretto il Gran Maestro [[pycelle|Pycelle]] si lamenta di Qyburn e dei suoi esperimenti.',
+        en: 'Qyburn wins over the children who once spied for [[varys|Varys]] with candied plums from Dorne. [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]] and Ser [[gregor-clegane|Gregor]] join him, and Cersei tells Qyburn to have his little birds gather word from Dorne, Highgarden and the North, and from anywhere else people are plotting against them. At the small council, Grand Maester [[pycelle|Pycelle]] complains about Qyburn and his experiments.',
+      },
+    ),
+    onScreen(
+      [58, 344],
+      { it: 'Più di una voce', en: 'More than a rumour' },
+      {
+        it: 'Qyburn avverte [[cersei-lannister|Cersei]] che il Credo Militante è stato fatto entrare nella Fortezza Rossa e chiede di vederla. Più tardi segue Cersei e ser [[gregor-clegane|Gregor]] nella sala del trono, dove re [[tommen-baratheon|Tommen]] vieta il processo per combattimento, rovinando il piano di Cersei di far combattere Gregor per lei. Mentre Tommen esce, Qyburn dice a Cersei, sconvolta, che i suoi uccelletti hanno indagato su una vecchia voce di cui lei gli aveva parlato, e che è molto più di una voce.',
+        en: 'Qyburn tells [[cersei-lannister|Cersei]] that the Faith Militant have been let into the Red Keep and demand to see her. Later he follows Cersei and Ser [[gregor-clegane|Gregor]] into the throne room, where King [[tommen-baratheon|Tommen]] forbids trial by combat, ruining Cersei’s plan to have Gregor fight for her. As Tommen leaves, Qyburn tells the shaken Cersei that his little birds have looked into an old rumour she told him about, and that it is much more than a rumour.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Primo Cavaliere della regina', en: 'Hand of the Queen' },
+      {
+        it: 'Il giorno dei processi, Qyburn attende in una stanza il Gran Maestro [[pycelle|Pycelle]], condotto lì da uno dei suoi uccelletti. Qyburn si scusa per il disturbo, e i bambini pugnalano Pycelle a morte. Dopo la distruzione del Grande Tempio e la morte di re [[tommen-baratheon|Tommen]], [[cersei-lannister|Cersei]] ordina a Qyburn di far bruciare il corpo del re e seppellirne le ceneri dove sorgeva il tempio. Nella sala del trono Qyburn, ora suo Primo Cavaliere, proclama Cersei regina dei Sette Regni e le pone la corona sul capo.',
+        en: 'On the day of the trials, Qyburn waits in a room for Grand Maester [[pycelle|Pycelle]], led there by one of his little birds. Qyburn apologises for the inconvenience, and the children stab Pycelle to death. After the Great Sept is destroyed and King [[tommen-baratheon|Tommen]] is dead, [[cersei-lannister|Cersei]] orders Qyburn to have the king’s body burned and the ashes buried where the sept stood. In the throne room Qyburn, now her Hand, proclaims Cersei Queen of the Seven Kingdoms and sets the crown on her head.',
+      },
+    ),
+    inBooks(
+      [50, 337],
+      { it: 'Ser Robert', en: 'Ser Robert' },
+      {
+        it: '[[cersei-lannister|Cersei]] conclude la camminata dell’espiazione, nuda per la città, crollando nel cortile della Fortezza Rossa. Lo zio, [[kevan-lannister|Kevan]], ordina di coprirla, e un cavaliere gigantesco con l’armatura e il mantello bianco della Guardia reale la solleva. Qyburn lo presenta come ser [[robert-strong|Robert Strong]], il campione della regina e di suo figlio, e Cersei ne è molto compiaciuta.',
+        en: '[[cersei-lannister|Cersei]] ends her walk of atonement, naked through the city, by collapsing in the yard of the Red Keep. Her uncle, [[kevan-lannister|Kevan]], orders her covered, and a giant knight in the armour and white cloak of the Kingsguard picks her up. Qyburn presents him as Ser [[robert-strong|Robert Strong]], the champion of the queen and of her son, and Cersei is greatly pleased.',
       },
     ),
   ],

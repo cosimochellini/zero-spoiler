@@ -392,7 +392,7 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       source: EPISODE_48,
       note: 'Show: the King’s Landing synopsis (GOT508): Unella demanding a confession, the water drunk from the floor, Qyburn’s visit, the charges (fornication, treason, incest, Robert’s murder) dismissed as lies, Pycelle summoning Kevan as Hand, Kevan arrived and refusing to visit, Tommen reclusive and not eating, the work going on. The episode page gives Kevan’s return to Cersei I of A Dance with Dragons (site 326), which orders it (#852), as Kevan’s Hand step does.',
     },
-    '50:337': {
+    '50:episode': {
       source: EPISODE_50,
       note: 'Show: the King’s Landing synopsis (GOT510): the confession before the High Sparrow (Lancel admitted, Jaime denied), the trial still to come for incest and regicide, the hair cut short, the naked walk from the Great Sept to the Red Keep with Unella’s bell and six of the Faith Militant, filth and insults, bloody feet; Kevan, Pycelle and Qyburn at the gates, the cloak, the huge new Kingsguard sworn to silence who carries her in. The episode page gives the confession to Cersei I (326) and the walk to Cersei II of A Dance with Dragons (site 337), which orders it (#852), as her status step does.',
     },
@@ -1281,7 +1281,7 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       source: EPISODE_48,
       note: 'Show: the King’s Landing synopsis (GOT508): Qyburn visiting Cersei in her cell, the trial for fornication, treason, incest and Robert’s murder, dismissed as lies, Pycelle summoning Kevan as Hand, Tommen reclusive and not eating, the work continuing on their secret project. The trial for incest and Robert’s murder is told in the books only in Cersei I of A Dance with Dragons (site 326), so the story is ordered there, beside Cersei’s and Kevan’s 48 (#852); Cersei X (269) has only Qyburn’s visit and Pycelle’s raven.',
     },
-    '50:337': {
+    '50:episode': {
       source: EPISODE_50,
       note: 'Show: the King’s Landing synopsis (GOT510): at the end of the walk Kevan, Pycelle and Qyburn waiting at the gates, Qyburn covering Cersei with a cloak, introducing the huge new member of the Kingsguard in golden armour, sworn to silence until all their foes are defeated, and offering to tend her feet as the knight carries her away. The episode page gives the walk to Cersei II of A Dance with Dragons (site 337), which orders it (#852).',
     },

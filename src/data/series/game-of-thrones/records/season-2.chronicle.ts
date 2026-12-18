@@ -1846,6 +1846,47 @@ export const season2Chronicles = {
         en: 'The Faith imprisons Margaery and her cousins in the Great Sept for adultery and high treason. A septa tells the court that Margaery is no maiden, and [[pycelle|Pycelle]] admits he has mixed moon tea for her. In her cell Margaery is stripped and asked every hour to confess. When [[cersei-lannister|Cersei]] comes and promises her a knight of the Kingsguard as champion, Margaery demands her brother [[garlan-tyrell|Garlan]] in place of the wounded [[loras-tyrell|Loras]]. Seeing through Cersei, Margaery calls her a vile schemer and tells her to leave.',
       },
     ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [51, 344],
+      { it: 'La mano della septa', en: 'The septa’s hand' },
+      {
+        it: 'Nella cella sotto il Grande Tempio, Margaery ascolta la septa [[unella|Unella]] che le legge del peccato. Quando Margaery pretende notizie del fratello [[loras-tyrell|Loras]], Unella le risponde che prima deve confessare, e fa per colpirla. L’[[high-sparrow|Alto Passero]] ferma Unella, la manda via e ammette che a volte la septa spinge troppo in là la sua devozione. Anche lui dice a Margaery che deve confessare prima di avere notizie di Loras. Quando lei concede che nessuno è senza peccato, l’Alto Passero le dice che è sulla buona strada, ma che ne ha ancora molta da fare.',
+        en: 'In her cell beneath the Great Sept, Margaery listens to Septa [[unella|Unella]] reading to her about sin. When Margaery demands news of her brother [[loras-tyrell|Loras]], Unella says she must confess first, and moves to strike her. The [[high-sparrow|High Sparrow]] stops Unella, sends her away and admits that the septa sometimes takes her devotion too far. He too tells Margaery that she must confess before she hears of Loras. When she grants that no one is without sin, he says she is on the right path, but has far to go.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'La storia del calzolaio', en: 'The cobbler’s story' },
+      {
+        it: 'La septa [[unella|Unella]] porta Margaery dall’[[high-sparrow|Alto Passero]]. Lui le chiede che cosa farebbe se la lasciasse andare, e lei risponde che tornerebbe dalla famiglia e dal marito, [[tommen-baratheon|Tommen]]. L’Alto Passero le dice che l’attaccamento porta al peccato, e le racconta di quando era un calzolaio che beveva e andava a donne, finché una mattina vide la sua vita per ciò che era e la dedicò ai poveri. Margaery riconosce la storia dal Libro dello Sconosciuto, che Unella le ha letto addosso. Poi l’Alto Passero le permette di visitare [[loras-tyrell|Loras]], e Margaery dice al fratello di restare forte.',
+        en: 'Septa [[unella|Unella]] brings Margaery to the [[high-sparrow|High Sparrow]]. He asks what she would do if he let her go, and she answers that she would return to her family and to her husband, [[tommen-baratheon|Tommen]]. He tells her that attachment leads to sin, and how he was once a cobbler who drank and whored, until one morning he saw his life for what it was and gave it to the poor. Margaery recognises the story from The Book of the Stranger, which Unella has read at her. The High Sparrow then lets her visit [[loras-tyrell|Loras]], and she tells her brother to stay strong.',
+      },
+    ),
+    onScreen(
+      [56, 326],
+      { it: 'Nessuna camminata per la regina', en: 'No walk for the queen' },
+      {
+        it: 'Quando re [[tommen-baratheon|Tommen]] le fa visita in cella, Margaery parla bene dell’[[high-sparrow|Alto Passero]] e con rimorso della sua vanità passata, perfino nell’aiutare i poveri. Il giorno fissato per la sua camminata dell’espiazione, l’esercito dei Tyrell raggiunge il Grande Tempio con il padre, [[mace-tyrell|Mace]], la nonna, [[olenna-tyrell|Olenna]], e ser [[jaime-lannister|Jaime]]. L’Alto Passero annuncia che non ci sarà nessuna camminata: Margaery ha espiato portando un’altra anima alla Fede. Tommen esce dal tempio per stare al fianco di Margaery e dell’Alto Passero, e proclama unite la Corona e la Fede.',
+        en: 'When King [[tommen-baratheon|Tommen]] visits her cell, Margaery speaks well of the [[high-sparrow|High Sparrow]] and with regret of her past vanity, even in helping the poor. On the day set for her walk of atonement, the Tyrell army reaches the Great Sept with her father, [[mace-tyrell|Mace]], her grandmother, [[olenna-tyrell|Olenna]], and Ser [[jaime-lannister|Jaime]]. The High Sparrow announces that there will be no walk: Margaery has atoned by bringing another into the Faith. Tommen comes out of the sept to stand with her and the High Sparrow, and proclaims the crown and the Faith united.',
+      },
+    ),
+    onScreen(
+      [57, 344],
+      { it: 'Una rosa su un foglio', en: 'A rose on paper' },
+      {
+        it: 'Margaery studia La Stella a Sette Punte nel tempio. Dice all’[[high-sparrow|Alto Passero]] che un tempo provava pietà per i poveri anziché amarli, e che il desiderio non la muove più. Lui le ricorda che deve un erede a re [[tommen-baratheon|Tommen]], e definisce la nonna di Margaery, [[olenna-tyrell|Olenna]], una peccatrice impenitente. Tornata nella Fortezza Rossa, Margaery incontra Olenna sotto gli occhi della septa [[unella|Unella]], difende la septa e si rifiuta di tornare ad Alto Giardino. Esorta invece Olenna a partire, e di nascosto le mette in mano un foglio. Sopra c’è disegnata una rosa.',
+        en: 'Margaery studies The Seven-Pointed Star in the sept. She tells the [[high-sparrow|High Sparrow]] that she used to pity the poor rather than love them, and that desire no longer drives her. He reminds her that she owes King [[tommen-baratheon|Tommen]] an heir, and calls her grandmother, [[olenna-tyrell|Olenna]], an unrepentant sinner. Back in the Red Keep, Margaery meets Olenna under the eyes of Septa [[unella|Unella]], defends the septa and refuses to go home to Highgarden. She urges Olenna to leave instead, and secretly presses a paper into her grandmother’s hand. On it is a drawn rose.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'La trappola', en: 'The trap' },
+      {
+        it: 'Margaery attende i processi nel Grande Tempio, con il padre, [[mace-tyrell|Mace]]. Il fratello [[loras-tyrell|Loras]] confessa e si fa incidere sulla fronte la stella a sette punte, e lei trattiene Mace perché non intervenga. Quando [[cersei-lannister|Cersei]] e re [[tommen-baratheon|Tommen]] non arrivano, Margaery avverte l’[[high-sparrow|Alto Passero]] che è una trappola: Cersei non mancherebbe mai se non volesse sfuggire alle conseguenze. Lui non la ascolta. Margaery dice a tutti di uscire, ma il Credo Militante sbarra le porte. L’altofuoco sfonda il pavimento, e il tempio viene distrutto con tutti quelli che sono dentro.',
+        en: 'Margaery waits in the Great Sept for the trials, with her father, [[mace-tyrell|Mace]]. Her brother [[loras-tyrell|Loras]] confesses and has the seven-pointed star carved into his forehead, and she holds Mace back from stopping it. When [[cersei-lannister|Cersei]] and King [[tommen-baratheon|Tommen]] do not come, Margaery warns the [[high-sparrow|High Sparrow]] that it is a trap: Cersei would never stay away unless she meant to escape the consequences. He does not listen. Margaery tells everyone to leave, but the Faith Militant block the doors. Wildfire bursts through the floor, and the sept is destroyed with everyone inside.',
+      },
+    ),
   ],
   'mace-tyrell': [
     inBooks(
@@ -1907,6 +1948,39 @@ export const season2Chronicles = {
       {
         it: 'Alla veglia di [[tywin-lannister|lord Tywin]] nel Grande Tempio di Baelor, Mace dice a [[cersei-lannister|Cersei]] che lo zio Garth sta arrivando per assumere la carica di maestro del conio, come voleva Tywin. Cersei, che non vuole altri Tyrell nel concilio ristretto, risponde che la carica l’ha già accettata [[gyles-rosby|Gyles Rosby]]. Mace e la madre, [[olenna-tyrell|lady Olenna]], ne sono irritati. Più tardi lo zio di Cersei, [[kevan-lannister|Kevan]], la rimprovera per aver ridicolizzato Mace davanti a mezza corte.',
         en: 'At the wake for [[tywin-lannister|Lord Tywin]] in the Great Sept, Mace tells [[cersei-lannister|Cersei]] that his uncle Garth is on his way to take up the duties of master of coin, as Tywin wished. Cersei, who wants no more Tyrells on the small council, answers that [[gyles-rosby|Gyles Rosby]] has already accepted the post. Mace and his mother, [[olenna-tyrell|Lady Olenna]], are upset. Later Cersei’s uncle [[kevan-lannister|Kevan]] rebukes her for making Mace look a fool in front of half the court.',
+      },
+    ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [53, 344],
+      { it: 'Di nuovo nel concilio', en: 'Back on the council' },
+      {
+        it: 'Mace siede nel concilio ristretto sotto ser [[kevan-lannister|Kevan]], con il Gran Maestro [[pycelle|Pycelle]], mentre la madre, [[olenna-tyrell|Olenna]], chiede la liberazione dei figli di Mace, [[margaery-tyrell|Margaery]] e [[loras-tyrell|Loras]]. [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]] e ser [[gregor-clegane|Gregor]] entrano, e Mace sobbalza. Olenna dice a Cersei che la regina è la moglie del re, Margaery. Quando Cersei e Jaime incalzano Kevan su Myrcella e su Dorne, Kevan guida il concilio fuori dalla sala.',
+        en: 'Mace sits on the small council under Ser [[kevan-lannister|Kevan]], with Grand Maester [[pycelle|Pycelle]], while his mother, [[olenna-tyrell|Olenna]], presses for the release of his children, [[margaery-tyrell|Margaery]] and [[loras-tyrell|Loras]]. [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]] and Ser [[gregor-clegane|Gregor]] walk in, startling Mace. Olenna tells Cersei that the queen is the king’s wife, Margaery. When Cersei and Jaime press Kevan about Myrcella and Dorne, Kevan leads the council out of the hall.',
+      },
+    ),
+    onScreen(
+      [56, 326],
+      { it: 'Un discorso per la strada', en: 'A speech in the street' },
+      {
+        it: 'Mace guida l’esercito dei Tyrell attraverso Approdo del Re fino a ser [[jaime-lannister|Jaime]], e pronuncia un discorso pomposo che fa rabbrividire Jaime. Insieme marciano sul Grande Tempio per liberare [[margaery-tyrell|Margaery]] prima della camminata dell’espiazione. L’[[high-sparrow|Alto Passero]] dichiara che non ci sarà nessuna camminata, e re [[tommen-baratheon|Tommen]] esce dal tempio per proclamare unite la Corona e la Fede. Sconcertato, Mace chiede che cosa stia succedendo. La madre, [[olenna-tyrell|Olenna]], risponde disgustata che l’Alto Passero li ha battuti.',
+        en: 'Mace leads the Tyrell army through King’s Landing to Ser [[jaime-lannister|Jaime]], and gives a pompous speech that makes Jaime cringe. Together they march on the Great Sept to free [[margaery-tyrell|Margaery]] before her walk of atonement. The [[high-sparrow|High Sparrow]] declares that there will be no walk, and King [[tommen-baratheon|Tommen]] comes out of the sept to proclaim the crown and the Faith united. Baffled, Mace asks what is happening. His mother, [[olenna-tyrell|Olenna]], answers in disgust that the High Sparrow has beaten them.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Nel Grande Tempio', en: 'In the Great Sept' },
+      {
+        it: 'Mace va al Grande Tempio per i processi, con la figlia, [[margaery-tyrell|Margaery]], e ser [[kevan-lannister|Kevan]]. Quando il figlio [[loras-tyrell|Loras]] confessa e i passeri gli incidono sulla fronte la stella a sette punte, Mace cerca di farsi largo tra la folla per fermarli, finché Margaery non lo trattiene. [[cersei-lannister|Cersei]] non arriva mai. L’altofuoco nascosto sotto il tempio esplode, e Mace muore con tutti quelli che sono dentro.',
+        en: 'Mace goes to the Great Sept for the trials, with his daughter, [[margaery-tyrell|Margaery]], and Ser [[kevan-lannister|Kevan]]. When his son [[loras-tyrell|Loras]] confesses and the sparrows carve the seven-pointed star into Loras’s forehead, Mace tries to fight his way through the crowd to stop them, until Margaery holds him back. [[cersei-lannister|Cersei]] never comes. Wildfire hidden beneath the sept explodes, and Mace dies with everyone inside.',
+      },
+    ),
+    inBooks(
+      [60, 344],
+      { it: 'I dubbi del Primo Cavaliere', en: 'The Hand’s doubts' },
+      {
+        it: 'Mace è Primo Cavaliere del Re nel concilio ristretto del lord reggente, [[kevan-lannister|Kevan]]. Non permette a Ronnet Connington di dimostrare la propria lealtà in battaglia, e intende occuparsi di [[griff|Jon Connington]] e della Compagnia Dorata solo dopo il processo della figlia [[margaery-tyrell|Margaery]]. Chiede perché re [[tommen-baratheon|Tommen]] non possa semplicemente dichiararla innocente, e difende con rabbia il figlio [[loras-tyrell|Loras]], che a Roccia del Drago non ha trovato alcun tesoro. Mace diffida del campione di [[cersei-lannister|Cersei]], ser [[robert-strong|Robert Strong]], ma Kevan avverte che se Cersei perde, anche il posto di Margaery come regina viene messo in dubbio.',
+        en: 'Mace is Hand of the King on the small council of the Lord Regent, [[kevan-lannister|Kevan]]. He will not let Ronnet Connington prove his loyalty in battle, and means to deal with [[griff|Jon Connington]] and the Golden Company only after his daughter [[margaery-tyrell|Margaery]]’s trial. He asks why King [[tommen-baratheon|Tommen]] cannot simply declare her innocent, and angrily defends his son [[loras-tyrell|Loras]], who found no treasure on Dragonstone. Mace distrusts [[cersei-lannister|Cersei]]’s champion, Ser [[robert-strong|Robert Strong]], but Kevan warns that if Cersei loses, Margaery’s place as queen is in doubt too.',
       },
     ),
   ],
