@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
 import { season6Chronicles } from './season-6.chronicle'
+import { season6Relationships } from './season-6.relationships'
 
 /**
  * Season 6 of the show and *A Dance with Dragons*: the sixth stage (#1937),
@@ -42,6 +43,7 @@ export const season6: ThronesSaga = {
     // she confesses (A Wiki of Ice and Fire, Chapter 54 and Unella). "A
     // queen" is true at both.
     'unella': {
+      relationships: season6Relationships.unella, // #1963
       chronicle: season6Chronicles.unella, // #1972
       role: { it: 'Septa della Fede', en: 'Septa of the Faith' },
       log: {
@@ -71,6 +73,7 @@ export const season6: ThronesSaga = {
     // Nothing on the page says who he might be: the epilogue's suspicions
     // are only Kevan's thoughts.
     'robert-strong': {
+      relationships: season6Relationships['robert-strong'], // #1963
       chronicle: season6Chronicles['robert-strong'], // #1972
       role: {
         it: 'Cavaliere della Guardia reale, campione della regina',

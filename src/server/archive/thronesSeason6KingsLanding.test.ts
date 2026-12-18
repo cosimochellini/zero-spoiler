@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest'
 
-import type { DRAWINGS } from '~/data/series/game-of-thrones/art'
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season6 } from '~/data/series/game-of-thrones/records/season-6'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { CharacterStatus } from '~/lib/view/records'
-import { slotOpen, type Unit } from '~/test/gates'
+import { recordIn, slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 import { otherAtTheEnd, reader } from '~/test/thrones'
 
@@ -339,4 +339,32 @@ describe('the season’s leads', () => {
       ]),
     )
   })
+})
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1946).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([other, strokes]) => other !== id && strokes === DRAWINGS[id])
+      .map(([other]) => other)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  it.each(byUnit(RECORDS))(
+    'keeps $id’s drawing to the end of the $unit',
+    ({ id, unit }) => {
+      // Unella's capture at 60 is a state of the body, and Robert Strong
+      // opens at his last step: neither is redrawn.
+      const end =
+        unit === 'chapter' ?
+          archive.series.chapterCeiling
+        : archive.series.episodeCeiling
+
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(
+        drawingOf(recordIn(archive, id), reader(unit, end)).strokes,
+      ).toStrictEqual(DRAWINGS[id])
+    },
+  )
 })
