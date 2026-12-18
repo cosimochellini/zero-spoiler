@@ -249,7 +249,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '56:chapter': {
       source: KL6_326,
-      note: 'Books: Cersei I (site 326), cached synopsis (the case against the Tyrell girls admitted weak, Mace as Hand, the sellswords in the south left until his daughter’s case is settled), and A Wiki of Ice and Fire’s Margaery Tyrell page, read through the Firecrawl tool and citing Cersei I: Randyll Tarly first to reach the city, the accused men denying or recanting except the half-mad Blue Bard, the High Sparrow handing Margaery and her cousins to Tarly, who swears to return them for the trial. Blood of My Blood (56) lists Cersei I and orders it, as her shared status step of 56 / 326 is; added after the independent check (#1972).',
+      note: 'Books: Cersei I (site 326), cached synopsis: the High Septon admitting the case against the Tyrell girls is weak, sellswords appearing all over the south, Mace as Hand unwilling to move until his daughter’s case is settled. The cached Elinor, Alla and Megga Tyrell pages of A Wiki of Ice and Fire, each citing Cersei I: almost all the men named as Margaery’s lovers denying or recanting, Margaery and her cousins handed to Lord Randyll Tarly’s custody, his holy oath to return them for their trial. Blood of My Blood (56) lists Cersei I and orders it, as her shared status step of 56 / 326 is; added after the independent check (#1972).',
     },
     '57:344': {
       source: EPISODE_57,

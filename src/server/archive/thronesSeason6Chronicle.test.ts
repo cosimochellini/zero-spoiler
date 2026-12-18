@@ -694,9 +694,9 @@ function titleIn({ id, title }: Row, locale: Locale): string {
   return found.value.title[locale]
 }
 
-/** The titles of some rows in one locale, sorted. */
-function titlesOf(rows: Row[], locale: Locale): string[] {
-  return rows.map((row) => titleIn(row, locale)).toSorted(byString())
+/** The titles a later bookmark shows that an earlier one does not. */
+function opened(before: string[], after: string[]): string[] {
+  return after.filter((title) => !before.includes(title))
 }
 
 /** Every character with a story in the sixth stage. */
@@ -797,32 +797,17 @@ describe.each(LOCALES)('the chronicles of the sixth stage in %s', (locale) => {
     },
   )
 
-  it.each(OWNERS)('adds nothing to %s’s chronicle past the stage', (id) => {
+  // Pinned by hand: none of these characters has a story past the stage, so
+  // its first episode and chapter after the stage open nothing. A later
+  // stage that files one changes this test.
+  it.each(OWNERS)('opens nothing in %s’s chronicle past the stage', (id) => {
     const owner = recordIn(archive, id)
-    const owned = ALL.filter((row) => row.id === id)
-    const shownBy = (episode: number): string[] =>
-      titlesOf(
-        owned.filter((row) => row.medium !== 'books' && row.episode <= episode),
-        locale,
-      )
-    const toldBy = (chapter: number): string[] =>
-      titlesOf(
-        owned.filter((row) => row.medium !== 'show' && row.chapter <= chapter),
-        locale,
-      )
+    const lastEpisode = at(owner, ep(STAGE_6.episode))
+    const nextEpisode = at(owner, ep(STAGE_6.episode + 1))
+    const lastChapter = at(owner, ch(STAGE_6.chapter))
+    const nextChapter = at(owner, ch(STAGE_6.chapter + 1))
 
-    // The next stage's stories may open at its first episode or chapter.
-    expect(at(owner, ep(STAGE_6.episode))).toStrictEqual(
-      shownBy(STAGE_6.episode),
-    )
-    expect(at(owner, ep(STAGE_6.episode + 1))).toStrictEqual(
-      shownBy(STAGE_6.episode + 1),
-    )
-    expect(at(owner, ch(STAGE_6.chapter))).toStrictEqual(
-      toldBy(STAGE_6.chapter),
-    )
-    expect(at(owner, ch(STAGE_6.chapter + 1))).toStrictEqual(
-      toldBy(STAGE_6.chapter + 1),
-    )
+    expect(opened(lastEpisode, nextEpisode)).toStrictEqual([])
+    expect(opened(lastChapter, nextChapter)).toStrictEqual([])
   })
 })
