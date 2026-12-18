@@ -1,8 +1,8 @@
 import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
-import { season6Relationships } from './season-6.relationships'
 import { season6Chronicles } from './season-6.chronicle'
+import { season6Relationships } from './season-6.relationships'
 
 /**
  * Season 6 of the show and *A Dance with Dragons*: the sixth stage (#1937),
