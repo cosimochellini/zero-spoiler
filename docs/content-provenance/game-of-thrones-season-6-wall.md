@@ -149,7 +149,7 @@ Wiki's Olly and "Oathbreaker" pages.
 | `alys-karstark`            | `wall.ts`      | The burning ditch of her wedding (Jon X, 321)               | flame      |
 | `sigorn`                   | `wildlings.ts` | His bronze sword stood in the snow (Jon X, 321)             | blade      |
 | `patrek-of-kings-mountain` | `wall.ts`      | His surcoat with the blue star on a peg, his sword drawn    | star       |
-| `gerrick-kingsblood`       | `wildlings.ts` | The ermine half-cape over a velvet doublet (Jon XIII, 341)  | half-cape  |
+| `gerrick-kingsblood`       | `wildlings.ts` | The ermine half-cape over a velvet doublet (Jon XIII, 341)  | doublet    |
 
 Stages:
 
@@ -158,7 +158,9 @@ Stages:
 - Olly, 53 / 344, the show's alone: the shield fallen flat and the practice
   sword lying before it, the mutiny's dagger gone ("Oathbreaker").
 
-Gerrick's tint moves from red to ivory: the drawing has no red mark (owner
-check). Checked with no stage: the role steps of Jon, Edd, Davos, Melisandre,
-Tormund, Val and Cotter Pyke; Val's release at 311 (her captivity was never
-drawn); Jon's return (52) and the stage-5 and earlier deaths, already drawn.
+Gerrick's tint moves from red to green, the velvet doublet that takes the
+accent: the drawing has no red mark (owner check). Alys's moves from ivory to
+orange, for the flame. Checked with no stage: the role steps of Jon, Edd, Davos,
+Melisandre, Tormund, Val and Cotter Pyke; Val's release at 311 (her captivity
+was never drawn); Jon's return (52) and the stage-5 and earlier deaths, already
+drawn.

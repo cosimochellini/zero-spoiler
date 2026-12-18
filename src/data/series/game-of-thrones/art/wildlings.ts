@@ -465,11 +465,10 @@ const GIANT_MAUL: Stroke[] = [
 /**
  * Sigorn: his bronze sword stood on its point in a bank of snow, a leaf of
  * a blade under a plain bar guard, for the new Magnar of Thenn, Styr's son,
- * who carries it at his wedding to Alys Karstark in Jon X of A Dance with
- * Dragons (chapter 321), his gate (A Wiki of Ice and Fire, Sigorn, citing
- * Chapter 49). The blade's leaf shape, the guard and the pommel are drawn
- * by eye. The accent is the blade; its far half is hatched. The record is
- * the books'.
+ * who wields a bronze sword in Jon X of A Dance with Dragons (chapter 321),
+ * his gate (A Wiki of Ice and Fire, Sigorn, citing Chapter 49). The blade's
+ * leaf shape, the guard and the pommel are drawn by eye. The accent is the
+ * blade; its far half is hatched. The record is the books'.
  */
 const BRONZE_SWORD: Stroke[] = [
   { d: circle(80, 26, 6) },
@@ -498,18 +497,17 @@ const BRONZE_SWORD: Stroke[] = [
  * Dance with Dragons (chapter 341), his gate (A Wiki of Ice and Fire,
  * Gerrick Kingsblood: green velvets and an ermine half-cape, citing Chapter
  * 69). The cut, the clasp, the buttons and the ermine's tails are drawn by
- * eye. The accent is the half-cape. The record is the books'.
+ * eye. The accent is the green velvet doublet; the ermine half-cape over
+ * it is plain ink. The record is the books'.
  */
 const ERMINE_HALF_CAPE: Stroke[] = [
   { d: circle(80, 26, 3) },
   { d: 'M72 40 L80 29 L88 40', role: 'soft' },
   {
     d: 'M60 50 L44 56 L34 112 L44 114 L50 80 V148 H110 V80 L116 114 L126 112 L116 56 L100 50',
-  },
-  {
-    d: 'M64 42 Q80 50 96 42 Q122 50 126 86 Q80 98 34 86 Q38 50 64 42 Z',
     role: 'accent',
   },
+  { d: 'M64 42 Q80 50 96 42 Q122 50 126 86 Q80 98 34 86 Q38 50 64 42 Z' },
   { d: 'M64 42 Q62 50 66 54 Q80 58 94 54 Q98 50 96 42' },
   { d: `${ellipse(80, 56, 3, 2.5)} M78 58 L72 66 M82 58 L88 66`, role: 'soft' },
   {

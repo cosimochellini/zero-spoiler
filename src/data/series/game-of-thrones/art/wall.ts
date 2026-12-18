@@ -1231,18 +1231,15 @@ const LEATHERS_AXE: Stroke[] = [
   { d: 'M67 50 L38 42 M38 80 L72 70' },
   { d: 'M38 42 Q26 61 38 80', role: 'accent' },
   { d: 'M74 50 Q88 52 92 60 Q88 68 76 68' },
-  {
-    d: 'M62 50 L80 66 M64 66 L80 50 M64 72 L80 70 M66 76 L81 74',
-    role: 'soft',
-  },
+  { d: 'M63 49 L79 46 M64 56 L80 53 M65 63 L81 60', role: 'soft' },
   { d: 'M44 74 l3 -4 M52 73 l3 -4 M60 71 l3 -4', role: 'ambient' },
   { d: 'M30 150 H130', role: 'ambient', dashed: true },
   shadow(88, 156, 30),
 ]
 
 /**
- * Alys Karstark: the ditch Melisandre has set burning in the yard of Castle
- * Black, with its flames standing up out of it, for the bride who leaps it
+ * Alys Karstark: the flaming ditch of the wedding at Castle Black, with its
+ * flames standing up out of it, for the bride who leaps it
  * with Sigorn at their wedding in Jon X of A Dance with Dragons (chapter
  * 321), her gate (A Wiki of Ice and Fire, Alys Karstark and Sigorn, citing
  * Chapter 49). Nothing she carries is told, and her house's sunburst is
