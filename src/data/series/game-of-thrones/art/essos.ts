@@ -1227,9 +1227,9 @@ const RAGGED_CLOAK: Stroke[] = [
 /**
  * Skahaz mo Kandaq: a brass helm shaped as a beast's head, two pointed ears
  * over the dome and a slit across the front, for the Shavepate who commands
- * the Brazen Beasts, the city watch masked in brass that he founds in
- * Daenerys III (chapter 288). A Wiki of Ice and Fire gives him brass helms
- * shaped as a serpent, a cat, a blood bat and a wolf (chapters 315 to 342);
+ * the Brazen Beasts, the city watch masked in brass. A Wiki of Ice and
+ * Fire's Skahaz page, read through Firecrawl and not cached, gives him brass
+ * helms shaped as a serpent, a cat, a blood bat and a wolf (unverified);
  * this one is none of them in particular, and is drawn by eye. The books'
  * alone, as his record is. The slit is hatched, with nothing behind it; the
  * accent is the ears.

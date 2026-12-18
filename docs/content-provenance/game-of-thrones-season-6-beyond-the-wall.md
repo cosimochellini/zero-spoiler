@@ -37,9 +37,8 @@ checks, the rest omitted or left to another child.
 
 ## Filed
 
-Gates as episode / site chapter. The record shows the placeholder bust
-(`PERSON`) until #1952 draws it, and is `pending` → #1966 in the relationship
-registry.
+Gates as episode / site chapter. #1952 draws the record (below); it is `pending`
+→ #1966 in the relationship registry.
 
 | Record                   | Gate     | Naming                                                                                                                                    | Lower points (owner check)                          |
 | ------------------------ | -------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
@@ -91,6 +90,28 @@ the stage in both media; Hodor's youth as Wylis ("Home", 52, and "The Door", 55)
 is a past the show tells, not a change to his card; young Ned, young Benjen, Old
 Nan and young Rodrik Cassel in the visions are their own records, and the
 visions change none of their fields.
+
+## Drawings (#1952)
+
+The sheet is `docs/media/thrones-stage6-beyond-the-wall-drawings.png`. Neither
+the episodes nor the books were viewed; every shape is drawn by eye from the
+Game of Thrones Wiki's pages.
+
+| Record            | Pair                 | Drawing                                                                                                                                                                                   | Accent    | Grade |
+| ----------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- | ----- |
+| `night-king`      | 55 / 344, first      | His crystal falx stood on its point in the snow, the blade curving forward (Night King: a crystal falx in season 6, curving forward unlike his lieutenants' blades). Tint azure, was ice. | edge      | B     |
+| `three-eyed-crow` | 55 / 344, show stage | The throne of roots with the pale root cut short under the roof and its length on the floor (Brynden Rivers: the Night King kills him in his chamber in "The Door").                      | pale root | B     |
+
+Checked, with no stage added:
+
+- Already drawn: Bran as the new raven (56, show), Benjen's return (56, show),
+  and Hodor's and Summer's deaths (55, show). Benjen's death (66) is past the
+  stage.
+- Roles: Bran's (52 / 306; 55 and 56, show), Benjen's (56, show), Coldhands'
+  (276 and 285, books) and the crow's (306, books). A role changes nothing on an
+  object.
+- Meera and Jojen have no step inside the stage. The Night King has no step
+  after his gate.
 
 ## Pending or owner check
 
