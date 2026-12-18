@@ -710,8 +710,8 @@ northern places. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-north.md`.
 
 Its group beyond the Wall (#1951) files the show's Night King, and steps Bran,
-Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
-inventory is
+Benjen, Coldhands and the three-eyed crow; #1952 draws the Night King and the
+crow's show-only death. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
 
 Its Meereen group (#1955) files Khal Moro, the show's alone (51, ordered at
@@ -1187,9 +1187,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 291 redrawings of 207 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 292 redrawings of 208 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1642                                                                                    |
+| Dated timelines        | 1643                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |

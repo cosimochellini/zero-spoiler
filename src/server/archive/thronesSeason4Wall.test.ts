@@ -421,7 +421,9 @@ describe('the new records’ drawings', () => {
     },
   )
 
-  it.each(['coldhands', 'cotter-pyke', 'three-eyed-crow'] as const)(
+  // The three-eyed crow's show-only death (55 / 344) is drawn by #1952 and
+  // pinned in `thronesSeason6BeyondTheWall.test.ts`.
+  it.each(['coldhands', 'cotter-pyke'] as const)(
     'keeps %s’s drawing as it is to the end of both media',
     (id) => {
       expect(REDRAWINGS[id]).toBeUndefined()

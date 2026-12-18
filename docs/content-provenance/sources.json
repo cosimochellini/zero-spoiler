@@ -16942,6 +16942,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727985",
       "contentSha256": "96be5c125f4f4ae0cb42816259a133b7b068244ba8e2f513baecfd470294c285"
     },
+    "got-en-Brynden_Rivers-736754.json": {
+      "locale": "en",
+      "title": "Brynden Rivers",
+      "revision": 736754,
+      "revisionDate": "2026-06-05T12:33:05Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Brynden_Rivers",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=736754",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736754",
+      "contentSha256": "2594a02b0a7055bb457f368e28d751f93013076fde2a0d858733f40f56e05612"
+    },
     "got-en-Brynden_Tully-748924.json": {
       "locale": "en",
       "title": "Brynden Tully",
