@@ -855,10 +855,44 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
 /**
  * The owners each stage-6 relationships child authors (#1943), one row per
  * cast group of #1937: its new characters and the earlier characters it
- * gives a stage-6 snapshot. Each child fills its own row's `owners`.
+ * gives a stage-6 snapshot. Each child fills its own row's `owners`. An
+ * owner several groups step (Jaime, Varys, Olenna) sits in one row only, the
+ * first group's; a later group's issue adds that owner's stage-6 steps without
+ * a row of its own.
  */
 const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
-  { group: 'King’s Landing', issue: '#1963', owners: [] },
+  {
+    group: 'King’s Landing',
+    issue: '#1963',
+    // Jaime's show side from "The Broken Man" (57) is the Riverlands
+    // group's (#1970), Varys's show side the Meereen group's (#1968) and
+    // Olenna's Dorne alliance at 60 the Dorne and the Reach group's (#1971).
+    owners: [
+      'blue-bard',
+      'cersei-lannister',
+      'falyse-stokeworth',
+      'gregor-clegane',
+      'harys-swyft',
+      'high-sparrow',
+      'jaime-lannister',
+      'kevan-lannister',
+      'lancel-lannister',
+      'loras-tyrell',
+      'mace-tyrell',
+      'margaery-tyrell',
+      'olenna-tyrell',
+      'orton-merryweather',
+      'osmund-kettleblack',
+      'osney-kettleblack',
+      'pycelle',
+      'qyburn',
+      'robert-strong',
+      'taena-merryweather',
+      'tommen-baratheon',
+      'unella',
+      'varys',
+    ],
+  },
   { group: 'The Wall', issue: '#1964', owners: [] },
   { group: 'Winterfell and the North', issue: '#1965', owners: [] },
   { group: 'Beyond the Wall', issue: '#1966', owners: [] },
@@ -16007,7 +16041,10 @@ describe.each(LOCALES)(
         327,
         329,
         338,
-        archive.series.chapterCeiling,
+        // Varys's book page moves at the epilogue, the last chapter (#1963).
+        owner === 'varys' ?
+          archive.series.chapterCeiling - 1
+        : archive.series.chapterCeiling,
       ]) {
         expect(projected(owner, ch(at), locale)).toStrictEqual(stage4)
       }
@@ -16016,6 +16053,14 @@ describe.each(LOCALES)(
       for (const { summary } of cards) {
         expect(summary).not.toMatch(roadWords[locale])
       }
+    })
+
+    it('moves Varys’s book page at the epilogue, the last chapter', () => {
+      const ceiling = archive.series.chapterCeiling
+
+      expect(projected('varys', ch(ceiling), locale)).not.toStrictEqual(
+        projected('varys', ch(ceiling - 1), locale),
+      )
     })
 
     it('keeps the books’ Barristan alive on Jorah’s page at 271', () => {

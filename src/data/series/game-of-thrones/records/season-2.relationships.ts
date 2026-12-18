@@ -9198,6 +9198,317 @@ const riverlands5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, King's Landing (#1963): the stage-6 snapshots of Margaery, Mace
+ * and Osmund Kettleblack, ordered as `season-6.relationships.ts` explains.
+ * Facts from the Game of Thrones Wiki's season-6 episode pages and A Wiki of
+ * Ice and Fire's Dance chapter 54 and epilogue.
+ */
+const kingsLanding6 = {
+  // Margaery, the show: "The Red Woman" (51), "Book of the Stranger" (54),
+  // "Blood of My Blood" (56), "The Broken Man" (57) and "The Winds of
+  // Winter" (60), where she dies; the books: Cersei I (326).
+  marHighSparrow51: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who visits her cell. She must confess before she may see Loras. When Margaery admits that no one is without sin, he tells her she is on the right path.',
+      it: 'L’Alto Septon, che va a trovarla in cella. Prima di vedere Loras deve confessare. Quando Margaery ammette che nessuno è senza peccato, lui le dice che è sulla buona strada.',
+    },
+  },
+  marUnella51: {
+    character: 'unella',
+    type: { en: 'Gaoler', it: 'Carceriera' },
+    summary: {
+      en: 'A septa who reads to her of sin in her cell, and moves to strike her when Margaery asks after Loras.',
+      it: 'Una septa che in cella le legge passi sul peccato, e fa per colpirla quando Margaery chiede di Loras.',
+    },
+  },
+  marLoras54: {
+    character: 'loras-tyrell',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, broken in his cell. The High Sparrow lets her see him, and Margaery tells Loras to stay strong: he is the future of House Tyrell.',
+      it: 'Il fratello, distrutto nella sua cella. L’Alto Passero le permette di vederlo, e Margaery dice a Loras di resistere: è lui il futuro di Casa Tyrell.',
+    },
+  },
+  marHighSparrow54: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who tells her how he left a life of drink and lust to serve the Faith, and lets her visit Loras.',
+      it: 'L’Alto Septon, che le racconta come abbia lasciato una vita di vino e lussuria per servire la Fede, e le permette di andare da Loras.',
+    },
+  },
+  marUnella54: {
+    character: 'unella',
+    type: { en: 'Gaoler', it: 'Carceriera' },
+    summary: {
+      en: 'The septa who guards her and reads the Book of the Stranger at her.',
+      it: 'La septa che la sorveglia e le legge addosso il Libro dello Sconosciuto.',
+    },
+  },
+  marTommen56: {
+    character: 'tommen-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, the king, who visits her cell. Margaery speaks well of the High Sparrow, and stands beside Tommen on the steps of the Great Sept as he allies the Crown with the Faith.',
+      it: 'Il marito, il re, che va a trovarla in cella. Margaery parla bene dell’Alto Passero e si mostra accanto a Tommen sui gradini del Grande Tempio di Baelor quando il re allea la Corona alla Fede.',
+    },
+  },
+  marHighSparrow56: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon. He calls off her walk of atonement: by bringing the king to the Faith, Margaery has atoned.',
+      it: 'L’Alto Septon. Annulla la camminata dell’espiazione di Margaery: portando il re alla Fede, Margaery ha espiato.',
+    },
+  },
+  marOlenna56: {
+    character: 'olenna-tyrell',
+    type: { en: 'Grandmother', it: 'Nonna' },
+    summary: {
+      en: 'Her grandmother, who comes with the Tyrell army to free her and finds that the High Sparrow has beaten them.',
+      it: 'La nonna, arrivata con l’esercito Tyrell per liberarla, che scopre di essere stata battuta dall’Alto Passero.',
+    },
+  },
+  marOlenna57: {
+    character: 'olenna-tyrell',
+    type: { en: 'Grandmother', it: 'Nonna' },
+    summary: {
+      en: 'Her grandmother, who visits her under Septa Unella’s eye. Margaery tells Olenna to go home to Highgarden, and slips her a drawing of a rose.',
+      it: 'La nonna, che va a trovarla sotto gli occhi della septa Unella. Margaery dice a Olenna di tornare ad Alto Giardino, e le passa di nascosto il disegno di una rosa.',
+    },
+  },
+  marUnella57: {
+    character: 'unella',
+    type: { en: 'Septa', it: 'Septa' },
+    summary: {
+      en: 'The septa who sits in on her every meeting. Before Olenna, Margaery defends Unella as a true friend and teacher.',
+      it: 'La septa che assiste a ogni suo incontro. Davanti a Olenna, Margaery difende Unella come una vera amica e maestra.',
+    },
+  },
+  marHighSparrow57: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who reminds her of her duty to give the king an heir, and calls Olenna an unrepentant sinner.',
+      it: 'L’Alto Septon, che le ricorda il dovere di dare un erede al re, e definisce Olenna una peccatrice impenitente.',
+    },
+  },
+  marLoras60: {
+    character: 'loras-tyrell',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, who confesses at his trial and gives up his name to join the Faith. The sparrows carve the star into his brow. Both die when the Great Sept burns.',
+      it: 'Il fratello, che al processo confessa e rinuncia al proprio nome per entrare nella Fede. I passeri gli incidono la stella sulla fronte. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
+    },
+  },
+  marHighSparrow60: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who will not listen when Margaery warns him that Cersei’s absence is a trap. They die together when the Great Sept burns.',
+      it: 'L’Alto Septon, che non dà ascolto a Margaery quando lei lo avverte che l’assenza di Cersei è una trappola. Muoiono insieme quando il Grande Tempio di Baelor brucia.',
+    },
+  },
+  marMace60: {
+    character: 'mace-tyrell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, whom she holds back as the sparrows cut Loras’s brow. Mace dies with her in the Great Sept.',
+      it: 'Il padre, che Margaery trattiene mentre i passeri incidono la fronte di Loras. Mace muore con la figlia nel Grande Tempio di Baelor.',
+    },
+  },
+  marCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Husband’s mother', it: 'Suocera' },
+    summary: {
+      en: 'Tommen’s mother, who does not come to her trial. Margaery sees the trap too late: the Faith Militant bar the doors, and the wildfire goes up beneath the sept.',
+      it: 'La madre di Tommen, che non si presenta al processo. Margaery capisce troppo tardi la trappola: il Credo Militante sbarra le porte e l’altofuoco esplode sotto il tempio.',
+    },
+  },
+  marTommen60: {
+    character: 'tommen-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, the king, kept away from the trial. Told of Margaery’s death, Tommen steps from a window.',
+      it: 'Il marito, il re, tenuto lontano dal processo. Saputo della morte di Margaery, Tommen si getta da una finestra.',
+    },
+  },
+  marHighSparrow326: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who will still try her, though he admits that the case against her is weak.',
+      it: 'L’Alto Septon, che la processerà comunque, pur ammettendo che le accuse contro di lei sono deboli.',
+    },
+  },
+  marCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Husband’s mother', it: 'Suocera' },
+    summary: {
+      en: 'Tommen’s mother, no longer regent. Cersei confesses some of her sins to the High Septon and denies bearing false witness against Margaery and her cousins. She awaits her own trial.',
+      it: 'La madre di Tommen, non più reggente. Cersei confessa all’Alto Septon alcuni peccati e nega di aver testimoniato il falso contro Margaery e le cugine. Attende il proprio processo.',
+    },
+  },
+  marMace326: {
+    character: 'mace-tyrell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, now Hand of the King, who brought his army to King’s Landing when she was seized. Mace will not fight the king’s enemies until her case is settled.',
+      it: 'Il padre, ora Primo Cavaliere del re, che ha portato il suo esercito ad Approdo del Re quando lei è stata arrestata. Mace non combatterà i nemici del re finché il caso di Margaery non sarà chiuso.',
+    },
+  },
+  // Mace, the show: "Blood of My Blood" (56) and "The Winds of Winter" (60),
+  // where he dies; the books: Cersei I (326) and the epilogue (344).
+  macMargaery56: {
+    character: 'margaery-tyrell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, Tommen’s queen. Mace leads the Tyrell army to the Great Sept to spare her the walk of atonement, but she comes out beside the king and the High Sparrow.',
+      it: 'La figlia, regina di Tommen. Mace guida l’esercito Tyrell al Grande Tempio di Baelor per risparmiarle la camminata dell’espiazione, ma Margaery esce accanto al re e all’Alto Passero.',
+    },
+  },
+  macJaime56: {
+    character: 'jaime-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The Lord Commander, who meets Mace’s army in the streets and rides with him to the Great Sept.',
+      it: 'Il Lord Comandante, che accoglie l’esercito di Mace per le strade e cavalca con lui fino al Grande Tempio di Baelor.',
+    },
+  },
+  macHighSparrow56: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who wins without a fight: the king takes the side of the Faith.',
+      it: 'L’Alto Septon, che vince senza combattere: il re si schiera con la Fede.',
+    },
+  },
+  macOlenna56: {
+    character: 'olenna-tyrell',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, who comes with the army and tells him that the High Sparrow has beaten them.',
+      it: 'La madre, venuta con l’esercito, che gli dice che l’Alto Passero li ha battuti.',
+    },
+  },
+  macLoras60: {
+    character: 'loras-tyrell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who confesses at his trial and has the star carved into his brow. Mace tries to reach him, and both die when the Great Sept burns.',
+      it: 'Il figlio, che al processo confessa e si fa incidere la stella sulla fronte. Mace cerca di raggiungerlo, e muoiono entrambi quando il Grande Tempio di Baelor brucia.',
+    },
+  },
+  macMargaery60: {
+    character: 'margaery-tyrell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who holds him back from the sparrows. Both die when the Great Sept burns.',
+      it: 'La figlia, che lo trattiene dal lanciarsi contro i passeri. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
+    },
+  },
+  macHighSparrow60: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, burned to death with the Great Sept.',
+      it: 'L’Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
+    },
+  },
+  macCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who does not come to her trial.',
+      it: 'La regina madre, che non si presenta al processo.',
+    },
+  },
+  macMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, Tommen’s queen, awaiting her trial. Mace will not march against the king’s enemies until her case is settled.',
+      it: 'La figlia, regina di Tommen, in attesa del processo. Mace non marcerà contro i nemici del re finché il caso di Margaery non sarà chiuso.',
+    },
+  },
+  macKevan326: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'The Lord Regent, who has Mace as his Hand.',
+      it: 'Il lord reggente, che ha Mace come Primo Cavaliere.',
+    },
+  },
+  macCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, no longer regent. She confesses some of her sins to the High Septon and awaits trial for the rest.',
+      it: 'La regina madre, non più reggente. Confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
+    },
+  },
+  macKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'The Lord Regent, who will not spare Margaery a trial: defying the Faith, Kevan says, would drive the realm to Connington or Stannis. That night Varys kills Kevan.',
+      it: 'Il lord reggente, che non vuole risparmiare il processo a Margaery: sfidare la Fede, dice Kevan, spingerebbe il regno verso Connington o Stannis. Quella notte Varys uccide Kevan.',
+    },
+  },
+  macRobertStrong344: {
+    character: 'robert-strong',
+    type: { en: 'Cersei’s champion', it: 'Campione di Cersei' },
+    summary: {
+      en: 'Cersei’s champion. At the council Mace demands to know who Ser Robert is and where he comes from.',
+      it: 'Il campione di Cersei. Al concilio Mace pretende di sapere chi sia ser Robert e da dove venga.',
+    },
+  },
+  macMargaery344: {
+    character: 'margaery-tyrell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, awaiting her trial. Mace asks why Tommen cannot simply declare her innocent.',
+      it: 'La figlia, in attesa del processo. Mace chiede perché Tommen non possa semplicemente dichiararla innocente.',
+    },
+  },
+  macCersei344: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who has chosen trial by combat. If she loses, Kevan warns, Margaery’s place as queen is in question too.',
+      it: 'La regina madre, che ha scelto il processo per combattimento. Se perde, avverte Kevan, anche il posto di Margaery come regina è in discussione.',
+    },
+  },
+  // Osmund, books only: Cersei I (326) and the epilogue (344).
+  osmCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, no longer regent, who confesses to the High Septon that she bedded Lancel and the Kettleblacks.',
+      it: 'La regina madre, non più reggente, che confessa all’Alto Septon di essere andata a letto con Lancel e con i Kettleblack.',
+    },
+  },
+  osmMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The young queen, awaiting her trial. The High Septon admits that the case against her is weak.',
+      it: 'La giovane regina, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+  osmKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'The Lord Regent, who has the Kettleblacks still free seized for lying with the queen. If they confess they go to the Wall; if not, they face Ser Robert Strong. That night Varys kills Kevan.',
+      it: 'Il lord reggente, che fa arrestare i Kettleblack ancora liberi per essere andati a letto con la regina. Se confessano andranno alla Barriera; altrimenti affronteranno ser Robert Strong. Quella notte Varys uccide Kevan.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -9442,6 +9753,29 @@ export const season2Relationships = {
         kingsLanding5.osmMargaery269,
         kingsLanding5.osmJaime253,
         kingsLanding4.osmJoffreyDead,
+      ],
+    },
+    // Stage 6 (#1963), books only: Cersei I (326) and the epilogue (344).
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.osmCersei326,
+        kingsLanding6.osmMargaery326,
+        kingsLanding5.osmOsney269,
+        kingsLanding4.osmJoffreyDead,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.osmKevan344,
+        kingsLanding6.osmCersei326,
+        kingsLanding6.osmMargaery326,
+        kingsLanding5.osmOsney269,
       ],
     },
   ],
@@ -13762,6 +14096,81 @@ export const season2Relationships = {
         kingsLanding5.marOlenna46,
       ],
     },
+    // Stage 6 (#1963), the show: "The Red Woman" (51) to "The Winds of
+    // Winter" (60), where she dies and keeps the cards she died with; the
+    // books: Cersei I (326).
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.marHighSparrow51,
+        kingsLanding6.marUnella51,
+        kingsLanding5.marLoras46,
+        kingsLanding5.marTommen46,
+        kingsLanding5.marCersei50,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.marLoras54,
+        kingsLanding6.marHighSparrow54,
+        kingsLanding6.marUnella54,
+        kingsLanding5.marTommen46,
+        kingsLanding5.marCersei50,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding6.marTommen56,
+        kingsLanding6.marHighSparrow56,
+        kingsLanding6.marOlenna56,
+        kingsLanding6.marUnella54,
+        kingsLanding6.marLoras54,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.marOlenna57,
+        kingsLanding6.marUnella57,
+        kingsLanding6.marHighSparrow57,
+        kingsLanding6.marTommen56,
+        kingsLanding6.marLoras54,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.marLoras60,
+        kingsLanding6.marHighSparrow60,
+        kingsLanding6.marMace60,
+        kingsLanding6.marCersei60,
+        kingsLanding6.marTommen60,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.marHighSparrow326,
+        kingsLanding6.marCersei326,
+        kingsLanding6.marMace326,
+        kingsLanding5.marLoras262,
+        kingsLanding5.marTommen238,
+      ],
+    },
   ],
   // The show first has him at Joffrey's wedding (episode 32): his cards are
   // the books' in this stage, from Sansa VIII.
@@ -13894,6 +14303,57 @@ export const season2Relationships = {
         kingsLanding5.macCersei50,
         kingsLanding5.macMargaery46,
         kingsLanding5.macLoras46,
+      ],
+    },
+    // Stage 6 (#1963), the show: "Blood of My Blood" (56) and "The Winds
+    // of Winter" (60), where he dies; the books: Cersei I (326) and the
+    // epilogue (344).
+    {
+      episode: 56,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding6.macMargaery56,
+        kingsLanding6.macJaime56,
+        kingsLanding6.macHighSparrow56,
+        kingsLanding6.macOlenna56,
+        kingsLanding5.macLoras46,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.macLoras60,
+        kingsLanding6.macMargaery60,
+        kingsLanding6.macHighSparrow60,
+        kingsLanding6.macCersei60,
+        kingsLanding6.macOlenna56,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.macMargaery326,
+        kingsLanding6.macKevan326,
+        kingsLanding6.macCersei326,
+        kingsLanding5.macLoras269,
+        kingsLanding4.macTyrionCondemned,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.macKevan344,
+        kingsLanding6.macRobertStrong344,
+        kingsLanding6.macMargaery344,
+        kingsLanding6.macCersei344,
+        kingsLanding5.macLoras269,
       ],
     },
   ],
