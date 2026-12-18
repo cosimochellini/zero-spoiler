@@ -31638,8 +31638,8 @@ const kingsLanding6 = {
     character: 'margaery-tyrell',
     type: { en: 'Son’s wife', it: 'Moglie del figlio' },
     summary: {
-      en: 'Tommen’s queen, who has turned to the Faith. Her walk of atonement is called off, and Margaery stands beside Tommen and the High Sparrow.',
-      it: 'La regina di Tommen, che si è avvicinata alla Fede. La camminata dell’espiazione di Margaery viene annullata, e lei si mostra accanto a Tommen e all’Alto Passero.',
+      en: 'Tommen’s queen, who says she has come to the Faith. Her walk of atonement is called off, and Margaery stands beside Tommen and the High Sparrow.',
+      it: 'La regina di Tommen, che dice di essersi avvicinata alla Fede. La camminata dell’espiazione di Margaery viene annullata, e lei si mostra accanto a Tommen e all’Alto Passero.',
     },
   },
   cerGregor56: {
@@ -31702,8 +31702,8 @@ const kingsLanding6 = {
     character: 'tommen-baratheon',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Her son, the king. On the day of her trial Cersei has the Mountain keep him in his chambers. When Tommen learns that Margaery died in the Great Sept, he steps from a window to his death, and Cersei has his body burned.',
-      it: 'Il figlio, il re. Il giorno del processo Cersei lo fa trattenere nelle sue stanze dalla Montagna. Quando Tommen scopre che Margaery è morta nel Grande Tempio di Baelor, si getta da una finestra, e Cersei ne fa bruciare il corpo.',
+      en: 'Her son, the king. On the day of her trial Cersei has the Mountain keep Tommen in the king’s chambers. When Tommen learns that Margaery died in the Great Sept, he steps from a window to his death, and Cersei has his body burned.',
+      it: 'Il figlio, il re. Il giorno del processo Cersei fa trattenere Tommen nelle stanze del re dalla Montagna. Quando Tommen scopre che Margaery è morta nel Grande Tempio di Baelor, si getta da una finestra, e Cersei ne fa bruciare il corpo.',
     },
   },
   cerQyburn60: {
@@ -31770,6 +31770,14 @@ const kingsLanding6 = {
     summary: {
       en: 'Her twin, who has not come for her. Kevan tells her Jaime is missing in the riverlands, last seen riding off with a woman.',
       it: 'Il gemello, che non è venuto a salvarla. Kevan le dice che Jaime è scomparso nelle Terre dei Fiumi, visto l’ultima volta mentre partiva con una donna.',
+    },
+  },
+  cerJaime344: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, still missing in the riverlands. When Cersei asks after her brothers, Kevan has no news of Jaime.',
+      it: 'Il gemello, ancora disperso nelle Terre dei Fiumi. Quando Cersei chiede dei fratelli, Kevan non ha notizie di Jaime.',
     },
   },
   cerMyrcella326: {
@@ -32080,8 +32088,8 @@ const kingsLanding6 = {
     character: 'gregor-clegane',
     type: { en: 'Queen’s guard', it: 'Guardia della regina' },
     summary: {
-      en: 'The Mountain, who stands in his way and tears the head off one of the Faith Militant.',
-      it: 'La Montagna, che gli sbarra la strada e stacca la testa a uno del Credo Militante.',
+      en: 'The Mountain, whom Lancel tells Cersei to order aside. Cersei refuses, and the Mountain tears the head off one of the Faith Militant.',
+      it: 'La Montagna, che Lancel dice a Cersei di far spostare. Cersei rifiuta, e la Montagna stacca la testa a uno del Credo Militante.',
     },
   },
   lanHighSparrow60: {
@@ -32149,6 +32157,14 @@ const kingsLanding6 = {
     summary: {
       en: 'Margaery’s grandmother, who joins the council’s talks and agrees to bring the Tyrell army.',
       it: 'La nonna di Margaery, che partecipa ai colloqui del concilio e accetta di far venire l’esercito Tyrell.',
+    },
+  },
+  kevOlenna57: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Margaery’s grandmother, who brought the Tyrell army against the Faith. Once the king sides with the High Sparrow, Olenna tells Cersei she will leave the city as soon as she can.',
+      it: 'La nonna di Margaery, che ha portato l’esercito Tyrell contro la Fede. Quando il re si schiera con l’Alto Passero, Olenna dice a Cersei che lascerà la città appena possibile.',
     },
   },
   kevLancel54: {
@@ -32223,6 +32239,14 @@ const kingsLanding6 = {
       it: 'Il giovane re, per cui Kevan governa come lord reggente.',
     },
   },
+  kevLancel326: {
+    character: 'lancel-lannister',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son and heir, who means to give up Darry and swear vows as one of the Warrior’s Sons. Kevan is angry with Cersei for corrupting Lancel.',
+      it: 'Il figlio ed erede, che intende rinunciare a Darry e prendere i voti tra i Figli del Guerriero. Kevan è arrabbiato con Cersei per aver corrotto Lancel.',
+    },
+  },
   kevCersei337: {
     character: 'cersei-lannister',
     type: { en: 'Niece', it: 'Nipote' },
@@ -32237,6 +32261,14 @@ const kingsLanding6 = {
     summary: {
       en: 'A giant new knight of the Kingsguard, Qyburn’s man, who carries Cersei inside after her walk.',
       it: 'Un gigantesco nuovo cavaliere della Guardia reale, l’uomo di Qyburn, che porta dentro Cersei dopo la camminata.',
+    },
+  },
+  kevLancel337: {
+    character: 'lancel-lannister',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, now one of the Warrior’s Sons, among those who escort Cersei on her walk of atonement.',
+      it: 'Il figlio, ora tra i Figli del Guerriero, che scortano Cersei nella camminata dell’espiazione.',
     },
   },
   kevVarys344: {
@@ -32271,12 +32303,12 @@ const kingsLanding6 = {
       it: 'Il Primo Cavaliere, di cui Kevan ha cominciato a mal sopportare le pretese, come faceva Cersei. Mace vorrebbe evitare il processo a Margaery; Kevan non sfida la Fede.',
     },
   },
-  kevRobertStrong344: {
-    character: 'robert-strong',
-    type: { en: 'Cersei’s champion', it: 'Campione di Cersei' },
+  kevLancel344: {
+    character: 'lancel-lannister',
+    type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Cersei’s champion in her trial by combat. Kevan shares the council’s doubts about the knight, but tells them Ser Robert must win.',
-      it: 'Il campione di Cersei nel processo per combattimento. Kevan condivide i dubbi del concilio sul cavaliere, ma dice che ser Robert deve vincere.',
+      en: 'His son, one of the Warrior’s Sons. Kevan thinks of raising Lancel to the Kingsguard to draw him from his new piety.',
+      it: 'Il figlio, tra i Figli del Guerriero. Kevan pensa di farlo entrare nella Guardia reale per distoglierlo dalla nuova devozione.',
     },
   },
   // Pycelle, the show: "Oathbreaker" (53) and "The Winds of Winter" (60),
@@ -32356,10 +32388,10 @@ const kingsLanding6 = {
   },
   pycVarys344: {
     character: 'varys',
-    type: { en: 'Killer', it: 'Assassino' },
+    type: { en: 'Former councillor', it: 'Ex collega del concilio' },
     summary: {
-      en: 'The former master of whisperers, back in the Red Keep in secret. Kevan finds Pycelle dead at a table, and Varys waiting.',
-      it: 'L’ex maestro dei sussurri, tornato in segreto nella Fortezza Rossa. Kevan trova Pycelle morto seduto a un tavolo, con Varys ad aspettarlo.',
+      en: 'The former master of whisperers, back in the Red Keep in secret. Called to the Grand Maester’s chambers that night, Kevan finds Pycelle already dead there, and Varys waiting.',
+      it: 'L’ex maestro dei sussurri, tornato in segreto nella Fortezza Rossa. Chiamato quella notte nelle stanze del Gran Maestro, Kevan vi trova Pycelle già morto, con Varys ad aspettarlo.',
     },
   },
   pycKevan344: {
@@ -32425,8 +32457,8 @@ const kingsLanding6 = {
     character: 'lancel-lannister',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'Cersei’s cousin, of the Faith Militant, who orders the Mountain to stand aside. He does not move.',
-      it: 'Il cugino di Cersei, del Credo Militante, che ordina alla Montagna di farsi da parte. La Montagna non si muove.',
+      en: 'Cersei’s cousin, of the Faith Militant, who comes to take her to the High Sparrow and tells her to order the Mountain to stand aside. Cersei refuses.',
+      it: 'Il cugino di Cersei, del Credo Militante, che viene a portarla dall’Alto Passero e le dice di ordinare alla Montagna di farsi da parte. Cersei rifiuta.',
     },
   },
   greCersei60: {
@@ -32449,8 +32481,8 @@ const kingsLanding6 = {
     character: 'tommen-baratheon',
     type: { en: 'King', it: 'Re' },
     summary: {
-      en: 'The young king, whom he holds back in his chambers. When the Great Sept burns, Tommen steps from a window.',
-      it: 'Il giovane re, che trattiene nelle sue stanze. Quando il Grande Tempio di Baelor brucia, Tommen si getta da una finestra.',
+      en: 'The young king, whom the Mountain holds back in the king’s chambers. When the Great Sept burns, Tommen steps from a window.',
+      it: 'Il giovane re, che la Montagna trattiene nelle stanze del re. Quando il Grande Tempio di Baelor brucia, Tommen si getta da una finestra.',
     },
   },
   // Jaime, the show: "The Red Woman" (51) to "Blood of My Blood" (56), where
@@ -32580,18 +32612,18 @@ const kingsLanding6 = {
   },
   varPycelle344: {
     character: 'pycelle',
-    type: { en: 'Victim', it: 'Vittima' },
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
     summary: {
-      en: 'The Grand Maester, dead at his table when Kevan arrives.',
-      it: 'Il Gran Maestro, morto al proprio tavolo quando arriva Kevan.',
+      en: 'The Grand Maester, already dead in his chambers when Kevan arrives there.',
+      it: 'Il Gran Maestro, già morto nelle sue stanze quando vi arriva Kevan.',
     },
   },
   varYoungGriff344: {
     character: 'young-griff',
     type: { en: 'Prince he serves', it: 'Principe che serve' },
     summary: {
-      en: 'The young man who landed with the Golden Company. Varys tells the dying Kevan that he is Prince Aegon, raised to rule.',
-      it: 'Il giovane sbarcato con la Compagnia Dorata. Varys dice a Kevan morente che è il principe Aegon, cresciuto per regnare.',
+      en: 'The young man who landed with the Golden Company. Varys tells the dying Kevan that the young man is Prince Aegon, raised to rule.',
+      it: 'Il giovane sbarcato con la Compagnia Dorata. Varys dice a Kevan morente che quel giovane è il principe Aegon, cresciuto per regnare.',
     },
   },
   varCersei344: {
@@ -41662,7 +41694,7 @@ export const season1Relationships = {
         kingsLanding6.cerTommen344,
         kingsLanding6.cerRobertStrong344,
         kingsLanding6.cerTaena344,
-        kingsLanding6.cerJaime326,
+        kingsLanding6.cerJaime344,
       ],
     },
   ],
@@ -46995,7 +47027,7 @@ export const season1Relationships = {
         kingsLanding6.kevCersei58,
         kingsLanding6.kevTommen58,
         kingsLanding6.kevJaime54,
-        kingsLanding6.kevOlenna54,
+        kingsLanding6.kevOlenna57,
         kingsLanding6.kevLancel54,
       ],
     },
@@ -47008,7 +47040,7 @@ export const season1Relationships = {
         kingsLanding6.kevLancel60,
         kingsLanding6.kevTommen58,
         kingsLanding6.kevJaime54,
-        kingsLanding6.kevOlenna54,
+        kingsLanding6.kevOlenna57,
       ],
     },
     {
@@ -47020,7 +47052,7 @@ export const season1Relationships = {
         kingsLanding6.kevMace326,
         kingsLanding6.kevJaime326,
         kingsLanding6.kevTommen326,
-        kingsLanding5.kevLancel233,
+        kingsLanding6.kevLancel326,
       ],
     },
     {
@@ -47032,7 +47064,7 @@ export const season1Relationships = {
         kingsLanding6.kevRobertStrong337,
         kingsLanding6.kevMace326,
         kingsLanding6.kevJaime326,
-        kingsLanding6.kevTommen326,
+        kingsLanding6.kevLancel337,
       ],
     },
     {
@@ -47044,7 +47076,7 @@ export const season1Relationships = {
         kingsLanding6.kevPycelle344,
         kingsLanding6.kevCersei344,
         kingsLanding6.kevMace344,
-        kingsLanding6.kevRobertStrong344,
+        kingsLanding6.kevLancel344,
       ],
     },
   ],

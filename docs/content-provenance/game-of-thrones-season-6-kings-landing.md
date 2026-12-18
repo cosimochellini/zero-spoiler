@@ -136,12 +136,13 @@ and "the septa who locked her in" / "la septa che l’ha chiusa dentro".
 
 ## Relationships (#1963)
 
-23 owners get stage-6 snapshots: 53 show entries and 34 book entries, 247 new
+23 owners get stage-6 snapshots: 53 show entries and 34 book entries, 252 new
 cards. Unella's and Robert Strong's are in `season-6.relationships.ts`; a
 returning owner's stay in the module that filed it, in a `kingsLanding6` block.
 The KL row of `STAGE_6_GROUPS` lists them;
-`thronesSeason6KingsLandingRelationships.test.ts` checks 88 steps, in both
-locales, at its pin and one before.
+`thronesSeason6KingsLandingRelationships.test.ts` checks 94 steps, in both
+locales, at each pin and one before, and keeps each out of the other medium. Its
+helpers are in `src/test/thronesRelationships.ts`.
 
 Ordering: a show entry carries the Dance chapter its episode adapts (326 for 56,
 344 otherwise); a book entry carries the episode that adapts its chapter (48,

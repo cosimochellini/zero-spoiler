@@ -2599,7 +2599,7 @@ const kingsLanding6 = {
   },
   hsMargaery56: {
     character: 'margaery-tyrell',
-    type: { en: 'Convert', it: 'Convertita' },
+    type: { en: 'Queen', it: 'Regina' },
     summary: {
       en: 'The young queen, who has brought the king to the Faith. The High Sparrow calls off her walk of atonement.',
       it: 'La giovane regina, che ha portato il re alla Fede. L’Alto Passero annulla la camminata dell’espiazione di Margaery.',
@@ -2623,7 +2623,7 @@ const kingsLanding6 = {
   },
   hsMargaery60: {
     character: 'margaery-tyrell',
-    type: { en: 'Convert', it: 'Convertita' },
+    type: { en: 'Queen', it: 'Regina' },
     summary: {
       en: 'The young queen, who warns him that Cersei’s absence is a trap. He does not listen, and the wildfire beneath the Great Sept burns them all.',
       it: 'La giovane regina, che lo avverte che l’assenza di Cersei è una trappola. Lui non le dà ascolto, e l’altofuoco sotto il Grande Tempio di Baelor li brucia tutti.',
@@ -2706,8 +2706,8 @@ const kingsLanding6 = {
     character: 'pycelle',
     type: { en: 'Grand Maester', it: 'Gran Maestro' },
     summary: {
-      en: 'The Grand Maester, who sits with Harys on Kevan’s council.',
-      it: 'Il Gran Maestro, che siede con Harys nel concilio di Kevan.',
+      en: 'The Grand Maester, whom Cersei counts, with Harys, among those who betrayed her.',
+      it: 'Il Gran Maestro, che Cersei annovera, insieme a Harys, tra chi l’ha tradita.',
     },
   },
   harKevan344: {

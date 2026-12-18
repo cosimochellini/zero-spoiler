@@ -4896,8 +4896,8 @@ const kingsLanding6 = {
     character: 'margaery-tyrell',
     type: { en: 'Granddaughter', it: 'Nipote' },
     summary: {
-      en: 'Her granddaughter, now devoted to the Faith. Before Septa Unella, Margaery sends Olenna home to Highgarden, but slips her a drawing of a rose.',
-      it: 'La nipote, ora devota alla Fede. Davanti alla septa Unella, Margaery manda Olenna a casa ad Alto Giardino, ma le passa di nascosto il disegno di una rosa.',
+      en: 'Her granddaughter, who now speaks as a convert. Before Septa Unella, Margaery sends Olenna home to Highgarden, but slips her a drawing of a rose.',
+      it: 'La nipote, che ora parla da convertita. Davanti alla septa Unella, Margaery manda Olenna a casa ad Alto Giardino, ma le passa di nascosto il disegno di una rosa.',
     },
   },
   oleCersei57: {
@@ -4970,6 +4970,14 @@ const kingsLanding6 = {
     summary: {
       en: 'Her son, now Hand of the King.',
       it: 'Il figlio, ora Primo Cavaliere del re.',
+    },
+  },
+  oleLoras326: {
+    character: 'loras-tyrell',
+    type: { en: 'Grandson', it: 'Nipote' },
+    summary: {
+      en: 'Her grandson, scalded with boiling oil in the storming of Dragonstone and said to be dying.',
+      it: 'Il nipote, ustionato dall’olio bollente nell’assalto a Roccia del Drago e dato in fin di vita.',
     },
   },
   // Qyburn, the show: "Oathbreaker" (53), "No One" (58) and "The Winds of
@@ -6180,7 +6188,7 @@ export const season3Relationships = {
         kingsLanding6.oleCersei326,
         kingsLanding6.oleMace326,
         kingsLanding4.oleJoffreyDead,
-        kingsLanding.oleLorasBooks,
+        kingsLanding6.oleLoras326,
       ],
     },
   ],
