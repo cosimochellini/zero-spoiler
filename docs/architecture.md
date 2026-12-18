@@ -678,16 +678,17 @@ synopsis. The same inventory lists each candidate with its reason.
 
 Its King's Landing group (#1945) files the first characters, Unella in both
 media and the books' Robert Strong. Unella is the show's first season-6 record,
-so the heading opens for show readers at episode 51; the drawings wait for
-#1946.
+so the heading opens for show readers at episode 51; #1946 draws them, with the
+High Sparrow's death and Cersei's crowning, both the show's alone.
 
 Its Wall group (#1947) files six records, all the books' alone, from Jon's
 chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
-Patrek of King's Mountain (321) and Gerrick Kingsblood (341); their drawings
-wait for #1948. It steps Val and Cotter Pyke in the books, and in the show Jon's
-return to House Stark and his crown, Edd's command of Castle Black, Davos's and
-Tormund's service with Jon, Melisandre's banishment and Olly's hanging. Its
-inventory is `docs/content-provenance/game-of-thrones-season-6-wall.md`.
+Patrek of King's Mountain (321) and Gerrick Kingsblood (341); #1948 draws them,
+with Patrek's death and Olly's hanging as stages. It steps Val and Cotter Pyke
+in the books, and in the show Jon's return to House Stark and his crown, Edd's
+command of Castle Black, Davos's and Tormund's service with Jon, Melisandre's
+banishment and Olly's hanging. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
 Its Braavos group (#1953) files Lady Crane, the show's alone (55, ordered at
 344); her drawing waits for #1954. It steps Arya's role in both media: her sight
@@ -1186,9 +1187,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 286 redrawings of 204 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 290 redrawings of 206 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1639                                                                                    |
+| Dated timelines        | 1641                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |
