@@ -216,13 +216,14 @@ frame was checked: every shape is drawn by eye from the pages named in
 
 Stages:
 
-- `walda-frey`, 52 / 344, the show's alone: the balance knocked over, the silver
-  spilled ("Home"). A book reader keeps the standing balance.
+- `walda-frey`, 52 / 344, the show's alone: the balance knocked over, one pan
+  still hanging and the silver spilled from the other ("Home"). A book reader
+  keeps the standing balance.
 - `harald-karstark`, 59 / 344, the show's alone (his record's medium): the
   banner fallen on the ground ("Battle of the Bastards").
 - `arnolf-karstark`, 55 / 304, the books' alone (his record's medium): a second
-  letter under the first, sealed with the Bolton cross, for the pact Roose
-  reveals in Reek III.
+  letter under the first, closed with a plain seal (the books' flayed man is too
+  fine for a seal at tile size), for the pact Roose reveals in Reek III.
 
 Steps checked with no stage: Sansa's roles (51, 54, 59) and Brienne's (51, 55)
 touch neither the hoop nor Oathkeeper; Ramsay's lordship (52), Roose's,

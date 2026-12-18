@@ -754,9 +754,10 @@ const STAGES: {
     stage: 0,
     previous: { episode: DRAWINGS['walda-frey'] },
     // The base on its edge, the post and its hatching, the pivot, the
-    // beam, the two pans, the spilled silver and the ground.
-    strokes: 9,
-    accent: `${ellipse(58, 152, 6, 2)} ${ellipse(74, 154, 6, 2)} ${ellipse(90, 151, 5, 1.8)} ${ellipse(66, 147, 5, 1.8)} ${ellipse(136, 154, 5, 1.8)}`,
+    // tilted beam, the hanging pan and its chains, the tipped pan, the
+    // spilled silver and the ground.
+    strokes: 10,
+    accent: `${ellipse(40, 151, 5, 1.8)} ${ellipse(52, 154, 6, 2)} ${ellipse(44, 145, 4, 1.6)} ${ellipse(66, 154, 6, 2)} ${ellipse(80, 155, 5, 1.8)}`,
   },
   {
     id: 'harald-karstark',
@@ -777,7 +778,7 @@ const STAGES: {
     source: 'chapter',
     stage: 0,
     previous: { chapter: DRAWINGS['arnolf-karstark'] },
-    // The second letter and its Bolton seal, the first letter's five
+    // The second letter and its plain seal, the first letter's five
     // strokes and the shadow; the accent is still the sunburst seal.
     strokes: 8,
     accent: `${ellipse(81, 102, 9, 6)} M81 94 V89 M81 108 V113 M70 102 H65 M92 102 H97 M73 97 L69 94 M89 107 L93 110 M89 97 L93 94 M73 107 L69 110`,

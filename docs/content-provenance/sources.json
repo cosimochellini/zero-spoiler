@@ -35162,6 +35162,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26247",
       "contentSha256": "ecd68f511e838ddb6051507c656df48bb51777858e773b71dea3769728fc8beb"
     },
+    "iaf-en-House_Bolton-27418.json": {
+      "locale": "en",
+      "title": "House Bolton",
+      "revision": 27418,
+      "revisionDate": "2025-05-13T23:47:29Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Bolton",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27418",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27418",
+      "contentSha256": "0dcf6a6aa6fd0f77a8e441cfa0a3c6b6e3973c77e706ed3e34cf973119131821"
+    },
     "iaf-en-House_Byrch-22151.json": {
       "locale": "en",
       "title": "House Byrch",

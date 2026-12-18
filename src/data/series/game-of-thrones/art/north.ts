@@ -830,12 +830,10 @@ const DUSTIN_BANNER: Stroke[] = [
     d: 'M33 28 Q58 20 86 28 Q112 36 138 28 L134 64 L140 100 Q112 108 86 100 Q58 92 33 100',
   },
   { d: 'M60 96 L110 34 M110 96 L60 34' },
-  {
-    d: 'M112 31 L100 46 Q118 62 127 42 Q124 30 112 31 Z M48 31 L60 46 Q42 62 33 42 Q36 30 48 31 Z',
-  },
+  { d: 'M112 31 L101 45 Q126 52 129 28 Z M68 44 L78 56 Q58 74 48 56 Z' },
   { d: 'M75 48 V36 L80 42 L85 32 L90 42 L95 36 V48 Z', role: 'accent' },
   { d: 'M110 34 Q108 70 112 104', role: 'soft' },
-  { d: 'M120 44 l6 -3 M120 60 l6 -3 M120 80 l6 -3', role: 'ambient' },
+  { d: 'M120 50 l6 -3 M120 66 l6 -3 M120 84 l6 -3', role: 'ambient' },
   shadow(31, 156, 18),
 ]
 
@@ -1371,8 +1369,8 @@ export const northRedrawn: Redrawings = {
     },
   ],
   'walda-frey': [
-    // The balance knocked over on the ground, its pans apart and the silver
-    // spilled: Ramsay has her and her newborn son killed in "Home" (episode
+    // The balance knocked over on the ground, its beam still tilted up with
+    // one pan hanging, the other pan tipped and the silver spilled from it: Ramsay has her and her newborn son killed in "Home" (episode
     // 52). The show's alone; in the books she is alive, so the last chapter
     // orders it. How she dies is not drawn.
     {
@@ -1380,18 +1378,16 @@ export const northRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        { d: ellipse(130, 132, 6, 22) },
-        { d: 'M126 128 H44 V136 H126' },
+        { d: ellipse(132, 130, 6, 20) },
+        { d: 'M128 126 H50 V134 H128' },
+        { d: 'M66 134 l3 -4 M86 134 l3 -4 M106 134 l3 -4', role: 'ambient' },
+        { d: circle(58, 130, 4), role: 'soft' },
+        { d: 'M24 147 L100 93 M27 150 L102 96' },
+        { d: 'M101 94 L89 112 M101 94 L113 112', role: 'soft' },
+        { d: `${ellipse(101, 112, 12, 3)} M89 112 Q101 122 113 112` },
+        { d: `${ellipse(30, 143, 5, 13)} M30 130 Q10 143 30 156` },
         {
-          d: 'M56 136 l3 -4 M76 136 l3 -4 M96 136 l3 -4 M116 136 l3 -4',
-          role: 'ambient',
-        },
-        { d: `${circle(50, 132, 4)} M46 132 H36`, role: 'soft' },
-        { d: 'M22 148 L104 144' },
-        { d: `${ellipse(30, 146, 14, 3.4)} M16 146 Q30 130 44 146` },
-        { d: 'M104 144 Q114 134 120 146 Q112 152 104 144', role: 'soft' },
-        {
-          d: `${ellipse(58, 152, 6, 2)} ${ellipse(74, 154, 6, 2)} ${ellipse(90, 151, 5, 1.8)} ${ellipse(66, 147, 5, 1.8)} ${ellipse(136, 154, 5, 1.8)}`,
+          d: `${ellipse(40, 151, 5, 1.8)} ${ellipse(52, 154, 6, 2)} ${ellipse(44, 145, 4, 1.6)} ${ellipse(66, 154, 6, 2)} ${ellipse(80, 155, 5, 1.8)}`,
           role: 'accent',
         },
         { d: 'M8 158 H152', role: 'ambient', dashed: true },
@@ -1417,11 +1413,13 @@ export const northRedrawn: Redrawings = {
     },
   ],
   'arnolf-karstark': [
-    // A second letter tucked under the first, its seal the cross of the
-    // Bolton banner: in Reek III of A Dance with Dragons (chapter 304) Roose
-    // tells Ramsay that the Karstarks baited Stannis's trap and that Arnolf
-    // will turn on him at Winterfell. The record is the books' alone; 55,
-    // at the same point of the stage, orders it.
+    // A second letter tucked under the first, closed with a plain seal: in
+    // Reek III of A Dance with Dragons (chapter 304) Roose tells Ramsay that
+    // the Karstarks baited Stannis's trap and that Arnolf will turn on him
+    // at Winterfell. The books' Bolton arms, the flayed man, are too fine to
+    // read on a seal at tile size, so the seal carries no device. The
+    // record is the books' alone; 55, at the same point of the stage,
+    // orders it.
     {
       episode: 55,
       chapter: 304,
@@ -1429,7 +1427,7 @@ export const northRedrawn: Redrawings = {
       value: [
         { d: 'M70 128 L128 110 L150 126 L92 144 Z' },
         {
-          d: `${ellipse(124, 126, 7, 4.5)} M119 123 L129 129 M129 123 L119 129`,
+          d: `${ellipse(124, 126, 8, 5)} ${ellipse(124, 126, 4, 2.5)}`,
           role: 'soft',
         },
         ...SUNBURST_LETTER,
