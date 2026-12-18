@@ -221,11 +221,11 @@ const PERSON: Stroke[] = [
  * `ironborn.ts`. The sixth stage's King's Landing cast (#1945) is drawn in
  * `court.ts` (#1946). Its Wall cast (#1947) is drawn by #1948: Leathers,
  * Alys Karstark and Patrek of King's Mountain in `wall.ts`, and Wun Weg Wun
- * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its Braavos
- * (#1953), Winterfell and North (#1949), beyond the Wall (#1951), Meereen
- * (#1955), Tyrion's road (#1957) and Dorne and Reach (#1961) casts show
- * `PERSON` until their drawing children (#1954, #1950, #1952, #1956, #1958,
- * #1962) draw them.
+ * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its Meereen and
+ * Dothraki cast (#1955) is drawn in `essos.ts` (#1956). Its Braavos
+ * (#1953), Winterfell and North (#1949), beyond the Wall (#1951), Tyrion's
+ * road (#1957) and Dorne and Reach (#1961) casts show `PERSON` until their
+ * drawing children (#1954, #1950, #1952, #1958, #1962) draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -262,11 +262,6 @@ export const DRAWINGS = {
   'arnolf-karstark': PERSON,
   // #1951: the sixth stage's cast beyond the Wall, until #1952 draws it.
   'night-king': PERSON,
-  // #1955: the sixth stage's Meereen and Dothraki cast, until #1956 draws it.
-  'moro': PERSON,
-  'quentyn-martell': PERSON,
-  'tattered-prince': PERSON,
-  'skahaz-mo-kandaq': PERSON,
   // #1957: the sixth stage's cast on Tyrion's road, until #1958 draws it.
   'griff': PERSON,
   'haldon': PERSON,

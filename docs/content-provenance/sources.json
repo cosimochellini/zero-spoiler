@@ -35242,6 +35242,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=18669",
       "contentSha256": "6b290fc6c6a10bb4e564ef27983201e48c5117479ada0c9474ec80fb2b104fc1"
     },
+    "iaf-en-House_Nymeros_Martell-25759.json": {
+      "locale": "en",
+      "title": "House Nymeros Martell",
+      "revision": 25759,
+      "revisionDate": "2022-09-11T12:45:53Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Nymeros_Martell",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25759",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25759",
+      "contentSha256": "4d7cfc422eef4fe6dc6655f52661e1126bb55e5a4a3aca877db3af99ca53e281"
+    },
     "iaf-en-House_Rosby-21482.json": {
       "locale": "en",
       "title": "House Rosby",

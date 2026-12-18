@@ -1112,11 +1112,148 @@ const SPILLED_CHEST: Stroke[] = [
   { d: 'M8 156 H152', role: 'ambient', dashed: true },
 ]
 
+/** Moro's curved knife, its point in the ground, the blade in the accent. */
+const MORO_KNIFE: Stroke[] = [
+  { d: 'M104 150 Q130 120 114 84 L126 84 Q142 124 104 150 Z', role: 'accent' },
+  { d: 'M108 145 Q134 118 122 86', role: 'soft' },
+  { d: 'M106 84 H134' },
+  { d: `M114 84 V60 H124 V84 ${circle(119, 55, 5)}` },
+  { d: 'M114 78 L124 73 M114 69 L124 64', role: 'soft' },
+]
+
+/** The cord cut from Daenerys's hands, lying in a loose loop. */
+const CUT_CORD: Stroke[] = [
+  { d: 'M82 128 Q90 114 62 112 Q20 112 14 130 Q12 148 46 150 Q76 150 90 140' },
+  { d: 'M76 131 Q80 121 60 119 Q28 119 22 132 Q22 143 46 144 Q70 144 84 136' },
+  {
+    d: 'M30 115 l5 5 M48 111 l3 6 M66 113 l-1 6 M18 140 l6 -4 M36 148 l4 -5 M58 149 l3 -5 M74 145 l2 -5',
+    role: 'soft',
+  },
+  { d: 'M82 128 l1 -7 M82 128 l6 -3 M90 140 l7 -1 M90 140 l4 5', role: 'soft' },
+]
+
+/**
+ * Moro: the cord that bound Daenerys, cut through and dropped in a loop,
+ * beside a curved knife stood point down in the ground. In "The Red Woman"
+ * (episode 51) two of his riders bring her to him as a gift; when she tells
+ * him she is Khal Drogo's widow he cuts her free of her restraints and gives
+ * his word that no one will harm her (Game of Thrones Wiki, Moro). The
+ * show's alone, as his record is. No page names the blade, so the knife is
+ * drawn by eye. The cord's twists are soft; the accent is the knife's blade.
+ */
+const CUT_FREE: Stroke[] = [
+  ...CUT_CORD,
+  ...MORO_KNIFE,
+  { d: 'M6 152 H154', role: 'ambient', dashed: true },
+]
+
+/**
+ * The knife fallen flat on the ground before the cord, with nothing of
+ * how: Moro burns in the temple of the dosh khaleen in "Book of the
+ * Stranger" (episode 54).
+ */
+const FALLEN_KNIFE: Stroke[] = [
+  ...CUT_CORD,
+  ...moved(MORO_KNIFE, 'translate(48 12) rotate(-99 104 150)'),
+  { d: 'M6 152 H154', role: 'ambient', dashed: true },
+]
+
+/**
+ * Quentyn Martell's shield: the sun of House Martell pierced by its spear,
+ * the sun in the accent, the shield's thickness on the right hatched.
+ */
+const MARTELL_SHIELD: Stroke[] = [
+  { d: 'M46 40 H112 V86 Q112 126 79 148 Q46 126 46 86 Z' },
+  { d: 'M52 46 H106 V86 Q106 122 79 141 Q52 122 52 86 Z', role: 'soft' },
+  { d: 'M112 40 L120 46 V90 Q120 130 86 151 L79 148' },
+  {
+    d: 'M116 58 l-4 4 M116 78 l-4 4 M116 98 l-4 4 M112 118 l-4 4',
+    role: 'ambient',
+  },
+  { d: circle(79, 82, 14), role: 'accent' },
+  {
+    d: 'M79 62 V58 M79 102 V106 M59 82 H55 M99 82 H103 M65 68 L62 65 M93 96 L96 99 M65 96 L62 99',
+    role: 'soft',
+  },
+  { d: 'M54 116 L69 101 M89 63 L96 56 M93 59 L106 48 L99 62 Z' },
+]
+
+/**
+ * Quentyn Martell: a shield with the arms of House Martell, the sun pierced
+ * by a spear, for the Prince of Dorne's son who is in Volantis on his way to
+ * wed Daenerys in The Merchant's Man (chapter 278). He travels in disguise,
+ * and the pages read give him nothing of his own to carry, so his house's
+ * arms stand in, as they do on Ellaria's banner. The books' alone, as his
+ * record is.
+ */
+const SUN_SHIELD: Stroke[] = [...MARTELL_SHIELD, shadow(82, 156, 36)]
+
+/**
+ * The shield fallen flat on the ground, the sun still on it, with nothing
+ * of how: Quentyn dies in The Queen's Hand (chapter 342).
+ */
+const FALLEN_SHIELD: Stroke[] = [
+  ...moved(MARTELL_SHIELD, 'translate(-12 92) scale(1.15 0.44)'),
+  { d: 'M10 152 H150', role: 'ambient', dashed: true },
+]
+
+/**
+ * The Tattered Prince: his ragged cloak hung on a stand, its hem torn into
+ * strips of uneven length. In The Windblown (chapter 297), where he is
+ * first seen, the cloak is made of faded strips of many colours, torn from
+ * the surcoats of men he has slain (A Wiki of Ice and Fire, Tattered
+ * Prince, citing Chapter 25). The books' alone, as his record is. The
+ * stand, the clasp and the cut of the strips are drawn by eye; the far
+ * side is hatched and the accent is the torn hem.
+ */
+const RAGGED_CLOAK: Stroke[] = [
+  { d: 'M80 150 V28 M62 150 H98 M72 28 H88' },
+  { d: 'M48 50 Q60 34 80 34 Q100 34 112 50' },
+  { d: 'M70 36 Q80 46 90 36', role: 'soft' },
+  { d: circle(80, 46, 4) },
+  { d: 'M48 50 Q40 80 34 112 M112 50 Q120 80 126 112' },
+  {
+    d: 'M34 112 L32 134 L40 138 L44 114 M46 114 L46 146 L54 142 L56 116 M58 116 L60 136 L68 140 L68 117 M70 117 L72 150 L80 147 L82 117 M84 117 L86 138 L94 136 L94 116 M96 116 L98 148 L106 144 L106 115 M108 115 L112 134 L120 132 L126 112',
+    role: 'accent',
+  },
+  {
+    d: 'M44 114 Q48 80 56 52 M56 116 Q60 80 66 50 M69 117 Q72 80 74 52 M83 117 Q86 80 86 52 M95 116 Q96 80 96 50 M107 115 Q106 80 104 48',
+    role: 'soft',
+  },
+  { d: 'M116 62 l5 -3 M119 78 l5 -3 M122 94 l5 -3', role: 'ambient' },
+  shadow(80, 156, 30),
+]
+
+/**
+ * Skahaz mo Kandaq: a brass helm shaped as a beast's head, two pointed ears
+ * over the dome and a slit across the front, for the Shavepate who commands
+ * the Brazen Beasts, the city watch masked in brass that he founds in
+ * Daenerys III (chapter 288). A Wiki of Ice and Fire gives him brass helms
+ * shaped as a serpent, a cat, a blood bat and a wolf (chapters 315 to 342);
+ * this one is none of them in particular, and is drawn by eye. The books'
+ * alone, as his record is. The slit is hatched, with nothing behind it; the
+ * accent is the ears.
+ */
+const BEAST_HELM: Stroke[] = [
+  { d: 'M44 100 Q40 54 80 48 Q120 54 116 100' },
+  { d: 'M44 100 Q46 126 64 138 L80 144 L96 138 Q114 126 116 100' },
+  { d: 'M50 66 L42 28 L68 50 M92 50 L118 28 L110 66', role: 'accent' },
+  { d: 'M52 92 Q80 100 108 92 L106 100 Q80 108 54 100 Z' },
+  {
+    d: 'M58 98 l4 -4 M68 101 l4 -4 M78 102 l4 -4 M88 101 l4 -4 M98 99 l4 -4',
+    role: 'ambient',
+  },
+  { d: 'M80 58 V90 M80 108 V142', role: 'soft' },
+  { d: 'M110 70 l5 -3 M112 84 l5 -3 M110 118 l5 -3', role: 'ambient' },
+  { d: 'M60 140 Q80 154 100 140', role: 'soft' },
+  shadow(80, 160, 34),
+]
+
 /**
  * The Essos cast, keyed by record id: the first season's (#1052), the
  * second season's Essos and Qarth cast (#1475), the third season's Essos
- * cast (#1647), the fourth's Essos and Meereen cast (#1762) and the
- * fifth's Meereen cast (#1855).
+ * cast (#1647), the fourth's Essos and Meereen cast (#1762), the fifth's
+ * Meereen cast (#1855) and the sixth's Meereen and Dothraki cast (#1956).
  */
 export const ESSOS_DRAWINGS = {
   'viserys-targaryen': [...BANNER, shadow(36, 153, 14)],
@@ -1156,6 +1293,11 @@ export const ESSOS_DRAWINGS = {
   'oznak-zo-pahl': EMPTY_CUIRASS,
   // #1855: the fifth stage's Meereen cast.
   'hizdahr-zo-loraq': [...FIGHTING_PIT, { d: PIT_SAND, role: 'accent' }],
+  // #1956: the sixth stage's Meereen and Dothraki cast.
+  'moro': CUT_FREE,
+  'quentyn-martell': SUN_SHIELD,
+  'tattered-prince': RAGGED_CLOAK,
+  'skahaz-mo-kandaq': BEAST_HELM,
 } satisfies Drawings
 
 /** The Essos cast drawn again later in the story. */
@@ -1537,5 +1679,18 @@ export const essosRedrawn: Redrawings = {
     // books' Hizdahr lives on past Daenerys IX of A Dance with Dragons
     // (chapter 324), the chapter the episode adapts, which only orders it.
     { episode: 49, chapter: 324, source: 'episode', value: PIT_DAGGER },
+  ],
+  // #1956: the sixth stage's Meereen and Dothraki cast.
+  'moro': [
+    // The record is the show's: "Book of the Stranger" (episode 54), as his
+    // `deceased` step is. No Dance chapter tells it, so chapter 344 orders it.
+    { episode: 54, chapter: 344, value: FALLEN_KNIFE },
+  ],
+  'quentyn-martell': [
+    // The record is the books': The Queen's Hand (chapter 342) is the first
+    // chapter to tell his death, three days after Rhaegal's fire in The
+    // Dragontamer (340), as his `deceased` step is. "No One" (episode 58),
+    // which lists the chapter, orders it.
+    { episode: 58, chapter: 342, value: FALLEN_SHIELD },
   ],
 }

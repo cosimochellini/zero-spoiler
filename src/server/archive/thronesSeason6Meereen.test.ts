@@ -1,15 +1,17 @@
 import { describe, expect, it } from 'vitest'
 
+import type { Stroke } from '~/data/art/stroke'
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season6 } from '~/data/series/game-of-thrones/records/season-6'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
-import { slotOpen, type Unit } from '~/test/gates'
+import { sidesOf, slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
-import type { Reader } from './reader.server'
+import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
@@ -661,3 +663,177 @@ describe('the season’s leads', () => {
     )
   })
 })
+
+/** Whether the drawings are keyed by this record id. */
+function isArtId(id: string): id is keyof typeof DRAWINGS {
+  return Object.hasOwn(DRAWINGS, id)
+}
+
+/** A record id the drawings are keyed by, or the table is wrong. */
+function artId(id: string): keyof typeof DRAWINGS {
+  if (!isArtId(id)) {
+    throw new Error(`${id} has no drawing`)
+  }
+  return id
+}
+
+/** The reader at the end of this medium, who has reached all of it. */
+function atTheEnd(unit: Unit): Reader {
+  return unit === 'chapter' ?
+      reader('chapter', archive.series.chapterCeiling)
+    : reader('episode', archive.series.episodeCeiling)
+}
+
+/**
+ * Each look this test pins by hand (#1956), apart from the art module: its
+ * stroke count and its accent's path. A drawing that loses its knife or its
+ * sun, or moves its accent, fails here.
+ */
+const LOOKS = {
+  'moro': { strokes: 10, accent: 'M104 150 Q130 120 114 84' },
+  'quentyn-martell': { strokes: 8, accent: 'M65 82 a14 14 0 1 0 28 0' },
+  'tattered-prince': { strokes: 9, accent: 'M34 112 L32 134' },
+  'skahaz-mo-kandaq': { strokes: 9, accent: 'M50 66 L42 28 L68 50' },
+} as const
+
+/** A drawing's look as this test pins it. */
+interface LookOfResult {
+  accent: string
+  strokes: number
+}
+
+/** A drawing's stroke count and the paths of its accents, joined. */
+function lookOf(strokes: Stroke[] = []): LookOfResult {
+  const accents = strokes.filter(({ role }) => role === 'accent')
+  return {
+    strokes: strokes.length,
+    accent: accents.map(({ d }) => d).join('|'),
+  }
+}
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1956).
+    const own = DRAWINGS[artId(id)]
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === own)
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  it.each(Object.entries(LOOKS))(
+    'draws %s as this test pins it',
+    (id, { strokes, accent }) => {
+      const look = lookOf(DRAWINGS[artId(id)])
+
+      expect(look.strokes).toBe(strokes)
+      expect(look.accent.startsWith(accent)).toBe(true)
+    },
+  )
+
+  // The Tattered Prince and Skahaz have no stage: their role steps leave
+  // the cloak and the helm as they are (#1956).
+  it.each(
+    byUnit(
+      RECORDS.filter(
+        ({ id }) => id === 'tattered-prince' || id === 'skahaz-mo-kandaq',
+      ),
+    ),
+  )(
+    'keeps $id’s first drawing by $unit to the end of that medium',
+    ({ id, unit }) => {
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(drawingOf(character(id), atTheEnd(unit)).strokes).toStrictEqual(
+        DRAWINGS[artId(id)],
+      )
+    },
+  )
+})
+
+/**
+ * Every stage the group's drawing child adds (#1956), pinned by hand, with
+ * the medium the engine reads it in and its look. Moro burns in "Book of
+ * the Stranger" (episode 54), the show's alone, ordered by the books' last
+ * chapter (344): the knife lies fallen. Quentyn dies in The Queen's Hand
+ * (chapter 342), the books' alone, ordered by "No One" (episode 58): the
+ * shield lies flat. Each keeps its accent on the same mark.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  index: number
+  source: Unit
+  strokes: number
+}[] = [
+  {
+    id: 'moro',
+    episode: 54,
+    chapter: 344,
+    source: 'episode',
+    index: 0,
+    strokes: 10,
+  },
+  {
+    id: 'quentyn-martell',
+    episode: 58,
+    chapter: 342,
+    source: 'chapter',
+    index: 0,
+    strokes: 8,
+  },
+]
+
+describe('the stages this test pins', () => {
+  it.each(['moro', 'quentyn-martell'] as const)(
+    'gives %s the one stage this test pins, and no other',
+    (id) => {
+      expect(REDRAWINGS[id]).toHaveLength(1)
+    },
+  )
+
+  it.each(STAGES)('draws $id’s stage apart from its first drawing', (row) => {
+    const value = REDRAWINGS[row.id]?.[row.index]?.value
+    const look = lookOf(value)
+
+    expect(value).not.toStrictEqual(DRAWINGS[row.id])
+    expect(look.strokes).toBe(row.strokes)
+    expect(look.accent).toBe(lookOf(DRAWINGS[row.id]).accent)
+  })
+
+  it('never shows Moro’s fallen knife to a reader of the books', () => {
+    expect(slotOpen('moro', reader('chapter', EDGE.chapter))).toBe(false)
+  })
+
+  it('never shows Quentyn’s fallen shield to a reader of the show', () => {
+    expect(slotOpen('quentyn-martell', reader('episode', EDGE.episode))).toBe(
+      false,
+    )
+  })
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, index, before, reached }) => {
+    it.each(LOCALES)('at its pin, not one before, in %s', (locale) => {
+      const owner = character(id)
+      const stage = REDRAWINGS[id]?.[index]
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, before, locale)).strokes,
+      ).toStrictEqual(DRAWINGS[id])
+      expect(
+        drawingOf(owner, readerFor(archive, reached, locale)).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)
