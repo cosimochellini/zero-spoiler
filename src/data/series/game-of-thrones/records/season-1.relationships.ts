@@ -31510,6 +31510,1100 @@ const riverlands5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, King's Landing (#1963): the stage-6 snapshots of the season-1
+ * characters in the King's Landing group. The show: Cersei, Tommen, Loras,
+ * Lancel, Kevan, Pycelle, the Mountain and Jaime to "Blood of My Blood" (56),
+ * where the Riverlands group takes him up. The books: Cersei I (326), Cersei
+ * II (337) and the epilogue (344), Varys's book side among them. Entries are
+ * ordered as `season-6.relationships.ts` explains. Facts from the Game of
+ * Thrones Wiki's season-6 episode pages and A Wiki of Ice and Fire's Dance
+ * chapters 54 and 65 and the epilogue.
+ */
+const kingsLanding6 = {
+  // Cersei, the show: "The Red Woman" (51) to "The Winds of Winter" (60).
+  cerMyrcella51: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Her daughter, dead. Cersei runs down to the harbour to meet the ship from Dorne and finds Jaime beside a shrouded body.',
+      it: 'La figlia, morta. Cersei corre al porto incontro alla nave da Dorne e trova Jaime accanto a un corpo avvolto in un sudario.',
+    },
+  },
+  cerJaime51: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, back from Dorne with Myrcella’s body. Cersei tells Jaime of the prophecy she heard as a girl, and he dismisses it.',
+      it: 'Il gemello, tornato da Dorne con il corpo di Myrcella. Cersei racconta a Jaime la profezia sentita da ragazza, e lui la liquida come una sciocchezza.',
+    },
+  },
+  cerHighSparrow51: {
+    character: 'high-sparrow',
+    type: { en: 'Confessor', it: 'Confessore' },
+    summary: {
+      en: 'The High Septon, to whom she confessed lying with Lancel. After her walk of atonement she awaits her trial in the Red Keep.',
+      it: 'L’Alto Septon, a cui ha confessato di essere andata a letto con Lancel. Dopo la camminata dell’espiazione attende il processo nella Fortezza Rossa.',
+    },
+  },
+  cerTommen52: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king, who keeps her in the Red Keep during Myrcella’s funeral for fear the Faith will take her again. Tommen comes to apologise for not standing up for her, and asks her to help him be strong.',
+      it: 'Il figlio, il re, che durante il funerale di Myrcella la fa restare nella Fortezza Rossa per paura che la Fede la arresti di nuovo. Tommen va da lei a chiederle perdono per non averla difesa, e le chiede di aiutarlo a essere forte.',
+    },
+  },
+  cerGregor52: {
+    character: 'gregor-clegane',
+    type: { en: 'Guard', it: 'Guardia' },
+    summary: {
+      en: 'The Mountain, now a silent knight of the Kingsguard who never leaves her side. He kills a drunk who boasts of jeering at her walk.',
+      it: 'La Montagna, ora un cavaliere silenzioso della Guardia reale che non si allontana mai da lei. Uccide un ubriaco che si vanta di averla insultata durante la camminata.',
+    },
+  },
+  cerQyburn53: {
+    character: 'qyburn',
+    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    summary: {
+      en: 'The master of whisperers, who wins over Varys’s old little birds with sweets. Cersei sets the children to spy on her enemies in Dorne, Highgarden and the North.',
+      it: 'Il maestro dei sussurri, che si conquista con i dolci i vecchi uccelletti di Varys. Cersei mette i bambini a spiare i nemici a Dorne, ad Alto Giardino e nel Nord.',
+    },
+  },
+  cerKevan53: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Hand. When Cersei and Jaime walk into the small council, Kevan leads the councillors out rather than sit with them.',
+      it: 'Lo zio, Primo Cavaliere del re. Quando Cersei e Jaime entrano nel concilio ristretto, Kevan fa uscire i consiglieri piuttosto che sedere con loro.',
+    },
+  },
+  cerOlenna53: {
+    character: 'olenna-tyrell',
+    type: { en: 'Margaery’s grandmother', it: 'Nonna di Margaery' },
+    summary: {
+      en: 'Margaery’s grandmother, who tells Cersei at the council table that the queen is the king’s wife, not his mother.',
+      it: 'La nonna di Margaery, che al tavolo del concilio le ricorda che la regina è la moglie del re, non la madre.',
+    },
+  },
+  cerTommen54: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king. Cersei turns him against the High Sparrow, and Tommen lets slip the High Sparrow’s plan: Margaery is to make the walk of atonement too.',
+      it: 'Il figlio, il re. Cersei lo mette contro l’Alto Passero, e Tommen le rivela il piano dell’Alto Passero: anche Margaery dovrà fare la camminata dell’espiazione.',
+    },
+  },
+  cerKevan54: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Hand. Cersei wins him over by reminding him that the sparrows took Lancel, and Kevan agrees to let the Tyrell army reach the Great Sept.',
+      it: 'Lo zio, Primo Cavaliere del re. Cersei lo convince ricordandogli che i passeri gli hanno portato via Lancel, e Kevan accetta di lasciar arrivare l’esercito Tyrell al Grande Tempio di Baelor.',
+    },
+  },
+  cerOlenna54: {
+    character: 'olenna-tyrell',
+    type: { en: 'Margaery’s grandmother', it: 'Nonna di Margaery' },
+    summary: {
+      en: 'Margaery’s grandmother, horrified to hear that Margaery is to make the walk of atonement. Olenna agrees to march the Tyrell army on the Great Sept.',
+      it: 'La nonna di Margaery, inorridita nel sapere che Margaery dovrà fare la camminata dell’espiazione. Olenna accetta di mandare l’esercito Tyrell contro il Grande Tempio di Baelor.',
+    },
+  },
+  cerJaime54: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, Lord Commander of the Kingsguard. At the council Jaime proposes the plan: the Tyrell army surrounds the Great Sept while the Lannister soldiers stand aside.',
+      it: 'Il gemello, Lord Comandante della Guardia reale. Al concilio è Jaime a proporre il piano: l’esercito Tyrell circonda il Grande Tempio di Baelor mentre i soldati Lannister si fanno da parte.',
+    },
+  },
+  cerJaime56: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, whom Tommen strips of his white cloak and sends to retake Riverrun. Cersei talks Jaime out of attacking the High Sparrow: in her trial by combat the Mountain will fight for her.',
+      it: 'Il gemello, a cui Tommen toglie il mantello bianco prima di mandarlo a riprendere Delta delle Acque. Cersei convince Jaime a non attaccare l’Alto Passero: al processo per combattimento sarà la Montagna a battersi per lei.',
+    },
+  },
+  cerTommen56: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king, who stands with the High Sparrow on the steps of the Great Sept and announces that the Crown and the Faith are allies.',
+      it: 'Il figlio, il re, che sui gradini del Grande Tempio di Baelor si schiera con l’Alto Passero e annuncia l’alleanza tra la Corona e la Fede.',
+    },
+  },
+  cerMargaery56: {
+    character: 'margaery-tyrell',
+    type: { en: 'Son’s wife', it: 'Moglie del figlio' },
+    summary: {
+      en: 'Tommen’s queen, who has turned to the Faith. Her walk of atonement is called off, and Margaery stands beside Tommen and the High Sparrow.',
+      it: 'La regina di Tommen, che si è avvicinata alla Fede. La camminata dell’espiazione di Margaery viene annullata, e lei si mostra accanto a Tommen e all’Alto Passero.',
+    },
+  },
+  cerGregor56: {
+    character: 'gregor-clegane',
+    type: { en: 'Champion', it: 'Campione' },
+    summary: {
+      en: 'The Mountain, her silent guard, whom Cersei means to have fight for her in a trial by combat.',
+      it: 'La Montagna, la guardia silenziosa che Cersei intende far combattere per lei in un processo per combattimento.',
+    },
+  },
+  cerOlenna57: {
+    character: 'olenna-tyrell',
+    type: { en: 'Margaery’s grandmother', it: 'Nonna di Margaery' },
+    summary: {
+      en: 'Margaery’s grandmother, leaving the city. Cersei asks Olenna to stay and stand with the Lannisters, but Olenna blames Cersei for arming the Faith and says Cersei’s ruin is her one comfort.',
+      it: 'La nonna di Margaery, in partenza dalla città. Cersei chiede a Olenna di restare e allearsi con i Lannister, ma Olenna la accusa di aver armato la Fede e dice che vederla sconfitta è la sua sola consolazione.',
+    },
+  },
+  cerLancel58: {
+    character: 'lancel-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her cousin, of the Faith Militant, who comes to the Red Keep to bring her before the High Sparrow. Cersei refuses, and the Mountain tears the head off one of Lancel’s men.',
+      it: 'Il cugino, del Credo Militante, che viene alla Fortezza Rossa per portarla dall’Alto Passero. Cersei rifiuta, e la Montagna stacca la testa a uno degli uomini di Lancel.',
+    },
+  },
+  cerTommen58: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king. Tommen sets her trial in the Great Sept and forbids trial by combat in the Seven Kingdoms.',
+      it: 'Il figlio, il re. Tommen fissa il processo di Cersei nel Grande Tempio di Baelor e abolisce il processo per combattimento nei Sette Regni.',
+    },
+  },
+  cerKevan58: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Hand, who keeps her from standing beside the king and sends her to the gallery with the ladies of the court.',
+      it: 'Lo zio, Primo Cavaliere del re, che le impedisce di stare accanto al re e la manda in galleria con le dame di corte.',
+    },
+  },
+  cerQyburn58: {
+    character: 'qyburn',
+    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    summary: {
+      en: 'The master of whisperers. Qyburn tells her that his little birds have looked into an old rumour for her, and found it more than a rumour.',
+      it: 'Il maestro dei sussurri. Qyburn le dice che i suoi uccelletti hanno indagato su una vecchia voce per conto di Cersei, e che è più di una voce.',
+    },
+  },
+  cerGregor58: {
+    character: 'gregor-clegane',
+    type: { en: 'Guard', it: 'Guardia' },
+    summary: {
+      en: 'The Mountain, her silent guard. He kills a man of the Faith Militant who comes for her, but Tommen’s ban on trial by combat leaves her without a champion.',
+      it: 'La Montagna, la guardia silenziosa di Cersei. Uccide un uomo del Credo Militante venuto a prenderla, ma il divieto di Tommen sul processo per combattimento la lascia senza campione.',
+    },
+  },
+  cerTommen60: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king. On the day of her trial Cersei has the Mountain keep him in his chambers. When Tommen learns that Margaery died in the Great Sept, he steps from a window to his death, and Cersei has his body burned.',
+      it: 'Il figlio, il re. Il giorno del processo Cersei lo fa trattenere nelle sue stanze dalla Montagna. Quando Tommen scopre che Margaery è morta nel Grande Tempio di Baelor, si getta da una finestra, e Cersei ne fa bruciare il corpo.',
+    },
+  },
+  cerQyburn60: {
+    character: 'qyburn',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Her Hand. Qyburn’s little birds lure Lancel to the wildfire under the Great Sept and kill Pycelle, and Qyburn crowns her Queen of the Seven Kingdoms.',
+      it: 'Il Primo Cavaliere della regina. Gli uccelletti di Qyburn attirano Lancel verso l’altofuoco sotto il Grande Tempio di Baelor e uccidono Pycelle, e Qyburn incorona Cersei regina dei Sette Regni.',
+    },
+  },
+  cerUnella60: {
+    character: 'unella',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The septa who kept her in a cell and cried shame at her walk. Cersei has Unella strapped to a table in the dungeons and leaves her to the Mountain.',
+      it: 'La septa che la teneva in cella e le gridava vergogna durante la camminata. Cersei fa legare Unella a un tavolo nelle segrete e la lascia alla Montagna.',
+    },
+  },
+  cerJaime60: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, back from Riverrun with the Lannister army. Jaime rides in under the smoke over the city and watches her crowned.',
+      it: 'Il gemello, tornato da Delta delle Acque con l’esercito Lannister. Jaime arriva sotto il fumo che sale dalla città e assiste all’incoronazione di Cersei.',
+    },
+  },
+  cerHighSparrow60: {
+    character: 'high-sparrow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The High Septon. Cersei stays away from her trial and has the wildfire beneath the Great Sept set off, burning him and everyone inside.',
+      it: 'L’Alto Septon. Cersei non si presenta al processo e fa esplodere l’altofuoco sotto il Grande Tempio di Baelor, che brucia lui e tutti quelli che sono dentro.',
+    },
+  },
+  // Cersei, the books: Cersei I (326), Cersei II (337) and the epilogue
+  // (344).
+  cerHighSparrow326: {
+    character: 'high-sparrow',
+    type: { en: 'Confessor', it: 'Confessore' },
+    summary: {
+      en: 'The High Septon. Cersei confesses to bedding Lancel and the Kettleblacks and denies the rest, blaming the talk of incest on Stannis. He will still have her tried, before the Faith or by combat.',
+      it: 'L’Alto Septon. Cersei confessa di essere andata a letto con Lancel e con i Kettleblack e nega il resto, attribuendo a Stannis le voci di incesto. L’Alto Septon vuole comunque processarla, davanti alla Fede o con un processo per combattimento.',
+    },
+  },
+  cerKevan326: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, now Lord Regent, angry with her over Lancel. On a visit to her cell Kevan brings her the news, and she asks him to have Qyburn’s man named to the Kingsguard.',
+      it: 'Lo zio, ora lord reggente, arrabbiato con lei per Lancel. In visita alla cella Kevan le porta le notizie, e Cersei gli chiede di far nominare l’uomo di Qyburn nella Guardia reale.',
+    },
+  },
+  cerUnella326: {
+    character: 'unella',
+    type: { en: 'Gaoler', it: 'Carceriera' },
+    summary: {
+      en: 'One of the septas who keep her from sleep in her cell until Cersei asks to confess.',
+      it: 'Una delle septa che in cella non la lasciano dormire finché Cersei non chiede di confessarsi.',
+    },
+  },
+  cerJaime326: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, who has not come for her. Kevan tells her Jaime is missing in the riverlands, last seen riding off with a woman.',
+      it: 'Il gemello, che non è venuto a salvarla. Kevan le dice che Jaime è scomparso nelle Terre dei Fiumi, visto l’ultima volta mentre partiva con una donna.',
+    },
+  },
+  cerMyrcella326: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Her daughter in Dorne, who has lost an ear. Cersei blames Tyrion.',
+      it: 'La figlia a Dorne, che ha perso un orecchio. Cersei ne dà la colpa a Tyrion.',
+    },
+  },
+  cerRobertStrong337: {
+    character: 'robert-strong',
+    type: { en: 'Champion', it: 'Campione' },
+    summary: {
+      en: 'A giant knight of the Kingsguard, who lifts her when she falls at the end of her walk and carries her into the Red Keep. Qyburn presents him as her champion.',
+      it: 'Un cavaliere gigantesco della Guardia reale, che la solleva quando crolla alla fine della camminata e la porta dentro la Fortezza Rossa. Qyburn lo presenta come il campione della regina.',
+    },
+  },
+  cerQyburn337: {
+    character: 'qyburn',
+    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    summary: {
+      en: 'Her man, who meets her in the Red Keep’s yard after the walk and presents Ser Robert Strong to her.',
+      it: 'L’uomo della regina, che la accoglie nel cortile della Fortezza Rossa dopo la camminata e le presenta ser Robert Strong.',
+    },
+  },
+  cerKevan337: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Lord Regent, who will not defy the Faith for her. When she collapses in the yard after her walk, Kevan orders her covered.',
+      it: 'Lo zio, lord reggente, che non sfida la Fede per lei. Quando Cersei crolla nel cortile dopo la camminata, Kevan ordina di coprirla.',
+    },
+  },
+  cerLancel337: {
+    character: 'lancel-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her cousin, among the Warrior’s Sons who escort her on her walk of atonement.',
+      it: 'Il cugino, tra i Figli del Guerriero che la scortano nella camminata dell’espiazione.',
+    },
+  },
+  cerKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Lord Regent, who dines with her and Tommen and finds her calm. Kevan tells her he has had the Kettleblacks seized. That night Varys kills Kevan.',
+      it: 'Lo zio, lord reggente, che cena con lei e Tommen e la trova calma. Kevan le dice di aver fatto arrestare i Kettleblack. Quella notte Varys uccide Kevan.',
+    },
+  },
+  cerTommen344: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king, who spends the days before her trial with her.',
+      it: 'Il figlio, il re, che passa con lei i giorni prima del processo.',
+    },
+  },
+  cerRobertStrong344: {
+    character: 'robert-strong',
+    type: { en: 'Champion', it: 'Campione' },
+    summary: {
+      en: 'Her champion in the trial by combat she has chosen.',
+      it: 'Il campione che combatterà per lei nel processo per combattimento che ha scelto.',
+    },
+  },
+  cerTaena344: {
+    character: 'taena-merryweather',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'Lady Merryweather, whom Cersei asks to have at her side again after the trial.',
+      it: 'Lady Merryweather, che Cersei chiede di riavere accanto dopo il processo.',
+    },
+  },
+  // Tommen, the show: "Home" (52), "Oathbreaker" (53), "Blood of My Blood"
+  // (56), "No One" (58) and "The Winds of Winter" (60); the books: Cersei I
+  // (326) and the epilogue (344).
+  tomCersei52: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, whom he keeps in the Red Keep during Myrcella’s funeral for fear the Faith will take her again. He goes to her to apologise and asks for her help.',
+      it: 'La madre, che durante il funerale di Myrcella fa restare nella Fortezza Rossa per paura che la Fede la arresti di nuovo. Tommen va da lei a chiederle perdono e aiuto.',
+    },
+  },
+  tomJaime52: {
+    character: 'jaime-lannister',
+    type: { en: 'Uncle and father', it: 'Zio e padre' },
+    summary: {
+      en: 'The Lord Commander, who keeps vigil with him over Myrcella’s body and urges him to make peace with Cersei.',
+      it: 'Il Lord Comandante, che veglia con lui il corpo di Myrcella e lo spinge a riconciliarsi con Cersei.',
+    },
+  },
+  tomMyrcella52: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, poisoned in Dorne. Her funeral is held in the Great Sept.',
+      it: 'La sorella, avvelenata a Dorne. Il funerale si tiene nel Grande Tempio di Baelor.',
+    },
+  },
+  tomHighSparrow53: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, whom Tommen confronts so that Cersei may visit Myrcella’s tomb. The High Sparrow refuses, speaks of the Mother’s love, and leaves the king uncertain.',
+      it: 'L’Alto Septon, che Tommen affronta perché lasci Cersei visitare la tomba di Myrcella. L’Alto Passero rifiuta, parla dell’amore della Madre e lascia il re pieno di dubbi.',
+    },
+  },
+  tomMargaery56: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife and queen, who speaks well of the High Sparrow when Tommen visits her cell. Spared her walk of atonement, Margaery stands beside Tommen on the steps of the Great Sept.',
+      it: 'La moglie e regina, che parla bene dell’Alto Passero quando Tommen va a trovarla in cella. Risparmiata dalla camminata dell’espiazione, Margaery si mostra accanto a Tommen sui gradini del Grande Tempio di Baelor.',
+    },
+  },
+  tomHighSparrow56: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon. Tommen allies the Crown with the Faith and announces it at the High Sparrow’s side on the steps of the Great Sept.',
+      it: 'L’Alto Septon. Tommen allea la Corona alla Fede e lo annuncia al fianco dell’Alto Passero sui gradini del Grande Tempio di Baelor.',
+    },
+  },
+  tomJaime56: {
+    character: 'jaime-lannister',
+    type: { en: 'Uncle and father', it: 'Zio e padre' },
+    summary: {
+      en: 'The Lord Commander, whom Tommen strips of his place in the Kingsguard for marching an army on the Faith, and sends away from King’s Landing.',
+      it: 'Il Lord Comandante, che Tommen rimuove dalla Guardia reale per aver portato un esercito contro la Fede, e manda via da Approdo del Re.',
+    },
+  },
+  tomCersei58: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother. Tommen announces that she and Loras will be tried by seven septons, and forbids trial by combat.',
+      it: 'La madre. Tommen annuncia che Cersei e Loras saranno giudicati da sette septon, e abolisce il processo per combattimento.',
+    },
+  },
+  tomLoras58: {
+    character: 'loras-tyrell',
+    type: { en: 'Wife’s brother', it: 'Fratello della moglie' },
+    summary: {
+      en: 'Margaery’s brother, still held by the Faith. Tommen sets his trial for the first day of the Festival of the Mother.',
+      it: 'Il fratello di Margaery, ancora prigioniero della Fede. Tommen fissa il processo di Loras per il primo giorno della Festa della Madre.',
+    },
+  },
+  tomMargaery60: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife and queen, killed when the Great Sept burns. Told of her death, Tommen takes off his crown and steps from a window.',
+      it: 'La moglie e regina, morta quando il Grande Tempio di Baelor brucia. Saputo della morte di Margaery, Tommen si toglie la corona e si getta da una finestra.',
+    },
+  },
+  tomCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, who keeps him away from the Great Sept on the day of her trial.',
+      it: 'La madre, che il giorno del processo lo tiene lontano dal Grande Tempio di Baelor.',
+    },
+  },
+  tomGregor60: {
+    character: 'gregor-clegane',
+    type: { en: 'Guard', it: 'Guardia' },
+    summary: {
+      en: 'The Mountain, who bars the door of the king’s chambers when Tommen tries to leave for the trial.',
+      it: 'La Montagna, che sbarra la porta delle stanze del re quando Tommen cerca di uscire per andare al processo.',
+    },
+  },
+  tomHighSparrow60: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, burned to death with the Great Sept.',
+      it: 'L’Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
+    },
+  },
+  tomKevan60: {
+    character: 'kevan-lannister',
+    type: { en: 'Great-uncle', it: 'Prozio' },
+    summary: {
+      en: 'His great-uncle, the Hand, killed when the Great Sept burns.',
+      it: 'Il prozio, Primo Cavaliere del re, morto quando il Grande Tempio di Baelor brucia.',
+    },
+  },
+  tomCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, no longer regent. She confesses some of her sins to the High Septon and awaits trial for the rest.',
+      it: 'La madre, non più reggente. Confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
+    },
+  },
+  tomKevan326: {
+    character: 'kevan-lannister',
+    type: { en: 'Great-uncle', it: 'Prozio' },
+    summary: {
+      en: 'His great-uncle, who rules for him as Lord Regent.',
+      it: 'Il prozio, che governa per lui come lord reggente.',
+    },
+  },
+  tomMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife and queen, awaiting her trial. The High Septon admits that the case against her is weak.',
+      it: 'La moglie e regina, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+  tomCersei344: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, back in the Red Keep after her walk of atonement. Tommen spends as much time as he can with her before her trial.',
+      it: 'La madre, tornata nella Fortezza Rossa dopo la camminata dell’espiazione. Tommen passa con lei più tempo possibile prima del processo.',
+    },
+  },
+  tomKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Great-uncle', it: 'Prozio' },
+    summary: {
+      en: 'His great-uncle, the Lord Regent, who dines with Tommen and Cersei. Later that night Varys kills Kevan.',
+      it: 'Il prozio, lord reggente, che cena con Tommen e Cersei. Più tardi, quella notte, Varys uccide Kevan.',
+    },
+  },
+  // Loras, the show: "Book of the Stranger" (54) and "The Winds of Winter"
+  // (60); the books: Cersei I (326), told from King's Landing while he lies
+  // wounded on Dragonstone.
+  lorMargaery54: {
+    character: 'margaery-tyrell',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, allowed to visit his cell. Loras begs her to make it end; Margaery tells him to stay strong for House Tyrell.',
+      it: 'La sorella, a cui permettono di visitarlo in cella. Loras la implora di porre fine a tutto; Margaery gli dice di resistere per Casa Tyrell.',
+    },
+  },
+  lorHighSparrow60: {
+    character: 'high-sparrow',
+    type: { en: 'Judge', it: 'Giudice' },
+    summary: {
+      en: 'The High Septon, to whom Loras confesses at his trial. Loras gives up his name and Highgarden to serve the Faith, and the sparrows carve the star into his brow. Both die when the Great Sept burns.',
+      it: 'L’Alto Septon, davanti al quale Loras confessa al processo. Loras rinuncia al proprio nome e ad Alto Giardino per servire la Fede, e i passeri gli incidono la stella sulla fronte. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
+    },
+  },
+  lorMargaery60: {
+    character: 'margaery-tyrell',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who holds their father back as the sparrows cut Loras’s brow. She dies with Loras in the Great Sept.',
+      it: 'La sorella, che trattiene il padre mentre i passeri incidono la fronte di Loras. Muore con il fratello nel Grande Tempio di Baelor.',
+    },
+  },
+  lorMace60: {
+    character: 'mace-tyrell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who tries to push through the crowd to reach Loras. Mace dies with his children in the Great Sept.',
+      it: 'Il padre, che cerca di farsi largo tra la folla per raggiungere Loras. Mace muore con i figli nel Grande Tempio di Baelor.',
+    },
+  },
+  lorCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Former intended bride', it: 'Ex promessa sposa' },
+    summary: {
+      en: 'The queen mother he was to marry, to be tried on the same day. Cersei does not come, and the wildfire under the Great Sept goes up.',
+      it: 'La regina madre che doveva sposare, da processare lo stesso giorno. Cersei non si presenta, e l’altofuoco sotto il Grande Tempio di Baelor esplode.',
+    },
+  },
+  lorMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, awaiting her trial. The High Septon admits that the case against her is weak.',
+      it: 'La sorella, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+  lorCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen who sent him to Dragonstone, no longer regent. She confesses some of her sins to the High Septon and awaits trial for the rest.',
+      it: 'La regina che lo ha mandato a Roccia del Drago, non più reggente. Confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
+    },
+  },
+  lorMace326: {
+    character: 'mace-tyrell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, now Hand of the King, with his army at King’s Landing.',
+      it: 'Il padre, ora Primo Cavaliere del re, con il suo esercito ad Approdo del Re.',
+    },
+  },
+  // Lancel, the show: "No One" (58) and "The Winds of Winter" (60); the
+  // books: Cersei II (337) and the epilogue (344).
+  lanCersei58: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, the queen mother, whom he comes to bring before the High Sparrow. She refuses, and her giant guard kills one of his men.',
+      it: 'La cugina, la regina madre, che Lancel viene a prendere per portarla dall’Alto Passero. Cersei rifiuta, e la guardia gigantesca di Cersei uccide uno degli uomini di Lancel.',
+    },
+  },
+  lanGregor58: {
+    character: 'gregor-clegane',
+    type: { en: 'Queen’s guard', it: 'Guardia della regina' },
+    summary: {
+      en: 'The Mountain, who stands in his way and tears the head off one of the Faith Militant.',
+      it: 'La Montagna, che gli sbarra la strada e stacca la testa a uno del Credo Militante.',
+    },
+  },
+  lanHighSparrow60: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who sends him to bring Cersei to her trial. The High Sparrow burns with the Great Sept.',
+      it: 'L’Alto Septon, che lo manda a prendere Cersei per il processo. L’Alto Passero brucia con il Grande Tempio di Baelor.',
+    },
+  },
+  lanCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, who stays away from her trial. A child lures Lancel beneath the Great Sept and stabs him; Lancel crawls towards the wildfire stored there, too late to put out the candles.',
+      it: 'La cugina, che non si presenta al processo. Un bambino attira Lancel sotto il Grande Tempio di Baelor e lo pugnala; Lancel striscia verso l’altofuoco nascosto lì, ma non arriva in tempo a spegnere le candele.',
+    },
+  },
+  lanKevan60: {
+    character: 'kevan-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, the Hand, who dies in the Great Sept with the court.',
+      it: 'Il padre, Primo Cavaliere del re, che muore nel Grande Tempio di Baelor con la corte.',
+    },
+  },
+  lanCersei337: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, who confesses to the High Septon that she bedded him and the Kettleblacks. Lancel is among the Warrior’s Sons who escort her on her walk of atonement.',
+      it: 'La cugina, che confessa all’Alto Septon di essere andata a letto con lui e con i Kettleblack. Lancel è tra i Figli del Guerriero che la scortano nella camminata dell’espiazione.',
+    },
+  },
+  lanKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, the Lord Regent, who thinks of making him a knight of the Kingsguard to draw him from his new piety. That night Varys kills Kevan.',
+      it: 'Il padre, lord reggente, che pensa di farlo entrare nella Guardia reale per distoglierlo dalla nuova devozione. Quella notte Varys uccide Kevan.',
+    },
+  },
+  // Kevan, the show: "Book of the Stranger" (54), "No One" (58) and "The
+  // Winds of Winter" (60); the books: Cersei I (326), Cersei II (337) and
+  // the epilogue (344), where he dies.
+  kevCersei54: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece. When she and Jaime walk into the small council, Kevan leads the councillors out. Later Cersei brings word of Margaery’s coming walk and wins him over with Lancel’s loss to the sparrows.',
+      it: 'La nipote. Quando lei e Jaime entrano nel concilio ristretto, Kevan fa uscire i consiglieri. Poi Cersei porta la notizia della camminata che attende Margaery e lo convince ricordandogli che i passeri gli hanno preso Lancel.',
+    },
+  },
+  kevJaime54: {
+    character: 'jaime-lannister',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew, who proposes that the Tyrell army surround the Great Sept while Kevan’s soldiers stand aside. Tommen forbade only Kevan’s own men to move.',
+      it: 'Il nipote, che propone di far circondare il Grande Tempio di Baelor dall’esercito Tyrell mentre i soldati di Kevan si fanno da parte. Tommen ha vietato di muoversi solo agli uomini di Kevan.',
+    },
+  },
+  kevOlenna54: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Margaery’s grandmother, who joins the council’s talks and agrees to bring the Tyrell army.',
+      it: 'La nonna di Margaery, che partecipa ai colloqui del concilio e accetta di far venire l’esercito Tyrell.',
+    },
+  },
+  kevLancel54: {
+    character: 'lancel-lannister',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son and heir, lost to the sparrows.',
+      it: 'Il figlio ed erede, che i passeri gli hanno portato via.',
+    },
+  },
+  kevCersei58: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, whom he sends to the gallery with the ladies of the court when she tries to stand beside the king.',
+      it: 'La nipote, che Kevan manda in galleria con le dame di corte quando lei cerca di stare accanto al re.',
+    },
+  },
+  kevTommen58: {
+    character: 'tommen-baratheon',
+    type: { en: 'Great-nephew', it: 'Pronipote' },
+    summary: {
+      en: 'The young king, whom Kevan serves as Hand. Tommen sets the trials of Cersei and Loras and forbids trial by combat.',
+      it: 'Il giovane re, che Kevan serve come Primo Cavaliere. Tommen fissa i processi di Cersei e Loras e abolisce il processo per combattimento.',
+    },
+  },
+  kevCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, who does not come to her trial. Kevan dies in the Great Sept when the wildfire beneath it goes up.',
+      it: 'La nipote, che non si presenta al processo. Kevan muore nel Grande Tempio di Baelor quando l’altofuoco esplode sotto di esso.',
+    },
+  },
+  kevLancel60: {
+    character: 'lancel-lannister',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who dies under the Great Sept trying to reach the wildfire before it goes up.',
+      it: 'Il figlio, che muore sotto il Grande Tempio di Baelor cercando di raggiungere l’altofuoco prima che esploda.',
+    },
+  },
+  kevCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, held by the Faith. As Lord Regent he visits her cell, angry over what she did to Lancel, and brings her the news.',
+      it: 'La nipote, prigioniera della Fede. Da lord reggente Kevan va a trovarla in cella, arrabbiato per quello che ha fatto a Lancel, e le porta le notizie.',
+    },
+  },
+  kevMace326: {
+    character: 'mace-tyrell',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Lord Tyrell, Hand of the King under Kevan’s regency. His army is the strongest at hand, but Mace will not use it until Margaery’s case is settled.',
+      it: 'Lord Tyrell, Primo Cavaliere del re sotto la reggenza di Kevan. Ha l’esercito più forte a disposizione, ma Mace non lo userà finché il caso di Margaery non sarà chiuso.',
+    },
+  },
+  kevJaime326: {
+    character: 'jaime-lannister',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew, missing in the riverlands after Raventree Hall, gone off with a woman.',
+      it: 'Il nipote, scomparso nelle Terre dei Fiumi dopo Raventree Hall, partito con una donna.',
+    },
+  },
+  kevTommen326: {
+    character: 'tommen-baratheon',
+    type: { en: 'Great-nephew', it: 'Pronipote' },
+    summary: {
+      en: 'The young king, for whom Kevan rules as Lord Regent.',
+      it: 'Il giovane re, per cui Kevan governa come lord reggente.',
+    },
+  },
+  kevCersei337: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece. Kevan will not defy the Faith for her, so she walks naked from the Great Sept to the Red Keep. When she collapses in the yard, Kevan orders her covered.',
+      it: 'La nipote. Kevan non sfida la Fede per lei, e Cersei va nuda dal Grande Tempio di Baelor alla Fortezza Rossa. Quando lei crolla nel cortile, Kevan ordina di coprirla.',
+    },
+  },
+  kevRobertStrong337: {
+    character: 'robert-strong',
+    type: { en: 'Kingsguard', it: 'Guardia reale' },
+    summary: {
+      en: 'A giant new knight of the Kingsguard, Qyburn’s man, who carries Cersei inside after her walk.',
+      it: 'Un gigantesco nuovo cavaliere della Guardia reale, l’uomo di Qyburn, che porta dentro Cersei dopo la camminata.',
+    },
+  },
+  kevVarys344: {
+    character: 'varys',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'The former master of whisperers, back in the Red Keep in secret. Varys shoots Kevan with a crossbow and has his little birds finish the work: Kevan was uniting the realm behind Tommen.',
+      it: 'L’ex maestro dei sussurri, tornato in segreto nella Fortezza Rossa. Varys colpisce Kevan con una balestra e lascia finire il lavoro ai suoi uccelletti: Kevan stava riunendo il regno attorno a Tommen.',
+    },
+  },
+  kevPycelle344: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, who fears Lord Tyrell and asks Kevan for guards. Called to Pycelle’s chambers that night, Kevan finds him dead.',
+      it: 'Il Gran Maestro, che teme lord Tyrell e chiede a Kevan delle guardie. Chiamato quella notte nelle stanze di Pycelle, Kevan lo trova morto.',
+    },
+  },
+  kevCersei344: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, calm after her walk. Kevan dines with her and Tommen, and means to send her back to Casterly Rock once her trial is over.',
+      it: 'La nipote, calma dopo la camminata. Kevan cena con lei e Tommen, e intende rimandarla a Castel Granito dopo il processo.',
+    },
+  },
+  kevMace344: {
+    character: 'mace-tyrell',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The Hand, whose demands Kevan has come to resent as Cersei did. Mace wants Margaery spared a trial; Kevan will not defy the Faith.',
+      it: 'Il Primo Cavaliere, di cui Kevan ha cominciato a mal sopportare le pretese, come faceva Cersei. Mace vorrebbe evitare il processo a Margaery; Kevan non sfida la Fede.',
+    },
+  },
+  kevRobertStrong344: {
+    character: 'robert-strong',
+    type: { en: 'Cersei’s champion', it: 'Campione di Cersei' },
+    summary: {
+      en: 'Cersei’s champion in her trial by combat. Kevan shares the council’s doubts about the knight, but tells them Ser Robert must win.',
+      it: 'Il campione di Cersei nel processo per combattimento. Kevan condivide i dubbi del concilio sul cavaliere, ma dice che ser Robert deve vincere.',
+    },
+  },
+  // Pycelle, the show: "Oathbreaker" (53) and "The Winds of Winter" (60),
+  // where he dies; the books: Cersei I (326) and the epilogue (344), where
+  // he dies.
+  pycQyburn53: {
+    character: 'qyburn',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'A man thrown out of the Citadel, now master of whisperers. At the small council Pycelle complains of Qyburn’s experiments.',
+      it: 'Un uomo cacciato dalla Cittadella, ora maestro dei sussurri. Al concilio ristretto Pycelle si lamenta degli esperimenti di Qyburn.',
+    },
+  },
+  pycGregor53: {
+    character: 'gregor-clegane',
+    type: { en: 'Former patient', it: 'Ex paziente' },
+    summary: {
+      en: 'The Mountain, whom Pycelle once gave up for lost. Pycelle calls what Qyburn made of him an abomination, and cowers as Gregor walks into the council behind Cersei.',
+      it: 'La Montagna, che Pycelle un tempo aveva dato per spacciato. Pycelle chiama abominio ciò che Qyburn ne ha fatto, e si fa piccolo quando Gregor entra al concilio dietro a Cersei.',
+    },
+  },
+  pycCersei53: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who walks into the small council with Jaime and the Mountain. Pycelle leaves with the others.',
+      it: 'La regina madre, che entra nel concilio ristretto con Jaime e la Montagna. Pycelle esce con gli altri.',
+    },
+  },
+  pycMace53: {
+    character: 'mace-tyrell',
+    type: { en: 'Fellow councillor', it: 'Collega del concilio' },
+    summary: {
+      en: 'Lord Tyrell, master of coin, back on the small council.',
+      it: 'Lord Tyrell, maestro del conio, di nuovo al concilio ristretto.',
+    },
+  },
+  pycQyburn60: {
+    character: 'qyburn',
+    type: { en: 'Rival and killer', it: 'Rivale e assassino' },
+    summary: {
+      en: 'His rival, who has a child lure Pycelle to him on the day of the trial. Qyburn’s little birds stab Pycelle to death.',
+      it: 'Il rivale, che il giorno del processo lo fa attirare da un bambino. Gli uccelletti di Qyburn uccidono Pycelle a coltellate.',
+    },
+  },
+  pycKevan326: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'Tywin’s brother, now Lord Regent for Tommen.',
+      it: 'Il fratello di Tywin, ora lord reggente per Tommen.',
+    },
+  },
+  pycMace326: {
+    character: 'mace-tyrell',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Lord Tyrell, now Hand of the King.',
+      it: 'Lord Tyrell, ora Primo Cavaliere del re.',
+    },
+  },
+  pycCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, no longer regent. She counts Pycelle among those who betrayed her, confesses some of her sins to the High Septon and awaits trial for the rest.',
+      it: 'La regina madre, non più reggente. Annovera Pycelle tra chi l’ha tradita, confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
+    },
+  },
+  pycMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen he visits', it: 'Regina che visita' },
+    summary: {
+      en: 'The young queen, awaiting her trial. The High Septon admits that the case against her is weak.',
+      it: 'La giovane regina, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+  pycVarys344: {
+    character: 'varys',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'The former master of whisperers, back in the Red Keep in secret. Kevan finds Pycelle dead at a table, and Varys waiting.',
+      it: 'L’ex maestro dei sussurri, tornato in segreto nella Fortezza Rossa. Kevan trova Pycelle morto seduto a un tavolo, con Varys ad aspettarlo.',
+    },
+  },
+  pycKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'The Lord Regent. Afraid of Lord Tyrell, Pycelle asks Kevan for guards and is turned down. That night a summons in Pycelle’s name brings Kevan to the Grand Maester’s chambers, where Varys kills him.',
+      it: 'Il lord reggente. Per paura di lord Tyrell, Pycelle gli chiede delle guardie e Kevan rifiuta. Quella notte una chiamata a nome di Pycelle porta Kevan nelle stanze del Gran Maestro, dove Varys lo uccide.',
+    },
+  },
+  pycMace344: {
+    character: 'mace-tyrell',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The Hand, whom Pycelle fears for his part in Cersei’s charges against Margaery.',
+      it: 'Il Primo Cavaliere, che Pycelle teme per il ruolo avuto nelle accuse di Cersei contro Margaery.',
+    },
+  },
+  pycHarys344: {
+    character: 'harys-swyft',
+    type: { en: 'Master of coin', it: 'Maestro del conio' },
+    summary: {
+      en: 'The master of coin, who rejects Pycelle’s idea of buying off the Golden Company: the treasury is nearly empty.',
+      it: 'Il maestro del conio, che respinge l’idea di Pycelle di comprare la Compagnia Dorata: il tesoro è quasi vuoto.',
+    },
+  },
+  // The Mountain, the show: "Home" (52), "No One" (58) and "The Winds of
+  // Winter" (60). Season 6 names him Ser Gregor; the books' giant knight is
+  // Robert Strong's record.
+  greCersei52: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he guards', it: 'Regina che protegge' },
+    summary: {
+      en: 'The queen mother, whom he guards in silence as a knight of the Kingsguard. He kills a drunk who boasts of jeering at her walk.',
+      it: 'La regina madre, che protegge in silenzio come cavaliere della Guardia reale. Uccide un ubriaco che si vanta di averla insultata durante la camminata.',
+    },
+  },
+  greQyburn52: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The man who saved him where Pycelle could not, and changed him. Qyburn presented him to Cersei as a new knight of the Kingsguard, sworn to silence.',
+      it: 'L’uomo che lo ha salvato quando Pycelle non poteva, e lo ha cambiato. Qyburn lo ha presentato a Cersei come nuovo cavaliere della Guardia reale, votato al silenzio.',
+    },
+  },
+  greOberyn52: {
+    character: 'oberyn-martell',
+    type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
+    summary: {
+      en: 'The Dornish prince who fought him as Tyrion’s champion and died at his hands. Oberyn’s poisoned spear nearly killed the Mountain too.',
+      it: 'Il principe dorniano che lo affrontò come campione di Tyrion e che lui uccise. Anche la Montagna stava per morire per la lancia avvelenata di Oberyn.',
+    },
+  },
+  greCersei58: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he guards', it: 'Regina che protegge' },
+    summary: {
+      en: 'The queen mother. When the Faith Militant come to take her, he tears the head off one of them. Tommen’s ban on trial by combat keeps him from fighting for her.',
+      it: 'La regina madre. Quando il Credo Militante viene a prenderla, stacca la testa a uno di loro. Il divieto di Tommen sul processo per combattimento gli impedisce di battersi per lei.',
+    },
+  },
+  greLancel58: {
+    character: 'lancel-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Cersei’s cousin, of the Faith Militant, who orders the Mountain to stand aside. He does not move.',
+      it: 'Il cugino di Cersei, del Credo Militante, che ordina alla Montagna di farsi da parte. La Montagna non si muove.',
+    },
+  },
+  greCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he guards', it: 'Regina che protegge' },
+    summary: {
+      en: 'The queen, who sets him to keep Tommen in the king’s chambers on the day of her trial, and has him stand beside the Iron Throne when she is crowned.',
+      it: 'La regina, che il giorno del processo gli fa trattenere Tommen nelle stanze del re, e lo vuole accanto al Trono di Spade quando viene incoronata.',
+    },
+  },
+  greUnella60: {
+    character: 'unella',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The septa who cried shame at Cersei’s walk. Cersei leaves Unella alone with him in the dungeons, and he takes off his helm.',
+      it: 'La septa che gridava vergogna durante la camminata di Cersei. Cersei lascia Unella sola con lui nelle segrete, e lui si toglie l’elmo.',
+    },
+  },
+  greTommen60: {
+    character: 'tommen-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The young king, whom he holds back in his chambers. When the Great Sept burns, Tommen steps from a window.',
+      it: 'Il giovane re, che trattiene nelle sue stanze. Quando il Grande Tempio di Baelor brucia, Tommen si getta da una finestra.',
+    },
+  },
+  // Jaime, the show: "The Red Woman" (51) to "Blood of My Blood" (56), where
+  // he is sent to Riverrun. His later show steps are the Riverlands
+  // group's (#1970).
+  jaiCersei51: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin, who meets the ship from Dorne and learns their daughter is dead. Cersei tells Jaime of the prophecy she heard as a girl; he dismisses it.',
+      it: 'La gemella, che va incontro alla nave da Dorne e scopre che la figlia è morta. Cersei racconta a Jaime la profezia sentita da ragazza; lui la liquida come una sciocchezza.',
+    },
+  },
+  jaiMyrcella51: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, poisoned on the voyage home. Jaime brings her body back to King’s Landing.',
+      it: 'La figlia, avvelenata durante il viaggio di ritorno. Jaime ne riporta il corpo ad Approdo del Re.',
+    },
+  },
+  jaiEllaria51: {
+    character: 'ellaria-sand',
+    type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
+    summary: {
+      en: 'Oberyn’s paramour, whose poisoned kiss killed Myrcella. Ellaria has since killed Prince Doran and seized Dorne.',
+      it: 'L’amante di Oberyn, il cui bacio avvelenato ha ucciso Myrcella. Ellaria ha poi ucciso il principe Doran e preso Dorne.',
+    },
+  },
+  jaiDoran51: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'The Prince of Dorne, who received Jaime as a guest. Ellaria kills Doran and takes Dorne.',
+      it: 'Il principe di Dorne, che ha accolto Jaime come ospite. Ellaria uccide Doran e prende Dorne.',
+    },
+  },
+  jaiTrystane51: {
+    character: 'trystane-martell',
+    type: { en: 'Myrcella’s betrothed', it: 'Promesso sposo di Myrcella' },
+    summary: {
+      en: 'Prince Doran’s son, Myrcella’s betrothed, killed by the Sand Snakes on his own ship.',
+      it: 'Il figlio del principe Doran, promesso sposo di Myrcella, ucciso dalle Serpi delle Sabbie sulla sua stessa nave.',
+    },
+  },
+  jaiHighSparrow52: {
+    character: 'high-sparrow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The High Septon, whom Jaime threatens over Myrcella’s body. The High Sparrow answers that the sparrows do not fear death, and that together they could overthrow an empire.',
+      it: 'L’Alto Septon, che Jaime minaccia davanti al corpo di Myrcella. L’Alto Passero risponde che i passeri non temono la morte e che insieme potrebbero rovesciare un impero.',
+    },
+  },
+  jaiTommen52: {
+    character: 'tommen-baratheon',
+    type: { en: 'King and son', it: 'Re e figlio' },
+    summary: {
+      en: 'The boy king, who keeps vigil with Jaime over Myrcella’s body. Jaime urges Tommen to make peace with Cersei.',
+      it: 'Il giovane re, che veglia con Jaime il corpo di Myrcella. Jaime lo spinge a riconciliarsi con Cersei.',
+    },
+  },
+  jaiKevan54: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'His uncle, the Hand, who leads the council out when Jaime and Cersei walk in. Later Kevan agrees to Jaime’s plan: Kevan’s soldiers will stand aside while the Tyrell army surrounds the Great Sept.',
+      it: 'Lo zio, Primo Cavaliere del re, che fa uscire il concilio quando entrano Jaime e Cersei. Poi Kevan accetta il piano di Jaime: i soldati di Kevan si faranno da parte mentre l’esercito Tyrell circonda il Grande Tempio di Baelor.',
+    },
+  },
+  jaiOlenna54: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Margaery’s grandmother, who agrees to send the Tyrell army against the Faith.',
+      it: 'La nonna di Margaery, che accetta di mandare l’esercito Tyrell contro la Fede.',
+    },
+  },
+  jaiCersei54: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin, who brings the council word that Margaery is to make the walk of atonement.',
+      it: 'La gemella, che porta al concilio la notizia che Margaery dovrà fare la camminata dell’espiazione.',
+    },
+  },
+  jaiTommen56: {
+    character: 'tommen-baratheon',
+    type: { en: 'King and son', it: 'Re e figlio' },
+    summary: {
+      en: 'The boy king, who sides with the Faith, strips Jaime of his place in the Kingsguard and sends him away from King’s Landing.',
+      it: 'Il giovane re, che si schiera con la Fede, rimuove Jaime dalla Guardia reale e lo manda via da Approdo del Re.',
+    },
+  },
+  jaiCersei56: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin, who sends him to retake Riverrun rather than attack the High Sparrow. In her trial by combat, she says, the Mountain will fight for her.',
+      it: 'La gemella, che lo manda a riprendere Delta delle Acque invece di attaccare l’Alto Passero. Al processo per combattimento, dice Cersei, sarà la Montagna a battersi per lei.',
+    },
+  },
+  jaiHighSparrow56: {
+    character: 'high-sparrow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The High Septon, who faces down Jaime and the Tyrell army on the steps of the Great Sept, with the king at his side.',
+      it: 'L’Alto Septon, che sui gradini del Grande Tempio di Baelor tiene testa a Jaime e all’esercito Tyrell, con il re al fianco.',
+    },
+  },
+  jaiMace56: {
+    character: 'mace-tyrell',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Lord Tyrell, who leads his army through the city with Jaime to free Margaery.',
+      it: 'Lord Tyrell, che guida il suo esercito per la città con Jaime per liberare Margaery.',
+    },
+  },
+  // Varys, the books' epilogue (344): his show side is the Meereen group's
+  // (#1968).
+  varKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Victim', it: 'Vittima' },
+    summary: {
+      en: 'The Lord Regent, who was uniting the realm behind Tommen. Varys shoots Kevan with a crossbow, says he bears Kevan no ill will, and has the little birds finish him.',
+      it: 'Il lord reggente, che stava riunendo il regno attorno a Tommen. Varys colpisce Kevan con una balestra, gli dice di non volergli alcun male e lo fa finire dagli uccelletti.',
+    },
+  },
+  varPycelle344: {
+    character: 'pycelle',
+    type: { en: 'Victim', it: 'Vittima' },
+    summary: {
+      en: 'The Grand Maester, dead at his table when Kevan arrives.',
+      it: 'Il Gran Maestro, morto al proprio tavolo quando arriva Kevan.',
+    },
+  },
+  varYoungGriff344: {
+    character: 'young-griff',
+    type: { en: 'Prince he serves', it: 'Principe che serve' },
+    summary: {
+      en: 'The young man who landed with the Golden Company. Varys tells the dying Kevan that he is Prince Aegon, raised to rule.',
+      it: 'Il giovane sbarcato con la Compagnia Dorata. Varys dice a Kevan morente che è il principe Aegon, cresciuto per regnare.',
+    },
+  },
+  varCersei344: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother. Varys expects her to blame the Tyrells for Kevan’s death.',
+      it: 'La regina madre. Varys si aspetta che dia la colpa ai Tyrell per la morte di Kevan.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -40437,6 +41531,140 @@ export const season1Relationships = {
         kingsLanding5.cerJaime269,
       ],
     },
+    // Stage 6 (#1963), the show: "The Red Woman" (51) to "The Winds of
+    // Winter" (60); the books: Cersei I (326), Cersei II (337) and the
+    // epilogue (344). See the `kingsLanding6` block.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.cerMyrcella51,
+        kingsLanding6.cerJaime51,
+        kingsLanding6.cerHighSparrow51,
+        kingsLanding5.cerQyburn50,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.cerTommen52,
+        kingsLanding6.cerGregor52,
+        kingsLanding6.cerJaime51,
+        kingsLanding6.cerMyrcella51,
+        kingsLanding5.cerQyburn50,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.cerQyburn53,
+        kingsLanding6.cerKevan53,
+        kingsLanding6.cerOlenna53,
+        kingsLanding6.cerGregor52,
+        kingsLanding6.cerTommen52,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.cerTommen54,
+        kingsLanding6.cerKevan54,
+        kingsLanding6.cerOlenna54,
+        kingsLanding6.cerJaime54,
+        kingsLanding6.cerQyburn53,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding6.cerJaime56,
+        kingsLanding6.cerTommen56,
+        kingsLanding6.cerMargaery56,
+        kingsLanding6.cerGregor56,
+        kingsLanding6.cerKevan54,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.cerOlenna57,
+        kingsLanding6.cerJaime56,
+        kingsLanding6.cerTommen56,
+        kingsLanding6.cerMargaery56,
+        kingsLanding6.cerGregor56,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.cerLancel58,
+        kingsLanding6.cerTommen58,
+        kingsLanding6.cerKevan58,
+        kingsLanding6.cerQyburn58,
+        kingsLanding6.cerGregor58,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.cerTommen60,
+        kingsLanding6.cerQyburn60,
+        kingsLanding6.cerUnella60,
+        kingsLanding6.cerJaime60,
+        kingsLanding6.cerHighSparrow60,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.cerHighSparrow326,
+        kingsLanding6.cerKevan326,
+        kingsLanding6.cerUnella326,
+        kingsLanding6.cerJaime326,
+        kingsLanding6.cerMyrcella326,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'chapter',
+      value: [
+        kingsLanding6.cerRobertStrong337,
+        kingsLanding6.cerQyburn337,
+        kingsLanding6.cerKevan337,
+        kingsLanding6.cerLancel337,
+        kingsLanding6.cerHighSparrow326,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.cerKevan344,
+        kingsLanding6.cerTommen344,
+        kingsLanding6.cerRobertStrong344,
+        kingsLanding6.cerTaena344,
+        kingsLanding6.cerJaime326,
+      ],
+    },
   ],
   'jaime-lannister': [
     {
@@ -40977,6 +42205,56 @@ export const season1Relationships = {
         riverlands5.jaiJeyne270,
         riverlands5.jaiCersei270,
         riverlands5.jaiTom270,
+      ],
+    },
+    // Stage 6 (#1963), the show: "The Red Woman" (51) to "Blood of My
+    // Blood" (56). The Riverlands group (#1970) takes up his later steps.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.jaiCersei51,
+        kingsLanding6.jaiMyrcella51,
+        kingsLanding6.jaiEllaria51,
+        kingsLanding6.jaiDoran51,
+        kingsLanding6.jaiTrystane51,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.jaiHighSparrow52,
+        kingsLanding6.jaiTommen52,
+        kingsLanding6.jaiCersei51,
+        kingsLanding6.jaiMyrcella51,
+        kingsLanding6.jaiEllaria51,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.jaiKevan54,
+        kingsLanding6.jaiOlenna54,
+        kingsLanding6.jaiCersei54,
+        kingsLanding6.jaiHighSparrow52,
+        kingsLanding6.jaiTommen52,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding6.jaiTommen56,
+        kingsLanding6.jaiCersei56,
+        kingsLanding6.jaiHighSparrow56,
+        kingsLanding6.jaiMace56,
+        kingsLanding6.jaiOlenna54,
       ],
     },
   ],
@@ -41713,6 +42991,92 @@ export const season1Relationships = {
         kingsLanding5.tomMargaery269,
         kingsLanding5.tomCersei269,
         kingsLanding5.tomKevan269,
+        kingsLanding4.tomJoffreyDead,
+        crown.tomMyrcella,
+      ],
+    },
+    // Stage 6 (#1963), the show: "Home" (52) to "The Winds of Winter"
+    // (60); the books: Cersei I (326) and the epilogue (344).
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.tomCersei52,
+        kingsLanding6.tomJaime52,
+        kingsLanding6.tomMyrcella52,
+        kingsLanding5.tomMargaery47,
+        kingsLanding5.tomKevan48,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.tomHighSparrow53,
+        kingsLanding6.tomCersei52,
+        kingsLanding6.tomJaime52,
+        kingsLanding6.tomMyrcella52,
+        kingsLanding5.tomMargaery47,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding6.tomMargaery56,
+        kingsLanding6.tomHighSparrow56,
+        kingsLanding6.tomJaime56,
+        kingsLanding6.tomCersei52,
+        kingsLanding6.tomMyrcella52,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.tomCersei58,
+        kingsLanding6.tomLoras58,
+        kingsLanding6.tomMargaery56,
+        kingsLanding6.tomHighSparrow56,
+        kingsLanding6.tomJaime56,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.tomMargaery60,
+        kingsLanding6.tomCersei60,
+        kingsLanding6.tomGregor60,
+        kingsLanding6.tomHighSparrow60,
+        kingsLanding6.tomKevan60,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.tomCersei326,
+        kingsLanding6.tomKevan326,
+        kingsLanding6.tomMargaery326,
+        kingsLanding4.tomJoffreyDead,
+        crown.tomMyrcella,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.tomCersei344,
+        kingsLanding6.tomKevan344,
+        kingsLanding6.tomMargaery326,
         kingsLanding4.tomJoffreyDead,
         crown.tomMyrcella,
       ],
@@ -43302,6 +44666,19 @@ export const season1Relationships = {
         kingsLanding4.varTywinKilled,
       ],
     },
+    // Stage 6 (#1963), the books' epilogue (344); 60 only orders it.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.varKevan344,
+        kingsLanding6.varPycelle344,
+        kingsLanding6.varYoungGriff344,
+        kingsLanding6.varCersei344,
+        kingsLanding4.varTyrionShip,
+      ],
+    },
   ],
   'pycelle': [
     {
@@ -43527,6 +44904,57 @@ export const season1Relationships = {
         kingsLanding5.pycCersei269,
         kingsLanding5.pycQyburn243,
         kingsLanding4.pycTywinKilled,
+      ],
+    },
+    // Stage 6 (#1963), the show: "Oathbreaker" (53) and "The Winds of
+    // Winter" (60); the books: Cersei I (326) and the epilogue (344). He
+    // keeps the cards he died with.
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.pycQyburn53,
+        kingsLanding6.pycGregor53,
+        kingsLanding6.pycCersei53,
+        kingsLanding5.pycKevan48,
+        kingsLanding6.pycMace53,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.pycQyburn60,
+        kingsLanding6.pycGregor53,
+        kingsLanding6.pycCersei53,
+        kingsLanding5.pycKevan48,
+        kingsLanding6.pycMace53,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.pycKevan326,
+        kingsLanding6.pycMace326,
+        kingsLanding6.pycCersei326,
+        kingsLanding6.pycMargaery326,
+        kingsLanding5.pycQyburn243,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.pycVarys344,
+        kingsLanding6.pycKevan344,
+        kingsLanding6.pycMace344,
+        kingsLanding6.pycHarys344,
+        kingsLanding6.pycCersei326,
       ],
     },
   ],
@@ -44307,6 +45735,44 @@ export const season1Relationships = {
         dorne4.greTyrionChampion,
       ],
     },
+    // Stage 6 (#1963), the show alone: "Home" (52), "No One" (58) and
+    // "The Winds of Winter" (60).
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.greCersei52,
+        kingsLanding6.greQyburn52,
+        kingsLanding6.greOberyn52,
+        dorne4.grePycelle40,
+        dorne4.greTyrionChampion,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.greCersei58,
+        kingsLanding6.greLancel58,
+        kingsLanding6.greQyburn52,
+        kingsLanding6.greOberyn52,
+        dorne4.grePycelle40,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.greCersei60,
+        kingsLanding6.greUnella60,
+        kingsLanding6.greTommen60,
+        kingsLanding6.greQyburn52,
+        kingsLanding6.greLancel58,
+      ],
+    },
   ],
   // The rose is Sansa II (chapter 30); the fight with Gregor is the next
   // day, Eddard VII (chapter 31). The show has both, and Renly, in "The Wolf
@@ -44587,6 +46053,44 @@ export const season1Relationships = {
         kingsLanding5.lorMargaery46,
         kingsLanding5.lorLancel44,
         kingsLanding5.lorOlenna46,
+      ],
+    },
+    // Stage 6 (#1963), the show: "Book of the Stranger" (54) and "The
+    // Winds of Winter" (60); the books: Cersei I (326).
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.lorMargaery54,
+        kingsLanding5.lorHighSparrow46,
+        kingsLanding5.lorCersei50,
+        kingsLanding5.lorLancel44,
+        kingsLanding5.lorOlenna46,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.lorHighSparrow60,
+        kingsLanding6.lorMargaery60,
+        kingsLanding6.lorMace60,
+        kingsLanding6.lorCersei60,
+        kingsLanding5.lorOlenna46,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.lorMargaery326,
+        kingsLanding6.lorCersei326,
+        kingsLanding6.lorMace326,
+        kingsLanding4.lorBrienneDoubt,
+        stormlands2.lorRenlyDeadBook,
       ],
     },
   ],
@@ -44889,6 +46393,53 @@ export const season1Relationships = {
         kingsLanding5.lanCersei269,
         kingsLanding5.lanJaime256,
         kingsLanding5.lanKevan256,
+        followUp4.lanTyrionFormer,
+      ],
+    },
+    // Stage 6 (#1963), the show: "No One" (58) and "The Winds of Winter"
+    // (60); the books: Cersei II (337) and the epilogue (344).
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.lanCersei58,
+        kingsLanding6.lanGregor58,
+        kingsLanding5.lanHighSparrow47,
+        kingsLanding5.lanLoras44,
+        kingsLanding5.lanPetyr46,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.lanHighSparrow60,
+        kingsLanding6.lanCersei60,
+        kingsLanding6.lanKevan60,
+        kingsLanding6.lanGregor58,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'chapter',
+      value: [
+        kingsLanding6.lanCersei337,
+        kingsLanding5.lanJaime256,
+        kingsLanding5.lanKevan256,
+        followUp4.lanTyrionFormer,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.lanKevan344,
+        kingsLanding6.lanCersei337,
+        kingsLanding5.lanJaime256,
         followUp4.lanTyrionFormer,
       ],
     },
@@ -45419,6 +46970,81 @@ export const season1Relationships = {
         kingsLanding5.kevLancel233,
         kingsLanding4.kevTywinKilled,
         kingsLanding4.kevTyrionFled,
+      ],
+    },
+    // Stage 6 (#1963), the show: "Book of the Stranger" (54), "No One"
+    // (58) and "The Winds of Winter" (60); the books: Cersei I (326),
+    // Cersei II (337) and the epilogue (344). He keeps the cards he died with.
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.kevCersei54,
+        kingsLanding6.kevJaime54,
+        kingsLanding6.kevOlenna54,
+        kingsLanding6.kevLancel54,
+        kingsLanding5.kevTommen48,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.kevCersei58,
+        kingsLanding6.kevTommen58,
+        kingsLanding6.kevJaime54,
+        kingsLanding6.kevOlenna54,
+        kingsLanding6.kevLancel54,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.kevCersei60,
+        kingsLanding6.kevLancel60,
+        kingsLanding6.kevTommen58,
+        kingsLanding6.kevJaime54,
+        kingsLanding6.kevOlenna54,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.kevCersei326,
+        kingsLanding6.kevMace326,
+        kingsLanding6.kevJaime326,
+        kingsLanding6.kevTommen326,
+        kingsLanding5.kevLancel233,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'chapter',
+      value: [
+        kingsLanding6.kevCersei337,
+        kingsLanding6.kevRobertStrong337,
+        kingsLanding6.kevMace326,
+        kingsLanding6.kevJaime326,
+        kingsLanding6.kevTommen326,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.kevVarys344,
+        kingsLanding6.kevPycelle344,
+        kingsLanding6.kevCersei344,
+        kingsLanding6.kevMace344,
+        kingsLanding6.kevRobertStrong344,
       ],
     },
   ],

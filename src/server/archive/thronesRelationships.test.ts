@@ -858,7 +858,38 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
  * gives a stage-6 snapshot. Each child fills its own row's `owners`.
  */
 const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
-  { group: 'King’s Landing', issue: '#1963', owners: [] },
+  {
+    group: 'King’s Landing',
+    issue: '#1963',
+    // Jaime's show side from "The Broken Man" (57) is the Riverlands
+    // group's (#1970), Varys's show side the Meereen group's (#1968) and
+    // Olenna's Dorne alliance at 60 the Dorne and the Reach group's (#1971).
+    owners: [
+      'blue-bard',
+      'cersei-lannister',
+      'falyse-stokeworth',
+      'gregor-clegane',
+      'harys-swyft',
+      'high-sparrow',
+      'jaime-lannister',
+      'kevan-lannister',
+      'lancel-lannister',
+      'loras-tyrell',
+      'mace-tyrell',
+      'margaery-tyrell',
+      'olenna-tyrell',
+      'orton-merryweather',
+      'osmund-kettleblack',
+      'osney-kettleblack',
+      'pycelle',
+      'qyburn',
+      'robert-strong',
+      'taena-merryweather',
+      'tommen-baratheon',
+      'unella',
+      'varys',
+    ],
+  },
   { group: 'The Wall', issue: '#1964', owners: [] },
   { group: 'Winterfell and the North', issue: '#1965', owners: [] },
   { group: 'Beyond the Wall', issue: '#1966', owners: [] },
@@ -16007,7 +16038,8 @@ describe.each(LOCALES)(
         327,
         329,
         338,
-        archive.series.chapterCeiling,
+        // Varys's book page moves at the epilogue (#1963).
+        owner === 'varys' ? 343 : archive.series.chapterCeiling,
       ]) {
         expect(projected(owner, ch(at), locale)).toStrictEqual(stage4)
       }

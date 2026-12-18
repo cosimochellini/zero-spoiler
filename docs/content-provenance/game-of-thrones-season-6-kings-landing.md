@@ -133,3 +133,29 @@ and "the septa who locked her in" / "la septa che l’ha chiusa dentro".
   Blood"; Dorne and the Reach, #1961, which files Randyll Tarly); Aerys II in
   Bran's visions (Beyond the Wall, #1951); Myrcella's funeral and the Dornish
   steps (#1961).
+
+## Relationships (#1963)
+
+23 owners get stage-6 snapshots: 53 show entries and 34 book entries, 247 new
+cards. Unella's and Robert Strong's are in `season-6.relationships.ts`; a
+returning owner's stay in the module that filed it, in a `kingsLanding6` block.
+The KL row of `STAGE_6_GROUPS` lists them;
+`thronesSeason6KingsLandingRelationships.test.ts` checks 88 steps, in both
+locales, at its pin and one before.
+
+Ordering: a show entry carries the Dance chapter its episode adapts (326 for 56,
+344 otherwise); a book entry carries the episode that adapts its chapter (48,
+50, 60), floored at the owner's episode gate (Unella's book entries sit at 51).
+
+Left to other groups: Jaime's show side from 57 (#1970), Varys's show side
+(#1968), Olenna's Dorne alliance at 60 (#1971), Petyr's show card on Lancel
+(#1965).
+
+Owner checks:
+
+- **Margaery's books custody**: the filing's "custody of Lord Tarly" at 326 is
+  not in A Wiki of Ice and Fire's Cersei I synopsis, which says only that the
+  High Septon admits the case against the Tyrell girls is weak. No card says she
+  left the sept; they say she awaits her trial.
+- **Varys's book page** now moves at the epilogue (344); the stage-5 road test
+  that kept it unchanged to the ceiling stops at 343.

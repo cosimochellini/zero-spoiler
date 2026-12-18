@@ -4841,6 +4841,222 @@ const meereen5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, King's Landing (#1963): the stage-6 snapshots of Olenna and
+ * Qyburn, ordered as `season-6.relationships.ts` explains. Facts from the
+ * Game of Thrones Wiki's season-6 episode pages and A Wiki of Ice and Fire's
+ * Dance chapters 54 and 65.
+ */
+const kingsLanding6 = {
+  // Olenna, the show: "Book of the Stranger" (54), "Blood of My Blood" (56),
+  // "The Broken Man" (57) and "The Winds of Winter" (60); the books: Cersei
+  // I (326), told from King's Landing. Her alliance with Dorne at 60 is the
+  // Dorne and the Reach group's (#1971).
+  oleCersei54: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother. At the council Olenna reminds her that the queen is the king’s wife. Then Cersei brings word that Margaery is to make the walk of atonement, and Olenna agrees to bring the Tyrell army.',
+      it: 'La regina madre. Al concilio Olenna le ricorda che la regina è la moglie del re. Poi Cersei porta la notizia che Margaery dovrà fare la camminata dell’espiazione, e Olenna accetta di far venire l’esercito Tyrell.',
+    },
+  },
+  oleKevan54: {
+    character: 'kevan-lannister',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The Hand, who leaves the council with her when Cersei and Jaime walk in, then agrees to let the Tyrell army reach the Great Sept.',
+      it: 'Il Primo Cavaliere, che esce dal concilio con lei quando entrano Cersei e Jaime, poi accetta di lasciar arrivare l’esercito Tyrell al Grande Tempio di Baelor.',
+    },
+  },
+  oleJaime54: {
+    character: 'jaime-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The Lord Commander, whose plan sends the Tyrell army against the Faith.',
+      it: 'Il Lord Comandante, il cui piano manda l’esercito Tyrell contro la Fede.',
+    },
+  },
+  oleMargaery56: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, spared her walk of atonement. Margaery comes out of the Great Sept beside Tommen and the High Sparrow.',
+      it: 'La nipote, a cui viene risparmiata la camminata dell’espiazione. Margaery esce dal Grande Tempio di Baelor accanto a Tommen e all’Alto Passero.',
+    },
+  },
+  oleHighSparrow56: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who beats the Tyrell army without a fight when the king takes the Faith’s side.',
+      it: 'L’Alto Septon, che batte l’esercito Tyrell senza combattere quando il re si schiera con la Fede.',
+    },
+  },
+  oleMargaery57: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, now devoted to the Faith. Before Septa Unella, Margaery sends Olenna home to Highgarden, but slips her a drawing of a rose.',
+      it: 'La nipote, ora devota alla Fede. Davanti alla septa Unella, Margaery manda Olenna a casa ad Alto Giardino, ma le passa di nascosto il disegno di una rosa.',
+    },
+  },
+  oleCersei57: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who asks her to stay. Olenna blames Cersei for arming the Faith, refuses, and leaves the city.',
+      it: 'La regina madre, che le chiede di restare. Olenna accusa Cersei di aver armato la Fede, rifiuta e lascia la città.',
+    },
+  },
+  oleLoras57: {
+    character: 'loras-tyrell',
+    type: { en: 'Grandson', it: 'Nipote' },
+    summary: {
+      en: 'Her grandson, still held by the Faith.',
+      it: 'Il nipote, ancora prigioniero della Fede.',
+    },
+  },
+  oleMargaery60: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, killed when the Great Sept burns.',
+      it: 'La nipote, morta quando il Grande Tempio di Baelor brucia.',
+    },
+  },
+  oleLoras60: {
+    character: 'loras-tyrell',
+    type: { en: 'Grandson', it: 'Nipote' },
+    summary: {
+      en: 'Her grandson, killed with Margaery in the Great Sept.',
+      it: 'Il nipote, morto con Margaery nel Grande Tempio di Baelor.',
+    },
+  },
+  oleMace60: {
+    character: 'mace-tyrell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, killed with his children in the Great Sept.',
+      it: 'Il figlio, morto con i figli nel Grande Tempio di Baelor.',
+    },
+  },
+  oleCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who has the Great Sept burned with Olenna’s family inside, and takes the Iron Throne.',
+      it: 'La regina madre, che fa bruciare il Grande Tempio di Baelor con dentro la famiglia di Olenna, e sale sul Trono di Spade.',
+    },
+  },
+  oleMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, Tommen’s queen, awaiting her trial. The High Septon admits that the case against her is weak.',
+      it: 'La nipote, regina di Tommen, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+  oleCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, no longer regent. She confesses some of her sins to the High Septon and awaits trial for the rest.',
+      it: 'La regina madre, non più reggente. Confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
+    },
+  },
+  oleMace326: {
+    character: 'mace-tyrell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, now Hand of the King.',
+      it: 'Il figlio, ora Primo Cavaliere del re.',
+    },
+  },
+  // Qyburn, the show: "Oathbreaker" (53), "No One" (58) and "The Winds of
+  // Winter" (60); the books: Cersei II (337), which tells Cersei I's (326)
+  // request for a white cloak too.
+  qybCersei53: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen mother, who sets him and Varys’s old little birds to spy on her enemies.',
+      it: 'La regina madre, che mette lui e i vecchi uccelletti di Varys a spiare i nemici.',
+    },
+  },
+  qybGregor53: {
+    character: 'gregor-clegane',
+    type: { en: 'Subject', it: 'Soggetto' },
+    summary: {
+      en: 'The Mountain, remade by Qyburn’s work into Cersei’s silent guard in the Kingsguard.',
+      it: 'La Montagna, trasformata dal lavoro di Qyburn nella guardia silenziosa di Cersei nella Guardia reale.',
+    },
+  },
+  qybCersei58: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen mother. When Tommen forbids trial by combat, Qyburn tells her that his little birds have found an old rumour to be more than a rumour.',
+      it: 'La regina madre. Quando Tommen abolisce il processo per combattimento, Qyburn le dice che i suoi uccelletti hanno scoperto che una vecchia voce è più di una voce.',
+    },
+  },
+  qybCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves. After the Great Sept burns, Qyburn becomes her Hand and crowns her Queen of the Seven Kingdoms.',
+      it: 'La regina che serve. Dopo che il Grande Tempio di Baelor brucia, Qyburn diventa Primo Cavaliere di Cersei e la incorona regina dei Sette Regni.',
+    },
+  },
+  qybPycelle60: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Grand Maester. On the day of the trial Qyburn has a child bring Pycelle to him, apologises, and lets the little birds stab Pycelle to death.',
+      it: 'Il Gran Maestro. Il giorno del processo Qyburn lo fa attirare da un bambino, gli chiede scusa e lascia che gli uccelletti lo uccidano a coltellate.',
+    },
+  },
+  qybTommen60: {
+    character: 'tommen-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The young king, who steps from a window after the Great Sept burns. Qyburn stands with Cersei over his body.',
+      it: 'Il giovane re, che si getta da una finestra dopo che il Grande Tempio di Baelor brucia. Qyburn è accanto a Cersei davanti al corpo di Tommen.',
+    },
+  },
+  qybLancel60: {
+    character: 'lancel-lannister',
+    type: { en: 'Target', it: 'Bersaglio' },
+    summary: {
+      en: 'A brother of the Faith Militant, whom one of Qyburn’s little birds lures beneath the Great Sept and stabs.',
+      it: 'Un confratello del Credo Militante, che uno degli uccelletti di Qyburn attira sotto il Grande Tempio di Baelor e pugnala.',
+    },
+  },
+  qybCersei337: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves. He was her last visitor in her cell. After her walk he meets her in the Red Keep’s yard and presents her champion.',
+      it: 'La regina che serve. È stato l’ultimo a farle visita in cella. Dopo la camminata la accoglie nel cortile della Fortezza Rossa e le presenta il campione della regina.',
+    },
+  },
+  qybRobertStrong337: {
+    character: 'robert-strong',
+    type: { en: 'Champion', it: 'Campione' },
+    summary: {
+      en: 'The champion Qyburn has ready for the queen: a giant knight of the Kingsguard who, Qyburn says, has taken a vow of silence.',
+      it: 'Il campione che Qyburn ha pronto per la regina: un cavaliere gigantesco della Guardia reale che, dice Qyburn, ha fatto voto di silenzio.',
+    },
+  },
+  qybKevan337: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'Cersei’s uncle, the Lord Regent, whom Cersei asks to bring Qyburn a white cloak for Qyburn’s champion.',
+      it: 'Lo zio di Cersei, lord reggente, a cui Cersei chiede di portare a Qyburn un mantello bianco per il campione di Qyburn.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -5903,6 +6119,68 @@ export const season3Relationships = {
         kingsLanding5.oleLoras46,
         kingsLanding5.oleMargaery46,
         kingsLanding5.oleTommen43,
+      ],
+    },
+    // Stage 6 (#1963), the show: "Book of the Stranger" (54) to "The
+    // Winds of Winter" (60); the Dorne and the Reach group (#1971) adds her
+    // alliance at 60. The books: Cersei I (326).
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.oleCersei54,
+        kingsLanding6.oleKevan54,
+        kingsLanding6.oleJaime54,
+        kingsLanding5.oleMargaery46,
+        kingsLanding5.oleLoras46,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding6.oleMargaery56,
+        kingsLanding6.oleHighSparrow56,
+        kingsLanding6.oleCersei54,
+        kingsLanding6.oleKevan54,
+        kingsLanding5.oleLoras46,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.oleMargaery57,
+        kingsLanding6.oleCersei57,
+        kingsLanding6.oleHighSparrow56,
+        kingsLanding6.oleLoras57,
+        kingsLanding6.oleKevan54,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.oleMargaery60,
+        kingsLanding6.oleLoras60,
+        kingsLanding6.oleMace60,
+        kingsLanding6.oleCersei60,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.oleMargaery326,
+        kingsLanding6.oleCersei326,
+        kingsLanding6.oleMace326,
+        kingsLanding4.oleJoffreyDead,
+        kingsLanding.oleLorasBooks,
       ],
     },
   ],
@@ -7002,6 +7280,52 @@ export const season3Relationships = {
         kingsLanding5.qybBlueBard269,
         kingsLanding5.qybPycelle269,
         kingsLanding5.qybFalyse258,
+        kingsLanding5.qybGregor243,
+      ],
+    },
+    // Stage 6 (#1963), the show: "Oathbreaker" (53), "No One" (58) and
+    // "The Winds of Winter" (60); the books: Cersei II (337).
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.qybCersei53,
+        kingsLanding6.qybGregor53,
+        kingsLanding5.qybPycelle42,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.qybCersei58,
+        kingsLanding6.qybGregor53,
+        kingsLanding5.qybPycelle42,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.qybCersei60,
+        kingsLanding6.qybPycelle60,
+        kingsLanding6.qybTommen60,
+        kingsLanding6.qybLancel60,
+        kingsLanding6.qybGregor53,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'chapter',
+      value: [
+        kingsLanding6.qybCersei337,
+        kingsLanding6.qybRobertStrong337,
+        kingsLanding6.qybKevan337,
+        kingsLanding5.qybPycelle243,
         kingsLanding5.qybGregor243,
       ],
     },
