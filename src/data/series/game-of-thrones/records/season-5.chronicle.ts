@@ -183,6 +183,71 @@ export const season5Chronicles = {
         en: 'The High Sparrow, now High Septon, lets [[cersei-lannister|Cersei]] visit [[margaery-tyrell|Margaery]] in her cell. Then, deep beneath the sept, he tells Cersei that seven judges will try Margaery and her cousins, as the Faith did before a Targaryen king took that power away. He refuses to hand over [[osney-kettleblack|Osney Kettleblack]], chained and whipped: the more the scourge was used, the High Sparrow says, the more Osney’s story changed. Asked now whether he has known the queen, Osney points at Cersei, and confesses that she ordered him to kill the old High Septon. When Cersei runs, septas catch her.',
       },
     ),
+    // The sixth stage, King’s Landing (#1972).
+    onScreen(
+      [51, 344],
+      { it: 'Sulla buona strada', en: 'On the right path' },
+      {
+        it: 'L’Alto Passero visita [[margaery-tyrell|Margaery]] in cella proprio mentre la septa [[unella|Unella]] fa per colpirla. Ferma Unella, la manda dagli altri ospiti della Fede e ammette che a volte la septa spinge troppo in là la sua devozione. Margaery chiede del fratello, [[loras-tyrell|Loras]], ma l’Alto Passero le risponde che prima deve confessare. Quando lei concede che nessuno è senza peccato, lui le dice che è sulla buona strada, ma che ne ha ancora molta da fare.',
+        en: 'The High Sparrow visits [[margaery-tyrell|Margaery]] in her cell just as Septa [[unella|Unella]] moves to strike her. He stops Unella, sends her to the Faith’s other guests and admits that the septa sometimes takes her devotion too far. Margaery asks about her brother, [[loras-tyrell|Loras]], but the High Sparrow says she must confess first. When she grants that no one is without sin, he tells her she is on the right path, but still has a long way to go.',
+      },
+    ),
+    onScreen(
+      [52, 344],
+      { it: 'Molti e senza nome', en: 'Many and nameless' },
+      {
+        it: 'L’Alto Passero entra nel Grande Tempio durante il funerale di [[myrcella-baratheon|Myrcella]]. Ser [[jaime-lannister|Jaime]] lo minaccia, chiedendogli perché [[cersei-lannister|Cersei]] debba essere punita per i suoi peccati quando Jaime ha ucciso il re che aveva giurato di proteggere. L’Alto Passero non mostra paura di morire. Se Jaime lo ucciderà, dice, molti passeri moriranno combattendo, e non avrà importanza: da soli non hanno né nome né potere, ma insieme possono rovesciare un impero.',
+        en: 'The High Sparrow enters the Great Sept during [[myrcella-baratheon|Myrcella]]’s funeral. Ser [[jaime-lannister|Jaime]] threatens him, asking why [[cersei-lannister|Cersei]] should be punished for her sins when Jaime killed the king he swore to protect. The High Sparrow shows no fear of death. If Jaime kills him, he says, many sparrows will die fighting, and it will not matter: they have no names and no power alone, but together they can overthrow an empire.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'L’amore della Madre', en: 'The love of the Mother' },
+      {
+        it: 'Re [[tommen-baratheon|Tommen]] arriva con la Guardia reale a pretendere che la madre, [[cersei-lannister|Cersei]], possa visitare la tomba di [[myrcella-baratheon|Myrcella]] nel Grande Tempio. L’Alto Passero rifiuta: Cersei non è stata assolta dalle altre accuse. Ammira l’amore di Cersei per il figlio, dice, che è l’amore della Madre, ed esegue soltanto la volontà dei Sette. Esorta Tommen a cercarne la saggezza, e gli dice che i Sette hanno agito attraverso il nonno e la madre di Tommen, che lo sapessero o no.',
+        en: 'King [[tommen-baratheon|Tommen]] comes with his Kingsguard to demand that his mother, [[cersei-lannister|Cersei]], may visit [[myrcella-baratheon|Myrcella]]’s resting place in the Great Sept. The High Sparrow refuses: Cersei has not been cleared of the other charges. He admires Cersei’s love for her son, he says, which is the love of the Mother, and he only carries out the will of the Seven. He urges Tommen to seek their wisdom, and tells him that the Seven have worked through Tommen’s grandfather and mother, whether or not they knew it.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Il calzolaio', en: 'The cobbler' },
+      {
+        it: 'L’Alto Passero chiede a [[margaery-tyrell|Margaery]] che cosa farebbe se la lasciasse andare. Rispetta il suo amore per la famiglia, ma le dice che l’attaccamento porta al peccato. Le racconta la propria giovinezza da calzolaio, tra vino e donne, finché una mattina, tra gli ospiti ubriachi, vide quanto era vuota la sua vita e la dedicò ai poveri. Margaery riconosce il Libro dello Sconosciuto, che la septa [[unella|Unella]] le legge spesso, e lui ride: Unella legge alle persone senza mai parlare con loro. Le permette di visitare [[loras-tyrell|Loras]].',
+        en: 'The High Sparrow asks [[margaery-tyrell|Margaery]] what she would do if he let her go. He respects her love for her family, but tells her that attachment leads to sin. He tells her of his own youth as a cobbler, drinking and whoring, until one morning, among his drunken guests, he saw how empty his life was and gave it to the poor. Margaery recognises The Book of the Stranger, which Septa [[unella|Unella]] reads at her, and he laughs that Unella reads at people, not to them. He lets Margaery visit [[loras-tyrell|Loras]].',
+      },
+    ),
+    onScreen(
+      [56, 326],
+      { it: 'Due pilastri', en: 'Two pillars' },
+      {
+        it: 'L’Alto Passero permette a re [[tommen-baratheon|Tommen]] di vedere [[margaery-tyrell|Margaery]] in cella. Il giorno della camminata dell’espiazione di Margaery, l’esercito dei Tyrell circonda il Grande Tempio, e ser [[jaime-lannister|Jaime]] pretende che l’Alto Passero liberi Margaery e [[loras-tyrell|Loras]]. L’Alto Passero risponde che ogni passero desidera morire al servizio degli dèi, poi dichiara che non ci sarà nessuna camminata: Margaery ha espiato portando un’altra anima alla Fede. Tommen esce dal tempio e si mette al suo fianco, la folla esulta, e la Corona e la Fede vengono proclamate unite.',
+        en: 'The High Sparrow lets King [[tommen-baratheon|Tommen]] see [[margaery-tyrell|Margaery]] in her cell. On the day of her walk of atonement, the Tyrell army surrounds the Great Sept, and Ser [[jaime-lannister|Jaime]] demands that the High Sparrow free Margaery and [[loras-tyrell|Loras]]. The High Sparrow answers that every sparrow longs to die serving the gods, then declares that there will be no walk: Margaery has atoned by bringing another into the Faith. Tommen steps out of the sept to stand beside him, the crowd cheers, and the crown and the Faith are proclaimed united.',
+      },
+    ),
+    onScreen(
+      [57, 344],
+      { it: 'Un erede per il re', en: 'An heir for the king' },
+      {
+        it: 'L’Alto Passero trova [[margaery-tyrell|Margaery]] che legge La Stella a Sette Punte nel tempio, un passo sulla misericordia della Madre. Lei gli dice che un tempo provava pietà per i poveri anziché amarli. Lui le chiede perché non abbia diviso il letto con re [[tommen-baratheon|Tommen]], e quando Margaery dice che il desiderio non la muove più, risponde che il desiderio non serve: lei ha il dovere di dare un erede al re. Aggiunge che la nonna di Margaery, [[olenna-tyrell|Olenna]], una donna notevole, è anche una peccatrice impenitente.',
+        en: 'The High Sparrow finds [[margaery-tyrell|Margaery]] reading The Seven-Pointed Star in the sept, a passage on the Mother’s mercy. She tells him that she once pitied the poor rather than loved them. He asks why she has not shared King [[tommen-baratheon|Tommen]]’s bed, and when she says desire no longer moves her, he answers that desire is not needed: she has a duty to give the king an heir. He adds that her grandmother, [[olenna-tyrell|Olenna]], a remarkable woman, is also an unrepentant sinner.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'L’ultimo processo', en: 'The last trial' },
+      {
+        it: 'Nel Grande Tempio l’Alto Passero ascolta [[loras-tyrell|Loras]], che confessa, rinuncia al proprio nome e ad Alto Giardino, e chiede di servire la Fede. I passeri gli incidono sulla fronte la stella a sette punte. L’Alto Passero dice a [[margaery-tyrell|Margaery]] di aver promesso di liberare Loras solo dopo il processo di [[cersei-lannister|Cersei]]. Manda fratello [[lancel-lannister|Lancel]] a prendere Cersei, che non ha lasciato la Fortezza Rossa. Margaery avverte che è una trappola, ma l’Alto Passero non la ascolta. L’altofuoco sfonda il pavimento e lo brucia dov’è.',
+        en: 'In the Great Sept the High Sparrow hears [[loras-tyrell|Loras]], who confesses, renounces his name and Highgarden, and asks to serve the Faith. The sparrows carve the seven-pointed star into his forehead. The High Sparrow tells [[margaery-tyrell|Margaery]] that he promised only to release Loras after [[cersei-lannister|Cersei]]’s trial. He sends Brother [[lancel-lannister|Lancel]] to fetch Cersei, who has not left the Red Keep. Margaery warns that it is a trap, but the High Sparrow will not listen. Wildfire bursts through the floor and burns him where he stands.',
+      },
+    ),
+    inBooks(
+      [56, 326],
+      { it: 'La regina confessa', en: 'The queen confesses' },
+      {
+        it: '[[cersei-lannister|Cersei]], prigioniera della Fede, chiede di confessarsi. Davanti all’Alto Passero, ora Alto Septon, dice di essere andata a letto con il cugino [[lancel-lannister|Lancel]] e con i fratelli Kettleblack, sostenendo di averlo fatto per conquistarsi uomini che le servivano per il bene dei figli. Nega il resto, e chiama l’accusa di incesto una menzogna diffusa da [[stannis-baratheon|Stannis]], cosa che piace a una Fede ansiosa di condannare il dio rosso di Stannis. L’Alto Passero intende comunque processarla: decideranno gli dèi, con un processo davanti alla Fede o con un processo per combattimento, in cui un cavaliere della Guardia reale sarà il suo campione. Le concede visite, e arriva lo zio [[kevan-lannister|Kevan]].',
+        en: '[[cersei-lannister|Cersei]], held by the Faith, asks to confess. Before the High Sparrow, now High Septon, she says she lay with her cousin [[lancel-lannister|Lancel]] and with the Kettleblack brothers, claiming she did it to win men she needed for her children’s sake. She denies the rest, and calls the charge of incest a lie spread by [[stannis-baratheon|Stannis]], which pleases a Faith eager to condemn Stannis’s red god. The High Sparrow still means to try her: the gods will decide, at a trial before the Faith or a trial by combat with a knight of the Kingsguard as her champion. He allows her visitors, and her uncle [[kevan-lannister|Kevan]] comes.',
+      },
+    ),
   ],
   'osney-kettleblack': [
     inBooks(
@@ -288,6 +353,15 @@ export const season5Chronicles = {
       {
         it: 'La Fede imprigiona [[cersei-lannister|Cersei]] nel Grande Tempio di Baelor. In sua assenza il regno è governato da Harys e dal Gran Maestro [[pycelle|Pycelle]]. I due rimuovono il comandante che Cersei aveva dato alle cappe dorate, escludono [[qyburn|Qyburn]] dal concilio ristretto e mandano a chiamare lo zio di Cersei, [[kevan-lannister|Kevan]], perché assuma la reggenza. È Qyburn a portare la notizia a Cersei, in cella.',
         en: 'The Faith imprisons [[cersei-lannister|Cersei]] in the Great Sept. In her absence the realm is governed by Harys and Grand Maester [[pycelle|Pycelle]]. The two remove the commander Cersei gave the gold cloaks, put [[qyburn|Qyburn]] off the small council and send for her uncle [[kevan-lannister|Kevan]] to take over the regency. Qyburn brings Cersei the news in her cell.',
+      },
+    ),
+    // The sixth stage, King’s Landing (#1972).
+    inBooks(
+      [60, 344],
+      { it: 'Un tesoro vuoto', en: 'An empty treasury' },
+      {
+        it: 'Harys è maestro del conio nel concilio ristretto del lord reggente, [[kevan-lannister|Kevan]]. Quando [[pycelle|Pycelle]] propone di comprare la Compagnia Dorata, Harys risponde che dopo il governo di [[cersei-lannister|Cersei]] il tesoro è quasi vuoto: la Banca di Ferro di Braavos vuole ancora il suo denaro, Myr non concede nuovi prestiti e la speranza di un tesoro a Roccia del Drago è svanita. Kevan suggerisce a Harys di rivolgersi ai prestatori di Pentos, o di andare a Braavos a trattare di persona con la Banca di Ferro. Harys propone di lasciare [[griff|Jon Connington]] e il suo pretendente ai dorniani, e Kevan è d’accordo.',
+        en: 'Harys is master of coin on the small council of the Lord Regent, [[kevan-lannister|Kevan]]. When [[pycelle|Pycelle]] proposes buying off the Golden Company, Harys answers that the treasury is nearly empty after [[cersei-lannister|Cersei]]’s rule: the Iron Bank of Braavos still wants its money, Myr offers no new loans, and the hope of treasure on Dragonstone has come to nothing. Kevan suggests that Harys try the moneylenders of Pentos, or go to Braavos and deal with the Iron Bank himself. Harys proposes leaving [[griff|Jon Connington]] and his pretender to the Dornish, and Kevan agrees.',
       },
     ),
   ],
