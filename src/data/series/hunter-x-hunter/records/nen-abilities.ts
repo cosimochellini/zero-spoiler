@@ -30,7 +30,19 @@ function mangaAbility(
 }
 
 export const NEN_ABILITIES: FiledAbilities = {
-  nen: { 'emperor-time': 'specialist' },
+  nen: {
+    'emperor-time': 'specialist',
+    'laplace-devil': 'specialist',
+    'erigeron': 'enhancer',
+    'bloody-mary': 'manipulator',
+    'body-and-soul': 'emitter',
+    'biohazard': 'conjurer',
+    'fistful-of-weapons': 'conjurer',
+    'sweet-home': 'emitter',
+    'lsdf': 'conjurer',
+    'moonlight-act': 'manipulator',
+    'combo-master': 'specialist',
+  },
   records: [
     ability(['battle-waltz', 'Battle Waltz'], [29, 49, 'violet'], {
       en: 'A cluster of aura-wrapped tops ricochets around the ring. Even the fighter who set them spinning cannot predict where they will strike.',
@@ -540,6 +552,59 @@ export const NEN_ABILITIES: FiledAbilities = {
     mangaAbility(['without-you', 'Without You'], [383, 'blue'], {
       en: 'When one of two twins dies, a Guardian Spirit Beast takes her form and stays at her sister’s side.',
       it: 'Quando una di due gemelle muore, una bestia guardiana ne prende l’aspetto e resta accanto alla sorella.',
+    }),
+    // Kakin, chapters 384–420 (#2173).
+    mangaAbility(['laplace-devil', 'Laplace Devil'], [385, 'blue'], {
+      en: 'A guard sees her bullet strike the prince in the head. Moments later he stands beside her, unharmed.',
+      it: 'Una guardia vede il suo proiettile colpire il principe alla testa. Poco dopo il principe è in piedi accanto a lei, illeso.',
+    }),
+    mangaAbility(['erigeron', 'Erigeron'], [388, 'blue'], {
+      en: 'The user cups his hands around a glass of water. The water spills over the rim and a seed at the bottom sprouts.',
+      it: 'Chi usa l’abilità avvicina le mani a un bicchiere d’acqua. L’acqua trabocca e un seme sul fondo germoglia.',
+    }),
+    mangaAbility(['bloody-mary', 'Bloody Mary'], [390, 'blue'], {
+      en: 'The user controls his own blood. Once his opponent cuts him, he uses the blood to hold the man still.',
+      it: 'Chi usa l’abilità controlla il proprio sangue. Quando l’avversario lo ferisce, usa il sangue per immobilizzarlo.',
+    }),
+    mangaAbility(['body-and-soul', 'Body and Soul'], [390, 'blue'], {
+      en: 'The user asks a question and punches the person she wants an answer from. Only the two of them hear the reply.',
+      it: 'Chi usa l’abilità fa una domanda e dà un pugno alla persona che interroga. Solo loro due sentono la risposta.',
+    }),
+    mangaAbility(['biohazard', 'Biohazard'], [390, 'blue'], {
+      en: 'The user turns objects he touches into living creatures. Two soldiers find themselves holding snakes in place of their guns.',
+      it: 'Chi usa l’abilità trasforma gli oggetti che tocca in esseri viventi. Due soldati si ritrovano in mano dei serpenti al posto delle pistole.',
+    }),
+    mangaAbility(['fistful-of-weapons', 'Fistful of Weapons'], [391, 'blue'], {
+      en: 'The user turns his right hand into a weapon. A hammer takes its place at the end of his sleeve.',
+      it: 'Chi usa l’abilità trasforma la mano destra in un’arma. Dalla manica spunta un martello.',
+    }),
+    mangaAbility(['la-vie-en-rose', 'La Vie en rose'], [392, 'blue'], {
+      en: 'A dead undertaker still disposes of bodies for the Xi-Yu. She climbs onto a dead man’s back and makes him walk away.',
+      it: 'Anche dopo la morte, una becchina continua a far sparire i cadaveri per gli Xi-Yu. Sale in groppa a un morto e lo fa allontanare a piedi.',
+    }),
+    mangaAbility(['sweet-home', 'Sweet Home'], [399, 'blue'], {
+      en: 'The user takes on damage to whatever his right hand touches. His left hand can pass the damage and the weapon on to another object at the instant of impact.',
+      it: 'Chi usa l’abilità subisce i danni di ciò che tocca con la destra. Se al momento del colpo tocca un altro oggetto con la sinistra, gli trasferisce sia il danno sia l’arma.',
+    }),
+    mangaAbility(['lsdf', 'LSDF'], [399, 'blue'], {
+      en: 'Once the user tells intruders what law they have broken, puppets appear to carry out the sentence and throw them out.',
+      it: 'Quando chi usa l’abilità comunica agli intrusi quale legge hanno violato, compaiono dei fantocci che eseguono la sentenza e li cacciano.',
+    }),
+    mangaAbility(['moonlight-act', 'Moonlight Act'], [401, 'blue'], {
+      en: 'The user offers a contract written on a sheet of aura. Whoever signs it can earn a reward for keeping the terms or face a penalty for breaking them.',
+      it: 'Chi usa l’abilità propone un contratto scritto su un foglio d’aura. Chi firma può ricevere un premio se rispetta i patti o subire una punizione se li viola.',
+    }),
+    mangaAbility(['metamorphosen', 'Metamorphosen'], [405, 'blue'], {
+      en: 'A dancer takes the form of someone he has spoken to in person. How long he can keep it depends on how long he spent with that person.',
+      it: 'Un ballerino assume le sembianze di una persona con cui ha parlato faccia a faccia. La durata della trasformazione dipende da quanto tempo ha passato con lei.',
+    }),
+    mangaAbility(['love-dial-6700', 'Love Dial 6700'], [406, 'blue'], {
+      en: 'A phone appears as the user opens a book. He enters the traits he wants in a partner and calls the number on the screen to find a match.',
+      it: 'Quando chi usa l’abilità apre un libro, compare un cellulare. Inserisce le caratteristiche della persona che cerca e chiama il numero sullo schermo per trovarla.',
+    }),
+    mangaAbility(['combo-master', 'Combo Master'], [415, 'blue'], {
+      en: 'A laptop with a tree on its lid appears between the user’s hands. It helps him piece together how another person’s ability works.',
+      it: 'Tra le mani di chi usa l’abilità compare un portatile con un albero sul coperchio. Gli serve a ricostruire il funzionamento dell’abilità di un’altra persona.',
     }),
   ],
 }

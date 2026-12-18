@@ -496,6 +496,15 @@ const NASUBI_HEAD: Stroke[] = [
   shadow(80, 192, 66),
 ]
 
+/** The prince’s jar twice, once in the position Theta sees, chapter 385. */
+export const LAPLACE_DEVIL: Stroke[] = [
+  ...moved(
+    SCARLET_EYES_JAR.map((stroke) => ({ ...stroke, role: 'ambient' as const })),
+    'translate(22 -22)',
+  ),
+  ...moved([...SCARLET_EYES_JAR, shadow(80, 166, 40)], 'translate(-12 10)'),
+]
+
 export const KAKIN_PHASE_1_DRAWINGS = {
   // The map the king's video shows in chapter 340: the Dark Continent in a
   // ring round Lake Mobius, its outer coast in tint and its land hatched,
@@ -1337,23 +1346,7 @@ export const kakinPhase1Beasts: Redrawings = {
     // will be ten seconds later: with his eyes shut in Zetsu he sees ten
     // seconds ahead, and Theta sees him dead where he no longer is, chapter
     // 385 (explained in 387). No glow.
-    {
-      ...KAKIN,
-      chapter: 385,
-      value: [
-        ...moved(
-          SCARLET_EYES_JAR.map((stroke) => ({
-            ...stroke,
-            role: 'ambient' as const,
-          })),
-          'translate(22 -22)',
-        ),
-        ...moved(
-          [...SCARLET_EYES_JAR, shadow(80, 166, 40)],
-          'translate(-12 10)',
-        ),
-      ],
-    },
+    { ...KAKIN, chapter: 385, value: LAPLACE_DEVIL },
   ],
   'tubeppa-hui-guo-rou': [
     // A horned amphibian on spiked axle wheels for legs, a row of pole-like

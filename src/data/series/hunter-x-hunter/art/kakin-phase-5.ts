@@ -158,7 +158,7 @@ export const MUSSE_OWL: Stroke[] = [
  * A seed sprouting in a glass of water, the shoot and its two leaves in
  * tint: what Bill's Erigeron does to a seed.
  */
-const BILL_GLASS: Stroke[] = [
+export const BILL_GLASS: Stroke[] = [
   { d: 'M54 76 L60 162 Q60 166 66 166 H94 Q100 166 100 162 L106 76' },
   { d: ellipse(80, 76, 26, 5) },
   { d: ellipse(80, 96, 24, 4), role: 'soft' },
@@ -218,7 +218,7 @@ const BALSAMILCO_BOX: Stroke[] = [
  * Biohazard turns the soldiers' guns into snakes, chapter 390. No eyes on
  * the snake; the kind of gun is a frame check.
  */
-const HINRIGH_BIOHAZARD: Stroke[] = [
+export const HINRIGH_BIOHAZARD: Stroke[] = [
   { d: 'M20 86 H84 V102 H20 Z M20 86 L28 78 H92 L84 86 M92 78 V94 L84 102' },
   {
     d: 'M30 102 L24 146 Q24 152 30 152 H44 Q50 152 50 146 L54 116 H68 Q74 116 74 110 V102',

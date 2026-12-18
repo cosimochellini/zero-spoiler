@@ -185,6 +185,7 @@ const FILINGS: Filing[] = [
   },
   {
     id: 'theta',
+    later: { nen: [{ ...at(385), value: 'unknown' }] },
     chapter: 374,
     name: { it: 'Teta', en: 'Theta' },
     summary: {
@@ -324,7 +325,10 @@ const FILINGS: Filing[] = [
     later: {
       // He opens the ceiling of the warehouse with his ability to spy on
       // the Troupe, chapter 378 (#2162).
-      nen: [{ ...at(378), value: 'unknown' }],
+      nen: [
+        { ...at(378), value: 'unknown' },
+        { ...at(393), value: 'emitter' },
+      ],
       status: [
         { ...at(378), value: 'alive' },
         { ...at(393), value: 'deceased' },
@@ -485,6 +489,7 @@ const FILINGS: Filing[] = [
   },
   {
     id: 'ridge',
+    later: { nen: [{ ...at(414), value: 'unknown' }] },
     chapter: 383,
     name: { it: 'Ridge', en: 'Ridge' },
     summary: {

@@ -535,3 +535,63 @@ beast's ability is not the prince using Nen.
   419), Metamorphosen (named at 377, first shown at 405), and every ability from
   384 on; the types of Bill (388), Shikaku (388), Luini (393), Morena (408) and
   Furykov (413); Theta's row (384).
+
+# Kakin Nen types and abilities, chapters 384–420 (#2173)
+
+Manga only, at episode 148. The chapter links below and the character pages
+listed in `hunter-x-hunter.json` are English Hunter × Hunter Wiki sources.
+Licensed pages, drawing frames and Italian ability names remain unverified.
+
+## First uses
+
+| Chapter                                                  | Ability                               | User and scene                                                                                                                                            |
+| -------------------------------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [385](https://hunterxhunter.fandom.com/wiki/Chapter_385) | Laplace Devil                         | Tserriednich survives the shot Theta sees hit him. The mechanism follows in 387 and the name in 419. The two jars keep the existing stage.                |
+| [388](https://hunterxhunter.fandom.com/wiki/Chapter_388) | Erigeron                              | Bill sprouts a seed. Ladiolus, Maor, Yuri and Satobi each use the loan once, per their former ability entries. Kurapika passes it on, as with Little Eye. |
+| [390](https://hunterxhunter.fandom.com/wiki/Chapter_390) | Bloody Mary, Body and Soul, Biohazard | Zakuro restrains a man with blood, Lynch punches an answer out of another, Hinrigh turns gun barrels into snakes. The camera cat in 391 comes later.      |
+| [391](https://hunterxhunter.fandom.com/wiki/Chapter_391) | Fistful of Weapons                    | Padaille attacks with a hammer hand.                                                                                                                      |
+| [392](https://hunterxhunter.fandom.com/wiki/Chapter_392) | La Vie en rose                        | Misha rides on Padaille’s back. Zombie Girl is the same ability.                                                                                          |
+| [399](https://hunterxhunter.fandom.com/wiki/Chapter_399) | Sweet Home, LSDF                      | Terebellum transfers the blade to a can. Yokotani summons guards.                                                                                         |
+| [401](https://hunterxhunter.fandom.com/wiki/Chapter_401) | Moonlight Act                         | Longhi makes paper and a pen. Manipulation describes the contract, not her personal type.                                                                 |
+| [405](https://hunterxhunter.fandom.com/wiki/Chapter_405) | Metamorphosen                         | Bonolenov changes from Hisoka to Owl. Named in 377, the disguise is only revealed here.                                                                   |
+| [406](https://hunterxhunter.fandom.com/wiki/Chapter_406) | Love Dial 6700                        | Chrollo uses the phone from his book. Stolen abilities keep his existing book stage.                                                                      |
+| [415](https://hunterxhunter.fandom.com/wiki/Chapter_415) | Combo Master                          | Furykov produces the laptop. The explanation in 413 precedes the scene.                                                                                   |
+
+## Dossier dates
+
+- Theta sends aura at 385. Salkov sees the mark on her face at 385, pinned at
+  his record in 386. His Zetsu from birth is discussed at 402.
+- Ladiolus gathers aura at 386. Maor, Yuri and Satobi awaken at 388. The loans
+  do not tell their own types.
+- Bill is an Enhancer and Shikaku a Manipulator at 388 (Shikaku’s type box cites
+  388, the discussion continues in 389). Luini is identified as an Emitter at
+  393, Morena and Furykov as Specialists at 408 and 413.
+- Zakuro, Lynch and Hinrigh are a Manipulator, an Emitter and a Conjurer at 390.
+  Padaille is a Conjurer at 391. Misha’s posthumous Nen at 392 has no stated
+  type.
+- Voconte’s trap takes Maizan at 393 and Tassi at 394. Door is a descriptive
+  label. Renko’s aura is visible at 397. Her type comes from volume extras only.
+- Terebellum and Yokotani use their abilities at 399, after the type captions
+  at 394. Longhi shows aura at 400 and Beyond’s seal is visible at 401.
+- Tevelares, Quorolle and Daemon show aura together at 405. Chapter 391 gives
+  the first two types.
+- Ridge and Kanjidol both surround themselves with aura before they fight in
+  [414](https://hunterxhunter.fandom.com/wiki/Chapter_414). Neither type is
+  stated.
+- Biscuit notices Saquelle’s aura change at 415. Balsamilco and Coventoba use
+  Gyo at 417. The chapter 373 synopsis identifies Furykov and Wolfe outside the
+  door, in conflict with Balsamilco’s profile.
+- No demonstrated use by Borksen despite her type at 408. Sodom describes his
+  power but the abduction happens off page.
+
+## Other candidates
+
+- [389](https://hunterxhunter.fandom.com/wiki/Chapter_389) describes Vict’s
+  Tackle Shield without showing him use it.
+- [414](https://hunterxhunter.fandom.com/wiki/Chapter_414) shows Chiyamasi’s
+  Muteking and [416](https://hunterxhunter.fandom.com/wiki/Chapter_416) shows
+  Moswana’s Hell Fruit (Yomotsu Hegui in the Have-Nots’ profiles). Neither user
+  has a record. Neither Kako nor Taler is shown casting the curse.
+- [417](https://hunterxhunter.fandom.com/wiki/Chapter_417) explains Bohemian
+  Rhapsody. Benjamin’s beast has yet to transfer to a new host by 420. The
+  prince gets the link when the transfer is shown.

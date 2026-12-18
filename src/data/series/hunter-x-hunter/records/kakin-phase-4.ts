@@ -1,7 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 import type { CharacterStatus } from '~/lib/view/records'
 
-import { filedAll, type Filing, link } from './kakin-phase-5'
+import { at, filedAll, type Filing, link } from './kakin-phase-5'
 import type { HunterSaga, HunterVocabulary } from './saga'
 
 type Dossier = HunterSaga['dossiers'][string]
@@ -73,6 +73,7 @@ const CAMILLA_GUARDS = { it: 'Guardie di Camilla', en: 'Camilla’s guards' }
 const FILINGS: Filing[] = [
   {
     id: 'salkov',
+    later: { nen: [{ ...at(386), value: 'unknown' }] },
     chapter: 386,
     name: { it: 'Salkov', en: 'Salkov' },
     summary: {
@@ -918,28 +919,34 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     ),
-    'zakuro-custard': introduced(
-      390,
-      {
-        role: { it: 'Membro degli Xi-Yu', en: 'Xi-Yu member' },
-        log: {
-          it: 'Un membro degli Xi-Yu incaricato di cercare Hisoka. Muove il proprio sangue con il Nen.',
-          en: 'A Xi-Yu member sent to find Hisoka. He moves his own blood with Nen.',
-        },
-        affiliation: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
-      },
-      [
+    'zakuro-custard': {
+      ability: [{ ...at(390), value: ['bloody-mary'] }],
+      nen: [{ ...at(390), value: 'manipulator' }],
+      ...introduced(
+        390,
         {
-          character: 'lynch-fullbokko',
-          type: { it: 'Compagna nella ricerca', en: 'Search partner' },
-          summary: {
-            it: 'Cerca Hisoka insieme a Lynch dopo aver ricevuto gli ordini del vicecapo.',
-            en: 'He searches for Hisoka with Lynch after receiving the underboss’s orders.',
+          role: { it: 'Membro degli Xi-Yu', en: 'Xi-Yu member' },
+          log: {
+            it: 'Un membro degli Xi-Yu incaricato di cercare Hisoka. Muove il proprio sangue con il Nen.',
+            en: 'A Xi-Yu member sent to find Hisoka. He moves his own blood with Nen.',
           },
+          affiliation: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
         },
-      ],
-    ),
+        [
+          {
+            character: 'lynch-fullbokko',
+            type: { it: 'Compagna nella ricerca', en: 'Search partner' },
+            summary: {
+              it: 'Cerca Hisoka insieme a Lynch dopo aver ricevuto gli ordini del vicecapo.',
+              en: 'He searches for Hisoka with Lynch after receiving the underboss’s orders.',
+            },
+          },
+        ],
+      ),
+    },
     'lynch-fullbokko': {
+      ability: [{ ...at(390), value: ['body-and-soul'] }],
+      nen: [{ ...at(390), value: 'emitter' }],
       ...introduced(
         390,
         {
@@ -967,49 +974,57 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { episode: 148, chapter: 405, source: 'chapter', value: 'deceased' },
       ],
     },
-    'tevelares': introduced(
-      391,
-      {
-        role: { it: 'Ingegnere civile', en: 'Civil engineer' },
-        log: {
-          it: 'Un ingegnere civile degli Heil-Ly che cerca di colpire il vicecapo rivale.',
-          en: 'A Heil-Ly civil engineer who tries to attack the rival underboss.',
-        },
-        affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
-      },
-      [
+    'tevelares': {
+      nen: [{ ...at(405), value: 'enhancer' }],
+      ...introduced(
+        391,
         {
-          character: 'quorolle',
-          type: { it: 'Complice', en: 'Accomplice' },
-          summary: {
-            it: 'Attacca insieme a Quorolle, ma i due si ritirano davanti ai piccioni di Nen.',
-            en: 'He attacks with Quorolle, but they retreat from the Nen pigeons.',
+          role: { it: 'Ingegnere civile', en: 'Civil engineer' },
+          log: {
+            it: 'Un ingegnere civile degli Heil-Ly che cerca di colpire il vicecapo rivale.',
+            en: 'A Heil-Ly civil engineer who tries to attack the rival underboss.',
           },
+          affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
         },
-      ],
-    ),
-    'quorolle': introduced(
-      391,
-      {
-        role: { it: 'Riparatore', en: 'Repairman' },
-        log: {
-          it: 'Un riparatore degli Heil-Ly che partecipa a un agguato nei corridoi della nave.',
-          en: 'A Heil-Ly repairman who takes part in an ambush in the ship’s corridors.',
-        },
-        affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
-      },
-      [
+        [
+          {
+            character: 'quorolle',
+            type: { it: 'Complice', en: 'Accomplice' },
+            summary: {
+              it: 'Attacca insieme a Quorolle, ma i due si ritirano davanti ai piccioni di Nen.',
+              en: 'He attacks with Quorolle, but they retreat from the Nen pigeons.',
+            },
+          },
+        ],
+      ),
+    },
+    'quorolle': {
+      nen: [{ ...at(405), value: 'emitter' }],
+      ...introduced(
+        391,
         {
-          character: 'tevelares',
-          type: { it: 'Complice', en: 'Accomplice' },
-          summary: {
-            it: 'Spara insieme a Tevelares contro i piccioni di Nen, poi si ritira con lui.',
-            en: 'He fires at the Nen pigeons with Tevelares, then retreats with him.',
+          role: { it: 'Riparatore', en: 'Repairman' },
+          log: {
+            it: 'Un riparatore degli Heil-Ly che partecipa a un agguato nei corridoi della nave.',
+            en: 'A Heil-Ly repairman who takes part in an ambush in the ship’s corridors.',
           },
+          affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
         },
-      ],
-    ),
+        [
+          {
+            character: 'tevelares',
+            type: { it: 'Complice', en: 'Accomplice' },
+            summary: {
+              it: 'Spara insieme a Tevelares contro i piccioni di Nen, poi si ritira con lui.',
+              en: 'He fires at the Nen pigeons with Tevelares, then retreats with him.',
+            },
+          },
+        ],
+      ),
+    },
     'padaille': {
+      ability: [{ ...at(391), value: ['fistful-of-weapons'] }],
+      nen: [{ ...at(391), value: 'conjurer' }],
       role: { it: 'Addetto alle demolizioni', en: 'Demolition worker' },
       log: {
         it: 'Un membro degli Heil-Ly che trasforma la mano in armi. Il suo agguato gli costa la vita.',
@@ -1048,6 +1063,8 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'misha-hao': {
+      ability: [{ ...at(392), value: ['la-vie-en-rose'] }],
+      nen: [{ ...at(392), value: 'unknown' }],
       role: { it: 'Becchina degli Xi-Yu', en: 'Xi-Yu undertaker' },
       log: {
         it: 'Una becchina degli Xi-Yu, già morta quando la famiglia ne parla. Il suo Nen continua a far sparire le vittime della famiglia.',
@@ -1118,27 +1135,30 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    'daemon': introduced(
-      393,
-      {
-        role: { it: 'Muratore', en: 'Construction worker' },
-        log: {
-          it: 'Un membro degli Heil-Ly che discute come continuare la caccia dopo la perdita di un compagno.',
-          en: 'A Heil-Ly member discussing how to continue hunting after losing a fellow member.',
-        },
-        affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
-      },
-      [
+    'daemon': {
+      nen: [{ ...at(405), value: 'unknown' }],
+      ...introduced(
+        393,
         {
-          character: 'gelato',
-          type: { it: 'Compagna nella famiglia', en: 'Fellow family member' },
-          summary: {
-            it: 'Discute con Gelato dei pericoli di uscire dal rifugio.',
-            en: 'He discusses the dangers of leaving the hideout with Gelato.',
+          role: { it: 'Muratore', en: 'Construction worker' },
+          log: {
+            it: 'Un membro degli Heil-Ly che discute come continuare la caccia dopo la perdita di un compagno.',
+            en: 'A Heil-Ly member discussing how to continue hunting after losing a fellow member.',
           },
+          affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
         },
-      ],
-    ),
+        [
+          {
+            character: 'gelato',
+            type: { it: 'Compagna nella famiglia', en: 'Fellow family member' },
+            summary: {
+              it: 'Discute con Gelato dei pericoli di uscire dal rifugio.',
+              en: 'He discusses the dangers of leaving the hideout with Gelato.',
+            },
+          },
+        ],
+      ),
+    },
     'gelato': introduced(
       393,
       {
@@ -1205,27 +1225,30 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     ),
-    'voconte': introduced(
-      393,
-      {
-        role: { it: 'Trafficante di persone', en: 'Human trafficker' },
-        log: {
-          it: 'Un membro degli Heil-Ly che propone di attirare vittime attraverso una porta.',
-          en: 'A Heil-Ly member who proposes luring victims through a door.',
-        },
-        affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
-      },
-      [
+    'voconte': {
+      nen: [{ ...at(393), value: 'emitter' }],
+      ...introduced(
+        393,
         {
-          character: 'perigord',
-          type: { it: 'Compagno nella famiglia', en: 'Fellow family member' },
-          summary: {
-            it: 'Risponde alla proposta di Perigord offrendo il proprio potere della porta.',
-            en: 'He answers Perigord’s proposal by offering his own door ability.',
+          role: { it: 'Trafficante di persone', en: 'Human trafficker' },
+          log: {
+            it: 'Un membro degli Heil-Ly che propone di attirare vittime attraverso una porta.',
+            en: 'A Heil-Ly member who proposes luring victims through a door.',
           },
+          affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
         },
-      ],
-    ),
+        [
+          {
+            character: 'perigord',
+            type: { it: 'Compagno nella famiglia', en: 'Fellow family member' },
+            summary: {
+              it: 'Risponde alla proposta di Perigord offrendo il proprio potere della porta.',
+              en: 'He answers Perigord’s proposal by offering his own door ability.',
+            },
+          },
+        ],
+      ),
+    },
     'matvere': introduced(
       393,
       {
@@ -1282,30 +1305,34 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    'terebellum': introduced(
-      394,
-      {
-        role: { it: 'Contrabbandiere e sicario', en: 'Smuggler and hitman' },
-        log: {
-          it: 'Un membro degli Heil-Ly che trasporta i corpi nell’area di smaltimento.',
-          en: 'A Heil-Ly member who carries bodies to the disposal area.',
-        },
-        affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
-      },
-      [
+    'terebellum': {
+      ability: [{ ...at(399), value: ['sweet-home'] }],
+      nen: [{ ...at(399), value: 'emitter' }],
+      ...introduced(
+        394,
         {
-          character: 'chiffon-toto',
-          type: {
-            it: 'Compagna nello smaltimento',
-            en: 'Fellow disposal worker',
+          role: { it: 'Contrabbandiere e sicario', en: 'Smuggler and hitman' },
+          log: {
+            it: 'Un membro degli Heil-Ly che trasporta i corpi nell’area di smaltimento.',
+            en: 'A Heil-Ly member who carries bodies to the disposal area.',
           },
-          summary: {
-            it: 'Consegna il corpo di Tassi alle due donne incaricate di smaltirlo.',
-            en: 'He delivers Tassi’s body to the two women responsible for disposing of it.',
-          },
+          affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
         },
-      ],
-    ),
+        [
+          {
+            character: 'chiffon-toto',
+            type: {
+              it: 'Compagna nello smaltimento',
+              en: 'Fellow disposal worker',
+            },
+            summary: {
+              it: 'Consegna il corpo di Tassi alle due donne incaricate di smaltirlo.',
+              en: 'He delivers Tassi’s body to the two women responsible for disposing of it.',
+            },
+          },
+        ],
+      ),
+    },
     'chiffon-toto': introduced(
       394,
       {
@@ -1651,54 +1678,61 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    'renko': introduced(
-      397,
-      {
-        // Status Unknown on the pinned character page.
-        status: 'unknown',
-        role: { it: 'Imbalsamatrice', en: 'Embalmer' },
-        log: {
-          it: 'Un’imbalsamatrice usa il Nen per ricomporre il corpo di una bambina.',
-          en: 'An embalmer uses Nen to restore a child’s body.',
-        },
-        affiliation: { it: 'Imbalsamatrice', en: 'Embalmer' },
-      },
-      [
+    'renko': {
+      nen: [{ ...at(397), value: 'unknown' }],
+      ...introduced(
+        397,
         {
-          character: 'machi',
-          type: {
-            it: 'Bambina che vuole imparare',
-            en: 'Child who wants to learn',
+          // Status Unknown on the pinned character page.
+          status: 'unknown',
+          role: { it: 'Imbalsamatrice', en: 'Embalmer' },
+          log: {
+            it: 'Un’imbalsamatrice usa il Nen per ricomporre il corpo di una bambina.',
+            en: 'An embalmer uses Nen to restore a child’s body.',
           },
-          summary: {
-            it: 'Machi le chiede di imparare il suo lavoro. Renko la invita a farle visita.',
-            en: 'Machi asks to learn her craft. Renko invites her to visit.',
+          affiliation: { it: 'Imbalsamatrice', en: 'Embalmer' },
+        },
+        [
+          {
+            character: 'machi',
+            type: {
+              it: 'Bambina che vuole imparare',
+              en: 'Child who wants to learn',
+            },
+            summary: {
+              it: 'Machi le chiede di imparare il suo lavoro. Renko la invita a farle visita.',
+              en: 'Machi asks to learn her craft. Renko invites her to visit.',
+            },
           },
-        },
-      ],
-    ),
-    'yokotani': introduced(
-      394,
-      {
-        met: 399,
-        role: { it: 'Avvocato degli Heil-Ly', en: 'Heil-Ly lawyer' },
-        log: {
-          it: 'Un avvocato degli Heil-Ly. La famiglia gli affida la sorveglianza di una porta del rifugio.',
-          en: 'A Heil-Ly lawyer. The family assigns him to guard a door in the hideout.',
-        },
-        affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
-      },
-      [
+        ],
+      ),
+    },
+    'yokotani': {
+      ability: [{ ...at(399), value: ['lsdf'] }],
+      nen: [{ ...at(399), value: 'conjurer' }],
+      ...introduced(
+        394,
         {
-          character: 'nobunaga',
-          type: { it: 'Intruso espulso', en: 'Intruder he expels' },
-          summary: {
-            it: 'Le sue guardie di Nen trascinano Nobunaga fuori dal rifugio.',
-            en: 'His Nen guards drag Nobunaga out of the hideout.',
+          met: 399,
+          role: { it: 'Avvocato degli Heil-Ly', en: 'Heil-Ly lawyer' },
+          log: {
+            it: 'Un avvocato degli Heil-Ly. La famiglia gli affida la sorveglianza di una porta del rifugio.',
+            en: 'A Heil-Ly lawyer. The family assigns him to guard a door in the hideout.',
           },
+          affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
         },
-      ],
-    ),
+        [
+          {
+            character: 'nobunaga',
+            type: { it: 'Intruso espulso', en: 'Intruder he expels' },
+            summary: {
+              it: 'Le sue guardie di Nen trascinano Nobunaga fuori dal rifugio.',
+              en: 'His Nen guards drag Nobunaga out of the hideout.',
+            },
+          },
+        ],
+      ),
+    },
     'madwig': introduced(
       400,
       {
