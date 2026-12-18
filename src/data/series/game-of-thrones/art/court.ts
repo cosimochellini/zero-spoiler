@@ -844,6 +844,28 @@ const HORN_OF_PLENTY: Stroke[] = [
   shadow(80, 160, 58),
 ]
 
+/** The High Sparrow's wooden bowl: its rim, body, foot and the soup. */
+const WOODEN_BOWL: Stroke[] = [
+  { d: ellipse(92, 108, 40, 10) },
+  { d: 'M52 108 Q54 142 92 144 Q130 142 132 108' },
+  { d: 'M80 143.6 L79 150 H105 L104 143.6' },
+  { d: 'M58 111 Q92 120 126 111', role: 'soft' },
+]
+
+/** The round loaf beside it, scored on top and hatched on its far side. */
+const ROUND_LOAF: Stroke[] = [
+  { d: 'M8 150 Q6 126 27 124 Q48 126 46 150 Z' },
+  { d: 'M16 136 l8 6 M26 131 l9 6 M36 132 l6 5', role: 'soft' },
+  { d: 'M40 146 l4 -3 M42 138 l3 -2', role: 'ambient' },
+]
+
+/** The floor the bowl and the loaf stand on. */
+const SPARROW_GROUND: Stroke = {
+  d: 'M4 150 H150',
+  role: 'ambient',
+  dashed: true,
+}
+
 /**
  * The High Sparrow: a wooden bowl of soup in 3/4 with a ladle resting in
  * it and a round loaf beside it, for the barefoot man of the Faith Cersei
@@ -855,19 +877,14 @@ const HORN_OF_PLENTY: Stroke[] = [
  * of the loaf is hatched; the accent is the ladle.
  */
 const SOUP_BOWL: Stroke[] = [
-  { d: ellipse(92, 108, 40, 10) },
-  { d: 'M52 108 Q54 142 92 144 Q130 142 132 108' },
-  { d: 'M80 143.6 L79 150 H105 L104 143.6' },
-  { d: 'M58 111 Q92 120 126 111', role: 'soft' },
+  ...WOODEN_BOWL,
   {
     d: 'M104 108 L134 54 Q138 48 143 52 Q143 56 139 57 L110 109',
     role: 'accent',
   },
   { d: 'M122 122 l6 -3 M118 132 l6 -3 M110 140 l5 -3', role: 'ambient' },
-  { d: 'M8 150 Q6 126 27 124 Q48 126 46 150 Z' },
-  { d: 'M16 136 l8 6 M26 131 l9 6 M36 132 l6 5', role: 'soft' },
-  { d: 'M40 146 l4 -3 M42 138 l3 -2', role: 'ambient' },
-  { d: 'M4 150 H150', role: 'ambient', dashed: true },
+  ...ROUND_LOAF,
+  SPARROW_GROUND,
   shadow(92, 156, 44),
 ]
 
@@ -1095,6 +1112,64 @@ const LUTE_AND_BOOTS: Stroke[] = [
   shadow(84, 156, 60),
 ]
 
+/**
+ * Unella: the hand bell she rings behind Cersei on the walk of atonement,
+ * crying "Shame", in "Mother's Mercy" (episode 50), standing on the closed
+ * book of the Faith she reads at Margaery in her cell, in "The Red Woman"
+ * (episode 51), where the show first names her, and in "Book of the
+ * Stranger" (episode 54). The books name her in Cersei I of A Dance with
+ * Dragons (chapter 326), where she guards Cersei and records her
+ * confession. The far side of the bell and of the book is hatched; the
+ * accent is the bell's lip.
+ */
+const SHAME_BELL: Stroke[] = [
+  { d: 'M24 126 L98 140 L138 122 L64 110 Z' },
+  { d: 'M24 126 V136 L98 150 L138 132 V122 M98 140 V150' },
+  { d: 'M28 131 L96 144 M102 145 L134 130', role: 'soft' },
+  { d: 'M106 143 l5 -3 M116 139 l5 -3 M126 134 l5 -3', role: 'ambient' },
+  { d: 'M77 42 Q77 36 80 36 Q83 36 83 42 L84 64 H76 Z' },
+  { d: ellipse(80, 66, 10, 3) },
+  {
+    d: 'M70 66 Q66 70 66 84 Q66 108 52 124 M90 66 Q94 70 94 84 Q94 108 108 124',
+  },
+  { d: 'M52 124 Q80 136 108 124', role: 'accent' },
+  { d: 'M72 74 Q70 98 62 116', role: 'soft' },
+  { d: 'M91 84 l5 -3 M91 96 l6 -3 M94 108 l7 -4', role: 'ambient' },
+  shadow(82, 156, 54),
+]
+
+/**
+ * Robert Strong: a closed greathelm in 3/4, enamelled white, with seven
+ * silk plumes streaming from its crest in the colours of the Faith, as
+ * Cersei II of A Dance with Dragons (chapter 337) describes the giant
+ * knight who lifts Cersei at the end of her walk. The helm never comes
+ * off, so nothing shows through the eye slit. It is white, so nothing is
+ * hatched; the accent is the plumes.
+ */
+const PLUMED_GREATHELM: Stroke[] = [
+  { d: 'M48 80 L54 62 Q78 54 102 60 L110 78 V128 Q80 140 48 128 Z' },
+  { d: 'M54 62 Q60 70 86 70 Q100 68 102 60 M86 70 V137', role: 'soft' },
+  { d: 'M48 92 Q66 98 82 98 M90 98 Q102 96 110 92' },
+  { d: 'M48 100 Q66 106 82 106 M90 106 Q102 104 110 100', role: 'soft' },
+  {
+    d: dots([
+      [96, 116],
+      [103, 114],
+      [96, 124],
+      [103, 122],
+    ]),
+    role: 'soft',
+  },
+  { d: 'M78 56 V48 H86 V56' },
+  {
+    d: 'M82 48 Q96 22 120 26 M82 48 Q100 28 126 36 M82 48 Q104 34 132 48 M82 48 Q106 40 134 62 M82 48 Q106 46 134 76 M82 48 Q104 52 130 90 M82 48 Q102 58 124 102',
+    role: 'accent',
+  },
+  { d: 'M54 133 L50 146 Q80 156 110 146 L106 133' },
+  { d: 'M24 150 H136', role: 'ambient', dashed: true },
+  shadow(80, 156, 44),
+]
+
 /** The first season's King's Landing guard and tourney cast (#1056), keyed by record id. */
 export const COURT_DRAWINGS = {
   'meryn-trant': WHITE_HELM,
@@ -1138,6 +1213,9 @@ export const COURT_DRAWINGS = {
   'falyse-stokeworth': LAMB_GOBLET,
   'balman-byrch': BYRCH_SHIELD,
   'blue-bard': LUTE_AND_BOOTS,
+  // #1946: the sixth stage's King's Landing cast.
+  'unella': SHAME_BELL,
+  'robert-strong': PLUMED_GREATHELM,
 } satisfies Drawings
 
 /** The King's Landing cast drawn again later in the story. */
@@ -1587,6 +1665,33 @@ export const courtRedrawn: Redrawings = {
           'translate(4 16) rotate(-96 76 100)',
         ),
         GROUND,
+      ],
+    },
+  ],
+  'high-sparrow': [
+    // The bowl knocked over on its side, its soup spilt on the floor, and
+    // the ladle thrown down in front of it, still the accent; the loaf
+    // stays where it was. He burns in the wildfire under the Great Sept in
+    // "The Winds of Winter" (episode 60). The show's alone (the books leave
+    // him alive); chapter 344, the epilogue the episode adapts, only orders
+    // it. How he dies is not drawn (#1946).
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...moved(WOODEN_BOWL, 'translate(0 -12) rotate(80 92 126)'),
+        {
+          d: 'M114 152 Q126 158 142 156 Q152 153 146 150',
+          role: 'ambient',
+          dashed: true,
+        },
+        {
+          d: 'M36 164 L94 158 M94 158 Q98 152 106 153 Q114 156 110 162 Q102 166 94 158',
+          role: 'accent',
+        },
+        ...ROUND_LOAF,
+        SPARROW_GROUND,
       ],
     },
   ],
