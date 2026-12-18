@@ -169,7 +169,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:chapter': {
       source: ADWD_EPILOGUE,
-      note: 'Books: the Epilogue (site 344), cached synopsis: Lord Regent Kevan’s council with Mace as Hand, Randyll Tarly, Harys Swyft as master of coin and Pycelle, Jon Connington and the pretender landed with the Golden Company, Robert Strong as Cersei’s champion and Kevan’s insistence that he prevail, Pycelle’s summons, the white raven, the crossbow bolt, Pycelle already dead, Varys explaining that Kevan was undoing Cersei’s damage and uniting the realm behind Tommen against Aegon’s cause, the little birds sent to finish him. The Winds of Winter (60) lists the Epilogue and orders it, as Kevan’s death step of 60 / 344 is.',
+      note: 'Books: the Epilogue (site 344), cached synopsis: Lord Regent Kevan’s council with Mace as Hand, Randyll Tarly, Harys Swyft as master of coin and Pycelle, Jon Connington and the pretender landed with the Golden Company, Robert Strong as Cersei’s champion and Kevan’s insistence that he prevail, the summons in Pycelle’s name, the white raven, the crossbow bolt, Pycelle already dead, Varys explaining that Kevan was undoing Cersei’s damage and uniting the realm behind Tommen against Aegon’s cause, the little birds sent to finish him. The Winds of Winter (60) lists the Epilogue and orders it, as Kevan’s death step of 60 / 344 is.',
     },
   },
   'lancel-lannister': {
@@ -179,7 +179,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:344': {
       source: EPISODE_60,
-      note: 'Show: the King’s Landing synopsis (GOT610): Lancel reporting Cersei’s absence and sent to fetch her, the little bird Arthur luring him to the catacombs and stabbing him in the spine, the paralysis, the cache of wildfire with three candles, his crawl toward them, the ignition. The Epilogue (344), which the episode page lists, orders it, as Lancel’s show death step is.',
+      note: 'Show: the King’s Landing synopsis (GOT610): Lancel reporting Cersei’s absence and sent to fetch her, the little bird Arthur luring him to the catacombs and stabbing him in the spine, the paralysis, the cache of wildfire with three candles, his crawl toward them, the ignition (Lancel’s character page: the explosion kills him). The Epilogue (344), which the episode page lists, orders it, as Lancel’s show death step is.',
     },
     '50:337': {
       source: KL6_337,
@@ -307,7 +307,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:344': {
       source: EPISODE_60,
-      note: 'Show: the King’s Landing synopsis (GOT610): Qyburn waiting for Pycelle, the apology and the children’s knives, the funeral order after Tommen’s death, Qyburn as Hand proclaiming and crowning Cersei. The Epilogue (344), which the episode page lists, orders it, as Qyburn’s show role step of 60 is.',
+      note: 'Show: the King’s Landing synopsis (GOT610): Qyburn waiting for Pycelle, the apology and the children’s knives, the funeral order (Qyburn’s character page: his spies set the candles in the leaking wildfire) after Tommen’s death, Qyburn as Hand proclaiming and crowning Cersei. The Epilogue (344), which the episode page lists, orders it, as Qyburn’s show role step of 60 is.',
     },
     '50:337': {
       source: KL6_337,
