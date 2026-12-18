@@ -1291,6 +1291,8 @@ export const season6: ThronesSaga = {
     // only mention her. The show names an Alys Karstark in season 7, past
     // the stage, so the record is the books' alone for now (owner check).
     // Italian: the name is kept.
+    // Tint: orange, the flames of the wedding ditch her drawing shows
+    // (#1948).
     {
       id: 'alys-karstark',
       kind: 'character',
@@ -1302,7 +1304,7 @@ export const season6: ThronesSaga = {
         it: 'La figlia di Rickard Karstark, fuggita a Castello Nero per sottrarsi a un matrimonio.',
         en: 'Rickard Karstark’s daughter, who flees to Castle Black to escape a marriage.',
       },
-      visual: { art: 'alys-karstark', tint: 'ivory' },
+      visual: { art: 'alys-karstark', tint: 'orange' },
     },
     // Books: Jon X (site chapter 321), Melisandre: "Sigorn, will you share
     // your fire with Alys" (A Wiki of Ice and Fire, Sigorn, quotes, citing
@@ -1351,6 +1353,9 @@ export const season6: ThronesSaga = {
     // Wall in Jon XII (330), with no quoted naming read (owner check). The
     // show has no Gerrick. Italian: the name is kept; the Mondadori form is
     // not checked.
+    // Tint: green, the green velvets Selyse dresses him in, which his
+    // drawing shows (#1948); no red mark is drawn, so red stays off him
+    // (`game-of-thrones.md`, Palette).
     {
       id: 'gerrick-kingsblood',
       kind: 'character',
@@ -1362,7 +1367,7 @@ export const season6: ThronesSaga = {
         it: 'Un bruto che si dice discendente di Raymun Barbarossa, re oltre la Barriera.',
         en: 'A wildling who claims descent from Raymun Redbeard, a King-Beyond-the-Wall.',
       },
-      visual: { art: 'gerrick-kingsblood', tint: 'red' },
+      visual: { art: 'gerrick-kingsblood', tint: 'green' },
     },
     // #1953: Braavos. Show: "The Door" (episode 55), where Jaqen names Arya's
     // target, an actress "who calls herself Lady Crane" (Game of Thrones
@@ -1381,7 +1386,7 @@ export const season6: ThronesSaga = {
         it: 'Un’attrice di una compagnia teatrale di Braavos.',
         en: 'An actress in a company of players in Braavos.',
       },
-      visual: { art: 'lady-crane', tint: 'vermilion' },
+      visual: { art: 'lady-crane', tint: 'magenta' },
     },
     // #1955: Meereen and the Dothraki.
     // Show: "The Red Woman" (episode 51), where he tells Daenerys she is

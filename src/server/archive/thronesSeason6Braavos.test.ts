@@ -1,15 +1,16 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season6 } from '~/data/series/game-of-thrones/records/season-6'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
-import { slotOpen, type Unit } from '~/test/gates'
+import { sidesOf, slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
-import type { Reader } from './reader.server'
+import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
@@ -391,3 +392,57 @@ describe('the season’s leads', () => {
     )
   })
 })
+
+describe('Lady Crane’s drawing', () => {
+  it('draws her with her own drawing', () => {
+    // A drawing no other record shares: not the placeholder bust (#1954).
+    const own = DRAWINGS['lady-crane']
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== 'lady-crane' && strokes === own)
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  it('gives her the one stage this test pins, and no other', () => {
+    expect(REDRAWINGS['lady-crane']).toHaveLength(1)
+  })
+})
+
+/**
+ * Lady Crane's death, drawn by #1954 and pinned by hand: the waif kills her
+ * in "No One" (episode 58), the show's alone, as her record is; chapter 344
+ * only orders it. Before it a reader sees her first drawing.
+ */
+const CRANE_DEATH = {
+  id: 'lady-crane',
+  episode: 58,
+  chapter: 344,
+  source: 'episode',
+} as const
+
+describe.each(
+  sidesOf(CRANE_DEATH, archive.series).map((side) => ({
+    ...CRANE_DEATH,
+    ...side,
+  })),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, before, reached }) => {
+    it.each(LOCALES)('at its pin, not one before, in %s', (locale) => {
+      const owner = character(id)
+      const stage = REDRAWINGS[id]?.[0]
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The engine reads the stage in the record's own medium.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, before, locale)).strokes,
+      ).toStrictEqual(DRAWINGS[id])
+      expect(
+        drawingOf(owner, readerFor(archive, reached, locale)).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)

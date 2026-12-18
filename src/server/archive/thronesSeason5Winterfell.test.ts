@@ -556,7 +556,9 @@ describe('the new records’ drawings', () => {
   })
 
   // No step of the two changes how they look within the stage (#1854).
-  it.each(byUnit(RECORDS))(
+  // Walda's end in "Home" (episode 52) is a sixth-stage stage, held by
+  // `thronesSeason6North.test.ts` (#1950).
+  it.each(byUnit(RECORDS.filter(({ id }) => id !== 'walda-frey')))(
     'keeps $id’s first drawing by $unit to the end of that medium',
     ({ id, unit }) => {
       const view = reader(unit, endOf(unit))

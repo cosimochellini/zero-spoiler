@@ -490,7 +490,8 @@ describe('the season’s leads', () => {
  * Gyles's and Balman's deaths are the books' alone, as their records are.
  * Cersei's walk keeps the pair of her release step, so a book reader meets
  * it only in A Dance with Dragons; the season-1 table, which filed her,
- * walks every stage of hers (`thronesSeason1.test.ts`).
+ * walks every stage of hers (`thronesSeason1.test.ts`). The High Sparrow's
+ * death is the show's alone, drawn by the sixth stage's child (#1946).
  */
 const STAGES: {
   chapter: number
@@ -502,6 +503,7 @@ const STAGES: {
   { id: 'gyles-rosby', episode: 46, chapter: 265, source: 'chapter' },
   { id: 'balman-byrch', episode: 44, chapter: 258, source: 'chapter' },
   { id: 'cersei-lannister', episode: 50, chapter: 337 },
+  { id: 'high-sparrow', episode: 60, chapter: 344, source: 'episode' },
 ]
 
 /** The records with a stage in `STAGES`. */
@@ -582,14 +584,28 @@ describe.each(
   },
 )
 
-describe.each(STAGES.filter(({ source }) => source !== undefined))(
-  '$id’s stage at $episode/$chapter',
-  ({ id }) => {
-    it('never reaches a reader of the other medium', () => {
-      // A books-only record has no page for a show reader at all.
-      expect(
-        characterPage(id, reader('episode', archive.series.episodeCeiling)),
-      ).toBeUndefined()
-    })
-  },
-)
+describe.each(
+  STAGES.filter(
+    ({ id, source }) =>
+      source !== undefined && recordIn(archive, id).source !== undefined,
+  ),
+)('$id’s stage at $episode/$chapter', ({ id }) => {
+  it('never reaches a reader of the other medium', () => {
+    // A books-only record has no page for a show reader at all.
+    expect(
+      characterPage(id, reader('episode', archive.series.episodeCeiling)),
+    ).toBeUndefined()
+  })
+})
+
+describe('the High Sparrow’s death', () => {
+  it('keeps the bowl whole for a reader of the books at their end', () => {
+    // The show's alone: the books leave him alive, so a book reader who has
+    // reached the epilogue still sees the first drawing.
+    const sparrow = recordIn(archive, 'high-sparrow')
+
+    expect(drawingOf(sparrow, otherAtTheEnd('episode')).strokes).toStrictEqual(
+      DRAWINGS['high-sparrow'],
+    )
+  })
+})

@@ -7,6 +7,8 @@ import {
 } from '~/data/art/stroke'
 import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 
+import { THRONE_BLADES } from './seasons'
+
 /**
  * A small gold lion sitting side on, facing right, as the crown carries it on
  * its band: a scalloped mane, back, forelegs and tail, with no face.
@@ -1000,6 +1002,28 @@ export const southRedrawn: Redrawings = {
         },
         { d: 'M4 150 H156', role: 'ambient', dashed: true },
         shadow(108, 156, 36),
+      ],
+    },
+    // The show alone: the crown standing whole again on the seat of the
+    // Iron Throne, its fan of blades rising from the back behind it and
+    // the arms either side, the back's far side hatched and the accent
+    // back on the left lion. Qyburn crowns her and she sits the throne as
+    // queen in "The Winds of Winter" (episode 60); the books leave her
+    // awaiting her trial, so chapter 344, the epilogue the episode
+    // adapts, only orders it. Crowns count (#1286, #1946).
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        {
+          d: THRONE_BLADES,
+          transform: 'translate(80 78) scale(1 0.85) translate(-80 -98)',
+        },
+        { d: 'M24 138 V78 H136 V138' },
+        { d: 'M14 140 H34 M126 140 H146 M14 140 V112 H24 M136 112 H146 V140' },
+        { d: 'M128 84 l6 -3 M128 96 l6 -3 M128 108 l6 -3', role: 'ambient' },
+        ...STANDING_CROWN,
       ],
     },
     // The crown fallen on its side among stones, the lions gone out and the

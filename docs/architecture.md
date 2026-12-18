@@ -678,33 +678,36 @@ synopsis. The same inventory lists each candidate with its reason.
 
 Its King's Landing group (#1945) files the first characters, Unella in both
 media and the books' Robert Strong. Unella is the show's first season-6 record,
-so the heading opens for show readers at episode 51; the drawings wait for
-#1946.
+so the heading opens for show readers at episode 51; #1946 draws them, with the
+High Sparrow's death and Cersei's crowning, both the show's alone.
 
 Its Wall group (#1947) files six records, all the books' alone, from Jon's
 chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
-Patrek of King's Mountain (321) and Gerrick Kingsblood (341); their drawings
-wait for #1948. It steps Val and Cotter Pyke in the books, and in the show Jon's
-return to House Stark and his crown, Edd's command of Castle Black, Davos's and
-Tormund's service with Jon, Melisandre's banishment and Olly's hanging. Its
-inventory is `docs/content-provenance/game-of-thrones-season-6-wall.md`.
+Patrek of King's Mountain (321) and Gerrick Kingsblood (341); #1948 draws them,
+with Patrek's death and Olly's hanging as stages. It steps Val and Cotter Pyke
+in the books, and in the show Jon's return to House Stark and his crown, Edd's
+command of Castle Black, Davos's and Tormund's service with Jon, Melisandre's
+banishment and Olly's hanging. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
 Its Braavos group (#1953) files Lady Crane, the show's alone (55, ordered at
-344); her drawing waits for #1954. It steps Arya's role in both media: her sight
-given back (53 / 317), the books' acolyte (336), and in the show the actress she
-is sent to kill, her break with the temple, her return to her name and her
-revenge at the Twins. Its inventory is
+344); #1954 draws her, with her death (58) as a stage. It steps Arya's role in
+both media: her sight given back (53 / 317), the books' acolyte (336), and in
+the show the actress she is sent to kill, her break with the temple, her return
+to her name and her revenge at the Twins. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-braavos.md`.
 
 Its Winterfell and North group (#1949) files three records of each medium's
 alone. The show's are Wolkan (51), Harald Karstark (53) and Lyanna Mormont (57).
 The books' are Wylla Manderly (301), Barbrey Dustin (304) and Arnolf Karstark
-(284). Their drawings wait for #1950. It steps the Bolton household, Sansa,
-Brienne, Theon, Rickon and Osha in the show, and in the books Jeyne Poole's road
-from Moat Cailin to Stannis's camp, Davos and Robett Glover at White Harbor,
-Lord Wyman, Asha's capture and Stannis's march. The check of the earlier records
-(#1985) adds the held-back steps and first visits to five northern places. Its
-inventory is `docs/content-provenance/game-of-thrones-season-6-north.md`.
+(284). #1950 draws them in `north.ts`, with Walda's and Harald's ends in the
+show and Arnolf's pact with the Boltons in the books. It steps the Bolton
+household, Sansa, Brienne, Theon, Rickon and Osha in the show, and in the books
+Jeyne Poole's road from Moat Cailin to Stannis's camp, Davos and Robett Glover
+at White Harbor, Lord Wyman, Asha's capture and Stannis's march. The check of
+the earlier records (#1985) adds the held-back steps and first visits to five
+northern places. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-north.md`.
 
 Its group beyond the Wall (#1951) files the show's Night King, and steps Bran,
 Benjen, Coldhands and the three-eyed crow; #1952 draws the Night King and the
@@ -1184,9 +1187,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 284 redrawings of 202 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 292 redrawings of 208 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1637                                                                                    |
+| Dated timelines        | 1643                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |
