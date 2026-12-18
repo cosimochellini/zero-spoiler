@@ -225,7 +225,11 @@ const PERSON: Stroke[] = [
  * and North cast (#1949) is drawn in `north.ts` by #1950, its Braavos cast
  * (#1953), Lady Crane, in `braavos.ts` by #1954, and its cast beyond the
  * Wall (#1951), the Night King, in `north.ts` beside the three-eyed crow by
- * #1952. Its Meereen (#1955), Tyrion's road (#1957) and Dorne and Reach
+ * #1952. Its Riverlands and Iron Islands group (#1959) files no new
+ * character, and its sixth-stage stages, Balon's, the Hound's, the
+ * Blackfish's and the three Freys', are drawn already, in the files of the
+ * casts that first filed them (checked by #1960).
+ * Its Meereen (#1955), Tyrion's road (#1957) and Dorne and Reach
  * (#1961) casts show `PERSON` until their drawing children (#1956, #1958,
  * #1962) draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal

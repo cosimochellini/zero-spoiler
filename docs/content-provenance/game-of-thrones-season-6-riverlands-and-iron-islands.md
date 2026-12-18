@@ -151,3 +151,55 @@ as episode / site chapter; in a one-medium step the other number only orders it.
 - Other groups' records: Arya at the Twins (#1953); Moqorro and Victarion's crew
   (#1955); Tristifer Botley, Qarl the Maid and the other ironborn at Deepwood
   Motte, bit parts of The Wayward Bride (#1949).
+
+## Drawings (#1960)
+
+The group files no new record, so it has no first drawing to make. Every drawing
+stage the window holds for its records was drawn before this issue, in the file
+of the cast that first filed the record. They are pinned again in
+`src/server/archive/thronesSeason6RiverlandsDrawings.test.ts`:
+
+| Record           | Pair     | Medium | What it shows                                  | File            |
+| ---------------- | -------- | ------ | ---------------------------------------------- | --------------- |
+| `balon-greyjoy`  | 52 / 189 | both   | the brazier tipped over, the ash spilled       | `ironborn.ts`   |
+| `sandor-clegane` | 57 / 344 | show   | an axe sunk in a stump where the helm stood    | `south.ts`      |
+| `brynden-tully`  | 58 / 264 | show   | the fish clasp fallen beside the slumped cloak | `riverlands.ts` |
+| `walder-frey`    | 60 / 344 | show   | the chair empty, the stick fallen on the floor | `south.ts`      |
+| `lothar-frey`    | 60 / 344 | show   | the staff down, the banner fallen across it    | `riverlands.ts` |
+| `walder-rivers`  | 60 / 344 | show   | the shield fallen flat on its back             | `riverlands.ts` |
+
+The steps checked, with no stage:
+
+- **Roles that touch no object**: Theon's at 52, 54 and 55 and Asha's at 52 and
+  55 (show); Jaime's at 57, 58 and 60 (show) and at 320 (books); Bronn's at 51
+  and 57; Brynden's at 55; Walder Frey's at 55 and 58; Edmure's at 58 and 60;
+  the Hound's at 58. Each keeps the drawing it had.
+- **Jaime missing** (books, 326) is not a death: the cloak and the golden hand
+  stay.
+- **Brienne** keeps Oathkeeper in both media. In "No One" (58) she offers it
+  back and Jaime tells her to keep it (Game of Thrones Wiki, Oathkeeper, rev
+  749462). In Jaime I (320) she comes to Pennytree "with the sword Oathkeeper"
+  (A Wiki of Ice and Fire, A Dance with Dragons-Chapter 48, cached). The bandage
+  on her face is a state of the body. No page read says the outlaws took the
+  sword at 268.
+- **Euron's crown.** Aeron puts a driftwood crown on his head at the kingsmoot
+  in "The Door" (55), his show gate (Game of Thrones Wiki, Euron Greyjoy, rev
+  748954). A costume counts when it touches the object, and his drawing is his
+  ship under sail, so the crown is not drawn. The books' kingsmoot (245) crowns
+  him on no page read (#1857, owner check 8). His sails hold to 60 and 344.
+- **Ray, Hoster Blackwood and Gatins** are not filed, so they have no drawing.
+- **Riverrun** is a place, outside this issue. Its stage at 58 / 270 (the banner
+  struck) is drawn already.
+
+Owner checks for the audit (#1981):
+
+1. **The Blackfish's tint is `ice`.** At 56 px the clasp, his accent, is almost
+   the colour of the ink, in his first drawing and in his 58 stage. A redrawing
+   never changes the tint, so it is left as filed; a stronger tint would change
+   his first drawing and its social images.
+2. **Euron's crown left out.** If the owner wants it drawn (a crown laid on the
+   deck of his ship, say), it would be a show-only stage at his gate episode,
+   55, which needs the #1683 exception or an owner ruling.
+
+The sheet of these stages, with Euron's sails, is
+`docs/media/thrones-stage6-riverlands-drawings.png`.
