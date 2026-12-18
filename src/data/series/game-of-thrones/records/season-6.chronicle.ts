@@ -56,9 +56,9 @@ export const season6Chronicles = {
     ),
     onScreen(
       [54, 344],
-      { it: 'Leggere addosso', en: 'Reading at people' },
+      { it: 'Leggere senza parlare', en: 'Reading at people' },
       {
-        it: 'La septa Unella va a prendere [[margaery-tyrell|Margaery]] in cella e la conduce a un incontro privato con l’[[high-sparrow|Alto Passero]]. Quando l’Alto Passero racconta a Margaery la propria giovinezza, lei riconosce la storia dal Libro dello Sconosciuto, e spiega che Unella gliel’ha letto addosso spesso. L’Alto Passero ride, e conviene che Unella ha l’abitudine di leggere addosso alla gente invece di leggere per lei.',
+        it: 'La septa Unella va a prendere [[margaery-tyrell|Margaery]] in cella e la conduce a un incontro privato con l’[[high-sparrow|Alto Passero]]. Quando l’Alto Passero racconta a Margaery la propria giovinezza, lei riconosce la storia dal Libro dello Sconosciuto, e spiega che Unella gliel’ha letto spesso, senza mai parlarle. L’Alto Passero ride, e conviene che Unella ha l’abitudine di leggere alla gente senza parlare con lei.',
         en: 'Septa Unella fetches [[margaery-tyrell|Margaery]] from her cell and leads her to a private meeting with the [[high-sparrow|High Sparrow]]. When the High Sparrow tells Margaery of his youth, she recognises the story from The Book of the Stranger, and explains that Unella has often read it at her. The High Sparrow laughs and agrees that Unella has a habit of reading at people rather than to them.',
       },
     ),
@@ -92,7 +92,7 @@ export const season6Chronicles = {
       [50, 337],
       { it: 'Il campione della regina', en: 'The queen’s champion' },
       {
-        it: 'Ser Robert Strong è il più recente cavaliere della Guardia reale, un gigante alto otto piedi con armatura e mantello bianchi. Quando [[cersei-lannister|Cersei]] crolla nel cortile della Fortezza Rossa al termine della camminata dell’espiazione, lui la solleva tra le braccia. [[qyburn|Qyburn]] glielo presenta come il campione della regina e del re suo figlio, e spiega che ser Robert ha fatto voto di silenzio. Cersei ne è molto compiaciuta.',
+        it: 'Ser Robert Strong è il più recente cavaliere della Guardia reale, un gigante alto otto piedi con armatura e mantello bianchi. Quando [[cersei-lannister|Cersei]] crolla nel cortile della Fortezza Rossa al termine della camminata dell’espiazione, lui la solleva tra le braccia. [[qyburn|Qyburn]] le presenta il cavaliere come il campione della regina e del re suo figlio, e spiega che ser Robert ha fatto voto di silenzio. Cersei ne è molto compiaciuta.',
         en: 'Ser Robert Strong is the newest knight of the Kingsguard, a giant eight feet tall in white armour and cloak. When [[cersei-lannister|Cersei]] collapses in the yard of the Red Keep at the end of her walk of atonement, he lifts her in his arms. [[qyburn|Qyburn]] presents him to her as her champion and her son’s, and explains that Ser Robert has taken a vow of silence. Cersei is greatly pleased.',
       },
     ),
@@ -100,8 +100,8 @@ export const season6Chronicles = {
       [60, 344],
       { it: 'Domande su ser Robert', en: 'Questions about Ser Robert' },
       {
-        it: 'Il lord reggente, [[kevan-lannister|Kevan]], comunica al concilio ristretto che [[cersei-lannister|Cersei]] ha scelto il processo per combattimento, con ser Robert come campione. [[randyll-tarly|Randyll Tarly]] fa una smorfia, e [[mace-tyrell|Mace Tyrell]] chiede chi sia ser Robert e da dove venga. Kevan ricorda che ser [[meryn-trant|Meryn Trant]] non l’ha mai visto mangiare né bere, e che ser [[boros-blount|Boros Blount]] non l’ha mai visto usare la latrina. Kevan ha i suoi sospetti, ma insiste che ser Robert deve vincere: se Cersei perde, anche il diritto di re [[tommen-baratheon|Tommen]] al trono viene messo in dubbio.',
-        en: 'The Lord Regent, [[kevan-lannister|Kevan]], tells the small council that [[cersei-lannister|Cersei]] has chosen trial by combat, with Ser Robert as her champion. [[randyll-tarly|Randyll Tarly]] grimaces, and [[mace-tyrell|Mace Tyrell]] asks who Ser Robert is and where he came from. Kevan recalls that Ser [[meryn-trant|Meryn Trant]] has never seen him eat or drink, and that Ser [[boros-blount|Boros Blount]] has never seen him use the privy. Kevan has his own suspicions, but insists that Ser Robert must win: if Cersei loses, King [[tommen-baratheon|Tommen]]’s claim to the throne is in doubt too.',
+        it: 'Il lord reggente, [[kevan-lannister|Kevan]], comunica al concilio ristretto che [[cersei-lannister|Cersei]] ha scelto il processo per combattimento, con ser Robert come campione. [[randyll-tarly|Randyll Tarly]] fa una smorfia, e [[mace-tyrell|Mace Tyrell]] chiede chi sia ser Robert e da dove venga. Kevan ricorda che ser [[meryn-trant|Meryn Trant]] dice di non aver mai visto ser Robert mangiare né bere, e che ser [[boros-blount|Boros Blount]] sostiene di non averlo mai visto usare la latrina. Kevan ha i suoi sospetti, ma insiste che ser Robert deve vincere: se Cersei perde, anche il diritto di re [[tommen-baratheon|Tommen]] al trono viene messo in dubbio.',
+        en: 'The Lord Regent, [[kevan-lannister|Kevan]], tells the small council that [[cersei-lannister|Cersei]] has chosen trial by combat, with Ser Robert as her champion. [[randyll-tarly|Randyll Tarly]] grimaces, and [[mace-tyrell|Mace Tyrell]] asks who Ser Robert is and where he came from. Kevan recalls that Ser [[meryn-trant|Meryn Trant]] says he has never seen Ser Robert eat or drink, and that Ser [[boros-blount|Boros Blount]] claims never to have seen the knight use the privy. Kevan has his own suspicions, but insists that Ser Robert must win: if Cersei loses, King [[tommen-baratheon|Tommen]]’s claim to the throne is in doubt too.',
       },
     ),
   ],
