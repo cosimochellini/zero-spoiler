@@ -1,9 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season6 } from '~/data/series/game-of-thrones/records/season-6'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { circle, ellipse } from '~/lib/svg/primitives'
+import { recordIn, sidesOf } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -33,7 +36,7 @@ const RECORDS: {
   affiliation: Text
   chapter: number
   episode: number
-  id: string
+  id: keyof typeof DRAWINGS
   role: Text
   source?: Unit
   status: string
@@ -689,4 +692,183 @@ describe('the season’s leads', () => {
       ]),
     )
   })
+})
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1950).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === DRAWINGS[id])
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // Only Harald and Arnolf change how they look within the stage (#1950).
+  it.each(
+    byUnit(
+      RECORDS.filter(
+        ({ id }) => id !== 'harald-karstark' && id !== 'arnolf-karstark',
+      ),
+    ),
+  )(
+    'keeps $id’s first drawing by $unit to the end of that medium',
+    ({ id, unit }) => {
+      const end =
+        unit === 'episode' ?
+          archive.series.episodeCeiling
+        : archive.series.chapterCeiling
+
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(drawingOf(character(id), reader(unit, end)).strokes).toStrictEqual(
+        DRAWINGS[id],
+      )
+    },
+  )
+})
+
+/**
+ * The stages the group's drawing child adds (#1950), by hand: `stage` is
+ * the index among the record's stages, `previous` the drawing a reader of
+ * that unit sees just before it (read from the art module), and `strokes`
+ * and `accent` facts of the stage pinned by hand: how many strokes it has
+ * and the path of its one accent stroke. Walda's and Harald's ends are the
+ * show's alone; Arnolf's secret pact with the Boltons is the books' alone,
+ * as his record is.
+ */
+const STAGES: {
+  accent: string
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  previous: Partial<Record<Unit, unknown>>
+  source: Unit
+  stage: number
+  strokes: number
+}[] = [
+  {
+    id: 'walda-frey',
+    episode: 52,
+    chapter: 344,
+    source: 'episode',
+    stage: 0,
+    previous: { episode: DRAWINGS['walda-frey'] },
+    // The base on its edge, the post and its hatching, the pivot, the
+    // tilted beam, the hanging pan and its chains, the tipped pan, the
+    // spilled silver and the ground.
+    strokes: 10,
+    accent: `${ellipse(40, 151, 5, 1.8)} ${ellipse(52, 154, 6, 2)} ${ellipse(44, 145, 4, 1.6)} ${ellipse(66, 154, 6, 2)} ${ellipse(80, 155, 5, 1.8)}`,
+  },
+  {
+    id: 'harald-karstark',
+    episode: 59,
+    chapter: 344,
+    source: 'episode',
+    stage: 0,
+    previous: { episode: DRAWINGS['harald-karstark'] },
+    // The banner's seven strokes laid on the ground, and the ground; the
+    // accent is the sunburst.
+    strokes: 8,
+    accent: `${circle(80, 74, 9)} M80 61 V52 M80 87 V96 M67 74 H58 M93 74 H102 M71 65 L65 59 M89 83 L95 89 M89 65 L95 59 M71 83 L65 89`,
+  },
+  {
+    id: 'arnolf-karstark',
+    episode: 55,
+    chapter: 304,
+    source: 'chapter',
+    stage: 0,
+    previous: { chapter: DRAWINGS['arnolf-karstark'] },
+    // The second letter and its plain seal, the first letter's five
+    // strokes and the shadow; the accent is still the sunburst seal.
+    strokes: 8,
+    accent: `${ellipse(81, 102, 9, 6)} M81 94 V89 M81 108 V113 M70 102 H65 M92 102 H97 M73 97 L69 94 M89 107 L93 110 M89 97 L93 94 M73 107 L69 110`,
+  },
+]
+
+describe('the table of stages', () => {
+  it('lists every stage of the records it redraws', () => {
+    const redrawn = new Set(STAGES.map((row) => row.id))
+
+    for (const id of redrawn) {
+      expect(REDRAWINGS[id]?.length).toBe(
+        STAGES.filter((row) => row.id === id).length,
+      )
+    }
+  })
+})
+
+describe.each(
+  STAGES.flatMap((row) =>
+    sidesOf(row, archive.series).flatMap((side) =>
+      LOCALES.map((locale) => ({ ...row, ...side, locale })),
+    ),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter in $locale',
+  ({
+    id,
+    episode,
+    chapter,
+    source,
+    stage: index,
+    previous,
+    unit,
+    locale,
+    ...side
+  }) => {
+    it('at its pin, not one before', () => {
+      const owner = recordIn(archive, id)
+      const stage = REDRAWINGS[id]?.[index]
+      const before = previous[unit]
+
+      expect(stage?.value).not.toStrictEqual(before)
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(before).toBeDefined()
+      expect(
+        drawingOf(owner, readerFor(archive, side.before, locale)).strokes,
+      ).toStrictEqual(before)
+      expect(
+        drawingOf(owner, readerFor(archive, side.reached, locale)).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)
+
+describe('the stages’ looks, pinned by hand', () => {
+  it.each(STAGES)(
+    'draws $id’s stage $stage in $strokes strokes around its accent',
+    ({ id, stage: index, strokes, accent }) => {
+      const value = REDRAWINGS[id]?.[index]?.value ?? []
+      const accents = value.filter(({ role }) => role === 'accent')
+
+      expect(value).toHaveLength(strokes)
+      expect(accents.map(({ d }) => d)).toStrictEqual([accent])
+    },
+  )
+})
+
+describe('Walda’s end', () => {
+  it.each([EDGE.chapter, archive.series.chapterCeiling])(
+    'never reaches a reader of the books, at chapter %i',
+    (count) => {
+      const drawn = drawingOf(character('walda-frey'), reader('chapter', count))
+
+      expect(drawn.strokes).toStrictEqual(DRAWINGS['walda-frey'])
+    },
+  )
+
+  it.each(LOCALES)(
+    'is drawn for a reader of the show at the stage’s edge, in %s',
+    (locale) => {
+      const drawn = drawingOf(
+        character('walda-frey'),
+        reader('episode', EDGE.episode, locale),
+      )
+
+      expect(drawn.strokes).toStrictEqual(REDRAWINGS['walda-frey']?.[0]?.value)
+    },
+  )
 })

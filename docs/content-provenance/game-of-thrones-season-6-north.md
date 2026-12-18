@@ -55,8 +55,8 @@ pending, the rest omitted or left to another group.
 ## Filed
 
 Gates as episode / site chapter. Each record is one medium's alone: its other
-number only orders it. Each shows the placeholder bust (`PERSON`) until #1950
-draws it, and is `pending` → #1965 in the relationship registry.
+number only orders it. Each has its own drawing in `art/north.ts` (#1950, see
+Drawings below), and is `pending` → #1965 in the relationship registry.
 
 | Record            | Medium | Gate and naming                                                                                                       | Lower points (owner check)                                               |
 | ----------------- | ------ | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
@@ -196,3 +196,41 @@ not a record of its own.
   (#1947); Tycho Nestoris (show gate 36, Braavos and the Wall); Theon's show
   side from episode 54 and Yara (#1959, then #1955 from 57); Brienne's and
   Podrick's show side from 57 (#1959).
+
+## Drawings (#1950)
+
+Each record's first drawing, in `art/north.ts`, and the group's stage-6 drawing
+stages, with their pairs. Neither the episodes nor the books were viewed and no
+frame was checked: every shape is drawn by eye from the pages named in
+`game-of-thrones.json`. The sheet is
+`docs/media/thrones-stage6-north-drawings.png`.
+
+| Record            | Drawing                                                                                  | Accent            | Grade |
+| ----------------- | ---------------------------------------------------------------------------------------- | ----------------- | ----- |
+| `wolkan`          | A raven's letter lying open inside a loop of a maester's chain (ravens ordered at 52)    | the letter's seal | B     |
+| `harald-karstark` | The Karstark banner on its staff, the sunburst on a black field                          | the sunburst      | B+    |
+| `lyanna-mormont`  | Her letter to Stannis (42) lying open, rolled at both ends, two short lines, seal broken | the writing       | B     |
+| `wylla-manderly`  | A girl seen from behind, her long braid down her back (dyed green, Davos III, 291)       | the braid         | B+    |
+| `barbrey-dustin`  | Her banner over Barrow Hall (Reek III, 304): crossed longaxes, the spiked crown between  | the crown         | B     |
+| `arnolf-karstark` | A folded letter sealed with the sunburst: Karhold's answer to Stannis (Jon I, 275)       | the sunburst seal | B+    |
+
+Stages:
+
+- `walda-frey`, 52 / 344, the show's alone: the balance knocked over, one pan
+  still hanging and the silver spilled from the other ("Home"). A book reader
+  keeps the standing balance.
+- `harald-karstark`, 59 / 344, the show's alone (his record's medium): the
+  banner fallen on the ground ("Battle of the Bastards").
+- `arnolf-karstark`, 55 / 304, the books' alone (his record's medium): a second
+  letter under the first, closed with a plain seal (the books' flayed man is too
+  fine for a seal at tile size), for the pact Roose reveals in Reek III.
+
+Steps checked with no stage: Sansa's roles (51, 54, 59) and Brienne's (51, 55)
+touch neither the hoop nor Oathkeeper; Ramsay's lordship (52), Roose's,
+Ramsay's, Rickon's, Osha's, Shaggydog's, the Greatjon's, the Smalljon's,
+Galbart's and Maege's ends are drawn already; Theon's escape (51 / 323, 54 /
+334), Jeyne Poole's road (292–334), Davos's cell and release (291, 301), Wyman
+Manderly's and Robett Glover's roles (291, 301), Asha's capture (314) and
+Stannis's march (334) are roles or states of the body; Wolkan's end of service
+(59) and Lyanna's, Wylla's and Barbrey's records have no later look within the
+stage.
