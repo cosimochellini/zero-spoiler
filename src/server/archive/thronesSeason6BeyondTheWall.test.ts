@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
-import type { DRAWINGS } from '~/data/series/game-of-thrones/art'
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season6 } from '~/data/series/game-of-thrones/records/season-6'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
+import { sidesOf } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -337,3 +338,98 @@ describe('the season’s leads', () => {
     )
   })
 })
+
+/** The reader at the end of this medium, who has reached all of it. */
+function atTheEnd(unit: Unit): Reader {
+  return unit === 'chapter' ?
+      reader('chapter', archive.series.chapterCeiling)
+    : reader('episode', archive.series.episodeCeiling)
+}
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1952).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === DRAWINGS[id])
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // No other step changes how the Night King looks inside the stage: his
+  // role and affiliation are filed at his gate (#1952).
+  it.each(byUnit(RECORDS))(
+    'keeps $id’s first drawing by $unit to the end of that medium',
+    ({ id, unit }) => {
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(drawingOf(character(id), atTheEnd(unit)).strokes).toStrictEqual(
+        DRAWINGS[id],
+      )
+    },
+  )
+})
+
+/**
+ * Every stage the group's drawing child adds (#1952), pinned by hand, with
+ * the medium the engine reads it in and its index among the record's
+ * stages. The three-eyed crow is killed in the cave in "The Door" (episode
+ * 55), the show's alone; the books' last chapter (344) only orders it.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  index: number
+  source: Unit
+}[] = [
+  {
+    id: 'three-eyed-crow',
+    episode: 55,
+    chapter: 344,
+    source: 'episode',
+    index: 0,
+  },
+]
+
+/** The drawing a reader sees just before a record's stage at this index. */
+function drawingBefore(id: keyof typeof DRAWINGS, index: number): unknown {
+  return index === 0 ? DRAWINGS[id] : REDRAWINGS[id]?.[index - 1]?.value
+}
+
+describe('the stages this test pins', () => {
+  it('gives the three-eyed crow the one stage this test pins, and no other', () => {
+    expect(REDRAWINGS['three-eyed-crow']).toHaveLength(1)
+  })
+
+  it('keeps the crow’s throne of roots whole for a reader of the books', () => {
+    expect(
+      drawingOf(character('three-eyed-crow'), atTheEnd('chapter')).strokes,
+    ).toStrictEqual(DRAWINGS['three-eyed-crow'])
+  })
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, index, before, reached }) => {
+    it.each(LOCALES)('at its pin, not one before, in %s', (locale) => {
+      const owner = character(id)
+      const stage = REDRAWINGS[id]?.[index]
+      const earlier = drawingBefore(id, index)
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, before, locale)).strokes,
+      ).toStrictEqual(earlier)
+      expect(
+        drawingOf(owner, readerFor(archive, reached, locale)).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)

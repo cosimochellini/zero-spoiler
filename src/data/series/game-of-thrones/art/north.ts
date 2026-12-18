@@ -657,20 +657,8 @@ const GREAT_ELK: Stroke[] = [
   shadow(84, 154, 50),
 ]
 
-/**
- * The three-eyed crow: a throne of weirwood roots in 3/4, its back, two
- * arms and the front edge of its seat, the roots coming down into it
- * from the cave's roof (its earth hatched) and forking into the ground,
- * the shadow under the seat hatched and one pale root winding down through
- * it the accent (#1779). Bran finds the old
- * man among the roots in "The Children" (episode 40); the books bring Bran
- * to him in the cave under the weirwoods in Bran II of A Dance with
- * Dragons (chapter 285), and the record opens where he teaches Bran, Bran
- * III (chapter 306). The seat is drawn empty, without the old man or any
- * bird: the media name him differently, and the roots tell nothing of who
- * he is.
- */
-const ROOT_SEAT: Stroke[] = [
+/** The throne of roots without its pale root, under both stages. */
+const ROOT_THRONE: Stroke[] = [
   { d: 'M6 16 Q80 6 154 16' },
   { d: 'M14 10 l6 -6 M36 8 l6 -6 M118 8 l6 -6 M140 10 l6 -6', role: 'ambient' },
   {
@@ -690,12 +678,65 @@ const ROOT_SEAT: Stroke[] = [
     d: 'M44 128 l6 -4 M58 130 l8 -5 M74 132 l8 -5 M90 133 l7 -4',
     role: 'ambient',
   },
+]
+
+/** The far root's hatching and the cave's floor, under both stages. */
+const ROOT_FLOOR: Stroke[] = [
+  { d: 'M110 58 l5 -3 M110 72 l5 -3 M114 104 l4 -3', role: 'ambient' },
+  { d: 'M4 152 H156', role: 'ambient', dashed: true },
+]
+
+/**
+ * The three-eyed crow: a throne of weirwood roots in 3/4, its back, two
+ * arms and the front edge of its seat, the roots coming down into it
+ * from the cave's roof (its earth hatched) and forking into the ground,
+ * the shadow under the seat hatched and one pale root winding down through
+ * it the accent (#1779). Bran finds the old
+ * man among the roots in "The Children" (episode 40); the books bring Bran
+ * to him in the cave under the weirwoods in Bran II of A Dance with
+ * Dragons (chapter 285), and the record opens where he teaches Bran, Bran
+ * III (chapter 306). The seat is drawn empty, without the old man or any
+ * bird: the media name him differently, and the roots tell nothing of who
+ * he is.
+ */
+const ROOT_SEAT: Stroke[] = [
+  ...ROOT_THRONE,
   {
     d: 'M88 12 Q80 30 90 50 Q98 68 86 84 Q74 98 84 110 Q92 120 76 125',
     role: 'accent',
   },
-  { d: 'M110 58 l5 -3 M110 72 l5 -3 M114 104 l4 -3', role: 'ambient' },
-  { d: 'M4 152 H156', role: 'ambient', dashed: true },
+  ...ROOT_FLOOR,
+]
+
+/**
+ * The Night King: his crystal falx stood on its point in the snow, the
+ * blade curving forward from a plain guard, its crystal faceted, the back
+ * face hatched; the accent is the edge. In "The Door" (episode 55), the
+ * episode that first names him, he leads the dead to the cave and carries
+ * the falx into it (Game of Thrones Wiki, Night King: a crystal falx in
+ * season 6, its blade curving forward unlike his lieutenants' straight
+ * ones). The hilt, the facets and the pose are by eye. The record is the
+ * show's alone.
+ */
+const CRYSTAL_FALX: Stroke[] = [
+  { d: 'M80 12 L86 19 L80 26 L74 19 Z' },
+  { d: 'M76 26 V54 M84 26 V54' },
+  { d: 'M76 31 l8 5 M76 39 l8 5 M76 47 l8 5', role: 'soft' },
+  { d: 'M62 60 L70 54 H92 L100 60 L92 64 H70 Z' },
+  { d: 'M72 64 L66 86 L67 108 L74 128 L88 144 L108 154' },
+  { d: 'M90 64 Q90 110 108 154', role: 'accent' },
+  { d: 'M81 64 L78 86 L80 110 L88 130 L104 150', role: 'soft' },
+  {
+    d: 'M66 86 L78 86 M67 108 L80 110 M74 128 L88 130 M72 64 L78 86 M90 84 L78 86',
+    role: 'soft',
+  },
+  { d: 'M68 96 l-6 4 M70 116 l-6 4 M78 136 l-6 4', role: 'ambient' },
+  { d: 'M10 150 Q48 142 84 148 Q122 154 150 144', role: 'ambient' },
+  {
+    d: 'M96 152 l-8 -8 M118 152 l8 -10 M124 156 l10 -2 M92 156 l-12 0',
+    role: 'soft',
+  },
+  shadow(98, 162, 40),
 ]
 
 /**
@@ -734,8 +775,9 @@ const SILVER_BALANCE: Stroke[] = [
  * The first season's northern household and bannermen (#1054), the second
  * stage's Winterfell and northern cast (#1473), the third stage's Myranda
  * (#1649), the fourth stage's Coldhands and three-eyed crow, Bran's road
- * beyond the Wall (#1760), and the fifth stage's Walda Frey (#1846, drawn
- * by #1854), keyed by record id.
+ * beyond the Wall (#1760), the fifth stage's Walda Frey (#1846, drawn
+ * by #1854), and the sixth stage's Night King (#1951, drawn by #1952),
+ * keyed by record id.
  */
 export const NORTH_DRAWINGS = {
   'hullen': HULLEN,
@@ -771,6 +813,7 @@ export const NORTH_DRAWINGS = {
   'coldhands': GREAT_ELK,
   'three-eyed-crow': ROOT_SEAT,
   'walda-frey': SILVER_BALANCE,
+  'night-king': CRYSTAL_FALX,
 } satisfies Drawings
 
 /** The northern household drawn again later in the story. */
@@ -1232,6 +1275,26 @@ export const northRedrawn: Redrawings = {
         ),
         ...moved(HUNTING_ARROW, 'translate(-14 56) rotate(16 100 92)'),
         { d: 'M8 166 H152', role: 'ambient', dashed: true },
+      ],
+    },
+  ],
+  'three-eyed-crow': [
+    // The pale root cut short under the roof, its length fallen to the
+    // floor under the empty seat: he is killed in the cave in "The Door"
+    // (episode 55). In the books he lives, so the stage is the show's alone
+    // and chapter 344 only orders it. How he dies is not drawn.
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...ROOT_THRONE,
+        {
+          d: 'M88 12 Q80 24 86 36 L90 40 M52 150 Q62 142 74 148 Q86 154 96 146 L102 144',
+          role: 'accent',
+        },
+        { d: 'M90 40 l-6 2', role: 'soft' },
+        ...ROOT_FLOOR,
       ],
     },
   ],

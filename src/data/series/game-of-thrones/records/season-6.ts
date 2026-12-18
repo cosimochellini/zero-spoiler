@@ -1783,7 +1783,7 @@ export const season6: ThronesSaga = {
         it: 'Il capo degli Estranei, al comando dell’esercito dei morti.',
         en: 'The leader of the White Walkers, at the head of the army of the dead.',
       },
-      visual: { art: 'night-king', tint: 'ice' },
+      visual: { art: 'night-king', tint: 'azure' },
     },
     // #1951 end.
     // #1957: Tyrion's road and the Golden Company, the books' alone. Each gate
