@@ -691,10 +691,10 @@ banishment and Olly's hanging. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
 Its Braavos group (#1953) files Lady Crane, the show's alone (55, ordered at
-344); her drawing waits for #1954. It steps Arya's role in both media: her sight
-given back (53 / 317), the books' acolyte (336), and in the show the actress she
-is sent to kill, her break with the temple, her return to her name and her
-revenge at the Twins. Its inventory is
+344); #1954 draws her, with her death (58) as a stage. It steps Arya's role in
+both media: her sight given back (53 / 317), the books' acolyte (336), and in
+the show the actress she is sent to kill, her break with the temple, her return
+to her name and her revenge at the Twins. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-braavos.md`.
 
 Its Winterfell and North group (#1949) files three records of each medium's
@@ -1187,9 +1187,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 292 redrawings of 208 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 293 redrawings of 209 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1643                                                                                    |
+| Dated timelines        | 1644                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |
