@@ -18,9 +18,9 @@ Kevan's epilogue in the books.
 - **Dated steps** pin both numbers and stop at episode 60 / chapter 344. A step
   one medium alone tells carries `source`; its other number only orders it: the
   chapter its episode adapts (the Game of Thrones Wiki's "In the books" lists:
-  "The Dance of Dragons" (48) and "Blood of My Blood" (56) list Cersei I, "The
-  Winds of Winter" (60) the Epilogue), or the episode that adapts a book
-  chapter.
+  "Hardhome" (48), "Mother's Mercy" (50) and "Blood of My Blood" (56) list
+  Cersei I, "The Winds of Winter" (60) the Epilogue), or the episode that adapts
+  a book chapter.
 - **The waiting pins** of the group's earlier records (Cersei's walk, Kevan's
   regency and death, Pycelle, Varys's book side, the show deaths at 60 already
   filed) are #1983's, listed in section 1 of
@@ -133,3 +133,30 @@ and "the septa who locked her in" / "la septa che l’ha chiusa dentro".
   Blood"; Dorne and the Reach, #1961, which files Randyll Tarly); Aerys II in
   Bran's visions (Beyond the Wall, #1951); Myrcella's funeral and the Dornish
   steps (#1961).
+
+## Relationships (#1963)
+
+23 owners get stage-6 snapshots: 53 show entries and 34 book entries, 252 new
+cards. Unella's and Robert Strong's are in `season-6.relationships.ts`; a
+returning owner's stay in the module that filed it, in a `kingsLanding6` block.
+The KL row of `STAGE_6_GROUPS` lists them;
+`thronesSeason6KingsLandingRelationships.test.ts` checks 96 steps, in both
+locales, at each pin and one before, and keeps each out of the other medium. Its
+helpers are in `src/test/thronesRelationships.ts`.
+
+Ordering: a show entry carries the Dance chapter its episode adapts (326 for 56,
+344 otherwise); a book entry carries the episode that adapts its chapter (48,
+50, 60), floored at the owner's episode gate (Unella's book entries sit at 51).
+
+Left to other groups: Jaime's show side from 57 (#1970), Varys's show side
+(#1968), Olenna's Dorne alliance at 60 (#1971), Petyr's show card on Lancel
+(#1965).
+
+Owner checks:
+
+- **Margaery's books custody**: the filing's "custody of Lord Tarly" at 326 is
+  not in A Wiki of Ice and Fire's Cersei I synopsis, which says only that the
+  High Septon admits the case against the Tyrell girls is weak. No card says she
+  left the sept; they say she awaits her trial.
+- **Varys's book page** now moves at the epilogue (344); the stage-5 road test
+  that kept it unchanged to the ceiling stops at 343.

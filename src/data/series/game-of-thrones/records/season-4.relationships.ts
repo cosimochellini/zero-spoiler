@@ -458,6 +458,30 @@ const kingsLanding5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, King's Landing (#1963): Taena's books snapshot at Cersei I (326),
+ * ordered at 48 as `season-6.relationships.ts` explains (A Wiki of Ice and
+ * Fire, Dance chapter 54).
+ */
+const kingsLanding6 = {
+  taeCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen mother, whom Taena left when the Faith took her. No longer regent, Cersei confesses some of her sins to the High Septon and awaits trial for the rest.',
+      it: 'La regina madre, che Taena ha lasciato quando la Fede l’ha arrestata. Non più reggente, Cersei confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
+    },
+  },
+  taeMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Young queen', it: 'Giovane regina' },
+    summary: {
+      en: 'Tommen’s young queen, awaiting her trial. The High Septon admits that the case against her is weak.',
+      it: 'La giovane regina di Tommen, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season4Relationships = {
   // King's Landing (#1763). Books only: Tyrion IX (chapter 210), the trial.
   // The show has no Taena; episode 36, its trial, only orders the entry.
@@ -516,6 +540,17 @@ export const season4Relationships = {
         kingsLanding5.taeCersei269,
         kingsLanding5.taeOrton269,
         kingsLanding5.taeMargaery269,
+      ],
+    },
+    // Stage 6 (#1963), books only: Cersei I (326).
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.taeCersei326,
+        kingsLanding6.taeMargaery326,
+        kingsLanding5.taeOrton269,
       ],
     },
   ],

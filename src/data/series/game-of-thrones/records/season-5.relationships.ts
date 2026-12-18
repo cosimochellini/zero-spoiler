@@ -2522,6 +2522,271 @@ const meereen = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, King's Landing (#1963): the stage-6 snapshots of the High
+ * Sparrow, Harys Swyft, Osney Kettleblack, Falyse Stokeworth, Orton
+ * Merryweather and the Blue Bard, ordered as `season-6.relationships.ts`
+ * explains. Facts from the Game of Thrones Wiki's season-6 episode pages and
+ * A Wiki of Ice and Fire's Dance chapters 54 and 65 and epilogue.
+ */
+const kingsLanding6 = {
+  // The High Sparrow, the show: "The Red Woman" (51) to "The Winds of
+  // Winter" (60), where he dies and keeps the cards he died with; the
+  // books: Cersei I (326) and Cersei II (337).
+  hsMargaery51: {
+    character: 'margaery-tyrell',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The young queen in his cells. He visits her: she must confess before she may see Loras, and he tells her she is on the right path.',
+      it: 'La giovane regina nelle sue celle. Va a trovarla: Margaery deve confessare prima di vedere Loras, e lui le dice che è sulla buona strada.',
+    },
+  },
+  hsUnella51: {
+    character: 'unella',
+    type: { en: 'Septa', it: 'Septa' },
+    summary: {
+      en: 'A septa of the Faith, who reads to Margaery of sin. He stops Unella when she moves to strike the queen, and says the septa at times takes her devotion too far.',
+      it: 'Una septa della Fede, che legge a Margaery passi sul peccato. Lui ferma Unella quando fa per colpire la regina, e dice che a volte la septa esagera con la devozione.',
+    },
+  },
+  hsCersei51: {
+    character: 'cersei-lannister',
+    type: { en: 'Penitent', it: 'Penitente' },
+    summary: {
+      en: 'The king’s mother, who confessed to lying with Lancel and denied the rest. After her walk of atonement she awaits her trial in the Red Keep.',
+      it: 'La madre del re, che ha confessato di essere andata a letto con Lancel e ha negato il resto. Dopo la camminata dell’espiazione attende il processo nella Fortezza Rossa.',
+    },
+  },
+  hsJaime52: {
+    character: 'jaime-lannister',
+    type: { en: 'Kingslayer', it: 'Sterminatore di Re' },
+    summary: {
+      en: 'The Lord Commander, who threatens him over Myrcella’s body in the Great Sept. The High Sparrow does not fear death: the sparrows are many, and together they could overthrow an empire.',
+      it: 'Il Lord Comandante, che lo minaccia davanti al corpo di Myrcella nel Grande Tempio di Baelor. L’Alto Passero non teme la morte: i passeri sono tanti, e insieme potrebbero rovesciare un impero.',
+    },
+  },
+  hsTommen53: {
+    character: 'tommen-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The young king, who comes in anger to ask that Cersei may visit Myrcella’s tomb. The High Sparrow refuses, speaks to him of the Mother’s love, and sends him away uncertain.',
+      it: 'Il giovane re, che viene arrabbiato a chiedere che Cersei possa visitare la tomba di Myrcella. L’Alto Passero rifiuta, gli parla dell’amore della Madre e lo rimanda indietro pieno di dubbi.',
+    },
+  },
+  hsMargaery54: {
+    character: 'margaery-tyrell',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The young queen. He tells her how he left a life of drink and lust to serve the poor, and lets her visit Loras.',
+      it: 'La giovane regina. Le racconta come abbia lasciato una vita di vino e lussuria per servire i poveri, e le permette di andare da Loras.',
+    },
+  },
+  hsLoras54: {
+    character: 'loras-tyrell',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The Knight of Flowers, broken in his cell as he awaits his trial.',
+      it: 'Il Cavaliere di Fiori, distrutto nella sua cella in attesa del processo.',
+    },
+  },
+  hsTommen56: {
+    character: 'tommen-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The young king, who visits Margaery in her cell and comes to agree with her about the High Sparrow. On the steps of the Great Sept Tommen announces that the Crown and the Faith are allies.',
+      it: 'Il giovane re, che va a trovare Margaery in cella e finisce per darle ragione sull’Alto Passero. Sui gradini del Grande Tempio di Baelor Tommen annuncia l’alleanza tra la Corona e la Fede.',
+    },
+  },
+  hsMargaery56: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The young queen, who has brought the king to the Faith. The High Sparrow calls off her walk of atonement.',
+      it: 'La giovane regina, che ha portato il re alla Fede. L’Alto Passero annulla la camminata dell’espiazione di Margaery.',
+    },
+  },
+  hsJaime56: {
+    character: 'jaime-lannister',
+    type: { en: 'Kingslayer', it: 'Sterminatore di Re' },
+    summary: {
+      en: 'The Lord Commander, who comes with the Tyrell army to free Margaery and Loras. The High Sparrow faces him down, and the king strips Jaime of his white cloak.',
+      it: 'Il Lord Comandante, che arriva con l’esercito Tyrell per liberare Margaery e Loras. L’Alto Passero gli tiene testa, e il re toglie a Jaime il mantello bianco.',
+    },
+  },
+  hsLoras60: {
+    character: 'loras-tyrell',
+    type: { en: 'Penitent', it: 'Penitente' },
+    summary: {
+      en: 'The Knight of Flowers, who confesses at his trial and gives up his name and Highgarden to serve the Faith. The sparrows carve the star into his brow.',
+      it: 'Il Cavaliere di Fiori, che al processo confessa e rinuncia al proprio nome e ad Alto Giardino per servire la Fede. I passeri gli incidono la stella sulla fronte.',
+    },
+  },
+  hsMargaery60: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The young queen, who warns him that Cersei’s absence is a trap. He does not listen, and the wildfire beneath the Great Sept burns them all.',
+      it: 'La giovane regina, che lo avverte che l’assenza di Cersei è una trappola. Lui non le dà ascolto, e l’altofuoco sotto il Grande Tempio di Baelor li brucia tutti.',
+    },
+  },
+  hsCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Accused', it: 'Accusata' },
+    summary: {
+      en: 'The king’s mother, who does not come to her trial.',
+      it: 'La madre del re, che non si presenta al processo.',
+    },
+  },
+  hsLancel60: {
+    character: 'lancel-lannister',
+    type: { en: 'Follower', it: 'Seguace' },
+    summary: {
+      en: 'A brother of the Faith Militant, whom he sends to fetch Cersei. Lancel never comes back from the tunnels under the sept.',
+      it: 'Un confratello del Credo Militante, che manda a prendere Cersei. Lancel non torna più dai cunicoli sotto il tempio.',
+    },
+  },
+  hsCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Penitent', it: 'Penitente' },
+    summary: {
+      en: 'The queen mother, no longer regent. She confesses to him that she bedded Lancel and the Kettleblacks, and denies the rest. He will still have her tried, before the Faith or by combat.',
+      it: 'La regina madre, non più reggente. Gli confessa di essere andata a letto con Lancel e con i Kettleblack, e nega il resto. Lui vuole comunque processarla, davanti alla Fede o con un processo per combattimento.',
+    },
+  },
+  hsMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Accused', it: 'Accusata' },
+    summary: {
+      en: 'The young queen, whom he will still try, though he admits that the case against her is weak.',
+      it: 'La giovane regina, che processerà comunque, pur ammettendo che le accuse contro di lei sono deboli.',
+    },
+  },
+  hsUnella326: {
+    character: 'unella',
+    type: { en: 'Septa', it: 'Septa' },
+    summary: {
+      en: 'A septa who keeps Cersei in her cell. He has Unella stay to record Cersei’s confession.',
+      it: 'Una septa che sorveglia Cersei in cella. Lui fa restare Unella per mettere per iscritto la confessione di Cersei.',
+    },
+  },
+  hsCersei337: {
+    character: 'cersei-lannister',
+    type: { en: 'Penitent', it: 'Penitente' },
+    summary: {
+      en: 'The queen mother, who confessed some of her sins to him. As penance she walks naked from the Great Sept to the Red Keep, where she awaits her trial.',
+      it: 'La regina madre, che gli ha confessato alcuni peccati. Per penitenza va nuda dal Grande Tempio di Baelor alla Fortezza Rossa, dove attende il processo.',
+    },
+  },
+  // Harys, books only: Cersei I (326) and the epilogue (344).
+  harKevan326: {
+    character: 'kevan-lannister',
+    type: { en: 'Son-in-law', it: 'Genero' },
+    summary: {
+      en: 'Cersei’s uncle and Harys’s son-in-law, now Lord Regent.',
+      it: 'Lo zio di Cersei e genero di Harys, ora lord reggente.',
+    },
+  },
+  harCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, no longer regent, who counts Harys among those who betrayed her. She confesses some of her sins to the High Septon and awaits trial for the rest.',
+      it: 'La regina madre, non più reggente, che annovera Harys tra chi l’ha tradita. Confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
+    },
+  },
+  harMace326: {
+    character: 'mace-tyrell',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Lord Tyrell, now Hand of the King.',
+      it: 'Lord Tyrell, ora Primo Cavaliere del re.',
+    },
+  },
+  harPycelle326: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, whom Cersei counts, with Harys, among those who betrayed her.',
+      it: 'Il Gran Maestro, che Cersei annovera, insieme a Harys, tra chi l’ha tradita.',
+    },
+  },
+  harKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Son-in-law', it: 'Genero' },
+    summary: {
+      en: 'His son-in-law, the Lord Regent, who suggests Harys go to the Iron Bank in Braavos in person. That night Varys kills Kevan.',
+      it: 'Il genero, lord reggente, che suggerisce a Harys di andare di persona alla Banca di Ferro di Braavos. Quella notte Varys uccide Kevan.',
+    },
+  },
+  harPycelle344: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, whose plan to buy off the Golden Company Harys rejects: the treasury is nearly empty. That night Kevan finds Pycelle dead.',
+      it: 'Il Gran Maestro, di cui Harys respinge l’idea di comprare la Compagnia Dorata: il tesoro è quasi vuoto. Quella notte Kevan trova Pycelle morto.',
+    },
+  },
+  // Osney, books only: Cersei I (326).
+  osnCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he named', it: 'Regina che ha accusato' },
+    summary: {
+      en: 'The queen mother, no longer regent. She confesses to the High Septon that she bedded Lancel and the Kettleblacks, but denies having the old High Septon killed.',
+      it: 'La regina madre, non più reggente. Confessa all’Alto Septon di essere andata a letto con Lancel e con i Kettleblack, ma nega di aver fatto uccidere il vecchio Alto Septon.',
+    },
+  },
+  osnMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen he accused', it: 'Regina che ha accusato' },
+    summary: {
+      en: 'Tommen’s young queen, whom Osney accused. The High Septon now admits that the case against her is weak.',
+      it: 'La giovane regina di Tommen, che Osney ha accusato. L’Alto Septon ora ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+  // Falyse, Orton and the Blue Bard, books only: Cersei I (326), where
+  // Cersei is no longer regent and Margaery leaves the Great Sept.
+  falCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother who handed Falyse to Qyburn, no longer regent. She confesses some of her sins to the High Septon and awaits trial for the rest.',
+      it: 'La regina madre che ha consegnato Falyse a Qyburn, non più reggente. Confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
+    },
+  },
+  ortCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen mother, whose court Orton fled when the Faith took her. No longer regent, Cersei confesses some of her sins to the High Septon and awaits trial for the rest.',
+      it: 'La regina madre, dalla cui corte Orton è fuggito quando la Fede l’ha arrestata. Non più reggente, Cersei confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
+    },
+  },
+  ortMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'Tommen’s young queen, awaiting her trial. The High Septon admits that the case against her is weak.',
+      it: 'La giovane regina di Tommen, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+  bbCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Accuser', it: 'Accusatrice' },
+    summary: {
+      en: 'The queen mother, no longer regent. She confesses some of her sins to the High Septon and denies bearing false witness against Margaery.',
+      it: 'La regina madre, non più reggente. Confessa all’Alto Septon alcuni peccati e nega di aver testimoniato il falso contro Margaery.',
+    },
+  },
+  bbMargaery326: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen he sings for', it: 'Regina per cui canta' },
+    summary: {
+      en: 'The young queen, awaiting her trial. The High Septon admits that the case against her is weak.',
+      it: 'La giovane regina, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -2600,6 +2865,105 @@ export const season5Relationships = {
         kingsLanding.hsTommen262,
       ],
     },
+    // Stage 6 (#1963), the show: "The Red Woman" (51) to "The Winds of
+    // Winter" (60), where he dies; the books: Cersei I (326) and Cersei II
+    // (337).
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.hsMargaery51,
+        kingsLanding6.hsUnella51,
+        kingsLanding6.hsCersei51,
+        kingsLanding.hsLoras46,
+        kingsLanding.hsLancel47,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.hsJaime52,
+        kingsLanding6.hsMargaery51,
+        kingsLanding6.hsUnella51,
+        kingsLanding6.hsCersei51,
+        kingsLanding.hsLoras46,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.hsTommen53,
+        kingsLanding6.hsJaime52,
+        kingsLanding6.hsMargaery51,
+        kingsLanding6.hsUnella51,
+        kingsLanding6.hsCersei51,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.hsMargaery54,
+        kingsLanding6.hsTommen53,
+        kingsLanding6.hsJaime52,
+        kingsLanding6.hsLoras54,
+        kingsLanding6.hsCersei51,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding6.hsTommen56,
+        kingsLanding6.hsMargaery56,
+        kingsLanding6.hsJaime56,
+        kingsLanding6.hsLoras54,
+        kingsLanding.hsOlenna47,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.hsLoras60,
+        kingsLanding6.hsMargaery60,
+        kingsLanding6.hsCersei60,
+        kingsLanding6.hsLancel60,
+        kingsLanding6.hsTommen56,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.hsCersei326,
+        kingsLanding6.hsMargaery326,
+        kingsLanding6.hsUnella326,
+        kingsLanding.hsOsney269,
+        kingsLanding.hsTommen262,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'chapter',
+      value: [
+        kingsLanding6.hsCersei337,
+        kingsLanding6.hsMargaery326,
+        kingsLanding6.hsUnella326,
+        kingsLanding.hsOsney269,
+        kingsLanding.hsTommen262,
+      ],
+    },
   ],
   // Books only: Cersei IV (243), his gate; Cersei IX (265), the false
   // confession; Cersei X (269), the scourge.
@@ -2635,6 +2999,18 @@ export const season5Relationships = {
         kingsLanding.osnHighSparrow269,
         kingsLanding.osnCersei269,
         kingsLanding.osnMargaery269,
+        kingsLanding.osnOsmund269,
+      ],
+    },
+    // Stage 6 (#1963), books only: Cersei I (326).
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.osnCersei326,
+        kingsLanding6.osnMargaery326,
+        kingsLanding.osnHighSparrow269,
         kingsLanding.osnOsmund269,
       ],
     },
@@ -2716,6 +3092,17 @@ export const season5Relationships = {
         kingsLanding.ortMargaery269,
       ],
     },
+    // Stage 6 (#1963), books only: Cersei I (326).
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.ortMargaery326,
+        kingsLanding6.ortCersei326,
+        kingsLanding.ortTaena269,
+      ],
+    },
   ],
   // Books only: Cersei IV (243), his gate; Cersei IX (265), the demotion;
   // Cersei X (269), the new council.
@@ -2752,6 +3139,29 @@ export const season5Relationships = {
         kingsLanding.harKevan269,
         kingsLanding.harOrton269,
         kingsLanding.harAurane269,
+      ],
+    },
+    // Stage 6 (#1963), books only: Cersei I (326) and the epilogue (344).
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.harKevan326,
+        kingsLanding6.harCersei326,
+        kingsLanding6.harMace326,
+        kingsLanding6.harPycelle326,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.harKevan344,
+        kingsLanding6.harPycelle344,
+        kingsLanding6.harMace326,
+        kingsLanding6.harCersei326,
       ],
     },
   ],
@@ -2823,6 +3233,19 @@ export const season5Relationships = {
         kingsLanding.falLollys250,
       ],
     },
+    // Stage 6 (#1963), books only: Cersei I (326).
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.falCersei326,
+        kingsLanding.falQyburn258,
+        kingsLanding.falBalman258,
+        kingsLanding.falBronn258,
+        kingsLanding.falLollys250,
+      ],
+    },
   ],
   // Books only: Cersei V (250), his gate; Cersei VII (258), where Falyse
   // tells of his death. His page keeps the cards he died with.
@@ -2869,6 +3292,18 @@ export const season5Relationships = {
         kingsLanding.bbHighSparrow269,
         kingsLanding.bbCersei269,
         kingsLanding.bbMargaery269,
+        kingsLanding.bbQyburn269,
+      ],
+    },
+    // Stage 6 (#1963), books only: Cersei I (326).
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding6.bbCersei326,
+        kingsLanding6.bbMargaery326,
+        kingsLanding.bbHighSparrow269,
         kingsLanding.bbQyburn269,
       ],
     },
