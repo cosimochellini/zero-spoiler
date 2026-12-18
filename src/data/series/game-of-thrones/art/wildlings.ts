@@ -441,8 +441,96 @@ const WRENCHED_GATE: Stroke[] = [
 ]
 
 /**
- * The wildlings of the second season (#1474), the third (#1646) and the
- * fourth stage's Mag the Mighty (#1760), keyed by record id.
+ * Wun Weg Wun Dar Wun: his oaken maul stood on its stone head, the haft
+ * bound into the stone with thongs, for the giant Jon finds in the
+ * weirwood grove in Jon VII of A Dance with Dragons (chapter 307) and
+ * names in Jon VIII (chapter 311), his gate. A Wiki of Ice and Fire (Wun
+ * Weg Wun Dar Wun, citing Chapter 35) gives the maul a six-foot oaken haft
+ * and a stone head the size of a loaf of bread. The binding, the knots and
+ * the stone's shape are drawn by eye. The accent is the stone head; its far
+ * side is hatched. The record is the books'.
+ */
+const GIANT_MAUL: Stroke[] = [
+  { d: 'M77 112 L90 28 Q95 21 101 29 L88 114' },
+  { d: 'M87 48 q3 4 0 8 M83 76 q3 4 0 8', role: 'soft' },
+  { d: 'M76 104 L90 107 M77 98 L91 101 M78 92 L92 95', role: 'soft' },
+  { d: 'M44 148 Q40 124 58 116 H100 Q116 120 114 148 Z', role: 'accent' },
+  { d: 'M58 116 Q66 106 80 106 H110 Q124 108 126 124 V138 Q124 146 114 148' },
+  { d: 'M100 116 Q110 112 116 110', role: 'soft' },
+  { d: 'M117 124 l5 -3 M117 132 l5 -3 M117 140 l5 -3', role: 'ambient' },
+  { d: 'M20 150 H140', role: 'ambient', dashed: true },
+  shadow(84, 156, 46),
+]
+
+/**
+ * Sigorn: his bronze sword stood on its point in a bank of snow, a leaf of
+ * a blade under a plain bar guard, for the new Magnar of Thenn, Styr's son,
+ * who wields a bronze sword in Jon X of A Dance with Dragons (chapter 321),
+ * his gate (A Wiki of Ice and Fire, Sigorn, citing Chapter 49). The blade's
+ * leaf shape, the guard and the pommel are drawn by eye. The accent is the
+ * blade; its far half is hatched. The record is the books'.
+ */
+const BRONZE_SWORD: Stroke[] = [
+  { d: circle(80, 26, 6) },
+  { d: 'M76 32 H84 V54 H76 Z' },
+  { d: 'M76 38 L84 41 M76 44 L84 47 M76 50 L84 53', role: 'soft' },
+  { d: 'M62 54 H98 V60 H62 Z' },
+  {
+    d: 'M75 60 Q64 92 72 120 L76 134 M85 60 Q96 92 88 120 L84 134',
+    role: 'accent',
+  },
+  { d: 'M80 62 V132', role: 'soft' },
+  {
+    d: 'M88 76 l4 -3 M90 90 l4 -3 M90 104 l4 -3 M88 118 l4 -3',
+    role: 'ambient',
+  },
+  { d: 'M22 146 Q46 130 70 134 Q80 136 90 134 Q114 130 138 146' },
+  { d: 'M30 152 Q60 146 80 150 Q104 146 130 152', role: 'soft' },
+  { d: 'M24 146 H136', role: 'ambient', dashed: true },
+  shadow(80, 158, 44),
+]
+
+/**
+ * Gerrick Kingsblood: the ermine half-cape over a velvet doublet, hung from
+ * a peg, the clothes that were Stannis's and that Queen Selyse has him
+ * dressed in when she hails him King of the Wildlings in Jon XIII of A
+ * Dance with Dragons (chapter 341), his gate (A Wiki of Ice and Fire,
+ * Gerrick Kingsblood: green velvets and an ermine half-cape, citing Chapter
+ * 69). The cut, the clasp, the buttons and the ermine's tails are drawn by
+ * eye. The accent is the green velvet doublet; the ermine half-cape over
+ * it is plain ink. The record is the books'.
+ */
+const ERMINE_HALF_CAPE: Stroke[] = [
+  { d: circle(80, 26, 3) },
+  { d: 'M72 40 L80 29 L88 40', role: 'soft' },
+  {
+    d: 'M60 50 L44 56 L34 112 L44 114 L50 80 V148 H110 V80 L116 114 L126 112 L116 56 L100 50',
+    role: 'accent',
+  },
+  { d: 'M64 42 Q80 50 96 42 Q122 50 126 86 Q80 98 34 86 Q38 50 64 42 Z' },
+  { d: 'M64 42 Q62 50 66 54 Q80 58 94 54 Q98 50 96 42' },
+  { d: `${ellipse(80, 56, 3, 2.5)} M78 58 L72 66 M82 58 L88 66`, role: 'soft' },
+  {
+    d: 'M50 64 v6 M70 66 v6 M92 66 v6 M110 64 v6 M44 78 v6 M60 80 v6 M100 80 v6 M116 78 v6',
+    role: 'soft',
+  },
+  {
+    d: dots([
+      [80, 104],
+      [80, 116],
+      [80, 128],
+      [80, 140],
+    ]),
+    role: 'soft',
+  },
+  { d: 'M104 100 l4 -3 M104 116 l4 -3 M104 132 l4 -3', role: 'ambient' },
+  shadow(80, 156, 40),
+]
+
+/**
+ * The wildlings of the second season (#1474), the third (#1646), the
+ * fourth stage's Mag the Mighty (#1760) and the sixth stage's Wun Weg Wun
+ * Dar Wun, Sigorn and Gerrick Kingsblood (#1948), keyed by record id.
  */
 export const WILDLING_DRAWINGS = {
   'craster': CRASTER_AXE,
@@ -457,6 +545,9 @@ export const WILDLING_DRAWINGS = {
   'val': VAL_BRAID,
   'jarl': JARL_ROPE,
   'mag-the-mighty': MAMMOTH,
+  'wun-weg-wun-dar-wun': GIANT_MAUL,
+  'sigorn': BRONZE_SWORD,
+  'gerrick-kingsblood': ERMINE_HALF_CAPE,
 } satisfies Drawings
 
 /** The wildlings drawn again later in the story. */

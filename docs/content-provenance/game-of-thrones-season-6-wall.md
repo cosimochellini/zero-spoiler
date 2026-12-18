@@ -41,8 +41,8 @@ checks, the rest omitted or left to another group.
 ## Filed
 
 Gates as episode / site chapter. Each record is the books' alone: its episode
-only orders it. Each shows the placeholder bust (`PERSON`) until #1948 draws it,
-and is `pending` → #1964 in the relationship registry.
+only orders it. Each has its own drawing (#1948, below), and is `pending` →
+#1964 in the relationship registry.
 
 | Record                     | Books gate and naming                                                                    | Lower points (owner check)                                   |
 | -------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
@@ -133,3 +133,34 @@ no field; Edd's book posting to Long Barrow (307) is an owner check, not filed.
 - A minor: Gilly's son, called Monster.
 - Other groups' records: Sansa, Brienne, Lyanna Mormont and the battle at
   Winterfell (#1949).
+
+## Drawings (#1948)
+
+Each record's placeholder bust is replaced by a drawing of its own; the group's
+two deaths in the stage are drawn as stages. Neither the books nor the episodes
+were viewed: every shape is drawn by eye from A Wiki of Ice and Fire's character
+pages (cached, Alys's read through the Firecrawl tool) and the Game of Thrones
+Wiki's Olly and "Oathbreaker" pages.
+
+| Record                     | File           | Drawing                                                     | Accent     |
+| -------------------------- | -------------- | ----------------------------------------------------------- | ---------- |
+| `wun-weg-wun-dar-wun`      | `wildlings.ts` | His oaken maul stood on its stone head (Jon VII, 307)       | stone head |
+| `leathers`                 | `wall.ts`      | His stone axe, the blade lashed to the haft (Jon VIII, 311) | blade edge |
+| `alys-karstark`            | `wall.ts`      | The burning ditch of her wedding (Jon X, 321)               | flame      |
+| `sigorn`                   | `wildlings.ts` | His bronze sword stood in the snow (Jon X, 321)             | blade      |
+| `patrek-of-kings-mountain` | `wall.ts`      | His surcoat with the blue star on a peg, his sword drawn    | star       |
+| `gerrick-kingsblood`       | `wildlings.ts` | The ermine half-cape over a velvet doublet (Jon XIII, 341)  | doublet    |
+
+Stages:
+
+- Patrek, 57 / 341, the books' alone: the surcoat fallen flat on the ground and
+  the sword dropped before it (Jon XIII).
+- Olly, 53 / 344, the show's alone: the shield fallen flat and the practice
+  sword lying before it, the mutiny's dagger gone ("Oathbreaker").
+
+Gerrick's tint moves from red to green, the velvet doublet that takes the
+accent: the drawing has no red mark (owner check). Alys's moves from ivory to
+orange, for the flame. Checked with no stage: the role steps of Jon, Edd, Davos,
+Melisandre, Tormund, Val and Cotter Pyke; Val's release at 311 (her captivity
+was never drawn); Jon's return (52) and the stage-5 and earlier deaths, already
+drawn.

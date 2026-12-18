@@ -46,8 +46,8 @@ records stepped.
 ## Filed
 
 Gates as episode / site chapter. A `source` record gives the other number only
-to order it. Both new records show the placeholder bust until the drawing child
-(#1946) draws them, and are `pending` → #1963 in the relationship registry.
+to order it. Both new records are drawn by #1946 (see Drawings below), and are
+`pending` → #1963 in the relationship registry.
 
 | Record                       | Show                                                                                                                                                                                                                    | Books                                                                                                                                                                                     |
 | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -93,6 +93,29 @@ Not stepped here:
   Tommen's ban on trial by combat (58) changes no field.
 - **Lancel and Loras**: Lancel stays sworn to the Faith Militant; Loras's
   confession at 60 falls in the episode of his death.
+
+## Drawings (#1946)
+
+In `art/court.ts`, with the stages in `court.ts` and `south.ts`; the sheet is
+`docs/media/thrones-stage6-kings-landing-drawings.png`. Neither the episodes nor
+the books were viewed, and every shape is drawn by eye.
+
+| Record             | Drawing or stage                                                                                                                              | Pair                |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| `unella`           | The hand bell she rings on Cersei's walk ("Mother's Mercy"), standing on a closed book of the Faith; she reads scripture at Margaery (51, 54) | gate                |
+| `robert-strong`    | A closed white greathelm, domed, one eye slit, seven silk plumes from its crest (A Wiki of Ice and Fire, Robert Strong, from Cersei II)       | gate                |
+| `high-sparrow`     | His death: the bowl knocked over on its side, the soup spilt, the ladle thrown down                                                           | 60, show only (344) |
+| `cersei-lannister` | Her crowning: the crown standing whole again on the Iron Throne's seat, its blades behind; her fall at 72 becomes her third stage             | 60, show only (344) |
+
+Steps checked with no stage: Unella's capture (60, show) and the Kettleblacks'
+seizure (Osmund, 344, books) are states of the body; Margaery's release (56
+/ 326) ends a captivity; the offices (Cersei stripped of the regency, 326;
+Tommen allied with the Faith, 56; Mace as Hand, 326; Qyburn as Hand of the
+Queen, 60; Harys as master of coin, 344; Kevan's book regency) change nothing
+anyone holds in a drawing; Robert Strong opens at his last step. The other
+deaths of the group at 60 (Kevan, Pycelle, Lancel, Loras, Mace, Margaery,
+Tommen) and Varys's book stage at 344 were drawn before (#1983 and earlier), and
+the Great Sept's ruin is the place's stage.
 
 ## Earlier stories reworded
 

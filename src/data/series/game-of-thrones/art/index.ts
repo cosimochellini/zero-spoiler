@@ -162,8 +162,7 @@ const GOBLET: Stroke[] = [
 
 /**
  * What a sixth-stage person shows until its drawing child draws it (#1942,
- * #1946 for King's Landing, #1948 for the Wall, #1950 for Winterfell and the
- * North):
+ * one drawing child for each cast group):
  * a bust with a blank head and no face, the collar in the record's tint. It
  * stands for nobody, so it tells a reader nothing.
  */
@@ -219,12 +218,15 @@ const PERSON: Stroke[] = [
  * `essos.ts` (#1855). Its Riverlands and Iron Islands cast (#1849) is drawn
  * by #1857: Hyle Hunt, Nimble Dick, with his grave, Genna Lannister, Emmon
  * Frey and Daven Lannister in `riverlands.ts`, and Euron Greyjoy in
- * `ironborn.ts`. The sixth stage's Braavos cast (#1953), Lady Crane, is
- * drawn in `braavos.ts` (#1954). Its King's Landing (#1945), Wall (#1947),
- * Winterfell and North (#1949), beyond the Wall (#1951), Meereen (#1955),
- * Tyrion's road (#1957) and Dorne and Reach (#1961) casts show `PERSON`
- * until their drawing children (#1946, #1948, #1950, #1952, #1956, #1958,
- * #1962) draw them.
+ * `ironborn.ts`. The sixth stage's King's Landing cast (#1945) is drawn in
+ * `court.ts` (#1946). Its Wall cast (#1947) is drawn by #1948: Leathers,
+ * Alys Karstark and Patrek of King's Mountain in `wall.ts`, and Wun Weg Wun
+ * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its Winterfell
+ * and North cast (#1949) is drawn in `north.ts` by #1950, and its Braavos
+ * cast (#1953), Lady Crane, in `braavos.ts` by #1954. Its beyond the Wall
+ * (#1951), Meereen (#1955), Tyrion's road (#1957) and Dorne and Reach
+ * (#1961) casts show `PERSON` until their drawing children (#1952, #1956,
+ * #1958, #1962) draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -250,23 +252,6 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
-  // #1945: the sixth stage's King's Landing cast, until #1946 draws it.
-  'unella': PERSON,
-  'robert-strong': PERSON,
-  // #1947: the sixth stage's Wall cast, until #1948 draws it.
-  'wun-weg-wun-dar-wun': PERSON,
-  'leathers': PERSON,
-  'alys-karstark': PERSON,
-  'sigorn': PERSON,
-  'patrek-of-kings-mountain': PERSON,
-  'gerrick-kingsblood': PERSON,
-  // #1949: the sixth stage's Winterfell and North cast, until #1950 draws it.
-  'wolkan': PERSON,
-  'harald-karstark': PERSON,
-  'lyanna-mormont': PERSON,
-  'wylla-manderly': PERSON,
-  'barbrey-dustin': PERSON,
-  'arnolf-karstark': PERSON,
   // #1951: the sixth stage's cast beyond the Wall, until #1952 draws it.
   'night-king': PERSON,
   // #1955: the sixth stage's Meereen and Dothraki cast, until #1956 draws it.
