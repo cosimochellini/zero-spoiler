@@ -1114,10 +1114,11 @@ const LUTE_AND_BOOTS: Stroke[] = [
 
 /**
  * Unella: the hand bell she rings behind Cersei on the walk of atonement,
- * crying "Shame", in "Mother's Mercy" (episode 50), standing on the closed
- * book of the Faith she reads at Margaery in her cell, in "The Red Woman"
- * (episode 51), where the show first names her, and in "Book of the
- * Stranger" (episode 54). The books name her in Cersei I of A Dance with
+ * crying "Shame", in "Mother's Mercy" (episode 50), standing on a closed
+ * book of the Faith: she reads The Seven-Pointed Star at Margaery in her
+ * cell in "The Red Woman" (episode 51), where the show first names her,
+ * and the Book of the Stranger is the one named, in the episode of that
+ * name (episode 54). The books name her in Cersei I of A Dance with
  * Dragons (chapter 326), where she guards Cersei and records her
  * confession. The far side of the bell and of the book is hatched; the
  * accent is the bell's lip.
@@ -1139,7 +1140,8 @@ const SHAME_BELL: Stroke[] = [
 ]
 
 /**
- * Robert Strong: a closed greathelm in 3/4, enamelled white, with seven
+ * Robert Strong: a closed greathelm in 3/4, enamelled white, its crown
+ * tapering to a low dome and its face cut by one open eye slit, with seven
  * silk plumes streaming from its crest in the colours of the Faith, as
  * Cersei II of A Dance with Dragons (chapter 337) describes the giant
  * knight who lifts Cersei at the end of her walk. The helm never comes
@@ -1147,10 +1149,16 @@ const SHAME_BELL: Stroke[] = [
  * hatched; the accent is the plumes.
  */
 const PLUMED_GREATHELM: Stroke[] = [
-  { d: 'M48 80 L54 62 Q78 54 102 60 L110 78 V128 Q80 140 48 128 Z' },
-  { d: 'M54 62 Q60 70 86 70 Q100 68 102 60 M86 70 V137', role: 'soft' },
-  { d: 'M48 92 Q66 98 82 98 M90 98 Q102 96 110 92' },
-  { d: 'M48 100 Q66 106 82 106 M90 106 Q102 104 110 100', role: 'soft' },
+  {
+    d: 'M50 130 L53 90 Q55 70 66 60 Q82 48 98 58 Q106 68 107 90 L110 130 Q80 142 50 130 Z',
+  },
+  {
+    d: 'M66 60 Q70 67 88 66 Q96 64 98 58 M88 66 V93 M88 104 V137',
+    role: 'soft',
+  },
+  {
+    d: 'M58 96 Q72 100 88 99 Q98 98 104 95 L104 99 Q98 102 88 103 Q72 104 58 100 Z',
+  },
   {
     d: dots([
       [96, 116],
@@ -1160,12 +1168,12 @@ const PLUMED_GREATHELM: Stroke[] = [
     ]),
     role: 'soft',
   },
-  { d: 'M78 56 V48 H86 V56' },
+  { d: 'M78 54 V48 H86 V54' },
   {
     d: 'M82 48 Q96 22 120 26 M82 48 Q100 28 126 36 M82 48 Q104 34 132 48 M82 48 Q106 40 134 62 M82 48 Q106 46 134 76 M82 48 Q104 52 130 90 M82 48 Q102 58 124 102',
     role: 'accent',
   },
-  { d: 'M54 133 L50 146 Q80 156 110 146 L106 133' },
+  { d: 'M52 134 L48 146 Q80 156 112 146 L108 134' },
   { d: 'M24 150 H136', role: 'ambient', dashed: true },
   shadow(80, 156, 44),
 ]

@@ -100,12 +100,12 @@ In `art/court.ts`, with the stages in `court.ts` and `south.ts`; the sheet is
 `docs/media/thrones-stage6-kings-landing-drawings.png`. Neither the episodes nor
 the books were viewed, and every shape is drawn by eye.
 
-| Record             | Drawing or stage                                                                                                                     | Pair                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------- |
-| `unella`           | The hand bell she rings on Cersei's walk ("Mother's Mercy"), standing on the closed book of the Faith she reads at Margaery (51, 54) | gate                |
-| `robert-strong`    | A closed white greathelm with seven silk plumes streaming from its crest (A Wiki of Ice and Fire, Robert Strong, from Cersei II)     | gate                |
-| `high-sparrow`     | His death: the bowl knocked over on its side, the soup spilt, the ladle thrown down                                                  | 60, show only (344) |
-| `cersei-lannister` | Her crowning: the crown standing whole again under the Iron Throne's fan of blades; her fall at 72 becomes her third stage           | 60, show only (344) |
+| Record             | Drawing or stage                                                                                                                              | Pair                |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| `unella`           | The hand bell she rings on Cersei's walk ("Mother's Mercy"), standing on a closed book of the Faith; she reads scripture at Margaery (51, 54) | gate                |
+| `robert-strong`    | A closed white greathelm, domed, one eye slit, seven silk plumes from its crest (A Wiki of Ice and Fire, Robert Strong, from Cersei II)       | gate                |
+| `high-sparrow`     | His death: the bowl knocked over on its side, the soup spilt, the ladle thrown down                                                           | 60, show only (344) |
+| `cersei-lannister` | Her crowning: the crown standing whole again on the Iron Throne's seat, its blades behind; her fall at 72 becomes her third stage             | 60, show only (344) |
 
 Steps checked with no stage: Unella's capture (60, show) and the Kettleblacks'
 seizure (Osmund, 344, books) are states of the body; Margaery's release (56
