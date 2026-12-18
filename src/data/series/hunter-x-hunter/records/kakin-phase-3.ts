@@ -489,6 +489,7 @@ const FILINGS: Filing[] = [
   },
   {
     id: 'ridge',
+    later: { nen: [{ ...at(414), value: 'unknown' }] },
     chapter: 383,
     name: { it: 'Ridge', en: 'Ridge' },
     summary: {

@@ -574,9 +574,13 @@ Licensed pages, drawing frames and Italian ability names remain unverified.
 - Terebellum and Yokotani use their abilities at 399, after the type captions
   at 394. Longhi shows aura at 400 and Beyond’s seal is visible at 401.
 - Tevelares, Quorolle and Daemon show aura together at 405. Chapter 391 gives
-  the first two types. Biscuit notices Saquelle’s aura change at 415. Balsamilco
-  and Coventoba use Gyo at 417. The chapter 373 synopsis identifies Furykov and
-  Wolfe outside the door, in conflict with Balsamilco’s profile.
+  the first two types.
+- Ridge and Kanjidol both surround themselves with aura before they fight in
+  [414](https://hunterxhunter.fandom.com/wiki/Chapter_414). Neither type is
+  stated.
+- Biscuit notices Saquelle’s aura change at 415. Balsamilco and Coventoba use
+  Gyo at 417. The chapter 373 synopsis identifies Furykov and Wolfe outside the
+  door, in conflict with Balsamilco’s profile.
 - No demonstrated use by Borksen despite her type at 408. Sodom describes his
   power but the abduction happens off page.
 

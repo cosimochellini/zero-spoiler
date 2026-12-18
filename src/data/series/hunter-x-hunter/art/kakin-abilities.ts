@@ -448,6 +448,7 @@ export const KAKIN_ABILITY_DRAWINGS = {
   'body-and-soul': [
     {
       d: 'M12 128 L48 108 L64 80 Q68 72 76 74 L110 84 Q118 88 114 98 L108 108 Q106 114 100 114 L94 124 Q92 128 84 128 Q80 140 58 140 L24 158',
+      role: 'accent',
     },
     {
       d: 'M48 108 Q60 116 58 140 M100 114 L84 110 M96 102 L104 84 M84 98 L92 80 M72 94 L80 76',
@@ -457,7 +458,7 @@ export const KAKIN_ABILITY_DRAWINGS = {
     { d: 'M32 146 l10 -10 M44 142 l8 -8 M66 134 l6 -6', role: 'ambient' },
     {
       d: 'M108 62 Q118 48 110 34 M122 70 Q140 48 126 26 M136 78 Q156 54 144 32',
-      role: 'accent',
+      role: 'ambient',
     },
     shadow(74, 174, 50),
   ],

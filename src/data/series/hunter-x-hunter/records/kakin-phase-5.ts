@@ -617,6 +617,7 @@ const FILINGS: Filing[] = [
     affiliation: BENJAMIN_ARMY,
     // Tied up by Ridge once martial law begins (415).
     later: {
+      nen: [{ ...at(414), value: 'unknown' }],
       status: [
         { ...at(386), value: 'alive' },
         { ...at(415), value: 'captured' },

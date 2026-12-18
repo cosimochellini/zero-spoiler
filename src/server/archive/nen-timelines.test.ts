@@ -53,6 +53,8 @@ const TIMELINES: Timeline[] = [
   ['tevelares', 'nen', [[148, 405, 'enhancer', 'chapter']]],
   ['quorolle', 'nen', [[148, 405, 'emitter', 'chapter']]],
   ['daemon', 'nen', [[148, 405, 'unknown', 'chapter']]],
+  ['ridge', 'nen', [[148, 414, 'unknown', 'chapter']]],
+  ['kanjidol', 'nen', [[148, 414, 'unknown', 'chapter']]],
   ['saquelle', 'nen', [[148, 415, 'unknown', 'chapter']]],
   // Kakin, chapters 371–383 (#2162).
   ['babimyna', 'nen', [[148, 371, 'unknown', 'chapter']]],
