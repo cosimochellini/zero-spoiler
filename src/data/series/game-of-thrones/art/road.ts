@@ -13,45 +13,45 @@ const PEG_RAIL: Stroke[] = [
 ]
 
 /**
- * The outline of the red wolf's hide, spread flat with its head at the
- * top: the blunt muzzle up, the ears out, the forelegs and hind legs
- * splayed to the sides and the bushy tail hanging.
+ * The outline of the red wolf's hide hung by its head: the ears up and the
+ * long muzzle hanging down over the hide, the forelegs hanging at the
+ * sides, the hind legs and the bushy tail hanging below.
  */
 const WOLF_HIDE_OUTLINE =
-  'M70 70 Q64 64 66 56 Q62 50 64 44 Q70 45 73 50 Q74 42 76 36 Q78 32 80 32 Q82 32 84 36 Q86 42 87 50 Q90 45 96 44 Q98 50 94 56 Q96 64 90 70 M70 70 Q60 74 58 84 L34 74 L36 83 L56 95 Q53 112 58 126 L36 142 L41 149 L62 137 Q70 144 74 148 Q68 164 74 178 Q80 186 86 178 Q92 164 86 148 Q90 144 98 137 L119 149 L124 142 L102 126 Q107 112 104 95 L124 83 L126 74 L102 84 Q100 74 90 70'
+  'M64 50 Q62 40 64 32 L66 22 L74 31 Q80 29 86 31 L94 22 L96 32 Q98 40 96 50 Q92 58 88 66 L86 80 Q80 88 74 80 L72 66 Q68 58 64 50 Z M64 50 Q54 54 52 62 L40 72 L38 104 L46 106 L48 82 Q50 110 56 138 L40 160 L50 164 L64 148 Q70 152 75 150 Q70 170 75 186 Q80 194 85 186 Q90 170 85 150 Q90 152 96 148 L110 164 L120 160 L104 138 Q110 110 112 82 L114 106 L122 104 L120 72 L108 62 Q106 54 96 50'
 /**
  * What both of Griff's drawings share around the hide: the peg rail and its
- * hook, a soft line down the spine, the claws, the tip of the tail, and the
- * far flank hatched.
+ * hook, a soft line down the spine, the claws, the tip of the
+ * tail, and the far flank hatched.
  */
 const WOLF_HIDE_DETAIL: Stroke[] = [
   ...PEG_RAIL,
-  { d: 'M80 52 V144', role: 'soft' },
+  { d: 'M80 92 V146', role: 'soft' },
   {
-    d: 'M34 74 l-4 -2 M36 83 l-4 2 M36 142 l-4 0 M41 149 l-2 4 M126 74 l4 -2 M124 83 l4 2 M124 142 l4 0 M119 149 l2 4',
+    d: 'M40 106 l-1 4 M44 107 l0 4 M42 162 l-2 3 M47 163 l-1 4 M118 107 l0 4 M122 106 l1 4 M113 163 l1 4 M118 162 l2 3',
     role: 'soft',
   },
-  { d: 'M76 158 Q80 170 84 158', role: 'soft' },
+  { d: 'M76 168 Q80 180 84 168', role: 'soft' },
   {
-    d: 'M96 98 l5 -3 M98 110 l5 -3 M98 122 l5 -3 M94 134 l5 -3',
+    d: 'M98 96 l5 -3 M100 110 l5 -3 M100 124 l5 -3 M96 138 l5 -3',
     role: 'ambient',
   },
 ]
 
 /**
- * Griff: the hide of a red wolf, head and all, hung up by its head from a
- * hook, the cloak that the sellsword who leads the party on the Shy Maid
- * wears when Tyrion meets him in Tyrion III of A Dance with Dragons
- * (chapter 280; A Wiki of Ice and Fire, Jon Connington, citing Chapter 8:
- * a cloak of the hide and head of a red wolf of the Rhoyne). The hook and
- * the spread of the hide are drawn by eye. The hide is red in the books,
- * so the record takes `red`; the accent is the hide. The record is the
- * books'; who he is comes as a stage.
+ * Griff: the hide of a red wolf, head and all, hung up by its head from a hook,
+ * its legs hanging, the cloak that the sellsword who leads the party on the Shy
+ * Maid wears when Tyrion meets him in Tyrion III of A Dance with Dragons
+ * (chapter 280; A Wiki of Ice and Fire, Jon Connington, citing Chapter 8: a
+ * cloak of the hide and head of a red wolf of the Rhoyne). The hook and the
+ * hang of the hide are drawn by eye. The hide is red in the books, so the
+ * record takes `red`; the accent is the hide. The record is the books'; who he
+ * is comes as a stage.
  */
 const WOLF_HIDE: Stroke[] = [
   { d: WOLF_HIDE_OUTLINE, role: 'accent' },
   ...WOLF_HIDE_DETAIL,
-  shadow(80, 192, 34),
+  shadow(80, 194, 40),
 ]
 
 /** A heater shield with its far edge turned away and hatched. */
@@ -178,8 +178,8 @@ const SEPTA_ROBE: Stroke[] = [
     role: 'ambient',
   },
   { d: 'M74 99 L70 128 M82 99 L84 130', role: 'soft' },
-  { d: 'M74 40 L80 56 L86 40', role: 'soft' },
-  { d: 'M80 56 L87 64 L80 76 L73 64 Z M73 64 H87 M80 56 V76', role: 'accent' },
+  { d: 'M74 40 L80 52 L86 40', role: 'soft' },
+  { d: 'M80 52 L91 64 L80 82 L69 64 Z M69 64 H91 M80 52 V82', role: 'accent' },
   { d: 'M58 104 Q56 126 54 146 M102 104 Q104 126 106 146', role: 'soft' },
   {
     d: 'M114 70 l5 -3 M116 90 l5 -3 M117 112 l5 -3 M118 132 l5 -3',
@@ -242,6 +242,28 @@ const JADE_FAN: Stroke[] = [
   shadow(84, 150, 62),
 ]
 
+/** A wide robe hung from the hook, its sleeves hanging and its neck open. */
+const WIDE_ROBE: Stroke[] = [
+  ...PEG_RAIL,
+  {
+    d: 'M70 38 Q80 34 90 38 L112 46 Q120 50 120 62 L124 150 H36 L40 62 Q40 50 48 46 Z',
+  },
+  {
+    d: 'M48 46 Q34 58 28 100 H42 Q44 80 46 66 M112 46 Q126 58 132 100 H118 Q116 80 114 66',
+  },
+  { d: 'M70 38 Q80 52 90 38', role: 'soft' },
+  { d: 'M60 66 Q56 110 54 140 M100 66 Q104 110 106 140', role: 'soft' },
+]
+/** Moqorro's iron staff stood upright, topped with a dragon's head. */
+const IRON_STAFF: Stroke[] = [
+  { d: 'M139 150 V40 M145 150 V40' },
+  {
+    d: 'M146 40 Q150 30 144 24 Q138 20 130 22 L114 25 L110 29 L122 31 L111 35 L114 39 L128 38 Q136 42 139 40 Z',
+  },
+  { d: 'M142 22 L154 14 M137 21 L146 9', role: 'soft' },
+  shadow(88, 166, 60),
+]
+
 /**
  * Moqorro: his scarlet robe hung from a hook, cut wide, with flames
  * embroidered round its hem and its cuffs, and his iron staff stood beside
@@ -250,35 +272,44 @@ const JADE_FAN: Stroke[] = [
  * red priest aboard the cog is as wide as two men, wears scarlet robes with
  * orange satin flames at the sleeves, collar and hems, and carries an iron
  * staff as tall as he is with a dragon's head at its top (A Wiki of Ice and
- * Fire, Moqorro, citing Chapter 33). The robe is red in the books, so he
- * keeps `red`; the accent is the robe. The hook, the cut, the flames and
- * the head's shape are drawn by eye.
+ * Fire, Moqorro, citing Chapter 33). The record takes `orange`, the satin
+ * flames, which take the accent: his later robe has no red, so red, which
+ * needs a red mark at every stage, stays off him. The hook, the cut, the
+ * flames and the head's shape are drawn by eye.
  */
 const DRAGON_STAFF: Stroke[] = [
-  ...PEG_RAIL,
-  {
-    d: 'M70 38 Q80 34 90 38 L112 46 Q120 50 120 62 L124 150 H36 L40 62 Q40 50 48 46 Z',
-    role: 'accent',
-  },
-  {
-    d: 'M48 46 Q34 58 28 100 H42 Q44 80 46 66 M112 46 Q126 58 132 100 H118 Q116 80 114 66',
-  },
-  { d: 'M70 38 Q80 52 90 38', role: 'soft' },
+  ...WIDE_ROBE,
   {
     d: 'M40 146 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 q3 -8 6 0 M30 96 q2 -6 4 0 q2 -6 4 0 q2 -6 4 0 M120 96 q2 -6 4 0 q2 -6 4 0 q2 -6 4 0',
-    role: 'soft',
+    role: 'accent',
   },
-  { d: 'M60 66 Q56 110 54 140 M100 66 Q104 110 106 140', role: 'soft' },
   {
     d: 'M112 72 l5 -3 M114 92 l5 -3 M116 112 l5 -3 M118 132 l5 -3',
     role: 'ambient',
   },
-  { d: 'M139 150 V40 M145 150 V40' },
+  ...IRON_STAFF,
+]
+
+/**
+ * Moqorro's new robe: the same cut hung on the same hook, without the
+ * flames, its cloth hatched across for the black, with a band at the breast
+ * and one at the hem for the gold, the accent moved to the bands; the staff
+ * stands beside it as before. His red garb was ruined in the sea, and
+ * Victarion has Tom Tidewood make him new robes from the black and gold of
+ * the Greyjoy sails (A Wiki of Ice and Fire, Moqorro, citing Chapter 63,
+ * site 335). Where the gold lies on the cloth is drawn by eye.
+ */
+const SAILCLOTH_ROBE: Stroke[] = [
+  ...WIDE_ROBE,
   {
-    d: 'M146 40 Q150 30 144 24 Q138 20 130 22 L114 25 L110 29 L122 31 L111 35 L114 39 L128 38 Q136 42 139 40 Z',
+    d: 'M45 74 Q80 80 115 74 M45 80 Q80 86 115 80 M37 136 Q80 142 123 136 M37 142 Q80 148 123 142',
+    role: 'accent',
   },
-  { d: 'M142 22 L154 14 M137 21 L146 9', role: 'soft' },
-  shadow(88, 166, 60),
+  {
+    d: 'M46 96 l8 -8 M48 112 l10 -10 M64 124 l12 -12 M86 120 l12 -12 M98 104 l10 -10 M104 122 l10 -10 M44 128 l8 -8',
+    role: 'ambient',
+  },
+  ...IRON_STAFF,
 ]
 
 /**
@@ -414,11 +445,20 @@ export const roadRedrawn: Redrawings = {
     // step says. Episode 53, the step's, only orders it.
     { episode: 53, chapter: 290, source: 'chapter', value: WOLF_HIDE_GRIFFIN },
   ],
+  'moqorro': [
+    // The robe made new from the Greyjoy sails, black and gold, the flames
+    // gone: his red garb was ruined in the sea (Chapter 63, site 335), the
+    // books' alone. Episode 59, the season-6 episode at the same point of
+    // the stage, only orders it.
+    { episode: 59, chapter: 335, source: 'chapter', value: SAILCLOTH_ROBE },
+  ],
   'yezzan-zo-qaggaz': [
     // The collar lying open on the ground, its clasp undone and its bells
-    // loose: his death, which the Tattered Prince tells Quentyn in The
-    // Spurned Suitor (chapter 332), the books' alone, as his status says.
-    // Episode 59 only orders it.
+    // loose: his death, filed at The Spurned Suitor (chapter 332), the
+    // books' alone, as his status is. That status cites the Game of Thrones
+    // Wiki's Yezzan page ("In the books") and the German Ice and Fire wiki's
+    // synopsis, where the Tattered Prince tells Quentyn he is dead. Episode
+    // 59 only orders it.
     { episode: 59, chapter: 332, source: 'chapter', value: OPEN_COLLAR },
   ],
 }

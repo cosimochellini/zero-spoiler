@@ -174,22 +174,28 @@ through the Firecrawl tool) and the Ice and Fire Wiki's House Connington.
 | `lemore`                  | A septa's robe hung up, seven-banded belt, crystal (294)       | crystal     |
 | `young-griff`             | A shield with the three-headed dragon (The Lost Lord, 296)     | dragon      |
 | `widow-of-the-waterfront` | A jade fan and a silver goblet on her table (299)              | fan         |
-| `moqorro`                 | His scarlet robe hung up, his dragon-headed iron staff (305)   | robe        |
+| `moqorro`                 | His scarlet robe hung up, his dragon-headed iron staff (305)   | flames      |
 | `yezzan-zo-qaggaz`        | A gilded slave collar with two little bells (319)              | band        |
 | `ben-plumm`               | A cyvasse board with the dragon piece (319, 329)               | dragon      |
 | `harry-strickland`        | An elephant, the beast he is fond of (The Lost Lord, 296)      | ear         |
 
-Stages, both the books' alone:
+Stages, all the books' alone:
 
 - Griff, 53 / 290: the hide moved aside and a shield with a griffin of House
   Connington hung beside it (Tyrion V, where Tyrion works out who he is).
+- Moqorro, 59 / 335: the robe made new from the black and gold of the Greyjoy
+  sails, the gold bands taking the accent (Victarion I, Chapter 63, as his
+  cached page cites it; his red garb was ruined in the sea).
 - Yezzan, 59 / 332: the collar lying open on the ground, its clasp and bells
-  loose (The Spurned Suitor, where his death is told).
+  loose, for his death as his status files it, citing the Game of Thrones Wiki's
+  Yezzan page and the German Ice and Fire wiki's synopsis of The Spurned Suitor.
 
 Tints: Griff's moves from blue to red, for the red wolf's hide; Lemore's from
 ivory to lavender, since ivory did not show at tile size; Ben Plumm's from wine
-to teal, since no mark of his is red (owner checks). Checked with no stage:
+to teal, since no mark of his is red; Moqorro's from red to orange, the satin
+flames, since his robe at 335 has no red (owner checks). Checked with no stage:
 every role and affiliation step of the group (Griff at 296 and 333, Haldon,
 Duck, Lemore and Young Griff at 333, Tyrion and Jorah at 294, 329 and 338);
-Moqorro lost at sea (312) and found (328); Yezzan's illness (329); Griff's
-greyscale (296), a sickness he hides that touches no drawn object.
+Moqorro lost at sea (312) and found (328), before his new robe (335); Yezzan's
+illness (329); Griff's greyscale (296), a sickness he hides that touches no
+drawn object.

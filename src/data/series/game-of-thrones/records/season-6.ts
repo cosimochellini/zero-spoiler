@@ -1918,6 +1918,8 @@ export const season6: ThronesSaga = {
     // Light, bless your slave Moqorro" (A Wiki of Ice and Fire, Benerro,
     // quotes, citing Chapter 33), his first scene. The show has no Moqorro.
     // Italian: Italian Wikipedia's characters page, section "Moqorro".
+    // Tint: orange, the satin flames on his first robe (#1958); his robe of
+    // Greyjoy sailcloth at 335 has no red mark, so red stays off him.
     {
       id: 'moqorro',
       kind: 'character',
@@ -1929,7 +1931,7 @@ export const season6: ThronesSaga = {
         it: 'Un sacerdote rosso di Volantis, in viaggio verso Daenerys Targaryen.',
         en: 'A red priest of Volantis, on his way to Daenerys Targaryen.',
       },
-      visual: { art: 'moqorro', tint: 'red' },
+      visual: { art: 'moqorro', tint: 'orange' },
     },
     // Books: Tyrion X (Chapter 47, site 319), his overseer: "Yezzan is a kindly
     // and benevolent master." (A Wiki of Ice and Fire, Yezzan zo Qaggaz,

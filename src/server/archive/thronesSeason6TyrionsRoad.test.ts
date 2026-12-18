@@ -560,7 +560,7 @@ function artId(id: string): keyof typeof DRAWINGS {
  * The new records with a stage, by the stages this test pins (`STAGES`
  * below): who Griff is, and Yezzan's death.
  */
-const STAGED = new Set<string>(['griff', 'yezzan-zo-qaggaz'])
+const STAGED = new Set<string>(['griff', 'moqorro', 'yezzan-zo-qaggaz'])
 
 describe('the new records’ drawings', () => {
   it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
@@ -589,11 +589,13 @@ describe('the new records’ drawings', () => {
 
 /**
  * Every stage the group's drawing child adds (#1958), pinned by hand, with
- * its index among the record's stages. Both are the books' alone, so the
+ * its index among the record's stages. All are the books' alone, so the
  * engine reads them by chapter, and the episode only orders them. Tyrion
  * works out who Griff is in Tyrion V of A Dance with Dragons (chapter 290),
  * ordered by episode 53 as his role step is; Yezzan's death is told in The
- * Spurned Suitor (chapter 332), ordered by episode 59 as his status is.
+ * Spurned Suitor (chapter 332), ordered by episode 59 as his status is;
+ * Moqorro's robe is made new from the Greyjoy sails in Victarion I (chapter
+ * 335), ordered by episode 59.
  */
 const STAGES: {
   chapter: number
@@ -603,6 +605,7 @@ const STAGES: {
   source: 'chapter'
 }[] = [
   { id: 'griff', episode: 53, chapter: 290, source: 'chapter', index: 0 },
+  { id: 'moqorro', episode: 59, chapter: 335, source: 'chapter', index: 0 },
   {
     id: 'yezzan-zo-qaggaz',
     episode: 59,
