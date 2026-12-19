@@ -194,6 +194,25 @@ const SMILER: Stroke[] = [
   { d: 'M30 150 H124', role: 'ambient', dashed: true },
 ]
 
+/** Euron's ship's hull, mast and yard, under both his drawings. */
+const SILENCE_HULL: Stroke[] = [
+  { d: 'M36 124 Q84 140 136 120 L132 132 Q86 152 40 136 Z' },
+  { d: 'M36 124 Q28 112 30 98 Q31 90 38 92' },
+  { d: 'M136 120 Q142 112 140 104' },
+  { d: 'M44 128 Q86 142 130 126', role: 'soft' },
+  { d: 'M98 139 l5 -4 M108 136 l5 -4 M118 132 l5 -4', role: 'ambient' },
+  { d: 'M88 132 V24 M48 38 L128 28' },
+]
+
+/** The full sail, bellied in the wind. */
+const SILENCE_SAIL = 'M50 40 L126 30 Q140 68 124 106 L62 114 Q44 80 50 40 Z'
+
+/** The sail's seams and the rigging, under both his drawings. */
+const SILENCE_RIGGING: Stroke[] = [
+  { d: 'M74 37 Q86 74 78 112 M102 34 Q116 70 104 109', role: 'soft' },
+  { d: 'M88 24 L32 94 M62 114 L58 126 M124 106 L130 122', role: 'soft' },
+]
+
 /**
  * Euron Greyjoy: his ship under a full sail, bow on in 3/4 and heeled, the
  * sail bellied in the wind with its seams soft, the stern side of the hull
@@ -206,18 +225,9 @@ const SMILER: Stroke[] = [
  * his gate.
  */
 const SAILS: Stroke[] = [
-  { d: 'M36 124 Q84 140 136 120 L132 132 Q86 152 40 136 Z' },
-  { d: 'M36 124 Q28 112 30 98 Q31 90 38 92' },
-  { d: 'M136 120 Q142 112 140 104' },
-  { d: 'M44 128 Q86 142 130 126', role: 'soft' },
-  { d: 'M98 139 l5 -4 M108 136 l5 -4 M118 132 l5 -4', role: 'ambient' },
-  { d: 'M88 132 V24 M48 38 L128 28' },
-  {
-    d: 'M50 40 L126 30 Q140 68 124 106 L62 114 Q44 80 50 40 Z',
-    role: 'accent',
-  },
-  { d: 'M74 37 Q86 74 78 112 M102 34 Q116 70 104 109', role: 'soft' },
-  { d: 'M88 24 L32 94 M62 114 L58 126 M124 106 L130 122', role: 'soft' },
+  ...SILENCE_HULL,
+  { d: SILENCE_SAIL, role: 'accent' },
+  ...SILENCE_RIGGING,
   ...SEA,
 ]
 
@@ -236,6 +246,30 @@ export const IRONBORN_DRAWINGS = {
 
 /** The Iron Islands cast drawn again later in the story. */
 export const ironbornRedrawn: Redrawings = {
+  'euron-greyjoy': [
+    // A driftwood crown laid on the deck under the sail, the accent moved
+    // to it: Aeron crowns him King of the Iron Islands with a crown of
+    // driftwood at the end of the kingsmoot in "The Door" (episode 55;
+    // Game of Thrones Wiki, The Door). The show's alone, at its own gate
+    // (#1683), as the owner ruled on the #1981 audit: no cached page read
+    // says the books crown him with driftwood in The Drowned Man (chapter
+    // 245), which only orders it. The tines and the band are drawn by eye.
+    {
+      episode: 55,
+      chapter: 245,
+      source: 'episode',
+      value: [
+        ...SILENCE_HULL,
+        { d: SILENCE_SAIL },
+        ...SILENCE_RIGGING,
+        {
+          d: 'M56 128 Q54 120 52 112 Q58 116 60 121 Q60 112 63 105 Q67 112 68 120 Q70 110 74 104 Q76 112 76 120 Q80 114 84 109 Q84 117 83 123 Q86 119 91 116 Q89 122 88 128 Q72 134 56 128 Z',
+          role: 'accent',
+        },
+        ...SEA,
+      ],
+    },
+  ],
   'balon-greyjoy': [
     // The brazier tipped over on its side, the letter gone and the cold
     // ash spilled from its mouth in the accent: he dies in a fall from a

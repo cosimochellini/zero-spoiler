@@ -201,3 +201,17 @@ Moqorro lost at sea (312) and found (328), before his new robe (335); Lemore's
 merchant's daughter's dress at Selhorys (294) and her septa's robes again at
 333, since her robe is drawn hung, not worn; Yezzan's illness (329); Griff's
 greyscale (296), a sickness he hides that touches no drawn object.
+
+## Drawing audit (#1981)
+
+The owner's answers on the sixth stage's drawing audit, applied after this
+group's drawing work; `game-of-thrones.json` holds the sources and grades.
+
+- `griff`: the red wolf's hide laid over a rail, the head hanging down one side
+  and the tail down the other (P11). Drawn side on it read as a standing animal
+  or a blanket, so the rail is seen front on. The 290 stage keeps the same hide,
+  smaller, beside the griffin shield.
+- `young-griff`: the dragon redrawn as one body, two spread bat wings and three
+  short necks with blunt heads, the tail curled under (P2).
+- `ben-plumm`: the cyvasse dragon piece given its own silhouette, crouched in
+  profile on its base, taller than the other pieces (P12).

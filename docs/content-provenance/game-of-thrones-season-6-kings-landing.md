@@ -183,3 +183,11 @@ Owner checks:
   left the sept; they say she awaits her trial.
 - **Varys's book page** now moves at the epilogue (344); the stage-5 road test
   that kept it unchanged to the ceiling stops at 343.
+
+## Drawing audit (#1981)
+
+The owner's answers on the sixth stage's drawing audit, applied after this
+group's drawing work; `game-of-thrones.json` holds the sources and grades.
+
+- `unella`: tint ivory to violet; `robert-strong`: ivory to azure (Q1). No
+  stroke changes.

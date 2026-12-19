@@ -168,3 +168,12 @@ Checked, with no stage added:
   it is the crow's books-only role step at 306 (#1986).
 - Other groups' records: Jon, Edd, Tormund and Melisandre (#1947); Sansa, Theon,
   Rickon, Osha and the Boltons (#1949).
+
+## Drawing audit (#1981)
+
+The owner's answers on the sixth stage's drawing audit, applied after this
+group's drawing work; `game-of-thrones.json` holds the sources and grades.
+
+- `three-eyed-crow`: tint ivory to lavender (P7), and the 55 / 344 stage
+  redrawn: the roots broken off at seat height, their stumps hatched, and the
+  cut pale root lying across the floor in front of the seat (P6).

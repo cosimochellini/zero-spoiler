@@ -1204,6 +1204,8 @@ export const season6: ThronesSaga = {
     // quoted, so the pin is unverified). Cersei X of A Feast for Crows (269)
     // lists her as appearing, with Margaery's wish to claw her eyes out
     // (owner check: whether a quoted line names her there).
+    // Tint: violet (#1981); ivory, the ink itself, did not show on her
+    // drawing's accent.
     {
       id: 'unella',
       kind: 'character',
@@ -1214,7 +1216,7 @@ export const season6: ThronesSaga = {
         it: 'Una septa della Fede che sorveglia i prigionieri nelle celle del Grande Tempio di Baelor e li spinge a confessare.',
         en: 'A septa of the Faith who guards the prisoners in the cells of the Great Sept of Baelor and presses them to confess.',
       },
-      visual: { art: 'unella', tint: 'ivory' },
+      visual: { art: 'unella', tint: 'violet' },
     },
     // Books: Cersei II of A Dance with Dragons (Chapter 65, site 337), where
     // Qyburn introduces him to Cersei as Ser Robert Strong: "Ser Robert has
@@ -1223,6 +1225,8 @@ export const season6: ThronesSaga = {
     // champion. The show never says the name: its
     // giant knight of "Mother's Mercy" is Gregor Clegane's record. Episode
     // 50, which adapts Cersei II, only orders him.
+    // Tint (#1981): from ivory, the ink itself, which did not show on his
+    // helm's plumes, to `azure`.
     {
       id: 'robert-strong',
       kind: 'character',
@@ -1234,7 +1238,7 @@ export const season6: ThronesSaga = {
         it: 'Un cavaliere gigantesco della Guardia reale che non mostra mai il volto, campione della regina Cersei.',
         en: 'A giant knight of the Kingsguard who never shows his face, Queen Cersei’s champion.',
       },
-      visual: { art: 'robert-strong', tint: 'ivory' },
+      visual: { art: 'robert-strong', tint: 'azure' },
     },
     // #1947: the Wall, A Dance with Dragons' Jon chapters. Each record is
     // the books' alone. Its gate is the first chapter where a quoted line
@@ -1375,6 +1379,9 @@ export const season6: ThronesSaga = {
     // published chapter, so the record is the show's alone. The episode
     // adapts no Dance chapter for Braavos, so chapter 344 orders it.
     // Italian: the name is kept, as Italian Wikipedia's cast list gives it.
+    // Tint: vermilion, the owner's ruling on the #1981 audit: her
+    // curtains are treated as red, an exception to #851, though no page
+    // read gives their colour. #2204 had moved her to magenta for it.
     {
       id: 'lady-crane',
       kind: 'character',
@@ -1386,7 +1393,7 @@ export const season6: ThronesSaga = {
         it: 'Un’attrice di una compagnia teatrale di Braavos.',
         en: 'An actress in a company of players in Braavos.',
       },
-      visual: { art: 'lady-crane', tint: 'magenta' },
+      visual: { art: 'lady-crane', tint: 'vermilion' },
     },
     // #1955: Meereen and the Dothraki.
     // Show: "The Red Woman" (episode 51), where he tells Daenerys she is
@@ -1752,6 +1759,8 @@ export const season6: ThronesSaga = {
     // in its In the books section, so 53 orders it. A Feast for Crows
     // has him only in its appendix, which does not count. The show has no
     // Arnolf. Italian: the name is kept.
+    // Tint: cyan (#1981); ivory, the ink itself, did not show on his
+    // letter's seal.
     {
       id: 'arnolf-karstark',
       kind: 'character',
@@ -1763,7 +1772,7 @@ export const season6: ThronesSaga = {
         it: 'Lo zio di Rickard Karstark, castellano di Karhold.',
         en: 'Rickard Karstark’s uncle, the castellan of Karhold.',
       },
-      visual: { art: 'arnolf-karstark', tint: 'ivory' },
+      visual: { art: 'arnolf-karstark', tint: 'cyan' },
     },
     // #1949 end.
     // #1951: beyond the Wall. The inventory is

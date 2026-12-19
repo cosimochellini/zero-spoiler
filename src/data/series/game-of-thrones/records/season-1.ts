@@ -1755,6 +1755,8 @@ export const season1: ThronesSaga = {
     // bow after Edmure misses, and tells Catelyn her father "asked me to stop
     // calling myself Blackfish". Books: Catelyn VI (site chapter 35), he meets
     // Catelyn at the Bloody Gate.
+    // Tint: blue (#1981); ice sat too near the ink to show on his
+    // drawing's clasp.
     {
       id: 'brynden-tully',
       kind: 'character',
@@ -1765,7 +1767,7 @@ export const season1: ThronesSaga = {
         it: 'Lo zio di Catelyn Stark, chiamato il Pesce Nero.',
         en: 'Catelyn Stark’s uncle, known as the Blackfish.',
       },
-      visual: { art: 'brynden-tully', tint: 'ice' },
+      visual: { art: 'brynden-tully', tint: 'blue' },
     },
     // Show: "Fire and Blood" (episode 10), one of Yoren's recruits who bully
     // Arry; another recruit tells her, "You'd better give Hot Pie the sword".

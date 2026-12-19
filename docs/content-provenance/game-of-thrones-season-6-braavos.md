@@ -140,3 +140,18 @@ changes a drawing.
   Girl), as in stage 5.
 - **Other groups:** Walder Frey and his sons at the Twins (the Riverlands,
   #1959); Meryn Trant and Mace Tyrell in Braavos (waiting pins, #1987).
+
+## Drawing audit (#1981)
+
+The owner's answers on the sixth stage's drawing audit, applied after this
+group's drawing work; `game-of-thrones.json` holds the sources and grades.
+
+- `lady-crane`: tint magenta back to vermilion, the curtains treated as red, by
+  the owner's ruling: an exception to #851, since no page read gives their
+  colour. The paragraph above on her tint no longer holds.
+- `arya-stark`: two costume stages (Q10, "both, no face"). The books' alone at
+  336, ordered by her acolyte step's episode, 49: the acolyte's robe, one half
+  black and hatched. The show's alone at 60, ordered by 344: a pie on its dish
+  and a knife beside it, the serving girl at the Twins, with no face drawn.
+  These replace "the books' acolyte (336)" and "her disguise at the Twins (60)"
+  in the steps checked with no stage above.

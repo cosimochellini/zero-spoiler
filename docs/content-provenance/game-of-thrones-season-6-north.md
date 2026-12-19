@@ -234,3 +234,16 @@ Manderly's and Robett Glover's roles (291, 301), Asha's capture (314) and
 Stannis's march (334) are roles or states of the body; Wolkan's end of service
 (59) and Lyanna's, Wylla's and Barbrey's records have no later look within the
 stage.
+
+## Drawing audit (#1981)
+
+The owner's answers on the sixth stage's drawing audit, applied after this
+group's drawing work; `game-of-thrones.json` holds the sources and grades.
+
+- `lyanna-mormont`: her letter laid flat, curled only along its top edge (P4).
+- `wylla-manderly`: her braid alone in a loose S, the tie the accent (P5). The
+  owner ruled that a figure seen from behind may not stand for a character
+  (Q12). The braid reads as a braid, so the merman banner is not used.
+- `arnolf-karstark`: tint ivory to cyan, so the seal shows (Q1).
+- `winterfell` (a place): a show-only stage at 59 / 344, the rebuilt castle with
+  the Stark banner hung on the keep again (M4, Q13).

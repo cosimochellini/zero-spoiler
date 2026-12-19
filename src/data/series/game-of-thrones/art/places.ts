@@ -54,6 +54,17 @@ const WINTERFELL_WALLS: Stroke[] = [
   { d: 'M70 150 V130 Q80 120 90 130 V150' },
 ]
 
+/** The banner of House Stark hung down the keep, its direwolf the accent. */
+const WINTERFELL_BANNER: Stroke[] = [
+  { d: 'M62 62 H94 M66 62 V100 L78 93 L90 100 V62' },
+  {
+    d: DIREWOLF,
+    role: 'accent',
+    transform: 'translate(78 75) scale(0.38) translate(-86 -73)',
+  },
+  { d: 'M71 84 Q70 90 71 96 M85 84 Q86 90 85 96', role: 'soft' },
+]
+
 /**
  * Winterfell: the grey keep between its towers, the curtain wall and gate,
  * and a banner of House Stark hung down the keep. The direwolf is the
@@ -65,13 +76,7 @@ const WINTERFELL_WALLS: Stroke[] = [
  */
 const WINTERFELL: Stroke[] = [
   ...WINTERFELL_WALLS,
-  { d: 'M62 62 H94 M66 62 V100 L78 93 L90 100 V62' },
-  {
-    d: DIREWOLF,
-    role: 'accent',
-    transform: 'translate(78 75) scale(0.38) translate(-86 -73)',
-  },
-  { d: 'M71 84 Q70 90 71 96 M85 84 Q86 90 85 96', role: 'soft' },
+  ...WINTERFELL_BANNER,
   {
     d: 'M134 92 l5 -3 M134 106 l5 -3 M134 120 l5 -3 M134 134 l5 -3 M91 72 l4 -3 M91 86 l4 -3',
     role: 'ambient',
@@ -95,6 +100,27 @@ const WINTERFELL_REBUILT: Stroke[] = [
   },
   {
     d: 'M134 92 l5 -3 M134 106 l5 -3 M134 120 l5 -3 M134 134 l5 -3 M90 66 l5 -3 M90 80 l5 -3',
+    role: 'ambient',
+  },
+  shadow(80, 156, 64),
+]
+
+/**
+ * Winterfell retaken: the rebuilt castle with the banner of House Stark
+ * hung down the keep again, as in the first drawing, the godswood's heart
+ * tree over the wall plain. The towers' far faces are hatched; the accent
+ * is the banner's direwolf.
+ */
+const WINTERFELL_RETAKEN: Stroke[] = [
+  ...WINTERFELL_WALLS,
+  ...WINTERFELL_BANNER,
+  { d: 'M108 104 Q106 84 112 70 M110 86 Q118 80 122 74', role: 'soft' },
+  {
+    d: 'M100 70 q2 -10 12 -8 q6 -8 14 0 q8 2 4 10 q4 8 -6 8 q-6 6 -14 0 q-10 0 -10 -10 Z',
+    role: 'soft',
+  },
+  {
+    d: 'M134 92 l5 -3 M134 106 l5 -3 M134 120 l5 -3 M134 134 l5 -3 M91 72 l4 -3 M91 86 l4 -3',
     role: 'ambient',
   },
   shadow(80, 156, 64),
@@ -3884,6 +3910,12 @@ export const placesRedrawn: Redrawings = {
     // Rebuilt: the squatters Roose finds raise new gates and a new roof over
     // the Great Hall in "The Prince of Winterfell" (ADWD 37, site 309, Theon).
     { episode: 43, chapter: 309, value: WINTERFELL_REBUILT },
+    // Retaken (#1981, owner decision Q13): the Bolton banners are torn down
+    // and the Stark banners raised in "Battle of the Bastards" (episode 59;
+    // Game of Thrones Wiki, the episode). The books' Winterfell is still the
+    // Boltons' at the last chapter, so the stage is the show's alone and
+    // chapter 344 only orders it.
+    { episode: 59, chapter: 344, source: 'episode', value: WINTERFELL_RETAKEN },
     {
       episode: 70,
       chapter: 344,

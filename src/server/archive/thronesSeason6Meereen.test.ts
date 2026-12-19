@@ -693,7 +693,7 @@ const LOOKS = {
   'moro': { strokes: 10, accent: 'M104 150 Q130 120 114 84' },
   'quentyn-martell': { strokes: 8, accent: 'M65 82 a14 14 0 1 0 28 0' },
   'tattered-prince': { strokes: 9, accent: 'M34 112 L32 134' },
-  'skahaz-mo-kandaq': { strokes: 9, accent: 'M50 66 L42 28 L68 50' },
+  'skahaz-mo-kandaq': { strokes: 9, accent: 'M86 52 Q100 34 128 24' },
 } as const
 
 /** A drawing's look as this test pins it. */

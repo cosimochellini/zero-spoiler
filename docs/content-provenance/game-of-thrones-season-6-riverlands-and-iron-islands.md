@@ -203,3 +203,15 @@ Owner checks for the audit (#1981):
 
 The sheet of these stages, with Euron's sails, is
 `docs/media/thrones-stage6-riverlands-drawings.png`.
+
+## Drawing audit (#1981)
+
+The owner's answers on the sixth stage's drawing audit, applied after this
+group's drawing work; `game-of-thrones.json` holds the sources and grades.
+
+- `brynden-tully`: tint ice to blue, so the clasp shows (P13). This answers
+  owner check 1 above.
+- `euron-greyjoy`: a show-only stage at his own gate, 55 / 245 (#1683): the
+  driftwood crown laid on the deck under the sail, the accent moved to it (M1;
+  the owner chose it over the open question's No). This answers owner check 2
+  above; "Euron's crown" under Omitted no longer holds.

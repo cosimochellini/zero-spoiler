@@ -487,6 +487,8 @@ export const season4: ThronesSaga = {
     // call him a raven and the show never a crow, so the record keeps the
     // books' name and an episode reader gets the show's (`episodeName`, past
     // the last chapter).
+    // Tint: lavender (#1981); ivory, the ink itself, did not show on the
+    // pale root his drawing's accent is.
     {
       id: 'three-eyed-crow',
       kind: 'character',
@@ -501,7 +503,7 @@ export const season4: ThronesSaga = {
         it: 'Un vecchio che vive tra le radici di un albero-diga, in una grotta oltre la Barriera.',
         en: 'An old man who lives among the roots of a weirwood, in a cave beyond the Wall.',
       },
-      visual: { art: 'three-eyed-crow', tint: 'ivory' },
+      visual: { art: 'three-eyed-crow', tint: 'lavender' },
     },
     // #1743: the places of the stage, as `game-of-thrones-season-4-places.md`
     // lists them: the places both media name in the stage and neither

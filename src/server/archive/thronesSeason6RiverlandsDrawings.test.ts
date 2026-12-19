@@ -43,7 +43,9 @@ function strokesAt(id: string, unit: Unit, count: number): unknown {
  *   show's alone;
  * - the Blackfish's death at Riverrun in "No One" (58), the show's alone;
  * - Walder Frey, Lothar Frey and Walder Rivers killed at the Twins in "The
- *   Winds of Winter" (60), the show's alone.
+ *   Winds of Winter" (60), the show's alone;
+ * - Euron's driftwood crown in "The Door" (55), the show's alone at its own
+ *   gate (#1683), added by the drawing audit (#1981); chapter 245 orders it.
  */
 const STAGES: {
   chapter: number
@@ -53,6 +55,13 @@ const STAGES: {
   source?: Unit
 }[] = [
   { id: 'balon-greyjoy', episode: 52, chapter: 189, index: 0 },
+  {
+    id: 'euron-greyjoy',
+    episode: 55,
+    chapter: 245,
+    source: 'episode',
+    index: 0,
+  },
   {
     id: 'sandor-clegane',
     episode: 57,
@@ -133,7 +142,7 @@ const GROUP_STAGES: Record<string, [number, number][]> = {
     [70, 344],
   ],
   'asha-greyjoy': [],
-  'euron-greyjoy': [],
+  'euron-greyjoy': [[55, 245]],
   'aeron-greyjoy': [],
   'balon-greyjoy': [[52, 189]],
   'jaime-lannister': [
@@ -236,15 +245,17 @@ describe('the group’s steps with no stage', () => {
     },
   )
 
-  it.each(['episode', 'chapter'] as const)(
-    'keeps Euron’s sails to the stage’s edge by %s',
-    (unit) => {
-      // The show's driftwood crown at his gate is on his head, not on the
-      // ship his drawing is.
-      expect(REDRAWINGS['euron-greyjoy']).toBeUndefined()
-      expect(strokesAt('euron-greyjoy', unit, EDGE[unit])).toStrictEqual(
-        DRAWINGS['euron-greyjoy'],
-      )
-    },
-  )
+  it('keeps Euron’s sails for a book reader to the stage’s edge', () => {
+    // The driftwood crown is the show's alone (#1981): no page read says
+    // the books crown him with it at the kingsmoot.
+    expect(strokesAt('euron-greyjoy', 'chapter', EDGE.chapter)).toStrictEqual(
+      DRAWINGS['euron-greyjoy'],
+    )
+  })
+
+  it('draws the show’s driftwood crown on Euron’s deck to the stage’s edge', () => {
+    expect(strokesAt('euron-greyjoy', 'episode', EDGE.episode)).toStrictEqual(
+      REDRAWINGS['euron-greyjoy']?.[0]?.value,
+    )
+  })
 })

@@ -201,3 +201,12 @@ both fandom wikis' pages. None is on file under another id.
   Oldtown chapter.
 - **Other groups:** Quentyn Martell, at 278 (Meereen, #1955); Jon Connington,
   whom Doran hears of (#1957); places (#1941).
+
+## Drawing audit (#1981)
+
+The owner's answers on the sixth stage's drawing audit, applied after this
+group's drawing work; `game-of-thrones.json` holds the sources and grades.
+
+- `randyll-tarly`: Heartsbane longer and thinner, the scabbard narrowing to a
+  point and the bow small across the grip, the mantel at a slight 3/4 (P3). It
+  reads as a sword at 56 px, so the huntsman banner (P3b) is not used.
