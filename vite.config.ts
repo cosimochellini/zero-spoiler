@@ -132,10 +132,12 @@ const preloadedChunks = (): Plugin[] => {
 // a series archive behind `archiveOf`'s `import()`, the route chunks, the
 // server functions (#2213). Cloudflare times the Worker's global scope apart,
 // up to 1 s and charged to no request, so the Worker build ends its entry by
-// evaluating every other chunk there, with a top-level await. The imports stay
-// dynamic: the emitted graph `gate:archive` reads keeps each series behind its
-// own `import()` (scripts/archive-server-gate.mjs), and the client build is
-// untouched.
+// evaluating every other chunk there, with a top-level await. `gate:archive`
+// checks the chunk graph from the SSR manifest, written before this line is
+// appended (scripts/archive-server-gate.mjs); at runtime every chunk is now
+// evaluated at startup. The client build is untouched. A chunk that imports
+// the entry back would wait on the entry's own await, which never settles, and
+// workerd would refuse to start, so the build fails instead.
 const startupChunks = (): Plugin => ({
   name: 'startup-chunks',
   apply: 'build',
@@ -148,13 +150,20 @@ const startupChunks = (): Plugin => ({
     if (entry === undefined) {
       throw new Error('the Worker build has no entry chunk')
     }
+    const others = chunks.filter((chunk) => chunk !== entry)
+    const cyclic = others.filter((chunk) =>
+      [...chunk.imports, ...chunk.dynamicImports].includes(entry.fileName),
+    )
+    if (cyclic.length > 0) {
+      throw new Error(
+        `startup-chunks: ${cyclic.map((chunk) => chunk.fileName).join(', ')} import the Worker entry ${entry.fileName}, which awaits them: the Worker would never start`,
+      )
+    }
     const from = path.posix.dirname(entry.fileName)
-    const imports = chunks
-      .filter((chunk) => chunk !== entry)
-      .map((chunk) => {
-        const specifier = `./${path.posix.relative(from, chunk.fileName)}`
-        return `import(${JSON.stringify(specifier)})`
-      })
+    const imports = others.map((chunk) => {
+      const specifier = `./${path.posix.relative(from, chunk.fileName)}`
+      return `import(${JSON.stringify(specifier)})`
+    })
     // Before the source map comment, which stays the file's last line.
     const end = entry.code.lastIndexOf('\n//# sourceMappingURL=')
     const at = end === -1 ? entry.code.length : end
