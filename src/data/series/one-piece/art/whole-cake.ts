@@ -128,44 +128,36 @@ const BIG_MOM_BICORNE: Stroke[] = [
   },
 ]
 
-/**
- * Zunesha side on, wading and facing left: the head with its trunk raised,
- * the wrinkles of its skin soft, the ear tattered at the edge, the long
- * back, and the upper third of each leg above the water, the far legs
- * fainter. Both Zou arc drawings stand on it.
- */
+// The long legs vanish into the sea. The tusks frame the hanging trunk.
 const ZUNESHA_WADING: Stroke[] = [
   {
-    d: 'M66 76 C82 64 104 60 122 64 C140 68 152 82 152 100 C152 114 148 124 142 128 H74 C62 128 50 124 40 116',
+    d: 'M23 92 Q23 65 49 64 L98 60 Q136 57 150 75 Q160 87 148 115 L145 158 M133 158 L128 112 Q103 122 77 113 L73 158 M61 158 L59 112 L47 105',
   },
   {
-    d: 'M56 74 C46 66 30 68 24 80 C20 88 20 96 22 104 C10 98 4 80 8 62 C10 52 16 46 24 48 M40 116 C32 112 28 108 26 102 M24 48 C18 58 18 72 24 84',
+    d: 'M23 92 L22 101 M20 111 Q18 130 8 122 C0 152 29 159 35 124 M37 116 L40 103',
   },
-  { d: ellipse(22, 48, 3, 2), role: 'soft' },
-  { d: 'M8 78 l7 -2 M8 66 l7 0 M12 55 l6 3', role: 'soft' },
   {
-    d: 'M54 72 C66 66 80 74 82 90 C84 104 78 118 66 122 l-3 -5 l-2 6 l-4 -5 l-3 5 l-2 -6 l-4 3 C48 110 48 90 54 72 Z',
+    d: 'M32 98 Q9 114 4 85 Q4 120 30 110 M44 98 Q41 119 23 119 Q43 132 51 104',
   },
-  { d: 'M60 80 C66 86 68 98 64 110', role: 'soft' },
   {
-    d: 'M78 128 C78 138 80 146 80 152 M92 128 C92 138 92 146 92 152 M124 128 V152 M138 127 V152',
+    d: 'M48 68 C65 57 88 73 79 94 L74 90 L72 104 L67 100 L61 110 Q44 97 48 68 Z M55 73 Q69 74 68 91',
   },
-  { d: 'M100 128 V150 M146 122 V150', role: 'ambient' },
-  { d: 'M140 86 l8 -4 M144 100 l8 -4 M144 114 l7 -4', role: 'ambient' },
+  { d: 'M26 87 L40 82 Q36 93 26 87 M32 86 v2 M27 77 l10 -3 M17 130 l5 2' },
+  {
+    d: 'M82 116 L87 158 M98 158 L94 118 M115 117 L112 158 M123 158 L126 113 M152 83 Q152 106 158 129 M61 133 l7 2 M136 134 l7 -2',
+    role: 'soft',
+  },
   ...SEA,
 ]
-
-/**
- * The Whale Forest at Zunesha's nape: the Whale, the great tree whose trunk
- * bends upward like a whale with its tail spread at the top (the accent),
- * and the trees round its foot.
- */
 const ZOU_WHALE_FOREST: Stroke[] = [
   {
-    d: 'M78 70 C74 56 76 44 84 34 M88 66 C86 56 88 46 94 40 M84 34 C84 26 88 20 94 18 C92 24 92 30 94 34 C98 30 104 30 110 32 C104 36 98 38 94 40',
+    d: 'M73 62 C91 46 79 37 71 30 Q52 32 44 12 Q61 9 76 20 Q86 5 104 8 Q98 27 82 30 Q97 47 91 60',
     role: 'accent',
   },
-  { d: 'M66 74 q2 -8 9 -6 M90 64 q3 -8 9 -5 q4 -7 10 -3', role: 'soft' },
+  {
+    d: 'M40 64 q-2 -10 8 -10 q4 -14 15 -6 q12 -2 9 10 M54 62 v-8 M63 61 v-6',
+    role: 'soft',
+  },
 ]
 
 /**

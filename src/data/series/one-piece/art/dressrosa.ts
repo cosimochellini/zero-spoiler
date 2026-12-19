@@ -212,24 +212,21 @@ const DRESSROSA_ACACIA: Stroke = {
   role: 'soft',
 }
 
-/**
- * The Corrida Colosseum in 3/4: the rim, the round wall, the seating bowl
- * inside the rim, the two tier lines, two rows of arches and the far side
- * hatched.
- */
-const DRESSROSA_COLOSSEUM: Stroke[] = [
-  { d: ellipse(66, 110, 46, 10), role: 'accent' },
-  { d: 'M20 110 V140 A46 10 0 0 0 112 140 V110', role: 'accent' },
-  { d: ellipse(66, 111, 34, 6), role: 'soft' },
-  { d: 'M20 120 A46 10 0 0 0 112 120 M20 130 A46 10 0 0 0 112 130' },
+// The arena projects forward, with the royal plateau above the tiers.
+const DRESSROSA_ARENA: Stroke[] = [
+  ...moved(DRESSROSA_CROWN, 'translate(7 -4) scale(0.9)'),
   {
-    d: 'M39.5 128.5 V123 a2.5 2.5 0 0 1 5 0 V128.5 M51.5 129.7 V124.2 a2.5 2.5 0 0 1 5 0 V129.7 M63.5 130 V124.5 a2.5 2.5 0 0 1 5 0 V130 M75.5 129.7 V124.2 a2.5 2.5 0 0 1 5 0 V129.7 M87.5 128.5 V123 a2.5 2.5 0 0 1 5 0 V128.5 M39.5 148.5 V143 a2.5 2.5 0 0 1 5 0 V148.5 M51.5 149.7 V144.2 a2.5 2.5 0 0 1 5 0 V149.7 M63.5 150 V144.5 a2.5 2.5 0 0 1 5 0 V150 M75.5 149.7 V144.2 a2.5 2.5 0 0 1 5 0 V149.7 M87.5 148.5 V143 a2.5 2.5 0 0 1 5 0 V148.5',
-    role: 'soft',
+    d: 'M17 96 C17 76 115 76 115 96 V136 C115 155 17 155 17 136 Z M17 96 C17 115 115 115 115 96',
+    role: 'accent',
+  },
+  { d: ellipse(66, 95, 36, 7), role: 'soft' },
+  {
+    d: 'M17 115 C17 134 115 134 115 115 M24 117 v-9 M108 117 v-9 M33 123 v-8 a5 5 0 0 1 10 0 v10 M49 127 v-9 a5 5 0 0 1 10 0 v10 M73 128 v-10 a5 5 0 0 1 10 0 v9 M89 125 v-10 a5 5 0 0 1 10 0 v8',
   },
   {
-    d: 'M104 116 l5 -3 M104 126 l5 -3 M104 136 l5 -3 M104 146 l5 -3',
-    role: 'ambient',
+    d: 'M56 149 v-8 a10 10 0 0 1 20 0 v8 M26 143 v-10 a4 4 0 0 1 8 0 v13 M41 147 v-10 a4 4 0 0 1 8 0 v11 M83 148 v-11 a4 4 0 0 1 8 0 v10 M98 146 v-13 a4 4 0 0 1 8 0 v10',
   },
+  { d: 'M23 90 V57 L6 62 L23 69 M111 90 V57 L128 62 L111 69' },
 ]
 
 /** The low houses of Acacia either side of the colosseum, diced at 734. */
@@ -395,43 +392,27 @@ export const dressrosaArt = {
     },
   ],
 
-  // The fire-and-ice island from the sea, as the arc shows it: the burning
-  // half on the left, a low hill with flames standing on its crown and lava
-  // running down its face (the sea of fire, ch. 655, ep 579); the frozen
-  // half on the right, ice peaks with their far faces hatched (ch. 657,
-  // ep 581). In front the sea burns on the fire side and icebergs drift on
-  // the ice side (ch. 659, ep 584). The laboratory is not in it.
+  // Fire and ice meet at the inlet. Keep the laboratory out of view.
   'punk-hazard-arc': [
     {
-      d: 'M2 150 C4 130 14 114 28 108 C40 102 54 102 66 108 C72 111 76 114 80 116 L86 102 L94 80 L102 90 L116 46 L126 68 L136 54 L150 92 C154 110 157 130 160 150',
-    },
-    {
-      d: 'M12 116 c-3.3 -4.9 -1.6 -9.9 1.7 -13.2 c0 4.1 1.7 5.8 3.3 5.8 c-0.8 -6.6 0.8 -11.5 4.9 -16.5 c0.8 6.6 4.1 9.9 4.9 14.9 c1.7 -1.6 2.5 -4.1 2.5 -6.6 c4.1 4.9 4.1 11.6 -0.8 15.7 M30 106 c-4.4 -6.6 -2.2 -13.2 2.2 -17.6 c0 5.5 2.2 7.7 4.4 7.7 c-1.1 -8.8 1.1 -15.4 6.6 -22 c1.1 8.8 5.5 13.2 6.6 19.8 c2.2 -2.2 3.3 -5.5 3.3 -8.8 c5.5 6.6 5.5 15.4 -1.1 20.9 M54 108 c-3.3 -4.9 -1.6 -9.9 1.7 -13.2 c0 4.1 1.7 5.8 3.3 5.8 c-0.8 -6.6 0.8 -11.5 4.9 -16.5 c0.8 6.6 4.1 9.9 4.9 14.9 c1.7 -1.6 2.5 -4.1 2.5 -6.6 c4.1 4.9 4.1 11.6 -0.8 15.7',
+      d: 'M7 147 C-5 106 24 86 13 61 Q34 69 31 90 C55 64 29 47 53 16 C48 54 88 59 63 100 Q75 94 77 79 C88 113 66 119 72 146 M21 130 Q12 126 36 99 Q31 119 43 118 Q56 107 49 90 Q70 105 55 124',
       role: 'accent',
     },
     {
-      d: 'M24 120 c-2 8 2 14 -2 22 M44 112 c2 8 -2 16 2 26 M66 116 c-2 6 2 12 0 18',
+      d: 'M5 151 L25 125 L45 134 L55 124 L75 149 M84 149 L96 98 L108 103 L124 30 L139 83 L150 69 L157 150',
+    },
+    {
+      d: 'M96 98 L106 132 L113 116 L124 30 M139 83 L136 117 L150 69 M113 116 L127 146 L136 117 L155 148',
+    },
+    {
+      d: 'M87 31 V69 M71 40 L103 60 M71 60 L103 40 M81 34 L87 40 L93 34 M81 66 L87 60 L93 66',
       role: 'soft',
     },
     {
-      d: 'M116 46 L112 74 L118 96 M94 80 L96 98 M136 54 L132 80',
+      d: 'M6 151 H66 Q93 151 70 161 T82 177 M94 151 H157 M4 162 H44 M15 176 H50 M102 167 L119 156 L140 168 Z M119 156 L125 168',
       role: 'soft',
     },
-    {
-      d: 'M120 58 l-5 4 M123 65 l-5 4 M140 66 l-5 4 M144 76 l-5 4 M148 86 l-5 4 M153 104 l-5 4 M156 116 l-5 4',
-      role: 'ambient',
-    },
-    { d: 'M2 150 H160', role: 'ambient' },
-    {
-      d: 'M4 168 c-3.1 -4.6 -1.5 -9.2 1.5 -12.3 c0 3.9 1.5 5.4 3.1 5.4 c-0.8 -6.2 0.8 -10.8 4.6 -15.4 c0.8 6.2 3.9 9.2 4.6 13.9 c1.5 -1.5 2.3 -3.8 2.3 -6.2 c3.9 4.6 3.9 10.8 -0.8 14.6 M30 170 c-2.6 -4 -1.3 -7.9 1.3 -10.6 c0 3.3 1.3 4.6 2.6 4.6 c-0.7 -5.3 0.7 -9.2 4 -13.2 c0.7 5.3 3.3 7.9 4 11.9 c1.3 -1.3 2 -3.3 2 -5.3 c3.3 4 3.3 9.2 -0.7 12.5 M56 168 c-2.9 -4.3 -1.4 -8.6 1.4 -11.4 c0 3.6 1.4 5 2.9 5 c-0.7 -5.7 0.7 -10 4.3 -14.3 c0.7 5.7 3.6 8.6 4.3 12.9 c1.4 -1.4 2.1 -3.6 2.1 -5.7 c3.6 4.3 3.6 10 -0.7 13.6',
-      role: 'accent',
-    },
-    { d: 'M84 158 q10 -6 20 0 t20 0 t20 0 t20 0', role: 'ambient' },
-    {
-      d: 'M90 162 L97 146 L104 150 L111 138 L120 162 M130 162 L136 150 L144 152 L152 162',
-    },
-    { d: 'M111 138 L109 162 M136 150 L138 162', role: 'soft' },
-    ...SEA.slice(1),
+    ...SEA.slice(2),
   ],
 
   // His katana drawn, the flame he cuts split in two along the blade, one
@@ -680,9 +661,8 @@ export const dressrosaArt = {
   // houses either side. The colosseum first appears in episode 631
   // (ch. 702).
   'dressrosa-arc': [
-    ...DRESSROSA_CROWN,
-    { d: 'M60 52 V42 H64 V34 H72 V42 H76 V52 M66 52 V48 a2 2 0 0 1 4 0 V52' },
-    ...DRESSROSA_COLOSSEUM,
+    ...DRESSROSA_ARENA,
+    { d: 'M60 43 V31 H64 V21 L69 13 L74 21 V31 H78 V43 M69 43 V34' },
     DRESSROSA_TOWN,
     ...DRESSROSA_SHORE,
   ],
@@ -1713,25 +1693,41 @@ export const dressrosaArt = {
     shadow(84, 174, 66),
   ],
 
-  // One of the black bands he wears above each wrist, standing on its own,
-  // with its row of big spikes round the middle. The anime shows them as he
-  // climbs out of the hole he fell into (739), and they are seen on the
-  // ch. 795 pp. 16-17 spread. His club and gourd come later, so they are not
-  // here. The inside of the band is hatched where it turns away.
+  // The horns and long moustache on the spread in chapter 795 (episode 739).
   'kaido': [
-    { d: ellipse(80, 109.2, 44, 32.7) },
-    { d: ellipse(80, 109.2, 36, 26.8) },
-    { d: 'M48.8 122.6 A36 26.8 0 0 1 111.2 122.6', role: 'soft' },
-    { d: 'M124 109.2 V136 A44 32.7 0 0 1 36 136 V109.2' },
     {
-      d: 'M124 114.1 L152 122.6 L124 131.1 Q118 122.6 124 114.1 M118.2 136.4 L135.2 157 L109.2 150.9 Q107.5 139.8 118.2 136.4 M95.9 152.8 L92.5 175.3 L79.4 156.9 Q85.1 143.9 95.9 152.8 M64.7 156.2 L44 169 L51.3 145.7 Q64 143.2 64.7 156.2 M40.9 142 L12.3 140.9 L36.4 125.6 Q44.4 132.2 40.9 142',
+      d: 'M48 75 Q36 55 48 34 L50 43 Q56 22 75 28 L71 19 Q93 23 99 35 L102 27 Q121 40 112 74',
+    },
+    {
+      d: 'M46 69 C16 66 3 39 5 9 Q17 45 47 44 M114 69 C144 66 157 39 155 9 Q143 45 113 44',
       role: 'accent',
     },
     {
-      d: 'M84 106.6 L89 85.9 M91 108.1 L96 87.3 M98 110.8 L103 90',
-      role: 'ambient',
+      d: 'M26 39 l-6 10 M35 43 l-5 15 M134 39 l6 10 M125 43 l5 15',
+      role: 'soft',
     },
-    shadow(80, 184, 60),
+    {
+      d: 'M46 67 L60 45 L64 55 L72 44 L81 51 L91 44 L99 56 L101 46 L114 67 L111 104 M46 67 L49 104',
+    },
+    {
+      d: 'M39 69 Q18 81 24 105 L33 93 L30 115 M121 69 Q142 81 136 105 L127 93 L130 115 M29 131 L13 156 L31 149 L24 173 L52 159 L56 177 L65 158 M131 131 L147 156 L129 149 L136 173 L108 159 L104 177 L95 158',
+    },
+    {
+      d: 'M51 67 L74 77 L68 69 M109 67 L86 77 L92 69 M54 74 Q61 85 72 77 M106 74 Q99 85 88 77 M63 76 v3 M97 76 v3',
+    },
+    {
+      d: 'M69 60 Q80 65 91 60 M53 85 l9 3 M107 85 l-9 3 M78 78 L71 93 L80 97 L89 93 L84 85',
+      role: 'soft',
+    },
+    {
+      d: 'M80 99 C54 87 32 148 5 108 C21 160 56 113 80 104 C104 113 139 160 155 108 C128 148 106 87 80 99 Z',
+    },
+    {
+      d: 'M58 119 Q80 110 102 119 L94 127 Q80 122 66 127 Z M73 117 v7 M87 117 v7',
+    },
+    {
+      d: 'M46 125 L57 145 L57 134 L70 162 L71 151 L80 189 L89 151 L90 162 L103 134 L103 145 L114 125 M72 136 L80 140 L88 136',
+    },
   ],
   // Three plain wrapped candies on the floor, twisted shut at both ends.
   // The children of the laboratory are given one every day, and in episode
@@ -2444,34 +2440,6 @@ export const dressrosaArt = {
   ],
 } satisfies Drawings
 
-/**
- * Kaido's foreleg as the Azure Dragon wears his band on it, drawn in the
- * band's own frame and then turned to reach down out of the coil: the upper
- * arm rising out of the band, its scales, the band's outer rim without the
- * arc the arm hides, the near half of the hole's rim, the first drawing's
- * wall and spikes, and the paw under it with three toes and their talons.
- */
-const KAIDO_FORELEG: Stroke[] = moved(
-  [
-    { d: 'M44 109.2 C41 86 41 52 44 24 M116 109.2 C121 86 121 52 116 24' },
-    {
-      d: 'M52 82 a7 7 0 0 0 14 0 M73 82 a7 7 0 0 0 14 0 M94 82 a7 7 0 0 0 14 0 M62 58 a7 7 0 0 0 14 0 M84 58 a7 7 0 0 0 14 0 M52 36 a7 7 0 0 0 14 0 M73 36 a7 7 0 0 0 14 0 M94 36 a7 7 0 0 0 14 0',
-      role: 'soft',
-    },
-    { d: 'M44 90.4 A44 32.7 0 1 0 116 90.4' },
-    { d: 'M44 109.2 A36 26.8 0 0 0 116 109.2', role: 'soft' },
-    ...dressrosaArt.kaido.slice(3, 5),
-    {
-      d: 'M46 157 C42 174 34 186 28 196 C22 206 28 214 36 210 C44 204 50 196 58 192 C58 208 62 222 70 228 C80 234 92 228 88 218 C86 210 86 200 88 194 C96 206 106 214 118 214 C128 214 130 202 122 198 C114 192 112 178 114 157',
-    },
-    {
-      d: 'M28 212 C22 218 22 228 26 236 C28 228 32 222 38 216 M74 230 C70 238 72 248 78 254 C78 246 82 240 88 236 M126 212 C134 218 136 228 132 238 C130 230 126 224 120 220',
-    },
-    { d: 'M66 210 q6 -2 10 2 M110 204 q4 -4 2 -10', role: 'soft' },
-  ],
-  'translate(96 106) rotate(35) scale(0.54) translate(-80 -109.2)',
-)
-
 /** The rest of Bastille's zanbato: the guard, the grip and its wrap. */
 const BASTILLE_HILT: Stroke[] = dressrosaArt.bastille.slice(4, 7)
 
@@ -2921,40 +2889,35 @@ export const dressrosaRedrawn: Redrawings = {
       ],
     },
   ],
-  // The Azure Dragon he turns into, with his band on its foreleg: the leg
-  // reaching down out of a coil of the body, which crosses the top of the
-  // picture with its belly plates and a mane of flame-shaped tufts, the
-  // talons hooked over a bank of cloud. No head and no eye. He flies to Kuri
-  // as the dragon at the end of 912 (ch. 921).
+  // The dragon keeps his whiskers. Its antlers first appear at Kuri.
   'kaido': [
     {
       episode: 912,
       chapter: 921,
-      // Shrunk a little so the coil and the mane stay inside the box.
-      value: moved(
-        [
-          {
-            d: 'M-4 62 C30 30 100 22 164 40 M-4 94 C26 70 70 58 106.5 57.2 M138.3 79.5 C146 76 156 74 164 74',
-          },
-          {
-            d: 'M12 82 C6 72 8 58 16 50 M32 72 C26 62 28 48 36 40 M54 64 C48 54 50 40 58 32 M78 60 C72 50 74 36 82 28',
-            role: 'soft',
-          },
-          {
-            d: 'M0 56.5 C-4 46.5 10 40.5 4 30.5 C14 34.5 20 42.5 18 48.5 C22 44.5 24 31.6 30 39.6 C26 29.6 40 23.6 34 13.6 C44 17.6 50 25.6 48 31.6 C52 27.6 54 23.6 60 31.6 C56 21.6 70 15.6 64 5.6 C74 9.6 80 17.6 78 23.6 C82 19.6 84 20.7 90 28.7 C86 18.7 100 12.7 94 2.7 C104 6.7 110 14.7 108 20.7 C112 16.7 114 21.7 120 29.7 C116 19.7 130 13.7 124 3.7 C134 7.7 140 15.7 138 21.7 C142 17.7 142 26.1 148 34.1',
-          },
-          {
-            d: 'M6 44.5 l5 4 M36 27.6 l5 4 M66 19.6 l5 4 M96 16.7 l5 4 M126 17.7 l5 4',
-            role: 'ambient',
-          },
-          ...KAIDO_FORELEG,
-          {
-            d: 'M2 180 C2 170 14 166 20 172 C22 164 36 162 40 170 C46 166 54 170 52 176 M52 176 c6 0 6 -8 0 -8 c-3 0 -3 4 0 4 M98 180 C100 170 112 168 118 172 C122 164 136 164 140 172 C146 170 154 174 152 180 M98 180 c-6 0 -6 -8 0 -8 c3 0 3 4 0 4 M140 130 c10 0 12 -12 2 -14 c-6 0 -8 8 -2 8',
-            role: 'ambient',
-          },
-        ],
-        'translate(8 10) scale(0.9)',
-      ),
+      value: [
+        {
+          d: 'M45 62 L24 33 L25 8 L34 28 L49 36 L44 15 L57 33 L60 58 M115 62 L136 33 L135 8 L126 28 L111 36 L116 15 L103 33 L100 58',
+        },
+        {
+          d: 'M48 63 L33 57 L40 69 L13 60 L33 85 L17 90 L41 103 M112 63 L127 57 L120 69 L147 60 L127 85 L143 90 L119 103 M60 58 L67 34 L80 50 L93 34 L100 58',
+        },
+        {
+          d: 'M36 72 L71 87 L57 67 L80 78 L103 67 L89 87 L124 72 M46 77 Q52 96 68 86 M114 77 Q108 96 92 86 M56 82 v5 M104 82 v5',
+        },
+        {
+          d: 'M68 90 L57 108 C43 102 39 123 55 125 Q80 117 105 125 C121 123 117 102 103 108 L92 90 M58 114 l9 2 M102 114 l-9 2',
+        },
+        {
+          d: 'M46 113 C-3 116 40 177 13 168 C1 164 5 145 13 150 M114 113 C163 116 120 177 147 168 C159 164 155 145 147 150',
+          role: 'accent',
+        },
+        {
+          d: 'M36 123 Q80 205 124 123 M44 121 L58 146 L61 124 L71 136 L80 122 L89 136 L99 124 L102 146 L116 121 M64 157 Q80 139 96 157',
+        },
+        {
+          d: 'M36 137 L33 168 L51 157 L47 177 L66 168 L80 191 L94 168 L113 177 L109 157 L127 168 L124 137',
+        },
+      ],
     },
   ],
   // The brush as first drawn, and where the sparrow stood the Kurozumi
@@ -3506,9 +3469,8 @@ export const dressrosaRedrawn: Redrawings = {
       episode: 680,
       chapter: 745,
       value: [
-        ...DRESSROSA_CROWN,
+        ...moved(DRESSROSA_ARENA, 'translate(13 24) scale(0.84)'),
         ...DRESSROSA_NEW_PLATEAU,
-        ...DRESSROSA_COLOSSEUM,
         DRESSROSA_TOWN,
         ...DRESSROSA_SHORE,
         ...BIRDCAGE,
@@ -3518,9 +3480,8 @@ export const dressrosaRedrawn: Redrawings = {
       episode: 734,
       chapter: 791,
       value: [
-        ...DRESSROSA_CROWN,
+        ...DRESSROSA_ARENA,
         ...DRESSROSA_NEW_PLATEAU,
-        ...DRESSROSA_COLOSSEUM,
         {
           d: 'M3 136 L14.8 133.9 L16.9 145.7 L5.1 147.8 Z M3 136 L6.5 132.5 L18.3 130.4 L20.4 142.2 L16.9 145.7 M14.8 133.9 L18.3 130.4 M10 124 L16.6 126.4 L14.2 133 L7.6 130.6 Z M10 124 L13.5 120.5 L20.1 122.9 L17.7 129.5 L14.2 133 M16.6 126.4 L20.1 122.9 M116 140 L124.8 141.9 L122.9 150.7 L114.1 148.8 Z M116 140 L119.5 136.5 L128.3 138.4 L126.4 147.2 L122.9 150.7 M124.8 141.9 L128.3 138.4 M131 139 L140.9 137.6 L142.3 147.5 L132.4 148.9 Z M131 139 L134.5 135.5 L144.4 134.1 L145.8 144 L142.3 147.5 M140.9 137.6 L144.4 134.1 M147 140 L155.6 142.8 L152.8 151.3 L144.2 148.6 Z M147 140 L150.5 136.5 L159.1 139.3 L156.3 147.8 L152.8 151.3 M155.6 142.8 L159.1 139.3',
           role: 'soft',
