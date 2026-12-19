@@ -716,9 +716,9 @@ crow's show-only death. Its inventory is
 
 Its Meereen group (#1955) files Khal Moro, the show's alone (51, ordered at
 344), and three records the books have alone: the Tattered Prince (297), Skahaz
-mo Kandaq (295) and Quentyn Martell (278). Their drawings wait for #1956. In the
-show it steps Daenerys's captivity among the Dothraki and her return at their
-head, Tyrion as her Hand, Varys's errand to Westeros, Jorah's search for a cure,
+mo Kandaq (295) and Quentyn Martell (278), all four drawn by #1956. In the show
+it steps Daenerys's captivity among the Dothraki and her return at their head,
+Tyrion as her Hand, Varys's errand to Westeros, Jorah's search for a cure,
 Daario's charge in Meereen, Grey Worm and Missandei at her side again and the
 Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand, Hizdahr's
 arrest and Jhogo as a hostage. Its inventory is
@@ -732,13 +732,15 @@ as visits.
 Its group on Tyrion's road (#1957) files ten records, all the books' alone:
 Griff, Haldon and Duck (280), Lemore (294), Young Griff (296), the widow of the
 waterfront (299), Moqorro (305), Yezzan zo Qaggaz (319), Ben Plumm (329) and
-Harry Strickland (333). Their drawings wait for #1958. A person the books first
-show under another name keeps that name and id; who it is comes as a dated step.
-It steps Tyrion and Jorah into the Second Sons in the books (329 and 338). Its
-inventory is `docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`.
-The waiting pins of the earlier seasons (#1989) add, in the books, Tyrion's
-capture in Selhorys (294) and two visits to Volantis (278 and 299); the show's
-own visit (43) is now ordered at 294.
+Harry Strickland (333); #1958 draws them in `art/road.ts`, with Griff's true
+name (290), Yezzan's death (332) and Moqorro's new robe (335) as stages. A
+person the books first show under another name keeps that name and id; who it is
+comes as a dated step. It steps Tyrion and Jorah into the Second Sons in the
+books (329 and 338). Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-tyrions-road.md`. The waiting
+pins of the earlier seasons (#1989) add, in the books, Tyrion's capture in
+Selhorys (294) and two visits to Volantis (278 and 299); the show's own visit
+(43) is now ordered at 294.
 
 Its Riverlands and Iron Islands group (#1959) files no new record: no quoted
 line read names the show's septon Ray or the books' Hoster Blackwood. It steps
@@ -1187,9 +1189,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 292 redrawings of 208 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 297 redrawings of 213 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1643                                                                                    |
+| Dated timelines        | 1648                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |
