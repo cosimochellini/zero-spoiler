@@ -1,5 +1,6 @@
 import {
   type Drawings,
+  moved,
   type Redrawings,
   softened,
   type Stroke,
@@ -8,6 +9,28 @@ import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
 /** The ground every Dornish drawing here stands on. */
 const GROUND: Stroke = { d: 'M4 150 H156', role: 'ambient', dashed: true }
+
+/** Doran's chair without the far wheel, which a tipped chair hides. */
+const CHAIR: Stroke[] = [
+  { d: 'M40 100 H100 L112 92 H52 Z' },
+  { d: 'M42 106 Q56 100 70 106 Q84 100 98 106', role: 'soft' },
+  { d: 'M100 100 L106 40 M112 92 L118 32 M104 48 Q110 34 120 34' },
+  { d: `${circle(106, 36, 3)} ${circle(118, 28, 3)}` },
+  { d: 'M104 88 Q102 70 108 62 Q112 54 108 46', role: 'soft' },
+  { d: 'M48 76 H104 M48 76 q-6 0 -6 6 q0 4 4 4 M54 76 V100' },
+  { d: 'M44 100 V150 M54 92 V142' },
+  { d: 'M42 116 h4 M42 132 h4 M52 84 h4 M52 92 h4', role: 'soft' },
+  { d: circle(92, 120, 30), role: 'accent' },
+  {
+    d: `${circle(92, 120, 4)} M92 94 V116 M92 124 V146 M66 120 H88 M96 120 H118 M74 102 L89 117 M95 123 L110 138 M110 102 L95 117 M89 123 L74 138`,
+    role: 'soft',
+  },
+]
+/** The far side of the back, hatched. */
+const CHAIR_BACK_HATCH: Stroke = {
+  d: 'M114 52 l4 -2 M113 62 l4 -2 M112 72 l4 -2',
+  role: 'ambient',
+}
 
 /**
  * Doran Martell: his wheeled chair, side on with the seat in 3/4, for the
@@ -23,21 +46,9 @@ const GROUND: Stroke = { d: 'M4 150 H156', role: 'ambient', dashed: true }
  * wheel's rim.
  */
 const WHEELED_CHAIR: Stroke[] = [
-  { d: 'M40 100 H100 L112 92 H52 Z' },
-  { d: 'M42 106 Q56 100 70 106 Q84 100 98 106', role: 'soft' },
-  { d: 'M100 100 L106 40 M112 92 L118 32 M104 48 Q110 34 120 34' },
-  { d: `${circle(106, 36, 3)} ${circle(118, 28, 3)}` },
-  { d: 'M104 88 Q102 70 108 62 Q112 54 108 46', role: 'soft' },
-  { d: 'M48 76 H104 M48 76 q-6 0 -6 6 q0 4 4 4 M54 76 V100' },
-  { d: 'M44 100 V150 M54 92 V142' },
-  { d: 'M42 116 h4 M42 132 h4 M52 84 h4 M52 92 h4', role: 'soft' },
-  { d: circle(92, 120, 30), role: 'accent' },
-  {
-    d: `${circle(92, 120, 4)} M92 94 V116 M92 124 V146 M66 120 H88 M96 120 H118 M74 102 L89 117 M95 123 L110 138 M110 102 L95 117 M89 123 L74 138`,
-    role: 'soft',
-  },
+  ...CHAIR,
   { d: 'M118 98 A30 30 0 0 1 128 140', role: 'ambient' },
-  { d: 'M114 52 l4 -2 M113 62 l4 -2 M112 72 l4 -2', role: 'ambient' },
+  CHAIR_BACK_HATCH,
   GROUND,
   shadow(84, 156, 54),
 ]
@@ -59,6 +70,17 @@ const CYVASSE_DRAGON: Stroke[] = [
   },
 ]
 
+/** Areo's longaxe, without the floor it stands on. */
+const AXE: Stroke[] = [
+  { d: 'M78 150 V60 H82 V150 Z' },
+  { d: 'M76 60 H84 V50 H76 Z' },
+  { d: 'M78 54 H82', role: 'soft' },
+  { d: 'M77 50 V6' },
+  { d: 'M77 6 Q114 18 104 40 Q96 50 83 50', role: 'accent' },
+  { d: 'M81 46 V14 Q104 24 98 40', role: 'soft' },
+  { d: 'M98 44 l4 -3 M92 47 l4 -3', role: 'ambient' },
+  { d: 'M80 96 V140', role: 'soft' },
+]
 /**
  * Areo Hotah: his longaxe stood upright on the butt of its long shaft, a
  * single long blade, curved on its edge and straight at its back, closer
@@ -71,14 +93,7 @@ const CYVASSE_DRAGON: Stroke[] = [
  * is hatched; the accent is its edge.
  */
 const LONGAXE: Stroke[] = [
-  { d: 'M78 150 V60 H82 V150 Z' },
-  { d: 'M76 60 H84 V50 H76 Z' },
-  { d: 'M78 54 H82', role: 'soft' },
-  { d: 'M77 50 V6' },
-  { d: 'M77 6 Q114 18 104 40 Q96 50 83 50', role: 'accent' },
-  { d: 'M81 46 V14 Q104 24 98 40', role: 'soft' },
-  { d: 'M98 44 l4 -3 M92 47 l4 -3', role: 'ambient' },
-  { d: 'M80 96 V140', role: 'soft' },
+  ...AXE,
   { d: 'M36 150 H124', role: 'ambient', dashed: true },
   shadow(80, 156, 30),
 ]
@@ -111,6 +126,19 @@ const TOSSED_SPEAR: Stroke[] = [
   shadow(80, 156, 50),
 ]
 
+/** Trystane's sword in its scabbard, with the belt's two turns round it. */
+const SHEATHED: Stroke[] = [
+  { d: 'M74 150 V66 H86 V150 Q80 154 74 150 Z' },
+  { d: 'M80 72 V144', role: 'soft' },
+  { d: `M64 66 H96 M78 66 V42 H82 V66 ${circle(80, 38, 4)}`, role: 'accent' },
+  { d: 'M72 84 Q80 90 88 84 M72 92 Q80 98 88 92' },
+]
+/** The far side of Trystane's scabbard, hatched. */
+const SCABBARD_HATCH: Stroke = {
+  d: 'M84 108 l2 -2 M84 118 l2 -2 M84 128 l2 -2 M84 138 l2 -2',
+  role: 'ambient',
+}
+
 /**
  * Trystane Martell: his sword in its scabbard, stood upright with the belt
  * buckled round it and its free end on the ground, for the prince who
@@ -120,18 +148,12 @@ const TOSSED_SPEAR: Stroke[] = [
  * the hilt.
  */
 const SWORD_BELT: Stroke[] = [
-  { d: 'M74 150 V66 H86 V150 Q80 154 74 150 Z' },
-  { d: 'M80 72 V144', role: 'soft' },
-  { d: `M64 66 H96 M78 66 V42 H82 V66 ${circle(80, 38, 4)}`, role: 'accent' },
-  { d: 'M72 84 Q80 90 88 84 M72 92 Q80 98 88 92' },
+  ...SHEATHED,
   {
     d: 'M88 88 Q100 96 98 120 Q96 146 110 150 H146 M88 92 Q94 98 92 120 Q90 140 100 150',
   },
   { d: 'M134 146 h10 v8 h-10 Z M136 150 h6', role: 'soft' },
-  {
-    d: 'M84 108 l2 -2 M84 118 l2 -2 M84 128 l2 -2 M84 138 l2 -2',
-    role: 'ambient',
-  },
+  SCABBARD_HATCH,
   GROUND,
   shadow(90, 156, 40),
 ]
@@ -272,6 +294,62 @@ export const dorneRedrawn: Redrawings = {
       chapter: 266,
       source: 'chapter',
       value: [...softened(WHEELED_CHAIR), ...CYVASSE_DRAGON],
+    },
+    // The chair tipped over on its back, empty, the far wheel hidden under
+    // it: in "The Red Woman" (episode 51) Ellaria stabs him with a knife
+    // hidden in her bracelet and pulls him out of his chair onto the floor
+    // (Game of Thrones Wiki, Ellaria Sand and the episode). The show's
+    // alone: the books leave him alive, so chapter 344, their last, orders
+    // it. The pages put Doran on the floor, not the chair; its fall is a
+    // composition. The cyvasse dragon is the books' and stays off it.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...moved(
+          [...CHAIR, CHAIR_BACK_HATCH],
+          'translate(-42 0) rotate(93 92 120)',
+        ),
+        GROUND,
+        shadow(80, 156, 60),
+      ],
+    },
+  ],
+  'areo-hotah': [
+    // The longaxe fallen flat on the ground: Tyene stabs him in the back in
+    // "The Red Woman" (episode 51; Game of Thrones Wiki, the episode). The
+    // show's alone: the books leave him alive, so chapter 344, their last,
+    // orders it.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...moved(AXE, 'translate(0 66) rotate(-90 80 80)'),
+        GROUND,
+        shadow(80, 156, 66),
+      ],
+    },
+  ],
+  'trystane-martell': [
+    // The sword in its scabbard fallen flat, the belt gone: Obara kills him
+    // from behind aboard his ship in "The Red Woman" (episode 51; Game of
+    // Thrones Wiki, the episode). The record is the show's; The Watcher
+    // (chapter 310), which the episode lists for the plot on his life, only
+    // orders it, as his status step does. The page does not say whether he
+    // draws the sword; its fall is a composition.
+    {
+      episode: 51,
+      chapter: 310,
+      value: [
+        ...moved(
+          [...SHEATHED, SCABBARD_HATCH],
+          'translate(0 34) rotate(-90 80 100)',
+        ),
+        GROUND,
+        shadow(80, 156, 56),
+      ],
     },
   ],
 }

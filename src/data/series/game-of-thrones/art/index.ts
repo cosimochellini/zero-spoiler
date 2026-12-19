@@ -225,9 +225,9 @@ const PERSON: Stroke[] = [
  * and North cast (#1949) is drawn in `north.ts` by #1950, its Braavos cast
  * (#1953), Lady Crane, in `braavos.ts` by #1954, and its cast beyond the
  * Wall (#1951), the Night King, in `north.ts` beside the three-eyed crow by
- * #1952. Its Meereen (#1955), Tyrion's road (#1957) and Dorne and Reach
- * (#1961) casts show `PERSON` until their drawing children (#1956, #1958,
- * #1962) draw them.
+ * #1952. Its Dorne and Reach cast (#1961), Randyll Tarly, is drawn in
+ * `oldtown.ts` on Sam's road by #1962. A sixth-stage cast whose drawing
+ * child has not landed shows `PERSON` until it does.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -269,8 +269,6 @@ export const DRAWINGS = {
   'yezzan-zo-qaggaz': PERSON,
   'ben-plumm': PERSON,
   'harry-strickland': PERSON,
-  // #1961: the sixth stage's Dorne and Reach cast, until #1962 draws it.
-  'randyll-tarly': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

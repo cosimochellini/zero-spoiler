@@ -1,15 +1,16 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season2 } from '~/data/series/game-of-thrones/records/season-2'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
-import { slotOpen, type Unit } from '~/test/gates'
+import { sidesOf, slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
-import type { Reader } from './reader.server'
+import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
@@ -579,5 +580,165 @@ describe('the season’s leads', () => {
         'olenna-tyrell',
       ]),
     )
+  })
+})
+
+/** Whether the drawings are keyed by this record id. */
+function isArtId(id: string): id is keyof typeof DRAWINGS {
+  return Object.hasOwn(DRAWINGS, id)
+}
+
+/** A record id the drawings are keyed by, or the table is wrong. */
+function artId(id: string): keyof typeof DRAWINGS {
+  if (!isArtId(id)) {
+    throw new Error(`${id} has no drawing`)
+  }
+  return id
+}
+
+/** The reader at the end of this medium, who has reached all of it. */
+function atTheEnd(unit: Unit): Reader {
+  return unit === 'chapter' ?
+      reader('chapter', archive.series.chapterCeiling)
+    : reader('episode', archive.series.episodeCeiling)
+}
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1962).
+    const own = DRAWINGS[artId(id)]
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === own)
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // Randyll's roles leave Heartsbane as it is, and Samwell takes it in the
+  // episode that opens him, so no stage can follow (#1962).
+  it.each(byUnit(RECORDS))(
+    'keeps $id’s first drawing by $unit to the end of that medium',
+    ({ id, unit }) => {
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(drawingOf(character(id), atTheEnd(unit)).strokes).toStrictEqual(
+        DRAWINGS[artId(id)],
+      )
+    },
+  )
+})
+
+/**
+ * Every stage the group's drawing child adds (#1962), pinned by hand, with
+ * the medium the engine reads it in, its index among the record's stages
+ * and the drawing a reader one before it sees. All three are the deaths of
+ * "The Red Woman" (episode 51), the show's alone: Doran's and Areo's
+ * ordered by the books' last chapter (344), as their status steps are, and
+ * Trystane's, a show-only record, by The Watcher (310). Doran's pact
+ * (49 / 266, the books') comes before his.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  index: number
+  source: Unit
+}[] = [
+  {
+    id: 'doran-martell',
+    episode: 51,
+    chapter: 344,
+    source: 'episode',
+    index: 1,
+  },
+  { id: 'areo-hotah', episode: 51, chapter: 344, source: 'episode', index: 0 },
+  {
+    id: 'trystane-martell',
+    episode: 51,
+    chapter: 310,
+    source: 'episode',
+    index: 0,
+  },
+]
+
+/** The drawing a reader of this medium sees just before a stage. */
+function drawingBefore(
+  id: keyof typeof DRAWINGS,
+  index: number,
+  unit: Unit,
+): unknown {
+  const owner = character(id)
+  const earlier = (REDRAWINGS[id] ?? [])
+    .slice(0, index)
+    .filter((stage) => (owner.source ?? stage.source ?? unit) === unit)
+
+  return earlier.at(-1)?.value ?? DRAWINGS[id]
+}
+
+describe('the stages this test pins', () => {
+  it('keeps Doran’s pact before his death', () => {
+    expect(
+      REDRAWINGS['doran-martell']?.map(({ episode, chapter }) => [
+        episode,
+        chapter,
+      ]),
+    ).toStrictEqual([
+      [49, 266],
+      [51, 344],
+    ])
+  })
+
+  it.each(['areo-hotah', 'trystane-martell'])(
+    'gives %s the one stage this test pins, and no other',
+    (id) => {
+      expect(REDRAWINGS[id]).toHaveLength(1)
+    },
+  )
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, index, unit, before, reached }) => {
+    it.each(LOCALES)('at its pin, not one before, in %s', (locale) => {
+      const owner = character(id)
+      const stage = REDRAWINGS[id]?.[index]
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, before, locale)).strokes,
+      ).toStrictEqual(drawingBefore(id, index, unit))
+      expect(
+        drawingOf(owner, readerFor(archive, reached, locale)).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)
+
+describe('the deaths in the books', () => {
+  // The books leave all three alive: a book reader at the end still sees
+  // the chair with the cyvasse dragon and the standing axe, and has no page
+  // for the show's Trystane.
+  it('keeps Doran in his chair with the pact', () => {
+    expect(
+      drawingOf(character('doran-martell'), otherAtTheEnd('episode')).strokes,
+    ).toStrictEqual(REDRAWINGS['doran-martell']?.[0]?.value)
+  })
+
+  it('keeps Areo’s axe standing', () => {
+    expect(
+      drawingOf(character('areo-hotah'), otherAtTheEnd('episode')).strokes,
+    ).toStrictEqual(DRAWINGS['areo-hotah'])
+  })
+
+  it('gives a book reader no page for Trystane', () => {
+    expect(
+      characterPage('trystane-martell', otherAtTheEnd('episode')),
+    ).toBeUndefined()
   })
 })

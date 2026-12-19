@@ -752,13 +752,13 @@ Harwin and Bronn in the books (270, 161 and 262), and adds the siege and the
 surrender of Riverrun as visits in both media.
 
 Its Dorne and Reach group (#1961) files Randyll Tarly, in season 2 where his
-book gate falls (56 / 96); his drawing waits for #1962. In the show it steps
-Ellaria's rise in Dorne with Obara and the deaths it brings, Olenna's alliance,
-and Sam's and Gilly's road by Horn Hill to the Citadel; in the books, the
-errands Prince Doran gives the Sand Snakes and Ser Balon's hunt for Gerold
-Dayne. The check of the earlier records (#1991) adds the show's first visits to
-Horn Hill (56), Oldtown and the Citadel (60), and rewords Myrcella's shared role
-at 49 / 310. Its inventory is
+book gate falls (56 / 96); #1962 draws him, with Doran's, Areo's and Trystane's
+deaths in the show as stages. In the show it steps Ellaria's rise in Dorne with
+Obara and the deaths it brings, Olenna's alliance, and Sam's and Gilly's road by
+Horn Hill to the Citadel; in the books, the errands Prince Doran gives the Sand
+Snakes and Ser Balon's hunt for Gerold Dayne. The check of the earlier records
+(#1991) adds the show's first visits to Horn Hill (56), Oldtown and the Citadel
+(60), and rewords Myrcella's shared role at 49 / 310. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
@@ -1187,9 +1187,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 292 redrawings of 208 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 295 redrawings of 210 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1643                                                                                    |
+| Dated timelines        | 1645                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |
