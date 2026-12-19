@@ -7,7 +7,7 @@ import type { DebutView } from '~/lib/view/debut'
 import { loadedSeries } from '~/test/series'
 
 import { abilityPage } from './abilities.server'
-import { characterPage } from './pages.server'
+import { characterPage, shelvesPage } from './pages.server'
 import { placePage } from './placePage.server'
 import { pageReader, type Reader } from './reader.server'
 
@@ -193,6 +193,28 @@ describe('a debut whose arc at the point is covered', () => {
 
     expect(debut).toBeDefined()
     expect(debut?.arc).toBeUndefined()
+  })
+})
+
+/** The heading of the characters page's shelf that holds a character. */
+function shelfHeadingOf(id: string, r: Reader): unknown {
+  return shelvesPage(r).find(({ open }) =>
+    open.some((character) => character.id === id),
+  )?.arc
+}
+
+describe('Johnny’s page at chapter 50', () => {
+  // Episode 19 but chapter 43, where Baratie starts: a chapter reader meets
+  // him in Baratie, on his page and on the characters page alike (#2061).
+  it('names the arc his shelf is under', () => {
+    const { archive } = loadedSeries('one-piece')
+    const id = 'johnny'
+    const r = pageReader(archive, chapter(50), { id, locale: 'en' })
+
+    expect(characterPage(id, r)?.detail.debut?.arc?.id).toBe('baratie-arc')
+    expect(shelfHeadingOf(id, r)).toMatchObject({
+      record: { id: 'baratie-arc' },
+    })
   })
 })
 

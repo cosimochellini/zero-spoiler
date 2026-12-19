@@ -353,15 +353,20 @@ function lastIn(archive: SeriesArchive, unit: Source): number {
  * The engine, against the characters page's own shelving (`shelvesOf`): at
  * the end of the anime every arc with a page lists, as its debuts, the
  * characters its shelf holds. Two derivations of one rule, so a stretch or
- * a shelf that drifts from the other fails here. A manga reader's shelves
- * keep the anime's order where they can (`chapterShelves`), so chapters are
- * held to the wiki's Enies Lobby stretch instead (ch 375–430).
+ * a shelf that drifts from the other fails here, in either unit: a manga
+ * reader's shelves are the manga's own (#2061). Chapters are also held to
+ * the wiki's Enies Lobby stretch (ch 375–430).
  */
 describe('every arc’s debuts', () => {
-  it.each([ONE_PIECE, HUNTER])(
-    'match the shelves in $series.slug',
-    (archive) => {
-      const r = readerFor(archive, episode(lastIn(archive, 'episode')), 'en')
+  it.each(
+    [ONE_PIECE, HUNTER].flatMap((archive) => [
+      { archive, at: episode(lastIn(archive, 'episode')) },
+      { archive, at: chapter(lastIn(archive, 'chapter')) },
+    ]),
+  )(
+    'match the shelves in $archive.series.slug at $at.mode',
+    ({ archive, at }) => {
+      const r = readerFor(archive, at, 'en')
       const shelves = new Map(
         r.archive.bookSections.map(({ arc, characters }) => [
           arc.id,

@@ -1,6 +1,7 @@
 import { byNumber, byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
+import { arcTableOf } from '~/data/arcs'
 import { vouches } from '~/data/chapterTable'
 import type { PowerBody } from '~/data/features'
 import { toldIn } from '~/data/reveal'
@@ -905,6 +906,26 @@ describe.each(LOADED_SERIES)('the shelves of $slug', ({ archive }) => {
             thresholdIn(section.arc, mode),
             character.id,
           ).toBeLessThanOrEqual(thresholdIn(character, mode))
+        }
+      }
+    },
+  )
+
+  // The shelf a character's page and the arc pages agree on: the arc at its
+  // point in the reader's unit, so a chapter reader meets Johnny (episode 19,
+  // chapter 43) in Baratie on every page, not in Syrup Village (#2061).
+  it.each<Source>(['episode', 'chapter'])(
+    'shelves every %s character under the arc at its point',
+    (source) => {
+      const copy = archiveIn(archive, source)
+      const table = arcTableOf(copy)
+
+      for (const section of copy.bookSections) {
+        for (const character of section.characters) {
+          expect(
+            table.at(source, thresholdIn(character, source))?.id,
+            character.id,
+          ).toBe(section.arc.id)
         }
       }
     },

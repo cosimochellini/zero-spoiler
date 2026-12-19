@@ -93,7 +93,6 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
   }
   const found = (entity: Entity | undefined): Entity | undefined =>
     entity !== undefined && has(entity) ? named(entity) : undefined
-  const shelves = shelvedIn(archive.bookSections, { has, named, project: kept })
 
   return {
     ...archive,
@@ -105,11 +104,13 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
     fruits: kept(archive.fruits),
     places: kept(archive.places),
     ships: kept(archive.ships),
-    // Reordered introductions can belong to a different arc in the manga.
+    // A chapter reader's shelves are the manga's own: each character under
+    // the arc at its chapter, the arc its page's debut and the arc pages
+    // name (`arcTableOf`, #2061), not the anime's shelf it was filed under.
     bookSections:
       source === 'chapter' ?
-        chapterShelves(shelves, kept(archive.arcs))
-      : shelves,
+        shelvesOf(kept(archive.arcs), kept(archive.characters), 'chapter')
+      : shelvedIn(archive.bookSections, { has, named, project: kept }),
     sagas: archive.sagas.map((saga) => ({
       ...saga,
       entries: kept(saga.entries),
@@ -209,37 +210,4 @@ function shelvedIn(
   }
 
   return shelves.filter((shelf) => shelf.characters.length > 0)
-}
-
-/** Keep established shelves, moving only names whose manga heading is still closed. */
-function chapterShelves(
-  sections: BookSection[],
-  arcs: Entity[],
-): BookSection[] {
-  const misplaced = new Set(
-    sections.flatMap(({ arc, characters }) =>
-      characters.filter(
-        (character) => character.revealedAtChapter < arc.revealedAtChapter,
-      ),
-    ),
-  )
-  if (misplaced.size === 0) {
-    return sections
-  }
-
-  const kept = sections.map(({ arc, characters }) => ({
-    arc,
-    characters: characters.filter((character) => !misplaced.has(character)),
-  }))
-  const replacements = shelvesOf(arcs, [...misplaced], 'chapter')
-  for (const replacement of replacements) {
-    const existing = kept.find(({ arc }) => arc.id === replacement.arc.id)
-    if (existing === undefined) {
-      kept.push(replacement)
-    } else {
-      existing.characters.push(...replacement.characters)
-    }
-  }
-
-  return kept.filter(({ characters }) => characters.length > 0)
 }
