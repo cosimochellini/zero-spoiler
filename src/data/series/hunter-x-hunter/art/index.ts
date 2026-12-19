@@ -76,11 +76,7 @@ import {
   kakinPhase1Beasts,
   kakinPhase1Redrawn,
 } from './kakin-phase-1'
-import {
-  BLACK_WHALE,
-  KAKIN_PHASE_2_DRAWINGS,
-  kakinPhase2Redrawn,
-} from './kakin-phase-2'
+import { KAKIN_PHASE_2_DRAWINGS, kakinPhase2Redrawn } from './kakin-phase-2'
 import { KAKIN_PHASE_3_DRAWINGS, kakinPhase3Redrawn } from './kakin-phase-3'
 import { KAKIN_PHASE_4_DRAWINGS, kakinPhase4Redrawn } from './kakin-phase-4'
 import { KAKIN_PHASE_5_DRAWINGS, kakinPhase5Redrawn } from './kakin-phase-5'
@@ -341,88 +337,61 @@ export const DRAWINGS = {
   ...CHIMERA_ANT_ABILITY_DRAWINGS,
   ...YORKNEW_CITY_DRAWINGS,
   ...GREED_ISLAND_DRAWINGS,
-  // A Hunter licence lying tilted, seen from its back: a card like a credit
-  // card but a little thicker, its edge hatched, and the magnetic strip in
-  // the record's tint. Gon finds the one Kite dropped in chapter 1, and the
-  // licence is what every applicant sits the exam for. No number, no
-  // lettering.
+  // Hunter licence, chapter 1. Keep the emblem legible without lettering.
   'hunter-exam-arc': [
     {
-      d: 'M24 91 L112 65 Q117 64 119 68 L141 108 Q143 112 138 114 L50 140 Q45 141 43 137 L21 97 Q19 92 24 91 Z',
+      d: 'M35 46 L104 29 Q111 27 113 35 L139 141 Q141 149 133 151 L64 168 Q56 170 54 162 L28 56 Q26 48 35 46 Z',
     },
+    { d: 'M32 68 L117 47 M50 143 L135 122' },
+    { d: 'M53 82 L103 70 L65 132 L115 120 Z', role: 'accent' },
+    { d: 'M58 103 L69 110 L62 121 M105 85 L98 96 L109 103' },
+    { d: 'M69 153 L91 148 M112 143 L125 140', role: 'soft' },
+    shadow(82, 179, 50),
+  ],
+
+  // Heavens Arena above the clouds, chapter 44 / episode 27.
+  'heavens-arena-arc': [
+    { d: 'M80 13 V31 M64 46 L71 31 H89 L96 46' },
+    { d: 'M45 46 Q80 39 115 46 L106 66 Q80 61 54 66 Z', role: 'accent' },
+    { d: 'M51 56 Q80 50 109 56', role: 'soft' },
+    { d: 'M59 66 Q70 105 40 170 M101 66 Q90 105 120 170' },
     {
-      d: 'M21 97 V102 L43 142 Q45 146 50 145 L138 119 Q143 117 141 113 V108',
+      d: 'M73 80 L65 169 M87 80 L95 169 M56 126 Q80 121 104 126 M50 145 Q80 139 110 145',
       role: 'soft',
     },
     {
-      d: 'M48 141 l3 4 M64 136 l3 4 M80 131 l3 4 M96 127 l3 4 M112 122 l3 4 M128 117 l3 4',
+      d: 'M12 114 H51 M20 114 C7 107 14 92 27 96 C30 76 53 80 52 96 M109 103 H149 M140 103 C153 92 142 83 133 87 C129 72 112 74 109 87 M25 171 H135',
       role: 'ambient',
     },
-    { d: 'M25 102 L119 74 L124 83 L30 111 Z', role: 'accent' },
-    shadow(82, 162, 58),
   ],
 
-  // A tower of many floors rising out of a city, its top storeys in the
-  // record's tint, a cloud across its middle and an airship passing: the
-  // arena Gon and Killua see from the airship and enter in episode 27 and
-  // chapter 44.
-  'heavens-arena-arc': [
-    { d: 'M66 150 L72 36 H88 L94 150' },
-    { d: 'M72 36 L76 24 H84 L88 36 M80 24 V12', role: 'accent' },
-    { d: 'M74 48 H86 M74 60 H86', role: 'accent' },
-    { d: 'M71 80 H89 M70 100 H90 M69 120 H91 M68 138 H92', role: 'soft' },
-    { d: 'M84 40 L90 150', role: 'ambient' },
-    {
-      d: 'M44 92 C40 84 50 78 56 84 C60 76 72 76 74 84 M86 84 C90 76 102 76 104 84 C110 78 120 84 116 92 Z',
-      role: 'ambient',
-    },
-    { d: `${ellipse(36, 48, 16, 6)} M30 54 h12 v4 h-12 Z` },
-    { d: 'M20 48 l-6 -5 v10 z', role: 'soft' },
-    { d: 'M18 150 V128 h16 V150 M40 150 V136 h14 V150' },
-    { d: 'M106 150 V132 h18 V150 M128 150 V140 h12 V150' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    shadow(80, 158, 30),
-  ],
-
-  // An auctioneer's gavel resting on its round block, the head in wine with
-  // its two faces seen from the side: the auction in Yorknew City, the
-  // largest in the world, where the friends agree to meet on the first of
-  // September, as Gon goes home before it in episode 37 and chapter 64.
+  // Yorknew auction, chapter 64 / episode 37.
   'yorknew-city-arc': [
-    { d: ellipse(76, 132, 40, 11) },
-    { d: 'M36 132 V142 C36 150 116 150 116 142 V132' },
-    { d: ellipse(76, 132, 28, 7), role: 'soft' },
     {
-      d: 'M44 146 l-2 -6 M58 149 l-2 -7 M94 149 l2 -7 M108 146 l2 -6',
-      role: 'ambient',
+      d: 'M26 66 L44 55 L75 106 L57 118 Z M19 70 L51 50 L44 39 L12 59 Z M52 121 L84 101 L91 112 L59 132 Z',
+      role: 'accent',
     },
-    { d: 'M35.9 90.4 L49.1 78.2 L76.1 107.6 L62.9 119.8 Z', role: 'accent' },
-    { d: 'M38.6 93.3 L51.8 81.1 M60.2 116.9 L73.4 104.7', role: 'soft' },
-    { d: 'M61 91 L104 51.5 M65 95 L108 55.5' },
-    { d: 'M104 51.5 C106 47 112 50 108 55.5' },
-    { d: 'M66 117 l8 -7.4 M70 113 l7 -6.4', role: 'ambient' },
-    shadow(76, 160, 46),
+    { d: 'M57 75 L123 30 C135 22 147 40 135 48 L65 88 Z' },
+    { d: 'M111 39 L121 55 M34 78 L53 66 M50 103 L68 92', role: 'soft' },
+    { d: ellipse(75, 148, 52, 10) },
+    { d: 'M23 148 V160 C23 175 127 175 127 160 V148' },
+    { d: 'M101 117 L111 104 M109 128 L129 121', role: 'soft' },
   ],
 
-  // A game cartridge standing in the slot of its console, its label recess
-  // in orange and the console's far side hatched: the game sold at the Yorknew
-  // auction, the lead to Ging, in episode 59 and chapter 120.
+  // Greed Island console and game, chapter 120 / episode 59.
   'greed-island-arc': [
-    { d: 'M24 122 L104 122 L136 106 L56 106 Z' },
-    { d: 'M24 122 V140 H104 V122 M104 140 L136 124 V106' },
+    { d: 'M40 118 V43 L51 32 H109 L120 43 V118 Z' },
+    { d: 'M54 46 H106 V101 H54 Z', role: 'accent' },
     {
-      d: 'M108 132 l6 -3 M114 136 l6 -3 M120 128 l6 -3 M126 124 l6 -3',
-      role: 'ambient',
+      d: 'M62 65 L80 54 L98 65 L80 91 Z M62 65 H98 M72 65 L80 91 L88 65',
+      role: 'soft',
     },
-    { d: 'M60 116 L92 116 L102 111 L70 111 Z', role: 'soft' },
-    { d: 'M64 114 V50 H96 V114' },
-    { d: 'M96 50 L106 45 V109 L96 114', role: 'soft' },
-    { d: 'M64 50 L74 45 H106', role: 'soft' },
-    { d: 'M70 64 H90 V100 H70 Z', role: 'accent' },
-    { d: 'M70 56 H90', role: 'soft' },
-    { d: dot(36, 132) },
-    { d: 'M44 132 h12', role: 'soft' },
-    shadow(80, 150, 56),
+    {
+      d: 'M40 96 H28 L12 130 H148 L132 96 H120 M12 130 V159 H148 V130 M31 118 H129',
+    },
+    { d: circle(33, 144, 6), role: 'soft' },
+    { d: 'M60 144 H81 M101 144 H122', role: 'soft' },
+    shadow(80, 171, 58),
   ],
 
   // Spin's camera, a compact box seen from above and to one side, the lens
@@ -513,58 +482,52 @@ export const DRAWINGS = {
     { d: 'M60 50 Q80 56 104 50', role: 'ambient' },
     shadow(80, 168, 50),
   ],
-  // A chimera ant in 3/4 from above, the head, thorax and abdomen as three
-  // solid segments, the abdomen in vermilion with its underside hatched,
-  // the elbowed feelers, the three near legs reaching to the ground and the
-  // far ones short behind: the aggressive insect under quarantine that Gon
-  // and Killua first see in episode 76, and the queen of chapter 186. No
-  // eyes and no jaws.
+  // Chimera ant seen from above, chapter 186 / episode 76.
   'chimera-ant-arc': [
-    { d: ellipse(110, 112, 30, 22), role: 'accent' },
-    { d: 'M92 100 Q108 92 126 96 M88 114 Q108 106 134 110', role: 'soft' },
+    { d: 'M80 75 C54 75 54 41 80 46 C106 41 106 75 80 75 Z' },
+    { d: 'M69 48 L53 24 L28 34 M91 48 L107 24 L132 34' },
+    { d: ellipse(80, 94, 15, 19) },
     {
-      d: 'M96 130 l6 -5 M108 133 l6 -5 M120 131 l6 -5 M131 124 l5 -4',
-      role: 'ambient',
+      d: 'M69 82 L43 69 L24 50 M65 94 L33 89 L14 111 M71 109 L44 122 L30 157 M91 82 L117 69 L136 50 M95 94 L127 89 L146 111 M89 109 L116 122 L130 157',
     },
-    { d: 'M78 100 L82 104' },
-    { d: ellipse(64, 96, 16, 10) },
-    { d: 'M52 92 Q64 88 76 92', role: 'soft' },
-    { d: 'M50 92 L46 88' },
-    { d: circle(36, 80, 12) },
-    { d: 'M30 70 L24 50 L8 46 M42 69 L48 50 L36 34', role: 'soft' },
     {
-      d: 'M56 104 L42 124 L30 150 M66 106 L68 128 L62 150 M74 102 L84 126 L90 150',
+      d: 'M80 113 C44 113 46 163 80 180 C114 163 116 113 80 113 Z',
+      role: 'accent',
     },
-    { d: 'M58 88 L50 74 M68 86 L72 72 M74 90 L88 80', role: 'soft' },
-    { d: 'M72 92 l5 -3 M74 98 l5 -3', role: 'ambient' },
-    shadow(80, 156, 54),
+    { d: 'M56 133 Q80 122 104 133 M57 151 Q80 140 103 151', role: 'soft' },
   ],
 
-  // A ballot box seen from above and to the side, a folded ballot in
-  // lavender going into its slot: the vote for a new chairman of the Hunter
-  // Association that the twelve Zodiacs meet to set up in episode 137 and
-  // chapter 319.
+  // Chairman election, chapter 319 / episode 137.
   'election-arc': [
-    { d: 'M34 82 L92 82 L126 66 L68 66 Z' },
-    { d: 'M34 82 V146 H92 V82 M92 146 L126 130 V66' },
-    { d: 'M62 76 L88 76 L96 72 L70 72 Z', role: 'soft' },
     {
-      d: 'M98 140 l20 -10 M98 128 l20 -10 M98 116 l20 -10 M98 104 l20 -10 M98 92 l20 -10',
-      role: 'ambient',
+      d: 'M53 98 L36 41 L105 21 L127 98 Z M61 65 L78 75 L96 40',
+      role: 'accent',
     },
-    { d: 'M76 74 L68 30 L100 24 L106 66', role: 'accent' },
-    { d: 'M72 50 L102 44', role: 'accent' },
-    { d: 'M76 36 L94 33 M78 42 L96 39', role: 'soft' },
-    { d: 'M40 100 H86 M40 108 H74', role: 'soft' },
-    shadow(80, 156, 52),
+    {
+      d: 'M45 77 H31 L14 111 H146 L129 77 H123 M38 98 H137 M14 111 V164 H146 V111',
+    },
+    { d: 'M69 111 V131 Q80 145 91 131 V111 M80 122 V127' },
+    { d: 'M28 123 V151 H48 M132 123 V151 H112', role: 'soft' },
+    shadow(80, 175, 59),
   ],
 
-  // The Black Whale 1 at sea, the same drawing as the ship's own
-  // (`BLACK_WHALE`): the hull hatched below its deck, the five tiers
-  // stepped up it with their rows of windows, and the top dome in tint.
-  // The arc opens with the king's announcement in chapter 340; Kakin
-  // presents the ship that carries the whole arc in chapter 342.
-  'kakin-arc': BLACK_WHALE,
+  // Black Whale bow, chapter 342. Leave room between decks at thumbnail size.
+  'kakin-arc': [
+    { d: 'M39 78 C39 13 121 13 121 78 Z', role: 'accent' },
+    {
+      d: 'M80 30 V16 M80 30 Q62 43 62 77 M80 30 Q98 43 98 77 M45 52 H115',
+      role: 'soft',
+    },
+    { d: 'M31 108 V78 H129 V108 M31 93 H129 M20 125 V108 H140 V125' },
+    {
+      d: 'M10 125 L80 114 L150 125 Q145 150 114 163 M10 125 Q15 150 46 163 M80 114 V165',
+    },
+    { d: 'M27 137 L63 132 M97 132 L133 137', role: 'soft' },
+    {
+      d: 'M8 167 Q26 154 44 167 T80 167 T116 167 T152 167 M29 181 Q46 170 63 181 T97 181 T131 181',
+      role: 'ambient',
+    },
+  ],
 
   // Gon's fishing rod, held at the cork grip, the reel under it a drum in
   // three-quarter view, its face in the record's tint and its side
