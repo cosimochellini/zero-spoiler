@@ -214,8 +214,11 @@ const GOBLET: Stroke[] = [
  * cast on Tyrion's road and the Golden Company (#1957) in `road.ts` by
  * #1958, and its Dorne and Reach cast (#1961), Randyll Tarly, in
  * `oldtown.ts` on Sam's road by #1962. Its Riverlands and Iron Islands
- * group (#1959) files no new record, so every sixth-stage record has its
- * own drawing and the placeholder bust is gone.
+ * group (#1959) files no new character, and its sixth-stage stages,
+ * Balon's, the Hound's, the Blackfish's and the three Freys', are drawn
+ * already, in the files of the casts that first filed them (checked by
+ * #1960). So every sixth-stage record has its own drawing and the
+ * placeholder bust is gone.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
