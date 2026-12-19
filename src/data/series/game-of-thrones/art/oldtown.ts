@@ -136,8 +136,8 @@ const GOLDENHEART_BOW: Stroke[] = [
  * crossguard the bow's limbs, the pommel the arrow's fletching) and the
  * wooden scabbard a large gnarl at its centre. The books give no picture
  * of it: A Wiki of Ice and Fire only lists it among the objects of Catelyn
- * II of A Clash of Kings (chapter 96), his book gate, and they say he
- * wields it in battle (the wiki's Randyll Tarly page). No page says it
+ * II of A Clash of Kings (chapter 96), his book gate, and the Heartsbane
+ * page's book section says he wields it in battle. No page says it
  * rests in its scabbard there; the rests, the mantel, the grip's wrap and
  * the grain are drawn by eye. The scabbard's underside and the shade under
  * the mantel are hatched; the accent is the crossguard's bow.
