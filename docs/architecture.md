@@ -716,9 +716,9 @@ crow's show-only death. Its inventory is
 
 Its Meereen group (#1955) files Khal Moro, the show's alone (51, ordered at
 344), and three records the books have alone: the Tattered Prince (297), Skahaz
-mo Kandaq (295) and Quentyn Martell (278). Their drawings wait for #1956. In the
-show it steps Daenerys's captivity among the Dothraki and her return at their
-head, Tyrion as her Hand, Varys's errand to Westeros, Jorah's search for a cure,
+mo Kandaq (295) and Quentyn Martell (278), all four drawn by #1956. In the show
+it steps Daenerys's captivity among the Dothraki and her return at their head,
+Tyrion as her Hand, Varys's errand to Westeros, Jorah's search for a cure,
 Daario's charge in Meereen, Grey Worm and Missandei at her side again and the
 Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand, Hizdahr's
 arrest and Jhogo as a hostage. Its inventory is
@@ -1187,9 +1187,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 335                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 292 redrawings of 208 records |
+| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 294 redrawings of 210 records |
 | Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1643                                                                                    |
+| Dated timelines        | 1645                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |

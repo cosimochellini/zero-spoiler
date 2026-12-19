@@ -32,9 +32,8 @@ stepped, the rest pending, owner checks or omitted.
 
 ## Filed
 
-Gates as episode / site chapter. Every record shows the placeholder bust
-(`PERSON`) until #1956 draws it, and is `pending` → #1968 in the relationship
-registry.
+Gates as episode / site chapter. Each record has its own drawing (#1956, below),
+and is `pending` → #1968 in the relationship registry.
 
 | Record                          | Gate     | Naming                                                                                                                                                                                                 |
 | ------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -96,6 +95,37 @@ Checked, not stepped:
 - Daario's books side, a hostage from 322 like Jhogo, is filed by #1988.
 - The waiting pins of section 6 of `game-of-thrones-stage-6-waiting.md` are
   #1988's (below).
+
+## Drawings (#1956)
+
+Each record's placeholder bust is replaced by a drawing of its own, in
+`art/essos.ts`, and the group's two deaths in the stage are drawn as stages.
+Neither the books nor the episodes were viewed: every shape is drawn by eye from
+the Game of Thrones Wiki's Moro page, A Wiki of Ice and Fire's Tattered Prince
+(cached) and Skahaz mo Kandaq (read through the Firecrawl tool) pages and the
+cached synopses of Chapters 6, 68 and 70, and the Ice and Fire Wiki's Quentyn
+Martell and House Martell pages.
+
+| Record             | Drawing                                                                   | Accent      |
+| ------------------ | ------------------------------------------------------------------------- | ----------- |
+| `moro`             | The cord cut from Daenerys's hands and a curved knife stood in the ground | knife blade |
+| `quentyn-martell`  | A shield with the Martell sun pierced by a spear (his house stands in)    | sun         |
+| `tattered-prince`  | His ragged cloak of strips on a stand (The Windblown, 297)                | torn hem    |
+| `skahaz-mo-kandaq` | A brass helm shaped as a beast's head, the Brazen Beasts' (288 on)        | ears        |
+
+Stages:
+
+- Moro, 54 / 344, the show's alone: the knife fallen flat before the cord ("Book
+  of the Stranger").
+- Quentyn, 58 / 342, the books' alone: the shield fallen flat on the ground (The
+  Queen's Hand).
+
+Checked with no stage: the roles of Daenerys (51, 54, 60; 274, 315, 343),
+Tyrion, Grey Worm, Missandei, Varys, Jorah, Daario, Asha, Theon, Barristan and
+Hizdahr, and Skahaz's and Quentyn's own role steps; the captivities of Daenerys
+(51), Jhogo and Daario (322) and Hizdahr (342), states of the body; Daenerys's
+walk out of the burning temple (54), whose pyre and hatchlings already stand for
+her fire; and the stage-5 and earlier deaths, already drawn.
 
 ## The waiting pins (#1988)
 
