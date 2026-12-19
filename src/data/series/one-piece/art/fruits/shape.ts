@@ -105,13 +105,25 @@ export function sideOf(family: BodyFamily, steps = STEPS): [number, number][] {
 }
 
 /**
+ * Each family's side at the default steps, read once: `widthAt` runs for
+ * every drawn row of every fruit body (#2214).
+ */
+const SIDES: Record<BodyFamily, [number, number][]> = {
+  gourd: sideOf('gourd'),
+  heart: sideOf('heart'),
+  oblong: sideOf('oblong'),
+  pear: sideOf('pear'),
+  round: sideOf('round'),
+}
+
+/**
  * How far the right side of a body reaches at height `y`, both as fractions
  * of its radii. It is read off the profile's outline, which on a pear or
  * a gourd runs well inside the ellipse its radii describe. Above the top
  * or below the foot the side never crosses `y`, so the width there is 0.
  */
 export function widthAt(family: BodyFamily, y: number): number {
-  const side = sideOf(family)
+  const side = SIDES[family]
   let width = 0
 
   for (const [index, [x1, y1]] of side.entries()) {
