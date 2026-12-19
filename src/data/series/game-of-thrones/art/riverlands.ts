@@ -598,7 +598,7 @@ const SCABBARD: Stroke[] = [
 const BELT_NEEDLE: Stroke[] = [
   ...SWORD_BELT,
   ...SCABBARD,
-  ...moved(NEEDLE_SWORD, 'translate(28 10) rotate(28 84 100)'),
+  ...moved(NEEDLE_SWORD, 'translate(18 -10) rotate(28 84 100)'),
 ]
 
 /** A wooden bucket with two iron bands, its far side hatched. */
