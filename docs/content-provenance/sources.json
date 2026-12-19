@@ -35192,6 +35192,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=22151",
       "contentSha256": "2254c11efa0d5497f469cc0dfc477d621e94feb4b88c5f83a30c22dd7ef12a51"
     },
+    "iaf-en-House_Connington-27440.json": {
+      "locale": "en",
+      "title": "House Connington",
+      "revision": 27440,
+      "revisionDate": "2025-05-16T02:05:22Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Connington",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27440",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27440",
+      "contentSha256": "fca7224bc3d2bbd465eea7d56632246f400d13e79bb189c1de2f185100c6dec8"
+    },
     "iaf-en-House_Crabb-26119.json": {
       "locale": "en",
       "title": "House Crabb",
