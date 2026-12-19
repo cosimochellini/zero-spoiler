@@ -154,26 +154,30 @@ const CARDS: {
 ]
 
 /**
- * Drawing stages, each with the stage a reader of the other medium keeps at
- * its last count: `previous` indexes the record's stages, `undefined` its
- * first drawing.
+ * Drawing stages, each with the stage a reader sees just before it
+ * (`previous`) and the one a reader of the other medium keeps at its last
+ * count (`kept`, when it differs): each indexes the record's stages,
+ * `undefined` its first drawing.
  */
 const STAGES: {
   chapter: number
   episode: number
   id: keyof typeof DRAWINGS
+  kept?: number
   previous: number | undefined
   source: Unit
   stage: number
 }[] = [
-  // Needle taken back in "Blood of My Blood"; still hidden in the books.
+  // Needle taken back in "Blood of My Blood"; still hidden in the books,
+  // where her last stage is the acolyte's robe at 336 (#1981).
   {
     id: 'arya-stark',
     episode: 56,
     chapter: 344,
     source: 'episode',
-    stage: 7,
+    stage: 8,
     previous: 6,
+    kept: 7,
   },
   {
     id: 'meryn-trant',
@@ -335,7 +339,17 @@ describe.each(
   ),
 )(
   'the drawing of $id at $episode/$chapter by $unit',
-  ({ before, chapter, episode, id, previous, reached, source, stage }) => {
+  ({
+    before,
+    chapter,
+    episode,
+    id,
+    previous,
+    kept = previous,
+    reached,
+    source,
+    stage,
+  }) => {
     it('is filed at its pin, in one medium', () => {
       const filed = REDRAWINGS[id]?.[stage]
 
@@ -352,9 +366,9 @@ describe.each(
     })
 
     it('keeps the earlier drawing for a reader of the other medium', () => {
-      expect(stageOf(id, previous)).toBeDefined()
+      expect(stageOf(id, kept)).toBeDefined()
       expect(strokesAt(id, otherCeiling(source))).toStrictEqual(
-        stageOf(id, previous),
+        stageOf(id, kept),
       )
     })
   },
