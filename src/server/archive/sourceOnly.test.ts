@@ -387,13 +387,15 @@ describe('the archive a reader is handed', () => {
     const archive = {
       ...BASE,
       bookSections: [
-        { ...first, arc: { ...first.arc, source: 'episode' as const } },
+        { ...first, arc: { ...first.arc, source: 'chapter' as const } },
         second,
         ...rest,
       ],
     }
 
-    expect(() => readerFor(archive, at('chapter', 1), 'en')).toThrow(
+    // A chapter reader's shelves are built afresh in the manga's units
+    // (#2061): only the copies that keep the anime's shelves can throw.
+    expect(() => readerFor(archive, at('episode', 1), 'en')).toThrow(
       /one source alone/u,
     )
   })
