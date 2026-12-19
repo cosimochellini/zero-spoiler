@@ -61,34 +61,47 @@ const MAST_DETAILS: Stroke[] = [
   { d: 'M86 30 l5 -3 M86 42 l5 -3 M86 54 l5 -3', role: 'ambient' },
 ]
 
-/** The mast mansion on the arc's island, down on the rise behind the mansion. */
-const ARC_TOWER = 'translate(24 30)'
-/** The foot of the mast mansion, from the rise up to where the tower starts. */
-const ARC_TOWER_FOOT: Stroke = { d: 'M92 120 V92 M116 120 V92' }
-
-/**
- * The island on its rise: Hogback's mansion with two towers and a rose
- * window, its far side hatched, and a dead tree at each end.
- */
-const THRILLER_BARK_ISLAND: Stroke[] = [
-  { d: 'M10 134 C30 124 52 120 80 119 C108 120 130 124 150 134' },
-  { d: 'M26 121 V84 H38 V121 M54 120 V84 H66 V120 M38 100 L46 90 L54 100' },
-  { d: 'M24 84 L32 72 L40 84 M52 84 L60 72 L68 84' },
+// The crooked spires frame the mast, leaving room for its fallen stage.
+const ARC_SPIRES: Stroke[] = [
   {
-    d: `${circle(46, 108, 4)} M30 92 v8 M34 92 v8 M58 92 v8 M62 92 v8`,
+    d: 'M12 108 V87 L7 89 Q20 70 21 51 Q23 69 33 79 L29 80 V101 M29 88 L42 72 L53 85 V100 M46 76 V65 L41 66 Q52 50 53 34 L64 63 H60 V99',
+  },
+  {
+    d: 'M19 93 v-6 M52 76 v-6 M36 99 v-6 q4 -10 8 0 v6 M14 86 l14 -5 M47 65 l13 -2',
     role: 'soft',
   },
-  { d: 'M62 88 l4 -3 M62 100 l4 -3 M62 112 l4 -3', role: 'ambient' },
-  { d: 'M16 128 V100 M16 116 l-8 -10 M16 108 l7 -12 M16 120 l6 4' },
-  { d: 'M140 130 V104 M140 120 l8 -10 M140 112 l-7 -11 M140 124 l-6 4' },
+  {
+    d: 'M135 105 Q139 86 130 75 L120 71 M134 83 L145 70 L146 57 M142 74 L155 69 M130 75 L128 63 L122 58',
+  },
+  {
+    d: 'M8 41 Q17 38 21 45 Q24 36 32 35 M31 56 q5 -2 8 2 q1 -6 6 -7',
+    role: 'soft',
+  },
 ]
-
-/** The hull under the island, and its underside hatched. */
-const THRILLER_BARK_HULL = 'M6 134 L22 156 Q80 168 138 156 L154 134 Z'
-const HULL_HATCHING: Stroke = {
-  d: 'M30 160 l4 -6 M50 163 l4 -6 M70 164 l4 -6',
-  role: 'ambient',
-}
+const ARC_MAST =
+  'M76 99 L73 63 L68 59 L72 48 H76 L84 23 L92 48 H96 L100 59 L95 63 L92 99 M84 23 V8'
+const ARC_RIGGING: Stroke[] = [
+  {
+    d: 'M70 59 Q84 63 98 59 M75 80 Q84 83 94 80 M80 68 v6 M87 68 v6 M81 88 v6 M88 88 v6',
+    role: 'soft',
+  },
+  { d: 'M84 9 Q99 1 113 12 L103 14 L112 22 Q97 15 84 21' },
+  {
+    d: 'M89 25 Q105 58 124 72 M79 26 L63 47 M69 56 L62 64 M100 58 L130 94',
+    role: 'soft',
+  },
+]
+const ARC_HULL: Stroke[] = [
+  {
+    d: 'M5 107 Q80 91 155 107 L146 153 Q126 160 110 160 V142 C110 106 50 106 50 142 V160 Q29 159 14 153 Z',
+  },
+  {
+    d: 'M7 115 Q80 99 153 115 M12 144 L49 150 M111 150 L148 144 M21 123 v11 M34 121 v11 M126 121 v11 M139 123 v11',
+    role: 'soft',
+  },
+]
+const ARC_TEETH =
+  'M50 142 L62 149 L59 129 L72 138 L72 118 L80 131 L88 118 L88 138 L101 129 L98 149 L110 142 M50 160 L60 154 L66 163 L74 151 L81 163 L90 151 L97 162 L103 155 L110 160'
 
 /**
  * The outer wall: its top and foot, the gate shaped like a mouth with both
@@ -115,26 +128,47 @@ const THRILLER_BARK_WALL: Stroke[] = [
 const LOLA_CROWN = ellipse(80, 40, 16, 5)
 const LOLA_BLOOMS = 'M66 36 q-2 -6 4 -6 q2 -6 8 -2 q6 -4 8 2 q6 0 4 6'
 
+// The forked crest leans to one side. The jaw runs straight into the throat.
+const MORIA_PORTRAIT: Stroke[] = [
+  {
+    d: 'M61 69 C61 43 47 20 73 3 C65 16 69 37 75 37 Q82 36 76 18 C98 25 89 51 98 68 L86 72 L80 48 L76 63 L69 51 L70 70 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M65 72 C44 69 43 57 56 53 C49 60 53 64 66 65 M94 66 C108 64 111 59 103 52 C121 56 114 69 95 73',
+  },
+  {
+    d: 'M61 72 C58 98 45 127 60 161 Q65 172 80 181 Q95 173 101 157 C114 121 101 101 98 72',
+  },
+  { d: 'M58 87 L46 76 Q47 92 55 102 M101 87 L114 75 Q112 94 105 101' },
+  { d: 'M75 70 l9 8 M84 70 l-9 8 M63 81 Q68 85 77 87 M97 80 Q91 85 83 87' },
+  { d: 'M64 83 Q67 93 76 87 M96 82 Q94 93 84 87 M70 85 v3 M90 85 v3' },
+  { d: 'M78 88 L76 96 L81 99 L85 95 M65 94 l5 -2 M90 92 l5 2', role: 'soft' },
+  { d: 'M57 100 Q78 112 103 99 C96 129 65 130 57 100 Z' },
+  { d: 'M60 103 L68 113 L72 106 L79 117 L85 105 L91 113 L100 102' },
+  {
+    d: 'M79 125 L81 168 M74 126 l12 9 M86 126 l-12 9 M75 139 l12 9 M87 139 l-12 9 M75 152 l12 9 M87 152 l-12 9',
+  },
+  {
+    d: 'M53 134 L22 115 Q38 137 6 141 Q31 149 14 164 Q46 157 74 177 M107 133 L139 112 Q124 135 155 139 Q131 149 147 163 Q115 157 86 177',
+  },
+  {
+    d: 'M6 176 Q27 157 62 173 L80 187 L98 173 Q133 157 154 176 M69 189 L62 180 M91 189 L98 180',
+    role: 'soft',
+  },
+]
+
 /** The drawings of the records filed in the thriller bark stretch of the route. */
 export const thrillerBarkArt = {
-  // The island looming out of the fog: Hogback's mansion and the tall mast
-  // mansion on a rise, a dead tree at each end, the sea below. The mast
-  // mansion takes the colour. The island comes out of the fog at 338 (ch.
-  // 443), inside the arc. The hull is drawn from 343, the mast mansion
-  // toppled from 374, in `thrillerBarkRedrawn`.
+  // The fog hides the hull until 343 (ch. 449).
   'thriller-bark-arc': [
-    ...moved(THRILLER_BARK_ISLAND, 'translate(0 16)'),
+    ...moved(
+      [...ARC_SPIRES, { d: ARC_MAST, role: 'accent' }, ...ARC_RIGGING],
+      'translate(0 26)',
+    ),
     {
-      d: MAST_TOWER,
-      role: 'accent',
-      transform: `translate(0 16) ${ARC_TOWER}`,
-    },
-    ...moved(MAST_DETAILS, `translate(0 16) ${ARC_TOWER}`),
-    { ...ARC_TOWER_FOOT, transform: 'translate(0 16)' },
-    {
-      d: 'M-4 40 H50 M96 22 H164 M-4 72 H18 M126 66 H164 M-4 104 H12 M150 96 H164',
+      d: 'M4 135 Q76 115 156 135 M19 143 H86 M108 146 H149 M4 92 H14 M112 63 H156 M20 48 H50',
       role: 'ambient',
-      dashed: true,
     },
     ...SEA.slice(1),
   ],
@@ -256,37 +290,7 @@ export const thrillerBarkArt = {
     shadow(80, 172, 50),
   ],
 
-  // His giant scissors on their side and nearly shut, the near blade's
-  // serrated edge in his colour, the far blade hatched. A strip of shadow,
-  // hatched because it is black, lies on the floor and is pulled up into the
-  // jaws, cut straight across. He cuts Luffy's shadow loose with them at 349
-  // (ch. 455), where he is first seen whole.
-  'gecko-moria': [
-    { d: 'M70 92 L150 70 L152 78 L74 98', role: 'accent' },
-    {
-      d: 'M74 98 L79.1 99.8 L82.7 95.8 L87.7 97.6 L91.3 93.6 L96.4 95.4 L100 91.3 L105.1 93.1 L108.7 89.1 L113.7 90.9 L117.3 86.9 L122.4 88.7 L126 84.7 L131.1 86.5 L134.7 82.4 L139.7 84.2 L143.3 80.2 L148.4 82 L152 78',
-      role: 'accent',
-    },
-    { d: 'M74 104 L150 116 L148 108 L76 100' },
-    {
-      d: 'M94 108 l1 5 M110 110 l1 5 M126 113 l1 5 M140 115 l1 4',
-      role: 'ambient',
-    },
-    { d: circle(68, 100, 4) },
-    { d: 'M64 96 L50 84 M64 104 L50 116', role: 'soft' },
-    { d: ellipse(34, 78, 17, 12) },
-    { d: ellipse(34, 122, 17, 12) },
-    {
-      d: 'M16 170 C46 168 76 160 100 146 C112 138 117 124 115 104 L127 102 C130 126 124 146 108 158 C84 174 50 182 18 184 C10 184 8 172 16 170 Z',
-      role: 'ambient',
-      dashed: true,
-    },
-    { d: 'M115 104 L127 102', role: 'ambient' },
-    {
-      d: 'M24 182 l6 -12 M38 181 l6 -12 M52 179 l6 -12 M66 176 l6 -12 M80 172 l7 -13 M94 166 l7 -13 M106 158 l8 -12 M115 148 l8 -10 M120 136 l7 -6 M121 122 l6 -3',
-      role: 'ambient',
-    },
-  ],
+  'gecko-moria': MORIA_PORTRAIT,
 
   // His ankle-length coat standing open and empty, in one outline from the
   // high collar over the shoulders and down the hanging sleeves: the inside
@@ -749,16 +753,6 @@ export const thrillerBarkArt = {
   ],
 } satisfies Drawings
 
-/**
- * Moria's scissors in parts: the upper blade with its teeth, the lower blade
- * with its hatching, the pivot and the two handles, and the strip of shadow.
- */
-const MORIA_SCISSORS = thrillerBarkArt['gecko-moria']
-const UPPER_BLADE = MORIA_SCISSORS.slice(0, 2)
-const LOWER_BLADE = MORIA_SCISSORS.slice(2, 4)
-const HANDLES = MORIA_SCISSORS.slice(4, 8)
-const SHADOW_STRIP = MORIA_SCISSORS.slice(8)
-
 /** Absalom's coat without the shadow under it, laid on its side. */
 const COAT_FALLEN =
   'translate(80 140) rotate(-86) scale(0.74) translate(-80 -91)'
@@ -777,9 +771,6 @@ const TOPPLED_DETAILS: Stroke[] = [
   { d: 'M77 34 v6 M83 34 v6 M99 34 v6', role: 'soft' },
   { d: 'M74 52 l5 -5 M86 52 l5 -5 M98 52 l5 -5', role: 'ambient' },
 ]
-/** The fallen mast mansion moved down across the deck of the arc's hull. */
-const ACROSS_THE_DECK = 'translate(46 74) rotate(10 81 40)'
-
 /**
  * The real Lola's small black bowler hat in 3/4, the crown hatched where it
  * turns away, laid over the zombie bride's veil folded on the ground, with
@@ -821,22 +812,17 @@ export const thrillerBarkRedrawn: Redrawings = {
       value: [...thrillerBarkArt['risky-brothers'], shadow(88, 184, 62)],
     },
   ],
-  // The same island on a hull the size of an island, the hull in the arc's
-  // colour: Spoil's line at 343 says the island is the largest pirate ship
-  // in the world (ch. 449). From 374 (ch. 482) the mast mansion lies broken
-  // across the deck, in the arc's colour, and only its jagged stump stands:
-  // Luffy knocks Moria into the main mast and it topples onto him.
+  // The gate opens at 343 (ch. 449). The mast falls at 374 (ch. 482).
   'thriller-bark-arc': [
     {
       episode: 343,
       chapter: 449,
       value: [
-        ...THRILLER_BARK_ISLAND,
-        { d: MAST_TOWER, transform: ARC_TOWER },
-        ...moved(MAST_DETAILS, ARC_TOWER),
-        ARC_TOWER_FOOT,
-        { d: THRILLER_BARK_HULL, role: 'accent' },
-        HULL_HATCHING,
+        ...ARC_SPIRES,
+        { d: ARC_MAST },
+        ...ARC_RIGGING,
+        ...ARC_HULL,
+        { d: ARC_TEETH, role: 'accent' },
         ...SEA.slice(2),
       ],
     },
@@ -844,62 +830,49 @@ export const thrillerBarkRedrawn: Redrawings = {
       episode: 374,
       chapter: 482,
       value: [
-        ...THRILLER_BARK_ISLAND,
-        { d: 'M92 120 V104 L97 99 L101 105 L106 98 L111 104 L116 100 V120' },
+        ...ARC_SPIRES,
+        { d: 'M76 99 V89 L82 94 L86 87 L93 91 V99' },
         ...moved(
-          [
-            { d: TOPPLED_SHELL, role: 'accent', transform: TOPPLED },
-            ...moved(TOPPLED_DETAILS, TOPPLED),
-          ],
-          ACROSS_THE_DECK,
+          [{ d: TOPPLED_SHELL, role: 'accent' }, ...TOPPLED_DETAILS],
+          'translate(32 40) rotate(-12 81 40) scale(0.79)',
         ),
-        { d: THRILLER_BARK_HULL },
-        HULL_HATCHING,
+        ...ARC_HULL,
+        { d: ARC_TEETH },
         ...SEA.slice(2),
       ],
     },
   ],
 
-  // The same scissors shut and lying on a newspaper, with no shadow to cut:
-  // the paper's edge passes under the handles, its columns are lines. Perona cries
-  // over the paper that says he was killed in the war at 509 (ch. 592). At
-  // 917 (ch. 925) the scissors stand open again over a smaller paper, a fresh
-  // strip of shadow in their jaws: the morning paper says he lives, and he
-  // raids Hachinosu with a new zombie army.
+  // The portrait is printed in the paper at 509 and rises above it at 917.
   'gecko-moria': [
     {
       episode: 509,
       chapter: 592,
-      value: [
-        { d: 'M21.5 129.3 L4 132 L26 188 L158 168 L132 112 L45.9 125.5' },
-        { d: 'M68 122 L71 128 M86 166 L92 178', role: 'soft' },
-        {
-          d: 'M98 162 l48 -7 M102 170 l46 -7 M104 178 l30 -4.5',
-          role: 'ambient',
-        },
-        ...moved(
-          [
-            ...moved(UPPER_BLADE, 'rotate(10 68 100)'),
-            ...moved(LOWER_BLADE, 'rotate(-10 68 100)'),
-            ...HANDLES,
-          ],
-          'translate(80 136) rotate(-6) scale(0.9) translate(-85 -100)',
-        ),
-      ],
+      value: moved(
+        [
+          {
+            d: 'M13 16 H141 V173 Q141 182 148 182 H23 Q13 182 13 172 Z M141 44 H153 V175 Q153 182 148 182',
+          },
+          {
+            d: 'M23 27 H131 M23 36 H131 M24 158 H130 M24 169 H86',
+            role: 'soft',
+          },
+          ...moved(MORIA_PORTRAIT, 'translate(30 41) scale(0.59)'),
+        ],
+        'rotate(-6 80 100)',
+      ),
     },
     {
       episode: 917,
       chapter: 925,
       value: [
-        ...moved(UPPER_BLADE, 'rotate(-12 68 100)'),
-        ...moved(LOWER_BLADE, 'rotate(10 68 100)'),
-        ...HANDLES,
-        ...SHADOW_STRIP,
-        { d: 'M100 170 L146 160 L162 184 L114 194 Z' },
-        { d: 'M123 165 L138 189', role: 'soft' },
+        ...moved(MORIA_PORTRAIT, 'translate(12 0) scale(0.85)'),
         {
-          d: 'M108 174 l12 -2.6 M112 181 l12 -2.6 M131 170 l14 -3 M135 177 l14 -3 M139 184 l12 -2.6',
-          role: 'ambient',
+          d: 'M13 155 L78 166 L147 155 L140 181 L78 191 L20 181 Z M78 166 V191',
+        },
+        {
+          d: 'M27 166 l42 7 M30 174 l28 5 M88 173 l45 -7 M88 181 l29 -5',
+          role: 'soft',
         },
       ],
     },
