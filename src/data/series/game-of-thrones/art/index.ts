@@ -17,6 +17,7 @@ import { NORTH_DRAWINGS, northRedrawn } from './north'
 import { OLDTOWN_DRAWINGS, oldtownRedrawn } from './oldtown'
 import { PLACE_DRAWINGS, placesRedrawn } from './places'
 import { RIVERLANDS_DRAWINGS, riverlandsRedrawn } from './riverlands'
+import { ROAD_DRAWINGS, roadRedrawn } from './road'
 import { SEASON_DRAWINGS } from './seasons'
 import { SOUTH_DRAWINGS, southRedrawn } from './south'
 import { REFORGED, STORMLANDS_DRAWINGS, stormlandsRedrawn } from './stormlands'
@@ -161,22 +162,6 @@ const GOBLET: Stroke[] = [
 ]
 
 /**
- * What a sixth-stage person shows until its drawing child draws it (#1942,
- * one drawing child for each cast group):
- * a bust with a blank head and no face, the collar in the record's tint. It
- * stands for nobody, so it tells a reader nothing.
- */
-const PERSON: Stroke[] = [
-  { d: circle(80, 58, 19) },
-  { d: 'M72 76 V88 M88 76 V88', role: 'soft' },
-  { d: 'M72 88 Q44 92 38 118 L36 150 M88 88 Q116 92 122 118 L124 150' },
-  { d: 'M64 90 Q80 104 96 90', role: 'accent' },
-  { d: 'M56 112 Q60 130 58 148 M104 112 Q100 130 102 148', role: 'soft' },
-  { d: 'M30 150 H130', role: 'ambient' },
-  shadow(80, 154, 46),
-]
-
-/**
  * Game of Thrones' drawings, keyed by the id of the record each was drawn
  * for. The Winterfell household's are in `winterfell.ts` (#854), the
  * southern cast's in `south.ts` (#1051), the Night's Watch's in `wall.ts`
@@ -223,11 +208,14 @@ const PERSON: Stroke[] = [
  * Alys Karstark and Patrek of King's Mountain in `wall.ts`, and Wun Weg Wun
  * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its Winterfell
  * and North cast (#1949) is drawn in `north.ts` by #1950, its Braavos cast
- * (#1953), Lady Crane, in `braavos.ts` by #1954, and its cast beyond the
- * Wall (#1951), the Night King, in `north.ts` beside the three-eyed crow by
- * #1952. Its Dorne and Reach cast (#1961), Randyll Tarly, is drawn in
- * `oldtown.ts` on Sam's road by #1962. A sixth-stage cast whose drawing
- * child has not landed shows `PERSON` until it does.
+ * (#1953), Lady Crane, in `braavos.ts` by #1954, its cast beyond the Wall
+ * (#1951), the Night King, in `north.ts` beside the three-eyed crow by
+ * #1952, its Meereen and Dothraki cast (#1955) in `essos.ts` by #1956, its
+ * cast on Tyrion's road and the Golden Company (#1957) in `road.ts` by
+ * #1958, and its Dorne and Reach cast (#1961), Randyll Tarly, in
+ * `oldtown.ts` on Sam's road by #1962. Its Riverlands and Iron Islands
+ * group (#1959) files no new record, so every sixth-stage record has its
+ * own drawing and the placeholder bust is gone.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -249,26 +237,11 @@ export const DRAWINGS = {
   ...DORNE_DRAWINGS,
   ...BRAAVOS_DRAWINGS,
   ...OLDTOWN_DRAWINGS,
+  ...ROAD_DRAWINGS,
   'eddard-stark': ICE_STANDING,
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
-  // #1955: the sixth stage's Meereen and Dothraki cast, until #1956 draws it.
-  'moro': PERSON,
-  'quentyn-martell': PERSON,
-  'tattered-prince': PERSON,
-  'skahaz-mo-kandaq': PERSON,
-  // #1957: the sixth stage's cast on Tyrion's road, until #1958 draws it.
-  'griff': PERSON,
-  'haldon': PERSON,
-  'duck': PERSON,
-  'lemore': PERSON,
-  'young-griff': PERSON,
-  'widow-of-the-waterfront': PERSON,
-  'moqorro': PERSON,
-  'yezzan-zo-qaggaz': PERSON,
-  'ben-plumm': PERSON,
-  'harry-strickland': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */
@@ -303,6 +276,7 @@ export const REDRAWINGS: Redrawings = {
   ...brotherhoodRedrawn,
   ...dorneRedrawn,
   ...oldtownRedrawn,
+  ...roadRedrawn,
   ...braavosRedrawn,
   'eddard-stark': [
     {

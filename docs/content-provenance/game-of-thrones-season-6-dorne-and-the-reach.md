@@ -38,14 +38,15 @@ owner checks or omitted.
   part, and stage 5 noted that filing him needs an earlier gate. The books'
   alone, ordered at 56: in command at Maidenpool at 240 (Brienne III); marching
   on King's Landing at 269 (Cersei X, told by Qyburn); master of laws at 326
-  (Cersei I, told by Kevan). He shows the placeholder bust (`PERSON`) until
-  #1962 draws him, and is `pending` → #1971 in the relationship registry. His
-  name is said from 45 (`nameSaidAt`), for Stannis's cards; Samwell's story at 4
-  / 27, which named him before both gates, now calls Sam a lord's son. Two show
-  stories at 28 / 190, Samwell's and Gilly's, give his first name alone, which
-  the episode itself tells; the leak test reads the full name only. Maidenpool:
-  his taking it is reported at 218 and he is placed there at 235, but 240 is the
-  first chapter that shows him in command, and the later pin is kept.
+  (Cersei I, told by Kevan). He showed the placeholder bust (`PERSON`) until
+  #1962 drew him, the last one, so the placeholder is gone; he is `pending` →
+  #1971 in the relationship registry. His name is said from 45 (`nameSaidAt`),
+  for Stannis's cards; Samwell's story at 4 / 27, which named him before both
+  gates, now calls Sam a lord's son. Two show stories at 28 / 190, Samwell's and
+  Gilly's, give his first name alone, which the episode itself tells; the leak
+  test reads the full name only. Maidenpool: his taking it is reported at 218
+  and he is placed there at 235, but 240 is the first chapter that shows him in
+  command, and the later pin is kept.
 
 ## Earlier records stepped
 
@@ -102,12 +103,12 @@ Randyll Tarly in `art/oldtown.ts`, on Sam's road; the deaths in `art/dorne.ts`.
 The sheet is `docs/media/thrones-stage6-dorne-drawings.png`. Neither the
 episodes nor the books were viewed, and every shape is drawn by eye.
 
-| Record             | Drawing or stage                                                                                                                                           | Pair                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| `randyll-tarly`    | Heartsbane sheathed on two antler rests on a mantel, its bow-shaped crossguard and fletched pommel (Game of Thrones Wiki, Heartsbane; "Blood of My Blood") | gate                |
-| `doran-martell`    | His death: the chair tipped over on its back, empty; the books' cyvasse dragon stays off it                                                                | 51, show only (344) |
-| `areo-hotah`       | His death: the longaxe fallen flat on the ground                                                                                                           | 51, show only (344) |
-| `trystane-martell` | His death: the sword in its scabbard fallen flat, the belt gone                                                                                            | 51 (310 orders it)  |
+| Record             | Drawing or stage                                                                                                                                                                                                            | Pair                |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| `randyll-tarly`    | Heartsbane as the show has it: sheathed on two antler rests on a mantel, its bow-shaped crossguard and fletched pommel (Game of Thrones Wiki, Heartsbane; "Blood of My Blood"); the books only list it and say he wields it | gate                |
+| `doran-martell`    | His death: the chair tipped over on its back, empty; the books' cyvasse dragon stays off it                                                                                                                                 | 51, show only (344) |
+| `areo-hotah`       | His death: the longaxe fallen flat on the ground, the whole blade the accent                                                                                                                                                | 51, show only (344) |
+| `trystane-martell` | His death: the sword he draws (Game of Thrones Wiki, Trystane Martell) bare and fallen flat, the scabbard and belt gone                                                                                                     | 51 (310 orders it)  |
 
 Steps checked with no stage:
 

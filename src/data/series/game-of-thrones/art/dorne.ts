@@ -70,16 +70,23 @@ const CYVASSE_DRAGON: Stroke[] = [
   },
 ]
 
-/** Areo's longaxe, without the floor it stands on. */
-const AXE: Stroke[] = [
+/** Areo's longaxe's shaft and socket, without the floor it stands on. */
+const AXE_SHAFT: Stroke[] = [
   { d: 'M78 150 V60 H82 V150 Z' },
   { d: 'M76 60 H84 V50 H76 Z' },
   { d: 'M78 54 H82', role: 'soft' },
-  { d: 'M77 50 V6' },
-  { d: 'M77 6 Q114 18 104 40 Q96 50 83 50', role: 'accent' },
+]
+/** The blade's inner line, its hatched far side, and the shaft's grain. */
+const AXE_FACE: Stroke[] = [
   { d: 'M81 46 V14 Q104 24 98 40', role: 'soft' },
   { d: 'M98 44 l4 -3 M92 47 l4 -3', role: 'ambient' },
   { d: 'M80 96 V140', role: 'soft' },
+]
+const AXE: Stroke[] = [
+  ...AXE_SHAFT,
+  { d: 'M77 50 V6' },
+  { d: 'M77 6 Q114 18 104 40 Q96 50 83 50', role: 'accent' },
+  ...AXE_FACE,
 ]
 /**
  * Areo Hotah: his longaxe stood upright on the butt of its long shaft, a
@@ -126,19 +133,6 @@ const TOSSED_SPEAR: Stroke[] = [
   shadow(80, 156, 50),
 ]
 
-/** Trystane's sword in its scabbard, with the belt's two turns round it. */
-const SHEATHED: Stroke[] = [
-  { d: 'M74 150 V66 H86 V150 Q80 154 74 150 Z' },
-  { d: 'M80 72 V144', role: 'soft' },
-  { d: `M64 66 H96 M78 66 V42 H82 V66 ${circle(80, 38, 4)}`, role: 'accent' },
-  { d: 'M72 84 Q80 90 88 84 M72 92 Q80 98 88 92' },
-]
-/** The far side of Trystane's scabbard, hatched. */
-const SCABBARD_HATCH: Stroke = {
-  d: 'M84 108 l2 -2 M84 118 l2 -2 M84 128 l2 -2 M84 138 l2 -2',
-  role: 'ambient',
-}
-
 /**
  * Trystane Martell: his sword in its scabbard, stood upright with the belt
  * buckled round it and its free end on the ground, for the prince who
@@ -148,12 +142,18 @@ const SCABBARD_HATCH: Stroke = {
  * the hilt.
  */
 const SWORD_BELT: Stroke[] = [
-  ...SHEATHED,
+  { d: 'M74 150 V66 H86 V150 Q80 154 74 150 Z' },
+  { d: 'M80 72 V144', role: 'soft' },
+  { d: `M64 66 H96 M78 66 V42 H82 V66 ${circle(80, 38, 4)}`, role: 'accent' },
+  { d: 'M72 84 Q80 90 88 84 M72 92 Q80 98 88 92' },
   {
     d: 'M88 88 Q100 96 98 120 Q96 146 110 150 H146 M88 92 Q94 98 92 120 Q90 140 100 150',
   },
   { d: 'M134 146 h10 v8 h-10 Z M136 150 h6', role: 'soft' },
-  SCABBARD_HATCH,
+  {
+    d: 'M84 108 l2 -2 M84 118 l2 -2 M84 128 l2 -2 M84 138 l2 -2',
+    role: 'ambient',
+  },
   GROUND,
   shadow(90, 156, 40),
 ]
@@ -317,38 +317,55 @@ export const dorneRedrawn: Redrawings = {
     },
   ],
   'areo-hotah': [
-    // The longaxe fallen flat on the ground: Tyene stabs him in the back in
-    // "The Red Woman" (episode 51; Game of Thrones Wiki, the episode). The
-    // show's alone: the books leave him alive, so chapter 344, their last,
-    // orders it.
+    // The longaxe fallen flat on the ground, the accent moved from the edge
+    // to the whole blade so it reads at tile size: Tyene stabs him in the
+    // back in "The Red Woman" (episode 51; Game of Thrones Wiki, the
+    // episode). The show's alone: the books leave him alive, so chapter
+    // 344, their last, orders it.
     {
       episode: 51,
       chapter: 344,
       source: 'episode',
       value: [
-        ...moved(AXE, 'translate(0 66) rotate(-90 80 80)'),
+        ...moved(
+          [
+            ...AXE_SHAFT,
+            { d: 'M77 50 V6 Q114 18 104 40 Q96 50 77 50', role: 'accent' },
+            ...AXE_FACE,
+          ],
+          'translate(0 66) rotate(-90 80 80)',
+        ),
         GROUND,
         shadow(80, 156, 66),
       ],
     },
   ],
   'trystane-martell': [
-    // The sword in its scabbard fallen flat, the belt gone: Obara kills him
-    // from behind aboard his ship in "The Red Woman" (episode 51; Game of
-    // Thrones Wiki, the episode). The record is the show's; The Watcher
-    // (chapter 310), which the episode lists for the plot on his life, only
-    // orders it, as his status step does. The page does not say whether he
-    // draws the sword; its fall is a composition.
+    // His sword bare and fallen flat on the ground, the scabbard and the
+    // belt gone, the whole hilt the accent: in "The Red Woman" (episode 51)
+    // he draws his sword and makes ready to fight Nymeria, and Obara kills
+    // him from behind with her spear aboard his ship (Game of Thrones Wiki,
+    // Trystane Martell and Obara Sand). The record is the show's; The
+    // Watcher (chapter 310), which the episode lists for the plot on his
+    // life, only orders it, as his status step does. The blade's shape and
+    // its lying on the ground are drawn by eye.
     {
       episode: 51,
       chapter: 310,
       value: [
-        ...moved(
-          [...SHEATHED, SCABBARD_HATCH],
-          'translate(0 34) rotate(-90 80 100)',
-        ),
+        {
+          d: `${circle(24, 134, 6)} M30 130 H46 V138 H30 Z M46 118 H52 V150 H46 Z`,
+          role: 'accent',
+        },
+        { d: 'M34 130 l4 8 M40 130 l4 8', role: 'soft' },
+        { d: 'M52 129 H134 L148 134 L134 139 H52' },
+        { d: 'M56 134 H130', role: 'soft' },
+        {
+          d: 'M64 139 l4 -3 M84 139 l4 -3 M104 139 l4 -3 M124 139 l4 -3',
+          role: 'ambient',
+        },
         GROUND,
-        shadow(80, 156, 56),
+        shadow(84, 156, 62),
       ],
     },
   ],

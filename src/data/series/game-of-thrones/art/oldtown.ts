@@ -126,20 +126,21 @@ const GOLDENHEART_BOW: Stroke[] = [
 ]
 
 /**
- * Randyll Tarly: Heartsbane, his house's Valyrian steel greatsword,
- * sheathed and laid on two antler rests on a mantel at Horn Hill. In
- * "Blood of My Blood" (episode 56) he points it out at dinner and says it
- * will never go to Samwell; the Game of Thrones Wiki's Heartsbane page
- * shows it above the hearth there, and says it is kept on a mantel in an
- * antler sword stand. The same page gives the hilt as a bow and arrow, the
- * crossguard the bow's limbs and the pommel the arrow's fletching, and the
- * wooden scabbard a large gnarl at its centre. In the books he wields it in
- * battle (the wiki's Randyll Tarly page), and A Wiki of Ice and Fire lists
- * it among the objects of Catelyn II of A Clash of Kings (chapter 96), his
- * book gate. No page says it rests in its scabbard there; the rests, the
- * mantel, the grip's wrap and the grain are drawn by eye. The scabbard's
- * underside and the shade under the mantel are hatched; the accent is the
- * crossguard's bow.
+ * Randyll Tarly: Heartsbane, his house's Valyrian steel greatsword, as the
+ * show has it, sheathed and laid on two antler rests on a mantel at Horn
+ * Hill. In "Blood of My Blood" (episode 56) he points it out at dinner and
+ * says it will never go to Samwell. Its look is the show's alone, the
+ * reference game-of-thrones.md names: the Game of Thrones Wiki's
+ * Heartsbane page shows it above the hearth there, says it is kept on a
+ * mantel in an antler sword stand, gives the hilt as a bow and arrow (the
+ * crossguard the bow's limbs, the pommel the arrow's fletching) and the
+ * wooden scabbard a large gnarl at its centre. The books give no picture
+ * of it: A Wiki of Ice and Fire only lists it among the objects of Catelyn
+ * II of A Clash of Kings (chapter 96), his book gate, and they say he
+ * wields it in battle (the wiki's Randyll Tarly page). No page says it
+ * rests in its scabbard there; the rests, the mantel, the grip's wrap and
+ * the grain are drawn by eye. The scabbard's underside and the shade under
+ * the mantel are hatched; the accent is the crossguard's bow.
  */
 const HEARTSBANE: Stroke[] = [
   { d: 'M14 124 H146 L140 118 H20 Z' },
