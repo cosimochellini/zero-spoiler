@@ -106,42 +106,41 @@ const HOOP: Stroke[] = [
 ]
 
 /**
- * Arya Stark: Needle, the slim sword Jon has made for her, stood on its
- * point: a small pommel, the wrapped grip, a thin crossguard and a blade
+ * Arya Stark: Needle, the slim sword Jon has made for her, held diagonally.
+ * A small pommel, a wrapped grip, a thin crossguard and a blade
  * hardly wider than the line, which is the accent. He gives it to her in
  * episode 2 and in Jon II (chapter 11), within her first season and her
  * first book, so it is her first drawing: the object every reader knows her
  * by (owner, 2026-11-05, #1058).
  */
 const NEEDLE_HILT: Stroke[] = [
-  { d: circle(84, 34, 4) },
-  { d: 'M81 38 H87 V54 H81 Z' },
-  { d: 'M81 43 L87 46 M81 49 L87 52', role: 'soft' },
-  { d: 'M70 56 Q84 52 98 56 M70 56 Q84 60 98 56', role: 'soft' },
+  { d: circle(84, 25, 6) },
+  { d: 'M79 29 Q82 41 78 54 H90 Q86 41 89 29' },
+  { d: 'M80 36 L88 40 M80 44 L88 48', role: 'soft' },
+  { d: 'M57 51 Q84 58 111 51 L108 58 Q84 64 60 58 Z' },
 ]
 
-/**
- * Needle whole, hilt and blade, as it stands in her first drawing.
- * Polliver's drawing in `riverlands.ts` thrusts it through his belt.
- */
 export const NEEDLE_SWORD: Stroke[] = [
   ...NEEDLE_HILT,
-  { d: 'M82 58 L84 148 L86 58', role: 'accent' },
-  { d: 'M84 62 V140', role: 'soft' },
+  { d: 'M79 61 L84 159 L89 61 Z', role: 'accent' },
+  { d: 'M84 65 V91', role: 'soft' },
 ]
 
-const NEEDLE: Stroke[] = [...NEEDLE_SWORD, shadow(84, 153, 16)]
+const NEEDLE: Stroke[] = [
+  ...moved(NEEDLE_SWORD, 'rotate(39 84 91)'),
+  shadow(45, 151, 25),
+]
 
 /**
  * Needle thrust through a man-at-arms' belt, no longer hers: the belt, its
  * buckle and its holes, with the far side hatched.
  */
 const NEEDLE_IN_BELT: Stroke[] = [
-  { d: 'M14 96 Q80 116 146 96 M14 110 Q80 130 146 110' },
+  { d: 'M14 96 Q80 116 146 96 M14 114 Q80 134 146 114' },
   { d: 'M38 100 H56 V122 H38 Z M44 111 H56', role: 'soft' },
   {
     d: dots([
-      [72, 112],
+      [68, 114],
       [92, 112],
       [112, 110],
       [130, 104],
@@ -149,7 +148,18 @@ const NEEDLE_IN_BELT: Stroke[] = [
     role: 'soft',
   },
   { d: 'M24 108 l6 -4 M126 112 l6 -4', role: 'ambient' },
-  ...moved(NEEDLE_SWORD, 'rotate(34 84 100)'),
+  ...moved(
+    [
+      ...NEEDLE_HILT,
+      // The belt hides the middle of the blade.
+      {
+        d: 'M79 61 L81 109 M89 61 L87 105 M82 130 L84 159 L86 127',
+        role: 'accent',
+      },
+      { d: 'M84 65 V91', role: 'soft' },
+    ],
+    'rotate(34 84 100)',
+  ),
 ]
 
 /**
@@ -158,16 +168,21 @@ const NEEDLE_IN_BELT: Stroke[] = [
  * her own.
  */
 const FLAGON_CUP: Stroke[] = [
-  { d: 'M48 64 H80 L84 72 Q90 110 82 140 H46 Q38 110 44 72 Z' },
-  { d: 'M48 64 Q64 54 80 64 M84 72 L98 66', role: 'soft' },
-  { d: 'M44 82 Q20 90 26 110 Q30 124 44 124' },
-  { d: 'M98 66 Q112 80 112 118', role: 'accent' },
   {
-    d: 'M72 84 l5 -3 M74 100 l5 -3 M74 116 l5 -3 M72 130 l5 -3',
+    d: 'M32 44 Q59 50 96 51 L76 63 C64 89 105 107 78 146 H28 C5 109 52 83 32 44 Z',
+  },
+  {
+    d: 'M32 44 Q54 28 96 51 M38 64 Q54 72 76 63 M22 123 Q54 138 86 123',
+    role: 'soft',
+  },
+  { d: 'M39 71 C1 48 1 101 26 106 M38 80 Q15 66 30 97' },
+  { d: 'M96 51 Q124 55 124 105', role: 'accent' },
+  {
+    d: 'M67 95 l8 -5 M71 105 l9 -6 M74 115 l10 -6 M68 142 l9 -6',
     role: 'ambient',
   },
   {
-    d: `${ellipse(112, 118, 12, 4)} M100 118 Q102 134 110 136 M124 118 Q122 134 114 136 M110 136 V146 M114 136 V146 M102 150 Q112 144 122 150 Z`,
+    d: `${ellipse(124, 106, 22, 6)} M102 106 Q105 128 124 130 Q143 128 146 106 M124 130 V143 M109 149 Q124 137 139 149 Z`,
   },
   shadow(80, 154, 50),
 ]
@@ -180,11 +195,14 @@ const FLAGON_CUP: Stroke[] = [
  */
 const NEEDLE_UNDER_STONES: Stroke[] = [
   ...moved(NEEDLE_HILT, 'translate(0 52)'),
-  { d: 'M82 110 L84 120 L86 110', role: 'accent' },
+  { d: 'M79 113 L84 123 L89 113', role: 'accent' },
   {
-    d: 'M42 150 L46 132 L60 122 L76 126 L82 150 M82 150 L88 130 L102 122 L118 128 L124 150',
+    d: 'M16 150 L23 130 L50 119 L73 128 L83 150 Z M83 150 L91 131 L112 116 L134 125 L147 150 Z',
   },
-  { d: 'M62 124 L70 112 L96 110 L104 122', role: 'soft' },
+  {
+    d: 'M50 119 L58 108 L76 111 L84 123 L97 109 L112 116 M23 130 L48 137 L73 128 M91 131 L121 138 L134 125 M121 138 L126 150',
+    role: 'soft',
+  },
   { d: 'M60 134 l6 -3 M104 136 l6 -3 M70 142 l5 -3', role: 'ambient' },
   { d: 'M30 152 H134', role: 'ambient', dashed: true },
 ]
@@ -249,13 +267,13 @@ const PIE_AND_KNIFE: Stroke[] = [
  * of the costume while Needle is hidden.
  */
 const SHELLFISH_CART: Stroke[] = [
-  { d: 'M50 92 H126 L120 120 H56 Z' },
+  { d: 'M50 92 H126 L120 120 H114 M78 120 H56 L50 92' },
   { d: 'M50 92 L60 84 H134 L126 92 M134 84 L128 112 L120 120' },
   { d: 'M50 98 L8 90 M53 108 L10 100', role: 'accent' },
   { d: 'M22 102 V148' },
-  { d: circle(96, 132, 17) },
+  { d: circle(96, 132, 21) },
   {
-    d: `${circle(96, 132, 3)} M96 117 V129 M96 135 V147 M81 132 H93 M99 132 H111`,
+    d: `${circle(96, 132, 3)} M96 112 V129 M96 135 V152 M76 132 H93 M99 132 H116 M82 118 L94 130 M98 134 L110 146 M82 146 L94 134 M98 130 L110 118`,
     role: 'soft',
   },
   {
@@ -1210,7 +1228,7 @@ export const winterfellRedrawn: Redrawings = {
     // Harrenhal with Gendry and Hot Pie in "The Prince of Winterfell"
     // (episode 18) and in Arya X of A Clash of Kings (chapter 138).
     { episode: 18, chapter: 138, value: NEEDLE_IN_BELT },
-    // Needle back on its point as in her first drawing: she kills Polliver
+    // Needle back in hand as in her first drawing: she kills Polliver
     // and takes it back at the inn at the crossroads, in "Two Swords"
     // (episode 31) and in Arya XIII of A Storm of Swords (chapter 218).
     { episode: 31, chapter: 218, value: NEEDLE },
@@ -1241,7 +1259,7 @@ export const winterfellRedrawn: Redrawings = {
     // acolyte's robe. Episode 49, the pair of her acolyte role step, only
     // orders it.
     { episode: 49, chapter: 336, source: 'chapter', value: ACOLYTE_ROBE },
-    // Needle on its point again: she takes it back from the stones in
+    // Needle in hand again: she takes it back from the stones in
     // "Blood of My Blood" (episode 56). In the books it is still hidden, so
     // the stage is the show's alone and chapter 344 only orders it. #1987:
     // neither Dance chapter of hers, The Blind Girl (317) or The Ugly

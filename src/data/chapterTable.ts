@@ -81,47 +81,103 @@ export interface ChapterTable {
   gateOf: (entry: Dated<unknown>, owner: Gated) => Gated
 }
 
-/** The episode each chapter reaches, from 0 to the ceiling. */
+/** The first chapter at or past this one, or one past the ceiling for none. */
+function firstAtOrPast(chapter: number, chapterCeiling: number): number {
+  if (chapter <= 0) {
+    return 0
+  }
+
+  return chapter <= chapterCeiling ? Math.ceil(chapter) : chapterCeiling + 1
+}
+
+/** Each value picked with every one before it, in order. */
+function carried(
+  values: number[],
+  pick: (carry: number, value: number) => number,
+): number[] {
+  let carry = values[0] ?? 0
+
+  return values.map((value) => {
+    carry = pick(carry, value)
+    return carry
+  })
+}
+
+/**
+ * The episode each chapter reaches, from 0 to the ceiling, in one sweep: each
+ * pair is filed under the first chapter that reaches it, then the latest
+ * episode reached is carried up the chapters, and the earliest one not yet
+ * reached down them.
+ */
 function episodesAt({
   anchors,
   chapterCeiling,
   records,
 }: TableSource): number[] {
-  const vouched = records.filter((entity) => vouches(entity))
-
-  return Array.from({ length: chapterCeiling + 1 }, (_, chapter) => {
-    let latestReached = 0
-    let firstUnreached = Infinity
-    for (const [episode, anchored] of anchors) {
-      if (anchored > chapter) {
-        firstUnreached = Math.min(firstUnreached, episode)
-      }
+  // By the first chapter that reaches them, one past the ceiling for none:
+  // the latest episode of the records, the earliest of every pair.
+  const latest = Array.from({ length: chapterCeiling + 2 }, () => 0)
+  const earliest = Array.from({ length: chapterCeiling + 2 }, () => Infinity)
+  for (const [episode, chapter] of anchors) {
+    const from = firstAtOrPast(chapter, chapterCeiling)
+    earliest[from] = Math.min(earliest[from] ?? Infinity, episode)
+  }
+  for (const entity of records) {
+    if (!vouches(entity)) {
+      continue
     }
-    for (const entity of vouched) {
-      if (entity.revealedAtChapter <= chapter) {
-        latestReached = Math.max(latestReached, entity.revealedAtEpisode)
-      } else {
-        firstUnreached = Math.min(firstUnreached, entity.revealedAtEpisode)
-      }
-    }
+    const from = firstAtOrPast(entity.revealedAtChapter, chapterCeiling)
+    latest[from] = Math.max(latest[from] ?? 0, entity.revealedAtEpisode)
+    earliest[from] = Math.min(
+      earliest[from] ?? Infinity,
+      entity.revealedAtEpisode,
+    )
+  }
+  const reached = carried(latest, (carry, value) => Math.max(carry, value))
+  const unreached = carried(earliest.toReversed(), (carry, value) =>
+    Math.min(carry, value),
+  ).toReversed()
 
-    return Math.max(0, Math.min(latestReached, firstUnreached - 1))
-  })
+  return Array.from({ length: chapterCeiling + 1 }, (_, chapter) =>
+    Math.max(
+      0,
+      Math.min(reached[chapter] ?? 0, (unreached[chapter + 1] ?? Infinity) - 1),
+    ),
+  )
+}
+
+/**
+ * The first chapter from 1 that reaches each episode, from 0 to the ceiling,
+ * or one past the chapter ceiling when none does. A chapter reaches every
+ * episode up to its own, so the episodes are handed out in order, each to the
+ * first chapter that reaches it, whether or not the chapters rise.
+ */
+function chaptersAt(
+  episodeAt: number[],
+  { chapterCeiling, episodeCeiling }: TableSource,
+): number[] {
+  const chapterAt = Array.from(
+    { length: episodeCeiling + 1 },
+    () => chapterCeiling + 1,
+  )
+  let episode = 0
+  for (let chapter = 1; chapter < episodeAt.length; chapter += 1) {
+    const reached = Math.min(episodeAt[chapter] ?? 0, episodeCeiling)
+    for (; episode <= reached; episode += 1) {
+      chapterAt[episode] = chapter
+    }
+  }
+
+  return chapterAt
 }
 
 /** A series' chapter table, from its records and anchors. */
 export function chapterTable(source: TableSource): ChapterTable {
-  const { chapterCeiling, episodeCeiling } = source
+  const { chapterCeiling } = source
   const episodeAt = episodesAt(source)
   // The inverse, worked out once: every timeline entry a chapter reader is
   // shown is looked up here.
-  const chapterAt = Array.from({ length: episodeCeiling + 1 }, (_, episode) => {
-    const chapter = episodeAt.findIndex(
-      (reached, at) => at >= 1 && reached >= episode,
-    )
-
-    return chapter === -1 ? chapterCeiling + 1 : chapter
-  })
+  const chapterAt = chaptersAt(episodeAt, source)
   const chapterAtEpisode = (episode: number): number =>
     chapterAt[Math.max(episode, 0)] ?? chapterCeiling + 1
 
