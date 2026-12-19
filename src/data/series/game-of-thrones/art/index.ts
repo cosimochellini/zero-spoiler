@@ -33,16 +33,17 @@ import { WINTERFELL_DRAWINGS, winterfellRedrawn } from './winterfell'
  * down the near face. His first drawing and his death share it.
  */
 const ICE: Stroke[] = [
-  { d: circle(80, 22, 6) },
-  { d: 'M76 28 H84 V56 H76 Z' },
-  { d: 'M76 34 L84 39 M76 41 L84 46 M76 48 L84 53', role: 'soft' },
-  { d: 'M48 58 Q80 52 112 58 L112 62 Q80 56 48 62 Z' },
-  { d: 'M48 62 Q80 62 112 62', role: 'soft' },
-  { d: 'M68 62 V130 L80 150 L92 130 V62' },
-  { d: 'M80 62 V148', role: 'soft' },
-  { d: 'M73 70 q3 6 0 12 t0 12 t0 12 t0 12 t0 12 t0 12', role: 'accent' },
+  { d: circle(80, 19, 9) },
+  { d: 'M80 14 L85 19 L80 24 L75 19 Z', role: 'soft' },
+  { d: 'M74 26 V55 M86 26 V55' },
+  { d: 'M74 31 L86 37 M74 40 L86 46 M74 49 L84 54', role: 'soft' },
+  { d: 'M34 61 Q80 47 126 61 L122 70 Q80 59 38 70 Z' },
+  { d: 'M38 70 L42 74 Q80 65 118 74 L122 70', role: 'soft' },
+  { d: 'M63 71 L66 129 L80 151 L94 129 L97 71' },
+  { d: 'M80 70 V149 M69 77 L72 127 L80 143', role: 'soft' },
+  { d: 'M87 76 q6 6 0 12 t0 12 t0 12 t0 12 l-5 12', role: 'accent' },
   {
-    d: 'M83 72 l5 -4 M83 84 l5 -4 M83 96 l5 -4 M83 108 l5 -4 M83 120 l5 -4 M83 132 l4 -3',
+    d: 'M72 87 l6 -5 M73 99 l5 -4 M74 111 l4 -3 M74 123 l4 -3',
     role: 'ambient',
   },
 ]
@@ -53,46 +54,41 @@ const ICE: Stroke[] = [
  */
 const ICE_STANDING: Stroke[] = [...ICE, shadow(80, 153, 24)]
 
-/**
- * Jon Snow: the albino runt of the direwolf litter, sitting, side on and
- * with no face. He finds it after the other five in episode 1 and in Bran I
- * (chapter 2), before it has a name. The accent is the ruff on its chest,
- * with a second line of fur beside it; the pup is white, so only the
- * shadow under its belly, between the legs, is hatched. His return and his
- * true name keep it.
- */
-const RUNT: Stroke[] = [
+// The haunch, forelegs and brush keep the same pose when the pup howls.
+const PUP_BODY: Stroke[] = [
   {
-    d: 'M34 86 Q36 79 46 77 Q56 75 61 67 Q63 58 66 52 L73 60 Q79 58 85 60 L92 51 Q96 61 94 72 Q100 82 96 94 Q116 102 120 126 Q122 142 112 150',
+    d: 'M96 83 C113 91 128 111 122 135 Q142 135 147 149 Q132 145 121 152 H91 Q87 143 102 141 C86 123 99 108 112 115',
   },
-  { d: 'M34 86 Q38 92 52 92 Q64 92 70 98' },
-  { d: 'M70 98 Q63 104 68 110 Q62 116 68 122 Q63 128 70 132', role: 'accent' },
-  { d: 'M70 132 V145 Q70 150 76 150 Q82 150 82 145 V130' },
-  { d: 'M86 132 V145 Q86 150 92 150 Q98 150 98 145 V136', role: 'soft' },
-  { d: 'M112 150 Q106 128 95 132 M98 150 H112', role: 'soft' },
-  { d: 'M116 142 Q130 142 140 150 Q128 154 114 150', role: 'soft' },
-  { d: 'M68 58 L72 64 M90 58 L90 66', role: 'soft' },
-  { d: 'M80 78 Q76 88 82 96 Q78 104 84 112', role: 'soft' },
-  { d: 'M101 138 l5 -4 M102 146 l5 -4', role: 'ambient' },
-  shadow(88, 153, 38),
+  { d: 'M122 135 Q120 143 113 145 M103 141 L111 141', role: 'soft' },
+  { d: 'M57 105 L54 140 Q43 142 44 151 H66 L74 111' },
+  { d: 'M70 132 L69 151 H87 Q89 144 81 141 L84 118', role: 'soft' },
+  { d: 'M52 150 l2 -5 M76 150 l1 -5 M97 151 l2 -4', role: 'soft' },
+  { d: 'M86 126 l7 -6 M85 137 l7 -6 M122 145 l7 -4', role: 'ambient' },
+  shadow(88, 158, 53),
 ]
 
-/**
- * The runt howling with its muzzle to the sky, sitting in the snow, no
- * face: Jon's stage from the night he is killed. The ruff is still the
- * accent; the lines by the muzzle are the howl.
- */
+/** Jon's white direwolf pup, found in episode 1 and Bran I (chapter 2). */
+const RUNT: Stroke[] = [
+  {
+    d: 'M57 105 L48 109 L54 94 L44 97 L53 79 L29 78 Q21 75 18 64 L39 56 L49 42 L52 21 L66 35 L77 18 Q85 28 84 47 L96 64 L89 62 L100 78 L92 75 L96 83',
+  },
+  { d: 'M53 79 Q67 73 69 65 M68 42 L76 29 L78 45', role: 'soft' },
+  { d: 'M82 57 L74 80 L83 76 L68 101 L67 91 L57 105', role: 'accent' },
+  { d: 'M93 89 L99 101 L91 98 L89 109', role: 'soft' },
+  ...PUP_BODY,
+]
+
+// Leave room for the second object without cutting off the tail.
+const PUP_ASIDE = moved(RUNT, 'translate(-11 30) scale(0.78)')
+
+/** The same pup howling in the snow. */
 const HOWL: Stroke[] = [
   {
-    d: 'M42 26 L60 36 Q66 32 72 34 L74 46 Q82 58 92 80 Q116 96 120 126 Q122 142 112 150',
+    d: 'M57 105 L46 110 L55 90 L45 93 Q60 65 45 45 L40 24 L50 21 L66 36 L88 38 L76 50 L98 67 L88 65 L96 83',
   },
-  { d: 'M42 26 Q46 36 54 44 Q56 58 58 70' },
-  { d: 'M58 70 Q52 76 58 82 Q52 88 58 94 Q53 100 60 104', role: 'accent' },
-  { d: 'M60 104 V145 Q60 150 66 150 Q72 150 72 145 V110' },
-  { d: 'M76 112 V145 Q76 150 82 150 Q88 150 88 145 V118', role: 'soft' },
-  { d: 'M112 150 Q106 126 92 128 M88 150 H112', role: 'soft' },
-  { d: 'M116 142 Q130 142 140 150 Q128 154 114 150', role: 'soft' },
-  { d: 'M66 34 L66 42 M70 74 Q66 84 72 94', role: 'soft' },
+  { d: 'M64 44 L78 41 M67 52 L78 62', role: 'soft' },
+  { d: 'M63 56 Q69 71 60 85 L73 78 L57 105', role: 'accent' },
+  ...PUP_BODY,
   { d: 'M36 16 q-4 6 0 12 M28 10 q-6 10 0 20', role: 'ambient' },
   { d: 'M16 150 H144', role: 'ambient', dashed: true },
   {
@@ -109,39 +105,46 @@ const HOWL: Stroke[] = [
 
 /**
  * Daenerys Targaryen: one dragon egg on a folded cushion, the egg in 3/4
- * with its scales soft and its far side hatched, the accent on the one seam
+ * with its far side hatched, the accent on the seam
  * between its scales. Illyrio gives her three at the wedding, in episode 1
  * and in Daenerys II (chapter 12). One egg, so it is not Illyrio's chest.
  */
 const DRAGON_EGG: Stroke[] = [
-  { d: 'M80 44 Q106 46 110 92 Q110 126 80 128 Q50 126 50 92 Q54 46 80 44 Z' },
+  { d: 'M80 19 C115 19 151 130 80 133 C9 130 45 19 80 19 Z' },
   {
-    d: 'M66 58 q4 4 7 0 t7 0 t7 0 M60 72 q5 5 10 0 t10 0 t10 0 t10 0 M54 90 q5 5 10 0 t10 0 t10 0 t10 0 t10 0 M56 108 q5 5 10 0 t10 0 t10 0 t10 0 t8 0',
+    d: 'M59 33 Q65 47 80 49 Q95 47 101 33 M48 55 Q55 63 64 66 Q76 61 80 49 Q84 61 96 66 Q105 63 112 55',
     role: 'soft',
   },
-  { d: 'M74 50 Q70 62 76 74 Q82 86 76 98 Q72 108 76 118', role: 'accent' },
   {
-    d: 'M100 66 l5 -3 M104 82 l5 -3 M104 100 l5 -3 M98 116 l5 -3',
+    d: 'M42 79 Q49 87 54 87 L64 66 Q68 81 80 88 Q92 81 96 66 L106 87 Q114 84 118 79',
+    role: 'accent',
+  },
+  {
+    d: 'M45 106 L54 87 Q56 102 66 108 Q77 102 80 88 Q83 102 94 108 Q104 102 106 87 L115 106 M58 125 L66 108 Q70 122 80 126 Q90 122 94 108 L102 125',
+    role: 'soft',
+  },
+  {
+    d: 'M99 48 l4 -4 M103 55 l5 -4 M108 72 l6 -5 M110 79 l6 -5 M110 96 l7 -5',
     role: 'ambient',
   },
   {
-    d: 'M22 134 Q80 118 138 134 Q142 142 138 150 Q80 166 22 150 Q18 142 22 134 Z',
+    d: 'M55 126 Q34 122 14 130 Q24 142 17 157 Q80 148 143 157 Q136 142 146 130 Q126 122 105 126',
   },
-  { d: 'M22 142 Q80 158 138 142 M22 134 l-6 -4 M138 134 l6 -4', role: 'soft' },
-  {
-    d: 'M40 154 l5 -4 M60 157 l5 -4 M100 157 l5 -4 M120 154 l5 -4',
-    role: 'ambient',
-  },
-  shadow(80, 166, 56),
+  { d: 'M14 130 Q80 156 146 130 M14 130 l-6 10 M146 130 l6 10', role: 'soft' },
+  shadow(80, 164, 60),
 ]
 
-/** A dragon hatchling sitting up, wings raised, no face, on a base at y 0. */
+/** A hatchling with a swept horn, an arched neck and a webbed wing. */
 const HATCHLING: Stroke[] = [
   {
-    d: 'M-8 0 Q-12 -20 -4 -32 Q0 -44 10 -48 L20 -46 L12 -41 Q6 -36 6 -26 Q8 -12 12 0',
+    d: 'M-14 0 C-20 -26 6 -33 2 -51 L-9 -69 L8 -63 L16 -78 L20 -62 L37 -54 L33 -46 L17 -47 C11 -27 29 -15 12 0 Z',
   },
-  { d: 'M12 0 Q22 2 24 -8 Q26 -14 20 -14 M-8 0 H12', role: 'soft' },
-  { d: 'M-4 -26 L-20 -52 L-18 -38 L-30 -42 L-22 -28 L-32 -26 L-8 -14' },
+  { d: 'M-10 -25 Q-43 -38 -39 -86 Q-7 -74 -3 -42' },
+  {
+    d: 'M-39 -86 L-9 -36 M-34 -58 Q-24 -55 -13 -44 M17 -37 Q11 -24 16 -14',
+    role: 'soft',
+  },
+  { d: 'M-14 0 C-38 4 -39 -13 -30 -17 Q-23 -20 -24 -12 M4 0 Q1 -10 8 -14' },
 ]
 
 /**
@@ -150,15 +153,21 @@ const HATCHLING: Stroke[] = [
  * accent is the wine. He drinks from his first scene in episode 1.
  */
 const GOBLET: Stroke[] = [
-  { d: ellipse(80, 62, 26, 7) },
-  { d: ellipse(80, 62, 23, 5.5), role: 'soft' },
-  { d: 'M54 62 Q56 100 76 112 M106 62 Q104 100 84 112' },
-  { d: 'M56 74 Q80 82 104 74', role: 'accent' },
-  { d: 'M76 112 V134 M84 112 V134' },
-  { d: ellipse(80, 122, 6, 3), role: 'soft' },
-  { d: 'M76 134 Q60 138 56 144 Q80 152 104 144 Q100 138 84 134' },
-  { d: 'M96 84 l6 -3 M95 94 l6 -3 M91 103 l5 -3', role: 'ambient' },
-  shadow(80, 152, 30),
+  { d: ellipse(80, 43, 46, 13) },
+  { d: 'M40 49 Q80 31 120 49 Q80 63 40 49 Z', role: 'accent' },
+  { d: 'M34 43 C35 79 46 99 72 106 H88 C114 99 125 79 126 43' },
+  { d: 'M36 59 Q80 82 124 59', role: 'soft' },
+  {
+    d: 'M45 71 Q80 93 115 71 M55 78 Q59 94 72 100 M105 78 Q101 94 88 100',
+    role: 'soft',
+  },
+  { d: 'M80 82 L88 91 L80 101 L72 91 Z' },
+  { d: 'M108 87 l9 -7 M104 96 l9 -8 M94 100 l6 -5', role: 'ambient' },
+  { d: 'M73 106 L75 117 M87 106 L85 117 M75 125 L73 136 M85 125 L87 136' },
+  { d: ellipse(80, 121, 11, 5) },
+  { d: 'M73 136 Q66 142 47 145 V151 Q80 161 113 151 V145 Q94 142 87 136' },
+  { d: 'M47 145 Q80 154 113 145', role: 'soft' },
+  shadow(80, 164, 40),
 ]
 
 /**
@@ -286,7 +295,7 @@ export const REDRAWINGS: Redrawings = {
       episode: 9,
       chapter: 66,
       value: [
-        ...moved(ICE, 'translate(0 54) rotate(-90 80 85)'),
+        ...moved(ICE, 'translate(0 23) rotate(-90 80 85)'),
         shadow(80, 152, 64),
       ],
     },
@@ -299,8 +308,11 @@ export const REDRAWINGS: Redrawings = {
       episode: 31,
       chapter: 204,
       value: [
-        ...moved(REFORGED, 'translate(-2 112)'),
-        ...moved(softened(REFORGED), 'translate(6 136)'),
+        ...moved(REFORGED, 'translate(-8 76) rotate(-14 80 0) scale(1.1)'),
+        ...moved(
+          softened(REFORGED),
+          'translate(-8 113) rotate(-14 80 0) scale(1.1)',
+        ),
         shadow(80, 154, 62),
       ],
     },
@@ -315,7 +327,7 @@ export const REDRAWINGS: Redrawings = {
       episode: 20,
       chapter: 142,
       value: [
-        ...moved(RUNT, 'translate(-26 0)'),
+        ...PUP_ASIDE,
         { d: 'M134 150 V28 M130 28 L134 12 L138 28 Z M116 42 H152' },
         {
           d: 'M118 42 Q114 84 116 124 Q126 118 134 126 Q142 118 152 124 Q154 84 150 42',
@@ -344,13 +356,13 @@ export const REDRAWINGS: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...moved(RUNT, 'translate(-26 0)'),
+        ...PUP_ASIDE,
         {
-          d: 'M100 150 Q100 124 116 112 Q122 108 128 112 Q134 108 140 112 Q156 124 156 150 Z',
+          d: 'M106 150 Q106 124 116 112 Q122 108 128 112 Q134 108 140 112 Q156 124 156 150 Z',
         },
         { d: 'M116 112 Q120 122 128 120 Q136 122 140 112', role: 'soft' },
         {
-          d: 'M106 136 h5 M104 144 h5 M148 140 h5 M146 132 h5',
+          d: 'M110 136 h4 M109 144 h4 M148 140 h5 M146 132 h5',
           role: 'ambient',
         },
         {
@@ -374,7 +386,7 @@ export const REDRAWINGS: Redrawings = {
           softened(DRAGON_SIGIL),
           'translate(124 54) scale(0.66) translate(-80 -92)',
         ),
-        ...moved(RUNT, 'translate(-24 0)'),
+        ...PUP_ASIDE,
       ],
     },
   ],
@@ -393,12 +405,12 @@ export const REDRAWINGS: Redrawings = {
         },
         { d: 'M52 140 l4 -4 M92 152 l4 -4 M122 140 l4 -4', role: 'ambient' },
         {
-          d: 'M24 128 q-4 -8 2 -14 q3 5 6 2 q3 6 -2 12 M62 128 q-4 -8 2 -14 q3 5 6 2 q3 6 -2 12 M106 128 q-4 -8 2 -14 q3 5 6 2 q3 6 -2 12 M144 128 q-4 -8 2 -14 q3 5 6 2 q3 6 -2 12',
+          d: 'M45 129 Q39 119 50 103 Q48 116 55 113 Q59 120 54 129 M106 129 Q101 117 110 110 Q108 119 115 118 L114 129',
           role: 'accent',
         },
-        ...moved(HATCHLING, 'translate(38 128)'),
-        ...moved(HATCHLING, 'translate(84 128)'),
-        ...moved(HATCHLING, 'translate(130 128)'),
+        ...moved(HATCHLING, 'translate(82 128) scale(0.9 1.17)'),
+        ...moved(HATCHLING, 'translate(22 128) scale(-0.46 0.64)'),
+        ...moved(HATCHLING, 'translate(138 128) scale(0.46 0.64)'),
         shadow(80, 162, 60),
       ],
     },
@@ -410,22 +422,19 @@ export const REDRAWINGS: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        { d: 'M74 104 Q40 104 38 128 Q40 152 74 150' },
+        { d: 'M26 73 C-2 156 95 182 95 87' },
+        { d: 'M26 73 L39 94 L54 79 L67 99 L81 82 L95 87', role: 'accent' },
         {
-          d: 'M74 104 L68 112 L76 118 L68 126 L76 134 L68 142 L74 150',
-          role: 'accent',
-        },
-        { d: 'M98 140 Q104 112 128 108 Q146 110 144 132' },
-        {
-          d: 'M98 140 L106 136 L110 144 L120 138 L126 146 L136 138 L144 132',
+          d: 'M24 99 Q32 112 43 114 L53 99 Q57 112 69 118 L81 100 L90 110 M32 128 L43 114 Q47 131 59 136 L69 118 L80 133',
           role: 'soft',
         },
+        { d: 'M99 134 Q109 89 148 86 Q160 118 134 147 L123 133 L111 143 Z' },
         {
-          d: 'M46 116 q4 4 8 0 t8 0 M42 130 q4 4 8 0 t8 0 t8 0 M112 120 q4 4 8 0 t8 0',
+          d: 'M108 119 L123 121 L134 106 L150 111 M136 136 L123 121',
           role: 'soft',
         },
-        { d: 'M46 142 l5 -3 M54 147 l5 -3 M132 120 l5 -3', role: 'ambient' },
-        { d: 'M16 152 H144', role: 'ambient', dashed: true },
+        { d: 'M32 117 l5 -4 M40 135 l6 -5 M138 126 l9 -7', role: 'ambient' },
+        shadow(80, 155, 66),
       ],
     },
   ],

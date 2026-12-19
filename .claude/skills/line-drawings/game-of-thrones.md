@@ -12,6 +12,14 @@ them with
 `npm run art:sheet -- --series game-of-thrones <id>` (or `--kind
 character|place`), on the series' own paper.
 
+## Compare the leads
+
+Run `npm run art:sheet -- --series game-of-thrones eddard-stark jon-snow daenerys-targaryen arya-stark tyrion-lannister`.
+At 56 px, Ice's broad blade and Needle's diagonal point should read as
+different weapons. Keep the outline of Jon's wolf clear of each companion
+object. Leave open paper between the hatchlings so a reader can count three.
+Check the egg's scales and the goblet's elliptical rim again at crest size.
+
 ## The show is the reference
 
 One drawing serves a show viewer and a book reader. It is a reference the

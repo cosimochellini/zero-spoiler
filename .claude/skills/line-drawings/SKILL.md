@@ -135,6 +135,10 @@ B may ship when the pull request says it is a B, and review rates it P3 at most
     More starts to blur at tile size.
   - **Reads at 56 px.** At tile size the silhouette alone must still say who
     it is, and the hatching must stay open lines rather than a grey patch.
+  Compare similar records together at tile size with the labels covered.
+  If they differ only by tint or fine detail, change the pose, proportions or
+  negative space. Check every stage again, including other records that reuse
+  the geometry. Break hidden contours where one object passes behind another.
   - **True to the source**, with every reveal at its stage.
   - **Shared geometry is shared**: two stages that keep the same object reuse
     one `const` (`FRANKY_TOOLS`), so the only thing that changes is what the
