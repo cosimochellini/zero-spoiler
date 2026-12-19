@@ -185,7 +185,8 @@ Stages, all the books' alone:
   Connington hung beside it (Tyrion V, where Tyrion works out who he is).
 - Moqorro, 59 / 335: the robe made new from the black and gold of the Greyjoy
   sails, the gold bands taking the accent (Victarion I, Chapter 63, as his
-  cached page cites it; his red garb was ruined in the sea).
+  cached page cites it at the end of the paragraph, so no later than 335; his
+  red garb was ruined in the sea; the exact chapter is an owner check).
 - Yezzan, 59 / 332: the collar lying open on the ground, its clasp and bells
   loose, for his death as his status files it, citing the Game of Thrones Wiki's
   Yezzan page and the German Ice and Fire wiki's synopsis of The Spurned Suitor.
@@ -196,6 +197,7 @@ to teal, since no mark of his is red; Moqorro's from red to orange, the satin
 flames, since his robe at 335 has no red (owner checks). Checked with no stage:
 every role and affiliation step of the group (Griff at 296 and 333, Haldon,
 Duck, Lemore and Young Griff at 333, Tyrion and Jorah at 294, 329 and 338);
-Moqorro lost at sea (312) and found (328), before his new robe (335); Yezzan's
-illness (329); Griff's greyscale (296), a sickness he hides that touches no
-drawn object.
+Moqorro lost at sea (312) and found (328), before his new robe (335); Lemore's
+merchant's daughter's dress at Selhorys (294) and her septa's robes again at
+333, since her robe is drawn hung, not worn; Yezzan's illness (329); Griff's
+greyscale (296), a sickness he hides that touches no drawn object.

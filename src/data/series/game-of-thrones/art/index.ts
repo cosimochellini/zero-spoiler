@@ -223,11 +223,13 @@ const PERSON: Stroke[] = [
  * `court.ts` (#1946). Its Wall cast (#1947) is drawn by #1948: Leathers,
  * Alys Karstark and Patrek of King's Mountain in `wall.ts`, and Wun Weg Wun
  * Dar Wun, Sigorn and Gerrick Kingsblood in `wildlings.ts`. Its Winterfell
- * and North cast (#1949) is drawn in `north.ts` by #1950, its Braavos
- * cast (#1953), Lady Crane, in `braavos.ts` by #1954, and its cast on
- * Tyrion's road and the Golden Company (#1957) in `road.ts` by #1958. A
- * sixth-stage cast whose drawing child has not landed shows `PERSON` until
- * it does.
+ * and North cast (#1949) is drawn in `north.ts` by #1950, its Braavos cast
+ * (#1953), Lady Crane, in `braavos.ts` by #1954, its cast beyond the Wall
+ * (#1951), the Night King, in `north.ts` beside the three-eyed crow by
+ * #1952, its Meereen and Dothraki cast (#1955) in `essos.ts` by #1956, and
+ * its cast on Tyrion's road and the Golden Company (#1957) in `road.ts` by
+ * #1958. A sixth-stage cast whose drawing child has not landed shows
+ * `PERSON` until it does.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -254,13 +256,6 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
-  // #1951: the sixth stage's cast beyond the Wall, until #1952 draws it.
-  'night-king': PERSON,
-  // #1955: the sixth stage's Meereen and Dothraki cast, until #1956 draws it.
-  'moro': PERSON,
-  'quentyn-martell': PERSON,
-  'tattered-prince': PERSON,
-  'skahaz-mo-kandaq': PERSON,
   // #1961: the sixth stage's Dorne and Reach cast, until #1962 draws it.
   'randyll-tarly': PERSON,
 } satisfies Drawings

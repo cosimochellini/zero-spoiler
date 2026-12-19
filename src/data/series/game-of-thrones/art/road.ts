@@ -161,7 +161,9 @@ const SWORD_HAMMER: Stroke[] = [
  * Wiki of Ice and Fire, Lemore, citing Chapter 22); the same page, citing
  * Tyrion IV (chapter 286), gives her white septa's robes, a seven-coloured
  * woven belt and a crystal pendant. The hook, the cut and the crystal's
- * facets are drawn by eye. The accent is the crystal.
+ * facets are drawn by eye. The accent is the crystal. The robe is hung, not
+ * worn, so her merchant's daughter's dress at Selhorys (294) and her septa's
+ * robes again in the stormlands (333) change nothing drawn.
  */
 const SEPTA_ROBE: Stroke[] = [
   ...PEG_RAIL,
@@ -297,7 +299,9 @@ const DRAGON_STAFF: Stroke[] = [
  * stands beside it as before. His red garb was ruined in the sea, and
  * Victarion has Tom Tidewood make him new robes from the black and gold of
  * the Greyjoy sails (A Wiki of Ice and Fire, Moqorro, citing Chapter 63,
- * site 335). Where the gold lies on the cloth is drawn by eye.
+ * site 335, at the end of the paragraph). The page dates the new robes no
+ * later than 335, so the pin is the latest it supports; the exact chapter
+ * is an owner check. Where the gold lies on the cloth is drawn by eye.
  */
 const SAILCLOTH_ROBE: Stroke[] = [
   ...WIDE_ROBE,
@@ -447,7 +451,7 @@ export const roadRedrawn: Redrawings = {
   ],
   'moqorro': [
     // The robe made new from the Greyjoy sails, black and gold, the flames
-    // gone: his red garb was ruined in the sea (Chapter 63, site 335), the
+    // gone: his red garb was ruined in the sea (no later than Chapter 63, site 335), the
     // books' alone. Episode 59, the season-6 episode at the same point of
     // the stage, only orders it.
     { episode: 59, chapter: 335, source: 'chapter', value: SAILCLOTH_ROBE },
