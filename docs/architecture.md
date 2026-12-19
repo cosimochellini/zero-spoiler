@@ -6,7 +6,11 @@ Cloudflare Workers. The old Netlify address only redirects to the new domain
 
 The Worker runs on Workers Free, where Cloudflare kills a request over 10 ms of
 CPU. `.github/workflows/worker-cpu.yml` opens an issue on any day it does
-(#775).
+(#775). The Worker's global scope is timed apart (up to 1 s, charged to no
+request), so the Worker build ends its entry by evaluating every other server
+chunk there, the series archives included (`startupChunks` in `vite.config.ts`,
+#2213). Those imports stay dynamic, so `gate:archive` still sees each archive
+behind its own `import()`.
 
 ## Code map
 
