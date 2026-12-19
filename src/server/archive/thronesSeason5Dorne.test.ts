@@ -215,8 +215,16 @@ const STATUS_STEPS: {
 
 const UNITS: Unit[] = ['episode', 'chapter']
 
-/** The records with a stage, Doran alone (`STAGES` below). */
-const STAGED = new Set<string>(['doran-martell'])
+/**
+ * The records with a stage: Doran's pact (`STAGES` below), and the show's
+ * three deaths in "The Red Woman" (51), the sixth stage's, which
+ * `thronesSeason6Dorne.test.ts` pins (#1962).
+ */
+const STAGED = new Set<string>([
+  'doran-martell',
+  'areo-hotah',
+  'trystane-martell',
+])
 
 /** The fifth stage's last episode and chapter (#1834). */
 const EDGE = { episode: 50, chapter: 271 }
@@ -380,8 +388,13 @@ describe.each(
           archive.series.chapterCeiling
         : archive.series.episodeCeiling
 
+      // That reader may meet a later stage of that medium's own (Doran's
+      // death in the show), but never this one.
       expect(
         drawingOf(character(id), reader(other, end)).strokes,
+      ).not.toStrictEqual(REDRAWINGS[id]?.[0]?.value)
+      expect(
+        drawingOf(character(id), reader(other, EDGE[other])).strokes,
       ).toStrictEqual(DRAWINGS[id])
     })
   },

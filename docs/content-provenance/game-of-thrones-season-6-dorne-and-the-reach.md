@@ -38,14 +38,15 @@ owner checks or omitted.
   part, and stage 5 noted that filing him needs an earlier gate. The books'
   alone, ordered at 56: in command at Maidenpool at 240 (Brienne III); marching
   on King's Landing at 269 (Cersei X, told by Qyburn); master of laws at 326
-  (Cersei I, told by Kevan). He shows the placeholder bust (`PERSON`) until
-  #1962 draws him, and is `pending` → #1971 in the relationship registry. His
-  name is said from 45 (`nameSaidAt`), for Stannis's cards; Samwell's story at 4
-  / 27, which named him before both gates, now calls Sam a lord's son. Two show
-  stories at 28 / 190, Samwell's and Gilly's, give his first name alone, which
-  the episode itself tells; the leak test reads the full name only. Maidenpool:
-  his taking it is reported at 218 and he is placed there at 235, but 240 is the
-  first chapter that shows him in command, and the later pin is kept.
+  (Cersei I, told by Kevan). He showed the placeholder bust (`PERSON`) until
+  #1962 drew him, the last one, so the placeholder is gone; he is `pending` →
+  #1971 in the relationship registry. His name is said from 45 (`nameSaidAt`),
+  for Stannis's cards; Samwell's story at 4 / 27, which named him before both
+  gates, now calls Sam a lord's son. Two show stories at 28 / 190, Samwell's and
+  Gilly's, give his first name alone, which the episode itself tells; the leak
+  test reads the full name only. Maidenpool: his taking it is reported at 218
+  and he is placed there at 235, but 240 is the first chapter that shows him in
+  command, and the later pin is kept.
 
 ## Earlier records stepped
 
@@ -95,6 +96,41 @@ Checked, not stepped:
 - Olenna beside the small council (53) and the march on the sept (54, 56): no
   change of role.
 - Sam's role at the Citadel in the show is written here, at 60 / 344.
+
+## Drawings (#1962)
+
+Randyll Tarly in `art/oldtown.ts`, on Sam's road; the deaths in `art/dorne.ts`.
+The sheet is `docs/media/thrones-stage6-dorne-drawings.png`. Neither the
+episodes nor the books were viewed, and every shape is drawn by eye.
+
+| Record             | Drawing or stage                                                                                                                                                                                                            | Pair                |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| `randyll-tarly`    | Heartsbane as the show has it: sheathed on two antler rests on a mantel, its bow-shaped crossguard and fletched pommel (Game of Thrones Wiki, Heartsbane; "Blood of My Blood"); the books only list it and say he wields it | gate                |
+| `doran-martell`    | His death: the chair tipped over on its back, empty; the books' cyvasse dragon stays off it                                                                                                                                 | 51, show only (344) |
+| `areo-hotah`       | His death: the longaxe fallen flat on the ground, the whole blade the accent                                                                                                                                                | 51, show only (344) |
+| `trystane-martell` | His death: the sword he draws (Game of Thrones Wiki, Trystane Martell) bare and fallen flat, the scabbard and belt gone                                                                                                     | 51 (310 orders it)  |
+
+Steps checked with no stage:
+
+- **Roles and affiliations:** Ellaria's three (51, 53, 60) and her and Obara's
+  move from House Martell to Dorne (53); Obara's (51, 53, 60, and the books'
+  errand at 310); Nym's and Tyene's errands (310); Olenna's (57, 60); Samwell's
+  (56, 60); Gilly's (53, 56, 60); Balon Swann's (310, 344); Gerold Dayne's
+  (344); Randyll's (240, 269, 326); Trystane's closing role (51, with his
+  death). None changes an object a drawing holds. Ellaria's drawing is the
+  Martell banner, the house she overthrows at 51; whether the show's Dorne still
+  flies it is on no page read, so it is kept (owner check).
+- **Obara's spear** kills Trystane (51; Game of Thrones Wiki, Obara Sand): her
+  object is used, not changed.
+- **Costumes:** Gilly changes into a southern dress of Talla's at Horn Hill (56;
+  Game of Thrones Wiki, Gilly), and Olenna goes to Dorne in mourning black (60;
+  Game of Thrones Wiki, Olenna Tyrell); neither touches the thimble or the
+  platter.
+- **Heartsbane** (56, the show's): Samwell takes it from Horn Hill the night of
+  Randyll's gate episode. It does not touch Samwell's books, so he has no stage
+  (owner check), and Randyll's sword cannot be drawn gone at his own gate.
+- **The Watcher** (310): the feast, the errands and Arianne's freedom change no
+  look; no costume or object changes in the chapter's synopsis.
 
 ## The earlier records' waiting pins (#1991)
 

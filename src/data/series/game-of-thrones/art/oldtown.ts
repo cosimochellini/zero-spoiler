@@ -126,16 +126,65 @@ const GOLDENHEART_BOW: Stroke[] = [
 ]
 
 /**
+ * Randyll Tarly: Heartsbane, his house's Valyrian steel greatsword, as the
+ * show has it, sheathed and laid on two antler rests on a mantel at Horn
+ * Hill. In "Blood of My Blood" (episode 56) he points it out at dinner and
+ * says it will never go to Samwell. Its look is the show's alone, the
+ * reference game-of-thrones.md names: the Game of Thrones Wiki's
+ * Heartsbane page shows it above the hearth there, says it is kept on a
+ * mantel in an antler sword stand, gives the hilt as a bow and arrow (the
+ * crossguard the bow's limbs, the pommel the arrow's fletching) and the
+ * wooden scabbard a large gnarl at its centre. The books give no picture
+ * of it: A Wiki of Ice and Fire only lists it among the objects of Catelyn
+ * II of A Clash of Kings (chapter 96), his book gate, and the Heartsbane
+ * page's book section says he wields it in battle. No page says it
+ * rests in its scabbard there; the rests, the mantel, the grip's wrap and
+ * the grain are drawn by eye. The scabbard's underside and the shade under
+ * the mantel are hatched; the accent is the crossguard's bow.
+ */
+const HEARTSBANE: Stroke[] = [
+  { d: 'M14 124 H146 L140 118 H20 Z' },
+  { d: 'M14 124 V130 H146 V124' },
+  {
+    d: 'M30 136 l6 -4 M54 136 l6 -4 M78 136 l6 -4 M102 136 l6 -4 M124 136 l6 -4',
+    role: 'ambient',
+  },
+  {
+    d: 'M66 118 Q62 104 64 94 Q60 84 54 78 M64 94 Q70 86 72 78 M64 106 Q58 102 54 104',
+  },
+  {
+    d: 'M120 118 Q124 104 122 94 Q126 84 132 78 M122 94 Q116 86 114 78 M122 106 Q128 102 132 104',
+  },
+  { d: 'M12 62 L26 70 L12 78 M18 63 L26 70 L18 77' },
+  { d: 'M26 66 H44 M26 74 H44' },
+  { d: 'M31 66 l4 8 M37 66 l4 8', role: 'soft' },
+  {
+    d: 'M45 42 Q40 38 46 37 Q56 54 48 70 Q56 86 46 103 Q40 102 45 98',
+    role: 'accent',
+  },
+  { d: 'M50 62 H128 Q146 64 152 70 Q146 76 128 78 H50 Z' },
+  { d: 'M50 62 V78', role: 'soft' },
+  { d: ellipse(92, 70, 8, 3.5), role: 'soft' },
+  { d: 'M58 66 Q74 64 84 68 M102 72 Q116 75 130 72', role: 'soft' },
+  {
+    d: 'M60 78 l4 -3 M74 78 l4 -3 M110 78 l4 -3 M124 78 l4 -3',
+    role: 'ambient',
+  },
+]
+
+/**
  * The fifth stage's people of Sam's road to Oldtown (#1845), all the
  * books': the Summer Islander who pulls him from a canal in Braavos, and
- * the Citadel's novice, archmaester and acolyte (#1853), keyed by record
- * id.
+ * the Citadel's novice, archmaester and acolyte (#1853); and the sixth
+ * stage's Randyll Tarly (#1961), his father at Horn Hill on the road
+ * (#1962). Keyed by record id.
  */
 export const OLDTOWN_DRAWINGS = {
-  xhondo: FEATHER_CLOAK,
-  pate: DROPPED_PURSE,
-  marwyn: GLASS_CANDLE,
-  alleras: GOLDENHEART_BOW,
+  'xhondo': FEATHER_CLOAK,
+  'pate': DROPPED_PURSE,
+  'marwyn': GLASS_CANDLE,
+  'alleras': GOLDENHEART_BOW,
+  'randyll-tarly': HEARTSBANE,
 } satisfies Drawings
 
 /** Sam's road to Oldtown drawn again later in the story. */

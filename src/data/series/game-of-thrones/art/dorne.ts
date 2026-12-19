@@ -1,5 +1,6 @@
 import {
   type Drawings,
+  moved,
   type Redrawings,
   softened,
   type Stroke,
@@ -8,6 +9,28 @@ import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
 /** The ground every Dornish drawing here stands on. */
 const GROUND: Stroke = { d: 'M4 150 H156', role: 'ambient', dashed: true }
+
+/** Doran's chair without the far wheel, which a tipped chair hides. */
+const CHAIR: Stroke[] = [
+  { d: 'M40 100 H100 L112 92 H52 Z' },
+  { d: 'M42 106 Q56 100 70 106 Q84 100 98 106', role: 'soft' },
+  { d: 'M100 100 L106 40 M112 92 L118 32 M104 48 Q110 34 120 34' },
+  { d: `${circle(106, 36, 3)} ${circle(118, 28, 3)}` },
+  { d: 'M104 88 Q102 70 108 62 Q112 54 108 46', role: 'soft' },
+  { d: 'M48 76 H104 M48 76 q-6 0 -6 6 q0 4 4 4 M54 76 V100' },
+  { d: 'M44 100 V150 M54 92 V142' },
+  { d: 'M42 116 h4 M42 132 h4 M52 84 h4 M52 92 h4', role: 'soft' },
+  { d: circle(92, 120, 30), role: 'accent' },
+  {
+    d: `${circle(92, 120, 4)} M92 94 V116 M92 124 V146 M66 120 H88 M96 120 H118 M74 102 L89 117 M95 123 L110 138 M110 102 L95 117 M89 123 L74 138`,
+    role: 'soft',
+  },
+]
+/** The far side of the back, hatched. */
+const CHAIR_BACK_HATCH: Stroke = {
+  d: 'M114 52 l4 -2 M113 62 l4 -2 M112 72 l4 -2',
+  role: 'ambient',
+}
 
 /**
  * Doran Martell: his wheeled chair, side on with the seat in 3/4, for the
@@ -23,21 +46,9 @@ const GROUND: Stroke = { d: 'M4 150 H156', role: 'ambient', dashed: true }
  * wheel's rim.
  */
 const WHEELED_CHAIR: Stroke[] = [
-  { d: 'M40 100 H100 L112 92 H52 Z' },
-  { d: 'M42 106 Q56 100 70 106 Q84 100 98 106', role: 'soft' },
-  { d: 'M100 100 L106 40 M112 92 L118 32 M104 48 Q110 34 120 34' },
-  { d: `${circle(106, 36, 3)} ${circle(118, 28, 3)}` },
-  { d: 'M104 88 Q102 70 108 62 Q112 54 108 46', role: 'soft' },
-  { d: 'M48 76 H104 M48 76 q-6 0 -6 6 q0 4 4 4 M54 76 V100' },
-  { d: 'M44 100 V150 M54 92 V142' },
-  { d: 'M42 116 h4 M42 132 h4 M52 84 h4 M52 92 h4', role: 'soft' },
-  { d: circle(92, 120, 30), role: 'accent' },
-  {
-    d: `${circle(92, 120, 4)} M92 94 V116 M92 124 V146 M66 120 H88 M96 120 H118 M74 102 L89 117 M95 123 L110 138 M110 102 L95 117 M89 123 L74 138`,
-    role: 'soft',
-  },
+  ...CHAIR,
   { d: 'M118 98 A30 30 0 0 1 128 140', role: 'ambient' },
-  { d: 'M114 52 l4 -2 M113 62 l4 -2 M112 72 l4 -2', role: 'ambient' },
+  CHAIR_BACK_HATCH,
   GROUND,
   shadow(84, 156, 54),
 ]
@@ -59,6 +70,24 @@ const CYVASSE_DRAGON: Stroke[] = [
   },
 ]
 
+/** Areo's longaxe's shaft and socket, without the floor it stands on. */
+const AXE_SHAFT: Stroke[] = [
+  { d: 'M78 150 V60 H82 V150 Z' },
+  { d: 'M76 60 H84 V50 H76 Z' },
+  { d: 'M78 54 H82', role: 'soft' },
+]
+/** The blade's inner line, its hatched far side, and the shaft's grain. */
+const AXE_FACE: Stroke[] = [
+  { d: 'M81 46 V14 Q104 24 98 40', role: 'soft' },
+  { d: 'M98 44 l4 -3 M92 47 l4 -3', role: 'ambient' },
+  { d: 'M80 96 V140', role: 'soft' },
+]
+const AXE: Stroke[] = [
+  ...AXE_SHAFT,
+  { d: 'M77 50 V6' },
+  { d: 'M77 6 Q114 18 104 40 Q96 50 83 50', role: 'accent' },
+  ...AXE_FACE,
+]
 /**
  * Areo Hotah: his longaxe stood upright on the butt of its long shaft, a
  * single long blade, curved on its edge and straight at its back, closer
@@ -71,14 +100,7 @@ const CYVASSE_DRAGON: Stroke[] = [
  * is hatched; the accent is its edge.
  */
 const LONGAXE: Stroke[] = [
-  { d: 'M78 150 V60 H82 V150 Z' },
-  { d: 'M76 60 H84 V50 H76 Z' },
-  { d: 'M78 54 H82', role: 'soft' },
-  { d: 'M77 50 V6' },
-  { d: 'M77 6 Q114 18 104 40 Q96 50 83 50', role: 'accent' },
-  { d: 'M81 46 V14 Q104 24 98 40', role: 'soft' },
-  { d: 'M98 44 l4 -3 M92 47 l4 -3', role: 'ambient' },
-  { d: 'M80 96 V140', role: 'soft' },
+  ...AXE,
   { d: 'M36 150 H124', role: 'ambient', dashed: true },
   shadow(80, 156, 30),
 ]
@@ -272,6 +294,79 @@ export const dorneRedrawn: Redrawings = {
       chapter: 266,
       source: 'chapter',
       value: [...softened(WHEELED_CHAIR), ...CYVASSE_DRAGON],
+    },
+    // The chair tipped over on its back, empty, the far wheel hidden under
+    // it: in "The Red Woman" (episode 51) Ellaria stabs him with a knife
+    // hidden in her bracelet and pulls him out of his chair onto the floor
+    // (Game of Thrones Wiki, Ellaria Sand and the episode). The show's
+    // alone: the books leave him alive, so chapter 344, their last, orders
+    // it. The pages put Doran on the floor, not the chair; its fall is a
+    // composition. The cyvasse dragon is the books' and stays off it.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...moved(
+          [...CHAIR, CHAIR_BACK_HATCH],
+          'translate(-42 0) rotate(93 92 120)',
+        ),
+        GROUND,
+        shadow(80, 156, 60),
+      ],
+    },
+  ],
+  'areo-hotah': [
+    // The longaxe fallen flat on the ground, the accent moved from the edge
+    // to the whole blade so it reads at tile size: Tyene stabs him in the
+    // back in "The Red Woman" (episode 51; Game of Thrones Wiki, the
+    // episode). The show's alone: the books leave him alive, so chapter
+    // 344, their last, orders it.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...moved(
+          [
+            ...AXE_SHAFT,
+            { d: 'M77 50 V6 Q114 18 104 40 Q96 50 77 50', role: 'accent' },
+            ...AXE_FACE,
+          ],
+          'translate(0 66) rotate(-90 80 80)',
+        ),
+        GROUND,
+        shadow(80, 156, 66),
+      ],
+    },
+  ],
+  'trystane-martell': [
+    // His sword bare and fallen flat on the ground, the scabbard and the
+    // belt gone, the whole hilt the accent: in "The Red Woman" (episode 51)
+    // he draws his sword and makes ready to fight Nymeria, and Obara kills
+    // him from behind with her spear aboard his ship (Game of Thrones Wiki,
+    // Trystane Martell and Obara Sand). The record is the show's; The
+    // Watcher (chapter 310), which the episode lists for the plot on his
+    // life, only orders it, as his status step does. The blade's shape and
+    // its lying on the ground are drawn by eye.
+    {
+      episode: 51,
+      chapter: 310,
+      value: [
+        {
+          d: `${circle(24, 134, 6)} M30 130 H46 V138 H30 Z M46 118 H52 V150 H46 Z`,
+          role: 'accent',
+        },
+        { d: 'M34 130 l4 8 M40 130 l4 8', role: 'soft' },
+        { d: 'M52 129 H134 L148 134 L134 139 H52' },
+        { d: 'M56 134 H130', role: 'soft' },
+        {
+          d: 'M64 139 l4 -3 M84 139 l4 -3 M104 139 l4 -3 M124 139 l4 -3',
+          role: 'ambient',
+        },
+        GROUND,
+        shadow(84, 156, 62),
+      ],
     },
   ],
 }
