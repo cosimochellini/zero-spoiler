@@ -165,7 +165,7 @@ const STAGES: {
     source: 'episode',
     index: 2,
     strokes: 12,
-    accent: 'M',
+    accent: 'M58 70 L64 66 L66 58',
   },
 ]
 
