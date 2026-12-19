@@ -451,9 +451,9 @@ export const roadRedrawn: Redrawings = {
   ],
   'moqorro': [
     // The robe made new from the Greyjoy sails, black and gold, the flames
-    // gone: his red garb was ruined in the sea (no later than Chapter 63, site 335), the
-    // books' alone. Episode 59, the season-6 episode at the same point of
-    // the stage, only orders it.
+    // gone: his red garb was ruined in the sea (no later than Chapter 63,
+    // site 335), the books' alone. Episode 59, the season-6 episode at the
+    // same point of the stage, only orders it.
     { episode: 59, chapter: 335, source: 'chapter', value: SAILCLOTH_ROBE },
   ],
   'yezzan-zo-qaggaz': [
