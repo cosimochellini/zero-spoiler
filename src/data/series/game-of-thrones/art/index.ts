@@ -228,8 +228,11 @@ const PERSON: Stroke[] = [
  * (#1951), the Night King, in `north.ts` beside the three-eyed crow by
  * #1952, its Meereen and Dothraki cast (#1955) in `essos.ts` by #1956, and
  * its cast on Tyrion's road and the Golden Company (#1957) in `road.ts` by
- * #1958. A sixth-stage cast whose drawing child has not landed shows
- * `PERSON` until it does.
+ * #1958. Its Riverlands and Iron Islands group (#1959) files no new
+ * character, and its sixth-stage stages, Balon's, the Hound's, the
+ * Blackfish's and the three Freys', are drawn already, in the files of the
+ * casts that first filed them (checked by #1960). A sixth-stage cast whose
+ * drawing child has not landed shows `PERSON` until it does.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
