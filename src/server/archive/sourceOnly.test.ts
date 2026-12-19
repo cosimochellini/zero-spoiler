@@ -387,14 +387,33 @@ describe('the archive a reader is handed', () => {
     const archive = {
       ...BASE,
       bookSections: [
-        { ...first, arc: { ...first.arc, source: 'episode' as const } },
+        { ...first, arc: { ...first.arc, source: 'chapter' as const } },
         second,
         ...rest,
       ],
     }
 
-    expect(() => readerFor(archive, at('chapter', 1), 'en')).toThrow(
+    // The copies that keep the anime's shelves; a chapter reader's are built
+    // afresh in the manga's units (#2061), and refuse on their own, below.
+    expect(() => readerFor(archive, at('episode', 1), 'en')).toThrow(
       /one source alone/u,
+    )
+  })
+
+  it('refuses a chapter reader’s characters before every heading it tells', () => {
+    // Every heading at chapter 1 told by the anime alone: the characters met
+    // there have no manga heading to go under.
+    const archive = {
+      ...BASE,
+      arcs: BASE.arcs.map((arc) =>
+        arc.revealedAtChapter === 1 ?
+          { ...arc, source: 'episode' as const }
+        : arc,
+      ),
+    }
+
+    expect(() => readerFor(archive, at('chapter', 1), 'en')).toThrow(
+      /has no arc heading in chapter/u,
     )
   })
 })

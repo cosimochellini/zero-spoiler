@@ -175,8 +175,9 @@ describe('a series that files no arcs', () => {
     expect(
       reader.archive.bookSections.map((section) => ids(section.characters)),
     ).toStrictEqual([
-      ['ned', 'tyrion', 'benjen'],
-      ['stannis', 'jeyne'],
+      // In the books' order: the shelves are the books' own (#2061).
+      ['ned', 'benjen', 'tyrion'],
+      ['jeyne', 'stannis'],
     ])
   })
 
