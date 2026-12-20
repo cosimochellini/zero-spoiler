@@ -465,7 +465,8 @@ describe('the Sabaody and Impel Down leads’ chronicles', () => {
   )
 })
 
-// Every status step of the group, each of which has a story at its own pair.
+// Every status step of every owner in the group, pinned in order, so a step
+// that is added, dropped or moved fails the test.
 type Step = [status: string, episode: number, chapter: number]
 
 const STATUSES: [owner: string, steps: Step[]][] = [
@@ -526,7 +527,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'emporio-ivankov',
     [
-      ['imprisoned', 438, 541],
+      ['imprisoned', 438, 540],
       ['alive', 451, 548],
     ],
   ],
@@ -537,6 +538,12 @@ const STATUSES: [owner: string, steps: Step[]][] = [
       ['unknown', 1079, 1052],
     ],
   ],
+  ['capone-bege', [['alive', 392, 498]]],
+  ['scratchmen-apoo', [['alive', 392, 498]]],
+  ['urouge', [['alive', 392, 498]]],
+  ['shakky', [['alive', 392, 498]]],
+  ['saint-charloss', [['alive', 396, 502]]],
+  ['momonga', [['alive', 410, 523]]],
 ]
 
 describe('the Sabaody and Impel Down status steps', () => {

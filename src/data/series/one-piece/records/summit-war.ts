@@ -2112,7 +2112,9 @@ export const summitWar: OnePieceSaga = {
         en: 'He reigns over a level of the prison that appears on no map, a secret garden where the inmates drink, play games and watch the show instead of running. The guards believe the vanished prisoners were dragged off to hell, and they are all there. Bon Clay knows him by reputation as a man who works miracles, and hopes one will be enough to save the poisoned Luffy.',
       },
       status: [
-        { episode: 438, value: 'imprisoned' },
+        // Chapter 540 shows him inside Impel Down, on its lowest level among
+        // the prisoners he frees; his story sits at 438/540.
+        { episode: 438, chapter: 540, value: 'imprisoned' },
         // Episode 451 adapts chapter 548: the escapees' ship gets through the
         // Gates of Justice and out of Impel Down.
         { episode: 451, chapter: 548, value: 'alive' },

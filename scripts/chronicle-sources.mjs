@@ -5683,7 +5683,7 @@ export const CHRONICLE_SOURCES = {
   'emporio-ivankov': {
     '438:540': {
       source: 'https://onepiece.fandom.com/wiki/Episode_438',
-      note: 'Chapters 537–540 and episodes 435–438: Bon Clay and the poisoned Luffy, the wolves’ attack (who downs the wolves is left out), Newkama Land (his imprisoned step is 438/541, so prison is not named). https://onepiece.fandom.com/wiki/Chapter_540',
+      note: 'Chapters 537–540 and episodes 435–438: Bon Clay and the poisoned Luffy, the wolves’ attack (who downs the wolves is left out), Newkama Land (his imprisoned step, pinned at 438/540: chapter 540 shows him inside Impel Down, on level 6 among the prisoners he frees). https://onepiece.fandom.com/wiki/Chapter_540',
     },
     '441:540': {
       source: 'https://onepiece.fandom.com/wiki/Episode_441',
