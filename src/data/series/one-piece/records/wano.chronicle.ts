@@ -4,15 +4,15 @@ import type { Dated, Story, Timeline } from '~/data/types'
 // title and body; a chronicle may not link its own owner, so the owners go
 // unlinked here.
 
-/** The six Tobiroppo reach the Fire Festival banquet: Ulti, Black Maria, Sasaki. */
+/** The six Tobiroppo reach the Fire Festival banquet: Ulti, Black Maria, Sasaki, Page One. */
 const TOBIROPPO_ARRIVE = {
   episode: 982,
   chapter: 980,
   value: {
     title: { it: 'Arrivano i sei', en: 'The six arrive' },
     body: {
-      it: 'A Onigashima il banchetto della Festa del Fuoco è in pieno svolgimento, e [[kaido|Kaido]] vuole sapere dove sia finito suo figlio. Al suo posto sono arrivati i Tobiroppo. [[queen|Queen]] chiama a gran voce uno dopo l’altro tutti i gradi della ciurma, ma quando tocca ai Tobiroppo nessuno risponde, e lui passa oltre. I sei guardano da un posto tutto loro: [[x-drake|X Drake]], Sasaki, [[page-one|Page One]], Ulti, [[whos-who|Who’s Who]] e Black Maria. Parlano del caratteraccio di Ulti, e si chiedono perché siano stati convocati tutti e sei.',
-      en: 'On Onigashima the Fire Festival banquet is in full swing, and [[kaido|Kaido]] wants to know where his son has got to. The Tobiroppo have arrived instead. [[queen|Queen]] gives a shout to every rank of the crew in turn, but when he calls on the Tobiroppo, none of them answers, and he moves on. The six watch from a place of their own: [[x-drake|X Drake]], Sasaki, [[page-one|Page One]], Ulti, [[whos-who|Who’s-Who]] and Black Maria. They talk about Ulti’s short temper, and wonder why all six of them have been summoned.',
+      it: 'A Onigashima il banchetto della Festa del Fuoco è in pieno svolgimento, e [[kaido|Kaido]] vuole sapere dove sia finito suo figlio. Al suo posto sono arrivati i Tobiroppo. [[queen|Queen]] chiama a gran voce uno dopo l’altro tutti i gradi della ciurma, ma quando tocca ai Tobiroppo nessuno risponde, e lui passa oltre. I sei guardano da un posto tutto loro: [[x-drake|X Drake]], Sasaki, Page One, Ulti, [[whos-who|Who’s Who]] e Black Maria. Parlano del caratteraccio di Ulti, e si chiedono perché siano stati convocati tutti e sei.',
+      en: 'On Onigashima the Fire Festival banquet is in full swing, and [[kaido|Kaido]] wants to know where his son has got to. The Tobiroppo have arrived instead. [[queen|Queen]] gives a shout to every rank of the crew in turn, but when he calls on the Tobiroppo, none of them answers, and he moves on. The six watch from a place of their own: [[x-drake|X Drake]], Sasaki, Page One, Ulti, [[whos-who|Who’s-Who]] and Black Maria. They talk about Ulti’s short temper, and wonder why all six of them have been summoned.',
     },
   },
 } satisfies Dated<Story>
@@ -24,21 +24,86 @@ const SIBLINGS_AND_LUFFY = {
   value: {
     title: { it: 'Fratello e sorella', en: 'Brother and sister' },
     body: {
-      it: 'Nella fortezza di [[kaido|Kaido]] Ulti usa il fratello Page One come slitta giù per le scale, finché [[monkey-d-luffy|Rufy]] non lo manda a terra. Lei se la prende con Rufy per averlo ferito, e quando lui dice che diventerà il Re dei Pirati gli tira una testata: l’unico Re dei Pirati sarà Kaido. Lo scontro delle loro teste scuote la sala, e i due fratelli si trasformano in dinosauri. Rufy afferra Ulti per le corna e la sbatte sul pavimento, poi abbatte Page One con un pugno gigante. Ulti assume la sua piena forma di bestia e prepara un’altra testata, ma [[yamato|Yamato]] la mette fuori combattimento con un colpo solo.',
-      en: 'In [[kaido|Kaido]]’s keep Ulti is riding her brother Page One down the stairs like a sled when [[monkey-d-luffy|Luffy]] knocks him over. She yells at Luffy for hurting him, and when he says he will be Pirate King, she headbutts him: the only Pirate King will be Kaido. Their clash of heads shakes the hall, and both siblings turn into dinosaurs. Luffy grabs Ulti by the horns and slams her into the floor, then knocks Page One down with a giant punch. Ulti takes her full beast form and gets ready for another headbutt, but [[yamato|Yamato]] knocks her out with a single blow.',
+      it: 'Nella fortezza di [[kaido|Kaido]] Ulti usa il fratello Page One come slitta giù per le scale, e i due ruzzolano fino in fondo davanti a [[monkey-d-luffy|Rufy]]. Lei se la prende con Rufy per aver ferito suo fratello, e quando lui dice che diventerà il Re dei Pirati gli tira una testata: l’unico Re dei Pirati sarà Kaido. Lo scontro delle loro teste scuote la sala, e i due fratelli si trasformano in dinosauri. Rufy afferra Ulti per le corna e la sbatte sul pavimento, poi mette fuori combattimento Page One con un pugno gigante. Ulti assume la sua piena forma di bestia e prepara un’altra testata, ma [[yamato|Yamato]] la mette fuori combattimento con un colpo solo.',
+      en: 'In [[kaido|Kaido]]’s keep Ulti rides her brother Page One down the stairs like a sled, and the two tumble to the bottom in front of [[monkey-d-luffy|Luffy]]. She yells at Luffy for hurting her brother, and when he says he will be Pirate King, she headbutts him: the only Pirate King will be Kaido. Their clash of heads shakes the hall, and both siblings turn into dinosaurs. Luffy grabs Ulti by the horns and slams her into the floor, then takes Page One out with a giant punch. Ulti takes her full beast form and gets ready for another headbutt, but [[yamato|Yamato]] knocks her out with a single blow.',
     },
   },
 } satisfies Dated<Story>
 
 /** Ryokugyu finds King and Queen in the old Udon prison mine. */
-const ROOTS_IN_UDON = {
+const UDON_VISIT = {
   episode: 1080,
   chapter: 1053,
   value: {
-    title: { it: 'Radici a Udon', en: 'Roots in Udon' },
+    title: { it: 'Una visita a Udon', en: 'A visitor in Udon' },
     body: {
-      it: 'Sconfitti nell’assalto, i Pirati delle Cento Bestie sono rinchiusi nella vecchia miniera-prigione di Udon, e tra loro ci sono King e Queen, intenti a fasciarsi le ferite. Va a trovarli l’ammiraglio [[ryokugyu|Ryokugyu]]. Dalle sue dita crescono radici che li trafiggono e li prosciugano, insieme a tutto quello che hanno intorno. Ora vuole la testa di [[monkey-d-luffy|Rufy]].',
-      en: 'Beaten in the raid, the Beasts Pirates are held in the old prison mine of Udon, King and Queen among them, binding up their wounds. Admiral [[ryokugyu|Ryokugyu]] pays them a visit. Roots grow from his fingers, pierce them and drain them dry, along with everything around them. Next he wants [[monkey-d-luffy|Luffy]]’s head.',
+      it: 'Sconfitti nell’assalto, i Pirati delle Cento Bestie sono rinchiusi nella vecchia miniera-prigione di Udon, e tra loro ci sono King e Queen, intenti a fasciarsi le ferite. Va a trovarli l’ammiraglio [[ryokugyu|Ryokugyu]], che li sopraffà entrambi, insieme a tutti i prigionieri che hanno intorno. Ora vuole la testa di [[monkey-d-luffy|Rufy]].',
+      en: 'Beaten in the raid, the Beasts Pirates are held in the old prison mine of Udon, King and Queen among them, binding up their wounds. Admiral [[ryokugyu|Ryokugyu]] pays them a visit and overpowers them both, along with every prisoner around them. Next he wants [[monkey-d-luffy|Luffy]]’s head.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Nami says it to Ulti’s face: Ulti, Tama. */
+const SAY_IT = {
+  episode: 1008,
+  chapter: 995,
+  value: {
+    title: { it: 'Dillo', en: 'Say it' },
+    body: {
+      it: 'Ulti e [[page-one|Page One]] inseguono [[nami|Nami]] e [[usopp|Usop]] per il castello. Le piante di Usop trattengono Ulti per un attimo, ma con l’aiuto del fratello lei mette Usop fuori combattimento. Poi solleva Nami: è ancora arrabbiata perché [[monkey-d-luffy|Rufy]] le ha detto che diventerà il Re dei Pirati, e vuole che Nami dica che non ci riuscirà mai. Nami la guarda e lo dice: Rufy diventerà il Re dei Pirati. Ulti sta per spaccarle la testa quando il grande cane Komachiyo le azzanna il capo, con O-Tama in groppa.',
+      en: 'Ulti and [[page-one|Page One]] chase [[nami|Nami]] and [[usopp|Usopp]] through the castle. Usopp’s plants hold Ulti for a moment, but with her brother’s help she takes Usopp out. Then she picks Nami up: she is still angry that [[monkey-d-luffy|Luffy]] told her he would be Pirate King, and she wants Nami to say he never will. Nami looks at her and says it: Luffy will be the Pirate King. Ulti is about to crack her skull when the great dog Komachiyo bites down on her head, with Tama riding on his back.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Ulti avenges Page One and Big Mom stops her: Ulti, Tama. */
+const FOR_HER_BROTHER = {
+  episode: 1033,
+  chapter: 1013,
+  value: {
+    title: { it: 'Per il fratello', en: 'For her brother' },
+    body: {
+      it: 'Quando [[charlotte-linlin|Big Mom]] mette al tappeto [[page-one|Page One]], Ulti giura di vendicarlo. Abbatte il grande cane che porta O-Tama, [[nami|Nami]] e [[usopp|Usop]], lo prende a calci, e quando la bambina la supplica di smettere la colpisce. Aver colpito una bambina mette contro di lei sia Nami sia Big Mom. Il fulmine di Nami la manda a terra; Ulti si rialza e afferra Nami, pronta a spaccarle il cranio. Allora Big Mom unisce [[prometheus|Prometheus]], [[napoleon|Napoleon]] ed Hera in un’unica arma e la trapassa con un raggio che la mette fuori combattimento.',
+      en: 'When [[charlotte-linlin|Big Mom]] knocks out [[page-one|Page One]], Ulti swears to avenge her brother. She brings down the great dog carrying Tama, [[nami|Nami]] and [[usopp|Usopp]], kicks it, and hits the girl when she begs her to stop. Hitting a child turns both Nami and Big Mom against her. Nami’s lightning knocks her down; Ulti gets up and seizes Nami, ready to crush her skull. Then Big Mom joins [[prometheus|Prometheus]], [[napoleon|Napoleon]] and Hera into a single weapon and fires a beam through Ulti that knocks her out.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Oden marches on Kaido after Hyogoro’s capture: Oden, Hyogoro. */
+const BATTLE_OF_UDON = {
+  episode: 972,
+  chapter: 970,
+  value: {
+    title: { it: 'La battaglia di Udon', en: 'The battle of Udon' },
+    body: {
+      it: 'Vent’anni fa, quando Hyogoro viene catturato e sua moglie uccisa, Oden decide che è ora di combattere. Marcia contro [[kaido|Kaido]] con i suoi nove vassalli. Kaido li aspetta, pronto: qualcuno li ha traditi, e lui ride del fatto che le promesse di [[kurozumi-orochi|Orochi]] erano tutte bugie. [[shinobu|Shinobu]] si unisce alla battaglia. Oden ferisce Kaido come nessuno ha mai fatto. Poi sente la voce di suo figlio e si volta: un pirata tiene un coltello puntato su [[momonosuke|Momonosuke]]. È un inganno, e Kaido lo abbatte. Oden e i suoi vassalli finiscono in prigione nella capitale, condannati a essere bolliti vivi.',
+      en: 'Twenty years ago, when Hyogoro is taken prisoner and his wife killed, Oden decides it is time to fight. He marches on [[kaido|Kaido]] with his nine retainers. Kaido is waiting for them, ready: someone has betrayed them, and he laughs that everything [[kurozumi-orochi|Orochi]] promised was a lie. [[shinobu|Shinobu]] joins the battle. Oden wounds Kaido as no one ever has. Then he hears his son’s voice and turns: a pirate is holding a knife to [[momonosuke|Momonosuke]]. It is a trick, and Kaido strikes him down. Oden and his retainers are thrown in prison in the capital, sentenced to be boiled alive.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Ulti falls and Tama turns the Gifters: Ulti, Tama. */
+const LIVE_FLOOR = {
+  episode: 1039,
+  chapter: 1017,
+  value: {
+    title: { it: 'Il Live Floor', en: 'The Live Floor' },
+    body: {
+      it: 'Ulti trova [[nami|Nami]], [[usopp|Usop]] e O-Tama al Live Floor. Butta a terra Usop e afferra O-Tama, accusandola dei Gifter passati dall’altra parte e della sconfitta di suo fratello. Nami non vuole rischiare un fulmine finché Ulti tiene la bambina, e Usop riesce a liberarla. Ulti schiva il colpo, e [[zeus|Zeus]], che ora vive nel Clima-Tact di Nami, cambia direzione in aria per colpirla lo stesso. [[bao-huang|Bao Huang]] annuncia a tutta l’isola che Ulti è stata sconfitta, e Usop la cattura: è la voce che parla a tutta Onigashima. Attraverso di lei O-Tama chiede a ogni Gifter che ha mangiato il suo dango di combattere per [[monkey-d-luffy|Rufy]] e [[momonosuke|Momonosuke]], e in tutta l’isola i Gifter si rivoltano contro la loro ciurma. [[queen|Queen]] cerca di colpirli, e [[sanji|Sanji]] lo prende a calci.',
+      en: 'Ulti finds [[nami|Nami]], [[usopp|Usopp]] and Tama on the Live Floor. She knocks Usopp down and snatches Tama, blaming the girl for the Gifters who changed sides and for her brother’s defeat. Nami will not risk her lightning while Ulti holds the girl, and Usopp pulls her free. Ulti dodges the bolt, and [[zeus|Zeus]], now living in Nami’s Clima-Tact, turns in mid-air to strike her anyway. [[bao-huang|Bao Huang]] tells the whole island that Ulti has lost, and Usopp traps her: she is the voice that speaks to all of Onigashima. Through her, Tama tells every Gifter who has eaten her dango to fight for [[monkey-d-luffy|Luffy]] and [[momonosuke|Momonosuke]], and across the island the Gifters turn on their own crew. [[queen|Queen]] tries to blast them, and [[sanji|Sanji]] kicks him.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Big Mom unchained on Onigashima: King, Queen. */
+const TWO_EMPERORS = {
+  episode: 952,
+  chapter: 951,
+  value: {
+    title: { it: 'Due Imperatori', en: 'Two Emperors' },
+    body: {
+      it: 'Queen ha portato [[charlotte-linlin|Big Mom]] in catene a Onigashima. Lei fa una proposta a King: gli perdonerà di aver attaccato la sua nave se entrerà nella sua ciurma. King rifiuta. Poi arriva [[kaido|Kaido]] e ordina di toglierle le catene. Appena è libera, i due Imperatori si scontrano.',
+      en: 'Queen has brought [[charlotte-linlin|Big Mom]] to Onigashima in chains. She makes King an offer: she will forgive him for attacking her ship if he joins her crew. King refuses. Then [[kaido|Kaido]] arrives and orders her chains removed. The moment she is free, the two Emperors clash.',
     },
   },
 } satisfies Dated<Story>
@@ -759,8 +824,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Una bambina in un sacco', en: 'A girl in a sack' },
         body: {
-          it: 'Uomini dei Pirati delle Cento Bestie attraversano il bosco di Kuri con una bambina legata in un sacco: ha parlato della vendetta dei Kozuki, e a Wano è un reato. Sulla spiaggia trovano [[monkey-d-luffy|Rufy]], che abbatte chi gli punta contro il fucile. La bambina esce dal sacco e colpisce in testa il suo rapitore, poi si arrende subito a Rufy. Lui le dice che non le farà del male. Lei si stacca un pezzo di guancia, che diventa un dango, e il babbuino gigante che combatteva per i pirati lo mangia e diventa docile. Rufy le chiede dove si trova. Nel Paese di Wano, risponde O-Tama: questa è Kuri.',
-          en: 'Men of the Beasts Pirates ride through the forest of Kuri with a girl tied up in a sack: she spoke of the Kozuki family taking revenge, and in Wano that is a crime. On the beach they find [[monkey-d-luffy|Luffy]], who brings down the one aiming a gun at him. The girl gets out of the sack and hits her captor over the head, then surrenders to Luffy on the spot. He tells her he will not hurt her. She pulls a piece off her cheek, it turns into a dango, and the giant baboon that was fighting for the pirates eats it and turns docile. Luffy asks where he is. Wano Country, Tama tells him: this is Kuri.',
+          it: 'Uomini dei Pirati delle Cento Bestie attraversano il bosco di Kuri con una bambina legata in un sacco: li ha minacciati con il nome dei Kozuki. Sulla spiaggia trovano [[monkey-d-luffy|Rufy]], che abbatte chi gli punta contro il fucile. La bambina esce dal sacco e colpisce in testa il suo rapitore, poi si arrende subito a Rufy. Lui le dice che non le farà del male. Lei si stacca un pezzo di guancia, che diventa un dango, e il babbuino gigante che combatteva per i pirati lo mangia e diventa docile. Rufy le chiede dove si trova. Nel Paese di Wano, risponde O-Tama: questa è Kuri.',
+          en: 'Men of the Beasts Pirates ride through the forest of Kuri with a girl tied up in a sack: she threatened them with the name of the Kozuki family. On the beach they find [[monkey-d-luffy|Luffy]], who brings down the one aiming a gun at him. The girl gets out of the sack and hits her captor over the head, then surrenders to Luffy on the spot. He tells her he will not hurt her. She pulls a piece off her cheek, it turns into a dango, and the giant baboon that was fighting for the pirates eats it and turns docile. Luffy asks where he is. Wano Country, Tama tells him: this is Kuri.',
         },
       },
     },
@@ -770,8 +835,19 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il riso del compleanno', en: 'Birthday rice' },
         body: {
-          it: 'O-Tama nasconde la Sunny, porta [[monkey-d-luffy|Rufy]] alla sua capanna sulla montagna e gli dà tutto il suo riso: si allena per diventare una kunoichi, dice, e deve restare leggera. Lui lo mangia tutto. Poi entra il suo maestro, mascherato e furioso: possono permettersi il riso due volte l’anno, e quello era per il suo compleanno. O-Tama ha bevuto l’acqua del fiume per riempirsi lo stomaco, e crolla. I fiumi di Kuri sono avvelenati dagli scarichi delle fabbriche di [[kaido|Kaido]]. Lei aspetta qui un pirata che ha promesso di tornare: [[portgas-d-ace|Ace]]. Rufy le dice che Ace è morto.',
-          en: 'Tama hides the Sunny, takes [[monkey-d-luffy|Luffy]] to her hut on the mountain and gives him all her rice: she is training to be a kunoichi, she says, and has to stay light. He eats the lot. Then her master comes in, masked and furious: they can afford rice twice a year, and that was for her birthday. Tama has been drinking river water to fill her stomach, and she collapses. The rivers of Kuri are poisoned by the waste from [[kaido|Kaido]]’s factories. She has been waiting here for a pirate who promised to come back: [[portgas-d-ace|Ace]]. Luffy tells her Ace is dead.',
+          it: 'O-Tama aiuta [[monkey-d-luffy|Rufy]] a nascondere la Sunny, lo porta alla sua capanna sulla montagna e gli dà tutto il suo riso: si allena per diventare una kunoichi, dice. Lui lo mangia tutto. Poi entra il suo maestro, mascherato e furioso: quel riso era per il compleanno di O-Tama. Lei ha bevuto l’acqua del fiume per riempirsi lo stomaco, e crolla. I fiumi di Kuri sono avvelenati dagli scarichi delle fabbriche di [[kaido|Kaido]]. O-Tama aspetta qui un pirata che ha promesso di tornare: [[portgas-d-ace|Ace]]. Rufy le dice che Ace è morto.',
+          en: 'Tama helps [[monkey-d-luffy|Luffy]] hide the Sunny, takes him to her hut on the mountain and gives him all her rice: she is training to be a kunoichi, she says. He eats the lot. Then her master comes in, masked and furious: that rice was for her birthday. Tama has been drinking river water to fill her stomach, and she collapses. The rivers of Kuri are poisoned by the waste from [[kaido|Kaido]]’s factories. She has been waiting here for a pirate who promised to come back: [[portgas-d-ace|Ace]]. Luffy tells her Ace is dead.',
+        },
+      },
+    },
+    {
+      episode: 900,
+      chapter: 914,
+      value: {
+        title: { it: 'Rapita', en: 'Snatched' },
+        body: {
+          it: 'Alla casa da tè di [[tsurujo|O-Tsuru]] O-Tama non vuole toccare la ciotola di zuppa di fagioli rossi che O-Tsuru le porta: non può pagarla, e nemmeno le cure. Quando finalmente mangia, dice che è il giorno più bello della sua vita, e si addormenta. Mentre [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] affrontano un Gifter, un secondo Gifter, velocissimo sulle sue zampe di gazzella, afferra la bambina addormentata e scappa via con lei.',
+          en: 'At [[tsurujo|Tsuru]]’s tea house Tama will not touch the bowl of red bean soup Tsuru brings her: she cannot pay for it, nor for her treatment. When at last she eats, she says it is the best day of her life, and falls asleep. While [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] take on a Gifter, a second Gifter, quick on gazelle legs, snatches the sleeping girl and runs off with her.',
         },
       },
     },
@@ -801,19 +877,19 @@ export const wanoChronicles = {
       },
     },
     {
-      episode: 1039,
-      chapter: 1017,
+      episode: 914,
+      chapter: 923,
       value: {
-        title: {
-          it: 'I Gifter cambiano bandiera',
-          en: 'The Gifters change sides',
-        },
+        title: { it: 'Il colpo di Kaido', en: 'Kaido’s blow' },
         body: {
-          it: 'O-Tama arriva al Live Floor di Onigashima con [[nami|Nami]] e [[usopp|Usop]], e [[ulti|Ulti]] la afferra e comincia a strangolarla. Usop la libera, e il fulmine di Nami, guidato da [[zeus|Zeus]], abbatte Ulti. Usop cattura [[bao-huang|Bao Huang]], la voce che annuncia ogni cosa all’isola, e attraverso di lei O-Tama chiama tutti i Gifter che hanno mangiato il suo dango: combattete per [[monkey-d-luffy|Rufy]] e [[momonosuke|Momonosuke]]. In tutta l’isola i Gifter si rivoltano contro la loro stessa ciurma. [[queen|Queen]] cerca di colpire O-Tama e i suoi amici, e [[sanji|Sanji]] lo prende a calci.',
-          en: 'Tama reaches the Live Floor on Onigashima with [[nami|Nami]] and [[usopp|Usopp]], and [[ulti|Ulti]] snatches her and starts to choke her. Usopp pulls her free, and Nami’s lightning, steered by [[zeus|Zeus]], brings Ulti down. Usopp traps [[bao-huang|Bao Huang]], the voice that announces everything to the island, and through her Tama calls on every Gifter who has eaten her dango: fight for [[monkey-d-luffy|Luffy]] and [[momonosuke|Momonosuke]]. All across the island, the Gifters turn on their own crew. [[queen|Queen]] tries to blast Tama and her friends, and [[sanji|Sanji]] kicks him.',
+          it: '[[speed|Speed]] stava riportando O-Tama a casa quando [[kaido|Kaido]] le ha viste. Ha fatto di tutto per proteggere la bambina, ma Kaido le ha colpite entrambe. [[monkey-d-luffy|Rufy]] trova Speed gravemente ferita, sente che cosa è successo e teme per la vita di O-Tama. Allora si scaglia contro Kaido e lo tempesta di pugni giganti.',
+          en: '[[speed|Speed]] was taking Tama home when [[kaido|Kaido]] spotted them. She did her best to protect the girl, but Kaido struck them both down. [[monkey-d-luffy|Luffy]] finds Speed badly wounded, hears what happened and fears for Tama’s life. Then he goes after Kaido and pounds him with a storm of giant fists.',
         },
       },
     },
+    SAY_IT,
+    FOR_HER_BROTHER,
+    LIVE_FLOOR,
     {
       episode: 1078,
       chapter: 1051,
@@ -825,6 +901,20 @@ export const wanoChronicles = {
         },
       },
     },
+    {
+      episode: 1083,
+      chapter: 1056,
+      value: {
+        title: {
+          it: 'L’allieva della kunoichi',
+          en: 'The kunoichi’s apprentice',
+        },
+        body: {
+          it: 'Nel castello della Capitale fiorita [[shinobu|Shinobu]], di nuovo giovane, si presenta con O-Tama al suo fianco: la bambina è diventata la sua allieva kunoichi. O-Tama chiede a [[monkey-d-luffy|Rufy]] se può entrare nella sua ciurma, e lui le risponde di sì, quando avrà imparato il ninjutsu.',
+          en: 'In the castle of the Flower Capital, [[shinobu|Shinobu]], young again, steps in with Tama at her side: the girl has become her kunoichi apprentice. Tama asks [[monkey-d-luffy|Luffy]] if she can join his crew, and he says yes, once she has mastered ninjutsu.',
+        },
+      },
+    },
   ],
   'kiku': [
     {
@@ -833,8 +923,19 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Alla casa da tè', en: 'At the tea house' },
         body: {
-          it: 'Kiku serve alla casa da tè di [[tsurujo|O-Tsuru]] a Okobore, e un lottatore di sumo è venuto a importunarla. La faccenda finisce quando O-Tsuru torna con dei nuovi compagni: [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[tama|O-Tama]], che sta male per il veleno del fiume, portati da un grande cane. O-Tsuru li ha condotti fin qui per l’erba che cura quel veleno.',
-          en: 'Kiku serves at [[tsurujo|Tsuru]]’s tea house in Okobore, and a sumo wrestler has come to pester her. It ends when Tsuru comes back with new companions: [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[tama|Tama]], sick from the river’s poison, carried by a great dog. Tsuru has brought them here for the herb that cures that poison.',
+          it: 'Kiku serve alla casa da tè di [[tsurujo|O-Tsuru]] a Okobore, e un lottatore di sumo è venuto a importunarla. La faccenda finisce quando O-Tsuru torna con dei nuovi compagni: [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[tama|O-Tama]], che sta male per il veleno del fiume, portati da un grande cane. O-Tsuru li ha condotti fin qui per un’erba con cui curarla.',
+          en: 'Kiku serves at [[tsurujo|Tsuru]]’s tea house in Okobore, and a sumo wrestler has come to pester her. It ends when Tsuru comes back with new companions: [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[tama|Tama]], sick from the river’s poison, carried by a great dog. Tsuru has brought them here for a herb to treat her.',
+        },
+      },
+    },
+    {
+      episode: 904,
+      chapter: 916,
+      value: {
+        title: { it: 'A Bakura', en: 'In Bakura' },
+        body: {
+          it: 'A Bakura [[urashima|Urashima]] fa portare Kiku sul ring di sumo per farne sua moglie, e lei gli taglia la crocchia con un colpo solo. Furioso, lui le si scaglia contro per farla a pezzi, ma [[monkey-d-luffy|Rufy]] gli si para davanti e lo sbatte fuori dal ring. Allora tutta la folla si rivolta contro di loro, e Kiku combatte al fianco di Rufy e [[roronoa-zoro|Zoro]].',
+          en: 'In Bakura Town [[urashima|Urashima]] has Kiku carried into the sumo ring to make her his wife, and she cuts off his topknot with one stroke. Enraged, he comes at her to tear her apart, but [[monkey-d-luffy|Luffy]] stands in his way and knocks him out of the ring. Then the whole crowd turns on them, and Kiku fights at the side of Luffy and [[roronoa-zoro|Zoro]].',
         },
       },
     },
@@ -844,8 +945,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Una samurai', en: 'A samurai' },
         body: {
-          it: 'Quando un Gifter rapisce [[tama|O-Tama]] dalla casa da tè, Kiku afferra una spada e lo insegue in groppa al grande cane della bambina. Tira fuori un taccuino e spiega a [[monkey-d-luffy|Rufy]] e a [[roronoa-zoro|Zoro]] che cosa li aspetta a Bakura, la città vicina dove comandano i Pirati delle Cento Bestie. Chi è lei? Una samurai, risponde. Salvata O-Tama, segue i due su una montagna di Kuri, fino alle rovine di un castello bruciato. Lì corre tra le braccia di [[kinemon|Kin’emon]]. È una dei suoi compagni di vent’anni fa.',
-          en: 'When a Gifter snatches [[tama|Tama]] from the tea house, Kiku grabs a sword and rides after him on the girl’s great dog. She takes out a notebook and tells [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] what waits for them in Bakura, the town next door that the Beasts Pirates hold. Who is she? A samurai, she says. Once Tama is safe, she follows the two up a mountain in Kuri, to the ruins of a burnt castle. There she runs into the arms of [[kinemon|Kin’emon]]. She is one of his companions from twenty years ago.',
+          it: 'Quando un Gifter rapisce [[tama|O-Tama]] dalla casa da tè, Kiku afferra una spada e lo insegue in groppa al grande cane della bambina. Tira fuori un taccuino e spiega a [[monkey-d-luffy|Rufy]] e a [[roronoa-zoro|Zoro]] che cosa li aspetta a Bakura, la città vicina dove comandano i Pirati delle Cento Bestie. Chi è lei? Una samurai, risponde. Salvata O-Tama, segue i due su una montagna di Kuri, fino alle rovine di un castello. Lì corre tra le braccia di [[kinemon|Kin’emon]]. È una dei suoi compagni di vent’anni fa.',
+          en: 'When a Gifter snatches [[tama|Tama]] from the tea house, Kiku grabs a sword and rides after him on the girl’s great dog. She takes out a notebook and tells [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] what waits for them in Bakura, the town next door that the Beasts Pirates hold. Who is she? A samurai, she says. Once Tama is safe, she follows the two up a mountain in Kuri, to the ruins of a castle. There she runs into the arms of [[kinemon|Kin’emon]]. She is one of his companions from twenty years ago.',
         },
       },
     },
@@ -855,7 +956,7 @@ export const wanoChronicles = {
       value: {
         title: { it: 'La maschera', en: 'The mask' },
         body: {
-          it: 'Nella miniera-prigione di Udon [[raizo|Raizo]] libera [[kawamatsu|Kawamatsu]], e [[hyogoro|Hyogoro]] dice a Kiku e a Raizo di mostrare ai prigionieri chi sono davvero: solo così li conquisteranno. Kiku indossa la sua maschera. I prigionieri la riconoscono subito: è Kikunojo, uno dei Nove Foderi Rossi di vent’anni fa. [[tony-tony-chopper|Chopper]] resta sbalordito nello scoprire che è un uomo. Kiku risponde che nel cuore è una donna.',
+          it: 'Nella miniera-prigione di Udon [[raizo|Raizo]] libera [[kawamatsu|Kawamatsu]], e [[hyogoro|Hyogoro]] dice a Kiku e a Raizo di mostrare ai prigionieri chi sono davvero: solo così li conquisteranno. Kiku indossa la sua maschera. I prigionieri la riconoscono subito: è Kikunojo, una dei Nove Foderi Rossi di vent’anni fa. [[tony-tony-chopper|Chopper]] resta sbalordito nello scoprire che è un uomo. Kiku risponde che nel cuore è una donna.',
           en: 'In the prison mine of Udon [[raizo|Raizo]] frees [[kawamatsu|Kawamatsu]], and [[hyogoro|Hyogoro]] tells Kiku and Raizo to show the prisoners who they really are: nothing else will win them over. Kiku puts on her mask. The prisoners know her at once: Kikunojo, one of the Nine Red Scabbards of twenty years ago. [[tony-tony-chopper|Chopper]] is stunned to learn that she is a man. Kiku answers that at heart she is a woman.',
         },
       },
@@ -888,8 +989,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il volto di Oden', en: 'Oden’s face' },
         body: {
-          it: '[[kanjuro|Kanjuro]] non è morto. Torna con il volto e la voce di [[kozuki-oden|Oden]], e i samurai feriti restano impietriti. Kiku lo chiama impostore e si lancia contro di lui, maledicendolo per quello che ha fatto ad [[ashura-doji|Ashura Doji]]. All’ultimo istante, però, il ricordo di Oden le ferma la lama, e Kanjuro la trafigge. Kiku cade, e [[kinemon|Kin’emon]] abbatte Kanjuro.',
-          en: '[[kanjuro|Kanjuro]] is not dead. He comes back with [[kozuki-oden|Oden]]’s face and voice, and the wounded samurai freeze. Kiku calls him an impostor and charges, cursing him for what he did to [[ashura-doji|Ashura Doji]]. At the last moment, though, the memory of Oden stops her blade, and Kanjuro runs her through. Kiku falls, and [[kinemon|Kin’emon]] cuts Kanjuro down.',
+          it: '[[kanjuro|Kanjuro]] non è morto. Torna con il volto e la voce di [[kozuki-oden|Oden]], e [[momonosuke|Momonosuke]] e [[shinobu|Shinobu]] ci cascano. Kiku e [[kinemon|Kin’emon]] no: Kiku lo chiama impostore e si lancia contro di lui, maledicendolo per quello che ha fatto ad [[ashura-doji|Ashura Doji]]. All’ultimo istante, però, il ricordo di Oden le ferma la lama, e Kanjuro la trafigge. Kiku cade, e Kin’emon abbatte Kanjuro.',
+          en: '[[kanjuro|Kanjuro]] is not dead. He comes back with [[kozuki-oden|Oden]]’s face and voice, and [[momonosuke|Momonosuke]] and [[shinobu|Shinobu]] are taken in. Kiku and [[kinemon|Kin’emon]] are not: Kiku calls him an impostor and charges, cursing him for what he did to [[ashura-doji|Ashura Doji]]. At the last moment, though, the memory of Oden stops her blade, and Kanjuro runs her through. Kiku falls, and Kin’emon cuts Kanjuro down.',
         },
       },
     },
@@ -928,14 +1029,15 @@ export const wanoChronicles = {
         },
       },
     },
+    BATTLE_OF_UDON,
     {
       episode: 1023,
       chapter: 1007,
       value: {
         title: { it: 'Con le ultime forze', en: 'With his last strength' },
         body: {
-          it: 'Su Onigashima il virus Ice Oni di [[queen|Queen]] colpisce anche Hyogoro. Con le ultime forze che gli restano respinge i ninja di [[kurozumi-orochi|Orochi]] e le sue guardie, poi ordina a uno dei suoi uomini di ucciderlo, prima che il virus lo trasformi e lo metta contro gli amici. [[tony-tony-chopper|Chopper]] fa volare via la spada con un calcio: ha preparato la cura, e Hyogoro è salvo.',
-          en: 'On Onigashima [[queen|Queen]]’s Ice Oni virus strikes Hyogoro too. With the last of his strength he beats back [[kurozumi-orochi|Orochi]]’s ninja and his guards, then orders one of his men to kill him before the virus can turn him against his friends. [[tony-tony-chopper|Chopper]] kicks the sword away: he has made the cure, and Hyogoro is saved.',
+          it: 'Su Onigashima il virus Ice Oni di [[queen|Queen]] colpisce anche Hyogoro. Con le ultime forze che gli restano respinge i ninja di [[kurozumi-orochi|Orochi]] e le sue guardie, poi ordina a uno dei suoi uomini di ucciderlo, prima che il virus lo trasformi e lo metta contro gli amici. [[tony-tony-chopper|Chopper]] ferma la lama: ha preparato la cura, e Hyogoro è salvo.',
+          en: 'On Onigashima [[queen|Queen]]’s Ice Oni virus strikes Hyogoro too. With the last of his strength he beats back [[kurozumi-orochi|Orochi]]’s ninja and his guards, then orders one of his men to kill him before the virus can turn him against his friends. [[tony-tony-chopper|Chopper]] stops the blade: he has made the cure, and Hyogoro is saved.',
         },
       },
     },
@@ -950,8 +1052,8 @@ export const wanoChronicles = {
           en: 'The terror of the capital',
         },
         body: {
-          it: 'Decenni fa Oden, il diciottenne erede dello shogun, è il terrore della Capitale fiorita. Combina guai fin da bambino, e di recente si è portato via le donne della città, tanto che i samurai che le amavano gli hanno fatto guerra. Intanto [[kinemon|Kin’emon]] ha rubato un cucciolo di cinghiale bianco, e [[denjiro|Denjiro]] ha imbrogliato un mercante per avere una pentola più grande. Il genitore del cucciolo, un cinghiale grande come una montagna, sta devastando la capitale per ritrovarlo. Oden sente i due ragazzi parlarne e chiede loro di dargli il cucciolo.',
-          en: 'Decades ago Oden, the shogun’s eighteen-year-old heir, is the terror of the Flower Capital. He has caused trouble since he was a child, and lately he has been carrying off the city’s women, so that the samurai who loved them have gone to war against him. Meanwhile [[kinemon|Kin’emon]] has stolen a white boar cub, and [[denjiro|Denjiro]] has swindled a merchant out of a bigger pot. The cub’s parent, a boar the size of a mountain, is tearing the capital apart looking for it. Oden overhears the two young men and asks them to give him the cub.',
+          it: 'Decenni fa Oden, il diciottenne erede dello shogun, è il terrore della Capitale fiorita. Combina guai fin da bambino, e una volta si è portato via così tante donne della città che i samurai che le amavano gli hanno fatto guerra. Intanto [[kinemon|Kin’emon]] ha rubato un cucciolo di cinghiale bianco, e [[denjiro|Denjiro]] ha imbrogliato un mercante per avere una pentola più grande. Il genitore del cucciolo, un cinghiale grande come una montagna, sta devastando la capitale per ritrovarlo. Oden sente i due ragazzi parlarne e chiede loro di dargli il cucciolo.',
+          en: 'Decades ago Oden, the shogun’s eighteen-year-old heir, is the terror of the Flower Capital. He has caused trouble since he was a child, and once he carried off so many of the city’s women that the samurai who loved them have gone to war against him. Meanwhile [[kinemon|Kin’emon]] has stolen a white boar cub, and [[denjiro|Denjiro]] has swindled a merchant out of a bigger pot. The cub’s parent, a boar the size of a mountain, is tearing the capital apart looking for it. Oden overhears the two young men and asks them to give him the cub.',
         },
       },
     },
@@ -1013,25 +1115,15 @@ export const wanoChronicles = {
         },
       },
     },
-    {
-      episode: 972,
-      chapter: 970,
-      value: {
-        title: { it: 'La battaglia di Udon', en: 'The battle of Udon' },
-        body: {
-          it: 'Vent’anni fa, quando [[hyogoro|Hyogoro]] viene catturato e sua moglie uccisa, Oden decide che è ora di combattere. Marcia contro [[kaido|Kaido]] con i suoi nove vassalli. Kaido li aspetta, pronto: qualcuno li ha traditi, e lui ride del fatto che le promesse di [[kurozumi-orochi|Orochi]] erano tutte bugie. [[shinobu|Shinobu]] si unisce alla battaglia. Oden ferisce Kaido come nessuno ha mai fatto. Poi sente la voce di suo figlio e si volta: un pirata tiene un coltello puntato su [[momonosuke|Momonosuke]]. È un inganno, e Kaido lo abbatte. Oden e i suoi vassalli finiscono in prigione nella capitale, condannati a essere bolliti vivi.',
-          en: 'Twenty years ago, when [[hyogoro|Hyogoro]] is taken prisoner and his wife killed, Oden decides it is time to fight. He marches on [[kaido|Kaido]] with his nine retainers. Kaido is waiting for them, ready: someone has betrayed them, and he laughs that everything [[kurozumi-orochi|Orochi]] promised was a lie. [[shinobu|Shinobu]] joins the battle. Oden wounds Kaido as no one ever has. Then he hears his son’s voice and turns: a pirate is holding a knife to [[momonosuke|Momonosuke]]. It is a trick, and Kaido strikes him down. Oden and his retainers are thrown in prison in the capital, sentenced to be boiled alive.',
-        },
-      },
-    },
+    BATTLE_OF_UDON,
     {
       episode: 974,
       chapter: 972,
       value: {
         title: { it: 'Un’ora', en: 'One hour' },
         body: {
-          it: 'Il giorno dell’esecuzione Oden propone una scommessa a [[kaido|Kaido]]: chi resiste un’ora nel pentolone bollente sarà libero. Kaido accetta. Oden entra nell’olio bollente e tiene i suoi nove vassalli sopra di sé su un’asse. La folla deride lo sciocco, finché [[shinobu|Shinobu]] non racconta la verità: [[kurozumi-orochi|Orochi]] rapiva la loro gente, e per ogni danza nuda di Oden cento persone venivano risparmiate, con la promessa che Orochi e Kaido avrebbero lasciato Wano entro cinque anni. Ora la folla lo incita. Oden resiste l’ora intera, e Orochi chiama comunque il plotone d’esecuzione. Oden lancia lontano i suoi vassalli e chiede loro di aprire le frontiere di Wano. Poi Kaido gli spara.',
-          en: 'On the day of the execution Oden offers [[kaido|Kaido]] a wager: whoever lasts an hour in the boiling pot goes free. Kaido accepts. Oden steps into the boiling oil and holds his nine retainers above it on a plank. The crowd jeers at the fool, until [[shinobu|Shinobu]] tells them the truth: [[kurozumi-orochi|Orochi]] was kidnapping their people, and for each naked dance a hundred of them were spared, on the promise that Orochi and Kaido would leave Wano within five years. Now the crowd cheers him on. Oden lasts the full hour, and Orochi calls the firing squad anyway. Oden throws his retainers clear and asks them to open Wano’s borders. Then Kaido shoots him.',
+          it: 'Il giorno dell’esecuzione Oden propone una scommessa a [[kaido|Kaido]]: chi resiste un’ora nel pentolone bollente sarà libero. Kaido accetta. Oden entra nell’olio bollente e tiene i suoi nove vassalli sopra di sé su un’asse. La folla deride lo sciocco, finché [[shinobu|Shinobu]] non racconta la verità: [[kurozumi-orochi|Orochi]] rapiva la loro gente, e per ogni danza nuda di Oden cento persone venivano risparmiate, con la promessa che Orochi e Kaido avrebbero lasciato Wano entro cinque anni. Ora la folla lo incita. Oden resiste l’ora intera, e Orochi chiama comunque il plotone d’esecuzione. Oden chiede ai suoi vassalli di aprire le frontiere di Wano, poi li lancia lontano. Poi Kaido gli spara.',
+          en: 'On the day of the execution Oden offers [[kaido|Kaido]] a wager: whoever lasts an hour in the boiling pot goes free. Kaido accepts. Oden steps into the boiling oil and holds his nine retainers above it on a plank. The crowd jeers at the fool, until [[shinobu|Shinobu]] tells them the truth: [[kurozumi-orochi|Orochi]] was kidnapping their people, and for each naked dance a hundred of them were spared, on the promise that Orochi and Kaido would leave Wano within five years. Now the crowd cheers him on. Oden lasts the full hour, and Orochi calls the firing squad anyway. Oden asks his retainers to open Wano’s borders, then throws them clear. Then Kaido shoots him.',
         },
       },
     },
@@ -1057,8 +1149,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Lo schiaffo', en: 'The slap' },
         body: {
-          it: 'Al banchetto Orochi avverte i suoi ospiti: siamo al ventesimo anno, e i Nove Foderi Rossi torneranno come fantasmi. Gli ospiti trattengono le risate, ma [[toko|O-Toko]] ride forte. Orochi si avventa su di lei, e la sua favorita, [[komurasaki|Komurasaki]], gli dà uno schiaffo: è figlia di un samurai e non si inchinerà. Lui si trasforma in un serpente a otto teste e semina il panico nella sala, stringendola tra le fauci finché le macerie di un soffitto non gliela strappano via. Prima che Orochi possa finirla, [[kyoshiro|Kyoshiro]] la colpisce con la spada. Quando Orochi insegue O-Toko, [[nami|Nami]] gli scaglia contro [[zeus|Zeus]], e il fulmine fa tremare il castello.',
-          en: 'At the banquet Orochi warns his guests: this is the twentieth year, and the Nine Red Scabbards will come back as ghosts. The guests hold back their laughter, but [[toko|Toko]] laughs out loud. Orochi goes for her, and his favourite, [[komurasaki|Komurasaki]], slaps him: she is a samurai’s daughter and will not bow. He turns into an eight-headed serpent and rampages through the hall, crushing her in his jaws until falling rubble knocks her loose. Before Orochi can finish her, [[kyoshiro|Kyoshiro]] cuts her down. When Orochi goes after Toko, [[nami|Nami]] sends [[zeus|Zeus]] at him, and the lightning shakes the castle.',
+          it: 'Al banchetto Orochi avverte i suoi ospiti: siamo al ventesimo anno, e i Nove Foderi Rossi torneranno. Gli ospiti trattengono le risate, ma [[toko|O-Toko]] ride forte. Orochi si avventa su di lei, e la sua favorita, [[komurasaki|Komurasaki]], gli dà uno schiaffo: è figlia di un samurai e non si inchinerà. Lui si trasforma in un serpente a otto teste e semina il panico nella sala, stringendola tra le fauci finché le macerie di un soffitto non gliela strappano via. Prima che Orochi possa finirla, [[kyoshiro|Kyoshiro]] la colpisce con la spada. Quando Orochi insegue O-Toko, [[nami|Nami]] gli scaglia contro [[zeus|Zeus]], e il fulmine fa tremare il castello.',
+          en: 'At the banquet Orochi warns his guests: this is the twentieth year, and the Nine Red Scabbards will come back. The guests hold back their laughter, but [[toko|Toko]] laughs out loud. Orochi goes for her, and his favourite, [[komurasaki|Komurasaki]], slaps him: she is a samurai’s daughter and will not bow. He turns into an eight-headed serpent and rampages through the hall, crushing her in his jaws until falling rubble knocks her loose. Before Orochi can finish her, [[kyoshiro|Kyoshiro]] cuts her down. When Orochi goes after Toko, [[nami|Nami]] sends [[zeus|Zeus]] at him, and the lightning shakes the castle.',
         },
       },
     },
@@ -1068,8 +1160,19 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Le risate di Ebisu', en: 'Laughter in Ebisu' },
         body: {
-          it: '[[shimotsuki-yasuie|Yasuie]], un tempo daimyo di Hakumai, è legato a una croce nella capitale. Ha giurato che il messaggio dei Kozuki era solo un suo scherzo, e che la gente con la luna crescente sulla caviglia non ha niente a che fare con i ribelli. Orochi arriva a vederlo morire, e Yasuie viene fucilato. A Ebisu la gente ride alla notizia: Orochi ha dato loro dei frutti Smile difettosi, che li hanno lasciati senza altro modo di esprimere il dolore. Poi [[toko|O-Toko]], la figlia di Yasuie, corre verso il padre, e Orochi punta il fucile contro di lei: la incolpa della morte di [[komurasaki|Komurasaki]].',
-          en: '[[shimotsuki-yasuie|Yasuie]], once daimyo of Hakumai, hangs on a cross in the capital. He has sworn that the Kozuki message was nothing but his own prank, and that the people with crescent moons on their ankles have nothing to do with rebels. Orochi arrives to watch him die, and Yasuie is shot. In Ebisu Town people laugh at the news: Orochi gave them defective SMILE fruits that left them no other way to show grief. Then [[toko|Toko]], Yasuie’s daughter, runs to her father, and Orochi aims his rifle at her: he blames her for [[komurasaki|Komurasaki]]’s death.',
+          it: '[[shimotsuki-yasuie|Yasuie]], un tempo daimyo di Hakumai, è legato a una croce nella capitale. Ha giurato che il messaggio dei Kozuki era solo un suo scherzo, e che la gente con la luna crescente sulla caviglia non ha niente a che fare con i ribelli. Orochi arriva a vederlo morire, e Yasuie viene fucilato. Tra la folla, la gente di Ebisu ride mentre muore: Orochi le ha dato dei frutti Smile difettosi, che l’hanno lasciata senza altro modo di esprimere il dolore. Poi [[toko|O-Toko]], la figlia di Yasuie, corre verso il padre, e Orochi punta il fucile contro di lei: la incolpa della morte di [[komurasaki|Komurasaki]].',
+          en: '[[shimotsuki-yasuie|Yasuie]], once daimyo of Hakumai, hangs on a cross in the capital. He has sworn that the Kozuki message was nothing but his own prank, and that the people with crescent moons on their ankles have nothing to do with rebels. Orochi arrives to watch him die, and Yasuie is shot. In the crowd, the people of Ebisu Town laugh as he dies: Orochi gave them defective SMILE fruits that left them no other way to show grief. Then [[toko|Toko]], Yasuie’s daughter, runs to her father, and Orochi aims his rifle at her: he blames her for [[komurasaki|Komurasaki]]’s death.',
+        },
+      },
+    },
+    {
+      episode: 960,
+      chapter: 959,
+      value: {
+        title: { it: 'I ponti', en: 'The bridges' },
+        body: {
+          it: 'Orochi parte per la Festa del Fuoco a Onigashima, ma prima si assicura che gli alleati dei Kozuki non raggiungano mai il loro punto d’incontro, il porto di Tokage. Per suo ordine i Pirati delle Cento Bestie bombardano la Thousand Sunny nel suo nascondiglio, e i ponti che portano al porto vengono distrutti.',
+          en: 'Orochi sets off for the Fire Festival on Onigashima, but first he makes sure the Kozuki allies never reach their meeting point at Tokage Port. On his orders the Beasts Pirates bomb the Thousand Sunny where it lies hidden, and the bridges leading to the port are destroyed.',
         },
       },
     },
@@ -1107,6 +1210,17 @@ export const wanoChronicles = {
       },
     },
     {
+      episode: 1056,
+      chapter: 1030,
+      value: {
+        title: { it: 'L’armeria', en: 'The armory' },
+        body: {
+          it: 'Sconfitto, [[kanjuro|Kanjuro]] giace nel castello quando gli arriva la voce di Orochi: Orochi è vivo e nascosto. Gli ordina di dipingere l’odio ardente della famiglia Kurozumi, e Kanjuro disegna [[kazenbo|Kazenbo]], uno spettro avvolto dalle fiamme. Orochi sa dell’armeria di [[kaido|Kaido]], piena di esplosivi. Ci manda il fuoco, per far saltare in aria l’intera isola.',
+          en: 'Beaten, [[kanjuro|Kanjuro]] lies in the castle when Orochi’s voice reaches him: Orochi is alive and in hiding. He orders Kanjuro to paint the burning hatred of the Kurozumi family, and Kanjuro draws [[kazenbo|Kazenbo]], a ghost wreathed in flames. Orochi knows about [[kaido|Kaido]]’s armory, full of explosives. He sends the fire there, to blow the whole island up.',
+        },
+      },
+    },
+    {
       episode: 1075,
       chapter: 1048,
       value: {
@@ -1128,8 +1242,8 @@ export const wanoChronicles = {
           en: 'Hunting the soba seller',
         },
         body: {
-          it: 'Nella Capitale fiorita [[trafalgar-law|Law]] avverte [[sanji|Sanji]] che è stato scoperto: due dei Tobiroppo, i sei ufficiali più forti dei Pirati delle Cento Bestie, stanno arrivando per il venditore di soba. Uno è [[x-drake|X Drake]]. L’altro è Page One, che ha mangiato un frutto Zoan antico e si trasforma in uno spinosauro. I due arrivano in città a dare la caccia a Sanji, e con loro c’è [[basil-hawkins|Hawkins]].',
-          en: 'In the Flower Capital [[trafalgar-law|Law]] warns [[sanji|Sanji]] that he has been noticed: two of the Tobiroppo, the six strongest officers of the Beasts Pirates, are coming for the soba seller. One is [[x-drake|X Drake]]. The other is Page One, who has eaten an Ancient Zoan fruit and turns into a spinosaurus. The two reach the capital to hunt Sanji down, and [[basil-hawkins|Hawkins]] comes with them.',
+          it: 'Nella Capitale fiorita la gente scappa: due dei Tobiroppo, i sei ufficiali più forti dei Pirati delle Cento Bestie, stanno arrivando per il venditore di soba. [[trafalgar-law|Law]] dice a [[sanji|Sanji]] di nascondersi. Uno dei due è [[x-drake|X Drake]]. L’altro è Page One, che ha mangiato un frutto Zoan antico e si trasforma in uno spinosauro. Con loro c’è [[basil-hawkins|Hawkins]].',
+          en: 'In the Flower Capital people are running: two of the Tobiroppo, the six strongest officers of the Beasts Pirates, are coming for the soba seller. [[trafalgar-law|Law]] tells [[sanji|Sanji]] to hide. One of the two is [[x-drake|X Drake]]. The other is Page One, who has eaten an Ancient Zoan fruit and turns into a spinosaurus. [[basil-hawkins|Hawkins]] comes with them.',
         },
       },
     },
@@ -1139,11 +1253,12 @@ export const wanoChronicles = {
       value: {
         title: { it: 'L’avversario invisibile', en: 'The invisible opponent' },
         body: {
-          it: 'Page One attraversa la Capitale fiorita in forma di spinosauro, distruggendo i banchi di soba. [[sanji|Sanji]] dovrebbe restare nascosto, ma non può ignorare le grida della gente: prende Page One a calci in faccia, poi apre la lattina della sua tuta da battaglia e diventa un eroe mascherato. Invisibile, colpisce Page One dal nulla. Page One assume la sua forma ibrida e con una manata lo scaraventa attraverso diverse case. Sanji, protetto dalla tuta, torna all’attacco con un ultimo colpo potente, poi sparisce nel cielo.',
-          en: 'Page One tears through the Flower Capital as a spinosaurus, smashing soba stands. [[sanji|Sanji]] is supposed to stay hidden, but he cannot ignore the people’s cries: he kicks Page One in the face, then opens the can of his raid suit and becomes a masked hero. Invisible, he strikes Page One out of nowhere. Page One takes his hybrid form and swats him through several houses. Sanji, protected by the suit, comes back with one last powerful attack, then vanishes into the sky.',
+          it: 'Page One attraversa la Capitale fiorita in forma di spinosauro, distruggendo i banchi di soba. [[sanji|Sanji]] dovrebbe restare nascosto, ma non può ignorare le grida della gente: prende Page One a calci in faccia, poi apre la lattina della sua tuta da battaglia e diventa un eroe mascherato. Invisibile, colpisce Page One dal nulla. Page One assume la sua forma ibrida e lo manda a volare attraverso diverse case. Sanji, protetto dalla tuta, torna all’attacco con un ultimo colpo potente.',
+          en: 'Page One tears through the Flower Capital as a spinosaurus, smashing soba stands. [[sanji|Sanji]] is supposed to stay hidden, but he cannot ignore the people’s cries: he kicks Page One in the face, then opens the can of his raid suit and becomes a masked hero. Invisible, he strikes Page One out of nowhere. Page One takes his hybrid form and sends him flying through several houses. Sanji, protected by the suit, comes back with one last powerful attack.',
         },
       },
     },
+    TOBIROPPO_ARRIVE,
     SIBLINGS_AND_LUFFY,
     {
       episode: 1031,
@@ -1183,6 +1298,18 @@ export const wanoChronicles = {
         },
       },
     },
+    TWO_EMPERORS,
+    {
+      episode: 1022,
+      chapter: 1006,
+      value: {
+        title: { it: 'Due contro la fenice', en: 'Two against the phoenix' },
+        body: {
+          it: 'Sul Live Floor [[marco|Marco]] tiene impegnato King mentre [[tony-tony-chopper|Chopper]] lavora a una cura per il virus Ice Oni, poi affronta King e [[queen|Queen]] insieme. Quando Marco vola contro Queen, King balza in alto e gli taglia un’ala. L’ala ricresce, e Marco scaraventa King contro un edificio e manda Queen a volare.',
+          en: 'On the Live Floor [[marco|Marco]] keeps King busy while [[tony-tony-chopper|Chopper]] works on a cure for the Ice Oni virus, then takes on King and [[queen|Queen]] at once. When Marco flies at Queen, King leaps up and cuts off one of his wings. The wing grows back, and Marco knocks King into a building and sends Queen flying.',
+        },
+      },
+    },
     {
       episode: 1046,
       chapter: 1022,
@@ -1192,8 +1319,8 @@ export const wanoChronicles = {
           en: 'The stars take the stage',
         },
         body: {
-          it: 'Sul Live Floor King e [[queen|Queen]] abbattono i Pirati delle Cento Bestie passati dall’altra parte, e anche [[sanji|Sanji]] va a terra. King vuole trovare [[roronoa-zoro|Zoro]] prima che la medicina lo guarisca. Quando lo scova, portato via da [[tony-tony-chopper|Chopper]], gli scaglia contro il fuoco, e [[marco|Marco]], allo stremo, para il colpo. Poi Marco smette di combattere: Zoro è di nuovo in piedi, e colpisce King con il Rengoku Oni Giri.',
-          en: 'On the Live Floor King and [[queen|Queen]] cut down the Beasts Pirates who changed sides, and [[sanji|Sanji]] goes down too. King wants [[roronoa-zoro|Zoro]] found before the medicine can cure him. When he finds him, carried off by [[tony-tony-chopper|Chopper]], he hurls fire at him, and [[marco|Marco]], at the end of his strength, blocks it. Then Marco stops fighting: Zoro is back on his feet, and strikes King with Rengoku Oni Giri.',
+          it: 'Sul Live Floor King e [[queen|Queen]] abbattono i Pirati delle Cento Bestie passati dall’altra parte, e anche [[sanji|Sanji]] va a terra. King vuole trovare [[roronoa-zoro|Zoro]] prima che la medicina lo guarisca. Quando scova gli alleati che lo portano via, sferra un pugno avvolto dalle fiamme, e [[marco|Marco]], allo stremo, lo para. Poi Marco smette di combattere: Zoro è di nuovo in piedi, e colpisce King con il Rengoku Oni Giri.',
+          en: 'On the Live Floor King and [[queen|Queen]] cut down the Beasts Pirates who changed sides, and [[sanji|Sanji]] goes down too. King wants [[roronoa-zoro|Zoro]] found before the medicine can cure him. When he finds the allies carrying him off, he swings a flaming fist, and [[marco|Marco]], at the end of his strength, blocks it. Then Marco stops fighting: Zoro is back on his feet, and strikes King with Rengoku Oni Giri.',
         },
       },
     },
@@ -1203,12 +1330,12 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il braccio destro', en: 'The right hand' },
         body: {
-          it: 'Fuori dallo Skull Dome [[roronoa-zoro|Zoro]] riesce finalmente a ferire King e gli squarcia la maschera. Ha trovato il suo punto debole: quando le fiamme sulla schiena di King si abbassano, lui diventa più veloce ma più facile da tagliare. Senza la maschera, alcuni dei suoi stessi uomini vedono il volto di un lunariano, capelli bianchi e ali nere, e King li brucia vivi. Ricorda Punk Hazard, dove lo tenevano prigioniero per misurare quanto riuscisse a sopportare, finché non arrivò [[kaido|Kaido]], che gli diede un nuovo nome, King, e ne fece il suo braccio destro. L’ultimo fendente di Zoro lo abbatte, e King precipita da Onigashima.',
-          en: 'Outside the Skull Dome [[roronoa-zoro|Zoro]] finally wounds King and slices his mask open. He has found the weakness: when the flames on King’s back die down, King gets faster but easier to cut. With the mask gone, some of his own men see a Lunarian’s face, white hair and black wings, and King burns them to death. He remembers Punk Hazard, where he was held captive and tested for how much he could endure, until [[kaido|Kaido]] came, gave him a new name, King, and made him his right hand. Zoro’s last slash brings him down, and King falls from Onigashima.',
+          it: '[[roronoa-zoro|Zoro]] riesce finalmente a ferire King e gli squarcia la maschera. Ha trovato il suo punto debole: quando le fiamme sulla schiena di King si abbassano, lui diventa più veloce ma più facile da tagliare. Senza la maschera, alcuni dei suoi stessi uomini vedono il volto di un lunariano, capelli bianchi e ali nere, e King li brucia vivi. Ricorda Punk Hazard, dove lo tenevano prigioniero per misurare quanto riuscisse a sopportare, finché non arrivò [[kaido|Kaido]], che gli diede un nuovo nome, King, e ne fece il suo braccio destro. L’ultimo fendente di Zoro lo abbatte, e King precipita da Onigashima.',
+          en: '[[roronoa-zoro|Zoro]] finally wounds King and slices his mask open. He has found the weakness: when the flames on King’s back die down, King gets faster but easier to cut. With the mask gone, some of his own men see a Lunarian’s face, white hair and black wings, and King burns them to death. He remembers Punk Hazard, where he was held captive and tested for how much he could endure, until [[kaido|Kaido]] came, gave him a new name, King, and made him his right hand. Zoro’s last slash brings him down, and King falls from Onigashima.',
         },
       },
     },
-    ROOTS_IN_UDON,
+    UDON_VISIT,
   ],
   'queen': [
     {
@@ -1217,8 +1344,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Queen la Peste', en: 'Queen the Plague' },
         body: {
-          it: 'Acclamato dalle guardie, Queen arriva alla miniera-prigione di Udon per il suo spettacolo. Sbava sul ritratto della cortigiana [[komurasaki|Komurasaki]], senza sapere che cosa le è successo al banchetto dello shogun, poi sale sul palco e si esibisce in un numero di canto e ballo: è Queen la Peste, la star dei Pirati delle Cento Bestie. Mentre tutti guardano lo spettacolo, il prigioniero [[monkey-d-luffy|Rufy]] cerca di scappare scalando il muro della prigione, insieme a un vecchio a cui ha preso a voler bene.',
-          en: 'Cheered by his guards, Queen arrives at the prison mine of Udon for his show. He drools over a picture of the courtesan [[komurasaki|Komurasaki]], unaware of what happened to her at the shogun’s banquet, then takes the stage for a song and dance: he is Queen the Plague, star of the Beasts Pirates. While everyone watches the show, the prisoner [[monkey-d-luffy|Luffy]] tries to escape over the prison wall, together with an old man he has taken a liking to.',
+          it: 'Acclamato dalle guardie, Queen arriva alla miniera-prigione di Udon per il suo spettacolo. Sbava sul ritratto della cortigiana [[komurasaki|Komurasaki]], senza sapere che cosa le è successo al banchetto dello shogun, poi sale sul palco e si esibisce in un numero di canto e ballo: è Queen la Peste, la star dei Pirati delle Cento Bestie. Mentre tutti guardano lo spettacolo, il prigioniero [[monkey-d-luffy|Rufy]] cerca di scappare, insieme a un vecchio a cui ha preso a voler bene.',
+          en: 'Cheered by his guards, Queen arrives at the prison mine of Udon for his show. He drools over a picture of the courtesan [[komurasaki|Komurasaki]], unaware of what happened to her at the shogun’s banquet, then takes the stage for a song and dance: he is Queen the Plague, star of the Beasts Pirates. While everyone watches the show, the prisoner [[monkey-d-luffy|Luffy]] tries to escape, together with an old man he has taken a liking to.',
         },
       },
     },
@@ -1233,6 +1360,7 @@ export const wanoChronicles = {
         },
       },
     },
+    TWO_EMPERORS,
     {
       episode: 1007,
       chapter: 994,
@@ -1256,54 +1384,35 @@ export const wanoChronicles = {
       },
     },
     {
-      episode: 1061,
-      chapter: 1034,
+      episode: 1057,
+      chapter: 1031,
       value: {
-        title: { it: 'Fiamme blu', en: 'Blue flames' },
+        title: { it: 'La scelta di Sanji', en: 'Sanji’s choice' },
         body: {
-          it: 'Nella sala dei piaceri Queen copia i poteri dei fratelli di [[sanji|Sanji]], i laser dagli occhi, il morso elettrico, il braccio ad argano, per dimostrare di essere sempre stato uno scienziato migliore di suo padre, [[vinsmoke-judge|Judge]]. Sanji fa a pezzi il braccio meccanico con un calcio. Queen diventa invisibile e aspetta che si stanchi. Poi vede la geisha O-Some, che l’ha respinto più volte fingendosi malata, e la colpisce. È questo che fa ardere di blu le fiamme di Sanji. Una raffica di calci schianta Queen a terra, e l’ultimo, il Bœuf Burst, lo spedisce lontano.',
-          en: 'In the pleasure hall Queen copies the powers of [[sanji|Sanji]]’s brothers, lasers from the eyes, an electric bite, a winch arm, to prove he was always a better scientist than Sanji’s father, [[vinsmoke-judge|Judge]]. Sanji kicks the mechanical arm to pieces. Queen turns invisible and waits for him to tire. Then he sees the geisha O-Some, who has turned him down time and again by pleading illness, and strikes her. That is what makes Sanji’s flames burn blue. A string of kicks drives Queen into the ground, and the last, Bœuf Burst, sends him flying.',
+          it: 'Temendo che il suo corpo stia cambiando, [[sanji|Sanji]] interrompe lo scontro con Queen e scappa, e le donne della sala dei piaceri lo cacciano, convinte che abbia ferito una di loro. Lì lo trova Queen. Sanji tira fuori la sua tuta da raid della Germa, poi la distrugge: non vuole perdere altro di sé. Chiama [[roronoa-zoro|Zoro]] e gli chiede di ucciderlo se mai dovesse perdere la sua umanità. Poi sparisce alla vista e colpisce Queen, dandogli fuoco.',
+          en: 'Afraid his body is changing, [[sanji|Sanji]] breaks off his fight with Queen and runs, and the women of the pleasure hall drive him out, sure he has hurt one of them. Queen finds him there. Sanji takes out his Germa raid suit, then destroys it: he will not lose any more of himself. He calls [[roronoa-zoro|Zoro]] and asks him to kill him if he ever loses his humanity. Then he vanishes from sight and strikes Queen, setting him on fire.',
         },
       },
     },
-    ROOTS_IN_UDON,
+    {
+      episode: 1061,
+      chapter: 1034,
+      value: {
+        title: { it: 'L’ultimo calcio', en: 'The last kick' },
+        body: {
+          it: 'Nella sala dei piaceri Queen copia i poteri dei fratelli di [[sanji|Sanji]], i laser dagli occhi, il morso elettrico, il braccio ad argano, per dimostrare di essere sempre stato uno scienziato migliore di suo padre, [[vinsmoke-judge|Judge]]. Sanji fa a pezzi il braccio meccanico con un calcio. Queen diventa invisibile e aspetta che si stanchi. Poi vede la geisha O-Some, che l’ha respinto più volte fingendosi malata, e fa per colpirla. Furioso, Sanji fa ardere le sue fiamme più calde che mai. Una raffica di calci schianta Queen a terra, e l’ultimo, il Bœuf Burst, lo spedisce lontano.',
+          en: 'In the pleasure hall Queen copies the powers of [[sanji|Sanji]]’s brothers, lasers from the eyes, an electric bite, a winch arm, to prove he was always a better scientist than Sanji’s father, [[vinsmoke-judge|Judge]]. Sanji kicks the mechanical arm to pieces. Queen turns invisible and waits for him to tire. Then he sees the geisha O-Some, who has turned him down time and again by pleading illness, and goes for her. Furious, Sanji makes his flames burn hotter than ever. A string of kicks drives Queen into the ground, and the last, Bœuf Burst, sends him flying.',
+        },
+      },
+    },
+    UDON_VISIT,
   ],
   'ulti': [
     TOBIROPPO_ARRIVE,
     SIBLINGS_AND_LUFFY,
-    {
-      episode: 1008,
-      chapter: 995,
-      value: {
-        title: { it: 'Dillo', en: 'Say it' },
-        body: {
-          it: 'Ulti e [[page-one|Page One]] inseguono [[nami|Nami]] e [[usopp|Usop]] per il castello. Le piante di Usop trattengono Ulti per un attimo, ma con l’aiuto del fratello lei mette Usop fuori combattimento. Poi solleva Nami: è ancora arrabbiata perché [[monkey-d-luffy|Rufy]] le ha detto che diventerà il Re dei Pirati, e vuole che Nami dica che non ci riuscirà mai. Nami la guarda e lo dice: Rufy diventerà il Re dei Pirati. Ulti sta per spaccarle la testa quando il grande cane Komachiyo le azzanna il capo, con [[tama|O-Tama]] in groppa.',
-          en: 'Ulti and [[page-one|Page One]] chase [[nami|Nami]] and [[usopp|Usopp]] through the castle. Usopp’s plants hold Ulti for a moment, but with her brother’s help she takes Usopp out. Then she picks Nami up: she is still angry that [[monkey-d-luffy|Luffy]] told her he would be Pirate King, and she wants Nami to say he never will. Nami looks at her and says it: Luffy will be the Pirate King. Ulti is about to crack her skull when the great dog Komachiyo bites down on her head, with [[tama|Tama]] riding on his back.',
-        },
-      },
-    },
-    {
-      episode: 1033,
-      chapter: 1013,
-      value: {
-        title: { it: 'Per il fratello', en: 'For her brother' },
-        body: {
-          it: 'Quando [[charlotte-linlin|Big Mom]] mette al tappeto [[page-one|Page One]], Ulti giura di vendicarlo. Abbatte il grande cane che porta [[tama|O-Tama]], [[nami|Nami]] e [[usopp|Usop]], lo prende a calci, e quando la bambina la supplica di smettere la colpisce. Aver colpito una bambina mette contro di lei sia Nami sia Big Mom. Il fulmine di Nami la manda a terra; Ulti si rialza e afferra Nami, pronta a spaccarle il cranio. Allora Big Mom unisce [[prometheus|Prometheus]], [[napoleon|Napoleon]] ed Hera in un’unica arma e la trapassa con un raggio che la mette fuori combattimento.',
-          en: 'When [[charlotte-linlin|Big Mom]] knocks out [[page-one|Page One]], Ulti swears to avenge her brother. She brings down the great dog carrying [[tama|Tama]], [[nami|Nami]] and [[usopp|Usopp]], kicks it, and hits the girl when she begs her to stop. Hitting a child turns both Nami and Big Mom against her. Nami’s lightning knocks her down; Ulti gets up and seizes Nami, ready to crush her skull. Then Big Mom joins [[prometheus|Prometheus]], [[napoleon|Napoleon]] and Hera into a single weapon and fires a beam through Ulti that knocks her out.',
-        },
-      },
-    },
-    {
-      episode: 1038,
-      chapter: 1016,
-      value: {
-        title: { it: 'Il fulmine di Zeus', en: 'Zeus’s bolt' },
-        body: {
-          it: 'Di nuovo in piedi, Ulti trova [[nami|Nami]], [[usopp|Usop]] e [[tama|O-Tama]] al Live Floor. Butta a terra Usop e afferra O-Tama, accusandola dei Gifter passati dall’altra parte e della sconfitta di suo fratello. [[zeus|Zeus]], che ora vive nel Clima-Tact di Nami, dice che basterà un fulmine, ma Nami non vuole rischiare di colpire la bambina, finché Usop non riesce a liberarla. Ulti schiva il fulmine, e Zeus cambia direzione in aria per colpirla lo stesso. Ulti crolla, e [[bao-huang|Bao Huang]] annuncia per sbaglio a tutta l’isola che Ulti è stata sconfitta, proprio come [[page-one|Page One]].',
-          en: 'Back on her feet, Ulti finds [[nami|Nami]], [[usopp|Usopp]] and [[tama|Tama]] on the Live Floor. She knocks Usopp down and grabs Tama, blaming the girl for the Gifters who changed sides and for her brother’s defeat. [[zeus|Zeus]], now living in Nami’s Clima-Tact, says one bolt will be enough, but Nami will not risk hitting the girl, until Usopp pulls her free. Ulti dodges the lightning, and Zeus turns in mid-air to strike her anyway. She goes down, and [[bao-huang|Bao Huang]] blurts out to the whole island that Ulti has lost, just like [[page-one|Page One]].',
-        },
-      },
-    },
+    SAY_IT,
+    FOR_HER_BROTHER,
+    LIVE_FLOOR,
   ],
   'black-maria': [
     TOBIROPPO_ARRIVE,
@@ -1324,8 +1433,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Una ragnatela per Sanji', en: 'A web for Sanji' },
         body: {
-          it: 'Al terzo piano [[sanji|Sanji]] sente una donna chiedere aiuto e sfonda la porta, dritto dentro una ragnatela appiccicosa: era una trappola. Portato davanti a Black Maria, è legato ma innamorato perso, e lei dice che lo trova affascinante. Quando cerca di scappare, ancora legato, la sua seta lo acchiappa: Black Maria ha mangiato un frutto del diavolo e si trasforma in un ragno antico.',
-          en: 'On the third floor [[sanji|Sanji]] hears a woman crying for help and kicks the door down, straight into a sticky web: it was a trap. Brought before Black Maria, he is tied up but hopelessly in love, and she says she finds him charming. When he tries to run, still bound, her silk catches him: Black Maria has eaten a Devil Fruit and turns into an ancient spider.',
+          it: 'Al terzo piano [[sanji|Sanji]] sente una donna chiedere aiuto e sfonda la porta, dritto dentro una ragnatela appiccicosa: era una trappola. Portato davanti a Black Maria, è legato ma innamorato perso, e lei dice che lo trova affascinante. Quando cerca di scappare, ancora legato, lei gli dà la caccia: Black Maria ha mangiato un frutto del diavolo e si trasforma in un ragno antico.',
+          en: 'On the third floor [[sanji|Sanji]] hears a woman crying for help and kicks the door down, straight into a sticky web: it was a trap. Brought before Black Maria, he is tied up but hopelessly in love, and she says she finds him charming. When he tries to run, still bound, she gives chase: Black Maria has eaten a Devil Fruit and turns into an ancient spider.',
         },
       },
     },
@@ -1346,8 +1455,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il demone', en: 'The demon' },
         body: {
-          it: 'Black Maria riempie la sala di fuoco e ragnatele. Cattura [[nico-robin|Robin]], le tiene le braccia aperte e la picchia, dicendole che non serve a niente se non a leggere i Poneglyph. Quelle parole riportano Robin alla sua infanzia. Lei fa crollare il soffitto su Black Maria per liberarsi, si alza come un gigantesco demone dalle molte braccia e la stringe in una presa che la mette fuori combattimento. Sentendola urlare, i suoi Gifter vanno nel panico, e [[brook|Brook]] li sistema.',
-          en: 'Black Maria fills the hall with fire and webs. She catches [[nico-robin|Robin]], pins her arms apart and beats her, telling her she is good for nothing but reading Poneglyphs. The words take Robin back to her childhood. She brings the ceiling down on Black Maria to free herself, rises as a giant demon with many arms, and knocks Black Maria out in a crushing hold. Hearing her scream, her Gifters panic, and [[brook|Brook]] finishes them off.',
+          it: 'Le donne di Black Maria mostrano a [[nico-robin|Robin]] le persone che ha perso, sua madre tra loro, ma Robin capisce l’inganno. Black Maria fa roteare un bastone in fiamme e incendia il pavimento, e [[brook|Brook]] congela il fuoco. Rimasta sola con Robin, Black Maria blocca la sua forma gigante e la picchia, dicendole che non serve a niente se non a leggere i Poneglyph. Robin ripensa al suo addestramento con l’Armata Rivoluzionaria e colpisce il soffitto con una mano gigante: le macerie spengono il fuoco. Poi si alza come un demone gigantesco e mette Black Maria fuori combattimento con una presa. Brook sistema i suoi Gifter.',
+          en: 'Black Maria’s women show [[nico-robin|Robin]] the people she lost, her mother among them, but Robin sees through it. Black Maria swings a flaming staff and sets the floor alight, and [[brook|Brook]] freezes the fire. Alone with Robin, Black Maria pins her giant form and beats her, telling her she is good for nothing but reading Poneglyphs. Robin remembers her training with the Revolutionary Army and strikes the ceiling with a giant hand: the debris puts out the fire. Then she rises as a giant demon and knocks Black Maria out in a crushing hold. Brook finishes off her Gifters.',
         },
       },
     },
@@ -1360,8 +1469,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Incatenato a un albero', en: 'Chained to a tree' },
         body: {
-          it: 'Mentre cerca il figlio di [[kaido|Kaido]] sul sentiero di montagna, Sasaki incontra le truppe del sud e il loro capo, che prende per [[kyoshiro|Kyoshiro]]. Si fida di lui, e per questo finisce incatenato a un albero con catene di agalmatolite: quell’uomo è [[denjiro|Denjiro]] dei Nove Foderi Rossi. Più tardi l’onda d’urto di [[charlotte-linlin|Big Mom]] distrugge l’albero, i suoi uomini gli spezzano le catene e Sasaki giura vendetta sull’uomo che lo ha tradito.',
-          en: 'Searching the mountain path for [[kaido|Kaido]]’s son, Sasaki meets the southern troops and their leader, whom he takes for [[kyoshiro|Kyoshiro]]. He trusts him, and ends up chained to a tree with seastone for it: the man is [[denjiro|Denjiro]] of the Nine Red Scabbards. Later [[charlotte-linlin|Big Mom]]’s shockwave destroys the tree, his men break his chains, and Sasaki swears revenge on the man who betrayed him.',
+          it: 'Mentre cerca il figlio di [[kaido|Kaido]] sul sentiero di montagna, Sasaki incontra le truppe del sud e il loro capo, che prende per [[kyoshiro|Kyoshiro]]. Si fida di lui, e per questo finisce incatenato a un albero: quell’uomo è [[denjiro|Denjiro]] dei Nove Foderi Rossi. Più tardi l’onda d’urto di [[charlotte-linlin|Big Mom]] distrugge l’albero, Sasaki è di nuovo libero e giura vendetta sull’uomo che lo ha tradito.',
+          en: 'Searching the mountain path for [[kaido|Kaido]]’s son, Sasaki meets the southern troops and their leader, whom he takes for [[kyoshiro|Kyoshiro]]. He trusts him, and ends up chained to a tree for it: the man is [[denjiro|Denjiro]] of the Nine Red Scabbards. Later [[charlotte-linlin|Big Mom]]’s shockwave destroys the tree, Sasaki is free again, and he swears revenge on the man who betrayed him.',
         },
       },
     },

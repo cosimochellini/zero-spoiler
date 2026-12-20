@@ -4639,11 +4639,15 @@ export const CHRONICLE_SOURCES = {
   'tama': {
     '893:911': {
       source: 'https://onepiece.fandom.com/wiki/Episode_893',
-      note: 'Threshold entry. Chapter 911 and episode 893: Beasts Pirates carry Tama in a sack for invoking the Kozuki, Luffy downs the one aiming at him, Tama gets out and hits her captor, surrenders to Luffy, feeds the baboon a dango from her cheek and confirms Wano and Kuri. The manga’s single rider and the anime’s two Waiters are both covered by an unspecified number of men. https://onepiece.fandom.com/wiki/Chapter_911',
+      note: 'Threshold entry. Chapter 911 and episode 893: Beasts Pirates carry Tama in a sack for threatening them with the Kozuki name, Luffy downs the one aiming at him, Tama gets out and hits her captor, surrenders to Luffy, feeds the baboon a dango from her cheek and confirms Wano and Kuri. The manga’s single rider and the anime’s two Waiters are both covered by an unspecified number of men. https://onepiece.fandom.com/wiki/Chapter_911',
     },
     '894:912': {
       source: 'https://onepiece.fandom.com/wiki/Episode_894',
-      note: 'Chapters 911–912 and episode 894: the hidden Sunny, the rice for her birthday, the masked master (Hitetsu opens at chapter 913, so he stays her master), the river poisoned by Kaido’s factories, her collapse, waiting for Ace, and Luffy telling her Ace is dead. The kunoichi training is in both. https://onepiece.fandom.com/wiki/Chapter_912',
+      note: 'Chapters 911–912 and episode 894: Tama helping hide the Sunny, the rice that was for her birthday, the masked master (Hitetsu opens at chapter 913, so he stays her master), the river water, the poisoned rivers, her collapse, waiting for Ace, and Luffy telling her Ace is dead. The kunoichi training is in both. https://onepiece.fandom.com/wiki/Chapter_912',
+    },
+    '900:914': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_900',
+      note: 'Chapter 914 and episode 900 (title: The Greatest Day): Tama refusing the red bean soup she cannot pay for, the best day of her life, falling asleep, Luffy and Zoro fighting Batman, and Gazelleman snatching her. Her cry for Luffy is anime-only and left out. https://onepiece.fandom.com/wiki/Chapter_914',
     },
     '905:917': {
       source: 'https://onepiece.fandom.com/wiki/Episode_905',
@@ -4653,23 +4657,43 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_908',
       note: 'Chapter 918 and episodes 906–908: Luffy mounts Speed, Tama’s dango tames her, the food cart reaches Okobore, three Gifters flattened under the tub of water, the food repaid, and Luffy reminding Tama of Ace. Her tears and the exact promise are manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_918',
     },
+    '914:923': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_914',
+      note: 'Chapter 923 and episode 914 (Tama Qref name=c923, chapter 923 pages 5–6, episode 914): Speed taking Tama home, Kaido striking them both, Luffy finding Speed and fearing for Tama, and the storm of giant fists. Speed launching Luffy is left out. https://onepiece.fandom.com/wiki/Chapter_923',
+    },
+    '1008:995': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1008',
+      note: 'Shared with Ulti. Chapter 995 and episodes 1007–1008: the chase, Usopp’s plants, Usopp taken out, Nami made to deny Luffy and saying the opposite, Komachiyo biting Ulti with Tama on his back. https://onepiece.fandom.com/wiki/Chapter_995',
+    },
+    '1033:1013': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1033',
+      note: 'Shared with Ulti. Chapters 1012–1013 and episodes 1032–1033: Page One down, the vow, the dog brought down and kicked, the girl struck, Nami and Big Mom against her, the lightning, the grip on Nami, and the beam of the joined homies. https://onepiece.fandom.com/wiki/Chapter_1013',
+    },
     '1039:1017': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1039',
-      note: 'Chapters 1016–1017 and episodes 1037–1039: Ulti grabs Tama on the Live Floor, Usopp pulls her free, Zeus steers Nami’s bolt, Usopp traps Bao Huang, Tama’s call to the dango-fed Gifters, the island-wide switch, Queen firing at them and Sanji kicking him. https://onepiece.fandom.com/wiki/Chapter_1017',
+      note: 'Shared with Ulti. Chapters 1016–1017 and episodes 1037–1039: Ulti snatches Tama on the Live Floor and blames her for the turned Gifters and Page One, Nami holds her bolt, Usopp frees Tama, Zeus in the Clima-Tact turns to strike, Bao Huang announces the defeat, Usopp traps her, Tama’s call to the dango-fed Gifters, the island-wide switch, Queen firing and Sanji kicking him. The choking is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_1017',
     },
     '1078:1051': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1078',
       note: 'Chapter 1051 and episode 1078: Momonosuke’s broadcast, Tama’s memory of her dead parents and of Hitetsu taking her in with the Kozuki prophecy, and Speed staying as her mother. The month the taming lasts, the factories as the cause of death and crying in Nami’s arms are manga-only; the hat selling is anime-only; all are left out. https://onepiece.fandom.com/wiki/Chapter_1051',
     },
+    '1083:1056': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1083',
+      note: 'Chapter 1056 (Tama Qref name=c1056, page 8, episode 1083): Shinobu young again, Tama her kunoichi apprentice, her request to join the crew and Luffy’s answer once she masters ninjutsu. The anime extends how she became the apprentice; that part is left out. https://onepiece.fandom.com/wiki/Chapter_1056',
+    },
   },
   'kiku': {
     '899:914': {
       source: 'https://onepiece.fandom.com/wiki/Episode_899',
-      note: 'Threshold entry. Chapter 913 and episode 899: a sumo wrestler pesters Kiku at Tsuru’s tea house until Tsuru arrives with Luffy, Zoro and the sick Tama on Komachiyo. Urashima opens at chapter 915, so he stays a sumo wrestler; the proposal of marriage (manga) and Zoro scaring him off (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_914',
+      note: 'Threshold entry. Chapter 913 and episode 899: a sumo wrestler pesters Kiku at Tsuru’s tea house until Tsuru arrives with Luffy, Zoro and the sick Tama on Komachiyo, and Kiku goes for a herb to treat her. Urashima opens at chapter 915, so he stays a sumo wrestler; the proposal of marriage (manga) and Zoro scaring him off (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_914',
+    },
+    '904:916': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_904',
+      note: 'Chapters 915–916 and episodes 902–904 (Kiku Qref name=c915, chapter 915 pages 16–17, episode 902): Kiku carried to the ring, the topknot, Urashima’s charge, Luffy knocking him out of the ring, and Kiku fighting the crowd with Luffy and Zoro. Her plea for forgiveness is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_916',
     },
     '909:919': {
       source: 'https://onepiece.fandom.com/wiki/Episode_909',
-      note: 'Chapters 914 and 919, episodes 900–909: Kiku takes a sword and rides Komachiyo after Gazelleman, her notebook on Bakura, a samurai, then the ruins of Oden Castle and Kin’emon’s embrace; her role step opens at 909/919. The castle stays a burnt castle, since Oden opens at 960. https://onepiece.fandom.com/wiki/Chapter_919',
+      note: 'Chapters 914 and 919, episodes 900–909: Kiku takes a sword and rides Komachiyo after Gazelleman, her notebook on Bakura, a samurai, then the ruins of Oden Castle and Kin’emon’s embrace; her role step opens at 909/919. The castle stays the ruins of a castle, since Oden opens at 960. https://onepiece.fandom.com/wiki/Chapter_919',
     },
     '948:948': {
       source: 'https://onepiece.fandom.com/wiki/Episode_948',
@@ -4685,7 +4709,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1035:1014': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1035',
-      note: 'Chapter 1014 and episode 1035 (Kikunojo History): Kanjuro returns wearing Oden’s face, Kiku calls him an impostor, charges cursing him for Ashura Doji, hesitates at Oden’s memory, is stabbed and falls; Kin’emon cuts Kanjuro down. https://onepiece.fandom.com/wiki/Chapter_1014',
+      note: 'Chapter 1014 and episode 1035 (Kikunojo History): Kanjuro returns wearing Oden’s face, Momonosuke and Shinobu taken in, Kiku and Kin’emon not, Kiku calls him an impostor, charges cursing him for Ashura Doji, hesitates at Oden’s memory, is stabbed and falls; Kin’emon cuts Kanjuro down. https://onepiece.fandom.com/wiki/Chapter_1014',
     },
   },
   'hyogoro': {
@@ -4701,15 +4725,19 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_949',
       note: 'Chapters 948–949 and episodes 948–949: the virus bullets, the infected turning on Luffy’s group, Luffy embracing them, his promise of a Wano without hunger, Babanuki blown up by his own shell, and the prisoners overwhelming Daifugo. Solitaire’s fall is anime-only and is left out. https://onepiece.fandom.com/wiki/Chapter_949',
     },
+    '972:970': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_972',
+      note: 'Shared with Hyogoro. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
+    },
     '1023:1007': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1023',
-      note: 'Chapter 1007 and episode 1023 (Hyogoro History): infected with Ice Oni, he fights off the Oniwabanshu and the Mimawarigumi, orders his man to kill him, and Chopper kicks the sword away with the cure. https://onepiece.fandom.com/wiki/Chapter_1007',
+      note: 'Chapter 1007 and episode 1023 (Hyogoro History): infected with Ice Oni, he fights off the Oniwabanshu and the Mimawarigumi, orders his man to kill him, and Chopper stops the blade with the cure. https://onepiece.fandom.com/wiki/Chapter_1007',
     },
   },
   'kozuki-oden': {
     '960:960': {
       source: 'https://onepiece.fandom.com/wiki/Episode_960',
-      note: 'Threshold entry. Chapter 960 and episode 960: Oden’s troubled life and the harem war, Kin’emon’s stolen boar cub, Denjiro’s pot swindle, the Mountain God in the capital, and Oden asking for the cub. The scribe’s full list and the crematorium scene are manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_960',
+      note: 'Threshold entry. Chapter 960 and episode 960: Oden’s troubled life and the time he carried off the city’s women, Kin’emon’s stolen boar cub, Denjiro’s pot swindle, the Mountain God in the capital, and Oden asking for the cub. The scribe’s full list and the crematorium scene are manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_960',
     },
     '961:961': {
       source: 'https://onepiece.fandom.com/wiki/Episode_961',
@@ -4733,11 +4761,11 @@ export const CHRONICLE_SOURCES = {
     },
     '972:970': {
       source: 'https://onepiece.fandom.com/wiki/Episode_972',
-      note: 'Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
+      note: 'Shared with Hyogoro, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
     },
     '974:972': {
       source: 'https://onepiece.fandom.com/wiki/Episode_974',
-      note: 'Chapters 971–972 and episodes 972–974: the wager, the plank above the oil, Shinobu’s account of the hundred spared and the five-year promise, the cheering crowd, the hour survived, the firing squad, the retainers thrown clear with the wish to open the borders, and Kaido’s shot. https://onepiece.fandom.com/wiki/Chapter_972',
+      note: 'Chapters 971–972 and episodes 972–974: the wager, the plank above the oil, Shinobu’s account of the hundred spared and the five-year promise, the cheering crowd, the hour survived, the firing squad, the wish to open the borders, the retainers thrown clear, and Kaido’s shot. https://onepiece.fandom.com/wiki/Chapter_972',
     },
   },
   'kurozumi-orochi': {
@@ -4747,11 +4775,15 @@ export const CHRONICLE_SOURCES = {
     },
     '928:933': {
       source: 'https://onepiece.fandom.com/wiki/Episode_928',
-      note: 'Chapters 932–933 and episodes 927–928: the ghost story of the twentieth year, Toko’s laugh, Komurasaki’s slap and samurai blood, the eight-headed rampage, the rubble that frees her, Kyoshiro’s cut, and Zeus’s lightning. The CP0 meeting is left to keep the story to one scene. https://onepiece.fandom.com/wiki/Chapter_933',
+      note: 'Chapters 932–933 and episodes 927–928: the ghost story of the twentieth year, Toko’s laugh, Komurasaki’s slap and samurai blood, the eight-headed rampage, the rubble that frees her, Kyoshiro’s cut, and Zeus’s lightning; the Scabbards will come back, with no ghosts. The CP0 meeting is left to keep the story to one scene. https://onepiece.fandom.com/wiki/Chapter_933',
     },
     '941:943': {
       source: 'https://onepiece.fandom.com/wiki/Episode_941',
-      note: 'Chapters 942–943 and episodes 940–941: Yasuie’s confession on the cross, Orochi arriving, Yasuie shot, Ebisu’s laughter and the defective SMILEs, and Orochi aiming at Toko for Komurasaki’s death. Who fires the shots differs between the summaries, so the story keeps it passive. https://onepiece.fandom.com/wiki/Chapter_943',
+      note: 'Chapters 942–943 and episodes 940–941: Yasuie’s confession on the cross, Orochi arriving, Yasuie shot, the Ebisu people laughing at the execution site and the defective SMILEs, and Orochi aiming at Toko for Komurasaki’s death. Who fires the shots differs between the summaries, so the story keeps it passive. https://onepiece.fandom.com/wiki/Chapter_943',
+    },
+    '960:959': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_960',
+      note: 'Chapter 959 and episode 960: Orochi leaving for the Fire Festival, the Sunny bombed on his orders and the bridges to Tokage Port destroyed. Episode 959 does not show the bombing, so the story waits for 960. The winged Gifters and the ships in Port Itachi are manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_959',
     },
     '965:965': {
       source: 'https://onepiece.fandom.com/wiki/Episode_965',
@@ -4765,6 +4797,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1026',
       note: 'Chapters 1008–1009 and episodes 1025–1026: alive, setting the castle on fire, witnesses cut down, Fukurokuju beside him, the wounded Scabbards, the serpent form and the heads cut off. https://onepiece.fandom.com/wiki/Chapter_1009',
     },
+    '1056:1030': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1056',
+      note: 'Chapter 1030 and episodes 1055–1056: Orochi’s voice reaching the fallen Kanjuro, the order to paint the Kurozumi hatred, Kazenbo, the armory and the plan to blow up the island. Momonosuke’s flame clouds and Kazenbo passing through walls are left out. https://onepiece.fandom.com/wiki/Chapter_1030',
+    },
     '1075:1048': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1075',
       note: 'Chapters 1041–1048 and episodes 1068–1075: the seastone nail, Hiyori’s refusal, Kazenbo setting Orochi alight, his last head going for Hiyori and Denjiro cutting it off, and the wish on the sky lanterns. Orochi’s last words come only at chapter 1057 and are left out. https://onepiece.fandom.com/wiki/Chapter_1048',
@@ -4773,15 +4809,19 @@ export const CHRONICLE_SOURCES = {
   'page-one': {
     '923:929': {
       source: 'https://onepiece.fandom.com/wiki/Episode_923',
-      note: 'Threshold entry. Chapter 929 (pages 17–18) and episode 923 (Page One Qref name=debut): Law’s warning, two of the Tobiroppo coming for the soba seller, Drake and Page One’s spinosaurus fruit, and Hawkins with them. https://onepiece.fandom.com/wiki/Chapter_929',
+      note: 'Threshold entry. Chapter 929 (pages 17–18) and episode 923 (Page One Qref name=debut): the fleeing crowd’s word that two of the Tobiroppo are coming for the soba seller, Law telling Sanji to hide, Drake and Page One’s spinosaurus fruit, and Hawkins with them. https://onepiece.fandom.com/wiki/Chapter_929',
     },
     '925:931': {
       source: 'https://onepiece.fandom.com/wiki/Episode_925',
-      note: 'Chapters 930–931 and episodes 924–925: the rampage through the soba stands, Sanji’s kick, the raid suit, the invisible attacks, Page One’s hybrid form throwing Sanji through houses, and Sanji’s last attack before he is gone. The calls for Sangoro and Page One thinking him dead are manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_931',
+      note: 'Chapters 930–931 and episodes 924–925: the rampage through the soba stands, Sanji’s kick, the raid suit, the invisible attacks, Page One sending Sanji flying through houses, and Sanji’s last attack. His vanishing into the sky, the calls for Sangoro and Page One thinking him dead are left out. https://onepiece.fandom.com/wiki/Chapter_931',
+    },
+    '982:980': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_982',
+      note: 'Shared with Ulti, Black Maria and Sasaki; Page One unlinked. Chapters 977–978 and episode 982: Kaido wants his son, the Tobiroppo arrive instead, they ignore Queen’s call, the six named, Ulti’s temper and the summons. Who’s-Who’s own story at 982 tells the same gathering from his side. https://onepiece.fandom.com/wiki/Chapter_980',
     },
     '990:983': {
       source: 'https://onepiece.fandom.com/wiki/Episode_990',
-      note: 'Shared with Ulti. Chapter 983 and episode 990: the stair sled, the headbutt over the Pirate King, both dinosaur forms, Luffy slamming Ulti and felling Page One, Ulti’s full form and Yamato’s blow. https://onepiece.fandom.com/wiki/Chapter_983',
+      note: 'Shared with Ulti. Chapter 983 and episodes 989–990: the stair sled and the tumble, Ulti yelling at Luffy for hurting her brother, the headbutt over the Pirate King, both dinosaur forms, Luffy slamming Ulti and felling Page One with a giant punch, Ulti’s full form and Yamato’s blow. https://onepiece.fandom.com/wiki/Chapter_983',
     },
     '1031:1011': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1031',
@@ -4797,27 +4837,39 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_924',
       note: 'Chapter 930 and episode 924: the pteranodon strikes Big Mom’s ship at the top of the waterfall and she falls into the sea. Told at the record’s own chapter 935, the earliest the chapter side allows. https://onepiece.fandom.com/wiki/Chapter_935',
     },
+    '952:951': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_952',
+      note: 'Shared with King and Queen. Chapter 951 and episode 952 (King Qref name=c951, chapter 951 pages 14–15, episode 952): Big Mom in chains on Onigashima, her offer to forgive King if he joins her crew, his refusal, Kaido ordering the chains off, and the clash. The sweets (omitted in the anime), the three missing races and Queen’s quarrel with King are left out. https://onepiece.fandom.com/wiki/Chapter_951',
+    },
+    '1022:1006': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1022',
+      note: 'Chapters 1004–1006 and episodes 1020–1022 (King Qref name=c1006, chapter 1006 pages 15–18, episode 1022): Marco holding King while Chopper works on the cure, then both at once, the wing cut off and grown back, King knocked into a building and Queen sent flying. Bluebird and Hoo-in are left unnamed. https://onepiece.fandom.com/wiki/Chapter_1006',
+    },
     '1046:1022': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1046',
-      note: 'Chapter 1022 (pages 10–17) and episodes 1045–1046: King and Queen down the turncoats and Sanji, the hunt for Zoro, the fire blocked by Marco, Zoro back on his feet and Rengoku Oni Giri. Marco’s words on King’s race and the Wildfire name are left out. https://onepiece.fandom.com/wiki/Chapter_1022',
+      note: 'Chapter 1022 (pages 10–17) and episodes 1045–1046: King and Queen down the turncoats and Sanji, the hunt for Zoro, his allies carrying him, the flaming fist blocked by Marco, Zoro back on his feet and Rengoku Oni Giri. Marco’s words on King’s race and the Wildfire name are left out. https://onepiece.fandom.com/wiki/Chapter_1022',
     },
     '1063:1036': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1063',
-      note: 'Chapters 1035–1036 and episodes 1062–1063: the torn mask, the flames on his back, the Lunarian face and the men burned, Punk Hazard and the name Kaido gave him, the last slash and the fall. His birth name and his words on Joy Boy are left out. https://onepiece.fandom.com/wiki/Chapter_1036',
+      note: 'Chapters 1035–1036 and episodes 1062–1063: Zoro wounding King and slicing the mask open, the flames on his back, the Lunarian face and the men burned, Punk Hazard and the name Kaido gave him, the last slash and the fall. His birth name and his words on Joy Boy are left out. https://onepiece.fandom.com/wiki/Chapter_1036',
     },
     '1080:1053': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1080',
-      note: 'Shared with Queen. Chapter 1053 and episode 1080: Ryokugyu finds them in the old Udon mine, his roots drain them, and he means to go after Luffy. The warship call is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_1053',
+      note: 'Shared with Queen. Chapter 1053 and episode 1080: Ryokugyu visits them in the old Udon mine, overpowers them and every prisoner around them, and means to go after Luffy. How his roots drain them waits for chapter 1081, and the warship call is manga-only; both are left out. https://onepiece.fandom.com/wiki/Chapter_1053',
     },
   },
   'queen': {
     '930:935': {
       source: 'https://onepiece.fandom.com/wiki/Episode_930',
-      note: 'Threshold entry. Chapter 935 and episode 930: the cheering guards, the picture of Komurasaki, the song and dance, Queen the Plague, and Luffy escaping during the show. Hyogoro opens at 931, so he stays an old man; Babanuki’s list of troubles is manga-only here and left out. https://onepiece.fandom.com/wiki/Chapter_935',
+      note: 'Threshold entry. Chapter 935 and episode 930: the cheering guards, the picture of Komurasaki, the song and dance, Queen the Plague, and Luffy trying to escape with the old man. Hyogoro opens at 931, so he stays an old man; Babanuki’s report is in both but left out, and the wall climb is anime-only. https://onepiece.fandom.com/wiki/Chapter_935',
     },
     '947:947': {
       source: 'https://onepiece.fandom.com/wiki/Episode_947',
       note: 'Chapters 945–947 and episodes 945–947: Big Mom breaks in, Queen refuses her soup, the decoy pot, his drop from the cliff, her memory back and her sleep, the seastone chains and tranquilisers, Onigashima, and Babanuki left behind. His dinosaur form opens at chapter 957 and is left out. https://onepiece.fandom.com/wiki/Chapter_947',
+    },
+    '952:951': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_952',
+      note: 'Shared with King and Queen. Chapter 951 and episode 952 (King Qref name=c951, chapter 951 pages 14–15, episode 952): Big Mom in chains on Onigashima, her offer to forgive King if he joins her crew, his refusal, Kaido ordering the chains off, and the clash. The sweets (omitted in the anime), the three missing races and Queen’s quarrel with King are left out. https://onepiece.fandom.com/wiki/Chapter_951',
     },
     '1007:994': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1007',
@@ -4827,13 +4879,17 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1023',
       note: 'Chapter 1007 and episode 1023: Queen berates his men, claims Chopper ran, the cure spreads, his own cured men shield Chopper, Marco grabs his neck and Chopper slaps him away. https://onepiece.fandom.com/wiki/Chapter_1007',
     },
+    '1057:1031': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1057',
+      note: 'Chapter 1031 and episode 1057: Sanji fleeing his own changes, the women driving him out, Queen catching up, the raid suit destroyed, the call to Zoro and the promise, and the vanishing strike that sets Queen ablaze. Who struck O-Some is answered at 1034. https://onepiece.fandom.com/wiki/Chapter_1031',
+    },
     '1061:1034': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1061',
-      note: 'Chapter 1034 and episode 1061: the brothers’ powers copied to outdo Judge, the arm kicked apart, the invisible wait, O-Some struck for refusing him, the blue flames and Bœuf Burst. https://onepiece.fandom.com/wiki/Chapter_1034',
+      note: 'Chapter 1034 and episode 1061: the brothers’ powers copied to outdo Judge, the arm kicked apart, the invisible wait, Queen going for O-Some for refusing him, Sanji’s flames hotter than ever and Bœuf Burst. The flame colour and the exoskeleton are left out. https://onepiece.fandom.com/wiki/Chapter_1034',
     },
     '1080:1053': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1080',
-      note: 'Shared with King. Chapter 1053 and episode 1080: Ryokugyu finds them in the old Udon mine, his roots drain them, and he means to go after Luffy. https://onepiece.fandom.com/wiki/Chapter_1053',
+      note: 'Shared with King. Chapter 1053 and episode 1080: Ryokugyu visits them in the old Udon mine, overpowers them and every prisoner around them, and means to go after Luffy. How his roots drain them waits for chapter 1081 and is left out. https://onepiece.fandom.com/wiki/Chapter_1053',
     },
   },
   'ulti': {
@@ -4843,7 +4899,7 @@ export const CHRONICLE_SOURCES = {
     },
     '990:983': {
       source: 'https://onepiece.fandom.com/wiki/Episode_990',
-      note: 'Shared with Page One. Chapter 983 and episode 990: the stair sled, the headbutt over the Pirate King, both dinosaur forms, Luffy slamming Ulti and felling Page One, Ulti’s full form and Yamato’s blow. https://onepiece.fandom.com/wiki/Chapter_983',
+      note: 'Shared with Page One. Chapter 983 and episodes 989–990: the stair sled and the tumble, Ulti yelling at Luffy for hurting her brother, the headbutt over the Pirate King, both dinosaur forms, Luffy slamming Ulti and felling Page One with a giant punch, Ulti’s full form and Yamato’s blow. https://onepiece.fandom.com/wiki/Chapter_983',
     },
     '1008:995': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1008',
@@ -4853,9 +4909,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1033',
       note: 'Chapters 1012–1013 and episodes 1032–1033: Ulti avenging Page One on Big Mom, Komachiyo kicked, Tama struck, Nami’s lightning, Ulti seizing Nami, and Big Mom’s combined homies firing Maser Ho through her. https://onepiece.fandom.com/wiki/Chapter_1013',
     },
-    '1038:1016': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1038',
-      note: 'Chapter 1016 and episodes 1037–1038: Ulti grabs Tama on the Live Floor and blames her, Zeus in the Clima-Tact, Usopp frees Tama, Zeus turns to strike, Ulti falls and Bao Huang blurts out her defeat and Page One’s. https://onepiece.fandom.com/wiki/Chapter_1016',
+    '1039:1017': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1039',
+      note: 'Shared with Tama. Chapters 1016–1017 and episodes 1037–1039: Ulti snatches Tama on the Live Floor and blames her for the turned Gifters and Page One, Nami holds her bolt, Usopp frees Tama, Zeus in the Clima-Tact turns to strike, Bao Huang announces the defeat, Usopp traps her, Tama’s call to the dango-fed Gifters, the island-wide switch, Queen firing and Sanji kicking him. The choking is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_1017',
     },
   },
   'black-maria': {
@@ -4869,7 +4925,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1013:998': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1013',
-      note: 'Chapters 997–998 and episodes 1011–1013: the staged cry for help, the web trap, Sanji lovestruck and Black Maria charmed, the escape stopped by her silk, and her spider fruit. The corpses in the closet (anime) and the pet (manga) are left out. https://onepiece.fandom.com/wiki/Chapter_998',
+      note: 'Chapters 997–998 and episodes 1011–1013: the staged cry for help, the web trap, Sanji lovestruck and Black Maria charmed, the attempted escape and her ancient spider fruit. Her silk catching him waits for chapter 1004 and is left out, as are the corpses in the closet (anime) and the pet (manga). https://onepiece.fandom.com/wiki/Chapter_998',
     },
     '1021:1005': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1021',
@@ -4877,7 +4933,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1044:1021': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1044',
-      note: 'Chapter 1021 (pages 2–14) and episodes 1043–1044 (Black Maria Qref name=c1021): fire and webs, Robin beaten and mocked as a Poneglyph reader, her childhood, the ceiling brought down, the demon form, the hold, and Brook finishing the Gifters. https://onepiece.fandom.com/wiki/Chapter_1021',
+      note: 'Chapters 1020–1021 and episodes 1043–1044 (Black Maria Qref name=c1021): the illusion of Robin’s dead, the flaming staff and Brook freezing it, Robin pinned and beaten as a Poneglyph reader, her training with the Revolutionary Army, the ceiling hand whose debris puts out the fire, the giant demon, the hold, and Brook finishing the Gifters. https://onepiece.fandom.com/wiki/Chapter_1021',
     },
   },
   'sasaki': {
@@ -4887,7 +4943,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1000:990': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1000',
-      note: 'Chapter 982 and episode 989: Sasaki trusts the man he takes for Kyoshiro and is chained to a tree. Chapter 990 (page 2) and episodes 998–1000: Big Mom’s blast frees the tree, his men break the chains, and he swears revenge. The Kozuki crest on Denjiro’s back is manga-only here and left out. https://onepiece.fandom.com/wiki/Chapter_990',
+      note: 'Chapter 982 and episode 989: Sasaki trusts the man he takes for Kyoshiro and is chained to a tree. Chapter 990 (page 2) and episodes 998–1000: Big Mom’s shockwave destroys the tree and frees him, and he swears revenge. The seastone (anime) and his men breaking the chains are left out, as is the Kozuki crest on Denjiro’s back (manga). https://onepiece.fandom.com/wiki/Chapter_990',
     },
     '1009:996': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1009',

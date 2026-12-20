@@ -1033,8 +1033,11 @@ export const wano: OnePieceSaga = {
             en: 'Prisoner of the Udon labour camp; once boss of the Wano yakuza',
           },
         },
+        // Episode 937 adapts chapter 940 (pages 10–17): told that the Kozuki
+        // retainers are back, Hyogoro asks to join their cause.
         {
-          episode: 950,
+          episode: 937,
+          chapter: 940,
           value: { it: 'Alleanza Kozuki', en: 'Kozuki alliance' },
         },
       ],
@@ -1600,7 +1603,14 @@ export const wano: OnePieceSaga = {
         it: 'È uno dei sei ufficiali di punta dell’Imperatore, con un berretto militare con le corna, due lunghe zanne e un mantello sulle spalle. Mentre i sei aspettano di essere chiamati, punzecchia Page One, e Ulti gli dice di smetterla di scherzare.',
         en: 'He is one of the Emperor’s six leading officers, with a horned military cap, two long fangs and a cloak slung over his shoulders. While the six wait to be called, he needles Page One, and Ulti tells him to stop messing around.',
       },
-      status: [{ episode: 982, value: 'alive' }],
+      status: [
+        { episode: 982, value: 'alive' },
+        // Episode 989 adapts chapter 982: Denjiro's men chain him to a tree.
+        { episode: 989, chapter: 982, value: 'captured' },
+        // Episode 1000 adapts chapter 990: Big Mom's blast has destroyed the
+        // tree, and he is free.
+        { episode: 1000, chapter: 990, value: 'alive' },
+      ],
       affiliation: [
         { episode: 982, factions: ['beasts-pirates'], value: TOBIROPPO },
       ],

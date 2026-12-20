@@ -10,16 +10,22 @@ const { archive } = loadedSeries('one-piece')
 const STORIES = [
   { owner: 'tama', en: 'A girl in a sack', episode: 893, chapter: 911 },
   { owner: 'tama', en: 'Birthday rice', episode: 894, chapter: 912 },
+  { owner: 'tama', en: 'Snatched', episode: 900, chapter: 914 },
   { owner: 'tama', en: 'In the lion’s jaws', episode: 905, chapter: 917 },
   { owner: 'tama', en: 'A cartload for Okobore', episode: 908, chapter: 918 },
+  { owner: 'tama', en: 'Kaido’s blow', episode: 914, chapter: 923 },
+  { owner: 'tama', en: 'Say it', episode: 1008, chapter: 995 },
+  { owner: 'tama', en: 'For her brother', episode: 1033, chapter: 1013 },
+  { owner: 'tama', en: 'The Live Floor', episode: 1039, chapter: 1017 },
+  { owner: 'tama', en: 'A mother', episode: 1078, chapter: 1051 },
   {
     owner: 'tama',
-    en: 'The Gifters change sides',
-    episode: 1039,
-    chapter: 1017,
+    en: 'The kunoichi’s apprentice',
+    episode: 1083,
+    chapter: 1056,
   },
-  { owner: 'tama', en: 'A mother', episode: 1078, chapter: 1051 },
   { owner: 'kiku', en: 'At the tea house', episode: 899, chapter: 914 },
+  { owner: 'kiku', en: 'In Bakura', episode: 904, chapter: 916 },
   { owner: 'kiku', en: 'A samurai', episode: 909, chapter: 919 },
   { owner: 'kiku', en: 'The mask', episode: 948, chapter: 948 },
   { owner: 'kiku', en: 'At the rear entrance', episode: 994, chapter: 985 },
@@ -28,6 +34,7 @@ const STORIES = [
   { owner: 'hyogoro', en: 'Old Hyo', episode: 931, chapter: 935 },
   { owner: 'hyogoro', en: 'Letting haki flow', episode: 937, chapter: 940 },
   { owner: 'hyogoro', en: 'Udon falls', episode: 949, chapter: 949 },
+  { owner: 'hyogoro', en: 'The battle of Udon', episode: 972, chapter: 970 },
   {
     owner: 'hyogoro',
     en: 'With his last strength',
@@ -70,6 +77,7 @@ const STORIES = [
     episode: 941,
     chapter: 943,
   },
+  { owner: 'kurozumi-orochi', en: 'The bridges', episode: 960, chapter: 959 },
   {
     owner: 'kurozumi-orochi',
     en: 'The road to the throne',
@@ -88,6 +96,7 @@ const STORIES = [
     episode: 1026,
     chapter: 1009,
   },
+  { owner: 'kurozumi-orochi', en: 'The armory', episode: 1056, chapter: 1030 },
   {
     owner: 'kurozumi-orochi',
     en: 'The last head',
@@ -106,6 +115,7 @@ const STORIES = [
     episode: 925,
     chapter: 931,
   },
+  { owner: 'page-one', en: 'The six arrive', episode: 982, chapter: 980 },
   { owner: 'page-one', en: 'Brother and sister', episode: 990, chapter: 983 },
   { owner: 'page-one', en: 'Big Mom’s fist', episode: 1031, chapter: 1011 },
   { owner: 'king', en: 'Big brother', episode: 923, chapter: 935 },
@@ -115,6 +125,13 @@ const STORIES = [
     episode: 924,
     chapter: 935,
   },
+  { owner: 'king', en: 'Two Emperors', episode: 952, chapter: 951 },
+  {
+    owner: 'king',
+    en: 'Two against the phoenix',
+    episode: 1022,
+    chapter: 1006,
+  },
   {
     owner: 'king',
     en: 'The stars take the stage',
@@ -122,18 +139,20 @@ const STORIES = [
     chapter: 1022,
   },
   { owner: 'king', en: 'The right hand', episode: 1063, chapter: 1036 },
-  { owner: 'king', en: 'Roots in Udon', episode: 1080, chapter: 1053 },
+  { owner: 'king', en: 'A visitor in Udon', episode: 1080, chapter: 1053 },
   { owner: 'queen', en: 'Queen the Plague', episode: 930, chapter: 935 },
   { owner: 'queen', en: 'A pot for bait', episode: 947, chapter: 947 },
+  { owner: 'queen', en: 'Two Emperors', episode: 952, chapter: 951 },
   { owner: 'queen', en: 'A game of tag', episode: 1007, chapter: 994 },
   { owner: 'queen', en: 'The cure', episode: 1023, chapter: 1007 },
-  { owner: 'queen', en: 'Blue flames', episode: 1061, chapter: 1034 },
-  { owner: 'queen', en: 'Roots in Udon', episode: 1080, chapter: 1053 },
+  { owner: 'queen', en: 'Sanji’s choice', episode: 1057, chapter: 1031 },
+  { owner: 'queen', en: 'The last kick', episode: 1061, chapter: 1034 },
+  { owner: 'queen', en: 'A visitor in Udon', episode: 1080, chapter: 1053 },
   { owner: 'ulti', en: 'The six arrive', episode: 982, chapter: 980 },
   { owner: 'ulti', en: 'Brother and sister', episode: 990, chapter: 983 },
   { owner: 'ulti', en: 'Say it', episode: 1008, chapter: 995 },
   { owner: 'ulti', en: 'For her brother', episode: 1033, chapter: 1013 },
-  { owner: 'ulti', en: 'Zeus’s bolt', episode: 1038, chapter: 1016 },
+  { owner: 'ulti', en: 'The Live Floor', episode: 1039, chapter: 1017 },
   { owner: 'black-maria', en: 'The six arrive', episode: 982, chapter: 980 },
   { owner: 'black-maria', en: 'On her lap', episode: 989, chapter: 982 },
   { owner: 'black-maria', en: 'A web for Sanji', episode: 1013, chapter: 998 },
@@ -176,4 +195,63 @@ describe('the Wano leads’ chronicles', () => {
       )
     },
   )
+})
+
+// Every status step the group adds to a returning record (#2137, #1554):
+// held by the enemy is `captured`, freed is `alive` again.
+type Step = [status: string, episode: number, chapter: number]
+
+const CAPTURES: [owner: string, steps: Step[]][] = [
+  [
+    'sasaki',
+    [
+      ['alive', 982, 980],
+      ['captured', 989, 982],
+      ['alive', 1000, 990],
+    ],
+  ],
+  [
+    'charlotte-linlin',
+    [
+      ['captured', 947, 947],
+      ['alive', 952, 951],
+    ],
+  ],
+  [
+    'sanji',
+    [
+      ['captured', 1011, 997],
+      ['alive', 1021, 1005],
+    ],
+  ],
+  [
+    'tama',
+    [
+      ['captured', 900, 914],
+      ['alive', 905, 917],
+    ],
+  ],
+]
+
+describe('the Wano captures', () => {
+  it.each(CAPTURES)('pins $0’s capture and release', (owner, steps) => {
+    const pinned = archive
+      .datedOf(recordIn(archive, owner), 'status')
+      .map(({ gate, value }) => [
+        value,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+    expect(pinned).toStrictEqual(expect.arrayContaining(steps))
+  })
+
+  it('files Hyogoro with the Kozuki alliance at 937/940', () => {
+    const step = archive
+      .datedOf(recordIn(archive, 'hyogoro'), 'affiliation')
+      .find(({ value }) => value.en === 'Kozuki alliance')
+    expect(step?.gate).toStrictEqual({
+      revealedAtEpisode: 937,
+      revealedAtChapter: 940,
+    })
+  })
 })

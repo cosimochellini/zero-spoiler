@@ -1241,6 +1241,11 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [
         { episode: 786, value: 'alive' },
+        // Episode 947 adapts chapter 947: asleep, she is bound in seastone
+        // chains, drugged and shipped to Onigashima by Queen.
+        { episode: 947, chapter: 947, value: 'captured' },
+        // Episode 952 adapts chapter 951: Kaido has her chains removed.
+        { episode: 952, chapter: 951, value: 'alive' },
         // Ch 1050 / ep 1077: fate unresolved after the magma chamber eruption.
         { episode: 1077, chapter: 1050, value: 'unknown' },
       ],
