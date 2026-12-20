@@ -277,8 +277,8 @@ of covered entries on a list, the landing's shelves or the hub's tour is one
 block at every width (`FogRun`, #1827): a dashed band of drifting fog that says
 how many and the next thresholds. It replaced the phone fold of #1381 and #1592.
 The places index is the exception: its covered stops are one line under the open
-ones (`FogLine` in `places/-index.tsx`), because one line suits a map's index
-(owner, 2026-12-16, #2077).
+ones (`FogLine` in `src/routes/$series/$locale/places/-index.tsx`), because one
+line suits a map's index (owner, 2026-12-16, #2077).
 
 Breakpoints are `min-width` queries in rem, written where they are used; there
 is no named scale. Three exceptions: `max-width: 39.99rem` for the bottom
