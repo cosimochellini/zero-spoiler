@@ -5623,7 +5623,7 @@ export const CHRONICLE_SOURCES = {
     },
     '271:385': {
       source: 'https://onepiece.fandom.com/wiki/Episode_271',
-      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), Franky bites Spandam over Tom and Kumadori brings him down, the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
     },
     '287:402': {
       source: 'https://onepiece.fandom.com/wiki/Episode_287',
@@ -5677,7 +5677,7 @@ export const CHRONICLE_SOURCES = {
     },
     '271:385': {
       source: 'https://onepiece.fandom.com/wiki/Episode_271',
-      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), Franky bites Spandam over Tom and Kumadori brings him down, the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
     },
     '296:431': {
       source: 'https://onepiece.fandom.com/wiki/Episode_296',
@@ -5707,7 +5707,7 @@ export const CHRONICLE_SOURCES = {
     },
     '271:385': {
       source: 'https://onepiece.fandom.com/wiki/Episode_271',
-      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), Franky bites Spandam over Tom and Kumadori brings him down, the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
     },
     '273:388': {
       source: 'https://onepiece.fandom.com/wiki/Episode_273',
@@ -5747,7 +5747,7 @@ export const CHRONICLE_SOURCES = {
     },
     '272:386': {
       source: 'https://onepiece.fandom.com/wiki/Episode_272',
-      note: 'Chapters 379, 382 and 386 with episodes 267–272: Franky’s bite over Tom (379/267) first, Aokiji and the Buster Call, the punch, the deal and its technicality, the emergency call off the hook, Blueno on the roof. The “five casualties” mistake (378) and Robin calling him a coward (chapter 382 only) are left out. https://onepiece.fandom.com/wiki/Chapter_386',
+      note: 'Chapters 379, 382 and 386 with episodes 267–272: Aokiji and the Buster Call, the punch, the deal and its technicality, the emergency call off the hook, Blueno on the roof. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. The “five casualties” mistake (378) and Robin calling him a coward (chapter 382 only) are left out. https://onepiece.fandom.com/wiki/Chapter_386',
     },
     '284:399': {
       source: 'https://onepiece.fandom.com/wiki/Episode_284',
@@ -5763,7 +5763,7 @@ export const CHRONICLE_SOURCES = {
     },
     '746:801': {
       source: 'https://onepiece.fandom.com/wiki/Episode_746',
-      note: 'Chapter 801 and episode 746 (Spandam’s page cites both): CP0 agents with Lucci on Dressrosa, the search, the report that the weapons left there were all stolen, most likely by the Revolutionary Army. The underground port is a chapter detail and is left out, as are Kaku’s voice or silhouette and Spandam’s “annoying” line. The pair of Spandam’s CP0 role and affiliation. His Reverie search (chapter 1086 / episode 1120) is not in either summary and is dropped. https://onepiece.fandom.com/wiki/Chapter_801',
+      note: 'Chapter 801 and episode 746 (Spandam’s page cites both): CP0 agents with Lucci on Dressrosa after the timeskip (the story says “years later”; neither summary counts the years), the search, the report that the weapons left there were all stolen, most likely by the Revolutionary Army. The underground port is a chapter detail and is left out, as are Kaku’s voice or silhouette and Spandam’s “annoying” line. The pair of Spandam’s CP0 role and affiliation. His Reverie search (chapter 1086 / episode 1120) is not in either summary and is dropped. https://onepiece.fandom.com/wiki/Chapter_801',
     },
   },
   'jabra': {
@@ -5773,7 +5773,7 @@ export const CHRONICLE_SOURCES = {
     },
     '271:385': {
       source: 'https://onepiece.fandom.com/wiki/Episode_271',
-      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), Franky bites Spandam over Tom and Kumadori brings him down, the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
     },
     '289:406': {
       source: 'https://onepiece.fandom.com/wiki/Episode_289',
@@ -5795,7 +5795,7 @@ export const CHRONICLE_SOURCES = {
     },
     '271:385': {
       source: 'https://onepiece.fandom.com/wiki/Episode_271',
-      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), Franky bites Spandam over Tom and Kumadori brings him down, the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
     },
     '293:408': {
       source: 'https://onepiece.fandom.com/wiki/Episode_293',
@@ -5813,7 +5813,7 @@ export const CHRONICLE_SOURCES = {
     },
     '271:385': {
       source: 'https://onepiece.fandom.com/wiki/Episode_271',
-      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), Franky bites Spandam over Tom and Kumadori brings him down, the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
     },
     '293:407': {
       source: 'https://onepiece.fandom.com/wiki/Episode_293',
