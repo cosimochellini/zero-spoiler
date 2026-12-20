@@ -1149,8 +1149,8 @@ export const wanoChronicles = {
           en: 'Behind the sliding door',
         },
         body: {
-          it: 'Nelle scuole della Capitale fiorita si insegna ai bambini che lo shogun è l’eroe che ha portato la pace a Wano. Altrove, invece, un cambiavalute ubriaco ride di lui: dopo vent’anni lo shogun ha ancora paura della maledizione di una donna morta, secondo cui nove samurai torneranno per ucciderlo. Ora lo shogun dà un banchetto, e la cortigiana più famosa di Wano sta arrivando al suo castello. Lì, dietro una porta scorrevole, si vede solo la sua ombra: un corpo con molte teste di serpente.',
-          en: 'In the schools of the Flower Capital children are taught that the shogun is the hero who brought peace to Wano. Elsewhere a drunken money changer laughs at him: twenty years on, the shogun is still afraid of a dead woman’s curse, which says that nine samurai will come back to kill him. Now the shogun is giving a banquet, and the most famous courtesan in Wano is on her way to his castle. There, behind a sliding door, only his shadow shows: a body with many serpent heads.',
+          it: 'Nelle scuole della Capitale fiorita si insegna ai bambini che lo shogun è l’eroe che ha portato la pace a Wano. Altrove, invece, un cambiavalute ubriaco ride di lui: dopo vent’anni lo shogun ha ancora paura della maledizione di una donna morta, secondo cui nove samurai torneranno per ucciderlo. Ora lo shogun dà un banchetto, e la cortigiana più famosa di Wano sta arrivando al suo castello. Lì, dietro una porta scorrevole, si vede solo la sua ombra: un’ombra con più di una testa.',
+          en: 'In the schools of the Flower Capital children are taught that the shogun is the hero who brought peace to Wano. Elsewhere a drunken money changer laughs at him: twenty years on, the shogun is still afraid of a dead woman’s curse, which says that nine samurai will come back to kill him. Now the shogun is giving a banquet, and the most famous courtesan in Wano is on her way to his castle. There, behind a sliding door, only his shadow shows: a shadow with more than one head.',
         },
       },
     },

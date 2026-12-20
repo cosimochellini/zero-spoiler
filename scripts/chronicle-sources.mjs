@@ -4773,7 +4773,7 @@ export const CHRONICLE_SOURCES = {
     },
     '972:970': {
       source: 'https://onepiece.fandom.com/wiki/Episode_972',
-      note: 'Shared with Hyogoro. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
+      note: 'Shared with Kozuki Oden, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
     },
     '1023:1007': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1023',
