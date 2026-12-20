@@ -1001,8 +1001,11 @@ export const dressrosa: OnePieceSaga = {
             en: 'Samurai of Wano, in search of his son',
           },
         },
+        // Orochi's ghost story names the Nine Red Scabbards in chapter 932,
+        // episode 927.
         {
           episode: 927,
+          chapter: 932,
           value: { it: 'Nove Foderi Rossi', en: 'Nine Red Scabbards' },
         },
       ],
@@ -1086,6 +1089,17 @@ export const dressrosa: OnePieceSaga = {
           episode: 625,
           factions: ['independent'],
           value: { it: 'Ostaggio di Law', en: 'Law’s hostage' },
+        },
+        // Chapter 813, episode 764: Sanji leaves him chained inside Bege's
+        // body, and Bege leaves Zou with them both.
+        {
+          episode: 764,
+          chapter: 813,
+          factions: ['independent'],
+          value: {
+            it: 'Prigioniero di Capone Bege',
+            en: 'Capone Bege’s prisoner',
+          },
         },
         {
           episode: 795,
@@ -1240,8 +1254,11 @@ export const dressrosa: OnePieceSaga = {
         { episode: 998, chapter: 988, value: 'alive' },
       ],
       affiliation: [
+        // Momonosuke grieves his petrified father on the cart in chapter 694,
+        // episode 620.
         {
           episode: 620,
+          chapter: 694,
           factions: ['independent'],
           value: {
             it: 'Figlio di Kin’emon, a sentir lui',

@@ -57,17 +57,17 @@ const LEFT_NO_SWORDS_SOURCE = {
 
 const SNOW_WOMAN_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_613',
-  note: "Shared with Monet, unlinked in the shared text. 612 only sets the fight up; 613 holds Tashigi's accusation, the Haki-cut cheek, the wild-animal line and the vertical cut that leaves the snow body whole.",
+  note: "Shared with Monet, unlinked in the shared text. 612 only sets the fight up; 613 holds Tashigi's accusation, the Haki-cut cheek, the wild-animal line and the vertical cut that leaves the snow body whole. Pinned at chapter 687: Chapter_687 holds the same accusation, the haki-cut cheek and the wild-animal line as episode 613. https://onepiece.fandom.com/wiki/Chapter_687",
 }
 
 const STONE_GIANT_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_719',
-  note: "Shared with Pica, unlinked in the shared text. 718 is the approach only; 719 has Orlumbus' throw, the giant halved, the hunt through the falling stone and Pica's helmet opened. Second pass: the first cut is horizontal, and nothing puts it at the waist.",
+  note: 'Shared with Pica, unlinked in the shared text. Pinned at chapter 778. Chapter 778 and episode 719: Pica’s giant moves on the plateau; Riku orders everyone else to safety so that he alone is the target; to Pica’s taunts Riku answers that he will not take a life to survive (the episode: rather die than kill to rule); Orlumbus throws Zoro; the giant cut in half, the half Pica fled into cut in two, the cutting until Pica has to come out; Pica coats himself in haki, Zoro answers that it comes down to stronger haki and cuts him down in mid-air; Elizabello’s punch clears the falling stone. Left out (episode only): Zoro remembering Mihawk, the people who refuse to leave Riku, the split helmet. https://onepiece.fandom.com/wiki/Chapter_778',
 }
 
 const TOYS_HUMAN_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_677',
-  note: 'Shared with Sugar and Trebol, unlinked in the shared text. Sugar faints (ep 676); the island-wide reversal of the toys completes in 677.',
+  note: 'Shared with Sugar and Trebol, unlinked in the shared text. Pinned at chapter 743. Chapters 741–743 and episodes 674–677: Usopp runs, hears Trebol mock the dwarves who still trust him, comes back and confesses, is beaten; Sugar feeds him the Tatababasco ball, a ball of the hottest spice shaped as a grape, so the story calls it a fake grape; his face frightens her into fainting (chapter 742, episode 676); the toys turn human across the island (chapter 743, episode 677). https://onepiece.fandom.com/wiki/Chapter_743',
 }
 
 const PALACE_SHOT_SOURCE = {
@@ -82,7 +82,7 @@ const CAESAR_GATE_SOURCE = {
 
 const CHEST_SMILE_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_706',
-  note: 'Shared with Donquixote Rosinante, unlinked in the shared text. Corazon’s death and the treasure-chest scene are both explicit in this episode’s long summary — exact match.',
+  note: 'Shared with Donquixote Rosinante, unlinked in the shared text. Pinned at chapter 768, Rosinante’s record pair; the death itself is in chapter 767. Chapters 766–767 and episodes 705–706: Corazon decides to die smiling so that Law will remember him that way (chapter 766, episode 705); Law shut in a treasure chest under Calm so that no sound gets out; Doflamingo corners and shoots his brother while Corazon says Law is free of him; the crew carries off the treasure and Law slips away unseen; Corazon holds on to keep the Calm, and when he dies Law’s cries are heard at last but lost under the Marine cannons. His clumsiness is real; only the muteness was an act. https://onepiece.fandom.com/wiki/Chapter_767',
 }
 
 const GIRL_IN_FIRE_SOURCE = {
@@ -115,9 +115,14 @@ const JUST_THIS_ONCE_SOURCE = {
   note: 'Shared with Momonosuke, unlinked in the shared text. Episode_774 is the title episode (Zunesha is in its title). JP 774: Pedro 00:05:15 has heard that Gol D. Roger and Oden-sama said the same here, a great voice that could be heard but not talked with (Oden, filed 960, is left out); as five ships attack, Momonosuke relays that the elephant, guilty of a crime long ago, may only walk and obeys orders; Zunesha asks for permission just once, Luffy tells Momonosuke to say it since his voice will reach it, Momonosuke cries to it not to lose or fall and to drive Jack away, and Zunesha 00:16:11 says it understands, before its trunk throws the flagship into the air. Transcript: one blow of its own trunk. Zunesha page: Qref chap=821 ep=774 (the crime, the fleet wiped out). Chapter (#169): 821, the last event: Momonosuke orders Zunesha to drive Jack away; it answers that it understands and wipes out the fleet with one swing of its trunk (Chapter_821: Zunesha brings its leg back down into the sea, answers that it understood, and one sweep of its trunk destroys the attacking ships; Zunesha Qref chap=821 ep=774).',
 }
 
+const OFF_TO_MEET_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_764',
+  note: 'Shared with Caesar Clown, unlinked in the shared text. Chapter 813 and episode 764: when Sanji throws Nami, Chopper and Brook out, Caesar is left in chains and protests that Sanji did not free him; Sanji holds him at gunpoint; Bege speeds off Zou with both inside. Caesar’s “Capone Bege’s prisoner” affiliation step sits at this pair. Episode_764 Long Summary: Sanji asks for pen and paper, writes the note, says he must sort out this part of his heritage alone, throws Nami, Chopper and Brook out of Bege’s body, holds Caesar at gunpoint, works out that whoever made his bounty Only Alive is arranging the wedding, agrees to go if his crew is spared; Nekomamushi appears behind Bege, who flees with Sanji inside; Sanji promises to come back, and the note says he is going to meet a woman and will be back. Nekomamushi Qref chap=813 ep=764. Chapter (#169): 813 (Chapter_813 Short Summary has the note, Caesar at gunpoint, Nekomamushi and the escape). Second pass: Sanji promises to return before Bege closes his body and runs (Episode_764, Chapter_813), so the promise now comes first. https://onepiece.fandom.com/wiki/Chapter_813',
+}
+
 const DRESSROSA_PH_CAGE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_599',
-  note: 'Shared with Caesar Clown, Monet and Vergo, unlinked in all three. Chapter 673 and episode 599: Caesar lures the children back with a bag of candy; Luffy, Robin, Franky, Law, Smoker and Tashigi caged in seastone; Vergo the vice admiral heading G-5; Smoker shouting about the Marines shut outside and Vergo not caring; Vergo telling Smoker and Tashigi they will die there; Law explaining that Vergo, like him, served the broker Joker, whose real name is Donquixote Doflamingo. Left out: the hamburger (chapter only), Yarisugi and the parents on the G-5 island, Vergo being a pirate from the start (episode only). https://onepiece.fandom.com/wiki/Chapter_673',
+  note: 'Shared with Caesar Clown, Monet and Vergo, unlinked in all three. Chapter 673 and episode 599: Caesar lures the children back with a bag of candy; Luffy, Robin, Franky, Law, Smoker and Tashigi caged in seastone; Vergo the vice admiral heading G-5; Smoker shouting about the Marines shut outside and Vergo not caring; Vergo telling Smoker and Tashigi they will die there; Law explaining that Vergo, like him, served the broker Joker, whose real name is Donquixote Doflamingo. Left out: the hamburger (chapter only), Yarisugi and the parents on the G-5 island, Vergo being a pirate from the start (episode only). https://onepiece.fandom.com/wiki/Chapter_673 The last line ties Joker to Monet and Caesar too: Vergo says their boss sent Monet to watch Caesar (chapter 672, episode 598), and Caesar works for the broker Joker; this pair holds Caesar’s “Doflamingo’s employee” step and Monet’s agent step.',
 }
 
 const DRESSROSA_PH_WRONG_HEART = {
@@ -127,7 +132,7 @@ const DRESSROSA_PH_WRONG_HEART = {
 
 const DRESSROSA_PH_REUNION = {
   source: 'https://onepiece.fandom.com/wiki/Episode_622',
-  note: 'Shared with Kin’emon and Momonosuke, unlinked in both. Chapter 696 and episode 622: Brook confesses he broke Kin’emon, the shell cracks, Sanji kicks him for being alive, Momonosuke jumps into his father’s arms and is given clothes like his, the stew Momonosuke refuses out of pride, Sanji grabbing his collar, Kin’emon vouching for the cook, Momonosuke eating in tears, the ceasefire banquet. The introduction as a child from Wano is left out: his Wano origin step is at 620 with chapter 700 in the table. https://onepiece.fandom.com/wiki/Chapter_696',
+  note: 'Shared with Kin’emon and Momonosuke, unlinked in both. Chapter 696 and episode 622: Brook confesses he broke Kin’emon, the shell cracks, Sanji kicks him for being alive, Momonosuke jumps into his father’s arms and is given clothes like his, the stew Momonosuke refuses out of pride, Sanji grabbing his collar, Kin’emon vouching for the cook, Momonosuke eating in tears, the ceasefire banquet. The introduction as a child from Wano is left out: his Wano origin step is at 620 with chapter 700 in the table. https://onepiece.fandom.com/wiki/Chapter_696 The scene is beside the tanker, where the Marines draw their line.',
 }
 
 const DRESSROSA_MINION_LETTER = {
@@ -158,6 +163,11 @@ const DRESSROSA_SHIP_IN_THE_TOWER = {
 const DRESSROSA_SEASTONE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_735',
   note: 'Shared with Trebol, Diamante, Pica and Sugar, unlinked in all four. Chapter 792 and episode 735: the Marines comb Dressrosa and find the defeated officers, the order to bind them in seastone since most ate Devil Fruits, Doflamingo in seastone chains, the question about reporting to headquarters and Fujitora’s order to hold off, the lower ranks led away. Their imprisoned status steps sit at 735/792. Left out: who escaped (Bellamy in the episode, Violet and Baby 5 in the chapter) and Maynard’s broadcast (chapter only). https://onepiece.fandom.com/wiki/Chapter_792',
+}
+
+const DRESSROSA_ZOU_ASK = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_771',
+  note: 'Shared with Kin’emon and Momonosuke, unlinked in both. Chapter 819 and episode 771: the samurai say they mean to take back their country, open its borders and bring down Kaido; Kin’emon and the other retainers ask Luffy and Law for help; Luffy refuses and tells the crying Momonosuke that as their leader he must ask; Momonosuke begs Luffy to help take Kaido down; Luffy agrees and the alliance of pirates, minks and samurai is formed. Raizo, whose record opens at chapter 824, stays one of “the other retainers”; Oden is left out. Left out: the shogun as a target and Momonosuke’s reasons (the chapter has his parents’ death, the episode his retainers). https://onepiece.fandom.com/wiki/Chapter_819',
 }
 
 const DRESSROSA_THE_SPY = {
@@ -734,10 +744,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_763',
       note: 'Episode_763 Long Summary (read through the MediaWiki API, #725): two days earlier, in Brook’s account, Bege shoots Pekoms after Pekoms offers to fail the mission out of gratitude, takes Sanji, Brook, Nami, Chopper and Caesar into his body fortress, and hands Sanji the Tea Party invitation: as third son of the Vinsmoke family he is to marry Big Mom’s daughter; Caesar explains the crew would fall under Big Mom; Sanji refuses, Bege turns the fortress on the crew and says the invitation cannot be refused, and Vito whispers something that makes Sanji ask how they know. Vito (filed 785) and Pudding (filed 786) stay unnamed. Moved from the issue’s ~759–760: Brook only starts this account in 762, and the invitation lands in 763. Chapter (#169): 813, the last event, the whisper (Chapter_813 Short Summary; the invitation itself starts at the end of 812).',
     },
-    764: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_764',
-      note: 'Episode_764 Long Summary: Sanji asks for pen and paper, writes the note, says he must sort out this part of his heritage alone, throws Nami, Chopper and Brook out of Bege’s body, holds Caesar at gunpoint, works out that whoever made his bounty Only Alive is arranging the wedding, agrees to go if his crew is spared; Nekomamushi appears behind Bege, who flees with Sanji inside; Sanji promises to come back, and the note says he is going to meet a woman and will be back. Nekomamushi Qref chap=813 ep=764. Chapter (#169): 813 (Chapter_813 Short Summary has the note, Caesar at gunpoint, Nekomamushi and the escape). Second pass: Sanji promises to return before Bege closes his body and runs (Episode_764, Chapter_813), so the promise now comes first.',
-    },
+    764: OFF_TO_MEET_SOURCE,
     794: {
       source: 'https://onepiece.fandom.com/wiki/Episode_794',
       note: 'Judge defeats Sanji in their duel and Reiju treats his wounds within this same episode; 793 only covers the challenge/buildup. Ichiji and Niji are not named since their own threshold (795) is one episode later. The brother whose face Sanji smashed is Yonji: 793 shows his face being fixed (Chapter 833, pages 3-4), and Yonji opens at 784. Chapter (#169): 833. Both passes put the story at 840 only for the line where Sanji remembers the dark cell; the manga first tells the iron mask and the dungeon in chapter 840 (Sanji/History Qref chap=840 ep=803), and episode 794 adds the memory early. The line was cut in both locales, and the rest (duel, kicks only, Judge striking through his own soldier, Reiju tending him) is chapter 833 (Qref chap=833 ep=794). Raised from 833 to 837: the story names Judge, whose record opens at chapter 837.',
@@ -5613,7 +5620,7 @@ export const CHRONICLE_SOURCES = {
     '620:694': DRESSROSA_PH_WRONG_HEART,
     '621:695': {
       source: 'https://onepiece.fandom.com/wiki/Episode_621',
-      note: 'Chapter 695 and episode 621: Baby 5 and Buffalo flying off with Caesar, Usopp’s enemies with their backs turned, Kuro Kabuto eating the rubble, the shots that bring them down, Caesar staying airborne to go on alone, the seastone handcuffs closing round his neck, Law’s first step complete. His captured step is at 621/695. Dressrosa, his destination, is left unnamed: the place opens later.',
+      note: 'Chapter 695 and episode 621: Baby 5 and Buffalo flying off with Caesar, Usopp’s enemies with their backs turned, Kuro Kabuto eating the rubble, Nami’s Thunder Breed Tempo landing a direct hit on the two fliers, Usopp’s shots that bring them down, Caesar staying airborne to go on alone, the seastone handcuffs closing round his neck, Law’s first step complete. His captured step is at 621/695. Dressrosa, his destination, is left unnamed: the place opens later. https://onepiece.fandom.com/wiki/Chapter_695',
     },
     '625:697': {
       source: 'https://onepiece.fandom.com/wiki/Episode_623',
@@ -5631,6 +5638,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_843',
       note: 'Chapter 872 and episode 843: the chateau collapsing after the explosion, the alliance escaping inside Bege’s body, Bege letting them out in the north-west and giving Caesar back his heart, Caesar leaving happily, Vito reporting that the Big Mom Pirates survived, the two crews parting. His alive step is at 843/872.',
     },
+    '764:813': OFF_TO_MEET_SOURCE,
   },
   'monet': {
     '587:664': {
@@ -5656,7 +5664,7 @@ export const CHRONICLE_SOURCES = {
   'vergo': {
     '598:672': {
       source: 'https://onepiece.fandom.com/wiki/Episode_598',
-      note: 'Threshold entry. Chapter 672 and episode 598: Vergo squeezes the heart Law gave Caesar, says he and Monet were sent to watch Caesar because their boss distrusts him, stops Law’s attempt to fight back, hardens a bamboo staff with haki and strikes Law. His “Law’s old acquaintance” role step is here. Left out: the tanker from Dressrosa and “Vergo-san” (chapter only).',
+      note: 'Threshold entry. Chapter 672 and episode 598: Vergo steps out with Law’s heart in his hand, says Monet was sent in as a spy because their boss distrusts Caesar (in the chapter they sent Monet in; in the episode he and Monet were sent), squeezes the heart to stop Law fighting back, hardens a bamboo staff with haki and strikes Law. His “Law’s old acquaintance” role step is here. The heart deal itself opens at 601/675, so the story does not say how Vergo has it. Left out: the tanker from Dressrosa and “Vergo-san” (chapter only). https://onepiece.fandom.com/wiki/Chapter_672',
     },
     '599:673': DRESSROSA_PH_CAGE,
     '606:680': {
@@ -5676,7 +5684,7 @@ export const CHRONICLE_SOURCES = {
   'donquixote-rosinante': {
     '704:768': {
       source: 'https://onepiece.fandom.com/wiki/Episode_704',
-      note: 'Threshold entry. Chapters 761–766 and episodes 700–704: Corazon throwing Law into the rubbish, Doflamingo’s “biological brother”, Law stabbing him and Corazon blaming an enemy, the D name, Silent and his confession that he can talk, is a Marine and came to stop Doflamingo (Commander Qref chap=764 ep=703), the amber lead, the hospitals, the Ope Ope deal, the theft on Minion Island and the shots as he runs. His affiliation, fruit and epithet steps are all at 704.',
+      note: 'Threshold entry. Chapters 761–766 and episodes 700–704: Corazon throwing Law around (out of a window in chapter 762, into a rubbish heap in episode 701, so the story says only that he throws him), Law stabbing him and Corazon blaming an enemy, the D name, Silent and his confession that he can talk, the voyage and the hospitals, the calls to Sengoku and his answer that he is not a Marine when Law asks (chapter 765, episode 704), the Ope Ope deal, the theft on Minion Island and the shots as he runs. He never tells Law he is a Marine, and “came back” is told only at 705. His affiliation, fruit and epithet steps are all at 704. https://onepiece.fandom.com/wiki/Chapter_765',
     },
     '705:768': DRESSROSA_MINION_LETTER,
     '706': CHEST_SMILE_SOURCE,
@@ -5684,7 +5692,7 @@ export const CHRONICLE_SOURCES = {
   'kinemon': {
     '598:672': {
       source: 'https://onepiece.fandom.com/wiki/Episode_598',
-      note: 'Threshold entry. Chapter 672 and episode 598: the torso in the lake, the shark, Sanji in Nami’s body with Blue Walk, Kin’emon whole and named, his endless thanks, the burning slime, the explosion cut apart by his Foxfire Style, and the vow to save his son. His Foxfire epithet step is here.',
+      note: 'Threshold entry. Chapter 672 and episode 598: the torso in the lake, the shark, Sanji in Nami’s body with Blue Walk, out before the poison fills the whole lake (it is already in the water), Kin’emon whole and named, his endless thanks, the burning slime, the explosion cut apart by his Foxfire Style, and the vow to save his son. His Foxfire epithet step is here. https://onepiece.fandom.com/wiki/Chapter_672',
     },
     '618:692': {
       source: 'https://onepiece.fandom.com/wiki/Episode_618',
@@ -5699,7 +5707,7 @@ export const CHRONICLE_SOURCES = {
     '910': GIRL_IN_FIRE_SOURCE,
     '927:932': {
       source: 'https://onepiece.fandom.com/wiki/Episode_927',
-      note: 'Chapter 932 and episode 927: at the banquet Orochi retells the ghost story, Toki’s prophecy that the Nine Red Scabbards return after twenty years to restore the Kozuki, his suspicion that Kin’emon is behind the intruders, the guests holding in laughter, Toko laughing. His Nine Red Scabbards affiliation step is at 927 with chapter 935 in the table. Toki stays “Oden’s wife”: her record opens at 963/966. The slap is Orochi’s own story at 928/933.',
+      note: 'Chapter 932 and episode 927: at the banquet Orochi retells the ghost story, the prophecy that the Nine Red Scabbards return after twenty years to restore the Kozuki, his suspicion that Kin’emon is behind the intruders, the guests holding in laughter, Toko laughing. His Nine Red Scabbards affiliation step is pinned here at 927/932. Oden’s record opens at 960/960 and Toki’s at 963/966, so they are “their lord” and “his widow”. The slap is Orochi’s own story at 928/933. https://onepiece.fandom.com/wiki/Chapter_932',
     },
     '961:961': MOUNTAIN_GOD_SOURCE,
     '977:974': DRESSROSA_THE_SPY,
@@ -5707,6 +5715,11 @@ export const CHRONICLE_SOURCES = {
     '1035:1014': ODEN_FACE_SOURCE,
     '1036:1015': DRESSROSA_LAST_STAND,
     '1085:1057': DRESSROSA_THE_FLAG,
+    '771:819': DRESSROSA_ZOU_ASK,
+    '995:986': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_995',
+      note: 'Chapter 986 and episode 995 (with episode 994): Kin’emon and Denjiro reach the rear entrance and the other Scabbards, still grieving Kanjuro (tears in the chapter, hurt by his betrayal in the episode); they burst onto the stage behind Kaido after Momonosuke gives his name; Izo disarms King; the nine charge shouting “Sunacchi” and cut into Kaido, forcing him off the stage. Left out: Nekomamushi’s blow (on the kanabo in the chapter, on Jack in the episode), Queen’s announcement (episode only) and the stabs that come in chapter 987. https://onepiece.fandom.com/wiki/Chapter_986',
+    },
   },
   'momonosuke': {
     '609:685': {
@@ -5744,6 +5757,19 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapter 1054 and episode 1081: Ryokugyu walking on the Flower Capital, the Scabbards blocking him, his wooden form, Momonosuke and Yamato arriving and overwhelmed. Chapter 1055 and episode 1082: Momonosuke telling Yamato not to interfere, brought down, his Bolo Breath burning the wooden body. Ryokugyu’s fruit step is 1081. Left out: Raizo stabbed and the refusal to call Luffy (chapter only), remembering Luffy (episode only).',
     },
     '1085:1057': DRESSROSA_THE_FLAG,
+    '771:819': DRESSROSA_ZOU_ASK,
+    '611:692': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_611',
+      note: 'Chapter 685 and episode 611: in the scrap heap the small dragon introduces himself to Luffy as Momonosuke, ten days without food, his story (the boat, keeping apart from the children, refusing the candy, the Devil Fruit he found and ate, the dragon before Caesar’s men), Luffy telling him he can turn back, the five-year line he overheard, the climb. The story sits at chapter 692, the chapter his fruit step (episode 611) has in the table, so the fruit is not told early. https://onepiece.fandom.com/wiki/Chapter_685',
+    },
+    '1047:1023': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1047',
+      note: 'Chapter 1023 and episode 1047: the Heart Pirates panic at a dragon like Kaido, Luffy knows it is Momonosuke, Shinobu says she aged his body by twenty years at his request (the episode: to 28), Luffy says it is time to take Wano back together. Shinobu’s fruit step is at 916. Left out: Shinobu’s tears at whom he now resembles (chapter only). https://onepiece.fandom.com/wiki/Chapter_1023',
+    },
+    '1077:1049': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1077',
+      note: 'Chapter 1049 and episodes 1074–1077 (with chapter 1048): Momonosuke told to move Onigashima, his doubt, Kaido’s flame clouds failing, the island falling, his own flame clouds at last, Luffy’s punch driving Kaido into the ground, Onigashima set down safely near the Flower Capital (episode 1077), and both of them resting (passed out in the chapter). Left out: what drives him on (his family in the chapter, his people’s suffering in the episode). https://onepiece.fandom.com/wiki/Chapter_1049',
+    },
   },
   'diamante': {
     '633:709': {
@@ -5761,6 +5787,10 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapters 776–777 and episode 717: the spiked steel rain, the boast about killing Scarlett, Kyros’s final blow, Diamante falling on Scarlett’s grave marker, Rebecca running to her father, the people rejoicing. Left out: the broken sword, “ball of stupidity” and the cut umbrella (episode only in the summaries), and Viola’s report (her name traps).',
     },
     '735:792': DRESSROSA_SEASTONE,
+    '676:742': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_676',
+      note: 'Chapter 742 and episode 676: Scarlett shot some days after the invasion while getting food for Rebecca (the chapter shows an unseen assailant, the episode Diamante); in the colosseum, as Burgess’s blows threaten the foundations, Diamante tells Rebecca he shot her mother and she freezes. Kyros’s record opens at 675/742 and Scarlett’s at 651/742, so both may be named. Left out: Bartolomeo guarding her on Sabo’s word (chapter only). https://onepiece.fandom.com/wiki/Chapter_742',
+    },
   },
   'pica': {
     '652:722': LEFT_NO_SWORDS_SOURCE,
@@ -5779,6 +5809,10 @@ export const CHRONICLE_SOURCES = {
     },
     '719': STONE_GIANT_SOURCE,
     '735:792': DRESSROSA_SEASTONE,
+    '680:745': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_680',
+      note: 'Chapters 744–745 and episodes 679–680: Doflamingo orders Pica to throw his enemies out of the palace; the stone shifts and giant stone hands throw Luffy, Viola, Kyros, Law and Riku out, and Luffy’s balloon breaks the fall; the Birdcage closes; Pica merges with the land, the palace moving and the SMILE factory and the flower field rising. Left out: the clone’s head in Pica’s hand and Doflamingo’s words to Riku about ten years ago (the summaries differ). https://onepiece.fandom.com/wiki/Chapter_745',
+    },
   },
   'sugar': {
     '663:731': {
@@ -5791,6 +5825,10 @@ export const CHRONICLE_SOURCES = {
     '677': TOYS_HUMAN_SOURCE,
     '697:758': PALACE_SHOT_SOURCE,
     '735:792': DRESSROSA_SEASTONE,
+    '676:742': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_676',
+      note: 'Chapter 742 and episode 676: when the Donquixote family takes the palace, Kyros tries to save the captured Riku, cuts off his own leg, Sugar turns him into a toy, and he still escapes with Riku, who no longer remembers him. Left out: the offer to join Doflamingo and whether he lunges or runs (they differ). https://onepiece.fandom.com/wiki/Chapter_742',
+    },
   },
   'trebol': {
     '632:708': {

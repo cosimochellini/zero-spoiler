@@ -3,6 +3,7 @@ import type { Dated, Story, Timeline } from '~/data/types'
 /** Zoro and Tashigi beat Monet: Roronoa Zoro, Monet. */
 export const SNOW_WOMAN = {
   episode: 613,
+  chapter: 687,
   value: {
     title: { it: 'La donna di neve', en: 'The snow woman' },
     body: {
@@ -15,11 +16,12 @@ export const SNOW_WOMAN = {
 /** Zoro cuts Pica’s giant down: Roronoa Zoro, Pica. */
 export const STONE_GIANT = {
   episode: 719,
+  chapter: 778,
   value: {
     title: { it: 'Il gigante di pietra', en: 'The stone giant' },
     body: {
-      it: 'Pica raccoglie la pietra di tutto il paese in un corpo solo e lo cammina verso l’altopiano dove il vecchio re e la sua gente hanno scelto di non scappare. [[orlumbus|Orlumbus]] lancia Zoro in aria. Tre spade e due mani annerite: taglia il gigante in due a metà, poi dimezza quello che resta, poi insegue l’uomo dentro la roccia che cade, il braccio, le dita, ancora il braccio, finché Pica non deve farsi vedere. Zoro ricorda la sconfitta contro [[dracule-mihawk|Mihawk]], e gli apre l’elmo.',
-      en: 'Pica gathers the stone of the whole country into one body and walks it at the plateau where the old king and his people have decided not to run. [[orlumbus|Orlumbus]] throws Zoro into the air. Three swords and both hands blackened: he cuts the giant in half across the middle, halves what is left, then hunts the man himself through the falling rock — the arm, the fingers, the arm again — until Pica has to show his face. Zoro remembers losing to [[dracule-mihawk|Mihawk]], and opens his helmet.',
+      it: 'Il gigante di pietra di Pica avanza verso l’altopiano dove il re [[riku-doldo-iii|Riku]] ha ordinato a tutti gli altri di mettersi in salvo, perché il bersaglio sia soltanto lui. Quando Pica lo deride, Riku risponde che non toglierà una vita per salvare la propria. [[orlumbus|Orlumbus]] scaglia Zoro contro il gigante. Con le lame coperte di haki, Zoro taglia in due il corpo di pietra, poi la metà in cui Pica si è rifugiato, e continua a tagliare finché Pica non è costretto a uscire. Pica si ricopre di haki e giura che Zoro non può tagliarlo; Zoro risponde che conta solo quale haki è più forte, e lo abbatte in volo. Il pugno di [[elizabello-ii|Elizabello]] spazza via quello che resta della pietra.',
+      en: 'Pica’s stone giant marches on the plateau where King [[riku-doldo-iii|Riku]] has ordered everyone else to safety, so that he alone is the target. When Pica mocks him, Riku answers that he will not take a life to save his own. [[orlumbus|Orlumbus]] hurls Zoro at the giant. With his blades coated in haki, Zoro cuts the stone body in half, then cuts in two the half Pica has fled into, and keeps cutting until Pica has to come out. Pica coats himself in haki and swears Zoro cannot cut him; Zoro answers that it comes down to whose haki is stronger, and cuts him down in mid-air. [[elizabello-ii|Elizabello]]’s punch blows away what is left of the stone.',
     },
   },
 } satisfies Dated<Story>
@@ -27,14 +29,15 @@ export const STONE_GIANT = {
 /** Usopp makes Sugar faint: Usopp, Sugar, Trebol. */
 export const TOYS_HUMAN = {
   episode: 677,
+  chapter: 743,
   value: {
     title: {
       it: 'I giocattoli tornano umani',
       en: 'The toys turn human again',
     },
     body: {
-      it: 'A Dressrosa i nani lo credono l’eroe venuto a salvarli, e lui glielo lascia credere, come sempre. Il piano è far mangiare a Sugar un frutto piccantissimo: se sviene, ogni giocattolo è libero, e i giocattoli un tempo erano persone dimenticate da chiunque le amasse. Il piano fallisce, i nani cadono e [[nico-robin|Nico Robin]] diventa un giocattolo. Usop scappa. Poi sente Trebol deriderli mentre loro continuano a credere in lui, torna indietro, confessa ogni bugia e attacca. Viene pestato. Sugar gli spinge il frutto in bocca, e la smorfia che gli deforma la faccia la spaventa a tal punto che sviene: in tutta l’isola i giocattoli tornano umani.',
-      en: 'In Dressrosa the dwarves take him for the hero who has come to save them, and he lets them, as always. The plan is to make Sugar eat a searing-hot fruit: if she passes out, every toy is freed, and the toys were once people forgotten by all who loved them. The plan fails, the dwarves fall and [[nico-robin|Nico Robin]] becomes a toy. Usopp runs. Then he hears Trebol mock them while they still believe in him, turns back, confesses every lie and attacks. He is beaten flat. Sugar shoves the fruit into his mouth, and the grimace that twists his face frightens her so badly she faints: across the island, the toys turn human again.',
+      it: 'A Dressrosa i nani lo credono l’eroe venuto a salvarli, e lui glielo lascia credere, come sempre. Il piano è far mangiare a Sugar un finto acino di spezia piccantissima: se sviene, ogni giocattolo è libero, e i giocattoli un tempo erano persone dimenticate da chiunque le amasse. Il piano fallisce, i nani cadono e [[nico-robin|Nico Robin]] diventa un giocattolo. Usop scappa. Poi sente Trebol deriderli mentre loro continuano a credere in lui, torna indietro, confessa ogni bugia e attacca. Viene pestato. Sugar gli spinge in bocca il finto acino, e la smorfia che gli deforma la faccia la spaventa a tal punto che sviene: in tutta l’isola i giocattoli tornano umani.',
+      en: 'In Dressrosa the dwarves take him for the hero who has come to save them, and he lets them, as always. The plan is to make Sugar eat a fake grape of searing-hot spice: if she passes out, every toy is freed, and the toys were once people forgotten by all who loved them. The plan fails, the dwarves fall and [[nico-robin|Nico Robin]] becomes a toy. Usopp runs. Then he hears Trebol mock them while they still believe in him, turns back, confesses every lie and attacks. He is beaten flat. Sugar shoves the fake grape into his mouth, and the grimace that twists his face frightens her so badly she faints: across the island, the toys turn human again.',
     },
   },
 } satisfies Dated<Story>
@@ -48,6 +51,19 @@ export const PALACE_SHOT = {
     body: {
       it: 'Con [[viola|Viola]] a guidare la mira, Usop punta contro Sugar attraverso una finestra del palazzo. Lei sta per raggiungere [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]]. Poco prima di tirare, Usop percepisce dove si trovano tutti e tre. Il suo tiro porta il disegno di [[kanjuro|Kanjuro]] che riproduce la faccia che ha già spaventato Sugar. Lei lo vede e perde di nuovo i sensi.',
       en: 'With [[viola|Viola]] guiding his aim, Usopp lines up a shot at Sugar through a palace window. She is about to reach [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]]. Just before he fires, he senses where all three are. His shot carries [[kanjuro|Kanjuro]]’s drawing of the face that frightened Sugar before. She sees it and passes out again.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Sanji leaves Zou inside Bege, Caesar with him: Sanji, Caesar Clown. */
+export const OFF_TO_MEET = {
+  episode: 764,
+  chapter: 813,
+  value: {
+    title: { it: 'Va a incontrare una donna', en: 'Off to meet a woman' },
+    body: {
+      it: 'Sanji chiede a Bege carta e penna, scrive un biglietto e lo dà a [[nami|Nami]]: deve sistemare da solo una questione di famiglia. Poi getta i compagni incatenati fuori dal corpo di [[capone-bege|Bege]], lasciando in catene soltanto Caesar, e punta una pistola alla testa di Caesar. Ha capito tutto: chi ha reso la sua taglia valida solo da vivo è chi organizza il matrimonio, quindi gli uomini di Bege non possono toccarlo. Andrà, se la sua ciurma viene risparmiata. Alle spalle di Bege compare [[nekomamushi|Gatto-vipera]]. Sanji promette di tornare, e Bege fugge con lui e Caesar dentro di sé. Il biglietto dice che va a incontrare una donna, e che tornerà.',
+      en: 'Sanji asks Bege for pen and paper, writes a note and gives it to [[nami|Nami]]: he must settle a matter of his family alone. Then he throws his chained crewmates out of [[capone-bege|Bege]]’s body, leaving only Caesar in chains, and holds a gun to Caesar’s head. He has worked it out: whoever made his bounty valid only alive is the one arranging the wedding, so Bege’s men cannot touch him. He will go, if his crew is spared. [[nekomamushi|Nekomamushi]] appears behind Bege. Sanji promises to come back, and Bege runs, with Sanji and Caesar inside him. His note says he is going to meet a woman, and will be back.',
     },
   },
 } satisfies Dated<Story>
@@ -1543,17 +1559,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 764,
-      chapter: 813,
-      value: {
-        title: { it: 'Va a incontrare una donna', en: 'Off to meet a woman' },
-        body: {
-          it: 'Sanji chiede a Bege carta e penna, scrive un biglietto e lo dà a [[nami|Nami]]: deve sistemare da solo una questione di famiglia. Poi getta i compagni incatenati fuori dal corpo di [[capone-bege|Bege]] e punta una pistola alla testa di [[caesar-clown|Caesar]]. Ha capito tutto: chi ha reso la sua taglia valida solo da vivo è chi organizza il matrimonio, quindi gli uomini di Bege non possono toccarlo. Andrà, se la sua ciurma viene risparmiata. Alle spalle di Bege compare [[nekomamushi|Gatto-vipera]]. Sanji promette di tornare, e Bege fugge con lui dentro di sé. Il biglietto dice che va a incontrare una donna, e che tornerà.',
-          en: 'Sanji asks Bege for pen and paper, writes a note and gives it to [[nami|Nami]]: he must settle a matter of his family alone. Then he throws his chained crewmates out of [[capone-bege|Bege]]’s body and holds a gun to [[caesar-clown|Caesar]]’s head. He has worked it out: whoever made his bounty valid only alive is the one arranging the wedding, so Bege’s men cannot touch him. He will go, if his crew is spared. [[nekomamushi|Nekomamushi]] appears behind Bege. Sanji promises to come back, and Bege runs with him inside. His note says he is going to meet a woman, and will be back.',
-        },
-      },
-    },
+    OFF_TO_MEET,
     {
       episode: 794,
       chapter: 837,

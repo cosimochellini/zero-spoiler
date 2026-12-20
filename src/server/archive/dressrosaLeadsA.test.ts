@@ -45,6 +45,12 @@ const STORIES = [
     chapter: 697,
   },
   { owner: 'caesar-clown', en: 'Back on board', episode: 655, chapter: 724 },
+  {
+    owner: 'caesar-clown',
+    en: 'Off to meet a woman',
+    episode: 764,
+    chapter: 813,
+  },
   { owner: 'caesar-clown', en: 'Big Mom’s money', episode: 795, chapter: 834 },
   {
     owner: 'caesar-clown',
@@ -56,7 +62,7 @@ const STORIES = [
   { owner: 'monet', en: 'Notes on Law', episode: 592, chapter: 666 },
   { owner: 'monet', en: 'Joker’s real name', episode: 599, chapter: 673 },
   { owner: 'monet', en: 'The Biscuits Room', episode: 612, chapter: 686 },
-  { owner: 'monet', en: 'The snow woman', episode: 613, chapter: 692 },
+  { owner: 'monet', en: 'The snow woman', episode: 613, chapter: 687 },
   { owner: 'monet', en: 'The last call', episode: 619, chapter: 693 },
   { owner: 'monet', en: 'The wrong heart', episode: 620, chapter: 694 },
   { owner: 'vergo', en: 'An old acquaintance', episode: 598, chapter: 672 },
@@ -86,7 +92,7 @@ const STORIES = [
     owner: 'donquixote-rosinante',
     en: 'The chest and Corazon’s smile',
     episode: 706,
-    chapter: 795,
+    chapter: 768,
   },
   { owner: 'kinemon', en: 'Foxfire', episode: 598, chapter: 672 },
   { owner: 'kinemon', en: 'Turned to stone', episode: 618, chapter: 692 },
@@ -98,6 +104,7 @@ const STORIES = [
     chapter: 755,
   },
   { owner: 'kinemon', en: 'Never handed over', episode: 768, chapter: 817 },
+  { owner: 'kinemon', en: 'Ask it yourself', episode: 771, chapter: 819 },
   {
     owner: 'kinemon',
     en: 'The girl left in the fire',
@@ -107,6 +114,7 @@ const STORIES = [
   { owner: 'kinemon', en: 'The ghost story', episode: 927, chapter: 932 },
   { owner: 'kinemon', en: 'The Mountain God', episode: 961, chapter: 961 },
   { owner: 'kinemon', en: 'The spy', episode: 977, chapter: 974 },
+  { owner: 'kinemon', en: 'Sunacchi', episode: 995, chapter: 986 },
   { owner: 'kinemon', en: 'Her left arm', episode: 1006, chapter: 994 },
   { owner: 'kinemon', en: 'Oden’s face', episode: 1035, chapter: 1014 },
   { owner: 'kinemon', en: 'Call me father', episode: 1036, chapter: 1015 },
@@ -119,12 +127,19 @@ const STORIES = [
   { owner: 'momonosuke', en: 'The secret room', episode: 609, chapter: 685 },
   {
     owner: 'momonosuke',
+    en: 'Ten days without food',
+    episode: 611,
+    chapter: 692,
+  },
+  {
+    owner: 'momonosuke',
     en: 'The dragon on the cart',
     episode: 620,
     chapter: 694,
   },
   { owner: 'momonosuke', en: 'Father and son', episode: 622, chapter: 696 },
   { owner: 'momonosuke', en: 'Never handed over', episode: 768, chapter: 817 },
+  { owner: 'momonosuke', en: 'Ask it yourself', episode: 771, chapter: 819 },
   { owner: 'momonosuke', en: 'Just this once', episode: 774, chapter: 821 },
   {
     owner: 'momonosuke',
@@ -136,7 +151,19 @@ const STORIES = [
   { owner: 'momonosuke', en: 'His true name', episode: 995, chapter: 986 },
   { owner: 'momonosuke', en: 'The chains break', episode: 998, chapter: 988 },
   { owner: 'momonosuke', en: 'Call me father', episode: 1036, chapter: 1015 },
+  {
+    owner: 'momonosuke',
+    en: 'Twenty years older',
+    episode: 1047,
+    chapter: 1023,
+  },
   { owner: 'momonosuke', en: 'The bite', episode: 1050, chapter: 1026 },
+  {
+    owner: 'momonosuke',
+    en: 'Onigashima comes down',
+    episode: 1077,
+    chapter: 1049,
+  },
   { owner: 'momonosuke', en: 'The new shogun', episode: 1078, chapter: 1051 },
   { owner: 'momonosuke', en: 'Dragon fire', episode: 1082, chapter: 1055 },
   {
@@ -154,6 +181,12 @@ const STORIES = [
   },
   { owner: 'diamante', en: 'In a single night', episode: 660, chapter: 728 },
   { owner: 'diamante', en: 'A blunt sword', episode: 672, chapter: 739 },
+  {
+    owner: 'diamante',
+    en: 'The man who shot her mother',
+    episode: 676,
+    chapter: 742,
+  },
   { owner: 'diamante', en: 'Scarlett’s grave', episode: 717, chapter: 777 },
   {
     owner: 'diamante',
@@ -169,9 +202,10 @@ const STORIES = [
   },
   { owner: 'pica', en: 'In a single night', episode: 660, chapter: 728 },
   { owner: 'pica', en: 'Walls that move', episode: 670, chapter: 740 },
+  { owner: 'pica', en: 'Out of the palace', episode: 680, chapter: 745 },
   { owner: 'pica', en: 'A high voice', episode: 683, chapter: 747 },
   { owner: 'pica', en: 'The old king', episode: 718, chapter: 777 },
-  { owner: 'pica', en: 'The stone giant', episode: 719, chapter: 795 },
+  { owner: 'pica', en: 'The stone giant', episode: 719, chapter: 778 },
   { owner: 'pica', en: 'Seastone for the family', episode: 735, chapter: 792 },
   { owner: 'sugar', en: 'A girl to beat', episode: 663, chapter: 731 },
   { owner: 'sugar', en: 'The underground port', episode: 664, chapter: 732 },
@@ -182,11 +216,12 @@ const STORIES = [
     episode: 672,
     chapter: 739,
   },
+  { owner: 'sugar', en: 'The toy that got away', episode: 676, chapter: 742 },
   {
     owner: 'sugar',
     en: 'The toys turn human again',
     episode: 677,
-    chapter: 755,
+    chapter: 743,
   },
   { owner: 'sugar', en: 'A shot into the palace', episode: 697, chapter: 758 },
   { owner: 'sugar', en: 'Seastone for the family', episode: 735, chapter: 792 },
@@ -215,7 +250,7 @@ const STORIES = [
     owner: 'trebol',
     en: 'The toys turn human again',
     episode: 677,
-    chapter: 755,
+    chapter: 743,
   },
   { owner: 'trebol', en: 'Holding Law down', episode: 699, chapter: 760 },
   { owner: 'trebol', en: 'Thirty years of family', episode: 724, chapter: 782 },
@@ -257,7 +292,7 @@ describe('the Punk Hazard and Donquixote family chronicles', () => {
 
 // Every status step the group holds, each told by a story at its own pair
 // (#2135, #1554): held by an enemy is `captured`, freed is `alive` again.
-type Step = [status: string, episode: number, chapter: number]
+type Step = [value: string, episode: number, chapter: number]
 
 const STATUSES: [owner: string, steps: Step[]][] = [
   [
@@ -320,7 +355,41 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   ],
 ]
 
-describe('the Punk Hazard and Donquixote family statuses', () => {
+// The affiliation steps this group pins or adds: Caesar passes from Law to
+// Bege at Zou (764/813), and Kin’emon’s and Momonosuke’s steps sit at the
+// chapters their stories tell (927/932, 620/694).
+const AFFILIATIONS: [owner: string, steps: Step[]][] = [
+  [
+    'caesar-clown',
+    [
+      ['Punk Hazard, master of the laboratory', 588, 664],
+      [
+        'Punk Hazard, master of the laboratory; Doflamingo’s employee',
+        599,
+        673,
+      ],
+      ['Law’s hostage', 625, 700],
+      ['Capone Bege’s prisoner', 764, 813],
+      ['Big Mom’s prisoner', 795, 837],
+    ],
+  ],
+  [
+    'kinemon',
+    [
+      ['Samurai of Wano, in search of his son', 598, 673],
+      ['Nine Red Scabbards', 927, 932],
+    ],
+  ],
+  [
+    'momonosuke',
+    [
+      ['Kin’emon’s son, so he says', 620, 694],
+      ['Kozuki Momonosuke, heir of Wano', 768, 817],
+    ],
+  ],
+]
+
+describe('the Punk Hazard and Donquixote family steps', () => {
   it.each(STATUSES)(
     'pins every status step $0 holds, in order',
     (owner, steps) => {
@@ -328,6 +397,20 @@ describe('the Punk Hazard and Donquixote family statuses', () => {
         .datedOf(recordIn(archive, owner), 'status')
         .map(({ gate, value }) => [
           value,
+          gate.revealedAtEpisode,
+          gate.revealedAtChapter,
+        ])
+      expect(pinned).toStrictEqual(steps)
+    },
+  )
+
+  it.each(AFFILIATIONS)(
+    'pins every affiliation step $0 holds, in order',
+    (owner, steps) => {
+      const pinned = archive
+        .datedOf(recordIn(archive, owner), 'affiliation')
+        .map(({ gate, value }) => [
+          value.en,
           gate.revealedAtEpisode,
           gate.revealedAtChapter,
         ])

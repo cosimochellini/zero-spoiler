@@ -2,6 +2,7 @@ import type { Dated, Story, Timeline } from '~/data/types'
 
 import {
   CAESAR_GATE,
+  OFF_TO_MEET,
   PALACE_SHOT,
   SNOW_WOMAN,
   STONE_GIANT,
@@ -39,8 +40,8 @@ const PH_CAGE = {
   value: {
     title: { it: 'Il vero nome di Joker', en: 'Joker’s real name' },
     body: {
-      it: 'Caesar Clown riporta al laboratorio i bambini fuggiti attirandoli con un sacco di caramelle, mentre i suoi prigionieri stanno in gabbia, legati con l’agalmatolite: [[monkey-d-luffy|Rufy]], [[nico-robin|Robin]], [[franky|Franky]], [[trafalgar-law|Law]], [[smoker|Smoker]] e [[tashigi|Tashigi]]. Fuori dalle sbarre ci sono Monet e Vergo, il viceammiraglio che comanda la base G-5. Smoker grida che i Marine chiusi fuori moriranno; a Vergo non importa, e dice a Smoker e Tashigi che, ora che sanno chi è, moriranno qui. Law spiega: Vergo lavora per un mediatore della malavita chiamato Joker, come un tempo Law stesso, e il vero nome di Joker è [[donquixote-doflamingo|Donquijote Do Flamingo]].',
-      en: 'Caesar Clown lures the runaway children back to the laboratory with a sack of candy, while his prisoners sit in a cage, bound in seastone: [[monkey-d-luffy|Luffy]], [[nico-robin|Robin]], [[franky|Franky]], [[trafalgar-law|Law]], [[smoker|Smoker]] and [[tashigi|Tashigi]]. Outside the bars stand Monet and Vergo, the vice admiral who commands the G-5 base. Smoker shouts that the Marines shut outside will die; Vergo does not care, and tells Smoker and Tashigi that, now they know who he is, they will die here. Law explains: Vergo works for an underworld broker called Joker, as Law once did himself, and Joker’s real name is [[donquixote-doflamingo|Donquixote Doflamingo]].',
+      it: 'Caesar Clown riporta al laboratorio i bambini fuggiti attirandoli con un sacco di caramelle, mentre i suoi prigionieri stanno in gabbia, legati con l’agalmatolite: [[monkey-d-luffy|Rufy]], [[nico-robin|Robin]], [[franky|Franky]], [[trafalgar-law|Law]], [[smoker|Smoker]] e [[tashigi|Tashigi]]. Fuori dalle sbarre ci sono Monet e Vergo, il viceammiraglio che comanda la base G-5. Smoker grida che i Marine chiusi fuori moriranno; a Vergo non importa, e dice a Smoker e Tashigi che, ora che sanno chi è, moriranno qui. Law spiega: Vergo lavora per un mediatore della malavita chiamato Joker, come un tempo Law stesso, e Joker è il capo che ha mandato Monet a sorvegliare Caesar e l’uomo per cui Caesar lavora: il suo vero nome è [[donquixote-doflamingo|Donquijote Do Flamingo]].',
+      en: 'Caesar Clown lures the runaway children back to the laboratory with a sack of candy, while his prisoners sit in a cage, bound in seastone: [[monkey-d-luffy|Luffy]], [[nico-robin|Robin]], [[franky|Franky]], [[trafalgar-law|Law]], [[smoker|Smoker]] and [[tashigi|Tashigi]]. Outside the bars stand Monet and Vergo, the vice admiral who commands the G-5 base. Smoker shouts that the Marines shut outside will die; Vergo does not care, and tells Smoker and Tashigi that, now they know who he is, they will die here. Law explains: Vergo works for an underworld broker called Joker, as Law once did himself, and Joker, the boss who sent Monet to watch Caesar and the man Caesar answers to, is really [[donquixote-doflamingo|Donquixote Doflamingo]].',
     },
   },
 } satisfies Dated<Story>
@@ -65,8 +66,8 @@ const PH_REUNION = {
   value: {
     title: { it: 'Padre e figlio', en: 'Father and son' },
     body: {
-      it: 'Sulla petroliera [[brook|Brook]] confessa di aver rotto il corpo pietrificato del samurai. Il guscio si crepa e Kin’emon ne esce vivo; [[sanji|Sanji]] lo prende a calci perché non è morto come doveva. Momonosuke, di nuovo bambino, gli salta in braccio, e riceve un abito come quello del padre. Quando Sanji gli serve lo stufato, l’orgoglio gli fa dire che non ha fame, e Sanji lo afferra per il colletto: il cibo non si spreca. Kin’emon sta già mangiando, e dice al figlio che del cuoco ci si può fidare. Momonosuke mangia piangendo, mentre pirati, Marine e bambini si mettono in fila per il banchetto.',
-      en: 'On the tanker [[brook|Brook]] confesses that he has broken the samurai’s petrified body. The shell cracks, and Kin’emon climbs out alive; [[sanji|Sanji]] kicks him for not being dead as he was supposed to be. Momonosuke, a boy again, leaps into his father’s arms and is given clothes like his. When Sanji serves him stew, his pride makes him say he is not hungry, and Sanji grabs him by the collar: nobody wastes food. Kin’emon is already eating, and tells his son the cook can be trusted. Momonosuke eats, crying, while pirates, Marines and children line up for the banquet.',
+      it: 'Accanto alla petroliera [[brook|Brook]] confessa di aver rotto il corpo pietrificato del samurai. Il guscio si crepa e Kin’emon ne esce vivo; [[sanji|Sanji]] lo prende a calci perché non è morto come doveva. Momonosuke, di nuovo bambino, gli salta in braccio, e riceve un abito come quello del padre. Quando Sanji gli serve lo stufato, l’orgoglio gli fa dire che non ha fame, e Sanji lo afferra per il colletto: il cibo non si spreca. Kin’emon sta già mangiando, e dice al figlio che del cuoco ci si può fidare. Momonosuke mangia piangendo, mentre pirati, Marine e bambini si mettono in fila per il banchetto.',
+      en: 'Beside the tanker [[brook|Brook]] confesses that he has broken the samurai’s petrified body. The shell cracks, and Kin’emon climbs out alive; [[sanji|Sanji]] kicks him for not being dead as he was supposed to be. Momonosuke, a boy again, leaps into his father’s arms and is given clothes like his. When Sanji serves him stew, his pride makes him say he is not hungry, and Sanji grabs him by the collar: nobody wastes food. Kin’emon is already eating, and tells his son the cook can be trusted. Momonosuke eats, crying, while pirates, Marines and children line up for the banquet.',
     },
   },
 } satisfies Dated<Story>
@@ -148,6 +149,19 @@ const SEASTONE_FOR_THE_FAMILY = {
     body: {
       it: 'Dopo la sconfitta di [[donquixote-doflamingo|Do Flamingo]], la Marina perlustra Dressrosa in cerca della sua ciurma e trova a uno a uno gli ufficiali sconfitti. Quasi tutti hanno mangiato un frutto del diavolo, e ai soldati viene ordinato di legarli con l’agalmatolite; Do Flamingo stesso finisce avvolto in catene di agalmatolite. Un Marine chiede se il quartier generale è stato avvertito, e un altro risponde che l’ammiraglio [[issho|Fujitora]] ha ordinato di aspettare a fare rapporto. Intanto i ranghi più bassi della famiglia vengono portati via.',
       en: 'After [[donquixote-doflamingo|Doflamingo]]’s defeat, the Marines comb Dressrosa for his crew and find the defeated officers one by one. Most of them have eaten Devil Fruits, so the soldiers are told to bind them in seastone, and Doflamingo himself is wrapped in seastone chains. One Marine asks whether headquarters has been told, and another answers that Admiral [[issho|Fujitora]] has ordered them to hold off on the report. Meanwhile the family’s lower ranks are led away.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The samurai ask the Straw Hats for help: Kin’emon, Momonosuke. */
+const ZOU_ASK = {
+  episode: 771,
+  chapter: 819,
+  value: {
+    title: { it: 'Chiedilo tu', en: 'Ask it yourself' },
+    body: {
+      it: 'A Zou i samurai dicono finalmente perché sono venuti: vogliono riprendersi il loro paese, aprirne i confini e abbattere [[kaido|Kaido]]. Kin’emon e gli altri vassalli chiedono aiuto a [[monkey-d-luffy|Rufy]] e a [[trafalgar-law|Law]]. Tra lo stupore di tutti Rufy rifiuta, e dice a Momonosuke, che piange, che se è lui il loro capo è lui che deve chiedere. Momonosuke si fa avanti e supplica Rufy di aiutarlo ad abbattere Kaido. Rufy accetta, e pirati, visoni e samurai si uniscono in un’unica alleanza.',
+      en: 'On Zou the samurai say at last why they came: they mean to take back their country, open its borders and bring down [[kaido|Kaido]]. Kin’emon and the other retainers ask [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] for help. To everyone’s shock Luffy refuses, and tells the crying Momonosuke that if he is their leader, he is the one who should ask. Momonosuke steps forward and begs Luffy to help him take Kaido down. Luffy agrees, and pirates, minks and samurai join in one alliance.',
     },
   },
 } satisfies Dated<Story>
@@ -1119,8 +1133,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Le manette al collo', en: 'Handcuffs round the neck' },
         body: {
-          it: '[[baby-5|Baby 5]] e [[buffalo|Buffalo]] volano via portandosi dietro Caesar Clown, e [[usopp|Usop]] dice che ai nemici che voltano le spalle ci pensa lui. Una sua pianta divora le macerie e i suoi colpi li fanno precipitare. Caesar, leggero come il gas, resta in aria da solo, deciso a filarsela per conto suo, ma l’ultimo colpo di Usop è un paio di manette di agalmatolite, e gli si chiudono intorno al collo. Tutti esultano, e [[trafalgar-law|Law]] annuncia che il primo passo del suo piano è compiuto.',
-          en: '[[baby-5|Baby 5]] and [[buffalo|Buffalo]] fly off with Caesar Clown, and [[usopp|Usopp]] says he will deal with enemies who turn their backs. A plant of his devours the rubble, and his shots bring the two of them down. Caesar, light as gas, stays airborne on his own, set on getting away by himself, but Usopp’s last shot is a pair of seastone handcuffs, and they close around his neck. Everyone cheers, and [[trafalgar-law|Law]] announces that the first step of his plan is complete.',
+          it: '[[baby-5|Baby 5]] e [[buffalo|Buffalo]] volano via portandosi dietro Caesar Clown, e [[usopp|Usop]] dice che ai nemici che voltano le spalle ci pensa lui. Una sua pianta divora le macerie; il fulmine di [[nami|Nami]] colpisce i due in volo, e i colpi di Usop li fanno precipitare. Caesar, leggero come il gas, resta in aria da solo, deciso a filarsela per conto suo, ma l’ultimo colpo di Usop è un paio di manette di agalmatolite, e gli si chiudono intorno al collo. Tutti esultano, e [[trafalgar-law|Law]] annuncia che il primo passo del suo piano è compiuto.',
+          en: '[[baby-5|Baby 5]] and [[buffalo|Buffalo]] fly off with Caesar Clown, and [[usopp|Usopp]] says he will deal with enemies who turn their backs. A plant of his devours the rubble; [[nami|Nami]]’s lightning strikes the two fliers, and Usopp’s shots bring them down. Caesar, light as gas, stays airborne on his own, set on getting away by himself, but Usopp’s last shot is a pair of seastone handcuffs, and they close around his neck. Everyone cheers, and [[trafalgar-law|Law]] announces that the first step of his plan is complete.',
         },
       },
     },
@@ -1146,6 +1160,7 @@ export const dressrosaChronicles = {
         },
       },
     },
+    OFF_TO_MEET,
     {
       episode: 795,
       chapter: 834,
@@ -1225,8 +1240,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Un vecchio conoscente', en: 'An old acquaintance' },
         body: {
-          it: '[[trafalgar-law|Law]] attraversa il laboratorio con [[monet|Monet]] quando un uomo che conosce esce dall’ombra e stringe il cuore che Law ha consegnato a [[caesar-clown|Caesar]]. Si chiama Vergo, e gli rivela che lui e Monet sono stati mandati a sorvegliare Caesar, perché il loro capo non si fida di lui. Law cerca di reagire, ma Vergo stringe di nuovo. Poi indurisce con l’haki un bastone di bambù e lo cala sulla testa di Law.',
-          en: '[[trafalgar-law|Law]] is walking through the laboratory with [[monet|Monet]] when a man he knows steps out of the shadows and squeezes the heart Law handed over to [[caesar-clown|Caesar]]. His name is Vergo, and he reveals that he and Monet were sent to keep watch on Caesar, because their boss does not trust him. Law tries to fight back, but Vergo squeezes again. Then he hardens a bamboo staff with haki and brings it down on Law’s head.',
+          it: '[[trafalgar-law|Law]] attraversa il laboratorio con [[monet|Monet]] quando un uomo che conosce esce dall’ombra con in mano il cuore di Law. Si chiama Vergo, e gli rivela che Monet è stata messa accanto a [[caesar-clown|Caesar]] come spia, perché il loro capo non si fida di lui. Law cerca di reagire, ma Vergo stringe il cuore. Poi indurisce con l’haki un bastone di bambù e lo cala sulla testa di Law.',
+          en: '[[trafalgar-law|Law]] is walking through the laboratory with [[monet|Monet]] when a man he knows steps out of the shadows with Law’s own heart in his hand. His name is Vergo, and he reveals that Monet was placed beside [[caesar-clown|Caesar]] as a spy, because their boss does not trust him. Law tries to fight back, but Vergo squeezes the heart. Then he hardens a bamboo staff with haki and brings it down on Law’s head.',
         },
       },
     },
@@ -1238,7 +1253,7 @@ export const dressrosaChronicles = {
         title: { it: 'Il comandante', en: 'The commander' },
         body: {
           it: 'In un corridoio del laboratorio i Marine della G-5 esultano: è arrivato il loro comandante, il viceammiraglio Vergo. Solo [[tashigi|Tashigi]] grida di scappare, e gli uomini cominciano a cadere, trafitti dal suo dito. Lei ricorda quanto sembrava gentile quando lei e [[smoker|Smoker]] furono trasferiti, e come liquidava le denunce di bambini rapiti come il dolore di genitori che non si rassegnano. Lo attacca; lui para la spada con il braccio e la stende con un pugno solo. I soldati rimasti lo chiamano impostore e lo assalgono tutti insieme, e lui li abbatte tutti. Poi [[sanji|Sanji]], che ha sentito una donna in pericolo, lo colpisce in testa con un calcio infuocato.',
-          en: 'In a corridor of the laboratory the G-5 Marines cheer: their commander, Vice Admiral Vergo, has come. Only [[tashigi|Tashigi]] tells them to run, and men start falling, pierced by his finger. She remembers how kind he seemed when she and [[smoker|Smoker]] were transferred, and how he dismissed reports of kidnapped children as parents who could not accept a death. She charges; he blocks her sword with his arm and knocks her down with a single punch. The soldiers still standing call him an impostor and attack him together, and he cuts them all down. Then [[sanji|Sanji]], who heard a woman in trouble, kicks him in the head with a flaming leg.',
+          en: 'In a corridor of the laboratory the G-5 Marines cheer: their commander, Vice Admiral Vergo, has come. Only [[tashigi|Tashigi]] tells them to run, and men start falling, pierced by his finger. She remembers how kind he seemed when she and [[smoker|Smoker]] were transferred, and how he dismissed reports of kidnapped children as parents who could not accept a death. She charges; he blocks her sword with his arm and knocks her down with a single punch. The soldiers still standing call him an impostor and attack him together, and he knocks them all down. Then [[sanji|Sanji]], who heard a woman in trouble, kicks him in the head with a flaming leg.',
         },
       },
     },
@@ -1276,8 +1291,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Il muto che parlava', en: 'The mute who could talk' },
         body: {
-          it: 'Anni fa, tra i pirati di Donquijote, il piccolo [[trafalgar-law|Law]] odia quello che chiamano Corazon: il fratello minore del capitano, un muto che inciampa in tutto e butta il ragazzo nella spazzatura. Law lo pugnala, e Corazon dice al fratello che è stato un nemico. Quando sente il nome completo del ragazzo, con la D, gli parla dentro una barriera di silenzio: sa parlare, è un ufficiale della Marina ed è tornato per fermare [[donquixote-doflamingo|Do Flamingo]]. Porta Law, malato di piombo ambrato, da un ospedale all’altro, finché non viene a sapere di un frutto che potrebbe salvarlo. Sull’isola di Minion lo ruba, e mentre scappa gli sparano.',
-          en: 'Years ago, among the Donquixote Pirates, the boy [[trafalgar-law|Law]] hates the one they call Corazon: the captain’s younger brother, a mute who trips over everything and throws the boy into the rubbish. Law stabs him, and Corazon tells his brother an enemy did it. When he hears the boy’s full name, with the D in it, he speaks to him inside a wall of silence: he can talk, he is a Marine officer, and he came back to stop [[donquixote-doflamingo|Doflamingo]]. He takes Law, sick with amber lead, from hospital to hospital, until he learns of a fruit that could save him. On Minion Island he steals it, and is shot as he runs.',
+          it: 'Anni fa, tra i pirati di Donquijote, il piccolo [[trafalgar-law|Law]] odia quello che chiamano Corazon: il fratello minore del capitano, un muto che inciampa in tutto e scaraventa via il ragazzo. Law lo pugnala, e Corazon dice al fratello che è stato un nemico. Quando sente il nome completo del ragazzo, con la D, gli parla dentro una barriera di silenzio: sa parlare, dopotutto. Parte per mare con Law, malato di piombo ambrato, e lo porta da un ospedale all’altro. Al lumacofono fa rapporto alla Marina, ma quando Law gli chiede se è uno di loro, risponde di no. Quando viene a sapere di un frutto che potrebbe salvare il ragazzo, lo ruba sull’isola di Minion, e mentre scappa gli sparano.',
+          en: 'Years ago, among the Donquixote Pirates, the boy [[trafalgar-law|Law]] hates the one they call Corazon: the captain’s younger brother, a mute who trips over everything and throws the boy around. Law stabs him, and Corazon tells his brother an enemy did it. When he hears the boy’s full name, with the D in it, he speaks to him inside a wall of silence: he can talk after all. He sails off with Law, sick with amber lead, and takes him from hospital to hospital. On the snail phone he reports to the Marines, but when Law asks whether he is one of them, he says no. When he learns of a fruit that could save the boy, he steals it on Minion Island, and is shot as he runs.',
         },
       },
     },
@@ -1291,8 +1306,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Il fuoco della volpe', en: 'Foxfire' },
         body: {
-          it: 'A Punk Hazard un samurai fatto a pezzi aspetta, con [[roronoa-zoro|Zoro]] e [[brook|Brook]], che qualcuno gli riporti il busto, finito in fondo a un lago. All’improvviso urla di dolore: uno squalo ce l’ha tra le fauci. [[sanji|Sanji]], ancora nel corpo di [[nami|Nami]], si tuffa, si libera dello squalo e riporta su il busto prima che il veleno invada il lago. Di nuovo intero, il samurai si presenta come Kin’emon e ringrazia Sanji senza fine. Con la spada dà fuoco alla melma che li circonda, e quando esplode taglia in due l’esplosione stessa: il suo stile della volpe di fuoco taglia le fiamme. Poi parte per il laboratorio, a salvare suo figlio.',
-          en: 'On Punk Hazard a samurai who has been cut to pieces waits with [[roronoa-zoro|Zoro]] and [[brook|Brook]] for someone to bring back his torso, which lies at the bottom of a lake. Suddenly he screams in pain: a shark has it in its jaws. [[sanji|Sanji]], still in [[nami|Nami]]’s body, dives, deals with the shark and brings the torso back up before the poison reaches the lake. Whole again, the samurai introduces himself as Kin’emon and thanks Sanji endlessly. With his sword he sets the slime around them alight, and when it explodes he cuts the blast itself apart: his Foxfire Style cuts flames. Then he sets off for the laboratory to save his son.',
+          it: 'A Punk Hazard un samurai fatto a pezzi aspetta, con [[roronoa-zoro|Zoro]] e [[brook|Brook]], che qualcuno gli riporti il busto, finito in fondo a un lago. All’improvviso urla di dolore: uno squalo ce l’ha tra le fauci. [[sanji|Sanji]], ancora nel corpo di [[nami|Nami]], si tuffa, si libera dello squalo e riporta su il busto prima che il veleno riempia tutto il lago. Di nuovo intero, il samurai si presenta come Kin’emon e ringrazia Sanji senza fine. Con la spada dà fuoco alla melma che li circonda, e quando esplode taglia in due l’esplosione stessa: il suo stile della volpe di fuoco taglia le fiamme. Poi parte per il laboratorio, a salvare suo figlio.',
+          en: 'On Punk Hazard a samurai who has been cut to pieces waits with [[roronoa-zoro|Zoro]] and [[brook|Brook]] for someone to bring back his torso, which lies at the bottom of a lake. Suddenly he screams in pain: a shark has it in its jaws. [[sanji|Sanji]], still in [[nami|Nami]]’s body, dives, deals with the shark and brings the torso back up before the poison fills the whole lake. Whole again, the samurai introduces himself as Kin’emon and thanks Sanji endlessly. With his sword he sets the slime around them alight, and when it explodes he cuts the blast itself apart: his Foxfire Style cuts flames. Then he sets off for the laboratory to save his son.',
         },
       },
     },
@@ -1323,6 +1338,7 @@ export const dressrosaChronicles = {
       },
     },
     NEVER_HANDED_OVER,
+    ZOU_ASK,
     GIRL_IN_FIRE,
     {
       episode: 927,
@@ -1330,13 +1346,24 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'La storia di fantasmi', en: 'The ghost story' },
         body: {
-          it: 'Al banchetto dello shogun nella Capitale fiorita, [[kurozumi-orochi|Orochi]] racconta agli ospiti la storia di fantasmi che lo perseguita. Vent’anni dopo la morte di Oden, secondo la profezia della moglie di Oden, i Nove Foderi Rossi torneranno a riportare al potere la famiglia Kozuki. Sa che degli intrusi sono entrati a Wano, ed è convinto che ci sia Kin’emon dietro di loro. Gli ospiti lo credono pazzo e trattengono le risate, finché una ragazzina non ride ad alta voce e la furia di Orochi si rivolge contro di lei.',
-          en: 'At the shogun’s banquet in the Flower Capital, [[kurozumi-orochi|Orochi]] tells his guests the ghost story that haunts him. Twenty years after Oden’s death, by the prophecy of Oden’s wife, the Nine Red Scabbards will return to restore the Kozuki family. He knows intruders have entered Wano, and is sure Kin’emon is behind them. The guests think he is mad and struggle not to laugh, until a girl laughs out loud and Orochi’s rage turns on her.',
+          it: 'Al banchetto dello shogun nella Capitale fiorita, [[kurozumi-orochi|Orochi]] racconta agli ospiti la storia di fantasmi che lo perseguita. Vent’anni dopo l’esecuzione del loro signore, secondo la profezia della sua vedova, i Nove Foderi Rossi torneranno a riportare al potere la famiglia Kozuki. Sa che degli intrusi sono entrati a Wano, ed è convinto che ci sia Kin’emon dietro di loro. Gli ospiti lo credono pazzo e trattengono le risate, finché una ragazzina non ride ad alta voce e la furia di Orochi si rivolge contro di lei.',
+          en: 'At the shogun’s banquet in the Flower Capital, [[kurozumi-orochi|Orochi]] tells his guests the ghost story that haunts him. Twenty years after their lord’s execution, by the prophecy of his widow, the Nine Red Scabbards will return to restore the Kozuki family. He knows intruders have entered Wano, and is sure Kin’emon is behind them. The guests think he is mad and struggle not to laugh, until a girl laughs out loud and Orochi’s rage turns on her.',
         },
       },
     },
     MOUNTAIN_GOD,
     THE_SPY,
+    {
+      episode: 995,
+      chapter: 986,
+      value: {
+        title: { it: 'Sunacchi', en: 'Sunacchi' },
+        body: {
+          it: 'Kin’emon e [[denjiro|Denjiro]] arrivano in cima all’ingresso posteriore di Onigashima, dove li aspettano gli altri Foderi, ancora feriti dal tradimento di [[kanjuro|Kanjuro]]. Insieme vanno avanti e irrompono sul palco alle spalle di [[kaido|Kaido]], subito dopo che [[momonosuke|Momonosuke]] ha detto il suo vero nome. [[izo|Izo]] disarma [[king|King]]. I nove caricano Kaido come un solo uomo, gridando «Sunacchi», lo colpiscono e lo fanno precipitare dal palco.',
+          en: 'Kin’emon and [[denjiro|Denjiro]] reach the top of Onigashima’s rear entrance, where the other Scabbards are waiting, still hurt by [[kanjuro|Kanjuro]]’s betrayal. Together they push on and burst onto the stage behind [[kaido|Kaido]], just after [[momonosuke|Momonosuke]] has given his true name. [[izo|Izo]] disarms [[king|King]]. The nine charge Kaido as one, shouting “Sunacchi”, cut into him and send him falling from the stage.',
+        },
+      },
+    },
     LEFT_ARM,
     ODEN_FACE,
     LAST_STAND,
@@ -1355,6 +1382,20 @@ export const dressrosaChronicles = {
       },
     },
     {
+      episode: 611,
+      chapter: 692,
+      value: {
+        title: {
+          it: 'Dieci giorni senza mangiare',
+          en: 'Ten days without food',
+        },
+        body: {
+          it: 'Nella discarica sotto il laboratorio un piccolo drago, affamato dopo dieci giorni senza cibo, si presenta a [[monkey-d-luffy|Rufy]] come Momonosuke. È arrivato sull’isola nascosto su una barca, è rimasto in disparte dagli altri bambini e ha rifiutato le caramelle. Poi ha trovato un frutto del diavolo, l’ha mangiato e si è trasformato in drago davanti agli uomini di [[caesar-clown|Caesar]]. Rufy gli dice che può tornare umano, ma lui non sa come. Ha sentito Caesar dire che entro cinque anni i bambini saranno morti, e Rufy decide di arrampicarsi fuori insieme a lui.',
+          en: 'In the scrap heap beneath the laboratory a small dragon, starving after ten days without food, introduces himself to [[monkey-d-luffy|Luffy]] as Momonosuke. He came to the island hidden on a boat, kept apart from the other children and refused the candy. Then he found a Devil Fruit, ate it, and turned into a dragon in front of [[caesar-clown|Caesar]]’s men. Luffy tells him he can turn back, but he does not know how. He has heard Caesar say the children will be dead within five years, and Luffy decides to climb out with him.',
+        },
+      },
+    },
+    {
       episode: 620,
       chapter: 694,
       value: {
@@ -1367,6 +1408,7 @@ export const dressrosaChronicles = {
     },
     PH_REUNION,
     NEVER_HANDED_OVER,
+    ZOU_ASK,
     JUST_THIS_ONCE,
     GIRL_IN_FIRE,
     THE_SPY,
@@ -1394,6 +1436,17 @@ export const dressrosaChronicles = {
     },
     LAST_STAND,
     {
+      episode: 1047,
+      chapter: 1023,
+      value: {
+        title: { it: 'Vent’anni di più', en: 'Twenty years older' },
+        body: {
+          it: 'Al porto di Tokage i Pirati Heart si spaventano alla vista di un enorme drago che scambiano per [[kaido|Kaido]], ma [[monkey-d-luffy|Rufy]], che gli sta davanti, sa che è Momonosuke. [[shinobu|Shinobu]] spiega che, su sua richiesta, ha usato il suo potere per rendere il suo corpo più vecchio di vent’anni. Rufy gli dice che è ora di riprendersi Wano, loro due insieme.',
+          en: 'At Tokage Port the Heart Pirates panic at the sight of a huge dragon they take for [[kaido|Kaido]], but [[monkey-d-luffy|Luffy]], standing in front of it, knows it is Momonosuke. [[shinobu|Shinobu]] explains that, at his own request, she has used her power to make his body twenty years older. Luffy tells him it is time for the two of them to take Wano back together.',
+        },
+      },
+    },
+    {
       episode: 1050,
       chapter: 1026,
       value: {
@@ -1401,6 +1454,17 @@ export const dressrosaChronicles = {
         body: {
           it: 'Sopra Onigashima si incontrano due draghi. [[kaido|Kaido]] vuole sapere chi è quello rosa, e Momonosuke, spaventato, risponde che è Kozuki Momonosuke, colui che diventerà shogun di Wano. [[monkey-d-luffy|Rufy]] gli grida di mordere Kaido. Momonosuke schiva a stento il fuoco di Kaido, poi ricorda tutto quello che Kaido ha fatto alla sua famiglia e gli affonda i denti addosso. Rufy lo loda così forte che lo sente tutta Onigashima: ha appena morso un Imperatore, quindi al mondo non c’è più niente che possa fargli paura. Momonosuke si rende conto che è vero.',
           en: 'Above Onigashima two dragons meet. [[kaido|Kaido]] demands to know who the pink one is, and Momonosuke, frightened, answers that he is Kozuki Momonosuke, who will become shogun of Wano. [[monkey-d-luffy|Luffy]] shouts at him to bite Kaido. Momonosuke barely dodges Kaido’s fire, then remembers everything Kaido did to his family and sinks his teeth into him. Luffy praises him so loudly that all of Onigashima hears: he has just bitten an Emperor, so there is nothing left in the world that can scare him. Momonosuke realises it is true.',
+        },
+      },
+    },
+    {
+      episode: 1077,
+      chapter: 1049,
+      value: {
+        title: { it: 'Onigashima si posa', en: 'Onigashima comes down' },
+        body: {
+          it: 'Momonosuke deve spostare Onigashima dalla traiettoria dell’ultimo colpo di [[monkey-d-luffy|Rufy]], e all’inizio non crede di farcela. Le nuvole di fuoco di [[kaido|Kaido]] si stanno spegnendo e l’isola comincia a cadere, ma lui continua a provarci, e alla fine crea nuvole di fuoco tutte sue per sostenerla. Il pugno di Rufy spinge Kaido in profondità nel terreno, e Momonosuke posa Onigashima sana e salva accanto alla Capitale fiorita. Poi lui e Rufy si riposano, sfiniti.',
+          en: 'Momonosuke must move Onigashima out of the way of [[monkey-d-luffy|Luffy]]’s last blow, and at first he does not believe he can. [[kaido|Kaido]]’s flame clouds are failing and the island is starting to fall, but he keeps trying, and at last makes flame clouds of his own to hold it up. Luffy’s fist drives Kaido deep into the ground, and Momonosuke sets Onigashima down safely beside the Flower Capital. Then he and Luffy rest, spent.',
         },
       },
     },
@@ -1454,6 +1518,20 @@ export const dressrosaChronicles = {
       },
     },
     {
+      episode: 676,
+      chapter: 742,
+      value: {
+        title: {
+          it: 'L’uomo che sparò a sua madre',
+          en: 'The man who shot her mother',
+        },
+        body: {
+          it: 'Pochi giorni dopo che la famiglia Donquijote si era presa il paese, [[scarlett|Scarlet]] uscì a comprare da mangiare per la sua bambina e le spararono. Ora, nel colosseo, mentre i colpi di [[jesus-burgess|Burgess]] ne scuotono le fondamenta, Diamante si trova davanti quella bambina, [[rebecca|Rebecca]], e le dice che è stato lui a sparare a sua madre. Rebecca si paralizza, troppo sconvolta per difendersi.',
+          en: 'A few days after the Donquixote family took the country, [[scarlett|Scarlett]] went out to buy food for her little daughter and was shot. Now, in the colosseum, with [[jesus-burgess|Burgess]]’s blows shaking its foundations, Diamante comes face to face with that daughter, [[rebecca|Rebecca]], and tells her that he was the one who shot her mother. Rebecca freezes, too shaken to defend herself.',
+        },
+      },
+    },
+    {
       episode: 717,
       chapter: 777,
       value: {
@@ -1477,6 +1555,17 @@ export const dressrosaChronicles = {
         body: {
           it: 'Sotto il palazzo reale Pica combatte da dentro la pietra: stringe le pareti attorno a [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e alla loro guida e alza muri per chiuderli in vicoli ciechi. Zoro dice a Rufy di andare avanti e resta a combatterlo da solo. I suoi colpi tagliano i muri, ma non raggiungono Pica.',
           en: 'Beneath the royal palace Pica fights from inside the stone: he closes the walls in around [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and their guide and raises more to trap them in dead ends. Zoro tells Luffy to go on ahead and stays behind to fight him alone. His cuts slice through the walls, but they do not reach Pica himself.',
+        },
+      },
+    },
+    {
+      episode: 680,
+      chapter: 745,
+      value: {
+        title: { it: 'Fuori dal palazzo', en: 'Out of the palace' },
+        body: {
+          it: 'Nel palazzo [[donquixote-doflamingo|Do Flamingo]] ordina a Pica di buttare fuori i suoi nemici. Il pavimento si muove e mani di pietra giganti afferrano [[monkey-d-luffy|Rufy]], [[viola|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] e il re [[riku-doldo-iii|Riku]] e li scaraventano giù dal palazzo, e il pallone di Rufy attutisce la caduta. Mentre la gabbia di fili si chiude sul paese, Pica si fonde con la terra: il palazzo si sposta, e la fabbrica e il campo di fiori si sollevano dal suolo.',
+          en: 'In the palace [[donquixote-doflamingo|Doflamingo]] orders Pica to throw his enemies out. The floor shifts, and giant stone hands seize [[monkey-d-luffy|Luffy]], [[viola|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] and King [[riku-doldo-iii|Riku]] and hurl them from the palace, and Luffy’s balloon breaks their fall. As the cage of strings closes over the country, Pica merges with the land: the palace moves away, and the factory and the flower field rise from the ground.',
         },
       },
     },
@@ -1520,6 +1609,17 @@ export const dressrosaChronicles = {
     UNDERGROUND_PORT,
     NEVER_SIGNED,
     SHIP_IN_THE_TOWER,
+    {
+      episode: 676,
+      chapter: 742,
+      value: {
+        title: { it: 'Il giocattolo che scappò', en: 'The toy that got away' },
+        body: {
+          it: 'Dieci anni fa, quando la famiglia Donquijote assalta il palazzo, [[kyros|Kyros]] trova il re [[riku-doldo-iii|Riku]] nelle sue mani e cerca di salvarlo. Si taglia una gamba, e Sugar lo trasforma in un giocattolo. Riesce comunque a fuggire dal palazzo con Riku, ma il re non si ricorda più chi sia.',
+          en: 'Ten years ago, when the Donquixote family storms the palace, [[kyros|Kyros]] finds King [[riku-doldo-iii|Riku]] in their hands and tries to save him. He cuts off his own leg, and Sugar turns him into a toy. Even so he escapes from the palace with Riku, but the king no longer remembers who he is.',
+        },
+      },
+    },
     TOYS_HUMAN,
     PALACE_SHOT,
     SEASTONE_FOR_THE_FAMILY,
