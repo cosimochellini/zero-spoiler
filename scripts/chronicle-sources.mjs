@@ -5813,4 +5813,354 @@ export const CHRONICLE_SOURCES = {
     },
     '735:792': DRESSROSA_SEASTONE,
   },
+  'foxy': {
+    '208:315': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_208',
+      note: 'Shared with Porche (#1999). Chapters 305–307 and episode 208: Foxy brings down Tonjit’s horse, Porche and Hamburg beside him, the Davy Back Fight rules, Luffy accepts with Porche as witness, the respects to Davy Jones at the opening ceremony (Foxy’s page cites chapter 306 with episode 208). The story declares chapter 315, Porche’s and Hamburg’s record chapter, so it may name them; the events end by chapter 307. https://onepiece.fandom.com/wiki/Chapter_306',
+    },
+    '210:309': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_210',
+      note: 'Chapters 307–309 and episode 210: the Donut Race, the smoke, the fake sign, the old-woman disguise and the fake finish, the beam that slows the Barrel Tiger, the explained (unnamed) fruit, Chopper taken. Porche’s own part is her story. https://onepiece.fandom.com/wiki/Chapter_309',
+    },
+    '212:313': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_212',
+      note: 'Chapters 310–313 and episode 212: the Groggy Ring, the dirty play, Zoro and Sanji win, Nami’s idea to take Foxy, “unfair”, Robin’s point, the refusal, his gloom and Sanji. The weapons code and the giants’ names are left out; Chopper’s return after the round is manga-only (the episode picks another prize). https://onepiece.fandom.com/wiki/Chapter_313',
+    },
+    '219:318': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_219',
+      note: 'Chapters 314–318 and episodes 217–219: the Combat on Foxy’s ship, the beam, slowed cannonballs, face bombs, the nurse and cook disguises, the mirror shard, the delayed blow, 920 wins ended (Foxy’s page), the rescue, the failed sneak attack, the Jolly Roger taken and redrawn. The spiked room and the anime’s crew count are left out. https://onepiece.fandom.com/wiki/Chapter_318',
+    },
+  },
+  'porche': {
+    '208:315': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_208',
+      note: 'Shared with Porche (#1999). Chapters 305–307 and episode 208: Foxy brings down Tonjit’s horse, Porche and Hamburg beside him, the Davy Back Fight rules, Luffy accepts with Porche as witness, the respects to Davy Jones at the opening ceremony (Foxy’s page cites chapter 306 with episode 208). The story declares chapter 315, Porche’s and Hamburg’s record chapter, so it may name them; the events end by chapter 307. https://onepiece.fandom.com/wiki/Chapter_306',
+    },
+    '210:315': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_210',
+      note: 'Chapters 306–309 and episode 210: Porche races the Cutie Wagon with two crewmates, stops at Foxy’s fake finish, the beam slows Nami’s boat and the Cutie Wagon wins, Chopper taken. Her rose shuriken and Capote’s injury are left out. The story declares her record chapter, 315. https://onepiece.fandom.com/wiki/Chapter_309',
+    },
+  },
+  'kokoro': {
+    '230:327': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_229',
+      note: 'Chapters 322–323 and episode 229: the Sea Train near miss, Kokoro, Chimney and Gonbe, Water Seven as the city of the best shipwrights, the map and the letter for Iceburg (episode 231 shows the letter). The useless map is left out. Kokoro’s record opens at episode 230; the story declares 230/327 so it may name Iceburg (230/327). https://onepiece.fandom.com/wiki/Chapter_323',
+    },
+    '240:339': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_240',
+      note: 'Shared by Kokoro and Blueno (#1999). Chapter 339 and episode 240: Kokoro in Blueno’s bar with Franky, the city blaming the Straw Hats, her doubt that the pirates did it, “only rumours”. Whom she suspects differs: the World Government, which has been stalking Iceburg, in the chapter, and CP9, who never show themselves, in the episode. Both are left out (CP9 is gated too), so the story says “someone else”. https://onepiece.fandom.com/wiki/Chapter_339',
+    },
+    '256:358': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_256',
+      note: 'Chapters 353–358 and episodes 248–256: the secretary of Tom’s Workers, the first Sea Train run, her tears that Tom saved the two, drinking after Cutty Flam’s reported death, encouraging Iceburg (358 page 2, episode 256). https://onepiece.fandom.com/wiki/Chapter_358',
+    },
+    '263:375': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_263',
+      note: 'Chapters 364–375 and episodes 255–263: Kokoro stops Paulie and Luffy, the Rocketman, Chimney and Gonbe on the front, the rails that will not rise enough, Yokozuna jumping onto the train and derailing it, the Eternal Poses and Nami navigating, Kokoro telling Yokozuna that Franky has been taken like Tom and Yokozuna joining (chapter 375, episode 263). Enies Lobby is not named (it opens at 264/376). https://onepiece.fandom.com/wiki/Chapter_375',
+    },
+    '285:400': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_285',
+      note: 'Chapters 381, 384, 399–400 and episodes 268, 271, 284–285: the hostage trick, the two levers she knows from repairing the system with Tom, “jump into the abyss”, the crash and the bloody noses. https://onepiece.fandom.com/wiki/Chapter_400',
+    },
+    '311:429': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_311',
+      note: 'Chapters 423–424 and 429 with episodes 306 and 311: the flooded passage, Kokoro shown to be a mermaid carrying them, the Going Merry, helping Luffy, Robin and Chopper aboard. https://onepiece.fandom.com/wiki/Chapter_429',
+    },
+    '320:435': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_320',
+      note: 'Chapter 435 and episode 320: Fish-Man Island next, by the Florian Triangle (named only: it opens at 337/442, said at 320), Sanji and the younger mermaids. Fish-Man Island is not linked (it opens at 526/607; said at 31). https://onepiece.fandom.com/wiki/Chapter_435',
+    },
+  },
+  'iceburg': {
+    '230:327': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_230',
+      note: 'Shared with Kalifa and Iceburg (#1999). Chapter 323 and episodes 229–230: on his way to Dock One Iceburg hears from Kalifa that Mikazuki of the Big Helmet Pirates will not pay, calls him troublesome, and the shipwrights beat the pirates (Iceburg’s page cites chapter 323 with episodes 229–230). Mikazuki and Paulie are left unnamed (Paulie opens at 232). Iceburg’s role as president and Kalifa’s as secretary open at 231/327, so neither is named here. The story declares chapter 327, the two records’ chapter. https://onepiece.fandom.com/wiki/Chapter_323',
+    },
+    '233:328': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_233',
+      note: 'Chapters 326–328 and episodes 231–233: Kalifa cancels his duties and kicks him with the Straw Hats, the letter torn, the refused invitation, Kaku’s verdict, “buy a new ship”, the government officials (Corgi is not named: he opens at 234/331). https://onepiece.fandom.com/wiki/Chapter_328',
+    },
+    '240:339': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_240',
+      note: 'Chapters 334–339 and episodes 237–240: shot five times (chapter 334, episode 239), a masked man and Nico Robin, Kalifa lets Luffy in, the gun, the shot and the open window. https://onepiece.fandom.com/wiki/Chapter_339',
+    },
+    '244:346': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_244',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+    },
+    '250:357': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_250',
+      note: 'Chapters 353–357 and episodes 248–250: the apprentice quarrelling with Cutty Flam, hitting his warships (how differs, so the story says he pounds them), the Sea Train, the attack on the judicial ship, the arrest, Tom takes the blame and is taken away. https://onepiece.fandom.com/wiki/Chapter_357',
+    },
+    '251:359': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_251',
+      note: 'Chapters 349 and 359 with episode 251: tied up in the fire, Chopper’s rescue, Iceburg alone with Nami, Robin’s two conditions and the Buster Call threat against the Straw Hats. The pistol he picks up and could not fire is in the episode summary only and is left out. https://onepiece.fandom.com/wiki/Chapter_359',
+    },
+    '256:358': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_256',
+      note: 'Chapter 358 and episode 256: Kalifa announces “Cutty Flam”, the night meeting, the new body, the reproach about the Government after what it did to Tom (Tom’s death opens at 267/379, so it is not stated), “never forgiven”, the Pluton blueprints, drop the name and leave, tears, Franky refuses. Where they meet differs (Tom’s Workers in the chapter, elsewhere in the episode) and is left out. https://onepiece.fandom.com/wiki/Chapter_358',
+    },
+    '312:430': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_312',
+      note: 'Chapter 430 and episode 312: Iceburg hears and finds the Merry, patches her through the night, the Aqua Laguna takes her, his ship meets the crew, “let her rest”, a miracle at her limit. The Rocketman setup is left out. https://onepiece.fandom.com/wiki/Chapter_430',
+    },
+    '324:439': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_324',
+      note: 'Chapters 436–439 and episodes 321–324: Iceburg unveils Franky’s ship, explains Franky, the boyhood dream, “Tom and I forgave you”, Franky joins, Iceburg’s name for the ship. The story sits at the Thousand Sunny’s own pair, 324/439, which is where Iceburg names it. https://onepiece.fandom.com/wiki/Chapter_439',
+    },
+  },
+  'kaku': {
+    '231:326': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_231',
+      note: 'Chapter 326 and episode 231: Kaku looks like Usopp, the leap off the island, Zoro mistakes him for Usopp, the inspection. https://onepiece.fandom.com/wiki/Chapter_326',
+    },
+    '233:328': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_233',
+      note: 'Chapter 328 and episode 233: the verdict, the money offer, a miracle they made it, the broken keel, no next island. The episode tells this at 233, so the story sits there. The scars as proof of their stories are not in the chapter summary and are left out. https://onepiece.fandom.com/wiki/Chapter_328',
+    },
+    '239:338': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_239',
+      note: 'Chapters 334–338 and episodes 237–239 (Kaku’s page cites chapter 337 with episodes 238–239): not a robbery, the Government suspected, Robin named, Dock One, the back-flip and the throw, the chisel cut and the wall. https://onepiece.fandom.com/wiki/Chapter_338',
+    },
+    '244:346': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_244',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+    },
+    '246:349': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_246',
+      note: 'Chapters 347–349 and episodes 245–246: Kaku and Kalifa’s Rankyaku, the chisels as swords (Kaku’s page cites chapter 348 with episode 245), serious about the ship though under cover, Zoro dropped by Shigan, Iceburg left in the fire. https://onepiece.fandom.com/wiki/Chapter_349',
+    },
+    '251:359': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_251',
+      note: 'Chapter 359 and episode 251: Usopp recognised and beaten, still a pirate so taken too, Kalifa ties him, the verdict repeated, the Merry sent out. https://onepiece.fandom.com/wiki/Chapter_359',
+    },
+    '271:385': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_271',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+    },
+    '287:402': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_287',
+      note: 'Chapters 401–402 and episodes 286–287: the keys, the whole giraffe by mistake, the fall into Jabra’s room, the laughter, the hybrid form, the tower cut in two, the cuffs on Zoro and Sogeking, neither key, the contest. The cuffs, the key check and the contest are episode 287, so the story sits there. https://onepiece.fandom.com/wiki/Chapter_402',
+    },
+    '300:418': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_300',
+      note: 'Chapters 417–418 and episode 300 (Kaku’s page cites 417 and 418 pages 2–4 with episode 300): Four Sword Style and giraffe, Asura, Paulie’s “fired”, the shipwright he enjoyed being, the zoo, the key. https://onepiece.fandom.com/wiki/Chapter_418',
+    },
+    '886:907': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_886',
+      note: 'Chapter 907 and episode 886 (Kaku’s page cites 907 pages 11–15 with episode 886): Charloss and Shirahoshi, Lucci stops Sai and Leo, Kaku’s countries saved, Neptune, the kill order, Mjosgard. CP0 is named: Kaku’s CP0 steps open here. https://onepiece.fandom.com/wiki/Chapter_907',
+    },
+    '1100:1069': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1100',
+      note: 'Chapters 1067–1069 and episodes 1098–1100 (Kaku’s page cites 1068 with 1098–1099 and 1069 with 1099–1100): the mission, refused entry and the tea, ashore by S-Bear, the Frontier Dome beam, no fighting an Emperor without permission, Sentomaru’s higher authority, Kaku curses Lucci. Atlas and Bonney are left out. https://onepiece.fandom.com/wiki/Chapter_1069',
+    },
+    '1105:1073': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1105',
+      note: 'Chapters 1071–1073 and episodes 1102–1105: the dome off, the Geppo, the air blade at the Sunny stopped by Zoro, the awakening, the monsters of Wano, thrown down and unhurt, the Seraphim at the laboratory, Stussy’s bite (1072/1104), the seastone cuffs (1073 page 9, episode 1105: Stussy restrains Lucci and Kaku). The story sits at the pair of Kaku’s captured step. https://onepiece.fandom.com/wiki/Chapter_1073',
+    },
+    '1125:1091': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1125',
+      note: 'Chapter 1089 pages 13–17 with episode 1123 (Kaku’s page: on the stretcher, complaining of his defeat by the two Seraphim, Lucci tells him to rest) and chapter 1091 page 17 with episode 1125: Lucci strikes at Vegapunk, Stussy takes the blow, Sanji traps Kaku in a bubble. The seastone coating is in the chapter only, so the story says a bubble. The pair of Kaku’s second captured step. https://onepiece.fandom.com/wiki/Chapter_1091',
+    },
+    '1151:1119': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1151',
+      note: 'Chapter 1119 page 2 with episode 1151 (Kaku’s page Qref c1119): Stussy frees him from the bubble and offers friendship, he refuses (respected, cold-blooded colleagues, not friends) and warns her that he cannot stop Lucci from killing her. Their tears are in the chapter only. The pair of Kaku’s alive step. https://onepiece.fandom.com/wiki/Chapter_1119',
+    },
+    '1109:1076': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1109',
+      note: 'Chapters 1074–1076 and episodes 1106–1109: awake in the cuffs in the control room, S-Bear and S-Hawk fire, Shaka, the truce and the promise, the mission told and scolded, the keys, Kaku strikes S-Hawk with Zoro. The captured step 1105/1073 and the alive step 1109/1076 are added with the bubble pair (#1554). https://onepiece.fandom.com/wiki/Chapter_1076',
+    },
+  },
+  'kalifa': {
+    '230:327': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_230',
+      note: 'Shared with Kalifa and Iceburg (#1999). Chapter 323 and episodes 229–230: on his way to Dock One Iceburg hears from Kalifa that Mikazuki of the Big Helmet Pirates will not pay, calls him troublesome, and the shipwrights beat the pirates (Iceburg’s page cites chapter 323 with episodes 229–230). Mikazuki and Paulie are left unnamed (Paulie opens at 232). Iceburg’s role as president and Kalifa’s as secretary open at 231/327, so neither is named here. The story declares chapter 327, the two records’ chapter. https://onepiece.fandom.com/wiki/Chapter_323',
+    },
+    '232:327': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_232',
+      note: 'Chapters 326–327 and episodes 231–232: the bounties, the cancelled duties, the kicks that land on Iceburg too, the founding of Galley-La. Iceburg’s warning about her temper is in the episode only and is left out. https://onepiece.fandom.com/wiki/Chapter_327',
+    },
+    '244:346': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_244',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+    },
+    '251:359': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_251',
+      note: 'Chapters 352–353 and 359 with episodes 247–251: Kiwi and Mozu knocked out, Blueno blocks Franky, the thorned whip, Usopp tied up. Kiwi and Mozu are plain text (said at 237, filed 265/377). https://onepiece.fandom.com/wiki/Chapter_359',
+    },
+    '271:385': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_271',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+    },
+    '296:431': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_296',
+      note: 'Chapters 402–412 and episodes 286–296: the tea and the hidden key, Sanji will not kick her, smooth and drained, the floor bubbles, the power explained, the mirages and lightning, Chopper mistaken for Nami, the rain, the cloud’s lightning, key number two. Kalifa’s fruit step has no chapter (episode 293), so it opens at chapter 431 in chapter mode; the story declares 431 so it can tell her power. The technique names are left out. https://onepiece.fandom.com/wiki/Chapter_412',
+    },
+    '1119:1085': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+    },
+  },
+  'blueno': {
+    '240:339': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_240',
+      note: 'Shared by Kokoro and Blueno (#1999). Chapter 339 and episode 240: Kokoro in Blueno’s bar with Franky, the city blaming the Straw Hats, her doubt that the pirates did it, “only rumours”. Whom she suspects differs: the World Government, which has been stalking Iceburg, in the chapter, and CP9, who never show themselves, in the episode. Both are left out (CP9 is gated too), so the story says “someone else”. https://onepiece.fandom.com/wiki/Chapter_339',
+    },
+    '244:346': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_244',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+    },
+    '250:358': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_250',
+      note: 'Chapters 352–353 and 358 with episodes 248–250: Tekkai against Franky, lifted, Lucci stops Franky, the Transponder Snail and the chief who wants to speak to Franky. Lucci handing over the receiver is in the chapter only and is left out. The chief’s name and coffee are Spandam’s story. https://onepiece.fandom.com/wiki/Chapter_358',
+    },
+    '263:374': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_263',
+      note: 'Chapter 374 and episodes 262–263: Kalifa’s whip and the carriage pulled back, Sanji’s kick nearly through Tekkai, the Air Door behind Sanji, Sogeking down, Robin goes back of her own will, the Buster Call and the lone survivor. Robin’s plea to spare them is anime-only. https://onepiece.fandom.com/wiki/Chapter_374',
+    },
+    '271:385': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_271',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+    },
+    '273:388': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_273',
+      note: 'Chapters 387–388 and episodes 272–273: the roof, the matched speed and the deflected Rankyaku, the steam, Soru learned, the Air Door ambush, Tekkai Gou against the Jet Bazooka, the collapse. Gear Second is not named. https://onepiece.fandom.com/wiki/Chapter_388',
+    },
+    '1119:1085': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+    },
+  },
+  'tom': {
+    '248:357': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_248',
+      note: 'Chapters 353–354 and episode 248 (Tom’s page cites 353 with 248): Tom’s Workers, the trial for Roger’s ship, ten years for the Sea Train, Tom laughs, the first run. https://onepiece.fandom.com/wiki/Chapter_354',
+    },
+    '249:357': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_249',
+      note: 'Chapter 355 and episode 249: the agent asks Tom about blueprints, Roger, “the Government already knows”, sent away; the Pluton blueprints handed to the apprentices, Iceburg keeps them, Cutty Flam wants to build it, Robin’s wanted poster. The agent is unnamed: Spandam opens at 249/360. The three days to the trial (chapter) and Iceburg’s punch (episode) are left out. https://onepiece.fandom.com/wiki/Chapter_355',
+    },
+    '267:379': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_267',
+      note: 'Chapter 379 and episode 267: Franky and Robin brought before Spandam, Tom mocked (insulted in the chapter, mocked for rebelling in the episode), Franky’s bite, Kumadori brings him down. Kumadori is “one of the agents”: he opens at 264/385 but the story at 267/379 is before his chapter. The pair of Tom’s deceased step. https://onepiece.fandom.com/wiki/Chapter_379',
+    },
+    '250:357': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_250',
+      note: 'Chapters 355–357 and episodes 249–250: the attack, Tom punches Cutty Flam for disowning his ships, attacks the agent, is shot, confesses, proud of Roger’s ship, taken away alone. The agent is unnamed: Spandam opens at 249/360. https://onepiece.fandom.com/wiki/Chapter_357',
+    },
+  },
+  'spandam': {
+    '249:360': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_249',
+      note: 'Chapters 355 and 357 with episode 249 (Spandam’s page cites 355 with 249): CP5, the cannonball, the blueprints refused, the charges to be dropped, his men turn the warships loose. The Five Elders’ order is left out. The story declares his record chapter, 360. https://onepiece.fandom.com/wiki/Chapter_355',
+    },
+    '250:360': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_250',
+      note: 'Chapters 356–358 and episode 250: Cutty Flam accuses him, the gun to the face, the train runs Cutty Flam down; the coffee, the reveal and the order over Blueno’s snail. Spandam ordering the train on is manga-only. Enies Lobby is not named. https://onepiece.fandom.com/wiki/Chapter_358',
+    },
+    '272:386': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_272',
+      note: 'Chapters 379, 382 and 386 with episodes 267–272: Aokiji and the Buster Call, the punch, the deal and its technicality, the emergency call off the hook, Blueno on the roof. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. The “five casualties” mistake (378) and Robin calling him a coward (chapter 382 only) are left out. https://onepiece.fandom.com/wiki/Chapter_386',
+    },
+    '284:399': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_284',
+      note: 'Chapters 389–399 and episodes 274–284: the panic, Robin wants to die, the Buster Call threat, the 170 nations, the burned flag, “wants to live”, Franky’s blueprints burned, the push. https://onepiece.fandom.com/wiki/Chapter_399',
+    },
+    '301:420': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_301',
+      note: 'Chapters 409–420 and episodes 294–301 (Spandam’s page cites 420 with 301): the wrong snail, the hair, Spandine, Sogeking’s shot, Franky and the keys, the slap. Funkfreed crushing him is left out. https://onepiece.fandom.com/wiki/Chapter_420',
+    },
+    '311:429': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_311',
+      note: 'Chapter 429 and episode 311 (Spandam’s page cites both): the order to fire, the Aokiji lie, Robin’s Clutch. https://onepiece.fandom.com/wiki/Chapter_429',
+    },
+    '746:801': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_746',
+      note: 'Chapter 801 and episode 746 (Spandam’s page cites both): CP0 agents with Lucci on Dressrosa after the timeskip (the story says “years later”; neither summary counts the years), the search, the report that the weapons left there were all stolen, most likely by the Revolutionary Army. The underground port is a chapter detail and is left out, as are Kaku’s voice or silhouette and Spandam’s “annoying” line. The pair of Spandam’s CP0 role and affiliation. His Reverie search (chapter 1086 / episode 1120) is not in either summary and is dropped. https://onepiece.fandom.com/wiki/Chapter_801',
+    },
+  },
+  'jabra': {
+    '264:385': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_264',
+      note: 'Shared by Jabra, Kumadori and Fukurou (#1999), the three agents’ first story. Chapter 375 and episode 264: Spandam awaits CP9 complete after five years, scolds the three over a mission that killed more than it should, Fukurou let the plan slip, Jabra’s anger, Kumadori’s suicide attempt stopped by his own Tekkai. The Revolutionary Army targets and the counts (three, twenty) are anime-only; Spandam’s coffee is left out. The story declares chapter 385, the three records’ chapter. https://onepiece.fandom.com/wiki/Chapter_375',
+    },
+    '271:385': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_271',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+    },
+    '289:406': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_289',
+      note: 'Chapters 400–406 and episodes 286–289: asleep with the key, Sogeking hit and recognised, Kaku’s fall and the laughter, the cuffs, neither key, the race and the bickering, Zoro’s Sogeking sword. https://onepiece.fandom.com/wiki/Chapter_406',
+    },
+    '298:415': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_298',
+      note: 'Chapters 410–416 and episodes 295–298: the key trap on Sogeking, Sanji’s kick, Tekkai, the long-lost sister lie (both), the key taken, Soru and Geppo, Diable Jambe, the final kick. https://onepiece.fandom.com/wiki/Chapter_415',
+    },
+    '1119:1085': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+    },
+  },
+  'kumadori': {
+    '264:385': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_264',
+      note: 'Shared by Jabra, Kumadori and Fukurou (#1999), the three agents’ first story. Chapter 375 and episode 264: Spandam awaits CP9 complete after five years, scolds the three over a mission that killed more than it should, Fukurou let the plan slip, Jabra’s anger, Kumadori’s suicide attempt stopped by his own Tekkai. The Revolutionary Army targets and the counts (three, twenty) are anime-only; Spandam’s coffee is left out. The story declares chapter 385, the three records’ chapter. https://onepiece.fandom.com/wiki/Chapter_375',
+    },
+    '271:385': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_271',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+    },
+    '293:408': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_293',
+      note: 'Chapters 403–408 and episodes 288–293: Nami chased, the refrigerator, fat and slim again by Seimei Kikan, the thousand years, staff, Shigan and hair, the third Rumble Ball, smashed into the floor. “Lion” (anime) and “manly” (manga) differ and are left out. https://onepiece.fandom.com/wiki/Chapter_408',
+    },
+    '1119:1085': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+    },
+  },
+  'fukurou': {
+    '264:385': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_264',
+      note: 'Shared by Jabra, Kumadori and Fukurou (#1999), the three agents’ first story. Chapter 375 and episode 264: Spandam awaits CP9 complete after five years, scolds the three over a mission that killed more than it should, Fukurou let the plan slip, Jabra’s anger, Kumadori’s suicide attempt stopped by his own Tekkai. The Revolutionary Army targets and the counts (three, twenty) are anime-only; Spandam’s coffee is left out. The story declares chapter 385, the three records’ chapter. https://onepiece.fandom.com/wiki/Chapter_375',
+    },
+    '271:385': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_271',
+      note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
+    },
+    '293:407': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_293',
+      note: 'Chapters 400–407 and episodes 285–293: the greeting and the keys, Franky without cola, punches and insults, Chopper’s cola, Strong Hammer, Soru and Chopper, into the sea, the ankle and Geppo, smashed down, key four. What happens to the keys if they lose differs and is left out, as is the name of Franky’s last blow. https://onepiece.fandom.com/wiki/Chapter_407',
+    },
+    '1119:1085': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+    },
+  },
+  'jaguar-d-saul': {
+    '275:392': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_275',
+      note: 'Chapter 392 and episode 275: the giant on the beach, water, the hurt leg, the raft, the secret, Robin alone, the laugh. His Marine past is anime-only here (episode 275). https://onepiece.fandom.com/wiki/Chapter_392',
+    },
+    '276:394': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_276',
+      note: 'Chapter 393 and episode 276 (Saul’s page cites both): the shipwreck, the four days, Olvia’s daughter, the warning. How he freed Olvia is left out. The story declares chapter 394, one past its events: the Enies Lobby arc page keeps Olvia for a chapter reader at 394, where she reaches the Tree of Knowledge and the Spandine scene opens (`arcStories.test.ts`). https://onepiece.fandom.com/wiki/Chapter_393',
+    },
+    '278:397': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_278',
+      note: 'Chapters 395–397 and episodes 277–278 (Saul’s page cites 396 with 277 and 397 with 278): the promise to Olvia, the thrown ship, Spandine, Kuzan, the exploding ship, frozen, “friends at sea”. https://onepiece.fandom.com/wiki/Chapter_397',
+    },
+    '1165:1135': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1165',
+      note: 'Chapters 1133–1135 and episodes 1163–1165 (Saul’s page cites each pair): the fake collapse, “just like Olvia”, Ohara’s legacy, the melting ice, the hug, Luffy, the Owl Library with Chopper, Lilith and Bonney, Biblo. Ange and Gerd’s tour is left out. https://onepiece.fandom.com/wiki/Chapter_1135',
+    },
+    '1168:1138': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1168',
+      note: 'Chapter 1138 and episode 1168 (Saul’s page cites 1138 pages 14–17 with 1168): the Harley, three chapters, the third on today and tomorrow, Nika’s laugh, Robin reads. https://onepiece.fandom.com/wiki/Chapter_1138',
+    },
+    '1176:1146': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1176',
+      note: 'Chapters 1142–1146 and episodes 1172–1176 (Saul’s page cites each pair): Jörmungandr with Kiba, Wolf hurt, the sleepwalkers and their fears, the thorns, the shields and the lasso, Fenrir, the fire and Jinbe, Sommers. Held in brambles by a power is not captured (#1554), so no status step. Ylva is not a record and stays “one of the children”. https://onepiece.fandom.com/wiki/Chapter_1146',
+    },
+  },
 }
