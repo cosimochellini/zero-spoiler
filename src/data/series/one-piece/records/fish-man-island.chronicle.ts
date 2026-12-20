@@ -1096,4 +1096,43 @@ export const fishManIslandChronicles = {
       },
     },
   ],
+  'shakky': [
+    {
+      episode: 520,
+      chapter: 600,
+      value: {
+        title: { it: 'Di nuovo alla nave', en: 'Back at the ship' },
+        body: {
+          it: 'Due anni dopo, i pirati di Cappello di Paglia tornano a Sabaody uno alla volta, e Shakky li tiene d’occhio. Quando [[nami|Nami]], [[usopp|Usop]], [[tony-tony-chopper|TonyTony Chopper]], [[franky|Franky]] e [[nico-robin|Robin]] si ritrovano sulla nave, lei sale a bordo con [[silvers-rayleigh|Rayleigh]] e li aggiorna: la Marina si sta avvicinando, [[brook|Brook]] sta arrivando, e l’unico di cui non hanno notizie è [[monkey-d-luffy|Rufy]]. Allora consegna loro la Vivre Card di Rayleigh, perché sarà quella che Rufy seguirà.',
+          en: 'Two years later, the Straw Hats come back to Sabaody one by one, and Shakky keeps track of them. When [[nami|Nami]], [[usopp|Usopp]], [[tony-tony-chopper|Chopper]], [[franky|Franky]] and [[nico-robin|Robin]] meet up on the ship, she comes aboard with [[silvers-rayleigh|Rayleigh]] and brings them up to date: the Marines are closing in, [[brook|Brook]] is on his way, and the only one they have not heard from is [[monkey-d-luffy|Luffy]]. So she gives them Rayleigh’s Vivre Card, since that is what Luffy will follow.',
+        },
+      },
+    },
+  ],
+  'sentomaru': [
+    {
+      episode: 523,
+      chapter: 603,
+      value: {
+        title: { it: 'Molto più forti', en: 'Much stronger' },
+        body: {
+          it: 'A Sabaody, dopo che Sentomaru ha schiacciato a terra il pirata che si spacciava per [[monkey-d-luffy|Rufy]], uno dei suoi due Pacifista riconosce il vero Rufy tra la folla. Rufy lo distrugge e scappa, e [[roronoa-zoro|Zoro]] e [[sanji|Sanji]] distruggono l’altro. A Sentomaru resta soltanto il falso, [[demalo-black|Demaro Black]], legato ai suoi piedi. Più tardi riferisce ai superiori che i pirati di Cappello di Paglia sono diventati molto più forti e sono diretti al Nuovo Mondo.',
+          en: 'On Sabaody, after Sentomaru has flattened the pirate passing himself off as [[monkey-d-luffy|Luffy]], one of his two Pacifista spots the real Luffy in the crowd. Luffy destroys it and runs, and [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] destroy the other. All Sentomaru is left with is the fake, [[demalo-black|Demalo Black]], tied up at his feet. Later he reports to his superiors that the Straw Hats have grown much stronger and are heading for the New World.',
+        },
+      },
+    },
+  ],
+  'camie': [
+    {
+      episode: 529,
+      chapter: 608,
+      value: {
+        title: { it: 'La Baia delle Sirene', en: 'Mermaid Cove' },
+        body: {
+          it: 'Sull’Isola degli Uomini-Pesce, [[monkey-d-luffy|Rufy]] si risveglia a casa di Kayme insieme a [[usopp|Usop]], [[sanji|Sanji]] e [[tony-tony-chopper|TonyTony Chopper]], dopo che la ciurma si è dispersa all’arrivo. Kayme voleva andare a prenderli, racconta, ma credeva che sarebbero arrivati un mese dopo. Il suo appartamento è nel dormitorio della Baia delle Sirene dove vivono le cameriere del Caffè delle Sirene, e lei è una di loro. Racconta che [[hatchan|Octy]] si sta rimettendo nel quartiere degli uomini-pesce e che [[pappag|Pappagu]] ora è uno stilista famoso, poi li accompagna su in città.',
+          en: 'On Fish-Man Island, [[monkey-d-luffy|Luffy]] wakes up in Camie’s home with [[usopp|Usopp]], [[sanji|Sanji]] and [[tony-tony-chopper|Chopper]], after the crew was scattered on the way in. Camie meant to go and meet them, she says, but she thought they were coming a month later. Her apartment is in the dormitory in Mermaid Cove where the waitresses of the Mermaid Café live, and she is one of them. She tells them that [[hatchan|Hatchan]] is recovering in the Fish-Man District and that [[pappag|Pappag]] is now a famous designer, then takes them up into the town.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>

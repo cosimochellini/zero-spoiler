@@ -123,8 +123,8 @@ const SATURNS_CONDITIONS: Timeline<Story> = [
     value: {
       title: { it: 'Le condizioni di Saturn', en: 'Saturn’s conditions' },
       body: {
-        it: 'Anni prima, nel laboratorio che diventerà Egghead, arriva [[borsalino|Kizaru]]: Saturn ha ascoltato con un lumacofono tutti i discorsi di Vegapunk con [[bartholomew-kuma|Kuma]], e ora detta nuove condizioni per curare [[jewelry-bonney|Bonney]]. Oltre a prestare il suo corpo come modello per i Pacifista, Kuma dovrà diventare lui stesso un’arma umana, entrare nella Flotta dei Sette e rinunciare alla propria volontà. Vegapunk protesta. Kuma accetta piangendo: qualunque cosa gli accada, Bonney deve guarire. Chiede soltanto che, una volta guarita, lei torni a Sorbet. Se Kuma romperà il patto, Bonney diventerà una schiava.',
-        en: 'Years earlier, in the laboratory that will become Egghead, [[borsalino|Kizaru]] arrives: Saturn has listened in on all of Vegapunk’s talks with [[bartholomew-kuma|Kuma]] through a Den Den Mushi, and now he sets new conditions for curing [[jewelry-bonney|Bonney]]. Besides lending his body as the model for the Pacifistas, Kuma must become a human weapon himself, join the Seven Warlords and give up his own will. Vegapunk objects. Kuma accepts in tears: whatever becomes of him, Bonney must be cured. He asks only that she go back to Sorbet once she is well. If Kuma ever breaks the deal, Bonney will be made a slave.',
+        it: 'Anni prima, nel laboratorio che diventerà Egghead, arriva [[borsalino|Kizaru]]: Saturn ha ascoltato con un lumacofono tutti i discorsi di Vegapunk con [[bartholomew-kuma|Kuma]], e ora detta nuove condizioni per curare Bonney. Oltre a prestare il suo corpo come modello per i Pacifista, Kuma dovrà diventare lui stesso un’arma umana, entrare nella Flotta dei Sette e rinunciare alla propria volontà. Vegapunk protesta. Kuma accetta piangendo: qualunque cosa gli accada, Bonney deve guarire. Chiede soltanto che, una volta guarita, lei torni a Sorbet. Se Kuma romperà il patto, Bonney diventerà una schiava.',
+        en: 'Years earlier, in the laboratory that will become Egghead, [[borsalino|Kizaru]] arrives: Saturn has listened in on all of Vegapunk’s talks with [[bartholomew-kuma|Kuma]] through a Den Den Mushi, and now he sets new conditions for curing Bonney. Besides lending his body as the model for the Pacifistas, Kuma must become a human weapon himself, join the Seven Warlords and give up his own will. Vegapunk objects. Kuma accepts in tears: whatever becomes of him, Bonney must be cured. He asks only that she go back to Sorbet once she is well. If Kuma ever breaks the deal, Bonney will be made a slave.',
       },
     },
   },
@@ -140,6 +140,83 @@ const THE_LAST_OPERATION: Timeline<Story> = [
       body: {
         it: 'Dopo che [[bartholomew-kuma|Kuma]] ha lasciato andare [[monkey-d-luffy|Rufy]] e ha disperso la sua ciurma, Saturn ordina a Vegapunk di installargli un meccanismo di autodistruzione. Vegapunk lo supplica di lasciare a Kuma almeno un po’ della sua volontà; Saturn rifiuta e lo minaccia di punirlo se disobbedirà. Prima dell’ultima operazione Kuma chiede una sola cosa: quando sarà una macchina, vuole fare la guardia alla nave della ciurma finché uno di loro non tornerà. Vegapunk gli chiede di poter studiare i suoi ricordi, e Kuma li spinge fuori in una bolla. Kuma si chiede se la sua vita abbia fatto del male a qualcuno, e Vegapunk, in lacrime, gli dice che per chi l’ha conosciuto è un eroe.',
         en: 'After [[bartholomew-kuma|Kuma]] lets [[monkey-d-luffy|Luffy]] go and scatters his crew, Saturn orders Vegapunk to fit him with a self-destruct switch. Vegapunk begs him to leave Kuma at least a little of his will; Saturn refuses and threatens to punish him if he disobeys. Before the last operation Kuma asks one thing: once he is a machine, he wants to guard the crew’s ship until one of them comes back. Vegapunk asks to study his memories, and Kuma pushes them out into a bubble. Kuma wonders whether his life has hurt anyone, and Vegapunk, in tears, tells him he is a hero to everyone who met him.',
+      },
+    },
+  },
+]
+
+/** Shanks sinks the Kid Pirates off Elbaph: Kid, Killer. */
+const THE_KID_PIRATES_SINK: Timeline<Story> = [
+  {
+    episode: 1112,
+    chapter: 1079,
+    value: {
+      title: { it: 'Un colpo solo', en: 'A single blow' },
+      body: {
+        it: 'A Erbaf i Pirati di Kidd si trovano davanti le ciurme alleate dei Pirati del Rosso. [[shanks|Shanks]] le manda indietro, e Kidd raccoglie il metallo per un Damned Punk capace di spazzare via l’intera flotta. Shanks arriva prima e lo abbatte con un solo colpo, e Killer, accanto al suo capitano, cade con lui. Il resto della ciurma supplica Shanks di risparmiare Kidd e gli consegna le copie dei Road Poneglyph. Shanks lascia la nave, e [[dorry|Dori]] e [[brogy|Brogi]] la spaccano in due. Kidd cade in mare.',
+        en: 'At Elbaph the Kid Pirates find the allied crews of the Red Hair Pirates in their way. [[shanks|Shanks]] sends them back, and Kid gathers metal for a Damned Punk big enough to wipe out the whole fleet. Shanks gets there first and strikes him down with a single blow, and Killer, beside his captain, falls with him. The rest of the crew beg Shanks to spare Kid and hand over their Road Poneglyph copies. Shanks leaves the ship, and [[dorry|Dorry]] and [[brogy|Brogy]] split it in two. Kid falls into the sea.',
+      },
+    },
+  },
+]
+
+/** Grus refuses to go after Koby and cannot reach Drake: Grus, Drake. */
+const THE_PRINCE_SAYS_NO: Timeline<Story> = [
+  {
+    episode: 1090,
+    value: {
+      title: { it: 'Il Principe dice di no', en: 'The Prince says no' },
+      body: {
+        it: 'Alla base G-14 della Marina, [[helmeppo|Hermeppo]] e [[hibari|Hibari]] supplicano Grus, che chiamano “Principe”, di andare con loro a salvare [[koby|Kobi]]. Lui dice di smetterla e di alzare la testa. L’isola dei pirati è il territorio di [[marshall-d-teach|Barbanera]], ricorda loro: basta stuzzicarla un poco e ne escono pirati assetati di sangue che ti crivellano di colpi, ed è per questo che la chiamano “Alveare”. Quando Hermeppo propone di prendere i serafini di Egghead, Grus gli chiede se sono impazziti. Non riescono a contattare nemmeno Drake, e non c’è niente che possano fare.',
+        en: 'At the G-14 naval branch, [[helmeppo|Helmeppo]] and [[hibari|Hibari]] beg Grus, whom they call the Prince, to come with them and rescue [[koby|Koby]]. He tells them to stop and raise their heads. The Pirate Island is [[marshall-d-teach|Blackbeard]]’s home turf, he reminds them: poke it even a little and bloodthirsty pirates swarm out and shoot you full of holes, which is why it is known as the Beehive. When Helmeppo proposes taking the Seraphim from Egghead, Grus asks whether they are out of their minds. They cannot contact Drake either, and there is nothing they can do.',
+      },
+    },
+  },
+]
+
+/** Vegapunk explains Punk Records and Bonney draws on him: Vegapunk, Bonney. */
+const PUNK_RECORDS: Timeline<Story> = [
+  {
+    episode: 1097,
+    chapter: 1067,
+    value: {
+      title: { it: 'Punk Records', en: 'Punk Records' },
+      body: {
+        it: 'Bonney gli chiede che fine abbia fatto la sua enorme testa, e Vegapunk risponde di averla tagliata. Ha mangiato il Frutto Nomi Nomi, che gli permette di immagazzinare ogni briciola di sapere, e così il suo cervello non smette mai di crescere. La maggior parte ora sta in Punk Records, dentro il grande uovo dell’isola, e la mela che ha sulla testa è un’antenna. I suoi sei satelliti portano ciascuno una delle sue personalità. Bonney gli punta contro una spada laser e pretende che faccia tornare [[bartholomew-kuma|Kuma]] com’era; la spada è un fallimento, dice lui, perché attira gli insetti, e uno sciame la fa svenire.',
+        en: 'Bonney asks what happened to his huge head, and Vegapunk says he cut it. He ate the Brain-Brain Fruit, which lets him store every scrap of knowledge, so his brain never stops growing. Most of it now sits in Punk Records, inside the great egg on the island, and the apple on his head is an antenna. His six satellites each carry one of his personalities. Bonney draws a beam saber on him and demands that he turn [[bartholomew-kuma|Kuma]] back to normal; the saber is a failure, he says, because it attracts insects, and a swarm of them makes her faint.',
+      },
+    },
+  },
+]
+
+/** Saturn tells Bonney where her power came from: Saturn, Bonney. */
+const WHERE_HER_POWER_CAME_FROM: Timeline<Story> = [
+  {
+    episode: 1137,
+    chapter: 1103,
+    value: {
+      title: {
+        it: 'Da dove viene il suo potere',
+        en: 'Where her power came from',
+      },
+      body: {
+        it: 'Saturn dice a Bonney che suo padre è morto. Lei prova a trasformarsi in Nika, il futuro che immagina, ma il suo pugno gonfio si sgonfia. Saturn le spiega perché: il suo potere gliel’ha dato lui, e anche le scaglie di zaffiro che hanno ucciso sua madre, [[ginny|Ginny]], vengono da lui. [[vegapunk|Vegapunk]] si infuria, e Saturn risponde che non si cura dei sentimenti di chi sta sotto di lui. Un marine annuncia che [[bartholomew-kuma|Kuma]] è sbarcato; Saturn dice che è impossibile. Scaraventa a terra Bonney per trafiggerla con una zampa, e Kuma si getta in mezzo, se la strappa dalla schiena e alza contro Saturn il pugno indurito dall’Haki.',
+        en: 'Saturn tells Bonney that her father is dead. She tries to turn herself into Nika, the future she imagines, but her swollen fist shrinks back. Saturn explains why: he is the one who gave her her power, and the Sapphire Scales that killed her mother, [[ginny|Ginny]], came from him too. [[vegapunk|Vegapunk]] rages at him, and Saturn says he does not care about the feelings of those beneath him. A Marine reports that [[bartholomew-kuma|Kuma]] has landed; Saturn calls it impossible. He throws Bonney down to run her through with a leg, and Kuma throws himself in its way, pulls it out of his back and raises a fist hardened with Haki at Saturn.',
+      },
+    },
+  },
+]
+
+/** Bonney and Luffy punch Saturn off the ship: Saturn, Bonney. */
+const TWO_FISTS_OF_NIKA: Timeline<Story> = [
+  {
+    episode: 1152,
+    chapter: 1121,
+    value: {
+      title: { it: 'Due pugni di Nika', en: 'Two fists of Nika' },
+      body: {
+        it: 'Saturn salta sulla nave dei giganti per arrivare a Bonney e [[bartholomew-kuma|Kuma]], e la ciurma deve respingere i suoi attacchi. Poi vede, sconvolto, che Bonney si è trasformata in Nika. Spronata da [[monkey-d-luffy|Rufy]], e ricordando tutto quello che Saturn le ha tolto, lo colpisce con un pugno gigante mentre Rufy lo tempesta dei suoi. I colpi gli aprono buchi nel corpo e lo rispediscono su Egghead.',
+        en: 'Saturn leaps onto the giants’ ship to get at Bonney and [[bartholomew-kuma|Kuma]], and the crew has to fight off his attacks. Then he sees, to his shock, that Bonney has made herself into Nika. Urged on by [[monkey-d-luffy|Luffy]], and remembering everything Saturn took from her, she strikes him with a swollen fist while Luffy lands a barrage of his own. The blows tear holes through Saturn’s body and send him flying back onto Egghead.',
       },
     },
   },
@@ -193,16 +270,7 @@ export const eggheadChronicles = {
     },
   ],
   'prince-grus': [
-    {
-      episode: 1090,
-      value: {
-        title: { it: 'Il Principe dice di no', en: 'The Prince says no' },
-        body: {
-          it: 'Alla base G-14 della Marina, [[helmeppo|Hermeppo]] e [[hibari|Hibari]] supplicano Grus, che chiamano “Principe”, di andare con loro a salvare [[koby|Kobi]]. Lui dice di smetterla e di alzare la testa. L’isola dei pirati è il territorio di [[marshall-d-teach|Barbanera]], ricorda loro: basta stuzzicarla un poco e ne escono pirati assetati di sangue che ti crivellano di colpi, ed è per questo che la chiamano “Alveare”. Quando Hermeppo propone di prendere i serafini di Egghead, Grus gli chiede se sono impazziti. Non riescono a contattare nemmeno [[x-drake|Drake]], e non c’è niente che possano fare.',
-          en: 'At the G-14 naval branch, [[helmeppo|Helmeppo]] and [[hibari|Hibari]] beg Grus, whom they call the Prince, to come with them and rescue [[koby|Koby]]. He tells them to stop and raise their heads. The Pirate Island is [[marshall-d-teach|Blackbeard]]’s home turf, he reminds them: poke it even a little and bloodthirsty pirates swarm out and shoot you full of holes, which is why it is known as the Beehive. When Helmeppo proposes taking the Seraphim from Egghead, Grus asks whether they are out of their minds. They cannot contact [[x-drake|Drake]] either, and there is nothing they can do.',
-        },
-      },
-    },
+    ...THE_PRINCE_SAYS_NO,
     {
       episode: 1114,
       chapter: 1081,
@@ -731,17 +799,7 @@ export const eggheadChronicles = {
         },
       },
     },
-    {
-      episode: 1097,
-      chapter: 1067,
-      value: {
-        title: { it: 'Punk Records', en: 'Punk Records' },
-        body: {
-          it: '[[jewelry-bonney|Bonney]] gli chiede che fine abbia fatto la sua enorme testa, e Vegapunk risponde di averla tagliata. Ha mangiato il Frutto Nomi Nomi, che gli permette di immagazzinare ogni briciola di sapere, e così il suo cervello non smette mai di crescere. La maggior parte ora sta in Punk Records, dentro il grande uovo dell’isola, e la mela che ha sulla testa è un’antenna. I suoi sei satelliti portano ciascuno una delle sue personalità. Bonney gli punta contro una spada laser e pretende che faccia tornare [[bartholomew-kuma|Kuma]] com’era; la spada è un fallimento, dice lui, perché attira gli insetti, e uno sciame la fa svenire.',
-          en: '[[jewelry-bonney|Bonney]] asks what happened to his huge head, and Vegapunk says he cut it. He ate the Brain-Brain Fruit, which lets him store every scrap of knowledge, so his brain never stops growing. Most of it now sits in Punk Records, inside the great egg on the island, and the apple on his head is an antenna. His six satellites each carry one of his personalities. Bonney draws a beam saber on him and demands that he turn [[bartholomew-kuma|Kuma]] back to normal; the saber is a failure, he says, because it attracts insects, and a swarm of them makes her faint.',
-        },
-      },
-    },
+    ...PUNK_RECORDS,
     {
       episode: 1098,
       chapter: 1068,
@@ -970,20 +1028,7 @@ export const eggheadChronicles = {
     },
     ...SATURNS_CONDITIONS,
     ...THE_LAST_OPERATION,
-    {
-      episode: 1137,
-      chapter: 1103,
-      value: {
-        title: {
-          it: 'Da dove viene il suo potere',
-          en: 'Where her power came from',
-        },
-        body: {
-          it: 'Saturn dice a [[jewelry-bonney|Bonney]] che suo padre è morto. Lei prova a trasformarsi in Nika, il futuro che immagina, ma il suo pugno gonfio si sgonfia. Saturn le spiega perché: il suo potere gliel’ha dato lui, e anche le scaglie di zaffiro che hanno ucciso sua madre, [[ginny|Ginny]], vengono da lui. [[vegapunk|Vegapunk]] si infuria, e Saturn risponde che non si cura dei sentimenti di chi sta sotto di lui. Un marine annuncia che [[bartholomew-kuma|Kuma]] è sbarcato; Saturn dice che è impossibile. Scaraventa a terra Bonney per trafiggerla con una zampa, e Kuma si getta in mezzo, se la strappa dalla schiena e alza contro Saturn il pugno indurito dall’Haki.',
-          en: 'Saturn tells [[jewelry-bonney|Bonney]] that her father is dead. She tries to turn herself into Nika, the future she imagines, but her swollen fist shrinks back. Saturn explains why: he is the one who gave her her power, and the Sapphire Scales that killed her mother, [[ginny|Ginny]], came from him too. [[vegapunk|Vegapunk]] rages at him, and Saturn says he does not care about the feelings of those beneath him. A Marine reports that [[bartholomew-kuma|Kuma]] has landed; Saturn calls it impossible. He throws Bonney down to run her through with a leg, and Kuma throws himself in its way, pulls it out of his back and raises a fist hardened with Haki at Saturn.',
-        },
-      },
-    },
+    ...WHERE_HER_POWER_CAME_FROM,
     {
       episode: 1138,
       chapter: 1104,
@@ -1044,17 +1089,7 @@ export const eggheadChronicles = {
       },
     },
     ...TWO_HUNDRED_YEARS_AGO,
-    {
-      episode: 1152,
-      chapter: 1121,
-      value: {
-        title: { it: 'Due pugni di Nika', en: 'Two fists of Nika' },
-        body: {
-          it: 'Saturn salta sulla nave dei giganti per arrivare a [[jewelry-bonney|Bonney]] e [[bartholomew-kuma|Kuma]], e la ciurma deve respingere i suoi attacchi. Poi vede, sconvolto, che Bonney si è trasformata in Nika. Spronata da [[monkey-d-luffy|Rufy]], e ricordando tutto quello che Saturn le ha tolto, lo colpisce con un pugno gigante mentre Rufy lo tempesta dei suoi. I colpi gli aprono buchi nel corpo e lo rispediscono su Egghead.',
-          en: 'Saturn leaps onto the giants’ ship to get at [[jewelry-bonney|Bonney]] and [[bartholomew-kuma|Kuma]], and the crew has to fight off his attacks. Then he sees, to his shock, that Bonney has made herself into Nika. Urged on by [[monkey-d-luffy|Luffy]], and remembering everything Saturn took from her, she strikes him with a swollen fist while Luffy lands a barrage of his own. The blows tear holes through Saturn’s body and send him flying back onto Egghead.',
-        },
-      },
-    },
+    ...TWO_FISTS_OF_NIKA,
     ...SENT_BACK_TO_MARY_GEOISE,
     {
       episode: 1155,
@@ -1240,5 +1275,97 @@ export const eggheadChronicles = {
     },
     ...SENT_BACK_TO_MARY_GEOISE,
     ...SCIENCE_AND_DEFENCE,
+  ],
+  'eustass-kid': [...THE_KID_PIRATES_SINK],
+  'killer': [...THE_KID_PIRATES_SINK],
+  'x-drake': [
+    ...THE_PRINCE_SAYS_NO,
+    {
+      episode: 1150,
+      chapter: 1117,
+      value: {
+        title: { it: 'Lasciatemi solo', en: 'Leave me alone' },
+        body: {
+          it: 'All’ospedale generale della Marina, a GS, i membri della SWORD si stanno riprendendo, e fra loro c’è di nuovo Drake, che si sta rimettendo anche lui dopo Wano. Quando [[kujaku|Kujaku]] passa a trovarlo, Drake chiede di essere lasciato solo. Poi, come tanta gente in tutto il mondo, ascolta il messaggio che [[vegapunk|Vegapunk]] sta trasmettendo da Egghead.',
+          en: 'At the Marines’ GS General Hospital the members of SWORD are recovering, and Drake is back among them, recovering too after Wano. When [[kujaku|Kujaku]] comes to see him, Drake asks to be left alone. Then, like people all over the world, he listens to the message [[vegapunk|Vegapunk]] is broadcasting from Egghead.',
+        },
+      },
+    },
+  ],
+  'jewelry-bonney': [
+    {
+      episode: 1090,
+      chapter: 1061,
+      value: {
+        title: { it: 'Un’isola del Governo', en: 'A Government island' },
+        body: {
+          it: 'Uno squalo di metallo attacca la Thousand Sunny, e Bonney finisce in mare insieme a [[monkey-d-luffy|Rufy]] e [[tony-tony-chopper|TonyTony Chopper]]. [[jinbe|Jinbe]] si tuffa, li tira fuori tutti e tre e li porta a riva. Mentre si asciugano, Bonney li ringrazia di averle salvato la vita: è venuta da sola, e la sua nave l’ha mangiata lo squalo. Quando Rufy propone di cercare un ristorante, lei gli dice che non ce ne sono: quella è Egghead, un’isola del Governo Mondiale, e lei ha un conto da regolare con lo scienziato che ci vive.',
+          en: 'A metal shark attacks the Thousand Sunny, and Bonney ends up in the sea with [[monkey-d-luffy|Luffy]] and [[tony-tony-chopper|Chopper]]. [[jinbe|Jinbe]] dives in, pulls all three of them out and carries them to shore. While they dry off, Bonney thanks them for saving her life: she came alone, and the shark ate her ship. When Luffy suggests looking for a restaurant, she tells him there are none: this is Egghead, a World Government island, and she has business with the scientist who lives there.',
+        },
+      },
+    },
+    ...PUNK_RECORDS,
+    ...SATURNS_CONDITIONS,
+    ...WHERE_HER_POWER_CAME_FROM,
+    ...TWO_FISTS_OF_NIKA,
+  ],
+  'sentomaru': [
+    {
+      episode: 1100,
+      chapter: 1069,
+      value: {
+        title: { it: 'Da che parte stare', en: 'Which side to take' },
+        body: {
+          it: 'Con il CP0 all’attacco di Egghead, Sentomaru non sa da che parte stare: gli agenti dovrebbero essere loro alleati, e i pirati i nemici. [[vegapunk|Vegapunk]] gli ricorda di averlo salvato quando era un bambino povero, e gli dice di decidere da solo. Sentomaru prende il comando dei serafini e li scaglia contro gli agenti, mentre uno di loro accompagna i pirati di Cappello di Paglia verso la Frontier Dome. Ha appena ritrovato [[monkey-d-luffy|Rufy]] quando [[rob-lucci|Lucci]] lo trafigge al petto, perché il CP0 si riprenda i serafini.',
+          en: 'With CP0 attacking Egghead, Sentomaru does not know which side to take: the agents are supposed to be their allies, and pirates their enemies. [[vegapunk|Vegapunk]] reminds him that he saved him when he was a poor child, and tells him to decide for himself. Sentomaru takes command of the Seraphim and turns them on the agents, while one of them carries the Straw Hats on to the Frontier Dome. He has just met [[monkey-d-luffy|Luffy]] again when [[rob-lucci|Lucci]] stabs him through the chest, so that CP0 can take the Seraphim back.',
+        },
+      },
+    },
+    {
+      episode: 1125,
+      chapter: 1091,
+      value: {
+        title: { it: 'Contro un ammiraglio', en: 'Against an admiral' },
+        body: {
+          it: 'Quando [[borsalino|Kizaru]] arriva di persona a Egghead, Sentomaru lo aspetta: scaglia i Pacifista contro la flotta della Marina e para il primo colpo dell’ammiraglio. Kizaru gli dice di arrendersi; Sentomaru risponde che sta con i pirati di Cappello di Paglia per aiutare [[vegapunk|Vegapunk]], che un tempo gli ha salvato la vita. Non riesce a colpirlo finché l’ammiraglio non abbassa la guardia, e anche allora Kizaru non sente niente e lo schianta a terra con un raggio di luce. Sentomaru resta privo di sensi, e i Pacifista passano al comando di Kizaru.',
+          en: 'When [[borsalino|Kizaru]] comes to Egghead himself, Sentomaru is waiting for him: he sets the Pacifista on the Marine fleet and blocks the admiral’s first strike. Kizaru tells him to surrender; Sentomaru answers that he has sided with the Straw Hats to help [[vegapunk|Vegapunk]], who once saved his life. He cannot land a blow until the admiral lowers his guard, and even then Kizaru shrugs it off and blasts him into the ground with a beam of light. Sentomaru is left unconscious, and Kizaru takes command of the Pacifista.',
+        },
+      },
+    },
+    {
+      episode: 1137,
+      chapter: 1103,
+      value: {
+        title: { it: 'Legato', en: 'Tied up' },
+        body: {
+          it: 'Scaraventata giù dal Labophase da [[borsalino|Kizaru]], [[jewelry-bonney|Bonney]] precipita fino al livello di sotto, e Sentomaru, gravemente ferito e a malapena cosciente, la prende al volo un attimo prima che tocchi terra. Le dice di andarsene finché può, perché la Marina ha cominciato a sbarcare sull’isola. Bonney scappa. Più tardi i marine trovano Sentomaru svenuto e coperto di ustioni, lo legano e lo tengono sotto tiro.',
+          en: 'Kicked off the Labophase by [[borsalino|Kizaru]], [[jewelry-bonney|Bonney]] falls all the way to the level below, and Sentomaru, badly wounded and barely conscious, catches her just before she hits the ground. He tells her to get away while she can, because the Marines have begun landing on the island. Bonney runs. Later the Marines find Sentomaru unconscious and covered in burns, tie him up and hold him at gunpoint.',
+        },
+      },
+    },
+    {
+      episode: 1154,
+      chapter: 1124,
+      value: {
+        title: { it: 'Una barca a remi', en: 'A rowing boat' },
+        body: {
+          it: 'I pirati di Cappello di Paglia e i giganti sono fuggiti da Egghead, e quasi tutti i marine intorno all’isola giacciono privi di sensi. Sentomaru, che era prigioniero, è riuscito ad andarsene: su una piccola barca a remi passa da solo accanto alla lunga fila delle navi da guerra, con qualche provvista e la sua ascia accanto. Sul viso gli scorrono le lacrime.',
+          en: 'The Straw Hats and the giants have escaped from Egghead, and almost all the Marines around the island lie unconscious. Sentomaru, who was a prisoner, has got away: in a small rowing boat he passes alone along the long line of warships, with some supplies and his axe beside him. Tears are running down his face.',
+        },
+      },
+    },
+  ],
+  'emporio-ivankov': [
+    {
+      episode: 1098,
+      chapter: 1068,
+      value: {
+        title: { it: 'Kuma se ne va', en: 'Kuma leaves' },
+        body: {
+          it: 'Sull’isola Momoiro l’Armata Rivoluzionaria sta riparando [[bartholomew-kuma|Orso]], quando lui si alza da solo. Riesce a malapena a muoversi, cade e si rialza, e continua a cercare di scappare. Ivankov lo supplica di fermarsi, ma Kuma corre fino alla riva. Mentre i rivoluzionari lo inseguono, con il potere del suo frutto sparisce dall’isola, sotto gli occhi di Ivankov e di [[monkey-d-dragon|Dragon]].',
+          en: 'On Momoiro Island the Revolutionary Army is repairing [[bartholomew-kuma|Kuma]] when he gets up on his own. He can barely move, falls and gets back up, and keeps trying to run. Ivankov begs him to stop, but Kuma runs to the shore. As the revolutionaries chase him, he uses his fruit’s power to vanish from the island, before the eyes of Ivankov and [[monkey-d-dragon|Dragon]].',
+        },
+      },
+    },
   ],
 } satisfies Record<string, Timeline<Story>>

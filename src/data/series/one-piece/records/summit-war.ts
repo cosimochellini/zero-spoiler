@@ -1,8 +1,13 @@
 import type { Origin } from '~/data/types'
 
+import { dressrosaChronicles } from './dressrosa.chronicle'
+import { eggheadChronicles } from './egghead.chronicle'
+import { fishManIslandChronicles } from './fish-man-island.chronicle'
 import type { OnePieceSaga } from './saga'
 import { summitWarChronicles } from './summit-war.chronicle'
 import { summitWarRelationships } from './summit-war.relationships'
+import { wanoChronicles } from './wano.chronicle'
+import { wholeCakeChronicles } from './whole-cake.chronicle'
 
 /**
  * The Summit War saga, episodes 385 to 516: an archipelago of bubbles, an
@@ -1109,6 +1114,13 @@ export const summitWar: OnePieceSaga = {
     },
     'eustass-kid': {
       relationships: summitWarRelationships['eustass-kid'],
+      chronicle: [
+        ...summitWarChronicles['eustass-kid'],
+        ...dressrosaChronicles['eustass-kid'],
+        ...wholeCakeChronicles['eustass-kid'],
+        ...wanoChronicles['eustass-kid'],
+        ...eggheadChronicles['eustass-kid'],
+      ],
       role: {
         it: 'Capitano dei Pirati di Kidd',
         en: 'Captain of the Kid Pirates',
@@ -1286,6 +1298,10 @@ export const summitWar: OnePieceSaga = {
     },
     'camie': {
       relationships: summitWarRelationships.camie,
+      chronicle: [
+        ...summitWarChronicles.camie,
+        ...fishManIslandChronicles.camie,
+      ],
       role: [
         {
           episode: 385,
@@ -1399,6 +1415,10 @@ export const summitWar: OnePieceSaga = {
     },
     'shakky': {
       relationships: summitWarRelationships.shakky,
+      chronicle: [
+        ...summitWarChronicles.shakky,
+        ...fishManIslandChronicles.shakky,
+      ],
       role: { it: 'Padrona del bar', en: 'Bar owner' },
       log: {
         it: 'Tiene un locale fra le mangrovie dove il conto è sempre più alto di quanto dovrebbe, e l’insegna lo ammette apertamente. Conosce per nome ogni pirata sbarcato sull’arcipelago e ne segue le taglie sui giornali come altri seguono il tempo. Sa dove si trova l’uomo capace di rivestire una nave, e non spiega a nessuno come faccia a saperlo.',
@@ -1439,6 +1459,12 @@ export const summitWar: OnePieceSaga = {
     },
     'killer': {
       relationships: summitWarRelationships.killer,
+      chronicle: [
+        ...summitWarChronicles.killer,
+        ...dressrosaChronicles.killer,
+        ...wanoChronicles.killer,
+        ...eggheadChronicles.killer,
+      ],
       role: {
         it: 'Combattente dei Pirati di Kidd',
         en: 'Combatant of the Kid Pirates',
@@ -1510,6 +1536,11 @@ export const summitWar: OnePieceSaga = {
     },
     'scratchmen-apoo': {
       relationships: summitWarRelationships['scratchmen-apoo'],
+      chronicle: [
+        ...summitWarChronicles['scratchmen-apoo'],
+        ...dressrosaChronicles['scratchmen-apoo'],
+        ...wanoChronicles['scratchmen-apoo'],
+      ],
       role: {
         it: 'Capitano dei Pirati On Air',
         en: 'Captain of the On Air Pirates',
@@ -1545,6 +1576,11 @@ export const summitWar: OnePieceSaga = {
     },
     'basil-hawkins': {
       relationships: summitWarRelationships['basil-hawkins'],
+      chronicle: [
+        ...summitWarChronicles['basil-hawkins'],
+        ...dressrosaChronicles['basil-hawkins'],
+        ...wanoChronicles['basil-hawkins'],
+      ],
       role: {
         it: 'Capitano dei Pirati di Hawkins',
         en: 'Captain of the Hawkins Pirates',
@@ -1583,6 +1619,11 @@ export const summitWar: OnePieceSaga = {
     },
     'x-drake': {
       relationships: summitWarRelationships['x-drake'],
+      chronicle: [
+        ...summitWarChronicles['x-drake'],
+        ...wanoChronicles['x-drake'],
+        ...eggheadChronicles['x-drake'],
+      ],
       role: [
         {
           episode: 392,
@@ -1672,6 +1713,7 @@ export const summitWar: OnePieceSaga = {
     },
     'urouge': {
       relationships: summitWarRelationships.urouge,
+      chronicle: [...summitWarChronicles.urouge, ...dressrosaChronicles.urouge],
       role: {
         it: 'Capitano dei Pirati del Monaco Decaduto',
         en: 'Captain of the Fallen Monk Pirates',
@@ -1700,6 +1742,10 @@ export const summitWar: OnePieceSaga = {
     },
     'capone-bege': {
       relationships: summitWarRelationships['capone-bege'],
+      chronicle: [
+        ...summitWarChronicles['capone-bege'],
+        ...wholeCakeChronicles['capone-bege'],
+      ],
       role: {
         it: 'Capitano dei Pirati Fire Tank',
         en: 'Captain of the Fire Tank Pirates',
@@ -1747,6 +1793,12 @@ export const summitWar: OnePieceSaga = {
     },
     'jewelry-bonney': {
       relationships: summitWarRelationships['jewelry-bonney'],
+      chronicle: [
+        ...summitWarChronicles['jewelry-bonney'],
+        ...dressrosaChronicles['jewelry-bonney'],
+        ...wholeCakeChronicles['jewelry-bonney'],
+        ...eggheadChronicles['jewelry-bonney'],
+      ],
       role: {
         it: 'Capitana dei Pirati di Bonney',
         en: 'Captain of the Bonney Pirates',
@@ -1794,6 +1846,10 @@ export const summitWar: OnePieceSaga = {
     },
     'saint-charloss': {
       relationships: summitWarRelationships['saint-charloss'],
+      chronicle: [
+        ...summitWarChronicles['saint-charloss'],
+        ...wholeCakeChronicles['saint-charloss'],
+      ],
       role: { it: 'Nobile Mondiale', en: 'World Noble' },
       log: {
         it: 'Cammina sull’arcipelago dentro una bolla di vetro, perché l’aria che respirano gli altri non è degna di lui, e spara a chiunque gli passi troppo vicino. Alla casa d’aste compra persone come si comprano i mobili e pretende che la sala si inginocchi. Nessuno reagisce, perché alzare una mano su di lui significa chiamare un ammiraglio.',
@@ -1835,6 +1891,11 @@ export const summitWar: OnePieceSaga = {
     },
     'sentomaru': {
       relationships: summitWarRelationships.sentomaru,
+      chronicle: [
+        ...summitWarChronicles.sentomaru,
+        ...fishManIslandChronicles.sentomaru,
+        ...eggheadChronicles.sentomaru,
+      ],
       role: { it: 'Guardia del corpo', en: 'Bodyguard' },
       log: {
         it: 'Si presenta come la guardia del corpo dello scienziato del Governo e si vanta di avere la difesa più solida del mondo. Porta un’ascia enorme sulla schiena e una cintura da lottatore, e risponde alle domande con una scortesia che sembra studiata. Comanda i giganti corazzati che camminano fra le mangrovie, e li chiama con un ordine secco.',
@@ -2008,6 +2069,10 @@ export const summitWar: OnePieceSaga = {
     },
     'emporio-ivankov': {
       relationships: summitWarRelationships['emporio-ivankov'],
+      chronicle: [
+        ...summitWarChronicles['emporio-ivankov'],
+        ...eggheadChronicles['emporio-ivankov'],
+      ],
       role: [
         {
           episode: 438,
@@ -2642,6 +2707,7 @@ export const summitWar: OnePieceSaga = {
     },
     'momonga': {
       relationships: summitWarRelationships.momonga,
+      chronicle: summitWarChronicles.momonga,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'Sbarca su un’isola dove agli uomini è vietato mettere piede, con l’ordine di consegnare una convocazione all’imperatrice e nessuna voglia di discutere. Tiene gli occhi bassi per tutto il tempo, e quando lo sguardo di lei lo raggiunge si conficca una lama nella gamba per non cedere. Aspetta la risposta e riparte senza aggiungere altro.',

@@ -1,4 +1,5 @@
 import type { OnePieceSaga } from './saga'
+import { wanoChronicles } from './wano.chronicle'
 import { wholeCakeChronicles } from './whole-cake.chronicle'
 import { wholeCakeRelationships } from './whole-cake.relationships'
 
@@ -1218,7 +1219,10 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-linlin': {
       relationships: wholeCakeRelationships['charlotte-linlin'],
-      chronicle: wholeCakeChronicles['charlotte-linlin'],
+      chronicle: [
+        ...wholeCakeChronicles['charlotte-linlin'],
+        ...wanoChronicles['charlotte-linlin'],
+      ],
       role: [
         {
           episode: 786,

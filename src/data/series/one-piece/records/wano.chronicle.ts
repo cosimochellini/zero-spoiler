@@ -11,8 +11,8 @@ const TOBIROPPO_ARRIVE = {
   value: {
     title: { it: 'Arrivano i sei', en: 'The six arrive' },
     body: {
-      it: 'A Onigashima il banchetto della Festa del Fuoco è in pieno svolgimento, e [[kaido|Kaido]] vuole sapere dove sia finito suo figlio. Al suo posto sono arrivati i Tobiroppo. [[queen|Queen]] chiama a gran voce uno dopo l’altro tutti i gradi della ciurma, ma quando tocca ai Tobiroppo nessuno risponde, e lui passa oltre. I sei guardano da un posto tutto loro: [[x-drake|X Drake]], Sasaki, Page One, Ulti, [[whos-who|Who’s Who]] e Black Maria. Parlano del caratteraccio di Ulti, e si chiedono perché siano stati convocati tutti e sei.',
-      en: 'On Onigashima the Fire Festival banquet is in full swing, and [[kaido|Kaido]] wants to know where his son has got to. The Tobiroppo have arrived instead. [[queen|Queen]] gives a shout to every rank of the crew in turn, but when he calls on the Tobiroppo, none of them answers, and he moves on. The six watch from a place of their own: [[x-drake|X Drake]], Sasaki, Page One, Ulti, [[whos-who|Who’s-Who]] and Black Maria. They talk about Ulti’s short temper, and wonder why all six of them have been summoned.',
+      it: 'A Onigashima il banchetto della Festa del Fuoco è in pieno svolgimento, e [[kaido|Kaido]] vuole sapere dove sia finito suo figlio. Al suo posto sono arrivati i Tobiroppo. [[queen|Queen]] chiama a gran voce uno dopo l’altro tutti i gradi della ciurma, ma quando tocca ai Tobiroppo nessuno risponde, e lui passa oltre. I sei guardano da un posto tutto loro: X Drake, Sasaki, Page One, Ulti, [[whos-who|Who’s Who]] e Black Maria. Parlano del caratteraccio di Ulti, e si chiedono perché siano stati convocati tutti e sei.',
+      en: 'On Onigashima the Fire Festival banquet is in full swing, and [[kaido|Kaido]] wants to know where his son has got to. The Tobiroppo have arrived instead. [[queen|Queen]] gives a shout to every rank of the crew in turn, but when he calls on the Tobiroppo, none of them answers, and he moves on. The six watch from a place of their own: X Drake, Sasaki, Page One, Ulti, [[whos-who|Who’s-Who]] and Black Maria. They talk about Ulti’s short temper, and wonder why all six of them have been summoned.',
     },
   },
 } satisfies Dated<Story>
@@ -104,6 +104,203 @@ const TWO_EMPERORS = {
     body: {
       it: 'Queen ha portato [[charlotte-linlin|Big Mom]] in catene a Onigashima. Lei fa una proposta a King: gli perdonerà di aver attaccato la sua nave se entrerà nella sua ciurma. King rifiuta. Poi arriva [[kaido|Kaido]] e ordina di toglierle le catene. Appena è libera, i due Imperatori si scontrano.',
       en: 'Queen has brought [[charlotte-linlin|Big Mom]] to Onigashima in chains. She makes King an offer: she will forgive him for attacking her ship if he joins her crew. King refuses. Then [[kaido|Kaido]] arrives and orders her chains removed. The moment she is free, the two Emperors clash.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Law warns Sanji who is coming for the soba seller: Page One, Drake, Hawkins. */
+const HUNTING_THE_SOBA_SELLER = {
+  episode: 923,
+  chapter: 929,
+  value: {
+    title: {
+      it: 'A caccia del venditore di soba',
+      en: 'Hunting the soba seller',
+    },
+    body: {
+      it: 'Nella Capitale fiorita [[trafalgar-law|Law]] avverte [[sanji|Sanji]]: due dei Tobiroppo, i sei ufficiali più forti dei Pirati delle Cento Bestie, stanno arrivando per il venditore di soba. Uno dei due è X Drake. L’altro è Page One, che ha mangiato un frutto Zoan antico e si trasforma in uno spinosauro. Con loro c’è Hawkins.',
+      en: 'In the Flower Capital [[trafalgar-law|Law]] warns [[sanji|Sanji]]: two of the Tobiroppo, the six strongest officers of the Beasts Pirates, are coming for the soba seller. One of the two is X Drake. The other is Page One, who has eaten an Ancient Zoan fruit and turns into a spinosaurus. Hawkins comes with them.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The bathhouse raid in the Flower Capital: Drake, Hawkins. */
+const STEALTH_BLACK = {
+  episode: 932,
+  chapter: 936,
+  value: {
+    title: { it: 'Retata al bagno pubblico', en: 'A raid on the bathhouse' },
+    body: {
+      it: 'Nella Capitale fiorita Hawkins e Drake guidano una retata in un bagno pubblico: cercano chi porta sulla caviglia la luna crescente dei Kozuki. Hawkins nota [[nami|Nami]] nascosta dietro [[shinobu|Shinobu]] e prova a tirarla fuori, e così viene scoperto anche [[sanji|Sanji]]. Drake entra nel bagno. Quando vedono Sanji nella sua tuta da battaglia, i due lo riconoscono: è Stealth Black, l’eroe mascherato che ha affrontato Page One. Il gruppo di Sanji riesce a scappare, e Hawkins e Drake riprendono la ronda.',
+      en: 'In the Flower Capital Hawkins and Drake lead a raid on a bathhouse, looking for anyone with the Kozuki crescent moon on their ankle. Hawkins spots [[nami|Nami]] hiding behind [[shinobu|Shinobu]] and tries to pull her out, and that exposes [[sanji|Sanji]] too. Drake comes into the bathhouse. When they see Sanji in his raid suit, the two recognise him: he is Stealth Black, the masked hero who fought Page One. Sanji’s group gets away, and Hawkins and Drake go back to their patrol.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Killer brought to Udon and the water torture: Kid, Killer. */
+const WATER_TORTURE = {
+  episode: 942,
+  chapter: 944,
+  value: {
+    title: { it: 'Sott’acqua', en: 'Under the water' },
+    body: {
+      it: 'Kidd è riuscito a scappare dalla miniera-prigione di Udon, ma quando vede che ci portano Killer prova ad assalire la scorta e viene ripreso. Killer è l’assassino mascherato Kamazo che ha affrontato [[roronoa-zoro|Zoro]] a Ringo e che è stato messo al tappeto da lui. Tornati in prigione, Kidd gli chiede cosa gli abbia fatto [[kaido|Kaido]] e che fine abbia fatto la ciurma, ma Killer non riesce a rispondere: ride e piange allo stesso tempo. Allora [[queen|Queen]] li sottopone entrambi alla tortura dell’acqua, e minaccia di tenerli sommersi finché [[monkey-d-luffy|Rufy]] e [[hyogoro|Hyogoro]] non saranno morti nell’Inferno del Sumo.',
+      en: 'Kid has escaped from the prison mine of Udon, but when he sees Killer being brought there he goes for the escort and is caught again. Killer is the masked assassin Kamazo who fought [[roronoa-zoro|Zoro]] in Ringo and was cut down by him. Back in the prison, Kid asks him what [[kaido|Kaido]] has done to him and what became of their crew, but Killer cannot answer: he is laughing and crying at once. Then [[queen|Queen]] puts them both through water torture, and threatens to keep them under until [[monkey-d-luffy|Luffy]] and [[hyogoro|Hyogoro]] die in the Sumo Inferno.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The takeover of Udon and Kid's refusal: Kid, Killer. */
+const NO_ALLIANCE = {
+  episode: 950,
+  chapter: 950,
+  value: {
+    title: { it: 'Nessuna alleanza', en: 'No alliance' },
+    body: {
+      it: 'Quando [[charlotte-linlin|Big Mom]] fa roteare [[queen|Queen]] per la prigione, lui si schianta contro la macchina che tiene Kidd e Killer sott’acqua, e i due escono dall’acqua vivi. Mentre [[monkey-d-luffy|Rufy]] e i suoi alleati si prendono la prigione di Udon, [[raizo|Raizo]] lancia loro le chiavi e i due si liberano dalle manette. Kidd resta seduto a guardare. A presa conclusa, Rufy gli propone un’alleanza per battere [[kaido|Kaido]]. Kidd rifiuta: è già stato tradito da Apoo e da Hawkins. Se ne va con Killer a cercare il resto della ciurma.',
+      en: 'When [[charlotte-linlin|Big Mom]] swings [[queen|Queen]] around the prison, he crashes into the machine holding Kid and Killer under the water, and the two come out of it alive. As [[monkey-d-luffy|Luffy]] and his allies take over the prison of Udon, [[raizo|Raizo]] tosses them keys and they free themselves from their cuffs. Kid sits and watches. Once the takeover is over, Luffy offers him an alliance to defeat [[kaido|Kaido]]. Kid refuses: Apoo and Hawkins have already betrayed him once. He leaves with Killer to find the rest of their crew.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Law makes Hawkins tell how the alliance ended: Hawkins, Apoo, Kid, Killer. */
+const APOOS_BETRAYAL = {
+  episode: 955,
+  chapter: 954,
+  value: {
+    title: { it: 'Il tradimento di Apoo', en: 'Apoo’s betrayal' },
+    body: {
+      it: 'Nella Capitale fiorita Basil Hawkins sta per interrogare [[trafalgar-law|Law]], rinchiuso in una cella, ma Law riceve un aiuto segreto da [[x-drake|Drake]], mette fuori combattimento Hawkins e lo fa a pezzi. Con la spada puntata, lo costringe a raccontare come è finita l’alleanza con Kidd e Apoo. Quando [[kaido|Kaido]] è piombato sulla loro base, racconta Hawkins, Apoo lavorava già per lui e li aveva attirati in trappola per farli diventare suoi sottoposti. Kidd e Killer si sono rifiutati di arrendersi, hanno combattuto e sono stati sconfitti. Hawkins invece si è sottomesso, perché non c’era modo né di vincere né di fuggire.',
+      en: 'In the Flower Capital Basil Hawkins is about to question [[trafalgar-law|Law]], locked in a cell, but Law gets secret help from [[x-drake|Drake]], overpowers Hawkins and cuts him to pieces. At sword point, he makes Hawkins tell how the alliance with Kid and Apoo came to an end. When [[kaido|Kaido]] dropped onto their base, Hawkins says, Apoo was already working for him and had set them up to become his subordinates. Kid and Killer refused to submit, fought and were beaten. Hawkins submitted, because there was no way to win and no way to escape.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Kid goes after Apoo on the Live Floor: Kid, Killer, Apoo. */
+const A_SCORE_WITH_APOO = {
+  episode: 985,
+  chapter: 980,
+  value: {
+    title: { it: 'Un conto con Apoo', en: 'A score with Apoo' },
+    body: {
+      it: 'Al Live Floor di Onigashima la festa è in pieno svolgimento, e i Pirati di Kidd, travestiti da Pirati delle Cento Bestie, avanzano senza farsi notare. Poi [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] cominciano a fare baccano, e Kidd prova a ignorarli. Quando però vede Scratchmen Apoo lanciarsi contro i due, non si trattiene più: mentre Apoo è distratto, Kidd lo colpisce per vendicarsi. Killer non riesce a fermarlo. Apoo si riprende in fretta e risponde all’attacco.',
+      en: 'On Onigashima’s Live Floor the festival is in full swing, and the Kid Pirates, disguised as Beasts Pirates, move through it unnoticed. Then [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] start causing a commotion, and Kid tries to ignore them. But when he sees Scratchmen Apoo go after the two, he cannot hold back: while Apoo is distracted, Kid strikes him for revenge. Killer cannot stop him. Apoo quickly recovers and hits back.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Drake is unmasked and changes sides: Drake, Hawkins. */
+const THE_TRAITOR = {
+  episode: 1001,
+  chapter: 990,
+  value: {
+    title: { it: 'Il traditore', en: 'The traitor' },
+    body: {
+      it: 'Mentre l’alleanza dei ribelli mette a soqquadro Onigashima, Drake dice a Hawkins, ancora ferito, che questo è il momento di voltare le spalle ai Pirati delle Cento Bestie. Hawkins non ci sta. Poi [[whos-who|Who’s Who]] invita Drake ad andare con lui da [[queen|Queen]], ed è una trappola: sanno che Drake ha fatto uscire di prigione [[trafalgar-law|Law]]. Lo picchiano e lo interrogano, e anche Hawkins gli chiede perché l’abbia fatto, finché Drake non riesce a fuggire. Ormai nemico dei Pirati delle Cento Bestie, abbatte uno dei Numbers e si schiera dalla parte di [[monkey-d-luffy|Rufy]].',
+      en: 'As the rebel alliance tears through Onigashima, Drake tells Hawkins, still wounded, that this is the moment to turn on the Beasts Pirates. Hawkins will not do it. Then [[whos-who|Who’s-Who]] invites Drake to come with him to [[queen|Queen]], and it is a trap: they know Drake let [[trafalgar-law|Law]] out of prison. They beat him and question him, and Hawkins too asks him why he did it, until Drake manages to escape. Now an enemy of the Beasts Pirates, he cuts down one of the Numbers and takes [[monkey-d-luffy|Luffy]]’s side.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The Ice Oni antidote: Apoo, Drake. */
+const THE_ANTIDOTE = {
+  episode: 1010,
+  chapter: 997,
+  value: {
+    title: { it: 'La fiala dell’antidoto', en: 'The antidote vial' },
+    body: {
+      it: 'Il virus degli Ice Oni di [[queen|Queen]] si diffonde per il castello e contagia amici e nemici. Queen lancia a Scratchmen Apoo l’unica fiala di antidoto e sfida tutti a prenderla. Apoo scappa, e Drake e [[roronoa-zoro|Zoro]] lo attaccano insieme. Drake continua a battersi con Apoo, finché Zoro non lo abbatte e gli strappa l’antidoto.',
+      en: '[[queen|Queen]]’s Ice Oni virus is spreading through the castle, infecting friend and foe alike. Queen tosses Scratchmen Apoo the only vial of the antidote and dares everyone to take it from him. Apoo runs, and Drake and [[roronoa-zoro|Zoro]] attack him together. Drake keeps fighting Apoo until Zoro strikes him down and grabs the antidote.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Hawkins blocks the way and reads Killer's odds: Killer, Hawkins, Kid. */
+const NINETY_TWO_PER_CENT = {
+  episode: 1028,
+  chapter: 1011,
+  value: {
+    title: { it: 'Novantadue per cento', en: 'Ninety-two per cent' },
+    body: {
+      it: 'Il fulmine di [[charlotte-linlin|Big Mom]] scaraventa Kidd e Killer dentro il terzo piano del castello. Lei li cerca al piano di sotto, e Kidd le corre dietro, ma Basil Hawkins, il vecchio alleato che Kidd considera un traditore, gli sbarra la strada. Killer dice a Kidd di andare avanti e resta a tenere impegnato Hawkins. Hawkins lascia andare Kidd: contro tutti e due, ammette, non avrebbe vinto. Poi si trasforma in un demone di paglia e predice che Killer ha il novantadue per cento di probabilità di morire lì. Killer se ne ride.',
+      en: '[[charlotte-linlin|Big Mom]]’s lightning blasts Kid and Killer into the castle’s third floor. She is searching for them on the floor below, and Kid runs after her, but Basil Hawkins, the former ally Kid counts as a traitor, blocks the way. Killer tells Kid to go on and stays to keep Hawkins busy. Hawkins lets Kid go: against both of them, he admits, he would not have won. Then he turns into a straw demon and predicts that Killer has a ninety-two per cent chance of dying there. Killer laughs it off.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Killer cuts the last doll and beats Hawkins: Killer, Hawkins, Kid. */
+const THE_LAST_DOLL = {
+  episode: 1054,
+  chapter: 1029,
+  value: {
+    title: { it: 'L’ultima bambola', en: 'The last doll' },
+    body: {
+      it: 'Killer ha quasi esaurito le bambole di paglia di Hawkins, ma quando lo trafigge la ferita va a Kidd, che sta combattendo contro [[charlotte-linlin|Big Mom]] da un’altra parte. Hawkins ha legato la propria vita a quella del suo capitano. Sbatte la testa contro una colonna per ferire Kidd, prende a calci Killer, che offre la sua vita in cambio, e gli dice di passare con [[kaido|Kaido]]: gli Imperatori non si possono battere. Killer gli risponde che è lui a rimpiangere di essersi schierato con Kaido. Poi gli taglia il braccio sinistro, perché Kidd non ne ha più uno, e ne tira fuori l’ultima bambola. Hawkins pesca la carta della Morte, ma Killer lo abbatte.',
+      en: 'Killer has used up almost all of Hawkins’s straw dolls, but when he stabs him the wound goes to Kid, who is fighting [[charlotte-linlin|Big Mom]] elsewhere. Hawkins has linked his life to the captain’s. He slams his head into a pillar to hurt Kid, kicks Killer when he offers his own life instead, and tells him to join [[kaido|Kaido]]: the Emperors cannot be beaten. Killer answers that it is Hawkins who regrets siding with Kaido. Then he cuts off Hawkins’s left arm, since Kid no longer has one, and pulls the last doll out of it. Hawkins draws the Death card, but Killer cuts him down.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** CP0 in the basement and a shared enemy: Apoo, Drake. */
+const AGAINST_CP0 = {
+  episode: 1063,
+  chapter: 1036,
+  value: {
+    title: { it: 'Contro il CP0', en: 'Against CP0' },
+    body: {
+      it: 'Nella sala scavata nella roccia Drake rifiuta la nuova alleanza che gli propone Scratchmen Apoo e lo affronta. Poi li separano gli eventi, e al secondo piano del sotterraneo Drake si trova davanti due agenti del CP0. Uno abbatte Apoo, che li stava fotografando, e rivela a Drake che sanno che è un infiltrato della Marina. Stanno per farlo tacere quando Apoo, sopravvissuto, para il colpo destinato a lui. I due pirati della Peggiore Generazione litigano, ma combattono insieme contro gli agenti. Li tengono a bada per un po’, poi Apoo scappa e Drake viene sconfitto.',
+      en: 'In the cave chamber Drake turns down the new alliance Scratchmen Apoo offers him and fights him. Then events pull them apart, and on the second floor of the basement Drake finds himself facing two CP0 agents. One of them strikes down Apoo, who was photographing them, and tells Drake they know he is a Marine undercover. They are about to silence him when Apoo, who has survived, blocks the blow meant for him. The two Worst Generation pirates bicker, but fight the agents together. They hold them off for a while, then Apoo runs and Drake is beaten.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** After Onigashima lands: Hawkins, Drake. */
+const THE_ONE_PER_CENT = {
+  episode: 1079,
+  chapter: 1052,
+  value: {
+    title: { it: 'Chi aveva l’uno per cento', en: 'Who had one per cent' },
+    body: {
+      it: 'Dopo la sconfitta di [[kaido|Kaido]], quando Onigashima è ormai atterrata, Hawkins trova Drake e gli chiede se è un Marine. Drake non risponde. Appoggiato a una colonna, Hawkins ammette che, pur avendo previsto per sé un’alta probabilità di morire, non è riuscito a tradire Kaido e a tornare dalla parte di Kidd. Poi rivela che l’uomo a cui aveva dato l’uno per cento di probabilità di sopravvivere era lui stesso, e crolla a terra.',
+      en: 'After [[kaido|Kaido]]’s defeat, once Onigashima has landed, Hawkins finds Drake and asks him whether he is a Marine. Drake does not answer. Slumped against a column, Hawkins admits that although he foresaw a high chance of his own death, he could not bring himself to betray Kaido and go back to Kid’s side. Then he reveals that the man he once gave a one per cent chance of survival was himself, and collapses to the floor.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Kid's new bounty and the new Emperors: Kid, Killer, Apoo. */
+const THREE_BILLION = {
+  episode: 1080,
+  chapter: 1053,
+  value: {
+    title: { it: 'Tre miliardi', en: 'Three billion' },
+    body: {
+      it: 'Una settimana dopo la battaglia, a Tokage, i Pirati di Kidd riparano la loro nave insieme agli uomini di [[monkey-d-luffy|Rufy]] e di [[trafalgar-law|Law]], e Kidd dice ai suoi di non fare troppa amicizia con la ciurma di Cappello di Paglia. Arriva Scratchmen Apoo con il giornale: c’è la nuova taglia di Kidd, tre miliardi, e i nomi dei nuovi Quattro Imperatori. Furioso per l’articolo, Kidd corre nella Capitale fiorita a cercare Rufy, finisce costretto a partecipare allo spettacolo di fuochi d’artificio della festa e alla fine sbatte l’articolo davanti a Rufy. Killer, intanto, chiama la ciurma in città a festeggiare.',
+      en: 'A week after the battle, at Tokage Port, the Kid Pirates repair their ship alongside [[monkey-d-luffy|Luffy]]’s and [[trafalgar-law|Law]]’s crews, and Kid tells his men not to get too friendly with the Straw Hats. Scratchmen Apoo arrives with the newspaper: it carries Kid’s new bounty, three billion, and the names of the new Four Emperors. Angry about the article, Kid storms off to the Flower Capital to find Luffy, gets dragged into the festival’s fireworks show and finally shows Luffy the article. Killer, meanwhile, calls the crew into town to celebrate.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Three routes out of Wano: Kid, Killer. */
+const THE_MAN_WITH_THE_BURN = {
+  episode: 1083,
+  chapter: 1056,
+  value: {
+    title: { it: 'L’uomo con l’ustione', en: 'The man with the burn' },
+    body: {
+      it: 'Pochi giorni dopo, mentre le ciurme caricano le provviste a Tokage, Kidd, [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] decidono quale rotta prenderà ognuno. Kidd vince a pagliuzza contro Rufy e sceglie la via più a est. Infastidito dalle sue bambinate, gli mostra un volantino della Cross Guild, la nuova organizzazione di [[buggy|Bagy]], [[crocodile|Crocodile]] e [[dracule-mihawk|Mihawk]], e Rufy resta di sasso. Law dà ai Pirati di Kidd un calco del Road Poneglyph di Wano. Killer lo riconosce, simile a quello che hanno preso ai Pirati di Big Mom, e dice che è ora di fare sul serio: devono cercare Hinokizu, l’uomo con l’ustione.',
+      en: 'A few days later, as the crews load cargo at Tokage Port, Kid, [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] decide which route each of them will take. Kid beats Luffy at drawing straws and takes the easternmost path. Annoyed by his childishness, he shows him a leaflet about the Cross Guild, the new group formed by [[buggy|Buggy]], [[crocodile|Crocodile]] and [[dracule-mihawk|Mihawk]], and Luffy is stunned. Law gives the Kid Pirates a rubbing of Wano’s Road Poneglyph. Killer recognises it, like the one they took from the Big Mom Pirates, and says it is time to get serious: they must find Hinokizu, the man with the burn mark.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Kid and Law finish Big Mom: Big Mom, Kid. */
+const KID_AND_LAW_BRING_HER_DOWN = {
+  episode: 1067,
+  value: {
+    title: { it: 'Kidd e Law la abbattono', en: 'Kid and Law bring her down' },
+    body: {
+      it: "Indebolita ma ancora ferma tra Onigashima e lo scontro sottostante, Big Mom non vuole lasciarsi allontanare dalla battaglia tra [[monkey-d-luffy|Rufy]] e [[kaido|Kaido]], nemmeno dai due capitani rivali decisi a toglierla di mezzo. Kidd e [[trafalgar-law|Law]] le scagliano contro tutto quello che hanno, incassano un contrattacco che quasi li finisce entrambi, e tornano comunque per un ultimo colpo insieme. Funziona. Big Mom crolla, e il ponte sotto di lei cede, facendo precipitare l'Imperatrice dritta nella camera magmatica esposta dell'isola.",
+      en: "Weakened but still standing between Onigashima and the fight below, Big Mom refuses to let anything pull her from [[monkey-d-luffy|Luffy]]'s battle with [[kaido|Kaido]], not even the two rival captains determined to remove her. Kid and [[trafalgar-law|Law]] throw everything they have left at her, take a battering counterattack that nearly finishes them both, and come back for one last combined strike anyway. It works. Big Mom goes down, and the deck beneath her gives way, dropping the Emperor straight into the island's exposed magma chamber.",
     },
   },
 } satisfies Dated<Story>
@@ -1244,20 +1441,7 @@ export const wanoChronicles = {
     },
   ],
   'page-one': [
-    {
-      episode: 923,
-      chapter: 929,
-      value: {
-        title: {
-          it: 'A caccia del venditore di soba',
-          en: 'Hunting the soba seller',
-        },
-        body: {
-          it: 'Nella Capitale fiorita [[trafalgar-law|Law]] avverte [[sanji|Sanji]]: due dei Tobiroppo, i sei ufficiali più forti dei Pirati delle Cento Bestie, stanno arrivando per il venditore di soba. Uno dei due è [[x-drake|X Drake]]. L’altro è Page One, che ha mangiato un frutto Zoan antico e si trasforma in uno spinosauro. Con loro c’è [[basil-hawkins|Hawkins]].',
-          en: 'In the Flower Capital [[trafalgar-law|Law]] warns [[sanji|Sanji]]: two of the Tobiroppo, the six strongest officers of the Beasts Pirates, are coming for the soba seller. One of the two is [[x-drake|X Drake]]. The other is Page One, who has eaten an Ancient Zoan fruit and turns into a spinosaurus. [[basil-hawkins|Hawkins]] comes with them.',
-        },
-      },
-    },
+    HUNTING_THE_SOBA_SELLER,
     {
       episode: 925,
       chapter: 931,
@@ -1529,5 +1713,83 @@ export const wanoChronicles = {
         },
       },
     },
+  ],
+  'basil-hawkins': [
+    {
+      episode: 898,
+      chapter: 913,
+      value: {
+        title: { it: 'Diciannove per cento', en: 'Nineteen per cent' },
+        body: {
+          it: 'In una landa desolata di Wano, Hawkins e i suoi uomini affrontano [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]]. Hawkins legge il loro destino: hanno il diciannove per cento di probabilità di essere vivi alla fine del mese. Rufy gli scaglia contro una lucertola gigante, e lui la ferma con una spada di paglia. Il fendente di Zoro lo prende in faccia, ma la ferita finisce su uno dei suoi uomini: Hawkins ha mangiato il frutto Wara Wara, e il danno che riceve passa alle bambole di paglia che ha nel corpo. Evoca un gigante di paglia e pesca dai tarocchi il Matto rovesciato, che mette i suoi uomini gli uni contro gli altri. Poi pesca lo Ierofante rovesciato, e manda il gigante dietro ai due che scappano.',
+          en: 'In a wasteland of Wano, Hawkins and his men confront [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]]. Hawkins reads their fortune: they have a nineteen per cent chance of being alive at the end of the month. Luffy throws a giant lizard at him, and he stops it with a straw sword. Zoro’s flying slash hits him in the face, but the wound lands on one of his men: Hawkins has eaten the Straw-Straw Fruit, and the damage he takes passes to the straw dolls in his body. He summons a straw giant and draws the Fool reversed from his tarot deck, which turns his men on each other. Then he draws the Hierophant reversed, and sends the giant after the two as they flee.',
+        },
+      },
+    },
+    HUNTING_THE_SOBA_SELLER,
+    STEALTH_BLACK,
+    APOOS_BETRAYAL,
+    THE_TRAITOR,
+    NINETY_TWO_PER_CENT,
+    THE_LAST_DOLL,
+    THE_ONE_PER_CENT,
+  ],
+  'charlotte-linlin': [KID_AND_LAW_BRING_HER_DOWN],
+  'eustass-kid': [
+    {
+      episode: 929,
+      chapter: 934,
+      value: {
+        title: { it: 'Vicini di cella', en: 'Cell neighbours' },
+        body: {
+          it: 'Nelle prigioni di Udon, [[monkey-d-luffy|Rufy]], sconfitto da [[kaido|Kaido]], viene gettato nella cella accanto a quella di Kidd. Tutti e due giurano di fargliela pagare, e solo dopo si accorgono l’uno dell’altro. Qualche giorno dopo, nella miniera-prigione, fanno a gara a chi lavora di più, e quando un carceriere vuole punirli per le loro razioni lo stendono insieme al suo ippopotamo. Poi litigano su chi dei due batterà Kaido. Più tardi la notizia si sparge: Kidd è evaso dalla miniera-prigione.',
+          en: 'In the prisons of Udon, [[monkey-d-luffy|Luffy]], beaten by [[kaido|Kaido]], is thrown into the cell next to Kid’s. Both swear to pay Kaido back, and only then do they notice each other. A few days later, in the prison mine, they compete over who can do more work, and when a jailer wants to punish them for their rations they knock him out together with his hippo. Then they argue over which of them will take down Kaido. Later the news spreads: Kid has escaped from the prison mine.',
+        },
+      },
+    },
+    WATER_TORTURE,
+    NO_ALLIANCE,
+    APOOS_BETRAYAL,
+    A_SCORE_WITH_APOO,
+    KID_AND_LAW_BRING_HER_DOWN,
+    THREE_BILLION,
+    THE_MAN_WITH_THE_BURN,
+  ],
+  'killer': [
+    WATER_TORTURE,
+    NO_ALLIANCE,
+    APOOS_BETRAYAL,
+    A_SCORE_WITH_APOO,
+    NINETY_TWO_PER_CENT,
+    THE_LAST_DOLL,
+    THREE_BILLION,
+    THE_MAN_WITH_THE_BURN,
+  ],
+  'scratchmen-apoo': [
+    APOOS_BETRAYAL,
+    A_SCORE_WITH_APOO,
+    THE_ANTIDOTE,
+    AGAINST_CP0,
+    THREE_BILLION,
+  ],
+  'x-drake': [
+    HUNTING_THE_SOBA_SELLER,
+    STEALTH_BLACK,
+    {
+      episode: 957,
+      chapter: 956,
+      value: {
+        title: { it: 'Una chiamata segreta', en: 'A secret call' },
+        body: {
+          it: 'Dopo la Reverie, su una nave della Marina, [[koby|Kobi]] parla in privato al lumacofono con X Drake, capitano della SWORD, l’unità speciale della Marina: Drake è sempre stato dalla loro parte. Drake gli riferisce che [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]] hanno stretto un’alleanza, e Kobi ne resta sconvolto. Poi gli dice che a Wano sono arrivati agenti del CP0.',
+          en: 'After the Levely, aboard a Marine ship, [[koby|Koby]] speaks in private over a Den Den Mushi with X Drake, captain of SWORD, the Marines’ special unit: Drake has been on their side all along. Drake tells him that [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]] have formed an alliance, and Koby is shocked. Then he tells him that CP0 agents have arrived in Wano.',
+        },
+      },
+    },
+    TOBIROPPO_ARRIVE,
+    THE_TRAITOR,
+    THE_ANTIDOTE,
+    AGAINST_CP0,
+    THE_ONE_PER_CENT,
   ],
 } satisfies Record<string, Timeline<Story>>
