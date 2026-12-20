@@ -11,7 +11,6 @@
 
 /** Several strokes make up one mark, and the mark is one thing. */
 const PETALS = 'a flower is one mark, each petal its own stroke'
-const PAW = 'the paw is one mark, pad and toes each a stroke'
 const HORNS = 'the horns are a pair, one mark that is two strokes'
 const DRIP = 'the drip bag and the line running from it are one mark'
 const CROC = 'the golden crocodile is one mark: body and legs are two strokes'
@@ -57,7 +56,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/dalton@first': [2, OLD],
   'one-piece/mr-11@first': [2, OLD],
   'one-piece/chaka@first': [3, OLD],
-  'one-piece/portgas-d-ace@first': [2, OLD],
   'one-piece/rainbase@first': [2, CROC],
   'one-piece/tsumegeri-guards@first': [2, OLD],
   'one-piece/terracotta@first': [2, OLD],
@@ -257,12 +255,8 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/tony-tony-chopper@827': [3, OLD],
   'one-piece/tony-tony-chopper@1080': [3, OLD],
   'one-piece/tony-tony-chopper@1155': [3, OLD],
-  'one-piece/portgas-d-ace@483': [3, OLD],
-  'one-piece/portgas-d-ace@505': [3, OLD],
   'one-piece/chaka@120': [3, OLD],
   'one-piece/nico-robin@524': [5, PETALS],
-  'one-piece/bartholomew-kuma@469': [2, PAW],
-  'one-piece/bartholomew-kuma@888': [2, PAW],
   'one-piece/donquixote-doflamingo@733': [2, OLD],
   'one-piece/donquixote-doflamingo@746': [2, OLD],
   'one-piece/marco@463': [2, OLD],
