@@ -98,6 +98,9 @@ const config = defineConfig({
           globals: true,
           environment: 'node',
           include: [START_TESTS],
+          // The first request loads the whole app through Vite's module
+          // runner, which took over 5 s under a full `npm run check`.
+          testTimeout: 30_000,
           restoreMocks: true,
         },
       },
