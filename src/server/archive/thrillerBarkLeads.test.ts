@@ -36,7 +36,12 @@ const STORIES = [
   { owner: 'hogback', en: 'Number 900', episode: 351, chapter: 457 },
   { owner: 'hogback', en: 'No real doctor', episode: 363, chapter: 468 },
   { owner: 'hogback', en: 'Trampled', episode: 364, chapter: 469 },
-  { owner: 'hogback', en: 'Away with Moria', episode: 378, chapter: 486 },
+  {
+    owner: 'hogback',
+    en: 'Away from Thriller Bark',
+    episode: 378,
+    chapter: 486,
+  },
   { owner: 'oars', en: 'Meat first', episode: 358, chapter: 472 },
   { owner: 'oars', en: 'Moria’s servant', episode: 366, chapter: 472 },
   { owner: 'oars', en: 'Horns in the ground', episode: 368, chapter: 473 },
@@ -57,6 +62,19 @@ describe('the Thriller Bark leads’ chronicles', () => {
         revealedAtEpisode: episode,
         revealedAtChapter: chapter,
       })
+    },
+  )
+
+  it.each([...new Set(STORIES.map(({ owner }) => owner))])(
+    'lists every story $0 holds',
+    (owner) => {
+      expect(
+        archive
+          .datedOf(recordIn(archive, owner), 'chronicle')
+          .map(({ value }) => value.title.en),
+      ).toStrictEqual(
+        STORIES.filter((story) => story.owner === owner).map(({ en }) => en),
+      )
     },
   )
 })

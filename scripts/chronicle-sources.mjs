@@ -4572,7 +4572,7 @@ export const CHRONICLE_SOURCES = {
     },
     '378:486': {
       source: 'https://onepiece.fandom.com/wiki/Episode_378',
-      note: 'Chapter 483 (page 11) and episode 375: Hogback wakes Absalom and tells him Moria has lost. Chapter 486 (pages 2–3) and episode 378: the two leave Thriller Bark with the unconscious Moria, and the news that Blackbeard is a Warlord after defeating Ace. The invisible ship, Kuma’s visit, Ace in Impel Down and the human bride (manga only in the summaries) are left out, and so is the lifeless Lola (anime). https://onepiece.fandom.com/wiki/Chapter_486',
+      note: 'Chapter 483 (page 11) and episode 375: Hogback wakes Absalom and tells him Moria has lost. Chapter 486 (pages 2–3) and episode 378: the two leave Thriller Bark with the unconscious Moria, and the news that Blackbeard is a Warlord after defeating Ace. Absalom and Hogback share this story: the same title and body at the same gate, so the archive sends it once with both of them (#1999); review round 1 of #2226 merged the two near-identical texts. The invisible ship, Kuma’s visit, Ace in Impel Down and the human bride (manga only in the summaries) are left out, and so is the lifeless Lola (anime). https://onepiece.fandom.com/wiki/Chapter_486',
     },
     '917:925': {
       source: 'https://onepiece.fandom.com/wiki/Episode_917',
@@ -4602,7 +4602,7 @@ export const CHRONICLE_SOURCES = {
     },
     '378:486': {
       source: 'https://onepiece.fandom.com/wiki/Episode_378',
-      note: 'Chapter 483 (page 11) and episode 375: Hogback finds and wakes Absalom with news of Moria’s defeat. Chapter 486 (pages 2–3) and episode 378: they leave Thriller Bark with the unconscious Moria, and Hogback passes on that Blackbeard defeated Ace and became a Warlord. The invisible ship, Kuma, Impel Down, the change of era and the corpse bride (manga only in the summaries) are left out, and so is Hogback not wanting to end his days on the island, told differently in each medium. https://onepiece.fandom.com/wiki/Chapter_486',
+      note: 'Chapter 483 (page 11) and episode 375: Hogback finds and wakes Absalom with news of Moria’s defeat. Chapter 486 (pages 2–3) and episode 378: they leave Thriller Bark with the unconscious Moria and go over the news that Blackbeard defeated Ace and became a Warlord. Absalom and Hogback share this story: the same title and body at the same gate, so the archive sends it once with both of them (#1999). The invisible ship, Kuma, Impel Down, the change of era and the corpse bride (manga only in the summaries) are left out, and so is Hogback not wanting to end his days on the island, told differently in each medium. https://onepiece.fandom.com/wiki/Chapter_486',
     },
   },
   'oars': {
