@@ -60,31 +60,40 @@ const CHOPPER_ANTLERS: Stroke[] = [
  * the flame is gone and the hat itself takes his colour.
  */
 const ACE_HAT: Stroke[] = [
-  { d: 'M14 112 C30 146 130 146 146 112' },
-  { d: 'M14 112 C8 98 20 92 46 100 M114 100 C140 92 152 98 146 112' },
   {
-    d: 'M48 108 C46 84 52 62 62 52 Q72 60 80 52 Q88 60 98 52 C108 62 114 84 112 108',
+    d: 'M44 97 C19 88 1 92 11 109 C31 146 129 146 149 109 C159 92 141 88 116 97 M11 109 C41 130 119 130 149 109',
   },
-  { d: 'M80 56 Q78 70 80 84', role: 'soft' },
   {
-    d: dots([
-      [50, 100],
-      [58, 103],
-      [66, 105],
-      [74, 106],
-      [82, 106],
-      [90, 106],
-      [98, 105],
-      [106, 103],
-    ]),
+    d: 'M44 101 Q44 67 57 50 Q61 44 72 51 Q80 56 88 51 Q99 44 103 50 Q116 67 116 101',
     role: 'soft',
   },
-  { d: 'M26 122 Q80 140 134 122', role: 'soft' },
   {
-    d: 'M40 132 l4 -6 M58 136 l4 -6 M76 138 l4 -6 M94 137 l4 -6 M112 134 l4 -6',
+    d: 'M59 55 Q69 67 64 75 M101 55 Q91 67 96 75 M49 91 Q80 105 111 91',
+    role: 'soft',
+  },
+  {
+    d: 'M44 101 Q80 115 116 101 M17 102 Q26 98 39 103 M121 103 Q134 98 143 102',
+    role: 'soft',
+  },
+  {
+    d: 'M31 127 l4 -7 M44 132 l4 -8 M60 135 l3 -10 M79 137 l2 -10 M98 135 l-1 -9 M116 132 l-3 -8 M130 127 l-4 -7',
     role: 'ambient',
   },
-  { d: 'M100 66 l6 -4 M104 80 l6 -4 M106 94 l6 -4', role: 'ambient' },
+  { d: 'M105 59 l-4 5 M109 68 l-5 5 M111 77 l-4 5', role: 'ambient' },
+  { d: `${circle(67, 83, 12)} ${circle(93, 83, 12)}`, role: 'soft' },
+  {
+    d: `${dots([
+      [63, 80],
+      [71, 80],
+      [89, 80],
+      [97, 80],
+    ])} M60 85 Q67 95 74 85 M86 90 Q93 80 100 90`,
+    role: 'soft',
+  },
+  {
+    d: `${circle(47, 97, 4)} ${circle(56, 100, 4)} ${circle(65, 102, 4)} ${circle(75, 103, 4)} ${circle(85, 103, 4)} ${circle(95, 102, 4)} ${circle(104, 100, 4)} ${circle(113, 97, 4)}`,
+    role: 'soft',
+  },
 ]
 
 /**
@@ -1476,10 +1485,14 @@ export const alabastaArt = {
   'portgas-d-ace': [
     ...ACE_HAT,
     {
-      d: 'M80 50 C64 34 76 20 78 2 C82 16 96 20 96 36 C96 46 88 52 80 50z',
+      d: 'M77 50 C64 48 57 34 65 21 Q65 30 71 31 Q66 17 81 3 C78 20 93 17 91 33 Q98 29 97 21 C108 41 92 50 85 50 M77 46 Q70 39 81 26 Q81 33 87 36 Q90 42 85 46',
       role: 'accent',
     },
-    { d: 'M82 42 c-6 -8 0 -14 2 -22 c2 8 8 10 6 18', role: 'accent' },
+    {
+      d: 'M47 132 Q49 151 73 164 M113 132 Q111 151 87 164 M80 172 V184',
+      role: 'soft',
+    },
+    { d: circle(80, 165, 7) },
   ],
 
   // The camel side on, one hump under the square saddle with its two knobbed
@@ -2146,11 +2159,7 @@ export const alabastaRedrawn: Redrawings = {
       chapter: 574,
       value: [
         ...ACE_HAT_OUT,
-        {
-          d: 'M80 52 C76 44 84 38 80 30 C77 24 83 20 81 14',
-          role: 'ambient',
-          dashed: true,
-        },
+        { d: 'M80 52 C54 38 106 31 77 13', role: 'ambient', dashed: true },
       ],
     },
     // His grave in the New World: a plain block of stone with his knife
@@ -2170,7 +2179,7 @@ export const alabastaRedrawn: Redrawings = {
         },
         { d: 'M108 126 l6 -5 M108 137 l6 -5 M108 147 l4 -3', role: 'ambient' },
         {
-          d: 'M72 117 V108 M60 108 C66 105 78 105 84 108 M71.5 104 C68.5 95 68 86 70 77.2',
+          d: 'M72 117 V108 M56 108 Q72 102 88 108 L86 112 Q72 108 58 112 Z M67 88 L75 84 M66 95 L75 91 M67 102 L76 98',
           role: 'soft',
         },
         {
