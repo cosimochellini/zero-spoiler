@@ -21,8 +21,20 @@ import { sagas as seasons } from './sagas'
  * Game of Thrones' archive: its seasons, the first season's main cast
  * (#852), its other recurring characters (#1006, …) and its places (#853). A season with no record has nothing to
  * head, shelve or sweep, so the engine reads only the seasons that file one.
+ * Each season's heading opens at the season's first episode in the show's
+ * table (`Saga.headingEpisode`), as its page does (#2002): records an earlier
+ * module files can debut in a season's first episode before the season's
+ * own first record does, as three do in season 5's (#2065).
  */
-const sagas = seasons.filter((season) => season.entries.length > 0)
+const sagas = seasons
+  .map((season, at) => {
+    const first = SERIES.seasons.find(({ number }) => number === at + 1)?.first
+    if (first === undefined) {
+      throw new Error(`${season.name.en} is no season of the show's table`)
+    }
+    return { ...season, headingEpisode: first }
+  })
+  .filter((season) => season.entries.length > 0)
 
 /**
  * The drawings, less the heading drawing of a season with no record yet.

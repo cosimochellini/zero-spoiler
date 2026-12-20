@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
+import { arcTableOf } from '~/data/arcs'
 import { DRAWINGS } from '~/data/series/game-of-thrones/art'
+import { archiveIn } from '~/data/source'
 import { loadedSeries } from '~/test/series'
 import { reader } from '~/test/thrones'
 
@@ -22,6 +24,35 @@ const SEASONS = [
   { id: 'season-5', tint: 'teal', episode: 50, chapter: 271 },
   { id: 'season-6', tint: 'vermilion', episode: 60, chapter: 344 },
 ] as const
+
+/**
+ * Where each season's heading opens: in episodes, the season's first in the
+ * show's table, ten a season through season 6 (Game of Thrones Wiki, "List
+ * of Game of Thrones episodes"), whatever its first record (#2065); in
+ * chapters, its first record in the books, unchanged by #2065.
+ */
+const OPENINGS = [
+  { id: 'season-1', episode: 1, chapter: 1 },
+  { id: 'season-2', episode: 11, chapter: 74 },
+  { id: 'season-3', episode: 21, chapter: 144 },
+  { id: 'season-4', episode: 31, chapter: 197 },
+  { id: 'season-5', episode: 41, chapter: 226 },
+  { id: 'season-6', episode: 51, chapter: 278 },
+] as const
+
+/** Each season after the first, its first episode and the season before. */
+const TURNS = OPENINGS.slice(1).map(({ episode, id }, at) => ({
+  before: OPENINGS[at]?.id,
+  episode,
+  id,
+}))
+
+/** The heading a show reader's signal book shelves a character under. */
+function shelfOf(id: string): string | undefined {
+  const sections = archiveIn(archive, 'episode').bookSections
+  const ids = sections.map(({ characters }) => characters.map((c) => c.id))
+  return sections[ids.findIndex((shelved) => shelved.includes(id))]?.arc.id
+}
 
 describe('the seasons’ headings', () => {
   it('lists every season that files a record', () => {
@@ -49,6 +80,46 @@ describe('the seasons’ headings', () => {
     expect(homePage(reader(unit, season[unit])).saga.visual).toStrictEqual({
       strokes: DRAWINGS[id],
       tint,
+    })
+  })
+
+  it('opens each heading at its season’s first episode and its first chapter', () => {
+    expect(
+      archive.arcs.map(({ id, revealedAtChapter, revealedAtEpisode }) => ({
+        id,
+        episode: revealedAtEpisode,
+        chapter: revealedAtChapter,
+      })),
+    ).toStrictEqual(OPENINGS)
+  })
+
+  it.each(TURNS)(
+    'puts a show reader in $id at its first episode, not the one before',
+    ({ before, episode, id }) => {
+      const table = arcTableOf(archiveIn(archive, 'episode'))
+
+      expect(table.at('episode', episode - 1)?.id).toBe(before)
+      expect(table.at('episode', episode)?.id).toBe(id)
+    },
+  )
+
+  it('shelves the records of season 5’s first episode under season 5', () => {
+    // "The Wars to Come" (episode 41) is where Bowen Marsh, Rhaegal and
+    // Viserion, filed in earlier seasons' modules, first appear; season 5's
+    // own first record is at episode 42.
+    expect(
+      ['bowen-marsh', 'rhaegal', 'viserion'].map((id) => shelfOf(id)),
+    ).toStrictEqual(['season-5', 'season-5', 'season-5'])
+  })
+
+  it('frames a show reader at episode 40 in season 4 and at 41 in season 5', () => {
+    expect(homePage(reader('episode', 40)).saga.visual).toStrictEqual({
+      strokes: DRAWINGS['season-4'],
+      tint: 'wine',
+    })
+    expect(homePage(reader('episode', 41)).saga.visual).toStrictEqual({
+      strokes: DRAWINGS['season-5'],
+      tint: 'teal',
     })
   })
 })
