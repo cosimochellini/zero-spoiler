@@ -4713,7 +4713,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1123:1089': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1123',
-      note: 'The pair of his return to alive. Chapter 1089 (pages 16–17) and episode 1123 (Vegapunk page Qref chap=1089 page=16-17 ep=1123 “Vegapunk hears York talking with the Five Elders”; Chapter_1089): free again, he is in the control room with the Straw Hats, Bonney and Lucci around the chained York as she calls the Elders and asks why they want her dead too; he and Nami begin to understand the situation. How he got free is not shown. Zoro’s sword at York’s neck and Usopp arranging the call (chapter summary) are left out. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1089',
+      note: 'The pair of his return to alive. Chapter 1089 (pages 16–17) and episode 1123 (Vegapunk page Qref chap=1089 page=16-17 ep=1123 “Vegapunk hears York talking with the Five Elders”; Chapter_1089): free again, he stands with the Straw Hats, Bonney and Lucci around the chained York (“the control room” is first named in chapter 1111, so it is not said) as she calls the Elders and asks why they want her dead too; he and Nami begin to understand the situation. How he got free is not shown. Zoro’s sword at York’s neck and Usopp arranging the call (chapter summary) are left out. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1089',
     },
     '1126:1092': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1126',
@@ -4776,7 +4776,7 @@ export const CHRONICLE_SOURCES = {
     '1136:1102': EGGHEAD_OPERATION,
     '1137:1103': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1137',
-      note: 'Chapter 1103 and episode 1137 (Chapter_1103; Episode_1137; Vegapunk page Qref chap=1103 page=6, 11-13 ep=1137): Saturn tells Bonney Kuma is dead; her Nika fist reverts after a glancing blow; he gave her her power and gave Ginny the Sapphire Scales, which Bonney inherited; to Vegapunk he cannot understand the feelings of insects; a Marine reports Kuma has landed, he calls it impossible; he throws Bonney down to impale her with his leg, Kuma takes it, pulls it out of his back and readies a Haki-hardened fist. The punch lands in chapter 1104, so after the independent verifier (#2138) the story ends before it; Saturn’s 1138 story tells the blow. Luffy eating and the seastone order are left out. https://onepiece.fandom.com/wiki/Chapter_1103',
+      note: 'Chapter 1103 and episode 1137 (Chapter_1103; Episode_1137; Vegapunk page Qref chap=1103 page=6, 11-13 ep=1137): Saturn tells Bonney Kuma is dead; her swollen Nika fist shrinks back (“after a glancing blow” is in neither summary and was dropped in review round 1, #2138); he gave her her power and gave Ginny the Sapphire Scales, which Bonney inherited; to Vegapunk he cannot understand the feelings of insects; a Marine reports Kuma has landed, he calls it impossible; he throws Bonney down to impale her with his leg, Kuma takes it, pulls it out of his back and readies a Haki-hardened fist. The punch lands in chapter 1104, so after the independent verifier (#2138) the story ends before it; Saturn’s 1138 story tells the blow. Luffy eating and the seastone order are left out. https://onepiece.fandom.com/wiki/Chapter_1103',
     },
     '1138:1104': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1138',
@@ -4835,7 +4835,7 @@ export const CHRONICLE_SOURCES = {
     '1144:1110': EGGHEAD_FIVE,
     '1145:1111': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1145',
-      note: 'Chapter 1111 and episode 1145 (Episode_1145; Warcury page): as Dorry sounds the horn to retreat, Warcury sounds his own alarm, a Haki roar that shakes the island; he vows to kill Luffy and attacks with tusks turned into blades; the giants block with their shields and strike back, Luffy is their friend; Saturn’s explosive venom is batted back by Luffy with a bat made from a tree and blasts both Elders; Luffy says they will just regenerate. “Before he regains his original form” and the palm tree were dropped after the independent verifier (#2138). The roar’s kind (Supreme King) and Luffy blown apart by the wind (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_1111',
+      note: 'Chapter 1111 and episode 1145 (Episode_1145; Warcury page): as Dorry sounds the horn to retreat, Warcury lets out a Haki roar that shakes the island and attacks Luffy with tusks turned into blades; the giants block with their shields and strike back, Luffy is their friend; Saturn’s explosive venom is batted back by Luffy with a bat made from a tree and blasts both Elders; Luffy says they will just regenerate. “Before he regains his original form” and the palm tree were dropped after the independent verifier, and the “alarm of his own” line and the vow to kill Luffy (Episode 1145 summary only) after review round 1 (#2138). The roar’s kind (Supreme King) and Luffy blown apart by the wind (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_1111',
     },
     '1147:1113': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1147',

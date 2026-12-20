@@ -812,8 +812,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Di nuovo libero', en: 'Free again' },
         body: {
-          it: 'Di nuovo libero, Vegapunk è nella sala di controllo con la ciurma di Cappello di Paglia, [[jewelry-bonney|Bonney]] e [[rob-lucci|Lucci]], intorno a [[york|York]], incatenata al pavimento. La ascolta mentre chiama gli Astri di Saggezza e chiede perché vogliano morta anche lei, e comincia a capire quanto la situazione sia grave.',
-          en: 'Free again, Vegapunk is in the control room with the Straw Hats, [[jewelry-bonney|Bonney]] and [[rob-lucci|Lucci]], around [[york|York]], who lies chained to the floor. He listens as she calls the Elders and asks why they want her dead too, and he begins to understand how grave things have become.',
+          it: 'Di nuovo libero, Vegapunk è con la ciurma di Cappello di Paglia, [[jewelry-bonney|Bonney]] e [[rob-lucci|Lucci]] intorno a [[york|York]], che giace incatenata al pavimento. La ascolta mentre chiama gli Astri di Saggezza e chiede perché vogliano morta anche lei, e comincia a capire quanto la situazione sia grave.',
+          en: 'Free again, Vegapunk stands with the Straw Hats, [[jewelry-bonney|Bonney]] and [[rob-lucci|Lucci]] around [[york|York]], who lies chained to the floor. He listens as she calls the Elders and asks why they want her dead too, and he begins to understand how grave things have become.',
         },
       },
     },
@@ -979,8 +979,8 @@ export const eggheadChronicles = {
           en: 'Where her power came from',
         },
         body: {
-          it: 'Saturn dice a [[jewelry-bonney|Bonney]] che suo padre è morto. Lei prova a trasformarsi in Nika, il futuro che immagina, ma dopo un colpo di striscio il suo pugno gonfio torna normale. Saturn le spiega perché: il suo potere gliel’ha dato lui, e anche le scaglie di zaffiro che hanno ucciso sua madre, [[ginny|Ginny]], vengono da lui. [[vegapunk|Vegapunk]] si infuria, e Saturn risponde che non si cura dei sentimenti di chi sta sotto di lui. Un marine annuncia che [[bartholomew-kuma|Kuma]] è sbarcato; Saturn dice che è impossibile. Scaraventa a terra Bonney per trafiggerla con una zampa, e Kuma si getta in mezzo, se la strappa dalla schiena e alza contro Saturn il pugno indurito dall’Haki.',
-          en: 'Saturn tells [[jewelry-bonney|Bonney]] that her father is dead. She tries to turn herself into Nika, the future she imagines, but after one glancing blow her swollen fist shrinks back. Saturn explains why: he is the one who gave her her power, and the Sapphire Scales that killed her mother, [[ginny|Ginny]], came from him too. [[vegapunk|Vegapunk]] rages at him, and Saturn says he does not care about the feelings of those beneath him. A Marine reports that [[bartholomew-kuma|Kuma]] has landed; Saturn calls it impossible. He throws Bonney down to run her through with a leg, and Kuma throws himself in its way, pulls it out of his back and raises a fist hardened with Haki at Saturn.',
+          it: 'Saturn dice a [[jewelry-bonney|Bonney]] che suo padre è morto. Lei prova a trasformarsi in Nika, il futuro che immagina, ma il suo pugno gonfio si sgonfia. Saturn le spiega perché: il suo potere gliel’ha dato lui, e anche le scaglie di zaffiro che hanno ucciso sua madre, [[ginny|Ginny]], vengono da lui. [[vegapunk|Vegapunk]] si infuria, e Saturn risponde che non si cura dei sentimenti di chi sta sotto di lui. Un marine annuncia che [[bartholomew-kuma|Kuma]] è sbarcato; Saturn dice che è impossibile. Scaraventa a terra Bonney per trafiggerla con una zampa, e Kuma si getta in mezzo, se la strappa dalla schiena e alza contro Saturn il pugno indurito dall’Haki.',
+          en: 'Saturn tells [[jewelry-bonney|Bonney]] that her father is dead. She tries to turn herself into Nika, the future she imagines, but her swollen fist shrinks back. Saturn explains why: he is the one who gave her her power, and the Sapphire Scales that killed her mother, [[ginny|Ginny]], came from him too. [[vegapunk|Vegapunk]] rages at him, and Saturn says he does not care about the feelings of those beneath him. A Marine reports that [[bartholomew-kuma|Kuma]] has landed; Saturn calls it impossible. He throws Bonney down to run her through with a leg, and Kuma throws himself in its way, pulls it out of his back and raises a fist hardened with Haki at Saturn.',
         },
       },
     },
@@ -1116,10 +1116,10 @@ export const eggheadChronicles = {
       episode: 1145,
       chapter: 1111,
       value: {
-        title: { it: 'Un allarme tutto suo', en: 'An alarm of his own' },
+        title: { it: 'Zanne come lame', en: 'Blades for tusks' },
         body: {
-          it: 'Mentre [[dorry|Dori]] suona il corno per richiamare i giganti alla ritirata, Warcury dice che suonerà anche lui il suo allarme, e lancia un ruggito carico di Haki che scuote tutta l’isola. Giura di uccidere [[monkey-d-luffy|Rufy]] e lo attacca con le zanne trasformate in lame. Dori e [[brogy|Brogi]] lo bloccano con gli scudi e contrattaccano: Rufy è loro amico. Poi [[jaygarcia-saturn|Saturn]] sputa una raffica di veleno esplosivo, Rufy si fa una mazza con un albero e glielo rispedisce indietro, e le esplosioni investono entrambi gli Astri. Tanto guariranno, dice Rufy ai giganti, qualunque cosa succeda.',
-          en: 'As [[dorry|Dorry]] sounds his horn to call the giants to retreat, Warcury says he will sound an alarm of his own and lets out a roar charged with Haki that shakes the whole island. He swears to kill [[monkey-d-luffy|Luffy]] and slashes at him with his tusks turned into blades. Dorry and [[brogy|Brogy]] block him with their shields and strike back: Luffy is their friend. Then [[jaygarcia-saturn|Saturn]] spits a volley of explosive venom, Luffy makes a bat out of a tree and hits it all back, and the blasts engulf both Elders. They will just heal, Luffy tells the giants, whatever happens.',
+          it: 'Mentre [[dorry|Dori]] suona il corno per richiamare i giganti alla ritirata, Warcury lancia un ruggito carico di Haki che scuote tutta l’isola. Poi attacca [[monkey-d-luffy|Rufy]] con le zanne trasformate in lame. Dori e [[brogy|Brogi]] lo bloccano con gli scudi e contrattaccano: Rufy è loro amico. Poi [[jaygarcia-saturn|Saturn]] sputa una raffica di veleno esplosivo, Rufy si fa una mazza con un albero e glielo rispedisce indietro, e le esplosioni investono entrambi gli Astri. Tanto guariranno, dice Rufy ai giganti, qualunque cosa succeda.',
+          en: 'As [[dorry|Dorry]] sounds his horn to call the giants to retreat, Warcury lets out a roar charged with Haki that shakes the whole island. Then he attacks [[monkey-d-luffy|Luffy]], slashing with his tusks turned into blades. Dorry and [[brogy|Brogy]] block him with their shields and strike back: Luffy is their friend. Then [[jaygarcia-saturn|Saturn]] spits a volley of explosive venom, Luffy makes a bat out of a tree and hits it all back, and the blasts engulf both Elders. They will just heal, Luffy tells the giants, whatever happens.',
         },
       },
     },

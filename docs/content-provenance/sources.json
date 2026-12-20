@@ -1232,6 +1232,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2099069",
       "contentSha256": "02865fd356d91f9624cccf21f88fb78f7c88b56d2267e78b0ce9fa98a7a7851e"
     },
+    "en-Chapter_1077.json": {
+      "locale": "en",
+      "title": "Chapter 1077",
+      "revision": 2049646,
+      "revisionDate": "2025-02-09T16:47:58Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_1077",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2049646",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049646",
+      "contentSha256": "36979cd7b4541a3637b18d5e1ed36ab7ea080afdc06f68a5a4ccd811fe415a7b"
+    },
     "en-Chapter_1078-821.json": {
       "locale": "en",
       "title": "Chapter 1078",
@@ -8381,6 +8391,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1998959",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1998959",
       "contentSha256": "e555a1afb19df79028e49e36e1969822d9998d3e1fcc79310d3a0ad9d5206568"
+    },
+    "en-Episode_1102.json": {
+      "locale": "en",
+      "title": "Episode 1102",
+      "revision": 2002170,
+      "revisionDate": "2024-05-11T06:59:26Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_1102",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2002170",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2002170",
+      "contentSha256": "edc2083529c9c939e4318fb8ca5f1304315c4fd6387fdaa2675d9fb01c81b5ca"
     },
     "en-Episode_1103-2034167.json": {
       "locale": "en",

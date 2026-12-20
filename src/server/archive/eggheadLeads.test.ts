@@ -231,7 +231,7 @@ const STORIES = [
   },
   {
     owner: 'topman-warcury',
-    en: 'An alarm of his own',
+    en: 'Blades for tusks',
     episode: 1145,
     chapter: 1111,
   },
