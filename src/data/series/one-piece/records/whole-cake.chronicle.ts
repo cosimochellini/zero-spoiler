@@ -102,19 +102,6 @@ export const wholeCakeChronicles = {
         },
       },
     },
-    {
-      episode: 1067,
-      value: {
-        title: {
-          it: 'Kidd e Law la abbattono',
-          en: 'Kid and Law bring her down',
-        },
-        body: {
-          it: "Indebolita ma ancora ferma tra Onigashima e lo scontro sottostante, Big Mom non vuole lasciarsi allontanare dalla battaglia tra [[monkey-d-luffy|Rufy]] e [[kaido|Kaido]], nemmeno dai due capitani rivali decisi a toglierla di mezzo. [[eustass-kid|Kidd]] e [[trafalgar-law|Law]] le scagliano contro tutto quello che hanno, incassano un contrattacco che quasi li finisce entrambi, e tornano comunque per un ultimo colpo insieme. Funziona. Big Mom crolla, e il ponte sotto di lei cede, facendo precipitare l'Imperatrice dritta nella camera magmatica esposta dell'isola.",
-          en: "Weakened but still standing between Onigashima and the fight below, Big Mom refuses to let anything pull her from [[monkey-d-luffy|Luffy]]'s battle with [[kaido|Kaido]], not even the two rival captains determined to remove her. [[eustass-kid|Kid]] and [[trafalgar-law|Law]] throw everything they have left at her, take a battering counterattack that nearly finishes them both, and come back for one last combined strike anyway. It works. Big Mom goes down, and the deck beneath her gives way, dropping the Emperor straight into the island's exposed magma chamber.",
-        },
-      },
-    },
   ],
   'sheepshead': [
     {
@@ -828,6 +815,107 @@ export const wholeCakeChronicles = {
         body: {
           it: 'Al Red Port [[gion|Gion]] sta incalzando [[monkey-d-garp|Garp]] sui due Imperatori che danno la caccia a suo nipote quando Tokikake si intromette chiedendo scusa. Si parla di [[charlotte-linlin|Big Mom]], dice: di sicuro ha già messo in conto che la Marina è a corto di uomini, con la Reverie che la tiene occupata a scortare i reali. Poi chiede che cosa abbia detto il capo, [[sakazuki|Sakazuki]], e si sente rispondere che il Paese di Wano non aderisce al Governo, quindi è fuori dalla loro giurisdizione. Garp ride e dice che per ora è meglio non toccarlo. Quando il vecchio ricorda come a Marineford le cose superarono ogni previsione, Tokikake gli ricorda chi ha messo più scompiglio di tutti: suo nipote, [[monkey-d-luffy|Rufy]] Cappello di Paglia.',
           en: 'At the Red Port, [[gion|Gion]] is pressing [[monkey-d-garp|Garp]] about the two Emperors going after his grandson when Tokikake cuts in with an apology. This is [[charlotte-linlin|Big Mom]] they are talking about, he says: she has surely counted on the Marines being short of men, with the Reverie keeping them busy guarding royalty. Then he asks what the boss, [[sakazuki|Sakazuki]], has said, and hears that the Land of Wano is not an affiliated country, so it lies outside their jurisdiction. Garp laughs and says it is best not to touch it for now. When the old man recalls how events at Marineford outran everyone’s expectations, Tokikake reminds him who stirred things up the most: his own grandson, Straw Hat [[monkey-d-luffy|Luffy]].',
+        },
+      },
+    },
+  ],
+  'eustass-kid': [
+    {
+      episode: 779,
+      chapter: 824,
+      value: {
+        title: { it: 'Prigioniero di Kaido', en: 'Kaido’s prisoner' },
+        body: {
+          it: 'In un paese lontano, [[kaido|Kaido]] è ubriaco e furioso: [[donquixote-doflamingo|Do Flamingo]] è stato catturato, e nessuno è riuscito a riprenderselo. Kaido se la prende con i suoi sottoposti e giura che i pirati della Peggiore Generazione, [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] per primi, non sanno con chi hanno a che fare. Uno di loro è già nelle sue mani: Eustass Kidd, chiuso in una cella, pestato e ferito.',
+          en: 'In a distant country, [[kaido|Kaido]] is drunk and furious: [[donquixote-doflamingo|Doflamingo]] has been captured, and nobody managed to get him back. Kaido takes it out on his subordinates and swears that the pirates of the Worst Generation, [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] first of all, do not know who they are dealing with. One of them is already in his hands: Eustass Kid, locked in a cell, beaten and wounded.',
+        },
+      },
+    },
+  ],
+  'capone-bege': [
+    {
+      episode: 795,
+      chapter: 834,
+      value: {
+        title: { it: 'Giù dalla scogliera', en: 'Over the cliff' },
+        body: {
+          it: 'Sulla costa di Whole Cake Island, [[pekoms|Pekoms]] è in catene sull’orlo di una scogliera, sopra un mare pieno di squali. Bege gli sta davanti con la sua ciurma, sua moglie [[charlotte-chiffon|Chiffon]] e il loro bambino. Prima dello sparo, Pekoms lo avverte di non sottovalutare [[charlotte-linlin|Big Mom]]. Bege gli spara, e Pekoms precipita in mare.',
+          en: 'On the coast of Whole Cake Island, [[pekoms|Pekoms]] stands in chains at the edge of a cliff, above waters full of sharks. Bege faces him with his crew, his wife [[charlotte-chiffon|Chiffon]] and their baby son. Before the shot, Pekoms warns him not to underestimate [[charlotte-linlin|Big Mom]]. Bege shoots him, and Pekoms falls into the sea below.',
+        },
+      },
+    },
+    {
+      episode: 829,
+      chapter: 859,
+      value: {
+        title: { it: 'Il piano', en: 'The plan' },
+        body: {
+          it: 'È stato [[jinbe|Jinbe]] a combinare l’incontro, e nel nascondiglio dei Pirati Fire Tank Bege si trova davanti [[monkey-d-luffy|Rufy]], che vuole prenderlo a pugni per quello che ha fatto a [[pekoms|Pekoms]]. Poi Bege spiega come uccideranno [[charlotte-linlin|Big Mom]] durante il tè delle nozze: rompere il ritratto a cui lei tiene di più, così che il suo urlo la indebolisca, e colpirla con le armi di [[caesar-clown|Caesar]]. Rufy farà da esca. Alla fine scapperanno attraverso uno specchio, e quando saranno fuori l’alleanza sarà finita.',
+          en: 'It was [[jinbe|Jinbe]] who set up the meeting, and in the Fire Tank Pirates’ hideout Bege finds himself facing [[monkey-d-luffy|Luffy]], who wants to punch him for what he did to [[pekoms|Pekoms]]. Then Bege explains how they will kill [[charlotte-linlin|Big Mom]] at the wedding tea party: break the portrait she treasures most, so that her scream weakens her, and hit her with [[caesar-clown|Caesar]]’s weapons. Luffy will be the bait. At the end they will escape through a mirror, and once they are out the alliance is over.',
+        },
+      },
+    },
+    {
+      episode: 841,
+      chapter: 871,
+      value: {
+        title: { it: 'Big Father', en: 'Big Father' },
+        body: {
+          it: 'Al tè delle nozze Bege spara a [[charlotte-katakuri|Katakuri]], ma i proiettili non gli fanno niente. [[monkey-d-luffy|Rufy]] mostra a [[charlotte-linlin|Big Mom]] i pezzi del ritratto, e lei lancia il suo urlo. [[vito|Vito]] e [[gotti|Gotti]] escono dal corpo di Bege con i lanciatori, ma l’urlo fa esplodere i colpi a mezz’aria, e lo specchio per la fuga va in frantumi. Bege diventa allora Big Father, una fortezza con dentro la sua ciurma e i suoi alleati. Katakuri gli tappa i cannoni, Big Mom torna in sé e gli spacca la pietra a pugni, e Bege riprende la sua forma. [[caesar-clown|Caesar]] lo porta via in volo, mentre i Vinsmoke li coprono.',
+          en: 'At the wedding tea party Bege shoots [[charlotte-katakuri|Katakuri]], but the bullets do nothing to him. [[monkey-d-luffy|Luffy]] shows [[charlotte-linlin|Big Mom]] the pieces of the portrait, and she lets out her scream. [[vito|Vito]] and [[gotti|Gotti]] come out of Bege’s body with the launchers, but the scream sets the shots off in midair, and the mirror for the escape shatters. So Bege becomes Big Father, a fortress with his crew and his allies inside. Katakuri plugs his cannons, Big Mom comes back to her senses and punches through his stone, and Bege turns back. [[caesar-clown|Caesar]] flies him away while the Vinsmokes cover them.',
+        },
+      },
+    },
+    {
+      episode: 878,
+      chapter: 903,
+      value: {
+        title: { it: 'Fuori da Totto Land', en: 'Out of Totto Land' },
+        body: {
+          it: 'Sulla Nostra Castello, Bege vorrebbe avvelenare la torta che deve fermare [[charlotte-linlin|Big Mom]], ma [[sanji|Sanji]] glielo vieta. [[charlotte-chiffon|Chiffon]] gli chiede di portarla fino a Funwari, per lasciare più strada ai pirati di Cappello di Paglia, e Bege tiene la rotta anche quando Big Mom minaccia di bruciare la nave. Lasciano la torta sull’isola, e mentre Big Mom la mangia i Pirati Fire Tank scappano su una nave rubata. Più tardi Bege legge il giornale: la sua taglia è salita, ma il merito di tutto se lo prende [[monkey-d-luffy|Rufy]], e lui non ne è contento.',
+          en: 'On the Nostra Castello, Bege wants to poison the cake that is meant to stop [[charlotte-linlin|Big Mom]], but [[sanji|Sanji]] will not let him. [[charlotte-chiffon|Chiffon]] asks him to take her on to Funwari, to give the Straw Hats more distance, and Bege keeps his course even when Big Mom threatens to burn the ship. They leave the cake on the island, and while Big Mom eats it the Fire Tank Pirates escape on a stolen ship. Later Bege reads the newspaper: his bounty has gone up, but [[monkey-d-luffy|Luffy]] gets the credit for everything, and he is not pleased.',
+        },
+      },
+    },
+  ],
+  'scratchmen-apoo': [
+    {
+      episode: 774,
+      chapter: 821,
+      value: {
+        title: { it: 'Una chiamata per Kaido', en: 'A call to Kaido' },
+        body: {
+          it: 'Al largo di Zou, il grande elefante che porta l’isola sul dorso ha spazzato via la flotta di [[jack|Jack]] con la proboscide. Lontano, nel Nuovo Mondo, squilla un lumacofono e risponde [[kaido|Kaido]]. Dall’altra parte c’è Scratchmen Apoo, l’esordiente di Sabaody, con una notizia per il suo capo: hanno perso ogni contatto con Jack.',
+          en: 'Off Zou, the great elephant that carries the island on its back has swept [[jack|Jack]]’s fleet out of the sea with its trunk. Far away in the New World, a Den Den Mushi rings, and [[kaido|Kaido]] picks it up. On the other end is Scratchmen Apoo, the rookie from Sabaody, with news for his boss: they have lost all contact with Jack.',
+        },
+      },
+    },
+  ],
+  'saint-charloss': [
+    {
+      episode: 886,
+      chapter: 907,
+      value: {
+        title: {
+          it: 'Una principessa come animale',
+          en: 'A princess for a pet',
+        },
+        body: {
+          it: 'Alla Reverie, nella piazza di Mary Geoise, Sant Charloss fa afferrare [[shirahoshi|Shirahoshi]] da un suo schiavo gigante: vuole farne il suo animale domestico. Chi prova ad aiutarla viene fermato da [[rob-lucci|Lucci]] e dal CP0, perché quello che vuole un dio gli va dato. [[neptune|Nettuno]] è pronto ad attaccare, a costo di una guerra. Poi un altro Nobile Mondiale, [[donquixote-mjosgard|Donquijote Myosgard]], colpisce Charloss in faccia con una mazza chiodata, chiede scusa a Nettuno e ordina di lasciare andare la principessa: deve un debito al regno di Ryugu.',
+          en: 'At the Levely, in the plaza of Mary Geoise, Saint Charloss has one of his giant slaves seize [[shirahoshi|Shirahoshi]]: he wants her as his pet. Anyone who tries to help her is stopped by [[rob-lucci|Lucci]] and CP0, because whatever a god wants he must be given. [[neptune|Neptune]] is ready to attack, even at the cost of a war. Then another World Noble, [[donquixote-mjosgard|Donquixote Mjosgard]], strikes Charloss in the face with a spiked club, apologises to Neptune and orders the princess set free: he owes the Ryugu Kingdom a debt.',
+        },
+      },
+    },
+  ],
+  'jewelry-bonney': [
+    {
+      episode: 888,
+      chapter: 908,
+      value: {
+        title: { it: 'Oltre il cancello', en: 'Through the gate' },
+        body: {
+          it: 'Alla Reverie, travestita da una delle ospiti reali, Bonney arriva al cancello che porta al territorio dei Nobili Mondiali. Le guardie la mandano indietro, ma quando il cancello si apre per lasciar passare [[saint-charloss|Sant Charloss]] ferito, lei lo attraversa senza che nessuno se ne accorga. Dall’altra parte [[rosward|Sant Roswald]] cavalca come uno schiavo [[bartholomew-kuma|Orso Bartholomew]], e lo colpisce e lo pugnala per capriccio. Bonney lo guarda con le lacrime agli occhi: non lo perdonerà mai.',
+          en: 'At the Levely, disguised as one of the royal guests, Bonney reaches the gate to the World Nobles’ domain. The guards send her back, but when the gate opens to let the wounded [[saint-charloss|Saint Charloss]] through, she slips past without anyone noticing. On the other side [[rosward|Saint Roswald]] is riding [[bartholomew-kuma|Bartholomew Kuma]] like a slave, hitting him and stabbing him on a whim. Bonney watches with tears in her eyes: she will never forgive it.',
         },
       },
     },

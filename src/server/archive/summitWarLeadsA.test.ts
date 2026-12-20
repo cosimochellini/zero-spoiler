@@ -1,0 +1,581 @@
+import { describe, expect, it } from 'vitest'
+
+import { recordIn } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
+
+const { archive } = loadedSeries('one-piece')
+
+// Every story of the first half of the Summit War leads and seat holders
+// (#2131): the Sabaody rookies, Camie, Shakky, Charloss, Sentomaru, Ivankov and
+// Momonga, pinned to the episode and chapter that tell it, so no gate moves
+// without a failing test.
+const STORIES = [
+  {
+    owner: 'camie',
+    en: 'Spat out by a sea rabbit',
+    episode: 385,
+    chapter: 493,
+  },
+  {
+    owner: 'camie',
+    en: 'A ride on the Ferris wheel',
+    episode: 393,
+    chapter: 499,
+  },
+  { owner: 'camie', en: 'The collar', episode: 398, chapter: 504 },
+  { owner: 'camie', en: 'Mermaid Cove', episode: 529, chapter: 608 },
+  {
+    owner: 'shakky',
+    en: 'An old friend of Hatchan’s',
+    episode: 392,
+    chapter: 498,
+  },
+  { owner: 'shakky', en: 'Shakky’s hunch', episode: 507, chapter: 591 },
+  { owner: 'shakky', en: 'Back at the ship', episode: 520, chapter: 600 },
+  {
+    owner: 'saint-charloss',
+    en: 'Five hundred million',
+    episode: 396,
+    chapter: 502,
+  },
+  {
+    owner: 'saint-charloss',
+    en: 'A princess for a pet',
+    episode: 886,
+    chapter: 907,
+  },
+  { owner: 'saint-charloss', en: 'Flattened', episode: 1118, chapter: 1084 },
+  { owner: 'eustass-kid', en: 'Eleven rookies', episode: 392, chapter: 498 },
+  {
+    owner: 'eustass-kid',
+    en: 'No mercy next time',
+    episode: 399,
+    chapter: 505,
+  },
+  { owner: 'eustass-kid', en: 'Sixteen strokes', episode: 511, chapter: 594 },
+  { owner: 'eustass-kid', en: 'Three crews', episode: 603, chapter: 677 },
+  {
+    owner: 'eustass-kid',
+    en: 'A man falls from the sky',
+    episode: 739,
+    chapter: 795,
+  },
+  { owner: 'eustass-kid', en: 'Kaido’s prisoner', episode: 779, chapter: 824 },
+  { owner: 'eustass-kid', en: 'Cell neighbours', episode: 929, chapter: 934 },
+  { owner: 'eustass-kid', en: 'Caught again', episode: 942, chapter: 944 },
+  { owner: 'eustass-kid', en: 'Under the water', episode: 943, chapter: 944 },
+  { owner: 'eustass-kid', en: 'No alliance', episode: 950, chapter: 950 },
+  { owner: 'eustass-kid', en: 'Apoo’s betrayal', episode: 955, chapter: 954 },
+  { owner: 'eustass-kid', en: 'A score with Apoo', episode: 987, chapter: 981 },
+  {
+    owner: 'eustass-kid',
+    en: 'Splitting the Emperors',
+    episode: 1026,
+    chapter: 1009,
+  },
+  { owner: 'eustass-kid', en: 'Awakened', episode: 1056, chapter: 1031 },
+  {
+    owner: 'eustass-kid',
+    en: 'Kid and Law bring her down',
+    episode: 1067,
+    chapter: 1040,
+  },
+  { owner: 'eustass-kid', en: 'Three billion', episode: 1080, chapter: 1053 },
+  {
+    owner: 'eustass-kid',
+    en: 'The man with the burn',
+    episode: 1083,
+    chapter: 1056,
+  },
+  { owner: 'eustass-kid', en: 'A single blow', episode: 1112, chapter: 1079 },
+  { owner: 'killer', en: 'Eleven rookies', episode: 392, chapter: 498 },
+  { owner: 'killer', en: 'No mercy next time', episode: 399, chapter: 505 },
+  { owner: 'killer', en: 'Sixteen strokes', episode: 511, chapter: 594 },
+  { owner: 'killer', en: 'Three crews', episode: 603, chapter: 677 },
+  {
+    owner: 'killer',
+    en: 'A man falls from the sky',
+    episode: 739,
+    chapter: 795,
+  },
+  { owner: 'killer', en: 'Caught again', episode: 942, chapter: 944 },
+  { owner: 'killer', en: 'Under the water', episode: 943, chapter: 944 },
+  { owner: 'killer', en: 'No alliance', episode: 950, chapter: 950 },
+  { owner: 'killer', en: 'Apoo’s betrayal', episode: 955, chapter: 954 },
+  { owner: 'killer', en: 'A score with Apoo', episode: 987, chapter: 981 },
+  { owner: 'killer', en: 'Ninety-two per cent', episode: 1028, chapter: 1011 },
+  { owner: 'killer', en: 'The last doll', episode: 1054, chapter: 1029 },
+  { owner: 'killer', en: 'Three billion', episode: 1080, chapter: 1053 },
+  {
+    owner: 'killer',
+    en: 'The man with the burn',
+    episode: 1083,
+    chapter: 1056,
+  },
+  { owner: 'killer', en: 'A single blow', episode: 1112, chapter: 1079 },
+  { owner: 'basil-hawkins', en: 'Eleven rookies', episode: 392, chapter: 498 },
+  {
+    owner: 'basil-hawkins',
+    en: 'An admiral on the island',
+    episode: 401,
+    chapter: 508,
+  },
+  {
+    owner: 'basil-hawkins',
+    en: 'One admiral against four',
+    episode: 402,
+    chapter: 510,
+  },
+  { owner: 'basil-hawkins', en: 'Three crews', episode: 603, chapter: 677 },
+  {
+    owner: 'basil-hawkins',
+    en: 'A man falls from the sky',
+    episode: 739,
+    chapter: 795,
+  },
+  {
+    owner: 'basil-hawkins',
+    en: 'Nineteen per cent',
+    episode: 898,
+    chapter: 913,
+  },
+  {
+    owner: 'basil-hawkins',
+    en: 'Hunting the soba seller',
+    episode: 923,
+    chapter: 929,
+  },
+  {
+    owner: 'basil-hawkins',
+    en: 'A raid on the bathhouse',
+    episode: 932,
+    chapter: 936,
+  },
+  { owner: 'basil-hawkins', en: 'Law’s price', episode: 951, chapter: 951 },
+  { owner: 'basil-hawkins', en: 'Apoo’s betrayal', episode: 955, chapter: 954 },
+  { owner: 'basil-hawkins', en: 'The traitor', episode: 1001, chapter: 990 },
+  {
+    owner: 'basil-hawkins',
+    en: 'Ninety-two per cent',
+    episode: 1028,
+    chapter: 1011,
+  },
+  { owner: 'basil-hawkins', en: 'The last doll', episode: 1054, chapter: 1029 },
+  {
+    owner: 'basil-hawkins',
+    en: 'Who had one per cent',
+    episode: 1079,
+    chapter: 1052,
+  },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'Eleven rookies',
+    episode: 392,
+    chapter: 498,
+  },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'A World Noble in the street',
+    episode: 393,
+    chapter: 499,
+  },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'An admiral on the island',
+    episode: 401,
+    chapter: 508,
+  },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'One admiral against four',
+    episode: 402,
+    chapter: 510,
+  },
+  { owner: 'scratchmen-apoo', en: 'Three crews', episode: 603, chapter: 677 },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'A man falls from the sky',
+    episode: 739,
+    chapter: 795,
+  },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'A call to Kaido',
+    episode: 774,
+    chapter: 821,
+  },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'Apoo’s betrayal',
+    episode: 955,
+    chapter: 954,
+  },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'A score with Apoo',
+    episode: 987,
+    chapter: 981,
+  },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'The antidote vial',
+    episode: 1010,
+    chapter: 997,
+  },
+  { owner: 'scratchmen-apoo', en: 'Against CP0', episode: 1063, chapter: 1036 },
+  {
+    owner: 'scratchmen-apoo',
+    en: 'Three billion',
+    episode: 1080,
+    chapter: 1053,
+  },
+  { owner: 'x-drake', en: 'Eleven rookies', episode: 392, chapter: 498 },
+  {
+    owner: 'x-drake',
+    en: 'An admiral on the island',
+    episode: 401,
+    chapter: 508,
+  },
+  {
+    owner: 'x-drake',
+    en: 'One admiral against four',
+    episode: 402,
+    chapter: 510,
+  },
+  {
+    owner: 'x-drake',
+    en: 'Hunting the soba seller',
+    episode: 923,
+    chapter: 929,
+  },
+  {
+    owner: 'x-drake',
+    en: 'A raid on the bathhouse',
+    episode: 932,
+    chapter: 936,
+  },
+  { owner: 'x-drake', en: 'A secret call', episode: 957, chapter: 956 },
+  { owner: 'x-drake', en: 'The six arrive', episode: 982, chapter: 980 },
+  { owner: 'x-drake', en: 'The traitor', episode: 1001, chapter: 990 },
+  { owner: 'x-drake', en: 'The antidote vial', episode: 1010, chapter: 997 },
+  { owner: 'x-drake', en: 'Against CP0', episode: 1063, chapter: 1036 },
+  { owner: 'x-drake', en: 'Against the agent', episode: 1069, chapter: 1042 },
+  {
+    owner: 'x-drake',
+    en: 'Who had one per cent',
+    episode: 1079,
+    chapter: 1052,
+  },
+  { owner: 'x-drake', en: 'The Prince says no', episode: 1090, chapter: 1061 },
+  { owner: 'x-drake', en: 'Leave me alone', episode: 1150, chapter: 1117 },
+  { owner: 'urouge', en: 'Eleven rookies', episode: 392, chapter: 498 },
+  {
+    owner: 'urouge',
+    en: 'A World Noble in the street',
+    episode: 393,
+    chapter: 499,
+  },
+  {
+    owner: 'urouge',
+    en: 'An admiral on the island',
+    episode: 401,
+    chapter: 508,
+  },
+  {
+    owner: 'urouge',
+    en: 'One admiral against four',
+    episode: 402,
+    chapter: 510,
+  },
+  {
+    owner: 'urouge',
+    en: 'A man falls from the sky',
+    episode: 739,
+    chapter: 795,
+  },
+  { owner: 'capone-bege', en: 'Eleven rookies', episode: 392, chapter: 498 },
+  {
+    owner: 'capone-bege',
+    en: 'A World Noble in the street',
+    episode: 393,
+    chapter: 499,
+  },
+  { owner: 'capone-bege', en: 'Over the cliff', episode: 795, chapter: 834 },
+  { owner: 'capone-bege', en: 'The plan', episode: 829, chapter: 859 },
+  { owner: 'capone-bege', en: 'Big Father', episode: 841, chapter: 871 },
+  { owner: 'capone-bege', en: 'Out of Totto Land', episode: 878, chapter: 903 },
+  { owner: 'jewelry-bonney', en: 'Eleven rookies', episode: 392, chapter: 498 },
+  {
+    owner: 'jewelry-bonney',
+    en: 'A World Noble in the street',
+    episode: 393,
+    chapter: 499,
+  },
+  {
+    owner: 'jewelry-bonney',
+    en: 'A bargaining chip',
+    episode: 513,
+    chapter: 595,
+  },
+  {
+    owner: 'jewelry-bonney',
+    en: 'Pizza and a newspaper',
+    episode: 629,
+    chapter: 700,
+  },
+  {
+    owner: 'jewelry-bonney',
+    en: 'Through the gate',
+    episode: 888,
+    chapter: 908,
+  },
+  {
+    owner: 'jewelry-bonney',
+    en: 'A Government island',
+    episode: 1090,
+    chapter: 1061,
+  },
+  { owner: 'jewelry-bonney', en: 'Her father', episode: 1092, chapter: 1063 },
+  { owner: 'jewelry-bonney', en: 'Punk Records', episode: 1097, chapter: 1067 },
+  {
+    owner: 'jewelry-bonney',
+    en: 'A promise to Kuma',
+    episode: 1104,
+    chapter: 1072,
+  },
+  { owner: 'jewelry-bonney', en: 'Pinned down', episode: 1129, chapter: 1095 },
+  {
+    owner: 'jewelry-bonney',
+    en: 'Saturn’s conditions',
+    episode: 1134,
+    chapter: 1100,
+  },
+  {
+    owner: 'jewelry-bonney',
+    en: 'Where her power came from',
+    episode: 1137,
+    chapter: 1103,
+  },
+  {
+    owner: 'jewelry-bonney',
+    en: 'Two fists of Nika',
+    episode: 1152,
+    chapter: 1121,
+  },
+  {
+    owner: 'sentomaru',
+    en: 'The strongest defence in the world',
+    episode: 403,
+    chapter: 511,
+  },
+  {
+    owner: 'sentomaru',
+    en: 'An army of Pacifista',
+    episode: 470,
+    chapter: 561,
+  },
+  { owner: 'sentomaru', en: 'Much stronger', episode: 523, chapter: 603 },
+  {
+    owner: 'sentomaru',
+    en: 'Which side to take',
+    episode: 1100,
+    chapter: 1069,
+  },
+  { owner: 'sentomaru', en: 'Fifty Pacifistas', episode: 1106, chapter: 1074 },
+  {
+    owner: 'sentomaru',
+    en: 'Against an admiral',
+    episode: 1125,
+    chapter: 1091,
+  },
+  { owner: 'sentomaru', en: 'Tied up', episode: 1137, chapter: 1103 },
+  { owner: 'sentomaru', en: 'A rowing boat', episode: 1154, chapter: 1124 },
+  {
+    owner: 'emporio-ivankov',
+    en: 'Welcome to Newkama Land',
+    episode: 438,
+    chapter: 540,
+  },
+  { owner: 'emporio-ivankov', en: 'Dragon’s son', episode: 441, chapter: 540 },
+  {
+    owner: 'emporio-ivankov',
+    en: 'Out of Impel Down',
+    episode: 451,
+    chapter: 548,
+  },
+  {
+    owner: 'emporio-ivankov',
+    en: 'Kuma does not remember',
+    episode: 469,
+    chapter: 560,
+  },
+  {
+    owner: 'emporio-ivankov',
+    en: 'In Akainu’s way',
+    episode: 487,
+    chapter: 578,
+  },
+  {
+    owner: 'emporio-ivankov',
+    en: 'His duty is done',
+    episode: 491,
+    chapter: 582,
+  },
+  {
+    owner: 'emporio-ivankov',
+    en: 'A poor likeness',
+    episode: 514,
+    chapter: 595,
+  },
+  { owner: 'emporio-ivankov', en: 'Kuma leaves', episode: 1098, chapter: 1068 },
+  { owner: 'momonga', en: 'The Empress refuses', episode: 410, chapter: 523 },
+  {
+    owner: 'momonga',
+    en: 'A sword in Luffy’s way',
+    episode: 476,
+    chapter: 567,
+  },
+]
+
+describe('the Sabaody and Impel Down leads’ chronicles', () => {
+  it.each(STORIES)(
+    'opens $owner’s “$en” at episode $episode and chapter $chapter',
+    ({ chapter, en, episode, owner }) => {
+      const story = archive
+        .datedOf(recordIn(archive, owner), 'chronicle')
+        .find(({ value }) => value.title.en === en)
+      expect(story?.gate).toStrictEqual({
+        revealedAtEpisode: episode,
+        revealedAtChapter: chapter,
+      })
+    },
+  )
+
+  it.each([...new Set(STORIES.map(({ owner }) => owner))])(
+    'lists every story $0 holds',
+    (owner) => {
+      expect(
+        archive
+          .datedOf(recordIn(archive, owner), 'chronicle')
+          .map(({ value }) => value.title.en),
+      ).toStrictEqual(
+        STORIES.filter((story) => story.owner === owner).map(({ en }) => en),
+      )
+    },
+  )
+})
+
+// Every status step of every owner in the group, pinned in order, so a step
+// that is added, dropped or moved fails the test.
+type Step = [status: string, episode: number, chapter: number]
+
+const STATUSES: [owner: string, steps: Step[]][] = [
+  [
+    'camie',
+    [
+      ['alive', 385, 493],
+      ['captured', 393, 499],
+      ['alive', 398, 504],
+    ],
+  ],
+  [
+    'eustass-kid',
+    [
+      ['alive', 392, 498],
+      ['captured', 779, 824],
+      ['alive', 929, 934],
+      ['imprisoned', 942, 944],
+      ['alive', 950, 950],
+      ['unknown', 1112, 1079],
+    ],
+  ],
+  [
+    'killer',
+    [
+      ['alive', 392, 498],
+      ['imprisoned', 942, 944],
+      ['alive', 950, 950],
+      ['unknown', 1112, 1079],
+    ],
+  ],
+  [
+    'jewelry-bonney',
+    [
+      ['alive', 392, 498],
+      ['captured', 513, 595],
+      ['alive', 629, 700],
+      ['captured', 1129, 1095],
+      ['alive', 1137, 1103],
+    ],
+  ],
+  [
+    'x-drake',
+    [
+      ['alive', 392, 498],
+      ['missing', 1090, 1061],
+      ['alive', 1150, 1117],
+    ],
+  ],
+  [
+    'sentomaru',
+    [
+      ['alive', 403, 511],
+      ['captured', 1137, 1103],
+      ['alive', 1154, 1124],
+    ],
+  ],
+  [
+    'emporio-ivankov',
+    [
+      ['imprisoned', 438, 540],
+      ['alive', 451, 548],
+    ],
+  ],
+  [
+    'basil-hawkins',
+    [
+      ['alive', 392, 498],
+      ['unknown', 1079, 1052],
+    ],
+  ],
+  ['capone-bege', [['alive', 392, 498]]],
+  ['scratchmen-apoo', [['alive', 392, 498]]],
+  ['urouge', [['alive', 392, 498]]],
+  ['shakky', [['alive', 392, 498]]],
+  ['saint-charloss', [['alive', 396, 502]]],
+  ['momonga', [['alive', 410, 523]]],
+]
+
+describe('the Sabaody and Impel Down status steps', () => {
+  it.each(STATUSES)(
+    'pins every status step $0 holds, in order',
+    (owner, steps) => {
+      const pinned = archive
+        .datedOf(recordIn(archive, owner), 'status')
+        .map(({ gate, value }) => [
+          value,
+          gate.revealedAtEpisode,
+          gate.revealedAtChapter,
+        ])
+      expect(pinned).toStrictEqual(steps)
+    },
+  )
+})
+
+// Apoo's Beasts Pirates step sits at his call to Kaido, the first time both
+// media show him working for the crew.
+describe('Scratchmen Apoo’s affiliation steps', () => {
+  it('pins his Beasts Pirates step at his call to Kaido', () => {
+    const pinned = archive
+      .datedOf(recordIn(archive, 'scratchmen-apoo'), 'affiliation')
+      .map(({ gate, value }) => [
+        value.en,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+    expect(pinned).toStrictEqual([
+      ['On Air Pirates, captain', 392, 498],
+      ['Beasts Pirates', 774, 821],
+    ])
+  })
+})

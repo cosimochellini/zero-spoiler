@@ -205,6 +205,32 @@ const THE_FLAG = {
   },
 } satisfies Dated<Story>
 
+/** Three captains in Kid's hideout: Kid, Killer, Hawkins, Apoo. */
+const THREE_CREWS: Dated<Story> = {
+  episode: 603,
+  chapter: 677,
+  value: {
+    title: { it: 'Tre ciurme', en: 'Three crews' },
+    body: {
+      it: 'Nel Nuovo Mondo, Kidd e Killer guardano la trasmissione dove [[caesar-clown|Caesar Clown]] mostra i suoi prigionieri, e Kidd si diverte a vedere che [[monkey-d-luffy|Rufy]] è tornato. Poi Killer lo porta dagli ospiti che aspettano nel loro nascondiglio, raccomandandogli di essere gentile. Nella stanza ci sono Scratchmen Apoo e Basil Hawkins. Apoo l’ha messa a soqquadro e ha picchiato uno degli uomini di Kidd: quando ti invita un nemico, dice, ti aspetti un cecchino. Kidd e Apoo stanno per azzuffarsi, e Hawkins dice che l’incontro è una sciocchezza e fa per andarsene. Killer si mette in mezzo e ricorda a tutti perché sono lì: le tre ciurme sono venute a formare un’alleanza.',
+      en: 'In the New World, Kid and Killer watch the broadcast in which [[caesar-clown|Caesar Clown]] shows off his prisoners, and Kid is amused to see that [[monkey-d-luffy|Luffy]] is back. Then Killer takes him to the guests waiting in their hideout, telling him to be friendly. In the room are Scratchmen Apoo and Basil Hawkins. Apoo has wrecked it and beaten one of Kid’s men: when an enemy invites you, he says, you expect a sniper. Kid and Apoo are about to fight, and Hawkins calls the meeting foolish and gets up to leave. Killer steps between them and reminds them all why they are there: the three crews have come to form an alliance.',
+    },
+  },
+}
+
+/** Kaido drops from a sky island onto the alliance's base: Kid, Killer, Hawkins, Apoo, Urouge. */
+const KAIDO_FALLS: Dated<Story> = {
+  episode: 739,
+  chapter: 795,
+  value: {
+    title: { it: 'Un uomo cade dal cielo', en: 'A man falls from the sky' },
+    body: {
+      it: 'A tavola nel loro nascondiglio, Kidd, Killer, Apoo e Hawkins parlano della notizia della caduta di [[donquixote-doflamingo|Do Flamingo]]. Kidd pensa che [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] puntino a [[kaido|Kaido]], e Killer ne è contento: l’obiettivo della loro alleanza è [[shanks|Shanks]]. Intanto, su un’isola del cielo, Urouge si sta riprendendo dalle ferite quando arriva un uomo gigantesco in cerca di un posto dove morire. Urouge non lo ferma e prega mentre l’uomo si getta nel vuoto. Più in basso l’impatto scuote la base dell’alleanza, apre nel terreno una fossa a forma di uomo e affonda una nave di Kidd. Dalla fossa si alza Kaido, uno dei Quattro Imperatori, che si lamenta del mal di testa e grida a Do Flamingo di sbrigarsi: vuole cominciare una grande guerra.',
+      en: 'Over a meal in their hideout, Kid, Killer, Apoo and Hawkins talk over the news of [[donquixote-doflamingo|Doflamingo]]’s fall. Kid reckons [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] must be after [[kaido|Kaido]], and Killer is glad: their own alliance is after [[shanks|Shanks]]. Meanwhile, on a sky island, Urouge is recovering from his wounds when a gigantic man arrives looking for a place to die. Urouge does not stop him, and prays as the man jumps. Far below, the impact shakes the alliance’s base, leaves a man-shaped hole in the ground and sinks one of Kid’s ships. Out of the hole climbs Kaido of the Four Emperors, complaining that his head hurts and shouting for Doflamingo to hurry: he wants to start a great war.',
+    },
+  },
+}
+
 /**
  * The dated stories for the characters Dressrosa introduces. Each entry is
  * filed at the first episode by whose end its full account is known.
@@ -1665,5 +1691,23 @@ export const dressrosaChronicles = {
       },
     },
     SEASTONE_FOR_THE_FAMILY,
+  ],
+  'eustass-kid': [THREE_CREWS, KAIDO_FALLS],
+  'killer': [THREE_CREWS, KAIDO_FALLS],
+  'basil-hawkins': [THREE_CREWS, KAIDO_FALLS],
+  'scratchmen-apoo': [THREE_CREWS, KAIDO_FALLS],
+  'urouge': [KAIDO_FALLS],
+  'jewelry-bonney': [
+    {
+      episode: 629,
+      chapter: 700,
+      value: {
+        title: { it: 'Pizza e giornale', en: 'Pizza and a newspaper' },
+        body: {
+          it: 'La notizia corre per il mondo: [[donquixote-doflamingo|Do Flamingo]] ha lasciato la Flotta dei Sette, e [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] hanno stretto un’alleanza. Da qualche parte, libera, Jewelry Bonney legge l’articolo con interesse mentre mangia una fetta di pizza. Nel frattempo, nel loro nascondiglio, [[eustass-kid|Kidd]] e la sua ciurma si chiedono come sia trapelata la notizia della loro alleanza, e a quale dei Quattro Imperatori puntino Rufy e Law.',
+          en: 'The news goes around the world: [[donquixote-doflamingo|Doflamingo]] has left the Seven Warlords, and [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] have formed an alliance. Somewhere, free, Jewelry Bonney reads the article with interest over a slice of pizza. Meanwhile, in their hideout, [[eustass-kid|Kid]] and his crew wonder how word of their own alliance got out, and which of the Four Emperors Luffy and Law are after.',
+        },
+      },
+    },
   ],
 } satisfies Record<string, Timeline<Story>>

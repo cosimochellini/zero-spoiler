@@ -1,5 +1,93 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+// Scenes two or more of the cast share, filed under each owner with the same
+// title and body; a chronicle may not link its own owner, so the owners go
+// unlinked here.
+
+/** The eleven rookies on Sabaody: Hawkins, Bege, Bonney, Kid, Killer, Apoo, Urouge, Drake. */
+const ELEVEN_ROOKIES: Dated<Story> = {
+  episode: 392,
+  chapter: 498,
+  value: {
+    title: { it: 'Undici esordienti', en: 'Eleven rookies' },
+    body: {
+      it: 'Nel suo locale a Sabaody, [[shakky|Shakky]] racconta ai pirati di Cappello di Paglia che undici pirati esordienti, tutti con una taglia oltre i 100 milioni, sono arrivati nell’arcipelago nello stesso momento. Tra loro ci sono [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]]. Intanto gli altri sono sparsi per le isole. In un ristorante del Grove 24 Capone Bege guarda disgustato Jewelry Bonney che divora tutto ciò che ha davanti. A un altro tavolo un cameriere rovescia del cibo addosso a uno degli uomini di Basil Hawkins, e Hawkins gli dice che oggi è una giornata sfortunata. Scratchmen Apoo ed Eustass Kidd si affrontano, poi decidono di rimandare lo scontro al Nuovo Mondo. X Drake ferma una lotta fra Urouge e Killer e dice loro la stessa cosa. Mentre Drake si allontana, [[trafalgar-law|Law]] gli chiede quanti uomini abbia ucciso.',
+      en: 'At her bar on Sabaody, [[shakky|Shakky]] tells the Straw Hats that eleven rookie pirates, each with a bounty over 100 million, have reached the archipelago at the same time. [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] are two of them. The others are spread across the islands. In a restaurant in Grove 24, Capone Bege watches in disgust as Jewelry Bonney eats everything in front of her. At another table a waiter spills food on one of Basil Hawkins’s men, and Hawkins tells him it is an unlucky day. Scratchmen Apoo and Eustass Kid square up, then agree to save their fight for the New World. X Drake breaks up a fight between Urouge and Killer and tells them the same thing. As Drake walks away, [[trafalgar-law|Law]] asks him how many men he has killed.',
+    },
+  },
+}
+
+/** A World Noble on the street and Zoro in his path: Urouge, Apoo, Bege, Bonney. */
+const THE_NOBLE_IN_THE_STREET: Dated<Story> = {
+  episode: 393,
+  chapter: 499,
+  value: {
+    title: {
+      it: 'Un Nobile Mondiale per strada',
+      en: 'A World Noble in the street',
+    },
+    body: {
+      it: 'Un Nobile Mondiale attraversa Sabaody e tutti si inginocchiano, pirati compresi. Lo fa anche Urouge, pur chiamando i nobili piccole creature disgustose. Il nobile decide di prendersi in moglie un’infermiera e spara al suo fidanzato quando lui protesta. Poi [[roronoa-zoro|Zoro]], che non ha idea di chi sia, gli passa davanti. Il nobile spara, Zoro schiva e mette mano alla spada, e Jewelry Bonney gli salta addosso, gli spalma del succo di pomodoro sulla fronte e grida che hanno sparato a suo fratello. Il nobile se ne va soddisfatto. Bonney rimprovera Zoro: un incidente del genere farebbe arrivare un ammiraglio. Capone Bege lo trova pazzo, Scratchmen Apoo ha sentito il suo istinto omicida e Urouge si chiede che capitano possa avere.',
+      en: 'A World Noble is coming through Sabaody and everyone kneels, pirates included. Urouge kneels too, though he calls the nobles nasty little things. The noble decides to take a nurse as his wife and shoots her fiancé when he objects. Then [[roronoa-zoro|Zoro]], who has no idea who he is, walks across his path. The noble fires, Zoro dodges and reaches for his sword, and Jewelry Bonney throws herself at him, smears tomato juice on his forehead and cries that her brother has been shot. The noble walks on, satisfied. Bonney scolds Zoro: an incident like that would bring an admiral down on them all. Capone Bege thinks Zoro is insane, Scratchmen Apoo felt his killing intent, and Urouge wonders what kind of captain he has.',
+    },
+  },
+}
+
+/** Outside the auction house and the beam that follows: Kid, Killer. */
+const NO_MERCY_NEXT_TIME: Dated<Story> = {
+  episode: 399,
+  chapter: 505,
+  value: {
+    title: { it: 'La prossima volta niente pietà', en: 'No mercy next time' },
+    body: {
+      it: 'Fuori dalla casa d’aste Kidd, [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] ripuliscono insieme la strada dai Marine. Kidd avverte Rufy che la prossima volta che si incontreranno non avrà pietà. Rufy risponde che sarà lui a trovare lo One Piece. Mentre Kidd lo fissa, Killer abbatte un Marine che stava per colpirlo. Nel Nuovo Mondo, dice Kidd, chi non ha il coraggio di dire una cosa del genere è già morto. Le ciurme corrono verso le loro navi. Lungo la strada un raggio colpisce Kidd: a sparare è qualcuno identico al membro della Flotta dei Sette [[bartholomew-kuma|Orso]], e Kidd vuole sapere che ci fa uno di loro sull’isola.',
+      en: 'Outside the auction house Kid, [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] clear the street of Marines together. Kid warns Luffy that next time they meet he will show no mercy. Luffy answers that he is the one who will find the One Piece. As Kid stares at him, Killer cuts down a Marine about to strike him. In the New World, Kid says, anyone without the nerve to say that is as good as dead. The crews head for their ships. On the way, a beam hits Kid, fired by someone who looks exactly like the Warlord [[bartholomew-kuma|Kuma]], and Kid demands to know why a Warlord is on the island.',
+    },
+  },
+}
+
+/** The admiral lands and the rookies stay: Hawkins, Urouge, Drake, Apoo. */
+const AN_ADMIRAL_ON_THE_ISLAND: Dated<Story> = {
+  episode: 401,
+  chapter: 508,
+  value: {
+    title: { it: 'Un ammiraglio sull’isola', en: 'An admiral on the island' },
+    body: {
+      it: 'A Sabaody si sparge la voce che è arrivato un ammiraglio, e i pirati scappano per i grove. Scratchmen Apoo resta lì vicino a guardarlo. Quando l’ammiraglio trova Basil Hawkins, la sua ciurma lo supplica di fuggire, ma lui risponde con calma che oggi non è destinato a morire. Altrove Urouge combatte contro un gigante identico al membro della Flotta dei Sette [[bartholomew-kuma|Orso]]. X Drake, che un tempo era un contrammiraglio della Marina, si unisce alla lotta contro il gigante.',
+      en: 'Word spreads that an admiral has landed on Sabaody, and pirates scatter across the groves. Scratchmen Apoo stays nearby to watch him. When the admiral finds Basil Hawkins, Hawkins’s crew begs him to run, but he calmly tells them he is not destined to die today. Elsewhere Urouge is fighting a giant who looks exactly like the Warlord [[bartholomew-kuma|Kuma]]. X Drake, once a Marine rear admiral himself, joins the fight against the giant.',
+    },
+  },
+}
+
+/** Kizaru against four rookies: Hawkins, Urouge, Drake, Apoo. */
+const ONE_ADMIRAL: Dated<Story> = {
+  episode: 402,
+  chapter: 510,
+  value: {
+    title: {
+      it: 'Un ammiraglio contro quattro',
+      en: 'One admiral against four',
+    },
+    body: {
+      it: 'Urouge mette a segno un pugno dopo l’altro sul gigante identico a [[bartholomew-kuma|Orso]], finché il gigante non lo abbatte con un raggio laser. Drake riconosce in quel raggio la stessa luce dell’ammiraglio [[borsalino|Kizaru]]. Mentre Urouge si rialza, Kizaru lo scaglia con un calcio attraverso diversi edifici. Poi acceca Basil Hawkins con un lampo di luce. Allora Scratchmen Apoo suona musica sul proprio corpo: un suono taglia via un braccio all’ammiraglio e un’esplosione lo manda a terra. Apoo scappa, ma Kizaru si ricompone, lo raggiunge e lo abbatte con un calcio. Con un altro calcio mette fuori combattimento Drake, poi spara a Hawkins. Mentre si avvicina per finirlo, il suo lumacofono squilla.',
+      en: 'Urouge lands punch after punch on the giant who looks like [[bartholomew-kuma|Kuma]], until the giant brings him down with a laser. Drake knows that beam: it is the same light as Admiral [[borsalino|Kizaru]]’s. As Urouge gets back up, Kizaru kicks him through several buildings. Then he blinds Basil Hawkins with a flash of light. Then Scratchmen Apoo plays music on his own body: a sound cuts off one of the admiral’s arms and a blast knocks him to the ground. Apoo runs, but Kizaru pulls himself back together, catches him and kicks him down. Another kick takes out Drake, and Kizaru shoots Hawkins. As he walks over to finish him, his transponder snail rings.',
+    },
+  },
+}
+
+/** The Ox Bell read on a New World island: Kid, Killer. */
+const SIXTEEN_STROKES: Dated<Story> = {
+  episode: 511,
+  chapter: 594,
+  value: {
+    title: { it: 'Sedici rintocchi', en: 'Sixteen strokes' },
+    body: {
+      it: 'Su un’isola del Nuovo Mondo, i Pirati di Kidd leggono che [[monkey-d-luffy|Rufy]] è tornato a Marineford per suonare sedici volte la Campana del Bue. Kidd chiede cosa sia quella campana, e Killer gli spiega l’usanza che c’è dietro quel numero. Fuori dal loro accampamento ci sono i pirati che hanno sconfitto, uomini che volevano arrendersi e tornare a casa. Kidd li ha uccisi per questo, e ride della loro debolezza.',
+      en: 'On an island in the New World, the Kid Pirates read that [[monkey-d-luffy|Luffy]] has gone back to Marineford to ring the Ox Bell sixteen times. Kid asks what the bell is, and Killer explains the custom behind the number. Outside their camp are the pirates they have beaten, men who wanted to give up and go home. Kid has killed them for it, and he laughs at their weakness.',
+    },
+  },
+}
+
 /** Corazon dies with Law hidden in the chest: Trafalgar Law, Donquixote Rosinante. */
 export const CHEST_SMILE = {
   episode: 706,
@@ -660,4 +748,253 @@ export const summitWarChronicles = {
       },
     },
   ],
+  'camie': [
+    {
+      episode: 385,
+      chapter: 493,
+      value: {
+        title: {
+          it: 'Sputata da un coniglio marino',
+          en: 'Spat out by a sea rabbit',
+        },
+        body: {
+          it: 'I pirati di Cappello di Paglia sono arrivati alla Red Line e si chiedono come scendere fino all’Isola degli Uomini-Pesce. [[monkey-d-luffy|Rufy]], [[nico-robin|Robin]] e [[brook|Brook]] vanno a dare un’occhiata con il piccolo sottomarino della nave, finché dal buio sbuca un coniglio marino che li attacca. In superficie Rufy lo stende con un pugno, e la bestia sputa sul ponte due creature: una stella marina che parla, [[pappag|Pappagu]], e una sirena, Kayme. L’equipaggio non crede ai propri occhi: c’è una sirena sulla loro nave.',
+          en: 'The Straw Hats have reached the Red Line and are wondering how to get down to Fish-Man Island. [[monkey-d-luffy|Luffy]], [[nico-robin|Robin]] and [[brook|Brook]] take the ship’s small submarine down to look, until a sea rabbit comes out of the dark and attacks them. On the surface Luffy knocks the beast out with a punch, and it spits two creatures onto the deck: a talking starfish, [[pappag|Pappag]], and a mermaid, Camie. The crew can hardly believe it: there is a mermaid on their ship.',
+        },
+      },
+    },
+    {
+      episode: 393,
+      chapter: 499,
+      value: {
+        title: {
+          it: 'Un giro sulla ruota panoramica',
+          en: 'A ride on the Ferris wheel',
+        },
+        body: {
+          it: 'Invece di cercare l’uomo che deve rivestire la loro nave, Kayme e i pirati di Cappello di Paglia passano la giornata al Sabaody Park. Lei riesce perfino a salire sulla ruota panoramica, un sogno che hanno tutte le sirene e tutti gli uomini-pesce. Nessuno si accorge che un rapitore, Peterman, li segue da quando ha saputo che lei è una sirena. Nel mezzo del divertimento la sua banda la rapisce per venderla come schiava. Sulla nave, [[sanji|Sanji]] riceve una chiamata: Kayme è stata rapita.',
+          en: 'Instead of searching for the man who is to coat their ship, Camie and the Straw Hats spend the day at Sabaody Park. She even gets to ride the Ferris wheel, a dream every mermaid and fish-man shares. No one notices that a kidnapper, Peterman, has been following them since he learned she is a mermaid. In the middle of the fun his gang snatches her, to sell her as a slave. On the ship, [[sanji|Sanji]] gets a call: Camie has been kidnapped.',
+        },
+      },
+    },
+    {
+      episode: 398,
+      chapter: 504,
+      value: {
+        title: { it: 'Il collare', en: 'The collar' },
+        body: {
+          it: 'Kayme arriva alla casa d’aste chiusa in un sacco. Le mettono al collo un collare esplosivo e la mostrano ai compratori in una vasca di vetro. [[saint-charloss|Sant Charloss]] la compra per 500 milioni. Poi [[monkey-d-luffy|Rufy]] irrompe nella sala, Charloss spara a [[hatchan|Octy]] e Rufy prende a pugni il Nobile Mondiale. Nel caos [[roronoa-zoro|Zoro]] taglia in due la vasca. [[shalria|Santa Shalulia]] prende la mira su di lei, ma un’ondata di Haki la fa svenire. Viene da [[silvers-rayleigh|Rayleigh]], che strappa a mani nude il collare di Kayme prima che esploda. Fuori, la Marina ha circondato l’edificio.',
+          en: 'Camie is brought to the auction house in a sack. She is fitted with an exploding collar and shown to the buyers in a glass tank. [[saint-charloss|Saint Charloss]] buys her for 500 million. Then [[monkey-d-luffy|Luffy]] crashes in, Charloss shoots [[hatchan|Hatchan]], and Luffy punches the World Noble. In the chaos [[roronoa-zoro|Zoro]] slices her tank open. [[shalria|Saint Shalria]] takes aim at her, but a wave of Haki knocks the noble out. It comes from [[silvers-rayleigh|Rayleigh]], who tears off Camie’s collar with his bare hands before it can explode. Outside, the Marines have surrounded the building.',
+        },
+      },
+    },
+  ],
+  'shakky': [
+    {
+      episode: 392,
+      chapter: 498,
+      value: {
+        title: {
+          it: 'Una vecchia amica di Octy',
+          en: 'An old friend of Hatchan’s',
+        },
+        body: {
+          it: '[[hatchan|Octy]] porta i pirati di Cappello di Paglia in un locale di Sabaody gestito da una sua vecchia amica, Shakky. Sono venuti a cercare l’uomo che può rivestire la loro nave per il viaggio fino all’Isola degli Uomini-Pesce, e Shakky dice loro che è sparito da sei mesi. Anche lei è stata una pirata, una quarantina d’anni fa. Poi li avverte: undici pirati esordienti con una taglia oltre i 100 milioni sono arrivati nell’arcipelago nello stesso momento, e tra loro ci sono [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]].',
+          en: '[[hatchan|Hatchan]] takes the Straw Hats to a bar on Sabaody run by his old friend Shakky. They have come to find the man who can coat their ship for the trip down to Fish-Man Island, and Shakky tells them he has been gone for six months. She was a pirate herself some forty years ago. Then she warns them: eleven rookie pirates with bounties over 100 million have reached the archipelago at the same time, and [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] are among them.',
+        },
+      },
+    },
+    {
+      episode: 507,
+      chapter: 591,
+      value: {
+        title: { it: 'L’intuito di Shakky', en: 'Shakky’s hunch' },
+        body: {
+          it: 'Dopo la guerra, [[silvers-rayleigh|Rayleigh]] arriva ad Amazon Lily a nuoto, perché la sua barca è affondata, e chiede di [[monkey-d-luffy|Rufy]]. Dove [[bartholomew-kuma|Orso]] avesse mandato il ragazzo l’aveva saputo da lui stesso, e il resto l’ha indovinato Shakky: se fosse stata al posto di [[boa-hancock|Boa Hancock]], ha detto, avrebbe nascosto Rufy alla Marina sulla sua isola. Così Rayleigh è partito da solo, lasciando a Shakky la sua Vivre Card.',
+          en: 'After the war, [[silvers-rayleigh|Rayleigh]] swims ashore on Amazon Lily, his boat sunk, and asks for [[monkey-d-luffy|Luffy]]. He had learned from [[bartholomew-kuma|Kuma]] himself where the boy was sent, and Shakky guessed the rest: if she were [[boa-hancock|Boa Hancock]], she said, she would hide Luffy from the Marines on her own island. So Rayleigh set out alone, leaving his Vivre Card with Shakky.',
+        },
+      },
+    },
+  ],
+  'saint-charloss': [
+    {
+      episode: 396,
+      chapter: 502,
+      value: {
+        title: { it: 'Cinquecento milioni', en: 'Five hundred million' },
+        body: {
+          it: 'Sant Charloss, un Nobile Mondiale, attraversa Sabaody a cavalcioni di uno schiavo. Butta giù dalla barella un uomo ferito, decide di prendersi in moglie l’infermiera che lo accompagna e spara al suo fidanzato quando lui protesta. All’asta di esseri umani offre 500 milioni per la sirena [[camie|Kayme]], e nessuno osa rilanciare. Quando [[monkey-d-luffy|Rufy]] irrompe nella sala per salvarla, Charloss spara a [[hatchan|Octy]] e dice che si prenderà come schiavo anche lui. Rufy gli va incontro e con un pugno lo scaraventa contro le panche.',
+          en: 'Saint Charloss, a World Noble, rides through Sabaody on a slave’s back. He kicks a wounded man off his stretcher, decides to take the nurse with him as his wife and shoots her fiancé when he objects. At the human auction he bids 500 million for the mermaid [[camie|Camie]], and no one dares to bid against him. When [[monkey-d-luffy|Luffy]] crashes in to save her, Charloss shoots [[hatchan|Hatchan]] and says he will take him as a slave too. Luffy walks up to him and punches him into the benches.',
+        },
+      },
+    },
+  ],
+  'sentomaru': [
+    {
+      episode: 403,
+      chapter: 511,
+      value: {
+        title: {
+          it: 'La difesa più forte del mondo',
+          en: 'The strongest defence in the world',
+        },
+        body: {
+          it: 'Nel Grove 12 i pirati di Cappello di Paglia hanno appena abbattuto uno dei giganti identici a [[bartholomew-kuma|Orso]], quando ne arriva un altro, guidato da un omone con un’ascia. Lui all’inizio non vuole dire come si chiama, poi se lo lascia sfuggire: è Sentomaru, e si vanta di avere la difesa più forte del mondo. [[monkey-d-luffy|Rufy]] ordina alla ciurma di dividersi in tre gruppi e di scappare. Sentomaru insegue Rufy, para il suo pugno e lo respinge con un colpo di palmo che gli fa male nonostante il corpo di gomma.',
+          en: 'In Grove 12 the Straw Hats have just brought down one of the giants who look like [[bartholomew-kuma|Kuma]], when another arrives, led by a big man with an axe. At first he will not give his name, then lets it slip: he is Sentomaru, and he boasts of having the strongest defence in the world. [[monkey-d-luffy|Luffy]] orders his crew to split into three groups and run. Sentomaru goes after Luffy, blocks his punch and drives him back with a palm strike that hurts him despite his rubber body.',
+        },
+      },
+    },
+    {
+      episode: 470,
+      chapter: 561,
+      value: {
+        title: { it: 'Un esercito di Pacifista', en: 'An army of Pacifista' },
+        body: {
+          it: 'Un’ora e mezza dopo l’inizio della battaglia di Marineford, alle spalle della flotta di [[edward-newgate|Barbabianca]] compaiono altre navi da guerra. Non sono alleati dei pirati. Sentomaru è arrivato con un esercito di Pacifista, tutti con la faccia di [[bartholomew-kuma|Orso]]. [[emporio-ivankov|Ivankov]] li riconosce e riesce solo a balbettare il nome di Orso.',
+          en: 'An hour and a half into the battle of Marineford, more warships appear behind [[edward-newgate|Whitebeard]]’s fleet. They are not the pirates’ allies. Sentomaru has arrived with an army of Pacifista, every one of them with [[bartholomew-kuma|Kuma]]’s face. [[emporio-ivankov|Ivankov]] recognises them and can only stammer Kuma’s name.',
+        },
+      },
+    },
+  ],
+  'momonga': [
+    {
+      episode: 410,
+      chapter: 523,
+      value: {
+        title: { it: 'L’Imperatrice rifiuta', en: 'The Empress refuses' },
+        body: {
+          it: 'Il viceammiraglio Momonga aspetta al largo di Amazon Lily, perché un trattato tiene le navi della Marina lontane dall’isola, e per restare lì ha dovuto uccidere un Re del Mare. Pretende di vedere [[boa-hancock|Boa Hancock]]: deve rispondere alla convocazione per la guerra contro [[edward-newgate|Barbabianca]], che fra una settimana verrà di sicuro a salvare [[portgas-d-ace|Ace]] dall’esecuzione, o perderà il suo posto nella Flotta dei Sette. Hancock rifiuta, pretende tutto il carico della nave e trasforma in pietra l’intero equipaggio. Momonga resta umano piantandosi un coltello nella mano. Le concede due giorni.',
+          en: 'Vice Admiral Momonga waits off Amazon Lily, since a treaty keeps Marine ships away from the island, and he has had to kill a Sea King just to stay there. He demands to see [[boa-hancock|Boa Hancock]]: she must answer the summons to the war against [[edward-newgate|Whitebeard]], who is sure to come for [[portgas-d-ace|Ace]] at his execution in a week, or lose her place among the Warlords. Hancock refuses, demands all the cargo on his ship and turns his whole crew to stone. Momonga stays human by driving a knife into his own hand. He gives her two days.',
+        },
+      },
+    },
+    {
+      episode: 476,
+      chapter: 567,
+      value: {
+        title: {
+          it: 'Una spada sulla strada di Rufy',
+          en: 'A sword in Luffy’s way',
+        },
+        body: {
+          it: 'All’inizio della battaglia di Marineford, Momonga e gli altri viceammiragli tagliano a metà le palle di cannone che i pirati sparano sulla piazza. Più tardi [[monkey-d-luffy|Rufy]] sfonda le linee e corre verso [[portgas-d-ace|Ace]]. Momonga lo affronta con la spada, un altro viceammiraglio lo colpisce a sua volta, e poi [[borsalino|Kizaru]] lo spedisce lontano con un calcio. [[edward-newgate|Barbabianca]] lo prende al volo e lo affida ai suoi uomini.',
+          en: 'As the battle of Marineford begins, Momonga and the other vice admirals cut the pirates’ cannonballs in half before they reach the plaza. Later [[monkey-d-luffy|Luffy]] breaks through and runs for [[portgas-d-ace|Ace]]. Momonga meets him with his sword, another vice admiral strikes him too, and then [[borsalino|Kizaru]] kicks him far away. [[edward-newgate|Whitebeard]] catches him and hands him to his men.',
+        },
+      },
+    },
+  ],
+  'emporio-ivankov': [
+    {
+      episode: 438,
+      chapter: 540,
+      value: {
+        title: {
+          it: 'Benvenuti a Newkama Land',
+          en: 'Welcome to Newkama Land',
+        },
+        body: {
+          it: 'Nella foresta ghiacciata del livello 5 di Impel Down, [[bon-clay|Bon Kure]] trascina [[monkey-d-luffy|Rufy]], avvelenato, in cerca di un uomo capace di miracoli che possa salvarlo. Un branco di lupi li attacca, ed entrambi finiscono svenuti nella neve. Bon Kure si risveglia in tutt’altro posto: una festa piena di okama, nascosta fra il livello 5 e il livello 6, dove le guardie non sanno di dover guardare. Sul palco un uomo enorme con un’acconciatura afro viola gli dà il benvenuto a Newkama Land. È Emporio Ivankov, l’ex regina del Regno di Kamabakka, l’uomo dei miracoli che cercava.',
+          en: 'In the frozen forest on level 5 of Impel Down, [[bon-clay|Bon Clay]] drags the poisoned [[monkey-d-luffy|Luffy]] along, looking for a miracle worker who might save him. Wolves attack them, and both end up unconscious in the snow. Bon Clay wakes up somewhere else entirely: a party full of okama, hidden between levels 5 and 6, where the prison staff do not know to look. On the stage a huge man with a purple afro welcomes him to Newkama Land. It is Emporio Ivankov, the former queen of the Kamabakka Kingdom, the miracle worker he was looking for.',
+        },
+      },
+    },
+    {
+      episode: 441,
+      chapter: 540,
+      value: {
+        title: { it: 'Il figlio di Dragon', en: 'Dragon’s son' },
+        body: {
+          it: 'A Newkama Land [[monkey-d-luffy|Rufy]] esce dalla sua stanza vivo e affamato, e Ivankov resta ammirato dalla sua forza. Quando Rufy dice che suo padre è [[monkey-d-dragon|Dragon]], Ivankov ci mette un momento a capire, poi fa un balzo indietro per la sorpresa. Spiega di essere un amico di Dragon nell’Armata Rivoluzionaria. Non può lasciar morire davanti ai suoi occhi il figlio di un amico, quindi aiuterà Rufy, che lui lo voglia o no. Poi Ivankov, Rufy e un compagno di Ivankov attraversano di corsa il livello 5, diretti al livello 6, dove è rinchiuso [[portgas-d-ace|Ace]].',
+          en: 'In Newkama Land [[monkey-d-luffy|Luffy]] walks out of his room alive and starving, and Ivankov marvels at the boy’s strength. When Luffy mentions that [[monkey-d-dragon|Dragon]] is his father, it takes Ivankov a moment to understand, and then he is thrown back by the shock. He explains that he is Dragon’s friend in the Revolutionary Army. He cannot let a friend’s son die in front of him, so he will help Luffy whether Luffy likes it or not. Then Ivankov, Luffy and one of Ivankov’s comrades race across level 5 towards level 6, where [[portgas-d-ace|Ace]] is held.',
+        },
+      },
+    },
+    {
+      episode: 451,
+      chapter: 548,
+      value: {
+        title: { it: 'Fuori da Impel Down', en: 'Out of Impel Down' },
+        body: {
+          it: 'Con [[magellan|Magellan]] alle calcagna, Ivankov e [[inazuma|Inazuma]] restano indietro al livello 3 per far guadagnare tempo ai prigionieri in fuga. Inazuma fa a pezzi la scalinata e Ivankov affronta da solo il direttore, finché il veleno di Magellan non lo mette a terra. Più tardi, all’ingresso principale, [[monkey-d-luffy|Rufy]] e i prigionieri sono stretti fra Magellan e il mare quando Ivankov sfonda il pavimento dal basso, portando con sé Inazuma avvelenato. Rufy grida a tutti di aggrapparsi alla testa enorme di Ivankov, e con un occhiolino lui li scaraventa tutti oltre l’acqua. Gli squali balena chiamati da [[jinbe|Jinbe]] li portano a una nave della Marina catturata, dove Ivankov manda a cercare medicine per Inazuma.',
+          en: 'With [[magellan|Magellan]] closing in, Ivankov and [[inazuma|Inazuma]] stay behind on level 3 to buy the escaping prisoners time. Inazuma cuts the staircase apart and Ivankov fights the warden alone, until Magellan’s poison brings him down. Later, at the main gate, [[monkey-d-luffy|Luffy]] and the prisoners are trapped between Magellan and the sea when Ivankov bursts up through the floor, carrying the poisoned Inazuma. Luffy shouts at everyone to grab onto Ivankov’s huge head, and one wink blasts them all out over the water. Whale sharks called by [[jinbe|Jinbe]] carry them to a captured warship, where Ivankov sends for medicine for Inazuma.',
+        },
+      },
+    },
+    {
+      episode: 469,
+      chapter: 560,
+      value: {
+        title: { it: 'Orso non ricorda', en: 'Kuma does not remember' },
+        body: {
+          it: 'A Marineford [[bartholomew-kuma|Orso]] rivolge i suoi raggi contro Ivankov. Ivankov non capisce perché un vecchio compagno lo attacchi, e gli chiede se si è dimenticato di lui. Interviene [[donquixote-doflamingo|Do Flamingo]]: l’Orso che conosceva è morto. Il Governo ha finito di trasformarlo in un’arma che obbedisce ai suoi ordini. Quando Orso spazza via i Newkama, Ivankov risponde a colpi di occhiolino e lo manda a terra. Nessuno si è mai dimenticato di lui, dice, e a suon di botte gli farà tornare la memoria. Manda i suoi Newkama dietro a [[monkey-d-luffy|Rufy]] e resta a combattere.',
+          en: 'At Marineford [[bartholomew-kuma|Kuma]] turns his beams on Ivankov. Ivankov cannot understand why an old comrade would attack him, and asks whether he has forgotten him. [[donquixote-doflamingo|Doflamingo]] steps in: the Kuma he knew is dead. The Government has finished turning him into a weapon that follows its orders. When Kuma sends the Newkamas flying, Ivankov hits back with his winks and knocks him down. Nobody has ever forgotten him, he says, and he will beat the memories back into Kuma. He sends his Newkamas on after [[monkey-d-luffy|Luffy]] and stays to fight.',
+        },
+      },
+    },
+    {
+      episode: 487,
+      chapter: 578,
+      value: {
+        title: { it: 'Sulla strada di Akainu', en: 'In Akainu’s way' },
+        body: {
+          it: '[[jinbe|Jinbe]] corre verso il mare portando [[monkey-d-luffy|Rufy]], sconvolto, quando [[sakazuki|Akainu]] gli sbarra la strada e pretende che gli consegni il ragazzo. Ivankov piomba dall’alto con la testa gonfia fino a dimensioni enormi e colpisce l’ammiraglio con un occhiolino. Insieme a [[inazuma|Inazuma]] si mette fra Akainu e Jinbe per far guadagnare tempo ai due. Non dura: Akainu li abbatte entrambi e riprende a inseguire Jinbe e Rufy.',
+          en: '[[jinbe|Jinbe]] is running for the sea with the stricken [[monkey-d-luffy|Luffy]] when [[sakazuki|Akainu]] blocks his way and demands he hand the boy over. Ivankov drops in from above, his head swollen to a giant size, and blasts the admiral with a wink. With [[inazuma|Inazuma]] beside him he stands between Akainu and Jinbe to buy the two of them time. It does not last: Akainu strikes them both down and goes on after Jinbe and Luffy.',
+        },
+      },
+    },
+    {
+      episode: 491,
+      chapter: 582,
+      value: {
+        title: { it: 'Il suo compito è finito', en: 'His duty is done' },
+        body: {
+          it: 'Dopo la guerra Ivankov e i suoi Newkama raggiungono il sottomarino di [[trafalgar-law|Law]], che porta con sé [[monkey-d-luffy|Rufy]] privo di sensi. Ivankov chiede a Law se è un amico di Rufy. Law risponde che non sono alleati, e Ivankov gli dice che non ha bisogno di scuse: ha solo seguito il suo istinto. Quando la nave delle Kuja viene a prendere Rufy per portarlo ad Amazon Lily, Ivankov decide che il suo compito di proteggerlo è finito. Lo affida a [[jinbe|Jinbe]], [[boa-hancock|Boa Hancock]] e Law, saluta e riparte con i Newkama sopravvissuti.',
+          en: 'After the war Ivankov and his Newkamas catch up with [[trafalgar-law|Law]]’s submarine, which carries the unconscious [[monkey-d-luffy|Luffy]]. Ivankov asks Law whether he is Luffy’s friend. Law says they are not allies, and Ivankov tells him he needs no excuse: he simply followed his instincts. When the Kuja ship comes to take Luffy to Amazon Lily, Ivankov decides his duty to protect the boy is done. He leaves Luffy to [[jinbe|Jinbe]], [[boa-hancock|Boa Hancock]] and Law, says goodbye and sails off with the surviving Newkamas.',
+        },
+      },
+    },
+    {
+      episode: 514,
+      chapter: 595,
+      value: {
+        title: { it: 'Una taglia che non somiglia', en: 'A poor likeness' },
+        body: {
+          it: 'Nel Regno di Kamabakka [[sanji|Sanji]] chiede una barca a Ivankov e gli dice di far parte della ciurma di [[monkey-d-luffy|Rufy]]. Ma il suo avviso di taglia non gli somiglia affatto, e Ivankov non gli crede. Sanji lo sfida e perde. Alla fine Ivankov gli dà il giornale con le notizie su Rufy, poi risponde a una chiamata di [[monkey-d-dragon|Dragon]]. Più tardi, a cena, Sanji scopre che la cucina d’attacco dell’isola rende il corpo più forte e ne chiede le ricette. Ivankov fissa il prezzo: Sanji dovrà battere i novantanove maestri dell’isola, mentre tutti gli altri cercano di mettergli un vestito.',
+          en: 'In the Kamabakka Kingdom [[sanji|Sanji]] asks Ivankov for a boat and tells him he is one of [[monkey-d-luffy|Luffy]]’s crew. But his wanted poster looks nothing like him, and Ivankov does not believe it. Sanji challenges him and loses. In the end Ivankov hands him the newspaper with the news about Luffy, then takes a call from [[monkey-d-dragon|Dragon]]. Later, over dinner, Sanji learns that the island’s Attack Cuisine makes the body stronger and asks for its recipes. Ivankov sets the price: Sanji must beat the island’s ninety-nine masters, while everyone else tries to put him in a dress.',
+        },
+      },
+    },
+  ],
+  'jewelry-bonney': [
+    ELEVEN_ROOKIES,
+    THE_NOBLE_IN_THE_STREET,
+    {
+      episode: 513,
+      chapter: 595,
+      value: {
+        title: { it: 'Merce di scambio', en: 'A bargaining chip' },
+        body: {
+          it: 'Nel Nuovo Mondo Bonney ha perso uno scontro con la ciurma di [[marshall-d-teach|Barbanera]] ed è loro prigioniera. Non hanno una nave, così vogliono consegnarla alla Marina in cambio di una. Teach la prende in giro. Poi [[van-augur|Van Ooger]] vede che a guidare la Marina c’è [[sakazuki|Akainu]], e la ciurma fugge, abbandonando Bonney incatenata.',
+          en: 'In the New World Bonney has lost a fight with [[marshall-d-teach|Blackbeard]]’s crew and is their prisoner. They have no ship, so they plan to hand her over to the Marines in exchange for one. Teach teases her. Then [[van-augur|Van Augur]] sees that [[sakazuki|Akainu]] is leading the Marines, and the crew flees, leaving Bonney behind in chains.',
+        },
+      },
+    },
+  ],
+  'capone-bege': [ELEVEN_ROOKIES, THE_NOBLE_IN_THE_STREET],
+  'basil-hawkins': [ELEVEN_ROOKIES, AN_ADMIRAL_ON_THE_ISLAND, ONE_ADMIRAL],
+  'eustass-kid': [ELEVEN_ROOKIES, NO_MERCY_NEXT_TIME, SIXTEEN_STROKES],
+  'killer': [ELEVEN_ROOKIES, NO_MERCY_NEXT_TIME, SIXTEEN_STROKES],
+  'scratchmen-apoo': [
+    ELEVEN_ROOKIES,
+    THE_NOBLE_IN_THE_STREET,
+    AN_ADMIRAL_ON_THE_ISLAND,
+    ONE_ADMIRAL,
+  ],
+  'urouge': [
+    ELEVEN_ROOKIES,
+    THE_NOBLE_IN_THE_STREET,
+    AN_ADMIRAL_ON_THE_ISLAND,
+    ONE_ADMIRAL,
+  ],
+  'x-drake': [ELEVEN_ROOKIES, AN_ADMIRAL_ON_THE_ISLAND, ONE_ADMIRAL],
 } satisfies Record<string, Timeline<Story>>
