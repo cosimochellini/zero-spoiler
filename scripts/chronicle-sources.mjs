@@ -4594,7 +4594,7 @@ export const CHRONICLE_SOURCES = {
     },
     '363:468': {
       source: 'https://onepiece.fandom.com/wiki/Episode_363',
-      note: 'Chapter 461 (pages 3–6) and episode 356: Hogback and Cindry meet Luffy, Chopper and Robin, Chopper sends Luffy on, Hogback calls Jigoro and Inuppe. Chapter 468 (pages 2–19) and episode 363: the zombies no longer remember who they were, Chopper sees Hogback never acted for others, Cindry kicked down and made to lick the floor, her fiancé, her death in an accident and Moria’s offer, “monsters”, the zombies tricked out of the tower, Cindry unable to move and crying. Inuppe is not filed and stays “a penguin zombie”. The rejected proposal (manga), the money (anime) and “actress” (manga) are left out. https://onepiece.fandom.com/wiki/Chapter_468',
+      note: 'Chapter 461 (pages 3–6) and episode 356: Hogback and Cindry meet Luffy, Chopper and Robin, Chopper sends Luffy on, Hogback calls Jigoro and Inuppe. Chapter 468 (pages 2–19) and episode 363: the zombies no longer remember who they were, Chopper sees Hogback never acted for others, Cindry kicked down and made to lick the floor, her fiancé, her death in an accident and Moria’s offer, Chopper calling his work monsters, the zombies tricked out of the tower, Cindry unable to move and crying. Inuppe is not filed and stays “a penguin zombie”. The rejected proposal (manga), the money (anime) and her being an actress (manga) are left out. https://onepiece.fandom.com/wiki/Chapter_468',
     },
     '364:469': {
       source: 'https://onepiece.fandom.com/wiki/Episode_364',
