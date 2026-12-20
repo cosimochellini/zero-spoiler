@@ -89,8 +89,8 @@ const LIVE_FLOOR = {
   value: {
     title: { it: 'Il Live Floor', en: 'The Live Floor' },
     body: {
-      it: 'Ulti trova [[nami|Nami]], [[usopp|Usop]] e O-Tama al Live Floor. Butta a terra Usop e afferra O-Tama, accusandola dei Gifter passati dall’altra parte e della sconfitta di suo fratello. Nami non vuole rischiare un fulmine finché Ulti tiene la bambina, e Usop riesce a liberarla. Ulti schiva il colpo, e [[zeus|Zeus]], che ora vive nel Clima-Tact di Nami, cambia direzione in aria per colpirla lo stesso. [[bao-huang|Bao Huang]] annuncia a tutta l’isola che Ulti è stata sconfitta, e Usop la cattura: è la voce che parla a tutta Onigashima. Attraverso di lei O-Tama chiede a ogni Gifter che ha mangiato il suo dango di combattere per [[monkey-d-luffy|Rufy]] e [[momonosuke|Momonosuke]], e in tutta l’isola i Gifter si rivoltano contro la loro ciurma. [[queen|Queen]] cerca di colpirli, e [[sanji|Sanji]] lo prende a calci.',
-      en: 'Ulti finds [[nami|Nami]], [[usopp|Usopp]] and Tama on the Live Floor. She knocks Usopp down and snatches Tama, blaming the girl for the Gifters who changed sides and for her brother’s defeat. Nami will not risk her lightning while Ulti holds the girl, and Usopp pulls her free. Ulti dodges the bolt, and [[zeus|Zeus]], now living in Nami’s Clima-Tact, turns in mid-air to strike her anyway. [[bao-huang|Bao Huang]] tells the whole island that Ulti has lost, and Usopp traps her: she is the voice that speaks to all of Onigashima. Through her, Tama tells every Gifter who has eaten her dango to fight for [[monkey-d-luffy|Luffy]] and [[momonosuke|Momonosuke]], and across the island the Gifters turn on their own crew. [[queen|Queen]] tries to blast them, and [[sanji|Sanji]] kicks him.',
+      it: 'Ulti trova [[nami|Nami]], [[usopp|Usop]] e O-Tama al Live Floor. Butta a terra Usop e afferra O-Tama, accusandola dei Gifter passati dall’altra parte. Nami non vuole rischiare un fulmine finché Ulti tiene la bambina, e Usop riesce a liberarla. Ulti schiva il colpo, e [[zeus|Zeus]], che ora vive nel Clima-Tact di Nami, cambia direzione in aria per colpirla lo stesso. [[bao-huang|Bao Huang]] annuncia a tutta l’isola che Ulti è stata sconfitta, e Usop la cattura: è la voce che parla a tutta Onigashima. Attraverso di lei O-Tama chiede a ogni Gifter che ha mangiato il suo dango di combattere per [[monkey-d-luffy|Rufy]] e [[momonosuke|Momonosuke]], e in tutta l’isola i Gifter si rivoltano contro la loro ciurma. [[queen|Queen]] cerca di colpirli, e [[sanji|Sanji]] lo prende a calci.',
+      en: 'Ulti finds [[nami|Nami]], [[usopp|Usopp]] and Tama on the Live Floor. She knocks Usopp down and snatches Tama, blaming the girl for the Gifters who changed sides. Nami will not risk her lightning while Ulti holds the girl, and Usopp pulls her free. Ulti dodges the bolt, and [[zeus|Zeus]], now living in Nami’s Clima-Tact, turns in mid-air to strike her anyway. [[bao-huang|Bao Huang]] tells the whole island that Ulti has lost, and Usopp traps her: she is the voice that speaks to all of Onigashima. Through her, Tama tells every Gifter who has eaten her dango to fight for [[monkey-d-luffy|Luffy]] and [[momonosuke|Momonosuke]], and across the island the Gifters turn on their own crew. [[queen|Queen]] tries to blast them, and [[sanji|Sanji]] kicks him.',
     },
   },
 } satisfies Dated<Story>
@@ -824,8 +824,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Una bambina in un sacco', en: 'A girl in a sack' },
         body: {
-          it: 'Uomini dei Pirati delle Cento Bestie attraversano il bosco di Kuri con una bambina legata in un sacco: li ha minacciati con il nome dei Kozuki. Sulla spiaggia trovano [[monkey-d-luffy|Rufy]], che abbatte chi gli punta contro il fucile. La bambina esce dal sacco e colpisce in testa il suo rapitore, poi si arrende subito a Rufy. Lui le dice che non le farà del male. Lei si stacca un pezzo di guancia, che diventa un dango, e il babbuino gigante che combatteva per i pirati lo mangia e diventa docile. Rufy le chiede dove si trova. Nel Paese di Wano, risponde O-Tama: questa è Kuri.',
-          en: 'Men of the Beasts Pirates ride through the forest of Kuri with a girl tied up in a sack: she threatened them with the name of the Kozuki family. On the beach they find [[monkey-d-luffy|Luffy]], who brings down the one aiming a gun at him. The girl gets out of the sack and hits her captor over the head, then surrenders to Luffy on the spot. He tells her he will not hurt her. She pulls a piece off her cheek, it turns into a dango, and the giant baboon that was fighting for the pirates eats it and turns docile. Luffy asks where he is. Wano Country, Tama tells him: this is Kuri.',
+          it: 'Uomini dei Pirati delle Cento Bestie attraversano il bosco di Kuri con una bambina legata in un sacco: davanti a loro ha nominato i Kozuki. Sulla spiaggia trovano [[monkey-d-luffy|Rufy]], che abbatte chi gli punta contro il fucile. La bambina esce dal sacco e colpisce in testa il suo rapitore, poi si arrende subito a Rufy. Lui le dice che non le farà del male. Lei si stacca un pezzo di guancia, che diventa un dango, e il babbuino gigante che combatteva per i pirati lo mangia e diventa docile. Rufy le chiede dove si trova. Nel Paese di Wano, risponde O-Tama: questa è Kuri.',
+          en: 'Men of the Beasts Pirates ride through the forest of Kuri with a girl tied up in a sack: she spoke the name of the Kozuki family to them. On the beach they find [[monkey-d-luffy|Luffy]], who brings down the one aiming a gun at him. The girl gets out of the sack and hits her captor over the head, then surrenders to Luffy on the spot. He tells her he will not hurt her. She pulls a piece off her cheek, it turns into a dango, and the giant baboon that was fighting for the pirates eats it and turns docile. Luffy asks where he is. Wano Country, Tama tells him: this is Kuri.',
         },
       },
     },
@@ -882,8 +882,19 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il colpo di Kaido', en: 'Kaido’s blow' },
         body: {
-          it: '[[speed|Speed]] stava riportando O-Tama a casa quando [[kaido|Kaido]] le ha viste. Ha fatto di tutto per proteggere la bambina, ma Kaido le ha colpite entrambe. [[monkey-d-luffy|Rufy]] trova Speed gravemente ferita, sente che cosa è successo e teme per la vita di O-Tama. Allora si scaglia contro Kaido e lo tempesta di pugni giganti.',
-          en: '[[speed|Speed]] was taking Tama home when [[kaido|Kaido]] spotted them. She did her best to protect the girl, but Kaido struck them both down. [[monkey-d-luffy|Luffy]] finds Speed badly wounded, hears what happened and fears for Tama’s life. Then he goes after Kaido and pounds him with a storm of giant fists.',
+          it: '[[speed|Speed]] stava riportando O-Tama a casa quando [[kaido|Kaido]] le ha trovate, e le ha colpite entrambe. [[monkey-d-luffy|Rufy]] trova Speed gravemente ferita, sente che cosa è successo e teme per la vita di O-Tama. Allora si scaglia contro Kaido e lo tempesta di pugni giganti.',
+          en: '[[speed|Speed]] was taking Tama home when [[kaido|Kaido]] found them, and he struck them both down. [[monkey-d-luffy|Luffy]] finds Speed badly wounded, hears what happened and fears for Tama’s life. Then he goes after Kaido and pounds him with a storm of giant fists.',
+        },
+      },
+    },
+    {
+      episode: 944,
+      chapter: 945,
+      value: {
+        title: { it: 'Verso Udon', en: 'To Udon' },
+        body: {
+          it: 'A Okobore O-Tama insiste per portare a Udon, dove è rinchiuso [[monkey-d-luffy|Rufy]], [[charlotte-linlin|Big Mom]], che ha perso la memoria, e [[tony-tony-chopper|Chopper]] alla fine accetta. A Udon Big Mom, in cerca di zuppa di fagioli rossi, sfonda tutti e tre i cancelli della prigione. Chiama O-Tama perché venga a mangiarne con lei, mentre [[kiku|Kiku]] e Chopper si infilano dentro dietro di lei.',
+          en: 'In Okobore Town Tama insists on taking [[charlotte-linlin|Big Mom]], who has lost her memory, to Udon, where [[monkey-d-luffy|Luffy]] is held, and [[tony-tony-chopper|Chopper]] reluctantly agrees. At Udon Big Mom, craving red bean soup, breaks through all three gates of the prison. She calls Tama to come and eat with her, while [[kiku|Kiku]] and Chopper slip inside after her.',
         },
       },
     },
@@ -934,8 +945,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'A Bakura', en: 'In Bakura' },
         body: {
-          it: 'A Bakura [[urashima|Urashima]] fa portare Kiku sul ring di sumo per farne sua moglie, e lei gli taglia la crocchia con un colpo solo. Furioso, lui le si scaglia contro per farla a pezzi, ma [[monkey-d-luffy|Rufy]] gli si para davanti e lo sbatte fuori dal ring. Allora tutta la folla si rivolta contro di loro, e Kiku combatte al fianco di Rufy e [[roronoa-zoro|Zoro]].',
-          en: 'In Bakura Town [[urashima|Urashima]] has Kiku carried into the sumo ring to make her his wife, and she cuts off his topknot with one stroke. Enraged, he comes at her to tear her apart, but [[monkey-d-luffy|Luffy]] stands in his way and knocks him out of the ring. Then the whole crowd turns on them, and Kiku fights at the side of Luffy and [[roronoa-zoro|Zoro]].',
+          it: 'A Bakura [[urashima|Urashima]] fa portare Kiku sul ring di sumo per farne sua moglie, e lei gli taglia la crocchia con un colpo solo. Furioso, lui le si scaglia contro, ma [[monkey-d-luffy|Rufy]] gli si para davanti e lo sbatte fuori dal ring. Allora tutta la folla si rivolta contro di loro, e Kiku combatte al fianco di Rufy e [[roronoa-zoro|Zoro]].',
+          en: 'In Bakura Town [[urashima|Urashima]] has Kiku carried into the sumo ring to make her his wife, and she cuts off his topknot with one stroke. Enraged, he comes at her, but [[monkey-d-luffy|Luffy]] stands in his way and knocks him out of the ring. Then the whole crowd turns on them, and Kiku fights at the side of Luffy and [[roronoa-zoro|Zoro]].',
         },
       },
     },
@@ -1242,8 +1253,8 @@ export const wanoChronicles = {
           en: 'Hunting the soba seller',
         },
         body: {
-          it: 'Nella Capitale fiorita la gente scappa: due dei Tobiroppo, i sei ufficiali più forti dei Pirati delle Cento Bestie, stanno arrivando per il venditore di soba. [[trafalgar-law|Law]] dice a [[sanji|Sanji]] di nascondersi. Uno dei due è [[x-drake|X Drake]]. L’altro è Page One, che ha mangiato un frutto Zoan antico e si trasforma in uno spinosauro. Con loro c’è [[basil-hawkins|Hawkins]].',
-          en: 'In the Flower Capital people are running: two of the Tobiroppo, the six strongest officers of the Beasts Pirates, are coming for the soba seller. [[trafalgar-law|Law]] tells [[sanji|Sanji]] to hide. One of the two is [[x-drake|X Drake]]. The other is Page One, who has eaten an Ancient Zoan fruit and turns into a spinosaurus. [[basil-hawkins|Hawkins]] comes with them.',
+          it: 'Nella Capitale fiorita [[trafalgar-law|Law]] avverte [[sanji|Sanji]]: due dei Tobiroppo, i sei ufficiali più forti dei Pirati delle Cento Bestie, stanno arrivando per il venditore di soba. Uno dei due è [[x-drake|X Drake]]. L’altro è Page One, che ha mangiato un frutto Zoan antico e si trasforma in uno spinosauro. Con loro c’è [[basil-hawkins|Hawkins]].',
+          en: 'In the Flower Capital [[trafalgar-law|Law]] warns [[sanji|Sanji]]: two of the Tobiroppo, the six strongest officers of the Beasts Pirates, are coming for the soba seller. One of the two is [[x-drake|X Drake]]. The other is Page One, who has eaten an Ancient Zoan fruit and turns into a spinosaurus. [[basil-hawkins|Hawkins]] comes with them.',
         },
       },
     },
@@ -1305,8 +1316,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Due contro la fenice', en: 'Two against the phoenix' },
         body: {
-          it: 'Sul Live Floor [[marco|Marco]] tiene impegnato King mentre [[tony-tony-chopper|Chopper]] lavora a una cura per il virus Ice Oni, poi affronta King e [[queen|Queen]] insieme. Quando Marco vola contro Queen, King balza in alto e gli taglia un’ala. L’ala ricresce, e Marco scaraventa King contro un edificio e manda Queen a volare.',
-          en: 'On the Live Floor [[marco|Marco]] keeps King busy while [[tony-tony-chopper|Chopper]] works on a cure for the Ice Oni virus, then takes on King and [[queen|Queen]] at once. When Marco flies at Queen, King leaps up and cuts off one of his wings. The wing grows back, and Marco knocks King into a building and sends Queen flying.',
+          it: 'Sul Live Floor [[marco|Marco]] tiene impegnato King mentre [[tony-tony-chopper|Chopper]] lavora a una cura per il virus Ice Oni, poi affronta King e [[queen|Queen]] insieme. King gli taglia un’ala, ma l’ala ricresce, e Marco scaraventa King contro un edificio e manda Queen a volare.',
+          en: 'On the Live Floor [[marco|Marco]] keeps King busy while [[tony-tony-chopper|Chopper]] works on a cure for the Ice Oni virus, then takes on King and [[queen|Queen]] at once. King cuts off one of his wings, but the wing grows back, and Marco knocks King into a building and sends Queen flying.',
         },
       },
     },
@@ -1400,8 +1411,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'L’ultimo calcio', en: 'The last kick' },
         body: {
-          it: 'Nella sala dei piaceri Queen copia i poteri dei fratelli di [[sanji|Sanji]], i laser dagli occhi, il morso elettrico, il braccio ad argano, per dimostrare di essere sempre stato uno scienziato migliore di suo padre, [[vinsmoke-judge|Judge]]. Sanji fa a pezzi il braccio meccanico con un calcio. Queen diventa invisibile e aspetta che si stanchi. Poi vede la geisha O-Some, che l’ha respinto più volte fingendosi malata, e fa per colpirla. Furioso, Sanji fa ardere le sue fiamme più calde che mai. Una raffica di calci schianta Queen a terra, e l’ultimo, il Bœuf Burst, lo spedisce lontano.',
-          en: 'In the pleasure hall Queen copies the powers of [[sanji|Sanji]]’s brothers, lasers from the eyes, an electric bite, a winch arm, to prove he was always a better scientist than Sanji’s father, [[vinsmoke-judge|Judge]]. Sanji kicks the mechanical arm to pieces. Queen turns invisible and waits for him to tire. Then he sees the geisha O-Some, who has turned him down time and again by pleading illness, and goes for her. Furious, Sanji makes his flames burn hotter than ever. A string of kicks drives Queen into the ground, and the last, Bœuf Burst, sends him flying.',
+          it: 'Nella sala dei piaceri Queen copia i poteri dei fratelli di [[sanji|Sanji]], i laser dagli occhi, il morso elettrico, il braccio ad argano, per dimostrare di essere sempre stato uno scienziato migliore di suo padre, [[vinsmoke-judge|Judge]]. Sanji fa a pezzi il braccio meccanico con un calcio. Queen diventa invisibile e aspetta che si stanchi. Poi vede la geisha O-Some, che l’ha respinto più volte fingendosi malata, e fa per colpirla. Sanji fa ardere le sue fiamme più calde che mai, e nella sua furia una raffica di calci schianta Queen a terra; l’ultimo, il Bœuf Burst, lo spedisce lontano.',
+          en: 'In the pleasure hall Queen copies the powers of [[sanji|Sanji]]’s brothers, lasers from the eyes, an electric bite, a winch arm, to prove he was always a better scientist than Sanji’s father, [[vinsmoke-judge|Judge]]. Sanji kicks the mechanical arm to pieces. Queen turns invisible and waits for him to tire. Then he sees the geisha O-Some, who has turned him down time and again by pleading illness, and goes for her. Sanji makes his flames burn hotter than ever, and in his fury a string of kicks drives Queen into the ground; the last, Bœuf Burst, sends him flying.',
         },
       },
     },
@@ -1428,13 +1439,24 @@ export const wanoChronicles = {
       },
     },
     {
-      episode: 1013,
-      chapter: 998,
+      episode: 1011,
+      chapter: 997,
       value: {
         title: { it: 'Una ragnatela per Sanji', en: 'A web for Sanji' },
         body: {
-          it: 'Al terzo piano [[sanji|Sanji]] sente una donna chiedere aiuto e sfonda la porta, dritto dentro una ragnatela appiccicosa: era una trappola. Portato davanti a Black Maria, è legato ma innamorato perso, e lei dice che lo trova affascinante. Quando cerca di scappare, ancora legato, lei gli dà la caccia: Black Maria ha mangiato un frutto del diavolo e si trasforma in un ragno antico.',
-          en: 'On the third floor [[sanji|Sanji]] hears a woman crying for help and kicks the door down, straight into a sticky web: it was a trap. Brought before Black Maria, he is tied up but hopelessly in love, and she says she finds him charming. When he tries to run, still bound, she gives chase: Black Maria has eaten a Devil Fruit and turns into an ancient spider.',
+          it: 'Al terzo piano [[sanji|Sanji]] lascia [[monkey-d-luffy|Rufy]] per correre da una donna che chiede aiuto e sfonda la porta, dritto dentro una ragnatela appiccicosa: era una trappola. Portato davanti a Black Maria, è legato ma innamorato perso, e lei dice che lo trova affascinante.',
+          en: 'On the third floor [[sanji|Sanji]] leaves [[monkey-d-luffy|Luffy]] to answer a woman’s cry for help and kicks the door down, straight into a sticky web: it was a trap. Brought before Black Maria, he is tied up but hopelessly in love, and she says she finds him charming.',
+        },
+      },
+    },
+    {
+      episode: 1016,
+      chapter: 998,
+      value: {
+        title: { it: 'Il ragno', en: 'The spider' },
+        body: {
+          it: 'Ancora legato nella sua ragnatela, [[sanji|Sanji]] cerca di scappare da Black Maria e dalle sue donne. Lei gli dà la caccia, e mostra il suo potere: Black Maria ha mangiato un frutto del diavolo e si trasforma in un ragno antico. Intorno a lui ci sono solo donne, e per Sanji questo è il paradiso.',
+          en: 'Still bound in her web, [[sanji|Sanji]] tries to run from Black Maria and her women. She gives chase, and shows her power: Black Maria has eaten a Devil Fruit and turns into an ancient spider. All around him are women, and to Sanji this is heaven.',
         },
       },
     },
@@ -1464,13 +1486,24 @@ export const wanoChronicles = {
   'sasaki': [
     TOBIROPPO_ARRIVE,
     {
-      episode: 1000,
-      chapter: 990,
+      episode: 989,
+      chapter: 982,
       value: {
         title: { it: 'Incatenato a un albero', en: 'Chained to a tree' },
         body: {
-          it: 'Mentre cerca il figlio di [[kaido|Kaido]] sul sentiero di montagna, Sasaki incontra le truppe del sud e il loro capo, che prende per [[kyoshiro|Kyoshiro]]. Si fida di lui, e per questo finisce incatenato a un albero: quell’uomo è [[denjiro|Denjiro]] dei Nove Foderi Rossi. Più tardi l’onda d’urto di [[charlotte-linlin|Big Mom]] distrugge l’albero, Sasaki è di nuovo libero e giura vendetta sull’uomo che lo ha tradito.',
-          en: 'Searching the mountain path for [[kaido|Kaido]]’s son, Sasaki meets the southern troops and their leader, whom he takes for [[kyoshiro|Kyoshiro]]. He trusts him, and ends up chained to a tree for it: the man is [[denjiro|Denjiro]] of the Nine Red Scabbards. Later [[charlotte-linlin|Big Mom]]’s shockwave destroys the tree, Sasaki is free again, and he swears revenge on the man who betrayed him.',
+          it: 'Sul lato sud di Onigashima Sasaki incontra le truppe del sud e il loro capo, che prende per [[kyoshiro|Kyoshiro]]. Si fida di lui, e la paga cara: gli uomini del capo lo incatenano a un albero. Quell’uomo è [[denjiro|Denjiro]] dei Nove Foderi Rossi.',
+          en: 'On the south side of Onigashima, Sasaki comes across the southern troops and their leader, whom he takes for [[kyoshiro|Kyoshiro]]. He trusts him, and pays for it: the leader’s men chain him to a tree. The man is [[denjiro|Denjiro]] of the Nine Red Scabbards.',
+        },
+      },
+    },
+    {
+      episode: 1000,
+      chapter: 990,
+      value: {
+        title: { it: 'Di nuovo libero', en: 'Free again' },
+        body: {
+          it: 'Il colpo di [[charlotte-linlin|Big Mom]] distrugge l’albero a cui Sasaki è incatenato, e lui non è più prigioniero. I suoi uomini lo trovano lì. L’uomo che aveva preso per [[kyoshiro|Kyoshiro]], racconta loro, lo ha tradito: è uno dei Nove Foderi Rossi di [[kozuki-oden|Oden]].',
+          en: '[[charlotte-linlin|Big Mom]]’s blast destroys the tree Sasaki is chained to, and he is no longer held. His men find him there. The man he took for [[kyoshiro|Kyoshiro]], he tells them, has betrayed him: he is one of [[kozuki-oden|Oden]]’s Nine Red Scabbards.',
         },
       },
     },

@@ -7872,6 +7872,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135576",
       "contentSha256": "5038316d463a47d66f46f47a81036c34bc338632b564451c9cc2b3e8c4759879"
     },
+    "en-Episode_1016.json": {
+      "locale": "en",
+      "title": "Episode 1016",
+      "revision": 2021352,
+      "revisionDate": "2024-08-24T05:39:53Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_1016",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021352",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021352",
+      "contentSha256": "626d254e9ed04873ed1892959ea7dd07cfc403f8bb285f334caefe0439805071"
+    },
     "en-Episode_1019.json": {
       "locale": "en",
       "title": "Episode 1019",
@@ -13771,6 +13781,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&redirects=1&format=json&formatversion=2&titles=Episode%20942",
       "contentSha256": "4005dbc6389b5bb8b67e09772d7b216054178ba89d6491257c274bb672365f68",
       "locale": "en"
+    },
+    "en-Episode_944.json": {
+      "locale": "en",
+      "title": "Episode 944",
+      "revision": 2018734,
+      "revisionDate": "2024-08-14T04:57:58Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_944",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2018734",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018734",
+      "contentSha256": "d11dcca8f0b7ca26ee7afd3177d54fcb75b487428884728d06b55b8fb83e663f"
     },
     "en-Episode_945.json": {
       "locale": "en",

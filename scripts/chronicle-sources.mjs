@@ -4681,7 +4681,7 @@ export const CHRONICLE_SOURCES = {
   'tama': {
     '893:911': {
       source: 'https://onepiece.fandom.com/wiki/Episode_893',
-      note: 'Threshold entry. Chapter 911 and episode 893: Beasts Pirates carry Tama in a sack for threatening them with the Kozuki name, Luffy downs the one aiming at him, Tama gets out and hits her captor, surrenders to Luffy, feeds the baboon a dango from her cheek and confirms Wano and Kuri. The manga’s single rider and the anime’s two Waiters are both covered by an unspecified number of men. https://onepiece.fandom.com/wiki/Chapter_911',
+      note: 'Threshold entry. Chapter 911 and episode 893: Beasts Pirates carry Tama in a sack for speaking the Kozuki name to them, Luffy downs the one aiming at him, Tama gets out and hits her captor, surrenders to Luffy, feeds the baboon a dango from her cheek and confirms Wano and Kuri. The manga’s single rider and the anime’s two Waiters are both covered by an unspecified number of men. https://onepiece.fandom.com/wiki/Chapter_911',
     },
     '894:912': {
       source: 'https://onepiece.fandom.com/wiki/Episode_894',
@@ -4701,7 +4701,11 @@ export const CHRONICLE_SOURCES = {
     },
     '914:923': {
       source: 'https://onepiece.fandom.com/wiki/Episode_914',
-      note: 'Chapter 923 and episode 914 (Tama Qref name=c923, chapter 923 pages 5–6, episode 914): Speed taking Tama home, Kaido striking them both, Luffy finding Speed and fearing for Tama, and the storm of giant fists. Speed launching Luffy is left out. https://onepiece.fandom.com/wiki/Chapter_923',
+      note: 'Chapter 923 and episode 914 (Tama Qref name=c923, chapter 923 pages 5–6, episode 914): Speed taking Tama home, Kaido finding and striking them both, Luffy finding Speed and fearing for Tama, and the storm of giant fists. Speed shielding Tama and Speed launching Luffy are left out. https://onepiece.fandom.com/wiki/Chapter_923',
+    },
+    '944:945': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_944',
+      note: 'Chapter 933 (Tama Qref chap=933 page=17 ep=928): Tama insists on taking the amnesiac Big Mom to Udon and Chopper reluctantly agrees. Chapters 944–945 and episodes 943–944: Big Mom breaks through all three gates, and calls Tama to eat oshiruko with her (Tama Qref chap=945 page=16 ep=944); Kiku and Chopper go in while Tama stays at the gate (episode 944; chapter 945). Momonosuke is left out. https://onepiece.fandom.com/wiki/Chapter_945',
     },
     '1008:995': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1008',
@@ -4713,7 +4717,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1039:1017': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1039',
-      note: 'Shared with Ulti. Chapters 1016–1017 and episodes 1037–1039: Ulti snatches Tama on the Live Floor and blames her for the turned Gifters and Page One, Nami holds her bolt, Usopp frees Tama, Zeus in the Clima-Tact turns to strike, Bao Huang announces the defeat, Usopp traps her, Tama’s call to the dango-fed Gifters, the island-wide switch, Queen firing and Sanji kicking him. The choking is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_1017',
+      note: 'Shared with Ulti. Chapters 1016–1017 and episodes 1037–1039: Ulti snatches Tama on the Live Floor and blames her for the turned Gifters (episode 1037: angry that Tama made Beasts Pirates switch sides), Nami holds her bolt, Usopp frees Tama, Zeus in the Clima-Tact turns to strike, Bao Huang announces the defeat, Usopp traps her, Tama’s call to the dango-fed Gifters, the island-wide switch, Queen firing and Sanji kicking him. The choking and the blame for Page One’s defeat are manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_1017',
     },
     '1078:1051': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1078',
@@ -4731,7 +4735,7 @@ export const CHRONICLE_SOURCES = {
     },
     '904:916': {
       source: 'https://onepiece.fandom.com/wiki/Episode_904',
-      note: 'Chapters 915–916 and episodes 902–904 (Kiku Qref name=c915, chapter 915 pages 16–17, episode 902): Kiku carried to the ring, the topknot, Urashima’s charge, Luffy knocking him out of the ring, and Kiku fighting the crowd with Luffy and Zoro. Her plea for forgiveness is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_916',
+      note: 'Chapters 915–916 and episodes 902–904 (Kiku Qref name=c915, chapter 915 pages 16–17, episode 902): Kiku carried to the ring, the topknot, Urashima coming at her, Luffy knocking him out of the ring, and Kiku fighting the crowd with Luffy and Zoro. His wish to tear her apart and her plea for forgiveness are manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_916',
     },
     '909:919': {
       source: 'https://onepiece.fandom.com/wiki/Episode_909',
@@ -4851,7 +4855,7 @@ export const CHRONICLE_SOURCES = {
   'page-one': {
     '923:929': {
       source: 'https://onepiece.fandom.com/wiki/Episode_923',
-      note: 'Threshold entry. Chapter 929 (pages 17–18) and episode 923 (Page One Qref name=debut): the fleeing crowd’s word that two of the Tobiroppo are coming for the soba seller, Law telling Sanji to hide, Drake and Page One’s spinosaurus fruit, and Hawkins with them. https://onepiece.fandom.com/wiki/Chapter_929',
+      note: 'Threshold entry. Chapter 929 (pages 17–18) and episode 923 (Page One Qref name=debut): Law warning Sanji that two of the Tobiroppo are coming for the soba seller, Drake and Page One’s spinosaurus fruit, and Hawkins with them. The fleeing crowd is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_929',
     },
     '925:931': {
       source: 'https://onepiece.fandom.com/wiki/Episode_925',
@@ -4885,7 +4889,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1022:1006': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1022',
-      note: 'Chapters 1004–1006 and episodes 1020–1022 (King Qref name=c1006, chapter 1006 pages 15–18, episode 1022): Marco holding King while Chopper works on the cure, then both at once, the wing cut off and grown back, King knocked into a building and Queen sent flying. Bluebird and Hoo-in are left unnamed. https://onepiece.fandom.com/wiki/Chapter_1006',
+      note: 'Chapters 1004–1006 and episodes 1020–1022 (King Qref name=c1006, chapter 1006 pages 15–18, episode 1022; the wing cut is cited to the same pair): Marco holding King while Chopper works on the cure, then both at once, the wing cut off and grown back, King knocked into a building and Queen sent flying. Who attacks from where and Bluebird and Hoo-in are left out. https://onepiece.fandom.com/wiki/Chapter_1006',
     },
     '1046:1022': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1046',
@@ -4927,7 +4931,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1061:1034': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1061',
-      note: 'Chapter 1034 and episode 1061: the brothers’ powers copied to outdo Judge, the arm kicked apart, the invisible wait, Queen going for O-Some for refusing him, Sanji’s flames hotter than ever and Bœuf Burst. The flame colour and the exoskeleton are left out. https://onepiece.fandom.com/wiki/Chapter_1034',
+      note: 'Chapter 1034 and episode 1061: the brothers’ powers copied to outdo Judge, the arm kicked apart, the invisible wait, Queen going for O-Some for refusing him, Sanji’s flames hotter than ever, the string of kicks in his fury and Bœuf Burst. The flame colour and the exoskeleton are left out. https://onepiece.fandom.com/wiki/Chapter_1034',
     },
     '1080:1053': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1080',
@@ -4953,7 +4957,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1039:1017': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1039',
-      note: 'Shared with Tama. Chapters 1016–1017 and episodes 1037–1039: Ulti snatches Tama on the Live Floor and blames her for the turned Gifters and Page One, Nami holds her bolt, Usopp frees Tama, Zeus in the Clima-Tact turns to strike, Bao Huang announces the defeat, Usopp traps her, Tama’s call to the dango-fed Gifters, the island-wide switch, Queen firing and Sanji kicking him. The choking is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_1017',
+      note: 'Shared with Tama. Chapters 1016–1017 and episodes 1037–1039: Ulti snatches Tama on the Live Floor and blames her for the turned Gifters (episode 1037: angry that Tama made Beasts Pirates switch sides), Nami holds her bolt, Usopp frees Tama, Zeus in the Clima-Tact turns to strike, Bao Huang announces the defeat, Usopp traps her, Tama’s call to the dango-fed Gifters, the island-wide switch, Queen firing and Sanji kicking him. The choking and the blame for Page One’s defeat are manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_1017',
     },
   },
   'black-maria': {
@@ -4965,9 +4969,13 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_989',
       note: 'Chapter 982 (pages 16–17) and episodes 988–989: Kanjuro brings the beaten Momonosuke and throws him down, Black Maria picks him up and calls it cruel, and Orochi takes him from her lap. Kaido telling her off for idling is manga-only here and left out. https://onepiece.fandom.com/wiki/Chapter_982',
     },
-    '1013:998': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1013',
-      note: 'Chapters 997–998 and episodes 1011–1013: the staged cry for help, the web trap, Sanji lovestruck and Black Maria charmed, the attempted escape and her ancient spider fruit. Her silk catching him waits for chapter 1004 and is left out, as are the corpses in the closet (anime) and the pet (manga). https://onepiece.fandom.com/wiki/Chapter_998',
+    '1011:997': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1011',
+      note: 'Chapter 997 and episode 1011: Sanji leaving Luffy for the staged cry for help, the kicked door and the web trap, Sanji brought before Black Maria and demanding to be freed, lovestruck, and Black Maria finding him charming. This pair is Sanji’s captured step. The corpses in the closet (anime) and the pet (manga) are left out. https://onepiece.fandom.com/wiki/Chapter_997',
+    },
+    '1016:998': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1016',
+      note: 'Chapter 998 and episodes 1013 and 1016: Sanji, still tied, running from Black Maria and her women, her ancient spider fruit, and the women all around him that he calls heaven (chapter 998; episode 1016, where he is kept bound and calls it heaven). The pair waits for episode 1016, the first episode with the heaven line. Her silk catching him (episode 1013, chapter 1004), his anime-only escape in episode 1016 and the pet (manga) are left out. https://onepiece.fandom.com/wiki/Chapter_998',
     },
     '1021:1005': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1021',
@@ -4983,9 +4991,13 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_982',
       note: 'Threshold entry, shared with Ulti and Black Maria. Chapters 977–978 and episode 982: Kaido wants his son, the Tobiroppo arrive instead, they ignore Queen’s call, the six named, Ulti’s temper and the summons. https://onepiece.fandom.com/wiki/Chapter_980',
     },
+    '989:982': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_989',
+      note: 'Chapter 982 (Sasaki Qref name=c982, pages 12–13, episode 989) and episode 989: the south side, the man Sasaki takes for Kyoshiro, his trust, and Denjiro’s men chaining him to a tree. This pair is his captured step. Why he left the banquet (manga), the seastone (anime) and the Kozuki crest on Denjiro’s back (manga) are left out. https://onepiece.fandom.com/wiki/Chapter_982',
+    },
     '1000:990': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1000',
-      note: 'Chapter 982 and episode 989: Sasaki trusts the man he takes for Kyoshiro and is chained to a tree. Chapter 990 (page 2) and episodes 998–1000: Big Mom’s shockwave destroys the tree and frees him, and he swears revenge. The seastone (anime) and his men breaking the chains are left out, as is the Kozuki crest on Denjiro’s back (manga). https://onepiece.fandom.com/wiki/Chapter_990',
+      note: 'Chapter 990 (Sasaki Qref name=c990p2, page 2, episode 1000) and episodes 998–1000: Big Mom’s blast destroys the tree (episode 998), his men find him, and the betrayal by the man he took for Kyoshiro, one of the Scabbards. This pair is his alive step. Who breaks the chains (anime: his men) and the vow of revenge (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_990',
     },
     '1009:996': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1009',

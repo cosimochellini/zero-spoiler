@@ -14,6 +14,7 @@ const STORIES = [
   { owner: 'tama', en: 'In the lion’s jaws', episode: 905, chapter: 917 },
   { owner: 'tama', en: 'A cartload for Okobore', episode: 908, chapter: 918 },
   { owner: 'tama', en: 'Kaido’s blow', episode: 914, chapter: 923 },
+  { owner: 'tama', en: 'To Udon', episode: 944, chapter: 945 },
   { owner: 'tama', en: 'Say it', episode: 1008, chapter: 995 },
   { owner: 'tama', en: 'For her brother', episode: 1033, chapter: 1013 },
   { owner: 'tama', en: 'The Live Floor', episode: 1039, chapter: 1017 },
@@ -155,11 +156,13 @@ const STORIES = [
   { owner: 'ulti', en: 'The Live Floor', episode: 1039, chapter: 1017 },
   { owner: 'black-maria', en: 'The six arrive', episode: 982, chapter: 980 },
   { owner: 'black-maria', en: 'On her lap', episode: 989, chapter: 982 },
-  { owner: 'black-maria', en: 'A web for Sanji', episode: 1013, chapter: 998 },
+  { owner: 'black-maria', en: 'A web for Sanji', episode: 1011, chapter: 997 },
+  { owner: 'black-maria', en: 'The spider', episode: 1016, chapter: 998 },
   { owner: 'black-maria', en: 'Call for Robin', episode: 1021, chapter: 1005 },
   { owner: 'black-maria', en: 'The demon', episode: 1044, chapter: 1021 },
   { owner: 'sasaki', en: 'The six arrive', episode: 982, chapter: 980 },
-  { owner: 'sasaki', en: 'Chained to a tree', episode: 1000, chapter: 990 },
+  { owner: 'sasaki', en: 'Chained to a tree', episode: 989, chapter: 982 },
+  { owner: 'sasaki', en: 'Free again', episode: 1000, chapter: 990 },
   {
     owner: 'sasaki',
     en: 'In the right-brain tower',
@@ -213,13 +216,16 @@ const CAPTURES: [owner: string, steps: Step[]][] = [
   [
     'charlotte-linlin',
     [
+      ['alive', 786, 831],
       ['captured', 947, 947],
       ['alive', 952, 951],
+      ['unknown', 1077, 1050],
     ],
   ],
   [
     'sanji',
     [
+      ['alive', 20, 53],
       ['captured', 1011, 997],
       ['alive', 1021, 1005],
     ],
@@ -227,6 +233,7 @@ const CAPTURES: [owner: string, steps: Step[]][] = [
   [
     'tama',
     [
+      ['alive', 893, 911],
       ['captured', 900, 914],
       ['alive', 905, 917],
     ],
@@ -234,16 +241,19 @@ const CAPTURES: [owner: string, steps: Step[]][] = [
 ]
 
 describe('the Wano captures', () => {
-  it.each(CAPTURES)('pins $0’s capture and release', (owner, steps) => {
-    const pinned = archive
-      .datedOf(recordIn(archive, owner), 'status')
-      .map(({ gate, value }) => [
-        value,
-        gate.revealedAtEpisode,
-        gate.revealedAtChapter,
-      ])
-    expect(pinned).toStrictEqual(expect.arrayContaining(steps))
-  })
+  it.each(CAPTURES)(
+    'pins every status step $0 holds, in order',
+    (owner, steps) => {
+      const pinned = archive
+        .datedOf(recordIn(archive, owner), 'status')
+        .map(({ gate, value }) => [
+          value,
+          gate.revealedAtEpisode,
+          gate.revealedAtChapter,
+        ])
+      expect(pinned).toStrictEqual(steps)
+    },
+  )
 
   it('files Hyogoro with the Kozuki alliance at 937/940', () => {
     const step = archive
