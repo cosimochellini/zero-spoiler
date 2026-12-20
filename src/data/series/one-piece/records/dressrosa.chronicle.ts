@@ -1526,8 +1526,8 @@ export const dressrosaChronicles = {
           en: 'The man who shot her mother',
         },
         body: {
-          it: 'Pochi giorni dopo che la famiglia Donquijote si era presa il paese, [[scarlett|Scarlet]] uscì a comprare da mangiare per la sua bambina e le spararono. Ora, nel colosseo, mentre i colpi di [[jesus-burgess|Burgess]] ne scuotono le fondamenta, Diamante si trova davanti quella bambina, [[rebecca|Rebecca]], e le dice che è stato lui a sparare a sua madre. Rebecca si paralizza, troppo sconvolta per difendersi.',
-          en: 'A few days after the Donquixote family took the country, [[scarlett|Scarlett]] went out to buy food for her little daughter and was shot. Now, in the colosseum, with [[jesus-burgess|Burgess]]’s blows shaking its foundations, Diamante comes face to face with that daughter, [[rebecca|Rebecca]], and tells her that he was the one who shot her mother. Rebecca freezes, too shaken to defend herself.',
+          it: 'Dieci anni fa, pochi giorni dopo che la famiglia Donquijote si è presa il paese, [[scarlett|Scarlet]] esce a comprare da mangiare per la sua bambina e le sparano. Ora, nel colosseo, mentre i colpi di [[jesus-burgess|Burgess]] ne scuotono le fondamenta, Diamante si trova davanti quella bambina, [[rebecca|Rebecca]], e le dice che è stato lui a sparare a sua madre. Rebecca si paralizza, troppo sconvolta per difendersi.',
+          en: 'Ten years ago, a few days after the Donquixote family takes the country, [[scarlett|Scarlett]] goes out to buy food for her little daughter and is shot. Now, in the colosseum, with [[jesus-burgess|Burgess]]’s blows shaking its foundations, Diamante comes face to face with that daughter, [[rebecca|Rebecca]], and tells her that he was the one who shot her mother. Rebecca freezes, too shaken to defend herself.',
         },
       },
     },
