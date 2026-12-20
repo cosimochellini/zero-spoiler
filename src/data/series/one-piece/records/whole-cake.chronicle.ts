@@ -878,8 +878,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Una chiamata per Kaido', en: 'A call to Kaido' },
         body: {
-          it: 'Al largo di Zou, il grande elefante che porta l’isola sul dorso ha spazzato via la flotta di [[jack|Jack]] con un solo colpo di proboscide. Lontano, nel Nuovo Mondo, squilla un lumacofono e risponde [[kaido|Kaido]]. Dall’altra parte c’è Scratchmen Apoo, l’esordiente di Sabaody, con una notizia per il suo capo: hanno perso ogni contatto con Jack.',
-          en: 'Off Zou, the great elephant that carries the island on its back has swept [[jack|Jack]]’s fleet out of the sea with a single swing of its trunk. Far away in the New World, a transponder snail rings, and [[kaido|Kaido]] picks it up. On the other end is Scratchmen Apoo, the rookie from Sabaody, with news for his boss: they have lost all contact with Jack.',
+          it: 'Al largo di Zou, il grande elefante che porta l’isola sul dorso ha spazzato via la flotta di [[jack|Jack]] con la proboscide. Lontano, nel Nuovo Mondo, squilla un lumacofono e risponde [[kaido|Kaido]]. Dall’altra parte c’è Scratchmen Apoo, l’esordiente di Sabaody, con una notizia per il suo capo: hanno perso ogni contatto con Jack.',
+          en: 'Off Zou, the great elephant that carries the island on its back has swept [[jack|Jack]]’s fleet out of the sea with its trunk. Far away in the New World, a Den Den Mushi rings, and [[kaido|Kaido]] picks it up. On the other end is Scratchmen Apoo, the rookie from Sabaody, with news for his boss: they have lost all contact with Jack.',
         },
       },
     },

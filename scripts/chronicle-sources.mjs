@@ -57,7 +57,7 @@ const SABAODY_NOBLE = {
 
 const SABAODY_NO_MERCY = {
   source: 'https://onepiece.fandom.com/wiki/Episode_399',
-  note: 'Chapter 505 and episode 399: Kid, Luffy and Law clear the street outside the auction house; Luffy will find the One Piece; Killer cuts down a Marine; the New World line; a beam from a Kuma lookalike. No power of Kid’s is described before his fruit step (1058/1031). A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_505',
+  note: 'Chapter 505 and episode 399: Kid, Luffy and Law clear the street outside the auction house; Luffy will find the One Piece; Killer cuts down a Marine; the New World line; a beam from a Kuma lookalike. Kid’s power is not named or explained before his fruit step (1058/1031). A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_505',
 }
 
 const SABAODY_ADMIRAL = {
@@ -5735,11 +5735,11 @@ export const CHRONICLE_SOURCES = {
     '987:981': WANO_LIVE_FLOOR,
     '1026:1009': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1026',
-      note: 'Chapter 1009 (pages 7–19) and episodes 1025–1026 (Kid page, Qref chap=1009 ep=1025): the combined attack Zoro blocks, the metal box for Zeus, Prometheus cut, Napoleon chased off by Killer, the Punk Pistols, Big Mom thrown off Onigashima. Left out: Law’s boulder and her foot cut by Zoro (each in one medium only). https://onepiece.fandom.com/wiki/Chapter_1009',
+      note: 'Chapter 1009 (pages 7–19) and episodes 1025–1026 (Kid page, Qref chap=1009 ep=1025): the combined attack Zoro blocks, the metal box for Zeus, Prometheus cut, Napoleon chased off by Killer, the Punk Pistols, Big Mom hurled off the roof and Onigashima (Kid’s power unnamed before his fruit step, 1058/1031). Left out: Law’s boulder and her foot cut by Zoro (each in one medium only). https://onepiece.fandom.com/wiki/Chapter_1009',
     },
     '1056:1031': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1056',
-      note: 'Chapters 1030–1031 and episode 1056 (Kid page, Qref chap=1030 ep=1056; chap=1031 page=3-7 ep=1056): the two awakenings, K-ROOM and Shock Wille, Big Mom made magnetic, Napoleon stuck to her, the steel beams, the year of her life eaten. Left out: Kid slammed towards the Live Floor and the bleeding (manga), the souls put into the beams (not in the episode summary). https://onepiece.fandom.com/wiki/Chapter_1031',
+      note: 'Chapters 1030–1031 and episode 1056 (Kid page, Qref chap=1030 ep=1056; chap=1031 page=3-7 ep=1056): the two awakenings, K-ROOM and Shock Wille, Kid’s attack reaching Big Mom herself (the power unnamed before his fruit step, 1058/1031), Napoleon stuck to her, the steel beams, the year of her life eaten. Left out: Kid slammed towards the Live Floor and the bleeding (manga), the souls put into the beams (not in the episode summary). https://onepiece.fandom.com/wiki/Chapter_1031',
     },
     '1067:1040': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1067',
@@ -5847,7 +5847,7 @@ export const CHRONICLE_SOURCES = {
     '739:795': DRESSROSA_KAIDO_FALLS,
     '774:821': {
       source: 'https://onepiece.fandom.com/wiki/Episode_774',
-      note: 'Chapter 821 and episode 774 (wiki Chapter_821 and Episode_774): Zunesha (unnamed) sinks Jack’s fleet, and in both media Scratchmen Apoo calls Kaido to report that contact with Jack is lost (his Beasts Pirates affiliation step, moved here from the filler episode 895, 774/821). The elephant’s name and Momonosuke’s order are told in the stories of their own owners. https://onepiece.fandom.com/wiki/Chapter_821',
+      note: 'Chapter 821 and episode 774 (wiki Chapter_821 and Episode_774): Zunesha (unnamed) sinks Jack’s fleet with its trunk (one swing in the manga, two in the anime, so no count), and in both media Scratchmen Apoo calls Kaido to report that contact with Jack is lost (his Beasts Pirates affiliation step, moved here from the filler episode 895, 774/821). The elephant’s name and Momonosuke’s order are told in the stories of their own owners. https://onepiece.fandom.com/wiki/Chapter_821',
     },
     '955:954': WANO_APOO_BETRAYAL,
     '987:981': WANO_LIVE_FLOOR,
