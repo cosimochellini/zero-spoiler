@@ -191,9 +191,9 @@ const MYUHAN_ROLL: Stroke[] = [
 /**
  * The Black Whale 1 in 3/4 from the bow: the hull and its deck, the five
  * tiers stepped up the ship with a row of windows each, the dome on top in
- * tint, on the water. The Kakin arc is drawn as the same ship.
+ * tint, on the water.
  */
-export const BLACK_WHALE: Stroke[] = [
+const BLACK_WHALE: Stroke[] = [
   { d: 'M4 120 L28 130 H150 L134 114 H16 Z' },
   { d: 'M4 120 C8 138 16 148 32 152 H144 L150 130' },
   {
