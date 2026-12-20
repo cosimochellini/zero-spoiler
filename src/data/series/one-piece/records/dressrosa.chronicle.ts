@@ -915,7 +915,7 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Pizza e giornale', en: 'Pizza and a newspaper' },
         body: {
-          it: 'La notizia corre per il mondo: [[donquixote-doflamingo|Do Flamingo]] ha lasciato la Flotta dei Sette, e [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] hanno stretto un’alleanza. Da qualche parte, libera, Jewelry Bonney legge l’articolo con interesse mentre mangia una fetta di pizza. Nel frattempo, nel loro nascondiglio, Kidd e la sua ciurma si chiedono come sia trapelata la notizia della loro alleanza, e a quale dei Quattro Imperatori puntino Rufy e Law.',
+          it: 'La notizia corre per il mondo: [[donquixote-doflamingo|Do Flamingo]] ha lasciato la Flotta dei Sette, e [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] hanno stretto un’alleanza. Da qualche parte, libera, Jewelry Bonney legge l’articolo con interesse mentre mangia una fetta di pizza. Nel frattempo, nel loro nascondiglio, [[eustass-kid|Kidd]] e la sua ciurma si chiedono come sia trapelata la notizia della loro alleanza, e a quale dei Quattro Imperatori puntino Rufy e Law.',
           en: 'The news goes around the world: [[donquixote-doflamingo|Doflamingo]] has left the Seven Warlords, and [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] have formed an alliance. Somewhere, free, Jewelry Bonney reads the article with interest over a slice of pizza. Meanwhile, in their hideout, [[eustass-kid|Kid]] and his crew wonder how word of their own alliance got out, and which of the Four Emperors Luffy and Law are after.',
         },
       },
