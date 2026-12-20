@@ -4686,7 +4686,7 @@ export const CHRONICLE_SOURCES = {
     },
     '533:614': {
       source: 'https://onepiece.fandom.com/wiki/Episode_533',
-      note: 'Chapter 614 and episode 533: the guards turn on the crew, Zoro faces Neptune, the crew ties up the guards, ministers and king, Decken throws more objects at the tower, Neptune sends the crew to it because his only daughter is targeted. The Minister of the Left opens at 544/626 and stays among “the ministers”; Shirahoshi opens at 531/618 and stays “his only daughter”. The “Zori” joke and his strained back here are left out. https://onepiece.fandom.com/wiki/Chapter_614',
+      note: 'Chapter 614 and episode 533: the guards turn on the crew, Zoro faces Neptune, the crew ties up the guards, ministers and king, Decken throws more objects at the tower, Neptune sends the crew to it because his only daughter is targeted. The Minister of the Left opens at 544/626 and stays among “the ministers”; Shirahoshi opens at 531/618 and stays “his only daughter”. The joke about Zoro’s name and his strained back here are left out. https://onepiece.fandom.com/wiki/Chapter_614',
     },
     '538:619': {
       source: 'https://onepiece.fandom.com/wiki/Episode_538',
