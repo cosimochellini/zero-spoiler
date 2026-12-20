@@ -1,0 +1,326 @@
+import { describe, expect, it } from 'vitest'
+
+import { recordIn } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
+
+const { archive } = loadedSeries('one-piece')
+
+/**
+ * The stories of the Egghead leads and seat holders (#2138), each with the
+ * gate its pin opens it at. A story several of them share is listed once per
+ * owner. Every pin sits at or below the chapter the table derives for its
+ * episode, so none of them moves the table.
+ */
+const STORIES = [
+  { owner: 'ahiru', en: 'Bets on the shore', episode: 1116, chapter: 1082 },
+  { owner: 'ushiano', en: 'Bets on the shore', episode: 1116, chapter: 1082 },
+  { owner: 'jiron', en: 'Bets on the shore', episode: 1116, chapter: 1082 },
+  { owner: 'gambo', en: 'Bets on the shore', episode: 1116, chapter: 1082 },
+  { owner: 'vegapunk', en: 'Stuck in the robot', episode: 1096, chapter: 1066 },
+  { owner: 'vegapunk', en: 'Punk Records', episode: 1097, chapter: 1067 },
+  {
+    owner: 'vegapunk',
+    en: 'A name erased from history',
+    episode: 1100,
+    chapter: 1069,
+  },
+  { owner: 'vegapunk', en: 'A promise to Kuma', episode: 1104, chapter: 1072 },
+  {
+    owner: 'vegapunk',
+    en: 'One Vegapunk is enough',
+    episode: 1111,
+    chapter: 1078,
+  },
+  {
+    owner: 'vegapunk',
+    en: 'The price of a cure',
+    episode: 1133,
+    chapter: 1099,
+  },
+  {
+    owner: 'vegapunk',
+    en: 'Saturn’s conditions',
+    episode: 1134,
+    chapter: 1100,
+  },
+  { owner: 'vegapunk', en: 'The last operation', episode: 1136, chapter: 1102 },
+  { owner: 'vegapunk', en: 'A gift from Kuma', episode: 1137, chapter: 1103 },
+  { owner: 'vegapunk', en: 'Research in ruins', episode: 1139, chapter: 1105 },
+  {
+    owner: 'vegapunk',
+    en: 'The highest authority',
+    episode: 1140,
+    chapter: 1106,
+  },
+  { owner: 'vegapunk', en: 'The last heartbeat', episode: 1142, chapter: 1108 },
+  { owner: 'vegapunk', en: 'The sea rose', episode: 1149, chapter: 1116 },
+  { owner: 'vegapunk', en: 'Two weeks before', episode: 1154, chapter: 1123 },
+  { owner: 'jaygarcia-saturn', en: 'A shame', episode: 1105, chapter: 1073 },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'A test for the Mother Flame',
+    episode: 1120,
+    chapter: 1086,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'Three things to keep',
+    episode: 1124,
+    chapter: 1090,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'Pinned down',
+    episode: 1129,
+    chapter: 1095,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'Born to be slaves',
+    episode: 1130,
+    chapter: 1096,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'Saturn’s conditions',
+    episode: 1134,
+    chapter: 1100,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'The last operation',
+    episode: 1136,
+    chapter: 1102,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'Where her power came from',
+    episode: 1137,
+    chapter: 1103,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'The switch that failed',
+    episode: 1138,
+    chapter: 1104,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'Only the two of them',
+    episode: 1140,
+    chapter: 1106,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'Five on Egghead',
+    episode: 1144,
+    chapter: 1110,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'A face from Ohara',
+    episode: 1148,
+    chapter: 1114,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'Two fists of Nika',
+    episode: 1152,
+    chapter: 1121,
+  },
+  { owner: 'jaygarcia-saturn', en: 'Only bones', episode: 1155, chapter: 1125 },
+  {
+    owner: 'marcus-mars',
+    en: 'A test for the Mother Flame',
+    episode: 1120,
+    chapter: 1086,
+  },
+  {
+    owner: 'marcus-mars',
+    en: 'A hostage on the line',
+    episode: 1124,
+    chapter: 1090,
+  },
+  { owner: 'marcus-mars', en: 'Five on Egghead', episode: 1144, chapter: 1110 },
+  {
+    owner: 'marcus-mars',
+    en: 'Insects get squashed',
+    episode: 1145,
+    chapter: 1111,
+  },
+  { owner: 'marcus-mars', en: 'A decoy', episode: 1147, chapter: 1113 },
+  {
+    owner: 'marcus-mars',
+    en: 'Two hundred years ago',
+    episode: 1150,
+    chapter: 1117,
+  },
+  {
+    owner: 'marcus-mars',
+    en: 'Launched into the sky',
+    episode: 1151,
+    chapter: 1119,
+  },
+  {
+    owner: 'topman-warcury',
+    en: 'A test for the Mother Flame',
+    episode: 1120,
+    chapter: 1086,
+  },
+  {
+    owner: 'topman-warcury',
+    en: 'A hostage on the line',
+    episode: 1124,
+    chapter: 1090,
+  },
+  {
+    owner: 'topman-warcury',
+    en: 'Five on Egghead',
+    episode: 1144,
+    chapter: 1110,
+  },
+  {
+    owner: 'topman-warcury',
+    en: 'An alarm of his own',
+    episode: 1145,
+    chapter: 1111,
+  },
+  {
+    owner: 'topman-warcury',
+    en: 'Not the power plant',
+    episode: 1147,
+    chapter: 1113,
+  },
+  {
+    owner: 'topman-warcury',
+    en: 'Two hundred years ago',
+    episode: 1150,
+    chapter: 1117,
+  },
+  {
+    owner: 'topman-warcury',
+    en: 'A broken tusk',
+    episode: 1151,
+    chapter: 1119,
+  },
+  {
+    owner: 'topman-warcury',
+    en: 'Sent back to Mary Geoise',
+    episode: 1153,
+    chapter: 1122,
+  },
+  {
+    owner: 'ethanbaron-v-nusjuro',
+    en: 'A test for the Mother Flame',
+    episode: 1120,
+    chapter: 1086,
+  },
+  {
+    owner: 'ethanbaron-v-nusjuro',
+    en: 'A hostage on the line',
+    episode: 1124,
+    chapter: 1090,
+  },
+  {
+    owner: 'ethanbaron-v-nusjuro',
+    en: 'Five on Egghead',
+    episode: 1144,
+    chapter: 1110,
+  },
+  {
+    owner: 'ethanbaron-v-nusjuro',
+    en: 'A bite for Sanji',
+    episode: 1147,
+    chapter: 1113,
+  },
+  {
+    owner: 'ethanbaron-v-nusjuro',
+    en: 'The cloud cut through',
+    episode: 1149,
+    chapter: 1115,
+  },
+  {
+    owner: 'ethanbaron-v-nusjuro',
+    en: 'Two Kitetsu',
+    episode: 1150,
+    chapter: 1117,
+  },
+  {
+    owner: 'ethanbaron-v-nusjuro',
+    en: 'In the way of the Sunny',
+    episode: 1152,
+    chapter: 1120,
+  },
+  {
+    owner: 'ethanbaron-v-nusjuro',
+    en: 'Sent back to Mary Geoise',
+    episode: 1153,
+    chapter: 1122,
+  },
+  {
+    owner: 'shepherd-ju-peter',
+    en: 'A test for the Mother Flame',
+    episode: 1120,
+    chapter: 1086,
+  },
+  {
+    owner: 'shepherd-ju-peter',
+    en: 'A hostage on the line',
+    episode: 1124,
+    chapter: 1090,
+  },
+  {
+    owner: 'shepherd-ju-peter',
+    en: 'Five on Egghead',
+    episode: 1144,
+    chapter: 1110,
+  },
+  {
+    owner: 'shepherd-ju-peter',
+    en: 'A building in his mouth',
+    episode: 1146,
+    chapter: 1112,
+  },
+  { owner: 'shepherd-ju-peter', en: 'Spat out', episode: 1151, chapter: 1119 },
+  {
+    owner: 'shepherd-ju-peter',
+    en: 'An arm bitten off',
+    episode: 1152,
+    chapter: 1120,
+  },
+  {
+    owner: 'shepherd-ju-peter',
+    en: 'Sent back to Mary Geoise',
+    episode: 1153,
+    chapter: 1122,
+  },
+]
+
+describe('the Egghead leads’ chronicles', () => {
+  it.each(STORIES)(
+    'opens $owner’s “$en” at episode $episode and chapter $chapter',
+    ({ chapter, en, episode, owner }) => {
+      const story = archive
+        .datedOf(recordIn(archive, owner), 'chronicle')
+        .find(({ value }) => value.title.en === en)
+
+      expect(story?.gate).toStrictEqual({
+        revealedAtEpisode: episode,
+        revealedAtChapter: chapter,
+      })
+    },
+  )
+
+  it.each([...new Set(STORIES.map(({ owner }) => owner))])(
+    'lists every story $0 holds',
+    (owner) => {
+      expect(
+        archive
+          .datedOf(recordIn(archive, owner), 'chronicle')
+          .map(({ value }) => value.title.en),
+      ).toStrictEqual(
+        STORIES.filter((story) => story.owner === owner).map(({ en }) => en),
+      )
+    },
+  )
+})

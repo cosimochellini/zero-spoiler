@@ -589,6 +589,7 @@ export const egghead: OnePieceSaga = {
     // calls herself Vegapunk.
     'vegapunk': {
       relationships: eggheadRelationships.vegapunk,
+      chronicle: eggheadChronicles.vegapunk,
       role: {
         it: 'Scienziato capo del Governo Mondiale',
         en: 'World Government chief scientist',
@@ -958,6 +959,7 @@ export const egghead: OnePieceSaga = {
     },
     'jaygarcia-saturn': {
       relationships: eggheadRelationships['jaygarcia-saturn'],
+      chronicle: eggheadChronicles['jaygarcia-saturn'],
       role: ELDER_ROLE,
       log: {
         it: 'Finora i cinque che decidono per il mondo non si erano mai visti fuori da Mary Geoise. Questo naviga verso Egghead sulla nave dell’ammiraglio Kizaru, dove è l’ammiraglio in persona a servirgli il tè e i dolci vengono prima controllati per escludere il veleno. Ha una lunga barba bianca, una cicatrice sull’occhio sinistro, un piccolo cappello nero e un bastone. Dice di aver incontrato Vegapunk una volta sola, molto tempo fa, e che quello che è successo è un peccato.',
@@ -1059,6 +1061,7 @@ export const egghead: OnePieceSaga = {
     },
     'marcus-mars': {
       relationships: eggheadRelationships['marcus-mars'],
+      chronicle: eggheadChronicles['marcus-mars'],
       role: ELDER_ROLE,
       log: {
         it: 'Siede con gli altri quattro nella loro stanza del castello di Pangaea, a Mary Geoise, quando Im chiama per far provare la Fiamma Madre di Vegapunk sul Regno di Lulusia. È Mars a far notare che il popolo di Lulusia mostra segni di rivolta. Quando Sabo li ha attaccati per Cobra, si è trasformato con gli altri in un’enorme sagoma nel buio.',
@@ -1085,6 +1088,7 @@ export const egghead: OnePieceSaga = {
     },
     'topman-warcury': {
       relationships: eggheadRelationships['topman-warcury'],
+      chronicle: eggheadChronicles['topman-warcury'],
       role: ELDER_ROLE,
       log: {
         it: 'Siede con gli altri quattro nella loro stanza di Mary Geoise quando Im sceglie il Regno di Lulusia come luogo in cui provare la Fiamma Madre di Vegapunk, abitanti compresi. Il suo unico commento è che servirà da lezione per tutti. Porta il titolo di Dio Guerriero della Giustizia.',
@@ -1111,6 +1115,7 @@ export const egghead: OnePieceSaga = {
     },
     'ethanbaron-v-nusjuro': {
       relationships: eggheadRelationships['ethanbaron-v-nusjuro'],
+      chronicle: eggheadChronicles['ethanbaron-v-nusjuro'],
       role: ELDER_ROLE,
       log: {
         it: 'È l’unico dei cinque a non portare un completo, e tiene la spada in mano: quando gli altri hanno puntato le pistole su Cobra, lui l’ha sguainata. Quando Im ordina di provare la Fiamma Madre di Vegapunk sul Regno di Lulusia, lui pensa già al giorno in cui quel potere sarà a loro disposizione.',
@@ -1137,6 +1142,7 @@ export const egghead: OnePieceSaga = {
     },
     'shepherd-ju-peter': {
       relationships: eggheadRelationships['shepherd-ju-peter'],
+      chronicle: eggheadChronicles['shepherd-ju-peter'],
       role: ELDER_ROLE,
       log: {
         it: 'Siede con gli altri quattro nella loro stanza di Mary Geoise quando Im sceglie il Regno di Lulusia per provare la Fiamma Madre di Vegapunk. Ha il viso più giovane dei cinque e l’ultima parola: quando quel potere sarà loro, dice, la lunga battaglia finirà.',
@@ -1283,6 +1289,7 @@ export const egghead: OnePieceSaga = {
     },
     'ahiru': {
       relationships: eggheadRelationships.ahiru,
+      chronicle: eggheadChronicles.ahiru,
       role: {
         it: 'Vicecomandante dell’armata dell’Est',
         en: 'East Army deputy commander',
@@ -1305,6 +1312,7 @@ export const egghead: OnePieceSaga = {
     },
     'ushiano': {
       relationships: eggheadRelationships.ushiano,
+      chronicle: eggheadChronicles.ushiano,
       role: {
         it: 'Vicecomandante dell’armata dell’Ovest',
         en: 'West Army deputy commander',
@@ -1327,6 +1335,7 @@ export const egghead: OnePieceSaga = {
     },
     'jiron': {
       relationships: eggheadRelationships.jiron,
+      chronicle: eggheadChronicles.jiron,
       role: {
         it: 'Vicecomandante dell’armata del Nord',
         en: 'North Army deputy commander',
@@ -1349,6 +1358,7 @@ export const egghead: OnePieceSaga = {
     },
     'gambo': {
       relationships: eggheadRelationships.gambo,
+      chronicle: eggheadChronicles.gambo,
       role: {
         it: 'Vicecomandante dell’armata del Sud',
         en: 'South Army deputy commander',
