@@ -827,6 +827,17 @@ export const wholeCakeChronicles = {
   ],
   'capone-bege': [
     {
+      episode: 795,
+      chapter: 834,
+      value: {
+        title: { it: 'Giù dalla scogliera', en: 'Over the cliff' },
+        body: {
+          it: 'Sulla costa di Whole Cake Island, [[pekoms|Pekoms]] è in catene sull’orlo di una scogliera, sopra un mare pieno di squali. Bege gli sta davanti con la sua ciurma, sua moglie [[charlotte-chiffon|Chiffon]] e il loro bambino. Prima dello sparo, Pekoms lo avverte di non sottovalutare [[charlotte-linlin|Big Mom]]. Bege gli spara, e Pekoms precipita in mare.',
+          en: 'On the coast of Whole Cake Island, [[pekoms|Pekoms]] stands in chains at the edge of a cliff, above waters full of sharks. Bege faces him with his crew, his wife [[charlotte-chiffon|Chiffon]] and their baby son. Before the shot, Pekoms warns him not to underestimate [[charlotte-linlin|Big Mom]]. Bege shoots him, and Pekoms falls into the sea below.',
+        },
+      },
+    },
+    {
       episode: 829,
       chapter: 859,
       value: {
@@ -860,6 +871,19 @@ export const wholeCakeChronicles = {
       },
     },
   ],
+  'scratchmen-apoo': [
+    {
+      episode: 774,
+      chapter: 821,
+      value: {
+        title: { it: 'Una chiamata per Kaido', en: 'A call to Kaido' },
+        body: {
+          it: 'Al largo di Zou, il grande elefante che porta l’isola sul dorso ha spazzato via la flotta di [[jack|Jack]] con un solo colpo di proboscide. Lontano, nel Nuovo Mondo, squilla un lumacofono e risponde [[kaido|Kaido]]. Dall’altra parte c’è Scratchmen Apoo, l’esordiente di Sabaody, con una notizia per il suo capo: hanno perso ogni contatto con Jack.',
+          en: 'Off Zou, the great elephant that carries the island on its back has swept [[jack|Jack]]’s fleet out of the sea with a single swing of its trunk. Far away in the New World, a transponder snail rings, and [[kaido|Kaido]] picks it up. On the other end is Scratchmen Apoo, the rookie from Sabaody, with news for his boss: they have lost all contact with Jack.',
+        },
+      },
+    },
+  ],
   'saint-charloss': [
     {
       episode: 886,
@@ -884,7 +908,7 @@ export const wholeCakeChronicles = {
         title: { it: 'Oltre il cancello', en: 'Through the gate' },
         body: {
           it: 'Alla Reverie, travestita da una delle ospiti reali, Bonney arriva al cancello che porta al territorio dei Nobili Mondiali. Le guardie la mandano indietro, ma quando il cancello si apre per lasciar passare [[saint-charloss|Sant Charloss]] ferito, lei lo attraversa senza che nessuno se ne accorga. Dall’altra parte [[rosward|Sant Roswald]] cavalca come uno schiavo [[bartholomew-kuma|Orso Bartholomew]], e lo colpisce e lo pugnala per capriccio. Bonney lo guarda con le lacrime agli occhi: non lo perdonerà mai.',
-          en: 'At the Levely, disguised as one of the royal guests, Bonney reaches the gate to the World Nobles’ domain. The guards send her back, but when the gate opens to let the wounded [[saint-charloss|Saint Charloss]] through, she slips past without anyone noticing. On the other side [[rosward|Saint Rosward]] is riding [[bartholomew-kuma|Bartholomew Kuma]] like a slave, hitting him and stabbing him on a whim. Bonney watches with tears in her eyes: she will never forgive it.',
+          en: 'At the Levely, disguised as one of the royal guests, Bonney reaches the gate to the World Nobles’ domain. The guards send her back, but when the gate opens to let the wounded [[saint-charloss|Saint Charloss]] through, she slips past without anyone noticing. On the other side [[rosward|Saint Roswald]] is riding [[bartholomew-kuma|Bartholomew Kuma]] like a slave, hitting him and stabbing him on a whim. Bonney watches with tears in her eyes: she will never forgive it.',
         },
       },
     },

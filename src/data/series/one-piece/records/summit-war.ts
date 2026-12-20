@@ -1132,8 +1132,9 @@ export const summitWar: OnePieceSaga = {
       status: [
         { episode: 392, value: 'alive' },
         // Episode 779 adapts chapter 824, where Kaido is shown holding a
-        // beaten Kid as his prisoner.
-        { episode: 779, chapter: 824, value: 'imprisoned' },
+        // beaten Kid in a cell. No sentence is passed, so he is held by an
+        // enemy: captured (#1554).
+        { episode: 779, chapter: 824, value: 'captured' },
         // Episode 929 adapts chapter 934: the papers report that Kid has
         // escaped from the Udon prison.
         { episode: 929, chapter: 934, value: 'alive' },
@@ -1539,6 +1540,7 @@ export const summitWar: OnePieceSaga = {
       chronicle: [
         ...summitWarChronicles['scratchmen-apoo'],
         ...dressrosaChronicles['scratchmen-apoo'],
+        ...wholeCakeChronicles['scratchmen-apoo'],
         ...wanoChronicles['scratchmen-apoo'],
       ],
       role: {
@@ -1558,7 +1560,14 @@ export const summitWar: OnePieceSaga = {
             en: 'On Air Pirates, captain',
           },
         },
-        { episode: 895, value: BEASTS_HEADLINER },
+        // Episode 774 adapts chapter 821, where Apoo calls Kaido to report
+        // that contact with Jack's fleet is lost: both media show him
+        // working for the Beasts Pirates there.
+        {
+          episode: 774,
+          chapter: 821,
+          value: { it: 'Pirati delle Cento Bestie', en: 'Beasts Pirates' },
+        },
       ],
       origin: [
         { episode: 392, value: { it: 'Rotta Maggiore', en: 'Grand Line' } },
@@ -1815,6 +1824,12 @@ export const summitWar: OnePieceSaga = {
         // Episode 629 adapts chapter 700, where a free Bonney reads the news
         // about Doflamingo over a slice of pizza.
         { episode: 629, chapter: 700, value: 'alive' },
+        // Episode 1129 adapts chapter 1095, where Saturn grabs Bonney and
+        // holds her up in his hand: held by an enemy (#1554).
+        { episode: 1129, chapter: 1095, value: 'captured' },
+        // Episode 1137 adapts chapter 1103, where Saturn throws her down and
+        // Kuma stands between them.
+        { episode: 1137, chapter: 1103, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1849,6 +1864,7 @@ export const summitWar: OnePieceSaga = {
       chronicle: [
         ...summitWarChronicles['saint-charloss'],
         ...wholeCakeChronicles['saint-charloss'],
+        ...eggheadChronicles['saint-charloss'],
       ],
       role: { it: 'Nobile Mondiale', en: 'World Noble' },
       log: {

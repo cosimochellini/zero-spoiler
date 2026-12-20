@@ -44,6 +44,7 @@ const STORIES = [
     episode: 886,
     chapter: 907,
   },
+  { owner: 'saint-charloss', en: 'Flattened', episode: 1118, chapter: 1084 },
   { owner: 'eustass-kid', en: 'Eleven rookies', episode: 392, chapter: 498 },
   {
     owner: 'eustass-kid',
@@ -61,15 +62,23 @@ const STORIES = [
   },
   { owner: 'eustass-kid', en: 'Kaido’s prisoner', episode: 779, chapter: 824 },
   { owner: 'eustass-kid', en: 'Cell neighbours', episode: 929, chapter: 934 },
-  { owner: 'eustass-kid', en: 'Under the water', episode: 942, chapter: 944 },
+  { owner: 'eustass-kid', en: 'Caught again', episode: 942, chapter: 944 },
+  { owner: 'eustass-kid', en: 'Under the water', episode: 943, chapter: 944 },
   { owner: 'eustass-kid', en: 'No alliance', episode: 950, chapter: 950 },
   { owner: 'eustass-kid', en: 'Apoo’s betrayal', episode: 955, chapter: 954 },
-  { owner: 'eustass-kid', en: 'A score with Apoo', episode: 985, chapter: 980 },
+  { owner: 'eustass-kid', en: 'A score with Apoo', episode: 987, chapter: 981 },
+  {
+    owner: 'eustass-kid',
+    en: 'Splitting the Emperors',
+    episode: 1026,
+    chapter: 1009,
+  },
+  { owner: 'eustass-kid', en: 'Awakened', episode: 1056, chapter: 1031 },
   {
     owner: 'eustass-kid',
     en: 'Kid and Law bring her down',
     episode: 1067,
-    chapter: 1041,
+    chapter: 1040,
   },
   { owner: 'eustass-kid', en: 'Three billion', episode: 1080, chapter: 1053 },
   {
@@ -89,10 +98,11 @@ const STORIES = [
     episode: 739,
     chapter: 795,
   },
-  { owner: 'killer', en: 'Under the water', episode: 942, chapter: 944 },
+  { owner: 'killer', en: 'Caught again', episode: 942, chapter: 944 },
+  { owner: 'killer', en: 'Under the water', episode: 943, chapter: 944 },
   { owner: 'killer', en: 'No alliance', episode: 950, chapter: 950 },
   { owner: 'killer', en: 'Apoo’s betrayal', episode: 955, chapter: 954 },
-  { owner: 'killer', en: 'A score with Apoo', episode: 985, chapter: 980 },
+  { owner: 'killer', en: 'A score with Apoo', episode: 987, chapter: 981 },
   { owner: 'killer', en: 'Ninety-two per cent', episode: 1028, chapter: 1011 },
   { owner: 'killer', en: 'The last doll', episode: 1054, chapter: 1029 },
   { owner: 'killer', en: 'Three billion', episode: 1080, chapter: 1053 },
@@ -141,6 +151,7 @@ const STORIES = [
     episode: 932,
     chapter: 936,
   },
+  { owner: 'basil-hawkins', en: 'Law’s price', episode: 951, chapter: 951 },
   { owner: 'basil-hawkins', en: 'Apoo’s betrayal', episode: 955, chapter: 954 },
   { owner: 'basil-hawkins', en: 'The traitor', episode: 1001, chapter: 990 },
   {
@@ -189,6 +200,12 @@ const STORIES = [
   },
   {
     owner: 'scratchmen-apoo',
+    en: 'A call to Kaido',
+    episode: 774,
+    chapter: 821,
+  },
+  {
+    owner: 'scratchmen-apoo',
     en: 'Apoo’s betrayal',
     episode: 955,
     chapter: 954,
@@ -196,8 +213,8 @@ const STORIES = [
   {
     owner: 'scratchmen-apoo',
     en: 'A score with Apoo',
-    episode: 985,
-    chapter: 980,
+    episode: 987,
+    chapter: 981,
   },
   {
     owner: 'scratchmen-apoo',
@@ -242,6 +259,7 @@ const STORIES = [
   { owner: 'x-drake', en: 'The traitor', episode: 1001, chapter: 990 },
   { owner: 'x-drake', en: 'The antidote vial', episode: 1010, chapter: 997 },
   { owner: 'x-drake', en: 'Against CP0', episode: 1063, chapter: 1036 },
+  { owner: 'x-drake', en: 'Against the agent', episode: 1069, chapter: 1042 },
   {
     owner: 'x-drake',
     en: 'Who had one per cent',
@@ -282,6 +300,7 @@ const STORIES = [
     episode: 393,
     chapter: 499,
   },
+  { owner: 'capone-bege', en: 'Over the cliff', episode: 795, chapter: 834 },
   { owner: 'capone-bege', en: 'The plan', episode: 829, chapter: 859 },
   { owner: 'capone-bege', en: 'Big Father', episode: 841, chapter: 871 },
   { owner: 'capone-bege', en: 'Out of Totto Land', episode: 878, chapter: 903 },
@@ -316,7 +335,15 @@ const STORIES = [
     episode: 1090,
     chapter: 1061,
   },
+  { owner: 'jewelry-bonney', en: 'Her father', episode: 1092, chapter: 1063 },
   { owner: 'jewelry-bonney', en: 'Punk Records', episode: 1097, chapter: 1067 },
+  {
+    owner: 'jewelry-bonney',
+    en: 'A promise to Kuma',
+    episode: 1104,
+    chapter: 1072,
+  },
+  { owner: 'jewelry-bonney', en: 'Pinned down', episode: 1129, chapter: 1095 },
   {
     owner: 'jewelry-bonney',
     en: 'Saturn’s conditions',
@@ -354,6 +381,7 @@ const STORIES = [
     episode: 1100,
     chapter: 1069,
   },
+  { owner: 'sentomaru', en: 'Fifty Pacifistas', episode: 1106, chapter: 1074 },
   {
     owner: 'sentomaru',
     en: 'Against an admiral',
@@ -453,7 +481,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
     'eustass-kid',
     [
       ['alive', 392, 498],
-      ['imprisoned', 779, 824],
+      ['captured', 779, 824],
       ['alive', 929, 934],
       ['imprisoned', 942, 944],
       ['alive', 950, 950],
@@ -475,6 +503,8 @@ const STATUSES: [owner: string, steps: Step[]][] = [
       ['alive', 392, 498],
       ['captured', 513, 595],
       ['alive', 629, 700],
+      ['captured', 1129, 1095],
+      ['alive', 1137, 1103],
     ],
   ],
   [
@@ -523,4 +553,22 @@ describe('the Sabaody and Impel Down status steps', () => {
       expect(pinned).toStrictEqual(steps)
     },
   )
+})
+
+// Apoo's Beasts Pirates step sits at his call to Kaido, the first time both
+// media show him working for the crew.
+describe('Scratchmen Apoo’s affiliation steps', () => {
+  it('pins his Beasts Pirates step at his call to Kaido', () => {
+    const pinned = archive
+      .datedOf(recordIn(archive, 'scratchmen-apoo'), 'affiliation')
+      .map(({ gate, value }) => [
+        value.en,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+    expect(pinned).toStrictEqual([
+      ['On Air Pirates, captain', 392, 498],
+      ['Beasts Pirates', 774, 821],
+    ])
+  })
 })

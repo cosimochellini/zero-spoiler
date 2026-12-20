@@ -131,21 +131,34 @@ const STEALTH_BLACK = {
   value: {
     title: { it: 'Retata al bagno pubblico', en: 'A raid on the bathhouse' },
     body: {
-      it: 'Nella Capitale fiorita Hawkins e Drake guidano una retata in un bagno pubblico: cercano chi porta sulla caviglia la luna crescente dei Kozuki. Hawkins nota [[nami|Nami]] nascosta dietro [[shinobu|Shinobu]] e prova a tirarla fuori, e così viene scoperto anche [[sanji|Sanji]]. Drake entra nel bagno. Quando vedono Sanji nella sua tuta da battaglia, i due lo riconoscono: è Stealth Black, l’eroe mascherato che ha affrontato Page One. Il gruppo di Sanji riesce a scappare, e Hawkins e Drake riprendono la ronda.',
-      en: 'In the Flower Capital Hawkins and Drake lead a raid on a bathhouse, looking for anyone with the Kozuki crescent moon on their ankle. Hawkins spots [[nami|Nami]] hiding behind [[shinobu|Shinobu]] and tries to pull her out, and that exposes [[sanji|Sanji]] too. Drake comes into the bathhouse. When they see Sanji in his raid suit, the two recognise him: he is Stealth Black, the masked hero who fought Page One. Sanji’s group gets away, and Hawkins and Drake go back to their patrol.',
+      it: 'Nella Capitale fiorita Hawkins e Drake guidano una retata in un bagno pubblico: cercano chi porta sulla caviglia la luna crescente dei Kozuki. Hawkins nota [[nami|Nami]] nascosta dietro [[shinobu|Shinobu]] e prova a tirarla fuori, e così viene scoperto anche [[sanji|Sanji]]. Drake entra nel bagno. Quando vedono Sanji nella sua tuta da battaglia, i due lo riconoscono: è Stealth Black, l’eroe mascherato che ha affrontato Page One. Il gruppo di Sanji riesce a scappare.',
+      en: 'In the Flower Capital Hawkins and Drake lead a raid on a bathhouse, looking for anyone with the Kozuki crescent moon on their ankle. Hawkins spots [[nami|Nami]] hiding behind [[shinobu|Shinobu]] and tries to pull her out, and that exposes [[sanji|Sanji]] too. Drake comes into the bathhouse. When they see Sanji in his raid suit, the two recognise him: he is Stealth Black, the masked hero who fought Page One. Sanji’s group gets away.',
     },
   },
 } satisfies Dated<Story>
 
-/** Killer brought to Udon and the water torture: Kid, Killer. */
-const WATER_TORTURE = {
+/** Kid caught again and Killer brought to Udon: Kid, Killer. */
+const CAUGHT_AGAIN = {
   episode: 942,
+  chapter: 944,
+  value: {
+    title: { it: 'Ripreso', en: 'Caught again' },
+    body: {
+      it: 'Kidd è riuscito a scappare dalla miniera-prigione di Udon, ma quando vede che ci portano Killer prova ad assalire la scorta e viene ripreso. Killer è l’assassino mascherato Kamazo che ha affrontato [[roronoa-zoro|Zoro]] a Ringo ed è stato abbattuto da lui. Ora non riesce a smettere di ridere, anche quando non c’è niente da ridere. Le guardie li rinchiudono di nuovo entrambi nella prigione di Udon.',
+      en: 'Kid has escaped from the prison mine of Udon, but when he sees Killer being brought there he goes for the escort and is caught again. Killer is the masked assassin Kamazo who fought [[roronoa-zoro|Zoro]] in Ringo and was cut down by him. Now he cannot stop laughing, even when there is nothing to laugh at. The guards lock them both up in the Udon prison once more.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Queen's water torture in Udon: Kid, Killer. */
+const UNDER_THE_WATER = {
+  episode: 943,
   chapter: 944,
   value: {
     title: { it: 'Sott’acqua', en: 'Under the water' },
     body: {
-      it: 'Kidd è riuscito a scappare dalla miniera-prigione di Udon, ma quando vede che ci portano Killer prova ad assalire la scorta e viene ripreso. Killer è l’assassino mascherato Kamazo che ha affrontato [[roronoa-zoro|Zoro]] a Ringo e che è stato messo al tappeto da lui. Tornati in prigione, Kidd gli chiede cosa gli abbia fatto [[kaido|Kaido]] e che fine abbia fatto la ciurma, ma Killer non riesce a rispondere: ride e piange allo stesso tempo. Allora [[queen|Queen]] li sottopone entrambi alla tortura dell’acqua, e minaccia di tenerli sommersi finché [[monkey-d-luffy|Rufy]] e [[hyogoro|Hyogoro]] non saranno morti nell’Inferno del Sumo.',
-      en: 'Kid has escaped from the prison mine of Udon, but when he sees Killer being brought there he goes for the escort and is caught again. Killer is the masked assassin Kamazo who fought [[roronoa-zoro|Zoro]] in Ringo and was cut down by him. Back in the prison, Kid asks him what [[kaido|Kaido]] has done to him and what became of their crew, but Killer cannot answer: he is laughing and crying at once. Then [[queen|Queen]] puts them both through water torture, and threatens to keep them under until [[monkey-d-luffy|Luffy]] and [[hyogoro|Hyogoro]] die in the Sumo Inferno.',
+      it: 'Nella prigione di Udon, Kidd chiede a Killer cosa gli abbia fatto [[kaido|Kaido]] e che fine abbia fatto la loro ciurma, ma Killer non riesce a rispondere: ride e piange allo stesso tempo. Allora [[queen|Queen]] li fa appendere entrambi a testa in giù sopra l’acqua e li sottopone alla tortura dell’acqua. La regola è semplice: resteranno sommersi finché [[monkey-d-luffy|Rufy]] e [[hyogoro|Hyogoro]] non saranno morti nell’Inferno del Sumo.',
+      en: 'In the Udon prison, Kid asks Killer what [[kaido|Kaido]] has done to him and what became of their crew, but Killer cannot answer: he is laughing and crying at once. Then [[queen|Queen]] has them both hung upside down over the water and puts them through water torture. The rule is simple: they stay under until [[monkey-d-luffy|Luffy]] and [[hyogoro|Hyogoro]] die in the Sumo Inferno.',
     },
   },
 } satisfies Dated<Story>
@@ -170,21 +183,21 @@ const APOOS_BETRAYAL = {
   value: {
     title: { it: 'Il tradimento di Apoo', en: 'Apoo’s betrayal' },
     body: {
-      it: 'Nella Capitale fiorita Basil Hawkins sta per interrogare [[trafalgar-law|Law]], rinchiuso in una cella, ma Law riceve un aiuto segreto da [[x-drake|Drake]], mette fuori combattimento Hawkins e lo fa a pezzi. Con la spada puntata, lo costringe a raccontare come è finita l’alleanza con Kidd e Apoo. Quando [[kaido|Kaido]] è piombato sulla loro base, racconta Hawkins, Apoo lavorava già per lui e li aveva attirati in trappola per farli diventare suoi sottoposti. Kidd e Killer si sono rifiutati di arrendersi, hanno combattuto e sono stati sconfitti. Hawkins invece si è sottomesso, perché non c’era modo né di vincere né di fuggire.',
-      en: 'In the Flower Capital Basil Hawkins is about to question [[trafalgar-law|Law]], locked in a cell, but Law gets secret help from [[x-drake|Drake]], overpowers Hawkins and cuts him to pieces. At sword point, he makes Hawkins tell how the alliance with Kid and Apoo came to an end. When [[kaido|Kaido]] dropped onto their base, Hawkins says, Apoo was already working for him and had set them up to become his subordinates. Kid and Killer refused to submit, fought and were beaten. Hawkins submitted, because there was no way to win and no way to escape.',
+      it: 'Nella Capitale fiorita Basil Hawkins sta per interrogare [[trafalgar-law|Law]], rinchiuso in una cella, ma qualcuno che resta nell’ombra libera Law, che mette fuori combattimento Hawkins e lo fa a pezzi. Con la spada puntata, lo costringe a raccontare come è finita l’alleanza con Kidd e Apoo. Quando [[kaido|Kaido]] è piombato sulla loro base, racconta Hawkins, Apoo lavorava già per lui e li aveva attirati in trappola per farli diventare suoi sottoposti. Kidd e Killer si sono rifiutati di arrendersi, hanno combattuto e sono stati sconfitti. Hawkins invece si è sottomesso, perché non c’era modo né di vincere né di fuggire.',
+      en: 'In the Flower Capital Basil Hawkins is about to question [[trafalgar-law|Law]], locked in a cell, but someone unseen frees Law, who overpowers Hawkins and cuts him to pieces. At sword point, he makes Hawkins tell how the alliance with Kid and Apoo came to an end. When [[kaido|Kaido]] dropped onto their base, Hawkins says, Apoo was already working for him and had set them up to become his subordinates. Kid and Killer refused to submit, fought and were beaten. Hawkins submitted, because there was no way to win and no way to escape.',
     },
   },
 } satisfies Dated<Story>
 
-/** Kid goes after Apoo on the Live Floor: Kid, Killer, Apoo. */
+/** Kid hits Apoo on the Live Floor and Apoo hits back: Kid, Killer, Apoo. */
 const A_SCORE_WITH_APOO = {
-  episode: 985,
-  chapter: 980,
+  episode: 987,
+  chapter: 981,
   value: {
     title: { it: 'Un conto con Apoo', en: 'A score with Apoo' },
     body: {
-      it: 'Al Live Floor di Onigashima la festa è in pieno svolgimento, e i Pirati di Kidd, travestiti da Pirati delle Cento Bestie, avanzano senza farsi notare. Poi [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] cominciano a fare baccano, e Kidd prova a ignorarli. Quando però vede Scratchmen Apoo lanciarsi contro i due, non si trattiene più: mentre Apoo è distratto, Kidd lo colpisce per vendicarsi. Killer non riesce a fermarlo. Apoo si riprende in fretta e risponde all’attacco.',
-      en: 'On Onigashima’s Live Floor the festival is in full swing, and the Kid Pirates, disguised as Beasts Pirates, move through it unnoticed. Then [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] start causing a commotion, and Kid tries to ignore them. But when he sees Scratchmen Apoo go after the two, he cannot hold back: while Apoo is distracted, Kid strikes him for revenge. Killer cannot stop him. Apoo quickly recovers and hits back.',
+      it: 'Sul Live Floor di Onigashima i Pirati di Kidd si muovono travestiti da Pirati delle Cento Bestie, finché Kidd vede Scratchmen Apoo lanciarsi contro [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]]. Non si trattiene più: lo colpisce, lo afferra e gli rinfaccia l’inganno. Apoo risponde che le alleanze tra pirati non finiscono mai bene e lo ferisce con i suoi suoni. [[queen|Queen]] dà ai suoi uomini il permesso di ucciderli, e fra le Cento Bestie qualcuno fa notare che Killer ha mangiato uno SMILE.',
+      en: 'On Onigashima’s Live Floor the Kid Pirates move about disguised as Beasts Pirates, until Kid sees Scratchmen Apoo go after [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]]. He cannot hold back: he hits him, grabs him and throws the betrayal in his face. Apoo answers that pirate alliances never end well and cuts him with his sounds. [[queen|Queen]] gives his men leave to kill them, and among the Beasts Pirates someone points out that Killer has eaten a SMILE.',
     },
   },
 } satisfies Dated<Story>
@@ -296,11 +309,12 @@ const THE_MAN_WITH_THE_BURN = {
 /** Kid and Law finish Big Mom: Big Mom, Kid. */
 const KID_AND_LAW_BRING_HER_DOWN = {
   episode: 1067,
+  chapter: 1040,
   value: {
     title: { it: 'Kidd e Law la abbattono', en: 'Kid and Law bring her down' },
     body: {
-      it: "Indebolita ma ancora ferma tra Onigashima e lo scontro sottostante, Big Mom non vuole lasciarsi allontanare dalla battaglia tra [[monkey-d-luffy|Rufy]] e [[kaido|Kaido]], nemmeno dai due capitani rivali decisi a toglierla di mezzo. Kidd e [[trafalgar-law|Law]] le scagliano contro tutto quello che hanno, incassano un contrattacco che quasi li finisce entrambi, e tornano comunque per un ultimo colpo insieme. Funziona. Big Mom crolla, e il ponte sotto di lei cede, facendo precipitare l'Imperatrice dritta nella camera magmatica esposta dell'isola.",
-      en: "Weakened but still standing between Onigashima and the fight below, Big Mom refuses to let anything pull her from [[monkey-d-luffy|Luffy]]'s battle with [[kaido|Kaido]], not even the two rival captains determined to remove her. Kid and [[trafalgar-law|Law]] throw everything they have left at her, take a battering counterattack that nearly finishes them both, and come back for one last combined strike anyway. It works. Big Mom goes down, and the deck beneath her gives way, dropping the Emperor straight into the island's exposed magma chamber.",
+      it: 'Big Mom regge al colpo di Kidd e prova a rubare l’anima a tutti i presenti, ma Kidd e [[trafalgar-law|Law]] non la temono e il suo potere non li tocca. Law la chiude in una piccola stanza silenziosa, così la sua voce non può chiamare in aiuto nessuno dei suoi homie. Kidd la colpisce con un secondo Damned Punk e la spinge giù nel buco aperto da Law. Lei precipita nell’armeria, in mezzo alle bombe, e una esplode: il fondo di Onigashima salta e Big Mom cade verso Wano. Le due ciurme esultano per i loro capitani.',
+      en: 'Big Mom withstands Kid’s blast and tries to take the souls of everyone around her, but Kid and [[trafalgar-law|Law]] do not fear her, and her power does not touch them. Law closes her inside a small silent room, so her voice cannot call any of her homies to help. Kid hits her with a second Damned Punk and drives her down the hole Law opened. She drops into the armory, among the bombs, and one goes off: the bottom of Onigashima blows out and Big Mom falls towards Wano. The two crews cheer their captains.',
     },
   },
 } satisfies Dated<Story>
@@ -1728,6 +1742,17 @@ export const wanoChronicles = {
     },
     HUNTING_THE_SOBA_SELLER,
     STEALTH_BLACK,
+    {
+      episode: 951,
+      chapter: 951,
+      value: {
+        title: { it: 'Il prezzo di Law', en: 'Law’s price' },
+        body: {
+          it: 'Nella Capitale fiorita, [[bepo|Bepo]], Shachi e Penguin sono fuori di prigione, e Bepo ricorda quanto è costato. Hawkins aveva legato tutti e tre a sé con le sue bambole di paglia: ogni ferita che subiva ricadeva su di loro, e [[trafalgar-law|Law]] poteva batterlo solo uccidendo i suoi uomini. Alla fine Law si è consegnato in cambio della loro libertà. Hawkins li ha liberati dalle bambole, li ha lasciati andare e ha fatto rinchiudere Law al loro posto. [[fukurokuju|Fukurokuju]] annuncia a [[kurozumi-orochi|Orochi]] che Law è stato catturato.',
+          en: 'In the Flower Capital, [[bepo|Bepo]], Shachi and Penguin are out of prison, and Bepo recalls what it cost. Hawkins had tied the three of them to himself with his straw dolls: any wound he took would fall on them, so [[trafalgar-law|Law]] could only beat him by killing his own men. In the end Law gave himself up in exchange for their freedom. Hawkins released them from his dolls, let them go and had Law locked up in their place. [[fukurokuju|Fukurokuju]] reports to [[kurozumi-orochi|Orochi]] that Law has been caught.',
+        },
+      },
+    },
     APOOS_BETRAYAL,
     THE_TRAITOR,
     NINETY_TWO_PER_CENT,
@@ -1747,16 +1772,40 @@ export const wanoChronicles = {
         },
       },
     },
-    WATER_TORTURE,
+    CAUGHT_AGAIN,
+    UNDER_THE_WATER,
     NO_ALLIANCE,
     APOOS_BETRAYAL,
     A_SCORE_WITH_APOO,
+    {
+      episode: 1026,
+      chapter: 1009,
+      value: {
+        title: { it: 'Separare gli Imperatori', en: 'Splitting the Emperors' },
+        body: {
+          it: 'Sul tetto della Cupola del Teschio, [[kaido|Kaido]] e Big Mom colpiscono insieme, e [[roronoa-zoro|Zoro]] para il colpo perché gli altri sopravvivano. Per separare i due Imperatori, Kidd e [[trafalgar-law|Law]] puntano prima agli homie di Big Mom: Kidd costruisce una scatola di metallo e Law ci chiude dentro [[zeus|Zeus]], Zoro fa a pezzi [[prometheus|Prometheus]] e [[killer|Killer]] allontana [[napoleon|Napoleon]]. Kidd colpisce Big Mom con i suoi Punk Pistols, poi la scaglia via con il suo potere, e lei precipita oltre il bordo di Onigashima, verso il mare.',
+          en: 'On the roof of the Skull Dome, [[kaido|Kaido]] and Big Mom strike together, and [[roronoa-zoro|Zoro]] blocks the blow so the others survive it. To split the two Emperors, Kid and [[trafalgar-law|Law]] go for Big Mom’s homies first: Kid builds a metal box and Law traps [[zeus|Zeus]] inside it, Zoro cuts [[prometheus|Prometheus]] to pieces and [[killer|Killer]] drives [[napoleon|Napoleon]] away. Kid hits Big Mom with his Punk Pistols, then throws her clear with his power, and she goes over the edge of Onigashima, falling towards the sea.',
+        },
+      },
+    },
+    {
+      episode: 1056,
+      chapter: 1031,
+      value: {
+        title: { it: 'Risvegliati', en: 'Awakened' },
+        body: {
+          it: 'Nel castello di [[kaido|Kaido]] lo scontro con Big Mom si mette male, così Kidd e [[trafalgar-law|Law]] giocano la carta che tenevano da parte: i loro poteri risvegliati. Law avvolge la spada nel suo potere, gliela pianta nel collo e le scarica dentro un’onda d’urto. Poi Kidd rende magnetica Big Mom stessa: [[napoleon|Napoleon]] le resta attaccato addosso, e le travi d’acciaio del castello si schiantano su di lei e la seppelliscono. Lei ne esce e si mangia un anno della propria vita per diventare ancora più grande.',
+          en: 'Inside [[kaido|Kaido]]’s castle the fight with Big Mom is going badly, so Kid and [[trafalgar-law|Law]] play the trump card they have been keeping back: their awakened powers. Law coats his sword in his power, drives it into her neck and sends a shock right through her. Then Kid makes Big Mom herself magnetic: [[napoleon|Napoleon]] sticks to her, and the castle’s steel beams slam into her and bury her. She climbs out from under them and eats a year of her own life to grow even bigger.',
+        },
+      },
+    },
     KID_AND_LAW_BRING_HER_DOWN,
     THREE_BILLION,
     THE_MAN_WITH_THE_BURN,
   ],
   'killer': [
-    WATER_TORTURE,
+    CAUGHT_AGAIN,
+    UNDER_THE_WATER,
     NO_ALLIANCE,
     APOOS_BETRAYAL,
     A_SCORE_WITH_APOO,
@@ -1781,7 +1830,7 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Una chiamata segreta', en: 'A secret call' },
         body: {
-          it: 'Dopo la Reverie, su una nave della Marina, [[koby|Kobi]] parla in privato al lumacofono con X Drake, capitano della SWORD, l’unità speciale della Marina: Drake è sempre stato dalla loro parte. Drake gli riferisce che [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]] hanno stretto un’alleanza, e Kobi ne resta sconvolto. Poi gli dice che a Wano sono arrivati agenti del CP0.',
+          it: 'Dopo la Reverie, su una nave della Marina, [[koby|Kobi]] parla in privato al lumacofono con X Drake, capitano dello SWORD, l’unità speciale della Marina: Drake è sempre stato dalla loro parte. Drake gli riferisce che [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]] hanno stretto un’alleanza, e Kobi ne resta sconvolto. Poi gli dice che a Wano sono arrivati agenti del CP0.',
           en: 'After the Levely, aboard a Marine ship, [[koby|Koby]] speaks in private over a Den Den Mushi with X Drake, captain of SWORD, the Marines’ special unit: Drake has been on their side all along. Drake tells him that [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]] have formed an alliance, and Koby is shocked. Then he tells him that CP0 agents have arrived in Wano.',
         },
       },
@@ -1790,6 +1839,17 @@ export const wanoChronicles = {
     THE_TRAITOR,
     THE_ANTIDOTE,
     AGAINST_CP0,
+    {
+      episode: 1069,
+      chapter: 1042,
+      value: {
+        title: { it: 'Contro l’agente', en: 'Against the agent' },
+        body: {
+          it: 'Un agente del CP0 ha l’ordine di uccidere [[monkey-d-luffy|Rufy]] nel mezzo del suo scontro con [[kaido|Kaido]]. Drake lo ha seguito per il castello, e prima che l’agente raggiunga il tetto lo trafigge alle spalle con la spada. L’agente risponde con un solo Shigan alla gola, e Drake cade. Poi sale sul tetto e afferra Rufy proprio mentre lui e Kaido si scontrano, e il colpo di Kaido va a segno.',
+          en: 'An agent of CP0 has been ordered to kill [[monkey-d-luffy|Luffy]] in the middle of his fight with [[kaido|Kaido]]. Drake has followed him through the castle, and before the agent can reach the roof Drake runs him through from behind with his sword. The agent answers with a single Shigan to the throat, and Drake goes down. Then he climbs on to the roof and grabs Luffy just as Luffy and Kaido clash, and Kaido’s blow lands.',
+        },
+      },
+    },
     THE_ONE_PER_CENT,
   ],
 } satisfies Record<string, Timeline<Story>>

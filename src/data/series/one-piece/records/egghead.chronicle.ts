@@ -174,6 +174,36 @@ const THE_PRINCE_SAYS_NO: Timeline<Story> = [
   },
 ]
 
+/** Bonney finds Kuma's memories and Vegapunk keeps his promise: Vegapunk, Bonney. */
+const A_PROMISE_TO_KUMA: Timeline<Story> = [
+  {
+    episode: 1104,
+    chapter: 1072,
+    value: {
+      title: { it: 'Una promessa a Kuma', en: 'A promise to Kuma' },
+      body: {
+        it: 'Bonney insegue Vegapunk per il Labophase e pretende che annulli quello che ha fatto a [[bartholomew-kuma|Kuma]]. Lui risponde che non si può, ma che aveva un motivo. Lei lo inganna trasformandosi in una bambina, poi lo attacca nella sua versione futura e lo trasforma in un bambino piccolo. Anche stretto nella sua presa, lui non le dice perché ha tolto a Kuma la sua volontà: l’ha promesso a Kuma. Bonney lo scaraventa via e trova una porta, dietro cui c’è una bolla a forma di zampa, e Vegapunk la avverte di non toccarla.',
+        en: 'Bonney chases Vegapunk through the Labophase, demanding that he undo what he did to [[bartholomew-kuma|Kuma]]. He says it cannot be undone, but that he had a reason. She tricks him by turning herself into a child, then strikes as a future version of herself and turns him into a little boy. Even caught in her grip, he will not tell her why he took Kuma’s will: he promised Kuma. Bonney throws him aside and finds a door, behind which waits a bubble shaped like a paw, and Vegapunk warns her not to touch it.',
+      },
+    },
+  },
+]
+
+/** Saturn lands on Egghead and takes Bonney in his hand: Saturn, Bonney. */
+const PINNED_DOWN: Timeline<Story> = [
+  {
+    episode: 1129,
+    chapter: 1095,
+    value: {
+      title: { it: 'Inchiodati a terra', en: 'Pinned down' },
+      body: {
+        it: 'Saturn si riprende i Pacifista sottraendoli a [[vegapunk|Vegapunk]] e ordina loro di fermarsi, poi compare su Egghead in una forma per metà bestia. Vede [[monkey-d-luffy|Rufy]], nel Gear 5, cadere dal cielo, e riconosce in lui Nika. Bonney gli pianta una spada nel petto per vendicare il padre; Saturn la estrae e la ferita si richiude. La afferra, e quando [[sanji|Sanji]] interviene Saturn lo abbatte senza toccarlo e inchioda a terra tutti gli altri. Tenendo Bonney sollevata davanti ai fucili della Marina, le racconta chi era [[bartholomew-kuma|Kuma]]: un Bucaniere, di una razza che il Governo Mondiale ha braccato e ridotto in schiavitù.',
+        en: 'Saturn takes the Pacifistas back from [[vegapunk|Vegapunk]] and orders them to stand down, then appears on Egghead in a half-beast form. He sees [[monkey-d-luffy|Luffy]], in Gear 5, falling from the sky, and knows him for Nika. Bonney drives a sword into his chest to avenge her father; Saturn pulls it out and the wound closes. He grabs her, and when [[sanji|Sanji]] steps in, Saturn brings him down without touching him and pins everyone else to the ground. Holding Bonney up for the Marines to shoot, he tells her who [[bartholomew-kuma|Kuma]] was: a Buccaneer, of a race the World Government hunted down and enslaved.',
+      },
+    },
+  },
+]
+
 /** Vegapunk explains Punk Records and Bonney draws on him: Vegapunk, Bonney. */
 const PUNK_RECORDS: Timeline<Story> = [
   {
@@ -828,17 +858,7 @@ export const eggheadChronicles = {
         },
       },
     },
-    {
-      episode: 1104,
-      chapter: 1072,
-      value: {
-        title: { it: 'Una promessa a Kuma', en: 'A promise to Kuma' },
-        body: {
-          it: '[[jewelry-bonney|Bonney]] insegue Vegapunk per il Labophase e pretende che annulli quello che ha fatto a [[bartholomew-kuma|Kuma]]. Lui risponde che non si può, ma che aveva un motivo. Lei lo inganna trasformandosi in una bambina, poi lo attacca nella sua versione futura e lo trasforma in un bambino piccolo. Anche stretto nella sua presa, lui non le dice perché ha tolto a Kuma la sua volontà: l’ha promesso a Kuma. Bonney lo scaraventa via e trova una porta, dietro cui c’è una bolla a forma di zampa, e Vegapunk la avverte di non toccarla.',
-          en: '[[jewelry-bonney|Bonney]] chases Vegapunk through the Labophase, demanding that he undo what he did to [[bartholomew-kuma|Kuma]]. He says it cannot be undone, but that he had a reason. She tricks him by turning herself into a child, then strikes as a future version of herself and turns him into a little boy. Even caught in her grip, he will not tell her why he took Kuma’s will: he promised Kuma. Bonney throws him aside and finds a door, behind which waits a bubble shaped like a paw, and Vegapunk warns her not to touch it.',
-        },
-      },
-    },
+    ...A_PROMISE_TO_KUMA,
     {
       episode: 1108,
       chapter: 1076,
@@ -1004,17 +1024,7 @@ export const eggheadChronicles = {
         },
       },
     },
-    {
-      episode: 1129,
-      chapter: 1095,
-      value: {
-        title: { it: 'Inchiodati a terra', en: 'Pinned down' },
-        body: {
-          it: 'Saturn si riprende i Pacifista sottraendoli a [[vegapunk|Vegapunk]] e ordina loro di fermarsi, poi compare su Egghead in una forma per metà bestia. Vede [[monkey-d-luffy|Rufy]], nel Gear 5, cadere dal cielo, e riconosce in lui Nika. [[jewelry-bonney|Bonney]] gli pianta una spada nel petto per vendicare il padre; Saturn la estrae e la ferita si richiude. La afferra, e quando [[sanji|Sanji]] interviene Saturn lo abbatte senza toccarlo e inchioda a terra tutti gli altri. Tenendo Bonney sollevata davanti ai fucili della Marina, le racconta chi era [[bartholomew-kuma|Kuma]]: un Bucaniere, di una razza che il Governo Mondiale ha braccato e ridotto in schiavitù.',
-          en: 'Saturn takes the Pacifistas back from [[vegapunk|Vegapunk]] and orders them to stand down, then appears on Egghead in a half-beast form. He sees [[monkey-d-luffy|Luffy]], in Gear 5, falling from the sky, and knows him for Nika. [[jewelry-bonney|Bonney]] drives a sword into his chest to avenge her father; Saturn pulls it out and the wound closes. He grabs her, and when [[sanji|Sanji]] steps in, Saturn brings him down without touching him and pins everyone else to the ground. Holding Bonney up for the Marines to shoot, he tells her who [[bartholomew-kuma|Kuma]] was: a Buccaneer, of a race the World Government hunted down and enslaved.',
-        },
-      },
-    },
+    ...PINNED_DOWN,
     {
       episode: 1130,
       chapter: 1096,
@@ -1286,7 +1296,7 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Lasciatemi solo', en: 'Leave me alone' },
         body: {
-          it: 'All’ospedale generale della Marina, a GS, i membri della SWORD si stanno riprendendo, e fra loro c’è di nuovo Drake, che si sta rimettendo anche lui dopo Wano. Quando [[kujaku|Kujaku]] passa a trovarlo, Drake chiede di essere lasciato solo. Poi, come tanta gente in tutto il mondo, ascolta il messaggio che [[vegapunk|Vegapunk]] sta trasmettendo da Egghead.',
+          it: 'All’ospedale generale della Marina, a GS, i membri dello SWORD si stanno riprendendo, e fra loro c’è di nuovo Drake, che si sta rimettendo anche lui dopo Wano. Quando [[kujaku|Kujaku]] passa a trovarlo, Drake chiede di essere lasciato solo. Poi, come tanta gente in tutto il mondo, ascolta il messaggio che [[vegapunk|Vegapunk]] sta trasmettendo da Egghead.',
           en: 'At the Marines’ GS General Hospital the members of SWORD are recovering, and Drake is back among them, recovering too after Wano. When [[kujaku|Kujaku]] comes to see him, Drake asks to be left alone. Then, like people all over the world, he listens to the message [[vegapunk|Vegapunk]] is broadcasting from Egghead.',
         },
       },
@@ -1304,10 +1314,36 @@ export const eggheadChronicles = {
         },
       },
     },
+    {
+      episode: 1092,
+      chapter: 1063,
+      value: {
+        title: { it: 'Suo padre', en: 'Her father' },
+        body: {
+          it: 'Su Egghead, un Pacifista identico a [[bartholomew-kuma|Orso]] apre il fuoco su Bonney, [[monkey-d-luffy|Rufy]], [[tony-tony-chopper|TonyTony Chopper]] e [[jinbe|Jinbe]]. Quando Rufy gli si lancia contro, Bonney lo ferma e, in lacrime, dice a tutti che Orso è suo padre: non devono fargli del male. Poi il Pacifista prende la mira su di lei, e lei non si muove. Rufy corre da lei, gridandole che quello non è il vero Orso, mentre il colpo esplode.',
+          en: 'On Egghead, a Pacifista that looks just like [[bartholomew-kuma|Kuma]] opens fire on Bonney, [[monkey-d-luffy|Luffy]], [[tony-tony-chopper|Chopper]] and [[jinbe|Jinbe]]. When Luffy charges at it, Bonney stops him and, in tears, tells them that Kuma is her father: they must not hurt him. Then the Pacifista takes aim at her, and she does not move. Luffy runs to her, telling her that this is not the real Kuma, as the blast goes off.',
+        },
+      },
+    },
     ...PUNK_RECORDS,
+    ...A_PROMISE_TO_KUMA,
+    ...PINNED_DOWN,
     ...SATURNS_CONDITIONS,
     ...WHERE_HER_POWER_CAME_FROM,
     ...TWO_FISTS_OF_NIKA,
+  ],
+  'saint-charloss': [
+    {
+      episode: 1118,
+      chapter: 1084,
+      value: {
+        title: { it: 'Schiacciato', en: 'Flattened' },
+        body: {
+          it: 'Alla Reverie, Charloss fa avvolgere [[shirahoshi|Shirahoshi]] in catene da [[bartholomew-kuma|Orso]]: vuole tenerla come schiava. I suoi fratelli corrono ad aiutarla e Orso li colpisce, mentre gli altri reali scappano pur di non mettersi contro un Nobile Mondiale. Allora Sant [[donquixote-mjosgard|Myosgard]] dà a [[sai|Sai]] e [[leo|Leo]] il permesso di colpirlo. Il loro attacco congiunto schiaccia Charloss, e la gente intorno teme che sia morto. Mentre Orso si volta contro di loro, [[morley|Morley]] spunta dal terreno, lo afferra e lo porta via.',
+          en: 'At the Reverie, Charloss has [[bartholomew-kuma|Kuma]] wrap [[shirahoshi|Shirahoshi]] in chains: he means to keep her as his slave. Her brothers rush to help her and Kuma blasts them, while the other royals run rather than cross a World Noble. Then Saint [[donquixote-mjosgard|Mjosgard]] gives [[sai|Sai]] and [[leo|Leo]] leave to hit him. Their joint attack flattens Charloss, and the people around fear he is dead. As Kuma turns on them, [[morley|Morley]] rises out of the ground, grabs him and takes him away.',
+        },
+      },
+    },
   ],
   'sentomaru': [
     {
@@ -1318,6 +1354,17 @@ export const eggheadChronicles = {
         body: {
           it: 'Con il CP0 all’attacco di Egghead, Sentomaru non sa da che parte stare: gli agenti dovrebbero essere loro alleati, e i pirati i nemici. [[vegapunk|Vegapunk]] gli ricorda di averlo salvato quando era un bambino povero, e gli dice di decidere da solo. Sentomaru prende il comando dei serafini e li scaglia contro gli agenti, mentre uno di loro accompagna i pirati di Cappello di Paglia verso la Frontier Dome. Ha appena ritrovato [[monkey-d-luffy|Rufy]] quando [[rob-lucci|Lucci]] lo trafigge al petto, perché il CP0 si riprenda i serafini.',
           en: 'With CP0 attacking Egghead, Sentomaru does not know which side to take: the agents are supposed to be their allies, and pirates their enemies. [[vegapunk|Vegapunk]] reminds him that he saved him when he was a poor child, and tells him to decide for himself. Sentomaru takes command of the Seraphim and turns them on the agents, while one of them carries the Straw Hats on to the Frontier Dome. He has just met [[monkey-d-luffy|Luffy]] again when [[rob-lucci|Lucci]] stabs him through the chest, so that CP0 can take the Seraphim back.',
+        },
+      },
+    },
+    {
+      episode: 1106,
+      chapter: 1074,
+      value: {
+        title: { it: 'Cinquanta Pacifista', en: 'Fifty Pacifistas' },
+        body: {
+          it: 'Gli agenti del Governo Mondiale hanno preso il controllo della parte di Egghead dove ci sono le fabbriche e vogliono impedire la fuga di [[vegapunk|Vegapunk]], ma vengono attaccati da un nuovo modello di Pacifista, il Mark III, molto più avanzato di quelli usati nella guerra di Marineford. A mandarli è Sentomaru: si è risvegliato, gli stanno curando le ferite, e ha messo in campo tutti e cinquanta i Mark III perché Vegapunk e i pirati di Cappello di Paglia possano lasciare l’isola.',
+          en: 'Government agents have taken over the factory side of Egghead and mean to stop [[vegapunk|Vegapunk]] from escaping, but a new model of Pacifista turns on them: the Mark III, far beyond the ones used in the Summit War. Sentomaru is the one who sent it. He has woken up, his wounds are being treated, and he has put all fifty Mark IIIs into the field so that Vegapunk and the Straw Hats can get off the island.',
         },
       },
     },
@@ -1362,7 +1409,7 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Kuma se ne va', en: 'Kuma leaves' },
         body: {
-          it: 'Sull’isola Momoiro l’Armata Rivoluzionaria sta riparando [[bartholomew-kuma|Orso]], quando lui si alza da solo. Riesce a malapena a muoversi, cade e si rialza, e continua a cercare di scappare. Ivankov lo supplica di fermarsi, ma Kuma corre fino alla riva. Mentre i rivoluzionari lo inseguono, con il potere del suo frutto sparisce dall’isola, sotto gli occhi di Ivankov e di [[monkey-d-dragon|Dragon]].',
+          it: 'Sull’isola Momoiro l’Armata Rivoluzionaria sta riparando [[bartholomew-kuma|Orso]], quando lui si alza da solo. Riesce a malapena a muoversi, cade e si rialza, e continua a cercare di scappare. Ivankov lo supplica di fermarsi, ma Orso corre fino alla riva. Mentre i rivoluzionari lo inseguono, con il potere del suo frutto sparisce dall’isola, sotto gli occhi di Ivankov e di [[monkey-d-dragon|Dragon]].',
           en: 'On Momoiro Island the Revolutionary Army is repairing [[bartholomew-kuma|Kuma]] when he gets up on his own. He can barely move, falls and gets back up, and keeps trying to run. Ivankov begs him to stop, but Kuma runs to the shore. As the revolutionaries chase him, he uses his fruit’s power to vanish from the island, before the eyes of Ivankov and [[monkey-d-dragon|Dragon]].',
         },
       },

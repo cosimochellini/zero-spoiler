@@ -67,7 +67,7 @@ const SABAODY_ADMIRAL = {
 
 const SABAODY_ONE_ADMIRAL = {
   source: 'https://onepiece.fandom.com/wiki/Episode_402',
-  note: 'Chapter 510 and episode 402: Urouge’s punches and the laser, Drake knowing Kizaru’s light, Hawkins blinded, Apoo’s music taking an arm, Kizaru reforming and kicking Apoo and Drake, shooting Hawkins, the transponder snail ringing. The anime’s longer exchanges are left out. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_510',
+  note: 'Chapter 509 (pages 6–8, 13–14) / episode 402 and chapter 510 / episode 402 (Urouge page, Qref chap=509 ep=402): Urouge’s punches and the giant’s laser, Drake knowing Kizaru’s light in it, Kizaru kicking Urouge through three buildings, Hawkins blinded, Apoo’s music taking an arm, Kizaru reforming and kicking Apoo and Drake, shooting Hawkins, the transponder snail ringing. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_510',
 }
 
 const SABAODY_OX_BELL = {
@@ -82,17 +82,22 @@ const DRESSROSA_THREE_CREWS = {
 
 const DRESSROSA_KAIDO_FALLS = {
   source: 'https://onepiece.fandom.com/wiki/Episode_739',
-  note: 'Chapter 795 and episode 739: Kid reckons Luffy and Law are after Kaido, Killer is glad because their own target is Shanks; Urouge prays; a man-shaped hole and a sinking ship; Kaido of the Four Emperors. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_795',
+  note: 'Chapter 793 (page 10) / episode 736 for the meal over the news of Doflamingo’s fall (Kid, Killer, Hawkins pages, Qref name=c793), and chapter 795 / episode 739: Kid reckons Luffy and Law are after Kaido, Killer is glad because their own target is Shanks; Urouge prays; a man-shaped hole and a sinking ship; Kaido of the Four Emperors. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_795',
 }
 
 const WANO_BATHHOUSE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_932',
-  note: 'Chapter 936 (pages 10–14) and episode 932 (Hawkins and Drake pages, Qref chap=936 ep=932): the bathhouse raid for the Kozuki crescent, Nami behind Shinobu, Sanji exposed, Drake coming in, Stealth Black recognised; chapter 938 page 5 / episode 934 for the patrol after. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_936',
+  note: 'Chapter 936 (pages 10–14) and episode 932 (Hawkins and Drake pages, Qref chap=936 ep=932): the bathhouse raid for the Kozuki crescent, Nami behind Shinobu, Sanji exposed, Drake coming in, Stealth Black recognised, Sanji’s group getting away. Left out: Hawkins and Drake back on patrol (chapter 938 / episode 934, after this pair). A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_936',
 }
 
-const WANO_WATER = {
+const WANO_CAUGHT_AGAIN = {
   source: 'https://onepiece.fandom.com/wiki/Episode_942',
-  note: 'Chapter 944 (pages 11–17) and episode 942 (Kid page, Qref c944): Kid’s escape, his attack on Killer’s escort, the questions Killer cannot answer for laughing and crying, Queen’s water torture until Luffy and Hyogoro die. Killer as Kamazo against Zoro: chapters 937–938 / episodes 933–934 (Killer page). A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_944',
+  note: 'Chapter 944 (pages 11–14) and episode 942 (Kid page, Qref c944): Kid’s escape, his attack on Killer’s escort, caught again, Killer as Kamazo who cannot stop laughing (the Kid and Killer imprisoned steps, 942/944). Killer as Kamazo against Zoro: chapter 941 / episode 937. No torture in episode 942. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_944',
+}
+
+const WANO_UNDER_THE_WATER = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_943',
+  note: 'Chapter 944 (pages 15–17) and episode 943 (wiki Episode_943): the questions Killer cannot answer for laughing and crying, Queen hanging them upside down in the water until Luffy and Hyogoro die in the Sumo Inferno. The torture is adapted in episode 943, one episode after the recapture. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_944',
 }
 
 const WANO_NO_ALLIANCE = {
@@ -102,12 +107,12 @@ const WANO_NO_ALLIANCE = {
 
 const WANO_APOO_BETRAYAL = {
   source: 'https://onepiece.fandom.com/wiki/Episode_955',
-  note: 'Chapter 954 (pages 4–6) and episode 955 (Hawkins page, Qref name=c954): Drake’s secret help, Law cutting Hawkins up, Hawkins’s account of Apoo setting up the alliance for Kaido, Kid and Killer beaten, his own submission. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_954',
+  note: 'Chapter 954 (pages 4–6) and episode 955 (Hawkins page, Qref name=c954): Law freed by someone unseen (Drake is revealed as the helper only at 1001/990), Law cutting Hawkins up, Hawkins’s account of Apoo setting up the alliance for Kaido, Kid and Killer beaten, his own submission. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_954',
 }
 
 const WANO_LIVE_FLOOR = {
-  source: 'https://onepiece.fandom.com/wiki/Episode_985',
-  note: 'Chapter 980 and episode 985 (Kid and Apoo pages): the Kid Pirates in disguise, Luffy and Zoro’s commotion, Kid striking Apoo for revenge, Killer failing to stop him, Apoo hitting back. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_980',
+  source: 'https://onepiece.fandom.com/wiki/Episode_987',
+  note: 'Chapter 980 / episode 985 and chapter 981 / episode 987 (Kid and Apoo pages, wiki Chapter_981 and Episode_987): the Kid Pirates in disguise, Kid hitting and grabbing Apoo over the betrayal, Apoo’s answer about pirate alliances and his attack, Queen’s leave to kill them, Killer’s SMILE mentioned among the Beasts Pirates. Apoo hits back only at 987/981, so the story sits there. Left out: Orochi’s offer behind Killer’s SMILE (told by Apoo in the anime only; in chapter 981 a Beasts Pirate just says he ate one). A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_981',
 }
 
 const WANO_TRAITOR = {
@@ -1395,33 +1400,33 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'charlotte-linlin': {
-    786: {
+    '786': {
       source: 'https://onepiece.fandom.com/wiki/Episode_786',
       note: "Threshold entry, matching the issue's candidate exactly. The long summary ends with Big Mom asking her singers how long until the Tea Party (three days), confirming Sanji's arrival, checking on the cake ingredients, and hearing that Luffy is in her territory.",
     },
-    789: {
+    '789': {
       source: 'https://onepiece.fandom.com/wiki/Episode_789',
       note: "Corrected from the candidate episode 790 by an independent second pass: the rampage, the son's death, and Jinbe calming her with living croquembouche are all Episode 789's content — Episode 790 covers Jinbe's own backstory and the Sanji Retrieval Team reaching the island instead, and adds nothing to this story. The son is left unnamed (no `charlotte-moscato` record exists in the archive).",
     },
-    835: {
+    '835': {
       source: 'https://onepiece.fandom.com/wiki/Episode_835',
       note: "Matches the issue's candidate exactly. Luffy shows Big Mom the reassembled portrait pieces and she unleashes the scream that incapacitates the hall — confirmed within 835. `carmel` is not filed until episode 836, so the portrait's subject is never named.",
     },
-    838: {
+    '838': {
       source: 'https://onepiece.fandom.com/wiki/Episode_838',
       note: "Matches the issue's candidate exactly. The flashback (started 836) resolves by 838's end: Carmel, the other children and the table vanish without explanation the night before the planned sale, and Streusen seizes the opportunity to shape Linlin's ambitions. Second pass: the story originally stated the sale to Cipher Pol as the confirmed cause, but the source (episode 837) leaves the disappearance itself unexplained — the sale was only the plan for the following day, and the Charlotte Linlin wiki page itself calls it a mysterious disappearance; corrected to match. #409 audit: Episode 837 has Carmel take the children from Elbaph to another island, where the giants build a new Sheep's House, before the birthday; the story now says so.",
     },
-    887: {
+    '887': {
       source: 'https://onepiece.fandom.com/wiki/Episode_887',
       note: 'Episode 887 and chapter 907: Big Mom calls Kaido to say she is going to Wano for Luffy’s head, Kaido objects with his own grudge, she insists they cooperate as in the old days (the episode summary has her propose an alliance), and New Marineford intercepts the call. https://onepiece.fandom.com/wiki/Chapter_907',
     },
-    946: {
+    '946': {
       source: 'https://onepiece.fandom.com/wiki/Episode_946',
       note: "Matches the issue's candidate exactly. Queen's dive-bomb strike to Big Mom's head at the quarry, after the failed oshiruko search and the chase through the Prisoner Mines, restores her memory within 946. Second pass: the story originally opened with her fall from Onigashima as the cause of her amnesia, but per the Wano Country Arc summary she lost her memory falling into the sea when King's attack sent the Queen Mama Chanter down before it ever reached Wano — corrected to match.",
     },
-    1067: {
+    '1067:1040': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1067',
-      note: "Matches the issue's candidate exactly. Kid and Law's combined strike defeats Big Mom and drops her into Onigashima's exposed magma chamber within 1067.",
+      note: 'Chapter 1040 and episode 1067: Kid and Law bring Big Mom down with the beats both media share (the second Damned Punk, the armory bomb, her fall from Onigashima); the magma chamber is the anime’s alone, so it is left out (#2131). Pinned at chapter 1040. https://onepiece.fandom.com/wiki/Chapter_1040',
     },
   },
   'gecko-moria': {
@@ -5144,7 +5149,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1104:1072': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1104',
-      note: 'Chapter 1071–1072 and episodes 1102–1104 (Vegapunk page Qref chap=1071 ep=1102 ep2=1103; chap=1072 ep=1103 ep2=1104; Qref c1072 page 9 ep=1104): Bonney chases him demanding Kuma be restored, it cannot be undone but he had a reason; she turns herself into a child, then strikes with Distortion Future and turns him into a child with Toshi Tsuki; he will not say why because of a promise to Kuma; she throws him aside and finds the door with the bubble he warns her not to touch. The Age-Age Fruit opens at 1133/1099 and its techniques are not named. https://onepiece.fandom.com/wiki/Chapter_1072',
+      note: 'Chapter 1071–1072 and episodes 1102–1104 (Vegapunk page Qref chap=1071 ep=1102 ep2=1103; chap=1072 ep=1103 ep2=1104; Qref c1072 page 9 ep=1104): Bonney chases him demanding Kuma be restored, it cannot be undone but he had a reason; she turns herself into a child, then strikes with Distortion Future and turns him into a child with Toshi Tsuki; he will not say why because of a promise to Kuma; she throws him aside and finds the door with the bubble he warns her not to touch. The Age-Age Fruit opens at 1133/1099 and its techniques are not named. Now a shared const (#1999), A_PROMISE_TO_KUMA, filed under Vegapunk and Bonney, so it no longer links her. https://onepiece.fandom.com/wiki/Chapter_1072',
     },
     '1108:1076': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1108',
@@ -5209,7 +5214,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1129:1095': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1129',
-      note: 'Chapter 1094 (pages 11–14, 17–19) and episode 1128 (Saturn page): he overrides Vegapunk and orders the Pacifista to stand down, appears in his hybrid form, sees Luffy in Gear 5 falling and recognises Nika; Bonney stabs him for Kuma. Chapter 1095 (pages 2–9) and episode 1129 (Saturn page; Episode_1129): he pulls out the sword and heals, grabs Bonney, downs Sanji without touching him, holds the others down, holds Bonney up for the Marines, and reveals Kuma was a Buccaneer, a race the World Government hunted and enslaved. Franky knocking Luffy out of the claw’s way is left out. https://onepiece.fandom.com/wiki/Chapter_1095',
+      note: 'Chapter 1094 (pages 11–14, 17–19) and episode 1128 (Saturn page): he overrides Vegapunk and orders the Pacifista to stand down, appears in his hybrid form, sees Luffy in Gear 5 falling and recognises Nika; Bonney stabs him for Kuma. Chapter 1095 (pages 2–9) and episode 1129 (Saturn page; Episode_1129): he pulls out the sword and heals, grabs Bonney, downs Sanji without touching him, holds the others down, holds Bonney up for the Marines, and reveals Kuma was a Buccaneer, a race the World Government hunted and enslaved. Franky knocking Luffy out of the claw’s way is left out. Now a shared const (#1999), PINNED_DOWN, filed under Saturn and Bonney, so it no longer links her. https://onepiece.fandom.com/wiki/Chapter_1095',
     },
     '1130:1096': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1130',
@@ -5627,6 +5632,10 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapter 929 (pages 17–18) and episode 923 (Hawkins page, Qref chap=929 page=17-18 ep=923): Law warns Sanji that two Tobiroppo, Drake and Page One, are coming for the soba seller, with Hawkins along. Page One’s story, now a shared const (#1999) filed under Page One, Drake and Hawkins and linking none of them. https://onepiece.fandom.com/wiki/Chapter_929',
     },
     '932:936': WANO_BATHHOUSE,
+    '951:951': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_951',
+      note: 'Chapter 951 (pages 6–7) and episode 951 (Hawkins page, Qref chap=951 page=6-7 ep=951): Bepo, Shachi and Penguin freed, the straw-doll link, Law giving himself up for them and locked up in their place, Fukurokuju reporting the capture to Orochi. Left out: Drake beside Hawkins and Law’s torture (anime only), and Law’s request for silence (manga only). https://onepiece.fandom.com/wiki/Chapter_951',
+    },
     '955:954': WANO_APOO_BETRAYAL,
     '1001:990': WANO_TRAITOR,
     '1028:1011': WANO_NINETY_TWO,
@@ -5644,16 +5653,20 @@ export const CHRONICLE_SOURCES = {
     },
     '398:504': {
       source: 'https://onepiece.fandom.com/wiki/Episode_398',
-      note: 'Chapters 501–504 and episodes 394–398: the sack, the collar, the tank, Charloss’s bid, Luffy’s entrance, the collar removed (her alive step, 398/504). https://onepiece.fandom.com/wiki/Chapter_504',
+      note: 'Chapters 501–504 and episodes 394–398: the sack, the collar, the tank, Charloss’s bid, Luffy’s entrance, the collar removed (her alive step, 398/504), the Marines outside. The escape is chapter 505 / episode 399, after this pair. https://onepiece.fandom.com/wiki/Chapter_504',
     },
     '529:608': {
       source: 'https://onepiece.fandom.com/wiki/Episode_529',
-      note: 'Chapter 608 and episode 529: Camie’s home in Mermaid Cove, the Mermaid Café (her role and affiliation step, 529/608), Hatchan and Pappag’s news. https://onepiece.fandom.com/wiki/Chapter_608',
+      note: 'Chapter 608 and episode 529: Camie’s home in Mermaid Cove, the Mermaid Café (her role and affiliation step, 529/608), Hatchan and Pappag’s news, up to the surface of the cove. https://onepiece.fandom.com/wiki/Chapter_608',
     },
   },
   'capone-bege': {
     '392:498': SABAODY_ROOKIES,
     '393:499': SABAODY_NOBLE,
+    '795:834': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_795',
+      note: 'Chapter 834 and episode 795 (wiki pages): Pekoms chained on the cliff, Bege with his crew, Chiffon and their son, the sharks, Pekoms’s warning about Big Mom, the shot. Left out: Bege’s words about giving Pekoms his chance (anime only) and his castle fruit (not used here). https://onepiece.fandom.com/wiki/Chapter_834',
+    },
     '829:859': {
       source: 'https://onepiece.fandom.com/wiki/Episode_829',
       note: 'Chapters 859–860 and episode 829 (Bege page): Jinbe’s meeting in the Fire Tank hideout, Luffy and Pekoms, the portrait, the scream, Caesar’s weapons, Luffy as bait, the mirror escape and the alliance ending there. https://onepiece.fandom.com/wiki/Chapter_859',
@@ -5670,11 +5683,11 @@ export const CHRONICLE_SOURCES = {
   'emporio-ivankov': {
     '438:540': {
       source: 'https://onepiece.fandom.com/wiki/Episode_438',
-      note: 'Chapters 537–540 and episodes 435–438: Bon Clay and the poisoned Luffy, the wolves, Newkama Land (his imprisoned step is 438/541, so prison is not named). https://onepiece.fandom.com/wiki/Chapter_540',
+      note: 'Chapters 537–540 and episodes 435–438: Bon Clay and the poisoned Luffy, the wolves’ attack (who downs the wolves is left out), Newkama Land (his imprisoned step is 438/541, so prison is not named). https://onepiece.fandom.com/wiki/Chapter_540',
     },
     '441:540': {
       source: 'https://onepiece.fandom.com/wiki/Episode_441',
-      note: 'Chapter 540 and episode 441 (Ivankov page): Luffy alive, Dragon’s son, the Revolutionary Army (his affiliation step, 441/540). His hormones are left out (fruit step 440/543 told later). https://onepiece.fandom.com/wiki/Chapter_540',
+      note: 'Chapter 540 and episode 441 (Ivankov page): Luffy alive, Dragon’s son, the Revolutionary Army (his affiliation step, 441/540), three of them racing across level 5 (Inazuma unnamed: his gate is 438/541). His hormones are left out (fruit step 440/543 told later). https://onepiece.fandom.com/wiki/Chapter_540',
     },
     '451:548': {
       source: 'https://onepiece.fandom.com/wiki/Episode_451',
@@ -5709,19 +5722,28 @@ export const CHRONICLE_SOURCES = {
     '739:795': DRESSROSA_KAIDO_FALLS,
     '779:824': {
       source: 'https://onepiece.fandom.com/wiki/Episode_779',
-      note: 'Chapter 824 and episode 779: the drunk Kaido raging over Doflamingo’s capture, his threat to the Worst Generation, Kid beaten in a cell (his imprisoned step, 779/824). The SMILE lament is left out (its staging differs). https://onepiece.fandom.com/wiki/Chapter_824',
+      note: 'Chapter 824 and episode 779: the drunk Kaido raging over Doflamingo’s capture, his threat to the Worst Generation, Kid beaten in a cell, held with no sentence (his captured step, 779/824, #1554). The SMILE lament is left out (its staging differs). https://onepiece.fandom.com/wiki/Chapter_824',
     },
     '929:934': {
       source: 'https://onepiece.fandom.com/wiki/Episode_929',
       note: 'Chapter 924 (pages 14–15) / episode 916, chapter 926 / episode 919, chapter 928 / episode 923 and chapter 934 (page 12) / episode 929 (Kid page): the neighbouring cells, the work contest, the guard and his hippo, the argument over Kaido, the escape news (his alive step, 929/934). https://onepiece.fandom.com/wiki/Chapter_934',
     },
-    '942:944': WANO_WATER,
+    '942:944': WANO_CAUGHT_AGAIN,
+    '943:944': WANO_UNDER_THE_WATER,
     '950:950': WANO_NO_ALLIANCE,
     '955:954': WANO_APOO_BETRAYAL,
-    '985:980': WANO_LIVE_FLOOR,
-    '1067': {
+    '987:981': WANO_LIVE_FLOOR,
+    '1026:1009': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1026',
+      note: 'Chapter 1009 (pages 7–19) and episodes 1025–1026 (Kid page, Qref chap=1009 ep=1025): the combined attack Zoro blocks, the metal box for Zeus, Prometheus cut, Napoleon chased off by Killer, the Punk Pistols, Big Mom thrown off Onigashima. Left out: Law’s boulder and her foot cut by Zoro (each in one medium only). https://onepiece.fandom.com/wiki/Chapter_1009',
+    },
+    '1056:1031': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1056',
+      note: 'Chapters 1030–1031 and episode 1056 (Kid page, Qref chap=1030 ep=1056; chap=1031 page=3-7 ep=1056): the two awakenings, K-ROOM and Shock Wille, Big Mom made magnetic, Napoleon stuck to her, the steel beams, the year of her life eaten. Left out: Kid slammed towards the Live Floor and the bleeding (manga), the souls put into the beams (not in the episode summary). https://onepiece.fandom.com/wiki/Chapter_1031',
+    },
+    '1067:1040': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1067',
-      note: 'Chapter 1040 and episode 1067 (Kid page): Kid and Law’s last combined strike drops Big Mom into the magma chamber. Big Mom’s story, moved from whole-cake.chronicle.ts to wano.chronicle.ts as a shared const (#1999) filed under Big Mom and Kid; the pair is unchanged (episode 1067, chapter derived). https://onepiece.fandom.com/wiki/Chapter_1040',
+      note: 'Chapter 1040 and episode 1067 (wiki Chapter_1040 and Episode_1067): Soul Pocus failing on Kid and Law, the silent R-ROOM, the second Damned Punk down Law’s hole, the armory and the bomb, Big Mom falling from Onigashima, the crews cheering. Left out: the magma chamber (anime only; the manga leaves her in an explosion). Big Mom’s story, a shared const (#1999) filed under Big Mom and Kid, pinned at chapter 1040 (the derived chapter for 1067 is 1041). https://onepiece.fandom.com/wiki/Chapter_1040',
     },
     '1080:1053': WANO_THREE_BILLION,
     '1083:1056': WANO_THE_BURN,
@@ -5746,9 +5768,21 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1090',
       note: 'Chapter 1061 (pages 12–13) and episode 1090 (Bonney page, Qref name=c1061): the metal shark, Jinbe’s rescue, the thanks, alone with her ship eaten, Egghead a Government island, business with its scientist (her Egghead step, 1090/1061; Vegapunk is unnamed before his gate). Her change back to adult size is left out (fruit step 1133/1099). https://onepiece.fandom.com/wiki/Chapter_1061',
     },
+    '1092:1063': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1092',
+      note: 'Chapter 1063 and episode 1092 (wiki pages): the Kuma-shaped Pacifista, Bonney stopping Luffy and telling them Kuma is her father, the laser and Luffy’s rush. Left out: the kick (anime) and the stolen clothes (manga). https://onepiece.fandom.com/wiki/Chapter_1063',
+    },
     '1097:1067': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1097',
       note: 'Chapter 1067 (pages 2–7) and episode 1097 (Bonney page): Punk Records, the satellites, the beam saber and the insects. Vegapunk’s story, now a shared const (#1999) filed under Vegapunk and Bonney. No ageing power is described before her fruit step (1133/1099). https://onepiece.fandom.com/wiki/Chapter_1067',
+    },
+    '1104:1072': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1104',
+      note: 'Chapter 1072 and episode 1104 (wiki pages): the door with the paw print and the bubble of Kuma’s memories. Vegapunk’s story A promise to Kuma, now a shared const (#1999) filed under Vegapunk and Bonney. https://onepiece.fandom.com/wiki/Chapter_1072',
+    },
+    '1129:1095': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1129',
+      note: 'Chapter 1095 and episode 1129 (wiki pages): Saturn grabs Bonney and holds her up in his hand (her captured step, 1129/1095; he throws her down at 1137/1103, her alive step, told in Where her power came from). Saturn’s story Pinned down, now a shared const (#1999) filed under Saturn and Bonney. https://onepiece.fandom.com/wiki/Chapter_1095',
     },
     '1134:1100': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1134',
@@ -5769,10 +5803,11 @@ export const CHRONICLE_SOURCES = {
     '511:594': SABAODY_OX_BELL,
     '603:677': DRESSROSA_THREE_CREWS,
     '739:795': DRESSROSA_KAIDO_FALLS,
-    '942:944': WANO_WATER,
+    '942:944': WANO_CAUGHT_AGAIN,
+    '943:944': WANO_UNDER_THE_WATER,
     '950:950': WANO_NO_ALLIANCE,
     '955:954': WANO_APOO_BETRAYAL,
-    '985:980': WANO_LIVE_FLOOR,
+    '987:981': WANO_LIVE_FLOOR,
     '1028:1011': WANO_NINETY_TWO,
     '1054:1029': WANO_LAST_DOLL,
     '1080:1053': WANO_THREE_BILLION,
@@ -5798,6 +5833,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_886',
       note: 'Chapter 907 and episode 886: the giant slave and Shirahoshi, Lucci and CP0, Neptune ready for war, Mjosgard’s spiked club and his debt to Ryugu. Left out: Vivi shielding Charloss (anime) and her “not human” line. https://onepiece.fandom.com/wiki/Chapter_907',
     },
+    '1118:1084': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1118',
+      note: 'Chapter 1084 and episode 1118 (wiki pages): Kuma chaining Shirahoshi for Charloss, her brothers blasted, the royals running, Mjosgard’s leave, Sai and Leo’s joint attack flattening him, Morley taking Kuma away. Karasu and the keys are left out. https://onepiece.fandom.com/wiki/Chapter_1084',
+    },
   },
   'scratchmen-apoo': {
     '392:498': SABAODY_ROOKIES,
@@ -5806,8 +5845,12 @@ export const CHRONICLE_SOURCES = {
     '402:510': SABAODY_ONE_ADMIRAL,
     '603:677': DRESSROSA_THREE_CREWS,
     '739:795': DRESSROSA_KAIDO_FALLS,
+    '774:821': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_774',
+      note: 'Chapter 821 and episode 774 (wiki Chapter_821 and Episode_774): Zunesha (unnamed) sinks Jack’s fleet, and in both media Scratchmen Apoo calls Kaido to report that contact with Jack is lost (his Beasts Pirates affiliation step, moved here from the filler episode 895, 774/821). The elephant’s name and Momonosuke’s order are told in the stories of their own owners. https://onepiece.fandom.com/wiki/Chapter_821',
+    },
     '955:954': WANO_APOO_BETRAYAL,
-    '985:980': WANO_LIVE_FLOOR,
+    '987:981': WANO_LIVE_FLOOR,
     '1010:997': WANO_ANTIDOTE,
     '1063:1036': WANO_AGAINST_CP0,
     '1080:1053': WANO_THREE_BILLION,
@@ -5829,6 +5872,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1100',
       note: 'Chapter 1069 (pages 12–17) and episode 1100 (Sentomaru page): Vegapunk’s reminder, the Seraphim turned on CP0, S-Snake taking the Straw Hats up, Luffy, Lucci’s stab. His security-chief step sits at 1099/1069, which no single episode tells (see the PR). https://onepiece.fandom.com/wiki/Chapter_1069',
     },
+    '1106:1074': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1106',
+      note: 'Chapter 1074 and episode 1106 (Sentomaru page, wiki pages): the Mark III Pacifista turned on the Government agents, Sentomaru awake and treated, all fifty sent so that Vegapunk and the Straw Hats can escape. Left out: the bubble shield (manga) and the light beams (anime). https://onepiece.fandom.com/wiki/Chapter_1074',
+    },
     '1125:1091': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1125',
       note: 'Chapter 1090 / episode 1124 and chapter 1091 (pages 7–13) / episode 1125 (Sentomaru page): the Pacifista on the fleet, the blocked strike, the refusal, the one hit, the beam, Kizaru taking command. https://onepiece.fandom.com/wiki/Chapter_1091',
@@ -5845,7 +5892,7 @@ export const CHRONICLE_SOURCES = {
   'shakky': {
     '392:498': {
       source: 'https://onepiece.fandom.com/wiki/Episode_392',
-      note: 'Chapter 497–498 and episode 392 (Shakky page): Hatchan’s old friend, the bar, Rayleigh gone for six months, the rookies’ count told in the shared story. https://onepiece.fandom.com/wiki/Chapter_498',
+      note: 'Chapter 497–498 and episode 392 (Shakky page): Hatchan’s old friend, the bar, the coater gone for six months (Rayleigh unnamed: his gate is 398/504), her pirate past some forty years ago, the rookies’ count told in the shared story. https://onepiece.fandom.com/wiki/Chapter_498',
     },
     '507:591': {
       source: 'https://onepiece.fandom.com/wiki/Episode_507',
@@ -5878,11 +5925,15 @@ export const CHRONICLE_SOURCES = {
     },
     '982:980': {
       source: 'https://onepiece.fandom.com/wiki/Episode_982',
-      note: 'Chapter 977 (pages 16–17) / episode 982 and chapter 978 (pages 15–17) / episode 982 (Drake page): the Tobiroppo arrive at the banquet and wait apart. The Wano shared const from #2233 (TOBIROPPO_ARRIVE), now filed under Drake too and no longer linking him. https://onepiece.fandom.com/wiki/Chapter_980',
+      note: 'Chapter 977 (pages 16–17) / episode 982 and chapter 978 (pages 15–17) / episode 982 (Drake page): the Tobiroppo arrive at the banquet and wait apart, pinned at 980 by the shared const’s threshold owners (Ulti, Black Maria, Sasaki). The Wano shared const from #2233 (TOBIROPPO_ARRIVE), now filed under Drake too and no longer linking him. https://onepiece.fandom.com/wiki/Chapter_980',
     },
     '1001:990': WANO_TRAITOR,
     '1010:997': WANO_ANTIDOTE,
     '1063:1036': WANO_AGAINST_CP0,
+    '1069:1042': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1069',
+      note: 'Chapters 1041–1042 and episodes 1068–1069 (wiki pages): the CP0 agent ordered to kill Luffy, Drake following him, the sword from behind, the Shigan to the throat, the agent grabbing Luffy as Kaido’s blow lands. The agent stays unnamed (Guernika’s gate is 1080/1053); Drake’s line about his own justice is left out (not in the episode summary). https://onepiece.fandom.com/wiki/Chapter_1042',
+    },
     '1079:1052': WANO_ONE_PER_CENT,
     '1090': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1090',
