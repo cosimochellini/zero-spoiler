@@ -26,8 +26,8 @@ const A_CLIENT_WHO_WONT_PAY: Dated<Story> = {
   value: {
     title: { it: 'Un cliente che non paga', en: 'A client who will not pay' },
     body: {
-      it: 'Mentre va al Dock 1, Iceburg, presidente della Galley-La, sente dalla sua segretaria Califa che il capitano dei Big Helmet Pirates si rifiuta di pagare le riparazioni della sua nave, e commenta che è un cliente seccante. I carpentieri della Galley-La non lasciano correre: affrontano i pirati e li battono senza alcuna fatica.',
-      en: 'On his way to Dock One, Iceburg, the president of Galley-La, hears from his secretary Kalifa that the captain of the Big Helmet Pirates refuses to pay for the repairs to his ship, and remarks what a troublesome client he is. The Galley-La shipwrights do not let it pass: they take on the pirates and beat them with ease.',
+      it: 'Mentre va al Dock 1, Iceburg sente da Califa che il capitano dei Big Helmet Pirates si rifiuta di pagare le riparazioni della sua nave, e commenta che è un cliente seccante. I carpentieri della Galley-La non lasciano correre: affrontano i pirati e li battono senza alcuna fatica.',
+      en: 'On his way to Dock One, Iceburg hears from Kalifa that the captain of the Big Helmet Pirates refuses to pay for the repairs to his ship, and remarks what a troublesome client he is. The Galley-La shipwrights do not let it pass: they take on the pirates and beat them with ease.',
     },
   },
 }
@@ -39,8 +39,8 @@ const AT_BLUENOS_BAR: Dated<Story> = {
   value: {
     title: { it: 'Solo una voce', en: 'Only a rumour' },
     body: {
-      it: 'Mentre l’Aqua Laguna si avvicina, Kokoro scende in città e finisce nel bar di Blueno, dove beve anche [[franky|Franky]]. Tutta la città dà ai Cappello di Paglia la colpa degli spari contro [[iceburg|Iceburg]], ma Kokoro dice a Franky che è più probabile che sia stato il Governo Mondiale, che da tempo tiene d’occhio Iceburg. Quando Franky le chiede come fa a saperlo, ammette che sono solo voci.',
-      en: 'As the Aqua Laguna approaches, Kokoro comes into town and ends up in Blueno’s bar, where [[franky|Franky]] is drinking too. The whole city blames the Straw Hats for the shooting of [[iceburg|Iceburg]], but Kokoro tells Franky that the World Government, which has long been keeping an eye on Iceburg, is more likely to blame. When Franky asks how she knows, she admits it is only rumours.',
+      it: 'Mentre l’Aqua Laguna si avvicina, Kokoro scende in città e finisce nel bar di Blueno, dove beve anche [[franky|Franky]]. Tutta la città dà ai Cappello di Paglia la colpa degli spari contro [[iceburg|Iceburg]], ma Kokoro dice a Franky che secondo lei non sono stati i pirati: è più probabile che il colpevole sia qualcun altro. Quando Franky le chiede come fa a saperlo, ammette che sono solo voci.',
+      en: 'As the Aqua Laguna approaches, Kokoro comes into town and ends up in Blueno’s bar, where [[franky|Franky]] is drinking too. The whole city blames the Straw Hats for the shooting of [[iceburg|Iceburg]], but Kokoro tells Franky she does not believe the pirates did it: someone else is more likely to blame. When Franky asks how she knows, she admits it is only rumours.',
     },
   },
 }
@@ -65,8 +65,8 @@ const THE_MASKS_COME_OFF: Dated<Story> = {
   value: {
     title: { it: 'Giù le maschere', en: 'The masks come off' },
     body: {
-      it: 'La notte dell’assalto al quartier generale della Galley-La, un uomo con una maschera da orso abbatte [[tilestone|Tilestone]] con un solo pugno, e una figura mascherata armata di frusta si sbarazza di [[peepley-lulu|Peepley Lulu]]. Due uomini mascherati si presentano a [[paulie|Pauly]] come agenti del CP9 e lo riducono a terra, ma lui gli dice che i progetti che ha in mano sono falsi. Quando [[monkey-d-luffy|Rufy]] sfonda il muro, lo bloccano a terra e lo legano insieme a Pauly. Poi, nella camera da letto di [[iceburg|Iceburg]], gli agenti si tolgono la maschera: sono [[rob-lucci|Lucci]], Kaku e Califa della Galley-La, e il barista Blueno. Mentre Kaku gli tiene il polso, Lucci ragiona ad alta voce: Cutty Flam, che è stato allievo insieme a Iceburg, è vivo, e a Water Seven si chiama [[franky|Franky]]. Il battito di Iceburg gli dà ragione.',
-      en: 'On the night Galley-La’s headquarters is attacked, a man in a bear mask fells [[tilestone|Tilestone]] with a single punch, and a masked figure with a whip gets past [[peepley-lulu|Peepley Lulu]]. Two masked men introduce themselves to [[paulie|Paulie]] as agents of CP9 and beat him down, but he tells them that the blueprints in his hands are fakes. When [[monkey-d-luffy|Luffy]] crashes through the wall, they pin him down and tie him up with Paulie. Then, in [[iceburg|Iceburg]]’s bedroom, the agents take off their masks: they are [[rob-lucci|Lucci]], Kaku and Kalifa of Galley-La, and Blueno the barkeeper. While Kaku keeps a finger on Iceburg’s pulse, Lucci reasons aloud: Cutty Flam, who was once an apprentice alongside Iceburg, is alive, and in Water Seven he goes by [[franky|Franky]]. Iceburg’s pulse proves him right.',
+      it: 'La notte dell’assalto al quartier generale della Galley-La, un uomo con una maschera da orso abbatte [[tilestone|Tilestone]] con un solo pugno, e una figura mascherata armata di frusta si sbarazza di [[peepley-lulu|Peepley Lulu]]. Due uomini mascherati si presentano a [[paulie|Pauly]] come agenti del CP9 e lo riducono a terra, ma lui gli dice che i progetti che ha in mano sono falsi. Quando [[monkey-d-luffy|Rufy]] sfonda il muro, lo bloccano a terra e lo legano insieme a Pauly. Poi, nella camera da letto di Iceburg, gli agenti si tolgono la maschera: sono [[rob-lucci|Lucci]], Kaku e Califa della Galley-La, e il barista Blueno. Mentre Kaku gli tiene il polso, Lucci ragiona ad alta voce: Cutty Flam, che è stato allievo insieme a Iceburg, è vivo, e a Water Seven si chiama [[franky|Franky]]. Il battito di Iceburg gli dà ragione.',
+      en: 'On the night Galley-La’s headquarters is attacked, a man in a bear mask fells [[tilestone|Tilestone]] with a single punch, and a masked figure with a whip makes short work of [[peepley-lulu|Peepley Lulu]]. Two masked men introduce themselves to [[paulie|Paulie]] as agents of CP9 and beat him down, but he tells them that the blueprints in his hands are fakes. When [[monkey-d-luffy|Luffy]] crashes through the wall, they pin him down and tie him up with Paulie. Then, in Iceburg’s bedroom, the agents take off their masks: they are [[rob-lucci|Lucci]], Kaku and Kalifa of Galley-La, and Blueno the barkeeper. While Kaku keeps a finger on Iceburg’s pulse, Lucci reasons aloud: Cutty Flam, who was once an apprentice alongside Iceburg, is alive, and in Water Seven he goes by [[franky|Franky]]. Iceburg’s pulse proves him right.',
     },
   },
 }
@@ -91,8 +91,8 @@ const THE_PRINCESS_UNDER_GUARD: Dated<Story> = {
   value: {
     title: { it: 'La principessa sorvegliata', en: 'The princess under guard' },
     body: {
-      it: 'Mentre il Reverie volge al termine, [[nefertari-vivi|Bibi]] è tenuta prigioniera e legata in una stanza del castello, sorvegliata da Califa, Blueno, Jabura, Kumadori e Fukuro. Bibi pretende di essere liberata. Califa le risponde che, quando la sua scomparsa sarà resa nota, passerà il resto della vita come animale da compagnia, e alla sua domanda le dice che [[shirahoshi|Shirahoshi]] è uscita illesa dalla sua disavventura. Poi [[wapol|Wapol]] sfonda il muro, Bibi gli salta in bocca, e quando gli agenti si riprendono dalla sorpresa lei è già scappata.',
-      en: 'As the Reverie draws to a close, [[nefertari-vivi|Vivi]] is held prisoner, tied up in a room of the castle, guarded by Kalifa, Blueno, Jabra, Kumadori and Fukurou. Vivi demands to be let go. Kalifa tells her that once her disappearance is announced, she will live out the rest of her life as a pet, and when Vivi asks, tells her that [[shirahoshi|Shirahoshi]] came through her ordeal unhurt. Then [[wapol|Wapol]] crashes through the wall, Vivi jumps into his mouth, and by the time the agents get over their surprise she has escaped.',
+      it: 'Mentre il Reverie volge al termine, [[nefertari-vivi|Bibi]] è tenuta prigioniera e legata in una stanza del castello, sorvegliata da agenti tra cui Califa, Blueno, Jabura, Kumadori e Fukuro. Bibi pretende di essere liberata, ma gli agenti le dicono che sparirà e passerà il resto della vita nelle mani di un Nobile Mondiale. Poi [[wapol|Wapol]] sfonda il muro, Bibi se ne va nascosta nella sua bocca, e quando gli agenti si riprendono dalla sorpresa lei è già scappata.',
+      en: 'As the Reverie draws to a close, [[nefertari-vivi|Vivi]] is held prisoner, tied up in a room of the castle and guarded by agents, among them Kalifa, Blueno, Jabra, Kumadori and Fukurou. Vivi demands to be let go, but the agents tell her that she is to disappear and end her days in the hands of a World Noble. Then [[wapol|Wapol]] bursts through the wall, Vivi slips away hidden in his mouth, and by the time the agents get over their surprise she has escaped.',
     },
   },
 }
@@ -1269,8 +1269,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Il treno senza freni', en: 'The runaway train' },
         body: {
-          it: 'Con l’Aqua Laguna ormai addosso a Water Seven, Kokoro ferma [[monkey-d-luffy|Rufy]] e [[paulie|Pauly]] prima che vengano alle mani, e si offre di guidare un treno del mare per chi vuole andare a riprendersi i compagni. È il Rocketman, un treno che una volta partito non si ferma più. Sui binari scopre che [[chimney|Chimney]] e Gonbe sono seduti sul davanti, anche se li aveva lasciati a casa, e avverte che i binari si alzeranno, ma non abbastanza da superare l’onda. Passata l’onda, riconosce [[yokozuna|Yokozuna]] in mezzo al mare. Con [[nami|Nami]] che fa da navigatrice, rimette il treno in rotta con gli Eternal Pose che puntano a ogni stazione.',
-          en: 'With the Aqua Laguna about to strike Water Seven, Kokoro stops [[monkey-d-luffy|Luffy]] and [[paulie|Paulie]] before they come to blows, and offers to drive a Sea Train for anyone who wants to go after their friends. It is the Rocketman, a train that cannot be stopped once it starts. On the rails she finds [[chimney|Chimney]] and Gonbe sitting on the front, though she had left them behind, and warns that the rails will rise, but not high enough to clear the wave. Past the wave, she spots [[yokozuna|Yokozuna]] out at sea. With [[nami|Nami]] navigating, she gets the train back on course by the Eternal Poses that point to every station.',
+          it: 'Con l’Aqua Laguna ormai addosso a Water Seven, Kokoro ferma [[monkey-d-luffy|Rufy]] e [[paulie|Pauly]] prima che vengano alle mani, e si offre di guidare un treno del mare per chi vuole andare a riprendersi i compagni. È il Rocketman, un treno che una volta partito non si ferma più. Sui binari scopre che [[chimney|Chimney]] e Gonbe sono seduti sul davanti, anche se li aveva lasciati a casa, e avverte che i binari si alzeranno, ma non abbastanza da superare l’onda. Poi [[yokozuna|Yokozuna]] salta sul davanti del treno e lo fa deragliare. Con [[nami|Nami]] che fa da navigatrice, Kokoro lo rimette in rotta con gli Eternal Pose che puntano a ogni stazione, e convince Yokozuna a unirsi a loro: anche [[franky|Franky]] è stato portato via, come [[tom|Tom]].',
+          en: 'With the Aqua Laguna about to strike Water Seven, Kokoro stops [[monkey-d-luffy|Luffy]] and [[paulie|Paulie]] before they come to blows, and offers to drive a Sea Train for anyone who wants to go after their friends. It is the Rocketman, a train that cannot be stopped once it starts. On the rails she finds [[chimney|Chimney]] and Gonbe sitting on the front, though she had left them behind, and warns that the rails will rise, but not high enough to clear the wave. Then [[yokozuna|Yokozuna]] leaps onto the front of the train and knocks it off the rails. With [[nami|Nami]] navigating, Kokoro gets it back on course by the Eternal Poses that point to every station, and talks Yokozuna into joining them: [[franky|Franky]] has been taken away, just like [[tom|Tom]].',
         },
       },
     },
@@ -1338,14 +1338,15 @@ export const waterSevenChronicles = {
         },
       },
     },
+    THE_MASKS_COME_OFF,
     {
       episode: 250,
       chapter: 357,
       value: {
         title: { it: 'Il primo allievo di Tom', en: 'Tom’s first apprentice' },
         body: {
-          it: 'Anni prima, Iceburg è uno dei due allievi di [[tom|Tom]] a Tom’s Workers, sempre a litigare con il più giovane Cutty Flam, di cui prende a martellate le navi da guerra: dice che, in mani sbagliate, potrebbero fare del male. Mentre Tom costruisce il treno del mare, Iceburg ci lavora con lui. Il giorno in cui Tom deve essere prosciolto, le navi di Cutty Flam attaccano la nave giudiziaria, e tutti e tre vengono arrestati. Tom si prende la colpa da solo per salvare i suoi allievi, e viene portato via sul treno che ha costruito.',
-          en: 'Years earlier, Iceburg is one of [[tom|Tom]]’s two apprentices at Tom’s Workers, forever quarrelling with the younger Cutty Flam, whose warships he smashes with a hammer: in the wrong hands, he says, they could hurt people. While Tom builds the Sea Train, Iceburg works on it with him. On the day Tom is to be cleared, Cutty Flam’s ships attack the judicial ship, and all three of them are arrested. Tom takes the blame alone to save his apprentices, and is taken away on the train he built.',
+          it: 'Anni prima, Iceburg è uno dei due allievi di [[tom|Tom]] a Tom’s Workers, sempre a litigare con il più giovane Cutty Flam, di cui prende a colpi le navi da guerra: dice che, in mani sbagliate, potrebbero fare del male. Mentre Tom costruisce il treno del mare, Iceburg ci lavora con lui. Il giorno in cui Tom deve essere prosciolto, le navi di Cutty Flam attaccano la nave giudiziaria, e tutti e tre vengono arrestati. Tom si prende la colpa da solo per salvare i suoi allievi, e viene portato via sul treno che ha costruito.',
+          en: 'Years earlier, Iceburg is one of [[tom|Tom]]’s two apprentices at Tom’s Workers, forever quarrelling with the younger Cutty Flam, whose warships he pounds: in the wrong hands, he says, they could hurt people. While Tom builds the Sea Train, Iceburg works on it with him. On the day Tom is to be cleared, Cutty Flam’s ships attack the judicial ship, and all three of them are arrested. Tom takes the blame alone to save his apprentices, and is taken away on the train he built.',
         },
       },
     },
@@ -1358,8 +1359,8 @@ export const waterSevenChronicles = {
           en: 'What Robin told him',
         },
         body: {
-          it: 'Dopo la notte dell’assalto, gli agenti lasciano Iceburg e [[paulie|Pauly]] legati nella casa in fiamme, e [[tony-tony-chopper|Chopper]] li porta fuori. Quando Iceburg si sveglia, chiede di parlare da solo con [[nami|Nami]], e le racconta cosa gli ha detto [[nico-robin|Nico Robin]] quella notte, quando lui le ha detto che i progetti erano falsi e che sarebbe morto piuttosto che consegnare quelli veri. Il CP9 le ha posto due condizioni: far ricadere sui Cappello di Paglia la colpa dell’attentato, e poi consegnarsi al Governo e obbedirgli. In cambio, i suoi compagni sarebbero potuti andarsene sani e salvi; altrimenti il CP9 avrebbe scatenato contro di loro un Buster Call. Iceburg ha preso la pistola, ma non ha potuto premere il grilletto. Nami è felice: Robin non li ha traditi.',
-          en: 'After the night of the attack, the agents leave Iceburg and [[paulie|Paulie]] tied up in the burning house, and [[tony-tony-chopper|Chopper]] carries them out. When Iceburg wakes, he asks to speak to [[nami|Nami]] alone, and tells her what [[nico-robin|Nico Robin]] told him that night, after he said the blueprints were fakes and that he would die before handing over the real ones. CP9 gave her two conditions: pin the attack on the Straw Hats, then give herself up to the Government and obey it. In exchange, her crewmates could leave safely; otherwise CP9 would turn a Buster Call on them. Iceburg picked up the pistol, but could not pull the trigger. Nami is glad: Robin has not betrayed them.',
+          it: 'Dopo la notte dell’assalto, gli agenti lasciano Iceburg e [[paulie|Pauly]] legati nella casa in fiamme, e [[tony-tony-chopper|Chopper]] li porta fuori. Quando Iceburg si sveglia, chiede di parlare da solo con [[nami|Nami]], e le racconta cosa gli ha detto [[nico-robin|Nico Robin]] quella notte, quando lui le ha detto che i progetti erano falsi e che sarebbe morto piuttosto che consegnare quelli veri. Il CP9 le ha posto due condizioni: far ricadere sui Cappello di Paglia la colpa dell’attentato, e poi consegnarsi al Governo e obbedirgli. In cambio, i suoi compagni sarebbero potuti andarsene sani e salvi; altrimenti il CP9 avrebbe scatenato contro di loro un Buster Call.  Nami è felice: Robin non li ha traditi.',
+          en: 'After the night of the attack, the agents leave Iceburg and [[paulie|Paulie]] tied up in the burning house, and [[tony-tony-chopper|Chopper]] carries them out. When Iceburg wakes, he asks to speak to [[nami|Nami]] alone, and tells her what [[nico-robin|Nico Robin]] told him that night, after he said the blueprints were fakes and that he would die before handing over the real ones. CP9 gave her two conditions: pin the attack on the Straw Hats, then give herself up to the Government and obey it. In exchange, her crewmates could leave safely; otherwise CP9 would turn a Buster Call on them.  Nami is glad: Robin has not betrayed them.',
         },
       },
     },
@@ -1369,8 +1370,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Il ritorno di Cutty Flam', en: 'Cutty Flam comes back' },
         body: {
-          it: 'Anni dopo che Tom è stato portato via, Iceburg è il sindaco di Water Seven quando la sua segretaria, [[kalifa|Califa]], gli annuncia un visitatore che si fa chiamare Cutty Flam. Quella notte i due si incontrano. Cutty Flam, con un corpo nuovo, gli rimprovera di lavorare per il Governo che ha ucciso Tom; Iceburg gli risponde che sono state le sue navi a dare al Governo la scusa, e che non l’ha mai perdonato. Poi gli consegna i progetti di Pluton, gli dice di dimenticare il nome Cutty Flam, che per tutti è morto, e di lasciare l’isola con quei documenti. Piangendo, gli dice che è felice di saperlo vivo. Franky si rifiuta di andarsene.',
-          en: 'Years after Tom was taken away, Iceburg is the mayor of Water Seven when his secretary, [[kalifa|Kalifa]], announces a visitor who calls himself Cutty Flam. That night the two meet. Cutty Flam, in a new body, blames him for working for the Government that killed Tom; Iceburg answers that it was his ships that gave the Government its excuse, and that he has never forgiven him. Then he hands him the blueprints of Pluton, tells him to drop the name Cutty Flam, since as far as anyone knows he is dead, and to leave the island with them. In tears, he says he is glad Franky is alive. Franky refuses to leave.',
+          it: 'Anni dopo che Tom è stato portato via, Iceburg è il sindaco di Water Seven quando la sua segretaria, [[kalifa|Califa]], gli annuncia un visitatore che si fa chiamare Cutty Flam. Quella notte i due si incontrano. Cutty Flam, con un corpo nuovo, gli rimprovera di lavorare per il Governo dopo quello che ha fatto a Tom; Iceburg gli risponde che sono state le sue navi a dare al Governo la scusa, e che non l’ha mai perdonato. Poi gli consegna i progetti di Pluton, gli dice di dimenticare il nome Cutty Flam, che per tutti è morto, e di lasciare l’isola con quei documenti. Piangendo, gli dice che è felice di saperlo vivo. Franky si rifiuta di andarsene.',
+          en: 'Years after Tom was taken away, Iceburg is the mayor of Water Seven when his secretary, [[kalifa|Kalifa]], announces a visitor who calls himself Cutty Flam. That night the two meet. Cutty Flam, in a new body, blames him for working for the Government after what it did to Tom; Iceburg answers that it was his ships that gave the Government its excuse, and that he has never forgiven him. Then he hands him the blueprints of Pluton, tells him to drop the name Cutty Flam, since as far as anyone knows he is dead, and to leave the island with them. In tears, he says he is glad Franky is alive. Franky refuses to leave.',
         },
       },
     },
@@ -1416,13 +1417,13 @@ export const waterSevenChronicles = {
       },
     },
     {
-      episode: 232,
+      episode: 233,
       chapter: 328,
       value: {
         title: { it: 'Irreparabile', en: 'Beyond repair' },
         body: {
-          it: 'Kaku torna dalla Going Merry con il suo verdetto. Quando [[monkey-d-luffy|Rufy]] offre tutti i soldi che vogliono per ripararla, Kaku gli dice che crede alle loro avventure, perché le ferite della nave lo dimostrano: è un miracolo che sia arrivata fino a Water Seven. Ma la chiglia è spezzata, nemmeno la Galley-La può ripararla, e la nave non arriverebbe mai alla prossima isola.',
-          en: 'Kaku comes back from the Going Merry with his verdict. When [[monkey-d-luffy|Luffy]] offers as much money as they want to repair her, Kaku tells him that he believes their adventures, because the ship’s scars prove them: it is a miracle she made it to Water Seven at all. But her keel is broken, not even Galley-La can repair her, and she would never reach the next island.',
+          it: 'Kaku torna dalla Going Merry con il suo verdetto. Quando [[monkey-d-luffy|Rufy]] offre tutti i soldi che vogliono per ripararla, Kaku gli dice che è un miracolo che sia arrivata fino a Water Seven. Ma la chiglia è spezzata, nemmeno la Galley-La può ripararla, e la nave non arriverebbe mai alla prossima isola.',
+          en: 'Kaku comes back from the Going Merry with his verdict. When [[monkey-d-luffy|Luffy]] offers as much money as they want to repair her, Kaku tells him that it is a miracle she made it to Water Seven at all. But her keel is broken, not even Galley-La can repair her, and she would never reach the next island.',
         },
       },
     },
@@ -1462,7 +1463,7 @@ export const waterSevenChronicles = {
     },
     TOGETHER_AGAIN,
     {
-      episode: 286,
+      episode: 287,
       chapter: 402,
       value: {
         title: { it: 'Una giraffa nella torre', en: 'A giraffe in the tower' },
@@ -1506,13 +1507,13 @@ export const waterSevenChronicles = {
       },
     },
     {
-      episode: 1104,
-      chapter: 1072,
+      episode: 1105,
+      chapter: 1073,
       value: {
         title: { it: 'Di nuovo Zoro', en: 'Zoro again' },
         body: {
-          it: 'Quando le difese si spengono, Kaku e gli altri agenti salgono al laboratorio con il Geppo. Lì Kaku lancia una lama d’aria contro la Thousand Sunny, e a fermarla è [[roronoa-zoro|Zoro]], seccato di essere stato svegliato. Kaku risveglia il suo frutto, sicuro che stavolta vincerà, ma Zoro, che a Wano ha già combattuto contro dei mostri, para i suoi attacchi e lo sbatte a terra. Kaku si rialza illeso, mentre i Seraphim distruggono il laboratorio. Poi [[stussy|Stussy]] lo morde sul collo, e lui si addormenta.',
-          en: 'When the defences switch off, Kaku and the other agents use Geppo to reach the laboratory. There Kaku sends a blade of air at the Thousand Sunny, and the one who stops it is [[roronoa-zoro|Zoro]], annoyed at being woken from his nap. Kaku awakens his fruit, sure that this time he will win, but Zoro, who has fought monsters in Wano, blocks his attacks and throws him down. Kaku gets up unhurt while the Seraphim wreck the laboratory. Then [[stussy|Stussy]] bites him on the neck, and he falls asleep.',
+          it: 'Quando le difese si spengono, Kaku e gli altri agenti salgono al laboratorio con il Geppo. Lì Kaku lancia una lama d’aria contro la Thousand Sunny, e a fermarla è [[roronoa-zoro|Zoro]], seccato di essere stato svegliato. Kaku risveglia il suo frutto, sicuro che stavolta vincerà, ma Zoro, che a Wano ha già combattuto contro dei mostri, para i suoi attacchi e lo sbatte a terra. Kaku si rialza illeso, mentre i Seraphim distruggono il laboratorio. Poi [[stussy|Stussy]] lo morde sul collo: lui si addormenta, e lei gli mette le manette di agalmatolite.',
+          en: 'When the defences switch off, Kaku and the other agents use Geppo to reach the laboratory. There Kaku sends a blade of air at the Thousand Sunny, and the one who stops it is [[roronoa-zoro|Zoro]], annoyed at being woken from his nap. Kaku awakens his fruit, sure that this time he will win, but Zoro, who has fought monsters in Wano, blocks his attacks and throws him down. Kaku gets up unhurt while the Seraphim wreck the laboratory. Then [[stussy|Stussy]] bites him on the neck; he falls asleep, and she locks him in seastone cuffs.',
         },
       },
     },
@@ -1527,6 +1528,28 @@ export const waterSevenChronicles = {
         },
       },
     },
+    {
+      episode: 1125,
+      chapter: 1091,
+      value: {
+        title: { it: 'In una bolla', en: 'Inside a bubble' },
+        body: {
+          it: 'Ancora su una barella dopo la sconfitta contro due Seraphim, Kaku se ne lamenta, e [[rob-lucci|Lucci]] gli dice di riposare. Poi Lucci colpisce per uccidere [[vegapunk|Vegapunk]], ma [[stussy|Stussy]] si mette in mezzo e prende il colpo al suo posto. Prima che Kaku possa fare qualcosa, [[sanji|Sanji]] lo intrappola in una bolla.',
+          en: 'Still on a stretcher after his defeat by two Seraphim, Kaku grumbles about it, and [[rob-lucci|Lucci]] tells him to rest. Then Lucci strikes to kill [[vegapunk|Vegapunk]], but [[stussy|Stussy]] leaps in the way and takes the blow. Before Kaku can do anything, [[sanji|Sanji]] traps him in a bubble.',
+        },
+      },
+    },
+    {
+      episode: 1151,
+      chapter: 1119,
+      value: {
+        title: { it: 'Non siamo amici', en: 'Not friends' },
+        body: {
+          it: 'A Egghead, [[stussy|Stussy]] libera Kaku dalla bolla in cui l’aveva intrappolato [[sanji|Sanji]], e gli offre la sua amicizia. Kaku la rifiuta: per lui era una collega da rispettare, spietata come lui, mai un’amica. Poi le dice di andarsene: quando arriverà [[rob-lucci|Lucci]], non potrà impedirgli di ucciderla per il suo tradimento.',
+          en: 'On Egghead, [[stussy|Stussy]] lets Kaku out of the bubble [[sanji|Sanji]] trapped him in, and offers him her friendship. Kaku turns her down: to him she was a colleague to respect, as cold-blooded as he is, never a friend. Then he tells her to go: when [[rob-lucci|Lucci]] comes, he will not be able to stop him from killing her for her betrayal.',
+        },
+      },
+    },
   ],
   'kalifa': [
     A_CLIENT_WHO_WONT_PAY,
@@ -1536,8 +1559,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'La segretaria di Iceburg', en: 'Iceburg’s secretary' },
         body: {
-          it: 'Al Dock 1 Califa riconosce i Cappello di Paglia per [[iceburg|Iceburg]]: sono pirati, e alcuni hanno una taglia. Quando lui dice che non ha voglia di fare gli impegni della giornata, lei li annulla tutti. Quando i pirati gli mancano di rispetto, Califa li prende a calci, e ne finisce colpito anche Iceburg, che li aveva avvertiti del suo caratterino. Dentro il cantiere racconta loro come Iceburg ha unito i cantieri della città nella Galley-La Company.',
-          en: 'At Dock One Kalifa identifies the Straw Hats for [[iceburg|Iceburg]]: they are pirates, and some of them carry bounties. When he says he does not feel like doing his duties for the day, she cancels them all. When the pirates show him too little respect, Kalifa kicks them, and Iceburg, who warned them about her temper, gets kicked as well. Inside the dock she tells them how Iceburg united the city’s shipyards into the Galley-La Company.',
+          it: 'Al Dock 1 Califa riconosce i Cappello di Paglia per [[iceburg|Iceburg]]: sono pirati, e alcuni hanno una taglia. Quando lui dice che non ha voglia di fare gli impegni della giornata, lei li annulla tutti. Quando i pirati gli mancano di rispetto, Califa li prende a calci, e ne finisce colpito anche Iceburg. Dentro il cantiere racconta loro come Iceburg ha unito i cantieri della città nella Galley-La Company.',
+          en: 'At Dock One Kalifa identifies the Straw Hats for [[iceburg|Iceburg]]: they are pirates, and some of them carry bounties. When he says he does not feel like doing his duties for the day, she cancels them all. When the pirates show him too little respect, Kalifa kicks them, and Iceburg gets kicked as well. Inside the dock she tells them how Iceburg united the city’s shipyards into the Galley-La Company.',
         },
       },
     },
@@ -1576,8 +1599,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Il covo di Franky', en: 'Franky’s hideout' },
         body: {
-          it: 'Gli agenti vanno al covo di [[franky|Franky]] a cercare i progetti. Quando Franky si lancia contro [[kalifa|Califa]], Blueno lo blocca con il Tekkai, ma Franky lo solleva da terra, e a fermarlo deve essere [[rob-lucci|Lucci]]. Più tardi Blueno tira fuori un lumacofono, e Lucci passa la cornetta a Franky: il loro capo vuole parlargli.',
-          en: 'The agents go to [[franky|Franky]]’s hideout for the blueprints. When Franky lunges at [[kalifa|Kalifa]], Blueno stops him with Tekkai, but Franky lifts him off the ground, and it is [[rob-lucci|Lucci]] who has to stop him. Later Blueno brings out a Transponder Snail, and Lucci hands Franky the receiver: their chief wants to speak to him.',
+          it: 'Gli agenti vanno al covo di [[franky|Franky]] a cercare i progetti. Quando Franky si lancia contro [[kalifa|Califa]], Blueno lo blocca con il Tekkai, ma Franky lo solleva da terra, e a fermarlo deve essere [[rob-lucci|Lucci]]. Più tardi Blueno tira fuori un lumacofono, e Lucci dice a Franky che il loro capo vuole parlargli.',
+          en: 'The agents go to [[franky|Franky]]’s hideout for the blueprints. When Franky lunges at [[kalifa|Kalifa]], Blueno stops him with Tekkai, but Franky lifts him off the ground, and it is [[rob-lucci|Lucci]] who has to stop him. Later Blueno brings out a Transponder Snail, and Lucci tells Franky that their chief wants to speak to him.',
         },
       },
     },
@@ -1619,6 +1642,17 @@ export const waterSevenChronicles = {
       },
     },
     {
+      episode: 249,
+      chapter: 357,
+      value: {
+        title: { it: 'I progetti di Pluton', en: 'The Pluton blueprints' },
+        body: {
+          it: 'Poco prima del processo, un agente del Governo Mondiale va da Tom per certi progetti. Tom dice di non saperne niente, e quando l’agente tira in ballo i suoi rapporti con Roger, gli risponde che il Governo lo sa già e lo manda via a informarsi meglio. Poi tira fuori i progetti di Pluton e li affida ai suoi allievi: ora che il Governo ne è al corrente, con lui non sono più al sicuro. [[iceburg|Iceburg]] accetta di custodirli, mentre Cutty Flam vuole costruire l’arma. Poi Tom mostra loro un avviso di taglia di [[nico-robin|Nico Robin]].',
+          en: 'Shortly before his trial, an agent of the World Government comes to see Tom about some blueprints. Tom says he knows nothing about them, and when the agent brings up his dealings with Roger, Tom tells him that the Government already knows and sends him off to look into it. Then he takes out the blueprints of Pluton and gives them to his apprentices: now that the Government knows about them, they are no longer safe with him. [[iceburg|Iceburg]] agrees to look after them, while Cutty Flam wants to build the weapon. Then Tom shows them a wanted poster of [[nico-robin|Nico Robin]].',
+        },
+      },
+    },
+    {
       episode: 250,
       chapter: 357,
       value: {
@@ -1626,6 +1660,17 @@ export const waterSevenChronicles = {
         body: {
           it: 'Il giorno in cui Tom deve essere prosciolto, le navi da guerra di Cutty Flam attaccano la nave giudiziaria, e un agente del Governo accusa Tom’s Workers. Quando Cutty Flam dice che quelle non sono navi sue, Tom spezza le manette e lo colpisce: non deve rinnegare le navi che ha costruito. Poi Tom aggredisce l’agente e i Marines gli sparano. Confessa l’attacco e chiede che il perdono guadagnato con il treno valga per quello. Così torna a dover rispondere della nave del Re dei Pirati, e dice di essere fiero di averla costruita. Solo Tom viene portato via, sul treno che ha costruito lui stesso.',
           en: 'On the day Tom is to be cleared, Cutty Flam’s warships attack the judicial ship, and an agent of the Government blames Tom’s Workers. When Cutty Flam says those are not his ships, Tom breaks his cuffs and punches him: he must not disown the ships he has built. Then Tom attacks the agent and the Marines shoot him. He confesses to the attack and asks that the pardon he earned with the train cover it instead. That leaves him to answer for the Pirate King’s ship, and he says he is proud to have built it. Only Tom is taken away, on the train he built himself.',
+        },
+      },
+    },
+    {
+      episode: 267,
+      chapter: 379,
+      value: {
+        title: { it: 'Un morso per Tom', en: 'A bite for Tom' },
+        body: {
+          it: 'Nella Torre della Giustizia, [[spandam|Spandam]], capo del CP9, si fa portare davanti i suoi due prigionieri, [[franky|Franky]] e [[nico-robin|Nico Robin]], e si prende gioco di Tom. Franky, che è stato allievo di Tom, non lo sopporta: incatenato com’è, si scaglia contro Spandam e gli morde la testa, finché uno degli agenti non lo mette a terra.',
+          en: 'In the Tower of Justice, [[spandam|Spandam]], the head of CP9, has his two prisoners, [[franky|Franky]] and [[nico-robin|Nico Robin]], brought before him, and mocks Tom. Franky, who was Tom’s apprentice, will not stand for it: chained as he is, he lunges at Spandam and bites his head, until one of the agents brings him down.',
         },
       },
     },
@@ -1648,7 +1693,7 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'L’uomo che arrestò Tom', en: 'The man who arrested Tom' },
         body: {
-          it: 'Il giorno in cui [[tom|Tom]] deve essere prosciolto, la nave giudiziaria viene attaccata dalle navi da guerra di Cutty Flam, e Spandam dà la colpa a Tom’s Workers, anche se Cutty Flam accusa proprio lui. Quando Tom si prende la colpa da solo, Cutty Flam spacca la faccia a Spandam con un fucile, e poco dopo finisce travolto dal treno che porta via Tom. Anni dopo, ormai capo del CP9, Spandam parla a [[franky|Franky]] attraverso il lumacofono di [[blueno|Blueno]], si rovescia addosso il caffè e gli rivela di essere l’uomo che arrestò Tom. Poi ordina ai suoi agenti di portargli Franky all’isola giudiziaria.',
+          it: 'Il giorno in cui [[tom|Tom]] deve essere prosciolto, la nave giudiziaria viene attaccata dalle navi da guerra di Cutty Flam, e Spandam dà la colpa a Tom’s Workers, anche se Cutty Flam accusa proprio lui. Quando Tom si prende la colpa da solo, Cutty Flam spacca la faccia a Spandam con un’arma da fuoco, e poco dopo finisce travolto dal treno che porta via Tom. Anni dopo, ormai capo del CP9, Spandam parla a [[franky|Franky]] attraverso il lumacofono di [[blueno|Blueno]], si rovescia addosso il caffè e gli rivela di essere l’uomo che arrestò Tom. Poi ordina ai suoi agenti di portargli Franky all’isola giudiziaria.',
           en: 'On the day [[tom|Tom]] is to be cleared, Cutty Flam’s warships attack the judicial ship, and Spandam blames Tom’s Workers, though Cutty Flam accuses him of it. When Tom takes the blame alone, Cutty Flam smashes Spandam’s face with a gun, and soon after is run down by the train that carries Tom away. Years later, now chief of CP9, Spandam speaks to [[franky|Franky]] over [[blueno|Blueno]]’s Transponder Snail, spills his coffee on himself and reveals that he is the man who arrested Tom. Then he orders his agents to bring Franky to the judicial island.',
         },
       },
@@ -1659,8 +1704,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Un patto tradito', en: 'A deal betrayed' },
         body: {
-          it: 'Nella Torre della Giustizia, Spandam gongola davanti a [[franky|Franky]] e [[nico-robin|Nico Robin]], ormai prigionieri. Racconta che è stato [[kuzan|Aokiji]] ad avvertirlo dell’arrivo di Robin a Water Seven, e a dargli il potere di chiamare un Buster Call; quando Robin gli chiede perché Aokiji si fidi di lui, la prende a pugni. Fa recitare a [[rob-lucci|Lucci]] il patto stretto con Robin: i Cappello di Paglia potevano lasciare Water Seven sani e salvi, e lo hanno fatto, quindi ora non sono più protetti. Robin gli dà del vigliacco. Quando Spandam insulta [[tom|Tom]], Franky gli morde la testa. Più tardi arriva una chiamata d’emergenza, rimasta senza risposta perché il suo lumacofono era staccato: i Cappello di Paglia hanno invaso l’isola, e dalla finestra Spandam vede Blueno sul tetto del tribunale.',
-          en: 'In the Tower of Justice, Spandam gloats over [[franky|Franky]] and [[nico-robin|Nico Robin]], now his prisoners. He tells them that [[kuzan|Aokiji]] warned him Robin was coming to Water Seven, and gave him the power to call a Buster Call; when Robin asks why Aokiji would trust him, he punches her. He has [[rob-lucci|Lucci]] recite the deal Robin made: the Straw Hats could leave Water Seven safely, and they have, so they are no longer protected. Robin calls him a coward. When Spandam insults [[tom|Tom]], Franky bites his head. Later an emergency call gets through, unanswered until now because his Transponder Snail was off the hook: the Straw Hats have stormed the island, and from the window Spandam sees Blueno on the courthouse roof.',
+          it: 'Nella Torre della Giustizia, Spandam gongola davanti a [[franky|Franky]] e [[nico-robin|Nico Robin]], ormai prigionieri, e quando insulta [[tom|Tom]], Franky gli morde la testa. Spandam racconta che è stato [[kuzan|Aokiji]] ad avvertirlo dell’arrivo di Robin a Water Seven, e a dargli il potere di chiamare un Buster Call; quando Robin gli chiede perché Aokiji si fidi di lui, la prende a pugni. Fa recitare a [[rob-lucci|Lucci]] il patto stretto con Robin: i Cappello di Paglia potevano lasciare Water Seven sani e salvi, e lo hanno fatto, quindi ora non sono più protetti. Più tardi arriva una chiamata d’emergenza, rimasta senza risposta perché il suo lumacofono era staccato: i Cappello di Paglia hanno invaso l’isola, e dalla finestra Spandam vede Blueno sul tetto del tribunale.',
+          en: 'In the Tower of Justice, Spandam gloats over [[franky|Franky]] and [[nico-robin|Nico Robin]], now his prisoners, and when he insults [[tom|Tom]], Franky bites his head. Spandam tells them that [[kuzan|Aokiji]] warned him Robin was coming to Water Seven, and gave him the power to call a Buster Call; when Robin asks why Aokiji would trust him, he punches her. He has [[rob-lucci|Lucci]] recite the deal Robin made: the Straw Hats could leave Water Seven safely, and they have, so they are no longer protected. Later an emergency call gets through, unanswered until now because his Transponder Snail was off the hook: the Straw Hats have stormed the island, and from the window Spandam sees Blueno on the courthouse roof.',
         },
       },
     },
@@ -1698,13 +1743,13 @@ export const waterSevenChronicles = {
       },
     },
     {
-      episode: 1120,
-      chapter: 1086,
+      episode: 746,
+      chapter: 801,
       value: {
         title: { it: 'Nel CP0', en: 'In CP0' },
         body: {
-          it: 'Due anni dopo, Spandam è un agente del CP0, al fianco di [[rob-lucci|Lucci]]. A Dressrosa i due scoprono che le armi rimaste nel porto sotterraneo dell’isola sono state rubate tutte, con ogni probabilità dall’Armata Rivoluzionaria. Più tardi, mentre il Reverie volge al termine, Spandam e altri agenti del Governo chiedono in giro se qualcuno sa dove siano [[nefertari-vivi|Bibi]] e [[sabo|Sabo]].',
-          en: 'Two years later, Spandam is an agent of CP0, at [[rob-lucci|Lucci]]’s side. At Dressrosa the two find that the weapons left in the island’s underground port have all been stolen, most likely by the Revolutionary Army. Later, as the Reverie draws to a close, Spandam and other government agents go around asking whether anyone knows where [[nefertari-vivi|Vivi]] and [[sabo|Sabo]] are.',
+          it: 'Due anni dopo Enies Lobby, Spandam è un agente del CP0, al fianco di [[rob-lucci|Lucci]]. I due sono a Dressrosa a cercare le armi portate di nascosto sull’isola, ma non ne trovano: un rapporto li informa che quelle rimaste sono state rubate tutte, con ogni probabilità dall’Armata Rivoluzionaria.',
+          en: 'Two years after Enies Lobby, Spandam is an agent of CP0, at [[rob-lucci|Lucci]]’s side. The two are on Dressrosa, looking for the weapons smuggled onto the island, but they find none: a report tells them that the weapons left there have all been stolen, most likely by the Revolutionary Army.',
         },
       },
     },
@@ -1814,7 +1859,7 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Di nuovo Robin', en: 'Robin again' },
         body: {
-          it: 'A Elbaph Sauro finge di essere crollato a terra per fare uno scherzo a [[nico-robin|Nico Robin]], e solo lei se ne accorge. La guarda da vicino e le dice che ora somiglia tutta a Olvia, e chiama il messaggio di [[vegapunk|Vegapunk]] l’eredità di Ohara. Le racconta che il fuoco dell’isola sciolse il ghiaccio e lui finì in mare. Robin gli chiede di lodarla per essere viva, e lui la abbraccia piangendo. Sauro è felice di conoscere [[monkey-d-luffy|Rufy]] e i Cappello di Paglia, gli amici che sperava lei trovasse. Poi porta [[tony-tony-chopper|Chopper]], [[lilith|Lilith]] e [[jewelry-bonney|Bonney]] alla Biblioteca del Gufo, che custodisce tutti i libri che lui e i giganti hanno salvato da Ohara, e presenta loro [[biblo|Bibelot]], il gufo che vive lì da secoli e ingrandisce i libri perché i giganti possano leggerli.',
+          it: 'Su Erbaf Sauro finge di essere crollato a terra per fare uno scherzo a [[nico-robin|Nico Robin]], e solo lei se ne accorge. La guarda da vicino e le dice che ora somiglia tutta a Olvia, e chiama il messaggio di [[vegapunk|Vegapunk]] l’eredità di Ohara. Le racconta che il fuoco dell’isola sciolse il ghiaccio e lui finì in mare. Robin gli chiede di lodarla per essere viva, e lui la abbraccia piangendo. Sauro è felice di conoscere [[monkey-d-luffy|Rufy]] e i Cappello di Paglia, gli amici che sperava lei trovasse. Poi porta [[tony-tony-chopper|Chopper]], [[lilith|Lilith]] e [[jewelry-bonney|Bonney]] alla Biblioteca del Gufo, che custodisce tutti i libri che lui e i giganti hanno salvato da Ohara, e presenta loro [[biblo|Bibelot]], il gufo che vive lì da secoli e ingrandisce i libri perché i giganti possano leggerli.',
           en: 'On Elbaph Saul pretends to have collapsed to play a joke on [[nico-robin|Nico Robin]], and only she sees through it. He takes a close look at her and tells her she looks just like Olvia now, and calls [[vegapunk|Vegapunk]]’s broadcast Ohara’s legacy. He tells her that the island’s fire melted the ice and he fell into the sea. Robin asks him to praise her for being alive, and he hugs her in tears. Saul is glad to meet [[monkey-d-luffy|Luffy]] and the Straw Hats, the friends he hoped she would find. Then he takes [[tony-tony-chopper|Chopper]], [[lilith|Lilith]] and [[jewelry-bonney|Bonney]] to the Owl Library, which holds every book he and the giants saved from Ohara, and introduces them to [[biblo|Biblo]], the owl who has lived there for centuries and makes books bigger so that giants can read them.',
         },
       },
@@ -1825,7 +1870,7 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'L’Harley', en: 'The Harley' },
         body: {
-          it: 'Sauro mostra a [[nico-robin|Nico Robin]] e [[tony-tony-chopper|Chopper]] l’Harley, un libro di miti e leggende di Elbaph. Spiega che la storia è divisa in tre capitoli, e che il terzo racconta il mondo di oggi e quello che deve ancora accadere. Le leggende di Nika, aggiunge, sono sparse in tutto il mondo, e hanno una sola cosa in comune: lui compare sempre ridendo a un certo ritmo, che Sauro si mette a imitare. Poi lascia che Robin lo legga.',
+          it: 'Sauro mostra a [[nico-robin|Nico Robin]] e [[tony-tony-chopper|Chopper]] l’Harley, un libro di miti e leggende di Erbaf. Spiega che la storia è divisa in tre capitoli, e che il terzo racconta il mondo di oggi e quello che deve ancora accadere. Le leggende di Nika, aggiunge, sono sparse in tutto il mondo, e hanno una sola cosa in comune: lui compare sempre ridendo a un certo ritmo, che Sauro si mette a imitare. Poi lascia che Robin lo legga.',
           en: 'Saul shows [[nico-robin|Nico Robin]] and [[tony-tony-chopper|Chopper]] the Harley, a book of Elbaph’s myths and legends. He explains that the tale comes in three chapters, and that the third describes the world today and what is yet to come. Legends of Nika, he adds, are scattered all over the world, and have one thing in common: he always appears laughing to a certain rhythm, which Saul starts to imitate. Then he lets Robin read it.',
         },
       },

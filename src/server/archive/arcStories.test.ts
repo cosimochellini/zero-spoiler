@@ -243,8 +243,8 @@ describe('an arc page’s stories', () => {
     const sent = arcBands('enies-lobby-arc', r)?.stories
 
     expect(sent?.entries).toHaveLength(CHRONICLE_OPEN)
-    // Episodes 264–273 (One Piece Wiki): the gate, CP9 in the tower, the
-    // courthouse roof. Ties keep the archive's order.
+    // Episodes 264–272 (One Piece Wiki): the gate, CP9 in the tower, the
+    // courthouse. Ties keep the archive's order.
     expect(
       stories
         .slice(0, 10)
@@ -256,13 +256,13 @@ describe('an arc page’s stories', () => {
       '264 Over the fence',
       '264 Too many dead',
       '266 Pinning a giant',
+      '267 A bite for Tom',
       '267 A giant on a rope',
       '267 In command',
       '270 Go on without me',
       '271 Together again',
       '272 A deal betrayed',
       '272 As far as the courthouse',
-      '273 One step higher',
     ])
   })
 

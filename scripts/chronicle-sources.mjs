@@ -5204,7 +5204,7 @@ export const CHRONICLE_SOURCES = {
     },
     '240:339': {
       source: 'https://onepiece.fandom.com/wiki/Episode_240',
-      note: 'Shared by Kokoro and Blueno (#1999). Chapter 339 and episode 240: Kokoro in Blueno’s bar with Franky, the city blaming the Straw Hats, her suspicion of the World Government, “only rumours”. The CP9 name Kokoro uses in the episode is left out; the chapter has the World Government. https://onepiece.fandom.com/wiki/Chapter_339',
+      note: 'Shared by Kokoro and Blueno (#1999). Chapter 339 and episode 240: Kokoro in Blueno’s bar with Franky, the city blaming the Straw Hats, her doubt that the pirates did it, “only rumours”. Whom she suspects differs: the World Government, which has been stalking Iceburg, in the chapter, and CP9, who never show themselves, in the episode. Both are left out (CP9 is gated too), so the story says “someone else”. https://onepiece.fandom.com/wiki/Chapter_339',
     },
     '256:358': {
       source: 'https://onepiece.fandom.com/wiki/Episode_256',
@@ -5212,7 +5212,7 @@ export const CHRONICLE_SOURCES = {
     },
     '263:375': {
       source: 'https://onepiece.fandom.com/wiki/Episode_263',
-      note: 'Chapters 364–375 and episodes 255–263: Kokoro stops Paulie and Luffy, the Rocketman, Chimney and Gonbe on the front, the rails that will not rise enough, Yokozuna spotted, the Eternal Poses and Nami navigating. Enies Lobby is not named (it opens at 264/376). https://onepiece.fandom.com/wiki/Chapter_375',
+      note: 'Chapters 364–375 and episodes 255–263: Kokoro stops Paulie and Luffy, the Rocketman, Chimney and Gonbe on the front, the rails that will not rise enough, Yokozuna jumping onto the train and derailing it, the Eternal Poses and Nami navigating, Kokoro telling Yokozuna that Franky has been taken like Tom and Yokozuna joining (chapter 375, episode 263). Enies Lobby is not named (it opens at 264/376). https://onepiece.fandom.com/wiki/Chapter_375',
     },
     '285:400': {
       source: 'https://onepiece.fandom.com/wiki/Episode_285',
@@ -5230,7 +5230,7 @@ export const CHRONICLE_SOURCES = {
   'iceburg': {
     '230:327': {
       source: 'https://onepiece.fandom.com/wiki/Episode_230',
-      note: 'Shared with Kalifa and Iceburg (#1999). Chapter 323 and episodes 229–230: on his way to Dock One Iceburg hears from Kalifa that Mikazuki of the Big Helmet Pirates will not pay, calls him troublesome, and the shipwrights beat the pirates (Iceburg’s page cites chapter 323 with episodes 229–230). Mikazuki and Paulie are left unnamed (Paulie opens at 232). The story declares chapter 327, the two records’ chapter. https://onepiece.fandom.com/wiki/Chapter_323',
+      note: 'Shared with Kalifa and Iceburg (#1999). Chapter 323 and episodes 229–230: on his way to Dock One Iceburg hears from Kalifa that Mikazuki of the Big Helmet Pirates will not pay, calls him troublesome, and the shipwrights beat the pirates (Iceburg’s page cites chapter 323 with episodes 229–230). Mikazuki and Paulie are left unnamed (Paulie opens at 232). Iceburg’s role as president and Kalifa’s as secretary open at 231/327, so neither is named here. The story declares chapter 327, the two records’ chapter. https://onepiece.fandom.com/wiki/Chapter_323',
     },
     '233:328': {
       source: 'https://onepiece.fandom.com/wiki/Episode_233',
@@ -5238,19 +5238,23 @@ export const CHRONICLE_SOURCES = {
     },
     '240:339': {
       source: 'https://onepiece.fandom.com/wiki/Episode_240',
-      note: 'Chapters 334–339 and episodes 237–240: shot five times, a masked man and Nico Robin, Kalifa lets Luffy in, the gun, the shot and the open window. https://onepiece.fandom.com/wiki/Chapter_339',
+      note: 'Chapters 334–339 and episodes 237–240: shot five times (chapter 334, episode 239), a masked man and Nico Robin, Kalifa lets Luffy in, the gun, the shot and the open window. https://onepiece.fandom.com/wiki/Chapter_339',
+    },
+    '244:346': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_244',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '250:357': {
       source: 'https://onepiece.fandom.com/wiki/Episode_250',
-      note: 'Chapters 353–357 and episodes 248–250: the apprentice quarrelling with Cutty Flam, smashing his warships, the Sea Train, the attack on the judicial ship, the arrest, Tom takes the blame and is taken away. https://onepiece.fandom.com/wiki/Chapter_357',
+      note: 'Chapters 353–357 and episodes 248–250: the apprentice quarrelling with Cutty Flam, hitting his warships (how differs, so the story says he pounds them), the Sea Train, the attack on the judicial ship, the arrest, Tom takes the blame and is taken away. https://onepiece.fandom.com/wiki/Chapter_357',
     },
     '251:359': {
       source: 'https://onepiece.fandom.com/wiki/Episode_251',
-      note: 'Chapters 349 and 359 with episode 251: tied up in the fire, Chopper’s rescue, Iceburg alone with Nami, Robin’s two conditions and the Buster Call threat against the Straw Hats, the pistol he could not fire. https://onepiece.fandom.com/wiki/Chapter_359',
+      note: 'Chapters 349 and 359 with episode 251: tied up in the fire, Chopper’s rescue, Iceburg alone with Nami, Robin’s two conditions and the Buster Call threat against the Straw Hats. The pistol he picks up and could not fire is in the episode summary only and is left out. https://onepiece.fandom.com/wiki/Chapter_359',
     },
     '256:358': {
       source: 'https://onepiece.fandom.com/wiki/Episode_256',
-      note: 'Chapter 358 and episode 256: Kalifa announces “Cutty Flam”, the night meeting, the new body, “never forgiven”, the Pluton blueprints, drop the name and leave, tears, Franky refuses. Where they meet differs (Tom’s Workers in the chapter, elsewhere in the episode) and is left out. https://onepiece.fandom.com/wiki/Chapter_358',
+      note: 'Chapter 358 and episode 256: Kalifa announces “Cutty Flam”, the night meeting, the new body, the reproach about the Government after what it did to Tom (Tom’s death opens at 267/379, so it is not stated), “never forgiven”, the Pluton blueprints, drop the name and leave, tears, Franky refuses. Where they meet differs (Tom’s Workers in the chapter, elsewhere in the episode) and is left out. https://onepiece.fandom.com/wiki/Chapter_358',
     },
     '312:430': {
       source: 'https://onepiece.fandom.com/wiki/Episode_312',
@@ -5266,9 +5270,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_231',
       note: 'Chapter 326 and episode 231: Kaku looks like Usopp, the leap off the island, Zoro mistakes him for Usopp, the inspection. https://onepiece.fandom.com/wiki/Chapter_326',
     },
-    '232:328': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_232',
-      note: 'Chapter 328 and episode 232: the verdict, the scars that prove the stories, a miracle they made it, the broken keel, no next island. https://onepiece.fandom.com/wiki/Chapter_328',
+    '233:328': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_233',
+      note: 'Chapter 328 and episode 233: the verdict, the money offer, a miracle they made it, the broken keel, no next island. The episode tells this at 233, so the story sits there. The scars as proof of their stories are not in the chapter summary and are left out. https://onepiece.fandom.com/wiki/Chapter_328',
     },
     '239:338': {
       source: 'https://onepiece.fandom.com/wiki/Episode_239',
@@ -5276,7 +5280,7 @@ export const CHRONICLE_SOURCES = {
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa and Blueno (#1999). Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '246:349': {
       source: 'https://onepiece.fandom.com/wiki/Episode_246',
@@ -5290,9 +5294,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_271',
       note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), Franky bites Spandam over Tom and Kumadori brings him down, the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
     },
-    '286:402': {
+    '287:402': {
       source: 'https://onepiece.fandom.com/wiki/Episode_287',
-      note: 'Chapters 401–402 and episodes 286–287: the keys, the whole giraffe by mistake, the fall into Jabra’s room, the laughter, the hybrid form, the tower cut in two, the cuffs on Zoro and Sogeking, neither key, the contest. https://onepiece.fandom.com/wiki/Chapter_402',
+      note: 'Chapters 401–402 and episodes 286–287: the keys, the whole giraffe by mistake, the fall into Jabra’s room, the laughter, the hybrid form, the tower cut in two, the cuffs on Zoro and Sogeking, neither key, the contest. The cuffs, the key check and the contest are episode 287, so the story sits there. https://onepiece.fandom.com/wiki/Chapter_402',
     },
     '300:418': {
       source: 'https://onepiece.fandom.com/wiki/Episode_300',
@@ -5306,27 +5310,35 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1100',
       note: 'Chapters 1067–1069 and episodes 1098–1100 (Kaku’s page cites 1068 with 1098–1099 and 1069 with 1099–1100): the mission, refused entry and the tea, ashore by S-Bear, the Frontier Dome beam, no fighting an Emperor without permission, Sentomaru’s higher authority, Kaku curses Lucci. Atlas and Bonney are left out. https://onepiece.fandom.com/wiki/Chapter_1069',
     },
-    '1104:1072': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1104',
-      note: 'Chapters 1071–1072 and episodes 1102–1104: the dome off, the Geppo, the air blade at the Sunny stopped by Zoro, the awakening, the monsters of Wano, thrown down and unhurt, the Seraphim at the laboratory, Stussy’s bite. https://onepiece.fandom.com/wiki/Chapter_1072',
+    '1105:1073': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1105',
+      note: 'Chapters 1071–1073 and episodes 1102–1105: the dome off, the Geppo, the air blade at the Sunny stopped by Zoro, the awakening, the monsters of Wano, thrown down and unhurt, the Seraphim at the laboratory, Stussy’s bite (1072/1104), the seastone cuffs (1073 page 9, episode 1105: Stussy restrains Lucci and Kaku). The story sits at the pair of Kaku’s captured step. https://onepiece.fandom.com/wiki/Chapter_1073',
+    },
+    '1125:1091': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1125',
+      note: 'Chapter 1089 pages 13–17 with episode 1123 (Kaku’s page: on the stretcher, complaining of his defeat by the two Seraphim, Lucci tells him to rest) and chapter 1091 page 17 with episode 1125: Lucci strikes at Vegapunk, Stussy takes the blow, Sanji traps Kaku in a bubble. The seastone coating is in the chapter only, so the story says a bubble. The pair of Kaku’s second captured step. https://onepiece.fandom.com/wiki/Chapter_1091',
+    },
+    '1151:1119': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1151',
+      note: 'Chapter 1119 page 2 with episode 1151 (Kaku’s page Qref c1119): Stussy frees him from the bubble and offers friendship, he refuses (respected, cold-blooded colleagues, not friends) and warns her that he cannot stop Lucci from killing her. Their tears are in the chapter only. The pair of Kaku’s alive step. https://onepiece.fandom.com/wiki/Chapter_1119',
     },
     '1109:1076': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1109',
-      note: 'Chapters 1073–1076 and episodes 1105–1109: seastone cuffs (1073 page 9, episode 1105), the control room, S-Bear and S-Hawk fire, Shaka, the truce and the promise, the mission told and scolded, the keys, Kaku strikes S-Hawk with Zoro. The captured step 1105/1073 and the alive step 1109/1076 are added with the bubble pair below (#1554). https://onepiece.fandom.com/wiki/Chapter_1076',
+      note: 'Chapters 1074–1076 and episodes 1106–1109: awake in the cuffs in the control room, S-Bear and S-Hawk fire, Shaka, the truce and the promise, the mission told and scolded, the keys, Kaku strikes S-Hawk with Zoro. The captured step 1105/1073 and the alive step 1109/1076 are added with the bubble pair (#1554). https://onepiece.fandom.com/wiki/Chapter_1076',
     },
   },
   'kalifa': {
     '230:327': {
       source: 'https://onepiece.fandom.com/wiki/Episode_230',
-      note: 'Shared with Kalifa and Iceburg (#1999). Chapter 323 and episodes 229–230: on his way to Dock One Iceburg hears from Kalifa that Mikazuki of the Big Helmet Pirates will not pay, calls him troublesome, and the shipwrights beat the pirates (Iceburg’s page cites chapter 323 with episodes 229–230). Mikazuki and Paulie are left unnamed (Paulie opens at 232). The story declares chapter 327, the two records’ chapter. https://onepiece.fandom.com/wiki/Chapter_323',
+      note: 'Shared with Kalifa and Iceburg (#1999). Chapter 323 and episodes 229–230: on his way to Dock One Iceburg hears from Kalifa that Mikazuki of the Big Helmet Pirates will not pay, calls him troublesome, and the shipwrights beat the pirates (Iceburg’s page cites chapter 323 with episodes 229–230). Mikazuki and Paulie are left unnamed (Paulie opens at 232). Iceburg’s role as president and Kalifa’s as secretary open at 231/327, so neither is named here. The story declares chapter 327, the two records’ chapter. https://onepiece.fandom.com/wiki/Chapter_323',
     },
     '232:327': {
       source: 'https://onepiece.fandom.com/wiki/Episode_232',
-      note: 'Chapters 326–327 and episodes 231–232: the bounties, the cancelled duties, the kicks that land on Iceburg too, the founding of Galley-La. https://onepiece.fandom.com/wiki/Chapter_327',
+      note: 'Chapters 326–327 and episodes 231–232: the bounties, the cancelled duties, the kicks that land on Iceburg too, the founding of Galley-La. Iceburg’s warning about her temper is in the episode only and is left out. https://onepiece.fandom.com/wiki/Chapter_327',
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa and Blueno (#1999). Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '251:359': {
       source: 'https://onepiece.fandom.com/wiki/Episode_251',
@@ -5342,21 +5354,21 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119: as the Reverie ends Vivi is held tied up by the agents, Kalifa’s “pet” threat and Shirahoshi unhurt, Wapol through the wall, Vivi escapes in his mouth. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'blueno': {
     '240:339': {
       source: 'https://onepiece.fandom.com/wiki/Episode_240',
-      note: 'Shared by Kokoro and Blueno (#1999). Chapter 339 and episode 240: Kokoro in Blueno’s bar with Franky, the city blaming the Straw Hats, her suspicion of the World Government, “only rumours”. The CP9 name Kokoro uses in the episode is left out; the chapter has the World Government. https://onepiece.fandom.com/wiki/Chapter_339',
+      note: 'Shared by Kokoro and Blueno (#1999). Chapter 339 and episode 240: Kokoro in Blueno’s bar with Franky, the city blaming the Straw Hats, her doubt that the pirates did it, “only rumours”. Whom she suspects differs: the World Government, which has been stalking Iceburg, in the chapter, and CP9, who never show themselves, in the episode. Both are left out (CP9 is gated too), so the story says “someone else”. https://onepiece.fandom.com/wiki/Chapter_339',
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa and Blueno (#1999). Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '250:358': {
       source: 'https://onepiece.fandom.com/wiki/Episode_250',
-      note: 'Chapters 352–353 and 358 with episodes 248–250: Tekkai against Franky, lifted, Lucci stops Franky, the Transponder Snail handed over for the chief. The chief’s name and coffee are Spandam’s story. https://onepiece.fandom.com/wiki/Chapter_358',
+      note: 'Chapters 352–353 and 358 with episodes 248–250: Tekkai against Franky, lifted, Lucci stops Franky, the Transponder Snail and the chief who wants to speak to Franky. Lucci handing over the receiver is in the chapter only and is left out. The chief’s name and coffee are Spandam’s story. https://onepiece.fandom.com/wiki/Chapter_358',
     },
     '263:374': {
       source: 'https://onepiece.fandom.com/wiki/Episode_263',
@@ -5372,13 +5384,21 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119: as the Reverie ends Vivi is held tied up by the agents, Kalifa’s “pet” threat and Shirahoshi unhurt, Wapol through the wall, Vivi escapes in his mouth. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'tom': {
     '248:357': {
       source: 'https://onepiece.fandom.com/wiki/Episode_248',
       note: 'Chapters 353–354 and episode 248 (Tom’s page cites 353 with 248): Tom’s Workers, the trial for Roger’s ship, ten years for the Sea Train, Tom laughs, the first run. https://onepiece.fandom.com/wiki/Chapter_354',
+    },
+    '249:357': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_249',
+      note: 'Chapter 355 and episode 249: the agent asks Tom about blueprints, Roger, “the Government already knows”, sent away; the Pluton blueprints handed to the apprentices, Iceburg keeps them, Cutty Flam wants to build it, Robin’s wanted poster. The agent is unnamed: Spandam opens at 249/360. The three days to the trial (chapter) and Iceburg’s punch (episode) are left out. https://onepiece.fandom.com/wiki/Chapter_355',
+    },
+    '267:379': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_267',
+      note: 'Chapter 379 and episode 267: Franky and Robin brought before Spandam, Tom mocked (insulted in the chapter, mocked for rebelling in the episode), Franky’s bite, Kumadori brings him down. Kumadori is “one of the agents”: he opens at 264/385 but the story at 267/379 is before his chapter. The pair of Tom’s deceased step. https://onepiece.fandom.com/wiki/Chapter_379',
     },
     '250:357': {
       source: 'https://onepiece.fandom.com/wiki/Episode_250',
@@ -5396,7 +5416,7 @@ export const CHRONICLE_SOURCES = {
     },
     '272:386': {
       source: 'https://onepiece.fandom.com/wiki/Episode_272',
-      note: 'Chapters 379, 382 and 386 with episodes 267–272: Aokiji and the Buster Call, the punch, the deal and its technicality, “coward”, Franky’s bite, the emergency call off the hook, Blueno on the roof. The “five casualties” mistake (378) is left out. https://onepiece.fandom.com/wiki/Chapter_386',
+      note: 'Chapters 379, 382 and 386 with episodes 267–272: Franky’s bite over Tom (379/267) first, Aokiji and the Buster Call, the punch, the deal and its technicality, the emergency call off the hook, Blueno on the roof. The “five casualties” mistake (378) and Robin calling him a coward (chapter 382 only) are left out. https://onepiece.fandom.com/wiki/Chapter_386',
     },
     '284:399': {
       source: 'https://onepiece.fandom.com/wiki/Episode_284',
@@ -5410,9 +5430,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_311',
       note: 'Chapter 429 and episode 311 (Spandam’s page cites both): the order to fire, the Aokiji lie, Robin’s Clutch. https://onepiece.fandom.com/wiki/Chapter_429',
     },
-    '1120:1086': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1120',
-      note: 'Chapter 801 with episode 746 (Spandam’s page cites both) and chapter 1086 page 5 with episode 1120: CP0 with Lucci, the stolen Dressrosa weapons; asking after Vivi and Sabo. Kaku’s report and Spandam’s “annoying” line differ between media and are left out. https://onepiece.fandom.com/wiki/Chapter_1086',
+    '746:801': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_746',
+      note: 'Chapter 801 and episode 746 (Spandam’s page cites both): CP0 agents with Lucci on Dressrosa, the search, the report that the weapons left there were all stolen, most likely by the Revolutionary Army. The underground port is a chapter detail and is left out, as are Kaku’s voice or silhouette and Spandam’s “annoying” line. The pair of Spandam’s CP0 role and affiliation. His Reverie search (chapter 1086 / episode 1120) is not in either summary and is dropped. https://onepiece.fandom.com/wiki/Chapter_801',
     },
   },
   'jabra': {
@@ -5434,7 +5454,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119: as the Reverie ends Vivi is held tied up by the agents, Kalifa’s “pet” threat and Shirahoshi unhurt, Wapol through the wall, Vivi escapes in his mouth. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'kumadori': {
@@ -5452,7 +5472,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119: as the Reverie ends Vivi is held tied up by the agents, Kalifa’s “pet” threat and Shirahoshi unhurt, Wapol through the wall, Vivi escapes in his mouth. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'fukurou': {
@@ -5470,7 +5490,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119: as the Reverie ends Vivi is held tied up by the agents, Kalifa’s “pet” threat and Shirahoshi unhurt, Wapol through the wall, Vivi escapes in his mouth. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'jaguar-d-saul': {
