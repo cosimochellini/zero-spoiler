@@ -1,0 +1,179 @@
+import { describe, expect, it } from 'vitest'
+
+import { recordIn } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
+
+const { archive } = loadedSeries('one-piece')
+
+// Every story of the Wano leads and seat holders (#2137), pinned to the
+// episode and chapter that tell it, so no gate moves without a failing test.
+const STORIES = [
+  { owner: 'tama', en: 'A girl in a sack', episode: 893, chapter: 911 },
+  { owner: 'tama', en: 'Birthday rice', episode: 894, chapter: 912 },
+  { owner: 'tama', en: 'In the lion’s jaws', episode: 905, chapter: 917 },
+  { owner: 'tama', en: 'A cartload for Okobore', episode: 908, chapter: 918 },
+  {
+    owner: 'tama',
+    en: 'The Gifters change sides',
+    episode: 1039,
+    chapter: 1017,
+  },
+  { owner: 'tama', en: 'A mother', episode: 1078, chapter: 1051 },
+  { owner: 'kiku', en: 'At the tea house', episode: 899, chapter: 914 },
+  { owner: 'kiku', en: 'A samurai', episode: 909, chapter: 919 },
+  { owner: 'kiku', en: 'The mask', episode: 948, chapter: 948 },
+  { owner: 'kiku', en: 'At the rear entrance', episode: 994, chapter: 985 },
+  { owner: 'kiku', en: 'Her left arm', episode: 1006, chapter: 994 },
+  { owner: 'kiku', en: 'Oden’s face', episode: 1035, chapter: 1014 },
+  { owner: 'hyogoro', en: 'Old Hyo', episode: 931, chapter: 935 },
+  { owner: 'hyogoro', en: 'Letting haki flow', episode: 937, chapter: 940 },
+  { owner: 'hyogoro', en: 'Udon falls', episode: 949, chapter: 949 },
+  {
+    owner: 'hyogoro',
+    en: 'With his last strength',
+    episode: 1023,
+    chapter: 1007,
+  },
+  {
+    owner: 'kozuki-oden',
+    en: 'The terror of the capital',
+    episode: 960,
+    chapter: 960,
+  },
+  { owner: 'kozuki-oden', en: 'The Mountain God', episode: 961, chapter: 961 },
+  { owner: 'kozuki-oden', en: 'Daimyo of Kuri', episode: 962, chapter: 962 },
+  {
+    owner: 'kozuki-oden',
+    en: 'Three days on a chain',
+    episode: 964,
+    chapter: 964,
+  },
+  { owner: 'kozuki-oden', en: 'A year with Roger', episode: 968, chapter: 967 },
+  { owner: 'kozuki-oden', en: 'The dance', episode: 970, chapter: 969 },
+  {
+    owner: 'kozuki-oden',
+    en: 'The battle of Udon',
+    episode: 972,
+    chapter: 970,
+  },
+  { owner: 'kozuki-oden', en: 'One hour', episode: 974, chapter: 972 },
+  {
+    owner: 'kurozumi-orochi',
+    en: 'Behind the sliding door',
+    episode: 921,
+    chapter: 927,
+  },
+  { owner: 'kurozumi-orochi', en: 'The slap', episode: 928, chapter: 933 },
+  {
+    owner: 'kurozumi-orochi',
+    en: 'Laughter in Ebisu',
+    episode: 941,
+    chapter: 943,
+  },
+  {
+    owner: 'kurozumi-orochi',
+    en: 'The road to the throne',
+    episode: 965,
+    chapter: 965,
+  },
+  {
+    owner: 'kurozumi-orochi',
+    en: 'The Flower Capital',
+    episode: 994,
+    chapter: 985,
+  },
+  {
+    owner: 'kurozumi-orochi',
+    en: 'The castle on fire',
+    episode: 1026,
+    chapter: 1009,
+  },
+  {
+    owner: 'kurozumi-orochi',
+    en: 'The last head',
+    episode: 1075,
+    chapter: 1048,
+  },
+  {
+    owner: 'page-one',
+    en: 'Hunting the soba seller',
+    episode: 923,
+    chapter: 929,
+  },
+  {
+    owner: 'page-one',
+    en: 'The invisible opponent',
+    episode: 925,
+    chapter: 931,
+  },
+  { owner: 'page-one', en: 'Brother and sister', episode: 990, chapter: 983 },
+  { owner: 'page-one', en: 'Big Mom’s fist', episode: 1031, chapter: 1011 },
+  { owner: 'king', en: 'Big brother', episode: 923, chapter: 935 },
+  {
+    owner: 'king',
+    en: 'At the top of the waterfall',
+    episode: 924,
+    chapter: 935,
+  },
+  {
+    owner: 'king',
+    en: 'The stars take the stage',
+    episode: 1046,
+    chapter: 1022,
+  },
+  { owner: 'king', en: 'The right hand', episode: 1063, chapter: 1036 },
+  { owner: 'king', en: 'Roots in Udon', episode: 1080, chapter: 1053 },
+  { owner: 'queen', en: 'Queen the Plague', episode: 930, chapter: 935 },
+  { owner: 'queen', en: 'A pot for bait', episode: 947, chapter: 947 },
+  { owner: 'queen', en: 'A game of tag', episode: 1007, chapter: 994 },
+  { owner: 'queen', en: 'The cure', episode: 1023, chapter: 1007 },
+  { owner: 'queen', en: 'Blue flames', episode: 1061, chapter: 1034 },
+  { owner: 'queen', en: 'Roots in Udon', episode: 1080, chapter: 1053 },
+  { owner: 'ulti', en: 'The six arrive', episode: 982, chapter: 980 },
+  { owner: 'ulti', en: 'Brother and sister', episode: 990, chapter: 983 },
+  { owner: 'ulti', en: 'Say it', episode: 1008, chapter: 995 },
+  { owner: 'ulti', en: 'For her brother', episode: 1033, chapter: 1013 },
+  { owner: 'ulti', en: 'Zeus’s bolt', episode: 1038, chapter: 1016 },
+  { owner: 'black-maria', en: 'The six arrive', episode: 982, chapter: 980 },
+  { owner: 'black-maria', en: 'On her lap', episode: 989, chapter: 982 },
+  { owner: 'black-maria', en: 'A web for Sanji', episode: 1013, chapter: 998 },
+  { owner: 'black-maria', en: 'Call for Robin', episode: 1021, chapter: 1005 },
+  { owner: 'black-maria', en: 'The demon', episode: 1044, chapter: 1021 },
+  { owner: 'sasaki', en: 'The six arrive', episode: 982, chapter: 980 },
+  { owner: 'sasaki', en: 'Chained to a tree', episode: 1000, chapter: 990 },
+  {
+    owner: 'sasaki',
+    en: 'In the right-brain tower',
+    episode: 1009,
+    chapter: 996,
+  },
+  { owner: 'sasaki', en: 'The propeller', episode: 1042, chapter: 1019 },
+]
+
+describe('the Wano leads’ chronicles', () => {
+  it.each(STORIES)(
+    'opens $owner’s “$en” at episode $episode and chapter $chapter',
+    ({ chapter, en, episode, owner }) => {
+      const story = archive
+        .datedOf(recordIn(archive, owner), 'chronicle')
+        .find(({ value }) => value.title.en === en)
+      expect(story?.gate).toStrictEqual({
+        revealedAtEpisode: episode,
+        revealedAtChapter: chapter,
+      })
+    },
+  )
+
+  it.each([...new Set(STORIES.map(({ owner }) => owner))])(
+    'lists every story $0 holds',
+    (owner) => {
+      expect(
+        archive
+          .datedOf(recordIn(archive, owner), 'chronicle')
+          .map(({ value }) => value.title.en),
+      ).toStrictEqual(
+        STORIES.filter((story) => story.owner === owner).map(({ en }) => en),
+      )
+    },
+  )
+})

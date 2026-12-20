@@ -735,6 +735,7 @@ export const wano: OnePieceSaga = {
 
   dossiers: {
     'tama': {
+      chronicle: wanoChronicles.tama,
       relationships: wanoRelationships.tama,
       role: [
         { episode: 893, value: { it: 'Bambina di Kuri', en: 'Girl of Kuri' } },
@@ -817,6 +818,7 @@ export const wano: OnePieceSaga = {
       origin: [{ episode: 894, value: WANO }],
     },
     'kiku': {
+      chronicle: wanoChronicles.kiku,
       relationships: wanoRelationships.kiku,
       role: [
         {
@@ -911,6 +913,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'page-one': {
+      chronicle: wanoChronicles['page-one'],
       relationships: wanoRelationships['page-one'],
       role: TOBIROPPO_ROLE,
       log: {
@@ -932,6 +935,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'kurozumi-orochi': {
+      chronicle: wanoChronicles['kurozumi-orochi'],
       relationships: wanoRelationships['kurozumi-orochi'],
       role: { it: 'Shogun del Paese di Wano', en: 'Shogun of Wano' },
       log: {
@@ -1008,6 +1012,7 @@ export const wano: OnePieceSaga = {
       devilFruit: [{ episode: 916, value: ['ripe-ripe-fruit'] }],
     },
     'hyogoro': {
+      chronicle: wanoChronicles.hyogoro,
       relationships: wanoRelationships.hyogoro,
       role: { it: 'Vecchio capo della yakuza', en: 'Old yakuza boss' },
       log: {
@@ -1042,6 +1047,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'queen': {
+      chronicle: wanoChronicles.queen,
       relationships: wanoRelationships.queen,
       role: {
         it: 'All-Star dei Pirati delle Cento Bestie',
@@ -1082,6 +1088,7 @@ export const wano: OnePieceSaga = {
       bounty: [{ episode: 930, value: 1_320_000_000 }],
     },
     'king': {
+      chronicle: wanoChronicles.king,
       relationships: wanoRelationships.king,
       // The anime drops chapter 925's caption: the rank waits for 985 there
       // and the epithet for 1046.
@@ -1397,6 +1404,7 @@ export const wano: OnePieceSaga = {
       origin: [{ episode: 958, value: { it: 'Hachinosu', en: 'Hachinosu' } }],
     },
     'kozuki-oden': {
+      chronicle: wanoChronicles['kozuki-oden'],
       relationships: wanoRelationships['kozuki-oden'],
       role: { it: 'Daimyo di Kuri', en: 'Daimyo of Kuri' },
       log: {
@@ -1517,6 +1525,7 @@ export const wano: OnePieceSaga = {
       origin: [{ episode: 970, value: WANO }],
     },
     'ulti': {
+      chronicle: wanoChronicles.ulti,
       relationships: wanoRelationships.ulti,
       role: TOBIROPPO_ROLE,
       log: {
@@ -1564,6 +1573,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'black-maria': {
+      chronicle: wanoChronicles['black-maria'],
       relationships: wanoRelationships['black-maria'],
       role: TOBIROPPO_ROLE,
       log: {
@@ -1583,6 +1593,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'sasaki': {
+      chronicle: wanoChronicles.sasaki,
       relationships: wanoRelationships.sasaki,
       role: TOBIROPPO_ROLE,
       log: {
