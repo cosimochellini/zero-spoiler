@@ -9,14 +9,15 @@ const { archive } = loadedSeries('one-piece')
 // the episode and chapter that tell it, so no gate moves without a failing test.
 const STORIES = [
   { owner: 'caribou', en: 'The hidden Marine', episode: 519, chapter: 602 },
-  { owner: 'caribou', en: 'The prisoner he keeps', episode: 521, chapter: 602 },
+  { owner: 'caribou', en: 'Not a shield', episode: 521, chapter: 602 },
   { owner: 'caribou', en: 'Graves for the fakes', episode: 523, chapter: 603 },
   { owner: 'caribou', en: 'Left behind', episode: 524, chapter: 605 },
   { owner: 'caribou', en: 'Bolted in a barrel', episode: 525, chapter: 606 },
   { owner: 'caribou', en: 'Treasure island', episode: 531, chapter: 612 },
   { owner: 'caribou', en: 'Out of the tower', episode: 571, chapter: 651 },
   { owner: 'caribou', en: 'The wrong bags', episode: 572, chapter: 653 },
-  { owner: 'caribou', en: 'A servant in Udon', episode: 945, chapter: 946 },
+  { owner: 'caribou', en: 'A prisoner at Udon', episode: 919, chapter: 926 },
+  { owner: 'caribou', en: 'An ally in Udon', episode: 945, chapter: 946 },
   { owner: 'caribou', en: 'A month of food', episode: 1047, chapter: 1023 },
   {
     owner: 'caribou',
@@ -99,6 +100,7 @@ const STORIES = [
   { owner: 'hody-jones', en: 'Let it fall', episode: 561, chapter: 640 },
   { owner: 'hody-jones', en: 'Nothing', episode: 564, chapter: 644 },
   { owner: 'hody-jones', en: 'Elephant Gun', episode: 566, chapter: 645 },
+  { owner: 'hody-jones', en: 'The palace prison', episode: 569, chapter: 649 },
   { owner: 'hody-jones', en: 'Old men in a cell', episode: 570, chapter: 650 },
   { owner: 'neptune', en: 'The king on the whale', episode: 530, chapter: 611 },
   { owner: 'neptune', en: 'A king held hostage', episode: 533, chapter: 614 },
@@ -143,7 +145,19 @@ const STORIES = [
     episode: 548,
     chapter: 628,
   },
-  { owner: 'shirahoshi', en: 'She knew', episode: 553, chapter: 633 },
+  { owner: 'shirahoshi', en: 'She knew', episode: 552, chapter: 632 },
+  {
+    owner: 'shirahoshi',
+    en: 'Her mother’s last wish',
+    episode: 553,
+    chapter: 633,
+  },
+  {
+    owner: 'shirahoshi',
+    en: 'In the kraken’s grip',
+    episode: 557,
+    chapter: 636,
+  },
   { owner: 'shirahoshi', en: 'My life alone', episode: 559, chapter: 638 },
   {
     owner: 'shirahoshi',
@@ -177,7 +191,7 @@ const STORIES = [
     chapter: 908,
   },
   { owner: 'shirahoshi', en: 'Home again', episode: 957, chapter: 956 },
-  { owner: 'fisher-tiger', en: 'The return', episode: 540, chapter: 621 },
+  { owner: 'fisher-tiger', en: 'The return', episode: 540, chapter: 622 },
   { owner: 'fisher-tiger', en: 'Here you may cry', episode: 541, chapter: 622 },
   { owner: 'fisher-tiger', en: 'No human blood', episode: 543, chapter: 623 },
 ]
@@ -195,4 +209,23 @@ describe('the Fish-Man Island leads’ chronicles', () => {
       })
     },
   )
+})
+
+describe('Shirahoshi in Hody’s chains', () => {
+  // Brought down in chains into Gyoncorde Plaza at chapter 632, episode 552;
+  // Robin's hands unlock the royal family at chapter 633, episode 553.
+  it('is captured at 552/632 and freed at 553/633', () => {
+    const steps = archive
+      .datedOf(recordIn(archive, 'shirahoshi'), 'status')
+      .map(({ gate, value }) => [
+        value,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+
+    expect(steps.slice(1)).toStrictEqual([
+      ['captured', 552, 632],
+      ['alive', 553, 633],
+    ])
+  })
 })

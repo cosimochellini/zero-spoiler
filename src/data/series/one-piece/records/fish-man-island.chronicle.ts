@@ -353,10 +353,7 @@ export const fishManIslandChronicles = {
       episode: 521,
       chapter: 602,
       value: {
-        title: {
-          it: 'Il prigioniero che non cede',
-          en: 'The prisoner he keeps',
-        },
+        title: { it: 'Niente scudo', en: 'Not a shield' },
         body: {
           it: 'Al Grove 46 di Sabaody si radunano i pirati arruolati da un falso [[monkey-d-luffy|Rufy]], e Caribou ha catturato il marine che li spiava di nascosto. Quando la Marina circonda il boschetto, il falso Rufy, [[demalo-black|Demaro Black]], gli ordina di farsi scudo con il prigioniero per aprirsi una via d’uscita. Caribou lo ignora e uccide l’uomo. Tra pirati e marine scoppia la battaglia, e poi arrivano i Pacifista.',
           en: 'At Grove 46 on Sabaody, the pirates recruited by a fake [[monkey-d-luffy|Luffy]] gather, and Caribou has caught the Marine who was spying on them from hiding. When the Marines surround the grove, the fake Luffy, [[demalo-black|Demalo Black]], orders him to hold the prisoner up as a shield and open a way out. Caribou ignores him and kills the man. A battle breaks out between the pirates and the Marines, and then the Pacifista arrive.',
@@ -430,10 +427,21 @@ export const fishManIslandChronicles = {
       },
     },
     {
+      episode: 919,
+      chapter: 926,
+      value: {
+        title: { it: 'Prigioniero a Udon', en: 'A prisoner at Udon' },
+        body: {
+          it: 'Caribou è prigioniero nella miniera-prigione di Udon. È lì quando [[monkey-d-luffy|Rufy]] e [[eustass-kid|Kidd]], che hanno ripulito le razioni della prigione, vengono portati davanti al vicedirettore, [[dobon|Dobon]]. Dobon vuole punirli nella bocca dell’ippopotamo fuso con il suo corpo, ma pochi istanti dopo è lui a crollare, sconfitto dai due.',
+          en: 'Caribou is a prisoner in the prison mine at Udon. He is there when [[monkey-d-luffy|Luffy]] and [[eustass-kid|Kid]], who have cleared out the prison’s rations, are brought before the deputy warden, [[dobon|Dobon]]. Dobon means to punish them inside the mouth of the hippo fused to his body, but moments later it is he who goes down, beaten by the pair.',
+        },
+      },
+    },
+    {
       episode: 945,
       chapter: 946,
       value: {
-        title: { it: 'Un servo a Udon', en: 'A servant in Udon' },
+        title: { it: 'Un alleato a Udon', en: 'An ally in Udon' },
         body: {
           it: 'Nella miniera-prigione di Udon, Caribou, prigioniero come [[monkey-d-luffy|Rufy]], gli riferisce la voce che [[eustass-kid|Kidd]] abbia perso il braccio per mano di un uomo di Big Mom. Kidd lo sente e ribatte di averlo perso combattendo i Pirati del Rosso. Più tardi [[raizo|Raizo]] si presenta con Caribou dalla loro parte, e Caribou tira fuori un’enorme pentola di zuppa di fagioli rossi rubata a [[queen|Queen]]. Quando le guardie cercano di avvisare [[kaido|Kaido]], Caribou conosce il trucco: le Smart Tanishi del Paese di Wano hanno un segnale debole e hanno bisogno di una Boss Tanishi per trasmetterlo. La mette fuori uso, e Udon resta isolata.',
           en: 'In the prison mine at Udon, Caribou, a prisoner like [[monkey-d-luffy|Luffy]], passes on a rumour that [[eustass-kid|Kid]] lost his arm to one of Big Mom’s men. Kid hears him and says he lost it fighting the Red Hair Pirates. Later [[raizo|Raizo]] turns up with Caribou on their side, and Caribou brings out a giant pot of red bean soup stolen from [[queen|Queen]]. When the guards try to reach [[kaido|Kaido]], Caribou knows the trick: the Smart Tanishi of Wano carry a weak signal and need a Boss Tanishi to relay it. He puts it out of action, and Udon is cut off.',
@@ -457,8 +465,8 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Un regalo per Barbanera', en: 'A gift for Blackbeard' },
         body: {
-          it: 'Su Egghead, mentre [[van-augur|Van Ooger]] e [[catarina-devon|Katarina Devon]] stanno lasciando l’isola, Caribou li implora di portarlo da [[marshall-d-teach|Barbanera]], il suo idolo, e di farlo entrare nella ciurma. Ooger gli punta contro il fucile: troppa gente vuole Barbanera morto. Caribou giura di avere informazioni preziose, su due Armi Ancestrali, e i due accettano di portarlo con sé. Devon lo conduce a Hachinosu, l’isola di Barbanera.',
-          en: 'On Egghead, as [[van-augur|Van Augur]] and [[catarina-devon|Catarina Devon]] are leaving the island, Caribou begs them to take him to [[marshall-d-teach|Blackbeard]], his idol, and let him join the crew. Augur aims his rifle at him: too many people want Blackbeard dead. Caribou swears he has valuable information, about two Ancient Weapons, and the pair agree to take him along. Devon brings him to Hachinosu, Blackbeard’s island.',
+          it: 'Su Egghead, mentre [[van-augur|Van Ooger]] e [[catarina-devon|Katarina Devon]] stanno lasciando l’isola, Caribou li implora di portarlo da [[marshall-d-teach|Barbanera]] e di farlo entrare nella ciurma. Ooger gli punta contro il fucile: troppa gente vuole Barbanera morto. Caribou giura di avere informazioni preziose, su due Armi Ancestrali, e i due accettano di portarlo con sé. Devon chiama Barbanera, che lo ascolterà e, se le informazioni non valgono niente, lo ucciderà con le sue mani. Poi Devon lo conduce a Hachinosu, l’isola di Barbanera.',
+          en: 'On Egghead, as [[van-augur|Van Augur]] and [[catarina-devon|Catarina Devon]] are leaving the island, Caribou begs them to take him to [[marshall-d-teach|Blackbeard]] and let him join the crew. Augur aims his rifle at him: too many people want Blackbeard dead. Caribou swears he has valuable information, about two Ancient Weapons, and the pair agree to take him along. Devon calls Blackbeard, who will hear Caribou out and, if the information is no good, kill him himself. Then Devon brings him to Hachinosu, Blackbeard’s island.',
         },
       },
     },
@@ -473,8 +481,8 @@ export const fishManIslandChronicles = {
           en: 'A bandit of the sea floor',
         },
         body: {
-          it: 'Negli abissi una nave fantasma sbarra la strada alla Thousand Sunny, e il suo capitano ordina al gigante [[wadatsumi|Wadatsumi]] di abbatterla per prenderne il tesoro, finché un kraken arrivato con [[monkey-d-luffy|Rufy]] mette fuori combattimento il gigante. Più tardi, sull’Isola degli Uomini-Pesce, [[brook|Brook]] riconosce la faccia del capitano su un manifesto di taglia. [[pappag|Pappagu]] e [[camie|Kayme]] spiegano: da anni manda alla Principessa Sirena una lettera alla settimana, poi pacchi, poi proposte di matrimonio piene di minacce, finché lei ha avuto troppa paura per ignorarlo. Il re, suo padre, ha fatto formare un esercito ai suoi tre figli per dargli la caccia, senza successo. Il capitano folle della leggenda è esistito davvero ed è morto sull’isola; questo è il suo discendente, Van Der Decken IX.',
-          en: 'Deep under the sea a ghost ship blocks the Thousand Sunny’s way, and its captain orders the giant [[wadatsumi|Wadatsumi]] to knock the ship down for its treasure, until a kraken that arrives with [[monkey-d-luffy|Luffy]] knocks the giant out instead. Later, on Fish-Man Island, [[brook|Brook]] spots the captain’s face on a wanted poster. [[pappag|Pappag]] and [[camie|Camie]] explain: for years he has sent the Mermaid Princess a letter every week, then packages, then marriage proposals full of threats, until she was too scared to ignore him. The king, her father, had his three sons raise an army to hunt him, without success. The mad captain of the legend really existed and died on the island; this is his descendant, Vander Decken IX.',
+          it: 'Negli abissi una nave fantasma si avvicina alla Thousand Sunny, e il suo capitano ordina al gigante [[wadatsumi|Wadatsumi]] di abbatterla per prenderne il tesoro, finché un kraken arrivato con [[monkey-d-luffy|Rufy]] mette fuori combattimento il gigante. Più tardi, sull’Isola degli Uomini-Pesce, [[brook|Brook]] riconosce la faccia del capitano su un manifesto di taglia. [[pappag|Pappagu]] e [[camie|Kayme]] spiegano: da anni manda alla Principessa Sirena una lettera alla settimana, poi pacchi, poi proposte di matrimonio piene di minacce, finché lei ha avuto troppa paura per ignorarlo. Il re, suo padre, ha fatto formare un esercito ai suoi tre figli per dargli la caccia, senza successo. Il capitano folle della leggenda è esistito davvero ed è morto sull’isola; questo è il suo discendente, Van Der Decken IX.',
+          en: 'Deep under the sea a ghost ship comes upon the Thousand Sunny, and its captain orders the giant [[wadatsumi|Wadatsumi]] to knock the ship down for its treasure, until a kraken that arrives with [[monkey-d-luffy|Luffy]] knocks the giant out instead. Later, on Fish-Man Island, [[brook|Brook]] spots the captain’s face on a wanted poster. [[pappag|Pappag]] and [[camie|Camie]] explain: for years he has sent the Mermaid Princess a letter every week, then packages, then marriage proposals full of threats, until she was too scared to ignore him. The king, her father, had his three sons raise an army to hunt him, without success. The mad captain of the legend really existed and died on the island; this is his descendant, Vander Decken IX.',
         },
       },
     },
@@ -520,7 +528,7 @@ export const fishManIslandChronicles = {
           en: 'The princess of the legend',
         },
         body: {
-          it: 'Dieci anni fa, sull’Isola degli Uomini-Pesce, un Nobile Mondiale naufragato punta la pistola contro la regina, e sua figlia [[shirahoshi|Shirahoshi]], ancora bambina, grida. Intorno all’isola si alzano i Re del Mare, e Decken, che guarda dalla folla, esulta: è la leggenda di una principessa sirena capace di chiamare i Re del Mare ad aver attirato il primo Van Der Decken sul fondo del mare. Per avere il suo potere deve sposarla, ma la sua ciurma gli ricorda che è solo una bambina. Vorrebbe il Tamatebako del palazzo per farla crescere subito, ma non riesce a prenderlo, e decide di aspettare. Il giorno in cui [[otohime|Otohime]] viene colpita nella piazza di Gyoncorde, nella confusione Decken tocca la bambina. Presto le lettere la inseguono ovunque vada, e [[neptune|Nettuno]] ordina di trovare Decken.',
+          it: 'Dieci anni fa, sull’Isola degli Uomini-Pesce, un Nobile Mondiale naufragato punta la pistola contro la regina, e sua figlia [[shirahoshi|Shirahoshi]], ancora bambina, grida. Intorno all’isola si alzano i Re del Mare, e Decken, che guarda dalla folla, esulta: è la leggenda di una principessa sirena capace di chiamare i Re del Mare ad aver attirato il primo Van Der Decken sul fondo del mare. Per avere il suo potere deve sposarla, ma la sua ciurma gli ricorda che è solo una bambina. Vorrebbe il Tamatebako del palazzo per farla crescere subito, ma non riesce a prenderlo, e decide di aspettare. Il giorno in cui [[otohime|Otohime]] viene colpita in Piazza Gyoncorde, nella confusione Decken tocca la bambina. Presto le lettere la inseguono ovunque vada, e [[neptune|Nettuno]] ordina di trovare Decken.',
           en: 'Ten years ago on Fish-Man Island, a shipwrecked World Noble holds the queen at gunpoint, and her little daughter [[shirahoshi|Shirahoshi]] screams. Sea Kings rise around the island, and Decken, watching from the crowd, is overjoyed: the legend of a mermaid princess who can call the Sea Kings is what drew the first Vander Decken to the ocean floor. To have her power he must marry her, but his crew reminds him she is only a child. He wants the palace’s Tamatebako to make her grow up at once, but cannot get it, and decides to wait. On the day [[otohime|Otohime]] is shot in Gyoncorde Plaza, Decken slips close in the confusion and touches the girl. Soon letters are flying after her wherever she goes, and [[neptune|Neptune]] orders Decken found.',
         },
       },
@@ -542,8 +550,8 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Solo la sua vita', en: 'Only her life' },
         body: {
-          it: 'Noah raggiunge l’Isola degli Uomini-Pesce e preme contro la sua bolla, e l’isola è nel panico. [[hody-jones|Hody]], scivolato, grida a Decken di fermare la nave, e capisce che Decken voleva tradirli fin dall’inizio. Decken dice a [[wadatsumi|Wadatsumi]] che non può salvarlo e che dovrà essere sacrificato: quello che lancia non si ferma finché non raggiunge il bersaglio. [[shirahoshi|Shirahoshi]] si alza davanti alla nave, apre le braccia e gli chiede di prendersi solo la sua vita, e quella di nessun altro. Decken le lancia un coltello che la colpisce appena sotto la spalla.',
-          en: 'Noah reaches Fish-Man Island and presses against its bubble, and the island panics. [[hody-jones|Hody]], who has lost his footing, shouts at Decken to stop the ship, and realises Decken meant to betray them all along. Decken tells [[wadatsumi|Wadatsumi]] he cannot save him and must be sacrificed: whatever he throws cannot stop until it reaches its target. [[shirahoshi|Shirahoshi]] rises before the ship, spreads her arms and asks him to take only her life and no one else’s. Decken throws a knife that strikes her just below the shoulder.',
+          it: 'Noah raggiunge l’Isola degli Uomini-Pesce e preme contro la sua bolla, e l’isola è nel panico. [[wadatsumi|Wadatsumi]], scivolato giù dalla nave, supplica Decken di fermarla; [[hody-jones|Hody]], seccato, dice che Noah non faceva parte del piano. Decken risponde a Wadatsumi che non può salvarlo e che dovrà essere sacrificato: quello che lancia non si ferma finché non raggiunge il bersaglio. [[shirahoshi|Shirahoshi]] si alza davanti alla nave, apre le braccia e gli chiede di prendersi solo la sua vita, e quella di nessun altro. Hody capisce che Decken voleva tradirli fin dall’inizio. Decken le lancia un coltello che la colpisce appena sotto la spalla.',
+          en: 'Noah reaches Fish-Man Island and presses against its bubble, and the island panics. [[wadatsumi|Wadatsumi]], who has slipped off the ship, begs Decken to stop it; [[hody-jones|Hody]], annoyed, says Noah was never part of the plan. Decken tells Wadatsumi he cannot save him and must be sacrificed: whatever he throws cannot stop until it reaches its target. [[shirahoshi|Shirahoshi]] rises before the ship, spreads her arms and asks him to take only her life and no one else’s. Hody realises Decken meant to betray them all along. Decken throws a knife that strikes her just below the shoulder.',
         },
       },
     },
@@ -564,7 +572,7 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'In catene', en: 'In chains' },
         body: {
-          it: 'Quando i Re del Mare hanno fermato Noah, i tre principi portano Decken e [[hody-jones|Hody]], entrambi svenuti, nella piazza di Gyoncorde e li legano in catene: [[fukaboshi|Fukaboshi]] annuncia che non saranno mai più liberi. Più tardi Decken viene rinchiuso nella prigione del palazzo, insieme a Hody e ai suoi ufficiali.',
+          it: 'Quando i Re del Mare hanno fermato Noah, i tre principi portano Decken e [[hody-jones|Hody]], entrambi svenuti, in Piazza Gyoncorde e li legano in catene: [[fukaboshi|Fukaboshi]] annuncia che non saranno mai più liberi. Più tardi Decken viene rinchiuso nella prigione del palazzo, insieme a Hody e ai suoi ufficiali.',
           en: 'When the Sea Kings have stopped Noah, the three princes carry Decken and [[hody-jones|Hody]], both unconscious, into Gyoncorde Plaza and bind them in chains: [[fukaboshi|Fukaboshi]] declares that they will never be free again. Later Decken is locked up in the palace prison, along with Hody and his officers.',
         },
       },
@@ -613,8 +621,8 @@ export const fishManIslandChronicles = {
           en: 'The body before the crowd',
         },
         body: {
-          it: 'Dieci anni fa, giovane soldato dell’Esercito di Nettuno, Hody vorrebbe lasciar morire un Nobile Mondiale naufragato sull’isola: per lui è il peggio che esista tra gli umani. Poi resta di sasso quando i Re del Mare si alzano al grido della piccola [[shirahoshi|Shirahoshi]]. Il giorno in cui la regina, [[otohime|Otohime]], viene colpita nella piazza di Gyoncorde, il pirata umano accusato di averle sparato viene ucciso a sua volta. [[jinbe|Jinbe]] dice alle guardie di tacere, ma Hody solleva il corpo, sale su un edificio e lo mostra alla folla: un umano si è infiltrato sull’isola e ha ucciso la regina. L’isola piange, ormai certa che gli uomini-pesce non potranno mai vivere con gli umani.',
-          en: 'Ten years ago, as a young soldier of the Neptune Army, Hody wants to leave a shipwrecked World Noble to die: to him, the worst kind of human there is. Then he stands stunned as Sea Kings rise at the cry of the little [[shirahoshi|Shirahoshi]]. On the day the queen, [[otohime|Otohime]], is shot in Gyoncorde Plaza, the human pirate blamed for it is shot dead in turn. [[jinbe|Jinbe]] tells the guards to keep quiet about it, but Hody picks up the body, climbs onto a building and shows it to the crowd: a human sneaked onto the island and killed the queen. The island grieves, now sure that fish-men can never live with humans.',
+          it: 'Dieci anni fa, giovane soldato dell’Esercito di Nettuno, Hody dice che un Nobile Mondiale naufragato sull’isola andrebbe ucciso: per lui è il peggio che esista tra gli umani. Poi resta di sasso quando i Re del Mare si alzano al grido della piccola [[shirahoshi|Shirahoshi]]. Il giorno in cui la regina, [[otohime|Otohime]], viene colpita in Piazza Gyoncorde, il pirata umano accusato di averle sparato viene ucciso a sua volta. [[jinbe|Jinbe]] dice alle guardie di tacere, ma Hody solleva il corpo, sale su un edificio e lo mostra alla folla: un umano si è infiltrato sull’isola e ha ucciso la regina. L’isola piange, ormai certa che gli uomini-pesce non potranno mai vivere con gli umani.',
+          en: 'Ten years ago, as a young soldier of the Neptune Army, Hody says a shipwrecked World Noble should be killed: to him, the worst kind of human there is. Then he stands stunned as Sea Kings rise at the cry of the little [[shirahoshi|Shirahoshi]]. On the day the queen, [[otohime|Otohime]], is shot in Gyoncorde Plaza, the human pirate blamed for it is shot dead in turn. [[jinbe|Jinbe]] tells the guards to keep quiet about it, but Hody picks up the body, climbs onto a building and shows it to the crowd: a human sneaked onto the island and killed the queen. The island grieves, now sure that fish-men can never live with humans.',
         },
       },
     },
@@ -624,7 +632,7 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Il nuovo re', en: 'The new king' },
         body: {
-          it: 'Attraverso un Lumacofono video, Hody parla a tutta l’Isola degli Uomini-Pesce. Il palazzo è suo, e il Regno di Ryugu rinascerà con lui come re: chi vuole la pace con gli umani sarà cacciato. Mostra [[neptune|Nettuno]] in catene, che sarà giustiziato nella piazza di Gyoncorde fra tre ore, e la cassa delle firme raccolte dalla defunta regina: quei nomi gli diranno chi gli è contro. [[roronoa-zoro|Zoro]], [[usopp|Usop]] e [[brook|Brook]] sono chiusi in una stanza che si riempie d’acqua, e [[monkey-d-luffy|Rufy]] diventerà un esempio per il mondo di superficie.',
+          it: 'Attraverso un Lumacofono video, Hody parla a tutta l’Isola degli Uomini-Pesce. Il palazzo è suo, e il Regno di Ryugu rinascerà con lui come re: chi vuole la pace con gli umani sarà cacciato. Mostra [[neptune|Nettuno]] in catene, che sarà giustiziato in Piazza Gyoncorde fra tre ore, e la cassa delle firme raccolte dalla defunta regina: quei nomi gli diranno chi gli è contro. [[roronoa-zoro|Zoro]], [[usopp|Usop]] e [[brook|Brook]] sono chiusi in una stanza che si riempie d’acqua, e [[monkey-d-luffy|Rufy]] diventerà un esempio per il mondo di superficie.',
           en: 'Over a visual Den Den Mushi, Hody speaks to all of Fish-Man Island. The palace is his, and the Ryugu Kingdom will be reborn with him as king: anyone who wants peace with humans will be driven out. He shows [[neptune|Neptune]] in chains, to be executed in Gyoncorde Plaza in three hours, and the box of signatures the late queen gathered: those names will tell him who stands against him. [[roronoa-zoro|Zoro]], [[usopp|Usopp]] and [[brook|Brook]] are locked in a room filling with water, and [[monkey-d-luffy|Luffy]] will be made an example to the surface world.',
         },
       },
@@ -668,8 +676,8 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Lascia che cada', en: 'Let it fall' },
         body: {
-          it: 'In mare aperto Hody nuota dietro a [[monkey-d-luffy|Rufy]] e minaccia di ucciderlo, ma [[fukaboshi|Fukaboshi]] porta via Rufy. Con la lama Kirisame sulla pinna dorsale si lancia contro tutti e due, li manca e atterra su Noah. Lì pianta il tridente in [[vander-decken-ix|Decken]], che all’ultimo momento lo tocca e gli lancia un’ascia; Hody usa Decken come scudo. Respinge [[ryuboshi|Ryuboshi]] e [[manboshi|Manboshi]] e afferra [[shirahoshi|Shirahoshi]], ma Rufy, in groppa a Fukaboshi, lo agguanta e lo scaglia via. Quando Decken sviene e Noah comincia a cadere verso l’isola, Hody è soddisfatto: è proprio quello che voleva.',
-          en: 'Out in the open sea, Hody swims after [[monkey-d-luffy|Luffy]] and threatens to kill him, but [[fukaboshi|Fukaboshi]] carries Luffy away. With the Kirisame blade on his back fin he goes for both of them, misses and lands on Noah. There he drives his trident into [[vander-decken-ix|Decken]], who touches him at the last moment and throws an axe; Hody uses Decken as a shield. He knocks [[ryuboshi|Ryuboshi]] and [[manboshi|Manboshi]] aside and grabs [[shirahoshi|Shirahoshi]], but Luffy, riding on Fukaboshi’s back, seizes him and swings him away. When Decken passes out and Noah begins to fall toward the island, Hody is pleased: that is just what he wanted.',
+          it: 'In mare aperto Hody nuota dietro a [[monkey-d-luffy|Rufy]] e minaccia di ucciderlo, ma [[fukaboshi|Fukaboshi]] porta via Rufy. Con la lama Kirisame sulla pinna dorsale si lancia contro tutti e due, li manca e atterra su Noah. Lì pianta il tridente in [[vander-decken-ix|Decken]], che all’ultimo momento lo tocca e gli lancia un’ascia; Hody usa Decken come scudo. Passando ferisce [[ryuboshi|Ryuboshi]] e [[manboshi|Manboshi]] e afferra [[shirahoshi|Shirahoshi]] per i capelli, ma Rufy, in groppa a Fukaboshi, lo colpisce al petto e Hody la lascia andare. Quando Decken sviene e Noah comincia a cadere verso l’isola, Hody è soddisfatto: è proprio quello che voleva.',
+          en: 'Out in the open sea, Hody swims after [[monkey-d-luffy|Luffy]] and threatens to kill him, but [[fukaboshi|Fukaboshi]] carries Luffy away. With the Kirisame blade on his back fin he goes for both of them, misses and lands on Noah. There he drives his trident into [[vander-decken-ix|Decken]], who touches him at the last moment and throws an axe; Hody uses Decken as a shield. He cuts through [[ryuboshi|Ryuboshi]] and [[manboshi|Manboshi]] as he passes and grabs [[shirahoshi|Shirahoshi]] by the hair, but Luffy, riding on Fukaboshi’s back, hits him in the chest and he lets go. When Decken passes out and Noah begins to fall toward the island, Hody is pleased: that is just what he wanted.',
         },
       },
     },
@@ -696,13 +704,24 @@ export const fishManIslandChronicles = {
       },
     },
     {
+      episode: 569,
+      chapter: 649,
+      value: {
+        title: { it: 'La prigione del palazzo', en: 'The palace prison' },
+        body: {
+          it: 'Quando i Re del Mare hanno fermato Noah, i tre principi portano Hody e [[vander-decken-ix|Decken]], entrambi svenuti, in Piazza Gyoncorde e li legano in catene: [[fukaboshi|Fukaboshi]] annuncia che non saranno mai più liberi. Più tardi Hody giace in una cella della prigione del palazzo con i suoi ufficiali e con Decken, ancora privo di sensi.',
+          en: 'When the Sea Kings have stopped Noah, the three princes carry Hody and [[vander-decken-ix|Decken]], both unconscious, into Gyoncorde Plaza and bind them in chains: [[fukaboshi|Fukaboshi]] declares that they will never be free again. Later Hody lies in a cell of the palace prison with his officers and Decken, still out cold.',
+        },
+      },
+    },
+    {
       episode: 570,
       chapter: 650,
       value: {
         title: { it: 'Vecchi in cella', en: 'Old men in a cell' },
         body: {
-          it: 'Hody e i suoi ufficiali sono chiusi nella prigione del palazzo. Poi un soldato avverte [[neptune|Nettuno]] che è successo qualcosa: sono diventati vecchi e fragili. Il [[minister-of-the-right|Ministro della Destra]] capisce perché. Gli Steroidi Energetici erano il contenuto del Tamatebako, il tesoro nazionale, rubato anni fa, e Hody ammette di essere stato lui. Vecchio com’è, giura vendetta contro la ciurma di Cappello di Paglia. Nettuno gli dice che non è più una minaccia per nessuno, che fa solo pena, e che dovrà ripensare alla loro punizione.',
-          en: 'Hody and his officers are locked in the palace prison. Then a soldier brings [[neptune|Neptune]] word that something has happened to them: they have turned into frail old men. The [[minister-of-the-right|Minister of the Right]] works out why. The Energy Steroids were the contents of the Tamatebako, the national treasure, stolen years ago, and Hody admits he was the thief. Old as he is, he swears revenge on the Straw Hats. Neptune tells him he is no longer a threat to anyone, only pitiful, and says he will have to rethink their punishment.',
+          it: 'Un soldato avverte [[neptune|Nettuno]] che nella prigione del palazzo è successo qualcosa a Hody e ai suoi ufficiali: sono diventati vecchi e fragili. Il [[minister-of-the-right|Ministro della Destra]] capisce perché. Gli Steroidi Energetici erano il contenuto del Tamatebako, il tesoro nazionale, rubato anni fa, e Hody ammette di essere stato lui. Vecchio com’è, giura vendetta contro la ciurma di Cappello di Paglia. Nettuno gli dice che non è più una minaccia per nessuno, che fa solo pena, e che dovrà ripensare alla loro punizione.',
+          en: 'A soldier brings [[neptune|Neptune]] word that something has happened to Hody and his officers in the palace prison: they have turned into frail old men. The [[minister-of-the-right|Minister of the Right]] works out why. The Energy Steroids were the contents of the Tamatebako, the national treasure, stolen years ago, and Hody admits he was the thief. Old as he is, he swears revenge on the Straw Hats. Neptune tells him he is no longer a threat to anyone, only pitiful, and says he will have to rethink their punishment.',
         },
       },
     },
@@ -714,8 +733,8 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Il re sulla balena', en: 'The king on the whale' },
         body: {
-          it: 'Nettuno, il gigantesco re del Regno di Ryugu, arriva sull’Isola degli Uomini-Pesce in groppa a una balena, e la gente resta sbalordita nel vederlo avvicinarsi a una ciurma di pirati umani. Chiede a [[megalo|Megalo]], lo squalo che la ciurma di Cappello di Paglia ha liberato dal kraken, se sono loro. Lo sono: Nettuno li chiama gli umani di Cappello di Paglia, li ringrazia per aver salvato lo squalo e li invita a un banchetto al Palazzo Ryugu. Loro accettano.',
-          en: 'Neptune, the giant King of the Ryugu Kingdom, rides out onto Fish-Man Island on the back of a whale, and the locals are astonished to see him approach a crew of human pirates. He asks [[megalo|Megalo]], the shark the Straw Hats freed from the kraken, whether these are the right people. They are: Neptune calls them the Straw Hat humans, thanks them for saving the shark and invites them to a banquet at Ryugu Palace. They accept.',
+          it: 'Nettuno, il gigantesco re del Regno di Ryugu, arriva sull’Isola degli Uomini-Pesce in groppa a una balena, e la gente resta sbalordita nel vederlo avvicinarsi a una ciurma di pirati umani. Chiede a [[megalo|Megalo]], lo squalo che la ciurma di Cappello di Paglia ha liberato dal kraken, se sono loro. Lo sono: Nettuno li chiama gli umani di Cappello di Paglia e li invita al Palazzo Ryugu.',
+          en: 'Neptune, the giant King of the Ryugu Kingdom, rides out onto Fish-Man Island on the back of a whale, and the locals are astonished to see him approach a crew of human pirates. He asks [[megalo|Megalo]], the shark the Straw Hats freed from the kraken, whether these are the right people. They are: Neptune calls them the Straw Hat humans and invites them to Ryugu Palace.',
         },
       },
     },
@@ -736,8 +755,8 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Ultramarine', en: 'Ultramarine' },
         body: {
-          it: 'La principessa è sparita dalla torre, e Nettuno, in lacrime, incolpa [[monkey-d-luffy|Rufy]]. Poi arrivano [[hody-jones|Hody Jones]] e [[vander-decken-ix|Decken]], e Nettuno accusa Decken di averla rapita. Quando Decken parte a cercarla, il re supplica i pirati di inseguirlo. Hody allaga il palazzo, e Nettuno si mette davanti ai suoi soldati e incassa il colpo. Quando [[roronoa-zoro|Zoro]] gli taglia le catene, apre con un colpo d’acqua, Ultramarine, una via di fuga per le guardie e i ministri, a costo della propria schiena. Steso a terra e incapace di muoversi, si fa portare via dalla sua balena, ma Hody lo afferra per la pinna e lo cattura.',
-          en: 'The princess is gone from her tower, and Neptune, in tears, blames [[monkey-d-luffy|Luffy]]. Then [[hody-jones|Hody Jones]] and [[vander-decken-ix|Decken]] arrive, and Neptune accuses Decken of taking her. When Decken leaves to find her, the king begs the pirates to go after him. Hody floods the palace, and Neptune puts himself in front of his soldiers and takes the blow. Once [[roronoa-zoro|Zoro]] cuts his chains, he blasts open an escape route for the guards and ministers with a strike of water, Ultramarine, at the cost of his own back. Flat on the floor and unable to move, he lets his whale carry him away, but Hody grabs him by the fin and captures him.',
+          it: 'La principessa è sparita dalla torre, e Nettuno, in lacrime, incolpa [[monkey-d-luffy|Rufy]]. Poi arrivano [[hody-jones|Hody Jones]] e [[vander-decken-ix|Decken]], e Nettuno accusa Decken di averla rapita. Quando Decken parte a cercarla, il re supplica i pirati di inseguirlo. Hody allaga il palazzo, e Nettuno si mette davanti ai suoi soldati e incassa il colpo. Quando [[roronoa-zoro|Zoro]] gli taglia le catene, apre con un colpo d’acqua, Ultramarine, una via di fuga per le guardie e i ministri, a costo della propria schiena. Steso a terra e incapace di muoversi, si fa portare via dalla sua balena, ma Hody lo afferra per la pinna e lo trascina indietro.',
+          en: 'The princess is gone from her tower, and Neptune, in tears, blames [[monkey-d-luffy|Luffy]]. Then [[hody-jones|Hody Jones]] and [[vander-decken-ix|Decken]] arrive, and Neptune accuses Decken of taking her. When Decken leaves to find her, the king begs the pirates to go after him. Hody floods the palace, and Neptune puts himself in front of his soldiers and takes the blow. Once [[roronoa-zoro|Zoro]] cuts his chains, he blasts open an escape route for the guards and ministers with a strike of water, Ultramarine, at the cost of his own back. Flat on the floor and unable to move, he lets his whale carry him away, but Hody grabs him by the fin and drags him back.',
         },
       },
     },
@@ -747,8 +766,8 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Una parola sola: umani', en: 'One word: humans' },
         body: {
-          it: 'Sedici anni fa, Nettuno dice ai suoi ministri che il sogno di sua moglie risale a secoli prima: i loro antenati tentarono la stessa cosa, e finì nel rimpianto. Poi [[fisher-tiger|Fisher Tiger]] viene a palazzo e gli annuncia che libererà gli schiavi. Nettuno gli chiede che cosa abbia visto nei suoi viaggi. “Gli umani”, risponde Tiger, e la regina piange. Presto arriva la notizia che Tiger ha attaccato Mary Geoise e liberato i suoi schiavi, e tutta l’isola lo festeggia come un eroe. Nettuno sa che per questo l’Isola degli Uomini-Pesce non potrà partecipare al vertice mondiale, e la regina dice che nessuno avrebbe potuto fermarlo: ha sentito la voce del suo cuore.',
-          en: 'Sixteen years ago, Neptune tells his ministers that his wife’s dream goes back centuries: their ancestors tried the same thing, and it ended in regret. Then [[fisher-tiger|Fisher Tiger]] comes to the palace and tells him he is going to free the slaves. Neptune asks what he saw on his travels. “Humans,” Tiger answers, and the queen weeps. Soon news arrives that Tiger has attacked Mary Geoise and freed its slaves, and the whole island celebrates him as a hero. Neptune knows that because of it Fish-Man Island will not be able to attend the World Summit, and the queen says nobody could have stopped him: she heard the voice in his heart.',
+          it: 'Sedici anni fa, Nettuno dice che il sogno di sua moglie risale a secoli prima: i loro antenati tentarono la stessa cosa, e finì nel rimpianto. Poi [[fisher-tiger|Fisher Tiger]] viene a palazzo e gli annuncia che libererà gli schiavi. Nettuno gli chiede che cosa abbia visto nei suoi viaggi. “Gli umani”, risponde Tiger, e la regina piange. Presto arriva la notizia che Tiger ha attaccato Mary Geoise e liberato i suoi schiavi, e tutta l’isola lo festeggia come un eroe. Nettuno sa che per questo l’Isola degli Uomini-Pesce non potrà partecipare al vertice mondiale, e la regina dice che nessuno avrebbe potuto fermarlo: ha sentito la voce del suo cuore.',
+          en: 'Sixteen years ago, Neptune says that his wife’s dream goes back centuries: their ancestors tried the same thing, and it ended in regret. Then [[fisher-tiger|Fisher Tiger]] comes to the palace and tells him he is going to free the slaves. Neptune asks what he saw on his travels. “Humans,” Tiger answers, and the queen weeps. Soon news arrives that Tiger has attacked Mary Geoise and freed its slaves, and the whole island celebrates him as a hero. Neptune knows that because of it Fish-Man Island will not be able to attend the World Summit, and the queen says nobody could have stopped him: she heard the voice in his heart.',
         },
       },
     },
@@ -767,10 +786,10 @@ export const fishManIslandChronicles = {
       episode: 553,
       chapter: 633,
       value: {
-        title: { it: 'Nella piazza di Gyoncorde', en: 'In Gyoncorde Plaza' },
+        title: { it: 'In Piazza Gyoncorde', en: 'In Gyoncorde Plaza' },
         body: {
-          it: 'Portato in catene verso la piazza di Gyoncorde, Nettuno dice a [[hody-jones|Hody]], piegato in due dagli Steroidi Energetici, che sta pagando per averne abusato. Vede i suoi figli [[fukaboshi|Fukaboshi]], [[ryuboshi|Ryuboshi]] e [[manboshi|Manboshi]] cadere e finire in catene accanto a lui. Poi Hody racconta alla folla di aver ucciso lui [[otohime|Otohime]], e quando Nettuno si infuria, lo ferisce con un colpo d’acqua. Mentre Hody si prepara a decapitarlo, [[monkey-d-luffy|Rufy]] salta fuori dalla bocca di [[megalo|Megalo]] e lo scaraventa via con un calcio.',
-          en: 'Taken in chains toward Gyoncorde Plaza, Neptune tells [[hody-jones|Hody]], doubled over by the Energy Steroids, that he is paying for relying on them. He watches his sons [[fukaboshi|Fukaboshi]], [[ryuboshi|Ryuboshi]] and [[manboshi|Manboshi]] fall and be chained beside him. Then Hody tells the crowd that he killed [[otohime|Otohime]] himself, and when Neptune rages, Hody wounds him with a shot of water. As Hody gets ready to behead him, [[monkey-d-luffy|Luffy]] springs out of [[megalo|Megalo]]’s mouth and kicks Hody away.',
+          it: 'Portato in catene verso Piazza Gyoncorde, Nettuno dice a [[hody-jones|Hody]], piegato in due dagli Steroidi Energetici, che sta pagando per averne abusato. Vede i suoi figli [[fukaboshi|Fukaboshi]], [[ryuboshi|Ryuboshi]] e [[manboshi|Manboshi]] cadere e finire in catene accanto a lui. Poi Hody racconta alla folla di aver ucciso lui [[otohime|Otohime]], e quando Nettuno si infuria, lo ferisce con un colpo d’acqua. Mentre Hody si prepara a decapitarlo, [[monkey-d-luffy|Rufy]] salta fuori dalla bocca di [[megalo|Megalo]] e lo scaraventa via con un calcio. Poi le mani spuntate da [[nico-robin|Robin]] aprono le catene della famiglia reale, e la sua balena, Hoe, porta via lui e i suoi figli.',
+          en: 'Taken in chains toward Gyoncorde Plaza, Neptune tells [[hody-jones|Hody]], doubled over by the Energy Steroids, that he is paying for relying on them. He watches his sons [[fukaboshi|Fukaboshi]], [[ryuboshi|Ryuboshi]] and [[manboshi|Manboshi]] fall and be chained beside him. Then Hody tells the crowd that he killed [[otohime|Otohime]] himself, and when Neptune rages, Hody wounds him with a shot of water. As Hody gets ready to behead him, [[monkey-d-luffy|Luffy]] springs out of [[megalo|Megalo]]’s mouth and kicks Hody away. Then hands sprouted by [[nico-robin|Robin]] unlock the royal family’s chains, and his whale, Hoe, carries him and his sons off.',
         },
       },
     },
@@ -780,7 +799,7 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Una vecchia promessa', en: 'An old promise' },
         body: {
-          it: 'Fermata Noah, a Nettuno non importa che il tesoro del palazzo sia sparito: per poco non hanno perso il paese intero. Fa dichiarare innocente la ciurma di Cappello di Paglia. I Nuovi Pirati Uomini-Pesce di basso rango vivranno sull’isola a lavorare sotto la sorveglianza dell’esercito, e il Quartiere degli Uomini-Pesce viene chiuso. Poi richiama [[monkey-d-luffy|Rufy]] per il banchetto promesso. Alla festa, [[nico-robin|Robin]] gli chiede del messaggio sul Poneglyph della Foresta Marina. Nettuno le dice quello che sa la famiglia reale: si tratta delle scuse di un uomo della superficie del Secolo Buio alla Principessa Sirena di allora, per una promessa che non ha potuto mantenere, e la famiglia deve custodire Noah fino al giorno stabilito. Robin gli dice come si chiamava quella principessa, e che cos’è [[shirahoshi|Shirahoshi]]: l’Arma Ancestrale Poseidon.',
+          it: 'Fermata Noah, a Nettuno non importa che il tesoro del palazzo sia sparito: per poco non hanno perso il paese intero. Fa dichiarare innocente la ciurma di Cappello di Paglia. I Nuovi Pirati Uomini-Pesce di basso rango vivranno sull’isola ai lavori forzati sotto la sorveglianza dell’esercito, e il Quartiere degli Uomini-Pesce viene chiuso. Poi richiama [[monkey-d-luffy|Rufy]] per il banchetto promesso. Alla festa, [[nico-robin|Robin]] gli chiede del messaggio sul Poneglyph della Foresta Marina. Nettuno le dice quello che sa la famiglia reale: si tratta delle scuse di un uomo della superficie del Secolo Buio alla Principessa Sirena di allora, per una promessa che non ha potuto mantenere, e la famiglia deve custodire Noah fino al giorno stabilito. Robin gli dice come si chiamava quella principessa, e che cos’è [[shirahoshi|Shirahoshi]]: l’Arma Ancestrale Poseidon.',
           en: 'With Noah stopped, Neptune does not care that the palace treasury is gone: they very nearly lost the whole country. He has the Straw Hats declared innocent. The New Fish-Man Pirates of low rank will live on the island doing hard labour under the army’s watch, and the Fish-Man District is sealed off. Then he calls [[monkey-d-luffy|Luffy]] back for the promised banquet. During it, [[nico-robin|Robin]] asks him about the message on the Poneglyph in the Sea Forest. Neptune tells her what the royal family knows: an apology from a man of the surface in the Void Century to the Mermaid Princess of that time, for a promise he could not keep, and the family must guard Noah until the appointed day. Robin tells him what that princess was called, and what [[shirahoshi|Shirahoshi]] is: the Ancient Weapon Poseidon.',
         },
       },
@@ -824,7 +843,7 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Un debito con Otohime', en: 'A debt to Otohime' },
         body: {
-          it: 'Scortata da [[monkey-d-garp|Garp]], la famiglia di Nettuno sale fino a Mary Geoise, e il re è felice di vedere [[shirahoshi|Shirahoshi]] meravigliarsi del sole e del cielo. Ma nella piazza del palazzo il Drago Celeste Charlos fa afferrare Shirahoshi da uno schiavo gigante: ne farà il suo animale. Nettuno, furioso, è pronto a scatenare una guerra con gli umani e chiede perdono a [[otohime|Otohime]]. Allora un altro Nobile Mondiale, [[donquixote-mjosgard|Mjosgard]], abbatte Charlos con una mazza e fa liberare la principessa. Racconta che Otohime gli salvò la vita e lo rese un uomo migliore, e ha un debito con il Regno di Ryugu. Mentre [[mansherry|Mansherry]] cura i lividi di Shirahoshi, Mjosgard promette di proteggerla per tutto il Reverie, e Nettuno lo ringrazia.',
+          it: 'Scortata da [[monkey-d-garp|Garp]], la famiglia di Nettuno sale fino a Mary Geoise, e il re è felice di vedere [[shirahoshi|Shirahoshi]] meravigliarsi del sole e del cielo. Ma nella piazza del palazzo il Drago Celeste Charlos fa afferrare Shirahoshi da uno schiavo gigante: ne farà il suo animale. Nettuno, furioso, è pronto a scatenare una guerra con gli umani e chiede perdono a [[otohime|Otohime]]. Allora un altro Nobile Mondiale, [[donquixote-mjosgard|Myosgard]], abbatte Charlos con una mazza e fa liberare la principessa. Racconta che Otohime gli salvò la vita e lo rese un uomo migliore, e ha un debito con il Regno di Ryugu. Mentre [[mansherry|Mansherry]] cura i lividi di Shirahoshi, Myosgard promette di proteggerla per tutto il Reverie, e Nettuno lo ringrazia.',
           en: 'Escorted by [[monkey-d-garp|Garp]], Neptune’s family rides up to Mary Geoise, and the king is glad to see [[shirahoshi|Shirahoshi]] marvel at the sun and the sky. But in the palace plaza, the Celestial Dragon Charlos has a giant slave grab Shirahoshi: she will be his pet. Neptune, enraged, is ready to start a war with humans, and asks [[otohime|Otohime]] to forgive him. Then another World Noble, [[donquixote-mjosgard|Mjosgard]], strikes Charlos down with a mace and has the princess set free. He tells how Otohime saved his life and made a better man of him, and that he owes the Ryugu Kingdom a debt. While [[mansherry|Mansherry]] heals Shirahoshi’s bruises, Mjosgard promises to protect her for the whole Reverie, and Neptune thanks him.',
         },
       },
@@ -835,8 +854,8 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Un tè con Garp', en: 'Tea with Garp' },
         body: {
-          it: 'Finito il Reverie, la famiglia di Nettuno torna al Palazzo Ryugu, ancora scortata da [[monkey-d-garp|Garp]]. Nettuno lo invita a riposarsi a palazzo, e Garp accetta solo una tazza di tè. Parlano di quanto il Reverie possa essere burrascoso, con re che litigano fin quasi a venire alle mani. Poi Garp tira fuori un fatto che riguarda il Regno di Arabasta.',
-          en: 'With the Reverie over, Neptune’s family returns to Ryugu Palace, still escorted by [[monkey-d-garp|Garp]]. Neptune invites him to rest at the palace, and Garp accepts only a cup of tea. They talk about how stormy a Reverie can be, with kings quarrelling almost to blows. Then Garp brings up something that happened concerning the Arabasta Kingdom.',
+          it: 'Finito il Reverie, la famiglia di Nettuno torna al Palazzo Ryugu, ancora scortata da [[monkey-d-garp|Garp]]. Nettuno lo invita a riposarsi a palazzo, e Garp accetta solo una tazza di tè. Parlano di quanto il Reverie possa essere burrascoso, con re che litigano fin quasi a venire alle mani. Poi Garp tira fuori un fatto che riguarda il Regno di Alabasta.',
+          en: 'With the Reverie over, Neptune’s family returns to Ryugu Palace, still escorted by [[monkey-d-garp|Garp]]. Neptune invites him to rest at the palace, and Garp accepts only a cup of tea. They talk about how stormy a Reverie can be, with kings quarrelling almost to blows. Then Garp brings up something that happened concerning the kingdom of Alabasta.',
         },
       },
     },
@@ -892,7 +911,7 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'L’ultima promessa', en: 'The last promise' },
         body: {
-          it: 'Dieci anni fa, un Nobile Mondiale naufragato punta la pistola contro sua madre, [[otohime|Otohime]], e Shirahoshi, sei anni, grida. Intorno all’isola si alzano i Re del Mare; lei non se ne accorge nemmeno. Poi la regina spiega ai tre principi che cosa sa fare la loro sorella: un potere che potrebbe fare un gran bene o, in mani sbagliate, distruggere il mondo, e che lei potrebbe scatenare senza volerlo se le emozioni la travolgessero. I fratelli promettono di proteggerla. Poco dopo, nella piazza di Gyoncorde, la regina viene colpita, e nella confusione [[vander-decken-ix|Decken]] tocca Shirahoshi. Lei sta per perdere il controllo, e [[ryuboshi|Ryuboshi]] e [[manboshi|Manboshi]] ballano e cantano per calmarla. La madre chiede ai figli di non odiare chi le ha sparato, e tutti e quattro intrecciano il mignolo con il suo un’ultima volta.',
+          it: 'Dieci anni fa, un Nobile Mondiale naufragato punta la pistola contro sua madre, [[otohime|Otohime]], e Shirahoshi, sei anni, grida. Intorno all’isola si alzano i Re del Mare; lei non se ne accorge nemmeno. Poi la regina spiega ai tre principi che cosa sa fare la loro sorella: un potere che potrebbe fare un gran bene o, in mani sbagliate, distruggere il mondo, e che lei potrebbe scatenare senza volerlo se le emozioni la travolgessero. I fratelli promettono di proteggerla. Poco dopo, in Piazza Gyoncorde, la regina viene colpita, e nella confusione [[vander-decken-ix|Decken]] tocca Shirahoshi. Lei sta per perdere il controllo, e [[ryuboshi|Ryuboshi]] e [[manboshi|Manboshi]] ballano e cantano per calmarla. La madre chiede ai figli di non odiare chi le ha sparato, e tutti e quattro intrecciano il mignolo con il suo un’ultima volta.',
           en: 'Ten years ago, a shipwrecked World Noble holds her mother, [[otohime|Otohime]], at gunpoint, and Shirahoshi, aged six, screams. Sea Kings rise around the island; she does not even notice them. Then the queen tells the three princes what their sister can do: a power that could do great good or, in the wrong hands, destroy the world, and that she could unleash without meaning to if her feelings overwhelmed her. The brothers promise to protect her. Soon after, in Gyoncorde Plaza, the queen is shot, and in the confusion [[vander-decken-ix|Decken]] touches Shirahoshi. She is about to lose control, and [[ryuboshi|Ryuboshi]] and [[manboshi|Manboshi]] dance and sing to calm her. Their mother asks her children not to hate whoever shot her, and all four of them link little fingers with her one last time.',
         },
       },
@@ -909,13 +928,35 @@ export const fishManIslandChronicles = {
       },
     },
     {
-      episode: 553,
-      chapter: 633,
+      episode: 552,
+      chapter: 632,
       value: {
         title: { it: 'Lo sapeva', en: 'She knew' },
         body: {
-          it: 'In groppa a [[megalo|Megalo]] con [[jinbe|Jinbe]], Shirahoshi parte verso la piazza di Gyoncorde, finisce in una rete trappola e viene portata in catene davanti a [[hody-jones|Hody]]. Quando Hody svela di aver ucciso lui sua madre e glielo sbatte in faccia, lei risponde che lo sapeva da sempre. Megalo lo ha visto e glielo ha raccontato, ma lei ha taciuto per rispettare l’ultimo desiderio della madre: nessun odio verso il colpevole. Hody ride e minaccia il padre e i fratelli. Allora Shirahoshi chiama aiuto, e [[monkey-d-luffy|Rufy]] esce dalla bocca di Megalo e lo spedisce lontano con un calcio.',
-          en: 'Riding [[megalo|Megalo]] with [[jinbe|Jinbe]], Shirahoshi sets off for Gyoncorde Plaza, is caught in a net trap and brought in chains before [[hody-jones|Hody]]. When Hody reveals that he killed her mother and throws it in her face, she answers that she knew all along. Megalo saw it and told her, but she kept quiet to honour her mother’s last wish: no hatred for the culprit. Hody laughs and threatens her father and brothers. Then Shirahoshi cries out for help, and [[monkey-d-luffy|Luffy]] comes out of Megalo’s mouth and kicks Hody far away.',
+          it: 'In groppa a [[megalo|Megalo]] con [[jinbe|Jinbe]], Shirahoshi parte verso Piazza Gyoncorde. Sopra la piazza vede qualcosa che sembra suo padre e ci si precipita, ma è una trappola, e viene portata in catene davanti a [[hody-jones|Hody]] insieme a Jinbe e Megalo. Quando Hody svela di aver ucciso lui sua madre e glielo sbatte in faccia, lei risponde che lo sapeva da sempre.',
+          en: 'Riding [[megalo|Megalo]] with [[jinbe|Jinbe]], Shirahoshi sets off for Gyoncorde Plaza. Over the plaza she sees what looks like her father and hurries toward it, but it is a trap, and she is brought down in chains before [[hody-jones|Hody]] along with Jinbe and Megalo. When Hody reveals that he killed her mother and throws it in her face, she answers that she knew all along.',
+        },
+      },
+    },
+    {
+      episode: 553,
+      chapter: 633,
+      value: {
+        title: { it: 'L’ultimo desiderio', en: 'Her mother’s last wish' },
+        body: {
+          it: 'Shirahoshi spiega: [[megalo|Megalo]] ha visto [[hody-jones|Hody]] sparare a sua madre e glielo ha raccontato, ma lei ha taciuto per rispettare l’ultimo desiderio della madre: nessun odio verso nessuno. Hody ride e la chiama stupidità, poi colpisce suo padre e i suoi fratelli e si prepara a decapitare il re. Mentre la folla invoca [[monkey-d-luffy|Rufy]], Rufy esce dalla bocca di Megalo e spedisce Hody lontano con un calcio. Poi le mani spuntate da [[nico-robin|Robin]] aprono le catene della famiglia reale.',
+          en: 'Shirahoshi explains: [[megalo|Megalo]] saw [[hody-jones|Hody]] shoot her mother and told her, but she kept quiet to honour her mother’s last wish: no hatred for anyone. Hody laughs and calls it stupidity, then strikes down her father and brothers and gets ready to behead the king. As the crowd calls for [[monkey-d-luffy|Luffy]], Luffy comes out of Megalo’s mouth and kicks Hody far away. Then hands sprouted by [[nico-robin|Robin]] unlock the royal family’s chains.',
+        },
+      },
+    },
+    {
+      episode: 557,
+      chapter: 636,
+      value: {
+        title: { it: 'Nella stretta del kraken', en: 'In the kraken’s grip' },
+        body: {
+          it: 'In Piazza Gyoncorde Shirahoshi è tra i tentacoli del kraken [[surume|Seppy]], ormai dalla parte della ciurma di Cappello di Paglia, quando [[hody-jones|Hody]] gli ordina di stritolarla: sa dove vivono i fratelli di Seppy, al Polo Nord, e può farli uccidere quando vuole. Seppy comincia a stringere, e le fa male. Poi [[monkey-d-luffy|Rufy]] dice a Seppy che proteggerà anche i suoi fratelli, perché sono amici, e Seppy allenta la presa.',
+          en: 'In Gyoncorde Plaza, Shirahoshi is in the tentacles of the kraken [[surume|Surume]], now on the Straw Hats’ side, when [[hody-jones|Hody]] orders him to crush her: he knows where Surume’s brothers live, at the North Pole, and can have them killed any time. Surume starts to squeeze, and it hurts. Then [[monkey-d-luffy|Luffy]] tells Surume he will protect his brothers too, since they are friends, and Surume eases his grip.',
         },
       },
     },
@@ -1011,8 +1052,8 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Ritorno a casa', en: 'Home again' },
         body: {
-          it: 'Finito il Reverie, Shirahoshi torna al Palazzo Ryugu con la sua famiglia e ringrazia [[monkey-d-garp|Garp]] per averli scortati. A palazzo, davanti a una tazza di tè, Garp comincia a raccontare un fatto che riguarda il regno di Arabasta, e Shirahoshi si preoccupa per [[nefertari-vivi|Bibi]].',
-          en: 'With the Reverie over, Shirahoshi comes home to Ryugu Palace with her family and thanks [[monkey-d-garp|Garp]] for escorting them. At the palace, over a cup of tea, Garp begins to tell of something that happened concerning the kingdom of Arabasta, and Shirahoshi worries about [[nefertari-vivi|Vivi]].',
+          it: 'Finito il Reverie, Shirahoshi torna al Palazzo Ryugu con la sua famiglia e ringrazia [[monkey-d-garp|Garp]] per averli scortati. A palazzo, davanti a una tazza di tè, Garp comincia a raccontare un fatto che riguarda il Regno di Alabasta, e Shirahoshi si preoccupa per [[nefertari-vivi|Bibi]].',
+          en: 'With the Reverie over, Shirahoshi comes home to Ryugu Palace with her family and thanks [[monkey-d-garp|Garp]] for escorting them. At the palace, over a cup of tea, Garp begins to tell of something that happened concerning the kingdom of Alabasta, and Shirahoshi worries about [[nefertari-vivi|Vivi]].',
         },
       },
     },
@@ -1020,7 +1061,7 @@ export const fishManIslandChronicles = {
   'fisher-tiger': [
     {
       episode: 540,
-      chapter: 621,
+      chapter: 622,
       value: {
         title: { it: 'Ritorno a casa', en: 'The return' },
         body: {

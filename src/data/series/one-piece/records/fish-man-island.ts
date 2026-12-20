@@ -966,7 +966,15 @@ export const fishManIsland: OnePieceSaga = {
         it: 'È la figlia più piccola del re e l’unica femmina, una sirena alta quanto il salone che la ospita e pronta a piangere per un nonnulla. Da dieci anni non esce dalla torre in cui vive: le hanno detto che là fuori c’è qualcuno che la vuole morta e lei ha smesso di chiedere perché. Dalla finestra guarda un mare che non le è mai stato concesso.',
         en: 'She is the king’s youngest child and his only daughter, a mermaid as tall as the hall that holds her and ready to cry at nothing at all. She has not left her tower in ten years: she was told that somebody out there wants her dead and she stopped asking why. From the window she watches a sea she has never been allowed into.',
       },
-      status: [{ episode: 531, value: 'alive' }],
+      status: [
+        { episode: 531, value: 'alive' },
+        // Episode 552 adapts chapter 632: caught in Hody's trap, she is brought
+        // down in chains into Gyoncorde Plaza.
+        { episode: 552, chapter: 632, value: 'captured' },
+        // Episode 553 adapts chapter 633: Robin's hands unlock the royal
+        // family's chains.
+        { episode: 553, chapter: 633, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 531,
