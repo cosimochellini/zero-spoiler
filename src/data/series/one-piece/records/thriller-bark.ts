@@ -485,6 +485,7 @@ export const thrillerBark: OnePieceSaga = {
       bounty: [{ episode: 917, value: 320_000_000 }],
     },
     'absalom': {
+      chronicle: thrillerBarkChronicles.absalom,
       relationships: thrillerBarkRelationships.absalom,
       role: { it: 'Generale degli zombie', en: 'General of the zombies' },
       log: {
@@ -515,6 +516,7 @@ export const thrillerBark: OnePieceSaga = {
       ],
     },
     'hogback': {
+      chronicle: thrillerBarkChronicles.hogback,
       relationships: thrillerBarkRelationships.hogback,
       role: { it: 'Chirurgo', en: 'Surgeon' },
       log: {
@@ -585,6 +587,7 @@ export const thrillerBark: OnePieceSaga = {
       ],
     },
     'oars': {
+      chronicle: thrillerBarkChronicles.oars,
       relationships: thrillerBarkRelationships.oars,
       role: { it: 'Zombie speciale', en: 'Special zombie' },
       log: {
