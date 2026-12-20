@@ -476,6 +476,7 @@ export const fishManIsland: OnePieceSaga = {
   dossiers: {
     'caribou': {
       relationships: fishManIslandRelationships.caribou,
+      chronicle: fishManIslandChronicles.caribou,
       role: {
         it: 'Capitano dei Pirati di Caribou',
         en: 'Captain of the Caribou Pirates',
@@ -679,6 +680,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'vander-decken-ix': {
       relationships: fishManIslandRelationships['vander-decken-ix'],
+      chronicle: fishManIslandChronicles['vander-decken-ix'],
       role: {
         it: 'Capitano dell’Olandese Volante',
         en: 'Captain of the Flying Dutchman',
@@ -785,6 +787,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'hody-jones': {
       relationships: fishManIslandRelationships['hody-jones'],
+      chronicle: fishManIslandChronicles['hody-jones'],
       role: {
         it: 'Capitano dei Nuovi Pirati Uomini-Pesce',
         en: 'Captain of the New Fish-Man Pirates',
@@ -828,6 +831,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'neptune': {
       relationships: fishManIslandRelationships.neptune,
+      chronicle: fishManIslandChronicles.neptune,
       role: { it: 'Re del Regno di Ryugu', en: 'King of the Ryugu Kingdom' },
       log: {
         it: 'Scende dal palazzo in groppa alla sua balena, senza guardie, e nella piazza la gente non lo ha mai visto di persona. Arrivando grida il proprio nome. È venuto per gli umani che lo squalo Megalo gli indica, e li invita al Palazzo di Ryugu.',
@@ -953,6 +957,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'shirahoshi': {
       relationships: fishManIslandRelationships.shirahoshi,
+      chronicle: fishManIslandChronicles.shirahoshi,
       role: {
         it: 'Principessa del Regno di Ryugu',
         en: 'Princess of the Ryugu Kingdom',
@@ -961,7 +966,15 @@ export const fishManIsland: OnePieceSaga = {
         it: 'È la figlia più piccola del re e l’unica femmina, una sirena alta quanto il salone che la ospita e pronta a piangere per un nonnulla. Da dieci anni non esce dalla torre in cui vive: le hanno detto che là fuori c’è qualcuno che la vuole morta e lei ha smesso di chiedere perché. Dalla finestra guarda un mare che non le è mai stato concesso.',
         en: 'She is the king’s youngest child and his only daughter, a mermaid as tall as the hall that holds her and ready to cry at nothing at all. She has not left her tower in ten years: she was told that somebody out there wants her dead and she stopped asking why. From the window she watches a sea she has never been allowed into.',
       },
-      status: [{ episode: 531, value: 'alive' }],
+      status: [
+        { episode: 531, value: 'alive' },
+        // Episode 552 adapts chapter 632: caught in Hody's trap, she is brought
+        // down in chains into Gyoncorde Plaza.
+        { episode: 552, chapter: 632, value: 'captured' },
+        // Episode 553 adapts chapter 633: Robin's hands unlock the royal
+        // family's chains.
+        { episode: 553, chapter: 633, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 531,
@@ -1251,6 +1264,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'fisher-tiger': {
       relationships: fishManIslandRelationships['fisher-tiger'],
+      chronicle: fishManIslandChronicles['fisher-tiger'],
       role: {
         it: 'Capitano dei Pirati del Sole',
         en: 'Captain of the Sun Pirates',
