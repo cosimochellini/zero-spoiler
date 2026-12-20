@@ -4635,4 +4635,281 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapter 480 (pages 4–19) and episode 373: Oars stands again, Brook carries Luffy up the mast, Nami’s rain, the frozen legs, the rudder chain, Zoro and Sanji straightening the spine, Chopper’s explanation, the Gigant Bazooka and the fall. Chapter 481 (pages 4 and 12) and episode 373 (Oars Qref name=c481): Oars cannot move, and Moria, swelling with the shadows of Shadow’s Asgard, takes Luffy’s shadow back out of him, leaving the body lifeless. Added after the independent verifier (#2133). The useless right arm (manga) is left out. https://onepiece.fandom.com/wiki/Chapter_481',
     },
   },
+  // The Fish-Man Island leads and seat holders that had no chronicle (#2134).
+  'caribou': {
+    '519:602': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_519',
+      note: 'Threshold entry. Episode 519 (the recruits meet at Grove 46, tailed by Marines, and Caribou looks suspiciously toward the hidden Marine) and chapter 600 (the Marine spying, the Caribou brothers named with their bounties of 210 and 190 million). The capture and the stab are left for the next story. The events end in chapter 600; the story declares Caribou’s own chapter, 602, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_600',
+    },
+    '521:602': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_521',
+      note: 'Chapter 601 and episode 521: the Marines surround the grove, the fake Luffy (Demalo Black) orders Caribou to use the captured Marine as a shield, Caribou ignores him and kills him, the battle, the Pacifista arrive. How he kills him is left out (a spear and a live grave in chapter 600, a gunshot in the episode), and so is the Logia shown on a Marine, which is anime-only. The title follows the order he ignores. The story declares Caribou’s own chapter, 602. https://onepiece.fandom.com/wiki/Chapter_601',
+    },
+    '523:603': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_523',
+      note: 'Chapter 603 and episode 523: the Caribou Pirates escape with some of the fakes, Coribou and the crew dig graves, Caribou meant to kill the Straw Hats from inside, he smothers the fake Sanji, the fake Sogeking’s bazooka sinks into him (a Logia), and the Caribou Pirates follow the Sunny underwater. Sentomaru’s report is left out. https://onepiece.fandom.com/wiki/Chapter_603',
+    },
+    '524:605': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_524',
+      note: 'Chapters 604–605 and episode 524: Momoo tows the ship, only Caribou boards the Sunny, Momoo recognises Nami, Sanji and Luffy and flees with the ship, Caribou begs not to be thrown overboard and makes excuses, the current, the kraken, and the kraken crushing Coribou’s ship when it returns. The “human bullet” lie and Luffy poking him with a stick are manga-only (episode 524 anime notes), so the story only says he makes excuses. https://onepiece.fandom.com/wiki/Chapter_605',
+    },
+    '525:606': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_525',
+      note: 'Chapter 606 and episode 525: Caribou slips his ropes and hides in a barrel plotting to kill the crew, Franky seals the barrel. The girls’ room and the “Mister Trunks” plea are left out; who seals what with which plates follows the chapter, and the episode confirms Franky traps him. https://onepiece.fandom.com/wiki/Chapter_606',
+    },
+    '531:612': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_531',
+      note: 'Chapter 612 and episode 531 (the flashback opening the episode): a mermaid pries the barrel open at Mermaid Cove, Caribou turns into a swamp and swallows the mermaids, the Swamp-Swamp Fruit, thanks for the “treasure island”. Ishilly is not a record and stays unnamed; his thoughts on mermaid prices are manga-only. https://onepiece.fandom.com/wiki/Chapter_612',
+    },
+    '571:651': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_571',
+      note: 'Chapters 650–651 and episodes 570–571: Caribou overhears Neptune and Robin about Poseidon, goes to kidnap Shirahoshi, Luffy, Zoro and Sanji catch him, Luffy kicks him out of the tower, Neptune names him the treasury thief and promises the treasure to the crew, the three find him knocked out by one punch with the treasure spilled out and bag it. https://onepiece.fandom.com/wiki/Chapter_651',
+    },
+    '572:653': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_572',
+      note: 'Episode 572 and chapter 652: Caribou wakes, the treasure gone, sees Pekoms and Baron Tamago with three bags, the gatling gun from his stomach, Pekoms’s shell, the scythe, one Haki punch. His idea of winning a “certain person’s” favour is anime-only and left out. The events end in chapter 652; the story declares chapter 653, where Pekoms and Baron Tamago open, so it can link them. https://onepiece.fandom.com/wiki/Chapter_652',
+    },
+    '919:926': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_919',
+      note: 'Chapter 926 and episode 919 (Caribou page Qref chap=926 page=15–17 ep=919; chapter 926 notes him as a prisoner at Udon, and episode 919 lists him): Luffy and Kid, who emptied the rations, brought before the deputy warden Dobon, his hippo meant to punish them, Dobon beaten by the pair. The seastone cuffs are named in the episode summary only, and Kid’s retort and the cheering prisoners in the chapter only, so both are left out. The story declares 919/926, the pair of his imprisoned step. https://onepiece.fandom.com/wiki/Chapter_926',
+    },
+    '945:946': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_945',
+      note: 'Chapter 928 and episode 923 (the rumour about Kid’s arm, Kid saying he lost it to the Red Hair Pirates), chapters 940–941 and episodes 937–938 (Raizo arrives with Caribou on their side, the pot of red bean soup stolen from Queen: episode 937 and its anime notes; chapter 941 the soup gone), chapter 946 and episode 945 (the Smart Tanishi need a Boss Tanishi, Caribou disables it and cuts off Udon). The meal tickets, the plea to serve Luffy and Luffy accepting are manga-only in the summaries and left out. https://onepiece.fandom.com/wiki/Chapter_946',
+    },
+    '1047:1023': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1047',
+      note: 'Chapters 1020–1023 and episodes 1043–1047: Caribou arrives at Tokage Port with food kept in his body, Luffy eats it all (chapter 1022, episode 1045 anime notes), Caribou and the Heart Pirates panic at the dragon, Shinobu aged Momonosuke (episode 1047). His demand to be paid back is manga-only and left out. https://onepiece.fandom.com/wiki/Chapter_1023',
+    },
+    '1156:1126': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1156',
+      note: 'Chapters 1107–1108 and episodes 1141–1142: Caribou begs Augur and Devon to take him to Blackbeard, Augur holds him at gunpoint, he claims information on two Ancient Weapons (Poseidon and Pluton in episode 1142), they take him. Chapter 1126 and episode 1156: Devon brings him to Hachinosu. Chapter 1122 pages 4–5 and episode 1153 (Caribou page Qref): Devon calls Blackbeard, who will hear Caribou out and kill him himself if the information is no good. Saturn stays unnamed (“leaving the island”); calling Blackbeard his idol is chapter-only in the summaries, and Pizarro’s fruit frightening him is manga-only in the summaries. https://onepiece.fandom.com/wiki/Chapter_1126',
+    },
+  },
+  'vander-decken-ix': {
+    '529:615': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_529',
+      note: 'Threshold entry. Chapters 606–610 and episodes 525–529: the ghost ship, the order to Wadatsumi to knock the Sunny down for treasure, the kraken knocking the giant out (as in the existing Surume story at 526), the wanted poster Brook spots, Pappag and Camie on the weekly letters, packages and threatening proposals, the king’s three sons and their army, the mad captain of the legend and his descendant (episode 529). Neptune and Shirahoshi open later (530/611 and 531/618) and stay “the king” and “the Mermaid Princess”. The story declares Decken’s own chapter, 615. https://onepiece.fandom.com/wiki/Chapter_610',
+    },
+    '532:615': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_532',
+      note: 'Chapter 613 and episode 532 (anime notes: the axe thrown; Hody Qref chap=613 page=16-17 ep=532 for the glove and the alliance): Decken blames the king for a political marriage, the rose axe thrown by his curse, Luffy deflects it in her room, the glove before the handshake, the alliance to take Neptune’s head. The axe cutting his own mast is manga-only and left out. The story declares Decken’s own chapter, 615. https://onepiece.fandom.com/wiki/Chapter_613',
+    },
+    '534:615': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_534',
+      note: 'Chapter 615 and episode 534: on Noah in the Fish-Man District, Hatchan pleads, Decken serves no one and sides with Hody because Hody does not make him an underling, marks Hatchan, the knife, the arrows chasing him into the water, the human pirates thrown at the tower to open the gate. The unwashed right hand and the two-target rule are not in the episode summary and are left out. https://onepiece.fandom.com/wiki/Chapter_615',
+    },
+    '537:618': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_537',
+      note: 'Chapter 618 and episode 537: the proposal, “not my type”, the eyesore, the second rose axe, Luffy bringing down the coral and the Jet Hammer, Decken calling Wadatsumi, Luffy’s Jet Pistol. Luffy’s burst of Haki on the locals is left out. https://onepiece.fandom.com/wiki/Chapter_618',
+    },
+    '547:627': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_547',
+      note: 'Chapters 625–627 and episodes 545–547: the shipwrecked World Noble (Mjosgard, who opens at 886/907, stays unnamed) holds the queen at gunpoint, the girl’s scream and the Sea Kings, the legend that drew the first Vander Decken, marriage and the child, the Tamatebako he cannot get, waiting, touching her when the queen is shot, the letters, Neptune ordering him found. His wedding invitations are manga-only. https://onepiece.fandom.com/wiki/Chapter_627',
+    },
+    '552:632': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_552',
+      note: 'Chapters 631–632 and episodes 551–552: Decken weeps, refuses comfort, shaves the top of his head, cannot strike while Luffy guards her, sees Noah, lays his right hand on it and sends it toward the island (episode 552). Where the talk happens differs (Hody’s hideout in the manga, the Flying Dutchman in the anime), so the story does not say. https://onepiece.fandom.com/wiki/Chapter_632',
+    },
+    '558:637': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_558',
+      note: 'Chapter 637 and episode 558: Noah at the bubble, Wadatsumi falling from the ship and begging Decken to stop it since his foot slipped, Hody annoyed that Noah was not part of the plan, Wadatsumi to be sacrificed, Shirahoshi offering her life, Hody realising the betrayal, the knife just below her shoulder. https://onepiece.fandom.com/wiki/Chapter_637',
+    },
+    '561:640': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_561',
+      note: 'Chapters 638–640 and episodes 559–561: “not my type” again, the brothers deflecting the knives, Hody’s small talk and trident, the left-hand mark, the axe and Hody using him as a shield, the curse inside Noah, Decken knocked out and Noah falling. The bite on his leg and the sandal blades come from the Hody page only and are left out; how he passes out (a fall in the manga) is not given in the episode summary. https://onepiece.fandom.com/wiki/Chapter_640',
+    },
+    '569:649': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_569',
+      note: 'Chapter 648 and episode 568 (Hody Qref name=c648: the princes chain Hody and Decken, Fukaboshi says they will never be free), chapter 649 page 9 and episode 569 (Hody Qref: Decken imprisoned with the New Fish-Man Pirates). The story declares 569/649, the pair of his imprisoned step. https://onepiece.fandom.com/wiki/Chapter_649',
+    },
+  },
+  'hody-jones': {
+    '530:611': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_530',
+      note: 'Threshold entry. Chapter 611 and episode 530: Gyro’s crew flees, Hody takes Energy Steroids (each doubles strength), wears handcuffs, wrecks the ship with his jaws, sends them up alive, humans destroyed Arlong’s will (and Fisher Tiger’s, who opens at 540/620 and is left out), the island to be taken from Neptune, fish-men the supreme race. The number of pills (four) is chapter-only and left out. https://onepiece.fandom.com/wiki/Chapter_611',
+    },
+    '534:615': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_534',
+      note: 'Chapter 615 and episode 534: Hatchan’s plea about the steroids and Neptune, Hatchan gone soft, the next generation, Arlong lost, Decken marking and hunting Hatchan, the human pirates thrown at the tower to open the gate. Hatchan’s crutches and the “worth less than a slave” line are chapter-only and left out. https://onepiece.fandom.com/wiki/Chapter_615',
+    },
+    '538:619': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_538',
+      note: 'Chapters 616–619; episodes 535–538 have no long summaries, so the episode side rests on the Hody page Qrefs (chap=616 ep=535; name=c617p4 chap=617 ep=536; chap=619 ep=538, Hody grabbing Neptune’s tail): the sea monsters, the army only for experience, the wall crushed and the palace flooded, Neptune shielding his soldiers, a subordinate as shield against Zoro, Zoro’s cut, the steroid revival, Neptune seized by the fin and captured with Zoro, Usopp and Brook. Usopp’s Pop Green is left out. https://onepiece.fandom.com/wiki/Chapter_619',
+    },
+    '547:627': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_547',
+      note: 'Chapters 625 and 627, episodes 545 and 547: Hody says the World Noble should be killed (Hody page Qref chap=625 page=3 ep=545), is stunned by the Sea Kings, and after the queen is shot shows the body of the human pirate to the crowd despite Jinbe. Who shot the pirate differs (unknown in chapter 627, Hody in episode 547), so the story uses the passive. https://onepiece.fandom.com/wiki/Chapter_627',
+    },
+    '548:628': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_548',
+      note: 'Chapter 628 and episode 548 (Hody page, broadcast section): the visual Den Den Mushi, the new Ryugu Kingdom, peace-seekers banished, Neptune in chains to die in three hours at Gyoncorde Plaza, the signature box as a list of enemies, Zoro, Usopp and Brook in the flooding room, Luffy as an example to the surface. The World Noble’s letter and the fumi-e are left out. https://onepiece.fandom.com/wiki/Chapter_628',
+    },
+    '551:631': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_551',
+      note: 'Chapters 630–631 and episodes 550–551 (Hody page): the overdose agony, Neptune’s reproach, the transformation, the water drop through the soldier and across the island, Fukaboshi’s speech, “the kingdom belongs to the victor”. The princes’ defeat (episode 551, chapter 632) is told in the next story. https://onepiece.fandom.com/wiki/Chapter_631',
+    },
+    '553:633': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_553',
+      note: 'Chapters 632–633 and episodes 552–553: the hundred thousand pirates and slaves (chapter 632), Shyarly’s prophecy and the water shot, the confession (the paid pirate, the fire, the rifle, the scapegoat: chapter 632 pages 15–17 and episode 552), Neptune wounded, Shirahoshi knew through Megalo, kindness as stupidity, the citizens calling for Luffy, Luffy out of Megalo’s mouth. The sword he raises is anime-only (episode 553), so the story says he gets ready to behead Neptune. https://onepiece.fandom.com/wiki/Chapter_633',
+    },
+    '558:637': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_558',
+      note: 'Chapters 634–637 and episodes 554–558: hatred of Jinbe, the World Summit and Pirate King, Luffy’s Haki felling half the army, Jinbe cancelling the water shot, Surume’s betrayal, Luffy’s kick and the wall, Noah arriving, Hody cursing Decken and climbing a chain. https://onepiece.fandom.com/wiki/Chapter_637',
+    },
+    '561:640': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_561',
+      note: 'Chapters 638–640 and episodes 559–561: Hody threatens Luffy underwater, Fukaboshi saves him, the Kirisame (Hody Qref chap=638 ep=559), the trident in Decken, the left-hand mark and the axe shield, Hody slicing through Ryuboshi and Manboshi and grabbing Shirahoshi by the hair (Qref chap=639 ep=560), Luffy’s Snake Shot to his chest, Hody pleased that Noah falls. https://onepiece.fandom.com/wiki/Chapter_640',
+    },
+    '564:644': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_564',
+      note: 'Chapters 641–644 and episodes 562–564: Manboshi wounded, Hody cuts the bubble, “nothing”, the Kirisame broken (Qref chap=641 ep=562), the handful of steroids, and the flashback (Qrefs chap=644 pages 4–5, 9, 10, ep=564): the preachers, Arlong’s teaching, the toast to the queen’s death, the pills for Zeo, the crew formed. Where the pills came from (the Tamatebako) is only revealed in chapter 650 and left for the last story. https://onepiece.fandom.com/wiki/Chapter_644',
+    },
+    '566:645': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_566',
+      note: 'Chapter 645 and episodes 565–566 (Hody page, Noah and Ultimate Defeat): Red Hawk onto Noah’s deck, the steroids, the water attack from the leak, Elephant Gun. His last thought that Noah should fall is not in the episode summary and is left out. https://onepiece.fandom.com/wiki/Chapter_645',
+    },
+    '569:649': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_569',
+      note: 'Chapter 648 and episode 568 (Hody Qref name=c648: the princes chain Hody and Decken in the plaza, Fukaboshi says they will never be free), chapter 649 and episode 569: Hody, his officers and Decken in a palace prison cell, still unconscious. The story declares 569/649, the pair of his imprisoned step. https://onepiece.fandom.com/wiki/Chapter_649',
+    },
+    '570:650': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_570',
+      note: 'Chapter 650 pages 14–17 and episode 570: word from the prison, Hody and the officers aged, the Minister of the Right on the Tamatebako steroids, Hody admits the theft, his vow of revenge, Neptune’s pity and the punishment to be rethought. Nami’s presence is anime-only. https://onepiece.fandom.com/wiki/Chapter_650',
+    },
+  },
+  'neptune': {
+    '530:611': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_530',
+      note: 'Threshold entry. Chapter 611 and episode 530: Neptune rides in on Hoe, asks Megalo if these are the right people, calls them Straw Hat humans and invites them to the palace. The thanks for the shark, the banquet and the crew accepting come in chapter 612 and are left out. Hoe is not a record and stays “a whale”. The daughter who owns Megalo opens later and stays unnamed. https://onepiece.fandom.com/wiki/Chapter_611',
+    },
+    '533:614': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_533',
+      note: 'Chapter 614 and episode 533: the guards turn on the crew, Zoro faces Neptune, the crew ties up the guards, ministers and king, Decken throws more objects at the tower, Neptune sends the crew to it because his only daughter is targeted. The Minister of the Left opens at 544/626 and stays among “the ministers”; Shirahoshi opens at 531/618 and stays “his only daughter”. The joke about Zoro’s name and his strained back here are left out. https://onepiece.fandom.com/wiki/Chapter_614',
+    },
+    '538:619': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_538',
+      note: 'Chapters 616–619; episodes 535–538 have no long summaries, so the episode side rests on Qrefs (Shirahoshi page chap=616 page=9 ep=535; Hody page chap=616 ep=535, name=c617p4 ep=536; Neptune page name=c619 chap=619 pages 3–5 ep=538, Ultramarine): Neptune blames Luffy, accuses Decken, begs the pirates to chase him, shields his soldiers, Zoro cuts his chains, Ultramarine opens the escape route at the cost of his back, Hoe carries him, Hody grabs his fin and drags him back (his captured step runs from 533 to 553). Hoe stays “his whale”; Usopp’s Bubbly Coral is anime-only. https://onepiece.fandom.com/wiki/Chapter_619',
+    },
+    '541:622': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_541',
+      note: 'Chapters 621–622 and episodes 540–541: Neptune on the ancestors’ failed dream (ministers in the episode, the Minister of the Left alone in the chapter, so the story names no listener), Tiger’s audience and “humans”, the queen weeping, the raid news, the island’s celebration, no World Summit, the voice in Tiger’s heart. The order of the audience and the news differs (anime notes, episode 540), so the story tells the audience first. The queen opens at 540/626 and stays unnamed. https://onepiece.fandom.com/wiki/Chapter_622',
+    },
+    '547:627': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_547',
+      note: 'Chapter 627 and episode 547: Neptune locks himself in the tower, would have killed the culprit unarmed, Otohime would not forgive it, king versus husband, the letters from Decken, Shirahoshi six, Decken ordered found, the children kept from the funeral. His soldier past is anime-only in the summaries and left out. https://onepiece.fandom.com/wiki/Chapter_627',
+    },
+    '553:633': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_553',
+      note: 'Chapters 630–633 and episodes 550–553: Neptune’s reproach over the steroids, his sons chained beside him, Hody’s confession, Neptune wounded by a water shot, Luffy out of Megalo’s mouth, Robin’s hands unlocking the royal family’s chains (Nami gave her the keys), Hoe carrying off the injured royals after Franky’s Gaon Cannon. Hoe is named here, as Franky calls him in both media. https://onepiece.fandom.com/wiki/Chapter_633',
+    },
+    '569:649': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_569',
+      note: 'Chapters 648–649 and episodes 568–569: the treasure does not matter, the crew cleared, the low-rank New Fish-Man Pirates to hard labour under watch, the Fish-Man District sealed, the banquet by Den Den Mushi, Robin’s question about the Sea Forest Poneglyph, the apology from a man of the Void Century to the Mermaid Princess of his time, guarding Noah, Poseidon. Joy Boy opens at 1148/1115 and stays “a man of the surface”; the blood law as “another curse” is chapter-only. https://onepiece.fandom.com/wiki/Chapter_649',
+    },
+    '570:650': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_570',
+      note: 'Chapter 650 and episode 570: Neptune’s warning to Robin, Caribou overhearing and caught, the treasure promised to the crew, the aged Hody and his pity. https://onepiece.fandom.com/wiki/Chapter_650',
+    },
+    '573:653': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_573',
+      note: 'Chapters 652–653 and episodes 572–573: the talk with Jinbe about Big Mom (the name only, her record opens at 786/831), Jinbe leaving her, the Straw Hat flag to borrow, the bomb in the Tamatebako, the treasure given to Big Mom, the decision not to tell the scared crew, a possible dud after ten years. https://onepiece.fandom.com/wiki/Chapter_653',
+    },
+    '878:903': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_878',
+      note: 'Chapter 823 pages 10–11 and episode 777 (Shirahoshi afraid, the signatures enough, Neptune: leaving her would look untrusting), chapter 903 page 6 and episode 878 (Neptune page Qref: the news, the Straw Hats’ protection; Shirahoshi joins). The Reverie name is said from episode 777 (its nameSaidAt) and its record opens at chapter 903. https://onepiece.fandom.com/wiki/Chapter_903',
+    },
+    '888:908': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_888',
+      note: 'Chapters 905–908 and episodes 882–888: Garp’s escort, Shirahoshi and the sun, Charlos and the giant slave, Neptune ready for war and apologising to Otohime, Mjosgard’s mace, his debt to Otohime, Mansherry healing the bruises, Mjosgard’s promise, Neptune’s thanks. The Italian text uses the record’s Italian name, Myosgard. CP0 and Lucci are left out; Charlos is not a record and is named in plain text. https://onepiece.fandom.com/wiki/Chapter_908',
+    },
+    '957:956': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_957',
+      note: 'Chapter 956 pages 2–4 and episode 957: the return with Garp, the tea, the stormy Levely, Garp raising an Alabasta incident. What happened in Alabasta is left out. https://onepiece.fandom.com/wiki/Chapter_956',
+    },
+  },
+  'shirahoshi': {
+    '531:618': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_531',
+      note: 'Threshold entry. Chapter 612 pages 17–19 and episode 531 (Shirahoshi Qref): the crew guests at the palace for saving Megalo, Luffy wanders off for food and finds the giant mermaid asleep in her room. The events end in chapter 612; the story declares Shirahoshi’s own chapter, 618. https://onepiece.fandom.com/wiki/Chapter_612',
+    },
+    '534:618': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_534',
+      note: 'Chapters 613–614 and episodes 532–534: she wakes and takes Luffy for an assassin, the axe deflected, Luffy hidden from the guards, ten years in the tower because of Decken’s curse, the crybaby, the walk as bodyguard, the Sea Forest, out of the palace inside Megalo (episodes 533–534). The coral she is mistaken for and the grave are left out here. The story declares her own chapter, 618. https://onepiece.fandom.com/wiki/Chapter_614',
+    },
+    '537:618': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_537',
+      note: 'Chapters 617–618 and episodes 536–537 (Shirahoshi Qref chap=617 chap2=618 ep=536 ep2=537): Megalo spits her out, the kidnapping accusation, Luffy, Sanji, Hatchan and Chopper tied up, “not my type”, staying with Luffy, untying him, home by dinner, leaving on Megalo. https://onepiece.fandom.com/wiki/Chapter_618',
+    },
+    '539:620': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_539',
+      note: 'Chapters 619–620 and episodes 538–539 (Shirahoshi Qrefs chap=619 page=13 ep=538; name=Otohime chap=619 ep=538; chap=620 ep=539): the Sea Forest with Franky, Den and Jinbe, her first visit to her mother’s grave after ten years, Nami and Camie’s news, Jinbe’s promise and story. Otohime and Fisher Tiger open at 540 and stay “her mother” and “the island’s past”. https://onepiece.fandom.com/wiki/Chapter_620',
+    },
+    '546:626': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_546',
+      note: 'Chapters 625–626 and episodes 545–546: the World Noble holds Otohime at gunpoint, the Sea Kings she does not notice, Otohime explaining the power to the princes, their promise, the shooting, Decken touching her, Ryuboshi and Manboshi dancing, no hatred for the killer, the last pinky promise. Mjosgard stays unnamed; the week of waiting and the return with the signatures are left out for length. https://onepiece.fandom.com/wiki/Chapter_626',
+    },
+    '548:628': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_548',
+      note: 'Chapters 627–628 and episodes 547–548: the letters told to Neptune, kept from the funeral, Hody’s broadcast in the Sea Forest, Jinbe stopping her, Hatchan on the hostage against her power (Shirahoshi Qref chap=628 ep=548). https://onepiece.fandom.com/wiki/Chapter_628',
+    },
+    '552:632': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_552',
+      note: 'Chapter 632 and episode 552 (Shirahoshi Qref chap=632 ep=552): riding Megalo with Jinbe toward the plaza, what looks like Neptune, the trap, brought down in chains before Hody with Jinbe and Megalo, Hody’s taunt and her answer that she knew. The balloon and its net are anime-only (episode 552 anime notes; the manga shows the capture in a short flashback), so the story says only “a trap”. The story declares 552/632, the pair of her captured step. https://onepiece.fandom.com/wiki/Chapter_632',
+    },
+    '553:633': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_553',
+      note: 'Chapter 633 and episode 553 (Shirahoshi Qref chap=633 ep=553): she knew through Megalo, her mother’s last wish, Hody calling it stupidity and striking the king and princes, the beheading he prepares, the crowd calling for Luffy, Luffy’s kick, Robin’s hands unlocking the royal family’s chains. Her own cry to Luffy is in the episode summary only and left out. The story declares 553/633, the pair of her alive step. https://onepiece.fandom.com/wiki/Chapter_633',
+    },
+    '557:636': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_557',
+      note: 'Chapter 636 and episode 557 (Shirahoshi page Qref chap=636 ep=557): Shirahoshi in the kraken’s tentacles, Hody ordering him to squeeze her, the brothers at the North Pole he can kill, Surume squeezing, Luffy promising to protect the brothers too, Surume easing his grip, as the existing Surume story at 557/636 tells it. https://onepiece.fandom.com/wiki/Chapter_636',
+    },
+    '559:638': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_559',
+      note: 'Chapters 637–638 and episodes 558–559: she offers her life, the knife just below her shoulder, flight through the palace gateway, Decken refused again, the brothers blocking the knives and telling her to make for the trenches. https://onepiece.fandom.com/wiki/Chapter_638',
+    },
+    '564:644': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_564',
+      note: 'Chapters 640–644 and episodes 561–564 (Shirahoshi Qrefs chap=641 ep=562; chap=644 ep=564): she turns back toward Noah, Manboshi takes Hody’s blow, she holds Luffy’s bubble, carries him to Noah, Luffy blocks Hody. https://onepiece.fandom.com/wiki/Chapter_644',
+    },
+    '568:648': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_568',
+      note: 'Chapters 647–648 and episodes 567–568: she begs Luffy to stop, the Sea Kings holding the chains, called by her feelings, their ruler (the queen in the chapter, the king in the episode summary, so “their ruler”), Luffy carried to the plaza, her blood offered, Jinbe donates. https://onepiece.fandom.com/wiki/Chapter_648',
+    },
+    '570:650': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_570',
+      note: 'Chapters 649–650 and episodes 569–570: the banquet, dizzy from drink, Caribou trying to kidnap her after learning she is Poseidon, Luffy’s kick, her hug. https://onepiece.fandom.com/wiki/Chapter_650',
+    },
+    '573:653': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_573',
+      note: 'Chapters 652–653 and episodes 572–573: she calls Luffy brave and Usopp scolds her, the tearful farewell, the promise to stop crying, the walk on the surface, the little fingers (Zoro and Franky do not join, so “almost all”). https://onepiece.fandom.com/wiki/Chapter_653',
+    },
+    '878:903': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_878',
+      note: 'Chapter 823 pages 10–11 and episode 777, chapter 903 and episode 878: afraid to go, Luffy’s promise, her brothers and Neptune, the decision to go. Her fear of being called a weakling again is manga-only in the summaries and left out. https://onepiece.fandom.com/wiki/Chapter_903',
+    },
+    '888:908': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_888',
+      note: 'Chapters 905–908 and episodes 882–888: the photographers, the sun, the suitors and “not my type”, Vivi and Rebecca, Charlos and the giant slave, Mjosgard, Mansherry healing her, Mjosgard’s promise. Sterry and Sabo are left out. https://onepiece.fandom.com/wiki/Chapter_908',
+    },
+    '957:956': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_957',
+      note: 'Chapter 956 pages 2–4 and episode 957 (Shirahoshi page Qref): home with Garp, her thanks, the Alabasta incident and her worry for Vivi. https://onepiece.fandom.com/wiki/Chapter_956',
+    },
+  },
+  'fisher-tiger': {
+    '540:622': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_540',
+      note: 'Threshold entry. Chapters 621–622 and episode 540: Tiger’s return, Jinbe and Arlong, business at the palace, the audience and “humans”, the queen weeping (unnamed: Otohime opens at chapter 626), the raid news, the Sun Pirates formed from the District friends and freed slaves. The audience and the celebration are in chapter 622, after the news; the anime notes of episode 540 tell the audience first, and both media show both, so the story declares 540/622. https://onepiece.fandom.com/wiki/Chapter_622',
+    },
+    '541:622': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_541',
+      note: 'Chapter 622 and episode 541: the sun mark, Kadar kicked down, no killing, not revenge but freedom, the demons in his heart, three years later the girl, her cleaning and fear, the brand over the slave mark, “you may cry”, the gun thrown away, her tears. Koala opens at 541/626 and stays “a girl of eleven”. Arlong’s fate with the Marine differs (stopped in the manga, killed in the anime) and is left out; so are the bounties. https://onepiece.fandom.com/wiki/Chapter_622',
+    },
+    '543:623': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_543',
+      note: 'Chapter 623 and episode 543: the Eternal Pose, the reunion, the Marines under Strawberry tipped off by the villagers, the stolen Marine ship, the refused transfusion, the confession of slavery, Otohime was right, children like her, he could never love humans, his death. The doctor Aladine opens at 543/628 and stays “the ship’s doctor”; Koala stays “the girl”; Strawberry is left out by name. https://onepiece.fandom.com/wiki/Chapter_623',
+    },
+  },
 }
