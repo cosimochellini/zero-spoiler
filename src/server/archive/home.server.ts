@@ -130,14 +130,9 @@ function reachedArcs(r: Reader): [Entity, Entity | undefined] {
 function leadsNamed(shown: FiledStory[], told: Entity, r: Reader): Entity[] {
   const leads = new Set(r.archive.leads[told.id])
   const tally = new Map<string, number>()
-  const counted = new Set<FiledStory['story']>()
-  for (const { character, story } of shown) {
-    const marked = counted.has(story) ? [] : markedIds(story.body.en)
-    counted.add(story)
-    for (const id of [character.id, ...marked]) {
-      if (leads.has(id)) {
-        tally.set(id, (tally.get(id) ?? 0) + 1)
-      }
+  for (const id of mentionsIn(shown)) {
+    if (leads.has(id)) {
+      tally.set(id, (tally.get(id) ?? 0) + 1)
     }
   }
 
@@ -145,6 +140,17 @@ function leadsNamed(shown: FiledStory[], told: Entity, r: Reader): Entity[] {
     .toSorted(byValue(([, count]) => count, byNumber({ desc: true })))
     .slice(0, CAST_COUNT)
     .flatMap(([id]) => r.archive.getCharacter(id) ?? [])
+}
+
+/** Every subject, and every marker of a body not counted yet, in story order. */
+function mentionsIn(shown: FiledStory[]): string[] {
+  const counted = new Set<string>()
+  return shown.flatMap(({ character, story }) => {
+    const body = story.body.en
+    const marked = counted.has(body) ? [] : markedIds(body)
+    counted.add(body)
+    return [character.id, ...marked]
+  })
 }
 
 /**
