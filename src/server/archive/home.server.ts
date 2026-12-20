@@ -124,13 +124,17 @@ function reachedArcs(r: Reader): [Entity, Entity | undefined] {
  * them: the subject counts as one mention and every marker in the body as
  * another. Ties go to the one named most recently, which with the stories
  * most recent first is the one met first: the tally keeps first-mention order
- * and the sort is stable.
+ * and the sort is stable. A scene shared by several subjects (#1999) is filed
+ * once per subject, so its markers count once, not once per copy.
  */
 function leadsNamed(shown: FiledStory[], told: Entity, r: Reader): Entity[] {
   const leads = new Set(r.archive.leads[told.id])
   const tally = new Map<string, number>()
+  const counted = new Set<FiledStory['story']>()
   for (const { character, story } of shown) {
-    for (const id of [character.id, ...markedIds(story.body.en)]) {
+    const marked = counted.has(story) ? [] : markedIds(story.body.en)
+    counted.add(story)
+    for (const id of [character.id, ...marked]) {
       if (leads.has(id)) {
         tally.set(id, (tally.get(id) ?? 0) + 1)
       }
