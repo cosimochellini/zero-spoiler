@@ -1,73 +1,46 @@
-import { SEA } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
-/**
- * The drawing a series stands for on the hub, in the house style of the
- * record drawings (160×200, one 2px pen, no fills) but drawn for the hub
- * and belonging to no record. Its accent is the series' own accent, so it
- * takes the colour of the theme it is set in.
- *
- * One Piece: a straw hat floating on the sea, its brim on the water. A
- * different hat from Luffy's record drawing, line for line: no stroke of an
- * emblem but the shared sea is any record's (`seriesEmblems.test.ts`), so
- * the hub's drawing names no record.
- */
+// The plain and accent lines also have to read alone in a browser tab.
 export const EMBLEMS: Partial<Record<string, Stroke[]>> = {
   'one-piece': [
-    { d: 'M14 152 A66 19 0 0 0 146 152' },
-    { d: 'M14 152 A66 19 0 0 1 48 135.4 M112 135.4 A66 19 0 0 1 146 152' },
-    { d: 'M32 156 A48 12 0 0 0 128 156', role: 'soft' },
-    { d: 'M48 144 C44 80 116 80 112 144' },
-    { d: 'M56 112 Q80 121 104 112 M67 98 Q80 102 93 98', role: 'soft' },
-    { d: 'M103 108 l-3 5 M107 115 l-3 5 M109.5 123 l-3 5', role: 'ambient' },
+    { d: 'M39 114 C32 39 115 30 119 100' },
+    { d: 'M38 101 Q78 111 117 87 L119 100 Q81 126 39 114 Z', role: 'accent' },
+    { d: 'M38 106 C-32 137 48 152 119 126 C164 110 151 93 118 96' },
+    { d: 'M22 131 Q72 143 135 111 M51 76 Q60 61 78 61', role: 'soft' },
+    { d: 'M93 70 l-5 8 M102 75 l-5 8 M109 82 l-4 6', role: 'ambient' },
     {
-      d: 'M48 144 Q80 158 112 144 L111.6 132 Q80 146 48.4 132 Z',
-      role: 'accent',
+      d: 'M9 151 Q23 142 37 150 T65 150 T93 150 T121 150 Q136 142 151 150 M35 164 Q45 170 56 164 M104 163 Q116 169 127 163',
+      role: 'ambient',
     },
-    // The first wave would run under the brim: the hat sits on the second.
-    ...SEA.slice(1),
   ],
-  // A compass on a folded, unlabelled map: exploration, with no story
-  // place, character, official mark or record drawing on the public hub.
+  // An anonymous licence. The X is drawn as a single outline.
   'hunter-x-hunter': [
-    { d: 'M19 119 L58 108 L99 120 L141 107 V166 L99 180 L58 166 L19 179 Z' },
-    { d: 'M58 141 V166 M99 149 V180', role: 'soft' },
-    { d: 'M26 171 L52 163 M105 169 L134 160', role: 'soft' },
-    { d: 'M43 88 A37 37 0 1 0 117 88 A37 37 0 1 0 43 88' },
-    { d: 'M49 88 A31 31 0 1 0 111 88 A31 31 0 1 0 49 88', role: 'soft' },
-    { d: 'M75 51 V43 Q80 36 85 43 V51' },
-    { d: 'M80 63 L91 91 L80 87 L69 91 Z', role: 'accent' },
-    { d: 'M69 91 L80 113 L91 91', role: 'soft' },
-    { d: 'M52 88 H58 M102 88 H108 M80 60 V65 M80 111 V116', role: 'soft' },
-    { d: 'M53 111 L58 116 M60 117 L65 121 M104 112 L100 116', role: 'ambient' },
-    { d: 'M32 187 H128', role: 'ambient', dashed: true },
-  ],
-  // A plain crown standing on the ground, seen from a little above, drawn by
-  // eye (owner, 2026-10-26): no house sigil, no stone, nothing traced from
-  // the show. The band is the accent, and the far rim shows only between the
-  // four points.
-  'game-of-thrones': [
-    { d: 'M34 114 V150 A46 11 0 0 0 126 150 V114' },
     {
-      d: 'M34 114 L45 78 L57 123.5 L68.5 72 L80 125 L91.5 72 L103 123.5 L115 78 L126 114',
-    },
-    // A ball on each tip.
-    {
-      d: 'M41.5 74.5 a3.5 3.5 0 1 0 7 0 a3.5 3.5 0 1 0 -7 0 M65 68.5 a3.5 3.5 0 1 0 7 0 a3.5 3.5 0 1 0 -7 0 M88 68.5 a3.5 3.5 0 1 0 7 0 a3.5 3.5 0 1 0 -7 0 M111.5 74.5 a3.5 3.5 0 1 0 7 0 a3.5 3.5 0 1 0 -7 0',
+      d: 'M23 56 L108 39 Q116 37 118 46 L141 153 Q143 161 135 163 L50 180 Q42 182 40 174 L17 66 Q15 58 23 56 Z',
     },
     {
-      d: 'M51.9 105.3 A46 11 0 0 1 61.4 103.9 M75.2 103.1 A46 11 0 0 1 84.8 103.1 M98.6 103.9 A46 11 0 0 1 108.1 105.3',
-      role: 'soft',
-    },
-    {
-      d: 'M45 84 L47.5 112 M68.5 78 L70 116 M91.5 78 L91 116 M115 84 L113 112',
-      role: 'soft',
-    },
-    {
-      d: 'M34 131 A46 11 0 0 0 126 131 M34 139 A46 11 0 0 0 126 139',
+      d: 'M44 87 L64 83 L78 95 L86 79 L106 75 L91 106 L117 129 L97 133 L83 121 L75 137 L55 141 L70 110 Z',
       role: 'accent',
     },
-    { d: 'M113 129 V156 M118 127 V154 M122 123 V151', role: 'ambient' },
-    { d: 'M28 168 q52 6 104 0', role: 'ambient', dashed: true },
+    { d: 'M20 78 L121 57 M37 158 L138 137', role: 'soft' },
+    {
+      d: 'M32 65 L57 60 M93 53 L105 51 M55 166 L68 163 M79 161 L126 151',
+      role: 'soft',
+    },
+    { d: 'M30 90 L41 143 M114 73 L125 126', role: 'ambient' },
+  ],
+  'game-of-thrones': [
+    { d: 'M32 131 L13 66 L55 99 L80 42 L105 99 L147 66 L128 131' },
+    { d: 'M32 131 Q80 146 128 131 L125 152 Q80 167 35 152 Z', role: 'accent' },
+    { d: 'M45 91 L48 57 L66 74 M94 74 L112 57 L115 91', role: 'soft' },
+    {
+      d: 'M80 79 L90 106 L80 123 L70 106 Z M30 94 L44 120 M130 94 L116 120',
+      role: 'soft',
+    },
+    {
+      d: 'M43 144 L60 147 M100 147 L117 144 M75 149 L80 144 L85 149 L80 154 Z',
+      role: 'soft',
+    },
+    { d: 'M26 169 Q80 181 134 169', role: 'ambient' },
   ],
 }

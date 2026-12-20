@@ -2,10 +2,9 @@
 <clipPath id="tile"><rect width="32" height="32" rx="7"/></clipPath>
 <rect width="32" height="32" rx="7" fill="#0e1f16"/>
 <g clip-path="url(#tile)">
-<g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(2.24 2.24) scale(0.2548) translate(-26 -32)">
-<path d="M43 88 A37 37 0 1 0 117 88 A37 37 0 1 0 43 88" stroke="#eaf0ec" stroke-width="8.6337"/>
-<path d="M75 51 V43 Q80 36 85 43 V51" stroke="#eaf0ec" stroke-width="8.6337"/>
-<path d="M80 63 L91 91 L80 87 L69 91 Z" stroke="#60e56b" stroke-width="8.6337"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(2.24 2.24) scale(0.1811) translate(-4 -33)">
+<path d="M23 56 L108 39 Q116 37 118 46 L141 153 Q143 161 135 163 L50 180 Q42 182 40 174 L17 66 Q15 58 23 56 Z" stroke="#eaf0ec" stroke-width="8.8372"/>
+<path d="M44 87 L64 83 L78 95 L86 79 L106 75 L91 106 L117 129 L97 133 L83 121 L75 137 L55 141 L70 110 Z" stroke="#60e56b" stroke-width="8.8372"/>
 </g>
 </g>
 </svg>

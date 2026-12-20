@@ -4544,6 +4544,97 @@ export const CHRONICLE_SOURCES = {
       note: 'Added after the independent verifier (#2130): the role and affiliation step at 773/820 had no story. Chapter 820 pages 12–15 and episode 773 (Marco Qref name=c820 chap=820 page=12-15 ep=773): on Zou the minks are gathering strength for the war against Kaido and looking for Marco, Luffy remembers the name only with help (Robin in the manga, the whole crew in the anime), the remnants led by Marco against Blackbeard a year ago, crushed and missing, Luffy wanting to thank them for Marineford. Inuarashi, who tells it in the manga, is kept as “the minks”. https://onepiece.fandom.com/wiki/Chapter_820',
     },
   },
+  // The Thriller Bark leads and seat holders that had no chronicle (#2133).
+  'absalom': {
+    '343:449': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_343',
+      note: 'Threshold entry. Chapter 444 (pages 9–13) and episode 339 (Absalom Qref name=First): an unseen being drops the Sunny’s anchor, stretches Luffy’s face, takes one of Zoro’s swords, throws Sanji back aboard and goes for Robin, growling like a beast (the beast sounds are in both summaries); added after the independent verifier (#2133). Chapter 446 (pages 14–17) and episode 341: the invisible man pins Nami in the bath and calls her his bride, Usopp and Chopper burst in, Chopper smells him out, Usopp attacks and he escapes. Chapter 447 (page 7) and episode 341, Absalom asking Hogback for Nami, is left to Hogback’s 344 story to make room. Chapter 449 (pages 10–11, 17) and episode 343: Absalom calls the soldier zombies out of the graves, becomes visible, they chant his name and call him a pervert, and he sends them after the Straw Hats. Hogback opens at chapter 452, so he stays “the doctor”. Nami’s kick (anime), the Gunpowder Star (manga) and the licking of Robin (told as a grab in the manga summary) are left out. The events end in chapter 449. https://onepiece.fandom.com/wiki/Chapter_449',
+    },
+    '347:453': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_347',
+      note: 'Chapter 450 (pages 17–19) and episode 344: Absalom wakes the General Zombies and sends them after the Straw Hats. Chapter 451 (pages 2–5) and episodes 345–346: the warthog zombie wants to marry him, he has chosen Nami, she goes after Nami and he tries to stop her. Chapter 453 (pages 6–11) and episode 347: the axe, the penguin zombie breaks it, Absalom carries Nami off invisible, her Thunder Charge, he takes it for love, he roars the Wild Zombies down and blasts the penguin with a raised hand. Lola opens at chapter 455 and Inuppe is not filed, so both stay unnamed. The marriage licence and the bounty poster (manga) and the missed kisses (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_453',
+    },
+    '351:457': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_351',
+      note: 'Chapter 455 (pages 11–19) and episode 349: Absalom, Hogback and Perona before Moria, Luffy caged, the three missing Straw Hats, Absalom accuses Hogback of hurting his bride, Cindry’s put-down, the shadow cut. Chapter 456 (pages 10–13, 17–19) and episode 350: Luffy’s body sent to the ship, the report that Brook beat Tararan, the freezer. Chapter 457 (pages 9–17) and episode 351: the shadow put into the giant, Usopp, Chopper and Nami found out, Absalom burns Usopp and Chopper and vanishes with Nami. Oars opens at chapter 472, so he stays “a giant”. Luffy and Absalom bickering about romance (anime) is left out. https://onepiece.fandom.com/wiki/Chapter_457',
+    },
+    '358:463': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_358',
+      note: 'Chapter 458 (page 15) and episode 352: Nami taken to be dressed, the ceremony ordered at once. Chapter 461 (pages 18–19) and episode 356: the kiss at the altar. Chapter 462 (pages 14–19) and episode 357: the kiss misses as the ship shakes, the giant at the rudder, the General Zombies crushed, Sanji arrives. Chapter 463 (pages 12–19) and episode 358: Absalom fires at Sanji, works out the penguin zombie has Sanji’s shadow, the string of kicks, Sanji finds him while invisible. Oars opens at chapter 472, so he stays “the giant zombie”. The two men’s shared awe at Nami (manga) and the salt balls (manga) are left out. https://onepiece.fandom.com/wiki/Chapter_463',
+    },
+    '359:464': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_359',
+      note: 'Chapter 464 (pages 3–15) and episode 359: the stolen dream, the Clear-Clear Fruit named, Sanji’s wish to peep, “pervert” and another kick, the coat thrown off, the invisible beating while Sanji holds Nami, the sneak attack, Sanji grabs him and kicks him into the wall. Hogback’s animal parts (manga) and the bazooka names are left out. This is also the pair of Absalom’s fruit step (359/464). https://onepiece.fandom.com/wiki/Chapter_464',
+    },
+    '366:471': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_366',
+      note: 'Chapter 469 (pages 13–16) and episode 364: the giant’s rampage distracts Sanji and Absalom takes Nami again to finish the wedding. Chapter 471 (pages 7–15) and episode 366: Nami wakes and dodges the kisses, Lola bursts in furious and misses on purpose, Absalom blasts her, Nami knocks him out with the Clima-Tact. The sleeping pills (manga), Lola’s “Namizo” (anime) and Absalom’s dream of the kiss (anime) are left out. Oars stays “the giant zombie” (chapter 472). https://onepiece.fandom.com/wiki/Chapter_471',
+    },
+    '378:486': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_378',
+      note: 'Chapter 483 (page 11) and episode 375: Hogback wakes Absalom and tells him Moria has lost. Chapter 486 (pages 2–3) and episode 378: the two leave Thriller Bark with the unconscious Moria, and the news that Blackbeard is a Warlord after defeating Ace. Absalom and Hogback share this story: the same title and body at the same gate, so the archive sends it once with both of them (#1999); review round 1 of #2226 merged the two near-identical texts. The invisible ship, Kuma’s visit, Ace in Impel Down and the human bride (manga only in the summaries) are left out, and so is the lifeless Lola (anime). https://onepiece.fandom.com/wiki/Chapter_486',
+    },
+    '917:925': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_917',
+      note: 'Chapter 925 and episode 917 (Absalom Qref name=c925 chap=925 ep=917): Moria raids Blackbeard’s island with his zombies looking for Absalom, is relieved to see him, is struck from behind by an invisible Shiryu using Absalom’s power, the false Absalom is Catarina Devon, and Absalom is dead. The island’s name differs (Hachinosu in the manga, Fullalead in the anime), so it is not named; the offer to return the corpse (manga) is left out. This is the pair of Absalom’s deceased step. https://onepiece.fandom.com/wiki/Chapter_925',
+    },
+  },
+  'hogback': {
+    '340:452': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_340',
+      note: 'Threshold entry. Chapters 445–446 (pages 5–11) and episodes 339–340: Chopper’s praise of the vanished genius surgeon, the maid throwing plates at Usopp, Hogback letting him in and explaining the plates, the dinner, studying the zombies, the laboratory off limits, dessert without plates, the skeleton question and the nervous no. Cindry opens at episode 342, so she stays “a maid”. The graveyard chase (anime) is left out. The events end in chapter 446; the story declares Hogback’s own chapter, 452, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_446',
+    },
+    '344:452': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_344',
+      note: 'Chapter 447 (page 7) and episode 341: Absalom wants Nami, Hogback refuses because of her bounty and resolves to go all out on hearing Luffy’s. Chapter 449 (pages 5–10) and episodes 342–343: the new zombie on the table, Cindry wishing it fails, the spilt soup, the spying trio sent through the door by a figure who laughs like Brook, the night attack about to begin. Chapter 450 (pages 2–7) and episode 344: Nami’s accusation and Cindry’s death ten years ago, the order to Cindry and the samurai, the single stroke. Ryuma opens at chapter 462, so he stays “the samurai zombie”; the dragon legend (manga) and the panties (both, but told differently) are left out. The events end in chapter 450; the story declares Hogback’s own chapter, 452. https://onepiece.fandom.com/wiki/Chapter_450',
+    },
+    '351:457': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_351',
+      note: 'Chapter 455 (pages 12–19) and episode 349: Hogback before Moria, praising Luffy’s strength, Absalom’s accusation and Cindry’s put-down, the shadow cut. Chapter 456 (pages 9–19) and episode 350: Number 900 preserved for this, Tararan beaten by Brook and Hogback alarmed about purification, the giant’s legend as leader of a country of villains. Chapter 457 (pages 5–11) and episode 351: the shadow put in, Hogback admires his masterpiece, and Chopper, fleeing, sees he is no real doctor. Oars opens at chapter 472, so he stays “the giant”. The ice block on Hogback (anime) and “ten years” (manga) are left out. https://onepiece.fandom.com/wiki/Chapter_457',
+    },
+    '363:468': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_363',
+      note: 'Chapter 461 (pages 3–6) and episode 356: Hogback and Cindry meet Luffy, Chopper and Robin, Chopper sends Luffy on, Hogback calls Jigoro and Inuppe. Chapter 468 (pages 2–19) and episode 363: the zombies no longer remember who they were, Chopper sees Hogback never acted for others, Cindry kicked down and made to lick the floor, her fiancé, her death in an accident and Moria’s offer, Chopper calling his work monsters, the zombies tricked out of the tower, Cindry unable to move and crying. Inuppe is not filed and stays “a penguin zombie”. The rejected proposal (manga), the money (anime) and her being an actress (manga) are left out. https://onepiece.fandom.com/wiki/Chapter_468',
+    },
+    '364:469': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_364',
+      note: 'Chapter 469 (pages 2–11) and episode 364: Hogback leaves Cindry to hold them off, Robin pins her, Chopper catches him, Robin lifts them for the suplex, the giant zombie crashes in, Hogback is trampled and Cindry cannot move again. The boulder (manga) is left out. Oars opens at chapter 472, so he stays “the giant zombie”. https://onepiece.fandom.com/wiki/Chapter_469',
+    },
+    '378:486': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_378',
+      note: 'Chapter 483 (page 11) and episode 375: Hogback finds and wakes Absalom with news of Moria’s defeat. Chapter 486 (pages 2–3) and episode 378: they leave Thriller Bark with the unconscious Moria and go over the news that Blackbeard defeated Ace and became a Warlord. Absalom and Hogback share this story: the same title and body at the same gate, so the archive sends it once with both of them (#1999). The invisible ship, Kuma, Impel Down, the change of era and the corpse bride (manga only in the summaries) are left out, and so is Hogback not wanting to end his days on the island, told differently in each medium. https://onepiece.fandom.com/wiki/Chapter_486',
+    },
+  },
+  'oars': {
+    '358:472': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_358',
+      note: 'Threshold entry. Chapter 457 and episode 351: Moria puts Luffy’s shadow into the giant’s corpse and Oars wakes calling for meat. Chapter 458 and episode 352: the food, still not enough, refusing to serve Moria, the dream of the sea, the Gum-Gum Pistol through the freezer, the Pirate King. Chapter 460 and episode 355: the mast, Thriller Bark is a ship, jumping down to set sail before Zoro and Franky. Chapter 461 and episode 356: the rubble hat. Chapter 462 (pages 15–18) and episode 357: the rudder and the General Zombies crushed. The zombies bowing at his glare and the arm that should have stretched are cut for length. The events end in chapter 462; the story declares Oars’ own chapter, 472, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_462',
+    },
+    '366:472': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_366',
+      note: 'Chapter 469 and episode 364: Moria orders Oars to defeat the Straw Hats in front of Luffy, Moria slips away with Luffy after him, Oars smashes through the mansion, tramples Hogback and calls the crew out. Chapter 470 (pages 2–19) and episode 365: the fight with the seven, Sanji’s failed kick, Usopp’s fire shot saves him, Zoro kicked away, Franky’s shots, the crew beaten. Chapter 471 (pages 3–19) and episode 366: Oars goes after the three still missing and the crew stands up. The wanted posters on his arm and the salt ball (anime) and the Continent-Puller name are left out. The events end in chapter 471; the story declares Oars’ own chapter, 472. https://onepiece.fandom.com/wiki/Chapter_471',
+    },
+    '368:473': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_368',
+      note: 'Chapter 472 and episode 367: the Big Emperor, Robin refusing, Oars disappointed, the oil slip, Zoro with Franky’s nunchucks, Robin holding an arm, Franky and Chopper at his head, Sanji’s kick on his last leg and the fall. Chapter 473 (pages 3–9) and episode 368: the horns stuck, the beating, Usopp and Chopper distracting him, Zoro and Franky from behind, Zoro and Sanji not waiting for Luffy. Which arm Zoro hits and how Oars lands differ between the summaries, so neither is told; the fake meat (manga) and the second docking (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_473',
+    },
+    '370:475': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_370',
+      note: 'Chapter 474 and episode 369: the ship shaking because of the rudder, Moria in the compartment in Oars’ belly, Usopp sent for salt, Brook saving him with the bag. Chapter 475 (pages 5–18) and episode 370: Usopp’s fire, Sanji’s kicked rubble, Franky’s cannon, Nami’s Thunderbolt Tempo, and the Gum-Gum Pistol that reaches her hiding place. The Florian Triangle (manga) and Kuma’s meeting with Moria are left out. https://onepiece.fandom.com/wiki/Chapter_475',
+    },
+    '371:477': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_371',
+      note: 'Chapter 476 and episode 371: Moria’s shadow power stretching Oars, the ball, Oars asking to fight alone, Brook’s lightning sword through him, Oars knocking Brook down, Robin seizing Moria. Chapter 477 and episode 371: Moria takes Robin’s shadow, Chopper finds Oars froze to death, he and Sanji strike the right arm, the Gatling, Nami, Zoro and Usopp left. Zoro’s cut (manga), the five hundred years and the arm being replaced (told differently in each) are left out. https://onepiece.fandom.com/wiki/Chapter_477',
+    },
+    '372:479': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_372',
+      note: 'Chapters 478–479 and episode 372: Zoro’s slash at the right arm and the building, Usopp’s salt and the shadow starting out, Moria’s shadow throwing it back, the stamps on Usopp and Nami, Nightmare Luffy saving them, the blocked Rifle and “only one Luffy”, the sword cut, the Pistol on Moria, the Storm, the shadows leaving Luffy and Lola cheering. Throwing Oars by the hair (anime) is left out, and the hundred shadows are not counted. https://onepiece.fandom.com/wiki/Chapter_479',
+    },
+    '373:481': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_373',
+      note: 'Chapter 480 (pages 4–19) and episode 373: Oars stands again, Brook carries Luffy up the mast, Nami’s rain, the frozen legs, the rudder chain, Zoro and Sanji straightening the spine, Chopper’s explanation, the Gigant Bazooka and the fall. Chapter 481 (pages 4 and 12) and episode 373 (Oars Qref name=c481): Oars cannot move, and Moria, swelling with the shadows of Shadow’s Asgard, takes Luffy’s shadow back out of him, leaving the body lifeless. Added after the independent verifier (#2133). The useless right arm (manga) is left out. https://onepiece.fandom.com/wiki/Chapter_481',
+    },
+  },
   // The Fish-Man Island leads and seat holders that had no chronicle (#2134).
   'caribou': {
     '519:602': {
