@@ -88,6 +88,22 @@ const SIXTEEN_STROKES: Dated<Story> = {
   },
 }
 
+/** Corazon dies with Law hidden in the chest: Trafalgar Law, Donquixote Rosinante. */
+export const CHEST_SMILE = {
+  episode: 706,
+  chapter: 768,
+  value: {
+    title: {
+      it: 'Il baule e il sorriso di Corazon',
+      en: 'The chest and Corazon’s smile',
+    },
+    body: {
+      it: 'Anni prima di diventare capitano, il chirurgo dal cappello a macchie è un bambino chiuso in un baule del tesoro da Corazon, un uomo goffo che tutti credevano muto. Corazon lo ha avvolto nel suo potere perché non ne esca alcun suono, e ha deciso che il ragazzo lo ricorderà sorridente. Fuori, [[donquixote-doflamingo|Do Flamingo]] mette alle strette il fratello, che gli dice che il ragazzo è finalmente libero da lui, e gli spara. La ciurma porta via il tesoro, e Law sguscia via senza farsi vedere, piangendo senza un suono. Corazon resiste per tenere il silenzio intorno a lui; solo quando muore Law ritrova la voce, coperta dai cannoni della Marina.',
+      en: 'Before he was a captain, the surgeon in the spotted hat was a boy shut in a treasure chest by Corazon, a clumsy man everyone believed mute. Corazon has wrapped him in his power so no sound can get out, and has decided the boy will remember him smiling. Outside, [[donquixote-doflamingo|Doflamingo]] corners his brother, who tells him the boy is free of him at last, and shoots him. The crew carries off the treasure, and Law slips away unseen, weeping without a sound. Corazon holds on to keep the silence around him; only when he dies does Law’s voice come back, lost under the Marine cannons.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** The dated stories for the characters Summit War introduces. */
 export const summitWarChronicles = {
   'jinbe': [
@@ -322,19 +338,7 @@ export const summitWarChronicles = {
         },
       },
     },
-    {
-      episode: 706,
-      value: {
-        title: {
-          it: 'Il baule e il sorriso di Corazon',
-          en: 'The chest and Corazon’s smile',
-        },
-        body: {
-          it: 'Prima di essere un capitano, il chirurgo dal cappello a macchie era un bambino chiuso dentro un baule, nascosto lì da un uomo che si fingeva muto e goffo: [[donquixote-rosinante|Corazon]]. Fuori, [[donquixote-doflamingo|Doflamingo]] lo stana e gli spara, convinto che il ragazzo sia già al sicuro su una nave della Marina. Corazon muore sorridendo, con quella bugia che per lui vale più del proprio sangue. Il baule viene issato a bordo insieme al resto del bottino, e dentro Law piange in silenzio, senza fiato per gridare.',
-          en: 'Before he was a captain, the surgeon in the spotted hat was a boy shut inside a treasure chest, hidden there by a man who pretended to be mute and clumsy: [[donquixote-rosinante|Corazon]]. Outside, [[donquixote-doflamingo|Doflamingo]] corners him and shoots, convinced the boy is already safe aboard a Marine ship. Corazon dies smiling, that lie mattering more to him than his own blood. The chest is hoisted aboard with the rest of the loot, and inside it Law weeps in silence, with no breath left to scream.',
-        },
-      },
-    },
+    CHEST_SMILE,
     {
       episode: 708,
       chapter: 769,

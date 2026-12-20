@@ -1,4 +1,30 @@
-import type { Story, Timeline } from '~/data/types'
+import type { Dated, Story, Timeline } from '~/data/types'
+
+/** The dukes bow to Momonosuke and lead everyone to the ninja: Nekomamushi, Kin’emon, Momonosuke. */
+export const NEVER_HANDED_OVER = {
+  episode: 768,
+  chapter: 817,
+  value: {
+    title: { it: 'Mai consegnato', en: 'Never handed over' },
+    body: {
+      it: 'Kin’emon mostra lo stemma sulla schiena, e quando i due duchi ricominciano a litigare Momonosuke grida di smetterla: suo padre ne sarebbe triste. Gatto-vipera e [[inuarashi|Cane-tempesta]] si inchinano al bambino, che non è il figlio di Kin’emon ma il figlio ed erede di un daimyo di Wano, e per lui si stringono la mano in una tregua. Poi guidano tutti su per l’Albero Balena fino a una porta nascosta sul retro. Dentro, incatenato a una grande pietra rossa, c’è il ninja che i Pirati delle Cento Bestie cercavano. Il ninja, in lacrime, chiede perché i mink che gli portano da mangiare siano tutti feriti.',
+      en: 'Kin’emon bares the crest on his back, and when the two dukes start quarrelling again, Momonosuke shouts at them to stop: it would make his father sad. Nekomamushi and [[inuarashi|Inuarashi]] bow to the boy, who is not Kin’emon’s son but the son and heir of a daimyo of Wano, and for his sake they clasp hands in a truce. Then they lead everyone up the Whale Tree to a door hidden at its back. Inside, chained to a great red stone, is the ninja the Beasts Pirates came for. The ninja, in tears, asks why the minks who bring him food are all hurt.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Momonosuke hears Zunesha and gives the order: Zunesha, Momonosuke. */
+export const JUST_THIS_ONCE = {
+  episode: 774,
+  chapter: 821,
+  value: {
+    title: { it: 'Una volta sola', en: 'Just this once' },
+    body: {
+      it: 'Il paese dei mink trema, e solo [[monkey-d-luffy|Rufy]] e Momonosuke sentono una voce che chiede di ricevere un ordine. [[pedro|Pedro]] ricorda di aver sentito che anche [[gold-roger|Gold Roger]], su questa terra, parlava di una grande voce con cui non si poteva conversare. Con la testa tra le mani Momonosuke vede tutto: [[jack|Jack]] è tornato, con cinque navi che cannoneggiano l’elefante. La voce è dell’elefante. Tanto tempo fa, riferisce Momonosuke, ha commesso un crimine, e da allora gli è permesso soltanto di camminare, obbedendo a quell’ordine; una volta sola chiede il permesso di combattere. Rufy dice a Momonosuke di gridare, perché la sua voce arriverà. Non arrenderti, elefante, urla Momonosuke, caccia via Jack! Ricevuto, risponde Zunisha, e con un solo colpo di proboscide scaraventa in aria la flotta di Jack.',
+      en: 'The minks’ country shakes, and only [[monkey-d-luffy|Luffy]] and Momonosuke hear a voice begging to be given an order. [[pedro|Pedro]] recalls hearing that [[gold-roger|Gold Roger]] spoke of the same thing on this land: a great voice nobody could talk with. Clutching his head, Momonosuke sees it all: [[jack|Jack]] is back, with five ships firing on the elephant. The voice is the elephant’s. Long ago, Momonosuke relays, it committed a crime, and since then it has been allowed only to walk, obeying that order; just this once it asks permission to fight. Luffy tells Momonosuke to shout, because his voice will reach it. Don’t give up, elephant, Momonosuke cries, drive Jack away! Understood, Zunesha answers, and with a single blow of its trunk it throws Jack’s fleet into the air.',
+    },
+  },
+} satisfies Dated<Story>
 
 /** The dated stories for the characters Whole Cake Island introduces. */
 export const wholeCakeChronicles = {
@@ -182,17 +208,7 @@ export const wholeCakeChronicles = {
         },
       },
     },
-    {
-      episode: 774,
-      chapter: 821,
-      value: {
-        title: { it: 'Una volta sola', en: 'Just this once' },
-        body: {
-          it: 'Il paese dei mink trema, e solo [[monkey-d-luffy|Rufy]] e [[momonosuke|Momonosuke]] sentono una voce che chiede di ricevere un ordine. [[pedro|Pedro]] ricorda di aver sentito che anche [[gold-roger|Gold Roger]], su questa terra, parlava di una grande voce con cui non si poteva conversare. Con la testa tra le mani Momonosuke vede tutto: [[jack|Jack]] è tornato, con cinque navi che cannoneggiano l’elefante. La voce è dell’elefante. Tanto tempo fa, riferisce Momonosuke, ha commesso un crimine, e da allora gli è permesso soltanto di camminare, obbedendo a quell’ordine; una volta sola chiede il permesso di combattere. Rufy dice a Momonosuke di gridare, perché la sua voce arriverà. Non arrenderti, elefante, urla Momonosuke, caccia via Jack! Ricevuto, risponde Zunisha, e con un solo colpo di proboscide scaraventa in aria la flotta di Jack.',
-          en: 'The minks’ country shakes, and only [[monkey-d-luffy|Luffy]] and [[momonosuke|Momonosuke]] hear a voice begging to be given an order. [[pedro|Pedro]] recalls hearing that [[gold-roger|Gold Roger]] spoke of the same thing on this land: a great voice nobody could talk with. Clutching his head, Momonosuke sees it all: [[jack|Jack]] is back, with five ships firing on the elephant. The voice is the elephant’s. Long ago, Momonosuke relays, it committed a crime, and since then it has been allowed only to walk, obeying that order; just this once it asks permission to fight. Luffy tells Momonosuke to shout, because his voice will reach it. Don’t give up, elephant, Momonosuke cries, drive Jack away! Understood, Zunesha answers, and with a single blow of its trunk it throws Jack’s fleet into the air.',
-        },
-      },
-    },
+    JUST_THIS_ONCE,
     {
       episode: 776,
       chapter: 822,
@@ -340,16 +356,7 @@ export const wholeCakeChronicles = {
         },
       },
     },
-    {
-      episode: 768,
-      value: {
-        title: { it: 'Mai consegnato', en: 'Never handed over' },
-        body: {
-          it: '[[kinemon|Kin’emon]] mostra lo stemma sulla schiena, e quando i due duchi ricominciano a litigare [[momonosuke|Momonosuke]] grida di smetterla: suo padre ne sarebbe triste. Gatto-vipera e [[inuarashi|Cane-tempesta]] si inchinano al bambino, che non è il figlio di Kin’emon ma il figlio ed erede di un daimyo di Wano, e per lui si stringono la mano in una tregua. Poi guidano tutti su per l’Albero Balena fino a una porta nascosta sul retro. Dentro, incatenato a una grande pietra rossa, c’è [[raizo|Raizo]], il ninja che i Pirati delle Cento Bestie cercavano. Raizo, in lacrime, chiede perché i mink che gli portano da mangiare siano tutti feriti.',
-          en: '[[kinemon|Kin’emon]] bares the crest on his back, and when the two dukes start quarrelling again, [[momonosuke|Momonosuke]] shouts at them to stop: it would make his father sad. Nekomamushi and [[inuarashi|Inuarashi]] bow to the boy, who is not Kin’emon’s son but the son and heir of a daimyo of Wano, and for his sake they clasp hands in a truce. Then they lead everyone up the Whale Tree to a door hidden at its back. Inside, chained to a great red stone, is [[raizo|Raizo]], the ninja the Beasts Pirates came for. Raizo, in tears, asks why the minks who bring him food are all hurt.',
-        },
-      },
-    },
+    NEVER_HANDED_OVER,
     {
       episode: 772,
       value: {
