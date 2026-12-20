@@ -1342,6 +1342,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2132962",
       "contentSha256": "1baa2d7e669944ab5e960bd2cb95453ac5a65c6cd26a24afebba35588894b2e5"
     },
+    "en-Chapter_1089.json": {
+      "locale": "en",
+      "title": "Chapter 1089",
+      "revision": 2095486,
+      "revisionDate": "2026-01-06T09:07:59Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_1089",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2095486",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2095486",
+      "contentSha256": "96e6f14fc3126767436d07ee3c785e0287df5bbb25f62b02356285038ace63f8"
+    },
     "en-Chapter_1090-2111670.json": {
       "locale": "en",
       "title": "Chapter 1090",
@@ -8312,6 +8322,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2010542",
       "contentSha256": "f5279b2367852f4825d1bdb753de234181f205174734f828434de53e23c01c61"
     },
+    "en-Episode_1108.json": {
+      "locale": "en",
+      "title": "Episode 1108",
+      "revision": 2011888,
+      "revisionDate": "2024-07-08T19:15:24Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_1108",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2011888",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2011888",
+      "contentSha256": "cb931e35600ebdd2c12d3c2fb39445ed0eb4f302c9b77ff306ba8db51d1b95fc"
+    },
     "en-Episode_111-814.json": {
       "locale": "en",
       "title": "Episode 111",
@@ -8441,6 +8461,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2097313",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2097313",
       "contentSha256": "265bda64e11931be1eb61060adf0b26cb7d4fe5940355f59ecafc1fd6b825cee"
+    },
+    "en-Episode_1123.json": {
+      "locale": "en",
+      "title": "Episode 1123",
+      "revision": 2060727,
+      "revisionDate": "2025-04-16T21:56:05Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_1123",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2060727",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2060727",
+      "contentSha256": "2b3ce8e70c5f165cb18d537310fdedc2fbdaa72faf917aee5dc3f31eeb6d6361"
     },
     "en-Episode_1124-2111868.json": {
       "locale": "en",
