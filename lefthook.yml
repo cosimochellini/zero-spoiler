@@ -31,8 +31,9 @@ pre-commit:
     - name: typecheck
       # The whole project, not the staged files: a changed type breaks files
       # that are not staged. Runs only when TypeScript is part of the commit.
+      # TypeScript 7 (the `@typescript/native` alias), as `npm run typecheck`.
       glob: '*.{ts,tsx}'
-      run: ./node_modules/.bin/tsc --noEmit
+      run: ./node_modules/@typescript/native/bin/tsc --noEmit
 
 commit-msg:
   jobs:
