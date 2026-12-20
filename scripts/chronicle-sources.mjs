@@ -21,14 +21,18 @@ const EGGHEAD_FIVE = {
 
 const EGGHEAD_TWO_HUNDRED = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1150',
-  note: 'Chapter 1116 (page 12) and episode 1149 (Saturn page): York deduces the transmission Den Den Mushi is protected by the Iron Giant. Chapter 1117 (pages 14–17) and episode 1150 (Saturn page Qref chap=1117 page=14-17 ep=1150; Episode_1150): Saturn, Warcury and Mars reach the Iron Giant, recognise it as the robot that attacked Mary Geoise two hundred years ago, and as Vegapunk is about to explain the Will of D., Warcury rams it into the sea and the broadcast stops. Ju Peter’s presence is unclear in the anime summary, so he is not named. Emet opens at 1151, so the robot stays the Iron Giant. A shared story (#1999) filed under Mars and Warcury. https://onepiece.fandom.com/wiki/Chapter_1117',
+  note: 'Chapter 1116 (page 12) and episode 1149 (Saturn page): York deduces the transmission Den Den Mushi is protected by the Iron Giant. Chapter 1117 (pages 14–17) and episode 1150 (Saturn page Qref chap=1117 page=14-17 ep=1150; Episode_1150): Saturn, Warcury, Mars and Ju Peter reach the Iron Giant, recognise it as the robot that attacked Mary Geoise two hundred years ago, and as Vegapunk is about to explain the Will of D., Warcury rams it into the sea and the broadcast stops. Ju Peter and Saturn added after the independent verifier (#2138). Emet opens at 1151, so the robot stays the Iron Giant. A shared story (#1999) filed under Mars, Warcury, Ju Peter and Saturn, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1117',
 }
 
 const EGGHEAD_SENT_BACK = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1153',
-  note: 'Chapter 1121 and episode 1153 (Saturn page; Episode_1153): Warcury knocks down Emet and destroys the transmission Den Den Mushi, ending the broadcast; Warcury, Ju Peter and a recovered Saturn attack Luffy and Bonney, Nusjuro goes after the Sunny in the air. Chapter 1122 and episode 1153 (Saturn page; Episode_1153): Emet hears the drums, unleashes Joy Boy’s Haki, the Elders are forced out of their transformations and Warcury, Nusjuro and Ju Peter are sent back to Mary Geoise (Pangaea Castle in the anime summary), Saturn alone stays. The Haki’s kind (Supreme King) is left out, as in Emet’s own story. A shared story (#1999) filed under Warcury, Nusjuro and Ju Peter. https://onepiece.fandom.com/wiki/Chapter_1122',
+  note: 'Chapter 1122 and episode 1153 (Chapter_1122; Episode_1153; Saturn page Qref c1122 ep=1153): Warcury damages Emet again and destroys the broadcast Den Den Mushi, ending the message; the Elders keep trying to stop the escape, Ju Peter going for the giants’ ship and Nusjuro after the falling Sunny; Emet asks Luffy’s name, unties a knot in its body and releases a blast of Haki that forces the Elders back to human form and sends Warcury, Nusjuro and Ju Peter to Mary Geoise (Pangaea Castle in the anime summary); Saturn alone stays on Egghead. Rewritten after the independent verifier (#2138): Warcury and a recovered Saturn going for Luffy and Bonney and Emet getting up again are anime only and are left out. The Haki’s kind (Supreme King) is left out, as in Emet’s own story; Mars shown at Mary Geoise is chapter only. A shared story (#1999) filed under Saturn, Warcury, Nusjuro and Ju Peter, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1122',
 }
 
+const EGGHEAD_SCIENCE_AND_DEFENCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_1155',
+  note: "CR 1155: in the Hall of Power (caption, 0:07:00) the Elders tell Garling he shows no respect and must mind his manners; he announces an order putting Vegapunk York under his direct command and giving him the role of Godhead of Science & Defense, which they call impossible; he warns of an age of war and turmoil and asks his fellow Elders to work with him; a caption names him St. Figarland Garling, Godhead of Science & Defense, Five Elders (0:07:48). Godhead of Science & Defense is CR's wording for the title the archive already gives Saturn as Warrior God of Science and Defence (Dio Guerriero della Scienza e della Difesa). Garling page: Qref name=promotion chap=1125 page=9-10 ep=1155. Chapter (#169): 1125, the last event: Garling takes Saturn’s title and York’s command, warns of an age of war and asks the Elders to work with him (Garling page: Garling declares York now answers to him and tells his fellow Elders to brace for coming chaos, Qref name=promotion chap=1125 page=9-10 ep=1155). Filed as a shared story (#1999) under Garling and the four Elders who sit there (Mars, Warcury, Nusjuro, Ju Peter; Marcus Mars page Qref chap=1125 page=9-10 ep=1155), added after the independent verifier (#2138).",
+}
 const EGGHEAD_CONDITIONS = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1134',
   note: 'Chapter 1100 (pages 2–11) and episode 1134 (Vegapunk page Qref c1100 ep=1134; Episode_1134): Kizaru visits Vegapunk’s laboratory, Saturn has listened in on him and Kuma through a Den Den Mushi and adds conditions to Bonney’s treatment: Kuma must become a human weapon himself, a Warlord, losing his free will; Vegapunk objects; Kuma accepts in tears; on his request Bonney goes back to Sorbet when her treatment ends; she will be enslaved if he breaks the deal. Alpha guarding Bonney is told in Alpha’s own 1134 story. A shared story (#1999) filed under Saturn and Vegapunk, so it links neither. https://onepiece.fandom.com/wiki/Chapter_1100',
@@ -36,7 +40,7 @@ const EGGHEAD_CONDITIONS = {
 
 const EGGHEAD_OPERATION = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1136',
-  note: 'Chapter 1102 and episode 1136 (Vegapunk page Qref c1102 ep=1136; Episode_1136; Chapter_1102): after Kuma spares Luffy and scatters the crew, Saturn orders a self-destruct switch; Vegapunk pleads to leave Kuma a bit of his ego, Saturn refuses and threatens to punish him; Kuma asks to be programmed to protect the Thousand Sunny until one of them returns; Vegapunk asks to study his memories and Kuma pushes them out into a bubble; Kuma wonders whether he hurt anyone and Vegapunk, in tears, calls him a hero to all who met him. The tenth-birthday wish (episode summary only), the split-personality device (chapter only) and Kuma’s superhuman hearing are left out. A shared story (#1999) filed under Saturn and Vegapunk, so it links neither. https://onepiece.fandom.com/wiki/Chapter_1102',
+  note: 'Chapter 1102 and episode 1136 (Vegapunk page Qref c1102 ep=1136; Episode_1136; Chapter_1102): after Kuma lets Luffy go and scatters the crew, Saturn orders a self-destruct switch (“disobeys the order to kill Luffy” is anime only and was dropped after the independent verifier, #2138); Vegapunk pleads to leave Kuma a bit of his ego, Saturn refuses and threatens to punish him; Kuma asks to be programmed to protect the Thousand Sunny until one of them returns; Vegapunk asks to study his memories and Kuma pushes them out into a bubble; Kuma wonders whether he hurt anyone and Vegapunk, in tears, calls him a hero to all who met him. The tenth-birthday wish (episode summary only), the split-personality device (chapter only) and Kuma’s superhuman hearing are left out. A shared story (#1999) filed under Saturn and Vegapunk, so it links neither. https://onepiece.fandom.com/wiki/Chapter_1102',
 }
 
 /**
@@ -3553,10 +3557,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1129',
       note: "Kuma's past. CR 1129: a caption sets the scene 38 years ago in the West Blue (0:16:18); the human-hunting competition is held on God Valley, an island unaffiliated with the World Government; the local king protests that they mean to kill his people for sport and is struck down before the start, and the host calls it a false start by St. Garling, a top contender, who must start on minus 10,000 points; he answers that the handicap will make it more interesting; a caption names St. Figarland Garling, a Holy Knight (0:17:44). JP: the host (司会者) calls him the favourite, ガーリング聖. Episode_1129 lists Figarland Garling (flashback) and Kuma brought to God Valley with the slaves. How he strikes the king down is not shown in the subtitles, so the story does not say.",
     },
-    1155: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1155',
-      note: "CR 1155: in the Hall of Power (caption, 0:07:00) the Elders tell Garling he shows no respect and must mind his manners; he announces an order putting Vegapunk York under his direct command and giving him the role of Godhead of Science & Defense, which they call impossible; he warns of an age of war and turmoil and asks his fellow Elders to work with him; a caption names him St. Figarland Garling, Godhead of Science & Defense, Five Elders (0:07:48). Godhead of Science & Defense is CR's wording for the title the archive already gives Saturn as Warrior God of Science and Defence (Dio Guerriero della Scienza e della Difesa). Garling page: Qref name=promotion chap=1125 page=9-10 ep=1155. Chapter (#169): 1125, the last event: Garling takes Saturn’s title and York’s command, warns of an age of war and asks the Elders to work with him (Garling page: Garling declares York now answers to him and tells his fellow Elders to brace for coming chaos, Qref name=promotion chap=1125 page=9-10 ep=1155).",
-    },
+    1155: EGGHEAD_SCIENCE_AND_DEFENCE,
   },
   'bluegrass': {
     1128: {
@@ -4690,6 +4691,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1097',
       note: 'Chapter 1067 (pages 2–12) and episode 1097 (Vegapunk page Qref c1067p2-5 and c1067p7-8, ep=1097): he cut his head; the Brain-Brain Fruit (open at 1097/1067) stores every detail of knowledge so the brain keeps growing; Punk Records in the back of the great egg; the apple is an antenna; each satellite carries one of his personalities; Bonney draws a beam saber and demands Kuma be turned back; the saber attracts insects and she faints. The Wano dragon fruit talk is left out. https://onepiece.fandom.com/wiki/Chapter_1067',
     },
+    '1098:1068': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1098',
+      note: 'Chapter 1068 and episode 1098 (Vegapunk page Qref chap=1068 ep=1098 ep2=1099; Chapter_1068; Episode_1098): Vegapunk asks Luffy to take him off Egghead; his dream is free energy for the whole world so that countries stop fighting wars over it; the key is the ancient energy that powered the robot, and studying it took him into the Void Century, so the World Government wants him dead; an explosion in the distance marks CP0’s arrival. Luffy’s acceptance (chapter 1068) and the vacuum rocket (episode 1099) are left out. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1068',
+    },
     '1100:1069': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1100',
       note: 'Chapter 1069 and episode 1100 (Vegapunk page Qref c1069 ep=1100; Chapter_1069): from the Labophase he watches Luffy against Lucci with the satellites and the crew; Nami assumes the Gum-Gum Fruit, Vegapunk says the name is not in the ancient Devil Fruit encyclopedia; the form resembles the Sun God Nika, warrior of liberation who makes people smile, erased from history but alive while people wish for him; Devil Fruits are what people wish to become, and the sea treats them as abnormalities. The dreams-and-dimensions theory and the Sentomaru exchange are left out. https://onepiece.fandom.com/wiki/Chapter_1069',
@@ -4698,9 +4703,21 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1104',
       note: 'Chapter 1071–1072 and episodes 1102–1104 (Vegapunk page Qref chap=1071 ep=1102 ep2=1103; chap=1072 ep=1103 ep2=1104; Qref c1072 page 9 ep=1104): Bonney chases him demanding Kuma be restored, it cannot be undone but he had a reason; she turns herself into a child, then strikes with Distortion Future and turns him into a child with Toshi Tsuki; he will not say why because of a promise to Kuma; she throws him aside and finds the door with the bubble he warns her not to touch. The Age-Age Fruit opens at 1133/1099 and its techniques are not named. https://onepiece.fandom.com/wiki/Chapter_1072',
     },
+    '1108:1076': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1108',
+      note: 'The pair of his captured status (#1554: held by an enemy is captured). Chapter 1076 (pages 10–11) and episode 1108 (Vegapunk page Qref chap=1076 page=10-11 ep=1108; Episode_1108): kicked out of the room where Bonney is, he is captured and sealed inside a tube with the Cipher Pol agents who vanished after visiting Egghead; he had no idea they were held so long and links it to his Poneglyph research reaching the World Government. Split out of the 1111 story after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1076',
+    },
     '1111:1078': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1111',
-      note: 'Chapter 1076 (pages 10–11) and episode 1108: imprisoned with the vanished Cipher Pol agents, he did not know how long they had been held and links it to his Poneglyph research reaching the World Government. Chapter 1077 (pages 16–17) and episode 1110: Shaka finds him and York shoots Shaka. Chapter 1078 (pages 13–15) and episode 1111 (Vegapunk page Qref c1078 ep=1111): Vegapunk asks if she locked the agents up; York wants to be a World Noble and laughs that the world needs only one Vegapunk. https://onepiece.fandom.com/wiki/Chapter_1078',
+      note: 'Chapter 1077 (pages 16–17) and episode 1110: Shaka finds the imprisoned Vegapunk and York shoots Shaka. Chapter 1078 (pages 13–15) and episode 1111 (Vegapunk page Qref c1078 ep=1111): Vegapunk asks if she locked the agents up; York wants to be a World Noble and laughs that the world needs only one Vegapunk. His capture moved to its own 1108/1076 story after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1078',
+    },
+    '1123:1089': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1123',
+      note: 'The pair of his return to alive. Chapter 1089 (pages 16–17) and episode 1123 (Vegapunk page Qref chap=1089 page=16-17 ep=1123 “Vegapunk hears York talking with the Five Elders”; Chapter_1089): free again, he is in the control room with the Straw Hats, Bonney and Lucci around the chained York as she calls the Elders and asks why they want her dead too; he and Nami begin to understand the situation. How he got free is not shown. Zoro’s sword at York’s neck and Usopp arranging the call (chapter summary) are left out. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1089',
+    },
+    '1126:1092': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1126',
+      note: 'Chapter 1092 (pages 15–17) and episode 1126 (Vegapunk page Qref chap=1092 page=15-17 ep=1126; Chapter_1092; Episode_1126): Vegapunk, Edison and Atlas crack the code to the Frontier Dome (York set the password, chap=1090 ep=1124); unaware that Kizaru destroyed the Vegaforce-01, he prepares to escape; Kizaru appears and tells him the robot is gone; Luffy reappears in Gear 5 and goes for Kizaru (a giant hand grabbing him in the chapter, an attack in the episode, so only “goes for him”). Stussy taking Lucci’s blow (1125/1091) is left to her and Lucci. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1092',
     },
     '1133:1099': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1133',
@@ -4710,7 +4727,11 @@ export const CHRONICLE_SOURCES = {
     '1136:1102': EGGHEAD_OPERATION,
     '1137:1103': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1137',
-      note: 'Vegapunk page (history, Egghead Arc): after his release he reunites with Bonney near the PAW room, gives her a gift from Kuma and clarifies his role; she apologises and accepts it; what the gift is differs between the media, so it is not said. Chapter 1103 (pages 6, 11–13) and episode 1137 (Vegapunk page Qref chap=1103 page=6, 11-13 ep=1137): held unable to move, he hears Saturn say he gave Bonney and Ginny the Sapphire Scales, grows furious at him for tearing Kuma’s family apart, and is shocked when a Marine reports Kuma’s arrival. https://onepiece.fandom.com/wiki/Chapter_1103',
+      note: 'Chapter 1103 and episode 1137 (Chapter_1103; Episode_1137; Vegapunk page Qref chap=1103 page=6, 11-13 ep=1137): Bonney comes out after seeing Kuma’s memories and apologises to Vegapunk, who gives her the sapphire gift Kuma meant for her tenth birthday (a necklace in the chapter, a ring in the episode, so only “sapphire gift”); held unable to move, he hears Saturn say he gave Bonney and Ginny the Sapphire Scales and rages at him; a Marine reports Kuma’s arrival and Vegapunk cannot understand why. Corrected after the independent verifier (#2138): Bonney learns the truth from the memories, not from Vegapunk. https://onepiece.fandom.com/wiki/Chapter_1103',
+    },
+    '1138:1104': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1138',
+      note: 'Chapter 1104 and episode 1138 (Chapter_1104; Episode_1138; Vegapunk page Qref chap=1104 page=8, 9, 11-14 ep=1138): Kuma’s punch sends Saturn flying; Vegapunk reveals the “self-destruct” device was a shutdown switch, so Kuma should be immobile, and suspects a special power of the Buccaneers; he calls Kizaru a sad man without a heart. Vegapunk suspecting Saturn would exploit the switch and “love in the end” (chapter) are left out. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1104',
     },
     '1139:1105': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1139',
@@ -4749,13 +4770,13 @@ export const CHRONICLE_SOURCES = {
     },
     '1130:1096': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1130',
-      note: 'Chapter 1095 (page 14) and episode 1129, chapter 1096 and episode 1130 (Saturn page, Qref name=c1096): on God Valley he is told a Buccaneer slave who tried to escape was caught, confronts the young Kuma, incapacitates him with his ability, says Buccaneers are born to be slaves and grows irate when Kuma says he will save as many as he can, like Nika. The “thirty-eight years ago” date comes from chapter 1160 and is not used. https://onepiece.fandom.com/wiki/Chapter_1096',
+      note: 'Chapter 1095 (page 14) and episode 1129: on God Valley Saturn is told a Buccaneer slave who tried to escape was caught. Chapter 1096 and episode 1130 (Saturn page, Qref name=c1096; Chapter_1096): later, in the chaos of the hunt, he attacks the young Kuma himself, says Buccaneers are born to be slaves and, when Kuma says he will save the weak like Nika, says that is why they will be wiped out. Order fixed after the independent verifier (#2138). The “thirty-eight years ago” date comes from chapter 1160 and is not used. https://onepiece.fandom.com/wiki/Chapter_1096',
     },
     '1134:1100': EGGHEAD_CONDITIONS,
     '1136:1102': EGGHEAD_OPERATION,
     '1137:1103': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1137',
-      note: 'Chapter 1103 and episode 1137 (Saturn page; Vegapunk page Qref chap=1103 page=6, 11-13 ep=1137): Saturn tells Bonney Kuma is dead; her Distortion Future Nika fist reverts after a glancing blow; he gave her her power and gave her and Ginny the Sapphire Scales; to Vegapunk he does not care for the feelings of those beneath him; a Marine reports Kuma has landed, he calls it impossible; he throws Bonney down to impale her with his claw, Kuma takes the claw, pulls it out and punches him. Luffy eating (Kizaru unnoticed) is left out. https://onepiece.fandom.com/wiki/Chapter_1103',
+      note: 'Chapter 1103 and episode 1137 (Chapter_1103; Episode_1137; Vegapunk page Qref chap=1103 page=6, 11-13 ep=1137): Saturn tells Bonney Kuma is dead; her Nika fist reverts after a glancing blow; he gave her her power and gave Ginny the Sapphire Scales, which Bonney inherited; to Vegapunk he cannot understand the feelings of insects; a Marine reports Kuma has landed, he calls it impossible; he throws Bonney down to impale her with his leg, Kuma takes it, pulls it out of his back and readies a Haki-hardened fist. The punch lands in chapter 1104, so after the independent verifier (#2138) the story ends before it; Saturn’s 1138 story tells the blow. Luffy eating and the seastone order are left out. https://onepiece.fandom.com/wiki/Chapter_1103',
     },
     '1138:1104': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1138',
@@ -4765,15 +4786,25 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1140',
       note: 'Chapter 1105 (pages 2–4, 11–13) and episode 1139 (Saturn page): Saturn and Kizaru activate a Buster Call, only the two of them stay while the rest evacuate; Vegapunk’s plea meets no remorse; he orders the Pacifista to shoot Bonney and Kuma. Chapter 1106 and episode 1140 (Saturn page; Vegapunk page Qref chap=1106 ep=1140): Bonney is the top authority and the Pacifista turn on the Marines; Saturn impales Vegapunk through the back; Luffy returns in Gear 5. https://onepiece.fandom.com/wiki/Chapter_1106',
     },
+    '1141:1107': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1141',
+      note: 'Chapter 1107 (pages 9–12, 14–17) and episode 1141 (Saturn page Qref chap=1107 page=9-12, 14-17 ep=1141; Chapter_1107; Episode_1141): Bonney asks Luffy to punch Saturn, who hurt Vegapunk, and his barrage blasts Saturn through a building; Devon and Augur appear beside him, Devon touches him and says their mission is complete; Saturn tries to attack and Augur warps them away. The talk about Teach’s lineage and “we want the world” (chapter summary only) and Caribou are left out; what Devon’s touch does is not said. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1107',
+    },
+    '1142:1108': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1142',
+      note: 'Chapter 1108 (pages 11–15) and episode 1142 (Saturn page Qref chap=1108 page=11-15 ep=1142): Saturn returns in his full beast form, finds Vegapunk, Luffy and Sanji, attacks all three at once; Kizaru finishes Vegapunk in the chaos; Luffy turns giant and holds Saturn and Kizaru back so Sanji can carry Vegapunk away; the recorded message starts. The form is not named. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1108',
+    },
     '1144:1110': EGGHEAD_FIVE,
     '1148:1114': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1148',
       note: 'Chapter 1113 (pages 15–16) and episode 1147 (Saturn page; Episode_1147): Saturn climbs to the Labophase where Robin is with Nami, Usopp, Chopper, Brook and Lilith, recognises her from Ohara and attacks to kill her; they shield her; the waiting period ends and the message comes from where the Elders did not expect. Chapter 1114 and episode 1148 (Saturn page; Episode_1148): he leaves for the Mother Flame power plant and smashes a Den Den Mushi, the broadcast goes on. https://onepiece.fandom.com/wiki/Chapter_1114',
     },
+    '1150:1117': EGGHEAD_TWO_HUNDRED,
     '1152:1121': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1152',
       note: 'Chapter 1121 and episode 1152 (Saturn page; Bonney’s and Luffy’s 1152 stories): Saturn leaps onto the giants’ ship for Bonney and Kuma, the crew defends; he sees Bonney has become Nika; urged by Luffy and remembering what Saturn took from her, she strikes him with an inflated fist with Luffy’s barrage; the blows blow holes in him and send him back onto Egghead. https://onepiece.fandom.com/wiki/Chapter_1121',
     },
+    '1153:1122': EGGHEAD_SENT_BACK,
     '1155:1125': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1155',
       note: 'The pair of his deceased status and of Garling’s seat. Chapter 1125 (pages 3–13) and episode 1155 (Saturn page Qref name=c1125 chap=1125 page=3-13 ep=1155; Chapter_1125; Episode_1155): the vice admirals apologise and ask to chase the pirates to Elbaph, he refuses, the broadcast was the failure; he himself saved the Iron Giant two hundred years ago (ordered spared and studied in the chapter, saved despite an order to scrap it in the anime, so only “saved” is told); he wounds Doberman, who asks whether the broadcast was true, with a glare; Garling joins the Elders in Saturn’s title; Im strips Saturn of his immortality, he begs for mercy, withers and dies, leaving a skeleton. https://onepiece.fandom.com/wiki/Chapter_1125',
@@ -4789,13 +4820,14 @@ export const CHRONICLE_SOURCES = {
     },
     '1147:1113': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1147',
-      note: 'Chapters 1112–1113 and episodes 1146–1147 (Episode_1146, Episode_1147; Mars page): Mars frees York and takes her to the factory to find the transmission Den Den Mushi; the one he destroys is a decoy disguised as the real one; he considers destroying the factory and the power plant, the other Elders stop him since without Punk Records they could not recreate the Mother Flame; they listen as Vegapunk says the world’s land is about to sink. Mars sensing the snail with Haki and finding Vegapunk’s brain are left out. https://onepiece.fandom.com/wiki/Chapter_1113',
+      note: 'Chapter 1112 and episode 1146 (Chapter_1112; Episode_1146): Mars frees York and she helps him search for the transmission Den Den Mushi. Chapter 1113 and episode 1147 (Chapter_1113; Episode_1147): he finds it in Punk Records and crushes it, but it is a decoy disguised as the real one, and the broadcast starts; he wants to destroy the whole lab, and Saturn and Warcury (the other Elders in the episode) stop him, since they would lose the means to recreate the Mother Flame; Vegapunk says the world’s land will sink. Corrected after the independent verifier (#2138): the decoy is in Punk Records, not the factory. Mars’s beam at the filming room, sensing the snail with Haki and finding Vegapunk’s brain (chapter only) are left out. https://onepiece.fandom.com/wiki/Chapter_1113',
     },
     '1150:1117': EGGHEAD_TWO_HUNDRED,
     '1151:1119': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1151',
       note: 'Chapter 1118–1119 and episode 1151 (Episode_1151; Mars page Qref c1119): Mars, the only Elder who can fly, sets the giants’ ship on fire; Luffy eats and is back in Gear 5, the giants dance to the drums against the fire, Bonney finds a Nika form; Mars calls it an imitation, his beam is blocked; since attacks on Mars are useless, Luffy grabs his wings and has the crew hit Luffy, launching Mars into the sky. Mars at Mary Geoise afterwards (chapter only) is left out. https://onepiece.fandom.com/wiki/Chapter_1119',
     },
+    '1155:1125': EGGHEAD_SCIENCE_AND_DEFENCE,
   },
   'topman-warcury': {
     '1120:1086': EGGHEAD_MOTHER_FLAME,
@@ -4803,11 +4835,11 @@ export const CHRONICLE_SOURCES = {
     '1144:1110': EGGHEAD_FIVE,
     '1145:1111': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1145',
-      note: 'Chapter 1111 and episode 1145 (Episode_1145; Warcury page): as Dorry sounds the horn to retreat, Warcury sounds his own alarm, a Haki roar that shakes the island; he vows to kill Luffy before he regains his original form and attacks with tusks turned into blades; the giants block with their shields and strike back, Luffy is their friend; Saturn’s explosive venom is batted back by Luffy with a palm-tree bat and blasts both Elders; Luffy says they will just regenerate. The roar’s kind (Supreme King) and Luffy blown apart by the wind (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_1111',
+      note: 'Chapter 1111 and episode 1145 (Episode_1145; Warcury page): as Dorry sounds the horn to retreat, Warcury sounds his own alarm, a Haki roar that shakes the island; he vows to kill Luffy and attacks with tusks turned into blades; the giants block with their shields and strike back, Luffy is their friend; Saturn’s explosive venom is batted back by Luffy with a bat made from a tree and blasts both Elders; Luffy says they will just regenerate. “Before he regains his original form” and the palm tree were dropped after the independent verifier (#2138). The roar’s kind (Supreme King) and Luffy blown apart by the wind (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_1111',
     },
     '1147:1113': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1147',
-      note: 'Chapter 1112 and episode 1146 (Episode_1146): Warcury chases Luffy, a blow from Luffy to his head does not stop him. Chapter 1113 and episode 1147 (Episode_1147; Warcury page): the Elders stop Mars from destroying the factory and power plant, as they would lose the Mother Flame. Warcury hurting himself (chapter only) is left out. https://onepiece.fandom.com/wiki/Chapter_1113',
+      note: 'Chapter 1112 and episode 1146 (Chapter_1112; Episode_1146): Warcury charges, and a blow from Luffy to his head does not stop him. Chapter 1113 and episode 1147 (Chapter_1113; Episode_1147): Saturn and Warcury stop Mars from destroying the laboratory and power plant, as they would lose the means to recreate the Mother Flame. “Factory” changed to “laboratory” after the independent verifier (#2138). Luffy recoiling in pain (chapter only) is left out. https://onepiece.fandom.com/wiki/Chapter_1113',
     },
     '1150:1117': EGGHEAD_TWO_HUNDRED,
     '1151:1119': {
@@ -4815,6 +4847,7 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapter 1119 and episode 1151 (Episode_1151; Warcury page Qref c1119): Ju Peter tries to suck in the giants’ ship and Luffy leaves it to knock him down; Warcury charges and leaps at the ship; the Iron Giant, named Emet in this episode, rises from the sea and punches him away, breaking a tusk; the broadcast resumes with it (Saturn page). https://onepiece.fandom.com/wiki/Chapter_1119',
     },
     '1153:1122': EGGHEAD_SENT_BACK,
+    '1155:1125': EGGHEAD_SCIENCE_AND_DEFENCE,
   },
   'ethanbaron-v-nusjuro': {
     '1120:1086': EGGHEAD_MOTHER_FLAME,
@@ -4830,13 +4863,14 @@ export const CHRONICLE_SOURCES = {
     },
     '1150:1117': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1150',
-      note: 'Chapter 1117 (pages 7–8) and episode 1150 (Nusjuro page Qref c1117p7-8; Episode_1150): Nusjuro follows Zoro and Jinbe to the ship, Jinbe throws Zoro at him in a joint attack, the blades clash and each recognises the other’s Kitetsu. https://onepiece.fandom.com/wiki/Chapter_1117',
+      note: 'Chapter 1117 (pages 7–8) and episode 1150 (Nusjuro page Qref c1117p7-8; Episode_1150): Nusjuro heads for the Thousand Sunny where Zoro and Jinbe are also running; Jinbe hurls Zoro at him in a joint attack, the blades clash and each recognises the other’s Kitetsu. Who chases whom differs (Jinbe chases Nusjuro in the chapter), so the wording is neutral after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1117',
     },
     '1152:1120': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1152',
-      note: 'Chapter 1120 and episode 1152 (Episode_1152; Nusjuro page): Nusjuro approaches the Thousand Sunny to stop its escape; Lilith prepares to face him, Atlas knocks her down and faces him herself, grabs him, loses her arm and explodes; the Sunny takes off with a Coup de Burst. https://onepiece.fandom.com/wiki/Chapter_1120',
+      note: 'Chapter 1120 and episode 1152 (Episode_1152; Nusjuro page): Nusjuro closes in on the Thousand Sunny; Lilith warns the ship cannot take off with him on its tail, Atlas knocks her down and faces him herself, grabs him, loses her arm and explodes; the Sunny takes off with a Coup de Burst. Lilith’s warning added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1120',
     },
     '1153:1122': EGGHEAD_SENT_BACK,
+    '1155:1125': EGGHEAD_SCIENCE_AND_DEFENCE,
   },
   'shepherd-ju-peter': {
     '1120:1086': EGGHEAD_MOTHER_FLAME,
@@ -4844,8 +4878,9 @@ export const CHRONICLE_SOURCES = {
     '1144:1110': EGGHEAD_FIVE,
     '1146:1112': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1146',
-      note: 'Chapter 1112 and episode 1146 (Episode_1146; Ju Peter page): regenerated, he uses his sucking vortex as Dorry and Brogy carry Luffy to the sea, nearly swallowing Luffy, who shoves a building into his mouth. The swallowed Marines (anime) are left out. https://onepiece.fandom.com/wiki/Chapter_1112',
+      note: 'Chapter 1112 and episode 1146 (Chapter_1112; Episode_1146; Ju Peter page): regenerated, he sucks everything in with a vortex and Luffy and the giants cannot move forward, until Luffy shoves a building into his mouth. “Nearly swallows Luffy” and the swallowed Marines (anime) are left out after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1112',
     },
+    '1150:1117': EGGHEAD_TWO_HUNDRED,
     '1151:1119': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1151',
       note: 'Chapter 1119 and episode 1151 (Episode_1151; Ju Peter page): he spits out debris and CP0 agents, sucks at the giants’ ship to swallow it, and Luffy leaves the ship to knock him down like before. https://onepiece.fandom.com/wiki/Chapter_1119',
@@ -4855,5 +4890,6 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapter 1120 and episode 1152 (Episode_1152; Emet’s 1152 story): the Elders keep attacking the Iron Giant and Vegapunk’s remaining satellites; Emet sides with Luffy and aims its nine-hundred-year-old weapon, which fails; Ju Peter bites off its arm. https://onepiece.fandom.com/wiki/Chapter_1120',
     },
     '1153:1122': EGGHEAD_SENT_BACK,
+    '1155:1125': EGGHEAD_SCIENCE_AND_DEFENCE,
   },
 }

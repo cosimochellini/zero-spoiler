@@ -20,6 +20,12 @@ const STORIES = [
   { owner: 'vegapunk', en: 'Punk Records', episode: 1097, chapter: 1067 },
   {
     owner: 'vegapunk',
+    en: 'Take me off this island',
+    episode: 1098,
+    chapter: 1068,
+  },
+  {
+    owner: 'vegapunk',
     en: 'A name erased from history',
     episode: 1100,
     chapter: 1069,
@@ -27,10 +33,18 @@ const STORIES = [
   { owner: 'vegapunk', en: 'A promise to Kuma', episode: 1104, chapter: 1072 },
   {
     owner: 'vegapunk',
+    en: 'Locked up with the agents',
+    episode: 1108,
+    chapter: 1076,
+  },
+  {
+    owner: 'vegapunk',
     en: 'One Vegapunk is enough',
     episode: 1111,
     chapter: 1078,
   },
+  { owner: 'vegapunk', en: 'Free again', episode: 1123, chapter: 1089 },
+  { owner: 'vegapunk', en: 'York’s password', episode: 1126, chapter: 1092 },
   {
     owner: 'vegapunk',
     en: 'The price of a cure',
@@ -45,6 +59,12 @@ const STORIES = [
   },
   { owner: 'vegapunk', en: 'The last operation', episode: 1136, chapter: 1102 },
   { owner: 'vegapunk', en: 'A gift from Kuma', episode: 1137, chapter: 1103 },
+  {
+    owner: 'vegapunk',
+    en: 'A switch to shut him down',
+    episode: 1138,
+    chapter: 1104,
+  },
   { owner: 'vegapunk', en: 'Research in ruins', episode: 1139, chapter: 1105 },
   {
     owner: 'vegapunk',
@@ -112,6 +132,18 @@ const STORIES = [
   },
   {
     owner: 'jaygarcia-saturn',
+    en: 'A touch from Devon',
+    episode: 1141,
+    chapter: 1107,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'The broadcast begins',
+    episode: 1142,
+    chapter: 1108,
+  },
+  {
+    owner: 'jaygarcia-saturn',
     en: 'Five on Egghead',
     episode: 1144,
     chapter: 1110,
@@ -124,9 +156,21 @@ const STORIES = [
   },
   {
     owner: 'jaygarcia-saturn',
+    en: 'Two hundred years ago',
+    episode: 1150,
+    chapter: 1117,
+  },
+  {
+    owner: 'jaygarcia-saturn',
     en: 'Two fists of Nika',
     episode: 1152,
     chapter: 1121,
+  },
+  {
+    owner: 'jaygarcia-saturn',
+    en: 'Sent back to Mary Geoise',
+    episode: 1153,
+    chapter: 1122,
   },
   { owner: 'jaygarcia-saturn', en: 'Only bones', episode: 1155, chapter: 1125 },
   {
@@ -160,6 +204,12 @@ const STORIES = [
     en: 'Launched into the sky',
     episode: 1151,
     chapter: 1119,
+  },
+  {
+    owner: 'marcus-mars',
+    en: 'Science and Defence',
+    episode: 1155,
+    chapter: 1125,
   },
   {
     owner: 'topman-warcury',
@@ -210,6 +260,12 @@ const STORIES = [
     chapter: 1122,
   },
   {
+    owner: 'topman-warcury',
+    en: 'Science and Defence',
+    episode: 1155,
+    chapter: 1125,
+  },
+  {
     owner: 'ethanbaron-v-nusjuro',
     en: 'A test for the Mother Flame',
     episode: 1120,
@@ -258,6 +314,12 @@ const STORIES = [
     chapter: 1122,
   },
   {
+    owner: 'ethanbaron-v-nusjuro',
+    en: 'Science and Defence',
+    episode: 1155,
+    chapter: 1125,
+  },
+  {
     owner: 'shepherd-ju-peter',
     en: 'A test for the Mother Flame',
     episode: 1120,
@@ -281,6 +343,12 @@ const STORIES = [
     episode: 1146,
     chapter: 1112,
   },
+  {
+    owner: 'shepherd-ju-peter',
+    en: 'Two hundred years ago',
+    episode: 1150,
+    chapter: 1117,
+  },
   { owner: 'shepherd-ju-peter', en: 'Spat out', episode: 1151, chapter: 1119 },
   {
     owner: 'shepherd-ju-peter',
@@ -293,6 +361,12 @@ const STORIES = [
     en: 'Sent back to Mary Geoise',
     episode: 1153,
     chapter: 1122,
+  },
+  {
+    owner: 'shepherd-ju-peter',
+    en: 'Science and Defence',
+    episode: 1155,
+    chapter: 1125,
   },
 ]
 
@@ -323,4 +397,25 @@ describe('the Egghead leads’ chronicles', () => {
       )
     },
   )
+})
+
+describe('Vegapunk in the Labophase cell', () => {
+  // Sealed in a tube with the vanished agents at 1108/1076 (#1554: held by an
+  // enemy is captured), free again around the chained York at 1123/1089.
+  it('is captured from 1108/1076 to 1123/1089', () => {
+    expect(
+      archive
+        .datedOf(recordIn(archive, 'vegapunk'), 'status')
+        .map(({ gate, value }) => [
+          value,
+          gate.revealedAtEpisode,
+          gate.revealedAtChapter,
+        ]),
+    ).toStrictEqual([
+      ['alive', 1096, 1066],
+      ['captured', 1108, 1076],
+      ['alive', 1123, 1089],
+      ['deceased', 1142, 1108],
+    ])
+  })
 })

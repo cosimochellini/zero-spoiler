@@ -600,6 +600,13 @@ export const egghead: OnePieceSaga = {
       },
       status: [
         { episode: 1096, value: 'alive' },
+        // Episode 1108 adapts chapter 1076: he is sealed in a tube in the
+        // Labophase with the vanished Cipher Pol agents (#1554: held by an
+        // enemy is captured).
+        { episode: 1108, chapter: 1076, value: 'captured' },
+        // Episode 1123 adapts chapter 1089 (pages 16-17): he is free again
+        // in the control room around the chained York.
+        { episode: 1123, chapter: 1089, value: 'alive' },
         // Episode 1142 adapts chapter 1108: Kizaru runs him through, and his
         // heart monitor flatlines.
         { episode: 1142, chapter: 1108, value: 'deceased' },

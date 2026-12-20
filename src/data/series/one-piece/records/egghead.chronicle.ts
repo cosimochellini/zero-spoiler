@@ -70,7 +70,7 @@ const FIVE_ON_EGGHEAD: Timeline<Story> = [
   },
 ]
 
-/** Mars and Warcury find the Iron Giant. */
+/** Mars, Warcury, Ju Peter and Saturn find the Iron Giant. */
 const TWO_HUNDRED_YEARS_AGO: Timeline<Story> = [
   {
     episode: 1150,
@@ -78,8 +78,8 @@ const TWO_HUNDRED_YEARS_AGO: Timeline<Story> = [
     value: {
       title: { it: 'Duecento anni fa', en: 'Two hundred years ago' },
       body: {
-        it: 'Grazie a [[york|York]], gli Astri di Saggezza scoprono che il lumacofono che trasmette il messaggio di [[vegapunk|Vegapunk]] è affidato al Gigante di Ferro, il robot che si aggira nella parte bassa dell’isola. Mars, Warcury e [[jaygarcia-saturn|Saturn]] lo trovano e lo riconoscono: è il robot che duecento anni fa attaccò Mary Geoise. Proprio mentre Vegapunk sta per spiegare il significato della volontà della D., Warcury lo scaraventa in mare, e la trasmissione tace.',
-        en: 'Through [[york|York]], the Elders learn that the Den Den Mushi sending [[vegapunk|Vegapunk]]’s message is in the keeping of the Iron Giant, the robot wandering the lower part of the island. Mars, Warcury and [[jaygarcia-saturn|Saturn]] find it, and they know it: the robot that attacked Mary Geoise two hundred years ago. Just as Vegapunk is about to explain the meaning of the Will of D., Warcury rams it into the sea, and the broadcast goes silent.',
+        it: 'Grazie a [[york|York]], gli Astri di Saggezza scoprono che il lumacofono che trasmette il messaggio di [[vegapunk|Vegapunk]] è affidato al Gigante di Ferro, il robot che si aggira nella parte bassa dell’isola. Mars, Warcury, Ju Peter e Saturn lo trovano e lo riconoscono: è il robot che duecento anni fa attaccò Mary Geoise. Proprio mentre Vegapunk sta per spiegare il significato della volontà della D., Warcury lo scaraventa in mare, e la trasmissione tace.',
+        en: 'Through [[york|York]], the Elders learn that the Den Den Mushi sending [[vegapunk|Vegapunk]]’s message is in the keeping of the Iron Giant, the robot wandering the lower part of the island. Mars, Warcury, Ju Peter and Saturn find it, and they know it: the robot that attacked Mary Geoise two hundred years ago. Just as Vegapunk is about to explain the meaning of the Will of D., Warcury rams it into the sea, and the broadcast goes silent.',
       },
     },
   },
@@ -93,8 +93,23 @@ const SENT_BACK_TO_MARY_GEOISE: Timeline<Story> = [
     value: {
       title: { it: 'Rispediti a Mary Geoise', en: 'Sent back to Mary Geoise' },
       body: {
-        it: 'Warcury abbatte il Gigante di Ferro e distrugge il lumacofono che porta dentro, e la trasmissione di [[vegapunk|Vegapunk]] finisce per sempre. Poi gli Astri di Saggezza tentano un’ultima volta di fermare la fuga: Warcury, Ju Peter e [[jaygarcia-saturn|Saturn]], di nuovo in piedi, attaccano [[monkey-d-luffy|Rufy]] e [[jewelry-bonney|Bonney]], mentre Nusjuro insegue in aria la Thousand Sunny. [[emet|Emet]] sente i tamburi di Rufy, si rialza un’ultima volta e libera un’ondata di Haki. Gli Astri sono costretti a lasciare le loro forme di bestia, e Warcury, Nusjuro e Ju Peter vengono rispediti a Mary Geoise, mentre Saturn resta solo su Egghead.',
-        en: 'Warcury knocks the Iron Giant down and destroys the Den Den Mushi inside it, and [[vegapunk|Vegapunk]]’s broadcast ends for good. Then the Elders try one last time to stop the escape: Warcury, Ju Peter and a recovered [[jaygarcia-saturn|Saturn]] go for [[monkey-d-luffy|Luffy]] and [[jewelry-bonney|Bonney]], while Nusjuro chases the Thousand Sunny through the air. [[emet|Emet]] hears Luffy’s drums, gets up one last time and lets out a burst of Haki. It forces the Elders out of their beast forms and sends Warcury, Nusjuro and Ju Peter back to Mary Geoise, leaving Saturn alone on Egghead.',
+        it: 'Warcury abbatte ancora una volta il Gigante di Ferro e distrugge il lumacofono che porta dentro, e la trasmissione di [[vegapunk|Vegapunk]] finisce per sempre. Gli Astri di Saggezza vogliono ancora fermare la fuga: Ju Peter si scaglia sulla nave dei giganti, e Nusjuro insegue la Thousand Sunny che precipita nell’aria. [[emet|Emet]] chiede a [[monkey-d-luffy|Rufy]] come si chiama, scioglie un nodo dentro il suo corpo e libera un’ondata di Haki. Gli Astri tornano a forza alla loro forma umana, e Warcury, Nusjuro e Ju Peter vengono rispediti a Mary Geoise. Su Egghead resta soltanto Saturn.',
+        en: 'Warcury knocks the Iron Giant down once more and destroys the Den Den Mushi inside it, and [[vegapunk|Vegapunk]]’s broadcast ends for good. The Elders still mean to stop the escape: Ju Peter goes for the giants’ ship, and Nusjuro chases the Thousand Sunny as it falls through the air. [[emet|Emet]] asks [[monkey-d-luffy|Luffy]] his name, unties a knot inside its body and lets out a burst of Haki. It forces the Elders back into their human forms and sends Warcury, Nusjuro and Ju Peter back to Mary Geoise. Only Saturn is left on Egghead.',
+      },
+    },
+  },
+]
+
+/** Garling takes Saturn's seat before the four other Elders. */
+const SCIENCE_AND_DEFENCE: Timeline<Story> = [
+  {
+    episode: 1155,
+    chapter: 1125,
+    value: {
+      title: { it: 'Scienza e Difesa', en: 'Science and Defence' },
+      body: {
+        it: 'Nella stanza di Mary Geoise dove siedono i Cinque Astri di Saggezza entra Garling, e gli Astri gli dicono di badare alle buone maniere. Ha ricevuto un ordine, spiega: da ora in poi [[york|York]] è ai suoi diretti comandi, e il titolo di Dio Guerriero della Scienza e della Difesa, finora di [[jaygarcia-saturn|Saturn]], passa a lui. Gli Astri dicono che è impossibile. Garling li avverte che il mondo sta entrando in un’epoca di guerre e disordini senza precedenti, e chiede ai suoi compagni Astri di lavorare con lui per migliorarlo.',
+        en: 'In the room at Mary Geoise where the Five Elders sit, Garling walks in, and the Elders tell him to mind his manners. He has received an order, he says: from now on [[york|York]] is under his direct command, and the title of Warrior God of Science and Defence, held until now by [[jaygarcia-saturn|Saturn]], passes to him. The Elders call it impossible. Garling warns them that the world is entering an age of war and turmoil like no other, and asks his fellow Elders to work with him to better it.',
       },
     },
   },
@@ -123,8 +138,8 @@ const THE_LAST_OPERATION: Timeline<Story> = [
     value: {
       title: { it: 'L’ultima operazione', en: 'The last operation' },
       body: {
-        it: 'Dopo che [[bartholomew-kuma|Kuma]] ha disobbedito all’ordine di uccidere [[monkey-d-luffy|Rufy]] e ha disperso la sua ciurma, Saturn ordina a Vegapunk di installargli un meccanismo di autodistruzione. Vegapunk lo supplica di lasciare a Kuma almeno un po’ della sua volontà; Saturn rifiuta e lo minaccia di punirlo se disobbedirà. Prima dell’ultima operazione Kuma chiede una sola cosa: quando sarà una macchina, vuole fare la guardia alla nave della ciurma finché uno di loro non tornerà. Vegapunk gli chiede di poter studiare i suoi ricordi, e Kuma li spinge fuori in una bolla. Kuma si chiede se la sua vita abbia fatto del male a qualcuno, e Vegapunk, in lacrime, gli dice che per chi l’ha conosciuto è un eroe.',
-        en: 'After [[bartholomew-kuma|Kuma]] disobeys the order to kill [[monkey-d-luffy|Luffy]] and scatters his crew instead, Saturn orders Vegapunk to fit him with a self-destruct switch. Vegapunk begs him to leave Kuma at least a little of his will; Saturn refuses and threatens to punish him if he disobeys. Before the last operation Kuma asks one thing: once he is a machine, he wants to guard the crew’s ship until one of them comes back. Vegapunk asks to study his memories, and Kuma pushes them out into a bubble. Kuma wonders whether his life has hurt anyone, and Vegapunk, in tears, tells him he is a hero to everyone who met him.',
+        it: 'Dopo che [[bartholomew-kuma|Kuma]] ha lasciato andare [[monkey-d-luffy|Rufy]] e ha disperso la sua ciurma, Saturn ordina a Vegapunk di installargli un meccanismo di autodistruzione. Vegapunk lo supplica di lasciare a Kuma almeno un po’ della sua volontà; Saturn rifiuta e lo minaccia di punirlo se disobbedirà. Prima dell’ultima operazione Kuma chiede una sola cosa: quando sarà una macchina, vuole fare la guardia alla nave della ciurma finché uno di loro non tornerà. Vegapunk gli chiede di poter studiare i suoi ricordi, e Kuma li spinge fuori in una bolla. Kuma si chiede se la sua vita abbia fatto del male a qualcuno, e Vegapunk, in lacrime, gli dice che per chi l’ha conosciuto è un eroe.',
+        en: 'After [[bartholomew-kuma|Kuma]] lets [[monkey-d-luffy|Luffy]] go and scatters his crew, Saturn orders Vegapunk to fit him with a self-destruct switch. Vegapunk begs him to leave Kuma at least a little of his will; Saturn refuses and threatens to punish him if he disobeys. Before the last operation Kuma asks one thing: once he is a machine, he wants to guard the crew’s ship until one of them comes back. Vegapunk asks to study his memories, and Kuma pushes them out into a bubble. Kuma wonders whether his life has hurt anyone, and Vegapunk, in tears, tells him he is a hero to everyone who met him.',
       },
     },
   },
@@ -337,17 +352,7 @@ export const eggheadChronicles = {
         },
       },
     },
-    {
-      episode: 1155,
-      chapter: 1125,
-      value: {
-        title: { it: 'Scienza e Difesa', en: 'Science and Defence' },
-        body: {
-          it: 'Nella stanza di Mary Geoise dove siedono i Cinque Astri di Saggezza entra Garling, e gli Astri gli dicono di badare alle buone maniere. Ha ricevuto un ordine, spiega: da ora in poi [[york|York]] è ai suoi diretti comandi, e il titolo di Dio Guerriero della Scienza e della Difesa, finora di [[jaygarcia-saturn|Saturn]], passa a lui. Gli Astri dicono che è impossibile. Garling li avverte che il mondo sta entrando in un’epoca di guerre e disordini senza precedenti, e chiede ai suoi compagni Astri di lavorare con lui per migliorarlo.',
-          en: 'In the room at Mary Geoise where the Five Elders sit, Garling walks in, and the Elders tell him to mind his manners. He has received an order, he says: from now on [[york|York]] is under his direct command, and the title of Warrior God of Science and Defence, held until now by [[jaygarcia-saturn|Saturn]], passes to him. The Elders call it impossible. Garling warns them that the world is entering an age of war and turmoil like no other, and asks his fellow Elders to work with him to better it.',
-        },
-      },
-    },
+    ...SCIENCE_AND_DEFENCE,
   ],
   'bluegrass': [
     {
@@ -738,6 +743,20 @@ export const eggheadChronicles = {
       },
     },
     {
+      episode: 1098,
+      chapter: 1068,
+      value: {
+        title: {
+          it: 'Portami via da quest’isola',
+          en: 'Take me off this island',
+        },
+        body: {
+          it: 'Vegapunk chiede a [[monkey-d-luffy|Rufy]] di portarlo via da Egghead. Il suo sogno è dare a tutto il mondo energia gratis, perché i paesi smettano di farsi la guerra per averla. La chiave è l’antica energia che un tempo muoveva il robot gigante dell’isola, ma studiarla lo ha portato fino al Secolo Vuoto, e ora il Governo Mondiale lo vuole morto. Mentre parla, in lontananza scoppia un’esplosione: è arrivato il CP0.',
+          en: 'Vegapunk asks [[monkey-d-luffy|Luffy]] to take him off Egghead. His dream is to give the whole world energy for free, so that countries stop going to war over it. The key is the ancient energy that once powered the giant robot on the island, but studying it has led him into the Void Century, and now the World Government wants him dead. As he speaks, an explosion goes off in the distance: CP0 has arrived.',
+        },
+      },
+    },
+    {
       episode: 1100,
       chapter: 1069,
       value: {
@@ -763,13 +782,49 @@ export const eggheadChronicles = {
       },
     },
     {
+      episode: 1108,
+      chapter: 1076,
+      value: {
+        title: {
+          it: 'Rinchiuso con gli agenti',
+          en: 'Locked up with the agents',
+        },
+        body: {
+          it: 'Cacciato dalla stanza dove si trova [[jewelry-bonney|Bonney]], Vegapunk viene catturato all’improvviso e chiuso in un tubo nelle profondità del Labophase, accanto agli agenti del Cipher Pol spariti dopo le loro visite a Egghead. Non sapeva che fossero prigionieri da tanto tempo. Capisce che la sua cattura ha a che fare con le sue ricerche sui Poneglyph, arrivate al Governo Mondiale.',
+          en: 'Thrown out of the room where [[jewelry-bonney|Bonney]] is, Vegapunk is suddenly seized and sealed inside a tube deep in the Labophase, beside the Cipher Pol agents who vanished after visiting Egghead. He had no idea they had been held there so long. He realises that his capture has to do with his research on the Poneglyphs, which has reached the World Government.',
+        },
+      },
+    },
+    {
       episode: 1111,
       chapter: 1078,
       value: {
         title: { it: 'Basta un solo Vegapunk', en: 'One Vegapunk is enough' },
         body: {
-          it: 'Rapito e rinchiuso nelle profondità del Labophase, Vegapunk trova gli agenti del Cipher Pol spariti dopo le loro visite a Egghead, prigionieri da molto più tempo di quanto sapesse. Capisce che c’entrano le sue ricerche sui Poneglyph, arrivate al Governo Mondiale. [[shaka|Shaka]] lo trova, e [[york|York]] gli spara alla testa. Vegapunk, furioso, le chiede se sia stata lei a rinchiudere gli agenti. York risponde che vuole diventare una Nobile Mondiale, e ride: al mondo basta un solo Vegapunk.',
-          en: 'Carried off and locked deep inside the Labophase, Vegapunk finds the Cipher Pol agents who vanished after visiting Egghead, held there far longer than he knew. He realises it is tied to his research on the Poneglyphs reaching the World Government. [[shaka|Shaka]] finds him, and [[york|York]] shoots Shaka in the head. Vegapunk, furious, asks whether she is the one who locked the agents up. York answers that she wants to be a World Noble, and laughs: the world needs only one Vegapunk.',
+          it: 'Vegapunk è ancora rinchiuso nel suo tubo quando [[shaka|Shaka]] lo trova, e [[york|York]] gli spara alla testa. Vegapunk, furioso, le chiede se sia stata lei a rinchiudere gli agenti. York risponde che vuole diventare una Nobile Mondiale, e ride: al mondo basta un solo Vegapunk.',
+          en: 'Vegapunk is still sealed in his tube when [[shaka|Shaka]] finds him, and [[york|York]] shoots Shaka in the head. Vegapunk, furious, asks whether she is the one who locked the agents up. York answers that she wants to be a World Noble, and laughs: the world needs only one Vegapunk.',
+        },
+      },
+    },
+    {
+      episode: 1123,
+      chapter: 1089,
+      value: {
+        title: { it: 'Di nuovo libero', en: 'Free again' },
+        body: {
+          it: 'Di nuovo libero, Vegapunk è nella sala di controllo con la ciurma di Cappello di Paglia, [[jewelry-bonney|Bonney]] e [[rob-lucci|Lucci]], intorno a [[york|York]], incatenata al pavimento. La ascolta mentre chiama gli Astri di Saggezza e chiede perché vogliano morta anche lei, e comincia a capire quanto la situazione sia grave.',
+          en: 'Free again, Vegapunk is in the control room with the Straw Hats, [[jewelry-bonney|Bonney]] and [[rob-lucci|Lucci]], around [[york|York]], who lies chained to the floor. He listens as she calls the Elders and asks why they want her dead too, and he begins to understand how grave things have become.',
+        },
+      },
+    },
+    {
+      episode: 1126,
+      chapter: 1092,
+      value: {
+        title: { it: 'La password di York', en: 'York’s password' },
+        body: {
+          it: 'Vegapunk, [[edison|Edison]] e [[atlas|Atlas]] riescono finalmente a forzare il codice che blocca il Frontier Dome, e lui si prepara alla fuga, senza sapere che il Vegaforce-01 che doveva portare via la nave è già distrutto. Poi davanti a lui compare [[borsalino|Kizaru]], che glielo annuncia. Prima che Kizaru possa colpire, [[monkey-d-luffy|Rufy]] torna nel Gear 5 e si scaglia su di lui.',
+          en: 'Vegapunk, [[edison|Edison]] and [[atlas|Atlas]] finally crack the code that locks the Frontier Dome, and he gets ready to escape, not knowing that the Vegaforce-01 meant to carry the ship away is already wrecked. Then [[borsalino|Kizaru]] appears before him and tells him so. Before Kizaru can strike, [[monkey-d-luffy|Luffy]] is back in Gear 5 and goes for him.',
         },
       },
     },
@@ -792,8 +847,22 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un regalo da Kuma', en: 'A gift from Kuma' },
         body: {
-          it: 'Ritrovata [[jewelry-bonney|Bonney]], Vegapunk le racconta la verità sulla sua parte in ciò che è successo a [[bartholomew-kuma|Kuma]], e le dà un regalo da parte del padre. Bonney gli chiede scusa e lo accetta felice. Più tardi, immobilizzato dal potere di [[jaygarcia-saturn|Saturn]], lo sente dire a Bonney che è stato lui a dare a lei e a sua madre, [[ginny|Ginny]], le scaglie di zaffiro, e si infuria con lui per aver distrutto la famiglia di Kuma. Poi un marine annuncia che Kuma è sbarcato su Egghead, e Vegapunk non capisce perché.',
-          en: 'Reunited with [[jewelry-bonney|Bonney]], Vegapunk tells her the truth about his part in what became of [[bartholomew-kuma|Kuma]], and gives her a gift from her father. Bonney apologises to him and takes it happily. Later, held down by [[jaygarcia-saturn|Saturn]]’s power, he hears Saturn tell Bonney that he gave her and her mother, [[ginny|Ginny]], the Sapphire Scales, and he rages at the Elder for tearing Kuma’s family apart. Then a Marine reports that Kuma has landed on Egghead, and Vegapunk cannot understand why.',
+          it: '[[jewelry-bonney|Bonney]] esce dalla stanza dove ha visto tutti i ricordi di [[bartholomew-kuma|Kuma]] e chiede scusa a Vegapunk per averlo incolpato. Lui le dà il regalo di zaffiro che Kuma aveva pensato per il suo decimo compleanno, e lei è felicissima. Più tardi, immobilizzato dal potere di [[jaygarcia-saturn|Saturn]], lo sente dire a Bonney che è stato lui a dare a lei e a sua madre, [[ginny|Ginny]], le scaglie di zaffiro, e si infuria con lui per aver distrutto la famiglia di Kuma. Poi un marine annuncia che Kuma è sbarcato su Egghead, e Vegapunk non capisce perché.',
+          en: '[[jewelry-bonney|Bonney]] comes out of the room where she has seen all of [[bartholomew-kuma|Kuma]]’s memories and apologises to Vegapunk for blaming him. He gives her the sapphire gift Kuma meant for her tenth birthday, and she is overjoyed. Later, held down by [[jaygarcia-saturn|Saturn]]’s power, he hears Saturn tell Bonney that he gave her and her mother, [[ginny|Ginny]], the Sapphire Scales, and he rages at the Elder for tearing Kuma’s family apart. Then a Marine reports that Kuma has landed on Egghead, and Vegapunk cannot understand why.',
+        },
+      },
+    },
+    {
+      episode: 1138,
+      chapter: 1104,
+      value: {
+        title: {
+          it: 'Un interruttore per spegnerlo',
+          en: 'A switch to shut him down',
+        },
+        body: {
+          it: 'Il pugno di [[bartholomew-kuma|Kuma]] scaraventa via [[jaygarcia-saturn|Saturn]], e Vegapunk riflette su quello che ha visto. L’interruttore che Saturn gli ha fatto installare non è mai servito a far esplodere Kuma: Vegapunk lo ha costruito per spegnerlo del tutto. Kuma non dovrebbe potersi muovere, e Vegapunk si chiede se i Bucanieri abbiano qualche potere speciale. Poi, davanti a [[borsalino|Kizaru]], gli dice che è un uomo triste e senza cuore.',
+          en: '[[bartholomew-kuma|Kuma]]’s punch sends [[jaygarcia-saturn|Saturn]] flying, and Vegapunk ponders what he has seen. The switch Saturn made him fit was never built to blow Kuma up: Vegapunk made it to shut him down completely. Kuma should not be able to move at all, and Vegapunk wonders whether the Buccaneers have some special power. Then, facing [[borsalino|Kizaru]], he calls him a sad man without a heart.',
         },
       },
     },
@@ -894,8 +963,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Nati schiavi', en: 'Born to be slaves' },
         body: {
-          it: 'Tanti anni prima, a God Valley, uno schiavo bucaniere che ha cercato di fuggire viene ripreso, e Saturn va di persona a occuparsene: è il giovane [[bartholomew-kuma|Kuma]]. Lo atterra con il suo potere e gli dice che i Bucanieri nascono schiavi. Kuma risponde che salverà più persone che può, come Nika. È proprio per questo, dice Saturn con rabbia, che quelli come lui vanno sterminati.',
-          en: 'Many years before, on God Valley, a young Buccaneer slave who tried to escape is caught, and Saturn comes to deal with him himself: the boy is [[bartholomew-kuma|Kuma]]. Saturn brings him down with his power and tells him that Buccaneers are born to be slaves. Kuma answers that he will save as many people as he can, like Nika. That, says Saturn in anger, is exactly why his kind must be wiped out.',
+          it: 'Tanti anni prima, a God Valley, Saturn viene informato che uno schiavo bucaniere che aveva cercato di fuggire è stato ripreso. Più tardi, nel caos della caccia, affronta lui stesso quel ragazzo, il giovane [[bartholomew-kuma|Kuma]]. Lo attacca e gli dice che i Bucanieri nascono schiavi. Kuma risponde che salverà più persone che può, come Nika. È proprio per questo, dice Saturn con rabbia, che quelli come lui vanno sterminati.',
+          en: 'Many years before, on God Valley, Saturn is told that a Buccaneer slave who tried to escape has been caught. Later, in the chaos of the hunt, he confronts that boy himself: the young [[bartholomew-kuma|Kuma]]. He attacks him and tells him that Buccaneers are born to be slaves. Kuma answers that he will save as many people as he can, like Nika. That, says Saturn in anger, is exactly why his kind must be wiped out.',
         },
       },
     },
@@ -910,8 +979,8 @@ export const eggheadChronicles = {
           en: 'Where her power came from',
         },
         body: {
-          it: 'Saturn dice a [[jewelry-bonney|Bonney]] che suo padre è morto. Lei prova a trasformarsi in Nika, il futuro che immagina, ma dopo un colpo di striscio il suo pugno gonfio torna normale. Saturn le spiega perché: il suo potere gliel’ha dato lui, e anche le scaglie di zaffiro che hanno ucciso sua madre, [[ginny|Ginny]], vengono da lui. [[vegapunk|Vegapunk]] si infuria, e Saturn risponde che non si cura dei sentimenti di chi sta sotto di lui. Un marine annuncia che [[bartholomew-kuma|Kuma]] è sbarcato; Saturn dice che è impossibile. Scaraventa a terra Bonney per finirla con un artiglio, e Kuma si getta in mezzo, se lo strappa dal corpo e colpisce Saturn in faccia con un pugno.',
-          en: 'Saturn tells [[jewelry-bonney|Bonney]] that her father is dead. She tries to turn herself into Nika, the future she imagines, but after one glancing blow her swollen fist shrinks back. Saturn explains why: he is the one who gave her her power, and the Sapphire Scales that killed her mother, [[ginny|Ginny]], came from him too. [[vegapunk|Vegapunk]] rages at him, and Saturn says he does not care about the feelings of those beneath him. A Marine reports that [[bartholomew-kuma|Kuma]] has landed; Saturn calls it impossible. He throws Bonney down to finish her with a claw, and Kuma throws himself in its way, pulls it out of his body and punches Saturn in the face.',
+          it: 'Saturn dice a [[jewelry-bonney|Bonney]] che suo padre è morto. Lei prova a trasformarsi in Nika, il futuro che immagina, ma dopo un colpo di striscio il suo pugno gonfio torna normale. Saturn le spiega perché: il suo potere gliel’ha dato lui, e anche le scaglie di zaffiro che hanno ucciso sua madre, [[ginny|Ginny]], vengono da lui. [[vegapunk|Vegapunk]] si infuria, e Saturn risponde che non si cura dei sentimenti di chi sta sotto di lui. Un marine annuncia che [[bartholomew-kuma|Kuma]] è sbarcato; Saturn dice che è impossibile. Scaraventa a terra Bonney per trafiggerla con una zampa, e Kuma si getta in mezzo, se la strappa dalla schiena e alza contro Saturn il pugno indurito dall’Haki.',
+          en: 'Saturn tells [[jewelry-bonney|Bonney]] that her father is dead. She tries to turn herself into Nika, the future she imagines, but after one glancing blow her swollen fist shrinks back. Saturn explains why: he is the one who gave her her power, and the Sapphire Scales that killed her mother, [[ginny|Ginny]], came from him too. [[vegapunk|Vegapunk]] rages at him, and Saturn says he does not care about the feelings of those beneath him. A Marine reports that [[bartholomew-kuma|Kuma]] has landed; Saturn calls it impossible. He throws Bonney down to run her through with a leg, and Kuma throws himself in its way, pulls it out of his back and raises a fist hardened with Haki at Saturn.',
         },
       },
     },
@@ -940,6 +1009,28 @@ export const eggheadChronicles = {
         },
       },
     },
+    {
+      episode: 1141,
+      chapter: 1107,
+      value: {
+        title: { it: 'Il tocco di Devon', en: 'A touch from Devon' },
+        body: {
+          it: '[[jewelry-bonney|Bonney]] dice a [[monkey-d-luffy|Rufy]] che è stato Saturn a ferire [[vegapunk|Vegapunk]], e Rufy lo scaraventa attraverso un edificio con una raffica di pugni. Mentre Saturn si riprende, gli compaiono accanto [[catarina-devon|Katarina Devon]] e [[van-augur|Van Ooger]] della ciurma di Barbanera. Devon lo tocca e dice che la loro missione è compiuta. Saturn fa per ucciderli, e Ooger li porta via tutti e due con un teletrasporto.',
+          en: '[[jewelry-bonney|Bonney]] tells [[monkey-d-luffy|Luffy]] that Saturn is the one who hurt [[vegapunk|Vegapunk]], and Luffy blasts the Elder through a building with a barrage of punches. As Saturn recovers, [[catarina-devon|Devon]] and [[van-augur|Augur]] of the Blackbeard Pirates appear beside him. Devon touches him and says their mission is complete. Saturn moves to kill them, and Augur warps the two of them away.',
+        },
+      },
+    },
+    {
+      episode: 1142,
+      chapter: 1108,
+      value: {
+        title: { it: 'Comincia la trasmissione', en: 'The broadcast begins' },
+        body: {
+          it: 'Saturn torna nella sua forma completa di bestia e trova ancora lì [[vegapunk|Vegapunk]], [[monkey-d-luffy|Rufy]] e [[sanji|Sanji]]. Le sue zampe colpiscono tutti e tre insieme, e nella confusione [[borsalino|Kizaru]] finisce Vegapunk. Rufy si fa gigante e trattiene sia Saturn sia Kizaru perché Sanji possa portare via Vegapunk. In quel momento un messaggio registrato di Vegapunk comincia a risuonare in tutto il mondo.',
+          en: 'Saturn comes back in his full beast form and finds [[vegapunk|Vegapunk]], [[monkey-d-luffy|Luffy]] and [[sanji|Sanji]] still there. His legs strike at all three at once, and in the chaos [[borsalino|Kizaru]] finishes Vegapunk off. Luffy makes himself giant and holds back both Saturn and Kizaru so that Sanji can carry Vegapunk away. At that moment a recorded message from Vegapunk begins to play across the world.',
+        },
+      },
+    },
     ...FIVE_ON_EGGHEAD,
     {
       episode: 1148,
@@ -952,6 +1043,7 @@ export const eggheadChronicles = {
         },
       },
     },
+    ...TWO_HUNDRED_YEARS_AGO,
     {
       episode: 1152,
       chapter: 1121,
@@ -963,6 +1055,7 @@ export const eggheadChronicles = {
         },
       },
     },
+    ...SENT_BACK_TO_MARY_GEOISE,
     {
       episode: 1155,
       chapter: 1125,
@@ -996,8 +1089,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un’esca', en: 'A decoy' },
         body: {
-          it: 'Mars libera [[york|York]] e la porta con sé a cercare il lumacofono che trasmette il messaggio di [[vegapunk|Vegapunk]]. Nella fabbrica ne trova uno e lo distrugge, ma è un’esca, un lumacofono qualunque travestito da quello vero, e la trasmissione continua. Con il tempo che stringe, Mars vuole radere al suolo l’intera fabbrica e la centrale. Gli altri Astri di Saggezza lo fermano: senza Punk Records non potrebbero più ricreare la Fiamma Madre. Così devono ascoltare Vegapunk che rivela che le terre del mondo stanno per sprofondare nel mare.',
-          en: 'Mars frees [[york|York]] and takes her with him to find the Den Den Mushi sending [[vegapunk|Vegapunk]]’s message. In the factory he finds one and destroys it, but it is a decoy, an ordinary snail dressed up as the real one, and the broadcast goes on. With time running out, Mars wants to destroy the whole factory and the power plant. The other Elders stop him: without Punk Records they could never make the Mother Flame again. So they have to listen as Vegapunk reveals that the world’s land is about to sink into the sea.',
+          it: 'Mars libera [[york|York]] e si fa aiutare da lei a cercare il lumacofono che trasmette il messaggio di [[vegapunk|Vegapunk]]. Lo trova dentro Punk Records e lo schiaccia, ma è un’esca, un lumacofono qualunque travestito da quello vero, e la trasmissione continua. Mars vuole radere al suolo l’intero laboratorio e la centrale con esso. Gli altri Astri di Saggezza lo fermano: perderebbero il modo di ricreare la Fiamma Madre. Così devono ascoltare Vegapunk che rivela che le terre del mondo stanno per sprofondare nel mare.',
+          en: 'Mars frees [[york|York]] and has her help him find the Den Den Mushi sending [[vegapunk|Vegapunk]]’s message. He tracks it into Punk Records and crushes it, but it is a decoy, an ordinary snail dressed up as the real one, and the broadcast goes on. Mars wants to destroy the whole laboratory and the power plant with it. The other Elders stop him: they would lose the means to make the Mother Flame again. So they have to listen as Vegapunk reveals that the world’s land is about to sink into the sea.',
         },
       },
     },
@@ -1013,6 +1106,7 @@ export const eggheadChronicles = {
         },
       },
     },
+    ...SCIENCE_AND_DEFENCE,
   ],
   'topman-warcury': [
     ...A_TEST_FOR_THE_MOTHER_FLAME,
@@ -1024,8 +1118,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un allarme tutto suo', en: 'An alarm of his own' },
         body: {
-          it: 'Mentre [[dorry|Dori]] suona il corno per richiamare i giganti alla ritirata, Warcury dice che suonerà anche lui il suo allarme, e lancia un ruggito carico di Haki che scuote tutta l’isola. Giura di uccidere [[monkey-d-luffy|Rufy]] prima che ritrovi la sua forma originale e lo attacca con le zanne trasformate in lame. Dori e [[brogy|Brogi]] lo bloccano con gli scudi e contrattaccano: Rufy è loro amico. Poi [[jaygarcia-saturn|Saturn]] sputa una raffica di veleno esplosivo, Rufy si fa una mazza con una palma e glielo rispedisce indietro, e le esplosioni investono entrambi gli Astri. Tanto guariranno, dice Rufy ai giganti, qualunque cosa succeda.',
-          en: 'As [[dorry|Dorry]] sounds his horn to call the giants to retreat, Warcury says he will sound an alarm of his own and lets out a roar charged with Haki that shakes the whole island. He swears to kill [[monkey-d-luffy|Luffy]] before he regains his original form and slashes at him with his tusks turned into blades. Dorry and [[brogy|Brogy]] block him with their shields and strike back: Luffy is their friend. Then [[jaygarcia-saturn|Saturn]] spits a volley of explosive venom, Luffy makes a bat out of a palm tree and hits it all back, and the blasts engulf both Elders. They will just heal, Luffy tells the giants, whatever happens.',
+          it: 'Mentre [[dorry|Dori]] suona il corno per richiamare i giganti alla ritirata, Warcury dice che suonerà anche lui il suo allarme, e lancia un ruggito carico di Haki che scuote tutta l’isola. Giura di uccidere [[monkey-d-luffy|Rufy]] e lo attacca con le zanne trasformate in lame. Dori e [[brogy|Brogi]] lo bloccano con gli scudi e contrattaccano: Rufy è loro amico. Poi [[jaygarcia-saturn|Saturn]] sputa una raffica di veleno esplosivo, Rufy si fa una mazza con un albero e glielo rispedisce indietro, e le esplosioni investono entrambi gli Astri. Tanto guariranno, dice Rufy ai giganti, qualunque cosa succeda.',
+          en: 'As [[dorry|Dorry]] sounds his horn to call the giants to retreat, Warcury says he will sound an alarm of his own and lets out a roar charged with Haki that shakes the whole island. He swears to kill [[monkey-d-luffy|Luffy]] and slashes at him with his tusks turned into blades. Dorry and [[brogy|Brogy]] block him with their shields and strike back: Luffy is their friend. Then [[jaygarcia-saturn|Saturn]] spits a volley of explosive venom, Luffy makes a bat out of a tree and hits it all back, and the blasts engulf both Elders. They will just heal, Luffy tells the giants, whatever happens.',
         },
       },
     },
@@ -1035,8 +1129,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Non la centrale', en: 'Not the power plant' },
         body: {
-          it: 'Warcury insegue [[monkey-d-luffy|Rufy]] per l’isola, e nemmeno un colpo di Rufy alla testa lo ferma. Quando [[marcus-mars|Mars]], che non trova il vero lumacofono, vuole distruggere la fabbrica e la centrale, Warcury è tra quelli che lo fermano: non possono perdere la Fiamma Madre.',
-          en: 'Warcury chases [[monkey-d-luffy|Luffy]] across the island, and even a blow from Luffy to the head does not stop him. When [[marcus-mars|Mars]], unable to find the real Den Den Mushi, wants to destroy the factory and the power plant, Warcury is one of those who stop him: they cannot afford to lose the Mother Flame.',
+          it: 'Warcury insegue [[monkey-d-luffy|Rufy]] per l’isola, e nemmeno un colpo di Rufy alla testa lo ferma. Quando [[marcus-mars|Mars]], che non trova il vero lumacofono, vuole distruggere il laboratorio e la centrale, Warcury è tra quelli che lo fermano: non possono perdere la Fiamma Madre.',
+          en: 'Warcury chases [[monkey-d-luffy|Luffy]] across the island, and even a blow from Luffy to the head does not stop him. When [[marcus-mars|Mars]], unable to find the real Den Den Mushi, wants to destroy the laboratory and the power plant, Warcury is one of those who stop him: they cannot afford to lose the Mother Flame.',
         },
       },
     },
@@ -1053,6 +1147,7 @@ export const eggheadChronicles = {
       },
     },
     ...SENT_BACK_TO_MARY_GEOISE,
+    ...SCIENCE_AND_DEFENCE,
   ],
   'ethanbaron-v-nusjuro': [
     ...A_TEST_FOR_THE_MOTHER_FLAME,
@@ -1086,8 +1181,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Due Kitetsu', en: 'Two Kitetsu' },
         body: {
-          it: 'Nusjuro insegue [[roronoa-zoro|Zoro]] e [[jinbe|Jinbe]] che corrono verso la nave. Jinbe lancia Zoro contro di lui in un attacco combinato, e le lame si scontrano. In quell’istante ciascuno riconosce la spada dell’altro: portano entrambi una Kitetsu, una lama della stessa stirpe maledetta.',
-          en: 'Nusjuro chases [[roronoa-zoro|Zoro]] and [[jinbe|Jinbe]] as they run for the ship. Jinbe hurls Zoro at him in a joint attack, and their blades meet. In that clash each of them recognises the other’s sword: both of them carry a Kitetsu, a blade of the same cursed line.',
+          it: 'Nusjuro punta dritto verso la Thousand Sunny, dove stanno correndo anche [[roronoa-zoro|Zoro]] e [[jinbe|Jinbe]]. Prima che possa colpire, Jinbe gli lancia contro Zoro in un attacco combinato, e le lame si scontrano. In quell’istante ciascuno riconosce la spada dell’altro: portano entrambi una Kitetsu, una lama della stessa stirpe maledetta.',
+          en: 'Nusjuro heads straight for the Thousand Sunny, where [[roronoa-zoro|Zoro]] and [[jinbe|Jinbe]] are running too. Before he can strike, Jinbe hurls Zoro at him in a joint attack, and their blades meet. In that clash each of them recognises the other’s sword: both of them carry a Kitetsu, a blade of the same cursed line.',
         },
       },
     },
@@ -1097,12 +1192,13 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Davanti alla Sunny', en: 'In the way of the Sunny' },
         body: {
-          it: 'Mentre la Thousand Sunny si prepara a partire, Nusjuro si avvicina per impedirle la fuga. [[lilith|Lilith]] si prepara ad affrontarlo, ma [[atlas|Atlas]] la spinge da parte e lo affronta lei. Lo afferra, perde un braccio ed esplode. Il suo sacrificio fa guadagnare alla nave il tempo che basta, e la Sunny decolla con un Coup de Burst.',
-          en: 'As the Thousand Sunny gets ready to leave, Nusjuro closes in to stop it from escaping. [[lilith|Lilith]] prepares to face him, but [[atlas|Atlas]] knocks her aside and takes him on herself. She grabs hold of him, loses an arm, and explodes. Her sacrifice buys the ship just enough time, and the Sunny takes off with a Coup de Burst.',
+          it: 'Mentre la Thousand Sunny si prepara a partire, Nusjuro si avvicina per impedirle la fuga. [[lilith|Lilith]] avverte che la nave non può decollare con lui alle calcagna, e [[atlas|Atlas]] la atterra e lo affronta lei. Lo afferra, perde un braccio ed esplode. Il suo sacrificio fa guadagnare alla nave il tempo che basta, e la Sunny decolla con un Coup de Burst.',
+          en: 'As the Thousand Sunny gets ready to leave, Nusjuro closes in to stop it from escaping. [[lilith|Lilith]] warns that the ship cannot take off with him on its tail, and [[atlas|Atlas]] knocks her down and takes him on herself. She grabs hold of him, loses an arm, and explodes. Her sacrifice buys the ship just enough time, and the Sunny takes off with a Coup de Burst.',
         },
       },
     },
     ...SENT_BACK_TO_MARY_GEOISE,
+    ...SCIENCE_AND_DEFENCE,
   ],
   'shepherd-ju-peter': [
     ...A_TEST_FOR_THE_MOTHER_FLAME,
@@ -1114,11 +1210,12 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un palazzo in bocca', en: 'A building in his mouth' },
         body: {
-          it: 'Guarito dal colpo dei giganti, Ju Peter torna all’attacco mentre [[dorry|Dori]] e [[brogy|Brogi]] portano [[monkey-d-luffy|Rufy]] verso il mare. Apre la bocca in un vortice che risucchia tutto ciò che ha intorno, e per poco non inghiotte anche Rufy. Rufy solleva un intero palazzo e glielo ficca in bocca, e il risucchio si ferma.',
-          en: 'Healed from the giants’ blow, Ju Peter attacks again as [[dorry|Dorry]] and [[brogy|Brogy]] carry [[monkey-d-luffy|Luffy]] towards the sea. He opens his mouth into a vortex that sucks in everything around him, and nearly swallows Luffy too. Luffy picks up a whole building and shoves it into his mouth, and the suction stops.',
+          it: 'Guarito dal colpo dei giganti, Ju Peter torna all’attacco mentre [[dorry|Dori]] e [[brogy|Brogi]] portano [[monkey-d-luffy|Rufy]] verso il mare. Apre la bocca in un vortice che risucchia tutto ciò che ha intorno, e Rufy e i giganti non riescono più ad avanzare. Rufy solleva un intero palazzo e glielo ficca in bocca, e il risucchio si ferma.',
+          en: 'Healed from the giants’ blow, Ju Peter attacks again as [[dorry|Dorry]] and [[brogy|Brogy]] carry [[monkey-d-luffy|Luffy]] towards the sea. He opens his mouth into a vortex that sucks in everything around him, and Luffy and the giants cannot move forward. Luffy picks up a whole building and shoves it into his mouth, and the suction stops.',
         },
       },
     },
+    ...TWO_HUNDRED_YEARS_AGO,
     {
       episode: 1151,
       chapter: 1119,
@@ -1142,5 +1239,6 @@ export const eggheadChronicles = {
       },
     },
     ...SENT_BACK_TO_MARY_GEOISE,
+    ...SCIENCE_AND_DEFENCE,
   ],
 } satisfies Record<string, Timeline<Story>>
