@@ -6,15 +6,54 @@ import type { Dated, Story, Timeline } from '~/data/types'
  * unlinked inside it.
  */
 
-/** Two years on, the Foxy Pirates hear Vegapunk: Foxy's and Porche's. */
-const FOXY_PIRATES_AT_SEA: Dated<Story> = {
-  episode: 1148,
-  chapter: 1115,
+/** Foxy's challenge on Long Ring Long Land: Foxy's and Porche's. */
+const THE_CHALLENGE: Dated<Story> = {
+  episode: 208,
+  chapter: 315,
   value: {
-    title: { it: 'Due anni dopo', en: 'Two years later' },
+    title: { it: 'Tre prove per gli uomini', en: 'Three rounds for crewmates' },
     body: {
-      it: 'Due anni dopo, Foxy, Polluce e [[hamburg|Hamburg]] sono in mare quando il messaggio di [[vegapunk|Vegapunk]] raggiunge il mondo intero. Lo ascoltano, ma Polluce pensa soprattutto alla fame che ha.',
-      en: 'Two years later, Foxy, Porche and [[hamburg|Hamburg]] are at sea when [[vegapunk|Vegapunk]]’s broadcast reaches the whole world. They listen to it, but Porche is more worried about how hungry she is.',
+      it: 'Su Long Ring Long Land, Foxy fa cadere il cavallo di [[tonjit|Tonjit]], il vecchio che i Cappello di Paglia hanno appena conosciuto. Con Polluce e [[hamburg|Hamburg]] al fianco, si presenta e sfida i pirati a un Davy Back Fight: tre prove, e chi vince ognuna si prende uno degli uomini dell’avversario. [[monkey-d-luffy|Rufy]] accetta, e Polluce fa da testimone. Alla cerimonia d’apertura Foxy rende omaggio a Davy Jones.',
+      en: 'On Long Ring Long Land, Foxy brings down the horse of [[tonjit|Tonjit]], the old man the Straw Hats have just met. With Porche and [[hamburg|Hamburg]] at his side, he introduces himself and challenges the pirates to a Davy Back Fight: three rounds, and the winner of each takes one of the loser’s crew. [[monkey-d-luffy|Luffy]] accepts, with Porche as witness. At the opening ceremony Foxy pays his respects to Davy Jones.',
+    },
+  },
+}
+
+/** The Big Helmet Pirates refuse to pay: Iceburg's and Kalifa's. */
+const A_CLIENT_WHO_WONT_PAY: Dated<Story> = {
+  episode: 230,
+  chapter: 327,
+  value: {
+    title: { it: 'Un cliente che non paga', en: 'A client who will not pay' },
+    body: {
+      it: 'Mentre va al Dock 1, Iceburg, presidente della Galley-La, sente dalla sua segretaria Califa che il capitano dei Big Helmet Pirates si rifiuta di pagare le riparazioni della sua nave, e commenta che è un cliente seccante. I carpentieri della Galley-La non lasciano correre: affrontano i pirati e li battono senza alcuna fatica.',
+      en: 'On his way to Dock One, Iceburg, the president of Galley-La, hears from his secretary Kalifa that the captain of the Big Helmet Pirates refuses to pay for the repairs to his ship, and remarks what a troublesome client he is. The Galley-La shipwrights do not let it pass: they take on the pirates and beat them with ease.',
+    },
+  },
+}
+
+/** Kokoro and Franky at Blueno's bar: Kokoro's and Blueno's. */
+const AT_BLUENOS_BAR: Dated<Story> = {
+  episode: 240,
+  chapter: 339,
+  value: {
+    title: { it: 'Solo una voce', en: 'Only a rumour' },
+    body: {
+      it: 'Mentre l’Aqua Laguna si avvicina, Kokoro scende in città e finisce nel bar di Blueno, dove beve anche [[franky|Franky]]. Tutta la città dà ai Cappello di Paglia la colpa degli spari contro [[iceburg|Iceburg]], ma Kokoro dice a Franky che è più probabile che sia stato il Governo Mondiale, che da tempo tiene d’occhio Iceburg. Quando Franky le chiede come fa a saperlo, ammette che sono solo voci.',
+      en: 'As the Aqua Laguna approaches, Kokoro comes into town and ends up in Blueno’s bar, where [[franky|Franky]] is drinking too. The whole city blames the Straw Hats for the shooting of [[iceburg|Iceburg]], but Kokoro tells Franky that the World Government, which has long been keeping an eye on Iceburg, is more likely to blame. When Franky asks how she knows, she admits it is only rumours.',
+    },
+  },
+}
+
+/** Spandam scolds the agents in the Tower of Justice: Jabra's, Kumadori's and Fukurou's. */
+const TOO_MANY_DEAD: Dated<Story> = {
+  episode: 264,
+  chapter: 385,
+  value: {
+    title: { it: 'Troppi morti', en: 'Too many dead' },
+    body: {
+      it: 'Nella Torre della Giustizia, [[spandam|Spandam]] non vede l’ora di riavere tutto il CP9 insieme per la prima volta in cinque anni, ma prima rimprovera Jabura, Kumadori e Fukuro: nella loro ultima missione hanno ucciso più gente del dovuto. Viene fuori che Fukuro si è lasciato sfuggire il loro piano, e Jabura va su tutte le furie. Kumadori prova a togliersi la vita per rimediare, ma il suo stesso Tekkai lo ferma.',
+      en: 'In the Tower of Justice, [[spandam|Spandam]] looks forward to having all of CP9 together for the first time in five years, but first he scolds Jabra, Kumadori and Fukurou: their last mission killed more people than it should have. It turns out that Fukurou let their plan slip, which sends Jabra into a rage. Kumadori tries to take his own life to make amends, but his own Tekkai stops him.',
     },
   },
 }
@@ -26,8 +65,8 @@ const THE_MASKS_COME_OFF: Dated<Story> = {
   value: {
     title: { it: 'Giù le maschere', en: 'The masks come off' },
     body: {
-      it: 'La notte dell’assalto al quartier generale della Galley-La, un uomo con una maschera da orso abbatte [[tilestone|Tilestone]] con un solo pugno, e una figura mascherata armata di frusta si sbarazza di [[peepley-lulu|Peepley Lulu]]. Due uomini mascherati si presentano a [[paulie|Pauly]] come agenti del CP9 e lo riducono a terra, ma lui gli dice che i progetti che ha in mano sono falsi. Quando [[monkey-d-luffy|Rufy]] sfonda il muro, lo bloccano a terra e lo legano insieme a Pauly. Poi, nella camera da letto di [[iceburg|Iceburg]], gli agenti si tolgono la maschera: sono [[rob-lucci|Lucci]], Kaku e Califa della Galley-La, e il barista Blueno. Mentre Kaku gli tiene il polso, Lucci ragiona ad alta voce: Cutty Flam, l’altro allievo di [[tom|Tom]], è vivo, e a Water Seven si chiama [[franky|Franky]]. Il battito di Iceburg gli dà ragione.',
-      en: 'On the night Galley-La’s headquarters is attacked, a man in a bear mask fells [[tilestone|Tilestone]] with a single punch, and a masked figure with a whip gets past [[peepley-lulu|Peepley Lulu]]. Two masked men introduce themselves to [[paulie|Paulie]] as agents of CP9 and beat him down, but he tells them that the blueprints in his hands are fakes. When [[monkey-d-luffy|Luffy]] crashes through the wall, they pin him down and tie him up with Paulie. Then, in [[iceburg|Iceburg]]’s bedroom, the agents take off their masks: they are [[rob-lucci|Lucci]], Kaku and Kalifa of Galley-La, and Blueno the barkeeper. While Kaku keeps a finger on Iceburg’s pulse, Lucci reasons aloud: Cutty Flam, [[tom|Tom]]’s other apprentice, is alive, and in Water Seven he goes by [[franky|Franky]]. Iceburg’s pulse proves him right.',
+      it: 'La notte dell’assalto al quartier generale della Galley-La, un uomo con una maschera da orso abbatte [[tilestone|Tilestone]] con un solo pugno, e una figura mascherata armata di frusta si sbarazza di [[peepley-lulu|Peepley Lulu]]. Due uomini mascherati si presentano a [[paulie|Pauly]] come agenti del CP9 e lo riducono a terra, ma lui gli dice che i progetti che ha in mano sono falsi. Quando [[monkey-d-luffy|Rufy]] sfonda il muro, lo bloccano a terra e lo legano insieme a Pauly. Poi, nella camera da letto di [[iceburg|Iceburg]], gli agenti si tolgono la maschera: sono [[rob-lucci|Lucci]], Kaku e Califa della Galley-La, e il barista Blueno. Mentre Kaku gli tiene il polso, Lucci ragiona ad alta voce: Cutty Flam, che è stato allievo insieme a Iceburg, è vivo, e a Water Seven si chiama [[franky|Franky]]. Il battito di Iceburg gli dà ragione.',
+      en: 'On the night Galley-La’s headquarters is attacked, a man in a bear mask fells [[tilestone|Tilestone]] with a single punch, and a masked figure with a whip gets past [[peepley-lulu|Peepley Lulu]]. Two masked men introduce themselves to [[paulie|Paulie]] as agents of CP9 and beat him down, but he tells them that the blueprints in his hands are fakes. When [[monkey-d-luffy|Luffy]] crashes through the wall, they pin him down and tie him up with Paulie. Then, in [[iceburg|Iceburg]]’s bedroom, the agents take off their masks: they are [[rob-lucci|Lucci]], Kaku and Kalifa of Galley-La, and Blueno the barkeeper. While Kaku keeps a finger on Iceburg’s pulse, Lucci reasons aloud: Cutty Flam, who was once an apprentice alongside Iceburg, is alive, and in Water Seven he goes by [[franky|Franky]]. Iceburg’s pulse proves him right.',
     },
   },
 }
@@ -1151,20 +1190,7 @@ export const waterSevenChronicles = {
   ],
   // The Water Seven leads and seat holders (#2132).
   'foxy': [
-    {
-      episode: 208,
-      chapter: 307,
-      value: {
-        title: {
-          it: 'Tre prove per gli uomini',
-          en: 'Three rounds for crewmates',
-        },
-        body: {
-          it: 'Su Long Ring Long Land, Foxy fa cadere il cavallo di [[tonjit|Tonjit]], il vecchio che i Cappello di Paglia hanno appena conosciuto. Con due uomini della sua ciurma al fianco, si presenta e sfida i pirati a un Davy Back Fight: tre prove, e chi vince ognuna si prende uno degli uomini dell’avversario. [[monkey-d-luffy|Rufy]] accetta. Alla cerimonia d’apertura Foxy rende omaggio a Davy Jones.',
-          en: 'On Long Ring Long Land, Foxy brings down the horse of [[tonjit|Tonjit]], the old man the Straw Hats have just met. With two of his crew at his side, he introduces himself and challenges the pirates to a Davy Back Fight: three rounds, and the winner of each takes one of the loser’s crew. [[monkey-d-luffy|Luffy]] accepts. At the opening ceremony Foxy pays his respects to Davy Jones.',
-        },
-      },
-    },
+    THE_CHALLENGE,
     {
       episode: 210,
       chapter: 309,
@@ -1198,9 +1224,9 @@ export const waterSevenChronicles = {
         },
       },
     },
-    FOXY_PIRATES_AT_SEA,
   ],
   'porche': [
+    THE_CHALLENGE,
     {
       episode: 210,
       chapter: 315,
@@ -1212,20 +1238,20 @@ export const waterSevenChronicles = {
         },
       },
     },
-    FOXY_PIRATES_AT_SEA,
   ],
   'kokoro': [
     {
-      episode: 240,
-      chapter: 339,
+      episode: 230,
+      chapter: 327,
       value: {
-        title: { it: 'Solo una voce', en: 'Only a rumour' },
+        title: { it: 'Una lettera per Iceburg', en: 'A letter for Iceburg' },
         body: {
-          it: 'Mentre l’Aqua Laguna si avvicina, Kokoro scende in città e finisce nel bar di [[blueno|Blueno]], dove beve anche [[franky|Franky]]. Tutta la città dà ai Cappello di Paglia la colpa degli spari contro [[iceburg|Iceburg]], ma Kokoro dice a Franky che è più probabile che sia stato il Governo Mondiale, che da tempo tiene d’occhio Iceburg. Quando Franky le chiede come fa a saperlo, ammette che sono solo voci.',
-          en: 'As the Aqua Laguna approaches, Kokoro comes into town and ends up in [[blueno|Blueno]]’s bar, where [[franky|Franky]] is drinking too. The whole city blames the Straw Hats for the shooting of [[iceburg|Iceburg]], but Kokoro tells Franky that the World Government, which has long been keeping an eye on Iceburg, is more likely to blame. When Franky asks how she knows, she admits it is only rumours.',
+          it: 'Dopo che la Going Merry ha appena evitato un treno del mare, i Cappello di Paglia conoscono Kokoro, con la nipotina [[chimney|Chimney]] e il coniglio Gonbe. Kokoro spiega loro che il Log Pose li porta a Water Seven, la città dei migliori carpentieri navali del mondo, e gli dà una mappa per arrivarci e una lettera di raccomandazione per [[iceburg|Iceburg]].',
+          en: 'Just after the Going Merry narrowly escapes a Sea Train, the Straw Hats meet Kokoro, with her granddaughter [[chimney|Chimney]] and the rabbit Gonbe. Kokoro explains that their Log Pose is taking them to Water Seven, the city of the world’s best shipwrights, and gives them a map to get there and a letter of recommendation for [[iceburg|Iceburg]].',
         },
       },
     },
+    AT_BLUENOS_BAR,
     {
       episode: 256,
       chapter: 358,
@@ -1254,8 +1280,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Un salto nel vuoto', en: 'A leap into the abyss' },
         body: {
-          it: 'A [[enies-lobby|Enies Lobby]] Kokoro, Chimney e Gonbe si fingono ostaggi sul Rocketman, e i Marines smettono di sparare. Con un lumacofono Kokoro spiega a [[nami|Nami]] come si abbassa il ponte levatoio del tribunale: bisogna tirare una leva in cima a ciascuna delle due torri ai lati. Lo sa perché una volta è venuta con [[tom|Tom]] a riparare l’impianto. Quando i Cappello di Paglia sono sul tetto del tribunale senza modo di attraversare, Kokoro dice loro di prepararsi a saltare nell’abisso. Il Rocketman salta il baratro con loro e con [[franky|Franky]] e si schianta contro la Torre della Giustizia. Franky tira fuori dai rottami Kokoro, Chimney e Gonbe, che se la cavano con il naso sanguinante.',
-          en: 'At [[enies-lobby|Enies Lobby]] Kokoro, Chimney and Gonbe pose as hostages on the Rocketman, and the Marines stop shooting. Over a Transponder Snail Kokoro explains to [[nami|Nami]] how to lower the courthouse drawbridge: a lever has to be pulled at the top of each of the two towers on either side. She knows because she once came with [[tom|Tom]] to repair the system. When the Straw Hats stand on the courthouse roof with no way across, Kokoro tells them to get ready to jump into the abyss. The Rocketman leaps the chasm with them and [[franky|Franky]] aboard and crashes into the Tower of Justice. Franky pulls Kokoro, Chimney and Gonbe out of the wreck, and all they have is bloody noses.',
+          it: 'A Enies Lobby Kokoro, Chimney e Gonbe si fingono ostaggi sul Rocketman, e i Marines smettono di sparare. Con un lumacofono Kokoro spiega a [[nami|Nami]] come si abbassa il ponte levatoio del tribunale: bisogna tirare una leva in cima a ciascuna delle due torri ai lati. Lo sa perché una volta è venuta con [[tom|Tom]] a riparare l’impianto. Quando i Cappello di Paglia sono sul tetto del tribunale senza modo di attraversare, Kokoro dice loro di prepararsi a saltare nell’abisso. Il Rocketman salta il baratro con loro e con [[franky|Franky]] e si schianta contro la Torre della Giustizia. Franky tira fuori dai rottami Kokoro, Chimney e Gonbe, che se la cavano con il naso sanguinante.',
+          en: 'At Enies Lobby Kokoro, Chimney and Gonbe pose as hostages on the Rocketman, and the Marines stop shooting. Over a Transponder Snail Kokoro explains to [[nami|Nami]] how to lower the courthouse drawbridge: a lever has to be pulled at the top of each of the two towers on either side. She knows because she once came with [[tom|Tom]] to repair the system. When the Straw Hats stand on the courthouse roof with no way across, Kokoro tells them to get ready to jump into the abyss. The Rocketman leaps the chasm with them and [[franky|Franky]] aboard and crashes into the Tower of Justice. Franky pulls Kokoro, Chimney and Gonbe out of the wreck, and all they have is bloody noses.',
         },
       },
     },
@@ -1265,8 +1291,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Una sirena nel tunnel', en: 'A mermaid in the tunnel' },
         body: {
-          it: 'Nel passaggio sotto [[enies-lobby|Enies Lobby]] l’acqua entra da entrambe le parti e travolge Kokoro insieme a [[nami|Nami]], [[chimney|Chimney]], [[tony-tony-chopper|Chopper]] e agli altri. Lì Kokoro si rivela una sirena e li porta tutti in salvo. Più tardi, mentre i Marines li stringono, compare la [[going-merry|Going Merry]]: si gettano in mare per raggiungerla, e Kokoro aiuta a salire a bordo [[monkey-d-luffy|Rufy]], [[nico-robin|Nico Robin]] e Chopper.',
-          en: 'In the passage beneath [[enies-lobby|Enies Lobby]] the water floods in from both ends and sweeps up Kokoro with [[nami|Nami]], [[chimney|Chimney]], [[tony-tony-chopper|Chopper]] and the others. There Kokoro shows that she is a mermaid and carries them all to safety. Later, as the Marines close in, the [[going-merry|Going Merry]] appears: they jump into the sea to reach her, and Kokoro helps [[monkey-d-luffy|Luffy]], [[nico-robin|Nico Robin]] and Chopper aboard.',
+          it: 'Nel passaggio sotto Enies Lobby l’acqua entra da entrambe le parti e travolge Kokoro insieme a [[nami|Nami]], [[chimney|Chimney]], [[tony-tony-chopper|Chopper]] e agli altri. Lì Kokoro si rivela una sirena e li porta tutti in salvo. Più tardi, mentre i Marines li stringono, compare la Going Merry: si gettano in mare per raggiungerla, e Kokoro aiuta a salire a bordo [[monkey-d-luffy|Rufy]], [[nico-robin|Nico Robin]] e Chopper.',
+          en: 'In the passage beneath Enies Lobby the water floods in from both ends and sweeps up Kokoro with [[nami|Nami]], [[chimney|Chimney]], [[tony-tony-chopper|Chopper]] and the others. There Kokoro shows that she is a mermaid and carries them all to safety. Later, as the Marines close in, the Going Merry appears: they jump into the sea to reach her, and Kokoro helps [[monkey-d-luffy|Luffy]], [[nico-robin|Nico Robin]] and Chopper aboard.',
         },
       },
     },
@@ -1286,14 +1312,15 @@ export const waterSevenChronicles = {
     },
   ],
   'iceburg': [
+    A_CLIENT_WHO_WONT_PAY,
     {
       episode: 233,
       chapter: 328,
       value: {
         title: { it: 'Un sindaco senza impegni', en: 'A mayor with no duties' },
         body: {
-          it: 'Al Dock 1 [[kalifa|Califa]] gli ricorda gli impegni della giornata; Iceburg dice che non ha voglia di farne nessuno, e lei li annulla tutti. Quando Califa prende a calci i Cappello di Paglia per la loro mancanza di rispetto, ne finisce colpito anche lui. Iceburg strappa la lettera che [[kokoro|Kokoro]] ha mandato con loro, ma accetta di far controllare la nave. [[monkey-d-luffy|Rufy]] gli chiede di entrare nella ciurma, e lui risponde che è il sindaco. Poi [[kaku|Kaku]] torna con il suo verdetto: la chiglia della [[going-merry|Going Merry]] è spezzata e la nave non si può riparare. Iceburg dice a Rufy che con i soldi che hanno possono comprarne una nuova. Poco dopo arrivano dei funzionari del Governo a cercarlo.',
-          en: 'At Dock One [[kalifa|Kalifa]] reminds him of his duties for the day; Iceburg says he does not feel like doing any of them, and she cancels them all. When Kalifa kicks the Straw Hats for their lack of respect, he ends up kicked as well. Iceburg tears up the letter [[kokoro|Kokoro]] sent with them, but agrees to have their ship checked. [[monkey-d-luffy|Luffy]] asks him to join the crew, and he answers that he is the mayor. Then [[kaku|Kaku]] comes back with his verdict: the [[going-merry|Going Merry]]’s keel is broken and she cannot be repaired. Iceburg tells Luffy that with the money they have they can buy a new ship. Soon after, government officials arrive asking for him.',
+          it: 'Al Dock 1 [[kalifa|Califa]] gli ricorda gli impegni della giornata; Iceburg dice che non ha voglia di farne nessuno, e lei li annulla tutti. Quando Califa prende a calci i Cappello di Paglia per la loro mancanza di rispetto, ne finisce colpito anche lui. Iceburg strappa la lettera che [[kokoro|Kokoro]] ha mandato con loro, ma accetta di far controllare la nave. [[monkey-d-luffy|Rufy]] gli chiede di entrare nella ciurma, e lui risponde che è il sindaco. Poi [[kaku|Kaku]] torna con il suo verdetto: la chiglia della Going Merry è spezzata e la nave non si può riparare. Iceburg dice a Rufy che con i soldi che hanno possono comprarne una nuova. Poco dopo arrivano dei funzionari del Governo a cercarlo.',
+          en: 'At Dock One [[kalifa|Kalifa]] reminds him of his duties for the day; Iceburg says he does not feel like doing any of them, and she cancels them all. When Kalifa kicks the Straw Hats for their lack of respect, he ends up kicked as well. Iceburg tears up the letter [[kokoro|Kokoro]] sent with them, but agrees to have their ship checked. [[monkey-d-luffy|Luffy]] asks him to join the crew, and he answers that he is the mayor. Then [[kaku|Kaku]] comes back with his verdict: the Going Merry’s keel is broken and she cannot be repaired. Iceburg tells Luffy that with the money they have they can buy a new ship. Soon after, government officials arrive asking for him.',
         },
       },
     },
@@ -1356,8 +1383,8 @@ export const waterSevenChronicles = {
           en: 'The Merry’s last voyage',
         },
         body: {
-          it: 'La notte dell’Aqua Laguna, Iceburg sente una voce e trova la [[going-merry|Going Merry]] abbandonata, che chiede di fare un ultimo viaggio. Lavora tutta la notte per ripararla come può, e la lascia portare al largo dall’onda. Il giorno dopo la nave della Galley-La, con Iceburg a bordo, incontra i Cappello di Paglia di ritorno con [[nico-robin|Nico Robin]]. Quando [[monkey-d-luffy|Rufy]] lo supplica di salvare la Merry, Iceburg gli dice che l’unica cosa che si può fare è lasciarla riposare: è un miracolo di nave, arrivato al suo limite. Rufy si arrende, e la ciurma le dà l’addio.',
-          en: 'On the night of the Aqua Laguna, Iceburg hears a voice and finds the abandoned [[going-merry|Going Merry]], asking to make one last voyage. He works all night to repair her as best he can, and lets the wave carry her out to sea. The next day Galley-La’s ship, with Iceburg aboard, meets the Straw Hats on their way back with [[nico-robin|Nico Robin]]. When [[monkey-d-luffy|Luffy]] begs him to save the Merry, Iceburg tells him that all that can be done is to let her rest: she is a miracle of a ship that has reached her limit. Luffy gives in, and the crew says goodbye to her.',
+          it: 'La notte dell’Aqua Laguna, Iceburg sente una voce e trova la Going Merry abbandonata, che chiede di fare un ultimo viaggio. Lavora tutta la notte per ripararla come può, e la lascia portare al largo dall’onda. Il giorno dopo la nave della Galley-La, con Iceburg a bordo, incontra i Cappello di Paglia di ritorno con [[nico-robin|Nico Robin]]. Quando [[monkey-d-luffy|Rufy]] lo supplica di salvare la Merry, Iceburg gli dice che l’unica cosa che si può fare è lasciarla riposare: è un miracolo di nave, arrivato al suo limite. Rufy si arrende, e la ciurma le dà l’addio.',
+          en: 'On the night of the Aqua Laguna, Iceburg hears a voice and finds the abandoned Going Merry, asking to make one last voyage. He works all night to repair her as best he can, and lets the wave carry her out to sea. The next day Galley-La’s ship, with Iceburg aboard, meets the Straw Hats on their way back with [[nico-robin|Nico Robin]]. When [[monkey-d-luffy|Luffy]] begs him to save the Merry, Iceburg tells him that all that can be done is to let her rest: she is a miracle of a ship that has reached her limit. Luffy gives in, and the crew says goodbye to her.',
         },
       },
     },
@@ -1370,8 +1397,8 @@ export const waterSevenChronicles = {
           en: 'The ship of a thousand seas',
         },
         body: {
-          it: 'Iceburg mostra ai Cappello di Paglia la nave che [[franky|Franky]] ha costruito per loro, e spiega perché Franky non vuole partire. Quando lo hanno messo alle strette, Iceburg gli ricorda che da ragazzo sognava di navigare sulla nave che avrebbe costruito, e gli dice che lui e [[tom|Tom]] lo hanno perdonato: ora deve perdonarsi da solo. Franky scoppia a piangere e si unisce alla ciurma. Per il nome della nave, Iceburg immagina una nave che attraversa mille mari splendendo come il sole: la [[thousand-sunny|Thousand Sunny]].',
-          en: 'Iceburg shows the Straw Hats the ship [[franky|Franky]] has built for them, and explains why Franky will not leave. When they have cornered him, Iceburg reminds him that as a boy he dreamed of sailing on the ship he would build, and tells him that he and [[tom|Tom]] have forgiven him: now he must forgive himself. Franky breaks into tears and joins the crew. For the ship’s name, Iceburg imagines a ship that crosses a thousand seas shining like the sun: the [[thousand-sunny|Thousand Sunny]].',
+          it: 'Iceburg mostra ai Cappello di Paglia la nave che [[franky|Franky]] ha costruito per loro, e spiega perché Franky non vuole partire. Quando lo hanno messo alle strette, Iceburg gli ricorda che da ragazzo sognava di navigare sulla nave che avrebbe costruito, e gli dice che lui e [[tom|Tom]] lo hanno perdonato: ora deve perdonarsi da solo. Franky scoppia a piangere e si unisce alla ciurma. Per il nome della nave, Iceburg immagina una nave che attraversa mille mari splendendo come il sole: la Thousand Sunny.',
+          en: 'Iceburg shows the Straw Hats the ship [[franky|Franky]] has built for them, and explains why Franky will not leave. When they have cornered him, Iceburg reminds him that as a boy he dreamed of sailing on the ship he would build, and tells him that he and [[tom|Tom]] have forgiven him: now he must forgive himself. Franky breaks into tears and joins the crew. For the ship’s name, Iceburg imagines a ship that crosses a thousand seas shining like the sun: the Thousand Sunny.',
         },
       },
     },
@@ -1383,8 +1410,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Giù dall’isola', en: 'Off the island' },
         body: {
-          it: 'Al Dock 1 i Cappello di Paglia conoscono Kaku, caposquadra della Galley-La, che con il suo naso lungo assomiglia parecchio a [[usopp|Usop]]. Saputo dov’è ormeggiata la loro nave, accetta di andare a valutarla, e ci arriva saltando giù dal bordo dell’isola e spiccando un balzo altissimo. Sulla riva, dove [[roronoa-zoro|Zoro]] lo scambia per Usop, si mette a esaminare la [[going-merry|Going Merry]].',
-          en: 'At Dock One the Straw Hats meet Kaku, a Galley-La foreman whose long nose makes him look a lot like [[usopp|Usopp]]. Told where their ship is moored, he agrees to go and assess her, and gets there by jumping off the edge of the island and leaping high into the air. On the shore, where [[roronoa-zoro|Zoro]] mistakes him for Usopp, he starts looking over the [[going-merry|Going Merry]].',
+          it: 'Al Dock 1 i Cappello di Paglia conoscono Kaku, caposquadra della Galley-La, che con il suo naso lungo assomiglia parecchio a [[usopp|Usop]]. Saputo dov’è ormeggiata la loro nave, accetta di andare a valutarla, e ci arriva saltando giù dal bordo dell’isola e spiccando un balzo altissimo. Sulla riva, dove [[roronoa-zoro|Zoro]] lo scambia per Usop, si mette a esaminare la Going Merry.',
+          en: 'At Dock One the Straw Hats meet Kaku, a Galley-La foreman whose long nose makes him look a lot like [[usopp|Usopp]]. Told where their ship is moored, he agrees to go and assess her, and gets there by jumping off the edge of the island and leaping high into the air. On the shore, where [[roronoa-zoro|Zoro]] mistakes him for Usopp, he starts looking over the Going Merry.',
         },
       },
     },
@@ -1394,8 +1421,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Irreparabile', en: 'Beyond repair' },
         body: {
-          it: 'Kaku torna dalla [[going-merry|Going Merry]] con il suo verdetto. Quando [[monkey-d-luffy|Rufy]] offre tutti i soldi che vogliono per ripararla, Kaku gli dice che crede alle loro avventure, perché le ferite della nave lo dimostrano: è un miracolo che sia arrivata fino a Water Seven. Ma la chiglia è spezzata, nemmeno la Galley-La può ripararla, e la nave non arriverebbe mai alla prossima isola.',
-          en: 'Kaku comes back from the [[going-merry|Going Merry]] with his verdict. When [[monkey-d-luffy|Luffy]] offers as much money as they want to repair her, Kaku tells him that he believes their adventures, because the ship’s scars prove them: it is a miracle she made it to Water Seven at all. But her keel is broken, not even Galley-La can repair her, and she would never reach the next island.',
+          it: 'Kaku torna dalla Going Merry con il suo verdetto. Quando [[monkey-d-luffy|Rufy]] offre tutti i soldi che vogliono per ripararla, Kaku gli dice che crede alle loro avventure, perché le ferite della nave lo dimostrano: è un miracolo che sia arrivata fino a Water Seven. Ma la chiglia è spezzata, nemmeno la Galley-La può ripararla, e la nave non arriverebbe mai alla prossima isola.',
+          en: 'Kaku comes back from the Going Merry with his verdict. When [[monkey-d-luffy|Luffy]] offers as much money as they want to repair her, Kaku tells him that he believes their adventures, because the ship’s scars prove them: it is a miracle she made it to Water Seven at all. But her keel is broken, not even Galley-La can repair her, and she would never reach the next island.',
         },
       },
     },
@@ -1417,8 +1444,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Una diagnosi sincera', en: 'An honest verdict' },
         body: {
-          it: 'Quando i Cappello di Paglia irrompono nella camera di [[iceburg|Iceburg]], Kaku e [[kalifa|Califa]] colpiscono [[monkey-d-luffy|Rufy]] con il Rankyaku. [[roronoa-zoro|Zoro]] attacca Kaku, che para le sue spade con due grossi scalpelli, e gli chiede se anche la sua diagnosi della [[going-merry|Going Merry]] era una menzogna. Kaku risponde che sarà anche stato sotto copertura, ma sulla nave era serio. Poi stende Zoro con lo Shigan. Gli agenti lasciano Iceburg legato nella casa in fiamme e se ne vanno.',
-          en: 'When the Straw Hats burst into [[iceburg|Iceburg]]’s bedroom, Kaku and [[kalifa|Kalifa]] hit [[monkey-d-luffy|Luffy]] with Rankyaku. [[roronoa-zoro|Zoro]] attacks Kaku, who blocks his swords with two large chisels, and asks whether his verdict on the [[going-merry|Going Merry]] was a lie as well. Kaku answers that he may have been under cover, but he was serious about the ship. Then he drops Zoro with Shigan. The agents leave Iceburg tied up in the burning house and go.',
+          it: 'Quando i Cappello di Paglia irrompono nella camera di [[iceburg|Iceburg]], Kaku e [[kalifa|Califa]] colpiscono [[monkey-d-luffy|Rufy]] con il Rankyaku. [[roronoa-zoro|Zoro]] attacca Kaku, che para le sue spade con due grossi scalpelli, e gli chiede se anche la sua diagnosi della Going Merry era una menzogna. Kaku risponde che sarà anche stato sotto copertura, ma sulla nave era serio. Poi stende Zoro con lo Shigan. Gli agenti lasciano Iceburg legato nella casa in fiamme e se ne vanno.',
+          en: 'When the Straw Hats burst into [[iceburg|Iceburg]]’s bedroom, Kaku and [[kalifa|Kalifa]] hit [[monkey-d-luffy|Luffy]] with Rankyaku. [[roronoa-zoro|Zoro]] attacks Kaku, who blocks his swords with two large chisels, and asks whether his verdict on the Going Merry was a lie as well. Kaku answers that he may have been under cover, but he was serious about the ship. Then he drops Zoro with Shigan. The agents leave Iceburg tied up in the burning house and go.',
         },
       },
     },
@@ -1428,8 +1455,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'In mezzo all’Aqua Laguna', en: 'Into the Aqua Laguna' },
         body: {
-          it: 'Al covo di [[franky|Franky]], Kaku riconosce [[usopp|Usop]] come uno dei Cappello di Paglia e lo batte senza fatica. Visto che Usop non ha smesso di fare il pirata, decide che andrà anche lui all’isola giudiziaria insieme a Franky, e lo fa legare da [[kalifa|Califa]]. Poi si avvicina alla [[going-merry|Going Merry]], ripete che la sua diagnosi era vera e che quella nave va demolita, e apre le porte del capannone: la Merry finisce in mezzo alle onde, sotto gli occhi di Usop.',
-          en: 'At [[franky|Franky]]’s hideout, Kaku recognises [[usopp|Usopp]] as one of the Straw Hats and beats him with ease. Since Usopp has not given up being a pirate, he decides that Usopp is going to the judicial island with Franky, and has [[kalifa|Kalifa]] tie him up. Then he goes over to the [[going-merry|Going Merry]], repeats that his verdict was true and that the ship should be scrapped, and opens the shed doors: the Merry is sent out into the waves, before Usopp’s eyes.',
+          it: 'Al covo di [[franky|Franky]], Kaku riconosce [[usopp|Usop]] come uno dei Cappello di Paglia e lo batte senza fatica. Visto che Usop non ha smesso di fare il pirata, decide che andrà anche lui all’isola giudiziaria insieme a Franky, e lo fa legare da [[kalifa|Califa]]. Poi si avvicina alla Going Merry, ripete che la sua diagnosi era vera e che quella nave va demolita, e apre le porte del capannone: la Merry finisce in mezzo alle onde, sotto gli occhi di Usop.',
+          en: 'At [[franky|Franky]]’s hideout, Kaku recognises [[usopp|Usopp]] as one of the Straw Hats and beats him with ease. Since Usopp has not given up being a pirate, he decides that Usopp is going to the judicial island with Franky, and has [[kalifa|Kalifa]] tie him up. Then he goes over to the Going Merry, repeats that his verdict was true and that the ship should be scrapped, and opens the shed doors: the Merry is sent out into the waves, before Usopp’s eyes.',
         },
       },
     },
@@ -1473,8 +1500,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Senza autorizzazione', en: 'Without permission' },
         body: {
-          it: 'Kaku arriva a [[egghead-island|Egghead]] con [[rob-lucci|Lucci]] e [[stussy|Stussy]] per riportare [[s-bear|S-Bear]] e uccidere [[vegapunk|Vegapunk]]. Quando gli negano l’accesso, si lamenta del lungo viaggio e chiede almeno un tè. Sbarcati grazie al potere di S-Bear, prova a raggiungere il laboratorio con il Geppo e viene abbattuto da un raggio delle difese dell’isola. Quando arriva [[monkey-d-luffy|Rufy]], Kaku dice a Lucci che senza un’autorizzazione non possono combatterlo, ora che è un Imperatore. Lucci combatte lo stesso. Quando [[sentomaru|Sentomaru]] rivolge i Seraphim contro gli agenti, Kaku capisce che l’autorità di Sentomaru vale più della loro, e maledice il compagno che agisce senza pensare.',
-          en: 'Kaku comes to [[egghead-island|Egghead]] with [[rob-lucci|Lucci]] and [[stussy|Stussy]] to return [[s-bear|S-Bear]] and to kill [[vegapunk|Vegapunk]]. Refused entry, he complains about the long journey and asks at least for some tea. Once ashore by S-Bear’s power, he tries to reach the laboratory with Geppo and is shot down by a beam from the island’s defences. When [[monkey-d-luffy|Luffy]] arrives, Kaku tells Lucci they cannot fight him without permission, now that he is an Emperor. Lucci fights anyway. When [[sentomaru|Sentomaru]] turns the Seraphim against the agents, Kaku realises that Sentomaru’s authority outranks theirs, and curses his partner for acting without thinking.',
+          it: 'Kaku arriva a Egghead con [[rob-lucci|Lucci]] e [[stussy|Stussy]] per riportare [[s-bear|S-Bear]] e uccidere [[vegapunk|Vegapunk]]. Quando gli negano l’accesso, si lamenta del lungo viaggio e chiede almeno un tè. Sbarcati grazie al potere di S-Bear, prova a raggiungere il laboratorio con il Geppo e viene abbattuto da un raggio delle difese dell’isola. Quando arriva [[monkey-d-luffy|Rufy]], Kaku dice a Lucci che senza un’autorizzazione non possono combatterlo, ora che è un Imperatore. Lucci combatte lo stesso. Quando [[sentomaru|Sentomaru]] rivolge i Seraphim contro gli agenti, Kaku capisce che l’autorità di Sentomaru vale più della loro, e maledice il compagno che agisce senza pensare.',
+          en: 'Kaku comes to Egghead with [[rob-lucci|Lucci]] and [[stussy|Stussy]] to return [[s-bear|S-Bear]] and to kill [[vegapunk|Vegapunk]]. Refused entry, he complains about the long journey and asks at least for some tea. Once ashore by S-Bear’s power, he tries to reach the laboratory with Geppo and is shot down by a beam from the island’s defences. When [[monkey-d-luffy|Luffy]] arrives, Kaku tells Lucci they cannot fight him without permission, now that he is an Emperor. Lucci fights anyway. When [[sentomaru|Sentomaru]] turns the Seraphim against the agents, Kaku realises that Sentomaru’s authority outranks theirs, and curses his partner for acting without thinking.',
         },
       },
     },
@@ -1484,8 +1511,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Di nuovo Zoro', en: 'Zoro again' },
         body: {
-          it: 'Quando le difese si spengono, Kaku e gli altri agenti salgono al laboratorio con il Geppo. Lì Kaku lancia una lama d’aria contro la [[thousand-sunny|Thousand Sunny]], e a fermarla è [[roronoa-zoro|Zoro]], seccato di essere stato svegliato. Kaku risveglia il suo frutto, sicuro che stavolta vincerà, ma Zoro, che a Wano ha già combattuto contro dei mostri, para i suoi attacchi e lo sbatte a terra. Kaku si rialza illeso, mentre i Seraphim distruggono il laboratorio. Poi [[stussy|Stussy]] lo morde sul collo, e lui si addormenta.',
-          en: 'When the defences switch off, Kaku and the other agents use Geppo to reach the laboratory. There Kaku sends a blade of air at the [[thousand-sunny|Thousand Sunny]], and the one who stops it is [[roronoa-zoro|Zoro]], annoyed at being woken from his nap. Kaku awakens his fruit, sure that this time he will win, but Zoro, who has fought monsters in Wano, blocks his attacks and throws him down. Kaku gets up unhurt while the Seraphim wreck the laboratory. Then [[stussy|Stussy]] bites him on the neck, and he falls asleep.',
+          it: 'Quando le difese si spengono, Kaku e gli altri agenti salgono al laboratorio con il Geppo. Lì Kaku lancia una lama d’aria contro la Thousand Sunny, e a fermarla è [[roronoa-zoro|Zoro]], seccato di essere stato svegliato. Kaku risveglia il suo frutto, sicuro che stavolta vincerà, ma Zoro, che a Wano ha già combattuto contro dei mostri, para i suoi attacchi e lo sbatte a terra. Kaku si rialza illeso, mentre i Seraphim distruggono il laboratorio. Poi [[stussy|Stussy]] lo morde sul collo, e lui si addormenta.',
+          en: 'When the defences switch off, Kaku and the other agents use Geppo to reach the laboratory. There Kaku sends a blade of air at the Thousand Sunny, and the one who stops it is [[roronoa-zoro|Zoro]], annoyed at being woken from his nap. Kaku awakens his fruit, sure that this time he will win, but Zoro, who has fought monsters in Wano, blocks his attacks and throws him down. Kaku gets up unhurt while the Seraphim wreck the laboratory. Then [[stussy|Stussy]] bites him on the neck, and he falls asleep.',
         },
       },
     },
@@ -1502,6 +1529,7 @@ export const waterSevenChronicles = {
     },
   ],
   'kalifa': [
+    A_CLIENT_WHO_WONT_PAY,
     {
       episode: 232,
       chapter: 327,
@@ -1532,14 +1560,15 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Bolle di sapone', en: 'Soap bubbles' },
         body: {
-          it: 'Nella Torre della Giustizia Califa offre il tè a [[sanji|Sanji]] e, quando lui le chiede la chiave, si domanda ad alta voce dove se la sia nascosta addosso, poi lo manda dall’altra parte della stanza con un calcio. Sanji non colpisce una donna, e lei lo riduce a terra, liscio e senza forze. Poi tocca a [[nami|Nami]]: le bolle sul pavimento della stanza di Califa le tolgono le forze, e Califa le spiega il suo potere, bolle che lavano via qualsiasi cosa, forza compresa. Nami risponde con i miraggi e i fulmini del suo Clima-Tact. Quando irrompe [[tony-tony-chopper|Chopper]] trasformato in un mostro, Califa lo scambia per Nami. Nami fa piovere per lavarsi via il sapone, e alla fine un fulmine da una nuvola che aveva preparato prima colpisce Califa e la mette fuori combattimento. La sua chiave, la numero due, è quella che libera [[roronoa-zoro|Zoro]] e Sogeking dalle manette.',
-          en: 'In the Tower of Justice Kalifa serves [[sanji|Sanji]] tea and, when he asks for her key, wonders aloud where on her body she has hidden it, then kicks him across the room. Sanji will not strike a woman, and she leaves him on the floor, smooth and drained. Then [[nami|Nami]] takes over: the bubbles on the floor of Kalifa’s room drain her strength, and Kalifa explains her power, bubbles that wash away anything, strength included. Nami answers with the mirages and lightning of her Clima-Tact. When [[tony-tony-chopper|Chopper]] bursts in as a monster, Kalifa mistakes him for Nami. Nami makes it rain to wash the soap off, and in the end lightning from a cloud she set up earlier strikes Kalifa and knocks her out. Her key, number two, is the one that frees [[roronoa-zoro|Zoro]] and Sogeking from their cuffs.',
+          it: 'Nella Torre della Giustizia Califa offre il tè a [[sanji|Sanji]] e, quando lui le chiede la chiave, si domanda dove se la sia nascosta addosso, poi lo stende con un calcio. Sanji non colpisce una donna, e lei lo riduce a terra, liscio e senza forze. Poi tocca a [[nami|Nami]]: le bolle sul pavimento della stanza di Califa le tolgono le forze, e Califa le spiega il suo potere, bolle che lavano via qualsiasi cosa, forza compresa. Nami risponde con i miraggi e i fulmini del suo Clima-Tact. Quando irrompe [[tony-tony-chopper|Chopper]] trasformato in un mostro, Califa lo scambia per Nami. Nami fa piovere per lavarsi via il sapone, e alla fine un fulmine da una nuvola preparata prima mette Califa fuori combattimento. La sua chiave, la numero due, è quella che libera [[roronoa-zoro|Zoro]] e Sogeking dalle manette.',
+          en: 'In the Tower of Justice Kalifa serves [[sanji|Sanji]] tea and, when he asks for her key, wonders aloud where on her body she has hidden it, then kicks him across the room. Sanji will not strike a woman, and she leaves him on the floor, smooth and drained. Then [[nami|Nami]] steps in: the bubbles on the floor of Kalifa’s room drain her strength, and Kalifa explains her power, bubbles that wash away anything, strength included. Nami answers with the mirages and lightning of her Clima-Tact. When [[tony-tony-chopper|Chopper]] bursts in as a monster, Kalifa mistakes him for Nami. Nami makes it rain to wash the soap off, and in the end lightning from a cloud she set up earlier strikes Kalifa and knocks her out. Her key, number two, is the one that frees [[roronoa-zoro|Zoro]] and Sogeking from their cuffs.',
         },
       },
     },
     THE_PRINCESS_UNDER_GUARD,
   ],
   'blueno': [
+    AT_BLUENOS_BAR,
     THE_MASKS_COME_OFF,
     {
       episode: 250,
@@ -1558,8 +1587,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Una porta nell’aria', en: 'A door in the air' },
         body: {
-          it: 'Sul [[puffing-tom|Puffing Tom]] diretto all’isola giudiziaria, [[sanji|Sanji]], [[franky|Franky]] e [[usopp|Usop]], mascherato da Sogeking, si sono staccati con il vagone di [[nico-robin|Nico Robin]], ma la frusta di [[kalifa|Califa]] lo riaggancia e Blueno lo tira indietro. Un calcio di Sanji quasi sfonda il suo Tekkai. Allora Blueno apre una porta nell’aria, ricompare alle spalle di Sanji e lo manda a terra, poi mette fuori combattimento anche Sogeking. Robin, di sua volontà, torna dagli agenti passando per la sua porta. Blueno spiega a Sanji che, tanti anni fa, un Buster Call ha cancellato un’isola intera e Robin è stata l’unica a sopravvivere. Poi sparisce.',
-          en: 'On the [[puffing-tom|Puffing Tom]] bound for the judicial island, [[sanji|Sanji]], [[franky|Franky]] and [[usopp|Usopp]], masked as Sogeking, have cut loose with [[nico-robin|Nico Robin]]’s carriage, but [[kalifa|Kalifa]]’s whip catches it and Blueno pulls it back. A kick from Sanji nearly breaks through his Tekkai. So Blueno opens a door in the air, reappears behind Sanji and knocks him down, then knocks Sogeking down too. Robin goes back to the agents of her own will, through his door. Blueno tells Sanji that long ago a Buster Call wiped out a whole island, and Robin was its only survivor. Then he vanishes.',
+          it: 'Sul Puffing Tom diretto all’isola giudiziaria, [[sanji|Sanji]], [[franky|Franky]] e [[usopp|Usop]], mascherato da Sogeking, si sono staccati con il vagone di [[nico-robin|Nico Robin]], ma la frusta di [[kalifa|Califa]] lo riaggancia e Blueno lo tira indietro. Un calcio di Sanji quasi sfonda il suo Tekkai. Allora Blueno apre una porta nell’aria, ricompare alle spalle di Sanji e lo manda a terra, poi mette fuori combattimento anche Sogeking. Robin, di sua volontà, torna dagli agenti passando per la sua porta. Blueno spiega a Sanji che, tanti anni fa, un Buster Call ha cancellato un’isola intera e Robin è stata l’unica a sopravvivere. Poi sparisce.',
+          en: 'On the Puffing Tom bound for the judicial island, [[sanji|Sanji]], [[franky|Franky]] and [[usopp|Usopp]], masked as Sogeking, have cut loose with [[nico-robin|Nico Robin]]’s carriage, but [[kalifa|Kalifa]]’s whip catches it and Blueno pulls it back. A kick from Sanji nearly breaks through his Tekkai. So Blueno opens a door in the air, reappears behind Sanji and knocks him down, then knocks Sogeking down too. Robin goes back to the agents of her own will, through his door. Blueno tells Sanji that long ago a Buster Call wiped out a whole island, and Robin was its only survivor. Then he vanishes.',
         },
       },
     },
@@ -1600,30 +1629,27 @@ export const waterSevenChronicles = {
         },
       },
     },
+  ],
+  'spandam': [
     {
-      episode: 967,
-      chapter: 967,
+      episode: 249,
+      chapter: 360,
       value: {
-        title: {
-          it: 'La nave di Roger in riparazione',
-          en: 'Roger’s ship in for repairs',
-        },
+        title: { it: 'Un agente del CP5', en: 'An agent of CP5' },
         body: {
-          it: 'Durante il loro viaggio, i pirati di [[gold-roger|Gold Roger]] portano la loro nave a Water Seven per farla riparare, e incontrano Tom, che l’ha costruita.',
-          en: 'On their voyage, [[gold-roger|Gold Roger]]’s pirates bring their ship to Water Seven to be repaired, and meet Tom, who built it.',
+          it: 'Anni prima, Spandam, a capo del CP5, arriva a Water Seven e, prima ancora di presentarsi, viene colpito da una palla di cannone sparata dalla nuova nave da guerra di Cutty Flam. Chiede a [[tom|Tom]] i progetti di un’arma antica; Tom gli dice di informarsi meglio e lo manda via. Quando Spandam scopre che il giudice probabilmente farà cadere le accuse contro Tom grazie al treno del mare, i suoi uomini usano le navi da guerra di Cutty Flam per seminare distruzione.',
+          en: 'Years earlier, Spandam, the head of CP5, arrives in Water Seven and, before he can even introduce himself, is hit by a cannonball fired from Cutty Flam’s newest warship. He asks [[tom|Tom]] for the blueprints of an ancient weapon; Tom tells him to do his research and sends him away. When Spandam learns that the judge will likely drop the charges against Tom thanks to the Sea Train, his men turn Cutty Flam’s warships loose to wreak havoc.',
         },
       },
     },
-  ],
-  'spandam': [
     {
       episode: 250,
       chapter: 360,
       value: {
         title: { it: 'L’uomo che arrestò Tom', en: 'The man who arrested Tom' },
         body: {
-          it: 'Anni prima, Spandam è a capo del CP5 e vuole da [[tom|Tom]] i progetti di un’arma antica. Il giorno in cui Tom deve essere prosciolto, la nave giudiziaria viene attaccata dalle navi da guerra di Cutty Flam, e Spandam dà la colpa a Tom’s Workers, anche se Cutty Flam accusa proprio lui. Quando Tom si prende la colpa da solo, Cutty Flam spacca la faccia a Spandam con un fucile, e poco dopo finisce travolto dal treno che porta via Tom. Anni dopo, ormai capo del CP9, Spandam parla a [[franky|Franky]] attraverso il lumacofono di [[blueno|Blueno]], si rovescia addosso il caffè e gli rivela di essere l’uomo che arrestò Tom. Poi ordina ai suoi agenti di portargli Franky all’isola giudiziaria.',
-          en: 'Years earlier, Spandam leads CP5 and wants the blueprints of an ancient weapon from [[tom|Tom]]. On the day Tom is to be cleared, Cutty Flam’s warships attack the judicial ship, and Spandam blames Tom’s Workers, though Cutty Flam accuses him of it. When Tom takes the blame alone, Cutty Flam smashes Spandam’s face with a gun, and soon after is run down by the train that carries Tom away. Years later, now chief of CP9, Spandam speaks to [[franky|Franky]] over [[blueno|Blueno]]’s Transponder Snail, spills his coffee on himself and reveals that he is the man who arrested Tom. Then he orders his agents to bring Franky to the judicial island.',
+          it: 'Il giorno in cui [[tom|Tom]] deve essere prosciolto, la nave giudiziaria viene attaccata dalle navi da guerra di Cutty Flam, e Spandam dà la colpa a Tom’s Workers, anche se Cutty Flam accusa proprio lui. Quando Tom si prende la colpa da solo, Cutty Flam spacca la faccia a Spandam con un fucile, e poco dopo finisce travolto dal treno che porta via Tom. Anni dopo, ormai capo del CP9, Spandam parla a [[franky|Franky]] attraverso il lumacofono di [[blueno|Blueno]], si rovescia addosso il caffè e gli rivela di essere l’uomo che arrestò Tom. Poi ordina ai suoi agenti di portargli Franky all’isola giudiziaria.',
+          en: 'On the day [[tom|Tom]] is to be cleared, Cutty Flam’s warships attack the judicial ship, and Spandam blames Tom’s Workers, though Cutty Flam accuses him of it. When Tom takes the blame alone, Cutty Flam smashes Spandam’s face with a gun, and soon after is run down by the train that carries Tom away. Years later, now chief of CP9, Spandam speaks to [[franky|Franky]] over [[blueno|Blueno]]’s Transponder Snail, spills his coffee on himself and reveals that he is the man who arrested Tom. Then he orders his agents to bring Franky to the judicial island.',
         },
       },
     },
@@ -1666,19 +1692,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Una schiena spezzata', en: 'A broken back' },
         body: {
-          it: 'Mentre i Cappello di Paglia fuggono a bordo della [[going-merry|Going Merry]], Spandam, gonfio di lividi, ordina alle navi di aprire il fuoco, sostenendo che Aokiji lo ha autorizzato anche con [[nico-robin|Nico Robin]] a bordo. È un’altra bugia. Robin lo vede, e con il suo potere gli spezza la schiena.',
-          en: 'As the Straw Hats escape aboard the [[going-merry|Going Merry]], Spandam, swollen with bruises, orders the ships to open fire, claiming that Aokiji allowed it even with [[nico-robin|Nico Robin]] aboard. It is another lie. Robin sees him, and with her power she breaks his back.',
-        },
-      },
-    },
-    {
-      episode: 746,
-      chapter: 801,
-      value: {
-        title: { it: 'A Dressrosa', en: 'At Dressrosa' },
-        body: {
-          it: 'Due anni dopo, Spandam è un agente del CP0, al fianco di [[rob-lucci|Lucci]]. A Dressrosa i due scoprono che le armi rimaste nel porto sotterraneo dell’isola sono state rubate tutte, con ogni probabilità dall’Armata Rivoluzionaria.',
-          en: 'Two years later, Spandam is an agent of CP0, at [[rob-lucci|Lucci]]’s side. At Dressrosa the two find that the weapons left in the island’s underground port have all been stolen, most likely by the Revolutionary Army.',
+          it: 'Mentre i Cappello di Paglia fuggono a bordo della Going Merry, Spandam, gonfio di lividi, ordina alle navi di aprire il fuoco, sostenendo che Aokiji lo ha autorizzato anche con [[nico-robin|Nico Robin]] a bordo. È un’altra bugia. Robin lo vede, e con il suo potere gli spezza la schiena.',
+          en: 'As the Straw Hats escape aboard the Going Merry, Spandam, swollen with bruises, orders the ships to open fire, claiming that Aokiji allowed it even with [[nico-robin|Nico Robin]] aboard. It is another lie. Robin sees him, and with her power she breaks his back.',
         },
       },
     },
@@ -1686,15 +1701,16 @@ export const waterSevenChronicles = {
       episode: 1120,
       chapter: 1086,
       value: {
-        title: { it: 'Due ricercati', en: 'Two wanted' },
+        title: { it: 'Nel CP0', en: 'In CP0' },
         body: {
-          it: 'Mentre il Reverie volge al termine, Spandam e altri agenti del Governo chiedono in giro se qualcuno sa dove siano [[nefertari-vivi|Bibi]] e [[sabo|Sabo]].',
-          en: 'As the Reverie draws to a close, Spandam and other government agents go around asking whether anyone knows where [[nefertari-vivi|Vivi]] and [[sabo|Sabo]] are.',
+          it: 'Due anni dopo, Spandam è un agente del CP0, al fianco di [[rob-lucci|Lucci]]. A Dressrosa i due scoprono che le armi rimaste nel porto sotterraneo dell’isola sono state rubate tutte, con ogni probabilità dall’Armata Rivoluzionaria. Più tardi, mentre il Reverie volge al termine, Spandam e altri agenti del Governo chiedono in giro se qualcuno sa dove siano [[nefertari-vivi|Bibi]] e [[sabo|Sabo]].',
+          en: 'Two years later, Spandam is an agent of CP0, at [[rob-lucci|Lucci]]’s side. At Dressrosa the two find that the weapons left in the island’s underground port have all been stolen, most likely by the Revolutionary Army. Later, as the Reverie draws to a close, Spandam and other government agents go around asking whether anyone knows where [[nefertari-vivi|Vivi]] and [[sabo|Sabo]] are.',
         },
       },
     },
   ],
   'jabra': [
+    TOO_MANY_DEAD,
     TOGETHER_AGAIN,
     {
       episode: 289,
@@ -1724,6 +1740,7 @@ export const waterSevenChronicles = {
     THE_PRINCESS_UNDER_GUARD,
   ],
   'kumadori': [
+    TOO_MANY_DEAD,
     TOGETHER_AGAIN,
     {
       episode: 293,
@@ -1739,6 +1756,7 @@ export const waterSevenChronicles = {
     THE_PRINCESS_UNDER_GUARD,
   ],
   'fukurou': [
+    TOO_MANY_DEAD,
     TOGETHER_AGAIN,
     {
       episode: 293,
@@ -1755,16 +1773,27 @@ export const waterSevenChronicles = {
   ],
   'jaguar-d-saul': [
     {
-      episode: 276,
-      chapter: 393,
+      episode: 275,
+      chapter: 392,
       value: {
         title: {
           it: 'Il gigante sulla spiaggia',
           en: 'The giant on the beach',
         },
         body: {
-          it: 'Dopo un naufragio, Sauro arriva su un’isola senza sapere quale sia. Lì una piccola [[nico-robin|Nico Robin]] fa amicizia con lui e va a trovarlo per giorni, mentre lui si costruisce una zattera. Quando lei gli parla di sua madre, Sauro capisce di essere a Ohara e che Robin è la figlia di [[nico-olvia|Nico Olvia]], e la avverte che le navi da guerra stanno arrivando per distruggere l’isola.',
-          en: 'After a shipwreck, Saul washes up on an island without knowing which one it is. There a young [[nico-robin|Nico Robin]] befriends him and visits him for days while he builds a raft. When she tells him about her mother, Saul realises that he is on Ohara and that Robin is the daughter of [[nico-olvia|Nico Olvia]], and warns her that warships are coming to destroy the island.',
+          it: 'Su una spiaggia, una piccola [[nico-robin|Nico Robin]] trova un gigante arrivato dal mare, che le chiede dell’acqua. È Sauro. Si è fatto male a una gamba, vuole costruirsi una zattera per ripartire e le chiede di non dire a nessuno che è lì. Robin, che sull’isola non ha amici, continua a tornare a trovarlo, e Sauro, con la sua strana risata, le insegna a ridere.',
+          en: 'On a beach, a young [[nico-robin|Nico Robin]] finds a giant who has washed in from the sea and asks her for water. He is Saul. He has hurt his leg, means to build a raft and leave, and asks her not to tell anyone he is there. Robin, who has no friends on the island, keeps coming back to see him, and Saul, with his odd laugh, teaches her to laugh.',
+        },
+      },
+    },
+    {
+      episode: 276,
+      chapter: 393,
+      value: {
+        title: { it: 'La figlia di Olvia', en: 'Olvia’s daughter' },
+        body: {
+          it: 'Sauro è arrivato su un’isola dopo un naufragio, senza sapere quale sia, e [[nico-robin|Nico Robin]] va a trovarlo per giorni, mentre lui si costruisce una zattera. Quando lei gli parla di sua madre, Sauro capisce di essere a Ohara e che Robin è la figlia di [[nico-olvia|Nico Olvia]], e la avverte che le navi da guerra stanno arrivando per distruggere l’isola.',
+          en: 'Saul has washed up on an island after a shipwreck, without knowing which one it is, and [[nico-robin|Nico Robin]] visits him for days while he builds a raft. When she tells him about her mother, Saul realises that he is on Ohara and that Robin is the daughter of [[nico-olvia|Nico Olvia]], and warns her that warships are coming to destroy the island.',
         },
       },
     },
@@ -1796,8 +1825,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'L’Harley', en: 'The Harley' },
         body: {
-          it: 'Sauro mostra a [[nico-robin|Nico Robin]] e [[tony-tony-chopper|Chopper]] l’Harley, un libro di miti e leggende di Elbaph. Spiega che è così antico e oscuro che se ne danno molte interpretazioni, e lascia che Robin lo legga.',
-          en: 'Saul shows [[nico-robin|Nico Robin]] and [[tony-tony-chopper|Chopper]] the Harley, a book of Elbaph’s myths and legends. He explains that it is so old and obscure that it can be read in many ways, and lets Robin read it.',
+          it: 'Sauro mostra a [[nico-robin|Nico Robin]] e [[tony-tony-chopper|Chopper]] l’Harley, un libro di miti e leggende di Elbaph. Spiega che la storia è divisa in tre capitoli, e che il terzo racconta il mondo di oggi e quello che deve ancora accadere. Le leggende di Nika, aggiunge, sono sparse in tutto il mondo, e hanno una sola cosa in comune: lui compare sempre ridendo a un certo ritmo, che Sauro si mette a imitare. Poi lascia che Robin lo legga.',
+          en: 'Saul shows [[nico-robin|Nico Robin]] and [[tony-tony-chopper|Chopper]] the Harley, a book of Elbaph’s myths and legends. He explains that the tale comes in three chapters, and that the third describes the world today and what is yet to come. Legends of Nika, he adds, are scattered all over the world, and have one thing in common: he always appears laughing to a certain rhythm, which Saul starts to imitate. Then he lets Robin read it.',
         },
       },
     },
@@ -1807,8 +1836,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'I bambini sonnambuli', en: 'The sleepwalking children' },
         body: {
-          it: 'Quando una creatura con le sembianze di Jörmungandr attacca la Scuola Walrus, [[kiba|Kiba]] la colpisce con il suo martello e Sauro la schianta a terra con un pugno rivestito di Haki. Poi trova [[wolf-elbaph|Wolf]], il maestro di ginnastica, gravemente ferito, e vede i bambini allontanarsi nel sonno, mentre dalla foresta escono le loro paure in carne e ossa. Prova ad afferrare uno dei bambini, ma spine invisibili intorno al piccolo gli trafiggono la mano. Con due scudi cerca di fermarli senza toccarli, ma i bambini si urtano e le spine li pungono; con una corda ne prende al lazo uno, finché non compare un Fenrir, che lui sconfigge. I bambini camminano verso le fiamme, e Sauro implora i pompieri di spegnerle; è [[jinbe|Jinbe]] a farlo appena in tempo. Poi scende [[shepherd-sommers|Shepherd Sommers]], e Sauro viene battuto in un attimo.',
-          en: 'When a creature shaped like Jörmungandr attacks the Walrus School, [[kiba|Kiba]] strikes it with his hammer and Saul smashes it into the ground with a Haki-coated punch. Then he finds [[wolf-elbaph|Wolf]], the gym teacher, badly hurt, and watches the children walk away in their sleep while their fears come out of the forest in the flesh. He tries to grab one of the children, but invisible thorns around the child stab his hand. With two shields he tries to stop them without touching them, but the children bump into each other and the thorns prick them; with a rope he lassoes one, until a Fenrir appears, and he defeats it. The children walk towards the flames, and Saul begs the firefighters to put them out; [[jinbe|Jinbe]] does it just in time. Then [[shepherd-sommers|Shepherd Sommers]] comes down, and Saul is beaten in moments.',
+          it: 'Quando una creatura con le sembianze di Jörmungandr attacca la Scuola Walrus, [[kiba|Kiba]] la colpisce con il suo martello e Sauro la schianta a terra con un pugno rivestito di Haki. Poi trova [[wolf-elbaph|Wolf]], il maestro di ginnastica, gravemente ferito, e vede i bambini allontanarsi nel sonno, mentre dalla foresta escono le loro paure in carne e ossa. Prova ad afferrare uno dei bambini, ma spine invisibili intorno al piccolo gli trafiggono la mano. Prova a fermarli con due scudi e poi con un lazo, finché non compare un Fenrir, che lui sconfigge. I bambini camminano verso le fiamme, e Sauro implora i pompieri di spegnerle; è [[jinbe|Jinbe]] a farlo appena in tempo. Poi scende [[shepherd-sommers|Shepherd Sommers]], e Sauro viene battuto in un attimo.',
+          en: 'When a creature shaped like Jörmungandr attacks the Walrus School, [[kiba|Kiba]] strikes it with his hammer and Saul smashes it into the ground with a Haki-coated punch. Then he finds [[wolf-elbaph|Wolf]], the gym teacher, badly hurt, and watches the children walk away in their sleep while their fears come out of the forest in the flesh. He tries to grab one of the children, but invisible thorns around the child stab his hand. He tries to stop them with two shields, then with a lasso, until a Fenrir appears, and he defeats it. The children walk towards the flames, and Saul begs the firefighters to put them out; [[jinbe|Jinbe]] does it just in time. Then [[shepherd-sommers|Shepherd Sommers]] comes down, and Saul is beaten in moments.',
         },
       },
     },
