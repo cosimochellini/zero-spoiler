@@ -180,7 +180,7 @@ const STORIES = [
   },
   {
     owner: 'shirahoshi',
-    en: 'So as not to be weak',
+    en: 'The promise to take her outside',
     episode: 878,
     chapter: 903,
   },
@@ -207,6 +207,19 @@ describe('the Fish-Man Island leads’ chronicles', () => {
         revealedAtEpisode: episode,
         revealedAtChapter: chapter,
       })
+    },
+  )
+
+  it.each([...new Set(STORIES.map(({ owner }) => owner))])(
+    'lists every story $0 holds',
+    (owner) => {
+      expect(
+        archive
+          .datedOf(recordIn(archive, owner), 'chronicle')
+          .map(({ value }) => value.title.en),
+      ).toStrictEqual(
+        STORIES.filter((story) => story.owner === owner).map(({ en }) => en),
+      )
     },
   )
 })

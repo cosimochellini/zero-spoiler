@@ -1025,7 +1025,10 @@ export const fishManIslandChronicles = {
       episode: 878,
       chapter: 903,
       value: {
-        title: { it: 'Per non essere debole', en: 'So as not to be weak' },
+        title: {
+          it: 'La promessa di portarla fuori',
+          en: 'The promise to take her outside',
+        },
         body: {
           it: 'Le firme per il sogno di sua madre sono abbastanza, e la famiglia reale si prepara al Reverie. Shirahoshi si raggomitola e non vuole salire: [[monkey-d-luffy|Rufy]] le aveva promesso che sarebbe stato lui a portarla nel mondo di fuori. I fratelli insistono, e [[neptune|Nettuno]] dice che lasciarla a casa li farebbe sembrare diffidenti verso gli umani. Alla fine Shirahoshi decide di partire con il padre e i fratelli.',
           en: 'There are enough signatures for her mother’s dream, and the royal family prepares for the Reverie. Shirahoshi curls up and will not go: [[monkey-d-luffy|Luffy]] had promised he would be the one to take her into the outside world. Her brothers insist, and [[neptune|Neptune]] says leaving her behind would make them look as if they did not trust humans. In the end Shirahoshi decides to go with her father and brothers.',
