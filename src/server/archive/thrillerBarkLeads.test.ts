@@ -43,7 +43,7 @@ const STORIES = [
   { owner: 'oars', en: 'Moria in the belly', episode: 370, chapter: 475 },
   { owner: 'oars', en: 'The right arm', episode: 371, chapter: 477 },
   { owner: 'oars', en: 'Only one Luffy', episode: 372, chapter: 479 },
-  { owner: 'oars', en: 'A straight spine', episode: 373, chapter: 480 },
+  { owner: 'oars', en: 'A straight spine', episode: 373, chapter: 481 },
 ]
 
 describe('the Thriller Bark leads’ chronicles', () => {

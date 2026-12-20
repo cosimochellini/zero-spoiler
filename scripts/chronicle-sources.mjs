@@ -4548,7 +4548,7 @@ export const CHRONICLE_SOURCES = {
   'absalom': {
     '343:449': {
       source: 'https://onepiece.fandom.com/wiki/Episode_343',
-      note: 'Threshold entry. Chapter 446 (pages 14–17) and episode 341: the invisible man pins Nami in the bath and calls her his bride, Usopp and Chopper burst in, Chopper smells him out, Usopp attacks and he escapes. Chapter 447 (page 7) and episode 341: Absalom wants Nami as his bride, Hogback refuses because of her bounty, and the crew’s bounties come in with Luffy’s 300,000,000. Chapter 449 (pages 10–11, 17) and episode 343: Absalom calls the soldier zombies out of the graves, becomes visible, they chant his name and call him a pervert, and he sends them after the Straw Hats. Hogback opens at chapter 452, so he stays “the doctor”. Nami’s kick (anime) and the Gunpowder Star (manga) are left out. The events end in chapter 449. https://onepiece.fandom.com/wiki/Chapter_449',
+      note: 'Threshold entry. Chapter 444 (pages 9–13) and episode 339 (Absalom Qref name=First): an unseen being drops the Sunny’s anchor, stretches Luffy’s face, takes one of Zoro’s swords, throws Sanji back aboard and goes for Robin, growling like a beast (the beast sounds are in both summaries); added after the independent verifier (#2133). Chapter 446 (pages 14–17) and episode 341: the invisible man pins Nami in the bath and calls her his bride, Usopp and Chopper burst in, Chopper smells him out, Usopp attacks and he escapes. Chapter 447 (page 7) and episode 341, Absalom asking Hogback for Nami, is left to Hogback’s 344 story to make room. Chapter 449 (pages 10–11, 17) and episode 343: Absalom calls the soldier zombies out of the graves, becomes visible, they chant his name and call him a pervert, and he sends them after the Straw Hats. Hogback opens at chapter 452, so he stays “the doctor”. Nami’s kick (anime), the Gunpowder Star (manga) and the licking of Robin (told as a grab in the manga summary) are left out. The events end in chapter 449. https://onepiece.fandom.com/wiki/Chapter_449',
     },
     '347:453': {
       source: 'https://onepiece.fandom.com/wiki/Episode_347',
@@ -4630,9 +4630,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_372',
       note: 'Chapters 478–479 and episode 372: Zoro’s slash at the right arm and the building, Usopp’s salt and the shadow starting out, Moria’s shadow throwing it back, the stamps on Usopp and Nami, Nightmare Luffy saving them, the blocked Rifle and “only one Luffy”, the sword cut, the Pistol on Moria, the Storm, the shadows leaving Luffy and Lola cheering. Throwing Oars by the hair (anime) is left out, and the hundred shadows are not counted. https://onepiece.fandom.com/wiki/Chapter_479',
     },
-    '373:480': {
+    '373:481': {
       source: 'https://onepiece.fandom.com/wiki/Episode_373',
-      note: 'Chapter 480 (pages 4–19) and episode 373: Oars stands again, Brook carries Luffy up the mast, Nami’s rain, the frozen legs, the rudder chain, Zoro and Sanji straightening the spine, Chopper’s explanation, the Gigant Bazooka and the fall. The useless right arm (manga) is left out, and Moria’s Shadow’s Asgard taking the shadow back (chapter 481) is not told. https://onepiece.fandom.com/wiki/Chapter_480',
+      note: 'Chapter 480 (pages 4–19) and episode 373: Oars stands again, Brook carries Luffy up the mast, Nami’s rain, the frozen legs, the rudder chain, Zoro and Sanji straightening the spine, Chopper’s explanation, the Gigant Bazooka and the fall. Chapter 481 (pages 4 and 12) and episode 373 (Oars Qref name=c481): Oars cannot move, and Moria, swelling with the shadows of Shadow’s Asgard, takes Luffy’s shadow back out of him, leaving the body lifeless. Added after the independent verifier (#2133). The useless right arm (manga) is left out. https://onepiece.fandom.com/wiki/Chapter_481',
     },
   },
 }

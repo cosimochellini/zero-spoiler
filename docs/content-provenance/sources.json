@@ -3282,6 +3282,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2131684",
       "contentSha256": "3ff170b71463d810fbf2dee52815690e8c8c308742fc54324c1edb303a820976"
     },
+    "en-Chapter_444.json": {
+      "locale": "en",
+      "title": "Chapter 444",
+      "revision": 2131685,
+      "revisionDate": "2026-09-05T16:59:08Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_444",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2131685",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2131685",
+      "contentSha256": "9c6f47931d4cf8088f69873c8b4735fe7c27ad3e4350c4f5be6a09ac720892e8"
+    },
     "en-Chapter_445.json": {
       "locale": "en",
       "title": "Chapter 445",
