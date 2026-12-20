@@ -108,6 +108,60 @@ const TWO_EMPERORS = {
   },
 } satisfies Dated<Story>
 
+/** Toki sends the retainers into the future: Kozuki Hiyori, Kin’emon, Momonosuke. */
+export const GIRL_IN_FIRE = {
+  episode: 910,
+  value: {
+    title: {
+      it: 'La bambina rimasta nel fuoco',
+      en: 'The girl left in the fire',
+    },
+    body: {
+      it: 'Vent’anni fa, dopo l’esecuzione del loro signore nella capitale, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] e [[kiku|Kiku]] si aprono la strada a colpi di spada fin dentro il castello a cui [[kaido|Kaido]] ha dato fuoco. Dentro trovano Momonosuke, la sua sorellina Hiyori e la loro madre, intrappolati dalle fiamme. La madre non vuole andarsene: viene da un passato lontanissimo, dice, e qui il suo viaggio finisce; i samurai devono invece andare avanti, nel futuro, e badare a Momonosuke. Lui la supplica di lasciarlo con lei. Poi il fuoco sparisce, e con lui il castello: i cinque si ritrovano a Kuri accanto alle proprie vecchie tombe, a chiamare la madre e Hiyori.',
+      en: 'Twenty years ago, after their lord’s execution in the capital, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] and [[kiku|Kiku]] cut their way into the castle [[kaido|Kaido]] has set on fire. Inside they find Momonosuke, his little sister Hiyori and their mother, trapped by the flames. Their mother will not leave: she has come from far in the past, she says, and her journey ends here; the samurai are to go forward into the future instead, and look after Momonosuke. He begs to stay with her. Then the fire is gone, and so is the castle: the five of them stand in Kuri beside their own old graves, calling for her mother and for Hiyori.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Oden cuts down the Mountain God and is banished: Kozuki Oden, Kin’emon. */
+export const MOUNTAIN_GOD = {
+  episode: 961,
+  chapter: 961,
+  value: {
+    title: { it: 'Il dio della montagna', en: 'The Mountain God' },
+    body: {
+      it: 'Il cinghiale gigante, il dio della montagna, ha inghiottito [[tsurujo|O-Tsuru]], e Kin’emon lo attacca a viso aperto, solo per essere scagliato a terra. Oden si avvicina con il cucciolo e taglia in due la bestia. La colpa ricade su di lui, e gli arriva l’avviso di suo padre: è ripudiato ed esiliato dalla capitale. Oden se ne va, e Kin’emon e [[denjiro|Denjiro]] decidono di seguirlo. La loro prima tappa è Hakumai, dove il daimyo [[shimotsuki-yasuie|Yasuie]] ha un nuovo servitore: [[kurozumi-orochi|Orochi]].',
+      en: 'The giant boar, the Mountain God, has swallowed [[tsurujo|Tsuru]], and Kin’emon attacks it head on, only to be smashed into the ground. Oden walks up with the cub and cuts the beast in two. The blame falls on him, and his father’s notice reaches him: he is disowned and banished from the capital. Oden leaves, and Kin’emon and [[denjiro|Denjiro]] decide to follow him. Their first stop is Hakumai, where the daimyo [[shimotsuki-yasuie|Yasuie]] has a new servant: [[kurozumi-orochi|Orochi]].',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Kiku loses her arm on the roof: Kiku, Kin’emon. */
+export const LEFT_ARM = {
+  episode: 1006,
+  chapter: 994,
+  value: {
+    title: { it: 'Il braccio sinistro', en: 'Her left arm' },
+    body: {
+      it: 'Sul tetto della fortezza i Nove Foderi Rossi colpiscono [[kaido|Kaido]] tutti insieme e riaprono la cicatrice che gli aveva lasciato [[kozuki-oden|Oden]]. Kaido crolla, poi si rialza. Una raffica delle sue lame di vento li travolge, e Kiku perde il braccio sinistro. [[izo|Izo]] le fascia la ferita, Kin’emon la cauterizza con la sua spada di fuoco, e lei si rimette in piedi per continuare a combattere.',
+      en: 'On the roof of the keep the Nine Red Scabbards strike [[kaido|Kaido]] all together and reopen the scar [[kozuki-oden|Oden]] left on him. Kaido goes down, then gets up again. A blast of his wind blades cuts through them, and Kiku loses her left arm. [[izo|Izo]] binds the wound, Kin’emon seals it with his flaming sword, and she gets back on her feet to fight on.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Kanjuro returns with Oden’s face: Kiku, Kin’emon. */
+export const ODEN_FACE = {
+  episode: 1035,
+  chapter: 1014,
+  value: {
+    title: { it: 'Il volto di Oden', en: 'Oden’s face' },
+    body: {
+      it: '[[kanjuro|Kanjuro]] non è morto. Torna con il volto e la voce di [[kozuki-oden|Oden]], e [[momonosuke|Momonosuke]] e [[shinobu|Shinobu]] ci cascano. Kiku e Kin’emon no: Kiku lo chiama impostore e si lancia contro di lui, maledicendolo per quello che ha fatto ad [[ashura-doji|Ashura Doji]]. All’ultimo istante, però, il ricordo di Oden le ferma la lama, e Kanjuro la trafigge. Kiku cade, e Kin’emon abbatte Kanjuro.',
+      en: '[[kanjuro|Kanjuro]] is not dead. He comes back with [[kozuki-oden|Oden]]’s face and voice, and [[momonosuke|Momonosuke]] and [[shinobu|Shinobu]] are taken in. Kiku and Kin’emon are not: Kiku calls him an impostor and charges, cursing him for what he did to [[ashura-doji|Ashura Doji]]. At the last moment, though, the memory of Oden stops her blade, and Kanjuro runs her through. Kiku falls, and Kin’emon cuts Kanjuro down.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** The dated stories for the characters the Wano Country saga introduces. */
 export const wanoChronicles = {
   'tsurujo': [
@@ -532,19 +586,7 @@ export const wanoChronicles = {
     },
   ],
   'kozuki-hiyori': [
-    {
-      episode: 910,
-      value: {
-        title: {
-          it: 'La bambina rimasta nel fuoco',
-          en: 'The girl left in the fire',
-        },
-        body: {
-          it: 'Vent’anni fa, dopo l’esecuzione del loro signore nella capitale, [[kinemon|Kin’emon]], [[kanjuro|Kanjuro]], [[raizo|Raizo]] e [[kiku|Kiku]] si aprono la strada a colpi di spada fin dentro il castello a cui [[kaido|Kaido]] ha dato fuoco. Dentro trovano [[momonosuke|Momonosuke]], la sua sorellina Hiyori e la loro madre, intrappolati dalle fiamme. La madre non vuole andarsene: viene da un passato lontanissimo, dice, e qui il suo viaggio finisce; i samurai devono invece andare avanti, nel futuro, e badare a Momonosuke. Lui la supplica di lasciarlo con lei. Poi il fuoco sparisce, e con lui il castello: i cinque si ritrovano a Kuri accanto alle proprie vecchie tombe, a chiamare la madre e Hiyori.',
-          en: 'Twenty years ago, after their lord’s execution in the capital, [[kinemon|Kin’emon]], [[kanjuro|Kanjuro]], [[raizo|Raizo]] and [[kiku|Kiku]] cut their way into the castle [[kaido|Kaido]] has set on fire. Inside they find [[momonosuke|Momonosuke]], his little sister Hiyori and their mother, trapped by the flames. Their mother will not leave: she has come from far in the past, she says, and her journey ends here; the samurai are to go forward into the future instead, and look after Momonosuke. He begs to stay with her. Then the fire is gone, and so is the castle: the five of them stand in Kuri beside their own old graves, calling for her mother and for Hiyori.',
-        },
-      },
-    },
+    GIRL_IN_FIRE,
     {
       episode: 935,
       chapter: 943,
@@ -983,28 +1025,8 @@ export const wanoChronicles = {
         },
       },
     },
-    {
-      episode: 1006,
-      chapter: 994,
-      value: {
-        title: { it: 'Il braccio sinistro', en: 'Her left arm' },
-        body: {
-          it: 'Sul tetto della fortezza i Nove Foderi Rossi colpiscono [[kaido|Kaido]] tutti insieme e riaprono la cicatrice che gli aveva lasciato [[kozuki-oden|Oden]]. Kaido crolla, poi si rialza. Una raffica delle sue lame di vento li travolge, e Kiku perde il braccio sinistro. [[izo|Izo]] le fascia la ferita, [[kinemon|Kin’emon]] la cauterizza con la sua spada di fuoco, e lei si rimette in piedi per continuare a combattere.',
-          en: 'On the roof of the keep the Nine Red Scabbards strike [[kaido|Kaido]] all together and reopen the scar [[kozuki-oden|Oden]] left on him. Kaido goes down, then gets up again. A blast of his wind blades cuts through them, and Kiku loses her left arm. [[izo|Izo]] binds the wound, [[kinemon|Kin’emon]] seals it with his flaming sword, and she gets back on her feet to fight on.',
-        },
-      },
-    },
-    {
-      episode: 1035,
-      chapter: 1014,
-      value: {
-        title: { it: 'Il volto di Oden', en: 'Oden’s face' },
-        body: {
-          it: '[[kanjuro|Kanjuro]] non è morto. Torna con il volto e la voce di [[kozuki-oden|Oden]], e [[momonosuke|Momonosuke]] e [[shinobu|Shinobu]] ci cascano. Kiku e [[kinemon|Kin’emon]] no: Kiku lo chiama impostore e si lancia contro di lui, maledicendolo per quello che ha fatto ad [[ashura-doji|Ashura Doji]]. All’ultimo istante, però, il ricordo di Oden le ferma la lama, e Kanjuro la trafigge. Kiku cade, e Kin’emon abbatte Kanjuro.',
-          en: '[[kanjuro|Kanjuro]] is not dead. He comes back with [[kozuki-oden|Oden]]’s face and voice, and [[momonosuke|Momonosuke]] and [[shinobu|Shinobu]] are taken in. Kiku and [[kinemon|Kin’emon]] are not: Kiku calls him an impostor and charges, cursing him for what he did to [[ashura-doji|Ashura Doji]]. At the last moment, though, the memory of Oden stops her blade, and Kanjuro runs her through. Kiku falls, and Kin’emon cuts Kanjuro down.',
-        },
-      },
-    },
+    LEFT_ARM,
+    ODEN_FACE,
   ],
   'hyogoro': [
     {
@@ -1068,17 +1090,7 @@ export const wanoChronicles = {
         },
       },
     },
-    {
-      episode: 961,
-      chapter: 961,
-      value: {
-        title: { it: 'Il dio della montagna', en: 'The Mountain God' },
-        body: {
-          it: 'Il cinghiale gigante, il dio della montagna, ha inghiottito [[tsurujo|O-Tsuru]], e [[kinemon|Kin’emon]] lo attacca a viso aperto, solo per essere scagliato a terra. Oden si avvicina con il cucciolo e taglia in due la bestia. La colpa ricade su di lui, e gli arriva l’avviso di suo padre: è ripudiato ed esiliato dalla capitale. Oden se ne va, e Kin’emon e [[denjiro|Denjiro]] decidono di seguirlo. La loro prima tappa è Hakumai, dove il daimyo [[shimotsuki-yasuie|Yasuie]] ha un nuovo servitore: [[kurozumi-orochi|Orochi]].',
-          en: 'The giant boar, the Mountain God, has swallowed [[tsurujo|Tsuru]], and [[kinemon|Kin’emon]] attacks it head on, only to be smashed into the ground. Oden walks up with the cub and cuts the beast in two. The blame falls on him, and his father’s notice reaches him: he is disowned and banished from the capital. Oden leaves, and Kin’emon and [[denjiro|Denjiro]] decide to follow him. Their first stop is Hakumai, where the daimyo [[shimotsuki-yasuie|Yasuie]] has a new servant: [[kurozumi-orochi|Orochi]].',
-        },
-      },
-    },
+    MOUNTAIN_GOD,
     {
       episode: 962,
       chapter: 962,

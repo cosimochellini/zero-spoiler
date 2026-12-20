@@ -986,6 +986,7 @@ export const dressrosa: OnePieceSaga = {
     // not been given; the line comes back when the story gives it.
     'kinemon': {
       relationships: dressrosaRelationships.kinemon,
+      chronicle: dressrosaChronicles.kinemon,
       role: { it: 'Samurai di Wano', en: 'Samurai of Wano' },
       log: {
         it: 'È stato tagliato in tre, e la testa, il busto e le gambe finiscono in angoli diversi dell’isola. Non sopporta i pirati e glielo dice in faccia, poi si inginocchia per ringraziare chi gli riporta il busto. Con la spada taglia anche le fiamme, ed è venuto sull’isola per suo figlio, senza il quale non intende ripartire.',
@@ -1047,6 +1048,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'caesar-clown': {
       relationships: dressrosaRelationships['caesar-clown'],
+      chronicle: dressrosaChronicles['caesar-clown'],
       role: { it: 'Scienziato di Punk Hazard', en: 'Scientist of Punk Hazard' },
       log: {
         it: 'I suoi uomini lo chiamano Maestro, e lui dà gli ordini dal laboratorio sotto forma di gas. Quando i marine della G-5 si fanno strada fino all’isola, fa nascondere le navi ormeggiate davanti e si rifiuta di farsi vedere. Smoker trova le lettere CC su una nave nascosta accanto al laboratorio e fa il suo nome: uno scienziato che un tempo lavorava con Vegapunk.',
@@ -1097,6 +1099,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'monet': {
       relationships: dressrosaRelationships.monet,
+      chronicle: dressrosaChronicles.monet,
       role: [
         {
           episode: 587,
@@ -1148,6 +1151,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'vergo': {
       relationships: dressrosaRelationships.vergo,
+      chronicle: dressrosaChronicles.vergo,
       role: [
         {
           episode: 598,
@@ -1195,6 +1199,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'momonosuke': {
       relationships: dressrosaRelationships.momonosuke,
+      chronicle: dressrosaChronicles.momonosuke,
       role: [
         {
           episode: 609,
@@ -1486,6 +1491,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'trebol': {
       relationships: dressrosaRelationships.trebol,
+      chronicle: dressrosaChronicles.trebol,
       role: DONQUIXOTE_MEMBER_ROLE,
       log: {
         it: 'Non si stacca mai dal fianco del suo capo e lo asseconda in tutto, con una risata che somiglia a un raschio. Il suo corpo produce un muco che invischia chiunque lo tocchi e che indurisce fino a diventare una gabbia. Agli altri della famiglia parla come un vecchio zio, e non è chiaro quanto di quella bonarietà sia recitato.',
@@ -1989,6 +1995,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'sugar': {
       relationships: dressrosaRelationships.sugar,
+      chronicle: dressrosaChronicles.sugar,
       role: DONQUIXOTE_MEMBER_ROLE,
       log: {
         it: 'Siede accanto a Do Flamingo fuori dal palazzo e mangia acini d’uva dalle dita mentre Baby 5 lo attacca. Quando lui lascia il palazzo, va a cercarlo e dice a Lao G che la sua stanza è vuota e la finestra spalancata.',
@@ -2019,6 +2026,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'diamante': {
       relationships: dressrosaRelationships.diamante,
+      chronicle: dressrosaChronicles.diamante,
       role: DONQUIXOTE_MEMBER_ROLE,
       log: {
         it: 'Do Flamingo gli lascia in custodia il frutto del diavolo che è il premio del torneo del colosseo. Quando il torneo va in onda, l’annunciatore lo presenta per ultimo, dopo altri quattro membri della famiglia, come l’eroe del colosseo.',
@@ -2061,6 +2069,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'pica': {
       relationships: dressrosaRelationships.pica,
+      chronicle: dressrosaChronicles.pica,
       role: DONQUIXOTE_MEMBER_ROLE,
       log: {
         it: 'Siede a palazzo con Diamante e Trebol mentre Do Flamingo affida a Diamante il premio del colosseo. I seggi dei membri più vicini della famiglia sono segnati con i semi delle carte, e il suo è quello di picche. Resta nell’ombra e non dice niente.',
@@ -2519,6 +2528,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'donquixote-rosinante': {
       relationships: dressrosaRelationships['donquixote-rosinante'],
+      chronicle: dressrosaChronicles['donquixote-rosinante'],
       role: {
         it: 'Corazon dei Pirati di Donquijote',
         en: 'Corazon of the Donquixote Pirates',
