@@ -391,7 +391,8 @@ describe('the slice of the archive a page is given', () => {
 
   it('leaves the Colosseum line-up out of who matters at Dressrosa', () => {
     // Every Colosseum story names the whole line-up, so on mentions alone
-    // the Funk brothers and the bounty hunters outranked Law.
+    // the Funk brothers and the bounty hunters outranked Law. Trebol, whose
+    // own stories reach this far (#2135), now ranks third, and Law stays in.
     const home = homePage({ mode: 'season', season: 17, episode: 63 }, 'en')
     const cast = home.cast.map((character) => character.id)
     const colosseum = new Set([
@@ -406,8 +407,9 @@ describe('the slice of the archive a page is given', () => {
     expect(cast.slice(0, 3)).toStrictEqual([
       'monkey-d-luffy',
       'donquixote-doflamingo',
-      'trafalgar-law',
+      'trebol',
     ])
+    expect(cast).toContain('trafalgar-law')
     expect(cast.filter((id) => colosseum.has(id))).toStrictEqual([])
   })
 
