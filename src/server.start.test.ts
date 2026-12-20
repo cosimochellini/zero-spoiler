@@ -44,6 +44,14 @@ describe('the Worker entry and its request middlewares', () => {
     expect(response.headers.get('set-cookie')).toContain('650')
   })
 
+  it('lets an address-bar navigation through: the CSRF check is for server functions', async () => {
+    const response = await fetchPage('/one-piece/en', {
+      headers: { 'sec-fetch-site': 'none' },
+    })
+
+    expect(response.status).not.toBe(403)
+  })
+
   it('refuses a server function called from another site', async () => {
     const response = await fetchPage(`${SERVER_FN_BASE}/any`, {
       method: 'POST',

@@ -130,8 +130,8 @@ function outlineOf(container: HTMLElement): SVGPathElement {
 }
 
 /**
- * jsdom's pointer capture throws for a pointer it never saw pressed, and
- * fireEvent presses none; the frame takes the pointer once it drags.
+ * jsdom's setPointerCapture accepts only pointer 1, its mouse, and throws for
+ * the other ids these tests use; the frame takes the pointer once it drags.
  */
 function stubPointerCapture(): void {
   Object.defineProperty(HTMLElement.prototype, 'setPointerCapture', {

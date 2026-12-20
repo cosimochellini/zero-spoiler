@@ -3,8 +3,8 @@
 ## Setup
 
 Use Node from `.nvmrc` and npm from `package.json`, then `npm ci` and
-`npm run dev`. Keep optional dependencies: fallow and impeccable's detector each
-arrive as the optional package of your platform.
+`npm run dev`. Keep optional dependencies: fallow, impeccable's detector and
+TypeScript 7 each arrive as the optional package of your platform.
 
 `.npmrc` sets `engine-strict`, so `npm ci` refuses a Node or npm older than
 `engines`. A Node install ships an older npm, so give each new `.nvmrc` Node the

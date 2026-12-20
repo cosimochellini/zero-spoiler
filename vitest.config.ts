@@ -87,7 +87,7 @@ const config = defineConfig({
         plugins: [
           stylexForTests,
           tanstackStart({
-            // Three tests sit in src/routes without the `-` prefix; the route
+            // Five tests sit in src/routes without the `-` prefix; the route
             // generator, which runs once as Vitest starts, would warn that
             // they export no Route.
             router: { routeFileIgnorePattern: String.raw`\.test\.tsx?$` },
