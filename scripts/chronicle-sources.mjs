@@ -4713,7 +4713,7 @@ export const CHRONICLE_SOURCES = {
     },
     '558:637': {
       source: 'https://onepiece.fandom.com/wiki/Episode_558',
-      note: 'Chapter 637 and episode 558: Noah at the bubble, Wadatsumi falling from the ship and begging Decken to stop it since his foot slipped, Hody annoyed that Noah was not part of the plan, Wadatsumi to be sacrificed, Shirahoshi offering her life, Hody realising the betrayal, the knife below her shoulder. https://onepiece.fandom.com/wiki/Chapter_637',
+      note: 'Chapter 637 and episode 558: Noah at the bubble, Wadatsumi falling from the ship and begging Decken to stop it since his foot slipped, Hody annoyed that Noah was not part of the plan, Wadatsumi to be sacrificed, Shirahoshi offering her life, Hody realising the betrayal, the knife just below her shoulder. https://onepiece.fandom.com/wiki/Chapter_637',
     },
     '561:640': {
       source: 'https://onepiece.fandom.com/wiki/Episode_561',
@@ -4867,7 +4867,7 @@ export const CHRONICLE_SOURCES = {
     },
     '559:638': {
       source: 'https://onepiece.fandom.com/wiki/Episode_559',
-      note: 'Chapters 637–638 and episodes 558–559: she offers her life, the knife in the shoulder, flight through the palace gateway, Decken refused again, the brothers blocking the knives and telling her to make for the trenches. https://onepiece.fandom.com/wiki/Chapter_638',
+      note: 'Chapters 637–638 and episodes 558–559: she offers her life, the knife just below her shoulder, flight through the palace gateway, Decken refused again, the brothers blocking the knives and telling her to make for the trenches. https://onepiece.fandom.com/wiki/Chapter_638',
     },
     '564:644': {
       source: 'https://onepiece.fandom.com/wiki/Episode_564',
