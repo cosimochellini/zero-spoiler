@@ -2110,7 +2110,13 @@ export const eastBlue: OnePieceSaga = {
         it: 'È il vice-cuoco del Baratie, un ristorante in mezzo al mare, e oltre a cucinare serve ai tavoli. Fa il galante con le donne che ci cenano. Chi spreca il cibo che ha cucinato non trova in lui nessuna pazienza.',
         en: 'He is the sous-chef of the Baratie, a restaurant in the middle of the sea, and he waits at its tables as well as cooking. He flirts with the women who dine there. Whoever wastes the food he has cooked gets no patience from him at all.',
       },
-      status: [{ episode: 20, value: 'alive' }],
+      status: [
+        { episode: 20, value: 'alive' },
+        // Episode 1011 adapts chapter 997: caught in Black Maria's web trap.
+        { episode: 1011, chapter: 997, value: 'captured' },
+        // Episode 1021 adapts chapter 1005: Brook frees him from the webs.
+        { episode: 1021, chapter: 1005, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 20,
