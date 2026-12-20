@@ -476,6 +476,7 @@ export const fishManIsland: OnePieceSaga = {
   dossiers: {
     'caribou': {
       relationships: fishManIslandRelationships.caribou,
+      chronicle: fishManIslandChronicles.caribou,
       role: {
         it: 'Capitano dei Pirati di Caribou',
         en: 'Captain of the Caribou Pirates',
@@ -679,6 +680,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'vander-decken-ix': {
       relationships: fishManIslandRelationships['vander-decken-ix'],
+      chronicle: fishManIslandChronicles['vander-decken-ix'],
       role: {
         it: 'Capitano dell’Olandese Volante',
         en: 'Captain of the Flying Dutchman',
@@ -785,6 +787,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'hody-jones': {
       relationships: fishManIslandRelationships['hody-jones'],
+      chronicle: fishManIslandChronicles['hody-jones'],
       role: {
         it: 'Capitano dei Nuovi Pirati Uomini-Pesce',
         en: 'Captain of the New Fish-Man Pirates',
@@ -828,6 +831,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'neptune': {
       relationships: fishManIslandRelationships.neptune,
+      chronicle: fishManIslandChronicles.neptune,
       role: { it: 'Re del Regno di Ryugu', en: 'King of the Ryugu Kingdom' },
       log: {
         it: 'Scende dal palazzo in groppa alla sua balena, senza guardie, e nella piazza la gente non lo ha mai visto di persona. Arrivando grida il proprio nome. È venuto per gli umani che lo squalo Megalo gli indica, e li invita al Palazzo di Ryugu.',
@@ -953,6 +957,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'shirahoshi': {
       relationships: fishManIslandRelationships.shirahoshi,
+      chronicle: fishManIslandChronicles.shirahoshi,
       role: {
         it: 'Principessa del Regno di Ryugu',
         en: 'Princess of the Ryugu Kingdom',
@@ -1251,6 +1256,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'fisher-tiger': {
       relationships: fishManIslandRelationships['fisher-tiger'],
+      chronicle: fishManIslandChronicles['fisher-tiger'],
       role: {
         it: 'Capitano dei Pirati del Sole',
         en: 'Captain of the Sun Pirates',
