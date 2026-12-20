@@ -5478,9 +5478,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_275',
       note: 'Chapter 392 and episode 275: the giant on the beach, water, the hurt leg, the raft, the secret, Robin alone, the laugh. His Marine past is anime-only here (episode 275). https://onepiece.fandom.com/wiki/Chapter_392',
     },
-    '276:393': {
+    '276:394': {
       source: 'https://onepiece.fandom.com/wiki/Episode_276',
-      note: 'Chapter 393 and episode 276 (Saul’s page cites both): the shipwreck, the four days, Olvia’s daughter, the warning. How he freed Olvia is left out. https://onepiece.fandom.com/wiki/Chapter_393',
+      note: 'Chapter 393 and episode 276 (Saul’s page cites both): the shipwreck, the four days, Olvia’s daughter, the warning. How he freed Olvia is left out. The story declares chapter 394, one past its events: the Enies Lobby arc page keeps Olvia for a chapter reader at 394, where she reaches the Tree of Knowledge and the Spandine scene opens (`arcStories.test.ts`). https://onepiece.fandom.com/wiki/Chapter_393',
     },
     '278:397': {
       source: 'https://onepiece.fandom.com/wiki/Episode_278',

@@ -178,7 +178,7 @@ const STORIES = [
     owner: 'jaguar-d-saul',
     en: 'Olvia’s daughter',
     episode: 276,
-    chapter: 393,
+    chapter: 394,
   },
   { owner: 'jaguar-d-saul', en: 'Friends at sea', episode: 278, chapter: 397 },
   { owner: 'jaguar-d-saul', en: 'Robin again', episode: 1165, chapter: 1135 },

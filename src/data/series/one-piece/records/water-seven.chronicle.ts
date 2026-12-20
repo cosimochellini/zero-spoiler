@@ -1788,7 +1788,7 @@ export const waterSevenChronicles = {
     },
     {
       episode: 276,
-      chapter: 393,
+      chapter: 394,
       value: {
         title: { it: 'La figlia di Olvia', en: 'Olvia’s daughter' },
         body: {
