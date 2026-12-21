@@ -2263,7 +2263,7 @@ export const wholeCakeChronicles = {
       episode: 1051,
       chapter: 1026,
       value: {
-        title: { it: 'Torna la luna', en: 'The moon comes back' },
+        title: { it: 'Duello nel castello', en: 'The duel in the castle' },
         body: {
           it: 'Bendato, Jack va a uccidere i samurai di persona. Li trova nel castello, e [[inuarashi|Cane-tempesta]] resta indietro da solo ad affrontarlo perché gli altri possano andare avanti. Al chiuso la luna non si vede, e all’inizio è Jack ad avere la meglio. Poi Cane-tempesta lo scaraventa attraverso un muro, in una parte del castello rimasta senza tetto, e alla luce della luna il duca assume la forma Sulong. Quando le nuvole coprono la luna, torna normale e Jack ribalta il combattimento. Ma quando [[monkey-d-luffy|Rufy]] e [[kaido|Kaido]] si affrontano, l’urto squarcia le nuvole. Di nuovo in forma Sulong, Cane-tempesta colpisce Jack con lo Stile a una spada di Oden, e Jack crolla privo di sensi.',
           en: 'Bandaged, Jack goes to kill the samurai himself. He finds them in the castle, and [[inuarashi|Inuarashi]] stays behind alone to face him so that the others can go on. Indoors there is no moon, and at first Jack has the upper hand. Then Inuarashi throws him through a wall into a part of the castle whose roof is gone, and in the moonlight the duke changes into his Sulong form. When clouds cover the moon, Inuarashi changes back and Jack turns the fight around. But the clash between [[monkey-d-luffy|Luffy]] and [[kaido|Kaido]] tears the clouds open. Back in his Sulong form, Inuarashi strikes Jack with Oden One Sword Style, and Jack goes down unconscious.',

@@ -32,6 +32,7 @@ import {
   opHomePage as homePage,
   opLandingPage as landingPage,
   opOnboardingPage as onboardingPage,
+  OP_ARCHIVE,
   opPeekCharacter as peekCharacter,
   opPlacePage as placePage,
   opPlacesPage as placesPage,
@@ -40,8 +41,9 @@ import {
 } from '~/test/archive'
 import { saysNothing } from '~/test/fog'
 
+import { homePage as homeOf } from './home.server'
 import { characterOf, recordOf, searchableOf } from './project.server'
-import type { Reader } from './reader.server'
+import { readerFor as coreReaderFor, type Reader } from './reader.server'
 
 /** The drawings by any record's id, as the archive hands them out. */
 const DRAWN: Drawings = DRAWINGS
@@ -433,6 +435,20 @@ describe('the slice of the archive a page is given', () => {
       'monkey-d-luffy',
       'sanji',
       'carrot',
+    ])
+  })
+
+  it('falls back to the arc’s leads first met when its stories name none', () => {
+    // No real bookmark reaches a non-empty fallback since #2136 told the Zou
+    // leads' stories, so the same archive without stories stands in for one.
+    const storyless = { ...OP_ARCHIVE, stories: [] }
+    const home = homeOf(coreReaderFor(storyless, ep(754), 'en'))
+
+    expect(home.saga.id).toBe('zou-arc')
+    expect(home.stories).toStrictEqual([])
+    expect(home.cast.map((character) => character.id)).toStrictEqual([
+      'carrot',
+      'wanda',
     ])
   })
 

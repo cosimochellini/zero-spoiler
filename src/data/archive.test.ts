@@ -716,6 +716,32 @@ describe.each(LOADED_SERIES)(
   },
 )
 
+/** A filed story, as the archive lists them. */
+type Filed = SeriesArchive['stories'][number]
+
+/** The words of a story's English text, its markers reduced to their names. */
+function wordsOf({ story }: Filed): Set<string> {
+  return new Set(
+    story.body.en
+      .replaceAll(/\[\[[\w-]+\|/gu, '')
+      .toLowerCase()
+      .split(/[^\p{L}’]+/u)
+      .filter(Boolean),
+  )
+}
+
+/** Two stories under one key tell the same scene: see the test below. */
+function sameScene(one: Filed, other: Filed): boolean {
+  const linked =
+    markedIds(one.story.body.en).includes(other.character.id)
+    || markedIds(other.story.body.en).includes(one.character.id)
+  const [a, b] = [wordsOf(one), wordsOf(other)]
+  const shared = [...a].filter((word) => b.has(word)).length
+  const overlap = shared / (a.size + b.size - shared)
+
+  return linked || overlap >= 0.75
+}
+
 describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive }) => {
   const STORIES = archive.characters.flatMap((character) =>
     archive
@@ -751,6 +777,36 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive }) => {
     }
 
     expect(episodes.toSorted(byNumber())).toStrictEqual(episodes)
+  })
+
+  it('tells one scene under each gate and English title', () => {
+    // An arc page merges stories that share a gate, a source and an English
+    // title into one event (`eventsOf`), so two different scenes under one
+    // such key would show only the first (#2136). Stories that share a key
+    // must be one scene: one names the other's subject (each side of it), or
+    // one is a copy of the other with the owner's name changed.
+    // ponytail: word overlap stands in for "a copy"; compare the texts with
+    // the owners' names masked if a real copy ever falls below it.
+    const byKey = new Map<string, Filed[]>()
+    for (const filed of archive.stories) {
+      const { gate, story } = filed
+      const key = `${String(gate.revealedAtEpisode)}:${String(gate.revealedAtChapter)}:${gate.source ?? ''}:${story.title.en}`
+      byKey.set(key, [...(byKey.get(key) ?? []), filed])
+    }
+    const clashes: string[] = []
+    for (const [key, filed] of byKey) {
+      for (const one of filed) {
+        const others = filed.filter((other) => other !== one)
+        if (
+          others.length > 0
+          && others.every((other) => !sameScene(one, other))
+        ) {
+          clashes.push(`${one.character.id} @ ${key}`)
+        }
+      }
+    }
+
+    expect(clashes).toStrictEqual([])
   })
 
   it('opens every chronicle at the episode the character is filed at', () => {

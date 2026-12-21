@@ -520,7 +520,7 @@ const STORIES = [
   { owner: 'jack', en: 'At the bottom of the sea', episode: 779, chapter: 824 },
   { owner: 'jack', en: 'A storm over Kuri', episode: 912, chapter: 921 },
   { owner: 'jack', en: 'Kaido steps in', episode: 1003, chapter: 991 },
-  { owner: 'jack', en: 'The moon comes back', episode: 1051, chapter: 1026 },
+  { owner: 'jack', en: 'The duel in the castle', episode: 1051, chapter: 1026 },
   { owner: 'raizo', en: 'Not what they pictured', episode: 768, chapter: 824 },
   { owner: 'raizo', en: 'Ninja arts', episode: 769, chapter: 824 },
   { owner: 'raizo', en: 'A voice from the cell', episode: 931, chapter: 935 },
