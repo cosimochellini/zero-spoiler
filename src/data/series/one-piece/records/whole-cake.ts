@@ -1334,7 +1334,7 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [
         { episode: 796, value: 'alive' },
-        // Episode 1093 shows Kuzan freezing Cracker with Chocolat Town. The
+        // Episode 1093 shows Kuzan freezing Cracker. The
         // cover story names Kuzan and Van Augur as the raiders in chapter
         // 1064 (#2136); the story never thaws him.
         { episode: 1093, chapter: 1064, value: 'unknown' },

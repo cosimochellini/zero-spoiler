@@ -1194,8 +1194,8 @@ export const wholeCakeChronicles = {
           en: 'What an Emperor’s crew means',
         },
         body: {
-          it: 'Al cancello del castello di [[kaido|Kaido]], [[charlotte-linlin|Big Mom]] tiene [[marco|Marco]] per il collo, e Perospero tende un arco di caramella per colpirlo. Prima che possa scoccare, [[carrot|Carrot]] e [[wanda|Wanda]] gli piombano addosso sotto la luna piena. Carrot, ancora in lutto per [[pedro|Pedro]], gli dà la colpa della sua morte. Perospero le sconfigge entrambe, poi si siede su una roccia sopra le due mink sconfitte. Combattere con la ciurma di Kaido non gli piace, dice, ma mostrerà alle giovani che cosa voglia dire far parte di quella di un Imperatore.',
-          en: 'At the gate of [[kaido|Kaido]]’s castle, [[charlotte-linlin|Big Mom]] holds [[marco|Marco]] by the neck, and Perospero draws a bow of candy to shoot him. Before he can fire, [[carrot|Carrot]] and [[wanda|Wanda]] fly at him under the full moon. Carrot, still grieving for [[pedro|Pedro]], blames him for his death. Perospero beats them both, and afterwards sits on a rock above the two defeated minks. He has no love for working with Kaido’s crew, he tells them, but he will show the young ones what it means to be part of an Emperor’s.',
+          it: 'Al cancello del castello di [[kaido|Kaido]], [[charlotte-linlin|Big Mom]] tiene [[marco|Marco]] per il collo, e Perospero tende un arco di caramella per colpirlo. Prima che possa scoccare, [[carrot|Carrot]] e [[wanda|Wanda]] gli piombano addosso sotto la luna piena. Carrot, ancora in lutto per [[pedro|Pedro]], gli dà la colpa della sua morte. Perospero le sconfigge entrambe.',
+          en: 'At the gate of [[kaido|Kaido]]’s castle, [[charlotte-linlin|Big Mom]] holds [[marco|Marco]] by the neck, and Perospero draws a bow of candy to shoot him. Before he can fire, [[carrot|Carrot]] and [[wanda|Wanda]] fly at him under the full moon. Carrot, still grieving for [[pedro|Pedro]], blames him for his death. Perospero beats them both.',
         },
       },
     },
@@ -1266,7 +1266,7 @@ export const wholeCakeChronicles = {
       episode: 1093,
       chapter: 1064,
       value: {
-        title: { it: 'Congelato con la città', en: 'Frozen with the town' },
+        title: { it: 'Congelato', en: 'Frozen' },
         body: {
           it: 'Due membri dei Pirati di Barbanera, [[kuzan|Kuzan]] e [[van-augur|Van Ooger]], arrivano a Totto Land per prendere [[charlotte-pudding|Pudding]], la sorella di Cracker. Cracker li affronta per impedire che la portino via, e perde. Kuzan lo congela, e i due pirati si portano via Pudding. Cracker resta indietro, chiuso nel ghiaccio.',
           en: 'Two of the Blackbeard Pirates, [[kuzan|Kuzan]] and [[van-augur|Van Augur]], come to Totto Land for Cracker’s sister [[charlotte-pudding|Pudding]]. Cracker fights them to stop them from taking her, and loses. Kuzan freezes him solid, and the two pirates carry Pudding away. Cracker is left behind, frozen in the ice.',
@@ -1745,8 +1745,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Giocare con loro', en: 'Toying with them' },
         body: {
-          it: 'A bordo della nave di [[charlotte-smoothie|Smoothie]], Daifuku segue la Thousand Sunny che si allontana da Cacao Island con [[monkey-d-luffy|Rufy]] e Sanji di nuovo a bordo. La flotta martella la Sunny con le cannonate, e quando la nave di Smoothie le arriva alle spalle, il genio di Daifuku, ora molto più grande, si scaglia contro [[carrot|Carrot]] sull’albero. [[sanji|Sanji]] para il colpo. Daifuku e Smoothie sono convinti di stare ormai solo giocando con i Cappello di Paglia.',
-          en: 'Aboard [[charlotte-smoothie|Smoothie]]’s ship, Daifuku follows the Thousand Sunny as it leaves Cacao Island with [[monkey-d-luffy|Luffy]] and Sanji back on board. The fleet pounds the Sunny with cannon fire, and as Smoothie’s ship comes up behind it, Daifuku’s genie, grown far bigger now, swings at [[carrot|Carrot]] on the mast. [[sanji|Sanji]] blocks the blow. Daifuku and Smoothie are sure they are only playing with the Straw Hats now.',
+          it: 'A bordo della nave di [[charlotte-smoothie|Smoothie]], Daifuku segue la Thousand Sunny che si allontana da Cacao Island con [[monkey-d-luffy|Rufy]] e [[sanji|Sanji]] di nuovo a bordo. La flotta martella la Sunny con le cannonate, e quando la nave di Smoothie le arriva alle spalle, il genio di Daifuku, ora molto più grande, si scaglia contro [[carrot|Carrot]] sull’albero. Sanji para il colpo. Daifuku e Smoothie sono convinti di stare ormai solo giocando con i Cappello di Paglia.',
+          en: 'Aboard [[charlotte-smoothie|Smoothie]]’s ship, Daifuku follows the Thousand Sunny as it leaves Cacao Island with [[monkey-d-luffy|Luffy]] and [[sanji|Sanji]] back on board. The fleet pounds the Sunny with cannon fire, and as Smoothie’s ship comes up behind it, Daifuku’s genie, grown far bigger now, swings at [[carrot|Carrot]] on the mast. Sanji blocks the blow. Daifuku and Smoothie are sure they are only playing with the Straw Hats now.',
         },
       },
     },
@@ -1895,8 +1895,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Un bel caratterino', en: 'A lovely personality' },
         body: {
-          it: 'Reiju si è aggirata da sola per il castello, e qualcuno le ha sparato. Si è trascinata lungo un corridoio prima di crollare. Ora siede nella stanza di [[charlotte-pudding|Pudding]], legata a una sedia da un homie di gelatina, mentre Pudding ride e le espone il piano: l’intera famiglia Vinsmoke sarà massacrata alle nozze, perché [[charlotte-linlin|Big Mom]] possa prendersi l’esercito di cloni di Germa. Reiju ascolta in silenzio. Parla una volta sola, per dire a Pudding che ha proprio un bel caratterino.',
-          en: 'Reiju has been slipping through the chateau on her own, and someone shoots her. She drags herself down a corridor before she falls. Now she sits in [[charlotte-pudding|Pudding]]’s room, tied to a chair by a jelly homie, while Pudding laughs and lays out the plan: the whole Vinsmoke family is to be massacred at the wedding, so that [[charlotte-linlin|Big Mom]] can take Germa’s clone army. Reiju listens in silence. She speaks only once, to tell Pudding what a lovely personality she has.',
+          it: 'Reiju si è aggirata da sola per il castello. Gravemente ferita, si è trascinata lungo un corridoio prima di crollare. Ora siede nella stanza di [[charlotte-pudding|Pudding]], legata a una sedia da un homie di gelatina, mentre Pudding ride e le espone il piano: l’intera famiglia Vinsmoke sarà massacrata alle nozze, perché [[charlotte-linlin|Big Mom]] possa prendersi l’esercito di cloni di Germa. Reiju ascolta in silenzio. Parla una volta sola, per dire a Pudding che ha proprio un bel caratterino.',
+          en: 'Reiju has been slipping through the chateau on her own. Badly hurt, she drags herself down a corridor before she falls. Now she sits in [[charlotte-pudding|Pudding]]’s room, tied to a chair by a jelly homie, while Pudding laughs and lays out the plan: the whole Vinsmoke family is to be massacred at the wedding, so that [[charlotte-linlin|Big Mom]] can take Germa’s clone army. Reiju listens in silence. She speaks only once, to tell Pudding what a lovely personality she has.',
         },
       },
     },

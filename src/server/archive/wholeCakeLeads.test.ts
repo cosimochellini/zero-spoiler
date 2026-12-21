@@ -181,12 +181,7 @@ const STORIES = [
     episode: 806,
     chapter: 843,
   },
-  {
-    owner: 'charlotte-cracker',
-    en: 'Frozen with the town',
-    episode: 1093,
-    chapter: 1064,
-  },
+  { owner: 'charlotte-cracker', en: 'Frozen', episode: 1093, chapter: 1064 },
   {
     owner: 'vinsmoke-judge',
     en: 'The sword he throws',
