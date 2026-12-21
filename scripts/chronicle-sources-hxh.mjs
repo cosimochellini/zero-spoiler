@@ -1,3 +1,8 @@
+const ELECTION_SIXTEEN = {
+  source: 'https://hunterxhunter.fandom.com/wiki/Episode_141_(2011)',
+  note: 'The fourth count: chapter 325 (the wiki’s results table, Template:13th Hunter Chairman Election/Results Summary Table, and each candidate’s page) and episode 141 (Episode_141): 97.1% turnout after three counts under 95%, the leader at 39%, Ickshonpe 6th with 26, Teradein 7th with 21, Sanbica and Linne 13, Bushidora and Loupe 12, Cutie 10. After each valid count without a majority the field is halved; a count under 95% is redone (Chapter_320, Episode_137). Beans presents the sixteen in a video: chapter 326 and episode 141. The tied candidates get no rank: the episode page ties them 11th and 13th, its screenshots are titled 12 (Linne) and 14 (Loupe). Cutie is 15th alone in both media; she goes unranked to match the other four. The candidates’ aims are cited to chapter 326 only and are left out. Until #2260 each owner had a text with the first count (chapter 320, episode 137), which was void and did not choose the sixteen. A shared story (#1999) filed under all seven, so it links none of them. https://hunterxhunter.fandom.com/wiki/Chapter_326',
+}
+
 /**
  * Which wiki page settles each Hunter x Hunter chronicle story's episode, and
  * what the verification passes found there (#762). Keyed by character id and
@@ -3267,10 +3272,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'teradein-neutral': {
-    141: {
-      source: 'https://hunterxhunter.fandom.com/wiki/Episode_141_(2011)',
-      note: 'Chapter 326; Episode 141 (2011). Chapter 326 / episode 141 candidate broadcast; earlier vote totals from chapter 320 / episode 137. Naming floor retained.',
-    },
+    141: ELECTION_SIXTEEN,
     142: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_142_(2011)',
       note: 'Chapter 328; Episode 142 (2011). Chapter 328 and episode 142.',
@@ -3280,17 +3282,9 @@ export const HUNTER_X_HUNTER_SOURCES = {
       note: 'Chapter 330; Episode 143 (2011). Chapters 329–330 and episode 143; confirms Teradein’s killer only.',
     },
   },
-  'sanbica-norton': {
-    141: {
-      source: 'https://hunterxhunter.fandom.com/wiki/Episode_141_(2011)',
-      note: 'Chapter 326; Episode 141 (2011). Chapter 326 / episode 141 candidate broadcast; earlier vote totals from chapter 320 / episode 137. Naming floor retained.',
-    },
-  },
+  'sanbica-norton': { 141: ELECTION_SIXTEEN },
   'loupe-highland': {
-    141: {
-      source: 'https://hunterxhunter.fandom.com/wiki/Episode_141_(2011)',
-      note: 'Chapter 326; Episode 141 (2011). Chapter 326 / episode 141 candidate broadcast; earlier vote totals from chapter 320 / episode 137. Naming floor retained.',
-    },
+    141: ELECTION_SIXTEEN,
     142: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_142_(2011)',
       note: 'Chapter 328; Episode 142 (2011). Chapter 328 and episode 142.',
@@ -3300,37 +3294,23 @@ export const HUNTER_X_HUNTER_SOURCES = {
       note: 'Chapter 329; Episode 143 (2011). Chapter 329 and episode 143; Loupe survives and is eliminated from the election.',
     },
   },
-  'linne-horsdoeuvre': {
-    141: {
-      source: 'https://hunterxhunter.fandom.com/wiki/Episode_141_(2011)',
-      note: 'Chapter 326; Episode 141 (2011). Chapter 326 / episode 141 candidate broadcast; earlier vote totals from chapter 320 / episode 137. Naming floor retained.',
-    },
-  },
+  'linne-horsdoeuvre': { 141: ELECTION_SIXTEEN },
   'ickshonpe-katocha': {
-    '141': {
-      source: 'https://hunterxhunter.fandom.com/wiki/Episode_141_(2011)',
-      note: 'Chapter 326; Episode 141 (2011). Chapter 326 / episode 141 candidate broadcast; earlier vote totals from chapter 320 / episode 137. Naming floor retained.',
-    },
+    '141': ELECTION_SIXTEEN,
     '144:chapter': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_331',
       note: 'Independent verification correction: the trade is cited by Ickshonpe’s biography to Chapter 331; Episode 144 instead shows a cue-card speech. Manga-only; episode orders the entry.',
     },
   },
   'cutie-beauty': {
-    141: {
-      source: 'https://hunterxhunter.fandom.com/wiki/Episode_141_(2011)',
-      note: 'Chapter 326; Episode 141 (2011). Chapter 326 / episode 141 candidate broadcast; earlier vote totals from chapter 320 / episode 137. Naming floor retained.',
-    },
+    141: ELECTION_SIXTEEN,
     143: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_143_(2011)',
       note: 'Chapter 329; Episode 143 (2011). Chapter 329 / episode 143 and Cutie Beauty’s election biography; only her stated endorsement.',
     },
   },
   'bushidora-ambitious': {
-    141: {
-      source: 'https://hunterxhunter.fandom.com/wiki/Episode_141_(2011)',
-      note: 'Chapter 326; Episode 141 (2011). Chapter 326 / episode 141 candidate broadcast; earlier vote totals from chapter 320 / episode 137. Naming floor retained.',
-    },
+    141: ELECTION_SIXTEEN,
     142: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_142_(2011)',
       note: 'Chapter 328; Episode 142 (2011). Chapter 328 and episode 142; no later outcome.',
