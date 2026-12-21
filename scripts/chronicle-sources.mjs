@@ -1369,7 +1369,7 @@ export const CHRONICLE_SOURCES = {
     },
     483: {
       source: 'https://onepiece.fandom.com/wiki/Episode_483',
-      note: 'Exact match, no change from the candidate: Ace’s death by magma fist.',
+      note: 'Ace’s death by magma fist. Corrected after the #2131 verifier: Marco and Vista, not Jozu (frozen since 478/569), strike Akainu with Haki and leave no mark, and Akainu gloats that the Marines have won (Chapter_574, Episode_483; Vista page Qref chap=574 ep=483).',
     },
     489: {
       source: 'https://onepiece.fandom.com/wiki/Episode_489',
@@ -2541,10 +2541,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_261',
       note: 'Threshold entry: first episode that names him on screen (Zambai: “Ship-Slasher” T Bone, the Funimation wording of the epithet the record gives as Ship Cutter, from the Navy, can slash through any ship). Folds in eps 257 (bandages a bitten arm with a piece of his cape, peace and kindness, Marines freaked out by his face), 258 (Chokkaku Senko cuts the door, the three are on car 5, the cars are detached) and 260 (the Sea King cut in half on the tracks). Episode_261: running on the tracks, ashamed of falling for a trap; proud captain of the Navy; Zoro blocks his attack and takes him down, he goes flying into the water; Zoro compliments his strength and T Bone, floating, compliments Zoro. Chapter (#366): 371, where Zoro beats him easily (Chapter_371); his dossier entries at 261 carry the same chapter, because the rest of episode 261 runs to 373.',
     },
-    1116: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1116',
-      note: 'Episode_1116: Tsuru and Sengoku learn that Vice Admiral T Bone was killed in the Pepe Kingdom by a poor civilian he was protecting, for his Cross Guild bounty to support his family (the anime shows a dagger), and Buggy congratulates and offers the killer a role in the Cross Guild. Wiki Qref chap 1082 ep 1116 for rank and death. Rear Admiral (SBS only) and the bounty amount (special material) are left out. Chapter (#169): 1082, the last event: Tsuru and Sengoku learn T Bone was killed in Pepe Kingdom by a civilian for his bounty; Buggy welcomes the killer (Chapter_1082 agrees (T Bone Qref c1082 ep1116)).',
-    },
+    1116: WATER_SEVEN_FOR_A_BOUNTY,
   },
   'sodom-and-gomorrah': {
     264: {
@@ -6307,7 +6304,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_880',
       note: 'Threshold entry. Chapter 904 and episode 880 (Chapter_904 and Episode_880: Peachbeard under Blackbeard’s flag, the king away at the Reverie, Moda falling against Betty, Morley’s arrival, Betty’s question, the townspeople’s strength, the sticks, the captain left for his bounty, the contact information). Filed at the record’s pair. The flag is in Episode_880 and in her dossier at this pair. Peachbeard and Moda are not records and stay unnamed.',
     },
-    '1116:1082': WATER_SEVEN_FOR_A_BOUNTY,
+    '1116:1082': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1116',
+      note: 'Chapter 1082 and episode 1116 (Chapter_1082 and Episode_1116: no answer from Sabo, his ship with the Lulusia refugees, Betty welcoming them into the army). That she remembers them is chapter only and left out; the deputies’ bet is their own story. Verifier correction: “For a long time” rather than “For weeks”.',
+    },
     '1133:1099': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1133',
       note: 'Chapter 1099 and episode 1133 (Belo Betty page Qref c1099 p10-11 ep=1133; Chapter_1099: Kuma meets Dragon again, Betty asks for his blessing to lead the East Army, Dragon tells him about Vegapunk; Episode_1133 short summary and cast list: Kuma seeking a cure for Bonney, the reunion with Dragon, Vegapunk, Belo Betty present; Episode_1131: Ginny led the East Army).',

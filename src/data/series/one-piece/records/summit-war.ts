@@ -617,8 +617,12 @@ export const summitWar: OnePieceSaga = {
     {
       id: 'vista',
       kind: 'character',
-      revealedAtEpisode: 461,
-      revealedAtChapter: 556,
+      // On screen from episode 461 and chapter 552, unnamed. Tashigi names him
+      // in episode 462, which adapts chapter 553; the manga first names him in
+      // chapter 561, adapted by episode 470. Too far apart to anchor the table.
+      revealedAtEpisode: 462,
+      revealedAtChapter: 561,
+      unanchored: true,
       name: { it: 'Vista', en: 'Vista' },
       summary: {
         it: 'Un comandante di Barbabianca con i baffi all’insù e due spade, lo spadaccino più elegante della ciurma, che saluta con un inchino prima di tagliare.',
@@ -2254,7 +2258,10 @@ export const summitWar: OnePieceSaga = {
           value: { it: 'Shiryu della Pioggia', en: 'Shiryu of the Rain' },
         },
       ],
-      devilFruit: [{ episode: 1120, value: ['clear-clear-fruit'] }],
+      // Ch 925 / ep 917: he strikes Moria unseen with Absalom’s power.
+      devilFruit: [
+        { episode: 917, chapter: 925, value: ['clear-clear-fruit'] },
+      ],
     },
     'jesus-burgess': {
       relationships: summitWarRelationships['jesus-burgess'],
@@ -2601,18 +2608,18 @@ export const summitWar: OnePieceSaga = {
       chronicle: summitWarChronicles.vista,
       role: [
         {
-          episode: 461,
+          episode: 462,
+          chapter: 561,
           value: {
             it: 'Comandante dei Pirati di Barbabianca',
             en: 'Whitebeard Pirates commander',
           },
         },
-        // Ch 561: captioned the fifth division's commander, a caption no
-        // episode summary gives the anime.
+        // Ch 561: captioned the fifth division's commander. The anime says it
+        // at 462 (Tashigi), so both media have it by 470.
         {
           episode: 470,
           chapter: 561,
-          source: 'chapter',
           value: {
             it: 'Comandante della quinta divisione',
             en: 'Fifth division commander',
@@ -2623,21 +2630,20 @@ export const summitWar: OnePieceSaga = {
         it: 'Combatte con due spade e i baffi arricciati, e si muove come se fosse a un ballo invece che in battaglia. Nella baia tiene la prima linea davanti alla nave del vecchio, e nessuno la passa. Fra i comandanti è quello che alza meno la voce e che sorride di più.',
         en: 'He fights with two swords and curled moustaches, and moves as though he were at a ball rather than a battle. In the bay he holds the front line before the old man’s ship, and nobody gets past it. Of all the commanders he raises his voice least and smiles most.',
       },
-      status: [{ episode: 461, value: 'alive' }],
+      status: [{ episode: 462, chapter: 561, value: 'alive' }],
       affiliation: [
         {
-          episode: 461,
+          episode: 462,
+          chapter: 561,
           value: {
             it: 'Pirati di Barbabianca, comandante di divisione',
             en: 'Whitebeard Pirates, division commander',
           },
         },
-        // Ch 561: captioned the fifth division's commander (manga only, as
-        // the role step).
+        // Ch 561: captioned the fifth division's commander, as the role step.
         {
           episode: 470,
           chapter: 561,
-          source: 'chapter',
           value: {
             it: 'Pirati di Barbabianca, comandante della quinta divisione',
             en: 'Whitebeard Pirates, fifth division commander',
@@ -2645,7 +2651,11 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 461, value: { it: 'Spada Fiorita', en: 'Flower Sword' } },
+        {
+          episode: 462,
+          chapter: 561,
+          value: { it: 'Spada Fiorita', en: 'Flower Sword' },
+        },
       ],
     },
     'squard': {
@@ -3379,8 +3389,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Commander-in-chief of the World Government',
       },
       log: {
-        it: 'Riceve Sengoku a Mary Geoise, dove il grand’ammiraglio arriva tre settimane dopo la guerra con le dimissioni in mano. Garp se n’è già andato allo stesso modo, e lui non nasconde la delusione di perdere insieme due uomini che servono dai tempi di Roger. Li lascia andare a patto che nomi e gradi restino negli archivi, perché alla Marina servono ancora.',
-        en: 'He receives Sengoku at Mary Geoise, where the fleet admiral arrives three weeks after the war with his resignation in hand. Garp has already gone the same way, and he does not hide his disappointment at losing, together, two men who have served since Roger’s day. He lets them go on condition that their names and ranks stay on the records, because the Marines still need them.',
+        it: 'Riceve Sengoku tre settimane dopo la guerra, quando il grand’ammiraglio si presenta da lui con le dimissioni in mano. Garp se n’è già andato allo stesso modo, e lui non nasconde la delusione di perdere insieme due uomini che servono dai tempi di Roger. Li lascia andare a patto che nomi e gradi restino negli archivi, perché alla Marina servono ancora.',
+        en: 'He receives Sengoku three weeks after the war, when the fleet admiral comes to him with his resignation in hand. Garp has already gone the same way, and he does not hide his disappointment at losing, together, two men who have served since Roger’s day. He lets them go on condition that their names and ranks stay on the records, because the Marines still need them.',
       },
       status: [{ episode: 511, value: 'alive' }],
       affiliation: [

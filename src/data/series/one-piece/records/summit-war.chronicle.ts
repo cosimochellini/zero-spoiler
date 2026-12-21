@@ -115,8 +115,8 @@ export const THE_DIE = {
   value: {
     title: { it: 'Il dado', en: 'The die' },
     body: {
-      it: 'Ogni notte Fujitora tira un dado per decidere se dare la caccia ai Pirati di Cappello di Paglia: soltanto un uno li salva. Per due notti esce uno. Il terzo giorno arrivano a Dressrosa [[sengoku|Sengoku]] e Tsuru, e Fujitora porge il dado a Tsuru. Lei tira un sei. Fujitora mobilita subito i marine contro i pirati e contro tutti quelli che li proteggono.',
-      en: 'Every night Fujitora rolls a die to decide whether to go after the Straw Hats: only a one spares them. For two nights it comes up one. On the third day [[sengoku|Sengoku]] and Tsuru arrive on Dressrosa, and Fujitora hands Tsuru the die. She rolls a six. Fujitora mobilises the Marines at once against the pirates and everyone protecting them.',
+      it: 'Ogni giorno Fujitora tira un dado per decidere se dare la caccia ai Pirati di Cappello di Paglia: soltanto un uno li salva. Per due giorni esce uno. Il terzo giorno arrivano a Dressrosa [[sengoku|Sengoku]] e Tsuru, e Fujitora porge il dado a Tsuru. Lei tira un sei. Fujitora mobilita subito i marine contro i Pirati di Cappello di Paglia e contro i criminali ospitati nel palazzo reale.',
+      en: 'Each day Fujitora rolls a die to decide whether to go after the Straw Hats: only a one spares them. For two days it comes up one. On the third day [[sengoku|Sengoku]] and Tsuru arrive on Dressrosa, and Fujitora hands Tsuru the die. She rolls a six. Fujitora mobilises the Marines at once against the Straw Hats and the criminals sheltered in the royal palace.',
     },
   },
 } satisfies Dated<Story>
@@ -175,6 +175,22 @@ const SURVIVORS_OF_LEVEL_SIX: Dated<Story> = {
     body: {
       it: 'Dopo la guerra, un ufficiale della Marina racconta a [[sengoku|Sengoku]] che cosa è successo a Impel Down. Molti prigionieri sono evasi. Al sesto livello [[marshall-d-teach|Teach]] ha fatto combattere i detenuti fra loro fino alla morte, nelle loro celle, e ha preso con sé i sopravvissuti: fra loro Avalo Pizarro e Katarina Devon. Sengoku vuole diffondere subito i manifesti delle taglie, ma il Governo Mondiale ha ordinato di tenere nascosta tutta la faccenda, e lui va su tutte le furie.',
       en: 'After the war, a Marine officer tells [[sengoku|Sengoku]] what happened in Impel Down. Many prisoners have escaped. On the sixth level, [[marshall-d-teach|Teach]] had the prisoners fight one another to the death in their cells, and took the survivors into his crew: Avalo Pizarro and Catarina Devon among them. Sengoku wants wanted posters out at once, but the World Government has ordered the whole affair kept quiet, and he is furious.',
+    },
+  },
+}
+
+/** The Blackbeard Pirates fall on Whitebeard: Jesus Burgess, Catarina Devon, Avalo Pizarro. */
+const THE_CREW_FALLS_ON_WHITEBEARD: Dated<Story> = {
+  episode: 485,
+  chapter: 577,
+  value: {
+    title: {
+      it: 'Tutta la ciurma contro Barbabianca',
+      en: 'The whole crew against Whitebeard',
+    },
+    body: {
+      it: 'Sul patibolo di Marineford, [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]], che ha tradito la sua ciurma, e per poco non lo uccide. Allora tutti i Pirati di Barbanera si gettano insieme sul vecchio, con pistole e lame: fra loro Jesus Burgess, Katarina Devon e Avalo Pizarro, insieme a [[laffitte|Lafitte]] e [[shiryu|Shiryu]]. Barbabianca incassa ogni colpo e non cade. Muore in piedi.',
+      en: 'On the Marineford scaffold, [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]], who betrayed his crew, and nearly kills him. Then the whole of the Blackbeard Pirates fall on the old man at once, with guns and blades: Jesus Burgess, Catarina Devon and Avalo Pizarro among them, with [[laffitte|Laffitte]] and [[shiryu|Shiryu]]. Whitebeard takes every blow and does not fall. He dies on his feet.',
     },
   },
 }
@@ -649,8 +665,8 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Il pugno che uccide Ace', en: 'The fist that kills Ace' },
         body: {
-          it: 'Il pugno dell’ammiraglio attraversa la schiena di [[portgas-d-ace|Ace]] come se fosse fatto di lava, e il ragazzo cade fra le braccia di [[monkey-d-luffy|Rufy]] senza più forza per restare in piedi. [[jozu|Jozu]] e [[vista|Vista]] lo colpiscono con tutto l’Haki che hanno, ma i loro colpi non lasciano nemmeno un segno. Quando tutti capiscono che gli organi di Ace sono bruciati oltre ogni cura, l’ammiraglio è già a distanza, senza un’espressione sul volto, come se avesse solo finito un lavoro.',
-          en: 'The admiral’s fist punches through [[portgas-d-ace|Ace]]’s back as though made of lava, and the boy falls into [[monkey-d-luffy|Luffy]]’s arms with no strength left to stand. [[jozu|Jozu]] and [[vista|Vista]] strike him with everything their Haki can give, but their blows do not leave so much as a mark. When everyone understands that Ace’s organs are burned beyond any cure, the admiral has already stepped back, no expression on his face, as though he had simply finished a job.',
+          it: 'Il pugno dell’ammiraglio attraversa la schiena di [[portgas-d-ace|Ace]] come se fosse fatto di lava, e il ragazzo cade fra le braccia di [[monkey-d-luffy|Rufy]] senza più forza per restare in piedi. [[marco|Marco]] e [[vista|Vista]] lo colpiscono con attacchi rivestiti di Haki, ma i loro colpi non lasciano nemmeno un segno. Quando tutti capiscono che gli organi di Ace sono bruciati oltre ogni cura, l’ammiraglio si è già fatto indietro, e si vanta che la Marina ha vinto.',
+          en: 'The admiral’s fist punches through [[portgas-d-ace|Ace]]’s back as though made of lava, and the boy falls into [[monkey-d-luffy|Luffy]]’s arms with no strength left to stand. [[marco|Marco]] and [[vista|Vista]] strike him with Haki-coated attacks, but their blows do not leave so much as a mark. When everyone understands that Ace’s organs are burned beyond any cure, the admiral has already stepped back, and gloats that the Marines have won.',
         },
       },
     },
@@ -1114,6 +1130,7 @@ export const summitWarChronicles = {
         },
       },
     },
+    THE_CREW_FALLS_ON_WHITEBEARD,
     {
       episode: 634,
       chapter: 704,
@@ -1143,13 +1160,24 @@ export const summitWarChronicles = {
       },
     },
     {
+      episode: 679,
+      chapter: 744,
+      value: {
+        title: { it: 'La finale del Corrida', en: 'The Corrida final' },
+        body: {
+          it: 'Nella finale del Colosseo Corrida, Burgess affronta Lucy, il gladiatore mascherato che tutti credono [[monkey-d-luffy|Rufy]]: è [[sabo|Sabo]]. Quando si scambiano i colpi, il pugno di Sabo manda in frantumi il guanto d’arme di Burgess, e gli attacchi di Burgess scuotono il colosseo fin dalle fondamenta. Sabo arriva per primo al premio, mangia il frutto e fa crollare l’intera arena. Burgess precipita con le macerie nel porto sotto il colosseo, capisce che Lucy non era Rufy ed è furioso che il frutto sia perso per la sua ciurma.',
+          en: 'In the Corrida Colosseum final, Burgess fights Lucy, the masked gladiator everyone takes for [[monkey-d-luffy|Luffy]]: it is [[sabo|Sabo]]. When they trade blows, Sabo’s fist shatters Burgess’s gauntlet, and Burgess’s attacks shake the colosseum to its foundations. Sabo reaches the prize first, eats the fruit and brings the whole arena down. Burgess falls with the rubble into the port beneath the colosseum, works out that Lucy was not Luffy, and is furious that the fruit is lost to his crew.',
+        },
+      },
+    },
+    {
       episode: 735,
       chapter: 792,
       value: {
         title: { it: 'La richiesta di Ace', en: 'Ace’s request' },
         body: {
-          it: 'Dopo la sconfitta di [[donquixote-doflamingo|Do Flamingo]], Burgess è a terra, battuto, e [[sabo|Sabo]] se ne va senza finirlo. Burgess gli grida dietro: quando presero [[portgas-d-ace|Ace]] sull’isola di Banaro, Ace chiese loro di non dire niente a suo fratello. Sabo lo afferra per la testa. Burgess, con un pugnale nascosto dietro la schiena, lo deride perché non c’era a salvare Ace, e lo colpisce. Sabo gli risponde con una vampata di fuoco a bruciapelo.',
-          en: 'After [[donquixote-doflamingo|Doflamingo]]’s defeat, Burgess lies beaten in the street, and [[sabo|Sabo]] walks away without finishing him. Burgess calls after him: when they caught [[portgas-d-ace|Ace]] on Banaro Island, Ace asked them not to tell his brother. Sabo grabs him by the head. Burgess, a dagger hidden behind his back, mocks him for not being there to save Ace, and strikes. Sabo answers with a blast of fire at point-blank range.',
+          it: 'Dopo la sconfitta di [[donquixote-doflamingo|Do Flamingo]], Burgess è a terra, battuto, e [[sabo|Sabo]] se ne va senza finirlo. Burgess gli grida dietro: quando presero [[portgas-d-ace|Ace]] sull’isola di Banaro, Ace chiese loro di non dire niente a suo fratello. Sabo lo afferra per la testa. Burgess, con un pugnale nascosto dietro la schiena, lo deride perché non c’era a salvare Ace, e cerca di pugnalarlo. Sabo gli risponde con una vampata di fuoco a bruciapelo.',
+          en: 'After [[donquixote-doflamingo|Doflamingo]]’s defeat, Burgess lies beaten, and [[sabo|Sabo]] walks away without finishing him. Burgess calls after him: when they caught [[portgas-d-ace|Ace]] on Banaro Island, Ace asked them not to tell his brother. Sabo grabs him by the head. Burgess, a dagger hidden behind his back, mocks him for not being there to save Ace, and lunges at him with it. Sabo answers with a blast of fire at point-blank range.',
         },
       },
     },
@@ -1224,8 +1252,8 @@ export const summitWarChronicles = {
           en: 'Watching the revolutionaries',
         },
         body: {
-          it: 'Lontano da Hachinosu, Lafitte tiene d’occhio l’Armata Rivoluzionaria, che assedia Mary Geoise. [[marshall-d-teach|Teach]] lo chiama per avere notizie. I rivoluzionari continuano a mettere fuori uso le gondole che portano il cibo fino a Mary Geoise, e ai Nobili Mondiali non arrivano più rifornimenti. Lafitte lo trova molto divertente. Teach gli dice di tenersi pronto.',
-          en: 'Far from Hachinosu, Laffitte keeps watch on the Revolutionary Army, which is besieging Mary Geoise. [[marshall-d-teach|Teach]] calls him for news. The revolutionaries keep wrecking the gondolas that carry food up to Mary Geoise, and no supplies are getting through to the World Nobles. Laffitte finds it all very amusing. Teach tells him to get ready.',
+          it: 'Lafitte tiene d’occhio l’Armata Rivoluzionaria, che assedia Mary Geoise. [[marshall-d-teach|Teach]] lo chiama per avere notizie. I rivoluzionari continuano a mettere fuori uso le gondole che portano il cibo fino a Mary Geoise, e ai Nobili Mondiali non arrivano più rifornimenti. Lafitte lo trova molto divertente. Teach gli dice di tenersi pronto.',
+          en: 'Laffitte keeps watch on the Revolutionary Army, which is besieging Mary Geoise. [[marshall-d-teach|Teach]] calls him for news. The revolutionaries keep wrecking the gondolas that carry food up to Mary Geoise, and no supplies are getting through to the World Nobles. Laffitte finds it all very amusing. Teach tells him to get ready.',
         },
       },
     },
@@ -1296,6 +1324,7 @@ export const summitWarChronicles = {
       },
     },
     A_CALL_FROM_THE_REVOLUTIONARIES,
+    KILLED_FOR_HIS_POWER,
     {
       episode: 1121,
       chapter: 1087,
@@ -1323,6 +1352,7 @@ export const summitWarChronicles = {
         },
       },
     },
+    THE_CREW_FALLS_ON_WHITEBEARD,
     SURVIVORS_OF_LEVEL_SIX,
     {
       episode: 513,
@@ -1364,6 +1394,7 @@ export const summitWarChronicles = {
         },
       },
     },
+    THE_CREW_FALLS_ON_WHITEBEARD,
     SURVIVORS_OF_LEVEL_SIX,
     {
       episode: 513,
@@ -1426,13 +1457,27 @@ export const summitWarChronicles = {
       },
     },
     {
+      episode: 470,
+      chapter: 561,
+      value: {
+        title: {
+          it: 'Un pugno di diamante per Crocodile',
+          en: 'A diamond fist for Crocodile',
+        },
+        body: {
+          it: '[[crocodile|Crocodile]] si apre la strada fra gli uomini di Barbabianca per arrivare al vecchio in persona. Jozu trasforma il pugno in diamante e lo respinge con un colpo che fa male. Prima che possa darne un secondo, [[donquixote-doflamingo|Do Flamingo]], che gli è saltato sulla schiena, lo blocca e chiede a Crocodile di allearsi con lui. Crocodile rifiuta, e una tempesta della sua sabbia li spazza via tutti e due, Do Flamingo e Jozu insieme, con i Marine e i pirati che hanno intorno.',
+          en: '[[crocodile|Crocodile]] cuts through Whitebeard’s men to reach the old man himself. Jozu turns his fist to diamond and drives him back with a blow that hurts. Before he can land a second one, [[donquixote-doflamingo|Doflamingo]], who has jumped onto his back, stops him dead and asks Crocodile to team up. Crocodile refuses, and a storm of his sand blows them both away, Doflamingo and Jozu together, with the Marines and pirates around them.',
+        },
+      },
+    },
+    {
       episode: 478,
       chapter: 569,
       value: {
         title: { it: 'Congelato', en: 'Frozen solid' },
         body: {
-          it: '[[kuzan|Aokiji]] imprigiona [[edward-newgate|Barbabianca]] nel ghiaccio, e il vecchio si libera. Prima che l’ammiraglio possa colpire ancora, Jozu lo manda in frantumi. Aokiji si ricompone, e i due si affrontano. Poi la luce di [[borsalino|Kizaru]] trapassa [[marco|Marco]], e Jozu si volta a guardare. Aokiji ne approfitta per congelargli un braccio, e poi tutto il corpo.',
-          en: '[[kuzan|Aokiji]] traps [[edward-newgate|Whitebeard]] in ice, and the old man breaks free. Before the admiral can strike again, Jozu shatters him to pieces. Aokiji pulls himself back together, and the two fight. Then [[borsalino|Kizaru]]’s light pierces [[marco|Marco]], and Jozu turns to look. Aokiji takes the moment to freeze his arm, and then the whole of him.',
+          it: '[[kuzan|Aokiji]] cerca di imprigionare [[edward-newgate|Barbabianca]] nel ghiaccio, e il vecchio si libera. Prima che l’ammiraglio possa colpire ancora, Jozu lo manda in frantumi. Aokiji si ricompone, e i due si affrontano. Poi la luce di [[borsalino|Kizaru]] trapassa [[marco|Marco]], e Jozu si volta a guardare. Aokiji ne approfitta per congelargli un braccio, e poi tutto il corpo.',
+          en: '[[kuzan|Aokiji]] tries to trap [[edward-newgate|Whitebeard]] in ice, and the old man breaks free. Before the admiral can strike again, Jozu shatters him to pieces. Aokiji pulls himself back together, and the two fight. Then [[borsalino|Kizaru]]’s light pierces [[marco|Marco]], and Jozu turns to look. Aokiji takes the moment to freeze his arm, and then the whole of him.',
         },
       },
     },
@@ -1441,8 +1486,8 @@ export const summitWarChronicles = {
   ],
   'vista': [
     {
-      episode: 461,
-      chapter: 556,
+      episode: 462,
+      chapter: 561,
       value: {
         title: { it: 'Da sotto la baia', en: 'From under the bay' },
         body: {
@@ -1471,8 +1516,8 @@ export const summitWarChronicles = {
           en: 'Two brothers side by side',
         },
         body: {
-          it: '[[portgas-d-ace|Ace]] è libero e combatte fianco a fianco con [[monkey-d-luffy|Rufy]], e Vista ammira l’intesa fra i due fratelli. Un attimo dopo il pugno di magma di [[sakazuki|Akainu]] trapassa Ace. Vista e [[marco|Marco]] colpiscono insieme l’ammiraglio, con attacchi rivestiti di Haki, per tenerlo lontano da Rufy.',
-          en: '[[portgas-d-ace|Ace]] is free and fights side by side with [[monkey-d-luffy|Luffy]], and Vista praises how well the two brothers work together. Moments later [[sakazuki|Akainu]]’s magma fist goes through Ace. Vista and [[marco|Marco]] strike the admiral together, their attacks coated in Haki, to keep him away from Luffy.',
+          it: '[[portgas-d-ace|Ace]] è libero e combatte fianco a fianco con [[monkey-d-luffy|Rufy]], e Vista ammira l’intesa fra i due fratelli. Più tardi il pugno di magma di [[sakazuki|Akainu]] trapassa Ace. Vista e [[marco|Marco]] colpiscono insieme l’ammiraglio, con attacchi rivestiti di Haki, per tenerlo lontano da Rufy.',
+          en: '[[portgas-d-ace|Ace]] is free and fights side by side with [[monkey-d-luffy|Luffy]], and Vista praises how well the two brothers work together. Later [[sakazuki|Akainu]]’s magma fist goes through Ace. Vista and [[marco|Marco]] strike the admiral together, their attacks coated in Haki, to keep him away from Luffy.',
         },
       },
     },
@@ -1542,8 +1587,8 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Un figlio sciocco', en: 'A foolish son' },
         body: {
-          it: '[[marco|Marco]] butta a terra Squardo e vuole sapere perché. Squardo grida che Barbabianca ha venduto i suoi alleati: ha fatto un patto con la Marina per salvare [[portgas-d-ace|Ace]] e la sua ciurma. E Ace è il figlio di [[gold-roger|Roger]], l’uomo che ha ucciso fino all’ultimo i compagni della prima ciurma di Squardo. [[edward-newgate|Barbabianca]] lo chiama figlio sciocco, gli dice che gli vuole bene lo stesso e lo abbraccia.',
-          en: '[[marco|Marco]] knocks Squard down and demands to know why. Squard shouts that Whitebeard has sold out his allies: he struck a deal with the Marines to save [[portgas-d-ace|Ace]] and his own crew. And Ace is the son of [[gold-roger|Roger]], the man who killed Squard’s first crew to the last man. [[edward-newgate|Whitebeard]] calls him a foolish son, says he loves him anyway, and hugs him.',
+          it: '[[marco|Marco]] butta a terra Squardo e vuole sapere perché. Squardo grida che Barbabianca ha venduto i suoi alleati: ha fatto un patto con la Marina per salvare [[portgas-d-ace|Ace]] e la sua ciurma. E Ace è il figlio di [[gold-roger|Roger]], l’uomo che ha ucciso fino all’ultimo i compagni della prima ciurma di Squardo. [[edward-newgate|Barbabianca]] lo chiama figlio sciocco, gli dice che gli vuole bene lo stesso e lo abbraccia. Gli chiede chi lo ha messo contro di lui, e Squardo fa il nome di [[sakazuki|Akainu]], che gli ha promesso di risparmiare gli alleati se avesse ucciso Barbabianca. Poi Barbabianca spacca i due muri di ghiaccio che chiudono la baia e apre una via di fuga. Squardo resta in ginocchio, in lacrime.',
+          en: '[[marco|Marco]] knocks Squard down and demands to know why. Squard shouts that Whitebeard has sold out his allies: he struck a deal with the Marines to save [[portgas-d-ace|Ace]] and his own crew. And Ace is the son of [[gold-roger|Roger]], the man who killed Squard’s first crew to the last man. [[edward-newgate|Whitebeard]] calls him a foolish son, says he loves him anyway, and hugs him. He asks who turned Squard against him, and Squard names [[sakazuki|Akainu]], who promised that the allies would be spared if he killed Whitebeard. Then Whitebeard cracks the two walls of ice that hem in the bay, opening an escape route. Squard is left on his knees, in tears.',
         },
       },
     },
@@ -1601,8 +1646,22 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Nessun posto sicuro', en: 'No safe place' },
         body: {
-          it: 'Quando la battaglia comincia, i Marine dicono a Tsuru che può restare indietro, e lei risponde che non esiste un posto sicuro, per quanto indietro si vada. Più tardi, quando dei pirati la attaccano nella baia, se ne sbarazza con il suo potere. [[sengoku|Sengoku]] la chiama: è il momento di mettere in atto il suo piano.',
-          en: 'As the battle begins, the Marines tell Tsuru she can stay back, and she answers that there is no safe place, however far back she goes. Later, when pirates come at her in the bay, she deals with them with her power. [[sengoku|Sengoku]] calls her: it is time to put his plan into action.',
+          it: 'Quando la battaglia comincia, i Marine dicono a Tsuru che può restare indietro, e lei risponde che non esiste un posto sicuro, per quanto indietro si vada. Più tardi, quando dei pirati la attaccano nella baia, se ne sbarazza con il suo potere. Poi [[sengoku|Sengoku]] la chiama: è il momento di mettere in atto il suo piano.',
+          en: 'As the battle begins, the Marines tell Tsuru she can stay back, and she answers that there is no safe place, however far back she goes. Later, when pirates come at her in the bay, she deals with them with her power. Then [[sengoku|Sengoku]] calls her: it is time to put his plan into action.',
+        },
+      },
+    },
+    {
+      episode: 706,
+      chapter: 767,
+      value: {
+        title: {
+          it: 'La caccia nel North Blue',
+          en: 'The chase in the North Blue',
+        },
+        body: {
+          it: 'Tredici anni fa, nel North Blue, Tsuru dà la caccia alla ciurma di [[donquixote-doflamingo|Do Flamingo]]. Seguendo una soffiata, aspetta con le sue navi a Swallow Island, dove la ciurma dovrebbe arrivare, e dice ai suoi uomini di non abbassare la guardia. Poi la nave di vedetta che ha lasciato a Minion Island le segnala un incendio in un covo dell’isola, e lei le ordina di sorvegliare la costa senza farsi scoprire. Quando la ciurma di Do Flamingo si allontana da Minion Island, le sue navi da guerra aprono il fuoco, e i pirati fuggono.',
+          en: 'Thirteen years ago, in the North Blue, Tsuru is after [[donquixote-doflamingo|Doflamingo]]’s crew. Acting on a tip, she waits with her ships at Swallow Island, where the crew is expected, and tells her men not to drop their guard. Then the lookout ship she left at Minion Island reports a fire at a hideout there, and she orders it to watch the coast without being seen. As Doflamingo’s crew sails away from Minion Island, her warships open fire on them, and the pirates flee.',
         },
       },
     },
@@ -1627,8 +1686,8 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Due dimissioni', en: 'Two resignations' },
         body: {
-          it: 'Tre settimane dopo la guerra, il grand’ammiraglio [[sengoku|Sengoku]] arriva a Mary Geoise per dimettersi. [[monkey-d-garp|Garp]] lo ha già fatto. Kong, comandante in capo del Governo Mondiale, è deluso di perderli tutti e due, due uomini che servono dai tempi di [[gold-roger|Roger]], ma li lascia andare a patto che nomi e gradi restino negli archivi: alla Marina servono ancora per formare le nuove leve. Sengoku propone l’ammiraglio [[kuzan|Aokiji]] come suo successore.',
-          en: 'Three weeks after the war, Fleet Admiral [[sengoku|Sengoku]] comes to Mary Geoise to resign. [[monkey-d-garp|Garp]] has already done the same. Kong, the World Government’s commander-in-chief, is disappointed to lose both of them, two men who have served since [[gold-roger|Roger]]’s day, but he lets them go on condition that their names and ranks stay on the records: the Marines still need them to train the next generation. Sengoku recommends Admiral [[kuzan|Aokiji]] to succeed him.',
+          it: 'Tre settimane dopo la guerra, il grand’ammiraglio [[sengoku|Sengoku]] si presenta da Kong, comandante in capo del Governo Mondiale, per dimettersi. [[monkey-d-garp|Garp]] lo ha già fatto. Kong è deluso di perderli tutti e due, due uomini che servono dai tempi di [[gold-roger|Roger]], ma li lascia andare a patto che nomi e gradi restino negli archivi: alla Marina servono ancora per formare le nuove leve. Sengoku propone l’ammiraglio [[kuzan|Aokiji]] come suo successore.',
+          en: 'Three weeks after the war, Fleet Admiral [[sengoku|Sengoku]] goes to Kong, the World Government’s commander-in-chief, to resign. [[monkey-d-garp|Garp]] has already done the same. Kong is disappointed to lose both of them, two men who have served since [[gold-roger|Roger]]’s day, but he lets them go on condition that their names and ranks stay on the records: the Marines still need them to train the next generation. Sengoku recommends Admiral [[kuzan|Aokiji]] to succeed him.',
         },
       },
     },

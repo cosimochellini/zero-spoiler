@@ -7,7 +7,7 @@
 // each other or with an earlier owner (#2131), one per story.
 export const THRILLER_BARK_KILLED_FOR_HIS_POWER = {
   source: 'https://onepiece.fandom.com/wiki/Episode_917',
-  note: 'Chapter 925 and episode 917 (Absalom Qref name=c925 chap=925 ep=917): Moria raids Blackbeard’s island with his zombies looking for Absalom, is relieved to see him, is struck from behind by an invisible Shiryu using Absalom’s power, the false Absalom is Catarina Devon, and Absalom is dead. The island’s name differs (Hachinosu in the manga, Fullalead in the anime), so it is not named; the offer to return the corpse (manga) is left out. This is the pair of Absalom’s deceased step. https://onepiece.fandom.com/wiki/Chapter_925 Shared with Catarina Devon (#2131), so it no longer links her: her fox-fruit step sits at this pair.',
+  note: 'Chapter 925 and episode 917 (Absalom Qref name=c925 chap=925 ep=917): Moria raids Blackbeard’s island with his zombies looking for Absalom, is relieved to see him, is struck from behind by an invisible Shiryu using Absalom’s power, the false Absalom is Catarina Devon, and Absalom is dead. The island’s name differs (Hachinosu in the manga, Fullalead in the anime), so it is not named; the offer to return the corpse (manga) is left out. This is the pair of Absalom’s deceased step. https://onepiece.fandom.com/wiki/Chapter_925 Shared with Catarina Devon and Shiryu (#2131), so it links neither: Devon’s fox-fruit step and Shiryu’s invisibility-fruit step (moved here from episode 1120 after the independent verifier) sit at this pair.',
 }
 
 export const EGGHEAD_A_TOUCH_FROM_DEVON = {
@@ -17,12 +17,12 @@ export const EGGHEAD_A_TOUCH_FROM_DEVON = {
 
 export const WATER_SEVEN_FOR_A_BOUNTY = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1116',
-  note: 'Chapter 1082 and episode 1116 (Chapter_1082 and Episode_1116: no answer from Sabo, his ship with the Lulusia refugees, Betty welcoming them into the army). That she remembers them is chapter only and left out; the deputies’ bet is their own story. Verifier correction: “For a long time” rather than “For weeks”. Shared with Tsuru (#2131), so it no longer links her.',
+  note: 'Episode_1116: Tsuru and Sengoku learn that Vice Admiral T Bone was killed in the Pepe Kingdom by a poor civilian he was protecting, for his Cross Guild bounty to support his family (the anime shows a dagger), and Buggy congratulates and offers the killer a role in the Cross Guild. Wiki Qref chap 1082 ep 1116 for rank and death. Rear Admiral (SBS only) and the bounty amount (special material) are left out. Chapter (#169): 1082, the last event: Tsuru and Sengoku learn T Bone was killed in Pepe Kingdom by a civilian for his bounty; Buggy welcomes the killer (Chapter_1082 agrees (T Bone Qref c1082 ep1116)). Shared with Tsuru (#2131), so it no longer links her. After the independent verifier (#2131) the dagger (anime only) and the mourning (in neither summary) are left out: the two are dismayed.',
 }
 
 export const DRESSROSA_THE_DIE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_740',
-  note: 'Chapters 795–796 and episodes 738–740 (Issho page Qref c795 ep=738, n:c796; Episode_740: the die, two nights of ones, Sengoku and Tsuru, Tsuru’s six, the Marines mobilised). Taking all responsibility is episode only and is left out. Shared with Tsuru (#2131), so it no longer links her (Chapter_796: Tsuru asks why he is not pursuing Luffy and Law, rolls a six).',
+  note: 'Chapters 795–796 and episodes 738–740 (Issho page Qref c795 ep=738, n:c796; Episode_740: the die, two nights of ones, Sengoku and Tsuru, Tsuru’s six, the Marines mobilised). Taking all responsibility is episode only and is left out. Shared with Tsuru (#2131), so it no longer links her (Chapter_796: Tsuru asks why he is not pursuing Luffy and Law, rolls a six). After the independent verifier (#2131): two days, not nights, and the target is the Straw Hats and the criminals housed in the royal palace (Chapter_796, Episode_740).',
 }
 
 const SUMMIT_WAR_TOO_HEAVY = {
@@ -50,6 +50,11 @@ const SUMMIT_WAR_BALTIGO_CALL = {
   note: 'Chapter 803 (pages 8–9) and episode 752 (Chapter_803, Episode_752; Shiryu page Qref name=c803 chap=803 page=8 ep=752): two Blackbeard ships in the New World; Laffitte and Shiryu take Burgess’s call; he stowed away and is on the island of the Revolutionary Army’s headquarters; bring the crew to take the weapons, and Doc Q for his injuries. The island is not named (the chapter has Burgess not know its name, the episode names Baltigo). Dressrosa as the place they missed him, Shiryu’s surprise and the “Admiral Teach” correction are chapter only and are left out, as are the ship numbers the captions give (Laffitte’s and Shiryu’s fifth- and second-ship steps sit at this pair). A shared story (#1999) filed under Jesus Burgess, Laffitte and Shiryu, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_803',
 }
 
+export const SUMMIT_WAR_CREW_ON_WHITEBEARD = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_485',
+  note: 'Chapter 576 and episode 485 (Chapter_576, Episode_485): Whitebeard nearly kills Teach, the crew attacks him with pistols and blades, he dies standing (his deceased step, 485/576); Burgess, Devon, Pizarro, Laffitte and Shiryu are in Episode_485’s cast (Burgess page Qref chap=576 ep=485; Devon page Qref chap=576 ep=484 ep2=485; Pizarro page Qref chap=576 ep=485). Filed at chapter 577, a chapter late, because Devon’s and Pizarro’s records open there. Added after the independent verifier (#2131). Laffitte’s and Shiryu’s own 485/576 stories tell their side of the same attack under other titles. A shared story (#1999) filed under Jesus Burgess, Catarina Devon and Avalo Pizarro, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_577',
+}
+
 export const CHRONICLE_SOURCES_2 = {
   'jesus-burgess': {
     '151:234': {
@@ -60,6 +65,7 @@ export const CHRONICLE_SOURCES_2 = {
       source: 'https://onepiece.fandom.com/wiki/Episode_325',
       note: 'Chapters 440–441 and episode 325 (Chapter_440, Chapter_441, Episode_325; Burgess page Qref chap=440 chap2=441 ep=325): Ace catches up with Teach on Banaro Island, refuses to join, Augur shoots him, Burgess throws a building at him (a house in the chapter, a hotel in the episode) and Ace burns it; Teach yells that they are out of their league; the crew flees saying Teach is about to go wild. Looting: Episode_325 (Burgess carrying a sack) and the Laffitte page (ransacking the village, chap=434 ep=325). Dragging Doc Q and Stronger (episode only) is left out. https://onepiece.fandom.com/wiki/Chapter_441',
     },
+    '485:577': SUMMIT_WAR_CREW_ON_WHITEBEARD,
     '634:704': {
       source: 'https://onepiece.fandom.com/wiki/Episode_634',
       note: 'Chapter 704 (pages 17–19) and episode 634 (Chapter_704, Episode_634; Burgess page Qref name=c704 chap=704 page=17-19 ep=634): the A Block battle royale ends and the announcer reveals the winner, Jesus Burgess, captain of the first ship of Blackbeard’s crew (his first-ship affiliation step, 634/704). The paper bag and “Mr. Store” are not in either summary and are left out; the prize is not named, since the fruit is filed on its own record. https://onepiece.fandom.com/wiki/Chapter_704',
@@ -68,9 +74,13 @@ export const CHRONICLE_SOURCES_2 = {
       source: 'https://onepiece.fandom.com/wiki/Episode_650',
       note: 'Chapter 720 and episode 650 (Chapter_720, Episode_650; Burgess page Qref chap=720 ep=650): Burgess on the Den Den Mushi with Teach says he cannot trust Aokiji, tells him Luffy is there, Teach tells Luffy Burgess will win the fruit, Luffy says he will not let it happen. Teach’s line about Shiryu and about having Ace in his crew (episode only) are left out, as is Teach’s Emperor title. https://onepiece.fandom.com/wiki/Chapter_720',
     },
+    '679:744': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_679',
+      note: 'Chapter 737 and episode 670 (Chapter_737, Episode_670: Sabo, as Lucy, shatters Burgess’s gauntlet). Chapter 742 and episode 676 (Burgess’s attacks shake the colosseum’s foundations). Chapters 743–744 and episodes 678–679 (Chapter_744, Episode_678, Episode_679; Burgess page Qref chap=744 page=2-7, 12 ep=678 ep2=679): Sabo eats the fruit and brings the arena down, Burgess falls to the underground port, realises Lucy was not Luffy and is annoyed the fruit is lost to his crew. Sabo is named: his record is open and the Lucy disguise is his since 729 (Gatz’s 729 story). Diamante, Rebecca and Bartolomeo in the final are left out. Added after the independent verifier (#2131). https://onepiece.fandom.com/wiki/Chapter_744',
+    },
     '735:792': {
       source: 'https://onepiece.fandom.com/wiki/Episode_735',
-      note: 'Chapter 792 (pages 2–7) and episode 735 (Chapter_792, Episode_735; Burgess page Qref name=c792 chap=792 page=2-7 ep=735): Sabo leaves the beaten Burgess, Burgess tells him Ace asked them not to tell his brother, Sabo grabs his head, Burgess mocks his regret and strikes with a hidden dagger, Sabo burns him point-blank. Ace’s exact words differ (his death in the chapter, his defeat in the episode), so the text says only that Ace asked them not to tell his brother. The pair already exists (Koala’s 735/792 story). https://onepiece.fandom.com/wiki/Chapter_792',
+      note: 'Chapter 792 (pages 2–7) and episode 735 (Chapter_792, Episode_735; Burgess page Qref name=c792 chap=792 page=2-7 ep=735): Sabo leaves the beaten Burgess, Burgess tells him Ace asked them not to tell his brother, Sabo grabs his head, Burgess mocks his regret and lunges with a hidden dagger (Sabo dodges in the episode), Sabo burns him point-blank. “In the street” dropped after the independent verifier (#2131). Ace’s exact words differ (his death in the chapter, his defeat in the episode), so the text says only that Ace asked them not to tell his brother. The pair already exists (Koala’s 735/792 story). https://onepiece.fandom.com/wiki/Chapter_792',
     },
     '752:803': SUMMIT_WAR_BALTIGO_CALL,
     '1093:1063': {
@@ -98,7 +108,7 @@ export const CHRONICLE_SOURCES_2 = {
     },
     '1156:1126': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1156',
-      note: 'Chapter 1126 (page 14) and episode 1156 (Chapter_1126, Episode_1156; Laffitte page Qref chap=1126 page=14 ep=1156): Teach calls Laffitte, who is watching the Revolutionary Army’s siege of Mary Geoise; the food gondolas keep breaking, supplies stopped, the World Nobles in danger; Laffitte is amused; Teach tells him to get ready. Umit Shipping (chapter only) is left out; “gondolas” stands for the bondolas. https://onepiece.fandom.com/wiki/Chapter_1126',
+      note: 'Chapter 1126 (page 14) and episode 1156 (Chapter_1126, Episode_1156; Laffitte page Qref chap=1126 page=14 ep=1156): Teach calls Laffitte, who is watching the Revolutionary Army’s siege of Mary Geoise (“far from Hachinosu” dropped after the independent verifier); the food gondolas keep breaking, supplies stopped, the World Nobles in danger; Laffitte is amused; Teach tells him to get ready. Umit Shipping (chapter only) is left out; “gondolas” stands for the bondolas. https://onepiece.fandom.com/wiki/Chapter_1126',
     },
   },
   'shiryu': {
@@ -123,9 +133,10 @@ export const CHRONICLE_SOURCES_2 = {
       note: 'Chapter 577 (pages 4–5) and episode 486 (Chapter_577, Episode_486; Shiryu page Qref chap=577 page=4-5 ep=486): the black cloth over Whitebeard’s body, Teach goes under it, Shiryu wonders whether the crew would break up if it failed, the cloth lifts and Teach uses both powers. https://onepiece.fandom.com/wiki/Chapter_577',
     },
     '752:803': SUMMIT_WAR_BALTIGO_CALL,
+    '917:925': THRILLER_BARK_KILLED_FOR_HIS_POWER,
     '1121:1087': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1121',
-      note: 'Chapter 1087 (pages 8–9) and episode 1121 (Chapter_1087, Episode_1121; Shiryu page Qref name=c1087 chap=1087 page=8,9 ep=1121): the Marines prepare to leave Hachinosu, Koby falls for a trap (a woman calling for help in the chapter, a disguised hostage in the episode, so “someone calling out”), Shiryu comes at him unseen, Garp takes the blade; Garp turns back to Kuzan (Episode_1121; Kuzan moving on Garp in Chapter_1087). Garp punching Shiryu into the ground and saying Shiryu aimed at him all along are chapter only and are left out. His invisibility comes after his fruit step (episode 1120). https://onepiece.fandom.com/wiki/Chapter_1087',
+      note: 'Chapter 1087 (pages 8–9) and episode 1121 (Chapter_1087, Episode_1121; Shiryu page Qref name=c1087 chap=1087 page=8,9 ep=1121): the Marines prepare to leave Hachinosu, Koby falls for a trap (a woman calling for help in the chapter, a disguised hostage in the episode, so “someone calling out”), Shiryu comes at him unseen, Garp takes the blade; Garp turns back to Kuzan (Episode_1121; Kuzan moving on Garp in Chapter_1087). Garp punching Shiryu into the ground and saying Shiryu aimed at him all along are chapter only and are left out. His invisibility is told at his fruit step (917/925). https://onepiece.fandom.com/wiki/Chapter_1087',
     },
   },
   'catarina-devon': {
@@ -133,6 +144,7 @@ export const CHRONICLE_SOURCES_2 = {
       source: 'https://onepiece.fandom.com/wiki/Episode_484',
       note: 'Threshold entry. Chapters 575–576 (pages 2–3) and episode 484 (Episode_484: Blackbeard explains he used the Warlord title to break into Impel Down and free the Level 6 prisoners, Sanjuan Wolf, Pizarro, Shot, Shiryu and Devon; Chapter_576: the Level 6 escapees are introduced; Devon page Qref name=debut): the epithet and “most dangerous woman in the world” are the record’s own (Ivankov, Qref name=c538 chap=538 ep=440). The giant behind the headquarters is left out. https://onepiece.fandom.com/wiki/Chapter_577',
     },
+    '485:577': SUMMIT_WAR_CREW_ON_WHITEBEARD,
     '490:581': SUMMIT_WAR_LEVEL_SIX,
     '513:595': {
       source: 'https://onepiece.fandom.com/wiki/Episode_513',
@@ -150,6 +162,7 @@ export const CHRONICLE_SOURCES_2 = {
       source: 'https://onepiece.fandom.com/wiki/Episode_484',
       note: 'Threshold entry. Chapters 575–576 (pages 2–3) and episode 484 (Episode_484: Blackbeard says he used the Warlord title to get into Impel Down and free the Level 6 prisoners, Pizarro among them; Chapter_576: the escapees are introduced; Pizarro page Qref chap=575 ep=484). The Marines knowing him and the epithet are the record’s own (summary, log, epithet step at 484). https://onepiece.fandom.com/wiki/Chapter_577',
     },
+    '485:577': SUMMIT_WAR_CREW_ON_WHITEBEARD,
     '490:581': SUMMIT_WAR_LEVEL_SIX,
     '513:595': {
       source: 'https://onepiece.fandom.com/wiki/Episode_513',
@@ -173,21 +186,25 @@ export const CHRONICLE_SOURCES_2 = {
       source: 'https://onepiece.fandom.com/wiki/Episode_463',
       note: 'Threshold entry. Chapter 553 and episode 463 (Chapter_553, Episode_463): Mihawk’s slash at Whitebeard stopped by Jozu in diamond. Chapter 554 and episode 463 (Chapter_554, Episode_463; Jozu page Qref chap=554 ep=463): Jozu tells the crew to stand back and throws a huge iceberg at the Giant Squad, Akainu destroys it with magma. Mihawk’s and Akainu’s 463 stories tell the same beats from their side. https://onepiece.fandom.com/wiki/Chapter_556',
     },
+    '470:561': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_470',
+      note: 'Chapter 560 and episode 469 (Jozu page Qref name=attackCroc chap=560 ep=469): Crocodile goes for Whitebeard, Jozu hits him hard with a diamond fist. Chapter 561 (page 8) and episode 470 (Jozu page Qref name=sandstorm chap=561 page=8 ep=470): Doflamingo, on Jozu’s back, stops him and asks Crocodile to team up; Crocodile refuses and his sandstorm blows them away with Marines and pirates. Doflamingo’s strings are not named: his fruit step is at episode 700. Doflamingo’s own 470/561 story tells the offer from his side. Being held by a power in a fight is not a detention (#1554), so no status step. Added after the independent verifier (#2131). https://onepiece.fandom.com/wiki/Chapter_561',
+    },
     '478:569': {
       source: 'https://onepiece.fandom.com/wiki/Episode_478',
-      note: 'Chapter 567 and episode 476 (Chapter_567, Episode_476): Aokiji freezes Whitebeard, Whitebeard breaks free, Jozu shatters Aokiji, who re-forms. Chapter 568 and episode 477 (Chapter_568, Episode_477): Kizaru pierces Marco and the distracted Jozu has his arm frozen. Chapter 569 and episode 478 (Chapter_569, Episode_478): Jozu frozen solid. His right arm breaking (Jozu page, chapter 569) is in neither summary and is left out; being frozen in a fight is a defeat, not a hold, so no status step (#1554). https://onepiece.fandom.com/wiki/Chapter_569',
+      note: 'Chapter 567 and episode 476 (Chapter_567, Episode_476): Aokiji tries to freeze Whitebeard (he is encased in the chapter, the freeze fails in the episode), Whitebeard breaks free, Jozu shatters Aokiji, who re-forms. Chapter 568 and episode 477 (Chapter_568, Episode_477): Kizaru pierces Marco and the distracted Jozu has his arm frozen. Chapter 569 and episode 478 (Chapter_569, Episode_478): Jozu frozen solid. His right arm breaking (Jozu page, chapter 569) is in neither summary and is left out; being frozen in a fight is a defeat, not a hold, so no status step (#1554). https://onepiece.fandom.com/wiki/Chapter_569',
     },
     '482:573': SUMMIT_WAR_TOO_HEAVY,
     '505:590': SUMMIT_WAR_GRAVES,
   },
   'vista': {
-    '461:556': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_461',
-      note: 'Threshold entry. Chapter 551 and episode 460 (Chapter_551, Episode_460): forty-three allied ships out of the fog, no Whitebeard, the Moby Dick surfaces in the bay. Chapter 552 and episode 461 (Vista page Qref name=Vista first chap=552 ep=461: Vista next to Marco; Episode_461 lists him). The two swords are the record’s own summary. He is not named in either page at this pair (Episode_462 notes Tashigi names him in the anime, the manga at chapter 561), so the record gate is reported, not changed. https://onepiece.fandom.com/wiki/Chapter_556',
+    '462:561': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_462',
+      note: 'Threshold entry. Chapter 551 and episode 460 (Chapter_551, Episode_460): forty-three allied ships out of the fog, no Whitebeard, the Moby Dick surfaces in the bay. Chapter 552 and episode 461 (Vista page Qref name=Vista first chap=552 ep=461: Vista next to Marco; Episode_461 lists him). The two swords are the record’s own summary. Moved from 461/556 to the record’s new gate, 462/561, after the independent verifier (#2131): Tashigi names him in episode 462 (Episode_462 notes), the manga at chapter 561. https://onepiece.fandom.com/wiki/Chapter_556',
     },
     '470:561': {
       source: 'https://onepiece.fandom.com/wiki/Episode_470',
-      note: 'Chapter 561 and episode 470 (Chapter_561, Episode_470; Vista page Qref chap=561 ep=470): Mihawk keeps slashing at Luffy, Marco sends Vista, Vista blocks with his two sabres, Mihawk acknowledges him, Luffy runs on, Mihawk calls the boy’s ability the most dangerous. Vista being pleased to be known and Mihawk’s line about making allies are chapter only; his division number is a chapter-only caption (his fifth-division step at 470/561 is source: chapter) and is not said. https://onepiece.fandom.com/wiki/Chapter_561',
+      note: 'Chapter 561 and episode 470 (Chapter_561, Episode_470; Vista page Qref chap=561 ep=470): Mihawk keeps slashing at Luffy, Marco sends Vista, Vista blocks with his two sabres, Mihawk acknowledges him, Luffy runs on, Mihawk calls the boy’s ability the most dangerous. Vista being pleased to be known and Mihawk’s line about making allies are chapter only; his division number is not said, though both his fifth-division steps now sit at this pair for both media (the anime says it at 462). https://onepiece.fandom.com/wiki/Chapter_561',
     },
     '483:574': {
       source: 'https://onepiece.fandom.com/wiki/Episode_483',
@@ -224,7 +241,7 @@ export const CHRONICLE_SOURCES_2 = {
     },
     '472:563': {
       source: 'https://onepiece.fandom.com/wiki/Episode_472',
-      note: 'Chapter 563 and episode 472 (Chapter_563; Squard page Qref name=c563 chap=563 page=2-17 ep=472): Marco knocks Squard down, Squard’s reasons (the deal with the Marines, Ace being Roger’s son, Roger killing his first crew), Whitebeard calls him foolish, loves him anyway and hugs him. Akainu’s lie is Sakazuki’s own 472 story; Whitebeard’s telling him not to hate Ace is not in the cited history and is left out. https://onepiece.fandom.com/wiki/Chapter_563',
+      note: 'Chapter 563 and episode 472 (Chapter_563; Squard page Qref name=c563 chap=563 page=2-17 ep=472): Marco knocks Squard down, Squard’s reasons (the deal with the Marines, Ace being Roger’s son, Roger killing his first crew), Whitebeard calls him foolish, loves him anyway and hugs him. Whitebeard asks who turned him and Squard names Akainu, who promised the allies would be spared (Chapter_563, Episode_472: “Squard answers Akainu”); Whitebeard cracks the two ice walls to open an escape route (both summaries); Squard is left on his knees, in tears (Squard page n:c563). Added after the independent verifier (#2131). Akainu’s lie in full is Sakazuki’s own 472 story; Whitebeard’s telling him not to hate Ace is chapter only and is left out. https://onepiece.fandom.com/wiki/Chapter_563',
     },
     '481:572': {
       source: 'https://onepiece.fandom.com/wiki/Episode_481',
@@ -248,7 +265,11 @@ export const CHRONICLE_SOURCES_2 = {
     },
     '465:556': {
       source: 'https://onepiece.fandom.com/wiki/Episode_465',
-      note: 'Chapter 553 and episode 462 (Tsuru page Qref chap=553 ep=462: no safe place to hide). Chapter 556 and episode 465 (Chapter_556, Episode_465; Tsuru page Qref name=c556): she deals with pirates with her power and Sengoku calls her to start the plan (her wash-wash step, 465/556). The fruit is not named; what she does to the pirates is not described. https://onepiece.fandom.com/wiki/Chapter_556',
+      note: 'Chapter 553 and episode 462 (Tsuru page Qref chap=553 ep=462: no safe place to hide). Chapter 556 and episode 465 (Chapter_556, Episode_465; Tsuru page Qref name=c556): she deals with pirates with her power, then Sengoku calls her to start the plan (her wash-wash step, 465/556). The fruit is not named; what she does to the pirates is not described. https://onepiece.fandom.com/wiki/Chapter_556',
+    },
+    '706:767': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_706',
+      note: 'Chapters 764–767 and episodes 704–706 (Tsuru page Qref name=c764, chap=766 ep=705, name=c767; Episode_705, Episode_706, Chapter_767): thirteen years ago in the North Blue Tsuru waits at Swallow Island on information whose source she wonders about, her lookout ship at Minion Island reports the fire at the hideout and she orders it to watch the coast unseen, and her ships fire on the Donquixote Pirates as they leave, who flee. Corazon’s death (chapter 768, Law’s CHEST_SMILE story) and his being a Marine are not told; Barrels and the all-female crew (anime) are left out. Added after the independent verifier (#2131). https://onepiece.fandom.com/wiki/Chapter_767',
     },
     '740:796': DRESSROSA_THE_DIE,
     '746:801': {
@@ -260,7 +281,7 @@ export const CHRONICLE_SOURCES_2 = {
   'kong': {
     '511:594': {
       source: 'https://onepiece.fandom.com/wiki/Episode_511',
-      note: 'Threshold entry. Chapter 594 and episode 511 (Chapter_594, Episode_511; Kong page Qref name=c594): three weeks after the war Sengoku resigns at Mary Geoise; Garp has already resigned; Kong is disappointed, keeps their records and titles so the Marines can train the next generation; Sengoku recommends Aokiji. Kong’s own earlier rank (Fleet Admiral) and his God Valley call to Garp (chapter 1096, episode 1130, whose summary does not show the call) are left out. https://onepiece.fandom.com/wiki/Chapter_594',
+      note: 'Threshold entry. Chapter 594 and episode 511 (Chapter_594, Episode_511; Kong page Qref name=c594): three weeks after the war Sengoku resigns to Kong; Garp has already resigned; Kong is disappointed, keeps their records and titles so the Marines can train the next generation; Sengoku recommends Aokiji. Mary Geoise is named in the chapter only and is left out of the story and the record’s log (independent verifier, #2131). Kong’s own earlier rank (Fleet Admiral) and his God Valley call to Garp (chapter 1096, episode 1130, whose summary does not show the call) are left out. https://onepiece.fandom.com/wiki/Chapter_594',
     },
   },
 }

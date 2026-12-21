@@ -452,6 +452,12 @@ const STORIES = [
   },
   {
     owner: 'jesus-burgess',
+    en: 'The whole crew against Whitebeard',
+    episode: 485,
+    chapter: 577,
+  },
+  {
+    owner: 'jesus-burgess',
     en: 'Winner of the first block',
     episode: 634,
     chapter: 704,
@@ -461,6 +467,12 @@ const STORIES = [
     en: 'A word with the captain',
     episode: 650,
     chapter: 720,
+  },
+  {
+    owner: 'jesus-burgess',
+    en: 'The Corrida final',
+    episode: 679,
+    chapter: 744,
   },
   { owner: 'jesus-burgess', en: 'Ace’s request', episode: 735, chapter: 792 },
   {
@@ -512,11 +524,18 @@ const STORIES = [
     episode: 752,
     chapter: 803,
   },
+  { owner: 'shiryu', en: 'Killed for his power', episode: 917, chapter: 925 },
   { owner: 'shiryu', en: 'Unseen on Hachinosu', episode: 1121, chapter: 1087 },
   {
     owner: 'catarina-devon',
     en: 'The most dangerous woman',
     episode: 484,
+    chapter: 577,
+  },
+  {
+    owner: 'catarina-devon',
+    en: 'The whole crew against Whitebeard',
+    episode: 485,
     chapter: 577,
   },
   {
@@ -557,6 +576,12 @@ const STORIES = [
   },
   {
     owner: 'avalo-pizarro',
+    en: 'The whole crew against Whitebeard',
+    episode: 485,
+    chapter: 577,
+  },
+  {
+    owner: 'avalo-pizarro',
     en: 'Survivors of Level 6',
     episode: 490,
     chapter: 581,
@@ -586,6 +611,12 @@ const STORIES = [
     episode: 463,
     chapter: 556,
   },
+  {
+    owner: 'jozu',
+    en: 'A diamond fist for Crocodile',
+    episode: 470,
+    chapter: 561,
+  },
   { owner: 'jozu', en: 'Frozen solid', episode: 478, chapter: 569 },
   { owner: 'jozu', en: 'Too heavy to carry', episode: 482, chapter: 573 },
   {
@@ -594,7 +625,7 @@ const STORIES = [
     episode: 505,
     chapter: 590,
   },
-  { owner: 'vista', en: 'From under the bay', episode: 461, chapter: 556 },
+  { owner: 'vista', en: 'From under the bay', episode: 462, chapter: 561 },
   { owner: 'vista', en: 'Against Mihawk', episode: 470, chapter: 561 },
   {
     owner: 'vista',
@@ -659,6 +690,12 @@ const STORIES = [
   { owner: 'lacroix', en: 'Back on his feet', episode: 489, chapter: 580 },
   { owner: 'tsuru', en: 'Not his fault', episode: 461, chapter: 556 },
   { owner: 'tsuru', en: 'No safe place', episode: 465, chapter: 556 },
+  {
+    owner: 'tsuru',
+    en: 'The chase in the North Blue',
+    episode: 706,
+    chapter: 767,
+  },
   { owner: 'tsuru', en: 'The die', episode: 740, chapter: 796 },
   { owner: 'tsuru', en: 'In the brig', episode: 746, chapter: 801 },
   { owner: 'tsuru', en: 'For a bounty', episode: 1116, chapter: 1082 },
@@ -786,7 +823,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   // Jozu’s, Atmos’s and Lacroix’s first steps name no chapter, so they open at
   // the first chapter that reaches their episode (558), after the record.
   ['jozu', [['alive', 463, 558]]],
-  ['vista', [['alive', 461, 556]]],
+  ['vista', [['alive', 462, 561]]],
   ['atmos', [['alive', 465, 558]]],
   ['blenheim', [['alive', 482, 573]]],
   ['squard', [['alive', 462, 558]]],
@@ -826,5 +863,20 @@ describe('Scratchmen Apoo’s affiliation steps', () => {
       ['On Air Pirates, captain', 392, 498],
       ['Beasts Pirates', 774, 821],
     ])
+  })
+})
+
+// Shiryu's fruit step sits where both media first show him using Absalom's
+// power (chapter 925, episode 917).
+describe('Shiryu’s Devil Fruit step', () => {
+  it('pins it at chapter 925 and episode 917', () => {
+    const pinned = archive
+      .datedOf(recordIn(archive, 'shiryu'), 'devilFruit')
+      .map(({ gate, value }) => [
+        value,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+    expect(pinned).toStrictEqual([[['clear-clear-fruit'], 917, 925]])
   })
 })

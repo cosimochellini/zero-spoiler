@@ -1,14 +1,14 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
-/** Moria on Hachinosu, and the Absalom who is not Absalom: Absalom, Catarina Devon. */
+/** Moria on Hachinosu, and the Absalom who is not Absalom: Absalom, Catarina Devon, Shiryu. */
 export const KILLED_FOR_HIS_POWER = {
   episode: 917,
   chapter: 925,
   value: {
     title: { it: 'Ucciso per il suo potere', en: 'Killed for his power' },
     body: {
-      it: 'Con i suoi zombie, [[gecko-moria|Moria]] fa irruzione sull’isola di [[marshall-d-teach|Barbanera]] per cercare Absalom, e tira un sospiro di sollievo quando lo vede sano e salvo. Poi qualcuno di invisibile lo colpisce alle spalle: è [[shiryu|Shiryu]], che usa il potere di Absalom. L’Absalom che Moria ha davanti è Katarina Devon travestita. Absalom è stato ucciso, e il suo potere ora appartiene a Shiryu.',
-      en: 'With his zombies, [[gecko-moria|Moria]] raids [[marshall-d-teach|Blackbeard]]’s island to look for Absalom, and is relieved to see him there, safe. Then someone invisible strikes Moria from behind: it is [[shiryu|Shiryu]], using Absalom’s power. The Absalom in front of Moria is Catarina Devon in disguise. Absalom has been killed, and his power now belongs to Shiryu.',
+      it: 'Con i suoi zombie, [[gecko-moria|Moria]] fa irruzione sull’isola di [[marshall-d-teach|Barbanera]] per cercare Absalom, e tira un sospiro di sollievo quando lo vede sano e salvo. Poi qualcuno di invisibile lo colpisce alle spalle: è Shiryu, che usa il potere di Absalom. L’Absalom che Moria ha davanti è Katarina Devon travestita. Absalom è stato ucciso, e il suo potere ora appartiene a Shiryu.',
+      en: 'With his zombies, [[gecko-moria|Moria]] raids [[marshall-d-teach|Blackbeard]]’s island to look for Absalom, and is relieved to see him there, safe. Then someone invisible strikes Moria from behind: it is Shiryu, using Absalom’s power. The Absalom in front of Moria is Catarina Devon in disguise. Absalom has been killed, and his power now belongs to Shiryu.',
     },
   },
 } satisfies Dated<Story>
