@@ -124,7 +124,7 @@ function behindTheOther(strokes: Stroke[]): Stroke[] {
 }
 
 /** The Going Merry's tilt as the Knock Up Stream lifts her bow first. */
-const MERRY_TILT = 'rotate(-10 80 90)'
+const MERRY_TILT = 'rotate(-12 80 81)'
 
 /**
  * Kuma's Bible, closed and stood on end, without the rays on its cover: the
@@ -260,7 +260,7 @@ const MARCO_WING: Stroke[] = [
 const MARCO_PHOENIX: Stroke[] = [...MARCO_JACKET, ...MARCO_WING]
 
 /** The St. Briss tipped bow-first, as she falls out of the sky at 143. */
-const FALLING = 'translate(90 50) scale(1.15) rotate(-44) translate(-90 -50)'
+const FALLING = 'rotate(-29 89 53)'
 
 /** The hanged man of Roshio's Jolly Roger, as his headband repeats it. */
 const HANGED_MAN =
@@ -317,82 +317,54 @@ const GAN_FALL_LANCE_AND_HELMET: Stroke[] = [
 
 /** The drawings of the records filed in the skypiea stretch of the route. */
 export const skypieaArt = {
-  // The St. Briss falling bow-first out of the sky, three masts and their
-  // sails tipped toward the sea, her reptile figurehead leading, the hull's
-  // underside hatched; below her the Log Pose on its wrist band, its needle
-  // pointing straight up as the accent. The ship drops in front of the crew
-  // at 143 (ch. 218), and the needle turns skyward at 144, the same chapter.
+  // The St. Briss falls bow first as the Log Pose points skyward (143–144, chapter 218).
   'jaya-arc': [
+    ...moved(
+      [
+        {
+          d: 'M31 53 H145 L132 74 Q89 85 51 74 Z M42 62 H139 M31 53 Q16 44 24 33 Q30 27 35 33',
+        },
+        {
+          d: 'M59 53 V42 M92 53 V37 M125 53 V42 M59 23 V17 M92 13 V6 M125 23 V17',
+        },
+        {
+          d: 'M46 23 H71 Q66 33 71 42 H46 Q41 33 46 23 Z M79 13 H105 Q99 25 105 37 H79 Q73 25 79 13 Z M115 23 H136 Q131 33 136 42 H115 Q110 33 115 23 Z',
+        },
+      ],
+      FALLING,
+    ),
+    { d: 'M13 25 v16 M28 11 v13 M144 69 v21 M131 83 v19', role: 'ambient' },
+    { d: circle(86, 135, 32) },
+    { d: 'M63 131 Q65 120 74 116', role: 'ambient' },
+    { d: 'M86 157 V112 M74 130 L86 112 L98 130', role: 'accent' },
     {
-      d: 'M50 56 C54 66 60 72 70 72 H116 C122 70 126 64 130 56 Z',
-      transform: FALLING,
+      d: 'M62 156 Q33 158 33 169 Q33 178 86 178 T139 169 Q139 158 110 156 M33 169 V180 Q36 190 86 190 T139 180 V169',
     },
-    { d: 'M50 56 L56 50 H134 L130 56', transform: FALLING },
-    {
-      d: 'M64 62 l4 6 M78 62 l4 8 M92 62 l4 8 M106 62 l4 8 M118 62 l3 6',
-      role: 'ambient',
-      transform: FALLING,
-    },
-    { d: 'M74 52 V18 M96 52 V14 M116 52 V24', transform: FALLING },
-    {
-      d: 'M66 24 q8 4 16 0 q-3 7 0 14 q-8 4 -16 0 q3 -7 0 -14z M88 20 q8 4 16 0 q-3 8 0 16 q-8 4 -16 0 q3 -8 0 -16z M109 28 q7 4 14 0 q-3 6 0 12 q-7 4 -14 0 q3 -6 0 -12z',
-      transform: FALLING,
-    },
-    {
-      d: 'M50 56 C44 54 40 48 42 42 C44 38 48 38 49 41',
-      role: 'soft',
-      transform: FALLING,
-    },
-    {
-      d: 'M126 6 v-14 M142 22 v-16 M110 2 v-10',
-      role: 'ambient',
-      dashed: true,
-    },
-    { d: circle(80, 134, 22) },
-    { d: 'M80 150 V120 M73 128 L80 114 L87 128', role: 'accent' },
-    { d: 'M66 124 C68 118 72 115 76 114', role: 'soft' },
-    { d: 'M72 156 V162 M88 156 V162' },
-    { d: `${ellipse(80, 168, 34, 8)} M46 168 v8 a34 8 0 0 0 68 0 v-8` },
-    shadow(80, 188, 40),
   ],
 
-  // The Going Merry thrown up on a column of sea water toward the cloud bank,
-  // the spray breaking around her hull and a wing of her flying model out to
-  // the side: the Knock Up Stream fires the ship into the sky at 152.
+  // The winged Going Merry rides the Knock Up Stream into the clouds (152).
   'skypiea': [
     {
-      d: 'M-4 24 q6 -12 20 -6 q8 -14 24 -6 q10 -12 26 -2 q12 -10 26 0 q12 -10 26 0 q10 -8 22 0 q8 -4 14 4',
+      d: 'M5 46 Q1 26 19 29 Q27 10 46 20 Q62 4 77 19 M99 19 Q119 3 130 23 Q153 16 155 39',
     },
+    ...moved(
+      [
+        { d: 'M36 81 H126 Q118 104 96 107 H64 Q45 105 36 81 Z M44 92 H118' },
+        { d: 'M72 81 V27 L95 34 L72 40 M72 44 Q105 41 110 71 Q87 64 72 73 Z' },
+        {
+          d: 'M126 81 Q138 68 128 60 Q118 54 116 64 Q115 72 123 69 M49 81 Q35 57 8 56 Q17 78 36 81 M20 69 L35 71',
+        },
+      ],
+      MERRY_TILT,
+    ),
     {
-      d: 'M8 28 l6 -6 M24 30 l6 -6 M128 30 l6 -6 M144 28 l6 -6',
-      role: 'ambient',
-    },
-    {
-      d: 'M54 160 C62 140 56 122 64 102 M106 160 C98 140 104 122 96 102',
+      d: 'M19 101 Q39 119 58 111 C52 133 59 150 35 165 M102 104 Q124 108 146 86 M102 104 C110 124 98 144 128 165 M74 125 L70 151 M89 114 L93 139',
       role: 'accent',
     },
     {
-      d: 'M64 102 q-14 4 -22 -6 q-8 6 -16 -2 M96 102 q14 4 22 -6 q8 6 16 -2',
-      role: 'accent',
-    },
-    { d: 'M72 154 v-16 M88 146 v-16 M78 126 v-12', role: 'soft', dashed: true },
-    {
-      d: 'M40 80 H120 C116 94 104 102 90 102 H62 C52 102 44 94 40 80 Z',
-      transform: MERRY_TILT,
-    },
-    { d: 'M42 86 H118', role: 'soft', transform: MERRY_TILT },
-    { d: 'M78 80 V34 M78 38 C96 44 96 70 78 76', transform: MERRY_TILT },
-    {
-      d: 'M120 80 q8 -4 6 -12 M54 88 C42 84 32 76 26 64 C38 66 50 74 58 84',
-      role: 'soft',
-      transform: MERRY_TILT,
-    },
-    {
-      d: 'M58 94 l4 6 M70 96 l4 6 M82 96 l4 6 M94 95 l4 6 M106 92 l4 6',
+      d: 'M18 127 l10 8 M137 121 l10 -12 M120 125 l5 -11 M38 134 l-3 -10',
       role: 'ambient',
-      transform: MERRY_TILT,
     },
-    { d: 'M30 160 q50 8 100 0', role: 'ambient', dashed: true },
     ...SEA.slice(1),
   ],
 
