@@ -2267,37 +2267,33 @@ export const eastBlueArt = {
     { d: 'M26.8 154 L60.3 137.9 M88.2 140 L54.9 134.7', role: 'soft' },
     shadow(84, 176, 60),
   ],
-  // A hooded cloak seen from behind in the Loguetown storm, its right side
-  // thrown out by the gust and hatched underneath, folds down its length, the
-  // rain slanting past and the gust itself in green. He stands in it when the
-  // wind frees Luffy in episode 53.
+  // His storm-tossed hood framing the diamond pattern of his tattoo (53).
   'monkey-d-dragon': [
-    { d: 'M54 74 C48 56 54 38 70 36 C84 36 92 48 90 64 C89 68 88 71 86 74' },
-    { d: 'M70 36 C68 48 68 60 71 72', role: 'soft' },
     {
-      d: 'M54 74 C46 77 40 82 38 90 C36 120 34 150 32 180 C52 184 72 182 90 178',
+      d: 'M17 121 Q31 104 33 72 C37 22 65 34 85 12 C115 22 125 61 119 95 L150 124 Q119 124 90 145 L77 171 Q53 143 17 121 Z',
     },
+    { d: 'M37 111 Q48 50 91 39 Q115 63 108 109 L78 146 Z' },
     {
-      d: 'M86 74 C94 76 100 80 104 84 C120 82 136 76 154 66 C150 86 152 100 158 110 C144 116 136 128 132 142 C116 150 102 162 90 178',
-    },
-    {
-      d: 'M52 88 C50 120 48 150 48 180 M70 82 C72 114 74 146 70 180 M104 84 C112 98 116 112 118 128',
+      d: 'M41 77 Q51 42 79 35 M92 21 Q109 33 110 51 M25 121 Q55 123 78 146 Q107 116 135 118',
       role: 'soft',
     },
     {
-      d: 'M140 98 l12 -8 M134 110 l12 -8 M126 124 l10 -7 M116 138 l10 -7',
-      role: 'ambient',
-    },
-    {
-      d: 'M2 96 C14 88 24 100 34 92 M4 124 C16 118 24 128 34 122',
+      d: 'M96 56 L72 76 L96 96 L72 116 M72 56 L96 76 L72 96 L96 116 M84 62 l5 4 -5 4 -5 -4 Z M84 82 l5 4 -5 4 -5 -4 Z M84 102 l5 4 -5 4 -5 -4 Z',
       role: 'accent',
     },
-    { d: 'M96 44 C110 36 124 46 140 40 C148 38 152 32 150 26', role: 'accent' },
     {
-      d: 'M24 20 l-5 14 M42 36 l-5 14 M118 14 l-5 14 M136 96 l-5 14 M150 136 l-5 14 M22 140 l-5 14 M140 160 l-5 14',
+      d: 'M45 102 l9 -9 M49 89 l10 -10 M52 76 l11 -11 M110 107 l7 -7 M117 110 l5 -5',
       role: 'ambient',
     },
-    shadow(66, 186, 42),
+    {
+      d: 'M7 147 C39 134 88 189 142 150 C161 136 141 125 134 139 Q131 146 140 144 M37 163 Q74 187 113 174',
+      role: 'soft',
+    },
+    {
+      d: 'M18 48 l-7 18 M36 20 l-6 15 M145 49 l-8 20 M134 85 l-6 15 M18 86 l-8 19',
+      role: 'ambient',
+    },
+    shadow(80, 190, 46),
   ],
 
   // Its back arching out of the sea, the striped fin running along the ridge

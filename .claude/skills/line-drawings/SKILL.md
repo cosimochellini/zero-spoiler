@@ -42,6 +42,12 @@ one nobody recognises (owner, 2026-11-05, #1097).
   later in the arc: Franky's forearm with its weapon, Usopp's slingshot.
   Places and arcs show the landmark the arc shows. Each series says what its
   arc is.
+- **Prefer a stylised line portrait when an object alone is hard to recognise
+  at 56 px** (owner preference). Arrange distinctive features and accessories
+  as the reader sees them on the character. Use Jinbe's topknot, curled
+  sideburns, scar and tusks (`summit-war.ts`) or Sengoku's gull cap, round
+  glasses and braided goatee (`skypiea.ts`) as models. Leave eyes and mouths
+  out. Check each stage with the name hidden and keep later details gated.
 - **Reveals stay out of it.** A first drawing never shows, before the story
   does:
   - a death or a fate (a grave, a broken object, a ruin);
@@ -96,7 +102,7 @@ the rest are left to review, so check them yourself.
   (`src/styles/tokens.stylex.ts`), never the series' UI `accent`. A redrawing
   never changes it. Put the accent on the one mark that identifies the record
   (Franky's star, Luffy's hat band), never on everything.
-- **No face and no lettering.** No eyes, no mouth, no "BF-37", no ship's name.
+- **No full faces or lettering.** No eyes, no mouth, no "BF-37", no ship's name.
   A silhouette lion has a mane, not a muzzle.
 - **Symbols are welcome** wherever they help the reader recognise the record:
   a Jolly Roger, an emblem, a house sigil, a flag (owner, 2026-11-05). When
@@ -150,7 +156,7 @@ B may ship when the pull request says it is a B, and review rates it P3 at most
   - **unrecognisable**: a generic object the reader would not link to the
     record, or one that does not read at tile size;
   - **misleading** or **invented** (an object or detail the story never shows);
-  - **a face or lettering**;
+  - **a full face or lettering**;
   - **a reveal before its stage**.
 
 ## Redrawings

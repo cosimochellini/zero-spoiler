@@ -19,8 +19,15 @@ import {
 /** One of Vivi's Peacock Slashers, a pointed jewel, drawn about its centre. */
 const PEACOCK_SLASHER =
   'M0 -30 C12 -30 18 -16 14 -2 L0 34 L-14 -2 C-18 -16 -12 -30 0 -30 Z'
-/** Where her first drawing hangs the jewel: large, swung out on its wire. */
-const SLASHER_SWUNG = 'translate(92 116) rotate(-20) scale(1.6)'
+const VIVI_SLASHER: Stroke[] = [
+  { d: PEACOCK_SLASHER },
+  {
+    d: 'M0 -21 C9 -21 11 -9 7 0 L0 15 L-7 0 C-11 -9 -9 -21 0 -21Z',
+    role: 'accent',
+  },
+  { d: 'M0 -30 V-21 M-14 -2 L-7 0 M14 -2 L7 0 M0 15 V34', role: 'soft' },
+  { d: 'M8 7 l4 -3 M6 13 l4 -3 M4 19 l4 -3', role: 'ambient' },
+]
 
 /**
  * Bon Clay's ballet shoe and its ribbons, in his first drawing and, smaller,
@@ -642,40 +649,24 @@ export const alabastaArt = {
     shadow(80, 184, 30),
   ],
 
-  // One of her Peacock Slashers, large and in 3/4: the jewel with its side
-  // face hatched and the eye of a peacock's feather inside it, on the wire
-  // from the ring she loops round a little finger, swung out on its arc.
-  // She draws them on Zoro at Whisky Peak (65).
+  // Her paired Peacock Slashers swinging out from their finger rings (65).
   'nefertari-vivi': [
-    { d: 'M30 36 a12 5 0 1 0 24 0 a12 5 0 1 0 -24 0' },
-    { d: 'M30 36 v3 a12 5 0 0 0 24 0 v-3', role: 'soft' },
-    { d: 'M52 41 C66 48 74 60 75.6 70.9' },
-    { d: PEACOCK_SLASHER, transform: SLASHER_SWUNG },
+    { d: ellipse(52, 30, 14, 7) },
+    { d: ellipse(108, 30, 14, 7) },
     {
-      d: 'M10 -28 C16 -26 21 -14 18 1 L4 37 L0 34 M14 -2 L18 1',
-      transform: SLASHER_SWUNG,
-    },
-    {
-      d: 'M16 -18 l3 1 M17 -8 l3 1 M13 8 l3 1 M9 18 l3 1',
-      role: 'ambient',
-      transform: SLASHER_SWUNG,
-    },
-    {
-      d: 'M0 -30 V-20 M-14 -2 H-7 M14 -2 H7 M0 34 V14',
+      d: 'M38 30 v5 a14 7 0 0 0 28 0 v-5 M94 30 v5 a14 7 0 0 0 28 0 v-5',
       role: 'soft',
-      transform: SLASHER_SWUNG,
     },
     {
-      d: 'M0 -20 C7 -20 9 -10 7 -2 L0 14 L-7 -2 C-9 -10 -7 -20 0 -20 Z',
-      role: 'accent',
-      transform: SLASHER_SWUNG,
+      d: 'M54 42 C56 65 96 58 110 86 M106 42 Q101 54 84 60 M76 64 Q56 73 50 86',
     },
+    ...moved(VIVI_SLASHER, 'translate(40 122) rotate(15) scale(1.25)'),
+    ...moved(VIVI_SLASHER, 'translate(120 122) rotate(-15) scale(1.25)'),
     {
-      d: 'M136 64 C156 104 146 156 108 176 M70 184 C46 182 26 168 18 148',
+      d: 'M6 138 Q11 184 80 184 Q149 184 154 138',
       role: 'ambient',
       dashed: true,
     },
-    { d: 'M128 98 l10 -2 M132 116 l9 -1 M131 134 l8 1', role: 'ambient' },
   ],
 
   // The smoking volcano above a Sea King skull and the jungle (70).
@@ -1248,36 +1239,32 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // His golden hook lying on its side, the cuff it is set in seen in 3/4, a
-  // thick cigar smoking beside it and a little sand spilt on the table: the
-  // sand that kills the pirates raiding Nanohana (92).
+  // His golden hook upright in its banded cuff, cigar still smoking (92).
   'crocodile': [
-    { d: 'M20 132 H64 M20 164 H64' },
-    { d: 'M20 132 A6 16 0 0 0 20 164', role: 'soft' },
-    { d: ellipse(64, 148, 6, 16) },
-    { d: 'M28 134 V162 M40 134 V162', role: 'soft' },
-    { d: 'M48 158 l6 -4 M50 150 l6 -4', role: 'ambient' },
     {
-      d: 'M70 156 H102 C136 156 150 118 136 92 C128 78 110 76 100 88 C108 88 120 90 126 102 C132 120 122 142 100 142 H70',
+      d: 'M48 113 C47 91 19 86 19 57 C19 7 101 0 113 53 Q92 31 68 42 C45 52 57 73 72 86 Q83 96 82 113',
       role: 'accent',
     },
-    { d: 'M96 182 L142 168 L144 175 L98 189 Z' },
-    { d: 'M130 171.5 l2 7', role: 'soft' },
+    { d: 'M29 63 C22 36 57 16 84 28 M61 83 Q77 98 75 110', role: 'soft' },
     {
-      d: 'M144 170 c6 -8 -2 -14 4 -22 c4 -6 -2 -10 2 -16',
-      role: 'ambient',
-      dashed: true,
+      d: 'M48 107 C12 113 26 127 66 127 C107 127 114 113 82 107 M48 107 V114 Q64 121 82 114 V107',
+    },
+    { d: 'M29 116 L34 158 C35 171 96 171 97 158 L102 116' },
+    {
+      d: 'M31 134 C38 146 92 146 100 134 M33 151 C44 162 89 162 98 151',
+      role: 'soft',
     },
     {
-      d: dots([
-        [12, 180],
-        [22, 176],
-        [30, 182],
-        [40, 178],
-      ]),
+      d: 'M78 138 l7 -9 M88 136 l7 -9 M76 154 l6 -8 M86 152 l6 -8',
       role: 'ambient',
     },
-    shadow(56, 176, 44),
+    { d: 'M87 170 L142 141 Q151 142 148 153 L93 182 Q86 181 87 170Z' },
+    { d: 'M130 148 Q137 150 136 159 M97 165 Q104 167 103 177', role: 'soft' },
+    {
+      d: 'M143 133 C159 111 111 107 134 76 C102 100 140 114 133 127',
+      role: 'ambient',
+    },
+    shadow(78, 189, 62),
   ],
 
   // A royal palace with a great dome between two towers, the desert below.

@@ -417,26 +417,27 @@ export const waterSevenArt = {
     shadow(82, 170, 72),
   ],
 
-  // His black top hat in 3/4, the crown hatched, the band below it, and
-  // Hattori settled on the brim: plump, side on, beak out, in his little tie
-  // (230). No eye. The CP0 mask is set beside it from 746, in
-  // `waterSevenRedrawn`.
+  // Hattori in his little tie perched on the crown of the top hat (230).
   'rob-lucci': [
-    { d: ellipse(72, 140, 54, 14) },
-    { d: 'M38 136 V72 C38 64 106 64 106 72 V136' },
-    { d: ellipse(72, 72, 34, 8) },
-    { d: 'M38 118 Q72 128 106 118 M38 128 Q72 138 106 128', role: 'soft' },
+    { d: 'M31 82 L39 148 Q74 160 109 148 L117 82' },
+    { d: ellipse(74, 82, 43, 9) },
+    { d: 'M38 137 C-8 143 4 169 74 169 C144 169 156 143 110 137' },
+    { d: 'M37 126 Q74 139 111 126 M38 137 Q74 150 110 137', role: 'soft' },
     {
-      d: 'M48 84 l-6 10 M60 86 l-8 14 M72 87 l-8 14 M84 86 l-8 14 M96 84 l-8 14 M104 88 l-4 6 M54 102 l-8 12 M70 104 l-8 12 M86 104 l-8 12 M100 102 l-6 10',
+      d: 'M45 97 l-5 9 M58 99 l-12 21 M72 101 l-12 22 M86 101 l-12 22 M100 99 l-12 22 M109 107 l-7 12',
       role: 'ambient',
     },
     {
-      d: 'M102 144 C100 130 108 118 120 116 C120 106 130 102 136 108 L146 112 L137 116 C138 124 138 136 128 144 C132 148 136 154 138 160 L122 150 C114 152 104 150 102 144 Z',
+      d: 'M27 53 L48 50 Q58 32 80 32 C82 6 109 6 114 23 L127 29 L114 33 C112 45 119 62 100 69 Q79 77 56 60 L25 64 L38 57 Z',
       role: 'accent',
     },
-    { d: 'M108 138 C112 128 120 126 128 130', role: 'soft' },
-    { d: 'M134 120 l5 7 l-8 1 z', role: 'soft' },
-    shadow(76, 166, 62),
+    { d: 'M48 55 Q76 26 94 48 Q86 69 48 55 Z' },
+    {
+      d: 'M59 54 l13 -7 M70 56 l12 -7 M81 56 l6 -5 M77 71 v8 h8 M92 72 v8 h8',
+      role: 'soft',
+    },
+    { d: 'M99 37 L113 40 L106 46 L111 57 L104 64 L100 49 L103 45 Z' },
+    shadow(74, 182, 61),
   ],
 
   // Kalifa's rimless glasses on a half-open binder, the paperwork she

@@ -15,32 +15,41 @@ import {
   wave,
 } from '~/lib/svg/primitives'
 
-/**
- * Sengoku's cap: the crown with its far side hatched, the braided band, the
- * peak. Worn in the first drawing, set down on the ground from 511.
- */
+// The gull with wings spread over the peaked cap, seen head on.
 const SENGOKU_CAP: Stroke[] = [
   {
-    d: 'M7.7 109.1 C6 83.6 19.6 68.3 41.7 68.3 C63.8 68.3 77.4 83.6 75.7 109.1',
+    d: 'M69 33 C49 14 26 17 3 6 Q12 24 30 30 L20 30 Q31 41 48 41 L41 44 Q52 50 68 47 M91 33 C111 14 134 17 157 6 Q148 24 130 30 L140 30 Q129 41 112 41 L119 44 Q108 50 92 47',
   },
+  { d: 'M70 28 C66 7 94 7 90 28 C100 36 94 55 80 55 C66 55 60 36 70 28 Z' },
+  { d: 'M72 25 Q80 21 88 25 L80 35 Z M74 54 V61 M86 54 V61', role: 'soft' },
+  { d: 'M37 99 L29 75 Q25 60 80 60 Q135 60 131 75 L123 99 Z' },
+  { d: 'M35 90 Q80 84 125 90 M37 99 Q45 115 80 113 Q115 115 123 99' },
   {
-    d: 'M6 109.1 C6 102.3 77.4 102.3 77.4 109.1 V117.6 C77.4 124.4 6 124.4 6 117.6 Z',
+    d: 'M54 72 Q68 67 80 80 Q92 67 106 72 M80 80 V85 M42 94 H118',
     role: 'accent',
   },
   {
-    d: 'M6 117.6 C-0.8 121 -2.5 129.5 4.3 132.9 C19.6 139.7 53.6 138 68.9 131.2 C74 127.8 75.7 122.7 72.3 119.3',
-  },
-  {
-    d: 'M58.7 75.1 l-5.1 6.8 M65.5 81.9 l-6.8 8.5 M70.6 90.4 l-6.8 8.5 M74 98.9 l-5.1 5.1',
+    d: 'M115 69 l-6 10 M124 72 l-7 11 M55 104 Q80 111 105 104',
     role: 'ambient',
   },
-  { d: 'M17.9 83.6 C28.1 75.1 43.4 73.4 55.3 76.8', role: 'soft' },
-  { d: 'M14.5 132.9 C28.1 136.3 50.2 136.3 63.8 131.2', role: 'soft' },
+]
+
+const SENGOKU_GLASSES: Stroke[] = [
+  { d: `${circle(56, 132, 15)} ${circle(104, 132, 15)}` },
+  { d: 'M71 130 Q80 124 89 130 M41 128 L29 117 M119 128 L131 117' },
+  { d: 'M48 132 l8 -9 M96 132 l8 -9', role: 'ambient' },
+  {
+    d: 'M62 152 Q80 159 98 152 Q96 162 89 165 Q93 172 85 177 L86 183 H74 L75 177 Q67 172 71 165 Q64 162 62 152 Z',
+  },
+  {
+    d: 'M69 155 L89 165 L75 177 M71 165 L86 176 M79 160 L90 155 M75 183 L69 193 Q80 196 91 193 L85 183',
+    role: 'soft',
+  },
 ]
 
 /**
  * The Buddha's open palm, raised with the fingers up, the heel of the hand
- * over the cap and the shock of the push ringing round it: the giant golden
+ * beside the braid and the shock of the push ringing round it: the giant golden
  * form he takes at Marineford from 480, and keeps after he retires.
  */
 const SENGOKU_PALM: Stroke[] = [
@@ -50,25 +59,6 @@ const SENGOKU_PALM: Stroke[] = [
   { d: 'M34 66 C44 70 56 70 66 66' },
   { d: 'M44 30 V38 M53 30 V38 M62 32 V40', role: 'soft' },
   { d: 'M8 60 C2 44 4 24 14 10 M80 62 C88 46 88 26 78 10', role: 'ambient' },
-]
-
-/**
- * Sengoku's goat side on with no eye drawn, chewing a sheet of paperwork, and
- * the ground it stands on, beside the cap worn or set down.
- */
-const SENGOKU_GOAT: Stroke[] = [
-  {
-    d: 'M112 116 H144 C152 116 156 124 154 134 C152 142 146 148 136 148 H118 C110 148 106 142 106 134 C106 124 108 116 112 116 Z',
-  },
-  { d: 'M112 148 V178 M120 148 V176 M138 148 V176 M146 146 V178' },
-  {
-    d: 'M112 118 C110 106 108 96 112 88 C116 80 112 74 106 72 C98 70 92 74 92 80 C92 86 98 88 104 86',
-  },
-  { d: 'M110 74 C112 64 120 60 128 64 M112 80 l10 2', role: 'soft' },
-  { d: 'M92 82 l-1 9 l5 -3' },
-  { d: 'M94 78 l-18 -4 l-2 12 l18 4 z', role: 'soft' },
-  { d: 'M154 122 l6 -6' },
-  { d: 'M-2 182 H158', role: 'ambient', dashed: true },
 ]
 
 /**
@@ -540,12 +530,8 @@ export const skypieaArt = {
     shadow(80, 182, 48),
   ],
 
-  // His Marine cap in 3/4, the braided band as the accent and the peak
-  // turned toward the reader, and the goat at his side chewing a sheet of
-  // paperwork: he chairs the Warlords' meeting with it beside him (151). The
-  // Buddha's palm rises over it from 480, and the cap is set down at his
-  // retirement from 511, in `skypieaRedrawn`.
-  'sengoku': [...SENGOKU_CAP, ...SENGOKU_GOAT],
+  // His gull cap, round spectacles and braided goatee at the meeting (151).
+  'sengoku': [...SENGOKU_CAP, ...SENGOKU_GLASSES],
 
   // The small sake barrel he drinks from, its far side hatched, and the drip
   // stand beside his chair with its line running down as the accent: the
@@ -580,48 +566,24 @@ export const skypieaArt = {
     shadow(70, 186, 46),
   ],
 
-  // His pink feather coat on its own, open and turned 3/4, the way he wears
-  // it when he arrives for the Warlords' meeting (233, ep. 151): the feathered
-  // lapels in his colour, plumes along the sleeves and the hem, the inside of
-  // the back hatched, and his sunglasses over the collar, where he wears
-  // them, at half size and without the hatching on their lenses. No strings:
-  // they are not named or explained before chapter 724 (ep. 655). The strings
-  // cut and his glasses fallen and cracked from 733, and a new pair stood
-  // upright from 746, in `skypieaRedrawn`.
+  // Swept glasses above the flared feather collar at the meeting (151).
   'donquixote-doflamingo': [
+    ...moved(DOFLAMINGO_GLASSES, 'translate(4 -46) scale(0.95)'),
     {
-      d: 'M68 52 Q88 46 106 50 M68 52 Q62 50.2 57.1 64.2 L64.7 63.3 Q58.6 61.6 53.8 75.5 L61.3 74.7 Q55.3 72.9 50.5 86.9 L58 86 Q51.7 86.4 51.8 100.6 L58.7 97.3 Q52.4 97.7 52.5 111.9 L59.3 108.7 Q53 109 53.2 123.2 L60 120 M106 50 Q111.3 51 109.4 64.4 L104 60.7 Q109.3 61.7 107.4 75.1 L102 71.3 Q107.3 72.3 105.4 85.8 L100 82 Q105.4 81.8 106.4 94.3 L100.3 92 Q105.7 91.8 106.7 104.3 L100.7 102 Q106.1 101.8 107.1 114.3 L101 112',
-      role: 'accent',
+      d: 'M80 163 Q54 141 49 90 L40 100 Q37 82 12 70 Q10 91 22 104 L3 96 Q4 120 25 131 L9 129 Q16 154 47 157 L33 165 Q49 177 80 163 Z',
     },
     {
-      d: 'M68 52 C72 74 70 98 60 120 M106 50 C104 70 104 92 101 112',
+      d: 'M80 163 Q106 141 111 90 L120 100 Q123 82 148 70 Q150 91 138 104 L157 96 Q156 120 135 131 L151 129 Q144 154 113 157 L127 165 Q111 177 80 163 Z',
+    },
+    {
+      d: 'M23 86 Q46 135 80 163 Q114 135 137 86 M17 112 Q36 140 65 155 M143 112 Q124 140 95 155',
       role: 'soft',
     },
     {
-      d: 'M68 52 C56 56 44 62 36 70 Q30.7 68.9 26.6 86.3 L33.2 84 Q27.9 82.9 23.8 100.3 L30.4 98 Q25.1 96.9 21 114.3 L27.6 112 Q22.3 110.9 18.2 128.3 L24.8 126 Q19.5 124.9 15.4 142.3 L22 140 Q20.6 147.1 32.9 150.3 L32 142 Q30.6 149.1 42.9 152.3 L42 144',
-    },
-    { d: 'M46 96 L42 144', role: 'soft' },
-    {
-      d: 'M40 146 Q35.8 144.4 30.3 157.6 L36 156.7 Q31.8 155.1 26.3 168.2 L32 167.3 Q27.8 165.8 22.3 178.9 L28 178',
-    },
-    {
-      d: 'M106 50 C114 54 122 58 128 64 Q132.4 63.2 135.9 80.1 L130.4 77.6 Q134.8 76.8 138.3 93.7 L132.8 91.2 Q137.2 90.4 140.7 107.3 L135.2 104.8 Q139.6 104 143.1 120.9 L137.6 118.4 Q142 117.6 145.5 134.5 L140 132 Q141.5 138.1 131.7 141.3 L132 134 Q133.5 140.1 123.7 143.3 L124 136',
-    },
-    { d: 'M120 88 L124 134', role: 'soft' },
-    {
-      d: 'M128 136 Q132.4 134.9 136.2 148.1 L130.7 146.7 Q135 145.6 138.9 158.8 L133.3 157.3 Q137.7 156.2 141.5 169.5 L136 168',
-    },
-    {
-      d: 'M28 178 Q28.6 170.8 44.9 171.3 L41 179 Q41.6 171.8 57.9 172.3 L54 180 Q54.6 172.8 70.9 173.3 L67 181 Q67.6 173.8 83.9 174.3 L80 182 Q78.3 175 95.6 169.9 L94 178.5 Q92.3 171.5 109.6 166.4 L108 175 Q106.3 168 123.6 162.9 L122 171.5 Q120.3 164.5 137.6 159.4 L136 168',
-    },
-    { d: 'M60 120 L56 180 M101 112 L106 174' },
-    {
-      d: 'M72 72 l28 -19 M72 92 l30 -20 M66 116 l36 -24 M62 140 l40 -27 M60 162 l44 -29 M64 178 l40 -27',
+      d: 'M29 142 l15 7 M131 142 l-15 7 M60 89 l21 -7 M65 103 l30 -11 M70 117 l20 -8 M76 131 l9 -4',
       role: 'ambient',
     },
-    { d: 'M46 128 l4 7 M30 98 l4 7 M114 140 l4 6 M42 164 l4 6', role: 'soft' },
-    ...moved(DOFLAMINGO_GLASSES.slice(0, 4), 'translate(46 -18) scale(0.5)'),
-    shadow(82, 192, 56),
+    shadow(80, 185, 54),
   ],
 
   // His open jacket with the sash knotted at the waist, the way he stands on
@@ -1418,13 +1380,6 @@ function fallenOff(strokes: Stroke[]): Stroke[] {
   return strokes.map((stroke) => ({ ...stroke, transform: FALLEN }))
 }
 
-/** Sengoku's cap, taken off and set down on the ground beside the goat. */
-function setDown(strokes: Stroke[]): Stroke[] {
-  const down = 'translate(0 44)'
-
-  return strokes.map((stroke) => ({ ...stroke, transform: down }))
-}
-
 /**
  * The riveted steel plate Kuma's paw is pressed into, its edge hatched: the
  * weapon he is made into, beside the small Bible from 469 and alone from
@@ -1808,25 +1763,26 @@ export const skypieaRedrawn: Redrawings = {
     },
   ],
 
-  // The Buddha's open palm raised over the cap, the goat beside it: he takes
-  // his giant golden form on the plaza at Marineford when Luffy reaches the
-  // scaffold at 480 (ch. 571). Then the same cap set down on the ground, the
-  // palm still over it: he steps down as fleet admiral before Kong at 511
-  // (ch. 594), and after the two years he goes bareheaded, the fruit still
-  // his. The crown's far side is hatched, never filled.
+  // The palm appears at Marineford (480), then the cap comes off at retirement (511).
   'sengoku': [
     {
       episode: 480,
       chapter: 571,
-      value: [...SENGOKU_CAP, ...SENGOKU_GOAT, ...SENGOKU_PALM],
+      value: [
+        ...moved(
+          [...SENGOKU_CAP, ...SENGOKU_GLASSES],
+          'translate(0 6) scale(0.82)',
+        ),
+        ...moved(SENGOKU_PALM, 'translate(93 132) scale(0.76)'),
+      ],
     },
     {
       episode: 511,
       chapter: 594,
       value: [
-        ...setDown(SENGOKU_CAP),
-        ...SENGOKU_GOAT,
-        ...setDown(SENGOKU_PALM),
+        ...moved(SENGOKU_GLASSES, 'translate(0 -101)'),
+        ...moved(SENGOKU_CAP, 'translate(0 109) scale(0.72)'),
+        ...moved(SENGOKU_PALM, 'translate(93 67) scale(0.76)'),
       ],
     },
   ],
