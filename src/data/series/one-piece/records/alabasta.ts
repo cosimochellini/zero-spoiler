@@ -896,16 +896,31 @@ export const alabasta: OnePieceSaga = {
         en: 'He is a duck the size of a man, a saddle on his back and a canteen at his neck, and he runs faster than a horse when his mistress asks it of him. He understands everything said to him and answers in gestures, and drinks from his canteen far more than he should. When she is in danger he puts himself in front of her without thinking.',
       },
       status: [{ episode: 65, value: 'alive' }],
+      // Whose duck he is opens with Vivi at ch 114 / ep 67; Alabasta and his
+      // squad wait for "Captain Karoo" at ch 183 p. 13 / ep 113 (#2243).
       affiliation: [
         {
           episode: 65,
           value: {
-            it: 'Cavalcatura di Miss Wednesday; Squadra delle Super Anatre di Alabasta, capitano',
-            en: 'Miss Wednesday’s mount; Alabasta’s Super Spot-Billed Duck Squad, captain',
+            it: 'Cavalcatura di Miss Wednesday',
+            en: 'Miss Wednesday’s mount',
+          },
+        },
+        {
+          episode: 67,
+          chapter: 114,
+          value: { it: 'Cavalcatura di Bibi', en: 'Vivi’s mount' },
+        },
+        {
+          episode: 113,
+          chapter: 183,
+          value: {
+            it: 'Cavalcatura di Bibi; Squadra delle Super Anatre di Alabasta, capitano',
+            en: 'Vivi’s mount; Alabasta’s Super Spot-Billed Duck Squad, captain',
           },
         },
       ],
-      origin: [{ episode: 65, value: ALABASTA }],
+      origin: [{ episode: 113, chapter: 183, value: ALABASTA }],
     },
     'mr-5': {
       relationships: alabastaRelationships['mr-5'],

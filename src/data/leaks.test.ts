@@ -1214,6 +1214,35 @@ describe('a short name', () => {
     },
   )
 
+  it('is reported for every one a text says, each on its own line', () => {
+    // So `need every short name a record drops …` sees each dropped word.
+    const probe = probeOf('chapter', [1, 1], everywhere('Patrek, the Mountain'))
+    const lines = scans.get('game-of-thrones')?.linesOf(probe, false) ?? []
+
+    expect(lines).toContain(
+      'probe (en) names patrek-of-kings-mountain as Patrek',
+    )
+    expect(lines).toContain(
+      'probe (en) names patrek-of-kings-mountain as Mountain',
+    )
+  })
+
+  it('belongs to the record’s own name, not to its anime name', () => {
+    const record: Entity = {
+      episodeName: { chapter: 5, name: everywhere('Leol Fixture') },
+      id: 'fixture-person',
+      kind: 'character',
+      name: everywhere('Hagya Fixture'),
+      revealedAtChapter: 1,
+      revealedAtEpisode: 1,
+      shortNames: { drop: ['Hagya'] },
+      summary: everywhere('A person.'),
+      visual: { art: 'fixture-person', tint: 'yellow' },
+    }
+
+    expect(laterNameOf(record)).not.toHaveProperty('shortNames')
+  })
+
   it.each(NO_SHORT_NAMES)(
     'of $slug is not $said, which names no $id',
     ({ id, said, slug }) => {

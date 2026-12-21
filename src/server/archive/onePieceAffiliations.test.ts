@@ -239,6 +239,17 @@ const MOVED: Moved[] = [
     'Beasts Pirates, governor-general; fell at Wano',
   ],
   ['kurozumi-orochi', 1078, 1051, 'Shogun of Wano', 'Deposed'],
+  // #2243: Miss Wednesday's duck at 65, Vivi's once she is (ch 114, ep 67),
+  // and captain of Alabasta's duck squad at "Captain Karoo", ch 183 p. 13,
+  // ep 113.
+  ['karoo', 67, 114, 'Miss Wednesday’s mount', 'Vivi’s mount', true],
+  [
+    'karoo',
+    113,
+    183,
+    'Vivi’s mount',
+    'Vivi’s mount; Alabasta’s Super Spot-Billed Duck Squad, captain',
+  ],
   // #1682: she opens on the beach, ep 893 / ch 911, as a girl of Kuri;
   // Hitetsu names Amigasa Village at ch 912, ep 894.
   ['tama', 893, 911, undefined, 'Kuri, Wano', true],
