@@ -56,6 +56,12 @@ this verification.
    Milki, Canaria and Goto throughout the new Italian titles and bodies. Added a
    regression assertion against those English forms in the new Italian copy.
 
+7. Replaced the seven stories “Among the sixteen candidates” with one shared
+   story (#2260). Each had told its owner’s result in the first count, which was
+   void for low turnout and did not choose the sixteen. The shared text gives
+   the seven results of the fourth count, which did (chapter 325, episode 141),
+   and drops the candidates’ aims, which only chapter 326 is cited for.
+
 All remaining markers resolve to existing characters and respect episode,
 chapter and source restrictions. Gon and Ging’s completed treetop conversation
 waits for chapter 339, which contains the license return and remaining advice.

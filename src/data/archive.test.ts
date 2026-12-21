@@ -721,9 +721,7 @@ describe.each(LOADED_SERIES)(
  * not their English text, by series, each with its owners. An arc page shows
  * such a group as one event, with the first story's text (`eventsOf`), so
  * each group here must be one scene told by each side. Every other group
- * shares one text (#2136). Hunter x Hunter's "Among the sixteen candidates"
- * group differs in facts, not only in its owner's name, and is listed as it
- * stands.
+ * shares one text (#2136).
  */
 const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
   'one-piece': {
@@ -750,15 +748,6 @@ const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
       'phinks',
       'shalnark',
       'shizuku',
-    ],
-    '141:326::Among the sixteen candidates': [
-      'bushidora-ambitious',
-      'cutie-beauty',
-      'ickshonpe-katocha',
-      'linne-horsdoeuvre',
-      'loupe-highland',
-      'sanbica-norton',
-      'teradein-neutral',
     ],
     '148:376:chapter:The trial': ['camilla-hui-guo-rou', 'cleapatro'],
     '148:379:chapter:The witness': ['cashew', 'luini'],

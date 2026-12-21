@@ -1,5 +1,22 @@
 import type { Story, Timeline } from '~/data/types'
 
+/**
+ * The seven candidates from outside the Zodiacs whose records open here. Filed
+ * under each of them, and a chronicle may not link its own owner, so they go
+ * unlinked (#1999, #2260).
+ */
+const SIXTEEN_CANDIDATES = {
+  episode: 141,
+  chapter: 326,
+  value: {
+    title: { it: 'Tra i sedici candidati', en: 'Among the sixteen candidates' },
+    body: {
+      it: 'Il quarto scrutinio per la presidenza è il primo a raggiungere l’affluenza richiesta del 95 per cento. Nessuno ottiene la maggioranza, quindi i sedici Hunter più votati passano allo scrutinio successivo. [[beans|Beans]] li presenta in un video dell’Associazione Hunter. Ickshonpai è sesto con ventisei voti e Teradain settimo con ventuno. Sanbika e Rinne hanno tredici voti a testa, Bushidora e Lupe dodici a testa e Cutie dieci. Se neanche il prossimo scrutinio valido darà la maggioranza a qualcuno, resteranno in corsa solo otto candidati.',
+      en: 'The fourth count in the election for chairman is the first to reach the required turnout of 95 percent. Nobody wins a majority, so the sixteen Hunters with the most votes go on to the next count. [[beans|Beans]] introduces them in a video from the Hunter Association. Ickshonpe is sixth with twenty-six votes, and Teradein is seventh with twenty-one. Sanbica and Linne have thirteen votes each, Bushidora and Loupe have twelve each, and Cutie has ten. If the next valid count gives nobody a majority either, only eight candidates will stay in the race.',
+    },
+  },
+}
+
 /** Election stories, episodes 137–148 and chapters 319–339 (#914). */
 export const electionChronicles = {
   'beans': [
@@ -275,20 +292,7 @@ export const electionChronicles = {
     },
   ],
   'bushidora-ambitious': [
-    {
-      episode: 141,
-      chapter: 326,
-      value: {
-        title: {
-          it: 'Tra i sedici candidati',
-          en: 'Among the sixteen candidates',
-        },
-        body: {
-          it: '[[beans|Beans]] presenta Bushidora tra i sedici Hunter rimasti in corsa per la presidenza. Al primo scrutinio ha ricevuto otto voti. Il comitato trasmette una presentazione dei candidati con i loro risultati e obiettivi. L’elezione continua: il prossimo scrutinio deve ridurre il numero degli Hunter ancora in gara.',
-          en: '[[beans|Beans]] introduces Bushidora as one of the sixteen Hunters still running for chairman. He received eight votes in the first count. The committee broadcasts introductions covering the candidates’ achievements and aims. The election continues, with the next count set to reduce the number of Hunters remaining in the race.',
-        },
-      },
-    },
+    SIXTEEN_CANDIDATES,
     {
       episode: 142,
       chapter: 328,
@@ -316,20 +320,7 @@ export const electionChronicles = {
     },
   ],
   'cutie-beauty': [
-    {
-      episode: 141,
-      chapter: 326,
-      value: {
-        title: {
-          it: 'Tra i sedici candidati',
-          en: 'Among the sixteen candidates',
-        },
-        body: {
-          it: '[[beans|Beans]] presenta Cutie tra i sedici Hunter rimasti in corsa per la presidenza. Al primo scrutinio ha ricevuto dieci voti, condividendo l’undicesimo posto. Il comitato trasmette una presentazione dei candidati con i loro risultati e obiettivi. L’elezione continua: il prossimo scrutinio deve ridurre il numero degli Hunter ancora in gara.',
-          en: '[[beans|Beans]] introduces Cutie as one of the sixteen Hunters still running for chairman. She received ten votes in the first count, tying for eleventh place. The committee broadcasts introductions covering the candidates’ achievements and aims. The election continues, with the next count set to reduce the number of Hunters remaining in the race.',
-        },
-      },
-    },
+    SIXTEEN_CANDIDATES,
     {
       episode: 143,
       chapter: 329,
@@ -343,20 +334,7 @@ export const electionChronicles = {
     },
   ],
   'ickshonpe-katocha': [
-    {
-      episode: 141,
-      chapter: 326,
-      value: {
-        title: {
-          it: 'Tra i sedici candidati',
-          en: 'Among the sixteen candidates',
-        },
-        body: {
-          it: '[[beans|Beans]] presenta Ickshonpai tra i sedici Hunter rimasti in corsa per la presidenza. Al primo scrutinio si è classificato terzo con ventisei voti. Il comitato trasmette una presentazione dei candidati con i loro risultati e obiettivi. L’elezione continua: il prossimo scrutinio deve ridurre il numero degli Hunter ancora in gara.',
-          en: '[[beans|Beans]] introduces Ickshonpe as one of the sixteen Hunters still running for chairman. He placed third with twenty-six votes in the first count. The committee broadcasts introductions covering the candidates’ achievements and aims. The election continues, with the next count set to reduce the number of Hunters remaining in the race.',
-        },
-      },
-    },
+    SIXTEEN_CANDIDATES,
     {
       episode: 144,
       chapter: 331,
@@ -370,37 +348,9 @@ export const electionChronicles = {
       source: 'chapter',
     },
   ],
-  'linne-horsdoeuvre': [
-    {
-      episode: 141,
-      chapter: 326,
-      value: {
-        title: {
-          it: 'Tra i sedici candidati',
-          en: 'Among the sixteen candidates',
-        },
-        body: {
-          it: '[[beans|Beans]] presenta Rinne tra i sedici Hunter rimasti in corsa per la presidenza. Al primo scrutinio ha ricevuto sei voti. Il comitato trasmette una presentazione dei candidati con i loro risultati e obiettivi. L’elezione continua: il prossimo scrutinio deve ridurre il numero degli Hunter ancora in gara.',
-          en: '[[beans|Beans]] introduces Linne as one of the sixteen Hunters still running for chairman. She received six votes in the first count. The committee broadcasts introductions covering the candidates’ achievements and aims. The election continues, with the next count set to reduce the number of Hunters remaining in the race.',
-        },
-      },
-    },
-  ],
+  'linne-horsdoeuvre': [SIXTEEN_CANDIDATES],
   'loupe-highland': [
-    {
-      episode: 141,
-      chapter: 326,
-      value: {
-        title: {
-          it: 'Tra i sedici candidati',
-          en: 'Among the sixteen candidates',
-        },
-        body: {
-          it: '[[beans|Beans]] presenta Lupe tra i sedici Hunter rimasti in corsa per la presidenza. Al primo scrutinio ha ricevuto cinque voti, condividendo il diciannovesimo posto. Il comitato trasmette una presentazione dei candidati con i loro risultati e obiettivi. L’elezione continua: il prossimo scrutinio deve ridurre il numero degli Hunter ancora in gara.',
-          en: '[[beans|Beans]] introduces Loupe as one of the sixteen Hunters still running for chairman. He received five votes in the first count, tying for nineteenth place. The committee broadcasts introductions covering the candidates’ achievements and aims. The election continues, with the next count set to reduce the number of Hunters remaining in the race.',
-        },
-      },
-    },
+    SIXTEEN_CANDIDATES,
     {
       episode: 142,
       chapter: 328,
@@ -424,37 +374,9 @@ export const electionChronicles = {
       },
     },
   ],
-  'sanbica-norton': [
-    {
-      episode: 141,
-      chapter: 326,
-      value: {
-        title: {
-          it: 'Tra i sedici candidati',
-          en: 'Among the sixteen candidates',
-        },
-        body: {
-          it: '[[beans|Beans]] presenta Sanbika tra i sedici Hunter rimasti in corsa per la presidenza. Al primo scrutinio ha ricevuto dieci voti, condividendo l’undicesimo posto. Il comitato trasmette una presentazione dei candidati con i loro risultati e obiettivi. L’elezione continua: il prossimo scrutinio deve ridurre il numero degli Hunter ancora in gara.',
-          en: '[[beans|Beans]] introduces Sanbica as one of the sixteen Hunters still running for chairman. She received ten votes in the first count, tying for eleventh place. The committee broadcasts introductions covering the candidates’ achievements and aims. The election continues, with the next count set to reduce the number of Hunters remaining in the race.',
-        },
-      },
-    },
-  ],
+  'sanbica-norton': [SIXTEEN_CANDIDATES],
   'teradein-neutral': [
-    {
-      episode: 141,
-      chapter: 326,
-      value: {
-        title: {
-          it: 'Tra i sedici candidati',
-          en: 'Among the sixteen candidates',
-        },
-        body: {
-          it: '[[beans|Beans]] presenta Teradain tra i sedici Hunter rimasti in corsa per la presidenza. Al primo scrutinio si è classificato tredicesimo con nove voti. Il comitato trasmette una presentazione dei candidati con i loro risultati e obiettivi. L’elezione continua: il prossimo scrutinio deve ridurre il numero degli Hunter ancora in gara.',
-          en: '[[beans|Beans]] introduces Teradein as one of the sixteen Hunters still running for chairman. He placed thirteenth with nine votes in the first count. The committee broadcasts introductions covering the candidates’ achievements and aims. The election continues, with the next count set to reduce the number of Hunters remaining in the race.',
-        },
-      },
-    },
+    SIXTEEN_CANDIDATES,
     {
       episode: 142,
       chapter: 328,
