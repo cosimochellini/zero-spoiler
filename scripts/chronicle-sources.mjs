@@ -6157,6 +6157,230 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapters 897–898 and episodes 872–873 (Reiju page Qref c897 ep=872; Episode_872: the siblings don their raid suits and shield Sanji and Luffy from the bullets; Chapter_898 and Episode_873: as Sanji and Luffy fly over the blockade fleet, Reiju takes down its crews with her poison to shield them). Brownie, the officer who gives the order (anime), is left out. https://onepiece.fandom.com/wiki/Chapter_898',
     },
   },
+  'carrot': {
+    '753:807': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_753',
+      note: 'Threshold entry. Chapter 804 and episode 753 (Chapter_804 and Episode_753: the broken gate and the missing guard, the rabbit mink spying on the pirates, her attack, Zoro’s slash dodged and the clash with his sword, the dog mink on the crocodile-like beast telling her to stop because of an intruder in the Whale Forest, Usopp seeing Nami’s top). Filed at the record’s pair. Wanda stays unnamed: her record opens at 754/806. The jump to survey the forest is episode 754 and is left out.',
+    },
+    '778:823': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_778',
+      note: 'Chapter 823 and episodes 777–778 (Chapter_823, Episode_777 and Episode_778: Carrot offering to help, the stowaway reveal, Pedro wanting to turn back, Wanda would be angry, her carrot-themed provisions that will not last, Luffy letting her stay while eating her carrot, the pounce and the head pat). The bites and the newspaper about Baltigo are left out.',
+    },
+    '796:835': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_796',
+      note: 'Chapter 835 and episode 796 (Chapter_835 and Episode_796, Nami’s account: the fake Luffy revealed as Brûlée, Nami escaping with the Clima-Tact, Carrot’s attack reflected by a mirror, the second attack and the larger mirror that pulls her inside and closes). The pair of Carrot’s `captured` step and of Brûlée’s fruit step. “Mirro-World” is left unnamed; “Big Mom’s daughter” is left out.',
+    },
+    '815:849': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_815',
+      note: 'Chapter 849 and episodes 814–815 (Chapter_849, Episode_814 and Episode_815: the frog double over the pot, the real Carrot in the attic crying for help, the rock at Randolph, the kicked pot, the electro ball into the floor, Diesel running to Big Mom and crashing when Carrot covers his eyes). The pair of her `alive` step: the electro and Diesel are episode 815. Diesel is not a record and stays unnamed; Chopper’s Monster Point is his own story’s.',
+    },
+    '850:878': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_850',
+      note: 'Chapters 877–878 and episodes 849–850 (Chapter_877: the bombs in Pedro’s jacket; Chapter_878 and Episode_850: the candy melts, Nami holding Carrot back because Pedro gave his life, the flashback of sword practice with Shishilian, the gauntlets and “everyone’s turn will come”, Katakuri dodging and pinning her under his foot, Luffy dragging Katakuri into the mirror, the Coup de Burst). Filed at 850/878, the pair of Pedro’s `deceased` step. Her tears (episode only) are left out.',
+    },
+    '863:889': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_863',
+      note: 'Chapters 888–889 and episodes 862–863 (Chapter_888 and Episode_862: Daifuku’s fleet ahead and Big Mom behind, Carrot volunteering, the Sulong change under the full moon, the flight across the water, the crew and the helm; Chapter_889 and Episode_863: the helms of the other ships, the genie wrecking its own fleet, her exhaustion, Brook carrying her back, covering her eyes to change back). Filed at 863, not 862: Brook’s rescue and her change back are episode 863 (Episode_863). The long fur and red eyes (episode only) are left out.',
+    },
+    '877:902': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_877',
+      note: 'Chapter 902 and episode 877 (Chapter_902 and Episode_877: Sanji learning of Pedro’s death and thinking back to meeting him, Carrot trying to cheer him up and crying, Sanji comforting her, Chopper treating Luffy). Her exact words (episode only) are left out.',
+    },
+    '993:985': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_993',
+      note: 'Chapters 981–985 and episodes 987–993 (Chapter_981 and Episode_987: Nami, Carrot and Shinobu leave to look for Momonosuke; Chapter_982 and Episode_989: Prometheus spots them; Chapter_983 and Episode_991: Big Mom chasing them for Zeus, making homies; Chapter_985 and Episode_993: Nami and Carrot seized). New `captured` step at 993/985 (#1554, a hold inside a fight). Shinobu’s escape (episode only) is left out.',
+    },
+    '996:987': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_996',
+      note: 'Chapter 987 and episode 996 (Chapter_987: Nami and Carrot use the Clima-Tact and electro to free themselves from the homies; Episode_996: Nami and Carrot fight back against the homies with electricity). New `alive` step at 996/987. Big Mom running at Luffy (chapter only) and the homies’ deaths (episode only) are left out.',
+    },
+    '1009:995': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1009',
+      note: 'Chapter 995 and episode 1009 (Carrot page Qref c995 ep=1009; Chapter_995 and Episode_1009: Perospero about to shoot Marco with a candy arrow, Carrot and Wanda in their Sulong forms slashing his face, Carrot blaming him for Pedro’s death, Big Mom going back and Marco going after her). Big Mom holding Marco by the neck and Perospero’s retort are chapter only and left out. Agrees with Perospero’s 1021/1006 story.',
+    },
+    '1083:1056': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1083',
+      note: 'Chapter 1056 and episode 1083 (Carrot page Qref c1056 p4-5 ep=1083; Chapter_1056 and Episode_1083: the dukes staying in Wano to serve Momonosuke, the Mokomo Dukedom entrusted to Carrot, her protest that others are stronger, Pedro’s will). The pair of her role and affiliation steps. Wanda and the Musketeers backing her are chapter only and left out.',
+    },
+  },
+  'wanda': {
+    '754:806': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_754',
+      note: 'Threshold entry. Chapters 804–805 and episodes 753–754 (Chapter_804, Chapter_805, Episode_753 and Episode_754: Wanda stopping the rabbit mink, Nami’s clothes, the ride to the Whale Forest, the Guardians calmed and called back, the country laid waste, the offer to take Luffy to his friends, her silence when he is glad Sanji is alive). Filed at the record’s pair. Carrot (807), Pedro (810) and Jack (809) open later and stay unnamed; the corpse line is left out.',
+    },
+    '761:811': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_761',
+      note: 'Chapter 811 and episode 761 (Chapter_811 and Episode_761, the flashback ten days earlier: the gas cleared, Wanda attacking Nami thinking she is with Jack, Nami overpowering her, the lit explosive, Tristan, Pedro confirming, Wanda in tears, the cure for every mink). Tristan is not a record and stays unnamed; the lick (chapter only) is left out.',
+    },
+    '779:824': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_779',
+      note: 'Chapter 824 and episode 779 (Chapter_824: Bariete confessing that Carrot bribed him, Wanda trusting Luffy, asking Inuarashi to rest and offering guards, Inuarashi wondering how the Beasts Pirates found Zou and fearing their return; Episode_779 cast list and Anime Notes: Wanda, Bariete and Inuarashi appear, and the anime extends the Wanda and Bariete conversation). The vivre card guess (chapter only) is left out.',
+    },
+    '1003:992': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1003',
+      note: 'Chapter 992 and episode 1003 (Carrot page Qref c992 p4 ep=1003; Chapter_992: Wanda chasing Carrot, who goes after Perospero to avenge Pedro; Episode_1003: Wanda and the minks holding off the Beasts Pirates climbing to the roof, Carrot leaving after hearing Perospero; Chapter_988: the full moon). The attack itself is Carrot’s 1009/995 story.',
+    },
+  },
+  'jack': {
+    '757:809': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_757',
+      note: 'Threshold entry. Chapter 808 and episode 757 (Chapter_808 and Episode_757: seventeen days earlier, the gate broken, the mammoth, the demand for the ninja, the offer to talk with the duke, the trunk, the Pleasures driven back with electro, the Gifters). Filed at the record’s pair. Raizo (768/824) stays “a ninja”. “The Drought” and his rank are left out: his epithet and affiliation open at chapter 810.',
+    },
+    '760:810': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_760',
+      note: 'Chapters 809–810 and episodes 759–760 (Chapter_809 and Episode_759: Inuarashi’s dropped sword and offer, the trunk, “until the ninja stands before me”, his love of destruction, six o’clock, the night ruler flipping him, his human form; Chapter_810 and Episode_760: five days, the minks ahead but unable to bring him down, the gas, the killing while asking about the ninja, the crucifixions and torture, his departure the next day to rescue Doflamingo). Nekomamushi (761/813) stays unnamed. The bounty (759/813) and the severed limbs are left out.',
+    },
+    '779:824': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_779',
+      note: 'Chapters 817–824 and episodes 768–779 (Chapter_817 and Episode_768: the obituary torn up; Chapter_819 and Episode_772: his men back without Raizo, the plan to kill the elephant; Chapter_821 and Episode_774: cannon fire on the same spot of a front leg, Zunesha’s trunk, the fleet smashed, the crew thrown into the sea; Chapter_824: Jack underwater, furious, waiting to be rescued; Jack page Qref c824 p9 ep=779 and the Episode_779 cast list). Filed at 779/824, the last pair it tells. The broken mask and his terror are left out.',
+    },
+    '912:921': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_912',
+      note: 'Chapter 921 and episode 912 (Chapter_921 and Episode_912: the thieves robbing the food Luffy gave out, Jack arriving, their leader wounding him, the duel, the storm clouds, Kaido in person ordering him to find Luffy). The leader stays unnamed: Ashura Doji’s epithet and affiliation open at chapter 930. Kaido’s dragon form (his fruit step is 1014/999) and Kaido being drunk are left out.',
+    },
+    '1003:991': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1003',
+      note: 'Chapters 988–991 and episodes 997–1003 (Chapter_988 and Episode_997: Jack’s platoon on the roof, the minks’ Sulong forms; Chapter_990 and Episode_1000: Jack’s mammoth form overpowering the minks, the dukes changing; Chapter_991 and Episode_1003: the dukes beat him and Kaido steps in and sends him to be treated). The eye and tusk wounds (episode only) and his apology (chapter only) are left out.',
+    },
+    '1051:1026': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1051',
+      note: 'Chapters 1005–1026 and episodes 1021–1051 (Chapter_1005 and Episode_1021: bandaged, he goes to kill the samurai; Chapter_1008 and Episode_1025: Inuarashi stays to face him; Chapter_1023 and Episode_1047: thrown through the wall, Sulong under the open roof; Chapter_1026, Episode_1050 and Episode_1051: the clouds, the minks reverting, the moon back after Luffy and Kaido’s clash, Oden One Sword Style, Jack knocked out). His “forgiveness” speech (chapter only) is left out.',
+    },
+  },
+  'raizo': {
+    '768:824': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_768',
+      note: 'Threshold entry. Chapter 817 and episode 768 (Episode_768: the hidden entrance, the boys excited for a ninja, Raizo chained to the red stone, in tears, asking why the minks who feed him are hurt, the pirates shocked that he is stocky; Chapter_817 via the shared NEVER_HANDED_OVER note). Filed at the record’s pair, 768/824.',
+    },
+    '769:824': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_769',
+      note: 'Chapters 817–818 and episode 769 (Episode_769: the reunion and release, ninja do not perform for show, the sulking pirates, the tricks, the destroyed city from the Whale Tree, the tears and the vow; Chapter_818: the astonished boys, the samurai crying for Zou, Raizo promising to fix everything). The individual techniques (episode only) are left out. Filed at chapter 824, the record’s chapter.',
+    },
+    '931:935': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_931',
+      note: 'Chapter 935 and episodes 930–931 (Episode_930 and Chapter_935: the keys to the Seastone cuffs stolen from their chest; Chapter_935 and Episode_931: Raizo watching Luffy before Queen, the voice from the cell behind him, his shocked recognition of a comrade). Kawamatsu stays unnamed: his record opens at 936/946. The rest of the scene, the guard who spots him and the smoke, is chapter 936: filing the story at 931/936 would move the anchors of chapter 935 and episode 931, so it stops at chapter 935.',
+    },
+    '948:948': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_948',
+      note: 'Chapters 946–948 and episodes 945–948 (Chapter_946 and Episode_945: Caribou’s distraction, Raizo going for Kawamatsu’s key; Chapter_948 and Episode_948: the key and sword, the leap from the window, the throw into the cell, Kawamatsu freeing himself and driving the guards back, the prisoners learning the Scabbards are alive). The pair of Kawamatsu’s `alive` step. The keys for Kid (chapter 949) are left out.',
+    },
+    '1004:992': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1004',
+      note: 'Chapter 992 and episode 1004 (Raizo page Qref chap=992 p6-16 ep=1004; Chapter_992: the Scabbards wounding Kaido, the fire blast, the giant scroll taking it in, wrapping around Kaido and releasing it, Kaido unharmed; Episode_1004: the Scabbards piercing Kaido, Kaido still unharmed). The pair of Raizo’s fruit step. Kaido’s dragon form is left out (his fruit step is 1014/999).',
+    },
+    '1067:1041': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1067',
+      note: 'Chapters 1036–1041 and episodes 1063–1067 (Chapter_1036 and Episode_1063: the mutual binding techniques; Chapter_1038, Episode_1065 and Episode_1067: Raizo on fire, refusing to let go, Fukurokuju catching fire and collapsing; Chapter_1041: Fukurokuju unconscious, Raizo the victor). Their exchange about Orochi (chapter 1022) is left out.',
+    },
+    '1073:1046': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1073',
+      note: 'Chapters 1041–1046 and episode 1073 (Chapter_1041: Raizo and Jinbe’s preparations; Chapter_1046 and Episode_1073: the scroll of water, Jinbe spreading it through the castle, the fires put out). Where the water came from and Raizo’s reason (chapter only) are left out.',
+    },
+    '1083:1056': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1083',
+      note: 'Chapters 1053–1056 and episodes 1081–1083 (Chapter_1054 and Episode_1081: the samurai go out to stop Ryokugyu; Chapter_1055: the root through Raizo, drained; Chapter_1056 and Episode_1083: Raizo and Shinobu in critical condition from dehydration, Kin’emon visiting). The fire scroll and Ryokugyu’s taunt (chapter only) are left out.',
+    },
+  },
+  'belo-betty': {
+    '880:905': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_880',
+      note: 'Threshold entry. Chapter 904 and episode 880 (Chapter_904 and Episode_880: Peachbeard under Blackbeard’s flag, the king away at the Reverie, Moda falling against Betty, Morley’s arrival, Betty’s question, the townspeople’s strength, the sticks, the captain left for his bounty, the contact information). Filed at the record’s pair. The flag is in Episode_880 and in her dossier at this pair. Peachbeard and Moda are not records and stay unnamed.',
+    },
+    '1116:1082': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1116',
+      note: 'Chapter 1082 and episode 1116 (Chapter_1082 and Episode_1116: no answer from Sabo, his ship with the Lulusia refugees, Betty welcoming them into the army). That she remembers them is chapter only and left out; the deputies’ bet is their own story.',
+    },
+    '1133:1099': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1133',
+      note: 'Chapter 1099 and episode 1133 (Belo Betty page Qref c1099 p10-11 ep=1133; Chapter_1099: Kuma meets Dragon again, Betty asks for his blessing to lead the East Army, Dragon tells him about Vegapunk; Episode_1133 short summary and cast list: Kuma seeking a cure for Bonney, the reunion with Dragon, Vegapunk, Belo Betty present; Episode_1131: Ginny led the East Army).',
+    },
+  },
+  'morley': {
+    '880:905': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_880',
+      note: 'Threshold entry. Chapter 904 and episode 880 (Chapter_904 and Episode_880: Morley out of the ground, the stares, Morley flustered, the trident and the ground pushed like clay, the pirates realising they face four commanders). Filed at the record’s pair. No pronoun is used, as in the dossier.',
+    },
+    '883:905': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_883',
+      note: 'Chapter 905 and episode 883 (Chapter_905: the young king on the bondola screaming at a giant in the Red Line’s wall, Sabo disguised as a guard; Episode_883: Morley watching from the Red Line, Sabo riding up disguised). Sterry’s record opens at chapter 906, so he stays “a young king”.',
+    },
+    '1118:1084': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1118',
+      note: 'Chapter 1084 and episode 1118 (Chapter_1084 and Episode_1118: Charloss flattened by Sai and Leo, Kuma about to fire, Morley rising and seizing him, Karasu with the keys Sabo found, Morley getting away with Kuma). “Let’s go home together” is chapter only and left out.',
+    },
+  },
+  'karasu': {
+    '880:905': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_880',
+      note: 'Threshold entry. Chapter 904 and episode 880 (Chapter_904 and Episode_880: the crows forming Karasu on a roof, Peachbeard mocking his mumbling, the crows taking the pirates’ weapons, swords in the chapter and guns in the episode; Karasu page Qref chap=904 p2-15 ep=880: the forgotten loudspeaker, also in his dossier at this pair). Filed at the record’s pair.',
+    },
+    '888:908': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_888',
+      note: 'Chapter 908 and episode 888 (Episode_888: Rosward riding and striking Kuma, Sabo charging, held back by Karasu, pulled underground by Morley; Chapter_908: the cave Morley made under the domain, Karasu saying Kuma would not return to his old self). Sabo’s escape on a crow (episode only) is left out.',
+    },
+    '1117:1083': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1117',
+      note: 'Chapter 1083 and episode 1117 (Chapter_1083 and Episode_1117: the attack on Mary Geoise, the slaves freed and sent east, Karasu’s soot body, the admirals, Fujitora against Karasu and Ryokugyu against Morley). The pair of his fruit step. The single slave he saves and Obelisusu are chapter only and left out.',
+    },
+    '1118:1084': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1118',
+      note: 'Chapter 1084 and episode 1118 (Chapter_1084 and Episode_1118: Sabo handing the keys to Karasu’s crow, Morley seizing Kuma, the mission a success, the escape with Kuma). Karasu’s “be careful” and Bonney are left out.',
+    },
+  },
+  'lindbergh': {
+    '880:905': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_880',
+      note: 'Threshold entry. Chapter 904 and episode 880 (Chapter_904 and Episode_880: Lindbergh’s call to Sabo about their arrival, the pirates in Lulusia, his annoyance that Morley attacked first and spoiled his new weapon’s debut, the Cool Shooter freezing the pirates’ guns; the late arrival is also in his dossier at this pair). Filed at the record’s pair.',
+    },
+    '1098:1068': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1098',
+      note: 'Chapters 1067–1068 and episode 1098 (Episode_1098: Lindbergh repairing Kuma, Kuma breaking free of the tubes, unable to move smoothly, leaving with his power while Dragon and Ivankov pursue; Chapter_1067: Kuma rising and running, Dragon and Ivankov asking him to stay; Chapter_1068: the warp off the island; Lindbergh page Qref chap=1067 p14-15 ep=1098). Filed at chapter 1068, where he leaves.',
+    },
+    '1117:1083': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1117',
+      note: 'Chapter 1083 and episode 1117 (Chapter_1083 and Episode_1117: the attack on Mary Geoise, Lindbergh freeing slaves, the east side meeting point, Karasu and Morley against Fujitora and Ryokugyu). His inventions and Sabo’s call about Charloss are chapter only and left out.',
+    },
+  },
+  'ryokugyu': {
+    '882:905': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_882',
+      note: 'Threshold entry. Chapter 905 and episode 882 (Chapter_905 and Episode_882: the royals arriving, Fujitora eating beside Ryokugyu, Sakazuki’s order to throw him out ignored, the talk about the Seven Warlords). His hidden features (episode only) and his three-year fast are left out of the story.',
+    },
+    '1081:1054': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1081',
+      note: 'Chapters 1052–1054 and episodes 1079–1081 (Chapter_1052 and Episode_1079: Ryokugyu reaching Wano; Chapter_1053 and Episode_1080: King, Queen and the prisoners overpowered in Udon, his aim of Luffy; Chapter_1054 and Episode_1081: the samurai stopping him, his wooden form, Yamato and Momonosuke overwhelmed). The roots draining King and Queen are left out (his fruit step is 1081). Sakazuki’s part, his views on the World Nobles and the roots around Momonosuke (chapter 1054, episode 1082) are left out.',
+    },
+    '1082:1055': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1082',
+      note: 'Chapter 1055 and episode 1082 (Chapter_1055 and Episode_1082: Momonosuke pinned by the vines, his fire burning the wooden body, Shanks’s Conqueror’s Haki from a ship, Ryokugyu withdrawing). The regrowth from a sapling (chapter only) and Shanks’s words are left out.',
+    },
+    '1117:1083': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1117',
+      note: 'Chapter 1083 and episode 1117 (Chapter_1083 and Episode_1117: the attack on Mary Geoise, Ryokugyu against Morley, Fujitora against Karasu, both admirals holding back for the World Nobles; Chapter_1054 and Episode_1081: the revolutionaries got away). The nobles’ threat to hang him and the meteor are chapter only and left out. His falling-out with Fujitora (chapter 1085, Jabra’s report) is not told.',
+    },
+  },
+  'im': {
+    '889:908': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_889',
+      note: 'Threshold entry. Chapters 906–908 and episodes 885–889 (Chapter_906 and Episode_885: the hooded figure with Luffy’s poster and the giant straw hat; Chapter_907 and Episode_886: the Empty Throne no one may sit on; Chapter_908 and Episode_889: Im sits on the Empty Throne and the Five Elders kneel and ask). Filed at the record’s pair. The torn posters and the photos of Shirahoshi and Vivi (chapter 908, not in Episode_889) and the Elders’ exact question are left out.',
+    },
+    '1089:1060': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1089',
+      note: 'Chapter 1060 and episode 1089 (Im page Qref c1060 p13-15 ep=1089; Chapter_1060 and Episode_1089: the intercepted call, the Elders tracing Sabo to Lulusia, the call cut, Im crossing Lulusia off a map, the darkened sky and the strike from above). Sabo’s status is `unknown` here, so the story does not say where he is. The weapon’s name opens at 1120/1086 and is left out.',
+    },
+    '1118:1084': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1118',
+      note: 'Chapter 1084 and episode 1118 (Im page Qref c1084 p9, 17 ep=1118; Chapter_1084 and Episode_1118: Cobra’s questions about Lili and the D., the Elders claiming not to know, Im overhearing, entering and sitting on the Empty Throne to everyone’s shock). Im’s own side of the scene; what follows is Cobra’s and Lili’s 1119/1085 stories.',
+    },
+    '1153:1122': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1153',
+      note: 'Chapter 1122 and episode 1153 (Im page Qref c1122 p14 ep=1153; Chapter_1122 and Episode_1153: Emet releasing Joy Boy’s stored Haki, Warcury, Nusjuro and Ju Peter sent back to Mary Geoise, Im in pain sensing Joy Boy). Im cursing the name (chapter only) is left out.',
+    },
+    '1155:1125': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1155',
+      note: 'Chapter 1125 and episode 1155 (Im page Qref c1125 p12 ep=1155; Chapter_1125 and Episode_1155: Garling taking Saturn’s post, Im stripping Saturn of his immortality for the failure, Saturn withering to a skeleton). Saturn begging (chapter only) is left out.',
+    },
+  },
   'capone-bege': {
     '392:498': SABAODY_ROOKIES,
     '393:499': SABAODY_NOBLE,

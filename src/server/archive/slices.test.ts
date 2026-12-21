@@ -418,14 +418,21 @@ describe('the slice of the archive a page is given', () => {
   })
 
   it('falls back to the leads first met when no lead is named yet', () => {
-    // Zou's first stories are about characters who are not its leads.
-    const home = homePage(ep(754), 'en')
+    // Zou's first stories name none of its leads, and none of them is met
+    // before episode 753, so the fallback finds nobody and the section is
+    // left off. From 753 on, Carrot's and Wanda's own stories (#2136) name
+    // the leads.
+    const before = homePage(ep(752), 'en')
+    const after = homePage(ep(754), 'en')
 
-    expect(home.saga.id).toBe('zou-arc')
-    expect(home.stories.length).toBeGreaterThan(0)
-    expect(home.cast.map((character) => character.id)).toStrictEqual([
-      'carrot',
+    expect(before.saga.id).toBe('zou-arc')
+    expect(before.stories.length).toBeGreaterThan(0)
+    expect(before.cast).toStrictEqual([])
+    expect(after.cast.map((character) => character.id)).toStrictEqual([
       'wanda',
+      'monkey-d-luffy',
+      'sanji',
+      'carrot',
     ])
   })
 

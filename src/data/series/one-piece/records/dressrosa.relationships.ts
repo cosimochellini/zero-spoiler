@@ -557,8 +557,8 @@ const retained = {
       it: 'Collega ammiraglio diventato avversario',
     },
     summary: {
-      en: 'Aramaki turns against Issho after he helps slaves escape at Mary Geoise.',
-      it: 'Aramaki si rivolta contro Issho dopo che aiuta gli schiavi a fuggire da Mary Geoise.',
+      en: 'Ryokugyu turns against Issho after he helps slaves escape at Mary Geoise.',
+      it: 'Ryokugyu si rivolta contro Issho dopo che aiuta gli schiavi a fuggire da Mary Geoise.',
     },
   },
   bartoGambia: {

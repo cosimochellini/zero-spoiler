@@ -884,6 +884,7 @@ export const wholeCake: OnePieceSaga = {
   dossiers: {
     'jack': {
       relationships: wholeCakeRelationships.jack,
+      chronicle: wholeCakeChronicles.jack,
       role: {
         it: 'All-Star dei Pirati delle Cento Bestie',
         en: 'Beasts Pirates All-Star',
@@ -916,6 +917,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'wanda': {
       relationships: wholeCakeRelationships.wanda,
+      chronicle: wholeCakeChronicles.wanda,
       // Not a musketeer role: she is first shown as a musketeer at 758.
       role: {
         it: 'Mink del Ducato di Mokomo',
@@ -933,6 +935,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'carrot': {
       relationships: wholeCakeRelationships.carrot,
+      chronicle: wholeCakeChronicles.carrot,
       // Not a musketeer role: the musketeers are first shown at 758.
       role: [
         {
@@ -963,6 +966,11 @@ export const wholeCake: OnePieceSaga = {
         // Episode 815 adapts chapter 849: Carrot and Chopper beat Brulee in
         // her own house and are free to roam the Mirro-World.
         { episode: 815, chapter: 849, value: 'alive' },
+        // Big Mom's homies seize Carrot and Nami in Kaido's castle: chapter
+        // 985, episode 993 (#1554, a hold inside a fight is `captured`).
+        { episode: 993, chapter: 985, value: 'captured' },
+        // They break free with electro and lightning: chapter 987, episode 996.
+        { episode: 996, chapter: 987, value: 'alive' },
       ],
       affiliation: [
         // Dated at 758, where the musketeers are first shown.
@@ -1095,6 +1103,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'raizo': {
       relationships: wholeCakeRelationships.raizo,
+      chronicle: wholeCakeChronicles.raizo,
       role: { it: 'Ninja del Paese di Wano', en: 'Ninja of Wano Country' },
       log: {
         it: 'I mink hanno lasciato distruggere la propria città piuttosto che dire dove fosse, e lui era in una grotta dentro l’Albero Balena, dietro una porta nascosta nella coda. Viene da Wano. Legato e in lacrime, grida a Gatto-vipera che avrebbe dovuto consegnarlo: chi gli portava da mangiare è stato ferito, e se gli hanno mentito sul paese lo odierà. La ciurma se lo immaginava tutto diverso.',
@@ -1868,6 +1877,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'belo-betty': {
       relationships: wholeCakeRelationships['belo-betty'],
+      chronicle: wholeCakeChronicles['belo-betty'],
       role: {
         it: 'Comandante dell’armata dell’Est',
         en: 'Commander of the East Army',
@@ -1891,6 +1901,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'morley': {
       relationships: wholeCakeRelationships.morley,
+      chronicle: wholeCakeChronicles.morley,
       role: {
         it: 'Comandante dell’armata dell’Ovest',
         en: 'Commander of the West Army',
@@ -1914,6 +1925,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'karasu': {
       relationships: wholeCakeRelationships.karasu,
+      chronicle: wholeCakeChronicles.karasu,
       role: {
         it: 'Comandante dell’armata del Nord',
         en: 'Commander of the North Army',
@@ -1939,6 +1951,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'lindbergh': {
       relationships: wholeCakeRelationships.lindbergh,
+      chronicle: wholeCakeChronicles.lindbergh,
       role: {
         it: 'Comandante dell’armata del Sud',
         en: 'Commander of the South Army',
@@ -1985,6 +1998,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'im': {
       relationships: wholeCakeRelationships.im,
+      chronicle: wholeCakeChronicles.im,
       role: {
         it: 'Occupante del Trono Vuoto',
         en: 'Occupant of the Empty Throne',
@@ -2014,6 +2028,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'ryokugyu': {
       relationships: wholeCakeRelationships.ryokugyu,
+      chronicle: wholeCakeChronicles.ryokugyu,
       role: { it: 'Ammiraglio della Marina', en: 'Marine admiral' },
       log: {
         it: 'È uno degli ammiragli. Sakazuki lo ha mandato a cercare Fujitora e a cacciarlo da Mary Geoise, ma lui non ha voglia di combattere e gli fa compagnia mentre Fujitora mangia. Dice di non aver mangiato nulla da tre anni, per pigrizia, e che mangerebbe solo se lo imboccasse una signorina.',
