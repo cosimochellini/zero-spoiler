@@ -5,9 +5,11 @@ import { loadedSeries } from '~/test/series'
 
 const { archive } = loadedSeries('one-piece')
 
-// Every story of the Punk Hazard leads and the Donquixote family officers
-// (#2135, part A), pinned to the episode and chapter that tell it, so no gate
-// moves without a failing test.
+// Every story of the Dressrosa saga's leads and seat holders (#2135): the
+// Punk Hazard leads and the Donquixote family officers (part A), then the
+// colosseum fighters, the Riku family, the Marines and Koala (part B), pinned
+// to the episode and chapter that tell it, so no gate moves without a failing
+// test.
 const STORIES = [
   { owner: 'caesar-clown', en: 'Two initials', episode: 588, chapter: 663 },
   {
@@ -260,9 +262,158 @@ const STORIES = [
     episode: 735,
     chapter: 792,
   },
+  // Part B (#2135): the colosseum, the Riku family, the Marines and Koala.
+  { owner: 'koala', en: 'The sun over the mark', episode: 541, chapter: 626 },
+  { owner: 'koala', en: 'Home again', episode: 543, chapter: 626 },
+  { owner: 'koala', en: 'Revolutionary', episode: 663, chapter: 731 },
+  { owner: 'koala', en: 'Sabo’s clothes', episode: 679, chapter: 744 },
+  { owner: 'koala', en: 'The list', episode: 735, chapter: 792 },
+  { owner: 'koala', en: 'Three days asleep', episode: 738, chapter: 794 },
+  { owner: 'koala', en: 'A rare metal', episode: 752, chapter: 803 },
+  {
+    owner: 'rebecca',
+    en: 'The champion nobody knows',
+    episode: 634,
+    chapter: 706,
+  },
+  { owner: 'rebecca', en: 'A warrior in tears', episode: 641, chapter: 711 },
+  {
+    owner: 'rebecca',
+    en: 'Lunch with the convicts',
+    episode: 650,
+    chapter: 720,
+  },
+  { owner: 'rebecca', en: 'Into the ring', episode: 651, chapter: 721 },
+  { owner: 'rebecca', en: 'The only one standing', episode: 666, chapter: 734 },
+  { owner: 'rebecca', en: 'Not the same Lucy', episode: 679, chapter: 744 },
+  { owner: 'rebecca', en: 'The soldier was him', episode: 681, chapter: 746 },
+  { owner: 'rebecca', en: 'His real name', episode: 696, chapter: 758 },
+  { owner: 'rebecca', en: 'Made to strike', episode: 732, chapter: 789 },
+  { owner: 'rebecca', en: 'A princess’s dress', episode: 740, chapter: 796 },
+  { owner: 'rebecca', en: 'Only one father', episode: 742, chapter: 797 },
+  { owner: 'kyros', en: 'Three thousand wins', episode: 675, chapter: 742 },
+  { owner: 'kyros', en: 'One leg', episode: 676, chapter: 742 },
+  { owner: 'kyros', en: 'Kyros returns', episode: 677, chapter: 743 },
+  { owner: 'kyros', en: 'One rider too many', episode: 690, chapter: 753 },
+  { owner: 'kyros', en: 'Clean hands', episode: 717, chapter: 777 },
+  { owner: 'kyros', en: 'Mission accomplished', episode: 736, chapter: 793 },
+  {
+    owner: 'kyros',
+    en: 'The lie about the prince',
+    episode: 740,
+    chapter: 796,
+  },
+  { owner: 'kyros', en: 'Bare hands', episode: 745, chapter: 800 },
+  { owner: 'viola', en: 'The assassin', episode: 640, chapter: 712 },
+  { owner: 'viola', en: 'A map for Sanji', episode: 643, chapter: 713 },
+  { owner: 'viola', en: 'The screen', episode: 656, chapter: 725 },
+  { owner: 'viola', en: 'The king’s daughter', episode: 660, chapter: 728 },
+  { owner: 'viola', en: 'The secret passage', episode: 667, chapter: 735 },
+  { owner: 'viola', en: 'Trusting pirates', episode: 686, chapter: 750 },
+  { owner: 'viola', en: 'Facing Doflamingo', episode: 731, chapter: 789 },
+  { owner: 'viola', en: 'Like her sister', episode: 742, chapter: 797 },
+  {
+    owner: 'riku-doldo-iii',
+    en: 'Ricky takes off his helmet',
+    episode: 659,
+    chapter: 727,
+  },
+  {
+    owner: 'riku-doldo-iii',
+    en: 'Out of the chains',
+    episode: 679,
+    chapter: 744,
+  },
+  { owner: 'riku-doldo-iii', en: 'The same bet', episode: 699, chapter: 760 },
+  {
+    owner: 'riku-doldo-iii',
+    en: 'No return to the throne',
+    episode: 719,
+    chapter: 778,
+  },
+  { owner: 'riku-doldo-iii', en: 'Keep running', episode: 727, chapter: 785 },
+  {
+    owner: 'riku-doldo-iii',
+    en: 'The admiral on his knees',
+    episode: 735,
+    chapter: 792,
+  },
+  { owner: 'riku-doldo-iii', en: 'King again', episode: 740, chapter: 796 },
+  { owner: 'cavendish', en: 'A weight limit', episode: 633, chapter: 708 },
+  { owner: 'cavendish', en: 'His prey', episode: 637, chapter: 708 },
+  {
+    owner: 'cavendish',
+    en: 'Those who do not fight',
+    episode: 652,
+    chapter: 722,
+  },
+  {
+    owner: 'cavendish',
+    en: 'A contract never signed',
+    episode: 669,
+    chapter: 737,
+  },
+  { owner: 'cavendish', en: 'Human again', episode: 677, chapter: 743 },
+  { owner: 'cavendish', en: 'Law’s hat', episode: 684, chapter: 748 },
+  { owner: 'cavendish', en: 'Two in one body', episode: 713, chapter: 773 },
+  { owner: 'cavendish', en: 'Guarding Law', episode: 725, chapter: 783 },
+  {
+    owner: 'cavendish',
+    en: 'Each on his own course',
+    episode: 746,
+    chapter: 801,
+  },
+  { owner: 'bartolomeo', en: 'To hell', episode: 635, chapter: 706 },
+  { owner: 'bartolomeo', en: 'Since Loguetown', episode: 650, chapter: 720 },
+  { owner: 'bartolomeo', en: 'A fruit for Luffy', episode: 663, chapter: 731 },
+  {
+    owner: 'bartolomeo',
+    en: 'Barriers against the mob',
+    episode: 681,
+    chapter: 746,
+  },
+  {
+    owner: 'bartolomeo',
+    en: 'A staircase to the fourth level',
+    episode: 695,
+    chapter: 757,
+  },
+  { owner: 'bartolomeo', en: 'Shut in a barrier', episode: 714, chapter: 774 },
+  {
+    owner: 'bartolomeo',
+    en: 'Pushing back the cage',
+    episode: 732,
+    chapter: 789,
+  },
+  { owner: 'bartolomeo', en: 'Seven cups of sake', episode: 745, chapter: 800 },
+  { owner: 'bartolomeo', en: 'One shot', episode: 1156, chapter: 1126 },
+  { owner: 'issho', en: 'The blind gambler', episode: 634, chapter: 706 },
+  { owner: 'issho', en: 'A meteor on Green Bit', episode: 643, chapter: 713 },
+  { owner: 'issho', en: 'A ship in the sky', episode: 655, chapter: 724 },
+  { owner: 'issho', en: 'Fujitora’s justice', episode: 667, chapter: 735 },
+  { owner: 'issho', en: 'Playing God', episode: 682, chapter: 747 },
+  { owner: 'issho', en: 'Against the strings', episode: 731, chapter: 788 },
+  {
+    owner: 'issho',
+    en: 'Not the Marines’ victory',
+    episode: 736,
+    chapter: 793,
+  },
+  { owner: 'issho', en: 'The die', episode: 740, chapter: 796 },
+  { owner: 'issho', en: 'What the crowd whispers', episode: 744, chapter: 799 },
+  { owner: 'maynard', en: 'One question too many', episode: 634, chapter: 708 },
+  { owner: 'maynard', en: 'No answer', episode: 647, chapter: 717 },
+  { owner: 'maynard', en: 'Order in Primula', episode: 700, chapter: 761 },
+  { owner: 'maynard', en: 'The broadcast', episode: 738, chapter: 795 },
+  { owner: 'maynard', en: 'Troops on the ground', episode: 741, chapter: 797 },
+  { owner: 'bastille', en: 'Nobody comes out', episode: 647, chapter: 717 },
+  { owner: 'bastille', en: 'Lucy is Luffy', episode: 661, chapter: 729 },
+  { owner: 'bastille', en: 'The other Cavendish', episode: 666, chapter: 734 },
+  { owner: 'bastille', en: 'The mask', episode: 687, chapter: 751 },
+  { owner: 'bastille', en: 'The password', episode: 741, chapter: 797 },
 ]
 
-describe('the Punk Hazard and Donquixote family chronicles', () => {
+describe('the Dressrosa leads’ chronicles', () => {
   it.each(STORIES)(
     'opens $owner’s “$en” at episode $episode and chapter $chapter',
     ({ chapter, en, episode, owner }) => {
@@ -353,11 +504,36 @@ const STATUSES: [owner: string, steps: Step[]][] = [
       ['imprisoned', 735, 792],
     ],
   ],
+  ['koala', [['alive', 541, 626]]],
+  ['rebecca', [['alive', 634, 709]]],
+  ['kyros', [['alive', 675, 742]]],
+  ['viola', [['alive', 640, 712]]],
+  [
+    'riku-doldo-iii',
+    [
+      ['captured', 659, 727],
+      ['alive', 679, 744],
+    ],
+  ],
+  [
+    'cavendish',
+    [
+      ['alive', 633, 709],
+      ['captured', 669, 737],
+      ['alive', 677, 743],
+    ],
+  ],
+  ['bartolomeo', [['alive', 635, 711]]],
+  ['issho', [['alive', 634, 709]]],
+  ['maynard', [['alive', 634, 709]]],
+  ['bastille', [['alive', 647, 717]]],
 ]
 
-// The affiliation steps this group pins or adds: Caesar passes from Law to
+// The affiliation steps these leads pin or add: Caesar passes from Law to
 // Bege at Zou (764/813), and Kin’emon’s and Momonosuke’s steps sit at the
-// chapters their stories tell (927/932, 620/694).
+// chapters their stories tell (927/932, 620/694). Part B pins every
+// affiliation step of its ten; Issho’s rank (634/706) and Maynard’s cover
+// (634/708) sit at their record pairs, where their stories tell them.
 const AFFILIATIONS: [owner: string, steps: Step[]][] = [
   [
     'caesar-clown',
@@ -387,9 +563,72 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
       ['Kozuki Momonosuke, heir of Wano', 768, 817],
     ],
   ],
+  [
+    'koala',
+    [
+      ['Former slave, aboard the Sun Pirates’ ship', 541, 626],
+      ['Revolutionary Army, assistant Fish-Man Karate instructor', 663, 731],
+    ],
+  ],
+  [
+    'rebecca',
+    [
+      ['Colosseum gladiator of Dressrosa', 634, 709],
+      ['Riku royal family, princess', 740, 796],
+      ['Riku royal family', 742, 797],
+    ],
+  ],
+  [
+    'kyros',
+    [
+      [
+        'Riku royal family, former army commander; once the colosseum’s undefeated champion',
+        675,
+        742,
+      ],
+    ],
+  ],
+  [
+    'viola',
+    [
+      ['Donquixote Pirates, Violet', 640, 712],
+      ['Riku royal family, princess', 660, 728],
+      ['Riku royal family, crown princess', 742, 797],
+    ],
+  ],
+  [
+    'riku-doldo-iii',
+    [
+      ['Former king of Dressrosa, deposed', 659, 727],
+      ['King of Dressrosa, restored', 740, 796],
+    ],
+  ],
+  [
+    'cavendish',
+    [
+      ['Beautiful Pirates, captain', 634, 709],
+      ['Straw Hat Grand Fleet', 745, 800],
+    ],
+  ],
+  [
+    'bartolomeo',
+    [
+      ['Barto Club, captain', 636, 712],
+      ['Straw Hat Grand Fleet; Barto Club', 745, 800],
+    ],
+  ],
+  ['issho', [['Marines, admiral', 634, 706]]],
+  [
+    'maynard',
+    [
+      ['Marines, vice admiral, in the colosseum', 634, 708],
+      ['Marines, vice admiral, undercover in the colosseum', 647, 717],
+    ],
+  ],
+  ['bastille', [['Marines, vice admiral', 647, 717]]],
 ]
 
-describe('the Punk Hazard and Donquixote family steps', () => {
+describe('the Dressrosa leads’ steps', () => {
   it.each(STATUSES)(
     'pins every status step $0 holds, in order',
     (owner, steps) => {
@@ -417,4 +656,15 @@ describe('the Punk Hazard and Donquixote family steps', () => {
       expect(pinned).toStrictEqual(steps)
     },
   )
+
+  it('names Fujitora at the admiral’s record pair, where chapter 705 shows him', () => {
+    const pinned = archive
+      .datedOf(recordIn(archive, 'issho'), 'epithet')
+      .map(({ gate, value }) => [
+        value.en,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+    expect(pinned).toStrictEqual([['Fujitora', 634, 706]])
+  })
 })

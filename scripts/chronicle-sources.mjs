@@ -269,7 +269,7 @@ const DRESSROSA_UNDERGROUND_PORT = {
 
 const DRESSROSA_NEVER_SIGNED = {
   source: 'https://onepiece.fandom.com/wiki/Episode_669',
-  note: 'Shared with Trebol and Sugar, unlinked in both. Chapter 737 and episode 669: Cavendish stuck in Trebol’s mucus orders Sugar to free him, she turns him into a toy with a contract he never agreed to (no harm to humans, obey the family), Trebol gloats that nobody remembers him and that he will work and die for Doflamingo; the dwarves’ plan to slip the hottest spice, shaped as a grape, into Sugar’s basket. Trebol’s fruit is named here, but his fruit step sits at 669 with chapter 742 in the table, so the story names only his mucus, as his summary does. https://onepiece.fandom.com/wiki/Chapter_737',
+  note: 'Shared with Trebol, Sugar and Cavendish (#2135), unlinked in all three. Chapter 737 and episode 669: Cavendish stuck in Trebol’s mucus orders Sugar to free him, she turns him into a toy with a contract he never agreed to (no harm to humans, obey the family), Trebol gloats that nobody remembers him and that he will work and die for Doflamingo; the dwarves’ plan to slip the hottest spice, shaped as a grape, into Sugar’s basket. Trebol’s fruit is named here, but his fruit step sits at 669 with chapter 742 in the table, so the story names only his mucus, as his summary does. https://onepiece.fandom.com/wiki/Chapter_737',
 }
 
 const DRESSROSA_SHIP_IN_THE_TOWER = {
@@ -300,6 +300,16 @@ const DRESSROSA_LAST_STAND = {
 const DRESSROSA_THE_FLAG = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1085',
   note: 'Shared with Momonosuke and Kin’emon, unlinked in both. Chapter 1057 and episode 1085: the race to Tokage Port, Yamato staying to travel Wano first as Oden did, Momonosuke and Kin’emon angry at the missing goodbye, Momonosuke begging Luffy to stay, the flag with the crew’s mark, Luffy calling him a brother and promising to pick them up if they become pirates, the ship sailing, Momonosuke wondering where to fly the flag. “Brother” is the word both media share; the chapter says little brother. https://onepiece.fandom.com/wiki/Chapter_1057',
+}
+
+const DRESSROSA_ONE_QUESTION = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_634',
+  note: "Threshold entry (naming). Ep 634 transcript (t=79555): Maynard's list ends with “And The Missionary Gambia?!”; Gambia questions the young man about talking to someone, captions give him as the Missionary Gambia, a staff officer of the Barto Club with a bounty of [67] million berries, and he asks about the note and the names being whispered, names himself among them, and asks whether he is a Navy soldier; the young man tells his caller he will call back in ten minutes; afterwards Maynard says the name he mentioned, the Missionary Gambia who works under Bartolomeo, can be crossed out, as it was not him he saw after all. The transcript drops the digits of the bounty; 67,000,000 is the Gambia page figure, cited to chap=705 ep=634. The knock-out itself is not in the transcript, so the story says only that Gambia stops asking. Chapter 705 names him (Chapter_705: the Missionary Gambia). Chapter (#169): 706, the last event: Gambia is introduced as staff officer of Bartolomeo's Barto Club; the manga names Bartolomeo only in ch 706 (ch 705 shows him in shadow) (Gambia: staff officer of the Barto Club (chap=705 ep=634); Chapter 705 notes: Bartolomeo appears as a shadowy figure; Chapter 706: Bartolomeo the Cannibal is introduced). The two passes said 705 and 706; the later is kept. Raised from 706 to 708: the story names Maynard, whose record opens at chapter 708. Shared with Maynard (#2135), who is unlinked.",
+}
+
+const ONE_SHOT_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_1156',
+  note: 'Long Summary: Bartolomeo burns the Red Hair flag, drinks the poison he was told to give Luffy, the poison is fake, Yasopp destroys the Barto Club ship with one shot, the crew’s status unknown. Chapter_1126 tells the same, as a flashback a month earlier. Gartel Island is not a record and is left unnamed. Chapter: 1126. Shared with Bartolomeo (#2135), who is unlinked.',
 }
 
 export const CHRONICLE_SOURCES = {
@@ -2920,12 +2930,7 @@ export const CHRONICLE_SOURCES = {
       note: "The story ends at 660; the junkyard half is ep 658. Ep 658 transcript (t=79579): Boo meets his grandpa and brother; Chinjao names the broker Joker, Doflamingo's alias; Sai says the Happo Navy's true purpose, at the request of the king of the warring Kano Kingdom, is to break the weapons smuggling ring; Sai is dragged away by a sticky thing. Ep 660 transcript (t=79581): Chinjao tells Riku the Happo Navy has no disciples to succeed it and that he wishes he had a grandson, then Boo, asking where he is going, cries to his grandpa for help. Episode_660 Long Summary: Boo, Abdullah and Jeet have been turned into toys. Grandsons first said at ep 637. Riku Doldo III is not filed until 662, so he is only another prisoner.",
     },
   },
-  'gambia': {
-    634: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_634',
-      note: "Threshold entry (naming). Ep 634 transcript (t=79555): Maynard's list ends with “And The Missionary Gambia?!”; Gambia questions the young man about talking to someone, captions give him as the Missionary Gambia, a staff officer of the Barto Club with a bounty of [67] million berries, and he asks about the note and the names being whispered, names himself among them, and asks whether he is a Navy soldier; the young man tells his caller he will call back in ten minutes; afterwards Maynard says the name he mentioned, the Missionary Gambia who works under Bartolomeo, can be crossed out, as it was not him he saw after all. The transcript drops the digits of the bounty; 67,000,000 is the Gambia page figure, cited to chap=705 ep=634. The knock-out itself is not in the transcript, so the story says only that Gambia stops asking. Chapter 705 names him (Chapter_705: the Missionary Gambia). Chapter (#169): 706, the last event: Gambia is introduced as staff officer of Bartolomeo's Barto Club; the manga names Bartolomeo only in ch 706 (ch 705 shows him in shadow) (Gambia: staff officer of the Barto Club (chap=705 ep=634); Chapter 705 notes: Bartolomeo appears as a shadowy figure; Chapter 706: Bartolomeo the Cannibal is introduced). The two passes said 705 and 706; the later is kept. Raised from 706 to 708: the story names Maynard, whose record opens at chapter 708.",
-    },
-  },
+  'gambia': { 634: DRESSROSA_ONE_QUESTION },
   'tank-lepanto': {
     636: {
       source: 'https://onepiece.fandom.com/wiki/Episode_636',
@@ -4198,10 +4203,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1081',
       note: 'Long Summary: everyone except Yasopp, afraid to face Usopp, wants to see Luffy; Shanks decides not to meet him. Yasopp History Qref name=c1054: not mentally ready to reunite with his son. Chapter: 1054.',
     },
-    1156: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1156',
-      note: 'Long Summary: Bartolomeo burns the Red Hair flag, drinks the poison he was told to give Luffy, the poison is fake, Yasopp destroys the Barto Club ship with one shot, the crew’s status unknown. Chapter_1126 tells the same, as a flashback a month earlier. Gartel Island is not a record and is left unnamed. Chapter: 1126.',
-    },
+    1156: ONE_SHOT_SOURCE,
   },
   'higuma': {
     4: {
@@ -6294,6 +6296,329 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapter 782 and episode 724: Luffy caught in the mucus, Law pinned, the past of the four who found the boy with the haki of kings and swore to make him king, the town burned over a scraped knee, Law’s “he used you”, Trebol leaping, Law’s severed arm and sword cutting him, the explosion on the roof. Left out: the gun and the fruit Trebol gave the boy (chapter only), the mob and the thin body under the mucus (one medium each in the summaries).',
     },
     '735:792': DRESSROSA_SEASTONE,
+  },
+  'koala': {
+    '541:626': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_541',
+      note: 'Threshold entry. Chapter 622 and episode 541 (Koala page, debut; Episode_541 Long Summary): three years after the raid the islanders ask the Sun Pirates to take Koala home, Arlong hits her for smiling and Hatchan holds him back, she tears her trousers to scrub the deck bleeding, apologises and promises Jinbe not to cry, Tiger brands the sun over her slave mark, throws a pistol overboard and tells her she may cry, and she cries. The scene is in chapter 622; the story sits at her record pair 541/626. Her age (eleven) is chapter only and is left out. https://onepiece.fandom.com/wiki/Chapter_622',
+    },
+    '543:626': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_543',
+      note: 'Chapter 623 and episode 543 (Episode_543, Chapter_623): the Eternal Pose, new clothes and haircut, Koala getting to know the crew, Tiger walking her to the village, her mother in tears, the villagers’ stares, the wave goodbye; her mother does not tell her what happened (chapter: she says she heard nothing; episode: she does not tell her). The ambush and Tiger’s death are left out: Tiger’s own steps tell them, and this story is held at her record chapter 626. Foolshout Island is left unnamed. https://onepiece.fandom.com/wiki/Chapter_623',
+    },
+    '663:731': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_663',
+      note: 'Chapter 731 and episode 663 (Koala page Qref c731; Chapter_731 and Episode_663: “a member of the Revolutionary Army and a Fish-Man Karate assistant instructor”): grown up, sitting on beaten men, she asks Sabo about meeting Luffy, says Ace’s death was not his fault, and promises to report any movement underground. This is the pair of her affiliation and role steps.',
+    },
+    '679:744': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_679',
+      note: 'Chapter 743–744 and episodes 678–679 (Koala page Qref c743 ep=678, c744 ep=679; Episode_678: she realises she still has his clothes and leaps into the arena; Episode_679 and Chapter_744: Sabo introduces Koala, Hack and himself to Rebecca as revolutionaries, the weapons trade, the meeting with Robin, who knows all three). Robin’s meeting is in chapter 745 too; chapter 744 is kept because it is where the revolutionaries reveal themselves. https://onepiece.fandom.com/wiki/Chapter_744',
+    },
+    '735:792': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_735',
+      note: 'Chapter 792 and episode 735 (Koala page Qref c792 ep=735; Chapter_792, Episode_735): waiting at the underground port with Hack, Sabo not answering until after Burgess, the list, the hang-up, Koala venting on the comrade with the snail.',
+    },
+    '738:794': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_738',
+      note: 'Chapter 794 and episode 738 (Koala page Qref c794 ep=737; Chapter_794; Episode_738 Long Summary: Sabo wakes after three days with Koala and Hack at his side, Koala sobbing; she asks whether he has his memories and whether he will quit; he asks to see Dragon). The waking is in episode 738, so the story sits there. The anime-only scenes before it (peeling potatoes, the trenches) are left out.',
+    },
+    '752:803': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_752',
+      note: 'Chapter 803 and episode 752 (Koala page Qref c803 ep=752; Chapter_803; Episode_752): at Baltigo Koala reports the Liquor Iron Ore in the Dressrosa weapons, a clue to their makers; Dragon asks about Robin and the Sabaody rumour; Dragon asks her to gather the commanders. Her thanks for Dragon’s help and “only a few countries mine it” are chapter only and are left out.',
+    },
+  },
+  'rebecca': {
+    '634:706': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_634',
+      note: 'Threshold entry. Chapter 704 and episode 634 (Chapter_704, Episode_634): at the statue Rebecca tells Lucy of the colosseum’s greatest champion, 3,000 straight wins, one blow taken, retired twenty years ago, identity unknown, the statue appearing one day; she wonders whether he existed and declares she will win the fruit and kill Doflamingo. Both media name the champion here; his record opens at 675/742, so the story leaves him unnamed. The scene comes before her record chapter; the story sits at her record pair 634/706.',
+    },
+    '641:711': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_641',
+      note: 'Chapter 711 and episode 641 (Rebecca page n:c711; Kyros page n:c711; Episode_641: she sees Franky and the Thunder Soldier running, the soldier cannot cry, she sinks to her knees). The toy soldier stays unnamed (Kyros opens at 675/742).',
+    },
+    '650:720': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_650',
+      note: 'Chapter 720 and episode 650 (Rebecca page n:c720; Episode_650): she leads Lucy away, buys him food, the gladiators’ quarters called a prison, the convicts grab him, she attacks, he pins her and will not hit someone who bought him food, the convicts jailed for opposing Doflamingo, her aim to win and kill him. Her wish to stop relying on the soldier (chapter) and her memory of her dead mother (episode) are each in one medium and are left out.',
+    },
+    '651:721': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_651',
+      note: 'Chapter 721 and episode 651 (Rebecca page n:c721; Episode_651 Short and Long Summary): her mother died ten years ago, the soldier carried her back, swore to protect her, found her a home he could not share, taught her to fight though she did not want to hurt anyone; she drops her shield (chapter) and enters Block D praying for the soldier; the crowd boos. Her mother stays unnamed: Scarlett’s record chapter is 742. “See you in the final” (episode only) is left out.',
+    },
+    '666:734': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_666',
+      note: 'Chapters 733–734 and episodes 665–666 (Rebecca page Qref c733 ep=665 and n:c734; Episode_666): Suleiman’s question and her answer about living with the soldier, Cavendish falling asleep and waking with another face, every fighter cut down, Rebecca dodging, the blow on her helmet, the only one standing, the crowd’s dismay. Hakuba’s name is left out (Bastille’s story gives it). Claims that she cheated are episode only and are left out.',
+    },
+    '679:744': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_679',
+      note: 'Chapters 743–744 and episodes 677–679 (Rebecca page Qref c743 ep=677 and n:c744; Episode_678: she remembers her father, Sabo catches her in mid-air; Episode_679: Sabo reveals himself, Lucy was his brother Luffy, Koala and Hack, the weapons trade). Kyros is open from 675/742.',
+    },
+    '681:746': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_681',
+      note: 'Chapter 746 and episode 681 (Rebecca page Qref c746 ep=681; Episode_681: her one-star bounty, the call, the soldier, the statue and Kyros are one man, Luffy tells her not to cry and promises to beat Doflamingo).',
+    },
+    '696:758': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_696',
+      note: 'Chapters 757–758 and episode 696 (Rebecca page Qref c757 ep=696, c758 ep=696; Episode_696): Diamante slashes her from behind and draws the pistol to kill her as he killed her mother, Kyros strikes him, the reunion, Luffy and Law arrive and take the key, “glad to see your father”, “my name is not Lucy”, King of the Pirates. The nutcracker and her calling the soldier’s name are episode only and are left out.',
+    },
+    '732:789': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_732',
+      note: 'Chapters 788–789 and episodes 731–732 (Rebecca page n:c788, Qref c789 ep=731; Episode_731 and Episode_732): Rebecca seeks Doflamingo because the cage will not stop while he stands, finds Viola facing him, Viola bound in strings, Rebecca made to walk at her with the sword, “close your eyes”, the blade snapping on Luffy’s forehead after Law’s swap. The blow lands in episode 732, so the story sits there. Gatz impaled is left out.',
+    },
+    '740:796': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_740',
+      note: 'Chapter 796 and episode 740 (Chapter_796: the rumour of a prince who died in a war, Rebecca remembering Riku telling her the lie must stand because Kyros wants it, the dress; Episode_740: the same, the fitting). This is the pair of her princess affiliation step. The dress’s likeness to Scarlett’s (chapter) and its colour (episode) are left out, and so is the news that the Marines chase Luffy (told later in the episode).',
+    },
+    '742:797': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_742',
+      note: 'Chapter 797 and episodes 741–742 (Chapter_797, Episode_741, Episode_742): Luffy at her window asking whether she is fine with it, the favour asked of Viola, the escape across the roofs with Marines and citizens in pursuit, the hill, the run through the woods, Kyros at the door, “don’t lie”, only one father, the embrace. The reunion is in episode 742, the pair of her “Riku royal family” step.',
+    },
+  },
+  'kyros': {
+    '675:742': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_675',
+      note: 'Threshold entry. Chapters 741–742 and episode 675 (Kyros page n:c741, n:c742; Episode_675 Long Summary): the two killings at fifteen, Riku’s mercy and the hundred wins, four months, staying because he was hated, the wish to be forgotten at a thousand wins, Ricky as the 3,000th opponent and the only blow, “not a life in a cage”, captain of the guard, Scarlett, Rebecca, the burning palace. His striking the king and the gloves are each in one medium and are left out.',
+    },
+    '676:742': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_676',
+      note: 'Chapter 742 and episode 676 (Kyros page n:c742; Episode_676 Short Summary): wait for me, the chained leg, Riku beaten at Doflamingo’s feet, the leg cut off, Sugar’s toy, forgotten by all, the escape with Riku, Scarlett shot by Diamante and dying in his arms. Kyros’s side of Sugar’s “The toy that got away”, which stops at the escape.',
+    },
+    '677:743': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_677',
+      note: 'Chapter 743 and episode 677 (Kyros page n:c743; Viola page n:c743; Episode_677 Long Summary): the soldier turns back, everyone remembers, Viola’s tears and her account to Luffy (statue, army commander, Rebecca’s father), Riku in chains asking whether it is him, the apology for ten years, the head cut off. This is the pair of his “former commander” role step. That the head belonged to a string copy is told at 680/745 and is left out.',
+    },
+    '690:753': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_690',
+      note: 'Chapter 753 and episode 690 (Kyros page n:c753; Episode_690): Kyros on Cavendish’s horse behind Luffy and Law, Cavendish ordering him off, Rebecca heading for the fourth level and on the hit list, “she is with one of my crew”, his wish to kill Diamante, who killed his wife. “Stalker” is episode only and is left out.',
+    },
+    '717:777': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_717',
+      note: 'Chapters 776–777 and episodes 716–717 (Kyros page n:c776, Qref c777 ep=717; Episode_716 and Episode_717): Death Enjambre, the shot in his leg with Scarlett’s gun, Kyros rising and telling Rebecca to drop her sword, Diamante has never known pain, the anger of a country, Trueno Bastardo breaking the sword, Scarlett’s grave, Rebecca running to him. Diamante’s own “Scarlett’s grave” tells the fall; this is Kyros’s side. Scarlett’s wish that Rebecca hurt no one (episode only) is left out.',
+    },
+    '736:793': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_736',
+      note: 'Chapter 793 and episode 736 (Kyros page n:c793; Episode_736): Kyros salutes the dwarves, praises them, declares the mission accomplished and disbands the rebels, asks them back to the palace, and they cheer and embrace him. “Guardian deities” is episode only and is left out.',
+    },
+    '740:796': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_740',
+      note: 'Chapter 796 and episode 740 (Kyros page; Chapter_796; Episode_740): the rumour of the prince who died in a war, Kin’emon and Kanjuro bringing it with the groceries, Luffy’s anger, Kyros admitting he started it because he was a murderer, the letter and his talk with Riku, Bartolomeo’s arrival, Leo’s call about the Marines.',
+    },
+    '745:800': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_745',
+      note: 'Chapter 800 and episode 745 (Kyros page n:c800; Episode_745: on the Flower Field Rebecca and Kyros watch the Straw Hats depart holding bare hands). Whether it is the first time ever (chapter) or the first in ten years (episode) differs, so the story says only that it is his bare hand.',
+    },
+  },
+  'viola': {
+    '640:712': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_640',
+      note: 'Threshold entry. Chapter 712 and episode 640 (Viola page n:c712; Episode_640 Short and Long Summary): Sanji beaten and cuffed, Violet as an assassin of the family who knew who he was, the mind reading, the alliance, the fantasies, the scream, “I never doubt a woman’s tears”, Violet touched. Her name in both media here is Violet; Viola, Riku’s daughter, is told at 660/728, so this story says Violet.',
+    },
+    '643:713': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_643',
+      note: 'Chapters 712–713 and episodes 641–643 (Viola page Qref c712 p7-12 ep=641, c713 p15-16 ep=643; Episode_641–643): she knocks out her men, frees and thanks Sanji, the trap, her memories (Doflamingo never quit), the map to the toy house, “my superiors already know”, the western shore, “hopeless” (the chapter says a romantic fool), and she runs. Still Violet.',
+    },
+    '656:725': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_656',
+      note: 'Chapter 725 and episode 656 (Viola page n:c725; Chapter_725 and Episode_656: someone in the government will take her off the island, the thanks, the people watching Block D on a monitor, the pistol shot, the palace). The toy horse (episode) and the crowd sneering at Rebecca (chapter) are each in one medium and are left out.',
+    },
+    '660:728': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_660',
+      note: 'Chapter 728 and episode 660 (Viola page n:c728; Chapter_728 and Episode_660: the snow, Monet opening the gates, “if the princess used her Senrigan properly”, the east tower on fire, Monet holding Viola hostage, the officers’ entry, the soldier’s account that the king lives because Viola struck a deal and serves as Violet). This is the pair of her princess role and Riku family affiliation step.',
+    },
+    '667:735': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_667',
+      note: 'Chapter 735 and episode 667 (Viola page n:c735; Episode_667: Rebecca is her sister’s daughter, the soldier took the place of her dead sister, the secret passage known only to the royal family, the pulley lift and Zoro’s counterweight plan, Viola’s protest). Her sister stays unnamed: Scarlett’s record chapter is 742. Wicca’s “She was watching all along” (667) tells the meeting at the lift.',
+    },
+    '686:750': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_686',
+      note: 'Chapter 750 and episode 686 (Viola page n:c750; Riku page Qref c750 p7-12 ep=686; Episode_686): the key, Riku reminding her Luffy is a pirate, the justice of the Marines and the World Government, Luffy’s sincerity, the dwarves (chapter; Leo in the episode) saying the pirates broke the curse, Rebecca volunteering, Viola’s warning.',
+    },
+    '731:789': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_731',
+      note: 'Chapters 788–789 and episode 731 (Viola page n:c788, c789; Episode_731: Viola confronts Doflamingo, tells Rebecca to stand back, is overpowered and immobilised with strings, Doflamingo takes control of Rebecca to make her strike her aunt). The wound and the binding are in chapter 789. Her reasons, the cape and the whale-shaped tears are episode only and are left out. Rebecca’s “Made to strike” (732/789) tells how it ends.',
+    },
+    '742:797': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_742',
+      note: 'Chapter 797 and episodes 741–742 (Viola page n:c797; Chapter_797: Rebecca’s favour, Viola telling Riku she was asked to be princess in Rebecca’s place; Episode_742: “much like Scarlett had done years ago”). This is the pair of her crown princess role and affiliation steps. Riku’s laugh is chapter only and is left out.',
+    },
+  },
+  'riku-doldo-iii': {
+    '659:727': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_659',
+      note: 'Threshold entry. Chapters 726–727 and episodes 658–659 (Riku page n:c726, n:c727; Episode_658: Tank asks, the helmet comes off, Tank weeps, Elizabello hugs him, the soldiers and toys bow; Episode_659 and Chapter_727: Doflamingo’s demand of ten billion, the money collected, the king and soldiers controlled). The dungeon is the pair of his captured status step. The quarrel with the Chinjao family and Dagama (episode) is left out.',
+    },
+    '679:744': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_679',
+      note: 'Chapter 744 and episode 679 (Riku page Qref c744; Kyros page n:c744; Episode_679: Kyros takes down Buffalo and frees Riku from his chains, then Doflamingo is revealed alive). This is the pair of his alive status step. The string copy is told at 680/745 and is left out.',
+    },
+    '699:760': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_699',
+      note: 'Chapter 760 and episode 699 (Riku page n:c760; Episode_699: the citizens realise one night of control turned them against Riku, bow and beg, Riku asks them to wait and places his faith in Luffy, Fujitora arrives and says he is betting on Luffy too).',
+    },
+    '719:778': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_719',
+      note: 'Chapter 778 and episode 719 (Riku page Qref c778 p5-15 ep=719): Pica’s statue, Riku sending the citizens away, Pica calling him unfit to be king, no return to the throne, “a country whose history is full of massacres”, Zoro’s cut, Elizabello’s punch on the rubble. Zoro’s and Pica’s “The stone giant” tells the fight.',
+    },
+    '727:785': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_727',
+      note: 'Chapter 785 and episode 727 (Riku page n:c785; Episode_727: Viola confirms Doflamingo is the only one left, Riku broadcasts to the island, the nightmare will end, keep running from the Birdcage, help one another, Luffy will free them).',
+    },
+    '735:792': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_735',
+      note: 'Chapter 792 and episode 735 (Riku page n:c792; Episode_735: the citizens beg him to be king, Fujitora arrives with Marines and the broadcast, the World Government let Doflamingo rule as a Warlord, the prostration). Elizabello backing the plea is episode only and is left out. Issho’s “Not the Marines’ victory” (736/793) tells the rest.',
+    },
+    '740:796': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_740',
+      note: 'Chapter 796 and episode 740 (Riku page Qref c796; Chapter_796: Riku hopes to make the kingdom happy before passing the throne to Rebecca, Elizabello remembers how strong-willed Scarlett was; Episode_740: Gatz announces Doldo’s return). This is the pair of his king role and restored affiliation steps.',
+    },
+  },
+  'cavendish': {
+    '633:708': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_633',
+      note: 'Threshold entry. Chapter 704 and episode 633 (Episode_633: the famous names gathered for the Mera Mera no Mi, Lucy over the weight limit, the “pirate prince” Cavendish appearing to tell him so; Cavendish page n:debut). His crew, epithets and bounty are dated at 634 and are left out; so are the fainting staff, which the episode summaries place after 633. The scene is in chapter 704; the story sits at his record pair 633/708.',
+    },
+    '637:708': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_637',
+      note: 'Chapters 704–708 and episodes 634–637 (Cavendish page n:c707, n:c708; Episode_634 and 636: the New World fame lost to Marineford and the Supernovas, the grudge; Episode_637: Chinjao’s question about Garp, the sword, the beard, the headbutts, Luffy gone, the vow to kill him before the match). Durandal’s name and Chinjao’s scars are left out.',
+    },
+    '652:722': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_652',
+      note: 'Chapter 722 and episode 652 (Cavendish page n:c722; Rebecca page n:c722; Episode_652: Cavendish rides in on Farul, those who do not fight have no right, pick up a weapon, the crowd cheers, popular for the first time in three years, Rebecca’s thanks, “we are enemies”). The horse stays unnamed.',
+    },
+    '669:737': DRESSROSA_NEVER_SIGNED,
+    '677:743': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_677',
+      note: 'Chapter 743 and episode 677 (Cavendish page n:c737 and Qref c743 p4 ep=677: put to work in the port as a toy, human again when Sugar faints; Episode_677: every toy turns back, the freed combatants in the port attack the family’s men). This is the pair of his alive status step. His plea to Usopp (chapter 742) is not in the episode summaries and is left out.',
+    },
+    '684:748': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_684',
+      note: 'Chapter 748 and episode 684 (Cavendish page n:c748; Episode_684: Cavendish attacks Law as a Supernova, Luffy stops him, no grudge since Usopp freed him, Law’s hat, the offer to kill Doflamingo, Luffy declining, the march). His offer to put the hat on Law is episode only and is left out.',
+    },
+    '713:773': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_713',
+      note: 'Chapters 772–773 and episodes 712–713 (Cavendish page n:c772, n:c773; Episode_712 and Episode_713): Hakuba strikes Bartolomeo’s barrier, turns on Robin, the half-and-half face, Cavendish asking Robin to trust him, Gladius’s blast, the blade stopped with his hand, “listen to me now and then”, sleep. Dellinger’s fall is left out.',
+    },
+    '725:783': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_725',
+      note: 'Chapter 783 and episode 725 (Cavendish page n:c783; Episode_725): the string bullets turned aside, Luffy entrusting his friends, “he must be my fan”, Bartolomeo frozen and shouted at, Law refusing to leave, Cavendish staying to guard him (the coat given to Robin is episode only and is left out).',
+    },
+    '746:801': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_746',
+      note: 'Chapters 800–801 and episodes 745–746 (Cavendish page n:c800 and Qref c801 p13-14 ep=746): the cups of sake drunk despite Luffy’s refusal, the feast, each leading ally given a piece of Luffy’s vivre card, the parting. Bartolomeo’s “Seven cups of sake” tells the ceremony; this story is the parting, after his Grand Fleet step at 745/800. Suleiman joining his crew is told in different chapters of each medium and is left out.',
+    },
+  },
+  'bartolomeo': {
+    '635:706': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_635',
+      note: 'Threshold entry. Chapter 706 and episode 635 (Bartolomeo page n:c706; Episode_635: he walks in as the announcer calls him cruel and crazy, the skewered pirates broadcast, first in the ranking of people the world wants gone, “I’m sending you all to hell”). His crew, epithet and bounty are dated at 636 and are left out. His knocking out Maynard (chapter 705) is told in Maynard’s 647/717 story.',
+    },
+    '650:720': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_650',
+      note: 'Chapter 720 and episode 650 (Bartolomeo page n:c720b; Chapter_720 and Episode_650: too shy to approach, the fighter mocking Luffy over Ace, the man slammed against a wall, the tongue, “Luffy will be King of the Pirates”, Loguetown two years ago). His barrier is told only from his fruit step (660, chapter 742 in the table) on, so the story does not name it. The noble’s title and the knife are left out.',
+    },
+    '663:731': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_663',
+      note: 'Chapter 731 and episode 663 (Bartolomeo page n:c731; Episode_663: Bartolomeo protects Bellamy from Dellinger, Dellinger called away by Diamante, “those who fought together are friends”, Luffy, the vow to win the fruit for him, Sabo pushing him aside). How he stops Dellinger (a barrier) is left out until his fruit step.',
+    },
+    '681:746': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_681',
+      note: 'Chapters 745–746 and episodes 680–681 (Bartolomeo page Qref c745 ep=680, c746 ep=681; Episode_681: Bartolomeo holds off the freed toys). His barrier is past his fruit step here.',
+    },
+    '695:757': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_695',
+      note: 'Chapter 757 and episode 695 (Bartolomeo page n:c757; Episode_695: the barrier staircase, Luffy’s thanks, the tears, the blast taken because the barriers’ surface was used up, Cavendish staying to fight beside him).',
+    },
+    '714:774': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_714',
+      note: 'Chapters 773–774 and episodes 713–714 (Chapter_773: the poisoned needles, the barrier round himself and Gladius, the explosion kept inside, Gladius taken out, “someday someone Luffy can rely on”; Episode_713: the same resolve and the defeat; Chapter_774 and Episode_714: the men with the stretcher, “get lost”). The finishing move differs (a cut in the chapter, a barrier punch in the episode), so the story says only that he takes Gladius down.',
+    },
+    '732:789': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_732',
+      note: 'Chapters 788–789 and episodes 730–732 (Bartolomeo page n:c788; Kyros page Qref c789 ep=732; Episode_730–732: Robin, Kyros and the gladiators push Bartolomeo’s barrier against the Birdcage, the citizens join in, while Luffy recovers). His shouted lines are episode only and are left out.',
+    },
+    '745:800': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_745',
+      note: 'Chapter 800 and episode 745 (Bartolomeo page n:c800; Episode_745: Bartolomeo prepares the agreement, Luffy refuses subordinates, they drink anyway, the seven captains named, help whenever he needs it). This is the pair of his Grand Fleet affiliation step; no earlier story names the fleet.',
+    },
+    '1156:1126': ONE_SHOT_SOURCE,
+  },
+  'issho': {
+    '634:706': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_634',
+      note: 'Threshold entry. Chapters 700–706 and episodes 630–634 (Issho page n:c701; Episode_634: the blind man puts on his admiral coat and is revealed as Fujitora; his dossier log: ships, medics, people to protect before the enemy). The roulette comes before his record pair; the story sits at 634/706, where his name, rank and Fujitora are told.',
+    },
+    '643:713': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_643',
+      note: 'Chapter 713 and episode 643 (Issho page n:c713; Episode_643: Caesar exempt as a Warlord’s subordinate, Law’s alliance, the revoked title, the meteor, the three cutting it apart, “just testing my strength”).',
+    },
+    '655:724': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_655',
+      note: 'Chapter 724 and episode 655 (Issho page n:c724; Episode_655: the flying battleship, the meteor turned back on it, the miscalculation, the return to Dressrosa). The noodles are left out.',
+    },
+    '667:735': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_667',
+      note: 'Chapter 735 and episode 667 (Chapter_735 and Episode_667: “a wise choice”, protecting the citizens is his justice, the rank taken to change things, abolishing the Warlords, Doflamingo’s attack, “friends for the time being”). Bastille sent to the toy house is left out.',
+    },
+    '682:747': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_682',
+      note: 'Chapters 746–747 and episodes 681–682 (Issho page n:c746; Maynard page n:c747; Episode_681–682: the controlled Marines pinned, the order to Bastille, Maynard’s question, the people’s cries, “does the World Government think it is God”).',
+    },
+    '731:788': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_731',
+      note: 'Chapters 777–788 and episodes 717–731 (Issho page Qref c777 ep=717, c779 ep=720, n:c788; Episode_717, Episode_720, Episode_731): the civilians gathered, Pica’s rubble kept off them, the sword against the Birdcage beside Zoro, doing what little he can.',
+    },
+    '736:793': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_736',
+      note: 'Chapter 793 and episode 736 (Issho page n:c792, Riku page Qref c793; Episode_736: Riku asks him to rise, he refuses, not the Marines’ victory, Sakazuki’s call, a different story, a reputation that breaks so easily, no Marine base until Luffy and Law are captured).',
+    },
+    '740:796': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_740',
+      note: 'Chapters 795–796 and episodes 738–740 (Issho page Qref c795 ep=738, n:c796; Episode_740: the die, two nights of ones, Sengoku and Tsuru, Tsuru’s six, the Marines mobilised). Taking all responsibility is episode only and is left out.',
+    },
+    '744:799': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_744',
+      note: 'Chapters 798–799 and episodes 743–744 (Issho page n:c799; Episode_743: Luffy announcing his attacks, the angry question, the laugh, the gravity blast; Episode_744: the citizens’ ruse, Fujitora hearing their whispers). Luffy’s reason differs (likes him in the episode, not a bad person in the chapter) and is left out; so is the lament that he cannot see Luffy’s face (chapter only).',
+    },
+  },
+  'maynard': {
+    '634': DRESSROSA_ONE_QUESTION,
+    '647:717': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_647',
+      note: 'Chapters 705–717 and episodes 634–647 (Maynard page n:debut, Qref c717 ep=647; Episode_635: Capman shown defeated; Episode_647: no word from Maynard, the spy). This is the pair of his “undercover” affiliation step: his own side of the wait outside, which Bastille’s first story tells from outside. The rubbish room is chapter only and is left out.',
+    },
+    '700:761': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_700',
+      note: 'Chapter 761 and episode 700 (Maynard page Qref c761 p2-3 ep=700; Episode_700: the Fujitora–Sabo standstill, Primula, the looting pirates, people dying, the order to ease the chaos). The stampeding animals and his worry about Fujitora’s views are episode only and are left out.',
+    },
+    '738:795': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_738',
+      note: 'Chapters 792–795 and episodes 735–738 (Maynard page Qref c792 p9-10, 13-15 ep=735, c795 p2 ep=738; Episode_735: the broadcast to Applenine and two other islands, the snail sent after Fujitora; Episode_738: the one on the die, Maynard’s objection).',
+    },
+    '741:797': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_741',
+      note: 'Chapter 797 and episode 741 (Maynard page Qref c797 p10-11 ep=741; Chapter_797: “this is what happens when you shelter pirates”, the order to rescue Rebecca, the troops stopped; the collapse from the energy given for healing).',
+    },
+  },
+  'bastille': {
+    '647:717': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_647',
+      note: 'Threshold entry. Chapter 717 and episode 647 (Bastille page n:c717; Episode_647): waiting outside to arrest the losers, none come out of Blocks A and B, Maynard undercover on his own and unreachable, Bastille’s criticism and suspicion.',
+    },
+    '661:729': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_661',
+      note: 'Chapter 729 and episode 661 (Bastille page n:c729; Episode_661: Zoro recognised, Lucy is Luffy, the decision to wait so the criminals do not rush the doors, Doflamingo shooting Law).',
+    },
+    '666:734': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_666',
+      note: 'Chapter 734 and episode 666 (Bastille page Qref c734 ep=666; Episode_666: Hakuba takes over when Cavendish sleeps, the crimes that drove him to sea, Cavendish became the pirate, no pity, he enjoys the fame, stronger and faster but unsuited to a match). “Kamaitachi of Rommel” is left out.',
+    },
+    '687:751': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_687',
+      note: 'Chapters 750–751 and episode 687 (Bastille page Qref c750 p18-19 ep=687, n:c751; Episode_687: the Marines at the plateau, Sabo, Bastille’s order not to attack head on, the sword snapped with fingers, the mask crushed).',
+    },
+    '741:797': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_741',
+      note: 'Chapter 797 and episode 741 (Bastille page Qref c797 ep=741; Episode_741: the eastern port, the call answered by Abdullah and Jeet, no reinforcements, the name and Marine code, the squad sent, all forces to the east). His new mask (chapter) and the collapsed troops are left out.',
+    },
   },
   'foxy': {
     '208:315': {

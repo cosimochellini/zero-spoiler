@@ -1424,14 +1424,23 @@ export const dressrosa: OnePieceSaga = {
         en: 'At the roulette table the croupiers keep calling black and he keeps losing, because he cannot see the wheel. When their men turn on him he asks a young man to step aside, crushes them under a weight that leaves a hole in the floor, says some ugly things are better unseen and offers to pay for the repairs. Later an aide hands him his coat, and he asks for ships and medics and wants to count the people he has to protect before the enemy.',
       },
       status: [{ episode: 634, value: 'alive' }],
+      // Chapter 705 shows him put on his admiral's coat as Fujitora, before
+      // his record's chapter: both steps sit at the record pair (#2135).
       affiliation: [
         {
           episode: 634,
+          chapter: 706,
           factions: ['marines'],
           value: { it: 'Marina, ammiraglio', en: 'Marines, admiral' },
         },
       ],
-      epithet: [{ episode: 634, value: { it: 'Fujitora', en: 'Fujitora' } }],
+      epithet: [
+        {
+          episode: 634,
+          chapter: 706,
+          value: { it: 'Fujitora', en: 'Fujitora' },
+        },
+      ],
       devilFruit: [{ episode: 634, value: ['press-press-fruit'] }],
     },
     'bartolomeo': {
@@ -1908,8 +1917,11 @@ export const dressrosa: OnePieceSaga = {
       },
       status: [{ episode: 634, value: 'alive' }],
       affiliation: [
+        // Chapter 705 names him a vice admiral undercover, before his
+        // record's chapter: the step sits at the record pair (#2135).
         {
           episode: 634,
+          chapter: 708,
           value: {
             it: 'Marina, viceammiraglio, nel colosseo',
             en: 'Marines, vice admiral, in the colosseum',
