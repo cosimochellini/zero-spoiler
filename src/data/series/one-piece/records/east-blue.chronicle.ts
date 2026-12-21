@@ -1,5 +1,18 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+/** Yasopp sinks the Barto Club’s ship: Yasopp, Bartolomeo. */
+export const ONE_SHOT = {
+  episode: 1156,
+  chapter: 1126,
+  value: {
+    title: { it: 'Un colpo solo', en: 'One shot' },
+    body: {
+      it: 'Su un’isola che appartiene alla ciurma del Rosso, Bartolomeo ha bruciato la loro bandiera e issato quella di [[monkey-d-luffy|Rufy]]. Pur di non portare a Rufy il veleno che gli hanno consegnato, lo beve lui stesso; ma il veleno era finto, e [[shanks|Shanks]] lo lascia andare. Il Barto Club scappa in fretta. Yasop però non ha finito con loro: da lontano spara alla loro nave, che esplode e affonda, e la sorte dell’equipaggio resta sconosciuta.',
+      en: 'On an island that belongs to the Red Hair Pirates, Bartolomeo has burned their flag and raised [[monkey-d-luffy|Luffy]]’s. Rather than give Luffy the poison he was handed, he drinks it himself; but the poison was fake, and [[shanks|Shanks]] lets him go. The Barto Club hurries away. Yasopp is not finished with them: from far off he fires at their ship, which explodes and sinks, and the crew’s fate is left unknown.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** Zoro and Tashigi beat Monet: Roronoa Zoro, Monet. */
 export const SNOW_WOMAN = {
   episode: 613,
@@ -2974,17 +2987,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 1156,
-      chapter: 1126,
-      value: {
-        title: { it: 'Un colpo solo', en: 'One shot' },
-        body: {
-          it: 'Su un’isola che appartiene alla ciurma del Rosso, [[bartolomeo|Bartolomeo]] ha bruciato la loro bandiera e issato quella di [[monkey-d-luffy|Rufy]]. Pur di non portare a Rufy il veleno che gli hanno consegnato, lo beve lui stesso; ma il veleno era finto, e [[shanks|Shanks]] lo lascia andare. Il Barto Club scappa in fretta. Yasop però non ha finito con loro: da lontano spara alla loro nave, che esplode e affonda, e la sorte dell’equipaggio resta sconosciuta.',
-          en: 'On an island that belongs to the Red Hair Pirates, [[bartolomeo|Bartolomeo]] has burned their flag and raised [[monkey-d-luffy|Luffy]]’s. Rather than give Luffy the poison he was handed, he drinks it himself; but the poison was fake, and [[shanks|Shanks]] lets him go. The Barto Club hurries away. Yasopp is not finished with them: from far off he fires at their ship, which explodes and sinks, and the crew’s fate is left unknown.',
-        },
-      },
-    },
+    ONE_SHOT,
   ],
   'higuma': [
     {

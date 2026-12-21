@@ -933,6 +933,7 @@ export const dressrosa: OnePieceSaga = {
   dossiers: {
     'koala': {
       relationships: dressrosaRelationships.koala,
+      chronicle: dressrosaChronicles.koala,
       role: [
         {
           episode: 541,
@@ -1367,12 +1368,20 @@ export const dressrosa: OnePieceSaga = {
     },
     'rebecca': {
       relationships: dressrosaRelationships.rebecca,
+      chronicle: dressrosaChronicles.rebecca,
       role: { it: 'Gladiatrice del colosseo', en: 'Colosseum gladiator' },
       log: {
         it: 'Nel colosseo non ha mai perso un incontro, e altri due combattenti la prendono in giro dicendo che tutti aspettano di vederla battuta. Ringrazia il nuovo arrivato che ha messo al tappeto Spartan, un gladiatore che l’ha tormentata per anni, e gli racconta della statua di un campione che nel paese nessuno ricorda. Questo torneo sarà il suo ultimo, dice: vuole vincere il Frutto Foco Foco e uccidere Do Flamingo.',
         en: 'She has never lost a match in the colosseum, and two other fighters tease her that everyone is waiting to see her beaten. She thanks the newcomer who knocked out Spartan, a gladiator who bullied her for years, and tells him about the statue of a champion nobody in the country remembers. This tournament will be her last, she says: she means to win the Flame-Flame Fruit and kill Doflamingo.',
       },
-      status: [{ episode: 634, value: 'alive' }],
+      status: [
+        { episode: 634, value: 'alive' },
+        // A convict gladiator, locked in the colosseum, in chapter 720
+        // (episode 650); free once the ring falls into the port in chapter 744
+        // (episode 679) (#2135).
+        { episode: 650, chapter: 720, value: 'imprisoned' },
+        { episode: 679, chapter: 744, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 634,
@@ -1415,24 +1424,35 @@ export const dressrosa: OnePieceSaga = {
     },
     'issho': {
       relationships: dressrosaRelationships.issho,
+      chronicle: dressrosaChronicles.issho,
       role: { it: 'Ammiraglio della Marina', en: 'Marine admiral' },
       log: {
         it: 'Al tavolo della roulette i croupier continuano a dire nero e lui continua a perdere, perché non può vedere la ruota. Quando i loro uomini gli si rivoltano contro chiede a un ragazzo di spostarsi, li schiaccia sotto un peso che lascia un buco nel pavimento, dice che certe brutture è meglio non vederle e si offre di pagare i danni. Più tardi un aiutante gli porge il mantello, e lui chiede navi e medici e vuole contare prima le persone da proteggere che i nemici.',
         en: 'At the roulette table the croupiers keep calling black and he keeps losing, because he cannot see the wheel. When their men turn on him he asks a young man to step aside, crushes them under a weight that leaves a hole in the floor, says some ugly things are better unseen and offers to pay for the repairs. Later an aide hands him his coat, and he asks for ships and medics and wants to count the people he has to protect before the enemy.',
       },
       status: [{ episode: 634, value: 'alive' }],
+      // Chapter 705 shows him put on his admiral's coat as Fujitora, before
+      // his record's chapter: both steps sit at the record pair (#2135).
       affiliation: [
         {
           episode: 634,
+          chapter: 706,
           factions: ['marines'],
           value: { it: 'Marina, ammiraglio', en: 'Marines, admiral' },
         },
       ],
-      epithet: [{ episode: 634, value: { it: 'Fujitora', en: 'Fujitora' } }],
+      epithet: [
+        {
+          episode: 634,
+          chapter: 706,
+          value: { it: 'Fujitora', en: 'Fujitora' },
+        },
+      ],
       devilFruit: [{ episode: 634, value: ['press-press-fruit'] }],
     },
     'bartolomeo': {
       relationships: dressrosaRelationships.bartolomeo,
+      chronicle: dressrosaChronicles.bartolomeo,
       role: { it: 'Capitano pirata', en: 'Pirate captain' },
       log: {
         it: 'Nel colosseo un viceammiraglio sotto copertura mette fuori combattimento Gambia, uno dei suoi uomini, e Bartolomeo lo stende a sua volta. Quando entra nel ring per il blocco B, l’annunciatore racconta che ha infilzato dei pirati e ha diffuso il video, che ha attaccato dei civili innocenti e che è primo nella classifica dei pirati che la gente vorrebbe veder sparire. Lui alza le braccia e manda tutti all’inferno.',
@@ -1464,6 +1484,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'riku-doldo-iii': {
       relationships: dressrosaRelationships['riku-doldo-iii'],
+      chronicle: dressrosaChronicles['riku-doldo-iii'],
       role: [
         {
           episode: 659,
@@ -1489,6 +1510,10 @@ export const dressrosa: OnePieceSaga = {
         // Episode 679 adapts chapter 744, where Kyros takes the chains off him
         // in the palace.
         { episode: 679, chapter: 744, value: 'alive' },
+        // The townspeople tie him up on the old palace plateau in chapter 758
+        // (episode 697) and release him in chapter 760 (episode 699) (#2135).
+        { episode: 697, chapter: 758, value: 'captured' },
+        { episode: 699, chapter: 760, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1550,6 +1575,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'cavendish': {
       relationships: dressrosaRelationships.cavendish,
+      chronicle: dressrosaChronicles.cavendish,
       role: {
         it: 'Pirata iscritto al torneo del colosseo',
         en: 'Pirate in the colosseum tournament',
@@ -1870,6 +1896,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'bastille': {
       relationships: dressrosaRelationships.bastille,
+      chronicle: dressrosaChronicles.bastille,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'Aspetta fuori dal Colosseo Corrida con una folla di marine, pronto ad arrestare i criminali man mano che escono, ma centinaia di combattenti hanno perso nei blocchi A e B e nessuno è uscito. È furioso con il viceammiraglio Maynard, che si è infiltrato fra i combattenti di testa sua e da allora non si è più fatto sentire, e comincia a sospettare che dentro stia succedendo qualcosa.',
@@ -1893,6 +1920,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'maynard': {
       relationships: dressrosaRelationships.maynard,
+      chronicle: dressrosaChronicles.maynard,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'È un istruttore della Marina noto per aver messo in riga generazioni di reclute, e ha la fama di non perdere mai di vista una preda. Si mescola ai gladiatori e studia i favoriti del torneo uno per uno. Quello che vede nell’arena lo preoccupa più di quanto si aspettasse, e non riesce a farlo sapere a nessuno.',
@@ -1900,15 +1928,12 @@ export const dressrosa: OnePieceSaga = {
       },
       status: [{ episode: 634, value: 'alive' }],
       affiliation: [
+        // Chapter 705 and episode 634 name him a vice admiral undercover
+        // among the fighters, before his record's chapter: the step sits at
+        // the record pair (#2135). It was a step of its own at 647.
         {
           episode: 634,
-          value: {
-            it: 'Marina, viceammiraglio, nel colosseo',
-            en: 'Marines, vice admiral, in the colosseum',
-          },
-        },
-        {
-          episode: 647,
+          chapter: 708,
           value: {
             it: 'Marina, viceammiraglio, sotto copertura nel colosseo',
             en: 'Marines, vice admiral, undercover in the colosseum',
@@ -1954,6 +1979,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'viola': {
       relationships: dressrosaRelationships.viola,
+      chronicle: dressrosaChronicles.viola,
       role: [
         {
           episode: 640,
@@ -1982,7 +2008,14 @@ export const dressrosa: OnePieceSaga = {
         it: 'Balla per la famiglia che comanda l’isola e riferisce tutto quello che i suoi occhi trovano. Con lo sguardo entra anche nei pensieri di chi ha davanti e ne legge le intenzioni. Obbedisce senza discutere, ma c’è qualcosa nel modo in cui parla del re che non somiglia alla fedeltà.',
         en: 'She dances for the family that runs the island and reports whatever her eyes find. Her gaze goes into the thoughts of the person in front of her and reads what they mean to do. She obeys without argument, though something in the way she speaks of the king does not sound like loyalty.',
       },
-      status: [{ episode: 640, value: 'alive' }],
+      status: [
+        { episode: 640, value: 'alive' },
+        // Doflamingo binds her in strings in chapter 789 (episode 731), and
+        // Law swaps her out of them in the same chapter (episode 732), as
+        // owner ruling #1554 files a hold in a fight (#2135).
+        { episode: 731, chapter: 789, value: 'captured' },
+        { episode: 732, chapter: 789, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 640,
@@ -2358,6 +2391,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'kyros': {
       relationships: dressrosaRelationships.kyros,
+      chronicle: dressrosaChronicles.kyros,
       role: [
         {
           episode: 675,

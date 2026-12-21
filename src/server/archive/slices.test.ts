@@ -392,8 +392,9 @@ describe('the slice of the archive a page is given', () => {
   it('leaves the Colosseum line-up out of who matters at Dressrosa', () => {
     // Every Colosseum story names the whole line-up, so on mentions alone
     // the Funk brothers and the bounty hunters outranked Law. Bonney's
-    // "Pizza and a newspaper" (629/700, #2131) names Law, which ties him with
+    // "Pizza and a newspaper" (629/700, #2131) names Law, which tied him with
     // Trebol (#2135), so the test pins the top four as a set, not an order.
+    // Rebecca's own chronicle (#2135, part B) now puts her in the four.
     const home = homePage({ mode: 'season', season: 17, episode: 63 }, 'en')
     const cast = home.cast.map((character) => character.id)
     const colosseum = new Set([
@@ -410,7 +411,7 @@ describe('the slice of the archive a page is given', () => {
         'monkey-d-luffy',
         'donquixote-doflamingo',
         'trafalgar-law',
-        'trebol',
+        'rebecca',
       ]),
     )
     expect(cast.filter((id) => colosseum.has(id))).toStrictEqual([])
