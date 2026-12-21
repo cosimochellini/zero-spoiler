@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
-import { recordIn } from '~/test/gates'
+import { readerFor } from '~/server/archive/reader.server'
+import { bookmarkAt, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 const { archive } = loadedSeries('one-piece')
@@ -702,5 +703,21 @@ describe('the Dressrosa leads’ steps', () => {
         gate.revealedAtChapter,
       ])
     expect(pinned).toStrictEqual([['Fujitora', 634, 706]])
+  })
+
+  // Viola's hold and her release share chapter 789 (#2135): an episode
+  // reader at 731 sees her captured, a chapter reader at 789 already sees
+  // her free, so the two entries must stay in this order.
+  it.each([
+    ['episode', 730, 'alive'],
+    ['episode', 731, 'captured'],
+    ['episode', 732, 'alive'],
+    ['chapter', 788, 'alive'],
+    ['chapter', 789, 'alive'],
+  ])('shows Viola as of %s %i: %s', (unit, count, status) => {
+    const reader = readerFor(archive, bookmarkAt(unit, count), 'en')
+    const shown = archive.latestOf(reader, recordIn(archive, 'viola'), 'status')
+
+    expect(shown).toBe(status)
   })
 })

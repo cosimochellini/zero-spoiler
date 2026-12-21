@@ -96,8 +96,22 @@ const CHAPTERS: Steps = [
       V,
     ],
   ],
-  // Fujitora is told an admiral in chapter 705, one before his record: the
-  // seat waits for the record and his rank step at 706 (#2135).
+  // Fujitora is told an admiral one chapter before his record opens.
+  [
+    705,
+    [
+      'sakazuki',
+      U,
+      'borsalino',
+      V,
+      GARP,
+      'momonga',
+      'lacroix',
+      'tsuru',
+      'smoker',
+      V,
+    ],
+  ],
   [
     706,
     [
