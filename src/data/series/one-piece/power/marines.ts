@@ -89,8 +89,9 @@ export const MARINES: PowerBody<OnePieceVocabulary> = {
       { ...THREE_TOLD, value: 'kuzan' },
       // Ch. 650 p. 6: Kuzan has resigned.
       { ...DUEL, value: null },
-      // Ch. 705: the blind man puts on his coat and is Admiral Fujitora.
-      { episode: 634, chapter: 705, value: 'issho' },
+      // Ch. 705: the blind man puts on his coat and is Admiral Fujitora. The
+      // seat waits for his record and his rank step, at 634/706 (#2135).
+      { episode: 634, chapter: 706, value: 'issho' },
     ),
     admiral({ ...THREE_TOLD, value: 'borsalino' }),
     admiral(

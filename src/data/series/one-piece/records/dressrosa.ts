@@ -1374,7 +1374,14 @@ export const dressrosa: OnePieceSaga = {
         it: 'Nel colosseo non ha mai perso un incontro, e altri due combattenti la prendono in giro dicendo che tutti aspettano di vederla battuta. Ringrazia il nuovo arrivato che ha messo al tappeto Spartan, un gladiatore che l’ha tormentata per anni, e gli racconta della statua di un campione che nel paese nessuno ricorda. Questo torneo sarà il suo ultimo, dice: vuole vincere il Frutto Foco Foco e uccidere Do Flamingo.',
         en: 'She has never lost a match in the colosseum, and two other fighters tease her that everyone is waiting to see her beaten. She thanks the newcomer who knocked out Spartan, a gladiator who bullied her for years, and tells him about the statue of a champion nobody in the country remembers. This tournament will be her last, she says: she means to win the Flame-Flame Fruit and kill Doflamingo.',
       },
-      status: [{ episode: 634, value: 'alive' }],
+      status: [
+        { episode: 634, value: 'alive' },
+        // A convict gladiator, locked in the colosseum, in chapter 720
+        // (episode 650); free once the ring falls into the port in chapter 744
+        // (episode 679) (#2135).
+        { episode: 650, chapter: 720, value: 'imprisoned' },
+        { episode: 679, chapter: 744, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 634,
@@ -1503,6 +1510,10 @@ export const dressrosa: OnePieceSaga = {
         // Episode 679 adapts chapter 744, where Kyros takes the chains off him
         // in the palace.
         { episode: 679, chapter: 744, value: 'alive' },
+        // The townspeople tie him up on the old palace plateau in chapter 758
+        // (episode 697) and release him in chapter 760 (episode 699) (#2135).
+        { episode: 697, chapter: 758, value: 'captured' },
+        { episode: 699, chapter: 760, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1917,18 +1928,12 @@ export const dressrosa: OnePieceSaga = {
       },
       status: [{ episode: 634, value: 'alive' }],
       affiliation: [
-        // Chapter 705 names him a vice admiral undercover, before his
-        // record's chapter: the step sits at the record pair (#2135).
+        // Chapter 705 and episode 634 name him a vice admiral undercover
+        // among the fighters, before his record's chapter: the step sits at
+        // the record pair (#2135). It was a step of its own at 647.
         {
           episode: 634,
           chapter: 708,
-          value: {
-            it: 'Marina, viceammiraglio, nel colosseo',
-            en: 'Marines, vice admiral, in the colosseum',
-          },
-        },
-        {
-          episode: 647,
           value: {
             it: 'Marina, viceammiraglio, sotto copertura nel colosseo',
             en: 'Marines, vice admiral, undercover in the colosseum',
@@ -2003,7 +2008,14 @@ export const dressrosa: OnePieceSaga = {
         it: 'Balla per la famiglia che comanda l’isola e riferisce tutto quello che i suoi occhi trovano. Con lo sguardo entra anche nei pensieri di chi ha davanti e ne legge le intenzioni. Obbedisce senza discutere, ma c’è qualcosa nel modo in cui parla del re che non somiglia alla fedeltà.',
         en: 'She dances for the family that runs the island and reports whatever her eyes find. Her gaze goes into the thoughts of the person in front of her and reads what they mean to do. She obeys without argument, though something in the way she speaks of the king does not sound like loyalty.',
       },
-      status: [{ episode: 640, value: 'alive' }],
+      status: [
+        { episode: 640, value: 'alive' },
+        // Doflamingo binds her in strings in chapter 789 (episode 731), and
+        // Law swaps her out of them in the same chapter (episode 732), as
+        // owner ruling #1554 files a hold in a fight (#2135).
+        { episode: 731, chapter: 789, value: 'captured' },
+        { episode: 732, chapter: 789, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 640,

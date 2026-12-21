@@ -232,6 +232,22 @@ const KAIDO_FALLS: Dated<Story> = {
   },
 }
 
+/** Diamante tells Rebecca he shot her mother: Diamante, Rebecca. */
+const SHOT_HER_MOTHER = {
+  episode: 676,
+  chapter: 742,
+  value: {
+    title: {
+      it: 'L’uomo che sparò a sua madre',
+      en: 'The man who shot her mother',
+    },
+    body: {
+      it: 'Dieci anni fa, pochi giorni dopo che la famiglia Donquijote si è presa il paese, [[scarlett|Scarlet]] esce a comprare da mangiare per la sua bambina e le sparano. Ora, nel colosseo, mentre i colpi di [[jesus-burgess|Burgess]] ne scuotono le fondamenta, Diamante si trova davanti quella bambina, Rebecca, e le dice che è stato lui a sparare a sua madre. Rebecca si paralizza, troppo sconvolta per difendersi.',
+      en: 'Ten years ago, a few days after the Donquixote family takes the country, [[scarlett|Scarlett]] goes out to buy food for her little daughter and is shot. Now, in the colosseum, with [[jesus-burgess|Burgess]]’s blows shaking its foundations, Diamante comes face to face with that daughter, Rebecca, and tells her that he was the one who shot her mother. Rebecca freezes, too shaken to defend herself.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** Gambia walks in on the undercover vice admiral: Gambia, Maynard. */
 const ONE_QUESTION = {
   episode: 634,
@@ -239,8 +255,8 @@ const ONE_QUESTION = {
   value: {
     title: { it: 'Una domanda di troppo', en: 'One question too many' },
     body: {
-      it: 'Mentre il colosseo esulta ancora per il blocco A, Gambia il Missionario, ufficiale di stato maggiore del Barto Club di Bartolomeo, sorprende un gladiatore che prende appunti e parla sottovoce in un lumacofono. Gli ha sentito pronunciare nomi famosi, compreso il suo, e lo incalza: parla da solo? Che cos’è quel foglio? Non sarà mica un soldato della Marina? Il gladiatore dice a chi è in linea che richiamerà fra dieci minuti, e un attimo dopo Gambia ha smesso di fare domande. Quando riprende la chiamata, Maynard, viceammiraglio sotto copertura, dice che il Missionario si può cancellare dalla lista: non era lui quello che aveva visto.',
-      en: 'While the colosseum is still roaring over block A, Gambia the Missionary, staff officer of Bartolomeo’s Barto Club, walks in on a gladiator who is taking notes and murmuring into a transponder snail. He has heard famous names on the man’s lips, his own among them, and he presses him: is he talking to himself? What is that note? Is he a Marine? The gladiator tells his caller he will ring back in ten minutes, and a moment later Gambia has stopped asking. When the call resumes, Maynard, a vice admiral undercover, says the Missionary can be crossed off the list: it was not him he saw after all.',
+      it: 'Mentre il colosseo esulta ancora per il blocco A, Gambia il Missionario, ufficiale di stato maggiore del Barto Club, sorprende un gladiatore che prende appunti e parla sottovoce in un lumacofono. Gli ha sentito pronunciare nomi famosi, compreso il suo, e lo incalza: parla da solo? Che cos’è quel foglio? Non sarà mica un soldato della Marina? Il gladiatore dice a chi è in linea che richiamerà fra dieci minuti, e un attimo dopo Gambia ha smesso di fare domande. Quando riprende la chiamata, Maynard, viceammiraglio sotto copertura, dice che il Missionario si può cancellare dalla lista: non era lui quello che aveva visto.',
+      en: 'While the colosseum is still roaring over block A, Gambia the Missionary, staff officer of the Barto Club, walks in on a gladiator who is taking notes and murmuring into a transponder snail. He has heard famous names on the man’s lips, his own among them, and he presses him: is he talking to himself? What is that note? Is he a Marine? The gladiator tells his caller he will ring back in ten minutes, and a moment later Gambia has stopped asking. When the call resumes, Maynard, a vice admiral undercover, says the Missionary can be crossed off the list: it was not him he saw after all.',
     },
   },
 } satisfies Dated<Story>
@@ -1545,20 +1561,7 @@ export const dressrosaChronicles = {
         },
       },
     },
-    {
-      episode: 676,
-      chapter: 742,
-      value: {
-        title: {
-          it: 'L’uomo che sparò a sua madre',
-          en: 'The man who shot her mother',
-        },
-        body: {
-          it: 'Dieci anni fa, pochi giorni dopo che la famiglia Donquijote si è presa il paese, [[scarlett|Scarlet]] esce a comprare da mangiare per la sua bambina e le sparano. Ora, nel colosseo, mentre i colpi di [[jesus-burgess|Burgess]] ne scuotono le fondamenta, Diamante si trova davanti quella bambina, [[rebecca|Rebecca]], e le dice che è stato lui a sparare a sua madre. Rebecca si paralizza, troppo sconvolta per difendersi.',
-          en: 'Ten years ago, a few days after the Donquixote family takes the country, [[scarlett|Scarlett]] goes out to buy food for her little daughter and is shot. Now, in the colosseum, with [[jesus-burgess|Burgess]]’s blows shaking its foundations, Diamante comes face to face with that daughter, [[rebecca|Rebecca]], and tells her that he was the one who shot her mother. Rebecca freezes, too shaken to defend herself.',
-        },
-      },
-    },
+    SHOT_HER_MOTHER,
     {
       episode: 717,
       chapter: 777,
@@ -1730,8 +1733,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Di nuovo a casa', en: 'Home again' },
         body: {
-          it: 'Con un Eternal Pose per la sua isola, vestiti nuovi e un taglio di capelli, Koala naviga con i Pirati del Sole e impara a conoscerli. Quando arrivano, [[fisher-tiger|Tiger]] la accompagna fino al villaggio. Sua madre le corre incontro piangendo, e gli abitanti fissano l’uomo-pesce con diffidenza. Koala lo saluta con la mano, e lui si volta a ricambiare. Poco dopo, lontano dal villaggio, succede qualcosa. Sua madre non le dice che cosa.',
-          en: 'With an Eternal Pose for her home island, new clothes and a haircut, Koala sails on with the Sun Pirates and gets to know them. When they arrive, [[fisher-tiger|Tiger]] walks her as far as her village. Her mother runs to her in tears, and the villagers stare at the fish-man with distrust. Koala waves him goodbye, and he turns to wave back. Soon afterwards something happens away from the village. Her mother does not tell her what.',
+          it: 'Con un Eternal Pose per la sua isola, vestiti nuovi e un taglio di capelli, Koala naviga con i Pirati del Sole e impara a conoscerli. Quando arrivano, [[fisher-tiger|Tiger]] la accompagna fino al villaggio. Koala corre da sua madre, che scoppia a piangere, e gli abitanti fissano l’uomo-pesce con diffidenza. Koala lo saluta con la mano, e lui si volta a ricambiare. Poco dopo, lontano dal villaggio, succede qualcosa. Sua madre non le dice che cosa.',
+          en: 'With an Eternal Pose for her home island, new clothes and a haircut, Koala sails on with the Sun Pirates and gets to know them. When they arrive, [[fisher-tiger|Tiger]] walks her as far as her village. Koala runs to her mother, who bursts into tears, and the villagers stare at the fish-man with distrust. Koala waves him goodbye, and he turns to wave back. Soon afterwards something happens away from the village. Her mother does not tell her what.',
         },
       },
     },
@@ -1741,8 +1744,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Rivoluzionaria', en: 'Revolutionary' },
         body: {
-          it: 'Anni dopo, ormai adulta, Koala è seduta su un mucchio di uomini messi al tappeto in un vicolo di Dressrosa: è un membro dell’Armata Rivoluzionaria e assistente maestra di karate degli uomini-pesce. Al lumacofono chiede a [[sabo|Sabo]] com’è andato l’incontro con suo fratello, [[monkey-d-luffy|Rufy]], e gli dice che la morte di Ace non era una cosa che lui avrebbe potuto impedire. Sabo le chiede di avvertirlo se qualcosa si muove sottoterra, e lei promette di farlo.',
-          en: 'Years later, grown up, Koala sits on a pile of beaten men in an alley of Dressrosa: she is a member of the Revolutionary Army and an assistant instructor of Fish-Man Karate. On the transponder snail she asks [[sabo|Sabo]] how his meeting with his brother, [[monkey-d-luffy|Luffy]], went, and tells him that Ace’s death was not something he could have prevented. Sabo asks her to let him know if anything moves underground, and she promises she will.',
+          it: 'Anni dopo, ormai adulta, Koala è seduta su un mucchio di uomini messi al tappeto in un vicolo di Dressrosa: è un membro dell’Armata Rivoluzionaria e assistente maestra di karate degli uomini-pesce. Al lumacofono chiede a [[sabo|Sabo]] com’è andato l’incontro con suo fratello, [[monkey-d-luffy|Rufy]], e gli dice che la morte di [[portgas-d-ace|Ace]] non era una cosa che lui avrebbe potuto impedire. Sabo le chiede di avvertirlo se qualcosa si muove sottoterra, e lei promette di farlo.',
+          en: 'Years later, grown up, Koala sits on a pile of beaten men in an alley of Dressrosa: she is a member of the Revolutionary Army and an assistant instructor of Fish-Man Karate. On the transponder snail she asks [[sabo|Sabo]] how his meeting with his brother, [[monkey-d-luffy|Luffy]], went, and tells him that [[portgas-d-ace|Ace]]’s death was not something he could have prevented. Sabo asks her to let him know if anything moves underground, and she promises she will.',
         },
       },
     },
@@ -1752,8 +1755,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'I vestiti di Sabo', en: 'Sabo’s clothes' },
         body: {
-          it: 'Quando [[sabo|Sabo]], travestito da Lucy, mangia il Frutto Foco Foco e fa saltare il ring del colosseo, Koala si accorge di avere ancora i suoi vestiti e si lancia dietro di lui. Nel porto sotterraneo gli restituisce gli abiti e il cappello, e con [[hack|Hack]] si presentano a [[rebecca|Rebecca]] come membri dell’Armata Rivoluzionaria, venuti a Dressrosa per fermare un traffico di armi. Poi incontrano [[nico-robin|Robin]], che li conosce tutti e tre.',
-          en: 'When [[sabo|Sabo]], disguised as Lucy, eats the Flame-Flame Fruit and blows the colosseum’s ring apart, Koala realises she still has his clothes and leaps in after him. In the underground port she hands him back his clothes and his hat, and with [[hack|Hack]] they introduce themselves to [[rebecca|Rebecca]] as members of the Revolutionary Army, come to Dressrosa to stop a weapons trade. Then they meet [[nico-robin|Robin]], who knows all three of them.',
+          it: 'Quando [[sabo|Sabo]], travestito da Lucy, mangia il Frutto Foco Foco e fa saltare il ring del colosseo, Koala si accorge di avere ancora i suoi vestiti e si lancia dietro di lui. Nel porto sotterraneo gli restituisce gli abiti e il cappello, e con [[hack|Hack]] si presentano a [[rebecca|Rebecca]] come membri dell’Armata Rivoluzionaria, venuti a Dressrosa per fermare un traffico di armi.',
+          en: 'When [[sabo|Sabo]], disguised as Lucy, eats the Flame-Flame Fruit and blows the colosseum’s ring apart, Koala realises she still has his clothes and leaps in after him. In the underground port she hands him back his clothes and his hat, and with [[hack|Hack]] they introduce themselves to [[rebecca|Rebecca]] as members of the Revolutionary Army, come to Dressrosa to stop a weapons trade.',
         },
       },
     },
@@ -1774,8 +1777,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Tre giorni di sonno', en: 'Three days asleep' },
         body: {
-          it: 'Due anni prima, [[sabo|Sabo]] legge sul giornale la morte di Ace, ricorda di avere avuto un fratello e crolla. Dorme per tre giorni. Quando si sveglia, Koala è al suo fianco con [[hack|Hack]] e scoppia a piangere per il sollievo. Gli chiede se ha ritrovato la memoria e se lascerà l’Armata Rivoluzionaria. La memoria è tornata, risponde Sabo, ma non se ne andrà: chiede di vedere [[monkey-d-dragon|Dragon]].',
-          en: 'Two years earlier, [[sabo|Sabo]] reads in the newspaper that Ace is dead, remembers that he had a brother and collapses. He sleeps for three days. When he wakes, Koala is at his side with [[hack|Hack]], and she bursts into tears of relief. She asks whether his memories have come back and whether he will leave the Revolutionary Army. They have, Sabo says, but he is not leaving: he asks to see [[monkey-d-dragon|Dragon]].',
+          it: 'Due anni prima, [[sabo|Sabo]] legge sul giornale la morte di [[portgas-d-ace|Ace]], ricorda di avere avuto un fratello e crolla. Dorme per tre giorni. Quando si sveglia, Koala è al suo fianco con [[hack|Hack]] e scoppia a piangere per il sollievo. Gli chiede se ha ritrovato la memoria e se lascerà l’Armata Rivoluzionaria. La memoria è tornata, risponde Sabo, ma non se ne andrà: chiede di vedere [[monkey-d-dragon|Dragon]].',
+          en: 'Two years earlier, [[sabo|Sabo]] reads in the newspaper that [[portgas-d-ace|Ace]] is dead, remembers that he had a brother and collapses. He sleeps for three days. When he wakes, Koala is at his side with [[hack|Hack]], and she bursts into tears of relief. She asks whether his memories have come back and whether he will leave the Revolutionary Army. They have, Sabo says, but he is not leaving: he asks to see [[monkey-d-dragon|Dragon]].',
         },
       },
     },
@@ -1826,8 +1829,8 @@ export const dressrosaChronicles = {
           en: 'Lunch with the convicts',
         },
         body: {
-          it: 'Rebecca porta via [[monkey-d-luffy|Rufy]], ancora travestito da Lucy, dai combattenti che lo inseguono, gli compra da mangiare e si siede con lui negli alloggi dei gladiatori, che qualcuno chiama una prigione. Quando i condannati dietro le sbarre lo afferrano, lei sguaina la spada e lo attacca. Rufy schiva e la blocca a terra, ma non vuole fare del male a chi gli ha offerto il pranzo. Allora Rebecca gli spiega che i gladiatori condannati sono rinchiusi nel colosseo per essersi opposti a [[donquixote-doflamingo|Do Flamingo]], e che lei vuole vincere il torneo e ucciderlo.',
-          en: 'Rebecca pulls [[monkey-d-luffy|Luffy]], still disguised as Lucy, away from the fighters chasing him, buys him food and sits with him in the gladiators’ quarters, which some of them call a prison. When convicts behind the bars grab hold of him, she draws her sword and attacks. Luffy dodges and pins her down, but he will not hurt someone who bought him lunch. Then Rebecca tells him that the convict gladiators are locked in the colosseum for opposing [[donquixote-doflamingo|Doflamingo]], and that she means to win the tournament and kill him.',
+          it: 'Rebecca porta via [[monkey-d-luffy|Rufy]], ancora travestito da Lucy, dai combattenti che lo inseguono, gli compra da mangiare e si siede con lui negli alloggi dei gladiatori, che qualcuno chiama una prigione. Quando i condannati dietro le sbarre lo afferrano, lei sguaina la spada e lo attacca. Rufy schiva e la blocca a terra, ma non vuole fare del male a chi gli ha offerto il pranzo. Allora Rebecca gli spiega che i gladiatori condannati, lei compresa, sono prigionieri del colosseo, rinchiusi per essersi opposti a [[donquixote-doflamingo|Do Flamingo]], e che lei vuole vincere il torneo e ucciderlo.',
+          en: 'Rebecca pulls [[monkey-d-luffy|Luffy]], still disguised as Lucy, away from the fighters chasing him, buys him food and sits with him in the gladiators’ quarters, which some of them call a prison. When convicts behind the bars grab hold of him, she draws her sword and attacks. Luffy dodges and pins her down, but he will not hurt someone who bought him lunch. Then Rebecca tells him that the convict gladiators, she among them, are prisoners of the colosseum, locked up for opposing [[donquixote-doflamingo|Doflamingo]], and that she means to win the tournament and kill him.',
         },
       },
     },
@@ -1853,6 +1856,7 @@ export const dressrosaChronicles = {
         },
       },
     },
+    SHOT_HER_MOTHER,
     {
       episode: 679,
       chapter: 744,
@@ -1892,8 +1896,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Costretta a colpire', en: 'Made to strike' },
         body: {
-          it: 'Mentre i cittadini si dirigono verso il palazzo, Rebecca corre a cercare [[donquixote-doflamingo|Do Flamingo]], perché finché lui resta in piedi la gabbia non si fermerà. Lo trova già davanti a sua zia [[viola|Viola]]. Do Flamingo immobilizza Viola con i fili, prende il controllo del corpo di Rebecca e la fa avanzare verso la zia con la spada alzata. Viola le dice di chiudere gli occhi. Rebecca colpisce, e la lama si spezza sulla fronte di [[monkey-d-luffy|Rufy]]: [[trafalgar-law|Law]] lo ha scambiato di posto con Viola.',
-          en: 'While the townspeople head for the palace, Rebecca runs to find [[donquixote-doflamingo|Doflamingo]], because as long as he stands the cage will not stop. She finds her aunt, [[viola|Viola]], already facing him. Doflamingo binds Viola in strings, takes control of Rebecca’s body and walks her towards her aunt with her sword raised. Viola tells her to close her eyes. Rebecca strikes, and the blade snaps on [[monkey-d-luffy|Luffy]]’s forehead: [[trafalgar-law|Law]] has swapped him with Viola.',
+          it: 'Rebecca corre a cercare [[donquixote-doflamingo|Do Flamingo]], perché finché lui resta in piedi la gabbia non si fermerà. Lo trova già davanti a sua zia [[viola|Viola]]. Do Flamingo immobilizza Viola con i fili, prende il controllo del corpo di Rebecca e la fa avanzare verso la zia con la spada alzata. Rebecca piange, impotente, e colpisce, e la lama si spezza sulla fronte di [[monkey-d-luffy|Rufy]]: [[trafalgar-law|Law]] lo ha scambiato di posto con Viola.',
+          en: 'Rebecca runs to find [[donquixote-doflamingo|Doflamingo]], because as long as he stands the cage will not stop. She finds her aunt, [[viola|Viola]], already facing him. Doflamingo binds Viola in strings, takes control of Rebecca’s body and walks her towards her aunt with her sword raised. Rebecca weeps, powerless, and strikes, and the blade snaps on [[monkey-d-luffy|Luffy]]’s forehead: [[trafalgar-law|Law]] has swapped him with Viola.',
         },
       },
     },
@@ -1938,8 +1942,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Una gamba sola', en: 'One leg' },
         body: {
-          it: 'Kyros dice a [[scarlett|Scarlet]] e a [[rebecca|Rebecca]] di aspettarlo e corre al palazzo. [[donquixote-doflamingo|Do Flamingo]] tiene ai suoi piedi re [[riku-doldo-iii|Riku]], pestato a sangue, e la gamba di Kyros finisce incatenata al pavimento. Kyros si taglia la gamba e si lancia all’attacco, e [[sugar|Sugar]] lo trasforma in un giocattolo con una gamba sola. Da quel momento nessuno si ricorda di lui. Riesce comunque a portare il re fuori dal palazzo, anche se Riku non sa più chi sia. Qualche giorno dopo vede [[diamante|Diamante]] sparare a Scarlet, e lei gli muore fra le braccia.',
-          en: 'Kyros tells [[scarlett|Scarlett]] and [[rebecca|Rebecca]] to wait for him and rides for the palace. [[donquixote-doflamingo|Doflamingo]] has King [[riku-doldo-iii|Riku]] beaten at his feet, and Kyros’s leg ends up chained to the floor. Kyros cuts off his own leg and lunges, and [[sugar|Sugar]] turns him into a one-legged toy. From that moment nobody remembers him. He still gets the king out of the palace, though Riku no longer knows who he is. A few days later he sees [[diamante|Diamante]] shoot Scarlett, and she dies in his arms.',
+          it: 'Kyros dice a [[scarlett|Scarlet]] e a [[rebecca|Rebecca]] di aspettarlo e corre al palazzo. [[donquixote-doflamingo|Do Flamingo]] tiene ai suoi piedi re [[riku-doldo-iii|Riku]], pestato a sangue, e la gamba di Kyros finisce incatenata al pavimento. Kyros si taglia la gamba e si lancia all’attacco, e [[sugar|Sugar]] lo trasforma in un giocattolo con una gamba sola. Da quel momento nessuno si ricorda di lui. Riesce comunque a portare il re fuori dal palazzo, anche se Riku non sa più chi sia. Qualche giorno dopo trova Scarlet colpita da un proiettile mentre cercava da mangiare per la figlia, e lei gli muore fra le braccia.',
+          en: 'Kyros tells [[scarlett|Scarlett]] and [[rebecca|Rebecca]] to wait for him and runs to the palace. [[donquixote-doflamingo|Doflamingo]] has King [[riku-doldo-iii|Riku]] beaten at his feet, and Kyros’s leg ends up chained to the floor. Kyros cuts off his own leg and lunges, and [[sugar|Sugar]] turns him into a one-legged toy. From that moment nobody remembers him. He still gets the king out of the palace, though Riku no longer knows who he is. A few days later he finds Scarlett shot while she was out getting food for their daughter, and she dies in his arms.',
         },
       },
     },
@@ -1993,8 +1997,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'La bugia del principe', en: 'The lie about the prince' },
         body: {
-          it: 'Mentre la città si prepara a rimettere [[riku-doldo-iii|Riku]] sul trono, gira la voce che il padre di [[rebecca|Rebecca]] fosse il principe di un paese lontano, morto in guerra. [[kinemon|Kin’emon]] e [[kanjuro|Kanjuro]] la riportano a casa di Kyros insieme alla spesa, e [[monkey-d-luffy|Rufy]] si arrabbia. Kyros dice che l’ha messa in giro lui. Un tempo era un assassino, e non avrebbe mai dovuto mescolarsi con la famiglia reale; vuole che Rebecca viva da principessa, senza l’ombra del suo passato. Le ha scritto una lettera e si è già accordato con Riku. Poi arriva [[bartolomeo|Bartolomeo]], e una chiamata avverte che i marine stanno arrivando.',
-          en: 'While the town prepares to put [[riku-doldo-iii|Riku]] back on the throne, word goes round that [[rebecca|Rebecca]]’s father was a prince from a faraway country who died in a war. [[kinemon|Kin’emon]] and [[kanjuro|Kanjuro]] bring the rumour back to Kyros’s house with the groceries, and [[monkey-d-luffy|Luffy]] is angry. Kyros says he started it himself. He was once a murderer and should never have mixed with the royal family; he wants Rebecca to live as a princess, without the shadow of his past. He has written her a letter and settled it with Riku. Then [[bartolomeo|Bartolomeo]] arrives, and a call warns that the Marines are coming.',
+          it: 'Mentre la città si prepara a rimettere [[riku-doldo-iii|Riku]] sul trono, gira la voce che il padre di [[rebecca|Rebecca]] fosse il principe di un paese lontano, morto in guerra. La voce arriva fino a casa di Kyros, e [[monkey-d-luffy|Rufy]] si arrabbia. Kyros dice che l’ha messa in giro lui. Un tempo era un assassino, e non avrebbe mai dovuto mescolarsi con la famiglia reale; vuole che Rebecca viva da principessa, senza l’ombra del suo passato. Le ha scritto una lettera e si è già accordato con Riku. Poi arriva di corsa [[bartolomeo|Bartolomeo]], felice di vedere i Pirati di Cappello di Paglia.',
+          en: 'While the town prepares to put [[riku-doldo-iii|Riku]] back on the throne, word goes round that [[rebecca|Rebecca]]’s father was a prince from a faraway country who died in a war. The rumour reaches Kyros’s house, and [[monkey-d-luffy|Luffy]] is angry. Kyros says he started it himself. He was once a murderer and should never have mixed with the royal family; he wants Rebecca to live as a princess, without the shadow of his past. He has written her a letter and settled it with Riku. Then [[bartolomeo|Bartolomeo]] comes running, overjoyed to see the Straw Hats.',
         },
       },
     },
@@ -2028,8 +2032,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Una mappa per Sanji', en: 'A map for Sanji' },
         body: {
-          it: 'Colpita dalle parole di [[sanji|Sanji]], Violet mette al tappeto i suoi stessi uomini prima che lo uccidano, lo libera e lo ringrazia. Gli dice che la sua ciurma è caduta nella trappola di [[donquixote-doflamingo|Do Flamingo]] appena sbarcata, e gli lascia vedere i suoi ricordi: Do Flamingo non ha mai lasciato la Flotta dei Sette. Gli dà la mappa per la casa dei giocattoli, che è la fabbrica travestita. Quando Sanji teme che pagherà caro il suo aiuto, lei risponde che i suoi superiori probabilmente lo sanno già. Lui le dice di aspettarlo sulla costa occidentale, la porterà via dall’isola. Violet gli dà del caso disperato e corre via.',
-          en: 'Moved by [[sanji|Sanji]]’s words, Violet knocks out her own men before they can kill him, frees him and thanks him. She tells him his crew walked into [[donquixote-doflamingo|Doflamingo]]’s trap the moment they landed, and lets him see her memories: Doflamingo never left the Seven Warlords. She gives him a map to the toy house, which is the factory in disguise. When Sanji worries she will pay for helping him, she says her superiors probably know already. He tells her to wait for him on the western shore and he will get her off the island. Violet calls him hopeless and runs.',
+          it: 'Colpita dalle parole di [[sanji|Sanji]], Violet mette al tappeto i suoi stessi uomini prima che lo uccidano, lo libera e lo ringrazia. Gli dice che la sua ciurma è caduta nella trappola di [[donquixote-doflamingo|Do Flamingo]], e gli lascia vedere i suoi ricordi: Do Flamingo non ha mai lasciato la Flotta dei Sette. Gli dà la mappa per la casa dei giocattoli, che è la fabbrica travestita. Quando Sanji teme che pagherà caro il suo aiuto, lei risponde che i suoi superiori probabilmente lo sanno già. Lui le dice di aspettarlo sulla costa occidentale, la porterà via dall’isola. Violet gli dà del caso disperato e corre via.',
+          en: 'Moved by [[sanji|Sanji]]’s words, Violet knocks out her own men before they can kill him, frees him and thanks him. She tells him his crew has walked into [[donquixote-doflamingo|Doflamingo]]’s trap, and lets him see her memories: Doflamingo never left the Seven Warlords. She gives him a map to the toy house, which is the factory in disguise. When Sanji worries she will pay for helping him, she says her superiors probably know already. He tells her to wait for him on the western shore and he will get her off the island. Violet calls him hopeless and runs.',
         },
       },
     },
@@ -2078,6 +2082,17 @@ export const dressrosaChronicles = {
       },
     },
     {
+      episode: 697,
+      chapter: 758,
+      value: {
+        title: { it: 'Gli occhi di Usop', en: 'Usopp’s eyes' },
+        body: {
+          it: 'Sul vecchio altopiano del palazzo [[usopp|Usop]] vuole colpire [[sugar|Sugar]] dall’altra parte della città prima che trasformi [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] in giocattoli. Viola gli presta la sua vista e gli guida la mira verso il palazzo, mentre suo padre e gli altri trattengono la folla che sale sull’altopiano. Il colpo va a segno, e Sugar sviene di nuovo. Viola si congratula con Usop, legato e pestato, e gli dice che Rufy e Law hanno raggiunto Do Flamingo.',
+          en: 'On the old palace plateau [[usopp|Usopp]] means to hit [[sugar|Sugar]] from across the city before she can turn [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] into toys. Viola lends him her sight and guides his aim toward the palace, while her father and the others hold back the mob climbing the plateau. The shot lands, and Sugar faints again. Viola congratulates Usopp, who lies tied up and beaten, and tells him Luffy and Law have reached Doflamingo.',
+        },
+      },
+    },
+    {
       episode: 731,
       chapter: 789,
       value: {
@@ -2085,6 +2100,17 @@ export const dressrosaChronicles = {
         body: {
           it: 'Mentre tutta l’isola cerca di fermare la gabbia che si stringe, Viola va ad affrontare [[donquixote-doflamingo|Do Flamingo]] da sola. Quando arriva [[rebecca|Rebecca]], le dice di stare indietro. Viola lo attacca, ma Do Flamingo la ferisce gravemente, la immobilizza con i fili e la solleva da terra. Poi si volta verso sua nipote e prende il controllo del suo corpo, per farle colpire la zia.',
           en: 'While the whole island tries to hold back the shrinking cage, Viola goes to face [[donquixote-doflamingo|Doflamingo]] alone. When [[rebecca|Rebecca]] arrives, she tells her to stand back. Viola attacks, but Doflamingo wounds her badly, binds her in strings and lifts her off the ground. Then he turns to her niece and takes control of her body, to make her strike her aunt.',
+        },
+      },
+    },
+    {
+      episode: 732,
+      chapter: 789,
+      value: {
+        title: { it: 'Chiudi gli occhi', en: 'Close your eyes' },
+        body: {
+          it: 'Appesa ai fili di [[donquixote-doflamingo|Do Flamingo]], Viola guarda sua nipote, [[rebecca|Rebecca]], avanzare verso di lei con la spada alzata, costretta dai fili. Le dice di chiudere gli occhi e di pensare che sia un brutto sogno. Il colpo non la raggiunge mai. [[trafalgar-law|Law]] la scambia di posto con [[monkey-d-luffy|Rufy]], e Viola si ritrova libera mentre Rufy prende la lama sulla fronte.',
+          en: 'Hanging in [[donquixote-doflamingo|Doflamingo]]’s strings, Viola watches her niece, [[rebecca|Rebecca]], forced toward her with a raised sword. She tells Rebecca to close her eyes and think of it as a bad dream. The blow never reaches her. [[trafalgar-law|Law]] swaps her with [[monkey-d-luffy|Luffy]], and Viola finds herself free while Luffy takes the blade on his forehead.',
         },
       },
     },
@@ -2121,8 +2147,19 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Senza catene', en: 'Out of the chains' },
         body: {
-          it: 'Nella sala del palazzo [[kyros|Kyros]] abbatte gli uomini di [[donquixote-doflamingo|Do Flamingo]] uno dopo l’altro, mette fuori combattimento [[buffalo|Buffalo]] quando lo attacca e toglie le catene a Riku. Per dieci anni il vecchio re è stato prigioniero di Do Flamingo, e aveva dimenticato l’uomo che quella notte lo portò fuori dal palazzo; ora se ne ricorda. Ma la stanza si gela: Do Flamingo, che tutti credevano decapitato, è ancora in piedi.',
-          en: 'In the hall of the palace [[kyros|Kyros]] cuts down [[donquixote-doflamingo|Doflamingo]]’s men one after another, beats [[buffalo|Buffalo]] when he attacks and takes the chains off Riku. For ten years the old king has been Doflamingo’s prisoner, and he had forgotten the man who carried him out of the palace that night; now he remembers. Then the room goes still: Doflamingo, whom they all thought beheaded, is still standing.',
+          it: 'Nella sala del palazzo [[kyros|Kyros]] abbatte gli uomini di [[donquixote-doflamingo|Do Flamingo]] uno dopo l’altro, mette fuori combattimento [[buffalo|Buffalo]] quando lo attacca e toglie le catene a Riku. Per dieci anni il vecchio re aveva dimenticato l’uomo che lo portò fuori dal palazzo la notte in cui Do Flamingo prese il paese; ora se ne ricorda. Ma la stanza si gela: Do Flamingo, che tutti credevano decapitato, è ancora in piedi.',
+          en: 'In the hall of the palace [[kyros|Kyros]] cuts down [[donquixote-doflamingo|Doflamingo]]’s men one after another, beats [[buffalo|Buffalo]] when he attacks and takes the chains off Riku. For ten years the old king had forgotten the man who carried him out of the palace the night Doflamingo took the country; now he remembers. Then the room goes still: Doflamingo, whom they all thought beheaded, is still standing.',
+        },
+      },
+    },
+    {
+      episode: 697,
+      chapter: 758,
+      value: {
+        title: { it: 'Legato dalla folla', en: 'Tied up by the mob' },
+        body: {
+          it: 'Sul vecchio altopiano del palazzo una folla di cittadini viene a prendere Riku e [[usopp|Usop]], entrambi sulla lista di [[donquixote-doflamingo|Do Flamingo]]. Riku chiede a [[hack|Hack]] e a [[tank-lepanto|Tank Lepanto]] di trattenerli senza fare del male a nessuno, e cerca invano di fermarli, mentre Usop prende la mira su [[sugar|Sugar]]. Il colpo parte. La folla lega tutti i suoi bersagli, compreso il vecchio re.',
+          en: 'On the old palace plateau a mob of townspeople comes for Riku and [[usopp|Usopp]], both on [[donquixote-doflamingo|Doflamingo]]’s list. Riku asks [[hack|Hack]] and [[tank-lepanto|Tank Lepanto]] to hold them off without hurting anyone, and tries in vain to make them stop, while Usopp takes aim at [[sugar|Sugar]]. The shot flies. The mob ties up every one of its targets, the old king among them.',
         },
       },
     },
@@ -2132,8 +2169,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'La stessa scommessa', en: 'The same bet' },
         body: {
-          it: 'I cittadini salgono sul vecchio altopiano del palazzo per consegnare Riku e [[usopp|Usop]] a [[donquixote-doflamingo|Do Flamingo]], poi li lasciano andare: capiscono che una sola notte di fili, dieci anni fa, è bastata a mettere tutto il paese contro Riku, e che stanno di nuovo facendo il gioco di Do Flamingo. Si inchinano e chiedono al loro vecchio re che cosa devono fare. Riku chiede di aspettare ancora un po’, e si accorge che anche lui sta riponendo la sua fiducia in [[monkey-d-luffy|Rufy]]. Poi arriva [[issho|Fujitora]], e dice che anche lui ha puntato su Rufy.',
-          en: 'The townspeople climb the old palace plateau to hand Riku and [[usopp|Usopp]] over to [[donquixote-doflamingo|Doflamingo]], then let them go: they understand that one night of strings, ten years ago, was enough to turn the whole country against Riku, and that they are playing into Doflamingo’s hands again. They bow and ask their old king what they should do. Riku asks them to wait a little longer, and realises that he too is putting his faith in [[monkey-d-luffy|Luffy]]. Then [[issho|Fujitora]] arrives and says he has placed the same bet.',
+          it: 'I cittadini che hanno legato Riku e [[usopp|Usop]] sul vecchio altopiano del palazzo per consegnarli a [[donquixote-doflamingo|Do Flamingo]] li slegano e li lasciano andare: capiscono che una sola notte di fili, dieci anni fa, è bastata a mettere tutto il paese contro Riku, e che stanno di nuovo facendo il gioco di Do Flamingo. Si inchinano e chiedono al loro vecchio re che cosa devono fare. Riku chiede di aspettare ancora un po’, e si accorge che anche lui sta riponendo la sua fiducia in [[monkey-d-luffy|Rufy]]. Poi arriva [[issho|Fujitora]], e dice che anche lui ha puntato su Rufy.',
+          en: 'The townspeople who tied up Riku and [[usopp|Usopp]] on the old palace plateau to hand them over to [[donquixote-doflamingo|Doflamingo]] untie them and let them go: they understand that one night of strings, ten years ago, was enough to turn the whole country against Riku, and that they are playing into Doflamingo’s hands again. They bow and ask their old king what they should do. Riku asks them to wait a little longer, and realises that he too is putting his faith in [[monkey-d-luffy|Luffy]]. Then [[issho|Fujitora]] arrives and says he has placed the same bet.',
         },
       },
     },
@@ -2154,8 +2191,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Continuate a correre', en: 'Keep running' },
         body: {
-          it: 'Al lumacofono [[viola|Viola]] dice a suo padre che [[donquixote-doflamingo|Do Flamingo]] è l’unico nemico ancora in piedi. Mentre la gabbia si stringe e i cittadini si arrendono alla disperazione, Riku parla a tutta l’isola: il loro incubo sta per finire, devono continuare a fuggire dalla gabbia in qualunque stato siano e aiutarsi l’un l’altro, perché [[monkey-d-luffy|Rufy]] li libererà.',
-          en: 'Over the transponder snail [[viola|Viola]] tells her father that [[donquixote-doflamingo|Doflamingo]] is the only enemy still standing. As the cage closes in and the townspeople give way to despair, Riku speaks to the whole island: their nightmare will soon be over, they must keep running from the cage whatever state they are in and help one another, because [[monkey-d-luffy|Luffy]] will set them free.',
+          it: 'Al lumacofono [[viola|Viola]] dice a suo padre che [[donquixote-doflamingo|Do Flamingo]] è l’unico nemico ancora in piedi. Mentre la gabbia si stringe e i cittadini si arrendono alla disperazione, Riku parla a tutta l’isola: il loro incubo sta per finire, devono continuare a fuggire dalla gabbia in qualunque stato siano e sopravvivere, perché c’è ancora speranza. Le sue parole rimettono in piedi chi era caduto, e la gente riprende a correre.',
+          en: 'Over the transponder snail [[viola|Viola]] tells her father that [[donquixote-doflamingo|Doflamingo]] is the only enemy still standing. As the cage closes in and the townspeople give way to despair, Riku speaks to the whole island: their nightmare will soon be over, they must keep running from the cage whatever state they are in and survive, because there is still hope. His words get the fallen back on their feet, and the people run on.',
         },
       },
     },
@@ -2216,6 +2253,17 @@ export const dressrosaChronicles = {
         body: {
           it: 'Mentre la folla fischia [[rebecca|Rebecca]] prima del blocco D, Cavendish entra nell’arena sul suo cavallo, con la spada sguainata, e zittisce gli spettatori: chi non combatte non ha il diritto di augurare la morte a qualcuno, e chi vuole dare peso alle proprie minacce prenda un’arma e scenda nel ring. Il pubblico cambia umore e lo acclama, e lui, popolare per la prima volta dopo tre anni, non sta in sé dalla gioia. Rebecca lo ringrazia. Cavendish risponde che lo ha fatto solo perché lo irritavano, e che sul ring sono nemici.',
           en: 'As the crowd jeers [[rebecca|Rebecca]] before Block D, Cavendish rides into the arena on his horse, sword drawn, and silences the spectators: those who do not fight have no right to wish someone dead, and anyone who wants to back up their threats can pick up a weapon and come down into the ring. The crowd turns and cheers him, and Cavendish, popular for the first time in three years, is overjoyed. Rebecca thanks him. He answers that he only did it because they annoyed him, and that in the ring they are enemies.',
+        },
+      },
+    },
+    {
+      episode: 667,
+      chapter: 735,
+      value: {
+        title: { it: 'Fuori dal torneo', en: 'Out of the tournament' },
+        body: {
+          it: 'In pieno blocco D Cavendish si addormenta, e Hakuba, l’altro se stesso che si sveglia al suo posto, abbatte tutti i combattenti rimasti più in fretta di quanto chiunque possa seguire. Poi Cavendish si riaddormenta in mezzo al ring, e il blocco va all’unica che si rialza. Cavendish è fuori dal torneo. Ancora addormentato, viene portato in infermeria con gli altri feriti del blocco D.',
+          en: 'In the middle of Block D Cavendish falls asleep, and Hakuba, the other self who wakes in his place, cuts down every fighter left faster than anyone can follow. Then Cavendish falls asleep again in the middle of the ring, and the block goes to the only one who gets back up. Cavendish is out of the tournament. Still asleep, he is carried to the infirmary with the other wounded of Block D.',
         },
       },
     },
@@ -2283,8 +2331,19 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'All’inferno', en: 'To hell' },
         body: {
-          it: 'Il blocco B sta per cominciare, e un pirata con la cresta verde entra nel ring del colosseo mentre l’annunciatore racconta la sua storia: in un solo anno è diventato famigerato, ha infilzato dei pirati e ha diffuso il video, ha attaccato civili innocenti ed è primo nella classifica delle persone che il mondo vorrebbe veder sparire. Brutale e folle, lo definisce l’annunciatore. Il pubblico fischia. Bartolomeo alza le braccia e manda tutti all’inferno.',
-          en: 'Block B is about to begin, and a green-crested pirate walks into the colosseum’s ring while the announcer tells his story: in a single year he became infamous, skewered pirates and broadcast it, attacked innocent civilians and came first in a ranking of the people the world most wants to disappear. Brutal and crazy, the announcer calls him. The crowd boos. Bartolomeo raises his arms and tells everyone to go to hell.',
+          it: 'Il blocco B sta per cominciare, e un pirata con la cresta verde entra nel ring del colosseo mentre l’annunciatore racconta la sua storia: in un solo anno è diventato famigerato, ha infilzato dei pirati e ha diffuso il video, ha attaccato civili innocenti ed è primo nella classifica delle persone che il mondo vorrebbe veder sparire. Brutale e folle, lo definisce l’annunciatore. Bartolomeo alza le braccia e manda tutti all’inferno.',
+          en: 'Block B is about to begin, and a green-crested pirate walks into the colosseum’s ring while the announcer tells his story: in a single year he became infamous, skewered pirates and broadcast it, attacked innocent civilians and came first in a ranking of the people the world most wants to disappear. Brutal and crazy, the announcer calls him. Bartolomeo raises his arms and tells everyone to go to hell.',
+        },
+      },
+    },
+    {
+      episode: 638,
+      chapter: 709,
+      value: {
+        title: { it: 'Il blocco B', en: 'Block B' },
+        body: {
+          it: 'Nella battaglia reale del blocco B Bartolomeo fa la pipì dal bordo del ring, fra il disgusto del pubblico. Quando [[hack|Hack]] lo attacca alle spalle, è Hack a finire a terra con la mano rotta, e nessuno capisce come. A [[bellamy|Bellamy]] non va meglio. Poi [[elizabello-ii|Elizabello II]] sferra il suo Pugno del Re, e il ring sparisce nel fumo. Quando il fumo si dirada, Bartolomeo è ancora in piedi. Mette fuori combattimento il re e vince il blocco B, fra lo sconcerto della folla.',
+          en: 'In the Block B battle royale Bartolomeo relieves himself off the edge of the ring, to the crowd’s disgust. When [[hack|Hack]] attacks him from behind, it is Hack who ends up on the ground with his hand broken, and nobody can tell how. [[bellamy|Bellamy]] fares no better. Then [[elizabello-ii|Elizabello II]] unleashes his King Punch, and the ring disappears in smoke. When it clears, Bartolomeo is still standing. He knocks the king out and wins Block B, to the dismay of the crowd.',
         },
       },
     },
@@ -2344,8 +2403,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Chiusi in una barriera', en: 'Shut in a barrier' },
         body: {
-          it: 'Per impedire a [[gladius|Gladius]] di far esplodere la parete sotto [[nico-robin|Robin]], Bartolomeo lo carica con una gamba intorpidita dagli aghi avvelenati e chiude tutti e due dentro una barriera, così che lo scoppio resti lì dentro. Gravemente ferito, mette comunque fuori combattimento Gladius, e giura che un giorno sarà un uomo su cui [[monkey-d-luffy|Rufy]] potrà contare. Più tardi due uomini della famiglia vengono a portare via Gladius svenuto e lo supplicano di lasciarli fare; lui gli dice di sparire.',
-          en: 'To stop [[gladius|Gladius]] from bursting the cliff under [[nico-robin|Robin]], Bartolomeo charges him with one leg numbed by poisoned needles and shuts the two of them inside a barrier, so that the explosion stays within it. Badly hurt, he still takes Gladius down, and swears that one day he will be a man [[monkey-d-luffy|Luffy]] can count on. Later two of the family’s men come to carry the unconscious Gladius away and beg him to let them; he tells them to get lost.',
+          it: 'Per impedire a [[gladius|Gladius]] di far esplodere la parete sotto [[nico-robin|Robin]], Bartolomeo lo carica con una gamba intorpidita dagli aghi avvelenati e chiude tutti e due dentro una barriera, così che lo scoppio resti lì dentro. Gravemente ferito, giura che un giorno sarà un uomo su cui [[monkey-d-luffy|Rufy]] potrà contare, e mette fuori combattimento Gladius. Più tardi due uomini della famiglia vengono a portare via Gladius svenuto e lo supplicano di lasciarli fare; lui gli dice di sparire.',
+          en: 'To stop [[gladius|Gladius]] from bursting the cliff under [[nico-robin|Robin]], Bartolomeo charges him with one leg numbed by poisoned needles and shuts the two of them inside a barrier, so that the explosion stays within it. Badly hurt, he swears that one day he will be a man [[monkey-d-luffy|Luffy]] can count on, and takes Gladius down. Later two of the family’s men come to carry the unconscious Gladius away and beg him to let them; he tells them to get lost.',
         },
       },
     },
@@ -2355,8 +2414,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Spingere la gabbia', en: 'Pushing back the cage' },
         body: {
-          it: 'Mentre la gabbia di fili si stringe sulla città, Bartolomeo le oppone una barriera, e [[nico-robin|Robin]], [[kyros|Kyros]] e i combattenti del colosseo ci si appoggiano con tutte le loro forze per respingere i fili. Da ogni parte dell’isola i cittadini si uniscono a spingere, per tutto il tempo che serve a [[monkey-d-luffy|Rufy]] per rimettersi in piedi e battere [[donquixote-doflamingo|Do Flamingo]].',
-          en: 'As the cage of strings closes in on the city, Bartolomeo raises a barrier against it, and [[nico-robin|Robin]], [[kyros|Kyros]] and the colosseum fighters set their shoulders to it to hold the strings back. All over the island the townspeople join in, pushing for as long as it takes [[monkey-d-luffy|Luffy]] to get back on his feet and beat [[donquixote-doflamingo|Doflamingo]].',
+          it: 'Mentre la gabbia di fili si stringe sulla città, Bartolomeo le oppone una barriera, e [[nico-robin|Robin]], [[kyros|Kyros]] e i combattenti del colosseo ci si appoggiano con tutte le loro forze per respingere i fili. Da ogni parte dell’isola i cittadini si uniscono a spingere, per dare a [[monkey-d-luffy|Rufy]] il tempo di rimettersi in piedi.',
+          en: 'As the cage of strings closes in on the city, Bartolomeo raises a barrier against it, and [[nico-robin|Robin]], [[kyros|Kyros]] and the colosseum fighters set their shoulders to it to hold the strings back. All over the island the townspeople join in, pushing to buy [[monkey-d-luffy|Luffy]] the time he needs to get back on his feet.',
         },
       },
     },
@@ -2430,6 +2489,17 @@ export const dressrosaChronicles = {
       },
     },
     {
+      episode: 699,
+      chapter: 760,
+      value: {
+        title: { it: 'La stessa scommessa di Riku', en: 'Riku’s bet' },
+        body: {
+          it: 'Fujitora e [[sabo|Sabo]] combattono finché nessuno dei due riesce a prevalere, e Fujitora mette fine allo scontro: i loro obiettivi sono gli stessi, dice, ma in questo paese la Marina non può essere l’eroe. Sale sul vecchio altopiano del palazzo, dove i cittadini hanno slegato [[riku-doldo-iii|Riku]] e [[usopp|Usop]] e si inchinano davanti al loro vecchio re. Riku ha deciso di fidarsi di [[monkey-d-luffy|Rufy]], e Fujitora gli dice che anche lui ha fatto la stessa scommessa.',
+          en: 'Fujitora and [[sabo|Sabo]] fight until neither can gain ground, and Fujitora calls it off: their aims are the same, he says, but in this country the Marines cannot be the heroes. He goes up to the old palace plateau, where the townspeople have untied [[riku-doldo-iii|Riku]] and [[usopp|Usopp]] and bow before their old king. Riku has decided to put his faith in [[monkey-d-luffy|Luffy]], and Fujitora tells him he has placed the same bet.',
+        },
+      },
+    },
+    {
       episode: 731,
       chapter: 788,
       value: {
@@ -2471,8 +2541,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'I sussurri della folla', en: 'What the crowd whispers' },
         body: {
-          it: 'Al porto orientale [[monkey-d-luffy|Rufy]] affronta Fujitora a viso aperto, annunciando ogni attacco prima di sferrarlo. Fujitora gli chiede con rabbia se è un modo per concedergli un vantaggio; la risposta di Rufy lo fa ridere, poi lo scaglia lontano con la gravità. Mentre si prepara a far cadere sui pirati in fuga le macerie di mezzo paese, i cittadini di Dressrosa arrivano di corsa, gridando che prenderanno loro i rapitori della principessa. Fujitora sente quello che si sussurrano: stanno proteggendo i pirati.',
-          en: 'At the eastern port [[monkey-d-luffy|Luffy]] takes on Fujitora head-on, calling out each attack before he throws it. Fujitora angrily asks whether that is meant as a handicap; Luffy’s answer makes him laugh, then he sends him flying with gravity. As he prepares to drop the rubble of half the country on the escaping pirates, the people of Dressrosa come running, shouting that they will catch the princess’s kidnappers themselves. Fujitora hears what they whisper to each other: they are shielding the pirates.',
+          it: 'Al porto orientale [[monkey-d-luffy|Rufy]] affronta Fujitora a viso aperto, annunciando ogni attacco prima di sferrarlo. Fujitora gli chiede con rabbia se è un modo per concedergli un vantaggio; la risposta di Rufy lo fa ridere, poi lo scaglia lontano con la gravità. Mentre si prepara a far cadere sui pirati in fuga le macerie di tutto il paese, i cittadini di Dressrosa arrivano di corsa, gridando che prenderanno loro i rapitori della principessa. Fujitora sente quello che si sussurrano: stanno proteggendo i pirati.',
+          en: 'At the eastern port [[monkey-d-luffy|Luffy]] takes on Fujitora head-on, calling out each attack before he throws it. Fujitora angrily asks whether that is meant as a handicap; Luffy’s answer makes him laugh, then he sends him flying with gravity. As he prepares to drop the rubble of the whole country on the escaping pirates, the people of Dressrosa come running, shouting that they will catch the princess’s kidnappers themselves. Fujitora hears what they whisper to each other: they are shielding the pirates.',
         },
       },
     },
@@ -2485,8 +2555,19 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Nessuna risposta', en: 'No answer' },
         body: {
-          it: 'Sotto copertura come combattente, Maynard ha passato i primi turni del torneo ad annotare i nomi famosi e a riferirli ai colleghi fuori dal colosseo. Poco prima del blocco B, però, [[bartolomeo|Bartolomeo]] lo ha messo fuori combattimento. Ora, fuori, [[bastille|Bastille]] e i suoi marine aspettano che escano gli sconfitti, e non esce nessuno. Provano a contattare Maynard, che è entrato di sua iniziativa. Non risponde.',
-          en: 'Undercover as a fighter, Maynard spent the first rounds of the tournament noting famous names and passing them to his colleagues outside the colosseum. Just before Block B, though, [[bartolomeo|Bartolomeo]] knocked him out. Now, outside, [[bastille|Bastille]] and his Marines wait for the losers to come out, and none do. They try to reach Maynard, who went in on his own initiative. He does not answer.',
+          it: 'Sotto copertura come combattente, Maynard ha passato il blocco A ad annotare i nomi famosi e a riferirli ai colleghi fuori dal colosseo. Poco prima del blocco B, però, [[bartolomeo|Bartolomeo]] lo ha messo fuori combattimento. Ora, fuori, [[bastille|Bastille]] e i suoi marine aspettano che escano gli sconfitti, e non esce nessuno. Provano a contattare Maynard, che è entrato di sua iniziativa. Non risponde.',
+          en: 'Undercover as a fighter, Maynard spent Block A noting famous names and passing them to his colleagues outside the colosseum. Just before Block B, though, [[bartolomeo|Bartolomeo]] knocked him out. Now, outside, [[bastille|Bastille]] and his Marines wait for the losers to come out, and none do. They try to reach Maynard, who went in on his own initiative. He does not answer.',
+        },
+      },
+    },
+    {
+      episode: 682,
+      chapter: 747,
+      value: {
+        title: { it: 'Il rapporto di Maynard', en: 'Maynard’s report' },
+        body: {
+          it: 'Quando la gabbia di fili si chiude su Dressrosa, Maynard esce finalmente dal colosseo e fa rapporto ai colleghi. [[bastille|Bastille]] lo rimprovera per aver agito da solo. Maynard spiega che cosa ha scoperto là dentro: i legami di [[donquixote-doflamingo|Do Flamingo]] con la malavita. Questo è il momento di arrestarlo, dice a [[issho|Fujitora]]. Fujitora gli chiede se il Governo Mondiale si creda Dio, e gli dice di continuare a eseguire i suoi ordini.',
+          en: 'When the cage of strings closes over Dressrosa, Maynard comes out of the colosseum at last and reports to his colleagues. [[bastille|Bastille]] scolds him for acting on his own. Maynard explains what he found in there: [[donquixote-doflamingo|Doflamingo]]’s ties to the underworld. This is the moment to arrest him, he tells [[issho|Fujitora]]. Fujitora asks him whether the World Government thinks it is God, and tells him to keep following orders.',
         },
       },
     },

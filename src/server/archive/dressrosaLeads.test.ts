@@ -285,6 +285,12 @@ const STORIES = [
   },
   { owner: 'rebecca', en: 'Into the ring', episode: 651, chapter: 721 },
   { owner: 'rebecca', en: 'The only one standing', episode: 666, chapter: 734 },
+  {
+    owner: 'rebecca',
+    en: 'The man who shot her mother',
+    episode: 676,
+    chapter: 742,
+  },
   { owner: 'rebecca', en: 'Not the same Lucy', episode: 679, chapter: 744 },
   { owner: 'rebecca', en: 'The soldier was him', episode: 681, chapter: 746 },
   { owner: 'rebecca', en: 'His real name', episode: 696, chapter: 758 },
@@ -310,7 +316,9 @@ const STORIES = [
   { owner: 'viola', en: 'The king’s daughter', episode: 660, chapter: 728 },
   { owner: 'viola', en: 'The secret passage', episode: 667, chapter: 735 },
   { owner: 'viola', en: 'Trusting pirates', episode: 686, chapter: 750 },
+  { owner: 'viola', en: 'Usopp’s eyes', episode: 697, chapter: 758 },
   { owner: 'viola', en: 'Facing Doflamingo', episode: 731, chapter: 789 },
+  { owner: 'viola', en: 'Close your eyes', episode: 732, chapter: 789 },
   { owner: 'viola', en: 'Like her sister', episode: 742, chapter: 797 },
   {
     owner: 'riku-doldo-iii',
@@ -323,6 +331,12 @@ const STORIES = [
     en: 'Out of the chains',
     episode: 679,
     chapter: 744,
+  },
+  {
+    owner: 'riku-doldo-iii',
+    en: 'Tied up by the mob',
+    episode: 697,
+    chapter: 758,
   },
   { owner: 'riku-doldo-iii', en: 'The same bet', episode: 699, chapter: 760 },
   {
@@ -349,6 +363,12 @@ const STORIES = [
   },
   {
     owner: 'cavendish',
+    en: 'Out of the tournament',
+    episode: 667,
+    chapter: 735,
+  },
+  {
+    owner: 'cavendish',
     en: 'A contract never signed',
     episode: 669,
     chapter: 737,
@@ -364,6 +384,7 @@ const STORIES = [
     chapter: 801,
   },
   { owner: 'bartolomeo', en: 'To hell', episode: 635, chapter: 706 },
+  { owner: 'bartolomeo', en: 'Block B', episode: 638, chapter: 709 },
   { owner: 'bartolomeo', en: 'Since Loguetown', episode: 650, chapter: 720 },
   { owner: 'bartolomeo', en: 'A fruit for Luffy', episode: 663, chapter: 731 },
   {
@@ -392,6 +413,7 @@ const STORIES = [
   { owner: 'issho', en: 'A ship in the sky', episode: 655, chapter: 724 },
   { owner: 'issho', en: 'Fujitora’s justice', episode: 667, chapter: 735 },
   { owner: 'issho', en: 'Playing God', episode: 682, chapter: 747 },
+  { owner: 'issho', en: 'Riku’s bet', episode: 699, chapter: 760 },
   { owner: 'issho', en: 'Against the strings', episode: 731, chapter: 788 },
   {
     owner: 'issho',
@@ -403,6 +425,7 @@ const STORIES = [
   { owner: 'issho', en: 'What the crowd whispers', episode: 744, chapter: 799 },
   { owner: 'maynard', en: 'One question too many', episode: 634, chapter: 708 },
   { owner: 'maynard', en: 'No answer', episode: 647, chapter: 717 },
+  { owner: 'maynard', en: 'Maynard’s report', episode: 682, chapter: 747 },
   { owner: 'maynard', en: 'Order in Primula', episode: 700, chapter: 761 },
   { owner: 'maynard', en: 'The broadcast', episode: 738, chapter: 795 },
   { owner: 'maynard', en: 'Troops on the ground', episode: 741, chapter: 797 },
@@ -505,14 +528,30 @@ const STATUSES: [owner: string, steps: Step[]][] = [
     ],
   ],
   ['koala', [['alive', 541, 626]]],
-  ['rebecca', [['alive', 634, 709]]],
+  [
+    'rebecca',
+    [
+      ['alive', 634, 709],
+      ['imprisoned', 650, 720],
+      ['alive', 679, 744],
+    ],
+  ],
   ['kyros', [['alive', 675, 742]]],
-  ['viola', [['alive', 640, 712]]],
+  [
+    'viola',
+    [
+      ['alive', 640, 712],
+      ['captured', 731, 789],
+      ['alive', 732, 789],
+    ],
+  ],
   [
     'riku-doldo-iii',
     [
       ['captured', 659, 727],
       ['alive', 679, 744],
+      ['captured', 697, 758],
+      ['alive', 699, 760],
     ],
   ],
   [
@@ -620,10 +659,7 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
   ['issho', [['Marines, admiral', 634, 706]]],
   [
     'maynard',
-    [
-      ['Marines, vice admiral, in the colosseum', 634, 708],
-      ['Marines, vice admiral, undercover in the colosseum', 647, 717],
-    ],
+    [['Marines, vice admiral, undercover in the colosseum', 634, 708]],
   ],
   ['bastille', [['Marines, vice admiral', 647, 717]]],
 ]

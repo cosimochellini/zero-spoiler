@@ -304,12 +304,17 @@ const DRESSROSA_THE_FLAG = {
 
 const DRESSROSA_ONE_QUESTION = {
   source: 'https://onepiece.fandom.com/wiki/Episode_634',
-  note: "Threshold entry (naming). Ep 634 transcript (t=79555): Maynard's list ends with “And The Missionary Gambia?!”; Gambia questions the young man about talking to someone, captions give him as the Missionary Gambia, a staff officer of the Barto Club with a bounty of [67] million berries, and he asks about the note and the names being whispered, names himself among them, and asks whether he is a Navy soldier; the young man tells his caller he will call back in ten minutes; afterwards Maynard says the name he mentioned, the Missionary Gambia who works under Bartolomeo, can be crossed out, as it was not him he saw after all. The transcript drops the digits of the bounty; 67,000,000 is the Gambia page figure, cited to chap=705 ep=634. The knock-out itself is not in the transcript, so the story says only that Gambia stops asking. Chapter 705 names him (Chapter_705: the Missionary Gambia). Chapter (#169): 706, the last event: Gambia is introduced as staff officer of Bartolomeo's Barto Club; the manga names Bartolomeo only in ch 706 (ch 705 shows him in shadow) (Gambia: staff officer of the Barto Club (chap=705 ep=634); Chapter 705 notes: Bartolomeo appears as a shadowy figure; Chapter 706: Bartolomeo the Cannibal is introduced). The two passes said 705 and 706; the later is kept. Raised from 706 to 708: the story names Maynard, whose record opens at chapter 708. Shared with Maynard (#2135), who is unlinked.",
+  note: "Threshold entry (naming). Ep 634 transcript (t=79555): Maynard's list ends with “And The Missionary Gambia?!”; Gambia questions the young man about talking to someone, captions give him as the Missionary Gambia, a staff officer of the Barto Club with a bounty of [67] million berries, and he asks about the note and the names being whispered, names himself among them, and asks whether he is a Navy soldier; the young man tells his caller he will call back in ten minutes; afterwards Maynard says the name he mentioned, the Missionary Gambia who works under Bartolomeo, can be crossed out, as it was not him he saw after all. The transcript drops the digits of the bounty; 67,000,000 is the Gambia page figure, cited to chap=705 ep=634. The knock-out itself is not in the transcript, so the story says only that Gambia stops asking. Chapter 705 names him (Chapter_705: the Missionary Gambia). Chapter (#169): 706, the last event: Gambia is introduced as staff officer of Bartolomeo's Barto Club; the manga names Bartolomeo only in ch 706 (ch 705 shows him in shadow) (Gambia: staff officer of the Barto Club (chap=705 ep=634); Chapter 705 notes: Bartolomeo appears as a shadowy figure; Chapter 706: Bartolomeo the Cannibal is introduced). The two passes said 705 and 706; the later is kept. Raised from 706 to 708: the story names Maynard, whose record opens at chapter 708. Shared with Maynard (#2135), who is unlinked. It now says “the Barto Club” without Bartolomeo’s name, which waits for his record (635/706) and his captain step (636) (#2135 verifier).",
 }
 
 const ONE_SHOT_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1156',
   note: 'Long Summary: Bartolomeo burns the Red Hair flag, drinks the poison he was told to give Luffy, the poison is fake, Yasopp destroys the Barto Club ship with one shot, the crew’s status unknown. Chapter_1126 tells the same, as a flashback a month earlier. Gartel Island is not a record and is left unnamed. Chapter: 1126. Shared with Bartolomeo (#2135), who is unlinked.',
+}
+
+const DRESSROSA_SHOT_HER_MOTHER = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_676',
+  note: 'Shared with Rebecca (#2135), who is unlinked. Chapter 742 and episode 676: Scarlett shot some days after the invasion while getting food for Rebecca (the chapter shows an unseen assailant, the episode Diamante); in the colosseum, as Burgess’s blows threaten the foundations, Diamante tells Rebecca he shot her mother and she freezes. Kyros’s record opens at 675/742 and Scarlett’s at 651/742, so both may be named. Left out: Bartolomeo guarding her on Sabo’s word (chapter only). https://onepiece.fandom.com/wiki/Chapter_742',
 }
 
 export const CHRONICLE_SOURCES = {
@@ -6233,10 +6238,7 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapters 776–777 and episode 717: the spiked steel rain, the boast about killing Scarlett, Kyros’s final blow, Diamante falling on Scarlett’s grave marker, Rebecca running to her father, the people rejoicing. Left out: the broken sword, “ball of stupidity” and the cut umbrella (episode only in the summaries), and Viola’s report (her name traps).',
     },
     '735:792': DRESSROSA_SEASTONE,
-    '676:742': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_676',
-      note: 'Chapter 742 and episode 676: Scarlett shot some days after the invasion while getting food for Rebecca (the chapter shows an unseen assailant, the episode Diamante); in the colosseum, as Burgess’s blows threaten the foundations, Diamante tells Rebecca he shot her mother and she freezes. Kyros’s record opens at 675/742 and Scarlett’s at 651/742, so both may be named. Left out: Bartolomeo guarding her on Sabo’s word (chapter only). https://onepiece.fandom.com/wiki/Chapter_742',
-    },
+    '676:742': DRESSROSA_SHOT_HER_MOTHER,
   },
   'pica': {
     '652:722': LEFT_NO_SWORDS_SOURCE,
@@ -6312,7 +6314,7 @@ export const CHRONICLE_SOURCES = {
     },
     '679:744': {
       source: 'https://onepiece.fandom.com/wiki/Episode_679',
-      note: 'Chapter 743–744 and episodes 678–679 (Koala page Qref c743 ep=678, c744 ep=679; Episode_678: she realises she still has his clothes and leaps into the arena; Episode_679 and Chapter_744: Sabo introduces Koala, Hack and himself to Rebecca as revolutionaries, the weapons trade, the meeting with Robin, who knows all three). Robin’s meeting is in chapter 745 too; chapter 744 is kept because it is where the revolutionaries reveal themselves. https://onepiece.fandom.com/wiki/Chapter_744',
+      note: 'Chapter 743–744 and episodes 678–679 (Koala page Qref c743 ep=678, c744 ep=679; Episode_678: she realises she still has his clothes and leaps into the arena; Episode_679 and Chapter_744: Sabo introduces Koala, Hack and himself to Rebecca as revolutionaries, the weapons trade). The meeting with Robin is chapter 745 and is left out (#2135 verifier). https://onepiece.fandom.com/wiki/Chapter_744',
     },
     '735:792': {
       source: 'https://onepiece.fandom.com/wiki/Episode_735',
@@ -6328,6 +6330,7 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'rebecca': {
+    '676:742': DRESSROSA_SHOT_HER_MOTHER,
     '634:706': {
       source: 'https://onepiece.fandom.com/wiki/Episode_634',
       note: 'Threshold entry. Chapter 704 and episode 634 (Chapter_704, Episode_634): at the statue Rebecca tells Lucy of the colosseum’s greatest champion, 3,000 straight wins, one blow taken, retired twenty years ago, identity unknown, the statue appearing one day; she wonders whether he existed and declares she will win the fruit and kill Doflamingo. Both media name the champion here; his record opens at 675/742, so the story leaves him unnamed. The scene comes before her record chapter; the story sits at her record pair 634/706.',
@@ -6380,7 +6383,7 @@ export const CHRONICLE_SOURCES = {
     },
     '676:742': {
       source: 'https://onepiece.fandom.com/wiki/Episode_676',
-      note: 'Chapter 742 and episode 676 (Kyros page n:c742; Episode_676 Short Summary): wait for me, the chained leg, Riku beaten at Doflamingo’s feet, the leg cut off, Sugar’s toy, forgotten by all, the escape with Riku, Scarlett shot by Diamante and dying in his arms. Kyros’s side of Sugar’s “The toy that got away”, which stops at the escape.',
+      note: 'Chapter 742 and episode 676 (Kyros page n:c742; Episode_676 Short Summary): wait for me, the chained leg, Riku beaten at Doflamingo’s feet, the leg cut off, Sugar’s toy, forgotten by all, the escape with Riku, Scarlett shot while getting food and dying in his arms. The shooter is unseen in the chapter (Diamante’s 676/742 note), so the story leaves him out. Kyros’s side of Sugar’s “The toy that got away”, which stops at the escape.',
     },
     '677:743': {
       source: 'https://onepiece.fandom.com/wiki/Episode_677',
@@ -6400,7 +6403,7 @@ export const CHRONICLE_SOURCES = {
     },
     '740:796': {
       source: 'https://onepiece.fandom.com/wiki/Episode_740',
-      note: 'Chapter 796 and episode 740 (Kyros page; Chapter_796; Episode_740): the rumour of the prince who died in a war, Kin’emon and Kanjuro bringing it with the groceries, Luffy’s anger, Kyros admitting he started it because he was a murderer, the letter and his talk with Riku, Bartolomeo’s arrival, Leo’s call about the Marines.',
+      note: 'Chapter 796 and episode 740 (Kyros page; Chapter_796; Episode_740): the rumour of the prince who died in a war reaching his house, Luffy’s anger, Kyros admitting he started it because he was a murderer, the letter and his talk with Riku, Bartolomeo’s arrival. Kin’emon and Kanjuro bringing the rumour with the groceries is episode only, and the Marines’ approach (Episode_741) is left out (#2135 verifier).',
     },
     '745:800': {
       source: 'https://onepiece.fandom.com/wiki/Episode_745',
@@ -6408,6 +6411,14 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'viola': {
+    '697:758': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_697',
+      note: 'Chapter 758 and episode 697 (Viola page n:c758; Episode_697: Usopp’s shot guided by Viola’s ability while Riku and the others hold off the mob, Sugar unconscious again, Viola congratulating a tied-up Usopp, Luffy and Law reaching Doflamingo). Added after the independent verifier (#2135). Usopp’s “A shot into the palace” tells his side.',
+    },
+    '732:789': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_732',
+      note: 'Chapter 789 and episode 732 (Viola page n:c789; Episode_732: bound in Doflamingo’s strings, Viola tells Rebecca to close her eyes and pretend it is a bad dream; Law swaps her with Luffy, who takes the blade on his forehead). This is the pair of her alive status step, after her captured step at 731/789 (owner ruling #1554, #2135 verifier). That she would hold no grudge is episode only and is left out.',
+    },
     '640:712': {
       source: 'https://onepiece.fandom.com/wiki/Episode_640',
       note: 'Threshold entry. Chapter 712 and episode 640 (Viola page n:c712; Episode_640 Short and Long Summary): Sanji beaten and cuffed, Violet as an assassin of the family who knew who he was, the mind reading, the alliance, the fantasies, the scream, “I never doubt a woman’s tears”, Violet touched. Her name in both media here is Violet; Viola, Riku’s daughter, is told at 660/728, so this story says Violet.',
@@ -6442,6 +6453,10 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'riku-doldo-iii': {
+    '697:758': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_697',
+      note: 'Chapter 758 and episode 697 (Riku page Qref c758; Chapter_758 and Episode_697: the mob climbs the plateau to capture Riku and Usopp, Riku asks Hack and Tank to hold them off without hurting anyone and tries to stop them, Usopp’s shot at Sugar, the mob ties up all its targets). This is the pair of his captured status step (#2135 verifier); the 699/760 story tells his release.',
+    },
     '659:727': {
       source: 'https://onepiece.fandom.com/wiki/Episode_659',
       note: 'Threshold entry. Chapters 726–727 and episodes 658–659 (Riku page n:c726, n:c727; Episode_658: Tank asks, the helmet comes off, Tank weeps, Elizabello hugs him, the soldiers and toys bow; Episode_659 and Chapter_727: Doflamingo’s demand of ten billion, the money collected, the king and soldiers controlled). The dungeon is the pair of his captured status step. The quarrel with the Chinjao family and Dagama (episode) is left out.',
@@ -6460,7 +6475,7 @@ export const CHRONICLE_SOURCES = {
     },
     '727:785': {
       source: 'https://onepiece.fandom.com/wiki/Episode_727',
-      note: 'Chapter 785 and episode 727 (Riku page n:c785; Episode_727: Viola confirms Doflamingo is the only one left, Riku broadcasts to the island, the nightmare will end, keep running from the Birdcage, help one another, Luffy will free them).',
+      note: 'Chapter 785 and episode 727 (Riku page n:c785; Episode_727: Viola confirms Doflamingo is the only one left, Riku broadcasts to the island, the nightmare will end, keep running from the Birdcage, there is still hope; Chapter_785: the fallen get up and run on; Episode_728: the citizens run, encouraged). That the battle ends in minutes, win or lose (chapter), and that Luffy will free them (episode short summary) are each in one medium and are left out.',
     },
     '735:792': {
       source: 'https://onepiece.fandom.com/wiki/Episode_735',
@@ -6472,6 +6487,10 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'cavendish': {
+    '667:735': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_667',
+      note: 'Chapters 733–735 and episodes 665–667 (Cavendish page Qref c733 ep=665, n:c734, Qref c735 ep=667; Episode_666: asleep, the other self, every fighter cut down, Cavendish asleep again; Episode_667 and Chapter_735: the injured of Block D rushed to the infirmary, Cavendish still asleep). His own side of the end of Block D; Rebecca’s 666/734 tells hers. Added after the independent verifier (#2135).',
+    },
     '633:708': {
       source: 'https://onepiece.fandom.com/wiki/Episode_633',
       note: 'Threshold entry. Chapter 704 and episode 633 (Episode_633: the famous names gathered for the Mera Mera no Mi, Lucy over the weight limit, the “pirate prince” Cavendish appearing to tell him so; Cavendish page n:debut). His crew, epithets and bounty are dated at 634 and are left out; so are the fainting staff, which the episode summaries place after 633. The scene is in chapter 704; the story sits at his record pair 633/708.',
@@ -6507,6 +6526,10 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'bartolomeo': {
+    '638:709': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_638',
+      note: 'Chapters 707–709 and episodes 637–638 (Bartolomeo page n:c708, n:c709; Episode_637: he urinates in the water, Hack’s attack from behind leaves Hack’s own hand broken and nobody can tell how; Episode_638: Bellamy hurt the same way, the King Punch, Bartolomeo still standing, the king beaten, Block B won to the crowd’s disappointment). His barrier and his fruit are named here, but his fruit step sits at 660 (chapter 742 in the table), so the story names neither (#2135 verifier).',
+    },
     '635:706': {
       source: 'https://onepiece.fandom.com/wiki/Episode_635',
       note: 'Threshold entry. Chapter 706 and episode 635 (Bartolomeo page n:c706; Episode_635: he walks in as the announcer calls him cruel and crazy, the skewered pirates broadcast, first in the ranking of people the world wants gone, “I’m sending you all to hell”). His crew, epithet and bounty are dated at 636 and are left out. His knocking out Maynard (chapter 705) is told in Maynard’s 647/717 story.',
@@ -6542,6 +6565,10 @@ export const CHRONICLE_SOURCES = {
     '1156:1126': ONE_SHOT_SOURCE,
   },
   'issho': {
+    '699:760': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_699',
+      note: 'Chapter 760 and episode 699 (Issho page n:c760; Chapter_760 and Episode_699: Fujitora ends the fight with Sabo, their aims aligned, the Marines cannot be the heroes of this country; at the plateau the citizens release Riku and Usopp and bow; Fujitora tells Riku he is placing the same bet on Luffy). Added after the independent verifier (#2135).',
+    },
     '634:706': {
       source: 'https://onepiece.fandom.com/wiki/Episode_634',
       note: 'Threshold entry. Chapters 700–706 and episodes 630–634 (Issho page n:c701; Episode_634: the blind man puts on his admiral coat and is revealed as Fujitora; his dossier log: ships, medics, people to protect before the enemy). The roulette comes before his record pair; the story sits at 634/706, where his name, rank and Fujitora are told.',
@@ -6580,6 +6607,10 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'maynard': {
+    '682:747': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_682',
+      note: 'Chapter 747 and episode 682 (Maynard page n:c747; Bastille page Qref c747 p3 ep=682; Episode_682: Maynard asks why they will not arrest Doflamingo, “does the World Government think it is God”, Maynard asked to honour his orders). His own side of the exchange that Issho’s “Playing God” tells from Fujitora’s. Added after the independent verifier (#2135).',
+    },
     '634': DRESSROSA_ONE_QUESTION,
     '647:717': {
       source: 'https://onepiece.fandom.com/wiki/Episode_647',

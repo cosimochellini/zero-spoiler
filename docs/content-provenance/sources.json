@@ -12822,6 +12822,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2131615",
       "contentSha256": "a2abd5714b5d484ff5b0f521f696ebd41ac9d838ed6b21f906bc442bdb1b14d6"
     },
+    "en-Episode_728.json": {
+      "locale": "en",
+      "title": "Episode 728",
+      "revision": 2021382,
+      "revisionDate": "2024-08-24T05:40:50Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_728",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021382",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021382",
+      "contentSha256": "ce3d067ece2fda4bab66489073f0c878c5c2bd24b6b0cf222928e7a7da85dc55"
+    },
     "en-Episode_73.json": {
       "locale": "en",
       "title": "Episode 73",
