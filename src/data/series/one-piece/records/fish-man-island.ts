@@ -12,6 +12,16 @@ const FISH_MAN_ISLAND = {
   en: 'Fish-Man Island',
 }
 
+const CARIBOU_CAPTAIN = {
+  it: 'Pirati di Caribou, capitano',
+  en: 'Caribou Pirates, captain',
+}
+
+const RYUGU_PRINCESS = {
+  it: 'Regno di Ryugu, principessa',
+  en: 'Ryugu Kingdom, princess',
+}
+
 const NEW_FISH_MAN_PIRATES = {
   it: 'Nuovi Pirati Uomini-Pesce',
   en: 'New Fish-Man Pirates',
@@ -510,20 +520,33 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 949, chapter: 949, value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 519,
-          factions: ['independent'],
-          value: {
-            it: 'Pirati di Caribou, capitano',
-            en: 'Caribou Pirates, captain',
-          },
-        },
+        { episode: 519, factions: ['independent'], value: CARIBOU_CAPTAIN },
         {
           episode: 919,
+          chapter: 926,
           factions: ['independent'],
           value: {
             it: 'Prigioniero nella miniera di Udon',
             en: 'Prisoner in the Udon mine',
+          },
+        },
+        // The mine falls to Luffy's alliance, as his status.
+        {
+          episode: 949,
+          chapter: 949,
+          factions: ['independent'],
+          value: CARIBOU_CAPTAIN,
+        },
+        // Chapter 1122 (pages 4-5), which episode 1153 adapts: on Devon and
+        // Van Augur's ship, while she calls Blackbeard. The manga leaves the
+        // two undecided at 1108. He is not one of the crew: still independent.
+        {
+          episode: 1153,
+          chapter: 1122,
+          factions: ['independent'],
+          value: {
+            it: 'Pirati di Caribou, capitano, preso a bordo dai Pirati di Barbanera',
+            en: 'Caribou Pirates, captain, taken aboard by the Blackbeard Pirates',
           },
         },
       ],
@@ -987,13 +1010,7 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 553, chapter: 633, value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 531,
-          value: {
-            it: 'Regno di Ryugu, principessa',
-            en: 'Ryugu Kingdom, princess',
-          },
-        },
+        { episode: 531, value: RYUGU_PRINCESS },
         {
           episode: 878,
           value: {
@@ -1001,6 +1018,9 @@ export const fishManIsland: OnePieceSaga = {
             en: 'Ryugu Kingdom, princess, at the Reverie',
           },
         },
+        // Chapter 956 (pages 2-4), which episode 957 adapts: home at Ryugu
+        // Palace, escorted by Garp.
+        { episode: 957, chapter: 956, value: RYUGU_PRINCESS },
       ],
       origin: [
         {

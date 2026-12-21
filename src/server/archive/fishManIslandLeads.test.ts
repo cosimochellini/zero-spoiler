@@ -242,3 +242,18 @@ describe('Shirahoshi in Hody’s chains', () => {
     ])
   })
 })
+
+describe('Franky’s meeting with Den', () => {
+  // Den gives his name and says he is Tom's brother in ch 616 (p. 10-13),
+  // which ep 535 adapts (#2228).
+  it('opens at 535/616', () => {
+    const story = archive
+      .datedOf(recordIn(archive, 'franky'), 'chronicle')
+      .find(({ value }) => value.title.it === 'Il fratello di Tom')
+
+    expect(story?.gate).toStrictEqual({
+      revealedAtEpisode: 535,
+      revealedAtChapter: 616,
+    })
+  })
+})
