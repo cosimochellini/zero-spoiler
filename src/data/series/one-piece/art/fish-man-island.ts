@@ -17,11 +17,10 @@ import {
   wave,
 } from '~/lib/svg/primitives'
 
-import { MERRY_JOLLY_ROGER } from './east-blue'
 import { SUNNY_SHIP } from './water-seven'
 
 /** The Sunny made small enough to sail inside its coating, in the arc's drawing. */
-const SUNNY_DESCENT = 'translate(27 46) scale(0.66)'
+const SUNNY_DESCENT = 'translate(24 48) scale(0.69)'
 /** The slant Fukaboshi's trident is drawn at. */
 const FUKABOSHI_SLANT = 'rotate(16 80 110)'
 /** Where Hyouzou's gourd stands, leaning toward his sword. */
@@ -354,64 +353,32 @@ const CARIBOU_CROSS = 'M76 74 h8 v6 h6 v8 h-6 v12 h-8 v-12 h-6 v-8 h6 Z'
 
 /** The drawings of the records filed in the fish man island stretch of the route. */
 export const fishManIslandArt = {
-  // The foot of one of the archipelago's giant mangroves, the trunk running
-  // out of the top of the frame and its far side hatched, the stilt roots
-  // arching into the sea, and the resin bubbles that rise off them in his
-  // colour. Two other trunks stand behind it. This is where the crew meets
-  // again at 517.
+  // The crew meets again among the mangrove stilt roots and resin bubbles (517).
   'return-to-sabaody': [
-    { d: 'M60 -4 C62 30 64 70 62 104 M98 -4 C96 30 94 70 98 104' },
     {
-      d: 'M86 14 l8 -4 M86 34 l8 -4 M86 54 l8 -4 M86 74 l8 -4 M87 94 l8 -4',
-      role: 'ambient',
-    },
-    { d: 'M70 10 C72 30 70 50 72 70 M80 30 C78 50 80 70 78 90', role: 'soft' },
-    {
-      d: 'M62 100 C48 104 36 116 30 132 C28 140 24 146 18 152 M98 100 C112 104 124 116 130 132 C132 140 136 146 142 152',
+      d: 'M50 12 Q59 54 53 89 Q17 98 6 151 H21 Q32 118 45 116 M108 12 Q101 54 107 89 Q143 98 154 151 H139 Q128 118 115 116',
     },
     {
-      d: 'M66 108 C56 116 50 130 48 152 M94 108 C104 116 110 130 112 152 M76 112 C72 126 70 140 70 152 M84 112 C88 126 90 140 90 152',
-      role: 'soft',
+      d: 'M64 85 Q38 110 39 151 H55 Q57 119 80 101 Q103 119 105 151 H121 Q122 110 96 85 M69 151 Q70 131 80 121 Q90 131 91 151',
     },
     {
-      d: 'M14 -4 C16 40 14 90 16 152 M24 -4 C22 40 24 90 22 152 M140 -4 C138 50 140 100 138 152',
+      d: 'M65 21 Q75 50 68 69 M97 22 L94 56 M81 38 V80 M12 14 L15 70 M145 10 L142 87',
       role: 'ambient',
     },
     {
-      d: `${circle(60, 136, 7)} ${circle(52, 108, 5)} ${circle(64, 84, 3.5)} ${circle(116, 128, 4.5)} ${circle(124, 100, 3)}`,
+      d: `${circle(29, 82, 10)} ${circle(36, 52, 6)} ${circle(123, 66, 12)} ${circle(124, 32, 7)} ${circle(81, 22, 6)}`,
       role: 'accent',
     },
-    { d: 'M56 133 q2 -3 5 -4', role: 'soft' },
-    { d: 'M-4 152 H164', role: 'ambient' },
-    ...SEA,
+    ...SEA.slice(1),
   ],
 
-  // The Sunny going down in its coating, the bubble the whole ship sails in:
-  // the brigantine side on with the lion at its prow, and on its main sail
-  // the Straw Hat Jolly Roger in the arc's colour. The light from the
-  // surface thins out above it, the water below is dark. The descent is what
-  // 523 (ch. 603) opens on; the city under the roots is not reached until
-  // later.
+  // The coated Sunny descends through the last shafts of daylight (523, chapter 603).
   'fish-man-island-arc': [
-    ...moved(
-      [
-        ...softened(SUNNY_SHIP),
-        ...moved(
-          MERRY_JOLLY_ROGER,
-          'translate(70 60) scale(0.9) translate(-72 -74)',
-        ),
-      ],
-      SUNNY_DESCENT,
-    ),
-    { d: ellipse(80, 112, 66, 72) },
-    { d: 'M26 86 Q34 62 54 50 M134 132 q-6 18 -20 30', role: 'soft' },
+    ...moved(SUNNY_SHIP, SUNNY_DESCENT),
+    { d: circle(80, 107, 73) },
+    { d: 'M20 88 Q26 64 49 51 M134 135 Q127 150 113 158' },
     {
-      d: 'M50 -4 L60 34 M80 -4 V32 M110 -4 L100 34',
-      role: 'ambient',
-      dashed: true,
-    },
-    {
-      d: 'M8 192 l14 -8 M36 196 l14 -8 M110 196 l14 -8 M138 192 l14 -8 M-2 172 l12 -7 M150 170 l12 -7',
+      d: `${circle(16, 39, 7)} ${circle(32, 16, 5)} ${circle(145, 52, 6)} M55 8 l6 16 M80 5 V21 M105 8 l-6 16 M8 159 l19 19 M132 179 l17 -17`,
       role: 'ambient',
     },
   ],

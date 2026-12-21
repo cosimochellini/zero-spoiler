@@ -74,9 +74,8 @@ const AMAZON_LILY_LEFT_SNAKE =
 const AMAZON_LILY_RIGHT_SNAKE =
   'M148 116 C152 102 148 88 136 82 C140 90 142 98 140 104'
 
-/** A Marine warship side on, two masts with a square sail each. */
-const WARSHIP =
-  'M0 0 h28 l-5 8 h-18 z M9 0 v-22 M19 0 v-18 M4 -18 h10 v8 h-10 z M14 -14 h10 v7 h-10 z'
+/** A Marine warship side on, one sail showing. */
+const WARSHIP = 'M0 0 H36 L29 9 H7 Z M17 0 V-17 L31 -5 H17'
 
 /** The slant Squard's katana lies at, centred in the box. */
 const SQUARD_KATANA =
@@ -694,179 +693,105 @@ export const summitWarArt = {
     shadow(90, 168, 44),
   ],
 
-  // Marine Headquarters, the castle of many storeys at the back of
-  // Marineford: the stacked roofs in the record's colour, the near side
-  // hatched, the two rocky peaks either side with a flagged tower on top, and
-  // the brick quay in front. On screen from episode 45; no kanji, no gull and
-  // no cannons, which come in episode 459.
+  // Marine Headquarters above the quay, before the cannons appear (45).
   'marineford-arc': [
-    { d: 'M6 132 H154 V150 H6 Z' },
-    { d: 'M20 141 h20 M54 141 h24 M94 141 h22 M128 141 h18', role: 'soft' },
-    { d: 'M38 132 V90 H122 V132' },
-    {
-      d: 'M38 104 H122 M38 118 H122 M50 94 v6 M62 94 v6 M98 94 v6 M110 94 v6',
-      role: 'soft',
-    },
-    { d: 'M122 90 l10 -6 V126 l-10 6', role: 'soft' },
-    { d: 'M126 96 l4 -3 M126 108 l4 -3 M126 120 l4 -3', role: 'ambient' },
-    { d: 'M62 90 V76 H98 V90 M68 66 V56 H92 V66 M74 46 V40 H86 V46' },
-    {
-      d: 'M50 78 q8 -2 14 -10 H96 q6 8 14 10 M58 58 q6 -2 10 -8 H92 q4 6 10 8 M64 42 q5 -2 8 -8 H88 q3 6 8 8 M80 34 V26',
-      role: 'accent',
-    },
     { d: MARINEFORD_PEAK },
     { d: MARINEFORD_PEAK, transform: MIRROR },
     { d: MARINEFORD_TOWER },
     { d: MARINEFORD_TOWER, transform: MIRROR },
     {
-      d: 'M6 100 l6 -4 M8 114 l6 -4 M146 100 l6 -4 M146 114 l6 -4',
-      role: 'ambient',
+      d: 'M40 132 V98 H120 V132 M51 98 V84 M109 84 V98 M61 69 V60 M99 60 V69 M70 45 V37 M90 37 V45 M80 21 V10',
     },
-    ...SEA,
+    {
+      d: 'M57 37 Q68 35 73 21 H87 Q92 35 103 37 H57 Z M45 60 Q58 58 64 45 H96 Q102 58 115 60 H45 Z M34 84 Q46 83 54 69 H106 Q114 83 126 84 H34 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M53 109 v10 M107 109 v10 M67 132 V119 a13 13 0 0 1 26 0 V132 M5 132 H155 V149 H5 Z',
+    },
+    { d: 'M22 141 h24 M68 141 h24 M114 141 h24', role: 'ambient' },
+    ...SEA.slice(1),
   ],
-  // The Ox Bell on its frame in Marineford's broken plaza, swinging as it is
-  // rung, the motion either side in the record's colour, the bay below.
-  // Luffy rings it sixteen times inside the arc, in episode 511 (ch. 594),
-  // and Brannew reports it. No size is given: the manga and the anime draw
-  // the bell at different sizes.
+  // The Ox Bell ringing over the broken plaza (511, chapter 594).
   'post-war': [
     {
-      d: 'M30 150 V36 M130 150 V36 M22 36 H138 M22 28 H138 M22 28 V36 M138 28 V36',
+      d: 'M10 28 H150 V41 H10 Z M21 41 V150 M139 41 V150 M21 66 L46 41 M139 66 L114 41 M80 41 V56',
     },
-    { d: 'M30 52 L50 36 M130 52 L110 36', role: 'soft' },
-    { d: 'M80 36 V48' },
+    ...moved(
+      [
+        {
+          d: 'M44 120 C66 103 43 57 80 57 C117 57 94 103 116 120 Z M53 107 H107 M62 73 H98',
+        },
+        { d: 'M70 121 a10 10 0 0 0 20 0' },
+        { d: 'M73 83 L70 96', role: 'ambient' },
+      ],
+      'rotate(-12 80 56)',
+    ),
     {
-      d: 'M68 48 H92 C96 48 98 54 98 62 C98 82 100 98 112 108 H48 C60 98 62 82 62 62 C62 54 64 48 68 48 Z',
-    },
-    { d: ellipse(80, 108, 32, 6) },
-    { d: 'M80 114 V122 M80 126 h0.01', role: 'soft' },
-    {
-      d: 'M90 60 l6 -4 M92 74 l6 -4 M94 88 l6 -4 M100 100 l6 -4',
-      role: 'ambient',
-    },
-    {
-      d: 'M40 70 C34 78 34 90 40 98 M30 64 C22 76 22 92 30 104 M120 70 C126 78 126 90 120 98 M130 64 C138 76 138 92 130 104',
+      d: 'M45 75 Q31 88 40 104 M10 76 Q1 92 9 110 M117 66 Q130 76 125 90 M149 64 Q158 76 152 91',
       role: 'accent',
     },
-    { d: 'M-4 150 H48 L54 146 L60 152 L70 148 H164' },
-    {
-      d: 'M54 146 L50 140 M70 148 l4 -6 l6 2 M104 150 l3 -5 l6 1 l2 4 M8 150 l4 -6 l5 3',
-      role: 'soft',
-    },
-    ...SEA,
+    { d: 'M5 150 H47 l8 -9 14 9 H106 l10 -5 5 5 H155', role: 'ambient' },
+    ...SEA.slice(1),
   ],
 
-  // Two of the giant Yarukiman mangroves at the foot of the Red Line, their
-  // trunks striped and their roots arching out of the sea, and the resin
-  // bubbles they breathe out rising past them in the record's colour; the
-  // wall's rough top behind. The crew reach the archipelago inside the arc,
-  // in episode 390 (ch. 496).
+  // Yarukiman mangroves breathing resin bubbles below the Red Line (390, chapter 496).
   'sabaody': [
     {
-      d: 'M-4 24 L12 20 L28 26 L44 18 L60 22 L76 16 L94 21 L110 15 L126 20 L142 14 L164 19',
+      d: 'M5 70 Q-1 48 19 46 Q19 24 42 29 Q59 9 75 29 Q100 28 96 53 Q109 72 83 77 Q68 85 51 77 Q20 85 5 70 Z',
     },
     {
-      d: 'M-4 44 H12 M-4 64 H8 M-4 84 H10 M148 40 H164 M152 60 H164 M150 80 H164 M150 100 H164',
-      role: 'ambient',
-      dashed: true,
-    },
-    { d: 'M48 150 C52 124 50 98 54 74 M76 150 C72 124 74 98 70 74' },
-    {
-      d: 'M54 74 C40 76 26 70 28 60 C22 52 30 42 40 44 C42 34 56 32 62 38 C68 30 82 32 84 40 C94 38 102 48 96 56 C100 66 88 74 70 74 Z',
+      d: 'M39 80 Q40 126 8 151 M63 81 Q60 124 90 151 M29 152 Q52 88 69 152 M39 101 L61 92 M36 117 L64 106',
     },
     {
-      d: 'M53 86 l18 -6 M52 104 l20 -6 M51 122 l22 -6 M50 140 l24 -6',
-      role: 'soft',
-    },
-    { d: 'M70 82 l6 -4 M71 98 l5 -4 M72 114 l5 -4', role: 'ambient' },
-    {
-      d: 'M48 150 C42 138 30 136 22 152 M76 150 C82 138 94 138 100 152 M60 150 C56 142 58 136 62 130 M66 150 C70 142 68 136 64 130',
-      role: 'soft',
+      d: 'M105 102 Q92 85 113 77 Q122 60 136 77 Q157 75 154 94 Q152 110 128 105 Q112 109 105 102 Z M117 107 Q118 137 98 151 M136 106 Q133 136 154 151 M119 151 Q126 116 134 151',
     },
     {
-      d: 'M118 150 C120 130 118 112 121 94 M136 150 C134 130 136 112 133 94 M121 94 C110 94 104 86 108 80 C106 72 114 68 120 72 C124 64 136 66 138 72 C146 72 150 80 144 86 C144 92 138 94 133 94',
-    },
-    { d: 'M120 106 l14 -4 M119 122 l16 -4 M119 138 l16 -4', role: 'soft' },
-    {
-      d: 'M118 150 C112 142 104 142 100 152 M136 150 C142 142 150 142 156 152',
-      role: 'soft',
-    },
-    {
-      d: `${circle(94, 118, 8)} ${circle(102, 92, 6)} ${circle(90, 72, 4.5)} ${circle(30, 110, 6)} ${circle(22, 86, 4)} ${circle(146, 116, 4)}`,
+      d: `${circle(18, 103, 10)} ${circle(87, 97, 6)} ${circle(91, 124, 10)} ${circle(119, 49, 12)} ${circle(143, 30, 6)}`,
       role: 'accent',
+    },
+    {
+      d: 'M4 23 L20 13 L30 16 M86 13 L102 8 L121 13 L146 8 L155 12',
+      role: 'ambient',
     },
     ...SEA,
   ],
 
-  // The Perfume Yuda side on: a red junk with the cabin on its deck, two
-  // masts with battened sails, the Kuja Jolly Roger (a skull with its snakes)
-  // on the front one, paddle wheels at the stern and, in place of a
-  // figurehead, two Yuda harnessed at the bow, the harness in the record's
-  // colour. It brings the empress back from the Calm Belt inside the arc, in
-  // episode 410 (ch. 516).
+  // The Perfume Yuda with its pair of harnessed sea serpents (410, chapter 516).
   'amazon-lily-arc': [
-    { d: 'M46 140 C60 148 120 148 140 140 L156 96 L140 108 H70 L50 100 Z' },
     {
-      d: 'M54 120 C80 126 120 126 146 116 M50 130 C80 136 120 136 144 128',
-      role: 'soft',
+      d: 'M16 150 Q6 128 19 100 Q25 87 8 86 Q1 77 13 73 Q53 69 34 111 Q25 132 34 152',
     },
+    { d: 'M44 97 Q56 70 35 64 Q27 51 44 50 Q75 51 55 95 L47 117' },
+    { d: 'M14 112 L36 120 L59 106 M14 120 L35 129 L60 114', role: 'accent' },
     {
-      d: 'M74 142 l6 -8 M92 144 l6 -8 M110 144 l6 -8 M128 141 l6 -8',
-      role: 'ambient',
+      d: 'M57 100 Q99 114 154 95 L149 113.5 M141.5 138 L140 143 Q106 153 64 142 L57 100 M62 124 Q100 134 130 125',
     },
-    { d: 'M90 108 V90 H122 V108 M84 90 Q106 78 128 90 M88 84 Q106 70 124 82' },
-    { d: 'M78 108 V20 M138 104 V44' },
+    { d: `${circle(143, 125, 13)} M135 117 l16 16 M135 133 l16 -16` },
     {
-      d: 'M78 28 C94 28 104 32 106 38 V84 C96 80 86 80 78 82 M138 50 C148 50 154 54 154 58 V90 C150 88 144 88 138 90',
+      d: 'M70 103 V17 M70 24 Q91 19 110 26 Q105 52 110 78 Q88 70 70 77 M70 39 H108 M70 58 H107 M121 102 V32 M121 39 L148 44 Q144 64 148 83 L121 79 M121 59 L146 62',
     },
-    {
-      d: 'M78 44 C92 44 100 46 106 50 M78 70 C92 70 100 72 106 76 M138 66 C146 66 152 68 154 70',
-      role: 'soft',
-    },
-    {
-      d: `M86 58 C86 50 98 50 98 58 C98 62 95 64 92 64 C89 64 86 62 86 58 Z ${circle(89.5, 57, 1.2)} ${circle(94.5, 57, 1.2)} M98 54 c3 -2 5 0 7 -2 M98 58 c3 0 5 2 7 0 M97 62 c3 2 5 4 7 2`,
-      role: 'soft',
-    },
-    {
-      d: `${circle(148, 128, 9)} M148 119 V137 M139 128 H157 M141.6 121.6 L154.4 134.4 M154.4 121.6 L141.6 134.4`,
-      role: 'soft',
-    },
-    {
-      d: 'M40 158 C32 138 32 118 40 104 C44 96 42 88 34 86 L14 84 C6 84 4 90 10 92 L28 96 C30 98 30 102 28 106 C22 120 22 140 28 158',
-    },
-    {
-      d: 'M18 156 C12 140 12 126 16 116 C18 110 16 104 10 102 L-4 100 M8 156 C4 142 4 128 6 120',
-      role: 'soft',
-    },
-    { d: 'M36 118 l5 -3 M36 132 l5 -3 M36 146 l5 -3', role: 'ambient' },
-    {
-      d: `${ellipse(34, 112, 7, 3)} M41 112 L52 104 ${ellipse(12, 124, 6, 2.5)} M18 124 C30 118 42 110 52 104`,
-      role: 'accent',
-    },
+    { d: 'M77 105 V93 H113 V105 M71 93 Q95 75 119 93' },
     ...SEA,
   ],
 
-  // Impel Down from the deck of the warship coming in: the round wall standing
-  // out of the sea, its barred gate in the record's colour, the near side
-  // hatched, the tower in the middle, and Marine warships moored round it.
-  // Episode 422 shows the fleet; the levels below come in episode 423.
+  // The barred sea gate, circular curtain wall and moored fleet (422).
   'impel-down-arc': [
-    // The rims break behind the tower.
-    { d: 'M72 76.2 A54 20 0 1 0 88 76.2' },
-    { d: 'M72 82.3 A36 12 0 1 0 88 82.3', role: 'soft' },
-    { d: 'M26 96 V114 C26 130 134 130 134 114 V96' },
-    { d: 'M110 122 l6 -8 M120 118 l6 -8 M128 112 l5 -7', role: 'ambient' },
-    { d: 'M70 126 V112 a10 10 0 0 1 20 0 V126', role: 'accent' },
-    { d: 'M75 105 V126 M80 103 V126 M85 105 V126 M70 114 H90', role: 'soft' },
-    { d: 'M72 92 V70 H88 V92 M76 70 V62 H84 V70' },
     {
-      d: 'M10 116 q5 -3 10 0 q5 3 10 0 M140 116 q5 -3 10 0 q5 3 10 0 M36 130 q5 -3 10 0 q5 3 10 0 M104 130 q5 -3 10 0 q5 3 10 0',
-      role: 'soft',
+      d: 'M61 49 Q8 54 8 79 Q8 103 63 108 M99 49 Q152 54 152 79 Q152 103 97 108',
     },
-    { d: WARSHIP, transform: 'translate(0 152) scale(1.15)' },
-    { d: WARSHIP, transform: 'translate(126 152) scale(1.15)' },
-    { d: WARSHIP, transform: 'translate(-2 98) scale(0.9)' },
-    { d: WARSHIP, transform: 'translate(136 96) scale(0.9)' },
+    {
+      d: 'M61 65 Q30 68 30 79 Q30 92 80 92 T130 79 Q130 68 99 65 M61 77 V40 H99 V77 M55 40 V28 H105 V40 Z M71 28 V15 H89 V28 M73 55 v10 M87 55 v10',
+    },
+    {
+      d: 'M8 79 V113 Q8 133 63 139 M152 79 V113 Q152 133 97 139 M21 104 v10 M36 112 v9 M139 104 v10 M124 112 v9',
+    },
+    {
+      d: 'M63 140 V119 A17 17 0 0 1 97 119 V140 Z M74 106 V140 M86 106 V140 M64 122 H96',
+      role: 'accent',
+    },
+    { d: WARSHIP, transform: 'translate(3 158)' },
+    { d: WARSHIP, transform: 'translate(121 158)' },
     ...SEA.slice(1),
   ],
 
