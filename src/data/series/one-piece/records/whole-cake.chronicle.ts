@@ -1268,8 +1268,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Congelato con la città', en: 'Frozen with the town' },
         body: {
-          it: 'Qualche giorno dopo la sua sconfitta Cracker, ancora convalescente, si trova a Chocolat Town, su Cacao Island, quando due membri dei Pirati di Barbanera vengono a prendere sua sorella [[charlotte-pudding|Pudding]]: [[kuzan|Kuzan]] e [[van-augur|Van Ooger]]. Cracker combatte per impedire che la portino via. Non ci riesce. Kuzan lo congela, e con lui l’intera città, e i due pirati si portano via Pudding.',
-          en: 'Some days after his defeat, Cracker, still recovering, is in Chocolat Town on Cacao Island when two of the Blackbeard Pirates come for his sister [[charlotte-pudding|Pudding]]: [[kuzan|Kuzan]] and [[van-augur|Van Augur]]. Cracker fights to stop them from taking her. He cannot. Kuzan freezes him solid, and the whole town with him, and the two pirates carry Pudding away.',
+          it: 'Due membri dei Pirati di Barbanera, [[kuzan|Kuzan]] e [[van-augur|Van Ooger]], arrivano a Totto Land per prendere [[charlotte-pudding|Pudding]], la sorella di Cracker. Cracker li affronta per impedire che la portino via, e perde. Kuzan lo congela, e i due pirati si portano via Pudding. Cracker resta indietro, chiuso nel ghiaccio.',
+          en: 'Two of the Blackbeard Pirates, [[kuzan|Kuzan]] and [[van-augur|Van Augur]], come to Totto Land for Cracker’s sister [[charlotte-pudding|Pudding]]. Cracker fights them to stop them from taking her, and loses. Kuzan freezes him solid, and the two pirates carry Pudding away. Cracker is left behind, frozen in the ice.',
         },
       },
     },
@@ -1745,8 +1745,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Giocare con loro', en: 'Toying with them' },
         body: {
-          it: 'A bordo della nave di [[charlotte-smoothie|Smoothie]], Daifuku segue la Thousand Sunny che si allontana da Cacao Island con [[monkey-d-luffy|Rufy]] e Sanji di nuovo a bordo. La flotta martella la Sunny con le cannonate, e quando la nave di Smoothie le arriva alle spalle, il genio di Daifuku, ora molto più grande, si scaglia contro [[carrot|Carrot]] sull’albero. Sanji para il colpo. Daifuku e Smoothie sono convinti di stare ormai solo giocando con i Cappello di Paglia.',
-          en: 'Aboard [[charlotte-smoothie|Smoothie]]’s ship, Daifuku follows the Thousand Sunny as it leaves Cacao Island with [[monkey-d-luffy|Luffy]] and Sanji back on board. The fleet pounds the Sunny with cannon fire, and as Smoothie’s ship comes up behind it, Daifuku’s genie, grown far bigger now, swings at [[carrot|Carrot]] on the mast. Sanji blocks the blow. Daifuku and Smoothie are sure they are only playing with the Straw Hats now.',
+          it: 'A bordo della nave di [[charlotte-smoothie|Smoothie]], Daifuku segue la Thousand Sunny che si allontana da Cacao Island con [[monkey-d-luffy|Rufy]] e Sanji di nuovo a bordo. La flotta martella la Sunny con le cannonate, e quando la nave di Smoothie le arriva alle spalle, il genio di Daifuku, ora molto più grande, si scaglia contro [[carrot|Carrot]] sull’albero. [[sanji|Sanji]] para il colpo. Daifuku e Smoothie sono convinti di stare ormai solo giocando con i Cappello di Paglia.',
+          en: 'Aboard [[charlotte-smoothie|Smoothie]]’s ship, Daifuku follows the Thousand Sunny as it leaves Cacao Island with [[monkey-d-luffy|Luffy]] and Sanji back on board. The fleet pounds the Sunny with cannon fire, and as Smoothie’s ship comes up behind it, Daifuku’s genie, grown far bigger now, swings at [[carrot|Carrot]] on the mast. [[sanji|Sanji]] blocks the blow. Daifuku and Smoothie are sure they are only playing with the Straw Hats now.',
         },
       },
     },

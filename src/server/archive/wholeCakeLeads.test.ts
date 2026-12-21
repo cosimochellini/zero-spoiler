@@ -588,3 +588,24 @@ describe('the Whole Cake Island leads’ steps', () => {
     },
   )
 })
+
+// Cracker's Kuzan card opens with the abduction, at the cover of chapter 1064
+// that first names the raiders (#2136), never at chapter 1063.
+describe('Cracker’s relationships', () => {
+  it('meets Kuzan at episode 1093 and chapter 1064', () => {
+    const entries = archive.datedOf(
+      recordIn(archive, 'charlotte-cracker'),
+      'relationships',
+    )
+    const gates: (typeof entries)[number]['gate'][] = []
+    for (const { gate, value } of entries) {
+      if (value.some(({ character }) => character === 'kuzan')) {
+        gates.push(gate)
+      }
+    }
+
+    expect(gates).toStrictEqual([
+      { revealedAtEpisode: 1093, revealedAtChapter: 1064 },
+    ])
+  })
+})

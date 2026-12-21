@@ -97,10 +97,6 @@ export const CAESAR_GATE = {
   },
 } satisfies Dated<Story>
 
-/**
- * The dated stories for characters introduced in this saga. Each entry is
- * filed at the first episode by whose end its full account is known.
- */
 /** The third eye at the altar: Sanji, Pudding. */
 export const FIRST_TO_SAY_IT = {
   episode: 832,
@@ -114,6 +110,10 @@ export const FIRST_TO_SAY_IT = {
   },
 } satisfies Dated<Story>
 
+/**
+ * The dated stories for characters introduced in this saga. Each entry is
+ * filed at the first episode by whose end its full account is known.
+ */
 export const eastBlueChronicles = {
   'monkey-d-luffy': [
     {

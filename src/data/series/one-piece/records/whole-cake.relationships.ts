@@ -746,8 +746,8 @@ const links = {
     character: 'kuzan',
     type: { en: 'Invader who freezes him', it: 'Invasore che lo congela' },
     summary: {
-      en: 'Kuzan freezes Cracker during the raid on Chocolate Town.',
-      it: 'Kuzan congela Cracker durante l’incursione a Chocolate Town.',
+      en: 'Kuzan freezes Cracker during the raid on Chocolat Town.',
+      it: 'Kuzan congela Cracker durante l’incursione a Chocolat Town.',
     },
   },
   'bruleeCarrot': {
