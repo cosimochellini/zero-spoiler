@@ -895,7 +895,7 @@ export const CHRONICLE_SOURCES = {
     },
     832: {
       source: 'https://onepiece.fandom.com/wiki/Episode_832',
-      note: 'Corrected from the candidate 834–835: the third-eye reveal and Sanji’s compliment calling it beautiful happen at the altar in episode 832 (confirmed via Charlotte Pudding’s own wiki page, chapter 862). Episodes 834–835 cover a later, different scene (the Vinsmokes’ near-assassination) with no third-eye content. Chapter (#169): 862, the last event: Sanji calls the third eye beautiful; Pudding, whose mother made her hide it, breaks down and cannot shoot (Charlotte Pudding: Big Mom finds the third eye creepy and talked Pudding into growing her bangs over it (Qref chap=862 ep=832); Chapter_862: Pudding shows the eye and Sanji is shocked, but because he finds it beautiful).',
+      note: 'Corrected from the candidate 834–835: the third-eye reveal and Sanji’s compliment calling it beautiful happen at the altar in episode 832 (confirmed via Charlotte Pudding’s own wiki page, chapter 862). Episodes 834–835 cover a later, different scene (the Vinsmokes’ near-assassination) with no third-eye content. Chapter (#169): 862, the last event: Sanji calls the third eye beautiful; Pudding, whose mother made her hide it, breaks down and cannot shoot (Charlotte Pudding: Big Mom finds the third eye creepy and talked Pudding into growing her bangs over it (Qref chap=862 ep=832); Chapter_862: Pudding shows the eye and Sanji is shocked, but because he finds it beautiful). Shared with Pudding (#1999, #2136): filed under her too as FIRST_TO_SAY_IT, so it no longer links her.',
     },
     866: {
       source: 'https://onepiece.fandom.com/wiki/Episode_866',
@@ -3342,7 +3342,7 @@ export const CHRONICLE_SOURCES = {
     },
     868: {
       source: 'https://onepiece.fandom.com/wiki/Episode_868',
-      note: "Opens with the end of 867, which Chapter 893 tells (she shoots again, he dodges and falls, and her laughter draws Katakuri's attention): 867.srt 21:40 a numbing needle 10 times stronger, 22:25 he dodges her silent needle, 22:35 but trips, 22:39 (laughter); Episode_867 Long Summary: Katakuri overhears them. Then 868.srt: after her daydream of his praise (05:33, 05:47), she is named as the culprit (07:01) and (Flampe) owns up (07:06); the stab (07:44) and an order not to meddle in a man's fight with flimsy help (08:26); mockery of him for stabbing his own belly, a declaration that he is not her brother Katakuri, and a gulper-eel jibe (09:42, 09:46, 09:54) and an order to spread photos to the fan club and every island (11:13, 11:50); the onlookers called noisy (13:07), then (Flampe) Conqueror's Haki (覇王色) (13:36). Episode_868 Long Summary: Katakuri drives Mogura into himself where he had hit Luffy, takes off his scarf, and both find the onlookers annoying. Chapter (#169): 893, the last event: Katakuri stabs himself, berates Flampe; she mocks him; combined Conqueror's Haki knocks her out (Chapter_893: Katakuri injures himself where Luffy was hurt, the two call the crowd noisy, and their joint Supreme King Haki leaves Flampe and her followers unconscious).",
+      note: "Opens with the end of 867, which Chapter 893 tells (she shoots again, he dodges and falls, and her laughter draws Katakuri's attention): 867.srt 22:25, 22:35, 22:39; Episode_867 Long Summary: Katakuri overhears them. Then 868.srt: her daydream of his praise (05:33, 05:47); the stab (07:44) and the order not to meddle in a man's fight (08:26); her mockery of his mouth (09:42, 09:54) and the order to spread photos to the fan club and every island (11:13, 11:50); the onlookers called noisy (13:07) and Conqueror's Haki (13:36). Episode_868 Long Summary: Katakuri drives Mogura into himself where he had hit Luffy, takes off his scarf, and both find the onlookers annoying. Chapter (#169): 893, the last event (Chapter_893: Katakuri injures himself where Luffy was hurt and berates Flampe, she mocks him, the two call the crowd noisy, and their joint Supreme King Haki leaves Flampe and her followers unconscious). Left out as anime only (independent verifier and review round 2, #2136): the needle's strength (867.srt 21:40), her owning up to the needle (868.srt 07:01, 07:06) and her saying he is not her brother (09:46). Shared with Katakuri (#1999, #2136): filed under him too as A_MANS_DUEL, retitled from No longer her big brother, so it no longer links him.",
     },
   },
   'randolph': {
@@ -5759,6 +5759,402 @@ export const CHRONICLE_SOURCES = {
     '529:608': {
       source: 'https://onepiece.fandom.com/wiki/Episode_529',
       note: 'Chapter 608 and episode 529: Camie’s home in Mermaid Cove, the Mermaid Café (her role and affiliation step, 529/608), Hatchan and Pappag’s news, up to the surface of the cove. https://onepiece.fandom.com/wiki/Chapter_608',
+    },
+  },
+  'charlotte-pudding': {
+    '786:831': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_786',
+      note: "Threshold entry, at the record pair. Chapter 827 and episode 786 (Chapter_827 and Episode_786, the same scene): the eaten café and Pudding covering for them with the police, the second café, Luffy's thanks and hers for calling the café delicious, a recipe she created herself, Nami saying they cannot stay long, the tea, asking their names, Luffy giving his despite Nami, Pudding aghast. Chapter 831 is the record chapter. https://onepiece.fandom.com/wiki/Chapter_827",
+    },
+    '787:831': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_787',
+      note: "Chapter 828 and episode 787 (Chapter_828, Episode_787): the Straw Hats learn she is the bride and she learns they are Sanji's crewmates, the knife and Pedro's sword, calmed (Nami in the chapter, Luffy asking for her release in the anime), the big family and the arranged marriages, the forced marriage to Sanji, the map of a secret route to Whole Cake Island, the thanks and the farewell. The exact family count, her blush, Pedro's suggestion to bind her and Sanji turning her down (chapter only in the summaries) are left out. Held at her record chapter 831. https://onepiece.fandom.com/wiki/Chapter_828",
+    },
+    '810:845': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_810',
+      note: 'Chapter 845 and episodes 809–810 (Chapter_845; Episode_809: the lunch and the note; Episode_810: her apology for not getting him to the coast, the exploding cuffs every spouse wears, the mask off and the beaten face, the family treatment, her tears and apology, not making their marriage hell, the embrace, his decision to marry her). Told as both media show it, before her double role is revealed at 817/850. https://onepiece.fandom.com/wiki/Chapter_845',
+    },
+    '817:850': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_817',
+      note: "Chapter 850 and episode 817 (Chapter_850, Episode_817): Reiju bound to a chair by Nitro, the jelly homie, Pudding laughing and the third eye on her forehead, never meaning to marry Sanji, the act to fool him and the Straw Hats, the massacre of the Vinsmoke family at tomorrow's wedding, Big Mom's goal of the clone army, Sanji listening in the rain at the window; Luffy recalls what she whispered in the Prisoner Library (chapter: she would shoot Sanji at the ceremony; episode 817 flashback: she plans to kill Sanji during the wedding). The pair of the reveal: the third eye and her double role are first told here. Her Prisoner Library visit itself (848/814) is not retold before this pair. https://onepiece.fandom.com/wiki/Chapter_850",
+    },
+    '818:851': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_818',
+      note: "Chapter 851 and episode 818 (Chapter_851: mocking Sanji's injured face and his proposal, preventing Reiju from dying of blood loss or revealing the plan, her hand into Reiju's head, the strip of film, cutting their encounter and splicing in a soldier's memory of a stray bullet, the sweet persona, a soldier taking Reiju to the infirmary; Episode_818: she keeps mocking Sanji in front of Reiju, Reiju weakens and must be at the wedding, the roll of film, the Chess Soldier's stray bullet, the medical ward). Where Reiju was shot is left out: episode 818 says the leg, no chapter does (independent verifier, #2136). The pair of her Memo-Memo Fruit step; the fruit's name is left out. The candy-jacketed bullets and the gun (chapter only in the summaries) are left out. https://onepiece.fandom.com/wiki/Chapter_851",
+    },
+    '832:862': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_832',
+      note: 'Shared with Sanji (#1999): his story at the altar (Chapter_862, Episode_832; Pudding page Qref c862 ep=832) is filed under Pudding too, so it links neither of them. The third eye shown to Sanji, his compliment, her childhood memory of being told to hide it, her collapse to her knees. https://onepiece.fandom.com/wiki/Chapter_862',
+    },
+    '834:864': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_834',
+      note: "Chapters 863–864 and episodes 833–834 (Chapter_863: Sanji catches Pudding as he jumps off the cake; Chapter_864: she furiously tries to shoot him to show she is the enemy who deceived him, he dodges every shot and asks if she is deceiving herself, she wavers, promises to finish, Daifuku says her time is up and smacks her away; Episode_834: she turns on him with a pistol and Daifuku strikes her out of the way). Daifuku's genie against Sanji is his own 834/864 story. https://onepiece.fandom.com/wiki/Chapter_864",
+    },
+    '844:873': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_844',
+      note: "Chapter 873 and episode 844 (Chapter_873: Pudding arrives on Rabiyan, a chocolate chiffon cake on Cacao Island, every ingredient there, Chiffon's help, direct Big Mom to the island; Episode_844: she arrives with a plan to make a new wedding cake, a chocolate chiffon cake, and explains it after Big Mom leaves). Her drawn gun, the uncovered third eye and calling Sanji's compliment an insult are chapter only in the summaries and are left out. https://onepiece.fandom.com/wiki/Chapter_873",
+    },
+    '845:874': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_845',
+      note: "Chapter 874 (pages 18–19) and episode 845 (Pudding page Qref c874 p18-19 ep=845; Chapter_874; Episode_845: she catches up to Bege and asks Chiffon for help, saying she wants to stop Big Mom to save Sanji and his friends). Chiffon's answer is her next story. https://onepiece.fandom.com/wiki/Chapter_874",
+    },
+    '848:876': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_848',
+      note: "Chapter 876 and episodes 847–848 (Chapter_876: Luffy's anger at her deception, the mood swings between lovestruck and murderous, Chiffon asking Sanji to help bake the cake, Sanji getting on Rabiyan, Pudding pointing the Straw Hats in the right direction, leaving Whole Cake Island; Episode_847 short summary: Pudding and Chiffon recruit Sanji in the Seducing Woods, the title's lovestruck evil Pudding; Episode_848 short summary: once Sanji is on Rabiyan, Pudding helps Luffy's group past the tree homies, and the three head for Cacao Island). How she helps differs (directions in the chapter, the tree homies in the anime) and is told only as helping them on their way. https://onepiece.fandom.com/wiki/Chapter_876",
+    },
+    '852:880': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_852',
+      note: "Chapter 880 and episode 852 (Chapter_880 and Episode_852, the same scene): Chiffon in handcuffs passed off as a prisoner, Sanji hidden in Rabiyan's fold, the WCI 31 chefs, Pudding calling them in one at a time and altering their memories so they believe the wedding went smoothly and the cake was lost to bad weather, Chiffon on the chiffon cake, Pudding on the chocolate, Sanji on a secret ingredient. https://onepiece.fandom.com/wiki/Chapter_880",
+    },
+    '877:902': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_877',
+      note: "Chapters 896, 900 and 902, episodes 875 and 877 (Chapter_896: hiding in the alley, parting ways when Luffy comes out, one last request; Chapter_900 and Episode_875: the citizens credit her for the cake, she hears them from an alley and knows it was not her; Chapter_902 and Episode_877: the request was a kiss, she removed the memory of it, Sanji left wondering, she weeps in the alley after the Straw Hats escape). The roll of film in her hands (anime) and Sanji's words about parting once Luffy came out (chapter 896) are left out. https://onepiece.fandom.com/wiki/Chapter_902",
+    },
+    '1093:1064': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1093',
+      note: "Chapters 1063–1064 and episode 1093 (Chapter_1063 cover: Pudding's been abducted; Chapter_1064: Pudding, captured by Kuzan and Augur at an earlier time, is a prisoner on a Blackbeard ship while the Polar Tang attacks it and the grunts calm themselves that Blackbeard will prevail; Episode_1093: in a holding cell Pudding is revealed to be a prisoner, abducted by Kuzan and Van Augur from Whole Cake Island, the crew confident in their captain despite the Heart Pirates' assault). The pair of her `captured` step. Where she was taken from differs (Chocolat Town in the cover story, Whole Cake Island in the anime) and is told only as Totto Land; her words about her mother are chapter only in the summaries and are left out. https://onepiece.fandom.com/wiki/Chapter_1064",
+    },
+  },
+  'charlotte-perospero': {
+    '795:834': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_795',
+      note: "Threshold entry. Chapter 834 and episode 795 (Chapter_834: Big Mom had a replica of the lab built of candy and reinforced iron, Caesar taken to it by her eldest son Perospero, two weeks or he is turned into candy and licked; Episode_795: the Minister of Candy built the replica, Big Mom's first son Perospero, two weeks for the serum, candy and licking, Caesar's heart in his hand used to torture him). The heart being squeezed is in the anime summary and the Perospero page. Caesar's own 795/834 story tells his lie to Big Mom. https://onepiece.fandom.com/wiki/Chapter_834",
+    },
+    '830:860': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_830',
+      note: "Chapter 860 (pages 10–12) and episode 830 (Perospero page Qref c860 p10-12 ep=830; Chapter_860: Perospero welcomes the last guests, Big Mom hates latecomers, the candy escalator to the roof, the guests marvel, lollipops for the children who can eat the escalator in a few minutes; Episode_830: he greets the guests and creates a candy escalator to take them up to the venue). The guests' names are left out: their records open on their own. https://onepiece.fandom.com/wiki/Chapter_860",
+    },
+    '839:869': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_839',
+      note: "Chapter 869 (pages 6, 8–10, 14–17) and episode 839 (Perospero page Qref c869 ep=839; Chapter_869 and Episode_839): marvelling at the raid suits, the candy wave they evade, Ichiji's punch, the candy wall protecting Big Mom from Bege's cannons, the candy binding Big Father's arms and legs, the alliance under siege. Katakuri's plugged cannons are in Bege's story. https://onepiece.fandom.com/wiki/Chapter_869",
+    },
+    '844:873': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_844',
+      note: "Chapter 873 and episodes 843–844 (Chapter_873: Perospero lies that they made a spare cake and the Straw Hats stole it, Big Mom threatens to kill him if he lied, it takes days to make a good wedding cake and they lack the ingredients, Pudding arrives with a plan; Episode_844: Perospero gets an idea, Big Mom says she will take his lifespan if he lied, Pudding arrives with a plan). How she threatens him differs (kill, or steal his lifespan) and is told as kill, which both include. Compote's 844 story tells the family's side of the lie. https://onepiece.fandom.com/wiki/Chapter_873",
+    },
+    '849:877': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_849',
+      note: "Chapters 875–877 and episodes 847–849 (Perospero page Qref c875 p14-15 ep=847: the chance to escape refused; Chapter_877: Brook and Chopper covered in candy that will turn them into candy, the Straw Hats arriving still chased by Big Mom, the spiked candy iron maiden broken by Luffy's Red Hawk; Episode_848: Perospero subdues them, trapping them in candy; Episode_849: Luffy's group back on the Sunny). Filed at 849, the episode where the Straw Hats are back aboard; added after the independent verifier (#2136). The three-minute count is left out. https://onepiece.fandom.com/wiki/Chapter_877",
+    },
+    '850:878': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_850',
+      note: "Chapters 877–878 and episodes 849–850 (Chapter_877: the Sunny trapped in candy, Pedro's strike blocked and pinned with the cane, the boast of his strength and bounty, the bombs in Pedro's jacket; Chapter_878 pages 3–5 and episode 849, Perospero page Qref c878 p3-5 ep=849: five years ago Pedro escorted out on Perospero's ship after fifty years of his lifespan, the jibe at the Nox Pirates' name; Chapter_878 and Episode_850: Perospero emerges heavily injured with his right arm missing and curses Pedro). Filed at 850, the pair of Pedro's `deceased` step, so the blast is never told before Pedro's death is. The Sunny breaking free is the Coup de Burst of chapter 878 and episode 850. https://onepiece.fandom.com/wiki/Chapter_878",
+    },
+    '851:879': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_851',
+      note: 'Chapter 879 (pages 6–8) and episode 851 (Perospero page Qref c879 p6-8 ep=851; Chapter_879: Big Mom walking on moving candy provided by Perospero, who sits on Napoleon, revenge on the Straw Hats for the arm, the candy arm melting with hot tea; Episode_851: the fleet with Big Mom walking on a candy sea slug made by Perospero, the prosthetic candy arm that melts whenever he drinks tea). The slug shape (anime) is told as a moving path. https://onepiece.fandom.com/wiki/Chapter_879',
+    },
+    '864:890': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_864',
+      note: "Chapters 889–890 and episode 863 (Episode_863: Big Mom growing thinner and weaker, her craving never lasting this long, the cake out at sea on Bege's ship and Perospero's panic, Big Mom leaping onto Zeus; Episode_864: Jinbe says the cake is not on the ship, Big Mom says that if her son lied she would have to kill him, Perospero panics as he realises she remembers; Chapter_890: she tears through the Sunny's deck, Jinbe says there is no cake, that would mean Perospero lied and she would have to kill him, Perospero aghast that she remembers; Perospero page Qref c889 p6-7, 14-15 ep=863). Filed at 864, where the anime tells the cake-less ship and her memory of the lie (independent verifier, #2136). https://onepiece.fandom.com/wiki/Chapter_890",
+    },
+    '875:900': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_875',
+      note: 'Chapter 900 (pages 3–7) and episode 875 (Perospero page Qref c900 p3-7 ep=875; Chapter_900: Big Mom falls back after the first bites, worrying Perospero, then sheds tears of delight at the wedding cake she was looking for, Perospero still believing there was poison that failed, his announcement to all of Totto Land and the cheering; Episode_875: the crew think she has been poisoned, Perospero stops them as she expresses her joy, still believing the cake was poisoned). https://onepiece.fandom.com/wiki/Chapter_900',
+    },
+    '924:930': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_924',
+      note: "Chapter 930 (pages 6–11) and episodes 923–924 (Perospero page Qref c930 p6-11 ep=923; Chapter_930: carp pulling the ship up the waterfall, Kaido's order to sink them, the crew dealing with the defences, King attacking the bow at the top, the ship flipping and falling, Big Mom falling into the ocean; Episode_923: Perospero blocks the cannon fire with candy and the others destroy the cannons; Episode_924: King pushes the ship back down and Big Mom falls overboard). King's record opens at 923/935 and his fruit at 924/935, so he stays unnamed and unshaped here. https://onepiece.fandom.com/wiki/Chapter_930",
+    },
+    '997:987': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_997',
+      note: "Chapter 987 (page 15) and episode 997 (Perospero page Qref c987 p15 ep=997; Chapter_987: Marco and Perospero approaching the entrance among the forces; Episode_997: at the shore Marco and Perospero join forces against Kaido's troops). His climbing the waterfall on a candy construct is on the Perospero page; his words against the alliance are not cited for both media and are left out. https://onepiece.fandom.com/wiki/Chapter_987",
+    },
+    '1021:1006': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1021',
+      note: "Chapters 995–1006 and episodes 1008–1021 (Chapter_995: Big Mom grabs Marco by the neck for Perospero's candy arrow, Carrot and Wanda blame him for Pedro's death; Episode_1008: Perospero prepares the candy arrow; Episode_1009: Carrot furious and grieving, she and Wanda scratch his face before he fires; Episode_1020: they turn Sulong and he covers them in candy and crushes Wanda with a Candy Maiden; Episode_1021: Carrot charges and he defeats her too; Chapter_1006: Perospero sits on a rock over the defeated Carrot and Wanda, against working with the Beasts Pirates but wanting to teach them what the Four Emperors mean). His sitting on the rock and his words about the Beasts Pirates and the Four Emperors are chapter 1006 only in the summaries and are left out (review round 2, #2136); his retort that Pedro blew himself up is chapter only and is left out; the clouds over the moon are not cited for both and are left out. Carrot and Wanda tell their own sides in part B. https://onepiece.fandom.com/wiki/Chapter_1006",
+    },
+    '1051:1026': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1051',
+      note: "Chapters 1023–1026 and episodes 1047–1051 (Chapter_1023: Nekomamushi arrives in his Sulong form to make the moon the last thing Perospero sees; Episode_1047: Nekomamushi faces Perospero vowing to avenge Pedro's death; Episode_1050: Nekomamushi seems to be winning; Chapter_1026: the moon returns and Nekomamushi defeats Perospero with Oden Ittoryu Neko Niko Ban; Episode_1051: the Oden One Sword Style uppercut defeats Perospero and shatters his candy arm). Nekomamushi attacking him and knocking him out of the Skull Dome is on the Perospero page (Qref c1023 p14 ep=1047). Oden's record (960/960) is open; the technique's own name is left out. The shattered candy arm is anime only and is left out (independent verifier, #2136). https://onepiece.fandom.com/wiki/Chapter_1026",
+    },
+  },
+  'charlotte-cracker': {
+    '796:835': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_796',
+      note: "Threshold entry. Chapter 835 (page 19) and episode 796 (Chapter_835: the 10th son, Minister of Biscuits and one of the three Sweet Commanders, the buried man; Episode_796: Big Mom's hulking tenth son, marching through the Seducing Woods towards Luffy, Nami and the buried man). The homies shrinking from him are chapter 836 and are left out (independent verifier, #2136). Pound's name is told at 797/836 and is left out; the minister title is the chapter's caption only here. https://onepiece.fandom.com/wiki/Chapter_835",
+    },
+    '798:837': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_798',
+      note: "Chapters 836–837 and episodes 797–798 (Chapter_836 and Episode_797: sent because Luffy beat Doflamingo, the Vinsmokes arriving the next day, executing his stepfather with Big Mom's approval, Luffy kicking his arm, the multiplied limbs; Chapter_837 and Episode_798: Pretzel without equal, the Haki-imbued thrust breaking through Luffy's Haki and sending him flying; the Urouge flashback, Big Mom sending Cracker after Urouge, in both). The fleet is first told in chapter 843 and is left out, and the beheading is told as killing (independent verifier, #2136). Pound is named here (797/836). His taunts about Sanji are the next story. https://onepiece.fandom.com/wiki/Chapter_837",
+    },
+    '799:838': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_799',
+      note: "Chapters 837–838 and episode 799 (Episode_799: Cracker pins Luffy with his shields, Sanji would reject his former captain to live as a royal, Kong Gun draws blood, Luffy's fist shatters Pretzel and Cracker's body, the real Cracker leans out and cuts Luffy's arm, a puppet of biscuit made with his fruit, the Biscuit Soldiers; Chapter_837: the taunts and Gear 4; Chapter_838: Pretzel and the body broken in half, the man revealing he is Cracker, his armour, the jam, the biscuits shaped into anything, the puppets). The pair of his Bis-Bis Fruit step and of his true body; the fruit's name is left out. The blood is jam in the chapter, so it is told as seeming to bleed (independent verifier, #2136). https://onepiece.fandom.com/wiki/Chapter_838",
+    },
+    '806:843': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_806',
+      note: "Chapters 841–843 and episodes 805–806 (Chapter_841: eleven hours, fight, eat and run, Cracker awaiting the explosion; Chapter_842 and Episodes 805–806: Nami's rain softening the soldiers, Luffy eating them, Cracker exhausted making more, Luffy too full to stand, Cracker charging to stab him, Tankman, Pretzel and Cracker sucked into his body, ejected through the soldiers; Chapter_843 and Episode_806: flying into Sweet City). The eleven hours are the chapter's count and are told as hours. His landing at the chateau is Opera's 806 story. https://onepiece.fandom.com/wiki/Chapter_843",
+    },
+    '1093:1064': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1093',
+      note: "Cover story vols. 20–22, chapters 1062–1064 (Germa 66's Ahh... An Emotionless Excursion: Meanwhile in Chocolat Town, Cacao Island; Pudding's been abducted; Blackbeard Pirates, Kuzan and Augur, the cover that first names the abductors; Cracker page: he tried to stop Pudding's abduction and was frozen by Kuzan) and episode 1093 (Episode_1093: in flashback, Cracker's battle and defeat against Van Augur and Kuzan; Pudding abducted by them from Whole Cake Island). Where it happens differs (Chocolat Town on Cacao Island in the cover story, Whole Cake Island in the anime summary) and is told only as Totto Land, as in Pudding's 1093/1064 note; his recovery after his defeat and the frozen town are the cover story's and are left out (review round 1, #2136). The pair of his `unknown` step, moved with this story from chapter 1063 to 1064, where the cover names Kuzan and Van Augur: the story never thaws him, and the text does not say whether he lives. https://onepiece.fandom.com/wiki/Episode_1093",
+    },
+  },
+  'vinsmoke-judge': {
+    '793:837': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_793',
+      note: "Threshold entry, at the record pair. Chapters 832–833 and episode 793 (Episode_793, Chapter_832, Chapter_833): Judge enters and Reiju greets him, Sanji refuses to call him father, the question about Yonji and Sanji's answer, step outside and settle it by force, soldiers run to watch, Sanji blocks the spear with an Armament Haki leg and Judge is surprised, the sword thrown because Sanji was trained in swordsmanship, Sanji refusing because his hands are for cooking. The rest of the duel is Sanji's own 794/837 story; the bullying flashback is in Sanji's 795 story. Chapter 837 is the record chapter. https://onepiece.fandom.com/wiki/Chapter_833",
+    },
+    '794:837': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_794',
+      note: 'Chapter 833 (pages 17–19) and episode 794 (Episode_794; Judge page Qref c833 p10, 17-19 ep=793; Reiju page): Judge comes in while Reiju treats Sanji, the soldiers trained to sacrifice themselves, the North Blue, the alliance with Big Mom made certain by a marriage, not giving one of his beloved sons so he went after the son he got rid of, never truly a son, Reiju putting the cuffs on, the explosion if Sanji tries to escape, Big Mom holding the keys. Episode 794 is where the anime tells it all. The slave-collar comparison is left out. https://onepiece.fandom.com/wiki/Chapter_833',
+    },
+    '801:839': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_801',
+      note: "Chapter 839 (pages 2–12) and episodes 800–801 (Episode_800, Episode_801; Reiju page Qref c839 p2-12 ep=800): the breakfast in the throne room with the five children, Judge looking forward to the power the alliance brings, Niji turning on the head chef Cosette and Sanji defending her, Judge stopping Niji's kick, the photo of Zeff, the Baratie's location known thanks to Big Mom, Tamago having given him the photo and the cuffs, the first and final warning, the lunch with Big Mom and Pudding. The Levely, which Judge expects to lose, is left out: the Reverie opens at 879/903. https://onepiece.fandom.com/wiki/Chapter_839",
+    },
+    '803:840': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_803',
+      note: "Chapter 840 and episodes 802–803 (Chapter_840; Episode_802: the clones come from Judge's experiments with another scientist, the Lineage Factor, the research forbidden by the World Government and carried on in secret; Episode_803: the children before Judge, their bodies modified to make them powerful commanders, the report that Sanji is a normal human, the rat, the food out of the window). A flashback, filed where both media have shown all of it. The other scientist is Vegapunk, whose record opens at 1096/1066, so he stays unnamed; the funeral and the iron mask are in Sanji's 803/840 story; the mother Judge mentions is left out, as her record opens at 819/852. https://onepiece.fandom.com/wiki/Chapter_840",
+    },
+    '804:841': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_804',
+      note: "Chapter 841 and episode 804 (Chapter_841 and Episode_804, the same scene in both): Germa crossing into the East Blue, the attack on Cozia, Judge catching Sanji looking for the key to the iron mask, a commoner who will die out in the world, his humanity having kept him from killing Sanji, the wish to be rid of his weak son, never to identify himself as his son, the one thing he is ashamed of. Reiju's part of the escape is her own 804/841 story. https://onepiece.fandom.com/wiki/Chapter_841",
+    },
+    '815:849': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_815',
+      note: "Chapter 847 (pages 4–7) and episode 812 (Judge page Qref c847 p4-7 ep=812; Episode_812): the creatures in the books, Judge noting the diversity and asking about giants, Big Mom's expression darkening as she says he has just not seen any. Chapter 849 and episode 815 (Chapter_849, Episode_815): Yonji asks where Sanji and Pudding will live, in the Germa Kingdom, to put Pudding under their power because Big Mom as a pirate may try to take advantage of them. Filed at the later pair. https://onepiece.fandom.com/wiki/Chapter_849",
+    },
+    '834:864': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_834',
+      note: "Chapter 864 and episode 834 (Chapter_864; Episode_834: the Vinsmokes all bound to their chairs with Perospero's candy, Judge angry about the betrayal, Ichiji, Niji and Yonji reacting nonchalantly and mocking their own deaths; Judge page: he berates his sons for their indifference). The pair of his `captured` step (#1554: held in the candy at gunpoint). His tears and the raid suits are 835/865, his `alive` story. The honour among thieves line and the cattle comparison (chapter only) are left out. https://onepiece.fandom.com/wiki/Chapter_864",
+    },
+    '835:865': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_835',
+      note: "Chapter 865 and episode 835 (Chapter_865: Perospero taunts, Judge wishing they had brought the raid suits, who brings weapons to a son's wedding, Big Mom's scream, Chopper's earplugs, Sanji freeing his family with Diable Jambe kicks; Episode_835: Perospero taunts Judge, who can only weep over the absence of the raid suits, Sanji's spinning kick shattering the candy and freeing the Vinsmokes, Chopper's earplugs, the raid suits handed back). The pair of his `alive` step: the hold ends here. https://onepiece.fandom.com/wiki/Chapter_865",
+    },
+    '840:870': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_840',
+      note: "Chapter 870 and episode 840 (Chapter_870; Episode_840: Judge asks why Sanji saved them, Sanji grabs him by the neck and disowns him, Judge accepts and agrees never to go after him or the East Blue). Zeff, the father Sanji means, is left unnamed as in both media's wording. Judge telling Bege to open the gate (chapter 870) is left out, as the anime does not show it here. https://onepiece.fandom.com/wiki/Chapter_870",
+    },
+    '842:871': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_842',
+      note: 'Chapter 871 and episodes 841–842 (Chapter_871: Judge charges, calls her a villain for betraying the dreams of the Germa Kingdom, Big Mom stops the attack and promises to use Germa\'s science, defeats him, an unconscious Judge; Episode_841: he attacks expressing his shame at being duped in his quest to restore Germa\'s glory, she grabs him and promises to use his technology; Episode_842: her attack shatters his helmet and takes him out). How she stops him differs (she bites off the spear tip in the chapter, grabs him in the anime) and is told only as "with ease"; Zeus is left out. https://onepiece.fandom.com/wiki/Chapter_871',
+    },
+    '874:899': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_874',
+      note: "Chapter 899 and episodes 873–874 (Chapter_899: on Judge's command the Germa fleet fires on Smoothie's, Judge asks Luffy why he invaded Totto Land to rescue Sanji, listing why Sanji is weak-minded, Luffy bids him farewell and asks why Judge was listing positive traits; Episode_874: as the Straw Hats pass the main Germa ship, Judge asks why Luffy values Sanji when his body and mind have flaws preventing him from becoming a perfect soldier, Luffy bids farewell and asks his crew why Judge listed good qualities). https://onepiece.fandom.com/wiki/Chapter_899",
+    },
+  },
+  'charlotte-katakuri': {
+    '825:860': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_825',
+      note: 'Threshold entry, at the record pair. Episode 825 (Episode_825: the second son of the Charlotte Family and one of the Three Sweet Commanders approaches the Whole Cake Chateau before the tea party and the wedding of Sanji and Pudding) and chapters 843 and 860 (Chapter_843: a servant reports that two of the Three Sweet Commanders, Smoothie and Katakuri, have reported in; Chapter_860: Sweet Commander Charlotte Katakuri, second son, at the chateau on the wedding day). The gates opening as he says they will is anime only and is left out. https://onepiece.fandom.com/wiki/Episode_825',
+    },
+    '830:860': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_830',
+      note: "Chapter 860 and episode 830 (Chapter_860: Jigra demands entry without a body check, Bege refuses, Jigra is shot through the head by a jelly bean, Katakuri on the doorframe tells how the story would have ended, revenge, two of Bege's men killed, Bege realising Katakuri's Observation Haki lets him see slightly into the future and is the biggest threat to his plans; Episode_830: Katakuri on the gate wall flicking jellybeans, Jigra's revenge for his father, two of Bege's crewmates, Bege unnerved by the Observation Haki that sees a little into the future). The pair of the future sight: both media first say it here. The raiders that follow are anime only and are left out. https://onepiece.fandom.com/wiki/Chapter_860",
+    },
+    '832:862': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_832',
+      note: "Chapter 862 and episode 832 (Chapter_862: Big Mom signals the priest, Katakuri foresees Sanji dodging the shot, his jellybean hits the priest, Sanji glares at him, Katakuri stands and moves in front of his mother; Episode_832: Katakuri foresees the priest's shot missing and tries to shoot Sanji himself, Sanji dodges and it hits the priest, the venue tense, Katakuri in front of Big Mom anticipating something he cannot stop). His earlier vision of Pudding kneeling is chapter only in the summaries and is left out; the priest's death (chapter) is told as being struck. https://onepiece.fandom.com/wiki/Chapter_862",
+    },
+    '833:863': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_833',
+      note: "Chapter 863 and episode 833 (Chapter_863 and Episode_833, the same scene): the substance from Katakuri's leg, the real Luffy among the animals, Big Mom angry at him for interfering, Katakuri foreseeing Luffy going for the portrait, only those close to the family knowing its importance, demanding who told, Jinbe softening the substance and freeing Luffy (water in the chapter summary, tea in the anime, told only as softening it), the mochi power, Jinbe claiming he revealed it. The pair of his mochi fruit step; the fruit's name and Carmel (record 836/866) are left out. https://onepiece.fandom.com/wiki/Chapter_863",
+    },
+    '838:868': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_838',
+      note: "Chapters 864–868 and episodes 834–838 (Chapter_864: ordering Bege to shoot Luffy, Bege refusing; Episode_834: ordering Bege to shoot Luffy, Bege refusing; Chapter_865 and Episode_835: the bullets passing through his mochi body, telling Perospero to hurry and kill the Vinsmokes, the portrait and the scream; Chapter_868 and Episode_838: mochi earplugs for himself and his crewmates). The scream incapacitating him is in the Katakuri page; Bege's side is his own 841/871 story. https://onepiece.fandom.com/wiki/Chapter_868",
+    },
+    '843:872': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_843',
+      note: "Chapters 871–872 and episodes 841–843 (Chapter_871: Katakuri appears before Caesar, Ichiji attacks him, Katakuri holding up a blood-ridden Ichiji; Episode_842: Caesar confronted at the wall, Ichiji's attack splits him in half but he reforms without damage and beats Ichiji; Chapter_872 and Episode_843: he saves Galette as she falls, the castle turned to cake, Daifuku forming two groups, one for the Straw Hats and one for the Fire Tank Pirates). How the attack splits him differs and is told only as coming out unhurt. Streusen is left unnamed in the cake. https://onepiece.fandom.com/wiki/Chapter_872",
+    },
+    '849:877': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_849',
+      note: "Chapters 874–877 and episodes 845–849 (Chapter_874: Katakuri in place aboard the Sunny with soldiers, lying in wait; Chapter_877: he orders the soldiers back into the Mirro-World before Luffy's Supreme King Haki, parries Luffy's punch with a mochi arm, Luffy's punches do no damage as his body turns to mochi, he knocks Luffy down; Episode_849: Luffy's group back on the Sunny, Luffy battling Katakuri, his Hawk Gatling not hitting him despite Haki). Added after the independent verifier (#2136). The kind of Haki is left out. https://onepiece.fandom.com/wiki/Chapter_877",
+    },
+    '850:878': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_850',
+      note: "Chapter 878 and episode 850 (Chapter_878 and Episode_850): Katakuri shocked at Pedro's suicidal blast against Perospero, the Coup de Burst being readied, Carrot attacking and pinned under his foot, Luffy's Elephant Gun opening into a grip around him, Brûlée in the mirror, Luffy pulling himself and Katakuri into the Mirro-World, the mirror to the Sunny shattered, the one-on-one fight. Pedro's fate is told in Perospero's 849/878 story. https://onepiece.fandom.com/wiki/Chapter_878",
+    },
+    '856:883': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_856',
+      note: "Chapter 883 and episode 856 (Chapter_883: Katakuri eating donuts and drinking tea lying on his back, realising he is being watched, furious that they saw him eating with his face exposed, killing the chefs over a comment about his mouth; Episode_856: the chefs and the large donuts, the mochi house, Luffy and the chefs discovering him lying on his back eating with his large mouth, his misreading a remark as an insult to his mouth, hitting the chefs into the wall, attacking Luffy). The pair of his mouth: both media first show it here. The chefs' fate differs (killed in the chapter, struck in the anime) and is told as struck down. https://onepiece.fandom.com/wiki/Chapter_883",
+    },
+    '858:885': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_858',
+      note: "Chapters 884–885 and episodes 857–858 (Chapter_884 and Episode_857: Gear 4 hits, Luffy working out that Observation Haki, not the fruit, is Katakuri's strength; Episode_857: Katakuri regains his focus and the advantage; Chapter_885 and Episode_858: Katakuri notes Luffy will shrivel, Luffy realises Gear 4 will wear out and retreats, Katakuri chases him, Luffy grabs Brûlée and escapes through a mirror, Katakuri fails to catch them and breaks the mirror in the anime). Added after the independent verifier (#2136). https://onepiece.fandom.com/wiki/Chapter_885",
+    },
+    '868:893': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_868',
+      note: "Shared with Flampe (#1999): her story is filed under Katakuri too, so it links neither of them. Chapter 893 (pages 2–17) and episode 868 (Katakuri page Qref c893 p2-17 ep=867; Episode_868: he removes his scarf and shouts at his sister not to interfere, remembers the same insults about his mouth from childhood and turns back to Luffy; Chapter_893: he stabs himself where he stabbed Luffy, takes off his scarf and berates Flampe, the flashback of the children mocking his mouth). The pair of his Conqueror's Haki clash with Luffy. https://onepiece.fandom.com/wiki/Chapter_893",
+    },
+    '871:896': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_871',
+      note: "Chapter 896 and episode 871 (Chapter_896 and Episode_871, the same scene): the final attacks at 12:37, the ground crumbling under Luffy as Gear 4 ends, Katakuri collapsing after him, getting up and standing in Luffy's way, asking whether he will come back to take down Big Mom, the Pirate King, seeing far into the future, falling unconscious. Which way he falls is taken up in his 877/902 story; Luffy's hat over his mouth is chapter only in the summaries and is left out. https://onepiece.fandom.com/wiki/Chapter_896",
+    },
+    '877:902': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_877',
+      note: 'Chapter 902 and episode 877 (Chapter_902: Katakuri wakes with Brûlée tending his wounds, the bullies he beat taking revenge by cutting her face, covering his mouth from then on, Luffy escaped and Katakuri pleased; Episode_877: Brûlée asks why he got up and fell on his back, he admits his reputation of never lying on his back is a lie, the donuts with his mouth on display, beating up those who mocked it, the cut on her face, the scarf, the Straw Hats escaped Totto Land and he smiles). The reveal of the man behind the perfect image. https://onepiece.fandom.com/wiki/Chapter_902',
+    },
+  },
+  'charlotte-smoothie': {
+    '812:854': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_812',
+      note: "Threshold entry, at the record pair. Chapter 846 and episode 812 (Chapter_846: Sweet Commander Smoothie squeezing juice out of a person and drinking it, asking why her protection is needed but willing; Episode_812: Tamago explains the Poneglyphs to her while she wrings liquid out of a woman like a cloth and asks why they need extra security). Pedro, Tamago's reason, is left out of the text. Chapter 854 is the record chapter. https://onepiece.fandom.com/wiki/Chapter_846",
+    },
+    '820:854': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_820',
+      note: "Chapters 848–853 and episodes 814–820 (Chapter_848: Smoothie learns the second intruder is a skeleton; Episode_814: Brook at the entrance, the locked doors, Smoothie lying in wait; Episode_815 and Chapter_849: Big Mom arrives; Chapter_852 and Episode_819: Jinbe's rebellion, sealing the fourth floor, not telling Big Mom, permission to kill; Episode_820 and Smoothie page Qref c853 p2-5 ep=820: Luffy rampaging, the fourth level barred). Held at her record chapter 854. https://onepiece.fandom.com/wiki/Episode_820",
+    },
+    '830:860': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_830',
+      note: "Chapter 860 and episode 830 (Chapter_860: Smoothie greets the final guests with a drink, lava, a woman who stabbed one hundred men, a giraffe that makes a funny sound, the giraffe squeezed into the glass by her fruit; Episode_830: she greets them, offers drinks and squeezes liquid out of a giraffe). The guests' names are left out. https://onepiece.fandom.com/wiki/Chapter_860",
+    },
+    '840:869': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_840',
+      note: "Chapter 869 (pages 4–5, 10–12, 16–17) and episodes 839–840 (Smoothie page Qref c869 ep=839; Chapter_869: Smoothie restrains Nami, Reiju attacks her; Episode_840: Smoothie wrings out the poison Reiju attacked her with). Sanji catching Nami is in Pudding's 869 scene and is left out. https://onepiece.fandom.com/wiki/Chapter_869",
+    },
+    '844:873': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_844',
+      note: "Chapters 872–873 and episodes 842–844 (Chapter_872: Smoothie assures Big Mom they will catch the alliance, then sees her craving begin; Chapter_873: she runs to her crewmates telling them to get away from Sweet City, asks for Streusen, who took a hard fall and needs time to recover; Episode_843: to Smoothie's horror Big Mom starts a rampage demanding wedding cake, Smoothie alerting the others; Smoothie page Qref c873 p5-13 ep=843, and the anime tells Streusen's injury in episode 844, so the story sits there (independent verifier, #2136)). Opera and Big Mom's attack on him are Opera's own stories. https://onepiece.fandom.com/wiki/Chapter_873",
+    },
+    '868:894': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_868',
+      note: "Chapters 892–894 and episodes 867–868 (Chapter_892 and Episode_867: Perospero follows Bege and Big Mom while Smoothie's fleet pursues the Straw Hats; Chapter_894: an air slash from Smoothie dodged by Jinbe's steering, how big she has become, cursing Jinbe; Episode_868: she becomes much bigger, attacks the ship, Jinbe dodges them all, annoying her). How she grows (stabbing her men, anime) and the kind of attack (air slash or water) differ and are told only as growing and striking from far off; Citron and Cinnamon's warning is chapter only in the summaries. Added after the independent verifier (#2136). https://onepiece.fandom.com/wiki/Chapter_894",
+    },
+  },
+  'charlotte-oven': {
+    '827:864': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_827',
+      note: "Threshold entry, at the record pair. Episode 827 (Episode_827: Big Mom's fourth son heads to the chateau for the tea party, the liquid sizzling under his feet, the door melting as he steps into it) and chapters 861–864 (Chapter_861 names him among the family; Chapter_864: his title and his heat, Pedro's sword heated until he cannot hold it). Both media show the heat of his body; the melted door (anime) and the sword (chapter) are left to what they share. https://onepiece.fandom.com/wiki/Episode_827",
+    },
+    '834:864': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_834',
+      note: "Chapter 864 and episode 834 (Chapter_864: Pedro blocks Oven's punch and Oven heats his sword until he cannot carry it; Episode_834: Pedro is attacked by Oven, who heats his sword until it is too hot to use; the Vinsmokes bound at gunpoint in both). The pair of his Heat-Heat Fruit step; the fruit's name is left out. His memory of Pedro's first invasion is chapter only and is left out; freezing in Brook's ice (episode 835) is anime only. https://onepiece.fandom.com/wiki/Chapter_864",
+    },
+    '859:886': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_859',
+      note: "Chapter 886 (pages 4–17) and episode 859 (Oven page Qref c886 p4-17 ep=859; Chapter_886 and Episode_859): the cake brought out, Oven asking why Pudding takes it to sea, letting her pass, attacking Chiffon for her part in Bege's attempt, Pound charging, Sanji's unseen kick into a building, Oven knowing it was not Pound and punching him, finding Chiffon again. Sanji is left unnamed, as Oven never sees him. https://onepiece.fandom.com/wiki/Chapter_886",
+    },
+    '861:887': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_861',
+      note: "Chapters 886–887 and episodes 860–861 (Chapter_886 and Episode_860: Oven's call to Bege with Chiffon as hostage, Bege's explosive shot to the face; Chapter_887 and Episode_861: the Nostra Castello on tank treads running him over, Oven heating the water, Pound's club, Oven's heated naginata, a flaming blade in the anime). https://onepiece.fandom.com/wiki/Chapter_887",
+    },
+    '871:896': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_871',
+      note: "Chapter 896 (pages 2–3) and episode 871 (Oven page Qref c896 p2-3, 16-17 ep=871; Chapter_896: at 12:28 a decuplet ponders Luffy beating Katakuri and is chided, Oven refusing any chance of it; Episode_871: Oven and other siblings admonish him, Luffy might capture Brûlée and run when his crew arrives at 1 AM, so they wait to ambush him). The decuplet's name (Newshi, anime) is left out. https://onepiece.fandom.com/wiki/Chapter_896",
+    },
+    '873:898': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_873',
+      note: "Chapter 898 and episode 873 (Chapter_898: Oven questioning what became of Nusstorte, his rage, his spear against Luffy and Sanji, overwhelmed by Ichiji, Sanji escaping to the skies; Oven page Qref c898 p2-3, 7-11, 14-17 ep=873: Brûlée revealing Katakuri's defeat, Ichiji's energy blast; Episode_873: Brûlée in tears reveals Luffy beat Katakuri, Oven's flaming naginata, Ichiji's explosive blasts). Nusstorte's 873/898 story tells the Vinsmokes' answer, so it is not retold. https://onepiece.fandom.com/wiki/Chapter_898",
+    },
+    '876:901': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_876',
+      note: "Chapter 901 (pages 6–11) and episode 876 (Oven page Qref c901 p6-11 ep=876; Chapter_901: heat torpedoes at Wadatsumi, Aladine clashing with him; Episode_876: Oven shooting heat through the water at Wadatsumi, Aladine charging in when Oven tries to attack the Straw Hats). Wadatsumi's own 876 story tells the scalding. Who wins the clash (Oven, in the anime) is left out. https://onepiece.fandom.com/wiki/Chapter_901",
+    },
+  },
+  'charlotte-daifuku': {
+    '826:864': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_826',
+      note: 'Threshold entry, at the record pair. Episode 826 (Episode_826: Daifuku, an officer of the Big Mom Pirates, appears at the chateau gate and summons a genie to pry it open) and chapters 862–864 (Chapter_862: at the tea party behind the Vinsmokes; Chapter_864: his title, and the genie he summons against Sanji). Both media show the genie from his body; the gate (anime) and Sanji (chapter) are left to what they share. https://onepiece.fandom.com/wiki/Episode_826',
+    },
+    '835:865': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_835',
+      note: "Chapters 864–865 and episodes 834–835 (Chapter_864 and Episode_834: Daifuku strikes Pudding aside when she wavers and summons the genie against Sanji; Chapter_865: Sanji runs from the genie towards his family, the scream, the freeing; Episode_835: the genie pins Sanji, Daifuku recoils at the scream and the genie disappears, Sanji breaks free and frees the Vinsmokes). The slap is Pudding's 834/864 story; the genie catching Sanji is told for both (pinned in the anime, chasing in the chapter). https://onepiece.fandom.com/wiki/Chapter_865",
+    },
+    '839:869': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_839',
+      note: "Chapter 869 (pages 4–5, 11–12) and episode 839 (Daifuku page Qref c869 p4-5, 11-12 ep=839; Chapter_869: Smoothie restrains Nami, Daifuku's genie Carrot, Oven Chopper, Yonji throws the genie into the ground; Episode_839: Carrot apprehended by the genie, Yonji slams Saint-Marc into it and it releases her, then subdues it). How Yonji does it differs and is told as slamming it down. Oven and Smoothie stay unnamed here: each tells this moment in their own story or not at all. https://onepiece.fandom.com/wiki/Chapter_869",
+    },
+    '862:889': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_862',
+      note: "Chapters 888–889 and episode 862 (Perospero page Qref c888 p5-8 ep=861: permission to sink the Sunny; Daifuku page Qref c889 p2-3, 13-14 ep=862; Episode_862: Daifuku's fleet, permission from Perospero, Carrot's Sulong form, flying over the water, taking out his crew, ripping off the helm, the genie missing her and slicing Tartes in half; Chapter_889: the genie's halberd demolishing his own ships). The fleet in disarray is episode 863 and is left out (independent verifier, #2136). Carrot's own side is part B. The form's name is left out. https://onepiece.fandom.com/wiki/Chapter_889",
+    },
+    '874:899': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_874',
+      note: "Chapter 899 (pages 8–15) and episode 874 (Daifuku page Qref c899 p8-15 ep=874; Chapter_899: cannon fire on the Sunny, the genie attacking Carrot as the fleet catches up from behind, Sanji blocking, Daifuku and Smoothie thinking they are toying with them; Episode_874: Smoothie's ship close enough from behind for Daifuku's genie to attack, Sanji fending it off). Daifuku riding Smoothie's ship is the Daifuku page's. https://onepiece.fandom.com/wiki/Chapter_899",
+    },
+    '929:934': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_929',
+      note: 'Chapter 934 (pages 2–3) and episode 929 (Perospero page Qref c934 p2-3 ep=929: Perospero claims the captaincy as the eldest and argues with Daifuku; Daifuku page: the position should go to Katakuri, the strongest; Smoothie page Qref c934 p2-3 ep=929: she berates them, their mother will not die so easily; Chapter_934: the Vivre Card, Kaido may have her captive, Smoothie interjecting; Episode_929: back at the bottom of the waterfall, the Vivre Card intact, waiting for news). Filed once, under Daifuku; Perospero and Smoothie are linked. https://onepiece.fandom.com/wiki/Chapter_934',
+    },
+  },
+  'charlotte-mont-dor': {
+    '811:855': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_811',
+      note: "Threshold entry. Chapter 846 (pages 4–9) and episode 811 (Mont-d'Or page Qref c846 p4-9 ep=811; Chapter_846; Episode_811: Mont-d'Or on two levitating books remarks on Luffy, already worn from fighting Cracker; Luffy attacks Opera and Mont-d'Or blocks with a book that sucks him in). The book's title (Suspense) and the rifle waiting inside it (chapter only in the summaries) are left out; Opera's record (806/843) is open and he is linked. Chapter 855 is the record chapter. https://onepiece.fandom.com/wiki/Episode_811",
+    },
+    '812:855': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_812',
+      note: "Chapters 847–848 and episodes 812–813 (Mont-d'Or page Qref c847 p8-16 ep=812: he imprisons Luffy and Nami in a book in the Prisoner Library and turns to their page so Big Mom can talk to them by Den Den Mushi; Episode_812: Luffy and Nami trapped by Mont-d'Or's ability. Held at his record chapter 855. His laughing at Luffy afterwards is chapter 848 and episode 813, one episode later, and is left out. https://onepiece.fandom.com/wiki/Episode_812",
+    },
+    '822:855': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_822',
+      note: "Chapter 854 and episode 822, filed at his record chapter 855 (Mont-d'Or page; the meeting is in chapter 854, corrected after the independent verifier, #2136: the meeting on the Sanji Retrieval Team, everyone captured except Luffy and Nami, the rumours of their escape, Opera's denial that he burned them alive, adjourning, not trusting Opera, the Chess Soldiers to keep watch; Episode_822: the meeting with Tamago, Galette, Opera and Amande, all intruders caught or killed, Mont-d'Or dismisses it but orders soldiers to watch Opera). Opera's own 844 story tells his lie. https://onepiece.fandom.com/wiki/Chapter_855",
+    },
+    '843:872': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_843',
+      note: "Chapter 872 (pages 14–15) and episode 843 (Mont-d'Or page Qref c872 p14-15 ep=843; Chapter_872: Mont-d'Or stands back up and reorganises the crew, ordering word sent throughout Totto Land so the alliance cannot get away; Episode_843: Mont-d'Or falls to the ground but is unharmed). Streusen, who turns the castle to cake, is left unnamed. https://onepiece.fandom.com/wiki/Chapter_872",
+    },
+    '867:892': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_867',
+      note: "Chapters 891–892 and episodes 865–867 (Mont-d'Or page Qref c891 p2 ep=865: informed that the explosion came from the Tamatebako; Qref c892 p14-15 ep=867: he urges Oven to set up a blockade around Cacao Island; Episode_867: his disbelief that the collapse was the Straw Hats' doing, Niwatori's warning about their planning, contacting the Tartes to go to Cacao Island; Chapter_892: Oven in contact with Mont-d'Or, who revealed the Tamatebako's role). Niwatori's warning (anime summary) is left out; Niwatori and Stussy are left unnamed. https://onepiece.fandom.com/wiki/Chapter_892",
+    },
+    '874:899': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_874',
+      note: "Chapter 899 (pages 2–5) and episode 874 (Mont-d'Or page Qref c899 p2-5 ep=874; Chapter_899: the frantic call to Perospero, the cake dropped off on Funwari Island, the citizens becoming aware, where Stussy and Morgans are; Episode_874: Mont-d'Or asks Perospero about Big Mom's status, the cake left for her, Stussy and Morgans gone, ordered found so the world does not learn of the worst case). Perospero's collapse from his untreated arm (anime) is left out. https://onepiece.fandom.com/wiki/Chapter_899",
+    },
+  },
+  'vinsmoke-reiju': {
+    '784:826': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_784',
+      note: 'Threshold entry. Chapter 826 and episode 784 (Episode_784: Yonji is not Sanji, the team asks him for an antidote for Luffy and he coldly refuses, he is kicked off his ship by his sister, who tells him to stop being so stingy; Chapter_826; the soldiers\' "Reiju-sama" is the naming the record cites). Her apology and the cure are episode 785, her next story. Big Mom\'s waters are left out: her record and epithet open at 786/831. https://onepiece.fandom.com/wiki/Chapter_826',
+    },
+    '785:826': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_785',
+      note: "Chapter 826 and episode 785 (Chapter_826 and Episode_785, the same scene): the apology, the armored stonefish and its poison, her favourite delicacy, sucking the poison out mouth to mouth, Chopper's question and \"Poison Pink\", thanks for taking care of Sanji, who left very young, their father searching for him, leaping back to Yonji's ship and sailing away. Their father is left unnamed (Judge's record opens at 793/837); the Levely and the bounty conditions are left out. https://onepiece.fandom.com/wiki/Chapter_826",
+    },
+    '793:832': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_793',
+      note: "Chapter 832 and episode 793 (Chapter_832: Sanji asks how long she means to sit in his room, thirteen years apart and the cold shoulder, the picture from the Conquest of Four Nations, royal status, luxury, wealth, power and devoted soldiers, the father enters and is greeted by Reiju; Episode_793: Sanji sighs that she is still in the room, she should be nicer to a sister he has not seen in a while, he cut all ties with his birth family, the Conquest of Four Nations where Germa vanquished four kings, the royal luxuries, the father comes in). The father stays unnamed: Judge's record opens at chapter 837. The maids and the number of years (chapter only) are left out. https://onepiece.fandom.com/wiki/Chapter_832",
+    },
+    '804:841': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_804',
+      note: 'Chapter 841 and episode 804 (Chapter_841 and Episode_804 give the same flashback): the brothers beating Sanji in his cage while Reiju stood nearby, the modifications leaving the brothers without empathy but not her, the Germa ships climbing the Red Line, Sanji wanting to become a chef, asking whether he could run away, Reiju bending the bars, the mask off, telling him to get on a ship and that he would meet people who would treat him as he deserved. A flashback, filed where both media show it. Her tears and the cruise ship (wiki only) are left out. https://onepiece.fandom.com/wiki/Chapter_841',
+    },
+    '805:842': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_805',
+      note: 'Chapters 841 (page 15) and 842, episode 805 (Reiju page Qref c841 p15 ep=805: she orders the doctors to leave him in her care, annoyed he let himself be beaten for a restaurant owner, why he returned to a place he tried to forget; Episode_805: she fails to understand why he came back just for Zeff, the gelatinous mask, the swelling stops though it still hurts, the comfort of married life with Pudding; Chapter_842: the mask, it will sting, a happy life with Pudding if she likes him). Her question about his chivalry and "this is as far as my help goes" are chapter only and are left out. https://onepiece.fandom.com/wiki/Chapter_842',
+    },
+    '817:850': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_817',
+      note: "Chapter 849 (page 17) and episode 815 (Reiju page Qref c849 p17 ep=815; Episode_815: she sneaks through the chateau and collapses in the corridor from a gunshot wound; Chapter_849: a heavily injured Reiju struggles down a hallway). The shooting itself is shown in episode 815 only, so the story tells only her injury (review round 2, #2136). Chapter 850 and episode 817 (Chapter_850, Episode_817; Reiju page Qref c850 p13-14, 16-17 ep=817): bound to a chair by Nitro, the jelly homie, Pudding mocking her and revealing the massacre and the clone army, Reiju's sarcastic remark on Pudding's beautiful personality. The pair of her `captured` step: she is held prisoner here. https://onepiece.fandom.com/wiki/Chapter_850",
+    },
+    '819:852': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_819',
+      note: "Chapter 852 and episode 819 (Chapter_852 and Episode_819, the same scene): waking in the infirmary and seeing Sanji, believing him because she had been investigating the suspicious Pudding, not standing in the way of the assassinations, not disobeying their father's commands, the memory of Sora, happy from the bottom of her heart and regretting nothing, Sanji kinder than anyone, the fake cuffs she switched, he will never again meet people as amazing as his crew. Where she was shot is left out: no chapter up to 852 names the leg (independent verifier, #2136). The pair of her `alive` step: she wakes free in the infirmary, no longer Pudding's prisoner. Sora's drug and the clone details are Sora's own record. https://onepiece.fandom.com/wiki/Chapter_852",
+    },
+    '821:853': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_821',
+      note: 'Chapter 853 (pages 12–15) and episode 821 (Reiju page Qref c853 p12-15 ep=821; Chapter_853; Episode_821): pulling Luffy into the infirmary and closing the door on his pursuers, Luffy telling her about Pudding, the bandaged leg, Sanji already aware, his concern for the Baratie hostages and the Straw Hats, Luffy thanking her and jumping out of the window to her shock. https://onepiece.fandom.com/wiki/Chapter_853',
+    },
+    '834:864': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_834',
+      note: "Chapter 864 and episode 834 (Chapter_864: the Vinsmokes bound by Perospero's candy at gunpoint, Reiju reflecting that it is Judge's fault for turning his sons into barely human beings who feel nothing even facing death; Episode_834: angry at her father for raising them without empathy, Reiju watches in scorn). The pair of her `captured` step (#1554). https://onepiece.fandom.com/wiki/Chapter_864",
+    },
+    '835:865': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_835',
+      note: "Chapter 865 and episode 835 (Chapter_865: Sanji shouts for Reiju to run while running from Daifuku's genie, Reiju reflecting that conscience still remains in their family and being at peace, Chopper's earplugs, Sanji freeing the family with kicks; Episode_835: Reiju's silent happiness that Sanji tries to rescue them though she thinks them worthless, the genie pinning Sanji as he shouts to run, Reiju silently thanking him and accepting her fate, the candy shattering). Whether the genie pins him (anime) or only chases him (chapter) is told as \"chased\". The pair of her `alive` step. https://onepiece.fandom.com/wiki/Chapter_865",
+    },
+    '841:870': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_841',
+      note: "Chapter 870 and episode 841 (Chapter_870: the explosion strikes Reiju and her brothers pay no mind, Big Mom decides to attack her first, Luffy and Sanji appear from Bege's body and counter Big Mom's fist, to Reiju's shock; Episode_841: Big Mom throws Prometheus, Reiju takes the brunt and falls, Big Mom attacks her, Luffy and Sanji clash with her). Mascarpone and Joscarpone (anime) are left out; the chapter is 870 while the anime tells it in 841. https://onepiece.fandom.com/wiki/Chapter_870",
+    },
+    '842:871': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_842',
+      note: "Chapter 871 and episode 842 (Chapter_871: Caesar trying to fly off with Bege, Big Mom holding Niji and Yonji, an unconscious Judge, Galette, Daifuku and Smoothie surrounding a slumped Luffy, Sanji and Reiju, all restrained by Galette; Episode_842: Sanji, Reiju and the tired Luffy confronted by Smoothie, Daifuku and Oven, Galette binding the three in place so the Big Mom Pirates can subdue them, Big Mom striking Niji and Yonji down). The pair of her `captured` step (#1554): held in Galette's bonds. Added after the independent verifier (#2136). Her poison on Smoothie (anime) is left out. https://onepiece.fandom.com/wiki/Chapter_871",
+    },
+    '843:872': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_843',
+      note: "Chapters 871–872 and episodes 842–843 (Chapter_871 and Episode_842: the Tamatebako explodes at the foot of the chateau and it collapses; Chapter_872: the Big Mom Pirates left to fall, Caesar and the Vinsmokes fly the alliance far away; Episode_843: Sanji carries Luffy into Bege's castle, Caesar carries them all away and Germa 66 retreats, the chateau turned into sponge cake). The pair of her `alive` step. The Reiju page cites episode 842 for the escape, but the anime's escape is told in 843, so the later pair is taken (independent verifier, #2136). Streusen is left unnamed. https://onepiece.fandom.com/wiki/Chapter_872",
+    },
+    '873:898': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_873',
+      note: 'Chapters 897–898 and episodes 872–873 (Reiju page Qref c897 ep=872; Episode_872: the siblings don their raid suits and shield Sanji and Luffy from the bullets; Chapter_898 and Episode_873: as Sanji and Luffy fly over the blockade fleet, Reiju takes down its crews with her poison to shield them). Brownie, the officer who gives the order (anime), is left out. https://onepiece.fandom.com/wiki/Chapter_898',
     },
   },
   'capone-bege': {

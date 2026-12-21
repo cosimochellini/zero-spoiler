@@ -746,8 +746,8 @@ const links = {
     character: 'kuzan',
     type: { en: 'Invader who freezes him', it: 'Invasore che lo congela' },
     summary: {
-      en: 'Kuzan freezes Cracker during the raid on Chocolate Town.',
-      it: 'Kuzan congela Cracker durante l’incursione a Chocolate Town.',
+      en: 'Kuzan freezes Cracker during the raid in which Pudding is taken.',
+      it: 'Kuzan congela Cracker durante l’incursione in cui viene presa Pudding.',
     },
   },
   'bruleeCarrot': {
@@ -2578,7 +2578,7 @@ export const wholeCakeRelationships = {
     },
     {
       episode: 1093,
-      chapter: 1063,
+      chapter: 1064,
       value: [
         links.crackerKuzan,
         links.crackerLinlin,

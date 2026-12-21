@@ -5992,6 +5992,26 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947644",
       "contentSha256": "eeb6bf808eab57261bce21362329ab8bfe6747f93a18b108b98b9c5d32f977a3"
     },
+    "en-Chapter_827.json": {
+      "locale": "en",
+      "title": "Chapter 827",
+      "revision": 1947645,
+      "revisionDate": "2023-07-30T14:40:18Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_827",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947645",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947645",
+      "contentSha256": "a129fb7b4538c23f64794aeae71e38b1a3faa3b3b3f99c20f496b88191da7662"
+    },
+    "en-Chapter_828.json": {
+      "locale": "en",
+      "title": "Chapter 828",
+      "revision": 1947646,
+      "revisionDate": "2023-07-30T14:40:20Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_828",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947646",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947646",
+      "contentSha256": "92d515373c87a42af1dba99694921f8db3660ac8b447011584f524356660f384"
+    },
     "en-Chapter_83.json": {
       "locale": "en",
       "title": "Chapter 83",
@@ -6051,6 +6071,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947649",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947649",
       "contentSha256": "9a56e0353659c7156b19ac9ac1015aa5b689ee59a35ecea7fe23aa059c1172ab"
+    },
+    "en-Chapter_833.json": {
+      "locale": "en",
+      "title": "Chapter 833",
+      "revision": 2107211,
+      "revisionDate": "2026-03-15T03:19:15Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_833",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2107211",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2107211",
+      "contentSha256": "be25c0474462beec23f75e674ca36f7c2dca5b39c1c98c9c738e22eb07478888"
     },
     "en-Chapter_834-821.json": {
       "locale": "en",
@@ -6122,6 +6152,26 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021304",
       "contentSha256": "990e98c8734da2cc2598db69d606d9eea034b204ef073a4678e985262c68ff88"
     },
+    "en-Chapter_838.json": {
+      "locale": "en",
+      "title": "Chapter 838",
+      "revision": 1947655,
+      "revisionDate": "2023-07-30T14:40:50Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_838",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947655",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947655",
+      "contentSha256": "d13ec8fa256818d0ed97081564550622248891c5c0373d8dff3e464363eb5eb9"
+    },
+    "en-Chapter_839.json": {
+      "locale": "en",
+      "title": "Chapter 839",
+      "revision": 1947656,
+      "revisionDate": "2023-07-30T14:40:53Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_839",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947656",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947656",
+      "contentSha256": "fde25e27034ec6a6b90feae331a1c1bfd11ce5376813387a5208f0816e0956a0"
+    },
     "en-Chapter_84.json": {
       "locale": "en",
       "title": "Chapter 84",
@@ -6131,6 +6181,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1955949",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1955949",
       "contentSha256": "024694f2deea7cd1450db08f870bc41b6727888762888a7cdb45bf3fbb04f281"
+    },
+    "en-Chapter_840.json": {
+      "locale": "en",
+      "title": "Chapter 840",
+      "revision": 2031037,
+      "revisionDate": "2024-10-01T05:14:39Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_840",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2031037",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2031037",
+      "contentSha256": "814b1288cb96fd38ea7e0d90b848d919ae7b7756cfaae732b41a7b07ebde4ae5"
     },
     "en-Chapter_841-821.json": {
       "locale": "en",
@@ -6211,6 +6271,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2099736",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2099736",
       "contentSha256": "62707fb1f453d5f92092421cc039756204d00d417fc1ea371e834ea964af0776"
+    },
+    "en-Chapter_848.json": {
+      "locale": "en",
+      "title": "Chapter 848",
+      "revision": 2049267,
+      "revisionDate": "2025-02-08T10:06:38Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_848",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2049267",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049267",
+      "contentSha256": "f219ab3a3e0e762b7b4a650187ad7edb610afe7939b694cd9b9a9eb63fd585f6"
     },
     "en-Chapter_849-821.json": {
       "locale": "en",
@@ -6522,6 +6592,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2000736",
       "contentSha256": "1538de9740c371bd9fcd377e1ce3602ce025d744019900b1628feb50f1eb831c"
     },
+    "en-Chapter_870.json": {
+      "locale": "en",
+      "title": "Chapter 870",
+      "revision": 2099842,
+      "revisionDate": "2026-01-28T06:42:39Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_870",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2099842",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2099842",
+      "contentSha256": "cfd3f2a0d4abfaf5f755ebb6db017a86367f9767983b96e88d5d2835d2eb315e"
+    },
     "en-Chapter_871-821.json": {
       "locale": "en",
       "title": "Chapter 871",
@@ -6561,6 +6641,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021309",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021309",
       "contentSha256": "79a386e86eebfcceba2f5067170048e79a869d8d6d936e944d24b2025b51f4f4"
+    },
+    "en-Chapter_876.json": {
+      "locale": "en",
+      "title": "Chapter 876",
+      "revision": 1947699,
+      "revisionDate": "2023-07-30T14:42:48Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_876",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947699",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947699",
+      "contentSha256": "f651132af4f67c0a0f435b4abd541a167cd7885ffbbbac98f3772a60f34438a2"
     },
     "en-Chapter_877-821.json": {
       "locale": "en",
@@ -6602,6 +6692,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947703",
       "contentSha256": "eacc93e864c05be65aae7bc3d90734dbdc84c419518a209fbdbe03d28490765a"
     },
+    "en-Chapter_880.json": {
+      "locale": "en",
+      "title": "Chapter 880",
+      "revision": 2115180,
+      "revisionDate": "2026-05-02T10:29:30Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_880",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2115180",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2115180",
+      "contentSha256": "656fb4bc8bf144c99fbcd4d8476d66dbb5175308d1e801ce3104bc2f7c20006c"
+    },
     "en-Chapter_882.json": {
       "locale": "en",
       "title": "Chapter 882",
@@ -6611,6 +6711,36 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947706",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947706",
       "contentSha256": "79e9906a33580659ec80c139f6e762d93ddf3760bc86fda1030ad7fd317382f7"
+    },
+    "en-Chapter_883.json": {
+      "locale": "en",
+      "title": "Chapter 883",
+      "revision": 1947707,
+      "revisionDate": "2023-07-30T14:43:10Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_883",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947707",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947707",
+      "contentSha256": "f71f079cd28f95ebf07baabcd960e8608046aa8faa776fd4c739ec93c3583b37"
+    },
+    "en-Chapter_884.json": {
+      "locale": "en",
+      "title": "Chapter 884",
+      "revision": 2049268,
+      "revisionDate": "2025-02-08T10:07:17Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_884",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2049268",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049268",
+      "contentSha256": "60007cca3ab67bb35d64de2c3842466c207f7bb4c055f2acc25de7a5ab65c9be"
+    },
+    "en-Chapter_885.json": {
+      "locale": "en",
+      "title": "Chapter 885",
+      "revision": 1947709,
+      "revisionDate": "2023-07-30T14:43:14Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_885",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947709",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947709",
+      "contentSha256": "db4b07b97c31143924ee270c7725b203498db36c3d56c802d28f8a0c4bb83362"
     },
     "en-Chapter_886-821.json": {
       "locale": "en",
@@ -6652,6 +6782,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947712",
       "contentSha256": "c70974b7c67a4d02f7f5aec1a27861cbc4b847c10211868d8d1dab7c933433c0"
     },
+    "en-Chapter_889.json": {
+      "locale": "en",
+      "title": "Chapter 889",
+      "revision": 1947713,
+      "revisionDate": "2023-07-30T14:43:26Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_889",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947713",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947713",
+      "contentSha256": "eabc484ac6ba7d59935683d925f7b877f309574530feca67ebe87f9ffc64fbde"
+    },
     "en-Chapter_890.json": {
       "locale": "en",
       "title": "Chapter 890",
@@ -6681,6 +6821,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021840",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021840",
       "contentSha256": "43c1838c1497680828aa080fb76531bdc960eb6a53039e2e8d6ffeed7b29ffa1"
+    },
+    "en-Chapter_894.json": {
+      "locale": "en",
+      "title": "Chapter 894",
+      "revision": 2020980,
+      "revisionDate": "2024-08-24T03:58:18Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_894",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2020980",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2020980",
+      "contentSha256": "ed274b189537f9ad4197ccdbd5e6f95a15d7d6cd55c9f067bba2482b8b47e0c2"
     },
     "en-Chapter_896-821.json": {
       "locale": "en",
@@ -6721,6 +6871,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2045843",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2045843",
       "contentSha256": "06cc71d3c81da08cea7350a038f0e07cb33d629d5c2ca85b2f87ff0135b9af88"
+    },
+    "en-Chapter_899.json": {
+      "locale": "en",
+      "title": "Chapter 899",
+      "revision": 2059215,
+      "revisionDate": "2025-04-06T15:13:56Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_899",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2059215",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2059215",
+      "contentSha256": "bf2ace7835e857c036c83cd408710fa02e741e495f3325d74dabd7af7db10079"
     },
     "en-Chapter_900.json": {
       "locale": "en",
@@ -13202,6 +13362,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1983702",
       "contentSha256": "d6b73e4efa687867a99f286d3ee14989b79c9a80162dfbe9abd979844ca1f4c9"
     },
+    "en-Episode_787.json": {
+      "locale": "en",
+      "title": "Episode 787",
+      "revision": 2097342,
+      "revisionDate": "2026-01-15T13:19:45Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_787",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2097342",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2097342",
+      "contentSha256": "aa0bba7ba3c0ac9693b5c591105736009f99fd149fec5cd0a0b878b7aee675ce"
+    },
     "en-Episode_79-814.json": {
       "locale": "en",
       "title": "Episode 79",
@@ -13332,6 +13502,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2091211",
       "contentSha256": "1adacc533187501c94f318c6bd1c151bcedd7b42c2717a5439a458d150dd0f60"
     },
+    "en-Episode_799.json": {
+      "locale": "en",
+      "title": "Episode 799",
+      "revision": 2021392,
+      "revisionDate": "2024-08-24T05:41:13Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_799",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021392",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021392",
+      "contentSha256": "93466c6152d11264ffa9650e2e81bee77e2f58793d38cad252526b15590da72f"
+    },
     "en-Episode_8.json": {
       "locale": "en",
       "title": "Episode 8",
@@ -13351,6 +13531,46 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2053956",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2053956",
       "contentSha256": "28f3042407dc98d05f5547aa12da92ee52467307c4472718e8dfefecaae80aaa"
+    },
+    "en-Episode_800.json": {
+      "locale": "en",
+      "title": "Episode 800",
+      "revision": 2008245,
+      "revisionDate": "2024-06-17T18:28:43Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_800",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2008245",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2008245",
+      "contentSha256": "fd4dfba9e64d46a2b3f0be171c4c4788074a1de07c7f1c9900e3d5fcc1079d64"
+    },
+    "en-Episode_801.json": {
+      "locale": "en",
+      "title": "Episode 801",
+      "revision": 2137071,
+      "revisionDate": "2026-11-04T00:03:52Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_801",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2137071",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2137071",
+      "contentSha256": "2c0fb46e2bc472c206ff9d8abb390f03537cb1b8df79de68c451680be556ee01"
+    },
+    "en-Episode_802.json": {
+      "locale": "en",
+      "title": "Episode 802",
+      "revision": 1976243,
+      "revisionDate": "2023-12-02T02:33:41Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_802",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1976243",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1976243",
+      "contentSha256": "6ccd40f365684d19f6a3494441a2b984fcbe4a051d36b02bb5f50a2d506e0f34"
+    },
+    "en-Episode_803.json": {
+      "locale": "en",
+      "title": "Episode 803",
+      "revision": 2018694,
+      "revisionDate": "2024-08-14T04:56:31Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_803",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2018694",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018694",
+      "contentSha256": "ce148e432533ca2a8bfb790cc0a440fea7eccadc31a61b9f79573c5f9565678d"
     },
     "en-Episode_804-821.json": {
       "locale": "en",
@@ -13412,6 +13632,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1976251",
       "contentSha256": "d3cd8446d3a638911dce36ca864aec3fb848f49b854c04d511b1c8ff70f3e344"
     },
+    "en-Episode_810.json": {
+      "locale": "en",
+      "title": "Episode 810",
+      "revision": 2021394,
+      "revisionDate": "2024-08-24T05:41:20Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_810",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021394",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021394",
+      "contentSha256": "a20823a05e00b816290d7db0677b8327dab7c73e2c0b09d133ea883068177431"
+    },
     "en-Episode_811-821.json": {
       "locale": "en",
       "title": "Episode 811",
@@ -13441,6 +13671,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1983706",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1983706",
       "contentSha256": "1bccd785a89536c379d2fa05f581c893a61aa24df0190d6bf702d11139108f1d"
+    },
+    "en-Episode_814.json": {
+      "locale": "en",
+      "title": "Episode 814",
+      "revision": 1976256,
+      "revisionDate": "2023-12-02T02:39:55Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_814",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1976256",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1976256",
+      "contentSha256": "520609c6fd775d9ad49a7c24290e2611e9ecd091cba16895d8f15b07adba35a9"
     },
     "en-Episode_815-821.json": {
       "locale": "en",
@@ -13532,6 +13772,26 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2006137",
       "contentSha256": "f08fbb47090d077ddd5a52b3a54eaa5f736dcb380edd8304d4b0731316f6f877"
     },
+    "en-Episode_820.json": {
+      "locale": "en",
+      "title": "Episode 820",
+      "revision": 2021396,
+      "revisionDate": "2024-08-24T05:41:24Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_820",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021396",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021396",
+      "contentSha256": "7d7f39d2ae48c2f70a7642f76311cc8e3643bbd5a2cf657b30ca63597bb531b4"
+    },
+    "en-Episode_821.json": {
+      "locale": "en",
+      "title": "Episode 821",
+      "revision": 2021397,
+      "revisionDate": "2024-08-24T05:41:26Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_821",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021397",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021397",
+      "contentSha256": "dd20b3befe4e03fb7592abf8ee7582bbba6ec2dcd585c0454722133dfb900b73"
+    },
     "en-Episode_822.json": {
       "locale": "en",
       "title": "Episode 822",
@@ -13581,6 +13841,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2015383",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2015383",
       "contentSha256": "00bcc4047ae22c1268874745acfd976b3caba03e79641c974717194f5a2aef1c"
+    },
+    "en-Episode_826.json": {
+      "locale": "en",
+      "title": "Episode 826",
+      "revision": 2097340,
+      "revisionDate": "2026-01-15T13:12:35Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_826",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2097340",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2097340",
+      "contentSha256": "671e5121ec9c20ad7daec300776749ce6380b31519d9e66eeb65143712765996"
     },
     "en-Episode_827-821.json": {
       "locale": "en",
@@ -13742,6 +14012,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2034118",
       "contentSha256": "0b0201b79bf7956279bd4e9a9a449f84271efecf8119fca6d18bd6280f13bca5"
     },
+    "en-Episode_839.json": {
+      "locale": "en",
+      "title": "Episode 839",
+      "revision": 2000739,
+      "revisionDate": "2024-04-30T14:21:00Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_839",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2000739",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2000739",
+      "contentSha256": "288ba2fdccd242b7835502b5badcd0192d7ab4e796899537ddc042e1bc905b38"
+    },
     "en-Episode_84.json": {
       "locale": "en",
       "title": "Episode 84",
@@ -13811,6 +14091,26 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021401",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021401",
       "contentSha256": "f5f8b502cdba47481bba435a4bf038c2a746c8d75f413cd9fdf16f2003e4440b"
+    },
+    "en-Episode_847.json": {
+      "locale": "en",
+      "title": "Episode 847",
+      "revision": 2124393,
+      "revisionDate": "2026-07-04T14:40:05Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_847",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2124393",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2124393",
+      "contentSha256": "d3b30a0a654007461bbf64a75e6d1f2d60db435ddba32b9868a918945b36af71"
+    },
+    "en-Episode_848.json": {
+      "locale": "en",
+      "title": "Episode 848",
+      "revision": 2138051,
+      "revisionDate": "2026-11-20T23:31:43Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_848",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2138051",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2138051",
+      "contentSha256": "22d34057c59014a01c654076d5b862a77b432c3019e5d0cf0bc096c449d2456d"
     },
     "en-Episode_849-821.json": {
       "locale": "en",
@@ -13882,6 +14182,46 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1983717",
       "contentSha256": "643268d177e33b8eebf6f03f19ac306641e85d6f0811de28b3e9adff0d36af36"
     },
+    "en-Episode_856.json": {
+      "locale": "en",
+      "title": "Episode 856",
+      "revision": 2021402,
+      "revisionDate": "2024-08-24T05:41:37Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_856",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021402",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021402",
+      "contentSha256": "db7f45dd805d3acb544251bf3463ddcd4d0ed5debfd0444caa86974c4c76ee49"
+    },
+    "en-Episode_857.json": {
+      "locale": "en",
+      "title": "Episode 857",
+      "revision": 2021403,
+      "revisionDate": "2024-08-24T05:41:39Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_857",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021403",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021403",
+      "contentSha256": "d987aefe55d019c7ca0c906b6ca8ad10e1f33c6b981533738ae00a99b7b35971"
+    },
+    "en-Episode_858.json": {
+      "locale": "en",
+      "title": "Episode 858",
+      "revision": 2138349,
+      "revisionDate": "2026-11-24T17:48:55Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_858",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2138349",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2138349",
+      "contentSha256": "bcec7b6a82d6071e28fb99ca50ca132264958add0febe7be40822d22a7446437"
+    },
+    "en-Episode_859.json": {
+      "locale": "en",
+      "title": "Episode 859",
+      "revision": 1976302,
+      "revisionDate": "2023-12-02T03:03:06Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_859",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1976302",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1976302",
+      "contentSha256": "4da5aa74bdefa6d7b1961b9b7303cb2a9e7a434e3b8c066a6cb8b73b755604de"
+    },
     "en-Episode_86-814.json": {
       "locale": "en",
       "title": "Episode 86",
@@ -13931,6 +14271,26 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2018696",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018696",
       "contentSha256": "19f6886daa1e30ff3a04912b0385c5593c89bbab743586ee7cd4cf0c858c0d84"
+    },
+    "en-Episode_863.json": {
+      "locale": "en",
+      "title": "Episode 863",
+      "revision": 1976306,
+      "revisionDate": "2023-12-02T03:05:24Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_863",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1976306",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1976306",
+      "contentSha256": "01218666f3887dd309a5ad088bf464e812381818d4031a27576b30c8fb8165b6"
+    },
+    "en-Episode_864.json": {
+      "locale": "en",
+      "title": "Episode 864",
+      "revision": 1976307,
+      "revisionDate": "2023-12-02T03:05:49Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_864",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1976307",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1976307",
+      "contentSha256": "72e416c9b8fc881c1ed6f633f6de4ee1500f4dfc2399da6ff8fe466f8d7d11b4"
     },
     "en-Episode_865.json": {
       "locale": "en",
@@ -14021,6 +14381,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1976316",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1976316",
       "contentSha256": "76810d77e78ce40447d242184dbc3ec7faa2ee9e2ec26e68f5ecc1acca65fe3b"
+    },
+    "en-Episode_874.json": {
+      "locale": "en",
+      "title": "Episode 874",
+      "revision": 2137679,
+      "revisionDate": "2026-11-14T13:54:27Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_874",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2137679",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2137679",
+      "contentSha256": "004ea930ad318ea3b11e7ae358cb5e24cd0f51ce426f77b6b6f89cb1946bdda5"
     },
     "en-Episode_875.json": {
       "locale": "en",
@@ -15041,6 +15411,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2068690",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2068690",
       "contentSha256": "07191df36cc33cee2fbc4af32d4b0eb521bd90eb5d0cb732af83a4b31a07ac48"
+    },
+    "en-Episode_997.json": {
+      "locale": "en",
+      "title": "Episode 997",
+      "revision": 2123978,
+      "revisionDate": "2026-07-02T15:29:33Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_997",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2123978",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2123978",
+      "contentSha256": "50798af6b34d6bb27442582326091489cec4a59b47115343409c7da2740c4250"
     },
     "en-Episode_998.json": {
       "locale": "en",
