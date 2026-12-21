@@ -1153,6 +1153,10 @@ export const wholeCake: OnePieceSaga = {
         // ch 865 / ep 835: Sanji breaks it.
         { episode: 834, chapter: 864, value: 'captured' },
         { episode: 835, chapter: 865, value: 'alive' },
+        // Ch 871 / ep 842: held in Galette's bonds on the roof (#1554); the
+        // alliance flies off as the chateau falls in ch 872, told in ep 843.
+        { episode: 842, chapter: 871, value: 'captured' },
+        { episode: 843, chapter: 872, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1330,9 +1334,10 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [
         { episode: 796, value: 'alive' },
-        // Episode 1093 shows Kuzan freezing Cracker with Chocolat Town, from
-        // the cover story of chapter 1063; the story never thaws him.
-        { episode: 1093, chapter: 1063, value: 'unknown' },
+        // Episode 1093 shows Kuzan freezing Cracker with Chocolat Town. The
+        // cover story names Kuzan and Van Augur as the raiders in chapter
+        // 1064 (#2136); the story never thaws him.
+        { episode: 1093, chapter: 1064, value: 'unknown' },
       ],
       affiliation: [
         { episode: 796, factions: ['big-mom-pirates'], value: SWEET_COMMANDER },

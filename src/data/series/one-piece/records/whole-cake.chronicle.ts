@@ -29,14 +29,14 @@ export const JUST_THIS_ONCE = {
 } satisfies Dated<Story>
 
 /** Flampe’s needle and Katakuri’s answer: Flampe, Katakuri. */
-const NO_LONGER_HER_BROTHER = {
+const A_MANS_DUEL = {
   episode: 868,
   chapter: 893,
   value: {
-    title: { it: 'Non è più il fratellone', en: 'No longer her big brother' },
+    title: { it: 'Un duello tra uomini', en: 'A man’s duel' },
     body: {
-      it: 'Quando [[monkey-d-luffy|Rufy]] si rialza ancora, Flambè gli spara un ago dieci volte più forte. Lui lo schiva ma cade, e le loro risate arrivano a Katakuri. Lei, sicura che venga a lodarla, gli dice fiera che l’ago è merito suo. Lui invece si pianta l’arma nella pancia, nello stesso punto in cui ha colpito Rufy, si abbassa la sciarpa e le urla di non immischiarsi in un duello tra uomini. L’adorazione di lei si trasforma in disprezzo in un attimo: gli deride la bocca, ordina ai seguaci di scattare foto da diffondere in tutta Totto Land e giura che quello non è più suo fratello. Poi Rufy e Katakuri si trovano d’accordo sul fatto che il pubblico fa troppo rumore, e un’ondata di Haki del Re Conquistatore stende lei e i suoi seguaci.',
-      en: 'When [[monkey-d-luffy|Luffy]] gets up yet again, Flampe fires a needle ten times stronger. He dodges it but falls anyway, and Katakuri hears them laughing. Sure that he is coming to praise her, she proudly tells him the needle was her doing. Instead he drives his own weapon into his belly, in the same place he struck Luffy, pulls down his scarf and shouts at her not to meddle in a man’s fight. Her adoration turns to contempt in an instant: she mocks his mouth, orders her followers to take photos to spread all over Totto Land and declares he is no longer her brother. Then Luffy and Katakuri agree that the crowd is too loud, and a wave of Conqueror’s Haki knocks her and her followers out.',
+      it: 'Quando [[monkey-d-luffy|Rufy]] si rialza ancora, Flambè gli spara un altro ago. Lui lo schiva ma cade, e le loro risate arrivano a Katakuri. Lei è sicura che stia venendo a lodarla. Lui invece si pianta l’arma nel fianco, nello stesso punto in cui ha colpito Rufy, si abbassa la sciarpa e le urla di non immischiarsi in un duello tra uomini. L’adorazione di lei si trasforma in disprezzo in un attimo: gli deride la bocca e ordina ai seguaci di scattare foto da diffondere in tutta Totto Land. Poi Rufy e Katakuri si trovano d’accordo sul fatto che il pubblico fa troppo rumore, e un’ondata di Haki del Re Conquistatore stende lei e i suoi seguaci.',
+      en: 'When [[monkey-d-luffy|Luffy]] gets up yet again, Flampe fires another needle. He dodges it but falls anyway, and Katakuri hears them laughing. She is sure he is coming to praise her. Instead he drives his own weapon into his side, in the same place he struck Luffy, pulls down his scarf and shouts at her not to meddle in a man’s fight. Her adoration turns to contempt in an instant: she mocks his mouth and orders her followers to take photos to spread all over Totto Land. Then Luffy and Katakuri agree that the crowd is too loud, and a wave of Conqueror’s Haki knocks her and her followers out.',
     },
   },
 } satisfies Dated<Story>
@@ -617,7 +617,7 @@ export const wholeCakeChronicles = {
         },
       },
     },
-    NO_LONGER_HER_BROTHER,
+    A_MANS_DUEL,
   ],
   'randolph': [
     {
@@ -973,8 +973,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Una striscia di pellicola', en: 'A strip of film' },
         body: {
-          it: 'Pudding continua a prendere in giro [[sanji|Sanji]] davanti a [[vinsmoke-reiju|Reiju]], il suo viso gonfio e la sua proposta. Ma Reiju si sta indebolendo per la ferita alla gamba, e alle nozze deve esserci. Così Pudding le infila una mano nella testa e ne tira fuori i ricordi come una striscia di pellicola. Taglia il loro incontro e ci monta il ricordo di un soldato colpito da un proiettile vagante, perché nessuno venga a sapere che cosa è successo. Poi rimette su il suo viso dolce e fa portare Reiju in infermeria.',
-          en: 'Pudding goes on mocking [[sanji|Sanji]] in front of [[vinsmoke-reiju|Reiju]], his swollen face and his proposal. But Reiju is growing weak from the wound in her leg, and she has to be at the wedding. So Pudding reaches into her head and pulls her memories out as a strip of film. She cuts out their meeting and splices in a soldier’s memory of being hit by a stray bullet, so that nobody will learn what happened. Then she puts her sweet face back on and has Reiju taken to the infirmary.',
+          it: 'Pudding continua a prendere in giro [[sanji|Sanji]] davanti a [[vinsmoke-reiju|Reiju]], il suo viso gonfio e la sua proposta. Ma Reiju si sta indebolendo per la ferita, e alle nozze deve esserci. Così Pudding le infila una mano nella testa e ne tira fuori i ricordi come una striscia di pellicola. Taglia il loro incontro e ci monta il ricordo di un soldato colpito da un proiettile vagante, perché nessuno venga a sapere che cosa è successo. Poi rimette su il suo viso dolce e fa portare Reiju in infermeria.',
+          en: 'Pudding goes on mocking [[sanji|Sanji]] in front of [[vinsmoke-reiju|Reiju]], his swollen face and his proposal. But Reiju is growing weak from her wound, and she has to be at the wedding. So Pudding reaches into her head and pulls her memories out as a strip of film. She cuts out their meeting and splices in a soldier’s memory of being hit by a stray bullet, so that nobody will learn what happened. Then she puts her sweet face back on and has Reiju taken to the infirmary.',
         },
       },
     },
@@ -1057,8 +1057,8 @@ export const wholeCakeChronicles = {
           en: 'A prisoner of Blackbeard',
         },
         body: {
-          it: 'In una cella a bordo di una delle navi dei Pirati di Barbanera, Pudding è prigioniera. L’hanno portata via da Totto Land [[kuzan|Kuzan]] e [[van-augur|Van Ooger]]. Fuori la nave è sotto l’attacco della ciurma di [[trafalgar-law|Law]], venuta per [[marshall-d-teach|Barbanera]], ma i pirati che la sorvegliano restano calmi. Sono sicuri che il loro capitano vincerà.',
-          en: 'In a cell aboard one of the Blackbeard Pirates’ ships, Pudding is a prisoner. [[kuzan|Kuzan]] and [[van-augur|Van Augur]] took her away from Totto Land. Outside, the ship is under attack from [[trafalgar-law|Law]]’s crew, who have come for [[marshall-d-teach|Blackbeard]], but the pirates guarding her stay calm. They are sure their captain will win.',
+          it: 'In una cella a bordo di una delle navi dei Pirati di Barbanera, Pudding è prigioniera. L’hanno portata via da Totto Land [[kuzan|Kuzan]] e [[van-augur|Van Ooger]]. Fuori la nave è sotto l’attacco della ciurma di [[trafalgar-law|Law]], caduta in un’imboscata di [[marshall-d-teach|Barbanera]], ma i pirati che la sorvegliano restano calmi. Sono sicuri che il loro capitano vincerà.',
+          en: 'In a cell aboard one of the Blackbeard Pirates’ ships, Pudding is a prisoner. [[kuzan|Kuzan]] and [[van-augur|Van Augur]] took her away from Totto Land. Outside, the ship is under attack from [[trafalgar-law|Law]]’s crew, whom [[marshall-d-teach|Blackbeard]] ambushed, but the pirates guarding her stay calm. They are sure their captain will win.',
         },
       },
     },
@@ -1109,6 +1109,17 @@ export const wholeCakeChronicles = {
       },
     },
     {
+      episode: 849,
+      chapter: 877,
+      value: {
+        title: { it: 'La vergine di caramella', en: 'The candy maiden' },
+        body: {
+          it: 'Sulla Thousand Sunny, [[brook|Brook]] e [[tony-tony-chopper|Chopper]] sono tornati a riprendersi la nave dai Pirati di Big Mom. Perospero aveva offerto loro di fuggire, e loro hanno rifiutato, così li ricopre di caramella: quando li avrà avvolti, dice, penetrerà dentro di loro e li trasformerà in caramella. Poi i Cappello di Paglia risalgono a bordo di corsa, ancora inseguiti da [[charlotte-linlin|Big Mom]]. Perospero scaglia contro di loro una vergine di ferro di caramella irta di punte, ma [[monkey-d-luffy|Rufy]] la manda in pezzi con un pugno infuocato.',
+          en: 'On the Thousand Sunny, [[brook|Brook]] and [[tony-tony-chopper|Chopper]] have come back to take their ship from the Big Mom Pirates. Perospero offered them a chance to run, and they refused, so he covers them in candy: once it closes over them, he says, it will seep in and turn them into candy too. Then the Straw Hats come running back aboard, still chased by [[charlotte-linlin|Big Mom]]. Perospero sends a candy iron maiden full of spikes at them, but [[monkey-d-luffy|Luffy]] smashes it with a burning punch.',
+        },
+      },
+    },
+    {
       episode: 850,
       chapter: 878,
       value: {
@@ -1131,7 +1142,7 @@ export const wholeCakeChronicles = {
       },
     },
     {
-      episode: 863,
+      episode: 864,
       chapter: 890,
       value: {
         title: { it: 'Se lo ricorda', en: 'She remembers' },
@@ -1183,8 +1194,8 @@ export const wholeCakeChronicles = {
           en: 'What an Emperor’s crew means',
         },
         body: {
-          it: 'Al cancello del castello di [[kaido|Kaido]], [[charlotte-linlin|Big Mom]] tiene [[marco|Marco]] per il collo, e Perospero tende un arco di caramella per colpirlo. Prima che possa scoccare, [[carrot|Carrot]] e [[wanda|Wanda]] gli piombano addosso sotto la luna piena. Carrot, ancora in lutto per [[pedro|Pedro]], gli dà la colpa della sua morte. Perospero le seppellisce nella caramella e le schiaccia, poi si siede su una roccia sopra le due mink sconfitte. Combattere con la ciurma di Kaido non gli piace, dice, ma mostrerà alle giovani che cosa voglia dire far parte di quella di un Imperatore.',
-          en: 'At the gate of [[kaido|Kaido]]’s castle, [[charlotte-linlin|Big Mom]] holds [[marco|Marco]] by the neck, and Perospero draws a bow of candy to shoot him. Before he can fire, [[carrot|Carrot]] and [[wanda|Wanda]] fly at him under the full moon. Carrot, still grieving for [[pedro|Pedro]], blames him for his death. Perospero buries them in candy and crushes them, and afterwards sits on a rock above the two defeated minks. He has no love for working with Kaido’s crew, he tells them, but he will show the young ones what it means to be part of an Emperor’s.',
+          it: 'Al cancello del castello di [[kaido|Kaido]], [[charlotte-linlin|Big Mom]] tiene [[marco|Marco]] per il collo, e Perospero tende un arco di caramella per colpirlo. Prima che possa scoccare, [[carrot|Carrot]] e [[wanda|Wanda]] gli piombano addosso sotto la luna piena. Carrot, ancora in lutto per [[pedro|Pedro]], gli dà la colpa della sua morte. Perospero le sconfigge entrambe, poi si siede su una roccia sopra le due mink sconfitte. Combattere con la ciurma di Kaido non gli piace, dice, ma mostrerà alle giovani che cosa voglia dire far parte di quella di un Imperatore.',
+          en: 'At the gate of [[kaido|Kaido]]’s castle, [[charlotte-linlin|Big Mom]] holds [[marco|Marco]] by the neck, and Perospero draws a bow of candy to shoot him. Before he can fire, [[carrot|Carrot]] and [[wanda|Wanda]] fly at him under the full moon. Carrot, still grieving for [[pedro|Pedro]], blames him for his death. Perospero beats them both, and afterwards sits on a rock above the two defeated minks. He has no love for working with Kaido’s crew, he tells them, but he will show the young ones what it means to be part of an Emperor’s.',
         },
       },
     },
@@ -1194,8 +1205,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Torna la luna', en: 'The moon comes back' },
         body: {
-          it: 'Fuori dallo Skull Dome di Onigashima, [[nekomamushi|Gatto-vipera]] si avventa su Perospero nella sua forma sotto la luna, giurando di vendicare [[pedro|Pedro]], e lo sbalza fuori dalla cupola. Il loro scontro si trascina sotto il cielo. Quando la luna torna a splendere da dietro le nuvole, Gatto-vipera colpisce con lo stile a una spada di [[kozuki-oden|Oden]], e il colpo manda in pezzi il braccio di caramella di Perospero e lo mette fuori combattimento.',
-          en: 'Outside the Skull Dome on Onigashima, [[nekomamushi|Nekomamushi]] comes for Perospero in his moonlit form, swearing to avenge [[pedro|Pedro]], and knocks him out of the dome. Their fight drags on under the sky. When the moon shines out again from behind the clouds, Nekomamushi strikes with the one-sword style of [[kozuki-oden|Oden]], and the blow shatters Perospero’s candy arm and knocks him out.',
+          it: 'Dentro lo Skull Dome di Onigashima, [[nekomamushi|Gatto-vipera]] si avventa su Perospero, giurando di vendicare [[pedro|Pedro]], e lo sbalza fuori dalla cupola. Fuori, sotto la luna piena, Gatto-vipera assume la sua forma lunare, e lo scontro tra i due si trascina. Quando la luna torna a splendere da dietro le nuvole, Gatto-vipera colpisce con lo stile a una spada di [[kozuki-oden|Oden]], e il colpo mette Perospero fuori combattimento.',
+          en: 'Inside the Skull Dome on Onigashima, [[nekomamushi|Nekomamushi]] comes for Perospero, swearing to avenge [[pedro|Pedro]], and knocks him out of the dome. Outside, under the full moon, Nekomamushi takes his moonlit form, and the fight between them drags on. When the moon shines out again from behind the clouds, Nekomamushi strikes with the one-sword style of [[kozuki-oden|Oden]], and the blow knocks Perospero out.',
         },
       },
     },
@@ -1210,8 +1221,8 @@ export const wholeCakeChronicles = {
           en: 'Into the Seducing Woods',
         },
         body: {
-          it: 'Cracker è il decimo figlio di [[charlotte-linlin|Big Mom]] e uno dei tre Sweet Commander della sua ciurma, un uomo massiccio. Nella Foresta della Seduzione [[monkey-d-luffy|Rufy]] e [[nami|Nami]] hanno trovato un uomo sepolto fino al collo. Cracker viene a prenderli tutti e tre. Al suo passaggio gli homie della foresta si ritraggono per la paura.',
-          en: 'Cracker is [[charlotte-linlin|Big Mom]]’s tenth son and one of the three Sweet Commanders of her crew, a hulking man. In the Seducing Woods, [[monkey-d-luffy|Luffy]] and [[nami|Nami]] have found a man buried up to his neck in the ground. Cracker comes for the three of them. The homies of the forest shrink back in fear as he passes.',
+          it: 'Cracker è il decimo figlio di [[charlotte-linlin|Big Mom]] e uno dei tre Sweet Commander della sua ciurma, un uomo massiccio. Nella Foresta della Seduzione [[monkey-d-luffy|Rufy]] e [[nami|Nami]] hanno trovato un uomo sepolto fino al collo. Cracker viene a prenderli tutti e tre.',
+          en: 'Cracker is [[charlotte-linlin|Big Mom]]’s tenth son and one of the three Sweet Commanders of her crew, a hulking man. In the Seducing Woods, [[monkey-d-luffy|Luffy]] and [[nami|Nami]] have found a man buried up to his neck in the ground. Cracker comes for the three of them.',
         },
       },
     },
@@ -1221,8 +1232,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Pretzel', en: 'Pretzel' },
         body: {
-          it: 'Big Mom ha mandato Cracker perché [[monkey-d-luffy|Rufy]] ha sconfitto [[donquixote-doflamingo|Do Flamingo]], e con i Vinsmoke in arrivo l’indomani non c’è tempo da perdere. Sta per decapitare [[pound|Pound]], con il permesso di sua madre, quando Rufy gli allontana il braccio con un calcio. Cracker si tocca gli arti e questi si moltiplicano, e ogni nuova mano regge una spada o uno scudo. La sua spada, Pretzel, non ha uguali, dice. Un affondo rotante sfonda l’Haki di Rufy e lo scaraventa attraverso la foresta. Già una volta Big Mom lo aveva mandato con una flotta a schiacciare [[urouge|Urouge]], e lui lo aveva fatto.',
-          en: 'Big Mom has sent Cracker because [[monkey-d-luffy|Luffy]] beat [[donquixote-doflamingo|Doflamingo]], and with the Vinsmokes arriving tomorrow there is no time to play. He is about to behead [[pound|Pound]], with his mother’s blessing, when Luffy kicks his arm away. Cracker taps his own limbs and they multiply, each new hand holding a sword or a shield. His sword, Pretzel, has no equal, he says. A spinning thrust breaks through Luffy’s Haki and sends him flying through the forest. Once before, Big Mom sent him out with a fleet to crush [[urouge|Urouge]], and he did.',
+          it: '[[charlotte-linlin|Big Mom]] ha mandato Cracker perché [[monkey-d-luffy|Rufy]] ha sconfitto [[donquixote-doflamingo|Do Flamingo]], e con i Vinsmoke in arrivo l’indomani non c’è tempo da perdere. Sta per uccidere [[pound|Pound]], con il permesso di sua madre, quando Rufy gli allontana il braccio con un calcio. Cracker si tocca gli arti e questi si moltiplicano, e ogni nuova mano regge una spada o uno scudo. La sua spada, Pretzel, non ha uguali, dice. Un affondo rivestito di Haki sfonda l’Haki di Rufy e lo scaraventa attraverso la foresta. Già una volta Big Mom lo aveva mandato contro [[urouge|Urouge]], e lui lo aveva schiacciato.',
+          en: '[[charlotte-linlin|Big Mom]] has sent Cracker because [[monkey-d-luffy|Luffy]] beat [[donquixote-doflamingo|Doflamingo]], and with the Vinsmokes arriving tomorrow there is no time to play. He is about to kill [[pound|Pound]], with his mother’s blessing, when Luffy kicks his arm away. Cracker taps his own limbs and they multiply, each new hand holding a sword or a shield. His sword, Pretzel, has no equal, he says. A Haki-coated thrust breaks through Luffy’s own Haki and sends him flying through the forest. Once before, Big Mom sent him after [[urouge|Urouge]], and he crushed him.',
         },
       },
     },
@@ -1235,8 +1246,8 @@ export const wholeCakeChronicles = {
           en: 'The man inside the armour',
         },
         body: {
-          it: 'Cracker blocca [[monkey-d-luffy|Rufy]] sotto i suoi scudi e gli dice che, se anche arrivasse da Sanji, Sanji respingerebbe il suo vecchio capitano per vivere da reale. Furioso, Rufy sfonda la sua difesa con il Gear Fourth e lo fa sanguinare. Poi il suo pugno manda in pezzi Pretzel e con lei l’intero corpo di Cracker, e dal guscio rotto si sporge un uomo più piccolo che gli ferisce il braccio. È il vero Cracker. Il gigante era un’armatura di biscotto fatta con il suo potere, e lui può farne quante vuole. Intorno a lui si alzano soldati di biscotto.',
-          en: 'Cracker pins [[monkey-d-luffy|Luffy]] under his shields and tells him that, if he reached Sanji, Sanji would turn his old captain away to live as a royal. Furious, Luffy breaks through with Gear Fourth and draws blood. Then his fist shatters Pretzel and Cracker’s whole body with it, and from inside the broken shell a smaller man leans out and cuts Luffy’s arm. That is the real Cracker. The giant was a suit of biscuit he made with his power, and he can make as many as he likes. Biscuit soldiers rise around him.',
+          it: 'Cracker blocca [[monkey-d-luffy|Rufy]] sotto i suoi scudi e gli dice che, se anche arrivasse da [[sanji|Sanji]], Sanji respingerebbe il suo vecchio capitano per vivere da reale. Furioso, Rufy sfonda la sua difesa con il Gear Fourth, e Cracker sembra sanguinare. Poi il suo pugno manda in pezzi Pretzel e con lei l’intero corpo di Cracker, e dal guscio rotto si sporge un uomo più piccolo che gli ferisce il braccio. È il vero Cracker. Il gigante era un’armatura di biscotto fatta con il suo potere, e lui può farne quante vuole. Intorno a lui si alzano soldati di biscotto.',
+          en: 'Cracker pins [[monkey-d-luffy|Luffy]] under his shields and tells him that, if he reached [[sanji|Sanji]], Sanji would turn his old captain away to live as a royal. Furious, Luffy breaks through with Gear Fourth, and Cracker seems to bleed. Then his fist shatters Pretzel and Cracker’s whole body with it, and from inside the broken shell a smaller man leans out and cuts Luffy’s arm. That is the real Cracker. The giant was a suit of biscuit he made with his power, and he can make as many as he likes. Biscuit soldiers rise around him.',
         },
       },
     },
@@ -1253,12 +1264,12 @@ export const wholeCakeChronicles = {
     },
     {
       episode: 1093,
-      chapter: 1063,
+      chapter: 1064,
       value: {
         title: { it: 'Congelato con la città', en: 'Frozen with the town' },
         body: {
-          it: 'Qualche giorno dopo la sua sconfitta Cracker è guarito, e si trova a Chocolat Town, su Cacao Island, quando due membri dei Pirati di Barbanera vengono a prendere sua sorella [[charlotte-pudding|Pudding]]: [[kuzan|Kuzan]] e [[van-augur|Van Ooger]]. Cracker combatte per impedire che la portino via. Non ci riesce. Kuzan lo congela, e con lui l’intera città, e i due pirati si portano via Pudding.',
-          en: 'Some days after his defeat, Cracker has healed, and he is in Chocolat Town on Cacao Island when two of the Blackbeard Pirates come for his sister [[charlotte-pudding|Pudding]]: [[kuzan|Kuzan]] and [[van-augur|Van Augur]]. Cracker fights to stop them from taking her. He cannot. Kuzan freezes him solid, and the whole town with him, and the two pirates carry Pudding away.',
+          it: 'Qualche giorno dopo la sua sconfitta Cracker, ancora convalescente, si trova a Chocolat Town, su Cacao Island, quando due membri dei Pirati di Barbanera vengono a prendere sua sorella [[charlotte-pudding|Pudding]]: [[kuzan|Kuzan]] e [[van-augur|Van Ooger]]. Cracker combatte per impedire che la portino via. Non ci riesce. Kuzan lo congela, e con lui l’intera città, e i due pirati si portano via Pudding.',
+          en: 'Some days after his defeat, Cracker, still recovering, is in Chocolat Town on Cacao Island when two of the Blackbeard Pirates come for his sister [[charlotte-pudding|Pudding]]: [[kuzan|Kuzan]] and [[van-augur|Van Augur]]. Cracker fights to stop them from taking her. He cannot. Kuzan freezes him solid, and the whole town with him, and the two pirates carry Pudding away.',
         },
       },
     },
@@ -1270,8 +1281,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La spada che gli lancia', en: 'The sword he throws' },
         body: {
-          it: 'Judge entra nella stanza dove Sanji siede con [[vinsmoke-reiju|Reiju]] e saluta il figlio che non vede da anni. Sanji si rifiuta di chiamarlo padre. Judge gli chiede che cosa abbia fatto a [[vinsmoke-yonji|Yonji]], forte com’è suo fratello, e Sanji risponde che evidentemente lui è più forte. Allora la sistemeranno fuori, dice Judge, con la forza. Davanti ai soldati accorsi a guardare, Sanji para la lancia con una gamba indurita dall’Haki, e Judge resta sorpreso. Gli lancia una spada: da bambino lo ha addestrato a usarla. Sanji la rifiuta. Le sue mani servono per cucinare.',
-          en: 'Judge walks into the room where Sanji sits with [[vinsmoke-reiju|Reiju]] and greets the son he has not seen in years. Sanji refuses to call him father. Judge asks what he did to [[vinsmoke-yonji|Yonji]], strong as his brother is, and Sanji answers that he must simply be stronger. Then they will settle it outside, Judge says, by force. In front of the soldiers who run to watch, Sanji blocks the spear with a leg hardened by Haki, and Judge is taken aback. He throws him a sword: he trained him with one as a boy. Sanji refuses it. His hands are for cooking.',
+          it: 'Judge entra nella stanza dove [[sanji|Sanji]] siede con [[vinsmoke-reiju|Reiju]] e saluta il figlio che non vede da anni. Sanji si rifiuta di chiamarlo padre. Judge gli chiede che cosa abbia fatto a [[vinsmoke-yonji|Yonji]], forte com’è suo fratello, e Sanji risponde che evidentemente lui è più forte. Allora la sistemeranno fuori, dice Judge, con la forza. Davanti ai soldati accorsi a guardare, Sanji para la lancia con una gamba indurita dall’Haki, e Judge resta sorpreso. Gli lancia una spada: da bambino lo ha addestrato a usarla. Sanji la rifiuta. Le sue mani servono per cucinare.',
+          en: 'Judge walks into the room where [[sanji|Sanji]] sits with [[vinsmoke-reiju|Reiju]] and greets the son he has not seen in years. Sanji refuses to call him father. Judge asks what he did to [[vinsmoke-yonji|Yonji]], strong as his brother is, and Sanji answers that he must simply be stronger. Then they will settle it outside, Judge says, by force. In front of the soldiers who run to watch, Sanji blocks the spear with a leg hardened by Haki, and Judge is taken aback. He throws him a sword: he trained him with one as a boy. Sanji refuses it. His hands are for cooking.',
         },
       },
     },
@@ -1281,8 +1292,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Un figlio mai voluto', en: 'A son he never wanted' },
         body: {
-          it: 'Dopo il duello Judge entra nella stanza dove [[vinsmoke-reiju|Reiju]] sta curando Sanji. I suoi soldati, dice, sono addestrati a morire per i loro comandanti in qualunque momento. Sanji gli chiede perché non li usi per conquistare il North Blue, e Judge risponde che l’alleanza con [[charlotte-linlin|Big Mom]] renderà certo quel sogno, e che a suggellarla serve un matrimonio. Non voleva consegnarle uno dei suoi preziosi figli, così è andato a cercare quello che aveva buttato via. Sanji non l’ha mai considerato davvero un figlio. Poi Reiju chiude due manette d’oro ai polsi di Sanji. Esploderanno se prova a scappare, dice Judge, e le chiavi le ha solo Big Mom.',
-          en: 'After the duel, Judge comes into the room where [[vinsmoke-reiju|Reiju]] is treating Sanji. His soldiers, he says, are trained to die for their commanders at a moment’s notice. Sanji asks why he does not use them to conquer the North Blue, and Judge answers that the alliance with [[charlotte-linlin|Big Mom]] will make that dream certain, and a marriage seals it. He would not hand one of his precious sons to her, so he went after the son he had thrown away. He has never truly thought of Sanji as a son. Then Reiju locks golden cuffs on Sanji’s wrists. They will explode if he runs, Judge says, and only Big Mom holds the keys.',
+          it: 'Dopo il duello Judge entra nella stanza dove [[vinsmoke-reiju|Reiju]] sta curando [[sanji|Sanji]]. I suoi soldati, dice, sono addestrati a morire per i loro comandanti in qualunque momento. Sanji gli chiede perché non li usi per conquistare il North Blue, e Judge risponde che l’alleanza con [[charlotte-linlin|Big Mom]] renderà certo quel sogno, e che a suggellarla serve un matrimonio. Non voleva consegnarle uno dei suoi preziosi figli, così è andato a cercare quello che aveva buttato via. Judge non ha mai considerato davvero Sanji un figlio. Poi Reiju chiude due manette d’oro ai polsi di Sanji. Esploderanno se prova a scappare, dice Judge, e le chiavi le ha solo Big Mom.',
+          en: 'After the duel, Judge comes into the room where [[vinsmoke-reiju|Reiju]] is treating [[sanji|Sanji]]. His soldiers, he says, are trained to die for their commanders at a moment’s notice. Sanji asks why he does not use them to conquer the North Blue, and Judge answers that the alliance with [[charlotte-linlin|Big Mom]] will make that dream certain, and a marriage seals it. He would not hand one of his precious sons to her, so he went after the son he had thrown away. He has never truly thought of Sanji as a son. Then Reiju locks golden cuffs on Sanji’s wrists. They will explode if he runs, Judge says, and only Big Mom holds the keys.',
         },
       },
     },
@@ -1292,8 +1303,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La fotografia', en: 'The photograph' },
         body: {
-          it: 'A colazione nella sala del trono, con tutti e cinque i figli di nuovo a casa, Judge pregusta quello che porterà l’alleanza. Quando [[vinsmoke-niji|Niji]] se la prende con la capocuoca e Sanji la difende, Judge ferma il calcio di Niji e tira fuori una fotografia di [[zeff|Zef]]. Grazie a [[charlotte-linlin|Big Mom]], dice, sanno esattamente dov’è il Baratie, e possono colpirlo quando vogliono. La foto gliel’ha portata [[baron-tamago|Baron Tamago]], insieme alle manette di Sanji. È il primo e ultimo avvertimento: se Sanji lo sfida ancora, Zef muore. Poi Judge gli dice di prepararsi per il pranzo con Big Mom e [[charlotte-pudding|Pudding]].',
-          en: 'At breakfast in the throne room, with all five of his children back home, Judge looks forward to what the alliance will bring. When [[vinsmoke-niji|Niji]] turns on the head chef and Sanji stands up for her, Judge stops Niji’s kick and takes out a photograph of [[zeff|Zeff]]. Thanks to [[charlotte-linlin|Big Mom]], he says, they know exactly where the Baratie is, and they can strike it whenever they like. [[baron-tamago|Tamago]] brought him the photo along with Sanji’s cuffs. This is the first and last warning: if Sanji defies him again, Zeff dies. Then Judge tells him to be ready for lunch with Big Mom and [[charlotte-pudding|Pudding]].',
+          it: 'A colazione nella sala del trono, con tutti e cinque i figli di nuovo a casa, Judge pregusta quello che porterà l’alleanza. Quando [[vinsmoke-niji|Niji]] se la prende con la capocuoca e [[sanji|Sanji]] la difende, Judge ferma il calcio di Niji e tira fuori una fotografia di [[zeff|Zef]]. Grazie a [[charlotte-linlin|Big Mom]], dice, sanno esattamente dov’è il Baratie, e possono colpirlo quando vogliono. La foto gliel’ha portata [[baron-tamago|Baron Tamago]], insieme alle manette di Sanji. È il primo e ultimo avvertimento: se Sanji lo sfida ancora, Zef muore. Poi Judge gli dice di prepararsi per il pranzo con Big Mom e [[charlotte-pudding|Pudding]].',
+          en: 'At breakfast in the throne room, with all five of his children back home, Judge looks forward to what the alliance will bring. When [[vinsmoke-niji|Niji]] turns on the head chef and [[sanji|Sanji]] stands up for her, Judge stops Niji’s kick and takes out a photograph of [[zeff|Zeff]]. Thanks to [[charlotte-linlin|Big Mom]], he says, they know exactly where the Baratie is, and they can strike it whenever they like. [[baron-tamago|Tamago]] brought him the photo along with Sanji’s cuffs. This is the first and last warning: if Sanji defies him again, Zeff dies. Then Judge tells him to be ready for lunch with Big Mom and [[charlotte-pudding|Pudding]].',
         },
       },
     },
@@ -1303,8 +1314,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il suo capolavoro', en: 'His greatest achievement' },
         body: {
-          it: 'Prima che nascessero i suoi figli, Judge era uno scienziato. Insieme a un altro scienziato ha decifrato il Lineage Factor, lo schema degli esseri viventi, e quando il Governo Mondiale ha messo fuori legge quelle ricerche le ha portate avanti in segreto nel Regno di Germa, dove gli hanno dato i suoi soldati clonati. Quando i figli erano piccoli li ha messi in fila davanti a sé e ha detto loro che erano il suo capolavoro: aveva modificato i loro corpi perché, con l’addestramento, diventassero comandanti più forti di qualunque umano. Poi un rapporto gli ha detto che Sanji non aveva nessuna delle modifiche. Judge ha trovato il bambino mentre dava da mangiare a un topo il piatto che aveva cucinato, gli ha detto di smetterla di servire gli altri e ha gettato topo e piatto dalla finestra.',
-          en: 'Before his children were born, Judge was a scientist. With another scientist he unlocked the Lineage Factor, the blueprint of living things, and when the World Government outlawed the work he carried it on in secret in Germa, where it gave him his clone soldiers. When his children were small, he stood them before him and told them they were his greatest achievement: he had changed their bodies so that, with training, they would grow into commanders stronger than any human. Then a report came that Sanji had none of the changes. Judge found the boy feeding a rat the dish he had cooked, told him to stop serving others, and threw rat and plate out of the window.',
+          it: 'Prima che nascessero i suoi figli, Judge era uno scienziato. Insieme a un altro scienziato ha decifrato il Lineage Factor, lo schema degli esseri viventi, e quando il Governo Mondiale ha messo fuori legge quelle ricerche le ha portate avanti in segreto nel Regno di Germa, dove gli hanno dato i suoi soldati clonati. Quando i figli erano piccoli li ha messi in fila davanti a sé e ha detto loro che erano il suo capolavoro: aveva modificato i loro corpi perché, con l’addestramento, diventassero comandanti più forti di qualunque umano. Poi un rapporto gli ha detto che [[sanji|Sanji]] non aveva nessuna delle modifiche. Judge ha trovato il bambino mentre dava da mangiare a un topo il piatto che aveva cucinato, gli ha detto di smetterla di servire gli altri e ha gettato topo e piatto dalla finestra.',
+          en: 'Before his children were born, Judge was a scientist. With another scientist he unlocked the Lineage Factor, the blueprint of living things, and when the World Government outlawed the work he carried it on in secret in Germa, where it gave him his clone soldiers. When his children were small, he stood them before him and told them they were his greatest achievement: he had changed their bodies so that, with training, they would grow into commanders stronger than any human. Then a report came that [[sanji|Sanji]] had none of the changes. Judge found the boy feeding a rat the dish he had cooked, told him to stop serving others, and threw rat and plate out of the window.',
         },
       },
     },
@@ -1317,8 +1328,8 @@ export const wholeCakeChronicles = {
           en: 'Never say you are my son',
         },
         body: {
-          it: 'Il Regno di Germa entra nell’East Blue, e mentre le truppe di Judge attaccano il paese di Cozia, lui sorprende Sanji a cercare la chiave della sua maschera di ferro. Là fuori, gli dice Judge, uno come lui, un uomo comune, è destinato a morire. E la cosa gli fa piacere: la sua umanità gli ha impedito di uccidere il bambino, e così il figlio debole sparirà lo stesso. Gli chiede soltanto una cosa in cambio. Sanji non dovrà mai dire a nessuno di essere figlio di Judge, perché è l’unica cosa di cui Judge si vergogna.',
-          en: 'The Germa Kingdom crosses into the East Blue, and while Judge’s troops attack the country of Cozia, he catches Sanji searching for the key to his iron mask. Out in the world, Judge tells him, a commoner like him is sure to die. And he is glad of it: his own humanity stopped him from killing the boy, and this way his weak son will be gone all the same. He asks only one thing in return. Sanji must never tell anyone that he is Judge’s son, because he is the one thing Judge is ashamed of.',
+          it: 'Il Regno di Germa entra nell’East Blue, e mentre le truppe di Judge attaccano il paese di Cozia, lui sorprende [[sanji|Sanji]] a cercare la chiave della sua maschera di ferro. Là fuori, gli dice Judge, uno come lui, un uomo comune, è destinato a morire. E la cosa gli fa piacere: la sua umanità gli ha impedito di uccidere il bambino, e così il figlio debole sparirà lo stesso. Gli chiede soltanto una cosa in cambio. Sanji non dovrà mai dire a nessuno di essere figlio di Judge, perché è l’unica cosa di cui Judge si vergogna.',
+          en: 'The Germa Kingdom crosses into the East Blue, and while Judge’s troops attack the country of Cozia, he catches [[sanji|Sanji]] searching for the key to his iron mask. Out in the world, Judge tells him, a commoner like him is sure to die. And he is glad of it: his own humanity stopped him from killing the boy, and this way his weak son will be gone all the same. He asks only one thing in return. Sanji must never tell anyone that he is Judge’s son, because he is the one thing Judge is ashamed of.',
         },
       },
     },
@@ -1331,8 +1342,8 @@ export const wholeCakeChronicles = {
           en: 'Pudding under their roof',
         },
         body: {
-          it: 'Dopo pranzo [[charlotte-linlin|Big Mom]] mostra ai Vinsmoke le creature rare che tiene in vita dentro i suoi libri. Judge osserva quante razze vivano a Totto Land e chiede come mai non abbia visto neanche un gigante. Il volto di Big Mom si incupisce per un istante: semplicemente non ne ha ancora incontrato uno, risponde. Più tardi, nella loro stanza degli ospiti, [[vinsmoke-yonji|Yonji]] chiede dove vivranno Sanji e [[charlotte-pudding|Pudding]] dopo le nozze. Nel Regno di Germa, risponde Judge. Con lei sotto il loro tetto, Big Mom, che in fondo è una pirata, non potrà approfittarsi di loro una volta fatta l’alleanza.',
-          en: 'After lunch, [[charlotte-linlin|Big Mom]] shows the Vinsmokes the rare creatures she keeps alive inside her books. Judge notes how many races live in Totto Land and asks why he has not seen a single giant. Big Mom’s face darkens for a moment; he simply has not met one yet, she says. Later, in their guest room, [[vinsmoke-yonji|Yonji]] asks where Sanji and [[charlotte-pudding|Pudding]] will live once they are married. In the Germa Kingdom, Judge answers. With her under their roof, Big Mom, who is a pirate after all, will not be able to take advantage of them once the alliance is made.',
+          it: 'Dopo pranzo [[charlotte-linlin|Big Mom]] mostra ai Vinsmoke le creature rare che tiene in vita dentro i suoi libri. Judge osserva quante razze vivano a Totto Land e chiede come mai non abbia visto neanche un gigante. Il volto di Big Mom si incupisce per un istante: semplicemente non ne ha ancora incontrato uno, risponde. Più tardi, nella loro stanza degli ospiti, [[vinsmoke-yonji|Yonji]] chiede dove vivranno [[sanji|Sanji]] e [[charlotte-pudding|Pudding]] dopo le nozze. Nel Regno di Germa, risponde Judge. Con lei sotto il loro tetto, Big Mom, che in fondo è una pirata, non potrà approfittarsi di loro una volta fatta l’alleanza.',
+          en: 'After lunch, [[charlotte-linlin|Big Mom]] shows the Vinsmokes the rare creatures she keeps alive inside her books. Judge notes how many races live in Totto Land and asks why he has not seen a single giant. Big Mom’s face darkens for a moment; he simply has not met one yet, she says. Later, in their guest room, [[vinsmoke-yonji|Yonji]] asks where [[sanji|Sanji]] and [[charlotte-pudding|Pudding]] will live once they are married. In the Germa Kingdom, Judge answers. With her under their roof, Big Mom, who is a pirate after all, will not be able to take advantage of them once the alliance is made.',
         },
       },
     },
@@ -1353,8 +1364,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Senza Raid Suit', en: 'No raid suits' },
         body: {
-          it: 'Ancora legato alla sedia, Judge si rammarica ad alta voce di non aver portato le Raid Suit, e [[charlotte-perospero|Perospero]] lo prende in giro: chi porta le armi al matrimonio del proprio figlio? A Judge non resta che piangere. Poi [[monkey-d-luffy|Rufy]] scatena l’urlo di [[charlotte-linlin|Big Mom]], e i suoi figli crollano intorno al tavolo con le mani sulle orecchie. Sanji corre dalla sua famiglia, spezza le caramelle a calci e li libera, mentre [[tony-tony-chopper|Chopper]] distribuisce i tappi per le orecchie. Judge è di nuovo libero.',
-          en: 'Still bound to his chair, Judge wishes aloud that they had brought their raid suits, and [[charlotte-perospero|Perospero]] mocks him for it: who brings weapons to his son’s wedding? Judge can only weep. Then [[monkey-d-luffy|Luffy]] sets off [[charlotte-linlin|Big Mom]]’s scream, and her children fall around the table with their hands over their ears. Sanji runs for his family, breaks the candy apart with his kicks and sets them free, while [[tony-tony-chopper|Chopper]] hands out earplugs. Judge is free again.',
+          it: 'Ancora legato alla sedia, Judge si rammarica ad alta voce di non aver portato le Raid Suit, e [[charlotte-perospero|Perospero]] lo prende in giro: chi porta le armi al matrimonio del proprio figlio? A Judge non resta che piangere. Poi [[monkey-d-luffy|Rufy]] scatena l’urlo di [[charlotte-linlin|Big Mom]], e i suoi figli crollano intorno al tavolo con le mani sulle orecchie. [[sanji|Sanji]] corre dalla sua famiglia, spezza le caramelle a calci e li libera, mentre [[tony-tony-chopper|Chopper]] distribuisce i tappi per le orecchie. Judge è di nuovo libero.',
+          en: 'Still bound to his chair, Judge wishes aloud that they had brought their raid suits, and [[charlotte-perospero|Perospero]] mocks him for it: who brings weapons to his son’s wedding? Judge can only weep. Then [[monkey-d-luffy|Luffy]] sets off [[charlotte-linlin|Big Mom]]’s scream, and her children fall around the table with their hands over their ears. [[sanji|Sanji]] runs for his family, breaks the candy apart with his kicks and sets them free, while [[tony-tony-chopper|Chopper]] hands out earplugs. Judge is free again.',
         },
       },
     },
@@ -1364,8 +1375,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Non più padre e figlio', en: 'No longer father and son' },
         body: {
-          it: 'Dentro la fortezza di [[capone-bege|Bege]], mentre [[charlotte-linlin|Big Mom]] ne martella le mura, Judge chiede a Sanji perché li abbia salvati dopo come lo hanno trattato. Sanji risponde che l’uomo che chiama padre si vergognerebbe di lui se ridesse della morte del suo stesso sangue, e lui non potrebbe più guardarlo in faccia. Poi afferra Judge e gli dice che il Vinsmoke Sanji che ha lasciato Germa è morto tanto tempo fa, proprio come voleva lui, e che loro due non sono più padre e figlio. Judge lo accetta. Promette di non avvicinarsi mai più a Sanji, né all’East Blue.',
-          en: 'Inside [[capone-bege|Bege]]’s fortress, while [[charlotte-linlin|Big Mom]] pounds at its walls, Judge asks Sanji why he saved them after the way they treated him. Sanji answers that the man he calls his father would be ashamed of him if he laughed at his own blood dying, and he could never face him again. Then he grabs Judge and tells him that the Vinsmoke Sanji who left Germa died long ago, just as Judge wished, and that the two of them are no longer father and son. Judge accepts it. He promises never to come near Sanji, or the East Blue, again.',
+          it: 'Dentro la fortezza di [[capone-bege|Bege]], mentre [[charlotte-linlin|Big Mom]] ne martella le mura, Judge chiede a [[sanji|Sanji]] perché li abbia salvati dopo come lo hanno trattato. Sanji risponde che l’uomo che chiama padre si vergognerebbe di lui se ridesse della morte del suo stesso sangue, e lui non potrebbe più guardarlo in faccia. Poi afferra Judge e gli dice che il Vinsmoke Sanji che ha lasciato Germa è morto tanto tempo fa, proprio come voleva lui, e che loro due non sono più padre e figlio. Judge lo accetta. Promette di non avvicinarsi mai più a Sanji, né all’East Blue.',
+          en: 'Inside [[capone-bege|Bege]]’s fortress, while [[charlotte-linlin|Big Mom]] pounds at its walls, Judge asks [[sanji|Sanji]] why he saved them after the way they treated him. Sanji answers that the man he calls his father would be ashamed of him if he laughed at his own blood dying, and he could never face him again. Then he grabs Judge and tells him that the Vinsmoke Sanji who left Germa died long ago, just as Judge wished, and that the two of them are no longer father and son. Judge accepts it. He promises never to come near Sanji, or the East Blue, again.',
         },
       },
     },
@@ -1389,8 +1400,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Perché lui', en: 'Why him' },
         body: {
-          it: 'Al largo di Cacao Island la flotta di Germa apre il fuoco sulle navi di [[charlotte-smoothie|Smoothie]] per coprire la fuga della Thousand Sunny. Quando la Sunny passa accanto alla nave principale di Germa, Judge chiama [[monkey-d-luffy|Rufy]]: perché mai qualcuno dovrebbe rischiare di invadere Totto Land per Sanji? Elenca tutti i difetti che hanno impedito a Sanji di diventare il soldato perfetto, nel corpo e nella mente. Rufy si limita a salutarlo. Poi chiede alla sua ciurma perché Judge stesse elencando i pregi di Sanji.',
-          en: 'Off Cacao Island the Germa fleet opens fire on [[charlotte-smoothie|Smoothie]]’s ships to cover the Thousand Sunny’s escape. As the Sunny passes the main Germa ship, Judge calls out to [[monkey-d-luffy|Luffy]]: why would anyone risk invading Totto Land for Sanji? He lists every flaw that kept Sanji from becoming the perfect soldier, body and mind. Luffy only says goodbye. Then he asks his crew why Judge was listing Sanji’s good points.',
+          it: 'Al largo di Cacao Island la flotta di Germa apre il fuoco sulle navi di [[charlotte-smoothie|Smoothie]] per coprire la fuga della Thousand Sunny. Quando la Sunny passa accanto alla nave principale di Germa, Judge chiama [[monkey-d-luffy|Rufy]]: perché mai qualcuno dovrebbe rischiare di invadere Totto Land per [[sanji|Sanji]]? Elenca tutti i difetti che hanno impedito a Sanji di diventare il soldato perfetto, nel corpo e nella mente. Rufy si limita a salutarlo. Poi chiede alla sua ciurma perché Judge stesse elencando i pregi di Sanji.',
+          en: 'Off Cacao Island the Germa fleet opens fire on [[charlotte-smoothie|Smoothie]]’s ships to cover the Thousand Sunny’s escape. As the Sunny passes the main Germa ship, Judge calls out to [[monkey-d-luffy|Luffy]]: why would anyone risk invading Totto Land for [[sanji|Sanji]]? He lists every flaw that kept Sanji from becoming the perfect soldier, body and mind. Luffy only says goodbye. Then he asks his crew why Judge was listing Sanji’s good points.',
         },
       },
     },
@@ -1405,8 +1416,8 @@ export const wholeCakeChronicles = {
           en: 'A Sweet Commander arrives',
         },
         body: {
-          it: 'Katakuri è il secondo figlio della famiglia Charlotte e uno dei tre Sweet Commander dei Pirati di Big Mom. Prima del tea party in cui sua sorella [[charlotte-pudding|Pudding]] deve sposare [[sanji|Sanji]], arriva allo Whole Cake Chateau, dove regna sua madre. È più alto di chiunque gli stia intorno, e una grande sciarpa di piume gli copre la bocca e gli ricade sulle spalle.',
-          en: 'Katakuri is the second son of the Charlotte family and one of the three Sweet Commanders of the Big Mom Pirates. Before the tea party at which his sister [[charlotte-pudding|Pudding]] is to marry [[sanji|Sanji]], he comes to Whole Cake Chateau, where his mother rules. He is taller than everyone around him, and a large scarf of feathers covers his mouth and falls over his shoulders.',
+          it: 'Katakuri è il secondo figlio della famiglia Charlotte e uno dei tre Sweet Commander dei Pirati di Big Mom. Prima del tea party in cui sua sorella [[charlotte-pudding|Pudding]] deve sposare [[sanji|Sanji]], arriva allo Whole Cake Chateau, dove regna sua madre. È altissimo, e una grande sciarpa di piume gli copre la bocca e gli ricade sulle spalle.',
+          en: 'Katakuri is the second son of the Charlotte family and one of the three Sweet Commanders of the Big Mom Pirates. Before the tea party at which his sister [[charlotte-pudding|Pudding]] is to marry [[sanji|Sanji]], he comes to Whole Cake Chateau, where his mother rules. He is very tall, and a large scarf of feathers covers his mouth and falls over his shoulders.',
         },
       },
     },
@@ -1441,8 +1452,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Quello vero', en: 'The real one' },
         body: {
-          it: 'Mentre dalla torta che crolla escono a frotte delle copie di [[monkey-d-luffy|Rufy]], dalla gamba di Katakuri parte una massa bianca e appiccicosa che inghiotte il Rufy vero prima che arrivi al ritratto. [[charlotte-linlin|Big Mom]] si arrabbia con il figlio per essersi intromesso, finché lui non le dice di aver previsto che Rufy puntava al ritratto. Solo chi è vicino alla famiglia sa che cosa significhi per lei, dice Katakuri, e pretende di sapere chi l’ha detto a Rufy. [[jinbe|Jinbe]] libera Rufy con un getto di tè, lo avverte che il corpo di Katakuri è fatto di mochi e dice a Big Mom che è stato lui a parlare.',
-          en: 'As copies of [[monkey-d-luffy|Luffy]] pour out of the collapsing cake, a sticky white mass shoots from Katakuri’s leg and swallows the real Luffy before he can reach the portrait. [[charlotte-linlin|Big Mom]] is angry with her son for meddling, until he tells her he foresaw Luffy going for it. Only those close to the family know what the portrait means to her, Katakuri says, and he demands to know who told Luffy. [[jinbe|Jinbe]] frees Luffy with a blast of tea, warns him that Katakuri’s body is made of mochi, and tells Big Mom it was he who told.',
+          it: 'Mentre dalla torta che crolla escono a frotte delle copie di [[monkey-d-luffy|Rufy]], dalla gamba di Katakuri parte una massa bianca e appiccicosa che inghiotte il Rufy vero prima che arrivi al ritratto. [[charlotte-linlin|Big Mom]] si arrabbia con il figlio per essersi intromesso, finché lui non le dice di aver previsto che Rufy puntava al ritratto. Solo chi è vicino alla famiglia sa che cosa significhi per lei, dice Katakuri, e pretende di sapere chi l’ha detto a Rufy. [[jinbe|Jinbe]] libera Rufy ammorbidendo la massa appiccicosa, lo avverte che il corpo di Katakuri è fatto di mochi e dice a Big Mom che è stato lui a parlare.',
+          en: 'As copies of [[monkey-d-luffy|Luffy]] pour out of the collapsing cake, a sticky white mass shoots from Katakuri’s leg and swallows the real Luffy before he can reach the portrait. [[charlotte-linlin|Big Mom]] is angry with her son for meddling, until he tells her he foresaw Luffy going for it. Only those close to the family know what the portrait means to her, Katakuri says, and he demands to know who told Luffy. [[jinbe|Jinbe]] frees Luffy, softening the sticky mass, warns him that Katakuri’s body is made of mochi, and tells Big Mom it was he who told.',
         },
       },
     },
@@ -1469,6 +1480,17 @@ export const wholeCakeChronicles = {
       },
     },
     {
+      episode: 849,
+      chapter: 877,
+      value: {
+        title: { it: 'In attesa sulla Sunny', en: 'Waiting on the Sunny' },
+        body: {
+          it: 'Attraverso gli specchi di [[charlotte-brulee|Brulee]], Katakuri e i suoi soldati salgono sulla Thousand Sunny e aspettano che i Cappello di Paglia tornino. Quando la ciurma arriva con [[charlotte-linlin|Big Mom]] ancora alle calcagna, Katakuri prevede l’Haki di [[monkey-d-luffy|Rufy]] e rimanda i soldati nello specchio. Rufy lo raggiunge con un pugno, e Katakuri lo para allungando un braccio di mochi. I colpi di Rufy gli passano attraverso il corpo senza fargli niente, e Katakuri lo atterra.',
+          en: 'Through [[charlotte-brulee|Brûlée]]’s mirrors, Katakuri and his soldiers board the Thousand Sunny and lie in wait for the Straw Hats to come back to it. When the crew returns with [[charlotte-linlin|Big Mom]] still on their heels, Katakuri foresees [[monkey-d-luffy|Luffy]]’s Haki and sends the soldiers back into the mirror. Luffy reaches him with a punch, and Katakuri parries it with a stretched arm of mochi. Luffy’s blows pass through his body without doing any harm, and Katakuri knocks him down.',
+        },
+      },
+    },
+    {
       episode: 850,
       chapter: 878,
       value: {
@@ -1490,7 +1512,18 @@ export const wholeCakeChronicles = {
         },
       },
     },
-    NO_LONGER_HER_BROTHER,
+    {
+      episode: 858,
+      chapter: 885,
+      value: {
+        title: { it: 'Lasciato indietro', en: 'Left behind' },
+        body: {
+          it: 'In Gear Fourth, [[monkey-d-luffy|Rufy]] mette a segno un colpo dopo l’altro, e capisce che la vera forza di Katakuri è il suo Haki dell’osservazione, non il mochi. Katakuri ritrova la calma e riprende il sopravvento. Quando osserva che Rufy presto si sgonfierà, Rufy si rende conto che il suo Gear Fourth sta per esaurirsi e scappa, con Katakuri alle costole. Poi Rufy afferra [[charlotte-brulee|Brulee]] da uno specchio e fugge dal Mirro-World attraverso di esso. Katakuri prova ad afferrarli, ma è troppo tardi e resta indietro.',
+          en: 'In Gear Fourth, [[monkey-d-luffy|Luffy]] lands blow after blow, and he works out that Katakuri’s real strength is his Observation Haki, not his mochi. Katakuri regains his composure and the upper hand. When he remarks that Luffy will soon shrivel up, Luffy realises his Gear Fourth is about to run out and flees, with Katakuri after him. Then Luffy grabs [[charlotte-brulee|Brûlée]] from a mirror and escapes the Mirro-World through it. Katakuri reaches for them too late and is left behind.',
+        },
+      },
+    },
+    A_MANS_DUEL,
     {
       episode: 871,
       chapter: 896,
@@ -1560,13 +1593,24 @@ export const wholeCakeChronicles = {
       },
     },
     {
-      episode: 843,
+      episode: 844,
       chapter: 873,
       value: {
         title: { it: 'Scappate', en: 'Run' },
         body: {
           it: 'Con il castello trasformato in torta e i nemici spariti, Smoothie promette alla madre che nessuno di loro lascerà l’isola. Poi vede [[charlotte-linlin|Big Mom]] cominciare a reclamare a gran voce la torta nuziale, e sa che cosa significa. Corre dai suoi fratelli e sorelle e dice loro di allontanarsi da Sweet City. Chiede di [[streusen|Streusen]], l’unico cuoco che potrebbe preparare un’altra torta in tempo, ma lui si è ferito gravemente nella caduta e non si riprenderà tanto presto.',
           en: 'With the chateau turned to cake and the enemies gone, Smoothie promises her mother that not one of them will leave the island. Then she sees [[charlotte-linlin|Big Mom]] begin to cry out for wedding cake, and she knows what that means. She runs to her brothers and sisters and tells them to get away from Sweet City. She asks for [[streusen|Streusen]], the only chef who could bake another cake in time, but he was badly hurt in the fall and will not be well for a while.',
+        },
+      },
+    },
+    {
+      episode: 868,
+      chapter: 894,
+      value: {
+        title: { it: 'Diventata gigante', en: 'Grown to a giant' },
+        body: {
+          it: 'Mentre [[charlotte-perospero|Perospero]] segue [[capone-bege|Bege]] e la loro madre, alla flotta di Smoothie tocca inseguire la Thousand Sunny prima che arrivi a Cacao Island. Smoothie diventa sempre più grande, fino a torreggiare sulla sua stessa nave, e colpisce la Sunny da lontano, una volta dopo l’altra. Ogni volta [[jinbe|Jinbe]] sposta la nave dalla traiettoria. Smoothie non riesce a mettere a segno un solo colpo, e lo maledice per questo.',
+          en: 'While [[charlotte-perospero|Perospero]] follows [[capone-bege|Bege]] and their mother, Smoothie’s fleet is left to chase the Thousand Sunny before it reaches Cacao Island. Smoothie grows bigger and bigger until she looms over her own ship, and she strikes at the Sunny from far off, again and again. Each time [[jinbe|Jinbe]] swings the ship out of the way. Smoothie cannot land a single blow, and she curses him for it.',
         },
       },
     },
@@ -1589,8 +1633,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Troppo caldo da tenere', en: 'Too hot to hold' },
         body: {
-          it: 'Quando il matrimonio va in pezzi, la famiglia Charlotte va avanti con il suo piano, e nel caos [[pedro|Pedro]] sfodera la spada contro Oven. A Oven basta toccare la lama. Ci fa passare il calore del suo corpo finché l’acciaio non diventa incandescente, e Pedro non riesce più a tenere in mano la sua spada. Intorno a loro i Vinsmoke vengono legati al loro tavolo, e i fratelli e le sorelle di Oven aspettano con le pistole.',
-          en: 'When the wedding falls apart, the Charlotte family carries on with its plan, and in the chaos [[pedro|Pedro]] draws his sword against Oven. Oven only has to touch the blade. He sends the heat of his body into it until the steel glows, and Pedro can no longer hold his own sword. Around them the Vinsmokes are being bound to their table, and Oven’s brothers and sisters wait with their guns.',
+          it: 'Quando il matrimonio va in pezzi, la famiglia Charlotte va avanti con il suo piano, e nel caos Oven si scaglia contro [[pedro|Pedro]], che lo affronta con la spada. A Oven basta toccare la lama. Ci fa passare il calore del suo corpo finché l’acciaio non diventa incandescente, e Pedro non riesce più a tenere in mano la sua spada. Intorno a loro i Vinsmoke vengono legati al loro tavolo, e i fratelli e le sorelle di Oven aspettano con le pistole.',
+          en: 'When the wedding falls apart, the Charlotte family carries on with its plan, and in the chaos Oven comes at [[pedro|Pedro]], who meets him with his sword. Oven only has to touch the blade. He sends the heat of his body into it until the steel glows, and Pedro can no longer hold his own sword. Around them the Vinsmokes are being bound to their table, and Oven’s brothers and sisters wait with their guns.',
         },
       },
     },
@@ -1611,8 +1655,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Travolto', en: 'Run over' },
         body: {
-          it: 'Oven chiama [[capone-bege|Bege]] e tiene [[charlotte-chiffon|Chiffon]] in ostaggio: si arrenda, o lei muore. Bege accetta di incontrarlo sulla costa, e poi gli spara in faccia un proiettile esplosivo. Oven si rialza fuori di sé dalla rabbia e si pianta davanti alla Nostra Castello, che sale sull’isola sui cingoli e gli passa sopra. Illeso, scalda il mare intorno alla nave in fuga, finché [[pound|Pound]] non lo colpisce in testa con una clava. Oven si volta verso il suo ex patrigno e lo abbatte con una lama fiammeggiante.',
-          en: 'Oven calls [[capone-bege|Bege]] and holds [[charlotte-chiffon|Chiffon]] hostage: stand down, or she dies. Bege agrees to meet him at the coast, and then shoots him in the face with an explosive round. Oven gets up burning with rage and plants himself in front of the Nostra Castello, which drives onto the island on treads and runs straight over him. Unhurt, he heats the sea around the fleeing ship, until [[pound|Pound]] hits him over the head with a club. Oven turns on his former stepfather and cuts him down with a flaming blade.',
+          it: 'Oven chiama [[capone-bege|Bege]] e tiene [[charlotte-chiffon|Chiffon]] in ostaggio: si arrenda, o lei muore. Bege accetta di incontrarlo sulla costa, e poi gli spara in faccia un proiettile esplosivo. Oven si rialza fuori di sé dalla rabbia e si pianta davanti alla Nostra Castello, che sale sull’isola sui cingoli e gli passa sopra. Illeso, scalda il mare intorno alla nave in fuga, finché [[pound|Pound]] non lo colpisce in testa con una clava. Oven si volta verso il suo ex patrigno e lo abbatte con una lama arroventata.',
+          en: 'Oven calls [[capone-bege|Bege]] and holds [[charlotte-chiffon|Chiffon]] hostage: stand down, or she dies. Bege agrees to meet him at the coast, and then shoots him in the face with an explosive round. Oven gets up burning with rage and plants himself in front of the Nostra Castello, which drives onto the island on treads and runs straight over him. Unhurt, he heats the sea around the fleeing ship, until [[pound|Pound]] hits him over the head with a club. Oven turns on his former stepfather and cuts him down with a heated blade.',
         },
       },
     },
@@ -1633,8 +1677,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Trafitto', en: 'Pierced' },
         body: {
-          it: 'Oven non riesce a capire come facciano i Vinsmoke a trovarsi davanti a lui. Poi [[charlotte-brulee|Brulee]] rivela a tutti, in lacrime, che [[monkey-d-luffy|Rufy]] ha sconfitto [[charlotte-katakuri|Katakuri]]. Oven ne resta sconvolto, poi furioso. Mentre Sanji porta via Rufy, Oven si lancia contro i due con la lama in fiamme, ma [[vinsmoke-ichiji|Ichiji]] lo abbatte con un’esplosione, e Sanji vola via sopra l’isola.',
-          en: 'Oven cannot understand how the Vinsmokes are standing in front of him. Then [[charlotte-brulee|Brûlée]] tells everyone, in tears, that [[monkey-d-luffy|Luffy]] has beaten [[charlotte-katakuri|Katakuri]]. Oven is shaken, then enraged. As Sanji carries Luffy away, Oven charges at the two of them with his blade blazing, but [[vinsmoke-ichiji|Ichiji]] cuts him down with a blast, and Sanji flies off over the island.',
+          it: 'Oven non riesce a capire come facciano i Vinsmoke a trovarsi davanti a lui. Poi [[charlotte-brulee|Brulee]] rivela a tutti, in lacrime, che [[monkey-d-luffy|Rufy]] ha sconfitto [[charlotte-katakuri|Katakuri]]. Oven ne resta sconvolto, poi furioso. Mentre [[sanji|Sanji]] porta via Rufy, Oven si lancia contro i due con la lama arroventata, ma [[vinsmoke-ichiji|Ichiji]] lo abbatte con un’esplosione, e Sanji vola via sopra l’isola.',
+          en: 'Oven cannot understand how the Vinsmokes are standing in front of him. Then [[charlotte-brulee|Brûlée]] tells everyone, in tears, that [[monkey-d-luffy|Luffy]] has beaten [[charlotte-katakuri|Katakuri]]. Oven is shaken, then enraged. As [[sanji|Sanji]] carries Luffy away, Oven charges at the two of them with his heated blade, but [[vinsmoke-ichiji|Ichiji]] cuts him down with a blast, and Sanji flies off over the island.',
         },
       },
     },
@@ -1690,8 +1734,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Una flotta senza timoni', en: 'A fleet without helms' },
         body: {
-          it: 'La flotta di Daifuku si avvicina alla Thousand Sunny da davanti mentre [[charlotte-linlin|Big Mom]] arriva da dietro, e lui chiede a [[charlotte-perospero|Perospero]] il permesso di affondarla. Poi [[carrot|Carrot]] si trasforma sotto la luna piena e vola sull’acqua fino alla sua nave. Fa a pezzi il suo equipaggio e strappa via il timone in un battito di ciglia. Daifuku le scatena contro il genio, ma lei schiva ogni colpo, e ogni fendente della sua arma squarcia invece le sue stesse navi. La sua flotta finisce allo sbando.',
-          en: 'Daifuku’s fleet closes on the Thousand Sunny from the front while [[charlotte-linlin|Big Mom]] comes up behind, and he asks [[charlotte-perospero|Perospero]] for leave to sink it. Then [[carrot|Carrot]] changes under the full moon and flies across the water onto his ship. She tears through his crew and rips off his helm in the blink of an eye. Daifuku sends his genie after her, but she dodges every blow, and each swing of its weapon cuts through his own ships instead. His fleet falls into disarray.',
+          it: 'La flotta di Daifuku si avvicina alla Thousand Sunny da davanti mentre [[charlotte-linlin|Big Mom]] arriva da dietro, e lui chiede a [[charlotte-perospero|Perospero]] il permesso di affondarla. Poi [[carrot|Carrot]] si trasforma sotto la luna piena e vola sull’acqua fino alla sua nave. Fa a pezzi il suo equipaggio e strappa via il timone in un battito di ciglia. Daifuku le scatena contro il genio, ma lei schiva ogni colpo, e ogni fendente della sua arma squarcia invece le sue stesse navi.',
+          en: 'Daifuku’s fleet closes on the Thousand Sunny from the front while [[charlotte-linlin|Big Mom]] comes up behind, and he asks [[charlotte-perospero|Perospero]] for leave to sink it. Then [[carrot|Carrot]] changes under the full moon and flies across the water onto his ship. She tears through his crew and rips off his helm in the blink of an eye. Daifuku sends his genie after her, but she dodges every blow, and each swing of its weapon cuts through his own ships instead.',
         },
       },
     },
@@ -1725,8 +1769,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Dentro il libro', en: 'Into the book' },
         body: {
-          it: 'Dopo che [[monkey-d-luffy|Rufy]] ha sconfitto [[charlotte-cracker|Cracker]], i Pirati di Big Mom marciano contro di lui, e tra loro c’è Mont d’Or, in piedi su libri che fluttuano nell’aria intorno a lui. Guarda dall’alto Rufy, già sfinito dallo scontro con Cracker. Quando Rufy prova a colpire suo fratello [[charlotte-opera|Opera]], Mont d’Or gli apre davanti un libro e il libro lo inghiotte intero. Rufy sparisce tra le sue pagine.',
-          en: 'After [[monkey-d-luffy|Luffy]] has beaten [[charlotte-cracker|Cracker]], the Big Mom Pirates march out against him, and among them is Mont-d’Or, standing on books that float in the air around him. He looks down at Luffy, already worn out from his fight with Cracker. When Luffy tries to strike his brother [[charlotte-opera|Opera]], Mont-d’Or opens a book in front of him and the book swallows Luffy whole. Luffy vanishes into its pages.',
+          it: 'Dopo che [[monkey-d-luffy|Rufy]] ha sconfitto [[charlotte-cracker|Cracker]], i Pirati di Big Mom marciano contro di lui, e tra loro c’è Mont d’Or, in piedi su libri che fluttuano nell’aria intorno a lui. Guarda dall’alto Rufy, già sfinito dallo scontro con Cracker. Quando Rufy prova a colpire suo fratello [[charlotte-opera|Opera]], Mont d’Or lo blocca con un libro aperto, e Rufy si ritrova dentro il mondo delle sue pagine.',
+          en: 'After [[monkey-d-luffy|Luffy]] has beaten [[charlotte-cracker|Cracker]], the Big Mom Pirates march out against him, and among them is Mont-d’Or, standing on books that float in the air around him. He looks down at Luffy, already worn out from his fight with Cracker. When Luffy tries to strike his brother [[charlotte-opera|Opera]], Mont-d’Or blocks him with an open book, and Luffy finds himself inside the world of its pages.',
         },
       },
     },
@@ -1750,8 +1794,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Continuate a sorvegliare', en: 'Keep watching' },
         body: {
-          it: 'La notte prima delle nozze, Mont d’Or tiene una riunione sugli intrusi. Tutti i membri della squadra venuta a riprendersi [[sanji|Sanji]] sono stati catturati o uccisi, tranne [[monkey-d-luffy|Rufy]] e [[nami|Nami]], e [[charlotte-opera|Opera]] giura di averli bruciati vivi. Le voci dicono altro. Mont d’Or chiude la riunione, ma non si fida della parola del fratello, e ordina ai soldati di continuare a sorvegliare.',
-          en: 'On the night before the wedding, Mont-d’Or holds a meeting on the intruders. Every member of [[sanji|Sanji]]’s rescue team has been caught or killed, except [[monkey-d-luffy|Luffy]] and [[nami|Nami]], and [[charlotte-opera|Opera]] swears he burned the two of them alive. The rumours say otherwise. Mont-d’Or closes the meeting, but he does not trust his brother’s word, and he orders the soldiers to keep watching.',
+          it: 'La notte prima delle nozze, Mont d’Or tiene una riunione sugli intrusi. Stando ai rapporti, tutti i membri della squadra venuta a riprendersi [[sanji|Sanji]] sono stati catturati o uccisi, tranne [[monkey-d-luffy|Rufy]] e [[nami|Nami]], e [[charlotte-opera|Opera]] giura di averli bruciati vivi. Le voci dicono altro. Mont d’Or chiude la riunione, ma non si fida della parola del fratello, e ordina ai soldati di continuare a sorvegliare.',
+          en: 'On the night before the wedding, Mont-d’Or holds a meeting on the intruders. By the reports, every member of [[sanji|Sanji]]’s rescue team has been caught or killed, except [[monkey-d-luffy|Luffy]] and [[nami|Nami]], and [[charlotte-opera|Opera]] swears he burned the two of them alive. The rumours say otherwise. Mont-d’Or closes the meeting, but he does not trust his brother’s word, and he orders the soldiers to keep watching.',
         },
       },
     },
@@ -1772,8 +1816,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il Tamatebako', en: 'The Tamatebako' },
         body: {
-          it: 'Mont d’Or viene a sapere che l’esplosione che ha fatto crollare il castello è partita dal Tamatebako, lo scrigno che i Cappello di Paglia avevano portato in dono. Non riesce a credere che l’abbiano pianificato, e non permetterà che ne combinino un’altra. Chiama le flotte a Cacao Island per farla finita con i Cappello di Paglia, e dice a [[charlotte-oven|Oven]] di bloccare l’isola.',
-          en: 'Mont-d’Or learns that the explosion that brought the chateau down came from the Tamatebako, the treasure chest the Straw Hats had brought as a gift. He cannot believe they planned it, and he will not let them pull off anything else. He calls the fleets to Cacao Island to put an end to the Straw Hats, and tells [[charlotte-oven|Oven]] to blockade the island.',
+          it: 'Mont d’Or viene a sapere che l’esplosione che ha fatto crollare il castello è partita dal Tamatebako, lo scrigno che [[monkey-d-luffy|Rufy]] aveva consegnato tempo prima alla ciurma di Big Mom. Non riesce a credere che l’abbiano pianificato, e non permetterà che ne combinino un’altra. Chiama le flotte a Cacao Island per farla finita con i Cappello di Paglia, e dice a [[charlotte-oven|Oven]] di bloccare l’isola.',
+          en: 'Mont-d’Or learns that the explosion that brought the chateau down came from the Tamatebako, the chest [[monkey-d-luffy|Luffy]] once handed to Big Mom’s crew. He cannot believe they planned it, and he will not let them pull off anything else. He calls the fleets to Cacao Island to put an end to the Straw Hats, and tells [[charlotte-oven|Oven]] to blockade the island.',
         },
       },
     },
@@ -1796,8 +1840,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Non fare il tirchio', en: 'Stop being stingy' },
         body: {
-          it: 'Mentre i Cappello di Paglia vanno a riprendersi Sanji, una nave del Germa 66 incrocia la Sunny, e a bordo c’è un uomo identico a Sanji: suo fratello [[vinsmoke-yonji|Yonji]]. I Cappello di Paglia lo pregano di dar loro un antidoto per [[monkey-d-luffy|Rufy]], avvelenato da un pesce che ha mangiato, e Yonji rifiuta con freddezza. Poi una donna dai capelli rosa lo butta giù dalla sua stessa nave con un calcio, dicendogli di smetterla di fare il tirchio. I soldati sul ponte la chiamano lady Reiju.',
-          en: 'On the Straw Hats’ way to rescue Sanji, a Germa 66 ship meets the Sunny, and on board is a man who looks just like Sanji: his brother [[vinsmoke-yonji|Yonji]]. The Straw Hats beg him for an antidote for [[monkey-d-luffy|Luffy]], poisoned by a fish he ate, and Yonji coldly refuses. Then a woman with pink hair kicks him off his own ship and into the sea, telling him to stop being so stingy. The soldiers on deck call her Lady Reiju.',
+          it: 'Mentre i Cappello di Paglia vanno a riprendersi [[sanji|Sanji]], una nave del Germa 66 incrocia la Sunny, e a bordo c’è un uomo identico a Sanji: suo fratello [[vinsmoke-yonji|Yonji]]. I Cappello di Paglia lo pregano di dar loro un antidoto per [[monkey-d-luffy|Rufy]], avvelenato da un pesce che ha mangiato, e Yonji rifiuta con freddezza. Poi una donna dai capelli rosa lo butta giù dalla sua stessa nave con un calcio, dicendogli di smetterla di fare il tirchio. I soldati sul ponte la chiamano lady Reiju.',
+          en: 'On the Straw Hats’ way to rescue [[sanji|Sanji]], a Germa 66 ship meets the Sunny, and on board is a man who looks just like Sanji: his brother [[vinsmoke-yonji|Yonji]]. The Straw Hats beg him for an antidote for [[monkey-d-luffy|Luffy]], poisoned by a fish he ate, and Yonji coldly refuses. Then a woman with pink hair kicks him off his own ship and into the sea, telling him to stop being so stingy. The soldiers on deck call her Lady Reiju.',
         },
       },
     },
@@ -1807,8 +1851,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Poison Pink', en: 'Poison Pink' },
         body: {
-          it: 'Reiju si scusa per il fratello e capisce subito che cosa ha mangiato [[monkey-d-luffy|Rufy]]: un pesce pietra corazzato, il cui veleno ucciderebbe quasi chiunque. Guarda caso, è il suo piatto preferito. Appoggia la bocca su quella di Rufy e gli succhia via il veleno finché la sua pelle non torna pulita, e quando [[tony-tony-chopper|Chopper]] le chiede se sta bene, risponde che lei è la Poison Pink. Ringrazia la ciurma per essersi presa cura di Sanji, suo fratello, che ha lasciato la famiglia da piccolo; da allora il loro padre lo cerca. Poi torna con un balzo sulla sua nave e riparte con [[vinsmoke-yonji|Yonji]].',
-          en: 'Reiju apologises for her brother and sees at once what [[monkey-d-luffy|Luffy]] has eaten: an armored stonefish, whose poison would kill almost anyone. It happens to be her favourite delicacy. She puts her mouth to his and draws the poison out until his skin is clear, and when [[tony-tony-chopper|Chopper]] asks if she is all right, she answers that she is the Poison Pink. She thanks the crew for taking care of Sanji, her brother, who left the family very young; their father has been looking for him ever since. Then she leaps back aboard her ship and sails off with [[vinsmoke-yonji|Yonji]].',
+          it: 'Reiju si scusa per il fratello e capisce subito che cosa ha mangiato [[monkey-d-luffy|Rufy]]: un pesce pietra corazzato, il cui veleno ucciderebbe quasi chiunque. Guarda caso, è il suo piatto preferito. Appoggia la bocca su quella di Rufy e gli succhia via il veleno finché la sua pelle non torna pulita, e quando [[tony-tony-chopper|Chopper]] le chiede se sta bene, risponde che lei è la Poison Pink. Ringrazia la ciurma per essersi presa cura di [[sanji|Sanji]], suo fratello, che ha lasciato la famiglia da piccolo; da allora il loro padre lo cerca. Poi torna con un balzo sulla sua nave e riparte con [[vinsmoke-yonji|Yonji]].',
+          en: 'Reiju apologises for her brother and sees at once what [[monkey-d-luffy|Luffy]] has eaten: an armored stonefish, whose poison would kill almost anyone. It happens to be her favourite delicacy. She puts her mouth to his and draws the poison out until his skin is clear, and when [[tony-tony-chopper|Chopper]] asks if she is all right, she answers that she is the Poison Pink. She thanks the crew for taking care of [[sanji|Sanji]], her brother, who left the family very young; their father has been looking for him ever since. Then she leaps back aboard her ship and sails off with [[vinsmoke-yonji|Yonji]].',
         },
       },
     },
@@ -1818,8 +1862,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La vita da reali', en: 'The royal life' },
         body: {
-          it: 'Nel castello del Regno di Germa, Reiju siede nella stanza di Sanji e non se ne va. Non si vedono da anni, dice, e lui la tratta con freddezza. Gli parla di una foto della Conquista dei Quattro Regni, quando Germa abbatté quattro re del North Blue, e gli chiede perché mai rinunci alla vita da principe per quella da pirata. Potrebbe avere lusso, ricchezze e soldati devoti. Sanji ripete che ha tagliato i ponti con la sua famiglia da tempo. Poi entra il loro padre, e Reiju lo saluta.',
-          en: 'In the castle of the Germa Kingdom, Reiju sits in Sanji’s room and will not leave. They have not seen each other in years, she says, and he gives her the cold shoulder. She tells him about a picture of the Conquest of Four Nations, when Germa brought down four kings of the North Blue, and asks why he would give up the life of a prince for a pirate’s. He could have luxury, wealth and soldiers devoted to him. Sanji says again that he cut ties with his family long ago. Then their father walks in, and Reiju greets him.',
+          it: 'Nel castello del Regno di Germa, Reiju siede nella stanza di [[sanji|Sanji]] e non se ne va. Non si vedono da anni, dice, e lui la tratta con freddezza. Gli parla di una foto della Conquista dei Quattro Regni, quando Germa abbatté quattro re del North Blue, e gli chiede perché mai rinunci alla vita da principe per quella da pirata. Potrebbe avere lusso, ricchezze e soldati devoti. Sanji ripete che ha tagliato i ponti con la sua famiglia da tempo. Poi entra il loro padre, e Reiju lo saluta.',
+          en: 'In the castle of the Germa Kingdom, Reiju sits in [[sanji|Sanji]]’s room and will not leave. They have not seen each other in years, she says, and he gives her the cold shoulder. She tells him about a picture of the Conquest of Four Nations, when Germa brought down four kings of the North Blue, and asks why he would give up the life of a prince for a pirate’s. He could have luxury, wealth and soldiers devoted to him. Sanji says again that he cut ties with his family long ago. Then their father walks in, and Reiju greets him.',
         },
       },
     },
@@ -1829,8 +1873,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Le sbarre piegate', en: 'The bent bars' },
         body: {
-          it: 'Anni prima, quando Sanji era chiuso in una cella con una maschera di ferro sul viso, Reiju assisteva mentre [[vinsmoke-ichiji|Ichiji]], [[vinsmoke-niji|Niji]] e [[vinsmoke-yonji|Yonji]] lo picchiavano. Le modifiche ai loro corpi avevano reso i ragazzi incapaci di provare pietà, gli diceva, ma non lei. Quando il Regno di Germa scalò la Red Line per entrare nell’East Blue, Sanji le confidò che voleva diventare cuoco e le chiese se poteva scappare. Reiju piegò le sbarre della sua cella. Fuori, tolta la maschera, gli disse di salire su una nave e lasciarsi alle spalle la sua vecchia vita: un giorno avrebbe incontrato persone che lo avrebbero trattato come meritava.',
-          en: 'Years ago, when Sanji was locked in a cell with an iron mask on his face, Reiju stood by while [[vinsmoke-ichiji|Ichiji]], [[vinsmoke-niji|Niji]] and [[vinsmoke-yonji|Yonji]] beat him. The changes to their bodies had left the boys unable to feel for others, she told him, but not her. When the Germa Kingdom climbed the Red Line into the East Blue, Sanji told her he wanted to become a cook, and asked whether he could get away. Reiju bent the bars of his cell. Outside, with the mask off, she told him to get on a ship and leave his old life behind: one day he would meet people who would treat him as he deserved.',
+          it: 'Anni prima, quando [[sanji|Sanji]] era chiuso in una cella con una maschera di ferro sul viso, Reiju assisteva mentre [[vinsmoke-ichiji|Ichiji]], [[vinsmoke-niji|Niji]] e [[vinsmoke-yonji|Yonji]] lo picchiavano. Le modifiche ai loro corpi avevano reso i ragazzi incapaci di provare pietà, gli diceva, ma non lei. Quando il Regno di Germa scalò la Red Line per entrare nell’East Blue, Sanji le confidò che voleva diventare cuoco e le chiese se poteva scappare. Reiju piegò le sbarre della sua cella. Fuori, tolta la maschera, gli disse di salire su una nave e lasciarsi alle spalle la sua vecchia vita: un giorno avrebbe incontrato persone che lo avrebbero trattato come meritava.',
+          en: 'Years ago, when [[sanji|Sanji]] was locked in a cell with an iron mask on his face, Reiju stood by while [[vinsmoke-ichiji|Ichiji]], [[vinsmoke-niji|Niji]] and [[vinsmoke-yonji|Yonji]] beat him. The changes to their bodies had left the boys unable to feel for others, she told him, but not her. When the Germa Kingdom climbed the Red Line into the East Blue, Sanji told her he wanted to become a cook, and asked whether he could get away. Reiju bent the bars of his cell. Outside, with the mask off, she told him to get on a ship and leave his old life behind: one day he would meet people who would treat him as he deserved.',
         },
       },
     },
@@ -1840,8 +1884,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Una maschera per il viso', en: 'A mask for his face' },
         body: {
-          it: 'Dopo che i fratelli lo hanno pestato, Reiju manda via i medici e si occupa lei di Sanji. Non riesce a capire perché lui si sia lasciato picchiare, né perché sia tornato in un posto che ha cercato tanto di dimenticare, solo per il padrone di un ristorante. In un’altra stanza gli preme sul viso gonfio una maschera di gelatina. Brucia, ma il gonfiore scende, anche se i lividi fanno ancora male. Almeno potrà essere felice da sposato con [[charlotte-pudding|Pudding]], gli dice.',
-          en: 'After his brothers have beaten him, Reiju sends the doctors away and takes care of Sanji herself. She cannot understand why he let it happen, or why he came back to a place he tried so hard to forget, just for the owner of a restaurant. In another room she presses a jelly mask onto his swollen face. It stings, but the swelling goes down, though the bruises still hurt. He can at least be happy married to [[charlotte-pudding|Pudding]], she tells him.',
+          it: 'Dopo che i fratelli lo hanno pestato, Reiju manda via i medici e si occupa lei di [[sanji|Sanji]]. Non riesce a capire perché lui si sia lasciato picchiare, né perché sia tornato in un posto che ha cercato tanto di dimenticare, solo per il padrone di un ristorante. In un’altra stanza gli preme sul viso gonfio una maschera di gelatina. Brucia, ma il gonfiore scende, anche se i lividi fanno ancora male. Almeno potrà essere felice da sposato con [[charlotte-pudding|Pudding]], gli dice.',
+          en: 'After his brothers have beaten him, Reiju sends the doctors away and takes care of [[sanji|Sanji]] herself. She cannot understand why he let it happen, or why he came back to a place he tried so hard to forget, just for the owner of a restaurant. In another room she presses a jelly mask onto his swollen face. It stings, but the swelling goes down, though the bruises still hurt. He can at least be happy married to [[charlotte-pudding|Pudding]], she tells him.',
         },
       },
     },
@@ -1851,8 +1895,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Un bel caratterino', en: 'A lovely personality' },
         body: {
-          it: 'Reiju si è aggirata da sola per il castello, e qualcuno le ha sparato a una gamba. Si è trascinata lungo un corridoio prima di crollare. Ora siede nella stanza di [[charlotte-pudding|Pudding]], legata a una sedia da un homie di gelatina, mentre Pudding ride e le espone il piano: l’intera famiglia Vinsmoke sarà massacrata alle nozze, perché [[charlotte-linlin|Big Mom]] possa prendersi l’esercito di cloni di Germa. Reiju ascolta in silenzio. Parla una volta sola, per dire a Pudding che ha proprio un bel caratterino.',
-          en: 'Reiju has been slipping through the chateau on her own, and someone shoots her in the leg. She drags herself down a corridor before she falls. Now she sits in [[charlotte-pudding|Pudding]]’s room, tied to a chair by a jelly homie, while Pudding laughs and lays out the plan: the whole Vinsmoke family is to be massacred at the wedding, so that [[charlotte-linlin|Big Mom]] can take Germa’s clone army. Reiju listens in silence. She speaks only once, to tell Pudding what a lovely personality she has.',
+          it: 'Reiju si è aggirata da sola per il castello, e qualcuno le ha sparato. Si è trascinata lungo un corridoio prima di crollare. Ora siede nella stanza di [[charlotte-pudding|Pudding]], legata a una sedia da un homie di gelatina, mentre Pudding ride e le espone il piano: l’intera famiglia Vinsmoke sarà massacrata alle nozze, perché [[charlotte-linlin|Big Mom]] possa prendersi l’esercito di cloni di Germa. Reiju ascolta in silenzio. Parla una volta sola, per dire a Pudding che ha proprio un bel caratterino.',
+          en: 'Reiju has been slipping through the chateau on her own, and someone shoots her. She drags herself down a corridor before she falls. Now she sits in [[charlotte-pudding|Pudding]]’s room, tied to a chair by a jelly homie, while Pudding laughs and lays out the plan: the whole Vinsmoke family is to be massacred at the wedding, so that [[charlotte-linlin|Big Mom]] can take Germa’s clone army. Reiju listens in silence. She speaks only once, to tell Pudding what a lovely personality she has.',
         },
       },
     },
@@ -1865,8 +1909,8 @@ export const wholeCakeChronicles = {
           en: 'What their mother wanted',
         },
         body: {
-          it: 'Reiju si sveglia in infermeria con una gamba fasciata e Sanji accanto al letto. Lui le racconta che cosa le ha fatto [[charlotte-pudding|Pudding]], e lei gli crede subito: Pudding le sembrava sospetta e stava indagando su di lei. Ma non devono mettersi in mezzo al massacro, dice. Lei non può disobbedire al loro padre. Racconta a Sanji quello che ricorda della loro madre, [[vinsmoke-sora|Sora]]: è stata felice fino alla fine e non si è pentita di nulla. Sanji è più gentile di chiunque altro, dice Reiju, e le sue manette sono finte, le ha scambiate lei. Deve tornare dai suoi amici. Non incontrerà mai più persone come loro.',
-          en: 'Reiju wakes in the infirmary with a bandaged leg and Sanji at her bedside. He tells her what [[charlotte-pudding|Pudding]] did to her, and she believes him at once: she found Pudding suspicious and had been looking into her. But they should not stand in the way of the massacre, she says. She cannot disobey their father. She tells Sanji what she remembers of their mother, [[vinsmoke-sora|Sora]]: she was happy to the end and regretted nothing. Sanji is kinder than anyone, Reiju says, and his cuffs are fakes she swapped herself. He should go back to his friends. He will never meet people like them again.',
+          it: 'Reiju si sveglia in infermeria con [[sanji|Sanji]] accanto al letto. Lui le racconta che cosa le ha fatto [[charlotte-pudding|Pudding]], e lei gli crede subito: Pudding le sembrava sospetta e stava indagando su di lei. Ma non devono mettersi in mezzo al massacro, dice. Lei non può disobbedire al loro padre. Racconta a Sanji quello che ricorda della loro madre, [[vinsmoke-sora|Sora]]: è stata felice fino alla fine e non si è pentita di nulla. Sanji è più gentile di chiunque altro, dice Reiju, e le sue manette sono finte, le ha scambiate lei. Deve tornare dai suoi amici. Non incontrerà mai più persone come loro.',
+          en: 'Reiju wakes in the infirmary with [[sanji|Sanji]] at her bedside. He tells her what [[charlotte-pudding|Pudding]] did to her, and she believes him at once: she found Pudding suspicious and had been looking into her. But they should not stand in the way of the massacre, she says. She cannot disobey their father. She tells Sanji what she remembers of their mother, [[vinsmoke-sora|Sora]]: she was happy to the end and regretted nothing. Sanji is kinder than anyone, Reiju says, and his cuffs are fakes she swapped herself. He should go back to his friends. He will never meet people like them again.',
         },
       },
     },
@@ -1879,8 +1923,8 @@ export const wholeCakeChronicles = {
           en: 'Through the infirmary window',
         },
         body: {
-          it: 'Mentre [[monkey-d-luffy|Rufy]] attraversa il castello come una furia in cerca di Sanji, una mano gli afferra il braccio e lo trascina nell’infermeria, e Reiju chiude la porta in faccia ai suoi inseguitori. Rufy prova ad avvertirla di [[charlotte-pudding|Pudding]], poi nota la sua gamba fasciata. Sta bene, dice Reiju, e Sanji sa già tutto. Gli ha detto di lasciare l’isola, ma lui è ancora in pensiero per la gente del Baratie e per i Cappello di Paglia. Sollevato, Rufy la ringrazia e salta giù dalla finestra, lasciandola di stucco.',
-          en: 'As [[monkey-d-luffy|Luffy]] storms through the chateau looking for Sanji, a hand grabs his arm and pulls him into the infirmary, and Reiju shuts the door on his pursuers. He tries to warn her about [[charlotte-pudding|Pudding]], then notices her bandaged leg. She is fine, Reiju says, and Sanji already knows. She told him to leave the island, but he is still worried about the people at the Baratie and about the Straw Hats. Relieved, Luffy thanks her and jumps out of the window, to her astonishment.',
+          it: 'Mentre [[monkey-d-luffy|Rufy]] attraversa il castello come una furia in cerca di [[sanji|Sanji]], una mano gli afferra il braccio e lo trascina nell’infermeria, e Reiju chiude la porta in faccia ai suoi inseguitori. Rufy prova ad avvertirla di [[charlotte-pudding|Pudding]], poi nota la sua gamba fasciata. Sta bene, dice Reiju, e Sanji sa già tutto. Gli ha detto di lasciare l’isola, ma lui è ancora in pensiero per la gente del Baratie e per i Cappello di Paglia. Sollevato, Rufy la ringrazia e salta giù dalla finestra, lasciandola di stucco.',
+          en: 'As [[monkey-d-luffy|Luffy]] storms through the chateau looking for [[sanji|Sanji]], a hand grabs his arm and pulls him into the infirmary, and Reiju shuts the door on his pursuers. He tries to warn her about [[charlotte-pudding|Pudding]], then notices her bandaged leg. She is fine, Reiju says, and Sanji already knows. She told him to leave the island, but he is still worried about the people at the Baratie and about the Straw Hats. Relieved, Luffy thanks her and jumps out of the window, to her astonishment.',
         },
       },
     },
@@ -1901,8 +1945,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Un po’ di coscienza', en: 'Some conscience left' },
         body: {
-          it: 'Inseguito da un genio, Sanji grida alla sua famiglia di scappare. Guardandolo, Reiju capisce che è venuto al matrimonio per salvarli, loro che non se lo sono mai meritato, e che nel sangue della famiglia è rimasto dopotutto un po’ di coscienza. Lo ringrazia in silenzio ed è pronta a morire in pace. Poi l’urlo di [[charlotte-linlin|Big Mom]] fa crollare le guardie intorno al tavolo, [[tony-tony-chopper|Chopper]] le infila i tappi nelle orecchie e Sanji spezza le caramelle a calci, liberandoli tutti.',
-          en: 'Chased by a genie, Sanji shouts at his family to run. Watching him, Reiju understands that he came to the wedding to save them, people who never deserved it, and that some conscience is left in their family’s blood after all. She thanks him silently and is ready to die at peace. Then [[charlotte-linlin|Big Mom]]’s scream drops the guards around the table, [[tony-tony-chopper|Chopper]] pushes earplugs into her ears, and Sanji kicks the candy apart and sets them all free.',
+          it: 'Inseguito da un genio, [[sanji|Sanji]] grida alla sua famiglia di scappare. Guardandolo, Reiju capisce che è venuto al matrimonio per salvarli, loro che non se lo sono mai meritato, e che nel sangue della famiglia è rimasto dopotutto un po’ di coscienza. Lo ringrazia in silenzio ed è pronta a morire in pace. Poi l’urlo di [[charlotte-linlin|Big Mom]] fa crollare le guardie intorno al tavolo, [[tony-tony-chopper|Chopper]] le infila i tappi nelle orecchie e Sanji spezza le caramelle a calci, liberandoli tutti.',
+          en: 'Chased by a genie, [[sanji|Sanji]] shouts at his family to run. Watching him, Reiju understands that he came to the wedding to save them, people who never deserved it, and that some conscience is left in their family’s blood after all. She thanks him silently and is ready to die at peace. Then [[charlotte-linlin|Big Mom]]’s scream drops the guards around the table, [[tony-tony-chopper|Chopper]] pushes earplugs into her ears, and Sanji kicks the candy apart and sets them all free.',
         },
       },
     },
@@ -1912,8 +1956,33 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il suo primo bersaglio', en: 'Her first target' },
         body: {
-          it: 'Quando i Vinsmoke escono dalla fortezza di [[capone-bege|Bege]] per affrontare i Pirati di Big Mom, [[charlotte-linlin|Big Mom]] scaglia contro di loro [[prometheus|Prometheus]], e Reiju prende in pieno l’esplosione. I suoi fratelli non ci fanno caso. Mentre lei si rialza, Big Mom sceglie lei come prima da finire e cala il pugno, ma [[monkey-d-luffy|Rufy]] e Sanji sbucano dal corpo di Bege e parano il colpo insieme, lasciando Reiju sbalordita.',
-          en: 'When the Vinsmokes come out of [[capone-bege|Bege]]’s fortress to face the Big Mom Pirates, [[charlotte-linlin|Big Mom]] hurls [[prometheus|Prometheus]] at them, and Reiju takes the blast head-on. Her brothers pay no attention. As she gets back up, Big Mom chooses her as the first to finish off and brings her fist down, but [[monkey-d-luffy|Luffy]] and Sanji burst out of Bege’s body and block the blow together, to Reiju’s shock.',
+          it: 'Quando i Vinsmoke escono dalla fortezza di [[capone-bege|Bege]] per affrontare i Pirati di Big Mom, [[charlotte-linlin|Big Mom]] scaglia contro di loro [[prometheus|Prometheus]], e Reiju prende in pieno l’esplosione. I suoi fratelli non ci fanno caso. Mentre lei si rialza, Big Mom sceglie lei come prima da finire e cala il pugno, ma [[monkey-d-luffy|Rufy]] e [[sanji|Sanji]] sbucano dal corpo di Bege e parano il colpo insieme, lasciando Reiju sbalordita.',
+          en: 'When the Vinsmokes come out of [[capone-bege|Bege]]’s fortress to face the Big Mom Pirates, [[charlotte-linlin|Big Mom]] hurls [[prometheus|Prometheus]] at them, and Reiju takes the blast head-on. Her brothers pay no attention. As she gets back up, Big Mom chooses her as the first to finish off and brings her fist down, but [[monkey-d-luffy|Luffy]] and [[sanji|Sanji]] burst out of Bege’s body and block the blow together, to Reiju’s shock.',
+        },
+      },
+    },
+    {
+      episode: 842,
+      chapter: 871,
+      value: {
+        title: { it: 'Bloccata sul tetto', en: 'Held on the roof' },
+        body: {
+          it: 'Mentre [[caesar-clown|Caesar]] cerca di portare via in volo [[capone-bege|Bege]], Reiju resta sul tetto con [[sanji|Sanji]] e [[monkey-d-luffy|Rufy]], ormai sfinito, per trattenere i Pirati di Big Mom. Vengono sopraffatti. Galette blocca tutti e tre dove si trovano, e [[charlotte-smoothie|Smoothie]] e [[charlotte-daifuku|Daifuku]] si fanno avanti. Il loro padre giace privo di sensi, e [[charlotte-linlin|Big Mom]] ha in pugno il resto della famiglia.',
+          en: 'While [[caesar-clown|Caesar]] tries to fly [[capone-bege|Bege]] away, Reiju stays on the roof with [[sanji|Sanji]] and [[monkey-d-luffy|Luffy]], who is worn out, to hold off the Big Mom Pirates. They are overwhelmed. Galette binds the three of them where they stand, and [[charlotte-smoothie|Smoothie]] and [[charlotte-daifuku|Daifuku]] close in. Their father lies unconscious, and [[charlotte-linlin|Big Mom]] has the rest of the family in her hands.',
+        },
+      },
+    },
+    {
+      episode: 843,
+      chapter: 872,
+      value: {
+        title: {
+          it: 'Fuori dal castello che crolla',
+          en: 'Out of the falling castle',
+        },
+        body: {
+          it: 'Prima che [[charlotte-linlin|Big Mom]] possa finirli, un’esplosione alla base dello Whole Cake Chateau fa crollare l’intero castello, e i Pirati di Big Mom precipitano con lui. Reiju è libera dai legami. [[sanji|Sanji]] porta [[monkey-d-luffy|Rufy]] al sicuro dentro la fortezza di [[capone-bege|Bege]], [[caesar-clown|Caesar]] porta via in volo l’alleanza, e i Vinsmoke fuggono con loro. Alle loro spalle il castello che cade si trasforma in una torta morbida.',
+          en: 'Before [[charlotte-linlin|Big Mom]] can finish them, an explosion at the foot of Whole Cake Chateau brings the whole castle down, and the Big Mom Pirates fall with it. Reiju is free of the bonds. [[sanji|Sanji]] carries [[monkey-d-luffy|Luffy]] to safety inside [[capone-bege|Bege]]’s fortress, [[caesar-clown|Caesar]] flies the alliance away, and the Vinsmokes get away with them. Behind them the falling castle turns into soft cake.',
         },
       },
     },
@@ -1923,8 +1992,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Veleno per il blocco', en: 'Poison for the blockade' },
         body: {
-          it: 'A Cacao Island, messi alle strette dai Pirati di Big Mom, Sanji e [[monkey-d-luffy|Rufy]] stanno per essere colpiti quando Reiju e i suoi fratelli arrivano in volo con le Raid Suit e prendono i proiettili al posto loro. Mentre Sanji vola via sopra la flotta del blocco portando Rufy, gli equipaggi delle navi sotto di loro prendono la mira. Reiju arriva prima e li stende con il suo veleno, perché suo fratello possa fuggire.',
-          en: 'At Cacao Island, cornered by the Big Mom Pirates, Sanji and [[monkey-d-luffy|Luffy]] are about to be shot when Reiju and her brothers fly in wearing their raid suits and take the bullets for them. As Sanji flies off over the blockade fleet carrying Luffy, the crews of the ships below take aim at the two of them. Reiju gets there first and brings them down with her poison, so that her brother can get away.',
+          it: 'A Cacao Island, messi alle strette dai Pirati di Big Mom, [[sanji|Sanji]] e [[monkey-d-luffy|Rufy]] stanno per essere colpiti quando Reiju e i suoi fratelli arrivano in volo con le Raid Suit e prendono i proiettili al posto loro. Mentre Sanji vola via sopra la flotta del blocco portando Rufy, gli equipaggi delle navi sotto di loro prendono la mira. Reiju arriva prima e li stende con il suo veleno, perché suo fratello possa fuggire.',
+          en: 'At Cacao Island, cornered by the Big Mom Pirates, [[sanji|Sanji]] and [[monkey-d-luffy|Luffy]] are about to be shot when Reiju and her brothers fly in wearing their raid suits and take the bullets for them. As Sanji flies off over the blockade fleet carrying Luffy, the crews of the ships below take aim at the two of them. Reiju gets there first and brings them down with her poison, so that her brother can get away.',
         },
       },
     },

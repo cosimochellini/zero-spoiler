@@ -2578,7 +2578,7 @@ export const wholeCakeRelationships = {
     },
     {
       episode: 1093,
-      chapter: 1063,
+      chapter: 1064,
       value: [
         links.crackerKuzan,
         links.crackerLinlin,

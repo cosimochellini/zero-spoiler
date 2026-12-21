@@ -110,6 +110,12 @@ const STORIES = [
   },
   {
     owner: 'charlotte-perospero',
+    en: 'The candy maiden',
+    episode: 849,
+    chapter: 877,
+  },
+  {
+    owner: 'charlotte-perospero',
     en: 'Pedro’s bombs',
     episode: 850,
     chapter: 878,
@@ -123,7 +129,7 @@ const STORIES = [
   {
     owner: 'charlotte-perospero',
     en: 'She remembers',
-    episode: 863,
+    episode: 864,
     chapter: 890,
   },
   {
@@ -179,7 +185,7 @@ const STORIES = [
     owner: 'charlotte-cracker',
     en: 'Frozen with the town',
     episode: 1093,
-    chapter: 1063,
+    chapter: 1064,
   },
   {
     owner: 'vinsmoke-judge',
@@ -263,11 +269,23 @@ const STORIES = [
     episode: 843,
     chapter: 872,
   },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'Waiting on the Sunny',
+    episode: 849,
+    chapter: 877,
+  },
   { owner: 'charlotte-katakuri', en: 'One on one', episode: 850, chapter: 878 },
   { owner: 'charlotte-katakuri', en: 'Snack time', episode: 856, chapter: 883 },
   {
     owner: 'charlotte-katakuri',
-    en: 'No longer her big brother',
+    en: 'Left behind',
+    episode: 858,
+    chapter: 885,
+  },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'A man’s duel',
     episode: 868,
     chapter: 893,
   },
@@ -307,7 +325,13 @@ const STORIES = [
     episode: 840,
     chapter: 869,
   },
-  { owner: 'charlotte-smoothie', en: 'Run', episode: 843, chapter: 873 },
+  { owner: 'charlotte-smoothie', en: 'Run', episode: 844, chapter: 873 },
+  {
+    owner: 'charlotte-smoothie',
+    en: 'Grown to a giant',
+    episode: 868,
+    chapter: 894,
+  },
   {
     owner: 'charlotte-oven',
     en: 'Burning to the touch',
@@ -455,6 +479,18 @@ const STORIES = [
   },
   {
     owner: 'vinsmoke-reiju',
+    en: 'Held on the roof',
+    episode: 842,
+    chapter: 871,
+  },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'Out of the falling castle',
+    episode: 843,
+    chapter: 872,
+  },
+  {
+    owner: 'vinsmoke-reiju',
     en: 'Poison for the blockade',
     episode: 873,
     chapter: 898,
@@ -507,7 +543,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
     'charlotte-cracker',
     [
       ['alive', 796, 837],
-      ['unknown', 1093, 1063],
+      ['unknown', 1093, 1064],
     ],
   ],
   [
@@ -531,6 +567,8 @@ const STATUSES: [owner: string, steps: Step[]][] = [
       ['alive', 819, 852],
       ['captured', 834, 864],
       ['alive', 835, 865],
+      ['captured', 842, 871],
+      ['alive', 843, 872],
     ],
   ],
 ]
