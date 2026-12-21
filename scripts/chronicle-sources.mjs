@@ -239,6 +239,16 @@ const JUST_THIS_ONCE_SOURCE = {
   note: 'Shared with Momonosuke, unlinked in the shared text. Episode_774 is the title episode (Zunesha is in its title). JP 774: Pedro 00:05:15 has heard that Gol D. Roger and Oden-sama said the same here, a great voice that could be heard but not talked with (Oden, filed 960, is left out); as five ships attack, Momonosuke relays that the elephant, guilty of a crime long ago, may only walk and obeys orders; Zunesha asks for permission just once, Luffy tells Momonosuke to say it since his voice will reach it, Momonosuke cries to it not to lose or fall and to drive Jack away, and Zunesha 00:16:11 says it understands, before its trunk throws the flagship into the air. Transcript: one blow of its own trunk. Zunesha page: Qref chap=821 ep=774 (the crime, the fleet wiped out). Chapter (#169): 821, the last event: Momonosuke orders Zunesha to drive Jack away; it answers that it understands and wipes out the fleet with one swing of its trunk (Chapter_821: Zunesha brings its leg back down into the sea, answers that it understood, and one sweep of its trunk destroys the attacking ships; Zunesha Qref chap=821 ep=774).',
 }
 
+const FIVE_BLOCKS_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_918',
+  note: 'Shared by Luffy and Kid, unlinked in the shared text. Their imprisoned step (918/926). Episode 918 shows Luffy and Kid at work in the mine; the chapter has it in 926, from page 10, which episode 919 also adapts (Prisoner Mine Qref chap=926 page=10-12 ep=919, Kid Qref chap=926 page=11-17 ep=919). Both show the forced labour, the stone blocks, one dumpling for five blocks (Hyogoro’s pay in the chapter, Luffy’s in the episode) and Kid’s speed and heap of dumplings. The vow against Kaido is chapter 924 / episode 916. Left out: Kid trampling Luffy’s dumpling (anime only), Luffy’s own heap (episode 919) and the handcuffs, which the Episode 918 page does not mention. https://onepiece.fandom.com/wiki/Chapter_926',
+}
+
+const UDON_FALLS_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_949',
+  note: 'Shared by Luffy and Hyogoro, unlinked in the shared text. The closing step of both (949/949): Luffy stays in Udon to train, but the mine no longer holds anyone. Chapters 948–949 and episodes 948–949: the virus bullets, the infected turning on Luffy’s group, Luffy embracing them, his promise of a Wano without hunger, Luffy knotting the elephant’s trunk so that Babanuki’s shell goes off inside him, and the prisoners overwhelming Daifugo. Solitaire’s fall is anime-only and is left out. https://onepiece.fandom.com/wiki/Chapter_949',
+}
+
 const OFF_TO_MEET_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_764',
   note: 'Shared with Caesar Clown, unlinked in the shared text. Chapter 813 and episode 764: when Sanji throws Nami, Chopper and Brook out, Caesar is left in chains and protests that Sanji did not free him; Sanji holds him at gunpoint; Bege speeds off Zou with both inside. Caesar’s “Capone Bege’s prisoner” affiliation step sits at this pair. Episode_764 Long Summary: Sanji asks for pen and paper, writes the note, says he must sort out this part of his heritage alone, throws Nami, Chopper and Brook out of Bege’s body, holds Caesar at gunpoint, works out that whoever made his bounty Only Alive is arranging the wedding, agrees to go if his crew is spared; Nekomamushi appears behind Bege, who flees with Sanji inside; Sanji promises to come back, and the note says he is going to meet a woman and will be back. Nekomamushi Qref chap=813 ep=764. Chapter (#169): 813 (Chapter_813 Short Summary has the note, Caesar at gunpoint, Nekomamushi and the escape). Second pass: Sanji promises to return before Bege closes his body and runs (Episode_764, Chapter_813), so the promise now comes first. https://onepiece.fandom.com/wiki/Chapter_813',
@@ -508,8 +518,10 @@ export const CHRONICLE_SOURCES = {
     },
     916: {
       source: 'https://onepiece.fandom.com/wiki/Episode_916',
-      note: 'Candidate 914–915 (Qref ep=914,915), moved to 916 because the story includes the prison: ep 914 has the Elephant Gun that grounds Kaido and Speed’s account of Tama; ep 915 the Gear Fourth barrage and Raimei Hakke; only ep 916 has the unconscious Conqueror’s Haki knocking out the guards, Hawkins arresting him, Udon and the cell next to Kid (History Qref chap=924 ep=915, ep2=916). Luffy has no other story at 916. Tama’s survival (Inuarashi, ep 916) is left out: Luffy does not know it. Oden’s name kept out (filed 960): the story says only the ruined castle on the hill. Chapter (#169): 924, the last event: Unconscious Conqueror’s Haki drops the guards; Luffy jailed at Udon next to Kid, both swearing revenge (Chapter_924: Kid is in the next cell and both vow revenge on Kaido (Luffy/History/Wano Qref chap=924 ep=915)).',
+      note: 'Candidate 914–915 (Qref ep=914,915), moved to 916 because the story includes the prison: ep 914 has the Elephant Gun that grounds Kaido and Speed’s account of Tama; ep 915 the Gear Fourth barrage and Raimei Hakke; only ep 916 has the unconscious Conqueror’s Haki knocking out the guards, Kaido’s order to lock him up, Udon and the cell next to Kid (History Qref chap=924 ep=915, ep2=916). Luffy has no other story at 916. Tama’s survival (Inuarashi, ep 916) is left out: Luffy does not know it. Oden’s name kept out (filed 960): the story says only the ruined castle on the hill. Chapter (#169): 924, the last event: Unconscious Conqueror’s Haki drops the guards; Luffy jailed at Udon next to Kid, both swearing revenge (Chapter_924: Kid is in the next cell and both vow revenge on Kaido (Luffy/History/Wano Qref chap=924 ep=915)). His captured step (916/924, #1554). Anime only and left out: Hawkins arresting him, the cuffing, and Luffy taking Tama for dead (episode 914; chapter 923 has Speed say only that Kaido injured them both). https://onepiece.fandom.com/wiki/Chapter_923 https://onepiece.fandom.com/wiki/Chapter_924',
     },
+    918: FIVE_BLOCKS_SOURCE,
+    949: UDON_FALLS_SOURCE,
     956: {
       source: 'https://onepiece.fandom.com/wiki/Episode_956',
       note: 'Candidate 937–956 (Qref ep=937,955,956), filed at the end. Ep 936–937 Hyogoro’s lesson; ep 944–945 Big Mom and the torn-off collars; ep 946 the Rayleigh memory; ep 949 the prison taken; ep 952 and 955 training on rocks and metal; only ep 956 ends with Luffy mastering it by blasting a tree, one day before the raid (History Qref chap=955 ep=956). Ep 955 still has Luffy only training. Luffy has no other story at 956. Chapter (#169): 955, the last event: The day before the raid Luffy masters Ryuo and blasts a tree (Luffy/History/Wano: the day before the Onigashima raid, Luffy tests the advanced form of his Armament Haki against a tree (Qref chap=955 ep=956)).',
@@ -4992,10 +5004,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_937',
       note: 'Chapters 939–940 and episodes 936–937: the Sumo Inferno, the samurai technique that fells Alpacaman without a touch, letting haki flow to the fist, fighting until nightfall, Raizo’s news, Hyogoro’s offer and the prisoners jailed for rebellion. The anime’s word for the technique is left out. https://onepiece.fandom.com/wiki/Chapter_940',
     },
-    '949:949': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_949',
-      note: 'Chapters 948–949 and episodes 948–949: the virus bullets, the infected turning on Luffy’s group, Luffy embracing them, his promise of a Wano without hunger, Babanuki blown up by his own shell, and the prisoners overwhelming Daifugo. Solitaire’s fall is anime-only and is left out. https://onepiece.fandom.com/wiki/Chapter_949',
-    },
+    '949:949': UDON_FALLS_SOURCE,
     '972:970': {
       source: 'https://onepiece.fandom.com/wiki/Episode_972',
       note: 'Shared with Kozuki Oden, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
@@ -6470,6 +6479,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_779',
       note: 'Chapter 824 and episode 779: the drunk Kaido raging over Doflamingo’s capture, his threat to the Worst Generation, Kid beaten in a cell, held with no sentence (his captured step, 779/824, #1554). The SMILE lament is left out (its staging differs). https://onepiece.fandom.com/wiki/Chapter_824',
     },
+    '918:926': FIVE_BLOCKS_SOURCE,
     '929:934': {
       source: 'https://onepiece.fandom.com/wiki/Episode_929',
       note: 'Chapter 924 (pages 14–15) / episode 916, chapter 926 / episode 919, chapter 928 / episode 923 and chapter 934 (page 12) / episode 929 (Kid page): the neighbouring cells, the work contest, the guard and his hippo, the argument over Kaido, the escape news (his alive step, 929/934). https://onepiece.fandom.com/wiki/Chapter_934',
