@@ -3,8 +3,8 @@
 ## Setup
 
 Use Node from `.nvmrc` and npm from `package.json`, then `npm ci` and
-`npm run dev`. Keep optional dependencies: fallow and impeccable's detector each
-arrive as the optional package of your platform.
+`npm run dev`. Keep optional dependencies: fallow, impeccable's detector and
+TypeScript 7 each arrive as the optional package of your platform.
 
 `.npmrc` sets `engine-strict`, so `npm ci` refuses a Node or npm older than
 `engines`. A Node install ships an older npm, so give each new `.nvmrc` Node the
@@ -54,6 +54,13 @@ build's entry and what it imports statically, from
 reached only through a dynamic `import()` does not count. Growth over 2,048
 bytes needs a standalone `client-budget: <reason>` in the PR body; leak checks
 remain blocking and scan every chunk.
+
+Two TypeScripts are installed. `typecheck` and the pre-commit hook run
+TypeScript 7 (`@typescript/native`, an alias of `typescript@7`), which is about
+six times faster. `typescript` stays on 6 for the tools that load its JS API,
+which TypeScript 7 no longer has: typescript-eslint peers `typescript <6.1.0`,
+and `@eslint-react`, unicorn and others import it. Both install a `tsc`, so call
+the one you mean by its path under `node_modules/`.
 
 `gate:design` serves the build and scans its pages with impeccable's detector at
 390 and 1440 px wide. It needs Chrome, Chromium or Edge; set
