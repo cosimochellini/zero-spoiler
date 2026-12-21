@@ -1612,8 +1612,8 @@ const dorne = {
     character: 'doran-martell',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Arianne’s father, who moves Myrcella to the Water Gardens to keep the princess from anyone who would crown her. Arianne believes Doran means Quentyn, Arianne’s brother, to rule Dorne instead.',
-      it: 'Il padre, che trasferisce Myrcella ai Giardini dell’Acqua per tenere la principessa lontana da chi vorrebbe incoronarla. Arianne è convinta che Doran voglia lasciare Dorne al fratello Quentyn.',
+      en: 'Arianne’s father, who moves Myrcella to the Water Gardens to keep the princess from anyone who would crown her. Arianne believes Doran means her brother to rule Dorne instead.',
+      it: 'Il padre, che trasferisce Myrcella ai Giardini dell’Acqua per tenere la principessa lontana da chi vorrebbe incoronarla. Arianne è convinta che Doran voglia lasciare Dorne al fratello di lei.',
     },
   },
   ariMyrcella239: {
@@ -1684,8 +1684,8 @@ const dorne = {
     character: 'doran-martell',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Her father, who keeps Arianne in the Spear Tower for weeks before seeing her. Doran tells Arianne that Dorne will be hers, and that her brother Quentyn has gone overseas to bring back vengeance, justice, fire and blood.',
-      it: 'Il padre, che la tiene per settimane in una torre prima di riceverla. Doran le dice che Dorne passerà a lei, e che il fratello Quentyn è oltremare per riportare vendetta, giustizia, fuoco e sangue.',
+      en: 'Her father, who keeps Arianne in the Spear Tower for weeks before seeing her. Doran tells Arianne that Dorne will be hers, and that her brother has gone overseas to bring back vengeance, justice, fire and blood.',
+      it: 'Il padre, che la tiene per settimane in una torre prima di riceverla. Doran le dice che Dorne passerà a lei, e che il fratello di lei è oltremare per riportare vendetta, giustizia, fuoco e sangue.',
     },
   },
   ariMyrcella266: {

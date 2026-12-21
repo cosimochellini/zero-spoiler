@@ -330,6 +330,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 401,
       revealedAtChapter: 510,
       name: { it: 'Borsalino', en: 'Borsalino' },
+      // His admiral’s name.
+      shortNames: { add: ['Kizaru'] },
       summary: {
         it: 'Un ammiraglio della Marina che atterra sull’arcipelago in piedi su una palla di cannone, con gli occhiali storti e la voce di chi non ha fretta.',
         en: 'A Marine admiral who lands on the archipelago riding a cannonball, spectacles askew and the voice of a man in no hurry at all.',
@@ -554,6 +556,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 484,
       revealedAtChapter: 577,
       name: { it: 'Vasco Shot', en: 'Vasco Shot' },
+      // An ordinary word (Sanji’s Mouton Shot).
+      shortNames: { drop: ['Shot'] },
       summary: {
         it: 'Un pirata chiamato il Beone, uno dei criminali così crudeli che i giornali si rifiutavano di nominarli, ricomparso a Marineford fra i Pirati di Barbanera.',
         en: 'A pirate called the Heavy Drinker, one of the criminals so cruel the papers refused to mention them, back in sight at Marineford among the Blackbeard Pirates.',
@@ -590,6 +594,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 463,
       revealedAtChapter: 556,
       name: { it: 'Sakazuki', en: 'Sakazuki' },
+      // His admiral’s name.
+      shortNames: { add: ['Akainu'] },
       summary: {
         it: 'Un ammiraglio della Marina in completo cremisi, con il viso nascosto sotto la visiera del cappello, che trasforma il pugno in magma.',
         en: 'A Marine admiral in a crimson suit, his face hidden under the peak of his cap, whose fist turns to magma.',
@@ -638,6 +644,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 466,
       revealedAtChapter: 560,
       name: { it: 'Ozu Junior', en: 'Little Oars Jr.' },
+      // An ordinary word.
+      shortNames: { drop: ['Little'] },
       summary: {
         it: 'Un gigante alto quanto una torre, con un cappello di paglia intrecciata in testa, che avanza da solo verso la baia della Marina.',
         en: 'A giant as tall as a tower, a hat of woven straw on his head, walking alone towards the bay the Marines are holding.',
@@ -766,6 +774,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 409,
       revealedAtChapter: 515,
       name: { it: 'Sweet Pea', en: 'Sweet Pea' },
+      // An ordinary word (the Sweet Commanders).
+      shortNames: { drop: ['Sweet'] },
       summary: {
         it: 'Una guerriera kuja che segue una colonna di fumo nella foresta, trova un ragazzo coperto di funghi e prova a strappargli anche l’ultimo, che si allunga invece di staccarsi.',
         en: 'A Kuja warrior who follows a column of smoke into the forest, finds a boy covered in mushrooms, and tries to pull off the last one, which only stretches.',

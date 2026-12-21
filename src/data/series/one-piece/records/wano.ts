@@ -106,6 +106,8 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 923,
       revealedAtChapter: 929,
       name: { it: 'Page One', en: 'Page One' },
+      // An ordinary word.
+      shortNames: { drop: ['One'] },
       summary: {
         it: 'Uno dei Tobiroppo, i sei headliner più forti dei Pirati delle Cento Bestie, che entra nella Capitale fiorita insieme a X Drake, mandato a punire in modo esemplare chi ha sfidato la ciurma.',
         en: 'One of the Tobiroppo, the six strongest headliners of the Beasts Pirates, who walks into the Flower Capital beside X Drake, sent to make an example of whoever crossed the crew.',
@@ -350,6 +352,8 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 982,
       revealedAtChapter: 980,
       name: { it: 'Who’s Who', en: 'Who’s-Who' },
+      // An ordinary word.
+      shortNames: { drop: ['Who'] },
       summary: {
         it: 'Un uomo altissimo dei Tobiroppo con una maschera rossa con le corna e una sigaretta in bocca, che dice a Ulti e Page One di stare zitti quando si mettono a litigare.',
         en: 'A very tall man of the Tobiroppo in a red horned mask, a cigarette in his mouth, who tells Ulti and Page One to be quiet when they start arguing.',
@@ -362,6 +366,8 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 982,
       revealedAtChapter: 980,
       name: { it: 'Black Maria', en: 'Black Maria' },
+      // The Yonta Maria Grand Fleet is Orlumbus’s.
+      shortNames: { drop: ['Maria'] },
       summary: {
         it: 'Una donna altissima dei Tobiroppo in kimono nero con una lunga pipa in mano, a cui piace che Ulti non si tiri mai indietro.',
         en: 'An enormously tall woman of the Tobiroppo in a black kimono, a long pipe in her hand, who likes that Ulti never backs down.',
@@ -1189,10 +1195,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 935,
-          value: {
-            it: 'Famiglia Kozuki, Hiyori, figlia di Oden',
-            en: 'Kozuki family, Hiyori, daughter of Oden',
-          },
+          value: { it: 'Famiglia Kozuki, Hiyori', en: 'Kozuki family, Hiyori' },
         },
       ],
       origin: [{ episode: 921, value: WANO }],

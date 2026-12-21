@@ -108,6 +108,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1090,
       revealedAtChapter: 1061,
       name: { it: 'Prince Grus', en: 'Prince Grus' },
+      // Every prince’s title.
+      shortNames: { drop: ['Prince'] },
       summary: {
         it: 'Un contrammiraglio della Marina con la pelliccia e un berretto dalla visiera enorme, che si rifiuta di portare i più giovani sull’isola dei pirati dove è prigioniero Kobi.',
         en: 'A Marine rear admiral in a fur coat and a cap with an enormous bill, who refuses to take his juniors to the pirate island where Koby is being held.',
@@ -156,6 +158,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1099,
       revealedAtChapter: 1069,
       name: { it: 'S-Snake', en: 'S-Snake' },
+      // An ordinary word (Nola, the giant snake).
+      shortNames: { drop: ['Snake'] },
       summary: {
         it: 'Un’arma del Governo Mondiale con l’aspetto di una bambina, ali nere, una fiamma che le arde sulla schiena e il volto che l’Imperatrice Pirata aveva da piccola.',
         en: 'A World Government weapon shaped like a child, with black wings, a flame burning at her back and the face the Pirate Empress had as a little girl.',
@@ -168,6 +172,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1099,
       revealedAtChapter: 1069,
       name: { it: 'S-Hawk', en: 'S-Hawk' },
+      // Luffy’s Red Hawk and Mihawk’s Hawk-Eye.
+      shortNames: { drop: ['Hawk'] },
       summary: {
         it: 'Un serafino con la faccia da bambino e una grande spada a forma di croce.',
         en: 'A Seraphim with a child’s face and a large cross-shaped sword.',
@@ -180,6 +186,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1098,
       revealedAtChapter: 1068,
       name: { it: 'S-Bear', en: 'S-Bear' },
+      // Bear King, the Clockwork Island pirate, is another man.
+      shortNames: { drop: ['Bear'] },
       summary: {
         it: 'Un serafino con la faccia da bambino su un corpo da gigante, le orecchie d’orso e gli occhiali spessi di Bartholomew Kuma, che il CP0 riporta a Egghead sulla sua nave.',
         en: 'A Seraphim with a child’s face on a giant’s body, Bartholomew Kuma’s bear ears and thick glasses, that CP0 bring back to Egghead on their ship.',
@@ -192,6 +200,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1095,
       revealedAtChapter: 1065,
       name: { it: 'S-Shark', en: 'S-Shark' },
+      // Lu Feld, the Loan Shark King, and Bastille’s Shark Cutter.
+      shortNames: { drop: ['Shark'] },
       summary: {
         it: 'Un serafino costruito sul modello di un uomo-pesce, che nuota nel terreno e nei pavimenti di Egghead come se fossero acqua.',
         en: 'A Seraphim built on the pattern of a fish-man, who swims through the ground and the floors of Egghead as if they were water.',
@@ -501,6 +511,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1141,
       revealedAtChapter: 1107,
       name: { it: 'Red King', en: 'Red King' },
+      // An ordinary word (the Red Hair Pirates).
+      shortNames: { drop: ['Red'] },
       summary: {
         it: 'Un viceammiraglio della Marina enorme e calvo, con un collo lungo pieno di menti e un guanto gigante sul braccio destro, che colpisce con un getto di vapore.',
         en: 'A huge bald Marine vice admiral with a long neck of stacked chins and one giant gauntlet on his right arm, who punches with a blast of steam.',
@@ -563,6 +575,8 @@ export const egghead: OnePieceSaga = {
       // The name on the Poneglyph Robin reads at 548, long before the show puts him on screen.
       nameSaidAt: 548,
       name: { it: 'Joy Boy', en: 'Joy Boy' },
+      // An ordinary word.
+      shortNames: { drop: ['Boy'] },
       summary: {
         it: 'Il primo uomo a essere chiamato pirata, nato novecento anni fa in un regno molto più avanzato del suo tempo, che combatteva con un corpo elastico come Nika, il Dio del Sole.',
         en: 'The first man ever called a pirate, born nine hundred years ago in a kingdom far ahead of its time, who fought with an elastic body like Nika, the Sun God.',

@@ -620,6 +620,8 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 17,
       revealedAtChapter: 124,
       name: { it: 'Black Lorren', en: 'Black Lorren' },
+      // An ordinary word (Castle Black, the black brothers).
+      shortNames: { drop: ['Black'] },
       summary: {
         it: 'Uno degli uomini di ferro che prendono Grande Inverno con Theon Greyjoy.',
         en: 'One of the ironborn who take Winterfell with Theon Greyjoy.',
@@ -738,6 +740,8 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 13,
       revealedAtChapter: 90,
       name: { it: 'Little Walder Frey', en: 'Little Walder Frey' },
+      // An ordinary word (“Little dove”).
+      shortNames: { drop: ['Little'] },
       summary: {
         it: 'Un altro nipote di Walder Frey, mandato a Grande Inverno come pupillo.',
         en: 'Another grandson of Walder Frey, sent to Winterfell as a ward.',
@@ -840,6 +844,8 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 11,
       revealedAtChapter: 87,
       name: { it: 'Mallador Locke', en: 'Mallador Locke' },
+      // The show’s Locke, a Bolton man, is another man.
+      shortNames: { drop: ['Locke'] },
       summary: {
         it: 'Un cavaliere dei Guardiani della notte, nella spedizione del lord comandante oltre la Barriera.',
         en: 'A knight of the Night’s Watch, on the Lord Commander’s ranging beyond the Wall.',
@@ -969,6 +975,8 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 18,
       revealedAtChapter: 142,
       name: { it: 'Lord delle Ossa', en: 'Lord of Bones' },
+      // Every lord’s title, and the Garden of Bones.
+      shortNames: { drop: ['Lord', 'Bones', 'Ossa'] },
       summary: {
         it: 'Un razziatore dei Bruti che porta un’armatura fatta di ossa.',
         en: 'A wildling raider who wears armour made of bones.',
@@ -1124,6 +1132,8 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 20,
       revealedAtChapter: 137,
       name: { it: 'Belwas il Forte', en: 'Strong Belwas' },
+      // “Forte” is the Italian word for fort and strong.
+      shortNames: { drop: ['Forte'] },
       summary: {
         it: 'Un eunuco, ex combattente delle arene, mandato a Qarth dal magistro Illyrio.',
         en: 'A eunuch and former pit fighter, sent to Qarth by Magister Illyrio.',

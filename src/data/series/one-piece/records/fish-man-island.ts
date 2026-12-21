@@ -138,9 +138,10 @@ export const fishManIsland: OnePieceSaga = {
       id: 'vander-decken-ix',
       kind: 'character',
       // Seen and called Vander Decken at 526; the IX comes with his wanted
-      // poster at 529.
+      // poster at 529. The texts of 526 call him Vander Decken.
       revealedAtEpisode: 529,
       revealedAtChapter: 615,
+      nameSaidAt: 526,
       name: { it: 'Van Der Decken IX', en: 'Vander Decken IX' },
       summary: {
         it: 'Il capitano dell’Olandese Volante, la nave fantasma di una vecchia leggenda di marinai, che canta che ogni tesoro sommerso è suo e manda il suo gigante ad abbattere la Sunny per quello che trasporta.',
@@ -196,6 +197,8 @@ export const fishManIsland: OnePieceSaga = {
       // Named at 528 (ch. 609), but 527 (ch. 608) shows only his shadow: he
       // is first seen at 530 (ch. 611). The trident comes at 535 (ch. 616).
       name: { it: 'Hody Jones', en: 'Hody Jones' },
+      // Davy Jones is another man.
+      shortNames: { drop: ['Jones'] },
       summary: {
         it: 'Un uomo-pesce squalo con un berretto rosa e una grande sciarpa bianca, capitano dei Nuovi Pirati Uomini-Pesce, che vuole strappare l’Isola degli Uomini-Pesce a Nettuno e dimostrare agli umani che gli uomini-pesce sono la razza superiore.',
         en: 'A shark fish-man in a pink cap and a big white scarf, captain of the New Fish-Man Pirates, who means to take Fish-Man Island from Neptune and show the humans that fish-men are the supreme race.',
@@ -319,6 +322,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtEpisode: 530,
       revealedAtChapter: 620,
       name: { it: 'Ikaros Muhhi', en: 'Ikaros Much' },
+      // An ordinary word.
+      shortNames: { drop: ['Much'] },
       summary: {
         it: 'Un uomo-pesce calamaro dei Nuovi Pirati Uomini-Pesce che sovrasta il resto della ciurma, con otto braccia e una lancia in ogni mano, ognuna con la punta a forma di calamaro essiccato.',
         en: 'A squid fish-man of the New Fish-Man Pirates who towers over the rest of the crew, with eight arms and a spear in each hand, each spearhead shaped like a dried squid.',
@@ -398,6 +403,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtEpisode: 540,
       revealedAtChapter: 620,
       name: { it: 'Fisher Tiger', en: 'Fisher Tiger' },
+      // An ordinary word.
+      shortNames: { drop: ['Tiger'] },
       summary: {
         it: 'Un uomo-pesce che scala la Red Line fino alla città dei Nobili Mondiali, apre le celle degli schiavi e li riporta giù dietro di sé.',
         en: 'A fish-man who climbs the Red Line up to the city of the World Nobles, opens the slave cells and brings everyone down behind him.',
@@ -428,6 +435,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 626,
       // Rounded up to 626, the chapter that files Otohime, whom the text names.
       name: { it: 'Ministro della Sinistra', en: 'Minister of the Left' },
+      // An ordinary word.
+      shortNames: { drop: ['Left'] },
       summary: {
         it: 'Un tritone pesce gatto basso e tondo, con monocolo, cilindro e bastone, che fa arrestare i Cappello di Paglia e che anni prima corse ad avvertire la regina ubriaca che tutto il regno la stava ascoltando.',
         en: 'A short, round catfish merman with monocle, top hat and cane who has the Straw Hats arrested, and who years ago ran to warn a drunken queen that the whole kingdom could hear her.',
@@ -452,6 +461,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtEpisode: 571,
       revealedAtChapter: 653,
       name: { it: 'Baron Tamago', en: 'Baron Tamago' },
+      // Baron Omatsuri is another man.
+      shortNames: { drop: ['Baron'] },
       summary: {
         it: 'Un barone dal corpo a forma di uovo, con una tazza di tè in testa e un bastone, che accompagna Pekoms a ritirare le caramelle dovute a Big Mom e chiude le frasi con “bon”.',
         en: 'A baron with an egg-shaped body, a teacup on his head and a cane, who comes with Pekoms to collect the sweets owed to Big Mom and ends his sentences with “bon”.',

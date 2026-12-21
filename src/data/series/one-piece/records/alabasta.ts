@@ -681,6 +681,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 120,
       revealedAtChapter: 196,
       name: { it: 'Squadra Tsumegeri', en: 'Tsumegeri Guards' },
+      // “Squadra” is the Italian word for squad.
+      shortNames: { drop: ['Squadra'] },
       summary: {
         it: 'Quattro guardie reali scelte di Alabasta che bevono un’acqua capace di dare cinque minuti di forza enorme, e poi di uccidere chi l’ha bevuta.',
         en: 'Four elite royal guards of Alabasta who drink a water that gives five minutes of enormous strength and then kills whoever drank it.',
@@ -705,6 +707,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 125,
       revealedAtChapter: 206,
       name: { it: 'Miss Father’s Day', en: 'Miss Father’s Day' },
+      // An ordinary word.
+      shortNames: { drop: ['Father'] },
       summary: {
         it: 'Una cecchina vestita da rana che abbatte in volo una guardia reale e sorveglia con il suo compagno un cannone puntato sulla piazza.',
         en: 'A sniper in a frog costume who shoots a royal guard out of the sky and keeps watch with her partner over a cannon aimed at the square.',
@@ -892,16 +896,31 @@ export const alabasta: OnePieceSaga = {
         en: 'He is a duck the size of a man, a saddle on his back and a canteen at his neck, and he runs faster than a horse when his mistress asks it of him. He understands everything said to him and answers in gestures, and drinks from his canteen far more than he should. When she is in danger he puts himself in front of her without thinking.',
       },
       status: [{ episode: 65, value: 'alive' }],
+      // Whose duck he is opens with Vivi at ch 114 / ep 67; Alabasta and his
+      // squad wait for "Captain Karoo" at ch 183 p. 13 / ep 113 (#2243).
       affiliation: [
         {
           episode: 65,
+          value: {
+            it: 'Cavalcatura di Miss Wednesday',
+            en: 'Miss Wednesday’s mount',
+          },
+        },
+        {
+          episode: 67,
+          chapter: 114,
+          value: { it: 'Cavalcatura di Bibi', en: 'Vivi’s mount' },
+        },
+        {
+          episode: 113,
+          chapter: 183,
           value: {
             it: 'Cavalcatura di Bibi; Squadra delle Super Anatre di Alabasta, capitano',
             en: 'Vivi’s mount; Alabasta’s Super Spot-Billed Duck Squad, captain',
           },
         },
       ],
-      origin: [{ episode: 65, value: ALABASTA }],
+      origin: [{ episode: 113, chapter: 183, value: ALABASTA }],
     },
     'mr-5': {
       relationships: alabastaRelationships['mr-5'],

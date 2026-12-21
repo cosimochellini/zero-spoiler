@@ -127,6 +127,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 588,
       revealedAtChapter: 663,
       name: { it: 'Caesar Clown', en: 'Caesar Clown' },
+      // Buggy the Clown.
+      shortNames: { drop: ['Clown'] },
       summary: {
         it: 'Uno scienziato fatto di gas, padrone di un laboratorio su un’isola vietata, che Smoker riconosce come un ex collega di Vegapunk.',
         en: 'A scientist made of gas, master of a laboratory on a forbidden island, whom Smoker names as a former colleague of Vegapunk.',
@@ -228,6 +230,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 634,
       revealedAtChapter: 706,
       name: { it: 'Issho', en: 'Issho' },
+      // His admiral’s name.
+      shortNames: { add: ['Fujitora'] },
       summary: {
         it: 'Un cieco in serie vincente alla roulette che, quando gli uomini della casa lo imbrogliano, li schiaccia sotto un peso improvviso. Poi si scopre che è un ammiraglio della Marina.',
         en: 'A blind man on a winning streak at roulette who, when the house’s men cheat him, crushes them under a sudden weight. He turns out to be a Marine admiral.',
@@ -334,6 +338,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 636,
       revealedAtChapter: 708,
       name: { it: 'Blue Gilly', en: 'Blue Gilly' },
+      // An ordinary word (the East Blue).
+      shortNames: { drop: ['Blue'] },
       summary: {
         it: 'Un combattente dalle gambe lunghissime che nel colosseo usa soltanto i calci, e si muove più in alto della testa degli avversari.',
         en: 'A fighter with enormously long legs who uses nothing but kicks in the colosseum, moving above the heads of his opponents.',
@@ -466,6 +472,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 635,
       revealedAtChapter: 711,
       name: { it: 'Senor Pink', en: 'Señor Pink' },
+      // An ordinary word (pink snow).
+      shortNames: { drop: ['Pink'] },
       summary: {
         it: 'Un omone della famiglia Donquijote con la cuffietta da neonato, gli occhiali da sole, il bavaglino e il ciuccio in bocca, che la famiglia schiera nel torneo del colosseo.',
         en: 'A big man of the Donquixote family in a baby’s bonnet, sunglasses and a bib, with a dummy in his mouth, whom the family puts forward for the colosseum tournament.',
@@ -792,6 +800,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 636,
       revealedAtChapter: 707,
       name: { it: 'Tank Lepanto', en: 'Tank Lepanto' },
+      // Capone Bege’s Fire Tank Pirates.
+      shortNames: { drop: ['Tank'] },
       summary: {
         it: 'Un omone con la barba a punta e due gambe cortissime, che comanda l’esercito di Dressrosa e nel torneo del colosseo combatte per chi lo paga.',
         en: 'A huge man with a pointed beard on legs far too short for him, who commands the army of Dressrosa and fights in the colosseum tournament for whoever pays him.',

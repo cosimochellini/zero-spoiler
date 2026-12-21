@@ -2516,7 +2516,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 13,
     chapter: 91,
-    title: 'Doran’s price',
+    title: 'The price of Dorne',
   },
   {
     id: 'varys',

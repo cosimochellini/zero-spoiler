@@ -407,6 +407,8 @@ export const yorknewCity: HunterSaga = {
       revealedAtEpisode: 43,
       revealedAtChapter: 75,
       name: { it: 'Cane selvatico', en: 'Rabid Dog' },
+      // “Cane” is the Italian word for dog.
+      shortNames: { drop: ['Cane'] },
       summary: {
         it: 'Una delle Bestie dell’Ombra mandate contro la Brigata Fantasma.',
         en: 'One of the Shadow Beasts sent after the Phantom Troupe.',
