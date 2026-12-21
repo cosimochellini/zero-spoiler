@@ -72,11 +72,12 @@ export const wholeCakeChronicles = {
     },
     {
       episode: 835,
+      chapter: 865,
       value: {
-        title: { it: 'La cornice spezzata', en: 'The broken frame' },
+        title: { it: 'Il ritratto in pezzi', en: 'The broken portrait' },
         body: {
-          it: "Deciso a spezzare la calma di Big Mom, [[monkey-d-luffy|Rufy]] attraversa di corsa il caos del matrimonio distrutto portando i pezzi in frantumi di un ritratto che lei conserva di una donna del suo passato, con [[charlotte-katakuri|Katakuri]] alle calcagna per tutto il tragitto. [[charlotte-oven|Oven]] gli afferra le braccia e le surriscalda per farlo cadere, ma [[brook|Brook]] lo congela e gli restituisce i pezzi. Messo alle strette, Rufy allunga le braccia fino al volto di Big Mom e le mostra la cornice spezzata. Lei prende i frammenti, li ricompone, e capisce. L'urlo che segue attraversa la sala e fa cadere tutti quelli intorno a lei.",
-          en: "Determined to break Big Mom's calm, [[monkey-d-luffy|Luffy]] tears through the ruined wedding carrying the shattered pieces of a portrait she keeps of a woman from her past, with [[charlotte-katakuri|Katakuri]] chasing him the whole way. [[charlotte-oven|Oven]] catches his arms and superheats them to make him drop the pieces, but [[brook|Brook]] freezes Oven solid and hands them back. Cornered at last, Luffy stretches his arms to Big Mom's face and shows her the broken frame. She takes the pieces, fits them together, and understands. The scream that follows tears through the hall and drops everyone around her.",
+          it: 'Deciso a far urlare Big Mom, [[monkey-d-luffy|Rufy]] attraversa di corsa il caos del matrimonio distrutto portando i pezzi in frantumi di un ritratto che lei conserva di una donna del suo passato, con [[charlotte-katakuri|Katakuri]] all’inseguimento. Bloccato a terra, Rufy allunga le braccia fino al volto di Big Mom e le mostra il ritratto in pezzi. Lei prende i frammenti e capisce. L’urlo che segue attraversa la sala, e chi le sta intorno non riesce più a muoversi.',
+          en: 'Determined to make Big Mom scream, [[monkey-d-luffy|Luffy]] tears through the ruined wedding carrying the shattered pieces of a portrait she keeps of a woman from her past, with [[charlotte-katakuri|Katakuri]] after him. Pinned to the ground, Luffy stretches his arms to Big Mom’s face and shows her the broken portrait. She takes the pieces and understands. The scream that follows tears through the hall, and those around her can no longer move.',
         },
       },
     },
@@ -612,8 +613,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Un tiro alla gamba', en: 'A shot in the leg' },
         body: {
-          it: 'Nel Mirro-World, [[charlotte-katakuri|Katakuri]] sta massacrando [[monkey-d-luffy|Rufy]], e da un nascondiglio Flambè lo guarda con i suoi seguaci. È la presidente del fan club di Katakuri, votata miglior sorellina da quaranta dei suoi quarantuno fratelli maggiori, e vuole guadagnarsi il suo favore aiutandolo a finire Cappello di Paglia. Il suo cecchino continua a mancare il colpo. Poi un tiro raggiunge Rufy alla gamba, lui scivola, e Katakuri gli squarcia il fianco mentre lei ride.',
-          en: 'In the Mirro-World, [[charlotte-katakuri|Katakuri]] is battering [[monkey-d-luffy|Luffy]], and from a hiding place Flampe watches with her followers. She is president of Katakuri’s fan club, voted best little sister by forty of her forty-one elder brothers, and she means to win his favour by helping him finish off Straw Hat. Her sniper keeps missing. Then a shot hits Luffy in the leg, he slips, and Katakuri tears open his side while she laughs.',
+          it: 'Nel Mirro-World, [[charlotte-katakuri|Katakuri]] sta massacrando [[monkey-d-luffy|Rufy]], e Flambè lo guarda con i suoi seguaci. È la presidente del fan club di Katakuri, e vuole guadagnarsi il suo favore aiutandolo a finire Cappello di Paglia. Il suo cecchino continua a mancare il colpo. Poi un tiro raggiunge Rufy alla gamba, lui non riesce a schivare l’attacco successivo, e Katakuri gli squarcia il fianco mentre lei ride.',
+          en: 'In the Mirro-World, [[charlotte-katakuri|Katakuri]] is battering [[monkey-d-luffy|Luffy]], and Flampe watches with her followers. She is president of Katakuri’s fan club, and she means to win his favour by helping him finish off Straw Hat. Her sniper keeps missing. Then a shot hits Luffy in the leg, he cannot dodge the next attack, and Katakuri tears open his side while she laughs.',
         },
       },
     },
@@ -622,14 +623,15 @@ export const wholeCakeChronicles = {
   'randolph': [
     {
       episode: 792,
+      chapter: 832,
       value: {
         title: {
           it: 'Un coniglio in sella a una gru',
           en: 'A rabbit on a crane',
         },
         body: {
-          it: 'Nella Foresta della Seduzione, [[nami|Nami]], [[tony-tony-chopper|Chopper]] e [[carrot|Carrot]] vengono assaliti da un coniglio in sella a una gru, che mena la lancia così in fretta che solo le orecchie di Carrot, che lo sentono arrivare, li salvano. Corrono a cercare [[monkey-d-luffy|Rufy]], ma lui continua a inseguirli, e Carrot si volta ad affrontarlo: non è un mink, capisce, perché non sa usare l’elettro. Una sua scarica abbatte la gru. Randolph salta via e scaglia la lancia dietro di loro; la schivano, e la lancia si pianta nella testa dell’omone sepolto fino al collo lì vicino.',
-          en: 'In the Seducing Woods, [[nami|Nami]], [[tony-tony-chopper|Chopper]] and [[carrot|Carrot]] are ambushed by a rabbit riding a crane, swinging his spear so fast that only Carrot’s ears, which hear him coming, save them. They run to find [[monkey-d-luffy|Luffy]], but he keeps after them, and Carrot turns to fight him: he is no mink, she realises, because he cannot use electro. A jolt of her own brings the crane down. Randolph leaps clear and hurls his spear after them; they dodge, and it lodges in the head of the big man buried up to his neck nearby.',
+          it: 'Nella Foresta della Seduzione, un coniglio in sella a una gru assale [[nami|Nami]], [[tony-tony-chopper|Chopper]] e [[carrot|Carrot]] a colpi di lancia, ma loro schivano il primo attacco. Lui continua a inseguirli, e Carrot si volta ad affrontarlo: non è un mink, dice, perché non sa usare l’elettro. Una sua scarica abbatte la gru. Randolph salta via e scaglia la lancia dietro di loro; la schivano, e la lancia si pianta nella testa dell’omone sepolto fino al collo lì vicino.',
+          en: 'In the Seducing Woods, [[nami|Nami]], [[tony-tony-chopper|Chopper]] and [[carrot|Carrot]] are ambushed by a rabbit riding a crane and swinging a spear, and they dodge his first attack. He keeps after them, and Carrot turns to fight him: he is no mink, she says, because he cannot use electro. A jolt of her own brings the crane down. Randolph leaps clear and hurls his spear after them; they dodge, and it lodges in the head of the big man buried up to his neck nearby.',
         },
       },
     },
@@ -642,21 +644,19 @@ export const wholeCakeChronicles = {
           en: 'It was the crane’s idea',
         },
         body: {
-          it: '[[nami|Nami]] e [[monkey-d-luffy|Rufy]] sono ancora nella Foresta della Seduzione quando la gru e il suo cavaliere tornano in picchiata ad attaccarli. “Fermo! Randolph!” grida [[charlotte-cracker|Cracker]], e i due si schiantano a terra come se la paura li avesse fatti cadere dal cielo. Quando Cracker gli chiede come si sia permesso di mettersi in mezzo, Randolph chiede scusa e dà la colpa alla gru: è stata un’idea sua. La gru dice che è stata di Randolph. Si scusano insieme, e lo Sweet Commander torna a occuparsi degli intrusi di persona.',
-          en: '[[nami|Nami]] and [[monkey-d-luffy|Luffy]] are still in the Seducing Woods when the crane and its rider swoop back in to strike. “Stop! Randolph!” [[charlotte-cracker|Cracker]] shouts, and the pair crash to the ground as if fear had knocked them out of the air. Asked how he dared get in his way, Randolph apologises and blames the crane: it was his idea. The crane says it was Randolph’s. They apologise together, and the Sweet Commander turns back to the intruders himself.',
+          it: '[[nami|Nami]] e [[monkey-d-luffy|Rufy]] sono ancora nella Foresta della Seduzione quando la gru e il suo cavaliere tornano in picchiata ad attaccarli. [[charlotte-cracker|Cracker]] lancia un grido e i due si schiantano a terra. Lo Sweet Commander è furioso che Randolph si sia messo in mezzo. Randolph chiede scusa e dà la colpa alla gru: è stata lei a costringerlo a venire. La gru nega.',
+          en: '[[nami|Nami]] and [[monkey-d-luffy|Luffy]] are still in the Seducing Woods when the crane and its rider swoop back in to strike. [[charlotte-cracker|Cracker]] shouts, and the pair crash to the ground. The Sweet Commander is furious that Randolph got in his way. Randolph apologises and blames the crane: it made him come. The crane denies it.',
         },
       },
     },
     {
       episode: 815,
+      chapter: 849,
       value: {
-        title: {
-          it: 'La corda che non ha tagliato',
-          en: 'The rope he never cut',
-        },
+        title: { it: 'La Carrot sbagliata', en: 'The wrong Carrot' },
         body: {
-          it: 'Nella casa di [[charlotte-brulee|Brulee]], dentro il mondo degli specchi, una “Carrot” penzola sopra una pentola di zuppa bollente, e Brulee ordina a Randolph di tagliare la corda. Sta per farlo quando un sasso lo colpisce: l’ha lanciato dalla soffitta la vera [[carrot|Carrot]], e quella appesa alla corda è una rana. Brulee gli urla di tagliarla lo stesso, ma Carrot è più veloce e rovescia la pentola bollente addosso a Brulee. Quando Randolph e il resto della casa corrono ad aiutarla, Carrot sbatte a terra una palla di elettro e la scarica li mette al tappeto tutti quanti.',
-          en: 'In [[charlotte-brulee|Brûlée]]’s house inside the mirror world, a “Carrot” dangles over a pot of boiling soup, and Brûlée tells Randolph to cut the rope. He is about to when a rock hits him: the real [[carrot|Carrot]] has thrown it from the attic, and the one on the rope is a frog. Brûlée yells at him to cut it anyway, but Carrot is faster and tips the scalding pot over Brûlée herself. When Randolph and the rest of the house rush to help her, Carrot slams a ball of electro into the floor, and the shock takes every one of them down.',
+          it: 'Nella casa di [[charlotte-brulee|Brulee]], dentro il mondo degli specchi, una “Carrot” penzola sopra una pentola bollente, e Randolph si prepara a tagliare la corda. Un sasso lo colpisce: l’ha lanciato dalla soffitta la vera [[carrot|Carrot]], e quella appesa alla corda è una rana. Carrot scende e con un calcio rovescia la pentola addosso a Brulee. Quando Randolph e gli altri accorrono, Carrot sbatte a terra una palla di elettro e la scarica li mette al tappeto.',
+          en: 'In [[charlotte-brulee|Brûlée]]’s house inside the mirror world, a “Carrot” dangles over a boiling pot, and Randolph gets ready to cut the rope. A rock hits him: the real [[carrot|Carrot]] has thrown it from the attic, and the one on the rope is a frog. Carrot comes down and kicks the pot over Brûlée. When Randolph and the others rush in, Carrot slams a ball of electro into the floor, and the shock takes them down.',
         },
       },
     },

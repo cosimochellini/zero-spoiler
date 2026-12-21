@@ -6912,6 +6912,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2123836",
       "contentSha256": "309c28fc2d2aa1e1fc9e87367fe41aa84c1a6bb84471d1e72f497b19993f8834"
     },
+    "en-Chapter_891.json": {
+      "locale": "en",
+      "title": "Chapter 891",
+      "revision": 2020978,
+      "revisionDate": "2024-08-24T03:58:14Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_891",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2020978",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2020978",
+      "contentSha256": "a63322646ba0d51affa4b047660b5f99acd748a50332e6fefdc17f0b03eb0de8"
+    },
     "en-Chapter_892-821.json": {
       "locale": "en",
       "title": "Chapter 892",
@@ -7971,6 +7981,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2135768",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135768",
       "contentSha256": "2e02c8365cbe57ca0a677d81df490d374b61d3969e0397081c7cc36d24713298"
+    },
+    "en-Charlotte_Linlin/History.json": {
+      "locale": "en",
+      "title": "Charlotte Linlin/History",
+      "revision": 2133001,
+      "revisionDate": "2026-09-20T10:13:04Z",
+      "url": "https://onepiece.fandom.com/wiki/Charlotte_Linlin/History",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2133001",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133001",
+      "contentSha256": "9f429aae21a2eec27aba674bc5e2a0032e6b8bfa0f1cd0286782f93c47989089"
     },
     "en-Charlotte_Lola.json": {
       "locale": "en",
