@@ -309,9 +309,11 @@ brief holds this as an open point.
 
 Drawings follow the
 [`line-drawings` skill](.claude/skills/line-drawings/SKILL.md), which owns their
-rules. In short: one object per record in a 4:5 box, drawn in a single 2px line
-with round caps and no fills, exactly one stroke in the record's tint, no faces
-and no lettering, and nothing the reader has not reached.
+rules. In short: one emblem per record in a 4:5 box, drawn in a single 2px line
+with round caps and no fills, exactly one stroke in the record's tint, no full
+faces and no lettering, and nothing the reader has not reached. When an object
+is hard to recognise at tile size, prefer a stylised portrait like Jinbe or
+Sengoku.
 
 ## Components
 

@@ -1243,7 +1243,7 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // His golden hook upright in its banded cuff, cigar still smoking (92).
+  // His golden hook upright in its banded cuff, smoking cigar and sand at Nanohana (92).
   'crocodile': [
     {
       d: 'M48 113 C47 91 19 86 19 57 C19 7 101 0 113 53 Q92 31 68 42 C45 52 57 73 72 86 Q83 96 82 113',
@@ -1267,6 +1267,19 @@ export const alabastaArt = {
     {
       d: 'M143 133 C159 111 111 107 134 76 C102 100 140 114 133 127',
       role: 'ambient',
+    },
+    {
+      d: dots([
+        [11, 174],
+        [18, 167],
+        [20, 179],
+        [26, 172],
+        [34, 176],
+        [43, 180],
+        [53, 174],
+        [61, 178],
+      ]),
+      role: 'soft',
     },
     shadow(78, 189, 62),
   ],
