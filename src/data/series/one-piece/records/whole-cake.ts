@@ -2379,8 +2379,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'President of Katakuri’s fan club',
       },
       log: {
-        it: 'È una delle sorelle minori di Katakuri e la presidente del suo fan club, e per lui ha solo parole di adorazione: perfetto, bellissimo, sempre impeccabile. Quaranta dei suoi fratelli l’hanno votata miglior sorellina, e lei conta di diventare la preferita anche di Katakuri aiutandolo di nascosto a finire Cappello di Paglia. Tratta i propri seguaci come servitori e punisce senza pensarci chi la delude.',
-        en: 'She is one of Katakuri’s younger sisters and the president of his fan club, and she has nothing but adoration for him: perfect, gorgeous, always flawless. Forty of her brothers voted her best little sister, and she means to become Katakuri’s favourite too by secretly helping him finish off Straw Hat. She treats her followers as servants and punishes whoever lets her down without a second thought.',
+        it: 'È una delle sorelle minori di Katakuri e la presidente del suo fan club, e per lui ha solo parole di adorazione: perfetto, bellissimo, sempre impeccabile. Conta di diventare la sua sorella preferita aiutandolo di nascosto a finire Cappello di Paglia. Tratta i propri seguaci come servitori e punisce senza pensarci chi la delude.',
+        en: 'She is one of Katakuri’s younger sisters and the president of his fan club, and she has nothing but adoration for him: perfect, gorgeous, always flawless. She means to become his favourite sister by secretly helping him finish off Straw Hat. She treats her followers as servants and punishes whoever lets her down without a second thought.',
       },
       status: [{ episode: 867, value: 'unknown' }],
       affiliation: [
