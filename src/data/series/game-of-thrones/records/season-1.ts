@@ -299,6 +299,8 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 3,
       revealedAtChapter: 15,
       name: { it: 'Vecchia Nan', en: 'Old Nan' },
+      // An ordinary word.
+      shortNames: { drop: ['Old'] },
       summary: {
         it: 'Un’anziana della servitù di Grande Inverno che racconta storie ai figli degli Stark.',
         en: 'An old servant at Winterfell who tells stories to the Stark children.',

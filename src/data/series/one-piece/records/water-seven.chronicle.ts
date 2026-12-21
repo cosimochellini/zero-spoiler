@@ -1013,7 +1013,7 @@ export const waterSevenChronicles = {
         title: { it: 'Al comando', en: 'In command' },
         body: {
           it: 'Al tribunale arrivano le notizie: la Franky Family ha superato il cancello principale, uno dei giganti di guardia è a terra e l’altro, [[oimo-and-kashi|Oimo]], sta cedendo. [[spandam|Spandam]], che dovrebbe dare gli ordini, non risponde. Così i Marine si rivolgono al giudice supremo dalle tre teste, che prende in mano la difesa di Enies Lobby. Il suo primo ordine manda al fronte cento uomini della guardia del tribunale, perché diano man forte ai soldati già in campo.',
-          en: 'The news reaches the courthouse: the Franky Family has broken through the main gate, one of the giant gatekeepers is down and the other, [[oimo-and-kashi|Oimo]], is being overwhelmed. [[spandam|Spandam]], who should be giving the orders, cannot be reached. So the Marines turn to the three-headed chief justice, and he takes charge of the defence of Enies Lobby. His first order sends a hundred men of the Watchdog Unit of the Law, the courthouse’s own guard, to join the soldiers already at the front.',
+          en: 'The news reaches the courthouse: the Franky Family has broken through the main gate, one of the giant gatekeepers is down and the other, [[oimo-and-kashi|Oimo]], is being overwhelmed. [[spandam|Spandam]], who should be giving the orders, cannot be reached. So the Marines turn to the three-headed chief justice, and he takes charge of the defence of Enies Lobby. His first order sends a hundred men of the courthouse’s own guard to join the soldiers already at the front.',
         },
       },
     },

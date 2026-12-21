@@ -620,6 +620,8 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 17,
       revealedAtChapter: 124,
       name: { it: 'Black Lorren', en: 'Black Lorren' },
+      // An ordinary word (Castle Black, the black brothers).
+      shortNames: { drop: ['Black'] },
       summary: {
         it: 'Uno degli uomini di ferro che prendono Grande Inverno con Theon Greyjoy.',
         en: 'One of the ironborn who take Winterfell with Theon Greyjoy.',
@@ -973,6 +975,8 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 18,
       revealedAtChapter: 142,
       name: { it: 'Lord delle Ossa', en: 'Lord of Bones' },
+      // Every lord’s title, and the Garden of Bones.
+      shortNames: { drop: ['Lord', 'Bones', 'Ossa'] },
       summary: {
         it: 'Un razziatore dei Bruti che porta un’armatura fatta di ossa.',
         en: 'A wildling raider who wears armour made of bones.',
@@ -1128,6 +1132,8 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 20,
       revealedAtChapter: 137,
       name: { it: 'Belwas il Forte', en: 'Strong Belwas' },
+      // “Forte” is the Italian word for fort and strong.
+      shortNames: { drop: ['Forte'] },
       summary: {
         it: 'Un eunuco, ex combattente delle arene, mandato a Qarth dal magistro Illyrio.',
         en: 'A eunuch and former pit fighter, sent to Qarth by Magister Illyrio.',

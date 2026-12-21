@@ -338,6 +338,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 636,
       revealedAtChapter: 708,
       name: { it: 'Blue Gilly', en: 'Blue Gilly' },
+      // An ordinary word (the East Blue).
+      shortNames: { drop: ['Blue'] },
       summary: {
         it: 'Un combattente dalle gambe lunghissime che nel colosseo usa soltanto i calci, e si muove più in alto della testa degli avversari.',
         en: 'A fighter with enormously long legs who uses nothing but kicks in the colosseum, moving above the heads of his opponents.',

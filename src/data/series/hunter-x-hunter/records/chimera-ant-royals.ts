@@ -716,6 +716,8 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       revealedAtEpisode: 77,
       revealedAtChapter: 187,
       name: { it: 'Regina', en: 'Chimera Ant Queen' },
+      // An ordinary word: the colony's Queen, any queen.
+      shortNames: { drop: ['Queen'] },
       summary: {
         it: 'La regina delle formichimere, molto più grande di qualsiasi altra conosciuta.',
         en: 'The queen of the Chimera Ants, far larger than any known before.',

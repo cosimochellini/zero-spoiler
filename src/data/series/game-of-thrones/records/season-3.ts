@@ -2752,6 +2752,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 27,
       revealedAtChapter: 187,
       name: { it: 'Fantasma di Cuore Alto', en: 'Ghost of High Heart' },
+      // High Heart is the hill she lives on.
+      shortNames: { drop: ['Heart', 'Cuore'] },
       summary: {
         it: 'Una minuscola vecchia che vive tra i ceppi degli alberi del cuore di Cuore Alto e sogna quello che verrà.',
         en: 'A tiny old woman who lives among the weirwood stumps of High Heart and dreams of what is to come.',
@@ -2852,6 +2854,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 28,
       revealedAtChapter: 180,
       name: { it: 'Edric Storm', en: 'Edric Storm' },
+      // Storm’s End, and a storm.
+      shortNames: { drop: ['Storm'] },
       summary: {
         it: 'Un figlio bastardo di re Robert, cresciuto a Capo Tempesta.',
         en: 'A bastard son of King Robert, raised at Storm’s End.',

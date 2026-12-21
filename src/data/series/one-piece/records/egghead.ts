@@ -158,6 +158,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1099,
       revealedAtChapter: 1069,
       name: { it: 'S-Snake', en: 'S-Snake' },
+      // An ordinary word (Nola, the giant snake).
+      shortNames: { drop: ['Snake'] },
       summary: {
         it: 'Un’arma del Governo Mondiale con l’aspetto di una bambina, ali nere, una fiamma che le arde sulla schiena e il volto che l’Imperatrice Pirata aveva da piccola.',
         en: 'A World Government weapon shaped like a child, with black wings, a flame burning at her back and the face the Pirate Empress had as a little girl.',

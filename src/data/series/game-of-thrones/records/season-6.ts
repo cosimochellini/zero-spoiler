@@ -1792,8 +1792,8 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 55,
       revealedAtChapter: 344,
       name: { it: 'Re della Notte', en: 'Night King' },
-      // The Night’s Watch’s “Night”, not his.
-      shortNames: { drop: ['Night'] },
+      // The Night’s Watch’s “Night” (Guardiani della Notte), not his.
+      shortNames: { drop: ['Night', 'Notte'] },
       summary: {
         it: 'Il capo degli Estranei, al comando dell’esercito dei morti.',
         en: 'The leader of the White Walkers, at the head of the army of the dead.',

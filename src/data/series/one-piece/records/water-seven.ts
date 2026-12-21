@@ -1799,7 +1799,7 @@ export const waterSeven: OnePieceSaga = {
       },
       log: {
         it: 'Presiede il tribunale di Enies Lobby, un’unica figura altissima con tre teste e tre cappelli diversi. Con l’isola sotto attacco e Spandam irraggiungibile, la difesa ricade su di lui. Viene a sapere che uno dei giganti del cancello è a terra e l’altro sta cedendo, e manda al fronte cento uomini della guardia del tribunale.',
-        en: 'He presides over the courthouse of Enies Lobby, a single towering figure with three heads under three different hats. With the island under attack and Spandam out of reach, the defence falls to him. He hears that one of the giants at the gate is down and the other is losing, and sends a hundred men of the Watchdog Unit of the Law to the front.',
+        en: 'He presides over the courthouse of Enies Lobby, a single towering figure with three heads under three different hats. With the island under attack and Spandam out of reach, the defence falls to him. He hears that one of the giants at the gate is down and the other is losing, and sends a hundred men of the courthouse’s own guard to the front.',
       },
       status: [{ episode: 267, value: 'alive' }],
       affiliation: [

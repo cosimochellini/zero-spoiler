@@ -52,8 +52,6 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 392,
       revealedAtChapter: 498,
       name: { it: 'Trafalgar Law', en: 'Trafalgar Law' },
-      // An ordinary word (the Watchdog Unit of the Law).
-      shortNames: { drop: ['Law'] },
       summary: {
         it: 'Un capitano-chirurgo con un cappello a macchie e un orso polare in tuta nella ciurma, arrivato all’arcipelago con una taglia da duecento milioni e nessuna fretta.',
         en: 'A surgeon-captain in a spotted hat, a polar bear in a boiler suit in his crew, arrived at the archipelago with a two-hundred-million bounty and no hurry at all.',
@@ -646,6 +644,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 466,
       revealedAtChapter: 560,
       name: { it: 'Ozu Junior', en: 'Little Oars Jr.' },
+      // An ordinary word.
+      shortNames: { drop: ['Little'] },
       summary: {
         it: 'Un gigante alto quanto una torre, con un cappello di paglia intrecciata in testa, che avanza da solo verso la baia della Marina.',
         en: 'A giant as tall as a tower, a hat of woven straw on his head, walking alone towards the bay the Marines are holding.',

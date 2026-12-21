@@ -403,6 +403,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtEpisode: 540,
       revealedAtChapter: 620,
       name: { it: 'Fisher Tiger', en: 'Fisher Tiger' },
+      // An ordinary word.
+      shortNames: { drop: ['Tiger'] },
       summary: {
         it: 'Un uomo-pesce che scala la Red Line fino alla città dei Nobili Mondiali, apre le celle degli schiavi e li riporta giù dietro di sé.',
         en: 'A fish-man who climbs the Red Line up to the city of the World Nobles, opens the slave cells and brings everyone down behind him.',
