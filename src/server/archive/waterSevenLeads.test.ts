@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { THE_BOOKS_OF_OHARA } from '~/data/series/one-piece/records/alabasta.chronicle'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -186,6 +187,12 @@ const STORIES = [
     chapter: 394,
   },
   { owner: 'jaguar-d-saul', en: 'Friends at sea', episode: 278, chapter: 397 },
+  {
+    owner: 'jaguar-d-saul',
+    en: 'The books of Ohara',
+    episode: 1097,
+    chapter: 1066,
+  },
   { owner: 'jaguar-d-saul', en: 'Robin again', episode: 1165, chapter: 1135 },
   { owner: 'jaguar-d-saul', en: 'The Harley', episode: 1168, chapter: 1138 },
   {
@@ -222,6 +229,17 @@ describe('the Water Seven leads’ chronicles', () => {
       )
     },
   )
+})
+
+describe('The books of Ohara', () => {
+  // One event on the arc page (#1999): the same body under both.
+  it.each(['nico-robin', 'jaguar-d-saul'])('is one story, told by $0', (id) => {
+    expect(
+      archive
+        .datedOf(recordIn(archive, id), 'chronicle')
+        .map(({ value }) => value),
+    ).toContainEqual(THE_BOOKS_OF_OHARA.value)
+  })
 })
 
 describe('Kaku held at Egghead', () => {
