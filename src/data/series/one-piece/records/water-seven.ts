@@ -1833,10 +1833,10 @@ export const waterSeven: OnePieceSaga = {
             en: 'Giant castaway on Ohara',
           },
         },
-        // Elbaph’s history professor in chapter 1133, which episode 1163
-        // adapts; the school itself is his affiliation’s, 1164.
+        // Elbaph’s history professor in chapter 1133; the episode is his
+        // affiliation’s, 1164, which shows the school.
         {
-          episode: 1163,
+          episode: 1164,
           chapter: 1133,
           value: {
             it: 'Insegnante di storia a Erbaf',

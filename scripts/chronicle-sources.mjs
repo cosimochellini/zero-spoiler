@@ -1081,7 +1081,7 @@ export const CHRONICLE_SOURCES = {
     },
     1097: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1097',
-      note: 'Episode 1097 and Chapter 1066 place the recovery and Robin’s identification here. Shared by Robin and Saul (#1999). Shaka answers her indirectly in the manga and confirms the name in the anime, so the prose follows Robin’s inference. The bandages are in Chapter_1066 and not in the Episode_1097 summary; Saul’s and Shaka’s pages tell them under references that cite both media. That he is in hiding is left out. https://onepiece.fandom.com/wiki/Chapter_1066',
+      note: 'Episode 1097 and Chapter 1066 place the recovery and Robin’s identification here. Shared by Robin and Saul (#1999). Shaka answers her indirectly in the manga and confirms the name in the anime, so the prose follows Robin’s inference. The leader’s bandages and his hiding, explicit in Chapter_1066 only, are left out. https://onepiece.fandom.com/wiki/Chapter_1066',
     },
     1148: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1148',
@@ -7642,7 +7642,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1097:1066': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1097',
-      note: 'The pair of his alive step. Episode 1097 and Chapter 1066 place the recovery and Robin’s identification here. Shared by Robin and Saul (#1999). Shaka answers her indirectly in the manga and confirms the name in the anime, so the prose follows Robin’s inference. The bandages are in Chapter_1066 and not in the Episode_1097 summary; Saul’s and Shaka’s pages tell them under references that cite both media. That he is in hiding is left out. https://onepiece.fandom.com/wiki/Chapter_1066',
+      note: 'The pair of his alive step. Episode 1097 and Chapter 1066 place the recovery and Robin’s identification here. Shared by Robin and Saul (#1999). Shaka answers her indirectly in the manga and confirms the name in the anime, so the prose follows Robin’s inference. The leader’s bandages and his hiding, explicit in Chapter_1066 only, are left out. https://onepiece.fandom.com/wiki/Chapter_1066',
     },
     '1165:1135': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1165',
