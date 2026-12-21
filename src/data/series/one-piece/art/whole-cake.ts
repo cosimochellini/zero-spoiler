@@ -1383,40 +1383,27 @@ export const wholeCakeArt = {
     shadow(80, 184, 66),
   ],
 
-  // Two royal ships sailing to the Reverie side by side, seen from the sea:
-  // the near one with its stern castle, its top face showing, the hull
-  // hatched below the wale, two big sails bellied by the wind under their
-  // topsails and plain pennants; the far one smaller beside its bow. The
-  // ships of Dressrosa and Prodence sail there together at 879 and lie
-  // anchored together in chapter 903. The council itself, its table and the
-  // Empty Throne come later.
+  // Two royal ships bound for the council (879, chapter 903).
   'reverie': [
-    { d: 'M116 138 H158 L152 152 H122 Z', role: 'soft' },
-    { d: 'M128 138 V76 M148 138 V86', role: 'soft' },
     {
-      d: 'M120 84 H136 C138 96 138 108 136 118 H120 C122 108 122 96 120 84 M141 94 H155 C157 104 157 112 155 120 H141 C143 112 143 104 141 94',
-      role: 'soft',
+      d: 'M7 103 H32 V115 H86 L111 104 L100 140 Q62 155 21 145 Z M15 128 Q58 141 104 123',
     },
-    { d: 'M128 76 l10 2 l-10 2 M148 86 l8 2 l-8 2', role: 'soft' },
-    { d: 'M6 126 V100 H30 V114 H96 L112 104 L104 140 Q60 156 16 148 Z' },
-    { d: 'M30 100 L36 96 V110 M6 100 L12 96 H36', role: 'soft' },
-    { d: 'M12 134 Q58 146 106 128', role: 'soft' },
     {
-      d: 'M20 142 l8 -8 M36 146 l8 -8 M52 147 l8 -8 M68 147 l8 -8 M84 144 l8 -8',
-      role: 'ambient',
+      d: 'M34 115 V97 M34 53 V15 L56 21 L34 28 M81 115 V99 M81 62 V30 L101 36 L81 42',
     },
-    { d: 'M108 106 L120 99' },
-    { d: 'M40 114 V28 M76 114 V38' },
     {
-      d: 'M22 52 H58 C62 68 62 86 58 100 H22 C26 86 26 68 22 52 Z M60 60 H92 C96 74 96 90 92 104 H60 C64 90 64 74 60 60 Z',
+      d: 'M18 53 H54 Q66 76 54 97 H18 Q29 77 18 53 Z M69 62 H98 Q107 82 98 99 H69 Q77 81 69 62 Z',
       role: 'accent',
     },
+    { d: 'M14 53 H58 M64 62 H103 M21 41 H48 M71 52 H93' },
     {
-      d: 'M28 34 H52 C54 40 54 44 52 48 H28 C30 44 30 40 28 34 M64 44 H88 C90 48 90 52 88 56 H64 C66 52 66 48 64 44',
-      role: 'soft',
+      d: 'M112 132 H156 L148 147 H120 Z M133 132 V65 L149 70 L133 76 M133 85 Q153 94 152 119 H133 M124 102 L118 119 H124 Z',
     },
-    { d: 'M40 28 l14 3 l-14 3 M76 38 l12 3 l-12 3', role: 'soft' },
-    ...SEA,
+    {
+      d: 'M30 136 l-3 7 M47 138 l-4 8 M64 138 l-4 8 M81 135 l-4 8',
+      role: 'ambient',
+    },
+    ...SEA.slice(1),
   ],
 
   // Her flag on its pole, the cloth turning over at the fly to show its

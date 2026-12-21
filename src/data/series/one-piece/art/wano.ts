@@ -480,31 +480,23 @@ const KANJURO_BRUSH: Stroke[] = [
 
 /** The drawings of the records filed in the wano stretch of the route. */
 export const wanoArt = {
-  // A closed country seen from the sea: one tall peak, the far flank hatched,
-  // a bank of cloud across it in the record's colour, and roofs at its foot.
-  // The peak and the roofs stand for the country as a whole, an arc's
-  // symbol, not one place in it: Wano itself is first seen at 891.
+  // A cloud belt divides the high peak from the sweeping rooftops below (891).
   'wano': [
-    { d: 'M51.2 78 L80 30 L108.8 78' },
-    { d: 'M38 100 L21.2 128 M122 100 L138.8 128' },
-    { d: 'M80 30 Q84 50 90 76 M97 100 Q100 114 102 128', role: 'soft' },
     {
-      d: 'M86 54 l5 -3 M88 66 l8 -5 M102 112 l10 -6 M104 124 l14 -8',
-      role: 'ambient',
+      d: 'M47 70 Q61 51 71 20 H89 Q99 51 112 66 M29 95 L6 117 M132 95 L154 117',
     },
+    { d: 'M59 49 L70 45 L77 55 L87 40 L99 46 ' },
     {
-      d: 'M24 100 q-6 -12 10 -13 q4 -11 18 -7 q8 -9 20 -1 q10 -7 20 1 q12 -6 20 3 q14 -2 16 9 q10 2 8 8 Z',
+      d: 'M8 87 Q8 73 25 76 Q31 60 49 70 Q60 62 70 73 H100 Q115 58 128 72 Q149 67 152 87 H8 Z M41 97 H84 M105 96 H124',
       role: 'accent',
     },
     {
-      d: 'M110 56 q2 -8 10 -7 q6 -7 13 0 q9 -1 8 7 Z M14 66 q2 -7 9 -6 q6 -6 12 1 q7 0 6 5 Z',
-      role: 'soft',
+      d: 'M22 131 Q48 128 59 108 H101 Q112 128 138 131 Q80 143 22 131 Z M42 135 V155 M118 135 V155 M66 138 V155 M94 138 V155',
     },
     {
-      d: 'M40 150 l12 -12 h56 l12 12 M50 138 l10 -10 h40 l10 10 M64 150 v-8 h32 v8',
-      role: 'soft',
+      d: 'M5 155 H155 M9 42 H40 M20 32 H49 M116 37 H151 M127 48 H143',
+      role: 'ambient',
     },
-    { d: 'M-4 150 H164', role: 'ambient' },
     ...SEA.slice(1),
   ],
 

@@ -11,8 +11,8 @@ import { WORLD_GOVERNMENT_EMBLEM } from './summit-war'
 
 /**
  * The laboratory of Egghead, a giant egg cracked open along its top, seen in
- * 3/4 with the far half of the broken rim behind the near one. The arc draws
- * it full size on its cloud; the place draws it small, over the island.
+ * 3/4 with the far half of the broken rim behind the near one. The place draws
+ * it small, over the island.
  */
 const EGGHEAD_EGG: Stroke[] = [
   { d: 'M44 70 C36 84 35 104 42 120' },
@@ -26,6 +26,17 @@ const EGGHEAD_EGG: Stroke[] = [
     role: 'soft',
   },
   { d: 'M112 94 l7 -7 M112 106 l8 -8 M110 118 l8 -8', role: 'ambient' },
+]
+
+// The closer view on the arc tile leaves more room between the broken edges.
+const ARC_EGG: Stroke[] = [
+  { d: 'M35 55 C20 84 26 106 40 117 Q80 132 120 117 C134 106 140 84 125 55' },
+  { d: 'M35 55 L54 39 L69 46 L83 30 L99 43 L110 39 L125 55' },
+  { d: 'M35 55 L54 74 L69 60 L85 81 L104 61 L114 68 L125 55', role: 'accent' },
+  {
+    d: 'M43 81 Q41 94 50 102 M107 112 l20 -20 M119 86 l12 -12',
+    role: 'ambient',
+  },
 ]
 
 /** Ahiru's arm, raised as she aims it at the incoming ship. */
@@ -63,8 +74,8 @@ const URBAN_BARREL = 'rotate(-14 80 96)'
  * through it (ch. 1115 pp. 8-11, ep. 1149): the upper part still under the
  * egg, the lower part cut off along a straight line and dropping away, its
  * underside hatched, and the slash itself, as the accent, running out past
- * both ends. The cut is below the egg, which stays whole. The arc draws it
- * full size; the place draws it with the egg, over the island.
+ * both ends. The cut is below the egg, which stays whole. The place draws it
+ * with the egg, over the island.
  */
 const EGGHEAD_CLOUD_CUT: Stroke[] = [
   {
@@ -409,17 +420,12 @@ const ALPHA_GLASSES: Stroke[] = [
 
 /** The drawings of the records filed in the egghead stretch of the route. */
 export const eggheadArt = {
-  // The laboratory of Egghead from the sea, as the crew first sees it at
-  // 1090: the giant egg cracked open along its top, its broken rim the
-  // accent, standing on the island cloud that holds it over the water.
-  // No laser bands round the cloud: the Frontier Dome is shown at 1099.
-  // The cloud cut through by Nusjuro at 1149, in `eggheadRedrawn`.
+  // The cracked laboratory on its cloud before the Frontier Dome appears (1090).
   'egghead': [
-    ...EGGHEAD_EGG,
+    ...ARC_EGG,
     {
-      d: 'M8 152 C0 140 10 126 26 130 C28 118 38 114 44 120 C60 130 100 130 116 120 C122 114 132 118 134 130 C150 126 160 140 152 152',
+      d: 'M40 117 Q23 110 20 128 Q2 125 6 143 Q23 156 43 149 Q59 163 80 153 Q99 164 116 149 Q137 156 154 143 Q158 125 140 128 Q137 110 120 117',
     },
-    { d: 'M8 152 Q80 166 152 152', role: 'ambient' },
     ...SEA.slice(1),
   ],
 
@@ -1655,7 +1661,17 @@ export const eggheadRedrawn: Redrawings = {
     {
       episode: 1149,
       chapter: 1115,
-      value: [...softened(EGGHEAD_EGG), ...EGGHEAD_CLOUD_CUT, ...SEA.slice(2)],
+      value: [
+        ...softened(ARC_EGG),
+        {
+          d: 'M40 117 Q24 111 21 125 Q7 124 6 137 H154 Q153 124 139 125 Q136 111 120 117',
+        },
+        { d: 'M4 150 Q80 143 156 150', role: 'accent' },
+        {
+          d: 'M15 158 L144 162 Q138 174 110 170 Q92 180 69 170 Q46 177 34 168 Q17 171 15 158 Z',
+        },
+        ...SEA.slice(2),
+      ],
     },
   ],
   // The Vegaforce-01 destroyed: Kizaru kicks Luffy into it, it explodes,

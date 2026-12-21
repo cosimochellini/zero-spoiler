@@ -127,47 +127,26 @@ const TILT = 'rotate(-24 80 100)'
 
 /** The drawings of the records filed in the elbaf stretch of the route. */
 export const elbafArt = {
-  // The colossal tree rising out of the mist that hangs round Elbaph (1158),
-  // its trunk's far side hatched and its limbs running out of the top, and
-  // in front of it, small, the giants' longboat the crew sails on from 1156:
-  // shields along the rail, the building in the middle, the horns of the
-  // figurehead and the white sail. The tree is seen at 1160 and the ship
-  // docks under it at 1162, both within the arc.
+  // The giants’ longboat (1156) under the tree emerging from the mist (1160–1162).
   'elbaf': [
     {
-      d: 'M72 96 C76 76 74 56 70 34 C66 18 56 8 44 -4 M138 104 C134 84 134 62 140 34 C144 18 154 8 166 -4',
-    },
-    { d: 'M90 44 C90 26 86 12 82 -4 M120 44 C120 26 124 12 128 -4' },
-    {
-      d: 'M88 96 C90 84 88 72 90 58 M120 100 C118 88 122 76 120 62',
-      role: 'soft',
+      d: 'M89 66 C82 47 62 43 42 36 L26 19 M57 41 L49 15 M86 26 L99 48 L102 12 M119 42 Q137 28 141 10 M152 45 Q124 57 131 93',
     },
     {
-      d: 'M128 98 l6 -4 M128 84 l6 -4 M129 70 l6 -4 M131 56 l6 -4',
+      d: 'M107 62 L108 87 M122 56 Q115 76 120 90 M131 50 L152 30',
       role: 'ambient',
     },
+    { d: 'M137 113 Q146 109 155 113 M133 125 H154', role: 'ambient' },
     {
-      d: 'M108 102 q8 -4 16 0 t16 0 t16 0 M98 114 q8 -4 16 0 t16 0 t16 0 t16 0',
-      role: 'soft',
+      d: 'M10 125 Q68 138 119 123 L103 149 Q63 164 24 149 Z M10 125 Q2 107 16 107 M119 123 Q128 109 109 101 M122 112 Q132 99 143 100',
     },
-    { d: 'M10 132 L18 146 Q50 158 84 146 L94 130 Q52 142 10 132 Z' },
-    { d: 'M10 132 C6 124 8 118 14 117' },
+    { d: 'M23 127 V110 L35 100 L47 110 V130 M74 130 V114 M74 67 V57' },
     {
-      d: 'M94 130 C98 124 98 118 95 114 M95 114 q-6 -4 -4 -11 M95 114 q6 -4 11 -2',
+      d: 'M50 67 H94 Q102 91 94 114 H50 Q58 91 50 67 Z M54 90 H98',
+      role: 'accent',
     },
-    {
-      d: [
-        circle(28, 143, 3.5),
-        circle(42, 145, 3.5),
-        circle(56, 146, 3.5),
-        circle(70, 145, 3.5),
-      ].join(' '),
-    },
-    { d: 'M26 137 V126 L36 118 L46 126 V138.5' },
-    { d: 'M66 139 V92' },
-    { d: 'M54 96 H78 L80 126 H52 Z', role: 'accent' },
-    { d: 'M53 111 H79', role: 'soft' },
-    ...SEA,
+    { d: `${circle(39, 142, 6)} ${circle(62, 144, 6)} ${circle(85, 142, 6)}` },
+    ...SEA.slice(1),
   ],
 
   // Bigstein Castle, where it rules, built of toy bricks and drawn in 3/4:
