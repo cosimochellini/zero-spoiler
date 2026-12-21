@@ -2,6 +2,7 @@ import {
   type Drawings,
   moved,
   type Redrawings,
+  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import {
@@ -660,7 +661,10 @@ export const alabastaArt = {
     {
       d: 'M54 42 C56 65 96 58 110 86 M106 42 Q101 54 84 60 M76 64 Q56 73 50 86',
     },
-    ...moved(VIVI_SLASHER, 'translate(40 122) rotate(15) scale(1.25)'),
+    ...moved(
+      softened(VIVI_SLASHER),
+      'translate(40 122) rotate(15) scale(1.25)',
+    ),
     ...moved(VIVI_SLASHER, 'translate(120 122) rotate(-15) scale(1.25)'),
     {
       d: 'M6 138 Q11 184 80 184 Q149 184 154 138',
