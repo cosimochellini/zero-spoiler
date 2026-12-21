@@ -2192,8 +2192,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Un limite di peso', en: 'A weight limit' },
         body: {
-          it: 'La sala d’attesa del colosseo è piena di combattenti famosi, mandati da re lontani o in cerca di gloria, tutti venuti per il Frutto Foco Foco. [[monkey-d-luffy|Rufy]], iscritto come Lucy, si sceglie un’armatura pesante e scopre di aver superato il limite di peso. Mentre si toglie i pezzi di troppo, un bel pirata gli si avvicina per ricordarglielo: c’è un limite di peso per l’equipaggiamento. Si chiama Cavendish.',
-          en: 'The colosseum’s waiting room is full of famous fighters, sent by distant kings or chasing glory, all after the Flame-Flame Fruit. [[monkey-d-luffy|Luffy]], entered as Lucy, picks out a heavy suit of armour and finds he is over the weight limit. As he strips off the extra pieces, a handsome pirate steps up to remind him: there is a weight limit on gear. His name is Cavendish.',
+          it: 'La sala d’attesa del colosseo è piena di combattenti famosi, alcuni mandati dai loro paesi, tutti venuti per il Frutto Foco Foco. [[monkey-d-luffy|Rufy]], iscritto come Lucy, si sceglie un’armatura pesante e scopre di aver superato il limite di peso. Mentre si toglie i pezzi di troppo, un bel pirata gli si avvicina per ricordarglielo: c’è un limite di peso per l’equipaggiamento. Si chiama Cavendish.',
+          en: 'The colosseum’s waiting room is full of famous fighters, some of them sent by their countries, all after the Flame-Flame Fruit. [[monkey-d-luffy|Luffy]], entered as Lucy, picks out a heavy suit of armour and finds he is over the weight limit. As he strips off the extra pieces, a handsome pirate steps up to remind him: there is a weight limit on gear. His name is Cavendish.',
         },
       },
     },
@@ -2226,8 +2226,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Di nuovo umano', en: 'Human again' },
         body: {
-          it: 'Legato dal contratto di [[sugar|Sugar]], Cavendish lavora nel porto sotterraneo come un giocattolo che nessuno ricorda, insieme a combattenti, pirati e cittadini trasformati prima di lui. Poi, nella torre degli ufficiali sopra di loro, [[usopp|Usop]] fa svenire Sugar. In tutta Dressrosa i giocattoli tornano quello che erano, e gli schiavi liberati del porto si rivoltano contro gli uomini della famiglia. Cavendish è di nuovo se stesso, e tutti si ricordano di lui.',
-          en: 'Bound by [[sugar|Sugar]]’s contract, Cavendish works in the underground port as a toy nobody remembers, alongside fighters, pirates and townspeople turned before him. Then, in the officers’ tower above them, [[usopp|Usopp]] makes Sugar faint. All over Dressrosa the toys turn back into what they were, and the freed slaves in the port rise up against the family’s men. Cavendish is himself again, and everyone remembers him.',
+          it: 'Legato dal contratto di [[sugar|Sugar]], Cavendish lavora nel porto sotterraneo come un giocattolo che nessuno ricorda, insieme agli altri giocattoli. Poi, nella torre degli ufficiali sopra di loro, [[usopp|Usop]] fa svenire Sugar. In tutta Dressrosa i giocattoli tornano quello che erano, e gli schiavi liberati del porto si rivoltano contro gli uomini della famiglia. Cavendish è di nuovo se stesso, e tutti si ricordano di lui.',
+          en: 'Bound by [[sugar|Sugar]]’s contract, Cavendish works in the underground port as a toy nobody remembers, alongside the other toys. Then, in the officers’ tower above them, [[usopp|Usopp]] makes Sugar faint. All over Dressrosa the toys turn back into what they were, and the freed slaves in the port rise up against the family’s men. Cavendish is himself again, and everyone remembers him.',
         },
       },
     },
