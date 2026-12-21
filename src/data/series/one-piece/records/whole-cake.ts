@@ -103,6 +103,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtEpisode: 758,
       revealedAtChapter: 808,
       name: { it: 'Cane-tempesta', en: 'Inuarashi' },
+      // “Cane” is the Italian word for dog.
+      shortNames: { drop: ['Cane'] },
       summary: {
         it: 'Il duca cane di Zo, che regna soltanto di giorno, a letto e fasciato dopo l’assalto, che non vuole sentirsi chiamare forte perché è stato sconfitto.',
         en: 'The dog duke of Zou, who rules only by day, bandaged in his sickbed after the raid, who will not be called strong because he was beaten.',
@@ -127,6 +129,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtEpisode: 761,
       revealedAtChapter: 813,
       name: { it: 'Gatto-vipera', en: 'Nekomamushi' },
+      // “Gatto” is the Italian word for cat (the Black Cat Pirates).
+      shortNames: { drop: ['Gatto'] },
       summary: {
         it: 'Il signore della notte di Zo, un enorme mink gatto che si sveglia al tramonto e ride mentre gli portano notizie di guerra.',
         en: 'The night lord of Zou, an enormous cat mink who wakes at sunset and laughs while they bring him news of the war.',

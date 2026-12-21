@@ -33,6 +33,8 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 2,
       name: { it: 'Eddard Stark', en: 'Eddard Stark' },
+      // What his family and friends call him.
+      shortNames: { add: ['Ned'] },
       summary: {
         it: 'Il lord di Grande Inverno, che governa il Nord e fa giustizia di persona.',
         en: 'The lord of Winterfell, who rules the North and carries out his own sentences.',
@@ -712,6 +714,8 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 3,
       revealedAtChapter: 19,
       name: { it: 'Petyr Baelish', en: 'Petyr Baelish' },
+      // His byname.
+      shortNames: { add: ['Littlefinger', 'Ditocorto'] },
       summary: {
         it: 'Il maestro del conio del Concilio ristretto, che conosce Catelyn Stark fin da quando erano ragazzi.',
         en: 'The master of coin on the small council, who has known Catelyn Stark since they were young.',
@@ -1246,6 +1250,8 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 5,
       revealedAtChapter: 35,
       name: { it: 'Mya Stone', en: 'Mya Stone' },
+      // An ordinary word (the Stone Crows, stone men).
+      shortNames: { drop: ['Stone'] },
       summary: {
         it: 'Una giovane che guida i viaggiatori lungo il sentiero di montagna fino al Nido dell’Aquila.',
         en: 'A young woman who guides travellers up the mountain path to the Eyrie.',
@@ -1449,6 +1455,8 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 4,
       revealedAtChapter: 30,
       name: { it: 'Hugh della Valle', en: 'Hugh of the Vale' },
+      // The Vale is the region.
+      shortNames: { drop: ['Vale', 'Valle'] },
       summary: {
         it: 'Un giovane cavaliere, un tempo scudiero di Jon Arryn, il defunto Primo Cavaliere del Re.',
         en: 'A young knight, once squire to Jon Arryn, the late Hand of the King.',
@@ -1761,6 +1769,8 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 23,
       revealedAtChapter: 35,
       name: { it: 'Brynden Tully', en: 'Brynden Tully' },
+      // His byname.
+      shortNames: { add: ['Blackfish', 'Pesce Nero'] },
       summary: {
         it: 'Lo zio di Catelyn Stark, chiamato il Pesce Nero.',
         en: 'Catelyn Stark’s uncle, known as the Blackfish.',
@@ -1991,6 +2001,8 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 41,
       revealedAtChapter: 22,
       name: { it: 'Bowen Marsh', en: 'Bowen Marsh' },
+      // An ordinary word (a marsh).
+      shortNames: { drop: ['Marsh'] },
       summary: {
         it: 'Il capo degli attendenti dei Guardiani della notte.',
         en: 'The head of the stewards of the Night’s Watch.',
@@ -2030,6 +2042,8 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 8,
       revealedAtChapter: 53,
       name: { it: 'Jafer Flowers', en: 'Jafer Flowers' },
+      // Loras Tyrell is the Knight of Flowers.
+      shortNames: { drop: ['Flowers'] },
       summary: {
         it: 'Un ranger dei Guardiani della notte, del gruppo di Benjen Stark.',
         en: 'A ranger of the Night’s Watch, in Benjen Stark’s party.',

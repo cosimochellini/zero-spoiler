@@ -149,6 +149,8 @@ export const waterSeven: OnePieceSaga = {
       revealedAtChapter: 315,
       // Rounded up to 315, the chapter that files Hamburg, whom the text names.
       name: { it: 'Big Pan', en: 'Big Pan' },
+      // An ordinary word.
+      shortNames: { drop: ['Big'] },
       summary: {
         it: 'Il più grosso dei tre Groggy Monsters di Foxy, che sovrasta perfino i compagni di squadra, con la barba arancione, una bocca piena di denti aguzzi e una pinna che gli spunta dalla schiena.',
         en: 'The biggest of Foxy’s three Groggy Monsters, towering even over his own teammates, with an orange beard, a mouthful of sharp teeth and a fin rising from his back.',
@@ -161,6 +163,8 @@ export const waterSeven: OnePieceSaga = {
       revealedAtEpisode: 227,
       revealedAtChapter: 321,
       name: { it: 'Kuzan', en: 'Kuzan' },
+      // His admiral’s name.
+      shortNames: { add: ['Aokiji'] },
       summary: {
         it: 'Un ammiraglio della Marina che arriva pedalando su una bicicletta sul mare ghiacciato, si presenta sbadigliando e congela l’acqua sotto i piedi di chi ha davanti.',
         en: 'A Marine admiral who arrives pedalling a bicycle across a frozen sea, introduces himself mid-yawn, and turns the water under your feet to ice.',

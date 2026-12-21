@@ -2162,6 +2162,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 22,
       revealedAtChapter: 150,
       name: { it: 'Alla Tyrell', en: 'Alla Tyrell' },
+      // “Alla” is an Italian preposition (“alla locanda”).
+      shortNames: { drop: ['Alla'] },
       summary: {
         it: 'Una cugina di Margaery Tyrell, tra le sue compagne ad Approdo del Re.',
         en: 'A cousin of Margaery Tyrell, one of her companions in King’s Landing.',
@@ -2274,6 +2276,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 23,
       revealedAtChapter: 164,
       name: { it: 'Willem Lannister', en: 'Willem Lannister' },
+      // Yoren’s brother Willem is another man.
+      shortNames: { drop: ['Willem'] },
       summary: {
         it: 'Un giovane scudiero di Casa Lannister, fatto prigioniero dalla parte di Robb Stark.',
         en: 'A young squire of House Lannister, taken prisoner by Robb Stark’s side.',
@@ -2290,6 +2294,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 23,
       revealedAtChapter: 164,
       name: { it: 'Martyn Lannister', en: 'Martyn Lannister' },
+      // Martyn Rivers, a Frey bastard, is another man.
+      shortNames: { drop: ['Martyn'] },
       summary: {
         it: 'Un giovane scudiero di Casa Lannister, prigioniero a Delta delle Acque con il fratello Willem.',
         en: 'A young squire of House Lannister, held prisoner at Riverrun with his brother Willem.',
@@ -2326,6 +2332,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 60,
       revealedAtChapter: 179,
       name: { it: 'Walder Rivers', en: 'Walder Rivers' },
+      // Every Riverlands bastard’s name (Martyn Rivers).
+      shortNames: { drop: ['Rivers'] },
       summary: {
         it: 'Uno dei figli di lord Walder Frey, mandato a Delta delle Acque con il fratellastro Lothar.',
         en: 'One of Lord Walder Frey’s sons, sent to Riverrun with his half-brother Lothar.',
@@ -2378,6 +2386,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 29,
       revealedAtChapter: 195,
       name: { it: 'Aegon Frey', en: 'Aegon Frey' },
+      // Aegon the Conqueror and King Aegon (Egg) are other men.
+      shortNames: { drop: ['Aegon'] },
       summary: {
         it: 'Un nipote di lord Walder Frey, detto Campanello, che faceva da giullare alle Torri Gemelle.',
         en: 'A grandson of Lord Walder Frey, called Jinglebell, who played the fool at the Twins.',
@@ -2522,6 +2532,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 21,
       revealedAtChapter: 144,
       name: { it: 'Small Paul', en: 'Small Paul' },
+      // An ordinary word (the small council).
+      shortNames: { drop: ['Small'] },
       summary: {
         it: 'Un confratello enorme dei Guardiani della notte, nella spedizione oltre la Barriera.',
         en: 'A huge brother of the Night’s Watch, on the ranging beyond the Wall.',
@@ -2635,6 +2647,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 22,
       revealedAtChapter: 157,
       name: { it: 'Tom di Settecorrenti', en: 'Tom of Sevenstreams' },
+      // Fat Tom (Tomard) is another man.
+      shortNames: { drop: ['Tom'] },
       summary: {
         it: 'Un cantante, uno dei fuorilegge della Fratellanza senza vessilli.',
         en: 'A singer, one of the outlaws of the Brotherhood Without Banners.',
@@ -2702,6 +2716,8 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 24,
       revealedAtChapter: 173,
       name: { it: 'Cacciatore Pazzo', en: 'Mad Huntsman' },
+      // Ordinary words (the Mad King, the Hunter’s Gate).
+      shortNames: { drop: ['Mad', 'Cacciatore'] },
       summary: {
         it: 'Un cacciatore delle Terre dei Fiumi che dà la caccia agli uomini e li lascia nelle gabbie.',
         en: 'A huntsman of the riverlands who hunts down men and leaves them in cages.',

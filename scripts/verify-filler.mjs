@@ -46,6 +46,24 @@ const KEPT = new Set([
 ])
 
 /**
+ * English titles rewritten to leave out a name the manga says only later,
+ * since the guide reaches a chapter reader at the entry's chapter (#2243):
+ * each with the release title it stands for.
+ * @type {Partial<Record<string, string>>}
+ */
+const RETITLED = {
+  'Coby-Meppo’s Resolve! A Vice-Admiral’s Parental Affection!':
+    'Coby-Meppo’s Resolve! Vice-Admiral Garp’s Parental Affection!',
+}
+
+/**
+ * The release title an English title stands for: its own, unless rewritten.
+ * @param {string} title The English title.
+ * @returns {string} The release title.
+ */
+const releaseOf = (title) => RETITLED[title] ?? title
+
+/**
  * A title as comparable text: no line break and what follows it, markup,
  * release notes or punctuation, and no case.
  * @param {string} raw The title as written.
@@ -355,7 +373,7 @@ export function titleProblems(entries, english, italian) {
     const it = italian.get(`Episodio ${String(episode)}`) ?? ''
     const heard = TITLE_FIELDS.map((name) => normalise(fieldOf(en, name)))
     const sung = normalise(fieldOf(it, 'titolo') || fieldOf(it, 'titolotrad'))
-    if (!heard.includes(normalise(title.en))) {
+    if (!heard.includes(normalise(releaseOf(title.en)))) {
       problems.push(
         `episode ${String(episode)} en title "${title.en}" is not on the wiki`,
       )

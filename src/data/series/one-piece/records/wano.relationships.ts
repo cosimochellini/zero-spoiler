@@ -129,8 +129,8 @@ const links = {
     character: 'kinemon',
     type: { en: 'Comrade', it: 'Compagno' },
     summary: {
-      en: 'Kiku embraces Kin’emon when they reunite at the ruins of Oden Castle.',
-      it: 'Kiku abbraccia Kin’emon quando si ritrovano tra le rovine del castello di Oden.',
+      en: 'Kiku embraces Kin’emon when they reunite at the ruins of the Kozuki castle.',
+      it: 'Kiku abbraccia Kin’emon quando si ritrovano tra le rovine del castello dei Kozuki.',
     },
   },
   kikuIzo: {
@@ -490,8 +490,8 @@ const links = {
     character: 'kawamatsu',
     type: { en: 'Guardian', it: 'Tutore' },
     summary: {
-      en: 'Kawamatsu raises Hiyori after the fall of Oden Castle, giving her his own food.',
-      it: 'Kawamatsu cresce Hiyori dopo la caduta del castello di Oden, cedendole il proprio cibo.',
+      en: 'Kawamatsu raises Hiyori after the fall of the Kozuki castle, giving her his own food.',
+      it: 'Kawamatsu cresce Hiyori dopo la caduta del castello dei Kozuki, cedendole il proprio cibo.',
     },
   },
   hiyoriDenjiro: {
@@ -686,8 +686,8 @@ const links = {
     character: 'kozuki-hiyori',
     type: { en: 'Child he raised', it: 'Bambina che ha cresciuto' },
     summary: {
-      en: 'Kawamatsu reunites with Hiyori, whom he raised after Oden Castle burned.',
-      it: 'Kawamatsu ritrova Hiyori, che ha cresciuto dopo l’incendio del castello di Oden.',
+      en: 'Kawamatsu reunites with Hiyori, whom he raised after the Kozuki castle burned.',
+      it: 'Kawamatsu ritrova Hiyori, che ha cresciuto dopo l’incendio del castello dei Kozuki.',
     },
   },
   kawaGyuki: {
@@ -769,8 +769,8 @@ const links = {
     character: 'edward-newgate',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
-      en: 'Whitebeard takes Oden aboard after seeing him abandon a trial to help Toki.',
-      it: 'Barbabianca accoglie Oden a bordo dopo averlo visto abbandonare una prova per aiutare Toki.',
+      en: 'Whitebeard takes Oden aboard after seeing him abandon a trial to help a woman in danger.',
+      it: 'Barbabianca accoglie Oden a bordo dopo averlo visto abbandonare una prova per aiutare una donna in pericolo.',
     },
   },
   odenToki: {

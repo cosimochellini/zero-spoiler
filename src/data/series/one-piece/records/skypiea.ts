@@ -500,6 +500,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtEpisode: 181,
       revealedAtChapter: 275,
       name: { it: 'Capo degli Shandia', en: 'Shandia Chief' },
+      // The Shandia are his people; “capo” is the Italian word for chief.
+      shortNames: { drop: ['Shandia', 'Capo'] },
       summary: {
         it: 'Il vecchio capo degli Shandia, con la testa di una bestia per elmo e un bastone in mano, che ai bambini del villaggio ha insegnato che cosa il suo popolo ha perso insieme alla sua terra.',
         en: 'The old chief of the Shandia, a beast’s head worn for a helmet and a staff in his hand, who taught the village children what their people lost along with their land.',
@@ -511,6 +513,9 @@ export const skypiea: OnePieceSaga = {
       kind: 'character',
       revealedAtEpisode: 187,
       revealedAtChapter: 292,
+      // Named with his picture book, Noland the Liar, in chapter 227 and
+      // episode 148, where Cricket says he descends from him.
+      nameSaidAt: 148,
       name: { it: 'Montblanc Noland', en: 'Montblanc Noland' },
       summary: {
         it: 'L’esploratore che quattrocento anni fa torna dal mare parlando di una città d’oro e finisce giustiziato come bugiardo perché non sa mostrarla.',

@@ -1341,6 +1341,8 @@ export const season6: ThronesSaga = {
         it: 'Patrek della Montagna del Re',
         en: 'Patrek of King’s Mountain',
       },
+      // Patrek is also Jason Mallister’s son; the Mountain is Gregor Clegane.
+      shortNames: { drop: ['Patrek', 'Mountain', 'Montagna'] },
       summary: {
         it: 'Un cavaliere tra gli uomini della regina giunti a Castello Nero con la regina Selyse.',
         en: 'A knight among the queen’s men who come to Castle Black with Queen Selyse.',
@@ -1446,6 +1448,8 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 54,
       revealedAtChapter: 297,
       name: { it: 'Principe Straccione', en: 'Tattered Prince' },
+      // Every prince’s title.
+      shortNames: { drop: ['Prince', 'Principe'] },
       summary: {
         it: 'Il capitano della Compagnia del Vento, una compagnia di mercenari al soldo di Yunkai.',
         en: 'The captain of the Windblown, a sellsword company in the pay of Yunkai.',
@@ -1701,6 +1705,8 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 57,
       revealedAtChapter: 344,
       name: { it: 'Lyanna Mormont', en: 'Lyanna Mormont' },
+      // Lyanna Stark, Eddard’s late sister, is another woman.
+      shortNames: { drop: ['Lyanna'] },
       summary: {
         it: 'La giovanissima lady dell’Isola dell’Orso.',
         en: 'The young lady of Bear Island.',
@@ -1720,6 +1726,8 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 60,
       revealedAtChapter: 301,
       name: { it: 'Wylla Manderly', en: 'Wylla Manderly' },
+      // Wylla, Edric Dayne’s wet nurse, is another woman.
+      shortNames: { drop: ['Wylla'] },
       summary: {
         it: 'Una nipote di lord Wyman Manderly, a Porto Bianco.',
         en: 'A granddaughter of Lord Wyman Manderly, at White Harbor.',
@@ -1784,6 +1792,8 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 55,
       revealedAtChapter: 344,
       name: { it: 'Re della Notte', en: 'Night King' },
+      // The Night’s Watch’s “Night”, not his.
+      shortNames: { drop: ['Night'] },
       summary: {
         it: 'Il capo degli Estranei, al comando dell’esercito dei morti.',
         en: 'The leader of the White Walkers, at the head of the army of the dead.',
@@ -1890,6 +1900,8 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 54,
       revealedAtChapter: 296,
       name: { it: 'Griff il Giovane', en: 'Young Griff' },
+      // Ordinary words (the Young Wolf).
+      shortNames: { drop: ['Young', 'Giovane'] },
       summary: {
         it: 'Il giovane che viaggia con Griff, presentato alla Compagnia Dorata come il principe Aegon Targaryen.',
         en: 'The young man who travels with Griff, presented to the Golden Company as Prince Aegon Targaryen.',
@@ -1908,6 +1920,8 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 55,
       revealedAtChapter: 299,
       name: { it: 'Vedova del porto', en: 'Widow of the Waterfront' },
+      // Ordinary words (the Widow’s Tower, a widow).
+      shortNames: { drop: ['Widow', 'Vedova'] },
       summary: {
         it: 'Una donna d’affari di Volantis che un tempo è stata schiava.',
         en: 'A businesswoman of Volantis who was once a slave.',

@@ -919,6 +919,8 @@ export const eastBlue: OnePieceSaga = {
       // chapter episode 504 adapts, which only keeps it covered longer.
       revealedAtChapter: 589,
       name: { it: 'Padrone della scogliera', en: 'Lord of the Coast' },
+      // “Padrone” is the Italian word for master.
+      shortNames: { drop: ['Padrone'] },
       summary: {
         it: 'Il Re del mare delle acque davanti al Villaggio di Foosha, che dieci anni prima della partenza di Rufy ha inghiottito un bandito con tutta la barca e strappato il braccio sinistro a un capitano pirata.',
         en: 'The Sea King of the waters off Foosha Village, which swallowed a bandit and his boat in one bite and took a pirate captain’s left arm ten years before Luffy sailed.',
@@ -2221,7 +2223,7 @@ export const eastBlue: OnePieceSaga = {
         { episode: 1150, chapter: 1117, value: 'alive' },
       ],
       affiliation: [
-        { episode: 21, value: { it: 'Pirati di Creek', en: 'Krieg Pirates' } },
+        { episode: 21, value: { it: 'Pirata', en: 'Pirate' } },
         {
           episode: 27,
           value: {

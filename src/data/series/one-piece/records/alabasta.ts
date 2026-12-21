@@ -681,6 +681,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 120,
       revealedAtChapter: 196,
       name: { it: 'Squadra Tsumegeri', en: 'Tsumegeri Guards' },
+      // “Squadra” is the Italian word for squad.
+      shortNames: { drop: ['Squadra'] },
       summary: {
         it: 'Quattro guardie reali scelte di Alabasta che bevono un’acqua capace di dare cinque minuti di forza enorme, e poi di uccidere chi l’ha bevuta.',
         en: 'Four elite royal guards of Alabasta who drink a water that gives five minutes of enormous strength and then kills whoever drank it.',
@@ -705,6 +707,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 125,
       revealedAtChapter: 206,
       name: { it: 'Miss Father’s Day', en: 'Miss Father’s Day' },
+      // An ordinary word.
+      shortNames: { drop: ['Father'] },
       summary: {
         it: 'Una cecchina vestita da rana che abbatte in volo una guardia reale e sorveglia con il suo compagno un cannone puntato sulla piazza.',
         en: 'A sniper in a frog costume who shoots a royal guard out of the sky and keeps watch with her partner over a cannon aimed at the square.',
@@ -896,8 +900,8 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 65,
           value: {
-            it: 'Cavalcatura di Bibi; Squadra delle Super Anatre di Alabasta, capitano',
-            en: 'Vivi’s mount; Alabasta’s Super Spot-Billed Duck Squad, captain',
+            it: 'Cavalcatura di Miss Wednesday; Squadra delle Super Anatre di Alabasta, capitano',
+            en: 'Miss Wednesday’s mount; Alabasta’s Super Spot-Billed Duck Squad, captain',
           },
         },
       ],

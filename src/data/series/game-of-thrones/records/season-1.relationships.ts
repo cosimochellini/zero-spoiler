@@ -16667,8 +16667,8 @@ const kingsLanding3 = {
     character: 'gregor-clegane',
     type: { en: 'Bannerman', it: 'Alfiere' },
     summary: {
-      en: 'The knight he sends with Lord Tarly against the northmen marching on the coast. He is loath to hand him over to Prince Doran.',
-      it: 'Il cavaliere che manda con lord Tarly contro i nordici in marcia verso la costa. È restio a consegnarlo al principe Doran.',
+      en: 'The knight he sends with Lord Tarly against the northmen marching on the coast. He is loath to hand him over to the Prince of Dorne.',
+      it: 'Il cavaliere che manda con lord Tarly contro i nordici in marcia verso la costa. È restio a consegnarlo al principe di Dorne.',
     },
   },
   tywTyrionSansaBook: {

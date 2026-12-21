@@ -692,8 +692,8 @@ export const season5: ThronesSaga = {
         },
       ],
       log: {
-        it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella al principe Trystane, figlio di Doran, e di incoronare Myrcella regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
-        en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes. She urges her uncle Doran to wed Princess Myrcella to his son Trystane and crown Myrcella queen, as Dornish law allows: the Lannisters would march on Dorne and bleed in its passes.',
+        it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella al figlio di Doran, e di incoronare Myrcella regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
+        en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes. She urges her uncle Doran to wed Princess Myrcella to his son and crown Myrcella queen, as Dornish law allows: the Lannisters would march on Dorne and bleed in its passes.',
       },
       status: [
         { episode: 42, chapter: 228, source: 'chapter', value: 'captured' },
@@ -1671,6 +1671,8 @@ export const season5: ThronesSaga = {
       revealedAtEpisode: 41,
       revealedAtChapter: 233,
       name: { it: 'Gyles Rosby', en: 'Gyles Rosby' },
+      // Rosby is also his town, and Lady Bethany Rosby another woman.
+      shortNames: { drop: ['Rosby'] },
       summary: {
         it: 'Un vecchio lord malato che la regina nomina maestro del conio.',
         en: 'An old and sickly lord whom the queen names master of coin.',
@@ -1726,6 +1728,8 @@ export const season5: ThronesSaga = {
       revealedAtEpisode: 46,
       revealedAtChapter: 265,
       name: { it: 'Bardo Blu', en: 'Blue Bard' },
+      // Ordinary words (Bael the Bard, blue eyes).
+      shortNames: { drop: ['Blue', 'Bard', 'Bardo'] },
       summary: {
         it: 'Un cantore di corte, tra i preferiti della regina Margaery.',
         en: 'A singer at court, one of Queen Margaery’s favourites.',

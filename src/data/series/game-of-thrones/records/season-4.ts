@@ -497,6 +497,8 @@ export const season4: ThronesSaga = {
       revealedAtEpisode: 40,
       revealedAtChapter: 306,
       name: { it: 'Corvo con tre occhi', en: 'Three-Eyed Crow' },
+      // An ordinary word (the Stone Crows).
+      shortNames: { drop: ['Crow'] },
       summary: {
         it: 'Un vecchio che vive tra le radici di un albero-diga, in una grotta oltre la Barriera.',
         en: 'An old man who lives among the roots of a weirwood, in a cave beyond the Wall.',
