@@ -7982,6 +7982,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135768",
       "contentSha256": "2e02c8365cbe57ca0a677d81df490d374b61d3969e0397081c7cc36d24713298"
     },
+    "en-Charlotte_Linlin/History.json": {
+      "locale": "en",
+      "title": "Charlotte Linlin/History",
+      "revision": 2133001,
+      "revisionDate": "2026-09-20T10:13:04Z",
+      "url": "https://onepiece.fandom.com/wiki/Charlotte_Linlin/History",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2133001",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133001",
+      "contentSha256": "9f429aae21a2eec27aba674bc5e2a0032e6b8bfa0f1cd0286782f93c47989089"
+    },
     "en-Charlotte_Lola.json": {
       "locale": "en",
       "title": "Charlotte Lola",

@@ -587,7 +587,7 @@ const STORIES = [
 const SCENES = [
   {
     owner: 'charlotte-linlin',
-    en: 'The broken frame',
+    en: 'The broken portrait',
     episode: 835,
     chapter: 865,
   },

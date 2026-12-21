@@ -2379,8 +2379,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'President of Katakuri’s fan club',
       },
       log: {
-        it: 'È una delle sorelle minori di Katakuri e la presidente del suo fan club, e per lui ha solo parole di adorazione: perfetto, bellissimo, sempre impeccabile. Conta di diventare la sua sorella preferita aiutandolo di nascosto a finire Cappello di Paglia. Tratta i propri seguaci come servitori e punisce senza pensarci chi la delude.',
-        en: 'She is one of Katakuri’s younger sisters and the president of his fan club, and she has nothing but adoration for him: perfect, gorgeous, always flawless. She means to become his favourite sister by secretly helping him finish off Straw Hat. She treats her followers as servants and punishes whoever lets her down without a second thought.',
+        it: 'È una delle sorelle minori di Katakuri e la presidente del suo fan club, e per lui ha solo parole di adorazione: perfetto, sempre impeccabile. Conta di diventare la sua sorella preferita aiutandolo di nascosto a finire Cappello di Paglia. Tratta i propri seguaci come servitori e punisce senza pensarci chi la delude.',
+        en: 'She is one of Katakuri’s younger sisters and the president of his fan club, and she has nothing but adoration for him: to her he is perfect, always flawless. She means to become his favourite sister by secretly helping him finish off Straw Hat. She treats her followers as servants and punishes whoever lets her down without a second thought.',
       },
       status: [{ episode: 867, value: 'unknown' }],
       affiliation: [
@@ -2402,8 +2402,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Crane-riding spearman of the Big Mom Pirates',
       },
       log: {
-        it: 'È un coniglio con il mantello e un cappello piumato, e attraversa la Foresta della Seduzione in sella a una gru così in fretta da piombare sugli intrusi prima che lo sentano arrivare. Mena una lancia a doppia lama e, quando la sua cavalcatura viene abbattuta, la scaglia dietro a chi scappa. Carrot, che lo affronta corpo a corpo, si accorge che non è un mink: non sa usare l’elettro.',
-        en: 'He is a rabbit in a cape and a feathered hat, and he rides a crane through the Seducing Woods fast enough to fall on intruders before they hear him coming. He swings a double-bladed spear and, when his mount is brought down, throws it after whoever is running. Carrot, who fights him hand to hand, notices that he is no mink: he cannot use electro.',
+        it: 'È un coniglio con il mantello e un cappello piumato, e attraversa la Foresta della Seduzione in sella a una gru così in fretta da cogliere di sorpresa gli intrusi. Mena una lancia a doppia lama e, quando la sua cavalcatura viene abbattuta, la scaglia dietro a chi scappa. Carrot, che lo affronta corpo a corpo, si accorge che non è un mink: non sa usare l’elettro.',
+        en: 'He is a rabbit in a cape and a feathered hat, and he rides a crane through the Seducing Woods fast enough to take intruders by surprise. He swings a double-bladed spear and, when his mount is brought down, throws it after whoever is running. Carrot, who fights him hand to hand, notices that he is no mink: he cannot use electro.',
       },
       status: [{ episode: 792, value: 'alive' }],
       affiliation: [

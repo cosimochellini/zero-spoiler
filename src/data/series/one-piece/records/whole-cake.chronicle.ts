@@ -74,10 +74,10 @@ export const wholeCakeChronicles = {
       episode: 835,
       chapter: 865,
       value: {
-        title: { it: 'La cornice spezzata', en: 'The broken frame' },
+        title: { it: 'Il ritratto in pezzi', en: 'The broken portrait' },
         body: {
-          it: 'Deciso a far urlare Big Mom, [[monkey-d-luffy|Rufy]] attraversa di corsa il caos del matrimonio distrutto portando i pezzi in frantumi di un ritratto che lei conserva di una donna del suo passato, con [[charlotte-katakuri|Katakuri]] alle calcagna per tutto il tragitto. Bloccato a terra, Rufy allunga le braccia fino al volto di Big Mom e le mostra la cornice spezzata. Lei prende i frammenti, li ricompone, e capisce. L’urlo che segue attraversa la sala e fa cadere tutti quelli intorno a lei.',
-          en: 'Determined to make Big Mom scream, [[monkey-d-luffy|Luffy]] tears through the ruined wedding carrying the shattered pieces of a portrait she keeps of a woman from her past, with [[charlotte-katakuri|Katakuri]] chasing him the whole way. Pinned to the ground, Luffy stretches his arms to Big Mom’s face and shows her the broken frame. She takes the pieces, fits them together, and understands. The scream that follows tears through the hall and drops everyone around her.',
+          it: 'Deciso a far urlare Big Mom, [[monkey-d-luffy|Rufy]] attraversa di corsa il caos del matrimonio distrutto portando i pezzi in frantumi di un ritratto che lei conserva di una donna del suo passato, con [[charlotte-katakuri|Katakuri]] all’inseguimento. Bloccato a terra, Rufy allunga le braccia fino al volto di Big Mom e le mostra il ritratto in pezzi. Lei prende i frammenti e capisce. L’urlo che segue attraversa la sala, e chi le sta intorno non riesce più a muoversi.',
+          en: 'Determined to make Big Mom scream, [[monkey-d-luffy|Luffy]] tears through the ruined wedding carrying the shattered pieces of a portrait she keeps of a woman from her past, with [[charlotte-katakuri|Katakuri]] after him. Pinned to the ground, Luffy stretches his arms to Big Mom’s face and shows her the broken portrait. She takes the pieces and understands. The scream that follows tears through the hall, and those around her can no longer move.',
         },
       },
     },
@@ -630,7 +630,7 @@ export const wholeCakeChronicles = {
           en: 'A rabbit on a crane',
         },
         body: {
-          it: 'Nella Foresta della Seduzione, [[nami|Nami]], [[tony-tony-chopper|Chopper]] e [[carrot|Carrot]] vengono assaliti da un coniglio in sella a una gru, armato di lancia, e schivano il suo primo attacco. Lui continua a inseguirli, e Carrot si volta ad affrontarlo: non è un mink, dice, perché non sa usare l’elettro. Una sua scarica abbatte la gru. Randolph salta via e scaglia la lancia dietro di loro; la schivano, e la lancia si pianta nella testa dell’omone sepolto fino al collo lì vicino.',
+          it: 'Nella Foresta della Seduzione, un coniglio in sella a una gru assale [[nami|Nami]], [[tony-tony-chopper|Chopper]] e [[carrot|Carrot]] a colpi di lancia, ma loro schivano il primo attacco. Lui continua a inseguirli, e Carrot si volta ad affrontarlo: non è un mink, dice, perché non sa usare l’elettro. Una sua scarica abbatte la gru. Randolph salta via e scaglia la lancia dietro di loro; la schivano, e la lancia si pianta nella testa dell’omone sepolto fino al collo lì vicino.',
           en: 'In the Seducing Woods, [[nami|Nami]], [[tony-tony-chopper|Chopper]] and [[carrot|Carrot]] are ambushed by a rabbit riding a crane and swinging a spear, and they dodge his first attack. He keeps after them, and Carrot turns to fight him: he is no mink, she says, because he cannot use electro. A jolt of her own brings the crane down. Randolph leaps clear and hurls his spear after them; they dodge, and it lodges in the head of the big man buried up to his neck nearby.',
         },
       },
