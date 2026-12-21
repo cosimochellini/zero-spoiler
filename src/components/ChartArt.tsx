@@ -19,9 +19,9 @@ import { color, dur, ease, rule } from '~/styles/tokens.stylex'
  * round caps and joins, kept at 2px whatever size the card is drawn at
  * (`non-scaling-stroke`); no fills anywhere; one colour per drawing for the
  * main stroke, every other line in the second ink, and a muted dashed line for
- * ground, water and other things that are merely there. Characters are an
- * object that stands for them — a straw hat, three sheathed swords, a violin —
- * never a face and never lettering. Places are the place.
+ * ground, water and other things that are merely there. Characters use a
+ * distinctive object or a stylised portrait without eyes, mouths or
+ * lettering. Places are the place.
  *
  * Each drawing is a list of strokes rather than JSX so the rules live in this
  * one renderer and a new drawing is data, not markup. The strokes are decorative:

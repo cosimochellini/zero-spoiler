@@ -18,6 +18,10 @@ review, fix review findings on, or merge a pull request.
 
 ## Design
 
+For character drawings, read `.claude/skills/line-drawings/SKILL.md`. When an
+object alone is hard to recognise at tile size, prefer a stylised line portrait
+like Jinbe or Sengoku.
+
 Load the `impeccable` skill (`.agents/skills/impeccable/SKILL.md`; Claude Code
 reads its own copy in `.claude/skills/impeccable/`) before you change the UI.
 

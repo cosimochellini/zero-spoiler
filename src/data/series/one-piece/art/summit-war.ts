@@ -81,28 +81,61 @@ const WARSHIP = 'M0 0 H36 L29 9 H7 Z M17 0 V-17 L31 -5 H17'
 const SQUARD_KATANA =
   'translate(80 104) rotate(-34) scale(1.2) translate(-77 -100)'
 
-/**
- * Jinbe's great wave, beside his chains first and under the helm later: the
- * body of the wave plain, the curling crest in his colour, its face hatched.
- */
-const GREAT_WAVE: Stroke[] = [
+// Jinbe's swept hair, curled sideburns and upward-pointing lower fangs.
+const JINBE_SIDE: Stroke[] = [
   {
-    d: 'M88 84 C60 84 26 110 18 160 C30 142 50 126 72 122 C100 116 128 100 132 66',
+    d: 'M73 33 Q30 27 21 71 L10 64 Q5 80 18 92 C6 101 10 119 23 125 Q21 137 36 144 L60 149',
   },
   {
-    d: 'M88 84 C110 84 118 66 126 46 C124 74 110 90 96 96 C110 92 122 82 132 66',
-    role: 'accent',
+    d: 'M71 39 Q55 42 46 61 C29 60 26 77 37 83 C47 88 53 73 43 72 Q38 72 40 77',
   },
-  { d: 'M96 80 q-8 4 -4 12 M112 66 q-6 4 -2 10', role: 'soft' },
+  { d: 'M64 37 Q44 40 35 58 M43 45 L34 49 M28 59 L24 72', role: 'ambient' },
+  { d: 'M69 82 Q63 72 51 71 Q56 59 68 70 L74 79', role: 'soft' },
   {
-    d: dots([
-      [134, 50],
-      [120, 40],
-      [140, 70],
-    ]),
+    d: 'M20 85 C24 97 41 88 39 105 C38 117 21 115 24 104 Q26 98 32 103 M24 125 Q31 129 38 124',
+  },
+  { d: 'M46 135 Q37 118 48 96 Q51 117 64 129 Q58 137 46 135 Z' },
+]
+const JINBE: Stroke[] = [
+  {
+    d: 'M73 34 L70 25 Q54 19 62 6 Q72 12 81 5 Q94 1 101 13 L89 25 L87 34 Z M70 25 H89 M74 13 L78 24 M92 12 L84 24',
+  },
+  ...JINBE_SIDE,
+  ...moved(JINBE_SIDE, MIRROR),
+  {
+    d: 'M46 61 Q80 48 114 61 M38 88 Q40 97 30 98 M122 88 Q120 97 130 98 M60 149 L65 159 L72 156 L80 166 L88 156 L95 159 L100 149',
     role: 'soft',
   },
-  { d: 'M40 136 l8 -7 M54 128 l9 -6 M70 122 l8 -4', role: 'ambient' },
+  {
+    d: 'M14 79 C15 93 47 81 45 107 Q44 119 34 121 M146 79 C145 93 113 81 115 107 Q116 119 126 121 M61 143 Q80 150 99 143',
+    role: 'accent',
+  },
+  { d: 'M123 79 L105 91 L113 91 L97 105' },
+]
+
+const JINBE_HELM: Stroke[] = [
+  { d: `${circle(68, 56, 30)} ${circle(68, 56, 24)}` },
+  {
+    d: 'M74.5 58.7 L90.2 65.2 M70.7 62.5 L77.2 78.2 M65.3 62.5 L58.8 78.2 M61.5 58.7 L45.8 65.2 M61.5 53.3 L45.8 46.8 M65.3 49.5 L58.8 33.8 M70.7 49.5 L77.2 33.8 M74.5 53.3 L90.2 46.8',
+  },
+  {
+    d: [
+      'M95.7 67.5 L104 70.9 M79.5 83.7 L82.9 92 M56.5 83.7 L53.1 92 M40.3 67.5 L32 70.9 M40.3 44.5 L32 41.1 M56.5 28.3 L53.1 20 M79.5 28.3 L82.9 20 M95.7 44.5 L104 41.1',
+      circle(107.3, 72.3, 2.5),
+      circle(84.3, 95.3, 2.5),
+      circle(51.7, 95.3, 2.5),
+      circle(28.7, 72.3, 2.5),
+      circle(28.7, 39.7, 2.5),
+      circle(51.7, 16.7, 2.5),
+      circle(84.3, 16.7, 2.5),
+      circle(107.3, 39.7, 2.5),
+    ].join(' '),
+  },
+  {
+    d: 'M92.1 60.3 L97.1 61.1 M90.2 66.4 L94.7 68.5 M86.8 71.7 L90.6 75 M82.1 76.1 L84.9 80.2 M76.4 79 L78.1 83.7 M70.1 80.4 L70.6 85.4 M63.7 80.1 L62.9 85.1',
+    role: 'ambient',
+  },
+  { d: `${circle(68, 56, 7)} ${dot(68, 56)}` },
 ]
 
 /** Sabo's top hat with goggles on the brim, worn before the flame and after. */
@@ -665,32 +698,15 @@ export const summitWarArt = {
     shadow(86, 194, 64),
   ],
 
-  // His epithet's great wave, the crest in his colour, and beside it a stub
-  // of the Level 6 cell wall with its iron plate and the chain sagging to a
-  // cuff on the floor: he is chained in that cell next to Ace in episode 430
-  // (ch. 528). The wave stays: over the open sea with the cuff broken from
-  // 451, carrying the Sunny's helm from 980, in `summitWarRedrawn`.
+  // The chain and cuffs beneath his topknot and fangs at Impel Down (430).
   'jinbe': [
-    ...moved(GREAT_WAVE, 'translate(34 30) scale(0.8)'),
-    { d: 'M-4 64 H36 V160', role: 'soft' },
+    ...JINBE,
+    { d: `${ellipse(26, 164, 18, 7)} ${ellipse(134, 164, 18, 7)}` },
     {
-      d: 'M-4 88 H36 M-4 112 H36 M-4 136 H36 M16 64 V88 M8 88 V112 M24 112 V136 M12 136 V160',
-      role: 'ambient',
+      d: 'M8 164 v10 a18 7 0 0 0 36 0 v-10 M116 164 v10 a18 7 0 0 0 36 0 v-10',
     },
-    { d: 'M10 72 h14 v14 h-14z' },
-    {
-      d: [
-        ellipse(17, 94, 3, 5),
-        ellipse(20, 106, 3, 5),
-        ellipse(24, 118, 3, 5),
-        ellipse(29, 130, 3, 5),
-      ].join(' '),
-    },
-    {
-      d: `${ellipse(34, 150, 12, 4.5)} ${ellipse(34, 150, 7, 2.5)} M22 150 v4 C22 160 46 160 46 154 V150`,
-    },
-    { d: 'M-4 162 H164', role: 'ambient', dashed: true },
-    shadow(90, 168, 44),
+    { d: 'M42 174 L57 183 M118 174 L103 183 M69 187 H91' },
+    { d: `${ellipse(63, 185, 10, 5)} ${ellipse(97, 185, 10, 5)}` },
   ],
 
   // Marine Headquarters above the quay, before the cannons appear (45).
@@ -886,27 +902,26 @@ export const summitWarArt = {
     shadow(80, 176, 74),
   ],
 
-  // His round spectacles folded shut and hung by a temple from the top of
-  // his sword's cross hilt, the two lenses overlapping in 3/4 in his colour,
-  // the far rim seen through the near lens, clear of the blade. The sword
-  // lies on its side beneath them: a double-edged straight blade, the guard
-  // standing up, the wrapped grip and the round pommel. He is first seen in
-  // the glasses in episode 398 (ch. 504), and he stops Kizaru with the sword
-  // inside the arc, in episode 404 (ch. 512).
+  // Round spectacles above the straight sword he draws at Sabaody (398, 404).
   'silvers-rayleigh': [
-    { d: 'M102 154 L40 156 L28 162 L40 168 L102 170 Z' },
-    { d: 'M100 162 L38 162', role: 'soft' },
-    { d: 'M102 104 H110 V180 H102 Z' },
-    { d: 'M110 156 H136 C140 156 140 168 136 168 H110' },
-    { d: 'M116 156 l3 12 M124 156 l3 12 M132 156 l3 12', role: 'soft' },
-    { d: circle(147, 162, 9) },
-    { d: 'M142 167 l8 -8 M146 170 l6 -6', role: 'ambient' },
-    { d: 'M101 112 C100 98 112 96 112 106 L112 116' },
-    { d: `${circle(124, 124, 17)} ${circle(140, 130, 17)}`, role: 'accent' },
-    { d: 'M131 108 Q135 106 139 113' },
-    { d: 'M112 118 L150 122', role: 'soft' },
-    { d: 'M131 120 q3 -6 9 -6', role: 'soft' },
-    shadow(90, 186, 60),
+    { d: `${circle(43, 65, 30)} ${circle(117, 65, 30)}`, role: 'accent' },
+    { d: 'M72 58 Q80 51 88 58 M13 60 H6 V69 H13 M147 60 H154 V69 H147' },
+    {
+      d: 'M7 60 L32 22 Q39 14 47 23 M153 60 L128 22 Q121 14 113 23',
+      role: 'soft',
+    },
+    {
+      d: 'M24 64 l15 -17 M31 70 l19 -22 M98 64 l15 -17 M105 70 l19 -22',
+      role: 'ambient',
+    },
+    { d: 'M99 132 L23 134 L5 143 L23 152 L99 154 Z' },
+    { d: 'M6 143 H99 M23 134 L31 143 L23 152', role: 'soft' },
+    { d: 'M99 111 Q104 106 109 111 V175 Q104 180 99 175Z' },
+    { d: 'M109 135 H138 V151 H109' },
+    { d: 'M113 135 l6 16 M122 135 l6 16 M131 135 l6 16', role: 'soft' },
+    { d: circle(148, 143, 10) },
+    { d: 'M143 147 l8 -9 M149 149 l5 -6', role: 'ambient' },
+    shadow(81, 185, 63),
   ],
 
   // One of his gauntlets lying on its side, the cuff flaring open towards the
@@ -1077,29 +1092,31 @@ export const summitWarArt = {
     shadow(82, 166, 58),
   ],
 
-  // A mangrove broken by his light: the beam coming straight down from the
-  // top left in his colour, bursting where it strikes, the stump splintered
-  // across on its arching roots with its shaded side hatched, and the top of
-  // the trunk toppling away, its cut end seen. He fells one with a beam in
-  // episode 401.
+  // His amber shades, striped lapels and a flash of light at Sabaody (401).
   'borsalino': [
-    { d: 'M2 14 L54 86 M12 8 L64 80', role: 'accent' },
+    { d: 'M12 56 Q80 41 148 56 M8 58 H18 M142 58 H152 M66 68 Q80 54 94 68' },
     {
-      d: 'M46 74 l-10 -2 M70 70 l4 -10 M44 94 l-10 4 M74 88 l8 4',
+      d: 'M16 57 C28 53 60 52 68 62 C75 73 59 100 36 100 C18 100 11 76 16 57Z M144 57 C132 53 100 52 92 62 C85 73 101 100 124 100 C142 100 149 76 144 57Z',
       role: 'accent',
     },
-    { d: 'M56 144 C58 126 58 108 56 90 M104 144 C102 126 102 108 104 94' },
-    { d: 'M56 90 l7 7 l5 -7 l7 8 l6 -6 l6 7 l6 -5 l11 0', role: 'soft' },
+    { d: 'M25 79 l15 -16 M33 85 l19 -21 M108 84 l16 -18', role: 'soft' },
     {
-      d: 'M56 144 C46 132 32 136 24 152 M104 144 C114 132 128 136 136 152 M70 146 C72 136 88 136 90 146 M70 146 L62 152 M90 146 L98 152',
+      d: 'M128 9 L132 36 L155 40 L132 44 L128 72 L124 44 L101 40 L124 36Z',
+      role: 'accent',
     },
-    { d: 'M66 104 v22 M78 110 v26', role: 'soft' },
-    { d: 'M92 136 l8 -8 M92 120 l8 -8 M92 104 l8 -8', role: 'ambient' },
-    { d: 'M104 94 L150 26 M80 88 L124 20' },
-    { d: ellipse(137, 23, 14, 6), transform: 'rotate(34 137 23)' },
-    { d: 'M110 70 l10 6 M122 52 l10 6', role: 'ambient' },
-    { d: 'M14 152 H146', role: 'ambient' },
-    shadow(80, 170, 60),
+    {
+      d: 'M9 141 L33 110 L77 177 L22 141 L37 136 L19 130 M151 141 L127 110 L83 177 L138 141 L123 136 L141 130',
+    },
+    { d: 'M60 108 H100 L90 125 H70 Z M70 125 L64 143 M90 125 L96 143' },
+    {
+      d: 'M48 112 L66 139 M112 112 L94 139 M76 126 L73 155 M84 126 L87 155',
+      role: 'soft',
+    },
+    {
+      d: 'M34 121 l8 12 M44 141 l10 11 M126 121 l-8 12 M116 141 l-10 11',
+      role: 'ambient',
+    },
+    shadow(80, 187, 48),
   ],
 
   // His great two-bladed axe standing on its butt: the socket block in
@@ -2700,15 +2717,13 @@ export const summitWarRedrawn: Redrawings = {
       ],
     },
   ],
-  // The great wave alone over the open sea, the cell wall and its chain
-  // gone: the cuff lies broken open on the water in front of it. Jinbe
-  // breaks out of Impel Down with Luffy at 451 (ch. 548).
+  // The broken cuff over the sea after the escape (451, ch. 548).
   'jinbe': [
     {
       episode: 451,
       chapter: 548,
       value: [
-        ...moved(GREAT_WAVE, 'translate(16 44) scale(0.8)'),
+        ...moved(JINBE, 'translate(8 1) scale(0.9)'),
         {
           d: 'M131 160 A13 4.5 0 1 0 122 164.3 M105 162 v4 C105 172 131 172 131 166 V160',
         },
@@ -2716,40 +2731,13 @@ export const summitWarRedrawn: Redrawings = {
         ...SEA.slice(1),
       ],
     },
-    // The Sunny's helm, the helmsman's: a spoked wheel with eight turned
-    // handles, the rim hatched on its shaded side, carried on the crest of the
-    // same great wave; the cell wall and its chain are gone. Jinbe joins the
-    // crew as its helmsman at 980 (ch. 976).
+    // The Sunny's helm from 980 (ch. 976).
     {
       episode: 980,
       chapter: 976,
       value: [
-        { d: `${circle(68, 56, 30)} ${circle(68, 56, 24)}` },
-        {
-          d: 'M74.5 58.7 L90.2 65.2 M70.7 62.5 L77.2 78.2 M65.3 62.5 L58.8 78.2 M61.5 58.7 L45.8 65.2 M61.5 53.3 L45.8 46.8 M65.3 49.5 L58.8 33.8 M70.7 49.5 L77.2 33.8 M74.5 53.3 L90.2 46.8',
-        },
-        {
-          d: [
-            'M95.7 67.5 L104 70.9 M79.5 83.7 L82.9 92 M56.5 83.7 L53.1 92 M40.3 67.5 L32 70.9 M40.3 44.5 L32 41.1 M56.5 28.3 L53.1 20 M79.5 28.3 L82.9 20 M95.7 44.5 L104 41.1',
-            circle(107.3, 72.3, 2.5),
-            circle(84.3, 95.3, 2.5),
-            circle(51.7, 95.3, 2.5),
-            circle(28.7, 72.3, 2.5),
-            circle(28.7, 39.7, 2.5),
-            circle(51.7, 16.7, 2.5),
-            circle(84.3, 16.7, 2.5),
-            circle(107.3, 39.7, 2.5),
-          ].join(' '),
-        },
-        {
-          d: 'M92.1 60.3 L97.1 61.1 M90.2 66.4 L94.7 68.5 M86.8 71.7 L90.6 75 M82.1 76.1 L84.9 80.2 M76.4 79 L78.1 83.7 M70.1 80.4 L70.6 85.4 M63.7 80.1 L62.9 85.1',
-          role: 'ambient',
-        },
-        { d: `${circle(68, 56, 7)} ${dot(68, 56)}`, role: 'accent' },
-        // The same wave, smaller, so its crest carries the wheel; the crest
-        // is plain here, so the hub keeps the one accent.
-        ...moved(softened(GREAT_WAVE), 'translate(16 44) scale(0.8)'),
-        ...SEA.slice(1),
+        ...moved(JINBE, 'translate(10 0) scale(0.81)'),
+        ...moved(JINBE_HELM, 'translate(46 135) scale(0.5)'),
       ],
     },
   ],
