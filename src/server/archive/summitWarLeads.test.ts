@@ -61,6 +61,12 @@ const STORIES = [
     chapter: 795,
   },
   { owner: 'eustass-kid', en: 'Kaido’s prisoner', episode: 779, chapter: 824 },
+  {
+    owner: 'eustass-kid',
+    en: 'A dumpling for five blocks',
+    episode: 918,
+    chapter: 926,
+  },
   { owner: 'eustass-kid', en: 'Cell neighbours', episode: 929, chapter: 934 },
   { owner: 'eustass-kid', en: 'Caught again', episode: 942, chapter: 944 },
   { owner: 'eustass-kid', en: 'Under the water', episode: 943, chapter: 944 },
@@ -748,6 +754,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
     [
       ['alive', 392, 498],
       ['captured', 779, 824],
+      ['imprisoned', 918, 926],
       ['alive', 929, 934],
       ['imprisoned', 942, 944],
       ['alive', 950, 950],

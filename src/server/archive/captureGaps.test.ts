@@ -36,6 +36,23 @@ describe('the Rain Dinners cage', () => {
   })
 })
 
+describe('Luffy in the Udon mine', () => {
+  // Kaido has him locked up in a cell in chapter 924, episode 916. He hauls
+  // stone at hard labour in chapter 926, whose pages 2-8 are in episode 918.
+  // The prisoners take the mine in chapter 949, episode 949 (#2235).
+  it('is captured, then imprisoned, until the mine falls', () => {
+    const steps = statusOf('monkey-d-luffy').filter(
+      ([, episode]) => Number(episode) > 109 && Number(episode) < 1070,
+    )
+
+    expect(steps).toStrictEqual([
+      ['captured', 916, 924, 'both'],
+      ['imprisoned', 918, 926, 'both'],
+      ['alive', 949, 949, 'both'],
+    ])
+  })
+})
+
 describe('Zoro at Shells Town', () => {
   // Tied to the post on Helmeppo's month-long terms from his gate, and off it
   // where Luffy brings back his swords: chapter 6, episode 3.
@@ -47,9 +64,16 @@ describe('Zoro at Shells Town', () => {
   })
 })
 
-describe('the Rain Dinners cage’s stories', () => {
+describe('the stories that tell a capture', () => {
   it.each([
     { owner: 'monkey-d-luffy', en: 'The VIP room is a trap', at: [106, 169] },
+    { owner: 'monkey-d-luffy', en: 'The first punch at Kaido', at: [916, 924] },
+    {
+      owner: 'monkey-d-luffy',
+      en: 'A dumpling for five blocks',
+      at: [918, 926],
+    },
+    { owner: 'monkey-d-luffy', en: 'Udon falls', at: [949, 949] },
     { owner: 'roronoa-zoro', en: 'Locked in with a Marine', at: [106, 169] },
     { owner: 'nami', en: 'The guest Crocodile is waiting for', at: [106, 169] },
     { owner: 'usopp', en: 'Water, then a cage', at: [106, 169] },

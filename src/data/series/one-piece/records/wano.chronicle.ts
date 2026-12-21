@@ -1,5 +1,7 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+import { FIVE_BLOCKS, UDON_FALLS } from './east-blue.chronicle'
+
 // Scenes two or three of the cast share, filed under each owner with the same
 // title and body; a chronicle may not link its own owner, so the owners go
 // unlinked here.
@@ -1262,17 +1264,7 @@ export const wanoChronicles = {
         },
       },
     },
-    {
-      episode: 949,
-      chapter: 949,
-      value: {
-        title: { it: 'Udon cade', en: 'Udon falls' },
-        body: {
-          it: 'Le guardie di Udon sparano sui prigionieri proiettili carichi di un virus che brucia il corpo e si trasmette al tatto, e i contagiati si rivoltano contro il gruppo di [[monkey-d-luffy|Rufy]]: senza la loro ribellione non sarebbe successo niente. Allora Rufy abbraccia i malati e prende il virus su di sé. Ha fatto una promessa, dice: un Paese di Wano dove nessuno patisca più la fame. Ognuno scelga da che parte stare. Quando [[babanuki|Babanuki]] salta in aria con la sua stessa granata, i prigionieri insorgono e travolgono [[daifugo|Daifugo]]. Udon è loro.',
-          en: 'Udon’s guards fire bullets into the prisoners carrying a virus that burns the body and spreads at a touch, and the infected turn on [[monkey-d-luffy|Luffy]]’s group: none of this would have happened without their rebellion. So Luffy wraps his arms around the sick and takes the virus on himself. He has made a promise, he says: a Wano where nobody goes hungry again. Each of them must choose a side. When [[babanuki|Babanuki]] is blown up by his own shell, the prisoners rise and overwhelm [[daifugo|Daifugo]]. Udon is theirs.',
-        },
-      },
-    },
+    UDON_FALLS,
     BATTLE_OF_UDON,
     {
       episode: 1023,
@@ -1773,6 +1765,7 @@ export const wanoChronicles = {
   ],
   'charlotte-linlin': [KID_AND_LAW_BRING_HER_DOWN],
   'eustass-kid': [
+    FIVE_BLOCKS,
     {
       episode: 929,
       chapter: 934,

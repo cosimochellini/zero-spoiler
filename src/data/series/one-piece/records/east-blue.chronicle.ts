@@ -110,6 +110,35 @@ export const FIRST_TO_SAY_IT = {
   },
 } satisfies Dated<Story>
 
+/** Luffy and Kid at hard labour in the Udon mine: Luffy, Kid. */
+export const FIVE_BLOCKS = {
+  episode: 918,
+  chapter: 926,
+  value: {
+    title: {
+      it: 'Un dango ogni cinque blocchi',
+      en: 'A dumpling for five blocks',
+    },
+    body: {
+      it: 'Nella miniera-prigione di Udon Rufy e Kidd sono messi ai lavori forzati. Trascinano enormi blocchi di pietra in cambio di cibo: ogni cinque blocchi un solo dango. Kidd lavora così in fretta che lo pagano con una montagna di dango. Tutti e due hanno giurato di farla pagare a [[kaido|Kaido]].',
+      en: 'In the prison mine of Udon Luffy and Kid are put to hard labour. They haul huge blocks of stone in exchange for food: a single dumpling for every five blocks. Kid works so fast that he is paid with a mountain of dumplings. Both of them have sworn to make [[kaido|Kaido]] pay.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The prisoners rise and the Udon mine falls: Luffy, Hyogoro. */
+export const UDON_FALLS = {
+  episode: 949,
+  chapter: 949,
+  value: {
+    title: { it: 'Udon cade', en: 'Udon falls' },
+    body: {
+      it: 'Le guardie di Udon sparano sui prigionieri proiettili carichi di un virus che brucia il corpo e si trasmette al tatto, e i contagiati si rivoltano contro il gruppo di Rufy: senza la loro ribellione non sarebbe successo niente. Allora Rufy abbraccia i malati e prende il virus su di sé. Ha fatto una promessa, dice: un Paese di Wano dove nessuno patisca più la fame. Ognuno scelga da che parte stare. Quando [[babanuki|Babanuki]] salta in aria con la sua stessa granata, i prigionieri insorgono e travolgono [[daifugo|Daifugo]]. Udon è loro.',
+      en: 'Udon’s guards fire bullets into the prisoners carrying a virus that burns the body and spreads at a touch, and the infected turn on Luffy’s group: none of this would have happened without their rebellion. So Luffy wraps his arms around the sick and takes the virus on himself. He has made a promise, he says: a Wano where nobody goes hungry again. Each of them must choose a side. When [[babanuki|Babanuki]] is blown up by his own shell, the prisoners rise and overwhelm [[daifugo|Daifugo]]. Udon is theirs.',
+    },
+  },
+} satisfies Dated<Story>
+
 /**
  * The dated stories for characters introduced in this saga. Each entry is
  * filed at the first episode by whose end its full account is known.
@@ -656,11 +685,13 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Il primo pugno a Kaido', en: 'The first punch at Kaido' },
         body: {
-          it: 'Il fuoco di [[kaido|Kaido]] spazza via il castello in rovina sulla collina e Rufy risponde con un pugno gigante del Gear Third sulla testa del drago, che lo abbatte a terra. Poi trova ferita [[speed|Speed]], la centaura che riportava a casa [[tama|O-Tama]], e crede che la bambina sia morta. Richiama Kaido a battersi e gli getta addosso tutto quello che ha, Gear Fourth compreso; basta un colpo solo a chiudere la lotta. Anche svenuto, il suo Haki del Re Conquistatore stende gli uomini mandati a incatenarlo. [[basil-hawkins|Hawkins]] lo porta via, e Rufy si ritrova nella miniera-prigione di Udon, nella cella accanto a [[eustass-kid|Kidd]], che ha giurato la stessa vendetta.',
-          en: '[[kaido|Kaido]]’s fire tears through the ruined castle on the hill, and Luffy answers with a giant Gear Third fist to the dragon’s head that knocks him to the ground. Then he finds [[speed|Speed]], the centaur who was taking [[tama|Tama]] home, lying hurt, and believes the girl is dead. He calls Kaido back to his feet and throws everything he has at him, Gear Fourth included; a single blow ends it. Even unconscious, his Conqueror’s Haki drops the men sent to chain him. [[basil-hawkins|Hawkins]] takes him away, and Luffy wakes in the prison mine of Udon, in the cell next to [[eustass-kid|Kid]], who has sworn the same revenge.',
+          it: 'Il fuoco di [[kaido|Kaido]] spazza via il castello in rovina sulla collina e Rufy risponde con un pugno gigante del Gear Third sulla testa del drago, che lo abbatte a terra. Poi trova ferita [[speed|Speed]], la centaura che riportava a casa [[tama|O-Tama]], e crede che la bambina sia morta. Richiama Kaido a battersi e gli getta addosso tutto quello che ha, Gear Fourth compreso; basta un colpo solo a chiudere la lotta. Anche svenuto, il suo Haki del Re Conquistatore stende gli uomini mandati a incatenarlo. Kaido lo fa rinchiudere per piegarne la volontà, e Rufy finisce in una cella della miniera-prigione di Udon, accanto a [[eustass-kid|Kidd]], che ha giurato la stessa vendetta.',
+          en: '[[kaido|Kaido]]’s fire tears through the ruined castle on the hill, and Luffy answers with a giant Gear Third fist to the dragon’s head that knocks him to the ground. Then he finds [[speed|Speed]], the centaur who was taking [[tama|Tama]] home, lying hurt, and believes the girl is dead. He calls Kaido back to his feet and throws everything he has at him, Gear Fourth included; a single blow ends it. Even unconscious, his Conqueror’s Haki drops the men sent to chain him. Kaido has him locked up to break his will, and Luffy ends up in a cell in the prison mine of Udon, next to [[eustass-kid|Kid]], who has sworn the same revenge.',
         },
       },
     },
+    FIVE_BLOCKS,
+    UDON_FALLS,
     {
       episode: 956,
       chapter: 955,
