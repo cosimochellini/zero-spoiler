@@ -63,6 +63,7 @@ const RECORDS = [
   // The wiki page and the note behind every chronicle story. Research rather
   // than code, and it grows by one entry per story written.
   'scripts/chronicle-sources.mjs',
+  'scripts/chronicle-sources-2.mjs',
   'scripts/chronicle-sources-hxh.mjs',
   'scripts/chronicle-sources-got.mjs',
   'scripts/chronicle-sources-got-5.mjs',
