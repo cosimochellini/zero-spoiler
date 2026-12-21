@@ -1998,4 +1998,660 @@ export const wholeCakeChronicles = {
       },
     },
   ],
+  'carrot': [
+    {
+      episode: 753,
+      chapter: 807,
+      value: {
+        title: { it: 'Agguato', en: 'Ambush' },
+        body: {
+          it: 'Un gruppo di pirati varca il cancello sfondato del Ducato di Mokomo ed entra in un paese in rovina, e una giovane mink coniglio li osserva di nascosto. È sorpresa che siano riusciti a superare la guardia. Poi balza su di loro, schiva il fendente di [[roronoa-zoro|Zoro]] e si scontra con la sua spada. Prima che lo scontro vada avanti, una mink cane arriva in sella a un’enorme bestia simile a un coccodrillo e dice a Carrot di fermarsi: c’è un intruso nella Foresta della Balena. [[usopp|Usop]] nota che la mink cane indossa la maglia di [[nami|Nami]].',
+          en: 'A group of pirates walks through the broken gate of the Mokomo Dukedom into a ruined country, and a young rabbit mink watches them from cover. She is surprised that they got past the guard. Then she springs at them, dodges [[roronoa-zoro|Zoro]]’s blade and clashes with his sword. Before the fight can go further, a dog mink rides in on a huge crocodile-like beast and tells Carrot to stop: there is an intruder in the Whale Forest. [[usopp|Usopp]] notices that the dog mink is wearing [[nami|Nami]]’s top.',
+        },
+      },
+    },
+    {
+      episode: 778,
+      chapter: 823,
+      value: {
+        title: { it: 'Clandestina', en: 'A stowaway' },
+        body: {
+          it: 'La Thousand Sunny è ormai al largo, diretta a salvare [[sanji|Sanji]], quando Carrot spunta sul ponte e si offre di dare una mano. Si è imbarcata di nascosto a Zo. [[pedro|Pedro]] vuole invertire la rotta, ma Carrot supplica di poter restare: [[wanda|Wanda]] si arrabbierebbe con lei, e lei vuole vedere il mare. Si è portata da mangiare, tutte carote, anche se non basteranno per il viaggio. [[monkey-d-luffy|Rufy]] le permette di restare, visto che ormai è a bordo, e intanto mangia una delle sue carote. Carrot gli salta addosso, e si calma solo quando [[nami|Nami]] gli dice di accarezzarle la testa.',
+          en: 'The Thousand Sunny is far out at sea, on its way to rescue [[sanji|Sanji]], when Carrot pops up on deck and offers to help. She sneaked aboard on Zou. [[pedro|Pedro]] wants to turn the ship around, but Carrot begs to come along: [[wanda|Wanda]] would be angry with her, and she wants to see the sea. She has packed her own food, all of it carrots, though it will never last the voyage. [[monkey-d-luffy|Luffy]] lets her stay since she is already aboard, eating one of her carrots as he says so. Carrot pounces on him, and calms down only when [[nami|Nami]] tells him to pat her head.',
+        },
+      },
+    },
+    {
+      episode: 796,
+      chapter: 835,
+      value: {
+        title: { it: 'Dietro lo specchio', en: 'Behind the mirror' },
+        body: {
+          it: 'Nella Foresta della Seduzione di Whole Cake Island, il [[monkey-d-luffy|Rufy]] che viaggia con [[nami|Nami]], [[tony-tony-chopper|Chopper]] e Carrot si rivela una donna travestita: [[charlotte-brulee|Brulee]]. Quando Nami si libera dalla sua presa, Carrot attacca, ma Brulee alza uno specchio che le rimanda indietro il colpo. Carrot attacca di nuovo. Questa volta Brulee apre uno specchio più grande e la tira dentro, nel mondo dall’altra parte, poi lo richiude. Carrot resta intrappolata lì, separata dai suoi amici.',
+          en: 'In the Seducing Woods of Whole Cake Island, the [[monkey-d-luffy|Luffy]] travelling with [[nami|Nami]], [[tony-tony-chopper|Chopper]] and Carrot turns out to be a woman in disguise: [[charlotte-brulee|Brûlée]]. When Nami breaks free of her grip, Carrot attacks, but Brûlée raises a mirror that sends the blow straight back at her. Carrot attacks again. This time Brûlée opens a larger mirror and pulls her through it, into the world on the other side, then closes it behind her. Carrot is trapped there, cut off from her friends.',
+        },
+      },
+    },
+    {
+      episode: 815,
+      chapter: 849,
+      value: {
+        title: { it: 'La rana sulla corda', en: 'The frog on the rope' },
+        body: {
+          it: 'Nel mondo degli specchi [[charlotte-brulee|Brulee]] ha catturato Carrot e [[tony-tony-chopper|Chopper]], e i suoi ospiti aspettano di mangiare Carrot in una zuppa. Ma la Carrot appesa sopra la pentola bollente è una rana che Brulee stessa ha trasformato nel suo doppio. La vera Carrot è nascosta in soffitta e grida aiuto per reggere la finzione. Quando [[randolph|Randolph]] sta per tagliare la corda, lei lo abbatte con un sasso, scende con un salto e rovescia la pentola addosso a Brulee. Poi sbatte sul pavimento una palla di elettro e stende tutti quelli che le corrono contro. L’ultimo scappa ad avvisare [[charlotte-linlin|Big Mom]], ma Carrot lo raggiunge e gli copre gli occhi, e lui si schianta contro un muro.',
+          en: 'Inside the mirror world, [[charlotte-brulee|Brûlée]] has caught Carrot and [[tony-tony-chopper|Chopper]], and her guests are waiting to eat Carrot in a soup. But the Carrot hanging over the boiling pot is a frog that Brûlée herself turned into her double. The real Carrot is hiding in the attic, crying for help to keep up the act. When [[randolph|Randolph]] moves to cut the rope, she knocks him down with a rock, swings down and kicks the pot over Brûlée. Then she slams a ball of electro into the floor and knocks out everyone who rushes at her. The last one runs to warn [[charlotte-linlin|Big Mom]], but Carrot catches him and covers his eyes, and he crashes into a wall.',
+        },
+      },
+    },
+    {
+      episode: 850,
+      chapter: 878,
+      value: {
+        title: { it: 'Il suo turno', en: 'Her turn' },
+        body: {
+          it: '[[pedro|Pedro]] fa esplodere le bombe che ha nella giacca accanto a [[charlotte-perospero|Perospero]], e l’esplosione libera la Thousand Sunny dalle caramelle di Perospero. Carrot cerca di correre a riva a cercarlo, ma [[nami|Nami]] la trattiene: Pedro ha dato la vita perché loro potessero fuggire. Quando [[charlotte-katakuri|Katakuri]] sbarra loro la strada, Carrot gli si scaglia contro furiosa. Ricorda come Pedro l’aveva tolta dalla spada, le aveva dato gli artigli che porta alle mani e le aveva detto di tenersi pronta, perché per ognuno arriva il proprio turno. Katakuri schiva ogni colpo e la blocca sotto il piede. Poi [[monkey-d-luffy|Rufy]] trascina Katakuri dentro uno specchio, e la Sunny vola via.',
+          en: '[[pedro|Pedro]] sets off the bombs in his jacket next to [[charlotte-perospero|Perospero]], and the blast frees the Thousand Sunny from Perospero’s candy. Carrot tries to run to the shore to look for him, but [[nami|Nami]] holds her back: Pedro gave his life so that they could escape. When [[charlotte-katakuri|Katakuri]] stands in their way, Carrot charges him in a rage. She remembers how Pedro took her off the sword, gave her the claws she wears on her hands and told her to be ready, because everyone’s turn comes. Katakuri dodges every blow and pins her under his foot. Then [[monkey-d-luffy|Luffy]] drags Katakuri away into a mirror, and the Sunny flies off.',
+        },
+      },
+    },
+    {
+      episode: 863,
+      chapter: 889,
+      value: {
+        title: { it: 'Sulong', en: 'Sulong' },
+        body: {
+          it: 'La flotta di [[charlotte-daifuku|Daifuku]] sbarra la strada alla Thousand Sunny mentre [[charlotte-linlin|Big Mom]] la incalza da dietro. Carrot dice alla ciurma di lasciare a lei la flotta. Sotto la luna piena assume la forma Sulong e vola sull’acqua fino alla nave di Daifuku. Travolge il suo equipaggio e strappa i timoni alle sue navi uno dopo l’altro, mentre il genio di Daifuku la manca e distrugge la flotta del suo stesso padrone. La trasformazione la sfinisce in fretta. Quando sta per cedere, [[brook|Brook]] la porta via e la riporta sulla Sunny, e lei si copre gli occhi per non vedere la luna e tornare normale.',
+          en: '[[charlotte-daifuku|Daifuku]]’s fleet blocks the Thousand Sunny’s way ahead while [[charlotte-linlin|Big Mom]] closes in from behind. Carrot tells the crew to leave the fleet to her. Under the full moon she changes into her Sulong form and flies across the water onto Daifuku’s ship. She tears through his crew and rips the helms off his ships one after another, while his genie misses her and wrecks his own fleet. The change drains her fast. When she is about to give out, [[brook|Brook]] snatches her away and carries her back to the Sunny, and she covers her eyes against the moon to change back.',
+        },
+      },
+    },
+    {
+      episode: 877,
+      chapter: 902,
+      value: {
+        title: { it: 'Quello che voleva Pedro', en: 'What Pedro wanted' },
+        body: {
+          it: 'Quando la Thousand Sunny è ormai al sicuro, [[sanji|Sanji]] scopre che [[pedro|Pedro]] è morto e ripensa alla prima volta che lo ha incontrato, a Zo. Carrot cerca di tirarlo su di morale. Poi scoppia a piangere lei stessa, ed è Sanji a consolarla, mentre [[tony-tony-chopper|Chopper]] cura le ferite di [[monkey-d-luffy|Rufy]].',
+          en: 'Once the Thousand Sunny is safely away, [[sanji|Sanji]] learns that [[pedro|Pedro]] is dead, and thinks back to the first time he met him, on Zou. Carrot tries to cheer him up. Then she starts to cry herself, and it is Sanji who comforts her, while [[tony-tony-chopper|Chopper]] tends to [[monkey-d-luffy|Luffy]]’s wounds.',
+        },
+      },
+    },
+    {
+      episode: 993,
+      chapter: 985,
+      value: {
+        title: { it: 'Prese', en: 'Caught' },
+        body: {
+          it: 'A Onigashima, Carrot, [[nami|Nami]] e [[shinobu|Shinobu]] si staccano dall’alleanza per cercare [[momonosuke|Momonosuke]] nel castello di [[kaido|Kaido]]. [[prometheus|Prometheus]] le avvista, e [[charlotte-linlin|Big Mom]], che rivuole [[zeus|Zeus]] da Nami, le insegue per i corridoi creando nuovi homie al suo passaggio. Scappano, ma gli homie le raggiungono. Carrot e Nami vengono afferrate e tenute strette.',
+          en: 'On Onigashima, Carrot, [[nami|Nami]] and [[shinobu|Shinobu]] break away from the alliance to search [[kaido|Kaido]]’s castle for [[momonosuke|Momonosuke]]. [[prometheus|Prometheus]] spots them, and [[charlotte-linlin|Big Mom]], who wants [[zeus|Zeus]] back from Nami, comes after them through the halls, making new homies as she goes. They run, but the homies catch up with them. Carrot and Nami are seized and held fast.',
+        },
+      },
+    },
+    {
+      episode: 996,
+      chapter: 987,
+      value: {
+        title: { it: 'Di nuovo libere', en: 'Free again' },
+        body: {
+          it: 'Carrot e [[nami|Nami]] sono ancora nella stretta degli homie di [[charlotte-linlin|Big Mom]], mentre la battaglia di Onigashima infuria nel castello di [[kaido|Kaido]]. Poi colgono il momento e reagiscono insieme: Carrot scarica l’elettro sugli homie e Nami li colpisce con i suoi fulmini. Gli homie mollano la presa, e le due sono di nuovo libere in mezzo alla battaglia.',
+          en: 'Carrot and [[nami|Nami]] are still in the grip of [[charlotte-linlin|Big Mom]]’s homies while the battle for Onigashima rages through [[kaido|Kaido]]’s castle. Then they see their chance and strike back together: Carrot sends electro through the homies and Nami hits them with her lightning. The homies let go, and the two of them are free again in the middle of the fighting.',
+        },
+      },
+    },
+    {
+      episode: 1009,
+      chapter: 995,
+      value: {
+        title: { it: 'Per Pedro', en: 'For Pedro' },
+        body: {
+          it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Prima che possa scoccare, Carrot e [[wanda|Wanda]], trasformate nella forma Sulong sotto la luna piena, gli squarciano la faccia. Carrot lo accusa della morte di [[pedro|Pedro]]. Quando [[charlotte-linlin|Big Mom]] torna verso il castello, le due mink restano ad affrontare Perospero.',
+          en: 'Outside [[kaido|Kaido]]’s castle, [[charlotte-perospero|Perospero]] draws a candy bow to shoot [[marco|Marco]]. Before he can fire, Carrot and [[wanda|Wanda]], changed into their Sulong forms under the full moon, slash him across the face. Carrot blames him for [[pedro|Pedro]]’s death. When [[charlotte-linlin|Big Mom]] heads back into the castle, the two minks stay to face Perospero.',
+        },
+      },
+    },
+    {
+      episode: 1021,
+      chapter: 1006,
+      value: {
+        title: { it: 'Nuvole sulla luna', en: 'Clouds over the moon' },
+        body: {
+          it: 'Fuori dal castello di [[kaido|Kaido]], Carrot combatte contro [[charlotte-perospero|Perospero]] nella forma Sulong. Poi le nuvole coprono la luna piena, e la forma Sulong svanisce. Perospero batte lei e anche [[wanda|Wanda]]. Chiede a Carrot se pensava davvero di poter vendicare [[pedro|Pedro]], la schernisce e prosegue verso il castello, lasciando le due mink a terra.',
+          en: 'Outside [[kaido|Kaido]]’s castle, Carrot fights [[charlotte-perospero|Perospero]] in her Sulong form. Then clouds drift over the full moon, and her Sulong form is gone. Perospero beats her, and [[wanda|Wanda]] with her. He asks Carrot whether she really thought she could avenge [[pedro|Pedro]], taunts her for it and goes on into the castle, leaving the two minks on the ground.',
+        },
+      },
+    },
+    {
+      episode: 1083,
+      chapter: 1056,
+      value: {
+        title: { it: 'Sovrana di Mokomo', en: 'Ruler of Mokomo' },
+        body: {
+          it: 'Dopo la vittoria, [[inuarashi|Cane-tempesta]] e [[nekomamushi|Gatto-vipera]] danno a Carrot una notizia che la lascia senza parole. Resteranno a Wano al servizio di [[momonosuke|Momonosuke]], e lasciano a lei il Ducato di Mokomo: sarà la sua nuova sovrana. Carrot protesta che ci sono altri molto più forti di lei. I duchi le ricordano che porta dentro di sé la volontà di [[pedro|Pedro]].',
+          en: 'After the victory, [[inuarashi|Inuarashi]] and [[nekomamushi|Nekomamushi]] give Carrot news that stuns her. They are staying in Wano to serve [[momonosuke|Momonosuke]], and they are leaving the Mokomo Dukedom to her: she is its new ruler. Carrot protests that there are others far stronger than her. The dukes remind her that she carries [[pedro|Pedro]]’s will.',
+        },
+      },
+    },
+  ],
+  'wanda': [
+    {
+      episode: 754,
+      chapter: 806,
+      value: {
+        title: {
+          it: 'Un intruso nella foresta',
+          en: 'An intruder in the forest',
+        },
+        body: {
+          it: 'Una giovane mink coniglio sta combattendo contro un gruppo di nuovi arrivati nel ducato in rovina quando Wanda arriva in sella a un’enorme bestia simile a un coccodrillo e le dice di fermarsi: c’è un intruso nella Foresta della Balena. I nuovi arrivati notano che Wanda indossa i vestiti di [[nami|Nami]]. Wanda e la mink coniglio corrono alla foresta, dove i Guardiani stanno attaccando [[monkey-d-luffy|Rufy]]. Wanda li calma e fa ritirare quelli nascosti, spiegando che il loro compito è tenere fuori gli intrusi. Dice a Rufy che il paese è stato devastato, poi si offre di portarlo dai suoi amici. Quando lui dice di essere contento che [[sanji|Sanji]] e gli altri siano vivi, Wanda non risponde.',
+          en: 'A young rabbit mink is fighting a group of newcomers in the ruined dukedom when Wanda rides in on a huge crocodile-like beast and tells her to stop: there is an intruder in the Whale Forest. The newcomers notice that Wanda is wearing [[nami|Nami]]’s clothes. Wanda and the rabbit mink ride off to the forest, where the Guardians are attacking [[monkey-d-luffy|Luffy]]. Wanda calms them and has the hidden ones pull back, explaining that their job is to keep intruders out. She tells Luffy that the country was laid waste, then offers to take him to his friends. When he says he is glad that [[sanji|Sanji]] and the others are alive, Wanda says nothing.',
+        },
+      },
+    },
+    {
+      episode: 761,
+      chapter: 811,
+      value: {
+        title: { it: 'La miccia', en: 'The fuse' },
+        body: {
+          it: 'Dieci giorni prima, il gas velenoso si sta diradando dalla città quando degli stranieri camminano tra i mink a terra. Wanda, indebolita dal gas, li crede uomini di [[jack|Jack]] e si scaglia contro [[nami|Nami]]. Nami ha la meglio su di lei, e Wanda tira fuori un esplosivo acceso, pronta a farli saltare tutti in aria. Poi arriva di corsa una giovane mink che hanno salvato, e [[pedro|Pedro]] lo conferma: quegli stranieri non sono di Jack, e sono stati loro a dissolvere il gas. Wanda scoppia in lacrime. Gli stranieri si mettono al lavoro su una cura, e ogni mink avvelenato viene curato in tempo.',
+          en: 'Ten days earlier, the poison gas is lifting from the city when strangers walk in among the fallen minks. Wanda, weak from the gas, thinks they are with [[jack|Jack]] and throws herself at [[nami|Nami]]. Nami overpowers her, and Wanda pulls out a lit explosive, ready to blow them all up. Then a young mink they saved comes running, and [[pedro|Pedro]] confirms it: these people are not Jack’s, and they are the ones who cleared the gas. Wanda bursts into tears. The strangers set to work on a cure, and every poisoned mink is treated in time.',
+        },
+      },
+    },
+    {
+      episode: 779,
+      chapter: 824,
+      value: {
+        title: { it: 'Fiducia in Rufy', en: 'Faith in Luffy' },
+        body: {
+          it: 'Dopo che i Cappello di Paglia hanno lasciato Zo, il mink scimmia di guardia al cancello confessa a Wanda che [[carrot|Carrot]] si è imbarcata di nascosto sulla loro nave, e che lei lo ha corrotto perché stesse zitto. Wanda non è preoccupata: Carrot è con [[monkey-d-luffy|Rufy]] e la sua ciurma. Trova [[inuarashi|Cane-tempesta]] di vedetta e gli chiede di riposare, offrendosi di mettere delle guardie al suo posto. Il duca non smette di chiedersi come i Pirati delle Cento Bestie abbiano trovato Zo. Ora che la flotta di [[jack|Jack]] è affondata spera che abbiano perso la strada, ma teme che possano tornare.',
+          en: 'After the Straw Hats have left Zou, the monkey mink who keeps watch at the gate confesses to Wanda that [[carrot|Carrot]] slipped aboard their ship, and that she bribed him to keep quiet. Wanda is not worried: Carrot is with [[monkey-d-luffy|Luffy]] and his crew. She finds [[inuarashi|Inuarashi]] keeping watch and asks him to rest, offering to post guards instead. The duke cannot stop wondering how the Beasts Pirates found Zou at all. Now that [[jack|Jack]]’s fleet is sunk, he hopes they have lost the way, but he fears they may come back.',
+        },
+      },
+    },
+    {
+      episode: 1003,
+      chapter: 992,
+      value: {
+        title: { it: 'Dietro a Carrot', en: 'After Carrot' },
+        body: {
+          it: 'A Onigashima, sotto la luna piena, i mink combattono i Pirati delle Cento Bestie intorno al castello di [[kaido|Kaido]] e fermano i nemici che cercano di salire sul tetto. Poi [[carrot|Carrot]] corre via. Wanda non resta con gli altri: le va dietro. Carrot ha visto [[charlotte-perospero|Perospero]], e vuole vendicare [[pedro|Pedro]].',
+          en: 'On Onigashima, under the full moon, the minks fight the Beasts Pirates around [[kaido|Kaido]]’s castle, holding back the enemies who try to reach the roof. Then [[carrot|Carrot]] runs off. Wanda does not stay with the others: she goes after her. Carrot has seen [[charlotte-perospero|Perospero]], and she means to avenge [[pedro|Pedro]].',
+        },
+      },
+    },
+    {
+      episode: 1009,
+      chapter: 995,
+      value: {
+        title: { it: 'Sotto la luna piena', en: 'Under the full moon' },
+        body: {
+          it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Wanda ha seguito [[carrot|Carrot]] fin lì, e sotto la luna piena le due assumono la forma Sulong. Prima che Perospero possa scoccare, gli squarciano la faccia. Poi, mentre [[charlotte-linlin|Big Mom]] torna verso il castello, Wanda e Carrot restano ad affrontare Perospero.',
+          en: 'Outside [[kaido|Kaido]]’s castle, [[charlotte-perospero|Perospero]] draws a candy bow to shoot [[marco|Marco]]. Wanda has followed [[carrot|Carrot]] there, and under the full moon the two of them change into their Sulong forms. Before Perospero can fire, they slash him across the face. Then, while [[charlotte-linlin|Big Mom]] heads back into the castle, Wanda and Carrot stay to face Perospero.',
+        },
+      },
+    },
+    {
+      episode: 1021,
+      chapter: 1006,
+      value: {
+        title: { it: 'Sconfitte', en: 'Beaten' },
+        body: {
+          it: 'Wanda e [[carrot|Carrot]] combattono contro [[charlotte-perospero|Perospero]] davanti al castello di [[kaido|Kaido]] nella forma Sulong, la forza che dà loro la luna piena. Non dura. Le nuvole coprono la luna, Carrot perde la forma Sulong, e Perospero le batte entrambe. Le schernisce per [[pedro|Pedro]] e prosegue verso il castello, lasciando Wanda e Carrot a terra.',
+          en: 'Wanda and [[carrot|Carrot]] fight [[charlotte-perospero|Perospero]] at the gate of [[kaido|Kaido]]’s castle in their Sulong forms, the strength the full moon gives them. It does not last. Clouds cover the moon and Carrot loses her Sulong form, and Perospero beats them both. He taunts them over [[pedro|Pedro]] and goes on into the castle, leaving Wanda and Carrot on the ground.',
+        },
+      },
+    },
+  ],
+  'jack': [
+    {
+      episode: 757,
+      chapter: 809,
+      value: {
+        title: { it: 'Oltre il cancello', en: 'Through the gate' },
+        body: {
+          it: 'Diciassette giorni prima che i Cappello di Paglia arrivino a Zo, dei pirati sfondano il cancello del Ducato di Mokomo e irrompono in città dietro a un mammut. Il mammut è Jack, e i suoi uomini pretendono che i mink consegnino un ninja di Wano. I mink rispondono di non conoscere nessun ninja e gli propongono di parlare in pace con il duca. Jack risponde abbattendo edifici con la proboscide e mandando avanti i suoi soldati. I mink, giovani e vecchi, li respingono con l’elettro. Quando i mink gli offrono di nuovo di trattare, Jack rifiuta e manda all’attacco i Gifters.',
+          en: 'Seventeen days before the Straw Hats reach Zou, pirates break down the gate of the Mokomo Dukedom and charge into the city behind a mammoth. The mammoth is Jack, and his men demand that the minks hand over a ninja from Wano. The minks answer that they know no such ninja, and offer to let him talk with the duke in peace. Jack answers by smashing buildings with his trunk and sending his soldiers in. The minks, young and old, drive them back with electro. When the minks offer talks again, Jack refuses and sends in the Gifters.',
+        },
+      },
+    },
+    {
+      episode: 760,
+      chapter: 810,
+      value: {
+        title: { it: 'Cinque giorni', en: 'Five days' },
+        body: {
+          it: 'Il duca [[inuarashi|Cane-tempesta]] getta a terra la spada e offre a Jack di perquisire l’intera isola, purché l’attacco finisca. Jack invece lo colpisce con la proboscide: smetterà quando il ninja sarà davanti a lui, e gli piace distruggere. Alle sei di sera arriva con i suoi uomini il duca che regna sulla notte, che rovescia il mammut sulla schiena, e Jack torna uomo per continuare a combattere. Per cinque giorni e cinque notti le truppe dei due duchi si danno il cambio contro di lui. I mink prendono il sopravvento, ma nessuno riesce ad abbattere Jack. Il quinto giorno lui libera un gas velenoso, e i mink crollano. I suoi uomini uccidono i guerrieri chiedendo del ninja, e Jack fa crocifiggere e torturare i più forti. Il giorno dopo lascia Zo per andare a salvare [[donquixote-doflamingo|Do Flamingo]].',
+          en: 'Duke [[inuarashi|Inuarashi]] throws down his sword and offers to let Jack search the whole island, if only the attack stops. Jack swings his trunk at him instead: he will stop when the ninja stands in front of him, and he likes destroying things. At six in the evening the duke who rules the night takes over with his men and flips the mammoth onto its back, and Jack turns back into a man to fight on. For five days and nights the two dukes’ forces take turns against him. The minks gain the upper hand, but nobody brings Jack down. On the fifth day he releases a poison gas, and the minks fall. His men kill warriors while asking about the ninja, and Jack has the strongest crucified and tortured. The next day he leaves Zou to rescue [[donquixote-doflamingo|Doflamingo]].',
+        },
+      },
+    },
+    {
+      episode: 779,
+      chapter: 824,
+      value: {
+        title: { it: 'In fondo al mare', en: 'At the bottom of the sea' },
+        body: {
+          it: 'I giornali danno Jack per morto dopo il suo attacco alla Marina che scortava [[donquixote-doflamingo|Do Flamingo]]. Jack, ancora convalescente ma vivo, fa a pezzi il necrologio. I suoi uomini sono tornati da Zo senza [[raizo|Raizo]], così ci va lui, questa volta per uccidere l’elefante che porta l’isola. La sua flotta martella a cannonate lo stesso punto di una delle zampe anteriori. Poi [[zunesha|Zunisha]] colpisce con la proboscide e fracassa ogni nave, scaraventando in mare Jack e la sua ciurma. Lui non annega. Come chiunque abbia mangiato un frutto del diavolo non sa nuotare, e resta sul fondo del mare, furioso, ad aspettare che qualcuno lo tiri fuori.',
+          en: 'The newspapers report Jack dead after his attack on the Marines escorting [[donquixote-doflamingo|Doflamingo]]. Jack, still recovering and very much alive, tears the obituary to pieces. His men have come back from Zou without [[raizo|Raizo]], so he sails there himself, this time to kill the elephant that carries the island. His fleet pounds the same spot on one of its front legs with cannon fire. Then [[zunesha|Zunesha]] swings its trunk and smashes every ship, throwing Jack and his crew into the sea. He does not drown. Like every Devil Fruit user he cannot swim, and he lies on the seabed, furious, waiting for someone to pull him out.',
+        },
+      },
+    },
+    {
+      episode: 912,
+      chapter: 921,
+      value: {
+        title: { it: 'Tempesta su Kuri', en: 'A storm over Kuri' },
+        body: {
+          it: 'In una città di Kuri una banda di ladri sta derubando la gente del cibo che le ha dato [[monkey-d-luffy|Rufy]], quando arriva Jack in cerca di Rufy. Il capo dei ladri, uno spadaccino, lo ferisce, e i due si sfidano a duello in mezzo alla città. Poi il cielo si riempie di nuvole scure da tempesta: [[kaido|Kaido]] è venuto di persona. Dall’alto, sopra la città, ordina a Jack di trovargli Rufy.',
+          en: 'In a town in Kuri, a band of thieves is robbing the people of the food [[monkey-d-luffy|Luffy]] gave them when Jack arrives, looking for Luffy. The thieves’ leader, a swordsman, wounds him, and the two of them fight a duel in the middle of the town. Then dark storm clouds fill the sky: [[kaido|Kaido]] has come in person. From above the town, he orders Jack to find Luffy for him.',
+        },
+      },
+    },
+    {
+      episode: 1003,
+      chapter: 991,
+      value: {
+        title: { it: 'Interviene Kaido', en: 'Kaido steps in' },
+        body: {
+          it: 'Jack guida un plotone sul tetto del castello di [[kaido|Kaido]], a Onigashima, per dare man forte al suo capitano contro i samurai. C’è la luna piena, e i mink che li aspettano lassù assumono la forma Sulong. Lo scontro tra i mink e gli uomini di Jack è feroce, e nella forma di mammut Jack travolge i mink che lo attaccano. Poi anche [[inuarashi|Cane-tempesta]] e [[nekomamushi|Gatto-vipera]] si trasformano, lo affrontano insieme e lo battono. Prima che possano fargli di peggio, interviene Kaido, che lo manda a farsi curare le ferite.',
+          en: 'Jack leads a platoon up to the roof of [[kaido|Kaido]]’s castle on Onigashima to back up his captain against the samurai. The full moon is out, and the minks waiting there change into their Sulong forms. The fight between the minks and Jack’s men is fierce, and in his mammoth form Jack overpowers the minks who come at him. Then [[inuarashi|Inuarashi]] and [[nekomamushi|Nekomamushi]] change too, take him on together and beat him. Before they can do worse, Kaido steps in and sends Jack off to have his wounds treated.',
+        },
+      },
+    },
+    {
+      episode: 1051,
+      chapter: 1026,
+      value: {
+        title: { it: 'Duello nel castello', en: 'The duel in the castle' },
+        body: {
+          it: 'Bendato, Jack va a uccidere i samurai di persona. Li trova nel castello, e [[inuarashi|Cane-tempesta]] resta indietro da solo ad affrontarlo perché gli altri possano andare avanti. Al chiuso la luna non si vede, e all’inizio è Jack ad avere la meglio. Poi Cane-tempesta lo scaraventa attraverso un muro, in una parte del castello rimasta senza tetto, e alla luce della luna il duca assume la forma Sulong. Quando le nuvole coprono la luna, torna normale e Jack ribalta il combattimento. Ma quando [[monkey-d-luffy|Rufy]] e [[kaido|Kaido]] si affrontano, l’urto squarcia le nuvole. Di nuovo in forma Sulong, Cane-tempesta colpisce Jack con lo Stile a una spada di Oden, e Jack crolla privo di sensi.',
+          en: 'Bandaged, Jack goes to kill the samurai himself. He finds them in the castle, and [[inuarashi|Inuarashi]] stays behind alone to face him so that the others can go on. Indoors there is no moon, and at first Jack has the upper hand. Then Inuarashi throws him through a wall into a part of the castle whose roof is gone, and in the moonlight the duke changes into his Sulong form. When clouds cover the moon, Inuarashi changes back and Jack turns the fight around. But the clash between [[monkey-d-luffy|Luffy]] and [[kaido|Kaido]] tears the clouds open. Back in his Sulong form, Inuarashi strikes Jack with Oden One Sword Style, and Jack goes down unconscious.',
+        },
+      },
+    },
+  ],
+  'raizo': [
+    {
+      episode: 768,
+      chapter: 824,
+      value: {
+        title: {
+          it: 'Non come se lo immaginavano',
+          en: 'Not what they pictured',
+        },
+        body: {
+          it: '[[inuarashi|Cane-tempesta]] e [[nekomamushi|Gatto-vipera]] guidano i loro ospiti su per l’Albero Balena fino a una porta nascosta sul retro. [[monkey-d-luffy|Rufy]], [[tony-tony-chopper|Chopper]], [[usopp|Usop]] e [[franky|Franky]] non vedono l’ora di conoscere un vero ninja. Nella grotta, incatenato a una grande pietra rossa, c’è un uomo in lacrime. Perché, chiede, i mink che gli portano da mangiare sono tutti feriti? I pirati lo fissano. È tarchiato, per niente simile al ninja che si erano immaginati.',
+          en: '[[inuarashi|Inuarashi]] and [[nekomamushi|Nekomamushi]] lead their guests up the Whale Tree to a door hidden at its back. [[monkey-d-luffy|Luffy]], [[tony-tony-chopper|Chopper]], [[usopp|Usopp]] and [[franky|Franky]] can hardly wait to meet a real ninja. In the cave below, chained to a great red stone, is a man in tears. Why, he asks, are the minks who bring him food all hurt? The pirates stare at him. He is stocky, nothing like the ninja they had pictured.',
+        },
+      },
+    },
+    {
+      episode: 769,
+      chapter: 824,
+      value: {
+        title: { it: 'Arti ninja', en: 'Ninja arts' },
+        body: {
+          it: 'Raizo viene liberato dalle catene e ritrova [[kinemon|Kin’emon]], [[kanjuro|Kanjuro]] e [[momonosuke|Momonosuke]]. I pirati lo pregano di mostrare qualche arte ninja. Un ninja non si esibisce per spettacolo, risponde lui, ma quando vede quanto ci sono rimasti male cede, e i suoi trucchi li lasciano a bocca aperta. Poi, in cima all’Albero Balena, vede quello che resta della città sotto di loro. Lui e i samurai scoppiano in lacrime, e Raizo giura che rimetterà a posto le cose.',
+          en: 'Raizo is freed from his chains and reunited with [[kinemon|Kin’emon]], [[kanjuro|Kanjuro]] and [[momonosuke|Momonosuke]]. The pirates beg him to show them some ninja arts. A ninja does not perform for show, he tells them, but when he sees how glum they look he gives in, and his tricks leave them delighted. Then, on top of the Whale Tree, he sees what is left of the city below. He and the samurai burst into tears, and Raizo swears he will make things right.',
+        },
+      },
+    },
+    {
+      episode: 931,
+      chapter: 935,
+      value: {
+        title: { it: 'Una voce dalla cella', en: 'A voice from the cell' },
+        body: {
+          it: 'Nella miniera-prigione di Udon, Raizo ruba le chiavi delle manette di agalmatolite dei prigionieri dalla cassa in cui sono custodite. Vuole liberare [[monkey-d-luffy|Rufy]], e da un nascondiglio lo guarda mentre viene portato davanti a [[queen|Queen]]. Poi una voce gli parla dalla cella buia alle sue spalle. Raizo resta senza parole: il prigioniero là dentro è un suo vecchio compagno.',
+          en: 'In the prison mine of Udon, Raizo steals the keys to the prisoners’ Seastone handcuffs from the chest where they are kept. He means to free [[monkey-d-luffy|Luffy]], and he watches from a hiding place as Luffy is brought before [[queen|Queen]]. Then a voice speaks to him from the dark cell behind him. Raizo is stunned: the prisoner inside is an old comrade of his.',
+        },
+      },
+    },
+    {
+      episode: 948,
+      chapter: 948,
+      value: {
+        title: { it: 'Chiave e spada', en: 'Key and sword' },
+        body: {
+          it: 'Mentre le guardie sono occupate altrove, Raizo torna nella torre della prigione per prendere la chiave delle manette di [[kawamatsu|Kawamatsu]] e la sua spada. Le prende entrambe, salta da una finestra e, passando davanti alla cella, le lancia dentro. Kawamatsu si libera e, spada in pugno, ricaccia indietro le guardie venute a ucciderlo. I prigionieri non credono ai loro occhi: i Nove Foderi Rossi sono vivi, vent’anni dopo.',
+          en: 'While the guards are busy elsewhere, Raizo goes back into the prison’s tower for the key to [[kawamatsu|Kawamatsu]]’s handcuffs and for his sword. He gets both, leaps out of a window and, as he flies past the cell, throws them inside. Kawamatsu frees himself and, sword in hand, drives back the guards who came to kill him. The prisoners can hardly believe it: the Nine Red Scabbards are alive, twenty years on.',
+        },
+      },
+    },
+    {
+      episode: 1004,
+      chapter: 992,
+      value: {
+        title: { it: 'La pergamena', en: 'The scroll' },
+        body: {
+          it: 'Sul tetto del castello di Onigashima, i Nove Foderi Rossi stringono [[kaido|Kaido]] da vicino, e le loro lame lo fanno sanguinare. Kaido prepara una vampata di fuoco per bruciarli tutti. Raizo gli si para davanti e srotola una pergamena gigante, che inghiotte l’intera vampata. Poi la pergamena si avvolge intorno a Kaido e il fuoco gli si riversa addosso. Quando le fiamme si diradano, Kaido non ha nemmeno una ferita, e i samurai continuano ad attaccarlo.',
+          en: 'On the roof of the castle on Onigashima, the Nine Red Scabbards close in on [[kaido|Kaido]], and their blades draw his blood. Kaido gathers a blast of fire to burn them all. Raizo steps in front of it and unrolls a giant scroll, which takes the whole blast inside. Then the scroll wraps itself around Kaido, and the fire bursts out of it onto him. When the flames clear, Kaido shows no wound, and the samurai go on attacking.',
+        },
+      },
+    },
+    {
+      episode: 1014,
+      chapter: 1000,
+      value: {
+        title: { it: 'Sconfitti sul tetto', en: 'Beaten on the roof' },
+        body: {
+          it: 'Sul tetto del castello di Onigashima, i Nove Foderi Rossi continuano a combattere contro [[kaido|Kaido]], che le loro lame hanno già fatto sanguinare. Ma ora è Kaido ad avere la meglio. Travolge i samurai uno dopo l’altro, finché giacciono tutti sconfitti sul tetto, Raizo compreso. Quando [[charlotte-linlin|Big Mom]] raggiunge Kaido lassù, i samurai sono ancora a terra.',
+          en: 'On the roof of the castle on Onigashima, the Nine Red Scabbards fight on against [[kaido|Kaido]], whom their blades have already made bleed. But Kaido now has the upper hand. He overwhelms the samurai one after another, until they are all lying beaten on the roof, Raizo among them. When [[charlotte-linlin|Big Mom]] joins Kaido up there, the samurai are still on the ground.',
+        },
+      },
+    },
+    {
+      episode: 1067,
+      chapter: 1041,
+      value: {
+        title: { it: 'Ninja contro ninja', en: 'Ninja against ninja' },
+        body: {
+          it: 'Nel castello in fiamme di Onigashima, Raizo affronta [[fukurokuju|Fukurokuju]], capo dei ninja di [[kurozumi-orochi|Orochi]]. Nello stesso istante ciascuno lancia sull’altro una tecnica di paralisi, e nessuno dei due può più muoversi. Le fiamme si allargano sul pavimento e Raizo prende fuoco, ma non scioglie la tecnica. Poi il fuoco raggiunge anche Fukurokuju. È lui il primo a cedere, e crolla a terra. Raizo ha resistito più a lungo.',
+          en: 'In the burning castle on Onigashima, Raizo faces [[fukurokuju|Fukurokuju]], leader of [[kurozumi-orochi|Orochi]]’s ninja. Each of them casts a binding technique on the other at the same moment, and neither of them can move. The flames spread across the floor and Raizo catches fire, but he will not let go. Then the fire reaches Fukurokuju too. He is the first to give in to it, and he collapses. Raizo has outlasted him.',
+        },
+      },
+    },
+    {
+      episode: 1073,
+      chapter: 1049,
+      value: {
+        title: { it: 'Acqua da una pergamena', en: 'Water from a scroll' },
+        body: {
+          it: 'Il castello di Onigashima brucia da cima a fondo, e i combattenti dell’alleanza sono ancora dentro. Raizo, bruciacchiato dal suo duello, ha preparato qualcosa insieme a [[jinbe|Jinbe]]. Ora apre una pergamena, e ne esce un’enorme massa d’acqua. Jinbe la governa con le sue tecniche da uomo-pesce e la scaglia attraverso tutto il castello, spegnendo le fiamme.',
+          en: 'The castle on Onigashima is burning from top to bottom, and the alliance’s fighters are still inside. Raizo, scorched from his duel, has been getting something ready with [[jinbe|Jinbe]]. Now he opens a scroll, and a huge mass of water pours out of it. Jinbe takes hold of the water with his Fish-Man techniques and sends it flooding through the whole castle, putting out the fires.',
+        },
+      },
+    },
+    {
+      episode: 1083,
+      chapter: 1056,
+      value: {
+        title: { it: 'Prosciugato', en: 'Drained' },
+        body: {
+          it: 'Una settimana dopo la guerra, l’ammiraglio [[ryokugyu|Ryokugyu]] avanza verso la Capitale fiorita, e Raizo è tra i samurai che gli vanno incontro per fermarlo. Ryokugyu lo trafigge con una radice e gli prosciuga l’acqua dal corpo, lasciandolo rinsecchito. Al castello, Raizo e [[shinobu|Shinobu]] giacciono in condizioni gravi, entrambi prosciugati dall’ammiraglio, e [[kinemon|Kin’emon]] va a trovarli.',
+          en: 'A week after the war, Admiral [[ryokugyu|Ryokugyu]] walks toward the Flower Capital, and Raizo is among the samurai who go out to stop him. Ryokugyu runs Raizo through with a root and drains the water out of his body, leaving him withered. Back in the castle, Raizo and [[shinobu|Shinobu]] lie in critical condition, both drained by the admiral, and [[kinemon|Kin’emon]] comes to see them.',
+        },
+      },
+    },
+  ],
+  'belo-betty': [
+    {
+      episode: 880,
+      chapter: 905,
+      value: {
+        title: { it: 'Scegliete', en: 'Choose' },
+        body: {
+          it: 'Dei pirati che navigano sotto la bandiera di [[marshall-d-teach|Barbanera]] saccheggiano una città di porto del Regno di Lulusia, mentre il re è lontano, alla Reverie. Una donna che hanno gettato a terra finisce addosso a Belo Betty. Mentre [[morley|Morley]] esce dal terreno e respinge i pirati, Betty chiede agli abitanti che cosa intendono fare. Sventola la sua bandiera, e la gente sente salire una forza che non sapeva di avere. Raccolgono dei bastoni e cacciano i pirati. Betty lascia loro il capitano, da consegnare in cambio della taglia, e dà loro un modo per contattare l’Armata Rivoluzionaria.',
+          en: 'Pirates who sail under [[marshall-d-teach|Blackbeard]]’s flag are looting a port town of the Lulusia Kingdom while its king is away at the Reverie. A woman they knock down falls against Belo Betty. As [[morley|Morley]] rises out of the ground to push the pirates back, Betty asks the townspeople what they are going to do. She waves her flag, and the people feel a strength they did not know they had. They pick up sticks and drive the pirates out. Betty leaves the captain to them, to turn in for his bounty, and gives them a way to contact the Revolutionary Army.',
+        },
+      },
+    },
+    {
+      episode: 1116,
+      chapter: 1082,
+      value: {
+        title: { it: 'La gente di Lulusia', en: 'The people of Lulusia' },
+        body: {
+          it: 'Da tempo i rivoluzionari dell’isola di Momoiro non ricevono risposta da [[sabo|Sabo]]. Poi una nave si avvicina all’isola, ed è Sabo, vivo, con a bordo dei profughi del Regno di Lulusia. I profughi vogliono unirsi all’Armata Rivoluzionaria. Belo Betty, che un tempo aveva aiutato la loro città a cacciare una banda di pirati, li accoglie sull’isola.',
+          en: 'For a long time the revolutionaries on Momoiro Island have had no answer from [[sabo|Sabo]]. Then a ship approaches the island, and it is Sabo, alive, bringing refugees from the Lulusia Kingdom with him. The refugees want to join the Revolutionary Army. Belo Betty, who once helped their town drive off a band of pirates, welcomes them to the island.',
+        },
+      },
+    },
+    {
+      episode: 1133,
+      chapter: 1099,
+      value: {
+        title: { it: 'L’armata dell’Est', en: 'The East Army' },
+        body: {
+          it: 'Anni prima, [[bartholomew-kuma|Orso]], che gira il mondo in cerca di una cura per sua figlia [[jewelry-bonney|Bonney]], incrocia di nuovo la strada dell’Armata Rivoluzionaria. Belo Betty ha un favore da chiedergli: vuole il comando dell’armata dell’Est, il posto che era stato di [[ginny|Ginny]], e [[monkey-d-dragon|Dragon]] non lo darà a nessuno senza la benedizione di Orso. Orso gliela dà. Poi Dragon gli parla di [[vegapunk|Vegapunk]], e Orso parte per andare a cercarlo.',
+          en: 'Years earlier, [[bartholomew-kuma|Kuma]], travelling the world in search of a cure for his daughter [[jewelry-bonney|Bonney]], crosses paths with the Revolutionary Army again. Belo Betty has a favour to ask him: she wants to command the East Army, the post [[ginny|Ginny]] once held, and [[monkey-d-dragon|Dragon]] will give it to no one without Kuma’s blessing. Kuma gives it to her. Then Dragon tells him about [[vegapunk|Vegapunk]], and Kuma sets off to find him.',
+        },
+      },
+    },
+  ],
+  'morley': [
+    {
+      episode: 880,
+      chapter: 905,
+      value: {
+        title: { it: 'Dal sottosuolo', en: 'Out of the ground' },
+        body: {
+          it: 'Dei pirati stanno saccheggiando una città di porto del Regno di Lulusia quando la strada si solleva e un gigante esce dal terreno: Morley, con bombetta, minigonna e un enorme tridente. I pirati restano a guardare, e Morley si imbarazza per tutta quell’attenzione. Poi pianta il tridente nella strada e spinge il terreno contro di loro come argilla, ricacciandoli indietro con un’ondata di terra. I pirati capiscono chi hanno davanti: quattro comandanti dell’Armata Rivoluzionaria.',
+          en: 'Pirates are looting a port town of the Lulusia Kingdom when the street heaves and a giant climbs out of the ground: Morley, in a bowler hat and a miniskirt, with a huge trident. The pirates stare, and Morley grows flustered at all the attention. Then Morley drives the trident into the street and pushes the ground at them like clay, sending them reeling back before a wave of earth. The pirates realise who they are facing: four commanders of the Revolutionary Army.',
+        },
+      },
+    },
+    {
+      episode: 883,
+      chapter: 905,
+      value: {
+        title: { it: 'Un gigante nella parete', en: 'A giant in the wall' },
+        body: {
+          it: 'I reali salgono lungo la Red Line verso Mary Geoise con la bondola, diretti alla Reverie. Durante la salita un giovane re, terrorizzato dall’altezza, urla di aver visto un gigante nella parete. È vero: Morley è lì, dentro la Red Line, e guarda passare i reali. E accanto al giovane re, travestito da guardia, sale [[sabo|Sabo]].',
+          en: 'Royals ride the bondola up the Red Line toward Mary Geoise for the Reverie. On the way up, a young king, terrified of the height, screams that he has seen a giant in the wall. He has: Morley is there, inside the Red Line, watching the royals go by. And riding up beside the young king, disguised as one of the guards, is [[sabo|Sabo]].',
+        },
+      },
+    },
+    {
+      episode: 1117,
+      chapter: 1083,
+      value: {
+        title: { it: 'Contro un ammiraglio', en: 'Against an admiral' },
+        body: {
+          it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, due ammiragli scendono in campo contro di loro. Morley se la vede con [[ryokugyu|Ryokugyu]], mentre [[karasu|Karasu]] combatte con [[issho|Fujitora]]. Si combatte nella dimora dei Nobili Mondiali, e Ryokugyu deve trattenersi per non ferirne nessuno. Intanto [[sabo|Sabo]] è nel castello di Pangea, a caccia delle chiavi dei collari degli schiavi.',
+          en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, two admirals come against them. Morley takes on [[ryokugyu|Ryokugyu]], while [[karasu|Karasu]] fights [[issho|Fujitora]]. They are fighting in the home of the World Nobles, and Ryokugyu has to hold back so as not to hurt any of them. Meanwhile [[sabo|Sabo]] is inside Pangaea Castle, after the keys to the slaves’ collars.',
+        },
+      },
+    },
+    {
+      episode: 1118,
+      chapter: 1084,
+      value: {
+        title: { it: 'Morley prende Orso', en: 'Morley takes Kuma' },
+        body: {
+          it: 'Nella piazza di Mary Geoise, [[sai|Sai]] e [[leo|Leo]] hanno appiattito [[saint-charloss|Charloss]], e [[bartholomew-kuma|Orso]], il suo schiavo, sta per colpirli. Morley esce dal terreno e afferra Orso. Poi arriva [[karasu|Karasu]] con le chiavi dei collari degli schiavi, trovate da [[sabo|Sabo]] nel castello di Pangea. La missione è riuscita, e Morley porta via Orso.',
+          en: 'In the plaza at Mary Geoise, [[sai|Sai]] and [[leo|Leo]] have flattened [[saint-charloss|Charloss]], and [[bartholomew-kuma|Kuma]], his slave, is about to blast them. Morley rises out of the ground and seizes Kuma. Then [[karasu|Karasu]] arrives with the keys to the slaves’ collars, which [[sabo|Sabo]] has found in Pangaea Castle. The mission has worked, and Morley gets away with Kuma.',
+        },
+      },
+    },
+  ],
+  'karasu': [
+    {
+      episode: 880,
+      chapter: 905,
+      value: {
+        title: { it: 'L’altoparlante', en: 'The loudspeaker' },
+        body: {
+          it: 'Uno stormo di corvi si posa su un tetto sopra una città di porto del Regno di Lulusia, e dai corvi prende forma un uomo mascherato: Karasu. I pirati che saccheggiano la città lo prendono in giro per come borbotta, e lui si infuria. Quando gli abitanti caricano i pirati, i corvi di Karasu piombano giù e strappano loro le armi di mano. Più tardi, mentre i comandanti lasciano la città, ammette di essersi dimenticato di accendere l’altoparlante.',
+          en: 'A flock of crows settles on a roof above a port town of the Lulusia Kingdom, and out of them takes shape a man in a mask: Karasu. The pirates looting the town make fun of the way he mumbles, which only makes him angry. When the townspeople charge the pirates, Karasu’s crows swoop down and snatch the weapons out of their hands. Afterwards, as the commanders leave the town, he admits that he forgot to turn on his loudspeaker.',
+        },
+      },
+    },
+    {
+      episode: 888,
+      chapter: 908,
+      value: {
+        title: { it: 'Trattenuto', en: 'Held back' },
+        body: {
+          it: 'A Mary Geoise, [[rosward|Sant Roswald]] cavalca [[bartholomew-kuma|Orso]] come un animale e lo colpisce quando gli pare, e [[sabo|Sabo]] non si dà pace per quello che è successo al loro vecchio compagno. In una cavità che [[morley|Morley]] ha scavato sotto il dominio dei nobili, Karasu e gli altri comandanti cercano di calmarlo. Karasu dice a Sabo quello che sanno tutti: anche se liberassero Orso, non tornerebbe mai più quello di prima.',
+          en: 'In Mary Geoise, [[rosward|Saint Roswald]] rides [[bartholomew-kuma|Kuma]] like an animal and strikes him whenever he likes, and [[sabo|Sabo]] is beside himself at what has become of their old comrade. In a hollow [[morley|Morley]] has dug beneath the nobles’ domain, Karasu and the other commanders try to calm him down. Karasu tells Sabo what they all know: even if they free Kuma, he will never be his old self again.',
+        },
+      },
+    },
+    {
+      episode: 1117,
+      chapter: 1083,
+      value: {
+        title: { it: 'Fuliggine', en: 'Soot' },
+        body: {
+          it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, Karasu aiuta a liberare gli schiavi dei Nobili Mondiali e li manda a radunarsi sul lato est della città, da dove verranno portati via. Quando le guardie gli sparano, il suo corpo si trasforma in fuliggine. Poi arrivano gli ammiragli. [[issho|Fujitora]] affronta Karasu, mentre [[ryokugyu|Ryokugyu]] si scontra con [[morley|Morley]].',
+          en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, Karasu helps free the World Nobles’ slaves and sends them to gather on the east side of the city, where they will be taken away. When guards open fire on him, his body turns to soot. Then the admirals arrive. [[issho|Fujitora]] takes on Karasu, while [[ryokugyu|Ryokugyu]] faces [[morley|Morley]].',
+        },
+      },
+    },
+    {
+      episode: 1118,
+      chapter: 1084,
+      value: {
+        title: { it: 'Le chiavi', en: 'The keys' },
+        body: {
+          it: 'Nel castello di Pangea, [[sabo|Sabo]] si impadronisce delle chiavi dei collari degli schiavi. Le consegna a uno dei corvi di Karasu, che le porta fino alla piazza, dove [[morley|Morley]], sbucando dal terreno, ha appena afferrato [[bartholomew-kuma|Orso]]. Con le chiavi in mano a Karasu la missione è compiuta, e i rivoluzionari fuggono con Orso.',
+          en: 'Inside Pangaea Castle, [[sabo|Sabo]] gets hold of the keys to the slaves’ collars. He hands them to one of Karasu’s crows, and the crow carries them out to the plaza, where [[morley|Morley]] has just come up out of the ground and seized [[bartholomew-kuma|Kuma]]. With the keys in Karasu’s hands, the mission has succeeded, and the revolutionaries get away with Kuma.',
+        },
+      },
+    },
+  ],
+  'lindbergh': [
+    {
+      episode: 880,
+      chapter: 905,
+      value: {
+        title: { it: 'L’arma nuova', en: 'The new weapon' },
+        body: {
+          it: 'Lindbergh chiama [[sabo|Sabo]] con un lumacofono: lui e gli altri comandanti arriveranno un po’ in ritardo alla riunione sull’isola di Momoiro. Il motivo è una ciurma di pirati che saccheggia una città di porto del Regno di Lulusia. Lindbergh è seccato che [[morley|Morley]] abbia attaccato per primo, prima che lui potesse sfoggiare la sua arma nuova. Quando i pirati prendono la mira sugli abitanti che li caricano, finalmente può usarla: il suo Cool Shooter congela i fucili dei pirati.',
+          en: 'Lindbergh calls [[sabo|Sabo]] on a Den Den Mushi: he and the other commanders will be a little late for the meeting on Momoiro Island. The reason is a pirate crew looting a port town of the Lulusia Kingdom. Lindbergh is annoyed that [[morley|Morley]] attacked first, before he could show off his new weapon. When the pirates take aim at the townspeople charging them, he finally gets to use it: his Cool Shooter freezes the pirates’ guns.',
+        },
+      },
+    },
+    {
+      episode: 1098,
+      chapter: 1068,
+      value: {
+        title: { it: 'Orso corre via', en: 'Kuma runs' },
+        body: {
+          it: 'Sull’isola di Momoiro, Lindbergh sta lavorando al corpo di [[bartholomew-kuma|Orso]] quando Orso all’improvviso si alza da solo, strappandosi di dosso tubi e macchinari. Lindbergh cerca di fermarlo. Orso riesce a malapena a muoversi, ma non si ferma, e [[monkey-d-dragon|Dragon]] e [[emporio-ivankov|Ivankov]] gli corrono dietro. Poi usa il suo potere per spingersi via dall’isola, e scompare.',
+          en: 'On Momoiro Island, Lindbergh is working on [[bartholomew-kuma|Kuma]]’s body when Kuma suddenly gets up by himself, tearing free of the tubes and machines. Lindbergh tries to stop him. Kuma can barely move, but he will not stop, and [[monkey-d-dragon|Dragon]] and [[emporio-ivankov|Ivankov]] go after him. Then he uses his power to push himself off the island, and is gone.',
+        },
+      },
+    },
+    {
+      episode: 1117,
+      chapter: 1083,
+      value: {
+        title: { it: 'Liberare gli schiavi', en: 'Freeing the slaves' },
+        body: {
+          it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, il compito di Lindbergh sono gli schiavi. Mentre [[karasu|Karasu]] e [[morley|Morley]] tengono a bada i due ammiragli, [[issho|Fujitora]] e [[ryokugyu|Ryokugyu]], lui libera quanti più schiavi dei Nobili Mondiali può e dice loro di radunarsi sul lato est della città, da dove saranno portati in salvo.',
+          en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, Lindbergh’s job is the slaves. While [[karasu|Karasu]] and [[morley|Morley]] hold off the two admirals, [[issho|Fujitora]] and [[ryokugyu|Ryokugyu]], he sets free as many of the World Nobles’ slaves as he can and tells them to gather on the east side of the city, where they will be taken to safety.',
+        },
+      },
+    },
+  ],
+  'ryokugyu': [
+    {
+      episode: 882,
+      chapter: 905,
+      value: {
+        title: { it: 'Ordini ignorati', en: 'Orders ignored' },
+        body: {
+          it: 'Mentre i re di tutto il mondo arrivano a Mary Geoise per la Reverie, [[issho|Fujitora]] siede a mangiare, e accanto a lui c’è un altro ammiraglio, Ryokugyu. [[sakazuki|Sakazuki]] ha ordinato a Ryokugyu di cacciare Fujitora da Mary Geoise, ma lui non ha alcuna intenzione di farlo. Invece i due restano seduti a parlare della Flotta dei Sette.',
+          en: 'As kings from all over the world arrive at Mary Geoise for the Reverie, [[issho|Fujitora]] sits eating, and beside him is another admiral, Ryokugyu. [[sakazuki|Sakazuki]] has ordered Ryokugyu to throw Fujitora out of Mary Geoise, but he has no intention of doing it. Instead the two of them sit and talk about the Seven Warlords of the Sea.',
+        },
+      },
+    },
+    {
+      episode: 1081,
+      chapter: 1054,
+      value: {
+        title: {
+          it: 'Verso la Capitale fiorita',
+          en: 'Toward the Flower Capital',
+        },
+        body: {
+          it: 'Una settimana dopo la caduta di [[kaido|Kaido]], Ryokugyu arriva a Wano. Nella vecchia miniera-prigione di Udon sopraffà i Pirati delle Cento Bestie prigionieri, tra cui [[king|King]] e [[queen|Queen]], poi si incammina verso la Capitale fiorita per prendere [[monkey-d-luffy|Rufy]]. Sei samurai, tra cui [[inuarashi|Cane-tempesta]], [[nekomamushi|Gatto-vipera]] e [[raizo|Raizo]], gli sbarrano la strada. Ryokugyu trasforma il proprio corpo in un gigante di legno su cui i loro colpi non hanno effetto. [[yamato|Yamato]] e [[momonosuke|Momonosuke]] arrivano ad aiutarli.',
+          en: 'A week after [[kaido|Kaido]]’s fall, Ryokugyu arrives in Wano. In the old prison mine of Udon he overpowers the captured Beasts Pirates, [[king|King]] and [[queen|Queen]] among them, then sets out for the Flower Capital to get [[monkey-d-luffy|Luffy]]. Six of the samurai, [[inuarashi|Inuarashi]], [[nekomamushi|Nekomamushi]] and [[raizo|Raizo]] among them, stand in his way. Ryokugyu turns his body into a giant of wood that shrugs off their blows. [[yamato|Yamato]] and [[momonosuke|Momonosuke]] come to help them.',
+        },
+      },
+    },
+    {
+      episode: 1082,
+      chapter: 1055,
+      value: {
+        title: { it: 'Un avvertimento dal mare', en: 'A warning from the sea' },
+        body: {
+          it: 'I samurai non riescono a fermare Ryokugyu, e [[momonosuke|Momonosuke]] è bloccato dai suoi rampicanti. Poi Momonosuke riesce a sputare fuoco, e il corpo di legno dell’ammiraglio va in fiamme. Prima che Ryokugyu possa continuare, un’ondata di Haki del Re Conquistatore lo investe da una nave al largo. È quello di [[shanks|Shanks]]. Ryokugyu rinuncia alla sua missione e si ritira da Wano.',
+          en: 'The samurai cannot stop Ryokugyu, and [[momonosuke|Momonosuke]] is pinned down by his vines. Then Momonosuke manages to breathe fire, and the admiral’s wooden body goes up in flames. Before Ryokugyu can go on, a wave of Conqueror’s Haki washes over him from a ship off the coast. It is [[shanks|Shanks]]’s. Ryokugyu gives up his mission and withdraws from Wano.',
+        },
+      },
+    },
+    {
+      episode: 1117,
+      chapter: 1083,
+      value: {
+        title: { it: 'Attento ai nobili', en: 'Careful with the nobles' },
+        body: {
+          it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, i due ammiragli presenti nella Terra Santa li affrontano. Ryokugyu se la vede con [[morley|Morley]], mentre [[issho|Fujitora]] combatte con [[karasu|Karasu]]. Ma si combatte nella dimora dei Nobili Mondiali, e Ryokugyu deve trattenersi per non ferirne nessuno. Alla fine i rivoluzionari riescono a fuggire.',
+          en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, the two admirals in the holy land face them. Ryokugyu takes on [[morley|Morley]] while [[issho|Fujitora]] fights [[karasu|Karasu]]. But they are fighting in the home of the World Nobles, and Ryokugyu has to hold back so as not to hurt any of them. In the end the revolutionaries get away.',
+        },
+      },
+    },
+  ],
+  'im': [
+    {
+      episode: 889,
+      chapter: 908,
+      value: {
+        title: { it: 'Il Trono Vuoto', en: 'The Empty Throne' },
+        body: {
+          it: 'Mentre i re di tutto il mondo si radunano a Mary Geoise per la Reverie, una figura incappucciata porta il manifesto di taglia di [[monkey-d-luffy|Rufy]] in una stanza che custodisce un gigantesco cappello di paglia. Più tardi, mentre la Reverie comincia, i Cinque Astri di Saggezza incontrano quella figura nella sala del trono. È Im. Im si siede sul Trono Vuoto, il seggio su cui i fondatori del Governo Mondiale hanno stabilito che nessuno debba mai sedere, e i Cinque Astri si inginocchiano ai suoi piedi per porre una domanda.',
+          en: 'While kings from all over the world gather at Mary Geoise for the Reverie, a hooded figure carries [[monkey-d-luffy|Luffy]]’s wanted poster to a room that holds a giant straw hat. Later, as the Reverie begins, the Five Elders meet that figure in the throne room. It is Im. Im sits down on the Empty Throne, the seat that the founders of the World Government declared no one may ever take, and the Five Elders kneel at Im’s feet with a question.',
+        },
+      },
+    },
+    {
+      episode: 1089,
+      chapter: 1060,
+      value: {
+        title: { it: 'Lulusia', en: 'Lulusia' },
+        body: {
+          it: 'La Marina intercetta una chiamata diretta alla base dei rivoluzionari, fatta da [[sabo|Sabo]] dal Regno di Lulusia, e i Cinque Astri di Saggezza scoprono dov’è. Sabo sta per raccontare agli altri che cosa ha visto davanti al Trono Vuoto, quando gli Astri ordinano di interrompere la chiamata e di dimenticarla. Nello stesso momento Im cancella Lulusia da una mappa. Il cielo sopra il regno si oscura, qualcosa lo colpisce dall’alto, e in pochi secondi l’intera isola non c’è più.',
+          en: 'The Marines intercept a call to the revolutionaries’ base, made by [[sabo|Sabo]] from the Kingdom of Lulusia, and the Five Elders learn where he is. Sabo is about to tell the others what he saw at the Empty Throne when the Elders order the call cut off and forgotten. At the same moment, Im crosses Lulusia off a map. The sky over the kingdom darkens, something strikes it from above, and in a matter of seconds the whole island is gone.',
+        },
+      },
+    },
+    {
+      episode: 1118,
+      chapter: 1084,
+      value: {
+        title: { it: 'Ogni parola', en: 'Overheard' },
+        body: {
+          it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] interroga i Cinque Astri di Saggezza su [[nefertari-lili|Lili]], la regina del suo paese che ottocento anni fa non fece mai ritorno a casa, e chiede che cosa significhi la D. Gli Astri dicono di non saperne nulla. Im ha sentito ogni parola. Poi, tra lo sgomento di Cobra e degli stessi Astri, Im entra nella sala e si siede sul Trono Vuoto davanti a loro.',
+          en: 'In front of the Empty Throne, [[nefertari-cobra|Cobra]] questions the Five Elders about [[nefertari-lili|Lili]], the queen of his country who never made it home eight hundred years ago, and asks them what the D. means. The Elders claim not to know. Im has overheard every word. Then, to the shock of Cobra and of the Elders themselves, Im walks into the room and sits on the Empty Throne in front of them.',
+        },
+      },
+    },
+    {
+      episode: 1119,
+      chapter: 1085,
+      value: {
+        title: { it: 'Il peggiore degli esiti', en: 'The worst outcome' },
+        body: {
+          it: 'Im dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi si oppone a loro, e che se i Poneglyph sono sparsi per il mondo è opera della regina [[nefertari-lili|Lili]]. I Cinque Astri di Saggezza mettono mano alle armi. Im chiede a Cobra il nome completo della regina, così come lo ha firmato nella sua lettera, e Cobra, sapendo che non uscirà vivo da quella stanza, lo pronuncia: Nefertari D. Lili. All’istante Im lo trafigge. [[sabo|Sabo]], che stava ascoltando, attacca con le sue fiamme, e Im le ferma. Sabo cerca di portare via Cobra, ma Im li colpisce entrambi.',
+          en: 'Im tells [[nefertari-cobra|Cobra]] that D. is the name of those who oppose them, and that the Poneglyphs scattered across the world are the doing of Queen [[nefertari-lili|Lili]]. The Five Elders ready their weapons. Im asks Cobra for her full name, as she signed it in her letter, and Cobra, knowing he will not leave the room alive, gives it: Nefertari D. Lili. At once Im runs him through. [[sabo|Sabo]], who has been listening, attacks with his flames, and Im stops them. Sabo tries to carry Cobra away, but Im strikes them both.',
+        },
+      },
+    },
+    {
+      episode: 1153,
+      chapter: 1122,
+      value: {
+        title: { it: 'L’Haki di Joy Boy', en: 'Joy Boy’s Haki' },
+        body: {
+          it: 'Su Egghead, [[emet|Emet]], il Gigante di Ferro, libera l’ultimo Haki che [[joy-boy|Joy Boy]] aveva conservato dentro di lui. L’onda rimanda [[topman-warcury|Warcury]], [[ethanbaron-v-nusjuro|Nusjuro]] e [[shepherd-ju-peter|Ju Peter]] dei Cinque Astri di Saggezza a Mary Geoise. La sua forza arriva anche al castello di Pangea, dove Im resta dolorante, percependo Joy Boy.',
+          en: 'On Egghead, [[emet|Emet]] the Iron Giant releases the last of the Haki that [[joy-boy|Joy Boy]] once stored inside him. The blast sends [[topman-warcury|Warcury]], [[ethanbaron-v-nusjuro|Nusjuro]] and [[shepherd-ju-peter|Ju Peter]] of the Five Elders back to Mary Geoise. Its force is felt in Pangaea Castle too, where Im is left in pain, sensing Joy Boy.',
+        },
+      },
+    },
+    {
+      episode: 1155,
+      chapter: 1125,
+      value: {
+        title: { it: 'Senza più immortalità', en: 'Stripped of immortality' },
+        body: {
+          it: 'Quando i Cappello di Paglia sono ormai fuggiti da Egghead, [[figarland-garling|Garling]] si presenta ai Cinque Astri di Saggezza a Mary Geoise e annuncia di essere ora uno di loro, nell’incarico che era di [[jaygarcia-saturn|Saturn]]. Saturn, a bordo di una nave della Marina, non è riuscito a fermare i pirati. Per questo Im lo priva dell’immortalità. Il suo corpo avvizzisce, e in pochi istanti di lui non resta che uno scheletro.',
+          en: 'Once the Straw Hats have escaped from Egghead, [[figarland-garling|Garling]] walks in on the Five Elders in Mary Geoise and tells them he is now one of them, in the post that was [[jaygarcia-saturn|Saturn]]’s. Saturn, aboard a Marine ship, failed to stop the pirates. For that, Im strips him of his immortality. His body withers away, and in moments nothing is left of him but a skeleton.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>

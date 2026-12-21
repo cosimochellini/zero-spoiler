@@ -6,8 +6,10 @@ import { loadedSeries } from '~/test/series'
 const { archive } = loadedSeries('one-piece')
 
 // Every story of the Whole Cake Island saga's leads and seat holders
-// (#2136): the Charlotte family and the Vinsmokes (part A), pinned to the
-// episode and chapter that tell it, so no gate moves without a failing test.
+// (#2136): the Charlotte family and the Vinsmokes (part A), then the minks,
+// Jack, Raizo, the revolutionary commanders, Ryokugyu and Im (part B), pinned
+// to the episode and chapter that tell it, so no gate moves without a failing
+// test.
 // Two are shared with their first owners (#1999): Sanji's 832/862 under
 // Pudding and Flampe's 868/893 under Katakuri.
 const STORIES = [
@@ -490,6 +492,93 @@ const STORIES = [
     episode: 873,
     chapter: 898,
   },
+  { owner: 'carrot', en: 'Ambush', episode: 753, chapter: 807 },
+  { owner: 'carrot', en: 'A stowaway', episode: 778, chapter: 823 },
+  { owner: 'carrot', en: 'Behind the mirror', episode: 796, chapter: 835 },
+  { owner: 'carrot', en: 'The frog on the rope', episode: 815, chapter: 849 },
+  { owner: 'carrot', en: 'Her turn', episode: 850, chapter: 878 },
+  { owner: 'carrot', en: 'Sulong', episode: 863, chapter: 889 },
+  { owner: 'carrot', en: 'What Pedro wanted', episode: 877, chapter: 902 },
+  { owner: 'carrot', en: 'Caught', episode: 993, chapter: 985 },
+  { owner: 'carrot', en: 'Free again', episode: 996, chapter: 987 },
+  { owner: 'carrot', en: 'For Pedro', episode: 1009, chapter: 995 },
+  { owner: 'carrot', en: 'Clouds over the moon', episode: 1021, chapter: 1006 },
+  { owner: 'carrot', en: 'Ruler of Mokomo', episode: 1083, chapter: 1056 },
+  {
+    owner: 'wanda',
+    en: 'An intruder in the forest',
+    episode: 754,
+    chapter: 806,
+  },
+  { owner: 'wanda', en: 'The fuse', episode: 761, chapter: 811 },
+  { owner: 'wanda', en: 'Faith in Luffy', episode: 779, chapter: 824 },
+  { owner: 'wanda', en: 'After Carrot', episode: 1003, chapter: 992 },
+  { owner: 'wanda', en: 'Under the full moon', episode: 1009, chapter: 995 },
+  { owner: 'wanda', en: 'Beaten', episode: 1021, chapter: 1006 },
+  { owner: 'jack', en: 'Through the gate', episode: 757, chapter: 809 },
+  { owner: 'jack', en: 'Five days', episode: 760, chapter: 810 },
+  { owner: 'jack', en: 'At the bottom of the sea', episode: 779, chapter: 824 },
+  { owner: 'jack', en: 'A storm over Kuri', episode: 912, chapter: 921 },
+  { owner: 'jack', en: 'Kaido steps in', episode: 1003, chapter: 991 },
+  { owner: 'jack', en: 'The duel in the castle', episode: 1051, chapter: 1026 },
+  { owner: 'raizo', en: 'Not what they pictured', episode: 768, chapter: 824 },
+  { owner: 'raizo', en: 'Ninja arts', episode: 769, chapter: 824 },
+  { owner: 'raizo', en: 'A voice from the cell', episode: 931, chapter: 935 },
+  { owner: 'raizo', en: 'Key and sword', episode: 948, chapter: 948 },
+  { owner: 'raizo', en: 'The scroll', episode: 1004, chapter: 992 },
+  { owner: 'raizo', en: 'Beaten on the roof', episode: 1014, chapter: 1000 },
+  { owner: 'raizo', en: 'Ninja against ninja', episode: 1067, chapter: 1041 },
+  { owner: 'raizo', en: 'Water from a scroll', episode: 1073, chapter: 1049 },
+  { owner: 'raizo', en: 'Drained', episode: 1083, chapter: 1056 },
+  { owner: 'belo-betty', en: 'Choose', episode: 880, chapter: 905 },
+  {
+    owner: 'belo-betty',
+    en: 'The people of Lulusia',
+    episode: 1116,
+    chapter: 1082,
+  },
+  { owner: 'belo-betty', en: 'The East Army', episode: 1133, chapter: 1099 },
+  { owner: 'morley', en: 'Out of the ground', episode: 880, chapter: 905 },
+  { owner: 'morley', en: 'A giant in the wall', episode: 883, chapter: 905 },
+  { owner: 'morley', en: 'Against an admiral', episode: 1117, chapter: 1083 },
+  { owner: 'morley', en: 'Morley takes Kuma', episode: 1118, chapter: 1084 },
+  { owner: 'karasu', en: 'The loudspeaker', episode: 880, chapter: 905 },
+  { owner: 'karasu', en: 'Held back', episode: 888, chapter: 908 },
+  { owner: 'karasu', en: 'Soot', episode: 1117, chapter: 1083 },
+  { owner: 'karasu', en: 'The keys', episode: 1118, chapter: 1084 },
+  { owner: 'lindbergh', en: 'The new weapon', episode: 880, chapter: 905 },
+  { owner: 'lindbergh', en: 'Kuma runs', episode: 1098, chapter: 1068 },
+  {
+    owner: 'lindbergh',
+    en: 'Freeing the slaves',
+    episode: 1117,
+    chapter: 1083,
+  },
+  { owner: 'ryokugyu', en: 'Orders ignored', episode: 882, chapter: 905 },
+  {
+    owner: 'ryokugyu',
+    en: 'Toward the Flower Capital',
+    episode: 1081,
+    chapter: 1054,
+  },
+  {
+    owner: 'ryokugyu',
+    en: 'A warning from the sea',
+    episode: 1082,
+    chapter: 1055,
+  },
+  {
+    owner: 'ryokugyu',
+    en: 'Careful with the nobles',
+    episode: 1117,
+    chapter: 1083,
+  },
+  { owner: 'im', en: 'The Empty Throne', episode: 889, chapter: 908 },
+  { owner: 'im', en: 'Lulusia', episode: 1089, chapter: 1060 },
+  { owner: 'im', en: 'Overheard', episode: 1118, chapter: 1084 },
+  { owner: 'im', en: 'The worst outcome', episode: 1119, chapter: 1085 },
+  { owner: 'im', en: 'Joy Boy’s Haki', episode: 1153, chapter: 1122 },
+  { owner: 'im', en: 'Stripped of immortality', episode: 1155, chapter: 1125 },
 ]
 
 describe('the Whole Cake Island leads’ chronicles', () => {
@@ -566,6 +655,31 @@ const STATUSES: [owner: string, steps: Step[]][] = [
       ['alive', 843, 872],
     ],
   ],
+  [
+    'carrot',
+    [
+      ['alive', 753, 807],
+      ['captured', 796, 835],
+      ['alive', 815, 849],
+      ['captured', 993, 985],
+      ['alive', 996, 987],
+    ],
+  ],
+  ['wanda', [['alive', 754, 807]]],
+  ['jack', [['alive', 757, 810]]],
+  [
+    'raizo',
+    [
+      ['captured', 768, 824],
+      ['alive', 769, 824],
+    ],
+  ],
+  ['belo-betty', [['alive', 880, 905]]],
+  ['morley', [['alive', 880, 905]]],
+  ['karasu', [['alive', 880, 905]]],
+  ['lindbergh', [['alive', 880, 905]]],
+  ['ryokugyu', [['alive', 882, 905]]],
+  ['im', [['alive', 889, 908]]],
 ]
 
 describe('the Whole Cake Island leads’ steps', () => {
@@ -602,5 +716,56 @@ describe('Cracker’s relationships', () => {
     expect(gates).toStrictEqual([
       { revealedAtEpisode: 1093, revealedAtChapter: 1064 },
     ])
+  })
+})
+
+// Ryokugyu's own name, Aramaki, is printed in chapter 1053 but never said or
+// captioned in the anime (#2136), so no One Piece text uses it: no record's
+// summary, no dossier's log, role or epithet, no card and no story.
+type Character = (typeof archive.characters)[number]
+type Text = (typeof archive.characters)[number]['summary']
+
+/** A character's dossier texts: log, roles and epithets. */
+function dossierTexts(character: Character): Text[] {
+  const dossier = archive.dossierOf(character)
+  if (dossier === undefined) {
+    return []
+  }
+  const { epithet = [], log, role } = dossier
+  // A role is one text, or dated steps when the story changes it.
+  const roles = Array.isArray(role) ? role.map(({ value }) => value) : [role]
+
+  return [log, ...roles, ...epithet.map(({ value }) => value)]
+}
+
+/** A character's cards, type and summary, and story bodies. */
+function cardAndStoryTexts(character: Character): Text[] {
+  const cards = archive
+    .datedOf(character, 'relationships')
+    .flatMap(({ value }) =>
+      value.flatMap(({ summary, type }) => [summary, type]),
+    )
+  const stories = archive
+    .datedOf(character, 'chronicle')
+    .map(({ value }) => value.body)
+
+  return [...cards, ...stories]
+}
+
+function textsNamingAramaki(): string[] {
+  const texts = [
+    ...archive.entities.map(({ summary }) => summary),
+    ...archive.characters.flatMap((character) => dossierTexts(character)),
+    ...archive.characters.flatMap((character) => cardAndStoryTexts(character)),
+  ]
+
+  return texts
+    .flatMap((text) => [text.en, text.it])
+    .filter((text) => text.includes('Aramaki'))
+}
+
+describe('Ryokugyu’s name', () => {
+  it('never says Aramaki in a record, a card or a story', () => {
+    expect(textsNamingAramaki()).toStrictEqual([])
   })
 })

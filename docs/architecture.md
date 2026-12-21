@@ -837,10 +837,12 @@ open (`visitor.arc`). Under the bands come the chronicle stories told in the arc
 (#1999): every story the reader has reached whose gate lies in the stretch, in
 the reader's unit, in story order. Stories several chronicles file at the same
 gate under the same English title are one event, sent once with every character
-whose chronicle tells it. Markers resolve as on a character's chronicle. The
-first five come with the page and the rest through `loadArcStories` on the
-reader's click. A covered story is in no list and no count, as on a character's
-page, so the fog block counts the bands alone.
+whose chronicle tells it, so stories that share such a key must be one scene:
+one shared text, or a group pinned in `SAME_SCENE_GROUPS` in
+`src/data/archive.test.ts` (#2136). Markers resolve as on a character's
+chronicle. The first five come with the page and the rest through
+`loadArcStories` on the reader's click. A covered story is in no list and no
+count, as on a character's page, so the fog block counts the bands alone.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1161,10 +1163,10 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
-| Chronicle stories         | 1733, for 330 characters                                |
-| Dated timelines           | 2899                                                    |
+| Chronicle stories         | 1790, for 340 characters                                |
+| Dated timelines           | 2909                                                    |
 | Affiliation steps         | 835                                                     |
-| Status steps              | 861                                                     |
+| Status steps              | 864                                                     |
 | Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |
 
