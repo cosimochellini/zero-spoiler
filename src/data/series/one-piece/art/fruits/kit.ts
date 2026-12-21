@@ -71,43 +71,6 @@ export function polyline(points: string[], closed = false): string {
   return (closed ? [...line, 'Z'] : line).join(' ')
 }
 
-/** How far a curl winds before it reaches its rim. Nearly two full turns. */
-const CURL_TURNS = 1.9
-
-/** Segments a curl is drawn with; round joins make them read as a curve. */
-const CURL_STEPS = 22
-
-/** Where a curl starts, so the eye reads a spiral and not a comma. */
-const CURL_TILT = 0.6
-
-/**
- * One curl of skin, wound out from a point.
- *
- * The mark a devil fruit is known by is not one spiral but a skin covered in
- * them, at every size and winding both ways. A negative radius winds the
- * other way round, which is what keeps ten of them on one fruit from reading
- * as ten copies of one stamp.
- *
- * Sampled rather than written as arcs: an arc command is relative, and a
- * relative command in a fruit defeats the bounds test that reads the numbers
- * in a path as coordinates.
- */
-export function curl(cx: number, cy: number, r: number): string {
-  const way = r < 0 ? -1 : 1
-  const reach = Math.abs(r)
-  const steps = Array.from({ length: CURL_STEPS + 1 }, (_unused, at) => {
-    const along = at / CURL_STEPS
-    const angle = way * (CURL_TILT + CURL_TURNS * 2 * Math.PI * along)
-
-    return point(
-      cx + reach * along * Math.cos(angle),
-      cy + reach * along * Math.sin(angle),
-    )
-  })
-
-  return polyline(steps)
-}
-
 /** A point of a silhouette, as fractions of the radii, placed in the box. */
 function placed(body: Body, [x, y]: Point, way: number): Point {
   return [BODY_CX + way * x * KIT_RX, body.cy + y * KIT_RY]
@@ -284,11 +247,6 @@ export function sprout(
     { d: stemPath('straight', stalk) },
     { d: leafPath(leaf, stalk, 4), role: 'soft' },
   ]
-}
-
-/** Curls of skin, each a stroke of its own. */
-export function skin(curls: [number, number, number][]): Stroke[] {
-  return curls.map(([x, y, r]) => ({ d: curl(x, y, r), role: 'soft' }))
 }
 
 /** How far a billow's spans bow out, as a share of their length. */

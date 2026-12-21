@@ -5,7 +5,6 @@ import {
   type Body,
   crown,
   crownY,
-  curl,
   grown,
   type Growth,
   halfWidth,
@@ -16,7 +15,6 @@ import {
   polyline,
   ribs,
   shine,
-  skin,
   sprout,
 } from '~/data/series/one-piece/art/fruits/kit'
 import {
@@ -50,7 +48,7 @@ const DEGREES = Math.PI / 180
 
 /**
  * A stretch of an ellipse as the points along it, from one angle to another
- * in degrees, sampled for the reason `curl` is.
+ * in degrees, sampled for an absolute polyline.
  */
 function trace(
   centre: [number, number],
@@ -6515,10 +6513,10 @@ export const fruitArt = {
       return true
     }),
     ribs(PUMP_BODY),
-    ...skin([
-      [66, 132, 8],
-      [96, 150, -7],
-    ]),
+    { d: doubleCurl([80, 103], [9, 10], -8), role: 'soft' },
+    { d: doubleCurl([79, 132], [9, 10], 9), role: 'soft' },
+    { d: tipCurl(51, 123, -6), role: 'soft' },
+    { d: tipCurl(106, 133, 5), role: 'soft' },
     ...sprout(PUMP_BODY, 8, 'right'),
     {
       d: `${STICKS.map((one) => stick(one)).join(' ')} ${ROUSING_RAYS}`,
@@ -6537,10 +6535,9 @@ export const fruitArt = {
    */
   'push-push-fruit': [
     ...kitBody(PUSH_BODY, [130, 142, 152], (x, y) => y < heightOn(BANK, x) - 2),
-    ...skin([
-      [74, 110, 6],
-      [96, 150, -7],
-    ]),
+    { d: doubleCurl([80, 95], [7, 8], 84), role: 'soft' },
+    { d: tipCurl(86, 119, -7), role: 'soft' },
+    { d: tipCurl(91, 140, 5), role: 'soft' },
     ...sprout(PUSH_BODY, 4, 'right'),
     {
       d: [
@@ -6569,10 +6566,10 @@ export const fruitArt = {
       [94, 102, 144, 154],
       (x, y) => x < 80 || y < MILLET_NECK.top || y > MILLET_NECK.bottom,
     ),
-    ...skin([
-      [68, 101, 8],
-      [87, 145, -7],
-    ]),
+    { d: doubleCurl([79, 94], [10, 9], 7), role: 'soft' },
+    { d: doubleCurl([61, 119], [8, 9], 43), role: 'soft' },
+    { d: doubleCurl([96, 120], [9, 9], -38), role: 'soft' },
+    { d: doubleCurl([79, 144], [9, 8], -3), role: 'soft' },
     ...sprout(MILLET_BODY, 3, 'left'),
     {
       d: [
@@ -6606,10 +6603,10 @@ export const fruitArt = {
       (x, y) => x > 80 || y < 106 || y > 136,
     ),
     ribs(STRAW_BODY),
-    ...skin([
-      [72, 96, 7],
-      [90, 145, -6],
-    ]),
+    { d: doubleCurl([79, 101], [9, 10], 12), role: 'soft' },
+    { d: doubleCurl([80, 128], [9, 10], -17), role: 'soft' },
+    { d: tipCurl(53, 134, 5), role: 'soft' },
+    { d: tipCurl(108, 116, -6), role: 'soft' },
     ...sprout(STRAW_BODY, 5, 'right'),
     { d: STRAWS.map((one) => stalk(one, true)).join(' '), role: 'accent' },
     { d: SHORT_STRAWS.map((one) => stalk(one, false)).join(' '), role: 'soft' },
@@ -6627,10 +6624,10 @@ export const fruitArt = {
       [142, 154],
       (x, y) => x < 80 || y < 82 || y > 136,
     ),
-    ...skin([
-      [70, 112, 8],
-      [85, 148, -6],
-    ]),
+    { d: doubleCurl([73, 104], [10, 9], -15), role: 'soft' },
+    { d: doubleCurl([59, 130], [8, 9], 52), role: 'soft' },
+    { d: doubleCurl([89, 132], [9, 10], -41), role: 'soft' },
+    { d: tipCurl(80, 153, 5), role: 'soft' },
     ...sprout(SPINOSAURUS_BODY, -7, 'left'),
     {
       d: billow([
@@ -6701,10 +6698,9 @@ export const fruitArt = {
    */
   'ripe-ripe-fruit': [
     ...kitBody(RIPE_BODY, [100, 112, 124], (_x, y) => y < RIPE_SAG),
-    ...skin([
-      [78, 95, 5],
-      [74, 119, -5],
-    ]),
+    { d: doubleCurl([78, 103], [6, 7], 78), role: 'soft' },
+    { d: doubleCurl([76, 125], [8, 8], 15), role: 'soft' },
+    { d: tipCurl(85, 145, -6), role: 'soft' },
     ...sprout(RIPE_BODY, -3, 'left'),
     {
       d: [
@@ -6732,10 +6728,10 @@ export const fruitArt = {
    */
   'dragon-dragon-fruit-ancient-model-pteranodon': [
     ...kitBody(PTERANODON_BODY, [152, 160], (_x, y) => y < 104 || y > 148),
-    ...skin([
-      [76, 118, 7],
-      [85, 151, -6],
-    ]),
+    { d: doubleCurl([80, 109], [10, 9], -13), role: 'soft' },
+    { d: doubleCurl([64, 133], [7, 8], 38), role: 'soft' },
+    { d: doubleCurl([96, 133], [7, 8], -33), role: 'soft' },
+    { d: tipCurl(81, 148, -5), role: 'soft' },
     ...sprout(PTERANODON_BODY, 0, 'right'),
     {
       d: `${grown(PTERANODON_BODY, -1, LEATHER_WING)} ${grown(PTERANODON_BODY, 1, LEATHER_WING)}`,
@@ -6758,10 +6754,9 @@ export const fruitArt = {
       [122, 136, 150],
       (x, y) => x > 80 || y < 95 || y > 125,
     ),
-    ...skin([
-      [88, 116, 7],
-      [72, 152, -6],
-    ]),
+    { d: doubleCurl([82, 112], [7, 8], 82), role: 'soft' },
+    { d: doubleCurl([79, 141], [9, 8], -10), role: 'soft' },
+    { d: tipCurl(78, 157, 4), role: 'soft' },
     ...sprout(BRACHIOSAURUS_BODY, 6, 'right'),
     { d: limbOutline(BRACHIOSAURUS_NECK, 30), role: 'accent' },
     shadowUnder(1),
@@ -6780,10 +6775,9 @@ export const fruitArt = {
       [114, 132, 146],
       (x, y) => x < 80 || y < 83 || y > 105,
     ),
-    ...skin([
-      [72, 94, 6],
-      [74, 146, -6],
-    ]),
+    { d: doubleCurl([79, 98], [8, 8], 5), role: 'soft' },
+    { d: tipCurl(75, 120, -7), role: 'soft' },
+    { d: doubleCurl([79, 143], [10, 9], -4), role: 'soft' },
     ...sprout(TIME_BODY, -4, 'left'),
     {
       d: [
@@ -6810,10 +6804,10 @@ export const fruitArt = {
       (x, y) => x > 80 || y < 126 || y > 151,
     ),
     ribs(SABRE_BODY, 142),
-    ...skin([
-      [71, 91, 7],
-      [88, 123, -6],
-    ]),
+    { d: doubleCurl([80, 89], [9, 9], -6), role: 'soft' },
+    { d: doubleCurl([80, 116], [9, 10], 8), role: 'soft' },
+    { d: tipCurl(77, 137, 6), role: 'soft' },
+    { d: tipCurl(106, 125, -5), role: 'soft' },
     ...sprout(SABRE_BODY, 4, 'right'),
     {
       d: [
@@ -6844,10 +6838,10 @@ export const fruitArt = {
    */
   'dragon-dragon-fruit-ancient-model-pachycephalosaurus': [
     ...kitBody(PACHY_BODY, [148, 154], (_x, y) => y < 100 || y > 140),
-    ...skin([
-      [66, 104, 7],
-      [90, 128, -6],
-    ]),
+    { d: doubleCurl([80, 95], [11, 9], -3), role: 'soft' },
+    { d: doubleCurl([72, 118], [9, 9], 17), role: 'soft' },
+    { d: tipCurl(92, 138, -5), role: 'soft' },
+    { d: tipCurl(75, 148, 7), role: 'soft' },
     ...sprout(PACHY_BODY, 3, 'right'),
     {
       d: `${grown(PACHY_BODY, -1, GRIPPING_ARM)} ${grown(PACHY_BODY, 1, GRIPPING_ARM)}`,
@@ -6877,10 +6871,10 @@ export const fruitArt = {
       [137, 149],
       (x, y) => x < 80 || y < 80 || y > 116,
     ),
-    ...skin([
-      [66, 108, 8],
-      [78, 144, -6],
-    ]),
+    { d: doubleCurl([77, 108], [10, 9], -15), role: 'soft' },
+    { d: tipCurl(61, 126, -7), role: 'soft' },
+    { d: doubleCurl([90, 129], [7, 8], -44), role: 'soft' },
+    { d: tipCurl(75, 148, 5), role: 'soft' },
     ...sprout(TRICERATOPS_BODY, -5, 'left'),
     {
       d: polyline([
@@ -6911,10 +6905,10 @@ export const fruitArt = {
    */
   'spider-spider-fruit-ancient-model-rosamygale-grauvogeli': [
     ...kitBody(SPIDER_BODY, [144, 151], (_x, y) => y < 92 || y > 139),
-    ...skin([
-      [71, 101, 8],
-      [88, 136, -6],
-    ]),
+    { d: doubleCurl([80, 90], [10, 10], -11), role: 'soft' },
+    { d: doubleCurl([63, 115], [7, 8], 31), role: 'soft' },
+    { d: doubleCurl([95, 113], [9, 10], -21), role: 'soft' },
+    { d: doubleCurl([80, 139], [9, 8], 0), role: 'soft' },
     ...sprout(SPIDER_BODY, -3, 'left'),
     { d: spiderLegs(), role: 'accent' },
     shadowUnder(1),
@@ -6966,7 +6960,9 @@ export const fruitArt = {
       role: 'ambient',
     },
     {
-      d: [curl(54, 142, -8), curl(80, 147, 9), curl(106, 142, -8)].join(' '),
+      d: [tipCurl(53, 143, 9), tipCurl(80, 146, -9), tipCurl(107, 143, 9)].join(
+        ' ',
+      ),
       role: 'soft',
     },
     {
@@ -7052,10 +7048,9 @@ export const fruitArt = {
    */
   'woods-woods-fruit': [
     ...kitBody(WOODS_BODY, [94, 106, 118], (_x, y) => y < 136),
-    ...skin([
-      [68, 91, 7],
-      [84, 117, -6],
-    ]),
+    { d: doubleCurl([80, 88], [11, 10], -4), role: 'soft' },
+    { d: doubleCurl([63, 112], [8, 9], 44), role: 'soft' },
+    { d: doubleCurl([94, 110], [8, 9], -35), role: 'soft' },
     ...sprout(WOODS_BODY, 3, 'right'),
     {
       d: [
@@ -7094,15 +7089,14 @@ export const fruitArt = {
    * everything he learns.
    */
   'brain-brain-fruit': [
-    ...[
-      { d: outline(BRAIN_BODY, (_x, y) => y > 118) },
-      hatching(BRAIN_BODY, [140, 152]),
-      ...skin([
-        [69, 139, 6],
-        [89, 149, -5],
-        [75, 159, 4],
-      ]),
-    ].map((stroke) => tipped(stroke, brainBulb)),
+    ...(
+      [
+        { d: outline(BRAIN_BODY, (_x, y) => y > 118) },
+        hatching(BRAIN_BODY, [140, 152]),
+        { d: doubleCurl([78, 136], [9, 8], 3), role: 'soft' },
+        { d: tipCurl(79, 154, -7), role: 'soft' },
+      ] satisfies Stroke[]
+    ).map((stroke) => tipped(stroke, brainBulb)),
     ...sprout(BRAIN_BODY, -3, 'left').map((stroke) =>
       tipped(stroke, (x, y) => point(x, y - 17)),
     ),
@@ -7151,10 +7145,9 @@ export const fruitArt = {
     crown(AGE_BODY, [80, 160]),
     shine(AGE_BODY),
     ribs(AGE_BODY, 148, [-1]),
-    ...skin([
-      [62, 100, 6],
-      [58, 134, -5],
-    ]),
+    { d: tipCurl(71, 94, 6), role: 'soft' },
+    { d: doubleCurl([69, 124], [8, 8], 79), role: 'soft' },
+    { d: tipCurl(51, 109, -5), role: 'soft' },
     ...sprout(AGE_BODY, -4, 'left'),
     {
       d: [
@@ -7175,15 +7168,14 @@ export const fruitArt = {
 
   /** A lash drives the pear sideways, as Kujaku commands objects in 1113/1080. */
   'whip-whip-fruit': [
-    ...[
-      ...kitBody(WHIP_BODY, [101, 113, 145], (_x, y) => y < 120 || y > 133),
-      ...skin([
-        [80, 104, 6],
-        [72, 144, -6],
-        [92, 144, 5],
-      ]),
-      ...sprout(WHIP_BODY, -4, 'left'),
-    ].map((stroke) => tipped(stroke, whipped)),
+    ...(
+      [
+        ...kitBody(WHIP_BODY, [101, 113, 145], (_x, y) => y < 120 || y > 133),
+        { d: doubleCurl([80, 103], [7, 8], 78), role: 'soft' },
+        { d: doubleCurl([79, 145], [9, 7], -2), role: 'soft' },
+        ...sprout(WHIP_BODY, -4, 'left'),
+      ] satisfies Stroke[]
+    ).map((stroke) => tipped(stroke, whipped)),
     {
       d: 'M12 110 C33 104 47 143 81 128 C108 116 128 137 142 115 L149 100 M143 98 L151 91 M149 108 L154 106',
       role: 'accent',
@@ -7193,19 +7185,20 @@ export const fruitArt = {
 
   /** Three low sweeps split into nine tips: Devon’s fox in episode 917/925. */
   'dog-dog-fruit-mythical-model-nine-tailed-fox': [
-    ...[
-      ...kitBody(
-        FOX_BODY,
-        [92, 104, 116],
-        (x, y) => x < 80 || y < 129 || y > 151,
-      ),
-      ...skin([
-        [69, 101, 7],
-        [78, 127, -6],
-        [72, 143, 5],
-      ]),
-      ...sprout(FOX_BODY, -4, 'left'),
-    ].map((stroke) => tipped(stroke, foxSide)),
+    ...(
+      [
+        ...kitBody(
+          FOX_BODY,
+          [92, 104, 116],
+          (x, y) => x < 80 || y < 129 || y > 151,
+        ),
+        { d: doubleCurl([80, 94], [10, 10], -12), role: 'soft' },
+        { d: doubleCurl([64, 118], [8, 9], 37), role: 'soft' },
+        { d: doubleCurl([94, 118], [8, 9], -41), role: 'soft' },
+        { d: doubleCurl([78, 142], [9, 8], 6), role: 'soft' },
+        ...sprout(FOX_BODY, -4, 'left'),
+      ] satisfies Stroke[]
+    ).map((stroke) => tipped(stroke, foxSide)),
     {
       d: [
         `M${foxSide(...onRim(FOX_BODY, 129, 1))} C100 116 119 111 136 105 L129 119 L149 113 L138 129 L153 127 C137 146 111 151 82 141`,
@@ -7228,11 +7221,9 @@ export const fruitArt = {
     crown(GABU_BODY, [80, 94]),
     shine(GABU_BODY),
     hatching(GABU_BODY, [106, 121, 148]),
-    ...skin([
-      [71, 116, 6],
-      [87, 143, -7],
-      [70, 157, 5],
-    ]),
+    { d: doubleCurl([80, 103], [9, 8], 4), role: 'soft' },
+    { d: tipCurl(77, 126, -7), role: 'soft' },
+    { d: doubleCurl([80, 147], [10, 9], -7), role: 'soft' },
     ...sprout(GABU_BODY, -5, 'left'),
     {
       d: 'M86 79 C94 56 124 52 130 70 C133 79 133 88 130 97 C129 101 125 101 125 97 C126 90 126 82 123 75 C119 64 100 64 93 80 M121 106 C119 110 119 113 121.5 113 C124 113 124 110 121 106 M133 107 C131 111 131 114 133.5 114 C136 114 136 111 133 107 M127 119 C125 123 125 126 127.5 126 C130 126 130 123 127 119',
@@ -7249,15 +7240,15 @@ export const fruitArt = {
    * its ground.
    */
   'huge-huge-fruit': [
-    ...[
-      ...kitBody(HUGE_BODY, [90, 102, 114], (_x, y) => y < 120),
-      ...skin([
-        [68, 88, 7],
-        [90, 104, -6],
-        [70, 114, 5],
-      ]),
-      ...sprout(HUGE_BODY, 5, 'right'),
-    ].map((stroke) => tipped(stroke, gigantic)),
+    ...(
+      [
+        ...kitBody(HUGE_BODY, [90, 102, 114], (_x, y) => y < 120),
+        { d: doubleCurl([78, 90], [8, 7], -13), role: 'soft' },
+        { d: doubleCurl([73, 109], [8, 7], 12), role: 'soft' },
+        { d: tipCurl(96, 109, -5), role: 'soft' },
+        ...sprout(HUGE_BODY, 5, 'right'),
+      ] satisfies Stroke[]
+    ).map((stroke) => tipped(stroke, gigantic)),
     {
       d: 'M8 127 C18 121 28 133 38 127 C46 122 56 132 66 127 C76 122 86 132 96 127 C104 122 112 132 122 127 C130 122 140 132 152 127 M40 122 C37 116 39 111 44 109 M106 122 C109 116 107 111 102 109',
       role: 'accent',
@@ -7282,11 +7273,9 @@ export const fruitArt = {
    */
   'island-island-fruit': [
     ...kitBody(ISLAND_BODY, [99, 113, 129], (_x, y) => y < 153),
-    ...skin([
-      [66, 103, 6],
-      [87, 123, -7],
-      [76, 141, 5],
-    ]),
+    { d: doubleCurl([79, 105], [10, 9], -15), role: 'soft' },
+    { d: doubleCurl([64, 130], [9, 9], 42), role: 'soft' },
+    { d: doubleCurl([96, 129], [8, 9], -36), role: 'soft' },
     ...sprout(ISLAND_BODY, -5, 'left'),
     {
       d: [
@@ -7315,11 +7304,9 @@ export const fruitArt = {
    */
   'sick-sick-fruit': [
     ...kitBody(SICK_BODY, [94, 108, 145]),
-    ...skin([
-      [84, 96, 5],
-      [98, 140, -6],
-      [92, 158, 4],
-    ]),
+    { d: tipCurl(78, 96, 5), role: 'soft' },
+    { d: tipCurl(76, 119, 4), role: 'soft' },
+    { d: tipCurl(88, 143, -6), role: 'soft' },
     // The stalk bowed over, its leaf hanging limp off the end.
     { d: 'M80 82 C80 72 82 65 88 60' },
     {
@@ -7350,11 +7337,8 @@ export const fruitArt = {
     ...kitBody(STRONG_BODY, [118, 132, 146]).map((stroke) =>
       tipped(stroke, strongCrown),
     ),
-    ...skin([
-      [62, 120, 6],
-      [88, 140, -7],
-      [74, 158, 5],
-    ]),
+    { d: doubleCurl([79, 120], [10, 9], -11), role: 'soft' },
+    { d: doubleCurl([78, 143], [9, 9], 12), role: 'soft' },
     // The stalk squeezed out sideways under the weight, its leaf beside it.
     { d: 'M52 101 C46 101 40 103 34 108' },
     {
@@ -7376,16 +7360,16 @@ export const fruitArt = {
    * from place to place in an instant in episode 1093 (chapter 1063).
    */
   'warp-warp-fruit': [
-    ...[
-      ...kitBody(WARP_BODY, [104, 117, 137]),
-      ...skin([
-        [80, 103, 6],
-        [69, 136, -7],
-        [93, 144, 5],
-      ]),
-      ...sprout(WARP_BODY, 4, 'right'),
-      shadowUnder(1),
-    ].map((stroke) => tipped(stroke, warped(106))),
+    ...(
+      [
+        ...kitBody(WARP_BODY, [104, 117, 137]),
+        { d: doubleCurl([80, 106], [7, 8], 85), role: 'soft' },
+        { d: doubleCurl([78, 139], [9, 8], -5), role: 'soft' },
+        { d: tipCurl(81, 153, 4), role: 'soft' },
+        ...sprout(WARP_BODY, 4, 'right'),
+        shadowUnder(1),
+      ] satisfies Stroke[]
+    ).map((stroke) => tipped(stroke, warped(106))),
     {
       d: [
         gapped(outline(WARP_BODY)),
@@ -7404,15 +7388,17 @@ export const fruitArt = {
    * episode 1128 (chapter 1094).
    */
   'ride-ride-fruit': [
-    ...[
-      ...kitBody(RIDE_BODY, [88, 101, 115]),
-      ribs(RIDE_BODY, 140),
-      ...skin([
-        [62, 98, 6],
-        [96, 122, -6],
-      ]),
-      ...sprout(RIDE_BODY, 5, 'right'),
-    ].map((stroke) => tipped(stroke, ridden)),
+    ...(
+      [
+        ...kitBody(RIDE_BODY, [88, 101, 115]),
+        ribs(RIDE_BODY, 140),
+        { d: doubleCurl([80, 93], [9, 9], -4), role: 'soft' },
+        { d: doubleCurl([80, 119], [9, 10], 15), role: 'soft' },
+        { d: tipCurl(78, 138, 5), role: 'soft' },
+        { d: tipCurl(53, 117, 6), role: 'soft' },
+        ...sprout(RIDE_BODY, 5, 'right'),
+      ] satisfies Stroke[]
+    ).map((stroke) => tipped(stroke, ridden)),
     // The plate, drawn level and tipped with the fruit: its top face, the
     // back edge gone behind the fruit, and its front face below.
     ...(
@@ -7441,10 +7427,9 @@ export const fruitArt = {
   'grow-grow-fruit': [
     ...kitBody(GROW_BODY, [150, 156, 162], (x, y) => !behindTome(x, y)),
     waist(GROW_BODY, 116),
-    ...skin([
-      [66, 96, 6],
-      [64, 144, -8],
-    ]),
+    { d: tipCurl(71, 101, 8), role: 'soft' },
+    { d: doubleCurl([76, 140], [7, 7], -20), role: 'soft' },
+    { d: tipCurl(63, 152, 4), role: 'soft' },
     ...sprout(GROW_BODY, -6, 'left'),
     {
       d: [
@@ -7485,10 +7470,10 @@ export const fruitArt = {
       (x, y) =>
         x < STRIP_OUT.x || Math.abs(y - STRIP_OUT.y) > STRIP_OUT.half + 1,
     ),
-    ...skin([
-      [64, 96, 8],
-      [62, 144, -7],
-    ]),
+    { d: doubleCurl([80, 94], [11, 10], 6), role: 'soft' },
+    { d: doubleCurl([62, 122], [8, 9], 55), role: 'soft' },
+    { d: tipCurl(92, 146, -6), role: 'soft' },
+    { d: tipCurl(70, 148, 6), role: 'soft' },
     ...sprout(ARROW_BODY, -4, 'left'),
     {
       d: 'M84 118 L134 118 L134 110 L152 124 L134 138 L134 130 L84 130',
@@ -7508,10 +7493,10 @@ export const fruitArt = {
    */
   'thorn-thorn-fruit': [
     ...kitBody(THORN_BODY, [80, 92]),
-    ...skin([
-      [62, 96, 9],
-      [84, 146, -5],
-    ]),
+    { d: doubleCurl([79, 98], [11, 10], -9), role: 'soft' },
+    { d: tipCurl(65, 117, 6), role: 'soft' },
+    { d: tipCurl(95, 117, -6), role: 'soft' },
+    { d: tipCurl(82, 141, 4), role: 'soft' },
     ...sprout(THORN_BODY, 4, 'right'),
     { d: briar(), role: 'accent' },
     shadowUnder(1),
@@ -7526,10 +7511,9 @@ export const fruitArt = {
    */
   'dragon-dragon-fruit-mythical-model-kirin': [
     ...kitBody(KIRIN_BODY, [132, 144]),
-    ...skin([
-      [66, 136, 9],
-      [82, 154, -6],
-    ]),
+    { d: doubleCurl([80, 102], [7, 8], 85), role: 'soft' },
+    { d: doubleCurl([79, 130], [8, 9], 19), role: 'soft' },
+    { d: doubleCurl([78, 151], [8, 7], -4), role: 'soft' },
     ...sprout(KIRIN_BODY, -4, 'left'),
     { d: grown(KIRIN_BODY, 1, KIRIN_HORN), role: 'accent' },
     // The collar the horn rises from, and its far edge turning away.
