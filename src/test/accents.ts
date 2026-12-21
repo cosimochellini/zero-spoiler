@@ -45,7 +45,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/monkey-d-dragon@first': [2, OLD],
   'one-piece/lord-of-the-coast@first': [2, OLD],
   'one-piece/mr-9@first': [2, OLD],
-  'one-piece/whisky-peak-arc@first': [2, OLD],
   'one-piece/miss-valentine@first': [2, OLD],
   'one-piece/miss-goldenweek@first': [2, OLD],
   'one-piece/dorry@first': [2, OLD],
