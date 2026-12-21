@@ -727,13 +727,15 @@ type Text = (typeof archive.characters)[number]['summary']
 
 /** A character's dossier texts: log, roles and epithets. */
 function dossierTexts(character: Character): Text[] {
-  const log = archive.dossierOf(character)?.log
-  const roles = archive.datedOf(character, 'role').map(({ value }) => value)
-  const epithets = archive
-    .datedOf(character, 'epithet')
-    .map(({ value }) => value)
+  const dossier = archive.dossierOf(character)
+  if (dossier === undefined) {
+    return []
+  }
+  const { epithet = [], log, role } = dossier
+  // A role is one text, or dated steps when the story changes it.
+  const roles = Array.isArray(role) ? role.map(({ value }) => value) : [role]
 
-  return [...(log === undefined ? [] : [log]), ...roles, ...epithets]
+  return [log, ...roles, ...epithet.map(({ value }) => value)]
 }
 
 /** A character's cards, type and summary, and story bodies. */
