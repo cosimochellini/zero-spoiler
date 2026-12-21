@@ -2882,6 +2882,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2109181",
       "contentSha256": "1e5cc301141dd4bcf16f777a35df59cf281bffdb2548988db9ba06c938535681"
     },
+    "en-Chapter_227.json": {
+      "locale": "en",
+      "title": "Chapter 227",
+      "revision": 2120250,
+      "revisionDate": "2026-06-05T04:49:30Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_227",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2120250",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2120250",
+      "contentSha256": "693dd3b1291f848e88de3e2418d6356bc5f86eb18b95c39156324b64bdb981c4"
+    },
     "en-Chapter_230.json": {
       "locale": "en",
       "title": "Chapter 230",
@@ -17261,6 +17271,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2131361",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2131361",
       "contentSha256": "3470cb1b0829a637aad7a324b276dac23f844073f50c2bd9028a1a1d56e81f48"
+    },
+    "en-Super_Spot-Billed_Duck_Troops.json": {
+      "locale": "en",
+      "title": "Super Spot-Billed Duck Troops",
+      "revision": 2127708,
+      "revisionDate": "2026-07-30T05:04:46Z",
+      "url": "https://onepiece.fandom.com/wiki/Super_Spot-Billed_Duck_Troops",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2127708",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127708",
+      "contentSha256": "0b43651fc0dc6076f27c11086133bda741b0579845f15ca97727cbfd566da568"
     },
     "en-Surume.json": {
       "locale": "en",

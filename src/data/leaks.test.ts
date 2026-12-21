@@ -433,6 +433,12 @@ interface Naming {
   short?: string
 }
 
+/** Which name facts a scan honours: the dropped short names, and the rest. */
+interface NamedOptions {
+  drops: boolean
+  facts: boolean
+}
+
 /** One archive's scan: its texts, and what each names too early. */
 interface Scan {
   /** The records a text names in one locale that it should not. */
@@ -441,11 +447,12 @@ interface Scan {
    * Every record every text names too early, as `label (locale) names id`
    * lines, `… names id as Short` for a short name, with the name facts on
    * the records honoured or, for the test that checks the facts themselves,
-   * ignored.
+   * ignored. The dropped short names follow the facts unless `drops` says
+   * otherwise.
    */
-  leaks: (facts: boolean) => string[]
+  leaks: (facts: boolean, drops?: boolean) => string[]
   /** One text's lines of `leaks`. */
-  linesOf: (text: Text, facts: boolean) => string[]
+  linesOf: (text: Text, facts: boolean, drops?: boolean) => string[]
   texts: Text[]
 }
 
@@ -528,12 +535,14 @@ function scanOf(archive: ReaderArchive, placeWords: PlaceWords): Scan {
   }
 
   // A record's names as whole words: its name, then its short names. A
-  // character's are the words of its name no other record's name holds,
-  // with its `shortNames` added and, unless the facts are ignored, dropped.
+  // character's are the words of its name no other character's name holds
+  // (`mayShorten` leaves out words under three letters, lowercase words and
+  // roman numerals), with its `shortNames` added and, unless `drops` is off,
+  // dropped.
   const namesOf = (
     entity: Entity,
     locale: Locale,
-    facts: boolean,
+    drops: boolean,
   ): string[] => {
     const name = wordsOf(entity, locale)
     const words = name.trim().split(' ')
@@ -544,7 +553,7 @@ function scanOf(archive: ReaderArchive, placeWords: PlaceWords): Scan {
           (word) =>
             mayShorten(word)
             && holders.get(`${locale}:${word}`) === 1
-            && (!facts || !drop.includes(word)),
+            && (!drops || !drop.includes(word)),
         )
       : []
 
@@ -606,8 +615,13 @@ function scanOf(archive: ReaderArchive, placeWords: PlaceWords): Scan {
       )
     })
 
-  // Each record a text names too early, with the name it says.
-  const named = (text: Text, locale: Locale, facts: boolean): Naming[] => {
+  // Each record a text names too early, with the name it says; `drops`
+  // says whether the dropped short names are honoured, `facts` the rest.
+  const named = (
+    text: Text,
+    locale: Locale,
+    { drops, facts }: NamedOptions,
+  ): Naming[] => {
     const { episode } = text
     // Reduced to words once, not once per record it is scanned for.
     const words = asWords(shownWords(text.text[locale], locale))
@@ -629,7 +643,7 @@ function scanOf(archive: ReaderArchive, placeWords: PlaceWords): Scan {
       .filter((other) => !facts || other.commonWord !== true)
       .filter((other) => !facts || episode < (other.nameSaidAt ?? Infinity))
       .flatMap((other): Naming[] => {
-        const [name = '', ...shorts] = namesOf(other, locale, facts)
+        const [name = '', ...shorts] = namesOf(other, locale, drops)
         if (words.includes(name)) {
           return [{ other }]
         }
@@ -641,9 +655,9 @@ function scanOf(archive: ReaderArchive, placeWords: PlaceWords): Scan {
       .filter(({ other }) => !sharesAReachedName(other, text, locale))
   }
 
-  const linesOf = (text: Text, facts: boolean): string[] =>
+  const linesOf = (text: Text, facts: boolean, drops = facts): string[] =>
     LOCALES.flatMap((locale) => {
-      return named(text, locale, facts).map(({ other, short }) => {
+      return named(text, locale, { drops, facts }).map(({ other, short }) => {
         const as = short === undefined ? '' : ` as ${short}`
 
         return `${text.label} (${locale}) names ${other.id}${as}`
@@ -652,9 +666,12 @@ function scanOf(archive: ReaderArchive, placeWords: PlaceWords): Scan {
 
   return {
     leaked: (text, locale, facts) => [
-      ...new Set(named(text, locale, facts).map(({ other }) => other)),
+      ...new Set(
+        named(text, locale, { drops: facts, facts }).map(({ other }) => other),
+      ),
     ],
-    leaks: (facts) => texts.flatMap((text) => linesOf(text, facts)),
+    leaks: (facts, drops = facts) =>
+      texts.flatMap((text) => linesOf(text, facts, drops)),
     linesOf,
     texts,
   }
@@ -876,13 +893,14 @@ describe.each(LOADED_SERIES)(
 
     it('need every short name a record drops for some text to pass', () => {
       // A dropped word no text says too early is a scan switched off for
-      // nothing, or a word the name never held.
-      // A description is read at the start, as `describe a group …` reads it.
+      // nothing, or a word the name never held. The other name facts stand:
+      // a word said only from `nameSaidAt` on needs no drop. A description
+      // is read at the start, as `describe a group …` reads it.
       const lines = [
-        ...scan.leaks(false),
+        ...scan.leaks(true, false),
         ...scan.texts
           .filter((text) => isAbout(text))
-          .flatMap((text) => scan.linesOf(atTheStart(text), false)),
+          .flatMap((text) => scan.linesOf(atTheStart(text), true, false)),
       ]
       const said = new Set(
         lines.map((line) => line.slice(line.indexOf(' names ') + 7)),
