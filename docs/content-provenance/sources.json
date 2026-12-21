@@ -8572,6 +8572,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2123901",
       "contentSha256": "1c88b0b84ef936b9c5a4aea474055e0936702702699f705241697febe74db962"
     },
+    "en-Episode_1024.json": {
+      "locale": "en",
+      "title": "Episode 1024",
+      "revision": 2041553,
+      "revisionDate": "2024-12-06T02:20:14Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_1024",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2041553",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2041553",
+      "contentSha256": "5ebac9eb8d7448aab2de6b61cd46dc29d269042b9c565591c180998ab90b1984"
+    },
     "en-Episode_1025.json": {
       "locale": "en",
       "title": "Episode 1025",

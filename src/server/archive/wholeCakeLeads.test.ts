@@ -720,25 +720,50 @@ describe('Cracker’s relationships', () => {
 })
 
 // Ryokugyu's own name, Aramaki, is printed in chapter 1053 but never said or
-// captioned in the anime (#2136), so no card or story uses it.
-function textsNamingAramaki(): string[] {
-  const texts: string[] = []
-  for (const character of archive.characters) {
-    for (const { value } of archive.datedOf(character, 'relationships')) {
-      for (const { summary } of value) {
-        texts.push(summary.en, summary.it)
-      }
-    }
-    for (const { value } of archive.datedOf(character, 'chronicle')) {
-      texts.push(value.body.en, value.body.it)
-    }
-  }
+// captioned in the anime (#2136), so no One Piece text uses it: no record's
+// summary, no dossier's log, role or epithet, no card and no story.
+type Character = (typeof archive.characters)[number]
+type Text = (typeof archive.characters)[number]['summary']
 
-  return texts.filter((text) => text.includes('Aramaki'))
+/** A character's dossier texts: log, roles and epithets. */
+function dossierTexts(character: Character): Text[] {
+  const log = archive.dossierOf(character)?.log
+  const roles = archive.datedOf(character, 'role').map(({ value }) => value)
+  const epithets = archive
+    .datedOf(character, 'epithet')
+    .map(({ value }) => value)
+
+  return [...(log === undefined ? [] : [log]), ...roles, ...epithets]
+}
+
+/** A character's cards, type and summary, and story bodies. */
+function cardAndStoryTexts(character: Character): Text[] {
+  const cards = archive
+    .datedOf(character, 'relationships')
+    .flatMap(({ value }) =>
+      value.flatMap(({ summary, type }) => [summary, type]),
+    )
+  const stories = archive
+    .datedOf(character, 'chronicle')
+    .map(({ value }) => value.body)
+
+  return [...cards, ...stories]
+}
+
+function textsNamingAramaki(): string[] {
+  const texts = [
+    ...archive.entities.map(({ summary }) => summary),
+    ...archive.characters.flatMap((character) => dossierTexts(character)),
+    ...archive.characters.flatMap((character) => cardAndStoryTexts(character)),
+  ]
+
+  return texts
+    .flatMap((text) => [text.en, text.it])
+    .filter((text) => text.includes('Aramaki'))
 }
 
 describe('Ryokugyu’s name', () => {
-  it('never says Aramaki in a card or a story', () => {
+  it('never says Aramaki in a record, a card or a story', () => {
     expect(textsNamingAramaki()).toStrictEqual([])
   })
 })

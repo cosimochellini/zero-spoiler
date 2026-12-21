@@ -1111,8 +1111,9 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [
         // The minks keep him chained to the red stone in the cave against
-        // his will, for his protection (episode 768, chapter 817), and his
-        // comrades free him at 769 (#1554).
+        // his will, for his protection, and his comrades free him at episode
+        // 769 (#1554). Both steps sit at chapter 824, his record's chapter:
+        // the manga shows the chains from chapter 817.
         { episode: 768, chapter: 824, value: 'captured' },
         { episode: 769, chapter: 824, value: 'alive' },
       ],
