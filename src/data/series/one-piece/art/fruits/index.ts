@@ -389,10 +389,13 @@ const ARTIFICIAL_APPLE: Body = { family: 'round', cy: 118 }
 
 /** Unequal ring pairs scattered over the apple, as seen in the flashback. */
 const APPLE_RINGS: [number, number, number][] = [
-  [57, 124, 9],
-  [95, 119, 12],
-  [65, 145, 8],
-  [99, 88, 6],
+  [62, 101, 9],
+  [96, 90, 7],
+  [52, 124, 7],
+  [84, 121, 14],
+  [109, 112, 6],
+  [65, 146, 8],
+  [98, 145, 8],
 ]
 
 /** The spin fruit: a heart, lifted clear of its shadow. */
@@ -3179,9 +3182,9 @@ const AZURE_REAL_SCALES: Point[] = [
 
 /** The real Bison fruit is among Vegapunk's Zoan examples in 1101/1070. */
 const BISON_REAL_CURLS: [number, number, number][] = [
-  [61, 102, 8],
-  [87, 119, -10],
-  [108, 105, 7],
+  [63, 112, 7],
+  [84, 121, -9],
+  [105, 114, -6],
   [49, 129, -7],
   [68, 143, 8],
   [96, 147, -7],
@@ -3386,10 +3389,10 @@ export const fruitArt = {
     { d: outline(SLIP_BODY) },
     crown(SLIP_BODY),
     hatching(SLIP_BODY, [120, 132, 144]),
-    ...skin([
-      [74, 116, 9],
-      [96, 142, -8],
-    ]),
+    { d: doubleCurl([78, 93], [10, 9], -14), role: 'soft' },
+    { d: doubleCurl([64, 118], [7, 9], 57), role: 'soft' },
+    { d: tipCurl(93, 117, -9), role: 'soft' },
+    { d: doubleCurl([81, 143], [9, 8], 7), role: 'soft' },
     ...sprout(SLIP_BODY, 6, 'right'),
     { d: glide(), role: 'accent' },
     // The chunk of the fountain, one face of it turned to the light.
@@ -3459,11 +3462,10 @@ export const fruitArt = {
     crown(ROUND),
     shine(ROUND),
     hatching(ROUND, [150, 158]),
-    ...skin([
-      [64, 116, 9],
-      [88, 136, -8],
-      [70, 150, -7],
-    ]),
+    { d: doubleCurl([82, 92], [10, 9], -6), role: 'soft' },
+    { d: doubleCurl([62, 120], [9, 10], 55), role: 'soft' },
+    { d: tipCurl(85, 125, -7), role: 'soft' },
+    { d: doubleCurl([79, 147], [8, 7], 3), role: 'soft' },
     ...sprout(ROUND, -4, 'left'),
     {
       d: [
@@ -3489,10 +3491,8 @@ export const fruitArt = {
   'kilo-kilo-fruit': [
     ...kitBody(KILO_BODY, [140, 150], (x, y) => y < dentLip(x) - 2),
     waist(KILO_BODY, 122),
-    ...skin([
-      [70, 102, 6],
-      [64, 144, 8],
-    ]),
+    { d: doubleCurl([81, 105], [9, 10], 6), role: 'soft' },
+    { d: doubleCurl([76, 145], [9, 9], -6), role: 'soft' },
     ...sprout(KILO_BODY, -4, 'left'),
     {
       d: [
@@ -3521,10 +3521,10 @@ export const fruitArt = {
       [92, 104, 116],
       (x, y) => y < heightOn(WAX_TOP, x) - 2,
     ),
-    ...skin([
-      [62, 100, 9],
-      [74, 128, -6],
-    ]),
+    { d: doubleCurl([79, 96], [10, 10], 8), role: 'soft' },
+    { d: doubleCurl([62, 116], [7, 8], 55), role: 'soft' },
+    { d: doubleCurl([92, 119], [8, 8], -45), role: 'soft' },
+    { d: tipCurl(77, 140, 5), role: 'soft' },
     ...sprout(WAX_BODY, 4, 'right'),
     {
       d: [
@@ -3595,11 +3595,10 @@ export const fruitArt = {
     crown(MUNCH_BODY),
     shine(MUNCH_BODY),
     hatching(MUNCH_BODY, [126, 138, 150]),
-    ...skin([
-      [62, 112, 9],
-      [92, 140, -8],
-      [64, 148, -7],
-    ]),
+    { d: doubleCurl([67, 97], [6, 7], -37), role: 'soft' },
+    { d: doubleCurl([60, 121], [7, 9], 56), role: 'soft' },
+    { d: tipCurl(87, 116, -8), role: 'soft' },
+    { d: doubleCurl([80, 144], [9, 8], 4), role: 'soft' },
     ...sprout(MUNCH_BODY, -6, 'left'),
     { d: billow(biteEdge(BITE.r, 20).toReversed()), role: 'accent' },
     // Where the skin stops and the flesh the teeth went into starts.
@@ -3620,11 +3619,10 @@ export const fruitArt = {
     crown(ROUND),
     shine(ROUND),
     hatching(ROUND, [116, 128, 140]),
-    ...skin([
-      [64, 116, 9],
-      [92, 134, -8],
-      [68, 148, -7],
-    ]),
+    { d: doubleCurl([80, 94], [12, 10], 3), role: 'soft' },
+    { d: doubleCurl([60, 120], [8, 9], 45), role: 'soft' },
+    { d: doubleCurl([94, 120], [8, 9], -43), role: 'soft' },
+    { d: doubleCurl([78, 145], [10, 8], -3), role: 'soft' },
     ...sprout(ROUND, 0, 'right'),
     { d: `${grown(ROUND, -1, HORN)} ${grown(ROUND, 1, HORN)}`, role: 'accent' },
     shadowUnder(1),
@@ -3684,10 +3682,9 @@ export const fruitArt = {
     crown(FALCON_BODY),
     shine(FALCON_BODY),
     hatching(FALCON_BODY, [130, 142, 154]),
-    ...skin([
-      [66, 136, 9],
-      [94, 150, -8],
-    ]),
+    { d: doubleCurl([81, 103], [7, 8], 83), role: 'soft' },
+    { d: doubleCurl([77, 132], [8, 8], -4), role: 'soft' },
+    { d: tipCurl(80, 151, 6), role: 'soft' },
     ...sprout(FALCON_BODY, 0, 'right'),
     {
       d: `${grown(FALCON_BODY, -1, WING)} ${grown(FALCON_BODY, 1, WING)}`,
@@ -3714,10 +3711,10 @@ export const fruitArt = {
   'dog-dog-fruit-model-jackal': [
     ...kitBody(JACKAL_BODY, [110, 122, 134]),
     ribs(JACKAL_BODY),
-    ...skin([
-      [94, 104, 7],
-      [72, 140, -7],
-    ]),
+    { d: doubleCurl([79, 98], [8, 9], -12), role: 'soft' },
+    { d: doubleCurl([79, 124], [8, 9], 15), role: 'soft' },
+    { d: doubleCurl([81, 147], [7, 7], -6), role: 'soft' },
+    { d: tipCurl(50, 120, 5), role: 'soft' },
     ...sprout(JACKAL_BODY, 6, 'right'),
     { d: grown(JACKAL_BODY, -1, EAR), role: 'accent' },
     // The fold inside the ear, and the dark of the hollow in front of it.
@@ -3781,10 +3778,10 @@ export const fruitArt = {
       [120, 132, 144],
       (x, y) => x > 70 || y < BLADE_ROOT.top - 1 || y > BLADE_ROOT.bottom + 1,
     ),
-    ...skin([
-      [84, 100, 9],
-      [76, 140, -7],
-    ]),
+    { d: doubleCurl([81, 96], [11, 10], -16), role: 'soft' },
+    { d: doubleCurl([61, 120], [8, 9], 48), role: 'soft' },
+    { d: doubleCurl([94, 120], [8, 8], -44), role: 'soft' },
+    { d: doubleCurl([79, 145], [9, 8], 7), role: 'soft' },
     ...sprout(DICE_BODY, 6, 'right'),
     {
       d: [
@@ -3821,10 +3818,9 @@ export const fruitArt = {
   'mole-mole-fruit': [
     ...kitBody(MOLE_BODY, [96, 108, 120], (x, y) => y < heightOn(SPOIL, x) - 2),
     ribs(MOLE_BODY),
-    ...skin([
-      [64, 100, 8],
-      [96, 128, -6],
-    ]),
+    { d: doubleCurl([81, 98], [8, 9], 8), role: 'soft' },
+    { d: doubleCurl([79, 124], [8, 8], -18), role: 'soft' },
+    { d: tipCurl(52, 128, 5), role: 'soft' },
     ...sprout(MOLE_BODY, -4, 'left'),
     {
       d: [
@@ -3868,10 +3864,10 @@ export const fruitArt = {
 
       return true
     }),
-    ...skin([
-      [62, 100, 9],
-      [86, 134, -7],
-    ]),
+    { d: doubleCurl([75, 95], [10, 10], -10), role: 'soft' },
+    { d: doubleCurl([64, 121], [8, 9], 56), role: 'soft' },
+    { d: tipCurl(90, 116, -8), role: 'soft' },
+    { d: tipCurl(82, 141, 5), role: 'soft' },
     ...sprout(SPIKE_BODY, -4, 'left'),
     { d: SPIKES.map((one) => stab(one)).join(' '), role: 'accent' },
     // The near face of each spike, where it turns from the light.
@@ -3945,10 +3941,10 @@ export const fruitArt = {
       d: 'M137 124 L131 118 M135 136 L129 130 M124 146 L118 140',
       role: 'ambient',
     },
-    ...skin([
-      [56, 122, 8],
-      [98, 138, -8],
-    ]),
+    { d: doubleCurl([55, 129], [8, 8], -12), role: 'soft' },
+    { d: doubleCurl([85, 120], [7, 7], 8), role: 'soft' },
+    { d: doubleCurl([102, 140], [9, 8], -12), role: 'soft' },
+    { d: tipCurl(71, 143, 6), role: 'soft' },
     ...sprout(DACHSHUND_BODY, 4, 'left'),
     {
       d: [leg(46, -4), leg(110, 5), leg(56, -4, 172), leg(120, 5, 172)].join(
@@ -3971,10 +3967,8 @@ export const fruitArt = {
     crown(CAGE_BODY, [82, 92]),
     shine(CAGE_BODY),
     hatching(CAGE_BODY, [140, 152, 162]),
-    ...skin([
-      [66, 92, 6],
-      [62, 146, 8],
-    ]),
+    { d: doubleCurl([72, 97], [6, 8], 73), role: 'soft' },
+    { d: doubleCurl([71, 144], [6, 7], 54), role: 'soft' },
     ...sprout(CAGE_BODY, -4, 'left'),
     {
       d: [
@@ -4046,11 +4040,9 @@ export const fruitArt = {
     shine(SPRING_BODY),
     hatching(SPRING_BODY, [140, 152, 162]),
     waist(SPRING_BODY, 118),
-    ...skin([
-      [70, 98, 6],
-      [62, 144, 9],
-      [96, 154, -7],
-    ]),
+    { d: doubleCurl([80, 104], [9, 9], -8), role: 'soft' },
+    { d: doubleCurl([77, 141], [9, 8], 10), role: 'soft' },
+    { d: tipCurl(76, 158, 5), role: 'soft' },
     {
       d: polyline(
         Array.from({ length: COIL.steps + 1 }, (_unused, at) => {
@@ -4091,10 +4083,8 @@ export const fruitArt = {
    */
   'horse-horse-fruit': [
     ...kitBody(HORSE_BODY, [92, 102, 112], (_x, y) => y < FORELEGS + 0.5),
-    ...skin([
-      [68, 96, 8],
-      [88, 112, -6],
-    ]),
+    { d: doubleCurl([78, 76], [6, 8], 87), role: 'soft' },
+    { d: doubleCurl([78, 102], [8, 8], 8), role: 'soft' },
     ...sprout(HORSE_BODY, 4, 'left'),
     {
       // The raised leg first, its knee bent forward and its hoof clear of the
@@ -4162,10 +4152,10 @@ export const fruitArt = {
       (x, y) => x > 54 || y < 80 || y > 100,
     ),
     ribs(SLOW_BODY),
-    ...skin([
-      [96, 104, 7],
-      [86, 146, -6],
-    ]),
+    { d: doubleCurl([81, 96], [8, 9], 14), role: 'soft' },
+    { d: doubleCurl([78, 121], [9, 10], -18), role: 'soft' },
+    { d: doubleCurl([80, 146], [7, 7], 4), role: 'soft' },
+    { d: tipCurl(50, 122, 5), role: 'soft' },
     ...sprout(SLOW_BODY, 6, 'right'),
     // The beam, both edges ending on the rim, and the particles it carries.
     {
@@ -4246,13 +4236,10 @@ export const fruitArt = {
     },
     {
       d: [
-        curl(80, 112, 12),
-        curl(64, 94, -8),
-        curl(99, 89, 9),
-        curl(55, 128, 9),
-        curl(102, 126, -9),
-        curl(80, 150, -8),
-        curl(81, 78, -7),
+        doubleCurl([77, 89], [7, 8], 82),
+        doubleCurl([74, 117], [8, 9], -7),
+        doubleCurl([75, 143], [7, 8], 29),
+        tipCurl(108, 116, -7),
       ].join(' '),
       role: 'accent',
     },
@@ -4420,10 +4407,9 @@ export const fruitArt = {
    */
   'elephant-elephant-fruit': [
     ...kitBody(ELEPHANT_BODY, [140, 150, 160]),
-    ...skin([
-      [68, 128, 7],
-      [86, 152, -6],
-    ]),
+    { d: doubleCurl([79, 102], [6, 8], 87), role: 'soft' },
+    { d: doubleCurl([78, 128], [7, 8], -7), role: 'soft' },
+    { d: tipCurl(75, 147, 6), role: 'soft' },
     ...sprout(ELEPHANT_BODY, -4, 'left'),
     { d: limbOutline(TRUNK, 24), role: 'accent' },
     // The creases across it.
@@ -4508,10 +4494,8 @@ export const fruitArt = {
   'clear-clear-fruit': [
     ...kitBody(CLEAR_BODY, [84, 96], (_x, y) => y < CLEAR_LINE),
     ribs(CLEAR_BODY, CLEAR_LINE - 2),
-    ...skin([
-      [80, 98, 7],
-      [84, 78, -5],
-    ]),
+    { d: doubleCurl([80, 88], [7, 9], 8), role: 'soft' },
+    { d: doubleCurl([80, 105], [6, 6], -6), role: 'soft' },
     ...sprout(CLEAR_BODY, 4, 'right'),
     {
       d: [
@@ -4654,10 +4638,9 @@ export const fruitArt = {
       [90, 102, 118],
       (x, y) => (x < 80 || y < 124 || y > 150) && (x < 62 || x > 96 || y < 150),
     ),
-    ...skin([
-      [75, 85, 6],
-      [62, 136, -6],
-    ]),
+    { d: doubleCurl([79, 93], [8, 8], 7), role: 'soft' },
+    { d: doubleCurl([79, 117], [7, 8], -13), role: 'soft' },
+    { d: tipCurl(69, 138, 7), role: 'soft' },
     ...sprout(ALLOSAURUS_BODY, -4, 'left'),
     {
       d: [limbOutline(ALLOSAURUS_TAIL, 20), ALLOSAURUS_FOOT].join(' '),
@@ -4710,10 +4693,9 @@ export const fruitArt = {
     ...kitBody(ANACONDA_BODY, [132, 144, 154], (x, y) =>
       x < 80 ? y < 90 || y > 108 : y < 88 || y > 102,
     ),
-    ...skin([
-      [76, 84, 5],
-      [76, 132, -8],
-    ]),
+    { d: tipCurl(80, 84, 5), role: 'soft' },
+    { d: doubleCurl([78, 126], [9, 9], -13), role: 'soft' },
+    { d: tipCurl(80, 146, -7), role: 'soft' },
     ...sprout(ANACONDA_BODY, 4, 'right'),
     ...snakeTail(COIL_TAIL, [0.22, 0.42, 0.62]),
     shadowUnder(1),
@@ -4727,10 +4709,10 @@ export const fruitArt = {
    */
   'snake-snake-fruit-model-king-cobra': [
     ...kitBody(COBRA_BODY, [112, 124, 136]),
-    ...skin([
-      [64, 108, 9],
-      [86, 140, -8],
-    ]),
+    { d: doubleCurl([80, 96], [10, 10], -13), role: 'soft' },
+    { d: doubleCurl([62, 121], [8, 9], 58), role: 'soft' },
+    { d: doubleCurl([93, 118], [8, 9], -47), role: 'soft' },
+    { d: doubleCurl([79, 144], [10, 8], 8), role: 'soft' },
     ...sprout(COBRA_BODY, -4, 'left'),
     ...snakeTail(STRIKE_TAIL, [0.2, 0.36, 0.52]),
     shadowUnder(1),
@@ -4779,10 +4761,9 @@ export const fruitArt = {
       [130, 142, 154],
       (x, y) => Math.hypot(x - NEEDLE.at[0], y - NEEDLE.at[1]) > 4,
     ),
-    ...skin([
-      [70, 104, 6],
-      [72, 140, -8],
-    ]),
+    { d: doubleCurl([79, 102], [6, 8], 84), role: 'soft' },
+    { d: doubleCurl([78, 128], [8, 9], 19), role: 'soft' },
+    { d: tipCurl(78, 149, 7), role: 'soft' },
     ...sprout(HORM_BODY, -4, 'left'),
     {
       d: [
@@ -4847,10 +4828,9 @@ export const fruitArt = {
     { d: snipCut() },
     { d: snipCut(5), role: 'soft' },
     ribs(SNIP_BODY, undefined, [-1]),
-    ...skin([
-      [62, 100, 8],
-      [70, 140, -6],
-    ]),
+    { d: doubleCurl([79, 96], [6, 8], 85), role: 'soft' },
+    { d: doubleCurl([78, 121], [7, 9], -16), role: 'soft' },
+    { d: tipCurl(79, 143, 6), role: 'soft' },
     ...sprout(SNIP_BODY, -4, 'left'),
     { d: limbOutline(STRIP, 28) },
     {
@@ -4903,10 +4883,9 @@ export const fruitArt = {
     crown(SPARKLE_BODY),
     hatching(SPARKLE_BODY, [104, 116, 128]),
     ribs(SPARKLE_BODY, undefined, [1]),
-    ...skin([
-      [96, 112, 7],
-      [92, 146, -6],
-    ]),
+    { d: doubleCurl([87, 101], [6, 8], 75), role: 'soft' },
+    { d: doubleCurl([89, 129], [6, 7], -32), role: 'soft' },
+    { d: tipCurl(83, 149, 6), role: 'soft' },
     ...sprout(SPARKLE_BODY, 6, 'right'),
     {
       d: [
@@ -4936,7 +4915,9 @@ export const fruitArt = {
     { d: outline(WASH_BODY, (_x, y) => y < WASH_WAIST) },
     crown(WASH_BODY),
     shine(WASH_BODY),
-    ...skin([[68, 90, 7]]),
+    { d: doubleCurl([80, 88], [11, 10], -6), role: 'soft' },
+    { d: tipCurl(64, 104, 6), role: 'soft' },
+    { d: tipCurl(96, 105, -6), role: 'soft' },
     ...sprout(WASH_BODY, 2, 'left'),
     // The crease where the skin turns to cloth.
     {
@@ -5120,10 +5101,8 @@ export const fruitArt = {
   'swamp-swamp-fruit': [
     ...kitBody(SWAMP_BODY, [82, 94, 106], (_x, y) => y < SWAMP_WAIST),
     ribs(SWAMP_BODY, SWAMP_WAIST - 2),
-    ...skin([
-      [80, 82, 6],
-      [70, 104, -4],
-    ]),
+    { d: doubleCurl([79, 89], [7, 8], -7), role: 'soft' },
+    { d: doubleCurl([80, 110], [9, 9], 8), role: 'soft' },
     ...sprout(SWAMP_BODY, 5, 'right'),
     {
       // The rim of the pool, never quite level, as mud lies.
@@ -5171,10 +5150,10 @@ export const fruitArt = {
       [128, 140, 152],
       (x, y) => x > 80 || y < 98 || y > 124,
     ),
-    ...skin([
-      [74, 112, 8],
-      [90, 143, -7],
-    ]),
+    { d: doubleCurl([85, 102], [9, 9], -6), role: 'soft' },
+    { d: doubleCurl([70, 128], [7, 8], 65), role: 'soft' },
+    { d: doubleCurl([96, 127], [7, 8], -43), role: 'soft' },
+    { d: doubleCurl([80, 151], [8, 7], -3), role: 'soft' },
     ...sprout(MARK_BODY, 4, 'right'),
     {
       d: [
@@ -5205,14 +5184,16 @@ export const fruitArt = {
   'egg-egg-fruit': [
     { d: outline(EGG_BODY, (x, y) => y > breakAt(x) + 1) },
     hatching(EGG_BODY, [152, 160]),
-    ...skin([[78, 150, -7]]),
-    ...[
-      { d: outline(EGG_BODY, (x, y) => y < breakAt(x) - 1) },
-      crown(EGG_BODY),
-      shine(EGG_BODY),
-      ...skin([[90, 100, 8]]),
-      ...sprout(EGG_BODY, 4, 'right'),
-    ].map((stroke) => tipped(stroke, lifted)),
+    { d: doubleCurl([71, 144], [9, 8], 28), role: 'soft' },
+    ...(
+      [
+        { d: outline(EGG_BODY, (x, y) => y < breakAt(x) - 1) },
+        crown(EGG_BODY),
+        shine(EGG_BODY),
+        { d: doubleCurl([83, 98], [10, 9], 12), role: 'soft' },
+        ...sprout(EGG_BODY, 4, 'right'),
+      ] satisfies Stroke[]
+    ).map((stroke) => tipped(stroke, lifted)),
     {
       d: [
         polyline(breakLine().map(([x, y]) => point(x, y))),
@@ -5233,10 +5214,8 @@ export const fruitArt = {
   'turtle-turtle-fruit': [
     { d: outline(TURTLE_BODY, (x, y) => !underShell(x, y)) },
     hatching(TURTLE_BODY, [136, 148]),
-    ...skin([
-      [62, 142, 8],
-      [92, 158, -6],
-    ]),
+    { d: doubleCurl([80, 144], [11, 9], 6), role: 'soft' },
+    { d: tipCurl(78, 160, 4), role: 'soft' },
     {
       d: polyline([
         ...shellArc([SHELL.lip, SHELL.rim], [0, 180, 24]),
@@ -5392,8 +5371,8 @@ export const fruitArt = {
     ...sprout(ARTIFICIAL_APPLE, 4, 'left'),
     {
       d: APPLE_RINGS.flatMap(([x, y, r]) => [
-        polyline(trace([x, y], [r, r], [0, 360, 24]), true),
-        polyline(trace([x, y], [r * 0.55, r * 0.55], [0, 360, 24]), true),
+        ring(x, y, r),
+        ring(x, y, r * 0.55),
       ]).join(' '),
       role: 'accent',
     },
@@ -5435,11 +5414,9 @@ export const fruitArt = {
       (x, y) => x < 90 || y < 106 || y > 126,
     ),
     waist(ARMS_BODY, 116),
-    ...skin([
-      [70, 96, 6],
-      [62, 144, 9],
-      [92, 154, -7],
-    ]),
+    { d: doubleCurl([80, 99], [7, 8], -7), role: 'soft' },
+    { d: doubleCurl([75, 140], [8, 9], -16), role: 'soft' },
+    { d: tipCurl(79, 155, -4), role: 'soft' },
     ...sprout(ARMS_BODY, -4, 'right'),
     {
       d: [
@@ -5466,11 +5443,10 @@ export const fruitArt = {
    */
   'spin-spin-fruit': [
     ...kitBody(SPIN_BODY, [96, 108, 120]),
-    ...skin([
-      [64, 98, 9],
-      [92, 124, -8],
-      [72, 136, -6],
-    ]),
+    { d: doubleCurl([78, 81], [11, 10], -9), role: 'soft' },
+    { d: doubleCurl([61, 104], [8, 9], 34), role: 'soft' },
+    { d: doubleCurl([92, 104], [9, 9], -37), role: 'soft' },
+    { d: doubleCurl([80, 127], [7, 7], -4), role: 'soft' },
     {
       d: stemPath('straight', {
         baseY: crownY(SPIN_BODY) + 6,
@@ -5532,10 +5508,9 @@ export const fruitArt = {
   'stick-stick-fruit': [
     ...kitBody(STICK_BODY, [126, 138]),
     waist(STICK_BODY, 102),
-    ...skin([
-      [70, 82, 6],
-      [64, 130, 8],
-    ]),
+    { d: doubleCurl([80, 89], [8, 8], 3), role: 'soft' },
+    { d: doubleCurl([76, 125], [8, 9], -18), role: 'soft' },
+    { d: tipCurl(91, 138, -5), role: 'soft' },
     ...sprout(STICK_BODY, 4, 'left'),
     {
       d: [
@@ -5561,10 +5536,9 @@ export const fruitArt = {
       [134, 146, 156],
       (x, y) => x < 94 || y < 90 || y > 114,
     ),
-    ...skin([
-      [66, 136, 9],
-      [92, 150, -7],
-    ]),
+    { d: doubleCurl([77, 95], [6, 7], 88), role: 'soft' },
+    { d: doubleCurl([80, 120], [6, 7], 7), role: 'soft' },
+    { d: doubleCurl([76, 142], [7, 6], -14), role: 'soft' },
     ...sprout(RIPPLE_BODY, -4, 'left'),
     { d: grown(RIPPLE_BODY, 1, CAPE), role: 'accent' },
     // The folds along it.
@@ -5588,10 +5562,10 @@ export const fruitArt = {
   'stone-stone-fruit': [
     ...kitBody(STONE_BODY, [106, 118, 130], (_x, y) => y < COURSE.top),
     ribs(STONE_BODY, COURSE.top),
-    ...skin([
-      [94, 102, 6],
-      [104, 134, -6],
-    ]),
+    { d: doubleCurl([80, 92], [8, 9], 9), role: 'soft' },
+    { d: doubleCurl([79, 122], [9, 8], -9), role: 'soft' },
+    { d: tipCurl(48, 118, 6), role: 'soft' },
+    { d: tipCurl(108, 128, -6), role: 'soft' },
     ...sprout(STONE_BODY, -4, 'left'),
     {
       d: [
@@ -5641,7 +5615,7 @@ export const fruitArt = {
   'art-art-fruit': [
     ...kitBody(ART_BODY, [84, 94], (_x, y) => y < ART_TOP),
     waist(ART_BODY, 116),
-    ...skin([[70, 94, 6]]),
+    { d: doubleCurl([79, 96], [8, 9], -12), role: 'soft' },
     ...sprout(ART_BODY, -4, 'right'),
     { d: ART_CUTS.map(([band]) => band).join(' '), role: 'accent' },
     { d: ART_CUTS.map(([, line]) => line).join(' '), role: 'soft' },
@@ -5656,13 +5630,16 @@ export const fruitArt = {
    * episode 667 (chapter 735).
    */
   'swim-swim-fruit': [
-    ...[
-      ...kitBody(SWIM_BODY, [92, 104], (x, y) => {
-        return swimHeight(x, y) < SWIM_GROUND
-      }),
-      ...skin([[62, 110, 8]]),
-      ...sprout(SWIM_BODY, 4, 'right'),
-    ].map((stroke) => tipped(stroke)),
+    ...(
+      [
+        ...kitBody(SWIM_BODY, [92, 104], (x, y) => {
+          return swimHeight(x, y) < SWIM_GROUND
+        }),
+        { d: doubleCurl([67, 110], [8, 9], -18), role: 'soft' },
+        { d: tipCurl(92, 103, -7), role: 'soft' },
+        ...sprout(SWIM_BODY, 4, 'right'),
+      ] satisfies Stroke[]
+    ).map((stroke) => tipped(stroke)),
     {
       d: [10, 24]
         .map((grow) => {
@@ -5698,10 +5675,9 @@ export const fruitArt = {
   'ton-ton-fruit': [
     ...kitBody(TON_BODY, [140, 152]),
     waist(TON_BODY, 116),
-    ...skin([
-      [70, 96, 6],
-      [62, 144, 9],
-    ]),
+    { d: doubleCurl([80, 98], [7, 8], -4), role: 'soft' },
+    { d: doubleCurl([76, 140], [8, 9], 7), role: 'soft' },
+    { d: tipCurl(82, 156, -4), role: 'soft' },
     ...sprout(TON_BODY, 0, 'left'),
     { d: 'M50 38 L50 58 M110 42 L110 60' },
     {
@@ -5727,10 +5703,9 @@ export const fruitArt = {
       [130, 142, 154],
       (x, y) => Math.hypot(x - LENS.cx, y - LENS.cy) > LENS.r + 1,
     ),
-    ...skin([
-      [84, 112, 7],
-      [92, 146, -8],
-    ]),
+    { d: doubleCurl([79, 96], [6, 7], 83), role: 'soft' },
+    { d: doubleCurl([87, 132], [6, 8], 69), role: 'soft' },
+    { d: tipCurl(75, 150, 5), role: 'soft' },
     ...sprout(GLARE_BODY, 4, 'left'),
     {
       d: polyline(trace([LENS.cx, LENS.cy], [LENS.r, LENS.r], [-50, 280, 30])),
@@ -5765,10 +5740,10 @@ export const fruitArt = {
 
       return angle < SWELL.from || angle > SWELL.to
     }),
-    ...skin([
-      [76, 128, 9],
-      [100, 150, -7],
-    ]),
+    { d: doubleCurl([80, 101], [10, 9], -8), role: 'soft' },
+    { d: doubleCurl([61, 127], [8, 9], 45), role: 'soft' },
+    { d: doubleCurl([94, 127], [8, 9], -39), role: 'soft' },
+    { d: doubleCurl([79, 150], [9, 7], 6), role: 'soft' },
     ...sprout(POP_BODY, 6, 'right'),
     {
       d: [
@@ -5794,10 +5769,10 @@ export const fruitArt = {
    */
   'stitch-stitch-fruit': [
     ...kitBody(STITCH_BODY, [116, 128, 140]),
-    ...skin([
-      [62, 110, 9],
-      [94, 136, -8],
-    ]),
+    { d: doubleCurl([78, 94], [9, 9], -10), role: 'soft' },
+    { d: doubleCurl([60, 120], [8, 9], 41), role: 'soft' },
+    { d: doubleCurl([94, 118], [8, 9], -33), role: 'soft' },
+    { d: tipCurl(80, 138, 6), role: 'soft' },
     ...sprout(STITCH_BODY, -4, 'left'),
     {
       d: [
@@ -5822,10 +5797,10 @@ export const fruitArt = {
     ...kitBody(HOBBY_BODY, [100, 112, 124], (x, y) => {
       return (x > 70 || y < 86 || y > ARM.to + 4) && y < HIP.cy - HIP.r + 3
     }),
-    ...skin([
-      [78, 110, 8],
-      [96, 138, -7],
-    ]),
+    { d: doubleCurl([85, 89], [10, 9], -7), role: 'soft' },
+    { d: doubleCurl([78, 115], [9, 9], 36), role: 'soft' },
+    { d: tipCurl(101, 109, -7), role: 'soft' },
+    { d: tipCurl(80, 138, 5), role: 'soft' },
     ...sprout(HOBBY_BODY, 4, 'left'),
     {
       d: [
@@ -5873,10 +5848,10 @@ export const fruitArt = {
       [120, 132, 144],
       (x, y) => y < 156 || x < 74 || x > 92,
     ),
-    ...skin([
-      [58, 130, 7],
-      [100, 140, -6],
-    ]),
+    { d: doubleCurl([60, 121], [6, 7], 70), role: 'soft' },
+    { d: doubleCurl([101, 121], [6, 7], -70), role: 'soft' },
+    { d: tipCurl(93, 143, -5), role: 'soft' },
+    { d: tipCurl(68, 143, 5), role: 'soft' },
     ...sprout(JACKET_BODY, 6, 'right'),
     {
       d: [
@@ -5933,10 +5908,9 @@ export const fruitArt = {
    */
   'heal-heal-fruit': [
     ...kitBody(HEAL_BODY, [112, 122]),
-    ...skin([
-      [70, 100, 6],
-      [62, 128, 7],
-    ]),
+    { d: doubleCurl([78, 95], [6, 7], 85), role: 'soft' },
+    { d: doubleCurl([76, 119], [7, 7], 6), role: 'soft' },
+    { d: tipCurl(67, 138, 6), role: 'soft' },
     ...sprout(HEAL_BODY, 4, 'right'),
     { d: teardrop(98, 141, 8), role: 'accent' },
     // The split: shut to a line where the tear has touched it, still open
@@ -5973,10 +5947,10 @@ export const fruitArt = {
    */
   'calm-calm-fruit': [
     ...kitBody(CALM_BODY, [100, 112, 124]),
-    ...skin([
-      [86, 108, 9],
-      [96, 136, -7],
-    ]),
+    { d: doubleCurl([78, 93], [11, 10], -10), role: 'soft' },
+    { d: doubleCurl([62, 117], [9, 9], 39), role: 'soft' },
+    { d: doubleCurl([94, 117], [9, 9], -37), role: 'soft' },
+    { d: doubleCurl([80, 141], [7, 7], -4), role: 'soft' },
     ...sprout(CALM_BODY, 4, 'right'),
     { d: polyline(trace([80, 140], [70, 70], [150, 215, 13])), role: 'accent' },
     {
@@ -6010,11 +5984,9 @@ export const fruitArt = {
   'elephant-elephant-fruit-ancient-model-mammoth': [
     ...kitBody(MAMMOTH_BODY, [140, 150, 160]),
     waist(MAMMOTH_BODY, 114),
-    ...skin([
-      [70, 92, 6],
-      [64, 140, 8],
-      [94, 152, -6],
-    ]),
+    { d: doubleCurl([80, 98], [7, 8], 4), role: 'soft' },
+    { d: doubleCurl([76, 139], [8, 8], -12), role: 'soft' },
+    { d: tipCurl(82, 156, -4), role: 'soft' },
     ...sprout(MAMMOTH_BODY, 4, 'left'),
     {
       d: `${grown(MAMMOTH_BODY, -1, TUSK)} ${grown(MAMMOTH_BODY, 1, TUSK)}`,
@@ -6032,10 +6004,8 @@ export const fruitArt = {
    */
   'scroll-scroll-fruit': [
     ...kitBody(SCROLL_BODY, [92, 153], (_x, y) => y < 104 || y > 144),
-    ...skin([
-      [78, 88, 6],
-      [76, 152, -4],
-    ]),
+    { d: doubleCurl([79, 93], [11, 9], -6), role: 'soft' },
+    { d: doubleCurl([79, 152], [6, 4], -3), role: 'soft' },
     ...sprout(SCROLL_BODY, -3, 'left'),
     {
       d: [
@@ -6074,10 +6044,10 @@ export const fruitArt = {
       )
     }),
     ribs(CASTLE_BODY),
-    ...skin([
-      [100, 104, 7],
-      [92, 142, -6],
-    ]),
+    { d: doubleCurl([80, 94], [7, 9], -10), role: 'soft' },
+    { d: doubleCurl([80, 120], [8, 10], 13), role: 'soft' },
+    { d: doubleCurl([80, 144], [6, 7], 7), role: 'soft' },
+    { d: tipCurl(111, 114, -6), role: 'soft' },
     ...sprout(CASTLE_BODY, 6, 'right'),
     {
       d: [
@@ -6115,10 +6085,9 @@ export const fruitArt = {
   'memo-memo-fruit': [
     ...kitBody(MEMO_BODY, [146, 156, 164]),
     waist(MEMO_BODY, 118),
-    ...skin([
-      [70, 96, 6],
-      [64, 146, 8],
-    ]),
+    { d: doubleCurl([80, 102], [7, 8], -8), role: 'soft' },
+    { d: doubleCurl([76, 140], [8, 9], 13), role: 'soft' },
+    { d: tipCurl(82, 156, -4), role: 'soft' },
     ...sprout(MEMO_BODY, -8, 'left'),
     {
       d: [
@@ -6172,10 +6141,10 @@ export const fruitArt = {
    */
   'lick-lick-fruit': [
     ...kitBody(LICK_BODY, [112, 124, 136]),
-    ...skin([
-      [94, 98, 7],
-      [104, 140, -6],
-    ]),
+    { d: doubleCurl([69, 102], [7, 8], -27), role: 'soft' },
+    { d: doubleCurl([62, 130], [7, 9], 59), role: 'soft' },
+    { d: tipCurl(79, 145, -5), role: 'soft' },
+    { d: doubleCurl([102, 119], [6, 7], 88), role: 'soft' },
     ...sprout(LICK_BODY, 4, 'right'),
     {
       d: `${polyline(trace([80, LICK_BODY.cy], [CANDY.rx, CANDY.ry], [CANDY.from, 360 - CANDY.from, 24]))} Z`,
@@ -6204,10 +6173,9 @@ export const fruitArt = {
       [138, 146],
       (x, y) => Math.hypot(x - 116, y - 112) > 22,
     ),
-    ...skin([
-      [62, 104, 9],
-      [80, 136, -7],
-    ]),
+    { d: doubleCurl([74, 93], [10, 9], -17), role: 'soft' },
+    { d: doubleCurl([63, 117], [8, 9], 44), role: 'soft' },
+    { d: tipCurl(87, 136, -8), role: 'soft' },
     ...sprout(BIS_BODY, -4, 'left'),
     {
       d: [
@@ -6255,10 +6223,9 @@ export const fruitArt = {
         > 1
       )
     }),
-    ...skin([
-      [62, 112, 9],
-      [72, 148, -7],
-    ]),
+    { d: doubleCurl([69, 104], [9, 9], -31), role: 'soft' },
+    { d: doubleCurl([61, 132], [7, 9], 51), role: 'soft' },
+    { d: tipCurl(82, 148, -7), role: 'soft' },
     ...sprout(MIRROR_BODY, -4, 'left'),
     {
       d: polyline(
@@ -6282,10 +6249,11 @@ export const fruitArt = {
   'bird-bird-fruit-model-albatross': [
     ...kitBody(ALBATROSS_BODY, [98, 110]),
     ribs(ALBATROSS_BODY),
-    ...skin([
-      [94, 94, 7],
-      [72, 136, -7],
-    ]),
+    { d: doubleCurl([80, 88], [7, 8], -7), role: 'soft' },
+    { d: doubleCurl([80, 114], [9, 10], 12), role: 'soft' },
+    { d: doubleCurl([80, 139], [7, 8], -10), role: 'soft' },
+    { d: tipCurl(49, 120, 6), role: 'soft' },
+    { d: tipCurl(110, 121, -6), role: 'soft' },
     ...sprout(ALBATROSS_BODY, 4, 'right'),
     {
       d: `${grown(ALBATROSS_BODY, -1, HANGING_WING)} ${grown(ALBATROSS_BODY, 1, HANGING_WING)}`,
@@ -6316,14 +6284,14 @@ export const fruitArt = {
    * she were a cloth.
    */
   'wring-wring-fruit': [
-    ...[
-      ...kitBody(WRING_BODY, [146, 156]),
-      ...skin([
-        [70, 94, 6],
-        [62, 148, -8],
-      ]),
-      ...sprout(WRING_BODY, 6, 'right'),
-    ].map((stroke) => tipped(stroke, wrung)),
+    ...(
+      [
+        ...kitBody(WRING_BODY, [146, 156]),
+        { d: doubleCurl([79, 95], [8, 8], -4), role: 'soft' },
+        { d: tipCurl(63, 146, 7), role: 'soft' },
+        ...sprout(WRING_BODY, 6, 'right'),
+      ] satisfies Stroke[]
+    ).map((stroke) => tipped(stroke, wrung)),
     {
       d: [
         ...[96, 106, 116].map((y) => {
@@ -6349,10 +6317,10 @@ export const fruitArt = {
    */
   'book-book-fruit': [
     ...kitBody(BOOK_BODY, [94, 106, 118]),
-    ...skin([
-      [64, 96, 9],
-      [94, 116, -8],
-    ]),
+    { d: doubleCurl([80, 76], [10, 9], -8), role: 'soft' },
+    { d: doubleCurl([61, 100], [8, 9], 41), role: 'soft' },
+    { d: doubleCurl([94, 101], [8, 9], -37), role: 'soft' },
+    { d: doubleCurl([80, 123], [9, 8], 7), role: 'soft' },
     ...sprout(BOOK_BODY, -4, 'left'),
     {
       d: [
@@ -6393,10 +6361,9 @@ export const fruitArt = {
       [132, 144, 154],
       (x, y) => x > 70 || y < HEAT.top - 1 || y > HEAT.bottom + 1,
     ),
-    ...skin([
-      [74, 108, 6],
-      [96, 154, -7],
-    ]),
+    { d: doubleCurl([79, 98], [6, 7], 85), role: 'soft' },
+    { d: doubleCurl([81, 125], [6, 7], 14), role: 'soft' },
+    { d: doubleCurl([82, 145], [6, 6], -12), role: 'soft' },
     ...sprout(HEAT_BODY, -4, 'left'),
     {
       d: [
@@ -6425,10 +6392,10 @@ export const fruitArt = {
    */
   'puff-puff-fruit': [
     ...kitBody(PUFF_BODY, [134, 144], (x, y) => x < 110 || y < 108 || y > 124),
-    ...skin([
-      [62, 104, 9],
-      [88, 132, -8],
-    ]),
+    { d: doubleCurl([77, 95], [10, 9], -8), role: 'soft' },
+    { d: doubleCurl([61, 117], [7, 8], 46), role: 'soft' },
+    { d: doubleCurl([95, 117], [8, 8], -39), role: 'soft' },
+    { d: doubleCurl([80, 139], [6, 6], 3), role: 'soft' },
     ...sprout(PUFF_BODY, -4, 'left'),
     {
       d: [
@@ -6461,10 +6428,9 @@ export const fruitArt = {
    */
   'cook-cook-fruit': [
     ...kitBody(COOK_BODY, [96, 108, 118], (_x, y) => y < SEAM),
-    ...skin([
-      [66, 94, 7],
-      [80, 114, -7],
-    ]),
+    { d: doubleCurl([79, 96], [10, 9], -7), role: 'soft' },
+    { d: tipCurl(61, 116, 7), role: 'soft' },
+    { d: tipCurl(92, 116, -7), role: 'soft' },
     ...sprout(COOK_BODY, 4, 'right'),
     {
       d: [
@@ -6500,10 +6466,9 @@ export const fruitArt = {
    */
   'soot-soot-fruit': [
     ...kitBody(SOOT_BODY, [126, 138, 148], (x, y) => !behindObelisk(x, y)),
-    ...skin([
-      [69, 98, 6],
-      [70, 128, 5],
-    ]),
+    { d: tipCurl(71, 100, 7), role: 'soft' },
+    { d: doubleCurl([71, 128], [6, 7], 77), role: 'soft' },
+    { d: tipCurl(70, 150, -5), role: 'soft' },
     ...sprout(SOOT_BODY, -8, 'left'),
     {
       d: OBELISKS.map((one) => obelisk(one, 'outline')).join(' '),
@@ -7636,7 +7601,7 @@ export const fruitRedrawn: Record<string, FruitRedrawing[]> = {
           d: 'M78 83 L77 62 C61 64 55 55 58 48 C61 40 71 42 71 48 C71 52 67 54 65 51 M77 62 C88 52 98 47 110 48 M83 82 L83 61',
         },
         {
-          d: BISON_REAL_CURLS.map(([x, y, r]) => curl(x, y, r)).join(' '),
+          d: BISON_REAL_CURLS.map(([x, y, r]) => tipCurl(x, y, r)).join(' '),
           role: 'accent',
         },
         {
