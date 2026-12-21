@@ -1131,6 +1131,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'vinsmoke-reiju': {
       relationships: wholeCakeRelationships['vinsmoke-reiju'],
+      chronicle: wholeCakeChronicles['vinsmoke-reiju'],
       role: {
         it: 'Figlia della famiglia Vinsmoke',
         en: 'Daughter of the Vinsmoke family',
@@ -1142,7 +1143,17 @@ export const wholeCake: OnePieceSaga = {
       // Named at 784 ("Oh, Reiju-sama!" as she leaps), but the poison, the
       // "Poison Pink" caption and Germa as a kingdom of the North Blue are 785.
       // Chapter 826 tells both episodes.
-      status: [{ episode: 784, value: 'alive' }],
+      status: [
+        { episode: 784, value: 'alive' },
+        // Shot at 815 / ch 849, she is Pudding's prisoner, tied to a chair, at
+        // 817 / ch 850; she wakes free in the infirmary at 819 / ch 852.
+        { episode: 817, chapter: 850, value: 'captured' },
+        { episode: 819, chapter: 852, value: 'alive' },
+        // Ch 864 / ep 834: bound to the table in Perospero's candy (#1554);
+        // ch 865 / ep 835: Sanji breaks it.
+        { episode: 834, chapter: 864, value: 'captured' },
+        { episode: 835, chapter: 865, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 784,
@@ -1200,6 +1211,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-pudding': {
       relationships: wholeCakeRelationships['charlotte-pudding'],
+      chronicle: wholeCakeChronicles['charlotte-pudding'],
       role: BIG_MOM_DAUGHTER,
       log: {
         it: 'È la trentacinquesima figlia della famiglia Charlotte, e la madre l’ha promessa in sposa a Sanji. Ha un caffè a Cacao Island, il Caramel, e il cioccolato che ci si mangia è una miscela inventata da lei. Quando Rufy e Chopper si mangiano il locale intero, dice alla polizia di averli assunti lei per smontarlo, mette loro in bocca marmellata, biscotti e cioccolato e prima di lasciarli andare offre a tutti una tazza di tè.',
@@ -1287,6 +1299,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-perospero': {
       relationships: wholeCakeRelationships['charlotte-perospero'],
+      chronicle: wholeCakeChronicles['charlotte-perospero'],
       role: { it: 'Ministro delle caramelle', en: 'Minister of candy' },
       log: {
         it: 'È il figlio più grande della famiglia e si comporta come tale, con il cilindro in testa e un modo di parlare che allunga l’ultima sillaba di ogni frase. Governa l’isola delle caramelle e trasforma in zucchero tutto quello che lecca, muri, scale e trappole comprese. Accoglie gli ospiti con una cortesia esagerata e li conta uno per uno.',
@@ -1309,6 +1322,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-cracker': {
       relationships: wholeCakeRelationships['charlotte-cracker'],
+      chronicle: wholeCakeChronicles['charlotte-cracker'],
       role: SWEET_COMMANDER_ROLE,
       log: {
         it: 'È il decimo figlio di Big Mom, uno dei tre Sweet Commander della sua ciurma e il suo ministro dei biscotti.',
@@ -1470,12 +1484,19 @@ export const wholeCake: OnePieceSaga = {
     },
     'vinsmoke-judge': {
       relationships: wholeCakeRelationships['vinsmoke-judge'],
+      chronicle: wholeCakeChronicles['vinsmoke-judge'],
       role: { it: 'Re del Regno di Germa', en: 'King of the Germa Kingdom' },
       log: {
         it: 'Porta un elmo dorato e un grande mantello, e affronta con la lancia il figlio che si rifiuta di sposarsi. Il suo regno non ha più terra: è una flotta di navi, abitata soprattutto da soldati, che manda le sue truppe nei paesi in guerra per non restare mai senza soldi. Al figlio che se n’è andato di casa da bambino aveva detto che era una vergogna per la famiglia e che non valeva la pena di crescerlo.',
         en: 'He wears a golden helmet and a large cape, and goes at the son who refuses to marry with a spear. His kingdom has no land any more: it is a fleet of ships, its people mostly soldiers, that sends its troops to countries at war so as never to run short of money. He once told the son who left home as a child that he was a disgrace to the family and not worth raising.',
       },
-      status: [{ episode: 793, value: 'alive' }],
+      status: [
+        { episode: 793, value: 'alive' },
+        // Ch 864 / ep 834: Perospero's candy binds the Vinsmokes to their
+        // table at gunpoint (#1554); ch 865 / ep 835: Sanji breaks it.
+        { episode: 834, chapter: 864, value: 'captured' },
+        { episode: 835, chapter: 865, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 793,
@@ -1562,6 +1583,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-katakuri': {
       relationships: wholeCakeRelationships['charlotte-katakuri'],
+      chronicle: wholeCakeChronicles['charlotte-katakuri'],
       role: SWEET_COMMANDER_ROLE,
       log: {
         it: 'È il secondo figlio della famiglia Charlotte e uno degli Sweet Commander dei Pirati di Big Mom. Arriva al castello per il tea party della madre, altissimo, con una sciarpa di piume che gli copre la bocca e gli scende sulle spalle.',
@@ -1620,6 +1642,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-smoothie': {
       relationships: wholeCakeRelationships['charlotte-smoothie'],
+      chronicle: wholeCakeChronicles['charlotte-smoothie'],
       role: SWEET_COMMANDER_ROLE,
       log: {
         it: 'È una delle tre Sweet Commander, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Un sottoposto la implora di avere pietà, e lei lo strizza finché non resta più niente. Fino al tea party non ha niente da fare, così si offre di sorvegliare lei i Poneglyph. Brook la descrive come una bella donna dalle gambe lunghe.',
@@ -1635,6 +1658,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-oven': {
       relationships: wholeCakeRelationships['charlotte-oven'],
+      chronicle: wholeCakeChronicles['charlotte-oven'],
       role: { it: 'Ministro della doratura', en: 'Minister of browning' },
       log: {
         it: 'È il quarto figlio della famiglia Charlotte e il ministro della doratura di Totto Land. È enorme e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo corpo, e quello che tocca diventa rovente.',
@@ -1656,6 +1680,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-daifuku': {
       relationships: wholeCakeRelationships['charlotte-daifuku'],
+      chronicle: wholeCakeChronicles['charlotte-daifuku'],
       role: { it: 'Ministro dei fagioli', en: 'Minister of beans' },
       log: {
         it: 'È il terzo figlio della famiglia Charlotte e il ministro dei fagioli di Totto Land. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Dal suo corpo esce un genio gigantesco che fa le cose al posto suo.',
@@ -1677,6 +1702,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-mont-dor': {
       relationships: wholeCakeRelationships['charlotte-mont-dor'],
+      chronicle: wholeCakeChronicles['charlotte-mont-dor'],
       role: { it: 'Ministro del formaggio', en: 'Minister of cheese' },
       log: {
         it: 'È il diciannovesimo figlio della famiglia Charlotte e porta un cilindro scuro con un nastro e una tuta disegnata come uno scheletro. Marcia con l’esercito dei fratelli contro Rufy, che ha sconfitto Cracker, e intorno a lui volano dei libri. Quando Rufy sta per colpire, apre un libro sopra di lui e lo trascina nel mondo delle sue pagine.',

@@ -101,6 +101,19 @@ export const CAESAR_GATE = {
  * The dated stories for characters introduced in this saga. Each entry is
  * filed at the first episode by whose end its full account is known.
  */
+/** The third eye at the altar: Sanji, Pudding. */
+export const FIRST_TO_SAY_IT = {
+  episode: 832,
+  chapter: 862,
+  value: {
+    title: { it: 'Il primo a dirlo', en: 'The first to say it' },
+    body: {
+      it: 'All’altare, quando il velo si alza, Pudding scopre a Sanji il terzo occhio in mezzo alla fronte, la pistola già pronta sotto il bianco dell’abito: è il momento stabilito per ucciderlo. Ma Sanji, invece di indietreggiare, le dice che quell’occhio è bellissimo. Nessuno gliel’aveva mai detto, nemmeno sua madre, che anzi le aveva sempre ordinato di nasconderlo dietro la frangia. Pudding crolla in ginocchio in lacrime, incapace in quell’istante di premere il grilletto sul primo che ha trovato bello ciò che tutti le hanno insegnato a odiare di sé.',
+      en: 'At the altar, when the veil is lifted, Pudding shows Sanji the third eye in the middle of her forehead, the gun already ready under her white dress: this is the moment set for killing him. But Sanji, instead of recoiling, tells her that eye is beautiful. No one had ever said that to her, not even her own mother, who had always ordered her to keep it hidden under her bangs. Pudding collapses to her knees in tears, unable in that instant to pull the trigger on the first person who called beautiful what everyone taught her to hate about herself.',
+    },
+  },
+} satisfies Dated<Story>
+
 export const eastBlueChronicles = {
   'monkey-d-luffy': [
     {
@@ -1621,17 +1634,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 832,
-      chapter: 862,
-      value: {
-        title: { it: 'Il primo a dirlo', en: 'The first to say it' },
-        body: {
-          it: 'All’altare, quando il velo si alza, [[charlotte-pudding|Pudding]] scopre a Sanji il terzo occhio in mezzo alla fronte, la pistola già pronta sotto il bianco dell’abito: è il momento stabilito per ucciderlo. Ma Sanji, invece di indietreggiare, le dice che quell’occhio è bellissimo. Nessuno gliel’aveva mai detto, nemmeno sua madre, che anzi le aveva sempre ordinato di nasconderlo dietro la frangia. Pudding crolla in ginocchio in lacrime, incapace in quell’istante di premere il grilletto sul primo che ha trovato bello ciò che tutti le hanno insegnato a odiare di sé.',
-          en: 'At the altar, when the veil is lifted, [[charlotte-pudding|Pudding]] shows Sanji the third eye in the middle of her forehead, the gun already ready under her white dress: this is the moment set for killing him. But Sanji, instead of recoiling, tells her that eye is beautiful. No one had ever said that to her, not even her own mother, who had always ordered her to keep it hidden under her bangs. Pudding collapses to her knees in tears, unable in that instant to pull the trigger on the first person who called beautiful what everyone taught her to hate about herself.',
-        },
-      },
-    },
+    FIRST_TO_SAY_IT,
     {
       episode: 866,
       value: {
