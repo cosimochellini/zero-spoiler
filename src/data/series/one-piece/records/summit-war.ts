@@ -2200,6 +2200,7 @@ export const summitWar: OnePieceSaga = {
     },
     'shiryu': {
       relationships: summitWarRelationships.shiryu,
+      chronicle: summitWarChronicles.shiryu,
       role: [
         {
           episode: 445,
@@ -2257,6 +2258,7 @@ export const summitWar: OnePieceSaga = {
     },
     'jesus-burgess': {
       relationships: summitWarRelationships['jesus-burgess'],
+      chronicle: summitWarChronicles['jesus-burgess'],
       role: {
         it: 'Timoniere dei Pirati di Barbanera',
         en: 'Helmsman of the Blackbeard Pirates',
@@ -2349,6 +2351,7 @@ export const summitWar: OnePieceSaga = {
     },
     'laffitte': {
       relationships: summitWarRelationships.laffitte,
+      chronicle: summitWarChronicles.laffitte,
       // Not "navigator": only the volume 46 character blurb says it.
       role: BLACKBEARD_ROLE,
       log: {
@@ -2386,6 +2389,7 @@ export const summitWar: OnePieceSaga = {
     },
     'catarina-devon': {
       relationships: summitWarRelationships['catarina-devon'],
+      chronicle: summitWarChronicles['catarina-devon'],
       role: BLACKBEARD_ROLE,
       log: {
         it: 'Ivankov la nomina fra i pirati del sesto livello di Impel Down e la chiama la donna più pericolosa del mondo, per crimini che i giornali si sono rifiutati di raccontare. A Marineford compare sul patibolo insieme a Barbanera, presentata come la Cacciatrice della Luna Crescente. Quello che ha fatto per finire laggiù non è scritto da nessuna parte.',
@@ -2481,6 +2485,7 @@ export const summitWar: OnePieceSaga = {
     },
     'avalo-pizarro': {
       relationships: summitWarRelationships['avalo-pizarro'],
+      chronicle: summitWarChronicles['avalo-pizarro'],
       role: BLACKBEARD_ROLE,
       log: {
         it: 'A Marineford sale sul patibolo insieme a Barbanera, uno dei criminali più feroci, la cui esistenza è stata cancellata per la loro crudeltà. La Marina lo riconosce e lo chiama per nome: il Re Corrotto. Che cosa abbia fatto per meritarsi quel nome non viene detto.',
@@ -2558,6 +2563,7 @@ export const summitWar: OnePieceSaga = {
     },
     'jozu': {
       relationships: summitWarRelationships.jozu,
+      chronicle: summitWarChronicles.jozu,
       role: {
         it: 'Comandante della terza divisione',
         en: 'Third division commander',
@@ -2592,6 +2598,7 @@ export const summitWar: OnePieceSaga = {
     },
     'vista': {
       relationships: summitWarRelationships.vista,
+      chronicle: summitWarChronicles.vista,
       role: [
         {
           episode: 461,
@@ -2643,6 +2650,7 @@ export const summitWar: OnePieceSaga = {
     },
     'squard': {
       relationships: summitWarRelationships.squard,
+      chronicle: summitWarChronicles.squard,
       role: {
         it: 'Capitano alleato di Barbabianca',
         en: 'Captain allied to Whitebeard',
@@ -2706,6 +2714,7 @@ export const summitWar: OnePieceSaga = {
     },
     'tsuru': {
       relationships: summitWarRelationships.tsuru,
+      chronicle: summitWarChronicles.tsuru,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'Al quartier generale della Marina, prima dell’esecuzione, dice a Garp che non è colpa sua, e lui le risponde che in momenti così le donne sanno essere dolci. Quando la flotta alleata di Barbabianca esce dalla nebbia e di lui non c’è traccia, dice che forse hanno sbagliato schieramento.',
@@ -3156,6 +3165,7 @@ export const summitWar: OnePieceSaga = {
     },
     'lacroix': {
       relationships: summitWarRelationships.lacroix,
+      chronicle: summitWarChronicles.lacroix,
       role: {
         it: 'Viceammiraglio della squadra dei giganti',
         en: 'Giant Squad vice admiral',
@@ -3201,6 +3211,7 @@ export const summitWar: OnePieceSaga = {
     },
     'atmos': {
       relationships: summitWarRelationships.atmos,
+      chronicle: summitWarChronicles.atmos,
       role: {
         it: 'Comandante della tredicesima divisione',
         en: 'Thirteenth division commander',
@@ -3225,6 +3236,7 @@ export const summitWar: OnePieceSaga = {
     },
     'blenheim': {
       relationships: summitWarRelationships.blenheim,
+      chronicle: summitWarChronicles.blenheim,
       role: {
         it: 'Comandante dei Pirati di Barbabianca',
         en: 'Whitebeard Pirates commander',
@@ -3361,6 +3373,7 @@ export const summitWar: OnePieceSaga = {
     },
     'kong': {
       relationships: summitWarRelationships.kong,
+      chronicle: summitWarChronicles.kong,
       role: {
         it: 'Comandante in capo del Governo Mondiale',
         en: 'Commander-in-chief of the World Government',

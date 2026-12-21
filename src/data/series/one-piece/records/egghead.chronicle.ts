@@ -1,4 +1,4 @@
-import type { Story, Timeline } from '~/data/types'
+import type { Dated, Story, Timeline } from '~/data/types'
 
 /*
  * Stories shared by several of the Egghead leads and seat holders (#2138).
@@ -251,6 +251,19 @@ const TWO_FISTS_OF_NIKA: Timeline<Story> = [
     },
   },
 ]
+
+/** Devon and Augur find Saturn on Egghead: Jaygarcia Saturn, Catarina Devon. */
+export const A_TOUCH_FROM_DEVON = {
+  episode: 1141,
+  chapter: 1107,
+  value: {
+    title: { it: 'Il tocco di Devon', en: 'A touch from Devon' },
+    body: {
+      it: '[[jewelry-bonney|Bonney]] dice a [[monkey-d-luffy|Rufy]] che è stato Saturn a ferire [[vegapunk|Vegapunk]], e Rufy lo scaraventa attraverso un edificio con una raffica di pugni. Mentre Saturn si riprende, gli compaiono accanto Katarina Devon e [[van-augur|Van Ooger]] della ciurma di Barbanera. Devon lo tocca e dice che la loro missione è compiuta. Saturn fa per ucciderli, e Ooger li porta via tutti e due con un teletrasporto.',
+      en: '[[jewelry-bonney|Bonney]] tells [[monkey-d-luffy|Luffy]] that Saturn is the one who hurt [[vegapunk|Vegapunk]], and Luffy blasts the Elder through a building with a barrage of punches. As Saturn recovers, Devon and [[van-augur|Augur]] of the Blackbeard Pirates appear beside him. Devon touches him and says their mission is complete. Saturn moves to kill them, and Augur warps the two of them away.',
+    },
+  },
+} satisfies Dated<Story>
 
 /** The dated stories for the characters the Egghead arc introduces. */
 export const eggheadChronicles = {
@@ -1064,17 +1077,7 @@ export const eggheadChronicles = {
         },
       },
     },
-    {
-      episode: 1141,
-      chapter: 1107,
-      value: {
-        title: { it: 'Il tocco di Devon', en: 'A touch from Devon' },
-        body: {
-          it: '[[jewelry-bonney|Bonney]] dice a [[monkey-d-luffy|Rufy]] che è stato Saturn a ferire [[vegapunk|Vegapunk]], e Rufy lo scaraventa attraverso un edificio con una raffica di pugni. Mentre Saturn si riprende, gli compaiono accanto [[catarina-devon|Katarina Devon]] e [[van-augur|Van Ooger]] della ciurma di Barbanera. Devon lo tocca e dice che la loro missione è compiuta. Saturn fa per ucciderli, e Ooger li porta via tutti e due con un teletrasporto.',
-          en: '[[jewelry-bonney|Bonney]] tells [[monkey-d-luffy|Luffy]] that Saturn is the one who hurt [[vegapunk|Vegapunk]], and Luffy blasts the Elder through a building with a barrage of punches. As Saturn recovers, [[catarina-devon|Devon]] and [[van-augur|Augur]] of the Blackbeard Pirates appear beside him. Devon touches him and says their mission is complete. Saturn moves to kill them, and Augur warps the two of them away.',
-        },
-      },
-    },
+    A_TOUCH_FROM_DEVON,
     {
       episode: 1142,
       chapter: 1108,

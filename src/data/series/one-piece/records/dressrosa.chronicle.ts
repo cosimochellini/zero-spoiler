@@ -9,7 +9,7 @@ import {
   STONE_GIANT,
   TOYS_HUMAN,
 } from './east-blue.chronicle'
-import { CHEST_SMILE } from './summit-war.chronicle'
+import { CHEST_SMILE, THE_DIE } from './summit-war.chronicle'
 import {
   GIRL_IN_FIRE,
   LEFT_ARM,
@@ -2524,17 +2524,7 @@ export const dressrosaChronicles = {
         },
       },
     },
-    {
-      episode: 740,
-      chapter: 796,
-      value: {
-        title: { it: 'Il dado', en: 'The die' },
-        body: {
-          it: 'Ogni notte Fujitora tira un dado per decidere se dare la caccia ai Pirati di Cappello di Paglia: soltanto un uno li salva. Per due notti esce uno. Il terzo giorno arrivano a Dressrosa [[sengoku|Sengoku]] e [[tsuru|Tsuru]], e Fujitora porge il dado a Tsuru. Lei tira un sei. Fujitora mobilita subito i marine contro i pirati e contro tutti quelli che li proteggono.',
-          en: 'Every night Fujitora rolls a die to decide whether to go after the Straw Hats: only a one spares them. For two nights it comes up one. On the third day [[sengoku|Sengoku]] and [[tsuru|Tsuru]] arrive on Dressrosa, and Fujitora hands Tsuru the die. She rolls a six. Fujitora mobilises the Marines at once against the pirates and everyone protecting them.',
-        },
-      },
-    },
+    THE_DIE,
     {
       episode: 744,
       chapter: 799,

@@ -358,11 +358,12 @@ describe('the slice of the archive a page is given', () => {
   })
 
   it('reaches back to the arc before when this one has no story yet', () => {
-    // The post-war arc opens at 490, and its first story concludes later
-    // than that. (Jaya, the example until #2130, now opens on Masira's story.)
-    const home = homePage(ep(490), 'en')
+    // The Marineford arc opens at 457, and its first story concludes at 461.
+    // (Jaya, the example until #2130, now opens on Masira's story; the
+    // post-war arc, the example until #2131, on the Level 6 survivors'.)
+    const home = homePage(ep(457), 'en')
 
-    expect(home.saga.id).toBe('post-war')
+    expect(home.saga.id).toBe('marineford-arc')
     expect(home.before).toBe(true)
     expect(home.stories.length).toBeGreaterThan(0)
   })
