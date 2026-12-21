@@ -579,18 +579,8 @@ const STORIES = [
   { owner: 'im', en: 'The worst outcome', episode: 1119, chapter: 1085 },
   { owner: 'im', en: 'Joy Boy’s Haki', episode: 1153, chapter: 1122 },
   { owner: 'im', en: 'Stripped of immortality', episode: 1155, chapter: 1125 },
-]
-
-// Stories of characters outside #2136, each at the scene both media end on
-// (#2255): Chapter_865 / Episode_835, and for Randolph the Qrefs of his page,
-// chap=832 ep=792, chap=836 ep=797 and chap=849 ep=815.
-const SCENES = [
-  {
-    owner: 'charlotte-linlin',
-    en: 'The broken portrait',
-    episode: 835,
-    chapter: 865,
-  },
+  // Randolph (#2255), at the Qrefs of his page: chap=832 ep=792, chap=836
+  // ep=797 and chap=849 ep=815.
   { owner: 'randolph', en: 'A rabbit on a crane', episode: 792, chapter: 832 },
   {
     owner: 'randolph',
@@ -599,6 +589,17 @@ const SCENES = [
     chapter: 836,
   },
   { owner: 'randolph', en: 'The wrong Carrot', episode: 815, chapter: 849 },
+]
+
+// One scene of a character whose other stories belong to other sagas (#2255),
+// at the pair both media end on: Chapter_865 / Episode_835.
+const SCENES = [
+  {
+    owner: 'charlotte-linlin',
+    en: 'The broken portrait',
+    episode: 835,
+    chapter: 865,
+  },
 ]
 
 describe('the Whole Cake Island leads’ chronicles', () => {
