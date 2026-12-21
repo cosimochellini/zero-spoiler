@@ -1127,7 +1127,7 @@ export const CHRONICLE_SOURCES = {
     },
     535: {
       source: 'https://onepiece.fandom.com/wiki/Episode_535',
-      note: "Franky finds the Thousand Sunny with the help of Tom's brother, Den (Den/History confirms his debut at chapter 616, episode 535). Chapter (#169): 616, the last event: Den introduces himself as Tom’s brother, explains fish-man heredity, asks about a robot ancestor; Franky notices Jinbe at a grave (Chapter_616: Den names himself as Tom’s younger brother and asks about a robot ancestor).",
+      note: 'Chapter 616 (pages 10–13) and episode 535: beside the Sunny in the Sea Forest, Den, a Bering wolffish merman, offers to coat the ship and gives his name; the resemblance to Tom, the heredity of fish-men and merfolk, the robot ancestor, then Kokoro’s letters about Franky and Iceburg, in that order. The coating was stripped at chapters 607–608, episodes 526–527 (Thousand Sunny page). Jinbe in front of a grave: Den page, citing chapter 616. Franky’s search for the ship is anime-only in the summaries and left out. https://onepiece.fandom.com/wiki/Chapter_616',
     },
     566: {
       source: 'https://onepiece.fandom.com/wiki/Episode_566',
