@@ -239,7 +239,7 @@ export const waterSevenChronicles = {
     },
     {
       episode: 535,
-      chapter: 620,
+      chapter: 616,
       value: {
         title: { it: 'Il fratello di Tom', en: "Tom's brother" },
         body: {

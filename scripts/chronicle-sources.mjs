@@ -1127,7 +1127,7 @@ export const CHRONICLE_SOURCES = {
     },
     535: {
       source: 'https://onepiece.fandom.com/wiki/Episode_535',
-      note: "Franky finds the Thousand Sunny with the help of Tom's brother, Den (Den/History confirms his debut at chapter 616, episode 535). Chapter (#169): 616, the last event: Den introduces himself as Tom’s brother, explains fish-man heredity, asks about a robot ancestor; Franky notices Jinbe at a grave (Chapter_616: Den names himself as Tom’s younger brother and asks about a robot ancestor). Raised from 616 to 620: the story names Den, whose record opens at chapter 620.",
+      note: "Franky finds the Thousand Sunny with the help of Tom's brother, Den (Den/History confirms his debut at chapter 616, episode 535). Chapter (#169): 616, the last event: Den introduces himself as Tom’s brother, explains fish-man heredity, asks about a robot ancestor; Franky notices Jinbe at a grave (Chapter_616: Den names himself as Tom’s younger brother and asks about a robot ancestor).",
     },
     566: {
       source: 'https://onepiece.fandom.com/wiki/Episode_566',

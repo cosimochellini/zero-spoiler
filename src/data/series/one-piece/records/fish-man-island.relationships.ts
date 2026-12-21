@@ -1589,7 +1589,7 @@ export const fishManIslandRelationships = {
           },
           summary: {
             en: 'Zoro defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Zoro lo sconfigge durante la battaglia nella Piazza Gyoncorde.',
+            it: 'Zoro lo sconfigge durante la battaglia in Piazza Gyoncorde.',
           },
         },
       ],
@@ -1610,7 +1610,7 @@ export const fishManIslandRelationships = {
           },
           summary: {
             en: 'Brook defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Brook lo sconfigge durante la battaglia nella Piazza Gyoncorde.',
+            it: 'Brook lo sconfigge durante la battaglia in Piazza Gyoncorde.',
           },
         },
       ],
@@ -1631,7 +1631,7 @@ export const fishManIslandRelationships = {
           },
           summary: {
             en: 'Usopp defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Usop lo sconfigge durante la battaglia nella Piazza Gyoncorde.',
+            it: 'Usop lo sconfigge durante la battaglia in Piazza Gyoncorde.',
           },
         },
       ],
@@ -1652,7 +1652,7 @@ export const fishManIslandRelationships = {
           },
           summary: {
             en: 'Franky defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Franky lo sconfigge durante la battaglia nella Piazza Gyoncorde.',
+            it: 'Franky lo sconfigge durante la battaglia in Piazza Gyoncorde.',
           },
         },
       ],
@@ -1673,7 +1673,7 @@ export const fishManIslandRelationships = {
           },
           summary: {
             en: 'Chopper defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Chopper lo sconfigge durante la battaglia nella Piazza Gyoncorde.',
+            it: 'Chopper lo sconfigge durante la battaglia in Piazza Gyoncorde.',
           },
         },
       ],
