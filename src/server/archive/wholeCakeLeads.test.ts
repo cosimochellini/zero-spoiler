@@ -1,0 +1,552 @@
+import { describe, expect, it } from 'vitest'
+
+import { recordIn } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
+
+const { archive } = loadedSeries('one-piece')
+
+// Every story of the Whole Cake Island saga's leads and seat holders
+// (#2136): the Charlotte family and the Vinsmokes (part A), pinned to the
+// episode and chapter that tell it, so no gate moves without a failing test.
+// Two are shared with their first owners (#1999): Sanji's 832/862 under
+// Pudding and Flampe's 868/893 under Katakuri.
+const STORIES = [
+  {
+    owner: 'charlotte-pudding',
+    en: 'Café Caramel',
+    episode: 786,
+    chapter: 831,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'A secret route',
+    episode: 787,
+    chapter: 831,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'Behind the mask',
+    episode: 810,
+    chapter: 845,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'The third eye',
+    episode: 817,
+    chapter: 850,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'A strip of film',
+    episode: 818,
+    chapter: 851,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'The first to say it',
+    episode: 832,
+    chapter: 862,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'Deceiving herself',
+    episode: 834,
+    chapter: 864,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'A cake from Cacao Island',
+    episode: 844,
+    chapter: 873,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'Asking Chiffon',
+    episode: 845,
+    chapter: 874,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'Two Puddings',
+    episode: 848,
+    chapter: 876,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'Thirty-one chefs',
+    episode: 852,
+    chapter: 880,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'One last request',
+    episode: 877,
+    chapter: 902,
+  },
+  {
+    owner: 'charlotte-pudding',
+    en: 'A prisoner of Blackbeard',
+    episode: 1093,
+    chapter: 1064,
+  },
+  { owner: 'charlotte-perospero', en: 'Two weeks', episode: 795, chapter: 834 },
+  {
+    owner: 'charlotte-perospero',
+    en: 'A candy escalator',
+    episode: 830,
+    chapter: 860,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'A wall of candy',
+    episode: 839,
+    chapter: 869,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'The spare cake',
+    episode: 844,
+    chapter: 873,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'Pedro’s bombs',
+    episode: 850,
+    chapter: 878,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'An arm of candy',
+    episode: 851,
+    chapter: 879,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'She remembers',
+    episode: 863,
+    chapter: 890,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'The end of the craving',
+    episode: 875,
+    chapter: 900,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'Up the waterfall',
+    episode: 924,
+    chapter: 930,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'An unlikely ally',
+    episode: 997,
+    chapter: 987,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'What an Emperor’s crew means',
+    episode: 1021,
+    chapter: 1006,
+  },
+  {
+    owner: 'charlotte-perospero',
+    en: 'The moon comes back',
+    episode: 1051,
+    chapter: 1026,
+  },
+  {
+    owner: 'charlotte-cracker',
+    en: 'Into the Seducing Woods',
+    episode: 796,
+    chapter: 835,
+  },
+  { owner: 'charlotte-cracker', en: 'Pretzel', episode: 798, chapter: 837 },
+  {
+    owner: 'charlotte-cracker',
+    en: 'The man inside the armour',
+    episode: 799,
+    chapter: 838,
+  },
+  {
+    owner: 'charlotte-cracker',
+    en: 'Eleven hours',
+    episode: 806,
+    chapter: 843,
+  },
+  {
+    owner: 'charlotte-cracker',
+    en: 'Frozen with the town',
+    episode: 1093,
+    chapter: 1063,
+  },
+  {
+    owner: 'vinsmoke-judge',
+    en: 'The sword he throws',
+    episode: 793,
+    chapter: 837,
+  },
+  {
+    owner: 'vinsmoke-judge',
+    en: 'A son he never wanted',
+    episode: 794,
+    chapter: 837,
+  },
+  { owner: 'vinsmoke-judge', en: 'The photograph', episode: 801, chapter: 839 },
+  {
+    owner: 'vinsmoke-judge',
+    en: 'His greatest achievement',
+    episode: 803,
+    chapter: 840,
+  },
+  {
+    owner: 'vinsmoke-judge',
+    en: 'Never say you are my son',
+    episode: 804,
+    chapter: 841,
+  },
+  {
+    owner: 'vinsmoke-judge',
+    en: 'Pudding under their roof',
+    episode: 815,
+    chapter: 849,
+  },
+  {
+    owner: 'vinsmoke-judge',
+    en: 'Bound to the table',
+    episode: 834,
+    chapter: 864,
+  },
+  { owner: 'vinsmoke-judge', en: 'No raid suits', episode: 835, chapter: 865 },
+  {
+    owner: 'vinsmoke-judge',
+    en: 'No longer father and son',
+    episode: 840,
+    chapter: 870,
+  },
+  {
+    owner: 'vinsmoke-judge',
+    en: 'The dream of his forefathers',
+    episode: 842,
+    chapter: 871,
+  },
+  { owner: 'vinsmoke-judge', en: 'Why him', episode: 874, chapter: 899 },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'A Sweet Commander arrives',
+    episode: 825,
+    chapter: 860,
+  },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'How the story would have ended',
+    episode: 830,
+    chapter: 860,
+  },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'The shot that missed',
+    episode: 832,
+    chapter: 862,
+  },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'The real one',
+    episode: 833,
+    chapter: 863,
+  },
+  { owner: 'charlotte-katakuri', en: 'Earplugs', episode: 838, chapter: 868 },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'Two pursuit teams',
+    episode: 843,
+    chapter: 872,
+  },
+  { owner: 'charlotte-katakuri', en: 'One on one', episode: 850, chapter: 878 },
+  { owner: 'charlotte-katakuri', en: 'Snack time', episode: 856, chapter: 883 },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'No longer her big brother',
+    episode: 868,
+    chapter: 893,
+  },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'Far into the future',
+    episode: 871,
+    chapter: 896,
+  },
+  {
+    owner: 'charlotte-katakuri',
+    en: 'Never on his back',
+    episode: 877,
+    chapter: 902,
+  },
+  {
+    owner: 'charlotte-smoothie',
+    en: 'Guarding the Poneglyphs',
+    episode: 812,
+    chapter: 854,
+  },
+  {
+    owner: 'charlotte-smoothie',
+    en: 'Seal the fourth floor',
+    episode: 820,
+    chapter: 854,
+  },
+  {
+    owner: 'charlotte-smoothie',
+    en: 'A glass of giraffe',
+    episode: 830,
+    chapter: 860,
+  },
+  {
+    owner: 'charlotte-smoothie',
+    en: 'Poison in her arm',
+    episode: 840,
+    chapter: 869,
+  },
+  { owner: 'charlotte-smoothie', en: 'Run', episode: 843, chapter: 873 },
+  {
+    owner: 'charlotte-oven',
+    en: 'Burning to the touch',
+    episode: 827,
+    chapter: 864,
+  },
+  {
+    owner: 'charlotte-oven',
+    en: 'Too hot to hold',
+    episode: 834,
+    chapter: 864,
+  },
+  {
+    owner: 'charlotte-oven',
+    en: 'The traitor sister',
+    episode: 859,
+    chapter: 886,
+  },
+  { owner: 'charlotte-oven', en: 'Run over', episode: 861, chapter: 887 },
+  {
+    owner: 'charlotte-oven',
+    en: 'Katakuri never loses',
+    episode: 871,
+    chapter: 896,
+  },
+  { owner: 'charlotte-oven', en: 'Pierced', episode: 873, chapter: 898 },
+  {
+    owner: 'charlotte-oven',
+    en: 'A sea that burns',
+    episode: 876,
+    chapter: 901,
+  },
+  { owner: 'charlotte-daifuku', en: 'The genie', episode: 826, chapter: 864 },
+  {
+    owner: 'charlotte-daifuku',
+    en: 'Her time is up',
+    episode: 835,
+    chapter: 865,
+  },
+  {
+    owner: 'charlotte-daifuku',
+    en: 'Thrown to the ground',
+    episode: 839,
+    chapter: 869,
+  },
+  {
+    owner: 'charlotte-daifuku',
+    en: 'A fleet without helms',
+    episode: 862,
+    chapter: 889,
+  },
+  {
+    owner: 'charlotte-daifuku',
+    en: 'Toying with them',
+    episode: 874,
+    chapter: 899,
+  },
+  {
+    owner: 'charlotte-daifuku',
+    en: 'Who would be captain',
+    episode: 929,
+    chapter: 934,
+  },
+  {
+    owner: 'charlotte-mont-dor',
+    en: 'Into the book',
+    episode: 811,
+    chapter: 855,
+  },
+  {
+    owner: 'charlotte-mont-dor',
+    en: 'The Prisoner Library',
+    episode: 812,
+    chapter: 855,
+  },
+  {
+    owner: 'charlotte-mont-dor',
+    en: 'Keep watching',
+    episode: 822,
+    chapter: 855,
+  },
+  {
+    owner: 'charlotte-mont-dor',
+    en: 'Word to every island',
+    episode: 843,
+    chapter: 872,
+  },
+  {
+    owner: 'charlotte-mont-dor',
+    en: 'The Tamatebako',
+    episode: 867,
+    chapter: 892,
+  },
+  { owner: 'charlotte-mont-dor', en: 'Find them', episode: 874, chapter: 899 },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'Stop being stingy',
+    episode: 784,
+    chapter: 826,
+  },
+  { owner: 'vinsmoke-reiju', en: 'Poison Pink', episode: 785, chapter: 826 },
+  { owner: 'vinsmoke-reiju', en: 'The royal life', episode: 793, chapter: 832 },
+  { owner: 'vinsmoke-reiju', en: 'The bent bars', episode: 804, chapter: 841 },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'A mask for his face',
+    episode: 805,
+    chapter: 842,
+  },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'A lovely personality',
+    episode: 817,
+    chapter: 850,
+  },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'What their mother wanted',
+    episode: 819,
+    chapter: 852,
+  },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'Through the infirmary window',
+    episode: 821,
+    chapter: 853,
+  },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'Nothing left to feel',
+    episode: 834,
+    chapter: 864,
+  },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'Some conscience left',
+    episode: 835,
+    chapter: 865,
+  },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'Her first target',
+    episode: 841,
+    chapter: 870,
+  },
+  {
+    owner: 'vinsmoke-reiju',
+    en: 'Poison for the blockade',
+    episode: 873,
+    chapter: 898,
+  },
+]
+
+describe('the Whole Cake Island leads’ chronicles', () => {
+  it.each(STORIES)(
+    'opens $owner’s “$en” at episode $episode and chapter $chapter',
+    ({ chapter, en, episode, owner }) => {
+      const story = archive
+        .datedOf(recordIn(archive, owner), 'chronicle')
+        .find(({ value }) => value.title.en === en)
+      expect(story?.gate).toStrictEqual({
+        revealedAtEpisode: episode,
+        revealedAtChapter: chapter,
+      })
+    },
+  )
+
+  it.each([...new Set(STORIES.map(({ owner }) => owner))])(
+    'lists every story $0 holds',
+    (owner) => {
+      expect(
+        archive
+          .datedOf(recordIn(archive, owner), 'chronicle')
+          .map(({ value }) => value.title.en),
+      ).toStrictEqual(
+        STORIES.filter((story) => story.owner === owner).map(({ en }) => en),
+      )
+    },
+  )
+})
+
+// Every status step the group holds, each told by a story at its own pair
+// (#2136, #1554): held by an enemy, even inside a fight, is `captured`, and
+// freed is `alive` again.
+type Step = [value: string, episode: number, chapter: number]
+
+const STATUSES: [owner: string, steps: Step[]][] = [
+  [
+    'charlotte-pudding',
+    [
+      ['alive', 786, 831],
+      ['captured', 1093, 1064],
+    ],
+  ],
+  ['charlotte-perospero', [['alive', 795, 837]]],
+  [
+    'charlotte-cracker',
+    [
+      ['alive', 796, 837],
+      ['unknown', 1093, 1063],
+    ],
+  ],
+  [
+    'vinsmoke-judge',
+    [
+      ['alive', 793, 837],
+      ['captured', 834, 864],
+      ['alive', 835, 865],
+    ],
+  ],
+  ['charlotte-katakuri', [['alive', 825, 860]]],
+  ['charlotte-smoothie', [['alive', 812, 855]]],
+  ['charlotte-oven', [['alive', 827, 864]]],
+  ['charlotte-daifuku', [['alive', 826, 864]]],
+  ['charlotte-mont-dor', [['alive', 811, 855]]],
+  [
+    'vinsmoke-reiju',
+    [
+      ['alive', 784, 826],
+      ['captured', 817, 850],
+      ['alive', 819, 852],
+      ['captured', 834, 864],
+      ['alive', 835, 865],
+    ],
+  ],
+]
+
+describe('the Whole Cake Island leads’ steps', () => {
+  it.each(STATUSES)(
+    'pins every status step $0 holds, in order',
+    (owner, steps) => {
+      const pinned = archive
+        .datedOf(recordIn(archive, owner), 'status')
+        .map(({ gate, value }) => [
+          value,
+          gate.revealedAtEpisode,
+          gate.revealedAtChapter,
+        ])
+      expect(pinned).toStrictEqual(steps)
+    },
+  )
+})
