@@ -933,6 +933,7 @@ export const dressrosa: OnePieceSaga = {
   dossiers: {
     'koala': {
       relationships: dressrosaRelationships.koala,
+      chronicle: dressrosaChronicles.koala,
       role: [
         {
           episode: 541,
@@ -1367,6 +1368,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'rebecca': {
       relationships: dressrosaRelationships.rebecca,
+      chronicle: dressrosaChronicles.rebecca,
       role: { it: 'Gladiatrice del colosseo', en: 'Colosseum gladiator' },
       log: {
         it: 'Nel colosseo non ha mai perso un incontro, e altri due combattenti la prendono in giro dicendo che tutti aspettano di vederla battuta. Ringrazia il nuovo arrivato che ha messo al tappeto Spartan, un gladiatore che l’ha tormentata per anni, e gli racconta della statua di un campione che nel paese nessuno ricorda. Questo torneo sarà il suo ultimo, dice: vuole vincere il Frutto Foco Foco e uccidere Do Flamingo.',
@@ -1415,6 +1417,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'issho': {
       relationships: dressrosaRelationships.issho,
+      chronicle: dressrosaChronicles.issho,
       role: { it: 'Ammiraglio della Marina', en: 'Marine admiral' },
       log: {
         it: 'Al tavolo della roulette i croupier continuano a dire nero e lui continua a perdere, perché non può vedere la ruota. Quando i loro uomini gli si rivoltano contro chiede a un ragazzo di spostarsi, li schiaccia sotto un peso che lascia un buco nel pavimento, dice che certe brutture è meglio non vederle e si offre di pagare i danni. Più tardi un aiutante gli porge il mantello, e lui chiede navi e medici e vuole contare prima le persone da proteggere che i nemici.',
@@ -1433,6 +1436,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'bartolomeo': {
       relationships: dressrosaRelationships.bartolomeo,
+      chronicle: dressrosaChronicles.bartolomeo,
       role: { it: 'Capitano pirata', en: 'Pirate captain' },
       log: {
         it: 'Nel colosseo un viceammiraglio sotto copertura mette fuori combattimento Gambia, uno dei suoi uomini, e Bartolomeo lo stende a sua volta. Quando entra nel ring per il blocco B, l’annunciatore racconta che ha infilzato dei pirati e ha diffuso il video, che ha attaccato dei civili innocenti e che è primo nella classifica dei pirati che la gente vorrebbe veder sparire. Lui alza le braccia e manda tutti all’inferno.',
@@ -1464,6 +1468,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'riku-doldo-iii': {
       relationships: dressrosaRelationships['riku-doldo-iii'],
+      chronicle: dressrosaChronicles['riku-doldo-iii'],
       role: [
         {
           episode: 659,
@@ -1550,6 +1555,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'cavendish': {
       relationships: dressrosaRelationships.cavendish,
+      chronicle: dressrosaChronicles.cavendish,
       role: {
         it: 'Pirata iscritto al torneo del colosseo',
         en: 'Pirate in the colosseum tournament',
@@ -1870,6 +1876,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'bastille': {
       relationships: dressrosaRelationships.bastille,
+      chronicle: dressrosaChronicles.bastille,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'Aspetta fuori dal Colosseo Corrida con una folla di marine, pronto ad arrestare i criminali man mano che escono, ma centinaia di combattenti hanno perso nei blocchi A e B e nessuno è uscito. È furioso con il viceammiraglio Maynard, che si è infiltrato fra i combattenti di testa sua e da allora non si è più fatto sentire, e comincia a sospettare che dentro stia succedendo qualcosa.',
@@ -1893,6 +1900,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'maynard': {
       relationships: dressrosaRelationships.maynard,
+      chronicle: dressrosaChronicles.maynard,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'È un istruttore della Marina noto per aver messo in riga generazioni di reclute, e ha la fama di non perdere mai di vista una preda. Si mescola ai gladiatori e studia i favoriti del torneo uno per uno. Quello che vede nell’arena lo preoccupa più di quanto si aspettasse, e non riesce a farlo sapere a nessuno.',
@@ -1954,6 +1962,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'viola': {
       relationships: dressrosaRelationships.viola,
+      chronicle: dressrosaChronicles.viola,
       role: [
         {
           episode: 640,
@@ -2358,6 +2367,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'kyros': {
       relationships: dressrosaRelationships.kyros,
+      chronicle: dressrosaChronicles.kyros,
       role: [
         {
           episode: 675,
