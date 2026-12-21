@@ -31,9 +31,10 @@ A fruit is a fruit and its power (#461). The fruit is a body from the kit in
 `src/data/series/one-piece/art/fruits/kit.ts`: one of six (`round`, `pear`,
 `gourd`, `heart`, `oblong`, `segmented`), shared radii, seen a little from
 above. `crown()` draws the rim of the dimple the stalk sits in, `shine()` the
-highlight on the near shoulder, `hatching()` the far side turning away,
-`skin()` a few `soft` curls, and `sprout()` the stalk and leaf. Pick the body
-by hand. The power is the **only accent**, and it acts **on the fruit's own
+highlight on the near shoulder, `hatching()` the far side turning away, and
+`sprout()` the stalk and leaf. In `fruits/index.ts`, use `doubleCurl()` for
+paired spirals and `tipCurl()` for single ones. Give these strokes the
+`soft` role. Pick the body by hand. The power is the **only accent**, and it acts **on the fruit's own
 body**, as the owner picked in #462:
 
 - **Logia**: the fruit sunk in its element where the shadow would be (smoke
