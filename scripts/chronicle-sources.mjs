@@ -1,3 +1,10 @@
+import {
+  DRESSROSA_THE_DIE,
+  EGGHEAD_A_TOUCH_FROM_DEVON,
+  THRILLER_BARK_KILLED_FOR_HIS_POWER,
+  WATER_SEVEN_FOR_A_BOUNTY,
+} from './chronicle-sources-2.mjs'
+
 // Notes for the stories several Egghead leads share (#2138), one per story.
 const EGGHEAD_BETS = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1116',
@@ -317,6 +324,9 @@ const DRESSROSA_SHOT_HER_MOTHER = {
   note: 'Shared with Rebecca (#2135), who is unlinked. Chapter 742 and episode 676: Scarlett shot some days after the invasion while getting food for Rebecca (the chapter shows an unseen assailant, the episode Diamante); in the colosseum, as Burgess’s blows threaten the foundations, Diamante tells Rebecca he shot her mother and she freezes. Kyros’s record opens at 675/742 and Scarlett’s at 651/742, so both may be named. Left out: Bartolomeo guarding her on Sabo’s word (chapter only). https://onepiece.fandom.com/wiki/Chapter_742',
 }
 
+// One Piece's first notes file. A character keyed here keeps all its notes
+// here; a character with no key here goes in `chronicle-sources-2.mjs`, which
+// `chronicle-verification.mjs` merges in (`mergeSources`).
 export const CHRONICLE_SOURCES = {
   'monkey-d-luffy': {
     1: {
@@ -1358,7 +1368,7 @@ export const CHRONICLE_SOURCES = {
     },
     483: {
       source: 'https://onepiece.fandom.com/wiki/Episode_483',
-      note: 'Exact match, no change from the candidate: Ace’s death by magma fist.',
+      note: 'Ace’s death by magma fist. Corrected after the #2131 verifier: Marco and Vista, not Jozu (frozen since 478/569), strike Akainu with Haki and leave no mark, and Akainu gloats that the Marines have won (Chapter_574, Episode_483; Vista page Qref chap=574 ep=483).',
     },
     489: {
       source: 'https://onepiece.fandom.com/wiki/Episode_489',
@@ -2530,10 +2540,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_261',
       note: 'Threshold entry: first episode that names him on screen (Zambai: “Ship-Slasher” T Bone, the Funimation wording of the epithet the record gives as Ship Cutter, from the Navy, can slash through any ship). Folds in eps 257 (bandages a bitten arm with a piece of his cape, peace and kindness, Marines freaked out by his face), 258 (Chokkaku Senko cuts the door, the three are on car 5, the cars are detached) and 260 (the Sea King cut in half on the tracks). Episode_261: running on the tracks, ashamed of falling for a trap; proud captain of the Navy; Zoro blocks his attack and takes him down, he goes flying into the water; Zoro compliments his strength and T Bone, floating, compliments Zoro. Chapter (#366): 371, where Zoro beats him easily (Chapter_371); his dossier entries at 261 carry the same chapter, because the rest of episode 261 runs to 373.',
     },
-    1116: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1116',
-      note: 'Episode_1116: Tsuru and Sengoku learn that Vice Admiral T Bone was killed in the Pepe Kingdom by a poor civilian he was protecting, for his Cross Guild bounty to support his family (the anime shows a dagger), and Buggy congratulates and offers the killer a role in the Cross Guild. Wiki Qref chap 1082 ep 1116 for rank and death. Rear Admiral (SBS only) and the bounty amount (special material) are left out. Chapter (#169): 1082, the last event: Tsuru and Sengoku learn T Bone was killed in Pepe Kingdom by a civilian for his bounty; Buggy welcomes the killer (Chapter_1082 agrees (T Bone Qref c1082 ep1116)).',
-    },
+    1116: WATER_SEVEN_FOR_A_BOUNTY,
   },
   'sodom-and-gomorrah': {
     264: {
@@ -4843,10 +4850,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_378',
       note: 'Chapter 483 (page 11) and episode 375: Hogback wakes Absalom and tells him Moria has lost. Chapter 486 (pages 2–3) and episode 378: the two leave Thriller Bark with the unconscious Moria, and the news that Blackbeard is a Warlord after defeating Ace. Absalom and Hogback share this story: the same title and body at the same gate, so the archive sends it once with both of them (#1999); review round 1 of #2226 merged the two near-identical texts. The invisible ship, Kuma’s visit, Ace in Impel Down and the human bride (manga only in the summaries) are left out, and so is the lifeless Lola (anime). https://onepiece.fandom.com/wiki/Chapter_486',
     },
-    '917:925': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_917',
-      note: 'Chapter 925 and episode 917 (Absalom Qref name=c925 chap=925 ep=917): Moria raids Blackbeard’s island with his zombies looking for Absalom, is relieved to see him, is struck from behind by an invisible Shiryu using Absalom’s power, the false Absalom is Catarina Devon, and Absalom is dead. The island’s name differs (Hachinosu in the manga, Fullalead in the anime), so it is not named; the offer to return the corpse (manga) is left out. This is the pair of Absalom’s deceased step. https://onepiece.fandom.com/wiki/Chapter_925',
-    },
+    '917:925': THRILLER_BARK_KILLED_FOR_HIS_POWER,
   },
   'hogback': {
     '340:452': {
@@ -5335,10 +5339,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1140',
       note: 'Chapter 1105 (pages 2–4, 11–13) and episode 1139 (Saturn page): Saturn and Kizaru activate a Buster Call, only the two of them stay while the rest evacuate; Vegapunk’s plea meets no remorse; he orders the Pacifista to shoot Bonney and Kuma. Chapter 1106 and episode 1140 (Saturn page; Vegapunk page Qref chap=1106 ep=1140): Bonney is the top authority and the Pacifista turn on the Marines; Saturn impales Vegapunk through the back; Luffy returns in Gear 5. https://onepiece.fandom.com/wiki/Chapter_1106',
     },
-    '1141:1107': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1141',
-      note: 'Chapter 1107 (pages 9–12, 14–17) and episode 1141 (Saturn page Qref chap=1107 page=9-12, 14-17 ep=1141; Chapter_1107; Episode_1141): Bonney asks Luffy to punch Saturn, who hurt Vegapunk, and his barrage blasts Saturn through a building; Devon and Augur appear beside him, Devon touches him and says their mission is complete; Saturn tries to attack and Augur warps them away. The talk about Teach’s lineage and “we want the world” (chapter summary only) and Caribou are left out; what Devon’s touch does is not said. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1107',
-    },
+    '1141:1107': EGGHEAD_A_TOUCH_FROM_DEVON,
     '1142:1108': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
       note: 'Chapter 1108 (pages 11–15) and episode 1142 (Saturn page Qref chap=1108 page=11-15 ep=1142): Saturn returns in his full beast form, finds Vegapunk, Luffy and Sanji, attacks all three at once; Kizaru finishes Vegapunk in the chaos; Luffy turns giant and holds Saturn and Kizaru back so Sanji can carry Vegapunk away; the recorded message starts. The form is not named. Added after the independent verifier (#2138). https://onepiece.fandom.com/wiki/Chapter_1108',
@@ -7241,10 +7242,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_736',
       note: 'Chapter 793 and episode 736 (Issho page n:c792, Riku page Qref c793; Episode_736: Riku asks him to rise, he refuses, not the Marines’ victory, Sakazuki’s call, a different story, a reputation that breaks so easily, no Marine base until Luffy and Law are captured).',
     },
-    '740:796': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_740',
-      note: 'Chapters 795–796 and episodes 738–740 (Issho page Qref c795 ep=738, n:c796; Episode_740: the die, two nights of ones, Sengoku and Tsuru, Tsuru’s six, the Marines mobilised). Taking all responsibility is episode only and is left out.',
-    },
+    '740:796': DRESSROSA_THE_DIE,
     '744:799': {
       source: 'https://onepiece.fandom.com/wiki/Episode_744',
       note: 'Chapters 798–799 and episodes 743–744 (Issho page n:c799; Episode_743: Luffy announcing his attacks, the angry question, the laugh, the gravity blast; Episode_744: the citizens’ ruse, Fujitora hearing their whispers). Luffy’s reason differs (likes him in the episode, not a bad person in the chapter) and is left out; so is the lament that he cannot see Luffy’s face (chapter only).',

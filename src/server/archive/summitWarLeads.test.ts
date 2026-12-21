@@ -5,10 +5,10 @@ import { loadedSeries } from '~/test/series'
 
 const { archive } = loadedSeries('one-piece')
 
-// Every story of the first half of the Summit War leads and seat holders
-// (#2131): the Sabaody rookies, Camie, Shakky, Charloss, Sentomaru, Ivankov and
-// Momonga, pinned to the episode and chapter that tell it, so no gate moves
-// without a failing test.
+// Every story of the Summit War leads and seat holders (#2131): the Sabaody
+// rookies, Camie, Shakky, Charloss, Sentomaru, Ivankov and Momonga, then the
+// second half, pinned to the episode and chapter that tell it, so no gate
+// moves without a failing test.
 const STORIES = [
   {
     owner: 'camie',
@@ -435,9 +435,274 @@ const STORIES = [
     episode: 476,
     chapter: 567,
   },
+  // The second half (#2131 part B): the Blackbeard Pirates who join in the
+  // prison, Whitebeard’s commanders and ally, and the Marines’ Lacroix, Tsuru
+  // and Kong.
+  {
+    owner: 'jesus-burgess',
+    en: 'The champion of Mock Town',
+    episode: 151,
+    chapter: 234,
+  },
+  {
+    owner: 'jesus-burgess',
+    en: 'A building thrown at Ace',
+    episode: 325,
+    chapter: 441,
+  },
+  {
+    owner: 'jesus-burgess',
+    en: 'The whole crew against Whitebeard',
+    episode: 485,
+    chapter: 577,
+  },
+  {
+    owner: 'jesus-burgess',
+    en: 'Winner of the first block',
+    episode: 634,
+    chapter: 704,
+  },
+  {
+    owner: 'jesus-burgess',
+    en: 'A word with the captain',
+    episode: 650,
+    chapter: 720,
+  },
+  {
+    owner: 'jesus-burgess',
+    en: 'The Corrida final',
+    episode: 679,
+    chapter: 744,
+  },
+  { owner: 'jesus-burgess', en: 'Ace’s request', episode: 735, chapter: 792 },
+  {
+    owner: 'jesus-burgess',
+    en: 'A call from the revolutionaries’ island',
+    episode: 752,
+    chapter: 803,
+  },
+  {
+    owner: 'jesus-burgess',
+    en: 'A mountain thrown',
+    episode: 1093,
+    chapter: 1063,
+  },
+  { owner: 'laffitte', en: 'Remember the name', episode: 151, chapter: 234 },
+  { owner: 'laffitte', en: 'Wings at the gate', episode: 444, chapter: 542 },
+  {
+    owner: 'laffitte',
+    en: 'Through the Gates of Justice',
+    episode: 485,
+    chapter: 576,
+  },
+  {
+    owner: 'laffitte',
+    en: 'A call from the revolutionaries’ island',
+    episode: 752,
+    chapter: 803,
+  },
+  { owner: 'laffitte', en: 'Take his fruit', episode: 1115, chapter: 1081 },
+  {
+    owner: 'laffitte',
+    en: 'Watching the revolutionaries',
+    episode: 1156,
+    chapter: 1126,
+  },
+  { owner: 'shiryu', en: 'Let out to fight', episode: 445, chapter: 543 },
+  {
+    owner: 'shiryu',
+    en: 'An antidote and a new crew',
+    episode: 452,
+    chapter: 549,
+  },
+  { owner: 'shiryu', en: 'On the scaffold', episode: 484, chapter: 575 },
+  { owner: 'shiryu', en: 'No answer for Sengoku', episode: 485, chapter: 576 },
+  { owner: 'shiryu', en: 'If it fails', episode: 486, chapter: 577 },
+  {
+    owner: 'shiryu',
+    en: 'A call from the revolutionaries’ island',
+    episode: 752,
+    chapter: 803,
+  },
+  { owner: 'shiryu', en: 'Killed for his power', episode: 917, chapter: 925 },
+  { owner: 'shiryu', en: 'Unseen on Hachinosu', episode: 1121, chapter: 1087 },
+  {
+    owner: 'catarina-devon',
+    en: 'The most dangerous woman',
+    episode: 484,
+    chapter: 577,
+  },
+  {
+    owner: 'catarina-devon',
+    en: 'The whole crew against Whitebeard',
+    episode: 485,
+    chapter: 577,
+  },
+  {
+    owner: 'catarina-devon',
+    en: 'Survivors of Level 6',
+    episode: 490,
+    chapter: 581,
+  },
+  {
+    owner: 'catarina-devon',
+    en: 'Still in prison clothes',
+    episode: 513,
+    chapter: 595,
+  },
+  {
+    owner: 'catarina-devon',
+    en: 'Killed for his power',
+    episode: 917,
+    chapter: 925,
+  },
+  {
+    owner: 'catarina-devon',
+    en: 'Turned to stone',
+    episode: 1088,
+    chapter: 1059,
+  },
+  {
+    owner: 'catarina-devon',
+    en: 'A touch from Devon',
+    episode: 1141,
+    chapter: 1107,
+  },
+  {
+    owner: 'avalo-pizarro',
+    en: 'The Corrupt King',
+    episode: 484,
+    chapter: 577,
+  },
+  {
+    owner: 'avalo-pizarro',
+    en: 'The whole crew against Whitebeard',
+    episode: 485,
+    chapter: 577,
+  },
+  {
+    owner: 'avalo-pizarro',
+    en: 'Survivors of Level 6',
+    episode: 490,
+    chapter: 581,
+  },
+  { owner: 'avalo-pizarro', en: 'Captain Pizarro', episode: 513, chapter: 595 },
+  {
+    owner: 'avalo-pizarro',
+    en: 'The island speaks',
+    episode: 1113,
+    chapter: 1080,
+  },
+  {
+    owner: 'avalo-pizarro',
+    en: 'A hand of rock',
+    episode: 1122,
+    chapter: 1088,
+  },
+  {
+    owner: 'avalo-pizarro',
+    en: 'Teach comes home',
+    episode: 1156,
+    chapter: 1126,
+  },
+  {
+    owner: 'jozu',
+    en: 'Diamond against the slash',
+    episode: 463,
+    chapter: 556,
+  },
+  {
+    owner: 'jozu',
+    en: 'A diamond fist for Crocodile',
+    episode: 470,
+    chapter: 561,
+  },
+  { owner: 'jozu', en: 'Frozen solid', episode: 478, chapter: 569 },
+  { owner: 'jozu', en: 'Too heavy to carry', episode: 482, chapter: 573 },
+  {
+    owner: 'jozu',
+    en: 'Two graves in the New World',
+    episode: 505,
+    chapter: 590,
+  },
+  { owner: 'vista', en: 'From under the bay', episode: 462, chapter: 561 },
+  { owner: 'vista', en: 'Against Mihawk', episode: 470, chapter: 561 },
+  {
+    owner: 'vista',
+    en: 'Two brothers side by side',
+    episode: 483,
+    chapter: 574,
+  },
+  {
+    owner: 'vista',
+    en: 'Between Akainu and Luffy',
+    episode: 487,
+    chapter: 578,
+  },
+  {
+    owner: 'vista',
+    en: 'Two graves in the New World',
+    episode: 505,
+    chapter: 590,
+  },
+  {
+    owner: 'atmos',
+    en: 'Swords turned on his crew',
+    episode: 465,
+    chapter: 556,
+  },
+  {
+    owner: 'atmos',
+    en: 'Between Akainu and Luffy',
+    episode: 487,
+    chapter: 578,
+  },
+  {
+    owner: 'atmos',
+    en: 'Two graves in the New World',
+    episode: 505,
+    chapter: 590,
+  },
+  { owner: 'blenheim', en: 'Too heavy to carry', episode: 482, chapter: 573 },
+  {
+    owner: 'blenheim',
+    en: 'With Jozu on his back',
+    episode: 483,
+    chapter: 574,
+  },
+  {
+    owner: 'blenheim',
+    en: 'Between Akainu and Luffy',
+    episode: 487,
+    chapter: 578,
+  },
+  {
+    owner: 'blenheim',
+    en: 'Two graves in the New World',
+    episode: 505,
+    chapter: 590,
+  },
+  { owner: 'squard', en: 'Into the frozen bay', episode: 462, chapter: 558 },
+  { owner: 'squard', en: 'A sword in the old man', episode: 471, chapter: 562 },
+  { owner: 'squard', en: 'A foolish son', episode: 472, chapter: 563 },
+  { owner: 'squard', en: 'To make amends', episode: 481, chapter: 572 },
+  { owner: 'lacroix', en: 'Looking up', episode: 464, chapter: 555 },
+  { owner: 'lacroix', en: 'Back on his feet', episode: 489, chapter: 580 },
+  { owner: 'tsuru', en: 'Not his fault', episode: 461, chapter: 556 },
+  { owner: 'tsuru', en: 'No safe place', episode: 465, chapter: 556 },
+  {
+    owner: 'tsuru',
+    en: 'The chase in the North Blue',
+    episode: 706,
+    chapter: 767,
+  },
+  { owner: 'tsuru', en: 'The die', episode: 740, chapter: 796 },
+  { owner: 'tsuru', en: 'In the brig', episode: 746, chapter: 801 },
+  { owner: 'tsuru', en: 'For a bounty', episode: 1116, chapter: 1082 },
+  { owner: 'kong', en: 'Two resignations', episode: 511, chapter: 594 },
 ]
 
-describe('the Sabaody and Impel Down leads’ chronicles', () => {
+describe('the Summit War leads’ chronicles', () => {
   it.each(STORIES)(
     'opens $owner’s “$en” at episode $episode and chapter $chapter',
     ({ chapter, en, episode, owner }) => {
@@ -544,9 +809,30 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   ['shakky', [['alive', 392, 498]]],
   ['saint-charloss', [['alive', 396, 502]]],
   ['momonga', [['alive', 410, 523]]],
+  [
+    'shiryu',
+    [
+      ['imprisoned', 445, 543],
+      ['alive', 484, 575],
+    ],
+  ],
+  ['jesus-burgess', [['alive', 151, 234]]],
+  ['laffitte', [['alive', 151, 234]]],
+  ['catarina-devon', [['alive', 484, 577]]],
+  ['avalo-pizarro', [['alive', 484, 577]]],
+  // Jozu’s, Atmos’s and Lacroix’s first steps name no chapter, so they open at
+  // the first chapter that reaches their episode (558), after the record.
+  ['jozu', [['alive', 463, 558]]],
+  ['vista', [['alive', 462, 561]]],
+  ['atmos', [['alive', 465, 558]]],
+  ['blenheim', [['alive', 482, 573]]],
+  ['squard', [['alive', 462, 558]]],
+  ['lacroix', [['alive', 464, 558]]],
+  ['tsuru', [['alive', 461, 556]]],
+  ['kong', [['alive', 511, 594]]],
 ]
 
-describe('the Sabaody and Impel Down status steps', () => {
+describe('the Summit War leads’ status steps', () => {
   it.each(STATUSES)(
     'pins every status step $0 holds, in order',
     (owner, steps) => {
@@ -577,5 +863,20 @@ describe('Scratchmen Apoo’s affiliation steps', () => {
       ['On Air Pirates, captain', 392, 498],
       ['Beasts Pirates', 774, 821],
     ])
+  })
+})
+
+// Shiryu's fruit step sits where both media first show him using Absalom's
+// power (chapter 925, episode 917).
+describe('Shiryu’s Devil Fruit step', () => {
+  it('pins it at chapter 925 and episode 917', () => {
+    const pinned = archive
+      .datedOf(recordIn(archive, 'shiryu'), 'devilFruit')
+      .map(({ gate, value }) => [
+        value,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+    expect(pinned).toStrictEqual([[['clear-clear-fruit'], 917, 925]])
   })
 })

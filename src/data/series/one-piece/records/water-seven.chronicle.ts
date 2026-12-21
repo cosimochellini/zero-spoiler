@@ -97,6 +97,19 @@ const THE_PRINCESS_UNDER_GUARD: Dated<Story> = {
   },
 }
 
+/** T Bone killed for his Cross Guild bounty: T Bone, Tsuru. */
+export const FOR_A_BOUNTY = {
+  episode: 1116,
+  chapter: 1082,
+  value: {
+    title: { it: 'Per una taglia', en: 'For a bounty' },
+    body: {
+      it: 'Anni dopo il treno del mare, T-Bone è un viceammiraglio, e sulla sua testa pende una delle taglie che la Cross Guild ha messo sui Marine. Tsuru e [[sengoku|Sengoku]] vengono a sapere che è stato ucciso nel regno di Pepe da uno dei civili che era lì a proteggere: un povero che l’ha fatto per la ricompensa, per sfamare la sua famiglia. I due vecchi Marine restano sgomenti. Lontano da lì, [[buggy|Bagy]] si congratula con l’assassino e gli offre un posto nella Cross Guild.',
+      en: 'Years after the sea train, T Bone is a vice admiral, and one of the bounties the Cross Guild has put on Marines hangs over his head. Tsuru and [[sengoku|Sengoku]] learn that he has been killed in the Pepe Kingdom by one of the very civilians he was there to protect: a poor man who did it for the reward, to feed his family. The two old Marines are dismayed. Far away, [[buggy|Buggy]] congratulates the killer and offers him a place in the Cross Guild.',
+    },
+  },
+} satisfies Dated<Story>
+
 /**
  * The dated stories for characters introduced in this saga. Each entry is
  * filed at the first episode by whose end its full account is known.
@@ -951,17 +964,7 @@ export const waterSevenChronicles = {
         },
       },
     },
-    {
-      episode: 1116,
-      chapter: 1082,
-      value: {
-        title: { it: 'Per una taglia', en: 'For a bounty' },
-        body: {
-          it: 'Anni dopo il treno del mare, T-Bone è un viceammiraglio, e sulla sua testa pende una delle taglie che la Cross Guild ha messo sui Marine. [[tsuru|Tsuru]] e [[sengoku|Sengoku]] vengono a sapere che è stato ucciso nel regno di Pepe, pugnalato da uno dei civili che era lì a proteggere: un povero che l’ha fatto per la ricompensa, per sfamare la sua famiglia. I due vecchi Marine piangono un uomo buono. Lontano da lì, [[buggy|Bagy]] si congratula con l’assassino e gli offre un posto nella Cross Guild.',
-          en: 'Years after the sea train, T Bone is a vice admiral, and one of the bounties the Cross Guild has put on Marines hangs over his head. [[tsuru|Tsuru]] and [[sengoku|Sengoku]] learn that he has been killed in the Pepe Kingdom, stabbed with a dagger by one of the very civilians he was there to protect: a poor man who did it for the reward, to feed his family. The two old Marines mourn a good man. Far away, [[buggy|Buggy]] congratulates the killer and offers him a place in the Cross Guild.',
-        },
-      },
-    },
+    FOR_A_BOUNTY,
   ],
   'sodom-and-gomorrah': [
     {

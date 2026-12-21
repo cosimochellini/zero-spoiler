@@ -285,12 +285,6 @@ function affiliationAt(id: string, bookmark: Bookmark): unknown {
  */
 const MANGA_ONLY = [
   {
-    id: 'vista',
-    chapter: 561,
-    before: 'Whitebeard Pirates, division commander',
-    after: 'Whitebeard Pirates, fifth division commander',
-  },
-  {
     id: 'catarina-devon',
     chapter: 925,
     before: 'Blackbeard Pirates; former prisoner of Impel Down level 6',

@@ -52,7 +52,7 @@ const RECORDS = [
   { id: 'avalo-pizarro', episode: 484, chapter: 577 },
   { id: 'sakazuki', episode: 463, chapter: 556 },
   { id: 'jozu', episode: 463, chapter: 556 },
-  { id: 'vista', episode: 461, chapter: 556 },
+  { id: 'vista', episode: 462, chapter: 561 },
   { id: 'squard', episode: 462, chapter: 558 },
   { id: 'little-oars-jr', episode: 466, chapter: 560 },
   { id: 'tsuru', episode: 461, chapter: 556 },
