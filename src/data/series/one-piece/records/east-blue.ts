@@ -947,6 +947,15 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 916 adapts chapter 924: beaten, he is locked up in Udon on
+        // Kaido's order, with no sentence yet: captured (#1554).
+        { episode: 916, chapter: 924, value: 'captured' },
+        // Episode 918 already shows him at hard labour in the prisoner mine;
+        // chapter 926 shows it from page 10.
+        { episode: 918, chapter: 926, value: 'imprisoned' },
+        // Episode 949 adapts chapter 949: the prisoners rise and the mine is
+        // theirs.
+        { episode: 949, chapter: 949, value: 'alive' },
         // Episode 1070 adapts chapter 1043: Kaido's last blow drops him on
         // the roof of the Skull Dome, and Kaido announces to the island that
         // Straw Hat Luffy is dead (p. 8–10).
