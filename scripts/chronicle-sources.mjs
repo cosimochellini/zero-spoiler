@@ -1,5 +1,4 @@
 import {
-  CHRONICLE_SOURCES_2,
   DRESSROSA_THE_DIE,
   EGGHEAD_A_TOUCH_FROM_DEVON,
   THRILLER_BARK_KILLED_FOR_HIS_POWER,
@@ -325,10 +324,10 @@ const DRESSROSA_SHOT_HER_MOTHER = {
   note: 'Shared with Rebecca (#2135), who is unlinked. Chapter 742 and episode 676: Scarlett shot some days after the invasion while getting food for Rebecca (the chapter shows an unseen assailant, the episode Diamante); in the colosseum, as Burgess’s blows threaten the foundations, Diamante tells Rebecca he shot her mother and she freezes. Kyros’s record opens at 675/742 and Scarlett’s at 651/742, so both may be named. Left out: Bartolomeo guarding her on Sabo’s word (chapter only). https://onepiece.fandom.com/wiki/Chapter_742',
 }
 
+// One Piece's first notes file. A character keyed here keeps all its notes
+// here; a character with no key here goes in `chronicle-sources-2.mjs`, which
+// `chronicle-verification.mjs` merges in (`mergeSources`).
 export const CHRONICLE_SOURCES = {
-  // The later One Piece notes, kept in a second file so neither outgrows
-  // react-doctor's source-length limit; their characters appear in no other.
-  ...CHRONICLE_SOURCES_2,
   'monkey-d-luffy': {
     1: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1',

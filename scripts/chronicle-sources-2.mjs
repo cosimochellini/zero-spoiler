@@ -1,7 +1,8 @@
-// One Piece's later chronicle notes (#2131 onwards), spread into
-// `CHRONICLE_SOURCES` in `chronicle-sources.mjs`: a second file, so neither
-// outgrows react-doctor's source-length limit. A character's notes live in one
-// file only.
+// One Piece's second chronicle notes file (#2131 onwards), so neither file
+// outgrows react-doctor's source-length limit. A character with no key in
+// `chronicle-sources.mjs` has its notes here; one already keyed there keeps
+// them there, until a later split moves that whole character.
+// `chronicle-verification.mjs` merges the two (`mergeSources`).
 
 // Notes for the stories the second half of the Summit War leads share with
 // each other or with an earlier owner (#2131), one per story.
