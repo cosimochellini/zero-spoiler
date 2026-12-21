@@ -37,8 +37,8 @@ describe('the Rain Dinners cage', () => {
 })
 
 describe('Luffy in the Udon mine', () => {
-  // Kaido has him locked up in a cell in chapter 924, episode 916. He hauls
-  // stone at hard labour in chapter 926, whose pages 2-8 are in episode 918.
+  // Kaido has him locked up in a cell in chapter 924, episode 916. Episode
+  // 918 already shows him at hard labour; chapter 926 shows it from page 10.
   // The prisoners take the mine in chapter 949, episode 949 (#2235).
   it('is captured, then imprisoned, until the mine falls', () => {
     const steps = statusOf('monkey-d-luffy').filter(

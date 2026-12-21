@@ -950,8 +950,8 @@ export const eastBlue: OnePieceSaga = {
         // Episode 916 adapts chapter 924: beaten, he is locked up in Udon on
         // Kaido's order, with no sentence yet: captured (#1554).
         { episode: 916, chapter: 924, value: 'captured' },
-        // Episode 918 adapts chapter 926 to page 8: put to hard labour in the
-        // prisoner mine.
+        // Episode 918 already shows him at hard labour in the prisoner mine;
+        // chapter 926 shows it from page 10.
         { episode: 918, chapter: 926, value: 'imprisoned' },
         // Episode 949 adapts chapter 949: the prisoners rise and the mine is
         // theirs.

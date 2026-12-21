@@ -1149,8 +1149,8 @@ export const summitWar: OnePieceSaga = {
         // beaten Kid in a cell. No sentence is passed, so he is held by an
         // enemy: captured (#1554).
         { episode: 779, chapter: 824, value: 'captured' },
-        // Episode 918 adapts chapter 926 to page 8: put to hard labour in the
-        // Udon prisoner mine, as Luffy is.
+        // Episode 918 already shows him at hard labour in the prisoner mine,
+        // as Luffy is; chapter 926 shows it from page 10.
         { episode: 918, chapter: 926, value: 'imprisoned' },
         // Episode 929 adapts chapter 934: the papers report that Kid has
         // escaped from the Udon prison.
