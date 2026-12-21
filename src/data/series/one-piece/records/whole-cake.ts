@@ -1109,7 +1109,13 @@ export const wholeCake: OnePieceSaga = {
         it: 'I mink hanno lasciato distruggere la propria città piuttosto che dire dove fosse, e lui era in una grotta dentro l’Albero Balena, dietro una porta nascosta nella coda. Viene da Wano. Legato e in lacrime, grida a Gatto-vipera che avrebbe dovuto consegnarlo: chi gli portava da mangiare è stato ferito, e se gli hanno mentito sul paese lo odierà. La ciurma se lo immaginava tutto diverso.',
         en: 'The minks let their own city be wrecked rather than say where he was, and he was in a cave inside the Whale Tree, behind a hidden door in its tail. He comes from Wano. Restrained and in tears, he shouts at Nekomamushi that he should have handed him over: everyone who brought him food was hurt, and if they lied to him about the country he will hate him. The crew had pictured him quite differently.',
       },
-      status: [{ episode: 768, value: 'alive' }],
+      status: [
+        // The minks keep him chained to the red stone in the cave against
+        // his will, for his protection (episode 768, chapter 817), and his
+        // comrades free him at 769 (#1554).
+        { episode: 768, chapter: 824, value: 'captured' },
+        { episode: 769, chapter: 824, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 768,

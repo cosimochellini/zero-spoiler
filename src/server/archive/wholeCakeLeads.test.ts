@@ -502,6 +502,7 @@ const STORIES = [
   { owner: 'carrot', en: 'Caught', episode: 993, chapter: 985 },
   { owner: 'carrot', en: 'Free again', episode: 996, chapter: 987 },
   { owner: 'carrot', en: 'For Pedro', episode: 1009, chapter: 995 },
+  { owner: 'carrot', en: 'Clouds over the moon', episode: 1021, chapter: 1006 },
   { owner: 'carrot', en: 'Ruler of Mokomo', episode: 1083, chapter: 1056 },
   {
     owner: 'wanda',
@@ -512,6 +513,8 @@ const STORIES = [
   { owner: 'wanda', en: 'The fuse', episode: 761, chapter: 811 },
   { owner: 'wanda', en: 'Faith in Luffy', episode: 779, chapter: 824 },
   { owner: 'wanda', en: 'After Carrot', episode: 1003, chapter: 992 },
+  { owner: 'wanda', en: 'Under the full moon', episode: 1009, chapter: 995 },
+  { owner: 'wanda', en: 'Beaten', episode: 1021, chapter: 1006 },
   { owner: 'jack', en: 'Through the gate', episode: 757, chapter: 809 },
   { owner: 'jack', en: 'Five days', episode: 760, chapter: 810 },
   { owner: 'jack', en: 'At the bottom of the sea', episode: 779, chapter: 824 },
@@ -523,8 +526,9 @@ const STORIES = [
   { owner: 'raizo', en: 'A voice from the cell', episode: 931, chapter: 935 },
   { owner: 'raizo', en: 'Key and sword', episode: 948, chapter: 948 },
   { owner: 'raizo', en: 'The scroll', episode: 1004, chapter: 992 },
+  { owner: 'raizo', en: 'Beaten on the roof', episode: 1014, chapter: 1000 },
   { owner: 'raizo', en: 'Ninja against ninja', episode: 1067, chapter: 1041 },
-  { owner: 'raizo', en: 'Water from a scroll', episode: 1073, chapter: 1046 },
+  { owner: 'raizo', en: 'Water from a scroll', episode: 1073, chapter: 1049 },
   { owner: 'raizo', en: 'Drained', episode: 1083, chapter: 1056 },
   { owner: 'belo-betty', en: 'Choose', episode: 880, chapter: 905 },
   {
@@ -536,6 +540,7 @@ const STORIES = [
   { owner: 'belo-betty', en: 'The East Army', episode: 1133, chapter: 1099 },
   { owner: 'morley', en: 'Out of the ground', episode: 880, chapter: 905 },
   { owner: 'morley', en: 'A giant in the wall', episode: 883, chapter: 905 },
+  { owner: 'morley', en: 'Against an admiral', episode: 1117, chapter: 1083 },
   { owner: 'morley', en: 'Morley takes Kuma', episode: 1118, chapter: 1084 },
   { owner: 'karasu', en: 'The loudspeaker', episode: 880, chapter: 905 },
   { owner: 'karasu', en: 'Held back', episode: 888, chapter: 908 },
@@ -571,6 +576,7 @@ const STORIES = [
   { owner: 'im', en: 'The Empty Throne', episode: 889, chapter: 908 },
   { owner: 'im', en: 'Lulusia', episode: 1089, chapter: 1060 },
   { owner: 'im', en: 'Overheard', episode: 1118, chapter: 1084 },
+  { owner: 'im', en: 'The worst outcome', episode: 1119, chapter: 1085 },
   { owner: 'im', en: 'Joy Boy’s Haki', episode: 1153, chapter: 1122 },
   { owner: 'im', en: 'Stripped of immortality', episode: 1155, chapter: 1125 },
 ]
@@ -661,7 +667,13 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   ],
   ['wanda', [['alive', 754, 807]]],
   ['jack', [['alive', 757, 810]]],
-  ['raizo', [['alive', 768, 824]]],
+  [
+    'raizo',
+    [
+      ['captured', 768, 824],
+      ['alive', 769, 824],
+    ],
+  ],
   ['belo-betty', [['alive', 880, 905]]],
   ['morley', [['alive', 880, 905]]],
   ['karasu', [['alive', 880, 905]]],

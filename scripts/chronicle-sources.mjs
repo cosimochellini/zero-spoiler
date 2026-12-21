@@ -6196,7 +6196,11 @@ export const CHRONICLE_SOURCES = {
     },
     '1009:995': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1009',
-      note: 'Chapter 995 and episode 1009 (Carrot page Qref c995 ep=1009; Chapter_995 and Episode_1009: Perospero about to shoot Marco with a candy arrow, Carrot and Wanda in their Sulong forms slashing his face, Carrot blaming him for Pedro’s death, Big Mom going back and Marco going after her). Big Mom holding Marco by the neck and Perospero’s retort are chapter only and left out. Agrees with Perospero’s 1021/1006 story.',
+      note: 'Chapter 995 and episode 1009 (Carrot page Qref c995 ep=1009; Chapter_995 and Episode_1009: Perospero about to shoot Marco with a candy arrow, Carrot and Wanda in their Sulong forms slashing his face, Carrot blaming him for Pedro’s death, Big Mom going back and Marco going after her). Big Mom holding Marco by the neck and Perospero’s retort are chapter only and left out. Agrees with Perospero’s 1021/1006 story. Verifier correction: Marco going after Big Mom is episode only and is cut.',
+    },
+    '1021:1006': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1021',
+      note: 'Chapter 1006 and episode 1021 (Carrot page Qref c1006 p6-7 ep=1021; Chapter_1006: clouds over the full moon cancel the Sulong forms, Perospero has beaten Carrot and Wanda, asks Carrot whether she was serious about avenging Pedro and taunts her, then enters the Skull Dome; Episode_1021: Carrot loses her Sulong form when clouds block the moon, Perospero defeats her after Wanda, taunts Pedro and Carrot and leaves). Agrees with Perospero’s 1021/1006 story. Her melting his candy armour (episode only) and his “grass” taunt (chapter only) are left out.',
     },
     '1083:1056': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1083',
@@ -6218,7 +6222,15 @@ export const CHRONICLE_SOURCES = {
     },
     '1003:992': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1003',
-      note: 'Chapter 992 and episode 1003 (Carrot page Qref c992 p4 ep=1003; Chapter_992: Wanda chasing Carrot, who goes after Perospero to avenge Pedro; Episode_1003: Wanda and the minks holding off the Beasts Pirates climbing to the roof, Carrot leaving after hearing Perospero; Chapter_988: the full moon). The attack itself is Carrot’s 1009/995 story.',
+      note: 'Chapter 992 and episode 1003 (Carrot page Qref c992 p4 ep=1003; Chapter_992: Wanda chasing Carrot, who goes after Perospero to avenge Pedro; Episode_1003: Wanda and the minks holding off the Beasts Pirates climbing to the roof, Carrot leaving after hearing Perospero; Chapter_988: the full moon). The attack itself is Carrot’s 1009/995 story. Verifier correction: “Then Carrot runs off”; the voice she hears is episode only.',
+    },
+    '1009:995': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1009',
+      note: 'Chapter 995 and episode 1009 (Wanda page Qref c995 p4-6 ep=1009; Chapter_995 and Episode_1009: Perospero about to shoot Marco with a candy arrow, Wanda and Carrot in their Sulong forms slashing his face, Big Mom heading back, the two minks staying to face Perospero). Wanda’s words to Carrot differ between the media and are left out, as is Marco going after Big Mom (episode only).',
+    },
+    '1021:1006': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1021',
+      note: 'Chapter 1006 and episode 1021 (Carrot page Qref c1006 p6-7 ep=1021; Chapter_1006: Perospero has beaten both because the clouds over the full moon cancelled their Sulong, his taunts about Pedro, his entry into the Skull Dome; Episode_1021: Perospero beats Wanda, Carrot loses her Sulong form when clouds cover the moon and is beaten too, he taunts them and leaves). Agrees with Perospero’s 1021/1006 story. The order of the two defeats (episode only) is left out.',
     },
   },
   'jack': {
@@ -6250,11 +6262,11 @@ export const CHRONICLE_SOURCES = {
   'raizo': {
     '768:824': {
       source: 'https://onepiece.fandom.com/wiki/Episode_768',
-      note: 'Threshold entry. Chapter 817 and episode 768 (Episode_768: the hidden entrance, the boys excited for a ninja, Raizo chained to the red stone, in tears, asking why the minks who feed him are hurt, the pirates shocked that he is stocky; Chapter_817 via the shared NEVER_HANDED_OVER note). Filed at the record’s pair, 768/824.',
+      note: 'Threshold entry. Chapter 817 and episode 768 (Episode_768: the hidden entrance, the boys excited for a ninja, Raizo chained to the red stone, in tears, asking why the minks who feed him are hurt, the pirates shocked that he is stocky; Chapter_817 via the shared NEVER_HANDED_OVER note). Filed at the record’s pair, 768/824. Pair of his new `captured` step: the minks keep him chained in the cave against his will (#1554).',
     },
     '769:824': {
       source: 'https://onepiece.fandom.com/wiki/Episode_769',
-      note: 'Chapters 817–818 and episode 769 (Episode_769: the reunion and release, ninja do not perform for show, the sulking pirates, the tricks, the destroyed city from the Whale Tree, the tears and the vow; Chapter_818: the astonished boys, the samurai crying for Zou, Raizo promising to fix everything). The individual techniques (episode only) are left out. Filed at chapter 824, the record’s chapter.',
+      note: 'Chapters 817–818 and episode 769 (Episode_769: the reunion and release, ninja do not perform for show, the sulking pirates, the tricks, the destroyed city from the Whale Tree, the tears and the vow; Chapter_818: the astonished boys, the samurai crying for Zou, Raizo promising to fix everything). The individual techniques (episode only) are left out. Filed at chapter 824, the record’s chapter. Pair of his `alive` step: his comrades free him of the chains (Episode_769).',
     },
     '931:935': {
       source: 'https://onepiece.fandom.com/wiki/Episode_931',
@@ -6266,15 +6278,19 @@ export const CHRONICLE_SOURCES = {
     },
     '1004:992': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1004',
-      note: 'Chapter 992 and episode 1004 (Raizo page Qref chap=992 p6-16 ep=1004; Chapter_992: the Scabbards wounding Kaido, the fire blast, the giant scroll taking it in, wrapping around Kaido and releasing it, Kaido unharmed; Episode_1004: the Scabbards piercing Kaido, Kaido still unharmed). The pair of Raizo’s fruit step. Kaido’s dragon form is left out (his fruit step is 1014/999).',
+      note: 'Chapter 992 and episode 1004 (Raizo page Qref chap=992 p6-16 ep=1004; Chapter_992: the Scabbards wounding Kaido, the fire blast, the giant scroll taking it in, wrapping around Kaido and releasing it, Kaido unharmed; Episode_1004: the Scabbards piercing Kaido, Kaido still unharmed). The pair of Raizo’s fruit step. Kaido’s dragon form is left out (his fruit step is 1014/999). Verifier correction: “Kaido shows no wound” rather than “still unhurt”.',
+    },
+    '1014:1000': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1014',
+      note: 'Chapters 996–1000 and episode 1014 (Raizo page Qref chap=996 p14-15 and c1000 p13-15; Chapter_996: Kaido overwhelming the Scabbards; Chapter_1000: the Scabbards and Izou defeated and beaten on the roof, Kaido and Big Mom there; Episode_1014: Big Mom joins Kaido on the roof and finds the samurai defeated). After Kaido’s fruit step (1014/999), but his dragon form, his club and his wind blades are left out. The 1014/1000 pair moves no anchor. The fake Oden (1024/1008) is not told: Episode_1024 gives only Ashura Doji’s doubt, not Raizo’s.',
     },
     '1067:1041': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1067',
       note: 'Chapters 1036–1041 and episodes 1063–1067 (Chapter_1036 and Episode_1063: the mutual binding techniques; Chapter_1038, Episode_1065 and Episode_1067: Raizo on fire, refusing to let go, Fukurokuju catching fire and collapsing; Chapter_1041: Fukurokuju unconscious, Raizo the victor). Their exchange about Orochi (chapter 1022) is left out.',
     },
-    '1073:1046': {
+    '1073:1049': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1073',
-      note: 'Chapters 1041–1046 and episode 1073 (Chapter_1041: Raizo and Jinbe’s preparations; Chapter_1046 and Episode_1073: the scroll of water, Jinbe spreading it through the castle, the fires put out). Where the water came from and Raizo’s reason (chapter only) are left out.',
+      note: 'Chapters 1041–1049 and episode 1073 (Chapter_1041: Raizo and Jinbe’s preparations; Chapter_1046 and Episode_1073: the scroll of water, Jinbe spreading it through the castle; Chapter_1049 and Episode_1073: the water reaches the rest of the castle and puts out every fire). Filed at 1073/1049, where the manga tells the fires going out (verifier correction: first filed at 1046); the pair moves no anchor. Where the water came from and Raizo’s reason (chapter only) are left out.',
     },
     '1083:1056': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1083',
@@ -6288,7 +6304,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1116:1082': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1116',
-      note: 'Chapter 1082 and episode 1116 (Chapter_1082 and Episode_1116: no answer from Sabo, his ship with the Lulusia refugees, Betty welcoming them into the army). That she remembers them is chapter only and left out; the deputies’ bet is their own story.',
+      note: 'Chapter 1082 and episode 1116 (Chapter_1082 and Episode_1116: no answer from Sabo, his ship with the Lulusia refugees, Betty welcoming them into the army). That she remembers them is chapter only and left out; the deputies’ bet is their own story. Verifier correction: “For a long time” rather than “For weeks”.',
     },
     '1133:1099': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1133',
@@ -6304,6 +6320,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_883',
       note: 'Chapter 905 and episode 883 (Chapter_905: the young king on the bondola screaming at a giant in the Red Line’s wall, Sabo disguised as a guard; Episode_883: Morley watching from the Red Line, Sabo riding up disguised). Sterry’s record opens at chapter 906, so he stays “a young king”.',
     },
+    '1117:1083': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1117',
+      note: 'Chapter 1083 and episode 1117 (Chapter_1083 and Episode_1117: the attack on Mary Geoise, Ryokugyu against Morley and Fujitora against Karasu, Ryokugyu forced to hold back for the World Nobles, Sabo in Pangaea Castle after the keys to the slaves’ collars). Morley freeing slaves is episode only and is left out.',
+    },
     '1118:1084': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1118',
       note: 'Chapter 1084 and episode 1118 (Chapter_1084 and Episode_1118: Charloss flattened by Sai and Leo, Kuma about to fire, Morley rising and seizing him, Karasu with the keys Sabo found, Morley getting away with Kuma). “Let’s go home together” is chapter only and left out.',
@@ -6316,7 +6336,7 @@ export const CHRONICLE_SOURCES = {
     },
     '888:908': {
       source: 'https://onepiece.fandom.com/wiki/Episode_888',
-      note: 'Chapter 908 and episode 888 (Episode_888: Rosward riding and striking Kuma, Sabo charging, held back by Karasu, pulled underground by Morley; Chapter_908: the cave Morley made under the domain, Karasu saying Kuma would not return to his old self). Sabo’s escape on a crow (episode only) is left out.',
+      note: 'Chapter 908 and episode 888 (Episode_888: Rosward riding and striking Kuma, Sabo charging, held back by Karasu, pulled underground by Morley; Chapter_908: the cave Morley made under the domain, Karasu saying Kuma would not return to his old self). Sabo’s escape on a crow (episode only) is left out. Verifier correction: Sabo charging, Karasu holding him back and Morley pulling them underground are episode only and are cut; both media show the commanders calming Sabo in Morley’s hollow.',
     },
     '1117:1083': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1117',
@@ -6348,7 +6368,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1081:1054': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1081',
-      note: 'Chapters 1052–1054 and episodes 1079–1081 (Chapter_1052 and Episode_1079: Ryokugyu reaching Wano; Chapter_1053 and Episode_1080: King, Queen and the prisoners overpowered in Udon, his aim of Luffy; Chapter_1054 and Episode_1081: the samurai stopping him, his wooden form, Yamato and Momonosuke overwhelmed). The roots draining King and Queen are left out (his fruit step is 1081). Sakazuki’s part, his views on the World Nobles and the roots around Momonosuke (chapter 1054, episode 1082) are left out.',
+      note: 'Chapters 1052–1054 and episodes 1079–1081 (Chapter_1052 and Episode_1079: Ryokugyu reaching Wano; Chapter_1053 and Episode_1080: King, Queen and the prisoners overpowered in Udon, his aim of Luffy; Chapter_1054 and Episode_1081: the samurai stopping him, his wooden form, Yamato and Momonosuke overwhelmed). The roots draining King and Queen are left out (his fruit step is 1081). Sakazuki’s part, his views on the World Nobles and the roots around Momonosuke (chapter 1054, episode 1082) are left out. Verifier correction: Yamato and Momonosuke being overwhelmed is episode only and is cut.',
     },
     '1082:1055': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1082',
@@ -6356,7 +6376,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1117:1083': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1117',
-      note: 'Chapter 1083 and episode 1117 (Chapter_1083 and Episode_1117: the attack on Mary Geoise, Ryokugyu against Morley, Fujitora against Karasu, both admirals holding back for the World Nobles; Chapter_1054 and Episode_1081: the revolutionaries got away). The nobles’ threat to hang him and the meteor are chapter only and left out. His falling-out with Fujitora (chapter 1085, Jabra’s report) is not told.',
+      note: 'Chapter 1083 and episode 1117 (Chapter_1083 and Episode_1117: the attack on Mary Geoise, Ryokugyu against Morley, Fujitora against Karasu, both admirals holding back for the World Nobles; Chapter_1054 and Episode_1081: the revolutionaries got away). The nobles’ threat to hang him and the meteor are chapter only and left out. His falling-out with Fujitora (chapter 1085, Jabra’s report) is not told. Verifier correction: Chapter_1083 has only Ryokugyu holding back, so the story says only that. Fujitora’s meteor is not in Episode_1117’s summary and is left out.',
     },
   },
   'im': {
@@ -6370,11 +6390,15 @@ export const CHRONICLE_SOURCES = {
     },
     '1118:1084': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1118',
-      note: 'Chapter 1084 and episode 1118 (Im page Qref c1084 p9, 17 ep=1118; Chapter_1084 and Episode_1118: Cobra’s questions about Lili and the D., the Elders claiming not to know, Im overhearing, entering and sitting on the Empty Throne to everyone’s shock). Im’s own side of the scene; what follows is Cobra’s and Lili’s 1119/1085 stories.',
+      note: 'Chapter 1084 and episode 1118 (Im page Qref c1084 p9, 17 ep=1118; Chapter_1084 and Episode_1118: Cobra’s questions about Lili and the D., the Elders claiming not to know, Im overhearing, entering and sitting on the Empty Throne to everyone’s shock). Im’s own side of the scene; what follows is Cobra’s and Lili’s 1119/1085 stories. Verifier correction: the D. in Lili’s name is chapter 1085, so at this pair Cobra only asks what the D. means.',
+    },
+    '1119:1085': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+      note: 'Chapter 1085 and episode 1119 (Im page Qref c1085 p2-12 ep=1119; Chapter_1085 and Episode_1119: Im on the D. as the name of their enemies and Lili’s responsibility for the scattered Poneglyphs, the Elders’ weapons, Cobra giving the name Nefertari D. Lili, Im running him through, Sabo’s flames stopped, Im striking Sabo and Cobra as Sabo tries to carry him away). Cobra’s death is filed at 1081/1054, but the story stops at the strike, as Cobra’s own story tells his last words. The Elders’ forms, “Nerona” and the First Twenty are left out. Im naming Lulusia (1120/1086) is not told: the Elders’ shared story already tells it.',
     },
     '1153:1122': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1153',
-      note: 'Chapter 1122 and episode 1153 (Im page Qref c1122 p14 ep=1153; Chapter_1122 and Episode_1153: Emet releasing Joy Boy’s stored Haki, Warcury, Nusjuro and Ju Peter sent back to Mary Geoise, Im in pain sensing Joy Boy). Im cursing the name (chapter only) is left out.',
+      note: 'Chapter 1122 and episode 1153 (Im page Qref c1122 p14 ep=1153; Chapter_1122 and Episode_1153: Emet releasing Joy Boy’s stored Haki, Warcury, Nusjuro and Ju Peter sent back to Mary Geoise, Im in pain sensing Joy Boy). Im cursing the name (chapter only) is left out. Verifier correction: “back to Mary Geoise”, not “flying all the way back”.',
     },
     '1155:1125': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1155',

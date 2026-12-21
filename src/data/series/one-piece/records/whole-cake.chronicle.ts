@@ -2104,8 +2104,19 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Per Pedro', en: 'For Pedro' },
         body: {
-          it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Prima che possa scoccare, Carrot e [[wanda|Wanda]], trasformate nella forma Sulong sotto la luna piena, gli squarciano la faccia. Carrot lo accusa della morte di [[pedro|Pedro]]. Quando [[charlotte-linlin|Big Mom]] torna verso il castello, Marco la insegue, e le due mink restano ad affrontare Perospero.',
-          en: 'Outside [[kaido|Kaido]]’s castle, [[charlotte-perospero|Perospero]] draws a candy bow to shoot [[marco|Marco]]. Before he can fire, Carrot and [[wanda|Wanda]], changed into their Sulong forms under the full moon, slash him across the face. Carrot blames him for [[pedro|Pedro]]’s death. When [[charlotte-linlin|Big Mom]] heads back into the castle, Marco goes after her, and the two minks stay to face Perospero.',
+          it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Prima che possa scoccare, Carrot e [[wanda|Wanda]], trasformate nella forma Sulong sotto la luna piena, gli squarciano la faccia. Carrot lo accusa della morte di [[pedro|Pedro]]. Quando [[charlotte-linlin|Big Mom]] torna verso il castello, le due mink restano ad affrontare Perospero.',
+          en: 'Outside [[kaido|Kaido]]’s castle, [[charlotte-perospero|Perospero]] draws a candy bow to shoot [[marco|Marco]]. Before he can fire, Carrot and [[wanda|Wanda]], changed into their Sulong forms under the full moon, slash him across the face. Carrot blames him for [[pedro|Pedro]]’s death. When [[charlotte-linlin|Big Mom]] heads back into the castle, the two minks stay to face Perospero.',
+        },
+      },
+    },
+    {
+      episode: 1021,
+      chapter: 1006,
+      value: {
+        title: { it: 'Nuvole sulla luna', en: 'Clouds over the moon' },
+        body: {
+          it: 'Fuori dal castello di [[kaido|Kaido]], Carrot combatte contro [[charlotte-perospero|Perospero]] nella forma Sulong. Poi le nuvole coprono la luna piena, e la forma Sulong svanisce. Perospero batte lei e anche [[wanda|Wanda]]. Chiede a Carrot se pensava davvero di poter vendicare [[pedro|Pedro]], la schernisce e prosegue verso il castello, lasciando le due mink a terra.',
+          en: 'Outside [[kaido|Kaido]]’s castle, Carrot fights [[charlotte-perospero|Perospero]] in her Sulong form. Then clouds drift over the full moon, and her Sulong form is gone. Perospero beats her, and [[wanda|Wanda]] with her. He asks Carrot whether she really thought she could avenge [[pedro|Pedro]], taunts her for it and goes on into the castle, leaving the two minks on the ground.',
         },
       },
     },
@@ -2164,8 +2175,30 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Dietro a Carrot', en: 'After Carrot' },
         body: {
-          it: 'A Onigashima, sotto la luna piena, i mink combattono i Pirati delle Cento Bestie intorno al castello di [[kaido|Kaido]] e fermano i nemici che cercano di salire sul tetto. Poi [[carrot|Carrot]] sente una voce che conosce e corre via. Wanda non resta con gli altri: le va dietro. Carrot ha visto [[charlotte-perospero|Perospero]], e vuole vendicare [[pedro|Pedro]].',
-          en: 'On Onigashima, under the full moon, the minks fight the Beasts Pirates around [[kaido|Kaido]]’s castle, holding back the enemies who try to reach the roof. Then [[carrot|Carrot]] hears a voice she knows and runs off. Wanda does not stay with the others: she goes after her. Carrot has seen [[charlotte-perospero|Perospero]], and she means to avenge [[pedro|Pedro]].',
+          it: 'A Onigashima, sotto la luna piena, i mink combattono i Pirati delle Cento Bestie intorno al castello di [[kaido|Kaido]] e fermano i nemici che cercano di salire sul tetto. Poi [[carrot|Carrot]] corre via. Wanda non resta con gli altri: le va dietro. Carrot ha visto [[charlotte-perospero|Perospero]], e vuole vendicare [[pedro|Pedro]].',
+          en: 'On Onigashima, under the full moon, the minks fight the Beasts Pirates around [[kaido|Kaido]]’s castle, holding back the enemies who try to reach the roof. Then [[carrot|Carrot]] runs off. Wanda does not stay with the others: she goes after her. Carrot has seen [[charlotte-perospero|Perospero]], and she means to avenge [[pedro|Pedro]].',
+        },
+      },
+    },
+    {
+      episode: 1009,
+      chapter: 995,
+      value: {
+        title: { it: 'Sotto la luna piena', en: 'Under the full moon' },
+        body: {
+          it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Wanda ha seguito [[carrot|Carrot]] fin lì, e sotto la luna piena le due assumono la forma Sulong. Prima che Perospero possa scoccare, gli squarciano la faccia. Poi, mentre [[charlotte-linlin|Big Mom]] torna verso il castello, Wanda e Carrot restano ad affrontare Perospero.',
+          en: 'Outside [[kaido|Kaido]]’s castle, [[charlotte-perospero|Perospero]] draws a candy bow to shoot [[marco|Marco]]. Wanda has followed [[carrot|Carrot]] there, and under the full moon the two of them change into their Sulong forms. Before Perospero can fire, they slash him across the face. Then, while [[charlotte-linlin|Big Mom]] heads back into the castle, Wanda and Carrot stay to face Perospero.',
+        },
+      },
+    },
+    {
+      episode: 1021,
+      chapter: 1006,
+      value: {
+        title: { it: 'Sconfitte', en: 'Beaten' },
+        body: {
+          it: 'Wanda e [[carrot|Carrot]] combattono contro [[charlotte-perospero|Perospero]] davanti al castello di [[kaido|Kaido]] nella forma Sulong, la forza che dà loro la luna piena. Non dura. Le nuvole coprono la luna, Carrot perde la forma Sulong, e Perospero le batte entrambe. Le schernisce per [[pedro|Pedro]] e prosegue verso il castello, lasciando Wanda e Carrot a terra.',
+          en: 'Wanda and [[carrot|Carrot]] fight [[charlotte-perospero|Perospero]] at the gate of [[kaido|Kaido]]’s castle in their Sulong forms, the strength the full moon gives them. It does not last. Clouds cover the moon and Carrot loses her Sulong form, and Perospero beats them both. He taunts them over [[pedro|Pedro]] and goes on into the castle, leaving Wanda and Carrot on the ground.',
         },
       },
     },
@@ -2292,8 +2325,19 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La pergamena', en: 'The scroll' },
         body: {
-          it: 'Sul tetto del castello di Onigashima, i Nove Foderi Rossi stringono [[kaido|Kaido]] da vicino, e le loro lame lo fanno sanguinare. Kaido prepara una vampata di fuoco per bruciarli tutti. Raizo gli si para davanti e srotola una pergamena gigante, che inghiotte l’intera vampata. Poi la pergamena si avvolge intorno a Kaido e il fuoco gli si riversa addosso. Quando le fiamme si diradano, Kaido è ancora illeso, e i samurai continuano ad attaccarlo.',
-          en: 'On the roof of the castle on Onigashima, the Nine Red Scabbards close in on [[kaido|Kaido]], and their blades draw his blood. Kaido gathers a blast of fire to burn them all. Raizo steps in front of it and unrolls a giant scroll, which takes the whole blast inside. Then the scroll wraps itself around Kaido, and the fire bursts out of it onto him. When the flames clear, Kaido is still unhurt, and the samurai go on attacking.',
+          it: 'Sul tetto del castello di Onigashima, i Nove Foderi Rossi stringono [[kaido|Kaido]] da vicino, e le loro lame lo fanno sanguinare. Kaido prepara una vampata di fuoco per bruciarli tutti. Raizo gli si para davanti e srotola una pergamena gigante, che inghiotte l’intera vampata. Poi la pergamena si avvolge intorno a Kaido e il fuoco gli si riversa addosso. Quando le fiamme si diradano, Kaido non ha nemmeno una ferita, e i samurai continuano ad attaccarlo.',
+          en: 'On the roof of the castle on Onigashima, the Nine Red Scabbards close in on [[kaido|Kaido]], and their blades draw his blood. Kaido gathers a blast of fire to burn them all. Raizo steps in front of it and unrolls a giant scroll, which takes the whole blast inside. Then the scroll wraps itself around Kaido, and the fire bursts out of it onto him. When the flames clear, Kaido shows no wound, and the samurai go on attacking.',
+        },
+      },
+    },
+    {
+      episode: 1014,
+      chapter: 1000,
+      value: {
+        title: { it: 'Sconfitti sul tetto', en: 'Beaten on the roof' },
+        body: {
+          it: 'Sul tetto del castello di Onigashima, i Nove Foderi Rossi continuano a combattere contro [[kaido|Kaido]], che le loro lame hanno già fatto sanguinare. Ma ora è Kaido ad avere la meglio. Travolge i samurai uno dopo l’altro, finché giacciono tutti sconfitti sul tetto, Raizo compreso. Quando [[charlotte-linlin|Big Mom]] raggiunge Kaido lassù, i samurai sono ancora a terra.',
+          en: 'On the roof of the castle on Onigashima, the Nine Red Scabbards fight on against [[kaido|Kaido]], whom their blades have already made bleed. But Kaido now has the upper hand. He overwhelms the samurai one after another, until they are all lying beaten on the roof, Raizo among them. When [[charlotte-linlin|Big Mom]] joins Kaido up there, the samurai are still on the ground.',
         },
       },
     },
@@ -2310,7 +2354,7 @@ export const wholeCakeChronicles = {
     },
     {
       episode: 1073,
-      chapter: 1046,
+      chapter: 1049,
       value: {
         title: { it: 'Acqua da una pergamena', en: 'Water from a scroll' },
         body: {
@@ -2338,7 +2382,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Scegliete', en: 'Choose' },
         body: {
-          it: 'Dei pirati che navigano sotto la bandiera di [[marshall-d-teach|Barbanera]] saccheggiano una città di porto del Regno di Lulusia, mentre il re è lontano, alla Reverie. Una donna che hanno gettato a terra finisce addosso a Belo Betty. Mentre [[morley|Morley]] esce dal terreno e respinge i pirati, Betty chiede agli abitanti che cosa intendono fare. Sventola la sua bandiera, e la gente sente salire una forza che non sapeva di avere. Raccolgono dei bastoni e cacciano i pirati. Betty lascia loro il capitano, da consegnare in cambio della taglia, e gli dà un modo per contattare l’Armata Rivoluzionaria.',
+          it: 'Dei pirati che navigano sotto la bandiera di [[marshall-d-teach|Barbanera]] saccheggiano una città di porto del Regno di Lulusia, mentre il re è lontano, alla Reverie. Una donna che hanno gettato a terra finisce addosso a Belo Betty. Mentre [[morley|Morley]] esce dal terreno e respinge i pirati, Betty chiede agli abitanti che cosa intendono fare. Sventola la sua bandiera, e la gente sente salire una forza che non sapeva di avere. Raccolgono dei bastoni e cacciano i pirati. Betty lascia loro il capitano, da consegnare in cambio della taglia, e dà loro un modo per contattare l’Armata Rivoluzionaria.',
           en: 'Pirates who sail under [[marshall-d-teach|Blackbeard]]’s flag are looting a port town of the Lulusia Kingdom while its king is away at the Reverie. A woman they knock down falls against Belo Betty. As [[morley|Morley]] rises out of the ground to push the pirates back, Betty asks the townspeople what they are going to do. She waves her flag, and the people feel a strength they did not know they had. They pick up sticks and drive the pirates out. Betty leaves the captain to them, to turn in for his bounty, and gives them a way to contact the Revolutionary Army.',
         },
       },
@@ -2349,8 +2393,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La gente di Lulusia', en: 'The people of Lulusia' },
         body: {
-          it: 'Da settimane i rivoluzionari dell’isola di Momoiro non ricevono risposta da [[sabo|Sabo]]. Poi una nave si avvicina all’isola, ed è Sabo, vivo, con a bordo dei profughi del Regno di Lulusia. I profughi vogliono unirsi all’Armata Rivoluzionaria. Belo Betty, che un tempo aveva aiutato la loro città a cacciare una banda di pirati, li accoglie sull’isola.',
-          en: 'For weeks the revolutionaries on Momoiro Island have had no answer from [[sabo|Sabo]]. Then a ship approaches the island, and it is Sabo, alive, bringing refugees from the Lulusia Kingdom with him. The refugees want to join the Revolutionary Army. Belo Betty, who once helped their town drive off a band of pirates, welcomes them to the island.',
+          it: 'Da tempo i rivoluzionari dell’isola di Momoiro non ricevono risposta da [[sabo|Sabo]]. Poi una nave si avvicina all’isola, ed è Sabo, vivo, con a bordo dei profughi del Regno di Lulusia. I profughi vogliono unirsi all’Armata Rivoluzionaria. Belo Betty, che un tempo aveva aiutato la loro città a cacciare una banda di pirati, li accoglie sull’isola.',
+          en: 'For a long time the revolutionaries on Momoiro Island have had no answer from [[sabo|Sabo]]. Then a ship approaches the island, and it is Sabo, alive, bringing refugees from the Lulusia Kingdom with him. The refugees want to join the Revolutionary Army. Belo Betty, who once helped their town drive off a band of pirates, welcomes them to the island.',
         },
       },
     },
@@ -2390,6 +2434,17 @@ export const wholeCakeChronicles = {
       },
     },
     {
+      episode: 1117,
+      chapter: 1083,
+      value: {
+        title: { it: 'Contro un ammiraglio', en: 'Against an admiral' },
+        body: {
+          it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, due ammiragli scendono in campo contro di loro. Morley se la vede con [[ryokugyu|Ryokugyu]], mentre [[karasu|Karasu]] combatte con [[issho|Fujitora]]. Si combatte nella dimora dei Nobili Mondiali, e Ryokugyu deve trattenersi per non ferirne nessuno. Intanto [[sabo|Sabo]] è nel castello di Pangea, a caccia delle chiavi dei collari degli schiavi.',
+          en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, two admirals come against them. Morley takes on [[ryokugyu|Ryokugyu]], while [[karasu|Karasu]] fights [[issho|Fujitora]]. They are fighting in the home of the World Nobles, and Ryokugyu has to hold back so as not to hurt any of them. Meanwhile [[sabo|Sabo]] is inside Pangaea Castle, after the keys to the slaves’ collars.',
+        },
+      },
+    },
+    {
       episode: 1118,
       chapter: 1084,
       value: {
@@ -2419,8 +2474,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Trattenuto', en: 'Held back' },
         body: {
-          it: 'A Mary Geoise, [[sabo|Sabo]] vede [[rosward|Sant Roswald]] cavalcare [[bartholomew-kuma|Orso]] come un animale e colpirlo quando gli pare, e furioso si lancia verso i Nobili Mondiali. Karasu lo afferra e lo trattiene, e [[morley|Morley]] li trascina entrambi sottoterra. Nella cavità che Morley ha scavato sotto il dominio dei nobili, Karasu dice a Sabo quello che sanno tutti: anche se liberassero Orso, non tornerebbe mai più quello di prima.',
-          en: 'In Mary Geoise, [[sabo|Sabo]] watches [[rosward|Saint Roswald]] ride [[bartholomew-kuma|Kuma]] like an animal and strike him whenever he likes, and he starts toward the World Nobles in a rage. Karasu catches him and holds him back, and [[morley|Morley]] pulls them both down into the ground. In the hollow Morley has dug beneath the nobles’ domain, Karasu tells Sabo what they all know: even if they free Kuma, he will never be his old self again.',
+          it: 'A Mary Geoise, [[rosward|Sant Roswald]] cavalca [[bartholomew-kuma|Orso]] come un animale e lo colpisce quando gli pare, e [[sabo|Sabo]] non si dà pace per quello che è successo al loro vecchio compagno. In una cavità che [[morley|Morley]] ha scavato sotto il dominio dei nobili, Karasu e gli altri comandanti cercano di calmarlo. Karasu dice a Sabo quello che sanno tutti: anche se liberassero Orso, non tornerebbe mai più quello di prima.',
+          en: 'In Mary Geoise, [[rosward|Saint Roswald]] rides [[bartholomew-kuma|Kuma]] like an animal and strikes him whenever he likes, and [[sabo|Sabo]] is beside himself at what has become of their old comrade. In a hollow [[morley|Morley]] has dug beneath the nobles’ domain, Karasu and the other commanders try to calm him down. Karasu tells Sabo what they all know: even if they free Kuma, he will never be his old self again.',
         },
       },
     },
@@ -2489,7 +2544,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Ordini ignorati', en: 'Orders ignored' },
         body: {
-          it: 'Mentre i re di tutto il mondo arrivano a Mary Geoise per la Reverie, [[issho|Fujitora]] siede a mangiare, e accanto a lui c’è un altro ammiraglio, Ryokugyu. [[sakazuki|Akainu]] ha ordinato a Ryokugyu di cacciare Fujitora da Mary Geoise, ma lui non ha alcuna intenzione di farlo. Invece i due restano seduti a parlare della Flotta dei Sette.',
+          it: 'Mentre i re di tutto il mondo arrivano a Mary Geoise per la Reverie, [[issho|Fujitora]] siede a mangiare, e accanto a lui c’è un altro ammiraglio, Ryokugyu. [[sakazuki|Sakazuki]] ha ordinato a Ryokugyu di cacciare Fujitora da Mary Geoise, ma lui non ha alcuna intenzione di farlo. Invece i due restano seduti a parlare della Flotta dei Sette.',
           en: 'As kings from all over the world arrive at Mary Geoise for the Reverie, [[issho|Fujitora]] sits eating, and beside him is another admiral, Ryokugyu. [[sakazuki|Sakazuki]] has ordered Ryokugyu to throw Fujitora out of Mary Geoise, but he has no intention of doing it. Instead the two of them sit and talk about the Seven Warlords of the Sea.',
         },
       },
@@ -2503,8 +2558,8 @@ export const wholeCakeChronicles = {
           en: 'Toward the Flower Capital',
         },
         body: {
-          it: 'Una settimana dopo la caduta di [[kaido|Kaido]], Ryokugyu arriva a Wano. Nella vecchia miniera-prigione di Udon sopraffà i Pirati delle Cento Bestie prigionieri, tra cui [[king|King]] e [[queen|Queen]], poi si incammina verso la Capitale fiorita per prendere [[monkey-d-luffy|Rufy]]. Sei samurai, tra cui [[inuarashi|Cane-tempesta]], [[nekomamushi|Gatto-vipera]] e [[raizo|Raizo]], gli sbarrano la strada. Ryokugyu trasforma il proprio corpo in un gigante di legno su cui i loro colpi non hanno effetto. [[yamato|Yamato]] e [[momonosuke|Momonosuke]] arrivano ad aiutarli, e anche loro vengono sopraffatti.',
-          en: 'A week after [[kaido|Kaido]]’s fall, Ryokugyu arrives in Wano. In the old prison mine of Udon he overpowers the captured Beasts Pirates, [[king|King]] and [[queen|Queen]] among them, then sets out for the Flower Capital to get [[monkey-d-luffy|Luffy]]. Six of the samurai, [[inuarashi|Inuarashi]], [[nekomamushi|Nekomamushi]] and [[raizo|Raizo]] among them, stand in his way. Ryokugyu turns his body into a giant of wood that shrugs off their blows. [[yamato|Yamato]] and [[momonosuke|Momonosuke]] come to help them, and they are overwhelmed too.',
+          it: 'Una settimana dopo la caduta di [[kaido|Kaido]], Ryokugyu arriva a Wano. Nella vecchia miniera-prigione di Udon sopraffà i Pirati delle Cento Bestie prigionieri, tra cui [[king|King]] e [[queen|Queen]], poi si incammina verso la Capitale fiorita per prendere [[monkey-d-luffy|Rufy]]. Sei samurai, tra cui [[inuarashi|Cane-tempesta]], [[nekomamushi|Gatto-vipera]] e [[raizo|Raizo]], gli sbarrano la strada. Ryokugyu trasforma il proprio corpo in un gigante di legno su cui i loro colpi non hanno effetto. [[yamato|Yamato]] e [[momonosuke|Momonosuke]] arrivano ad aiutarli.',
+          en: 'A week after [[kaido|Kaido]]’s fall, Ryokugyu arrives in Wano. In the old prison mine of Udon he overpowers the captured Beasts Pirates, [[king|King]] and [[queen|Queen]] among them, then sets out for the Flower Capital to get [[monkey-d-luffy|Luffy]]. Six of the samurai, [[inuarashi|Inuarashi]], [[nekomamushi|Nekomamushi]] and [[raizo|Raizo]] among them, stand in his way. Ryokugyu turns his body into a giant of wood that shrugs off their blows. [[yamato|Yamato]] and [[momonosuke|Momonosuke]] come to help them.',
         },
       },
     },
@@ -2525,8 +2580,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Attento ai nobili', en: 'Careful with the nobles' },
         body: {
-          it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, i due ammiragli presenti nella Terra Santa li affrontano. Ryokugyu se la vede con [[morley|Morley]], mentre [[issho|Fujitora]] combatte con [[karasu|Karasu]]. Ma si combatte nella dimora dei Nobili Mondiali, e i due ammiragli devono trattenersi per non ferire nessuno di loro. Alla fine i rivoluzionari riescono a fuggire.',
-          en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, the two admirals in the holy land face them. Ryokugyu takes on [[morley|Morley]] while [[issho|Fujitora]] fights [[karasu|Karasu]]. But they are fighting in the home of the World Nobles, and both admirals have to hold back so as not to hurt any of them. In the end the revolutionaries get away.',
+          it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, i due ammiragli presenti nella Terra Santa li affrontano. Ryokugyu se la vede con [[morley|Morley]], mentre [[issho|Fujitora]] combatte con [[karasu|Karasu]]. Ma si combatte nella dimora dei Nobili Mondiali, e Ryokugyu deve trattenersi per non ferirne nessuno. Alla fine i rivoluzionari riescono a fuggire.',
+          en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, the two admirals in the holy land face them. Ryokugyu takes on [[morley|Morley]] while [[issho|Fujitora]] fights [[karasu|Karasu]]. But they are fighting in the home of the World Nobles, and Ryokugyu has to hold back so as not to hurt any of them. In the end the revolutionaries get away.',
         },
       },
     },
@@ -2560,8 +2615,19 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Ogni parola', en: 'Overheard' },
         body: {
-          it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] interroga i Cinque Astri di Saggezza su [[nefertari-lili|Lili]], la regina del suo paese che ottocento anni fa non fece mai ritorno a casa, e sulla D. del suo nome. Gli Astri dicono di non saperne nulla. Im ha sentito ogni parola. Poi, tra lo sgomento di Cobra e degli stessi Astri, Im entra nella sala e si siede sul Trono Vuoto davanti a loro.',
-          en: 'In front of the Empty Throne, [[nefertari-cobra|Cobra]] questions the Five Elders about [[nefertari-lili|Lili]], the queen of his country who never made it home eight hundred years ago, and about the D. in her name. The Elders claim not to know. Im has overheard every word. Then, to the shock of Cobra and of the Elders themselves, Im walks into the room and sits on the Empty Throne in front of them.',
+          it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] interroga i Cinque Astri di Saggezza su [[nefertari-lili|Lili]], la regina del suo paese che ottocento anni fa non fece mai ritorno a casa, e chiede che cosa significhi la D. Gli Astri dicono di non saperne nulla. Im ha sentito ogni parola. Poi, tra lo sgomento di Cobra e degli stessi Astri, Im entra nella sala e si siede sul Trono Vuoto davanti a loro.',
+          en: 'In front of the Empty Throne, [[nefertari-cobra|Cobra]] questions the Five Elders about [[nefertari-lili|Lili]], the queen of his country who never made it home eight hundred years ago, and asks them what the D. means. The Elders claim not to know. Im has overheard every word. Then, to the shock of Cobra and of the Elders themselves, Im walks into the room and sits on the Empty Throne in front of them.',
+        },
+      },
+    },
+    {
+      episode: 1119,
+      chapter: 1085,
+      value: {
+        title: { it: 'Il peggiore degli esiti', en: 'The worst outcome' },
+        body: {
+          it: 'Im dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi si oppone a loro, e che se i Poneglyph sono sparsi per il mondo è opera della regina [[nefertari-lili|Lili]]. I Cinque Astri di Saggezza mettono mano alle armi. Im chiede a Cobra il nome completo della regina, così come lo ha firmato nella sua lettera, e Cobra, sapendo che non uscirà vivo da quella stanza, lo pronuncia: Nefertari D. Lili. All’istante Im lo trafigge. [[sabo|Sabo]], che stava ascoltando, attacca con le sue fiamme, e Im le ferma. Sabo cerca di portare via Cobra, ma Im li colpisce entrambi.',
+          en: 'Im tells [[nefertari-cobra|Cobra]] that D. is the name of those who oppose them, and that the Poneglyphs scattered across the world are the doing of Queen [[nefertari-lili|Lili]]. The Five Elders ready their weapons. Im asks Cobra for her full name, as she signed it in her letter, and Cobra, knowing he will not leave the room alive, gives it: Nefertari D. Lili. At once Im runs him through. [[sabo|Sabo]], who has been listening, attacks with his flames, and Im stops them. Sabo tries to carry Cobra away, but Im strikes them both.',
         },
       },
     },
@@ -2571,8 +2637,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'L’Haki di Joy Boy', en: 'Joy Boy’s Haki' },
         body: {
-          it: 'Su Egghead, [[emet|Emet]], il Gigante di Ferro, libera l’ultimo Haki che [[joy-boy|Joy Boy]] aveva conservato dentro di lui. L’onda scaraventa [[topman-warcury|Warcury]], [[ethanbaron-v-nusjuro|Nusjuro]] e [[shepherd-ju-peter|Ju Peter]] dei Cinque Astri di Saggezza fino a Mary Geoise. La sua forza arriva anche al castello di Pangea, dove Im resta dolorante, percependo Joy Boy.',
-          en: 'On Egghead, [[emet|Emet]] the Iron Giant releases the last of the Haki that [[joy-boy|Joy Boy]] once stored inside him. The blast sends [[topman-warcury|Warcury]], [[ethanbaron-v-nusjuro|Nusjuro]] and [[shepherd-ju-peter|Ju Peter]] of the Five Elders flying all the way back to Mary Geoise. Its force is felt in Pangaea Castle too, where Im is left in pain, sensing Joy Boy.',
+          it: 'Su Egghead, [[emet|Emet]], il Gigante di Ferro, libera l’ultimo Haki che [[joy-boy|Joy Boy]] aveva conservato dentro di lui. L’onda rimanda [[topman-warcury|Warcury]], [[ethanbaron-v-nusjuro|Nusjuro]] e [[shepherd-ju-peter|Ju Peter]] dei Cinque Astri di Saggezza a Mary Geoise. La sua forza arriva anche al castello di Pangea, dove Im resta dolorante, percependo Joy Boy.',
+          en: 'On Egghead, [[emet|Emet]] the Iron Giant releases the last of the Haki that [[joy-boy|Joy Boy]] once stored inside him. The blast sends [[topman-warcury|Warcury]], [[ethanbaron-v-nusjuro|Nusjuro]] and [[shepherd-ju-peter|Ju Peter]] of the Five Elders back to Mary Geoise. Its force is felt in Pangaea Castle too, where Im is left in pain, sensing Joy Boy.',
         },
       },
     },
