@@ -56,7 +56,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/tsumegeri-guards@first': [2, OLD],
   'one-piece/terracotta@first': [2, OLD],
   'one-piece/nico-robin@first': [5, PETALS],
-  'one-piece/skypiea@first': [2, OLD],
   'one-piece/jaya@first': [3, OLD],
   'one-piece/edward-newgate@first': [2, DRIP],
   'one-piece/donquixote-doflamingo@first': [3, OLD],
