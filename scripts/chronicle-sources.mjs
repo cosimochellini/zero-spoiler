@@ -5768,7 +5768,7 @@ export const CHRONICLE_SOURCES = {
     },
     '787:831': {
       source: 'https://onepiece.fandom.com/wiki/Episode_787',
-      note: "Chapter 828 and episode 787 (Chapter_828, Episode_787): the Straw Hats learn she is the bride and she learns they are Sanji's crewmates, the knife and Pedro's sword, Nami defusing it, the big family and the arranged marriages, having met Sanji once and blushing, Pedro's suggestion to bind her, the map of a secret route to Whole Cake Island, the thanks and the farewell. The exact family count and Sanji turning her down (chapter only) are left out. Held at her record chapter 831. https://onepiece.fandom.com/wiki/Chapter_828",
+      note: "Chapter 828 and episode 787 (Chapter_828, Episode_787): the Straw Hats learn she is the bride and she learns they are Sanji's crewmates, the knife and Pedro's sword, calmed (Nami in the chapter, Luffy asking for her release in the anime), the big family and the arranged marriages, the forced marriage to Sanji, the map of a secret route to Whole Cake Island, the thanks and the farewell. The exact family count, her blush, Pedro's suggestion to bind her and Sanji turning her down (chapter only in the summaries) are left out. Held at her record chapter 831. https://onepiece.fandom.com/wiki/Chapter_828",
     },
     '810:845': {
       source: 'https://onepiece.fandom.com/wiki/Episode_810',
@@ -5808,7 +5808,7 @@ export const CHRONICLE_SOURCES = {
     },
     '877:902': {
       source: 'https://onepiece.fandom.com/wiki/Episode_877',
-      note: 'Chapters 896, 900 and 902, episodes 875 and 877 (Chapter_896: hiding in the alley, parting ways when Luffy comes out, one last request; Chapter_900 and Episode_875: the citizens credit her for the cake, she hears them from an alley and knows it was not her; Chapter_902 and Episode_877: the request was a kiss, she removed the memory of it, Sanji left wondering, she weeps in the alley after the Straw Hats escape). The roll of film in her hands (anime) is left out. https://onepiece.fandom.com/wiki/Chapter_902',
+      note: "Chapters 896, 900 and 902, episodes 875 and 877 (Chapter_896: hiding in the alley, parting ways when Luffy comes out, one last request; Chapter_900 and Episode_875: the citizens credit her for the cake, she hears them from an alley and knows it was not her; Chapter_902 and Episode_877: the request was a kiss, she removed the memory of it, Sanji left wondering, she weeps in the alley after the Straw Hats escape). The roll of film in her hands (anime) and Sanji's words about parting once Luffy came out (chapter 896) are left out. https://onepiece.fandom.com/wiki/Chapter_902",
     },
     '1093:1064': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1093',
@@ -5868,11 +5868,11 @@ export const CHRONICLE_SOURCES = {
   'charlotte-cracker': {
     '796:835': {
       source: 'https://onepiece.fandom.com/wiki/Episode_796',
-      note: "Threshold entry. Chapter 835 (page 19) and episode 796 (Chapter_835: the 10th son, Minister of Biscuits and one of the three Sweet Commanders, the buried man pleading to see Chiffon; Episode_796: Big Mom's hulking tenth son, marching through the Seducing Woods towards Luffy, Nami and the buried man while the homies cower). Pound's name is told at 797/836 and is left out; the minister title is the chapter's caption only here. https://onepiece.fandom.com/wiki/Chapter_835",
+      note: "Threshold entry. Chapter 835 (page 19) and episode 796 (Chapter_835: the 10th son, Minister of Biscuits and one of the three Sweet Commanders, the buried man; Episode_796: Big Mom's hulking tenth son, marching through the Seducing Woods towards Luffy, Nami and the buried man while the homies cower). Pound's name is told at 797/836 and is left out; the minister title is the chapter's caption only here. https://onepiece.fandom.com/wiki/Chapter_835",
     },
     '798:837': {
       source: 'https://onepiece.fandom.com/wiki/Episode_798',
-      note: "Chapters 836–837 and episodes 797–798 (Chapter_836 and Episode_797: sent because Luffy beat Doflamingo, the Vinsmokes arriving the next day, executing his stepfather with Big Mom's approval, Luffy kicking his arm, the multiplied limbs; Chapter_837 and Episode_798: Pretzel without equal, the hardest Haki Luffy has met, the Haki-imbued thrust sending him flying; the Urouge flashback, Big Mom sending Cracker after Urouge with a fleet, in both). Pound is named here (797/836). His taunts about Sanji are the next story. https://onepiece.fandom.com/wiki/Chapter_837",
+      note: "Chapters 836–837 and episodes 797–798 (Chapter_836 and Episode_797: sent because Luffy beat Doflamingo, the Vinsmokes arriving the next day, executing his stepfather with Big Mom's approval, Luffy kicking his arm, the multiplied limbs; Chapter_837 and Episode_798: Pretzel without equal, the Haki-imbued thrust breaking through Luffy's Haki and sending him flying; the Urouge flashback, Big Mom sending Cracker after Urouge with a fleet, in both). Pound is named here (797/836). His taunts about Sanji are the next story. https://onepiece.fandom.com/wiki/Chapter_837",
     },
     '799:838': {
       source: 'https://onepiece.fandom.com/wiki/Episode_799',
@@ -5952,7 +5952,7 @@ export const CHRONICLE_SOURCES = {
     },
     '838:868': {
       source: 'https://onepiece.fandom.com/wiki/Episode_838',
-      note: "Chapters 864–868 and episodes 834–838 (Chapter_864: his face white from a horrific future, ordering Bege to shoot Luffy, Bege refusing; Episode_834: ordering Bege to shoot Luffy, Bege refusing; Chapter_865 and Episode_835: the bullets passing through his mochi body, telling Perospero to hurry and kill the Vinsmokes, the portrait and the scream; Chapter_868 and Episode_838: mochi earplugs for himself and his crewmates). The scream incapacitating him is in the Katakuri page; Bege's side is his own 841/871 story. https://onepiece.fandom.com/wiki/Chapter_868",
+      note: "Chapters 864–868 and episodes 834–838 (Chapter_864: ordering Bege to shoot Luffy, Bege refusing; Episode_834: ordering Bege to shoot Luffy, Bege refusing; Chapter_865 and Episode_835: the bullets passing through his mochi body, telling Perospero to hurry and kill the Vinsmokes, the portrait and the scream; Chapter_868 and Episode_838: mochi earplugs for himself and his crewmates). The scream incapacitating him is in the Katakuri page; Bege's side is his own 841/871 story. https://onepiece.fandom.com/wiki/Chapter_868",
     },
     '843:872': {
       source: 'https://onepiece.fandom.com/wiki/Episode_843',
@@ -6060,11 +6060,11 @@ export const CHRONICLE_SOURCES = {
   'charlotte-mont-dor': {
     '811:855': {
       source: 'https://onepiece.fandom.com/wiki/Episode_811',
-      note: "Threshold entry. Chapter 846 (pages 4–9) and episode 811 (Mont-d'Or page Qref c846 p4-9 ep=811; Chapter_846; Episode_811: Mont-d'Or on two levitating books remarks on Luffy, already worn from fighting Cracker; Luffy attacks Opera and Mont-d'Or blocks with a book that sucks him in). The book's title (Suspense) is left out; Opera's record (806/843) is open and he is linked. Chapter 855 is the record chapter. https://onepiece.fandom.com/wiki/Episode_811",
+      note: "Threshold entry. Chapter 846 (pages 4–9) and episode 811 (Mont-d'Or page Qref c846 p4-9 ep=811; Chapter_846; Episode_811: Mont-d'Or on two levitating books remarks on Luffy, already worn from fighting Cracker; Luffy attacks Opera and Mont-d'Or blocks with a book that sucks him in). The book's title (Suspense) and the rifle waiting inside it (chapter only in the summaries) are left out; Opera's record (806/843) is open and he is linked. Chapter 855 is the record chapter. https://onepiece.fandom.com/wiki/Episode_811",
     },
     '812:855': {
       source: 'https://onepiece.fandom.com/wiki/Episode_812',
-      note: "Chapters 847–848 and episodes 812–813 (Mont-d'Or page Qref c847 p8-16 ep=812: he imprisons Luffy and Nami in a book in the Prisoner Library and turns to their page so Big Mom can talk to them by Den Den Mushi; Episode_812: Luffy and Nami trapped by Mont-d'Or's ability; Mont-d'Or page Qref c848 p3-4 ep=813: he laughs at how Luffy challenged her). Held at his record chapter 855, at episode 812; the laugh is chapter 848 and episode 813 on his page, which reaches no further than 855. https://onepiece.fandom.com/wiki/Episode_812",
+      note: "Chapters 847–848 and episodes 812–813 (Mont-d'Or page Qref c847 p8-16 ep=812: he imprisons Luffy and Nami in a book in the Prisoner Library and turns to their page so Big Mom can talk to them by Den Den Mushi; Episode_812: Luffy and Nami trapped by Mont-d'Or's ability. Held at his record chapter 855. His laughing at Luffy afterwards is chapter 848 and episode 813, one episode later, and is left out. https://onepiece.fandom.com/wiki/Episode_812",
     },
     '822:855': {
       source: 'https://onepiece.fandom.com/wiki/Episode_822',
@@ -6076,7 +6076,7 @@ export const CHRONICLE_SOURCES = {
     },
     '867:892': {
       source: 'https://onepiece.fandom.com/wiki/Episode_867',
-      note: "Chapters 891–892 and episodes 865–867 (Mont-d'Or page Qref c891 p2 ep=865: informed that the explosion came from the Tamatebako; Qref c892 p14-15 ep=867: he urges Oven to set up a blockade around Cacao Island; Episode_867: his disbelief that the collapse was the Straw Hats' doing, Niwatori's warning about their planning, contacting the Tartes to go to Cacao Island; Chapter_892: Oven in contact with Mont-d'Or, who revealed the Tamatebako's role). Niwatori and Stussy are left unnamed. https://onepiece.fandom.com/wiki/Chapter_892",
+      note: "Chapters 891–892 and episodes 865–867 (Mont-d'Or page Qref c891 p2 ep=865: informed that the explosion came from the Tamatebako; Qref c892 p14-15 ep=867: he urges Oven to set up a blockade around Cacao Island; Episode_867: his disbelief that the collapse was the Straw Hats' doing, Niwatori's warning about their planning, contacting the Tartes to go to Cacao Island; Chapter_892: Oven in contact with Mont-d'Or, who revealed the Tamatebako's role). Niwatori's warning (anime summary) is left out; Niwatori and Stussy are left unnamed. https://onepiece.fandom.com/wiki/Chapter_892",
     },
     '874:899': {
       source: 'https://onepiece.fandom.com/wiki/Episode_874',
