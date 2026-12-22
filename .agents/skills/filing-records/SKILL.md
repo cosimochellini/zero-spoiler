@@ -5,7 +5,7 @@ description: Checklist for filing a record set, an arc's new characters and plac
 
 # Filing records
 
-A record set is one arc's new characters and places, plus the dated steps it adds to characters filed earlier. Its models are PRs #829, #839, #926 and #943. The paths are Hunter x Hunter's; `<hxh>` is `src/data/series/hunter-x-hunter`. Drawings follow the `line-drawings` skill and prose the `tone-of-voice` skill. Chronicles and relationships are authored in issues of their own, a chronicle PR through the pipeline in [Chronicles](#chronicles), but every new character still enters the relationship registry here (step 6).
+A record set is one arc's new characters and places, plus the dated steps it adds to characters filed earlier. Its models are PRs #829, #839, #926 and #943. The paths are Hunter x Hunter's; `<hxh>` is `src/data/series/hunter-x-hunter`. Drawings follow the `line-drawings` skill and prose the `tone-of-voice` skill. Chronicles and relationships are authored in issues of their own, but every new character still enters the relationship registry here (step 6). A record set carries dated steps, so its PR opens through the pipeline in [Chronicles](#chronicles).
 
 Every record has a **gate**: the episode and chapter at which it opens.
 
@@ -146,16 +146,30 @@ Done when every finding names the rule it breaks.
 
 ## Chronicles
 
-A chronicle PR runs this pipeline, in order:
+Every PR that adds or changes a chronicle story or a dated step (any timeline entry: status, role, affiliation, power, redrawing) runs this pipeline, in order (owner, 2026-12-21). A code-only PR goes straight to the review rounds of `landing-prs`.
 
-1. **Write** the stories in `src/data/series/<series>/records/<arc>.chronicle.ts`, in the `tone-of-voice` voice, each with its note in `scripts/chronicle-sources*.mjs` (`chronicle-sources.mjs` for One Piece, a character with no key there in `chronicle-sources-2.mjs`, since the first file is at react-doctor’s source-length limit (a character keyed in the first keeps its notes there), `chronicle-sources-hxh.mjs` for Hunter x Hunter, `chronicle-sources-got-N.mjs` for Game of Thrones' stage N from the fifth on (`chronicle-sources-got.mjs` holds the first four, and no two files may share a key), researched as in [Game of Thrones research](#game-of-thrones-research)), and **assemble** them: wiring, tests, `npm run docs:chronicle`.
-2. **Verify**: one or more `chronicle-verifier` subagents (`.claude/agents/chronicle-verifier.md`), split by cast, each given the pushed branch and its base, the commit SHA, its character ids and the owner's rulings. Its checks and severities live in that file.
-3. **Correct**: apply every finding, or state the reason it stands, and draft an "Independent verifier corrections" section listing each one.
-4. **Open the PR** with that section added to the body (the template lacks it), then run the review rounds of `landing-prs`.
+1. **Write** the dated steps as in §2, and the stories in `src/data/series/<series>/records/<arc>.chronicle.ts`, in the `tone-of-voice` voice, each with its note in `scripts/chronicle-sources*.mjs` (`chronicle-sources.mjs` for One Piece, a character with no key there in `chronicle-sources-2.mjs`, since the first file is at react-doctor’s source-length limit (a character keyed in the first keeps its notes there), `chronicle-sources-hxh.mjs` for Hunter x Hunter, `chronicle-sources-got-N.mjs` for Game of Thrones' stage N from the fifth on (`chronicle-sources-got.mjs` holds the first four, and no two files may share a key), researched as in [Game of Thrones research](#game-of-thrones-research)), and **assemble** them: wiring, tests, `npm run docs:chronicle`. Reread every text and step against the [recurring findings](#recurring-findings).
+2. **Push** the branch, with no PR yet: an open PR reads as finished and can merge before the corrections.
+3. **Verify** the pushed SHA: one or more `chronicle-verifier` subagents (`.claude/agents/chronicle-verifier.md`), split by cast, each given the branch and its base, the SHA, its character ids and the owner's rulings. Its checks and severities live in that file. An implementer that cannot launch subagents stops here and returns the branch, the SHA and the ids; its orchestrator runs the verifiers and sends the findings back.
+4. **Correct**: apply every finding, or state the reason it stands, and draft an "Independent verifier corrections" section listing each one.
+5. **Open the PR** with that section added to the body (the template lacks it), then run the review rounds of `landing-prs`.
 
-The PR opens only once the corrections are in, because an open PR reads as finished and can merge before them.
+An orchestrator's brief names only the cast, the issue and the branch. A lesson belongs in this section and a ruling in the issue, where the next session finds them.
 
 Done when the opened PR's body lists every verifier finding with its fix or reason.
+
+### Recurring findings
+
+The verifiers found these in PR after PR. The first four are P0s.
+
+- **The last sentence is early.** It tells the outcome of the scene, which one medium gives an episode or a chapter later. Check it alone, against the Episode page and the Chapter page of the filed pair. If either lacks it, cut it or file the story at the pair that tells it: a shot, a fall or a choice is filed at its result.
+- **A role, title or name before its step**, plain words included: "the captain" before the `role` step that says so.
+- **A death implied before `deceased`**: "what they did to Tom" holds where "killed Tom" does not.
+- **A hidden identity named early.** Until the reveal, tell a disguise from the witnesses' side: "someone unseen", "the man who can coat their ship".
+- **A beat only one medium shows**, in a text with no `source`. Check adjectives, props, motives and who acts, as well as events; keep what both pages tell.
+- **A log or summary that says more than its gate.** It opens with the record, so it meets the same checks as a story there: nothing from a later scene, nothing from one medium alone.
+- **A note that rests on a transcript or subtitles** (#725). Cite the source as `CONTRIBUTING.md` (Sources and rights) says; a fact only a transcript gives is cut.
+- **Two texts under one title at one gate.** Share one text, or change a title. Two sides of one scene are pinned in `SAME_SCENE_GROUPS` (`src/data/archive.test.ts`).
 
 ## Game of Thrones research
 

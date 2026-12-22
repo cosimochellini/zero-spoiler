@@ -50,8 +50,11 @@ in Codex or through Claude's `issue-implementer` subagent.
    never `vite dev`. Docs/tooling need no browser flow or parity run.
 6. Use the `pr` skill when available and fill
    `.github/pull_request_template.md`, including sources/rights and AI
-   attribution to the actual active model. Commit, push and open a **draft** PR
-   against `main` with `Closes #N` for the supplied issue. Leave it unmerged.
+   attribution to the actual active model. Commit and push. A change to a
+   chronicle story or a dated step then goes through the pipeline in
+   `filing-records`, section "Chronicles", which opens the PR only after the
+   verifier's corrections. Open a **draft** PR against `main` with `Closes #N`
+   for the supplied issue. Leave it unmerged.
 
 Return the PR URL, branch, absolute worktree path, changes, check results and
 blocked decisions. Explain skipped parity/browser checks.
