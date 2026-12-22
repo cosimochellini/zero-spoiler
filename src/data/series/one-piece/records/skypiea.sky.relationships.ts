@@ -1263,9 +1263,13 @@ export const skyRelationships = {
   ],
   'fuza': [{ episode: 169, chapter: 260, value: [retained.fuzaShura] }],
   'yama': [
+    // He starts breaking the ruins at 264. Episode 172 already shows it, but a
+    // timeline takes one entry an episode, and a `source` on the first would
+    // leave a reader with no bookmark without a card.
+    { episode: 172, chapter: 261, value: [retained.yamaEnel] },
     {
-      episode: 172,
-      chapter: 261,
+      episode: 173,
+      chapter: 264,
       value: [retained.yamaEnel, retained.yamaRobin],
     },
     {
