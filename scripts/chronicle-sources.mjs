@@ -2812,39 +2812,39 @@ export const CHRONICLE_SOURCES = {
   'mocha': {
     591: {
       source: 'https://onepiece.fandom.com/wiki/Episode_591',
-      note: "Threshold entry (naming), moved from the issue's ~582 (her debut, unnamed). Ep 591 transcript (forever dreaming topic 16x590, which holds episode 591: the topics from 16x590 on are shifted by one): she is named, “Mocha.”, just before the questions whether she will get better and can see her dad and mom, and a promise to bring her home to her family whatever it costs, and her name is cried again as the giant children collapse; Synd mentions a checkup and a candy; Chopper detects NHC10 in their bodies, a drug; the children were normal-sized when they came. No Mocha in the 582-590 transcripts. Chapter threshold 665 (Episode_591 infobox: Chapter 665 p. 2-17; Chapter_665 notes: some of the children are named there). Chapter (#169): the last event is chapter 665, at or below the record’s own chapter 665, so no pin.",
+      note: 'Naming entry. Chapter_665 Chapter Notes: some of the children are named there; Episode_591 adapts p. 2-17. Neither page says which ones, so the gate stays where it was. Long Summaries of both: the giant children fall one by one, ask for the daily candy, were normal-sized on arrival; Chopper finds NHC10. Mocha page: she succumbs to the withdrawal with them (chap=665 ep=591). A promise from Nami is on neither page and is left out.',
     },
     614: {
       source: 'https://onepiece.fandom.com/wiki/Episode_614',
-      note: 'Episode_614 is the title episode, its title having Mocha run at the risk of her life to save her friends (transcript in topic 16x613). Transcript: a flashback has Chopper tell the children the candy is a deadly poison that will kill them before adulthood; Mocha, asked to guard the candies in the Biscuit Room, swallows them all and spews blood; Sanji, the G-5 and the medical team arrive; Chopper vows to save her so that she becomes an adult. Filed at 614 and not 622: the sacrifice is complete here; her recovery is the next story.',
+      note: 'Chapter_688 Long Summary: the truth about the candy, the promise to guard it, the overdose, Sanji and the G-5 sedating the children, the examination room. Episode_614 Long Summary has the chase, the overdose and the flashback. Mocha page cites the whole scene and Chopper’s promise at chap=688 ep=614. Her recovery is the next story.',
     },
     622: {
       source: 'https://onepiece.fandom.com/wiki/Episode_622',
-      note: "Episode_622 (transcript in topic 16x620): the children say the young man in the fur hat cut the bad parts out of their bodies; Mocha has not woken after spewing blood; she may go home with them; the Navy takes over their care; at the banquet her name is called. Mocha page (Qref chap=696 ep=622): she remains unconscious until the celebration, when she is shown recovered. Same events as Chopper's 622 story, told from her side. Chapter (#169): 696, the last event: At the party Mocha wakes up at last (Chapter_696 and Mocha page: she stays unconscious until the celebration, and Chopper is in tears when she wakes (Qref chap=696 ep=622)).",
+      note: 'Chapter 696, the last event: she wakes at the party. Chapter_696 and Episode_622 Long Summaries: Law’s treatment, the children’s questions, Chopper’s answer, Tashigi taking them into the Marines’ care, the party. Mocha page: chap=696 ep=622.',
     },
   },
   'rock-and-scotch': {
     592: {
       source: 'https://onepiece.fandom.com/wiki/Episode_592',
-      note: "Threshold entry (naming): both halves named here. Ep 592 transcript (topic 16x591, which holds episode 592): the pair report three Straw Hats dealt with and left at the bottom of the cliff; Brownbeard describes the Snow Mountain Killers as furry, giant, beastlike men with huge footprints and low voices and names them, “Rock and Scotch!”, the Yeti Cool Brothers, and the two are told apart by name; Caesar's recording orders one captive killed, while the robot with Vegapunk's laser weapon is wanted alive (Vegapunk is filed at 1090, so the story says only that he is the only one they were told to bring back alive). Episode_592 Long Summary: hairy twenty-five-year-olds named Rock and Scotch. Chapter 666 names them (Chapter_666 notes: details on the Yeti Cool Brothers, including their names). The 591 transcript (topic 16x590) has only Yeti and no names. No bounty on screen (20,000,000 is Vivre Card only). Chapter (#169): the last event is chapter 666, at or below the record’s own chapter 666, so no pin.",
+      note: 'Naming entry. Chapter_666 and Episode_592 Long Summaries: the radio report, Brownbeard’s account with both names, Caesar’s recorded order, the shot, the kidnapping of Nami in Franky’s body, the only one wanted alive. Yeti Cool Brothers page: named at chap=666 page=11 ep=592. Vegapunk (1090) is left out. No bounty on screen.',
     },
     593: {
       source: 'https://onepiece.fandom.com/wiki/Episode_593',
-      note: "Episode_593 (transcript in topic 16x592): Nami tells them to put some clothes on; captions name Rock and Scotch as the Snow Mountain Killers, the Yeti Cool Brothers; the Ice Spikes are called on and Armament Hardening is used; Luffy redirects every one of them back with twice the force with Gum-Gum Fire Salute and Rock's name is cried; a falling icy mountain tip is warned of and Franky is praised for doing something useful; Law uses Room, then Counter Shock. Long Summary: Law slices him in half and defeats him with Counter Shock.",
+      note: 'Chapter_667 and Episode_593 Long Summaries: the cold, the ice spikes broken with Armament Haki, the bullets sent back, the peak thrown at Rock, Scotch cut in half and struck by Counter Shock on the plateau. Yeti Cool Brothers page: chap=667 page=5-18 ep=593.',
     },
   },
   'smiley': {
     594: {
       source: 'https://onepiece.fandom.com/wiki/Episode_594',
-      note: "Threshold entry (naming). Ep 594 transcript (topic 16x593, which holds episode 594): men in the Burning Lands say they opened the door as ordered, that the Master is not picking up, and that a thing bigger than a mountain has killed their comrades; Caesar calls it his rare slime-type pet, says no one can leave the island, and asks “How does it feel to be loose after so long, Smiley?!” Chapter threshold 673, not 668: Chapter_668 introduces it only as a slime; Chapter_673 notes that the slime is named Smiley, and Monet calls it Caesar's pet Smiley there. Chapter (#169): the last event is chapter 673, at or below the record’s own chapter 673, so no pin. The two passes said 668 and 673; the later is kept.",
+      note: 'Naming entry. Episode_594 Long Summary: Caesar names Smiley. Chapter_668 has the same scene but only calls it Slime; Chapter_673 Chapter Notes: the slime is named Smiley, hence chapter 673. Door, deaths, unanswered call and no way off the island: Long Summaries of Episode_594 and Chapter_668.',
     },
     596: {
       source: 'https://onepiece.fandom.com/wiki/Episode_596',
-      note: 'Episode_596 (transcript in topic 16x595): the slime falls from the sky, merges and grows, hurts a Marine whose skin it touches, spews poison when touched and explodes when burnt; it killed the Navy soldiers who stole the ship; Caesar apologises for locking it up for three years, explains that, weak to water, it crosses the lake piece by piece from the Burning Lands to the Ice Lands, and recalls the chemical weapon explosion on Punk Hazard four years ago. Long Summary: an attempt to burn it makes it explode, destroying the ship.',
+      note: 'Chapter_670 and Episode_596: lumps fall on the stolen ship and merge, burn, give off poison gas and explode when lit; Caesar explains the weakness to water. The return of the disaster of four years ago: Short Summaries of both. Smiley page: chap=670 page=10-17 ep=596.',
     },
     602: {
       source: 'https://onepiece.fandom.com/wiki/Episode_602',
-      note: "Episode_602 (transcript in topic 16x601): Caesar plans a big boost for Smiley, the weapon from four years ago; a big candy arrives on a sled, which breaks, and Smiley eats it, and Caesar praises Smiley's good work, bids it farewell and calls the weapon of mass destruction Shinokuni to life; purple smoke follows and bodies solidify. Chapter_676 / Smiley page (Qref chap=676 ep=602): Smiley dies and the gas becomes Shinokuni; Zoro, Sanji, Brook and Kin'emon are the ones it chases. The fruit turning up in an apple is left out: the anime does not name it. Chapter (#169): 676, the last event: Caesar says goodbye, calls out Shinokuni; Smiley becomes a purple gas that petrifies (Chapter_676: Smiley explodes on Caesar's order (Smiley Qref chap=676 ep=602)).",
+      note: 'Chapter 676, the last event: Smiley breaks up into the petrifying gas. Smiley page: swallows the candy (chap=675 ep=601), Caesar’s pride and goodbye (chap=676 page=6-9 ep=602). Chapter_675: the bait turns it into the stronger weapon Shinokuni. Chapter_676 and Episode_602: chase, order and gas. The fruit in the apple is left out.',
     },
   },
   'spartan': {
