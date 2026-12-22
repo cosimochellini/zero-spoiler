@@ -78,7 +78,7 @@ describe('the holds at Whole Cake Island and Onigashima', () => {
     { owner: 'sanji', held: ROOF },
   ])('holds $owner, and frees them each time', ({ held, owner }) => {
     const steps = statusOf(owner).filter(
-      ([, episode]) => Number(episode) > 810 && Number(episode) < 1000,
+      ([, episode]) => Number(episode) > 700 && Number(episode) < 1000,
     )
 
     expect(steps.slice(0, held.length)).toStrictEqual(held)
@@ -128,17 +128,27 @@ describe('the prisoners of Totto Land', () => {
         ['alive', 823, 855, 'both'],
       ],
     },
+  ])('holds $owner, then frees them', ({ held, owner }) => {
+    const steps = statusOf(owner).filter(
+      ([, episode]) => Number(episode) > 700 && Number(episode) < 1000,
+    )
+
+    expect(steps).toStrictEqual(held)
+  })
+
+  // The galette holds Reiju until 819, so the table starts after it.
+  it.each([
     { owner: 'vinsmoke-judge', held: TABLE },
     { owner: 'vinsmoke-reiju', held: TABLE },
     { owner: 'vinsmoke-ichiji', held: TABLE },
     { owner: 'vinsmoke-niji', held: TABLE },
     { owner: 'vinsmoke-yonji', held: TABLE },
-  ])('holds $owner, then frees them', ({ held, owner }) => {
+  ])('binds $owner at the table', ({ held, owner }) => {
     const steps = statusOf(owner).filter(
-      ([, episode]) => Number(episode) > 796 && Number(episode) < 842,
+      ([, episode]) => Number(episode) > 819 && Number(episode) < 842,
     )
 
-    expect(steps.slice(-2)).toStrictEqual(held)
+    expect(steps).toStrictEqual(held)
   })
 })
 
@@ -178,7 +188,7 @@ describe('the prisoners of Punk Hazard', () => {
     { owner: 'tashigi', held: CAGE },
   ])('holds $owner, then frees them', ({ held, owner }) => {
     const steps = statusOf(owner).filter(
-      ([, episode]) => Number(episode) > 570 && Number(episode) < 700,
+      ([, episode]) => Number(episode) > 366 && Number(episode) < 700,
     )
 
     expect(steps).toStrictEqual(held)

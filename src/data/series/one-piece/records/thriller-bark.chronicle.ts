@@ -137,7 +137,7 @@ export const thrillerBarkChronicles = {
         title: { it: 'Nelle mani di Big Mom', en: 'In Big Mom’s hands' },
         body: {
           it: 'Brook è entrato nella Stanza del Tesoro per copiare i Poneglyph di [[charlotte-linlin|Big Mom]], e lei lo ha trovato lì. Lui si è rialzato più volte sotto i colpi dei suoi homie, il sole [[prometheus|Prometheus]] e la nuvola [[zeus|Zeus]], ma non può batterli, e Big Mom lo cattura. I soldati degli scacchi frugano tra i suoi vestiti e riferiscono che non ha rubato niente. Big Mom, di buon umore, si complimenta con lui per come ha affrontato i suoi soldati e lo coccola come un animaletto.',
-          en: 'Brook has got into the Room of Treasure to copy [[charlotte-linlin|Big Mom]]’s Poneglyphs, and she has found him there. He has got up again and again under the blows of her homies, the sun [[prometheus|Prometheus]] and the cloud [[zeus|Zeus]], but he cannot beat them, and Big Mom captures him. The chess soldiers go through his clothes and report that he has stolen nothing. Big Mom, in a good mood, praises him for the way he handled her soldiers and pets him like an animal of hers.',
+          en: 'Brook has got into the Room of Treasure to copy [[charlotte-linlin|Big Mom]]’s Poneglyphs, and she has found him there. He has got up again and again under the blows of her homies, the sun [[prometheus|Prometheus]] and the cloud [[zeus|Zeus]], but he cannot beat them, and Big Mom captures him. The chess soldiers go through his clothes and report that he has stolen nothing. Big Mom, in a good mood, praises him for the way he handled her soldiers and pets him like a little animal.',
         },
       },
     },

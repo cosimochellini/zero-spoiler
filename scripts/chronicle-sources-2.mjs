@@ -123,7 +123,7 @@ export const PUNK_HAZARD_OUT_OF_THE_CAGE = {
 
 export const DRESSROSA_THE_ASSASSIN = {
   source: 'https://onepiece.fandom.com/wiki/Episode_640',
-  note: 'Threshold entry. Chapter 712 and episode 640 (Viola page n:c712; Episode_640 Short and Long Summary): Sanji beaten and cuffed, Violet as an assassin of the family who knew who he was, the mind reading, the alliance, the fantasies, the scream, “I never doubt a woman’s tears”, Violet touched. Her name in both media here is Violet; Viola, Riku’s daughter, is told at 660/728, so this story says Violet.',
+  note: 'Shared by Viola and Sanji (#1999). Viola’s threshold entry. Chapter 712 and episode 640 (Viola page n:c712; Episode_640 Short and Long Summary): Sanji beaten and cuffed, Violet as an assassin of the family who knew who he was, the mind reading, the alliance, the fantasies, the scream, “I never doubt a woman’s tears”, Violet touched. Her name in both media here is Violet; Viola, Riku’s daughter, is told at 660/728, so this story says Violet.',
 }
 
 export const DRESSROSA_VIOLETS_MEMORIES = {

@@ -947,7 +947,7 @@ export const CHRONICLE_SOURCES = {
     },
     359: {
       source: 'https://onepiece.fandom.com/wiki/Absalom',
-      note: 'Absalom’s history dates Sanji identifying his Devil Fruit and defeating him with Extra Hachis to ep 359 (chap 464, Qref); Lola’s interruption and Nami’s own defeat of Absalom come later, at ep 366. Chapter (#169): 464, the last event: Absalom stabs Sanji in the back while he holds Nami; Sanji gives up the dream and defeats him (Chapter_464 has the stab, Nami put down, the ability renounced and Extra Hachis (Absalom Qref chap=464 ep=359)).',
+      note: 'Absalom’s history dates Sanji identifying his Devil Fruit and defeating him with Extra Hachis to ep 359 (chap 464, Qref); Lola’s interruption and Nami’s own defeat of Absalom come later, at ep 366. Chapter (#169): 464, the last event: Absalom attacks Sanji from behind while he holds Nami (a stab in the chapter, a kick on television, so the story says neither); Sanji gives up the dream and defeats him (Chapter_464 has the stab, Nami put down, the ability renounced and Extra Hachis (Absalom Qref chap=464 ep=359)).',
     },
     403: {
       source: 'https://onepiece.fandom.com/wiki/Episode_403',
@@ -1300,7 +1300,7 @@ export const CHRONICLE_SOURCES = {
     824: BROOK_RUBBINGS,
     834: {
       source: 'https://onepiece.fandom.com/wiki/Episode_834',
-      note: 'Brook in disguise smashes the portrait to trigger a private panic in Big Mom, then unmasks to turn that panic into a public rampage — an entirely separate beat from ep 827, no overlap. The portrait’s subject is left unnamed since `carmel` is not filed until episode 836.',
+      note: 'Brook in disguise smashes the portrait to trigger a private panic in Big Mom, then unmasks to turn that panic into a public rampage — an entirely separate beat from ep 824, no overlap. The portrait’s subject is left unnamed since `carmel` is not filed until episode 836.',
     },
     929: {
       source: 'https://onepiece.fandom.com/wiki/Episode_929',
