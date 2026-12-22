@@ -976,9 +976,14 @@ export const wano: OnePieceSaga = {
         it: 'È uno dei Tobiroppo, i sei headliner più forti dei Pirati delle Cento Bestie, e viene mandato in missione insieme a X Drake, un altro dei sei. Quando Drake chiede perché per questo lavoro servano proprio loro due, Page One risponde che serve a dare una lezione esemplare: tutta Wano deve vedere che cosa succede a chi si mette contro la ciurma.',
         en: 'He is one of the Tobiroppo, the six strongest headliners of the Beasts Pirates, and he is sent out with X Drake, another of the six. When Drake asks why the job needs the two of them, Page One says it is to set an example: everyone in Wano should see what happens to anyone who crosses the crew.',
       },
-      status: [{ episode: 923, value: 'alive' }],
+      status: [{ episode: 923, chapter: 929, value: 'alive' }],
       affiliation: [
-        { episode: 923, factions: ['beasts-pirates'], value: TOBIROPPO },
+        {
+          episode: 923,
+          chapter: 929,
+          factions: ['beasts-pirates'],
+          value: TOBIROPPO,
+        },
       ],
       // Ep 923 adapts ch. 929 p. 13-18: he shows the spinosaurus and it is
       // named on p. 17-18.
@@ -999,7 +1004,7 @@ export const wano: OnePieceSaga = {
         en: 'He keeps the clean food for the capital while the countryside drinks from a poisoned river, and his officials hunt down anyone heard speaking ill of him. Twenty years ago he and the Emperor joined forces to bring down the Kozuki family, and now that the twenty years are up he fears that their samurai will come back for him. In his castle he waits for the capital’s most famous oiran, and the shadow behind the sliding door has more than one head.',
       },
       status: [
-        { episode: 921, value: 'alive' },
+        { episode: 921, chapter: 927, value: 'alive' },
         { episode: 994, chapter: 985, value: 'presumed-dead' },
         // Episode 1025 adapts chapter 1008: he sets the castle on fire, alive.
         { episode: 1025, chapter: 1008, value: 'alive' },
@@ -1015,6 +1020,7 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 921,
+          chapter: 927,
           factions: ['kurozumi-family'],
           value: { it: 'Shogun del Paese di Wano', en: 'Shogun of Wano' },
         },
@@ -1315,7 +1321,7 @@ export const wano: OnePieceSaga = {
         en: 'In Ebisu Town, a poor neighbourhood just outside the Flower Capital, everyone calls him Tonoyasu. He makes his living as a male geisha, and the money he has he leaves to the sick and the hungry, though he eats little himself. He takes Zoro to Ebisu Town and later lets Zoro’s friends stay in an empty house there. When he claims to be a wanted thief, he is arrested and tied to a cross for execution in the capital, and it comes out that Tonoyasu is a false name: he is Shimotsuki Yasuie, once the daimyo of Hakumai.',
       },
       status: [
-        { episode: 939, value: 'alive' },
+        { episode: 939, chapter: 943, value: 'alive' },
         // Shot at 940 (chapter 942); pinned at the record's own chapter, which
         // is later.
         { episode: 940, chapter: 943, value: 'deceased' },
@@ -1323,6 +1329,7 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 939,
+          chapter: 943,
           value: {
             it: 'Ex daimyo di Hakumai; Tonoyasu del quartiere di Ebisu',
             en: 'Former daimyo of Hakumai; Tonoyasu of Ebisu Town',
@@ -1451,10 +1458,11 @@ export const wano: OnePieceSaga = {
         it: 'Un vecchio grand’ammiraglio racconta di una ciurma che quarant’anni fa metteva insieme uomini che oggi sono leggende, e del capitano che li teneva tutti sotto di sé. Voleva prendersi il mondo, e la sua storia finisce su un’isola chiamata God Valley, dove qualcuno lo ferma. Il Governo Mondiale ha fatto sparire quel nome da ogni documento.',
         en: 'A retired fleet admiral tells of a crew that forty years ago held men who are legends today, and of the captain who kept every one of them under him. He meant to take the world, and his story ends on an island called God Valley, where somebody stopped him. The World Government struck his name out of every record it keeps.',
       },
-      status: [{ episode: 958, value: 'deceased' }],
+      status: [{ episode: 958, chapter: 957, value: 'deceased' }],
       affiliation: [
         {
           episode: 958,
+          chapter: 957,
           value: {
             it: 'Pirati di Rocks, capitano, quarant’anni fa',
             en: 'Rocks Pirates, captain, forty years ago',
@@ -1480,10 +1488,11 @@ export const wano: OnePieceSaga = {
         it: 'A Wano lo ricordano come un disastro: portava via le donne, si azzuffava e metteva in imbarazzo il castello di suo padre, e la gente di Kuri lo adorava lo stesso. Prese il mare con la ciurma di Barbabianca e poi con quella del Re dei Pirati, e tornò a casa. Vent’anni fa lo giustiziarono nella capitale.',
         en: 'Wano remembers him as a walking disaster: he carried off women, he brawled and he shamed his father’s castle, and the people of Kuri loved him all the same. He took to the sea with Whitebeard’s crew and then with the King of the Pirates, and came home. Twenty years ago they executed him in the capital.',
       },
-      status: [{ episode: 960, value: 'deceased' }],
+      status: [{ episode: 960, chapter: 960, value: 'deceased' }],
       affiliation: [
         {
           episode: 960,
+          chapter: 960,
           value: {
             it: 'Kuri, daimyo; Pirati di Barbabianca, comandante della seconda divisione; Pirati di Roger',
             en: 'Kuri, daimyo; Whitebeard Pirates, second division commander; Roger Pirates',
@@ -1750,7 +1759,7 @@ export const wano: OnePieceSaga = {
         it: 'Ha mangiato uno SMILE dello scoiattolo volante, che le dà una coda da scoiattolo. Quando Kaido la chiama arriva subito e legge il programma della serata: un brindisi, i discorsi di Orochi e di Kaido, l’alleanza con la ciurma di Big Mom e, per ultimo, un annuncio importante che Kaido non vuole anticipare.',
         en: 'She ate a flying squirrel SMILE, which gives her a squirrel’s tail. When Kaido calls her she comes at once and reads out the night’s schedule: a toast, speeches by Orochi and Kaido, the alliance with Big Mom’s crew and, last, an important announcement that Kaido will not explain in advance.',
       },
-      status: [{ episode: 985, value: 'alive' }],
+      status: [{ episode: 985, chapter: 979, value: 'alive' }],
       affiliation: [
         {
           episode: 985,
@@ -1908,10 +1917,11 @@ export const wano: OnePieceSaga = {
         it: 'È uno dei vicedirettori del campo di lavoro di Udon, un gran mangione che considera suo il magazzino del cibo. Ha le gambe fuse con la mascella inferiore di un enorme ippopotamo che fa di testa sua e a volte chiude la bocca mentre lui sta ancora parlando. I prigionieri che lo sfidano vengono inghiottiti e puniti là dentro, in quella che le sue guardie chiamano la sua stanza del massacro.',
         en: 'He is one of the vice wardens of the Udon labour camp, a big eater who takes the camp’s food store for his own. His legs are fused into the lower jaw of a huge hippo that has a will of its own and sometimes shuts its mouth while he is still talking. Prisoners who cross him are swallowed and punished inside it, in what his guards call his slaughter room.',
       },
-      status: [{ episode: 919, value: 'alive' }],
+      status: [{ episode: 919, chapter: 926, value: 'alive' }],
       affiliation: [
         {
           episode: 919,
+          chapter: 926,
           value: {
             it: 'Pirati delle Cento Bestie, Headliner, vicedirettore del campo di lavoro di Udon',
             en: 'Beasts Pirates, Headliner, vice warden of the Udon labour camp',
@@ -1932,10 +1942,11 @@ export const wano: OnePieceSaga = {
         it: 'È un Gifter, una delle guardie del campo di lavoro di Udon, con il lungo collo e la testa di un alpaca al posto dei suoi. Interroga i prigionieri sputando loro addosso, e il suo sputo puzza. A chi gli risponde ricorda le regole del campo: alla prima offesa si perdono le braccia, alla seconda le gambe, alla terza la vita.',
         en: 'He is a Gifter, one of the guards of the Udon labour camp, with the long neck and head of an alpaca in place of his own. He questions prisoners by spitting on them, and his spit stinks. Anyone who talks back hears the camp’s rules from him: a first offence costs the arms, a second the legs, a third the prisoner’s life.',
       },
-      status: [{ episode: 929, value: 'alive' }],
+      status: [{ episode: 929, chapter: 934, value: 'alive' }],
       affiliation: [
         {
           episode: 929,
+          chapter: 934,
           value: {
             it: 'Pirati delle Cento Bestie, Gifter, guardia del campo di lavoro di Udon',
             en: 'Beasts Pirates, Gifter, guard of the Udon labour camp',
@@ -2058,10 +2069,11 @@ export const wano: OnePieceSaga = {
         it: 'È uno dei ninja che sorvegliano il castello dello shogun, e quando la nuova geisha Orobi viene sorpresa dove non dovrebbe essere la cerca per tutto il banchetto. Mentre Orochi, diventato un serpente, stringe l’oiran tra le fauci, gli ospiti lo supplicano di fermare il suo padrone; lui risponde che lo shogun è libero di fare ciò che vuole e che conta di più l’intruso. Poi uno scheletro che attraversa i muri mette in fuga i suoi compagni, e una mano gigante fatta di braccia spazza via i ninja.',
         en: 'He is one of the ninja who guard the shogun’s castle, and once the new geisha Orobi is caught where she should not be he hunts her through the banquet. While Orochi, turned into a serpent, holds the oiran in his jaws, the guests beg him to stop his master; he answers that the shogun is free to do as he likes and that the invader matters more. Then a skeleton that floats through the walls sends his comrades running, and a giant hand made of arms sweeps the ninja aside.',
       },
-      status: [{ episode: 928, value: 'alive' }],
+      status: [{ episode: 928, chapter: 933, value: 'alive' }],
       affiliation: [
         {
           episode: 928,
+          chapter: 933,
           value: {
             it: 'Oniwabanshu di Orochi, ninja',
             en: 'Orochi Oniwabanshu, ninja',
@@ -2105,10 +2117,11 @@ export const wano: OnePieceSaga = {
         it: 'È uno dei ninja che mettono alle strette la nuova geisha in una stanza del castello dello shogun, e uno di quelli che si sparpagliano per il banchetto a cercarla quando lei svanisce. Combatte con gli shuriken e si sposta in groppa a un pesce gatto gigante che cammina sulla terraferma. Quando uno scheletro fluttuante insegue lui e Fujin per i corridoi, scappa urlando che i gashadokuro esistono davvero.',
         en: 'He is one of the ninja who corner the new geisha in a back room of the shogun’s castle, and one of those who scatter through the banquet to find her when she vanishes. He fights with shuriken and gets about on a giant catfish that moves on land. When a floating skeleton comes after him and Fujin in the corridors, he runs, screaming that the gashadokuro are real.',
       },
-      status: [{ episode: 928, value: 'alive' }],
+      status: [{ episode: 928, chapter: 933, value: 'alive' }],
       affiliation: [
         {
           episode: 928,
+          chapter: 933,
           value: {
             it: 'Oniwabanshu di Orochi, ninja',
             en: 'Orochi Oniwabanshu, ninja',
@@ -2152,10 +2165,11 @@ export const wano: OnePieceSaga = {
         it: 'È uno dei ninja che mettono alle strette la nuova geisha nel castello dello shogun e poi si sparpagliano per il banchetto a cercarla di nuovo. Lavora in coppia con Raijin e, come lui, va in groppa a un pesce gatto gigante che cammina sulla terraferma. Basta uno scheletro che fluttua nei corridoi perché i due tornino di corsa nella sala urlando che i gashadokuro esistono davvero.',
         en: 'He is one of the ninja who corner the new geisha in the shogun’s castle and then scatter through the banquet to find her again. He works in a pair with Raijin and, like him, rides a giant catfish that moves on land. A skeleton floating in the corridors is enough to send the two of them running back into the hall, shouting that the gashadokuro are real.',
       },
-      status: [{ episode: 928, value: 'alive' }],
+      status: [{ episode: 928, chapter: 933, value: 'alive' }],
       affiliation: [
         {
           episode: 928,
+          chapter: 933,
           value: {
             it: 'Oniwabanshu di Orochi, ninja',
             en: 'Orochi Oniwabanshu, ninja',
@@ -2183,10 +2197,11 @@ export const wano: OnePieceSaga = {
         it: 'Comandava il Mimawarigumi, la squadra di samurai che pattugliava la capitale per lo shogun, e quando Kaido ha decapitato Orochi ha offerto all’Imperatore l’intera forza dei samurai di Wano pur di non morire con il suo signore. A Onigashima lui e i suoi uomini combattono dalla parte dei Pirati delle Cento Bestie contro i samurai venuti all’assalto, mentre il virus Ice Oni contagia entrambi gli schieramenti. Quando Hyogoro torna a essere lo spadaccino di un tempo, il Mimawarigumi lo sfida, e un solo colpo lascia a terra anche il loro capitano.',
         en: 'He commanded the Mimawarigumi, the samurai squad that patrolled the capital for the shogun, and when Kaido beheaded Orochi he offered the Emperor the whole samurai force of Wano rather than die with his lord. On Onigashima he and his men fight on the Beasts Pirates’ side against the samurai of the raid, while the Ice Oni virus spreads through both sides. When Hyogoro becomes the swordsman he used to be, the Mimawarigumi challenge him, and a single stroke leaves their captain on the floor with the rest.',
       },
-      status: [{ episode: 1023, value: 'alive' }],
+      status: [{ episode: 1023, chapter: 1006, value: 'alive' }],
       affiliation: [
         {
           episode: 1023,
+          chapter: 1006,
           value: {
             it: 'Pirati delle Cento Bestie; un tempo capitano del Mimawarigumi di Orochi',
             en: 'Beasts Pirates; once captain of Orochi’s Mimawarigumi',
@@ -2270,11 +2285,11 @@ export const wano: OnePieceSaga = {
         en: 'He grows up alone on the streets of the Flower Capital, cheating shopkeepers out of a coin at a time and keeping an ear on the yakuza families. He is a friend of Kin’emon’s, and warns him in time when a stolen white boar is about to bring its giant parent down on the city. He is one of the nine samurai who served Oden, and since his lord’s death nobody knows what has become of him.',
       },
       status: [
-        { episode: 960, value: 'unknown' },
+        { episode: 960, chapter: 960, value: 'unknown' },
         { episode: 976, chapter: 973, value: 'alive' },
       ],
       affiliation: [
-        { episode: 960, value: RED_SCABBARDS },
+        { episode: 960, chapter: 962, value: RED_SCABBARDS },
         {
           episode: 976,
           chapter: 973,
@@ -2305,7 +2320,7 @@ export const wano: OnePieceSaga = {
         en: 'He rules Wano from the castle in the Flower Capital while his heir, Oden, shames the family at every turn. After hearing a scribe list everything Oden has done since before his first birthday, he wants no more commentary and sends his son a notice of disavowal. It is he who later gives Oden the title of daimyo of Kuri, once his son has tamed that lawless land.',
       },
       status: [
-        { episode: 960, value: 'unknown' },
+        { episode: 960, chapter: 960, value: 'unknown' },
         // Episode 965 adapts chapter 965: news of his death spreads.
         { episode: 965, chapter: 965, value: 'presumed-dead' },
         // Episode 1080 adapts chapter 1053: Hitetsu says he is Sukiyaki.
@@ -2314,6 +2329,7 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 960,
+          chapter: 960,
           value: {
             it: 'Famiglia Kozuki, ex shogun del Paese di Wano',
             en: 'Kozuki family, former shogun of Wano',

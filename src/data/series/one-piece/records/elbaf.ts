@@ -688,10 +688,11 @@ export const elbaf: OnePieceSaga = {
         it: 'È il martello da guerra di Loki, un maglio enorme che sta accanto al principe incatenato fin dalla prima volta che Rufy lo trova. Appena gli resta una sola manetta, Loki si rimette in piedi con il martello in mano. Hajrudin, arrivato troppo tardi, lo supplica di lasciarlo andare.',
         en: 'It is Loki’s warhammer, an enormous maul that has stood beside the chained prince since the first time Luffy found him. As soon as only one cuff is left on him, Loki gets to his feet with it in hand. Hajrudin, arriving too late, begs him to let it go.',
       },
-      status: [{ episode: 1171, value: 'alive' }],
+      status: [{ episode: 1171, chapter: 1141, value: 'alive' }],
       affiliation: [
         {
           episode: 1171,
+          chapter: 1141,
           value: { it: 'Martello da guerra di Loki', en: 'Loki’s warhammer' },
         },
       ],
@@ -707,9 +708,13 @@ export const elbaf: OnePieceSaga = {
         it: 'È il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Guerrieri Giganti e che ora bada ai bambini. I bambini hanno sentito dire che un tempo era un guerriero, ed è vero. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
         en: 'He is the principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now looks after the children. The children have heard that he was once a warrior, and it is true. When a giant serpent tears into the school he charges it with his hammer and has the horn sounded across the country.',
       },
-      status: [{ episode: 1172, value: 'alive' }],
+      status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
       affiliation: [
-        { episode: 1172, value: WALRUS_SCHOOL('preside', 'principal') },
+        {
+          episode: 1172,
+          chapter: 1142,
+          value: WALRUS_SCHOOL('preside', 'principal'),
+        },
       ],
       origin: [
         { episode: 1172, chapter: 1142, place: 'elbaf-island', value: ELBAF },
@@ -725,10 +730,11 @@ export const elbaf: OnePieceSaga = {
         it: 'Alla Scuola Walrus insegna ginnastica. Dopo che un serpente gigante attacca la scuola lo trovano gravemente ferito, e quando gli chiedono cosa sia successo parla solo degli alunni. È lui ad avvertire Sauro di non toccare i bambini che camminano nel sonno verso la spiaggia.',
         en: 'At the Walrus School he teaches gym. After a giant serpent attacks the school he is found badly hurt, and when asked what happened he talks only about the pupils. It is he who warns Saul not to touch the children sleepwalking toward the beach.',
       },
-      status: [{ episode: 1172, value: 'alive' }],
+      status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
       affiliation: [
         {
           episode: 1172,
+          chapter: 1142,
           value: WALRUS_SCHOOL('insegnante di ginnastica', 'gym teacher'),
         },
       ],
@@ -745,10 +751,11 @@ export const elbaf: OnePieceSaga = {
         it: 'Insegna matematica alla Scuola Walrus, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere nel Mondo Sotterraneo, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
         en: 'He teaches maths at the Walrus School, alongside the other teachers the crew meets among the tree’s branches. He is the one who raises the alarm in the staff room: a giant serpent that should live in the Underworld is tearing the school apart. His colleagues ask who will protect the children while the chiefs are called.',
       },
-      status: [{ episode: 1172, value: 'alive' }],
+      status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
       affiliation: [
         {
           episode: 1172,
+          chapter: 1142,
           value: WALRUS_SCHOOL('insegnante di matematica', 'maths teacher'),
         },
       ],

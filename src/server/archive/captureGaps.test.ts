@@ -310,7 +310,7 @@ describe('Zoro at Shells Town', () => {
   // where Luffy brings back his swords: chapter 6, episode 3.
   it('opens imprisoned and is freed at 3/6', () => {
     expect(statusOf('roronoa-zoro').slice(0, 2)).toStrictEqual([
-      ['imprisoned', 2, 4, 'both'],
+      ['imprisoned', 2, 3, 'both'],
       ['alive', 3, 6, 'both'],
     ])
   })

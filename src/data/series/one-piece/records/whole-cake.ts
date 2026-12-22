@@ -930,7 +930,7 @@ export const wholeCake: OnePieceSaga = {
         it: 'Lui e i suoi uomini sfondano il cancello del ducato dei mink e pretendono la consegna di un ninja di Wano. I mink rispondono che non lo conoscono. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. Quando i mink gli propongono di parlare con il duca, rifiuta e ordina un altro assalto.',
         en: 'He and his men break through the gate of the mink dukedom and demand that a ninja from Wano be handed over. The minks answer that they do not know him. Jack knocks buildings down with his trunk and sends his soldiers in. When the minks suggest that he talk to the duke, he refuses and orders another attack.',
       },
-      status: [{ episode: 757, value: 'alive' }],
+      status: [{ episode: 757, chapter: 809, value: 'alive' }],
       affiliation: [
         {
           episode: 757,
@@ -981,8 +981,8 @@ export const wholeCake: OnePieceSaga = {
       },
       // Seen unnamed at 753, named at 754; she is first shown as one of the
       // duke's musketeers at 758.
-      status: [{ episode: 754, value: 'alive' }],
-      affiliation: [{ episode: 758, value: MOKOMO_MUSKETEERS }],
+      status: [{ episode: 754, chapter: 806, value: 'alive' }],
+      affiliation: [{ episode: 758, chapter: 809, value: MOKOMO_MUSKETEERS }],
       origin: [{ episode: 754, chapter: 806, place: 'zou', value: ZOU }],
     },
     'carrot': {
@@ -1026,7 +1026,7 @@ export const wholeCake: OnePieceSaga = {
       ],
       affiliation: [
         // Dated at 758, where the musketeers are first shown.
-        { episode: 758, value: MOKOMO_MUSKETEERS },
+        { episode: 758, chapter: 809, value: MOKOMO_MUSKETEERS },
         // Appointed in ch 1056 / ep 1083.
         {
           episode: 1083,
@@ -1065,10 +1065,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'È il sovrano del giorno del Ducato di Mokomo, e la notte spetta a un altro sovrano. Si è svegliato dal coma dopo l’assalto e riceve i Cappello di Paglia a letto, fasciato e avvolto in una veste, per ringraziarli di aver salvato il suo paese. Wanda lo chiama il guerriero più forte del paese, e quando Rufy gli dice che sembra fortissimo lui risponde che chi è stato sconfitto non merita quella parola.',
         en: 'He is the ruler of the day of the Mokomo Dukedom, and another ruler holds the night. He woke from a coma after the raid and receives the Straw Hats in his sickbed, bandaged and wrapped in a robe, to thank them for saving his country. Wanda calls him the strongest warrior in the country, and when Luffy says he looks very strong he answers that a man who was beaten has no right to the word.',
       },
-      status: [{ episode: 758, value: 'alive' }],
+      status: [{ episode: 758, chapter: 808, value: 'alive' }],
       affiliation: [
         {
           episode: 758,
+          chapter: 808,
           value: {
             it: 'Ducato di Mokomo, sovrano del giorno',
             en: 'Mokomo Dukedom, ruler of the day',
@@ -1266,10 +1267,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'È la ventinovesima figlia di Big Mom, una sirena squalo martello sposata con Aladin dei Pirati del Sole. Sorprende i pirati a parlare di lei e chiede se lo stanno facendo alle sue spalle. Se la madre si arrabbia, dice ad Aladin, lei sceglierà lui e partirà con lui. Ma avverte che chi ha voluto lasciare la ciurma della madre è morto, tutti quanti.',
         en: 'She is Big Mom’s 29th daughter, a hammerhead shark mermaid married to Aladine of the Sun Pirates. She catches the pirates talking about her and asks whether they are doing it behind her back. If her mother gets angry, she tells Aladine, she will choose him and leave with him. But she warns that everyone who wished to leave her mother’s crew is dead.',
       },
-      status: [{ episode: 790, value: 'alive' }],
+      status: [{ episode: 790, chapter: 830, value: 'alive' }],
       affiliation: [
         {
           episode: 790,
+          chapter: 830,
           value: {
             it: 'Pirati del Sole, moglie di Aladin; figlia di Big Mom',
             en: 'Sun Pirates, Aladine’s wife; Big Mom’s daughter',
@@ -1374,10 +1376,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'È il figlio più grande della famiglia e si comporta come tale, con il cilindro in testa e un grosso bastone di caramella che lecca spesso. Governa l’isola delle caramelle e trasforma in caramella quello che vuole: con le caramelle ha costruito un laboratorio intero.',
         en: 'He is the eldest child of the house and behaves like it, a top hat on his head and a big candy cane he often licks. He governs the candy island and turns what he likes into candy: he has built an entire laboratory with it.',
       },
-      status: [{ episode: 795, value: 'alive' }],
+      status: [{ episode: 795, chapter: 834, value: 'alive' }],
       affiliation: [
         {
           episode: 795,
+          chapter: 837,
           factions: ['big-mom-pirates'],
           value: {
             it: 'Pirati di Big Mom, ministro delle caramelle',
@@ -1398,14 +1401,19 @@ export const wholeCake: OnePieceSaga = {
         en: 'He is Big Mom’s tenth son, one of the three Sweet Commanders of her crew and her minister of biscuits.',
       },
       status: [
-        { episode: 796, value: 'alive' },
+        { episode: 796, chapter: 835, value: 'alive' },
         // Episode 1093 shows Kuzan freezing Cracker. The
         // cover story names Kuzan and Van Augur as the raiders in chapter
         // 1064 (#2136); the story never thaws him.
         { episode: 1093, chapter: 1064, value: 'unknown' },
       ],
       affiliation: [
-        { episode: 796, factions: ['big-mom-pirates'], value: SWEET_COMMANDER },
+        {
+          episode: 796,
+          chapter: 835,
+          factions: ['big-mom-pirates'],
+          value: SWEET_COMMANDER,
+        },
       ],
       origin: [{ episode: 796, value: TOTTO_LAND }],
       epithet: [
@@ -1483,7 +1491,7 @@ export const wholeCake: OnePieceSaga = {
         en: 'In the underworld they call her the queen of the pleasure district, and the title gets her an invitation to the Tea Party with the other bosses of the underworld. She arrives in a salmon dress and a sunhat with a flower on it, a pink handbag on her arm. When two of the other guests start trading insults outside the chateau she tells them to stop being so small-minded, and in the lounge she takes a cup of the juice Smoothie squeezes out of a giraffe.',
       },
       status: [
-        { episode: 830, value: 'alive' },
+        { episode: 830, chapter: 860, value: 'alive' },
         // Episode 1155 adapts chapter 1125: back on the CP0 ship, Lucci says
         // he killed Stussy; the story does not show what became of her.
         { episode: 1155, chapter: 1125, value: 'unknown' },
@@ -1491,6 +1499,7 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 830,
+          chapter: 860,
           value: {
             it: 'Malavita, regina del quartiere dei piaceri',
             en: 'Underworld, queen of the pleasure district',
@@ -1531,10 +1540,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'Ha la testa e le ali di un albatro e dirige il giornale che stampa le notizie di tutto il mondo. Arriva al Tea Party insieme ai pezzi grossi della malavita, con un cilindro blu ornato da una piuma a righe e un mantello scuro. Già davanti al castello è eccitato: queste nozze, dice, sono una grande notizia.',
         en: 'He has the head and the wings of an albatross and runs the paper that prints the world’s news. He comes to the Tea Party with the bosses of the underworld, in a blue top hat with a striped feather and a dark cape. He is excited before he is even inside: this marriage, he says, is big news.',
       },
-      status: [{ episode: 830, value: 'alive' }],
+      status: [{ episode: 830, chapter: 860, value: 'alive' }],
       affiliation: [
         {
           episode: 830,
+          chapter: 860,
           factions: ['independent'],
           value: {
             it: 'World Economy News Paper, presidente',
@@ -1697,10 +1707,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'Incinta, si oppone al marito che vuole fare dei figli delle macchine per uccidere senza emozioni, e per fermarlo prende un farmaco potente. Il piano riesce lo stesso, e lei si indebolisce sempre di più per gli effetti del farmaco. Dal letto mostra alla figlia il pranzo che Sanji ha cucinato per lei e lo chiama il bambino migliore del mondo, poco prima di morire.',
         en: 'Pregnant, she stands against her husband’s plan to turn their sons into killing machines without feelings, and takes a powerful drug to stop it. The plan works anyway, and the drug’s after-effects leave her weaker and weaker. From her bed she shows her daughter the meal Sanji cooked for her and calls him the greatest kid in the world, shortly before she dies.',
       },
-      status: [{ episode: 819, value: 'deceased' }],
+      status: [{ episode: 819, chapter: 852, value: 'deceased' }],
       affiliation: [
         {
           episode: 819,
+          chapter: 852,
           value: { it: 'Regno di Germa, regina', en: 'Germa Kingdom, queen' },
         },
       ],
@@ -1715,7 +1726,7 @@ export const wholeCake: OnePieceSaga = {
       },
       // Named and captioned at 795 (chapter 834); the likeness to Lola and
       // Pound's wish to see her are 797.
-      status: [{ episode: 795, value: 'alive' }],
+      status: [{ episode: 795, chapter: 834, value: 'alive' }],
       affiliation: [
         {
           episode: 795,
@@ -1736,9 +1747,14 @@ export const wholeCake: OnePieceSaga = {
         it: 'È una delle tre Sweet Commander, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Una donna la implora di avere pietà, e lei la strizza finché non resta più niente. Chiede perché serva proprio lei a sorvegliare i Poneglyph, ma è disposta a farlo lo stesso.',
         en: 'She is one of the three Sweet Commanders, the minister of juice and the 14th daughter of the Charlotte family. When a woman begs for mercy, Smoothie wrings her until nothing is left. She asks why she is needed to guard the Poneglyphs, but she is willing to do it all the same.',
       },
-      status: [{ episode: 812, value: 'alive' }],
+      status: [{ episode: 812, chapter: 854, value: 'alive' }],
       affiliation: [
-        { episode: 812, factions: ['big-mom-pirates'], value: SWEET_COMMANDER },
+        {
+          episode: 812,
+          chapter: 854,
+          factions: ['big-mom-pirates'],
+          value: SWEET_COMMANDER,
+        },
       ],
       origin: [{ episode: 812, value: TOTTO_LAND }],
       devilFruit: [{ episode: 812, value: ['wring-wring-fruit'] }],
@@ -1842,7 +1858,7 @@ export const wholeCake: OnePieceSaga = {
         en: 'In the memory she is a wandering nun who stops the Navy as it is about to execute some captured giants, and the giants of Elbaph respect her for it. On the island she opens an orphanage that takes in children of any race with nowhere else to go, and they all call her Mother. When little Linlin, abandoned by her parents, hurts the others, she forgives her every time and says she is a kind girl.',
       },
       status: [
-        { episode: 836, value: 'alive' },
+        { episode: 836, chapter: 866, value: 'alive' },
         // Only scraps of her clothes are left at 837 (chapter 867), and her
         // fruit's power has passed to Linlin at 838 (chapter 868).
         { episode: 837, chapter: 867, value: 'missing' },
@@ -1851,6 +1867,7 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 836,
+          chapter: 866,
           factions: ['independent'],
           value: {
             it: 'Casa delle Pecore, Mamma Carmel',
@@ -1873,10 +1890,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'Nel ricordo è una bambina gigante del villaggio di Erbaf, e la piccola Linlin le corre dietro come dietro a un’amica. È lei a spiegarle che sull’isola si digiuna dodici giorni prima della festa del solstizio d’inverno, e a descriverle la semla finché a tutte e due non viene l’acquolina. Il settimo giorno di digiuno corre in preda al panico da Mamma Carmel.',
         en: 'In the memory she is a giant girl from the village on Elbaph, and little Linlin runs after her as after a friend. She is the one who explains that the island fasts for twelve days before the Winter Solstice Festival, and who describes semla until both of them are drooling. On the seventh day of the fast she runs to Mother Carmel in a panic.',
       },
-      status: [{ episode: 836, value: 'alive' }],
+      status: [{ episode: 836, chapter: 866, value: 'alive' }],
       affiliation: [
         {
           episode: 1161,
+          chapter: 1131,
           value: {
             it: 'Nuovi Pirati Guerrieri Giganti, medico',
             en: 'New Giant Warrior Pirates, doctor',
@@ -1899,9 +1917,13 @@ export const wholeCake: OnePieceSaga = {
         it: 'Nel ricordo è uno dei due vecchi capitani che i giganti di Erbaf trattano da eroi, alto il doppio di chiunque altro e con una barba che gli copre quasi tutto il corpo. Ai giovani ricorda che il commercio al posto del saccheggio, come predica Carmel, va benissimo, ma i giganti non devono mai dimenticare di essere guerrieri. Poi viene con il vecchio compagno a prendere gli orfani della Casa delle Pecore per mangiare la semla prima del digiuno.',
         en: 'In the memory he is one of the two old captains the giants of Elbaph treat as heroes, twice as tall as anyone else, with a beard that covers nearly his whole body. He tells the young that trade over plunder, as Carmel preaches, is all very well, but giants must never forget they are warriors. Then he comes with his old comrade to fetch the Sheep’s House orphans for semla before the fast.',
       },
-      status: [{ episode: 836, value: 'alive' }],
+      status: [{ episode: 836, chapter: 866, value: 'alive' }],
       affiliation: [
-        { episode: 836, value: { it: 'Erbaf, anziano', en: 'Elbaph, elder' } },
+        {
+          episode: 836,
+          chapter: 866,
+          value: { it: 'Erbaf, anziano', en: 'Elbaph, elder' },
+        },
       ],
       origin: [
         {
@@ -2229,10 +2251,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'È una vecchietta minuscola con gli occhiali da sole e il cappello verde, e dice al figlio, un membro della Flotta dei Sette, che lui è l’unico vero figlio di Barbabianca e lei la donna che Barbabianca amava. Per provarlo gli mostra una foto del vecchio, lo sgrida e lo perdona nello stesso momento. La vendetta per lei è tempo perso, perché non rende nemmeno un berry, mentre la fortuna di un Imperatore morto aspetta il suo legittimo erede.',
         en: 'She is a tiny old woman in sunglasses and a green hat, and she tells her son, a Warlord, that he is the one true son of Whitebeard and she the woman Whitebeard loved. She holds up a picture of the old man to prove it, and scolds her boy and forgives him in the same breath. Revenge, to her, is a waste of time, since it earns not a single berry, while a dead Emperor’s fortune is waiting for its rightful heir.',
       },
-      status: [{ episode: 752, value: 'alive' }],
+      status: [{ episode: 752, chapter: 802, value: 'alive' }],
       affiliation: [
         {
           episode: 752,
+          chapter: 802,
           value: {
             it: 'Al seguito del figlio, Edward Weeble',
             en: 'At the side of her son, Edward Weevil',
@@ -2258,8 +2281,8 @@ export const wholeCake: OnePieceSaga = {
         it: 'L’intero paese dei mink viaggia sulla sua schiena, foresta e città comprese, e cammina sul mare da mille anni. Due volte al giorno si spruzza addosso acqua di mare, e l’ondata che si abbatte sul paese viene filtrata nel cuore della città e passa negli acquedotti come acqua da bere per tutta la nazione. I pesci che cadono con l’acqua sfamano i mink, e la loro foresta e la loro città sono fatte per reggere il diluvio.',
         en: 'The whole country of the minks rides on its back, forest and city alike, and it has been walking the sea for a thousand years. Twice a day it sprays seawater over itself, and the flood that crashes down is filtered at the heart of the city into aqueducts that carry drinking water to the whole nation. The fish that fall with the water keep the minks fed, and their forest and town are built to take the downpour.',
       },
-      status: [{ episode: 755, value: 'alive' }],
-      affiliation: [{ episode: 755, value: ZOU }],
+      status: [{ episode: 755, chapter: 806, value: 'alive' }],
+      affiliation: [{ episode: 755, chapter: 806, value: ZOU }],
     },
     'shishilian': {
       relationships: wholeCakeRelationships.shishilian,
@@ -2272,10 +2295,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'È il capitano dei Moschettieri del duca e fa ogni cosa a tutta forza. Non sopporta niente di dolce, parole comprese: butta in un burrone senza fondo i mink che ne parlano davanti a lui. Quando Wanda gli presenta i pirati che hanno salvato il suo paese, si inchina subito e li ringrazia. Poi li fa entrare dal duca.',
         en: 'He is captain of the duke’s Musketeers and does everything at full power. He cannot stand anything sweet, words included: he throws the minks who talk of it in front of him into a bottomless ravine. When Wanda presents the pirates who saved his country, he bows at once and thanks them. Then he shows them in to the duke.',
       },
-      status: [{ episode: 758, value: 'alive' }],
+      status: [{ episode: 758, chapter: 808, value: 'alive' }],
       affiliation: [
         {
           episode: 758,
+          chapter: 808,
           value: {
             it: 'Ducato di Mokomo, capitano dei Moschettieri di Cane-tempesta',
             en: 'Mokomo Dukedom, Inuarashi Musketeers captain',
@@ -2318,13 +2342,14 @@ export const wholeCake: OnePieceSaga = {
         en: 'He has buried himself up to the neck in the Seducing Woods because he likes it there, and asks everyone who runs past him for apple juice. He knows how Totto Land works because he was once married to Linlin, who threw him out as soon as their two daughters were born. He wants no part in anybody’s fight: all he wants is to see his daughters again and tell them congratulations.',
       },
       status: [
-        { episode: 797, value: 'alive' },
+        { episode: 797, chapter: 836, value: 'alive' },
         // Episode 861 adapts chapter 887: Oven strikes him from behind.
         { episode: 861, chapter: 887, value: 'unknown' },
       ],
       affiliation: [
         {
           episode: 797,
+          chapter: 836,
           value: {
             it: 'Ex marito di Big Mom; padre di Laura',
             en: 'Big Mom’s ex-husband; Lola’s father',
@@ -2409,10 +2434,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'È la figlia maggiore di Big Mom e la ministra della frutta di Totto Land, e al tea party per le nozze di una sorella siede con il resto della famiglia. Dall’alto del muro, uno degli uomini di Bege la nomina subito dopo il primogenito, tra i fratelli e le sorelle che definisce mostri a non finire. Rassicuranti finché stanno dalla tua parte, dice, da far gelare il sangue se diventano nemici.',
         en: 'She is Big Mom’s eldest daughter and the minister of fruit of Totto Land, and at the tea party for a sister’s wedding she sits with the rest of the family. From the top of the wall one of Bege’s men names her right after the eldest son, among the brothers and sisters he calls more monsters than he can count. Reassuring while they are on your side, he says, and chilling once they are enemies.',
       },
-      status: [{ episode: 831, value: 'unknown' }],
+      status: [{ episode: 831, chapter: 861, value: 'unknown' }],
       affiliation: [
         {
           episode: 831,
+          chapter: 867,
           value: {
             it: 'Pirati di Big Mom, ministra della frutta',
             en: 'Big Mom Pirates, minister of fruit',
@@ -2472,10 +2498,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'È un coniglio con il mantello e un cappello piumato, e attraversa la Foresta della Seduzione in sella a una gru così in fretta da cogliere di sorpresa gli intrusi. Mena una lancia a doppia lama e, quando la sua cavalcatura viene abbattuta, la scaglia dietro a chi scappa. Carrot, che lo affronta corpo a corpo, si accorge che non è un mink: non sa usare l’elettro.',
         en: 'He is a rabbit in a cape and a feathered hat, and he rides a crane through the Seducing Woods fast enough to take intruders by surprise. He swings a double-bladed spear and, when his mount is brought down, throws it after whoever is running. Carrot, who fights him hand to hand, notices that he is no mink: he cannot use electro.',
       },
-      status: [{ episode: 792, value: 'alive' }],
+      status: [{ episode: 792, chapter: 832, value: 'alive' }],
       affiliation: [
         {
           episode: 792,
+          chapter: 832,
           value: { it: 'Pirati di Big Mom', en: 'Big Mom Pirates' },
         },
       ],
@@ -2611,13 +2638,14 @@ export const wholeCake: OnePieceSaga = {
         en: 'He is the pink bicorne Big Mom wears on her head, a hat with eyes and a mouth, and he talks like the rest of her homies. During her rampage through the city he tries to talk her out of destroying the place. When she faces an intruder in the Room of Treasure she calls him by name alongside her thundercloud and her sun, and he answers at once: “Yes, Mama.”',
       },
       status: [
-        { episode: 816, value: 'alive' },
+        { episode: 816, chapter: 853, value: 'alive' },
         // Owner ruling (#549): fate unknown after Big Mom’s fall, 1050/1077.
         { episode: 1077, chapter: 1050, value: 'unknown' },
       ],
       affiliation: [
         {
           episode: 816,
+          chapter: 853,
           value: {
             it: 'Pirati di Big Mom, homie di Big Mom',
             en: 'Big Mom Pirates, Big Mom’s homie',
@@ -2636,10 +2664,11 @@ export const wholeCake: OnePieceSaga = {
         it: 'È uno dei pezzi grossi della malavita, il re degli strozzini, e lo chiamano il Dio dell’abbondanza. Arriva al Tea Party di Big Mom con gli ultimi invitati, chiede ad alta voce perché mai sia stato invitato anche un becchino e si unisce al coro che loda la scala mobile di caramelle che li porta su. Chiude le frasi con un piccolo «nen», e varcato il cancello osserva che quel posto ha sempre un aspetto delizioso.',
         en: 'He is one of the bosses of the underworld, the Loan Shark King, and they call him the God of Fortune. He comes to Big Mom’s Tea Party with the last of the guests, asks out loud why an undertaker was invited at all, and joins the chorus praising the candy escalator that carries them up. He ends his sentences with a little “nen”, and once through the gate he remarks that the place always looks good enough to eat.',
       },
-      status: [{ episode: 830, value: 'alive' }],
+      status: [{ episode: 830, chapter: 860, value: 'alive' }],
       affiliation: [
         {
           episode: 830,
+          chapter: 860,
           value: {
             it: 'Malavita, re degli strozzini; Conglomerato Du Feld',
             en: 'Underworld, Loan Shark King; Lu Feld Conglomerate',
@@ -2662,7 +2691,7 @@ export const wholeCake: OnePieceSaga = {
         en: 'In the memory he is one of the two former captains of the Giant Warrior Pirates, a hero every giant looks up to, with a beard that falls to the ground like water. He praises the young ones who keep training as warriors, and comes to the Sheep’s House with his old comrade to fetch the children for semla before the fast. At the feast it is he who leads the village in thanking the sun for its children.',
       },
       status: [
-        { episode: 836, value: 'unknown' },
+        { episode: 836, chapter: 866, value: 'unknown' },
         // Episode 837 adapts chapter 867: young Linlin deals him the fatal
         // blow.
         { episode: 837, chapter: 867, value: 'deceased' },
@@ -2670,6 +2699,7 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 836,
+          chapter: 866,
           value: {
             it: 'Pirati Guerrieri Giganti, ex capitano; Erbaf',
             en: 'Giant Warrior Pirates, former co-captain; Elbaph',

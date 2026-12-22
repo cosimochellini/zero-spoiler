@@ -128,7 +128,9 @@ describe('the facts a bookmark reaches', () => {
       expect(factsOf(lucci, ep(232, locale))).toMatchObject({
         affiliation: foreman,
       })
-      expect(factsOf(lucci, chapter(326))).not.toHaveProperty('affiliation')
+      expect(factsOf(lucci, chapter(326))).toMatchObject({
+        affiliation: 'Galley-La Company',
+      })
       expect(factsOf(lucci, chapter(327))).toMatchObject({
         affiliation: foreman,
       })

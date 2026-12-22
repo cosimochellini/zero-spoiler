@@ -1129,7 +1129,7 @@ export const alabasta: OnePieceSaga = {
         en: 'He stands as tall as a tower, carries a round shield and a sword, and calls himself the strongest warrior of Elbaph. On Little Garden he invites Luffy and Vivi to his home. For a hundred years, every time the volcano at the centre of the island erupts, he has duelled another giant, and neither has won yet.',
       },
       status: [
-        { episode: 71, value: 'alive' },
+        { episode: 71, chapter: 116, value: 'alive' },
         // Episode 73 adapts chapter 120: Brogy's blow to the chest fells him
         // and he lies still as if dead.
         { episode: 73, chapter: 120, value: 'presumed-dead' },
@@ -1140,6 +1140,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 71,
+          chapter: 118,
           value: {
             it: 'Pirati Guerrieri Giganti, co-capitano',
             en: 'Giant Warrior Pirates, co-captain',
@@ -1171,7 +1172,7 @@ export const alabasta: OnePieceSaga = {
         en: 'He has a beard shaped like an axe blade, fights with an enormous axe and calls himself the strongest warrior of Elbaph. At his home he roasts dinosaur meat for his guests. Every time the volcano erupts he faces the same opponent, as he has for a hundred years.',
       },
       status: [
-        { episode: 71, value: 'alive' },
+        { episode: 71, chapter: 116, value: 'alive' },
         // Episode 73 adapts chapter 120, where Mr. 3 locks his feet in wax and
         // pins him to the ground (#2144).
         { episode: 73, chapter: 120, value: 'captured' },
@@ -1183,6 +1184,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 71,
+          chapter: 118,
           value: {
             it: 'Pirati Guerrieri Giganti, co-capitano',
             en: 'Giant Warrior Pirates, co-captain',
@@ -1378,13 +1380,13 @@ export const alabasta: OnePieceSaga = {
         en: 'The Marines have caught him and keep him tied to the mast of Smoker’s ship. He swears he has never heard of any organisation, or of anyone called Mr. 0. Smoker, who believes none of it, bluffs that orders were found in his pocket, and he gives himself away.',
       },
       status: [
-        { episode: 79, value: 'captured' },
+        { episode: 79, chapter: 130, value: 'captured' },
         // Episode 95 adapts chapter 159: he was done in while tied up on the
         // ship.
         { episode: 95, chapter: 159, value: 'deceased' },
       ],
       affiliation: [
-        { episode: 79, value: BW },
+        { episode: 79, chapter: 130, value: BW },
         { episode: 91, value: BW_FRONTIER },
       ],
     },
@@ -1440,7 +1442,7 @@ export const alabasta: OnePieceSaga = {
         en: 'He follows the doctor from the castle when she comes down the mountain to treat the sick. When a patient thrashes about in pain, he is the one who knocks him out, in place of an anaesthetic.',
       },
       status: [
-        { episode: 83, value: 'alive' },
+        { episode: 83, chapter: 134, value: 'alive' },
         // Episode 344 adapts chapter 451: struck down in the doctor’s house,
         // he lies in a coffin the zombies carry off (#2312).
         { episode: 344, chapter: 451, value: 'captured' },
@@ -1461,6 +1463,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 83,
+          chapter: 136,
           factions: ['independent'],
           value: {
             it: 'Assistente della dottoressa Kureha',
@@ -1631,7 +1634,7 @@ export const alabasta: OnePieceSaga = {
         en: 'In Alabasta he stops the pirates who raid the towns on the coast, and the people call out his name. In secret he runs Baroque Works, a network of code-named agents who have never seen his face. Swords do not hurt him, and the pirates who face him are left dried out in the sand.',
       },
       status: [
-        { episode: 92, value: 'alive' },
+        { episode: 92, chapter: 155, value: 'alive' },
         // Episode 127 adapts chapter 211, where Tashigi arrests him.
         { episode: 127, chapter: 211, value: 'imprisoned' },
         // Episode 451 adapts chapter 548: the escapees sail out through the
@@ -1641,6 +1644,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 92,
+          chapter: 155,
           factions: ['warlords', 'baroque-works'],
           value: {
             it: 'Flotta dei Sette; Baroque Works, capo',
@@ -1693,7 +1697,7 @@ export const alabasta: OnePieceSaga = {
         en: 'From the royal palace he rules a desert country where a rebellion has broken out. When Crocodile beats the pirates raiding a port town, he says the country owes him its thanks. His daughter has left with Igaram to infiltrate Baroque Works.',
       },
       status: [
-        { episode: 93, value: 'alive' },
+        { episode: 93, chapter: 160, value: 'alive' },
         // Episode 107 adapts chapter 172 (page 8), where Mr. 4 and Miss Merry
         // Christmas carry him off while Mr. 2 wears his face in Nanohana.
         { episode: 107, chapter: 172, value: 'captured' },
@@ -1707,6 +1711,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 93,
+          chapter: 160,
           value: { it: 'Re di Alabasta', en: 'King of Alabasta' },
         },
       ],
@@ -1746,7 +1751,7 @@ export const alabasta: OnePieceSaga = {
         it: 'Guida i ribelli, convinti che il re rubi la pioggia alle loro città. Da bambino era a capo di una banda di ragazzini che combattevano con mazze di legno, e quando dei banditi hanno provato a rapire la figlia del re ne ha steso uno con la sua mazza, prendendosi un taglio sopra l’occhio sinistro.',
         en: 'He leads the rebels, who believe the king has been stealing the rain from their towns. As a boy he led a gang of children who fought with wooden clubs, and when bandits tried to carry off the king’s daughter he knocked one of them down with his club and took a cut over his left eye.',
       },
-      status: [{ episode: 100, value: 'alive' }],
+      status: [{ episode: 100, chapter: 164, value: 'alive' }],
       // Ch 164 / ep 100: the boy leaves the palace to build Yuba with his
       // father, and Vivi tells Nami he leads the rebels (ch 164 p19).
       affiliation: [
@@ -1856,7 +1861,7 @@ export const alabasta: OnePieceSaga = {
         en: 'He falls asleep mid-meal and mid-sentence, and wakes as if nothing happened. His body turns to fire at will, and with one fist of fire he sinks a line of enemy ships. His captain is Whitebeard. He came to Alabasta on the trail of a man who killed one of their crewmates.',
       },
       status: [
-        { episode: 95, value: 'alive' },
+        { episode: 95, chapter: 159, value: 'alive' },
         // Episode 378 adapts chapter 486: the paper Absalom reads says he is
         // now held in Impel Down.
         // His cuffs come off at 480 (chapter 571), but he never leaves
@@ -2031,10 +2036,11 @@ export const alabasta: OnePieceSaga = {
         it: 'Yuba era la base dei ribelli finché la sabbia non l’ha sepolta, e lui è l’unico rimasto. Scava ogni giorno in cerca dell’acqua sparita tre anni fa, e all’inizio ha scambiato i viaggiatori per ribelli e li ha aggrediti. È il padre di Kosa, e tra i viaggiatori riconosce Bibi.',
         en: 'Yuba was the rebels’ base until the sand buried it, and he is the only one who stayed. He digs every day for the water that dried up three years ago, and at first took the travellers for rebels and went for them. He is Kohza’s father, and he recognises Vivi among the travellers.',
       },
-      status: [{ episode: 103, value: 'alive' }],
+      status: [{ episode: 103, chapter: 163, value: 'alive' }],
       affiliation: [
         {
           episode: 103,
+          chapter: 163,
           value: { it: 'Yuba, ultimo abitante', en: 'Yuba, its last resident' },
         },
       ],
@@ -2047,10 +2053,11 @@ export const alabasta: OnePieceSaga = {
         it: 'È un granchio corridore grande come una casa, amico di Ciglione, e viene dal deserto vicino a Rainbase. Corre di lato sulla sabbia verso Alubarna, con la ciurma sul dorso. Il nome gliel’ha dato Nami.',
         en: 'He is a Moving Crab as big as a house, a friend of Matsuge’s from the desert near Rainbase. He runs sideways over the sand towards Alubarna with the crew on his back. Nami gave him his name.',
       },
-      status: [{ episode: 111, value: 'alive' }],
+      status: [{ episode: 111, chapter: 179, value: 'alive' }],
       affiliation: [
         {
           episode: 111,
+          chapter: 179,
           value: { it: 'Amico di Ciglione', en: 'Matsuge’s friend' },
         },
       ],
@@ -2087,10 +2094,11 @@ export const alabasta: OnePieceSaga = {
         it: 'Sono quattro delle migliori guardie reali, e irrompono per salvare il loro re da Crocodile contro i suoi stessi ordini. Prima di attaccare bevono l’acqua potente, che dà cinque minuti di forza enorme e poi uccide chi l’ha bevuta. Crocodile si limita a farsi di sabbia e ad aspettare che faccia effetto.',
         en: 'They are four of the royal guard’s best, and they burst in to save their king from Crocodile against his own orders. Before they attack they drink the Hero Water, which gives five minutes of enormous strength and then kills whoever drank it. Crocodile simply turns to sand and waits for it to work.',
       },
-      status: [{ episode: 120, value: 'deceased' }],
+      status: [{ episode: 120, chapter: 196, value: 'deceased' }],
       affiliation: [
         {
           episode: 120,
+          chapter: 196,
           value: {
             it: 'Regno di Alabasta, guardia reale',
             en: 'Kingdom of Alabasta, royal guard',
@@ -2106,8 +2114,8 @@ export const alabasta: OnePieceSaga = {
         it: 'Lui e la sua compagna sono i cecchini che Crocodile ha piazzato nella torre dell’orologio, accanto a un cannone che deve sparare sulla piazza all’ora stabilita. Si veste di sette, ride mentre aspetta di accendere la miccia e spara a chiunque provi ad avvicinarsi alla torre.',
         en: 'He and his partner are the snipers Crocodile has placed in the clock tower, beside a cannon set to fire on the square at a set time. He dresses in sevens, laughs as he waits to light the fuse and shoots at anyone who comes near the tower.',
       },
-      status: [{ episode: 125, value: 'alive' }],
-      affiliation: [{ episode: 125, value: BW_FRONTIER }],
+      status: [{ episode: 125, chapter: 206, value: 'alive' }],
+      affiliation: [{ episode: 125, chapter: 206, value: BW_FRONTIER }],
     },
     'miss-fathers-day': {
       relationships: alabastaRelationships['miss-fathers-day'],
@@ -2116,8 +2124,8 @@ export const alabasta: OnePieceSaga = {
         it: 'Veste da rana, ride come una rana e porta una pistola intonata al costume. Dalla torre dell’orologio ha abbattuto in volo una guardia reale. Lei e il suo compagno contano su quest’ultima missione per ottenere una promozione.',
         en: 'She wears a frog costume, laughs like a frog and carries a gun to match. From the clock tower she shot a royal guard out of the sky. She and her partner are counting on this last mission to earn them a promotion.',
       },
-      status: [{ episode: 125, value: 'alive' }],
-      affiliation: [{ episode: 125, value: BW_FRONTIER }],
+      status: [{ episode: 125, chapter: 206, value: 'alive' }],
+      affiliation: [{ episode: 125, chapter: 206, value: BW_FRONTIER }],
     },
     'hina': {
       relationships: alabastaRelationships.hina,
@@ -2158,10 +2166,11 @@ export const alabasta: OnePieceSaga = {
         it: 'Dirige le cucine del palazzo di Alubarna ed è sposata con Igaram, al quale somiglia tanto da essere scambiata per lui travestito da donna. Quando Rufy si sveglia dopo tre giorni di sonno, entra con un vassoio di cibo prima ancora che lo chieda. A cena prende il suo appetito come una sfida e continua a far arrivare piatti.',
         en: 'She runs the kitchens of the palace of Alubarna, and is married to Igaram, whom she resembles so closely that she is taken for him in a dress. When Luffy wakes after three days of sleep she comes in with a tray of food before he can even ask for it. At dinner she takes his appetite as a challenge and keeps the dishes coming.',
       },
-      status: [{ episode: 128, value: 'alive' }],
+      status: [{ episode: 128, chapter: 213, value: 'alive' }],
       affiliation: [
         {
           episode: 128,
+          chapter: 213,
           value: {
             it: 'Regno di Alabasta, capocuoca del palazzo',
             en: 'Kingdom of Alabasta, palace head chef',

@@ -1229,10 +1229,11 @@ export const summitWar: OnePieceSaga = {
         it: 'Governa un’isola di sole donne nella Fascia di Bonaccia, dove agli uomini non è permesso stare, e comanda le Pirate Kuja come membro della Flotta dei Sette. La sua è l’unica nave che può lasciare l’isola: la tirano due serpenti giganti. La sua ciurma dice che qualunque cosa faccia le viene perdonata, perché è bella.',
         en: 'She rules an island of women in the Calm Belt, where men are not allowed, and captains the Kuja Pirates as one of the Seven Warlords. Hers is the only ship that can leave the island: two giant snakes pull it. Her crew says that whatever she does, she is forgiven, because she is beautiful.',
       },
-      status: [{ episode: 410, value: 'alive' }],
+      status: [{ episode: 410, chapter: 516, value: 'alive' }],
       affiliation: [
         {
           episode: 410,
+          chapter: 516,
           factions: ['warlords', 'kuja-pirates'],
           value: {
             it: 'Flotta dei Sette; Pirate Kuja, capitana',
@@ -1309,7 +1310,7 @@ export const summitWar: OnePieceSaga = {
         en: 'The Government asked him to take arms against Whitebeard, and he chose the cell instead. On the lowest level of Impel Down he shares his imprisonment with Ace. He would give up his title and his life, he says, to stop the war.',
       },
       status: [
-        { episode: 430, value: 'imprisoned' },
+        { episode: 430, chapter: 528, value: 'imprisoned' },
         // Episode 451 adapts chapter 548: the escapees sail out through the
         // Gates of Justice.
         { episode: 451, chapter: 548, value: 'alive' },
@@ -1319,7 +1320,7 @@ export const summitWar: OnePieceSaga = {
         { episode: 1177, chapter: 1147, value: 'captured' },
       ],
       affiliation: [
-        { episode: 430, value: WARLORDS },
+        { episode: 430, chapter: 528, value: WARLORDS },
         // He resigns to Sengoku in ch 557 / ep 466, the pair of his role.
         {
           episode: 466,
@@ -2041,10 +2042,11 @@ export const summitWar: OnePieceSaga = {
         it: 'È alta e magra, con lunghi capelli verdi, e insieme alla sorella minore fa la guardia al bagno dell’imperatrice. Quando l’imperatrice ordina alle due di giustiziare l’intruso, nell’arena si trasforma in un serpente. Sulla schiena porta qualcosa che nessuno deve vedere.',
         en: 'She is tall and thin, with long green hair, and with her younger sister she stands guard over the empress’s bath. When the empress orders the two of them to execute the intruder, she turns into a snake in the arena. On her back is something nobody must see.',
       },
-      status: [{ episode: 412, value: 'alive' }],
+      status: [{ episode: 412, chapter: 521, value: 'alive' }],
       affiliation: [
         {
           episode: 412,
+          chapter: 521,
           factions: ['kuja-pirates'],
           value: { it: 'Pirate Kuja', en: 'Kuja Pirates' },
         },
@@ -2067,10 +2069,11 @@ export const summitWar: OnePieceSaga = {
         it: 'È la più grossa delle tre sorelle e insieme a Sandersonia fa la guardia al bagno dell’imperatrice. Quando l’imperatrice ordina alle due di giustiziare l’intruso con le loro mani, nell’arena si trasformano in serpenti. Come le sorelle tiene la schiena coperta dal mantello: sull’isola si dice che lì le abbia segnate la maledizione di una Gorgone.',
         en: 'She is the largest of the three sisters, and with Sandersonia she stands guard over the empress’s bath. When the empress orders the two of them to execute the intruder themselves, they turn into snakes in the arena. Like her sisters she keeps her back under her cloak: the island says a Gorgon’s curse marked them there.',
       },
-      status: [{ episode: 412, value: 'alive' }],
+      status: [{ episode: 412, chapter: 521, value: 'alive' }],
       affiliation: [
         {
           episode: 412,
+          chapter: 521,
           factions: ['kuja-pirates'],
           value: { it: 'Pirate Kuja', en: 'Kuja Pirates' },
         },
@@ -2111,10 +2114,11 @@ export const summitWar: OnePieceSaga = {
         it: 'Legge i giornali che le pirate portano dal mondo, e sa che cosa rischia l’isola se il Governo si arrabbia. È stata imperatrice molto prima di Hancock. Le chiede di rispondere alla convocazione del Governo, e Hancock la butta fuori dal palazzo.',
         en: 'She reads the newspapers the pirates bring back from the world, and knows what the island risks if the Government takes offence. She was empress long before Hancock. She asks Hancock to answer the Government’s summons, and Hancock throws her out of the palace.',
       },
-      status: [{ episode: 412, value: 'alive' }],
+      status: [{ episode: 412, chapter: 522, value: 'alive' }],
       affiliation: [
         {
           episode: 412,
+          chapter: 522,
           value: {
             it: 'Amazon Lily, ex imperatrice e anziana',
             en: 'Amazon Lily, former empress and elder',
@@ -2642,10 +2646,11 @@ export const summitWar: OnePieceSaga = {
         it: 'Siede con gli altri ammiragli, con il viso nascosto sotto la visiera del cappello. Quando Jozu scaglia contro i marine un enorme blocco di ghiaccio, si alza dalla sedia, trasforma il braccio in magma e distrugge il blocco.',
         en: 'He sits with the other admirals, his face hidden under the peak of his cap. When Jozu hurls a huge block of ice at the Marines, he gets up from his chair, turns his arm to magma and destroys the block.',
       },
-      status: [{ episode: 463, value: 'alive' }],
+      status: [{ episode: 463, chapter: 556, value: 'alive' }],
       affiliation: [
         {
           episode: 463,
+          chapter: 556,
           factions: ['marines'],
           value: { it: 'Marina, ammiraglio', en: 'Marines, admiral' },
         },
@@ -3090,8 +3095,8 @@ export const summitWar: OnePieceSaga = {
         it: 'Corre nella foresta con due compagne verso una colonna di fumo. Aiuta a staccare i funghi dal corpo che trovano e a bruciarne i gambi, ed è lei a scovare il fungo rimasto fra le gambe. Tira con tutte le sue forze, e quando quello si allunga senza staccarsi propone di passare il lavoro ad Aphelandra.',
         en: 'She runs through the forest with two companions towards a column of smoke. She helps pull the mushrooms off the body they find and burn the stems, and she is the one who spots the one mushroom left between its legs. She pulls with all her strength, and when it only stretches she suggests handing the job to Aphelandra.',
       },
-      status: [{ episode: 409, value: 'alive' }],
-      affiliation: [{ episode: 409, value: KUJA_WARRIOR }],
+      status: [{ episode: 409, chapter: 515, value: 'alive' }],
+      affiliation: [{ episode: 409, chapter: 515, value: KUJA_WARRIOR }],
       origin: [
         {
           episode: 409,
@@ -3108,8 +3113,8 @@ export const summitWar: OnePieceSaga = {
         it: 'È la più grande del suo gruppo di guerriere, e quando c’è da portare qualcosa di pesante le compagne si voltano verso di lei. Si carica il ragazzo trovato nella foresta e lo porta di corsa al villaggio, dove tutte le guerriere si accalcano per guardarlo. Quando un fungo si rifiuta di staccarsi le altre decidono che deve tirare lei, e lei chiede soltanto se tocca davvero a lei.',
         en: 'She is the biggest of her band of warriors, and when something heavy needs carrying the others turn to her. She lifts the boy found in the forest and hurries him to the village, where every warrior crowds round to look. When one mushroom refuses to come off the others decide she should be the one to pull, and all she asks is whether they really mean her.',
       },
-      status: [{ episode: 409, value: 'alive' }],
-      affiliation: [{ episode: 409, value: KUJA_WARRIOR }],
+      status: [{ episode: 409, chapter: 515, value: 'alive' }],
+      affiliation: [{ episode: 409, chapter: 515, value: KUJA_WARRIOR }],
       origin: [
         {
           episode: 409,
@@ -3126,8 +3131,8 @@ export const summitWar: OnePieceSaga = {
         it: 'È fra le guerriere che si accalcano a guardare lo straniero raccolto nella foresta, e non si scompone quando lui allunga un braccio per riprendersi il cappello. Appena l’intruso si sveglia e alza la voce ordina di tendere gli archi: le scuse non la interessano, e la legge dell’isola non ha mai avuto un’eccezione. Vuole finirlo prima che torni la loro sovrana, per risparmiare la punizione alle tre che lo hanno portato al villaggio, e quando lui fugge dal tetto guida l’inseguimento.',
         en: 'She is among the warriors who crowd round the stranger brought in from the forest, and does not flinch when he stretches an arm to take back his hat. The moment the intruder wakes and raises his voice she orders bows drawn: apologies do not interest her, and the island’s law has never had an exception. She wants him finished before their ruler returns, to spare the three who carried him into the village from being punished, and when he escapes through the roof she leads the chase.',
       },
-      status: [{ episode: 410, value: 'alive' }],
-      affiliation: [{ episode: 410, value: KUJA_WARRIOR }],
+      status: [{ episode: 410, chapter: 516, value: 'alive' }],
+      affiliation: [{ episode: 410, chapter: 516, value: KUJA_WARRIOR }],
       origin: [
         {
           episode: 410,
@@ -3144,10 +3149,11 @@ export const summitWar: OnePieceSaga = {
         it: 'È una pantera nera enorme con un berretto marrone che le scende lungo la schiena, e le Kuja la usano da anni per le esecuzioni. Si dice che delle sue vittime non restino nemmeno le ossa. Quando la liberano contro un prigioniero nell’arena, lui la stende con un pugno solo davanti a tutto il pubblico.',
         en: 'It is a huge black panther in a brown cap that hangs down its back, and the Kuja have used it for their executions for years. They say nothing of its victims is left, not even the bones. When it is let loose on a prisoner in the arena, he lays it out with a single punch in front of the whole crowd.',
       },
-      status: [{ episode: 412, value: 'alive' }],
+      status: [{ episode: 412, chapter: 518, value: 'alive' }],
       affiliation: [
         {
           episode: 412,
+          chapter: 518,
           value: { it: 'Pirate Kuja, boia', en: 'Kuja Pirates, executioner' },
         },
       ],
@@ -3321,10 +3327,11 @@ export const summitWar: OnePieceSaga = {
         it: 'Guida una delle ciurme alleate di Barbabianca e risponde alla sua chiamata insieme alle altre bandiere del Nuovo Mondo. Quando il mare della baia gela e blocca tutte le navi, la sua non si ferma: è un rompighiaccio, e avanza spaccando la lastra. La chiamano la Strega del Ghiaccio.',
         en: 'She leads one of the crews allied to Whitebeard and answers his call along with the other flags of the New World. When the bay freezes and locks every ship in place, hers does not stop: it is an icebreaker, and it drives on splitting the sheet. They call her the Ice Witch.',
       },
-      status: [{ episode: 465, value: 'alive' }],
+      status: [{ episode: 465, chapter: 556, value: 'alive' }],
       affiliation: [
         {
           episode: 465,
+          chapter: 556,
           value: {
             it: 'Ciurma alleata di Barbabianca, capitana',
             en: 'Crew allied to Whitebeard, captain',

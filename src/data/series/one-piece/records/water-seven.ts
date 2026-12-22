@@ -730,10 +730,11 @@ export const waterSeven: OnePieceSaga = {
         it: 'Sfida chi passa da Long Ring Long Land al Davy Back Fight, tre prove con gli uomini dell’avversario come posta. La sua ciurma è enorme perché l’ha messa insieme così, una vittoria alla volta, e lo acclama. Basta una parola sgarbata per abbatterlo, e un attimo dopo è di nuovo in piedi.',
         en: 'He challenges whoever passes Long Ring Long Land to the Davy Back Fight, three rounds with the other crew’s people as the stake. His own crew is enormous because he assembled it exactly this way, one win at a time, and it cheers him on. One rude word is enough to leave him slumped and gloomy, and he is back on his feet moments later.',
       },
-      status: [{ episode: 208, value: 'alive' }],
+      status: [{ episode: 208, chapter: 307, value: 'alive' }],
       affiliation: [
         {
           episode: 208,
+          chapter: 307,
           factions: ['independent'],
           value: {
             it: 'Pirati di Foxy, capitano',
@@ -797,6 +798,7 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 208,
+          chapter: 305,
           value: {
             it: 'Tribù nomade di Long Ring Long Land',
             en: 'Nomad tribe of Long Ring Long Land',
@@ -828,9 +830,13 @@ export const waterSeven: OnePieceSaga = {
         it: 'Cavalca Chuchun, un passero abbastanza grande da portare un uomo, e segue la gara dall’alto perché niente del percorso gli sfugga. Parla in fretta e senza pause, fa il tifo per i trucchi della sua ciurma e li annuncia uno per uno mentre accadono. Per i Cappello di Paglia non ha parole gentili, ma non finge di non vedere quello che riescono a fare.',
         en: 'He rides Chuchun, a sparrow big enough to carry a man, and follows the race from overhead so that nothing on the course escapes him. He talks fast and without a pause, cheers his own crew’s tricks and names each one as it happens. He has no kind words for the Straw Hats, but he does not pretend not to see what they pull off.',
       },
-      status: [{ episode: 209, value: 'alive' }],
+      status: [{ episode: 209, chapter: 307, value: 'alive' }],
       affiliation: [
-        { episode: 209, value: { it: 'Pirati di Foxy', en: 'Foxy Pirates' } },
+        {
+          episode: 209,
+          chapter: 307,
+          value: { it: 'Pirati di Foxy', en: 'Foxy Pirates' },
+        },
       ],
     },
     'pickles': {
@@ -844,10 +850,11 @@ export const waterSeven: OnePieceSaga = {
         it: 'È uno dei Groggy Monsters, tre uomini enormi della ciurma di Foxy, che il capitano chiama per nome per il Groggy Ring. Veste di verde, con due spallacci tondi, e ha braccia lunghe che pendono sopra due gambe corte. La sua squadra avrà tre giocatori contro due, perché nella prima prova i Cappello di Paglia hanno perso Chopper.',
         en: 'He is one of the Groggy Monsters, three huge men from Foxy’s crew, whom the captain calls out by name for the Groggy Ring. He dresses in green, with round plates on his shoulders, and his long arms hang over a pair of short legs. His side will field three players against two, because the first round has cost the Straw Hats Chopper.',
       },
-      status: [{ episode: 210, value: 'alive' }],
+      status: [{ episode: 210, chapter: 309, value: 'alive' }],
       affiliation: [
         {
           episode: 210,
+          chapter: 309,
           value: {
             it: 'Pirati di Foxy, Groggy Monsters',
             en: 'Foxy Pirates, Groggy Monsters',
@@ -972,6 +979,7 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 248,
+          chapter: 357,
           value: {
             it: 'Tom’s Workers, animale domestico',
             en: 'Tom’s Workers, pet',
@@ -1031,7 +1039,7 @@ export const waterSeven: OnePieceSaga = {
         en: 'He is a Dock One foreman with a cigar in his mouth and goggles on his forehead. Chased by creditors, he uses ropes to seize the Yagara Bull on which the Franky Family is carrying off the Straw Hats’ suitcases.',
       },
       status: [
-        { episode: 232, value: 'alive' },
+        { episode: 232, chapter: 326, value: 'alive' },
         // Episode 307 adapts chapters 424 and 425: the warships at the main
         // gate blast the group off the cliff and report the pirates there
         // wiped out.
@@ -1040,7 +1048,7 @@ export const waterSeven: OnePieceSaga = {
         // survived, caught below the cliff by Paulie’s ropes.
         { episode: 310, chapter: 428, value: 'alive' },
       ],
-      affiliation: [{ episode: 232, value: GALLEY_LA_DOCK_ONE }],
+      affiliation: [{ episode: 232, chapter: 326, value: GALLEY_LA_DOCK_ONE }],
     },
     'kokoro': {
       relationships: waterSevenRelationships.kokoro,
@@ -1101,7 +1109,7 @@ export const waterSeven: OnePieceSaga = {
         en: 'He is a foreman at Dock One and talks like an old man, though he is twenty-three. To go and look at the Going Merry he jumps off a cliff, in front of the astonished Straw Hats. Those who know him say he always does that.',
       },
       status: [
-        { episode: 231, value: 'alive' },
+        { episode: 231, chapter: 326, value: 'alive' },
         // Chapter 1073 (episode 1105): Stussy cuffs him in seastone while he
         // sleeps, and the Straw Hats hold him; Shaka hands Luffy the keys in
         // chapter 1076 (episodes 1108–1109) (#2132, #1554).
@@ -1113,7 +1121,12 @@ export const waterSeven: OnePieceSaga = {
         { episode: 1151, chapter: 1119, value: 'alive' },
       ],
       affiliation: [
-        { episode: 231, factions: ['galley-la'], value: GALLEY_LA_DOCK_ONE },
+        {
+          episode: 231,
+          chapter: 326,
+          factions: ['galley-la'],
+          value: GALLEY_LA_DOCK_ONE,
+        },
         { episode: 244, chapter: 345, factions: ['cp9'], value: CIPHER_POL_9 },
         { episode: 886, chapter: 907, factions: ['cp0'], value: CIPHER_POL_0 },
       ],
@@ -1146,7 +1159,7 @@ export const waterSeven: OnePieceSaga = {
         en: 'At the Galley-La docks, not long after the shipwrights knocked flat a pirate crew that would not pay for its repairs, the crowd of onlookers cheers him by name. A white pigeon perches on his shoulder. A local explains that the Galley-La shipwrights are the pride of Water Seven.',
       },
       status: [
-        { episode: 230, value: 'alive' },
+        { episode: 230, chapter: 326, value: 'alive' },
         // Held with Kaku: Stussy cuffs them both, and Luffy has them freed
         // (#2237, #1554).
         { episode: 1105, chapter: 1073, value: 'captured' },
@@ -1155,6 +1168,7 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 230,
+          chapter: 326,
           factions: ['galley-la'],
           value: { it: 'Galley-La Company', en: 'Galley-La Company' },
         },
@@ -1243,10 +1257,11 @@ export const waterSeven: OnePieceSaga = {
         it: 'Gestisce un bar nel centro di Water Seven e lucida i bicchieri dietro un lungo bancone, con le bottiglie sugli scaffali alle spalle e gli sgabelli davanti. Franky è un cliente fisso: entra chiedendo di riempirgli di cola le bottiglie, e Blueno gli domanda prima se ha i soldi. Kiwi e Mozu hanno ancora un milione di berry, così Franky offre da bere a tutto il locale. Anche Kokoro è nel locale e attacca discorso con Franky.',
         en: 'He runs a bar in downtown Water Seven and polishes the glasses behind a long counter, with bottles on the shelves at his back and stools along the front. Franky is a regular: he walks in asking for his cola bottles to be filled, and Blueno asks whether he has any money first. Kiwi and Mozu still have a million berries left, so Franky buys a round for the whole bar. Kokoro is in the bar too and strikes up a talk with Franky.',
       },
-      status: [{ episode: 240, value: 'alive' }],
+      status: [{ episode: 240, chapter: 339, value: 'alive' }],
       affiliation: [
         {
           episode: 240,
+          chapter: 339,
           factions: ['independent'],
           value: {
             it: 'Bar di Blueno, barista',
@@ -1267,10 +1282,11 @@ export const waterSeven: OnePieceSaga = {
         it: 'Sta appollaiato sulla spalla di Lucci al Dock 1 e parla lui: chiede scusa ai clienti e rimprovera Pauly, mentre il padrone tiene la bocca chiusa. È Nami a capire il trucco: la voce è di Lucci, da ventriloquo, e l’uccello si limita a muovere becco e ali a tempo. Pauly non ci fa più caso: Lucci, dice, parla sempre attraverso il piccione.',
         en: 'He perches on Lucci’s shoulder at Dock One and does the talking, apologising to customers and telling Paulie off, while his master keeps his mouth shut. Nami is the one who works out the trick: the voice is Lucci’s, thrown like a ventriloquist’s, and the bird only moves his beak and wings in time with it. Paulie shrugs it off: Lucci, he says, always talks through the pigeon.',
       },
-      status: [{ episode: 232, value: 'alive' }],
+      status: [{ episode: 232, chapter: 327, value: 'alive' }],
       affiliation: [
         {
           episode: 232,
+          chapter: 327,
           value: { it: 'Rob Lucci, piccione', en: 'Rob Lucci, pigeon' },
         },
         {
@@ -1302,7 +1318,7 @@ export const waterSeven: OnePieceSaga = {
         en: 'They land on Enies Lobby with the Franky Family to get their boss back, hair cut square and katanas with square guards. They often move together, as if each were the other’s mirror image.',
       },
       status: [
-        { episode: 265, value: 'alive' },
+        { episode: 265, chapter: 377, value: 'alive' },
         // Episode 307 adapts chapters 424 and 425: the warships at the main
         // gate blast the group off the cliff and report the pirates there
         // wiped out.
@@ -1330,7 +1346,7 @@ export const waterSeven: OnePieceSaga = {
         en: 'He carries a bazooka and is still bandaged from the fight with the Straw Hats. He puts that grudge aside and begs those same pirates to take the Franky Family along, so that they can save their boss.',
       },
       status: [
-        { episode: 266, value: 'alive' },
+        { episode: 266, chapter: 378, value: 'alive' },
         // Episode 307 adapts chapters 424 and 425: the warships at the main
         // gate blast the group off the cliff and report the pirates there
         // wiped out.
@@ -1417,7 +1433,7 @@ export const waterSeven: OnePieceSaga = {
         en: 'He hides his face behind a mask and runs the Franky Family, a gang of ship dismantlers who strip passing pirates of whatever they carry. When his men bring him the two hundred million they took from Usopp, he says that at last they can buy the thing they have always wanted, and gives them five million to spend as they like. When Usopp comes back for the money, Franky tells him that nobody will help a pirate, then walks off with the cases and leaves his family to beat him.',
       },
       status: [
-        { episode: 235, value: 'alive' },
+        { episode: 235, chapter: 329, value: 'alive' },
         // Episode 580 adapts chapter 656: men in hazmat suits gas the crew on
         // the Sunny and carry off four of them (#2294).
         { episode: 580, chapter: 656, value: 'captured' },
@@ -1432,6 +1448,7 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 235,
+          chapter: 329,
           value: { it: 'Franky Family, capo', en: 'Franky Family, boss' },
         },
         { episode: 322, chapter: 437, value: STRAW_HATS },
@@ -1748,7 +1765,7 @@ export const waterSeven: OnePieceSaga = {
         en: 'They swim out of Water Seven harnessed to the Franky Family’s boat, which is hooked to the Rocketman as it races along the rails. They take their orders from Zambai like everyone else in the family. When the crew reaches the judicial island, he is the one who sends them to jump the fence and break down the gate.',
       },
       status: [
-        { episode: 264, value: 'alive' },
+        { episode: 264, chapter: 383, value: 'alive' },
         // Episode 307 adapts chapters 424 and 425: the warships at the main
         // gate blast the group off the cliff and report the pirates there
         // wiped out.
@@ -1758,7 +1775,11 @@ export const waterSeven: OnePieceSaga = {
         { episode: 310, chapter: 428, value: 'alive' },
       ],
       affiliation: [
-        { episode: 264, value: { it: 'Franky Family', en: 'Franky Family' } },
+        {
+          episode: 264,
+          chapter: 383,
+          value: { it: 'Franky Family', en: 'Franky Family' },
+        },
       ],
     },
     'oimo-and-kashi': {
@@ -1834,10 +1855,11 @@ export const waterSeven: OnePieceSaga = {
         it: 'Presiede il tribunale di Enies Lobby, un’unica figura altissima con tre teste e tre cappelli diversi. Con l’isola sotto attacco e Spandam irraggiungibile, la difesa ricade su di lui. Viene a sapere che uno dei giganti del cancello è a terra e l’altro sta cedendo, e manda al fronte cento uomini della guardia del tribunale.',
         en: 'He presides over the courthouse of Enies Lobby, a single towering figure with three heads under three different hats. With the island under attack and Spandam out of reach, the defence falls to him. He hears that one of the giants at the gate is down and the other is losing, and sends a hundred men of the courthouse’s own guard to the front.',
       },
-      status: [{ episode: 267, value: 'alive' }],
+      status: [{ episode: 267, chapter: 380, value: 'alive' }],
       affiliation: [
         {
           episode: 267,
+          chapter: 380,
           value: {
             it: 'Governo Mondiale, tribunale di Enies Lobby',
             en: 'World Government, Enies Lobby courthouse',
@@ -1892,6 +1914,7 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 277,
+          chapter: 396,
           value: {
             it: 'Marina, ex viceammiraglio',
             en: 'Marines, former vice admiral',
@@ -1974,7 +1997,7 @@ export const waterSeven: OnePieceSaga = {
         en: 'Years ago she left Ohara with an expedition to search the world for Poneglyphs, leaving her small daughter in others’ care, and she comes back alone: the World Government killed everyone else. She warns the scholars that the Government is coming to wipe them out, but they refuse to abandon the library. To keep Robin from being branded a criminal’s daughter, she decides not to tell the girl who she is, takes a rifle and goes down to the beach.',
       },
       status: [
-        { episode: 276, value: 'alive' },
+        { episode: 276, chapter: 393, value: 'alive' },
         // Episode 278 adapts chapter 398, where the Marines report no
         // survivors.
         { episode: 278, chapter: 398, value: 'deceased' },
@@ -1982,6 +2005,7 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 276,
+          chapter: 393,
           value: {
             it: 'Studiosi di Ohara, archeologa',
             en: 'Scholars of Ohara, archaeologist',
@@ -2082,10 +2106,11 @@ export const waterSeven: OnePieceSaga = {
         it: 'Comandava la quarta divisione della ciurma di Barbabianca, la stessa ciurma in cui Teach ha navigato per anni. Sulla nave di Barbabianca vale la regola che chi trova un frutto del diavolo può mangiarlo, e Satch teneva in mano proprio quello che Teach cercava da decenni. Teach lo ha ucciso per averlo, ed è per quell’omicidio che Ace ha attraversato il mare sulle sue tracce.',
         en: 'He commanded the fourth division of Whitebeard’s crew, the same crew Teach sailed with for years. On Whitebeard’s ship the rule is that whoever finds a Devil Fruit may eat it, and Thatch was holding the very one Teach had hunted for decades. Teach killed him to get it, and that murder is what sent Ace across the sea on Teach’s trail.',
       },
-      status: [{ episode: 325, value: 'deceased' }],
+      status: [{ episode: 325, chapter: 440, value: 'deceased' }],
       affiliation: [
         {
           episode: 325,
+          chapter: 440,
           value: {
             it: 'Pirati di Barbabianca, comandante della quarta divisione',
             en: 'Whitebeard Pirates, fourth division commander',

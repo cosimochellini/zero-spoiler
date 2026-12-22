@@ -586,7 +586,7 @@ const earlyExam: HunterSaga = {
         en: 'He has grown up on Whale Island with Mito, who has raised him since he was a baby. His father, Ging Freecss, is a Hunter he has never met. Mito will let him take the exam only if he catches the biggest fish in the swamp, sure that he cannot; he does it with his rod. He sails to become a Hunter and to learn about his father.',
       },
       status: [
-        { episode: 1, value: 'alive' },
+        { episode: 1, chapter: 1, value: 'alive' },
         // The Troupe takes him and Killua to its hideout, chapter 91 and
         // episode 49; they break out through the walls, chapter 94 and
         // episode 50.
@@ -608,7 +608,7 @@ const earlyExam: HunterSaga = {
         { episode: 82, chapter: 193, value: ['rock', 'paper', 'scissors'] },
       ],
       affiliation: [
-        { episode: 1, value: APPLICANT },
+        { episode: 1, chapter: 1, value: APPLICANT },
         {
           episode: 21,
           chapter: 37,
@@ -816,10 +816,11 @@ const earlyExam: HunterSaga = {
         it: 'Ha cresciuto Gon da quando il padre gliel’ha lasciato, e preferirebbe che non ne seguisse le orme. Gli promette di lasciarlo partire per l’Esame Hunter se pescherà il pesce più grosso della palude, convinta che non ci riuscirà. Quando ci riesce, mantiene la parola e lo saluta alla partenza.',
         en: 'She has raised Gon since his father left him in her care, and would rather he did not follow him. She promises to let him take the Hunter Exam if he catches the biggest fish in the swamp, sure that he cannot. When he does, she keeps her word and sees him off.',
       },
-      status: [{ episode: 1, value: 'alive' }],
+      status: [{ episode: 1, chapter: 1, value: 'alive' }],
       affiliation: [
         {
           episode: 1,
+          chapter: 1,
           value: {
             it: 'Isola Balena, tutrice di Gon',
             en: 'Whale Island, Gon’s guardian',
