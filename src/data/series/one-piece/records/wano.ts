@@ -874,9 +874,16 @@ export const wano: OnePieceSaga = {
       ],
       origin: [{ episode: 899, value: WANO }],
       epithet: [
-        { episode: 936, value: { it: 'Kikunojo', en: 'Kikunojo' } },
+        // Only the anime has Hiyori say it here; the manga waits for Udon,
+        // chapter 948 (p. 16-17).
+        {
+          episode: 936,
+          source: 'episode',
+          value: { it: 'Kikunojo', en: 'Kikunojo' },
+        },
         {
           episode: 948,
+          chapter: 948,
           value: {
             it: 'Kikunojo della Neve Persistente',
             en: 'Kikunojo of the Lingering Snow',

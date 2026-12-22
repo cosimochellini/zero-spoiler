@@ -5029,7 +5029,7 @@ export const CHRONICLE_SOURCES = {
     },
     '948:948': {
       source: 'https://onepiece.fandom.com/wiki/Episode_948',
-      note: 'Chapter 948 (pages 16–17) and episode 948 (Kikunojo Qref name=c948 chap=948 page=16-17 ep=948): Raizo frees Kawamatsu, Hyogoro asks them to show who they are, the mask, the prisoners know Kikunojo, Chopper’s shock and her answer. The epithet of the Lingering Snow waits for chapter 957 and is left out. https://onepiece.fandom.com/wiki/Chapter_948',
+      note: 'Chapter 948 (pages 16–17) and episode 948 (Kikunojo Qref name=c948 chap=948 page=16-17 ep=948): Raizo frees Kawamatsu, Hyogoro asks them to show who they are, the mask, the prisoners know Kikunojo, Chopper’s shock and her answer. The epithet of the Lingering Snow is told here too (its own step, 948/948) and is left out of the story. https://onepiece.fandom.com/wiki/Chapter_948',
     },
     '994:985': {
       source: 'https://onepiece.fandom.com/wiki/Episode_994',

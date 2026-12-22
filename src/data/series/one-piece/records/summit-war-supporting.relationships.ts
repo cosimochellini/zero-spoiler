@@ -1518,16 +1518,16 @@ const links = {
     character: 'buggy',
     type: { en: 'Escaped prisoner', it: 'Prigioniero evaso' },
     summary: {
-      en: 'Saldeath traps Buggy together with Luffy and Galdino.',
-      it: 'Saldeath intrappola Bagy insieme a Rufy e Galdino.',
+      en: 'Saldeath traps Buggy together with Luffy and Mr. 3.',
+      it: 'Saldeath intrappola Bagy insieme a Rufy e Mr. Three.',
     },
   },
   saldeathMr3: {
     character: 'mr-3',
     type: { en: 'Escaped prisoner', it: 'Prigioniero evaso' },
     summary: {
-      en: 'Galdino is caught in Saldeath’s net with the other intruders.',
-      it: 'Galdino viene catturato nella rete di Saldeath insieme agli altri intrusi.',
+      en: 'Mr. 3 is caught in Saldeath’s net with the other intruders.',
+      it: 'Mr. Three viene catturato nella rete di Saldeath insieme agli altri intrusi.',
     },
   },
   sadiMinotaurus: {
