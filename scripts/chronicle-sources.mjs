@@ -5007,7 +5007,7 @@ export const CHRONICLE_SOURCES = {
     '949:949': UDON_FALLS_SOURCE,
     '972:970': {
       source: 'https://onepiece.fandom.com/wiki/Episode_972',
-      note: 'Shared with Kozuki Oden, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
+      note: 'Shared with Kozuki Oden, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi is open by then (970 / 969), but the story leaves the trick unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
     },
     '1023:1007': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1023',
@@ -5034,11 +5034,11 @@ export const CHRONICLE_SOURCES = {
     },
     '970:969': {
       source: 'https://onepiece.fandom.com/wiki/Episode_970',
-      note: 'Chapters 968–969 and episodes 969–970: home after the crew disbands, Orochi ruling with Kaido, the palace attack stopped by a barrier, the people struck outside, the weekly naked dance, and the news of Roger’s execution a year later. Semimaru opens at chapter 972, so the barrier’s maker stays unnamed. https://onepiece.fandom.com/wiki/Chapter_969',
+      note: 'Chapters 968–969 and episodes 969–970: home after the crew disbands, Orochi ruling with Kaido, the palace attack stopped by a barrier, the people struck outside, the weekly naked dance, and the news of Roger’s execution a year later. Semimaru opens at this same pair, but the story leaves the barrier’s maker unnamed. https://onepiece.fandom.com/wiki/Chapter_969',
     },
     '972:970': {
       source: 'https://onepiece.fandom.com/wiki/Episode_972',
-      note: 'Shared with Hyogoro, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
+      note: 'Shared with Hyogoro, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi is open by then (970 / 969), but the story leaves the trick unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
     },
     '974:972': {
       source: 'https://onepiece.fandom.com/wiki/Episode_974',
@@ -5064,7 +5064,7 @@ export const CHRONICLE_SOURCES = {
     },
     '965:965': {
       source: 'https://onepiece.fandom.com/wiki/Episode_965',
-      note: 'Chapter 965 and episode 965: the old woman who changes her face, the Kurozumi’s near rise and fall, her offer, theft from Yasuie and unpaid loans from Oden, the false Oden at the castle and the false ailing Sukiyaki naming Orochi. Higurashi opens at chapter 972, so she stays an old woman; the fruit she gives him is anime-only here and left out. https://onepiece.fandom.com/wiki/Chapter_965',
+      note: 'Chapter 965 and episode 965: the old woman who changes her face, the Kurozumi’s near rise and fall, her offer, theft from Yasuie and unpaid loans from Oden, the false Oden at the castle and the false ailing Sukiyaki naming Orochi. Higurashi opens at chapter 969, so she stays an old woman; the fruit she gives him is anime-only here and left out. https://onepiece.fandom.com/wiki/Chapter_965',
     },
     '994:985': {
       source: 'https://onepiece.fandom.com/wiki/Episode_994',

@@ -371,7 +371,7 @@ describe('a fruit’s own page', () => {
     {
       id: 'dragon-dragon-fruit-ancient-model-brachiosaurus',
       episode: 944,
-      chapter: 957,
+      chapter: 945,
     },
     { id: 'time-time-fruit', episode: 963, chapter: 966 },
     {

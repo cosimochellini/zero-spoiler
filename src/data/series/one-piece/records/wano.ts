@@ -302,7 +302,7 @@ export const wano: OnePieceSaga = {
       id: 'kurozumi-higurashi',
       kind: 'character',
       revealedAtEpisode: 970,
-      revealedAtChapter: 972,
+      revealedAtChapter: 969,
       name: { it: 'Kurozumi Higurashi', en: 'Kurozumi Higurashi' },
       summary: {
         it: 'Una vecchia della famiglia Kurozumi che sta accanto a Orochi e, con il frutto Clone Clone, ha preso l’aspetto dello shogun Sukiyaki perché Orochi fosse nominato reggente.',
@@ -314,7 +314,7 @@ export const wano: OnePieceSaga = {
       id: 'kurozumi-semimaru',
       kind: 'character',
       revealedAtEpisode: 970,
-      revealedAtChapter: 972,
+      revealedAtChapter: 969,
       name: { it: 'Kurozumi Semimaru', en: 'Kurozumi Semimaru' },
       summary: {
         it: 'Un monaco Kurozumi che suona il biwa e alza davanti a Orochi una barriera invisibile contro cui la lama di Oden si ferma a mezz’aria.',
@@ -1091,6 +1091,7 @@ export const wano: OnePieceSaga = {
       devilFruit: [
         {
           episode: 944,
+          chapter: 945,
           value: ['dragon-dragon-fruit-ancient-model-brachiosaurus'],
         },
       ],
@@ -1466,13 +1467,14 @@ export const wano: OnePieceSaga = {
         en: 'She carries a family name that everyone in Wano despises, and stands at Orochi’s side when Oden comes home and demands the throne. With the Clone-Clone Fruit she had taken Sukiyaki’s shape, and the daimyo believed her when she named Orochi proxy. Now nobody can know what the real shogun was thinking.',
       },
       status: [
-        { episode: 970, value: 'alive' },
+        { episode: 970, chapter: 969, value: 'alive' },
         // Episode 974 adapts chapter 972, where Kaido says he killed her.
         { episode: 974, chapter: 972, value: 'deceased' },
       ],
       affiliation: [
         {
           episode: 970,
+          chapter: 969,
           factions: ['kurozumi-family'],
           value: {
             it: 'Famiglia Kurozumi, anziana',
@@ -1480,8 +1482,10 @@ export const wano: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 970, value: WANO }],
-      devilFruit: [{ episode: 970, value: ['clone-clone-fruit'] }],
+      origin: [{ episode: 970, chapter: 969, value: WANO }],
+      devilFruit: [
+        { episode: 970, chapter: 969, value: ['clone-clone-fruit'] },
+      ],
     },
     'kurozumi-semimaru': {
       relationships: wanoRelationships['kurozumi-semimaru'],
@@ -1493,16 +1497,19 @@ export const wano: OnePieceSaga = {
         it: 'Monaco suonatore di biwa, sta accanto a Orochi con il resto della famiglia Kurozumi. Quando Oden torna e si scaglia contro Orochi, la sua spada si ferma a mezz’aria contro una barriera invisibile. Semimaru dice a Orochi di non avere paura: in teoria le sue barriere non lasciano avvicinare nessuno.',
         en: 'A biwa-playing priest, he stands at Orochi’s side with the rest of the Kurozumi family. When Oden comes home and goes for Orochi, his sword stops in mid-air against an invisible barrier. Semimaru tells Orochi not to be afraid: in theory his barriers let nobody come closer.',
       },
-      status: [{ episode: 970, value: 'alive' }],
+      status: [{ episode: 970, chapter: 969, value: 'alive' }],
       affiliation: [
         {
           episode: 970,
+          chapter: 969,
           factions: ['kurozumi-family'],
           value: { it: 'Famiglia Kurozumi', en: 'Kurozumi family' },
         },
       ],
-      origin: [{ episode: 970, value: WANO }],
-      devilFruit: [{ episode: 970, value: ['barrier-barrier-fruit'] }],
+      origin: [{ episode: 970, chapter: 969, value: WANO }],
+      devilFruit: [
+        { episode: 970, chapter: 969, value: ['barrier-barrier-fruit'] },
+      ],
     },
     'izo': {
       relationships: wanoRelationships.izo,
