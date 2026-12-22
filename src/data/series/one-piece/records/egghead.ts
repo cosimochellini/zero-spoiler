@@ -835,8 +835,8 @@ export const egghead: OnePieceSaga = {
         en: 'Vegapunk satellite, Punk-03',
       },
       log: {
-        it: 'La terza delle sei parti di Vegapunk è quella incaricata di avere le idee. È un piccolo robot, non più alto di un bambino, e le idee gli vengono così spesso che dice di non riuscire a fermarle. Abbandona il test che dovrebbe seguire per andare a disegnare progetti, e fa mangiare York al posto suo per non doversi fermare.',
-        en: 'The third of Vegapunk’s six parts is the one whose job is having ideas. He is a small robot, no taller than a child, and ideas come to him so often that he says he cannot stop them. He walks out of the test he is meant to be watching to draw blueprints, and has York eat for him so he does not have to stop.',
+        it: 'La terza delle sei parti di Vegapunk è quella incaricata di avere le idee. È un piccolo robot, non più alto di un bambino, e le idee gli vengono di continuo. Abbandona il test che dovrebbe seguire per andare a disegnare progetti, e fa mangiare York al posto suo per non doversi fermare.',
+        en: 'The third of Vegapunk’s six parts is the one whose job is having ideas. He is a small robot, no taller than a child, and ideas come to him all the time. He walks out of the test he is meant to be watching to draw blueprints, and has York eat for him so he does not have to stop.',
       },
       // He flies through the Frontier Dome badly hurt at 1148 (ch. 1114) and
       // is last heard at 1149 (ch. 1115), telling Stussy to run. The anime

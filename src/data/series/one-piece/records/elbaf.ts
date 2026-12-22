@@ -290,8 +290,8 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1143,
       name: { it: 'Rimoshifu Killingham', en: 'Rimoshifu Killingham' },
       summary: {
-        it: 'Un Cavaliere di Dio evocato su Erbaf nella forma di una bestia cornuta, metà cervo e metà cavallo, e di fretta perché è in ritardo.',
-        en: 'A Knight of God summoned to Elbaph in the shape of a horned beast, half deer and half horse, and in a hurry because he is late.',
+        it: 'Un Cavaliere di Dio evocato su Erbaf con la testa di una bestia cornuta su un corpo da uomo, e di fretta perché è in ritardo.',
+        en: 'A Knight of God summoned to Elbaph with the head of a horned beast on a man’s body, and in a hurry because he is late.',
       },
       visual: { art: 'rimoshifu-killingham', tint: 'ice' },
     },
@@ -563,8 +563,8 @@ export const elbaf: OnePieceSaga = {
       relationships: elbafRelationships.harald,
       role: { it: 'Re di Erbaf', en: 'King of Elbaph' },
       log: {
-        it: 'Era il re di Erbaf, e oggi di lui resta un grande ritratto che i giganti guardano ancora con rispetto. Nel dipinto ha il volto severo e due grandi cicatrici dove un tempo aveva le corna, strappate da lui stesso. Tutta Erbaf dice che a ucciderlo è stato suo figlio Loki.',
-        en: 'He was the King of Elbaph, and today what remains of him is a great portrait the giants still look at with respect. In the painting his face is stern, with two great scars where his horns once were, torn out by his own hand. All of Elbaph says it was his son Loki who killed him.',
+        it: 'Era il re di Erbaf, e oggi di lui resta un grande ritratto nel castello abbandonato. Nel dipinto ha il volto severo e due grandi cicatrici dove un tempo aveva le corna, strappate da lui stesso. Tutta Erbaf dice che a ucciderlo è stato suo figlio Loki.',
+        en: 'He was the King of Elbaph, and today what remains of him is a great portrait in the abandoned castle. In the painting his face is stern, with two great scars where his horns once were, torn out by his own hand. All of Elbaph says it was his son Loki who killed him.',
       },
       status: [{ episode: 1167, value: 'deceased' }],
       affiliation: [
@@ -602,8 +602,8 @@ export const elbaf: OnePieceSaga = {
         en: 'Figarland Shamrock’s sword',
       },
       log: {
-        it: 'Shamrock la porta al fianco come una spada qualunque, finché non decide di usarla. Allora la lama diventa un cane a tre teste con le spade tra le fauci, e anche dopo che Shamrock è volato via le teste continuano a tornare indietro per colpire Loki. Shamrock lo lascia lì a finire il lavoro.',
-        en: 'Shamrock wears it at his hip like any other sword, until he decides to use it. Then the blade becomes a three-headed dog with swords in its jaws, and even after Shamrock has flown off its heads keep circling back to strike Loki. Shamrock leaves it there to finish the job.',
+        it: 'Shamrock la porta al fianco come una spada qualunque, finché non decide di usarla. Allora la lama diventa un cane a tre teste con le spade tra le fauci, e anche dopo che Shamrock è volato via le teste tornano indietro e trafiggono Loki. Shamrock lo lascia lì a finire il lavoro.',
+        en: 'Shamrock wears it at his hip like any other sword, until he decides to use it. Then the blade becomes a three-headed dog with swords in its jaws, and even after Shamrock has flown off its heads circle back and stab Loki. Shamrock leaves it there to finish the job.',
       },
       status: [{ episode: 1168, value: 'alive' }],
       affiliation: [
@@ -665,8 +665,8 @@ export const elbaf: OnePieceSaga = {
       relationships: elbafRelationships['rimoshifu-killingham'],
       role: KNIGHT_ROLE,
       log: {
-        it: 'Il cerchio magico lo evoca su Erbaf quando meno se lo aspetta, e arriva non come un uomo ma come una bestia cornuta, metà cervo e metà cavallo, già in ritardo. Porta a Shamrock l’ordine di tornare a Marijoa, dove dopo il Reverie tutto va a pezzi. Poi resta con gli altri per il gioco del comandante.',
-        en: 'The magic circle summons him to Elbaph when he least expects it, and he arrives not as a man but as a horned beast, half deer and half horse, already late. He brings Shamrock the order to return to Mary Geoise, where everything has been falling apart since the Levely. Then he stays with the others for the commander’s game.',
+        it: 'Il cerchio magico lo evoca su Erbaf quando meno se lo aspetta, e arriva con la testa di una bestia cornuta su un corpo da uomo, già in ritardo. Porta a Shamrock l’ordine di tornare a Marijoa, dove dopo il Reverie tutto va a pezzi. Poi resta con gli altri per il gioco del comandante.',
+        en: 'The magic circle summons him to Elbaph when he least expects it, and he arrives with the head of a horned beast on a man’s body, already late. He brings Shamrock the order to return to Mary Geoise, where everything has been falling apart since the Levely. Then he stays with the others for the commander’s game.',
       },
       status: [{ episode: 1170, value: 'alive' }],
       affiliation: [
