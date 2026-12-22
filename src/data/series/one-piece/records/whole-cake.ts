@@ -68,8 +68,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 809,
       name: { it: 'Jack', en: 'Jack' },
       summary: {
-        it: 'Un pirata delle Cento Bestie che arriva a Zo con una flotta e diventa un mammut alto quanto una nave per avere un uomo solo.',
-        en: 'A Beasts Pirate who comes to Zou with a fleet and turns into a mammoth as tall as a ship to get hold of one single man.',
+        it: 'Il mammut che guida l’assalto dei Pirati delle Cento Bestie a Zo, alla ricerca di un uomo solo.',
+        en: 'The mammoth who leads the Beasts Pirates’ attack on Zou, looking for one single man.',
       },
       visual: { art: 'jack', tint: 'wine' },
     },
@@ -92,8 +92,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 807,
       name: { it: 'Carrot', en: 'Carrot' },
       summary: {
-        it: 'Una giovane mink coniglio che salta più in alto di chiunque e fa scoccare scintille dalle mani quando toccano i suoi amici.',
-        en: 'A young rabbit mink who jumps higher than anyone and makes sparks leap from her hands the moment her friends are touched.',
+        it: 'Una giovane mink coniglio con un guanto artigliato, che attacca un gruppo di pirati appena entrato nel Ducato di Mokomo.',
+        en: 'A young rabbit mink with a clawed gauntlet, who attacks a group of pirates as they enter the Mokomo Dukedom.',
       },
       visual: { art: 'carrot', tint: 'orange' },
     },
@@ -132,8 +132,8 @@ export const wholeCake: OnePieceSaga = {
       // “Gatto” is the Italian word for cat (the Black Cat Pirates).
       shortNames: { drop: ['Gatto'] },
       summary: {
-        it: 'Il signore della notte di Zo, un enorme mink gatto che si sveglia al tramonto e ride mentre gli portano notizie di guerra.',
-        en: 'The night lord of Zou, an enormous cat mink who wakes at sunset and laughs while they bring him news of the war.',
+        it: 'Il signore della notte di Zo, un enorme mink gatto che durante l’assalto afferra Jack per la proboscide e lo ribalta.',
+        en: 'The night lord of Zou, an enormous cat mink who grabs Jack by the trunk during the raid and flips him over.',
       },
       visual: { art: 'nekomamushi', tint: 'yellow' },
     },
@@ -911,8 +911,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Beasts Pirates All-Star',
       },
       log: {
-        it: 'Sbarca sul dorso dell’elefante alla testa di una flotta e mette a ferro e fuoco il ducato dei mink per giorni, senza mai alzare la voce. Chiede che gli venga consegnato un uomo che si nasconde lassù e, davanti al rifiuto, continua a distruggere. Quando gli serve diventa un mammut alto quanto una nave e apre le mura come se fossero di carta.',
-        en: 'He lands on the elephant’s back at the head of a fleet and burns through the mink dukedom for days without ever raising his voice. He demands that a man hiding up there be handed over, and when he is refused he simply goes on wrecking the place. When it suits him he becomes a mammoth the size of a ship and opens walls as though they were paper.',
+        it: 'Lui e i suoi uomini sfondano il cancello del ducato dei mink e pretendono la consegna di un ninja di Wano. I mink rispondono che non lo conoscono. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. Quando i mink gli propongono di parlare con il duca, rifiuta e ordina un altro assalto.',
+        en: 'He and his men break through the gate of the mink dukedom and demand that a ninja from Wano be handed over. The minks answer that they do not know him. Jack knocks buildings down with his trunk and sends his soldiers in. When the minks suggest that he talk to the duke, he refuses and orders another attack.',
       },
       status: [{ episode: 757, value: 'alive' }],
       affiliation: [
@@ -976,8 +976,8 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Ha orecchie lunghe, un sorriso che non sta mai fermo e una curiosità che la porta a infilarsi dappertutto, compresi i posti in cui le hanno detto di non andare. Come ogni mink sa usare l’elettro, la scarica che il suo popolo accumula nel pelo e libera con un colpo solo. Sotto l’allegria c’è una guerriera che ha visto bruciare la propria città.',
-        en: 'She has long ears, a grin that will not sit still and a curiosity that gets her into every place she has been told to stay out of. Like every mink she can use electro, the charge her people store in their fur and let go in a single blow. Under the cheerfulness there is a warrior who watched her own city burn.',
+        it: 'Ha orecchie lunghe e un guanto artigliato su una mano. Tiene d’occhio i pirati che attraversano il ducato in rovina, poi li attacca. Schiva la lama di Zoro e si scontra con la sua spada, finché una mink cane le dice di smettere: c’è un intruso nella Foresta della Balena.',
+        en: 'She has long ears and a clawed gauntlet on one hand. She keeps an eye on the pirates crossing the ruined dukedom, then attacks them. She dodges Zoro’s blade and clashes with his sword, until a dog mink tells her to stop: there is an intruder in the Whale Forest.',
       },
       status: [
         { episode: 753, value: 'alive' },
@@ -1107,8 +1107,8 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Dorme tutto il giorno in una stanza piena di cuscini e prende il ducato quando il sole se n’è andato, perché a Zo il comando si divide in due. È grosso, rumoroso e affettuoso con i suoi, e passa dalla risata alla rabbia in un istante. Con il duca del giorno non si parla da anni, e nessuno dei due dice davvero il perché.',
-        en: 'He sleeps through the day in a room full of cushions and takes the dukedom once the sun is gone, because on Zou command is split in two. He is huge, loud and fond of his own people, and goes from laughter to fury in a heartbeat. He has not spoken to the duke of the day in years, and neither of them will say quite why.',
+        it: 'A Zo il comando si divide in due: lui governa dalle sei di sera alle sei di mattina, il duca cane nelle altre dodici ore. I due non si sopportano. Durante l’assalto di Jack guida i Guardiani della foresta e prende il posto del duca quando arriva la sera. Dopo il gas lo mettono in croce e lo torturano, e lui continua a dire di non sapere niente.',
+        en: 'On Zou command is split in two: he rules from six in the evening to six in the morning, and the dog duke for the other twelve hours. The two cannot stand each other. During Jack’s raid he leads the Guardians of the forest and takes over from the duke when evening comes. After the gas he is put on a cross and tortured, and he goes on saying that he knows nothing.',
       },
       status: [{ episode: 761, value: 'alive' }],
       affiliation: [
@@ -2220,8 +2220,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Captain of the Musketeers',
       },
       log: {
-        it: 'È il capitano dei Moschettieri del duca e fa ogni cosa a tutta forza, dall’inchino al grido con cui annuncia il proprio nome. Non sopporta niente di dolce, parole comprese: gentilezza, amore e miele valgono un volo in fondo al burrone e la risalita da soli. Ringrazia in ginocchio i pirati che hanno salvato il suo paese, e durante l’assalto ha strappato Wanda alla presa di un nemico.',
-        en: 'He is captain of the duke’s Musketeers and does everything at full power, from a bow to the shout he announces his own name with. He cannot stand anything sweet, words included: kindness, love and honey earn a trip to the bottom of the ravine and the climb back up alone. He thanks the pirates who saved his country on his knees, and during the raid he tore Wanda out of an attacker’s grip.',
+        it: 'È il capitano dei Moschettieri del duca e fa ogni cosa a tutta forza. Non sopporta niente di dolce, parole comprese: butta in un burrone senza fondo i mink che ne parlano davanti a lui. Quando Wanda gli presenta i pirati che hanno salvato il suo paese, si inchina subito e li ringrazia. Poi li fa entrare dal duca.',
+        en: 'He is captain of the duke’s Musketeers and does everything at full power. He cannot stand anything sweet, words included: he throws the minks who talk of it in front of him into a bottomless ravine. When Wanda presents the pirates who saved his country, he bows at once and thanks them. Then he shows them in to the duke.',
       },
       status: [{ episode: 758, value: 'alive' }],
       affiliation: [
