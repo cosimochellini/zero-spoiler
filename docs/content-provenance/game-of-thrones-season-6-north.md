@@ -235,6 +235,51 @@ Stannis's march (334) are roles or states of the body; Wolkan's end of service
 (59) and Lyanna's, Wylla's and Barbrey's records have no later look within the
 stage.
 
+## Relationships (#1965)
+
+27 owners get stage-6 snapshots: 45 show entries and 49 book entries, 288 new
+cards. Wolkan's, Harald's, Lyanna's, Wylla's, Barbrey's and Arnolf's are in
+`season-6.relationships.ts`; a returning owner's stay in the module that filed
+it, in a `north6` block. The North row of `STAGE_6_GROUPS` lists them;
+`thronesSeason6NorthRelationships.test.ts` checks 94 steps, in both locales, at
+each pin and one before, and keeps each out of the other medium. Its helpers are
+in `src/test/thronesRelationships.ts`.
+
+Ordering: a show entry carries the Dance chapter its episode adapts (318 or 323
+for 51, 318 for 52, 284 for 53, 341 for Ramsay's letter in 54, 307 for the
+northern houses in 55 and 57, 291 for Glover's refusal, 301 for the lords at
+60), 344 otherwise; a show-only record's entries all sit at 344, its chapter
+gate. A book entry carries the first season-6 episode whose "In the books" list
+names its chapter (51 for A Ghost in Winterfell and Theon I, 52 for The Wayward
+Bride, 53 for Reek I, 54 for The Sacrifice, 57 for Davos III and The King's
+Prize, 60 for Davos IV and The Prince of Winterfell), or the stage's pace (52
+for Davos I, 53 for Davos II and Reek II, 55 for Reek III, 56 for The
+Turncloak), floored at the owner's episode gate (Barbrey's 318 sits at 55,
+Wyman's and Wylla's at 60).
+
+Left to other groups: Theon's show side from 54 and Asha's show side (#1968,
+#1970), Brienne's and Podrick's show side from 57 (#1970), Jon's (#1964),
+Davos's show side and Stannis's Wall chapters (#1964).
+
+Owner checks:
+
+- **Harald at 59**: the Game of Thrones Wiki says he is killed in the battle,
+  and that his fate is only confirmed in season 7. His cards and Ramsay's say he
+  leads the charge and that Ramsay's archers loose on their own men, not that he
+  dies.
+- **Wylla's Davos III scene** (291) comes before her gate (301), so her one
+  entry at 301 tells both chapters. Wyman's and Davos's 291 entries leave her
+  out, and no card names her betrothal to Little Walder, who dies at 323.
+- **Wolkan at 59**: he has no scene after "Home" (52). His 59 entry only says
+  that Ramsay, the lord he served, is beaten and fed to his hounds, so his page
+  does not show Ramsay as lord of Winterfell to the stage's edge.
+- **Davos and Stannis** step here in the books' North chapters only. If the
+  Wall's row (#1964) lists them too, they stay in that row alone, as the first
+  group's.
+- **The Wayward Bride (298) and A Ghost in Winterfell (318)** are ordered by the
+  episodes whose lists name them (52 and 51), not by the stage's pace this
+  filing gives them.
+
 ## Drawing audit (#1981)
 
 The owner's answers on the sixth stage's drawing audit, applied after this

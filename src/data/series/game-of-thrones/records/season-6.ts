@@ -304,6 +304,7 @@ export const season6: ThronesSaga = {
     // Myranda's body or burn it (Game of Thrones Wiki, Wolkan and "The Red
     // Woman"). The log holds no more: "Home" (52) is past his gate.
     'wolkan': {
+      relationships: season6Relationships.wolkan, // #1965
       // His service ends with the Boltons, beaten at Winterfell in "Battle of
       // the Bastards" (59) (#1985). He has no scene after "Home" (52) in the
       // season, so nothing is told of what he does next.
@@ -362,6 +363,7 @@ export const season6: ThronesSaga = {
     // Thrones Wiki, Harald Karstark and "Battle of the Bastards", Deaths).
     // Chapter 344 orders it.
     'harald-karstark': {
+      relationships: season6Relationships['harald-karstark'], // #1965
       role: [
         {
           episode: 53,
@@ -404,6 +406,7 @@ export const season6: ThronesSaga = {
     // Davos, then pledges her sixty-two fighting men (Game of Thrones Wiki,
     // Lyanna Mormont and "The Broken Man").
     'lyanna-mormont': {
+      relationships: season6Relationships['lyanna-mormont'], // #1965
       role: { it: 'Lady dell’Isola dell’Orso', en: 'Lady of Bear Island' },
       log: {
         it: 'È una bambina di dieci anni e governa l’Isola dell’Orso da quando sua madre, Maege Mormont, è morta combattendo per Robb Stark. Jon Snow, Sansa Stark e Davos Seaworth vanno da lei a chiedere uomini contro Ramsay Bolton. Lyanna li mette alla prova con domande dure, poi promette i sessantadue combattenti che le restano.',
@@ -428,6 +431,7 @@ export const season6: ThronesSaga = {
     // tells Davos how brave she was (A Wiki of Ice and Fire, Chapters 19 and
     // 29 and Wylla Manderly).
     'wylla-manderly': {
+      relationships: season6Relationships['wylla-manderly'], // #1965
       role: {
         it: 'Nipote di lord Wyman Manderly',
         en: 'Granddaughter of Lord Wyman Manderly',
@@ -458,6 +462,7 @@ export const season6: ThronesSaga = {
     // it, so it is left to the North's chronicle (owner check: A Wiki of
     // Ice and Fire's Barbrey page, not cached, cites it to Chapter 32).
     'barbrey-dustin': {
+      relationships: season6Relationships['barbrey-dustin'], // #1965
       role: {
         it: 'Lady di Città delle Tombe, vedova di lord Dustin',
         en: 'Lady of Barrowton, widow of Lord Dustin',
@@ -487,6 +492,7 @@ export const season6: ThronesSaga = {
     // 3, 12, 32 and 62 and Arnolf Karstark). The log holds what 284 tells;
     // the rest are role steps, each ordered as its record is.
     'arnolf-karstark': {
+      relationships: season6Relationships['arnolf-karstark'], // #1965
       role: [
         {
           episode: 53,

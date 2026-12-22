@@ -9509,6 +9509,772 @@ const kingsLanding6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, Winterfell and the North (#1965): the stage-6 snapshots of
+ * the season-2 characters in the North group. The show: Ramsay, Wyman
+ * and Brienne to "The Door" (55). The books: Ramsay, Wyman, Davos,
+ * Asha, Stannis's North chapters, Big Walder and Little Walder.
+ * Entries are ordered as `season-6.relationships.ts` explains. Facts
+ * from the Game of Thrones Wiki's season-6 episode and character pages
+ * and A Wiki of Ice and Fire's Dance chapters.
+ */
+const north6 = {
+  // Ramsay, the show.
+  raMyranda51: {
+    character: 'myranda',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'His lover, dead from her fall. He tells Maester Wolkan that she was the one who did not fear him, then has her body fed to the hounds.',
+      it: 'La sua amante, morta nella caduta. Dice al maestro Wolkan che lei era l’unica a non avere paura di lui, poi fa dare il suo corpo in pasto ai cani.',
+    },
+  },
+  raWolkan51: {
+    character: 'wolkan',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The Boltons’ maester, who asks whether to bury Myranda or burn her.',
+      it: 'Il maestro dei Bolton, che chiede se seppellire Myranda o bruciarla.',
+    },
+  },
+  raRoose51: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who warns him that they need Sansa to rally the North, and that if he fails to get her back, the son Walda carries may become heir in his place.',
+      it: 'Suo padre, che lo avverte che serve loro Sansa per avere il Nord dalla loro parte, e che se non la riprende il figlio che Walda porta in grembo potrebbe diventare erede al suo posto.',
+    },
+  },
+  raSansa51: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, fled with Reek. He has sent his best men and dogs after her.',
+      it: 'Sua moglie, fuggita con Reek. Le ha mandato dietro i suoi uomini migliori e i cani.',
+    },
+  },
+  raWalda51: {
+    character: 'walda-frey',
+    type: { en: 'Stepmother', it: 'Matrigna' },
+    summary: {
+      en: 'His father’s wife, who is carrying a child.',
+      it: 'La moglie di suo padre, che aspetta un figlio.',
+    },
+  },
+  raRoose52: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who warns him to act more sensibly. When Walda gives birth to a son, Ramsay stabs Roose to death and has the maester say he was poisoned.',
+      it: 'Suo padre, che lo avverte di agire con più giudizio. Quando Walda dà alla luce un figlio, Ramsay pugnala a morte Roose e fa dire al maestro che è stato avvelenato.',
+    },
+  },
+  raWalda52: {
+    character: 'walda-frey',
+    type: { en: 'Stepmother', it: 'Matrigna' },
+    summary: {
+      en: 'His father’s widow. Ramsay feeds Walda and her newborn son to his hounds.',
+      it: 'La vedova di suo padre. Ramsay dà Walda e il figlio appena nato in pasto ai suoi cani.',
+    },
+  },
+  raWolkan52: {
+    character: 'wolkan',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester who brings word of the birth and sees Ramsay kill Roose. On Ramsay’s orders he sends ravens to say that enemies poisoned Roose.',
+      it: 'Il maestro che porta la notizia della nascita e vede Ramsay uccidere Roose. Per ordine di Ramsay manda i corvi ad annunciare che dei nemici hanno avvelenato Roose.',
+    },
+  },
+  raSansa52: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, whom he would take back by storming Castle Black. Roose warns that it would turn the whole North against them.',
+      it: 'Sua moglie, che vorrebbe riprendersi assaltando Castello Nero. Roose lo avverte che metterebbe tutto il Nord contro di loro.',
+    },
+  },
+  raSmalljon53: {
+    character: 'smalljon-umber',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The lord of Last Hearth, who will not kneel to him but joins him against Jon Snow and the wildlings. As a gift the Smalljon brings Rickon and Osha, with Shaggydog’s head.',
+      it: 'Il lord di Ultimo Focolare, che non si inginocchia davanti a lui ma si unisce a lui contro Jon Snow e i bruti. In dono Smalljon gli porta Rickon e Osha, con la testa di Cagnaccio.',
+    },
+  },
+  raRickon53: {
+    character: 'rickon-stark',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The youngest Stark, now in his hands. Ramsay welcomes Rickon home.',
+      it: 'Il più giovane degli Stark, ora nelle sue mani. Ramsay dà a Rickon il bentornato a casa.',
+    },
+  },
+  raHarald53: {
+    character: 'harald-karstark',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The lord of Karhold, who has sworn House Karstark to the Boltons since Robb Stark beheaded his father.',
+      it: 'Il lord di Karhold, che ha legato Casa Karstark ai Bolton da quando Robb Stark ha fatto decapitare suo padre.',
+    },
+  },
+  raOsha53: {
+    character: 'osha',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The wildling woman brought in with Rickon.',
+      it: 'La bruta portata al suo cospetto insieme a Rickon.',
+    },
+  },
+  raOsha54: {
+    character: 'osha',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The wildling, who disowns the Starks and climbs onto his lap, reaching for his knife. Reek has told him how she tricked Theon, and Ramsay cuts her throat.',
+      it: 'La bruta, che rinnega gli Stark e gli sale in grembo, cercando di prendergli il coltello. Reek gli ha raccontato come lei abbia ingannato Theon, e Ramsay le taglia la gola.',
+    },
+  },
+  raJon54: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Sansa’s half-brother at Castle Black. Ramsay writes to him that he holds Rickon, and demands Sansa back.',
+      it: 'Il fratellastro di Sansa a Castello Nero. Ramsay gli scrive di avere Rickon e pretende che Sansa gli sia restituita.',
+    },
+  },
+  raSansa54: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, at Castle Black with Jon. Ramsay’s letter demands her return.',
+      it: 'Sua moglie, a Castello Nero con Jon. La lettera di Ramsay ne pretende il ritorno.',
+    },
+  },
+  raJon59: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Sansa’s half-brother, who meets him in battle before Winterfell. Ramsay will not fight Jon alone; once the battle is lost, Jon beats him to the ground in the courtyard.',
+      it: 'Il fratellastro di Sansa, che lo affronta in battaglia davanti a Grande Inverno. Ramsay rifiuta di battersi da solo con Jon; persa la battaglia, Jon lo atterra a pugni nel cortile.',
+    },
+  },
+  raRickon59: {
+    character: 'rickon-stark',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The boy he sends running to Jon across the field, and shoots with an arrow before Jon can reach him.',
+      it: 'Il ragazzo che manda di corsa verso Jon attraverso il campo, e colpisce con una freccia prima che Jon lo raggiunga.',
+    },
+  },
+  raSansa59: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who leaves him bound in his kennels with his starving hounds.',
+      it: 'Sua moglie, che lo lascia legato nei canili con i suoi cani affamati.',
+    },
+  },
+  raSmalljon59: {
+    character: 'smalljon-umber',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Lord Umber, who leads the spearmen that close round Jon’s army, and is killed in the battle.',
+      it: 'Lord Umber, che guida i lancieri che accerchiano l’esercito di Jon, e muore in battaglia.',
+    },
+  },
+  raHarald59: {
+    character: 'harald-karstark',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Lord Karstark, who leads the Bolton horse in the charge. Ramsay has his archers loose into the press, on his own men as well.',
+      it: 'Lord Karstark, che guida la carica della cavalleria dei Bolton. Ramsay fa tirare i suoi arcieri nella mischia, anche sui suoi uomini.',
+    },
+  },
+  // Wyman, the show.
+  wmJon60: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, who has avenged the Red Wedding. Wyman admits he was wrong to ignore Jon’s summons, then draws his sword and kneels to the White Wolf.',
+      it: 'Jon, che ha vendicato le Nozze Rosse. Wyman ammette di aver sbagliato a ignorare la sua chiamata, poi sguaina la spada e si inginocchia davanti al Lupo Bianco.',
+    },
+  },
+  wmLyanna60: {
+    character: 'lyanna-mormont',
+    type: { en: 'Accuser', it: 'Accusatrice' },
+    summary: {
+      en: 'The young lady of Bear Island, who shames him for ignoring the Starks’ summons though his son was murdered at the Red Wedding.',
+      it: 'La giovane lady dell’Isola dell’Orso, che lo svergogna per aver ignorato la chiamata degli Stark anche se suo figlio è stato assassinato alle Nozze Rosse.',
+    },
+  },
+  wmRobb60: {
+    character: 'robb-stark',
+    type: { en: 'Young Wolf', it: 'Giovane Lupo' },
+    summary: {
+      en: 'The Young Wolf, for whom Wyman’s son died at the Red Wedding.',
+      it: 'Il Giovane Lupo, per il quale il figlio di Wyman è morto alle Nozze Rosse.',
+    },
+  },
+  // Brienne, the show.
+  brSansa51: {
+    character: 'sansa-stark',
+    type: { en: 'Lady she serves', it: 'Lady che serve' },
+    summary: {
+      en: 'Catelyn’s daughter, whom she saves from the Bolton hunters. Brienne pledges her service, and Sansa accepts it.',
+      it: 'La figlia di Catelyn, che salva dai cacciatori dei Bolton. Brienne le offre i suoi servigi, e Sansa li accetta.',
+    },
+  },
+  brTheon51: {
+    character: 'theon-greyjoy',
+    type: { en: 'Sansa’s companion', it: 'Compagno di Sansa' },
+    summary: {
+      en: 'The man who fled Winterfell with Sansa. He kills a hunter who has Podrick down.',
+      it: 'L’uomo fuggito da Grande Inverno con Sansa. Uccide un cacciatore che ha atterrato Podrick.',
+    },
+  },
+  brPodrick51: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, who kills one of the hunters with what she has taught him.',
+      it: 'Il suo scudiero, che uccide uno dei cacciatori con ciò che lei gli ha insegnato.',
+    },
+  },
+  brRamsay51: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Sansa’s husband, whose men hunt her. Brienne kills most of them.',
+      it: 'Il marito di Sansa, i cui uomini le danno la caccia. Brienne ne uccide la maggior parte.',
+    },
+  },
+  brMelisandre54: {
+    character: 'melisandre',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The red priestess, at Castle Black. Brienne warns her that she does not forgive or forget.',
+      it: 'La sacerdotessa rossa, a Castello Nero. Brienne la avverte che lei non perdona e non dimentica.',
+    },
+  },
+  brDavos54: {
+    character: 'davos-seaworth',
+    type: { en: 'Stannis’s Hand', it: 'Primo Cavaliere di Stannis' },
+    summary: {
+      en: 'Stannis’s former Hand, at Castle Black. Brienne tells Davos that she executed Stannis.',
+      it: 'L’ex Primo Cavaliere di Stannis, a Castello Nero. Brienne dice a Davos di aver giustiziato Stannis.',
+    },
+  },
+  brStannis54: {
+    character: 'stannis-baratheon',
+    type: { en: 'Renly’s killer', it: 'Assassino di Renly' },
+    summary: {
+      en: 'The king who admitted to her that he killed Renly by blood magic. Brienne executed him.',
+      it: 'Il re che le ha ammesso di aver ucciso Renly con la magia del sangue. Brienne lo ha giustiziato.',
+    },
+  },
+  brJon54: {
+    character: 'jon-snow',
+    type: { en: 'Sansa’s half-brother', it: 'Fratellastro di Sansa' },
+    summary: {
+      en: 'Sansa’s half-brother, whom she brings Sansa to at Castle Black.',
+      it: 'Il fratellastro di Sansa, da cui porta Sansa a Castello Nero.',
+    },
+  },
+  brSansa55: {
+    character: 'sansa-stark',
+    type: { en: 'Lady she serves', it: 'Lady che serve' },
+    summary: {
+      en: 'The lady she serves, who sends Brienne and Podrick to Riverrun to win the Blackfish’s help.',
+      it: 'La lady che serve, che manda Brienne e Podrick a Delta delle Acque per ottenere l’aiuto del Pesce Nero.',
+    },
+  },
+  brPetyr55: {
+    character: 'petyr-baelish',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Littlefinger, whom Sansa meets at Mole’s Town with Brienne beside her. Sansa refuses his help.',
+      it: 'Ditocorto, che Sansa incontra alla Città della Talpa con Brienne al suo fianco. Sansa rifiuta il suo aiuto.',
+    },
+  },
+  brBrynden55: {
+    character: 'brynden-tully',
+    type: { en: 'Blackfish', it: 'Pesce Nero' },
+    summary: {
+      en: 'Sansa’s great-uncle, who holds Riverrun. Brienne rides to ask for his help.',
+      it: 'Il prozio di Sansa, che tiene Delta delle Acque. Brienne parte per chiedergli aiuto.',
+    },
+  },
+  // Ramsay, the books.
+  raTheon284: {
+    character: 'theon-greyjoy',
+    type: { en: 'Reek', it: 'Reek' },
+    summary: {
+      en: 'Reek, brought up from the dungeons. Ramsay mocks him before his guests, then promises him a bath: Ramsay rides to war, and needs Reek to bring home his bride.',
+      it: 'Reek, portato su dalle segrete. Ramsay lo deride davanti ai suoi ospiti, poi gli promette un bagno: parte per la guerra e ha bisogno di Reek per portare a casa la sua sposa.',
+    },
+  },
+  raArnolf284: {
+    character: 'arnolf-karstark',
+    type: { en: 'Guest', it: 'Ospite' },
+    summary: {
+      en: 'The castellan of Karhold, a guest at the Dreadfort, who knows Reek for Stark’s ward.',
+      it: 'Il castellano di Karhold, ospite a Forte Terrore, che riconosce in Reek il pupillo di Stark.',
+    },
+  },
+  raBigWalder284: {
+    character: 'big-walder-frey',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'A Frey boy in his service, who fetches Reek from his cell.',
+      it: 'Un ragazzo Frey al suo servizio, che va a prendere Reek nella sua cella.',
+    },
+  },
+  raLittleWalder284: {
+    character: 'little-walder-frey',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'The other Frey boy in his service, Big Walder’s cousin.',
+      it: 'L’altro ragazzo Frey al suo servizio, cugino di Big Walder.',
+    },
+  },
+  raTheon292: {
+    character: 'theon-greyjoy',
+    type: { en: 'Reek', it: 'Reek' },
+    summary: {
+      en: 'Reek, whom he sends to Moat Cailin to talk the ironborn into yielding. Pleased, Ramsay rewards him with a place among his dogs.',
+      it: 'Reek, che manda a Moat Cailin a convincere gli uomini di ferro alla resa. Soddisfatto, Ramsay lo ricompensa con un posto tra i suoi cani.',
+    },
+  },
+  raRoose292: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who joins him at Moat Cailin with a host of Freys and Ramsay’s bride.',
+      it: 'Suo padre, che lo raggiunge a Moat Cailin con un esercito di Frey e la sposa di Ramsay.',
+    },
+  },
+  raJeyne292: {
+    character: 'jeyne-poole',
+    type: { en: 'Bride', it: 'Sposa' },
+    summary: {
+      en: 'The girl brought north for him as Arya Stark.',
+      it: 'La ragazza portata al nord per lui come Arya Stark.',
+    },
+  },
+  raRoose304: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who rebukes him for his reckless cruelty and for speaking of the sack of Winterfell. Roose has the wedding held at Winterfell instead, to draw Stannis there.',
+      it: 'Suo padre, che lo rimprovera per la sua crudeltà sconsiderata e perché parla del sacco di Grande Inverno. Roose sposta le nozze a Grande Inverno, per attirarvi Stannis.',
+    },
+  },
+  raBarbrey304: {
+    character: 'barbrey-dustin',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The lady of Barrowton, who hates him. She holds him responsible for Domeric’s death, Roose says.',
+      it: 'La lady di Città delle Tombe, che lo odia. Lo ritiene responsabile della morte di Domeric, dice Roose.',
+    },
+  },
+  raTheon304: {
+    character: 'theon-greyjoy',
+    type: { en: 'Reek', it: 'Reek' },
+    summary: {
+      en: 'Reek, who cannot catch the severed head he throws him. When Roose takes Reek away, Ramsay tells him to report everything.',
+      it: 'Reek, che non riesce a prendere la testa mozzata che gli lancia. Quando Roose porta via Reek, Ramsay gli dice di riferirgli tutto.',
+    },
+  },
+  raWalda304: {
+    character: 'walda-frey',
+    type: { en: 'Stepmother', it: 'Matrigna' },
+    summary: {
+      en: 'His father’s new wife. Roose expects Ramsay to kill any sons she bears him.',
+      it: 'La nuova moglie di suo padre. Roose si aspetta che Ramsay uccida qualunque figlio lei gli dia.',
+    },
+  },
+  raArnolf304: {
+    character: 'arnolf-karstark',
+    type: { en: 'Secret ally', it: 'Alleato segreto' },
+    summary: {
+      en: 'The castellan of Karhold, who has baited Stannis toward the Dreadfort and means to turn on him at Winterfell.',
+      it: 'Il castellano di Karhold, che ha attirato Stannis verso Forte Terrore e intende tradirlo a Grande Inverno.',
+    },
+  },
+  raJeyne309: {
+    character: 'jeyne-poole',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'The girl passed off as Arya Stark, whom he weds in Winterfell’s godswood. In his chambers he makes Reek cut her clothes off with a knife.',
+      it: 'La ragazza fatta passare per Arya Stark, che sposa nel parco degli dei di Grande Inverno. Nelle sue stanze fa tagliare a Reek i suoi vestiti con un coltello.',
+    },
+  },
+  raTheon309: {
+    character: 'theon-greyjoy',
+    type: { en: 'Reek', it: 'Reek' },
+    summary: {
+      en: 'Reek, who gives the bride away in the godswood.',
+      it: 'Reek, che consegna la sposa nel parco degli dei.',
+    },
+  },
+  raRoose323: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, with whom he ends the fight in the hall over Little Walder’s death.',
+      it: 'Suo padre, con cui mette fine alla rissa nella sala per la morte di Little Walder.',
+    },
+  },
+  raLittleWalder323: {
+    character: 'little-walder-frey',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'His squire, found dead in the snow.',
+      it: 'Il suo scudiero, trovato morto nella neve.',
+    },
+  },
+  raWyman323: {
+    character: 'wyman-manderly',
+    type: { en: 'Northern lord', it: 'Lord del Nord' },
+    summary: {
+      en: 'Lord Manderly, wounded by Hosteen Frey in the fight.',
+      it: 'Lord Manderly, ferito da Hosteen Frey nella rissa.',
+    },
+  },
+  // Big Walder, the books.
+  bwTheon284: {
+    character: 'theon-greyjoy',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Reek, whom he and his cousin fetch from the cells.',
+      it: 'Reek, che lui e suo cugino vanno a prendere nelle celle.',
+    },
+  },
+  bwRamsay284: {
+    character: 'ramsay-snow',
+    type: { en: 'Lord he serves', it: 'Signore che serve' },
+    summary: {
+      en: 'Lord Ramsay, whom the two Frey boys serve at the Dreadfort.',
+      it: 'Lord Ramsay, che i due ragazzi Frey servono a Forte Terrore.',
+    },
+  },
+  bwTheon304: {
+    character: 'theon-greyjoy',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Reek, whom he follows to the stables. Big Walder tells him the severed head was an old man’s, one who called Ramsay Lord Snow.',
+      it: 'Reek, che segue alle stalle. Big Walder gli dice che la testa mozzata era di un vecchio, uno che chiamava Ramsay lord Snow.',
+    },
+  },
+  bwLittleWalder323: {
+    character: 'little-walder-frey',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, found dead in the snow. Big Walder says Little Walder had gone out to collect silver he was owed.',
+      it: 'Suo cugino, trovato morto nella neve. Big Walder dice che Little Walder era uscito a riscuotere dell’argento che gli spettava.',
+    },
+  },
+  bwWyman323: {
+    character: 'wyman-manderly',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Lord Manderly, whose men Big Walder blames for his cousin’s death.',
+      it: 'Lord Manderly, i cui uomini Big Walder accusa della morte di suo cugino.',
+    },
+  },
+  // Little Walder, the books.
+  lwTheon284: {
+    character: 'theon-greyjoy',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Reek, the cowering prisoner he and Big Walder bring before Ramsay.',
+      it: 'Reek, il prigioniero tremante che lui e Big Walder portano davanti a Ramsay.',
+    },
+  },
+  lwRamsay284: {
+    character: 'ramsay-snow',
+    type: { en: 'Lord he serves', it: 'Signore che serve' },
+    summary: {
+      en: 'Lord Ramsay, in whose service the two Frey boys are at the Dreadfort.',
+      it: 'Lord Ramsay, al cui servizio sono i due ragazzi Frey a Forte Terrore.',
+    },
+  },
+  // Wyman, the books.
+  wmDavos291: {
+    character: 'davos-seaworth',
+    type: { en: 'Envoy', it: 'Inviato' },
+    summary: {
+      en: 'Stannis’s Hand, who asks him to side with Stannis. Before the Freys, Wyman calls for Davos’s head and has him dragged off to a cell.',
+      it: 'Il Primo Cavaliere di Stannis, che gli chiede di schierarsi con Stannis. Davanti ai Frey, Wyman chiede la testa di Davos e lo fa trascinare in una cella.',
+    },
+  },
+  wmWendel291: {
+    character: 'wendel-manderly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, killed at the Twins. The Freys bring his bones home and claim that Robb, turned wolf, killed him.',
+      it: 'Suo figlio, ucciso alle Torri Gemelle. I Frey riportano a casa le sue ossa e sostengono che sia stato Robb, trasformato in lupo, a ucciderlo.',
+    },
+  },
+  wmRobb291: {
+    character: 'robb-stark',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The young king whose name the Freys blacken at Wyman’s court.',
+      it: 'Il giovane re di cui i Frey infangano il nome alla corte di Wyman.',
+    },
+  },
+  wmDavos301: {
+    character: 'davos-seaworth',
+    type: { en: 'Envoy', it: 'Inviato' },
+    summary: {
+      en: 'Stannis’s Hand, whom he has kept alive, putting another man’s head on the gate in his place. Wyman will pledge his lands to Stannis if Davos brings home Rickon Stark.',
+      it: 'Il Primo Cavaliere di Stannis, che ha tenuto in vita mettendo sulla porta la testa di un altro uomo al suo posto. Wyman giurerà le sue terre a Stannis se Davos riporterà a casa Rickon Stark.',
+    },
+  },
+  wmRickon301: {
+    character: 'rickon-stark',
+    type: { en: 'True liege', it: 'Vero signore' },
+    summary: {
+      en: 'Eddard Stark’s youngest son, alive, and his true liege.',
+      it: 'Il figlio più giovane di Eddard Stark, vivo, e suo vero signore.',
+    },
+  },
+  wmWex301: {
+    character: 'wex-pyke',
+    type: { en: 'Witness', it: 'Testimone' },
+    summary: {
+      en: 'Theon’s mute squire, who lived through the sack of Winterfell and shows on a map where Rickon went.',
+      it: 'Lo scudiero muto di Theon, sopravvissuto al sacco di Grande Inverno, che indica su una mappa dove è andato Rickon.',
+    },
+  },
+  wmRobett301: {
+    character: 'robett-glover',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Robett Glover, who brings Davos to him in secret.',
+      it: 'Robett Glover, che gli porta Davos in segreto.',
+    },
+  },
+  wmWylla301: {
+    character: 'wylla-manderly',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'His granddaughter, who spoke up for Davos and for the Starks before his court. He praises her courage to Davos.',
+      it: 'Sua nipote, che davanti alla sua corte ha preso le parti di Davos e degli Stark. Lui ne loda il coraggio davanti a Davos.',
+    },
+  },
+  wmLittleWalder323: {
+    character: 'little-walder-frey',
+    type: { en: 'Dead Frey', it: 'Frey morto' },
+    summary: {
+      en: 'The Frey boy found dead at Winterfell, whom Wyman mocks before the hall along with all his house.',
+      it: 'Il ragazzo Frey trovato morto a Grande Inverno, che Wyman deride davanti alla sala insieme a tutta la sua casata.',
+    },
+  },
+  wmRoose323: {
+    character: 'roose-bolton',
+    type: { en: 'Warden of the North', it: 'Protettore del Nord' },
+    summary: {
+      en: 'Lord Bolton, who with Ramsay ends the fight in which Hosteen Frey wounds Wyman.',
+      it: 'Lord Bolton, che con Ramsay mette fine alla rissa in cui Hosteen Frey ferisce Wyman.',
+    },
+  },
+  // Davos, the books.
+  dvStannis281: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'His king, whose cause Salladhor Saan has given up. Davos means to reach White Harbor for Stannis.',
+      it: 'Il suo re, la cui causa Salladhor Saan ha abbandonato. Davos intende raggiungere Porto Bianco per conto di Stannis.',
+    },
+  },
+  dvSalladhor281: {
+    character: 'salladhor-saan',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'His old friend, who has left him on the Three Sisters and sailed south, tired of Stannis’s broken promises.',
+      it: 'Il suo vecchio amico, che lo ha lasciato sulle Tre Sorelle ed è salpato verso sud, stanco delle promesse non mantenute di Stannis.',
+    },
+  },
+  dvWyman281: {
+    character: 'wyman-manderly',
+    type: { en: 'Lord he seeks', it: 'Lord che cerca' },
+    summary: {
+      en: 'The lord of White Harbor, who has sworn to King Tommen, Lord Borrell tells him.',
+      it: 'Il lord di Porto Bianco, che ha giurato fedeltà a re Tommen, gli dice lord Borrell.',
+    },
+  },
+  dvWyman287: {
+    character: 'wyman-manderly',
+    type: { en: 'Lord he seeks', it: 'Lord che cerca' },
+    summary: {
+      en: 'Lord Manderly, whom Davos hopes to win for Stannis until he sees King Tommen’s warship in the harbour. The Freys have brought the bones of Wyman’s son.',
+      it: 'Lord Manderly, che Davos spera di conquistare a Stannis finché non vede nel porto la nave da guerra di re Tommen. I Frey hanno riportato le ossa del figlio di Wyman.',
+    },
+  },
+  dvWyman291: {
+    character: 'wyman-manderly',
+    type: { en: 'Judge', it: 'Giudice' },
+    summary: {
+      en: 'Lord Manderly, who hears him out, then before the Freys calls for his head and has him dragged off to a cell.',
+      it: 'Lord Manderly, che lo ascolta, poi davanti ai Frey chiede la sua testa e lo fa trascinare in una cella.',
+    },
+  },
+  dvRobb291: {
+    character: 'robb-stark',
+    type: { en: 'Slandered king', it: 'Re calunniato' },
+    summary: {
+      en: 'The young king the Freys slander at court: they say he turned into a wolf at the wedding. Davos doubts them.',
+      it: 'Il giovane re che i Frey calunniano a corte: dicono che si sia trasformato in lupo alle nozze. Davos dubita di loro.',
+    },
+  },
+  dvWyman301: {
+    character: 'wyman-manderly',
+    type: { en: 'Secret ally', it: 'Alleato segreto' },
+    summary: {
+      en: 'Lord Manderly, who had another man beheaded in Davos’s place. He will give Stannis his lands if Davos brings back Rickon Stark.',
+      it: 'Lord Manderly, che ha fatto decapitare un altro uomo al posto di Davos. Darà a Stannis le sue terre se Davos riporterà Rickon Stark.',
+    },
+  },
+  dvRobett301: {
+    character: 'robett-glover',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'Robett Glover, who leads him from his cell to Lord Wyman and tells him that Theon is being flayed by the Boltons.',
+      it: 'Robett Glover, che lo conduce dalla sua cella da lord Wyman e gli racconta che i Bolton stanno scuoiando Theon.',
+    },
+  },
+  dvRickon301: {
+    character: 'rickon-stark',
+    type: { en: 'Boy he must find', it: 'Ragazzo da trovare' },
+    summary: {
+      en: 'Eddard Stark’s youngest son, whom Lord Wyman sends Davos to smuggle home.',
+      it: 'Il figlio più giovane di Eddard Stark, che lord Wyman manda Davos a riportare a casa di nascosto.',
+    },
+  },
+  dvWex301: {
+    character: 'wex-pyke',
+    type: { en: 'Witness', it: 'Testimone' },
+    summary: {
+      en: 'Theon’s mute squire, who throws a dagger at the map to show where Rickon went.',
+      it: 'Lo scudiero muto di Theon, che lancia un pugnale sulla mappa per mostrare dove è andato Rickon.',
+    },
+  },
+  // Asha, the books.
+  agRamsay298: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Roose Bolton’s bastard, who has taken Moat Cailin. His letter, written in ironborn blood, comes with a strip of Theon’s skin.',
+      it: 'Il bastardo di Roose Bolton, che ha preso Moat Cailin. La sua lettera, scritta con il sangue degli uomini di ferro, arriva con un lembo della pelle di Theon.',
+    },
+  },
+  agTheon298: {
+    character: 'theon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, Ramsay’s prisoner.',
+      it: 'Suo fratello, prigioniero di Ramsay.',
+    },
+  },
+  agStannis298: {
+    character: 'stannis-baratheon',
+    type: { en: 'Claimant', it: 'Pretendente' },
+    summary: {
+      en: 'The king who has written to her demanding homage.',
+      it: 'Il re che le ha scritto per chiederle omaggio.',
+    },
+  },
+  agEuron298: {
+    character: 'euron-greyjoy',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'Her uncle, the king, who has married her off in her absence, so she cannot go home without bowing to the husband he chose.',
+      it: 'Suo zio, il re, che l’ha data in sposa in sua assenza: lei non può tornare a casa senza piegarsi al marito che lui ha scelto.',
+    },
+  },
+  agStannis314: {
+    character: 'stannis-baratheon',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The king whose host took Deepwood Motte and who keeps her in chains on his march to Winterfell. Speaking of his brother Robert only angers him.',
+      it: 'Il re il cui esercito ha preso Deepwood Motte e che la tiene in catene durante la marcia su Grande Inverno. Parlargli di suo fratello Robert lo fa solo arrabbiare.',
+    },
+  },
+  agTheon334: {
+    character: 'theon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, brought to Stannis’s camp from Winterfell and so aged that she does not know him until he says who he is.',
+      it: 'Suo fratello, portato al campo di Stannis da Grande Inverno e così invecchiato che lei non lo riconosce finché lui non dice chi è.',
+    },
+  },
+  agStannis334: {
+    character: 'stannis-baratheon',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The king, snowbound at the crofters’ village, who lets his queen’s men burn four men caught eating the dead.',
+      it: 'Il re, bloccato dalla neve nel villaggio di contadini, che lascia che gli uomini della regina brucino quattro uomini sorpresi a mangiare i morti.',
+    },
+  },
+  agArnolf334: {
+    character: 'arnolf-karstark',
+    type: { en: 'Karstark', it: 'Karstark' },
+    summary: {
+      en: 'The castellan of Karhold, whose men have joined Stannis’s host.',
+      it: 'Il castellano di Karhold, i cui uomini si sono uniti all’esercito di Stannis.',
+    },
+  },
+  agJeyne334: {
+    character: 'jeyne-poole',
+    type: { en: 'Girl with Theon', it: 'Ragazza con Theon' },
+    summary: {
+      en: 'The girl who comes with Theon, her nose black with frostbite.',
+      it: 'La ragazza che arriva con Theon, il naso nero per il congelamento.',
+    },
+  },
+  // Stannis, the books.
+  stAsha314: {
+    character: 'asha-greyjoy',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The kraken’s daughter, taken at Deepwood Motte. He means to show her at Winterfell as his captive; her talk of Robert angers him.',
+      it: 'La figlia del kraken, catturata a Deepwood Motte. Intende mostrarla a Grande Inverno come sua prigioniera; quando lei gli parla di Robert, si arrabbia.',
+    },
+  },
+  stRoose314: {
+    character: 'roose-bolton',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Lord Bolton, at Winterfell, against whom Stannis marches through the snow.',
+      it: 'Lord Bolton, a Grande Inverno, contro cui Stannis marcia nella neve.',
+    },
+  },
+  stArnolf334: {
+    character: 'arnolf-karstark',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The castellan of Karhold, who joins him at the crofters’ village with his men.',
+      it: 'Il castellano di Karhold, che lo raggiunge al villaggio di contadini con i suoi uomini.',
+    },
+  },
+  stAsha334: {
+    character: 'asha-greyjoy',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'His captive, whose brother is brought to his camp.',
+      it: 'La sua prigioniera, il cui fratello viene portato al suo campo.',
+    },
+  },
+  stTheon334: {
+    character: 'theon-greyjoy',
+    type: { en: 'Turncloak', it: 'Voltagabbana' },
+    summary: {
+      en: 'Theon Greyjoy, brought to the camp from Winterfell with a girl.',
+      it: 'Theon Greyjoy, portato al campo da Grande Inverno insieme a una ragazza.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -11248,6 +12014,44 @@ export const season2Relationships = {
         riverlands5.ashBalon255,
       ],
     },
+    // Stage 6 (#1965), the books: The Wayward Bride (298), ordered by "Home"
+    // (52), which lists it, The King's Prize (314) and The Sacrifice (334).
+    // Her show side is the Iron Islands and Meereen groups' (#1970, #1968).
+    // See the `north6` block.
+    {
+      episode: 52,
+      chapter: 298,
+      source: 'chapter',
+      value: [
+        north6.agRamsay298,
+        north6.agTheon298,
+        north6.agStannis298,
+        north6.agEuron298,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 314,
+      source: 'chapter',
+      value: [
+        north6.agStannis314,
+        north6.agTheon298,
+        north6.agRamsay298,
+        north6.agEuron298,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 334,
+      source: 'chapter',
+      value: [
+        north6.agTheon334,
+        north6.agStannis334,
+        north6.agArnolf334,
+        north6.agJeyne334,
+        north6.agEuron298,
+      ],
+    },
   ],
   'aeron-greyjoy': [
     {
@@ -11840,6 +12644,131 @@ export const season2Relationships = {
         winterfell5.ramRoose48,
       ],
     },
+    // Stage 6 (#1965), the show: "The Red Woman" (51) to "Battle of the
+    // Bastards" (59). "The Red Woman" lists A Ghost in Winterfell (318),
+    // "Oathbreaker" (53) Reek I (284) and "Book of the Stranger" (54) Jon XIII
+    // (341); the rest are ordered at 344. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 318,
+      source: 'episode',
+      value: [
+        north6.raMyranda51,
+        north6.raWolkan51,
+        north6.raRoose51,
+        north6.raSansa51,
+        north6.raWalda51,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.raRoose52,
+        north6.raWalda52,
+        north6.raWolkan52,
+        north6.raSansa52,
+        north6.raMyranda51,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 284,
+      source: 'episode',
+      value: [
+        north6.raSmalljon53,
+        north6.raRickon53,
+        north6.raHarald53,
+        north6.raOsha53,
+        north6.raRoose52,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        north6.raOsha54,
+        north6.raJon54,
+        north6.raSansa54,
+        north6.raRickon53,
+        north6.raSmalljon53,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.raJon59,
+        north6.raRickon59,
+        north6.raSansa59,
+        north6.raSmalljon59,
+        north6.raHarald59,
+      ],
+    },
+    // Stage 6 (#1965), the books: Reek I (284), Reek II (292), Reek III (304),
+    // The Prince of Winterfell (309) and Theon I (323).
+    {
+      episode: 53,
+      chapter: 284,
+      source: 'chapter',
+      value: [
+        north6.raTheon284,
+        north6.raArnolf284,
+        north6.raBigWalder284,
+        north6.raLittleWalder284,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 292,
+      source: 'chapter',
+      value: [
+        north6.raTheon292,
+        north6.raRoose292,
+        north6.raJeyne292,
+        north6.raBigWalder284,
+        north6.raLittleWalder284,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 304,
+      source: 'chapter',
+      value: [
+        north6.raRoose304,
+        north6.raBarbrey304,
+        north6.raTheon304,
+        north6.raWalda304,
+        north6.raArnolf304,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 309,
+      source: 'chapter',
+      value: [
+        north6.raJeyne309,
+        north6.raTheon309,
+        north6.raRoose304,
+        north6.raBarbrey304,
+        north6.raWalda304,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'chapter',
+      value: [
+        north6.raRoose323,
+        north6.raLittleWalder323,
+        north6.raWyman323,
+        north6.raJeyne309,
+        north6.raTheon309,
+      ],
+    },
   ],
   'big-walder-frey': [
     {
@@ -11852,6 +12781,31 @@ export const season2Relationships = {
         winterfell.bigLuwin,
         winterfell.bigRickon,
         winterfell.bigWalder,
+      ],
+    },
+    // Stage 6 (#1965), the books: Reek I (284), Reek III (304) and Theon I
+    // (323). See the `north6` block.
+    {
+      episode: 53,
+      chapter: 284,
+      source: 'chapter',
+      value: [north6.bwTheon284, north6.bwRamsay284],
+    },
+    {
+      episode: 55,
+      chapter: 304,
+      source: 'chapter',
+      value: [north6.bwTheon304, north6.bwRamsay284],
+    },
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'chapter',
+      value: [
+        north6.bwLittleWalder323,
+        north6.bwWyman323,
+        north6.bwTheon304,
+        north6.bwRamsay284,
       ],
     },
   ],
@@ -11867,6 +12821,14 @@ export const season2Relationships = {
         winterfell.litShaggydog,
         winterfell.litLuwin,
       ],
+    },
+    // Stage 6 (#1965), the books: Reek I (284). He is found dead in Theon I
+    // (323) and keeps the cards he died with. See the `north6` block.
+    {
+      episode: 53,
+      chapter: 284,
+      source: 'chapter',
+      value: [north6.lwTheon284, north6.lwRamsay284],
     },
   ],
   'wyman-manderly': [
@@ -11886,6 +12848,48 @@ export const season2Relationships = {
       chapter: 109,
       source: 'chapter',
       value: [winterfell.wymDonellaDead, winterfell.wymRodrik109],
+    },
+    // Stage 6 (#1965), the show, where he opens: "The Winds of Winter" (60),
+    // ordered by Davos IV (301), which the episode lists; the books: Davos III
+    // (291), Davos IV (301) and Theon I (323), at his episode gate (60). See
+    // the `north6` block.
+    {
+      episode: 60,
+      chapter: 301,
+      source: 'episode',
+      value: [north6.wmJon60, north6.wmLyanna60, north6.wmRobb60],
+    },
+    // Stage 6 (#1965), the books: Davos III (291), Davos IV (301) and Theon I
+    // (323). See the `north6` block.
+    {
+      episode: 60,
+      chapter: 291,
+      source: 'chapter',
+      value: [north6.wmDavos291, north6.wmWendel291, north6.wmRobb291],
+    },
+    {
+      episode: 60,
+      chapter: 301,
+      source: 'chapter',
+      value: [
+        north6.wmDavos301,
+        north6.wmRickon301,
+        north6.wmWex301,
+        north6.wmRobett301,
+        north6.wmWylla301,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 323,
+      source: 'chapter',
+      value: [
+        north6.wmLittleWalder323,
+        north6.wmRoose323,
+        north6.wmDavos301,
+        north6.wmRickon301,
+        north6.wmWylla301,
+      ],
     },
   ],
   'donella-hornwood': [
@@ -12619,6 +13623,26 @@ export const season2Relationships = {
         wall5.staDavos49,
       ],
     },
+    // Stage 6 (#1965), the books: The King's Prize (314) and The Sacrifice
+    // (334). His Dance chapters at the Wall are the Wall group's (#1964). See
+    // the `north6` block.
+    {
+      episode: 57,
+      chapter: 314,
+      source: 'chapter',
+      value: [north6.stAsha314, north6.stRoose314],
+    },
+    {
+      episode: 54,
+      chapter: 334,
+      source: 'chapter',
+      value: [
+        north6.stArnolf334,
+        north6.stAsha334,
+        north6.stTheon334,
+        north6.stRoose314,
+      ],
+    },
   ],
   'melisandre': [
     {
@@ -13151,6 +14175,39 @@ export const season2Relationships = {
         wall5.daStannis50,
         wall5.daShireen49,
         wall5.daMance41,
+      ],
+    },
+    // Stage 6 (#1965), the books: Davos I (281) to Davos IV (301), each
+    // ordered by the season-6 episode that lists it or by the stage's pace.
+    // His show side is the Wall group's (#1964). See the `north6` block.
+    {
+      episode: 52,
+      chapter: 281,
+      source: 'chapter',
+      value: [north6.dvStannis281, north6.dvSalladhor281, north6.dvWyman281],
+    },
+    {
+      episode: 53,
+      chapter: 287,
+      source: 'chapter',
+      value: [north6.dvWyman287, north6.dvStannis281, north6.dvSalladhor281],
+    },
+    {
+      episode: 57,
+      chapter: 291,
+      source: 'chapter',
+      value: [north6.dvWyman291, north6.dvRobb291, north6.dvStannis281],
+    },
+    {
+      episode: 60,
+      chapter: 301,
+      source: 'chapter',
+      value: [
+        north6.dvWyman301,
+        north6.dvRobett301,
+        north6.dvRickon301,
+        north6.dvWex301,
+        north6.dvStannis281,
       ],
     },
   ],
@@ -13833,6 +14890,45 @@ export const season2Relationships = {
         riverlands5.briHyle268,
         riverlands5.briPodrick268,
         riverlands5.briGendry268,
+      ],
+    },
+    // Stage 6 (#1965), the show: "The Red Woman" (51), ordered by Theon I
+    // (323), which the episode lists, "Book of the Stranger" (54) and "The
+    // Door" (55), ordered at 344. Her show side from "The Broken Man" (57) is
+    // the Riverlands group's (#1970). See the `north6` block.
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        north6.brSansa51,
+        north6.brTheon51,
+        north6.brPodrick51,
+        north6.brRamsay51,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.brMelisandre54,
+        north6.brDavos54,
+        north6.brStannis54,
+        north6.brJon54,
+        north6.brSansa51,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.brSansa55,
+        north6.brPetyr55,
+        north6.brBrynden55,
+        north6.brPodrick51,
+        north6.brStannis54,
       ],
     },
   ],
