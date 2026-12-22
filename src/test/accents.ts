@@ -209,7 +209,7 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/roronoa-zoro@932': [4, OLD],
   'one-piece/roronoa-zoro@956': [4, OLD],
   'one-piece/nami@31': [3, OLD],
-  'one-piece/usopp@257': [2, OLD],
+  'one-piece/usopp@258': [2, OLD],
   'one-piece/usopp@274': [2, OLD],
   'one-piece/usopp@313': [2, OLD],
   'one-piece/usopp@517': [5, OLD],

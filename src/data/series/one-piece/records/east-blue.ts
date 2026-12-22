@@ -1859,7 +1859,11 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 320, value: { it: 'Sogeking', en: 'Sogeking' } },
+        {
+          episode: 258,
+          chapter: 368,
+          value: { it: 'Sogeking', en: 'Sogeking' },
+        },
         { episode: 746, value: { it: 'Dio Usop', en: 'God Usopp' } },
       ],
       bounty: [

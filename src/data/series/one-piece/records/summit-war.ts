@@ -1227,6 +1227,7 @@ export const summitWar: OnePieceSaga = {
       epithet: [
         {
           episode: 410,
+          chapter: 516,
           value: { it: 'Imperatrice Pirata', en: 'Pirate Empress' },
         },
       ],

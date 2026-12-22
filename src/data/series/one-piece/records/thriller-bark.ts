@@ -584,8 +584,10 @@ export const thrillerBark: OnePieceSaga = {
         { episode: 345, value: { it: 'Paese di Wano', en: 'Wano Country' } },
       ],
       epithet: [
+        // Told on Oihagi Bridge in Wano: chapter 937 (p. 7), episode 933.
         {
-          episode: 345,
+          episode: 933,
+          chapter: 937,
           value: { it: 'Il Dio della Spada', en: 'the Sword God' },
         },
       ],
