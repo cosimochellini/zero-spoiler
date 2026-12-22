@@ -86,6 +86,17 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 899,
       revealedAtChapter: 914,
       name: { it: 'Kiku', en: 'Kiku' },
+      // The samurai she is. The manga tells it at chapter 948; in the anime
+      // Hiyori says the name at 936 and Zoro takes it to be Kiku’s.
+      shortNames: {
+        add: [
+          {
+            episode: 936,
+            chapter: 948,
+            name: { it: 'Kikunojo', en: 'Kikunojo' },
+          },
+        ],
+      },
       summary: {
         it: 'La cameriera di una casa da tè di Okobore, che rifiuta la proposta di matrimonio di uno yokozuna dicendogli che le loro condizioni sociali sono troppo diverse.',
         en: 'The waitress of a tea house in Okobore Town, who turns down a yokozuna’s offer of marriage by telling him their stations are too far apart.',
@@ -98,7 +109,9 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 910,
       revealedAtChapter: 920,
       name: { it: 'Ashura Doji', en: 'Ashura Doji' },
-      // The thief Holdem takes Luffy to work for.
+      // The thief Holdem takes Luffy to work for. That he is Ashura Doji is
+      // told at 912/924, his epithet’s step: before it the scan does not guard
+      // the tie, because texts about the thief use the name.
       shortNames: {
         add: [
           {
@@ -246,6 +259,16 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 934,
       revealedAtChapter: 943,
       name: { it: 'Gyukimaru', en: 'Gyukimaru' },
+      // The fox he is.
+      shortNames: {
+        add: [
+          {
+            episode: 954,
+            chapter: 953,
+            name: { it: 'Onimaru', en: 'Onimaru' },
+          },
+        ],
+      },
       summary: {
         it: 'Un monaco incappucciato che presidia il ponte di Oihagi con una naginata e ruba l’arma a chiunque provi ad attraversarlo.',
         en: 'A hooded monk who holds the Oihagi Bridge with a naginata and takes the weapon off anyone who tries to cross it.',

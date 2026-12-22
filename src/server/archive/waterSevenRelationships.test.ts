@@ -49,6 +49,14 @@ describe.each(LOCALES)(
       }
     })
 
+    it.each([ep(229), ch(323)])(
+      'ties Kokoro and Chimney from the scene that opens both, at %o',
+      (at) => {
+        expect(relationAt('kokoro', 'chimney', at)).toBeDefined()
+        expect(relationAt('chimney', 'kokoro', at)).toBeDefined()
+      },
+    )
+
     it('waits for the final part of chapter 775 before describing Franky’s offer to Pink', () => {
       expect(
         relationAt('franky', 'senor-pink', ep(715))?.summary ?? '',

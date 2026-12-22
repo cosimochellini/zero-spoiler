@@ -11,6 +11,18 @@ const EGGHEAD_BETS = {
   note: 'Threshold entry for Ahiru, Ushiano, Jiron and Gambo. Chapter 1082 (pages 12–13) and episode 1116 (Ahiru, Ushiano, Jiron and Gambo pages, Qref chap=1082 page=12-13 ep=1116): on the Momoiro shore the four deputy commanders see a ship coming, Gambo offers a bet on enemy or Sabo, Jiron bets on Sabo, Ahiru is ready to fire with her cybernetic arm, it is Sabo with refugees from Lulusia, Ushiano rejoices, Ahiru is relieved, Gambo refuses to pay and accuses Jiron of cheating with a telescope, Jiron eats it. Episode_1116 and Chapter_1082: Belo Betty welcomes the Lulusia people. Koala attacking Sabo for his silence is in the chapter summary only and is left out. A shared story (#1999): filed under all four, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1082',
 }
 
+// Kalifa's, Blueno's, Jabra's, Kumadori's and Fukurou's.
+const THE_PRINCESS_UNDER_GUARD = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+  note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
+}
+
+// Lucci's and Kaku's.
+const A_TRUCE_IN_CUFFS = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_1109',
+  note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: asleep in the cuffs in the control room (Kaku’s page: Zoro shields the two unconscious men), S-Bear and S-Hawk fire, Shaka, both awake, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
+}
+
 const EGGHEAD_MOTHER_FLAME = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1120',
   note: 'Threshold entry for Mars, Warcury, Nusjuro and Ju Peter. Chapter 1086 and episode 1120 (Five Elders page, Qref c1086 p6-10 ep=1120): after the Levely the Elders discuss Sabo, who knows the truth, and Egghead; Im calls to test Vegapunk’s Mother Flame; the Elders suggest a forest, Im wants Lulusia, close by, whoever lives there; Saturn will prepare it, Mars notes the people show signs of revolt, Warcury calls it a lesson, Nusjuro thinks of the day that power is theirs, Ju Peter says it can end the long battle. The Elders’ titles are named here but are not used in the text. Episode 1119’s Sabo attack and the shapes in the dark belong to the dossiers. A shared story (#1999) filed under all five Elders. https://onepiece.fandom.com/wiki/Chapter_1086',
@@ -231,7 +243,7 @@ const ODEN_FACE_SOURCE = {
 
 const NEVER_HANDED_OVER_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_768',
-  note: 'Shared with Kin’emon and Momonosuke, unlinked in the shared text. Pinned at chapter 817 (Chapter_817: the crest, Momonosuke stopping the quarrel, the bow, the truce, the Whale Tree and the chained ninja), so the ninja is left unnamed and unlinked: Raizo’s record opens at chapter 824. Episode_768 Long Summary: Kin’emon shows the crest on his back; the rulers quarrel again and Momonosuke shouts that it would make his father sad; they bow to him; Kin’emon reveals Momonosuke is the son and heir of a daimyo (Oden, filed 960, left unnamed); the rulers clasp hands in a truce; they lead everyone up the Whale Tree to a hidden entrance, where Raizo, chained to a red poneglyph, tearfully asks why the minks bringing him food were injured. Nekomamushi page: Qref chap=817 ep=768. No chapter pin: Raizo’s record opens at chapter 824, so the story waits for it.',
+  note: 'Shared with Kin’emon and Momonosuke, unlinked in the shared text. Pinned at chapter 817 (Chapter_817: the crest, Momonosuke stopping the quarrel, the bow, the truce, the Whale Tree and the chained ninja), where Raizo’s record opens too; the ninja stays unnamed and unlinked. Episode_768 Long Summary: Kin’emon shows the crest on his back; the rulers quarrel again and Momonosuke shouts that it would make his father sad; they bow to him; Kin’emon reveals Momonosuke is the son and heir of a daimyo (Oden, filed 960, left unnamed); the rulers clasp hands in a truce; they lead everyone up the Whale Tree to a hidden entrance, where Raizo, chained to a red poneglyph, tearfully asks why the minks bringing him food were injured. Nekomamushi page: Qref chap=817 ep=768.',
 }
 
 const JUST_THIS_ONCE_SOURCE = {
@@ -336,7 +348,7 @@ const DRESSROSA_SEASTONE = {
 
 const DRESSROSA_ZOU_ASK = {
   source: 'https://onepiece.fandom.com/wiki/Episode_771',
-  note: 'Shared with Kin’emon and Momonosuke, unlinked in both. Chapter 819 and episode 771: the samurai say they mean to take back their country, open its borders and bring down Kaido; Kin’emon and the other retainers ask Luffy and Law for help; Luffy refuses and tells the crying Momonosuke that as their leader he must ask; Momonosuke begs Luffy to help take Kaido down; Luffy agrees and the alliance of pirates, minks and samurai is formed. Raizo, whose record opens at chapter 824, stays one of “the other retainers”; Oden is left out. Left out: the shogun as a target and Momonosuke’s reasons (the chapter has his parents’ death, the episode his retainers). https://onepiece.fandom.com/wiki/Chapter_819',
+  note: 'Shared with Kin’emon and Momonosuke, unlinked in both. Chapter 819 and episode 771: the samurai say they mean to take back their country, open its borders and bring down Kaido; Kin’emon and the other retainers ask Luffy and Law for help; Luffy refuses and tells the crying Momonosuke that as their leader he must ask; Momonosuke begs Luffy to help take Kaido down; Luffy agrees and the alliance of pirates, minks and samurai is formed. Raizo, left unnamed, stays one of “the other retainers”; Oden is left out. Left out: the shogun as a target and Momonosuke’s reasons (the chapter has his parents’ death, the episode his retainers). https://onepiece.fandom.com/wiki/Chapter_819',
 }
 
 const DRESSROSA_THE_SPY = {
@@ -2071,31 +2083,36 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'rob-lucci': {
-    230: {
+    '230': {
       source: 'https://onepiece.fandom.com/wiki/Episode_230',
       note: 'Debut: the Galley-La shipwrights beat Mikazuki’s crew with a cannon and the Straw Hats find a crowd praising the shipwrights, including Lucci (episode 230 subtitles also cheer Lulu and Tilestone); Hattori debuts with him here (Hattori page, ch.323/ep.230). The ventriloquism is not in the ep.230 summaries (History cites it at ep.232), so the story only says a pigeon is perched on him. Second pass: the claim that the women think him handsome was unattested and removed. Chapter (#169): the last event is chapter 324, at or below the record’s own chapter 326, so no pin.',
     },
-    232: {
+    '232': {
       source: 'https://onepiece.fandom.com/wiki/Episode_232',
       note: 'Chapter 327 introduces Rob Lucci by his full name as a Dock One foreman (Rob Lucci page intro Qref chap=327 ep=232). The frozen record keeps Lucci, the name the crowd uses at episode 230. nameSaidAt permits earlier mentions only and cannot gate a later full name.',
     },
-    246: {
+    '246': {
       source: 'https://onepiece.fandom.com/wiki/Episode_246',
       note: 'Unmasking at ep.243, the CP9 explanation and the Franky deduction at 244, Paulie cut down with Shigan and the transformation begun at the end of 245; the leopard fruit is named, the building cut in half and Luffy and Zoro thrown out at 246. Records: the CP9 affiliation of Lucci, Kaku, Kalifa and Blueno moved from 264 to 244 (Lucci as the strongest agent to 266, where Fukurou measures 4000 doriki), and the CP9 fruits from 273 to the episodes that name them: Door 243, Leopard 246, Giraffe and Wolf 286, Bubble 293.',
     },
-    294: {
+    '294': {
       source: 'https://onepiece.fandom.com/wiki/Episode_294',
       note: 'Lucci is never on the Bridge of Hesitation here: at 288 he admits letting Chimney follow, at 293 he sends Spandam ahead and waits behind a wooden door in the undersea passage, and the rematch itself starts in a storage room at 294.',
     },
-    309: {
+    '309': {
       source: 'https://onepiece.fandom.com/wiki/Episode_309',
       note: 'Rokuogan floors Luffy at 308 and Usopp unmasks at its end; the tail-trap, the full-power Rokuogan, the Jet Gatling and the announcement of Lucci’s defeat are all ep.309, fought on Tower 1 of the Bridge of Hesitation.',
     },
-    1101: {
+    '1101': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1101',
       note: 'Refused entry at 1098; S-Bear’s transport and Atlas dropped by Rokuogan at 1099 (not cut down); Sakazuki’s order, both awakened forms and Sentomaru struck at 1100; Luffy’s Dawn Rocket defeats Lucci, who gets up and finishes Sentomaru, at 1101.',
     },
-    1145: {
+    '1105:1073': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1105',
+      note: 'Chapters 1072–1073 and episodes 1104–1105: Lucci orders the Seraphim against the laboratory and Stussy puts Kaku to sleep (1072/1104); Lucci attacks her, the Kami-e, the seastone lipstick, the bite (1073/1104); Stussy as Vegapunk’s spy, Edison stops the Seraphim, the seastone cuffs on both (1073/1105). Kaku’s story at this pair tells his duel with Zoro, so the two are not shared. The pair of Lucci’s captured step (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1073',
+    },
+    '1109:1076': A_TRUCE_IN_CUFFS,
+    '1145': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1145',
       note: 'The Elders land and Zoro’s strike after Sanji’s deadweight call are ep.1144; Jinbe’s Gosenmaigawara Shuto, the three chest wounds, Mars asking for York and the plea for Kaku are ep.1145.',
     },
@@ -2850,7 +2867,7 @@ export const CHRONICLE_SOURCES = {
   'gatz': {
     638: {
       source: 'https://onepiece.fandom.com/wiki/Episode_638',
-      note: "Threshold entry (naming), moved from the issue's 631 (his debut, unnamed). First on-screen name in the transcripts: ep 638, “Gyats-san, you have to be fair!” (Funimation spelling), after a complaint from someone who rooted for Hack. No Gyats or Gatz in the 631-637 transcripts. Gatz page: name Qref chap=709 ep=638; Chapter_709 notes give the announcer's name as Gatz (chapter threshold 709). Also in 638: Elizabello II wipes out his enemies with a single punch, Bellamy and Blue Gilly are eliminated, the winner starts to be named as from the Prodence Kingdom, then somebody is spotted still there, and Bartolomeo is announced winner of Block B to calls of go away. The barrier fruit is named in this episode but the story does not name it (filed at 660). Chapter (#169): the last event is chapter 709, at or below the record’s own chapter 709, so no pin.",
+      note: "Threshold entry (naming), moved from the issue's 631 (his debut, unnamed). First on-screen name in the transcripts: ep 638, “Gyats-san, you have to be fair!” (Funimation spelling), after a complaint from someone who rooted for Hack. No Gyats or Gatz in the 631-637 transcripts. Gatz page: name Qref chap=709 ep=638; Chapter_709 notes give the announcer's name as Gatz (chapter threshold 709). Also in 638: Elizabello II wipes out his enemies with a single punch, Bellamy and Blue Gilly are eliminated, the winner starts to be named as from the Prodence Kingdom, then somebody is spotted still there, and Bartolomeo is announced winner of Block B to calls of go away. The barrier fruit is named in this episode but the story does not name it (filed at 638/709). Chapter (#169): the last event is chapter 709, at or below the record’s own chapter 709, so no pin.",
     },
     644: {
       source: 'https://onepiece.fandom.com/wiki/Episode_644',
@@ -3013,14 +3030,14 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'wicca': {
-    640: {
+    '640': {
       source: 'https://onepiece.fandom.com/wiki/Episode_640',
       note: "Threshold entry (naming). Ep 640 transcript (t=79561), at the caption for Acacia, the Dressrosa port town: Zoro demands his sword back; taken for a fairy or a toy, she is captioned Wicka, a member of the Tontatta scouting unit (a tribe of little people), introduces herself as Wicka of the Tontatta Tribe and asks him to tell nobody he saw her; she says she twisted her ankle and cannot walk, asks to be taken to her commander, explains that the kingdom's big humans call her people fairies and hand them gifts, that she is a scout, and that she spotted the Don Quixote Family heading out to attack the Straw Hats' ship, and urges him to the Flower Field. At 635 she is only the unseen thief (Chapter_705 lists her as voice only). Episode_640 adapts Chapter 711 p.10-13 (Chapter_711 introduces a dwarf named Wicca). Chapter (#169): the last event is chapter 711, at or below the record’s own chapter 711, so no pin.",
     },
-    652: LEFT_NO_SWORDS_SOURCE,
-    667: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_667',
-      note: "Ep 666 Long Summary: Luffy, Zoro and Kin'emon reach the palace entrance, which Wicca revealed as one of the ways into the factory. Ep 667 transcript (t=79588): a former subordinate of Doflamingo is said to have only pretended to obey him; Wicka is recognised by name; a speaker whose ability let her watch them prepare with the one-legged soldier sets out the plan to destroy the facilities, bring down the Doflamingo Family and take Dressrosa back for King Riku, and thanks them for believing in her father; Viola-sama is cried out. Episode_667 Long Summary: Wicca gets emotional and cries. Kyros (674) stays the one-legged soldier.",
+    '652': LEFT_NO_SWORDS_SOURCE,
+    '667:735': {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_735',
+      note: 'Chapter 735 and episode 667 (Chapter_735 and Episode_667 Long Summary: the Royal Plateau by the lift, Wicca peeking out of Zoro’s disguise, Viola who has watched her all this time with her ability and knows the little people work with the Thunder Soldier, Wicca in tears, Viola’s thanks for believing in her father); chapter 734 and episode 666 for Wicca naming the entrance and Viola waiting to lead them in. The thunder soldier is left unnamed: Kyros opens at 675/742. That he stood in for Viola’s dead sister is left to Viola’s own story.',
     },
   },
   'jean-ango': {
@@ -6278,7 +6295,7 @@ export const CHRONICLE_SOURCES = {
   'jack': {
     '757:809': {
       source: 'https://onepiece.fandom.com/wiki/Episode_757',
-      note: 'Threshold entry. Chapter 808 and episode 757 (Chapter_808 and Episode_757: seventeen days earlier, the gate broken, the mammoth, the demand for the ninja, the offer to talk with the duke, the trunk, the Pleasures driven back with electro, the Gifters). Filed at the record’s pair. Raizo (768/824) stays “a ninja”. “The Drought” and his rank are left out: his epithet and affiliation open at chapter 810.',
+      note: 'Threshold entry. Chapter 808 and episode 757 (Chapter_808 and Episode_757: seventeen days earlier, the gate broken, the mammoth, the demand for the ninja, the offer to talk with the duke, the trunk, the Pleasures driven back with electro, the Gifters). Filed at the record’s pair. Raizo (768/817) stays “a ninja”. “The Drought” and his rank are left out: his epithet and affiliation open at chapter 810.',
     },
     '760:810': {
       source: 'https://onepiece.fandom.com/wiki/Episode_760',
@@ -6302,13 +6319,13 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'raizo': {
-    '768:824': {
+    '768:817': {
       source: 'https://onepiece.fandom.com/wiki/Episode_768',
-      note: 'Threshold entry. Chapter 817 and episode 768 (Episode_768: the hidden entrance, the boys excited for a ninja, Raizo chained to the red stone, in tears, asking why the minks who feed him are hurt, the pirates shocked that he is stocky; Chapter_817 via the shared NEVER_HANDED_OVER note). Filed at the record’s pair, 768/824. Pair of his new `captured` step: the minks keep him chained in the cave against his will (#1554).',
+      note: 'Threshold entry. Chapter 817 and episode 768 (Episode_768: the hidden entrance, the boys excited for a ninja, Raizo chained to the red stone, in tears, asking why the minks who feed him are hurt, the pirates shocked that he is stocky; Chapter_817 via the shared NEVER_HANDED_OVER note). Filed at the record’s pair, 768/817. The chains are no `captured` step: the minks protect him (#1554).',
     },
-    '769:824': {
+    '769:818': {
       source: 'https://onepiece.fandom.com/wiki/Episode_769',
-      note: 'Chapters 817–818 and episode 769 (Episode_769: the reunion and release, ninja do not perform for show, the sulking pirates, the tricks, the destroyed city from the Whale Tree, the tears and the vow; Chapter_818: the astonished boys, the samurai crying for Zou, Raizo promising to fix everything). The individual techniques (episode only) are left out. Filed at chapter 824, the record’s chapter. Pair of his `alive` step: his comrades free him of the chains (Episode_769).',
+      note: 'Chapters 817–818 and episode 769 (Episode_769: the reunion and release, ninja do not perform for show, the sulking pirates, the tricks, the destroyed city from the Whale Tree, the tears and the vow; Chapter_818: the astonished boys, the samurai crying for Zou, Raizo promising to fix everything). The individual techniques (episode only) are left out. Filed at chapter 818, which tells the arts and the vow.',
     },
     '931:935': {
       source: 'https://onepiece.fandom.com/wiki/Episode_931',
@@ -6760,9 +6777,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_621',
       note: 'Chapter 695 and episode 621: Baby 5 and Buffalo flying off with Caesar, Usopp’s enemies with their backs turned, Kuro Kabuto eating the rubble, Nami’s Thunder Breed Tempo landing a direct hit on the two fliers, Usopp’s shots that bring them down, Caesar staying airborne to go on alone, the seastone handcuffs closing round his neck, Law’s first step complete. His captured step is at 621/695. Dressrosa, his destination, is left unnamed: the place opens later. https://onepiece.fandom.com/wiki/Chapter_695',
     },
-    '625:697': {
+    '623:697': {
       source: 'https://onepiece.fandom.com/wiki/Episode_623',
-      note: 'Chapter 697 and episode 623: Doflamingo finds the raft with Baby 5’s and Buffalo’s heads and Law’s Den Den Mushi, Law has Caesar, Doflamingo will not deal with kids, Law on the trading partner who will be angry without the goods, the one condition of leaving the Seven Warlords. Episode 625 shows no canon Caesar scene (only a filler figure eyeing the ship), so the story tells 623/697 and sits at 625/697 to meet his “Law’s hostage” affiliation step, which sits at episode 625. Kaido is left unnamed: his record opens at 739/795.',
+      note: 'Chapter 697 and episode 623: Doflamingo finds the raft with Baby 5’s and Buffalo’s heads and Law’s Den Den Mushi, Law has Caesar, Doflamingo will not deal with kids, Law on the trading partner who will be angry without the goods, the one condition of leaving the Seven Warlords. His “Law’s hostage” affiliation step sits at the same pair. Kaido is left unnamed: his record opens at 739/795.',
     },
     '655:724': {
       source: 'https://onepiece.fandom.com/wiki/Episode_655',
@@ -6910,8 +6927,8 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'diamante': {
-    '633:709': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_633',
+    '632:702': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_632',
       note: 'Threshold entry. Chapter 700 and episode 629: Doflamingo praising Diamante’s running of the colosseum, Diamante shrugging then taking the credit. Chapter 702 and episode 632: the Flame-Flame Fruit unveiled, the Donquixote fighters on the screen and the colosseum’s operator, Diamante. Trebol’s arrival in the same room is told only in Trebol’s threshold story.',
     },
     '652:722': LEFT_NO_SWORDS_SOURCE,
@@ -6966,9 +6983,9 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'trebol': {
-    '632:708': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_632',
-      note: 'Threshold entry. Chapter 700 and episode 629: Baby 5 finds Trebol on a tower laughing at the panic, the fiancé question, the proposal and “just joking”, personal space, Doflamingo’s summons and “that”, Trebol dripping from the ceiling with the box. The scene comes before the record pair; the story sits at it.',
+    '629:700': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_629',
+      note: 'Threshold entry. Chapter 700 and episode 629: Baby 5 finds Trebol on a tower laughing at the panic, the fiancé question, the proposal and “just joking”, personal space, Doflamingo’s summons and “that”, Trebol dripping from the ceiling with the box.',
     },
     '652:722': LEFT_NO_SWORDS_SOURCE,
     '660:728': DRESSROSA_ONE_NIGHT,
@@ -7364,9 +7381,9 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'kokoro': {
-    '230:327': {
+    '229:323': {
       source: 'https://onepiece.fandom.com/wiki/Episode_229',
-      note: 'Chapters 322–323 and episode 229: the Sea Train near miss, Kokoro, Chimney and Gonbe, Water Seven as the city of the best shipwrights, the map and the letter for Iceburg (episode 231 shows the letter). The useless map is left out. Kokoro’s record opens at episode 230; the story declares 230/327 so it may name Iceburg (230/327). https://onepiece.fandom.com/wiki/Chapter_323',
+      note: 'Chapters 322–323 and episode 229: the Sea Train near miss, Kokoro, Chimney and Gonbe, Water Seven as the city of the best shipwrights, the map and the letter of recommendation. Kokoro’s page cites both the note and the map at episode 229; the episode summary has only the map. The useless map is left out, and so is Iceburg, whom the letter is for: his record opens at 230/327. The pair is the record’s own (#2237). https://onepiece.fandom.com/wiki/Chapter_323',
     },
     '240:339': {
       source: 'https://onepiece.fandom.com/wiki/Episode_240',
@@ -7408,7 +7425,7 @@ export const CHRONICLE_SOURCES = {
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 345. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '250:357': {
       source: 'https://onepiece.fandom.com/wiki/Episode_250',
@@ -7446,7 +7463,7 @@ export const CHRONICLE_SOURCES = {
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 345. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '246:349': {
       source: 'https://onepiece.fandom.com/wiki/Episode_246',
@@ -7488,10 +7505,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1151',
       note: 'Chapter 1119 page 2 with episode 1151 (Kaku’s page Qref c1119): Stussy frees him from the bubble and offers friendship, he refuses (respected, cold-blooded colleagues, not friends) and warns her that he cannot stop Lucci from killing her. Their tears are in the chapter only. The pair of Kaku’s alive step. https://onepiece.fandom.com/wiki/Chapter_1119',
     },
-    '1109:1076': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1109',
-      note: 'Chapters 1074–1076 and episodes 1106–1109: awake in the cuffs in the control room, S-Bear and S-Hawk fire, Shaka, the truce and the promise, the mission told and scolded, the keys, Kaku strikes S-Hawk with Zoro. The captured step 1105/1073 and the alive step 1109/1076 are added with the bubble pair (#1554). https://onepiece.fandom.com/wiki/Chapter_1076',
-    },
+    '1109:1076': A_TRUCE_IN_CUFFS,
   },
   'kalifa': {
     '230:327': {
@@ -7504,7 +7518,7 @@ export const CHRONICLE_SOURCES = {
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 345. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '251:359': {
       source: 'https://onepiece.fandom.com/wiki/Episode_251',
@@ -7518,10 +7532,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_296',
       note: 'Chapters 402–412 and episodes 286–296: the tea and the hidden key, Sanji will not kick her, smooth and drained, the floor bubbles, the power explained, the mirages and lightning, Chopper mistaken for Nami, the rain, the cloud’s lightning, key number two. Kalifa’s fruit step has no chapter (episode 293), so it opens at chapter 431 in chapter mode; the story declares 431 so it can tell her power. The technique names are left out. https://onepiece.fandom.com/wiki/Chapter_412',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'blueno': {
     '240:339': {
@@ -7530,7 +7541,7 @@ export const CHRONICLE_SOURCES = {
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 345. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '250:358': {
       source: 'https://onepiece.fandom.com/wiki/Episode_250',
@@ -7548,10 +7559,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_273',
       note: 'Chapters 387–388 and episodes 272–273: the roof, the matched speed and the deflected Rankyaku, the steam, Soru learned, the Air Door ambush, Tekkai Gou against the Jet Bazooka, the collapse. Gear Second is not named. https://onepiece.fandom.com/wiki/Chapter_388',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'tom': {
     '248:357': {
@@ -7618,10 +7626,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_298',
       note: 'Chapters 410–416 and episodes 295–298: the key trap on Sogeking, Sanji’s kick, Tekkai, the long-lost sister lie (both), the key taken, Soru and Geppo, Diable Jambe, the final kick. https://onepiece.fandom.com/wiki/Chapter_415',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'kumadori': {
     '264:385': {
@@ -7636,10 +7641,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_293',
       note: 'Chapters 403–408 and episodes 288–293: Nami chased, the refrigerator, fat and slim again by Seimei Kikan, the thousand years, staff, Shigan and hair, the third Rumble Ball, smashed into the floor. “Lion” (anime) and “manly” (manga) differ and are left out. https://onepiece.fandom.com/wiki/Chapter_408',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'fukurou': {
     '264:385': {
@@ -7654,10 +7656,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_293',
       note: 'Chapters 400–407 and episodes 285–293: the greeting and the keys, Franky without cola, punches and insults, Chopper’s cola, Strong Hammer, Soru and Chopper, into the sea, the ankle and Geppo, smashed down, key four. What happens to the keys if they lose differs and is left out, as is the name of Franky’s last blow. https://onepiece.fandom.com/wiki/Chapter_407',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'jaguar-d-saul': {
     '275:392': {

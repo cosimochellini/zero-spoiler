@@ -192,6 +192,12 @@ export const skypiea: OnePieceSaga = {
       revealedAtEpisode: 151,
       revealedAtChapter: 233,
       name: { it: 'Donquijote Do Flamingo', en: 'Donquixote Doflamingo' },
+      // The broker’s name, said to be his.
+      shortNames: {
+        add: [
+          { episode: 599, chapter: 673, name: { it: 'Joker', en: 'Joker' } },
+        ],
+      },
       summary: {
         it: 'Un membro della Flotta dei Sette con un cappotto di piume rosa e occhiali da sole, che si presenta alle riunioni del Governo Mondiale per divertimento e fa muovere gli altri come marionette.',
         en: 'A member of the Seven Warlords in a pink feather coat and sunglasses, who attends World Government meetings for the fun of it and moves other people like puppets.',
@@ -691,8 +697,11 @@ export const skypiea: OnePieceSaga = {
             en: 'Bellamy Pirates, captain',
           },
         },
+        // The matches start at episode 633, chapter 704, with him among the
+        // fighters: 632 shows only his shadow.
         {
-          episode: 632,
+          episode: 633,
+          chapter: 704,
           factions: ['independent'],
           value: {
             it: 'Gladiatore del Colosseo sotto la bandiera di Do Flamingo',

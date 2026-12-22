@@ -24,6 +24,15 @@ const CIPHER_POL_0 = { it: 'Cipher Pol 0', en: 'Cipher Pol 0' }
 const CP9_AGENT = { it: 'Agente del Cipher Pol 9', en: 'Cipher Pol 9 agent' }
 const CP0_AGENT = { it: 'Agente del Cipher Pol 0', en: 'Cipher Pol 0 agent' }
 
+/**
+ * Jabra's, Kumadori's and Fukurou's. They show up in CP0 at chapter 1083
+ * (p. 13), episode 1117, the pair that empties their CP9 seats (#2237).
+ */
+const ENIES_LOBBY_ROLES = [
+  { episode: 264, chapter: 385, value: CP9_AGENT },
+  { episode: 1117, chapter: 1083, value: CP0_AGENT },
+]
+
 const DOCK_ONE = { it: 'Caposquadra del Dock 1', en: 'Foreman of Dock One' }
 
 const GALLEY_LA_DOCK_ONE = {
@@ -251,8 +260,10 @@ export const waterSeven: OnePieceSaga = {
     {
       id: 'kokoro',
       kind: 'character',
-      revealedAtEpisode: 230,
-      revealedAtChapter: 325,
+      // Seen from chapter 322; the letter her log tells is in 323 (p. 2-13),
+      // which episode 229 adapts (#2237).
+      revealedAtEpisode: 229,
+      revealedAtChapter: 323,
       name: { it: 'Kokoro', en: 'Kokoro' },
       summary: {
         it: 'La capostazione del treno del mare, che accoglie i Cappello di Paglia alla Stazione Shift e li indirizza ai cantieri di Water Seven.',
@@ -263,8 +274,8 @@ export const waterSeven: OnePieceSaga = {
     {
       id: 'chimney',
       kind: 'character',
-      revealedAtEpisode: 230,
-      revealedAtChapter: 325,
+      revealedAtEpisode: 229,
+      revealedAtChapter: 323,
       name: { it: 'Chimney', en: 'Chimney' },
       summary: {
         it: 'Una bambina che vive alla stazione del treno del mare con la nonna e con un animaletto che sembra insieme un gatto e un coniglio.',
@@ -400,6 +411,16 @@ export const waterSeven: OnePieceSaga = {
       // The Franky Family names itself to Zoro at 231, two episodes before Franky is met.
       nameSaidAt: 231,
       name: { it: 'Franky', en: 'Franky' },
+      // His real name.
+      shortNames: {
+        add: [
+          {
+            episode: 244,
+            chapter: 346,
+            name: { it: 'Cutty Flam', en: 'Cutty Flam' },
+          },
+        ],
+      },
       summary: {
         it: 'Il capo mascherato della Franky Family, una banda di smantellatori di navi di Water Seven, che se ne va con i duecento milioni che i suoi uomini hanno rubato a Usop.',
         en: 'The masked boss of the Franky Family, a gang of ship dismantlers in Water Seven, who walks off with the two hundred million his men stole from Usopp.',
@@ -1048,13 +1069,13 @@ export const waterSeven: OnePieceSaga = {
         en: 'Station master of the sea train',
       },
       log: {
-        it: 'Alla Stazione Shift chiede a Chimney un lumacofono quando arrivano dei pirati, poi si dimentica chi voleva chiamare. È ubriaca. Prima che i Cappello di Paglia ripartano, dà loro una mappa e una lettera di raccomandazione da portare ai cantieri per far riparare la nave.',
-        en: 'At Shift Station she asks Chimney for a Transponder Snail when pirates arrive, then forgets whom she meant to call. She is drunk. Before the Straw Hats leave, she gives them a map and a letter of recommendation to take to the shipyards to have their ship repaired.',
+        it: 'Alla Stazione Shift esce quando Chimney la chiama, all’arrivo dei pirati. È ubriaca. Prima che i Cappello di Paglia ripartano, dà loro una mappa e una lettera di raccomandazione da portare ai cantieri per far riparare la nave.',
+        en: 'At Shift Station she comes out when Chimney calls her, as the pirates arrive. She is drunk. Before the Straw Hats leave, she gives them a map and a letter of recommendation to take to the shipyards to have their ship repaired.',
       },
-      status: [{ episode: 230, value: 'alive' }],
+      status: [{ episode: 229, value: 'alive' }],
       affiliation: [
         {
-          episode: 230,
+          episode: 229,
           value: {
             it: 'Stazione Shift, capostazione del treno del mare',
             en: 'Shift Station, station master of the sea train',
@@ -1069,13 +1090,13 @@ export const waterSeven: OnePieceSaga = {
         en: 'The station master’s granddaughter',
       },
       log: {
-        it: 'Alla Stazione Shift è con la nonna Kokoro e il loro “gatto” Gonbe. Spiega ai Cappello di Paglia che il treno del mare corre su binari appena sotto il mare e che Yokozuna continua a sfidarlo, rompendo le protezioni dei binari e creando problemi ai passeggeri.',
-        en: 'At Shift Station she is with Grandma Kokoro and their “cat” Gonbe. She explains to the Straw Hats that the sea train runs on tracks just below the sea and that Yokozuna keeps challenging it, breaking the rail guards and troubling passengers.',
+        it: 'Alla Stazione Shift è con la nonna Kokoro e il loro “gatto” Gonbe. Spiega ai Cappello di Paglia che il treno del mare corre su binari appena sotto il mare e che la rana Yokozuna continua a mettersi alla prova contro di lui, creando un sacco di problemi.',
+        en: 'At Shift Station she is with Grandma Kokoro and their “cat” Gonbe. She explains to the Straw Hats that the sea train runs on tracks just below the sea and that the frog Yokozuna keeps testing its strength against it, causing no end of trouble.',
       },
-      status: [{ episode: 230, value: 'alive' }],
+      status: [{ episode: 229, value: 'alive' }],
       affiliation: [
         {
-          episode: 230,
+          episode: 229,
           value: {
             it: 'Stazione Shift, nipote di Kokoro',
             en: 'Shift Station, Kokoro’s granddaughter',
@@ -1090,6 +1111,8 @@ export const waterSeven: OnePieceSaga = {
         { episode: 231, chapter: 326, value: DOCK_ONE },
         // The masks come off in chapter 345; episode 244 has Lucci explain CP9.
         { episode: 244, chapter: 345, value: CP9_AGENT },
+        // Not 746/801: there the manga has only a voice that talks like his,
+        // and the anime alone shows him (#2237).
         { episode: 886, chapter: 907, value: CP0_AGENT },
       ],
       log: {
@@ -1141,7 +1164,13 @@ export const waterSeven: OnePieceSaga = {
         it: 'Ai cantieri della Galley-La, poco dopo che i carpentieri hanno messo al tappeto una ciurma pirata che non voleva pagare le riparazioni, la folla dei curiosi lo acclama per nome. Un piccione bianco gli sta sulla spalla. Un abitante spiega che i carpentieri della Galley-La sono l’orgoglio di Water Seven.',
         en: 'At the Galley-La docks, not long after the shipwrights knocked flat a pirate crew that would not pay for its repairs, the crowd of onlookers cheers him by name. A white pigeon perches on his shoulder. A local explains that the Galley-La shipwrights are the pride of Water Seven.',
       },
-      status: [{ episode: 230, value: 'alive' }],
+      status: [
+        { episode: 230, value: 'alive' },
+        // Held with Kaku: Stussy cuffs them both, and Luffy has them freed
+        // (#2237, #1554).
+        { episode: 1105, chapter: 1073, value: 'captured' },
+        { episode: 1109, chapter: 1076, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 230,
@@ -1211,7 +1240,11 @@ export const waterSeven: OnePieceSaga = {
         },
         { episode: 244, chapter: 345, factions: ['cp9'], value: CIPHER_POL_9 },
       ],
-      devilFruit: [{ episode: 293, value: ['bubble-bubble-fruit'] }],
+      // Nami names the fruit, and Kalifa owns up to it, in chapter 408, which
+      // episode 293 adapts; 287/403 shows only what it did to Sanji (#2237).
+      devilFruit: [
+        { episode: 293, chapter: 408, value: ['bubble-bubble-fruit'] },
+      ],
     },
     'blueno': {
       relationships: waterSevenRelationships.blueno,
@@ -1241,7 +1274,9 @@ export const waterSeven: OnePieceSaga = {
         },
         { episode: 244, chapter: 345, factions: ['cp9'], value: CIPHER_POL_9 },
       ],
-      devilFruit: [{ episode: 243, value: ['door-door-fruit'] }],
+      // The masked man names it in chapter 343, episode 242; the mask comes off,
+      // and he is Blueno, in chapter 345, episode 243.
+      devilFruit: [{ episode: 243, chapter: 345, value: ['door-door-fruit'] }],
     },
     'hattori': {
       relationships: waterSevenRelationships.hattori,
@@ -1670,13 +1705,21 @@ export const waterSeven: OnePieceSaga = {
     'jabra': {
       relationships: waterSevenRelationships.jabra,
       chronicle: waterSevenChronicles.jabra,
-      role: CP9_AGENT,
+      role: ENIES_LOBBY_ROLES,
       log: {
         it: 'Tornato a Enies Lobby con Kumadori e Fukuro, deve rendere conto di una missione in cui sono morte molte più persone delle tre che dovevano eliminare. Dice a Kumadori che un uomo non si scusa così facilmente, e si offre di spiegare lui stesso tutto al capo. Quando Fukuro ammette di aver parlato del piano in giro per la città, Jabura gli chiede a cosa serva la cerniera che ha sulla bocca, e quando il tentativo di harakiri di Kumadori si ferma contro il suo stesso Tekkai, gli dice di morire e basta. Porta una giacca nera aperta su una cravatta nera, una fascia rossa in vita e i capelli raccolti in una lunga treccia.',
         en: 'Back at Enies Lobby with Kumadori and Fukurou, he has to answer for a mission in which far more people died than the three they were sent to kill. He tells Kumadori that a man does not apologise so easily, and offers to explain it all to the chief himself. When Fukurou admits he talked about the plan all over town, Jabra asks him what the zip on his mouth is for, and when Kumadori’s attempt at hara-kiri stops against his own Tekkai, Jabra tells him to just die. He wears a black tunic open over a black tie, a red sash at the waist, and his hair in a long braid.',
       },
       status: [{ episode: 264, value: 'alive' }],
-      affiliation: [{ episode: 264, factions: ['cp9'], value: CIPHER_POL_9 }],
+      affiliation: [
+        { episode: 264, factions: ['cp9'], value: CIPHER_POL_9 },
+        {
+          episode: 1117,
+          chapter: 1083,
+          factions: ['cp0'],
+          value: CIPHER_POL_0,
+        },
+      ],
       devilFruit: [
         { episode: 286, chapter: 401, value: ['dog-dog-fruit-model-wolf'] },
       ],
@@ -1684,24 +1727,40 @@ export const waterSeven: OnePieceSaga = {
     'kumadori': {
       relationships: waterSevenRelationships.kumadori,
       chronicle: waterSevenChronicles.kumadori,
-      role: CP9_AGENT,
+      role: ENIES_LOBBY_ROLES,
       log: {
         it: 'Entra in scena declamando, chiama in causa la madre a ogni occasione e piange sul proprio destino davanti a chiunque. Combatte con un bastone e con i capelli, che manovra come due braccia in più. Quando ritiene di avere fallito tenta subito di togliersi la vita, senza mai riuscirci, e riprende a recitare.',
         en: 'He makes his entrance declaiming, invokes his mother at every opportunity, and weeps over his own fate in front of anyone at all. He fights with a staff and with his hair, which he works like a second pair of arms. Whenever he decides he has failed he tries at once to take his own life, never manages it, and goes back to performing.',
       },
       status: [{ episode: 264, value: 'alive' }],
-      affiliation: [{ episode: 264, value: CIPHER_POL_9 }],
+      affiliation: [
+        { episode: 264, factions: ['cp9'], value: CIPHER_POL_9 },
+        {
+          episode: 1117,
+          chapter: 1083,
+          factions: ['cp0'],
+          value: CIPHER_POL_0,
+        },
+      ],
     },
     'fukurou': {
       relationships: waterSevenRelationships.fukurou,
       chronicle: waterSevenChronicles.fukurou,
-      role: CP9_AGENT,
+      role: ENIES_LOBBY_ROLES,
       log: {
         it: 'Ha una cerniera sulla bocca che apre e chiude di continuo, e ogni volta che la apre racconta qualcosa che avrebbe dovuto tenere per sé. Ride con un verso tutto suo, ripetuto a ogni battuta, e nonostante la stazza si muove più in fretta di quanto chiunque si aspetti. Sa a memoria i numeri e i livelli di tutti gli agenti dell’unità.',
         en: 'A zip runs across his mouth and he opens and shuts it constantly, and every time it opens he gives away something he was meant to keep. He laughs with a noise of his own, repeated after every remark, and for all his bulk he moves faster than anyone expects. He knows every agent’s number and rating in the unit by heart.',
       },
       status: [{ episode: 264, value: 'alive' }],
-      affiliation: [{ episode: 264, value: CIPHER_POL_9 }],
+      affiliation: [
+        { episode: 264, factions: ['cp9'], value: CIPHER_POL_9 },
+        {
+          episode: 1117,
+          chapter: 1083,
+          factions: ['cp0'],
+          value: CIPHER_POL_0,
+        },
+      ],
     },
     'sodom-and-gomorrah': {
       relationships: waterSevenRelationships['sodom-and-gomorrah'],

@@ -74,6 +74,10 @@ export const eastBlue: OnePieceSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 1,
       name: { it: 'Monkey D. Rufy', en: 'Monkey D. Luffy' },
+      // The name he fights under in the colosseum.
+      shortNames: {
+        add: [{ episode: 633, chapter: 703, name: { it: 'Lucy', en: 'Lucy' } }],
+      },
       summary: {
         it: 'Un ragazzo di gomma che salpa da solo su una barchetta, con un cappello di paglia che non è suo, e annuncia che diventerà il Re dei Pirati.',
         en: 'A rubber boy who sets out to sea alone in a small boat, wearing a straw hat that is not his, and declares that he will be King of the Pirates.',
@@ -110,6 +114,12 @@ export const eastBlue: OnePieceSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 1,
       name: { it: 'Gold Roger', en: 'Gold Roger' },
+      // His real name, Gol D. Roger.
+      shortNames: {
+        add: [
+          { episode: 91, chapter: 154, name: { it: 'Gol D.', en: 'Gol D.' } },
+        ],
+      },
       summary: {
         it: 'L’uomo che aveva tutto e che muore sul patibolo di una piazza gremita, dicendo al mondo che il suo tesoro è là fuori per chi lo troverà.',
         en: 'The man who had everything and dies on a scaffold before a packed square, telling the world his treasure is out there for whoever finds it.',
@@ -391,6 +401,17 @@ export const eastBlue: OnePieceSaga = {
       revealedAtEpisode: 9,
       revealedAtChapter: 23,
       name: { it: 'Usop', en: 'Usopp' },
+      // The name he fights under in a mask, which Sanji and Franky see
+      // through.
+      shortNames: {
+        add: [
+          {
+            episode: 258,
+            chapter: 368,
+            name: { it: 'Sogeking', en: 'Sogeking' },
+          },
+        ],
+      },
       summary: {
         it: 'Il bugiardo del villaggio, con un naso lungo, che ogni mattina corre in spiaggia a gridare che i pirati stanno arrivando.',
         en: 'The village liar, long of nose, who runs to the shore every morning shouting that pirates are coming.',
@@ -597,6 +618,17 @@ export const eastBlue: OnePieceSaga = {
       revealedAtEpisode: 20,
       revealedAtChapter: 43,
       name: { it: 'Sanji', en: 'Sanji' },
+      // The family he was born into. Records share it, so the scan does not
+      // read it as a short name.
+      shortNames: {
+        add: [
+          {
+            episode: 763,
+            chapter: 812,
+            name: { it: 'Vinsmoke', en: 'Vinsmoke' },
+          },
+        ],
+      },
       summary: {
         it: 'Il vice-cuoco di un ristorante galleggiante, con una sigaretta accesa e un sopracciglio a spirale, che non permette a nessuno di sprecare il cibo che cucina.',
         en: 'The sous-chef of a floating restaurant, a cigarette lit and one eyebrow curled, who lets nobody waste the food he cooks.',

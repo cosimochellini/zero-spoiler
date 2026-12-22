@@ -258,6 +258,16 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 70,
       revealedAtChapter: 120,
       name: { it: 'Mr. Three', en: 'Mr. 3' },
+      // His real name.
+      shortNames: {
+        add: [
+          {
+            episode: 433,
+            chapter: 532,
+            name: { it: 'Galdino', en: 'Galdino' },
+          },
+        ],
+      },
       summary: {
         it: 'Un agente con i capelli a forma di tre che sorseggia Earl Grey, si lamenta di annoiarsi e legge negli ordini del capo che Mr. Five è stato sconfitto.',
         en: 'An agent with hair shaped like a three who sips Earl Grey, complains that he is bored, and reads in the boss’s orders that Mr. 5 has been beaten.',
@@ -342,6 +352,16 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 78,
       revealedAtChapter: 133,
       name: { it: 'Mr. Two Bon Kure', en: 'Bon Clay' },
+      // His real name.
+      shortNames: {
+        add: [
+          {
+            episode: 433,
+            chapter: 532,
+            name: { it: 'Bentham', en: 'Bentham' },
+          },
+        ],
+      },
       summary: {
         it: 'Un ballerino con il cappotto da cigno e le scarpe a punta, mandato a Little Garden a occuparsi di Mr. Three.',
         en: 'A dancer in a swan coat and pointed shoes, sent to Little Garden to deal with Mr. 3.',
@@ -995,7 +1015,7 @@ export const alabasta: OnePieceSaga = {
       role: { it: 'Principessa di Alabasta', en: 'Princess of Alabasta' },
       log: {
         it: 'Per due anni è stata Miss Wednesday, un’agente dell’organizzazione di cui voleva scoprire il capo. Ora che lo conosce, quel nome la condanna a morte e l’unico modo per tornare a casa è una nave di pirati che ha appena incontrato. Ha un’anatra da corsa che risponde al nome di Karl.',
-        en: 'For two years she was Miss Wednesday, an agent of the organisation whose leader she set out to unmask. Now that she knows him, that name marks her for death and the only way home is a pirate ship she has just met. She has a racing duck who answers to Carue.',
+        en: 'For two years she was Miss Wednesday, an agent of the organisation whose leader she set out to unmask. Now that she knows him, that name marks her for death and the only way home is a pirate ship she has just met. She has a racing duck who answers to Karoo.',
       },
       status: [
         { episode: 67, value: 'alive' },

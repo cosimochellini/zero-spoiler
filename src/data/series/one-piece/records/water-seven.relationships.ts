@@ -325,7 +325,7 @@ const retained = {
     type: { en: 'Granddaughter', it: 'Nipote' },
     summary: {
       en: 'Chimney stays with her grandmother Kokoro at Shift Station.',
-      it: 'Chimney vive con la nonna Kokoro alla stazione del mare.',
+      it: 'Chimney sta con la nonna Kokoro alla Stazione Shift.',
     },
   },
   kokoroTom: {
@@ -362,8 +362,8 @@ const retained = {
     character: 'kokoro',
     type: { en: 'Grandmother', it: 'Nonna' },
     summary: {
-      en: 'Chimney lives with Kokoro and accompanies her around Water Seven.',
-      it: 'Chimney vive con Kokoro e la accompagna a Water Seven.',
+      en: 'Chimney lives with her grandmother Kokoro at Shift Station.',
+      it: 'Chimney vive con la nonna Kokoro alla Stazione Shift.',
     },
   },
   kiwiFranky: {
@@ -1833,7 +1833,7 @@ export const waterSevenRelationships = {
     },
   ],
   'kokoro': [
-    { episode: 230, chapter: 325, value: [retained.kokoroChimney] },
+    { episode: 229, chapter: 323, value: [retained.kokoroChimney] },
     // Tom’s endpoint delays the workshop selection to chapter 357.
     {
       episode: 248,
@@ -1846,7 +1846,7 @@ export const waterSevenRelationships = {
       ],
     },
   ],
-  'chimney': [{ episode: 230, chapter: 325, value: [retained.chimneyKokoro] }],
+  'chimney': [{ episode: 229, chapter: 323, value: [retained.chimneyKokoro] }],
   'kiwi-and-mozu': [
     { episode: 265, chapter: 377, value: [retained.kiwiFranky] },
   ],
