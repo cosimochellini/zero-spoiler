@@ -333,6 +333,14 @@ const MOVED: Moved[] = [
     'Beasts Pirates, headliner in Bakura Town',
     'Tama’s servant, tamed by one of her dango',
   ],
+  // #2231: Garling takes his seat before Im kills him.
+  [
+    'jaygarcia-saturn',
+    1155,
+    1125,
+    'Five Elders, Warrior God of Science and Defence',
+    'Former member of the Five Elders',
+  ],
   [
     'figarland-garling',
     1155,

@@ -840,8 +840,9 @@ the reader's unit, in story order. Stories several chronicles file at the same
 gate under the same English title are one event, sent once with every character
 whose chronicle tells it, so stories that share such a key must be one scene:
 one shared text, or a group pinned in `SAME_SCENE_GROUPS` in
-`src/data/archive.test.ts` (#2136). Markers resolve as on a character's
-chronicle. The first five come with the page and the rest through
+`src/data/archive.test.ts` (#2136). The home page gathers its stories, and ranks
+its cast, by the same rule (`eventsOf`, #2244, #2245). Markers resolve as on a
+character's chronicle. The first five come with the page and the rest through
 `loadArcStories` on the reader's click. A covered story is in no list and no
 count, as on a character's page, so the fog block counts the bands alone.
 
@@ -1165,8 +1166,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
 | Chronicle stories         | 1861, for 353 characters                                |
-| Dated timelines           | 2922                                                    |
-| Affiliation steps         | 838                                                     |
+| Dated timelines           | 2923                                                    |
+| Affiliation steps         | 839                                                     |
 | Status steps              | 868                                                     |
 | Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |

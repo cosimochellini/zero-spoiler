@@ -65,7 +65,7 @@ const BISCUIT_GEM: Stroke[] = [
   { d: 'M50 122 C62 116 74 126 88 120 C98 116 106 118 111 116', role: 'soft' },
   { d: 'M98 69 Q124 100 98 131', role: 'soft' },
   { d: 'M108 112 l6 -4 M103 123 l6 -4 M95 131 l6 -4', role: 'ambient' },
-  { d: 'M36 54 V68 M29 61 H43', role: 'soft' },
+  { d: 'M49 46 V60 M42 53 H56', role: 'soft' },
 ]
 
 /**
@@ -84,11 +84,34 @@ export const BISCUIT_COOKIE: Stroke[] = [
   },
 ]
 
+// Biscuit's twin bunches and centre bow frame Blue Planet.
+const BISCUIT_RIBBON: Stroke[] = [
+  {
+    d: 'M69 27 Q34 1 31 19 L34 53 Q40 64 71 44 M91 27 Q126 1 129 19 L126 53 Q120 64 89 44',
+  },
+  {
+    d: 'M70 26 Q80 21 90 26 L88 44 Q80 49 72 44 Z M45 29 L69 35 L51 42 M115 29 L91 35 L109 42',
+    role: 'soft',
+  },
+  {
+    d: 'M34 34 C9 38 8 65 15 80 Q24 98 8 118 Q33 117 35 96 Q38 72 26 65 Q24 54 34 49 M126 34 C151 38 152 65 145 80 Q136 98 152 118 Q127 117 125 96 Q122 72 134 65 Q136 54 126 49',
+  },
+  {
+    d: 'M18 56 Q16 68 25 81 Q31 95 21 106 M142 56 Q144 68 135 81 Q129 95 139 106',
+    role: 'soft',
+  },
+  {
+    d: 'M41 47 l7 -3 M49 50 l6 -4 M119 47 l-7 -3 M111 50 l-6 -4',
+    role: 'ambient',
+  },
+  ...moved(BISCUIT_GEM, 'translate(0 35)'),
+]
+
 /** The gem with Cookie beside it: her stage, and her look again after it. */
 const BISCUIT_WITH_COOKIE: Stroke[] = [
-  ...BISCUIT_GEM,
-  ...BISCUIT_COOKIE,
-  shadow(80, 152, 30),
+  ...moved(BISCUIT_RIBBON, 'translate(0 5) scale(0.74)'),
+  ...moved(BISCUIT_COOKIE, 'translate(9 45) scale(0.96)'),
+  shadow(70, 167, 50),
 ]
 
 /**
@@ -505,7 +528,7 @@ export const GREED_ISLAND_DRAWINGS = {
   // The Blue Planet, the gem Biscuit tells Gon in chapter 138 / episode 63
   // she came to Greed Island for, and turns from its card into the stone in
   // chapter 185 / episode 75. No Nen and no later form are shown.
-  'biscuit-krueger': [...BISCUIT_GEM, shadow(80, 152, 30)],
+  'biscuit-krueger': [...BISCUIT_RIBBON, shadow(80, 184, 37)],
   // Binolt's scissors from chapter 138 / episode 63: open steel blades,
   // rounded grips and a narrow far edge. No hair or Nen is drawn.
   'binolt': [

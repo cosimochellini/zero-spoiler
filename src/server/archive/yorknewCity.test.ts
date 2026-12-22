@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { yorknewCity } from '~/data/series/hunter-x-hunter/records/yorknew-city'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { RecordView, Slot } from '~/lib/view/records'
+import { ownerIds } from '~/test/fixtures'
 import {
   bookmarkAt as at,
   gateCases,
@@ -882,7 +883,7 @@ describe('the home inside the arc', () => {
 
       expect(inside.saga.id).toBe('yorknew-city-arc')
       expect(inside.before).toBe(false)
-      expect(inside.stories.map(({ subject }) => subject.id)).toContain(
+      expect(inside.stories.flatMap((story) => ownerIds(story))).toContain(
         'killua',
       )
     },
