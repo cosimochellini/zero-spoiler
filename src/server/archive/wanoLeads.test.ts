@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { opCharacterPage } from '~/test/archive'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -282,6 +283,37 @@ describe('the Wano captures', () => {
     expect(step?.gate).toStrictEqual({
       revealedAtEpisode: 937,
       revealedAtChapter: 940,
+    })
+  })
+})
+
+// Kin’emon says in episode 912 that Ashura is the bandit Shutenmaru; the manga
+// shows the bandit in chapter 921 but names him Ashura only in 924 (#2258).
+describe('Ashura Doji as Shutenmaru', () => {
+  it.each(['affiliation', 'epithet', 'status'] as const)(
+    'waits for 912/924 in his %s',
+    (field) => {
+      const step = archive
+        .datedOf(recordIn(archive, 'ashura-doji'), field)
+        .find(({ gate }) => gate.revealedAtEpisode > 910)
+
+      expect(step?.gate).toStrictEqual({
+        revealedAtEpisode: 912,
+        revealedAtChapter: 924,
+      })
+    },
+  )
+
+  it.each([
+    { mode: 'episode', episode: 911 },
+    { mode: 'chapter', chapter: 923 },
+  ] as const)('shows none of it at %o', (bookmark) => {
+    expect(
+      opCharacterPage('ashura-doji', bookmark, 'en')?.detail.facts,
+    ).toStrictEqual({
+      mode: 'facts',
+      origin: 'Wano Country',
+      status: 'unknown',
     })
   })
 })

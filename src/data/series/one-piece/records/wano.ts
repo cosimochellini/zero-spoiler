@@ -918,8 +918,9 @@ export const wano: OnePieceSaga = {
       },
       status: [
         { episode: 910, value: 'unknown' },
-        // Episode 912 adapts chapter 921: he lives on as the bandit Shutenmaru.
-        { episode: 912, chapter: 921, value: 'alive' },
+        // Episode 912 says the bandit Shutenmaru is he; the manga confirms it
+        // only in chapter 924 (p. 8), so all of this waits for it (#2258).
+        { episode: 912, chapter: 924, value: 'alive' },
         // Episode 1025 adapts chapter 1008: he takes the exploding Oden
         // out of the window.
         { episode: 1025, chapter: 1008, value: 'deceased' },
@@ -927,6 +928,7 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 912,
+          chapter: 924,
           value: {
             it: 'Briganti del monte Atama, capo',
             en: 'Mt. Atama Thieves, boss',
@@ -936,7 +938,11 @@ export const wano: OnePieceSaga = {
       ],
       origin: [{ episode: 910, value: WANO }],
       epithet: [
-        { episode: 912, value: { it: 'Shutenmaru', en: 'Shutenmaru' } },
+        {
+          episode: 912,
+          chapter: 924,
+          value: { it: 'Shutenmaru', en: 'Shutenmaru' },
+        },
       ],
     },
     'page-one': {
