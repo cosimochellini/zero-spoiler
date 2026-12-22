@@ -2101,7 +2101,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1109:1076': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1109',
-      note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: awake in the cuffs in the control room, S-Bear and S-Hawk fire, Shaka, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
+      note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: asleep in the cuffs in the control room (Kaku’s page: Zoro shields the two unconscious men), S-Bear and S-Hawk fire, Shaka, both awake, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
     },
     '1145': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1145',
@@ -7498,7 +7498,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1109:1076': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1109',
-      note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: awake in the cuffs in the control room, S-Bear and S-Hawk fire, Shaka, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
+      note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: asleep in the cuffs in the control room (Kaku’s page: Zoro shields the two unconscious men), S-Bear and S-Hawk fire, Shaka, both awake, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
     },
   },
   'kalifa': {

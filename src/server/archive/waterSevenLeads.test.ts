@@ -254,7 +254,7 @@ function truceOf(id: string): unknown {
 }
 
 describe('A truce in cuffs', () => {
-  // One scene (#1999): both agents wake in the cuffs and fight free of them.
+  // One scene (#1999): both agents wake in the cuffs and are freed.
   it('is one story, told by Lucci and Kaku', () => {
     expect(truceOf('rob-lucci')).toMatchObject({
       title: { en: 'A truce in cuffs' },
