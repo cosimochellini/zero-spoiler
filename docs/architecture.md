@@ -1167,7 +1167,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Line drawings             | 746, one per record, plus 438 redrawings of 241 records |
 | Chronicle stories         | 1916, for 353 characters                                |
 | Dated timelines           | 2927                                                    |
-| Affiliation steps         | 844                                                     |
+| Affiliation steps         | 845                                                     |
 | Status steps              | 929                                                     |
 | Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |
