@@ -2354,7 +2354,7 @@ export const supportingRelationships = {
     },
   ],
   'catarina-devon': [
-    { episode: 484, chapter: 577, value: [links.catarinaDevonMarshallDTeach] },
+    { episode: 484, chapter: 576, value: [links.catarinaDevonMarshallDTeach] },
     {
       episode: 1088,
       chapter: 1059,
@@ -2372,7 +2372,7 @@ export const supportingRelationships = {
     },
   ],
   'vasco-shot': [
-    { episode: 484, chapter: 577, value: [links.vascoShotMarshallDTeach] },
+    { episode: 484, chapter: 576, value: [links.vascoShotMarshallDTeach] },
     {
       episode: 1088,
       chapter: 1059,
@@ -2389,7 +2389,7 @@ export const supportingRelationships = {
     },
   ],
   'san-juan-wolf': [
-    { episode: 484, chapter: 577, value: [links.sanJuanWolfMarshallDTeach] },
+    { episode: 484, chapter: 576, value: [links.sanJuanWolfMarshallDTeach] },
     {
       episode: 1121,
       chapter: 1087,
@@ -2397,7 +2397,7 @@ export const supportingRelationships = {
     },
   ],
   'avalo-pizarro': [
-    { episode: 484, chapter: 577, value: [links.avaloPizarroMarshallDTeach] },
+    { episode: 484, chapter: 576, value: [links.avaloPizarroMarshallDTeach] },
     {
       episode: 1122,
       chapter: 1088,
