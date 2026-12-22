@@ -81,14 +81,15 @@ export const skypieaChronicles = {
   'bartholomew-kuma': [
     {
       episode: 151,
+      chapter: 234,
       value: {
         title: {
           it: 'Un frate alla convocazione',
           en: 'A friar at the summons',
         },
         body: {
-          it: 'A Mary Geoise, [[sengoku|Sengoku]] convoca quel che resta dei Sette Corsari, e tra loro arriva una figura enorme in un cappotto da frate: Bartholomew Kuma, una zampa stampata su ogni guanto, una Bibbia legata sulla schiena. Non dice nulla oltre il dovere, immobile mentre un altro Corsaro fa combattere due marine per pura noia, tanto per passare il tempo. Un tempo pirata con una taglia di 296 milioni, Kuma ora risponde alla chiamata del Governo Mondiale come un soldato: silenzioso, indecifrabile, e ubbidiente a qualunque cosa venga dopo.',
-          en: 'At Mary Geoise, [[sengoku|Sengoku]] convenes what is left of the Seven Warlords, and a towering figure in a friar’s coat arrives among them: Bartholomew Kuma, a paw printed on each glove, a Bible strapped to his back. He says nothing beyond what duty requires, standing perfectly still while another Warlord toys with two marines out of sheer boredom just to pass the time. Once a pirate with a bounty of 296 million, Kuma now answers to the World Government’s summons like a soldier: silent, unreadable, and utterly obedient to whatever comes next.',
+          it: 'A Mary Geoise, [[sengoku|Sengoku]] convoca quel che resta dei Sette Corsari, e tra loro arriva una figura enorme in un cappotto da frate: Bartholomew Kuma, una zampa stampata su ogni guanto, una Bibbia con sé. Mentre aspettano, un altro Corsaro fa combattere due marine per pura noia. Un tempo pirata con una taglia di 296 milioni, Kuma ora risponde alla chiamata del Governo Mondiale.',
+          en: 'At Mary Geoise, [[sengoku|Sengoku]] convenes what is left of the Seven Warlords, and a towering figure in a friar’s coat arrives among them: Bartholomew Kuma, a paw printed on each glove, a Bible with him. While they wait, another Warlord makes two marines fight out of sheer boredom. Once a pirate with a bounty of 296 million, Kuma now answers the World Government’s summons.',
         },
       },
     },
@@ -397,6 +398,7 @@ export const skypieaChronicles = {
     },
     {
       episode: 183,
+      chapter: 281,
       value: {
         title: { it: 'La gomma non conduce', en: 'Rubber does not conduct' },
         body: {
@@ -550,6 +552,7 @@ export const skypieaChronicles = {
     },
     {
       episode: 185,
+      chapter: 283,
       value: {
         title: { it: 'Uno scudo di piume', en: 'A shield of feathers' },
         body: {
@@ -614,13 +617,14 @@ export const skypieaChronicles = {
       value: {
         title: { it: 'Multati sulla spiaggia', en: 'Fined on the beach' },
         body: {
-          it: 'I White Berets arrivano sulla spiaggia per la tassa d’ingresso che la ciurma di Cappello di paglia non ha mai pagato. McKinley, il loro capitano, annuncia la multa, che per la ciurma è troppo alta. Poi [[nami|Nami]] torna sulla spiaggia, sente da [[usopp|Usop]] di quanto si tratta e investe McKinley con il suo waver: un reato di quinta classe, da punire alla deriva su una nuvola. I White Berets attaccano, [[monkey-d-luffy|Rufy]] li batte senza fatica, e McKinley avverte la ciurma: ormai sono criminali di seconda classe, e a giudicarli saranno i sacerdoti di Upper Yard.',
-          en: 'The White Berets reach the beach over the entry fee the Straw Hats never paid. McKinley, their captain, announces the fine, and it is more than the crew can pay. Then [[nami|Nami]] comes back to the beach, hears the sum from [[usopp|Usopp]] and runs McKinley over with her Waver: a crime of the fifth class, punished by being set adrift on a cloud. The White Berets attack, [[monkey-d-luffy|Luffy]] beats them with ease, and McKinley warns the crew: they are criminals of the second class now, and the priests of Upper Yard will judge them.',
+          it: 'I White Berets arrivano sulla spiaggia per la tassa d’ingresso che la ciurma di Cappello di paglia non ha mai pagato. McKinley, il loro capitano, annuncia la multa, che per la ciurma è troppo alta. Poi [[nami|Nami]] torna sulla spiaggia, sente da [[usopp|Usop]] di quanto si tratta e investe McKinley con il suo waver: un reato di quinta classe, da punire alla deriva su una nuvola. I White Berets attaccano e vengono battuti senza fatica, e McKinley avverte la ciurma: ormai sono criminali di seconda classe, e a giudicarli saranno i sacerdoti di Upper Yard.',
+          en: 'The White Berets reach the beach over the entry fee the Straw Hats never paid. McKinley, their captain, announces the fine, and it is more than the crew can pay. Then [[nami|Nami]] comes back to the beach, hears the sum from [[usopp|Usopp]] and runs McKinley over with her Waver: a crime of the fifth class, punished by being set adrift on a cloud. The White Berets attack and are beaten with ease, and McKinley warns the crew: they are criminals of the second class now, and the priests of Upper Yard will judge them.',
         },
       },
     },
     {
       episode: 182,
+      chapter: 279,
       value: {
         title: { it: 'Perché ha servito', en: 'Why he served' },
         body: {
@@ -631,6 +635,7 @@ export const skypieaChronicles = {
     },
     {
       episode: 186,
+      chapter: 286,
       value: {
         title: {
           it: 'Prima la gente, poi i bagagli',
@@ -691,8 +696,8 @@ export const skypieaChronicles = {
           en: 'The dog at the priest’s side',
         },
         body: {
-          it: 'Un intruso fugge per l’Upper Yard con un sacerdote alle calcagna, e un cane enorme dal pelo chiaro esce ululando dalla foresta per unirsi alla caccia. L’uomo per poco non finisce fra le fauci del cane, ma un secondo sacerdote, in groppa a un uccello, lo allontana con un calcio e si lancia lui stesso sull’uomo. Poi un colpo di bazooka di [[wyper|Wiper]] disperde gli inseguitori, e quello che sembra un fulmine abbatte l’intruso. Più tardi il cane siede ansimando accanto al suo padrone, mentre il sacerdote sente che gli shandia attaccano la foresta. Lo chiama Holy, gli chiede se sente le voci dei caduti e dice che gli assalitori non vedranno l’alba.',
-          en: 'A trespasser runs for his life across Upper Yard with a priest on his heels, and an enormous pale dog comes howling out of the forest to join the chase. The man very nearly ends up in the dog’s jaws, but a second priest, riding a bird, kicks the dog aside and goes for the man himself. Then a bazooka shell from [[wyper|Wyper]] scatters the pursuers, and what seems to be a bolt of lightning strikes the trespasser down. Later the dog sits panting beside his master while the priest senses that the Shandia are raiding the forest. He calls the dog Holy, asks him whether he can hear the voices of the fallen, and says the raiders will not see the dawn.',
+          it: 'Un intruso fugge per l’Upper Yard con un sacerdote alle calcagna, e un cane enorme dal pelo chiaro esce ululando dalla foresta per unirsi alla caccia. L’uomo per poco non finisce fra le fauci del cane, ma un secondo sacerdote, in groppa a un uccello, lo allontana con un calcio e si lancia lui stesso sull’uomo. Poi un colpo di bazooka di [[wyper|Wiper]] disperde gli inseguitori, e quello che sembra un fulmine abbatte l’intruso. Più tardi il cane siede ansimando accanto al suo padrone, mentre il sacerdote sente che gli shandia attaccano la foresta. Lo chiama Holy e dice che gli assalitori non vedranno l’alba.',
+          en: 'A trespasser runs for his life across Upper Yard with a priest on his heels, and an enormous pale dog comes howling out of the forest to join the chase. The man very nearly ends up in the dog’s jaws, but a second priest, riding a bird, kicks the dog aside and goes for the man himself. Then a bazooka shell from [[wyper|Wyper]] scatters the pursuers, and what seems to be a bolt of lightning strikes the trespasser down. Later the dog sits panting beside his master while the priest senses that the Shandia are raiding the forest. He calls the dog Holy, and says the raiders will not see the dawn.',
         },
       },
     },

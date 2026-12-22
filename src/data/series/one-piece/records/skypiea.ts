@@ -159,8 +159,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 234,
       name: { it: 'Sengoku', en: 'Sengoku' },
       summary: {
-        it: 'Il grand’ammiraglio della Marina, che presiede la riunione della Flotta dei Sette con una capra al fianco che si mangia i documenti.',
-        en: 'The fleet admiral of the Marines, who presides over the Warlords’ meeting with a goat at his side that eats the paperwork.',
+        it: 'Il grand’ammiraglio della Marina, che presiede la riunione della Flotta dei Sette con una capra al fianco.',
+        en: 'The fleet admiral of the Marines, who presides over the Warlords’ meeting with a goat at his side.',
       },
       visual: { art: 'sengoku', tint: 'yellow' },
     },
@@ -362,8 +362,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 240,
       name: { it: 'Upper Yard', en: 'Upper Yard' },
       summary: {
-        it: 'Un’isola enorme a pochi minuti di waver dalla spiaggia dove sbarca la ciurma, in cui nessuno deve mettere piede.',
-        en: 'A huge island a short Waver ride from the beach where the crew lands, where no one may set foot.',
+        it: 'Un’isola a pochi minuti di waver dalla spiaggia dove sbarca la ciurma, in cui nessuno deve mettere piede.',
+        en: 'An island a short Waver ride from the beach where the crew lands, where no one may set foot.',
       },
       visual: { art: 'upper-yard', tint: 'green' },
     },
@@ -782,8 +782,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships['montblanc-cricket'],
       role: { it: 'Sub di Jaya', en: 'Diver of Jaya' },
       log: {
-        it: 'È un discendente di Noland, l’esploratore che quattrocento anni fa fu giustiziato per aver raccontato di una città d’oro che nessuno riuscì a trovare. Quando la sua ciurma non ha voluto cercarla con lui è rimasto, e si immerge ogni giorno sulle secche di Jaya: il male dei fondali gli ha rovinato il corpo. Che l’oro esista o no, dice, non gli importa: vuole soltanto arrivare in fondo.',
-        en: 'He is a descendant of Noland, the explorer executed four hundred years ago for telling of a city of gold that nobody could find. When his crew would not look for it with him he stayed, and he dives the shallows off Jaya day after day, though the diving sickness has wrecked his body. Whether the gold exists or not, he says, does not matter to him: he only wants to see it finished.',
+        it: 'È un discendente di Noland, l’esploratore che quattrocento anni fa fu giustiziato per aver raccontato di una città d’oro che nessuno riuscì a trovare. Quando la sua ciurma non ha voluto cercarla con lui è rimasto, e si immerge ogni giorno sulle secche di Jaya: il male dei fondali gli ha rovinato il corpo. Dice che è un duello con l’uomo che gli ha rovinato la vita.',
+        en: 'He is a descendant of Noland, the explorer executed four hundred years ago for telling of a city of gold that nobody could find. When his crew would not look for it with him he stayed, and he dives the shallows off Jaya day after day, though the diving sickness has wrecked his body. He calls it a duel with the man who ruined his life.',
       },
       status: [{ episode: 148, value: 'alive' }],
       affiliation: [
@@ -883,8 +883,8 @@ export const skypiea: OnePieceSaga = {
         { episode: 957, chapter: 956, value: FORMER_WARLORD_ROLE },
       ],
       log: {
-        it: 'È uno della Flotta dei Sette, i pirati che il Governo Mondiale ha autorizzato e preso al proprio servizio. Al Governo serve un nuovo membro della Flotta al posto che Crocodile ha perso, per mantenere l’equilibrio delle forze, ora che Shanks ha mandato un messaggero a Barbabianca e il ragazzo che ha battuto Crocodile non può restare senza risposta. Quando convoca la Flotta dei Sette a Marijoa, nessuno sa quanti verranno; lui è uno dei primi due ad arrivare, insieme a Donquijote Do Flamingo.',
-        en: 'He is one of the Seven Warlords, the pirates the World Government has authorised and taken into its service. The Government needs a new Warlord in the seat Crocodile lost, to keep the balance of power, now that Shanks has sent a messenger to Whitebeard and the boy who beat Crocodile cannot go unchecked. When it summons the Warlords to Mary Geoise, nobody knows how many will come; he is one of the first two to arrive, together with Donquixote Doflamingo.',
+        it: 'È uno della Flotta dei Sette, i pirati che il Governo Mondiale ha autorizzato e preso al proprio servizio. Al Governo serve un nuovo membro della Flotta al posto che Crocodile ha perso, per mantenere l’equilibrio delle forze, ora che Shanks ha mandato un messaggero a Barbabianca e il ragazzo che ha battuto Crocodile non può restare senza risposta. Quando convoca la Flotta dei Sette a Marijoa, lui è uno dei primi due ad arrivare, insieme a Donquijote Do Flamingo.',
+        en: 'He is one of the Seven Warlords, the pirates the World Government has authorised and taken into its service. The Government needs a new Warlord in the seat Crocodile lost, to keep the balance of power, now that Shanks has sent a messenger to Whitebeard and the boy who beat Crocodile cannot go unchecked. When it summons the Warlords to Mary Geoise, he is one of the first two to arrive, together with Donquixote Doflamingo.',
       },
       status: [{ episode: 151, value: 'alive' }],
       affiliation: [
@@ -991,8 +991,8 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Convoca i Sette a nome del Governo Mondiale e li tiene a bada anche quando la riunione degenera. C’è da scegliere chi prenderà il posto di Crocodile. Quando perde la calma con Do Flamingo, si sente dire che non è da “Buddha”. Si porta dietro una capra che si mangia le carte.',
-        en: 'He calls the Warlords together for the World Government and keeps them in order even when the meeting turns ugly. They are there to choose who takes Crocodile’s seat. When he loses his temper with Doflamingo, he is told that it does not suit “the Buddha”. He brings a goat with him that eats the paperwork.',
+        it: 'Convoca i Sette a nome del Governo Mondiale e li tiene a bada anche quando la riunione degenera. C’è da scegliere chi prenderà il posto di Crocodile. Quando perde la calma con Do Flamingo, si sente dire che non è da “Buddha”. Si porta dietro una capra.',
+        en: 'He calls the Warlords together for the World Government and keeps them in order even when the meeting turns ugly. They are there to choose who takes Crocodile’s seat. When he loses his temper with Doflamingo, he is told that it does not suit “the Buddha”. He brings a goat with him.',
       },
       status: [{ episode: 151, value: 'alive' }],
       affiliation: [
@@ -1093,8 +1093,8 @@ export const skypiea: OnePieceSaga = {
         { episode: 746, chapter: 801, value: FORMER_WARLORD_ROLE },
       ],
       log: {
-        it: 'Il Governo Mondiale ha convocato la Flotta dei Sette a Marijoa perché gli serve qualcuno per il posto che Crocodile ha perso, e nessuno sa quanti verranno. Lui e Orso Bartholomew sono i primi due ad arrivare.',
-        en: 'The World Government has called the Seven Warlords to Mary Geoise because it needs someone for the seat Crocodile lost, and nobody knows how many will come. He and Bartholomew Kuma are the first two to arrive.',
+        it: 'Il Governo Mondiale ha convocato la Flotta dei Sette a Marijoa perché gli serve qualcuno per il posto che Crocodile ha perso. Lui e Orso Bartholomew sono i primi due ad arrivare.',
+        en: 'The World Government has called the Seven Warlords to Mary Geoise because it needs someone for the seat Crocodile lost. He and Bartholomew Kuma are the first two to arrive.',
       },
       status: [
         { episode: 151, value: 'alive' },
@@ -1561,6 +1561,7 @@ export const skypiea: OnePieceSaga = {
       origin: [
         {
           episode: 182,
+          chapter: 285,
           value: { it: 'Birka, isole del cielo', en: 'Birka, sky islands' },
         },
       ],
@@ -1681,8 +1682,8 @@ export const skypiea: OnePieceSaga = {
         en: 'Dog of one of Enel’s priests',
       },
       log: {
-        it: 'Quando i sacerdoti inseguono un intruso per l’Upper Yard, il cane esce ululando dalla foresta e si lancia dietro di lui, e l’uomo per poco non finisce fra le sue fauci prima che un altro sacerdote allontani il cane con un calcio. Quando gli shandia attaccano la foresta, siede ansimando accanto al suo padrone, che lo chiama Holy, gli chiede se sente le voci dei caduti e dice che gli assalitori non vedranno l’alba.',
-        en: 'When the priests chase a trespasser across Upper Yard, the dog comes howling out of the forest after him, and the man very nearly ends up in his jaws before another priest kicks the dog aside. When the Shandia raid the forest, he sits panting beside his master, who calls him Holy, asks him whether he can hear the voices of the fallen and says the raiders will not see the dawn.',
+        it: 'Quando i sacerdoti inseguono un intruso per l’Upper Yard, il cane esce ululando dalla foresta e si lancia dietro di lui, e l’uomo per poco non finisce fra le sue fauci prima che un altro sacerdote allontani il cane con un calcio. Quando gli shandia attaccano la foresta, siede ansimando accanto al suo padrone, che lo chiama Holy e dice che gli assalitori non vedranno l’alba.',
+        en: 'When the priests chase a trespasser across Upper Yard, the dog comes howling out of the forest after him, and the man very nearly ends up in his jaws before another priest kicks the dog aside. When the Shandia raid the forest, he sits panting beside his master, who calls him Holy and says the raiders will not see the dawn.',
       },
       status: [
         { episode: 164, value: 'alive' },

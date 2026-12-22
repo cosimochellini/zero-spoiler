@@ -616,8 +616,8 @@ const retained = {
     character: 'marco',
     type: { en: 'Division commander', it: 'Comandante di divisione' },
     summary: {
-      en: 'Marco commands Whitebeard’s first division and consults him when Shanks boards the ship.',
-      it: 'Marco comanda la prima divisione di Barbabianca e si rivolge a lui quando Shanks sale sulla nave.',
+      en: 'Marco commands Whitebeard’s first division and is aboard when Shanks comes onto the ship.',
+      it: 'Marco comanda la prima divisione di Barbabianca ed è a bordo quando Shanks sale sulla nave.',
     },
   },
   whitebeardTeach: {
@@ -801,8 +801,8 @@ const retained = {
     character: 'edward-newgate',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
-      en: 'Marco commands Whitebeard’s first division and asks him for orders when Shanks comes aboard.',
-      it: 'Marco comanda la prima divisione di Barbabianca e gli chiede ordini quando Shanks sale a bordo.',
+      en: 'Marco commands Whitebeard’s first division and, when Shanks comes aboard, tells the younger men to stand back.',
+      it: 'Marco comanda la prima divisione di Barbabianca e, quando Shanks sale a bordo, dice ai più giovani di farsi indietro.',
     },
   },
   marcoShanks: {

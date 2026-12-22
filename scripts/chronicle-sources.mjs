@@ -852,7 +852,7 @@ export const CHRONICLE_SOURCES = {
     },
     186: {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
-      note: 'Usopp carries the blackened, unconscious Sanji off Ark Maxim and they land safely; episode 184 (the issue’s candidate) only covers the boarding, before the rescue.',
+      note: 'Usopp carries the blackened, unconscious Sanji off Ark Maxim and they land safely; episode 184 (the issue’s candidate) only covers the boarding, before the rescue. Chapter 285: he lands on the clouds with Sanji unconscious; 284 ends as he finds him.',
     },
     236: {
       source: 'https://onepiece.fandom.com/wiki/Episode_236',
@@ -946,7 +946,7 @@ export const CHRONICLE_SOURCES = {
     },
     186: {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
-      note: 'Confirms Sanji dislodged the gear choking off Enel’s storm machinery and is found blackened and unconscious; episode 184 (the issue’s candidate) only covers the boarding, before the sabotage.',
+      note: 'Confirms Sanji dislodged the gear choking off Enel’s storm machinery and is found blackened and unconscious; episode 184 (the issue’s candidate) only covers the boarding, before the sabotage. Chapter 285: the ship’s systems fail from his sabotage while he lies unconscious; 284 has the shock.',
     },
     261: {
       source: 'https://onepiece.fandom.com/wiki/Episode_261',
@@ -1736,7 +1736,7 @@ export const CHRONICLE_SOURCES = {
   'bartholomew-kuma': {
     151: {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
-      note: 'Threshold entry. Kuma arrives at the Mary Geoise Warlord summit in his bible-and-paw coat.',
+      note: 'Threshold entry. Kuma arrives at the Mary Geoise Warlord summit with his Bible and the paw prints. Chapter 234 for the bounty and the two marines; in 233 he only arrives. #2335: his silence is cut: he speaks in chapter 234 and is silent in the anime alone (Episode_151 notes).',
     },
     368: {
       source: 'https://onepiece.fandom.com/wiki/Episode_368',
@@ -1852,7 +1852,7 @@ export const CHRONICLE_SOURCES = {
     },
     183: {
       source: 'https://onepiece.fandom.com/wiki/Episode_183',
-      note: 'Luffy’s rubber body does not conduct Enel’s lightning; Enel sees his own face reflected back in defeat.',
+      note: 'Luffy’s rubber body does not conduct Enel’s lightning; Enel sees his own face reflected back in defeat. Chapter 281: the ark takes off and he names Deathpiea.',
     },
     190: {
       source: 'https://onepiece.fandom.com/wiki/Episode_190',
@@ -2369,7 +2369,7 @@ export const CHRONICLE_SOURCES = {
     },
     185: {
       source: 'https://onepiece.fandom.com/wiki/Episode_185',
-      note: "Episode_182: Luffy and Aisa ride Pierre towards the Arc Maxim, Aisa and Pierre hiding and watching. Episode_184: Enel spots Aisa and Pierre flying near Luffy and fires God's Judgment at all three. Episode_185: in a hole in the ground Aisa weeps over Pierre, who seems dead, and thanks him for shielding her. Pierre page History: knocked out shielding Aisa from Enel. He wakes at 186, so the story stops with him lying still.",
+      note: "Episode_182: Luffy and Aisa ride Pierre towards the Arc Maxim, Aisa and Pierre hiding and watching. Episode_184: Enel spots Aisa and Pierre flying near Luffy and fires God's Judgment at all three. Episode_185: in a hole in the ground Aisa weeps over Pierre, who seems dead, and thanks him for shielding her. Pierre page History: knocked out shielding Aisa from Enel. He wakes at 186, so the story stops with him lying still. Chapter 283: Aisa tends him in the forest; Enel strikes the three in 282.",
     },
   },
   'su': {
@@ -2393,15 +2393,15 @@ export const CHRONICLE_SOURCES = {
   'mckinley': {
     156: {
       source: 'https://onepiece.fandom.com/wiki/Episode_156',
-      note: 'Naming: Episode_156 Long Summary has Usopp address McKinley, captain of the White Berets; every McKinley scene in the story is in this summary: the fee the crew cannot pay, Nami told of it by Usopp and hitting him with her Waver, a class 5 crime punishable by cloud drifting, White Berets beaten by Luffy, the crew now class 2 criminals for the Priests of the Upper Yard. McKinley page Char Box gives first = Ch 241 / Ep 155, and Episode_155 ends with McKinley addressing the Straw Hats; 156 kept as the safe side (round up). Enel (158) not named. Chapter (#169): 242, the last event: Nami runs McKinley over; his men are beaten; he declares them class-2 criminals for the priests of Upper Yard (Chapter_242 has the Waver hit and the class 2 warning (chap 242, ep 156)). #2335: the rare fish, Zoro’s threat and sleeping as pollution are the anime’s alone (McKinley page, Anime and Manga Differences), so they are cut; he warns the crew of the priests in both, and laughs only in the anime.',
+      note: 'Naming: Episode_156 Long Summary has Usopp address McKinley, captain of the White Berets; every McKinley scene in the story is in this summary: the fee the crew cannot pay, Nami told of it by Usopp and hitting him with her Waver, a class 5 crime punishable by cloud drifting, White Berets beaten (the page does not say by Luffy alone), the crew now class 2 criminals for the Priests of the Upper Yard. McKinley page Char Box gives first = Ch 241 / Ep 155, and Episode_155 ends with McKinley addressing the Straw Hats; 156 kept as the safe side (round up). Enel (158) not named. Chapter (#169): 242, the last event: Nami runs McKinley over; his men are beaten; he declares them class-2 criminals for the priests of Upper Yard (Chapter_242 has the Waver hit and the class 2 warning (chap 242, ep 156)). #2335: the rare fish, Zoro’s threat and sleeping as pollution are the anime’s alone (McKinley page, Anime and Manga Differences), so they are cut; he warns the crew of the priests in both, and laughs only in the anime.',
     },
     182: {
       source: 'https://onepiece.fandom.com/wiki/Episode_182',
-      note: "Long Summary: at Lovely Street McKinley announces that Conis, Pagaya and Gan Fall are on the run and Conis runs him over; the crowd resists, then packs; on relatives in the Divine Squad, he says the White Berets will handle it and tells the crowd to go ahead; he will not let the island become Birka, a southeastern sky island that vanished six years ago; once in Gan Fall's Divine Squad, he formed the White Berets to protect the island by enforcing Enel's rule. Birka is not a filed record.",
+      note: "Long Summary: at Lovely Street McKinley announces that Conis, Pagaya and Gan Fall are on the run and Conis runs him over; the crowd resists, then packs; on relatives in the Divine Squad, he says the White Berets will handle it and tells the crowd to go ahead; he will not let the island become Birka, a southeastern sky island that vanished six years ago; once in Gan Fall's Divine Squad, he formed the White Berets to protect the island by enforcing Enel's rule. Birka is not a filed record. Chapter 279: the relatives, Birka and why he formed the White Berets.",
     },
     186: {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
-      note: "Long Summary: told by some White Berets that they need the wharf ships for enough space, McKinley says there is no time and has them make a river with emergency Dials and, recalling Conis' speech in anger with half the islanders still there, forbids belongings; lightning hits the wharf and the rest are steered to the boats on the beach. Canon: it wiki McKinley Nota cap=285 ep=186.",
+      note: "Long Summary: told by some White Berets that they need the wharf ships for enough space, McKinley says there is no time and has them make a river with emergency Dials and, recalling Conis' speech in anger with half the islanders still there, forbids belongings; lightning hits the wharf and the rest are steered to the boats on the beach. Canon: it wiki McKinley Nota cap=285 ep=186. Chapter 286: lightning falls on Angel Island during the evacuation, which chapter 285 starts.",
     },
   },
   'yama': {
@@ -2423,7 +2423,7 @@ export const CHRONICLE_SOURCES = {
   'holy': {
     164: {
       source: 'https://onepiece.fandom.com/wiki/Episode_164',
-      note: 'Naming: Chapter 251 p.9 (VIZ), Ohm with the dog panting beside him: “the lamentations of the fallen, Holly?”; Episode 164 subtitles: “the sad one voice of the warrior, Holy?”, then a caption introducing Ohm as a Priest of Skypiea. Episode_164 chapter field 251 p.2-17. Sunset, the raid sensed and no dawn: Chapter 251 p.9 has the setting sun, no dawn for Eneru’s enemies and the guerrillas’ all-out assault; Ohm page Qref c251 (chap=251 ep=164, Mantra). Chase: Chapter_241 Long Summary, a runner bursts from the forest pursued by a man with a huge dog; a bird rider kicks the dog away and goes for the escapee; the bazooka man behind Nami is struck by what seems to be lightning (so the story hedges likewise); Holy page History: he bursts out of the forest howling (Qref debut chap=241 ep=155); Episode_155: another priest on a bird kicks the priest’s dog as it is about to eat the runner. Ohm (166/253), Shura (260), Satori (256), Gedatsu (254) and Enel (256) open later, so none is named. #2335: sunset is cut: no episode page puts it at 164, and Chapter_252 has the sun set.',
+      note: 'Naming: Chapter 251 p.9 (VIZ), Ohm with the dog panting beside him calls him by name; the Episode_164 page lists Holy beside Ohm among its characters. Episode_164 chapter field 251 p.2-17. The raid sensed and no dawn for the raiders: Ohm page, Qref c251 (chap=251 ep=164). Chase: Chapter_241 Long Summary, a runner bursts from the forest pursued by a man with a huge dog; a bird rider kicks the dog away and goes for the escapee; the bazooka man behind Nami is struck by what seems to be lightning (so the story hedges likewise); Holy page History: he bursts out of the forest howling (Qref debut chap=241 ep=155); Episode_155: another priest on a bird kicks the priest’s dog as it is about to eat the runner. Ohm (166/253), Shura (260), Satori (256), Gedatsu (254) and Enel (256) open later, so none is named. #2335: sunset is cut: no episode page puts it at 164, and Chapter_252 has the sun set. The voices of the fallen are cut: no page has them.',
     },
     175: {
       source: 'https://onepiece.fandom.com/wiki/Episode_175',
