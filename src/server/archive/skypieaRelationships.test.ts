@@ -14,7 +14,7 @@ const ch = (chapter: number): Bookmark => ({ mode: 'chapter', chapter })
 /** Public page projection, including covered owners and source filtering. */
 function projected(
   id: string,
-  bookmark: Bookmark,
+  bookmark: Bookmark | null,
   locale: Locale,
 ): RelationshipView[] {
   return withoutDrawings(relationshipsPage(id, bookmark, locale))
@@ -223,13 +223,14 @@ describe.each(LOCALES)(
 )
 
 /** Who Yama's cards show at a bookmark. */
-function yamaCards(at: Bookmark, locale: Locale): string[] {
+function yamaCards(at: Bookmark | null, locale: Locale): string[] {
   return projected('yama', at, locale).map(({ person }) => person.id)
 }
 
 // #2335: chapter 261 ends as Yama steps up to Robin; he breaks the ruins at 264.
 describe.each(LOCALES)('Yama’s card on Robin in %s', (locale) => {
   it('opens at episode 172 and chapter 264', () => {
+    expect(yamaCards(null, locale)).toStrictEqual(['enel'])
     expect(yamaCards(ep(171), locale)).toStrictEqual([])
     expect(yamaCards(ep(172), locale)).toStrictEqual(['enel', 'nico-robin'])
     expect(yamaCards(ch(263), locale)).toStrictEqual(['enel'])

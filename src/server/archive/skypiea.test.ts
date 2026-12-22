@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { skypiea } from '~/data/series/one-piece/records/skypiea'
-import { gateCases, opened, recordIds } from '~/test/gates'
+import { gateCases, opened, recordIds, recordIn } from '~/test/gates'
 import { ONE_PIECE_LOADED } from '~/test/series'
 
 import { readerFor } from './reader.server'
@@ -67,4 +67,35 @@ describe('the Skypiea saga', () => {
       expect(opened(id, readerFor(archive, reached, locale))).toBe(true)
     },
   )
+
+  // #2335: Mousse's later chapter would have carried most of these to 288.
+  it.each([
+    ['bartholomew-kuma', 'A friar at the summons', 151, 234],
+    ['mckinley', 'Why he served', 182, 279],
+    ['enel', 'Rubber does not conduct', 183, 281],
+    ['pierre', 'A shield of feathers', 185, 283],
+    ['usopp', 'Carrying him off the Ark', 186, 285],
+    ['sanji', 'The gear he broke', 186, 285],
+    ['mckinley', 'People before luggage', 186, 286],
+  ])(
+    'opens %s’s “%s” at episode %i and chapter %i',
+    (...[id, title, revealedAtEpisode, revealedAtChapter]) => {
+      const story = archive
+        .datedOf(recordIn(archive, id), 'chronicle')
+        .find(({ value }) => value.title.en === title)
+
+      expect(story?.gate).toStrictEqual({
+        revealedAtEpisode,
+        revealedAtChapter,
+      })
+    },
+  )
+
+  it('tells Enel’s birthplace at episode 182 and chapter 285', () => {
+    expect(
+      archive
+        .datedOf(recordIn(archive, 'enel'), 'origin')
+        .map(({ gate }) => gate),
+    ).toStrictEqual([{ revealedAtEpisode: 182, revealedAtChapter: 285 }])
+  })
 })
