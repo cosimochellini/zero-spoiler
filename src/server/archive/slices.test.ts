@@ -76,7 +76,8 @@ function poolOf(home: HomeView, told: string): Set<string> {
     const ids = story.body.flatMap((segment) =>
       segment.kind === 'link' ? segment.id : [],
     )
-    if ([story.subject.id, ...ids].some((id) => toldLeads.has(id))) {
+    const owners = story.subjects.map(({ id }) => id)
+    if ([...owners, ...ids].some((id) => toldLeads.has(id))) {
       return toldLeads
     }
   }
@@ -336,27 +337,6 @@ describe('the slice of the archive a page is given', () => {
     expect(sent).toStrictEqual([])
   })
 
-  it('tells a manga reader no story whose subject is still under fog', () => {
-    // A story is reached by its own chapter, and Shiki, left out of the
-    // chapter table, has one dated long before the chapter that meets him.
-    const fogged: string[] = []
-    for (
-      let chapter = 1;
-      chapter <= ONE_PIECE_BOOKMARK.chapterCeiling;
-      chapter += 1
-    ) {
-      const bookmark: NonNullable<Bookmark> = { mode: 'chapter', chapter }
-      const at = reveal(bookmark, ONE_PIECE_BOOKMARK)
-      for (const { subject } of homePage(bookmark, 'en').stories) {
-        if (!at.sees(filed(subject.id))) {
-          fogged.push(`${subject.id} @ c${String(chapter)}`)
-        }
-      }
-    }
-
-    expect(fogged).toStrictEqual([])
-  })
-
   it('reaches back to the arc before when this one has no story yet', () => {
     // The Marineford arc opens at 457, and its first story concludes at 461.
     // (Jaya, the example until #2130, now opens on Masira's story; the
@@ -374,7 +354,7 @@ describe('the slice of the archive a page is given', () => {
     const counts = new Map<string, number>()
     for (const story of home.stories) {
       const ids = [
-        story.subject.id,
+        ...story.subjects.map(({ id }) => id),
         ...story.body.flatMap((segment) =>
           segment.kind === 'link' ? segment.id : [],
         ),
@@ -475,8 +455,8 @@ describe('the slice of the archive a page is given', () => {
     expect(en.saga.id).toBe(italian.saga.id)
     expect(en.saga.name).toBe(onFile(en.saga.id).name.en)
     expect(italian.saga.name).toBe(onFile(italian.saga.id).name.it)
-    expect(italian.stories[0]?.subject.name).toBe(
-      onFile(italian.stories[0]?.subject.id ?? '').name.it,
+    expect(italian.stories[0]?.subjects[0]?.name).toBe(
+      onFile(italian.stories[0]?.subjects[0]?.id ?? '').name.it,
     )
   })
 

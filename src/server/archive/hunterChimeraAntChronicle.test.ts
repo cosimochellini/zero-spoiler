@@ -11,6 +11,7 @@ import { chimeraAntPhase5Chronicles } from '~/data/series/hunter-x-hunter/record
 import type { Entity, Story, Timeline } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { ownerIds } from '~/test/fixtures'
 import { type Pin, recordIn, sidesOf } from '~/test/gates'
 
 import { chronicleOf, chronicleRestOf } from './chronicle.server'
@@ -266,7 +267,7 @@ describe.each(LOCALES)('the Chimera Ant stories in %s', (locale) => {
       expect(
         home.stories.some(
           (entry) =>
-            entry.subject.id === row.character.id
+            ownerIds(entry).includes(row.character.id)
             && entry.title === row.story.title[locale],
         ),
       ).toBe(true)
@@ -276,7 +277,7 @@ describe.each(LOCALES)('the Chimera Ant stories in %s', (locale) => {
       expect(
         before.stories.some(
           (entry) =>
-            entry.subject.id === row.character.id
+            ownerIds(entry).includes(row.character.id)
             && entry.title === row.story.title[locale],
         ),
       ).toBe(false)
@@ -299,8 +300,8 @@ describe.each(LOCALES)('the Chimera Ant stories in %s', (locale) => {
         [],
       )
       expect(
-        homePage(reader).stories.some(
-          (entry) => entry.subject.id === character.id,
+        homePage(reader).stories.some((entry) =>
+          ownerIds(entry).includes(character.id),
         ),
         character.id,
       ).toBe(false)

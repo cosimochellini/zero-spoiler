@@ -15,6 +15,7 @@ import type {
   FruitBandView,
   FruitDetail,
   FruitView,
+  HomeStory,
   PortDossier,
   PortView,
   RecordView,
@@ -293,6 +294,11 @@ export function story(over: Partial<ChronicleEntry> = {}): ChronicleEntry {
     body: [{ kind: 'text', text: 'He climbs out of a barrel.' }],
     ...over,
   }
+}
+
+/** The ids of the characters whose chronicles tell a story on the home page. */
+export function ownerIds({ subjects }: HomeStory): string[] {
+  return subjects.map(({ id }) => id)
 }
 
 /** A chronicle with the stories it is given, in the order it is given them. */

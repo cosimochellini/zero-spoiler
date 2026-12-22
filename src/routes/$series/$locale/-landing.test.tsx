@@ -1,4 +1,4 @@
-import { fireEvent, screen } from '@testing-library/react'
+import { fireEvent, screen, within } from '@testing-library/react'
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 
 import { expireCookie, parseCookieHeader } from '~/lib/cookies'
@@ -10,7 +10,7 @@ import {
   welcomeOwed,
 } from '~/lib/progress/welcome'
 import type { DemoEntry, HomeView, OnboardingView } from '~/lib/view/records'
-import { character, coveredRecord, waypoint } from '~/test/fixtures'
+import { character, coveredRecord, story, waypoint } from '~/test/fixtures'
 import { renderWithProviders } from '~/test/providers'
 import { settleDelay } from '~/test/settle'
 
@@ -233,6 +233,29 @@ describe('LandingPage', () => {
     ).toBeInTheDocument()
     expect(screen.getByText('Episode 650')).toBeInTheDocument()
     expect(screen.queryByRole('slider')).not.toBeInTheDocument()
+  })
+
+  it('links every character whose chronicle tells a story', () => {
+    const subjects = [
+      { id: 'killer', name: 'Killer' },
+      { id: 'urouge', name: 'Urouge' },
+    ]
+    renderWithProviders(
+      <LandingPage
+        landing={{ home: { ...home, stories: [{ ...story(), subjects }] } }}
+      />,
+    )
+
+    const row = screen.getByRole('article')
+    const links = within(row).getAllByRole('link')
+
+    expect(links.map((link) => link.getAttribute('href'))).toStrictEqual([
+      '/one-piece/en/characters/killer',
+      '/one-piece/en/characters/urouge',
+    ])
+    expect(within(row).getByText('Killer').parentElement).toHaveTextContent(
+      /^Killer · Urouge$/u,
+    )
   })
 
   it('warns of filler close ahead, with a link to the filler guide', () => {

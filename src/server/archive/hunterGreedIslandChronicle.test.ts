@@ -5,6 +5,7 @@ import { HUNTER_X_HUNTER_ARCHIVE as archive } from '~/data/series/hunter-x-hunte
 import { greedIslandReturningChronicles } from '~/data/series/hunter-x-hunter/records/greed-island-returning.chronicle'
 import type { Entity, Story } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
+import { ownerIds } from '~/test/fixtures'
 
 import { chronicleOf, chronicleRestOf } from './chronicle.server'
 import { homePage } from './home.server'
@@ -106,9 +107,9 @@ describe.each(LOCALES)('the Greed Island stories in %s', (locale) => {
 
       expect(home.saga.id).toBe('greed-island-arc')
       expect(home.before).toBe(false)
-      expect(home.stories.some((story) => story.subject.id === row.id)).toBe(
-        true,
-      )
+      expect(
+        home.stories.some((story) => ownerIds(story).includes(row.id)),
+      ).toBe(true)
       expect(
         home.stories.every((story) =>
           mode === 'episode' ?
@@ -129,7 +130,9 @@ describe.each(LOCALES)('the Greed Island stories in %s', (locale) => {
         continue
       }
 
-      expect(home.stories.some((story) => story.subject.id === id)).toBe(false)
+      expect(home.stories.some((story) => ownerIds(story).includes(id))).toBe(
+        false,
+      )
       expect(chronicleOf(character, reader).entries).toStrictEqual([])
       expect(chronicleRestOf(id, reader)).toStrictEqual([])
     }

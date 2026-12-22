@@ -195,26 +195,32 @@ function StoryRow({ entry }: StoryRowProps): ReactElement {
 }
 
 /** The characters a story belongs to. */
-interface SubjectsProps {
+export interface SubjectsProps {
+  /** The home page's names, in the paragraph's ink and not the title's. */
+  quiet?: boolean
   subjects: StorySubject[]
 }
 
 /**
  * Whose chronicles tell the story, each a link to the character's page,
- * joined by a middle dot: one event several chronicles file is one row.
+ * joined by a middle dot: one event several chronicles file is one row. The
+ * home page's bylines are the same line, `quiet`.
  */
-function Subjects({ subjects }: SubjectsProps): ReactElement {
+export function Subjects({
+  quiet = false,
+  subjects,
+}: SubjectsProps): ReactElement {
   const { series, locale } = useSeriesParams()
 
   return (
     <p {...stylex.props(styles.subjects)}>
       {subjects.map((subject, at) => (
         <Fragment key={subject.id}>
-          {at > 0 && <span {...stylex.props(styles.dot)}> · </span>}
+          {at > 0 && <span {...stylex.props(styles.dot)}>&nbsp;· </span>}
           <Link
             params={{ series, locale, id: subject.id }}
             to="/$series/$locale/characters/$id"
-            {...stylex.props(styles.link)}
+            {...stylex.props(styles.link, quiet && styles.quiet)}
           >
             {subject.name}
           </Link>
@@ -338,7 +344,8 @@ const styles = stylex.create({
     overflowWrap: 'anywhere',
   },
   // The dot between two names, set apart so a run of six still reads as six.
-  dot: { paddingInline: space.xs3, color: color.ink2, whiteSpace: 'pre' },
+  // A line may end after it, never before it or inside a name's word.
+  dot: { paddingInline: space.xs3, color: color.ink2, whiteSpace: 'pre-wrap' },
   title: {
     margin: 0,
     color: color.ink,
@@ -379,4 +386,5 @@ const styles = stylex.create({
     transitionProperty: 'color, text-decoration-color',
     transitionTimingFunction: ease.out,
   },
+  quiet: { color: { 'default': color.ink2, ':hover': color.accent } },
 })

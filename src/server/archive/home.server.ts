@@ -1,12 +1,12 @@
 import { byNumber, byValue } from 'sort-es'
 
 import { arcTableOf } from '~/data/arcs'
-import type { Entity, FiledStory } from '~/data/types'
+import type { Entity } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import { markedIds } from '~/lib/prose/markers'
-import type { HomeStory, HomeView, LandingView } from '~/lib/view/records'
+import type { HomeView, LandingView } from '~/lib/view/records'
 
-import { segmentsOf } from './chronicle.server'
+import { type ArcEvent, arcStoryOf, eventsOf } from './arcs.server'
 import { fillerAheadOf } from './fillerCountdown.server'
 import { onboardingPage } from './onboarding.server'
 import { characterOf, waypointOf } from './project.server'
@@ -38,6 +38,8 @@ export function landingPage(r: Reader, trial: Bookmark): LandingView {
 /**
  * The home page: the arc the reader is in, the stories concluded in it so
  * far, and the arc's leads those stories name most (`~/data/series/one-piece/leads`).
+ * A scene several chronicles tell is one story with every owner, gathered as
+ * the arc's page gathers it (`eventsOf` in `./arcs.server`, #2245).
  *
  * The arc is the last one that opens at or before the bookmark, in the
  * reader's own unit; where two open on the same threshold the later one in
@@ -52,7 +54,7 @@ export function landingPage(r: Reader, trial: Bookmark): LandingView {
  * also warned of it (`./fillerCountdown.server`).
  */
 export function homePage(r: Reader): HomeView {
-  const { bookmark, locale } = r
+  const { bookmark } = r
 
   if (bookmark === null) {
     throw new Error('A home page requires a bookmark')
@@ -61,12 +63,14 @@ export function homePage(r: Reader): HomeView {
 
   // Floored and ordered in the reader's own unit: a manga reader's arc starts
   // at its chapter, and the stories since are the ones concluded since then.
-  const since = (floor: Entity): FiledStory[] => {
-    return r.archive.stories
-      .filter(
-        (s) => r.sees(s.gate) && r.threshold(s.gate) >= r.threshold(floor),
-      )
-      .toSorted(byValue((s) => r.threshold(s.gate), byNumber()))
+  // Gathered before the order is reversed, so the telling shown and the order
+  // of its owners are the arc page's.
+  const since = (floor: Entity): ArcEvent[] => {
+    const reached = r.archive.stories.filter(
+      (s) => r.sees(s.gate) && r.threshold(s.gate) >= r.threshold(floor),
+    )
+    return eventsOf(reached)
+      .toSorted(byValue(({ told }) => r.threshold(told.gate), byNumber()))
       .toReversed()
   }
 
@@ -78,8 +82,6 @@ export function homePage(r: Reader): HomeView {
     shown = since(previous)
   }
 
-  const resolve = (id: string): string | undefined =>
-    r.archive.getCharacter(id)?.name[locale]
   const named = leadsNamed(shown, before ? previous : saga, r)
   const cast = named.length > 0 ? named : newcomersOf(saga, r)
 
@@ -88,16 +90,7 @@ export function homePage(r: Reader): HomeView {
     filler: fillerAheadOf(r),
     point: bookmark,
     saga: waypointOf(saga, r),
-    stories: shown.map((filed): HomeStory => {
-      const { character, gate, story } = filed
-
-      return {
-        ...gate,
-        title: story.title[locale],
-        body: segmentsOf(story.body[locale], resolve),
-        subject: { id: character.id, name: character.name[locale] },
-      }
-    }),
+    stories: shown.map((event) => arcStoryOf(event, r)),
     cast: cast.map((character) => characterOf(character, r)),
     ...justMet(saga, previous, r),
   }
@@ -121,14 +114,13 @@ function reachedArcs(r: Reader): [Entity, Entity | undefined] {
 
 /**
  * The leads of the arc the stories come from, as often as the stories name
- * them: the subject counts as one mention and every marker in the body as
- * another. Ties go to the one named most recently, which with the stories
+ * them: each owner counts as one mention and every marker in the body shown
+ * as another. Ties go to the one named most recently, which with the stories
  * most recent first is the one met first: the tally keeps first-mention order
- * and the sort is stable. A scene shared by several subjects (#1999) is filed
- * once per subject, so its markers count once, not once per copy: see
- * `mentionsIn` for how a copy is recognised.
+ * and the sort is stable. A scene several chronicles tell is one event, so its
+ * markers count once, and only those of the telling the reader is shown.
  */
-function leadsNamed(shown: FiledStory[], told: Entity, r: Reader): Entity[] {
+function leadsNamed(shown: ArcEvent[], told: Entity, r: Reader): Entity[] {
   const leads = new Set(r.archive.leads[told.id])
   const tally = new Map<string, number>()
   for (const id of mentionsIn(shown)) {
@@ -143,21 +135,12 @@ function leadsNamed(shown: FiledStory[], told: Entity, r: Reader): Entity[] {
     .flatMap(([id]) => r.archive.getCharacter(id) ?? [])
 }
 
-/**
- * Every subject, and every marker of a body not counted yet, in story order.
- * A shared scene is one const filed under each owner, so every copy carries
- * the same English body, and the body is the key. The arc pages group a
- * scene by gate, source and English title instead (`eventsOf` in
- * `./arcs.server`); the two rules agree for every shared const.
- */
-function mentionsIn(shown: FiledStory[]): string[] {
-  const counted = new Set<string>()
-  return shown.flatMap(({ character, story }) => {
-    const body = story.body.en
-    const marked = counted.has(body) ? [] : markedIds(body)
-    counted.add(body)
-    return [character.id, ...marked]
-  })
+/** Every event's owners, then every marker of the telling shown, in story order. */
+function mentionsIn(shown: ArcEvent[]): string[] {
+  return shown.flatMap(({ subjects, told }) => [
+    ...subjects.map(({ id }) => id),
+    ...markedIds(told.story.body.en),
+  ])
 }
 
 /**
