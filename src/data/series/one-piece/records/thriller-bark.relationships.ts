@@ -1016,8 +1016,8 @@ export const thrillerBarkRelationships = {
     },
   ],
   'perona': [
-    // Kumashi’s episode-345 endpoint delays their earlier introduction together.
-    { episode: 345, chapter: 449, value: [links.peronaKumashi] },
+    // She gives him orders in chapter 451, page 6, which episode 345 adapts.
+    { episode: 345, chapter: 451, value: [links.peronaKumashi] },
     {
       episode: 349,
       chapter: 455,
@@ -1417,7 +1417,7 @@ export const thrillerBarkRelationships = {
     { episode: 341, chapter: 447, value: [links.cerberusLuffy] },
   ],
   'kumashi': [
-    { episode: 345, chapter: 449, value: [links.kumashiPerona] },
+    { episode: 345, chapter: 451, value: [links.kumashiPerona] },
     {
       episode: 360,
       chapter: 465,

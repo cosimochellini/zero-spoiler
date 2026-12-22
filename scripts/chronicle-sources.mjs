@@ -852,7 +852,7 @@ export const CHRONICLE_SOURCES = {
     },
     186: {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
-      note: 'Usopp carries the blackened, unconscious Sanji off Ark Maxim and they land safely; episode 184 (the issue’s candidate) only covers the boarding, before the rescue.',
+      note: 'Usopp carries the blackened, unconscious Sanji off Ark Maxim and they land safely; episode 184 (the issue’s candidate) only covers the boarding, before the rescue. Chapter 285: he lands on the clouds with Sanji unconscious; 284 ends as he finds him.',
     },
     236: {
       source: 'https://onepiece.fandom.com/wiki/Episode_236',
@@ -946,7 +946,7 @@ export const CHRONICLE_SOURCES = {
     },
     186: {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
-      note: 'Confirms Sanji dislodged the gear choking off Enel’s storm machinery and is found blackened and unconscious; episode 184 (the issue’s candidate) only covers the boarding, before the sabotage.',
+      note: 'Confirms Sanji dislodged the gear choking off Enel’s storm machinery and is found blackened and unconscious; episode 184 (the issue’s candidate) only covers the boarding, before the sabotage. Chapter 285: the ship’s systems fail from his sabotage while he lies unconscious; 284 has the shock.',
     },
     261: {
       source: 'https://onepiece.fandom.com/wiki/Episode_261',
@@ -1684,7 +1684,7 @@ export const CHRONICLE_SOURCES = {
   'gecko-moria': {
     349: {
       source: 'https://onepiece.fandom.com/wiki/Episode_349',
-      note: 'Threshold entry, moved from 343 for #246. At 343 an old, already-shadowless zombie warns the crew about Moria and that Thriller Bark is a ship, not an island, and Moria wakes from his four-day sleep as a shape in the dark. At 349 (chap 455 p12-13, Qref name=first appearance) Hogback, Perona and Absalom stand before him, with the captured Luffy, and his face and gigantic body are finally revealed.',
+      note: 'Threshold entry, moved from 343 for #246. At 343 a badly wounded old man without his shadow, taken for a zombie (Chapter_448, Episode_375), warns the crew about Moria and that Thriller Bark is a ship, not an island, and Moria wakes from his four-day sleep as a shape in the dark. At 349 (chap 455 p12-13, Qref name=first appearance) Hogback, Perona and Absalom stand before him, with the captured Luffy, and his face and gigantic body are finally revealed. That the old man is badly wounded is left out after the independent verifier (#2338): one medium only.',
     },
     350: {
       source: 'https://onepiece.fandom.com/wiki/Gecko_Moria',
@@ -1736,7 +1736,7 @@ export const CHRONICLE_SOURCES = {
   'bartholomew-kuma': {
     151: {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
-      note: 'Threshold entry. Kuma arrives at the Mary Geoise Warlord summit in his bible-and-paw coat.',
+      note: 'Threshold entry. Kuma arrives at the Mary Geoise Warlord summit with his Bible and the paw prints. Chapter 234 for the bounty and the two marines; in 233 he only arrives. #2335: his silence is cut: he speaks in chapter 234 and is silent in the anime alone (Episode_151 notes).',
     },
     368: {
       source: 'https://onepiece.fandom.com/wiki/Episode_368',
@@ -1762,7 +1762,7 @@ export const CHRONICLE_SOURCES = {
   'sengoku': {
     151: {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
-      note: 'Threshold entry, no Qref on the wiki (chapter 234): Sengoku chairs the Warlord summit at Mary Geoise, which Dracule Mihawk gatecrashes. Chapter (#169): the last event is chapter 234, at or below the record’s own chapter 234, so no pin. Corrected in #430: the strings are first named and explained in chapter 724, episode 655 (Ito Ito no Mi: the power is seen from the Jaya Arc but has no name or explanation before the Dressrosa Arc), so the story’s string-wielding man is now a man in a feathered coat.',
+      note: 'Threshold entry, no Qref on the wiki (chapter 234): Sengoku chairs the Warlord summit at Mary Geoise, which Dracule Mihawk gatecrashes. Chapter (#169): the last event is chapter 234, at or below the record’s own chapter 234, so no pin. Corrected in #430: the strings are first named and explained in chapter 724, episode 655 (Ito Ito no Mi: the power is seen from the Jaya Arc but has no name or explanation before the Dressrosa Arc), so the story’s string-wielding man is now a man in a feathered coat. #2335: both media have him order Doflamingo to stop (Doflamingo/History, Jaya Arc) and be surprised that two of the six came (Chapter_234, Episode_151). Kuma speaks in the manga and is silent in the anime (Episode_151, notes), so his silence is cut, and so is the thought about wolves, which no page has.',
     },
     323: {
       source: 'https://onepiece.fandom.com/wiki/Episode_323',
@@ -1814,7 +1814,7 @@ export const CHRONICLE_SOURCES = {
   'donquixote-doflamingo': {
     151: {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
-      note: 'Second pass: the issue’s repo threshold of 152 was itself a bug, same as Edward Newgate. Episode 151’s own charDebut list and Long Summary already carry Doflamingo puppeteering two Marines into fighting each other for his own amusement; episode 152 has no Doflamingo content. revealedAtEpisode corrected to 151 for this character in skypiea.ts (confirmed no other chronicle entry anywhere names or marks donquixote-doflamingo below episode 655, so the move is safe); the story’s episode moved to match. Corrected in #430: the strings are first named and explained in chapter 724, episode 655 (Ito Ito no Mi: seen from the Jaya Arc, unnamed and unexplained until the Dressrosa Arc), so the story now says what Chapter_234 shows: the marines’ hands move by themselves. Chapter (#169): 234, the last event: Doflamingo makes two marines fight with hands moving by themselves; told to stop; says he came because his business bored him (Chapter_234: a marine says his hands move on their own; Vice Admiral Tsuru tells Doflamingo to stop (Qref debut chap 234 ep 151)). Review r1 (#169): in Chapter_234 it is Tsuru (filed at 556) who tells Doflamingo to stop, not Sengoku; the story now says only that he is told to stop.',
+      note: 'Second pass: the issue’s repo threshold of 152 was itself a bug, same as Edward Newgate. Episode 151’s own charDebut list and Long Summary already carry Doflamingo puppeteering two Marines into fighting each other for his own amusement; episode 152 has no Doflamingo content. revealedAtEpisode corrected to 151 for this character in skypiea.ts (confirmed no other chronicle entry anywhere names or marks donquixote-doflamingo below episode 655, so the move is safe); the story’s episode moved to match. Corrected in #430: the strings are first named and explained in chapter 724, episode 655 (Ito Ito no Mi: seen from the Jaya Arc, unnamed and unexplained until the Dressrosa Arc), so the story now says what Chapter_234 shows: the marines’ hands move by themselves. Chapter (#169): 234, the last event: Doflamingo makes two marines fight with hands moving by themselves; told to stop; says he came because his business bored him (Chapter_234: a marine says his hands move on their own; Vice Admiral Tsuru tells Doflamingo to stop (Qref debut chap 234 ep 151)). Review r1 (#169): in Chapter_234 it is Tsuru (filed at 556) who tells Doflamingo to stop, not Sengoku; the story now says only that he is told to stop. #2335: the two fingers, the shrug and the room not knowing how he does it are cut: no page has them. Business on his island doing well: Doflamingo/History, Jaya Arc.',
     },
     207: {
       source: 'https://onepiece.fandom.com/wiki/Episode_207',
@@ -1852,7 +1852,7 @@ export const CHRONICLE_SOURCES = {
     },
     183: {
       source: 'https://onepiece.fandom.com/wiki/Episode_183',
-      note: 'Luffy’s rubber body does not conduct Enel’s lightning; Enel sees his own face reflected back in defeat.',
+      note: 'Luffy’s rubber body does not conduct Enel’s lightning; Enel sees his own face reflected back in defeat. Chapter 281: the ark takes off and he names Deathpiea.',
     },
     190: {
       source: 'https://onepiece.fandom.com/wiki/Episode_190',
@@ -2369,7 +2369,7 @@ export const CHRONICLE_SOURCES = {
     },
     185: {
       source: 'https://onepiece.fandom.com/wiki/Episode_185',
-      note: "Episode_182: Luffy and Aisa ride Pierre towards the Arc Maxim, Aisa and Pierre hiding and watching. Episode_184: Enel spots Aisa and Pierre flying near Luffy and fires God's Judgment at all three. Episode_185: in a hole in the ground Aisa weeps over Pierre, who seems dead, and thanks him for shielding her. Pierre page History: knocked out shielding Aisa from Enel. He wakes at 186, so the story stops with him lying still.",
+      note: "Episode_182: Luffy and Aisa ride Pierre towards the Arc Maxim, Aisa and Pierre hiding and watching. Episode_184: Enel spots Aisa and Pierre flying near Luffy and fires God's Judgment at all three. Episode_185: in a hole in the ground Aisa weeps over Pierre, who seems dead, and thanks him for shielding her. Pierre page History: knocked out shielding Aisa from Enel. He wakes at 186, so the story stops with him lying still. Chapter 283: Aisa tends him in the forest; Enel strikes the three in 282.",
     },
   },
   'su': {
@@ -2393,15 +2393,15 @@ export const CHRONICLE_SOURCES = {
   'mckinley': {
     156: {
       source: 'https://onepiece.fandom.com/wiki/Episode_156',
-      note: 'Naming: Episode_156 Long Summary has Usopp address McKinley, captain of the White Berets; every McKinley scene in the story is in this summary: waver crime, the rare fish about to eat Conis, Zoro wanting to fight him, sleeping as pollution, Nami hitting him with her Waver, a class 5 crime punishable by cloud drifting, White Berets beaten by Luffy, the crew now class 2 criminals for the Priests of the Upper Yard. McKinley page Char Box gives first = Ch 241 / Ep 155, and Episode_155 ends with McKinley addressing the Straw Hats; 156 kept as the safe side (round up). Enel (158) not named. Chapter (#169): 242, the last event: Nami runs McKinley over; his men are beaten; he declares them class-2 criminals for the priests of Upper Yard (Chapter_242 has the Waver hit and the class 2 warning (chap 242, ep 156)).',
+      note: 'Naming: Episode_156 Long Summary has Usopp address McKinley, captain of the White Berets; every McKinley scene in the story is in this summary: the fee the crew cannot pay, Nami told of it by Usopp and hitting him with her Waver, a class 5 crime punishable by cloud drifting, White Berets beaten (the page does not say by Luffy alone), the crew now class 2 criminals for the Priests of the Upper Yard. McKinley page Char Box gives first = Ch 241 / Ep 155, and Episode_155 ends with McKinley addressing the Straw Hats; 156 kept as the safe side (round up). Enel (158) not named. Chapter (#169): 242, the last event: Nami runs McKinley over; his men are beaten; he declares them class-2 criminals for the priests of Upper Yard (Chapter_242 has the Waver hit and the class 2 warning (chap 242, ep 156)). #2335: the rare fish, Zoro’s threat and sleeping as pollution are the anime’s alone (McKinley page, Anime and Manga Differences), so they are cut; he warns the crew of the priests in both, and laughs only in the anime.',
     },
     182: {
       source: 'https://onepiece.fandom.com/wiki/Episode_182',
-      note: "Long Summary: at Lovely Street McKinley announces that Conis, Pagaya and Gan Fall are on the run and Conis runs him over; the crowd resists, then packs; on relatives in the Divine Squad, he says the White Berets will handle it and tells the crowd to go ahead; he will not let the island become Birka, a southeastern sky island that vanished six years ago; once in Gan Fall's Divine Squad, he formed the White Berets to protect the island by enforcing Enel's rule. Birka is not a filed record.",
+      note: "Long Summary: at Lovely Street McKinley announces that Conis, Pagaya and Gan Fall are on the run and Conis runs him over; the crowd resists, then packs; on relatives in the Divine Squad, he says the White Berets will handle it and tells the crowd to go ahead; he will not let the island become Birka, a southeastern sky island that vanished six years ago; once in Gan Fall's Divine Squad, he formed the White Berets to protect the island by enforcing Enel's rule. Birka is not a filed record. Chapter 279: the relatives, Birka and why he formed the White Berets.",
     },
     186: {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
-      note: "Long Summary: told by some White Berets that they need the wharf ships for enough space, McKinley says there is no time and has them make a river with emergency Dials and, recalling Conis' speech in anger with half the islanders still there, forbids belongings; lightning hits the wharf and the rest are steered to the boats on the beach. Canon: it wiki McKinley Nota cap=285 ep=186.",
+      note: "Long Summary: told by some White Berets that they need the wharf ships for enough space, McKinley says there is no time and has them make a river with emergency Dials and, recalling Conis' speech in anger with half the islanders still there, forbids belongings; lightning hits the wharf and the rest are steered to the boats on the beach. Canon: it wiki McKinley Nota cap=285 ep=186. Chapter 286: lightning falls on Angel Island during the evacuation, which chapter 285 starts.",
     },
   },
   'yama': {
@@ -2423,7 +2423,7 @@ export const CHRONICLE_SOURCES = {
   'holy': {
     164: {
       source: 'https://onepiece.fandom.com/wiki/Episode_164',
-      note: 'Naming: Chapter 251 p.9 (VIZ), Ohm with the dog panting beside him: “the lamentations of the fallen, Holly?”; Episode 164 subtitles: “the sad one voice of the warrior, Holy?”, then a caption introducing Ohm as a Priest of Skypiea. Episode_164 chapter field 251 p.2-17. Sunset, the raid sensed and no dawn: Chapter 251 p.9 has the setting sun, no dawn for Eneru’s enemies and the guerrillas’ all-out assault; Ohm page Qref c251 (chap=251 ep=164, Mantra). Chase: Chapter_241 Long Summary, a runner bursts from the forest pursued by a man with a huge dog; a bird rider kicks the dog away and goes for the escapee; the bazooka man behind Nami is struck by what seems to be lightning (so the story hedges likewise); Holy page History: he bursts out of the forest howling (Qref debut chap=241 ep=155); Episode_155: another priest on a bird kicks the priest’s dog as it is about to eat the runner. Ohm (166/253), Shura (260), Satori (256), Gedatsu (254) and Enel (256) open later, so none is named.',
+      note: 'Naming: Chapter 251 p.9 (VIZ), Ohm with the dog panting beside him calls him by name; the Episode_164 page lists Holy beside Ohm among its characters. Episode_164 chapter field 251 p.2-17. The raid sensed and no dawn for the raiders: Ohm page, Qref c251 (chap=251 ep=164). Chase: Chapter_241 Long Summary, a runner bursts from the forest pursued by a man with a huge dog; a bird rider kicks the dog away and goes for the escapee; the bazooka man behind Nami is struck by what seems to be lightning (so the story hedges likewise); Holy page History: he bursts out of the forest howling (Qref debut chap=241 ep=155); Episode_155: another priest on a bird kicks the priest’s dog as it is about to eat the runner. Ohm (166/253), Shura (260), Satori (256), Gedatsu (254) and Enel (256) open later, so none is named. #2335: sunset is cut: no episode page puts it at 164, and Chapter_252 has the sun set. The voices of the fallen are cut: no page has them.',
     },
     175: {
       source: 'https://onepiece.fandom.com/wiki/Episode_175',
@@ -2754,7 +2754,7 @@ export const CHRONICLE_SOURCES = {
   'hildon': {
     339: {
       source: 'https://onepiece.fandom.com/wiki/Episode_339',
-      note: "Threshold entry (Char Box first = Ch 444 / Ep 339; Episode_339 charDebut lists Hildon). Episode_339 Long Summary: a vampire-like man hanging upside down from a branch introduces himself as Hildon, says he saw the trio chased by Cerberus and followed them in secret to protect them and offers his carriage back to Doctor Hogback's mansion, a name that shocks Chopper. Manga Ch 444 p.18-19: Hildon gives his name. Hogback is not filed until 340, so the story says only “a famous doctor”. Chapter (#169): the last event is chapter 444, at or below the record’s own chapter 444, so no pin.",
+      note: "Threshold entry (Char Box first = Ch 444 / Ep 339; Episode_339 charDebut lists Hildon). Episode_339 Long Summary: a vampire-like man hanging upside down from a branch introduces himself as Hildon, says he saw the trio chased by Cerberus and followed them in secret to protect them and offers his carriage back to Doctor Hogback's mansion, a name that shocks Chopper. Manga Ch 444 p.18-19: Hildon gives his name. Hogback is not filed until 340, so the story says only “a famous doctor”. Chapter (#169): the last event is chapter 444, at or below the record’s own chapter 444, so no pin. Left out after the independent verifier (#2338), each told by one medium only: that he saw the chase, followed them in secret to protect them, and that the forest turns dangerous at night.",
     },
     340: {
       source: 'https://onepiece.fandom.com/wiki/Episode_340',
@@ -2772,7 +2772,7 @@ export const CHRONICLE_SOURCES = {
   'cerberus-thriller-bark': {
     339: {
       source: 'https://onepiece.fandom.com/wiki/Episode_339',
-      note: "Threshold entry (Char Box first = Ch 444 / Ep 339). Episode_339 Long Summary: after bumping the embankment in the fog the trio fall into a very deep ditch between the island and the sea, full of skulls and bones, and meet a three-headed dog that Chopper realises must be Cerberus, the guard dog of hell, angered when Chopper notices one head is a fox's; they find a large staircase and hide up a tree in Usopp's Kemuri Boshi smoke, Usopp remarking that it lacks a normal dog's sense of smell. Manga Ch 444: a stammered line that Cerberus exists. Chapter (#169): the last event is chapter 444, at or below the record’s own chapter 444, so no pin.",
+      note: "Threshold entry (Char Box first = Ch 444 / Ep 339). Rewritten for #2338 on what both media show: Chapter_444: the trio run ashore, meet a creature with two dog heads and a fox head, flee up a flight of stairs into a forest and hide in a tree. Cerberus page: at the island's entrance (Qref debut), the fox head angered when Chopper points it out (Qref c444, page 17, ep 339), still patrolling to look for them after they escape. Episode_339 agrees. Left out as episode only: the ditch full of skulls, the guard dog of hell, the smoke star and the poor sense of smell. Chapter (#169): the last event is chapter 444, at or below the record’s own chapter 444, so no pin.",
     },
     341: {
       source: 'https://onepiece.fandom.com/wiki/Episode_341',
@@ -2796,7 +2796,7 @@ export const CHRONICLE_SOURCES = {
   'kumashi': {
     345: {
       source: 'https://onepiece.fandom.com/wiki/Kumashi',
-      note: "Threshold entry. Candidate was 343 (Char Box first = Ch 449 / Ep 343): the manga names him there (Ch 449 p.10, Perona tells Kumashi by name to stop talking), but no source confirms the anime says the name in ep 343 (the swim squad ep 343 recap calls him only a giant stuffed teddy bear zombie), so the episode is rounded up to 345, where the swim squad ep 345 recap names the bear Kumacy as Perona gives him orders about the coffin, and the adapted Ch 451 has Perona call him by name. Kumashi page: ep 343 greeting and scolding for the deep voice; Qref c451 p.6 ep345, Perona orders the coffins to the dance hall and leaves to command the treasure recovery at the Thousand Sunny, and he waves and is berated. Ryuma knocking the trio out: Episode_344. The Risky Brothers are not filed and stay unnamed. Verifier: ep 343 transcript has only a line telling the stuffed bear to stop talking (no name); ep 345 transcript: “Oye, bearsy!” and the Risky Bros bringing the coffin here (Bearsy = Kumashi), so 345 holds. He is first called a zombie at ep 348 (“I didn't think he was a zombie”), so status is unknown at 345 and deceased from 348. Chapter (#169): 451, the last event: Perona orders Kumashi to take the coffin to the dance hall; he waves and is scolded (Kumashi page agrees (chap 451, ep 345)). Raised from 451 to 462: the story names Ryuma, whose record opens at chapter 462.",
+      note: "Threshold entry. Candidate was 343 (Char Box first = Ch 449 / Ep 343): the manga names him there (Ch 449 p.10, Perona tells Kumashi by name to stop talking), but no source confirms the anime says the name in ep 343 (the swim squad ep 343 recap calls him only a giant stuffed teddy bear zombie), so the episode is rounded up to 345, where the swim squad ep 345 recap names the bear Kumacy as Perona gives him orders about the coffin, and the adapted Ch 451 has Perona call him by name. Kumashi page: ep 343 greeting and scolding for the deep voice; Qref c451 p.6 ep345, Perona orders the coffins to the dance hall and leaves to command the treasure recovery at the Thousand Sunny, and he waves and is berated. Ryuma knocking the trio out: Episode_344. The Risky Brothers are not filed and stay unnamed. Verifier: ep 343 transcript has only a line telling the stuffed bear to stop talking (no name); ep 345 transcript: “Oye, bearsy!” and the Risky Bros bringing the coffin here (Bearsy = Kumashi), so 345 holds. He is first called a zombie at ep 348 (“I didn't think he was a zombie”), so status is unknown at 345 and deceased from 348. Chapter (#169): 451, the last event: Perona orders Kumashi to take the coffin to the dance hall; he waves and is scolded (Kumashi page agrees (chap 451, ep 345)). Raised from 451 to 462: the story names Ryuma, whose record opens at chapter 462. Record at chapter 451 since #2338: the orders in the summary, the log and the cards are told there (page 6, episode 345).",
     },
     349: {
       source: 'https://onepiece.fandom.com/wiki/Episode_349',
@@ -2836,7 +2836,7 @@ export const CHRONICLE_SOURCES = {
   'jigoro': {
     346: {
       source: 'https://onepiece.fandom.com/wiki/Episode_346',
-      note: "Threshold entry (Char Box first = Ch 452 / Ep 346). Episode_346 Long Summary: in the room of armoured General Zombies Buhichuck lures Luffy, Franky and Robin into, a scar-covered sabre fighter, Jigoro, cuts down several zombies with 36 Caliber Phoenix, is first taken by Luffy for Zoro, and declares Luffy his enemy; Luffy is then carried off in a casket. Ep 346 transcript: he calls a scar on the back a warrior's shame, though he is full of scars; asked if he is Zoro, the warrior answers “My name is Jigoroh!”. Chapter_452: the warrior introduces himself as Jigoro; the slight distraction lets the General Zombies capture Luffy. General Zombies said by Buhichuck in the same episode. Chapter (#169): the last event is chapter 452, at or below the record’s own chapter 452, so no pin.",
+      note: "Threshold entry (Char Box first = Ch 452 / Ep 346). Episode_346 Long Summary: in the room of armoured General Zombies Buhichuck lures Luffy, Franky and Robin into, a scar-covered sabre fighter, Jigoro, cuts down several zombies with 36 Caliber Phoenix, is first taken by Luffy for Zoro, and declares Luffy his enemy; Luffy is then carried off in a casket. Ep 346 transcript: he calls a scar on the back a warrior's shame, though he is full of scars; asked if he is Zoro, the warrior answers “My name is Jigoroh!”. Chapter_452: the warrior introduces himself as Jigoro; the slight distraction lets the General Zombies capture Luffy. General Zombies said by Buhichuck in the same episode. Chapter (#169): the last event is chapter 452, at or below the record’s own chapter 452, so no pin. That he declares Luffy his enemy is on the episode page only, so the story leaves it out (#2338).",
     },
     363: {
       source: 'https://onepiece.fandom.com/wiki/Episode_363',
@@ -2856,7 +2856,7 @@ export const CHRONICLE_SOURCES = {
   'risky-brothers': {
     370: {
       source: 'https://onepiece.fandom.com/wiki/Episode_370',
-      note: "Threshold entry, moved from the candidate 369. In Ep 369 they are only unnamed strangers searching for Luffy; the line “We are the Risky Brothers!” there is in the next-episode preview, which does not count. Ep 370 transcript: they introduce themselves by that name as members of Lola's Rolling Pirates. Episode_370 Long Summary: the same identification; Lola proposes and is rejected; three years without shadows; Lola has the Risky Brothers bring in shadows; ten-minute power-up, 20 minutes before daylight. Transcript also: the Victim Association in these forests, Moria inside the belly of the Special Zombie, shadows caught by feeding salt to zombies. Chapter_475: the Risky Brothers identify themselves under Captain Lola. Chapter (#169): 476, the last event: the Rolling Pirates push all hundred shadows into Luffy, who rises as Nightmare Luffy (Chapter_476; Risky Brothers Qref chap 476 ep 370).",
+      note: "Threshold entry, moved from the candidate 369. In Ep 369 they are only unnamed strangers searching for Luffy; the line “We are the Risky Brothers!” there is in the next-episode preview, which does not count. Ep 370 transcript: they introduce themselves by that name as members of Lola's Rolling Pirates. Episode_370 Long Summary: the same identification; Lola proposes and is rejected; three years without shadows; Lola has the Risky Brothers bring in shadows; ten-minute power-up, 20 minutes before daylight. Transcript also: the Victim Association in these forests, Moria inside the belly of the Special Zombie, shadows caught by feeding salt to zombies. Chapter_475: the Risky Brothers identify themselves under Captain Lola. Chapter (#169): 476, the last event: the Rolling Pirates push all hundred shadows into Luffy, who rises as Nightmare Luffy (Chapter_476; Risky Brothers Qref chap 476 ep 370). Record at chapter 476 since #2338: Lola, the shadows and the hiding in the forest are told there. The three years are left out after the independent verifier (#2338): the chapter page does not give them.",
     },
     378: {
       source: 'https://onepiece.fandom.com/wiki/Episode_378',
@@ -3202,7 +3202,7 @@ export const CHRONICLE_SOURCES = {
   'megalo': {
     530: {
       source: 'https://onepiece.fandom.com/wiki/Episode_530',
-      note: 'Threshold entry. First seen unnamed in 525 (JP subs: a shark that seems to wear clothes and to thank them for the rescue). Named in 530 by Neptune, JP subs 12:41 (he asks Megalo whether this is the right person, and Luffy recognises the one Surume had caught); 17:26 Megalo is told to carry the humans to the Ryugu Palace and answers with a shark sound. Episode_530 Long Summary: the king, Neptune, arrives on his whale with Megalo. Ch 611: Neptune checks with Megalo, whom the Straw Hats had rescued from the kraken, that these are the right people. The group on screen is Luffy, Nami, Usopp, Brook, Camie and Pappag. Ryugu Kingdom is said in 530 (Pappag calls Fish-Man Island the Ryugu Kingdom). The pet reveal is 531, so the 530 texts do not say whose pet he is, and Shirahoshi is not named: 530 has only 人魚姫 (Pappag), and しらほし is first spoken in 531. No origin is filed: no line says he was born on the island. Chapter (#169): 612, the last event: Megalo carries the group on his back to the Ryugu Palace (Chapter_612: King Neptune leads the way up to the Ryugu Palace on Hoe while the Straw Hats, Camie and Pappag ride Megalo). Raised from 612 to 615: the story names Surume, whose record opens at chapter 615.',
+      note: 'Threshold entry. First seen unnamed in 525 (JP subs: a shark that seems to wear clothes and to thank them for the rescue). Named in 530 by Neptune, JP subs 12:41 (he asks Megalo whether this is the right person; #2338: chapter 611 has Nami recognise him, so the story names nobody); 17:26 Megalo is told to carry the humans to the Ryugu Palace and answers with a shark sound. Episode_530 Long Summary: the king, Neptune, arrives on his whale with Megalo. Ch 611: Neptune checks with Megalo, whom the Straw Hats had rescued from the kraken, that these are the right people. The group on screen is Luffy, Nami, Usopp, Brook, Camie and Pappag. Ryugu Kingdom is said in 530 (Pappag calls Fish-Man Island the Ryugu Kingdom). The pet reveal is 531, so the 530 texts do not say whose pet he is, and Shirahoshi is not named: 530 has only 人魚姫 (Pappag), and しらほし is first spoken in 531. No origin is filed: no line says he was born on the island. Chapter (#169): 612, the last event: Megalo carries the group on his back to the Ryugu Palace (Chapter_612: King Neptune leads the way up to the Ryugu Palace on Hoe while the Straw Hats, Camie and Pappag ride Megalo). Raised from 612 to 615: the story names Surume, whose record opens at chapter 615. His stopping as if to say thank you is left out after the independent verifier (#2338): one medium only.',
     },
     532: {
       source: 'https://onepiece.fandom.com/wiki/Episode_532',
