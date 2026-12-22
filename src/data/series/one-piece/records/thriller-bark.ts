@@ -325,8 +325,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles.brook,
       role: { it: 'Musicista', en: 'Musician' },
       log: {
-        it: 'Ha vagato a lungo su una nave fantasma in un mare senza sole, senza compagni e senza ombra. È morto una volta e il suo frutto lo ha riportato indietro, ma il corpo che ha ritrovato era già solo ossa. Accetta l’invito a bordo di Rufy in trenta secondi, poi chiede alla navigatrice di mostrargli le mutandine.',
-        en: 'He drifted for a long time on a ghost ship in a sunless sea, with no crew and no shadow. He died once and his fruit brought him back, but the body he found again was already bare bones. He accepts Luffy’s invitation aboard within thirty seconds, then asks the navigator to show him her panties.',
+        it: 'Ha vagato a lungo su una nave fantasma in un mare senza sole, senza compagni e senza ombra. È morto una volta e il suo frutto lo ha riportato indietro, ma il corpo che ha ritrovato era già solo ossa. Chiede alla navigatrice di mostrargli le mutandine, poi accetta su due piedi l’invito di Rufy a unirsi alla ciurma.',
+        en: 'He drifted for a long time on a ghost ship in a sunless sea, with no crew and no shadow. He died once and his fruit brought him back, but the body he found again was already bare bones. He asks the navigator to show him her panties, then accepts Luffy’s invitation to join the crew on the spot.',
       },
       status: [
         { episode: 339, value: 'alive' },

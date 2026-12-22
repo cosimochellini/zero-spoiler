@@ -535,7 +535,7 @@ const MOVED: Moved[] = [
     'None: once a pirate, the last of his crew',
     'Rumbar Pirates, once',
   ],
-  // #2329: the attack "led by Wyper", ch 251; ep 165 shows him at its head.
+  // #2329: the attack "led by Wyper", ch 251; inferred for ep 165.
   ['wyper', 165, 251, 'Shandia warriors', 'Shandia warriors, leader'],
 ]
 

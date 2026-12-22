@@ -1997,8 +1997,8 @@ export const summitWar: OnePieceSaga = {
       ],
       role: { it: 'Guardia del corpo', en: 'Bodyguard' },
       log: {
-        it: 'Si presenta come la guardia del corpo dello scienziato del Governo e si vanta di avere la difesa più solida del mondo. Porta un’ascia enorme sulla schiena e una cintura da lottatore, e risponde alle domande con una scortesia che sembra studiata. Comanda i giganti corazzati che camminano fra le mangrovie, e li chiama con un ordine secco.',
-        en: 'He introduces himself as the Government scientist’s bodyguard and boasts of having the sturdiest defence in the world. A huge axe rides on his back above a wrestler’s belt, and he answers questions with a rudeness that seems rehearsed. He commands the armoured giants walking the mangroves, and calls them with a single flat order.',
+        it: 'All’inizio non vuole dire chi è, poi si lascia sfuggire il nome, e si vanta di avere la difesa più solida del mondo. Porta un’ascia enorme sulla schiena e una cintura da lottatore, e risponde alle domande con una scortesia che sembra studiata. Comanda i giganti corazzati che camminano fra le mangrovie, e li chiama con un ordine secco.',
+        en: 'At first he will not say who he is, then lets his name slip, and he boasts of having the sturdiest defence in the world. A huge axe rides on his back above a wrestler’s belt, and he answers questions with a rudeness that seems rehearsed. He commands the armoured giants walking the mangroves, and calls them with a single flat order.',
       },
       status: [
         { episode: 403, value: 'alive' },

@@ -276,8 +276,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 249,
       name: { it: 'Wiper', en: 'Wyper' },
       summary: {
-        it: 'Un guerriero shandia che piomba sulle nuvole con i pattini ai piedi e un bazooka che brucia, e non tratta con nessuno.',
-        en: 'A Shandia warrior who comes in over the clouds on skates with a burn bazooka on his shoulder and treats with nobody.',
+        it: 'Un guerriero shandia che piomba sulle nuvole con i pattini ai piedi e un bazooka in spalla, e non tratta con nessuno.',
+        en: 'A Shandia warrior who comes in over the clouds on skates with a bazooka on his shoulder and treats with nobody.',
       },
       visual: { art: 'wyper', tint: 'wine' },
     },
@@ -1306,9 +1306,9 @@ export const skypiea: OnePieceSaga = {
     'wyper': {
       chronicle: skypieaChronicles.wyper,
       relationships: skypieaRelationships.wyper,
-      // Chapter 251 tells the attack on Upper Yard "led by Wyper". Episode 164
-      // ends with that attack and does not say who leads it; episode 165 shows
-      // him at its head (#2329).
+      // Chapter 251 tells the attack on Upper Yard "led by Wyper". For episode
+      // 165 his lead is inferred: its page only shows him speaking and firing
+      // for the group in that attack (#2329).
       role: [
         { episode: 163, chapter: 249, value: SHANDIA_WARRIOR },
         {
@@ -1321,8 +1321,8 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Finché lassù siederà un Dio, per lui la guerra continua, e respinge l’idea di allearsi con il vecchio cavaliere che combatte lo stesso nemico. Combatte con i pattini ai piedi e un’arma che spara fuoco, e non dà retta a nessuno, nemmeno ai suoi. Chi gli si mette davanti, straniero o no, viene trattato come parte della guerra.',
-        en: 'As long as a God sits up there, his war goes on, and he rejects the idea of siding with the old knight who fights the same enemy. He fights on skates with a weapon that fires flame, and listens to nobody, his own people included. Whoever stands in front of him, stranger or not, is treated as part of the war.',
+        it: 'Finché lassù siederà un Dio, per lui la guerra continua, e respinge l’idea di allearsi con il vecchio cavaliere che combatte lo stesso nemico. Combatte con i pattini ai piedi e un bazooka, e non dà retta a nessuno, nemmeno ai suoi. Chi gli si mette davanti, straniero o no, viene trattato come parte della guerra.',
+        en: 'As long as a God sits up there, his war goes on, and he rejects the idea of siding with the old knight who fights the same enemy. He fights on skates with a bazooka, and listens to nobody, his own people included. Whoever stands in front of him, stranger or not, is treated as part of the war.',
       },
       status: [{ episode: 163, value: 'alive' }],
       affiliation: [
@@ -1364,8 +1364,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.kamakiri,
       role: SHANDIA_WARRIOR,
       log: {
-        it: 'È uno dei guerrieri che seguono Wiper, e porta un lungo coltello con l’elsa a croce. Rimprovera Aisa perché scappa di nascosto a Upper Yard, e perde la calma quando lei gli risponde che lui non è ancora riuscito a battere Dio.',
-        en: 'He is one of the warriors who follow Wyper, and carries a long knife with a cross-guard. He scolds Aisa for slipping off to Upper Yard, and loses his temper when she answers that he still has not beaten God.',
+        it: 'È uno dei guerrieri shandia, come Wiper, e porta un lungo coltello con l’elsa a croce. Rimprovera Aisa perché scappa di nascosto a Upper Yard, e perde la calma quando lei gli risponde che lui non è ancora riuscito a battere Dio.',
+        en: 'He is one of the Shandia warriors, like Wyper, and carries a long knife with a cross-guard. He scolds Aisa for slipping off to Upper Yard, and loses his temper when she answers that he still has not beaten God.',
       },
       status: [{ episode: 163, value: 'alive' }],
       affiliation: [{ episode: 163, value: SHANDIA }],
@@ -1386,8 +1386,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.genbo,
       role: SHANDIA_WARRIOR,
       log: {
-        it: 'Porta da solo l’arma più pesante della banda e apre la strada agli altri fra le nuvole. Nell’assalto alla terra del cielo è la voce che chiama i compagni per nome e li tiene insieme. Della gente di Skypiea non vuole sapere niente: per lui quel suolo ha un solo proprietario, e non è chi ci abita adesso.',
-        en: 'He carries the heaviest weapon in the band on his own and clears the way for the rest through the clouds. In the raid on the sky land his is the voice that calls the others by name and holds them together. He wants nothing to do with the people of Skypiea: to him that ground has one owner, and it is not whoever lives on it now.',
+        it: 'Porta da solo l’arma più pesante della banda. È alla riunione in cui Wiper decide che è il momento di attaccare, e nell’assalto alla terra del cielo apre la strada agli altri fra le nuvole e chiama i compagni per nome per tenerli insieme.',
+        en: 'He carries the heaviest weapon in the band on his own. He is at the meeting where Wyper decides the time has come to attack, and in the raid on the sky land he clears the way for the rest through the clouds and calls the others by name to hold them together.',
       },
       status: [{ episode: 164, value: 'alive' }],
       affiliation: [{ episode: 164, value: SHANDIA }],
