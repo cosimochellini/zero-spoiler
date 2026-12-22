@@ -7425,7 +7425,7 @@ export const CHRONICLE_SOURCES = {
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 345. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '250:357': {
       source: 'https://onepiece.fandom.com/wiki/Episode_250',
@@ -7463,7 +7463,7 @@ export const CHRONICLE_SOURCES = {
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 345. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '246:349': {
       source: 'https://onepiece.fandom.com/wiki/Episode_246',
@@ -7518,7 +7518,7 @@ export const CHRONICLE_SOURCES = {
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 345. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '251:359': {
       source: 'https://onepiece.fandom.com/wiki/Episode_251',
@@ -7541,7 +7541,7 @@ export const CHRONICLE_SOURCES = {
     },
     '244:346': {
       source: 'https://onepiece.fandom.com/wiki/Episode_244',
-      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 357. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
+      note: 'Shared by Kaku, Kalifa, Blueno and Iceburg (#1999); Iceburg is unlinked inside. Chapters 343–346 and episodes 242–244: Tilestone felled by the bear mask, Lulu beaten by the whip, Paulie beaten and the fake blueprints, Luffy pinned and tied, the unmasking in the bedroom, Kaku on Iceburg’s pulse, Cutty Flam alive as Franky. Blueno’s door power (343) is left out: his fruit opens at chapter 345. The five years under cover is a chapter note only. Tom is not named: he opens at 248/357. https://onepiece.fandom.com/wiki/Chapter_346',
     },
     '250:358': {
       source: 'https://onepiece.fandom.com/wiki/Episode_250',
