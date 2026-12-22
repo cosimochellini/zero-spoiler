@@ -514,6 +514,33 @@ describe('the facts a bookmark reaches', () => {
     },
   )
 
+  // #2329: ch 487 p. 9 / ep 379.
+  it.each([
+    [{ mode: 'episode', episode: 378 }, undefined],
+    [{ mode: 'episode', episode: 379 }, 'West Blue'],
+    [{ mode: 'chapter', chapter: 486 }, undefined],
+    [{ mode: 'chapter', chapter: 487 }, 'West Blue'],
+  ] as const)('at %o gives Brook the origin %s', (bookmark, origin) => {
+    expect(factsOf(onFile('brook'), readerFor(bookmark, 'en')).origin).toBe(
+      origin,
+    )
+  })
+
+  // #2329: the fifty years are told in ch 459 / ep 353.
+  it.each([
+    ['en', /fifty|Rumbar/iu],
+    ['it', /cinquant|Rumbar/iu],
+  ] as const)(
+    'introduces Brook without his crew or his years (%s)',
+    (locale, early) => {
+      const at: Bookmark = { mode: 'episode', episode: 339 }
+      const page = JSON.stringify(characterPage('brook', at, locale))
+
+      expect(page).toContain('Brook')
+      expect(page).not.toMatch(early)
+    },
+  )
+
   it.each([
     ['en', 'Destruction Cannon'],
     ['it', 'Cannone Distruttore'],

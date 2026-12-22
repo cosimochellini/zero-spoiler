@@ -350,8 +350,10 @@ export const summitWar: OnePieceSaga = {
     {
       id: 'sentomaru',
       kind: 'character',
+      // Chapter 508 shows only a large figure with an axe. His introduction box,
+      // the bodyguard post with it, is in chapter 511 (page 6) (#2329).
       revealedAtEpisode: 403,
-      revealedAtChapter: 508,
+      revealedAtChapter: 511,
       name: { it: 'Sentomaru', en: 'Sentomaru' },
       summary: {
         it: 'La guardia del corpo di uno scienziato del Governo, con un’ascia enorme sulla schiena e una cintura da lottatore in vita.',

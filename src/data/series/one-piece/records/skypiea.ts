@@ -271,12 +271,13 @@ export const skypiea: OnePieceSaga = {
     {
       id: 'wyper',
       kind: 'character',
+      // Chapter 249 takes off his mask and introduces the Shandia (#2329).
       revealedAtEpisode: 163,
-      revealedAtChapter: 245,
+      revealedAtChapter: 249,
       name: { it: 'Wiper', en: 'Wyper' },
       summary: {
-        it: 'Il capo dei guerrieri shandia, che piomba sulle nuvole con i pattini ai piedi e un bazooka che brucia, e non tratta con nessuno.',
-        en: 'The leader of the Shandia warriors, who comes in over the clouds on skates with a burn bazooka on his shoulder and treats with nobody.',
+        it: 'Un guerriero shandia che piomba sulle nuvole con i pattini ai piedi e un bazooka che brucia, e non tratta con nessuno.',
+        en: 'A Shandia warrior who comes in over the clouds on skates with a burn bazooka on his shoulder and treats with nobody.',
       },
       visual: { art: 'wyper', tint: 'wine' },
     },
@@ -1305,18 +1306,30 @@ export const skypiea: OnePieceSaga = {
     'wyper': {
       chronicle: skypieaChronicles.wyper,
       relationships: skypieaRelationships.wyper,
-      role: {
-        it: 'Capo dei guerrieri shandia',
-        en: 'Leader of the Shandia warriors',
-      },
+      // Chapter 251 tells the attack on Upper Yard "led by Wyper". Episode 164
+      // ends with that attack and does not say who leads it; episode 165 shows
+      // him at its head (#2329).
+      role: [
+        { episode: 163, chapter: 249, value: SHANDIA_WARRIOR },
+        {
+          episode: 165,
+          chapter: 251,
+          value: {
+            it: 'Capo dei guerrieri shandia',
+            en: 'Leader of the Shandia warriors',
+          },
+        },
+      ],
       log: {
-        it: 'Guida i guerrieri che attaccano la terra del cielo senza preavviso, e nel suo racconto quel suolo è stato rubato ai suoi. Combatte con i pattini ai piedi e un’arma che spara fuoco, e non aspetta ordini da nessuno, nemmeno dai propri. Chi gli si mette davanti, straniero o no, viene trattato come parte della guerra.',
-        en: 'He leads the warriors who strike at the sky land without warning, and in his telling that ground was stolen from his people. He fights on skates with a weapon that fires flame, and takes orders from nobody, his own kin included. Whoever stands in front of him, stranger or not, is treated as part of the war.',
+        it: 'Finché lassù siederà un Dio, per lui la guerra continua, e respinge l’idea di allearsi con il vecchio cavaliere che combatte lo stesso nemico. Combatte con i pattini ai piedi e un’arma che spara fuoco, e non dà retta a nessuno, nemmeno ai suoi. Chi gli si mette davanti, straniero o no, viene trattato come parte della guerra.',
+        en: 'As long as a God sits up there, his war goes on, and he rejects the idea of siding with the old knight who fights the same enemy. He fights on skates with a weapon that fires flame, and listens to nobody, his own people included. Whoever stands in front of him, stranger or not, is treated as part of the war.',
       },
       status: [{ episode: 163, value: 'alive' }],
       affiliation: [
+        { episode: 163, chapter: 249, value: SHANDIA },
         {
-          episode: 163,
+          episode: 165,
+          chapter: 251,
           value: {
             it: 'Guerrieri shandia, capo',
             en: 'Shandia warriors, leader',
@@ -1324,7 +1337,7 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       origin: [
-        { episode: 163, chapter: 245, value: SKY_ISLAND },
+        { episode: 163, chapter: 249, value: SKY_ISLAND },
         // Episode 166 adapts chapter 253: Nami lays the map of Jaya beside
         // the old map of Skypiea, and Kamakiri says the Shandia will get back
         // the home they lost 400 years ago. Episode 164 (chapter 251) already
