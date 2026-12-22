@@ -1,5 +1,5 @@
 import { byString } from 'sort-es'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 
 import {
   type FillerEntry,
@@ -25,6 +25,10 @@ import { tokenize } from '~/lib/prose/markers'
 import { COPIES } from '~/server/copy.server'
 import { laterNameOf } from '~/test/fog'
 import { expectedOf, LOADED_SERIES, ONE_PIECE_LOADED } from '~/test/series'
+
+// These scans take up to a second or two alone, and over five on a loaded
+// machine (#2300).
+vi.setConfig({ testTimeout: 30_000 })
 
 /**
  * The one scan for a name said too early, over every text an archive

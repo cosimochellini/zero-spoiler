@@ -124,8 +124,10 @@ describe('the names on the chart', () => {
     ).toBe(Infinity)
   })
 
+  // Takes half a second alone, and over five on a loaded machine (#2300).
   it.each(['across', 'down'] as const)(
     'places every name %s exactly as box-by-box placement does',
+    { timeout: 30_000 },
     (orientation) => {
       const random = randomFrom(7)
       for (let layout = 0; layout < 12; layout++) {
