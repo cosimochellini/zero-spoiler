@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { sidesOf } from '~/test/gates'
+import { recordIn, sidesOf } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -10,6 +10,9 @@ const { archive } = loadedSeries('one-piece')
 
 /** Where Toki's record opens; her log is read in full from here on. */
 const TOKI = { chapter: 966, episode: 963 }
+
+/** She tells her age and where her parents came from: ep 964, ch 964-965. */
+const PAST = { chapter: 966, episode: 964 }
 
 describe('Toki’s dossier', () => {
   // The country turns against Oden after his dance (970 / 969). #2234.
@@ -26,4 +29,31 @@ describe('Toki’s dossier', () => {
       expect(logIn('it')).not.toMatch(/rivolta contro|resta con lui/u)
     },
   )
+
+  // Episode 964 tells both; she reaches Wano only later, with her family.
+  it.each(sidesOf(TOKI, archive.series))(
+    'opens at $unit $gate without her age, her parents or a lone arrival',
+    ({ reached }) => {
+      const reader = readerFor(archive, reached, 'en')
+      const log = characterPage('kozuki-toki', reader)?.detail.log
+
+      expect(log).not.toMatch(/eight hundred|parents|alone/u)
+    },
+  )
+
+  it('dates her origin where she tells it', () => {
+    const origin = archive.datedOf(recordIn(archive, 'kozuki-toki'), 'origin')
+
+    expect(
+      origin.map(({ gate, value }) => ({ gate, en: value.en })),
+    ).toStrictEqual([
+      {
+        gate: {
+          revealedAtEpisode: PAST.episode,
+          revealedAtChapter: PAST.chapter,
+        },
+        en: 'Eight hundred years ago, parents from Wano Country',
+      },
+    ])
+  })
 })

@@ -105,6 +105,24 @@ const STORIES = [
     chapter: 1048,
   },
   {
+    owner: 'kozuki-sukiyaki',
+    en: 'A notice of disavowal',
+    episode: 960,
+    chapter: 962,
+  },
+  {
+    owner: 'kozuki-sukiyaki',
+    en: 'The shogun’s proxy',
+    episode: 965,
+    chapter: 965,
+  },
+  {
+    owner: 'kozuki-sukiyaki',
+    en: 'The tengu’s secret room',
+    episode: 1080,
+    chapter: 1053,
+  },
+  {
     owner: 'page-one',
     en: 'Hunting the soba seller',
     episode: 923,

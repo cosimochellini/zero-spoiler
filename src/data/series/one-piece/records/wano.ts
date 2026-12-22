@@ -307,8 +307,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 966,
       name: { it: 'Kozuki Toki', en: 'Kozuki Toki' },
       summary: {
-        it: 'La donna venuta da un tempo lontanissimo che sposò il daimyo di Kuri, capace di mandare avanti negli anni chiunque tocchi.',
-        en: 'A woman come from a far distant time who married the daimyo of Kuri, able to send whoever she touches forward through the years.',
+        it: 'La donna venuta dal passato che sposò il daimyo di Kuri, capace di mandare sé stessa e gli altri avanti negli anni.',
+        en: 'A woman from the past who married the daimyo of Kuri, able to send herself and others forward through the years.',
       },
       visual: { art: 'kozuki-toki', tint: 'pink' },
     },
@@ -1448,8 +1448,8 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships['kozuki-toki'],
       role: { it: 'Moglie di Oden', en: 'Oden’s wife' },
       log: {
-        it: 'Arriva a Wano da sola, cercando un paese che dice di avere lasciato ottocento anni prima, e non spiega a nessuno come ci sia riuscita. Il suo frutto del diavolo manda le persone avanti nel tempo in una sola direzione: nessuno può tornare indietro. Sposa il daimyo di Kuri.',
-        en: 'She arrives in Wano alone, looking for a country she says she left eight hundred years earlier, and explains to nobody how she managed it. Her devil fruit sends people forward through time in one direction only: nobody comes back. She marries the daimyo of Kuri.',
+        it: 'Una banda l’ha messa alle strette su un’isola quando Oden, in mare, sente le sue grida, viene a riva e mette tutti in fuga. Il suo frutto del diavolo manda le persone avanti nel tempo in una sola direzione: nessuno può tornare indietro. Sposa Oden, il daimyo di Kuri.',
+        en: 'A gang has cornered her on an island when Oden, out at sea, hears her scream, comes ashore and scares them off. Her devil fruit sends people forward through time in one direction only: nobody comes back. She marries Oden, the daimyo of Kuri.',
       },
       status: [{ episode: 963, value: 'deceased' }],
       affiliation: [
@@ -1463,11 +1463,14 @@ export const wano: OnePieceSaga = {
         },
       ],
       origin: [
+        // Episode 964 adapts chapters 964-965: her age, and her parents' country.
+        // She does not know where she was born.
         {
-          episode: 963,
+          episode: 964,
+          chapter: 966,
           value: {
-            it: 'Paese di Wano, ottocento anni fa',
-            en: 'Wano Country, eight hundred years ago',
+            it: 'Ottocento anni fa, genitori del Paese di Wano',
+            en: 'Eight hundred years ago, parents from Wano Country',
           },
         },
       ],
@@ -1477,7 +1480,7 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships['kurozumi-higurashi'],
       role: { it: 'Anziana dei Kurozumi', en: 'Kurozumi elder' },
       log: {
-        it: 'Porta il nome di una famiglia che a Wano tutti disprezzano, e sta accanto a Orochi quando Oden torna e pretende il trono. Con il frutto Clone Clone aveva preso l’aspetto di Sukiyaki, e i daimyo hanno creduto alle sue parole quando ha nominato Orochi reggente. Così nessuno può più sapere che cosa pensasse davvero il vecchio shogun.',
+        it: 'Porta il nome di una famiglia che a Wano tutti disprezzano, e sta accanto a Orochi quando Oden torna e pretende il trono. Con il frutto Clone Clone aveva preso l’aspetto di Sukiyaki, e i daimyo hanno creduto alle sue parole quando ha nominato Orochi reggente. Così nessuno può più sapere che cosa pensasse il vero shogun.',
         en: 'She carries a family name that everyone in Wano despises, and stands at Orochi’s side when Oden comes home and demands the throne. With the Clone-Clone Fruit she had taken Sukiyaki’s shape, and the daimyo believed her when she named Orochi proxy. Now nobody can know what the real shogun was thinking.',
       },
       status: [
@@ -1508,8 +1511,8 @@ export const wano: OnePieceSaga = {
         en: 'Man of the Kurozumi family',
       },
       log: {
-        it: 'Monaco suonatore di biwa, sta accanto a Orochi con il resto della famiglia Kurozumi. Quando Oden torna e si scaglia contro Orochi, la sua spada si ferma a mezz’aria contro una barriera invisibile. Semimaru dice a Orochi di non avere paura: in teoria le sue barriere non lasciano avvicinare nessuno.',
-        en: 'A biwa-playing priest, he stands at Orochi’s side with the rest of the Kurozumi family. When Oden comes home and goes for Orochi, his sword stops in mid-air against an invisible barrier. Semimaru tells Orochi not to be afraid: in theory his barriers let nobody come closer.',
+        it: 'Monaco suonatore di biwa, sta accanto a Orochi con il resto della famiglia Kurozumi. Quando Oden torna e si scaglia contro Orochi, la sua spada si ferma a mezz’aria contro una barriera invisibile. Semimaru dice a Orochi di non avere paura: le sue barriere non lasciano avvicinare nessuno.',
+        en: 'A biwa-playing priest, he stands at Orochi’s side with the rest of the Kurozumi family. When Oden comes home and goes for Orochi, his sword stops in mid-air against an invisible barrier. Semimaru tells Orochi not to be afraid: his barriers let nobody come closer.',
       },
       status: [{ episode: 970, chapter: 969, value: 'alive' }],
       affiliation: [
