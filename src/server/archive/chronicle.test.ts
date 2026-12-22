@@ -130,6 +130,7 @@ describe('the stories left for the button', () => {
 // #2319: two stories one chapter opens, and the later one is filed second.
 describe('two stories of one chapter', () => {
   it('come out latest first, like an episode reader’s', () => {
+    const filed = LUFFYS.map((story) => story.value.title.en)
     // At 726 and 734, both chapter 795.
     const titles = [
       ...chronicleOf(LUFFY, ch(795)).entries,
@@ -141,9 +142,7 @@ describe('two stories of one chapter', () => {
       'Gear Fourth',
     ])
     expect(titles).toStrictEqual(
-      LUFFYS.filter((story) => titles.includes(story.value.title.en))
-        .map((story) => story.value.title.en)
-        .toReversed(),
+      filed.slice(0, filed.indexOf('The cage comes apart') + 1).toReversed(),
     )
   })
 
