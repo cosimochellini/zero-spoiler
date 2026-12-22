@@ -527,6 +527,16 @@ const MOVED: Moved[] = [
     'Ryugu Kingdom, princess, at the Reverie',
     'Ryugu Kingdom, princess',
   ],
+  // #2329: his crew is named in ch 487 p. 2 / ep 379.
+  [
+    'brook',
+    379,
+    487,
+    'None: once a pirate, the last of his crew',
+    'Rumbar Pirates, once',
+  ],
+  // #2329: the attack "led by Wyper", ch 251; inferred for ep 165.
+  ['wyper', 165, 251, 'Shandia warriors', 'Shandia warriors, leader'],
 ]
 
 const CASES = MOVED.flatMap(([id, episode, chapter, from, to, onRecord]) =>
