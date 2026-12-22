@@ -69,6 +69,35 @@ const SHINOBU_KATANA: Stroke[] = [
   { d: 'M-12 -4 l5 8 M-21 -4 l5 8 M-30 -4 l5 8 M-39 -4 l4 8', role: 'soft' },
 ]
 
+/**
+ * Ashura Doji's open kimono folded, the flowers on it in his colour, its
+ * sides hatched: what he wears as the bandit Shutenmaru. Both of his later
+ * drawings lay it down.
+ */
+const ASHURA_KIMONO: Stroke[] = [
+  { d: 'M20 118 L104 100 L144 122 L60 142 Z' },
+  { d: 'M20 118 V132 L60 156 V142 M60 156 L144 136 V122' },
+  { d: 'M66 108 L84 126 L98 104', role: 'soft' },
+  { d: 'M40 114 L120 98 M36 126 L128 108', role: 'soft' },
+  {
+    d: 'M42 126 Q38.4 120.1 42 120 Q45.6 120.1 42 126 Q46.5 120.8 47.7 124.1 Q48.7 127.6 42 126 Q48.4 128.6 45.5 130.9 Q42.5 132.9 42 126 Q41.5 132.9 38.5 130.9 Q35.6 128.6 42 126 Q35.3 127.6 36.3 124.1 Q37.5 120.8 42 126 M64 134 Q60.4 128.1 64 128 Q67.6 128.1 64 134 Q68.5 128.8 69.7 132.1 Q70.7 135.6 64 134 Q70.4 136.6 67.5 138.9 Q64.5 140.9 64 134 Q63.5 140.9 60.5 138.9 Q57.6 136.6 64 134 Q57.3 135.6 58.3 132.1 Q59.5 128.8 64 134 M124 118 Q120.4 112.1 124 112 Q127.6 112.1 124 118 Q128.5 112.8 129.7 116.1 Q130.7 119.6 124 118 Q130.4 120.6 127.5 122.9 Q124.5 124.9 124 118 Q123.5 124.9 120.5 122.9 Q117.6 120.6 124 118 Q117.3 119.6 118.3 116.1 Q119.5 112.8 124 118 M108 108 Q105 103.1 108 103 Q111 103.1 108 108 Q111.7 103.6 112.8 106.5 Q113.6 109.3 108 108 Q113.3 110.2 110.9 112 Q108.4 113.7 108 108 Q107.6 113.7 105.1 112 Q102.7 110.2 108 108 Q102.4 109.3 103.2 106.5 Q104.3 103.6 108 108 M52 112 Q49 107.1 52 107 Q55 107.1 52 112 Q55.7 107.6 56.8 110.5 Q57.6 113.3 52 112 Q57.3 114.2 54.9 116 Q52.4 117.7 52 112 Q51.6 117.7 49.1 116 Q46.7 114.2 52 112 Q46.4 113.3 47.2 110.5 Q48.3 107.6 52 112',
+    role: 'accent',
+  },
+  {
+    d: 'M26 136 l6 -6 M36 142 l6 -6 M46 148 l6 -6 M78 150 l6 -6 M100 146 l6 -6 M122 140 l6 -6',
+    role: 'ambient',
+  },
+]
+
+/** Ashura Doji's long katana, drawn: the blade, the guard, the bound grip. */
+const ASHURA_KATANA: Stroke[] = [
+  { d: 'M44 160 Q104 128 152 84 L156 82 L154 88 Q108 134 48 166 Z' },
+  { d: 'M50 160 Q106 130 150 90', role: 'soft' },
+  { d: ellipse(44, 164, 4, 9), transform: 'rotate(-30 44 164)' },
+  { d: 'M41 161 L16 176 L19 181 L45 167' },
+  { d: 'M22 173 l3 5 M28 169 l3 5 M34 166 l3 5', role: 'soft' },
+]
+
 /** The fire on King's back, over the leading edge of either of his wings. */
 const KING_FIRE: Stroke[] = [
   { d: 'M54 56 c-4 -12 8 -14 6 -26 c8 10 16 12 10 26', role: 'accent' },
@@ -609,28 +638,35 @@ export const wanoArt = {
     shadow(96, 192, 56),
   ],
 
-  // His open kimono folded, the flowers on it in his colour, its sides
-  // hatched, and his long katana drawn and laid across it: that is how he
-  // stands against Oden in Kin'emon's story of Kuri's lawless days (910).
+  // Two plain swords at the moment a blow is caught, one held almost level
+  // and the other coming down on it, the sparks in his colour, over plain
+  // ground: his duel with Oden in Kin'emon's story of Kuri's lawless days
+  // (910, ch. 920). The story keeps him a silhouette, so
+  // neither sword is marked as his and nothing here is what he wears.
   'ashura-doji': [
-    { d: 'M20 118 L104 100 L144 122 L60 142 Z' },
-    { d: 'M20 118 V132 L60 156 V142 M60 156 L144 136 V122' },
-    { d: 'M66 108 L84 126 L98 104', role: 'soft' },
-    { d: 'M40 114 L120 98 M36 126 L128 108', role: 'soft' },
+    { d: 'M38.8 131.8 L132.7 111.8 L123.2 125.1 L41.1 142.5' },
+    { d: 'M44 137.3 L120.3 121.1', role: 'soft' },
+    { d: ellipse(36, 138, 3.4, 9), transform: 'rotate(-12 36 138)' },
+    { d: 'M31.4 135.7 L4 141.5 L5.4 147.8 L32.8 142' },
     {
-      d: 'M42 126 Q38.4 120.1 42 120 Q45.6 120.1 42 126 Q46.5 120.8 47.7 124.1 Q48.7 127.6 42 126 Q48.4 128.6 45.5 130.9 Q42.5 132.9 42 126 Q41.5 132.9 38.5 130.9 Q35.6 128.6 42 126 Q35.3 127.6 36.3 124.1 Q37.5 120.8 42 126 M64 134 Q60.4 128.1 64 128 Q67.6 128.1 64 134 Q68.5 128.8 69.7 132.1 Q70.7 135.6 64 134 Q70.4 136.6 67.5 138.9 Q64.5 140.9 64 134 Q63.5 140.9 60.5 138.9 Q57.6 136.6 64 134 Q57.3 135.6 58.3 132.1 Q59.5 128.8 64 134 M124 118 Q120.4 112.1 124 112 Q127.6 112.1 124 118 Q128.5 112.8 129.7 116.1 Q130.7 119.6 124 118 Q130.4 120.6 127.5 122.9 Q124.5 124.9 124 118 Q123.5 124.9 120.5 122.9 Q117.6 120.6 124 118 Q117.3 119.6 118.3 116.1 Q119.5 112.8 124 118 M108 108 Q105 103.1 108 103 Q111 103.1 108 108 Q111.7 103.6 112.8 106.5 Q113.6 109.3 108 108 Q113.3 110.2 110.9 112 Q108.4 113.7 108 108 Q107.6 113.7 105.1 112 Q102.7 110.2 108 108 Q102.4 109.3 103.2 106.5 Q104.3 103.6 108 108 M52 112 Q49 107.1 52 107 Q55 107.1 52 112 Q55.7 107.6 56.8 110.5 Q57.6 113.3 52 112 Q57.3 114.2 54.9 116 Q52.4 117.7 52 112 Q51.6 117.7 49.1 116 Q46.7 114.2 52 112 Q46.4 113.3 47.2 110.5 Q48.3 107.6 52 112',
+      d: 'M22.6 137.6 L27.9 143 M16.7 138.8 L22 144.2 M10.9 140.1 L16.1 145.5 M5 141.3 L10.3 146.7',
+      role: 'soft',
+    },
+    {
+      d: 'M123.6 66.6 L95.9 118.6 M88 133.6 L75.7 156.7 L71.6 140.9 L73.9 136.6 M81.9 121.6 L113.9 61.4',
+    },
+    { d: 'M116 67.1 L87.6 120.4 M79.7 135.4 L76.5 141.3', role: 'soft' },
+    { d: ellipse(120.6, 60.5, 3.4, 9), transform: 'rotate(118 120.6 60.5)' },
+    { d: 'M125.3 58.5 L138.4 33.7 L132.8 30.7 L119.7 55.5' },
+    {
+      d: 'M129.5 50.5 L122 51.1 M132.3 45.2 L124.8 45.8 M135.2 39.9 L127.6 40.5 M138 34.6 L130.5 35.2',
+      role: 'soft',
+    },
+    {
+      d: 'M66 121.6 L52 119.6 M70.9 116.4 L62.5 110.6 M76.7 112.7 L69.5 99.5 M84 107 L83.5 97 M101 110.6 L109.5 103',
       role: 'accent',
     },
-    {
-      d: 'M26 136 l6 -6 M36 142 l6 -6 M46 148 l6 -6 M78 150 l6 -6 M100 146 l6 -6 M122 140 l6 -6',
-      role: 'ambient',
-    },
-    { d: 'M44 160 Q104 128 152 84 L156 82 L154 88 Q108 134 48 166 Z' },
-    { d: 'M50 160 Q106 130 150 90', role: 'soft' },
-    { d: ellipse(44, 164, 4, 9), transform: 'rotate(-30 44 164)' },
-    { d: 'M41 161 L16 176 L19 181 L45 167' },
-    { d: 'M22 173 l3 5 M28 169 l3 5 M34 166 l3 5', role: 'soft' },
-    shadow(84, 186, 62),
+    { d: 'M8 172 H46 M58 172 H108 M120 172 H152', role: 'ambient' },
   ],
 
   // The spinosaurus he walks into the capital as, seen a little from the
@@ -2584,10 +2620,19 @@ export const wanoRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same kimono fallen across the rubble, and his long katana standing
-  // point down in it beside the smoke: he carries the false Oden through a
-  // window before its vest goes off, at 1025 (ch. 1008).
   'ashura-doji': [
+    // His open kimono with the flowers on it, folded, and his long katana
+    // drawn and laid across it: the bandit Shutenmaru, who cuts Jack in
+    // Okobore Town. Episode 912 says the bandit is he; the manga shows the
+    // bandit in chapter 921 and names him Ashura only in 924 (p. 8).
+    {
+      episode: 912,
+      chapter: 924,
+      value: [...ASHURA_KIMONO, ...ASHURA_KATANA, shadow(84, 186, 62)],
+    },
+    // The same kimono fallen across the rubble, and his long katana standing
+    // point down in it beside the smoke: he carries the false Oden through a
+    // window before its vest goes off, at 1025 (ch. 1008).
     {
       episode: 1025,
       chapter: 1008,
@@ -2602,11 +2647,11 @@ export const wanoRedrawn: Redrawings = {
           role: 'ambient',
         },
         ...moved(
-          wanoArt['ashura-doji'].slice(0, 6),
+          ASHURA_KIMONO,
           'rotate(-6 70 140) translate(10 46) scale(0.72)',
         ),
         ...moved(
-          wanoArt['ashura-doji'].slice(6, 11),
+          ASHURA_KATANA,
           'translate(118 40) rotate(126) scale(0.8) translate(-44 -164)',
         ),
         {
