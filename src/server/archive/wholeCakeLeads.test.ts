@@ -808,8 +808,8 @@ describe('Napoleon’s stories', () => {
       'The sword in the hat',
       'Yes, Mama',
     ])
-    expect(titles({ mode: 'chapter', chapter: 852 })).toStrictEqual([])
-    expect(titles({ mode: 'chapter', chapter: 853 })).toStrictEqual([
+    expect(titles({ mode: 'chapter', chapter: 854 })).toStrictEqual([])
+    expect(titles({ mode: 'chapter', chapter: 855 })).toStrictEqual([
       'Yes, Mama',
     ])
     expect(titles({ mode: 'chapter', chapter: 1100 })).toStrictEqual([
