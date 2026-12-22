@@ -182,6 +182,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127556",
       "contentSha256": "4d37e80694309db87f2bbce142288129a6c9a97f6e7216cc3446a6aa7185daa0"
     },
+    "en-Bari_Bari_no_Mi.json": {
+      "locale": "en",
+      "title": "Bari Bari no Mi",
+      "revision": 2116143,
+      "revisionDate": "2026-05-09T01:31:20Z",
+      "url": "https://onepiece.fandom.com/wiki/Bari_Bari_no_Mi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2116143",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2116143",
+      "contentSha256": "4de5e00367c85e707959e3d5d14b32f0b8ff82dc50e3d8753061e9978c3f637a"
+    },
     "en-Baron_Tamago.json": {
       "locale": "en",
       "title": "Baron Tamago",
@@ -261,6 +271,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&redirects=1&format=json&formatversion=2&titles=Bepo",
       "contentSha256": "a59154aa485e03de5892e5c3ffe0c841f6b84484a72d17dd29fdecadb365ffb2",
       "locale": "en"
+    },
+    "en-Beta_Beta_no_Mi.json": {
+      "locale": "en",
+      "title": "Beta Beta no Mi",
+      "revision": 2114930,
+      "revisionDate": "2026-04-29T23:04:13Z",
+      "url": "https://onepiece.fandom.com/wiki/Beta_Beta_no_Mi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2114930",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2114930",
+      "contentSha256": "fdac5cdb67f2b13b4e7a0b9ff1cfc969c0a5983bc0dda658c47b0d2cff0bcc0d"
     },
     "en-Biblo-2135227.json": {
       "locale": "en",
@@ -15911,6 +15931,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2135633",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135633",
       "contentSha256": "690a2e40719ae74603ecf50613a8e5c43b6d75c21cedb1babcaeb3380d3b0c13"
+    },
+    "en-Fude_Fude_no_Mi.json": {
+      "locale": "en",
+      "title": "Fude Fude no Mi",
+      "revision": 2116456,
+      "revisionDate": "2026-05-10T15:27:21Z",
+      "url": "https://onepiece.fandom.com/wiki/Fude_Fude_no_Mi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2116456",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2116456",
+      "contentSha256": "13e5b5151dfddf9a1cd88c523ad7760ce0d5fdfa8df76236aa5abc5b4f74c8ce"
     },
     "en-Fuga.json": {
       "locale": "en",

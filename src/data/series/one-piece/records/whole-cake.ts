@@ -141,11 +141,11 @@ export const wholeCake: OnePieceSaga = {
       id: 'raizo',
       kind: 'character',
       revealedAtEpisode: 768,
-      revealedAtChapter: 824,
+      revealedAtChapter: 817,
       name: { it: 'Raizo', en: 'Raizo' },
       summary: {
-        it: 'Il ninja di Wano nascosto in una grotta dentro l’Albero Balena, che piange e grida a Gatto-vipera: perché non l’ha consegnato?',
-        en: 'The ninja from Wano hidden in a cave inside the Whale Tree, who weeps and shouts at Nekomamushi: why didn’t he hand him over?',
+        it: 'Il ninja di Wano nascosto in una grotta dentro l’Albero Balena, che in lacrime chiede perché i mink che gli portano da mangiare sono tutti feriti.',
+        en: 'The ninja from Wano hidden in a cave inside the Whale Tree, who asks in tears why the minks who bring him food are all hurt.',
       },
       visual: { art: 'raizo', tint: 'violet' },
     },
@@ -1127,16 +1127,13 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.raizo,
       role: { it: 'Ninja del Paese di Wano', en: 'Ninja of Wano Country' },
       log: {
-        it: 'I mink hanno lasciato distruggere la propria città piuttosto che dire dove fosse, e lui era in una grotta dentro l’Albero Balena, dietro una porta nascosta nella coda. Viene da Wano. Legato e in lacrime, grida a Gatto-vipera che avrebbe dovuto consegnarlo: chi gli portava da mangiare è stato ferito, e se gli hanno mentito sul paese lo odierà. La ciurma se lo immaginava tutto diverso.',
-        en: 'The minks let their own city be wrecked rather than say where he was, and he was in a cave inside the Whale Tree, behind a hidden door in its tail. He comes from Wano. Restrained and in tears, he shouts at Nekomamushi that he should have handed him over: everyone who brought him food was hurt, and if they lied to him about the country he will hate him. The crew had pictured him quite differently.',
+        it: 'I mink hanno lasciato distruggere la propria città piuttosto che dire dove fosse, e lui era in una grotta dentro l’Albero Balena, dietro una porta nascosta nella coda. Viene da Wano. Legato e in lacrime, chiede perché i mink che gli portano da mangiare sono tutti feriti. La ciurma se lo immaginava tutto diverso.',
+        en: 'The minks let their own city be wrecked rather than say where he was, and he was in a cave inside the Whale Tree, behind a hidden door in its tail. He comes from Wano. Restrained and in tears, he asks why the minks who bring him food are all hurt. The crew had pictured him quite differently.',
       },
       status: [
-        // The minks keep him chained to the red stone in the cave against
-        // his will, for his protection, and his comrades free him at episode
-        // 769 (#1554). Both steps sit at chapter 824, his record's chapter:
-        // the manga shows the chains from chapter 817.
-        { episode: 768, chapter: 824, value: 'captured' },
-        { episode: 769, chapter: 824, value: 'alive' },
+        // No `captured` step for the chains: an enemy holds a captive, and
+        // the minks chain him to protect him (#1554).
+        { episode: 768, chapter: 817, value: 'alive' },
       ],
       affiliation: [
         {

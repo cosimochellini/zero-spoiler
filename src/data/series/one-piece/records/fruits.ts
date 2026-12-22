@@ -841,8 +841,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Bari Bari', en: 'Barrier-Barrier Fruit' },
     summary: {
-      it: 'Alza in aria un muro invisibile che niente attraversa: una cannonata, una spada, un pugno, tutti si fermano di netto contro di esso.',
-      en: 'Raises an invisible wall in mid-air that nothing gets past: a cannonball, a sword, a fist, all of them stop flat against it.',
+      it: 'Alza in aria un muro invisibile, e anche un pugno devastante ci si ferma contro di netto.',
+      en: 'Raises an invisible wall in mid-air, and even a devastating punch stops flat against it.',
     },
     visual: { art: 'barrier-barrier-fruit', tint: 'wine' },
   },

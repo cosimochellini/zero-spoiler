@@ -106,12 +106,13 @@ describe.each(LOCALES)('Whole Cake Island verified events in %s', (locale) => {
   })
 
   it('respects existing endpoint delays independently from the earlier events', () => {
-    expect(projected('raizo', ch(823), locale)).toStrictEqual([])
+    expect(projected('raizo', ch(816), locale)).toStrictEqual([])
     expect(
-      projected('raizo', ch(824), locale).map(({ person }) => person.id),
+      projected('raizo', ch(817), locale).map(({ person }) => person.id),
     ).toStrictEqual(['inuarashi', 'nekomamushi', 'kinemon'])
     expect(projected('raizo', ep(767), locale)).toStrictEqual([])
-    expect(projected('raizo', ep(768), locale)).toHaveLength(3)
+    expect(projected('raizo', ep(768), locale)).toHaveLength(2)
+    expect(projected('raizo', ep(769), locale)).toHaveLength(3)
     expect(pair('jack', 'nekomamushi', ch(812))).toBeUndefined()
     expect(pair('jack', 'nekomamushi', ch(813))).toBeDefined()
   })
