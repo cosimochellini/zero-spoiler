@@ -23,7 +23,7 @@ const FACTS = [
   {
     owner: 'camie',
     field: 'affiliation',
-    shows: 'Takoyaki 8, staff; Hatchan’s friend',
+    shows: 'Staff at her friend Hatchan’s takoyaki stand',
     episode: 386,
     chapter: 493,
   },

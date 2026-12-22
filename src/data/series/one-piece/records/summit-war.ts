@@ -1358,10 +1358,14 @@ export const summitWar: OnePieceSaga = {
         ...fishManIslandChronicles.camie,
       ],
       role: [
+        // The anime first names the stand, Takoyaki 8, in episode 390.
         {
           episode: 386,
           chapter: 493,
-          value: { it: 'Sirena del Takoyaki 8', en: 'Mermaid of Takoyaki 8' },
+          value: {
+            it: 'Sirena del banco di takoyaki',
+            en: 'Mermaid of the takoyaki stand',
+          },
         },
         // A waitress at the Mermaid Café: chapter 608 says so; the anime first
         // does in episode 529, at the café with her boss (as #983).
@@ -1392,8 +1396,8 @@ export const summitWar: OnePieceSaga = {
           episode: 386,
           chapter: 493,
           value: {
-            it: 'Takoyaki 8, banconista; amica di Octy',
-            en: 'Takoyaki 8, staff; Hatchan’s friend',
+            it: 'Banconista al banco di takoyaki del suo amico Octy',
+            en: 'Staff at her friend Hatchan’s takoyaki stand',
           },
         },
         // Her home is the dormitory of the café's waitresses, herself among
