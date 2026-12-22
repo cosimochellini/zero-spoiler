@@ -1315,6 +1315,18 @@ export const fishManIslandRelationships = {
       episode: 531,
       chapter: 618,
       value: [
+        links.neptuneFukaboshiEldestSon,
+        links.neptuneRyuboshiSon,
+        links.neptuneManboshiSon,
+      ],
+      source: 'episode',
+    },
+    // The tower and Decken’s threats: chapter 613, episode 532. Shirahoshi’s
+    // own chapter is 618.
+    {
+      episode: 532,
+      chapter: 618,
+      value: [
         links.neptuneShirahoshiDaughter,
         links.neptuneFukaboshiEldestSon,
         links.neptuneRyuboshiSon,
@@ -1481,8 +1493,9 @@ export const fishManIslandRelationships = {
     },
   ],
   'shirahoshi': [
+    // The tower and Decken’s threats: chapter 613, episode 532.
     {
-      episode: 531,
+      episode: 532,
       chapter: 618,
       value: [
         links.shirahoshiNeptuneFather,
@@ -1682,6 +1695,13 @@ export const fishManIslandRelationships = {
   'megalo': [
     {
       episode: 531,
+      chapter: 618,
+      value: [links.megaloMonkeyDLuffyRescuer],
+      source: 'episode',
+    },
+    // The tower: chapter 613, episode 532. Shirahoshi’s own chapter is 618.
+    {
+      episode: 532,
       chapter: 618,
       value: [
         links.megaloShirahoshiPrincessHeKeepsCompany,
