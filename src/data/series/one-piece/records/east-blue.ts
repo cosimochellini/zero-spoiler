@@ -957,6 +957,17 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 811 adapts chapter 846: Big Mom’s army takes him and
+        // Nami prisoner outside Sweet City (#1554, #2256).
+        { episode: 811, chapter: 846, value: 'captured' },
+        // Episode 819 adapts chapter 852: Jinbe burns the book that holds
+        // them in the Prisoner Library.
+        { episode: 819, chapter: 852, value: 'alive' },
+        // Episode 842 adapts chapter 871: Galette binds him, Reiju and Sanji
+        // on the roof of the chateau (#1554, #2256).
+        { episode: 842, chapter: 871, value: 'captured' },
+        // Episode 843 adapts chapter 872: the chateau falls and they get away.
+        { episode: 843, chapter: 872, value: 'alive' },
         // Episode 916 adapts chapter 924: beaten, he is locked up in Udon on
         // Kaido's order, with no sentence yet: captured (#1554).
         { episode: 916, chapter: 924, value: 'captured' },
@@ -1627,6 +1638,18 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 811 adapts chapter 846: Big Mom’s army takes her and
+        // Luffy prisoner outside Sweet City (#1554, #2256).
+        { episode: 811, chapter: 846, value: 'captured' },
+        // Episode 819 adapts chapter 852: Jinbe burns the book that holds
+        // them in the Prisoner Library.
+        { episode: 819, chapter: 852, value: 'alive' },
+        // Episode 993 adapts chapter 985: Big Mom’s homies seize her and Carrot
+        // in Kaido’s castle (#1554, #2256).
+        { episode: 993, chapter: 985, value: 'captured' },
+        // Episode 996 adapts chapter 987: they break free with lightning and
+        // electro.
+        { episode: 996, chapter: 987, value: 'alive' },
         // Episode 1177 adapts chapter 1147, where Gunko brings her to Sommers
         // bound in arrows (#1554). Only the manga has freed her yet (ch. 1173).
         { episode: 1177, chapter: 1147, value: 'captured' },
@@ -2133,6 +2156,11 @@ export const eastBlue: OnePieceSaga = {
       },
       status: [
         { episode: 20, value: 'alive' },
+        // Episode 842 adapts chapter 871: Galette binds him, Reiju and Luffy
+        // on the roof of the chateau (#1554, #2256).
+        { episode: 842, chapter: 871, value: 'captured' },
+        // Episode 843 adapts chapter 872: the chateau falls and they get away.
+        { episode: 843, chapter: 872, value: 'alive' },
         // Episode 1011 adapts chapter 997: caught in Black Maria's web trap.
         { episode: 1011, chapter: 997, value: 'captured' },
         // Episode 1021 adapts chapter 1005: Brook frees him from the webs.

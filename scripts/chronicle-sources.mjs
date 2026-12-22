@@ -239,6 +239,36 @@ const JUST_THIS_ONCE_SOURCE = {
   note: 'Shared with Momonosuke, unlinked in the shared text. Episode_774 is the title episode (Zunesha is in its title). JP 774: Pedro 00:05:15 has heard that Gol D. Roger and Oden-sama said the same here, a great voice that could be heard but not talked with (Oden, filed 960, is left out); as five ships attack, Momonosuke relays that the elephant, guilty of a crime long ago, may only walk and obeys orders; Zunesha asks for permission just once, Luffy tells Momonosuke to say it since his voice will reach it, Momonosuke cries to it not to lose or fall and to drive Jack away, and Zunesha 00:16:11 says it understands, before its trunk throws the flagship into the air. Transcript: one blow of its own trunk. Zunesha page: Qref chap=821 ep=774 (the crime, the fleet wiped out). Chapter (#169): 821, the last event: Momonosuke orders Zunesha to drive Jack away; it answers that it understands and wipes out the fleet with one swing of its trunk (Chapter_821: Zunesha brings its leg back down into the sea, answers that it understood, and one sweep of its trunk destroys the attacking ships; Zunesha Qref chap=821 ep=774).',
 }
 
+const TAKEN_BY_THE_ARMY_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_811',
+  note: 'Shared by Luffy and Nami (#1999, #2256), unlinked in the shared text. Tells their captured step. Chapter_846 (“Nami and Luffy are defeated and captured by Big Mom’s army”) and Episode_811: Galette binds Nami, Luffy attacks Opera and is trapped in the World of Books, Counter and Cadenza punch him from both sides, the army leaves with both, Luffy holds on to the ground and Counter stamps on him. Charlotte_Galette page: chap=846 page=2, 8-9 ep=811, “The Big Mom Pirates capture Luffy and Nami”. Mont-d’Or stays unnamed (his record opens at chapter 855). The vivre card is Amande’s story.',
+}
+
+const PRISONER_LIBRARY_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_819',
+  note: 'Shared by Luffy, Nami and Jinbe (#1999, #2256), unlinked in the shared text. Tells Luffy’s and Nami’s alive step. Chapter_850–851 and Episode_817–818: Luffy trying to tear off his hands, one bolt every five seconds, Jinbe not allowed in the castle, the apology and the single blow. Release: Chapter_852 (its notes free both); in the anime Episode_819, anime notes: Luffy uses Gear Third on some guards “as he is leaving the prisoner library”, and the burning of the book is extended. Episode_819’s long summary is a copy of Chapter_852’s and is not used. Left out as chapter only: Jinbe’s rebellion against Big Mom, his advice to hide, Luffy leaving Nami to him. Correction: the earlier text had Jinbe run off to warn Sanji; it is Luffy who runs off. Chapter: 852, not the derived 855.',
+}
+
+const HELD_ON_THE_ROOF_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_842',
+  note: 'Shared by Luffy, Sanji and Reiju (#1999, #2256), unlinked in the shared text. Tells their captured step. Chapter_871 (Galette, Daifuku and Smoothie surrounding the three, all restrained with Galette’s power; Luffy’s Gear 4 gone; Big Mom announcing the execution) and Episode_842 (Galette binds Sanji, Reiju and Luffy in place; Luffy tired from Gear 4; Big Mom prepares to start the execution). Charlotte_Galette page: chap=871 page=15-17 ep=842. Big Mom holding Niji and Yonji is chapter only and left out.',
+}
+
+const OUT_OF_THE_CASTLE_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_843',
+  note: 'Shared by Luffy, Sanji and Reiju (#1999, #2256), unlinked in the shared text. Tells their alive step. Chapter_872 and Episode_843: the explosion at the base, the chateau and the Big Mom Pirates falling, Caesar flying the alliance away, the Vinsmokes getting away, Streusen turning the castle into cake. Sanji getting Luffy away: Sanji history page, chap=872 ep=843. The Reiju page dates the escape ep=842; Episode_843 tells it, so the later pair stands. Sanji carrying him inside Bege’s body is listed as an anime addition and left out.',
+}
+
+const CAUGHT_BY_HOMIES_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_993',
+  note: 'Shared by Nami and Carrot (#1999, #2256), unlinked in the shared text. Tells the status step of both. Chapters 981–985 and episodes 987–993 (Chapter_981 and Episode_987: Nami, Carrot and Shinobu leave to look for Momonosuke; Chapter_982 and Episode_989: Prometheus spots them; Chapter_983 and Episode_991: Big Mom chasing them for Zeus, making homies; Chapter_985 and Episode_993: Nami and Carrot seized). New `captured` step at 993/985 (#1554, a hold inside a fight). Shinobu’s escape (episode only) is left out.',
+}
+
+const FREE_OF_THE_HOMIES_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_996',
+  note: 'Shared by Nami and Carrot (#1999, #2256), unlinked in the shared text. Tells the status step of both. Chapter 987 and episode 996 (Chapter_987: Nami and Carrot use the Clima-Tact and electro to free themselves from the homies; Episode_996: Nami and Carrot fight back against the homies with electricity). New `alive` step at 996/987. Big Mom running at Luffy (chapter only) and the homies’ deaths (episode only) are left out.',
+}
+
 const FAKE_CUFFS_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_820',
   note: 'Shared by Sanji and Reiju (#1999, #2256) as FAKE_CUFFS. Episode_820, short and long summaries: Reiju pleads with Sanji to leave, calls Germa warmongers who deserve to be erased from history, accepts her own death, was made to obey her father and has taken part in Germa’s actions; with Sanji still not leaving, she reveals she replaced the exploding cuffs with fakes. Chapter_852 tells the same (Vinsmoke_Reiju page: “Just abandon Germa…”, chap=852 page=16 ep=820). Split from her 819/852 story, which gave the cuffs away one episode early: Episode_819’s long summary is a copy of Chapter_852’s and does not date the anime.',
@@ -513,6 +543,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_808',
       note: 'This is the episode where Luffy actually speaks the vow (he cannot become Pirate King without Sanji, and will wait there without eating until he returns) after Sanji knocks him out and leaves; episode 807 is only the setup/confrontation. Corrected from the candidate range 807–808 to 808 alone.',
     },
+    811: TAKEN_BY_THE_ARMY_SOURCE,
+    819: PRISONER_LIBRARY_SOURCE,
+    842: HELD_ON_THE_ROOF_SOURCE,
+    843: OUT_OF_THE_CASTLE_SOURCE,
     869: {
       source: 'https://onepiece.fandom.com/wiki/Episode_869',
       note: 'Per the wiki’s own Observation Haki article, Luffy unlocks Future Vision at chapter 894 / episode 869 specifically against Katakuri — a precise episode, not the vague 870 candidate. Chapter (#169): 894, the last event: Luffy’s Observation Haki matches Katakuri’s; they trade blows evenly (Chapter_894: Luffy’s Observation Haki at last catches up with Katakuri’s and the fight against the Sweet Commander evens out (Observation Haki Qref chap=894 ep=869)).',
@@ -733,10 +767,14 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_653',
       note: "Filed at the top of the 648–653 range: Jora is winning at 648, and 653 is where Brook's trick undoes every transformation and Nami brings her down.",
     },
+    811: TAKEN_BY_THE_ARMY_SOURCE,
+    819: PRISONER_LIBRARY_SOURCE,
     865: {
       source: 'https://onepiece.fandom.com/wiki/Episode_865',
       note: 'Corrected from the candidate 846–847: those episodes only show Nami borrowing Zeus’s lightning mid-chase. The actual capture — Zeus given the choice to serve Nami or die — happens at episode 865, confirmed by Zeus’s own wiki page (chapter 890). The anime shows no answer in 865 (JP 00:17:17-00:17:45: only the serve-or-die question and a line telling him to think it over carefully, then the order to chase with Prometheus); his choice is first shown at 878, so the story stops at the question. Chapter (#169): 890, the last event: Nami asks the shrunken Zeus to serve her or die; Big Mom sends Prometheus after the Sunny (Chapter_890: Brook brings back the weakened Zeus, Nami puts the question, Big Mom stays airborne on Prometheus (Zeus Qref chap=890 ep=865)).',
     },
+    993: CAUGHT_BY_HOMIES_SOURCE,
+    996: FREE_OF_THE_HOMIES_SOURCE,
     1038: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1038',
       note: 'Corrected from the candidate’s 1032–1033: ep 1032 is Ulti striking Tama and Nami’s first lightning, and in ep 1033 Ulti falls to Big Mom’s Maser Ho, not to Nami, while Zeus is only rejected. Zeus pleads, is refused and sacrificed in ep 1034; the Black Balls put him in the Clima-Tact, revealed in ep 1037 (History Qref chap=1013 ep=1033, ep2=1034; chap=1015 ep=1037); Nami and Zeus knock Ulti out only in ep 1038 (Qref chap=1016 ep=1037, ep2=1038). Kept the event, filed at 1038. Second pass: 1034 and the Zeus page (Qref chap=1013) have Zeus attacking Big Mom to make amends and Nami’s Black Balls meant to power him up, not to buy time or as a parting gift; both phrases corrected. The rest checked against 1032–1038. Chapter (#169): 1016, the last event: Usopp frees Tama from Ulti and Nami’s lightning, steered by Zeus, knocks Ulti out (Chapter_1016: a Pop Green from Usopp makes Ulti let go of Tama, and Nami finishes Ulti with a thunderbolt through Zeus (Zeus Qref chap=1016 ep=1037, ep2=1038)).',
@@ -925,6 +963,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_832',
       note: 'Corrected from the candidate 834–835: the third-eye reveal and Sanji’s compliment calling it beautiful happen at the altar in episode 832 (confirmed via Charlotte Pudding’s own wiki page, chapter 862). Episodes 834–835 cover a later, different scene (the Vinsmokes’ near-assassination) with no third-eye content. Chapter (#169): 862, the last event: Sanji calls the third eye beautiful; Pudding, whose mother made her hide it, breaks down and cannot shoot (Charlotte Pudding: Big Mom finds the third eye creepy and talked Pudding into growing her bangs over it (Qref chap=862 ep=832); Chapter_862: Pudding shows the eye and Sanji is shocked, but because he finds it beautiful). Shared with Pudding (#1999, #2136): filed under her too as FIRST_TO_SAY_IT, so it no longer links her.',
     },
+    842: HELD_ON_THE_ROOF_SOURCE,
+    843: OUT_OF_THE_CASTLE_SOURCE,
     866: {
       source: 'https://onepiece.fandom.com/wiki/Episode_866',
       note: 'By 866 Sanji finishes the cake and it is sent out as bait; Big Mom catches its scent and breaks off chasing the Sunny to pursue it instead. Episode 863 is included as the moment Sanji refuses to poison it.',
@@ -1267,10 +1307,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_569',
       note: 'Episode 568 ends with Luffy inviting Jinbe to join the crew as a cliffhanger; 569 confirms Jinbe declines for now, citing unfinished business.',
     },
-    819: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_819',
-      note: 'Corrected from the candidate range 818–819: episode 818 only shows Jinbe entering the Prisoner Library and knocking out the guard; the book is actually burned and Luffy/Nami freed in 819.',
-    },
+    819: PRISONER_LIBRARY_SOURCE,
     876: {
       source: 'https://onepiece.fandom.com/wiki/Episode_876',
       note: 'Corrected from the candidate range 875–877: episode 875 only shows the Sun Pirates opening a path via a decoy-ship trick; Jinbe explicitly choosing to stay behind and defend the escape is confirmed in 876. Wano as the reunion point was dropped since that arc is not revealed until episode 890.',
@@ -6161,14 +6198,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_841',
       note: "Chapter 870 and episode 841 (Chapter_870: the explosion strikes Reiju and her brothers pay no mind, Big Mom decides to attack her first, Luffy and Sanji appear from Bege's body and counter Big Mom's fist, to Reiju's shock; Episode_841: Big Mom throws Prometheus, Reiju takes the brunt and falls, Big Mom attacks her, Luffy and Sanji clash with her). Mascarpone and Joscarpone (anime) are left out; the chapter is 870 while the anime tells it in 841. https://onepiece.fandom.com/wiki/Chapter_870",
     },
-    '842:871': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_842',
-      note: "Chapter 871 and episode 842 (Chapter_871: Caesar trying to fly off with Bege, Big Mom holding Niji and Yonji, an unconscious Judge, Galette, Daifuku and Smoothie surrounding a slumped Luffy, Sanji and Reiju, all restrained by Galette; Episode_842: Sanji, Reiju and the tired Luffy confronted by Smoothie, Daifuku and Oven, Galette binding the three in place so the Big Mom Pirates can subdue them, Big Mom striking Niji and Yonji down). The pair of her `captured` step (#1554): held in Galette's bonds. Added after the independent verifier (#2136). Her poison on Smoothie (anime) is left out. https://onepiece.fandom.com/wiki/Chapter_871",
-    },
-    '843:872': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_843',
-      note: "Chapters 871–872 and episodes 842–843 (Chapter_871 and Episode_842: the Tamatebako explodes at the foot of the chateau and it collapses; Chapter_872: the Big Mom Pirates left to fall, Caesar and the Vinsmokes fly the alliance far away; Episode_843: Sanji carries Luffy into Bege's castle, Caesar carries them all away and Germa 66 retreats, the chateau turned into sponge cake). The pair of her `alive` step. The Reiju page cites episode 842 for the escape, but the anime's escape is told in 843, so the later pair is taken (independent verifier, #2136). Streusen is left unnamed. https://onepiece.fandom.com/wiki/Chapter_872",
-    },
+    '842:871': HELD_ON_THE_ROOF_SOURCE,
+    '843:872': OUT_OF_THE_CASTLE_SOURCE,
     '873:898': {
       source: 'https://onepiece.fandom.com/wiki/Episode_873',
       note: 'Chapters 897–898 and episodes 872–873 (Reiju page Qref c897 ep=872; Episode_872: the siblings don their raid suits and shield Sanji and Luffy from the bullets; Chapter_898 and Episode_873: as Sanji and Luffy fly over the blockade fleet, Reiju takes down its crews with her poison to shield them). Brownie, the officer who gives the order (anime), is left out. https://onepiece.fandom.com/wiki/Chapter_898',
@@ -6203,14 +6234,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_877',
       note: 'Chapter 902 and episode 877 (Chapter_902 and Episode_877: Sanji learning of Pedro’s death and thinking back to meeting him, Carrot trying to cheer him up and crying, Sanji comforting her, Chopper treating Luffy). Her exact words (episode only) are left out.',
     },
-    '993:985': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_993',
-      note: 'Chapters 981–985 and episodes 987–993 (Chapter_981 and Episode_987: Nami, Carrot and Shinobu leave to look for Momonosuke; Chapter_982 and Episode_989: Prometheus spots them; Chapter_983 and Episode_991: Big Mom chasing them for Zeus, making homies; Chapter_985 and Episode_993: Nami and Carrot seized). New `captured` step at 993/985 (#1554, a hold inside a fight). Shinobu’s escape (episode only) is left out.',
-    },
-    '996:987': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_996',
-      note: 'Chapter 987 and episode 996 (Chapter_987: Nami and Carrot use the Clima-Tact and electro to free themselves from the homies; Episode_996: Nami and Carrot fight back against the homies with electricity). New `alive` step at 996/987. Big Mom running at Luffy (chapter only) and the homies’ deaths (episode only) are left out.',
-    },
+    '993:985': CAUGHT_BY_HOMIES_SOURCE,
+    '996:987': FREE_OF_THE_HOMIES_SOURCE,
     '1009:995': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1009',
       note: 'Chapter 995 and episode 1009 (Carrot page Qref c995 ep=1009; Chapter_995 and Episode_1009: Perospero about to shoot Marco with a candy arrow, Carrot and Wanda in their Sulong forms slashing his face, Carrot blaming him for Pedro’s death, Big Mom going back and Marco going after her). Big Mom holding Marco by the neck and Perospero’s retort are chapter only and left out. Agrees with Perospero’s 1021/1006 story. Verifier correction: Marco going after Big Mom is episode only and is cut.',

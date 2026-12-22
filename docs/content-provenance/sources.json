@@ -7982,6 +7982,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2126043",
       "contentSha256": "4c84880b172a0d898f146f191215603e8bbc4a6908bc6ff98cd6d6782f45d254"
     },
+    "en-Charlotte_Galette.json": {
+      "locale": "en",
+      "title": "Charlotte Galette",
+      "revision": 2133111,
+      "revisionDate": "2026-09-20T16:34:02Z",
+      "url": "https://onepiece.fandom.com/wiki/Charlotte_Galette",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2133111",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133111",
+      "contentSha256": "595169943994975437460e899b39a6ef6adf1fc2933e6421e3dd244f2afffced"
+    },
     "en-Charlotte_Katakuri-821.json": {
       "locale": "en",
       "title": "Charlotte Katakuri",

@@ -152,6 +152,87 @@ export const FAKE_CUFFS = {
   },
 } satisfies Dated<Story>
 
+/** Big Mom’s army takes them prisoner: Luffy, Nami. */
+const TAKEN_BY_THE_ARMY = {
+  episode: 811,
+  chapter: 846,
+  value: {
+    title: { it: 'Presi dall’esercito', en: 'Taken by the army' },
+    body: {
+      it: 'Alle porte di Sweet City Rufy non lascia il posto dove ha promesso di aspettare [[sanji|Sanji]], nemmeno con l’esercito di [[charlotte-linlin|Big Mom]] addosso. Il potere di Galette tiene ferma Nami. Rufy si lancia contro [[charlotte-opera|Opera]], ma uno dei figli di Big Mom lo intrappola nel mondo di un libro, e altri due lo prendono a pugni dai due lati. Rufy crolla. Quando l’esercito se ne va con i due prigionieri, si aggrappa al terreno per non farsi spostare, e uno di loro deve pestarlo per portarlo via.',
+      en: 'Outside Sweet City, Luffy will not leave the spot where he promised to wait for [[sanji|Sanji]], even with [[charlotte-linlin|Big Mom]]’s army upon him. Galette’s power holds Nami where she is. Luffy goes for [[charlotte-opera|Opera]], but one of Big Mom’s sons traps him in the world of a book, and two more punch him from both sides. He falls. When the army leaves with its two prisoners, he clings to the ground so as not to be moved, and one of them has to stamp on him to take him away.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Jinbe burns the book that holds them: Luffy, Nami, Jinbe. */
+export const PRISONER_LIBRARY = {
+  episode: 819,
+  chapter: 852,
+  value: {
+    title: { it: 'La biblioteca dei prigionieri', en: 'The Prisoner Library' },
+    body: {
+      it: 'Nella biblioteca dei prigionieri di Whole Cake Island Rufy è pronto a strapparsi le mani pur di uscire dal libro che imprigiona lui e Nami, mentre [[charlotte-opera|Opera]] minaccia di sparare a Nami ogni cinque secondi se non rivela il nascondiglio di una fuggitiva. Jinbe non ha il permesso di stare nel castello, ma entra, chiede scusa e abbatte Opera con un solo colpo. Poi dà fuoco al libro, e i due prigionieri sono liberi. Rufy non si ferma con loro: corre fuori dalla biblioteca.',
+      en: 'In the Prisoner Library on Whole Cake Island, Luffy is ready to tear his own hands off to get out of the book that holds him and Nami, while [[charlotte-opera|Opera]] threatens to shoot Nami every five seconds unless she gives away a fugitive’s hiding place. Jinbe is not allowed in the chateau, but he walks in, apologises and drops Opera with a single blow. Then he sets fire to the book, and the two prisoners are free. Luffy does not stay with them: he rushes out of the library.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Galette binds them on the chateau’s roof: Luffy, Sanji, Reiju. */
+export const HELD_ON_THE_ROOF = {
+  episode: 842,
+  chapter: 871,
+  value: {
+    title: { it: 'Bloccati sul tetto', en: 'Held on the roof' },
+    body: {
+      it: 'Mentre [[caesar-clown|Caesar]] cerca di portare via in volo [[capone-bege|Bege]], Rufy, Sanji e Reiju restano sul tetto a trattenere i Pirati di Big Mom. Rufy ha esaurito il Gear 4, e vengono sopraffatti. Galette blocca tutti e tre dove si trovano, e [[charlotte-smoothie|Smoothie]] e [[charlotte-daifuku|Daifuku]] si fanno avanti. Anche gli altri Vinsmoke sono battuti, e [[charlotte-linlin|Big Mom]] si prepara a giustiziarli tutti.',
+      en: 'While [[caesar-clown|Caesar]] tries to fly [[capone-bege|Bege]] away, Luffy, Sanji and Reiju stay on the roof to hold off the Big Mom Pirates. Luffy’s Gear 4 has run out, and they are overwhelmed. Galette binds the three of them where they stand, and [[charlotte-smoothie|Smoothie]] and [[charlotte-daifuku|Daifuku]] close in. The rest of the Vinsmokes are beaten too, and [[charlotte-linlin|Big Mom]] gets ready to execute them all.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The chateau falls and they get away: Luffy, Sanji, Reiju. */
+export const OUT_OF_THE_CASTLE = {
+  episode: 843,
+  chapter: 872,
+  value: {
+    title: {
+      it: 'Fuori dal castello che crolla',
+      en: 'Out of the falling castle',
+    },
+    body: {
+      it: 'Prima che [[charlotte-linlin|Big Mom]] possa finirli, un’esplosione alla base dello Whole Cake Chateau fa crollare l’intero castello, e i Pirati di Big Mom precipitano con lui. Rufy, Sanji e Reiju sono liberi dai legami. Sanji porta via Rufy, [[caesar-clown|Caesar]] mette in salvo l’alleanza in volo, e i Vinsmoke fuggono con loro. Alle loro spalle il castello che cade si trasforma in una torta morbida.',
+      en: 'Before [[charlotte-linlin|Big Mom]] can finish them, an explosion at the foot of Whole Cake Chateau brings the whole castle down, and the Big Mom Pirates fall with it. Luffy, Sanji and Reiju are free of the bonds. Sanji gets Luffy away, [[caesar-clown|Caesar]] flies the alliance off, and the Vinsmokes escape with them. Behind them the falling castle turns into soft cake.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Big Mom’s homies seize them in Kaido’s castle: Nami, Carrot. */
+export const CAUGHT_BY_HOMIES = {
+  episode: 993,
+  chapter: 985,
+  value: {
+    title: { it: 'Prese', en: 'Caught' },
+    body: {
+      it: 'A Onigashima, Carrot, Nami e [[shinobu|Shinobu]] si staccano dall’alleanza per cercare [[momonosuke|Momonosuke]] nel castello di [[kaido|Kaido]]. [[prometheus|Prometheus]] le avvista, e [[charlotte-linlin|Big Mom]], che rivuole [[zeus|Zeus]] da Nami, le insegue per i corridoi creando nuovi homie al suo passaggio. Scappano, ma gli homie le raggiungono. Carrot e Nami vengono afferrate e tenute strette.',
+      en: 'On Onigashima, Carrot, Nami and [[shinobu|Shinobu]] break away from the alliance to search [[kaido|Kaido]]’s castle for [[momonosuke|Momonosuke]]. [[prometheus|Prometheus]] spots them, and [[charlotte-linlin|Big Mom]], who wants [[zeus|Zeus]] back from Nami, comes after them through the halls, making new homies as she goes. They run, but the homies catch up with them. Carrot and Nami are seized and held fast.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** They break free of the homies: Nami, Carrot. */
+export const FREE_OF_THE_HOMIES = {
+  episode: 996,
+  chapter: 987,
+  value: {
+    title: { it: 'Di nuovo libere', en: 'Free again' },
+    body: {
+      it: 'Carrot e Nami sono ancora nella stretta degli homie di [[charlotte-linlin|Big Mom]], mentre la battaglia di Onigashima infuria nel castello di [[kaido|Kaido]]. Poi colgono il momento e reagiscono insieme: Carrot scarica l’elettro sugli homie e Nami li colpisce con i suoi fulmini. Gli homie mollano la presa, e le due sono di nuovo libere in mezzo alla battaglia.',
+      en: 'Carrot and Nami are still in the grip of [[charlotte-linlin|Big Mom]]’s homies while the battle for Onigashima rages through [[kaido|Kaido]]’s castle. Then they see their chance and strike back together: Carrot sends electro through the homies and Nami hits them with her lightning. The homies let go, and the two of them are free again in the middle of the fighting.',
+    },
+  },
+} satisfies Dated<Story>
+
 /**
  * The dated stories for characters introduced in this saga. Each entry is
  * filed at the first episode by whose end its full account is known.
@@ -670,6 +751,10 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TAKEN_BY_THE_ARMY,
+    PRISONER_LIBRARY,
+    HELD_ON_THE_ROOF,
+    OUT_OF_THE_CASTLE,
     {
       episode: 869,
       chapter: 894,
@@ -1680,6 +1765,8 @@ export const eastBlueChronicles = {
       },
     },
     FIRST_TO_SAY_IT,
+    HELD_ON_THE_ROOF,
+    OUT_OF_THE_CASTLE,
     {
       episode: 866,
       value: {
@@ -1988,6 +2075,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TAKEN_BY_THE_ARMY,
+    PRISONER_LIBRARY,
     {
       episode: 865,
       chapter: 890,
@@ -1999,6 +2088,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    CAUGHT_BY_HOMIES,
+    FREE_OF_THE_HOMIES,
     {
       episode: 1038,
       chapter: 1016,
