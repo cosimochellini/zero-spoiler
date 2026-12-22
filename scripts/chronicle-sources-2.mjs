@@ -58,7 +58,7 @@ const SUMMIT_WAR_CREW_ON_WHITEBEARD = {
 
 export const THRILLER_BARK_COFFIN = {
   source: 'https://onepiece.fandom.com/wiki/Chapter_451',
-  note: 'Chapters 450–451 and episode 344 (Chapter_450: Nami confronts the doctor, the samurai’s blow takes effect a few steps on; Chapter_451: squirrels carry them away in coffins; Episode_344: trapped in a coffin and ferried out). The doctor and the samurai stay unnamed: their records open at chapters 452 and 462. One coffin on television, one each in the manga, so the texts do not count them. Captured step at the same pair, shared by three (#2312).',
+  note: 'Chapters 450–451 and episode 344 (Chapter_450: Nami confronts the doctor, the samurai’s blow takes effect a few steps on; Chapter_451: squirrels carry them away in coffins; Episode_344: trapped in a coffin and ferried out). The doctor and the samurai stay unnamed: their records open at chapters 452 and 462. One coffin on television, one each in the manga, so the text puts each of them in one and does not say whether they share it. Captured step at the same pair, shared by three (#2312).',
 }
 
 export const THRILLER_BARK_OUT_OF_THE_COFFIN = {
@@ -68,7 +68,7 @@ export const THRILLER_BARK_OUT_OF_THE_COFFIN = {
 
 export const THRILLER_BARK_LUFFY_IN_THE_ARMOR = {
   source: 'https://onepiece.fandom.com/wiki/Chapter_452',
-  note: 'Chapter 452 and episode 346 (Chapter_452, Episode_346): Luffy in armor, the General Zombies, the one with Zoro’s attack, the coffin sent to another part of the castle, the spider monkey zombie in Franky’s and Robin’s way. He stays unnamed: his record opens at 349/456. Captured step at the same pair (#2312).',
+  note: 'Chapter 452 and episode 346 (Chapter_452, Episode_346): Luffy in armour, the General Zombies, the one with Zoro’s attack, the coffin sent to another part of the castle, the spider monkey zombie in Franky’s and Robin’s way. He stays unnamed: his record opens at 349/456. Captured step at the same pair (#2312).',
 }
 
 export const THRILLER_BARK_ONE_AT_A_TIME = {

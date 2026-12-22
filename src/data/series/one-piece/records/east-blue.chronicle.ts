@@ -20,8 +20,8 @@ export const TB_COFFIN = {
   value: {
     title: { it: 'In una bara', en: 'Into a coffin' },
     body: {
-      it: 'Nella villa del dottore di Thriller Bark, Nami, Usop e Chopper capiscono da dove vengono gli zombie: sono morti a cui qualcuno ha ridato vita. Il dottore, scoperto, manda contro di loro un samurai zombie che ride come [[brook|Brook]]. I tre corrono verso l’uscita e cadono dopo pochi passi: il samurai li aveva già colpiti. Privi di sensi, finiscono in una bara, e gli zombie li portano fuori dalla villa.',
-      en: 'In the house of Thriller Bark’s doctor, Nami, Usopp and Chopper work out where the zombies come from: they are dead people someone has given life again. The doctor, found out, sends a zombie samurai after them who laughs like [[brook|Brook]]. The three run for the way out and fall within a few steps: the samurai had already struck them. Unconscious, they end up in a coffin, and the zombies carry them out of the house.',
+      it: 'Nella villa del dottore di Thriller Bark, Nami, Usop e Chopper capiscono da dove vengono gli zombie: sono morti a cui qualcuno ha ridato vita. Il dottore, scoperto, manda contro di loro un samurai zombie che ride come [[brook|Brook]]. I tre corrono verso l’uscita e cadono dopo pochi passi: il samurai li aveva già colpiti. Privi di sensi, finiscono ognuno in una bara, e gli zombie li portano fuori dalla villa.',
+      en: 'In the mansion of Thriller Bark’s doctor, Nami, Usopp and Chopper work out where the zombies come from: they are dead people someone has given life again. The doctor, found out, sends a zombie samurai after them who laughs like [[brook|Brook]]. The three run for the way out and fall within a few steps: the samurai had already struck them. Unconscious, each of them ends up in a coffin, and the zombies carry them out of the mansion.',
     },
   },
 } satisfies Dated<Story>
@@ -46,8 +46,8 @@ export const TB_ONE_AT_A_TIME = {
   value: {
     title: { it: 'Spariti uno alla volta', en: 'Gone one at a time' },
     body: {
-      it: 'Nella villa di Thriller Bark, Sanji sparisce dal gruppo senza che nessuno veda come. Poi manca anche Zoro. [[franky|Franky]] e [[nico-robin|Robin]] scoprono dove sono finiti solo quando un enorme zombie, mezzo ragno e mezzo scimmia, li blocca su un ponte: li hanno catturati, e con loro [[monkey-d-luffy|Rufy]]. Franky fa crollare il ponte, e lui e Robin riescono a raggiungere l’altro lato.',
-      en: 'In the mansion on Thriller Bark, Sanji disappears from the group without anyone seeing how. Then Zoro is missing too. [[franky|Franky]] and [[nico-robin|Robin]] only learn where they have gone when a huge zombie, half spider and half monkey, traps them on a bridge: they have been captured, and [[monkey-d-luffy|Luffy]] with them. Franky brings the bridge down, and he and Robin make it to the other side.',
+      it: 'Nella villa di Thriller Bark, Sanji sparisce dal gruppo senza che i compagni vedano come. Poi manca anche Zoro. [[franky|Franky]] e [[nico-robin|Robin]] scoprono dove sono finiti solo quando un enorme zombie, mezzo ragno e mezzo scimmia, li blocca su un ponte: li hanno catturati, e con loro [[monkey-d-luffy|Rufy]]. Franky fa crollare il ponte, e lui e Robin riescono a raggiungere l’altro lato.',
+      en: 'In the mansion on Thriller Bark, Sanji disappears from the group without his crewmates seeing how. Then Zoro is missing too. [[franky|Franky]] and [[nico-robin|Robin]] only learn where they have gone when a huge zombie, half spider and half monkey, traps them on a bridge: they have been captured, and [[monkey-d-luffy|Luffy]] with them. Franky brings the bridge down, and he and Robin make it to the other side.',
     },
   },
 } satisfies Dated<Story>
@@ -649,11 +649,11 @@ export const eastBlueChronicles = {
       value: {
         title: {
           it: 'Un’armatura di troppo',
-          en: 'One suit of armor too many',
+          en: 'One suit of armour too many',
         },
         body: {
           it: 'Nella villa di Thriller Bark Rufy si infila un’armatura. Con lui restano solo [[franky|Franky]] e [[nico-robin|Robin]], e in una sala li circondano i generali zombie, guerrieri che da vivi erano famosi per la loro forza. Uno di loro usa un colpo di [[roronoa-zoro|Zoro]], e per un attimo Rufy crede che sia lui. Gli zombie lo prendono e lo chiudono in una bara, che scivola via verso un’altra parte del castello. Franky e Robin escono dalla sala senza di lui, e un enorme zombie sbarra loro la strada.',
-          en: 'In the mansion on Thriller Bark Luffy puts on a suit of armor. Only [[franky|Franky]] and [[nico-robin|Robin]] are left with him, and in one room the General Zombies surround them, warriors who were famous for their strength when they were alive. One of them uses an attack of [[roronoa-zoro|Zoro]]’s, and for a moment Luffy thinks it is him. The zombies grab him and shut him in a coffin, which slides away to another part of the castle. Franky and Robin get out of the room without him, and a huge zombie blocks their way.',
+          en: 'In the mansion on Thriller Bark Luffy puts on a suit of armour. Only [[franky|Franky]] and [[nico-robin|Robin]] are left with him, and in one room the General Zombies surround them, warriors who were famous for their strength when they were alive. One of them uses an attack of [[roronoa-zoro|Zoro]]’s, and for a moment Luffy thinks it is him. The zombies grab him and shut him in a coffin, which slides away to another part of the castle. Franky and Robin get out of the room without him, and a huge zombie blocks their way.',
         },
       },
     },

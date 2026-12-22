@@ -337,7 +337,7 @@ describe('the stories that tell a capture', () => {
     { owner: 'sanji', en: 'Out of the falling castle', at: [843, 872] },
     {
       owner: 'monkey-d-luffy',
-      en: 'One suit of armor too many',
+      en: 'One suit of armour too many',
       at: [346, 452],
     },
     { owner: 'nami', en: 'Taken by the invisible man', at: [351, 457] },
