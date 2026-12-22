@@ -948,8 +948,8 @@ const links = {
     character: 'kuzan',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Kuzan freezes Jozu after Jozu is distracted by Marco’s injury.',
-      it: 'Kuzan congela Jozu dopo che si è distratto vedendo Marco ferito.',
+      en: 'Aokiji freezes Jozu after Jozu is distracted by Marco’s injury.',
+      it: 'Aokiji congela Jozu dopo che si è distratto vedendo Marco ferito.',
     },
   },
   jozuBlenheim: {

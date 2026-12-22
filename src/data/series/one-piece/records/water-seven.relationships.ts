@@ -102,8 +102,8 @@ const retained = {
     character: 'kuzan',
     type: { en: 'Benefactor', it: 'Benefattore' },
     summary: {
-      en: 'Kuzan freezes a route across the sea so Tonjit can catch up with his tribe.',
-      it: 'Kuzan congela un percorso sul mare per permettere a Tonjit di raggiungere la sua tribù.',
+      en: 'Aokiji freezes a route across the sea so Tonjit can catch up with his tribe.',
+      it: 'Aokiji congela un percorso sul mare per permettere a Tonjit di raggiungere la sua tribù.',
     },
   },
   itomimizuFoxy: {
@@ -1169,16 +1169,16 @@ const retained = {
     character: 'nico-robin',
     type: { en: 'Pirate he confronts', it: 'Piratessa che affronta' },
     summary: {
-      en: 'Kuzan confronts Robin and warns the Straw Hats about her past.',
-      it: 'Kuzan affronta Robin e mette in guardia i Cappello di Paglia sul suo passato.',
+      en: 'Aokiji confronts Robin and warns the Straw Hats about her past.',
+      it: 'Aokiji affronta Robin e mette in guardia i Cappello di Paglia sul suo passato.',
     },
   },
   kuzanLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Opponent he spares', it: 'Avversario che risparmia' },
     summary: {
-      en: 'Kuzan defeats Luffy in their duel but leaves him alive.',
-      it: 'Kuzan sconfigge Rufy nel loro duello ma lo lascia in vita.',
+      en: 'Aokiji defeats Luffy in their duel but leaves him alive.',
+      it: 'Aokiji sconfigge Rufy nel loro duello ma lo lascia in vita.',
     },
   },
   kuzanRobinEscape: {
@@ -1207,8 +1207,8 @@ const retained = {
       it: 'Amico di cui rispetta il desiderio',
     },
     summary: {
-      en: 'Kuzan tells Robin that Saul was his friend and that he let her escape to honor Saul’s wishes.',
-      it: 'Kuzan racconta a Robin che Sauro era suo amico e che l’ha lasciata fuggire per rispettarne il desiderio.',
+      en: 'Aokiji tells Robin that Saul was his friend and that he let her escape to honor Saul’s wishes.',
+      it: 'Aokiji racconta a Robin che Sauro era suo amico e che l’ha lasciata fuggire per rispettarne il desiderio.',
     },
   },
   kuzanRobinCrew: {
@@ -1218,16 +1218,16 @@ const retained = {
       it: 'Sopravvissuta che tiene d’occhio',
     },
     summary: {
-      en: 'Kuzan checks that Robin has found companions she can trust and leaves her with the Straw Hats.',
-      it: 'Kuzan si accerta che Robin abbia trovato compagni di cui fidarsi e la lascia con i Cappello di Paglia.',
+      en: 'Aokiji checks that Robin has found companions she can trust and leaves her with the Straw Hats.',
+      it: 'Aokiji si accerta che Robin abbia trovato compagni di cui fidarsi e la lascia con i Cappello di Paglia.',
     },
   },
   kuzanGarpDebt: {
     character: 'monkey-d-garp',
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
     summary: {
-      en: 'Kuzan says he has known Luffy’s grandfather for a long time.',
-      it: 'Kuzan dice di conoscere da tempo il nonno di Rufy.',
+      en: 'Aokiji says he has known Luffy’s grandfather for a long time.',
+      it: 'Aokiji dice di conoscere da tempo il nonno di Rufy.',
     },
   },
   kuzanAkainu: {
@@ -1336,8 +1336,8 @@ const retained = {
     character: 'kuzan',
     type: { en: 'Friend who freezes him', it: 'Amico che lo congela' },
     summary: {
-      en: 'Kuzan reveals that he and Saul were friends, and that he let Robin escape in deference to Saul.',
-      it: 'Kuzan rivela di essere stato amico di Sauro e di aver lasciato fuggire Robin per rispetto verso di lui.',
+      en: 'Aokiji reveals that he and Saul were friends, and that he let Robin escape in deference to Saul.',
+      it: 'Aokiji rivela di essere stato amico di Sauro e di aver lasciato fuggire Robin per rispetto verso di lui.',
     },
   },
   saulRobinSurvived: {

@@ -166,9 +166,14 @@ export const waterSeven: OnePieceSaga = {
       kind: 'character',
       revealedAtEpisode: 227,
       revealedAtChapter: 321,
-      name: { it: 'Kuzan', en: 'Kuzan' },
-      // His admiral’s name.
-      shortNames: { add: ['Aokiji'] },
+      name: { it: 'Aokiji', en: 'Aokiji' },
+      // His real name, told in the Ohara flashback (ch. 393 p. 19, ep. 276).
+      // The title stays his admiral's name for good (owner, #2342).
+      shortNames: {
+        add: [
+          { episode: 276, chapter: 393, name: { it: 'Kuzan', en: 'Kuzan' } },
+        ],
+      },
       summary: {
         it: 'Un ammiraglio della Marina che arriva pedalando su una bicicletta sul mare ghiacciato, si presenta sbadigliando e congela l’acqua sotto i piedi di chi ha davanti.',
         en: 'A Marine admiral who arrives pedalling a bicycle across a frozen sea, introduces himself mid-yawn, and turns the water under your feet to ice.',
@@ -948,7 +953,10 @@ export const waterSeven: OnePieceSaga = {
           },
         },
       ],
-      epithet: [{ episode: 227, value: { it: 'Aokiji', en: 'Aokiji' } }],
+      epithet: [
+        // Ch 393 p. 19 / ep 276: the vice admiral of the Ohara flashback.
+        { episode: 276, chapter: 393, value: { it: 'Kuzan', en: 'Kuzan' } },
+      ],
       devilFruit: [{ episode: 227, value: ['ice-ice-fruit'] }],
     },
     'yokozuna': {
