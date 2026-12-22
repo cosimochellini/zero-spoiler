@@ -758,6 +758,18 @@ const ROLES: { changes: Change[]; id: string }[] = [
       },
     ],
   },
+  // #2340: a reindeer who assists Kureha at 83/134; he tends Nami at 84/140.
+  {
+    id: 'tony-tony-chopper',
+    changes: [
+      {
+        episode: 84,
+        chapter: 140,
+        from: role('Assistente della dottoressa', 'Doctor’s assistant'),
+        to: role('Medico', 'Doctor'),
+      },
+    ],
+  },
   // #975 part 3: Dressrosa, Whole Cake, Wano and Egghead. Elbaph was audited
   // too: none of its roles changes, so it has no rows.
   {
