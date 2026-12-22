@@ -1880,7 +1880,7 @@ export const CHRONICLE_SOURCES = {
     },
     1120: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1120',
-      note: "Candidate cited both 1119 and 1120; 1119 only has Wapol breaking into the room. The cargo-crate stowaway and the ship's departure, the part the story is actually about, resolves in 1120.",
+      note: 'Chapter 1085 and episode 1119: the wall, Vivi in Wapol’s mouth. Chapter 1086 and episode 1120: stowaways on a ship. The cargo crate is anime only and is left out.',
     },
   },
   'crocodile': {
@@ -2134,7 +2134,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1101': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1101',
-      note: 'Refused entry at 1098; S-Bear’s transport and Atlas dropped by Rokuogan at 1099 (not cut down); Sakazuki’s order, both awakened forms and Sentomaru struck at 1100; Luffy’s Dawn Rocket defeats Lucci, who gets up and finishes Sentomaru, at 1101.',
+      note: 'Refused entry at 1098; S-Bear’s transport and Atlas dropped by Rokuogan at 1099 (not cut down); Sakazuki’s order, both awakened forms and Sentomaru struck at 1100; 1101 adapts chapter 1070: the Dawn Rocket, Lucci up again, Sentomaru passes out, CP0 commands.',
     },
     '1105:1073': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1105',
@@ -2960,7 +2960,7 @@ export const CHRONICLE_SOURCES = {
   'dagama': {
     633: {
       source: 'https://onepiece.fandom.com/wiki/Episode_633',
-      note: "Threshold entry (naming). Ep 633 transcript (t=79554): he is told by name to stop ganging up with other powerhouses in his block; a caption gives Dagama as a tactician of the Prodence Kingdom; he tells the brothers to cut the crap, that they too are here on their country's order since the Flare-Flare Fruit would give any country an advantage in diplomacy, and lists the ill-famed entrants, Suleiman the beheader, the former bounty hunters Abdullah and Jeet, Bellamy the Hyena, Pirate Noble Cavendish and the crazy rookie Bartolomeo, asking whether anyone thinks they are not plotting anything. Orlumbus (named in the same list) is filed only at 636, so the story leaves him out. Ep 632 transcript does not name him (silhouette only). Chapter 704 introduces him (Char Box first). Chapter (#169): 706, the last event: Dagama lists Bartolomeo among the notorious fighters; Bartolomeo’s name is first given in the manga in ch 706 (Bartolomeo: first = Chapter 705 (silhouette); Episode 633 shows his face in silhouette when Dagama mentions him; Chapter 706 introduces Bartolomeo the Cannibal with a bounty of 150,000,000). The two passes said 705 and 706; the later is kept. Raised from 706 to 708: the story names Cavendish, whose record opens at chapter 708.",
+      note: "Threshold entry (naming). Ep 633 transcript (t=79554): he is told by name to stop ganging up with other powerhouses in his block; a caption gives Dagama as a tactician of the Prodence Kingdom; he tells the brothers to cut the crap, that they too are here on their country's order since the Flare-Flare Fruit would give any country an advantage in diplomacy, and lists the ill-famed entrants, Suleiman the beheader, the former bounty hunters Abdullah and Jeet, Bellamy the Hyena, Pirate Noble Cavendish and the crazy rookie Bartolomeo, asking whether anyone thinks they are not plotting anything. Orlumbus (named in the same list) is filed only at 636 and Cavendish at 634, so the story leaves them out. Ep 632 transcript does not name him (silhouette only). Chapter 704 introduces him (Char Box first). Chapter (#169): 706, the last event: Dagama lists Bartolomeo among the notorious fighters; Bartolomeo’s name is first given in the manga in ch 706 (Bartolomeo: first = Chapter 705 (silhouette); Episode 633 shows his face in silhouette when Dagama mentions him; Chapter 706 introduces Bartolomeo the Cannibal with a bounty of 150,000,000). The two passes said 705 and 706; the later is kept. Filed at 706, where Bartolomeo’s record opens. Cavendish (634) is left out.",
     },
     636: {
       source: 'https://onepiece.fandom.com/wiki/Episode_636',
@@ -2996,7 +2996,7 @@ export const CHRONICLE_SOURCES = {
   'abdullah': {
     633: {
       source: 'https://onepiece.fandom.com/wiki/Episode_633',
-      note: 'Threshold entry (naming). Ep 633 transcript (t=79554), Dagama names Abdullah and Jeet as former bounty hunters who bombed a government institution. Episode_633 Characters in Order of Appearance lists Abdullah and Jeet; Char Box first = Chapter 704 / Episode 633. Chapter 704 (adapted p.2-10) names both; the romanized spelling is from Chapter 706 (Char Box note), which does not affect the naming. Chapter (#169): 706, the last event: Dagama moves on to Bartolomeo; Bartolomeo’s name is first given in the manga in ch 706 (Chapter 706 introduces Bartolomeo the Cannibal with a bounty of 150,000,000; Bartolomeo: Episode 633 has him mentioned by Dagama (anime)). The two passes said 705 and 706; the later is kept. Raised from 706 to 708: the story names Cavendish, whose record opens at chapter 708.',
+      note: 'Threshold entry (naming). Ep 633 transcript (t=79554), Dagama names Abdullah and Jeet as former bounty hunters who bombed a government institution. Episode_633 Characters in Order of Appearance lists Abdullah and Jeet; Char Box first = Chapter 704 / Episode 633. Chapter 704 (adapted p.2-10) names both; the romanized spelling is from Chapter 706 (Char Box note), which does not affect the naming. Chapter (#169): 706, the last event: Dagama moves on to Bartolomeo; Bartolomeo’s name is first given in the manga in ch 706 (Chapter 706 introduces Bartolomeo the Cannibal with a bounty of 150,000,000; Bartolomeo: Episode 633 has him mentioned by Dagama (anime)). The two passes said 705 and 706; the later is kept. Filed at 706, where Bartolomeo’s record opens. Cavendish (634) is left out.',
     },
     637: {
       source: 'https://onepiece.fandom.com/wiki/Episode_637',
@@ -3014,7 +3014,7 @@ export const CHRONICLE_SOURCES = {
   'jeet': {
     633: {
       source: 'https://onepiece.fandom.com/wiki/Episode_633',
-      note: 'Threshold entry (naming). Ep 633 transcript (t=79554), Dagama names Abdullah and Jeet as former bounty hunters who bombed a government institution, and later asks whether all these ill-famed people could really have no plan. Episode_633 Characters in Order of Appearance lists Jeet; Char Box first = Chapter 704 / Episode 633. Chapter (#169): 706, the last event: Dagama names Bartolomeo; Bartolomeo’s name is first given in the manga in ch 706 (Chapter 706 introduces Bartolomeo the Cannibal; Jeet/Abdullah bombing: chap=704 ep=633). The two passes said 705 and 706; the later is kept. Raised from 706 to 708: the story names Cavendish, whose record opens at chapter 708.',
+      note: 'Threshold entry (naming). Ep 633 transcript (t=79554), Dagama names Abdullah and Jeet as former bounty hunters who bombed a government institution, and later asks whether all these ill-famed people could really have no plan. Episode_633 Characters in Order of Appearance lists Jeet; Char Box first = Chapter 704 / Episode 633. Chapter (#169): 706, the last event: Dagama names Bartolomeo; Bartolomeo’s name is first given in the manga in ch 706 (Chapter 706 introduces Bartolomeo the Cannibal; Jeet/Abdullah bombing: chap=704 ep=633). The two passes said 705 and 706; the later is kept. Filed at 706, where Bartolomeo’s record opens. Cavendish (634) is left out.',
     },
     637: {
       source: 'https://onepiece.fandom.com/wiki/Episode_637',
@@ -7223,9 +7223,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_667',
       note: 'Chapters 733–735 and episodes 665–667 (Cavendish page Qref c733 ep=665, n:c734, Qref c735 ep=667; Episode_666: asleep, the other self, every fighter cut down, Cavendish asleep again; Episode_667 and Chapter_735: the injured of Block D rushed to the infirmary, Cavendish still asleep). His own side of the end of Block D; Rebecca’s 666/734 tells hers. Added after the independent verifier (#2135).',
     },
-    '633:708': {
+    '634:704': {
       source: 'https://onepiece.fandom.com/wiki/Episode_633',
-      note: 'Threshold entry. Chapter 704 and episode 633 (Episode_633: the famous names gathered for the Mera Mera no Mi, Lucy over the weight limit, the “pirate prince” Cavendish appearing to tell him so; Cavendish page n:debut). His crew, epithets and bounty are dated at 634 and are left out; so are the fainting staff, which the episode summaries place after 633. The scene is in chapter 704; the story sits at his record pair 633/708.',
+      note: 'Threshold entry. Chapter 704 and episode 633 (Episode_633: the famous names gathered for the Mera Mera no Mi, Lucy over the weight limit, the “pirate prince” Cavendish appearing to tell him so; Cavendish page n:debut). Episode 633 ends as he appears; episode 634 has his caption, with crew, epithets and bounty, so the record waits for it. The fainting staff, which the episode summaries place after 633, are left out.',
     },
     '637:708': {
       source: 'https://onepiece.fandom.com/wiki/Episode_637',
@@ -7556,9 +7556,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_271',
       note: 'Shared by Kaku, Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapters 379 and 385 with episodes 266, 267 and 271: CP9 complete after five years, the doriki (Lucci 4,000, Kaku 2,200 above Jabra’s 2,180; Jabra ranked below Kaku in episode 266), the two fruits of unknown power, Jabra’s objection, Fukurou and Kumadori on jealousy, the fruits eaten and disgusting. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. Jabra’s claim that two devils would explode is left out. https://onepiece.fandom.com/wiki/Chapter_385',
     },
-    '296:431': {
+    '296:412': {
       source: 'https://onepiece.fandom.com/wiki/Episode_296',
-      note: 'Chapters 402–412 and episodes 286–296: the tea and the hidden key, Sanji will not kick her, smooth and drained, the floor bubbles, the power explained, the mirages and lightning, Chopper mistaken for Nami, the rain, the cloud’s lightning, key number two. Kalifa’s fruit step has no chapter (episode 293), so it opens at chapter 431 in chapter mode; the story declares 431 so it can tell her power. The technique names are left out. https://onepiece.fandom.com/wiki/Chapter_412',
+      note: 'Chapters 402–412 and episodes 286–296: the tea and the hidden key, Sanji will not kick her, smooth and drained, the floor bubbles, the power explained, the mirages and lightning, Chopper mistaken for Nami, the rain, the cloud’s lightning, key number two. Her fruit is told at 293/408, before the fight ends in chapter 412. The technique names are left out. https://onepiece.fandom.com/wiki/Chapter_412',
     },
     '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },

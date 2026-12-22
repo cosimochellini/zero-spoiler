@@ -219,6 +219,8 @@ export const dressrosa: OnePieceSaga = {
       visual: { art: 'dressrosa-arc', tint: 'flamingo' },
     },
     {
+      // The wiki has her from chapter 704; 706 stays because her log has clauses
+      // that chapter 704 could not be shown to tell (#2306).
       id: 'rebecca',
       kind: 'character',
       revealedAtEpisode: 634,
@@ -289,8 +291,10 @@ export const dressrosa: OnePieceSaga = {
     {
       id: 'cavendish',
       kind: 'character',
-      revealedAtEpisode: 633,
-      revealedAtChapter: 708,
+      // Episode 633 ends as he appears; episode 634 has his caption, with crew,
+      // epithets and bounty, so the record waits for it.
+      revealedAtEpisode: 634,
+      revealedAtChapter: 704,
       name: { it: 'Cavendish', en: 'Cavendish' },
       summary: {
         it: 'Un pirata nella sala d’attesa del colosseo, che avverte Lucy che c’è un limite di peso per l’equipaggiamento.',
@@ -1240,7 +1244,11 @@ export const dressrosa: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 606, value: { it: 'Bambù Demoniaco', en: 'Demon Bamboo' } },
+        {
+          episode: 606,
+          chapter: 680,
+          value: { it: 'Bambù Demoniaco', en: 'Demon Bamboo' },
+        },
       ],
     },
     'momonosuke': {
@@ -1396,7 +1404,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'She has never lost a match in the colosseum, and two other fighters tease her that everyone is waiting to see her beaten. She thanks the newcomer who knocked out Spartan, a gladiator who bullied her for years, and tells him about the statue of a champion nobody in the country remembers. This tournament will be her last, she says: she means to win the Flame-Flame Fruit and kill Doflamingo.',
       },
       status: [
-        { episode: 634, value: 'alive' },
+        { episode: 634, chapter: 706, value: 'alive' },
         // A convict gladiator, locked in the colosseum, in chapter 720
         // (episode 650); free once the ring falls into the port in chapter 744
         // (episode 679) (#2135).
@@ -1438,6 +1446,7 @@ export const dressrosa: OnePieceSaga = {
         },
         {
           episode: 651,
+          chapter: 721,
           value: {
             it: 'La Donna Invitta; La Principessa Fantasma',
             en: 'the Undefeated Woman; the Phantom Princess',
@@ -1481,10 +1490,11 @@ export const dressrosa: OnePieceSaga = {
         it: 'Nel colosseo un viceammiraglio sotto copertura mette fuori combattimento Gambia, uno dei suoi uomini, e Bartolomeo lo stende a sua volta. Quando entra nel ring per il blocco B, l’annunciatore racconta che ha infilzato dei pirati e ha diffuso il video, che ha attaccato dei civili innocenti e che è primo nella classifica dei pirati che la gente vorrebbe veder sparire. Lui alza le braccia e manda tutti all’inferno.',
         en: 'In the colosseum a vice admiral undercover takes out Gambia, one of his men, and Bartolomeo floors the vice admiral in return. As he walks into the ring for Block B, the announcer tells how he skewered pirates and broadcast it, attacked innocent civilians and came first in a ranking of the pirates people most want gone. He raises his arms and tells everyone to go to hell.',
       },
-      status: [{ episode: 635, value: 'alive' }],
+      status: [{ episode: 635, chapter: 706, value: 'alive' }],
       affiliation: [
         {
           episode: 636,
+          chapter: 706,
           factions: ['independent'],
           value: { it: 'Barto Club, capitano', en: 'Barto Club, captain' },
         },
@@ -1498,15 +1508,25 @@ export const dressrosa: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 726, value: { it: 'East Blue', en: 'East Blue' } }],
+      origin: [
+        {
+          episode: 650,
+          chapter: 720,
+          value: { it: 'East Blue', en: 'East Blue' },
+        },
+      ],
       epithet: [
-        { episode: 636, value: { it: 'Il Cannibale', en: 'the Cannibal' } },
+        {
+          episode: 636,
+          chapter: 706,
+          value: { it: 'Il Cannibale', en: 'the Cannibal' },
+        },
       ],
       // His caption names the fruit as he wins Block B (chapter 709, page 16).
       devilFruit: [
         { episode: 638, chapter: 709, value: ['barrier-barrier-fruit'] },
       ],
-      bounty: [{ episode: 636, value: 150_000_000 }],
+      bounty: [{ episode: 636, chapter: 706, value: 150_000_000 }],
     },
     'riku-doldo-iii': {
       relationships: dressrosaRelationships['riku-doldo-iii'],
@@ -1615,7 +1635,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'He is in the waiting room of the Corrida Colosseum, among the fighters entered in the tournament for the Flame-Flame Fruit. Lucy is looking for armour to wear, and what he has picked is too heavy. Cavendish comes up to him and warns him that there is a weight limit on gear.',
       },
       status: [
-        { episode: 633, value: 'alive' },
+        { episode: 634, chapter: 704, value: 'alive' },
         // Episode 669 adapts chapter 737, where Sugar turns him into a toy
         // bound by contract and he is put to work in the underground port.
         { episode: 669, chapter: 737, value: 'captured' },
@@ -1626,7 +1646,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 634,
-          chapter: 708,
+          chapter: 704,
           value: {
             it: 'Pirati Beautiful, capitano',
             en: 'Beautiful Pirates, captain',
@@ -1637,14 +1657,14 @@ export const dressrosa: OnePieceSaga = {
       epithet: [
         {
           episode: 634,
-          chapter: 708,
+          chapter: 704,
           value: {
             it: 'Il Principe Pirata; Cavallo Bianco',
             en: 'the Pirate Prince; White Horse',
           },
         },
       ],
-      bounty: [{ episode: 634, value: 280_000_000 }],
+      bounty: [{ episode: 634, chapter: 704, value: 280_000_000 }],
     },
     'sai': {
       relationships: dressrosaRelationships.sai,

@@ -730,14 +730,15 @@ export const alabastaChronicles = {
     },
     {
       episode: 1120,
+      chapter: 1086,
       value: {
         title: {
           it: 'Fuori dai denti di Wapol',
           en: "Out through Wapol's teeth",
         },
         body: {
-          it: "La notizia della sorte di suo padre non l'ha ancora raggiunta quando CP0 le spiega, con calma assoluta, che intendono venderla come proprietà a un Nobile Mondiale anche lei. Poi il muro accanto a lei semplicemente si apre: [[wapol|Wapol]], in fuga dal proprio stesso panico, l'ha masticato da parte a parte. Bibi si libera attraverso il buco nelle sue fauci prima che gli agenti possano reagire, e i due attraversano insieme la Terra Santa nascosti dentro una cassa da carico, una principessa in fuga che deve la propria salvezza proprio all'uomo che un tempo vide [[monkey-d-luffy|Rufy]] scacciare dal suo stesso regno.",
-          en: 'Word of her father’s fate has not yet reached her when CP0 explains, quite calmly, that they mean to sell her off as property to some World Noble too. Then the wall beside her simply comes apart: [[wapol|Wapol]], fleeing in a panic of his own, has chewed straight through the stone. Vivi slips free through the hole in his jaws before the agents can react, and the two of them cross the Holy Land hidden together inside a cargo crate, a fugitive princess owing her escape to the very man she once watched [[monkey-d-luffy|Luffy]] drive out of his own kingdom.',
+          it: 'La notizia della sorte di suo padre non l’ha ancora raggiunta quando CP0 le spiega, con calma assoluta, che intendono venderla come proprietà a un Nobile Mondiale anche lei. Poi il muro accanto a lei semplicemente si apre: [[wapol|Wapol]], in fuga dal proprio stesso panico, l’ha masticato da parte a parte. Bibi gli salta in bocca prima che gli agenti possano reagire, e i due scappano insieme. Lasciano Mary Geoise da clandestini su una nave, e la principessa in fuga deve la propria salvezza proprio all’uomo che un tempo vide [[monkey-d-luffy|Rufy]] scacciare dal suo stesso regno.',
+          en: 'Word of her father’s fate has not yet reached her when CP0 explains, quite calmly, that they mean to sell her off as property to some World Noble too. Then the wall beside her simply comes apart: [[wapol|Wapol]], fleeing in a panic of his own, has chewed straight through the stone. Vivi jumps into his mouth before the agents can react, and the two of them run. They leave Mary Geoise as stowaways on a ship, and the princess on the run owes her escape to the very man she once watched [[monkey-d-luffy|Luffy]] drive out of his own kingdom.',
         },
       },
     },
