@@ -7252,6 +7252,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018476",
       "contentSha256": "93ea1d5949e7c172c39c6d63db54f1b5855a0c55486ad5c4d321585f4e47b282"
     },
+    "en-Chapter_922.json": {
+      "locale": "en",
+      "title": "Chapter 922",
+      "revision": 2018478,
+      "revisionDate": "2024-08-14T04:49:19Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_922",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2018478",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018478",
+      "contentSha256": "e3f00c3bd98a9a94d9a0338aea27ce60b4f6edb75623b0d274bd38965eccedc8"
+    },
     "en-Chapter_923.json": {
       "locale": "en",
       "title": "Chapter 923",
@@ -15072,6 +15082,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2097303",
       "contentSha256": "1055f8046cbb4f67bdb61cfc7e0b20c892d87a464c2ce1cee48805f3f3679200"
     },
+    "en-Episode_913.json": {
+      "locale": "en",
+      "title": "Episode 913",
+      "revision": 2096843,
+      "revisionDate": "2026-01-13T15:15:41Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_913",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2096843",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2096843",
+      "contentSha256": "b7cabca8139aa52f38aeedba4288b546e84952170e8412073fb6fc0d1046daca"
+    },
     "en-Episode_914.json": {
       "locale": "en",
       "title": "Episode 914",
@@ -15081,6 +15101,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2096844",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2096844",
       "contentSha256": "634451e5f0e0d686e5e28ac041d3a97fca54f41800f44862bf0fdecb84bd20f3"
+    },
+    "en-Episode_915.json": {
+      "locale": "en",
+      "title": "Episode 915",
+      "revision": 2096845,
+      "revisionDate": "2026-01-13T15:21:45Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_915",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2096845",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2096845",
+      "contentSha256": "5afdf8ce8bdba429b0b132a8cfdc7b4900c7b476e3959f70029b733fd3a0dd1b"
     },
     "en-Episode_916.json": {
       "locale": "en",
@@ -17151,6 +17181,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2094130",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2094130",
       "contentSha256": "d0e5df3b32e73654f9fbeeeb612d4fe4a7e25b93577df3410a39914059fda11e"
+    },
+    "en-Mori_Mori_no_Mi.json": {
+      "locale": "en",
+      "title": "Mori Mori no Mi",
+      "revision": 2127866,
+      "revisionDate": "2026-07-30T17:32:14Z",
+      "url": "https://onepiece.fandom.com/wiki/Mori_Mori_no_Mi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2127866",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127866",
+      "contentSha256": "667977f3d16652f23a5d4f8300dfbe0faffffe24aa6721ef82cb4cb298dbc7ae"
     },
     "en-Morley-821.json": {
       "locale": "en",

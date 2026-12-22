@@ -169,8 +169,8 @@ const links = {
     character: 'jack',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Ashura cuts Jack across the chest when he invades Kuri.',
-      it: 'Ashura ferisce Jack al petto quando invade Kuri.',
+      en: 'Ashura cuts Jack across the chest when Jack confronts him in Okobore Town.',
+      it: 'Ashura ferisce Jack al petto quando Jack lo affronta a Okobore.',
     },
   },
   ashuraKin: {

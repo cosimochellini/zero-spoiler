@@ -2048,8 +2048,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.ryokugyu,
       role: { it: 'Ammiraglio della Marina', en: 'Marine admiral' },
       log: {
-        it: 'È uno degli ammiragli. Sakazuki lo ha mandato a cercare Fujitora e a cacciarlo da Mary Geoise, ma lui non ha voglia di combattere e gli fa compagnia mentre Fujitora mangia. Dice di non aver mangiato nulla da tre anni, ma che mangerebbe se lo imboccasse una signorina.',
-        en: 'He is one of the admirals. Sakazuki sent him to find Fujitora and drive him out of Mary Geoise, but he does not want to fight him and sits with him while Fujitora eats. He says he himself has not eaten anything in three years, but that he would eat if a young lady fed him.',
+        it: 'È uno degli ammiragli. Sakazuki lo ha mandato a cercare Fujitora e a cacciarlo da Mary Geoise, ma lui non ha voglia di combattere e gli fa compagnia mentre Fujitora mangia. Dice di non aver mangiato nulla da tre anni.',
+        en: 'He is one of the admirals. Sakazuki sent him to find Fujitora and drive him out of Mary Geoise, but he does not want to fight him and sits with him while Fujitora eats. He says he himself has not eaten anything in three years.',
       },
       status: [{ episode: 882, value: 'alive' }],
       affiliation: [

@@ -6246,7 +6246,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1083:1056': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1083',
-      note: 'Chapter 1056 and episode 1083 (Carrot page Qref c1056 p4-5 ep=1083; Chapter_1056 and Episode_1083: the dukes staying in Wano to serve Momonosuke, the Mokomo Dukedom entrusted to Carrot, her protest that others are stronger, Pedro’s will). The pair of her role and affiliation steps. Left out: Wanda backing her, which her relationship card tells (Wanda page Qref chap=1056 ep=1083; Episode_1083’s anime notes: Wanda speaks to her of Pedro’s will), and the Musketeers backing her, chapter only.',
+      note: 'Chapter 1056 and episode 1083 (Carrot page Qref c1056 p4-5 ep=1083; Chapter_1056 and Episode_1083: the dukes staying in Wano to serve Momonosuke, the Mokomo Dukedom entrusted to Carrot, her protest that others are stronger, Pedro’s will). The pair of her role and affiliation steps. Left out: Wanda backing her, which her relationship card tells (Wanda page Qref chap=1056 ep=1083; Episode_1083’s anime notes: Wanda speaks to her of Pedro’s will), and the Musketeers backing her (Shishilian page Qref chap=1056 ep=1083).',
     },
   },
   'wanda': {
@@ -6290,7 +6290,7 @@ export const CHRONICLE_SOURCES = {
     },
     '912:921': {
       source: 'https://onepiece.fandom.com/wiki/Episode_912',
-      note: 'Chapter 921 and episode 912 (Chapter_921 and Episode_912: the thieves robbing the food Luffy gave out, Jack arriving, their leader wounding him, the duel, the storm clouds, Kaido in person ordering him to find Luffy). The leader stays unnamed: Ashura Doji’s epithet and affiliation open at chapter 930. Kaido’s dragon form (his fruit step is 1014/999) and Kaido being drunk are left out.',
+      note: 'Chapter 921 and episode 912 (Chapter_921 and Episode_912: the thieves robbing the food Luffy gave out, Jack arriving, their leader wounding him, the duel, the storm clouds, Kaido in person ordering him to find Luffy). The leader stays unnamed: Ashura Doji’s epithet and affiliation open at chapter 924. Kaido’s dragon form (his fruit step is 1014/999) and Kaido being drunk are left out.',
     },
     '1003:991': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1003',
@@ -6406,7 +6406,7 @@ export const CHRONICLE_SOURCES = {
   'ryokugyu': {
     '882:905': {
       source: 'https://onepiece.fandom.com/wiki/Episode_882',
-      note: 'Threshold entry. Chapter 905 and episode 882 (Chapter_905 and Episode_882: the royals arriving, Fujitora eating beside Ryokugyu, Sakazuki’s order to throw him out ignored, the talk about the Seven Warlords). His hidden features (episode only) and his three-year fast are left out of the story.',
+      note: 'Threshold entry. Chapter 905 and episode 882 (Chapter_905 and Episode_882: the royals arriving, Fujitora eating beside Ryokugyu, Sakazuki’s order to throw him out ignored, the talk about the Seven Warlords). His hidden features (episode only) and his three-year fast (Mori_Mori_no_Mi and Aramaki pages, Qref chap=905 p14-15 ep=882) are left out of the story.',
     },
     '1081:1054': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1081',
