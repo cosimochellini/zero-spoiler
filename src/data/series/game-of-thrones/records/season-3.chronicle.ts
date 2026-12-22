@@ -1482,6 +1482,26 @@ export const season3Chronicles = {
         en: 'Axell Florent, the queen’s uncle and castellan of Dragonstone, arrested [[davos-seaworth|Davos]], newly returned, for plotting to kill [[melisandre|Melisandre]], and later threw his own brother [[alester-florent|Alester]] into Davos’s cell. Now he takes Davos up to the king, and takes the torch with him, leaving Alester in the dark. In private he tells Davos that he has seen [[stannis-baratheon|Stannis]]’s victory in the flames: if Davos does not help make him Hand, Axell will see Davos killed. Before the king, Axell lays out his plan to attack the island of a lord who has bent the knee to Joffrey. Davos calls it a folly, and Stannis sends Axell out in a rage.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    inBooks(
+      [57, 321],
+      { it: 'Domande su Val', en: 'Asking for Val' },
+      {
+        it: 'Ser Axell Florent, zio della regina [[selyse-baratheon|Selyse]], è arrivato a Castello Nero con la regina. Chiede al Lord Comandante [[jon-snow|Jon Snow]] di vedere [[val|Val]], e Jon intuisce che Axell sa che lei se n’è andata. Al banchetto nuziale di [[alys-karstark|Alys Karstark]] e [[sigorn|Sigorn]], Axell insiste di nuovo perché Jon gli dica dove si trova Val, perché vuole sposarla. Jon trova l’idea ridicola.',
+        en: 'Ser Axell Florent, Queen [[selyse-baratheon|Selyse]]’s uncle, has come to Castle Black with the queen. He asks Lord Commander [[jon-snow|Jon Snow]] to see [[val|Val]], and Jon guesses that Axell knows she is gone. At the wedding feast of [[alys-karstark|Alys Karstark]] and [[sigorn|Sigorn]], Axell presses Jon again to tell him where Val is, for Axell means to marry her. Jon scoffs at the idea.',
+      },
+    ),
+    inBooks(
+      [57, 341],
+      {
+        it: 'Una sposa da oltre la Barriera',
+        en: 'A bride from beyond the Wall',
+      },
+      {
+        it: 'La regina [[selyse-baratheon|Selyse]] veste [[gerrick-kingsblood|Gerrick Kingsblood]] con gli abiti del marito e sostiene che sia il Re dei Bruti, della stirpe di Raymun Barbarossa. Ser Axell Florent, Primo Cavaliere della regina, presenta Gerrick alla corte come membro di Casa Barbarossa e Re dei Bruti. La regina promette in sposa le tre figlie di Gerrick ad Axell e a due degli uomini della regina, ser Brus Buckler e ser Malegorn di Redpool.',
+        en: 'Queen [[selyse-baratheon|Selyse]] dresses [[gerrick-kingsblood|Gerrick Kingsblood]] in her husband’s clothes and holds that he is King of the Wildlings, of the line of Raymun Redbeard. Ser Axell Florent, the queen’s Hand, presents Gerrick to the court as of House Redbeard, King of the Wildlings. The queen betroths Gerrick’s three daughters to Axell and to two of her queen’s men, Ser Brus Buckler and Ser Malegorn of Redpool.',
+      },
+    ),
   ],
   'alester-florent': [
     inBooks(
@@ -1624,6 +1644,23 @@ export const season3Chronicles = {
         en: '[[stannis-baratheon|Stannis]] wants the wildlings to fight for him against the Boltons, and sends [[jon-snow|Jon Snow]] to persuade Mance to bend the knee in exchange for freedom and land. Mance refuses: in the eyes of his people, kneeling would be an unforgivable weakness. Since he will not fight for Stannis, he is sentenced to burn. On the night of the execution Mance stands before Stannis, and though he cannot bend the knee, he wishes the king luck in the wars to come. [[melisandre|Melisandre]] lights the pyre. As Mance begins to scream, an arrow shot by Jon pierces his chest, and he dies before the flames do their worst.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    inBooks(
+      [52, 282],
+      { it: 'La gabbia', en: 'The cage' },
+      {
+        it: 'A Castello Nero [[melisandre|Melisandre]] brucia Mance Rayder come disertore dei Guardiani della notte, in una gabbia di legno della Foresta Stregata, nonostante [[jon-snow|Jon]] abbia supplicato [[stannis-baratheon|Stannis]] di risparmiarlo. Alla vista della gabbia il coraggio abbandona Mance, che va incontro alla morte implorando pietà, negando di essere un re e urlando alla stregoneria. Jon ordina ai suoi arcieri di colpire Mance con le frecce, una fine degna di un uomo dei Guardiani della notte. Con Mance, Melisandre brucia anche il Corno di Joramun.',
+        en: 'At Castle Black, [[melisandre|Melisandre]] burns Mance Rayder as a deserter of the Night’s Watch, in a cage of wood from the haunted forest, despite [[jon-snow|Jon]]’s pleas to [[stannis-baratheon|Stannis]] to spare him. At the sight of the cage Mance’s courage fails. He goes to his death begging for mercy, denying that he is a king and shrieking of witchcraft. Jon orders his archers to shoot Mance, a fitting end for a man of the Night’s Watch. Melisandre burns the Horn of Joramun with him.',
+      },
+    ),
+    inBooks(
+      [55, 303],
+      { it: 'Vivo sotto un incantesimo', en: 'Alive under a glamour' },
+      {
+        it: 'Mance Rayder è vivo. L’uomo che si aggira per Castello Nero come il [[lord-of-bones|Lord delle Ossa]], con le ossa addosso e un rubino al polso, è Mance, nascosto da un incantesimo di [[melisandre|Melisandre]], e l’uomo bruciato nella gabbia era il Lord delle Ossa. Melisandre ha chiesto a Mance di andare a prendere la ragazza che ha visto nel fuoco su un cavallo morente, e Mance pensa che sia a ovest del Lago Lungo. Nelle sue stanze Melisandre scioglie l’incantesimo davanti a [[jon-snow|Jon]], e gli dice che Mance gli riporterà la sorella.',
+        en: 'Mance Rayder is alive. The man who goes about Castle Black as the [[lord-of-bones|Lord of Bones]], wearing his bones and a ruby on his wrist, is Mance under a glamour cast by [[melisandre|Melisandre]], and the man burned in the cage was the Lord of Bones. Melisandre has asked Mance to fetch the girl she has seen in her fires on a dying horse, and he guesses she is west of the Long Lake. In her chambers Melisandre lifts the glamour before [[jon-snow|Jon]], and tells him that Mance will bring back his sister.',
+      },
+    ),
   ],
   'tormund': [
     inBooks(
@@ -1729,6 +1766,79 @@ export const season3Chronicles = {
       {
         it: 'Tormund e [[jon-snow|Jon Snow]] tornano alla Barriera con le poche migliaia di bruti sopravvissuti ad Aspra Dimora. Davanti al cancello di Castello Nero [[alliser-thorne|Alliser Thorne]] esita per un momento di tensione, poi dà l’ordine di aprirlo. Migliaia di bruti attraversano la Barriera ed entrano a Castello Nero, tra cui molte donne e bambini e perfino un gigante, sotto gli sguardi ostili di molti uomini dei Guardiani della notte.',
         en: 'Tormund and [[jon-snow|Jon Snow]] come back to the Wall with the few thousand wildlings who survived Hardhome. Before the gate of Castle Black [[alliser-thorne|Alliser Thorne]] hesitates for a tense moment, then gives the order to open it. Thousands of wildlings come through the Wall into Castle Black, many women and children among them and even a giant, while many men of the Night’s Watch glare at them.',
+      },
+    ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [52, 341],
+      { it: 'La presa di Castello Nero', en: 'Taking Castle Black' },
+      {
+        it: '[[eddison-tollett|Edd]] porta Tormund e i bruti a Castello Nero proprio mentre gli uomini di [[alliser-thorne|Alliser Thorne]] stanno per fare irruzione dove si trova [[davos-seaworth|Davos]]. Tormund abbatte l’unico confratello che combatte; quando un arciere colpisce il gigante, il gigante sbatte l’arciere contro un muro, e gli altri si arrendono. Tormund disarma [[olly|Olly]], che gli si scaglia contro con una spada. Edd accompagna Tormund dal corpo di [[jon-snow|Jon]], e Tormund dice a bassa voce che i suoi uomini raccoglieranno la legna per le pire. È nella stanza quando [[melisandre|Melisandre]] tenta di riportare in vita Jon, ed è il primo ad andarsene.',
+        en: '[[eddison-tollett|Edd]] brings Tormund and the wildlings to Castle Black just as [[alliser-thorne|Alliser Thorne]]’s men are about to break in on [[davos-seaworth|Davos]]. Tormund cuts down the one brother who fights; when an archer shoots the giant, the giant smashes him against a wall, and the rest surrender. Tormund disarms [[olly|Olly]], who rushes at him with a sword. Edd takes Tormund to see [[jon-snow|Jon]]’s body, and Tormund says quietly that his men will gather wood for the pyres. He is in the room when [[melisandre|Melisandre]] tries to revive Jon, and is the first to leave.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Non un dio', en: 'Not a god' },
+      {
+        it: 'Tormund è nel cortile tra il popolo libero e i confratelli quando [[davos-seaworth|Davos]] accompagna fuori dalle sue stanze [[jon-snow|Jon]], vivo. Tormund dice a Jon che i bruti lo credono un dio, scherza in modo volgare dicendo di sapere che non è così, e abbraccia Jon così forte da fargli male alle ferite. Più tardi, tra la folla, Tormund assiste all’impiccagione dei quattro ammutinati.',
+        en: 'Tormund is in the yard among the free folk and the brothers when [[davos-seaworth|Davos]] brings [[jon-snow|Jon]] out of his chambers, alive. Tormund tells Jon that the wildlings think he is a god, jokes crudely that he knows otherwise, and hugs him so hard that Jon’s wounds hurt. Later Tormund watches from the crowd as Jon hangs the four mutineers.',
+      },
+    ),
+    onScreen(
+      [54, 341],
+      { it: 'Duemila combattenti', en: 'Two thousand fighters' },
+      {
+        it: 'Tormund guarda [[sansa-stark|Sansa]] arrivare a Castello Nero con [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]], e non riesce a staccare gli occhi da Brienne. A cena, [[jon-snow|Jon]] legge una lettera di [[ramsay-snow|Ramsay]], che minaccia di massacrare i bruti di Castello Nero. Tormund smette di mangiare per ascoltare. Sansa dice che Ramsay ha circa cinquemila uomini; delle migliaia di bruti salvati ad Aspra Dimora, dice Tormund a Jon, solo duemila possono combattere.',
+        en: 'Tormund watches [[sansa-stark|Sansa]] arrive at Castle Black with [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]], and cannot stop staring at Brienne. At supper, [[jon-snow|Jon]] reads a letter from [[ramsay-snow|Ramsay]], who threatens to slaughter the wildlings at Castle Black. Tormund stops eating to listen. Sansa says that Ramsay has some five thousand men; of the thousands saved at Hardhome, Tormund tells Jon, only two thousand can fight.',
+      },
+    ),
+    onScreen(
+      [57, 341],
+      { it: 'Codardi o popolo libero', en: 'Cowards or free folk' },
+      {
+        it: 'Tormund è al fianco di [[jon-snow|Jon]] quando Jon chiede agli anziani dei bruti di combattere i Bolton, che altrimenti verrebbero a cercare il popolo libero stabilito nel Dono. Quando gli anziani obiettano che combattere non faceva parte dell’accordo, Tormund ricorda che Jon è morto per loro, e dice che se non sono disposti a fare lo stesso per Jon sono dei codardi. Il gigante si alza e si schiera con Jon, e gli anziani accettano. Poi Tormund assicura a Jon che il popolo libero mantiene la parola.',
+        en: 'Tormund stands with [[jon-snow|Jon]] as Jon asks the wildling elders to fight the Boltons, who would otherwise come for the free folk settled in the Gift. When the elders say that fighting was never part of the bargain, Tormund reminds them that Jon died for them, and calls them cowards if they will not do the same for him. The giant stands and pledges himself to Jon, and the elders agree. Afterwards Tormund assures Jon that the free folk keep their word.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Il re sbagliato', en: 'The wrong king' },
+      {
+        it: 'Prima della battaglia, Tormund mette in guardia [[jon-snow|Jon]] dalla cavalleria di [[ramsay-snow|Ramsay]]. Fuori dalla tenda, Tormund e [[davos-seaworth|Davos]] parlano di [[mance-rayder|Mance]] e di [[stannis-baratheon|Stannis]], i re in cui hanno creduto. In battaglia Tormund salva Jon da un soldato dei Bolton e lotta per sfondare il muro di scudi dei Bolton. Quando arrivano i cavalieri della Valle, Tormund uccide [[smalljon-umber|Smalljon Umber]] azzannandogli la gola, poi segue Jon e il gigante dentro Grande Inverno.',
+        en: 'Before the battle, Tormund warns [[jon-snow|Jon]] of [[ramsay-snow|Ramsay]]’s cavalry. Outside the tent he and [[davos-seaworth|Davos]] talk of [[mance-rayder|Mance]] and [[stannis-baratheon|Stannis]], the kings they believed in. In the battle Tormund saves Jon from a Bolton soldier and fights to break the Bolton shield wall. When the knights of the Vale arrive, he kills [[smalljon-umber|Smalljon Umber]], biting out his throat, and then follows Jon and the giant into Winterfell.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Invitati, non invasori', en: 'Invited, not invaders' },
+      {
+        it: 'Nella sala grande di Grande Inverno, lord [[yohn-royce|Yohn Royce]] si oppone all’alleanza tra i cavalieri della Valle e gli invasori bruti. Tormund risponde che il popolo libero è stato invitato. [[jon-snow|Jon]] ricorda ai lord che i bruti hanno combattuto al fianco degli uomini del Nord e dei cavalieri della Valle, e hanno vinto. Dopo il discorso della giovane [[lyanna-mormont|Lyanna Mormont]], i lord acclamano Jon Re del Nord.',
+        en: 'In the great hall of Winterfell, Lord [[yohn-royce|Yohn Royce]] speaks against allying the knights of the Vale with wildling invaders. Tormund answers that the free folk were invited. [[jon-snow|Jon]] reminds the lords that the free folk fought beside the northmen and the knights of the Vale, and won. After the young [[lyanna-mormont|Lyanna Mormont]]’s speech, the lords hail Jon as King in the North.',
+      },
+    ),
+    inBooks(
+      [58, 325],
+      { it: 'Patti a Castello Nero', en: 'Terms at Castle Black' },
+      {
+        it: 'Tormund raggiunge un accordo con [[jon-snow|Jon]] per il popolo libero che lo segue, circa quattromila persone. Potranno passare la Barriera, anche i giganti e i mammut, anche se i mammut dovranno fare il giro lungo, dal Forte Orientale. In cambio dovranno lasciare a Castello Nero cento ragazzi in ostaggio e cedere i loro beni per pagare il cibo. Il popolo libero presidierà i castelli abbandonati lungo la Barriera. Poi Jon deve convincere dell’accordo la regina e i lord del Nord.',
+        en: 'Tormund comes to terms with [[jon-snow|Jon]] for the free folk who follow him, some four thousand. They may pass the Wall, giants and mammoths too, though the mammoths must go the long way round by Eastwatch. In return they must leave a hundred boys as hostages at Castle Black and give up their valuables to pay for food. The free folk will hold the abandoned castles along the Wall. Jon then has to win the queen and the northern lords to the bargain.',
+      },
+    ),
+    inBooks(
+      [58, 330],
+      { it: 'I bracciali d’oro', en: 'The gold arm bands' },
+      {
+        it: 'Tormund guida più di tremila bruti del popolo libero attraverso la Barriera a Castello Nero, ed è il primo a cedere i suoi bracciali d’oro. [[jon-snow|Jon]] gli dice che può tenerli, ma Tormund rifiuta: nessuno dirà che ha fatto cedere i beni alla sua gente tenendosi i propri. Tormund consegna anche suo figlio tra i cento ostaggi, e Jon prende il ragazzo al proprio servizio. Tormund racconta a Jon che il corno bruciato da [[melisandre|Melisandre]] non era il vero Corno di Joramun. Nella retroguardia cammina un warg con il suo cinghiale, e [[ghost-direwolf|Spettro]] ringhia alla bestia.',
+        en: 'Tormund leads more than three thousand free folk through the Wall at Castle Black, and is the first to give up his gold arm bands. [[jon-snow|Jon]] says Tormund may keep them, but Tormund refuses: no one will say that he made his people give up their wealth and kept his own. Tormund gives his own son as one of the hundred hostages, and Jon takes the boy into his service. Tormund tells Jon that the horn [[melisandre|Melisandre]] burned was not the true Horn of Joramun. In the rear guard a warg walks with his boar, and [[ghost-direwolf|Ghost]] bristles at it.',
+      },
+    ),
+    inBooks(
+      [57, 341],
+      { it: 'Al comando per Aspra Dimora', en: 'Command for Hardhome' },
+      {
+        it: 'Tormund prepara con [[jon-snow|Jon]] il soccorso al popolo libero bloccato ad Aspra Dimora; Jon vuole guidarlo di persona. Poi arriva una lettera di [[ramsay-snow|Ramsay]], e Jon cambia i suoi piani. Sentita la lettera, Tormund accetta di guidare lui la spedizione ad Aspra Dimora, mentre Jon andrà a Grande Inverno a far rispondere Ramsay delle sue parole. Quando Jon chiede chi cavalcherà con lui, i bruti nella sala rispondono con un boato.',
+        en: 'Tormund plans the rescue of the free folk stranded at Hardhome with [[jon-snow|Jon]], who means to lead it himself. Then a letter comes from [[ramsay-snow|Ramsay]], and Jon changes his plans. Having heard the letter, Tormund agrees to lead the ranging to Hardhome himself, while Jon goes to Winterfell to make Ramsay answer for his words. When Jon asks who will ride with him, the free folk in the hall roar their support.',
       },
     ),
   ],
@@ -1841,6 +1951,31 @@ export const season3Chronicles = {
       {
         it: 'Val è nella tenda di [[mance-rayder|Mance Rayder]], con la sorella [[dalla|Dalla]], moglie del re e incinta, quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Mance presenta a Jon i suoi compagni, Val compresa, e l’amante di lei, il giovane razziatore [[jarl|Jarl]]. Mance chiama Jarl l’ultimo cucciolo di Val. Poi il re resta solo con Jon per chiedergli perché ha lasciato i Guardiani della notte.',
         en: 'Val is in [[mance-rayder|Mance Rayder]]’s tent with her sister [[dalla|Dalla]], the king’s pregnant wife, when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Mance introduces his companions to Jon, Val among them, and her lover, the young raider [[jarl|Jarl]]. Mance calls Jarl her latest pet. Then the king stays alone with Jon, to ask him why he left the Night’s Watch.',
+      },
+    ),
+    // The sixth stage, the Wall (#1973).
+    inBooks(
+      [56, 311],
+      { it: 'Mandata da Tormund', en: 'Sent to Tormund' },
+      {
+        it: '[[jon-snow|Jon]] libera Val e la manda a nord, nella Foresta Stregata, su un cavallo mezzo cieco, a cercare [[tormund|Tormund]] e a offrire a lui e alla sua gente rifugio a sud della Barriera. Prima che parta, Jon le spiega che il suo amante [[jarl|Jarl]] è stato ucciso dalla Barriera, non da Jon. Val racconta a Jon di aver dato al figlio di [[gilly|Gilly]] il nome da latte di Mostro, e gli consiglia di tenere il bambino lontano da [[melisandre|Melisandre]]. Promette di tornare la prima notte di luna piena.',
+        en: '[[jon-snow|Jon]] frees Val and sends her north into the haunted forest on a half-blind garron, to find [[tormund|Tormund]] and offer him and his people shelter south of the Wall. Before she goes, Jon tells Val that her lover [[jarl|Jarl]] was killed by the Wall, not by Jon. Val tells Jon that she has given [[gilly|Gilly]]’s son the milk name Monster, and warns him to keep the boy away from [[melisandre|Melisandre]]. She promises to return on the first night of the full moon.',
+      },
+    ),
+    inBooks(
+      [58, 325],
+      { it: 'Di ritorno con il popolo libero', en: 'Back with the free folk' },
+      {
+        it: 'Val ritrova [[tormund|Tormund]] e la sua gente, che molti esploratori esperti non erano riusciti a trovare, e torna con loro a Castello Nero. [[jon-snow|Jon]] la sposta dalla Torre del Re, ora occupata dalla regina [[selyse-baratheon|Selyse]], all’ultimo piano della Torre di Hardin, sorvegliata dal gigante [[wun-weg-wun-dar-wun|Wun Wun]]. Davanti alla regina e alla principessa [[shireen-baratheon|Shireen]], Val si inginocchia, ma quando Selyse si aspetta che i bruti si inginocchino a [[stannis-baratheon|Stannis]], Val le risponde che il popolo libero non lo fa. Val vede il morbo grigio sul viso di Shireen e avverte Jon che la bambina non è pulita e andrebbe uccisa; Jon è grato che gli uomini della regina non l’abbiano sentita.',
+        en: 'Val finds [[tormund|Tormund]] and his people where many seasoned rangers have failed, and comes back with them to Castle Black. [[jon-snow|Jon]] moves her from the King’s Tower, now claimed by Queen [[selyse-baratheon|Selyse]], to the top floor of Hardin’s Tower, which the giant [[wun-weg-wun-dar-wun|Wun Wun]] guards. Before the queen and Princess [[shireen-baratheon|Shireen]], Val kneels, but when Selyse expects the wildlings to kneel to [[stannis-baratheon|Stannis]], Val tells her that the free folk do not. Val sees the greyscale on Shireen’s face and warns Jon that the child is unclean and should be killed; Jon is grateful that the queen’s men do not hear.',
+      },
+    ),
+    inBooks(
+      [57, 341],
+      { it: 'Promessa a un cavaliere', en: 'Promised to a knight' },
+      {
+        it: 'Una lettera di [[ramsay-snow|Ramsay]] a [[jon-snow|Jon]] reclama anche Val, insieme alla regina e a [[melisandre|Melisandre]]. La regina [[selyse-baratheon|Selyse]] decide che Val sposerà ser [[patrek-of-kings-mountain|Patrek]], un cavaliere invaghito di lei. Jon spiega che tra il popolo libero un uomo deve rapire la propria sposa per dimostrare la sua forza. Poco dopo il gigante [[wun-weg-wun-dar-wun|Wun Wun]], che sorveglia la torre di Val, uccide ser Patrek alla Torre di Hardin.',
+        en: 'A letter from [[ramsay-snow|Ramsay]] to [[jon-snow|Jon]] demands Val among those Ramsay wants sent to him, with the queen and [[melisandre|Melisandre]]. Queen [[selyse-baratheon|Selyse]] decides that Val shall marry Ser [[patrek-of-kings-mountain|Patrek]], a knight who is taken with her. Jon explains that a man of the free folk must steal his bride to prove his strength. Soon after, the giant [[wun-weg-wun-dar-wun|Wun Wun]], who guards Val’s tower, kills Ser Patrek at Hardin’s Tower.',
       },
     ),
   ],

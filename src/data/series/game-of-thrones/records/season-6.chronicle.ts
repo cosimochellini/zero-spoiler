@@ -26,6 +26,20 @@ import { inBooks, onScreen } from './media'
  * Epilogue (344). A character's chronicle opens at its own gate, so
  * Unella's book stories sit at 51, her episode gate, and Robert Strong's
  * first at 50 / 337.
+ *
+ * The Wall's cast (#1973) follows. Its book stories tell the Jon chapters
+ * and Melisandre I of the Dance, and each sits at the Wall's step rule
+ * (#1947): the first season-6 episode whose "In the books" list names the
+ * chapter and at which every record the story links is open, so 55 for
+ * Jon VII (307) and 57 for Jon XIII (341); otherwise
+ * 51 + ⌊10 × (chapter − 272) ÷ 73⌋, so 57 for Jon IX (316), whose only
+ * listing episode, 52, comes before Wun Wun opens. A show story sits at
+ * 344 unless its scene is listed: Jon XIII (341) for the giant at the gate
+ * in 52, Ramsay's letter in 54 and the wildling volunteers in 57, Jon VII
+ * (307) for the war council in 55. A story that links Lyanna Mormont, whose
+ * record opens at 344, stays at 344. The six new records (Wun Wun,
+ * Leathers, Alys Karstark, Sigorn, Patrek and Gerrick) are the books'
+ * alone, and each chronicle opens at its own gate.
  */
 export const season6Chronicles = {
   // King’s Landing (#1972).
@@ -102,6 +116,91 @@ export const season6Chronicles = {
       {
         it: 'Il lord reggente, [[kevan-lannister|Kevan]], comunica al concilio ristretto che [[cersei-lannister|Cersei]] ha scelto il processo per combattimento, con ser Robert come campione. [[randyll-tarly|Randyll Tarly]] fa una smorfia, e [[mace-tyrell|Mace Tyrell]] chiede chi sia ser Robert e da dove venga. Kevan ricorda che ser [[meryn-trant|Meryn Trant]] dice di non aver mai visto ser Robert mangiare né bere, e che ser [[boros-blount|Boros Blount]] sostiene di non averlo mai visto usare la latrina. Kevan ha i suoi sospetti, ma insiste che ser Robert deve vincere: se Cersei perde, anche il diritto di re [[tommen-baratheon|Tommen]] al trono viene messo in dubbio.',
         en: 'The Lord Regent, [[kevan-lannister|Kevan]], tells the small council that [[cersei-lannister|Cersei]] has chosen trial by combat, with Ser Robert as her champion. [[randyll-tarly|Randyll Tarly]] grimaces, and [[mace-tyrell|Mace Tyrell]] asks who Ser Robert is and where he came from. Kevan recalls that Ser [[meryn-trant|Meryn Trant]] says he has never seen Ser Robert eat or drink, and that Ser [[boros-blount|Boros Blount]] claims never to have seen the knight use the privy. Kevan has his own suspicions, but insists that Ser Robert must win: if Cersei loses, King [[tommen-baratheon|Tommen]]’s claim to the throne is in doubt too.',
+      },
+    ),
+  ],
+  // The Wall (#1973).
+  'wun-weg-wun-dar-wun': [
+    inBooks(
+      [56, 311],
+      { it: 'Un gigante a Castello Nero', en: 'A giant at Castle Black' },
+      {
+        it: 'Wun Weg Wun Dar Wun è un gigante trovato con un gruppo di bruti nel boschetto di alberi-diga oltre la Barriera, quando [[jon-snow|Jon]] vi porta le nuove reclute a pronunciare i voti. La recluta [[leathers|Leathers]] parla con il gigante nell’Antica Lingua ed evita lo scontro, e il gruppo torna con loro a Castello Nero. Leathers chiama il gigante Wun Wun. Jon parla con Wun Wun appena può, con l’aiuto di Leathers, per imparare qualcosa sui giganti e sulle loro storie.',
+        en: 'Wun Weg Wun Dar Wun is a giant found with a band of wildlings in the weirwood grove beyond the Wall, when [[jon-snow|Jon]] brings new recruits there to say their vows. The recruit [[leathers|Leathers]] talks with the giant in the Old Tongue and keeps it from a fight, and the band comes back to Castle Black with them. Leathers calls the giant Wun Wun. Jon speaks with Wun Wun as often as he can, with Leathers’s help, to learn about giants and their stories.',
+      },
+    ),
+    inBooks(
+      [57, 316],
+      { it: 'In ginocchio davanti alla regina', en: 'Kneeling to the queen' },
+      {
+        it: 'Quando la regina [[selyse-baratheon|Selyse]] arriva a Castello Nero, Wun Wun si inginocchia davanti a lei e alla principessa [[shireen-baratheon|Shireen]], che resta affascinata dal gigante. Il gigante dice qualche parola gentile, ma la storpia, perché sta appena imparando la lingua comune. Quando il giullare saltella via e cade in un cumulo di neve, Wun Wun ride forte, e uno dei cavalieri della regina sguaina la spada. [[jon-snow|Jon]] avverte il cavaliere di non sguainare mai la spada contro un gigante protetto dal diritto dell’ospite. Prima di Castello Nero Wun Wun non aveva mai assaggiato il vino, e gli piace.',
+        en: 'When Queen [[selyse-baratheon|Selyse]] comes to Castle Black, Wun Wun kneels before her and Princess [[shireen-baratheon|Shireen]], who is fascinated by the giant. He speaks a few kind words, but mangles them, for he is only learning the Common Tongue. When the fool hops away and falls into a snowdrift, Wun Wun laughs loudly, and one of the queen’s knights draws his sword. [[jon-snow|Jon]] warns the knight never to draw against a giant protected by guest right. Wun Wun has never tasted wine before Castle Black, and he likes it.',
+      },
+    ),
+    inBooks(
+      [57, 341],
+      { it: 'Il cavaliere alla torre', en: 'The knight at the tower' },
+      {
+        it: 'Wun Wun dorme nell’ingresso della Torre di Hardin e fa la guardia a [[val|Val]], che vive all’ultimo piano. Dopo che [[jon-snow|Jon]] ha ricevuto una lettera di [[ramsay-snow|Ramsay]], il gigante ruggisce e un uomo urla. Jon accorre e trova Wun Wun sanguinante, che sbatte contro il muro della torre il corpo di ser [[patrek-of-kings-mountain|Patrek]], dopo avergli strappato il braccio della spada. Mentre Jon cerca di calmare il gigante e la gente accorsa, alcuni confratelli dei Guardiani pugnalano Jon.',
+        en: 'Wun Wun sleeps in the entry hall of Hardin’s Tower and guards [[val|Val]], who lives at the top. After [[jon-snow|Jon]] receives a letter from [[ramsay-snow|Ramsay]], the giant roars and a man screams. Jon arrives to find Wun Wun bleeding and smashing Ser [[patrek-of-kings-mountain|Patrek]]’s body against the tower wall, after tearing off the knight’s sword arm. While Jon tries to calm the giant and the people who come running, brothers of the Watch stab Jon.',
+      },
+    ),
+  ],
+  'leathers': [
+    inBooks(
+      [56, 311],
+      { it: 'Maestro d’armi', en: 'Master-at-arms' },
+      {
+        it: 'Leathers è un bruto dell’esercito sconfitto di [[mance-rayder|Mance Rayder]], uno dei sessantatré che il Lord Comandante [[jon-snow|Jon Snow]] porta da Città della Talpa a Castello Nero. Con Jax, è il primo di loro a unirsi ai Guardiani della notte, e pronuncia i voti nel boschetto di alberi-diga oltre la Barriera. Lì calma un gruppo di bruti parlando con il loro gigante nell’Antica Lingua. Jon nomina Leathers maestro d’armi di Castello Nero, nonostante le obiezioni del capo degli attendenti, [[bowen-marsh|Bowen Marsh]]. Leathers fa da interprete tra Jon e il gigante.',
+        en: 'Leathers is a wildling of [[mance-rayder|Mance Rayder]]’s broken host, one of the sixty-three that Lord Commander [[jon-snow|Jon Snow]] brings to Castle Black from Mole’s Town. With Jax, Leathers is the first of them to join the Night’s Watch, and swears his vows at the weirwood grove beyond the Wall. There he calms a band of wildlings by talking to their giant in the Old Tongue. Jon makes Leathers master-at-arms of Castle Black, over the objections of the head of the stewards, [[bowen-marsh|Bowen Marsh]]. Leathers translates between Jon and the giant.',
+      },
+    ),
+  ],
+  'alys-karstark': [
+    inBooks(
+      [57, 321],
+      { it: 'Oltre il fossato in fiamme', en: 'Over the burning ditch' },
+      {
+        it: 'Alys Karstark, figlia di [[rickard-karstark|Rickard Karstark]], è fuggita a Castello Nero su un cavallo morente. Il prozio [[arnolf-karstark|Arnolf]] vuole darla in sposa al proprio figlio e prendersi Karhold, e Alys avverte il Lord Comandante [[jon-snow|Jon Snow]] che i Karstark sono d’accordo con [[roose-bolton|Roose Bolton]] contro [[stannis-baratheon|Stannis]]. Quando il parente che la insegue arriva alla Barriera, Jon lo fa rinchiudere in una cella di ghiaccio. Jon fa sposare Alys a [[sigorn|Sigorn]], il Magnar di Thenn: con i duecento Thenn di Sigorn, Alys spera di tenere Karhold. [[melisandre|Melisandre]] celebra il rito, e Alys e Sigorn saltano insieme un fossato in fiamme.',
+        en: 'Alys Karstark, the daughter of [[rickard-karstark|Rickard Karstark]], has fled to Castle Black on a dying horse. Her great-uncle [[arnolf-karstark|Arnolf]] means to marry her to his son and take Karhold, and she warns Lord Commander [[jon-snow|Jon Snow]] that the Karstarks are in league with [[roose-bolton|Roose Bolton]] against [[stannis-baratheon|Stannis]]. When the kinsman who follows her reaches the Wall, Jon locks him in an ice cell. Jon has Alys marry [[sigorn|Sigorn]], the Magnar of Thenn, whose two hundred Thenns may help her hold Karhold. [[melisandre|Melisandre]] performs the rite, and Alys and Sigorn leap together over a burning ditch.',
+      },
+    ),
+  ],
+  'sigorn': [
+    inBooks(
+      [57, 321],
+      { it: 'Una moglie da Karhold', en: 'A wife from Karhold' },
+      {
+        it: 'Sigorn, nuovo Magnar di Thenn dopo la morte del padre [[styr|Styr]], è restio a unirsi ai Guardiani della notte. Il Lord Comandante [[jon-snow|Jon Snow]] gli fa sposare [[alys-karstark|Alys Karstark]], erede di Karhold mentre il fratello di lei è prigioniero, e nasce così una nuova casata. [[melisandre|Melisandre]] celebra il rito a Castello Nero, e Sigorn salta un fossato in fiamme insieme alla sposa. Al banchetto all’inizio Sigorn non vuole ballare, ma dopo molto vino speziato raggiunge Alys, e Jon nota che il feroce Magnar è tenero con la moglie.',
+        en: 'Sigorn, the new Magnar of Thenn since the death of his father, [[styr|Styr]], has been reluctant to join the Night’s Watch. Lord Commander [[jon-snow|Jon Snow]] weds him to [[alys-karstark|Alys Karstark]], heir to Karhold while her brother is a captive, and so founds a new house. [[melisandre|Melisandre]] performs the rite at Castle Black, and Sigorn leaps across a burning ditch with his bride. At the feast Sigorn will not dance at first, but after much mulled wine he joins Alys, and Jon sees that the fierce Magnar is tender with his wife.',
+      },
+    ),
+  ],
+  'patrek-of-kings-mountain': [
+    inBooks(
+      [57, 321],
+      { it: 'Un partito migliore', en: 'A better match' },
+      {
+        it: 'Ser Patrek della Montagna del Re ha perso le sue terre nel sud da quando [[stannis-baratheon|Stannis]] è salpato per la Barriera. Cavaliere al servizio della regina [[selyse-baratheon|Selyse]], la scorta a Castello Nero, dove ha già sguainato la spada contro il gigante [[wun-weg-wun-dar-wun|Wun Wun]]. Alle nozze di [[alys-karstark|Alys Karstark]] e [[sigorn|Sigorn]], Patrek è furioso: pensa che sarebbe stato per Alys un marito migliore del Magnar. È ostile verso l’attendente Satin, ed è invaghito di [[val|Val]].',
+        en: 'Ser Patrek of King’s Mountain has lost his lands in the south since [[stannis-baratheon|Stannis]] sailed for the Wall. A knight of Queen [[selyse-baratheon|Selyse]]’s, he escorts her to Castle Black, where he has already drawn his sword on the giant [[wun-weg-wun-dar-wun|Wun Wun]]. At the wedding of [[alys-karstark|Alys Karstark]] and [[sigorn|Sigorn]], Patrek is angry, thinking he would have made Alys a better husband than the Magnar. He is hostile towards the steward Satin, and he is taken with [[val|Val]].',
+      },
+    ),
+    inBooks(
+      [57, 341],
+      { it: 'Ai piedi della torre', en: 'At the foot of the tower' },
+      {
+        it: 'La regina [[selyse-baratheon|Selyse]] decide che ser Patrek sposerà [[val|Val]]. Il Lord Comandante [[jon-snow|Jon Snow]] spiega che tra il popolo libero un uomo deve rapire la propria sposa e dimostrare la sua forza. Poco dopo Patrek viene ucciso alla Torre di Hardin, dove vive Val, dal gigante [[wun-weg-wun-dar-wun|Wun Wun]] che la sorveglia: il gigante strappa al cavaliere il braccio della spada e ne sbatte il corpo contro la torre.',
+        en: 'Queen [[selyse-baratheon|Selyse]] decides that Ser Patrek shall marry [[val|Val]]. Lord Commander [[jon-snow|Jon Snow]] explains that among the free folk a man must steal his wife and prove his strength. Soon after, Patrek is killed at Hardin’s Tower, where Val is staying, by the giant [[wun-weg-wun-dar-wun|Wun Wun]] who guards it: the giant tears off the knight’s sword arm and smashes his body against the tower.',
+      },
+    ),
+  ],
+  'gerrick-kingsblood': [
+    inBooks(
+      [57, 341],
+      { it: 'Re dei Bruti', en: 'King of the Wildlings' },
+      {
+        it: 'Gerrick ha attraversato la Barriera con il popolo libero di [[tormund|Tormund]], consegnando come ostaggio il figlio dai capelli rossi. Quando presta giuramento porta con sé le tre figlie, e il Lord Comandante [[jon-snow|Jon Snow]] accetta di presentarle alla regina [[selyse-baratheon|Selyse]]. La regina veste Gerrick con abiti del marito, [[stannis-baratheon|Stannis]], e lo acclama Re dei Bruti, discendente in linea maschile ininterrotta da Raymun Barbarossa, e ser [[axell-florent|Axell Florent]] lo presenta con questo titolo. Selyse promette in sposa le figlie di Gerrick ad Axell e a due uomini della regina. Tormund dubita di quella discendenza.',
+        en: 'Gerrick has come through the Wall with [[tormund|Tormund]]’s free folk, giving up his red-haired son as one of the hostages. When Gerrick swears his oath, he brings his three daughters, and Lord Commander [[jon-snow|Jon Snow]] agrees to present them to Queen [[selyse-baratheon|Selyse]]. The queen dresses Gerrick in clothes of her husband, [[stannis-baratheon|Stannis]], and hails him King of the Wildlings, of the unbroken male line of Raymun Redbeard, and Ser [[axell-florent|Axell Florent]] presents him so. Selyse betroths Gerrick’s daughters to Axell and two queen’s men. Tormund doubts the claim.',
       },
     ),
   ],
