@@ -1,0 +1,86 @@
+// @vitest-environment node
+import { spawnSync } from 'node:child_process'
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import path from 'node:path'
+import process from 'node:process'
+import { afterAll, beforeAll, describe, expect, it } from 'vitest'
+
+import manifest from '../package.json' with { type: 'json' }
+
+// A Git hook (the pre-push test run) exports GIT_DIR and friends, and Git would
+// then answer for this repository.
+const env = Object.fromEntries(
+  Object.entries(process.env).filter(([name]) => !name.startsWith('GIT_')),
+)
+const base = mkdtempSync(path.join(tmpdir(), 'prepare-'))
+const bin = path.join(base, 'bin')
+const checkout = path.join(base, 'checkout')
+const linked = path.join(base, 'linked')
+const plain = path.join(base, 'plain')
+
+function git(...arguments_) {
+  const child = spawnSync('git', ['-C', checkout, ...arguments_], {
+    encoding: 'utf8',
+    env,
+  })
+  expect(child.status, child.stderr).toBe(0)
+}
+
+/**
+ * Runs the `prepare` script with a stand-in for lefthook.
+ * @param {string} cwd The folder `npm ci` would run in.
+ * @param {Record<string, string>} extra Variables on top of the environment.
+ * @returns {{ status: number | null, output: string }} How the script ended.
+ */
+function prepare(cwd, extra = {}) {
+  const child = spawnSync('/bin/sh', ['-c', manifest.scripts.prepare], {
+    cwd,
+    encoding: 'utf8',
+    env: { ...env, PATH: `${bin}${path.delimiter}${env.PATH}`, ...extra },
+  })
+  return { status: child.status, output: child.stdout + child.stderr }
+}
+
+const installed = { status: 0, output: 'lefthook install\n' }
+const skipped = { status: 0, output: '' }
+
+beforeAll(() => {
+  for (const folder of [bin, checkout, plain]) {
+    mkdirSync(folder)
+  }
+  writeFileSync(path.join(bin, 'lefthook'), '#!/bin/sh\necho "lefthook $*"\n', {
+    mode: 0o755,
+  })
+  git('init', '--quiet')
+  git('config', 'user.name', 't')
+  git('config', 'user.email', 't@example.com')
+  git('config', 'commit.gpgsign', 'false')
+  git('commit', '--quiet', '--allow-empty', '--no-verify', '--message=first')
+  git('worktree', 'add', '--quiet', '--detach', linked)
+})
+
+afterAll(() => {
+  rmSync(base, { recursive: true })
+})
+
+describe('the prepare script', () => {
+  it('installs the hooks from the main checkout', () => {
+    expect(prepare(checkout)).toStrictEqual(installed)
+  })
+
+  it('leaves the shared hooks alone in a linked worktree', () => {
+    expect(prepare(linked)).toStrictEqual(skipped)
+  })
+
+  it('is not misled by the GIT_DIR of a hook', () => {
+    const GIT_DIR = path.join(checkout, '.git')
+
+    expect(prepare(linked, { GIT_DIR })).toStrictEqual(skipped)
+  })
+
+  it('does not fail an install outside a repository or without git', () => {
+    expect(prepare(plain)).toStrictEqual(skipped)
+    expect(prepare(checkout, { PATH: bin })).toStrictEqual(skipped)
+  })
+})

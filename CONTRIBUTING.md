@@ -11,6 +11,12 @@ TypeScript 7 each arrive as the optional package of your platform.
 pinned one, once:
 `npm i -g npm@$(node -p "require('./package.json').packageManager.split('@')[1]")`.
 
+The `prepare` script installs the Git hooks of `lefthook.yml`, but only from the
+main checkout. Every linked worktree (`git worktree add`) shares that checkout's
+`.git/hooks`, and a hook installed from a worktree points at that worktree's
+`node_modules`. In a worktree `.git` is a file, not a directory, so `prepare`
+does nothing there; do not run `lefthook install` in one by hand.
+
 Agent shells: a Claude Code hook (`scripts/nvm-env.sh`) puts the `.nvmrc` Node
 first on PATH when it finds `$NVM_DIR/nvm.sh` (default `~/.nvm`). Homebrew's nvm
 keeps `nvm.sh` outside `NVM_DIR`, so link it in once:
