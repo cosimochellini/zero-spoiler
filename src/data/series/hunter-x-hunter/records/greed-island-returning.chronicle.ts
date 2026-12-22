@@ -172,7 +172,7 @@ export const greedIslandReturningChronicles = {
       episode: 75,
       chapter: 185,
       value: {
-        title: { it: 'Fuori dal gioco', en: 'Outside the game' },
+        title: { it: 'Tre carte da scegliere', en: 'Three cards to choose' },
         body: {
           it: 'Dopo la vittoria al quiz di [[gon-freecss|Gon]], Killua usa una carta per raggiungere la città del castello e permettere agli altri di seguirlo. Quando il gioco è completo, aiuta Gon a scegliere le tre carte da portare fuori. [[biscuit-krueger|Biscuit]] prende la gemma che cercava. Killua saluta la maestra e accompagna Gon verso il giocatore che potrebbe essere [[ging-freecss|Ging]].',
           en: 'After [[gon-freecss|Gon]] wins the quiz, Killua uses a card to reach the castle’s town so the others can follow. Once the game is complete, he helps Gon choose the three cards to take outside. [[biscuit-krueger|Biscuit]] takes the jewel she was looking for. Killua says goodbye to their teacher and accompanies Gon to the player who might be [[ging-freecss|Ging]].',

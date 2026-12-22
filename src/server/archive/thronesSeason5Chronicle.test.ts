@@ -289,7 +289,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 44,
     chapter: 262,
-    title: 'Word from Dragonstone',
+    title: 'News from Dragonstone',
   },
   {
     id: 'margaery-tyrell',

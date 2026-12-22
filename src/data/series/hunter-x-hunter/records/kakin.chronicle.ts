@@ -409,7 +409,10 @@ export const kakinChronicles = {
   'giuliano': [
     told(
       372,
-      { it: 'Il libro di Tyson', en: 'Tyson’s book' },
+      {
+        it: 'Le creature sulle spalle',
+        en: 'The creatures on their shoulders',
+      },
       {
         it: '[[tyson-hui-guo-rou|Tyson]] chiede alle sue guardie cosa pensino del suo libro. [[izunavi|Izunabi]] ammette di non averlo ancora letto, mentre Giuliano mente e dice che gli è piaciuto. Poi Giuliano chiede a Izunabi cosa sia la piccola creatura che hanno sulle spalle. Izunabi non lo sa, ma non la crede una minaccia. Giuliano nota che la creatura non c’è sulla spalla di [[orau|Orau]], e ne deduce che faccia una distinzione.',
         en: '[[tyson-hui-guo-rou|Tyson]] asks her guards what they thought of her book. [[izunavi|Izunavi]] admits that he has not read it yet, while Giuliano lies and says that he enjoyed it. Then Giuliano asks Izunavi about the small creature resting on their shoulders. Izunavi does not know, but does not think it is a threat. Giuliano points out that the creature is not on [[orau|Orau]], so it must draw some line.',
@@ -1969,7 +1972,7 @@ export const kakinChronicles = {
     ),
     told(
       372,
-      { it: 'In custodia', en: 'Taken into custody' },
+      { it: 'Presa in custodia', en: 'Taken into custody' },
       {
         it: 'Dopo la morte di [[barrigen|Barrigen]], due guardie di [[zhang-lei-hui-guo-rou|Chowrai]] accusano Loberry dell’omicidio e la bloccano. Chiedono alla Corte Suprema di accusare anche la regina [[seiko-hui-guo-rou|Seiko]] di aver tramato contro [[woble-hui-guo-rou|Woble]], ma il giudice rifiuta e manda solo un investigatore a sorvegliare la regina per 72 ore. Loberry viene presa in custodia dall’esercito. Usa il Nen senza saperlo: un risveglio provocato dall’abilità dell’assassino nascosto, che l’aveva usata come ospite a sua insaputa.',
         en: 'After [[barrigen|Barrigen]]’s death, two of [[zhang-lei-hui-guo-rou|Zhang Lei]]’s guards accuse Loberry of the murder and restrain her. They ask the Supreme Court to charge Queen [[seiko-hui-guo-rou|Seiko]] as well for plotting against [[woble-hui-guo-rou|Woble]], but the judge refuses and only sends an investigator to watch the queen for 72 hours. Loberry is taken into custody by the royal army. She uses Nen without knowing it: an awakening caused by the hidden assassin’s ability, which had used her as its host without her knowing.',
@@ -3255,7 +3258,7 @@ export const kakinChronicles = {
   'coventoba': [
     told(
       374,
-      { it: 'La prima moneta', en: 'The first coin' },
+      { it: 'Una moneta dal nulla', en: 'A coin from nowhere' },
       {
         it: 'Mentre [[zhang-lei-hui-guo-rou|Chowrai]] fa colazione, sente qualcosa cadere dietro di sé: una piccola moneta. Le due guardie presenti dicono che è caduta dal nulla. Coventoba, un soldato di [[benjamin-hui-guo-rou|Benjamin]] assegnato al principe, la raccoglie e gliela porge, senza dire che è caduta dalla bocca della bestia di Nen di Chowrai, né che un’altra era caduta il giorno prima. Sulla moneta ci sono un fiore e il numero uno.',
         en: 'As [[zhang-lei-hui-guo-rou|Zhang Lei]] eats breakfast, he hears something fall behind him: a small coin. The two guards present say that it dropped out of nowhere. Coventoba, one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers posted with the prince, picks it up and hands it to him, without saying that it fell from the mouth of Zhang Lei’s Nen beast, or that another one fell the day before. The coin bears a flower and the number one.',

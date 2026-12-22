@@ -587,7 +587,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 12,
     chapter: 84,
-    title: 'Thirty ships',
+    title: 'An old pirate friend',
   },
   {
     id: 'davos-seaworth',
@@ -657,7 +657,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 11,
     chapter: 74,
-    title: 'The red comet',
+    title: 'The old maester’s duty',
   },
   {
     id: 'matthos-seaworth',
@@ -1436,7 +1436,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 18,
     chapter: 138,
-    title: 'The postern gate',
+    title: 'Out of Harrenhal',
   },
   {
     id: 'gendry',
@@ -3807,7 +3807,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 20,
     chapter: 140,
-    title: 'The parley',
+    title: 'Until sunset',
   },
   {
     id: 'mikken',

@@ -846,7 +846,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [12, 84],
-      { it: 'Trenta navi', en: 'Thirty ships' },
+      { it: 'Un vecchio amico pirata', en: 'An old pirate friend' },
       {
         it: 'Su una spiaggia, Davos e il figlio Matthos incontrano il pirata [[salladhor-saan|Salladhor Saan]], vecchio amico di Davos. Davos gli promette oro e gloria se seguirà [[stannis-baratheon|Stannis]], un comandante provato e l’uomo più onorevole dei Sette Regni. Salladhor vuole anche la regina [[cersei-lannister|Cersei]], e Davos non può prometterla. Alla fine il pirata accetta di salpare con le sue trenta navi. Matthos esorta il padre a imparare a leggere per conoscere i testi del Signore della Luce, ma Davos preferisce avere fede in Stannis. A Stannis dice di conoscere Salladhor da trent’anni, e di non essersi mai fidato di lui.',
         en: 'On a beach, Davos and his son Matthos meet the pirate [[salladhor-saan|Salladhor Saan]], his old friend. Davos promises him gold and glory if he follows [[stannis-baratheon|Stannis]], a proven commander and the most honorable man in the Seven Kingdoms. Salladhor also wants Queen [[cersei-lannister|Cersei]], and Davos cannot promise her. In the end the pirate agrees to sail with his thirty ships. Matthos urges his father to learn to read so he can know the Lord of Light’s holy books, but Davos would rather put his faith in Stannis. He tells Stannis he has known Salladhor for thirty years and never trusted him.',
@@ -1044,7 +1044,7 @@ export const season2Chronicles = {
     ),
     inBooks(
       [11, 74],
-      { it: 'La cometa rossa', en: 'The red comet' },
+      { it: 'Il dovere del vecchio maestro', en: 'The old maester’s duty' },
       {
         it: 'Dal suo balcone il vecchio maestro di Roccia del Drago guarda la cometa rossa, e mostra alla piccola principessa Shireen il corvo bianco che annuncia la fine dell’estate. [[davos-seaworth|Davos]] è tornato senza alleati. Cressen consiglia a [[stannis-baratheon|Stannis]] di allearsi con [[renly-baratheon|Renly]] o con [[robb-stark|Robb Stark]], ma la regina Selyse dice che [[melisandre|Melisandre]] ha visto Renly morto nelle fiamme, e Stannis lo congeda. Cressen decide di avvelenare la sacerdotessa. Al banchetto Stannis affida i suoi compiti a un altro maestro. Cressen lascia cadere il veleno nella coppa di Davos e propone a Melisandre di brindare al suo dio. Lei beve, e muore lui.',
         en: 'From his balcony the old maester of Dragonstone watches the red comet, and shows little Princess Shireen the white raven that announces the end of summer. [[davos-seaworth|Davos]] has come back without allies. Cressen advises [[stannis-baratheon|Stannis]] to ally with [[renly-baratheon|Renly]] or [[robb-stark|Robb Stark]], but Queen Selyse says that [[melisandre|Melisandre]] has seen Renly dead in the flames, and Stannis sends him away. Cressen resolves to poison the priestess. At the feast Stannis gives his duties to another maester. Cressen drops the poison into Davos’s cup and proposes to Melisandre that they drink to her god. She drinks, and he is the one who dies.',
@@ -1832,7 +1832,7 @@ export const season2Chronicles = {
     ),
     inBooks(
       [44, 262],
-      { it: 'Notizie da Roccia del Drago', en: 'Word from Dragonstone' },
+      { it: 'Notizie da Roccia del Drago', en: 'News from Dragonstone' },
       {
         it: 'Roccia del Drago è caduta, e [[cersei-lannister|Cersei]] porta di persona la notizia a Margaery: durante l’assalto il fratello di Margaery, [[loras-tyrell|Loras]], è stato colpito dall’olio bollente versato dalle mura, e sta morendo. Cersei descrive a Margaery la sorte di Loras. Margaery, sconvolta, ordina a Cersei di uscire dai suoi appartamenti. Margaery continua a spingere [[tommen-baratheon|Tommen]] a partecipare alle udienze di corte, come il re racconta alla madre a cena.',
         en: 'Dragonstone has fallen, and [[cersei-lannister|Cersei]] brings the news to Margaery herself: during the assault Margaery’s brother [[loras-tyrell|Loras]] had boiling oil poured on him from the walls, and he lies dying. Cersei describes Loras’s fate to Margaery. Margaery, appalled, orders Cersei out of her rooms. Margaery keeps urging [[tommen-baratheon|Tommen]] to attend court, as the king tells his mother at dinner.',

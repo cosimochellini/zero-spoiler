@@ -278,7 +278,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 33,
     chapter: 210,
-    title: 'A third judge',
+    title: 'The third judge',
   },
   {
     id: 'tywin-lannister',
@@ -425,7 +425,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 32,
     chapter: 202,
-    title: 'Left-handed',
+    title: 'The sparring partner',
   },
   {
     id: 'bronn',
@@ -2014,7 +2014,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 38,
     chapter: 216,
-    title: 'The king’s papers',
+    title: 'A girl for the Dreadfort',
   },
   {
     id: 'ramsay-snow',
@@ -2056,7 +2056,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 32,
     chapter: 284,
-    title: 'Jealousy',
+    title: 'The hunt in the woods',
   },
   {
     id: 'myranda',

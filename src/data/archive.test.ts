@@ -749,6 +749,7 @@ const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
       'shalnark',
       'shizuku',
     ],
+    '71:169::Winning at dodgeball': ['gon-freecss', 'tsezguerra'],
     '148:376:chapter:The trial': ['camilla-hui-guo-rou', 'cleapatro'],
     '148:379:chapter:The witness': ['cashew', 'luini'],
   },
@@ -766,6 +767,7 @@ const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
     '8:51::The wooden sword': ['arya-stark', 'syrio-forel'],
     '9:63:chapter:The battle on the Green Fork': ['bronn', 'tyrion-lannister'],
     '10:68::The heads on the walls': ['joffrey-baratheon', 'sansa-stark'],
+    '18:138:chapter:Out of Harrenhal': ['arya-stark', 'gendry'],
     '20:137:episode:The empty vault': ['malakho', 'xaro-xhoan-daxos'],
     '29:195:episode:The Lannisters send their regards': [
       'robb-stark',
@@ -773,9 +775,14 @@ const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
     ],
     '31:218:episode:The king’s colours': ['polliver', 'sandor-clegane'],
     '33:206:episode:In the Great Sept': ['cersei-lannister', 'jaime-lannister'],
+    '33:210:episode:The third judge': ['oberyn-martell', 'tywin-lannister'],
     '36:214:episode:The deal': ['jaime-lannister', 'tywin-lannister'],
     '38:214:chapter:Trial by battle': ['gregor-clegane', 'tyrion-lannister'],
     '41:283:episode:In chains': ['rhaegal', 'viserion'],
+    '44:262:chapter:News from Dragonstone': [
+      'aurane-waters',
+      'margaery-tyrell',
+    ],
     '45:295:episode:Out of the dark': ['rhaegal', 'viserion'],
     '47:269:episode:The many and the few': ['high-sparrow', 'olenna-tyrell'],
   },
@@ -840,6 +847,38 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
 
     expect(differing).toStrictEqual(SAME_SCENE_GROUPS[slug] ?? {})
   })
+
+  // One Piece's own titles come last in this branch (#2284): the guard goes with them.
+  it.skipIf(slug === 'one-piece').each(LOCALES)(
+    'gives each event of an arc a %s title of its own',
+    (locale) => {
+      // The home page and the arc pages list events by title, so two events of
+      // one arc under one title read as a duplicate (#2284). An event is what
+      // `eventsOf` gathers: one gate, source and English title.
+      const { at } = arcTableOf(archive)
+      const eventsByTitle = new Map<string, Set<string>>()
+      for (const { gate, story } of archive.stories) {
+        const { revealedAtChapter, revealedAtEpisode, source } = gate
+        const event = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${story.title.en}`
+        const units = (['episode', 'chapter'] as const).filter((unit) =>
+          toldIn(gate, unit),
+        )
+        for (const unit of units) {
+          const arc = at(unit, thresholdIn(gate, unit))?.id ?? ''
+          const title = `${unit} ${arc}: ${story.title[locale]}`
+          eventsByTitle.set(
+            title,
+            (eventsByTitle.get(title) ?? new Set()).add(event),
+          )
+        }
+      }
+      const repeated = [...eventsByTitle]
+        .filter(([, events]) => events.size > 1)
+        .map(([title, events]) => [title, ...events])
+
+      expect(repeated).toStrictEqual([])
+    },
+  )
 
   it('opens every chronicle at the episode the character is filed at', () => {
     // The band must not be its own spoiler: a chronicle that began at the

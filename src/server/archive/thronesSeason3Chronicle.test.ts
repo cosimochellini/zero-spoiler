@@ -1547,7 +1547,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 23,
     chapter: 179,
-    title: 'Three arrows',
+    title: 'Orders to wait',
   },
   {
     id: 'edmure-tully',
@@ -1947,7 +1947,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 28,
     chapter: 191,
-    title: 'Bound for the Twins',
+    title: 'A ransom at the Twins',
   },
   {
     id: 'arya-stark',
@@ -2087,7 +2087,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 27,
     chapter: 196,
-    title: 'A king’s blood',
+    title: 'His father’s name',
   },
   {
     id: 'gendry',
@@ -3346,7 +3346,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 21,
     chapter: 151,
-    title: 'The king’s wife',
+    title: 'In Mance’s tent',
   },
   {
     id: 'val',
@@ -3655,7 +3655,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 30,
     chapter: 192,
-    title: 'Through the Nightfort',
+    title: 'Every raven',
   },
   {
     id: 'grenn',

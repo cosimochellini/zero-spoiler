@@ -1517,7 +1517,7 @@ export const season3Chronicles = {
     // of Gods and Men" (36). Reek I and II (284 and 292) only order them.
     onScreen(
       [32, 284],
-      { it: 'Gelosia', en: 'Jealousy' },
+      { it: 'La caccia nel bosco', en: 'The hunt in the woods' },
       {
         it: 'Myranda dà la caccia a una ragazza nei boschi vicino a Forte Terrore, insieme a [[ramsay-snow|Ramsay Snow]], ai cani di Ramsay e a [[theon-greyjoy|Theon]], che ora serve Ramsay con il nome di Reek. La ragazza è un’altra delle amanti di Ramsay, e Myranda è gelosa. Myranda e Ramsay inseguono la ragazza con gli archi, e Myranda si gode il terrore della fuggitiva. Alla fine Myranda abbatte la ragazza con una freccia nella gamba, e Reek loda il tiro. Poi Ramsay aizza i cani contro la ragazza, e Myranda guarda i cani sbranare la ragazza.',
         en: 'Myranda hunts a girl through the woods near the Dreadfort with [[ramsay-snow|Ramsay Snow]], Ramsay’s dogs and [[theon-greyjoy|Theon]], who now serves Ramsay as Reek. The girl is another of Ramsay’s bedwarmers, and Myranda is jealous of her. Myranda and Ramsay chase the girl with bows, and Myranda enjoys the girl’s terror. At last Myranda brings the girl down with an arrow through the leg, and Reek praises the shot. Then Ramsay sets the dogs on the girl, and Myranda watches the dogs tear the girl apart.',
@@ -1819,7 +1819,7 @@ export const season3Chronicles = {
   'dalla': [
     inBooks(
       [21, 151],
-      { it: 'La moglie del re', en: 'The king’s wife' },
+      { it: 'Nella tenda di Mance', en: 'In Mance’s tent' },
       {
         it: 'Dalla, incinta, sta cucinando un paio di galline nella tenda di [[mance-rayder|Mance Rayder]] quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Mance la presenta a Jon insieme alla sorella di lei, [[val|Val]], e agli altri suoi compagni. Jon si chiede se Mance abbia lasciato i Guardiani della notte per lei. Mance spiega di averla conosciuta solo dopo il suo ritorno oltre la Barriera, dopo essere stato di nascosto alla visita di re [[robert-baratheon|Robert]] a Grande Inverno.',
         en: 'The pregnant Dalla is cooking a brace of hens in [[mance-rayder|Mance Rayder]]’s tent when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Mance introduces her to Jon, along with her sister [[val|Val]] and his other companions. Jon wonders whether Mance left the Night’s Watch for her. Mance explains that he met her only after his return beyond the Wall, after secretly attending King [[robert-baratheon|Robert]]’s visit to Winterfell.',

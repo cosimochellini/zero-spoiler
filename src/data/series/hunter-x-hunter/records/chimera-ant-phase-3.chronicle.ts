@@ -714,7 +714,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 109,
       chapter: 259,
       value: {
-        title: { it: 'La protezione di Komugi', en: 'Protecting Komugi' },
+        title: { it: 'Il nuovo ordine del Re', en: 'The King’s new order' },
         body: {
           it: 'Il re ordina a Neferpito di sorvegliare [[komugi|Komugi]] con l’En e di intervenire se la ragazza si trova in pericolo. La guardia reale accetta il nuovo incarico. Mancano poche ore alla selezione della popolazione. Neferpito continua a controllare il palazzo, includendo la giocatrice nella sorveglianza richiesta dal sovrano.',
           en: 'The King orders Neferpitou to monitor [[komugi|Komugi]] with En and intervene if the girl is in danger. The Royal Guard accepts the new assignment. Only hours remain before the population’s selection. Neferpitou continues monitoring the palace, including the player in the surveillance that the ruler has ordered.',

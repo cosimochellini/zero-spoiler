@@ -1128,7 +1128,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 31,
     chapter: 49,
-    title: 'Named to the rangers',
+    title: 'Out of training',
   },
   {
     id: 'todder',
@@ -1472,7 +1472,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 9,
     chapter: 63,
-    title: 'The vanguard',
+    title: 'Tribes in the vanguard',
   },
   {
     id: 'tywin-lannister',
@@ -1745,7 +1745,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 5,
     chapter: 30,
-    title: 'The Knight of Flowers',
+    title: 'Fourth in line',
   },
   {
     id: 'renly-baratheon',
@@ -1843,7 +1843,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 3,
     chapter: 16,
-    title: 'Old war stories',
+    title: 'The first kill',
   },
   {
     id: 'barristan-selmy',
@@ -1976,7 +1976,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 5,
     chapter: 33,
-    title: 'Beneath the Red Keep',
+    title: 'The tears of Lys',
   },
   {
     id: 'varys',
@@ -2039,7 +2039,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 4,
     chapter: 17,
-    title: 'The butcher’s boy',
+    title: 'The search by the Trident',
   },
   {
     id: 'sandor-clegane',
@@ -2175,7 +2175,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 8,
     chapter: 30,
-    title: 'The Hand’s tourney',
+    title: 'Two tilts',
   },
   {
     id: 'meryn-trant',
@@ -2217,7 +2217,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 8,
     chapter: 58,
-    title: 'In the throne room',
+    title: 'A new Lord Commander',
   },
   {
     id: 'dontos-hollard',
@@ -2252,7 +2252,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 5,
     chapter: 31,
-    title: 'The mare in heat',
+    title: 'A trick in the lists',
   },
   {
     id: 'loras-tyrell',
@@ -2595,7 +2595,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 4,
     chapter: 30,
-    title: 'The Hand’s tourney',
+    title: 'A squire made knight',
   },
   {
     id: 'hugh-of-the-vale',
@@ -2644,7 +2644,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 6,
     chapter: 35,
-    title: 'The captain of the guard',
+    title: 'The guard of the Eyrie',
   },
   {
     id: 'vardis-egen',
@@ -2823,7 +2823,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 1,
     chapter: 5,
-    title: 'The king at Winterfell',
+    title: 'The king’s offer',
   },
   {
     id: 'eddard-stark',
@@ -3147,7 +3147,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 5,
     chapter: 31,
-    title: 'The Hand’s tourney',
+    title: 'Riding for Winterfell',
   },
   {
     id: 'alyn',
@@ -3722,14 +3722,14 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 29,
     chapter: 64,
-    title: 'In Robb’s guard',
+    title: 'One of the older men',
   },
   {
     id: 'rodrik-cassel',
     medium: 'show',
     episode: 1,
     chapter: 8,
-    title: 'The deserter',
+    title: 'Word of a deserter',
   },
   {
     id: 'rodrik-cassel',
@@ -3827,7 +3827,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 53,
     chapter: 64,
-    title: 'In Robb’s guard',
+    title: 'Beside his father',
   },
   {
     id: 'rickard-karstark',
