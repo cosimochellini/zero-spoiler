@@ -2787,6 +2787,54 @@ const kingsLanding6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6 (#1964), the Wall: Olly in the show, held in the ice cells in
+ * "Home" (52) and hanged in "Oathbreaker" (53). Both are ordered past the
+ * books at 344.
+ */
+const wall6 = {
+  olTormund52: {
+    character: 'tormund',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The wildling who led the raid that killed Olly’s parents. When the wildlings take Castle Black, Olly rushes Tormund with a sword and is disarmed.',
+      it: 'Il bruto che ha guidato l’incursione in cui sono morti i genitori di Olly. Quando i bruti prendono Castello Nero, Olly si scaglia contro Tormund con una spada e viene disarmato.',
+    },
+  },
+  olAlliser52: {
+    character: 'alliser-thorne',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'The First Ranger who led the mutiny, taken to the ice cells with Olly.',
+      it: 'Il Primo Ranger che ha guidato l’ammutinamento, portato nelle celle di ghiaccio con Olly.',
+    },
+  },
+  olJon52: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he stabbed, laid out dead in a room his loyal brothers hold.',
+      it: 'Il Lord Comandante che ha pugnalato, disteso morto in una stanza difesa dai confratelli fedeli.',
+    },
+  },
+  olJon53: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he stabbed, alive again. On the gallows Olly says nothing and glares at Jon, who cuts the rope himself.',
+      it: 'Il Lord Comandante che ha pugnalato, di nuovo vivo. Sul patibolo Olly non dice nulla e fissa Jon con odio, e Jon taglia la corda di persona.',
+    },
+  },
+  olAlliser53: {
+    character: 'alliser-thorne',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'The First Ranger who led the mutiny, hanged beside Olly.',
+      it: 'Il Primo Ranger che ha guidato l’ammutinamento, impiccato accanto a Olly.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -3766,6 +3814,32 @@ export const season5Relationships = {
         wall.olJon50,
         wall.olAlliser50,
         wall.olTormund48,
+        wall.olSam48,
+        wall.olJanos43,
+      ],
+    },
+    // Stage 6, the Wall (#1964): "Home" (52) and his hanging in
+    // "Oathbreaker" (53). See `wall6`.
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.olTormund52,
+        wall6.olAlliser52,
+        wall6.olJon52,
+        wall.olSam48,
+        wall.olJanos43,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.olJon53,
+        wall6.olAlliser53,
+        wall6.olTormund52,
         wall.olSam48,
         wall.olJanos43,
       ],

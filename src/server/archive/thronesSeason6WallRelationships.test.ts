@@ -1,0 +1,1875 @@
+import { describe, expect, it } from 'vitest'
+
+import { LOCALES } from '~/i18n/locales'
+import {
+  checkPins,
+  people,
+  pinnedSteps,
+  type RelationshipPin,
+  stageSixSteps,
+} from '~/test/thronesRelationships'
+
+// The sixth stage at the Wall (#1964): one step per row, in the unit that
+// tells it, and the count of the other medium that orders its entry.
+// `checkPins` checks each row at its pin, one count before it, and in the
+// other medium; that last check means something only for an owner both
+// media tell, so the books-only and show-only owners get their own checks
+// below. Every stage-6 entry of an owner listed here has a row, two where
+// it adds two cards, so a card hidden by its person's gate still leaves
+// one that moves with the pin.
+const PINS: RelationshipPin[] = [
+  {
+    owner: 'jon-snow',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'Lord Commander or the Watch',
+      it: 'Lord Comandante o i Guardiani',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'olly',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'Jon cuts the rope himself',
+      it: 'taglia la corda di persona',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'sansa-stark',
+    unit: 'episode',
+    at: 54,
+    order: 341,
+    words: {
+      en: 'fighting until Ramsay’s letter comes',
+      it: 'arriva la lettera di Ramsay',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'ramsay-snow',
+    unit: 'episode',
+    at: 54,
+    order: 341,
+    words: { en: 'is sent back to him', it: 'Sansa non gli verrà restituita' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'sansa-stark',
+    unit: 'episode',
+    at: 55,
+    order: 307,
+    words: {
+      en: 'a cloak like their father’s',
+      it: 'come quello del loro padre',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'eddison-tollett',
+    unit: 'episode',
+    at: 55,
+    order: 307,
+    words: { en: 'out to raise an army', it: 'parte per radunare un esercito' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'lyanna-mormont',
+    unit: 'episode',
+    at: 57,
+    order: 344,
+    words: {
+      en: 'she pledges her sixty-two men',
+      it: 'promette i suoi sessantadue uomini',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'robett-glover',
+    unit: 'episode',
+    at: 57,
+    order: 344,
+    words: { en: 'the ironborn took his home', it: 'gli hanno preso la casa' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'ramsay-snow',
+    unit: 'episode',
+    at: 59,
+    order: 344,
+    words: {
+      en: 'Ramsay to his starving hounds',
+      it: 'Ramsay ai suoi cani affamati',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'rickon-stark',
+    unit: 'episode',
+    at: 59,
+    order: 344,
+    words: {
+      en: 'before Jon can reach him',
+      it: 'prima che Jon possa raggiungerlo',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'melisandre',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: { en: 'her if she comes back', it: 'che la impiccherà se tornerà' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: { en: 'the North with the lords', it: 'del Nord insieme ai lord' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 275,
+    order: 51,
+    words: {
+      en: 'with officers of the Watch',
+      it: 'presidiarli con ufficiali dei Guardiani',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 275,
+    order: 51,
+    words: { en: 'and daggers in the dark', it: 'e dai pugnali nel buio' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'janos-slynt',
+    unit: 'chapter',
+    at: 279,
+    order: 51,
+    words: {
+      en: 'Jon beheads Janos with Longclaw',
+      it: 'decapita Janos con Lungo Artiglio',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 279,
+    order: 51,
+    words: {
+      en: 'the King’s Tower and nods',
+      it: 'Jon decapitare Janos e annuisce',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 282,
+    order: 52,
+    words: {
+      en: 'archers end it with arrows',
+      it: 'al supplizio dai suoi arcieri',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 282,
+    order: 52,
+    words: { en: 'the free folk’s true king', it: 'vero re del popolo libero' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 289,
+    order: 53,
+    words: {
+      en: 'and again turns down Winterfell',
+      it: 'rifiuta di nuovo Grande Inverno',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'lord-of-bones',
+    unit: 'chapter',
+    at: 289,
+    order: 53,
+    words: { en: 'the ruby at his wrist', it: 'rubino che porta al polso' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'alliser-thorne',
+    unit: 'chapter',
+    at: 300,
+    order: 54,
+    words: {
+      en: 'a reason to behead him',
+      it: 'Jon un pretesto per decapitarlo',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'lord-of-bones',
+    unit: 'chapter',
+    at: 300,
+    order: 54,
+    words: {
+      en: 'sparring bout in the yard',
+      it: 'scontro di allenamento nel cortile',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 303,
+    order: 55,
+    words: { en: 'to bring Jon his sister', it: 'porti a Jon sua sorella' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'lord-of-bones',
+    unit: 'chapter',
+    at: 303,
+    order: 55,
+    words: {
+      en: 'the cage in Mance’s likeness',
+      it: 'con le sembianze di Mance',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 307,
+    order: 55,
+    words: { en: 'save Arya if he can', it: 'di salvare Arya, se potrà' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 307,
+    order: 55,
+    words: {
+      en: 'girl Ramsay is to marry',
+      it: 'ragazza che Ramsay deve sposare',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'val',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: { en: 'back by the full moon', it: 'tornare entro la luna piena' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'bowen-marsh',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: {
+      en: 'the wildlings dying at Hardhome',
+      it: 'Dimora a Bowen importa poco',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'selyse-baratheon',
+    unit: 'chapter',
+    at: 316,
+    order: 57,
+    words: {
+      en: 'ruins and urges Eastwatch instead',
+      it: 'le consiglia invece Forte Orientale',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'shireen-baratheon',
+    unit: 'chapter',
+    at: 316,
+    order: 57,
+    words: {
+      en: 'before the queen and Shireen',
+      it: 'alla regina e a Shireen',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'alys-karstark',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: { en: 'Jon weds her to Sigorn', it: 'le dà in sposo Sigorn' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'sigorn',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: {
+      en: 'Black. Melisandre performs the rite',
+      it: 'rito è celebrato da Melisandre',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'tormund',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: {
+      en: 'hostages and all their valuables',
+      it: 'tutti gli oggetti di valore',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'selyse-baratheon',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: {
+      en: 'never part of the bargain',
+      it: 'ha mai fatto parte dell’accordo',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'tormund',
+    unit: 'chapter',
+    at: 330,
+    order: 58,
+    words: { en: 'not the Horn of Joramun', it: 'era il Corno di Joramun' },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'cotter-pyke',
+    unit: 'chapter',
+    at: 330,
+    order: 58,
+    words: {
+      en: 'woods and in the water',
+      it: 'morti nei boschi e nell’acqua',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'to ride to Winterfell himself',
+      it: 'di persona a Grande Inverno',
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'tormund',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'roar to ride with Jon',
+      it: 'gridano che cavalcheranno con Jon',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'of them side with Alliser',
+      it: 'tutti si schierano con Alliser',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'they give up by sundown',
+      it: 'si arrenderanno entro il tramonto',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'tormund',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'seized before he can strike',
+      it: 'bloccato prima di poter colpire',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'has the door battered in',
+      it: 'Alliser fa sfondare la porta',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'Lord Commander or the Watch',
+      it: 'Lord Comandante o i Guardiani',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'olly',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'Jon’s steward, hanged beside Alliser',
+      it: 'Jon, impiccato accanto ad Alliser',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 300,
+    order: 54,
+    words: {
+      en: 'lose his head like Janos',
+      it: 'perdere la testa come Janos',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'janos-slynt',
+    unit: 'chapter',
+    at: 300,
+    order: 54,
+    words: {
+      en: 'Jon for refusing an order',
+      it: 'per aver rifiutato un ordine',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'her son died fighting wildlings',
+      it: 'è morto combattendo i bruti',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'First Ranger, hanged beside Othell',
+      it: 'Ranger, impiccato accanto a Othell',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: {
+      en: 'keeps in the ice cells',
+      it: 'tiene nelle celle di ghiaccio',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'bowen-marsh',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: {
+      en: 'complaints to Jon with Othell',
+      it: 'Othell le lamentele degli ufficiali',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'stab Jon in the yard',
+      it: 'cortile, alcuni confratelli pugnalano Jon',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'bowen-marsh',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: { en: 'Othell and later stabs Jon', it: 'Othell e poi pugnala Jon' },
+  },
+  {
+    owner: 'ghost-direwolf',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: { en: 'to lie beside Jon’s body', it: 'accanto al corpo di Jon' },
+  },
+  {
+    owner: 'ghost-direwolf',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'Jon wakes, gasping for air',
+      it: 'Jon si risvegli senza fiato',
+    },
+  },
+  {
+    owner: 'ghost-direwolf',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 275,
+    order: 51,
+    words: { en: 'hunts south of the Wall', it: 'caccia a sud della Barriera' },
+  },
+  {
+    owner: 'ghost-direwolf',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'by brothers of the Watch',
+      it: 'da alcuni confratelli dei Guardiani',
+    },
+  },
+  {
+    owner: 'janos-slynt',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 279,
+    order: 51,
+    words: {
+      en: 'Jon beheads him with Longclaw',
+      it: 'lo decapita con Lungo Artiglio',
+    },
+  },
+  {
+    owner: 'janos-slynt',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 279,
+    order: 51,
+    words: { en: 'the King’s Tower and nods', it: 'Torre del Re e annuisce' },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 282,
+    order: 52,
+    words: {
+      en: 'Jon has taken Stannis’s side',
+      it: 'si è schierato con Stannis',
+    },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 282,
+    order: 52,
+    words: {
+      en: 'they come through the gate',
+      it: 'libero che attraversa la porta',
+    },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: {
+      en: 'the wildlings dying at Hardhome',
+      it: 'che muoiono ad Aspra Dimora',
+    },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'leathers',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: {
+      en: 'Castle Black over Bowen’s objection',
+      it: 'nonostante le proteste di Bowen',
+    },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: {
+      en: 'guards the realms of men',
+      it: 'proteggono i regni degli uomini',
+    },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'tormund',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: {
+      en: 'the Wall, against Bowen’s counsel',
+      it: 'contro il parere di Bowen',
+    },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'other brothers, for the Watch',
+      it: 'altri confratelli, per i Guardiani',
+    },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'othell-yarwyck',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'leaves the hall with Bowen',
+      it: 'esce dalla sala con Bowen',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'curses Alliser and wants revenge',
+      it: 'maledice Alliser e vuole vendetta',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: { en: 'who owe Jon their lives', it: 'devono la vita a Jon' },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'tormund',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'the castle almost without bloodshed',
+      it: 'quasi senza spargimento di sangue',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'the officers who joined him',
+      it: 'ufficiali che lo hanno seguito',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'cloak and leaves the Watch',
+      it: 'Comandante e lascia i Guardiani',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: { en: 'with Olly and two officers', it: 'con Olly e due ufficiali' },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 54,
+    order: 341,
+    words: {
+      en: 'enemy they saw at Hardhome',
+      it: 'nemico visto ad Aspra Dimora',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 55,
+    order: 307,
+    words: {
+      en: 'in command of the Watch',
+      it: 'resta al comando dei Guardiani',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 279,
+    order: 51,
+    words: {
+      en: 'block and beheads Janos himself',
+      it: 'e lo decapita di persona',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'janos-slynt',
+    unit: 'chapter',
+    at: 279,
+    order: 51,
+    words: {
+      en: 'beheaded for refusing Jon’s order',
+      it: 'rifiutato un ordine di Jon',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 307,
+    order: 55,
+    words: {
+      en: 'he will man with wildlings',
+      it: 'vuole presidiare con i bruti',
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'brothers still loyal to Jon',
+      it: 'confratelli ancora fedeli a Jon',
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: { en: 'for mutton for the road', it: 'del montone per il viaggio' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'melisandre',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: { en: 'Jon back, and she agrees', it: 'vita Jon, e lei accetta' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'arrive and Alliser is taken',
+      it: 'bruti, e Alliser viene catturato',
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: { en: 'even if he fails again', it: 'a costo di fallire ancora' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'melisandre',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'the prince who was promised',
+      it: 'non era il principe promesso',
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'melisandre',
+    unit: 'episode',
+    at: 54,
+    order: 341,
+    words: {
+      en: 'will not speak of Shireen',
+      it: 'Non vuole parlare di Shireen',
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'brienne-of-tarth',
+    unit: 'episode',
+    at: 54,
+    order: 341,
+    words: {
+      en: 'executed Stannis for Renly’s murder',
+      it: 'Stannis per l’omicidio di Renly',
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'lyanna-mormont',
+    unit: 'episode',
+    at: 57,
+    order: 344,
+    words: {
+      en: 'She gives Jon sixty-two men',
+      it: 'dà a Jon sessantadue uomini',
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 57,
+    order: 344,
+    words: {
+      en: 'and Sansa to Bear Island',
+      it: 'Jon e Sansa all’Isola dell’Orso',
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'shireen-baratheon',
+    unit: 'episode',
+    at: 59,
+    order: 344,
+    words: { en: 'and understands how she died', it: 'e capisce come è morta' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'melisandre',
+    unit: 'episode',
+    at: 59,
+    order: 344,
+    words: { en: 'burned stag in his hand', it: 'il cervo bruciato in mano' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'melisandre',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: { en: 'her if she comes back', it: 'giura di ucciderla se tornerà' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'shireen-baratheon',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'Shireen like his own daughter',
+      it: 'amato Shireen come una figlia',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'at Winterfell in her flames',
+      it: 'Jon combattere a Grande Inverno',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'lost her faith, but agrees',
+      it: 'perso la fede, ma accetta',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: { en: 'to happen, and she leaves', it: 'e lei se ne va' },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'him back for a reason',
+      it: 'riportato indietro per un motivo',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'the prince who was promised',
+      it: 'non essere il principe promesso',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 54,
+    order: 341,
+    words: {
+      en: 'will not speak of Shireen',
+      it: 'non vuole parlare di Shireen',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'brienne-of-tarth',
+    unit: 'episode',
+    at: 54,
+    order: 341,
+    words: {
+      en: 'and says she executed Stannis',
+      it: 'dice di aver giustiziato Stannis',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 59,
+    order: 344,
+    words: { en: 'Lord of Light to decide', it: 'sarà il Signore della Luce' },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 59,
+    order: 344,
+    words: {
+      en: 'burned stag in his hand',
+      it: 'il cervo bruciato di Shireen',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'asks Jon to execute her',
+      it: 'chiede a Jon di giustiziarla',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'a murderer if she returns',
+      it: 'impiccherà come assassina se tornerà',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 275,
+    order: 51,
+    words: { en: 'of daggers in the dark', it: 'guardia dai pugnali nel buio' },
+  },
+  {
+    owner: 'melisandre',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 275,
+    order: 51,
+    words: {
+      en: 'to burn as a deserter',
+      it: 'Stannis vuole bruciare come disertore',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 282,
+    order: 52,
+    words: {
+      en: 'folk, with the great horn',
+      it: 'libero, insieme al grande corno',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 282,
+    order: 52,
+    words: {
+      en: 'end Mance’s burning with arrows',
+      it: 'frecce al rogo di Mance',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 289,
+    order: 53,
+    words: {
+      en: 'stays behind at Castle Black',
+      it: 'Lei resta a Castello Nero',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 289,
+    order: 53,
+    words: {
+      en: 'will stay at the Wall',
+      it: 'dice che resterà alla Barriera',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 300,
+    order: 54,
+    words: { en: 'he will take her hand', it: 'lui le prenderà la mano' },
+  },
+  {
+    owner: 'melisandre',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 303,
+    order: 55,
+    words: { en: 'she saw in her flames', it: 'la ragazza vista nelle fiamme' },
+  },
+  {
+    owner: 'melisandre',
+    person: 'lord-of-bones',
+    unit: 'chapter',
+    at: 303,
+    order: 55,
+    words: { en: 'that gave him Mance’s face', it: 'dava il volto di Mance' },
+  },
+  {
+    owner: 'melisandre',
+    person: 'alys-karstark',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: {
+      en: 'leap a burning ditch together',
+      it: 'insieme un fossato in fiamme',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'sigorn',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: {
+      en: 'she weds to Alys Karstark',
+      it: 'in matrimonio ad Alys Karstark',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'folk there to their fate',
+      it: 'loro destino quelli rimasti lì',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: { en: 'hold Mance in a cage', it: 'di tenere Mance in gabbia' },
+  },
+  {
+    owner: 'selyse-baratheon',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 316,
+    order: 57,
+    words: {
+      en: 'She insists on the Nightfort',
+      it: 'per il Forte della Notte',
+    },
+  },
+  {
+    owner: 'selyse-baratheon',
+    person: 'shireen-baratheon',
+    unit: 'chapter',
+    at: 316,
+    order: 57,
+    words: {
+      en: 'with her to Castle Black',
+      it: 'la accompagna a Castello Nero',
+    },
+  },
+  {
+    owner: 'selyse-baratheon',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: { en: 'Light, and she is angry', it: 'Luce, e lei è furiosa' },
+  },
+  {
+    owner: 'selyse-baratheon',
+    person: 'val',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: {
+      en: 'free folk do not kneel',
+      it: 'popolo libero non si inginocchia',
+    },
+  },
+  {
+    owner: 'selyse-baratheon',
+    person: 'gerrick-kingsblood',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'three daughters to her knights',
+      it: 'tre figlie ai propri cavalieri',
+    },
+  },
+  {
+    owner: 'selyse-baratheon',
+    person: 'patrek-of-kings-mountain',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'Ser Patrek at Hardin’s Tower',
+      it: 'Patrek alla Torre di Hardin',
+    },
+  },
+  {
+    owner: 'shireen-baratheon',
+    person: 'selyse-baratheon',
+    unit: 'chapter',
+    at: 316,
+    order: 57,
+    words: {
+      en: 'the way to the Nightfort',
+      it: 'diretta al Forte della Notte',
+    },
+  },
+  {
+    owner: 'shireen-baratheon',
+    person: 'wun-weg-wun-dar-wun',
+    unit: 'chapter',
+    at: 316,
+    order: 57,
+    words: {
+      en: 'the queen at Castle Black',
+      it: 'alla regina a Castello Nero',
+    },
+  },
+  {
+    owner: 'shireen-baratheon',
+    person: 'val',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: {
+      en: 'Monster kept away from Shireen',
+      it: 'sia tenuto lontano da Shireen',
+    },
+  },
+  {
+    owner: 'lord-of-bones',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 303,
+    order: 55,
+    words: {
+      en: 'who burned in the cage',
+      it: 'è l’uomo bruciato nella gabbia',
+    },
+  },
+  {
+    owner: 'lord-of-bones',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 303,
+    order: 55,
+    words: {
+      en: 'burned him in Mance’s likeness',
+      it: 'con le sembianze di Mance',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'eddison-tollett',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'Castle Black almost without bloodshed',
+      it: 'quasi senza spargimento di sangue',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'him to the ice cells',
+      it: 'mandano nelle celle di ghiaccio',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'yard and hugs him hard',
+      it: 'stringe in un forte abbraccio',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'by Jon for the mutiny',
+      it: 'impiccato da Jon per l’ammutinamento',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 54,
+    order: 341,
+    words: { en: 'far fewer than Ramsay has', it: 'meno di quelli di Ramsay' },
+  },
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 57,
+    order: 344,
+    words: { en: 'tells him, they do it', it: 'gli spiega Tormund, la fa' },
+  },
+  {
+    owner: 'tormund',
+    person: 'smalljon-umber',
+    unit: 'episode',
+    at: 59,
+    order: 344,
+    words: { en: 'and stabs him to death', it: 'e lo finisce a pugnalate' },
+  },
+  {
+    owner: 'tormund',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 59,
+    order: 344,
+    words: {
+      en: 'have served the wrong king',
+      it: 'forse servito il re sbagliato',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'yohn-royce',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'answers that they were invited',
+      it: 'risponde che sono stati invitati',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'the North in Winterfell’s hall',
+      it: 'nella sala di Grande Inverno',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: {
+      en: 'hostages and all their valuables',
+      it: 'tutti gli oggetti di valore',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'val',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: {
+      en: 'and brought him Jon’s offer',
+      it: 'ha portato l’offerta di Jon',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 330,
+    order: 58,
+    words: { en: 'not the Horn of Joramun', it: 'era il Corno di Joramun' },
+  },
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'Tormund in command at Hardhome',
+      it: 'il comando ad Aspra Dimora',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'gerrick-kingsblood',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'comes from Raymun’s younger brother',
+      it: 'dal fratello minore di Raymun',
+    },
+  },
+  {
+    owner: 'val',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: { en: 'back by the full moon', it: 'tornare entro la luna piena' },
+  },
+  {
+    owner: 'val',
+    person: 'gilly',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: {
+      en: 'keep him away from Melisandre',
+      it: 'di tenerlo lontano da Melisandre',
+    },
+  },
+  {
+    owner: 'val',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: {
+      en: 'of his bargain with Tormund',
+      it: 'alla regina l’accordo con Tormund',
+    },
+  },
+  {
+    owner: 'val',
+    person: 'selyse-baratheon',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: { en: 'her that they do not', it: 'dice che non lo fa' },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 303,
+    order: 55,
+    words: {
+      en: 'she saw in her flames',
+      it: 'una ragazza vista nelle fiamme',
+    },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'lord-of-bones',
+    unit: 'chapter',
+    at: 303,
+    order: 55,
+    words: { en: 'his place, wearing his face', it: 'posto, con il suo volto' },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'and has flayed his spearwives',
+      it: 'le sue mogli di lancia',
+    },
+  },
+  {
+    owner: 'cotter-pyke',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: {
+      en: 'free folk away from Hardhome',
+      it: 'popolo libero da Aspra Dimora',
+    },
+  },
+  {
+    owner: 'cotter-pyke',
+    person: 'janos-slynt',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: {
+      en: 'Jon for refusing an order',
+      it: 'per aver rifiutato un ordine',
+    },
+  },
+  {
+    owner: 'cotter-pyke',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 330,
+    order: 58,
+    words: { en: 'the woods and the water', it: 'nell’acqua ci sono i morti' },
+  },
+  {
+    owner: 'olly',
+    person: 'tormund',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: { en: 'a sword and is disarmed', it: 'una spada e viene disarmato' },
+  },
+  {
+    owner: 'olly',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: { en: 'the ice cells with Olly', it: 'celle di ghiaccio con Olly' },
+  },
+  {
+    owner: 'olly',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'who cuts the rope himself',
+      it: 'taglia la corda di persona',
+    },
+  },
+  {
+    owner: 'olly',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'the mutiny, hanged beside Olly',
+      it: 'l’ammutinamento, impiccato accanto a Olly',
+    },
+  },
+  {
+    owner: 'wun-weg-wun-dar-wun',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: { en: 'as often as he can', it: 'lui ogni volta che può' },
+  },
+  {
+    owner: 'wun-weg-wun-dar-wun',
+    person: 'leathers',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: { en: 'and tells Jon his name', it: 'a Jon il suo nome' },
+  },
+  {
+    owner: 'wun-weg-wun-dar-wun',
+    person: 'selyse-baratheon',
+    unit: 'chapter',
+    at: 316,
+    order: 57,
+    words: {
+      en: 'his laugh frightens her party',
+      it: 'sua risata spaventa il seguito',
+    },
+  },
+  {
+    owner: 'wun-weg-wun-dar-wun',
+    person: 'shireen-baratheon',
+    unit: 'chapter',
+    at: 316,
+    order: 57,
+    words: {
+      en: 'at the giant in wonder',
+      it: 'guarda il gigante con meraviglia',
+    },
+  },
+  {
+    owner: 'wun-weg-wun-dar-wun',
+    person: 'patrek-of-kings-mountain',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'Patrek’s body against the tower',
+      it: 'ser Patrek contro la torre',
+    },
+  },
+  {
+    owner: 'wun-weg-wun-dar-wun',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'stab Jon as he does',
+      it: 'confratelli dei Guardiani pugnalano Jon',
+    },
+  },
+  {
+    owner: 'leathers',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: {
+      en: 'him master-at-arms of Castle Black',
+      it: 'maestro d’armi di Castello Nero',
+    },
+  },
+  {
+    owner: 'leathers',
+    person: 'bowen-marsh',
+    unit: 'chapter',
+    at: 311,
+    order: 56,
+    words: {
+      en: 'to a wildling as master-at-arms',
+      it: 'un bruto come maestro d’armi',
+    },
+  },
+  {
+    owner: 'alys-karstark',
+    person: 'sigorn',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: {
+      en: 'leap a burning ditch together',
+      it: 'insieme un fossato in fiamme',
+    },
+  },
+  {
+    owner: 'alys-karstark',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: { en: 'he weds her to Sigorn', it: 'le dà in sposo Sigorn' },
+  },
+  {
+    owner: 'sigorn',
+    person: 'alys-karstark',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: { en: 'and his two hundred Thenns', it: 'e ai suoi duecento Thenn' },
+  },
+  {
+    owner: 'sigorn',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: {
+      en: 'his marriage to Alys Karstark',
+      it: 'suo matrimonio con Alys Karstark',
+    },
+  },
+  {
+    owner: 'patrek-of-kings-mountain',
+    person: 'selyse-baratheon',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: {
+      en: 'he escorts to Castle Black',
+      it: 'scorta fino a Castello Nero',
+    },
+  },
+  {
+    owner: 'patrek-of-kings-mountain',
+    person: 'alys-karstark',
+    unit: 'chapter',
+    at: 321,
+    order: 57,
+    words: {
+      en: 'made her a better husband',
+      it: 'per lei un marito migliore',
+    },
+  },
+  {
+    owner: 'gerrick-kingsblood',
+    person: 'selyse-baratheon',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: {
+      en: 'three daughters to her knights',
+      it: 'tre figlie ai propri cavalieri',
+    },
+  },
+  {
+    owner: 'gerrick-kingsblood',
+    person: 'axell-florent',
+    unit: 'chapter',
+    at: 341,
+    order: 57,
+    words: { en: 'to one of his daughters', it: 'di una delle sue figlie' },
+  },
+]
+
+/** The group's books-only owners. */
+const BOOKS_ONLY = [
+  'alys-karstark',
+  'cotter-pyke',
+  'gerrick-kingsblood',
+  'leathers',
+  'lord-of-bones',
+  'patrek-of-kings-mountain',
+  'sigorn',
+  'val',
+  'wun-weg-wun-dar-wun',
+]
+
+/** The new books-only owners and the chapter each opens at. */
+const GATES: [string, number][] = [
+  ['wun-weg-wun-dar-wun', 311],
+  ['leathers', 311],
+  ['alys-karstark', 321],
+  ['sigorn', 321],
+  ['patrek-of-kings-mountain', 321],
+  ['gerrick-kingsblood', 341],
+]
+
+describe('Game of Thrones sixth-stage Wall pin table', () => {
+  it.each([...new Set(PINS.map(({ owner }) => owner))])(
+    'lists a row for every stage-6 entry of %s',
+    (owner) => {
+      expect(
+        pinnedSteps(PINS, owner).toSorted((a, b) => a.localeCompare(b)),
+      ).toStrictEqual(
+        stageSixSteps(owner).toSorted((a, b) => a.localeCompare(b)),
+      )
+    },
+  )
+})
+
+describe.each(LOCALES)(
+  'Game of Thrones sixth-stage Wall relationships in %s',
+  (locale) => {
+    checkPins(PINS, locale)
+
+    it.each(BOOKS_ONLY)('gives %s no page for a show reader', (owner) => {
+      for (const count of [51, 60, 73]) {
+        expect(people(owner, ['episode', count], locale)).toStrictEqual([])
+      }
+    })
+
+    it.each(GATES)('opens %s at chapter %i', (owner, gate) => {
+      expect(people(owner, ['chapter', gate - 1], locale)).toStrictEqual([])
+      expect(people(owner, ['chapter', gate], locale)).not.toStrictEqual([])
+    })
+
+    it('keeps Olly’s page to the show', () => {
+      expect(people('olly', ['chapter', 344], locale)).toStrictEqual([])
+    })
+
+    it('keeps the giant and the queen’s court of the books out of show pages', () => {
+      for (const owner of ['jon-snow', 'melisandre', 'tormund']) {
+        const shown = people(owner, ['episode', 60], locale)
+
+        for (const person of [
+          'wun-weg-wun-dar-wun',
+          'leathers',
+          'alys-karstark',
+          'sigorn',
+          'patrek-of-kings-mountain',
+          'gerrick-kingsblood',
+          'val',
+        ]) {
+          expect(shown, `${owner} on ${person}`).not.toContain(person)
+        }
+      }
+    })
+
+    it('keeps the show’s war in the North out of the books', () => {
+      for (const owner of ['jon-snow', 'melisandre', 'tormund']) {
+        const shown = people(owner, ['chapter', 344], locale)
+
+        for (const person of [
+          'sansa-stark',
+          'lyanna-mormont',
+          'smalljon-umber',
+          'rickon-stark',
+          'brienne-of-tarth',
+        ]) {
+          expect(shown, `${owner} on ${person}`).not.toContain(person)
+        }
+      }
+    })
+
+    it('keeps the hanged mutineers’ show pages from their hanging on', () => {
+      for (const owner of ['alliser-thorne', 'othell-yarwyck', 'olly']) {
+        expect(people(owner, ['episode', 73], locale)).toStrictEqual(
+          people(owner, ['episode', 53], locale),
+        )
+      }
+    })
+
+    it('keeps the cards Ser Patrek dies with', () => {
+      expect(
+        people('patrek-of-kings-mountain', ['chapter', 344], locale),
+      ).toStrictEqual(
+        people('patrek-of-kings-mountain', ['chapter', 321], locale),
+      )
+    })
+
+    it('opens the Lord of Bones’s fate at Melisandre I', () => {
+      expect(people('lord-of-bones', ['chapter', 302], locale)).not.toContain(
+        'melisandre',
+      )
+      expect(people('lord-of-bones', ['chapter', 303], locale)).toContain(
+        'melisandre',
+      )
+    })
+  },
+)

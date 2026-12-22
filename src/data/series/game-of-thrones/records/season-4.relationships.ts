@@ -482,6 +482,38 @@ const kingsLanding6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6 (#1964), the Wall: the books' Cotter Pyke, sailing for Hardhome
+ * in Jon X (321) and stranded there in Jon XII (330). Ordering numbers as
+ * in `wall6` of season-1.relationships.ts.
+ */
+const wall6 = {
+  cpJon321: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, at whose orders Cotter sails the Eastwatch fleet to bring the free folk away from Hardhome.',
+      it: 'Il Lord Comandante, per ordine del quale Cotter salpa con la flotta di Forte Orientale per portare via il popolo libero da Aspra Dimora.',
+    },
+  },
+  cpJanos321: {
+    character: 'janos-slynt',
+    type: { en: 'Rival candidate', it: 'Candidato rivale' },
+    summary: {
+      en: 'The rival candidate at the choosing, since beheaded by Jon for refusing an order.',
+      it: 'Il candidato rivale alla scelta, poi decapitato da Jon per aver rifiutato un ordine.',
+    },
+  },
+  cpJon330: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, to whom Cotter writes from Hardhome for help. He is stranded, the Braavosi captains will take only women and children, and there are dead things in the woods and the water.',
+      it: 'Il Lord Comandante, a cui Cotter scrive da Aspra Dimora per chiedere aiuto. È bloccato, i capitani braavosiani accettano a bordo solo donne e bambini, e nei boschi e nell’acqua ci sono i morti.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season4Relationships = {
   // King's Landing (#1763). Books only: Tyrion IX (chapter 210), the trial.
   // The show has no Taena; episode 36, its trial, only orders the entry.
@@ -640,6 +672,30 @@ export const season4Relationships = {
       chapter: 223,
       source: 'chapter',
       value: [wall.cpJon223, wall.cpSam222, wall.cpJanos223, wall.cpStannis223],
+    },
+    // Stage 6, the Wall (#1964): the books' Jon X (321) and Jon XII (330).
+    // See `wall6`.
+    {
+      episode: 57,
+      chapter: 321,
+      source: 'chapter',
+      value: [
+        wall6.cpJon321,
+        wall6.cpJanos321,
+        wall.cpSam222,
+        wall.cpStannis223,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 330,
+      source: 'chapter',
+      value: [
+        wall6.cpJon330,
+        wall6.cpJanos321,
+        wall.cpSam222,
+        wall.cpStannis223,
+      ],
     },
   ],
   // The show: "The Children" (40), his gate. His book gate, Bran III of A

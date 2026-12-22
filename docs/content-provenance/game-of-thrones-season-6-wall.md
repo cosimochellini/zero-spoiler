@@ -164,3 +164,35 @@ orange, for the flame. Checked with no stage: the role steps of Jon, Edd, Davos,
 Melisandre, Tormund, Val and Cotter Pyke; Val's release at 311 (her captivity
 was never drawn); Jon's return (52) and the stage-5 and earlier deaths, already
 drawn.
+
+## Relationships (#1964)
+
+23 owners get stage-6 snapshots: 38 show entries and 55 book entries, 271 new
+cards. The six records this filing opened get theirs in
+`season-6.relationships.ts`, in a `wall` block; a returning owner's stay in the
+module that filed it, in a `wall6` block. The Wall row of `STAGE_6_GROUPS` lists
+them; `thronesSeason6WallRelationships.test.ts` checks 93 steps, in both
+locales, at each pin and one before, and keeps each out of the other medium. It
+also keeps the books-only owners off show pages, opens each new record at its
+gate, and holds the pages of the hanged mutineers and of Ser Patrek from their
+deaths on.
+
+Ordering: a show entry carries the Dance chapter its episode adapts (341 for 54,
+which adapts Jon XIII; 307 for 55, Jon VII; 344 otherwise); a book entry carries
+the episode that adapts its chapter (51 for Jon I and II, 52 for Jon III, 53 for
+Jon IV and V, 54 for Jon VI, 55 for Melisandre I and Jon VII, 56 for Jon VIII,
+57 for Jon IX, X and XIII, 58 for Jon XI and XII), as the filing ordered its
+steps.
+
+Kept to one medium: Bowen Marsh's page stays the books' (his show hanging is
+told on Jon's, Alliser's and Othell's pages); Olly's stays the show's; Davos's
+book side is the North's (#1965); Wun Weg Wun Dar Wun's show side stays pending,
+and no show card names him.
+
+Sources: the Game of Thrones Wiki's pages for episodes 51 to 55, 57, 59 and 60,
+at the revisions in `sources.json`; A Wiki of Ice and Fire's synopses of Jon's
+Dance chapters and Melisandre I, and its pages for the six new records and the
+Lord of Bones, unpinned (#1009).
+
+Left to other groups: Stannis's, Sansa's, Sam's and Gilly's own cards on Wall
+owners (#1965, #1971); Davos's book side (#1965).

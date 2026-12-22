@@ -193,6 +193,247 @@ const kingsLanding = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * The Wall (#1964): the six book-only records the Wall's filing opened in
+ * Jon's Dance chapters (#1947). Each entry is ordered by the season-6
+ * episode at the same point of the stage, as that filing ordered its
+ * steps: 56 for Jon VIII (311), 57 for Jon IX (316), Jon X (321) and Jon
+ * XIII (341). Wun Weg Wun Dar Wun's show side stays pending: no page read
+ * has his name said aloud in the show.
+ */
+const wall = {
+  // Wun Weg Wun Dar Wun: Jon VIII (311), his gate, Jon IX (316) and Jon
+  // XIII (341) (A Wiki of Ice and Fire, Chapters 39, 44 and 69 and Wun Weg
+  // Wun Dar Wun).
+  wwJon311: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander who brought him to Castle Black, and who talks with him as often as he can.',
+      it: 'Il Lord Comandante che lo ha portato a Castello Nero, e che parla con lui ogni volta che può.',
+    },
+  },
+  wwLeathers311: {
+    character: 'leathers',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'The wildling of the Watch who speaks with him in the Old Tongue and tells Jon his name.',
+      it: 'Il bruto dei Guardiani che parla con lui nell’Antica Lingua e dice a Jon il suo nome.',
+    },
+  },
+  wwSelyse316: {
+    character: 'selyse-baratheon',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The southern queen. He kneels before her and her daughter, but his laugh frightens her party.',
+      it: 'La regina del sud. Lui si inginocchia davanti a lei e alla figlia, ma la sua risata spaventa il seguito.',
+    },
+  },
+  wwShireen316: {
+    character: 'shireen-baratheon',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'The queen’s daughter, who stares at the giant in wonder.',
+      it: 'La figlia della regina, che guarda il gigante con meraviglia.',
+    },
+  },
+  wwJon316: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who warns the queen’s knight that the giant is a guest under guest right, and talks with him as often as he can.',
+      it: 'Il Lord Comandante, che ricorda al cavaliere della regina che il gigante è protetto dal diritto dell’ospite, e che parla con lui ogni volta che può.',
+    },
+  },
+  wwPatrek341: {
+    character: 'patrek-of-kings-mountain',
+    type: { en: 'Knight he kills', it: 'Cavaliere che uccide' },
+    summary: {
+      en: 'The queen’s knight, killed at Hardin’s Tower. Bleeding, the giant smashes Ser Patrek’s body against the tower.',
+      it: 'Il cavaliere della regina, ucciso alla Torre di Hardin. Sanguinante, il gigante sbatte il corpo di ser Patrek contro la torre.',
+    },
+  },
+  wwJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who tries to calm him after Ser Patrek’s death. Brothers of the Watch stab Jon as he does.',
+      it: 'Il Lord Comandante, che cerca di calmarlo dopo la morte di ser Patrek. Mentre lo fa, alcuni confratelli dei Guardiani pugnalano Jon.',
+    },
+  },
+  wwVal341: {
+    character: 'val',
+    type: { en: 'Woman he guards', it: 'Donna che protegge' },
+    summary: {
+      en: 'Dalla’s sister, whom he guards in Hardin’s Tower.',
+      it: 'La sorella di Dalla, che lui protegge nella Torre di Hardin.',
+    },
+  },
+  // Leathers: Jon VIII (311), his gate (A Wiki of Ice and Fire, Chapter 39
+  // and Leathers).
+  leJon311: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, before whom he swore his vows, and who makes him master-at-arms of Castle Black.',
+      it: 'Il Lord Comandante, davanti al quale ha pronunciato i voti, e che lo nomina maestro d’armi di Castello Nero.',
+    },
+  },
+  leBowen311: {
+    character: 'bowen-marsh',
+    type: { en: 'Lord Steward', it: 'Capo degli attendenti' },
+    summary: {
+      en: 'The head of the stewards, who objects to a wildling as master-at-arms.',
+      it: 'Il capo degli attendenti, che protesta contro un bruto come maestro d’armi.',
+    },
+  },
+  leWunWun311: {
+    character: 'wun-weg-wun-dar-wun',
+    type: { en: 'Giant', it: 'Gigante' },
+    summary: {
+      en: 'The giant he talked round in the weirwood grove, and whom he speaks with in the Old Tongue for Jon.',
+      it: 'Il gigante che ha convinto nel boschetto di alberi-diga, e con cui parla nell’Antica Lingua per conto di Jon.',
+    },
+  },
+  // Alys Karstark: Jon X (321), her gate (A Wiki of Ice and Fire, Chapters
+  // 44 and 49 and Sigorn).
+  akSigorn321: {
+    character: 'sigorn',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The Magnar of Thenn, whom she marries at Castle Black. They leap a burning ditch together.',
+      it: 'Il Magnar dei Thenn, che sposa a Castello Nero. I due saltano insieme un fossato in fiamme.',
+    },
+  },
+  akJon321: {
+    character: 'jon-snow',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The Lord Commander, to whom she fled from a forced marriage. She warns Jon that the Karstarks mean to betray Stannis, and he weds her to Sigorn.',
+      it: 'Il Lord Comandante, da cui è fuggita per sottrarsi a nozze forzate. Lo avverte che i Karstark vogliono tradire Stannis, e Jon le dà in sposo Sigorn.',
+    },
+  },
+  akArnolf321: {
+    character: 'arnolf-karstark',
+    type: { en: 'Great-uncle', it: 'Prozio' },
+    summary: {
+      en: 'Her great-uncle, who meant to wed her to his son Cregan to take Karhold. Arnolf is secretly in league with the Boltons.',
+      it: 'Il suo prozio, che voleva darla in sposa al figlio Cregan per prendersi Karhold. Arnolf è segretamente alleato dei Bolton.',
+    },
+  },
+  akMelisandre321: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who performs her wedding to Sigorn.',
+      it: 'La sacerdotessa rossa, che celebra le sue nozze con Sigorn.',
+    },
+  },
+  // Sigorn: Jon X (321), his gate (A Wiki of Ice and Fire, Chapter 49 and
+  // Sigorn).
+  sgAlys321: {
+    character: 'alys-karstark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'Rickard Karstark’s daughter, whom he weds at Castle Black. She believes Karhold will open to them and his two hundred Thenns.',
+      it: 'La figlia di Rickard Karstark, che lui sposa a Castello Nero. Lei crede che Karhold aprirà le porte a loro e ai suoi duecento Thenn.',
+    },
+  },
+  sgJon321: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who arranges his marriage to Alys Karstark.',
+      it: 'Il Lord Comandante, che combina il suo matrimonio con Alys Karstark.',
+    },
+  },
+  sgStyr321: {
+    character: 'styr',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, the Magnar killed in the attack on Castle Black.',
+      it: 'Suo padre, il Magnar ucciso nell’attacco a Castello Nero.',
+    },
+  },
+  sgMelisandre321: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who performs his wedding to Alys.',
+      it: 'La sacerdotessa rossa, che celebra le sue nozze con Alys.',
+    },
+  },
+  // Patrek of King's Mountain: Jon X (321), his gate (A Wiki of Ice and
+  // Fire, Chapters 44 and 49 and Patrek of King's Mountain). He dies in
+  // Jon XIII (341) and keeps these cards.
+  paSelyse321: {
+    character: 'selyse-baratheon',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, whom he escorts to Castle Black.',
+      it: 'La regina che serve, e che scorta fino a Castello Nero.',
+    },
+  },
+  paAlys321: {
+    character: 'alys-karstark',
+    type: { en: 'Bride he wanted', it: 'Sposa che voleva' },
+    summary: {
+      en: 'The Karstark girl wed to Sigorn. Ser Patrek thinks he would have made her a better husband.',
+      it: 'La ragazza dei Karstark data in sposa a Sigorn. Ser Patrek pensa che sarebbe stato per lei un marito migliore.',
+    },
+  },
+  paWunWun321: {
+    character: 'wun-weg-wun-dar-wun',
+    type: { en: 'Giant', it: 'Gigante' },
+    summary: {
+      en: 'The giant he drew his sword on when the queen reached Castle Black. Jon warned him that guest right protects the giant.',
+      it: 'Il gigante contro cui ha sguainato la spada all’arrivo della regina a Castello Nero. Jon lo ha avvertito che il gigante è protetto dal diritto dell’ospite.',
+    },
+  },
+  paVal321: {
+    character: 'val',
+    type: { en: 'Woman he admires', it: 'Donna che ammira' },
+    summary: {
+      en: 'Dalla’s sister, whom he is smitten with.',
+      it: 'La sorella di Dalla, di cui si è invaghito.',
+    },
+  },
+  // Gerrick Kingsblood: Jon XIII (341), his gate (A Wiki of Ice and Fire,
+  // Chapter 69 and Gerrick Kingsblood).
+  geSelyse341: {
+    character: 'selyse-baratheon',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who hails him King of the Wildlings and dresses him in Stannis’s clothes. She betroths his three daughters to her knights.',
+      it: 'La regina, che lo proclama Re dei bruti e lo veste con gli abiti di Stannis. Promette in sposa le sue tre figlie ai propri cavalieri.',
+    },
+  },
+  geAxell341: {
+    character: 'axell-florent',
+    type: { en: 'Daughter’s betrothed', it: 'Promesso sposo della figlia' },
+    summary: {
+      en: 'The queen’s uncle, betrothed to one of his daughters.',
+      it: 'Lo zio della regina, promesso sposo di una delle sue figlie.',
+    },
+  },
+  geTormund341: {
+    character: 'tormund',
+    type: { en: 'Doubter', it: 'Scettico' },
+    summary: {
+      en: 'The wildling chief, who says Gerrick comes from Raymun Redbeard’s younger brother, not from Raymun.',
+      it: 'Il capo dei bruti, che dice che Gerrick discende dal fratello minore di Raymun Barbarossa, non da Raymun.',
+    },
+  },
+  geJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who agreed to present his three daughters to the queen.',
+      it: 'Il Lord Comandante, che ha accettato di presentare le sue tre figlie alla regina.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season6Relationships = {
   // King's Landing (#1963). The show: "The Red Woman" (51), her gate, to
   // "The Winds of Winter" (60). The books: Cersei I (326), her gate, and
@@ -285,6 +526,105 @@ export const season6Relationships = {
         kingsLanding.rsKevan344,
         kingsLanding.rsMace344,
         kingsLanding.rsQyburn337,
+      ],
+    },
+  ],
+  // The Wall (#1964), books only: Jon VIII (311), his gate, Jon IX (316)
+  // and Jon XIII (341).
+  'wun-weg-wun-dar-wun': [
+    {
+      episode: 56,
+      chapter: 311,
+      source: 'chapter',
+      value: [wall.wwJon311, wall.wwLeathers311],
+    },
+    {
+      episode: 57,
+      chapter: 316,
+      source: 'chapter',
+      value: [
+        wall.wwSelyse316,
+        wall.wwShireen316,
+        wall.wwJon316,
+        wall.wwLeathers311,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall.wwPatrek341,
+        wall.wwJon341,
+        wall.wwVal341,
+        wall.wwShireen316,
+        wall.wwLeathers311,
+      ],
+    },
+  ],
+  // Books only: Jon VIII (311), his gate.
+  'leathers': [
+    {
+      episode: 56,
+      chapter: 311,
+      source: 'chapter',
+      value: [wall.leJon311, wall.leBowen311, wall.leWunWun311],
+    },
+  ],
+  // Books only: Jon X (321), her gate.
+  'alys-karstark': [
+    {
+      episode: 57,
+      chapter: 321,
+      source: 'chapter',
+      value: [
+        wall.akSigorn321,
+        wall.akJon321,
+        wall.akArnolf321,
+        wall.akMelisandre321,
+      ],
+    },
+  ],
+  // Books only: Jon X (321), his gate.
+  'sigorn': [
+    {
+      episode: 57,
+      chapter: 321,
+      source: 'chapter',
+      value: [
+        wall.sgAlys321,
+        wall.sgJon321,
+        wall.sgStyr321,
+        wall.sgMelisandre321,
+      ],
+    },
+  ],
+  // Books only: Jon X (321), his gate. He dies in Jon XIII (341) and
+  // keeps the cards he died with.
+  'patrek-of-kings-mountain': [
+    {
+      episode: 57,
+      chapter: 321,
+      source: 'chapter',
+      value: [
+        wall.paSelyse321,
+        wall.paAlys321,
+        wall.paWunWun321,
+        wall.paVal321,
+      ],
+    },
+  ],
+  // Books only: Jon XIII (341), his gate.
+  'gerrick-kingsblood': [
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall.geSelyse341,
+        wall.geAxell341,
+        wall.geTormund341,
+        wall.geJon341,
       ],
     },
   ],
