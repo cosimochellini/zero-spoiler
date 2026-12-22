@@ -71,6 +71,26 @@ export const NAMI_GONE_AGAIN = {
   note: 'Chapter 469 and episode 364 (Chapter_469, Episode_364): the giant’s rampage reaches Sanji and Absalom, Absalom takes Nami back and plans to finish the wedding. The leg through the ceiling and the sleeping pills are in the chapter page only and are left out. Second captured step (#2294).',
 }
 
+export const CHOPPER_IN_THE_MIRROR = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_836',
+  note: 'Chapter 836 and episode 797 (Chapter_836, Episode_797): Brûlée turns the copies back into animals, shows Chopper and Carrot in a mirror, drops it, and they still talk to Luffy. Captured step at the same pair; at 796/835 the trees overrun him and nobody says he is held (#2294).',
+}
+
+export const CHOPPER_OUT_OF_HIS_CHAINS = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_815',
+  note: 'Chapter 849 and episodes 814–815 (Chapter_849, Episode_814, Episode_815): the frog, the pot, Chopper small again and out of his chains, the Rumble Ball, Monster Point on the crocodile, the last man blinded by Carrot. Pinned to 849 and rewritten (#2294): the hours of running, being caught on purpose and the boiling of both had no page behind them.',
+}
+
+export const BROOK_HELD_BY_BIG_MOM = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_820',
+  note: 'Chapters 851 and 853 and episodes 818–820 (Chapter_851, Chapter_853, Episode_818, Episode_820): Brook keeps getting up against Zeus and Prometheus, is captured, his clothes are searched, nothing is missing, Big Mom praises him and pets him. Replaces a story of his cut on Prometheus: the chapter pages do not show it before 854. Captured step at the same pair (#2294).',
+}
+
+export const BROOK_OUT_OF_HER_ARMS = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_855',
+  note: 'Chapter 855 and episode 823 (Chapter_855, Episode_823): the skeleton with seaweed, the three failed tries, Nami wakes him, he screams at the double, Big Mom throws Prometheus, Jinbe brings them back. The rubbings in his skull are episode 824 and stay out. Alive step at the same pair (#2294).',
+}
+
 export const CHRONICLE_SOURCES_2 = {
   'jesus-burgess': {
     '151:234': {

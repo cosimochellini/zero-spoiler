@@ -102,6 +102,45 @@ describe('Nami and Absalom', () => {
   })
 })
 
+describe('the prisoners of Totto Land', () => {
+  // Brûlée shows Chopper in her mirror in chapter 836, episode 797, and he is
+  // out in 849 / 815. Big Mom holds Brook from 853 / 820 to 855 / 823.
+  // Perospero's candy binds the Vinsmokes in 864 / 834 and Sanji breaks it in
+  // 865 / 835 (#2294).
+  const TABLE = [
+    ['captured', 834, 864, 'both'],
+    ['alive', 835, 865, 'both'],
+  ]
+
+  it.each([
+    {
+      owner: 'tony-tony-chopper',
+      held: [
+        ['captured', 797, 836, 'both'],
+        ['alive', 815, 849, 'both'],
+      ],
+    },
+    {
+      owner: 'brook',
+      held: [
+        ['captured', 820, 853, 'both'],
+        ['alive', 823, 855, 'both'],
+      ],
+    },
+    { owner: 'vinsmoke-judge', held: TABLE },
+    { owner: 'vinsmoke-reiju', held: TABLE },
+    { owner: 'vinsmoke-ichiji', held: TABLE },
+    { owner: 'vinsmoke-niji', held: TABLE },
+    { owner: 'vinsmoke-yonji', held: TABLE },
+  ])('holds $owner, then frees them', ({ held, owner }) => {
+    const steps = statusOf(owner).filter(
+      ([, episode]) => Number(episode) > 796 && Number(episode) < 842,
+    )
+
+    expect(steps.slice(-2)).toStrictEqual(held)
+  })
+})
+
 describe('Zoro at Shells Town', () => {
   // Tied to the post on Helmeppo's month-long terms from his gate, and off it
   // where Luffy brings back his swords: chapter 6, episode 3.
@@ -145,6 +184,14 @@ describe('the stories that tell a capture', () => {
     { owner: 'nami', en: 'In Sanji’s arms', at: [359, 464] },
     { owner: 'nami', en: 'Gone again', at: [364, 469] },
     { owner: 'nami', en: 'The wedding Lola interrupts', at: [366, 471] },
+    { owner: 'tony-tony-chopper', en: 'Inside the mirror', at: [797, 836] },
+    {
+      owner: 'tony-tony-chopper',
+      en: 'Prisoners in the Mirro-World',
+      at: [815, 849],
+    },
+    { owner: 'brook', en: 'In Big Mom’s hands', at: [820, 853] },
+    { owner: 'brook', en: 'Brook’s double', at: [823, 855] },
     { owner: 'nami', en: 'Caught', at: [993, 985] },
     { owner: 'nami', en: 'Free again', at: [996, 987] },
   ])('opens $owner’s “$en” at $at.0/$at.1', ({ at, en, owner }) => {

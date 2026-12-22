@@ -1,4 +1,8 @@
 import {
+  BROOK_HELD_BY_BIG_MOM,
+  BROOK_OUT_OF_HER_ARMS,
+  CHOPPER_IN_THE_MIRROR,
+  CHOPPER_OUT_OF_HIS_CHAINS,
   DRESSROSA_THE_DIE,
   EGGHEAD_A_TOUCH_FROM_DEVON,
   NAMI_GONE_AGAIN,
@@ -1049,10 +1053,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_622',
       note: "Moved well past the issue's 611–614: Mocha collapses in 614 and is not confirmed recovered until the celebration in 622. Second pass: Chopper is left choosing between sedating the rest and saving her, and the mass sedation is Sanji's and the marines' — the story no longer credits him with it, nor with the cure, which is Law's surgery.",
     },
-    815: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_815',
-      note: 'Corrected twice from the candidate 805–806: the first pass moved it to 816, but a second, independent pass found the Brûlée defeat/capture fully resolves by the end of 815 itself — 816 only continues the Mirro-World search and adds nothing to this thread. The eleven-hours detail in the original candidate belongs to Luffy’s separate fight against Cracker, not to Chopper’s time here, so it was dropped.',
-    },
+    797: CHOPPER_IN_THE_MIRROR,
+    815: CHOPPER_OUT_OF_HIS_CHAINS,
     928: {
       source: 'https://onepiece.fandom.com/wiki/Episode_928',
       note: 'Candidate 926–928 (Qref ep=926,928). Episode 926 ends on Big Mom waking without memory on the beach (found by Chopper, Tama, Momonosuke and Kiku); the name Olin is 927; the trip to Okobore Town, Tsuru’s red bean soup and Tama’s idea of luring her to Udon, where Luffy is imprisoned, are 928, so the story is filed there. The wiki spells the fake name Olin, not O-Lin. Tsuru is left unnamed because the tsuru record is the Marine vice admiral. The ride to Udon itself starts in 929 and is not told.',
@@ -1259,10 +1261,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_653',
       note: 'Filed at the bottom of the 653–654 range: the trick, the cut and the whole ship reverting are all inside 653; 654 only opens after the fight. Second pass: she restores his instrument as well as his blade, and his pretext is to play alongside her.',
     },
-    820: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_820',
-      note: 'Corrected from the candidate range 818–820: episode 818 only shows Brook’s stand beginning, and 819 has no Brook content; 820 is where he lands one grounded strike that wounds Big Mom’s fire homie despite its flames. Stops before the strip-search/pet-decision/text-reveal beats that ep 827 alone owns, so the two stories do not overlap.',
-    },
+    820: BROOK_HELD_BY_BIG_MOM,
+    823: BROOK_OUT_OF_HER_ARMS,
     827: {
       source: 'https://onepiece.fandom.com/wiki/Episode_827',
       note: 'Second pass: moved from 869. Big Mom overpowers him and keeps him as a pet (eps 818–820); he pulls the rubbings out of his skull in 827.',

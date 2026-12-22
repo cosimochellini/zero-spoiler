@@ -132,14 +132,23 @@ export const thrillerBarkChronicles = {
     },
     {
       episode: 820,
+      chapter: 853,
       value: {
-        title: {
-          it: 'Una ferita allo homie di fuoco',
-          en: 'A wound on the fire homie',
-        },
+        title: { it: 'Nelle mani di Big Mom', en: 'In Big Mom’s hands' },
         body: {
-          it: 'Nella Stanza del Tesoro, Brook affronta da solo [[charlotte-linlin|Big Mom]] per guadagnare il tempo necessario a intrufolarsi tra i Road Poneglyph e copiarne il testo. I suoi homie di fuoco e fulmine lo massacrano colpo su colpo, e lui non riesce a scalfire la pelle della sua padrona nemmeno quando la sorprende alle spalle. Ridotto quasi allo stremo, a terra, sferra un ultimo fendente e taglia lo homie di fiamme, che pure dovrebbe essere intoccabile. È un colpo isolato in una battaglia persa in partenza, ma basta a incrinare, per un istante, l’aura di invincibilità di un’Imperatrice.',
-          en: 'In the Room of Treasure, Brook stands alone against [[charlotte-linlin|Big Mom]], buying himself time to slip toward the Road Poneglyphs and copy their text. Her fire homie and lightning homie batter him relentlessly, and even a surprise strike from behind fails to dent her skin. Beaten down and lying on the ground, he manages one last stroke and cuts the flame creature, a homie that should be untouchable. It is a single, isolated win inside a fight he cannot hope to survive, but enough, for a moment, to crack an Emperor’s aura of invincibility.',
+          it: 'Brook è entrato nella Stanza del Tesoro per copiare i Poneglyph di [[charlotte-linlin|Big Mom]], e lei lo ha trovato lì. Lui si è rialzato più volte sotto i colpi dei suoi homie, il sole [[prometheus|Prometheus]] e la nuvola [[zeus|Zeus]], ma non può batterli, e Big Mom lo cattura. I soldati degli scacchi frugano tra i suoi vestiti e riferiscono che non ha rubato niente. Big Mom, di buon umore, si complimenta con lui per come ha affrontato i suoi soldati e lo coccola come un animaletto.',
+          en: 'Brook has got into the Room of Treasure to copy [[charlotte-linlin|Big Mom]]’s Poneglyphs, and she has found him there. He has got up again and again under the blows of her homies, the sun [[prometheus|Prometheus]] and the cloud [[zeus|Zeus]], but he cannot beat them, and Big Mom captures him. The chess soldiers go through his clothes and report that he has stolen nothing. Big Mom, in a good mood, praises him for the way he handled her soldiers and pets him like an animal of hers.',
+        },
+      },
+    },
+    {
+      episode: 823,
+      chapter: 855,
+      value: {
+        title: { it: 'Il sosia di Brook', en: 'Brook’s double' },
+        body: {
+          it: 'Da uno specchio [[nami|Nami]], [[tony-tony-chopper|Chopper]], [[carrot|Carrot]], [[pedro|Pedro]] e [[jinbe|Jinbe]] vedono Brook tra le braccia di [[charlotte-linlin|Big Mom]], che dorme. Per sostituirlo preparano un sosia: uno scheletro della sala delle esecuzioni, con delle alghe al posto dei capelli. Chopper, Carrot e Pedro ci provano uno dopo l’altro, e ognuno deve tornare indietro di corsa. Poi Nami raggiunge Brook e lo sveglia. Lui vede il sosia e urla, Big Mom scaglia contro di loro [[prometheus|Prometheus]], e Jinbe riporta tutti e due nel Mirro-World appena in tempo.',
+          en: 'Through a mirror [[nami|Nami]], [[tony-tony-chopper|Chopper]], [[carrot|Carrot]], [[pedro|Pedro]] and [[jinbe|Jinbe]] see Brook in the arms of [[charlotte-linlin|Big Mom]], who is asleep. They make a double to take his place: a skeleton from the execution room, with seaweed for hair. Chopper, Carrot and Pedro try one after another, and each has to run back. Then Nami reaches Brook and wakes him. He sees the double and screams, Big Mom hurls [[prometheus|Prometheus]] at them, and Jinbe gets them both back into the Mirro-World just in time.',
         },
       },
     },

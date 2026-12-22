@@ -1419,7 +1419,15 @@ export const alabasta: OnePieceSaga = {
         it: 'Il branco lo ha cacciato per il naso blu e gli uomini gli hanno sparato perché parlava. Un ciarlatano con la bandiera dei pirati sulla giacca lo ha raccolto, gli ha dato un nome e gli ha insegnato che non esiste malattia che non si possa curare. Ora vive su una montagna con la dottoressa più anziana e più temuta dell’isola, e scappa da chiunque gli parli.',
         en: 'His herd drove him out over the blue nose and men shot at him because he talked. A quack with a pirate flag on his coat took him in, gave him a name and taught him that there is no illness that cannot be cured. Now he lives on a mountain with the oldest and most feared doctor on the island, and runs from anyone who speaks to him.',
       },
-      status: [{ episode: 83, value: 'alive' }],
+      status: [
+        { episode: 83, value: 'alive' },
+        // Episode 797 adapts chapter 836: Brûlée shows him and Carrot shut in
+        // her mirror (#2294). At 796/835 the trees only overrun him.
+        { episode: 797, chapter: 836, value: 'captured' },
+        // Episode 815 adapts chapter 849: out of his chains since 814, he and
+        // Carrot beat the last of Brûlée’s house.
+        { episode: 815, chapter: 849, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 83,
