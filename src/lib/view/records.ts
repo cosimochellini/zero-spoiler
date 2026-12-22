@@ -556,9 +556,13 @@ export interface StorySubject {
   name: string
 }
 
-/** One story on the home page: a reached entry, and whose page it leads to. */
+/**
+ * One story on the home page: a reached entry, and every character whose
+ * chronicle tells it. A scene several chronicles file is one story, as on an
+ * arc's page (`ArcStory`).
+ */
 export interface HomeStory extends ChronicleEntry {
-  subject: StorySubject
+  subjects: StorySubject[]
 }
 
 /**

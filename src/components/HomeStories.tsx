@@ -1,10 +1,9 @@
 import * as stylex from '@stylexjs/stylex'
-import { Link } from '@tanstack/react-router'
 import type { ReactElement } from 'react'
 
-import { Prose } from '~/components/CharacterChronicle'
+import { Prose, Subjects } from '~/components/CharacterChronicle'
 import { useT } from '~/i18n/LocaleContext'
-import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
+import { useThreshold } from '~/lib/progress/BookmarkContext'
 import type { HomeStory } from '~/lib/view/records'
 import {
   color,
@@ -33,12 +32,12 @@ export interface HomeMoreStoriesProps {
 }
 
 /**
- * A story's key in the ledger: its subject and the episode and chapter it
+ * A story's key in the ledger: its first owner and the episode and chapter it
  * concludes at. A manga-only arc past the anime's last episode files every
  * story at that episode, so the chapter tells them apart.
  */
 function keyOf(story: HomeStory): string {
-  return `${story.subject.id}:${String(story.revealedAtEpisode)}:${String(story.revealedAtChapter)}`
+  return `${story.subjects[0]?.id ?? ''}:${String(story.revealedAtEpisode)}:${String(story.revealedAtChapter)}`
 }
 
 /**
@@ -134,24 +133,18 @@ interface StoryProps {
   story: HomeStory
 }
 
-/** The mark in the reader's unit, and whose story it is, as one line. */
+/** The mark in the reader's unit, and whose story it is: every owner, linked. */
 function Byline({ story }: StoryProps): ReactElement {
-  const { series, locale } = useSeriesParams()
   const threshold = useThreshold()
 
   return (
-    <p {...stylex.props(styles.byline)}>
-      <span {...stylex.props(styles.mark)}>
-        {threshold('home.storyAt', story)}
-      </span>
-      <Link
-        params={{ series, locale, id: story.subject.id }}
-        to="/$series/$locale/characters/$id"
-        {...stylex.props(styles.subject)}
-      >
-        {story.subject.name}
-      </Link>
-    </p>
+    <div {...stylex.props(styles.byline)}>
+      <p {...stylex.props(styles.mark)}>{threshold('home.storyAt', story)}</p>
+      <Subjects
+        quiet
+        subjects={story.subjects}
+      />
+    </div>
   )
 }
 
@@ -225,7 +218,6 @@ const styles = stylex.create({
     minWidth: 0,
   },
   byline: {
-    margin: 0,
     gap: space.md,
     alignItems: 'baseline',
     display: 'flex',
@@ -234,6 +226,7 @@ const styles = stylex.create({
   // The episode in the same voice as the point in the fold: mono, accent,
   // tabular, so a column of them lines up down the ledger.
   mark: {
+    margin: 0,
     color: color.accent,
     fontFamily: font.mono,
     fontSize: text.xs,
@@ -242,23 +235,6 @@ const styles = stylex.create({
     letterSpacing: '0.1em',
     lineHeight: leading.body,
     textTransform: 'uppercase',
-  },
-  subject: {
-    color: { 'default': color.ink2, ':hover': color.accent },
-    fontSize: text.base,
-    fontWeight: 600,
-    lineHeight: leading.body,
-    outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
-    outlineOffset: space.xs3,
-    outlineStyle: 'solid',
-    outlineWidth: rule.fine,
-    textDecorationColor: { 'default': color.rule2, ':hover': color.accent },
-    textDecorationLine: 'underline',
-    textDecorationThickness: rule.hair,
-    textUnderlineOffset: '3px',
-    transitionDuration: dur.micro,
-    transitionProperty: 'color, text-decoration-color',
-    transitionTimingFunction: ease.out,
   },
   title: {
     margin: 0,
