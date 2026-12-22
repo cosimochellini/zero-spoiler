@@ -238,8 +238,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 834,
       name: { it: 'Charlotte Perospero', en: 'Charlotte Perospero' },
       summary: {
-        it: 'Il primogenito di Big Mom, ministro delle caramelle, che strascica le parole, lecca un bastone a spirale e costruisce con le caramelle.',
-        en: 'Big Mom’s eldest son, minister of candy, who drawls his words, licks a spiral cane and builds things out of candy.',
+        it: 'Il primogenito di Big Mom, ministro delle caramelle, che lecca un bastone a spirale e costruisce con le caramelle.',
+        en: 'Big Mom’s eldest son, minister of candy, who licks a spiral cane and builds things out of candy.',
       },
       visual: { art: 'charlotte-perospero', tint: 'pink' },
     },
@@ -1371,8 +1371,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-perospero'],
       role: { it: 'Ministro delle caramelle', en: 'Minister of candy' },
       log: {
-        it: 'È il figlio più grande della famiglia e si comporta come tale, con il cilindro in testa e un modo di parlare che allunga l’ultima sillaba di ogni frase. Governa l’isola delle caramelle e trasforma in caramella quello che vuole: con le caramelle ha costruito un laboratorio intero.',
-        en: 'He is the eldest child of the house and behaves like it, a top hat above and a drawl that stretches the last syllable of every sentence. He governs the candy island and turns what he likes into candy: he has built an entire laboratory out of it.',
+        it: 'È il figlio più grande della famiglia e si comporta come tale, con il cilindro in testa e un grosso bastone di caramella che lecca spesso. Governa l’isola delle caramelle e trasforma in caramella quello che vuole: con le caramelle ha costruito un laboratorio intero.',
+        en: 'He is the eldest child of the house and behaves like it, a top hat on his head and a big candy cane he often licks. He governs the candy island and turns what he likes into candy: he has built an entire laboratory with it.',
       },
       status: [{ episode: 795, value: 'alive' }],
       affiliation: [
@@ -1733,8 +1733,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-smoothie'],
       role: SWEET_COMMANDER_ROLE,
       log: {
-        it: 'È una delle tre Sweet Commander, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Una donna la implora di avere pietà, e lei la strizza finché non resta più niente. Fino al tea party non ha niente da fare, così si offre di sorvegliare lei i Poneglyph.',
-        en: 'She is one of the three Sweet Commanders, the minister of juice and the 14th daughter of the Charlotte family. A woman begs her for mercy, and she wrings her until nothing is left. She has nothing to do until the tea party, so she offers to guard the Poneglyphs herself.',
+        it: 'È una delle tre Sweet Commander, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Una donna la implora di avere pietà, e lei la strizza finché non resta più niente. Chiede perché serva proprio lei a sorvegliare i Poneglyph, ma è disposta a farlo lo stesso.',
+        en: 'She is one of the three Sweet Commanders, the minister of juice and the 14th daughter of the Charlotte family. A woman begs her for mercy, and she wrings her until nothing is left. She asks why she is needed to guard the Poneglyphs, but she is willing to do it all the same.',
       },
       status: [{ episode: 812, value: 'alive' }],
       affiliation: [
@@ -2607,8 +2607,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.napoleon,
       role: { it: 'Homie bicorno di Big Mom', en: 'Big Mom’s bicorne homie' },
       log: {
-        it: 'È il bicorno rosa che Big Mom porta in testa, un cappello con occhi e bocca, e parla come tutti gli altri suoi homie. Quando nella Stanza del Tesoro lei affronta un intruso, lo chiama per nome insieme alla sua nuvola e al suo sole, e lui risponde subito: “Sì, mamma.”',
-        en: 'He is the pink bicorne Big Mom wears on her head, a hat with eyes and a mouth, and he talks like the rest of her homies. When she faces an intruder in the Room of Treasure she calls him by name alongside her thundercloud and her sun, and he answers at once: “Yes, Mama.”',
+        it: 'È il bicorno rosa che Big Mom porta in testa, un cappello con occhi e bocca, e parla come tutti gli altri suoi homie. Quando lei travolge la città in preda alla furia, cerca di convincerla a non distruggerla. Quando nella Stanza del Tesoro lei affronta un intruso, lo chiama per nome insieme alla sua nuvola e al suo sole, e lui risponde subito: “Sì, mamma.”',
+        en: 'He is the pink bicorne Big Mom wears on her head, a hat with eyes and a mouth, and he talks like the rest of her homies. During her rampage through the city he tries to talk her out of destroying it. When she faces an intruder in the Room of Treasure she calls him by name alongside her thundercloud and her sun, and he answers at once: “Yes, Mama.”',
       },
       status: [
         { episode: 816, value: 'alive' },

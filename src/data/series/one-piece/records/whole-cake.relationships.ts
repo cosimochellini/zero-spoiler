@@ -1938,8 +1938,8 @@ const links = {
     character: 'brook',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Napoleon strikes Brook when the skeleton charges at Big Mom.',
-      it: 'Napoleon colpisce Brook quando lo scheletro si lancia contro Big Mom.',
+      en: 'Napoleon, Zeus and Prometheus batter Brook, who keeps getting back up.',
+      it: 'Napoleon, Zeus e Prometheus colpiscono Brook, che continua a rialzarsi.',
     },
   },
   'feldStussy': {

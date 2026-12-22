@@ -3516,7 +3516,7 @@ export const CHRONICLE_SOURCES = {
     },
     818: {
       source: 'https://onepiece.fandom.com/wiki/Episode_818',
-      note: "Long Summary: Zeus and Prometheus shrug off Brook's soul power and squabble over which of them finishes him, until Napoleon, the bicorne on Big Mom's head, pulls out a concealed sword and strikes Brook with it. Transcript: the protest that Napoleon cut in and the reply that the other two were too slow; JP 818 00:15:30 a complaint that Napoleon stole the kill.",
+      note: "Anime only (Anime Notes: the manga first shows the sword form at chapter 855). Long Summary: Zeus and Prometheus shrug off Brook's soul power and squabble over which of them finishes him, until Napoleon, the bicorne on Big Mom's head, pulls out a concealed sword and strikes Brook with it. Transcript: the protest that Napoleon cut in and the reply that the other two were too slow; JP 818 00:15:30 a complaint that Napoleon stole the kill.",
     },
   },
   'lu-feld': {
@@ -6113,7 +6113,7 @@ export const CHRONICLE_SOURCES = {
   'charlotte-smoothie': {
     '812:854': {
       source: 'https://onepiece.fandom.com/wiki/Episode_812',
-      note: "Threshold entry, at the record pair. Chapter 846 and episode 812 (Chapter_846: Sweet Commander Smoothie squeezing juice out of a person and drinking it, asking why her protection is needed but willing; Episode_812: Tamago explains the Poneglyphs to her while she wrings liquid out of a woman like a cloth and asks why they need extra security). Pedro, Tamago's reason, is left out of the text. Chapter 854 is the record chapter. https://onepiece.fandom.com/wiki/Chapter_846",
+      note: "Threshold entry, at the record pair. Chapter 846 and episode 812 (Chapter_846: Sweet Commander Smoothie squeezing juice out of a person and drinking it, asking why her protection is needed but willing, and nothing more: her free time and guarding them herself are on neither page and are left out; Episode_812: Tamago explains the Poneglyphs to her while she wrings liquid out of a woman like a cloth and asks why they need extra security). Pedro, Tamago's reason, is left out of the text. Chapter 854 is the record chapter. https://onepiece.fandom.com/wiki/Chapter_846",
     },
     '820:854': {
       source: 'https://onepiece.fandom.com/wiki/Episode_820',
