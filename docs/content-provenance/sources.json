@@ -142,6 +142,16 @@
       "contentSha256": "54ced05abab3706901eb04ada056096495207ea67da594851093c7474d38cde3",
       "locale": "en"
     },
+    "en-Awa_Awa_no_Mi.json": {
+      "locale": "en",
+      "title": "Awa Awa no Mi",
+      "revision": 2137415,
+      "revisionDate": "2026-11-09T03:39:01Z",
+      "url": "https://onepiece.fandom.com/wiki/Awa_Awa_no_Mi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2137415",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2137415",
+      "contentSha256": "5871da45b6d6d1afe2e49026465aa4a0c435a12a39435b7cdbcccf4f32d0a0e2"
+    },
     "en-Babanuki.json": {
       "locale": "en",
       "title": "Babanuki",
@@ -8352,6 +8362,16 @@
       "contentSha256": "a622a8315987482d258431bc373bf404d6ae11cdb56251137a44474e526a4476",
       "locale": "en"
     },
+    "en-Doa_Doa_no_Mi.json": {
+      "locale": "en",
+      "title": "Doa Doa no Mi",
+      "revision": 2132948,
+      "revisionDate": "2026-09-20T03:07:30Z",
+      "url": "https://onepiece.fandom.com/wiki/Doa_Doa_no_Mi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2132948",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2132948",
+      "contentSha256": "22bd672de772969f2aa785b6ceb36f3f6c74f9d373a7b0b7ca61a07fe8a8eca8"
+    },
     "en-Dobon.json": {
       "locale": "en",
       "title": "Dobon",
@@ -10521,6 +10541,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2053328",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2053328",
       "contentSha256": "5908805ed066ea6687f5490ec72ed442a5da016e11849b095ff625a6f788dc2a"
+    },
+    "en-Episode_243.json": {
+      "locale": "en",
+      "title": "Episode 243",
+      "revision": 2101314,
+      "revisionDate": "2026-02-09T04:09:50Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_243",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2101314",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2101314",
+      "contentSha256": "34b8487f8fd7144cdd2f819d2af77e7b12e039b433a71c5b96d9553ef48e5a8c"
     },
     "en-Episode_245-814.json": {
       "locale": "en",

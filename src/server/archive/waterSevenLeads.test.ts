@@ -25,7 +25,12 @@ const STORIES = [
     chapter: 315,
   },
   { owner: 'porche', en: 'The Cutie Wagon', episode: 210, chapter: 315 },
-  { owner: 'kokoro', en: 'A letter for Iceburg', episode: 230, chapter: 327 },
+  {
+    owner: 'kokoro',
+    en: 'A letter of recommendation',
+    episode: 229,
+    chapter: 323,
+  },
   { owner: 'kokoro', en: 'Only a rumour', episode: 240, chapter: 339 },
   { owner: 'kokoro', en: 'The first driver', episode: 256, chapter: 358 },
   { owner: 'kokoro', en: 'The runaway train', episode: 263, chapter: 375 },
@@ -242,20 +247,79 @@ describe('The books of Ohara', () => {
   })
 })
 
+function truceOf(id: string): unknown {
+  return archive
+    .datedOf(recordIn(archive, id), 'chronicle')
+    .find(({ gate }) => gate.revealedAtEpisode === 1109)?.value
+}
+
+describe('A truce in cuffs', () => {
+  // One scene (#1999): both agents wake in the cuffs and fight free of them.
+  it('is one story, told by Lucci and Kaku', () => {
+    expect(truceOf('rob-lucci')).toMatchObject({
+      title: { en: 'A truce in cuffs' },
+    })
+    expect(truceOf('kaku')).toStrictEqual(truceOf('rob-lucci'))
+  })
+})
+
+describe('The fruits of Kalifa and Blueno', () => {
+  // Kalifa's is named at chapter 408, not at 403 where its soap first shows.
+  it.each([
+    {
+      id: 'kalifa',
+      fruit: 'bubble-bubble-fruit',
+      gate: { revealedAtEpisode: 293, revealedAtChapter: 408 },
+    },
+    {
+      id: 'blueno',
+      fruit: 'door-door-fruit',
+      gate: { revealedAtEpisode: 243, revealedAtChapter: 343 },
+    },
+  ])('names $id’s $fruit in the scene that says it', ({ fruit, gate, id }) => {
+    expect(archive.datedOf(recordIn(archive, id), 'devilFruit')).toMatchObject([
+      { gate, value: [fruit] },
+    ])
+  })
+})
+
+function statusStepsOf(id: string): unknown[] {
+  return archive
+    .datedOf(recordIn(archive, id), 'status')
+    .map(({ gate, value }) => [
+      value,
+      gate.revealedAtEpisode,
+      gate.revealedAtChapter,
+    ])
+}
+
+describe('Lucci held at Egghead', () => {
+  // Cuffed and freed with Kaku; the bubble of chapter 1091 is Kaku's alone.
+  it.each([
+    ['Put to sleep', 1105, 1073],
+    ['A truce in cuffs', 1109, 1076],
+  ])('tells “%s” at episode %i and chapter %i', (en, episode, chapter) => {
+    expect(
+      archive
+        .datedOf(recordIn(archive, 'rob-lucci'), 'chronicle')
+        .find(({ value }) => value.title.en === en)?.gate,
+    ).toStrictEqual({ revealedAtEpisode: episode, revealedAtChapter: chapter })
+  })
+
+  it('is captured once and freed once', () => {
+    expect(statusStepsOf('rob-lucci').slice(1)).toStrictEqual([
+      ['captured', 1105, 1073],
+      ['alive', 1109, 1076],
+    ])
+  })
+})
+
 describe('Kaku held at Egghead', () => {
   // Cuffed in seastone at chapter 1073, episode 1105, freed by Shaka's keys at
   // chapter 1076, episode 1109; trapped in Sanji's seastone bubble at chapter
   // 1091, episode 1125, let out by Stussy at chapter 1119, episode 1151.
   it('is captured twice and freed twice', () => {
-    const steps = archive
-      .datedOf(recordIn(archive, 'kaku'), 'status')
-      .map(({ gate, value }) => [
-        value,
-        gate.revealedAtEpisode,
-        gate.revealedAtChapter,
-      ])
-
-    expect(steps.slice(1)).toStrictEqual([
+    expect(statusStepsOf('kaku').slice(1)).toStrictEqual([
       ['captured', 1105, 1073],
       ['alive', 1109, 1076],
       ['captured', 1125, 1091],

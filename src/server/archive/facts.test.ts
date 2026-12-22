@@ -206,8 +206,8 @@ describe('the facts a bookmark reaches', () => {
     'keeps the introductory station logs within their sourced scenes in $locale',
     ({ locale, letter, track, rails, backways }) => {
       for (const bookmark of [
-        { mode: 'episode', episode: 230 },
-        { mode: 'chapter', chapter: 325 },
+        { mode: 'episode', episode: 229 },
+        { mode: 'chapter', chapter: 323 },
       ] as const) {
         const kokoro = JSON.stringify(characterPage('kokoro', bookmark, locale))
         const chimney = JSON.stringify(

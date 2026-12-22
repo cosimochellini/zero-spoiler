@@ -2071,31 +2071,39 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'rob-lucci': {
-    230: {
+    '230': {
       source: 'https://onepiece.fandom.com/wiki/Episode_230',
       note: 'Debut: the Galley-La shipwrights beat Mikazuki’s crew with a cannon and the Straw Hats find a crowd praising the shipwrights, including Lucci (episode 230 subtitles also cheer Lulu and Tilestone); Hattori debuts with him here (Hattori page, ch.323/ep.230). The ventriloquism is not in the ep.230 summaries (History cites it at ep.232), so the story only says a pigeon is perched on him. Second pass: the claim that the women think him handsome was unattested and removed. Chapter (#169): the last event is chapter 324, at or below the record’s own chapter 326, so no pin.',
     },
-    232: {
+    '232': {
       source: 'https://onepiece.fandom.com/wiki/Episode_232',
       note: 'Chapter 327 introduces Rob Lucci by his full name as a Dock One foreman (Rob Lucci page intro Qref chap=327 ep=232). The frozen record keeps Lucci, the name the crowd uses at episode 230. nameSaidAt permits earlier mentions only and cannot gate a later full name.',
     },
-    246: {
+    '246': {
       source: 'https://onepiece.fandom.com/wiki/Episode_246',
       note: 'Unmasking at ep.243, the CP9 explanation and the Franky deduction at 244, Paulie cut down with Shigan and the transformation begun at the end of 245; the leopard fruit is named, the building cut in half and Luffy and Zoro thrown out at 246. Records: the CP9 affiliation of Lucci, Kaku, Kalifa and Blueno moved from 264 to 244 (Lucci as the strongest agent to 266, where Fukurou measures 4000 doriki), and the CP9 fruits from 273 to the episodes that name them: Door 243, Leopard 246, Giraffe and Wolf 286, Bubble 293.',
     },
-    294: {
+    '294': {
       source: 'https://onepiece.fandom.com/wiki/Episode_294',
       note: 'Lucci is never on the Bridge of Hesitation here: at 288 he admits letting Chimney follow, at 293 he sends Spandam ahead and waits behind a wooden door in the undersea passage, and the rematch itself starts in a storage room at 294.',
     },
-    309: {
+    '309': {
       source: 'https://onepiece.fandom.com/wiki/Episode_309',
       note: 'Rokuogan floors Luffy at 308 and Usopp unmasks at its end; the tail-trap, the full-power Rokuogan, the Jet Gatling and the announcement of Lucci’s defeat are all ep.309, fought on Tower 1 of the Bridge of Hesitation.',
     },
-    1101: {
+    '1101': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1101',
       note: 'Refused entry at 1098; S-Bear’s transport and Atlas dropped by Rokuogan at 1099 (not cut down); Sakazuki’s order, both awakened forms and Sentomaru struck at 1100; Luffy’s Dawn Rocket defeats Lucci, who gets up and finishes Sentomaru, at 1101.',
     },
-    1145: {
+    '1105:1073': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1105',
+      note: 'Chapters 1072–1073 and episodes 1104–1105: Lucci orders the Seraphim against the laboratory and Stussy puts Kaku to sleep (1072/1104); Lucci attacks her, the Kami-e, the seastone lipstick, the bite (1073/1104); Stussy as Vegapunk’s spy, Edison stops the Seraphim, the seastone cuffs on both (1073/1105). Kaku’s story at this pair tells his duel with Zoro, so the two are not shared. The pair of Lucci’s captured step (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1073',
+    },
+    '1109:1076': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1109',
+      note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: awake in the cuffs in the control room, S-Bear and S-Hawk fire, Shaka, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
+    },
+    '1145': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1145',
       note: 'The Elders land and Zoro’s strike after Sanji’s deadweight call are ep.1144; Jinbe’s Gosenmaigawara Shuto, the three chest wounds, Mars asking for York and the plea for Kaku are ep.1145.',
     },
@@ -7364,9 +7372,9 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'kokoro': {
-    '230:327': {
+    '229:323': {
       source: 'https://onepiece.fandom.com/wiki/Episode_229',
-      note: 'Chapters 322–323 and episode 229: the Sea Train near miss, Kokoro, Chimney and Gonbe, Water Seven as the city of the best shipwrights, the map and the letter for Iceburg (episode 231 shows the letter). The useless map is left out. Kokoro’s record opens at episode 230; the story declares 230/327 so it may name Iceburg (230/327). https://onepiece.fandom.com/wiki/Chapter_323',
+      note: 'Chapters 322–323 and episode 229: the Sea Train near miss, Kokoro, Chimney and Gonbe, Water Seven as the city of the best shipwrights, the map and the letter of recommendation. The episode summary has only the map: the letter is in chapter 323 and is shown in episode 231. The useless map is left out, and so is Iceburg, whom the letter is for: his record opens at 230/327. The pair is the record’s own (#2237). https://onepiece.fandom.com/wiki/Chapter_323',
     },
     '240:339': {
       source: 'https://onepiece.fandom.com/wiki/Episode_240',
@@ -7490,7 +7498,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1109:1076': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1109',
-      note: 'Chapters 1074–1076 and episodes 1106–1109: awake in the cuffs in the control room, S-Bear and S-Hawk fire, Shaka, the truce and the promise, the mission told and scolded, the keys, Kaku strikes S-Hawk with Zoro. The captured step 1105/1073 and the alive step 1109/1076 are added with the bubble pair (#1554). https://onepiece.fandom.com/wiki/Chapter_1076',
+      note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: awake in the cuffs in the control room, S-Bear and S-Hawk fire, Shaka, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
     },
   },
   'kalifa': {
@@ -7520,7 +7528,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'blueno': {
@@ -7550,7 +7558,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'tom': {
@@ -7620,7 +7628,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'kumadori': {
@@ -7638,7 +7646,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'fukurou': {
@@ -7656,7 +7664,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: none of the five has a CP0 step (reported out of scope). https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
     },
   },
   'jaguar-d-saul': {
