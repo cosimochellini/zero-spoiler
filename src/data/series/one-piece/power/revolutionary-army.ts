@@ -72,10 +72,10 @@ export const REVOLUTIONARY_ARMY: PowerBody<OnePieceVocabulary> = {
       { en: 'Chief of Staff', it: 'Capo di stato maggiore' },
       { episode: 679, chapter: 744, value: 'sabo' },
     ),
-    // Ch. 539 p. 13: one of the army's leaders, jailed for it. His record
-    // opens at chapter 540.
+    // Ch. 539 p. 13: one of the army's leaders, jailed for it. No
+    // chapter calls him a commander.
     seat(
-      { en: 'Commander', it: 'Comandante' },
+      { en: 'One of the leaders', it: 'Uno dei capi' },
       { episode: 441, chapter: 539, value: 'emporio-ivankov' },
     ),
     seat(
