@@ -54,6 +54,16 @@ describe.each(LOCALES)('Wano verified revelations in %s', (locale) => {
     }
   })
 
+  it('does not tell that Ashura is the bandit who cuts Jack before the manga does', () => {
+    for (const [before, at] of [
+      [ep(911), ep(912)],
+      [ch(923), ch(924)],
+    ] as const) {
+      expect(pair('ashura-doji', 'jack', before)).toBeUndefined()
+      expect(pair('ashura-doji', 'jack', at)).toBeDefined()
+    }
+  })
+
   it('respects the later filed endpoints for Kawamatsu and Izo', () => {
     expect(pair('kozuki-hiyori', 'kawamatsu', ch(945))).toBeUndefined()
     expect(pair('kozuki-hiyori', 'kawamatsu', ch(946))).toBeDefined()

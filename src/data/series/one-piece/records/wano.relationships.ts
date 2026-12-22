@@ -1863,7 +1863,7 @@ export const wanoRelationships = {
     },
   ],
   'ashura-doji': [
-    { episode: 912, chapter: 921, value: [links.ashuraJack] },
+    { episode: 912, chapter: 924, value: [links.ashuraJack] },
     { episode: 918, chapter: 925, value: [links.ashuraKin, links.ashuraJack] },
     {
       episode: 951,
