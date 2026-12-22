@@ -325,7 +325,9 @@ export const FILLER: FillerEntry[] = [
     kind: 'mixed',
     chapter: 114,
     title: {
-      en: 'Coby-Meppo’s Resolve! Vice-Admiral Garp’s Parental Affection!',
+      // The release title names Garp, whom the manga names only at 431
+      // (#2243); `RETITLED` in scripts/verify-filler.mjs keeps it.
+      en: 'Coby-Meppo’s Resolve! A Vice-Admiral’s Parental Affection!',
       it: 'Una questione di forza di volontà',
     },
     summary: {

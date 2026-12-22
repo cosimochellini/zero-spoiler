@@ -115,6 +115,20 @@ describe('the titles against both wikis', () => {
 
     expect(titleProblems(entries, english, italian)).toHaveLength(2)
   })
+
+  it('holds a title rewritten for a later name to the release title', () => {
+    const wikis = new Map([
+      [
+        'Episode 69',
+        '| English = Coby-Meppo’s Resolve!  Vice-Admiral Garp’s Parental Affection! (sub);',
+      ],
+    ])
+    const sung = new Map([['Episodio 69', '| titolo = Volontà\n| tipo = x']])
+    const shown = 'Coby-Meppo’s Resolve! A Vice-Admiral’s Parental Affection!'
+    const entries = [{ episode: 69, title: { en: shown, it: 'Volontà' } }]
+
+    expect(titleProblems(entries, wikis, sung)).toStrictEqual([])
+  })
 })
 
 describe('the films and specials against the Episode Guide', () => {

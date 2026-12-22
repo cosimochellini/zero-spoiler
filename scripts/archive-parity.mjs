@@ -114,8 +114,10 @@ function sampleOf(base, head) {
  */
 function count(counts, base, head) {
   const { name } = placeOf(base)
-  const counted = counts.get(name) ?? { same: 0, changed: 0 }
-  counts.set(name, counted)
+  const counted = counts.getOrInsertComputed(name, () => ({
+    same: 0,
+    changed: 0,
+  }))
   if (base === head) {
     counted.same += 1
     return

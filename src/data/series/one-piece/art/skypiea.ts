@@ -15,32 +15,41 @@ import {
   wave,
 } from '~/lib/svg/primitives'
 
-/**
- * Sengoku's cap: the crown with its far side hatched, the braided band, the
- * peak. Worn in the first drawing, set down on the ground from 511.
- */
+// The gull with wings spread over the peaked cap, seen head on.
 const SENGOKU_CAP: Stroke[] = [
   {
-    d: 'M7.7 109.1 C6 83.6 19.6 68.3 41.7 68.3 C63.8 68.3 77.4 83.6 75.7 109.1',
+    d: 'M69 33 C49 14 26 17 3 6 Q12 24 30 30 L20 30 Q31 41 48 41 L41 44 Q52 50 68 47 M91 33 C111 14 134 17 157 6 Q148 24 130 30 L140 30 Q129 41 112 41 L119 44 Q108 50 92 47',
   },
+  { d: 'M70 28 C66 7 94 7 90 28 C100 36 94 55 80 55 C66 55 60 36 70 28 Z' },
+  { d: 'M72 25 Q80 21 88 25 L80 35 Z M74 54 V61 M86 54 V61', role: 'soft' },
+  { d: 'M37 99 L29 75 Q25 60 80 60 Q135 60 131 75 L123 99 Z' },
+  { d: 'M35 90 Q80 84 125 90 M37 99 Q45 115 80 113 Q115 115 123 99' },
   {
-    d: 'M6 109.1 C6 102.3 77.4 102.3 77.4 109.1 V117.6 C77.4 124.4 6 124.4 6 117.6 Z',
+    d: 'M54 72 Q68 67 80 80 Q92 67 106 72 M80 80 V85 M42 94 H118',
     role: 'accent',
   },
   {
-    d: 'M6 117.6 C-0.8 121 -2.5 129.5 4.3 132.9 C19.6 139.7 53.6 138 68.9 131.2 C74 127.8 75.7 122.7 72.3 119.3',
-  },
-  {
-    d: 'M58.7 75.1 l-5.1 6.8 M65.5 81.9 l-6.8 8.5 M70.6 90.4 l-6.8 8.5 M74 98.9 l-5.1 5.1',
+    d: 'M115 69 l-6 10 M124 72 l-7 11 M55 104 Q80 111 105 104',
     role: 'ambient',
   },
-  { d: 'M17.9 83.6 C28.1 75.1 43.4 73.4 55.3 76.8', role: 'soft' },
-  { d: 'M14.5 132.9 C28.1 136.3 50.2 136.3 63.8 131.2', role: 'soft' },
+]
+
+const SENGOKU_GLASSES: Stroke[] = [
+  { d: `${circle(56, 132, 15)} ${circle(104, 132, 15)}` },
+  { d: 'M71 130 Q80 124 89 130 M41 128 L29 117 M119 128 L131 117' },
+  { d: 'M48 132 l8 -9 M96 132 l8 -9', role: 'ambient' },
+  {
+    d: 'M62 152 Q80 159 98 152 Q96 162 89 165 Q93 172 85 177 L86 183 H74 L75 177 Q67 172 71 165 Q64 162 62 152 Z',
+  },
+  {
+    d: 'M69 155 L89 165 L75 177 M71 165 L86 176 M79 160 L90 155 M75 183 L69 193 Q80 196 91 193 L85 183',
+    role: 'soft',
+  },
 ]
 
 /**
  * The Buddha's open palm, raised with the fingers up, the heel of the hand
- * over the cap and the shock of the push ringing round it: the giant golden
+ * beside the braid and the shock of the push ringing round it: the giant golden
  * form he takes at Marineford from 480, and keeps after he retires.
  */
 const SENGOKU_PALM: Stroke[] = [
@@ -50,25 +59,6 @@ const SENGOKU_PALM: Stroke[] = [
   { d: 'M34 66 C44 70 56 70 66 66' },
   { d: 'M44 30 V38 M53 30 V38 M62 32 V40', role: 'soft' },
   { d: 'M8 60 C2 44 4 24 14 10 M80 62 C88 46 88 26 78 10', role: 'ambient' },
-]
-
-/**
- * Sengoku's goat side on with no eye drawn, chewing a sheet of paperwork, and
- * the ground it stands on, beside the cap worn or set down.
- */
-const SENGOKU_GOAT: Stroke[] = [
-  {
-    d: 'M112 116 H144 C152 116 156 124 154 134 C152 142 146 148 136 148 H118 C110 148 106 142 106 134 C106 124 108 116 112 116 Z',
-  },
-  { d: 'M112 148 V178 M120 148 V176 M138 148 V176 M146 146 V178' },
-  {
-    d: 'M112 118 C110 106 108 96 112 88 C116 80 112 74 106 72 C98 70 92 74 92 80 C92 86 98 88 104 86',
-  },
-  { d: 'M110 74 C112 64 120 60 128 64 M112 80 l10 2', role: 'soft' },
-  { d: 'M92 82 l-1 9 l5 -3' },
-  { d: 'M94 78 l-18 -4 l-2 12 l18 4 z', role: 'soft' },
-  { d: 'M154 122 l6 -6' },
-  { d: 'M-2 182 H158', role: 'ambient', dashed: true },
 ]
 
 /**
@@ -124,7 +114,7 @@ function behindTheOther(strokes: Stroke[]): Stroke[] {
 }
 
 /** The Going Merry's tilt as the Knock Up Stream lifts her bow first. */
-const MERRY_TILT = 'rotate(-10 80 90)'
+const MERRY_TILT = 'rotate(-12 80 81)'
 
 /**
  * Kuma's Bible, closed and stood on end, without the rays on its cover: the
@@ -134,9 +124,17 @@ const MERRY_TILT = 'rotate(-10 80 90)'
 const KUMA_BIBLE_BODY: Stroke[] = [
   { d: 'M40 62 L104 54 V162 L40 170 Z' },
   { d: 'M40 62 L54 52 L118 44 L104 54 M118 44 V152 L104 162' },
-  { d: 'M40 62 q-8 54 0 108' },
-  { d: 'M50 61 V168', role: 'soft' },
-  { d: 'M47 57 L111 49', role: 'soft' },
+  {
+    d: 'M40 62 Q28 60 31 74 L32 161 Q32 174 40 170 M32 65 L46 54 Q49 52 54 52 M32 80 L39 82 M32 148 L39 150',
+  },
+  {
+    d: 'M50 61 V168 M55 76 L99 70 V146 L55 152 Z M60 80 L94 75 M60 146 L94 141',
+    role: 'soft',
+  },
+  {
+    d: 'M47 57 L111 49 M107 58 L115 52 V150 L107 156 M38 72 L38 157',
+    role: 'soft',
+  },
 ]
 
 /** The hatching on the Bible's page block, left off the small one at 469. */
@@ -252,7 +250,7 @@ const MARCO_WING: Stroke[] = [
 const MARCO_PHOENIX: Stroke[] = [...MARCO_JACKET, ...MARCO_WING]
 
 /** The St. Briss tipped bow-first, as she falls out of the sky at 143. */
-const FALLING = 'translate(90 50) scale(1.15) rotate(-44) translate(-90 -50)'
+const FALLING = 'rotate(-29 89 53)'
 
 /** The hanged man of Roshio's Jolly Roger, as his headband repeats it. */
 const HANGED_MAN =
@@ -309,82 +307,54 @@ const GAN_FALL_LANCE_AND_HELMET: Stroke[] = [
 
 /** The drawings of the records filed in the skypiea stretch of the route. */
 export const skypieaArt = {
-  // The St. Briss falling bow-first out of the sky, three masts and their
-  // sails tipped toward the sea, her reptile figurehead leading, the hull's
-  // underside hatched; below her the Log Pose on its wrist band, its needle
-  // pointing straight up as the accent. The ship drops in front of the crew
-  // at 143 (ch. 218), and the needle turns skyward at 144, the same chapter.
+  // The St. Briss falls bow first as the Log Pose points skyward (143–144, chapter 218).
   'jaya-arc': [
+    ...moved(
+      [
+        {
+          d: 'M31 53 H145 L132 74 Q89 85 51 74 Z M42 62 H139 M31 53 Q16 44 24 33 Q30 27 35 33',
+        },
+        {
+          d: 'M59 53 V42 M92 53 V37 M125 53 V42 M59 23 V17 M92 13 V6 M125 23 V17',
+        },
+        {
+          d: 'M46 23 H71 Q66 33 71 42 H46 Q41 33 46 23 Z M79 13 H105 Q99 25 105 37 H79 Q73 25 79 13 Z M115 23 H136 Q131 33 136 42 H115 Q110 33 115 23 Z',
+        },
+      ],
+      FALLING,
+    ),
+    { d: 'M13 25 v16 M28 11 v13 M144 69 v21 M131 83 v19', role: 'ambient' },
+    { d: circle(86, 135, 32) },
+    { d: 'M63 131 Q65 120 74 116', role: 'ambient' },
+    { d: 'M86 157 V112 M74 130 L86 112 L98 130', role: 'accent' },
     {
-      d: 'M50 56 C54 66 60 72 70 72 H116 C122 70 126 64 130 56 Z',
-      transform: FALLING,
+      d: 'M62 156 Q33 158 33 169 Q33 178 86 178 T139 169 Q139 158 110 156 M33 169 V180 Q36 190 86 190 T139 180 V169',
     },
-    { d: 'M50 56 L56 50 H134 L130 56', transform: FALLING },
-    {
-      d: 'M64 62 l4 6 M78 62 l4 8 M92 62 l4 8 M106 62 l4 8 M118 62 l3 6',
-      role: 'ambient',
-      transform: FALLING,
-    },
-    { d: 'M74 52 V18 M96 52 V14 M116 52 V24', transform: FALLING },
-    {
-      d: 'M66 24 q8 4 16 0 q-3 7 0 14 q-8 4 -16 0 q3 -7 0 -14z M88 20 q8 4 16 0 q-3 8 0 16 q-8 4 -16 0 q3 -8 0 -16z M109 28 q7 4 14 0 q-3 6 0 12 q-7 4 -14 0 q3 -6 0 -12z',
-      transform: FALLING,
-    },
-    {
-      d: 'M50 56 C44 54 40 48 42 42 C44 38 48 38 49 41',
-      role: 'soft',
-      transform: FALLING,
-    },
-    {
-      d: 'M126 6 v-14 M142 22 v-16 M110 2 v-10',
-      role: 'ambient',
-      dashed: true,
-    },
-    { d: circle(80, 134, 22) },
-    { d: 'M80 150 V120 M73 128 L80 114 L87 128', role: 'accent' },
-    { d: 'M66 124 C68 118 72 115 76 114', role: 'soft' },
-    { d: 'M72 156 V162 M88 156 V162' },
-    { d: `${ellipse(80, 168, 34, 8)} M46 168 v8 a34 8 0 0 0 68 0 v-8` },
-    shadow(80, 188, 40),
   ],
 
-  // The Going Merry thrown up on a column of sea water toward the cloud bank,
-  // the spray breaking around her hull and a wing of her flying model out to
-  // the side: the Knock Up Stream fires the ship into the sky at 152.
+  // The winged Going Merry rides the Knock Up Stream into the clouds (152).
   'skypiea': [
     {
-      d: 'M-4 24 q6 -12 20 -6 q8 -14 24 -6 q10 -12 26 -2 q12 -10 26 0 q12 -10 26 0 q10 -8 22 0 q8 -4 14 4',
+      d: 'M5 46 Q1 26 19 29 Q27 10 46 20 Q62 4 77 19 M99 19 Q119 3 130 23 Q153 16 155 39',
     },
+    ...moved(
+      [
+        { d: 'M36 81 H126 Q118 104 96 107 H64 Q45 105 36 81 Z M44 92 H118' },
+        { d: 'M72 81 V27 L95 34 L72 40 M72 44 Q105 41 110 71 Q87 64 72 73 Z' },
+        {
+          d: 'M126 81 Q138 68 128 60 Q118 54 116 64 Q115 72 123 69 M49 81 Q35 57 8 56 Q17 78 36 81 M20 69 L35 71',
+        },
+      ],
+      MERRY_TILT,
+    ),
     {
-      d: 'M8 28 l6 -6 M24 30 l6 -6 M128 30 l6 -6 M144 28 l6 -6',
-      role: 'ambient',
-    },
-    {
-      d: 'M54 160 C62 140 56 122 64 102 M106 160 C98 140 104 122 96 102',
+      d: 'M19 101 Q39 119 58 111 C52 133 59 150 35 165 M102 104 Q124 108 146 86 M102 104 C110 124 98 144 128 165 M74 125 L70 151 M89 114 L93 139',
       role: 'accent',
     },
     {
-      d: 'M64 102 q-14 4 -22 -6 q-8 6 -16 -2 M96 102 q14 4 22 -6 q8 6 16 -2',
-      role: 'accent',
-    },
-    { d: 'M72 154 v-16 M88 146 v-16 M78 126 v-12', role: 'soft', dashed: true },
-    {
-      d: 'M40 80 H120 C116 94 104 102 90 102 H62 C52 102 44 94 40 80 Z',
-      transform: MERRY_TILT,
-    },
-    { d: 'M42 86 H118', role: 'soft', transform: MERRY_TILT },
-    { d: 'M78 80 V34 M78 38 C96 44 96 70 78 76', transform: MERRY_TILT },
-    {
-      d: 'M120 80 q8 -4 6 -12 M54 88 C42 84 32 76 26 64 C38 66 50 74 58 84',
-      role: 'soft',
-      transform: MERRY_TILT,
-    },
-    {
-      d: 'M58 94 l4 6 M70 96 l4 6 M82 96 l4 6 M94 95 l4 6 M106 92 l4 6',
+      d: 'M18 127 l10 8 M137 121 l10 -12 M120 125 l5 -11 M38 134 l-3 -10',
       role: 'ambient',
-      transform: MERRY_TILT,
     },
-    { d: 'M30 160 q50 8 100 0', role: 'ambient', dashed: true },
     ...SEA.slice(1),
   ],
 
@@ -516,20 +486,33 @@ export const skypieaArt = {
 
   // A cherry pie with one slice gone, and the bottle that went with it.
   'marshall-d-teach': [
-    { d: ellipse(64, 118, 42, 17) },
-    { d: 'M22 118 V130 a42 17 0 0 0 84 0 V118' },
     {
-      d: 'M26 116 q6 -6 12 0 q6 6 12 0 q6 -6 12 0 q6 6 12 0 q6 -6 12 0 q6 6 12 0',
+      d: 'M9 115 C6 89 74 80 99 100 L77 114 L102 124 Q88 135 61 135 Q14 136 9 115 Z',
+    },
+    {
+      d: 'M9 115 L15 138 C23 160 94 160 104 136 L102 124 M14 133 Q53 161 103 130 M99 100 L99 123 M77 114 V133',
+    },
+    {
+      d: 'M16 111 Q21 101 29 107 Q34 112 39 107 M76 99 Q80 95 86 99 M19 118 Q27 128 46 127',
       role: 'soft',
     },
-    { d: 'M64 118 L100 108 M64 118 L102 128' },
     {
-      d: `${circle(48, 112, 4)} ${circle(66, 106, 4)} ${circle(82, 114, 4)}`,
+      d: 'M22 133 l3 -6 M32 137 l3 -6 M44 140 l3 -6 M56 142 l3 -6 M69 141 l3 -6 M82 138 l3 -6 M94 133 l3 -6',
+      role: 'ambient',
+    },
+    {
+      d: `${circle(49, 109, 8)} ${circle(68, 111, 8)} ${circle(59, 121, 6)} M48 104 Q50 89 65 85 Q58 94 68 106 M58 116 L61 94`,
       role: 'accent',
     },
-    { d: 'M118 170 V128 q0 -8 5 -11 V104 h10 v13 q5 3 5 11 V170z' },
-    { d: 'M118 140 H138 M118 156 H138', role: 'ambient' },
-    shadow(70, 156, 48),
+    {
+      d: 'M115 153 V105 Q115 96 124 90 V62 H137 V90 Q146 96 146 105 V153 Q131 161 115 153 Z',
+    },
+    {
+      d: 'M122 62 V55 H139 V62 Z M115 108 Q130 114 146 108 M115 134 Q130 141 146 134 M121 102 L126 96 M131 68 V86',
+      role: 'soft',
+    },
+    { d: 'M138 103 l5 -3 M139 144 l6 -4 M136 151 l9 -6', role: 'ambient' },
+    shadow(78, 168, 67),
   ],
 
   // The Bible he holds through the Warlords' meeting (151), closed and stood
@@ -541,18 +524,14 @@ export const skypieaArt = {
     ...KUMA_BIBLE_BODY,
     KUMA_BIBLE_PAGES,
     {
-      d: 'M77 101 L77 86 M81.1 102.3 L89.9 90.2 M83.7 105.8 L97.9 101.2 M83.7 110.2 L97.9 114.8 M81.1 113.7 L89.9 125.8 M77 115 L77 130 M72.9 113.7 L64.1 125.8 M70.3 110.2 L56.1 114.8 M70.3 105.8 L56.1 101.2 M72.9 102.3 L64.1 90.2',
+      d: 'M77 101 A7 7 0 1 0 77 115 A7 7 0 1 0 77 101 L77 86 M81.1 102.3 L89.9 90.2 M83.7 105.8 L97.9 101.2 M83.7 110.2 L97.9 114.8 M81.1 113.7 L89.9 125.8 M77 115 L77 130 M72.9 113.7 L64.1 125.8 M70.3 110.2 L56.1 114.8 M70.3 105.8 L56.1 101.2 M72.9 102.3 L64.1 90.2',
       role: 'accent',
     },
     shadow(80, 182, 48),
   ],
 
-  // His Marine cap in 3/4, the braided band as the accent and the peak
-  // turned toward the reader, and the goat at his side chewing a sheet of
-  // paperwork: he chairs the Warlords' meeting with it beside him (151). The
-  // Buddha's palm rises over it from 480, and the cap is set down at his
-  // retirement from 511, in `skypieaRedrawn`.
-  'sengoku': [...SENGOKU_CAP, ...SENGOKU_GOAT],
+  // His gull cap, round spectacles and braided goatee at the meeting (151).
+  'sengoku': [...SENGOKU_CAP, ...SENGOKU_GLASSES],
 
   // The small sake barrel he drinks from, its far side hatched, and the drip
   // stand beside his chair with its line running down as the accent: the
@@ -587,48 +566,24 @@ export const skypieaArt = {
     shadow(70, 186, 46),
   ],
 
-  // His pink feather coat on its own, open and turned 3/4, the way he wears
-  // it when he arrives for the Warlords' meeting (233, ep. 151): the feathered
-  // lapels in his colour, plumes along the sleeves and the hem, the inside of
-  // the back hatched, and his sunglasses over the collar, where he wears
-  // them, at half size and without the hatching on their lenses. No strings:
-  // they are not named or explained before chapter 724 (ep. 655). The strings
-  // cut and his glasses fallen and cracked from 733, and a new pair stood
-  // upright from 746, in `skypieaRedrawn`.
+  // Swept glasses above the flared feather collar at the meeting (151).
   'donquixote-doflamingo': [
+    ...moved(DOFLAMINGO_GLASSES, 'translate(4 -46) scale(0.95)'),
     {
-      d: 'M68 52 Q88 46 106 50 M68 52 Q62 50.2 57.1 64.2 L64.7 63.3 Q58.6 61.6 53.8 75.5 L61.3 74.7 Q55.3 72.9 50.5 86.9 L58 86 Q51.7 86.4 51.8 100.6 L58.7 97.3 Q52.4 97.7 52.5 111.9 L59.3 108.7 Q53 109 53.2 123.2 L60 120 M106 50 Q111.3 51 109.4 64.4 L104 60.7 Q109.3 61.7 107.4 75.1 L102 71.3 Q107.3 72.3 105.4 85.8 L100 82 Q105.4 81.8 106.4 94.3 L100.3 92 Q105.7 91.8 106.7 104.3 L100.7 102 Q106.1 101.8 107.1 114.3 L101 112',
-      role: 'accent',
+      d: 'M80 163 Q54 141 49 90 L40 100 Q37 82 12 70 Q10 91 22 104 L3 96 Q4 120 25 131 L9 129 Q16 154 47 157 L33 165 Q49 177 80 163 Z',
     },
     {
-      d: 'M68 52 C72 74 70 98 60 120 M106 50 C104 70 104 92 101 112',
+      d: 'M80 163 Q106 141 111 90 L120 100 Q123 82 148 70 Q150 91 138 104 L157 96 Q156 120 135 131 L151 129 Q144 154 113 157 L127 165 Q111 177 80 163 Z',
+    },
+    {
+      d: 'M23 86 Q46 135 80 163 Q114 135 137 86 M17 112 Q36 140 65 155 M143 112 Q124 140 95 155',
       role: 'soft',
     },
     {
-      d: 'M68 52 C56 56 44 62 36 70 Q30.7 68.9 26.6 86.3 L33.2 84 Q27.9 82.9 23.8 100.3 L30.4 98 Q25.1 96.9 21 114.3 L27.6 112 Q22.3 110.9 18.2 128.3 L24.8 126 Q19.5 124.9 15.4 142.3 L22 140 Q20.6 147.1 32.9 150.3 L32 142 Q30.6 149.1 42.9 152.3 L42 144',
-    },
-    { d: 'M46 96 L42 144', role: 'soft' },
-    {
-      d: 'M40 146 Q35.8 144.4 30.3 157.6 L36 156.7 Q31.8 155.1 26.3 168.2 L32 167.3 Q27.8 165.8 22.3 178.9 L28 178',
-    },
-    {
-      d: 'M106 50 C114 54 122 58 128 64 Q132.4 63.2 135.9 80.1 L130.4 77.6 Q134.8 76.8 138.3 93.7 L132.8 91.2 Q137.2 90.4 140.7 107.3 L135.2 104.8 Q139.6 104 143.1 120.9 L137.6 118.4 Q142 117.6 145.5 134.5 L140 132 Q141.5 138.1 131.7 141.3 L132 134 Q133.5 140.1 123.7 143.3 L124 136',
-    },
-    { d: 'M120 88 L124 134', role: 'soft' },
-    {
-      d: 'M128 136 Q132.4 134.9 136.2 148.1 L130.7 146.7 Q135 145.6 138.9 158.8 L133.3 157.3 Q137.7 156.2 141.5 169.5 L136 168',
-    },
-    {
-      d: 'M28 178 Q28.6 170.8 44.9 171.3 L41 179 Q41.6 171.8 57.9 172.3 L54 180 Q54.6 172.8 70.9 173.3 L67 181 Q67.6 173.8 83.9 174.3 L80 182 Q78.3 175 95.6 169.9 L94 178.5 Q92.3 171.5 109.6 166.4 L108 175 Q106.3 168 123.6 162.9 L122 171.5 Q120.3 164.5 137.6 159.4 L136 168',
-    },
-    { d: 'M60 120 L56 180 M101 112 L106 174' },
-    {
-      d: 'M72 72 l28 -19 M72 92 l30 -20 M66 116 l36 -24 M62 140 l40 -27 M60 162 l44 -29 M64 178 l40 -27',
+      d: 'M29 142 l15 7 M131 142 l-15 7 M60 89 l21 -7 M65 103 l30 -11 M70 117 l20 -8 M76 131 l9 -4',
       role: 'ambient',
     },
-    { d: 'M46 128 l4 7 M30 98 l4 7 M114 140 l4 6 M42 164 l4 6', role: 'soft' },
-    ...moved(DOFLAMINGO_GLASSES.slice(0, 4), 'translate(46 -18) scale(0.5)'),
-    shadow(82, 192, 56),
+    shadow(80, 185, 54),
   ],
 
   // His open jacket with the sash knotted at the waist, the way he stands on
@@ -1425,21 +1380,18 @@ function fallenOff(strokes: Stroke[]): Stroke[] {
   return strokes.map((stroke) => ({ ...stroke, transform: FALLEN }))
 }
 
-/** Sengoku's cap, taken off and set down on the ground beside the goat. */
-function setDown(strokes: Stroke[]): Stroke[] {
-  const down = 'translate(0 44)'
-
-  return strokes.map((stroke) => ({ ...stroke, transform: down }))
-}
-
 /**
  * The riveted steel plate Kuma's paw is pressed into, its edge hatched: the
  * weapon he is made into, beside the small Bible from 469 and alone from
  * 888.
  */
 const KUMA_PLATE: Stroke[] = [
-  { d: 'M14 70 H100 V166 H14z' },
-  { d: 'M100 70 l6 6 V172 H20 l-6 -6' },
+  {
+    d: 'M14 80 L24 70 H90 L100 80 V156 L90 166 H24 L14 156 Z M20 91 V145 M94 91 V145 M34 76 H80 M34 160 H80',
+  },
+  {
+    d: 'M90 70 L96 73 L106 83 V159 L96 171 H30 L24 166 M100 156 L106 159 M90 166 L96 171',
+  },
   {
     d: 'M101 92 l4 4 M101 112 l4 4 M101 132 l4 4 M101 152 l4 4',
     role: 'ambient',
@@ -1447,9 +1399,9 @@ const KUMA_PLATE: Stroke[] = [
   {
     d: `${circle(22, 78, 3)} ${circle(92, 78, 3)} ${circle(22, 158, 3)} ${circle(92, 158, 3)}`,
   },
-  { d: ellipse(57, 134, 20, 15), role: 'accent' },
+  { d: 'M36 145 Q57 164 78 145 M31 121 l5 4 M83 121 l-5 4', role: 'ambient' },
   {
-    d: `${circle(35, 110, 7)} ${circle(49, 100, 7)} ${circle(67, 100, 7)} ${circle(81, 110, 7)}`,
+    d: `M35 136 C35 126 47 116 57 116 S79 126 79 136 C79 155 63 146 57 146 S35 155 35 136 Z ${circle(35, 110, 7)} ${circle(49, 100, 7)} ${circle(67, 100, 7)} ${circle(81, 110, 7)}`,
     role: 'accent',
   },
 ]
@@ -1469,7 +1421,10 @@ const TEACH_DARKNESS: Stroke[] = [
     d: 'M30 46 c0 -5.6 7 -5.6 7 0 c0 8.4 -14 8.4 -14 0 c0 -12.6 22.4 -12.6 22.4 0 c0 18.2 -30.8 18.2 -30.8 0 c0 -23.8 42 -23.8 42 0',
     role: 'accent',
   },
-  { d: 'M56.6 46 q6 8 2 18 M14.6 46 q-6 -8 -2 -18', role: 'ambient' },
+  {
+    d: 'M56.6 46 Q68 58 47 74 Q52 65 50 57 M14.6 46 Q2 35 19 17 Q15 27 21 29 M37 21 Q57 17 63 39',
+    role: 'ambient',
+  },
 ]
 
 /**
@@ -1492,12 +1447,14 @@ const QUAKE: Stroke[] = [
  * is hatched, never filled.
  */
 const TEACH_TRICORNE: Stroke[] = [
-  { d: 'M52 110 C54 64 106 64 108 110' },
+  {
+    d: 'M45 96 Q80 33 115 96 M22 87 Q15 102 17 118 Q40 126 61 122 M138 87 Q145 102 143 118 Q120 126 99 122',
+  },
   { d: 'M10 124 C6 104 14 84 30 74 C38 72 42 76 42 82 C44 94 48 104 52 110' },
   {
     d: 'M150 124 C154 104 146 84 130 74 C122 72 118 76 118 82 C116 94 112 104 108 110',
   },
-  { d: 'M52 110 Q80 118 108 110', role: 'soft' },
+  { d: 'M52 110 Q80 118 108 110 M48 104 Q80 111 112 104', role: 'soft' },
   { d: 'M10 124 C30 132 56 134 80 126 C104 134 130 132 150 124' },
   ...softened(TEACH_BANDANA),
   {
@@ -1516,7 +1473,10 @@ const TEACH_JOLLY_ROGER: Stroke[] = [
     d: 'M64 108 C62 104 64 99 68 99 C72 99 74 104 72 108 V111 H64 Z M75 106 C73 102 75 97 79 97 C83 97 85 102 83 106 V109 H75 Z M86 108 C84 104 86 99 90 99 C94 99 96 104 94 108 V111 H86 Z',
     role: 'accent',
   },
-  { d: 'M60 96 L98 118 M98 96 L60 118', role: 'soft' },
+  {
+    d: 'M56 104 L64 111 L58 117 M102 104 L94 111 L100 117 M66 114 L92 123 M92 114 L66 123 M66 104 h1 M70 104 h1 M77 102 h1 M81 102 h1 M88 104 h1 M92 104 h1',
+    role: 'soft',
+  },
 ]
 
 /**
@@ -1535,7 +1495,7 @@ export const KUMA_PAW_BUBBLE: Stroke = {
  */
 const KUMA_PAW: Stroke[] = [
   {
-    d: 'M104 176 C98 156 100 134 110 124 C120 114 142 116 148 132 C152 148 150 164 144 176',
+    d: 'M107 176 Q89 152 98 139 Q103 135 108 146 L105 131 Q105 119 116 124 L117 133 L117 120 Q122 111 128 120 V131 L130 120 Q138 114 141 124 L139 135 Q143 121 150 127 Q155 149 144 176 M108 171 Q126 177 144 171',
   },
   {
     d: `${ellipse(126, 154, 10, 8)} ${circle(113, 137, 3)} ${circle(122, 132, 3)} ${circle(132, 132, 3)} ${circle(141, 137, 3)}`,
@@ -1636,7 +1596,7 @@ export const skypieaRedrawn: Redrawings = {
       chapter: 440,
       value: [
         ...softened(skypieaArt['marshall-d-teach']),
-        ...moved(TEACH_DARKNESS, 'translate(-4 74)'),
+        ...moved(TEACH_DARKNESS, 'translate(25 0)'),
       ],
     },
     {
@@ -1659,7 +1619,9 @@ export const skypieaRedrawn: Redrawings = {
       episode: 917,
       chapter: 925,
       value: [
-        { d: 'M50 128 C50 62 108 62 108 128' },
+        {
+          d: 'M47 115 Q77 34 105 103 M16 133 Q15 110 33 92 Q36 114 43 128 M144 133 Q145 110 128 92 Q124 114 116 128',
+        },
         {
           d: 'M8 140 C4 118 12 96 28 84 C36 80 42 84 42 90 C44 104 46 116 50 128',
         },
@@ -1801,25 +1763,26 @@ export const skypieaRedrawn: Redrawings = {
     },
   ],
 
-  // The Buddha's open palm raised over the cap, the goat beside it: he takes
-  // his giant golden form on the plaza at Marineford when Luffy reaches the
-  // scaffold at 480 (ch. 571). Then the same cap set down on the ground, the
-  // palm still over it: he steps down as fleet admiral before Kong at 511
-  // (ch. 594), and after the two years he goes bareheaded, the fruit still
-  // his. The crown's far side is hatched, never filled.
+  // The palm appears at Marineford (480), then the cap comes off at retirement (511).
   'sengoku': [
     {
       episode: 480,
       chapter: 571,
-      value: [...SENGOKU_CAP, ...SENGOKU_GOAT, ...SENGOKU_PALM],
+      value: [
+        ...moved(
+          [...SENGOKU_CAP, ...SENGOKU_GLASSES],
+          'translate(0 6) scale(0.82)',
+        ),
+        ...moved(SENGOKU_PALM, 'translate(93 132) scale(0.76)'),
+      ],
     },
     {
       episode: 511,
       chapter: 594,
       value: [
-        ...setDown(SENGOKU_CAP),
-        ...SENGOKU_GOAT,
-        ...setDown(SENGOKU_PALM),
+        ...moved(SENGOKU_GLASSES, 'translate(0 -101)'),
+        ...moved(SENGOKU_CAP, 'translate(0 109) scale(0.72)'),
+        ...moved(SENGOKU_PALM, 'translate(93 67) scale(0.76)'),
       ],
     },
   ],

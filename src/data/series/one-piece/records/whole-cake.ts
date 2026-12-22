@@ -1,4 +1,5 @@
 import type { OnePieceSaga } from './saga'
+import { wanoChronicles } from './wano.chronicle'
 import { wholeCakeChronicles } from './whole-cake.chronicle'
 import { wholeCakeRelationships } from './whole-cake.relationships'
 
@@ -102,6 +103,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtEpisode: 758,
       revealedAtChapter: 808,
       name: { it: 'Cane-tempesta', en: 'Inuarashi' },
+      // “Cane” is the Italian word for dog.
+      shortNames: { drop: ['Cane'] },
       summary: {
         it: 'Il duca cane di Zo, che regna soltanto di giorno, a letto e fasciato dopo l’assalto, che non vuole sentirsi chiamare forte perché è stato sconfitto.',
         en: 'The dog duke of Zou, who rules only by day, bandaged in his sickbed after the raid, who will not be called strong because he was beaten.',
@@ -126,6 +129,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtEpisode: 761,
       revealedAtChapter: 813,
       name: { it: 'Gatto-vipera', en: 'Nekomamushi' },
+      // “Gatto” is the Italian word for cat (the Black Cat Pirates).
+      shortNames: { drop: ['Gatto'] },
       summary: {
         it: 'Il signore della notte di Zo, un enorme mink gatto che si sveglia al tramonto e ride mentre gli portano notizie di guerra.',
         en: 'The night lord of Zou, an enormous cat mink who wakes at sunset and laughs while they bring him news of the war.',
@@ -879,6 +884,7 @@ export const wholeCake: OnePieceSaga = {
   dossiers: {
     'jack': {
       relationships: wholeCakeRelationships.jack,
+      chronicle: wholeCakeChronicles.jack,
       role: {
         it: 'All-Star dei Pirati delle Cento Bestie',
         en: 'Beasts Pirates All-Star',
@@ -911,6 +917,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'wanda': {
       relationships: wholeCakeRelationships.wanda,
+      chronicle: wholeCakeChronicles.wanda,
       // Not a musketeer role: she is first shown as a musketeer at 758.
       role: {
         it: 'Mink del Ducato di Mokomo',
@@ -928,6 +935,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'carrot': {
       relationships: wholeCakeRelationships.carrot,
+      chronicle: wholeCakeChronicles.carrot,
       // Not a musketeer role: the musketeers are first shown at 758.
       role: [
         {
@@ -958,6 +966,11 @@ export const wholeCake: OnePieceSaga = {
         // Episode 815 adapts chapter 849: Carrot and Chopper beat Brulee in
         // her own house and are free to roam the Mirro-World.
         { episode: 815, chapter: 849, value: 'alive' },
+        // Big Mom's homies seize Carrot and Nami in Kaido's castle: chapter
+        // 985, episode 993 (#1554, a hold inside a fight is `captured`).
+        { episode: 993, chapter: 985, value: 'captured' },
+        // They break free with electro and lightning: chapter 987, episode 996.
+        { episode: 996, chapter: 987, value: 'alive' },
       ],
       affiliation: [
         // Dated at 758, where the musketeers are first shown.
@@ -1090,12 +1103,20 @@ export const wholeCake: OnePieceSaga = {
     },
     'raizo': {
       relationships: wholeCakeRelationships.raizo,
+      chronicle: wholeCakeChronicles.raizo,
       role: { it: 'Ninja del Paese di Wano', en: 'Ninja of Wano Country' },
       log: {
         it: 'I mink hanno lasciato distruggere la propria città piuttosto che dire dove fosse, e lui era in una grotta dentro l’Albero Balena, dietro una porta nascosta nella coda. Viene da Wano. Legato e in lacrime, grida a Gatto-vipera che avrebbe dovuto consegnarlo: chi gli portava da mangiare è stato ferito, e se gli hanno mentito sul paese lo odierà. La ciurma se lo immaginava tutto diverso.',
         en: 'The minks let their own city be wrecked rather than say where he was, and he was in a cave inside the Whale Tree, behind a hidden door in its tail. He comes from Wano. Restrained and in tears, he shouts at Nekomamushi that he should have handed him over: everyone who brought him food was hurt, and if they lied to him about the country he will hate him. The crew had pictured him quite differently.',
       },
-      status: [{ episode: 768, value: 'alive' }],
+      status: [
+        // The minks keep him chained to the red stone in the cave against
+        // his will, for his protection, and his comrades free him at episode
+        // 769 (#1554). Both steps sit at chapter 824, his record's chapter:
+        // the manga shows the chains from chapter 817.
+        { episode: 768, chapter: 824, value: 'captured' },
+        { episode: 769, chapter: 824, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 768,
@@ -1126,6 +1147,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'vinsmoke-reiju': {
       relationships: wholeCakeRelationships['vinsmoke-reiju'],
+      chronicle: wholeCakeChronicles['vinsmoke-reiju'],
       role: {
         it: 'Figlia della famiglia Vinsmoke',
         en: 'Daughter of the Vinsmoke family',
@@ -1137,7 +1159,21 @@ export const wholeCake: OnePieceSaga = {
       // Named at 784 ("Oh, Reiju-sama!" as she leaps), but the poison, the
       // "Poison Pink" caption and Germa as a kingdom of the North Blue are 785.
       // Chapter 826 tells both episodes.
-      status: [{ episode: 784, value: 'alive' }],
+      status: [
+        { episode: 784, value: 'alive' },
+        // Shot at 815 / ch 849, she is Pudding's prisoner, tied to a chair, at
+        // 817 / ch 850; she wakes free in the infirmary at 819 / ch 852.
+        { episode: 817, chapter: 850, value: 'captured' },
+        { episode: 819, chapter: 852, value: 'alive' },
+        // Ch 864 / ep 834: bound to the table in Perospero's candy (#1554);
+        // ch 865 / ep 835: Sanji breaks it.
+        { episode: 834, chapter: 864, value: 'captured' },
+        { episode: 835, chapter: 865, value: 'alive' },
+        // Ch 871 / ep 842: held in Galette's bonds on the roof (#1554); the
+        // alliance flies off as the chateau falls in ch 872, told in ep 843.
+        { episode: 842, chapter: 871, value: 'captured' },
+        { episode: 843, chapter: 872, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 784,
@@ -1195,6 +1231,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-pudding': {
       relationships: wholeCakeRelationships['charlotte-pudding'],
+      chronicle: wholeCakeChronicles['charlotte-pudding'],
       role: BIG_MOM_DAUGHTER,
       log: {
         it: 'È la trentacinquesima figlia della famiglia Charlotte, e la madre l’ha promessa in sposa a Sanji. Ha un caffè a Cacao Island, il Caramel, e il cioccolato che ci si mangia è una miscela inventata da lei. Quando Rufy e Chopper si mangiano il locale intero, dice alla polizia di averli assunti lei per smontarlo, mette loro in bocca marmellata, biscotti e cioccolato e prima di lasciarli andare offre a tutti una tazza di tè.',
@@ -1218,7 +1255,10 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-linlin': {
       relationships: wholeCakeRelationships['charlotte-linlin'],
-      chronicle: wholeCakeChronicles['charlotte-linlin'],
+      chronicle: [
+        ...wholeCakeChronicles['charlotte-linlin'],
+        ...wanoChronicles['charlotte-linlin'],
+      ],
       role: [
         {
           episode: 786,
@@ -1241,6 +1281,11 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [
         { episode: 786, value: 'alive' },
+        // Episode 947 adapts chapter 947: asleep, she is bound in seastone
+        // chains, drugged and shipped to Onigashima by Queen.
+        { episode: 947, chapter: 947, value: 'captured' },
+        // Episode 952 adapts chapter 951: Kaido has her chains removed.
+        { episode: 952, chapter: 951, value: 'alive' },
         // Ch 1050 / ep 1077: fate unresolved after the magma chamber eruption.
         { episode: 1077, chapter: 1050, value: 'unknown' },
       ],
@@ -1274,6 +1319,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-perospero': {
       relationships: wholeCakeRelationships['charlotte-perospero'],
+      chronicle: wholeCakeChronicles['charlotte-perospero'],
       role: { it: 'Ministro delle caramelle', en: 'Minister of candy' },
       log: {
         it: 'È il figlio più grande della famiglia e si comporta come tale, con il cilindro in testa e un modo di parlare che allunga l’ultima sillaba di ogni frase. Governa l’isola delle caramelle e trasforma in zucchero tutto quello che lecca, muri, scale e trappole comprese. Accoglie gli ospiti con una cortesia esagerata e li conta uno per uno.',
@@ -1296,6 +1342,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-cracker': {
       relationships: wholeCakeRelationships['charlotte-cracker'],
+      chronicle: wholeCakeChronicles['charlotte-cracker'],
       role: SWEET_COMMANDER_ROLE,
       log: {
         it: 'È il decimo figlio di Big Mom, uno dei tre Sweet Commander della sua ciurma e il suo ministro dei biscotti.',
@@ -1303,9 +1350,10 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [
         { episode: 796, value: 'alive' },
-        // Episode 1093 shows Kuzan freezing Cracker with Chocolat Town, from
-        // the cover story of chapter 1063; the story never thaws him.
-        { episode: 1093, chapter: 1063, value: 'unknown' },
+        // Episode 1093 shows Kuzan freezing Cracker. The
+        // cover story names Kuzan and Van Augur as the raiders in chapter
+        // 1064 (#2136); the story never thaws him.
+        { episode: 1093, chapter: 1064, value: 'unknown' },
       ],
       affiliation: [
         { episode: 796, factions: ['big-mom-pirates'], value: SWEET_COMMANDER },
@@ -1457,12 +1505,19 @@ export const wholeCake: OnePieceSaga = {
     },
     'vinsmoke-judge': {
       relationships: wholeCakeRelationships['vinsmoke-judge'],
+      chronicle: wholeCakeChronicles['vinsmoke-judge'],
       role: { it: 'Re del Regno di Germa', en: 'King of the Germa Kingdom' },
       log: {
         it: 'Porta un elmo dorato e un grande mantello, e affronta con la lancia il figlio che si rifiuta di sposarsi. Il suo regno non ha più terra: è una flotta di navi, abitata soprattutto da soldati, che manda le sue truppe nei paesi in guerra per non restare mai senza soldi. Al figlio che se n’è andato di casa da bambino aveva detto che era una vergogna per la famiglia e che non valeva la pena di crescerlo.',
         en: 'He wears a golden helmet and a large cape, and goes at the son who refuses to marry with a spear. His kingdom has no land any more: it is a fleet of ships, its people mostly soldiers, that sends its troops to countries at war so as never to run short of money. He once told the son who left home as a child that he was a disgrace to the family and not worth raising.',
       },
-      status: [{ episode: 793, value: 'alive' }],
+      status: [
+        { episode: 793, value: 'alive' },
+        // Ch 864 / ep 834: Perospero's candy binds the Vinsmokes to their
+        // table at gunpoint (#1554); ch 865 / ep 835: Sanji breaks it.
+        { episode: 834, chapter: 864, value: 'captured' },
+        { episode: 835, chapter: 865, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 793,
@@ -1549,6 +1604,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-katakuri': {
       relationships: wholeCakeRelationships['charlotte-katakuri'],
+      chronicle: wholeCakeChronicles['charlotte-katakuri'],
       role: SWEET_COMMANDER_ROLE,
       log: {
         it: 'È il secondo figlio della famiglia Charlotte e uno degli Sweet Commander dei Pirati di Big Mom. Arriva al castello per il tea party della madre, altissimo, con una sciarpa di piume che gli copre la bocca e gli scende sulle spalle.',
@@ -1607,6 +1663,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-smoothie': {
       relationships: wholeCakeRelationships['charlotte-smoothie'],
+      chronicle: wholeCakeChronicles['charlotte-smoothie'],
       role: SWEET_COMMANDER_ROLE,
       log: {
         it: 'È una delle tre Sweet Commander, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Un sottoposto la implora di avere pietà, e lei lo strizza finché non resta più niente. Fino al tea party non ha niente da fare, così si offre di sorvegliare lei i Poneglyph. Brook la descrive come una bella donna dalle gambe lunghe.',
@@ -1622,6 +1679,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-oven': {
       relationships: wholeCakeRelationships['charlotte-oven'],
+      chronicle: wholeCakeChronicles['charlotte-oven'],
       role: { it: 'Ministro della doratura', en: 'Minister of browning' },
       log: {
         it: 'È il quarto figlio della famiglia Charlotte e il ministro della doratura di Totto Land. È enorme e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo corpo, e quello che tocca diventa rovente.',
@@ -1643,6 +1701,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-daifuku': {
       relationships: wholeCakeRelationships['charlotte-daifuku'],
+      chronicle: wholeCakeChronicles['charlotte-daifuku'],
       role: { it: 'Ministro dei fagioli', en: 'Minister of beans' },
       log: {
         it: 'È il terzo figlio della famiglia Charlotte e il ministro dei fagioli di Totto Land. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Dal suo corpo esce un genio gigantesco che fa le cose al posto suo.',
@@ -1664,6 +1723,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'charlotte-mont-dor': {
       relationships: wholeCakeRelationships['charlotte-mont-dor'],
+      chronicle: wholeCakeChronicles['charlotte-mont-dor'],
       role: { it: 'Ministro del formaggio', en: 'Minister of cheese' },
       log: {
         it: 'È il diciannovesimo figlio della famiglia Charlotte e porta un cilindro scuro con un nastro e una tuta disegnata come uno scheletro. Marcia con l’esercito dei fratelli contro Rufy, che ha sconfitto Cracker, e intorno a lui volano dei libri. Quando Rufy sta per colpire, apre un libro sopra di lui e lo trascina nel mondo delle sue pagine.',
@@ -1824,6 +1884,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'belo-betty': {
       relationships: wholeCakeRelationships['belo-betty'],
+      chronicle: wholeCakeChronicles['belo-betty'],
       role: {
         it: 'Comandante dell’armata dell’Est',
         en: 'Commander of the East Army',
@@ -1847,6 +1908,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'morley': {
       relationships: wholeCakeRelationships.morley,
+      chronicle: wholeCakeChronicles.morley,
       role: {
         it: 'Comandante dell’armata dell’Ovest',
         en: 'Commander of the West Army',
@@ -1870,6 +1932,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'karasu': {
       relationships: wholeCakeRelationships.karasu,
+      chronicle: wholeCakeChronicles.karasu,
       role: {
         it: 'Comandante dell’armata del Nord',
         en: 'Commander of the North Army',
@@ -1895,6 +1958,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'lindbergh': {
       relationships: wholeCakeRelationships.lindbergh,
+      chronicle: wholeCakeChronicles.lindbergh,
       role: {
         it: 'Comandante dell’armata del Sud',
         en: 'Commander of the South Army',
@@ -1941,6 +2005,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'im': {
       relationships: wholeCakeRelationships.im,
+      chronicle: wholeCakeChronicles.im,
       role: {
         it: 'Occupante del Trono Vuoto',
         en: 'Occupant of the Empty Throne',
@@ -1970,6 +2035,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'ryokugyu': {
       relationships: wholeCakeRelationships.ryokugyu,
+      chronicle: wholeCakeChronicles.ryokugyu,
       role: { it: 'Ammiraglio della Marina', en: 'Marine admiral' },
       log: {
         it: 'È uno degli ammiragli. Sakazuki lo ha mandato a cercare Fujitora e a cacciarlo da Mary Geoise, ma lui non ha voglia di combattere e gli fa compagnia mentre Fujitora mangia. Dice di non aver mangiato nulla da tre anni, per pigrizia, e che mangerebbe solo se lo imboccasse una signorina.',
@@ -2313,8 +2379,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'President of Katakuri’s fan club',
       },
       log: {
-        it: 'È una delle sorelle minori di Katakuri e la presidente del suo fan club, e per lui ha solo parole di adorazione: perfetto, bellissimo, sempre impeccabile. Quaranta dei suoi fratelli l’hanno votata miglior sorellina, e lei conta di diventare la preferita anche di Katakuri aiutandolo di nascosto a finire Cappello di Paglia. Tratta i propri seguaci come servitori e punisce senza pensarci chi la delude.',
-        en: 'She is one of Katakuri’s younger sisters and the president of his fan club, and she has nothing but adoration for him: perfect, gorgeous, always flawless. Forty of her brothers voted her best little sister, and she means to become Katakuri’s favourite too by secretly helping him finish off Straw Hat. She treats her followers as servants and punishes whoever lets her down without a second thought.',
+        it: 'È una delle sorelle minori di Katakuri e la presidente del suo fan club, e per lui ha solo parole di adorazione: perfetto, sempre impeccabile. Conta di diventare la sua sorella preferita aiutandolo di nascosto a finire Cappello di Paglia. Tratta i propri seguaci come servitori e punisce senza pensarci chi la delude.',
+        en: 'She is one of Katakuri’s younger sisters and the president of his fan club, and she has nothing but adoration for him: to her he is perfect, always flawless. She means to become his favourite sister by secretly helping him finish off Straw Hat. She treats her followers as servants and punishes whoever lets her down without a second thought.',
       },
       status: [{ episode: 867, value: 'unknown' }],
       affiliation: [
@@ -2336,8 +2402,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Crane-riding spearman of the Big Mom Pirates',
       },
       log: {
-        it: 'È un coniglio con il mantello e un cappello piumato, e attraversa la Foresta della Seduzione in sella a una gru così in fretta da piombare sugli intrusi prima che lo sentano arrivare. Mena una lancia a doppia lama e, quando la sua cavalcatura viene abbattuta, la scaglia dietro a chi scappa. Carrot, che lo affronta corpo a corpo, si accorge che non è un mink: non sa usare l’elettro.',
-        en: 'He is a rabbit in a cape and a feathered hat, and he rides a crane through the Seducing Woods fast enough to fall on intruders before they hear him coming. He swings a double-bladed spear and, when his mount is brought down, throws it after whoever is running. Carrot, who fights him hand to hand, notices that he is no mink: he cannot use electro.',
+        it: 'È un coniglio con il mantello e un cappello piumato, e attraversa la Foresta della Seduzione in sella a una gru così in fretta da cogliere di sorpresa gli intrusi. Mena una lancia a doppia lama e, quando la sua cavalcatura viene abbattuta, la scaglia dietro a chi scappa. Carrot, che lo affronta corpo a corpo, si accorge che non è un mink: non sa usare l’elettro.',
+        en: 'He is a rabbit in a cape and a feathered hat, and he rides a crane through the Seducing Woods fast enough to take intruders by surprise. He swings a double-bladed spear and, when his mount is brought down, throws it after whoever is running. Carrot, who fights him hand to hand, notices that he is no mink: he cannot use electro.',
       },
       status: [{ episode: 792, value: 'alive' }],
       affiliation: [

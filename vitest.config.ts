@@ -1,15 +1,17 @@
 import stylex, { type UserOptions } from '@stylexjs/unplugin'
+import { tanstackStart } from '@tanstack/react-start/plugin/vite'
 import viteReact from '@vitejs/plugin-react'
 import path from 'node:path'
-import type { Plugin } from 'vite'
+import type { Plugin, PluginOption } from 'vite'
 import { configDefaults, defineConfig } from 'vitest/config'
 
-// NOTE: this config intentionally does NOT include tanstackStart().
-// That plugin unconditionally sets `optimizeDeps.include` for react and
-// react-dom on the client environment, which prebundles a second copy of React
-// under Vitest. The renderer dispatcher is then null and every test fails with:
-//   TypeError: Cannot read properties of null (reading 'useState')
-// See https://github.com/TanStack/router/issues/6246
+// Two projects. `unit` runs every test but the `start` ones in jsdom WITHOUT
+// tanstackStart(): that plugin sets `optimizeDeps.include` for react and
+// react-dom on the client environment, and a second prebundled copy of React
+// would leave the renderer dispatcher null in every component test.
+// `start`, the `*.start.test.ts` files, runs in Node WITH it (Start 1.170+
+// compiles for Vitest), so the Worker entry (`src/server.ts`) and the request
+// middlewares of `src/start.ts` run there as in production.
 // Vitest gives this file full priority: vite.config.ts is ignored, not merged.
 
 // StyleX is not optional here. `stylex.create` and `stylex.defineVars` are
@@ -41,29 +43,68 @@ const stylexPlugin = stylexVite({
   aliases: { '~/*': [path.join(import.meta.dirname, 'src', '*')] },
 })
 
+// Dropped on purpose. `configureServer` serves /virtual:stylex.css and starts
+// a 150ms `setInterval` that polls for style changes, cleared only on an
+// httpServer 'close' event. Vitest has no httpServer, so the interval outlives
+// the run and every `vitest run` waits out the full 10s "something prevents 2
+// Vite servers from exiting" timeout. Neither the CSS endpoint nor the poller
+// has a job in a test run.
+const stylexForTests: PluginOption = {
+  ...stylexPlugin,
+  configureServer: undefined,
+}
+
+// The Worker entry and the request middlewares, compiled by Start as in the
+// app. Start's server functions still cannot be called here: called directly
+// they find no request context, and over a request the plugin's server
+// function resolver finds no module, so `src/server/*.ts` stays out of
+// coverage below.
+const START_TESTS = 'src/**/*.start.test.ts'
+
 const config = defineConfig({
-  resolve: { tsconfigPaths: true },
-  plugins: [
-    {
-      ...stylexPlugin,
-      // Dropped on purpose. `configureServer` serves /virtual:stylex.css and
-      // starts a 150ms `setInterval` that polls for style changes, cleared
-      // only on an httpServer 'close' event. Vitest has no httpServer, so the
-      // interval outlives the run and every `vitest run` waits out the full
-      // 10s "something prevents 2 Vite servers from exiting" timeout. Neither
-      // the CSS endpoint nor the poller has a job in a test run.
-      configureServer: undefined,
-    },
-    viteReact(),
-  ],
   test: {
-    globals: true,
-    environment: 'jsdom',
-    setupFiles: ['./src/test/setup.ts'],
-    // scripts/ holds the CI gate scripts as plain .mjs, outside the TS
-    // program. They still need tests, so the glob covers them too.
-    include: ['src/**/*.{test,spec}.{ts,tsx}', 'scripts/**/*.{test,spec}.mjs'],
-    restoreMocks: true,
+    projects: [
+      {
+        resolve: { tsconfigPaths: true },
+        plugins: [stylexForTests, viteReact()],
+        test: {
+          name: 'unit',
+          globals: true,
+          environment: 'jsdom',
+          setupFiles: ['./src/test/setup.ts'],
+          // scripts/ holds the CI gate scripts as plain .mjs, outside the TS
+          // program. They still need tests, so the glob covers them too.
+          include: [
+            'src/**/*.{test,spec}.{ts,tsx}',
+            'scripts/**/*.{test,spec}.mjs',
+          ],
+          exclude: [...configDefaults.exclude, START_TESTS],
+          restoreMocks: true,
+        },
+      },
+      {
+        resolve: { tsconfigPaths: true },
+        plugins: [
+          stylexForTests,
+          tanstackStart({
+            // Five tests sit in src/routes without the `-` prefix; the route
+            // generator, which runs once as Vitest starts, would warn that
+            // they export no Route.
+            router: { routeFileIgnorePattern: String.raw`\.test\.tsx?$` },
+          }),
+        ],
+        test: {
+          name: 'start',
+          globals: true,
+          environment: 'node',
+          include: [START_TESTS],
+          // The first request loads the whole app through Vite's module
+          // runner, which took over 5 s under a full `npm run check`.
+          testTimeout: 30_000,
+          restoreMocks: true,
+        },
+      },
+    ],
     // `vitest run --changed`, the pre-push test job, follows imports, so a
     // change that reaches every test without being imported would select
     // none. Vitest's defaults cover package.json and this file; the lockfile
@@ -86,14 +127,9 @@ const config = defineConfig({
         'src/router.tsx',
         'src/routes/**',
         'src/test/**',
-        // The Start instance, the Worker entry and the server-function
-        // wrappers. Vitest runs without the Start plugin on purpose (see the
-        // note at the top), so `createServerFn` is unplugged and calling one
-        // throws out of `getStartContext()` rather than running. The decisions
-        // those wrappers wrap live in `src/server/archive/*` and are covered
-        // there.
-        'src/start.ts',
-        'src/server.ts',
+        // The server-function wrappers: no test can call one (see
+        // `START_TESTS`). The decisions they wrap live in
+        // `src/server/archive/*` and are covered there.
         'src/server/*.ts',
         // A defineVars module is a compile-time artifact: StyleX inlines the
         // values at build time, so there is no runtime behaviour to cover.

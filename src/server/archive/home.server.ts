@@ -124,16 +124,16 @@ function reachedArcs(r: Reader): [Entity, Entity | undefined] {
  * them: the subject counts as one mention and every marker in the body as
  * another. Ties go to the one named most recently, which with the stories
  * most recent first is the one met first: the tally keeps first-mention order
- * and the sort is stable.
+ * and the sort is stable. A scene shared by several subjects (#1999) is filed
+ * once per subject, so its markers count once, not once per copy: see
+ * `mentionsIn` for how a copy is recognised.
  */
 function leadsNamed(shown: FiledStory[], told: Entity, r: Reader): Entity[] {
   const leads = new Set(r.archive.leads[told.id])
   const tally = new Map<string, number>()
-  for (const { character, story } of shown) {
-    for (const id of [character.id, ...markedIds(story.body.en)]) {
-      if (leads.has(id)) {
-        tally.set(id, (tally.get(id) ?? 0) + 1)
-      }
+  for (const id of mentionsIn(shown)) {
+    if (leads.has(id)) {
+      tally.set(id, (tally.get(id) ?? 0) + 1)
     }
   }
 
@@ -141,6 +141,23 @@ function leadsNamed(shown: FiledStory[], told: Entity, r: Reader): Entity[] {
     .toSorted(byValue(([, count]) => count, byNumber({ desc: true })))
     .slice(0, CAST_COUNT)
     .flatMap(([id]) => r.archive.getCharacter(id) ?? [])
+}
+
+/**
+ * Every subject, and every marker of a body not counted yet, in story order.
+ * A shared scene is one const filed under each owner, so every copy carries
+ * the same English body, and the body is the key. The arc pages group a
+ * scene by gate, source and English title instead (`eventsOf` in
+ * `./arcs.server`); the two rules agree for every shared const.
+ */
+function mentionsIn(shown: FiledStory[]): string[] {
+  const counted = new Set<string>()
+  return shown.flatMap(({ character, story }) => {
+    const body = story.body.en
+    const marked = counted.has(body) ? [] : markedIds(body)
+    counted.add(body)
+    return [character.id, ...marked]
+  })
 }
 
 /**

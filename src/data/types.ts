@@ -111,6 +111,18 @@ export interface Entity {
    * for it. A marker naming it is still held to the marker rules.
    */
   commonWord?: true
+  /**
+   * What the leak scan reads as this record's short names, past the ones it
+   * finds itself (#2243). A character's short names are the words of its
+   * name, "Oden" for Kozuki Oden, but for a word another character's name
+   * holds too (Kozuki, Charlotte, Saint), a word under three letters (an
+   * initial, "Mr."), a lowercase word and a roman numeral. `add` gives a name
+   * its own name does not hold (Fujitora for Issho); `drop` takes out a word
+   * a text uses for something else, an ordinary word or another person
+   * ("Night" of the Night King is the Night's Watch's). A short name is held
+   * to the record's gate and its other name facts, like the full name.
+   */
+  shortNames?: { add?: string[]; drop?: string[] }
 }
 
 /**

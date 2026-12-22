@@ -149,6 +149,8 @@ export const waterSeven: OnePieceSaga = {
       revealedAtChapter: 315,
       // Rounded up to 315, the chapter that files Hamburg, whom the text names.
       name: { it: 'Big Pan', en: 'Big Pan' },
+      // An ordinary word.
+      shortNames: { drop: ['Big'] },
       summary: {
         it: 'Il più grosso dei tre Groggy Monsters di Foxy, che sovrasta perfino i compagni di squadra, con la barba arancione, una bocca piena di denti aguzzi e una pinna che gli spunta dalla schiena.',
         en: 'The biggest of Foxy’s three Groggy Monsters, towering even over his own teammates, with an orange beard, a mouthful of sharp teeth and a fin rising from his back.',
@@ -161,6 +163,8 @@ export const waterSeven: OnePieceSaga = {
       revealedAtEpisode: 227,
       revealedAtChapter: 321,
       name: { it: 'Kuzan', en: 'Kuzan' },
+      // His admiral’s name.
+      shortNames: { add: ['Aokiji'] },
       summary: {
         it: 'Un ammiraglio della Marina che arriva pedalando su una bicicletta sul mare ghiacciato, si presenta sbadigliando e congela l’acqua sotto i piedi di chi ha davanti.',
         en: 'A Marine admiral who arrives pedalling a bicycle across a frozen sea, introduces himself mid-yawn, and turns the water under your feet to ice.',
@@ -701,6 +705,7 @@ export const waterSeven: OnePieceSaga = {
   dossiers: {
     'foxy': {
       relationships: waterSevenRelationships.foxy,
+      chronicle: waterSevenChronicles.foxy,
       role: {
         it: 'Capitano dei Pirati di Foxy',
         en: 'Captain of the Foxy Pirates',
@@ -733,6 +738,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'porche': {
       relationships: waterSevenRelationships.porche,
+      chronicle: waterSevenChronicles.porche,
       role: { it: 'Idolo dei Pirati di Foxy', en: 'Idol of the Foxy Pirates' },
       log: {
         it: 'La ciurma la tratta da idolo, e tutti gli uomini la adorano. È al fianco di Foxy quando lui fa cadere il cavallo di Tonjit e sfida i Cappello di Paglia, e quando Foxy sostiene che Rufy ha già accettato, lei gli dà ragione: l’ha sentito anche lei.',
@@ -957,6 +963,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'iceburg': {
       relationships: waterSevenRelationships.iceburg,
+      chronicle: waterSevenChronicles.iceburg,
       role: [
         {
           episode: 230,
@@ -1035,6 +1042,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'kokoro': {
       relationships: waterSevenRelationships.kokoro,
+      chronicle: waterSevenChronicles.kokoro,
       role: {
         it: 'Capostazione del treno del mare',
         en: 'Station master of the sea train',
@@ -1077,6 +1085,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'kaku': {
       relationships: waterSevenRelationships.kaku,
+      chronicle: waterSevenChronicles.kaku,
       role: [
         { episode: 231, chapter: 326, value: DOCK_ONE },
         // The masks come off in chapter 345; episode 244 has Lucci explain CP9.
@@ -1087,7 +1096,18 @@ export const waterSeven: OnePieceSaga = {
         it: 'Lavora al Dock 1 con gli altri caposquadra e si arrampica ovunque, con una calma che non lo abbandona nemmeno a venti metri d’altezza. Parla poco e con una cadenza tutta sua, e quando gli chiedono di valutare una nave dice quello che pensa senza girarci intorno. A Water Seven nessuno trova strano che un maestro d’ascia passi la giornata sui tetti.',
         en: 'He works Dock One alongside the other foremen and climbs anything, with a calm that does not leave him twenty metres up either. He speaks little, in a drawl of his own, and when he is asked to price a ship he says what he thinks without dressing it up. Nobody in Water Seven finds it odd that a shipwright spends his day on the rooftops.',
       },
-      status: [{ episode: 231, value: 'alive' }],
+      status: [
+        { episode: 231, value: 'alive' },
+        // Chapter 1073 (episode 1105): Stussy cuffs him in seastone while he
+        // sleeps, and the Straw Hats hold him; Shaka hands Luffy the keys in
+        // chapter 1076 (episodes 1108–1109) (#2132, #1554).
+        { episode: 1105, chapter: 1073, value: 'captured' },
+        { episode: 1109, chapter: 1076, value: 'alive' },
+        // Chapter 1091 (episode 1125): Sanji traps him in a seastone-coated
+        // bubble; Stussy lets him out in chapter 1119 (episode 1151).
+        { episode: 1125, chapter: 1091, value: 'captured' },
+        { episode: 1151, chapter: 1119, value: 'alive' },
+      ],
       affiliation: [
         { episode: 231, factions: ['galley-la'], value: GALLEY_LA_DOCK_ONE },
         { episode: 244, chapter: 345, factions: ['cp9'], value: CIPHER_POL_9 },
@@ -1152,6 +1172,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'kalifa': {
       relationships: waterSevenRelationships.kalifa,
+      chronicle: waterSevenChronicles.kalifa,
       role: [
         {
           episode: 230,
@@ -1194,6 +1215,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'blueno': {
       relationships: waterSevenRelationships.blueno,
+      chronicle: waterSevenChronicles.blueno,
       role: [
         {
           episode: 240,
@@ -1442,6 +1464,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'tom': {
       relationships: waterSevenRelationships.tom,
+      chronicle: waterSevenChronicles.tom,
       role: { it: 'Maestro d’ascia', en: 'Master shipwright' },
       log: {
         it: 'Guidava Tom’s Workers, il cantiere dove crebbero i suoi due allievi, e diceva che un uomo deve essere fiero della nave che ha costruito. Per aver costruito la nave del Re dei Pirati una nave giudiziaria venne a condannarlo a morte. Ottenne invece dieci anni di libertà vigilata per costruire un treno che corre sul mare da un’isola all’altra, e il Puffing Tom fece la sua prima corsa.',
@@ -1477,6 +1500,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'spandam': {
       relationships: waterSevenRelationships.spandam,
+      chronicle: waterSevenChronicles.spandam,
       role: [
         {
           episode: 249,
@@ -1645,6 +1669,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'jabra': {
       relationships: waterSevenRelationships.jabra,
+      chronicle: waterSevenChronicles.jabra,
       role: CP9_AGENT,
       log: {
         it: 'Tornato a Enies Lobby con Kumadori e Fukuro, deve rendere conto di una missione in cui sono morte molte più persone delle tre che dovevano eliminare. Dice a Kumadori che un uomo non si scusa così facilmente, e si offre di spiegare lui stesso tutto al capo. Quando Fukuro ammette di aver parlato del piano in giro per la città, Jabura gli chiede a cosa serva la cerniera che ha sulla bocca, e quando il tentativo di harakiri di Kumadori si ferma contro il suo stesso Tekkai, gli dice di morire e basta. Porta una giacca nera aperta su una cravatta nera, una fascia rossa in vita e i capelli raccolti in una lunga treccia.',
@@ -1658,6 +1683,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'kumadori': {
       relationships: waterSevenRelationships.kumadori,
+      chronicle: waterSevenChronicles.kumadori,
       role: CP9_AGENT,
       log: {
         it: 'Entra in scena declamando, chiama in causa la madre a ogni occasione e piange sul proprio destino davanti a chiunque. Combatte con un bastone e con i capelli, che manovra come due braccia in più. Quando ritiene di avere fallito tenta subito di togliersi la vita, senza mai riuscirci, e riprende a recitare.',
@@ -1668,6 +1694,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'fukurou': {
       relationships: waterSevenRelationships.fukurou,
+      chronicle: waterSevenChronicles.fukurou,
       role: CP9_AGENT,
       log: {
         it: 'Ha una cerniera sulla bocca che apre e chiude di continuo, e ogni volta che la apre racconta qualcosa che avrebbe dovuto tenere per sé. Ride con un verso tutto suo, ripetuto a ogni battuta, e nonostante la stazza si muove più in fretta di quanto chiunque si aspetti. Sa a memoria i numeri e i livelli di tutti gli agenti dell’unità.',
@@ -1772,7 +1799,7 @@ export const waterSeven: OnePieceSaga = {
       },
       log: {
         it: 'Presiede il tribunale di Enies Lobby, un’unica figura altissima con tre teste e tre cappelli diversi. Con l’isola sotto attacco e Spandam irraggiungibile, la difesa ricade su di lui. Viene a sapere che uno dei giganti del cancello è a terra e l’altro sta cedendo, e manda al fronte cento uomini della guardia del tribunale.',
-        en: 'He presides over the courthouse of Enies Lobby, a single towering figure with three heads under three different hats. With the island under attack and Spandam out of reach, the defence falls to him. He hears that one of the giants at the gate is down and the other is losing, and sends a hundred men of the Watchdog Unit of the Law to the front.',
+        en: 'He presides over the courthouse of Enies Lobby, a single towering figure with three heads under three different hats. With the island under attack and Spandam out of reach, the defence falls to him. He hears that one of the giants at the gate is down and the other is losing, and sends a hundred men of the courthouse’s own guard to the front.',
       },
       status: [{ episode: 267, value: 'alive' }],
       affiliation: [
@@ -1796,6 +1823,7 @@ export const waterSeven: OnePieceSaga = {
     },
     'jaguar-d-saul': {
       relationships: waterSevenRelationships['jaguar-d-saul'],
+      chronicle: waterSevenChronicles['jaguar-d-saul'],
       role: [
         {
           episode: 275,
@@ -1824,9 +1852,9 @@ export const waterSeven: OnePieceSaga = {
         { episode: 275, value: 'alive' },
         // Episode 278 adapts chapter 397: Kuzan freezes him.
         { episode: 278, chapter: 397, value: 'presumed-dead' },
-        // Episode 1155 adapts chapter 1124: at the feast Robin says she will
-        // see Saul once they reach Elbaph.
-        { episode: 1155, chapter: 1124, value: 'alive' },
+        // Episode 1097 adapts chapter 1066: from Shaka’s story Robin
+        // understands that Saul led the giants who saved Ohara’s books.
+        { episode: 1097, chapter: 1066, value: 'alive' },
       ],
       affiliation: [
         {

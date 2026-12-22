@@ -108,6 +108,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1090,
       revealedAtChapter: 1061,
       name: { it: 'Prince Grus', en: 'Prince Grus' },
+      // Every prince’s title.
+      shortNames: { drop: ['Prince'] },
       summary: {
         it: 'Un contrammiraglio della Marina con la pelliccia e un berretto dalla visiera enorme, che si rifiuta di portare i più giovani sull’isola dei pirati dove è prigioniero Kobi.',
         en: 'A Marine rear admiral in a fur coat and a cap with an enormous bill, who refuses to take his juniors to the pirate island where Koby is being held.',
@@ -156,6 +158,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1099,
       revealedAtChapter: 1069,
       name: { it: 'S-Snake', en: 'S-Snake' },
+      // An ordinary word (Nola, the giant snake).
+      shortNames: { drop: ['Snake'] },
       summary: {
         it: 'Un’arma del Governo Mondiale con l’aspetto di una bambina, ali nere, una fiamma che le arde sulla schiena e il volto che l’Imperatrice Pirata aveva da piccola.',
         en: 'A World Government weapon shaped like a child, with black wings, a flame burning at her back and the face the Pirate Empress had as a little girl.',
@@ -168,6 +172,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1099,
       revealedAtChapter: 1069,
       name: { it: 'S-Hawk', en: 'S-Hawk' },
+      // Luffy’s Red Hawk and Mihawk’s Hawk-Eye.
+      shortNames: { drop: ['Hawk'] },
       summary: {
         it: 'Un serafino con la faccia da bambino e una grande spada a forma di croce.',
         en: 'A Seraphim with a child’s face and a large cross-shaped sword.',
@@ -180,6 +186,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1098,
       revealedAtChapter: 1068,
       name: { it: 'S-Bear', en: 'S-Bear' },
+      // Bear King, the Clockwork Island pirate, is another man.
+      shortNames: { drop: ['Bear'] },
       summary: {
         it: 'Un serafino con la faccia da bambino su un corpo da gigante, le orecchie d’orso e gli occhiali spessi di Bartholomew Kuma, che il CP0 riporta a Egghead sulla sua nave.',
         en: 'A Seraphim with a child’s face on a giant’s body, Bartholomew Kuma’s bear ears and thick glasses, that CP0 bring back to Egghead on their ship.',
@@ -192,6 +200,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1095,
       revealedAtChapter: 1065,
       name: { it: 'S-Shark', en: 'S-Shark' },
+      // Lu Feld, the Loan Shark King, and Bastille’s Shark Cutter.
+      shortNames: { drop: ['Shark'] },
       summary: {
         it: 'Un serafino costruito sul modello di un uomo-pesce, che nuota nel terreno e nei pavimenti di Egghead come se fossero acqua.',
         en: 'A Seraphim built on the pattern of a fish-man, who swims through the ground and the floors of Egghead as if they were water.',
@@ -501,6 +511,8 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1141,
       revealedAtChapter: 1107,
       name: { it: 'Red King', en: 'Red King' },
+      // An ordinary word (the Red Hair Pirates).
+      shortNames: { drop: ['Red'] },
       summary: {
         it: 'Un viceammiraglio della Marina enorme e calvo, con un collo lungo pieno di menti e un guanto gigante sul braccio destro, che colpisce con un getto di vapore.',
         en: 'A huge bald Marine vice admiral with a long neck of stacked chins and one giant gauntlet on his right arm, who punches with a blast of steam.',
@@ -563,6 +575,8 @@ export const egghead: OnePieceSaga = {
       // The name on the Poneglyph Robin reads at 548, long before the show puts him on screen.
       nameSaidAt: 548,
       name: { it: 'Joy Boy', en: 'Joy Boy' },
+      // An ordinary word.
+      shortNames: { drop: ['Boy'] },
       summary: {
         it: 'Il primo uomo a essere chiamato pirata, nato novecento anni fa in un regno molto più avanzato del suo tempo, che combatteva con un corpo elastico come Nika, il Dio del Sole.',
         en: 'The first man ever called a pirate, born nine hundred years ago in a kingdom far ahead of its time, who fought with an elastic body like Nika, the Sun God.',
@@ -589,6 +603,7 @@ export const egghead: OnePieceSaga = {
     // calls herself Vegapunk.
     'vegapunk': {
       relationships: eggheadRelationships.vegapunk,
+      chronicle: eggheadChronicles.vegapunk,
       role: {
         it: 'Scienziato capo del Governo Mondiale',
         en: 'World Government chief scientist',
@@ -599,6 +614,13 @@ export const egghead: OnePieceSaga = {
       },
       status: [
         { episode: 1096, value: 'alive' },
+        // Episode 1108 adapts chapter 1076: he is sealed in a tube in the
+        // Labophase with the vanished Cipher Pol agents (#1554: held by an
+        // enemy is captured).
+        { episode: 1108, chapter: 1076, value: 'captured' },
+        // Episode 1123 adapts chapter 1089 (pages 16-17): he is free again
+        // in the control room around the chained York.
+        { episode: 1123, chapter: 1089, value: 'alive' },
         // Episode 1142 adapts chapter 1108: Kizaru runs him through, and his
         // heart monitor flatlines.
         { episode: 1142, chapter: 1108, value: 'deceased' },
@@ -958,6 +980,7 @@ export const egghead: OnePieceSaga = {
     },
     'jaygarcia-saturn': {
       relationships: eggheadRelationships['jaygarcia-saturn'],
+      chronicle: eggheadChronicles['jaygarcia-saturn'],
       role: ELDER_ROLE,
       log: {
         it: 'Finora i cinque che decidono per il mondo non si erano mai visti fuori da Mary Geoise. Questo naviga verso Egghead sulla nave dell’ammiraglio Kizaru, dove è l’ammiraglio in persona a servirgli il tè e i dolci vengono prima controllati per escludere il veleno. Ha una lunga barba bianca, una cicatrice sull’occhio sinistro, un piccolo cappello nero e un bastone. Dice di aver incontrato Vegapunk una volta sola, molto tempo fa, e che quello che è successo è un peccato.',
@@ -1059,6 +1082,7 @@ export const egghead: OnePieceSaga = {
     },
     'marcus-mars': {
       relationships: eggheadRelationships['marcus-mars'],
+      chronicle: eggheadChronicles['marcus-mars'],
       role: ELDER_ROLE,
       log: {
         it: 'Siede con gli altri quattro nella loro stanza del castello di Pangaea, a Mary Geoise, quando Im chiama per far provare la Fiamma Madre di Vegapunk sul Regno di Lulusia. È Mars a far notare che il popolo di Lulusia mostra segni di rivolta. Quando Sabo li ha attaccati per Cobra, si è trasformato con gli altri in un’enorme sagoma nel buio.',
@@ -1085,6 +1109,7 @@ export const egghead: OnePieceSaga = {
     },
     'topman-warcury': {
       relationships: eggheadRelationships['topman-warcury'],
+      chronicle: eggheadChronicles['topman-warcury'],
       role: ELDER_ROLE,
       log: {
         it: 'Siede con gli altri quattro nella loro stanza di Mary Geoise quando Im sceglie il Regno di Lulusia come luogo in cui provare la Fiamma Madre di Vegapunk, abitanti compresi. Il suo unico commento è che servirà da lezione per tutti. Porta il titolo di Dio Guerriero della Giustizia.',
@@ -1111,6 +1136,7 @@ export const egghead: OnePieceSaga = {
     },
     'ethanbaron-v-nusjuro': {
       relationships: eggheadRelationships['ethanbaron-v-nusjuro'],
+      chronicle: eggheadChronicles['ethanbaron-v-nusjuro'],
       role: ELDER_ROLE,
       log: {
         it: 'È l’unico dei cinque a non portare un completo, e tiene la spada in mano: quando gli altri hanno puntato le pistole su Cobra, lui l’ha sguainata. Quando Im ordina di provare la Fiamma Madre di Vegapunk sul Regno di Lulusia, lui pensa già al giorno in cui quel potere sarà a loro disposizione.',
@@ -1137,6 +1163,7 @@ export const egghead: OnePieceSaga = {
     },
     'shepherd-ju-peter': {
       relationships: eggheadRelationships['shepherd-ju-peter'],
+      chronicle: eggheadChronicles['shepherd-ju-peter'],
       role: ELDER_ROLE,
       log: {
         it: 'Siede con gli altri quattro nella loro stanza di Mary Geoise quando Im sceglie il Regno di Lulusia per provare la Fiamma Madre di Vegapunk. Ha il viso più giovane dei cinque e l’ultima parola: quando quel potere sarà loro, dice, la lunga battaglia finirà.',
@@ -1283,6 +1310,7 @@ export const egghead: OnePieceSaga = {
     },
     'ahiru': {
       relationships: eggheadRelationships.ahiru,
+      chronicle: eggheadChronicles.ahiru,
       role: {
         it: 'Vicecomandante dell’armata dell’Est',
         en: 'East Army deputy commander',
@@ -1305,6 +1333,7 @@ export const egghead: OnePieceSaga = {
     },
     'ushiano': {
       relationships: eggheadRelationships.ushiano,
+      chronicle: eggheadChronicles.ushiano,
       role: {
         it: 'Vicecomandante dell’armata dell’Ovest',
         en: 'West Army deputy commander',
@@ -1327,6 +1356,7 @@ export const egghead: OnePieceSaga = {
     },
     'jiron': {
       relationships: eggheadRelationships.jiron,
+      chronicle: eggheadChronicles.jiron,
       role: {
         it: 'Vicecomandante dell’armata del Nord',
         en: 'North Army deputy commander',
@@ -1349,6 +1379,7 @@ export const egghead: OnePieceSaga = {
     },
     'gambo': {
       relationships: eggheadRelationships.gambo,
+      chronicle: eggheadChronicles.gambo,
       role: {
         it: 'Vicecomandante dell’armata del Sud',
         en: 'South Army deputy commander',

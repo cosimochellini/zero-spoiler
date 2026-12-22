@@ -17,12 +17,14 @@ import {
   characters as onePieceCharacters,
   dossierOf as onePieceDossierOf,
 } from '../src/data/series/one-piece/characters.ts'
+import { CHRONICLE_SOURCES_2 } from './chronicle-sources-2.mjs'
 import { HUNTER_X_HUNTER_SOURCES } from './chronicle-sources-hxh.mjs'
 import { CHRONICLE_SOURCES } from './chronicle-sources.mjs'
 import {
   DOC_PATH,
   GAME_OF_THRONES_SOURCES,
   mergeSources,
+  ONE_PIECE_SOURCES,
 } from './chronicle-verification.mjs'
 
 const hunter = await filedArchiveOf('hunter-x-hunter')
@@ -33,7 +35,7 @@ const ARCHIVES = {
   'one-piece': {
     characters: onePieceCharacters,
     dossierOf: onePieceDossierOf,
-    sources: CHRONICLE_SOURCES,
+    sources: ONE_PIECE_SOURCES,
   },
   'hunter-x-hunter': {
     characters: hunter.characters,
@@ -447,6 +449,31 @@ describe('the two Game of Thrones source files', () => {
       mergeSources(earlier, { arya: { '1:1': { note: 'c' } } }),
     ).toThrow('arya 1:1 has a source in both Game of Thrones files')
     expect(earlier.arya).toStrictEqual({ '1:1': { note: 'a' } })
+  })
+})
+
+describe('the two One Piece source files', () => {
+  it('merge into one table and refuse a key both files hold', () => {
+    const earlier = { luffy: { '1:1': { note: 'a' } } }
+    expect(
+      mergeSources(earlier, { zoro: { '2:2': { note: 'b' } } }, 'One Piece'),
+    ).toStrictEqual({
+      luffy: { '1:1': { note: 'a' } },
+      zoro: { '2:2': { note: 'b' } },
+    })
+    expect(() =>
+      mergeSources(earlier, { luffy: { '1:1': { note: 'c' } } }, 'One Piece'),
+    ).toThrow('luffy 1:1 has a source in both One Piece files')
+  })
+
+  it('keep each character’s notes in one file', () => {
+    // A character keyed in the first file keeps its notes there; the second
+    // file holds only characters the first does not.
+    expect(
+      Object.keys(CHRONICLE_SOURCES_2).filter((id) =>
+        Object.hasOwn(CHRONICLE_SOURCES, id),
+      ),
+    ).toStrictEqual([])
   })
 })
 

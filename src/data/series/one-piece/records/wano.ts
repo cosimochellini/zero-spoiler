@@ -106,6 +106,8 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 923,
       revealedAtChapter: 929,
       name: { it: 'Page One', en: 'Page One' },
+      // An ordinary word.
+      shortNames: { drop: ['One'] },
       summary: {
         it: 'Uno dei Tobiroppo, i sei headliner più forti dei Pirati delle Cento Bestie, che entra nella Capitale fiorita insieme a X Drake, mandato a punire in modo esemplare chi ha sfidato la ciurma.',
         en: 'One of the Tobiroppo, the six strongest headliners of the Beasts Pirates, who walks into the Flower Capital beside X Drake, sent to make an example of whoever crossed the crew.',
@@ -350,6 +352,8 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 982,
       revealedAtChapter: 980,
       name: { it: 'Who’s Who', en: 'Who’s-Who' },
+      // An ordinary word.
+      shortNames: { drop: ['Who'] },
       summary: {
         it: 'Un uomo altissimo dei Tobiroppo con una maschera rossa con le corna e una sigaretta in bocca, che dice a Ulti e Page One di stare zitti quando si mettono a litigare.',
         en: 'A very tall man of the Tobiroppo in a red horned mask, a cigarette in his mouth, who tells Ulti and Page One to be quiet when they start arguing.',
@@ -362,6 +366,8 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 982,
       revealedAtChapter: 980,
       name: { it: 'Black Maria', en: 'Black Maria' },
+      // The Yonta Maria Grand Fleet is Orlumbus’s.
+      shortNames: { drop: ['Maria'] },
       summary: {
         it: 'Una donna altissima dei Tobiroppo in kimono nero con una lunga pipa in mano, a cui piace che Ulti non si tiri mai indietro.',
         en: 'An enormously tall woman of the Tobiroppo in a black kimono, a long pipe in her hand, who likes that Ulti never backs down.',
@@ -735,6 +741,7 @@ export const wano: OnePieceSaga = {
 
   dossiers: {
     'tama': {
+      chronicle: wanoChronicles.tama,
       relationships: wanoRelationships.tama,
       role: [
         { episode: 893, value: { it: 'Bambina di Kuri', en: 'Girl of Kuri' } },
@@ -817,6 +824,7 @@ export const wano: OnePieceSaga = {
       origin: [{ episode: 894, value: WANO }],
     },
     'kiku': {
+      chronicle: wanoChronicles.kiku,
       relationships: wanoRelationships.kiku,
       role: [
         {
@@ -911,6 +919,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'page-one': {
+      chronicle: wanoChronicles['page-one'],
       relationships: wanoRelationships['page-one'],
       role: TOBIROPPO_ROLE,
       log: {
@@ -932,6 +941,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'kurozumi-orochi': {
+      chronicle: wanoChronicles['kurozumi-orochi'],
       relationships: wanoRelationships['kurozumi-orochi'],
       role: { it: 'Shogun del Paese di Wano', en: 'Shogun of Wano' },
       log: {
@@ -1008,6 +1018,7 @@ export const wano: OnePieceSaga = {
       devilFruit: [{ episode: 916, value: ['ripe-ripe-fruit'] }],
     },
     'hyogoro': {
+      chronicle: wanoChronicles.hyogoro,
       relationships: wanoRelationships.hyogoro,
       role: { it: 'Vecchio capo della yakuza', en: 'Old yakuza boss' },
       log: {
@@ -1028,8 +1039,11 @@ export const wano: OnePieceSaga = {
             en: 'Prisoner of the Udon labour camp; once boss of the Wano yakuza',
           },
         },
+        // Episode 937 adapts chapter 940 (pages 10–17): told that the Kozuki
+        // retainers are back, Hyogoro asks to join their cause.
         {
-          episode: 950,
+          episode: 937,
+          chapter: 940,
           value: { it: 'Alleanza Kozuki', en: 'Kozuki alliance' },
         },
       ],
@@ -1042,6 +1056,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'queen': {
+      chronicle: wanoChronicles.queen,
       relationships: wanoRelationships.queen,
       role: {
         it: 'All-Star dei Pirati delle Cento Bestie',
@@ -1082,6 +1097,7 @@ export const wano: OnePieceSaga = {
       bounty: [{ episode: 930, value: 1_320_000_000 }],
     },
     'king': {
+      chronicle: wanoChronicles.king,
       relationships: wanoRelationships.king,
       // The anime drops chapter 925's caption: the rank waits for 985 there
       // and the epithet for 1046.
@@ -1179,10 +1195,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 935,
-          value: {
-            it: 'Famiglia Kozuki, Hiyori, figlia di Oden',
-            en: 'Kozuki family, Hiyori, daughter of Oden',
-          },
+          value: { it: 'Famiglia Kozuki, Hiyori', en: 'Kozuki family, Hiyori' },
         },
       ],
       origin: [{ episode: 921, value: WANO }],
@@ -1397,6 +1410,7 @@ export const wano: OnePieceSaga = {
       origin: [{ episode: 958, value: { it: 'Hachinosu', en: 'Hachinosu' } }],
     },
     'kozuki-oden': {
+      chronicle: wanoChronicles['kozuki-oden'],
       relationships: wanoRelationships['kozuki-oden'],
       role: { it: 'Daimyo di Kuri', en: 'Daimyo of Kuri' },
       log: {
@@ -1517,6 +1531,7 @@ export const wano: OnePieceSaga = {
       origin: [{ episode: 970, value: WANO }],
     },
     'ulti': {
+      chronicle: wanoChronicles.ulti,
       relationships: wanoRelationships.ulti,
       role: TOBIROPPO_ROLE,
       log: {
@@ -1564,6 +1579,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'black-maria': {
+      chronicle: wanoChronicles['black-maria'],
       relationships: wanoRelationships['black-maria'],
       role: TOBIROPPO_ROLE,
       log: {
@@ -1583,13 +1599,21 @@ export const wano: OnePieceSaga = {
       ],
     },
     'sasaki': {
+      chronicle: wanoChronicles.sasaki,
       relationships: wanoRelationships.sasaki,
       role: TOBIROPPO_ROLE,
       log: {
         it: 'È uno dei sei ufficiali di punta dell’Imperatore, con un berretto militare con le corna, due lunghe zanne e un mantello sulle spalle. Mentre i sei aspettano di essere chiamati, punzecchia Page One, e Ulti gli dice di smetterla di scherzare.',
         en: 'He is one of the Emperor’s six leading officers, with a horned military cap, two long fangs and a cloak slung over his shoulders. While the six wait to be called, he needles Page One, and Ulti tells him to stop messing around.',
       },
-      status: [{ episode: 982, value: 'alive' }],
+      status: [
+        { episode: 982, value: 'alive' },
+        // Episode 989 adapts chapter 982: Denjiro's men chain him to a tree.
+        { episode: 989, chapter: 982, value: 'captured' },
+        // Episode 1000 adapts chapter 990: Big Mom's blast has destroyed the
+        // tree, and he is free.
+        { episode: 1000, chapter: 990, value: 'alive' },
+      ],
       affiliation: [
         { episode: 982, factions: ['beasts-pirates'], value: TOBIROPPO },
       ],

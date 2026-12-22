@@ -22,9 +22,9 @@ runs:
         npm install --global "$(node -p 'require("./package.json").packageManager')"
         npm --version
 
-    # Never add --omit=optional: fallow and impeccable (the engine behind
-    # gate:design) each ship their binary through optionalDependencies and
-    # resolve it at runtime.
+    # Never add --omit=optional: fallow, impeccable (the engine behind
+    # gate:design) and TypeScript 7 (`npm run typecheck`) each ship their
+    # binary through optionalDependencies and resolve it at runtime.
     - name: Install
       shell: bash
       run: npm ci

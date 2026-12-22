@@ -26,7 +26,7 @@ export interface CharacterCrestProps {
  * rather than a row of illustrations. It is the same for everyone — a ring
  * in the character's colour, a dashed inner ring, thirty-two bezel ticks with
  * the four cardinal ones in colour, like a compass card — and only the object
- * in the middle and the one colour change. Nothing here is a face and nothing
+ * in the middle and the one colour change. Nothing here is a full face and nothing
  * is an official mark: the emblem is the site's own, built from the drawing
  * the route already shows. The seal's own geometry is data in
  * `~/components/chrome/crest`, as every drawing on the site is.

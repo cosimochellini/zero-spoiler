@@ -919,6 +919,8 @@ export const eastBlue: OnePieceSaga = {
       // chapter episode 504 adapts, which only keeps it covered longer.
       revealedAtChapter: 589,
       name: { it: 'Padrone della scogliera', en: 'Lord of the Coast' },
+      // “Padrone” is the Italian word for master.
+      shortNames: { drop: ['Padrone'] },
       summary: {
         it: 'Il Re del mare delle acque davanti al Villaggio di Foosha, che dieci anni prima della partenza di Rufy ha inghiottito un bandito con tutta la barca e strappato il braccio sinistro a un capitano pirata.',
         en: 'The Sea King of the waters off Foosha Village, which swallowed a bandit and his boat in one bite and took a pirate captain’s left arm ten years before Luffy sailed.',
@@ -945,6 +947,15 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 916 adapts chapter 924: beaten, he is locked up in Udon on
+        // Kaido's order, with no sentence yet: captured (#1554).
+        { episode: 916, chapter: 924, value: 'captured' },
+        // Episode 918 already shows him at hard labour in the prisoner mine;
+        // chapter 926 shows it from page 10.
+        { episode: 918, chapter: 926, value: 'imprisoned' },
+        // Episode 949 adapts chapter 949: the prisoners rise and the mine is
+        // theirs.
+        { episode: 949, chapter: 949, value: 'alive' },
         // Episode 1070 adapts chapter 1043: Kaido's last blow drops him on
         // the roof of the Skull Dome, and Kaido announces to the island that
         // Straw Hat Luffy is dead (p. 8–10).
@@ -2110,7 +2121,13 @@ export const eastBlue: OnePieceSaga = {
         it: 'È il vice-cuoco del Baratie, un ristorante in mezzo al mare, e oltre a cucinare serve ai tavoli. Fa il galante con le donne che ci cenano. Chi spreca il cibo che ha cucinato non trova in lui nessuna pazienza.',
         en: 'He is the sous-chef of the Baratie, a restaurant in the middle of the sea, and he waits at its tables as well as cooking. He flirts with the women who dine there. Whoever wastes the food he has cooked gets no patience from him at all.',
       },
-      status: [{ episode: 20, value: 'alive' }],
+      status: [
+        { episode: 20, value: 'alive' },
+        // Episode 1011 adapts chapter 997: caught in Black Maria's web trap.
+        { episode: 1011, chapter: 997, value: 'captured' },
+        // Episode 1021 adapts chapter 1005: Brook frees him from the webs.
+        { episode: 1021, chapter: 1005, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 20,
@@ -2215,7 +2232,7 @@ export const eastBlue: OnePieceSaga = {
         { episode: 1150, chapter: 1117, value: 'alive' },
       ],
       affiliation: [
-        { episode: 21, value: { it: 'Pirati di Creek', en: 'Krieg Pirates' } },
+        { episode: 21, value: { it: 'Pirata', en: 'Pirate' } },
         {
           episode: 27,
           value: {

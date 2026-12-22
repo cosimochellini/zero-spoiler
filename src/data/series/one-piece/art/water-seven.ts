@@ -160,31 +160,19 @@ export const waterSevenArt = {
     ...SEA.slice(2),
   ],
 
-  // The long, flat island seen from the sea, its low cliff hatched, and the
-  // tall thin trees standing up out of the grass like everything else here
-  // stretched out of shape; the tallest in the accent (207).
+  // Stretch the trees above the thin strip of grass and the low cliff (207).
   'long-ring-long-land-arc': [
-    { d: 'M-4 128 C30 124 120 122 164 126' },
-    { d: 'M-4 136 C40 140 120 140 164 134 M-4 128 V146 M164 126 V146' },
+    { d: 'M7 139 Q80 123 153 139 L142 153 Q78 160 18 153 Z' },
     {
-      d: 'M8 132 l-4 12 M22 133 l-4 12 M100 135 l-4 10 M118 134 l-4 11 M134 133 l-4 11 M150 131 l-4 12',
-      role: 'ambient',
-    },
-    {
-      d: 'M74 124 V116 C64 100 66 54 79 12 C92 54 94 100 84 116 V124',
+      d: 'M79 131 V111 C57 105 60 51 79 12 C98 51 101 105 79 111 M79 111 V62 M79 92 L69 80 M79 75 L88 63',
       role: 'accent',
     },
     {
-      d: 'M84 36 l5 -3 M86 56 l6 -4 M88 76 l6 -4 M88 96 l5 -3',
-      role: 'ambient',
+      d: 'M37 134 V116 C20 109 25 69 37 45 C49 69 54 109 37 116 V87 M119 134 V114 C103 105 108 76 119 56 C130 76 135 105 119 114 V90',
     },
-    { d: 'M79 24 V114', role: 'soft' },
-    { d: 'M40 126 V120 C34 108 35 76 44 52 C53 76 54 108 48 120 V126' },
-    { d: 'M114 124 V118 C108 106 109 82 117 62 C125 82 126 106 120 118 V124' },
-    { d: 'M138 124 V120 C134 112 135 96 140 84 C145 96 146 112 142 120 V124' },
     {
-      d: 'M14 124 q4 -6 8 0 M56 123 q3 -5 6 0 M96 123 q4 -6 8 0',
-      role: 'soft',
+      d: 'M7 126 Q14 113 24 124 M52 124 Q57 112 64 122 M132 124 Q140 110 153 127 M95 121 l4 -9 M99 123 l7 -5 M31 152 l8 -11 M46 153 l7 -10 M112 154 l9 -12 M127 153 l7 -9',
+      role: 'ambient',
     },
     ...SEA.slice(1),
   ],
@@ -289,43 +277,28 @@ export const waterSevenArt = {
   // Blackbeard's flag from 736, in `waterSevenRedrawn`.
   'kuzan': [...KUZAN_BICYCLE, ...KUZAN_ICE],
 
-  // Water Seven (229, ch. 323), from the water: the canal narrows to the
-  // bridge between the houses, with a saddled yagara in the foreground.
+  // A saddled yagara in the canal below the bridge (229, chapter 323).
   'water-seven-arc': [
     {
-      d: 'M0 62 L21 37 L45 56 V134 L0 150 M21 37 L68 53 L72 64 L45 56 M45 134 L72 105 V64',
+      d: 'M6 138 V51 L30 26 L53 51 V103 L36 114 M6 51 H53 M107 93 V57 L130 32 L154 57 V105 M107 57 H154',
     },
     {
-      d: 'M160 63 L137 36 L112 55 V127 M139 143 L160 150 M137 36 L91 53 L87 64 L112 55 M105 126 L87 105 V64',
+      d: 'M19 67 h10 v15 H19 Z M40 67 v15 M18 98 h10 v12 H18 Z M121 72 h10 v14 H121 Z M142 72 v14',
     },
     {
-      d: 'M72 89 Q79 81 87 89 M72 98 Q79 90 87 98 M69 106 L87 106',
-      role: 'soft',
+      d: 'M53 73 Q80 52 107 73 M53 91 Q80 65 107 91 M80 49 V21 M70 53 Q70 34 61 34 M90 53 Q90 34 99 34',
     },
     {
-      d: 'M10 74 h13 v16 H10 Z M10 105 h13 v16 H10 Z M136 73 h13 v16 h-13 Z M136 104 h13 v16 h-13 Z',
-      role: 'soft',
-    },
-    {
-      d: 'M54 70 l10 3 v11 l-10 1 Z M54 98 l10 -3 v10 l-10 6 Z M96 73 l9 -3 v15 l-9 -1 Z M96 95 l9 3 v13 l-9 -6 Z',
-      role: 'soft',
-    },
-    {
-      d: 'M49 127 l13 -15 M101 121 l8 8 M74 115 h12 M65 122 h19',
+      d: 'M67 95 H84 M51 105 H68 M10 153 Q32 144 68 151 M107 153 H137',
       role: 'ambient',
     },
     {
-      d: 'M84 166 C80 150 86 138 98 132 C108 128 116 130 122 136 L136 142 Q140 148 134 150 L120 148 C114 150 110 156 110 166',
+      d: 'M69 152 C67 128 80 106 103 107 L100 96 L114 107 L142 118 Q150 130 137 132 L117 129 Q106 133 107 153 M80 124 Q93 137 111 134',
     },
     {
-      d: 'M98 132 l-2 -10 l8 6 M36 166 Q60 158 84 166 M110 166 H124',
-      role: 'soft',
-    },
-    {
-      d: 'M48 162 Q50 148 62 148 Q72 148 76 156 L84 154 L82 162 Z M60 148 v-6 h6',
+      d: 'M22 149 Q25 123 46 123 Q60 123 64 136 L72 136 M41 123 V115 H47 M31 148 Q45 141 66 148',
       role: 'accent',
     },
-    { d: 'M132 146 Q108 156 82 156', role: 'soft' },
     ...SEA.slice(1),
   ],
 
@@ -444,26 +417,27 @@ export const waterSevenArt = {
     shadow(82, 170, 72),
   ],
 
-  // His black top hat in 3/4, the crown hatched, the band below it, and
-  // Hattori settled on the brim: plump, side on, beak out, in his little tie
-  // (230). No eye. The CP0 mask is set beside it from 746, in
-  // `waterSevenRedrawn`.
+  // Hattori in his little tie perched on the crown of the top hat (230).
   'rob-lucci': [
-    { d: ellipse(72, 140, 54, 14) },
-    { d: 'M38 136 V72 C38 64 106 64 106 72 V136' },
-    { d: ellipse(72, 72, 34, 8) },
-    { d: 'M38 118 Q72 128 106 118 M38 128 Q72 138 106 128', role: 'soft' },
+    { d: 'M31 82 L39 148 Q74 160 109 148 L117 82' },
+    { d: ellipse(74, 82, 43, 9) },
+    { d: 'M38 137 C-8 143 4 169 74 169 C144 169 156 143 110 137' },
+    { d: 'M37 126 Q74 139 111 126 M38 137 Q74 150 110 137', role: 'soft' },
     {
-      d: 'M48 84 l-6 10 M60 86 l-8 14 M72 87 l-8 14 M84 86 l-8 14 M96 84 l-8 14 M104 88 l-4 6 M54 102 l-8 12 M70 104 l-8 12 M86 104 l-8 12 M100 102 l-6 10',
+      d: 'M45 97 l-5 9 M58 99 l-12 21 M72 101 l-12 22 M86 101 l-12 22 M100 99 l-12 22 M109 107 l-7 12',
       role: 'ambient',
     },
     {
-      d: 'M102 144 C100 130 108 118 120 116 C120 106 130 102 136 108 L146 112 L137 116 C138 124 138 136 128 144 C132 148 136 154 138 160 L122 150 C114 152 104 150 102 144 Z',
+      d: 'M27 53 L48 50 Q58 32 80 32 C82 6 109 6 114 23 L127 29 L114 33 C112 45 119 62 100 69 Q79 77 56 60 L25 64 L38 57 Z',
       role: 'accent',
     },
-    { d: 'M108 138 C112 128 120 126 128 130', role: 'soft' },
-    { d: 'M134 120 l5 7 l-8 1 z', role: 'soft' },
-    shadow(76, 166, 62),
+    { d: 'M48 55 Q76 26 94 48 Q86 69 48 55 Z' },
+    {
+      d: 'M59 54 l13 -7 M70 56 l12 -7 M81 56 l6 -5 M77 71 v8 h8 M92 72 v8 h8',
+      role: 'soft',
+    },
+    { d: 'M99 37 L113 40 L106 46 L111 57 L104 64 L100 49 L103 45 Z' },
+    shadow(74, 182, 61),
   ],
 
   // Kalifa's rimless glasses on a half-open binder, the paperwork she
@@ -688,28 +662,21 @@ export const waterSevenArt = {
     ...SEA.slice(1),
   ],
 
-  // The sea ending at the rim of a great hole and pouring over the near rim
-  // all along in a curtain, the accent; the island in the middle on its
-  // broken rock, and the Tower of Justice, the tallest thing on it, rising
-  // over the town: the train pulls in to see an island in a hole in the sea
-  // (ch. 375), and Paulie's sketch puts the tower between it and the Gates
-  // of Justice (264).
+  // The Tower of Justice over the island in the falling sea (264, chapter 375).
   'enies-lobby-arc': [
-    { d: 'M-4 92 C40 80 120 80 164 92', role: 'ambient' },
-    { d: 'M-4 118 C40 132 120 132 164 118' },
+    { d: 'M5 105 Q17 90 37 91 M123 91 Q143 90 155 105', role: 'ambient' },
+    { d: 'M6 106 Q17 122 44 122 M116 122 Q143 122 154 106' },
     {
-      d: 'M4 122 v24 M14 125 v30 M24 127 v26 M34 129 v32 M44 130 v22 M116 130 v22 M126 129 v32 M136 127 v26 M146 125 v30 M156 122 v24',
+      d: 'M8 110 v28 M20 118 v35 M32 121 v48 M44 122 v29 M116 122 v29 M128 121 v48 M140 118 v35 M152 110 v28',
       role: 'accent',
-      dashed: true,
     },
-    { d: 'M42 106 C48 96 112 96 118 106 C112 114 48 114 42 106 Z' },
     {
-      d: 'M46 110 L52 124 L58 120 L64 138 L72 134 L80 156 L88 136 L96 140 L102 122 L108 126 L114 110',
+      d: 'M36 100 Q80 111 124 100 L104 132 L98 124 L80 163 L64 127 L57 134 Z M57 114 L65 126 M87 120 L80 143',
     },
-    { d: 'M100 118 l6 -4 M92 132 l6 -4 M84 146 l4 -3', role: 'ambient' },
-    { d: 'M72 104 V52 H88 V104 M70 52 V44 H90 V52 M76 44 V34 H84 V44' },
-    { d: 'M76 64 h8 M76 76 h8 M76 88 h8', role: 'soft' },
-    { d: 'M50 104 V96 h10 v8 M100 102 V94 h10 v8', role: 'soft' },
+    {
+      d: 'M64 104 V47 H96 V104 M58 47 V35 H102 V47 Z M70 35 V23 H90 V35 M80 23 V9 M73 60 H87 M73 75 H87 M73 90 H87',
+    },
+    { d: 'M42 101 V82 H55 V103 M105 103 V82 H118 V101' },
     ...SEA.slice(2),
   ],
 
@@ -819,25 +786,24 @@ export const waterSevenArt = {
     shadow(112, 184, 24),
   ],
 
-  // A house in the backstreets going up again after the storm: the new frame
-  // standing a little crooked, the accent, a scaffold of poles and planks
-  // beside it and timber on the ground, and far out on the horizon the
-  // warship that comes into the harbour (313).
+  // A new timber frame and scaffolding on the quay as a warship approaches (313).
   'post-enies-lobby': [
-    { d: 'M4 74 H156', role: 'ambient' },
     {
-      d: 'M114 74 l4 6 h22 l4 -6z M128 74 V50 M120 56 H136 M122 64 H134',
-      role: 'soft',
+      d: 'M7 68 H35 M81 68 H100 M150 68 H155 M13 44 h19 M25 32 h30',
+      role: 'ambient',
     },
     {
-      d: 'M22 150 L26 100 L58 72 L94 94 L90 150 M18 104 L58 70 L98 98',
+      d: 'M101 57 H152 L143 72 H112 Z M127 57 V16 M110 28 H144 M115 41 H139 M107 57 L114 45 M146 57 L140 46',
+    },
+    {
+      d: 'M14 154 L19 93 L57 52 L96 88 L91 154 M7 105 L19 93 M96 88 L103 95 M19 93 L96 88 M17 121 L93 116',
       role: 'accent',
     },
-    { d: 'M26 100 L94 94 M58 150 V84 M24 124 L92 120', role: 'soft' },
-    { d: 'M102 150 V88 M140 150 V88 M96 106 H146 M96 132 H146' },
-    { d: 'M102 106 L140 132 M140 106 L102 132', role: 'ambient' },
-    { d: 'M14 158 L62 154 M20 164 L70 160', role: 'soft' },
-    { d: 'M4 150 H156' },
+    {
+      d: 'M57 69 V117 M32 153 V132 H51 V153 M71 153 V119 M109 154 V91 M145 154 V91 M103 103 H152 M103 139 H152',
+    },
+    { d: 'M109 103 L145 139 M145 103 L109 139', role: 'ambient' },
+    { d: 'M5 154 H155 M17 168 L77 162 M32 178 L91 171' },
     ...SEA.slice(2),
   ],
 
@@ -2432,11 +2398,11 @@ export const waterSevenRedrawn: Redrawings = {
       ],
     },
     // His hat on the books of Ohara he took to Elbaph, a second, smaller
-    // stack beside them; the hat takes the accent the raft had. Robin is
-    // going to see him there, at 1155 (ch. 1124).
+    // stack beside them; the hat takes the accent the raft had. Robin
+    // learns that he saved them, at 1097 (ch. 1066).
     {
-      episode: 1155,
-      chapter: 1124,
+      episode: 1097,
+      chapter: 1066,
       value: [
         ...moved(OHARA_BOOKS, 'translate(4 -6)'),
         ...moved(

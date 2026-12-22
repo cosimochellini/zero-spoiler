@@ -37,8 +37,9 @@ import { expectedOf, LOADED_SERIES, ONE_PIECE_LOADED } from '~/test/series'
  * The texts are read through the archive contract, so a series' texts are
  * scanned the day it files them. What a text may say is decided by the
  * records themselves: `nameSaidAt` opens a name before its record,
- * `commonWord` takes a name out of the scan altogether. See `Entity` in
- * `./types`.
+ * `commonWord` takes a name out of the scan altogether. A record is found by
+ * its short names too, "Oden" for Kozuki Oden, which `shortNames` adjusts
+ * (#2243). See `Entity` in `./types`.
  */
 
 /** One text, the record it belongs to, and when a reader reaches it. */
@@ -399,6 +400,15 @@ function asWords(text: string): string {
 }
 
 /**
+ * Whether a word of a name can be a short name: a capital, then two letters
+ * or more, and no roman numeral, so neither "D." of Monkey D. Luffy, "Mr."
+ * of Mr. 3 nor "IX" of Vander Decken IX is one.
+ */
+function mayShorten(word: string): boolean {
+  return /^\p{Lu}\p{L}{2,}$/u.test(word) && !/^[CILVX]+$/u.test(word)
+}
+
+/**
  * Whether a record is filed after this text, so the text may not name it:
  * characters, but also the arcs, places, ships and fruits, whose names are as
  * much a spoiler as a person's — "Marineford" in a text at episode 400 says
@@ -417,16 +427,32 @@ function filedAfter(other: Entity, text: Text): boolean {
   )
 }
 
+/** A record a text names, and the short name it says, if not its name. */
+interface Naming {
+  other: Entity
+  short?: string
+}
+
+/** Which name facts a scan honours: the dropped short names, and the rest. */
+interface NamedOptions {
+  drops: boolean
+  facts: boolean
+}
+
 /** One archive's scan: its texts, and what each names too early. */
 interface Scan {
   /** The records a text names in one locale that it should not. */
   leaked: (text: Text, locale: Locale, facts: boolean) => Entity[]
   /**
    * Every record every text names too early, as `label (locale) names id`
-   * lines, with the name facts on the records honoured or, for the test
-   * that checks the facts themselves, ignored.
+   * lines, `… names id as Short` for a short name, with the name facts on
+   * the records honoured or, for the test that checks the facts themselves,
+   * ignored. The dropped short names follow the facts unless `drops` says
+   * otherwise.
    */
-  leaks: (facts: boolean) => string[]
+  leaks: (facts: boolean, drops?: boolean) => string[]
+  /** One text's lines of `leaks`. */
+  linesOf: (text: Text, facts: boolean, drops?: boolean) => string[]
   texts: Text[]
 }
 
@@ -446,16 +472,24 @@ function probeOf(
   }
 }
 
+/** A text read at the very first chapter and episode, in no one source. */
+function atTheStart(text: Text): Text {
+  return { ...text, chapter: 0, episode: 0, source: undefined }
+}
+
+/** Whether a text is a group's description, read at the start (#1196). */
+function isAbout({ label }: Text): boolean {
+  return label.includes('.about@')
+}
+
 /**
  * The records a text names in either language when it is read at the very
  * first chapter and episode, where every record is filed after it.
  */
 function namedAtTheStart(scan: Scan, text: Text): string[] {
-  const first = { ...text, chapter: 0, episode: 0, source: undefined }
-
   return LOCALES.flatMap((locale) =>
     scan
-      .leaked(first, locale, true)
+      .leaked(atTheStart(text), locale, true)
       .map(({ id }) => `${text.label} (${locale}) names ${id}`),
   )
 }
@@ -482,16 +516,69 @@ function scanOf(archive: ReaderArchive, placeWords: PlaceWords): Scan {
     return words
   }
 
-  // The records by the first word of their name, per locale. A name can only
-  // be in a text if its first word is, so a text looks up its own words here
-  // rather than trying every record in the archive against it.
+  // How many characters' names hold each word, per locale, a character's
+  // anime name one of them. A word two names share, a family name like
+  // Kozuki or a title like Saint, says neither: nor does one a character's
+  // two names share, which a text may say of either. A fruit, place or arc
+  // named like a person (Yamata no Orochi, Storm's End) does not take the
+  // person's word away.
+  const holders = new Map<string, number>()
+  const people = entities.filter(({ kind }) => kind === 'character')
+  for (const entity of people) {
+    for (const locale of LOCALES) {
+      const words = new Set(wordsOf(entity, locale).trim().split(' '))
+      for (const word of words) {
+        const key = `${locale}:${word}`
+        holders.set(key, (holders.get(key) ?? 0) + 1)
+      }
+    }
+  }
+
+  // A record's names as whole words: its name, then its short names. A
+  // character's are the words of its name no other character's name holds
+  // (`mayShorten` leaves out words under three letters, lowercase words and
+  // roman numerals), with its `shortNames` added and, unless `drops` is off,
+  // dropped.
+  const namesOf = (
+    entity: Entity,
+    locale: Locale,
+    drops: boolean,
+  ): string[] => {
+    const name = wordsOf(entity, locale)
+    const words = name.trim().split(' ')
+    const { add = [], drop = [] } = entity.shortNames ?? {}
+    const derived =
+      entity.kind === 'character' && words.length > 1 ?
+        words.filter(
+          (word) =>
+            mayShorten(word)
+            && holders.get(`${locale}:${word}`) === 1
+            && (!drops || !drop.includes(word)),
+        )
+      : []
+
+    return [
+      name,
+      ...new Set([...derived, ...add].map((short) => asWords(short))),
+    ]
+  }
+
+  // The records by the first word of each of their names, per locale. A
+  // name can only be in a text if its first word is, so a text looks up its
+  // own words here rather than trying every record in the archive against it.
   const byFirstWord = new Map(
     LOCALES.map((locale) => {
       const index = new Map<string, Entity[]>()
 
       for (const entity of entities) {
-        const word = wordsOf(entity, locale).trim().split(' ', 1)[0] ?? ''
-        index.set(word, [...(index.get(word) ?? []), entity])
+        const firsts = new Set(
+          namesOf(entity, locale, false).map(
+            (name) => name.trim().split(' ', 1)[0] ?? '',
+          ),
+        )
+        for (const word of firsts) {
+          index.set(word, [...(index.get(word) ?? []), entity])
+        }
       }
 
       return [locale, index] as const
@@ -528,7 +615,13 @@ function scanOf(archive: ReaderArchive, placeWords: PlaceWords): Scan {
       )
     })
 
-  const leaked = (text: Text, locale: Locale, facts: boolean): Entity[] => {
+  // Each record a text names too early, with the name it says; `drops`
+  // says whether the dropped short names are honoured, `facts` the rest.
+  const named = (
+    text: Text,
+    locale: Locale,
+    { drops, facts }: NamedOptions,
+  ): Naming[] => {
     const { episode } = text
     // Reduced to words once, not once per record it is scanned for.
     const words = asWords(shownWords(text.text[locale], locale))
@@ -539,29 +632,47 @@ function scanOf(archive: ReaderArchive, placeWords: PlaceWords): Scan {
 
     // Only the records whose name starts with one of the text's words can be
     // in it, which rules out nearly every record before the slow substring
-    // scan. Each word once, so each record comes up at most once.
-    const named = [...new Set(words.split(' '))].flatMap(
-      (word) => index.get(word) ?? [],
+    // scan. Each record once, though more than one of its names may start
+    // with a word of the text.
+    const candidates = new Set(
+      [...new Set(words.split(' '))].flatMap((word) => index.get(word) ?? []),
     )
 
-    return named
+    return [...candidates]
       .filter((other) => filedAfter(other, text))
       .filter((other) => !facts || other.commonWord !== true)
       .filter((other) => !facts || episode < (other.nameSaidAt ?? Infinity))
-      .filter((other) => words.includes(wordsOf(other, locale)))
-      .filter((other) => !sharesAReachedName(other, text, locale))
+      .flatMap((other): Naming[] => {
+        const [name = '', ...shorts] = namesOf(other, locale, drops)
+        if (words.includes(name)) {
+          return [{ other }]
+        }
+        // Every short name it says, so each dropped word is seen on its own.
+        return shorts
+          .filter((said) => words.includes(said))
+          .map((said) => ({ other, short: said.trim() }))
+      })
+      .filter(({ other }) => !sharesAReachedName(other, text, locale))
   }
 
+  const linesOf = (text: Text, facts: boolean, drops = facts): string[] =>
+    LOCALES.flatMap((locale) => {
+      return named(text, locale, { drops, facts }).map(({ other, short }) => {
+        const as = short === undefined ? '' : ` as ${short}`
+
+        return `${text.label} (${locale}) names ${other.id}${as}`
+      })
+    })
+
   return {
-    leaked,
-    leaks: (facts) =>
-      texts.flatMap((text) => {
-        return LOCALES.flatMap((locale) => {
-          return leaked(text, locale, facts).map(
-            (other) => `${text.label} (${locale}) names ${other.id}`,
-          )
-        })
-      }),
+    leaked: (text, locale, facts) => [
+      ...new Set(
+        named(text, locale, { drops: facts, facts }).map(({ other }) => other),
+      ),
+    ],
+    leaks: (facts, drops = facts) =>
+      texts.flatMap((text) => linesOf(text, facts, drops)),
+    linesOf,
     texts,
   }
 }
@@ -599,9 +710,16 @@ function withFacts(entities: Entity[]): Entity[] {
   )
 }
 
+/** Each short name a record drops, as the `id as Word` its lines end on. */
+function droppedOf(entities: Entity[]): string[] {
+  return entities.flatMap(({ id, shortNames }) =>
+    (shortNames?.drop ?? []).map((word) => `${id} as ${word}`),
+  )
+}
+
 /** The id each `label (locale) names id` line names. */
 function namedIn(line: string): string {
-  return line.slice(line.lastIndexOf(' ') + 1)
+  return / names (?<id>\S+)/u.exec(line)?.groups?.['id'] ?? ''
 }
 
 describe.each(LOADED_SERIES)(
@@ -632,7 +750,7 @@ describe.each(LOADED_SERIES)(
     // of any record in it fails, not only one filed later.
     it('describe a group with no record’s name at all', () => {
       const named = scan.texts
-        .filter(({ label }) => label.includes('.about@'))
+        .filter((text) => isAbout(text))
         .flatMap((text) => namedAtTheStart(scan, text))
 
       expect(named).toStrictEqual([])
@@ -769,6 +887,25 @@ describe.each(LOADED_SERIES)(
       const unneeded = withFacts(entities)
         .filter((entity) => !flagged.has(entity.id))
         .map((entity) => entity.id)
+
+      expect(unneeded).toStrictEqual([])
+    })
+
+    it('need every short name a record drops for some text to pass', () => {
+      // A dropped word no text says too early is a scan switched off for
+      // nothing, or a word the name never held. The other name facts stand:
+      // a word said only from `nameSaidAt` on needs no drop. A description
+      // is read at the start, as `describe a group …` reads it.
+      const lines = [
+        ...scan.leaks(true, false),
+        ...scan.texts
+          .filter((text) => isAbout(text))
+          .flatMap((text) => scan.linesOf(atTheStart(text), true, false)),
+      ]
+      const said = new Set(
+        lines.map((line) => line.slice(line.indexOf(' names ') + 7)),
+      )
+      const unneeded = droppedOf(entities).filter((line) => !said.has(line))
 
       expect(unneeded).toStrictEqual([])
     })
@@ -962,4 +1099,176 @@ describe('Whitebeard’s home island', () => {
 
     expect(early).toStrictEqual([])
   })
+})
+
+/**
+ * Short names pinned to the gate of the record each names, as its record
+ * files it (#2243): a word of the name (Oden of Kozuki Oden) or a name added
+ * on the record (Fujitora for Issho), said in the locale given, with the
+ * series, the episode and the chapter the record opens at in both media.
+ */
+const SHORT_NAMES: {
+  chapter: number
+  episode: number
+  id: string
+  locale: Locale
+  said: string
+  slug: string
+}[] = [
+  {
+    slug: 'one-piece',
+    said: 'Oden',
+    id: 'kozuki-oden',
+    episode: 960,
+    chapter: 960,
+    locale: 'en',
+  },
+  {
+    slug: 'one-piece',
+    said: 'Toki',
+    id: 'kozuki-toki',
+    episode: 963,
+    chapter: 966,
+    locale: 'en',
+  },
+  {
+    slug: 'one-piece',
+    said: 'Fujitora',
+    id: 'issho',
+    episode: 634,
+    chapter: 706,
+    locale: 'en',
+  },
+  // Words a fruit's name holds too: Yamata no Orochi, King Cobra.
+  {
+    slug: 'one-piece',
+    said: 'Orochi',
+    id: 'kurozumi-orochi',
+    episode: 921,
+    chapter: 927,
+    locale: 'en',
+  },
+  {
+    slug: 'one-piece',
+    said: 'Cobra',
+    id: 'nefertari-cobra',
+    episode: 93,
+    chapter: 160,
+    locale: 'en',
+  },
+  {
+    slug: 'hunter-x-hunter',
+    said: 'Biscuit',
+    id: 'biscuit-krueger',
+    episode: 62,
+    chapter: 137,
+    locale: 'en',
+  },
+  {
+    slug: 'game-of-thrones',
+    said: 'Tywin',
+    id: 'tywin-lannister',
+    episode: 7,
+    chapter: 57,
+    locale: 'en',
+  },
+  {
+    slug: 'game-of-thrones',
+    said: 'Littlefinger',
+    id: 'petyr-baelish',
+    episode: 3,
+    chapter: 19,
+    locale: 'en',
+  },
+  {
+    slug: 'game-of-thrones',
+    said: 'Ditocorto',
+    id: 'petyr-baelish',
+    episode: 3,
+    chapter: 19,
+    locale: 'it',
+  },
+  {
+    slug: 'game-of-thrones',
+    said: 'Pesce Nero',
+    id: 'brynden-tully',
+    episode: 23,
+    chapter: 35,
+    locale: 'it',
+  },
+]
+
+/**
+ * Words of a name that are no short name of it, said at the first episode
+ * and chapter, where every record is still to come: a family name two
+ * records share, and a roman numeral.
+ */
+const NO_SHORT_NAMES: { id: string; said: string; slug: string }[] = [
+  { slug: 'one-piece', said: 'Kozuki', id: 'kozuki-oden' },
+  { slug: 'one-piece', said: 'III', id: 'riku-doldo-iii' },
+]
+
+describe('a short name', () => {
+  const scans = new Map(
+    LOADED_SERIES.map(({ archive, placeWords, slug }) => [
+      slug,
+      scanOf(withFeatures(archive), placeWords),
+    ]),
+  )
+  const named = (slug: string, probe: Text, locale: Locale): string[] =>
+    (scans.get(slug)?.leaked(probe, locale, true) ?? []).map(({ id }) => id)
+
+  it.each(SHORT_NAMES)(
+    'of $slug, $said ($locale), is held to the gate of $id in each medium',
+    ({ chapter, episode, id, locale, said, slug }) => {
+      const name = everywhere(said)
+      const at = (source: Source, pair: [number, number]): string[] =>
+        named(slug, probeOf(source, pair, name), locale)
+
+      expect(at('episode', [episode - 1, 1])).toContain(id)
+      expect(at('episode', [episode, 1])).not.toContain(id)
+      expect(at('chapter', [1, chapter - 1])).toContain(id)
+      expect(at('chapter', [1, chapter])).not.toContain(id)
+    },
+  )
+
+  it('is reported for every one a text says, each on its own line', () => {
+    // So `need every short name a record drops …` sees each dropped word.
+    const probe = probeOf('chapter', [1, 1], everywhere('Patrek, the Mountain'))
+    const lines = scans.get('game-of-thrones')?.linesOf(probe, false) ?? []
+
+    expect(lines).toContain(
+      'probe (en) names patrek-of-kings-mountain as Patrek',
+    )
+    expect(lines).toContain(
+      'probe (en) names patrek-of-kings-mountain as Mountain',
+    )
+  })
+
+  it('belongs to the record’s own name, not to its anime name', () => {
+    const record: Entity = {
+      episodeName: { chapter: 5, name: everywhere('Leol Fixture') },
+      id: 'fixture-person',
+      kind: 'character',
+      name: everywhere('Hagya Fixture'),
+      revealedAtChapter: 1,
+      revealedAtEpisode: 1,
+      shortNames: { drop: ['Hagya'] },
+      summary: everywhere('A person.'),
+      visual: { art: 'fixture-person', tint: 'yellow' },
+    }
+
+    expect(laterNameOf(record)).not.toHaveProperty('shortNames')
+  })
+
+  it.each(NO_SHORT_NAMES)(
+    'of $slug is not $said, which names no $id',
+    ({ id, said, slug }) => {
+      const probe = probeOf('episode', [1, 1], everywhere(said))
+
+      for (const locale of LOCALES) {
+        expect(named(slug, probe, locale)).not.toContain(id)
+      }
+    },
+  )
 })

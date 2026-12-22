@@ -12,6 +12,16 @@ const FISH_MAN_ISLAND = {
   en: 'Fish-Man Island',
 }
 
+const CARIBOU_CAPTAIN = {
+  it: 'Pirati di Caribou, capitano',
+  en: 'Caribou Pirates, captain',
+}
+
+const RYUGU_PRINCESS = {
+  it: 'Regno di Ryugu, principessa',
+  en: 'Ryugu Kingdom, princess',
+}
+
 const NEW_FISH_MAN_PIRATES = {
   it: 'Nuovi Pirati Uomini-Pesce',
   en: 'New Fish-Man Pirates',
@@ -138,9 +148,10 @@ export const fishManIsland: OnePieceSaga = {
       id: 'vander-decken-ix',
       kind: 'character',
       // Seen and called Vander Decken at 526; the IX comes with his wanted
-      // poster at 529.
+      // poster at 529. The texts of 526 call him Vander Decken.
       revealedAtEpisode: 529,
       revealedAtChapter: 615,
+      nameSaidAt: 526,
       name: { it: 'Van Der Decken IX', en: 'Vander Decken IX' },
       summary: {
         it: 'Il capitano dell’Olandese Volante, la nave fantasma di una vecchia leggenda di marinai, che canta che ogni tesoro sommerso è suo e manda il suo gigante ad abbattere la Sunny per quello che trasporta.',
@@ -196,6 +207,8 @@ export const fishManIsland: OnePieceSaga = {
       // Named at 528 (ch. 609), but 527 (ch. 608) shows only his shadow: he
       // is first seen at 530 (ch. 611). The trident comes at 535 (ch. 616).
       name: { it: 'Hody Jones', en: 'Hody Jones' },
+      // Davy Jones is another man.
+      shortNames: { drop: ['Jones'] },
       summary: {
         it: 'Un uomo-pesce squalo con un berretto rosa e una grande sciarpa bianca, capitano dei Nuovi Pirati Uomini-Pesce, che vuole strappare l’Isola degli Uomini-Pesce a Nettuno e dimostrare agli umani che gli uomini-pesce sono la razza superiore.',
         en: 'A shark fish-man in a pink cap and a big white scarf, captain of the New Fish-Man Pirates, who means to take Fish-Man Island from Neptune and show the humans that fish-men are the supreme race.',
@@ -319,6 +332,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtEpisode: 530,
       revealedAtChapter: 620,
       name: { it: 'Ikaros Muhhi', en: 'Ikaros Much' },
+      // An ordinary word.
+      shortNames: { drop: ['Much'] },
       summary: {
         it: 'Un uomo-pesce calamaro dei Nuovi Pirati Uomini-Pesce che sovrasta il resto della ciurma, con otto braccia e una lancia in ogni mano, ognuna con la punta a forma di calamaro essiccato.',
         en: 'A squid fish-man of the New Fish-Man Pirates who towers over the rest of the crew, with eight arms and a spear in each hand, each spearhead shaped like a dried squid.',
@@ -398,6 +413,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtEpisode: 540,
       revealedAtChapter: 620,
       name: { it: 'Fisher Tiger', en: 'Fisher Tiger' },
+      // An ordinary word.
+      shortNames: { drop: ['Tiger'] },
       summary: {
         it: 'Un uomo-pesce che scala la Red Line fino alla città dei Nobili Mondiali, apre le celle degli schiavi e li riporta giù dietro di sé.',
         en: 'A fish-man who climbs the Red Line up to the city of the World Nobles, opens the slave cells and brings everyone down behind him.',
@@ -428,6 +445,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 626,
       // Rounded up to 626, the chapter that files Otohime, whom the text names.
       name: { it: 'Ministro della Sinistra', en: 'Minister of the Left' },
+      // An ordinary word.
+      shortNames: { drop: ['Left'] },
       summary: {
         it: 'Un tritone pesce gatto basso e tondo, con monocolo, cilindro e bastone, che fa arrestare i Cappello di Paglia e che anni prima corse ad avvertire la regina ubriaca che tutto il regno la stava ascoltando.',
         en: 'A short, round catfish merman with monocle, top hat and cane who has the Straw Hats arrested, and who years ago ran to warn a drunken queen that the whole kingdom could hear her.',
@@ -452,6 +471,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtEpisode: 571,
       revealedAtChapter: 653,
       name: { it: 'Baron Tamago', en: 'Baron Tamago' },
+      // Baron Omatsuri is another man.
+      shortNames: { drop: ['Baron'] },
       summary: {
         it: 'Un barone dal corpo a forma di uovo, con una tazza di tè in testa e un bastone, che accompagna Pekoms a ritirare le caramelle dovute a Big Mom e chiude le frasi con “bon”.',
         en: 'A baron with an egg-shaped body, a teacup on his head and a cane, who comes with Pekoms to collect the sweets owed to Big Mom and ends his sentences with “bon”.',
@@ -476,6 +497,7 @@ export const fishManIsland: OnePieceSaga = {
   dossiers: {
     'caribou': {
       relationships: fishManIslandRelationships.caribou,
+      chronicle: fishManIslandChronicles.caribou,
       role: {
         it: 'Capitano dei Pirati di Caribou',
         en: 'Captain of the Caribou Pirates',
@@ -498,20 +520,33 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 949, chapter: 949, value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 519,
-          factions: ['independent'],
-          value: {
-            it: 'Pirati di Caribou, capitano',
-            en: 'Caribou Pirates, captain',
-          },
-        },
+        { episode: 519, factions: ['independent'], value: CARIBOU_CAPTAIN },
         {
           episode: 919,
+          chapter: 926,
           factions: ['independent'],
           value: {
             it: 'Prigioniero nella miniera di Udon',
             en: 'Prisoner in the Udon mine',
+          },
+        },
+        // The mine falls to Luffy's alliance, as his status.
+        {
+          episode: 949,
+          chapter: 949,
+          factions: ['independent'],
+          value: CARIBOU_CAPTAIN,
+        },
+        // Chapter 1122 (pages 4-5), which episode 1153 adapts: on Devon and
+        // Van Augur's ship, while she calls Blackbeard. The manga leaves the
+        // two undecided at 1108. He is not one of the crew: still independent.
+        {
+          episode: 1153,
+          chapter: 1122,
+          factions: ['independent'],
+          value: {
+            it: 'Pirati di Caribou, capitano, preso a bordo dai Pirati di Barbanera',
+            en: 'Caribou Pirates, captain, taken aboard by the Blackbeard Pirates',
           },
         },
       ],
@@ -679,6 +714,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'vander-decken-ix': {
       relationships: fishManIslandRelationships['vander-decken-ix'],
+      chronicle: fishManIslandChronicles['vander-decken-ix'],
       role: {
         it: 'Capitano dell’Olandese Volante',
         en: 'Captain of the Flying Dutchman',
@@ -785,6 +821,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'hody-jones': {
       relationships: fishManIslandRelationships['hody-jones'],
+      chronicle: fishManIslandChronicles['hody-jones'],
       role: {
         it: 'Capitano dei Nuovi Pirati Uomini-Pesce',
         en: 'Captain of the New Fish-Man Pirates',
@@ -828,6 +865,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'neptune': {
       relationships: fishManIslandRelationships.neptune,
+      chronicle: fishManIslandChronicles.neptune,
       role: { it: 'Re del Regno di Ryugu', en: 'King of the Ryugu Kingdom' },
       log: {
         it: 'Scende dal palazzo in groppa alla sua balena, senza guardie, e nella piazza la gente non lo ha mai visto di persona. Arrivando grida il proprio nome. È venuto per gli umani che lo squalo Megalo gli indica, e li invita al Palazzo di Ryugu.',
@@ -953,6 +991,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'shirahoshi': {
       relationships: fishManIslandRelationships.shirahoshi,
+      chronicle: fishManIslandChronicles.shirahoshi,
       role: {
         it: 'Principessa del Regno di Ryugu',
         en: 'Princess of the Ryugu Kingdom',
@@ -961,15 +1000,17 @@ export const fishManIsland: OnePieceSaga = {
         it: 'È la figlia più piccola del re e l’unica femmina, una sirena alta quanto il salone che la ospita e pronta a piangere per un nonnulla. Da dieci anni non esce dalla torre in cui vive: le hanno detto che là fuori c’è qualcuno che la vuole morta e lei ha smesso di chiedere perché. Dalla finestra guarda un mare che non le è mai stato concesso.',
         en: 'She is the king’s youngest child and his only daughter, a mermaid as tall as the hall that holds her and ready to cry at nothing at all. She has not left her tower in ten years: she was told that somebody out there wants her dead and she stopped asking why. From the window she watches a sea she has never been allowed into.',
       },
-      status: [{ episode: 531, value: 'alive' }],
+      status: [
+        { episode: 531, value: 'alive' },
+        // Episode 552 adapts chapter 632: caught in Hody's trap, she is brought
+        // down in chains into Gyoncorde Plaza.
+        { episode: 552, chapter: 632, value: 'captured' },
+        // Episode 553 adapts chapter 633: Robin's hands unlock the royal
+        // family's chains.
+        { episode: 553, chapter: 633, value: 'alive' },
+      ],
       affiliation: [
-        {
-          episode: 531,
-          value: {
-            it: 'Regno di Ryugu, principessa',
-            en: 'Ryugu Kingdom, princess',
-          },
-        },
+        { episode: 531, value: RYUGU_PRINCESS },
         {
           episode: 878,
           value: {
@@ -977,6 +1018,9 @@ export const fishManIsland: OnePieceSaga = {
             en: 'Ryugu Kingdom, princess, at the Reverie',
           },
         },
+        // Chapter 956 (pages 2-4), which episode 957 adapts: home at Ryugu
+        // Palace, escorted by Garp.
+        { episode: 957, chapter: 956, value: RYUGU_PRINCESS },
       ],
       origin: [
         {
@@ -1251,6 +1295,7 @@ export const fishManIsland: OnePieceSaga = {
     },
     'fisher-tiger': {
       relationships: fishManIslandRelationships['fisher-tiger'],
+      chronicle: fishManIslandChronicles['fisher-tiger'],
       role: {
         it: 'Capitano dei Pirati del Sole',
         en: 'Captain of the Sun Pirates',

@@ -1,4 +1,20 @@
-import type { Story, Timeline } from '~/data/types'
+import type { Dated, Story, Timeline } from '~/data/types'
+
+/**
+ * Shaka tells Robin who saved Ohara’s books: Robin, Saul (#1999). Neither is
+ * linked, as a story never links its own page.
+ */
+export const THE_BOOKS_OF_OHARA = {
+  episode: 1097,
+  chapter: 1066,
+  value: {
+    title: { it: 'I libri di Ohara', en: 'The books of Ohara' },
+    body: {
+      it: '[[shaka|Shaka]] racconta a Robin che dopo la distruzione di Ohara un gruppo di giganti recuperò dal lago i libri degli studiosi e li portò a Erbaf, dove più tardi il dottor [[vegapunk|Vegapunk]] andò a leggerli. Robin capisce che a guidare i giganti era Sauro, che da bambina la aiutò a fuggire dal Buster Call, e che è sopravvissuto a Ohara.',
+      en: '[[shaka|Shaka]] tells Robin that after the destruction of Ohara a group of giants recovered the scholars’ books from the lake and took them to Elbaph, where Dr. [[vegapunk|Vegapunk]] later went to read them. Robin understands that the one who led the giants is Saul, who helped her escape the Buster Call as a child, and that he survived Ohara.',
+    },
+  },
+} satisfies Dated<Story>
 
 /**
  * The dated stories for characters introduced in this saga. Each entry is
@@ -483,7 +499,7 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Chi era Joy Boy', en: 'Who Joy Boy was' },
         body: {
-          it: 'Alla festa per la vittoria su [[hody-jones|Hody Jones]], Robin porta [[neptune|Nettuno]] in disparte e, appena lui smette di pensare che lei lo stia corteggiando, gli chiede chi fosse Joy Boy. Il re, di colpo sobrio, le racconta la leggenda tramandata nella sua famiglia: un uomo della superficie vissuto durante il Secolo Vuoto, che aveva scritto quel messaggio per la principessa sirena di allora, chiedendo scusa per una promessa non mantenuta. In cambio gli uomini pesce avevano giurato di proteggere Noah fino al giorno stabilito, quello in cui il suo vero scopo si sarebbe finalmente rivelato. Robin ascolta e capisce di aver trovato solo il primo pezzo.',
+          it: 'Alla festa per la vittoria su [[hody-jones|Hody Jones]], Robin porta [[neptune|Nettuno]] in disparte e, appena lui smette di pensare che lei lo stia corteggiando, gli chiede chi fosse Joy Boy. Il re, di colpo sobrio, le racconta la leggenda tramandata nella sua famiglia: un uomo della superficie vissuto durante il Secolo Vuoto, che aveva scritto quel messaggio per la principessa sirena di allora, chiedendo scusa per una promessa non mantenuta. In cambio gli uomini-pesce avevano giurato di proteggere Noah fino al giorno stabilito, quello in cui il suo vero scopo si sarebbe finalmente rivelato. Robin ascolta e capisce di aver trovato solo il primo pezzo.',
           en: "At the victory banquet after [[hody-jones|Hody Jones]]'s defeat, Robin pulls [[neptune|Neptune]] aside and, once he stops assuming she is coming on to him, asks him plainly who Joy Boy was. The king, suddenly sober, tells her the legend passed down in his family: a man from the surface who lived during the Void Century, who wrote that message to the mermaid princess of that age, apologising for a broken promise. In exchange, the merfolk had sworn to protect Noah until the appointed day, the one on which its true purpose would finally be revealed. Robin listens and realises she has only found the first piece.",
         },
       },
@@ -556,17 +572,7 @@ export const alabastaChronicles = {
         },
       },
     },
-    {
-      episode: 1097,
-      chapter: 1066,
-      value: {
-        title: { it: 'I libri di Ohara', en: 'The books of Ohara' },
-        body: {
-          it: '[[shaka|Shaka]] racconta a Robin che i giganti recuperano i libri dal lago di Ohara e li portano a Erbaf. Il dottor Vegapunk va a leggerli di persona. Quando sente che a guidare quei giganti è un uomo coperto di bende, Robin pensa a [[jaguar-d-saul|Sauro]], che l’ha aiutata a fuggire da bambina.',
-          en: '[[shaka|Shaka]] tells Robin that giants recover the books from Ohara’s lake and take them to Elbaph. Dr. Vegapunk goes there to read them himself. When she hears that a man covered in bandages leads the giants, Robin thinks of [[jaguar-d-saul|Saul]], who helped her escape as a child.',
-        },
-      },
-    },
+    THE_BOOKS_OF_OHARA,
     {
       episode: 1148,
       value: {

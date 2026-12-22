@@ -716,7 +716,72 @@ describe.each(LOADED_SERIES)(
   },
 )
 
-describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive }) => {
+/**
+ * The groups of stories that share a gate, a source and an English title but
+ * not their English text, by series, each with its owners. An arc page shows
+ * such a group as one event, with the first story's text (`eventsOf`), so
+ * each group here must be one scene told by each side. Every other group
+ * shares one text (#2136).
+ */
+const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
+  'one-piece': {
+    '316:435::Two Emperors, one sky': ['edward-newgate', 'shanks'],
+    '405:514::One by one, they vanish': ['bartholomew-kuma', 'monkey-d-luffy'],
+    '1151:1118::A child again': ['bluegrass', 'doll'],
+  },
+  'hunter-x-hunter': {
+    '9:18::The spider on his back': ['kurapika', 'majtani'],
+    '53:101::The Scarlet Eyes': ['kurapika', 'neon-nostrade'],
+    '59:123::The stolen copy': ['feitan', 'phinks'],
+    '62:134::Other players’ cards': ['feitan', 'phinks'],
+    '65:145::Arriving by sea': [
+      'feitan',
+      'franklin',
+      'kortopi',
+      'phinks',
+      'shalnark',
+      'shizuku',
+    ],
+    '66:148::The last exam': ['amori', 'imori', 'umori'],
+    '66:149::Finding a Nen exorcist': [
+      'franklin',
+      'phinks',
+      'shalnark',
+      'shizuku',
+    ],
+    '148:376:chapter:The trial': ['camilla-hui-guo-rou', 'cleapatro'],
+    '148:379:chapter:The witness': ['cashew', 'luini'],
+  },
+  'game-of-thrones': {
+    '2:17::The butcher’s boy': ['arya-stark', 'joffrey-baratheon'],
+    '3:21::The small council': ['eddard-stark', 'renly-baratheon'],
+    '3:23::The dancing master': ['arya-stark', 'syrio-forel'],
+    '4:25::Tyrion’s saddle': ['bran-stark', 'robb-stark'],
+    '4:29::The singer at the inn': ['marillion', 'rodrik-cassel'],
+    '6:41:chapter:The trial at the Eyrie': [
+      'catelyn-stark',
+      'lysa-arryn',
+      'tyrion-lannister',
+    ],
+    '8:51::The wooden sword': ['arya-stark', 'syrio-forel'],
+    '9:63:chapter:The battle on the Green Fork': ['bronn', 'tyrion-lannister'],
+    '10:68::The heads on the walls': ['joffrey-baratheon', 'sansa-stark'],
+    '20:137:episode:The empty vault': ['malakho', 'xaro-xhoan-daxos'],
+    '29:195:episode:The Lannisters send their regards': [
+      'robb-stark',
+      'roose-bolton',
+    ],
+    '31:218:episode:The king’s colours': ['polliver', 'sandor-clegane'],
+    '33:206:episode:In the Great Sept': ['cersei-lannister', 'jaime-lannister'],
+    '36:214:episode:The deal': ['jaime-lannister', 'tywin-lannister'],
+    '38:214:chapter:Trial by battle': ['gregor-clegane', 'tyrion-lannister'],
+    '41:283:episode:In chains': ['rhaegal', 'viserion'],
+    '45:295:episode:Out of the dark': ['rhaegal', 'viserion'],
+    '47:269:episode:The many and the few': ['high-sparrow', 'olenna-tyrell'],
+  },
+}
+
+describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
   const STORIES = archive.characters.flatMap((character) =>
     archive
       .datedOf(character, 'chronicle')
@@ -751,6 +816,29 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive }) => {
     }
 
     expect(episodes.toSorted(byNumber())).toStrictEqual(episodes)
+  })
+
+  it('tells one scene under each gate and English title', () => {
+    // An arc page merges stories that share a gate, a source and an English
+    // title into one event (`eventsOf`), so a group with different texts is
+    // pinned in SAME_SCENE_GROUPS as one scene, and any other is one text.
+    const byKey = new Map<string, SeriesArchive['stories']>()
+    for (const filed of archive.stories) {
+      const { gate, story } = filed
+      const key = `${String(gate.revealedAtEpisode)}:${String(gate.revealedAtChapter)}:${gate.source ?? ''}:${story.title.en}`
+      byKey.set(key, [...(byKey.get(key) ?? []), filed])
+    }
+    const differing: Record<string, string[]> = {}
+    for (const [key, filed] of byKey) {
+      const texts = new Set(filed.map(({ story }) => story.body.en))
+      if (texts.size > 1) {
+        differing[key] = filed
+          .map(({ character }) => character.id)
+          .toSorted(byString())
+      }
+    }
+
+    expect(differing).toStrictEqual(SAME_SCENE_GROUPS[slug] ?? {})
   })
 
   it('opens every chronicle at the episode the character is filed at', () => {

@@ -385,9 +385,11 @@ jobs:
       # for. Versions are pinned, so the run stays reproducible.
       #
       # commit-analyzer, release-notes-generator, npm and github ship inside
-      # semantic-release itself. The `conventionalcommits` preset does not
-      # (commit-analyzer only depends on conventional-changelog-angular), and
-      # neither does the git plugin, so both are listed.
+      # semantic-release itself, and since commit-analyzer 14 and
+      # release-notes-generator 15 they depend on the `conventionalcommits`
+      # preset too. It stays listed to pin its exact version. The git plugin
+      # does not ship inside, so it is listed as well; since 12.0 it peers
+      # @semantic-release/core, which semantic-release 26 depends on.
       #
       # Keep the preset's major in step with the one semantic-release's own
       # release-notes-generator uses: 26.x ships generator 15, which needs
@@ -404,7 +406,7 @@ jobs:
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
         run: |
           npx --yes \
-            -p semantic-release@26.0.2 \
-            -p @semantic-release/git@11.0.1 \
-            -p conventional-changelog-conventionalcommits@10.4.1 \
+            -p semantic-release@26.0.3 \
+            -p @semantic-release/git@12.0.0 \
+            -p conventional-changelog-conventionalcommits@10.4.2 \
             semantic-release

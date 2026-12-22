@@ -2445,7 +2445,14 @@ export const supportingRelationships = {
     },
   ],
   'vista': [
-    { episode: 461, chapter: 556, value: [links.vistaEdwardNewgate] },
+    // The anime names him at 462; the manga names him at 561, where the next
+    // entry already holds this card, so this one is the anime's alone.
+    {
+      episode: 462,
+      chapter: 561,
+      source: 'episode',
+      value: [links.vistaEdwardNewgate],
+    },
     {
       episode: 470,
       chapter: 561,

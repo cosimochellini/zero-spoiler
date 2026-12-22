@@ -63,6 +63,7 @@ const RECORDS = [
   // The wiki page and the note behind every chronicle story. Research rather
   // than code, and it grows by one entry per story written.
   'scripts/chronicle-sources.mjs',
+  'scripts/chronicle-sources-2.mjs',
   'scripts/chronicle-sources-hxh.mjs',
   'scripts/chronicle-sources-got.mjs',
   'scripts/chronicle-sources-got-5.mjs',
@@ -1128,10 +1129,10 @@ const config = defineConfig(
     },
   },
 
-  // A route may call a server function; nothing below it may. Under Vitest the
-  // Start plugin is deliberately absent, so a component that called one would
-  // throw out of `getStartContext()` rather than run — a `peek` closure passed
-  // as a prop needs no mock and no runtime.
+  // A route may call a server function; nothing below it may. Component tests
+  // run without the Start plugin (vitest.config.ts), so a component that
+  // called one would throw out of `getStartContext()` rather than run — a
+  // `peek` closure passed as a prop needs no mock and no runtime.
   {
     files: ['src/components/**/*.{ts,tsx}', 'src/lib/**/*.{ts,tsx}'],
     // The one module whose whole job is to answer on whichever side is asking.

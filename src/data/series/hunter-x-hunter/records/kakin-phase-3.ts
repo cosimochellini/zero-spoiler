@@ -547,6 +547,8 @@ export const KAKIN_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       revealedAtEpisode: 148,
       revealedAtChapter: 379,
       name: { it: "Ken'i Wang", en: "Ken'i Wang" },
+      // Ken is a Nen technique.
+      shortNames: { drop: ['Ken'] },
       summary: {
         it: 'Si presenta a tre membri della Brigata e chiede se abbiano attaccato i custodi del magazzino. Propone poi una collaborazione.',
         en: 'He introduces himself to three Troupe members and asks whether they attacked the warehouse keepers. He then proposes cooperation.',

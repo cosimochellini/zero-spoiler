@@ -2,6 +2,7 @@ import {
   type Drawings,
   moved,
   type Redrawings,
+  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import {
@@ -19,8 +20,15 @@ import {
 /** One of Vivi's Peacock Slashers, a pointed jewel, drawn about its centre. */
 const PEACOCK_SLASHER =
   'M0 -30 C12 -30 18 -16 14 -2 L0 34 L-14 -2 C-18 -16 -12 -30 0 -30 Z'
-/** Where her first drawing hangs the jewel: large, swung out on its wire. */
-const SLASHER_SWUNG = 'translate(92 116) rotate(-20) scale(1.6)'
+const VIVI_SLASHER: Stroke[] = [
+  { d: PEACOCK_SLASHER },
+  {
+    d: 'M0 -21 C9 -21 11 -9 7 0 L0 15 L-7 0 C-11 -9 -9 -21 0 -21Z',
+    role: 'accent',
+  },
+  { d: 'M0 -30 V-21 M-14 -2 L-7 0 M14 -2 L7 0 M0 15 V34', role: 'soft' },
+  { d: 'M8 7 l4 -3 M6 13 l4 -3 M4 19 l4 -3', role: 'ambient' },
+]
 
 /**
  * Bon Clay's ballet shoe and its ribbons, in his first drawing and, smaller,
@@ -60,31 +68,40 @@ const CHOPPER_ANTLERS: Stroke[] = [
  * the flame is gone and the hat itself takes his colour.
  */
 const ACE_HAT: Stroke[] = [
-  { d: 'M14 112 C30 146 130 146 146 112' },
-  { d: 'M14 112 C8 98 20 92 46 100 M114 100 C140 92 152 98 146 112' },
   {
-    d: 'M48 108 C46 84 52 62 62 52 Q72 60 80 52 Q88 60 98 52 C108 62 114 84 112 108',
+    d: 'M44 97 C19 88 1 92 11 109 C31 146 129 146 149 109 C159 92 141 88 116 97 M11 109 C41 130 119 130 149 109',
   },
-  { d: 'M80 56 Q78 70 80 84', role: 'soft' },
   {
-    d: dots([
-      [50, 100],
-      [58, 103],
-      [66, 105],
-      [74, 106],
-      [82, 106],
-      [90, 106],
-      [98, 105],
-      [106, 103],
-    ]),
+    d: 'M44 101 Q44 67 57 50 Q61 44 72 51 Q80 56 88 51 Q99 44 103 50 Q116 67 116 101',
     role: 'soft',
   },
-  { d: 'M26 122 Q80 140 134 122', role: 'soft' },
   {
-    d: 'M40 132 l4 -6 M58 136 l4 -6 M76 138 l4 -6 M94 137 l4 -6 M112 134 l4 -6',
+    d: 'M59 55 Q69 67 64 75 M101 55 Q91 67 96 75 M49 91 Q80 105 111 91',
+    role: 'soft',
+  },
+  {
+    d: 'M44 101 Q80 115 116 101 M17 102 Q26 98 39 103 M121 103 Q134 98 143 102',
+    role: 'soft',
+  },
+  {
+    d: 'M31 127 l4 -7 M44 132 l4 -8 M60 135 l3 -10 M79 137 l2 -10 M98 135 l-1 -9 M116 132 l-3 -8 M130 127 l-4 -7',
     role: 'ambient',
   },
-  { d: 'M100 66 l6 -4 M104 80 l6 -4 M106 94 l6 -4', role: 'ambient' },
+  { d: 'M105 59 l-4 5 M109 68 l-5 5 M111 77 l-4 5', role: 'ambient' },
+  { d: `${circle(67, 83, 12)} ${circle(93, 83, 12)}`, role: 'soft' },
+  {
+    d: `${dots([
+      [63, 80],
+      [71, 80],
+      [89, 80],
+      [97, 80],
+    ])} M60 85 Q67 95 74 85 M86 90 Q93 80 100 90`,
+    role: 'soft',
+  },
+  {
+    d: `${circle(47, 97, 4)} ${circle(56, 100, 4)} ${circle(65, 102, 4)} ${circle(75, 103, 4)} ${circle(85, 103, 4)} ${circle(95, 102, 4)} ${circle(104, 100, 4)} ${circle(113, 97, 4)}`,
+    role: 'soft',
+  },
 ]
 
 /**
@@ -315,28 +332,24 @@ const HINA_SMOKE_AND_FLEET: Stroke[] = [
 
 /** The drawings of the records filed in the alabasta stretch of the route. */
 export const alabastaArt = {
-  // Twin peaks with the canal cut up to the notch between them, seen a little
-  // from the side so its far wall shows, the sea climbing it from a square
-  // arch at its mouth, and a Twin Cape lighthouse at the foot (62).
+  // The current climbs through the gate to the saddle above Twin Cape (62).
   'reverse-mountain': [
-    { d: 'M4 150 L44 34 L72 56 L102 38 L134 150' },
-    { d: 'M52 150 L68 58 M96 150 L77 58' },
-    { d: 'M58 150 L69.5 60 M86 150 L75.5 60', role: 'accent' },
     {
-      d: 'M88 140 l6 -2 M85 120 l5 -2 M82 100 l4 -1.5 M80 80 l3 -1',
+      d: 'M5 148 L22 89 L34 78 L49 25 L73 51 L100 30 L120 91 M39 61 L50 49 L55 57 M90 54 L99 46 L108 60',
+    },
+    {
+      d: 'M54 111 Q67 76 69 54 M92 111 Q79 76 77 54 M50 123 L35 151 M96 123 L111 151',
+      role: 'accent',
+    },
+    { d: 'M68 98 l5 -7 5 7  M63 144 l10 -12 10 12' },
+    { d: 'M36 111 H110 L104 122 H42 Z M26 148 L42 122 M120 148 L104 122' },
+    {
+      d: 'M123 149 L129 105 H145 L151 149 M124 105 H150 M129 104 V89 H145 V104 M123 89 L137 76 L151 89 Z M127 124 L147 116',
+    },
+    {
+      d: 'M125 68 l-6 -9 M142 64 l4 -12 M151 73 l6 -4 M11 149 H23 M124 149 H155',
       role: 'ambient',
     },
-    {
-      d: 'M68 140 l4 -7 l4 7 M69 112 l3 -6 l3 6 M70 88 l2.5 -5 l2.5 5',
-      role: 'soft',
-    },
-    { d: 'M48 150 V126 H100 V150 M54 150 V132 H94 V150' },
-    { d: 'M110 84 l8 -4 M116 104 l8 -4 M122 124 l8 -4', role: 'ambient' },
-    {
-      d: 'M138 150 L141 118 H151 L154 150 M140 118 V110 H152 V118 M138 110 L146 102 L154 110',
-    },
-    { d: 'M144 150 L145.5 124', role: 'soft' },
-    { d: 'M156 106 h6 M155 98 l6 -5', role: 'ambient', dashed: true },
     ...SEA.slice(1),
   ],
 
@@ -464,27 +477,22 @@ export const alabastaArt = {
     shadow(82, 188, 52),
   ],
 
-  // A town built into cactus-shaped rocks, with the banquet table laid out
-  // below it.
+  // The cactus-shaped peaks above the port and its banquet table.
   'whisky-peak-arc': [
-    { d: 'M30 132 V74 a12 12 0 0 1 24 0 V132' },
-    { d: 'M30 100 H18 a8 8 0 0 0 -8 8 V132' },
-    { d: 'M54 88 H68 a8 8 0 0 1 8 8 V132' },
-    { d: 'M92 132 V84 a11 11 0 0 1 22 0 V132' },
-    { d: 'M114 106 H126 a8 8 0 0 1 8 8 V132' },
     {
-      d: dots([
-        [38, 92],
-        [46, 108],
-        [100, 100],
-        [108, 116],
-      ]),
-      role: 'soft',
+      d: 'M43 112 V93 H30 Q9 93 9 73 V58 a9 9 0 0 1 18 0 V69 Q27 76 34 76 H43 V43 a16 16 0 0 1 32 0 V60 H82 Q88 60 88 53 V46 a8 8 0 0 1 16 0 V55 Q104 78 82 78 H75 V120 M110 100 V89 a11 11 0 0 1 22 0 V101 h5 q4 0 4 -5 v-8 a7 7 0 0 1 14 0 v10 q0 16 -17 16 h-6',
     },
-    { d: 'M22 146 H138', role: 'accent' },
-    { d: 'M34 146 V164 M126 146 V164', role: 'accent' },
-    { d: 'M52 138 h10 v8 h-10z M76 138 h10 v8 h-10z M100 138 h10 v8 h-10z' },
-    { d: 'M4 152 H156', role: 'ambient' },
+    {
+      d: 'M55 44 V66 M63 81 V98 M43 54 l-7 -4 M75 40 l6 -5 M55 27 l-2 -9 M117 78 l-2 -8 M132 86 l7 -6',
+      role: 'ambient',
+    },
+    {
+      d: 'M7 138 H149 M7 138 V118 L23 104 L39 118 V138 M48 138 V123 L57 115 L66 123 V138 M83 138 V110 L99 95 L115 110 V138 M124 138 V128 L136 119 L149 128 V138 M23 124 v14 M99 117 v9',
+    },
+    {
+      d: 'M15 148 H145 M27 148 V167 M133 148 V167 M53 148 l-14 14 M107 148 l14 14',
+      role: 'accent',
+    },
     ...SEA.slice(2),
   ],
 
@@ -642,70 +650,50 @@ export const alabastaArt = {
     shadow(80, 184, 30),
   ],
 
-  // One of her Peacock Slashers, large and in 3/4: the jewel with its side
-  // face hatched and the eye of a peacock's feather inside it, on the wire
-  // from the ring she loops round a little finger, swung out on its arc.
-  // She draws them on Zoro at Whisky Peak (65).
+  // Her paired Peacock Slashers swinging out from their finger rings (65).
   'nefertari-vivi': [
-    { d: 'M30 36 a12 5 0 1 0 24 0 a12 5 0 1 0 -24 0' },
-    { d: 'M30 36 v3 a12 5 0 0 0 24 0 v-3', role: 'soft' },
-    { d: 'M52 41 C66 48 74 60 75.6 70.9' },
-    { d: PEACOCK_SLASHER, transform: SLASHER_SWUNG },
+    { d: ellipse(52, 30, 14, 7) },
+    { d: ellipse(108, 30, 14, 7) },
     {
-      d: 'M10 -28 C16 -26 21 -14 18 1 L4 37 L0 34 M14 -2 L18 1',
-      transform: SLASHER_SWUNG,
-    },
-    {
-      d: 'M16 -18 l3 1 M17 -8 l3 1 M13 8 l3 1 M9 18 l3 1',
-      role: 'ambient',
-      transform: SLASHER_SWUNG,
-    },
-    {
-      d: 'M0 -30 V-20 M-14 -2 H-7 M14 -2 H7 M0 34 V14',
+      d: 'M38 30 v5 a14 7 0 0 0 28 0 v-5 M94 30 v5 a14 7 0 0 0 28 0 v-5',
       role: 'soft',
-      transform: SLASHER_SWUNG,
     },
     {
-      d: 'M0 -20 C7 -20 9 -10 7 -2 L0 14 L-7 -2 C-9 -10 -7 -20 0 -20 Z',
-      role: 'accent',
-      transform: SLASHER_SWUNG,
+      d: 'M54 42 C56 65 96 58 110 86 M106 42 Q101 54 84 60 M76 64 Q56 73 50 86',
     },
+    ...moved(
+      softened(VIVI_SLASHER),
+      'translate(40 122) rotate(15) scale(1.25)',
+    ),
+    ...moved(VIVI_SLASHER, 'translate(120 122) rotate(-15) scale(1.25)'),
     {
-      d: 'M136 64 C156 104 146 156 108 176 M70 184 C46 182 26 168 18 148',
+      d: 'M6 138 Q11 184 80 184 Q149 184 154 138',
       role: 'ambient',
       dashed: true,
     },
-    { d: 'M128 98 l10 -2 M132 116 l9 -1 M131 134 l8 1', role: 'ambient' },
   ],
 
-  // The volcano that erupts every hour and starts the giants' duel, in 3/4
-  // with its far flank hatched and its smoke going up, over the jungle; in
-  // front, one of the Sea King skulls the island's mountains are, lying
-  // with the hollow of its socket broken into the brow and hatched (70).
+  // The smoking volcano above a Sea King skull and the jungle (70).
   'little-garden-arc': [
-    { d: 'M48 150 L80 66 M100 66 L134 150' },
-    { d: ellipse(90, 66, 10, 3.2) },
+    { d: 'M60 102 Q76 82 81 62 M111 62 Q116 86 130 106' },
+    { d: ellipse(96, 62, 15, 5) },
     {
-      d: 'M106 90 l7 -3 M112 108 l7 -3 M118 126 l7 -3 M124 142 l6 -2.5',
+      d: 'M91 50 C63 32 90 12 103 24 C116 4 144 25 128 39 Q120 47 108 40 Q101 40 102 49',
+      role: 'accent',
+    },
+    {
+      d: 'M89 79 L78 99 M104 79 L113 106 M121 90 l8 -4 M127 101 l9 -5',
       role: 'ambient',
     },
-    { d: 'M88 60 C80 48 96 40 88 28 C82 18 96 10 92 0', role: 'accent' },
     {
-      d: 'M96 60 C104 50 98 42 108 34 C116 28 112 18 120 12',
-      role: 'ambient',
-      dashed: true,
+      d: 'M13 150 Q2 125 21 110 Q41 96 63 114 L94 136 Q100 143 94 150 Z M26 150 v-10 M43 150 v-10 M60 150 v-10 M75 133 l6 3',
     },
+    { d: ellipse(40, 123, 10, 8) },
     {
-      d: 'M6 150 C2 130 10 114 24 112 C22 132 46 134 48 114 C57 113 62 118 68 124 L90 136 C96 139 95 146 88 146 L66 145 C58 150 40 152 26 150',
+      d: 'M112 149 Q109 121 142 113 Q137 130 124 136 M112 149 Q124 131 154 139 L142 150 M112 149 Q104 120 90 115 Q110 107 117 127',
     },
-    { d: 'M27 117 l7 8 M33 116 l8 10 M40 116 l6 8', role: 'ambient' },
-    { d: 'M18 118 q6 8 3 18 M56 114 q-3 6 1 12', role: 'soft' },
-    {
-      d: 'M108 150 q4 -14 14 -18 M118 150 q-2 -12 -10 -16 M140 150 q4 -12 12 -14 M146 150 q-4 -12 -14 -14',
-      role: 'soft',
-    },
-    { d: 'M4 150 H156', role: 'ambient' },
-    ...SEA.slice(2),
+    { d: 'M5 151 H155', role: 'ambient' },
+    ...SEA.slice(1),
   ],
 
   // A cup of Earl Grey in 3/4 on its saucer, still steaming, and beside it
@@ -852,51 +840,27 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // The castle on Drum Rock, the drum-shaped peak in 3/4 with its top rim
-  // and a band of snow round it, the far side hatched, and over the tallest
-  // tower Hiluluk's Jolly Roger, the skull and crossbones ringed with
-  // cherry petals, the flag Luffy keeps from Wapol's cannon (87).
+  // Hiluluk's flag above the castle and the snow cap of Drum Rock (87).
   'drum-island-arc': [
-    { d: 'M30 150 L38 82 M110 82 L118 150' },
-    { d: ellipse(74, 82, 36, 7) },
-    { d: 'M34 116 q20 8 40 2 q20 -6 40 2', role: 'soft' },
-    { d: 'M102 100 l7 -3 M106 122 l7 -3 M110 142 l6 -2.5', role: 'ambient' },
+    { d: 'M73 56 V12 Q91 5 107 12 T141 12 L137 47 Q121 53 105 46 T73 46' },
     {
-      d: 'M124 150 L127 116 M147 116 L150 150 M127 116 Q137 120 147 116 Q137 112 127 116',
-    },
-    {
-      d: 'M50 80 V62 H98 V80 M64 62 V36 H84 V62 M62 36 h24 M64 36 v-5 h5 v5 M79 36 v-5 h5 v5',
-    },
-    { d: 'M58 74 v-6 M90 74 v-6 M74 54 v-10', role: 'soft' },
-    { d: 'M74 31 V6 M74 6 Q90 2 106 6 V28 Q90 24 74 28' },
-    {
-      d: `${circle(90, 15, 4.5)} ${dots([
-        [88.2, 14.4],
-        [91.8, 14.4],
-      ])} M87.5 19 V22 H92.5 V19 M85 21 L80 25 M95 21 L100 25 M85 9 L80 5 M95 9 L100 5`,
+      d: 'M99 35 C88 26 96 17 106 18 C117 19 120 31 112 36 V40 H99 Z M87 18 l5 4 M87 37 l5 -4 M121 24 l6 -3 M121 37 l5 4 M102 28 h0 M110 29 h0',
       role: 'accent',
     },
     {
-      d: dots([
-        [80, 15],
-        [100, 15],
-        [90, 23.5],
-        [90, 6.5],
-      ]),
-      role: 'soft',
+      d: 'M38 104 V80 H59 V56 H87 V80 H108 V104 M55 56 h36 M38 80 L48 64 L59 80 M87 80 L98 64 L108 80 M73 68 v8 M64 104 V96 a9 9 0 0 1 18 0 V104',
     },
     {
-      d: dots([
-        [14, 40],
-        [24, 70],
-        [128, 52],
-        [146, 90],
-        [140, 30],
-      ]),
+      d: 'M26 155 L32 106 Q73 99 114 106 L120 155 M31 119 Q41 130 53 120 Q65 137 80 119 Q95 127 101 117 L115 122',
+    },
+    {
+      d: 'M6 155 L9 126 H29 M118 130 H149 L154 155 M98 137 l-4 17 M108 134 l-3 10 M6 155 H154',
       role: 'ambient',
     },
-    { d: 'M4 150 H156', role: 'ambient' },
-    ...SEA.slice(2),
+    {
+      d: 'M12 82 h16 M20 74 v16 M124 88 h20 M134 78 v20 M31 26 h12 M37 20 v12 M9 49 h0 M51 43 h0 M151 62 h0',
+    },
+    ...SEA.slice(1),
   ],
 
   // A hunk of meat skewered on a plain blade, its grip wrapped and no guard,
@@ -1261,67 +1225,63 @@ export const alabastaArt = {
     shadow(84, 186, 26),
   ],
 
-  // Alubarna's clock tower over the desert, seen from the sea: the tall
-  // square tower in 3/4, its side face hatched, the clock face near the top
-  // and a dome above it, and dunes in front with the sand blowing off them.
-  // It first shows at 120 (ch 196); the arc opens at 92.
+  // Alubarna's domed clock tower above the dunes (120, chapter 196).
   'alabasta': [
-    { d: 'M66 132 V40 H90 V132 M90 40 L100 34 V128' },
-    { d: 'M64 40 H92 L102 34 H74 L64 40' },
-    { d: 'M70 34 C70 22 80 14 84 10 C88 14 98 22 98 34 M84 10 V2' },
     {
-      d: 'M93 50 l5 -3 M93 66 l5 -3 M93 82 l5 -3 M93 98 l5 -3 M93 114 l5 -3',
+      d: 'M58 132 V54 H102 V126 M52 54 H108 L103 45 H57 Z M61 45 C56 30 74 24 80 12 C86 24 104 30 99 45 M80 12 V5',
+    },
+    { d: `${circle(80, 76, 15)} M80 68 V76 L87 80`, role: 'accent' },
+    { d: 'M58 99 H102 M71 126 V113 Q80 100 89 113 V124' },
+    {
+      d: 'M14 132 V106 H49 V133 M18 106 Q16 94 31 84 Q46 94 45 106 M31 84 V76 M31 117 v6 M111 123 V96 H147 V119 M115 96 Q113 84 129 74 Q145 84 143 96 M129 74 V66 M129 106 v6',
+    },
+    { d: 'M5 149 Q39 118 92 141 T155 147 M84 138 Q120 114 156 129' },
+    {
+      d: 'M19 157 Q36 145 55 146 M110 136 Q125 130 137 133 M7 64 H28 M16 52 H43 M121 39 H149',
       role: 'ambient',
     },
-    { d: `${circle(78, 56, 8)} M78 56 V50 M78 56 l4 3`, role: 'accent' },
-    {
-      d: 'M66 72 H90 M73 92 v10 a5 5 0 0 1 10 0 v-10 Z M73 116 v8 M83 116 v8',
-      role: 'soft',
-    },
-    { d: 'M4 150 C26 140 48 132 68 132 C92 132 108 142 120 150' },
-    { d: 'M96 136 C116 124 134 120 156 122' },
-    {
-      d: 'M110 126 l-4 6 M120 124 l-4 7 M132 122 l-3 7 M144 121 l-3 7',
-      role: 'ambient',
-    },
-    {
-      d: 'M40 140 c10 -6 20 -8 30 -8 M120 150 c10 -4 22 -10 36 -12 M68 132 c8 -4 16 -2 24 -6 M150 122 c4 -4 8 -2 10 -6',
-      role: 'soft',
-    },
-    { d: 'M4 150 H156', role: 'ambient' },
     ...SEA.slice(1),
   ],
 
-  // His golden hook lying on its side, the cuff it is set in seen in 3/4, a
-  // thick cigar smoking beside it and a little sand spilt on the table: the
-  // sand that kills the pirates raiding Nanohana (92).
+  // His golden hook upright in its banded cuff, smoking cigar and sand at Nanohana (92).
   'crocodile': [
-    { d: 'M20 132 H64 M20 164 H64' },
-    { d: 'M20 132 A6 16 0 0 0 20 164', role: 'soft' },
-    { d: ellipse(64, 148, 6, 16) },
-    { d: 'M28 134 V162 M40 134 V162', role: 'soft' },
-    { d: 'M48 158 l6 -4 M50 150 l6 -4', role: 'ambient' },
     {
-      d: 'M70 156 H102 C136 156 150 118 136 92 C128 78 110 76 100 88 C108 88 120 90 126 102 C132 120 122 142 100 142 H70',
+      d: 'M48 113 C47 91 19 86 19 57 C19 7 101 0 113 53 Q92 31 68 42 C45 52 57 73 72 86 Q83 96 82 113',
       role: 'accent',
     },
-    { d: 'M96 182 L142 168 L144 175 L98 189 Z' },
-    { d: 'M130 171.5 l2 7', role: 'soft' },
+    { d: 'M29 63 C22 36 57 16 84 28 M61 83 Q77 98 75 110', role: 'soft' },
     {
-      d: 'M144 170 c6 -8 -2 -14 4 -22 c4 -6 -2 -10 2 -16',
+      d: 'M48 107 C12 113 26 127 66 127 C107 127 114 113 82 107 M48 107 V114 Q64 121 82 114 V107',
+    },
+    { d: 'M29 116 L34 158 C35 171 96 171 97 158 L102 116' },
+    {
+      d: 'M31 134 C38 146 92 146 100 134 M33 151 C44 162 89 162 98 151',
+      role: 'soft',
+    },
+    {
+      d: 'M78 138 l7 -9 M88 136 l7 -9 M76 154 l6 -8 M86 152 l6 -8',
       role: 'ambient',
-      dashed: true,
+    },
+    { d: 'M87 170 L142 141 Q151 142 148 153 L93 182 Q86 181 87 170Z' },
+    { d: 'M130 148 Q137 150 136 159 M97 165 Q104 167 103 177', role: 'soft' },
+    {
+      d: 'M143 133 C159 111 111 107 134 76 C102 100 140 114 133 127',
+      role: 'ambient',
     },
     {
       d: dots([
-        [12, 180],
-        [22, 176],
-        [30, 182],
-        [40, 178],
+        [11, 174],
+        [18, 167],
+        [20, 179],
+        [26, 172],
+        [34, 176],
+        [43, 180],
+        [53, 174],
+        [61, 178],
       ]),
-      role: 'ambient',
+      role: 'soft',
     },
-    shadow(56, 176, 44),
+    shadow(78, 189, 62),
   ],
 
   // A royal palace with a great dome between two towers, the desert below.
@@ -1476,10 +1436,14 @@ export const alabastaArt = {
   'portgas-d-ace': [
     ...ACE_HAT,
     {
-      d: 'M80 50 C64 34 76 20 78 2 C82 16 96 20 96 36 C96 46 88 52 80 50z',
+      d: 'M77 50 C64 48 57 34 65 21 Q65 30 71 31 Q66 17 81 3 C78 20 93 17 91 33 Q98 29 97 21 C108 41 92 50 85 50 M77 46 Q70 39 81 26 Q81 33 87 36 Q90 42 85 46',
       role: 'accent',
     },
-    { d: 'M82 42 c-6 -8 0 -14 2 -22 c2 8 8 10 6 18', role: 'accent' },
+    {
+      d: 'M47 132 Q49 151 73 164 M113 132 Q111 151 87 164 M80 172 V184',
+      role: 'soft',
+    },
+    { d: circle(80, 165, 7) },
   ],
 
   // The camel side on, one hump under the square saddle with its two knobbed
@@ -2146,11 +2110,7 @@ export const alabastaRedrawn: Redrawings = {
       chapter: 574,
       value: [
         ...ACE_HAT_OUT,
-        {
-          d: 'M80 52 C76 44 84 38 80 30 C77 24 83 20 81 14',
-          role: 'ambient',
-          dashed: true,
-        },
+        { d: 'M80 52 C54 38 106 31 77 13', role: 'ambient', dashed: true },
       ],
     },
     // His grave in the New World: a plain block of stone with his knife
@@ -2170,7 +2130,7 @@ export const alabastaRedrawn: Redrawings = {
         },
         { d: 'M108 126 l6 -5 M108 137 l6 -5 M108 147 l4 -3', role: 'ambient' },
         {
-          d: 'M72 117 V108 M60 108 C66 105 78 105 84 108 M71.5 104 C68.5 95 68 86 70 77.2',
+          d: 'M72 117 V108 M56 108 Q72 102 88 108 L86 112 Q72 108 58 112 Z M67 88 L75 84 M66 95 L75 91 M67 102 L76 98',
           role: 'soft',
         },
         {

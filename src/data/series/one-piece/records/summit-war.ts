@@ -1,8 +1,13 @@
 import type { Origin } from '~/data/types'
 
+import { dressrosaChronicles } from './dressrosa.chronicle'
+import { eggheadChronicles } from './egghead.chronicle'
+import { fishManIslandChronicles } from './fish-man-island.chronicle'
 import type { OnePieceSaga } from './saga'
 import { summitWarChronicles } from './summit-war.chronicle'
 import { summitWarRelationships } from './summit-war.relationships'
+import { wanoChronicles } from './wano.chronicle'
+import { wholeCakeChronicles } from './whole-cake.chronicle'
 
 /**
  * The Summit War saga, episodes 385 to 516: an archipelago of bubbles, an
@@ -325,6 +330,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 401,
       revealedAtChapter: 510,
       name: { it: 'Borsalino', en: 'Borsalino' },
+      // His admiral’s name.
+      shortNames: { add: ['Kizaru'] },
       summary: {
         it: 'Un ammiraglio della Marina che atterra sull’arcipelago in piedi su una palla di cannone, con gli occhiali storti e la voce di chi non ha fretta.',
         en: 'A Marine admiral who lands on the archipelago riding a cannonball, spectacles askew and the voice of a man in no hurry at all.',
@@ -549,6 +556,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 484,
       revealedAtChapter: 577,
       name: { it: 'Vasco Shot', en: 'Vasco Shot' },
+      // An ordinary word (Sanji’s Mouton Shot).
+      shortNames: { drop: ['Shot'] },
       summary: {
         it: 'Un pirata chiamato il Beone, uno dei criminali così crudeli che i giornali si rifiutavano di nominarli, ricomparso a Marineford fra i Pirati di Barbanera.',
         en: 'A pirate called the Heavy Drinker, one of the criminals so cruel the papers refused to mention them, back in sight at Marineford among the Blackbeard Pirates.',
@@ -585,6 +594,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 463,
       revealedAtChapter: 556,
       name: { it: 'Sakazuki', en: 'Sakazuki' },
+      // His admiral’s name.
+      shortNames: { add: ['Akainu'] },
       summary: {
         it: 'Un ammiraglio della Marina in completo cremisi, con il viso nascosto sotto la visiera del cappello, che trasforma il pugno in magma.',
         en: 'A Marine admiral in a crimson suit, his face hidden under the peak of his cap, whose fist turns to magma.',
@@ -606,8 +617,12 @@ export const summitWar: OnePieceSaga = {
     {
       id: 'vista',
       kind: 'character',
-      revealedAtEpisode: 461,
-      revealedAtChapter: 556,
+      // On screen from episode 461 and chapter 552, unnamed. Tashigi names him
+      // in episode 462, which adapts chapter 553; the manga first names him in
+      // chapter 561, adapted by episode 470. Too far apart to anchor the table.
+      revealedAtEpisode: 462,
+      revealedAtChapter: 561,
+      unanchored: true,
       name: { it: 'Vista', en: 'Vista' },
       summary: {
         it: 'Un comandante di Barbabianca con i baffi all’insù e due spade, lo spadaccino più elegante della ciurma, che saluta con un inchino prima di tagliare.',
@@ -633,6 +648,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 466,
       revealedAtChapter: 560,
       name: { it: 'Ozu Junior', en: 'Little Oars Jr.' },
+      // An ordinary word.
+      shortNames: { drop: ['Little'] },
       summary: {
         it: 'Un gigante alto quanto una torre, con un cappello di paglia intrecciata in testa, che avanza da solo verso la baia della Marina.',
         en: 'A giant as tall as a tower, a hat of woven straw on his head, walking alone towards the bay the Marines are holding.',
@@ -761,6 +778,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 409,
       revealedAtChapter: 515,
       name: { it: 'Sweet Pea', en: 'Sweet Pea' },
+      // An ordinary word (the Sweet Commanders).
+      shortNames: { drop: ['Sweet'] },
       summary: {
         it: 'Una guerriera kuja che segue una colonna di fumo nella foresta, trova un ragazzo coperto di funghi e prova a strappargli anche l’ultimo, che si allunga invece di staccarsi.',
         en: 'A Kuja warrior who follows a column of smoke into the forest, finds a boy covered in mushrooms, and tries to pull off the last one, which only stretches.',
@@ -1109,6 +1128,13 @@ export const summitWar: OnePieceSaga = {
     },
     'eustass-kid': {
       relationships: summitWarRelationships['eustass-kid'],
+      chronicle: [
+        ...summitWarChronicles['eustass-kid'],
+        ...dressrosaChronicles['eustass-kid'],
+        ...wholeCakeChronicles['eustass-kid'],
+        ...wanoChronicles['eustass-kid'],
+        ...eggheadChronicles['eustass-kid'],
+      ],
       role: {
         it: 'Capitano dei Pirati di Kidd',
         en: 'Captain of the Kid Pirates',
@@ -1120,8 +1146,12 @@ export const summitWar: OnePieceSaga = {
       status: [
         { episode: 392, value: 'alive' },
         // Episode 779 adapts chapter 824, where Kaido is shown holding a
-        // beaten Kid as his prisoner.
-        { episode: 779, chapter: 824, value: 'imprisoned' },
+        // beaten Kid in a cell. No sentence is passed, so he is held by an
+        // enemy: captured (#1554).
+        { episode: 779, chapter: 824, value: 'captured' },
+        // Episode 918 already shows him at hard labour in the prisoner mine,
+        // as Luffy is; chapter 926 shows it from page 10.
+        { episode: 918, chapter: 926, value: 'imprisoned' },
         // Episode 929 adapts chapter 934: the papers report that Kid has
         // escaped from the Udon prison.
         { episode: 929, chapter: 934, value: 'alive' },
@@ -1286,6 +1316,10 @@ export const summitWar: OnePieceSaga = {
     },
     'camie': {
       relationships: summitWarRelationships.camie,
+      chronicle: [
+        ...summitWarChronicles.camie,
+        ...fishManIslandChronicles.camie,
+      ],
       role: [
         {
           episode: 385,
@@ -1399,6 +1433,10 @@ export const summitWar: OnePieceSaga = {
     },
     'shakky': {
       relationships: summitWarRelationships.shakky,
+      chronicle: [
+        ...summitWarChronicles.shakky,
+        ...fishManIslandChronicles.shakky,
+      ],
       role: { it: 'Padrona del bar', en: 'Bar owner' },
       log: {
         it: 'Tiene un locale fra le mangrovie dove il conto è sempre più alto di quanto dovrebbe, e l’insegna lo ammette apertamente. Conosce per nome ogni pirata sbarcato sull’arcipelago e ne segue le taglie sui giornali come altri seguono il tempo. Sa dove si trova l’uomo capace di rivestire una nave, e non spiega a nessuno come faccia a saperlo.',
@@ -1439,6 +1477,12 @@ export const summitWar: OnePieceSaga = {
     },
     'killer': {
       relationships: summitWarRelationships.killer,
+      chronicle: [
+        ...summitWarChronicles.killer,
+        ...dressrosaChronicles.killer,
+        ...wanoChronicles.killer,
+        ...eggheadChronicles.killer,
+      ],
       role: {
         it: 'Combattente dei Pirati di Kidd',
         en: 'Combatant of the Kid Pirates',
@@ -1510,6 +1554,12 @@ export const summitWar: OnePieceSaga = {
     },
     'scratchmen-apoo': {
       relationships: summitWarRelationships['scratchmen-apoo'],
+      chronicle: [
+        ...summitWarChronicles['scratchmen-apoo'],
+        ...dressrosaChronicles['scratchmen-apoo'],
+        ...wholeCakeChronicles['scratchmen-apoo'],
+        ...wanoChronicles['scratchmen-apoo'],
+      ],
       role: {
         it: 'Capitano dei Pirati On Air',
         en: 'Captain of the On Air Pirates',
@@ -1527,7 +1577,14 @@ export const summitWar: OnePieceSaga = {
             en: 'On Air Pirates, captain',
           },
         },
-        { episode: 895, value: BEASTS_HEADLINER },
+        // Episode 774 adapts chapter 821, where Apoo calls Kaido to report
+        // that contact with Jack's fleet is lost: both media show him
+        // working for the Beasts Pirates there.
+        {
+          episode: 774,
+          chapter: 821,
+          value: { it: 'Pirati delle Cento Bestie', en: 'Beasts Pirates' },
+        },
       ],
       origin: [
         { episode: 392, value: { it: 'Rotta Maggiore', en: 'Grand Line' } },
@@ -1545,6 +1602,11 @@ export const summitWar: OnePieceSaga = {
     },
     'basil-hawkins': {
       relationships: summitWarRelationships['basil-hawkins'],
+      chronicle: [
+        ...summitWarChronicles['basil-hawkins'],
+        ...dressrosaChronicles['basil-hawkins'],
+        ...wanoChronicles['basil-hawkins'],
+      ],
       role: {
         it: 'Capitano dei Pirati di Hawkins',
         en: 'Captain of the Hawkins Pirates',
@@ -1583,6 +1645,11 @@ export const summitWar: OnePieceSaga = {
     },
     'x-drake': {
       relationships: summitWarRelationships['x-drake'],
+      chronicle: [
+        ...summitWarChronicles['x-drake'],
+        ...wanoChronicles['x-drake'],
+        ...eggheadChronicles['x-drake'],
+      ],
       role: [
         {
           episode: 392,
@@ -1672,6 +1739,7 @@ export const summitWar: OnePieceSaga = {
     },
     'urouge': {
       relationships: summitWarRelationships.urouge,
+      chronicle: [...summitWarChronicles.urouge, ...dressrosaChronicles.urouge],
       role: {
         it: 'Capitano dei Pirati del Monaco Decaduto',
         en: 'Captain of the Fallen Monk Pirates',
@@ -1700,6 +1768,10 @@ export const summitWar: OnePieceSaga = {
     },
     'capone-bege': {
       relationships: summitWarRelationships['capone-bege'],
+      chronicle: [
+        ...summitWarChronicles['capone-bege'],
+        ...wholeCakeChronicles['capone-bege'],
+      ],
       role: {
         it: 'Capitano dei Pirati Fire Tank',
         en: 'Captain of the Fire Tank Pirates',
@@ -1747,6 +1819,12 @@ export const summitWar: OnePieceSaga = {
     },
     'jewelry-bonney': {
       relationships: summitWarRelationships['jewelry-bonney'],
+      chronicle: [
+        ...summitWarChronicles['jewelry-bonney'],
+        ...dressrosaChronicles['jewelry-bonney'],
+        ...wholeCakeChronicles['jewelry-bonney'],
+        ...eggheadChronicles['jewelry-bonney'],
+      ],
       role: {
         it: 'Capitana dei Pirati di Bonney',
         en: 'Captain of the Bonney Pirates',
@@ -1763,6 +1841,12 @@ export const summitWar: OnePieceSaga = {
         // Episode 629 adapts chapter 700, where a free Bonney reads the news
         // about Doflamingo over a slice of pizza.
         { episode: 629, chapter: 700, value: 'alive' },
+        // Episode 1129 adapts chapter 1095, where Saturn grabs Bonney and
+        // holds her up in his hand: held by an enemy (#1554).
+        { episode: 1129, chapter: 1095, value: 'captured' },
+        // Episode 1137 adapts chapter 1103, where Saturn throws her down and
+        // Kuma stands between them.
+        { episode: 1137, chapter: 1103, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1794,6 +1878,11 @@ export const summitWar: OnePieceSaga = {
     },
     'saint-charloss': {
       relationships: summitWarRelationships['saint-charloss'],
+      chronicle: [
+        ...summitWarChronicles['saint-charloss'],
+        ...wholeCakeChronicles['saint-charloss'],
+        ...eggheadChronicles['saint-charloss'],
+      ],
       role: { it: 'Nobile Mondiale', en: 'World Noble' },
       log: {
         it: 'Cammina sull’arcipelago dentro una bolla di vetro, perché l’aria che respirano gli altri non è degna di lui, e spara a chiunque gli passi troppo vicino. Alla casa d’aste compra persone come si comprano i mobili e pretende che la sala si inginocchi. Nessuno reagisce, perché alzare una mano su di lui significa chiamare un ammiraglio.',
@@ -1835,6 +1924,11 @@ export const summitWar: OnePieceSaga = {
     },
     'sentomaru': {
       relationships: summitWarRelationships.sentomaru,
+      chronicle: [
+        ...summitWarChronicles.sentomaru,
+        ...fishManIslandChronicles.sentomaru,
+        ...eggheadChronicles.sentomaru,
+      ],
       role: { it: 'Guardia del corpo', en: 'Bodyguard' },
       log: {
         it: 'Si presenta come la guardia del corpo dello scienziato del Governo e si vanta di avere la difesa più solida del mondo. Porta un’ascia enorme sulla schiena e una cintura da lottatore, e risponde alle domande con una scortesia che sembra studiata. Comanda i giganti corazzati che camminano fra le mangrovie, e li chiama con un ordine secco.',
@@ -2008,6 +2102,10 @@ export const summitWar: OnePieceSaga = {
     },
     'emporio-ivankov': {
       relationships: summitWarRelationships['emporio-ivankov'],
+      chronicle: [
+        ...summitWarChronicles['emporio-ivankov'],
+        ...eggheadChronicles['emporio-ivankov'],
+      ],
       role: [
         {
           episode: 438,
@@ -2031,7 +2129,9 @@ export const summitWar: OnePieceSaga = {
         en: 'He reigns over a level of the prison that appears on no map, a secret garden where the inmates drink, play games and watch the show instead of running. The guards believe the vanished prisoners were dragged off to hell, and they are all there. Bon Clay knows him by reputation as a man who works miracles, and hopes one will be enough to save the poisoned Luffy.',
       },
       status: [
-        { episode: 438, value: 'imprisoned' },
+        // Chapter 540 shows him inside Impel Down, on its lowest level among
+        // the prisoners he frees; his story sits at 438/540.
+        { episode: 438, chapter: 540, value: 'imprisoned' },
         // Episode 451 adapts chapter 548: the escapees' ship gets through the
         // Gates of Justice and out of Impel Down.
         { episode: 451, chapter: 548, value: 'alive' },
@@ -2107,6 +2207,7 @@ export const summitWar: OnePieceSaga = {
     },
     'shiryu': {
       relationships: summitWarRelationships.shiryu,
+      chronicle: summitWarChronicles.shiryu,
       role: [
         {
           episode: 445,
@@ -2160,10 +2261,14 @@ export const summitWar: OnePieceSaga = {
           value: { it: 'Shiryu della Pioggia', en: 'Shiryu of the Rain' },
         },
       ],
-      devilFruit: [{ episode: 1120, value: ['clear-clear-fruit'] }],
+      // Ch 925 / ep 917: he strikes Moria unseen with Absalom’s power.
+      devilFruit: [
+        { episode: 917, chapter: 925, value: ['clear-clear-fruit'] },
+      ],
     },
     'jesus-burgess': {
       relationships: summitWarRelationships['jesus-burgess'],
+      chronicle: summitWarChronicles['jesus-burgess'],
       role: {
         it: 'Timoniere dei Pirati di Barbanera',
         en: 'Helmsman of the Blackbeard Pirates',
@@ -2256,6 +2361,7 @@ export const summitWar: OnePieceSaga = {
     },
     'laffitte': {
       relationships: summitWarRelationships.laffitte,
+      chronicle: summitWarChronicles.laffitte,
       // Not "navigator": only the volume 46 character blurb says it.
       role: BLACKBEARD_ROLE,
       log: {
@@ -2293,6 +2399,7 @@ export const summitWar: OnePieceSaga = {
     },
     'catarina-devon': {
       relationships: summitWarRelationships['catarina-devon'],
+      chronicle: summitWarChronicles['catarina-devon'],
       role: BLACKBEARD_ROLE,
       log: {
         it: 'Ivankov la nomina fra i pirati del sesto livello di Impel Down e la chiama la donna più pericolosa del mondo, per crimini che i giornali si sono rifiutati di raccontare. A Marineford compare sul patibolo insieme a Barbanera, presentata come la Cacciatrice della Luna Crescente. Quello che ha fatto per finire laggiù non è scritto da nessuna parte.',
@@ -2388,6 +2495,7 @@ export const summitWar: OnePieceSaga = {
     },
     'avalo-pizarro': {
       relationships: summitWarRelationships['avalo-pizarro'],
+      chronicle: summitWarChronicles['avalo-pizarro'],
       role: BLACKBEARD_ROLE,
       log: {
         it: 'A Marineford sale sul patibolo insieme a Barbanera, uno dei criminali più feroci, la cui esistenza è stata cancellata per la loro crudeltà. La Marina lo riconosce e lo chiama per nome: il Re Corrotto. Che cosa abbia fatto per meritarsi quel nome non viene detto.',
@@ -2465,6 +2573,7 @@ export const summitWar: OnePieceSaga = {
     },
     'jozu': {
       relationships: summitWarRelationships.jozu,
+      chronicle: summitWarChronicles.jozu,
       role: {
         it: 'Comandante della terza divisione',
         en: 'Third division commander',
@@ -2499,20 +2608,21 @@ export const summitWar: OnePieceSaga = {
     },
     'vista': {
       relationships: summitWarRelationships.vista,
+      chronicle: summitWarChronicles.vista,
       role: [
         {
-          episode: 461,
+          episode: 462,
+          chapter: 561,
           value: {
             it: 'Comandante dei Pirati di Barbabianca',
             en: 'Whitebeard Pirates commander',
           },
         },
-        // Ch 561: captioned the fifth division's commander, a caption no
-        // episode summary gives the anime.
+        // Ch 561: captioned the fifth division's commander. The anime says it
+        // at 462 (Tashigi), so both media have it by 470.
         {
           episode: 470,
           chapter: 561,
-          source: 'chapter',
           value: {
             it: 'Comandante della quinta divisione',
             en: 'Fifth division commander',
@@ -2523,21 +2633,20 @@ export const summitWar: OnePieceSaga = {
         it: 'Combatte con due spade e i baffi arricciati, e si muove come se fosse a un ballo invece che in battaglia. Nella baia tiene la prima linea davanti alla nave del vecchio, e nessuno la passa. Fra i comandanti è quello che alza meno la voce e che sorride di più.',
         en: 'He fights with two swords and curled moustaches, and moves as though he were at a ball rather than a battle. In the bay he holds the front line before the old man’s ship, and nobody gets past it. Of all the commanders he raises his voice least and smiles most.',
       },
-      status: [{ episode: 461, value: 'alive' }],
+      status: [{ episode: 462, chapter: 561, value: 'alive' }],
       affiliation: [
         {
-          episode: 461,
+          episode: 462,
+          chapter: 561,
           value: {
             it: 'Pirati di Barbabianca, comandante di divisione',
             en: 'Whitebeard Pirates, division commander',
           },
         },
-        // Ch 561: captioned the fifth division's commander (manga only, as
-        // the role step).
+        // Ch 561: captioned the fifth division's commander, as the role step.
         {
           episode: 470,
           chapter: 561,
-          source: 'chapter',
           value: {
             it: 'Pirati di Barbabianca, comandante della quinta divisione',
             en: 'Whitebeard Pirates, fifth division commander',
@@ -2545,11 +2654,16 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 461, value: { it: 'Spada Fiorita', en: 'Flower Sword' } },
+        {
+          episode: 462,
+          chapter: 561,
+          value: { it: 'Spada Fiorita', en: 'Flower Sword' },
+        },
       ],
     },
     'squard': {
       relationships: summitWarRelationships.squard,
+      chronicle: summitWarChronicles.squard,
       role: {
         it: 'Capitano alleato di Barbabianca',
         en: 'Captain allied to Whitebeard',
@@ -2613,6 +2727,7 @@ export const summitWar: OnePieceSaga = {
     },
     'tsuru': {
       relationships: summitWarRelationships.tsuru,
+      chronicle: summitWarChronicles.tsuru,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'Al quartier generale della Marina, prima dell’esecuzione, dice a Garp che non è colpa sua, e lui le risponde che in momenti così le donne sanno essere dolci. Quando la flotta alleata di Barbabianca esce dalla nebbia e di lui non c’è traccia, dice che forse hanno sbagliato schieramento.',
@@ -2642,6 +2757,7 @@ export const summitWar: OnePieceSaga = {
     },
     'momonga': {
       relationships: summitWarRelationships.momonga,
+      chronicle: summitWarChronicles.momonga,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'Sbarca su un’isola dove agli uomini è vietato mettere piede, con l’ordine di consegnare una convocazione all’imperatrice e nessuna voglia di discutere. Tiene gli occhi bassi per tutto il tempo, e quando lo sguardo di lei lo raggiunge si conficca una lama nella gamba per non cedere. Aspetta la risposta e riparte senza aggiungere altro.',
@@ -3062,6 +3178,7 @@ export const summitWar: OnePieceSaga = {
     },
     'lacroix': {
       relationships: summitWarRelationships.lacroix,
+      chronicle: summitWarChronicles.lacroix,
       role: {
         it: 'Viceammiraglio della squadra dei giganti',
         en: 'Giant Squad vice admiral',
@@ -3107,6 +3224,7 @@ export const summitWar: OnePieceSaga = {
     },
     'atmos': {
       relationships: summitWarRelationships.atmos,
+      chronicle: summitWarChronicles.atmos,
       role: {
         it: 'Comandante della tredicesima divisione',
         en: 'Thirteenth division commander',
@@ -3131,6 +3249,7 @@ export const summitWar: OnePieceSaga = {
     },
     'blenheim': {
       relationships: summitWarRelationships.blenheim,
+      chronicle: summitWarChronicles.blenheim,
       role: {
         it: 'Comandante dei Pirati di Barbabianca',
         en: 'Whitebeard Pirates commander',
@@ -3267,13 +3386,14 @@ export const summitWar: OnePieceSaga = {
     },
     'kong': {
       relationships: summitWarRelationships.kong,
+      chronicle: summitWarChronicles.kong,
       role: {
         it: 'Comandante in capo del Governo Mondiale',
         en: 'Commander-in-chief of the World Government',
       },
       log: {
-        it: 'Riceve Sengoku a Mary Geoise, dove il grand’ammiraglio arriva tre settimane dopo la guerra con le dimissioni in mano. Garp se n’è già andato allo stesso modo, e lui non nasconde la delusione di perdere insieme due uomini che servono dai tempi di Roger. Li lascia andare a patto che nomi e gradi restino negli archivi, perché alla Marina servono ancora.',
-        en: 'He receives Sengoku at Mary Geoise, where the fleet admiral arrives three weeks after the war with his resignation in hand. Garp has already gone the same way, and he does not hide his disappointment at losing, together, two men who have served since Roger’s day. He lets them go on condition that their names and ranks stay on the records, because the Marines still need them.',
+        it: 'Riceve Sengoku tre settimane dopo la guerra, quando il grand’ammiraglio si presenta da lui con le dimissioni in mano. Garp se n’è già andato allo stesso modo, e lui non nasconde la delusione di perdere insieme due uomini che servono dai tempi di Roger. Li lascia andare a patto che nomi e gradi restino negli archivi, perché alla Marina servono ancora.',
+        en: 'He receives Sengoku three weeks after the war, when the fleet admiral comes to him with his resignation in hand. Garp has already gone the same way, and he does not hide his disappointment at losing, together, two men who have served since Roger’s day. He lets them go on condition that their names and ranks stay on the records, because the Marines still need them.',
       },
       status: [{ episode: 511, value: 'alive' }],
       affiliation: [

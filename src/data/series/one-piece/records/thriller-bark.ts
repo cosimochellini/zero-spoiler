@@ -88,6 +88,8 @@ export const thrillerBark: OnePieceSaga = {
       // Named at 343, by the old man in the forest and in the title.
       nameSaidAt: 343,
       name: { it: 'Gekko Moria', en: 'Gecko Moria' },
+      // The Gecko Islands, Usopp’s home.
+      shortNames: { drop: ['Gecko'] },
       summary: {
         it: 'Il padrone di Thriller Bark, un gigante pallido con due corna e una fila di punti di sutura lungo il viso, che stacca le ombre alle persone con un paio di forbici e le mette dentro i morti.',
         en: 'The master of Thriller Bark, a pale giant with two horns and a row of stitches down his face, who cuts people’s shadows off with a pair of scissors and puts them into the dead.',
@@ -283,6 +285,8 @@ export const thrillerBark: OnePieceSaga = {
       revealedAtEpisode: 370,
       revealedAtChapter: 475,
       name: { it: 'Fratelli Risky', en: 'Risky Brothers' },
+      // Ordinary words (the Nyaban Brothers).
+      shortNames: { drop: ['Brothers', 'Fratelli'] },
       summary: {
         it: 'Due pirati, uno basso e mascherato e uno alto e allampanato, che vivono da tre anni senza ombra nella foresta di Thriller Bark e intanto collezionano quelle degli altri.',
         en: 'Two pirates, one short and masked and one tall and lanky, who have lived three years without their shadows in the forest of Thriller Bark, collecting other people’s in the meantime.',
@@ -485,6 +489,7 @@ export const thrillerBark: OnePieceSaga = {
       bounty: [{ episode: 917, value: 320_000_000 }],
     },
     'absalom': {
+      chronicle: thrillerBarkChronicles.absalom,
       relationships: thrillerBarkRelationships.absalom,
       role: { it: 'Generale degli zombie', en: 'General of the zombies' },
       log: {
@@ -515,6 +520,7 @@ export const thrillerBark: OnePieceSaga = {
       ],
     },
     'hogback': {
+      chronicle: thrillerBarkChronicles.hogback,
       relationships: thrillerBarkRelationships.hogback,
       role: { it: 'Chirurgo', en: 'Surgeon' },
       log: {
@@ -585,6 +591,7 @@ export const thrillerBark: OnePieceSaga = {
       ],
     },
     'oars': {
+      chronicle: thrillerBarkChronicles.oars,
       relationships: thrillerBarkRelationships.oars,
       role: { it: 'Zombie speciale', en: 'Special zombie' },
       log: {

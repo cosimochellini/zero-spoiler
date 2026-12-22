@@ -127,6 +127,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 588,
       revealedAtChapter: 663,
       name: { it: 'Caesar Clown', en: 'Caesar Clown' },
+      // Buggy the Clown.
+      shortNames: { drop: ['Clown'] },
       summary: {
         it: 'Uno scienziato fatto di gas, padrone di un laboratorio su un’isola vietata, che Smoker riconosce come un ex collega di Vegapunk.',
         en: 'A scientist made of gas, master of a laboratory on a forbidden island, whom Smoker names as a former colleague of Vegapunk.',
@@ -228,6 +230,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 634,
       revealedAtChapter: 706,
       name: { it: 'Issho', en: 'Issho' },
+      // His admiral’s name.
+      shortNames: { add: ['Fujitora'] },
       summary: {
         it: 'Un cieco in serie vincente alla roulette che, quando gli uomini della casa lo imbrogliano, li schiaccia sotto un peso improvviso. Poi si scopre che è un ammiraglio della Marina.',
         en: 'A blind man on a winning streak at roulette who, when the house’s men cheat him, crushes them under a sudden weight. He turns out to be a Marine admiral.',
@@ -334,6 +338,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 636,
       revealedAtChapter: 708,
       name: { it: 'Blue Gilly', en: 'Blue Gilly' },
+      // An ordinary word (the East Blue).
+      shortNames: { drop: ['Blue'] },
       summary: {
         it: 'Un combattente dalle gambe lunghissime che nel colosseo usa soltanto i calci, e si muove più in alto della testa degli avversari.',
         en: 'A fighter with enormously long legs who uses nothing but kicks in the colosseum, moving above the heads of his opponents.',
@@ -466,6 +472,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 635,
       revealedAtChapter: 711,
       name: { it: 'Senor Pink', en: 'Señor Pink' },
+      // An ordinary word (pink snow).
+      shortNames: { drop: ['Pink'] },
       summary: {
         it: 'Un omone della famiglia Donquijote con la cuffietta da neonato, gli occhiali da sole, il bavaglino e il ciuccio in bocca, che la famiglia schiera nel torneo del colosseo.',
         en: 'A big man of the Donquixote family in a baby’s bonnet, sunglasses and a bib, with a dummy in his mouth, whom the family puts forward for the colosseum tournament.',
@@ -792,6 +800,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 636,
       revealedAtChapter: 707,
       name: { it: 'Tank Lepanto', en: 'Tank Lepanto' },
+      // Capone Bege’s Fire Tank Pirates.
+      shortNames: { drop: ['Tank'] },
       summary: {
         it: 'Un omone con la barba a punta e due gambe cortissime, che comanda l’esercito di Dressrosa e nel torneo del colosseo combatte per chi lo paga.',
         en: 'A huge man with a pointed beard on legs far too short for him, who commands the army of Dressrosa and fights in the colosseum tournament for whoever pays him.',
@@ -923,6 +933,7 @@ export const dressrosa: OnePieceSaga = {
   dossiers: {
     'koala': {
       relationships: dressrosaRelationships.koala,
+      chronicle: dressrosaChronicles.koala,
       role: [
         {
           episode: 541,
@@ -986,6 +997,7 @@ export const dressrosa: OnePieceSaga = {
     // not been given; the line comes back when the story gives it.
     'kinemon': {
       relationships: dressrosaRelationships.kinemon,
+      chronicle: dressrosaChronicles.kinemon,
       role: { it: 'Samurai di Wano', en: 'Samurai of Wano' },
       log: {
         it: 'È stato tagliato in tre, e la testa, il busto e le gambe finiscono in angoli diversi dell’isola. Non sopporta i pirati e glielo dice in faccia, poi si inginocchia per ringraziare chi gli riporta il busto. Con la spada taglia anche le fiamme, ed è venuto sull’isola per suo figlio, senza il quale non intende ripartire.',
@@ -1000,8 +1012,11 @@ export const dressrosa: OnePieceSaga = {
             en: 'Samurai of Wano, in search of his son',
           },
         },
+        // Orochi's ghost story names the Nine Red Scabbards in chapter 932,
+        // episode 927.
         {
           episode: 927,
+          chapter: 932,
           value: { it: 'Nove Foderi Rossi', en: 'Nine Red Scabbards' },
         },
       ],
@@ -1047,6 +1062,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'caesar-clown': {
       relationships: dressrosaRelationships['caesar-clown'],
+      chronicle: dressrosaChronicles['caesar-clown'],
       role: { it: 'Scienziato di Punk Hazard', en: 'Scientist of Punk Hazard' },
       log: {
         it: 'I suoi uomini lo chiamano Maestro, e lui dà gli ordini dal laboratorio sotto forma di gas. Quando i marine della G-5 si fanno strada fino all’isola, fa nascondere le navi ormeggiate davanti e si rifiuta di farsi vedere. Smoker trova le lettere CC su una nave nascosta accanto al laboratorio e fa il suo nome: uno scienziato che un tempo lavorava con Vegapunk.',
@@ -1085,6 +1101,17 @@ export const dressrosa: OnePieceSaga = {
           factions: ['independent'],
           value: { it: 'Ostaggio di Law', en: 'Law’s hostage' },
         },
+        // Chapter 813, episode 764: Sanji leaves him chained inside Bege's
+        // body, and Bege leaves Zou with them both.
+        {
+          episode: 764,
+          chapter: 813,
+          factions: ['independent'],
+          value: {
+            it: 'Prigioniero di Capone Bege',
+            en: 'Capone Bege’s prisoner',
+          },
+        },
         {
           episode: 795,
           factions: ['independent'],
@@ -1097,6 +1124,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'monet': {
       relationships: dressrosaRelationships.monet,
+      chronicle: dressrosaChronicles.monet,
       role: [
         {
           episode: 587,
@@ -1148,6 +1176,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'vergo': {
       relationships: dressrosaRelationships.vergo,
+      chronicle: dressrosaChronicles.vergo,
       role: [
         {
           episode: 598,
@@ -1195,6 +1224,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'momonosuke': {
       relationships: dressrosaRelationships.momonosuke,
+      chronicle: dressrosaChronicles.momonosuke,
       role: [
         {
           episode: 609,
@@ -1235,8 +1265,11 @@ export const dressrosa: OnePieceSaga = {
         { episode: 998, chapter: 988, value: 'alive' },
       ],
       affiliation: [
+        // Momonosuke grieves his petrified father on the cart in chapter 694,
+        // episode 620.
         {
           episode: 620,
+          chapter: 694,
           factions: ['independent'],
           value: {
             it: 'Figlio di Kin’emon, a sentir lui',
@@ -1335,12 +1368,20 @@ export const dressrosa: OnePieceSaga = {
     },
     'rebecca': {
       relationships: dressrosaRelationships.rebecca,
+      chronicle: dressrosaChronicles.rebecca,
       role: { it: 'Gladiatrice del colosseo', en: 'Colosseum gladiator' },
       log: {
         it: 'Nel colosseo non ha mai perso un incontro, e altri due combattenti la prendono in giro dicendo che tutti aspettano di vederla battuta. Ringrazia il nuovo arrivato che ha messo al tappeto Spartan, un gladiatore che l’ha tormentata per anni, e gli racconta della statua di un campione che nel paese nessuno ricorda. Questo torneo sarà il suo ultimo, dice: vuole vincere il Frutto Foco Foco e uccidere Do Flamingo.',
         en: 'She has never lost a match in the colosseum, and two other fighters tease her that everyone is waiting to see her beaten. She thanks the newcomer who knocked out Spartan, a gladiator who bullied her for years, and tells him about the statue of a champion nobody in the country remembers. This tournament will be her last, she says: she means to win the Flame-Flame Fruit and kill Doflamingo.',
       },
-      status: [{ episode: 634, value: 'alive' }],
+      status: [
+        { episode: 634, value: 'alive' },
+        // A convict gladiator, locked in the colosseum, in chapter 720
+        // (episode 650); free once the ring falls into the port in chapter 744
+        // (episode 679) (#2135).
+        { episode: 650, chapter: 720, value: 'imprisoned' },
+        { episode: 679, chapter: 744, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 634,
@@ -1383,24 +1424,35 @@ export const dressrosa: OnePieceSaga = {
     },
     'issho': {
       relationships: dressrosaRelationships.issho,
+      chronicle: dressrosaChronicles.issho,
       role: { it: 'Ammiraglio della Marina', en: 'Marine admiral' },
       log: {
         it: 'Al tavolo della roulette i croupier continuano a dire nero e lui continua a perdere, perché non può vedere la ruota. Quando i loro uomini gli si rivoltano contro chiede a un ragazzo di spostarsi, li schiaccia sotto un peso che lascia un buco nel pavimento, dice che certe brutture è meglio non vederle e si offre di pagare i danni. Più tardi un aiutante gli porge il mantello, e lui chiede navi e medici e vuole contare prima le persone da proteggere che i nemici.',
         en: 'At the roulette table the croupiers keep calling black and he keeps losing, because he cannot see the wheel. When their men turn on him he asks a young man to step aside, crushes them under a weight that leaves a hole in the floor, says some ugly things are better unseen and offers to pay for the repairs. Later an aide hands him his coat, and he asks for ships and medics and wants to count the people he has to protect before the enemy.',
       },
       status: [{ episode: 634, value: 'alive' }],
+      // Chapter 705 shows him put on his admiral's coat as Fujitora, before
+      // his record's chapter: both steps sit at the record pair (#2135).
       affiliation: [
         {
           episode: 634,
+          chapter: 706,
           factions: ['marines'],
           value: { it: 'Marina, ammiraglio', en: 'Marines, admiral' },
         },
       ],
-      epithet: [{ episode: 634, value: { it: 'Fujitora', en: 'Fujitora' } }],
+      epithet: [
+        {
+          episode: 634,
+          chapter: 706,
+          value: { it: 'Fujitora', en: 'Fujitora' },
+        },
+      ],
       devilFruit: [{ episode: 634, value: ['press-press-fruit'] }],
     },
     'bartolomeo': {
       relationships: dressrosaRelationships.bartolomeo,
+      chronicle: dressrosaChronicles.bartolomeo,
       role: { it: 'Capitano pirata', en: 'Pirate captain' },
       log: {
         it: 'Nel colosseo un viceammiraglio sotto copertura mette fuori combattimento Gambia, uno dei suoi uomini, e Bartolomeo lo stende a sua volta. Quando entra nel ring per il blocco B, l’annunciatore racconta che ha infilzato dei pirati e ha diffuso il video, che ha attaccato dei civili innocenti e che è primo nella classifica dei pirati che la gente vorrebbe veder sparire. Lui alza le braccia e manda tutti all’inferno.',
@@ -1432,6 +1484,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'riku-doldo-iii': {
       relationships: dressrosaRelationships['riku-doldo-iii'],
+      chronicle: dressrosaChronicles['riku-doldo-iii'],
       role: [
         {
           episode: 659,
@@ -1457,6 +1510,10 @@ export const dressrosa: OnePieceSaga = {
         // Episode 679 adapts chapter 744, where Kyros takes the chains off him
         // in the palace.
         { episode: 679, chapter: 744, value: 'alive' },
+        // The townspeople tie him up on the old palace plateau in chapter 758
+        // (episode 697) and release him in chapter 760 (episode 699) (#2135).
+        { episode: 697, chapter: 758, value: 'captured' },
+        { episode: 699, chapter: 760, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1486,6 +1543,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'trebol': {
       relationships: dressrosaRelationships.trebol,
+      chronicle: dressrosaChronicles.trebol,
       role: DONQUIXOTE_MEMBER_ROLE,
       log: {
         it: 'Non si stacca mai dal fianco del suo capo e lo asseconda in tutto, con una risata che somiglia a un raschio. Il suo corpo produce un muco che invischia chiunque lo tocchi e che indurisce fino a diventare una gabbia. Agli altri della famiglia parla come un vecchio zio, e non è chiaro quanto di quella bonarietà sia recitato.',
@@ -1517,6 +1575,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'cavendish': {
       relationships: dressrosaRelationships.cavendish,
+      chronicle: dressrosaChronicles.cavendish,
       role: {
         it: 'Pirata iscritto al torneo del colosseo',
         en: 'Pirate in the colosseum tournament',
@@ -1837,6 +1896,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'bastille': {
       relationships: dressrosaRelationships.bastille,
+      chronicle: dressrosaChronicles.bastille,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'Aspetta fuori dal Colosseo Corrida con una folla di marine, pronto ad arrestare i criminali man mano che escono, ma centinaia di combattenti hanno perso nei blocchi A e B e nessuno è uscito. È furioso con il viceammiraglio Maynard, che si è infiltrato fra i combattenti di testa sua e da allora non si è più fatto sentire, e comincia a sospettare che dentro stia succedendo qualcosa.',
@@ -1860,6 +1920,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'maynard': {
       relationships: dressrosaRelationships.maynard,
+      chronicle: dressrosaChronicles.maynard,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
         it: 'È un istruttore della Marina noto per aver messo in riga generazioni di reclute, e ha la fama di non perdere mai di vista una preda. Si mescola ai gladiatori e studia i favoriti del torneo uno per uno. Quello che vede nell’arena lo preoccupa più di quanto si aspettasse, e non riesce a farlo sapere a nessuno.',
@@ -1867,15 +1928,12 @@ export const dressrosa: OnePieceSaga = {
       },
       status: [{ episode: 634, value: 'alive' }],
       affiliation: [
+        // Chapter 705 and episode 634 name him a vice admiral undercover
+        // among the fighters, before his record's chapter: the step sits at
+        // the record pair (#2135). It was a step of its own at 647.
         {
           episode: 634,
-          value: {
-            it: 'Marina, viceammiraglio, nel colosseo',
-            en: 'Marines, vice admiral, in the colosseum',
-          },
-        },
-        {
-          episode: 647,
+          chapter: 708,
           value: {
             it: 'Marina, viceammiraglio, sotto copertura nel colosseo',
             en: 'Marines, vice admiral, undercover in the colosseum',
@@ -1921,6 +1979,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'viola': {
       relationships: dressrosaRelationships.viola,
+      chronicle: dressrosaChronicles.viola,
       role: [
         {
           episode: 640,
@@ -1949,7 +2008,14 @@ export const dressrosa: OnePieceSaga = {
         it: 'Balla per la famiglia che comanda l’isola e riferisce tutto quello che i suoi occhi trovano. Con lo sguardo entra anche nei pensieri di chi ha davanti e ne legge le intenzioni. Obbedisce senza discutere, ma c’è qualcosa nel modo in cui parla del re che non somiglia alla fedeltà.',
         en: 'She dances for the family that runs the island and reports whatever her eyes find. Her gaze goes into the thoughts of the person in front of her and reads what they mean to do. She obeys without argument, though something in the way she speaks of the king does not sound like loyalty.',
       },
-      status: [{ episode: 640, value: 'alive' }],
+      status: [
+        { episode: 640, value: 'alive' },
+        // Doflamingo binds her in strings in chapter 789 (episode 731), and
+        // Law swaps her out of them in the same chapter (episode 732), as
+        // owner ruling #1554 files a hold in a fight (#2135).
+        { episode: 731, chapter: 789, value: 'captured' },
+        { episode: 732, chapter: 789, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 640,
@@ -1989,6 +2055,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'sugar': {
       relationships: dressrosaRelationships.sugar,
+      chronicle: dressrosaChronicles.sugar,
       role: DONQUIXOTE_MEMBER_ROLE,
       log: {
         it: 'Siede accanto a Do Flamingo fuori dal palazzo e mangia acini d’uva dalle dita mentre Baby 5 lo attacca. Quando lui lascia il palazzo, va a cercarlo e dice a Lao G che la sua stanza è vuota e la finestra spalancata.',
@@ -2019,6 +2086,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'diamante': {
       relationships: dressrosaRelationships.diamante,
+      chronicle: dressrosaChronicles.diamante,
       role: DONQUIXOTE_MEMBER_ROLE,
       log: {
         it: 'Do Flamingo gli lascia in custodia il frutto del diavolo che è il premio del torneo del colosseo. Quando il torneo va in onda, l’annunciatore lo presenta per ultimo, dopo altri quattro membri della famiglia, come l’eroe del colosseo.',
@@ -2061,6 +2129,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'pica': {
       relationships: dressrosaRelationships.pica,
+      chronicle: dressrosaChronicles.pica,
       role: DONQUIXOTE_MEMBER_ROLE,
       log: {
         it: 'Siede a palazzo con Diamante e Trebol mentre Do Flamingo affida a Diamante il premio del colosseo. I seggi dei membri più vicini della famiglia sono segnati con i semi delle carte, e il suo è quello di picche. Resta nell’ombra e non dice niente.',
@@ -2322,6 +2391,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'kyros': {
       relationships: dressrosaRelationships.kyros,
+      chronicle: dressrosaChronicles.kyros,
       role: [
         {
           episode: 675,
@@ -2519,6 +2589,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'donquixote-rosinante': {
       relationships: dressrosaRelationships['donquixote-rosinante'],
+      chronicle: dressrosaChronicles['donquixote-rosinante'],
       role: {
         it: 'Corazon dei Pirati di Donquijote',
         en: 'Corazon of the Donquixote Pirates',

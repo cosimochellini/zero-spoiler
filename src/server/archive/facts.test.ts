@@ -377,6 +377,22 @@ describe('the facts a bookmark reaches', () => {
       ],
     },
     {
+      // Frozen at Ohara (ch. 397); Robin learns he lived (ch. 1066).
+      id: 'jaguar-d-saul',
+      episodes: [
+        [277, 'alive'],
+        [278, 'presumed-dead'],
+        [1096, 'presumed-dead'],
+        [1097, 'alive'],
+      ],
+      chapters: [
+        [396, 'alive'],
+        [397, 'presumed-dead'],
+        [1065, 'presumed-dead'],
+        [1066, 'alive'],
+      ],
+    },
+    {
       id: 'jean-bart',
       episodes: [
         [1114, 'alive'],
@@ -455,6 +471,24 @@ describe('the facts a bookmark reaches', () => {
         expect(factsOf(wyper, readerFor(bookmark, locale))).toMatchObject({
           origin,
         })
+      }
+    },
+  )
+
+  it.each(['en', 'it'] as const)(
+    'says Karoo is from Alabasta only from episode 113 and chapter 183 (%s)',
+    (locale) => {
+      // #2243: "Captain Karoo" of Alabasta's duck squad, ch 183 p. 13, ep 113.
+      const karoo = onFile('karoo')
+      const marks = [
+        [{ mode: 'episode', episode: 112 }, undefined],
+        [{ mode: 'episode', episode: 113 }, 'Alabasta'],
+        [{ mode: 'chapter', chapter: 182 }, undefined],
+        [{ mode: 'chapter', chapter: 183 }, 'Alabasta'],
+      ] as const
+
+      for (const [bookmark, origin] of marks) {
+        expect(factsOf(karoo, readerFor(bookmark, locale)).origin).toBe(origin)
       }
     },
   )

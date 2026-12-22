@@ -273,6 +273,7 @@ export function laterNameOf(entity: Entity): Entity | undefined {
   // The name facts describe the record's own name, not this one.
   delete alias.commonWord
   delete alias.nameSaidAt
+  delete alias.shortNames
 
   return alias
 }

@@ -444,11 +444,21 @@ const BUGGY_JOLLY_ROGER: Stroke[] = [
   { d: circle(0, 2, 4.6), role: 'accent' },
 ]
 
-/** The two houses either side of the pub, and the street they stand on. */
+// The same street frames the pub before and after the blast.
 const ORANGE_TOWN_STREET: Stroke[] = [
-  { d: house(6, 22, 118, 104) },
-  { d: house(126, 26, 114, 98) },
-  { d: 'M0 150 H160', role: 'ambient' },
+  {
+    d: 'M7 155 V126 H26 V155 M4 126 L17 108 L29 126 M134 155 V113 H153 V155 M131 113 L144 95 L156 113 M17 140 V155 M144 126 v8',
+  },
+  { d: 'M4 155 H156 M24 169 H53 M76 169 H135', role: 'ambient' },
+]
+
+// Keep the clown nose large enough to read on the narrow arc tiles.
+const PUB_FLAG: Stroke[] = [
+  { d: 'M0 0 Q23 -8 48 0 T94 0 Q84 28 94 63 Q71 71 48 63 T0 63 Z' },
+  {
+    d: 'M34 41 C17 28 29 10 46 10 C63 10 75 28 58 41 V52 H34 Z M34 19 l5 5 M58 19 l-5 5 M16 14 l10 7 M67 41 l10 8 M16 48 l10 -8 M67 22 l10 -8',
+  },
+  { d: circle(46, 34, 8), role: 'accent' },
 ]
 
 // The hull side on, bow to the left: the keel line rising to the raised
@@ -606,23 +616,24 @@ const arlongJollyRoger = (by: string): Stroke[] =>
     by,
   )
 
-/**
- * The top two floors of Arlong Park's tower in 3/4: the front and the far
- * face, the pointed roof, the far face hatched, the floor below, and the Jolly
- * Roger painted at the top. Whole on the tower, or toppled off it.
- */
+// The sweeping eaves and saw shark stay together when the tower falls.
 const ARLONG_TOWER_TOP: Stroke[] = [
-  { d: 'M54 76 V40 H100 V76 M100 40 L116 34 V70' },
-  { d: 'M50 40 H102 L118 34 M50 40 L86 10 L118 34 M86 10 L102 40' },
-  { d: 'M103 50 l10 -4 M103 62 l10 -4', role: 'ambient' },
-  { d: 'M54 76 H100 L116 70', role: 'soft' },
-  ...arlongJollyRoger('translate(77 59) scale(0.6)'),
+  {
+    d: 'M34 47 Q64 43 80 13 Q96 43 126 47 Q116 56 80 56 Q44 56 34 47 Z M80 13 V5',
+  },
+  { d: 'M45 52 V104 H115 V52 M36 99 Q45 105 53 104 M107 104 Q115 105 124 99' },
+  {
+    d: 'M55 77 L76 76 Q82 65 93 71 L105 65 L101 78 L106 90 L93 85 L85 94 L83 85 L74 83 M62 77 l-2 6 M70 77 l-2 6 M81 71 l4 -8',
+    role: 'accent',
+  },
 ]
 
-/** The sea gate in the shore wall, the shore and the sea. */
 const ARLONG_PARK_SHORE: Stroke[] = [
-  { d: 'M68 150 V134 a12 12 0 0 1 24 0 V150' },
-  { d: 'M0 150 H160', role: 'ambient' },
+  {
+    d: 'M10 154 V124 H50 V114 H110 V124 H150 V154 M10 124 v-10 h13 v10 M137 124 v-10 h13 v10',
+  },
+  { d: 'M62 154 V144 a18 18 0 0 1 36 0 V154 M26 138 h9 M125 138 h9' },
+  { d: 'M4 154 H156', role: 'ambient' },
   ...SEA.slice(1),
 ]
 
@@ -668,33 +679,29 @@ export const eastBlueArt = {
     ...SEA.slice(1),
   ],
 
-  // The barrel Luffy floats in, adrift and tipped in a swell: the lid seen round
-  // with its rim, the bulging staves, two hoops and the far side hatched, the
-  // water closing round it where it sits low. Episode 1, chapter 2.
+  // The drifting barrel (episode 1, chapter 2), caught in a breaking swell.
   'romance-dawn': [
     ...moved(
       [
-        { d: ellipse(80, 66, 28, 10) },
-        { d: ellipse(80, 66, 23, 7.5), role: 'soft' },
-        { d: 'M52 66 Q42 98 50.5 123.8' },
-        { d: 'M108 66 Q118 100 109.4 137.8' },
+        { d: ellipse(80, 54, 39, 14) },
+        { d: 'M55 54 Q74 44 103 53', role: 'ambient' },
+        { d: 'M41 54 Q29 97 41 129 M119 54 Q131 98 119 141' },
+        { d: 'M58 66 Q51 103 59 132 M80 68 V141 M102 66 Q109 106 101 142' },
         {
-          d: 'M48.5 84 Q80 98 111.5 84 M48 116 Q80 130 112 116',
+          d: 'M37 78 Q80 106 123 78 M36 89 Q80 118 124 89 M37 116 Q80 145 123 116 M39 127 Q80 155 121 127',
           role: 'accent',
         },
-        {
-          d: 'M66 77 Q62 104 64.5 127.3 M94 77 Q98 106 96 134.3 M80 78 V130.8',
-          role: 'soft',
-        },
-        { d: 'M102 94 l8 -6 M102 106 l10 -7 M103 126 l8 -6', role: 'ambient' },
       ],
-      'translate(0 10) rotate(-14 80 104)',
+      'rotate(-17 80 100)',
     ),
     {
-      d: 'M10 144 Q32 132 56 140 Q86 148 117 140 Q134 132 152 142',
+      d: 'M7 138 Q26 121 48 137 Q74 158 115 136 Q134 126 153 137 M18 108 l8 7 M136 100 l7 -10 M142 114 l10 -3',
       role: 'ambient',
     },
-    ...SEA,
+    {
+      d: 'M4 159 C28 140 46 169 73 161 S116 142 142 158 M26 173 Q39 169 56 176 T99 173 M118 170 h17',
+      role: 'ambient',
+    },
   ],
 
   // The straw hat in 3/4: the brim with the thickness of its rim along the
@@ -1091,26 +1098,14 @@ export const eastBlueArt = {
     { d: 'M70 158 l3 -6 l4 2 l-2 4 z M80 150 l6 -1 l-2 4 z', role: 'soft' },
     { d: 'M-4 172 H52 M112 172 H164', role: 'ambient', dashed: true },
   ],
-  // The Drinker Pub on Orange Town's main street, the Buggy Pirates' hangout,
-  // with their flag flying over it: the front, the side wall turning away,
-  // the flat roof they sit on, and a lower house either side. Chapter 9,
-  // episode 5. Blown apart at 7, in `eastBlueRedrawn`.
+  // The flag over the Drinker Pub (episode 5, chapter 9).
   'orange-town-arc': [
     ...ORANGE_TOWN_STREET,
-    { d: 'M36 150 V84 H98 V150' },
-    { d: 'M98 84 L116 76 V142 L98 150' },
+    { d: 'M36 155 V99 H124 V155 M32 99 V89 H128 V99 H32 M47 89 V12' },
     {
-      d: 'M102 96 l10 -4 M102 108 l10 -4 M102 120 l10 -4 M102 132 l10 -4',
-      role: 'ambient',
+      d: 'M67 155 V132 a13 13 0 0 1 26 0 V155 M48 113 h9 v15 h-9 Z M103 113 h9 v15 h-9 Z',
     },
-    { d: 'M36 84 L54 76 H116' },
-    {
-      d: 'M58 150 V124 H76 V150 M44 96 h12 v12 h-12z M78 96 h12 v12 h-12z',
-      role: 'soft',
-    },
-    { d: 'M80 80 V16' },
-    { d: 'M80 18 Q96 14 112 18 T140 18 V52 Q124 48 110 52 T80 52' },
-    ...moved(BUGGY_JOLLY_ROGER, 'translate(110 35) scale(0.6)'),
+    ...moved(PUB_FLAG, 'translate(47 17)'),
   ],
   // His huge cannon front on, the bore dark and hatched, with a Buggy Ball
   // set down at its mouth carrying the crew's Jolly Roger, its red nose the
@@ -1299,27 +1294,24 @@ export const eastBlueArt = {
     { d: 'M123 164 L152 163', role: 'soft' },
     shadow(80, 188, 62),
   ],
-  // An island seen from the sea, wooded over two rises with its far flank in
-  // shade, a line of trees along the shore, and the small sailboat coming in.
-  // Chapter 22 lands on an island of forest and episode 9 on the Gecko
-  // Islands, so it is neither in particular.
+  // A sail approaching the wooded headlands (episode 9, chapter 22).
   'syrup-village-arc': [
     {
-      d: 'M12 147.3 Q13.1 140.7 19.5 142.6 Q19.4 134.8 27 133.4 Q26.3 124 34.5 119.4 Q33.7 109.4 42 103.6 Q41.5 95.1 49.5 91.9 Q51.8 85.9 57 89.6 Q64.4 90.1 64.5 97.5 Q72.6 102.1 72 111.4 Q80.1 115.9 79.5 125.2 Q78.8 115.5 87 110.2 Q86.1 98.6 94.5 90.6 Q93.6 79.6 102 72.3 Q101.8 64.4 109.5 62.5 Q115.3 59.6 117 65.8 Q125.2 71.2 124.5 81.1 Q133 89.9 132 102.1 Q140.4 110.2 139.5 121.8 Q147.7 126.5 147 135.9 Q152 142 154 150',
+      d: 'M7 117 Q7 98 20 94 Q15 75 32 70 Q37 46 54 57 Q69 55 69 75 M75 91 Q76 71 91 67 Q86 49 103 46 Q115 20 131 44 Q146 47 141 69 Q157 77 151 100 M83 112 Q90 94 105 99 Q113 79 127 92 Q143 87 154 106',
       role: 'accent',
     },
     {
-      d: 'M40 140 Q44.5 129.8 49 136 Q53.5 128 58 135 Q62.5 124.5 67 131.5 Q71.5 122 76 128 Q80.5 120 85 129 Q89.5 122 94 131 Q98.5 124 103 130 Q107.5 120 112 127 Q116.5 119 121 126 Q125.5 120 130 128 Q134 124 136 134',
-      role: 'soft',
-    },
-    {
-      d: 'M128 92 l7 -4 M132 104 l8 -5 M136 116 l8 -5 M140 128 l8 -5 M143 140 l7 -4',
+      d: 'M82 124 Q119 114 154 117 L141 142 H99 M107 133 l6 -11 M126 132 l6 -13 M5 130 H18',
       role: 'ambient',
     },
-    { d: 'M4 150 H156', role: 'ambient' },
-    { d: 'M18 170 H50 L45 177 H24 Z' },
-    { d: 'M34 170 V134 M34 136 C44 146 48 158 50 166 H34' },
-    ...SEA.slice(1),
+    {
+      d: 'M46 76 V149 M46 79 l18 6 -18 5 M45 94 Q65 108 78 137 Q62 132 46 138 M35 107 L18 138 L35 135 Z',
+    },
+    { d: 'M11 149 Q48 155 89 146 L75 163 H24 Z' },
+    {
+      d: 'M98 157 h31 M12 180 Q28 172 46 178 T83 178 T122 177',
+      role: 'ambient',
+    },
   ],
   // His slingshot, the band drawn straight back with a lead ball in its
   // pouch and a second ball on the ground, its far side in shade: the fork
@@ -1657,37 +1649,28 @@ export const eastBlueArt = {
     { d: 'M12 172 C12 165 28 165 28 172 C28 179 12 179 12 172 M28 172 l3 0' },
     shadow(76, 182, 56),
   ],
-  // The Baratie off the bow in 3/4: the fish's head for a prow with its mouth
-  // open, in its colour, the hull running back, the restaurant cabin in two
-  // tiers of arched windows under its roof, and two masts with their striped
-  // sails and bare pennants. The crew reaches it in episode 20.
+  // The restaurant ship with its fish figurehead and striped sails (episode 20).
   'baratie-arc': [
-    { d: 'M44 122 L150 108 V136 L42 152' },
+    { d: 'M43 37 V18 l17 6 -17 6 M116 30 V11 l17 6 -17 6' },
     {
-      d: 'M44 122 C34 108 16 106 6 114 C14 118 20 124 22 130 M22 136 C16 140 10 148 4 152 C16 160 34 160 42 152 M44 122 C48 132 48 144 42 152',
+      d: 'M12 37 H74 M18 37 Q9 53 17 67 H68 Q60 53 68 37 M85 30 H147 M91 30 Q82 46 90 60 H141 Q133 46 141 30',
+    },
+    {
+      d: 'M34 37 Q26 52 33 67 M51 37 Q43 52 50 67 M107 30 Q99 45 106 60 M124 30 Q116 45 123 60',
+      role: 'soft',
+    },
+    {
+      d: 'M43 67 V79 L60 83 M116 60 V74 M54 111 V93 H139 V110 M48 93 L70 74 H123 L145 93 Z M70 93 L84 74',
+    },
+    { d: 'M72 111 v-7 M91 111 v-7 M110 111 v-7 M129 111 v-7' },
+    {
+      d: 'M59 120 Q110 123 154 110 L141 148 Q112 158 54 156 M67 144 Q113 145 146 132',
+    },
+    {
+      d: 'M6 121 C26 97 64 109 64 137 Q64 164 30 162 Q14 161 6 148 Q26 150 32 136 Q14 135 6 121 Z M48 126 Q40 143 53 155',
       role: 'accent',
     },
-    { d: 'M22 130 C30 130 30 136 22 136', role: 'accent' },
-    {
-      d: 'M12 116 l5 6 M18 116 l4 8 M10 150 l6 -5 M17 152 l6 -6',
-      role: 'ambient',
-    },
-    { d: 'M56 120 V90 L140 80 V109 M52 90 L144 79' },
-    { d: 'M66 89 V68 L128 62 V81 M62 68 L132 61' },
-    { d: 'M66 68 L74 52 L120 48 L128 62' },
-    {
-      d: 'M64 110 v-8 q4 -5 8 0 v8 M84 108 v-8 q4 -5 8 0 v8 M104 105 v-8 q4 -5 8 0 v8 M122 103 v-8 q4 -5 8 0 v8 M78 82 v-6 q3 -4 6 0 v6 M96 80 v-6 q3 -4 6 0 v6 M112 78 v-6 q3 -4 6 0 v6',
-      role: 'soft',
-    },
-    { d: 'M60 52 V8 M136 48 V14' },
-    {
-      d: 'M34 18 H86 M38 18 C34 30 36 40 40 46 H80 C84 40 86 30 82 18 M112 24 H160 M116 24 C112 34 114 42 118 46 H154 C158 42 160 34 156 24',
-    },
-    {
-      d: 'M48 18 C46 30 47 40 49 46 M72 18 C74 30 73 40 71 46 M126 24 C124 34 125 42 127 46 M146 24 C148 34 147 42 145 46',
-      role: 'soft',
-    },
-    { d: 'M60 8 l10 4 l-10 4 M136 14 l9 4 l-9 4', role: 'soft' },
+    { d: circle(30, 122, 5) },
     ...SEA.slice(1),
   ],
   // A chef's knife, and a lit cigarette left on the table in front of it, its
@@ -1950,21 +1933,10 @@ export const eastBlueArt = {
     shadow(84, 184, 54),
   ],
 
-  // The tower of Arlong Park in 3/4 behind its shore wall: several floors, the
-  // far face hatched, the pointed roof, and the crew's Jolly Roger at the top.
-  // Seen from the sea, as Nami's home is in episode 31 (ch. 69). Smashed
-  // at 43, in `eastBlueRedrawn`.
+  // Arlong Park from the sea (episode 31, chapter 69).
   'arlong-park': [
     ...ARLONG_TOWER_TOP,
-    { d: 'M54 76 V112 M100 76 V112 M116 70 V106' },
-    { d: 'M103 74 l10 -4 M103 86 l10 -4 M103 98 l10 -4', role: 'ambient' },
-    {
-      d: 'M54 94 H100 L116 88 M62 82 v6 M70 82 v6 M84 82 v6 M92 82 v6 M62 100 v6 M92 100 v6',
-      role: 'soft',
-    },
-    {
-      d: 'M10 150 V112 H150 V150 M10 112 v-7 h9 v7 M30 112 v-7 h9 v7 M121 112 v-7 h9 v7 M141 112 v-7 h9 v7',
-    },
+    { d: 'M54 104 V114 M106 104 V114' },
     ...ARLONG_PARK_SHORE,
   ],
 
@@ -2204,33 +2176,26 @@ export const eastBlueArt = {
     },
     ...SEA,
   ],
-  // The town from the sea: its roofs and a low arcade on the quay, and above
-  // them the scaffold tower of the execution platform in 3/4, cross-braced,
-  // its far face hatched. Roger dies on it at the start of episode 1.
+  // The execution scaffold above the port (episode 1).
   'loguetown-arc': [
-    { d: 'M65 128 L72 44 M95 128 L88 44 M103 124 L98 39', role: 'accent' },
+    { d: 'M53 127 L64 44 M107 127 L96 44', role: 'soft' },
     {
-      d: 'M68 44 H92 l10 -5 H78 Z M68 44 v4 H92 v-4 M92 48 l10 -5 v-4',
+      d: 'M48 44 V32 H112 V44 Z M55 32 V20 M105 32 V20 M55 23 H105',
       role: 'accent',
     },
+    { d: 'M54 125 L101 83 H59 L96 44 M64 44 L101 83 M59 83 L106 125' },
     {
-      d: 'M65 128 L92.7 100 M95 128 L67.3 100 M67.3 100 L90.3 72 M92.7 100 L69.7 72 M67.3 100 H92.7 M69.7 72 L88 44 M90.3 72 L72 44 M69.7 72 H90.3',
-      role: 'soft',
-    },
-    {
-      d: 'M96 115.4 l7 -6.5 M95 103.6 l7 -6.5 M94 91.9 l7 -6.5 M93 80.1 l7 -6.5 M92 68.4 l7 -6.5 M91.1 56.6 l7 -6.5',
+      d: 'M13 68 q8 -3 13 5 q4 -10 14 -11 M118 81 q6 -5 12 1 q3 -10 14 -11',
       role: 'ambient',
     },
     {
-      d: `${house(8, 22, 126, 112)} ${house(34, 18, 130, 118)} ${house(106, 20, 124, 110)} ${house(132, 22, 130, 118)}`,
+      d: 'M9 151 V116 H43 V151 M5 116 L26 93 L47 116 M117 151 V111 H151 V151 M113 111 L134 88 L155 111 M26 132 V151 M134 126 V136',
     },
-    { d: 'M56 150 V130 H104 V150 M54 130 H106' },
     {
-      d: 'M62 150 V140 Q65 135 68 140 V150 M74 150 V140 Q77 135 80 140 V150 M86 150 V140 Q89 135 92 140 V150 M98 150 V140',
-      role: 'soft',
+      d: 'M43 151 V127 H117 V151 M55 151 v-9 a7 7 0 0 1 14 0 v9 M91 151 v-9 a7 7 0 0 1 14 0 v9',
     },
-    { d: 'M0 150 H160', role: 'ambient' },
-    ...SEA,
+    { d: 'M4 151 H156', role: 'ambient' },
+    ...SEA.slice(1),
   ],
   // His two cigars lit together, laid crossed in 3/4: banded at the head,
   // hatched underneath, burning to ash at the other end, with smoke curling
@@ -2302,37 +2267,33 @@ export const eastBlueArt = {
     { d: 'M26.8 154 L60.3 137.9 M88.2 140 L54.9 134.7', role: 'soft' },
     shadow(84, 176, 60),
   ],
-  // A hooded cloak seen from behind in the Loguetown storm, its right side
-  // thrown out by the gust and hatched underneath, folds down its length, the
-  // rain slanting past and the gust itself in green. He stands in it when the
-  // wind frees Luffy in episode 53.
+  // His storm-tossed hood framing the diamond pattern of his tattoo (53).
   'monkey-d-dragon': [
-    { d: 'M54 74 C48 56 54 38 70 36 C84 36 92 48 90 64 C89 68 88 71 86 74' },
-    { d: 'M70 36 C68 48 68 60 71 72', role: 'soft' },
     {
-      d: 'M54 74 C46 77 40 82 38 90 C36 120 34 150 32 180 C52 184 72 182 90 178',
+      d: 'M17 121 Q31 104 33 72 C37 22 65 34 85 12 C115 22 125 61 119 95 L150 124 Q119 124 90 145 L77 171 Q53 143 17 121 Z',
     },
+    { d: 'M37 111 Q48 50 91 39 Q115 63 108 109 L78 146 Z' },
     {
-      d: 'M86 74 C94 76 100 80 104 84 C120 82 136 76 154 66 C150 86 152 100 158 110 C144 116 136 128 132 142 C116 150 102 162 90 178',
-    },
-    {
-      d: 'M52 88 C50 120 48 150 48 180 M70 82 C72 114 74 146 70 180 M104 84 C112 98 116 112 118 128',
+      d: 'M41 77 Q51 42 79 35 M92 21 Q109 33 110 51 M25 121 Q55 123 78 146 Q107 116 135 118',
       role: 'soft',
     },
     {
-      d: 'M140 98 l12 -8 M134 110 l12 -8 M126 124 l10 -7 M116 138 l10 -7',
-      role: 'ambient',
-    },
-    {
-      d: 'M2 96 C14 88 24 100 34 92 M4 124 C16 118 24 128 34 122',
+      d: 'M96 56 L72 76 L96 96 L72 116 M72 56 L96 76 L72 96 L96 116 M84 62 l5 4 -5 4 -5 -4 Z M84 82 l5 4 -5 4 -5 -4 Z M84 102 l5 4 -5 4 -5 -4 Z',
       role: 'accent',
     },
-    { d: 'M96 44 C110 36 124 46 140 40 C148 38 152 32 150 26', role: 'accent' },
     {
-      d: 'M24 20 l-5 14 M42 36 l-5 14 M118 14 l-5 14 M136 96 l-5 14 M150 136 l-5 14 M22 140 l-5 14 M140 160 l-5 14',
+      d: 'M45 102 l9 -9 M49 89 l10 -10 M52 76 l11 -11 M110 107 l7 -7 M117 110 l5 -5',
       role: 'ambient',
     },
-    shadow(66, 186, 42),
+    {
+      d: 'M7 147 C39 134 88 189 142 150 C161 136 141 125 134 139 Q131 146 140 144 M37 163 Q74 187 113 174',
+      role: 'soft',
+    },
+    {
+      d: 'M18 48 l-7 18 M36 20 l-6 15 M145 49 l-8 20 M134 85 l-6 15 M18 86 l-8 19',
+      role: 'ambient',
+    },
+    shadow(80, 190, 46),
   ],
 
   // Its back arching out of the sea, the striped fin running along the ridge
@@ -2746,10 +2707,10 @@ export const LUCY_HELMET: Stroke[] = [
   },
   { d: 'M60 116 L58 138 L66 120' },
   {
-    d: 'M54 62 C40 52 38 36 44 26 C48 40 56 48 64 54 M106 62 C120 52 122 36 116 26 C112 40 104 48 96 54',
+    d: 'M54 88 C27 77 18 44 32 20 Q35 57 66 71 Z M106 88 C133 77 142 44 128 20 Q125 57 94 71 Z M43 81 L54 65 M117 81 L106 65',
   },
   {
-    d: 'M44 120 C34 140 28 164 24 182 Q80 192 136 182 C132 164 126 140 116 120',
+    d: 'M51 113 Q31 120 17 179 Q32 174 47 184 Q80 176 113 184 Q128 174 143 179 Q129 120 109 113 M47 184 Q43 165 55 142 M113 184 Q117 165 105 142',
     role: 'accent',
   },
   { d: 'M60 130 Q56 156 52 184 M100 130 Q104 156 108 184', role: 'soft' },
@@ -2864,47 +2825,25 @@ export const eastBlueRedrawn: Redrawings = {
       chapter: 15,
       value: [
         ...ORANGE_TOWN_STREET,
-        { d: 'M36 150 V98 L41 93 L45 101 L50 96 L54 108' },
+        { d: 'M39 103 V78 l12 9 8 -17 13 10 M92 78 l12 -11 9 12 10 -14 V94' },
         {
-          d: 'M98 150 V108 L95 103 L100 98 L104 102 L109 94 L116 99 V142 L98 150',
-        },
-        {
-          d: 'M102 116 l10 -4 M102 128 l10 -4 M102 140 l10 -4',
+          d: 'M76 78 C52 68 64 48 76 48 C57 43 63 21 81 25 C95 6 120 27 109 41 Q121 59 92 62 Q80 63 85 73',
           role: 'ambient',
         },
-        {
-          d: 'M36 124 L44 116 L52 118 L58 110 L66 114 L74 108 L82 113 L90 109 L98 114 M84 113 L90 117 L96 115',
-          role: 'soft',
-        },
-        {
-          d: 'M62 96 C54 96 52 86 60 84 C58 76 68 72 74 78 C78 70 90 72 90 80 C98 80 98 92 90 94 C86 100 70 100 62 96 Z M68 70 C58 68 58 54 70 54 C70 42 88 40 92 50 C102 44 114 54 106 62 C112 70 102 78 94 72 C88 78 74 76 68 70 Z',
-          role: 'ambient',
-        },
-        { d: 'M38 128 L94 122 L88 129 L95 135 L89 142 L94 150 H41 Z' },
-        ...moved(BUGGY_JOLLY_ROGER, 'translate(65 136) rotate(-4) scale(0.5)'),
+        ...moved(PUB_FLAG, 'translate(37 93) rotate(-5) scale(0.9)'),
       ],
     },
   ],
   'arlong-park': [
     // Luffy brings Arlong down through all five floors in episode 43
     // (ch. 93): the tower snapped, its top with the Jolly Roger toppled onto the
-    // stump, the wall broken and its stones on the shore.
+    // stump above the gate.
     {
       episode: 43,
       chapter: 93,
       value: [
-        ...moved(ARLONG_TOWER_TOP, 'translate(0 16) rotate(24 100 76)'),
-        {
-          d: 'M54 112 V92 l6 -6 l6 8 l8 -10 l6 7 l8 -6 l6 9 l6 -4 V112 M100 94 l6 -8 l5 6 L116 86 V106',
-        },
-        { d: 'M103 104 l10 -4', role: 'ambient' },
-        {
-          d: 'M10 150 V112 H98 l-3 8 l5 6 l-4 9 l3 8 L100 150 M150 150 V112 H130 l2 9 l-5 5 l4 10 L126 150 M10 112 v-7 h9 v7 M30 112 v-7 h9 v7 M141 112 v-7 h9 v7',
-        },
-        {
-          d: 'M102 150 l3 -7 l8 1 l2 6 M114 150 l2 -5 l7 0 l2 5 M106 142 l4 -5 l6 2 l-1 5',
-          role: 'soft',
-        },
+        ...moved(ARLONG_TOWER_TOP, 'translate(12 -7) rotate(25 80 104)'),
+        { d: 'M44 124 V90 l8 -7 8 9 8 -6 M103 115 l16 -5' },
         ...ARLONG_PARK_SHORE,
       ],
     },
@@ -2916,20 +2855,12 @@ export const eastBlueRedrawn: Redrawings = {
       episode: 52,
       chapter: 99,
       value: [
-        {
-          d: 'M65 128 L69 80 l3 6 l2 -8 l1 7 M95 128 L91.5 88 l-3 5 l-1 -7 M103 124 L101 100 l-3 5',
-          role: 'accent',
-        },
-        {
-          d: 'M65 128 L92.7 100 M95 128 L67.3 100 M67.3 100 H92.7',
-          role: 'soft',
-        },
+        { d: 'M93 9 L61 55 H81 L71 84 L109 39 H88 Z' },
+        { d: 'M107 127 L103 115 l-9 8', role: 'soft' },
         ...moved(
           eastBlueArt['loguetown-arc'].slice(1, 2),
-          'translate(-36 84) rotate(-22 85 44)',
+          'translate(1 71) rotate(-14 80 44)',
         ),
-        { d: 'M24 130 L56 104', role: 'accent' },
-        { d: 'M92 4 L76 40 H88 L72 76 L102 34 H90 L104 4 Z' },
         ...LOGUETOWN_TOWN,
       ],
     },
@@ -3424,13 +3355,14 @@ export const eastBlueRedrawn: Redrawings = {
       value: [
         ...LUFFY_BRIM,
         LUFFY_BAND,
-        { d: 'M42 102 C34 40 126 40 118 102' },
+        { d: 'M42 104 C34 40 126 40 118 104' },
+        { d: 'M39 146 Q40 161 52 166 Q80 180 108 166 Q120 161 121 146' },
         {
-          d: 'M42 102 C32 124 34 152 52 166 Q80 176 108 166 C126 152 128 124 118 102',
+          d: 'M46 81 Q76 69 114 78 M44 89 Q78 77 116 86 M58 62 Q68 66 66 73 M96 60 L90 73 M53 150 Q54 159 62 165 M107 150 Q106 159 98 165',
+          role: 'soft',
         },
-        { d: 'M58 54 Q66 76 62 98 M96 52 Q92 76 98 98', role: 'soft' },
         {
-          d: 'M108 56 l-4 6 M114 68 l-4 6 M118 82 l-4 6 M122 118 l-4 6 M120 134 l-4 6',
+          d: 'M99 62 l-4 6 M108 70 l-4 6 M114 82 l-4 6 M116 149 l-4 6',
           role: 'ambient',
         },
         shadow(80, 186, 50),
@@ -3447,7 +3379,10 @@ export const eastBlueRedrawn: Redrawings = {
       chapter: 452,
       value: [
         { d: 'M54 142 V76 C54 44 106 44 106 76 V142 Q80 152 54 142 Z' },
-        { d: 'M74 47 Q71 100 74 149', role: 'soft' },
+        {
+          d: 'M70 54 Q65 94 70 145 M80 51 Q76 98 80 146 M55 76 Q80 84 105 76 M55 135 Q80 143 105 135',
+          role: 'soft',
+        },
         { d: 'M58 86 Q72 92 102 84 M58 94 Q72 100 102 92' },
         {
           d: dots([
@@ -3462,7 +3397,7 @@ export const eastBlueRedrawn: Redrawings = {
         },
         { d: 'M54 128 Q72 136 106 128', role: 'soft' },
         {
-          d: 'M78 47 C74 28 88 10 116 10 C106 18 102 24 108 32 C96 28 88 36 86 46',
+          d: 'M75 50 C65 20 95 5 130 9 Q111 18 112 28 L102 26 L106 34 Q89 32 86 51',
           role: 'accent',
         },
         { d: 'M86 30 Q96 22 106 20 M84 38 Q92 32 100 30', role: 'soft' },
@@ -3481,20 +3416,24 @@ export const eastBlueRedrawn: Redrawings = {
       episode: 625,
       chapter: 699,
       value: [
-        ...LUFFY_HAT_ALONE,
+        ...LUFFY_BRIM,
+        LUFFY_BAND,
         {
-          d: 'M80 104 C58 104 46 84 48 56 C56 76 66 88 80 90 C94 88 104 76 112 56 C114 84 102 104 80 104 Z',
+          d: 'M47 95 L50 81 M55 73 Q80 47 105 73 M110 81 L113 95 M61 77 Q80 82 99 77',
         },
-        { d: 'M76 104 L80 112 L84 104', role: 'soft' },
         {
-          d: 'M30 128 C14 126 8 140 14 150 C22 158 38 152 44 138 M130 128 C146 126 152 140 146 150 C138 158 122 152 116 138',
+          d: 'M80 97 C53 97 38 79 38 43 Q52 85 80 85 Q108 85 122 43 C122 79 107 97 80 97 Z',
+        },
+        { d: 'M52 78 Q61 89 73 91 M108 78 Q99 89 87 91', role: 'soft' },
+        {
+          d: 'M15 133 C6 141 8 154 18 158 Q33 163 44 147 M145 133 C154 141 152 154 142 158 Q127 163 116 147',
         },
         {
           d: dots([
-            [22, 140],
-            [30, 144],
-            [138, 140],
-            [130, 144],
+            [18, 147],
+            [26, 151],
+            [142, 147],
+            [126, 151],
           ]),
           role: 'soft',
         },
@@ -3510,7 +3449,9 @@ export const eastBlueRedrawn: Redrawings = {
       value: [
         ...LUFFY_BRIM,
         LUFFY_BAND_EDGE,
-        { d: 'M48 104 C44 42 116 42 112 104' },
+        {
+          d: 'M48 100 C42 30 118 30 112 100 M54 76 Q80 86 106 76 M51 88 Q80 98 109 88 M73 51 Q62 63 64 77 M87 51 Q98 63 96 77',
+        },
         {
           d: 'M40 106 Q36 98 44 98 Q80 112 116 98 Q124 98 120 106 Q80 122 40 106 Z',
         },
@@ -3538,10 +3479,12 @@ export const eastBlueRedrawn: Redrawings = {
       episode: 786,
       chapter: 827,
       value: [
-        ...LUFFY_HAT_ALONE,
-        { d: 'M48 92 C60 100 100 100 112 92 M50 78 C62 86 98 86 110 78' },
+        ...LUFFY_BRIM,
+        LUFFY_BAND,
+        { d: 'M50 74 Q80 44 110 74' },
+        { d: 'M46 95 Q39 80 50 74 Q80 86 110 74 Q116 77 115 85' },
         {
-          d: 'M58 80 Q64 88 60 96 M76 84 Q82 90 78 98 M94 82 Q100 88 96 96',
+          d: 'M53 75 Q59 88 74 99 M72 80 Q78 91 94 98 M92 79 Q96 88 109 95',
           role: 'soft',
         },
         {
@@ -3561,7 +3504,10 @@ export const eastBlueRedrawn: Redrawings = {
         ...LUFFY_BRIM,
         LUFFY_BAND_EDGE,
         { d: 'M50 100 L54 64 Q66 54 80 64 Q94 54 106 64 L110 100' },
-        { d: 'M80 64 V78', role: 'soft' },
+        {
+          d: 'M56 68 Q68 64 80 72 Q92 64 104 68 M80 72 V82 M97 72 L101 85 M103 74 L106 84',
+          role: 'soft',
+        },
         {
           d: 'M52 90 Q80 98 108 90 M51.6 96 Q80 104 108.4 96',
           role: 'ambient',
@@ -3590,7 +3536,9 @@ export const eastBlueRedrawn: Redrawings = {
           d: 'M48 106 L28 96 Q22 112 34 124 L46 118 M112 106 L132 96 Q138 112 126 124 L114 118',
           role: 'accent',
         },
-        { d: 'M76 112 C58 108 42 84 38 44 M84 112 C102 108 118 84 122 44' },
+        {
+          d: 'M76 112 Q36 98 29 33 Q46 81 80 99 Q114 81 131 33 Q124 98 84 112 M44 126 Q80 144 116 126',
+        },
         { d: 'M72 112 L80 98 L88 112', role: 'soft' },
         { d: 'M104 76 l-4 6 M108 88 l-4 6 M110 100 l-4 6', role: 'ambient' },
         shadow(80, 176, 48),
@@ -3645,7 +3593,7 @@ export const eastBlueRedrawn: Redrawings = {
       chapter: 1127,
       value: [
         {
-          d: 'M128 180 L136 30 M135.4 40 C146 30 158 40 154 64 C148 56 142 54 134.6 56',
+          d: 'M128 180 L136 30 H142 L134 180 Z M142 39 Q152 38 158 25 Q155 46 159 71 Q151 57 141 57 M151 36 L153 60',
         },
         { d: 'M30 122 C28 80 92 80 90 122 Z' },
         { d: 'M28 114 Q60 126 92 114 M29 104 Q60 116 91 104', role: 'soft' },

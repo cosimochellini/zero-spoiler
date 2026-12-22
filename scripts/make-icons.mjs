@@ -109,11 +109,9 @@ function ico(images) {
  * @type {Record<string, { box: [number, number, number], omit?: number[], omitSmall?: number[], pen?: number }>}
  */
 const CUTS = {
-  'one-piece': { box: [10, 72, 140] },
-  // The compass alone: the folded map under it turns to a smudge at 16px.
-  'hunter-x-hunter': { box: [26, 32, 108], omit: [0, 1, 2] },
-  // The balls on the crown's tips run together below the home-screen size.
-  'game-of-thrones': { box: [22, 60, 116], omitSmall: [2], pen: 1.7 },
+  'one-piece': { box: [8, 24, 144] },
+  'hunter-x-hunter': { box: [4, 33, 152], pen: 1.6 },
+  'game-of-thrones': { box: [6, 27, 148] },
 }
 
 const TILE = 32

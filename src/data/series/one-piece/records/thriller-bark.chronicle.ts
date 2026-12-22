@@ -1,4 +1,17 @@
-import type { Story, Timeline } from '~/data/types'
+import type { Dated, Story, Timeline } from '~/data/types'
+
+/** Moria on Hachinosu, and the Absalom who is not Absalom: Absalom, Catarina Devon, Shiryu. */
+export const KILLED_FOR_HIS_POWER = {
+  episode: 917,
+  chapter: 925,
+  value: {
+    title: { it: 'Ucciso per il suo potere', en: 'Killed for his power' },
+    body: {
+      it: 'Con i suoi zombie, [[gecko-moria|Moria]] fa irruzione sull’isola di [[marshall-d-teach|Barbanera]] per cercare Absalom, e tira un sospiro di sollievo quando lo vede sano e salvo. Poi qualcuno di invisibile lo colpisce alle spalle: è Shiryu, che usa il potere di Absalom. L’Absalom che Moria ha davanti è Katarina Devon travestita. Absalom è stato ucciso, e il suo potere ora appartiene a Shiryu.',
+      en: 'With his zombies, [[gecko-moria|Moria]] raids [[marshall-d-teach|Blackbeard]]’s island to look for Absalom, and is relieved to see him there, safe. Then someone invisible strikes Moria from behind: it is Shiryu, using Absalom’s power. The Absalom in front of Moria is Catarina Devon in disguise. Absalom has been killed, and his power now belongs to Shiryu.',
+    },
+  },
+} satisfies Dated<Story>
 
 /** The dated stories for the characters Thriller Bark introduces. */
 export const thrillerBarkChronicles = {
@@ -568,6 +581,234 @@ export const thrillerBarkChronicles = {
         body: {
           it: 'Un fantasma compare alle spalle di [[roronoa-zoro|Zoro]] e [[tony-tony-chopper|Chopper]] sulla Thousand Sunny, e più tardi un altro si presenta davanti a tutta la ciurma; [[brook|Brook]] li avverte che la nave è sorvegliata. Su Thriller Bark, nella foresta, dei fantasmi attraversano [[monkey-d-luffy|Rufy]], [[franky|Franky]] e Zoro, e ognuno cade in ginocchio, dispiaciuto di essere al mondo. Un fantasma riferisce al dottore della villa e ad [[absalom|Absalom]] le taglie dei nuovi arrivati: trecento milioni sul loro capitano. Quando comincia l’attacco notturno, i fantasmi tornano in volo in una stanza della villa e ridiventano una ragazza. Un grosso orso rattoppato la accoglie, e lei gli dice di stare zitto: chi non è carino non merita di lavorare per lei. Si chiama Perona, e raduna i suoi zombie.',
           en: 'A ghost floats up behind [[roronoa-zoro|Zoro]] and [[tony-tony-chopper|Chopper]] on the Thousand Sunny, and later another appears before the whole crew; [[brook|Brook]] warns them that the ship is being watched. On Thriller Bark, ghosts pass through [[monkey-d-luffy|Luffy]], [[franky|Franky]] and Zoro in the forest, and each of them drops to his knees, sorry to be alive. One ghost reports the newcomers’ bounties to the doctor of the mansion and [[absalom|Absalom]]: three hundred million on their captain. When the night attack begins, the ghosts fly home to a room in the mansion and become a girl again. A big patchwork bear greets her, and she tells him to keep quiet: whoever is not cute does not deserve to work for her. Her name is Perona, and she rallies her zombies.',
+        },
+      },
+    },
+  ],
+  // The Thriller Bark leads and seat holders that had no chronicle (#2133).
+  'absalom': [
+    {
+      episode: 343,
+      chapter: 449,
+      value: {
+        title: { it: 'Fuori dalle tombe', en: 'Up from the graves' },
+        body: {
+          it: 'Qualcosa di invisibile sale a bordo della nave della ciurma di Cappello di Paglia: getta l’ancora, tira la faccia di [[monkey-d-luffy|Rufy]], prende una delle spade di [[roronoa-zoro|Zoro]], ributta a bordo [[sanji|Sanji]] quando prova ad andarsene e si avventa su [[nico-robin|Robin]], ringhiando come una bestia. Più tardi, nel bagno della villa del dottore, un uomo invisibile blocca [[nami|Nami]] contro il muro e le annuncia che sarà la sua sposa. [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] irrompono nella stanza, Chopper lo trova con il fiuto e Usop lo attacca, ma l’intruso riesce a fuggire. Al cimitero Absalom, ancora invisibile, richiama i soldati zombie fuori dalle tombe. Mentre il suo corpo torna visibile, loro scandiscono il suo nome e subito dopo gli danno del pervertito. Poi li manda a caccia della ciurma di Cappello di Paglia.',
+          en: 'Something unseen boards the Straw Hats’ ship: it drops the anchor, pulls at [[monkey-d-luffy|Luffy]]’s face, takes one of [[roronoa-zoro|Zoro]]’s swords, throws [[sanji|Sanji]] back aboard when he tries to leave and goes for [[nico-robin|Robin]], growling like a beast. Later, in the bathroom of the doctor’s mansion, an invisible man pins [[nami|Nami]] against the wall and tells her she will be his bride. [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] burst in, Chopper sniffs him out and Usopp attacks, but the intruder gets away. In the graveyard, Absalom, still unseen, calls the soldier zombies up out of their graves. As his body becomes visible they chant his name, and in the same breath they call him a pervert. Then he sends them out after the Straw Hats.',
+        },
+      },
+    },
+    {
+      episode: 347,
+      chapter: 453,
+      value: {
+        title: { it: 'La sposa che ha scelto', en: 'The bride he has chosen' },
+        body: {
+          it: 'Absalom sveglia anche i Generali Zombie e li manda a caccia della ciurma di Cappello di Paglia. Mentre partono, una zombie facocero insiste perché lui la sposi. Absalom rifiuta: ha già scelto la sua sposa, ed è [[nami|Nami]]. La facocero si mette a cercare Nami, e Absalom prova a fermarla. In un giardino pieno di zombie animali lei attacca Nami, finché uno zombie pinguino che si comporta proprio come [[sanji|Sanji]] le spezza l’ascia. Absalom si rende invisibile e porta via Nami, ma lei lo colpisce con una scarica del suo Clima-Tact e si libera. Lui scambia la scossa per amore. Quando gli zombie del giardino ignorano il suo ordine di lasciare stare Nami, li zittisce con un ruggito, e spazza via lo zombie pinguino alzando una mano.',
+          en: 'Absalom wakes the General Zombies too, and sends them after the Straw Hats. As they set out, a warthog zombie insists that he marry her. He refuses: he has already chosen his bride, and she is [[nami|Nami]]. The warthog sets off after Nami, with Absalom trying to stop her. In a garden full of animal zombies she attacks Nami, until a penguin zombie who acts very like [[sanji|Sanji]] breaks her axe. Absalom turns invisible and carries Nami off, but she hits him with a charge from her Clima-Tact and gets free. He mistakes the jolt for love. When the garden’s zombies ignore his order to leave Nami alone, he roars them into silence, and he blasts the penguin zombie aside with a raised hand.',
+        },
+      },
+    },
+    {
+      episode: 351,
+      chapter: 457,
+      value: {
+        title: { it: 'La sposa sparisce', en: 'The bride vanishes' },
+        body: {
+          it: 'Absalom, [[hogback|Hogback]] e [[perona|Perona]] si presentano davanti a [[gecko-moria|Moria]]; nella stessa stanza c’è [[monkey-d-luffy|Rufy]], chiuso in una gabbia. Quando si parla dei tre compagni di Rufy che non sono mai arrivati, Absalom se la prende con Hogback, convinto che abbia fatto del male alla sua sposa, e [[victoria-cindry|Cindry]] si intromette con una frecciata. Moria taglia via l’ombra di Rufy. Absalom ordina di riportare il corpo di Rufy sulla sua nave, poi viene a sapere che [[tararan|Tararan]] è stato sconfitto da [[brook|Brook]]. Nella cella frigorifera Moria mette l’ombra di Rufy dentro il cadavere di un gigante, e mentre il gigante si sveglia [[usopp|Usop]], [[tony-tony-chopper|Chopper]] e [[nami|Nami]] vengono scoperti e scappano. Absalom li raggiunge, dà fuoco a Usop e Chopper e sparisce con Nami prima che Usop riesca a fermarlo.',
+          en: 'Absalom, [[hogback|Hogback]] and [[perona|Perona]] come before [[gecko-moria|Moria]], with [[monkey-d-luffy|Luffy]] held in a cage in the same room. When talk turns to the three of Luffy’s crew who never arrived, Absalom rounds on Hogback, sure that he has hurt his bride, and [[victoria-cindry|Cindry]] cuts in with a put-down. Moria cuts off Luffy’s shadow. Absalom orders Luffy’s body taken back to his ship, then hears that [[tararan|Tararan]] has been beaten by [[brook|Brook]]. In the freezer, Moria puts Luffy’s shadow into the corpse of a giant, and as the giant wakes, [[usopp|Usopp]], [[tony-tony-chopper|Chopper]] and [[nami|Nami]] are found out and run. Absalom catches up with them, sets Usopp and Chopper on fire and vanishes with Nami before Usopp can stop him.',
+        },
+      },
+    },
+    {
+      episode: 358,
+      chapter: 463,
+      value: {
+        title: { it: 'Il bacio mancato', en: 'The kiss that misses' },
+        body: {
+          it: 'Absalom fa vestire da sposa [[nami|Nami]], ancora priva di sensi, e ordina che la cerimonia cominci subito. All’altare si china per baciarla, ma il bacio va a vuoto perché tutta la nave trema: il gigante zombie sta giocando con il timone. Absalom manda i Generali Zombie a fermarlo, e il gigante li schiaccia tutti in un colpo. Poi arriva [[sanji|Sanji]] a riprendersi Nami. Absalom gli spara contro e capisce che lo zombie pinguino deve avere l’ombra di Sanji, ma Sanji lo prende a calci da una parte all’altra della sala, e lo trova anche quando diventa invisibile.',
+          en: 'Absalom has the unconscious [[nami|Nami]] put in a wedding dress and orders the ceremony to start at once. At the altar he leans in to kiss her, but the kiss misses because the whole ship is shaking: the giant zombie is playing with the rudder. Absalom sends the General Zombies to stop him, and the giant crushes them all at once. Then [[sanji|Sanji]] arrives for Nami. Absalom fires at him and works out that the penguin zombie must carry Sanji’s shadow, but Sanji kicks him back and forth across the hall, and finds him even when he turns invisible.',
+        },
+      },
+    },
+    {
+      episode: 359,
+      chapter: 464,
+      value: {
+        title: { it: 'Il sogno rubato', en: 'The stolen dream' },
+        body: {
+          it: '[[sanji|Sanji]] dice ad Absalom che gli ha rubato un sogno. Riconosce il Frutto Suke Suke: il potere di diventare invisibili, che Sanji ha sempre desiderato per spiare le donne. Absalom gli dà del pervertito e si prende un altro calcio. Si toglie il cappotto, diventa invisibile e picchia Sanji, che non vuole mettere giù [[nami|Nami]], finché un colpo a tradimento lo costringe a lasciarla. Sanji lo afferra e lo scaraventa a calci contro il muro.',
+          en: '[[sanji|Sanji]] tells Absalom that he has stolen his dream. He names the Clear-Clear Fruit: the power to turn invisible, which Sanji always wanted for peeping. Absalom calls him a pervert and gets kicked again. He throws off his coat, turns invisible and beats Sanji, who will not put [[nami|Nami]] down, until a sneak attack forces him to drop her. Sanji grabs him and kicks him into the wall.',
+        },
+      },
+    },
+    {
+      episode: 366,
+      chapter: 471,
+      value: {
+        title: { it: 'Le nozze interrotte', en: 'The wedding crashed' },
+        body: {
+          it: 'Mentre il gigante zombie, nella sua furia, distrae [[sanji|Sanji]], Absalom, invisibile, gli porta via di nuovo [[nami|Nami]] per finire la cerimonia. Questa volta Nami si sveglia e schiva ogni bacio. Poi irrompe [[lola|Laura]], furiosa con Nami, e la attacca senza mai colpirla. Absalom perde la pazienza e abbatte Laura con un colpo. Nami si rivolta contro di lui e lo mette fuori combattimento con una scarica del suo Clima-Tact.',
+          en: 'While the giant zombie’s rampage distracts [[sanji|Sanji]], Absalom, invisible, takes [[nami|Nami]] from him again to finish the ceremony. This time Nami wakes up and dodges every kiss. Then [[lola|Lola]] bursts in, furious with Nami, and swings at her without ever landing a blow. Absalom loses patience and blasts Lola down. Nami turns on him and knocks him out with a charge from her Clima-Tact.',
+        },
+      },
+    },
+    {
+      episode: 378,
+      chapter: 486,
+      value: {
+        title: { it: 'Via da Thriller Bark', en: 'Away from Thriller Bark' },
+        body: {
+          it: 'Dopo la sconfitta di [[gecko-moria|Moria]], Hogback trova Absalom e lo sveglia con la notizia che il loro padrone ha perso. I due lasciano Thriller Bark portando con sé Moria, ancora privo di sensi. Lungo la strada parlano delle ultime notizie: un pirata chiamato [[marshall-d-teach|Barbanera]] ha sconfitto [[portgas-d-ace|Ace]] ed è entrato nella Flotta dei Sette.',
+          en: 'After [[gecko-moria|Moria]]’s defeat, Hogback finds Absalom and wakes him with the news that their master has lost. The two of them leave Thriller Bark, taking the unconscious Moria with them. On the way they go over the latest news: a pirate called [[marshall-d-teach|Blackbeard]] has defeated [[portgas-d-ace|Ace]] and become one of the Seven Warlords of the Sea.',
+        },
+      },
+    },
+    KILLED_FOR_HIS_POWER,
+  ],
+  'hogback': [
+    {
+      episode: 340,
+      chapter: 452,
+      value: {
+        title: { it: 'A cena dal dottore', en: 'Dinner with the doctor' },
+        body: {
+          it: '[[usopp|Usop]], [[nami|Nami]] e [[tony-tony-chopper|Chopper]] arrivano a una villa nella foresta di Thriller Bark, dove una cameriera tira piatti contro Usop e lascia entrare solo gli altri due. Un uomo dice che anche Usop può entrare, spiega perché la cameriera odia i piatti e si presenta: è il dottor Hogback. Chopper è emozionatissimo, perché conosce Hogback come un grande chirurgo sparito senza lasciare traccia. A cena Hogback racconta di essere venuto a Thriller Bark per studiare gli zombie. Quando Chopper chiede di vedere il suo laboratorio, Hogback gli risponde che lì non può entrare. La cameriera serve il dolce senza piatti, e quando Usop chiede se è passato di lì uno scheletro, Hogback, nervoso, risponde di no.',
+          en: '[[usopp|Usopp]], [[nami|Nami]] and [[tony-tony-chopper|Chopper]] reach a mansion in the forest of Thriller Bark, where a maid throws plates at Usopp and lets only the other two in. A man calls out that Usopp may come in too, explains why the maid hates plates and introduces himself as Dr. Hogback. Chopper is starstruck, because he knows Hogback as a great surgeon who vanished without a trace. Over dinner, Hogback says he came to Thriller Bark to study the zombies. When Chopper asks to see his laboratory, Hogback tells him it is off limits. The maid serves dessert without plates, and when Usopp asks whether a skeleton has passed by, Hogback nervously says no.',
+        },
+      },
+    },
+    {
+      episode: 344,
+      chapter: 452,
+      value: {
+        title: { it: 'Il laboratorio', en: 'The laboratory' },
+        body: {
+          it: 'Fuori dalla villa, [[absalom|Absalom]] dice a Hogback che vuole [[nami|Nami]] come sposa. Hogback non gliela cede, perché ha una taglia, e quando sente che quella di [[monkey-d-luffy|Rufy]] vale trecento milioni decide di fare sul serio. Nel suo laboratorio ammira il nuovo zombie che ha sul tavolo, mentre [[victoria-cindry|Cindry]] spera che non funzioni e rovescia la zuppa che gli serve. Nami, [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] lo stanno spiando, finché una figura che ride come [[brook|Brook]] li fa piombare dentro attraverso la porta. Hogback li avverte che l’attacco notturno sta per cominciare. Nami lo accusa di riportare in vita i morti, e gli dice di sapere che Cindry è morta dieci anni fa. Hogback ordina a Cindry e al samurai zombie di farli fuori, e il samurai li abbatte tutti e tre con un solo colpo.',
+          en: 'Outside the mansion, [[absalom|Absalom]] tells Hogback he wants [[nami|Nami]] as his bride. Hogback will not hand her over, because she has a bounty, and when he hears that [[monkey-d-luffy|Luffy]]’s is three hundred million he resolves to go all out. In his laboratory he admires the new zombie on his table, while [[victoria-cindry|Cindry]] hopes it fails and spills the soup she serves him. Nami, [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] are spying on him, until a figure who laughs like [[brook|Brook]] sends them crashing through the door. Hogback warns them that the night attack is about to begin. Nami accuses him of bringing the dead back, and tells him she knows Cindry died ten years ago. Hogback orders Cindry and the samurai zombie to finish them off, and the samurai brings all three down with one stroke.',
+        },
+      },
+    },
+    {
+      episode: 351,
+      chapter: 457,
+      value: {
+        title: { it: 'Il Numero 900', en: 'Number 900' },
+        body: {
+          it: 'Hogback, [[absalom|Absalom]] e [[perona|Perona]] si presentano davanti a [[gecko-moria|Moria]] per vedere [[monkey-d-luffy|Rufy]], prigioniero nella stessa stanza, perdere la sua ombra. Hogback ammira la forza di Rufy. Quando Absalom lo accusa di aver fatto del male alla sua sposa, [[victoria-cindry|Cindry]] si intromette con una frecciata. Tagliata l’ombra, Hogback parla del Numero 900, il corpo che ha conservato per questo momento. Arriva la notizia che [[tararan|Tararan]] è stato sconfitto da [[brook|Brook]], e Hogback si allarma: Brook sa come purificare gli zombie. Nella cella frigorifera si racconta la leggenda del gigante che vi giace: in vita guidava un paese di malvagi. Moria gli mette dentro l’ombra di Rufy, e Hogback ammira il suo capolavoro mentre si sveglia. Mentre scappa, [[tony-tony-chopper|Chopper]] capisce che il medico che ammirava non è affatto un vero medico.',
+          en: 'Hogback, [[absalom|Absalom]] and [[perona|Perona]] come before [[gecko-moria|Moria]] to watch [[monkey-d-luffy|Luffy]], a prisoner in the same room, lose his shadow. Hogback admires Luffy’s strength. When Absalom accuses him of hurting his bride, [[victoria-cindry|Cindry]] cuts in with a put-down. Once the shadow is cut, Hogback talks about Number 900, the body he has preserved for this. News comes that [[tararan|Tararan]] has been beaten by [[brook|Brook]], and Hogback is alarmed: Brook knows how to purify zombies. In the freezer they hear the legend of the giant lying there: in life he led a country of villains. Moria puts Luffy’s shadow inside him, and Hogback admires his masterpiece as it wakes. As he flees, [[tony-tony-chopper|Chopper]] understands that the doctor he admired is no real doctor at all.',
+        },
+      },
+    },
+    {
+      episode: 363,
+      chapter: 468,
+      value: {
+        title: { it: 'Nessun vero medico', en: 'No real doctor' },
+        body: {
+          it: 'Hogback e [[victoria-cindry|Cindry]] si trovano davanti [[monkey-d-luffy|Rufy]], [[tony-tony-chopper|Chopper]] e [[nico-robin|Robin]]. Chopper manda avanti Rufy e resta con Robin ad affrontare Hogback. Hogback chiama [[jigoro|Jigoro]] e uno zombie pinguino, che portano le ombre di [[roronoa-zoro|Zoro]] e di [[sanji|Sanji]], e ride perché non ricordano più chi erano. Chopper capisce che Hogback non ha mai fatto niente per il bene degli altri. Hogback butta a terra Cindry con un calcio e le fa leccare il pavimento, poi racconta la sua storia: era fidanzata con un altro, e quando morì in un incidente [[gecko-moria|Moria]] gli offrì di riportarla in vita. Chopper gli dice che crea soltanto mostri. Hogback scatena Cindry e i due zombie, ma Robin lo inganna finché lui non ordina agli zombie di buttarsi dalla torre. Poi Cindry smette di muoversi, e piange.',
+          en: 'Hogback and [[victoria-cindry|Cindry]] run into [[monkey-d-luffy|Luffy]], [[tony-tony-chopper|Chopper]] and [[nico-robin|Robin]]. Chopper sends Luffy ahead and stays with Robin to face Hogback. Hogback calls [[jigoro|Jigoro]] and a penguin zombie, who carry the shadows of [[roronoa-zoro|Zoro]] and [[sanji|Sanji]], and laughs that they no longer remember who they were. Chopper realises that Hogback has never done anything for the good of others. Hogback kicks Cindry to the floor and makes her lick it, then tells her story: she was engaged to another man, and when she died in an accident, [[gecko-moria|Moria]] offered to bring her back. Chopper tells him that all he makes is monsters. Hogback sets Cindry and the two zombies on them, but Robin tricks him into ordering the zombies to jump out of the tower. Then Cindry stops moving, and she is crying.',
+        },
+      },
+    },
+    {
+      episode: 364,
+      chapter: 469,
+      value: {
+        title: { it: 'Calpestato', en: 'Trampled' },
+        body: {
+          it: 'Hogback lascia che [[victoria-cindry|Cindry]] trattenga [[tony-tony-chopper|Chopper]] e [[nico-robin|Robin]] mentre lui scappa, ma Robin la immobilizza e Chopper lo acchiappa. Robin solleva tutti e due in alto perché Chopper possa scaraventare Hogback a terra. Prima che ci riesca, il gigante zombie piomba su di loro e li interrompe. Hogback finisce sotto i piedi del gigante, e Cindry, ancora una volta, non riesce a muoversi.',
+          en: 'Hogback leaves [[victoria-cindry|Cindry]] to hold off [[tony-tony-chopper|Chopper]] and [[nico-robin|Robin]] while he escapes, but Robin pins her down and Chopper catches him. Robin lifts the two of them high into the air so that Chopper can slam Hogback down. Before he can, the giant zombie crashes in and cuts it short. Hogback ends up under the giant’s foot, and Cindry, once again, cannot move.',
+        },
+      },
+    },
+    {
+      episode: 378,
+      chapter: 486,
+      value: {
+        title: { it: 'Via da Thriller Bark', en: 'Away from Thriller Bark' },
+        body: {
+          it: 'Dopo la sconfitta di [[gecko-moria|Moria]], Hogback trova Absalom e lo sveglia con la notizia che il loro padrone ha perso. I due lasciano Thriller Bark portando con sé Moria, ancora privo di sensi. Lungo la strada parlano delle ultime notizie: un pirata chiamato [[marshall-d-teach|Barbanera]] ha sconfitto [[portgas-d-ace|Ace]] ed è entrato nella Flotta dei Sette.',
+          en: 'After [[gecko-moria|Moria]]’s defeat, Hogback finds Absalom and wakes him with the news that their master has lost. The two of them leave Thriller Bark, taking the unconscious Moria with them. On the way they go over the latest news: a pirate called [[marshall-d-teach|Blackbeard]] has defeated [[portgas-d-ace|Ace]] and become one of the Seven Warlords of the Sea.',
+        },
+      },
+    },
+  ],
+  'oars': [
+    {
+      episode: 358,
+      chapter: 472,
+      value: {
+        title: { it: 'Prima la carne', en: 'Meat first' },
+        body: {
+          it: 'Nella cella frigorifera, [[gecko-moria|Moria]] mette l’ombra di [[monkey-d-luffy|Rufy]] dentro il cadavere di un gigante antico, e Ozu si sveglia chiedendo carne a gran voce. Gli zombie gli portano montagne di cibo, e lui dice che non basta ancora. Ozu si rifiuta di servire Moria: ha un sogno, e vuole andare per mare. Sfonda la parete della cella con un Gom Gom Pistol e dichiara che diventerà il Re dei Pirati. Dall’albero maestro scopre che Thriller Bark è una nave, poi salta giù per salpare e atterra davanti a [[roronoa-zoro|Zoro]] e [[franky|Franky]]. Si mette in testa un pezzo di macerie come cappello da pirata e se ne va a giocare con il timone. Quando gli mandano contro i Generali Zombie, li schiaccia tutti in un colpo.',
+          en: 'In the freezer, [[gecko-moria|Moria]] puts [[monkey-d-luffy|Luffy]]’s shadow into the corpse of an ancient giant, and Oars wakes up shouting for meat. The zombies bring him piles of food, and he says it is still not enough. Oars refuses to serve Moria: he has a dream, and he wants to go out to sea. He punches through the freezer wall with a Gum-Gum Pistol and declares that he will be the Pirate King. From the main mast he finds that Thriller Bark is a ship, then jumps down to set sail and lands in front of [[roronoa-zoro|Zoro]] and [[franky|Franky]]. He puts a chunk of rubble on his head as a pirate hat and walks off to play with the rudder. When the General Zombies are sent to stop him, he crushes them all at once.',
+        },
+      },
+    },
+    {
+      episode: 366,
+      chapter: 472,
+      value: {
+        title: { it: 'Il servo di Moria', en: 'Moria’s servant' },
+        body: {
+          it: '[[gecko-moria|Moria]] ordina a Ozu di sconfiggere la ciurma di Cappello di Paglia, sotto gli occhi di [[monkey-d-luffy|Rufy]]. Moria se la svigna e Rufy gli corre dietro. Ozu si apre la strada attraverso la villa, calpesta [[hogback|Hogback]] senza accorgersene e arriva nel cortile chiamando la ciurma a battersi. [[sanji|Sanji]], [[usopp|Usop]], [[roronoa-zoro|Zoro]], [[franky|Franky]], [[brook|Brook]], [[nico-robin|Robin]] e [[tony-tony-chopper|Chopper]] lo affrontano insieme. Il calcio di Sanji alla testa non serve a niente, e Usop deve colpirlo con un proiettile di fuoco per salvarlo. Ozu scaccia Zoro con un calcio, non si cura dei colpi di Franky e abbatte i punti dove si trovano gli altri, finché tutta la ciurma non è a terra, sconfitta. Allora se ne va a cercare i tre che mancano ancora. Alle sue spalle, la ciurma si rimette in piedi.',
+          en: '[[gecko-moria|Moria]] orders Oars to defeat the Straw Hats, right in front of [[monkey-d-luffy|Luffy]]. Moria slips away and Luffy chases him. Oars smashes his way through the mansion, tramples [[hogback|Hogback]] without noticing and comes out into the courtyard calling for the Straw Hats to fight. [[sanji|Sanji]], [[usopp|Usopp]], [[roronoa-zoro|Zoro]], [[franky|Franky]], [[brook|Brook]], [[nico-robin|Robin]] and [[tony-tony-chopper|Chopper]] take him on together. Sanji’s kick to the head gets nowhere, and Usopp has to hit him with a fire shot to save him. Oars kicks Zoro away, shrugs off Franky’s shots and brings down the places where the others stand, until the whole crew lies beaten on the ground. Then he goes off to look for the three still missing. Behind him, the crew gets back on its feet.',
+        },
+      },
+    },
+    {
+      episode: 368,
+      chapter: 473,
+      value: {
+        title: { it: 'Le corna nel terreno', en: 'Horns in the ground' },
+        body: {
+          it: '[[franky|Franky]], [[tony-tony-chopper|Chopper]], [[usopp|Usop]], [[roronoa-zoro|Zoro]] e [[sanji|Sanji]] si uniscono nel Big Emperor, e Ozu guarda tutto emozionato, ma [[nico-robin|Robin]] si rifiuta di unirsi a loro perché è troppo imbarazzante, e Ozu ci resta male. Allora fanno sul serio. L’olio di Usop lo fa scivolare, Zoro, lanciato da Sanji, gli colpisce un braccio con i nunchaku di Franky, Robin gli blocca un braccio, e Franky e Chopper lo colpiscono alla testa. Sanji gli spazza via la gamba su cui si regge, e Ozu cade. Le sue corna restano piantate nel terreno, e la ciurma lo picchia mentre lui non può muoversi. Ozu si libera, ma Usop e Chopper lo distraggono mentre Zoro e Franky lo colpiscono alle spalle. Zoro e Sanji decidono di non aspettare [[monkey-d-luffy|Rufy]]: vogliono battere Ozu da soli.',
+          en: '[[franky|Franky]], [[tony-tony-chopper|Chopper]], [[usopp|Usopp]], [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] combine into the Big Emperor, and Oars watches in excitement, but [[nico-robin|Robin]] refuses to join in because it is too embarrassing, and Oars is disappointed. Then they fight in earnest. Usopp’s oil makes him slip, Zoro, launched by Sanji, hits one of his arms with Franky’s nunchucks, Robin holds an arm down, and Franky and Chopper strike his head. Sanji kicks away the leg he is standing on, and Oars falls. His horns get stuck in the ground, and the crew beats him while he cannot move. He breaks free, but Usopp and Chopper distract him while Zoro and Franky strike him from behind. Zoro and Sanji decide not to wait for [[monkey-d-luffy|Luffy]]: they mean to beat Oars themselves.',
+        },
+      },
+    },
+    {
+      episode: 370,
+      chapter: 475,
+      value: {
+        title: { it: 'Moria nella pancia', en: 'Moria in the belly' },
+        body: {
+          it: 'Thriller Bark comincia a tremare per quello che Ozu ha fatto al timone, e la ciurma scopre che [[gecko-moria|Moria]] siede in uno scompartimento dentro la pancia di Ozu. [[usopp|Usop]] corre a cercare il sale, e [[brook|Brook]] lo salva dal pugno di Ozu con un sacco pieno. Il fuoco di Usop, le macerie lanciate a calci da [[sanji|Sanji]] e il cannone di [[franky|Franky]] non servono, ma il fulmine di [[nami|Nami]] ferma Ozu per un momento. Lui si rialza e distrugge il suo nascondiglio con un Gom Gom Pistol che arriva fino a lei.',
+          en: 'Thriller Bark starts to shake because of what Oars did to the rudder, and the crew finds out that [[gecko-moria|Moria]] is sitting in a compartment inside Oars’ belly. [[usopp|Usopp]] runs for salt, and [[brook|Brook]] saves him from Oars’ fist with a bag of it. Usopp’s fire, the rubble [[sanji|Sanji]] kicks at him and [[franky|Franky]]’s cannon all fail, but [[nami|Nami]]’s lightning stops Oars for a moment. He gets up and smashes her hiding place with a Gum-Gum Pistol that stretches all the way to her.',
+        },
+      },
+    },
+    {
+      episode: 371,
+      chapter: 477,
+      value: {
+        title: { it: 'Il braccio destro', en: 'The right arm' },
+        body: {
+          it: 'Con il potere delle ombre, [[gecko-moria|Moria]] fa allungare Ozu come [[monkey-d-luffy|Rufy]] e lo trasforma perfino in una palla, finché Ozu non gli chiede di lasciarlo combattere da solo. La spada di [[brook|Brook]], carica di fulmini, trapassa Ozu, e Ozu lo abbatte a sua volta. Quando [[nico-robin|Robin]] afferra Moria, Ozu smette di allungarsi, finché Moria non ruba l’ombra di Robin. [[tony-tony-chopper|Chopper]] scopre che Ozu è morto congelato, e con [[sanji|Sanji]] colpisce il suo braccio destro. Ozu li travolge di pugni tutti e due. In piedi restano solo [[nami|Nami]], [[roronoa-zoro|Zoro]] e [[usopp|Usop]].',
+          en: 'With his shadow power, [[gecko-moria|Moria]] makes Oars stretch like [[monkey-d-luffy|Luffy]] and even rolls him into a ball, until Oars asks to be left to fight on his own. [[brook|Brook]]’s lightning-charged sword runs Oars through, and Oars knocks him down in return. When [[nico-robin|Robin]] grabs Moria, Oars stops stretching, until Moria takes Robin’s shadow. [[tony-tony-chopper|Chopper]] finds that Oars froze to death, and he and [[sanji|Sanji]] strike Oars’ right arm. Oars pummels them both. Only [[nami|Nami]], [[roronoa-zoro|Zoro]] and [[usopp|Usopp]] are left standing.',
+        },
+      },
+    },
+    {
+      episode: 372,
+      chapter: 479,
+      value: {
+        title: { it: 'Un solo Rufy', en: 'Only one Luffy' },
+        body: {
+          it: '[[roronoa-zoro|Zoro]] colpisce il braccio destro di Ozu e finisce scagliato contro un edificio. [[usopp|Usop]] gli spara in bocca un sacco di sale, e l’ombra di Rufy comincia a uscire, ma l’ombra di [[gecko-moria|Moria]] afferra il sale e lo rilancia indietro. Ozu calpesta Usop e [[nami|Nami]], finché non compare [[monkey-d-luffy|Rufy]], gonfio di ombre che non sono sue, con i due compagni in salvo. Blocca con una mano il pugno di Ozu, gli dice che esiste un solo Rufy e lo scaraventa lontano. Lo taglia con una spada, colpisce Moria con un pugno, e con una raffica di pugni li manda a schiantarsi tutti e due. Le ombre lasciano Rufy, e [[lola|Laura]] esulta.',
+          en: '[[roronoa-zoro|Zoro]] slashes at Oars’ right arm and is knocked into a building. [[usopp|Usopp]] fires a bag of salt into Oars’ mouth, and Luffy’s shadow starts to come out, but [[gecko-moria|Moria]]’s shadow catches the salt and throws it back. Oars stamps on Usopp and [[nami|Nami]], until [[monkey-d-luffy|Luffy]] appears, swollen with shadows that are not his own, with the two of them safe. He blocks Oars’ punch with one hand, tells him there is only one Luffy and sends him flying. He cuts him with a sword, punches Moria, and with a storm of punches sends them both crashing down. The shadows leave Luffy, and [[lola|Lola]] cheers.',
+        },
+      },
+    },
+    {
+      episode: 373,
+      chapter: 481,
+      value: {
+        title: { it: 'La spina dritta', en: 'A straight spine' },
+        body: {
+          it: 'Ozu si rialza. Mentre [[brook|Brook]] porta [[monkey-d-luffy|Rufy]] in cima all’albero maestro, la ciurma si mette al lavoro: la pioggia di [[nami|Nami]] inzuppa Ozu, [[franky|Franky]] gli congela le gambe, la catena del timone gli viene avvolta intorno, e [[roronoa-zoro|Zoro]] e [[sanji|Sanji]] gli raddrizzano la spina dorsale. [[tony-tony-chopper|Chopper]] spiega che una spina dorsale dritta prende in pieno la forza di un colpo. Brook lancia Rufy giù dall’alto, e Rufy spezza la spina dorsale di Ozu con un pugno gigante. Ozu cade e non riesce più a muoversi. Poi [[gecko-moria|Moria]], gonfio di ombre rubate, gli strappa via l’ombra di Rufy, e il corpo del gigante torna immobile.',
+          en: 'Oars gets up again. While [[brook|Brook]] carries [[monkey-d-luffy|Luffy]] to the top of the mast, the crew gets to work: [[nami|Nami]]’s rain soaks Oars, [[franky|Franky]] freezes his legs, the rudder chain is wrapped around him, and [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] force his spine straight. [[tony-tony-chopper|Chopper]] explains that a straight spine takes the full force of a blow. Brook throws Luffy down from above, and Luffy shatters Oars’ spine with a giant punch. Oars falls and cannot move. Then [[gecko-moria|Moria]], swelling with stolen shadows, pulls Luffy’s shadow back out of him, and the giant’s body lies still once more.',
         },
       },
     },

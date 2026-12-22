@@ -1,4 +1,143 @@
-import type { Story, Timeline } from '~/data/types'
+import type { Dated, Story, Timeline } from '~/data/types'
+
+/** Yasopp sinks the Barto Club’s ship: Yasopp, Bartolomeo. */
+export const ONE_SHOT = {
+  episode: 1156,
+  chapter: 1126,
+  value: {
+    title: { it: 'Un colpo solo', en: 'One shot' },
+    body: {
+      it: 'Su un’isola che appartiene alla ciurma del Rosso, Bartolomeo ha bruciato la loro bandiera e issato quella di [[monkey-d-luffy|Rufy]]. Pur di non portare a Rufy il veleno che gli hanno consegnato, lo beve lui stesso; ma il veleno era finto, e [[shanks|Shanks]] lo lascia andare. Il Barto Club scappa in fretta. Yasop però non ha finito con loro: da lontano spara alla loro nave, che esplode e affonda, e la sorte dell’equipaggio resta sconosciuta.',
+      en: 'On an island that belongs to the Red Hair Pirates, Bartolomeo has burned their flag and raised [[monkey-d-luffy|Luffy]]’s. Rather than give Luffy the poison he was handed, he drinks it himself; but the poison was fake, and [[shanks|Shanks]] lets him go. The Barto Club hurries away. Yasopp is not finished with them: from far off he fires at their ship, which explodes and sinks, and the crew’s fate is left unknown.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Zoro and Tashigi beat Monet: Roronoa Zoro, Monet. */
+export const SNOW_WOMAN = {
+  episode: 613,
+  chapter: 687,
+  value: {
+    title: { it: 'La donna di neve', en: 'The snow woman' },
+    body: {
+      it: '[[tashigi|Tashigi]] resta a combattere Monet perché è convinta che Zoro non colpirà una donna, e glielo dice in faccia, citando il duello che ebbero anni prima. Zoro nega, si siede e la lascia provare. Quando i denti di Monet si chiudono sulla spalla di Tashigi le apre la guancia con una lama annerita per farla mollare, poi chiede se una delle due abbia mai incontrato una bestia selvatica che prometteva di non mordere. Taglia Monet in due per il lungo senza annerire la lama, così la neve si richiude, e Tashigi la finisce.',
+      en: '[[tashigi|Tashigi]] stays to fight Monet because she is sure Zoro will not cut a woman, and says so to his face, citing the duel they had years before. Zoro denies it, sits down and lets her try. When Monet’s teeth close on Tashigi’s shoulder he opens the snow woman’s cheek with a blackened blade to make her let go, then asks whether either of them has ever met a wild animal that promised not to bite. He splits Monet down the middle with the blade left plain, so the snow closes again, and Tashigi finishes her.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Zoro cuts Pica’s giant down: Roronoa Zoro, Pica. */
+export const STONE_GIANT = {
+  episode: 719,
+  chapter: 778,
+  value: {
+    title: { it: 'Il gigante di pietra', en: 'The stone giant' },
+    body: {
+      it: 'Il gigante di pietra di Pica avanza verso l’altopiano dove il re [[riku-doldo-iii|Riku]] ha ordinato a tutti gli altri di mettersi in salvo, perché il bersaglio sia soltanto lui. Quando Pica lo deride, Riku risponde che non toglierà una vita per salvare la propria. [[orlumbus|Orlumbus]] scaglia Zoro contro il gigante. Con le lame coperte di haki, Zoro taglia in due il corpo di pietra, poi la metà in cui Pica si è rifugiato, e continua a tagliare finché Pica non è costretto a uscire. Pica si ricopre di haki e giura che Zoro non può tagliarlo; Zoro risponde che conta solo quale haki è più forte, e lo abbatte in volo. Il pugno di [[elizabello-ii|Elizabello]] spazza via quello che resta della pietra.',
+      en: 'Pica’s stone giant marches on the plateau where King [[riku-doldo-iii|Riku]] has ordered everyone else to safety, so that he alone is the target. When Pica mocks him, Riku answers that he will not take a life to save his own. [[orlumbus|Orlumbus]] hurls Zoro at the giant. With his blades coated in haki, Zoro cuts the stone body in half, then cuts in two the half Pica has fled into, and keeps cutting until Pica has to come out. Pica coats himself in haki and swears Zoro cannot cut him; Zoro answers that it comes down to whose haki is stronger, and cuts him down in mid-air. [[elizabello-ii|Elizabello]]’s punch blows away what is left of the stone.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Usopp makes Sugar faint: Usopp, Sugar, Trebol. */
+export const TOYS_HUMAN = {
+  episode: 677,
+  chapter: 743,
+  value: {
+    title: {
+      it: 'I giocattoli tornano umani',
+      en: 'The toys turn human again',
+    },
+    body: {
+      it: 'A Dressrosa i nani lo credono l’eroe venuto a salvarli, e lui glielo lascia credere, come sempre. Il piano è far mangiare a Sugar un finto acino di spezia piccantissima: se sviene, ogni giocattolo è libero, e i giocattoli un tempo erano persone dimenticate da chiunque le amasse. Il piano fallisce, i nani cadono e [[nico-robin|Nico Robin]] diventa un giocattolo. Usop scappa. Poi sente Trebol deriderli mentre loro continuano a credere in lui, torna indietro, confessa ogni bugia e attacca. Viene pestato. Sugar gli spinge in bocca il finto acino, e la smorfia che gli deforma la faccia la spaventa a tal punto che sviene: in tutta l’isola i giocattoli tornano umani.',
+      en: 'In Dressrosa the dwarves take him for the hero who has come to save them, and he lets them, as always. The plan is to make Sugar eat a fake grape of searing-hot spice: if she passes out, every toy is freed, and the toys were once people forgotten by all who loved them. The plan fails, the dwarves fall and [[nico-robin|Nico Robin]] becomes a toy. Usopp runs. Then he hears Trebol mock them while they still believe in him, turns back, confesses every lie and attacks. He is beaten flat. Sugar shoves the fake grape into his mouth, and the grimace that twists his face frightens her so badly she faints: across the island, the toys turn human again.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Usopp’s shot at the palace window: Usopp, Sugar. */
+export const PALACE_SHOT = {
+  episode: 697,
+  chapter: 758,
+  value: {
+    title: { it: 'Un tiro verso il palazzo', en: 'A shot into the palace' },
+    body: {
+      it: 'Con [[viola|Viola]] a guidare la mira, Usop punta contro Sugar attraverso una finestra del palazzo. Lei sta per raggiungere [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]]. Poco prima di tirare, Usop percepisce dove si trovano tutti e tre. Il suo tiro porta il disegno di [[kanjuro|Kanjuro]] che riproduce la faccia che ha già spaventato Sugar. Lei lo vede e perde di nuovo i sensi.',
+      en: 'With [[viola|Viola]] guiding his aim, Usopp lines up a shot at Sugar through a palace window. She is about to reach [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]]. Just before he fires, he senses where all three are. His shot carries [[kanjuro|Kanjuro]]’s drawing of the face that frightened Sugar before. She sees it and passes out again.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Sanji leaves Zou inside Bege, Caesar with him: Sanji, Caesar Clown. */
+export const OFF_TO_MEET = {
+  episode: 764,
+  chapter: 813,
+  value: {
+    title: { it: 'Va a incontrare una donna', en: 'Off to meet a woman' },
+    body: {
+      it: 'Sanji chiede a Bege carta e penna, scrive un biglietto e lo dà a [[nami|Nami]]: deve sistemare da solo una questione di famiglia. Poi getta i compagni incatenati fuori dal corpo di [[capone-bege|Bege]], lasciando in catene soltanto Caesar, e punta una pistola alla testa di Caesar. Ha capito tutto: chi ha reso la sua taglia valida solo da vivo è chi organizza il matrimonio, quindi gli uomini di Bege non possono toccarlo. Andrà, se la sua ciurma viene risparmiata. Alle spalle di Bege compare [[nekomamushi|Gatto-vipera]]. Sanji promette di tornare, e Bege fugge con lui e Caesar dentro di sé. Il biglietto dice che va a incontrare una donna, e che tornerà.',
+      en: 'Sanji asks Bege for pen and paper, writes a note and gives it to [[nami|Nami]]: he must settle a matter of his family alone. Then he throws his chained crewmates out of [[capone-bege|Bege]]’s body, leaving only Caesar in chains, and holds a gun to Caesar’s head. He has worked it out: whoever made his bounty valid only alive is the one arranging the wedding, so Bege’s men cannot touch him. He will go, if his crew is spared. [[nekomamushi|Nekomamushi]] appears behind Bege. Sanji promises to come back, and Bege runs, with Sanji and Caesar inside him. His note says he is going to meet a woman, and will be back.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Luffy sends Caesar through the gate: Monkey D. Luffy, Caesar Clown. */
+export const CAESAR_GATE = {
+  episode: 618,
+  chapter: 692,
+  value: {
+    title: {
+      it: 'Caesar oltre il portone',
+      en: 'Caesar goes through the gate',
+    },
+    body: {
+      it: 'Caesar Clown chiede pietà e offre a Rufy un posto nella sua organizzazione. Rufy lo colpisce allo stomaco e lo scaglia oltre il portone che dà sul passaggio di fuga. Quando [[trafalgar-law|Law]] gli chiede dov’è Caesar, Rufy indica il corridoio. Law gli ricorda che erano venuti per catturarlo.',
+      en: 'Caesar Clown begs for mercy and offers Luffy a place in his operation. Luffy strikes him in the stomach and sends him flying through the gate to the escape passage. When [[trafalgar-law|Law]] asks where Caesar is, Luffy points down the corridor. Law reminds him they came to capture Caesar.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The third eye at the altar: Sanji, Pudding. */
+export const FIRST_TO_SAY_IT = {
+  episode: 832,
+  chapter: 862,
+  value: {
+    title: { it: 'Il primo a dirlo', en: 'The first to say it' },
+    body: {
+      it: 'All’altare, quando il velo si alza, Pudding scopre a Sanji il terzo occhio in mezzo alla fronte, la pistola già pronta sotto il bianco dell’abito: è il momento stabilito per ucciderlo. Ma Sanji, invece di indietreggiare, le dice che quell’occhio è bellissimo. Nessuno gliel’aveva mai detto, nemmeno sua madre, che anzi le aveva sempre ordinato di nasconderlo dietro la frangia. Pudding crolla in ginocchio in lacrime, incapace in quell’istante di premere il grilletto sul primo che ha trovato bello ciò che tutti le hanno insegnato a odiare di sé.',
+      en: 'At the altar, when the veil is lifted, Pudding shows Sanji the third eye in the middle of her forehead, the gun already ready under her white dress: this is the moment set for killing him. But Sanji, instead of recoiling, tells her that eye is beautiful. No one had ever said that to her, not even her own mother, who had always ordered her to keep it hidden under her bangs. Pudding collapses to her knees in tears, unable in that instant to pull the trigger on the first person who called beautiful what everyone taught her to hate about herself.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Luffy and Kid at hard labour in the Udon mine: Luffy, Kid. */
+export const FIVE_BLOCKS = {
+  episode: 918,
+  chapter: 926,
+  value: {
+    title: {
+      it: 'Un dango ogni cinque blocchi',
+      en: 'A dumpling for five blocks',
+    },
+    body: {
+      it: 'Nella miniera-prigione di Udon Rufy e Kidd sono messi ai lavori forzati. Trascinano enormi blocchi di pietra in cambio di cibo: ogni cinque blocchi un solo dango. Kidd lavora così in fretta che lo pagano con una montagna di dango. Tutti e due hanno giurato di farla pagare a [[kaido|Kaido]].',
+      en: 'In the prison mine of Udon Luffy and Kid are put to hard labour. They haul huge blocks of stone in exchange for food: a single dumpling for every five blocks. Kid works so fast that he is paid with a mountain of dumplings. Both of them have sworn to make [[kaido|Kaido]] pay.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The prisoners rise and the Udon mine falls: Luffy, Hyogoro. */
+export const UDON_FALLS = {
+  episode: 949,
+  chapter: 949,
+  value: {
+    title: { it: 'Udon cade', en: 'Udon falls' },
+    body: {
+      it: 'Le guardie di Udon sparano sui prigionieri proiettili carichi di un virus che brucia il corpo e si trasmette al tatto, e i contagiati si rivoltano contro il gruppo di Rufy: senza la loro ribellione non sarebbe successo niente. Allora Rufy abbraccia i malati e prende il virus su di sé. Ha fatto una promessa, dice: un Paese di Wano dove nessuno patisca più la fame. Ognuno scelga da che parte stare. Quando Rufy annoda la proboscide dell’elefante di [[babanuki|Babanuki]], la granata del direttore gli esplode dentro, e i prigionieri insorgono e travolgono [[daifugo|Daifugo]]. Udon è loro.',
+      en: 'Udon’s guards fire bullets into the prisoners carrying a virus that burns the body and spreads at a touch, and the infected turn on Luffy’s group: none of this would have happened without their rebellion. So Luffy wraps his arms around the sick and takes the virus on himself. He has made a promise, he says: a Wano where nobody goes hungry again. Each of them must choose a side. When Luffy knots the trunk of [[babanuki|Babanuki]]’s elephant, the warden’s own shell goes off inside him, and the prisoners rise and overwhelm [[daifugo|Daifugo]]. Udon is theirs.',
+    },
+  },
+} satisfies Dated<Story>
 
 /**
  * The dated stories for characters introduced in this saga. Each entry is
@@ -487,20 +626,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 618,
-      chapter: 692,
-      value: {
-        title: {
-          it: 'Caesar oltre il portone',
-          en: 'Caesar goes through the gate',
-        },
-        body: {
-          it: '[[caesar-clown|Caesar Clown]] chiede pietà e offre a Rufy un posto nella sua organizzazione. Rufy lo colpisce allo stomaco e lo scaglia oltre il portone che dà sul passaggio di fuga. Quando [[trafalgar-law|Law]] gli chiede dov’è Caesar, Rufy indica il corridoio. Law gli ricorda che erano venuti per catturarlo.',
-          en: '[[caesar-clown|Caesar Clown]] begs for mercy and offers Luffy a place in his operation. Luffy strikes him in the stomach and sends him flying through the gate to the escape passage. When [[trafalgar-law|Law]] asks where Caesar is, Luffy points down the corridor. Law reminds him they came to capture Caesar.',
-        },
-      },
-    },
+    CAESAR_GATE,
     {
       episode: 726,
       value: {
@@ -559,11 +685,13 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Il primo pugno a Kaido', en: 'The first punch at Kaido' },
         body: {
-          it: 'Il fuoco di [[kaido|Kaido]] spazza via il castello in rovina sulla collina e Rufy risponde con un pugno gigante del Gear Third sulla testa del drago, che lo abbatte a terra. Poi trova ferita [[speed|Speed]], la centaura che riportava a casa [[tama|O-Tama]], e crede che la bambina sia morta. Richiama Kaido a battersi e gli getta addosso tutto quello che ha, Gear Fourth compreso; basta un colpo solo a chiudere la lotta. Anche svenuto, il suo Haki del Re Conquistatore stende gli uomini mandati a incatenarlo. [[basil-hawkins|Hawkins]] lo porta via, e Rufy si ritrova nella miniera-prigione di Udon, nella cella accanto a [[eustass-kid|Kidd]], che ha giurato la stessa vendetta.',
-          en: '[[kaido|Kaido]]’s fire tears through the ruined castle on the hill, and Luffy answers with a giant Gear Third fist to the dragon’s head that knocks him to the ground. Then he finds [[speed|Speed]], the centaur who was taking [[tama|Tama]] home, lying hurt, and believes the girl is dead. He calls Kaido back to his feet and throws everything he has at him, Gear Fourth included; a single blow ends it. Even unconscious, his Conqueror’s Haki drops the men sent to chain him. [[basil-hawkins|Hawkins]] takes him away, and Luffy wakes in the prison mine of Udon, in the cell next to [[eustass-kid|Kid]], who has sworn the same revenge.',
+          it: 'Il fuoco di [[kaido|Kaido]] spazza via il castello in rovina sulla collina e Rufy risponde con un pugno gigante del Gear Third sulla testa del drago, che lo abbatte a terra. Poi trova ferita [[speed|Speed]], la centaura che riportava a casa [[tama|O-Tama]], e scopre che Kaido ha colpito anche la bambina. Richiama Kaido a battersi e gli getta addosso tutto quello che ha, Gear Fourth compreso; basta un colpo solo a chiudere la lotta. Anche svenuto, il suo Haki del Re Conquistatore stende gli uomini venuti a portarlo via. Kaido lo fa rinchiudere per piegarne la volontà, e Rufy finisce nella miniera-prigione di Udon, nella cella accanto a [[eustass-kid|Kidd]], che ha giurato la stessa vendetta.',
+          en: '[[kaido|Kaido]]’s fire tears through the ruined castle on the hill, and Luffy answers with a giant Gear Third fist to the dragon’s head that knocks him to the ground. Then he finds [[speed|Speed]], the centaur who was taking [[tama|Tama]] home, lying hurt, and learns that Kaido struck the girl down too. He calls Kaido back to his feet and throws everything he has at him, Gear Fourth included; a single blow ends it. Even unconscious, his Conqueror’s Haki drops the men who come to take him away. Kaido has him locked up to break his will, and Luffy ends up in the prison mine of Udon, in the cell next to [[eustass-kid|Kid]], who has sworn the same revenge.',
         },
       },
     },
+    FIVE_BLOCKS,
+    UDON_FALLS,
     {
       episode: 956,
       chapter: 955,
@@ -859,26 +987,8 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 613,
-      value: {
-        title: { it: 'La donna di neve', en: 'The snow woman' },
-        body: {
-          it: '[[tashigi|Tashigi]] resta a combattere [[monet|Monet]] perché è convinta che Zoro non colpirà una donna, e glielo dice in faccia, citando il duello che ebbero anni prima. Zoro nega, si siede e la lascia provare. Quando i denti di Monet si chiudono sulla spalla di Tashigi le apre la guancia con una lama annerita per farla mollare, poi chiede se una delle due abbia mai incontrato una bestia selvatica che prometteva di non mordere. Taglia Monet in due per il lungo senza annerire la lama, così la neve si richiude, e Tashigi la finisce.',
-          en: '[[tashigi|Tashigi]] stays to fight [[monet|Monet]] because she is sure Zoro will not cut a woman, and says so to his face, citing the duel they had years before. Zoro denies it, sits down and lets her try. When Monet’s teeth close on Tashigi’s shoulder he opens the snow woman’s cheek with a blackened blade to make her let go, then asks whether either of them has ever met a wild animal that promised not to bite. He splits Monet down the middle with the blade left plain, so the snow closes again, and Tashigi finishes her.',
-        },
-      },
-    },
-    {
-      episode: 719,
-      value: {
-        title: { it: 'Il gigante di pietra', en: 'The stone giant' },
-        body: {
-          it: '[[pica|Pica]] raccoglie la pietra di tutto il paese in un corpo solo e lo cammina verso l’altopiano dove il vecchio re e la sua gente hanno scelto di non scappare. [[orlumbus|Orlumbus]] lancia Zoro in aria. Tre spade e due mani annerite: taglia il gigante in due a metà, poi dimezza quello che resta, poi insegue l’uomo dentro la roccia che cade, il braccio, le dita, ancora il braccio, finché Pica non deve farsi vedere. Zoro ricorda la sconfitta contro [[dracule-mihawk|Mihawk]], e gli apre l’elmo.',
-          en: '[[pica|Pica]] gathers the stone of the whole country into one body and walks it at the plateau where the old king and his people have decided not to run. [[orlumbus|Orlumbus]] throws Zoro into the air. Three swords and both hands blackened: he cuts the giant in half across the middle, halves what is left, then hunts the man himself through the falling rock — the arm, the fingers, the arm again — until Pica has to show his face. Zoro remembers losing to [[dracule-mihawk|Mihawk]], and opens his helmet.',
-        },
-      },
-    },
+    SNOW_WOMAN,
+    STONE_GIANT,
     {
       episode: 956,
       value: {
@@ -1229,30 +1339,8 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 677,
-      value: {
-        title: {
-          it: 'I giocattoli tornano umani',
-          en: 'The toys turn human again',
-        },
-        body: {
-          it: 'A Dressrosa i nani lo credono l’eroe venuto a salvarli, e lui glielo lascia credere, come sempre. Il piano è far mangiare a [[sugar|Sugar]] un frutto piccantissimo: se sviene, ogni giocattolo è libero, e i giocattoli un tempo erano persone dimenticate da chiunque le amasse. Il piano fallisce, i nani cadono e [[nico-robin|Nico Robin]] diventa un giocattolo. Usop scappa. Poi sente [[trebol|Trebol]] deriderli mentre loro continuano a credere in lui, torna indietro, confessa ogni bugia e attacca. Viene pestato. [[sugar|Sugar]] gli spinge il frutto in bocca, e la smorfia che gli deforma la faccia la spaventa a tal punto che sviene: in tutta l’isola i giocattoli tornano umani.',
-          en: 'In Dressrosa the dwarves take him for the hero who has come to save them, and he lets them, as always. The plan is to make [[sugar|Sugar]] eat a searing-hot fruit: if she passes out, every toy is freed, and the toys were once people forgotten by all who loved them. The plan fails, the dwarves fall and [[nico-robin|Nico Robin]] becomes a toy. Usopp runs. Then he hears [[trebol|Trebol]] mock them while they still believe in him, turns back, confesses every lie and attacks. He is beaten flat. [[sugar|Sugar]] shoves the fruit into his mouth, and the grimace that twists his face frightens her so badly she faints: across the island, the toys turn human again.',
-        },
-      },
-    },
-    {
-      episode: 697,
-      chapter: 758,
-      value: {
-        title: { it: 'Un tiro verso il palazzo', en: 'A shot into the palace' },
-        body: {
-          it: 'Con [[viola|Viola]] a guidare la mira, Usop punta contro [[sugar|Sugar]] attraverso una finestra del palazzo. Lei sta per raggiungere [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]]. Poco prima di tirare, Usop percepisce dove si trovano tutti e tre. Il suo tiro porta il disegno di [[kanjuro|Kanjuro]] che riproduce la faccia che ha già spaventato Sugar. Lei lo vede e perde di nuovo i sensi.',
-          en: 'With [[viola|Viola]] guiding his aim, Usopp lines up a shot at [[sugar|Sugar]] through a palace window. She is about to reach [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]]. Just before he fires, he senses where all three are. His shot carries [[kanjuro|Kanjuro]]’s drawing of the face that frightened Sugar before. She sees it and passes out again.',
-        },
-      },
-    },
+    TOYS_HUMAN,
+    PALACE_SHOT,
     {
       episode: 746,
       value: {
@@ -1528,17 +1616,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 764,
-      chapter: 813,
-      value: {
-        title: { it: 'Va a incontrare una donna', en: 'Off to meet a woman' },
-        body: {
-          it: 'Sanji chiede a Bege carta e penna, scrive un biglietto e lo dà a [[nami|Nami]]: deve sistemare da solo una questione di famiglia. Poi getta i compagni incatenati fuori dal corpo di [[capone-bege|Bege]] e punta una pistola alla testa di [[caesar-clown|Caesar]]. Ha capito tutto: chi ha reso la sua taglia valida solo da vivo è chi organizza il matrimonio, quindi gli uomini di Bege non possono toccarlo. Andrà, se la sua ciurma viene risparmiata. Alle spalle di Bege compare [[nekomamushi|Gatto-vipera]]. Sanji promette di tornare, e Bege fugge con lui dentro di sé. Il biglietto dice che va a incontrare una donna, e che tornerà.',
-          en: 'Sanji asks Bege for pen and paper, writes a note and gives it to [[nami|Nami]]: he must settle a matter of his family alone. Then he throws his chained crewmates out of [[capone-bege|Bege]]’s body and holds a gun to [[caesar-clown|Caesar]]’s head. He has worked it out: whoever made his bounty valid only alive is the one arranging the wedding, so Bege’s men cannot touch him. He will go, if his crew is spared. [[nekomamushi|Nekomamushi]] appears behind Bege. Sanji promises to come back, and Bege runs with him inside. His note says he is going to meet a woman, and will be back.',
-        },
-      },
-    },
+    OFF_TO_MEET,
     {
       episode: 794,
       chapter: 837,
@@ -1587,17 +1665,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 832,
-      chapter: 862,
-      value: {
-        title: { it: 'Il primo a dirlo', en: 'The first to say it' },
-        body: {
-          it: 'All’altare, quando il velo si alza, [[charlotte-pudding|Pudding]] scopre a Sanji il terzo occhio in mezzo alla fronte, la pistola già pronta sotto il bianco dell’abito: è il momento stabilito per ucciderlo. Ma Sanji, invece di indietreggiare, le dice che quell’occhio è bellissimo. Nessuno gliel’aveva mai detto, nemmeno sua madre, che anzi le aveva sempre ordinato di nasconderlo dietro la frangia. Pudding crolla in ginocchio in lacrime, incapace in quell’istante di premere il grilletto sul primo che ha trovato bello ciò che tutti le hanno insegnato a odiare di sé.',
-          en: 'At the altar, when the veil is lifted, [[charlotte-pudding|Pudding]] shows Sanji the third eye in the middle of her forehead, the gun already ready under her white dress: this is the moment set for killing him. But Sanji, instead of recoiling, tells her that eye is beautiful. No one had ever said that to her, not even her own mother, who had always ordered her to keep it hidden under her bangs. Pudding collapses to her knees in tears, unable in that instant to pull the trigger on the first person who called beautiful what everyone taught her to hate about herself.',
-        },
-      },
-    },
+    FIRST_TO_SAY_IT,
     {
       episode: 866,
       value: {
@@ -2953,17 +3021,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 1156,
-      chapter: 1126,
-      value: {
-        title: { it: 'Un colpo solo', en: 'One shot' },
-        body: {
-          it: 'Su un’isola che appartiene alla ciurma del Rosso, [[bartolomeo|Bartolomeo]] ha bruciato la loro bandiera e issato quella di [[monkey-d-luffy|Rufy]]. Pur di non portare a Rufy il veleno che gli hanno consegnato, lo beve lui stesso; ma il veleno era finto, e [[shanks|Shanks]] lo lascia andare. Il Barto Club scappa in fretta. Yasop però non ha finito con loro: da lontano spara alla loro nave, che esplode e affonda, e la sorte dell’equipaggio resta sconosciuta.',
-          en: 'On an island that belongs to the Red Hair Pirates, [[bartolomeo|Bartolomeo]] has burned their flag and raised [[monkey-d-luffy|Luffy]]’s. Rather than give Luffy the poison he was handed, he drinks it himself; but the poison was fake, and [[shanks|Shanks]] lets him go. The Barto Club hurries away. Yasopp is not finished with them: from far off he fires at their ship, which explodes and sinks, and the crew’s fate is left unknown.',
-        },
-      },
-    },
+    ONE_SHOT,
   ],
   'higuma': [
     {

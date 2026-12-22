@@ -239,6 +239,17 @@ const MOVED: Moved[] = [
     'Beasts Pirates, governor-general; fell at Wano',
   ],
   ['kurozumi-orochi', 1078, 1051, 'Shogun of Wano', 'Deposed'],
+  // #2243: Miss Wednesday's duck at 65, Vivi's once she is (ch 114, ep 67),
+  // and captain of Alabasta's duck squad at "Captain Karoo", ch 183 p. 13,
+  // ep 113.
+  ['karoo', 67, 114, 'Miss Wednesday’s mount', 'Vivi’s mount', true],
+  [
+    'karoo',
+    113,
+    183,
+    'Vivi’s mount',
+    'Vivi’s mount; Alabasta’s Super Spot-Billed Duck Squad, captain',
+  ],
   // #1682: she opens on the beach, ep 893 / ch 911, as a girl of Kuri;
   // Hitetsu names Amigasa Village at ch 912, ep 894.
   ['tama', 893, 911, undefined, 'Kuri, Wano', true],
@@ -474,6 +485,37 @@ const MOVED: Moved[] = [
     'Blackbeard Pirates; former prisoner of Impel Down level 6',
     'Blackbeard Pirates, ship captain',
   ],
+  // #2228: the Udon mine, taken by Luffy's alliance in ch 949 / ep 949; the
+  // call to Blackbeard from Devon's ship, ch 1122 p. 4-5 / ep 1153.
+  [
+    'caribou',
+    919,
+    926,
+    'Caribou Pirates, captain',
+    'Prisoner in the Udon mine',
+  ],
+  [
+    'caribou',
+    949,
+    949,
+    'Prisoner in the Udon mine',
+    'Caribou Pirates, captain',
+  ],
+  [
+    'caribou',
+    1153,
+    1122,
+    'Caribou Pirates, captain',
+    'Caribou Pirates, captain, taken aboard by the Blackbeard Pirates',
+  ],
+  // #2228: home from the Reverie, ch 956 p. 2-4 / ep 957.
+  [
+    'shirahoshi',
+    957,
+    956,
+    'Ryugu Kingdom, princess, at the Reverie',
+    'Ryugu Kingdom, princess',
+  ],
 ]
 
 const CASES = MOVED.flatMap(([id, episode, chapter, from, to, onRecord]) =>
@@ -599,6 +641,20 @@ describe('One Piece affiliations moved to the scene that tells them', () => {
     ({ faction, gate, id, joins, unit }) => {
       expect(inFaction(id, faction, bookmark(unit, gate - 1))).toBe(!joins)
       expect(inFaction(id, faction, bookmark(unit, gate))).toBe(joins)
+    },
+  )
+
+  // Blackbeard only agrees to hear him out: aboard, not one of the crew.
+  it.each([
+    ['episode', 1153],
+    ['chapter', 1122],
+  ] as const)(
+    'keeps Caribou out of the Blackbeard Pirates from %s %i',
+    (unit, gate) => {
+      const at = bookmark(unit, gate)
+
+      expect(inFaction('caribou', 'blackbeard-pirates', at)).toBe(false)
+      expect(inFaction('caribou', 'independent', at)).toBe(true)
     },
   )
 })

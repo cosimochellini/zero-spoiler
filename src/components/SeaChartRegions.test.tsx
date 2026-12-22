@@ -129,7 +129,10 @@ function outlineOf(container: HTMLElement): SVGPathElement {
   return outline
 }
 
-/** jsdom has no pointer capture; the frame takes the pointer once it drags. */
+/**
+ * jsdom's setPointerCapture accepts only pointer 1, its mouse, and throws for
+ * the other ids these tests use; the frame takes the pointer once it drags.
+ */
 function stubPointerCapture(): void {
   Object.defineProperty(HTMLElement.prototype, 'setPointerCapture', {
     configurable: true,
