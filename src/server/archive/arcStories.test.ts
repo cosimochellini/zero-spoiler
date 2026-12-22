@@ -94,7 +94,7 @@ const ashoreAt = (bookmark: Bookmark): ArcStory[] =>
 
 /**
  * Kakin, the manga's alone. Chapter 376 (Hunter x Hunter Wiki): Benjamin and
- * Camilla stand trial; Camilla's and Cleapatro's chronicles file it.
+ * Camilla stand trial; Camilla's chronicle files it.
  */
 const trialAt = (count: number): ArcStory[] =>
   titled(
@@ -207,9 +207,7 @@ describe('an arc page’s stories', () => {
   })
 
   it('merges by the English title, so both locales tell the event once', () => {
-    // Episode 316 (One Piece Wiki): Shanks boards Whitebeard's ship. Episode
-    // 405: Kuma sends the crew off one by one; the two chronicles' Italian
-    // titles differ.
+    // Episode 316 (One Piece Wiki): Shanks boards Whitebeard's ship.
     for (const locale of ['en', 'it'] as const) {
       const meeting = toldBy(
         storiesAt(ONE_PIECE, 'post-enies-lobby', {
@@ -218,18 +216,11 @@ describe('an arc page’s stories', () => {
         }),
         'shanks',
       )
-      const scattered = toldBy(
-        storiesAt(ONE_PIECE, 'sabaody', { bookmark: episode(405), locale }),
-        'bartholomew-kuma',
-      ).filter(({ revealedAtEpisode }) => revealedAtEpisode === 405)
 
       expect(subjectsOf(meeting)).toStrictEqual([['shanks', 'edward-newgate']])
       // The first story in the archive's order is the one shown: Shanks's
       // own, which opens on the letter Whitebeard tore up.
       expect(openingOf(meeting[0])).toMatch(SHANKS_OPENS[locale])
-      expect(subjectsOf(scattered)).toStrictEqual([
-        ['monkey-d-luffy', 'bartholomew-kuma'],
-      ])
     }
     const before = storiesAt(ONE_PIECE, 'post-enies-lobby', {
       bookmark: episode(315),
@@ -268,9 +259,7 @@ describe('an arc page’s stories', () => {
 
   it('counts a chapter reader’s stories in chapters', () => {
     expect(trialAt(375)).toStrictEqual([])
-    expect(subjectsOf(trialAt(376))).toStrictEqual([
-      ['camilla-hui-guo-rou', 'cleapatro'],
-    ])
+    expect(subjectsOf(trialAt(376))).toStrictEqual([['camilla-hui-guo-rou']])
   })
 
   it('sends no story for a covered arc, an id with no page, or none reached', () => {

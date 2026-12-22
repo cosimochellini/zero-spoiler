@@ -859,7 +859,7 @@ export const wanoChronicles = {
       episode: 1076,
       chapter: 1049,
       value: {
-        title: { it: 'L’ultima testa', en: 'The last head' },
+        title: { it: 'Dopo tanto tempo', en: 'After so long' },
         body: {
           it: 'Libero dal chiodo di kairoseki, a [[kurozumi-orochi|Orochi]] resta una sola testa di serpente, e vuole portarsi dietro [[kozuki-hiyori|Hiyori]]: berranno di nuovo insieme nella prossima vita, dice, e nessuno deve prendere alla leggera il rancore dei Kurozumi. Denjiro raggiunge il deposito del tesoro in tempo e gli taglia quell’ultima testa. Poi stringe Hiyori tra le braccia. Ha sopportato tanto, le dice, e per così tanto tempo. Per anni l’ha cresciuta nella capitale sotto un altro nome, e ha nascosto il proprio dietro un altro volto.',
           en: 'Freed of the seastone nail, [[kurozumi-orochi|Orochi]] has one serpent head left, and he means to take [[kozuki-hiyori|Hiyori]] with him: they will drink together again in the next life, he says, and nobody should take the Kurozumi grudge lightly. Denjiro reaches the treasure repository in time and cuts that last head off. Then he takes Hiyori in his arms. She has endured a great deal, he tells her, and for such a long time. For years he raised her in the capital under another name, and hid his own behind another face.',
@@ -951,7 +951,7 @@ export const wanoChronicles = {
     {
       episode: 1009,
       value: {
-        title: { it: 'Un colpo solo', en: 'A single blow' },
+        title: { it: 'Il colpo di Yamato', en: 'Yamato’s blow' },
         body: {
           it: 'Nella torre dove [[yamato|Yamato]] sta sfondando gli scudi della fanteria corazzata, [[sasaki|Sasaki]] si prepara ad affrontarlo di persona. Non ne ha il tempo: nella sala piombano [[franky|Franky]] e, dietro di lui, Hatcha, ancora all’inseguimento del suo robot. Yamato affronta il gigante e lo abbatte con un colpo solo. Poi scappa con [[shinobu|Shinobu]] e [[momonosuke|Momonosuke]], mentre Sasaki manda una squadra a inseguirli e la sua fanteria si prepara a combattere Franky. Hatcha resta a terra.',
           en: 'In the tower where [[yamato|Yamato]] is breaking through the shields of the armoured division, [[sasaki|Sasaki]] gets ready to fight him himself. He never gets the chance: [[franky|Franky]] bursts in, and behind him Hatcha, still chasing his robot. Yamato takes on the giant and brings him down with a single blow. Then he escapes with [[shinobu|Shinobu]] and [[momonosuke|Momonosuke]], while Sasaki sends a squad after them and his armoured division turns to fight Franky. Hatcha stays down.',
@@ -1704,7 +1704,7 @@ export const wanoChronicles = {
       episode: 1000,
       chapter: 990,
       value: {
-        title: { it: 'Di nuovo libero', en: 'Free again' },
+        title: { it: 'Liberato dall’esplosione', en: 'Freed by the blast' },
         body: {
           it: 'Il colpo di [[charlotte-linlin|Big Mom]] distrugge l’albero a cui Sasaki è incatenato, e lui non è più prigioniero. I suoi uomini lo trovano lì. L’uomo che aveva preso per [[kyoshiro|Kyoshiro]], racconta loro, lo ha tradito: è uno dei Nove Foderi Rossi di [[kozuki-oden|Oden]].',
           en: '[[charlotte-linlin|Big Mom]]’s blast destroys the tree Sasaki is chained to, and he is no longer held. His men find him there. The man he took for [[kyoshiro|Kyoshiro]], he tells them, has betrayed him: he is one of [[kozuki-oden|Oden]]’s Nine Red Scabbards.',

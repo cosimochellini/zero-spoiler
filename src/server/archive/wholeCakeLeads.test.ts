@@ -400,7 +400,7 @@ const STORIES = [
   },
   {
     owner: 'charlotte-mont-dor',
-    en: 'The Prisoner Library',
+    en: 'A call from Big Mom',
     episode: 812,
     chapter: 855,
   },
@@ -541,7 +541,12 @@ const STORIES = [
   { owner: 'belo-betty', en: 'The East Army', episode: 1133, chapter: 1099 },
   { owner: 'morley', en: 'Out of the ground', episode: 880, chapter: 905 },
   { owner: 'morley', en: 'A giant in the wall', episode: 883, chapter: 905 },
-  { owner: 'morley', en: 'Against an admiral', episode: 1117, chapter: 1083 },
+  {
+    owner: 'morley',
+    en: 'The fight in Mary Geoise',
+    episode: 1117,
+    chapter: 1083,
+  },
   { owner: 'morley', en: 'Morley takes Kuma', episode: 1118, chapter: 1084 },
   { owner: 'karasu', en: 'The loudspeaker', episode: 880, chapter: 905 },
   { owner: 'karasu', en: 'Held back', episode: 888, chapter: 908 },
