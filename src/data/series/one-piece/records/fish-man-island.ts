@@ -1203,8 +1203,8 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Shark of the Ryugu Palace',
       },
       log: {
-        it: 'Nelle profondità, i Cappello di Paglia mettono al tappeto il kraken che lo teneva stretto, e lui si ferma davanti a loro come per ringraziarli. Ricompare sull’Isola degli Uomini-Pesce accanto al re, che gli chiede se sono davvero quelli giusti. Sono loro, e il re li invita al Palazzo di Ryugu.',
-        en: 'Down in the deep, the Straw Hats knock out the kraken that had him in its grip, and he stops in front of them as if to say thank you. He turns up again on Fish-Man Island beside the king, who asks him whether these are really the right people. They are, and the king invites them to the Ryugu Palace.',
+        it: 'Nelle profondità, i Cappello di Paglia mettono al tappeto il kraken che lo teneva stretto. Ricompare sull’Isola degli Uomini-Pesce accanto al re, che gli chiede se sono davvero quelli giusti. Sono loro, e il re li invita al Palazzo di Ryugu.',
+        en: 'Down in the deep, the Straw Hats knock out the kraken that had him in its grip. He turns up again on Fish-Man Island beside the king, who asks him whether these are really the right people. They are, and the king invites them to the Ryugu Palace.',
       },
       status: [{ episode: 530, value: 'alive' }],
       affiliation: [

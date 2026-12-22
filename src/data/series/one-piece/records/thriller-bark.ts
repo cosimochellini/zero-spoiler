@@ -298,8 +298,8 @@ export const thrillerBark: OnePieceSaga = {
       // Ordinary words (the Nyaban Brothers).
       shortNames: { drop: ['Brothers', 'Fratelli'] },
       summary: {
-        it: 'Due pirati, uno basso e mascherato e uno alto e allampanato, che vivono da tre anni senza ombra nella foresta di Thriller Bark e intanto collezionano quelle degli altri.',
-        en: 'Two pirates, one short and masked and one tall and lanky, who have lived three years without their shadows in the forest of Thriller Bark, collecting other people’s in the meantime.',
+        it: 'Due pirati, uno basso e mascherato e uno alto e allampanato, che vivono senza ombra nella foresta di Thriller Bark e intanto collezionano quelle degli altri.',
+        en: 'Two pirates, one short and masked and one tall and lanky, who live without their shadows in the forest of Thriller Bark, collecting other people’s in the meantime.',
       },
       visual: { art: 'risky-brothers', tint: 'azure' },
     },
@@ -695,8 +695,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles.hildon,
       role: { it: 'Guida per la villa', en: 'Guide to the mansion' },
       log: {
-        it: 'Ha visto un cane a tre teste inseguire tre pirati appena sbarcati e li ha seguiti di nascosto, per proteggerli in caso di bisogno, o almeno così dice. Avverte che di notte la foresta diventa pericolosa, e che il posto migliore per aspettare i compagni è la villa di un celebre dottore, dove la sua carrozza può portarli. Sopra l’occhio destro ha un numero impresso.',
-        en: 'He watched a three-headed dog chase three newly landed pirates and followed them in secret, to protect them should they need it, or so he says. The forest turns dangerous at night, he warns, and the best place to wait for their friends is the mansion of a celebrated doctor, where his carriage can take them. A number is stamped above his right eye.',
+        it: 'Appeso a un ramo, trova tre pirati appena sbarcati che si nascondono da un cane a tre teste, e offre loro un passaggio in carrozza fino alla villa di un celebre dottore. Sopra l’occhio destro ha un numero impresso.',
+        en: 'Hanging from a branch, he finds three newly landed pirates hiding from a three-headed dog, and offers them a carriage ride to the mansion of a celebrated doctor. A number is stamped above his right eye.',
       },
       status: [
         { episode: 339, value: 'unknown' },
@@ -720,8 +720,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles['cerberus-thriller-bark'],
       role: { it: 'Cane da guardia', en: 'Guard dog' },
       log: {
-        it: 'Sta all’ingresso dell’isola, e insegue i primi tre che sbarcano su per una scalinata fino alla foresta. Due teste sono di cane e la terza di volpe: Chopper glielo fa notare, e questo la fa solo arrabbiare di più. Quando i tre si nascondono su un albero, li perde e continua a cercarli.',
-        en: 'It stands at the entrance to the island, and chases the first three to come ashore up a flight of stairs and into the forest. Two of its heads are a dog’s and the third is a fox’s: Chopper points this out, which only makes it angrier. When the three hide up a tree, it loses them and goes on looking.',
+        it: 'Sta all’ingresso dell’isola, e insegue tre pirati appena sbarcati su per una scalinata fino alla foresta. Due teste sono di cane e la terza di volpe: Chopper glielo fa notare, e questo lo fa solo arrabbiare di più. Quando i tre si nascondono su un albero, li perde e continua a cercarli.',
+        en: 'It stands at the entrance to the island, and chases three newly landed pirates up a flight of stairs and into the forest. Two of its heads are a dog’s and the third is a fox’s: Chopper points this out, which only makes it angrier. When the three hide up a tree, it loses them and goes on looking.',
       },
       status: [
         { episode: 339, value: 'unknown' },
@@ -733,8 +733,8 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 339,
           value: {
-            it: 'Thriller Bark, guardiano del fossato',
-            en: 'Thriller Bark, guard of the moat',
+            it: 'Thriller Bark, guardiano dell’ingresso',
+            en: 'Thriller Bark, guard of the entrance',
           },
         },
       ],
@@ -884,8 +884,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles.tararan,
       role: { it: 'Capitano dei topi-ragno', en: 'Captain of the spider mice' },
       log: {
-        it: 'Era lui a tessere la ragnatela che ha intrappolato la Sunny, e i suoi topi-ragno hanno portato via i Cappello di Paglia uno alla volta, sbucando dal buio o da un angolo cieco. Fermava gli intrusi sui ponti della villa sparando dai palmi una tela che la forza bruta non spezza. Uno spadaccino scheletro lo ha fatto a pezzi con un fendente solo, e la sua ombra è volata via.',
-        en: 'He spun the web that trapped the Sunny, and his spider mice carried the Straw Hats off one at a time, out of the dark or from a blind spot. He stopped intruders on the mansion’s bridges by shooting from his palms a web that brute force cannot break. A skeleton swordsman cut through him with a single stroke, and his shadow flew away.',
+        it: 'Era lui a tessere la ragnatela che ha intrappolato la Sunny, e i suoi topi-ragno hanno portato via i Cappello di Paglia uno alla volta, sbucando dal buio o da un angolo cieco. Fermava gli intrusi sui ponti della villa sparando dai palmi una tela che il fuoco distrugge. Uno spadaccino scheletro lo ha fatto a pezzi con un fendente solo, e la sua ombra è volata via.',
+        en: 'He spun the web that trapped the Sunny, and his spider mice carried the Straw Hats off one at a time, out of the dark or from a blind spot. He stopped intruders on the mansion’s bridges by shooting from his palms a web that fire destroys. A skeleton swordsman cut through him with a single stroke, and his shadow flew away.',
       },
       status: [{ episode: 349, value: 'deceased' }],
       affiliation: [
@@ -906,8 +906,8 @@ export const thrillerBark: OnePieceSaga = {
         en: 'Rolling Pirates crewmen',
       },
       log: {
-        it: 'Sono salpati con i Pirati di Rolling agli ordini di Laura, e da tre anni si nascondono nella foresta di Thriller Bark senza ombra, insieme alle altre vittime dell’isola. Hanno imparato che l’ombra di uno zombie purificato si può catturare e infilare in un corpo vivo, e ne hanno messe da parte parecchie. Da soli non possono battere Moria, così aspettano qualcuno abbastanza forte a cui prestarle.',
-        en: 'They sailed with the Rolling Pirates under Lola, and for three years they have hidden without shadows in the forest of Thriller Bark, with the island’s other victims. They have learned that the shadow of a purified zombie can be caught and pushed into a living body, and they have put a good many aside. They cannot beat Moria on their own, so they wait for someone strong enough to lend them to.',
+        it: 'Sono salpati con i Pirati di Rolling agli ordini di Laura, e si nascondono nella foresta di Thriller Bark senza ombra, insieme alle altre vittime dell’isola. Hanno imparato che l’ombra di uno zombie purificato si può catturare e infilare in un corpo vivo, e ne hanno messe da parte parecchie. Da soli non possono battere Moria, così aspettano qualcuno abbastanza forte a cui prestarle.',
+        en: 'They sailed with the Rolling Pirates under Lola, and they hide without shadows in the forest of Thriller Bark, with the island’s other victims. They have learned that the shadow of a purified zombie can be caught and pushed into a living body, and they have put a good many aside. They cannot beat Moria on their own, so they wait for someone strong enough to lend them to.',
       },
       status: [{ episode: 370, value: 'alive' }],
       affiliation: [

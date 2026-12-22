@@ -1067,7 +1067,7 @@ export const fishManIslandRelationships = {
           type: { en: 'Keeper', it: 'Custode' },
           summary: {
             en: 'Wadatsumi stops Ankoro from swallowing the Straw Hats’ ship.',
-            it: 'Wadatsumi impedisce ad Ankoro di inghiottire la nave dei Cappello di Paglia.',
+            it: 'Wadatsumi impedisce a Lucetto di inghiottire la nave dei Cappello di Paglia.',
           },
         },
         {
@@ -1075,7 +1075,7 @@ export const fishManIslandRelationships = {
           type: { en: 'Captain', it: 'Capitano' },
           summary: {
             en: 'Ankoro accompanies Vander Decken’s crew in the deep sea.',
-            it: 'Ankoro accompagna la ciurma di Van Der Decken nelle profondità marine.',
+            it: 'Lucetto accompagna la ciurma di Van Der Decken nelle profondità marine.',
           },
         },
       ],
@@ -1167,7 +1167,7 @@ export const fishManIslandRelationships = {
           },
           summary: {
             en: 'Wadatsumi stops Ankoro from eating the Straw Hats’ ship.',
-            it: 'Wadatsumi impedisce ad Ankoro di mangiare la nave dei Cappello di Paglia.',
+            it: 'Wadatsumi impedisce a Lucetto di mangiare la nave dei Cappello di Paglia.',
           },
         },
       ],
