@@ -238,7 +238,7 @@ const ODEN_FACE_SOURCE = {
 
 const NEVER_HANDED_OVER_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_768',
-  note: 'Shared with Kin’emon and Momonosuke, unlinked in the shared text. Pinned at chapter 817 (Chapter_817: the crest, Momonosuke stopping the quarrel, the bow, the truce, the Whale Tree and the chained ninja), so the ninja is left unnamed and unlinked: Raizo’s record opens at chapter 824. Episode_768 Long Summary: Kin’emon shows the crest on his back; the rulers quarrel again and Momonosuke shouts that it would make his father sad; they bow to him; Kin’emon reveals Momonosuke is the son and heir of a daimyo (Oden, filed 960, left unnamed); the rulers clasp hands in a truce; they lead everyone up the Whale Tree to a hidden entrance, where Raizo, chained to a red poneglyph, tearfully asks why the minks bringing him food were injured. Nekomamushi page: Qref chap=817 ep=768. No chapter pin: Raizo’s record opens at chapter 824, so the story waits for it.',
+  note: 'Shared with Kin’emon and Momonosuke, unlinked in the shared text. Pinned at chapter 817 (Chapter_817: the crest, Momonosuke stopping the quarrel, the bow, the truce, the Whale Tree and the chained ninja), where Raizo’s record opens too; the ninja stays unnamed and unlinked. Episode_768 Long Summary: Kin’emon shows the crest on his back; the rulers quarrel again and Momonosuke shouts that it would make his father sad; they bow to him; Kin’emon reveals Momonosuke is the son and heir of a daimyo (Oden, filed 960, left unnamed); the rulers clasp hands in a truce; they lead everyone up the Whale Tree to a hidden entrance, where Raizo, chained to a red poneglyph, tearfully asks why the minks bringing him food were injured. Nekomamushi page: Qref chap=817 ep=768.',
 }
 
 const JUST_THIS_ONCE_SOURCE = {
@@ -343,7 +343,7 @@ const DRESSROSA_SEASTONE = {
 
 const DRESSROSA_ZOU_ASK = {
   source: 'https://onepiece.fandom.com/wiki/Episode_771',
-  note: 'Shared with Kin’emon and Momonosuke, unlinked in both. Chapter 819 and episode 771: the samurai say they mean to take back their country, open its borders and bring down Kaido; Kin’emon and the other retainers ask Luffy and Law for help; Luffy refuses and tells the crying Momonosuke that as their leader he must ask; Momonosuke begs Luffy to help take Kaido down; Luffy agrees and the alliance of pirates, minks and samurai is formed. Raizo, whose record opens at chapter 824, stays one of “the other retainers”; Oden is left out. Left out: the shogun as a target and Momonosuke’s reasons (the chapter has his parents’ death, the episode his retainers). https://onepiece.fandom.com/wiki/Chapter_819',
+  note: 'Shared with Kin’emon and Momonosuke, unlinked in both. Chapter 819 and episode 771: the samurai say they mean to take back their country, open its borders and bring down Kaido; Kin’emon and the other retainers ask Luffy and Law for help; Luffy refuses and tells the crying Momonosuke that as their leader he must ask; Momonosuke begs Luffy to help take Kaido down; Luffy agrees and the alliance of pirates, minks and samurai is formed. Raizo, left unnamed, stays one of “the other retainers”; Oden is left out. Left out: the shogun as a target and Momonosuke’s reasons (the chapter has his parents’ death, the episode his retainers). https://onepiece.fandom.com/wiki/Chapter_819',
 }
 
 const DRESSROSA_THE_SPY = {
@@ -2856,7 +2856,7 @@ export const CHRONICLE_SOURCES = {
   'gatz': {
     638: {
       source: 'https://onepiece.fandom.com/wiki/Episode_638',
-      note: "Threshold entry (naming), moved from the issue's 631 (his debut, unnamed). First on-screen name in the transcripts: ep 638, “Gyats-san, you have to be fair!” (Funimation spelling), after a complaint from someone who rooted for Hack. No Gyats or Gatz in the 631-637 transcripts. Gatz page: name Qref chap=709 ep=638; Chapter_709 notes give the announcer's name as Gatz (chapter threshold 709). Also in 638: Elizabello II wipes out his enemies with a single punch, Bellamy and Blue Gilly are eliminated, the winner starts to be named as from the Prodence Kingdom, then somebody is spotted still there, and Bartolomeo is announced winner of Block B to calls of go away. The barrier fruit is named in this episode but the story does not name it (filed at 660). Chapter (#169): the last event is chapter 709, at or below the record’s own chapter 709, so no pin.",
+      note: "Threshold entry (naming), moved from the issue's 631 (his debut, unnamed). First on-screen name in the transcripts: ep 638, “Gyats-san, you have to be fair!” (Funimation spelling), after a complaint from someone who rooted for Hack. No Gyats or Gatz in the 631-637 transcripts. Gatz page: name Qref chap=709 ep=638; Chapter_709 notes give the announcer's name as Gatz (chapter threshold 709). Also in 638: Elizabello II wipes out his enemies with a single punch, Bellamy and Blue Gilly are eliminated, the winner starts to be named as from the Prodence Kingdom, then somebody is spotted still there, and Bartolomeo is announced winner of Block B to calls of go away. The barrier fruit is named in this episode but the story does not name it (filed at 638/709). Chapter (#169): the last event is chapter 709, at or below the record’s own chapter 709, so no pin.",
     },
     644: {
       source: 'https://onepiece.fandom.com/wiki/Episode_644',
@@ -3019,14 +3019,14 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'wicca': {
-    640: {
+    '640': {
       source: 'https://onepiece.fandom.com/wiki/Episode_640',
       note: "Threshold entry (naming). Ep 640 transcript (t=79561), at the caption for Acacia, the Dressrosa port town: Zoro demands his sword back; taken for a fairy or a toy, she is captioned Wicka, a member of the Tontatta scouting unit (a tribe of little people), introduces herself as Wicka of the Tontatta Tribe and asks him to tell nobody he saw her; she says she twisted her ankle and cannot walk, asks to be taken to her commander, explains that the kingdom's big humans call her people fairies and hand them gifts, that she is a scout, and that she spotted the Don Quixote Family heading out to attack the Straw Hats' ship, and urges him to the Flower Field. At 635 she is only the unseen thief (Chapter_705 lists her as voice only). Episode_640 adapts Chapter 711 p.10-13 (Chapter_711 introduces a dwarf named Wicca). Chapter (#169): the last event is chapter 711, at or below the record’s own chapter 711, so no pin.",
     },
-    652: LEFT_NO_SWORDS_SOURCE,
-    667: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_667',
-      note: "Ep 666 Long Summary: Luffy, Zoro and Kin'emon reach the palace entrance, which Wicca revealed as one of the ways into the factory. Ep 667 transcript (t=79588): a former subordinate of Doflamingo is said to have only pretended to obey him; Wicka is recognised by name; a speaker whose ability let her watch them prepare with the one-legged soldier sets out the plan to destroy the facilities, bring down the Doflamingo Family and take Dressrosa back for King Riku, and thanks them for believing in her father; Viola-sama is cried out. Episode_667 Long Summary: Wicca gets emotional and cries. Kyros (674) stays the one-legged soldier.",
+    '652': LEFT_NO_SWORDS_SOURCE,
+    '667:735': {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_735',
+      note: 'Chapter 735 and episode 667 (Chapter_735 and Episode_667 Long Summary: the Royal Plateau by the lift, Wicca peeking out of Zoro’s disguise, Viola who has watched her all this time with her ability and knows the little people work with the Thunder Soldier, Wicca in tears, Viola’s thanks for believing in her father); chapter 734 and episode 666 for Wicca naming the entrance and Viola waiting to lead them in. The thunder soldier is left unnamed: Kyros opens at 675/742. That he stood in for Viola’s dead sister is left to Viola’s own story.',
     },
   },
   'jean-ango': {
@@ -6284,7 +6284,7 @@ export const CHRONICLE_SOURCES = {
   'jack': {
     '757:809': {
       source: 'https://onepiece.fandom.com/wiki/Episode_757',
-      note: 'Threshold entry. Chapter 808 and episode 757 (Chapter_808 and Episode_757: seventeen days earlier, the gate broken, the mammoth, the demand for the ninja, the offer to talk with the duke, the trunk, the Pleasures driven back with electro, the Gifters). Filed at the record’s pair. Raizo (768/824) stays “a ninja”. “The Drought” and his rank are left out: his epithet and affiliation open at chapter 810.',
+      note: 'Threshold entry. Chapter 808 and episode 757 (Chapter_808 and Episode_757: seventeen days earlier, the gate broken, the mammoth, the demand for the ninja, the offer to talk with the duke, the trunk, the Pleasures driven back with electro, the Gifters). Filed at the record’s pair. Raizo (768/817) stays “a ninja”. “The Drought” and his rank are left out: his epithet and affiliation open at chapter 810.',
     },
     '760:810': {
       source: 'https://onepiece.fandom.com/wiki/Episode_760',
@@ -6308,13 +6308,13 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'raizo': {
-    '768:824': {
+    '768:817': {
       source: 'https://onepiece.fandom.com/wiki/Episode_768',
-      note: 'Threshold entry. Chapter 817 and episode 768 (Episode_768: the hidden entrance, the boys excited for a ninja, Raizo chained to the red stone, in tears, asking why the minks who feed him are hurt, the pirates shocked that he is stocky; Chapter_817 via the shared NEVER_HANDED_OVER note). Filed at the record’s pair, 768/824. Pair of his new `captured` step: the minks keep him chained in the cave against his will (#1554).',
+      note: 'Threshold entry. Chapter 817 and episode 768 (Episode_768: the hidden entrance, the boys excited for a ninja, Raizo chained to the red stone, in tears, asking why the minks who feed him are hurt, the pirates shocked that he is stocky; Chapter_817 via the shared NEVER_HANDED_OVER note). Filed at the record’s pair, 768/817. The chains are no `captured` step: the minks protect him (#1554).',
     },
-    '769:824': {
+    '769:818': {
       source: 'https://onepiece.fandom.com/wiki/Episode_769',
-      note: 'Chapters 817–818 and episode 769 (Episode_769: the reunion and release, ninja do not perform for show, the sulking pirates, the tricks, the destroyed city from the Whale Tree, the tears and the vow; Chapter_818: the astonished boys, the samurai crying for Zou, Raizo promising to fix everything). The individual techniques (episode only) are left out. Filed at chapter 824, the record’s chapter. Pair of his `alive` step: his comrades free him of the chains (Episode_769).',
+      note: 'Chapters 817–818 and episode 769 (Episode_769: the reunion and release, ninja do not perform for show, the sulking pirates, the tricks, the destroyed city from the Whale Tree, the tears and the vow; Chapter_818: the astonished boys, the samurai crying for Zou, Raizo promising to fix everything). The individual techniques (episode only) are left out. Filed at chapter 818, which tells the arts and the vow.',
     },
     '931:935': {
       source: 'https://onepiece.fandom.com/wiki/Episode_931',
@@ -6766,9 +6766,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_621',
       note: 'Chapter 695 and episode 621: Baby 5 and Buffalo flying off with Caesar, Usopp’s enemies with their backs turned, Kuro Kabuto eating the rubble, Nami’s Thunder Breed Tempo landing a direct hit on the two fliers, Usopp’s shots that bring them down, Caesar staying airborne to go on alone, the seastone handcuffs closing round his neck, Law’s first step complete. His captured step is at 621/695. Dressrosa, his destination, is left unnamed: the place opens later. https://onepiece.fandom.com/wiki/Chapter_695',
     },
-    '625:697': {
+    '623:697': {
       source: 'https://onepiece.fandom.com/wiki/Episode_623',
-      note: 'Chapter 697 and episode 623: Doflamingo finds the raft with Baby 5’s and Buffalo’s heads and Law’s Den Den Mushi, Law has Caesar, Doflamingo will not deal with kids, Law on the trading partner who will be angry without the goods, the one condition of leaving the Seven Warlords. Episode 625 shows no canon Caesar scene (only a filler figure eyeing the ship), so the story tells 623/697 and sits at 625/697 to meet his “Law’s hostage” affiliation step, which sits at episode 625. Kaido is left unnamed: his record opens at 739/795.',
+      note: 'Chapter 697 and episode 623: Doflamingo finds the raft with Baby 5’s and Buffalo’s heads and Law’s Den Den Mushi, Law has Caesar, Doflamingo will not deal with kids, Law on the trading partner who will be angry without the goods, the one condition of leaving the Seven Warlords. His “Law’s hostage” affiliation step sits at the same pair. Kaido is left unnamed: his record opens at 739/795.',
     },
     '655:724': {
       source: 'https://onepiece.fandom.com/wiki/Episode_655',
@@ -6916,8 +6916,8 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'diamante': {
-    '633:709': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_633',
+    '632:702': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_632',
       note: 'Threshold entry. Chapter 700 and episode 629: Doflamingo praising Diamante’s running of the colosseum, Diamante shrugging then taking the credit. Chapter 702 and episode 632: the Flame-Flame Fruit unveiled, the Donquixote fighters on the screen and the colosseum’s operator, Diamante. Trebol’s arrival in the same room is told only in Trebol’s threshold story.',
     },
     '652:722': LEFT_NO_SWORDS_SOURCE,
@@ -6972,9 +6972,9 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'trebol': {
-    '632:708': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_632',
-      note: 'Threshold entry. Chapter 700 and episode 629: Baby 5 finds Trebol on a tower laughing at the panic, the fiancé question, the proposal and “just joking”, personal space, Doflamingo’s summons and “that”, Trebol dripping from the ceiling with the box. The scene comes before the record pair; the story sits at it.',
+    '629:700': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_629',
+      note: 'Threshold entry. Chapter 700 and episode 629: Baby 5 finds Trebol on a tower laughing at the panic, the fiancé question, the proposal and “just joking”, personal space, Doflamingo’s summons and “that”, Trebol dripping from the ceiling with the box.',
     },
     '652:722': LEFT_NO_SWORDS_SOURCE,
     '660:728': DRESSROSA_ONE_NIGHT,

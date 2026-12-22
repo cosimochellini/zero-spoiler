@@ -44,7 +44,7 @@ const STORIES = [
   {
     owner: 'caesar-clown',
     en: 'The price of Caesar',
-    episode: 625,
+    episode: 623,
     chapter: 697,
   },
   { owner: 'caesar-clown', en: 'Back on board', episode: 655, chapter: 724 },
@@ -175,7 +175,7 @@ const STORIES = [
     episode: 1085,
     chapter: 1057,
   },
-  { owner: 'diamante', en: 'The colosseum’s hero', episode: 633, chapter: 709 },
+  { owner: 'diamante', en: 'The colosseum’s hero', episode: 632, chapter: 702 },
   {
     owner: 'diamante',
     en: 'Left is where the swords are not',
@@ -228,7 +228,7 @@ const STORIES = [
   },
   { owner: 'sugar', en: 'A shot into the palace', episode: 697, chapter: 758 },
   { owner: 'sugar', en: 'Seastone for the family', episode: 735, chapter: 792 },
-  { owner: 'trebol', en: 'From the ceiling', episode: 632, chapter: 708 },
+  { owner: 'trebol', en: 'From the ceiling', episode: 629, chapter: 700 },
   {
     owner: 'trebol',
     en: 'Left is where the swords are not',
@@ -503,7 +503,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'diamante',
     [
-      ['alive', 633, 709],
+      ['alive', 632, 702],
       ['imprisoned', 735, 792],
     ],
   ],
@@ -524,7 +524,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'trebol',
     [
-      ['alive', 632, 708],
+      ['alive', 629, 700],
       ['imprisoned', 735, 792],
     ],
   ],
@@ -532,7 +532,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'rebecca',
     [
-      ['alive', 634, 709],
+      ['alive', 634, 708],
       ['imprisoned', 650, 720],
       ['alive', 679, 744],
     ],
@@ -558,14 +558,14 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'cavendish',
     [
-      ['alive', 633, 709],
+      ['alive', 633, 708],
       ['captured', 669, 737],
       ['alive', 677, 743],
     ],
   ],
   ['bartolomeo', [['alive', 635, 711]]],
-  ['issho', [['alive', 634, 709]]],
-  ['maynard', [['alive', 634, 709]]],
+  ['issho', [['alive', 634, 708]]],
+  ['maynard', [['alive', 634, 708]]],
   ['bastille', [['alive', 647, 717]]],
 ]
 
@@ -584,7 +584,7 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
         599,
         673,
       ],
-      ['Law’s hostage', 625, 700],
+      ['Law’s hostage', 623, 697],
       ['Capone Bege’s prisoner', 764, 813],
       ['Big Mom’s prisoner', 795, 837],
     ],
@@ -613,7 +613,7 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
   [
     'rebecca',
     [
-      ['Colosseum gladiator of Dressrosa', 634, 709],
+      ['Colosseum gladiator of Dressrosa', 634, 706],
       ['Riku royal family, princess', 740, 796],
       ['Riku royal family', 742, 797],
     ],
@@ -646,7 +646,7 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
   [
     'cavendish',
     [
-      ['Beautiful Pirates, captain', 634, 709],
+      ['Beautiful Pirates, captain', 634, 708],
       ['Straw Hat Grand Fleet', 745, 800],
     ],
   ],

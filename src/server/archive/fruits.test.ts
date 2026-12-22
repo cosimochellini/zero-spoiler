@@ -721,10 +721,10 @@ describe('the marquee', () => {
     const marquee = marqueeAt(ep(650))
 
     expect(marquee?.saga).toBe('Dressrosa Saga')
-    expect(marquee?.ids).toHaveLength(11)
+    expect(marquee?.ids).toHaveLength(12)
     expect(marquee?.ids[0]).toBe('op-op-fruit')
     expect(marquee?.ids.at(-1)).toBe('art-art-fruit')
-    expect(marquee?.ids).not.toContain('barrier-barrier-fruit')
+    expect(marquee?.ids).toContain('barrier-barrier-fruit')
   })
 
   it('counts in chapters for a manga reader, and points back when the saga has none yet', () => {

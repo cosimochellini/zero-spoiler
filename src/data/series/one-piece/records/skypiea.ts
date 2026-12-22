@@ -697,8 +697,11 @@ export const skypiea: OnePieceSaga = {
             en: 'Bellamy Pirates, captain',
           },
         },
+        // The matches start at episode 633, chapter 704, with him among the
+        // fighters: 632 shows only his shadow.
         {
-          episode: 632,
+          episode: 633,
+          chapter: 704,
           factions: ['independent'],
           value: {
             it: 'Gladiatore del Colosseo sotto la bandiera di Do Flamingo',

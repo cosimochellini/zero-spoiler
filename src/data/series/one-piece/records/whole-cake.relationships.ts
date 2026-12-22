@@ -2231,13 +2231,13 @@ export const wholeCakeRelationships = {
     },
     {
       episode: 768,
-      chapter: 824,
+      chapter: 817,
       source: 'chapter',
       value: [links.inuRaizo, links.inuMomo, links.inuNekoTruce, links.inuJack],
     },
     {
       episode: 768,
-      chapter: 824,
+      chapter: 817,
       source: 'episode',
       value: [links.inuRaizo, links.inuMomo, links.inuNekoTruce, links.inuJack],
     },
@@ -2304,13 +2304,13 @@ export const wholeCakeRelationships = {
     { episode: 761, chapter: 813, source: 'episode', value: [links.nekoInu] },
     {
       episode: 768,
-      chapter: 824,
+      chapter: 817,
       source: 'chapter',
       value: [links.nekoRaizo, links.nekoMomo, links.nekoInuTruce],
     },
     {
       episode: 768,
-      chapter: 824,
+      chapter: 817,
       source: 'episode',
       value: [links.nekoRaizo, links.nekoMomo, links.nekoInuTruce],
     },
@@ -2337,15 +2337,23 @@ export const wholeCakeRelationships = {
     },
   ],
   'raizo': [
+    // Chapter 817 holds the cave and the reunion; the anime leaves the
+    // reunion to episode 769.
     {
       episode: 768,
-      chapter: 824,
+      chapter: 817,
       source: 'chapter',
       value: [links.raizoInu, links.raizoNeko, links.raizoKin],
     },
     {
       episode: 768,
-      chapter: 824,
+      chapter: 817,
+      source: 'episode',
+      value: [links.raizoInu, links.raizoNeko],
+    },
+    {
+      episode: 769,
+      chapter: 817,
       source: 'episode',
       value: [links.raizoInu, links.raizoNeko, links.raizoKin],
     },

@@ -277,12 +277,12 @@ export const dressrosa: OnePieceSaga = {
     {
       id: 'trebol',
       kind: 'character',
-      revealedAtEpisode: 632,
-      revealedAtChapter: 708,
+      revealedAtEpisode: 629,
+      revealedAtChapter: 700,
       name: { it: 'Trebol', en: 'Trebol' },
       summary: {
-        it: 'Un uomo enorme e appiccicoso che sghignazza alle spalle del re di Dressrosa e lascia muco ovunque si sieda.',
-        en: 'An enormous sticky man who sniggers at the king of Dressrosa’s shoulder and leaves mucus wherever he sits down.',
+        it: 'Un uomo enorme e appiccicoso che sghignazza alle spalle del re di Dressrosa e cola giù dal soffitto per raggiungerlo.',
+        en: 'An enormous sticky man who sniggers at the king of Dressrosa’s shoulder and drips down from the ceiling to reach him.',
       },
       visual: { art: 'trebol', tint: 'acid' },
     },
@@ -360,8 +360,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 708,
       name: { it: 'Elizabello II', en: 'Elizabello II' },
       summary: {
-        it: 'Un re che combatte di persona nel colosseo e passa l’intero incontro a caricare un solo pugno, mentre i suoi sudditi lo proteggono.',
-        en: 'A king who fights in the colosseum himself, spending a whole bout charging a single punch while his subjects keep everyone off him.',
+        it: 'Il re di Prodence, che si iscrive di persona al torneo del colosseo per vincere il Frutto Foco Foco.',
+        en: 'The king of Prodence, who enters the colosseum tournament himself to win the Flame-Flame Fruit.',
       },
       visual: { art: 'elizabello-ii', tint: 'yellow' },
     },
@@ -402,8 +402,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 708,
       name: { it: 'Maynard', en: 'Maynard' },
       summary: {
-        it: 'Un viceammiraglio della Marina che combatte nel torneo del colosseo e studia da vicino chi combatte davvero a Dressrosa.',
-        en: 'A Marine vice admiral who fights in the colosseum tournament and gets a close look at who is really fighting in Dressrosa.',
+        it: 'Un viceammiraglio della Marina che si iscrive sotto copertura al torneo del colosseo e studia da vicino chi è venuto a combattere a Dressrosa.',
+        en: 'A Marine vice admiral who enters the colosseum tournament undercover and gets a close look at who has come to fight in Dressrosa.',
       },
       visual: { art: 'maynard', tint: 'ivory' },
     },
@@ -448,8 +448,10 @@ export const dressrosa: OnePieceSaga = {
     {
       id: 'diamante',
       kind: 'character',
-      revealedAtEpisode: 633,
-      revealedAtChapter: 709,
+      // The palace scene of episode 629, chapter 700, shows him only as a
+      // shadow; the colosseum's screen presents him at 632/702.
+      revealedAtEpisode: 632,
+      revealedAtChapter: 702,
       // "Diamante" is Italian for diamond, which is Jozu’s epithet from 461.
       commonWord: true,
       name: { it: 'Diamante', en: 'Diamante' },
@@ -1104,7 +1106,8 @@ export const dressrosa: OnePieceSaga = {
           },
         },
         {
-          episode: 625,
+          episode: 623,
+          chapter: 697,
           factions: ['independent'],
           value: { it: 'Ostaggio di Law', en: 'Law’s hostage' },
         },
@@ -1225,7 +1228,16 @@ export const dressrosa: OnePieceSaga = {
             en: 'Marines, vice admiral of G-5, secretly Doflamingo’s man',
           },
         },
-        { episode: 613, value: { it: 'Smascherato', en: 'Exposed' } },
+        // His men still call him an impostor here; what they learn of him comes
+        // later, so the step tells only the attack.
+        {
+          episode: 606,
+          chapter: 680,
+          value: {
+            it: 'Uomo di Do Flamingo che si rivolta contro i suoi marine della G-5',
+            en: 'Doflamingo’s man, turned on his own G-5 Marines',
+          },
+        },
       ],
       epithet: [
         { episode: 606, value: { it: 'Bambù Demoniaco', en: 'Demon Bamboo' } },
@@ -1394,6 +1406,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 634,
+          chapter: 706,
           value: {
             it: 'Gladiatrice del colosseo di Dressrosa',
             en: 'Colosseum gladiator of Dressrosa',
@@ -1420,6 +1433,7 @@ export const dressrosa: OnePieceSaga = {
       epithet: [
         {
           episode: 634,
+          chapter: 706,
           value: { it: 'La Donna Invitta', en: 'the Undefeated Woman' },
         },
         {
@@ -1488,7 +1502,10 @@ export const dressrosa: OnePieceSaga = {
       epithet: [
         { episode: 636, value: { it: 'Il Cannibale', en: 'the Cannibal' } },
       ],
-      devilFruit: [{ episode: 660, value: ['barrier-barrier-fruit'] }],
+      // His caption names the fruit as he wins Block B (chapter 709, page 16).
+      devilFruit: [
+        { episode: 638, chapter: 709, value: ['barrier-barrier-fruit'] },
+      ],
       bounty: [{ episode: 636, value: 150_000_000 }],
     },
     'riku-doldo-iii': {
@@ -1555,18 +1572,19 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.trebol,
       role: DONQUIXOTE_MEMBER_ROLE,
       log: {
-        it: 'Non si stacca mai dal fianco del suo capo e lo asseconda in tutto, con una risata che somiglia a un raschio. Il suo corpo produce un muco che invischia chiunque lo tocchi e che indurisce fino a diventare una gabbia. Agli altri della famiglia parla come un vecchio zio, e non è chiaro quanto di quella bonarietà sia recitato.',
-        en: 'He never leaves his boss’s side and agrees with everything he says, laughing a laugh that sounds like a scrape. His body makes a mucus that mires whoever touches it and hardens into a cage. He speaks to the rest of the family like an old uncle, and how much of that good humour is an act is not clear.',
+        it: 'Baby 5 lo trova in cima a una torre, a ridere del panico di sotto, e deve ricordargli di non starle addosso. Lui le chiede del suo ultimo fidanzato, le propone di sposarlo, poi dice che scherzava. Cola giù dal soffitto per portare al suo capo la scatola che gli ha chiesto, e anche Do Flamingo deve dirgli di stare a distanza.',
+        en: 'Baby 5 finds him at the top of a tower, laughing at the panic below, and has to remind him about personal space. He asks about her latest fiancé, proposes to her, then says he is joking. He drips down from the ceiling to bring his boss the box he asked for, and Doflamingo too has to tell him to keep his distance.',
       },
       status: [
-        { episode: 632, value: 'alive' },
+        { episode: 629, chapter: 700, value: 'alive' },
         // Episode 735 adapts chapter 792, where the Marines round up the
         // Donquixote officers, Trebol among them, in seastone.
         { episode: 735, chapter: 792, value: 'imprisoned' },
       ],
       affiliation: [
         {
-          episode: 632,
+          episode: 629,
+          chapter: 700,
           factions: ['donquixote-pirates'],
           value: DONQUIXOTE_PIRATES,
         },
@@ -1580,7 +1598,10 @@ export const dressrosa: OnePieceSaga = {
           },
         },
       ],
-      devilFruit: [{ episode: 669, value: ['stick-stick-fruit'] }],
+      // His caption names the fruit (chapter 737, page 16).
+      devilFruit: [
+        { episode: 669, chapter: 737, value: ['stick-stick-fruit'] },
+      ],
     },
     'cavendish': {
       relationships: dressrosaRelationships.cavendish,
@@ -1605,6 +1626,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 634,
+          chapter: 708,
           value: {
             it: 'Pirati Beautiful, capitano',
             en: 'Beautiful Pirates, captain',
@@ -1615,6 +1637,7 @@ export const dressrosa: OnePieceSaga = {
       epithet: [
         {
           episode: 634,
+          chapter: 708,
           value: {
             it: 'Il Principe Pirata; Cavallo Bianco',
             en: 'the Pirate Prince; White Horse',
@@ -1809,8 +1832,8 @@ export const dressrosa: OnePieceSaga = {
       relationships: dressrosaRelationships['elizabello-ii'],
       role: { it: 'Re di Prodence', en: 'King of Prodence' },
       log: {
-        it: 'Regna su Prodence e scende nell’arena come un gladiatore qualunque, con la corona in testa. Il suo unico colpo richiede un’ora di preparazione e i suoi uomini gli fanno da scudo finché non è pronto. Quando finalmente parte, quel pugno butta giù un muro, e il pubblico del colosseo lo sa e conta i minuti.',
-        en: 'He rules Prodence and steps into the arena like any other gladiator, crown and all. His one punch takes an hour to prepare and his men hold the field until it is ready. When it finally comes it knocks a wall down, and the colosseum crowd knows it and counts the minutes.',
+        it: 'Regna su Prodence e si iscrive al torneo come un gladiatore qualunque, con la corona in testa. È venuto con Dagama, il suo stratega, a vincere il Frutto Foco Foco per il suo regno. Nella sala d’attesa Dagama è accusato di stringere alleanze nel suo blocco, e risponde che lì dentro tramano tutti qualcosa.',
+        en: 'He rules Prodence and enters the tournament like any other gladiator, crown and all. He has come with Dagama, his tactician, to win the Flame-Flame Fruit for his kingdom. In the waiting room Dagama is accused of forming alliances in his block, and answers that everyone there is plotting something.',
       },
       status: [
         { episode: 633, value: 'alive' },
@@ -1835,7 +1858,9 @@ export const dressrosa: OnePieceSaga = {
       ],
       epithet: [
         {
-          episode: 633,
+          // Announced with the Block B fighters, not in his first scene.
+          episode: 636,
+          chapter: 708,
           value: { it: 'Il Re Combattente', en: 'the Fighting King' },
         },
       ],
@@ -1934,8 +1959,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.maynard,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È un istruttore della Marina noto per aver messo in riga generazioni di reclute, e ha la fama di non perdere mai di vista una preda. Si mescola ai gladiatori e studia i favoriti del torneo uno per uno. Quello che vede nell’arena lo preoccupa più di quanto si aspettasse, e non riesce a farlo sapere a nessuno.',
-        en: 'He is a Marine instructor known for straightening out generations of recruits, with a name for never losing sight of his quarry. He mixes with the gladiators and studies the tournament favourites one by one. What he sees in the arena worries him more than he expected, and he cannot get word of it to anybody.',
+        it: 'Ha la fama di non perdere mai di vista una preda. Si mescola ai gladiatori e studia i favoriti del torneo uno per uno. Ne riferisce i nomi ai colleghi con un lumacofono, e quando un pirata lo sorprende lo mette fuori combattimento.',
+        en: 'He has a name for never losing sight of his quarry. He mixes with the gladiators and studies the tournament favourites one by one. He reports their names to his colleagues over a transponder snail, and when a pirate catches him at it he knocks him out.',
       },
       status: [{ episode: 634, value: 'alive' }],
       affiliation: [
@@ -2104,14 +2129,15 @@ export const dressrosa: OnePieceSaga = {
         en: 'Doflamingo leaves in his keeping the devil fruit that is the prize of the colosseum tournament. When the tournament is broadcast, the announcer presents him last, after four other members of the family, as the hero of the colosseum.',
       },
       status: [
-        { episode: 633, value: 'alive' },
+        { episode: 632, chapter: 702, value: 'alive' },
         // Episode 735 adapts chapter 792, where the Marines round up the
         // Donquixote officers, Diamante among them, in seastone.
         { episode: 735, chapter: 792, value: 'imprisoned' },
       ],
       affiliation: [
         {
-          episode: 633,
+          episode: 632,
+          chapter: 702,
           factions: ['donquixote-pirates'],
           value: {
             it: 'Pirati di Donquijote; eroe del colosseo',
@@ -2130,7 +2156,8 @@ export const dressrosa: OnePieceSaga = {
       ],
       epithet: [
         {
-          episode: 633,
+          episode: 632,
+          chapter: 702,
           value: { it: 'Eroe del Colosseo', en: 'Hero of the Colosseum' },
         },
       ],
@@ -2593,10 +2620,12 @@ export const dressrosa: OnePieceSaga = {
           value: { it: 'Acquazzone della Sera', en: 'Evening Shower' },
         },
       ],
-      // Filed at 985 and not at 691: the drawings come alive long before the
-      // story says what the fruit is called, and the field carries fruit ids
-      // now, so an entry at 691 would print the name early.
-      devilFruit: [{ episode: 985, value: ['brush-brush-fruit'] }],
+      // Not at 691, where the drawings first come alive: nobody calls that a
+      // Devil Fruit until chapter 974, page 4. Episode 976 shows a spy without
+      // a name given one, and 977 shows it is him.
+      devilFruit: [
+        { episode: 977, chapter: 974, value: ['brush-brush-fruit'] },
+      ],
     },
     'donquixote-rosinante': {
       relationships: dressrosaRelationships['donquixote-rosinante'],
