@@ -1734,7 +1734,7 @@ export const waterSevenChronicles = {
     },
     {
       episode: 284,
-      chapter: 399,
+      chapter: 400,
       value: {
         title: { it: 'I progetti bruciano', en: 'The blueprints burn' },
         body: {

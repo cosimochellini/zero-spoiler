@@ -181,7 +181,7 @@ const STORIES = [
   { owner: 'black-maria', en: 'The demon', episode: 1044, chapter: 1021 },
   { owner: 'sasaki', en: 'The six arrive', episode: 982, chapter: 980 },
   { owner: 'sasaki', en: 'Chained to a tree', episode: 989, chapter: 982 },
-  { owner: 'sasaki', en: 'Free again', episode: 1000, chapter: 990 },
+  { owner: 'sasaki', en: 'Freed by the blast', episode: 1000, chapter: 990 },
   {
     owner: 'sasaki',
     en: 'In the right-brain tower',

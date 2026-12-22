@@ -725,6 +725,7 @@ describe.each(LOADED_SERIES)(
  */
 const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
   'one-piece': {
+    '284:400::The blueprints burn': ['franky', 'spandam'],
     '316:435::Two Emperors, one sky': ['edward-newgate', 'shanks'],
     '405:514::One by one, they vanish': ['bartholomew-kuma', 'monkey-d-luffy'],
     '1151:1118::A child again': ['bluegrass', 'doll'],
@@ -848,8 +849,7 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
     expect(differing).toStrictEqual(SAME_SCENE_GROUPS[slug] ?? {})
   })
 
-  // One Piece's own titles come last in this branch (#2284): the guard goes with them.
-  it.skipIf(slug === 'one-piece').each(LOCALES)(
+  it.each(LOCALES)(
     'gives each event of an arc a %s title of its own',
     (locale) => {
       // The home page and the arc pages list events by title, so two events of

@@ -121,7 +121,7 @@ export const skypieaChronicles = {
       episode: 405,
       value: {
         title: {
-          it: 'Uno alla volta, spariscono tutti',
+          it: 'Uno a uno, spariscono tutti',
           en: 'One by one, they vanish',
         },
         body: {
