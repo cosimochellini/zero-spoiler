@@ -42,6 +42,13 @@ const STEPS = [
     episode: 349,
     chapter: 455,
   },
+  // Spoil names the Victim Association at 375/483, not before.
+  {
+    owner: 'risky-brothers',
+    shows: 'Rolling Pirates',
+    episode: 370,
+    chapter: 476,
+  },
   {
     owner: 'hyouzou',
     shows: 'New Fish-Man Pirates, assassin',

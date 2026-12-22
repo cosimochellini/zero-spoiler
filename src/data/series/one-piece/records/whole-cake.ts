@@ -1380,7 +1380,7 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 795,
-          chapter: 837,
+          chapter: 834,
           factions: ['big-mom-pirates'],
           value: {
             it: 'Pirati di Big Mom, ministro delle caramelle',
@@ -1894,7 +1894,7 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 1161,
-          chapter: 1131,
+          chapter: 1130,
           value: {
             it: 'Nuovi Pirati Guerrieri Giganti, medico',
             en: 'New Giant Warrior Pirates, doctor',
@@ -2438,7 +2438,7 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 831,
-          chapter: 867,
+          chapter: 861,
           value: {
             it: 'Pirati di Big Mom, ministra della frutta',
             en: 'Big Mom Pirates, minister of fruit',

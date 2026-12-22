@@ -400,7 +400,7 @@ export const thrillerBark: OnePieceSaga = {
           episode: 343,
           chapter: 452,
           factions: ['thriller-bark-pirates'],
-          value: { it: 'Pirati di Thriller Bark', en: 'Thriller Bark Pirates' },
+          value: { it: 'Thriller Bark', en: 'Thriller Bark' },
         },
       ],
       epithet: [
@@ -544,8 +544,8 @@ export const thrillerBark: OnePieceSaga = {
           chapter: 452,
           factions: ['thriller-bark-pirates'],
           value: {
-            it: 'Pirati di Thriller Bark, generale dei soldati zombie',
-            en: 'Thriller Bark Pirates, general of the zombie soldiers',
+            it: 'Thriller Bark, generale dei soldati zombie',
+            en: 'Thriller Bark, general of the zombie soldiers',
           },
         },
       ],
@@ -653,8 +653,8 @@ export const thrillerBark: OnePieceSaga = {
           episode: 358,
           chapter: 472,
           value: {
-            it: 'Pirati di Thriller Bark, zombie speciale',
-            en: 'Thriller Bark Pirates, special zombie',
+            it: 'Thriller Bark, zombie speciale',
+            en: 'Thriller Bark, special zombie',
           },
         },
       ],
@@ -921,6 +921,12 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 370,
           chapter: 476,
+          value: { it: 'Pirati di Rolling', en: 'Rolling Pirates' },
+        },
+        // Spoil, its president, names the association.
+        {
+          episode: 375,
+          chapter: 483,
           value: {
             it: 'Pirati di Rolling; Associazione delle Vittime',
             en: 'Rolling Pirates; Victim Association',

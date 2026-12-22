@@ -30,7 +30,7 @@ const TOLD_LATER: Record<string, Told[]> = {
     ['jaguar-d-saul', 396],
     // Names Hogback, whose record opens at 452.
     ['buhichuck', 452],
-    // Chapter 449 shows only the zombies they lead; the crew comes later.
+    // Chapter 449 shows only the zombies they lead; their place on the island comes later.
     ['absalom', 452],
     ['perona', 452],
     ['kumashi', 454],
@@ -46,16 +46,11 @@ const TOLD_LATER: Record<string, Told[]> = {
     // In the Musketeers' ranks in the flashback of Jack's attack.
     ['wanda', 809],
     ['carrot', 809],
-    // The record's chapter tells the family and the ministry, not the crew.
-    ['charlotte-perospero', 837],
-    ['charlotte-compote', 867],
     ['ashura-doji', 924],
-    // One of Oden's group.
-    ['denjiro', 962],
     ['yamato', 985],
     // A voice on a call at 1062.
     ['shaka', 1065],
-    ['gerd', 1131],
+    ['gerd', 1130],
   ],
   'hunter-x-hunter': [
     ['melody', 71],

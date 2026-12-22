@@ -2289,7 +2289,7 @@ export const wano: OnePieceSaga = {
         { episode: 976, chapter: 973, value: 'alive' },
       ],
       affiliation: [
-        { episode: 960, chapter: 962, value: RED_SCABBARDS },
+        { episode: 960, chapter: 960, value: RED_SCABBARDS },
         {
           episode: 976,
           chapter: 973,
