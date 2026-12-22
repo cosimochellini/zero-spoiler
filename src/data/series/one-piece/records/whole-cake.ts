@@ -637,12 +637,13 @@ export const wholeCake: OnePieceSaga = {
       revealedAtEpisode: 752,
       revealedAtChapter: 802,
       name: { it: 'Miss Bakkin', en: 'Miss Buckin' },
-      // Her full name.
+      // Her full name. Chapter 1072 gives it as the woman Stussy is a clone of;
+      // that she is Weevil’s mother is told at 1105/1073.
       shortNames: {
         add: [
           {
-            episode: 1104,
-            chapter: 1072,
+            episode: 1105,
+            chapter: 1073,
             name: { it: 'Buckingham Stussy', en: 'Buckingham Stussy' },
           },
         ],
@@ -1477,8 +1478,8 @@ export const wholeCake: OnePieceSaga = {
           episode: 1104,
           chapter: 1072,
           value: {
-            it: 'Cipher Pol 0, disertrice, clone di Miss Buckingham Stussy',
-            en: 'Cipher Pol 0, defector, a clone of Miss Buckingham Stussy',
+            it: 'Cipher Pol 0, disertrice, clone creato dal MADS',
+            en: 'Cipher Pol 0, defector, a clone made by MADS',
           },
         },
       ],

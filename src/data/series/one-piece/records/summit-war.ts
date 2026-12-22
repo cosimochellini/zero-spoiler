@@ -224,10 +224,11 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 392,
       revealedAtChapter: 498,
       name: { it: 'Killer', en: 'Killer' },
-      // The killer he is made into in Wano.
+      // The killer he is made into in Wano, spoken of from 918/926: that he is
+      // Killer is told at 942/944.
       shortNames: {
         add: [
-          { episode: 918, chapter: 926, name: { it: 'Kamazo', en: 'Kamazo' } },
+          { episode: 942, chapter: 944, name: { it: 'Kamazo', en: 'Kamazo' } },
         ],
       },
       summary: {

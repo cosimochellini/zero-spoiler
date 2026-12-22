@@ -1447,7 +1447,8 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
     chapter: 142,
     name: { en: 'Bomber', it: 'Boomer' },
   },
-  // Said, or tied to the person, only after the record opens (#2286). A medium
+  // Tied to the person only after the record opens (#2286): the pair is the
+  // one that says who bears the name, not the first that says it. A medium
   // that never says the name has the number past its end: episode 74 or
   // chapter 345 of Game of Thrones.
   {
@@ -1460,8 +1461,8 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   {
     slug: 'one-piece',
     id: 'donquixote-doflamingo',
-    episode: 592,
-    chapter: 666,
+    episode: 599,
+    chapter: 673,
     name: { en: 'Joker', it: 'Joker' },
   },
   {
@@ -1530,9 +1531,23 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   {
     slug: 'one-piece',
     id: 'killer',
-    episode: 918,
-    chapter: 926,
+    episode: 942,
+    chapter: 944,
     name: { en: 'Kamazo', it: 'Kamazo' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'kiku',
+    episode: 936,
+    chapter: 948,
+    name: { en: 'Kikunojo', it: 'Kikunojo' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'gyukimaru',
+    episode: 954,
+    chapter: 953,
+    name: { en: 'Onimaru', it: 'Onimaru' },
   },
   {
     slug: 'one-piece',
@@ -1544,8 +1559,8 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   {
     slug: 'one-piece',
     id: 'bakkin',
-    episode: 1104,
-    chapter: 1072,
+    episode: 1105,
+    chapter: 1073,
     name: { en: 'Buckingham Stussy', it: 'Buckingham Stussy' },
   },
   {
@@ -1622,7 +1637,7 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
     slug: 'game-of-thrones',
     id: 'arya-stark',
     episode: 74,
-    chapter: 252,
+    chapter: 260,
     name: { en: 'Cat of the Canals', it: 'Cat dei Canali' },
   },
   {

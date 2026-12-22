@@ -195,7 +195,7 @@ export const skypiea: OnePieceSaga = {
       // The broker’s name, said to be his.
       shortNames: {
         add: [
-          { episode: 592, chapter: 666, name: { it: 'Joker', en: 'Joker' } },
+          { episode: 599, chapter: 673, name: { it: 'Joker', en: 'Joker' } },
         ],
       },
       summary: {

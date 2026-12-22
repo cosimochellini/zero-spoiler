@@ -714,7 +714,8 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 30,
       revealedAtChapter: 140,
       name: { it: 'Ramsay Snow', en: 'Ramsay Snow' },
-      // The name his father’s decree gives him.
+      // The name he claims for himself in the book at chapter 140; his father’s
+      // decree gives it to him at 38/216.
       shortNames: {
         add: [
           {

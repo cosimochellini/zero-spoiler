@@ -110,14 +110,15 @@ export const season1: ThronesSaga = {
       revealedAtChapter: 5,
       name: { it: 'Arya Stark', en: 'Arya Stark' },
       // The names she hides under. Only the show’s Arya is Lanna, only the
-      // book’s is Cat.
+      // book’s is Cat, a name chapter 252 gives a girl Sam meets and 260 gives
+      // Arya.
       shortNames: {
         add: [
           { episode: 10, chapter: 75, name: { it: 'Arry', en: 'Arry' } },
           { episode: 48, chapter: 345, name: { it: 'Lanna', en: 'Lanna' } },
           {
             episode: 74,
-            chapter: 252,
+            chapter: 260,
             name: { it: 'Cat dei Canali', en: 'Cat of the Canals' },
           },
         ],
@@ -283,7 +284,10 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 2,
       name: { it: 'Theon Greyjoy', en: 'Theon Greyjoy' },
-      // The name Ramsay gives him; the book says it first of Ramsay’s servant.
+      // The name Ramsay gives him. The book says it from chapter 90 of Ramsay’s
+      // servant, whose texts use it, and of Theon only at 284: the scan does not
+      // guard the tie in chapters 90–283, only his epithet’s own pin does
+      // (30/284, thronesSeason4Dreadfort.test.ts).
       shortNames: {
         add: [{ episode: 30, chapter: 90, name: { it: 'Reek', en: 'Reek' } }],
       },
