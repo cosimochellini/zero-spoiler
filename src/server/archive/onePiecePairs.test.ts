@@ -47,7 +47,7 @@ const FACTS = [
     owner: 'gyukimaru',
     field: 'affiliation',
     shows:
-      'Shimotsuki family, Onimaru, Shimotsuki Ushimaru’s fox, guardian of the graves of Ringo',
+      'Shimotsuki family, Onimaru, fox of the daimyo of Ringo, guardian of the region’s graves',
     episode: 954,
     chapter: 953,
   },
@@ -58,6 +58,15 @@ const FACTS = [
       'The fox Onimaru takes Gyukimaru’s shape and continues collecting weapons after Kawamatsu disappears.',
     episode: 954,
     chapter: 953,
+  },
+  // His record opens at chapter 962, so the manga waits for his card.
+  {
+    owner: 'gyukimaru',
+    field: 'relationships',
+    shows:
+      'Onimaru was Ushimaru’s companion before guarding the graves of Ringo.',
+    episode: 954,
+    chapter: 962,
   },
 ] as const
 
