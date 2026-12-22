@@ -168,19 +168,33 @@ const titled = <T extends { title: string }>(
 ): T[] => stories.filter((story) => story.title === title)
 
 /**
- * Chapter 498 and episode 392 (One Piece Wiki, Chapter 498 and Episode 392):
- * the rookies with a bounty over a hundred million are on Sabaody. One text,
- * filed under eight of them.
+ * Two scenes filed as one text under several owners (One Piece Wiki, Chapters
+ * 385 and 498, Episodes 271 and 392): CP9 gathered at Enies Lobby, all met
+ * before, and the rookies with a bounty over a hundred million on Sabaody,
+ * met with their scene.
  */
-const ROOKIES = [
-  'eustass-kid',
-  'killer',
-  'scratchmen-apoo',
-  'basil-hawkins',
-  'x-drake',
-  'urouge',
-  'capone-bege',
-  'jewelry-bonney',
+const SCENES = [
+  {
+    title: 'Together again',
+    episode: 271,
+    chapter: 385,
+    owners: ['kalifa', 'kaku', 'blueno', 'jabra', 'kumadori', 'fukurou'],
+  },
+  {
+    title: 'Eleven rookies',
+    episode: 392,
+    chapter: 498,
+    owners: [
+      'eustass-kid',
+      'killer',
+      'scratchmen-apoo',
+      'basil-hawkins',
+      'x-drake',
+      'urouge',
+      'capone-bege',
+      'jewelry-bonney',
+    ],
+  },
 ]
 
 /** One Piece's stories on an arc's page, whole, at a count of a unit. */
@@ -190,22 +204,22 @@ function arcStoriesAt(id: string, unit: Unit, count: number): ArcStory[] {
 }
 
 describe('a scene several chronicles tell (#2245)', () => {
-  it.each([
-    { unit: 'episode', count: 392 },
-    { unit: 'chapter', count: 498 },
-  ] as const)('shows once with every owner, by $unit', ({ count, unit }) => {
-    const stories = storiesAt(unit, count)
-    const open = stories.slice(0, 3).map(({ title }) => title)
+  it.each(
+    SCENES.flatMap((scene) =>
+      (['episode', 'chapter'] as const).map((unit) => ({ ...scene, unit })),
+    ),
+  )('shows “$title” once with every owner, by $unit', (scene) => {
+    const { owners, title, unit } = scene
+    const stories = storiesAt(unit, scene[unit])
+    const open = stories.slice(0, 3).map((story) => story.title)
     const distinct = new Set(open)
 
     expect(
-      titled(stories, 'Eleven rookies').map((story) => ownerIds(story)),
-    ).toStrictEqual([ROOKIES])
-    expect(open).toContain('Eleven rookies')
+      titled(stories, title).map((story) => ownerIds(story)),
+    ).toStrictEqual([owners])
+    expect(open).toContain(title)
     expect(distinct.size).toBe(3)
-    expect(titled(storiesAt(unit, count - 1), 'Eleven rookies')).toStrictEqual(
-      [],
-    )
+    expect(titled(storiesAt(unit, scene[unit] - 1), title)).toStrictEqual([])
   })
 
   // Shanks boards Whitebeard's ship (chapter 435, episode 316): each tells it
