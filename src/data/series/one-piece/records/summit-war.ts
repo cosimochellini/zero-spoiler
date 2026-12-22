@@ -460,8 +460,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 538,
       name: { it: 'Emporio Ivankov', en: 'Emporio Ivankov' },
       summary: {
-        it: 'Un sovrano con una gran testa di capelli viola: regna su un livello nascosto della prigione, e i detenuti lo chiamano la Persona dei Miracoli.',
-        en: 'A ruler with a great head of violet hair: he reigns over a hidden level of the prison, and the inmates call him the Miracle Person.',
+        it: 'Un sovrano con una gran testa di capelli viola: regna su un livello nascosto della prigione ed è conosciuto come la Persona dei Miracoli.',
+        en: 'A ruler with a great head of violet hair: he reigns over a hidden level of the prison and is known as the Miracle Person.',
       },
       visual: { art: 'emporio-ivankov', tint: 'magenta' },
     },
@@ -1830,14 +1830,24 @@ export const summitWar: OnePieceSaga = {
           chapter: 812,
           factions: ['big-mom-pirates'],
           value: {
+            it: 'Pirati di Big Mom, membro',
+            en: 'Big Mom Pirates, member',
+          },
+        },
+        {
+          // Chapter 857 (p. 12), episode 826: Jinbe tells his rank in the crew.
+          episode: 826,
+          chapter: 857,
+          factions: ['big-mom-pirates'],
+          value: {
             it: 'Pirati di Big Mom, combattente',
             en: 'Big Mom Pirates, combatant',
           },
         },
         {
-          // Chapter 871, episode 841: Caesar flies him out of the wedding.
-          episode: 841,
-          chapter: 871,
+          // Chapter 872, episode 843: Caesar flies him out of the wedding.
+          episode: 843,
+          chapter: 872,
           factions: ['independent'],
           value: {
             it: 'Pirati Fire Tank, in fuga',
@@ -2168,8 +2178,8 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Regna su un livello della prigione che sulle mappe non esiste, un giardino segreto dove i detenuti bevono, giocano e guardano lo spettacolo invece di scappare. Le guardie credono che i prigionieri scomparsi siano finiti all’inferno, e invece sono tutti lì. Bon Kure lo conosce di fama come uno capace di miracoli, e spera che uno basti a salvare Rufy avvelenato.',
-        en: 'He reigns over a level of the prison that appears on no map, a secret garden where the inmates drink, play games and watch the show instead of running. The guards believe the vanished prisoners were dragged off to hell, and they are all there. Bon Clay knows him by reputation as a man who works miracles, and hopes one will be enough to save the poisoned Luffy.',
+        it: 'Regna su un livello nascosto della prigione, un giardino segreto dove i detenuti bevono e guardano lo spettacolo invece di scappare. Le guardie credono che i prigionieri scomparsi siano finiti all’inferno, e invece sono tutti lì. Bon Kure lo conosce di fama come uno capace di miracoli, e spera che uno basti a salvare Rufy avvelenato.',
+        en: 'He reigns over a hidden level of the prison, a secret garden where the inmates drink and watch the show instead of running. The guards believe the vanished prisoners were dragged off to hell, and they are all there. Bon Clay knows him by reputation as a man who works miracles, and hopes one will be enough to save the poisoned Luffy.',
       },
       status: [
         // Chapter 538 tells of level 5.5, where he hides inside Impel Down.
@@ -2185,7 +2195,7 @@ export const summitWar: OnePieceSaga = {
           factions: ['independent'],
           value: {
             it: 'Livello 5.5 di Impel Down, sovrano',
-            en: 'Impel Down level 5.5, queen',
+            en: 'Impel Down level 5.5, ruler',
           },
         },
         // Chapter 539 (p. 13), episode 441: he tells Luffy he is one of the
@@ -2197,12 +2207,13 @@ export const summitWar: OnePieceSaga = {
           factions: ['revolutionary-army'],
           value: {
             it: 'Livello 5.5 di Impel Down, sovrano; Armata Rivoluzionaria, uno dei capi',
-            en: 'Impel Down level 5.5, queen; Revolutionary Army, one of its leaders',
+            en: 'Impel Down level 5.5, ruler; Revolutionary Army, one of its leaders',
           },
         },
       ],
       origin: [
-        // Chapter 537, episode 439: Bellett's story of his father.
+        // Chapter 537: Bellett's story of his father. Episode 438 already tells
+        // it, but his card waits for episode 439, which adapts that story.
         {
           episode: 439,
           chapter: 538,

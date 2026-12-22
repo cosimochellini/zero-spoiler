@@ -26,6 +26,22 @@ export const THE_KID_PIRATES_SINK = {
   },
 } satisfies Dated<Story>
 
+/** Luffy tells Ivankov who his father is: Monkey D. Dragon, Emporio Ivankov. */
+export const A_FRIEND_INSIDE_IMPEL_DOWN = {
+  episode: 441,
+  chapter: 539,
+  value: {
+    title: {
+      it: 'Un amico dentro Impel Down',
+      en: 'A friend inside Impel Down',
+    },
+    body: {
+      it: 'Al livello 5.5 di Impel Down, [[monkey-d-luffy|Rufy]] è di nuovo in piedi e ha una gran fame. Quando dice che Dragon è suo padre, Ivankov ci mette un momento a capire, poi resta sbalordito. Gli chiede da dove viene. Dall’East Blue, risponde Rufy, e Ivankov si ricorda di quando aveva sorpreso Dragon a fissare quel mare. Gli dice di essere un alleato di Dragon, uno dei capi dell’Armata Rivoluzionaria, e che è per questo che l’hanno rinchiuso. Andrà con lui al livello 6, dove è prigioniero [[portgas-d-ace|Ace]]. Loro due e un compagno di Ivankov partono di corsa attraverso il livello 5.',
+      en: 'On Impel Down’s level 5.5, [[monkey-d-luffy|Luffy]] is back on his feet and starving. When he says that Dragon is his father, it takes Ivankov a moment to understand, and then he is stunned. He asks Luffy where he comes from. The East Blue, Luffy says, and Ivankov remembers catching Dragon staring out towards that sea. He tells Luffy that he is Dragon’s ally, one of the leaders of the Revolutionary Army, and that this is why he was locked up. He will go with him to level 6, where [[portgas-d-ace|Ace]] is held. The two of them and one of Ivankov’s comrades race off across level 5.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** Zoro and Tashigi beat Monet: Roronoa Zoro, Monet. */
 export const SNOW_WOMAN = {
   episode: 613,
@@ -2452,19 +2468,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 441,
-      value: {
-        title: {
-          it: 'Un amico dentro Impel Down',
-          en: 'A friend inside Impel Down',
-        },
-        body: {
-          it: 'A Impel Down, appena rianimato dagli ormoni di [[emporio-ivankov|Ivankov]], Rufy gli dice senza pensarci che Dragon è suo padre. Ivankov resta senza fiato: chiede da dove viene, e quando sente che è dell’East Blue capisce di colpo perché Dragon guardava sempre verso est, qualunque fosse il mare in cui si trovavano. Si dichiara amico del rivoluzionario, arrestato proprio per questo, e giura che sosterrà Rufy comunque vada: non può guardare il figlio del suo amico morire davanti a sé. Poi torna a preparare la fuga verso il livello sei, con il tempo che stringe.',
-          en: 'In Impel Down, freshly revived by [[emporio-ivankov|Ivankov]]’s hormones, Luffy blurts out that Dragon is his father. Ivankov is stunned speechless; he asks where Luffy is from, and hearing East Blue suddenly understands why Dragon always used to face east, no matter which sea they were in. He declares himself a friend of the revolutionary, arrested for exactly that friendship, and swears he will back Luffy no matter what: he cannot watch his friend’s own son die in front of him. Then he turns back to the breakout, with the clock already running toward level six.',
-        },
-      },
-    },
+    A_FRIEND_INSIDE_IMPEL_DOWN,
     {
       episode: 510,
       chapter: 593,

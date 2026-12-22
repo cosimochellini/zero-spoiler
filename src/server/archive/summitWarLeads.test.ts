@@ -402,7 +402,12 @@ const STORIES = [
     episode: 438,
     chapter: 538,
   },
-  { owner: 'emporio-ivankov', en: 'Dragon’s son', episode: 441, chapter: 539 },
+  {
+    owner: 'emporio-ivankov',
+    en: 'A friend inside Impel Down',
+    episode: 441,
+    chapter: 539,
+  },
   {
     owner: 'emporio-ivankov',
     en: 'Out of Impel Down',

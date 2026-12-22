@@ -2141,8 +2141,8 @@ export const alabastaRelationships = {
       value: [retained.bonLuffyPrison, retained.bonSanji],
     },
     {
-      episode: 441,
-      chapter: 539,
+      episode: 440,
+      chapter: 538,
       value: [retained.bonLuffyPrison, retained.bonIvankov, retained.bonSanji],
     },
     {

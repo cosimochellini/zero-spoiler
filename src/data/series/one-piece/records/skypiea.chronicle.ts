@@ -1,6 +1,19 @@
-import type { Story, Timeline } from '~/data/types'
+import type { Dated, Story, Timeline } from '~/data/types'
 
 /** The dated stories for the characters the Skypiea saga introduces. */
+/** Bonney is Blackbeard's prisoner until Akainu comes: Marshall D. Teach, Jewelry Bonney. */
+export const A_BARGAINING_CHIP = {
+  episode: 513,
+  chapter: 595,
+  value: {
+    title: { it: 'Merce di scambio', en: 'A bargaining chip' },
+    body: {
+      it: 'Nel Nuovo Mondo Bonney ha perso uno scontro con la ciurma di Barbanera ed è loro prigioniera. Non hanno una nave, così vogliono consegnarla alla Marina in cambio di una. Teach la prende in giro. Poi [[van-augur|Van Ooger]] vede che a guidare la Marina c’è [[sakazuki|Akainu]], e la ciurma fugge, abbandonando Bonney incatenata.',
+      en: 'In the New World Bonney has lost a fight with Blackbeard’s crew and is their prisoner. They have no ship, so they plan to hand her over to the Marines in exchange for one. Teach teases her. Then [[van-augur|Van Augur]] sees that [[sakazuki|Akainu]] is leading the Marines, and the crew flees, leaving Bonney behind in chains.',
+    },
+  },
+} satisfies Dated<Story>
+
 export const skypieaChronicles = {
   'marshall-d-teach': [
     {
@@ -46,20 +59,7 @@ export const skypieaChronicles = {
         },
       },
     },
-    {
-      episode: 513,
-      chapter: 595,
-      value: {
-        title: {
-          it: 'Un primo passo nel Nuovo Mondo',
-          en: 'A first step into the New World',
-        },
-        body: {
-          it: 'I Pirati di Barbanera circondano [[jewelry-bonney|Bonney]] su un’isola isolata e passano il tempo a prenderla in giro, senza fretta, certi che nessuno li disturberà così addentro nel Nuovo Mondo. Si sbagliano: compare [[sakazuki|Akainu]], e la ciurma che ha appena umiliato una compagna rookie si disperde senza combattere, portandosi via ogni piano per lei nella fuga. È un primo passo piccolo, quasi casuale, di Teach nel Nuovo Mondo: nessuna grande vittoria, solo la prova che perfino la ciurma di Teach sa ancora da quale ammiraglio scappare.',
-          en: 'The Blackbeard Pirates corner [[jewelry-bonney|Bonney]] on a lonely island and pass the time teasing her, unhurried, certain no one will interrupt this far into the New World. They are wrong: [[sakazuki|Akainu]] appears, and the crew that has just humiliated a fellow rookie scatters without a fight, dragging their plans for her away in the escape. It is a small, almost accidental first step for Teach into the New World: no great victory, only proof that even Teach’s crew still knows which admiral to run from.',
-        },
-      },
-    },
+    A_BARGAINING_CHIP,
     // Kuzan's flashback and Law's defeat at Winner Island are both told in
     // chapter 1081.
     {
@@ -250,12 +250,13 @@ export const skypieaChronicles = {
       },
     },
     {
-      episode: 434,
+      episode: 417,
+      chapter: 523,
       value: {
         title: { it: 'Ventitré navi, sparite', en: 'Twenty-three ships, gone' },
         body: {
-          it: 'Un marine riferisce a [[sengoku|Sengoku]] che si sono perse le tracce di tutte e ventitré le navi incaricate di sorvegliare Barbabianca: sparite in un istante, quasi certamente affondate dalla sua stessa flotta. È il segnale più chiaro che Barbabianca si sta muovendo, e si muove verso la guerra. Gli ufficiali già in preparazione per lo scontro ammettono che qualunque cosa accada, vittoria o sconfitta, il mondo intero se lo ricorderà. Barbabianca non ha ancora sparato un colpo, eppure tutta la Rotta Maggiore sa già esattamente dove è diretto: verso Impel Down, e [[portgas-d-ace|Ace]].',
-          en: 'A marine reports to [[sengoku|Sengoku]] that contact has been lost with all twenty-three ships assigned to watch Whitebeard: gone in an instant, most likely taken out by his own fleet. It is the clearest sign yet that Whitebeard is moving, and moving to war. Officers already bracing for the coming battle admit that whatever happens next, win or lose, the whole world will remember it. Whitebeard has not fired a single shot yet, and the entire Grand Line already knows exactly where he is headed: toward Impel Down, and [[portgas-d-ace|Ace]].',
+          it: 'Un marine riferisce a [[sengoku|Sengoku]] che si sono persi i contatti con tutte e ventitré le navi incaricate di sorvegliare Barbabianca: sparite in un istante, quasi certamente affondate dalla sua stessa ciurma. I Pirati di Barbabianca si sono mossi, e con loro altre ciurme del Nuovo Mondo. Sengoku ordina di sorvegliare la prigione dove è rinchiuso [[portgas-d-ace|Ace]], nel caso Barbabianca provi a liberarlo.',
+          en: 'A marine reports to [[sengoku|Sengoku]] that contact has been lost with all twenty-three ships assigned to watch Whitebeard: gone in an instant, most likely taken out by his own crew. The Whitebeard Pirates are on the move, and so are other crews in the New World. Sengoku orders a guard on the prison where [[portgas-d-ace|Ace]] is held, in case Whitebeard tries to break him out.',
         },
       },
     },

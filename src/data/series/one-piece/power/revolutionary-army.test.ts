@@ -91,7 +91,7 @@ describe('the Revolutionary Army', () => {
     expect(body?.seats.map(({ title }) => title)).toStrictEqual([
       'Comandante supremo',
       'Capo di stato maggiore',
-      'Dirigente',
+      'Uno dei capi',
       'Comandante dell’armata dell’Est',
       'Comandante dell’armata dell’Ovest',
       'Comandante dell’armata del Nord',
@@ -170,7 +170,7 @@ describe('the Revolutionary Army’s character pages', () => {
   )
 
   it('make Ivankov one of its leaders at chapter 539 and episode 441', () => {
-    const ruler = 'Impel Down level 5.5, queen'
+    const ruler = 'Impel Down level 5.5, ruler'
     const leader = `${ruler}; Revolutionary Army, one of its leaders`
 
     expect(affiliationAt(IVANKOV, chapter(538))).toBe(ruler)

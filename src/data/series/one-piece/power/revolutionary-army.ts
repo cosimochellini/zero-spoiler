@@ -75,7 +75,7 @@ export const REVOLUTIONARY_ARMY: PowerBody<OnePieceVocabulary> = {
     // Ch. 539 p. 13: one of the army's leaders, jailed for it. No
     // chapter calls him a commander.
     seat(
-      { en: 'Leader', it: 'Dirigente' },
+      { en: 'One of the leaders', it: 'Uno dei capi' },
       { episode: 441, chapter: 539, value: 'emporio-ivankov' },
     ),
     seat(
