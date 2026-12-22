@@ -1044,7 +1044,7 @@ export const season2Chronicles = {
     ),
     inBooks(
       [11, 74],
-      { it: 'Il dovere del vecchio maestro', en: 'The old maester’s duty' },
+      { it: 'Un brindisi al suo dio', en: 'A toast to her god' },
       {
         it: 'Dal suo balcone il vecchio maestro di Roccia del Drago guarda la cometa rossa, e mostra alla piccola principessa Shireen il corvo bianco che annuncia la fine dell’estate. [[davos-seaworth|Davos]] è tornato senza alleati. Cressen consiglia a [[stannis-baratheon|Stannis]] di allearsi con [[renly-baratheon|Renly]] o con [[robb-stark|Robb Stark]], ma la regina Selyse dice che [[melisandre|Melisandre]] ha visto Renly morto nelle fiamme, e Stannis lo congeda. Cressen decide di avvelenare la sacerdotessa. Al banchetto Stannis affida i suoi compiti a un altro maestro. Cressen lascia cadere il veleno nella coppa di Davos e propone a Melisandre di brindare al suo dio. Lei beve, e muore lui.',
         en: 'From his balcony the old maester of Dragonstone watches the red comet, and shows little Princess Shireen the white raven that announces the end of summer. [[davos-seaworth|Davos]] has come back without allies. Cressen advises [[stannis-baratheon|Stannis]] to ally with [[renly-baratheon|Renly]] or [[robb-stark|Robb Stark]], but Queen Selyse says that [[melisandre|Melisandre]] has seen Renly dead in the flames, and Stannis sends him away. Cressen resolves to poison the priestess. At the feast Stannis gives his duties to another maester. Cressen drops the poison into Davos’s cup and proposes to Melisandre that they drink to her god. She drinks, and he is the one who dies.',

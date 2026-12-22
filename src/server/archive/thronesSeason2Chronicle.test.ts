@@ -657,7 +657,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 11,
     chapter: 74,
-    title: 'The old maester’s duty',
+    title: 'A toast to her god',
   },
   {
     id: 'matthos-seaworth',

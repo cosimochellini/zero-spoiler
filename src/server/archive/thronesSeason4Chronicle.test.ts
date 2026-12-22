@@ -2056,7 +2056,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 32,
     chapter: 284,
-    title: 'The hunt in the woods',
+    title: 'The hunt',
   },
   {
     id: 'myranda',

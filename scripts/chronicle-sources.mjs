@@ -7594,7 +7594,7 @@ export const CHRONICLE_SOURCES = {
     },
     '284:400': {
       source: 'https://onepiece.fandom.com/wiki/Episode_284',
-      note: 'Chapters 389–399 and episodes 274–284: the panic, Robin wants to die, the Buster Call threat, the 170 nations, the burned flag, “wants to live”, Franky’s blueprints burned, the push. Held at 400 to be one event with Franky’s story, whose Rocketman crash is told there. https://onepiece.fandom.com/wiki/Chapter_399',
+      note: 'Chapters 389–399 and episodes 274–284: the panic, Robin wants to die, the Buster Call threat, the 170 nations, the burned flag, “wants to live”, Franky’s blueprints burned, the push. Held at 400 to be one event with Franky’s story, whose Rocketman catch may run into 400. https://onepiece.fandom.com/wiki/Chapter_399',
     },
     '301:420': {
       source: 'https://onepiece.fandom.com/wiki/Episode_301',

@@ -2399,7 +2399,10 @@ export const wholeCakeChronicles = {
       episode: 1117,
       chapter: 1083,
       value: {
-        title: { it: 'Lo scontro a Marijoa', en: 'The fight in Mary Geoise' },
+        title: {
+          it: 'Lo scontro a Mary Geoise',
+          en: 'The fight in Mary Geoise',
+        },
         body: {
           it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, due ammiragli scendono in campo contro di loro. Morley se la vede con [[ryokugyu|Ryokugyu]], mentre [[karasu|Karasu]] combatte con [[issho|Fujitora]]. Si combatte nella dimora dei Nobili Mondiali, e Ryokugyu deve trattenersi per non ferirne nessuno. Intanto [[sabo|Sabo]] è nel castello di Pangea, a caccia delle chiavi dei collari degli schiavi.',
           en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, two admirals come against them. Morley takes on [[ryokugyu|Ryokugyu]], while [[karasu|Karasu]] fights [[issho|Fujitora]]. They are fighting in the home of the World Nobles, and Ryokugyu has to hold back so as not to hurt any of them. Meanwhile [[sabo|Sabo]] is inside Pangaea Castle, after the keys to the slaves’ collars.',

@@ -1517,7 +1517,7 @@ export const season3Chronicles = {
     // of Gods and Men" (36). Reek I and II (284 and 292) only order them.
     onScreen(
       [32, 284],
-      { it: 'La caccia nel bosco', en: 'The hunt in the woods' },
+      { it: 'La caccia', en: 'The hunt' },
       {
         it: 'Myranda dà la caccia a una ragazza nei boschi vicino a Forte Terrore, insieme a [[ramsay-snow|Ramsay Snow]], ai cani di Ramsay e a [[theon-greyjoy|Theon]], che ora serve Ramsay con il nome di Reek. La ragazza è un’altra delle amanti di Ramsay, e Myranda è gelosa. Myranda e Ramsay inseguono la ragazza con gli archi, e Myranda si gode il terrore della fuggitiva. Alla fine Myranda abbatte la ragazza con una freccia nella gamba, e Reek loda il tiro. Poi Ramsay aizza i cani contro la ragazza, e Myranda guarda i cani sbranare la ragazza.',
         en: 'Myranda hunts a girl through the woods near the Dreadfort with [[ramsay-snow|Ramsay Snow]], Ramsay’s dogs and [[theon-greyjoy|Theon]], who now serves Ramsay as Reek. The girl is another of Ramsay’s bedwarmers, and Myranda is jealous of her. Myranda and Ramsay chase the girl with bows, and Myranda enjoys the girl’s terror. At last Myranda brings the girl down with an arrow through the leg, and Reek praises the shot. Then Ramsay sets the dogs on the girl, and Myranda watches the dogs tear the girl apart.',

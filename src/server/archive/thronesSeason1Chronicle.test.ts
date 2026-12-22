@@ -2217,7 +2217,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 8,
     chapter: 58,
-    title: 'A new Lord Commander',
+    title: 'Selmy dismissed',
   },
   {
     id: 'dontos-hollard',
@@ -3147,7 +3147,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 5,
     chapter: 31,
-    title: 'Riding for Winterfell',
+    title: 'In the lists for Winterfell',
   },
   {
     id: 'alyn',
@@ -3827,7 +3827,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 53,
     chapter: 64,
-    title: 'Beside his father',
+    title: 'The Greatjon’s son',
   },
   {
     id: 'rickard-karstark',

@@ -1947,7 +1947,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 28,
     chapter: 191,
-    title: 'A ransom at the Twins',
+    title: 'To be ransomed at the Twins',
   },
   {
     id: 'arya-stark',
@@ -1996,7 +1996,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 28,
     chapter: 191,
-    title: 'A ransom at the Twins',
+    title: 'To be ransomed at the Twins',
   },
   {
     id: 'sandor-clegane',
@@ -3655,7 +3655,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 30,
     chapter: 192,
-    title: 'Every raven',
+    title: 'Every raven tonight',
   },
   {
     id: 'grenn',

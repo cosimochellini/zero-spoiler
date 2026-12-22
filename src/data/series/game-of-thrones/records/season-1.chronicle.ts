@@ -2534,7 +2534,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [30, 192],
-      { it: 'Tutti i corvi', en: 'Every raven' },
+      { it: 'Tutti i corvi stanotte', en: 'Every raven tonight' },
       {
         it: 'Sam porta [[gilly|Gilly]] attraverso la Barriera dal pozzo del Forte della Notte. Uscendo, viene atterrato da [[meera-reed|Meera Reed]]. Riconosce [[bran-stark|Bran]] dal meta-lupo e da [[hodor|Hodor]], e dopo aver protestato accetta di guidare Bran e i suoi compagni a nord della Barriera, dando loro tutto il suo vetro di drago. A Castello Nero maestro [[aemon|Aemon]] è furioso con lui, finché Sam non recita il giuramento e non dice che Gilly era una moglie di [[craster|Craster]]. Aemon le dà riparo e ordina a Sam di mandare tutti i corvi: gli Estranei sono tornati. Poi Sam rivede [[jon-snow|Jon]], ferito, ed è felice che sia vivo.',
         en: 'Sam brings [[gilly|Gilly]] through the Wall by the well of the Nightfort. As he climbs out, [[meera-reed|Meera Reed]] overpowers him. He knows [[bran-stark|Bran]] by his direwolf and by [[hodor|Hodor]], and after protesting he agrees to lead Bran’s party north of the Wall, giving them all his dragonglass. At Castle Black, Maester [[aemon|Aemon]] is furious with him, until Sam recites his oath and says that Gilly was one of [[craster|Craster]]’s wives. Aemon gives her shelter and orders Sam to send every raven: the White Walkers have returned. Then Sam sees [[jon-snow|Jon]] again, wounded, and is overjoyed that he is alive.',
@@ -7639,7 +7639,10 @@ export const season1Chronicles = {
     ),
     onScreen(
       [28, 191],
-      { it: 'Il riscatto alle Torri Gemelle', en: 'A ransom at the Twins' },
+      {
+        it: 'Da riscattare alle Torri Gemelle',
+        en: 'To be ransomed at the Twins',
+      },
       {
         it: 'Una notte [[arya-stark|Arya]] sta sopra Sandor con un sasso. Lui apre gli occhi e le dice che ha un solo colpo: se fallisce, le spezzerà le mani. Sul cavallo di Sandor lei tiene il broncio e rifiuta il cibo, e lui le dice che poteva essere presa da uomini molto peggiori. Ha salvato la sorella di lei, [[sansa-stark|Sansa]], da uomini che volevano violentarla, dice: chiedilo a lei, se mai la rivedrai. Alla Forca Rossa rivela il suo piano. Porta Arya alle Torri Gemelle, dove la madre e il fratello di lei saranno alle nozze dello zio, per chiederne il riscatto. Se lei non continuasse a cercare di ucciderlo, forse arriverebbero in tempo.',
         en: 'One night [[arya-stark|Arya]] stands over Sandor with a rock. He opens his eyes and tells her she has one chance: if she fails, he will break her hands. On his horse she sulks and refuses his food, and he tells her she could have been taken by far worse men. He saved her sister [[sansa-stark|Sansa]] from would-be rapists, he says: ask her, if you ever see her again. At the Red Fork he reveals his plan. He is taking Arya to the Twins, where her mother and brother will be at her uncle’s wedding, to ransom her. If she would stop trying to kill him, they might make it in time.',
@@ -8281,7 +8284,7 @@ export const season1Chronicles = {
   'arys-oakheart': [
     inBooks(
       [8, 58],
-      { it: 'Il nuovo Lord Comandante', en: 'A new Lord Commander' },
+      { it: 'Selmy congedato', en: 'Selmy dismissed' },
       {
         it: 'Ser Arys Oakheart è un cavaliere della Guardia reale. Ha partecipato con i suoi confratelli giurati al torneo per il nuovo Primo Cavaliere ed è rimasto al fianco di [[robert-baratheon|re Robert]] quando [[gregor-clegane|Gregor]] e [[sandor-clegane|Sandor Clegane]] si sono affrontati nella lizza. Ora che Robert è morto, serve re [[joffrey-baratheon|Joffrey]]. È nella sala del trono quando [[barristan-selmy|Barristan Selmy]] viene allontanato dalla Guardia reale e al suo posto viene nominato Lord Comandante [[jaime-lannister|Jaime Lannister]].',
         en: 'Ser Arys Oakheart is a knight of the Kingsguard. He rode with his sworn brothers in the tourney for the new Hand, and stood by [[robert-baratheon|King Robert]] when [[gregor-clegane|Gregor]] and [[sandor-clegane|Sandor Clegane]] fought in the lists. Now that Robert is dead, he serves King [[joffrey-baratheon|Joffrey]]. He is in the throne room when [[barristan-selmy|Barristan Selmy]] is dismissed from the Kingsguard and [[jaime-lannister|Jaime Lannister]] is named Lord Commander in his place.',
@@ -11850,7 +11853,10 @@ export const season1Chronicles = {
     ),
     inBooks(
       [28, 191],
-      { it: 'Il riscatto alle Torri Gemelle', en: 'A ransom at the Twins' },
+      {
+        it: 'Da riscattare alle Torri Gemelle',
+        en: 'To be ransomed at the Twins',
+      },
       {
         it: 'Una notte Arya cerca di uccidere [[sandor-clegane|il Mastino]] con un sasso mentre dorme, ma lui si sveglia e glielo toglie di mano. A Città di Lord Harroway il fiume è in piena, e lui fa passare loro due dall’altra parte dando ai traghettatori la promessa scritta di lord Beric invece delle monete. Arya gli dice che una volta il fratello di lui l’aveva catturata, e il Mastino ride perché [[gregor-clegane|Gregor]] non ha mai saputo chi aveva preso. Dalla faccia di Arya capisce che lei e la sorella non vanno d’accordo. Forse è un mostro, dice, ma ha salvato [[sansa-stark|Sansa]] dalla folla. Sta portando Arya alle Torri Gemelle, per chiederne il riscatto a [[robb-stark|Robb]] e forse entrare al suo servizio.',
         en: 'One night Arya tries to kill [[sandor-clegane|the Hound]] with a rock while he sleeps, but he wakes and takes it from her. At Lord Harroway’s Town the river is in flood, and he gets the ferrymen to take them across with Lord Beric’s promise on paper instead of coin. Arya tells him his brother once caught her, and the Hound laughs that [[gregor-clegane|Gregor]] never knew who he had. From her face he sees that she and her sister do not get along. Maybe he is a monster, he says, but he saved [[sansa-stark|Sansa]] from the mob. He is taking Arya to the Twins to ransom her to [[robb-stark|Robb]], and perhaps to take service with him.',
@@ -12217,7 +12223,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [5, 31],
-      { it: 'In lizza per Grande Inverno', en: 'Riding for Winterfell' },
+      { it: 'In lizza per Grande Inverno', en: 'In the lists for Winterfell' },
       {
         it: 'Ad Approdo del Re Alyn è di guardia quando [[petyr-baelish|Ditocorto]] viene a trovare [[eddard-stark|Eddard Stark]]. Insieme a [[jory-cassel|Jory Cassel]] e ad [[harwin|Harwin]] rappresenta Grande Inverno al torneo del Primo Cavaliere, dove viene disarcionato da ser [[balon-swann|Balon Swann]]. Eddard lo manda a offrire un posto nella sua guardia ad Anguy, il vincitore della gara di tiro con l’arco, che rifiuta. Quella notte Alyn è di guardia sulle scale quando [[varys|Varys]] va da Eddard.',
         en: 'In King’s Landing Alyn is on guard when [[petyr-baelish|Littlefinger]] comes to see [[eddard-stark|Eddard Stark]]. With [[jory-cassel|Jory Cassel]] and [[harwin|Harwin]] he rides for Winterfell in the Hand’s tourney, where Ser [[balon-swann|Balon Swann]] unhorses him. Eddard sends him to offer Anguy, the winner of the archery, a place in his guard, and Anguy refuses. That night Alyn stands guard on the stairs when [[varys|Varys]] comes to Eddard.',
@@ -14561,7 +14567,7 @@ export const season1Chronicles = {
   'smalljon-umber': [
     inBooks(
       [53, 64],
-      { it: 'Al fianco del padre', en: 'Beside his father' },
+      { it: 'Il figlio del Greatjon', en: 'The Greatjon’s son' },
       {
         it: 'Smalljon Umber è il figlio di [[greatjon-umber|Greatjon Umber]], lord dell’Ultimo Focolare, e marcia con il padre nell’esercito di [[robb-stark|Robb Stark]]. Cavalca nella guardia personale di Robb quando l’esercito piomba sulle truppe di [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. Quando Jaime, vedendosi perduto, carica il gruppo di Robb, la guardia difende Robb e i figli di lord Karstark muoiono per farlo. Robb fa prigioniero Jaime.',
         en: 'Smalljon Umber is the son of [[greatjon-umber|Greatjon Umber]], the lord of Last Hearth, and marches with his father in [[robb-stark|Robb Stark]]’s host. He rides in Robb’s own guard when the host falls on the army of [[jaime-lannister|Jaime Lannister]] in the Whispering Wood. When Jaime sees he is lost and charges Robb’s party, the guard defends Robb, and Lord Karstark’s sons die doing it. Robb takes Jaime prisoner.',
