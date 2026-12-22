@@ -2448,17 +2448,6 @@ export const alabastaRelationships = {
       chapter: 218,
       value: [retained.robinLuffy, retained.robinCrocodile],
     },
-    // Manga only: Clover precedes Saul, who opens at chapter 392.
-    {
-      episode: 275,
-      chapter: 391,
-      source: 'chapter',
-      value: [
-        retained.robinLuffy,
-        retained.robinCrocodile,
-        retained.robinClover,
-      ],
-    },
     {
       episode: 275,
       chapter: 392,

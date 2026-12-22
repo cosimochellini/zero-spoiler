@@ -1166,10 +1166,10 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 438 redrawings of 241 records |
 | Chronicle stories         | 1918, for 353 characters                                |
-| Dated timelines           | 2926                                                    |
+| Dated timelines           | 2922                                                    |
 | Affiliation steps         | 848                                                     |
 | Status steps              | 931                                                     |
-| Origins that link a place | 124                                                     |
+| Origins that link a place | 120                                                     |
 | Later visits to places    | 13                                                      |
 
 ### `hunter-x-hunter`
