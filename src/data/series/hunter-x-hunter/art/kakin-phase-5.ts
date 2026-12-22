@@ -28,7 +28,7 @@ const KAKIN = { episode: 148, source: 'chapter' } as const
  * thorns standing out of it. She wears it in her first appearance, chapter
  * 378.
  */
-export const MORENA_CROWN: Stroke[] = [
+const MORENA_CROWN: Stroke[] = [
   {
     d: 'M20 110 C22 96 50 88 80 88 C110 88 138 96 140 110 C138 124 110 134 80 134 C50 134 22 124 20 110 Z',
     role: 'accent',
@@ -51,7 +51,7 @@ export const MORENA_CROWN: Stroke[] = [
  * Contagion, the ability she passes on with a kiss, drawn as open lines of
  * aura round the crown: it has no object of its own.
  */
-export const CONTAGION: Stroke = {
+const CONTAGION: Stroke = {
   d: 'M10 92 C14 74 30 62 48 56 M150 92 C146 74 130 62 112 56 M8 128 C14 146 30 156 48 160 M152 128 C146 146 130 156 112 160 M64 46 C74 42 86 42 96 46',
   role: 'ambient',
 }
@@ -61,7 +61,7 @@ export const CONTAGION: Stroke = {
  * other fingers curled under the index: Culdcept is begun by framing a
  * rectangle between two such corners.
  */
-export const SHIKAKU_HAND: Stroke[] = [
+const SHIKAKU_HAND: Stroke[] = [
   {
     d: 'M41 92 Q41 85 45.5 85 Q50 85 50 92 V125 H86 Q92 125 92 129.5 Q92 134 86 134 H56 Q62 138 58 144 Q62 149 56 153 Q52 157 46 156 L36 162 C30 150 28 134 41 120 Z',
   },
@@ -79,7 +79,7 @@ const SHIKAKU_HANDS: Stroke[] = [
 ]
 
 /** The card's plane in 3/4, tipped back to the right. */
-export const SHIKAKU_TILT = 'matrix(1 -0.12 0.16 1 -12 10)'
+const SHIKAKU_TILT = 'matrix(1 -0.12 0.16 1 -12 10)'
 
 /**
  * Rihan's left hand held up, palm in, the fingers together and the thumb
@@ -137,7 +137,7 @@ const MUSSE_JACKET: Stroke[] = [
  * The owl-shaped bird of Secret Window, in tint, its wings folded and its
  * claws on the jacket's shoulder: his drawing and the ability's keep it.
  */
-export const MUSSE_OWL: Stroke[] = [
+const MUSSE_OWL: Stroke[] = [
   {
     d: 'M100 128 C90 114 90 96 96 86 C92 74 102 62 115 62 C128 62 138 74 134 86 C140 96 140 114 130 128 Z',
     role: 'accent',
@@ -158,7 +158,7 @@ export const MUSSE_OWL: Stroke[] = [
  * A seed sprouting in a glass of water, the shoot and its two leaves in
  * tint: what Bill's Erigeron does to a seed.
  */
-export const BILL_GLASS: Stroke[] = [
+const BILL_GLASS: Stroke[] = [
   { d: 'M54 76 L60 162 Q60 166 66 166 H94 Q100 166 100 162 L106 76' },
   { d: ellipse(80, 76, 26, 5) },
   { d: ellipse(80, 96, 24, 4), role: 'soft' },
@@ -218,7 +218,7 @@ const BALSAMILCO_BOX: Stroke[] = [
  * Biohazard turns the soldiers' guns into snakes, chapter 390. No eyes on
  * the snake; the kind of gun is a frame check.
  */
-export const HINRIGH_BIOHAZARD: Stroke[] = [
+const HINRIGH_BIOHAZARD: Stroke[] = [
   { d: 'M20 86 H84 V102 H20 Z M20 86 L28 78 H92 L84 86 M92 78 V94 L84 102' },
   {
     d: 'M30 102 L24 146 Q24 152 30 152 H44 Q50 152 50 146 L54 116 H68 Q74 116 74 110 V102',

@@ -1,41 +1,16 @@
-import { accented, type Drawings, moved, softened } from '~/data/art/stroke'
-import { circle, ellipse, shadow } from '~/lib/svg/primitives'
-import type { Stroke } from '~/lib/view/records'
+import { type Drawings, moved, softened, type Stroke } from '~/data/art/stroke'
+import { circle, ellipse } from '~/lib/svg/primitives'
 
+import { HAND_IN_PROFILE } from './chimera-ant-abilities'
+import { DROPLET, OPEN_PALM } from './greed-island-abilities'
 import {
-  BENJAMIN_PALM,
-  CAMILLA_CAT,
-  CAT_DROP,
-  FUGETSU_DOOR,
-  FUGETSU_HARP,
-  HALKENBURG_BOW,
-  KACHO_HEADPHONES,
-  LAPLACE_DEVIL,
-} from './kakin-phase-1'
-import { BESIDE_THE_BEAST, COMBO_MASTER, MOONLIGHT_ACT } from './kakin-phase-2'
-import { STINGER_BALL } from './kakin-phase-3'
-import {
-  KAKIN_PHASE_4_DRAWINGS,
-  LSDF_PUPPET,
-  SWEET_HOME,
-} from './kakin-phase-4'
-import {
-  BILL_GLASS,
-  CONTAGION,
-  HINRIGH_BIOHAZARD,
-  MORENA_CROWN,
-  MUSSE_OWL,
-  SHIKAKU_HAND,
-  SHIKAKU_TILT,
-} from './kakin-phase-5'
-import { BANDITS_SECRET, CHAIN_LINKS, CHAIN_RING } from './yorknew-abilities'
-import { YORKNEW_CITY_DRAWINGS } from './yorknew-city'
+  CLOSED_FIST,
+  CONTROL_PHONE,
+  LIPS,
+  OPEN_BOOK,
+  PENDANT_LINKS,
+} from './yorknew-abilities'
 
-/**
- * Mizaistom's warning card held up at a slant, its edge seen below and a
- * border inside it. Nothing is written on it. His Cross Game stage and the
- * ability's drawing keep it.
- */
 export const MIZAISTOM_CARD: Stroke[] = [
   { d: 'M86 52 L136 44 L148 120 L98 128 Z' },
   { d: 'M98 128 L100 132 L150 124 L148 120', role: 'soft' },
@@ -44,7 +19,7 @@ export const MIZAISTOM_CARD: Stroke[] = [
 
 /**
  * Saiyu's long staff lying at a slant, the near end seen as an ellipse and
- * its underside hatched. His stage and the ability's drawing keep it.
+ * its underside hatched.
  */
 export const SAIYU_STAFF: Stroke[] = [
   {
@@ -61,8 +36,7 @@ export const SAIYU_STAFF: Stroke[] = [
  * Hanzo's Kakin look in three-quarter view, from the collar down: the black
  * suit's shoulders and notched lapels, the shirt collar, and the tie in the
  * record's tint, the far side of the suit hatched. No bandana: the wiki
- * gives the bodyguard's look as the suit and tie alone. His stages and the
- * drawing of Hanzo Skill 4 keep it.
+ * gives the bodyguard's look as the suit and tie alone.
  */
 export const HANZO_SUIT: Stroke[] = [
   {
@@ -82,442 +56,412 @@ export const HANZO_SUIT: Stroke[] = [
   { d: 'M22 70 L18 192', role: 'soft' },
 ]
 
-/**
- * A hand held up, fingers spread a little and the thumb out to the left,
- * cut at the wrist, the wrist at the origin.
- */
-const HAND: Stroke[] = [
+const MARKED_HAND: Stroke[] = [
   {
-    d: 'M-16 0 C-18 -14 -22 -28 -22 -40 L-34 -60 C-37 -66 -31 -71 -27 -66 L-20 -56 V-88 C-20 -94 -10 -94 -10 -88 V-60 M-10 -60 V-93 C-10 -99 0 -99 0 -93 V-60 M0 -60 V-89 C0 -95 10 -95 10 -89 V-60 M10 -60 V-79 C10 -85 19 -85 19 -79 V-46 C19 -28 17 -14 16 0',
+    d: 'M-24 64L-29 31L-33 -31Q-30 -44 -21 -34L-17 -8L-19 -55Q-16 -66 -8 -57L-4 -14L-2 -67Q3 -77 10 -65L9 -13L17 -50Q26 -59 29 -46L24 6L40 -11Q56 -18 49 -1L28 35L21 64',
   },
-  { d: 'M-18 -62 Q-15 -58 -12 -62 M-8 -62 Q-5 -58 -2 -62', role: 'soft' },
+  { d: 'M-23 50L22 48M-24 55L22 54' },
+  { d: 'M-23 29L-16 37M-23 36L-19 41', role: 'ambient' },
 ]
 
-/** Two hands held up seen from the front, backs to us: thumbs out. */
-const BACKS: Stroke[] = [
-  ...moved(HAND, 'translate(40 172)'),
-  ...moved(HAND, 'translate(120 172) scale(-1 1)'),
+const SUIT: Stroke[] = [
+  {
+    d: 'M-46 60L-43 -17L-18 -32L-5 -16L11 -35L43 -20L47 58M-20 -32L-31 6L-19 12L-7 54L13 14L27 9L14 -31',
+  },
+  { d: 'M-12 -11L2 -11L-3 1L0 29L-7 38L-14 28L-9 0ZM-9 0H-3', role: 'accent' },
+  { d: 'M-22 -35Q-38 -83 -4 -84Q30 -81 14 -37' },
 ]
 
-/** Two hands held up seen from the front, palms to us: thumbs in. */
-const PALMS: Stroke[] = [
-  ...moved(HAND, 'translate(40 172) scale(-1 1)'),
-  ...moved(HAND, 'translate(120 172)'),
+const JAR: Stroke[] = [
+  {
+    d: 'M-31 -53Q0 -63 31 -53L31 -36L38 -26V48Q0 66 -38 48V-26L-31 -36ZM-31 -48Q0 -40 31 -48M-31 -36Q0 -28 31 -36',
+  },
+  { d: circle(0, 7, 23), role: 'accent' },
+  { d: circle(0, 7, 10) },
+  { d: 'M-29 11V39M-22 36L-22 45', role: 'ambient' },
 ]
 
-/** The abilities first shown in Kakin chapters 340–383 (#2097, #2162). */
+const HAMMER: Stroke[] = [
+  {
+    d: 'M-62 -40L30 -67L46 -53L56 -14L-33 14L-50 0ZM-62 -40L-40 -28L46 -53M-40 -28L-33 14',
+    role: 'accent',
+  },
+  {
+    d: 'M-12 8L0 43L20 37L10 1M-15 44L32 29L45 61L-3 77ZM-5 72L4 105M43 59L57 91',
+  },
+  { d: 'M21 -22L33 -37M30 -17L43 -34', role: 'ambient' },
+]
+
+const GUARD: Stroke[] = [
+  { d: circle(0, -46, 17) },
+  { d: 'M-22 -20L22 -24L26 24L-20 27ZM-19 -9L22 -13', role: 'accent' },
+  {
+    d: 'M-13 28L-16 60L-32 65M13 26L22 54L31 58M19 -18L50 -38L54 -53M24 -5L52 -10L63 -23',
+  },
+  { d: 'M-12 12L-3 2M0 13L11 1', role: 'ambient' },
+]
+
 export const KAKIN_ABILITY_DRAWINGS = {
-  // Mizaistom's warning card held up at a slant, in tint, with open lines
-  // round it: he shows it to Kanzai at the meeting, episode 138 / chapter
-  // 321, before the manga names Cross Game. Nothing is written on the card,
-  // and nothing is shown restrained.
   'cross-game': [
-    ...accented(
-      moved(MIZAISTOM_CARD, 'translate(80 92) scale(1.3) translate(-117 -88)'),
-    ),
+    { d: 'M18 45L99 19L128 114L47 142Z', role: 'accent' },
+    { d: 'M30 51L93 31L116 108L53 129ZM48 143L54 146L132 117L102 22' },
     {
-      d: 'M26 52 l-10 -6 M22 84 h-12 M26 116 l-10 6 M134 22 l6 -8 M144 34 l10 -4',
+      d: 'M59 180L62 145L88 122Q101 119 95 132L81 149L101 142L130 117Q146 116 139 133L108 161L93 183',
+    },
+    {
+      d: 'M10 19L22 30M44 9L49 23M123 39L141 21M130 57L153 51M19 150L36 139',
       role: 'ambient',
     },
-    shadow(80, 184, 40),
   ],
-  // Saiyu's long staff lying at a slant, its outline in tint, the near end
-  // seen as an ellipse and its underside hatched: it stops Kanzai at the
-  // meeting, episode 138 / chapter 321. Nothing is drawn on it.
   'priest-staff': [
-    ...accented(SAIYU_STAFF),
-    { d: 'M142 22 l8 -6 M148 36 l10 -2', role: 'ambient' },
-    { d: 'M4 178 H156', role: 'ambient', dashed: true },
-    shadow(80, 186, 56),
-  ],
-  // The backs of Chrollo's two hands held up to us, thumbs out, a sun with
-  // a plus on his left hand (the viewer's right) and a moon with a minus
-  // on his right, the sun and moon in tint: The Sun and Moon, which he
-  // shows Hisoka, chapter 351. No book.
-  'the-sun-and-moon': [
-    ...BACKS,
     {
-      d: `M44 125.7 A11 11 0 1 0 44 146.3 A8.5 8.5 0 1 1 44 125.7 Z ${circle(120, 136, 10)}`,
+      d: 'M10 153L125 20Q136 10 146 35L33 174Q16 176 10 153ZM10 153Q30 146 33 174M125 20Q142 17 146 35',
+    },
+    {
+      d: 'M27 133Q44 130 51 152L61 141Q57 122 38 120ZM102 47Q122 43 124 62L134 49Q127 32 112 34Z',
       role: 'accent',
     },
+    { d: 'M58 107L98 59M64 115L85 89' },
     {
-      d: 'M120 122 V118 M120 150 V154 M106 136 H102 M134 136 H138 M110 126 l-3 -3 M130 126 l3 -3 M110 146 l-3 3 M130 146 l3 3',
-      role: 'soft',
-    },
-    { d: 'M114 136 H126 M120 130 V142 M33 136 H40', role: 'soft' },
-  ],
-  // Bandit's Secret standing half open, its spine now soft, and a bookmark
-  // rising out of its pages in tint: Double Face, which keeps an ability
-  // in use with the book closed, chapter 351. What the bookmark looks like
-  // is a frame check; nothing is drawn on it.
-  'double-face': [
-    ...softened(moved(BANDITS_SECRET, 'translate(0 12)')),
-    { d: 'M90 62 L98 10 L110 12 L102 64', role: 'accent' },
-    { d: 'M98 10 L100 6 L112 8 L110 12', role: 'soft' },
-    shadow(80, 188, 50),
-  ],
-  // A hand stamp in 3/4, a round knob on a neck over a square block, the
-  // block in tint and its far side hatched: Order Stamp, which Chrollo
-  // conjures to command a copy of a dead man, chapter 352. The character
-  // on its face is lettering and is left off; its shape is a frame check.
-  'order-stamp': [
-    { d: circle(80, 50, 14) },
-    { d: 'M72 61 L70 96 M88 61 L90 96', role: 'soft' },
-    {
-      d: 'M40 108 L80 94 L120 108 V128 L80 142 L40 128 Z M40 108 L80 122 L120 108 M80 122 V142',
-      role: 'accent',
-    },
-    { d: ellipse(80, 98, 12, 4), role: 'soft' },
-    { d: 'M90 132 l6 -8 M102 128 l6 -8 M112 124 l5 -7', role: 'ambient' },
-    { d: 'M4 156 H156', role: 'ambient', dashed: true },
-    shadow(80, 162, 50),
-  ],
-  // Chrollo's two palms held up to us, thumbs in: on his right hand (the
-  // viewer's left) an arrow up in an empty ring, on his left an open white
-  // arrow down in a ring hatched dark, since a drawing has no fills; both
-  // rings in tint: Convert Hands, chapter 352.
-  'convert-hands': [
-    ...PALMS,
-    { d: `${circle(38, 136, 11)} ${circle(122, 136, 11)}`, role: 'accent' },
-    { d: 'M38 144 V130 M33 134 L38 128 L43 134' },
-    { d: 'M120 128 V136 H116 L122 144 L128 136 H124 V128 Z' },
-    {
-      d: 'M113 131 l5 -5 M112 138 l6 -6 M112 144 l4 -4 M117 147 l2 -2 M126 130 l3 -3 M126 136 l5 -5 M127 142 l4 -4 M124 147 l5 -5',
+      d: 'M14 121Q37 43 109 14M55 175Q128 145 146 69M98 161L129 129',
       role: 'ambient',
     },
   ],
-  // Kurapika's chain hanging from its ring, a syringe at its end in tint
-  // with a small cross on the barrel and the needle down: Steal Chain,
-  // which drains Sayird's aura and takes his ability, chapter 361.
-  'steal-chain': [
-    ...CHAIN_RING,
-    ...CHAIN_LINKS,
-    { d: 'M95 136 V142 M86 142 H104', role: 'soft' },
-    { d: 'M89 142 H101 V176 H89 Z', role: 'accent' },
-    { d: 'M92 176 L95 182 L98 176 M95 182 V194' },
+  'the-sun-and-moon': [
+    ...moved(MARKED_HAND, 'translate(43 94) rotate(-8) scale(-.84 1.03)'),
+    ...moved(MARKED_HAND, 'translate(117 94) rotate(8) scale(.84 1.03)'),
     {
-      d: 'M89 150 h4 M89 158 h4 M89 166 h4 M97 154 v8 M94 158 h6',
-      role: 'soft',
+      d: 'M50 90A19 19 0 1 0 59 120Q32 116 50 90ZM43 104H58M113 85L118 96L133 91L127 103L140 111L126 114L129 128L115 121L104 131L105 117L91 112L102 103L97 91L109 96ZM108 108H120M114 102V114',
+      role: 'accent',
     },
-    { d: 'M101 148 l5 -4 M101 162 l5 -4', role: 'ambient' },
+    { d: 'M72 30L80 57L89 24M72 164L81 142L91 171', role: 'ambient' },
   ],
-  // A small dolphin of aura side on, a cross on its back in tint and a
-  // tiny syringe at the end of its fin, with no eye and no mouth: Stealth
-  // Dolphin, which Kurapika calls up with Emperor Time to hold Sayird's
-  // ability, chapter 361.
+  'double-face': [
+    {
+      d: 'M16 49L111 21L142 145L48 178ZM16 49L27 35L116 12L147 137L142 145M32 46L61 172M22 40L113 17',
+    },
+    { d: 'M71 33L89 27L113 121L100 112L92 128Z', role: 'accent' },
+    { d: 'M43 69L58 65M62 145L125 126M64 153L129 134' },
+    { d: 'M116 36L139 23M126 54L152 47M10 96L19 132', role: 'ambient' },
+  ],
+  'order-stamp': [
+    { d: 'M62 83Q70 63 58 47C45 17 95 1 106 29Q113 47 94 58L93 83' },
+    { d: 'M48 91Q78 69 113 84L127 105L36 121Z' },
+    {
+      d: 'M19 120L129 99L138 132L26 154ZM26 154L51 169L147 145L138 132M128 105L132 130L32 147',
+      role: 'accent',
+    },
+    {
+      d: 'M74 32L86 24M103 89L112 99M7 79L26 98M131 79L144 59M76 182L141 164',
+      role: 'ambient',
+    },
+  ],
+  'convert-hands': [
+    ...moved(MARKED_HAND, 'translate(42 97) scale(.78 1.12)'),
+    ...moved(MARKED_HAND, 'translate(118 97) scale(-.78 1.12)'),
+    {
+      d: 'M23 114A19 19 0 1 0 61 114A19 19 0 1 0 23 114M99 114A19 19 0 1 0 137 114A19 19 0 1 0 99 114',
+      role: 'accent',
+    },
+    {
+      d: 'M42 126V103M32 113L42 103L52 113M118 103V126M108 116L118 126L128 116',
+    },
+    {
+      d: 'M103 111L113 101M106 116L113 109M124 109L131 102M124 115L134 105',
+      role: 'ambient',
+    },
+  ],
+  'steal-chain': [
+    ...moved(PENDANT_LINKS, 'translate(142 15) rotate(49) scale(.64)'),
+    {
+      d: 'M81 42L119 72M95 53L80 71M105 62L91 79M64 60L103 90M70 66L30 118L57 139L97 86M40 126L31 138L38 144L48 132M34 142L8 181',
+    },
+    { d: 'M54 88L80 109L57 139L30 118Z', role: 'accent' },
+    { d: 'M70 78L79 85M63 84L69 89M52 99L61 106M43 108L50 114' },
+    { d: 'M10 124L42 77M68 149L109 102', role: 'ambient' },
+  ],
   'stealth-dolphin': [
     {
-      d: 'M154 99 C150 97 144 96 139 95 C137 85 129 79 114 80 C94 80 64 86 44 98 L26 106 L8 92 L18 108 L8 124 L26 110 C52 118 104 120 132 108 C140 104 148 102 154 101 Z',
+      d: 'M11 96Q13 87 30 81Q49 47 84 54Q91 32 112 28L105 61Q143 79 131 137L150 160L123 151L102 170L109 143Q121 104 82 100L53 132L58 98Q9 112 11 96Z',
+      role: 'accent',
     },
-    { d: 'M88 82 C88 74 86 68 80 64 C80 70 78 78 74 85' },
-    { d: 'M110 84 V68 M103 74 H117', role: 'accent' },
-    { d: 'M104 106 C100 116 92 124 84 128 C90 118 92 112 92 108' },
-    { d: 'M84 128 L78 136 M80 131 L76 129 M78 136 L75 140', role: 'soft' },
-    { d: 'M56 106 C80 110 110 108 128 100', role: 'soft' },
-    { d: 'M60 112 l6 -5 M76 114 l6 -5 M92 114 l6 -5', role: 'ambient' },
-    shadow(80, 166, 48),
+    { d: 'M25 102Q50 81 72 87M93 89Q131 99 124 135M60 64L75 61' },
+    { d: 'M56 126L45 141L51 146L63 131M48 144L33 165' },
+    { d: 'M9 69Q33 40 77 40M20 48L42 33M140 80L151 115', role: 'ambient' },
   ],
-  // An owl-shaped bird of aura, its wings folded and its outline in tint,
-  // perched on a shoulder, with open lines of sound coming to it from a
-  // door: Secret Window, with which Musse overhears Camilla, chapter 366.
-  // No eyes and no beak.
   'secret-window': [
-    ...moved(MUSSE_OWL, 'translate(92 88) scale(1.3) translate(-115 -98)'),
-    { d: 'M30 152 C60 144 110 140 154 150' },
-    { d: 'M8 16 V184 M18 16 V184 M8 16 H18', role: 'soft' },
+    { d: 'M100 160L89 39L137 19L149 153M103 48L127 38L137 136' },
+    { d: circle(114, 95, 5) },
     {
-      d: 'M26 78 q6 8 0 16 M34 72 q10 14 0 28 M42 66 q14 20 0 40',
-      role: 'ambient',
+      d: 'M23 61L46 77L74 57L71 88Q88 139 48 148Q9 142 23 92ZM23 92Q46 125 71 88',
+      role: 'accent',
     },
+    {
+      d: 'M22 106L42 135M70 107L55 135M8 167Q46 129 101 176M36 144L33 156M54 144L57 157',
+    },
+    { d: 'M78 74Q92 82 81 98M83 64Q102 78 88 104', role: 'ambient' },
   ],
-  // A small insect seen from above, its round abdomen in tint, a head
-  // with two short antennae and six legs from its middle, with open lines
-  // of the ball of aura that catches it: Little Eye, Sayird's ability,
-  // which Kurapika takes from him in chapter 361. Bill says only that it
-  // takes an insect, so no kind is drawn.
   'little-eye': [
-    { d: ellipse(80, 122, 18, 26), role: 'accent' },
-    { d: `${ellipse(80, 86, 12, 10)} ${circle(80, 66, 8)}` },
-    { d: 'M66 116 H94 M64 128 H96 M68 140 H92', role: 'soft' },
-    { d: 'M76 59 C72 50 66 44 58 42 M84 59 C88 50 94 44 102 42', role: 'soft' },
+    { d: circle(81, 96, 63), role: 'accent' },
+    { d: ellipse(80, 107, 17, 29) },
+    { d: circle(80, 70, 10) },
     {
-      d: 'M69 82 L54 74 L46 62 M68 88 L50 92 L40 86 M70 94 L56 108 L50 124 M91 82 L106 74 L114 62 M92 88 L110 92 L120 86 M90 94 L104 108 L110 124',
+      d: 'M74 62L57 46M87 62L102 46M65 91L42 75L39 59M63 104L39 104L27 91M65 120L45 131L48 145M95 91L118 75L122 59M97 104L121 104L136 91M95 120L114 131L111 145M80 79V135',
     },
-    {
-      d: 'M30 60 q-8 12 -4 26 M130 60 q8 12 4 26 M48 166 q14 10 32 8 M112 166 q-14 10 -32 8',
-      role: 'ambient',
-    },
+    { d: 'M11 61Q27 25 64 18M144 137Q129 168 86 177', role: 'ambient' },
   ],
-  // Kakin, chapters 371–383 (#2162).
-
-  // A bed in 3/4, its pillow and blanket soft, and an open hand in tint
-  // rising over it with open lines round it: The Touch, the double a
-  // bodyguard sends out while he lies in bed, which smothers Momoze in
-  // chapter 368. Nothing is drawn of who lies there.
   'the-touch': [
-    { d: 'M20 132 L96 112 L146 126 L70 148 Z' },
-    { d: 'M20 132 V144 L70 162 V148 M70 162 L146 140 V126' },
+    ...moved(OPEN_PALM, 'translate(84 64) rotate(-120) scale(.8)'),
     {
-      d: 'M30 132 C26 124 40 118 52 121 C62 124 60 132 52 134 C44 136 34 138 30 132 Z M64 136 C84 128 104 134 128 126',
-      role: 'soft',
+      d: 'M9 143L91 111L149 135L66 176ZM9 143L10 157L66 189L149 148V135M66 176V189',
     },
-    { d: 'M24 146 V170 M68 162 V186 M142 142 V164' },
-    ...accented(moved(HAND, 'translate(86 106) scale(0.8)')),
     {
-      d: 'M44 44 l-10 -4 M40 66 h-12 M124 40 l10 -6 M126 64 h12',
-      role: 'ambient',
+      d: 'M68 125L122 146M85 123L95 118L130 132L118 139ZM19 147L68 157L86 143',
     },
-    shadow(82, 190, 64),
+    { d: 'M19 67L25 99M137 74L132 107M47 106L54 85', role: 'ambient' },
   ],
-  // Hanzo's suit floating clear of the ground, its outline in tint and the
-  // tie soft, with open lines where it flickers: Hanzo Skill 4, the double
-  // of himself he sends out through walls while his body sleeps, chapter
-  // 372.
   'hanzo-skill-4': [
-    ...moved(
-      accented(softened(HANZO_SUIT)),
-      'translate(80 88) scale(0.74) translate(-73 -111)',
-    ),
-    { d: 'M14 52 l-6 -6 M10 96 h-8 M146 52 l6 -6 M150 96 h8', role: 'ambient' },
-    shadow(80, 186, 36),
+    ...moved(SUIT, 'translate(49 117) scale(.86)'),
+    ...moved(softened(SUIT), 'translate(120 86) scale(.65)'),
+    {
+      d: 'M89 25V75M89 124V180M77 52L106 45M80 67L99 61M82 139L138 126M90 154L114 147',
+      role: 'ambient',
+    },
   ],
-  // Benjamin's right palm held up to us, the three stars below its fingers
-  // in tint and open lines round the two that hold an inherited ability:
-  // Benjamin Baton, chapter 373. Which fingers the stars sit under is a
-  // frame check.
-  'benjamin-baton': moved(
-    BENJAMIN_PALM,
-    'translate(80 100) scale(1.5) translate(-83 -66)',
-  ),
-  // The huge cat side on, its tail tip turned white and the drop of life
-  // falling from it in tint: Cat's Name, which crushes Musse and brings
-  // Camilla back, chapter 373. Its pose is a frame check. No face.
+  'benjamin-baton': [
+    ...moved(MARKED_HAND, 'translate(75 98) scale(-1.38 1.23)'),
+    {
+      d: 'M43 94L47 104L58 104L49 111L52 122L43 115L34 122L37 111L28 104L39 104ZM72 85L76 96L88 96L78 103L82 114L72 107L62 114L66 103L56 96L68 96ZM101 94L106 104L116 104L108 111L110 122L101 115L91 122L95 111L86 104L97 104Z',
+      role: 'accent',
+    },
+    { d: 'M20 86L27 95M45 77V87M56 84L60 90M13 105L22 107', role: 'ambient' },
+  ],
   'cats-name': [
-    ...moved(
-      CAMILLA_CAT.map((stroke) =>
-        stroke.d === CAT_DROP ? { ...stroke, role: 'accent' as const } : stroke,
-      ),
-      'translate(80 94) scale(1.25) translate(-90 -63)',
-    ),
-    shadow(80, 166, 58),
+    {
+      d: 'M12 56L9 22L37 44L64 25L59 57Q93 41 112 66Q127 84 110 107L128 130L99 133L87 111L55 105L44 139L18 137L32 85L15 77Z',
+    },
+    {
+      d: 'M109 73C157 62 105 13 147 16Q132 25 146 51Q162 90 116 92M136 30L145 32',
+    },
+    ...moved(DROPLET, 'translate(70 151) scale(1.13)'),
+    {
+      d: 'M81 65L101 75M91 81L104 87M25 147L10 161M113 147L134 161',
+      role: 'ambient',
+    },
   ],
-  // A left palm held out to us in tint, with open lines pushing out from
-  // it: Air Blow, which Vincent readies in his left palm against Bill,
-  // chapter 364, named when Benjamin inherits it, chapter 373. What it
-  // does is not shown.
   'air-blow': [
-    ...accented(moved(HAND, 'translate(90 178) scale(1.3)')),
+    ...moved(OPEN_PALM, 'translate(77 96) rotate(-14) scale(-1.15 1.12)'),
+    { d: 'M59 107Q76 86 92 105Q105 126 80 136Q59 138 61 119Q66 104 80 115' },
     {
-      d: 'M28 64 C16 88 16 120 28 144 M138 64 C150 88 150 120 138 144',
+      d: 'M37 110Q33 143 65 153M111 138Q126 112 104 89M8 106L25 112M109 58L146 36M131 90L155 84',
       role: 'ambient',
     },
-    { d: 'M40 40 C60 26 100 26 120 40', role: 'ambient' },
   ],
-  // The small rounded door of the playground tunnel set in a wall, its
-  // outline in tint and the handle on the left: Magical Worm, the door of
-  // Fugetsu's Guardian Spirit Beast, which first appears to her in chapter
-  // 374 (named in 383).
   'magical-worm': [
-    ...accented(
-      moved(
-        FUGETSU_DOOR.slice(0, 3),
-        'translate(80 112) scale(1.5) translate(-80 -67)',
-      ),
-    ),
     {
-      d: 'M116 70 l9 -6 M116 94 l9 -6 M116 118 l9 -6 M116 142 l9 -6',
-      role: 'ambient',
+      d: 'M27 162L19 96C11 9 136 -15 135 77L143 150ZM43 146L37 91C33 31 116 18 118 79L124 137Z',
+      role: 'accent',
     },
-    { d: 'M4 174 H156', role: 'ambient' },
+    { d: 'M44 145Q66 119 124 137M74 127L69 96Q61 52 114 60' },
+    { d: circle(51, 105, 7) },
+    { d: 'M82 128L91 107L121 101M91 107L89 74L114 67' },
+    { d: 'M8 175L152 160M6 82L12 48M145 58L153 123', role: 'ambient' },
   ],
-  // Morena's crown of thorns made small, in tint, before two rows of plain
-  // figures, with the open lines of Contagion round them: she kisses each
-  // of her twenty-two followers to pass on her ability, chapter 378. No
-  // faces.
   'contagion': [
-    ...moved(MORENA_CROWN, 'translate(80 152) scale(0.6) translate(-80 -110)'),
+    ...moved(LIPS, 'translate(79 49) rotate(8)'),
+    { d: circle(78, 123, 20) },
+    { d: circle(29, 102, 13) },
+    { d: circle(131, 102, 13) },
     {
-      d: `${circle(26, 52, 6)} ${circle(44, 52, 6)} ${circle(62, 52, 6)} ${circle(80, 52, 6)} ${circle(98, 52, 6)} ${circle(116, 52, 6)} ${circle(134, 52, 6)}`,
-      role: 'soft',
+      d: 'M39 180Q44 146 78 145Q113 146 117 180M6 149Q10 116 29 116Q49 116 51 141M109 141Q114 116 131 116Q150 116 154 149',
     },
     {
-      d: 'M17 74 Q26 60 35 74 M35 74 Q44 60 53 74 M53 74 Q62 60 71 74 M71 74 Q80 60 89 74 M89 74 Q98 60 107 74 M107 74 Q116 60 125 74 M125 74 Q134 60 143 74',
-      role: 'soft',
+      d: 'M20 62L11 83M54 81L42 94M79 83V96M104 79L117 95M136 65L145 83',
+      role: 'ambient',
     },
-    {
-      d: `${circle(35, 90, 7)} ${circle(57, 90, 7)} ${circle(80, 90, 7)} ${circle(103, 90, 7)} ${circle(125, 90, 7)}`,
-    },
-    {
-      d: 'M24 116 Q35 98 46 116 M46 116 Q57 98 68 116 M69 116 Q80 98 91 116 M92 116 Q103 98 114 116 M114 116 Q125 98 136 116',
-    },
-    CONTAGION,
-    shadow(80, 182, 44),
   ],
-  // Two hands held up facing each other, in tint, the aura focused between
-  // them drawn as open lines: Predator, which Rihan breathes out to swallow
-  // Salé-salé's Guardian Spirit Beast, chapter 381. The Predator's shape
-  // is a frame check, so it is not drawn.
-  'predator': moved(
-    [
-      {
-        d: 'M44 112 C38 92 38 66 44 46 Q48 36 56 40 C60 56 60 70 58 80 C64 76 72 78 70 86 C68 94 60 98 58 104 L58 112 M116 112 C122 92 122 66 116 46 Q112 36 104 40 C100 56 100 70 102 80 C96 76 88 78 90 86 C92 94 100 98 102 104 L102 112',
-        role: 'accent',
-      },
-      {
-        d: 'M46 58 Q52 56 58 60 M44 72 Q50 70 58 74 M114 58 Q108 56 102 60 M116 72 Q110 70 102 74',
-        role: 'soft',
-      },
-      {
-        d: 'M68 62 C74 52 86 52 92 62 M64 78 C72 68 88 68 96 78 M68 94 C74 86 86 86 92 94 M80 50 C76 40 84 32 80 20',
-        role: 'ambient',
-      },
-      { d: 'M42 112 H60 M100 112 H118', role: 'soft' },
-    ],
-    'translate(80 104) scale(1.4) translate(-80 -70)',
-  ),
-  // A Stinger Ball made large: the orb in tint, its four wings and the
-  // needle under it, with open lines for the buzz only Nen users hear:
-  // Stand by Me, which Yushohi starts by attaching one to Fugetsu, chapter
-  // 381 (named in 414).
+  'predator': [
+    ...moved(HAND_IN_PROFILE, 'translate(35 108) rotate(-5) scale(.88)'),
+    ...moved(
+      softened(HAND_IN_PROFILE),
+      'translate(125 108) rotate(5) scale(-.88 .88)',
+    ),
+    { d: 'M79 138Q34 89 84 39Q68 77 94 88Q111 106 79 138Z' },
+    {
+      d: 'M78 116L82 95M37 35L26 14M65 48L60 19M112 40L129 14',
+      role: 'ambient',
+    },
+  ],
   'stand-by-me': [
-    ...moved(STINGER_BALL, 'translate(80 86) scale(3.4) translate(-128 -60)'),
+    { d: circle(81, 96, 30), role: 'accent' },
     {
-      d: 'M20 132 q-6 -8 0 -16 M12 138 q-10 -14 0 -28 M140 132 q6 -8 0 -16 M148 138 q10 -14 0 -28',
+      d: 'M53 88C-32 31 26 1 65 71M51 101C-11 110 5 165 61 120M108 83C168 3 176 65 111 94M108 108C180 115 148 169 99 120',
+    },
+    { d: 'M73 126L81 184L90 126M64 90Q68 79 80 78M87 111L97 100' },
+    {
+      d: 'M6 83L26 94M41 16L59 35M110 33L133 12M128 95L153 86',
       role: 'ambient',
     },
-    shadow(80, 180, 26),
   ],
-  // Shikaku's two hands made small framing a larger card of aura, the
-  // card in tint and hatched both ways as it darkens: Culdcept, which he
-  // forms against Halkenburg's arrow, chapter 382.
-  'culdcept': moved(
-    [
-      ...moved(SHIKAKU_HAND, 'matrix(0.7 0 0 0.7 9 48.5)'),
-      ...moved(SHIKAKU_HAND, 'matrix(-0.7 0 0 -0.7 151 127.5)'),
-      { d: 'M44 40 H116 V136 H44 Z', role: 'accent' },
-      {
-        d: 'M48 64 l20 -20 M48 92 l48 -48 M48 120 l64 -64 M64 132 l48 -48 M92 132 l20 -20',
-        role: 'ambient',
-      },
-      {
-        d: 'M52 44 l20 20 M80 44 l32 32 M48 68 l44 44 M48 104 l28 28',
-        role: 'ambient',
-      },
-    ],
-    SHIKAKU_TILT,
-  ),
-  // The bow of Halkenburg's aura drawn, in tint, the arrow of his guards'
-  // aura on its string and open lines round it: Grimmel the Dissonance,
-  // first shot at Shikaku, chapter 382 (named in 403).
-  'grimmel-the-dissonance': accented(
-    moved(HALKENBURG_BOW, 'translate(80 100) scale(1.2) translate(-70 -61)'),
-  ),
-  // Kacho's headphones, their band in tint, above Fugetsu's glass harp made
-  // small, with open lines round the headphones: Without You, by which
-  // Kacho's Guardian Spirit Beast takes her form when she dies and stays by
-  // her sister, chapter 383. No face.
+  'culdcept': [
+    { d: 'M44 53L114 44L126 143L56 154Z', role: 'accent' },
+    {
+      d: 'M6 65L24 60L26 36L89 25Q101 28 91 37L41 44L44 93Q39 106 30 94L22 80L9 86M154 129L141 137L138 158L77 171Q61 166 75 159L128 150L125 107Q132 90 139 104L145 116L153 111',
+    },
+    { d: 'M54 61L105 55L116 134L65 142Z' },
+    {
+      d: 'M61 112L104 64M64 132L109 85M83 139L112 108M61 89L108 123M57 69L112 106',
+      role: 'ambient',
+    },
+  ],
+  'grimmel-the-dissonance': [
+    {
+      d: 'M60 13Q144 51 100 92Q135 142 58 184L88 130L79 90L91 53Z',
+      role: 'accent',
+    },
+    { d: 'M60 13L16 100L58 184M9 100L148 89L119 72L127 91L119 111L148 89' },
+    { d: 'M86 78L102 76M82 89L100 87M86 101L103 99' },
+    {
+      d: 'M7 65L36 20M10 134L33 172M124 120L147 114M124 58L149 69',
+      role: 'ambient',
+    },
+  ],
   'without-you': [
-    ...moved(softened(FUGETSU_HARP), BESIDE_THE_BEAST),
-    ...moved(
-      KACHO_HEADPHONES,
-      'translate(80 80) scale(0.72) translate(-80 -104)',
-    ),
     {
-      d: 'M22 56 l-8 -4 M20 86 h-10 M138 56 l8 -4 M140 86 h10',
+      d: 'M17 89C-1 0 145 -20 144 77L131 81C120 2 25 21 29 91Z',
+      role: 'accent',
+    },
+    { d: 'M17 83L36 79L45 115L25 120ZM124 72L145 77L136 112L115 107Z' },
+    { d: 'M12 169L126 159L148 173L27 185ZM45 155V172M80 139V169M114 152V166' },
+    {
+      d: 'M30 128Q45 141 60 126Q59 152 45 155Q29 153 30 128ZM63 98Q78 110 97 96Q96 140 80 139Q62 139 63 98ZM101 124Q114 136 128 122Q127 150 114 152Q99 149 101 124',
+    },
+    { d: 'M23 50L9 42M132 45L151 32', role: 'ambient' },
+  ],
+  'laplace-devil': [
+    ...moved(JAR, 'translate(49 123) rotate(-9)'),
+    ...moved(softened(JAR), 'translate(117 66) rotate(9) scale(.78)'),
+    {
+      d: 'M15 48L71 27M31 53L63 40M90 154L151 121M105 162L133 147',
       role: 'ambient',
     },
   ],
-  // The two positions of the prince’s jar, chapter 385.
-  'laplace-devil': LAPLACE_DEVIL,
-  // Bill’s sprouting seed, chapter 388.
-  'erigeron': BILL_GLASS,
-  // The blood bags above a trail of drops, chapter 390.
+  'erigeron': [
+    {
+      d: 'M24 82L43 172Q83 190 120 172L137 82M25 81Q77 100 137 82Q84 58 25 81ZM41 159Q81 175 122 159',
+    },
+    {
+      d: 'M83 146Q67 96 87 57Q47 64 39 22Q82 22 87 57Q93 14 130 15Q128 52 87 57ZM69 145Q89 135 99 149Q86 162 69 145Z',
+      role: 'accent',
+    },
+    {
+      d: 'M16 116Q6 84 33 87Q42 105 55 96Q86 81 104 95Q151 73 145 126M57 41L80 55M94 51L114 32',
+    },
+    { d: 'M19 131L22 145M137 139L132 151M49 117L55 145', role: 'ambient' },
+  ],
   'bloody-mary': [
-    ...moved(
-      softened(KAKIN_PHASE_4_DRAWINGS['zakuro-custard']),
-      'translate(0 6) scale(0.7)',
-    ),
     {
-      d: 'M78 158 Q60 178 80 182 Q98 180 78 158 Z M108 132 Q92 152 108 154 Q124 152 108 132 Z M134 100 Q122 116 134 118 Q146 116 134 100 Z',
+      d: 'M32 26L94 18L112 99L97 117L90 128L76 130L69 118L44 112L26 42ZM48 36L84 30',
+    },
+    {
+      d: 'M37 62Q58 75 93 47L102 96L86 110L53 104ZM51 82L81 77',
       role: 'accent',
     },
-    { d: 'M74 172 l2 -4 M105 145 l2 -4', role: 'soft' },
-    { d: 'M86 142 l8 -10 M112 120 l8 -12 M136 88 l4 -10', role: 'ambient' },
+    { d: 'M119 26L144 36L152 92L123 102L115 70M83 131C121 145 37 146 47 172' },
+    ...moved(softened(DROPLET), 'translate(113 152) scale(.82)'),
+    ...moved(softened(DROPLET), 'translate(68 171) scale(.45)'),
   ],
-  // Lynch’s fist and the voice her punch draws out, chapter 390.
   'body-and-soul': [
+    ...moved(CLOSED_FIST, 'translate(61 122) rotate(39) scale(.92)'),
     {
-      d: 'M12 128 L48 108 L64 80 Q68 72 76 74 L110 84 Q118 88 114 98 L108 108 Q106 114 100 114 L94 124 Q92 128 84 128 Q80 140 58 140 L24 158',
+      d: 'M66 90Q15 53 62 29C126 -2 179 56 135 91Q123 102 121 124L98 97L83 98',
       role: 'accent',
     },
+    { d: 'M65 57Q82 38 102 54Q121 72 135 54M82 70Q96 65 108 77' },
     {
-      d: 'M48 108 Q60 116 58 140 M100 114 L84 110 M96 102 L104 84 M84 98 L92 80 M72 94 L80 76',
-      role: 'soft',
-    },
-    { d: 'M62 112 L76 96 L96 102 Q102 104 96 110 L84 110 L78 120' },
-    { d: 'M32 146 l10 -10 M44 142 l8 -8 M66 134 l6 -6', role: 'ambient' },
-    {
-      d: 'M108 62 Q118 48 110 34 M122 70 Q140 48 126 26 M136 78 Q156 54 144 32',
+      d: 'M11 82L32 90M29 56L42 71M106 139L144 130M97 152L134 161',
       role: 'ambient',
     },
-    shadow(74, 174, 50),
   ],
-  // The handgun becoming a snake, chapter 390.
-  'biohazard': HINRIGH_BIOHAZARD,
-  // The hammer at the end of Padaille’s sleeve, chapter 391.
-  'fistful-of-weapons': KAKIN_PHASE_4_DRAWINGS.padaille,
-  // Misha’s jacket above Padaille’s hammer hand, chapter 392.
+  'biohazard': [
+    {
+      d: 'M13 152L39 96L28 80L38 63L95 69L99 103L70 106L55 165ZM33 89L73 93M40 112L26 145L48 150M68 112Q93 131 95 103',
+    },
+    {
+      d: 'M88 69C54 10 146 1 147 60C147 100 91 103 122 134L144 139L126 162L105 156C61 100 136 80 123 53Q105 36 109 71Z',
+      role: 'accent',
+    },
+    { d: 'M100 121L115 125M108 96L124 104M127 76L138 81M121 149L129 145' },
+    { d: 'M57 28L44 16M150 109L134 122', role: 'ambient' },
+  ],
+  'fistful-of-weapons': [
+    ...moved(HAMMER, 'translate(77 85) rotate(-12)'),
+    { d: 'M15 109L9 130L33 115M33 115L41 122' },
+    { d: 'M8 36L33 20M5 48L24 35M74 9L114 7M132 62L148 106', role: 'ambient' },
+  ],
   'la-vie-en-rose': [
-    ...moved(
-      KAKIN_PHASE_4_DRAWINGS['misha-hao'],
-      'translate(28 0) scale(0.65)',
-    ),
-    ...moved(
-      softened(KAKIN_PHASE_4_DRAWINGS.padaille),
-      'translate(16 72) scale(0.68)',
-    ),
+    ...moved(softened(SUIT), 'translate(73 66) scale(.74)'),
+    ...moved(HAMMER, 'translate(105 124) rotate(17) scale(.61)'),
+    { d: 'M12 173L24 99L48 77M28 178L40 120L66 104M108 61L126 74L138 89' },
+    { d: 'M9 84L18 66M143 124L154 106', role: 'ambient' },
   ],
-  // A blade transferred to the can, chapter 399.
-  'sweet-home': accented(moved(SWEET_HOME, 'translate(-38 12) scale(1.3)')),
-  // Two of the guards closing in on the intruders, chapter 399.
+  'sweet-home': [
+    { d: ellipse(55, 64, 39, 14) },
+    {
+      d: 'M16 64L25 160Q60 179 105 148L94 64M24 148Q57 166 103 137M40 64L61 59L66 65L47 70Z',
+    },
+    {
+      d: 'M53 119L120 58L137 74L75 124ZM117 49L145 80L139 89L109 56ZM125 55L139 35L153 47L139 69',
+      role: 'accent',
+    },
+    { d: 'M40 113L53 119L48 137M75 124L80 136M78 86L73 100' },
+    { d: 'M98 38L94 17M109 32L116 12M139 108L150 99', role: 'ambient' },
+  ],
   'lsdf': [
-    ...accented(moved(LSDF_PUPPET, 'translate(-10 16) scale(1.3)')),
-    ...moved(LSDF_PUPPET, 'matrix(-1.3 0 0 1.3 170 16)'),
-    shadow(80, 182, 62),
+    ...moved(GUARD, 'translate(40 104) rotate(-13) scale(.9)'),
+    ...moved(softened(GUARD), 'translate(123 104) rotate(13) scale(-.87 .87)'),
+    { d: 'M11 34L24 51M139 49L151 32M66 154L81 137L93 158', role: 'ambient' },
   ],
-  // Longhi’s contract and pen, chapter 401.
-  'moonlight-act': accented(moved(MOONLIGHT_ACT, 'translate(0 36)')),
-  // Hisoka’s card over Bonolenov’s bandages, chapter 405.
+  'moonlight-act': [
+    { d: 'M15 49L109 20L145 149L48 181ZM24 48L52 169L130 146M102 32L111 77' },
+    { d: 'M36 65L86 51M42 79L76 69M46 93L102 75M51 108L88 97' },
+    {
+      d: 'M65 145L83 112L134 60L148 76L97 126ZM83 112L97 126M65 145L87 123M103 92L117 106',
+      role: 'accent',
+    },
+    { d: 'M9 97L22 148M84 178L133 161', role: 'ambient' },
+  ],
   'metamorphosen': [
-    ...moved(
-      softened(YORKNEW_CITY_DRAWINGS.bonolenov),
-      'translate(4 76) scale(0.62)',
-    ),
-    { d: 'M66 22 L138 46 L108 134 L36 110 Z' },
     {
-      d: 'M70 30 L130 50 L104 126 L44 106 Z M138 46 L142 50 L112 138 L36 114 L36 110',
-      role: 'soft',
+      d: 'M31 145Q9 114 21 63Q35 10 88 21Q139 26 138 85L117 134L95 168L62 170Z',
     },
     {
-      d: 'M92 54 C84 68 64 66 66 82 Q68 92 82 86 L74 98 L88 102 L86 88 Q98 104 106 88 C110 78 94 68 92 54 Z',
+      d: 'M20 73L114 33M27 52L86 20M18 94L128 48M20 112L134 65M26 133L136 84M42 153L124 113M54 165L109 142',
+    },
+    {
+      d: 'M72 67L129 88L98 174L41 153ZM93 92L103 124L77 147L67 116Z',
       role: 'accent',
     },
+    { d: 'M11 29L20 39M139 21L128 36M130 148L151 128', role: 'ambient' },
   ],
-  // Chrollo’s open book and the phone it produces, chapter 406.
   'love-dial-6700': [
-    ...moved(softened(BANDITS_SECRET), 'translate(0 2) scale(0.62)'),
+    ...moved(OPEN_BOOK, 'translate(80 137) scale(.94 .8)'),
+    ...moved(CONTROL_PHONE, 'translate(83 64) rotate(12) scale(.72)'),
+    { d: 'M70 46C52 26 81 21 85 40C97 22 117 48 79 61Z', role: 'accent' },
     {
-      d: 'M92 62 L134 54 Q140 54 140 60 L152 148 Q152 154 146 156 L104 164 Q98 164 98 158 L86 70 Q86 64 92 62 Z',
+      d: 'M14 73L39 80M23 45L42 62M124 35L144 18M127 55L153 48',
+      role: 'ambient',
+    },
+  ],
+  'combo-master': [
+    {
+      d: 'M14 41L132 30L141 127L23 139ZM23 139L8 164L129 158L150 138L141 127M8 164V171L130 167L150 145V138M52 149L94 146',
+    },
+    {
+      d: 'M64 121L71 95Q32 102 45 74Q36 58 62 61Q70 35 89 56Q116 43 111 73Q132 90 88 94L96 118ZM79 104L77 70M78 86L60 75M78 83L98 65',
       role: 'accent',
     },
-    { d: 'M94 76 L134 68 L140 108 L100 116 Z M106 68 L122 65' },
-    {
-      d: 'M106 126 l6 -1 M118 124 l6 -1 M130 122 l6 -1 M108 136 l6 -1 M120 134 l6 -1 M132 132 l6 -1 M110 146 l6 -1 M122 144 l6 -1 M134 142 l6 -1',
-      role: 'soft',
-    },
-    { d: 'M108 96 l12 -16 M116 100 l8 -10', role: 'ambient' },
-    shadow(92, 178, 54),
+    { d: 'M21 51L26 106M129 86L131 119' },
+    { d: 'M7 30L29 21M55 22L111 16M55 181L132 176', role: 'ambient' },
   ],
-  // The tree on the laptop lid, chapter 415.
-  'combo-master': moved(COMBO_MASTER, 'translate(-16 24) scale(1.2)'),
 } satisfies Drawings
