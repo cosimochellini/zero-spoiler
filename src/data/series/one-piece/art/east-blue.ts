@@ -3151,6 +3151,9 @@ export const eastBlueRedrawn: Redrawings = {
         },
       ],
     },
+    // The slingshot dry, his first drawing again: it lights a Kaen Boshi, his
+    // fire shot, at Chew outside Arlong Park, in 38 (ch. 83).
+    { episode: 38, chapter: 83, value: USOPP_SLINGSHOT },
     // Sogeking's sun mask stood on its chin beside the slingshot: the egg of
     // the plate in his colour with its three wavy blades standing out behind
     // it, a soft edge down each blade, the band across the brow, the far
