@@ -3881,8 +3881,7 @@ export const fruitArt = {
   /**
    * The fruit sunk in its own sand: a dune where the shadow would be, the
    * skin going down into it, and the far shoulder blowing off in streaks and
-   * grains. Crocodile turns to sand in episode 106 and the fruit is named in
-   * 112.
+   * grains. Crocodile turns to sand and names the fruit in episode 106.
    */
   'sand-sand-fruit': [
     ...kitBody(

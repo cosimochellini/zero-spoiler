@@ -4,6 +4,7 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
 import {
+  opCharacterPage,
   opRelationshipsPage as relationshipsPage,
   withoutDrawings,
 } from '~/test/archive'
@@ -18,6 +19,11 @@ function projected(
   locale: Locale,
 ): RelationshipView[] {
   return withoutDrawings(relationshipsPage(id, bookmark, locale))
+}
+
+/** All that Gunko's page sends, as one text. */
+function gunkoPage(bookmark: Bookmark, locale: Locale): string {
+  return JSON.stringify(opCharacterPage('manmayer-gunko', bookmark, locale))
 }
 
 describe.each(LOCALES)('Elbaf verified revelations in %s', (locale) => {
@@ -52,6 +58,13 @@ describe.each(LOCALES)('Elbaf verified revelations in %s', (locale) => {
         locale === 'en' ? 'Partner' : 'Compagno',
       )
     }
+  })
+
+  it('keeps Gunko’s surname off her page until episode 1167', () => {
+    expect(gunkoPage(ep(1166), locale)).toContain('"Gunko"')
+    expect(gunkoPage(ep(1166), locale)).not.toMatch(/manmayer[^-]/iu)
+    expect(gunkoPage(ep(1167), locale)).toContain('Manmayer Gunko')
+    expect(gunkoPage(ch(1137), locale)).toContain('Manmayer Gunko')
   })
 
   it('reveals the twin relationship and sword at the reached event', () => {

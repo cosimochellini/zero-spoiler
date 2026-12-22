@@ -356,8 +356,8 @@ export const waterSevenChronicles = {
           en: 'An admiral asleep on his feet',
         },
         body: {
-          it: 'Dietro una roccia di un’isoletta, [[tony-tony-chopper|Chopper]] sveglia un uomo altissimo che dorme in piedi, e [[nico-robin|Robin]] impallidisce: è Aokiji, uno dei tre ammiragli della Marina. Sbadiglia, chiama il suo motto giustizia pigra e congela il mare in una strada per alcuni naufraghi che lo avevano visto pedalarci sopra in bicicletta, Re del Mare compreso. Poi dice a [[monkey-d-luffy|Rufy]] che è tale e quale a suo nonno, avverte la ciurma che ogni gruppo di Robin è stato spazzato via tranne lei, e si ricompone dal ghiaccio quando lei lo manda in pezzi. Congela il pugno di Rufy, il braccio di [[roronoa-zoro|Zoro]], la gamba di [[sanji|Sanji]] e infine Robin, in un abbraccio.',
-          en: 'Behind a rock on a small island, [[tony-tony-chopper|Chopper]] wakes a very tall man sleeping on his feet, and [[nico-robin|Robin]] goes white: he is Aokiji, one of the Marines’ three admirals. He yawns, calls his motto lazy justice, and freezes the sea into a road for some castaways who had seen him cycle across it, a Sea King included. Then he tells [[monkey-d-luffy|Luffy]] he is just like his grandfather, warns the crew that every group Robin joined was wiped out except her, and pulls himself back together from the ice when she shatters him. He freezes Luffy’s fist, [[roronoa-zoro|Zoro]]’s arm, [[sanji|Sanji]]’s leg, and finally Robin, whole, in a hug.',
+          it: 'Un uomo altissimo dorme in piedi, e quando lo vede [[nico-robin|Robin]] impallidisce: è Aokiji, uno dei tre ammiragli della Marina. Sbadiglia, chiama il suo motto giustizia pigra e congela il mare, Re del Mare compreso, per farne una strada a chi non aveva modo di attraversarlo. Poi dice a [[monkey-d-luffy|Rufy]] che è tale e quale a suo nonno, avverte la ciurma che ogni gruppo di Robin è stato spazzato via tranne lei, e si ricompone dal ghiaccio quando lei lo manda in pezzi. Congela il pugno di Rufy, il braccio di [[roronoa-zoro|Zoro]], la gamba di [[sanji|Sanji]] e infine Robin, in un abbraccio.',
+          en: 'A very tall man is asleep on his feet, and [[nico-robin|Robin]] goes white when she sees him: he is Aokiji, one of the Marines’ three admirals. He yawns, calls his motto lazy justice, and freezes the sea, a Sea King included, into a road for people who had no way across. Then he tells [[monkey-d-luffy|Luffy]] he is just like his grandfather, warns the crew that every group Robin joined was wiped out except her, and pulls himself back together from the ice when she shatters him. He freezes Luffy’s fist, [[roronoa-zoro|Zoro]]’s arm, [[sanji|Sanji]]’s leg, and finally Robin, whole, in a hug.',
         },
       },
     },
@@ -522,8 +522,8 @@ export const waterSevenChronicles = {
           en: 'The name the crowd chants',
         },
         body: {
-          it: 'Una ciurma pirata si rifiuta di pagare le riparazioni della propria nave, e i carpentieri della Galley-La la mettono al tappeto senza fatica, finendo il lavoro a colpi di cannone. Quando [[monkey-d-luffy|Rufy]], [[nami|Nami]] e [[usopp|Usop]] risalgono con l’ascensore fino all’isola dei cantieri, trovano una folla che acclama i carpentieri. Tra loro c’è Lucci, con un piccione posato addosso. Un abitante spiega ai pirati che la Galley-La è l’orgoglio di Water Seven. Per ora Lucci è soltanto questo: un operaio famoso, applaudito da tutti.',
-          en: 'A pirate crew refuses to pay for the repairs to their ship, and the Galley-La shipwrights knock them flat without effort, finishing the job with a cannon. When [[monkey-d-luffy|Luffy]], [[nami|Nami]] and [[usopp|Usopp]] ride the lift up to the shipbuilding island, they find a crowd cheering the shipwrights. Among them is Lucci, with a pigeon perched on him. A local explains to the pirates that Galley-La is the pride of Water 7. For now, that is all Lucci is: a famous workman, applauded by everyone.',
+          it: 'Una ciurma pirata si rifiuta di pagare le riparazioni della propria nave, e i carpentieri della Galley-La la mettono al tappeto senza fatica. Quando [[monkey-d-luffy|Rufy]], [[nami|Nami]] e [[usopp|Usop]] risalgono con l’ascensore fino all’isola dei cantieri, trovano una folla che acclama i carpentieri. Tra loro c’è Lucci, con un piccione posato addosso. Un abitante spiega ai pirati che la Galley-La è l’orgoglio di Water Seven.',
+          en: 'A pirate crew refuses to pay for the repairs to their ship, and the Galley-La shipwrights knock them flat without effort. When [[monkey-d-luffy|Luffy]], [[nami|Nami]] and [[usopp|Usopp]] ride the lift up to the shipbuilding island, they find a crowd cheering the shipwrights. Among them is Lucci, with a pigeon perched on him. A local explains to the pirates that Galley-La is the pride of Water 7.',
         },
       },
     },
@@ -647,8 +647,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Dal dorso di un passero', en: 'From a sparrow’s back' },
         body: {
-          it: 'Il Davy Back Fight comincia, e Lombrico, il telecronista dei Pirati di Foxy, annuncia la prima prova in volo sul dorso di Chuchun, un passero gigante. È la Donut Race: un giro dell’isola su barche fatte di tre botti e due remi. I Cappello di Paglia si dividono su tre barche, la ciurma di [[foxy|Foxy]] su sette, e appena dato il via gli avversari provano ogni trucco: botti esplosive, cibo, alcol e ragazze. [[roronoa-zoro|Zoro]] fa saltare due navi nemiche, ma l’esplosione prende anche la sua, e la squadra di Zoro e [[tony-tony-chopper|Chopper]] è squalificata.',
-          en: 'The Davy Back Fight begins, and the Foxy Pirates’ announcer, Itomimizu, calls the first round from the back of Chuchun, a huge sparrow. It is the Donut Race: once round the island in boats made of three barrels and two oars. The Straw Hats split into three boats, [[foxy|Foxy]]’s crew into seven, and the moment the race starts the other side tries every trick it has: exploding barrels, food, drink and pretty girls. [[roronoa-zoro|Zoro]] blows two enemy boats apart, but the blast takes his own with them, and his and [[tony-tony-chopper|Chopper]]’s team is out.',
+          it: 'Il Davy Back Fight comincia, e Lombrico, il telecronista dei Pirati di Foxy, annuncia la prima prova in volo sul dorso di Chuchun, un passero gigante. È la Donut Race: un giro dell’isola in barca. I Pirati di [[foxy|Foxy]] provano ogni trucco per fermare la barca di [[nami|Nami]], e lui li annuncia uno per uno dall’alto.',
+          en: 'The Davy Back Fight begins, and the Foxy Pirates’ announcer, Itomimizu, calls the first round from the back of Chuchun, a huge sparrow. It is the Donut Race: once round the island by boat. The [[foxy|Foxy]] Pirates try every trick they have to stop [[nami|Nami]]’s boat, and he calls each one from above.',
         },
       },
     },
@@ -669,8 +669,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Tre contro due', en: 'Three against two' },
         body: {
-          it: 'La prima prova finisce con [[foxy|Foxy]] che rallenta la barca di [[nami|Nami]] con il suo frutto del diavolo perché vinca [[porche|Polluce]], e il premio è [[tony-tony-chopper|Chopper]]. Siccome i Cappello di Paglia non possono cambiare l’ordine dei concorrenti, per la seconda prova restano solo [[roronoa-zoro|Zoro]] e [[sanji|Sanji]]. Foxy spiega il Groggy Ring: ogni squadra sceglie un giocatore che fa da pallone, e segna chi lo fa passare nell’anello avversario. Poi chiama in campo la sua squadra, i Groggy Monsters: [[hamburg|Hamburg]], Pickles e [[big-pan|Big Pan]]. Tre colossi contro due che non si sopportano.',
-          en: 'The first round ends with [[foxy|Foxy]] slowing [[nami|Nami]]’s boat with his devil fruit so that [[porche|Porche]] can win, and the prize is [[tony-tony-chopper|Chopper]]. Since the Straw Hats cannot change their line-up, only [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] are left for the second round. Foxy explains the Groggy Ring: each team makes one player the ball, and scores by getting him through the other side’s ring. Then he calls out his team, the Groggy Monsters: [[hamburg|Hamburg]], Pickles and [[big-pan|Big Pan]]. Three huge men against two who can barely stand each other.',
+          it: 'La prima prova finisce con [[foxy|Foxy]] che rallenta la barca di [[nami|Nami]] con il suo frutto del diavolo perché vinca [[porche|Polluce]], e il premio è [[tony-tony-chopper|Chopper]]. Siccome i Cappello di Paglia non possono cambiare l’ordine dei concorrenti, per la seconda prova restano solo [[roronoa-zoro|Zoro]] e [[sanji|Sanji]]. Nel Groggy Ring ogni squadra sceglie un giocatore che fa da pallone, e segna chi lo fa passare nell’anello avversario. Foxy chiama in campo la sua squadra, i Groggy Monsters: [[hamburg|Hamburg]], Pickles e [[big-pan|Big Pan]]. Tre colossi contro due che non si sopportano.',
+          en: 'The first round ends with [[foxy|Foxy]] slowing [[nami|Nami]]’s boat with his devil fruit so that [[porche|Porche]] can win, and the prize is [[tony-tony-chopper|Chopper]]. Since the Straw Hats cannot change their line-up, only [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] are left for the second round. In the Groggy Ring each team makes one player the ball, and scores by getting him through the other side’s ring. Foxy calls out his team, the Groggy Monsters: [[hamburg|Hamburg]], Pickles and [[big-pan|Big Pan]]. Three huge men against two who can barely stand each other.',
         },
       },
     },
@@ -706,8 +706,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Il più grosso di tutti', en: 'The biggest of them all' },
         body: {
-          it: 'Con il suo frutto del diavolo [[foxy|Foxy]] rallenta la barca di [[nami|Nami]] a un passo dal traguardo, [[porche|Polluce]] vince la prima prova e i Pirati di Foxy si prendono [[tony-tony-chopper|Chopper]]. Per la seconda, il Groggy Ring, ai Cappello di Paglia restano solo [[roronoa-zoro|Zoro]] e [[sanji|Sanji]], perché l’ordine dei concorrenti non si può cambiare. Foxy spiega che ogni squadra ha un giocatore che fa da pallone, da spingere nell’anello avversario, e presenta i suoi Groggy Monsters: [[hamburg|Hamburg]], [[pickles|Pickles]] e Big Pan, il più grande dei tre, che sovrasta perfino i compagni.',
-          en: 'With his devil fruit [[foxy|Foxy]] slows [[nami|Nami]]’s boat just short of the finish, [[porche|Porche]] wins the first round, and the Foxy Pirates take [[tony-tony-chopper|Chopper]]. For the second, the Groggy Ring, the Straw Hats have only [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] left, since the order of players cannot be changed. Foxy explains that each team has one player who serves as the ball, to be forced through the other side’s ring, and presents his Groggy Monsters: [[hamburg|Hamburg]], [[pickles|Pickles]] and Big Pan, the largest of the three, who towers even over his teammates.',
+          it: 'Con il suo frutto del diavolo [[foxy|Foxy]] rallenta la barca di [[nami|Nami]] a un passo dal traguardo, [[porche|Polluce]] vince la prima prova e i Pirati di Foxy si prendono [[tony-tony-chopper|Chopper]]. Per la seconda, il Groggy Ring, ai Cappello di Paglia restano solo [[roronoa-zoro|Zoro]] e [[sanji|Sanji]], perché l’ordine dei concorrenti non si può cambiare. Ogni squadra ha un giocatore che fa da pallone, da spingere nell’anello avversario, e in campo entrano i Groggy Monsters: [[hamburg|Hamburg]], [[pickles|Pickles]] e Big Pan, il più grande dei tre, che sovrasta perfino i compagni.',
+          en: 'With his devil fruit [[foxy|Foxy]] slows [[nami|Nami]]’s boat just short of the finish, [[porche|Porche]] wins the first round, and the Foxy Pirates take [[tony-tony-chopper|Chopper]]. For the second, the Groggy Ring, the Straw Hats have only [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] left, since the order of players cannot be changed. Each team has one player who serves as the ball, to be forced through the other side’s ring, and out come the Groggy Monsters: [[hamburg|Hamburg]], [[pickles|Pickles]] and Big Pan, the largest of the three, who towers even over his teammates.',
         },
       },
     },
@@ -768,6 +768,7 @@ export const waterSevenChronicles = {
     },
     {
       episode: 274,
+      chapter: 391,
       value: {
         title: { it: 'Davanti al tribunale', en: 'In front of the courthouse' },
         body: {
@@ -837,11 +838,12 @@ export const waterSevenChronicles = {
     },
     {
       episode: 256,
+      chapter: 366,
       value: {
         title: { it: 'Quattro nomi', en: 'Four names' },
         body: {
-          it: 'Lulu e [[tilestone|Tilestone]] sono saliti sul Rocketman di [[kokoro|Kokoro]] al seguito di [[paulie|Pauly]], decisi a vendicare [[iceburg|Iceburg]] su chiunque abbia tentato di ucciderlo. Dicci chi sono i colpevoli, gli chiedono, tanto non ci stupiremo. Pauly fa quattro nomi: [[rob-lucci|Lucci]], [[kaku|Kaku]], [[kalifa|Califa]] e [[blueno|Blueno]]. I due caposquadra restano di sasso, perché davano la colpa a tutt’altri, e Pauly si arrabbia per la loro sorpresa. Poi [[monkey-d-luffy|Rufy]] propone un’alleanza: Galley-La, Franky Family e Cappello di Paglia se le sono date, ma adesso hanno un nemico in comune. Pauly e Zanbai accettano, e il treno si lancia contro la prima onda gigante.',
-          en: 'Lulu and [[tilestone|Tilestone]] have climbed aboard [[kokoro|Kokoro]]’s Rocketman behind [[paulie|Paulie]], set on avenging [[iceburg|Iceburg]] on whoever tried to kill him. Tell us who the culprits are, they say, we won’t be shocked. Paulie gives them four names: [[rob-lucci|Lucci]], [[kaku|Kaku]], [[kalifa|Kalifa]] and [[blueno|Blueno]]. The two foremen are floored, because they had been blaming someone else entirely, and Paulie is furious at their surprise. Then [[monkey-d-luffy|Luffy]] offers an alliance: Galley-La, the Franky Family and the Straw Hats have all fought one another, but now they share an enemy. Paulie and Zambai accept, and the train charges at the first great wave.',
+          it: 'Lulu e [[tilestone|Tilestone]] sono saliti sul Rocketman di [[kokoro|Kokoro]] al seguito di [[paulie|Pauly]], decisi a combattere chi ha tentato di uccidere [[iceburg|Iceburg]], anche se non sanno ancora chi sia. Quando glielo chiedono, Pauly fa quattro nomi: [[rob-lucci|Lucci]], [[kaku|Kaku]], [[kalifa|Califa]] e [[blueno|Blueno]]. I due caposquadra restano di sasso. Poi [[monkey-d-luffy|Rufy]] propone un’alleanza: Galley-La, Franky Family e Cappello di Paglia se le sono date, ma adesso hanno un nemico in comune. Pauly e Zanbai accettano, e il treno si lancia contro la prima onda gigante.',
+          en: 'Lulu and [[tilestone|Tilestone]] have climbed aboard [[kokoro|Kokoro]]’s Rocketman behind [[paulie|Paulie]], ready to fight whoever tried to kill [[iceburg|Iceburg]], though they do not yet know who that is. When they ask, Paulie gives them four names: [[rob-lucci|Lucci]], [[kaku|Kaku]], [[kalifa|Kalifa]] and [[blueno|Blueno]]. The two foremen are floored. Then [[monkey-d-luffy|Luffy]] offers an alliance: Galley-La, the Franky Family and the Straw Hats have all fought one another, but now they share an enemy. Paulie and Zambai accept, and the train charges at the first great wave.',
         },
       },
     },
@@ -1027,6 +1029,7 @@ export const waterSevenChronicles = {
     },
     {
       episode: 270,
+      chapter: 383,
       value: {
         title: { it: 'Andate senza di me', en: 'Go on without me' },
         body: {
@@ -1037,6 +1040,7 @@ export const waterSevenChronicles = {
     },
     {
       episode: 272,
+      chapter: 385,
       value: {
         title: { it: 'Fino al tribunale', en: 'As far as the courthouse' },
         body: {
@@ -1060,6 +1064,7 @@ export const waterSevenChronicles = {
     },
     {
       episode: 274,
+      chapter: 390,
       value: {
         title: { it: 'Colpevole', en: 'Guilty' },
         body: {
@@ -1186,8 +1191,8 @@ export const waterSevenChronicles = {
           en: 'An elephant that is a sword',
         },
         body: {
-          it: 'A Enies Lobby ha passato le giornate a trotterellare dietro a [[spandam|Spandam]] come un animale da compagnia. Quando i Cappello di Paglia si schiantano contro la Torre della Giustizia, Spandam si agita, lo chiama e gli ordina di cambiare: l’elefante diventa una sciabola con le zanne sull’elsa e la coda al posto della nappa. Spandam si vanta con [[nico-robin|Robin]] che la sua spada ha mangiato un frutto del diavolo di tipo Zoan, poi si infila con lei e [[rob-lucci|Lucci]] in un passaggio segreto, la lama in spalla.',
-          en: 'At Enies Lobby he has spent his days trotting after [[spandam|Spandam]] like a pet. When the Straw Hats crash into the Tower of Justice, Spandam panics, calls him over and orders him to change: the elephant becomes a cutlass with tusks at the guard and a tail for a tassel. Spandam boasts to [[nico-robin|Robin]] that his sword has eaten a Zoan-type Devil Fruit, then heads down a secret passage with her and [[rob-lucci|Lucci]], the blade over his shoulder.',
+          it: 'A Enies Lobby è l’animale da compagnia di [[spandam|Spandam]]. Quando i Cappello di Paglia si schiantano contro la Torre della Giustizia, Spandam si agita, lo chiama e gli ordina di cambiare: l’elefante diventa una sciabola con le zanne sull’elsa e la coda al posto della nappa. Spandam si vanta con [[nico-robin|Robin]] che la sua spada ha mangiato un frutto del diavolo di tipo Zoan, poi si infila con lei e [[rob-lucci|Lucci]] in un passaggio segreto, la lama in spalla.',
+          en: 'At Enies Lobby he is [[spandam|Spandam]]’s pet. When the Straw Hats crash into the Tower of Justice, Spandam panics, calls him over and orders him to change: the elephant becomes a cutlass with tusks at the guard and a tail for a tassel. Spandam boasts to [[nico-robin|Robin]] that his sword has eaten a Zoan-type Devil Fruit, then heads down a secret passage with her and [[rob-lucci|Lucci]], the blade over his shoulder.',
         },
       },
     },

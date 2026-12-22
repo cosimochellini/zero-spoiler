@@ -197,7 +197,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         episode: 64,
         chapter: 107,
         onRecordChapter: true,
-        from: role('Sedicente re', 'Self-styled king'),
+        from: role('Cacciatore di balene', 'Whale hunter'),
         to: role('Agente di Baroque Works', 'Baroque Works agent'),
       },
     ],
@@ -758,6 +758,18 @@ const ROLES: { changes: Change[]; id: string }[] = [
           'Vicecapitano dei Pirati del Sole',
           'Vice captain of the Sun Pirates',
         ),
+      },
+    ],
+  },
+  // #2340: a reindeer who assists Kureha at 83/134; he tends Nami at 84/140.
+  {
+    id: 'tony-tony-chopper',
+    changes: [
+      {
+        episode: 84,
+        chapter: 140,
+        from: role('Assistente della dottoressa', 'Doctor’s assistant'),
+        to: role('Medico', 'Doctor'),
       },
     ],
   },

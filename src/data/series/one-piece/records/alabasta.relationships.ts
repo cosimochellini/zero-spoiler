@@ -6,8 +6,8 @@ const retained = {
     character: 'crocus',
     type: { en: 'Caretaker', it: 'Custode' },
     summary: {
-      en: 'Crocus treats Laboon’s injuries and tries to stop him from striking the cliff.',
-      it: 'Crocus cura le ferite di Lovon e cerca di impedirgli di colpire la scogliera.',
+      en: 'Crocus looks after Laboon and calms him with a sedative when he throws himself at the cliff.',
+      it: 'Crocus si prende cura di Lovon e lo calma con un sedativo quando si scaglia contro la scogliera.',
     },
   },
   laboonLuffy: {
@@ -22,8 +22,8 @@ const retained = {
     character: 'laboon',
     type: { en: 'Patient', it: 'Paziente' },
     summary: {
-      en: 'Crocus cares for Laboon at Twin Cape and treats the injuries caused by the whale’s attempts to break through the cliff.',
-      it: 'Crocus si prende cura di Lovon ai Promontori Gemelli e cura le ferite che la balena si procura contro la scogliera.',
+      en: 'Crocus looks after Laboon at Twin Cape and calms him with a sedative when he throws himself at the cliff.',
+      it: 'Crocus si prende cura di Lovon ai Promontori Gemelli e lo calma con un sedativo quando si scaglia contro la scogliera.',
     },
   },
   mr9Vivi: {
@@ -166,8 +166,8 @@ const retained = {
     character: 'mr-3',
     type: { en: 'Agent partner', it: 'Collega in missione' },
     summary: {
-      en: 'Miss Goldenweek assists Mr. 3 in his operation on Little Garden.',
-      it: 'Miss Golden Week affianca Mr. Three nella missione a Little Garden.',
+      en: 'Miss Goldenweek works in a pair with Mr. 3.',
+      it: 'Miss Golden Week lavora in coppia con Mr. Three.',
     },
   },
   goldenweekLuffy: {
@@ -215,7 +215,7 @@ const retained = {
     type: { en: 'Former ruler', it: 'Ex sovrano' },
     summary: {
       en: 'Dalton stays to protect Drum’s people after Wapol abandons the kingdom.',
-      it: 'Dorton resta a proteggere gli abitanti di Drum dopo che Wapol abbandona il regno.',
+      it: 'Dolton resta a proteggere gli abitanti di Drum dopo che Wapol abbandona il regno.',
     },
   },
   daltonHiluluk: {
@@ -223,7 +223,7 @@ const retained = {
     type: { en: 'Inspiration', it: 'Modello' },
     summary: {
       en: 'Hiluluk’s final words move Dalton to oppose Wapol’s rule.',
-      it: 'Le ultime parole di Hirurukù spingono Dorton a opporsi al governo di Wapol.',
+      it: 'Le ultime parole di Hirurukù spingono Dolton a opporsi al governo di Wapol.',
     },
   },
   daltonChopper: {
@@ -231,7 +231,7 @@ const retained = {
     type: { en: 'Person he protects', it: 'Persona che protegge' },
     summary: {
       en: 'Dalton stops Chopper from throwing his life away against Wapol after Hiluluk’s death.',
-      it: 'Dorton impedisce a Chopper di sacrificarsi contro Wapol dopo la morte di Hirurukù.',
+      it: 'Dolton impedisce a Chopper di sacrificarsi contro Wapol dopo la morte di Hirurukù.',
     },
   },
   elevenSmoker: {
@@ -244,7 +244,7 @@ const retained = {
   },
   kurehaChopper: {
     character: 'tony-tony-chopper',
-    type: { en: 'Apprentice', it: 'Allievo' },
+    type: { en: 'Assistant', it: 'Assistente' },
     summary: {
       en: 'Chopper works alongside Kureha at Drum Castle.',
       it: 'Chopper lavora al fianco di Kureha nel castello di Drum.',
@@ -286,8 +286,8 @@ const retained = {
     character: 'tony-tony-chopper',
     type: { en: 'Adopted son', it: 'Figlio adottivo' },
     summary: {
-      en: 'Hiluluk takes in Chopper, gives him his name and inspires him to study medicine.',
-      it: 'Hirurukù accoglie Chopper, gli dà un nome e lo avvicina alla medicina.',
+      en: 'Hiluluk takes in Chopper, gives him his name and keeps him by his side for a year.',
+      it: 'Hirurukù accoglie Chopper, gli dà un nome e lo tiene con sé per un anno.',
     },
   },
   hilulukKureha: {
@@ -319,7 +319,7 @@ const retained = {
     type: { en: 'Ruler he serves', it: 'Sovrano che serve' },
     summary: {
       en: 'Chess follows Wapol and fights to restore his rule over Drum.',
-      it: 'Chess segue Wapol e combatte per riportarlo sul trono di Drum.',
+      it: 'Scacco segue Wapol e combatte per riportarlo sul trono di Drum.',
     },
   },
   chessPartner: {
@@ -327,7 +327,7 @@ const retained = {
     type: { en: 'Combat partner', it: 'Compagno di combattimento' },
     summary: {
       en: 'Wapol combines Chess and Kuromarimo into a single fighter.',
-      it: 'Wapol unisce Chess e Kuromarimo in un unico combattente.',
+      it: 'Wapol unisce Scacco e Kuromarino in un unico combattente.',
     },
   },
   chessChopper: {
@@ -335,7 +335,7 @@ const retained = {
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
       en: 'Chopper defeats the combined form of Chess and Kuromarimo.',
-      it: 'Chopper sconfigge la forma combinata di Chess e Kuromarimo.',
+      it: 'Chopper sconfigge la forma combinata di Scacco e Kuromarino.',
     },
   },
   kuromarimoWapol: {
@@ -343,7 +343,7 @@ const retained = {
     type: { en: 'Ruler he serves', it: 'Sovrano che serve' },
     summary: {
       en: 'Kuromarimo follows Wapol and fights to restore his rule over Drum.',
-      it: 'Kuromarimo segue Wapol e combatte per riportarlo sul trono di Drum.',
+      it: 'Kuromarino segue Wapol e combatte per riportarlo sul trono di Drum.',
     },
   },
   kuromarimoPartner: {
@@ -351,7 +351,7 @@ const retained = {
     type: { en: 'Combat partner', it: 'Compagno di combattimento' },
     summary: {
       en: 'Wapol combines Kuromarimo and Chess into a single fighter.',
-      it: 'Wapol unisce Kuromarimo e Chess in un unico combattente.',
+      it: 'Wapol unisce Kuromarino e Scacco in un unico combattente.',
     },
   },
   kuromarimoChopper: {
@@ -359,7 +359,7 @@ const retained = {
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
       en: 'Chopper defeats the combined form of Kuromarimo and Chess.',
-      it: 'Chopper sconfigge la forma combinata di Kuromarimo e Chess.',
+      it: 'Chopper sconfigge la forma combinata di Kuromarino e Scacco.',
     },
   },
   thirteenFriday: {
@@ -479,7 +479,7 @@ const retained = {
     type: { en: 'Agent partner', it: 'Collega in missione' },
     summary: {
       en: 'Miss Doublefinger carries out Baroque Works missions with Mr. 1.',
-      it: 'Miss Doublefinger svolge le missioni della Baroque Works con Mr. One.',
+      it: 'Miss Double Finger svolge le missioni della Baroque Works con Mr. One.',
     },
   },
   doublefingerNami: {
@@ -487,23 +487,23 @@ const retained = {
     type: { en: 'Opponent', it: 'Avversaria' },
     summary: {
       en: 'Nami defeats Miss Doublefinger with her Clima-Tact.',
-      it: 'Nami sconfigge Miss Doublefinger con il Clima-Tact.',
+      it: 'Nami sconfigge Miss Double Finger con il Clima-Tact.',
     },
   },
   fourChristmas: {
     character: 'miss-merry-christmas',
     type: { en: 'Agent partner', it: 'Collega in missione' },
     summary: {
-      en: 'Mr. 4 follows Miss Merry Christmas’s directions and fights alongside her.',
-      it: 'Mr. Four segue le indicazioni di Miss Merry Christmas e combatte al suo fianco.',
+      en: 'Mr. 4 does what Miss Merry Christmas tells him.',
+      it: 'Mr. Four fa quello che gli dice Miss Merry Christmas.',
     },
   },
   christmasFour: {
     character: 'mr-4',
     type: { en: 'Agent partner', it: 'Collega in missione' },
     summary: {
-      en: 'Miss Merry Christmas directs Mr. 4 and combines her attacks with his.',
-      it: 'Miss Merry Christmas dirige Mr. Four e combina i propri attacchi con i suoi.',
+      en: 'Miss Merry Christmas gives Mr. 4 his orders and speaks for them both.',
+      it: 'Miss Merry Christmas dà ordini a Mr. Four e parla per tutti e due.',
     },
   },
   fourLassoo: {
@@ -511,7 +511,7 @@ const retained = {
     type: { en: 'Weapon companion', it: 'Compagno d’armi' },
     summary: {
       en: 'Lassoo fires the exploding balls that Mr. 4 strikes with his bat.',
-      it: 'Lassoo spara le palle esplosive che Mr. Four colpisce con la mazza.',
+      it: 'Laassiù spara le palle esplosive che Mr. Four colpisce con la mazza.',
     },
   },
   christmasUsopp: {
@@ -567,7 +567,7 @@ const retained = {
     type: { en: 'Combat partner', it: 'Compagno di combattimento' },
     summary: {
       en: 'Lassoo supplies Mr. 4 with the exploding balls used in their attacks.',
-      it: 'Lassoo fornisce a Mr. Four le palle esplosive usate nei loro attacchi.',
+      it: 'Laassiù fornisce a Mr. Four le palle esplosive usate nei loro attacchi.',
     },
   },
   guardsCobra: {
@@ -758,8 +758,8 @@ const retained = {
     character: 'miss-goldenweek',
     type: { en: 'Agent partner', it: 'Collega in missione' },
     summary: {
-      en: 'Mr. 3 works with Miss Goldenweek to capture the giants on Little Garden.',
-      it: 'Mr. Three lavora con Miss Golden Week per catturare i giganti a Little Garden.',
+      en: 'Mr. 3 works in a pair with Miss Goldenweek.',
+      it: 'Mr. Three lavora in coppia con Miss Golden Week.',
     },
   },
   threeCrocodile: {
@@ -911,7 +911,7 @@ const retained = {
     type: { en: 'Former subordinate', it: 'Ex subordinato' },
     summary: {
       en: 'Dalton opposes Wapol’s return and protects the people Wapol abandoned.',
-      it: 'Dorton si oppone al ritorno di Wapol e protegge gli abitanti che il re ha abbandonato.',
+      it: 'Dolton si oppone al ritorno di Wapol e protegge gli abitanti che il re ha abbandonato.',
     },
   },
   wapolLuffy: {
@@ -1014,8 +1014,8 @@ const retained = {
     character: 'hiluluk',
     type: { en: 'Adoptive father', it: 'Padre adottivo' },
     summary: {
-      en: 'Hiluluk takes Chopper in, gives him a name and inspires his wish to become a doctor.',
-      it: 'Hirurukù accoglie Chopper, gli dà un nome e ispira il suo desiderio di diventare medico.',
+      en: 'Hiluluk takes Chopper in, gives him a name and keeps him by his side.',
+      it: 'Hirurukù accoglie Chopper, gli dà un nome e lo tiene con sé.',
     },
   },
   chopperHilulukLate: {
@@ -1289,7 +1289,7 @@ const retained = {
     type: { en: 'Agent partner', it: 'Collega in missione' },
     summary: {
       en: 'Mr. 1 works with Miss Doublefinger on Baroque Works missions.',
-      it: 'Mr. One lavora con Miss Doublefinger nelle missioni della Baroque Works.',
+      it: 'Mr. One lavora con Miss Double Finger nelle missioni della Baroque Works.',
     },
   },
   oneZoro: {
@@ -2447,17 +2447,6 @@ export const alabastaRelationships = {
       episode: 130,
       chapter: 218,
       value: [retained.robinLuffy, retained.robinCrocodile],
-    },
-    // Manga only: Clover precedes Saul, who opens at chapter 392.
-    {
-      episode: 275,
-      chapter: 391,
-      source: 'chapter',
-      value: [
-        retained.robinLuffy,
-        retained.robinCrocodile,
-        retained.robinClover,
-      ],
     },
     {
       episode: 275,

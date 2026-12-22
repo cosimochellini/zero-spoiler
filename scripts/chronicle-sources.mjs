@@ -486,7 +486,7 @@ export const CHRONICLE_SOURCES = {
     },
     273: {
       source: 'https://onepiece.fandom.com/wiki/Episode_273',
-      note: 'Candidate 272–273 (Qref ep=272,273). Luffy only announces Gear 2 at the end of 272; the Jet Pistol, Blueno recognising Soru, the Tekkai Go and the Jet Bazooka that drops him are all in 273.',
+      note: 'Candidate 272–273 (Qref ep=272,273). Luffy only announces Gear 2 at the end of 272; the Jet Pistol, Blueno recognising Soru, the Tekkai Go and the Jet Bazooka that drops him are all in 273. #2344: chapter 388, where the Jet Bazooka drops him.',
     },
     278: {
       source: 'https://onepiece.fandom.com/wiki/Episode_278',
@@ -852,7 +852,7 @@ export const CHRONICLE_SOURCES = {
     },
     186: {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
-      note: 'Usopp carries the blackened, unconscious Sanji off Ark Maxim and they land safely; episode 184 (the issue’s candidate) only covers the boarding, before the rescue.',
+      note: 'Usopp carries the blackened, unconscious Sanji off Ark Maxim and they land safely; episode 184 (the issue’s candidate) only covers the boarding, before the rescue. Chapter 285: he lands on the clouds with Sanji unconscious; 284 ends as he finds him.',
     },
     236: {
       source: 'https://onepiece.fandom.com/wiki/Episode_236',
@@ -946,7 +946,7 @@ export const CHRONICLE_SOURCES = {
     },
     186: {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
-      note: 'Confirms Sanji dislodged the gear choking off Enel’s storm machinery and is found blackened and unconscious; episode 184 (the issue’s candidate) only covers the boarding, before the sabotage.',
+      note: 'Confirms Sanji dislodged the gear choking off Enel’s storm machinery and is found blackened and unconscious; episode 184 (the issue’s candidate) only covers the boarding, before the sabotage. Chapter 285: the ship’s systems fail from his sabotage while he lies unconscious; 284 has the shock.',
     },
     261: {
       source: 'https://onepiece.fandom.com/wiki/Episode_261',
@@ -1563,60 +1563,6 @@ export const CHRONICLE_SOURCES = {
     },
     '1112:1079': EGGHEAD_KID_SINKS,
   },
-  'portgas-d-ace': {
-    95: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_95',
-      note: 'Threshold entry, rewritten and pinned to chapter 159 by #1829 so it shows at Ace’s own first appearance. Chapter_157 / Episode_94: asleep in his food at the Spice Bean, Smoker names him Whitebeard’s second division commander, looking for his brother. Chapter_158 / Episode_94: Luffy rams them through the walls, Ace stops Smoker with his fire. Chapter_159 page 16-19 / Episode_95: Luffy calls him his older brother, the invitation to the Whitebeard Pirates refused, Blackbeard killed a crewmate, the Billions ships burned with one fist of fire. Second pass (2026-09): Nanohana (a port, not the desert), the ships (plural), and the epithet Blackbeard alone; the name Teach is first heard in 151. #310: the paper he leaves Luffy is dropped, because the anime moves the handover to the filler episode 101. Whitebeard stays unlinked: his record opens at 151.',
-    },
-    145: {
-      source: 'https://onepiece.fandom.com/wiki/Portgas_D._Ace/History',
-      note: 'Ace hitches a ride on Buggy’s ship for a free meal, falls asleep, and Buggy’s crew are talked out of attacking him; he promises to point them toward Luffy (Qref chap=233, page=11-14, ep=145). Whitebeard/edward-newgate is not named, since his own revealedAtEpisode (151, corrected from 152 in the same PR) is still after this episode. Chapter (#169): 233, the last event: Ace on Buggy’s ship: falls asleep, Buggy refuses to attack, party, promise to point him to Luffy (Portgas D. Ace/History: Ace rides along on Buggy’s ship for a meal and offers directions to Luffy (chap 233, ep 145)).',
-    },
-    325: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_325',
-      note: 'Episode 325 is the whole Banaro Island duel: Teach confesses killing Thatch, threatens Luffy, and the final clash is left without an outcome. Candidate 325 kept; the result is told at 378.',
-    },
-    378: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_378',
-      note: 'Issue candidate for the world learning that his public execution is scheduled, but the episode 378 summary and character list (Ace, Iceberg, Peepley Lulu, marked as newspaper) only show Hogback handing Absalom a newspaper revealing Blackbeard’s capture of Ace and his new Warlord seat; the execution itself is not announced on screen until 395, already the subject of the existing 416 entry. Filed here as the capture becoming public, distinct from that later reveal.',
-    },
-    416: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_416',
-      note: 'Second pass: moved from 325, whose outcome is left unrevealed on screen. The defeat is shown in 378, the execution announced in 395, and Luffy learns and chooses the prison in 416. A vivre card burns and shrinks; it does not point. The prison and the execution ground are not named: the archive files those arcs at 422 and 457.',
-    },
-    461: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_461',
-      note: 'Self-contained flashback: Ace refuses to join, is carried aboard unconscious, tries to kill Whitebeard a hundred times, then accepts him as captain and adopted father — confirmed as 461, not the candidate’s 464, which is the unrelated Oars Jr. scene.',
-    },
-    482: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_482',
-      note: 'Galdino’s wax key and Ace freed (ep 480). Second pass: the claim that he picks up his necklace was unattested and removed.',
-    },
-    483: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_483',
-      note: 'The insult (ep 482), the last words and the card burning out (ep 483). Dossier: deceased at 483.',
-    },
-    497: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_497',
-      note: 'Bumped up from the candidate’s ~494: the oath-cup sake ceremony airs at episode 496, but Sabo is filed in this archive with revealedAtEpisode 497, so the story can’t be placed earlier without naming him ahead of his own threshold.',
-    },
-    505: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_505',
-      note: 'Ace’s hat, knife and necklace made into his grave marker beside Whitebeard’s in the New World; the wiki cites this exactly at chapter 590 / episode 505. Chapter (#169): 590, the funeral. The verifiers found that near Whitebeard’s old home was a chapter-909 / episode-890 fact (Sphinx), so the phrase was cut from both locales.',
-    },
-    678: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_678',
-      note: "678 is where Sabo takes the chest and eats the fruit; that the fruit was Ace's was settled back at 631, that a dead user's power resurfaces at 632, and that Hiken is Ace's move at 94. Ace himself is on screen only in 679, so the story names nothing that needs him there. Second pass: Luffy hands over his place because he leaves the ring to go after a friend, not because he cannot eat a second fruit.",
-    },
-    897: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_897',
-      note: 'Candidate 894–897 (Qref ep=894,897). Hitetsu’s account of Ace’s arrival (tied up, food eaten, freed by his fruit, food fetched from the forest, weeks in the village, Tama’s fondness) and Luffy’s blunt news of his death are 894; Tama’s request to join his crew and his promise to return when she is an enchanting kunoichi are told only in 897, when she wakes and hits Luffy, so the story is filed there. The episodes disagree on the date (four years in 894, three in 897), so the body says some years ago. Ace weaving a kasa is not in either summary and is left out.',
-    },
-    1015: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1015',
-      note: 'Candidate 1013–1015 (Qref ep=1013,1015). The broken dragon statue is first shown in 1012; the raid to rescue the children, Kaido away, the fight with Yamato, Roger, the exploding cuffs and the smashed statue are 1013; the campfire talk about Luffy’s dream, the Vivre Card made from Ace’s fingernail and its disintegration at Marineford are 1015, so the story is filed there. Oden’s journal appears in 1015 only as Yamato’s possession handed to Momonosuke, with no link to Ace in the summaries, so the logbook is left out. Marco’s memory of Whitebeard refusing Ace a war with Kaido (1014) is left out too.',
-    },
-  },
   'kaido': {
     739: {
       source: 'https://onepiece.fandom.com/wiki/Episode_739',
@@ -1736,7 +1682,7 @@ export const CHRONICLE_SOURCES = {
   'bartholomew-kuma': {
     151: {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
-      note: 'Threshold entry. Kuma arrives at the Mary Geoise Warlord summit in his bible-and-paw coat.',
+      note: 'Threshold entry. Kuma arrives at the Mary Geoise Warlord summit with his Bible and the paw prints. Chapter 234 for the bounty and the two marines; in 233 he only arrives. #2335: his silence is cut: he speaks in chapter 234 and is silent in the anime alone (Episode_151 notes).',
     },
     368: {
       source: 'https://onepiece.fandom.com/wiki/Episode_368',
@@ -1762,7 +1708,7 @@ export const CHRONICLE_SOURCES = {
   'sengoku': {
     151: {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
-      note: 'Threshold entry, no Qref on the wiki (chapter 234): Sengoku chairs the Warlord summit at Mary Geoise, which Dracule Mihawk gatecrashes. Chapter (#169): the last event is chapter 234, at or below the record’s own chapter 234, so no pin. Corrected in #430: the strings are first named and explained in chapter 724, episode 655 (Ito Ito no Mi: the power is seen from the Jaya Arc but has no name or explanation before the Dressrosa Arc), so the story’s string-wielding man is now a man in a feathered coat.',
+      note: 'Threshold entry, no Qref on the wiki (chapter 234): Sengoku chairs the Warlord summit at Mary Geoise, which Dracule Mihawk gatecrashes. Chapter (#169): the last event is chapter 234, at or below the record’s own chapter 234, so no pin. Corrected in #430: the strings are first named and explained in chapter 724, episode 655 (Ito Ito no Mi: the power is seen from the Jaya Arc but has no name or explanation before the Dressrosa Arc), so the story’s string-wielding man is now a man in a feathered coat. #2335: both media have him order Doflamingo to stop (Doflamingo/History, Jaya Arc) and be surprised that two of the six came (Chapter_234, Episode_151). Kuma speaks in the manga and is silent in the anime (Episode_151, notes), so his silence is cut, and so is the thought about wolves, which no page has.',
     },
     323: {
       source: 'https://onepiece.fandom.com/wiki/Episode_323',
@@ -1814,7 +1760,7 @@ export const CHRONICLE_SOURCES = {
   'donquixote-doflamingo': {
     151: {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
-      note: 'Second pass: the issue’s repo threshold of 152 was itself a bug, same as Edward Newgate. Episode 151’s own charDebut list and Long Summary already carry Doflamingo puppeteering two Marines into fighting each other for his own amusement; episode 152 has no Doflamingo content. revealedAtEpisode corrected to 151 for this character in skypiea.ts (confirmed no other chronicle entry anywhere names or marks donquixote-doflamingo below episode 655, so the move is safe); the story’s episode moved to match. Corrected in #430: the strings are first named and explained in chapter 724, episode 655 (Ito Ito no Mi: seen from the Jaya Arc, unnamed and unexplained until the Dressrosa Arc), so the story now says what Chapter_234 shows: the marines’ hands move by themselves. Chapter (#169): 234, the last event: Doflamingo makes two marines fight with hands moving by themselves; told to stop; says he came because his business bored him (Chapter_234: a marine says his hands move on their own; Vice Admiral Tsuru tells Doflamingo to stop (Qref debut chap 234 ep 151)). Review r1 (#169): in Chapter_234 it is Tsuru (filed at 556) who tells Doflamingo to stop, not Sengoku; the story now says only that he is told to stop.',
+      note: 'Second pass: the issue’s repo threshold of 152 was itself a bug, same as Edward Newgate. Episode 151’s own charDebut list and Long Summary already carry Doflamingo puppeteering two Marines into fighting each other for his own amusement; episode 152 has no Doflamingo content. revealedAtEpisode corrected to 151 for this character in skypiea.ts (confirmed no other chronicle entry anywhere names or marks donquixote-doflamingo below episode 655, so the move is safe); the story’s episode moved to match. Corrected in #430: the strings are first named and explained in chapter 724, episode 655 (Ito Ito no Mi: seen from the Jaya Arc, unnamed and unexplained until the Dressrosa Arc), so the story now says what Chapter_234 shows: the marines’ hands move by themselves. Chapter (#169): 234, the last event: Doflamingo makes two marines fight with hands moving by themselves; told to stop; says he came because his business bored him (Chapter_234: a marine says his hands move on their own; Vice Admiral Tsuru tells Doflamingo to stop (Qref debut chap 234 ep 151)). Review r1 (#169): in Chapter_234 it is Tsuru (filed at 556) who tells Doflamingo to stop, not Sengoku; the story now says only that he is told to stop. #2335: the two fingers, the shrug and the room not knowing how he does it are cut: no page has them. Business on his island doing well: Doflamingo/History, Jaya Arc.',
     },
     207: {
       source: 'https://onepiece.fandom.com/wiki/Episode_207',
@@ -1852,7 +1798,7 @@ export const CHRONICLE_SOURCES = {
     },
     183: {
       source: 'https://onepiece.fandom.com/wiki/Episode_183',
-      note: 'Luffy’s rubber body does not conduct Enel’s lightning; Enel sees his own face reflected back in defeat.',
+      note: 'Luffy’s rubber body does not conduct Enel’s lightning; Enel sees his own face reflected back in defeat. Chapter 281: the ark takes off and he names Deathpiea.',
     },
     190: {
       source: 'https://onepiece.fandom.com/wiki/Episode_190',
@@ -2070,7 +2016,7 @@ export const CHRONICLE_SOURCES = {
   'kuzan': {
     227: {
       source: 'https://onepiece.fandom.com/wiki/Episode_227',
-      note: 'Threshold entry. Episode 226 only ends with Chopper waking a sleeping man whom Robin names as Aokiji; 227 has the lazy-justice talk, the castaways who saw him cycle on the sea, the Ice Age road with the Sea King, the grandfather remark, Robin shattering him, and the frozen fist, arm, leg and Robin. The anime replaces the manga’s old man Tonjit with stranded castaways, so no old man’s house appears.',
+      note: 'Threshold entry. Episode 226 only ends with Chopper waking a sleeping man whom Robin names as Aokiji; 227 has the lazy-justice talk, the castaways who saw him cycle on the sea, the Ice Age road with the Sea King, the grandfather remark, Robin shattering him, and the frozen fist, arm, leg and Robin. The anime replaces the manga’s old man Tonjit with stranded castaways, so no old man’s house appears. #2344: the rock, Chopper waking him and the castaways are cut: chapter 319 freezes the sea for Tonjit and Shelly, so the story says only that people had no way across.',
     },
     228: {
       source: 'https://onepiece.fandom.com/wiki/Episode_228',
@@ -2132,7 +2078,7 @@ export const CHRONICLE_SOURCES = {
   'rob-lucci': {
     '230': {
       source: 'https://onepiece.fandom.com/wiki/Episode_230',
-      note: 'Debut: the Galley-La shipwrights beat Mikazuki’s crew with a cannon and the Straw Hats find a crowd praising the shipwrights, including Lucci (episode 230 subtitles also cheer Lulu and Tilestone); Hattori debuts with him here (Hattori page, ch.323/ep.230). The ventriloquism is not in the ep.230 summaries (History cites it at ep.232), so the story only says a pigeon is perched on him. Second pass: the claim that the women think him handsome was unattested and removed. Chapter (#169): the last event is chapter 324, at or below the record’s own chapter 326, so no pin.',
+      note: 'Debut: the Galley-La shipwrights beat Mikazuki’s crew with a cannon and the Straw Hats find a crowd praising the shipwrights, including Lucci (episode 230 subtitles also cheer Lulu and Tilestone); Hattori debuts with him here (Hattori page, ch.323/ep.230). The ventriloquism is not in the ep.230 summaries (History cites it at ep.232), so the story only says a pigeon is perched on him. Second pass: the claim that the women think him handsome was unattested and removed. Chapter (#169): the last event is chapter 324, at or below the record’s own chapter 326, so no pin. #2344: the cannon is cut, chapter 323 only has the pirates beaten with ease, and so is the closing line that hinted at more.',
     },
     '232': {
       source: 'https://onepiece.fandom.com/wiki/Episode_232',
@@ -2369,7 +2315,7 @@ export const CHRONICLE_SOURCES = {
     },
     185: {
       source: 'https://onepiece.fandom.com/wiki/Episode_185',
-      note: "Episode_182: Luffy and Aisa ride Pierre towards the Arc Maxim, Aisa and Pierre hiding and watching. Episode_184: Enel spots Aisa and Pierre flying near Luffy and fires God's Judgment at all three. Episode_185: in a hole in the ground Aisa weeps over Pierre, who seems dead, and thanks him for shielding her. Pierre page History: knocked out shielding Aisa from Enel. He wakes at 186, so the story stops with him lying still.",
+      note: "Episode_182: Luffy and Aisa ride Pierre towards the Arc Maxim, Aisa and Pierre hiding and watching. Episode_184: Enel spots Aisa and Pierre flying near Luffy and fires God's Judgment at all three. Episode_185: in a hole in the ground Aisa weeps over Pierre, who seems dead, and thanks him for shielding her. Pierre page History: knocked out shielding Aisa from Enel. He wakes at 186, so the story stops with him lying still. Chapter 283: Aisa tends him in the forest; Enel strikes the three in 282.",
     },
   },
   'su': {
@@ -2393,15 +2339,15 @@ export const CHRONICLE_SOURCES = {
   'mckinley': {
     156: {
       source: 'https://onepiece.fandom.com/wiki/Episode_156',
-      note: 'Naming: Episode_156 Long Summary has Usopp address McKinley, captain of the White Berets; every McKinley scene in the story is in this summary: waver crime, the rare fish about to eat Conis, Zoro wanting to fight him, sleeping as pollution, Nami hitting him with her Waver, a class 5 crime punishable by cloud drifting, White Berets beaten by Luffy, the crew now class 2 criminals for the Priests of the Upper Yard. McKinley page Char Box gives first = Ch 241 / Ep 155, and Episode_155 ends with McKinley addressing the Straw Hats; 156 kept as the safe side (round up). Enel (158) not named. Chapter (#169): 242, the last event: Nami runs McKinley over; his men are beaten; he declares them class-2 criminals for the priests of Upper Yard (Chapter_242 has the Waver hit and the class 2 warning (chap 242, ep 156)).',
+      note: 'Naming: Episode_156 Long Summary has Usopp address McKinley, captain of the White Berets; every McKinley scene in the story is in this summary: the fee the crew cannot pay, Nami told of it by Usopp and hitting him with her Waver, a class 5 crime punishable by cloud drifting, White Berets beaten (the page does not say by Luffy alone), the crew now class 2 criminals for the Priests of the Upper Yard. McKinley page Char Box gives first = Ch 241 / Ep 155, and Episode_155 ends with McKinley addressing the Straw Hats; 156 kept as the safe side (round up). Enel (158) not named. Chapter (#169): 242, the last event: Nami runs McKinley over; his men are beaten; he declares them class-2 criminals for the priests of Upper Yard (Chapter_242 has the Waver hit and the class 2 warning (chap 242, ep 156)). #2335: the rare fish, Zoro’s threat and sleeping as pollution are the anime’s alone (McKinley page, Anime and Manga Differences), so they are cut; he warns the crew of the priests in both, and laughs only in the anime.',
     },
     182: {
       source: 'https://onepiece.fandom.com/wiki/Episode_182',
-      note: "Long Summary: at Lovely Street McKinley announces that Conis, Pagaya and Gan Fall are on the run and Conis runs him over; the crowd resists, then packs; on relatives in the Divine Squad, he says the White Berets will handle it and tells the crowd to go ahead; he will not let the island become Birka, a southeastern sky island that vanished six years ago; once in Gan Fall's Divine Squad, he formed the White Berets to protect the island by enforcing Enel's rule. Birka is not a filed record.",
+      note: "Long Summary: at Lovely Street McKinley announces that Conis, Pagaya and Gan Fall are on the run and Conis runs him over; the crowd resists, then packs; on relatives in the Divine Squad, he says the White Berets will handle it and tells the crowd to go ahead; he will not let the island become Birka, a southeastern sky island that vanished six years ago; once in Gan Fall's Divine Squad, he formed the White Berets to protect the island by enforcing Enel's rule. Birka is not a filed record. Chapter 279: the relatives, Birka and why he formed the White Berets.",
     },
     186: {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
-      note: "Long Summary: told by some White Berets that they need the wharf ships for enough space, McKinley says there is no time and has them make a river with emergency Dials and, recalling Conis' speech in anger with half the islanders still there, forbids belongings; lightning hits the wharf and the rest are steered to the boats on the beach. Canon: it wiki McKinley Nota cap=285 ep=186.",
+      note: "Long Summary: told by some White Berets that they need the wharf ships for enough space, McKinley says there is no time and has them make a river with emergency Dials and, recalling Conis' speech in anger with half the islanders still there, forbids belongings; lightning hits the wharf and the rest are steered to the boats on the beach. Canon: it wiki McKinley Nota cap=285 ep=186. Chapter 286: lightning falls on Angel Island during the evacuation, which chapter 285 starts.",
     },
   },
   'yama': {
@@ -2423,7 +2369,7 @@ export const CHRONICLE_SOURCES = {
   'holy': {
     164: {
       source: 'https://onepiece.fandom.com/wiki/Episode_164',
-      note: 'Naming: Chapter 251 p.9 (VIZ), Ohm with the dog panting beside him: “the lamentations of the fallen, Holly?”; Episode 164 subtitles: “the sad one voice of the warrior, Holy?”, then a caption introducing Ohm as a Priest of Skypiea. Episode_164 chapter field 251 p.2-17. Sunset, the raid sensed and no dawn: Chapter 251 p.9 has the setting sun, no dawn for Eneru’s enemies and the guerrillas’ all-out assault; Ohm page Qref c251 (chap=251 ep=164, Mantra). Chase: Chapter_241 Long Summary, a runner bursts from the forest pursued by a man with a huge dog; a bird rider kicks the dog away and goes for the escapee; the bazooka man behind Nami is struck by what seems to be lightning (so the story hedges likewise); Holy page History: he bursts out of the forest howling (Qref debut chap=241 ep=155); Episode_155: another priest on a bird kicks the priest’s dog as it is about to eat the runner. Ohm (166/253), Shura (260), Satori (256), Gedatsu (254) and Enel (256) open later, so none is named.',
+      note: 'Naming: Chapter 251 p.9 (VIZ), Ohm with the dog panting beside him calls him by name; the Episode_164 page lists Holy beside Ohm among its characters. Episode_164 chapter field 251 p.2-17. The raid sensed and no dawn for the raiders: Ohm page, Qref c251 (chap=251 ep=164). Chase: Chapter_241 Long Summary, a runner bursts from the forest pursued by a man with a huge dog; a bird rider kicks the dog away and goes for the escapee; the bazooka man behind Nami is struck by what seems to be lightning (so the story hedges likewise); Holy page History: he bursts out of the forest howling (Qref debut chap=241 ep=155); Episode_155: another priest on a bird kicks the priest’s dog as it is about to eat the runner. Ohm (166/253), Shura (260), Satori (256), Gedatsu (254) and Enel (256) open later, so none is named. #2335: sunset is cut: no episode page puts it at 164, and Chapter_252 has the sun set. The voices of the fallen are cut: no page has them.',
     },
     175: {
       source: 'https://onepiece.fandom.com/wiki/Episode_175',
@@ -2515,7 +2461,7 @@ export const CHRONICLE_SOURCES = {
   'itomimizu': {
     209: {
       source: 'https://onepiece.fandom.com/wiki/Episode_209',
-      note: "Threshold entry: anime debut in the Donut Race start (Char Box / both wikis; the Ch 306 self-introduction as the official is adapted here; IT Episodio 209 lists Lombrico and Chuchun). EN Episode_209 Short Summary: the first Davy Back Fight round is a boat race around the island, and Zoro and Chopper's boat is eliminated. IT Episodio 209: boats of three barrels and two oars, the Straw Hats in three groups against seven Foxy boats, exploding barrels, the Foxy Pirates’ offers of food, drink and female company, and Zoro destroying two enemy boats in a blast that disqualifies his own. Itomimizu page History: commentator riding the Super Sparrow Chuchun for a better view. The snail microphone (a named record) is not named. Chapter (#169): 308, the last event: Foxy Pirates’ tricks of food, drink and women against the Straw Hats (Chapter_308: food for Luffy, women for Sanji, rum for Zoro).",
+      note: "Threshold entry: anime debut in the Donut Race start (Char Box / both wikis; the Ch 306 self-introduction as the official is adapted here; IT Episodio 209 lists Lombrico and Chuchun). EN Episode_209 Short Summary: the first Davy Back Fight round is a boat race around the island, and Zoro and Chopper's boat is eliminated. IT Episodio 209: boats of three barrels and two oars, the Straw Hats in three groups against seven Foxy boats, exploding barrels, the Foxy Pirates’ offers of food, drink and female company, and Zoro destroying two enemy boats in a blast that disqualifies his own. Itomimizu page History: commentator riding the Super Sparrow Chuchun for a better view. The snail microphone (a named record) is not named. Chapter (#169): 308, the last event: Foxy Pirates’ tricks of food, drink and women against the Straw Hats (Chapter_308: food for Luffy, women for Sanji, rum for Zoro). #2344: the three and seven boats, the barrels and Zoro’s blast are the anime’s alone and cut: in chapters 306 to 308 each side has one boat, Nami, Usopp and Robin’s against Porche’s.",
     },
     212: {
       source: 'https://onepiece.fandom.com/wiki/Episode_212',
@@ -2525,7 +2471,7 @@ export const CHRONICLE_SOURCES = {
   'pickles': {
     210: {
       source: 'https://onepiece.fandom.com/wiki/Episode_210',
-      note: 'Threshold entry. Episode_210 Long Summary: after Foxy’s Noro Noro no Mi slows the Barrel Tiger so the Cutie Wagon (Porche) wins and Foxy takes Tony Tony Chopper, the Straw Hats, unable to change their order, have only Zoro and Sanji for the Groggy Ring, where each team has one player as the ball to be put through the other team’s ring, and Foxy introduces his teammates, the Groggy Monsters Hamburg, Pickles and Big Pan.',
+      note: 'Threshold entry. Episode_210 Long Summary: after Foxy’s Noro Noro no Mi slows the Barrel Tiger so the Cutie Wagon (Porche) wins and Foxy takes Tony Tony Chopper, the Straw Hats, unable to change their order, have only Zoro and Sanji for the Groggy Ring, where each team has one player as the ball to be put through the other team’s ring, and Foxy introduces his teammates, the Groggy Monsters Hamburg, Pickles and Big Pan. #2344: who explains the rules is left out: Foxy in the anime, Itomimizu in chapter 309.',
     },
     211: {
       source: 'https://onepiece.fandom.com/wiki/Episode_211',
@@ -2539,7 +2485,7 @@ export const CHRONICLE_SOURCES = {
   'big-pan': {
     210: {
       source: 'https://onepiece.fandom.com/wiki/Episode_210',
-      note: 'Threshold entry. Episode_210 Long Summary: after Foxy’s Noro Noro no Mi slows the Barrel Tiger so the Cutie Wagon (Porche) wins and Foxy takes Tony Tony Chopper as the prize, the Straw Hats, unable to change their order, have only Zoro and Sanji for the Groggy Ring, where each team has one player as the ball to be put through the other team’s ring, and Foxy introduces the Groggy Monsters Hamburg, Pickles and Big Pan. Size relative to the others: Big Pan page Appearance (Qref intro, ch 309 / ep 210). Chapter (#169): the last event is chapter 309, at or below the record’s own chapter 315, so no pin.',
+      note: 'Threshold entry. Episode_210 Long Summary: after Foxy’s Noro Noro no Mi slows the Barrel Tiger so the Cutie Wagon (Porche) wins and Foxy takes Tony Tony Chopper as the prize, the Straw Hats, unable to change their order, have only Zoro and Sanji for the Groggy Ring, where each team has one player as the ball to be put through the other team’s ring, and Foxy introduces the Groggy Monsters Hamburg, Pickles and Big Pan. Size relative to the others: Big Pan page Appearance (Qref intro, ch 309 / ep 210). Chapter (#169): the last event is chapter 309, at or below the record’s own chapter 315, so no pin. #2344: who explains the rules is left out: Foxy in the anime, Itomimizu in chapter 309.',
     },
     211: {
       source: 'https://onepiece.fandom.com/wiki/Episode_211',
@@ -2565,7 +2511,7 @@ export const CHRONICLE_SOURCES = {
     },
     274: {
       source: 'https://onepiece.fandom.com/wiki/Episode_274',
-      note: "Episode_272 Long Summary: Yokozuna blocks a Juror's ball with his strength; Zoro cuts open the Courthouse door. Episode_273: Yokozuna and the Franky Family hold the door to cover the crew's backs, and the Marines cannot believe Yokozuna is keeping them out. Episode_274: Yokozuna falls under the Jurors' iron balls and the giants cover him, as Oimo and Kashii stop the Marines' shielded charge.",
+      note: "Episode_272 Long Summary: Yokozuna blocks a Juror's ball with his strength; Zoro cuts open the Courthouse door. Episode_273: Yokozuna and the Franky Family hold the door to cover the crew's backs, and the Marines cannot believe Yokozuna is keeping them out. Episode_274: Yokozuna falls under the Jurors' iron balls and the giants cover him, as Oimo and Kashii stop the Marines' shielded charge. #2344: chapter 391, where the giants hold the door; he falls in 390.",
     },
   },
   'hattori': {
@@ -2593,7 +2539,7 @@ export const CHRONICLE_SOURCES = {
     },
     256: {
       source: 'https://onepiece.fandom.com/wiki/Episode_256',
-      note: "Episode_256 Long Summary: Lulu and Tilestone, aboard the Rocketman with Paulie to avenge Iceburg, are greatly surprised when Paulie names the culprits Lucci, Kaku, Kalifa and Blueno, though they promised not to be, to Paulie's anger; Luffy then offers an alliance against the common enemy, Paulie and Zambai accept, and the Rocketman nears a large wave. Enies Lobby (arc filed 264) left unnamed.",
+      note: "Episode_256 Long Summary: Lulu and Tilestone, aboard the Rocketman with Paulie to avenge Iceburg, are greatly surprised when Paulie names the culprits Lucci, Kaku, Kalifa and Blueno, though they promised not to be, to Paulie's anger; Luffy then offers an alliance against the common enemy, Paulie and Zambai accept, and the Rocketman nears a large wave. Enies Lobby (arc filed 264) left unnamed. #2344: chapter 366, with the four names and the alliance; the promise not to be surprised and Paulie's anger are only in the episode, so the text leaves them out.",
     },
   },
   'corgi': {
@@ -2672,11 +2618,11 @@ export const CHRONICLE_SOURCES = {
     },
     270: {
       source: 'https://onepiece.fandom.com/wiki/Episode_270',
-      note: 'Episode_268: Paulie helps the Straw Hats get on. Episode_269: Sodom tells Chopper how Franky helped them and they are now loyal to the Franky Family; Sodom page Qref chap 383 ep 269: saved from the stomach of a Sea King, Franky was full and did not eat them. Episode_270: Sodom hit by the cannon in the heart, the Straw Hats board Gomorrah before he collapses; tearful plea to go on without him per Qref chap 383 ep 269 ep2 270. Chapter (#169): the last event is chapter 383, at or below the record’s own chapter 383, so no pin.',
+      note: 'Episode_268: Paulie helps the Straw Hats get on. Episode_269: Sodom tells Chopper how Franky helped them and they are now loyal to the Franky Family; Sodom page Qref chap 383 ep 269: saved from the stomach of a Sea King, Franky was full and did not eat them. Episode_270: Sodom hit by the cannon in the heart, the Straw Hats board Gomorrah before he collapses; tearful plea to go on without him per Qref chap 383 ep 269 ep2 270. Chapter (#169): 383, the last event: Sodom is hit and tells the crew to go on.',
     },
     272: {
       source: 'https://onepiece.fandom.com/wiki/Episode_272',
-      note: 'Episode_271: Gomorrah knocked down by one of the Guilty Jury; he tells Chopper he can still move and gets up. Episode_272: hit by the giant iron balls, his head hit and blinded, crashing into buildings; Chopper says he promised Sodom to take them to the courtyard and wants to help rescue Franky, who saved them both; Zoro and Sanji break through the building at a dead end; Gomorrah collapses, having reached the Courthouse Plaza.',
+      note: 'Episode_271: Gomorrah knocked down by one of the Guilty Jury; he tells Chopper he can still move and gets up. Episode_272: hit by the giant iron balls, his head hit and blinded, crashing into buildings; Chopper says he promised Sodom to take them to the courtyard and wants to help rescue Franky, who saved them both; Zoro and Sanji break through the building at a dead end; Gomorrah collapses, having reached the Courthouse Plaza. #2344: chapter 385, which ends as Gomorrah collapses in front of the courthouse.',
     },
   },
   'baskerville': {
@@ -2686,7 +2632,7 @@ export const CHRONICLE_SOURCES = {
     },
     274: {
       source: 'https://onepiece.fandom.com/wiki/Episode_274',
-      note: 'Episode_273: the Three-Headed Judge reports to Spandam that the pirates are in the courthouse, begins a trial, is ignored, jumps up angry at Zoro, and the Franky Family pull him back down by his legs. Episode_274: Spandam orders Baskerville to guard the drawbridge to the Tower of Justice at all costs; he reveals the Jurors are pirates condemned to death who only ever say Guilty. Filed at 274; the term Tower of Justice is avoided before 284.',
+      note: 'Episode_273: the Three-Headed Judge reports to Spandam that the pirates are in the courthouse, begins a trial, is ignored, jumps up angry at Zoro, and the Franky Family pull him back down by his legs. Episode_274: Spandam orders Baskerville to guard the drawbridge to the Tower of Justice at all costs; he reveals the Jurors are pirates condemned to death who only ever say Guilty. Filed at 274; the term Tower of Justice is avoided before 284. #2344: chapter 390, where he says what the jurors are; the order to hold the drawbridge is in 389.',
     },
     284: {
       source: 'https://onepiece.fandom.com/wiki/Episode_284',
@@ -2734,7 +2680,7 @@ export const CHRONICLE_SOURCES = {
   'funkfreed': {
     285: {
       source: 'https://onepiece.fandom.com/wiki/Episode_285',
-      note: 'Threshold entry. Episode_285 Long Summary: Spandam summons Funkfreed, the elephant morphs into a sword, and Spandam tells Robin it was imbued with the power of the Zou Zou no Mi; Short Summary: Chimney follows Spandam, Lucci and Robin down a secret corridor. Chapter 400 p6 (ep 285) for the name. The unnamed dinner scene at 254 is only recapped. Fruit named in English only in the timeline; the Italian fruit name is avoided in the text because it spells a later record. Chapter (#169): the last event is chapter 400, at or below the record’s own chapter 400, so no pin.',
+      note: 'Threshold entry. Episode_285 Long Summary: Spandam summons Funkfreed, the elephant morphs into a sword, and Spandam tells Robin it was imbued with the power of the Zou Zou no Mi; Short Summary: Chimney follows Spandam, Lucci and Robin down a secret corridor. Chapter 400 p6 (ep 285) for the name. The unnamed dinner scene at 254 is only recapped. Fruit named in English only in the timeline; the Italian fruit name is avoided in the text because it spells a later record. Chapter (#169): the last event is chapter 400, at or below the record’s own chapter 400, so no pin. #2344: Spandam’s pet: Funkfreed page, Qref chap 379 p. 10, ep 266; trotting after him had no source.',
     },
     306: {
       source: 'https://onepiece.fandom.com/wiki/Episode_306',
@@ -4130,7 +4076,7 @@ export const CHRONICLE_SOURCES = {
   'manmayer-gunko': {
     1166: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1166',
-      note: 'Episode_1166 short and long summary: the two intruders reach Loki and want him to join the Knights of God, he refuses, Gunko wants to kill him for his insolence, her companion tells her not to jump the gun, Loki sends a wolf and she kills it; she has already taken out both castle guards. Chapter_1136 is the page the episode adapts (pages 2 to 17). The record’s chapter is 1137, where her name is given, so the story holds what chapter 1136 shows. Her companion and her fruit are left unnamed because those records open at 1167. The record opens here, so the chronicle opens here.',
+      note: 'Episode_1166 short and long summary: the two intruders reach Loki and want him to join the Knights of God, he refuses, Gunko wants to kill him for his insolence, her companion tells her not to jump the gun, Loki sends a wolf and she kills it; she has already taken out both castle guards. Chapter_1136 is the page the episode adapts (pages 2 to 17). The record’s chapter is 1137, where her fruit and her family are named (her surname waits for 1167/1137, #2343), so the story holds what chapter 1136 shows. Her companion and her fruit are left unnamed because those records open at 1167. The record opens here, so the chronicle opens here.',
     },
     1170: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1170',
@@ -4579,7 +4525,7 @@ export const CHRONICLE_SOURCES = {
   'mr-3': {
     70: {
       source: 'https://onepiece.fandom.com/wiki/Episode_70',
-      note: 'Threshold entry. Chapter 117 (Galdino page, debut chap=117 ep=70): on holiday with Miss Goldenweek, the orders she has stared at for days say Mr. 5 is beaten, and he sets out to teach the culprits a lesson. Episode 70 holds the same. The Earl Grey and Kyuka Island are left out (the tea brand is the episode’s alone). The events end in chapter 117; the story declares Mr. 3’s own chapter, 120, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_117',
+      note: 'Threshold entry. Chapter 117 (Galdino page, debut chap=117 ep=70): on holiday with Miss Goldenweek, who shares the orders days late (her boredom is on the chapter’s page alone, so it is left out); they say Mr. 5 is beaten, and he sets out to teach the culprits a lesson. Episode 70 holds the same. The Earl Grey and Kyuka Island are left out (the tea brand is the episode’s alone). The events end in chapter 117; the story declares Mr. 3’s own chapter, 120, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_117',
     },
     73: {
       source: 'https://onepiece.fandom.com/wiki/Episode_73',
@@ -5649,180 +5595,6 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapter 648 and episode 568 (Hody Qref name=c648: the princes chain Hody and Decken, Fukaboshi says they will never be free), chapter 649 page 9 and episode 569 (Hody Qref: Decken imprisoned with the New Fish-Man Pirates). The story declares 569/649, the pair of his imprisoned step. https://onepiece.fandom.com/wiki/Chapter_649',
     },
   },
-  'hody-jones': {
-    '530:611': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_530',
-      note: 'Threshold entry. Chapter 611 and episode 530: Gyro’s crew flees, Hody takes Energy Steroids (each doubles strength), wears handcuffs, wrecks the ship with his jaws, sends them up alive, humans destroyed Arlong’s will (and Fisher Tiger’s, who opens at 540/620 and is left out), the island to be taken from Neptune, fish-men the supreme race. The number of pills (four) is chapter-only and left out. https://onepiece.fandom.com/wiki/Chapter_611',
-    },
-    '534:615': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_534',
-      note: 'Chapter 615 and episode 534: Hatchan’s plea about the steroids and Neptune, Hatchan gone soft, the next generation, Arlong lost, Decken marking and hunting Hatchan, the human pirates thrown at the tower to open the gate. Hatchan’s crutches and the “worth less than a slave” line are chapter-only and left out. https://onepiece.fandom.com/wiki/Chapter_615',
-    },
-    '538:619': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_538',
-      note: 'Chapters 616–619; episodes 535–538 have no long summaries, so the episode side rests on the Hody page Qrefs (chap=616 ep=535; name=c617p4 chap=617 ep=536; chap=619 ep=538, Hody grabbing Neptune’s tail): the sea monsters, the army only for experience, the wall crushed and the palace flooded, Neptune shielding his soldiers, a subordinate as shield against Zoro, Zoro’s cut, the steroid revival, Neptune seized by the fin and captured with Zoro, Usopp and Brook. Usopp’s Pop Green is left out. https://onepiece.fandom.com/wiki/Chapter_619',
-    },
-    '547:627': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_547',
-      note: 'Chapters 625 and 627, episodes 545 and 547: Hody says the World Noble should be killed (Hody page Qref chap=625 page=3 ep=545), is stunned by the Sea Kings, and after the queen is shot shows the body of the human pirate to the crowd despite Jinbe. Who shot the pirate differs (unknown in chapter 627, Hody in episode 547), so the story uses the passive. https://onepiece.fandom.com/wiki/Chapter_627',
-    },
-    '548:628': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_548',
-      note: 'Chapter 628 and episode 548 (Hody page, broadcast section): the visual Den Den Mushi, the new Ryugu Kingdom, peace-seekers banished, Neptune in chains to die in three hours at Gyoncorde Plaza, the signature box as a list of enemies, Zoro, Usopp and Brook in the flooding room, Luffy as an example to the surface. The World Noble’s letter and the fumi-e are left out. https://onepiece.fandom.com/wiki/Chapter_628',
-    },
-    '551:631': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_551',
-      note: 'Chapters 630–631 and episodes 550–551 (Hody page): the overdose agony, Neptune’s reproach, the transformation, the water drop through the soldier and across the island, Fukaboshi’s speech, “the kingdom belongs to the victor”. The princes’ defeat (episode 551, chapter 632) is told in the next story. https://onepiece.fandom.com/wiki/Chapter_631',
-    },
-    '553:633': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_553',
-      note: 'Chapters 632–633 and episodes 552–553: the hundred thousand pirates and slaves (chapter 632), Shyarly’s prophecy and the water shot, the confession (the paid pirate, the fire, the rifle, the scapegoat: chapter 632 pages 15–17 and episode 552), Neptune wounded, Shirahoshi knew through Megalo, kindness as stupidity, the citizens calling for Luffy, Luffy out of Megalo’s mouth. The sword he raises is anime-only (episode 553), so the story says he gets ready to behead Neptune. https://onepiece.fandom.com/wiki/Chapter_633',
-    },
-    '558:637': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_558',
-      note: 'Chapters 634–637 and episodes 554–558: hatred of Jinbe, the World Summit and Pirate King, Luffy’s Haki felling half the army, Jinbe cancelling the water shot, Surume’s betrayal, Luffy’s kick and the wall, Noah arriving, Hody cursing Decken and climbing a chain. https://onepiece.fandom.com/wiki/Chapter_637',
-    },
-    '561:640': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_561',
-      note: 'Chapters 638–640 and episodes 559–561: Hody threatens Luffy underwater, Fukaboshi saves him, the Kirisame (Hody Qref chap=638 ep=559), the trident in Decken, the left-hand mark and the axe shield, Hody slicing through Ryuboshi and Manboshi and grabbing Shirahoshi by the hair (Qref chap=639 ep=560), Luffy’s Snake Shot to his chest, Hody pleased that Noah falls. https://onepiece.fandom.com/wiki/Chapter_640',
-    },
-    '564:644': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_564',
-      note: 'Chapters 641–644 and episodes 562–564: Manboshi wounded, Hody cuts the bubble, “nothing”, the Kirisame broken (Qref chap=641 ep=562), the handful of steroids, and the flashback (Qrefs chap=644 pages 4–5, 9, 10, ep=564): the preachers, Arlong’s teaching, the toast to the queen’s death, the pills for Zeo, the crew formed. Where the pills came from (the Tamatebako) is only revealed in chapter 650 and left for the last story. https://onepiece.fandom.com/wiki/Chapter_644',
-    },
-    '566:645': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_566',
-      note: 'Chapter 645 and episodes 565–566 (Hody page, Noah and Ultimate Defeat): Red Hawk onto Noah’s deck, the steroids, the water attack from the leak, Elephant Gun. His last thought that Noah should fall is not in the episode summary and is left out. https://onepiece.fandom.com/wiki/Chapter_645',
-    },
-    '569:649': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_569',
-      note: 'Chapter 648 and episode 568 (Hody Qref name=c648: the princes chain Hody and Decken in the plaza, Fukaboshi says they will never be free), chapter 649 and episode 569: Hody, his officers and Decken in a palace prison cell, still unconscious. The story declares 569/649, the pair of his imprisoned step. https://onepiece.fandom.com/wiki/Chapter_649',
-    },
-    '570:650': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_570',
-      note: 'Chapter 650 pages 14–17 and episode 570: word from the prison, Hody and the officers aged, the Minister of the Right on the Tamatebako steroids, Hody admits the theft, his vow of revenge, Neptune’s pity and the punishment to be rethought. Nami’s presence is anime-only. https://onepiece.fandom.com/wiki/Chapter_650',
-    },
-  },
-  'neptune': {
-    '530:611': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_530',
-      note: 'Threshold entry. Chapter 611 and episode 530: Neptune rides in on Hoe, asks Megalo if these are the right people, calls them Straw Hat humans and invites them to the palace. The thanks for the shark, the banquet and the crew accepting come in chapter 612 and are left out. Hoe is not a record and stays “a whale”. The daughter who owns Megalo opens later and stays unnamed. https://onepiece.fandom.com/wiki/Chapter_611',
-    },
-    '533:614': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_533',
-      note: 'Chapter 614 and episode 533: the guards turn on the crew, Zoro faces Neptune, the crew ties up the guards, ministers and king, Decken throws more objects at the tower, Neptune sends the crew to it because his only daughter is targeted. The Minister of the Left opens at 544/626 and stays among “the ministers”; Shirahoshi opens at 531/618 and stays “his only daughter”. The joke about Zoro’s name and his strained back here are left out. https://onepiece.fandom.com/wiki/Chapter_614',
-    },
-    '538:619': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_538',
-      note: 'Chapters 616–619; episodes 535–538 have no long summaries, so the episode side rests on Qrefs (Shirahoshi page chap=616 page=9 ep=535; Hody page chap=616 ep=535, name=c617p4 ep=536; Neptune page name=c619 chap=619 pages 3–5 ep=538, Ultramarine): Neptune blames Luffy, accuses Decken, begs the pirates to chase him, shields his soldiers, Zoro cuts his chains, Ultramarine opens the escape route at the cost of his back, Hoe carries him, Hody grabs his fin and drags him back (his captured step runs from 533 to 553). Hoe stays “his whale”; Usopp’s Bubbly Coral is anime-only. https://onepiece.fandom.com/wiki/Chapter_619',
-    },
-    '541:622': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_541',
-      note: 'Chapters 621–622 and episodes 540–541: Neptune on the ancestors’ failed dream (ministers in the episode, the Minister of the Left alone in the chapter, so the story names no listener), Tiger’s audience and “humans”, the queen weeping, the raid news, the island’s celebration, no World Summit, the voice in Tiger’s heart. The order of the audience and the news differs (anime notes, episode 540), so the story tells the audience first. The queen opens at 540/626 and stays unnamed. https://onepiece.fandom.com/wiki/Chapter_622',
-    },
-    '547:627': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_547',
-      note: 'Chapter 627 and episode 547: Neptune locks himself in the tower, would have killed the culprit unarmed, Otohime would not forgive it, king versus husband, the letters from Decken, Shirahoshi six, Decken ordered found, the children kept from the funeral. His soldier past is anime-only in the summaries and left out. https://onepiece.fandom.com/wiki/Chapter_627',
-    },
-    '553:633': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_553',
-      note: 'Chapters 630–633 and episodes 550–553: Neptune’s reproach over the steroids, his sons chained beside him, Hody’s confession, Neptune wounded by a water shot, Luffy out of Megalo’s mouth, Robin’s hands unlocking the royal family’s chains (Nami gave her the keys), Hoe carrying off the injured royals after Franky’s Gaon Cannon. Hoe is named here, as Franky calls him in both media. https://onepiece.fandom.com/wiki/Chapter_633',
-    },
-    '569:649': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_569',
-      note: 'Chapters 648–649 and episodes 568–569: the treasure does not matter, the crew cleared, the low-rank New Fish-Man Pirates to hard labour under watch, the Fish-Man District sealed, the banquet by Den Den Mushi, Robin’s question about the Sea Forest Poneglyph, the apology from a man of the Void Century to the Mermaid Princess of his time, guarding Noah, Poseidon. Joy Boy opens at 1148/1115 and stays “a man of the surface”; the blood law as “another curse” is chapter-only. https://onepiece.fandom.com/wiki/Chapter_649',
-    },
-    '570:650': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_570',
-      note: 'Chapter 650 and episode 570: Neptune’s warning to Robin, Caribou overhearing and caught, the treasure promised to the crew, the aged Hody and his pity. https://onepiece.fandom.com/wiki/Chapter_650',
-    },
-    '573:653': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_573',
-      note: 'Chapters 652–653 and episodes 572–573: the talk with Jinbe about Big Mom (the name only, her record opens at 786/831), Jinbe leaving her, the Straw Hat flag to borrow, the bomb in the Tamatebako, the treasure given to Big Mom, the decision not to tell the scared crew, a possible dud after ten years. https://onepiece.fandom.com/wiki/Chapter_653',
-    },
-    '878:903': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_878',
-      note: 'Chapter 823 pages 10–11 and episode 777 (Shirahoshi afraid, the signatures enough, Neptune: leaving her would look untrusting), chapter 903 page 6 and episode 878 (Neptune page Qref: the news, the Straw Hats’ protection; Shirahoshi joins). The Reverie name is said from episode 777 (its nameSaidAt) and its record opens at chapter 903. https://onepiece.fandom.com/wiki/Chapter_903',
-    },
-    '888:908': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_888',
-      note: 'Chapters 905–908 and episodes 882–888: Garp’s escort, Shirahoshi and the sun, Charlos and the giant slave, Neptune ready for war and apologising to Otohime, Mjosgard’s mace, his debt to Otohime, Mansherry healing the bruises, Mjosgard’s promise, Neptune’s thanks. The Italian text uses the record’s Italian name, Myosgard. CP0 and Lucci are left out; Charlos is not a record and is named in plain text. https://onepiece.fandom.com/wiki/Chapter_908',
-    },
-    '957:956': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_957',
-      note: 'Chapter 956 pages 2–4 and episode 957: the return with Garp, the tea, the stormy Levely, Garp raising an Alabasta incident. What happened in Alabasta is left out. https://onepiece.fandom.com/wiki/Chapter_956',
-    },
-  },
-  'shirahoshi': {
-    '531:618': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_531',
-      note: 'Threshold entry. Chapter 612 pages 17–19 and episode 531 (Shirahoshi Qref): the crew guests at the palace for saving Megalo, Luffy wanders off for food and finds the giant mermaid asleep in her room. The events end in chapter 612; the story declares Shirahoshi’s own chapter, 618. https://onepiece.fandom.com/wiki/Chapter_612',
-    },
-    '534:618': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_534',
-      note: 'Chapters 613–614 and episodes 532–534: she wakes and takes Luffy for an assassin, the axe deflected, Luffy hidden from the guards, ten years in the tower because of Decken’s curse, the crybaby, the walk as bodyguard, the Sea Forest, out of the palace inside Megalo (episodes 533–534). The coral she is mistaken for and the grave are left out here. The story declares her own chapter, 618. https://onepiece.fandom.com/wiki/Chapter_614',
-    },
-    '537:618': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_537',
-      note: 'Chapters 617–618 and episodes 536–537 (Shirahoshi Qref chap=617 chap2=618 ep=536 ep2=537): Megalo spits her out, the kidnapping accusation, Luffy, Sanji, Hatchan and Chopper tied up, “not my type”, staying with Luffy, untying him, home by dinner, leaving on Megalo. https://onepiece.fandom.com/wiki/Chapter_618',
-    },
-    '539:620': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_539',
-      note: 'Chapters 619–620 and episodes 538–539 (Shirahoshi Qrefs chap=619 page=13 ep=538; name=Otohime chap=619 ep=538; chap=620 ep=539): the Sea Forest with Franky, Den and Jinbe, her first visit to her mother’s grave after ten years, Nami and Camie’s news, Jinbe’s promise and story. Otohime and Fisher Tiger open at 540 and stay “her mother” and “the island’s past”. https://onepiece.fandom.com/wiki/Chapter_620',
-    },
-    '546:626': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_546',
-      note: 'Chapters 625–626 and episodes 545–546: the World Noble holds Otohime at gunpoint, the Sea Kings she does not notice, Otohime explaining the power to the princes, their promise, the shooting, Decken touching her, Ryuboshi and Manboshi dancing, no hatred for the killer, the last pinky promise. Mjosgard stays unnamed; the week of waiting and the return with the signatures are left out for length. https://onepiece.fandom.com/wiki/Chapter_626',
-    },
-    '548:628': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_548',
-      note: 'Chapters 627–628 and episodes 547–548: the letters told to Neptune, kept from the funeral, Hody’s broadcast in the Sea Forest, Jinbe stopping her, Hatchan on the hostage against her power (Shirahoshi Qref chap=628 ep=548). https://onepiece.fandom.com/wiki/Chapter_628',
-    },
-    '552:632': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_552',
-      note: 'Chapter 632 and episode 552 (Shirahoshi Qref chap=632 ep=552): riding Megalo with Jinbe toward the plaza, what looks like Neptune, the trap, brought down in chains before Hody with Jinbe and Megalo, Hody’s taunt and her answer that she knew. The balloon and its net are anime-only (episode 552 anime notes; the manga shows the capture in a short flashback), so the story says only “a trap”. The story declares 552/632, the pair of her captured step. https://onepiece.fandom.com/wiki/Chapter_632',
-    },
-    '553:633': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_553',
-      note: 'Chapter 633 and episode 553 (Shirahoshi Qref chap=633 ep=553): she knew through Megalo, her mother’s last wish, Hody calling it stupidity and striking the king and princes, the beheading he prepares, the crowd calling for Luffy, Luffy’s kick, Robin’s hands unlocking the royal family’s chains. Her own cry to Luffy is in the episode summary only and left out. The story declares 553/633, the pair of her alive step. https://onepiece.fandom.com/wiki/Chapter_633',
-    },
-    '557:636': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_557',
-      note: 'Chapter 636 and episode 557 (Shirahoshi page Qref chap=636 ep=557): Shirahoshi in the kraken’s tentacles, Hody ordering him to squeeze her, the brothers at the North Pole he can kill, Surume squeezing, Luffy promising to protect the brothers too, Surume easing his grip, as the existing Surume story at 557/636 tells it. https://onepiece.fandom.com/wiki/Chapter_636',
-    },
-    '559:638': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_559',
-      note: 'Chapters 637–638 and episodes 558–559: she offers her life, the knife just below her shoulder, flight through the palace gateway, Decken refused again, the brothers blocking the knives and telling her to make for the trenches. https://onepiece.fandom.com/wiki/Chapter_638',
-    },
-    '564:644': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_564',
-      note: 'Chapters 640–644 and episodes 561–564 (Shirahoshi Qrefs chap=641 ep=562; chap=644 ep=564): she turns back toward Noah, Manboshi takes Hody’s blow, she holds Luffy’s bubble, carries him to Noah, Luffy blocks Hody. https://onepiece.fandom.com/wiki/Chapter_644',
-    },
-    '568:648': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_568',
-      note: 'Chapters 647–648 and episodes 567–568: she begs Luffy to stop, the Sea Kings holding the chains, called by her feelings, their ruler (the queen in the chapter, the king in the episode summary, so “their ruler”), Luffy carried to the plaza, her blood offered, Jinbe donates. https://onepiece.fandom.com/wiki/Chapter_648',
-    },
-    '570:650': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_570',
-      note: 'Chapters 649–650 and episodes 569–570: the banquet, dizzy from drink, Caribou trying to kidnap her after learning she is Poseidon, Luffy’s kick, her hug. https://onepiece.fandom.com/wiki/Chapter_650',
-    },
-    '573:653': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_573',
-      note: 'Chapters 652–653 and episodes 572–573: she calls Luffy brave and Usopp scolds her, the tearful farewell, the promise to stop crying, the walk on the surface, the little fingers (Zoro and Franky do not join, so “almost all”). https://onepiece.fandom.com/wiki/Chapter_653',
-    },
-    '878:903': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_878',
-      note: 'Chapter 823 pages 10–11 and episode 777, chapter 903 and episode 878: afraid to go, Luffy’s promise, her brothers and Neptune, the decision to go. Her fear of being called a weakling again is manga-only in the summaries and left out. https://onepiece.fandom.com/wiki/Chapter_903',
-    },
-    '888:908': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_888',
-      note: 'Chapters 905–908 and episodes 882–888: the photographers, the sun, the suitors and “not my type”, Vivi and Rebecca, Charlos and the giant slave, Mjosgard, Mansherry healing her, Mjosgard’s promise. Sterry and Sabo are left out. https://onepiece.fandom.com/wiki/Chapter_908',
-    },
-    '957:956': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_957',
-      note: 'Chapter 956 pages 2–4 and episode 957 (Shirahoshi page Qref): home with Garp, her thanks, the Alabasta incident and her worry for Vivi. https://onepiece.fandom.com/wiki/Chapter_956',
-    },
-  },
   'fisher-tiger': {
     '540:622': {
       source: 'https://onepiece.fandom.com/wiki/Episode_540',
@@ -5878,60 +5650,6 @@ export const CHRONICLE_SOURCES = {
     '529:608': {
       source: 'https://onepiece.fandom.com/wiki/Episode_529',
       note: 'Chapter 608 and episode 529: Camie’s home in Mermaid Cove, the Mermaid Café (her role and affiliation step, 529/608), Hatchan and Pappag’s news, up to the surface of the cove. https://onepiece.fandom.com/wiki/Chapter_608',
-    },
-  },
-  'charlotte-pudding': {
-    '786:831': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_786',
-      note: "Threshold entry, at the record pair. Chapter 827 and episode 786 (Chapter_827 and Episode_786, the same scene): the eaten café and Pudding covering for them with the police, the second café, Luffy's thanks and hers for calling the café delicious, a recipe she created herself, Nami saying they cannot stay long, the tea, asking their names, Luffy giving his despite Nami, Pudding aghast. Chapter 831 is the record chapter. https://onepiece.fandom.com/wiki/Chapter_827",
-    },
-    '787:831': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_787',
-      note: "Chapter 828 and episode 787 (Chapter_828, Episode_787): the Straw Hats learn she is the bride and she learns they are Sanji's crewmates, the knife and Pedro's sword, calmed (Nami in the chapter, Luffy asking for her release in the anime), the big family and the arranged marriages, the forced marriage to Sanji, the map of a secret route to Whole Cake Island, the thanks and the farewell. The exact family count, her blush, Pedro's suggestion to bind her and Sanji turning her down (chapter only in the summaries) are left out. Held at her record chapter 831. https://onepiece.fandom.com/wiki/Chapter_828",
-    },
-    '810:845': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_810',
-      note: 'Chapter 845 and episodes 809–810 (Chapter_845; Episode_809: the lunch and the note; Episode_810: her apology for not getting him to the coast, the exploding cuffs every spouse wears, the mask off and the beaten face, the family treatment, her tears and apology, not making their marriage hell, the embrace, his decision to marry her). Told as both media show it, before her double role is revealed at 817/850. https://onepiece.fandom.com/wiki/Chapter_845',
-    },
-    '817:850': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_817',
-      note: "Chapter 850 and episode 817 (Chapter_850, Episode_817): Reiju bound to a chair by Nitro, the jelly homie, Pudding laughing and the third eye on her forehead, never meaning to marry Sanji, the act to fool him and the Straw Hats, the massacre of the Vinsmoke family at tomorrow's wedding, Big Mom's goal of the clone army, Sanji listening in the rain at the window; Luffy recalls what she whispered in the Prisoner Library (chapter: she would shoot Sanji at the ceremony; episode 817 flashback: she plans to kill Sanji during the wedding). The pair of the reveal: the third eye and her double role are first told here. Her Prisoner Library visit itself (848/814) is not retold before this pair. https://onepiece.fandom.com/wiki/Chapter_850",
-    },
-    '818:851': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_818',
-      note: "Chapter 851 and episode 818 (Chapter_851: mocking Sanji's injured face and his proposal, preventing Reiju from dying of blood loss or revealing the plan, her hand into Reiju's head, the strip of film, cutting their encounter and splicing in a soldier's memory of a stray bullet, the sweet persona, a soldier taking Reiju to the infirmary; Episode_818: she keeps mocking Sanji in front of Reiju, Reiju weakens and must be at the wedding, the roll of film, the Chess Soldier's stray bullet, the medical ward). Where Reiju was shot is left out: episode 818 says the leg, no chapter does (independent verifier, #2136). The pair of her Memo-Memo Fruit step; the fruit's name is left out. The candy-jacketed bullets and the gun (chapter only in the summaries) are left out. https://onepiece.fandom.com/wiki/Chapter_851",
-    },
-    '832:862': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_832',
-      note: 'Shared with Sanji (#1999): his story at the altar (Chapter_862, Episode_832; Pudding page Qref c862 ep=832) is filed under Pudding too, so it links neither of them. The third eye shown to Sanji, his compliment, her childhood memory of being told to hide it, her collapse to her knees. https://onepiece.fandom.com/wiki/Chapter_862',
-    },
-    '834:864': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_834',
-      note: "Chapters 863–864 and episodes 833–834 (Chapter_863: Sanji catches Pudding as he jumps off the cake; Chapter_864: she furiously tries to shoot him to show she is the enemy who deceived him, he dodges every shot and asks if she is deceiving herself, she wavers, promises to finish, Daifuku says her time is up and smacks her away; Episode_834: she turns on him with a pistol and Daifuku strikes her out of the way). Daifuku's genie against Sanji is his own 834/864 story. https://onepiece.fandom.com/wiki/Chapter_864",
-    },
-    '844:873': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_844',
-      note: "Chapter 873 and episode 844 (Chapter_873: Pudding arrives on Rabiyan, a chocolate chiffon cake on Cacao Island, every ingredient there, Chiffon's help, direct Big Mom to the island; Episode_844: she arrives with a plan to make a new wedding cake, a chocolate chiffon cake, and explains it after Big Mom leaves). Her drawn gun, the uncovered third eye and calling Sanji's compliment an insult are chapter only in the summaries and are left out. https://onepiece.fandom.com/wiki/Chapter_873",
-    },
-    '845:874': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_845',
-      note: "Chapter 874 (pages 18–19) and episode 845 (Pudding page Qref c874 p18-19 ep=845; Chapter_874; Episode_845: she catches up to Bege and asks Chiffon for help, saying she wants to stop Big Mom to save Sanji and his friends). Chiffon's answer is her next story. https://onepiece.fandom.com/wiki/Chapter_874",
-    },
-    '848:876': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_848',
-      note: "Chapter 876 and episodes 847–848 (Chapter_876: Luffy's anger at her deception, the mood swings between lovestruck and murderous, Chiffon asking Sanji to help bake the cake, Sanji getting on Rabiyan, Pudding pointing the Straw Hats in the right direction, leaving Whole Cake Island; Episode_847 short summary: Pudding and Chiffon recruit Sanji in the Seducing Woods, the title's lovestruck evil Pudding; Episode_848 short summary: once Sanji is on Rabiyan, Pudding helps Luffy's group past the tree homies, and the three head for Cacao Island). How she helps differs (directions in the chapter, the tree homies in the anime) and is told only as helping them on their way. https://onepiece.fandom.com/wiki/Chapter_876",
-    },
-    '852:880': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_852',
-      note: "Chapter 880 and episode 852 (Chapter_880 and Episode_852, the same scene): Chiffon in handcuffs passed off as a prisoner, Sanji hidden in Rabiyan's fold, the WCI 31 chefs, Pudding calling them in one at a time and altering their memories so they believe the wedding went smoothly and the cake was lost to bad weather, Chiffon on the chiffon cake, Pudding on the chocolate, Sanji on a secret ingredient. https://onepiece.fandom.com/wiki/Chapter_880",
-    },
-    '877:902': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_877',
-      note: "Chapters 896, 900 and 902, episodes 875 and 877 (Chapter_896: hiding in the alley, parting ways when Luffy comes out, one last request; Chapter_900 and Episode_875: the citizens credit her for the cake, she hears them from an alley and knows it was not her; Chapter_902 and Episode_877: the request was a kiss, she removed the memory of it, Sanji left wondering, she weeps in the alley after the Straw Hats escape). The roll of film in her hands (anime) and Sanji's words about parting once Luffy came out (chapter 896) are left out. https://onepiece.fandom.com/wiki/Chapter_902",
-    },
-    '1093:1064': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1093',
-      note: "Chapters 1063–1064 and episode 1093 (Chapter_1063 cover: Pudding's been abducted; Chapter_1064: Pudding, captured by Kuzan and Augur at an earlier time, is a prisoner on a Blackbeard ship while the Polar Tang attacks it and the grunts calm themselves that Blackbeard will prevail; Episode_1093: in a holding cell Pudding is revealed to be a prisoner, abducted by Kuzan and Van Augur from Whole Cake Island, the crew confident in their captain despite the Heart Pirates' assault). The pair of her `captured` step. Where she was taken from differs (Chocolat Town in the cover story, Whole Cake Island in the anime) and is told only as Totto Land; her words about her mother are chapter only in the summaries and are left out. https://onepiece.fandom.com/wiki/Chapter_1064",
     },
   },
   'charlotte-perospero': {
@@ -6054,60 +5772,6 @@ export const CHRONICLE_SOURCES = {
     '874:899': {
       source: 'https://onepiece.fandom.com/wiki/Episode_874',
       note: "Chapter 899 and episodes 873–874 (Chapter_899: on Judge's command the Germa fleet fires on Smoothie's, Judge asks Luffy why he invaded Totto Land to rescue Sanji, listing why Sanji is weak-minded, Luffy bids him farewell and asks why Judge was listing positive traits; Episode_874: as the Straw Hats pass the main Germa ship, Judge asks why Luffy values Sanji when his body and mind have flaws preventing him from becoming a perfect soldier, Luffy bids farewell and asks his crew why Judge listed good qualities). https://onepiece.fandom.com/wiki/Chapter_899",
-    },
-  },
-  'charlotte-katakuri': {
-    '825:860': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_825',
-      note: 'Threshold entry, at the record pair. Episode 825 (Episode_825: the second son of the Charlotte Family and one of the Three Sweet Commanders approaches the Whole Cake Chateau before the tea party and the wedding of Sanji and Pudding) and chapters 843 and 860 (Chapter_843: a servant reports that two of the Three Sweet Commanders, Smoothie and Katakuri, have reported in; Chapter_860: Sweet Commander Charlotte Katakuri, second son, at the chateau on the wedding day). The gates opening as he says they will is anime only and is left out. https://onepiece.fandom.com/wiki/Episode_825',
-    },
-    '830:860': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_830',
-      note: "Chapter 860 and episode 830 (Chapter_860: Jigra demands entry without a body check, Bege refuses, Jigra is shot through the head by a jelly bean, Katakuri on the doorframe tells how the story would have ended, revenge, two of Bege's men killed, Bege realising Katakuri's Observation Haki lets him see slightly into the future and is the biggest threat to his plans; Episode_830: Katakuri on the gate wall flicking jellybeans, Jigra's revenge for his father, two of Bege's crewmates, Bege unnerved by the Observation Haki that sees a little into the future). The pair of the future sight: both media first say it here. The raiders that follow are anime only and are left out. https://onepiece.fandom.com/wiki/Chapter_860",
-    },
-    '832:862': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_832',
-      note: "Chapter 862 and episode 832 (Chapter_862: Big Mom signals the priest, Katakuri foresees Sanji dodging the shot, his jellybean hits the priest, Sanji glares at him, Katakuri stands and moves in front of his mother; Episode_832: Katakuri foresees the priest's shot missing and tries to shoot Sanji himself, Sanji dodges and it hits the priest, the venue tense, Katakuri in front of Big Mom anticipating something he cannot stop). His earlier vision of Pudding kneeling is chapter only in the summaries and is left out; the priest's death (chapter) is told as being struck. https://onepiece.fandom.com/wiki/Chapter_862",
-    },
-    '833:863': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_833',
-      note: "Chapter 863 and episode 833 (Chapter_863 and Episode_833, the same scene): the substance from Katakuri's leg, the real Luffy among the animals, Big Mom angry at him for interfering, Katakuri foreseeing Luffy going for the portrait, only those close to the family knowing its importance, demanding who told, Jinbe softening the substance and freeing Luffy (water in the chapter summary, tea in the anime, told only as softening it), the mochi power, Jinbe claiming he revealed it. The pair of his mochi fruit step; the fruit's name and Carmel (record 836/866) are left out. https://onepiece.fandom.com/wiki/Chapter_863",
-    },
-    '838:868': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_838',
-      note: "Chapters 864–868 and episodes 834–838 (Chapter_864: ordering Bege to shoot Luffy, Bege refusing; Episode_834: ordering Bege to shoot Luffy, Bege refusing; Chapter_865 and Episode_835: the bullets passing through his mochi body, telling Perospero to hurry and kill the Vinsmokes, the portrait and the scream; Chapter_868 and Episode_838: mochi earplugs for himself and his crewmates). The scream incapacitating him is in the Katakuri page; Bege's side is his own 841/871 story. https://onepiece.fandom.com/wiki/Chapter_868",
-    },
-    '843:872': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_843',
-      note: "Chapters 871–872 and episodes 841–843 (Chapter_871: Katakuri appears before Caesar, Ichiji attacks him, Katakuri holding up a blood-ridden Ichiji; Episode_842: Caesar confronted at the wall, Ichiji's attack splits him in half but he reforms without damage and beats Ichiji; Chapter_872 and Episode_843: he saves Galette as she falls, the castle turned to cake, Daifuku forming two groups, one for the Straw Hats and one for the Fire Tank Pirates). How the attack splits him differs and is told only as coming out unhurt. Streusen is left unnamed in the cake. https://onepiece.fandom.com/wiki/Chapter_872",
-    },
-    '849:877': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_849',
-      note: "Chapters 874–877 and episodes 845–849 (Chapter_874: Katakuri in place aboard the Sunny with soldiers, lying in wait; Chapter_877: he orders the soldiers back into the Mirro-World before Luffy's Supreme King Haki, parries Luffy's punch with a mochi arm, Luffy's punches do no damage as his body turns to mochi, he knocks Luffy down; Episode_849: Luffy's group back on the Sunny, Luffy battling Katakuri, his Hawk Gatling not hitting him despite Haki). Added after the independent verifier (#2136). The kind of Haki is left out. https://onepiece.fandom.com/wiki/Chapter_877",
-    },
-    '850:878': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_850',
-      note: "Chapter 878 and episode 850 (Chapter_878 and Episode_850): Katakuri shocked at Pedro's suicidal blast against Perospero, the Coup de Burst being readied, Carrot attacking and pinned under his foot, Luffy's Elephant Gun opening into a grip around him, Brûlée in the mirror, Luffy pulling himself and Katakuri into the Mirro-World, the mirror to the Sunny shattered, the one-on-one fight. Pedro's fate is told in Perospero's 849/878 story. https://onepiece.fandom.com/wiki/Chapter_878",
-    },
-    '856:883': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_856',
-      note: "Chapter 883 and episode 856 (Chapter_883: Katakuri eating donuts and drinking tea lying on his back, realising he is being watched, furious that they saw him eating with his face exposed, killing the chefs over a comment about his mouth; Episode_856: the chefs and the large donuts, the mochi house, Luffy and the chefs discovering him lying on his back eating with his large mouth, his misreading a remark as an insult to his mouth, hitting the chefs into the wall, attacking Luffy). The pair of his mouth: both media first show it here. The chefs' fate differs (killed in the chapter, struck in the anime) and is told as struck down. https://onepiece.fandom.com/wiki/Chapter_883",
-    },
-    '858:885': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_858',
-      note: "Chapters 884–885 and episodes 857–858 (Chapter_884 and Episode_857: Gear 4 hits, Luffy working out that Observation Haki, not the fruit, is Katakuri's strength; Episode_857: Katakuri regains his focus and the advantage; Chapter_885 and Episode_858: Katakuri notes Luffy will shrivel, Luffy realises Gear 4 will wear out and retreats, Katakuri chases him, Luffy grabs Brûlée and escapes through a mirror, Katakuri fails to catch them and breaks the mirror in the anime). Added after the independent verifier (#2136). https://onepiece.fandom.com/wiki/Chapter_885",
-    },
-    '868:893': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_868',
-      note: "Shared with Flampe (#1999): her story is filed under Katakuri too, so it links neither of them. Chapter 893 (pages 2–17) and episode 868 (Katakuri page Qref c893 p2-17 ep=867; Episode_868: he removes his scarf and shouts at his sister not to interfere, remembers the same insults about his mouth from childhood and turns back to Luffy; Chapter_893: he stabs himself where he stabbed Luffy, takes off his scarf and berates Flampe, the flashback of the children mocking his mouth). The pair of his Conqueror's Haki clash with Luffy. https://onepiece.fandom.com/wiki/Chapter_893",
-    },
-    '871:896': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_871',
-      note: "Chapter 896 and episode 871 (Chapter_896 and Episode_871, the same scene): the final attacks at 12:37, the ground crumbling under Luffy as Gear 4 ends, Katakuri collapsing after him, getting up and standing in Luffy's way, asking whether he will come back to take down Big Mom, the Pirate King, seeing far into the future, falling unconscious. Which way he falls is taken up in his 877/902 story; Luffy's hat over his mouth is chapter only in the summaries and is left out. https://onepiece.fandom.com/wiki/Chapter_896",
-    },
-    '877:902': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_877',
-      note: 'Chapter 902 and episode 877 (Chapter_902: Katakuri wakes with Brûlée tending his wounds, the bullies he beat taking revenge by cutting her face, covering his mouth from then on, Luffy escaped and Katakuri pleased; Episode_877: Brûlée asks why he got up and fell on his back, he admits his reputation of never lying on his back is a lie, the donuts with his mouth on display, beating up those who mocked it, the cut on her face, the scarf, the Straw Hats escaped Totto Land and he smiles). The reveal of the man behind the perfect image. https://onepiece.fandom.com/wiki/Chapter_902',
     },
   },
   'charlotte-smoothie': {
