@@ -5,31 +5,8 @@ import {
   softened,
   type Stroke,
 } from '~/data/art/stroke'
-import { circle, ellipse, shadow } from '~/lib/svg/primitives'
+import { circle, ellipse } from '~/lib/svg/primitives'
 
-import {
-  BASHO_BRUSH,
-  BIG_BANG_IMPACT,
-  BLACK_VOICE_ARCS,
-  BLINKY_CANISTER,
-  BLINKY_HOSE,
-  KISS,
-  KORTOPI_VASE,
-  LIPSTICK,
-  MACHINE_GUN_HAND,
-  MEMORY_BOMB_SHOT,
-  NEON_PEN,
-  NEON_SHEETS,
-  OWL_BUNDLE,
-  PAKUNODA_REVOLVER,
-  SHALNARK_PHONE,
-  TOCINO_ROBE,
-  TOCINO_ROBE_OUTLINE,
-  TOCINO_SWORD,
-  UVOGIN_VEST,
-} from './yorknew-city'
-
-/** The outline of the head of Zeno's aura dragon, facing right. */
 const DRAGON_SKULL: Stroke = {
   d: 'M-20 -10 C-12 -20 4 -20 14 -12 L30 -8 M20 18 C6 16 -6 14 -14 10',
 }
@@ -67,13 +44,13 @@ export const DRAGON_HEAD: Stroke[] = [
 ]
 
 /** The ring a chain of Kurapika's hangs from, seen a little from above. */
-export const CHAIN_RING: Stroke[] = [
+const CHAIN_RING: Stroke[] = [
   { d: ellipse(80, 40, 11, 4.5), role: 'soft' },
   { d: 'M69 40 V44 C72 50 88 50 91 44 V40' },
 ]
 
 /** Five links hanging from the ring, each face on and edge on in turn. */
-export const CHAIN_LINKS: Stroke[] = [
+const CHAIN_LINKS: Stroke[] = [
   {
     d: 'M79.7 45.8 A6.5 3.4 80.9 1 0 81.7 58.8 A6.5 3.4 80.9 1 0 79.7 45.8 M82.5 63.1 A6.6 3.4 79.6 1 0 84.9 75.9 A6.6 3.4 79.6 1 0 82.5 63.1 M85.7 80.3 A6.5 3.4 80.4 1 0 87.9 93.2 A6.5 3.4 80.4 1 0 85.7 80.3 M88.5 97.4 A6.5 3.4 81.7 1 0 90.4 110.4 A6.5 3.4 81.7 1 0 88.5 97.4 M91 114.7 A6.5 3.4 81.6 1 0 92.9 127.6 A6.5 3.4 81.6 1 0 91 114.7',
   },
@@ -95,35 +72,6 @@ export const DOWSING_CHAIN: Stroke[] = [
   { d: 'M91 140 h8', role: 'soft' },
   { d: 'M88 143 C85 146 84 150 85 153', role: 'soft' },
   { d: 'M100 156 l5 -4 M98 160 l6 -5 M102 150 l4 -3', role: 'ambient' },
-]
-
-/** Chain Jail's hook, its end piece, hanging from the origin, in tint. */
-const CHAIN_JAIL_HOOK: Stroke[] = [
-  {
-    d: 'M-3 0 V20 C-3 35 19 35 19 20 V8 L11 18 V20 C11 27 3 27 3 20 V0 Z',
-    role: 'accent',
-  },
-]
-
-/** A few open lines over a far figure's robe: it is black. */
-const FAR_ROBE_HATCH: Stroke[] = [
-  { d: 'M90 80 l14 -10 M90 118 l16 -11 M90 156 l17 -12', role: 'ambient' },
-]
-
-/**
- * A bony fish swimming left: a skull with no eyes, its spine in tint, the
- * ribs above and below and the rays of its tail.
- */
-const BONE_FISH: Stroke[] = [
-  {
-    d: 'M62 96 C50 94 38 100 32 108 C38 116 50 120 62 120 C59 112 59 104 62 96 Z',
-  },
-  { d: 'M34 110 L50 112 M52 100 C54 106 54 112 52 118', role: 'soft' },
-  { d: 'M62 108 C82 105 104 105 124 109', role: 'accent' },
-  {
-    d: 'M72 106 C72 96 76 90 82 88 M84 106 C84 96 88 90 94 89 M96 106 C96 98 100 93 105 92 M108 107 C108 101 111 98 115 97 M72 107 C72 117 76 123 82 125 M84 106 C84 116 88 122 94 123 M96 106 C96 114 100 119 105 120 M108 107 C108 113 111 116 115 117',
-  },
-  { d: 'M124 109 L144 94 L139 109 L144 124 Z', role: 'soft' },
 ]
 
 /**
@@ -150,358 +98,325 @@ export const BANDITS_SECRET: Stroke[] = [
   },
 ]
 
-export const YORKNEW_ABILITY_DRAWINGS: Drawings = {
-  // Three of the hooded figures in black who ambush the applicants, the
-  // front one raising a sword with the guard in tint, each robe's far half
-  // hatched because they are black: they burst into the room in chapter 67 and
-  // attack with swords in episode 39. The front figure is Tocino's own robe
-  // and sword. No faces, and nothing that says who sends them.
+const ROBE: Stroke[] = [
+  {
+    d: 'M-36 62L-29 5L-43 26L-54 16L-34 -21L-20 -29Q-27 -56 0 -70Q27 -57 20 -29L34 -21L54 16L43 26L29 5L36 62L7 55L0 63L-16 54Z',
+  },
+  { d: 'M-20 -29L0 -16L20 -29M-12 -37Q0 -61 12 -37L0 -30Z' },
+  { d: 'M0 -16L-10 41M9 10L18 51' },
+  { d: 'M-23 23L-28 45M-17 33L-20 47', role: 'ambient' },
+]
+
+export const LIPS: Stroke[] = [
+  { d: 'M-54 0Q-16 -32 0 -17Q15 -32 54 0Q2 54 -54 0Z', role: 'accent' },
+  { d: 'M-48 1Q-23 5 -10 -2Q0 3 10 -2Q27 5 48 1M-15 14L-5 17' },
+]
+
+export const PENDANT_LINKS: Stroke[] = [
+  {
+    d: 'M0 3C-13 3 -13 30 0 30C13 30 13 3 0 3ZM0 42C-13 42 -13 69 0 69C13 69 13 42 0 42Z',
+  },
+  { d: 'M0 22V50M0 61V86' },
+  { d: 'M-5 11V17M-5 51V56', role: 'ambient' },
+]
+
+export const CLOSED_FIST: Stroke[] = [
+  {
+    d: 'M-43 44L-49 14L-42 -19Q-37 -30 -24 -25Q-12 -36 2 -29Q14 -37 26 -26Q42 -28 44 -12L46 11L31 42',
+  },
+  {
+    d: 'M-24 -25L-26 -4Q-24 8 -8 3L-6 -23M2 -29L-1 -5Q0 5 16 2L22 -22M26 -26L22 -6Q24 8 42 -2',
+  },
+  { d: 'M-41 19Q-26 4 3 9Q13 16 1 24L-16 26L-5 36' },
+  { d: 'M29 25L39 13M28 34L36 25', role: 'ambient' },
+]
+
+export const OPEN_BOOK: Stroke[] = [
+  {
+    d: 'M-66 -41Q-30 -54 0 -26Q31 -54 66 -41V39Q24 31 0 55Q-25 31 -66 39ZM0 -26V55',
+  },
+  { d: 'M-66 -32L-72 -29V49Q-39 41 0 62Q39 41 72 49V-29L66 -32' },
+  {
+    d: 'M-53 -23L-17 -12M-53 -10L-27 -3M-53 5L-15 16M-53 18L-21 25M18 -11L53 -22M27 -1L53 -8M17 16L53 6M22 26L53 19',
+    role: 'ambient',
+  },
+]
+
+const FISH: Stroke[] = [
+  {
+    d: 'M-63 1Q-41 -33 -7 -19L4 0L-9 24Q-43 28 -63 1ZM-57 7L-24 6L-51 16M-44 6L-40 11L-35 6',
+  },
+  { d: 'M3 0Q29 -10 46 0L66 -21L62 3L71 22L45 5L4 4', role: 'accent' },
+  { d: 'M11 -16L16 18M23 -19L28 16M36 -13L39 12' },
+]
+
+export const AURA_DRAGON: Stroke[] = [
+  {
+    d: 'M-58 -6L-22 -14L-42 -36L-6 -21L9 -28L24 -14L59 -10L66 4L43 14L16 9L44 29L9 25L-17 11L-41 21L-32 6Z',
+  },
+  {
+    d: 'M-17 -19L-53 -49L-28 -44L-37 -62L5 -25M6 -30L0 -55L22 -20',
+    role: 'accent',
+  },
+  { d: 'M22 0L28 10L34 1L41 10L48 3M5 -12L19 -5L-5 1' },
+  { d: 'M-24 -3L-11 -7M-19 4L-9 0', role: 'ambient' },
+]
+
+export const CONTROL_PHONE: Stroke[] = [
+  {
+    d: 'M-37 -61Q-37 -69 -26 -69H26Q37 -69 37 -61V60Q37 70 27 70H-26Q-37 70 -37 60Z',
+  },
+  {
+    d: 'M-26 -50H26V3H-26ZM-10 -59H10M-22 37H-14M-4 37H4M14 37H22M-22 51H-14M-4 51H4M14 51H22',
+  },
+  { d: circle(0, 19, 8) },
+]
+
+const VASE: Stroke[] = [
+  {
+    d: 'M-18 -61Q0 -53 18 -61L11 -36C9 -19 44 -18 37 19L22 57Q0 65 -22 57L-37 19C-44 -18 -9 -19 -11 -36Z',
+  },
+  { d: 'M-18 -61Q0 -70 18 -61M-13 -36Q0 -30 13 -36M-24 51Q0 58 24 51' },
+  { d: 'M-36 1Q0 22 36 1M-33 23Q0 44 33 23M-12 15L0 28L12 15', role: 'accent' },
+  { d: 'M19 -12L27 -2M24 33L18 45', role: 'ambient' },
+]
+
+export const YORKNEW_ABILITY_DRAWINGS = {
   'eleven-black-children': [
-    ...moved(
-      [...TOCINO_ROBE_OUTLINE, ...FAR_ROBE_HATCH],
-      'translate(92 66) scale(0.3) translate(-80 -100)',
-    ),
-    ...moved(
-      [...TOCINO_ROBE_OUTLINE, ...FAR_ROBE_HATCH],
-      'translate(120 102) scale(0.42) translate(-80 -100)',
-    ),
-    ...moved(
-      [...TOCINO_ROBE, ...TOCINO_SWORD],
-      'translate(56 112) scale(-0.6 0.6) translate(-80 -100)',
-    ),
-    shadow(56, 170, 34),
+    ...moved(ROBE.slice(0, 2), 'translate(33 59) rotate(-17) scale(.5)'),
+    ...moved(ROBE.slice(0, 2), 'translate(127 56) rotate(12) scale(.5)'),
+    ...moved(ROBE, 'translate(82 126) scale(.93)'),
+    {
+      d: 'M42 145L18 120L25 113L50 132ZM115 137L139 109L148 118L122 146Z',
+      role: 'accent',
+    },
+    { d: 'M7 162L29 147M14 181L48 150M133 143L154 170', role: 'ambient' },
   ],
-  // Baise's lipstick standing open, and beside it a pair of lips in tint as
-  // the sign of her kiss: the kiss puts the one who receives it under her
-  // orders, as she shows on a thug in episode 39 and on Squala in chapter 68.
-  // No face.
   'instant-lover': [
-    ...moved(softened(LIPSTICK), 'translate(-26 4)'),
-    ...KISS,
+    ...moved(LIPS, 'translate(84 62) rotate(-19) scale(1.2)'),
     {
-      d: 'M94 82 l-6 -6 M116 76 v-8 M138 82 l6 -6 M94 118 l-6 6 M138 118 l6 6',
+      d: 'M16 158L52 104L81 125L44 180ZM49 109L56 94L91 117L80 132M65 99L81 75L112 73L88 115',
+    },
+    { d: 'M25 154L51 117M55 160L68 139' },
+    {
+      d: 'M19 48L7 32M32 43L28 21M104 136Q140 113 140 74M121 140L147 114',
       role: 'ambient',
     },
-    shadow(54, 168, 26),
   ],
-  // Neon's pen over her stack of sheets, and on it the little winged ghost
-  // her aura makes, its wings in tint, guiding her hand as she writes the
-  // fortunes, episode 41 / chapter 71. Her lines of writing are open
-  // strokes, never words. No face on the ghost.
+  'great-hiker': [
+    { d: 'M22 93L13 48L44 39L52 83M20 61L46 52M21 92L68 78L98 94L49 113Z' },
+    { d: 'M24 96L20 154M49 113L47 174M96 95L103 136M69 108L70 143' },
+    {
+      d: 'M45 95Q25 76 63 48L58 65Q84 47 76 17Q113 37 95 63L118 44Q121 81 83 92Q93 78 80 70L66 91',
+      role: 'accent',
+    },
+    { d: 'M72 172L90 147L138 79L151 87L101 156ZM90 147L101 156M130 91L143 99' },
+    { d: 'M12 173L35 167M102 178L145 159M128 46L139 29', role: 'ambient' },
+  ],
+  'dowsing-chain': [
+    ...moved(PENDANT_LINKS, 'translate(48 22) rotate(-28) scale(1.16)'),
+    { d: circle(114, 137, 32), role: 'accent' },
+    { d: 'M90 137Q90 121 106 115M99 103L108 99' },
+    {
+      d: 'M122 154L135 141M114 159L136 150M14 104Q24 153 75 168M24 97Q36 133 69 147M47 176L84 184',
+      role: 'ambient',
+    },
+  ],
   'lovely-ghostwriter': [
-    ...NEON_SHEETS,
-    ...softened(NEON_PEN),
     {
-      d: 'M66 60 C62 40 68 24 80 24 C92 24 98 40 94 58 C90 54 88 62 84 59 C80 55 78 64 74 60 C70 56 68 64 66 60 Z',
+      d: 'M12 92L70 73L148 132L72 179ZM14 100L72 187L148 141M32 106L57 98M64 147L84 135L80 147L114 128',
     },
     {
-      d: 'M66 40 C58 32 50 34 48 40 C54 42 60 44 65 46 M95 38 C104 30 112 32 112 38 C106 41 100 43 95 45',
+      d: 'M67 124L72 90L123 20Q143 11 144 32L94 106ZM72 90L94 106M81 79L102 94M68 123L83 101',
       role: 'accent',
     },
+    { d: 'M95 77L125 36L132 42L111 72' },
     {
-      d: 'M50 132 l28 -7.4 M54 136 l28 -7.4 M58 139 l20 -5.3 M74 146 l26 -6.9 M78 150 l26 -6.9 M82 153 l16 -4.2',
+      d: 'M58 123C4 71 30 21 68 27Q94 29 82 51Q64 68 62 45M47 90Q22 57 49 41M110 109L143 98',
       role: 'ambient',
     },
-    shadow(84, 184, 58),
   ],
-  // Blinky, the vacuum cleaner Shizuku conjures: its canister in 3/4 with
-  // its side hatched, its eyes and mouth drawn on the front as a symbol in
-  // tint, the hose curling to the nozzle on the floor and the air drawn in
-  // by it. She cleans up the auction hall with it in episode 43 / chapter
-  // 73. The canister's shape is not checked against a frame.
-  'blinky': [
-    ...BLINKY_CANISTER,
+  'double-machine-gun': [
     {
-      d: `${circle(50, 106, 8)} ${circle(52, 107, 3)} ${circle(78, 106, 8)} ${circle(80, 107, 3)} M40 126 C52 136 76 136 88 126 C80 144 48 144 40 126 Z`,
+      d: 'M43 177L39 142L16 110Q13 98 24 103L42 117L26 63Q27 52 38 59L57 101L51 41Q57 30 65 40L74 96L82 39Q89 29 96 42L92 101L114 58Q125 52 126 65L111 125L103 147L105 174',
+    },
+    { d: 'M48 124Q66 120 77 146M57 110Q76 101 98 113' },
+    {
+      d: 'M10 44L24 48L16 28L37 46M41 24L52 29L49 10L64 25M83 25L97 9L95 27L108 21M118 43L143 26L134 49L151 47',
       role: 'accent',
     },
-    ...BLINKY_HOSE,
-    shadow(70, 164, 46),
+    {
+      d: 'M11 70L19 85M138 65L121 110M144 86L127 127M59 165L68 157',
+      role: 'ambient',
+    },
   ],
-  // The chain wound round and round Uvogin's bearskin vest, its links drawn
-  // and its hook in tint: Kurapika's Chain Jail binds him and drags him off,
-  // episode 44 / chapter 77. No head and no face.
+  'blinky': [
+    {
+      d: 'M38 81 C15 53 53 25 95 35 C123 42 131 66 124 88 L112 125 Q107 142 86 144 L78 142',
+    },
+    { d: 'M44 56 Q69 31 102 49 M115 94 L104 122 Q100 133 90 133' },
+    {
+      d: 'M115 45 C155 12 168 67 135 95 L118 108 M123 58 C149 39 149 65 134 76 L126 84',
+    },
+    { d: 'M36 80 Q50 72 64 77 C106 91 89 152 52 158 C19 164 -7 99 36 80Z' },
+    {
+      d: 'M22 107 L31 119 L34 100 L45 110 L51 91 L59 102 L69 87 M39 150 L38 138 L51 144 L52 127 L67 133 L64 116 L81 115',
+      role: 'accent',
+    },
+    {
+      d: 'M59 66 a14 14 0 1 1 28 0 a14 14 0 1 1 -28 0 M65 67 a4 4 0 1 1 8 0 a4 4 0 1 1 -8 0',
+    },
+    { d: 'M34 77 C22 60 44 48 51 66 L52 74 M36 70 L36 71' },
+    {
+      d: 'M7 155 L32 125 M22 171 L42 151 M7 136 L16 126 M96 89 l7 -5 M96 97 l8 -5 M96 105 l7 -5',
+      role: 'ambient',
+    },
+    { d: 'M12 173 l10 -2 -5 10 -8 -2Z M29 165 l3 -2' },
+  ],
+  'big-bang-impact': [
+    ...moved(CLOSED_FIST, 'translate(88 72) rotate(-156) scale(1.16)'),
+    {
+      d: 'M10 119L51 121L26 98L71 120L101 105L96 124L154 113L115 136L130 153L86 144L54 161L60 140Z',
+      role: 'accent',
+    },
+    {
+      d: 'M10 144L40 150L27 170L54 168L69 186M136 132L150 148L142 174L112 161',
+    },
+    { d: 'M10 28L43 87M22 18L41 58M147 57L131 96', role: 'ambient' },
+  ],
   'chain-jail': [
-    ...softened(UVOGIN_VEST),
     {
-      d: 'M24 62 A5 3 25.3 1 0 33 66.3 A5 3 25.3 1 0 24 62 M36.7 67.9 A5 3 21.6 1 0 46 71.6 A5 3 21.6 1 0 36.7 67.9 M49.8 72.9 A5 3 17.7 1 0 59.3 75.9 A5 3 17.7 1 0 49.8 72.9 M63.2 77 A5 3 13.6 1 0 72.9 79.4 A5 3 13.6 1 0 63.2 77 M76.8 80.2 A5 3 9.1 1 0 86.7 81.8 A5 3 9.1 1 0 76.8 80.2 M90.7 82.2 A5 3 4.2 1 0 100.6 83 A5 3 4.2 1 0 90.7 82.2 M104.6 83.1 A5 3 -1.1 1 0 114.6 82.9 A5 3 -1.1 1 0 104.6 83.1 M118.6 82.6 A5 3 -6.9 1 0 128.5 81.4 A5 3 -6.9 1 0 118.6 82.6',
+      d: 'M46 36L29 60L32 154L68 175L116 151L125 65L100 36M48 31L74 59L99 31M75 60L74 81',
     },
+    ...moved(PENDANT_LINKS, 'translate(12 80) rotate(-78) scale(1.6)'),
+    ...moved(PENDANT_LINKS, 'translate(149 99) rotate(67) scale(1.54)'),
     {
-      d: 'M24 92 A5 3 25.3 1 0 33 96.3 A5 3 25.3 1 0 24 92 M36.7 97.9 A5 3 21.6 1 0 46 101.6 A5 3 21.6 1 0 36.7 97.9 M49.8 102.9 A5 3 17.7 1 0 59.3 105.9 A5 3 17.7 1 0 49.8 102.9 M63.2 107 A5 3 13.6 1 0 72.9 109.4 A5 3 13.6 1 0 63.2 107 M76.8 110.2 A5 3 9.1 1 0 86.7 111.8 A5 3 9.1 1 0 76.8 110.2 M90.7 112.2 A5 3 4.2 1 0 100.6 113 A5 3 4.2 1 0 90.7 112.2 M104.6 113.1 A5 3 -1.1 1 0 114.6 112.9 A5 3 -1.1 1 0 104.6 113.1 M118.6 112.6 A5 3 -6.9 1 0 128.5 111.4 A5 3 -6.9 1 0 118.6 112.6',
+      d: 'M20 128Q0 142 12 165Q38 190 51 149L30 163L21 151L31 141Z',
+      role: 'accent',
     },
-    {
-      d: 'M24 122 A5 3 25.3 1 0 33 126.3 A5 3 25.3 1 0 24 122 M36.7 127.9 A5 3 21.6 1 0 46.1 131.6 A5 3 21.6 1 0 36.7 127.9 M49.8 132.9 A5 3 17.8 1 0 59.3 136 A5 3 17.8 1 0 49.8 132.9 M63.2 137.1 A5 3 13.7 1 0 72.9 139.4 A5 3 13.7 1 0 63.2 137.1 M76.8 140.2 A5 3 9.1 1 0 86.7 141.8 A5 3 9.1 1 0 76.8 140.2 M90.6 142.3 A5 3 4.1 1 0 100.6 143 A5 3 4.1 1 0 90.6 142.3 M104.6 143.1 A5 3 -1.5 1 0 114.6 142.8 A5 3 -1.5 1 0 104.6 143.1 M118.6 142.5 A5 3 -7.9 1 0 128.5 141.1 A5 3 -7.9 1 0 118.6 142.5',
-    },
-    {
-      d: 'M30 64.9 L39.9 69.2 M42.8 70.3 L53 74 M56.1 75 L66.4 77.9 M69.6 78.6 L80.2 80.8 M83.3 81.3 L94.1 82.6 M97.2 82.8 L108 83.1 M111.2 83 L122 82.3 M30 94.9 L39.9 99.2 M42.8 100.3 L53 104 M56.1 105 L66.4 107.9 M69.6 108.6 L80.2 110.8 M83.3 111.3 L94.1 112.6 M97.2 112.8 L108 113.1 M111.2 113 L122 112.3 M30 124.9 L39.9 129.2 M42.8 130.3 L53 134 M56.1 135 L66.4 137.9 M69.6 138.7 L80.1 140.8 M83.3 141.3 L94 142.6 M97.2 142.8 L108 143.1 M111.2 143 L122 142.1 M128.5 141.1 L136 144',
-      role: 'soft',
-    },
-    ...moved(CHAIN_JAIL_HOOK, 'translate(138 146)'),
+    { d: 'M8 62L17 71M140 123L153 142M140 57L154 41', role: 'ambient' },
   ],
-  // A scarlet eye as a symbol in tint, over Chain Jail's hook hanging from
-  // its ring and bristling with open lines of aura: Kurapika's eyes turn
-  // scarlet and every type of Nen is his at full strength while Chain Jail
-  // holds Uvogin, episode 47 / chapter 83. Only the chain that scene shows.
-  // No hand and no face.
+  'fun-fun-cloth': [
+    {
+      d: 'M9 51Q48 62 69 16Q98 48 148 34Q129 69 145 99Q81 85 48 114Q37 80 9 51Z',
+      role: 'accent',
+    },
+    { d: 'M24 59Q60 69 70 36M71 38Q96 57 132 48M61 79L88 62L112 78' },
+    {
+      d: 'M88 144L103 126L102 111L116 121L136 110L128 132Q163 168 120 176Q75 183 88 144ZM104 130L128 134M116 139L103 151',
+    },
+    { d: 'M24 120Q43 160 75 159M18 135L48 170M59 118L79 143', role: 'ambient' },
+  ],
   'emperor-time': [
     {
-      d: `M56 26 Q80 6 104 26 Q80 46 56 26 Z ${circle(80, 26, 7)}`,
-      role: 'accent',
+      d: 'M9 97Q65 26 150 84Q85 159 9 97ZM17 76Q66 35 128 62M39 126Q82 145 119 117',
     },
-    ...moved(
-      [
-        ...CHAIN_RING,
-        ...CHAIN_LINKS,
-        ...moved(softened(CHAIN_JAIL_HOOK), 'translate(93.5 136)'),
-      ],
-      'translate(74 58) scale(0.9) translate(-80 -40)',
-    ),
+    { d: 'M48 69A35 35 0 1 0 109 67M57 65A27 27 0 1 0 100 65', role: 'accent' },
+    { d: circle(79, 87, 11) },
+    { d: circle(68, 76, 6) },
     {
-      d: 'M56 76 l-12 -6 M52 108 h-14 M58 140 l-12 6 M108 76 l12 -6 M114 108 h14 M116 140 l12 6',
+      d: 'M17 53L8 36M45 37L41 18M78 32V9M118 38L132 14M138 51L154 41M28 140L13 159M60 151L54 179M110 141L126 168M134 125L152 139',
       role: 'ambient',
     },
   ],
-  // Bandit's Secret standing half open, its spine to the reader in tint and
-  // the front cover turned towards them, the page block's top and the far
-  // cover hatched: Chrollo holds it as his Indoor Fish devour an assassin,
-  // episode 51 / chapter 97. Nothing on the cover.
-  'skill-hunter': [...BANDITS_SECRET, shadow(80, 184, 52)],
-  // A chair in 3/4 wrapped in flames in tint, its far side hatched, and
-  // beside it Basho's brush lying on a blank strip of paper: the haiku he
-  // writes makes the chair he punches catch fire, episode 40 / chapter 68.
-  // No words on the strip.
-  'great-hiker': [
-    { d: 'M30 112 L60 98 L106 104 L80 120 Z' },
-    { d: 'M30 112 V118 L80 126 V120 M80 126 L106 110 V104' },
-    { d: 'M32 118 V158 M78 126 V166 M104 110 V150 M60 104 V112', role: 'soft' },
-    {
-      d: 'M60 98 V40 M106 104 V46 M60 40 L106 46 M60 52 L106 58 M60 64 L106 70',
-    },
-    { d: 'M92 122 l8 -6 M92 136 l8 -6 M92 150 l8 -6', role: 'ambient' },
-    {
-      d: 'M36 112 C28 96 38 86 34 72 C46 80 48 92 46 104 M72 120 C66 100 80 92 74 76 C88 86 90 100 86 116 M56 64 C48 48 58 40 52 24 C66 34 68 48 64 62 M100 70 C108 54 100 42 106 28 C118 42 116 56 106 74',
-      role: 'accent',
-    },
-    { d: 'M108 168 L140 154 L152 160 L120 174 Z', role: 'soft' },
-    ...moved(
-      softened(BASHO_BRUSH),
-      'translate(128 160) rotate(-67) scale(0.42) translate(-77 -94)',
-    ),
-    shadow(68, 176, 46),
-  ],
-  // The Dowsing Chain hanging from its ring, its ball weight in tint
-  // between the open arcs of its swing: Kurapika swings it before each
-  // applicant and it sways for the liar, episode 40 / chapter 68. No hand.
-  'dowsing-chain': [
-    ...DOWSING_CHAIN,
-    { d: 'M58 148 Q66 152 76 152 M114 147 Q122 145 130 140', role: 'ambient' },
-    shadow(92, 184, 22),
-  ],
-  // Franklin's two hands seen from the side, pointing ahead with their
-  // fingers spread, the tips hanging below on small chains in tint and
-  // bullets of aura streaking on from the cut ends, the far hand hatched:
-  // he massacres the auction hall, episode 43 / chapter 73. No face.
-  'double-machine-gun': [
-    ...moved(
-      [
-        ...softened(MACHINE_GUN_HAND),
-        { d: 'M-34 -2 l8 -8 M-22 6 l8 -8 M-10 12 l8 -8', role: 'ambient' },
-      ],
-      'translate(80 50) scale(0.72)',
-    ),
-    ...moved(MACHINE_GUN_HAND, 'translate(52 122)'),
-  ],
-  // Uvogin's right fist driven down into the ground, seen from the front:
-  // the curled fingers with the thumb across them and the knuckles in tint,
-  // the crater it blasts open around it with the far wall hatched and lines
-  // of the blast flying off: Big Bang Impact, episode 44 / chapter 76.
-  'big-bang-impact': BIG_BANG_IMPACT,
-  // Owl's knotted bundle shrunk small on an open palm, the two ends of its
-  // knot in tint: he holds the tiny cloth with Nobunaga shrunk inside,
-  // episode 45 / chapter 77. No face.
-  'fun-fun-cloth': [
-    ...moved(OWL_BUNDLE, 'translate(90 139) scale(0.5) translate(-80 -150)'),
-    {
-      d: 'M6 128 C24 130 38 132 48 134 C46 124 48 114 54 110 C58 108 62 112 60 118 C58 126 58 132 62 138 C80 142 104 142 120 138 C128 130 132 118 138 110 C142 104 150 106 148 114 C144 128 136 144 122 152 C100 164 50 166 6 158',
-    },
-    {
-      d: 'M124 142 C130 134 136 126 142 118 M64 150 C80 154 100 154 112 150',
-      role: 'soft',
-    },
-    { d: 'M30 156 l6 -6 M48 158 l6 -6 M66 160 l6 -6', role: 'ambient' },
-  ],
-  // Kurapika's forearm with the Holy Chain draped over it, its links drawn
-  // and the cross pendant in 3/4 hanging below in tint, the underside of
-  // the arm hatched: the chain heals the arm Uvogin broke, episode 47 /
-  // chapter 84. No hand and no face.
   'holy-chain': [
+    ...moved(PENDANT_LINKS, 'translate(128 12) rotate(28)'),
     {
-      d: 'M4 86 C30 80 60 84 90 90 C116 96 140 96 156 94 M4 130 C30 132 56 128 84 122 C110 118 136 118 156 118',
-    },
-    { d: 'M30 96 C46 98 58 102 70 108', role: 'soft' },
-    {
-      d: 'M24 122 l6 -6 M44 121 l6 -6 M108 120 l6 -6 M128 121 l6 -6',
-      role: 'ambient',
-    },
-    {
-      d: 'M28 104 A4.5 2.6 -13.3 1 0 36.8 101.9 A4.5 2.6 -13.3 1 0 28 104 M39.7 101.3 A4.5 2.6 -10.7 1 0 48.6 99.6 A4.5 2.6 -10.7 1 0 39.7 101.3 M51.5 99.2 A4.5 2.6 -6.5 1 0 60.4 98.1 A4.5 2.6 -6.5 1 0 51.5 99.2 M63.5 98 A4.5 2.6 1.8 1 0 72.4 98.3 A4.5 2.6 1.8 1 0 63.5 98 M75.4 98.8 A4.4 2.6 27.8 1 0 83.2 102.9 A4.4 2.6 27.8 1 0 75.4 98.8 M84 104 A4.5 2.6 66.3 1 0 87.6 112.2 A4.5 2.6 66.3 1 0 84 104 M88.6 115.1 A4.5 2.6 75.8 1 0 90.8 123.8 A4.5 2.6 75.8 1 0 88.6 115.1 M91.3 126.8 A4.5 2.6 85.6 1 0 92 135.7 A4.5 2.6 85.6 1 0 91.3 126.8',
-    },
-    {
-      d: 'M33.8 102.6 L42.7 100.7 M45.5 100.2 L54.5 98.7 M57.4 98.4 L66.5 97.9 M69.4 98 L78.3 99.6 M81 100 L86 108 M86.5 109.4 L89.5 118 M90.2 120.8 L91.6 129.8 M92 134 V142',
-      role: 'soft',
-    },
-    {
-      d: 'M88 142 H96 V152 H106 V160 H96 V180 H88 V160 H78 V152 H88 Z',
+      d: 'M77 76L97 86L85 108L111 122L99 143L74 129L52 170L32 159L54 118L30 105L41 85L66 98Z',
       role: 'accent',
     },
+    { d: 'M97 86L100 94L92 105M111 122L114 130L101 150L77 137L55 176L34 166' },
     {
-      d: 'M96 142 L100 139 V149 H110 V157 L106 160 M100 149 L96 152 M96 180 L100 177 V160',
-      role: 'soft',
+      d: 'M14 70L33 79M25 35L58 72M61 23L69 57M111 161L132 178M123 149L146 154',
+      role: 'ambient',
     },
   ],
-  // A heart with the Judgment Chain coiled round it, its links drawn and
-  // the blade at its end in tint, poised and not yet piercing, the far side
-  // of the heart hatched: Kurapika wraps it round Uvogin's heart, episode
-  // 47 / chapter 84.
   'judgment-chain': [
     {
-      d: 'M80 150 C40 118 30 96 36 78 C42 58 68 56 80 76 C92 56 118 58 124 78 C130 96 120 118 80 150 Z',
+      d: 'M78 174C61 146 5 125 15 83Q28 43 73 79Q98 52 121 74C160 107 97 155 78 174Z',
     },
-    { d: 'M46 80 C50 70 60 68 66 74', role: 'soft' },
-    { d: 'M108 82 l8 -6 M112 98 l8 -6 M106 114 l8 -6', role: 'ambient' },
+    ...moved(PENDANT_LINKS, 'translate(136 16) rotate(38)'),
     {
-      d: 'M34 104 A4.7 2.8 53.8 1 0 39.6 111.7 A4.7 2.8 53.8 1 0 34 104 M42.2 114.1 A4.7 2.8 34.4 1 0 50 119.4 A4.7 2.8 34.4 1 0 42.2 114.1 M53.1 121 A4.8 2.8 19.6 1 0 62.1 124.2 A4.8 2.8 19.6 1 0 53.1 121 M65.4 125 A4.7 2.8 8 1 0 74.8 126.3 A4.7 2.8 8 1 0 65.4 125 M78.3 126.5 A4.7 2.8 -2.5 1 0 87.8 126.1 A4.7 2.8 -2.5 1 0 78.3 126.5 M91.3 125.6 A4.7 2.8 -13.3 1 0 100.5 123.4 A4.7 2.8 -13.3 1 0 91.3 125.6 M103.8 122.3 A4.7 2.8 -26.2 1 0 112.4 118.1 A4.7 2.8 -26.2 1 0 103.8 122.3 M115.3 116.1 A4.7 2.8 -43 1 0 122.2 109.7 A4.7 2.8 -43 1 0 115.3 116.1',
+      d: 'M82 84L105 100L78 111L46 144L60 104ZM60 104L78 111M82 84L73 106',
+      role: 'accent',
     },
-    {
-      d: 'M37.5 109.2 L44.7 116.1 M47.2 117.8 L56.1 122.2 M58.9 123.3 L68.6 125.6 M71.7 126 L81.6 126.5 M84.6 126.4 L94.5 125 M97.4 124.3 L106.8 121 M109.5 119.7 L117.8 114.1 M122.2 109.7 L130 98',
-      role: 'soft',
-    },
-    { d: 'M130 98 L140 70 L144 92 L134 102 Z', role: 'accent' },
-    { d: 'M137 84 L135 96', role: 'soft' },
+    { d: 'M90 73Q83 51 68 45L47 52L57 66M66 45L70 25L85 32L81 52' },
+    { d: 'M111 122L121 107M100 141L121 119M19 134L40 156', role: 'ambient' },
   ],
-  // Two bony fish, all skull, spine and ribs and no eyes, swimming in the
-  // corner of a closed room, the walls and floor in faint lines and the
-  // nearer fish's spine in tint: Chrollo's Indoor Fish feed on an assassin
-  // in a sealed room, episode 51 / chapter 97.
+  'skill-hunter': [
+    ...moved(OPEN_BOOK, 'translate(80 126) scale(.95)'),
+    ...moved(FISH, 'translate(72 53) rotate(-18) scale(.89)'),
+    { d: 'M13 36Q49 12 92 19M112 70L145 57', role: 'ambient' },
+  ],
   'indoor-fish': [
-    {
-      d: 'M30 16 V160 M30 160 H156 M30 160 L6 184 M30 16 H156 M30 16 L6 4',
-      role: 'ambient',
-    },
-    ...moved(BONE_FISH, 'translate(8 20)'),
-    ...moved(
-      softened(BONE_FISH),
-      'translate(86 60) scale(-0.6 0.6) translate(-88 -108)',
-    ),
+    ...moved(FISH, 'translate(80 122) rotate(22) scale(1.04)'),
+    ...moved(softened(FISH), 'translate(90 56) rotate(-15) scale(-.75 .75)'),
+    { d: 'M6 130Q39 180 104 172M12 63L37 52M115 84L154 76', role: 'ambient' },
   ],
-  // Zeno's aura dragon thrown as a straight shot, the head in 3/4 with its
-  // horns in tint and jaws open, no eye, the body trailing behind it in a
-  // straight line: Dragon Head, which he hurls at Chrollo, episode 52 /
-  // chapter 99.
-  'dragon-head': DRAGON_HEAD,
-  // The same dragon's head at the end of a body that bends back to Zeno's
-  // outstretched hand, the jaws in tint: Dragon Lance keeps the dragon
-  // joined to him and steers it with his hand until it grips Chrollo,
-  // episode 52 / chapter 99. No face.
+  'dragon-head': [
+    ...moved(AURA_DRAGON, 'translate(78 82) rotate(-12)'),
+    {
+      d: 'M48 109Q4 129 25 176Q29 137 79 120L94 105M44 125L57 131M34 135L41 140',
+    },
+    { d: 'M65 141L51 164L104 131L88 154L137 123', role: 'ambient' },
+  ],
   'dragon-lance': [
-    ...moved(
-      [
-        DRAGON_SKULL,
-        { ...DRAGON_JAWS, role: 'accent' },
-        { ...DRAGON_HORNS, role: 'soft' },
-        DRAGON_CHEEK,
-      ],
-      'translate(116 100) rotate(40) scale(1.3)',
-    ),
+    ...moved(AURA_DRAGON, 'translate(101 53) rotate(-12) scale(.74)'),
     {
-      d: 'M40 130 C30 70 64 28 92 40 C102 46 106 58 104 73 M54 136 C46 86 70 56 86 60 C92 64 94 80 94 98',
+      d: 'M64 54C-22 60 0 170 142 163C47 142 31 96 87 76M53 62L64 80M35 79L48 94M30 106L49 109M44 132L57 124M69 146L75 138',
     },
     {
-      d: 'M8 196 L34 150 C32 142 34 136 40 130 M26 200 L50 158 C54 150 56 142 54 136 M40 146 L46 134 M46 151 L51 139',
-      role: 'soft',
-    },
-    {
-      d: 'M30 100 C30 76 46 50 70 38 M70 94 C76 80 84 72 94 72',
+      d: 'M58 39Q9 45 4 83M8 130Q29 173 121 182M81 94L134 79',
       role: 'ambient',
     },
   ],
-  // Shalnark's demon-shaped phone in 3/4, a horned head on top with a bat's
-  // wings in tint, the blank screen and keys on the front and its side
-  // hatched, with the open arcs of the control it gives him: he steers a
-  // Mafia man through it in chapter 98 and the auctioneer in episode 53. No
-  // antenna, whose shape
-  // the wiki cites only from chapter 227.
-  'black-voice': [...SHALNARK_PHONE, BLACK_VOICE_ARCS, shadow(74, 176, 40)],
-  // Kortopi's vase on the floor with a left hand resting on its mouth, and
-  // its copy in tint standing on an open right hand: he touches an object
-  // with his left hand and conjures the copy with his right, as with the
-  // porcelain vase at the auction, episode 53 / chapter 100. No face.
+  'black-voice': [
+    ...moved(CONTROL_PHONE, 'translate(78 108) rotate(16)'),
+    {
+      d: 'M114 52L135 22L141 27L121 60M57 78Q70 58 79 76Q97 66 98 85L72 97Z',
+      role: 'accent',
+    },
+    {
+      d: 'M105 16Q79 10 69 37M96 25L82 36M127 86Q149 95 143 119M131 73Q166 89 152 134',
+      role: 'ambient',
+    },
+  ],
   'gallery-fake': [
-    ...KORTOPI_VASE,
-    ...moved(
-      KORTOPI_VASE.map((stroke) => ({ ...stroke, role: 'accent' as const })),
-      'translate(64 -12)',
-    ),
+    ...moved(VASE, 'translate(43 119) rotate(-8) scale(.94)'),
+    ...moved(softened(VASE), 'translate(116 79) rotate(8) scale(.9)'),
     {
-      d: 'M30 100 C42 106 54 106 66 100 M94 88 C106 94 118 94 130 88',
-      role: 'soft',
-    },
-    {
-      d: 'M4 34 L24 52 C26 58 30 63 34 66 C35 70 40 70 41 66 C42 70 47 70 48 65 C49 69 54 69 55 64 C56 68 61 67 62 62 C62 54 56 46 50 42 L22 14',
-    },
-    {
-      d: 'M41 66 L40 56 M48 65 L47 54 M55 64 L53 52 M26 54 C22 60 24 66 30 68',
-      role: 'soft',
-    },
-    {
-      d: 'M152 192 L132 156 M134 198 L116 162 M116 162 C104 156 96 148 100 140 H128 C132 144 134 150 132 156 M100 140 C95 136 97 131 102 133',
-    },
-    {
-      d: 'M58 116 l6 -4 M58 132 l6 -4 M122 104 l6 -4 M122 120 l6 -4',
+      d: 'M13 39L35 52M46 15L50 40M100 157L96 182M123 151L144 171',
       role: 'ambient',
     },
-    { d: 'M4 150 H92', role: 'ambient' },
-    shadow(48, 158, 26),
   ],
-  // Pakunoda's six-shot revolver from the side in 3/4, the cylinder's face
-  // turned to the reader with its chambers, the grip's far side hatched,
-  // and a conjured bullet in tint leaving the muzzle: Memory Bomb shoots
-  // Squala's memories into Nobunaga, episode 56 / chapter 112.
   'memory-bomb': [
-    ...PAKUNODA_REVOLVER,
-    ...MEMORY_BOMB_SHOT,
-    shadow(80, 172, 50),
+    {
+      d: 'M10 106L47 80L64 83L102 54L120 79L76 112L60 134L50 129L21 150ZM49 83L75 112M62 88L91 66M18 107L35 131',
+    },
+    { d: 'M52 130Q94 153 100 95M80 113L77 124' },
+    {
+      d: 'M110 39L130 23Q155 10 151 37L129 61ZM119 33L137 53M107 38L129 65',
+      role: 'accent',
+    },
+    {
+      d: 'M71 25L97 38M95 9L105 27M128 76L151 89M100 143L142 109M81 174L113 146',
+      role: 'ambient',
+    },
   ],
-}
-
-/** The Yorknew City abilities whose drawing changes with a reveal. */
+} satisfies Drawings
 export const yorknewAbilitiesRedrawn: Redrawings = {
+  // The empty robes and swords only appear after the ambush.
   'eleven-black-children': [
-    // The same robes fallen empty on the floor, hood and all, and their
-    // swords lying beside them, the front guard still in tint: Kurapika
-    // makes Tocino call off his figures, and their suits and swords drop to
-    // the floor, masses of aura, episode 40 / chapter 68.
     {
       episode: 40,
       chapter: 68,
       value: [
-        ...moved(
-          TOCINO_ROBE_OUTLINE,
-          'translate(118 138) rotate(6) scale(0.42 0.2) translate(-80 -100)',
-        ),
-        ...moved(
-          softened(TOCINO_SWORD),
-          'translate(14 160) rotate(60) scale(0.5) translate(-120 -108)',
-        ),
-        ...moved(
-          TOCINO_ROBE,
-          'translate(64 150) rotate(-4) scale(0.62 0.26) translate(-80 -100)',
-        ),
-        ...moved(
-          TOCINO_SWORD,
-          'translate(88 178) rotate(66) scale(0.7) translate(-120 -108)',
-        ),
-        { d: 'M4 184 H156', role: 'ambient', dashed: true },
+        ...moved(ROBE, 'translate(103 88) rotate(12) scale(.89 .33)'),
+        ...moved(ROBE, 'translate(51 136) rotate(-18) scale(.85 .38)'),
+        { d: 'M31 172L88 128L147 112L98 143Z' },
+        { d: 'M77 117L107 154M18 167L48 184', role: 'accent' },
+        { d: 'M18 167L6 179L26 188L38 180' },
+        { d: 'M13 109L45 102M42 55L70 68M96 167L150 153', role: 'ambient' },
       ],
     },
   ],

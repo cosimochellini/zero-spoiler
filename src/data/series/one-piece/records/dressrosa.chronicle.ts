@@ -5,8 +5,10 @@ import {
   OFF_TO_MEET,
   ONE_SHOT,
   PALACE_SHOT,
+  PH_CAGE,
   SNOW_WOMAN,
   STONE_GIANT,
+  THE_ASSASSIN,
   TOYS_HUMAN,
 } from './east-blue.chronicle'
 import { CHEST_SMILE, THE_DIE } from './summit-war.chronicle'
@@ -30,19 +32,6 @@ const LEFT_NO_SWORDS = {
     body: {
       it: 'In spalla a [[roronoa-zoro|Zoro]] per le vie di Acacia, Wicca rinuncia alla destra e alla sinistra e gli spiega che la sinistra è il lato dove non porta le spade. Intanto lo informa: a dare l’assalto alla sua nave è [[jora|Jora]], che disarma gli avversari in modo artistico, e lei ha imparato i nomi, le facce e i poteri di tutti gli ufficiali, soprattutto dei tre che dieci anni fa hanno annientato l’intero esercito di Dressrosa, Trebol, Diamante e Pica. Zoro non riesce a credere all’età che dice di avere. Poi li raggiungono [[sanji|Sanji]] e [[kinemon|Kin’emon]], e [[viola|Violet]] rivela che la nave è stata dirottata verso Green Bit.',
       en: 'Riding with [[roronoa-zoro|Zoro]] through the streets of Acacia, Wicca gives up on right and left and tells him that left is the side without his swords. On the way she briefs him: the officer attacking his ship is [[jora|Jora]], who disarms her opponents in an artistic way, and she has learned the names, faces and powers of every executive, above all the three who wiped out the whole Dressrosa army ten years ago, Trebol, Diamante and Pica. Zoro cannot believe the age she tells him. Then [[sanji|Sanji]] and [[kinemon|Kin’emon]] catch up with them, and [[viola|Violet]] reveals that the ship has been hijacked and taken toward Green Bit.',
-    },
-  },
-} satisfies Dated<Story>
-
-/** The prisoners in the cage learn who Joker is: Caesar Clown, Monet, Vergo. */
-const PH_CAGE = {
-  episode: 599,
-  chapter: 673,
-  value: {
-    title: { it: 'Il vero nome di Joker', en: 'Joker’s real name' },
-    body: {
-      it: 'Caesar Clown riporta al laboratorio i bambini fuggiti attirandoli con un sacco di caramelle, mentre i suoi prigionieri stanno in gabbia, legati con l’agalmatolite: [[monkey-d-luffy|Rufy]], [[nico-robin|Robin]], [[franky|Franky]], [[trafalgar-law|Law]], [[smoker|Smoker]] e [[tashigi|Tashigi]]. Fuori dalle sbarre ci sono Monet e Vergo, il viceammiraglio che comanda la base G-5. Smoker grida che i Marine chiusi fuori moriranno; a Vergo non importa, e dice a Smoker e Tashigi che, ora che sanno chi è, moriranno qui. Law spiega: Vergo lavora per un mediatore della malavita chiamato Joker, come un tempo Law stesso, e Joker è il capo che ha mandato Monet a sorvegliare Caesar e l’uomo per cui Caesar lavora: il suo vero nome è [[donquixote-doflamingo|Donquijote Do Flamingo]].',
-      en: 'Caesar Clown lures the runaway children back to the laboratory with a sack of candy, while his prisoners sit in a cage, bound in seastone: [[monkey-d-luffy|Luffy]], [[nico-robin|Robin]], [[franky|Franky]], [[trafalgar-law|Law]], [[smoker|Smoker]] and [[tashigi|Tashigi]]. Outside the bars stand Monet and Vergo, the vice admiral who commands the G-5 base. Smoker shouts that the Marines shut outside will die; Vergo does not care, and tells Smoker and Tashigi that, now they know who he is, they will die here. Law explains: Vergo works for an underworld broker called Joker, as Law once did himself, and Joker, the boss who sent Monet to watch Caesar and the man Caesar answers to, is really [[donquixote-doflamingo|Donquixote Doflamingo]].',
     },
   },
 } satisfies Dated<Story>
@@ -654,15 +643,15 @@ export const dressrosaChronicles = {
   'dagama': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: {
           it: 'Trame nella sala d’attesa',
           en: 'Plots in the waiting room',
         },
         body: {
-          it: '[[kelly-funk|Kelly Funk]] accusa Dagama, lo stratega del Regno di Prodence, di allearsi con i più forti del suo blocco e di comprarsi la gente, e il fratello [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama taglia corto: anche loro sono lì per ordine del proprio paese, perché il Frutto Foco Foco darebbe a qualunque nazione il coltello dalla parte del manico nella diplomazia. Indica i volti famigerati intorno a loro, [[suleiman|Suleiman]] il tagliatore di teste, gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], [[bellamy|Bellamy]], [[cavendish|Cavendish]] e Bartolomeo, e chiede se qualcuno creda davvero che non stiano tramando niente. Poi domanda ai fratelli se si siano comprati il posto nello stesso blocco.',
-          en: '[[kelly-funk|Kelly Funk]] accuses Dagama, the tactician of the Prodence Kingdom, of ganging up with the strongest fighters in his block and paying people off, and his brother [[bobby-funk|Bobby]] adds that a fight is a personal matter. Dagama tells them to cut the crap: they are here on their country’s orders too, because the Flame-Flame Fruit would give any nation the upper hand in diplomacy. He points out the notorious faces around them, [[suleiman|Suleiman]] the Beheader, the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], [[bellamy|Bellamy]], [[cavendish|Cavendish]] and Bartolomeo, and asks whether anyone really believes they are not plotting something. Then he asks the brothers whether they bribed their way into the same block.',
+          it: '[[kelly-funk|Kelly Funk]] accusa Dagama, lo stratega del Regno di Prodence, di allearsi con i più forti del suo blocco e di comprarsi la gente, e il fratello [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama taglia corto: anche loro sono lì per ordine del proprio paese, perché il Frutto Foco Foco darebbe a qualunque nazione il coltello dalla parte del manico nella diplomazia. Indica i volti famigerati intorno a loro, [[suleiman|Suleiman]] il tagliatore di teste, gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], [[bellamy|Bellamy]] e Bartolomeo, e chiede se qualcuno creda davvero che non stiano tramando niente. Poi domanda ai fratelli se si siano comprati il posto nello stesso blocco.',
+          en: '[[kelly-funk|Kelly Funk]] accuses Dagama, the tactician of the Prodence Kingdom, of ganging up with the strongest fighters in his block and paying people off, and his brother [[bobby-funk|Bobby]] adds that a fight is a personal matter. Dagama tells them to cut the crap: they are here on their country’s orders too, because the Flame-Flame Fruit would give any nation the upper hand in diplomacy. He points out the notorious faces around them, [[suleiman|Suleiman]] the Beheader, the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], [[bellamy|Bellamy]] and Bartolomeo, and asks whether anyone really believes they are not plotting something. Then he asks the brothers whether they bribed their way into the same block.',
         },
       },
     },
@@ -752,12 +741,12 @@ export const dressrosaChronicles = {
   'abdullah': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: { it: 'Ex cacciatori di taglie', en: 'Former bounty hunters' },
         body: {
-          it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] sta litigando con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] su chi stia tramando per il Frutto Foco Foco, e per dimostrare che lo fanno tutti indica i nomi famigerati presenti. Dopo [[suleiman|Suleiman]] il tagliatore di teste vengono Abdullah e il suo compagno [[jeet|Jeet]]: ex cacciatori di taglie, dice Dagama, che hanno fatto saltare in aria un’istituzione governativa. Poi passa a [[bellamy|Bellamy]], [[cavendish|Cavendish]] e Bartolomeo, e chiede se qualcuno creda davvero che gente simile non stia tramando niente.',
-          en: 'In the colosseum’s waiting room [[dagama|Dagama]] is quarrelling with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] over who is scheming for the Flame-Flame Fruit, and to prove that everyone is, he points out the notorious names in the room. After [[suleiman|Suleiman]] the Beheader come Abdullah and his partner [[jeet|Jeet]]: former bounty hunters, Dagama says, who bombed a government institution. Then he moves on to [[bellamy|Bellamy]], [[cavendish|Cavendish]] and Bartolomeo, and asks whether anyone really believes that people like these are not plotting something.',
+          it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] sta litigando con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] su chi stia tramando per il Frutto Foco Foco, e per dimostrare che lo fanno tutti indica i nomi famigerati presenti. Dopo [[suleiman|Suleiman]] il tagliatore di teste vengono Abdullah e il suo compagno [[jeet|Jeet]]: ex cacciatori di taglie, dice Dagama, che hanno fatto saltare in aria un’istituzione governativa. Poi passa a [[bellamy|Bellamy]] e Bartolomeo, e chiede se qualcuno creda davvero che gente simile non stia tramando niente.',
+          en: 'In the colosseum’s waiting room [[dagama|Dagama]] is quarrelling with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] over who is scheming for the Flame-Flame Fruit, and to prove that everyone is, he points out the notorious names in the room. After [[suleiman|Suleiman]] the Beheader come Abdullah and his partner [[jeet|Jeet]]: former bounty hunters, Dagama says, who bombed a government institution. Then he moves on to [[bellamy|Bellamy]] and Bartolomeo, and asks whether anyone really believes that people like these are not plotting something.',
         },
       },
     },
@@ -795,12 +784,12 @@ export const dressrosaChronicles = {
   'jeet': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: { it: 'Nominati in un fiato', en: 'Named in one breath' },
         body: {
-          it: 'Accusato da [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] di comprarsi gli alleati, [[dagama|Dagama]] ribatte che nella sala d’attesa del colosseo tutti vogliono il Frutto Foco Foco e tutti stanno tramando qualcosa, e passa in rassegna i nomi famigerati presenti. C’è [[suleiman|Suleiman]] il tagliatore di teste, criminale di guerra della battaglia navale di Dias. Ci sono Jeet e il suo compagno [[abdullah|Abdullah]], ex cacciatori di taglie che hanno fatto saltare in aria un’istituzione governativa. E ci sono [[bellamy|Bellamy]], [[cavendish|Cavendish]] e Bartolomeo. È da pazzi, conclude Dagama, pensare che non abbiano un piano.',
-          en: 'Accused by [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] of buying himself allies, [[dagama|Dagama]] retorts that everyone in the colosseum’s waiting room wants the Flame-Flame Fruit and everyone is plotting something, and he runs through the notorious names present. There is [[suleiman|Suleiman]] the Beheader, a war criminal from the Sea Battle of Dias. There are Jeet and his partner [[abdullah|Abdullah]], former bounty hunters who bombed a government institution. And there are [[bellamy|Bellamy]], [[cavendish|Cavendish]] and Bartolomeo. It would be crazy, Dagama concludes, to think they have no plan.',
+          it: 'Accusato da [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] di comprarsi gli alleati, [[dagama|Dagama]] ribatte che nella sala d’attesa del colosseo tutti vogliono il Frutto Foco Foco e tutti stanno tramando qualcosa, e passa in rassegna i nomi famigerati presenti. C’è [[suleiman|Suleiman]] il tagliatore di teste, criminale di guerra della battaglia navale di Dias. Ci sono Jeet e il suo compagno [[abdullah|Abdullah]], ex cacciatori di taglie che hanno fatto saltare in aria un’istituzione governativa. E ci sono [[bellamy|Bellamy]] e Bartolomeo. È da pazzi, conclude Dagama, pensare che non abbiano un piano.',
+          en: 'Accused by [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] of buying himself allies, [[dagama|Dagama]] retorts that everyone in the colosseum’s waiting room wants the Flame-Flame Fruit and everyone is plotting something, and he runs through the notorious names present. There is [[suleiman|Suleiman]] the Beheader, a war criminal from the Sea Battle of Dias. There are Jeet and his partner [[abdullah|Abdullah]], former bounty hunters who bombed a government institution. And there are [[bellamy|Bellamy]] and Bartolomeo. It would be crazy, Dagama concludes, to think they have no plan.',
         },
       },
     },
@@ -2016,17 +2005,7 @@ export const dressrosaChronicles = {
     },
   ],
   'viola': [
-    {
-      episode: 640,
-      chapter: 712,
-      value: {
-        title: { it: 'L’assassina', en: 'The assassin' },
-        body: {
-          it: 'In un magazzino Violet tiene [[sanji|Sanji]] in manette, pestato e sanguinante, e ride della sua debolezza per le donne: è un’assassina della famiglia di [[donquixote-doflamingo|Do Flamingo]] e sapeva fin dall’inizio chi fosse. Con lo sguardo gli entra nella mente e scopre che i Pirati di Cappello di Paglia si sono alleati con [[trafalgar-law|Law]]. Cercando il loro piano trova solo le sue fantasie, e grida disgustata. Sanji le dice che stava pensando a lei: quando gli ha chiesto di uccidere un uomo per lei, le sue lacrime erano vere, e lui non dubita mai delle lacrime di una donna. Violet ne resta colpita.',
-          en: 'In a warehouse Violet has [[sanji|Sanji]] in handcuffs, beaten and bloody, and laughs at his weakness for women: she is an assassin of [[donquixote-doflamingo|Doflamingo]]’s family and knew who he was all along. With her eyes she looks into his mind and learns that the Straw Hats have allied with [[trafalgar-law|Law]]. Searching for their plan, she finds only his fantasies, and screams in disgust. Sanji tells her he was thinking of her: when she asked him to kill a man for her, her tears were real, and he never doubts a woman’s tears. Violet is shaken.',
-        },
-      },
-    },
+    THE_ASSASSIN,
     {
       episode: 643,
       chapter: 713,
@@ -2225,8 +2204,8 @@ export const dressrosaChronicles = {
   ],
   'cavendish': [
     {
-      episode: 633,
-      chapter: 708,
+      episode: 634,
+      chapter: 704,
       value: {
         title: { it: 'Un limite di peso', en: 'A weight limit' },
         body: {

@@ -32,8 +32,8 @@ export const PLACE_DOSSIERS: Record<string, PlaceDossier<HunterVocabulary>> = {
     region: 'islands',
     arc: 'hunter-exam-arc',
     landmark: {
-      it: 'La foresta e le spiagge dell’isola',
-      en: 'The island’s forest and beaches',
+      it: 'Le due metà coperte di foresta, unite da una striscia di terra',
+      en: 'Two forested halves joined by a strip of land',
     },
     log: {
       it: 'La barca lascia gli aspiranti sull’isola a intervalli di due minuti. Hanno una settimana per raccogliere sei punti con le targhette e tornare al luogo dello sbarco.',
@@ -46,8 +46,8 @@ export const PLACE_DOSSIERS: Record<string, PlaceDossier<HunterVocabulary>> = {
     region: 'islands',
     arc: 'hunter-exam-arc',
     landmark: {
-      it: 'Due montagne e la foresta fra l’una e l’altra',
-      en: 'Two mountains with the forest between them',
+      it: 'L’isola a forma di balena, vista dal mare',
+      en: 'The whale-shaped island, seen from the sea',
     },
     log: {
       it: 'Un’isola tranquilla di barche da pesca, con un porto, un paese e alle spalle la foresta dove Gon pesca e gioca. Il giorno in cui parte per l’esame, tutto il paese scende al porto a salutarlo.',
@@ -103,8 +103,8 @@ export const PLACE_DOSSIERS: Record<string, PlaceDossier<HunterVocabulary>> = {
     region: 'mainland',
     arc: 'hunter-exam-arc',
     landmark: {
-      it: 'L’edificio con le postazioni di cucina davanti alla foresta',
-      en: 'The building with cooking stations before the forest',
+      it: 'Il cancello in fondo al sentiero nella foresta',
+      en: 'The gate at the end of the forest path',
     },
     log: {
       it: 'La prima prova finisce qui, davanti all’edificio dove aspettano Menci e Buhara. La seconda è una prova di cucina: gli aspiranti devono cercare nella foresta i cinghiali da arrostire.',

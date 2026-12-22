@@ -64,6 +64,16 @@ describe.each(LOCALES)('Wano verified revelations in %s', (locale) => {
     }
   })
 
+  it('does not name King’s rank before episode 985 tells it', () => {
+    for (const bookmark of [ep(930), ep(984), ch(935)]) {
+      expect(pair('king', 'kaido', bookmark)?.summary).toBe(
+        locale === 'en' ?
+          'King serves Kaido as an officer of the Beasts Pirates.'
+        : 'King serve Kaido come ufficiale dei Pirati delle Cento Bestie.',
+      )
+    }
+  })
+
   it('respects the later filed endpoints for Kawamatsu and Izo', () => {
     expect(pair('kozuki-hiyori', 'kawamatsu', ch(945))).toBeUndefined()
     expect(pair('kozuki-hiyori', 'kawamatsu', ch(946))).toBeDefined()

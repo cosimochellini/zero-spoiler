@@ -194,8 +194,8 @@ const TOBIROPPO_FOUR = ['ulti', 'whos-who', 'black-maria', 'sasaki']
 
 const BEASTS_CHAPTERS: Steps = [
   [795, ['kaido']],
-  [808, ['kaido', U, U, U]],
-  [809, ['kaido', 'jack', U, U]],
+  // The rank of All-Star, and so its three seats, is first told at 921.
+  [921, ['kaido', 'jack', U, U]],
   // Queen and King are called All-Stars at 925; their records open at 935.
   [925, ['kaido', 'jack', U, U]],
   [929, ['kaido', 'jack', U, U, 'page-one', 'x-drake', U, U, U, U]],
@@ -221,7 +221,7 @@ const BEASTS_CHAPTERS: Steps = [
 // King's for episode 985, though his record opens at 923.
 const BEASTS_EPISODES: Steps = [
   [739, ['kaido']],
-  [757, ['kaido', 'jack', U, U]],
+  [912, ['kaido', 'jack', U, U]],
   [923, ['kaido', 'jack', U, U, 'page-one', 'x-drake', U, U, U, U]],
   [930, ['kaido', 'jack', 'queen', U, 'page-one', 'x-drake', U, U, U, U]],
   [
@@ -392,12 +392,14 @@ const TEXTS = {
     headliner: 'Beasts Pirates, headliner',
     tobiroppo: 'Beasts Pirates, Tobiroppo',
     allStar: 'Beasts Pirates, All-Star',
+    rightHand: 'Beasts Pirates, one of Kaido’s three right-hand men',
   },
   it: {
     beasts: 'Pirati delle Cento Bestie',
     headliner: 'Pirati delle Cento Bestie, headliner',
     tobiroppo: 'Pirati delle Cento Bestie, Tobiroppo',
     allStar: 'Pirati delle Cento Bestie, All-Star',
+    rightHand: 'Pirati delle Cento Bestie, uno dei tre bracci destri di Kaido',
   },
 }
 
@@ -411,6 +413,27 @@ describe.each(LOCALES)('the crews’ character pages in %s', (locale) => {
     expect(at('x-drake', chapter(929))).toBe(text.tobiroppo)
     expect(at('x-drake', episode(922))).toBe(text.headliner)
     expect(at('x-drake', episode(923))).toBe(text.tobiroppo)
+  })
+
+  it('give Jack his epithet from his record on', () => {
+    const epithetAt = (bookmark: Bookmark): unknown =>
+      factsOf(
+        recordIn(ONE_PIECE_LOADED.archive, 'jack'),
+        opReaderFor(bookmark, locale),
+      ).epithet
+    const drought = locale === 'en' ? 'the Drought' : 'la Siccità'
+
+    expect(epithetAt(chapter(809))).toBe(drought)
+    expect(epithetAt(episode(757))).toBe(drought)
+  })
+
+  it('make Jack an All-Star at chapter 921 and episode 912', () => {
+    expect(at('jack', chapter(809))).toBe(text.rightHand)
+    expect(at('jack', chapter(920))).toBe(text.rightHand)
+    expect(at('jack', chapter(921))).toBe(text.allStar)
+    expect(at('jack', episode(757))).toBe(text.rightHand)
+    expect(at('jack', episode(911))).toBe(text.rightHand)
+    expect(at('jack', episode(912))).toBe(text.allStar)
   })
 
   it('make King an All-Star from his record in the manga, at 985 in the anime', () => {

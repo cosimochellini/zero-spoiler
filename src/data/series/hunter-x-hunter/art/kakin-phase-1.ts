@@ -335,7 +335,7 @@ const PORTRAIT: Stroke[] = [
  * Kacho's headphones in 3/4: the band in tint, the near cup's
  * shell and depth, the far cup showing its cushion, hatched.
  */
-export const KACHO_HEADPHONES: Stroke[] = [
+const KACHO_HEADPHONES: Stroke[] = [
   { d: 'M34 120 C28 56 132 56 126 120', role: 'accent' },
   { d: 'M42 120 C38 68 122 68 118 120' },
   { d: 'M58 76 Q80 68 102 76 M56 82 Q80 74 104 82', role: 'soft' },
@@ -352,7 +352,7 @@ export const KACHO_HEADPHONES: Stroke[] = [
  * true ellipses and the water in each at its own height, the rim she plays
  * in tint with open lines where it rings, the table's top seen from above.
  */
-export const FUGETSU_HARP: Stroke[] = [
+const FUGETSU_HARP: Stroke[] = [
   {
     d: 'M6 156 L28 134 H154 L134 156 Z M6 156 V162 H134 V156 M134 162 L154 140 V134',
   },
@@ -497,7 +497,7 @@ const NASUBI_HEAD: Stroke[] = [
 ]
 
 /** The prince’s jar twice, once in the position Theta sees, chapter 385. */
-export const LAPLACE_DEVIL: Stroke[] = [
+const LAPLACE_DEVIL: Stroke[] = [
   ...moved(
     SCARLET_EYES_JAR.map((stroke) => ({ ...stroke, role: 'ambient' as const })),
     'translate(22 -22)',
@@ -506,32 +506,41 @@ export const LAPLACE_DEVIL: Stroke[] = [
 ]
 
 export const KAKIN_PHASE_1_DRAWINGS = {
-  // The map the king's video shows in chapter 340: the Dark Continent in a
-  // ring round Lake Mobius, its outer coast in tint and its land hatched,
-  // water lines on the lake, and in the middle of the lake the small
-  // landmasses of the known world. It is a map, so it has no shadow.
+  // The land the king's video maps in chapter 340: the Dark Continent, its
+  // coast in tint, with its mountains, round Lake Mobius, and in the middle of
+  // the lake the small landmasses of the known world. It is a map tilted to
+  // the reader, so it has no shadow.
   'dark-continent': [
     {
-      d: 'M14 96 C10 70 22 46 40 36 C48 22 66 14 84 18 C100 12 122 20 132 34 C148 44 154 66 150 88 C156 108 150 130 136 146 C128 164 108 178 86 176 C70 184 48 178 36 164 C20 152 10 132 16 114 C12 108 12 102 14 96 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M36 100 C34 80 46 60 62 54 C72 46 90 46 100 52 C116 56 128 72 126 90 C130 104 126 122 114 132 C104 146 84 150 70 144 C54 142 40 130 38 116 C34 110 34 106 36 100 Z',
-    },
-    {
-      d: 'M20 86 l12 -8 M22 116 l12 -8 M28 140 l14 -10 M50 164 l14 -10 M98 166 l16 -12 M122 150 l14 -10 M136 116 l10 -8 M134 72 l10 -8 M110 34 l12 -8 M62 32 l14 -10 M34 60 l12 -8',
-      role: 'ambient',
-    },
-    {
-      d: 'M66 94 C64 84 72 78 80 82 C86 76 96 80 96 88 C102 92 100 102 92 104 C88 110 78 110 74 104 C66 104 64 100 66 94 Z',
-    },
-    {
-      d: 'M100 114 C104 110 110 112 108 118 C106 122 100 120 100 114 Z M56 110 C58 106 64 108 62 112 C60 116 54 114 56 110 Z M84 68 C86 64 92 66 90 70 C88 74 82 72 84 68 Z',
+      d: 'M8 98 V110 C10 118 8 124 16 132 C24 142 32 154 50 154 C64 154 78 164 94 158 C108 150 124 154 136 142 C144 132 157 124 154.5 108 V98',
       role: 'soft',
     },
     {
-      d: 'M46 82 q5 -3 10 0 M104 128 q5 -3 10 0 M48 124 q5 -3 10 0 M106 68 q5 -3 10 0 M74 134 q5 -3 10 0',
+      d: 'M20 126 L20 134 M32 136.2 L32 146 M46 142 L46 152 M62 145 L62 155 M78 149 L78 158 M94 146 L94 156 M110 141 L110 151 M124 137 L124 147 M138 129 L138 138 M149 117 L149 126',
       role: 'ambient',
+    },
+    {
+      d: 'M8 98 C4 82 18 76 24 66 C34 54 50 58 60 50 C74 42 88 50 100 48 C112.7 46.4 120.4 53.7 130 59.7 M130.6 60.1 C132.9 61.5 135.3 62.9 138 64 C152 72 150 84 154 96 C158 112 144 120 136 130 C124 142 108 138 94 146 C78 152 64 142 50 142 C32 142 24 130 16 120 C8 112 10 106 8 98',
+      role: 'accent',
+    },
+    { d: 'M27.7 81.1 L34 70 L42 84' },
+    { d: 'M16 96 L26.4 77.8 L36.8 96' },
+    { d: 'M108 68 L116 54 L124 68' },
+    { d: 'M119 78 L130.2 58.4 L141.4 78' },
+    { d: 'M60 68 L68 54 L76 68' },
+    {
+      d: 'M38 106 C36 92 52 80 72 78 C92 74 116 82 122 96 C126 110 112 124 90 126 C66 130 40 122 38 106 Z',
+    },
+    {
+      d: 'M50 100 q4 -3 8 0 t8 0 M98 90 q4 -3 8 0 M52 114 q4 -3 8 0 t8 0 M96 116 q4 -3 8 0 M106 104 q4 -3 8 0',
+      role: 'ambient',
+    },
+    {
+      d: 'M68 98 C68 92 76 92 78 95 C82 90 90 94 88 99 C92 104 84 106 80 103 C76 108 68 104 68 98 Z',
+    },
+    {
+      d: 'M91.5 105 C91.5 104 92.6 103.2 94 103.2 C95.4 103.2 96.5 104 96.5 105 C96.5 106 95.4 106.8 94 106.8 C92.6 106.8 91.5 106 91.5 105 Z M69.8 110 C69.8 109.1 70.8 108.4 72 108.4 C73.2 108.4 74.2 109.1 74.2 110 C74.2 110.9 73.2 111.6 72 111.6 C70.8 111.6 69.8 110.9 69.8 110 Z',
+      role: 'soft',
     },
   ],
 
@@ -965,7 +974,7 @@ const DHARMACHAKRA: Stroke[] = [
  * open lines round the two that hold an inherited ability: Benjamin Baton.
  * His stage and the ability's drawing keep it.
  */
-export const BENJAMIN_PALM: Stroke[] = [
+const BENJAMIN_PALM: Stroke[] = [
   {
     d: 'M56 112 L52 50 Q52 44 57 44 Q62 44 62 50 V72 M62 72 V34 Q62 28 67 28 Q72 28 72 34 V70 M72 70 V26 Q72 20 77 20 Q82 20 82 26 V70 M82 70 V32 Q82 26 87 26 Q92 26 92 32 V80 C100 72 110 70 114 76 Q116 82 110 86 C102 94 100 102 98 112',
   },
@@ -981,13 +990,13 @@ export const BENJAMIN_PALM: Stroke[] = [
 ]
 
 /** The drop of life falling from the tip of the cat's tail. */
-export const CAT_DROP = 'M136 60 C133 64 133 68 136 68 C139 68 139 64 136 60 Z'
+const CAT_DROP = 'M136 60 C133 64 133 68 136 68 C139 68 139 64 136 60 Z'
 
 /**
  * The huge cat of Cat's Name, its tail tip turned white and a drop falling
  * from it. Camilla's stage and the ability's drawing keep it. No face.
  */
-export const CAMILLA_CAT: Stroke[] = [
+const CAMILLA_CAT: Stroke[] = [
   {
     d: 'M42 108 C34 78 42 52 58 44 L56 18 L72 34 Q80 32 88 34 L104 18 L102 44 C118 52 126 78 118 108',
   },
@@ -1003,7 +1012,7 @@ export const CAMILLA_CAT: Stroke[] = [
  * handle on the left: the door of Fugetsu's Guardian Spirit Beast, Magical
  * Worm. Her stage and the ability's drawing keep it.
  */
-export const FUGETSU_DOOR: Stroke[] = [
+const FUGETSU_DOOR: Stroke[] = [
   { d: 'M48 108 V52 C48 26 112 26 112 52 V108' },
   { d: 'M56 108 V56 C56 36 104 36 104 56 V108', role: 'soft' },
   { d: circle(64, 80, 3) },
@@ -1016,7 +1025,7 @@ export const FUGETSU_DOOR: Stroke[] = [
  * aura on its string and open lines round it: Grimmel the Dissonance. His
  * stage and the ability's drawing keep it.
  */
-export const HALKENBURG_BOW: Stroke[] = [
+const HALKENBURG_BOW: Stroke[] = [
   { d: 'M60 12 C34 34 34 88 60 110' },
   { d: 'M60 12 L106 61 L60 110', role: 'soft' },
   { d: 'M110 61 H14 M14 61 l10 -6 M14 61 l10 6' },

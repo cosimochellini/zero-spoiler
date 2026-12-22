@@ -96,7 +96,7 @@ const HAGYA_FOOT: Stroke[] = [
  * stinger in tint and the underside hatched. Her drawing, her death and
  * Queen Shot's drawing keep it.
  */
-export const ZAZAN_TAIL: Stroke[] = [
+const ZAZAN_TAIL: Stroke[] = [
   { d: 'M26 146 C20 102 34 52 74 38 C100 30 122 38 128 56' },
   { d: 'M56 148 C50 110 58 72 80 62 C96 56 108 60 114 68' },
   {
