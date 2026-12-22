@@ -654,15 +654,15 @@ export const dressrosaChronicles = {
   'dagama': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: {
           it: 'Trame nella sala d’attesa',
           en: 'Plots in the waiting room',
         },
         body: {
-          it: '[[kelly-funk|Kelly Funk]] accusa Dagama, lo stratega del Regno di Prodence, di allearsi con i più forti del suo blocco e di comprarsi la gente, e il fratello [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama taglia corto: anche loro sono lì per ordine del proprio paese, perché il Frutto Foco Foco darebbe a qualunque nazione il coltello dalla parte del manico nella diplomazia. Indica i volti famigerati intorno a loro, [[suleiman|Suleiman]] il tagliatore di teste, gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], [[bellamy|Bellamy]], [[cavendish|Cavendish]] e Bartolomeo, e chiede se qualcuno creda davvero che non stiano tramando niente. Poi domanda ai fratelli se si siano comprati il posto nello stesso blocco.',
-          en: '[[kelly-funk|Kelly Funk]] accuses Dagama, the tactician of the Prodence Kingdom, of ganging up with the strongest fighters in his block and paying people off, and his brother [[bobby-funk|Bobby]] adds that a fight is a personal matter. Dagama tells them to cut the crap: they are here on their country’s orders too, because the Flame-Flame Fruit would give any nation the upper hand in diplomacy. He points out the notorious faces around them, [[suleiman|Suleiman]] the Beheader, the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], [[bellamy|Bellamy]], [[cavendish|Cavendish]] and Bartolomeo, and asks whether anyone really believes they are not plotting something. Then he asks the brothers whether they bribed their way into the same block.',
+          it: '[[kelly-funk|Kelly Funk]] accusa Dagama, lo stratega del Regno di Prodence, di allearsi con i più forti del suo blocco e di comprarsi la gente, e il fratello [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama taglia corto: anche loro sono lì per ordine del proprio paese, perché il Frutto Foco Foco darebbe a qualunque nazione il coltello dalla parte del manico nella diplomazia. Indica i volti famigerati intorno a loro, [[suleiman|Suleiman]] il tagliatore di teste, gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], [[bellamy|Bellamy]] e Bartolomeo, e chiede se qualcuno creda davvero che non stiano tramando niente. Poi domanda ai fratelli se si siano comprati il posto nello stesso blocco.',
+          en: '[[kelly-funk|Kelly Funk]] accuses Dagama, the tactician of the Prodence Kingdom, of ganging up with the strongest fighters in his block and paying people off, and his brother [[bobby-funk|Bobby]] adds that a fight is a personal matter. Dagama tells them to cut the crap: they are here on their country’s orders too, because the Flame-Flame Fruit would give any nation the upper hand in diplomacy. He points out the notorious faces around them, [[suleiman|Suleiman]] the Beheader, the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], [[bellamy|Bellamy]] and Bartolomeo, and asks whether anyone really believes they are not plotting something. Then he asks the brothers whether they bribed their way into the same block.',
         },
       },
     },
@@ -752,12 +752,12 @@ export const dressrosaChronicles = {
   'abdullah': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: { it: 'Ex cacciatori di taglie', en: 'Former bounty hunters' },
         body: {
-          it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] sta litigando con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] su chi stia tramando per il Frutto Foco Foco, e per dimostrare che lo fanno tutti indica i nomi famigerati presenti. Dopo [[suleiman|Suleiman]] il tagliatore di teste vengono Abdullah e il suo compagno [[jeet|Jeet]]: ex cacciatori di taglie, dice Dagama, che hanno fatto saltare in aria un’istituzione governativa. Poi passa a [[bellamy|Bellamy]], [[cavendish|Cavendish]] e Bartolomeo, e chiede se qualcuno creda davvero che gente simile non stia tramando niente.',
-          en: 'In the colosseum’s waiting room [[dagama|Dagama]] is quarrelling with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] over who is scheming for the Flame-Flame Fruit, and to prove that everyone is, he points out the notorious names in the room. After [[suleiman|Suleiman]] the Beheader come Abdullah and his partner [[jeet|Jeet]]: former bounty hunters, Dagama says, who bombed a government institution. Then he moves on to [[bellamy|Bellamy]], [[cavendish|Cavendish]] and Bartolomeo, and asks whether anyone really believes that people like these are not plotting something.',
+          it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] sta litigando con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] su chi stia tramando per il Frutto Foco Foco, e per dimostrare che lo fanno tutti indica i nomi famigerati presenti. Dopo [[suleiman|Suleiman]] il tagliatore di teste vengono Abdullah e il suo compagno [[jeet|Jeet]]: ex cacciatori di taglie, dice Dagama, che hanno fatto saltare in aria un’istituzione governativa. Poi passa a [[bellamy|Bellamy]] e Bartolomeo, e chiede se qualcuno creda davvero che gente simile non stia tramando niente.',
+          en: 'In the colosseum’s waiting room [[dagama|Dagama]] is quarrelling with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] over who is scheming for the Flame-Flame Fruit, and to prove that everyone is, he points out the notorious names in the room. After [[suleiman|Suleiman]] the Beheader come Abdullah and his partner [[jeet|Jeet]]: former bounty hunters, Dagama says, who bombed a government institution. Then he moves on to [[bellamy|Bellamy]] and Bartolomeo, and asks whether anyone really believes that people like these are not plotting something.',
         },
       },
     },
@@ -795,12 +795,12 @@ export const dressrosaChronicles = {
   'jeet': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: { it: 'Nominati in un fiato', en: 'Named in one breath' },
         body: {
-          it: 'Accusato da [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] di comprarsi gli alleati, [[dagama|Dagama]] ribatte che nella sala d’attesa del colosseo tutti vogliono il Frutto Foco Foco e tutti stanno tramando qualcosa, e passa in rassegna i nomi famigerati presenti. C’è [[suleiman|Suleiman]] il tagliatore di teste, criminale di guerra della battaglia navale di Dias. Ci sono Jeet e il suo compagno [[abdullah|Abdullah]], ex cacciatori di taglie che hanno fatto saltare in aria un’istituzione governativa. E ci sono [[bellamy|Bellamy]], [[cavendish|Cavendish]] e Bartolomeo. È da pazzi, conclude Dagama, pensare che non abbiano un piano.',
-          en: 'Accused by [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] of buying himself allies, [[dagama|Dagama]] retorts that everyone in the colosseum’s waiting room wants the Flame-Flame Fruit and everyone is plotting something, and he runs through the notorious names present. There is [[suleiman|Suleiman]] the Beheader, a war criminal from the Sea Battle of Dias. There are Jeet and his partner [[abdullah|Abdullah]], former bounty hunters who bombed a government institution. And there are [[bellamy|Bellamy]], [[cavendish|Cavendish]] and Bartolomeo. It would be crazy, Dagama concludes, to think they have no plan.',
+          it: 'Accusato da [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] di comprarsi gli alleati, [[dagama|Dagama]] ribatte che nella sala d’attesa del colosseo tutti vogliono il Frutto Foco Foco e tutti stanno tramando qualcosa, e passa in rassegna i nomi famigerati presenti. C’è [[suleiman|Suleiman]] il tagliatore di teste, criminale di guerra della battaglia navale di Dias. Ci sono Jeet e il suo compagno [[abdullah|Abdullah]], ex cacciatori di taglie che hanno fatto saltare in aria un’istituzione governativa. E ci sono [[bellamy|Bellamy]] e Bartolomeo. È da pazzi, conclude Dagama, pensare che non abbiano un piano.',
+          en: 'Accused by [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] of buying himself allies, [[dagama|Dagama]] retorts that everyone in the colosseum’s waiting room wants the Flame-Flame Fruit and everyone is plotting something, and he runs through the notorious names present. There is [[suleiman|Suleiman]] the Beheader, a war criminal from the Sea Battle of Dias. There are Jeet and his partner [[abdullah|Abdullah]], former bounty hunters who bombed a government institution. And there are [[bellamy|Bellamy]] and Bartolomeo. It would be crazy, Dagama concludes, to think they have no plan.',
         },
       },
     },
@@ -2225,8 +2225,8 @@ export const dressrosaChronicles = {
   ],
   'cavendish': [
     {
-      episode: 633,
-      chapter: 708,
+      episode: 634,
+      chapter: 704,
       value: {
         title: { it: 'Un limite di peso', en: 'A weight limit' },
         body: {

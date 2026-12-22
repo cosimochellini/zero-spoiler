@@ -99,7 +99,7 @@ const PIANO_KEYBED = 'M8 114 L32 106 V116 L8 124 Z'
  * A Stinger Ball: the insect-sized orb in tint with its four wings and the
  * needle under it. Yushohi's drawing and the ability's drawing keep it.
  */
-export const STINGER_BALL: Stroke[] = [
+const STINGER_BALL: Stroke[] = [
   { d: 'M122 58 A6 6 0 1 0 134 58 A6 6 0 1 0 122 58', role: 'accent' },
   {
     d: 'M124 53 C116 42 108 46 118 54 M132 53 C140 42 148 46 138 54 M124 63 C116 72 110 68 119 62 M132 63 C140 72 146 68 137 62 M128 64 L128 76',

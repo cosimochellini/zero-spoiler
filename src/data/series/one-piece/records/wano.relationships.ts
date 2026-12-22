@@ -2266,6 +2266,14 @@ export const wanoRelationships = {
   ],
   'gyukimaru': [
     { episode: 934, chapter: 943, value: [links.gyukiZoro] },
+    // Ushimaru's record opens at chapter 962, so the manga gets his card then.
+    // The anime tells both in episode 954.
+    {
+      episode: 954,
+      chapter: 953,
+      source: 'chapter',
+      value: [links.gyukiKawa, links.gyukiZoro],
+    },
     {
       episode: 954,
       chapter: 962,

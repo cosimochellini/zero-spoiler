@@ -257,7 +257,7 @@ const SAYIRD_BEAST: Stroke[] = [
 ]
 
 /** The sheet and pen Longhi makes of aura, chapter 401. */
-export const MOONLIGHT_ACT: Stroke[] = [
+const MOONLIGHT_ACT: Stroke[] = [
   { d: 'M26 30 L108 16 L124 88 L42 102 Z' },
   { d: 'M42 102 L44 108 L126 94 L124 88', role: 'soft' },
   { d: 'M56 84 L112 74', role: 'soft' },
@@ -269,7 +269,7 @@ export const MOONLIGHT_ACT: Stroke[] = [
 ]
 
 /** The tree on Furykov’s laptop, chapter 415. */
-export const COMBO_MASTER: Stroke[] = [
+const COMBO_MASTER: Stroke[] = [
   { d: 'M34 20 L126 20 L122 92 L38 92 Z' },
   { d: 'M30 96 H130 L126 102 H34 Z', role: 'soft' },
   {

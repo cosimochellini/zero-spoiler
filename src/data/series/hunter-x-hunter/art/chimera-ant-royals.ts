@@ -165,7 +165,7 @@ const POUF_TURNED =
  * His butterfly wings opened behind the shirt: the near pair with a vein
  * each, the far pair smaller and hatched.
  */
-export const POUF_WINGS: Stroke[] = [
+const POUF_WINGS: Stroke[] = [
   {
     d: 'M56 69 C44 42 22 22 8 28 C0 34 6 58 22 74 C30 82 38 88 45 90 M57 128 C40 122 18 124 16 140 C16 154 36 152 57 138',
   },
