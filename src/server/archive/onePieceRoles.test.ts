@@ -553,6 +553,18 @@ const ROLES: { changes: Change[]; id: string }[] = [
     ],
   },
   {
+    id: 'jabra',
+    changes: [{ episode: 1117, chapter: 1083, from: CP9_AGENT, to: CP0_AGENT }],
+  },
+  {
+    id: 'kumadori',
+    changes: [{ episode: 1117, chapter: 1083, from: CP9_AGENT, to: CP0_AGENT }],
+  },
+  {
+    id: 'fukurou',
+    changes: [{ episode: 1117, chapter: 1083, from: CP9_AGENT, to: CP0_AGENT }],
+  },
+  {
     id: 't-bone',
     changes: [
       {
