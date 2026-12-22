@@ -175,7 +175,7 @@ These live in `src/data/series/<series>/records` and are written in the same voi
 - The spoiler rules still apply, and the tests enforce them: a text may only
   name characters and facts the reader has reached at its threshold. This skill
   covers wording only.
-- A PR with stories or dated steps follows the pipeline in `filing-records`,
+- A PR that changes these texts follows the pipeline in `filing-records`,
   section "Chronicles".
 - The existing records predate this skill and have not been migrated; some
   still use em dashes. Apply the rules to any text you write or edit, and

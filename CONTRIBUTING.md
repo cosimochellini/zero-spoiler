@@ -160,8 +160,8 @@ Use Conventional Commit titles, at most 100 characters. Fill
 `.github/pull_request_template.md` with verification evidence. Issue PRs are
 **drafts** with `Closes #N`; leave merging to the owner, or to the orchestrator
 the owner asked to land them (`.agents/skills/landing-prs/SKILL.md`). A change
-to a chronicle story or a dated step is verified before its PR opens:
-`.agents/skills/filing-records/SKILL.md`, “Chronicles”.
+to a chronicle story, a record’s summary or log, or a dated step is verified
+before its PR opens: `.agents/skills/filing-records/SKILL.md`, “Chronicles”.
 
 Codex: invoke `$issue-implementer` with the issue number. Claude: delegate to
 the `issue-implementer` subagent. Both use the

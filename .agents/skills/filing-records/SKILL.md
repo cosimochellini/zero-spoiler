@@ -146,15 +146,15 @@ Done when every finding names the rule it breaks.
 
 ## Chronicles
 
-Every PR that adds or changes a chronicle story or a dated step (any timeline entry: status, role, affiliation, power, relationships, redrawing, seat) runs this pipeline, in order (owner, 2026-12-21). A code-only PR goes straight to the review rounds of `landing-prs`.
+Every PR that adds or changes a chronicle story, a record's summary or log, or a dated step (any timeline entry: status, role, affiliation, power, relationships, redrawing, seat) runs this pipeline, in order (owner, 2026-12-21). Any other PR goes straight to the review rounds of `landing-prs`.
 
 1. **Write** the dated steps as in §2, and the stories in `src/data/series/<series>/records/<arc>.chronicle.ts`, in the `tone-of-voice` voice, each with its note in `scripts/chronicle-sources*.mjs` (`chronicle-sources.mjs` for One Piece, a character with no key there in `chronicle-sources-2.mjs`, since the first file is at react-doctor’s source-length limit (a character keyed in the first keeps its notes there), `chronicle-sources-hxh.mjs` for Hunter x Hunter, `chronicle-sources-got-N.mjs` for Game of Thrones' stage N from the fifth on (`chronicle-sources-got.mjs` holds the first four, and no two files may share a key), researched as in [Game of Thrones research](#game-of-thrones-research)), and **assemble** them: wiring, tests, `npm run docs:chronicle`. Reread every text and step against the [recurring findings](#recurring-findings).
 2. **Push** the branch, with no PR yet: an open PR reads as finished and can merge before the corrections.
-3. **Verify** the pushed SHA: one or more `chronicle-verifier` subagents (`.claude/agents/chronicle-verifier.md`), split by record, each given the branch and its base, the SHA, its record ids and the owner's rulings from the issue. Its checks and severities live in that file. An implementer that cannot launch subagents stops here and returns the branch, the SHA, the record ids, the worktree path and a drafted PR body (mutations, checks, sources); its orchestrator runs the verifiers. A contributor who cannot run one opens no PR and asks the maintainer, on the issue, to run it on the pushed branch.
-4. **Correct**: apply every finding, or state the reason it stands, and draft an "Independent verifier corrections" section listing each one. Whoever applies the corrections opens the PR.
-5. **Open the PR** with that section added to the body (the template lacks it), then run the review rounds of `landing-prs`.
+3. **Verify** the pushed SHA: one or more `chronicle-verifier` subagents (`.claude/agents/chronicle-verifier.md`), split by record, each given the branch and its base, the SHA, its record ids and the owner's rulings from the issue. Its checks and severities live in that file. An implementer that cannot launch subagents stops here and returns the branch, the SHA, the record ids, the worktree path and a drafted PR body (mutations, checks, sources); its orchestrator runs the verifiers, and the issue stays `status:in-progress` meanwhile. A contributor who cannot run one opens no PR and asks the maintainer, on the issue, to run it on the pushed branch.
+4. **Correct**: apply every finding, or state the reason it stands, and draft an "Independent verifier corrections" section listing each one. Then regenerate the docs, rerun the check and the mutations of any moved gate, update the drafted body, and push. Whoever applies the corrections opens the PR.
+5. **Open the draft PR** against `main`, with `Closes #N` and that section in the body (the template lacks it), leave it unmerged, then run the review rounds of `landing-prs`.
 
-An orchestrator's brief names only the issue, the branch and the record ids. A lesson belongs in this section and an owner decision in the issue, where the next session finds them.
+An orchestrator's brief gives the issue, the scratch folder, whether a plan comes first and, for records work, the record ids. The implementer creates the branch unless one is given. A brief carries no lessons and no owner decisions: a lesson belongs in this section and a decision in the issue, where the next session finds them.
 
 Done when the opened PR's body lists every verifier finding with its fix or reason.
 
@@ -167,7 +167,7 @@ The verifiers found these in PR after PR. In a text or record with a `source`, o
 - **A death implied before `deceased`**: "what they did to Tom" holds where "killed Tom" does not.
 - **A hidden identity named early.** Until the reveal, tell a disguise from the witnesses' side: "someone unseen", "the man who can coat their ship".
 - **A beat only one medium shows**, in a text with no `source`. Check adjectives, props, motives and who acts, as well as events; keep what both pages tell.
-- **A log or summary that says more than its gate.** It opens with the record, so it meets the same checks as a story there: nothing from a later scene, and nothing from one medium alone unless the record has that `source`.
+- **A record's summary or log that says more than its gate.** It opens with the record, so it meets the same checks as a story there: nothing from a later scene, nothing from one medium alone.
 - **A note that rests on a transcript or subtitles** (#725). Cite the source as `CONTRIBUTING.md` (Sources and rights) says; a fact only a transcript gives is cut.
 - **Two texts under one title at one gate.** Share one text, or change a title. Two sides of one scene are pinned in `SAME_SCENE_GROUPS` (`src/data/archive.test.ts`).
 

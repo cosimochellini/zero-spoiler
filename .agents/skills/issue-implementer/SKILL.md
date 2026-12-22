@@ -2,8 +2,8 @@
 name: issue-implementer
 description:
   Implement a supplied Zero Spoiler GitHub issue in an isolated worktree and
-  open a draft PR, or stop at the pushed branch when a story or dated step still
-  needs its verifier. Use for issue implementation, not triage or review alone.
+  open a draft PR, or stop at the pushed branch when the change still needs its
+  verifier. Use for issue implementation, not triage or review alone.
 ---
 
 Paths below are relative to the repository root. Follow this workflow directly
@@ -52,11 +52,11 @@ in Codex or through Claude's `issue-implementer` subagent.
 6. Use the `pr` skill when available and fill
    `.github/pull_request_template.md`, including sources/rights and AI
    attribution to the actual active model. Commit and push. When the change adds
-   or changes a chronicle story or a dated step, follow the pipeline in
-   `filing-records`, section "Chronicles", from its Push step: it says when to
-   stop and what to return. Otherwise open a **draft** PR against `main` with
-   `Closes #N` for the supplied issue. Leave it unmerged.
+   or changes a chronicle story, a record's summary or log, or a dated step,
+   follow the pipeline in `filing-records`, section "Chronicles", from its Push
+   step: it says when to stop and what to return. Otherwise open a **draft** PR
+   against `main` with `Closes #N` for the supplied issue. Leave it unmerged.
 
-Return the PR URL (or, after an early stop, the SHA, the record ids and the
-drafted PR body), branch, absolute worktree path, changes, check results and
+Return the PR URL (after an early stop, the hand-back list of that pipeline's
+Verify step instead), branch, absolute worktree path, changes, check results and
 blocked decisions. Explain skipped parity/browser checks.
