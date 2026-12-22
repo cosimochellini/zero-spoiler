@@ -62,8 +62,8 @@ export const OUT_OF_THE_CAGE = {
   value: {
     title: { it: 'Catene qualunque', en: 'Ordinary chains' },
     body: {
-      it: 'Dalla gabbia Law chiede a Franky di dare fuoco a una nave lì sotto. Il fumo li nasconde, e Law si toglie le catene: nel laboratorio aveva sostituito alcune di quelle di agalmatolite con catene normali, nel caso lo avessero catturato. Libera i pirati, poi rimette Smoker e Tashigi nei loro corpi. A Smoker dice che lo scioglierà a una condizione: che dimentichi quello che ha saputo di lui e di Joker. Così escono tutti dalla gabbia.',
-      en: 'From the cage Law asks Franky to set fire to a ship below them. The smoke hides them, and Law takes his chains off: in the laboratory he had swapped some of the seastone ones for ordinary ones, in case he was caught. He cuts the pirates free, then puts Smoker and Tashigi back in their own bodies. He tells Smoker he will release him on one condition: that he forget what he has learned about him and Joker. That gets them all out of the cage.',
+      it: 'Dalla gabbia Law chiede a Franky di dare fuoco a una nave lì sotto. Il fumo li nasconde, e Law si toglie le catene: nel laboratorio aveva sostituito alcune di quelle di agalmatolite con catene normali, nel caso lo avessero catturato. Libera i pirati, poi rimette Smoker e Tashigi nei loro corpi. A Smoker dice che lo scioglierà a una condizione: che dimentichi quello che ha saputo di lui e di Joker. Escono tutti dalla gabbia.',
+      en: 'From the cage Law asks Franky to set fire to a ship below them. The smoke hides them, and Law takes his chains off: in the laboratory he had swapped some of the seastone ones for ordinary ones, in case he was caught. He cuts the pirates free, then puts Smoker and Tashigi back in their own bodies. He tells Smoker he will release him on one condition: that he forget what he has learned about him and Joker. They all get out of the cage.',
     },
   },
 } satisfies Dated<Story>

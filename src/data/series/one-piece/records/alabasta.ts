@@ -2156,7 +2156,7 @@ export const alabasta: OnePieceSaga = {
         // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
         // are tied up from 598/672; the step waits for the story (#2294).
         { episode: 599, chapter: 673, value: 'captured' },
-        // Episode 603 adapts chapter 677: Law gets everyone out.
+        // Episode 603 adapts chapter 677: the six get out.
         { episode: 603, chapter: 677, value: 'alive' },
         // Episode 1178 adapts chapter 1148, where Sommers restrains her with
         // his thorns just before Gaban arrives (#1554). Sanji burns them away in chapter 1175,
