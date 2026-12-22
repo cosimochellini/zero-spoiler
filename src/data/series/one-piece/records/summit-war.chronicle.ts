@@ -442,6 +442,31 @@ export const summitWarChronicles = {
     },
     PH_CAGE,
     OUT_OF_THE_CAGE,
+    {
+      episode: 662,
+      chapter: 730,
+      value: {
+        title: { it: 'Portato a palazzo', en: 'Carried to the palace' },
+        body: {
+          it: 'Fuori dal colosseo di Dressrosa Law è a terra, privo di sensi: [[donquixote-doflamingo|Do Flamingo]] gli ha sparato davanti a tutti. Alla folla dice che la falsa notizia della sua rinuncia al trono era opera di Law. A [[monkey-d-luffy|Rufy]], bloccato dietro le sbarre del colosseo, dice che Law era un suo sottoposto e che punirlo spetta a lui. [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] provano a riprenderselo, ma [[issho|Fujitora]] ferma Zoro. Poi Do Flamingo e l’ammiraglio partono per il palazzo e si portano via Law.',
+          en: 'Outside the colosseum in Dressrosa Law is on the ground, unconscious: [[donquixote-doflamingo|Doflamingo]] has shot him in front of everyone. He tells the crowd that the false news of his giving up the throne was Law’s doing. He tells [[monkey-d-luffy|Luffy]], stuck behind the bars of the colosseum, that Law used to be his subordinate and that punishing him is his business. [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] try to get him back, but [[issho|Fujitora]] stops Zoro. Then Doflamingo and the admiral leave for the palace and take Law with them.',
+        },
+      },
+    },
+    {
+      episode: 680,
+      chapter: 745,
+      value: {
+        title: {
+          it: 'Buttato fuori con gli altri',
+          en: 'Thrown out with the rest',
+        },
+        body: {
+          it: '[[monkey-d-luffy|Rufy]] ha raggiunto Law nel palazzo reale, ma non è riuscito ad aprirgli le manette. Per ordine di [[donquixote-doflamingo|Do Flamingo]], [[pica|Pica]] scaraventa Law giù dal palazzo insieme agli altri. Law è ancora ammanettato, ma non è più nelle mani di Do Flamingo. Quando dal cielo scendono i fili che chiudono l’isola come una gabbia, spiega a Rufy a che cosa servono: Do Flamingo vuole uccidere tutti prima che la verità esca da Dressrosa.',
+          en: '[[monkey-d-luffy|Luffy]] has reached Law in the royal palace, but has not managed to open his handcuffs. On [[donquixote-doflamingo|Doflamingo]]’s orders, [[pica|Pica]] hurls Law from the palace with the others. Law is still in handcuffs, but no longer in Doflamingo’s hands. When strings come down from the sky and close the island in like a cage, he explains to Luffy what they are for: Doflamingo means to kill everyone before the truth gets out of Dressrosa.',
+        },
+      },
+    },
     CHEST_SMILE,
     {
       episode: 708,
