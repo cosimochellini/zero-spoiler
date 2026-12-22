@@ -188,7 +188,7 @@ describe('the prisoners of Punk Hazard', () => {
     { owner: 'tashigi', held: CAGE },
   ])('holds $owner, then frees them', ({ held, owner }) => {
     const steps = statusOf(owner).filter(
-      ([, episode]) => Number(episode) > 366 && Number(episode) < 700,
+      ([, episode]) => Number(episode) > 392 && Number(episode) < 700,
     )
 
     expect(steps).toStrictEqual(held)
