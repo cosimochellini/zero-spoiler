@@ -30,7 +30,7 @@ const TOLD_LATER: Record<string, Told[]> = {
     ['jaguar-d-saul', 396],
     // Names Hogback, whose record opens at 452.
     ['buhichuck', 452],
-    // Chapter 449 shows only the zombies they lead; their place on the island comes later.
+    // Chapter 449 shows only the zombies they lead.
     ['absalom', 452],
     ['perona', 452],
     ['kumashi', 454],
