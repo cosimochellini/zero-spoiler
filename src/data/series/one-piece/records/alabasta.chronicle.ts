@@ -959,8 +959,8 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Ordini in vacanza', en: 'Orders on holiday' },
         body: {
-          it: 'Mr. Three è in vacanza su un’isola con la sua socia [[miss-goldenweek|Miss Golden Week]]: beve tè e le dice di godersi il riposo. Lei risponde che si annoia. Il foglio che fissa da giorni si rivela essere il loro nuovo ordine del capo, e da lì lui scopre che [[mr-5|Mr. Five]] è stato sconfitto. Non si stupisce: per lui Mr. Five è uno sciocco che si è fidato troppo dei poteri del suo frutto del diavolo. Decide di andare a cercare chi lo ha battuto, per insegnargli cosa significa mettersi contro la loro organizzazione.',
-          en: 'Mr. 3 is on holiday on an island with his partner [[miss-goldenweek|Miss Goldenweek]], drinking tea and telling her to enjoy the time off. She says she is bored. The sheet of paper she has been staring at for days turns out to be their next orders from the boss, and from it he learns that [[mr-5|Mr. 5]] has been beaten. He is not surprised: to him Mr. 5 is a fool who trusted too much in the powers of his devil fruit. He decides to go after whoever beat him and teach them what it means to make an enemy of their organisation.',
+          it: 'Mr. Three è in vacanza su un’isola con la sua socia [[miss-goldenweek|Miss Golden Week]] e beve tè. Lei ha da giorni i nuovi ordini del capo, ma non glielo ha detto. Quando finalmente li legge, lui scopre che [[mr-5|Mr. Five]] è stato sconfitto. Non si stupisce: per lui Mr. Five è uno sciocco che si è fidato troppo dei poteri del suo frutto del diavolo. Decide di andare a cercare chi lo ha battuto, per insegnargli cosa significa mettersi contro la loro organizzazione.',
+          en: 'Mr. 3 is on holiday on an island with his partner [[miss-goldenweek|Miss Goldenweek]], drinking tea. She has had the boss’s next orders for days, but has not told him. When he reads them at last, he learns that [[mr-5|Mr. 5]] has been beaten. He is not surprised: to him Mr. 5 is a fool who trusted too much in the powers of his devil fruit. He decides to go after whoever beat him and teach them what it means to make an enemy of their organisation.',
         },
       },
     },
@@ -1044,8 +1044,8 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Mandato contro Mr. Three', en: 'Sent after Mr. 3' },
         body: {
-          it: 'Ad Alabasta una nave è pronta a salpare, e il suo capitano viene chiamato a bordo. È Mr. Two Bon Kure di Baroque Works, un ballerino con un cappotto a forma di cigno e scarpe da danza a punta. I suoi ordini lo mandano a Little Garden, dove [[mr-3|Mr. Three]] è andato a uccidere la principessa e i pirati che viaggiano con lei. Bon Kure non è mandato ad aiutarlo. Il suo compito è occuparsi proprio di Mr. Three.',
-          en: 'In Alabasta, a ship is ready to sail and its captain is called aboard. He is Bon Clay of Baroque Works, known as Mr. 2: a dancer in a swan coat and pointed ballet shoes. His orders send him to Little Garden, where [[mr-3|Mr. 3]] went to kill the princess and the pirates travelling with her. Bon Clay is not being sent to help him. His job is to deal with Mr. 3 himself.',
+          it: 'Ad Alabasta una nave è pronta a salpare, e il suo capitano viene chiamato a bordo. È Mr. Two Bon Kure di Baroque Works, un ballerino con un cappotto a forma di cigno. I suoi ordini lo mandano a Little Garden, dove [[mr-3|Mr. Three]] è andato a uccidere la principessa e i pirati che viaggiano con lei. Bon Kure non è mandato ad aiutarlo. Il suo compito è occuparsi proprio di Mr. Three.',
+          en: 'In Alabasta, a ship is ready to sail and its captain is called aboard. He is Bon Clay of Baroque Works, known as Mr. 2: a dancer in a swan coat. His orders send him to Little Garden, where [[mr-3|Mr. 3]] went to kill the princess and the pirates travelling with her. Bon Clay is not being sent to help him. His job is to deal with Mr. 3 himself.',
         },
       },
     },

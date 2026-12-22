@@ -1476,6 +1476,7 @@ export const eastBlueChronicles = {
     },
     {
       episode: 186,
+      chapter: 285,
       value: {
         title: { it: 'Lo porta via dall’Arca', en: 'Carrying him off the Ark' },
         body: {
@@ -1750,6 +1751,7 @@ export const eastBlueChronicles = {
     },
     {
       episode: 186,
+      chapter: 285,
       value: {
         title: { it: 'L’ingranaggio che ha rotto', en: 'The gear he broke' },
         body: {
