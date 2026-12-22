@@ -160,8 +160,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 930,
       name: { it: 'Shinobu', en: 'Shinobu' },
       summary: {
-        it: 'Una kunoichi veterana al servizio dei Kozuki, che come tecnica speciale usa la seduzione e si definisce una donna matura.',
-        en: 'A veteran kunoichi in the service of the Kozuki, whose signature move is Seduction Jutsu and who calls herself a mature woman.',
+        it: 'Una kunoichi veterana al servizio dei Kozuki, che dice di eccellere nell’arte della seduzione.',
+        en: 'A veteran kunoichi in the service of the Kozuki, who says she excels in the art of seduction.',
       },
       visual: { art: 'shinobu', tint: 'lavender' },
     },
@@ -270,8 +270,8 @@ export const wano: OnePieceSaga = {
         ],
       },
       summary: {
-        it: 'Un monaco incappucciato che presidia il ponte di Oihagi con una naginata e ruba l’arma a chiunque provi ad attraversarlo.',
-        en: 'A hooded monk who holds the Oihagi Bridge with a naginata and takes the weapon off anyone who tries to cross it.',
+        it: 'Un uomo enorme che presidia il ponte di Oihagi con una naginata e ruba le spade agli spadaccini.',
+        en: 'An enormous man who holds the Oihagi Bridge with a naginata and steals swords from swordsmen.',
       },
       visual: { art: 'gyukimaru', tint: 'red' },
     },
@@ -653,8 +653,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 962,
       name: { it: 'Shimotsuki Ushimaru', en: 'Shimotsuki Ushimaru' },
       summary: {
-        it: 'Il defunto daimyo di Ringo, del clan Shimotsuki, che si vedeva sempre in compagnia di una volpe.',
-        en: 'The late daimyo of Ringo, of the Shimotsuki Clan, always seen in the company of a fox.',
+        it: 'Il defunto daimyo di Ringo, del clan Shimotsuki, che aveva per compagna una volpe.',
+        en: 'The late daimyo of Ringo, of the Shimotsuki Clan, who had a fox for a companion.',
       },
       visual: { art: 'shimotsuki-ushimaru', tint: 'blue' },
     },
@@ -1041,8 +1041,8 @@ export const wano: OnePieceSaga = {
         en: 'Kozuki alliance kunoichi',
       },
       log: {
-        it: 'Kin’emon la chiama come guida mentre la ciurma si traveste per muoversi nel Paese di Wano, e lei si presenta come una vera kunoichi. Si definisce una donna matura, e a un ragazzo che non ne capisce il fascino dice che un giorno lo capirà.',
-        en: 'Kin’emon calls her in as a guide while the crew put on disguises to move about Wano, and she introduces herself as a real kunoichi. She calls herself a mature woman, and tells a young man who does not see the charm of one that someday he will.',
+        it: 'Kin’emon la presenta come alleata mentre la ciurma si traveste per muoversi nel Paese di Wano. È una kunoichi, e dice di eccellere nell’arte della seduzione.',
+        en: 'Kin’emon brings her in as an ally while the crew put on disguises to move about Wano. She is a kunoichi, and says she excels in the art of seduction.',
       },
       status: [{ episode: 912, value: 'alive' }],
       affiliation: [
@@ -1224,7 +1224,7 @@ export const wano: OnePieceSaga = {
         en: 'Oiran of the Flower Capital',
       },
       log: {
-        it: 'Quando esce dalla casa di piacere la città intera si ferma a guardarla, e c’è chi si rovina per lei. A un uomo ha promesso di vivere insieme se avesse pagato la sua libertà, poi ha speso tutto il denaro. Quando lui e altri due provano a ucciderla per strada, vengono fermati, e lei non nasconde di averli usati. Una bambina le fa da assistente.',
+        it: 'Quando esce dalla casa di piacere la città intera si ferma a guardarla, e c’è chi si rovina per lei. A un uomo ha promesso che avrebbero vissuto insieme se avesse pagato la sua libertà, poi ha speso tutto il denaro. Quando lui e altri due provano a ucciderla per strada, vengono fermati, e lei non nasconde di averli usati. Una bambina le fa da assistente.',
         en: 'When she leaves the pleasure house the whole city stops to watch, and there are men who ruin themselves for her. She promised one of them a life together if he paid for her freedom, then spent all the money. When he and two others try to kill her in the street, they are stopped, and she does not hide that she used them. A small girl works as her attendant.',
       },
       status: [
@@ -1281,7 +1281,7 @@ export const wano: OnePieceSaga = {
         en: 'Boss of the Kyoshiro Family',
       },
       log: {
-        it: 'Comanda la famiglia yakuza che porta il suo nome e gestisce il denaro dello shogun. I suoi uomini pretendono soldi da chi vende per strada. Quando un cuoco di soba li sconfigge, lui non si scompone, e fa chiedere ai pirati di Kaido dei sicari da mandargli contro.',
+        it: 'Comanda la famiglia yakuza che porta il suo nome e gestisce il denaro dello shogun. I suoi uomini pretendono soldi da chi vende per strada. Quando un cuoco di soba li sconfigge, lui non si scompone, e fa chiedere ai pirati di Kaido di mandargli contro dei sicari.',
         en: 'He runs the yakuza family that bears his name and handles the shogun’s money. His men demand payment from people who sell in the street. When a soba cook beats them, he is unmoved, and has Kaido’s pirates asked for assassins to send after him.',
       },
       status: [{ episode: 921, value: 'alive' }],
@@ -1340,8 +1340,8 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships.gyukimaru,
       role: { it: 'Ladro di spade', en: 'Sword thief' },
       log: {
-        it: 'Sta in piedi sul ponte di Oihagi con una naginata e il cappuccio calato, e lascia passare soltanto chi gli consegna la spada. Sulla schiena porta un gran numero di armi. Combatte bene, e tiene testa a Zoro.',
-        en: 'He stands on the Oihagi Bridge with a naginata and his hood down, and lets across only those who hand over their sword. On his back he carries a great many weapons. He fights well, and holds his own against Zoro.',
+        it: 'Sta in piedi sul ponte di Oihagi con una naginata, e assale gli spadaccini per prendersi le loro spade. Sulla schiena porta un gran numero di armi. Combatte bene, e tiene testa a Zoro.',
+        en: 'He stands on the Oihagi Bridge with a naginata, and attacks swordsmen to take their swords. On his back he carries a great many weapons. He fights well, and holds his own against Zoro.',
       },
       status: [{ episode: 934, value: 'alive' }],
       affiliation: [
@@ -1461,14 +1461,24 @@ export const wano: OnePieceSaga = {
           },
         },
       ],
+      // Chapter 1159 (p. 13-14): he tells Harald that God Valley is home. No
+      // episode adapts it yet.
+      origin: [
+        {
+          episode: 1180,
+          chapter: 1159,
+          source: 'chapter',
+          value: { it: 'God Valley, West Blue', en: 'God Valley, West Blue' },
+        },
+      ],
     },
     'kozuki-oden': {
       chronicle: wanoChronicles['kozuki-oden'],
       relationships: wanoRelationships['kozuki-oden'],
       role: { it: 'Daimyo di Kuri', en: 'Daimyo of Kuri' },
       log: {
-        it: 'A Wano lo ricordano come un disastro: rubava, si azzuffava e metteva in imbarazzo il castello di suo padre, e la gente di Kuri lo adorava lo stesso. Prese il mare con la ciurma di Barbabianca e poi con quella del Re dei Pirati, e tornò a casa. Vent’anni fa lo giustiziarono nella capitale.',
-        en: 'Wano remembers him as a walking disaster: he stole, he brawled and he shamed his father’s castle, and the people of Kuri loved him for it. He took to the sea with Whitebeard’s crew and then with the King of the Pirates, and came home. Twenty years ago they executed him in the capital.',
+        it: 'A Wano lo ricordano come un disastro: portava via le donne, si azzuffava e metteva in imbarazzo il castello di suo padre, e la gente di Kuri lo adorava lo stesso. Prese il mare con la ciurma di Barbabianca e poi con quella del Re dei Pirati, e tornò a casa. Vent’anni fa lo giustiziarono nella capitale.',
+        en: 'Wano remembers him as a walking disaster: he carried off women, he brawled and he shamed his father’s castle, and the people of Kuri loved him all the same. He took to the sea with Whitebeard’s crew and then with the King of the Pirates, and came home. Twenty years ago they executed him in the capital.',
       },
       status: [{ episode: 960, value: 'deceased' }],
       affiliation: [
@@ -2203,8 +2213,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles.guernica,
       role: { it: 'Agente del CP0', en: 'CP0 agent' },
       log: {
-        it: 'È uno dei due agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti. Quando i Cinque Anziani ordinano di eliminare subito Cappello di Paglia, sale sul tetto della cupola del teschio e si infila nel duello tra Rufy e Kaido, che non gli perdona l’interruzione. Il suo nome si sente solo dopo, quando un marine riferisce a uno dei Cinque Anziani chi ha mandato la fotografia di Rufy, e che dal Cipher Pol non arriva più niente.',
-        en: 'He is one of the two masked CP0 agents who came to Wano to deal with the shogun and then watched the raid on Onigashima from a guest room. When the Five Elders order Straw Hat erased at once, he climbs to the roof of the Skull Dome and breaks into the duel between Luffy and Kaido, who does not forgive the interruption. His name is heard only afterwards, when a Marine tells one of the Five Elders who sent in the photograph of Luffy, and that Cipher Pol has gone silent.',
+        it: 'È uno dei tre agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti. Quando i Cinque Anziani ordinano di eliminare subito Cappello di Paglia, sale sul tetto della cupola del teschio e si infila nel duello tra Rufy e Kaido, che non gli perdona l’interruzione. Il suo nome si sente solo dopo, quando un marine riferisce a uno dei Cinque Anziani chi ha mandato la fotografia di Rufy.',
+        en: 'He is one of the three masked CP0 agents who came to Wano to deal with the shogun and then watched the raid on Onigashima from a guest room. When the Five Elders order Straw Hat erased at once, he climbs to the roof of the Skull Dome and breaks into the duel between Luffy and Kaido, who does not forgive the interruption. His name is heard only afterwards, when a Marine tells one of the Five Elders who sent in the photograph of Luffy.',
       },
       status: [{ episode: 1080, value: 'deceased' }],
       affiliation: [

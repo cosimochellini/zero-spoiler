@@ -677,7 +677,7 @@ const links = {
   },
   kawaHyo: {
     character: 'hyogoro',
-    type: { en: 'Prisoner he protects', it: 'Prigioniero che protegge' },
+    type: { en: 'Fellow prisoner', it: 'Compagno di prigionia' },
     summary: {
       en: 'From his cell, Kawamatsu hopes that Luffy will not let Hyogoro die.',
       it: 'Dalla propria cella, Kawamatsu spera che Rufy non lasci morire Hyogoro.',
