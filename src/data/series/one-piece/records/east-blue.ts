@@ -714,8 +714,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 50,
       name: { it: 'Don Creek', en: 'Don Krieg' },
       summary: {
-        it: 'Il capo di una flotta di cinquanta navi, sconfitto dalla Rotta Maggiore, che sale sul Baratie in armatura dorata a chiedere da mangiare.',
-        en: 'The head of a fifty-ship fleet, beaten by the Grand Line, who boards the Baratie in gilded armour to beg for food.',
+        it: 'Il capo di una flotta di cinquanta navi, che sale sul Baratie in armatura dorata a chiedere da mangiare.',
+        en: 'The head of a fifty-ship fleet, who boards the Baratie in gilded armour to beg for food.',
       },
       visual: { art: 'don-krieg', tint: 'ocher' },
     },
@@ -1323,7 +1323,7 @@ export const eastBlue: OnePieceSaga = {
         { episode: 68, chapter: 83, value: MARINE_ROLE },
       ],
       log: {
-        it: 'Non ha alcun grado e nessuno glielo chiede: basta il nome di suo padre perché i marinai della base chiudano gli occhi su tutto. Ha promesso a un prigioniero legato nel cortile di liberarlo dopo un mese di digiuno, e si diverte a raccontare in giro che non ha nessuna intenzione di mantenere la parola. Chi lo contraddice si sente minacciare di arresto o di morte, in nome di suo padre.',
+        it: 'Non ha alcun grado e nessuno glielo chiede: basta il nome di suo padre perché i marinai della base chiudano gli occhi su tutto. Ha promesso a un prigioniero legato nel cortile di liberarlo dopo un mese di digiuno, e si diverte a raccontare in giro che non ha nessuna intenzione di mantenere la parola. Chi lo contraddice viene minacciato di arresto o di morte, in nome di suo padre.',
         en: 'He holds no rank and nobody asks him to: his father’s name is enough for the Marines of the base to look the other way. He promised the prisoner tied up in the yard his freedom after a month without food, and enjoys telling people he has no intention of keeping his word. Anyone who argues is threatened with arrest or death, in his father’s name.',
       },
       status: [{ episode: 2, value: 'alive' }],
@@ -2357,8 +2357,8 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Fugge dalla Marina, che lo tiene da tre giorni senza mangiare, e arriva al ristorante quasi morto di fame. Al cuoco che gli chiede se può pagare offre una pallottola. Il riso ai frutti di mare che il vice-cuoco gli porta fuori lo fa piangere. Prima di andarsene consiglia al ragazzo con il cappello di paglia di non andare nella Rotta Maggiore.',
-        en: 'He escapes the Marines, who have held him three days without food, and reaches the restaurant half dead of hunger. When a cook asks whether he can pay, he offers a bullet. The seafood rice the sous-chef brings out to him makes him cry. Before he leaves he warns the boy in the straw hat to stay out of the Grand Line.',
+        it: 'Fugge dalla Marina, che lo tiene da tre giorni senza mangiare, e arriva al ristorante quasi morto di fame. Al cuoco che gli chiede se può pagare offre una pallottola. Il riso che il vice-cuoco gli porta fuori lo fa piangere. Prima di andarsene consiglia al ragazzo con il cappello di paglia di non andare nella Rotta Maggiore.',
+        en: 'He escapes the Marines, who have held him three days without food, and reaches the restaurant half dead of hunger. When a cook asks whether he can pay, he offers a bullet. The rice the sous-chef brings out to him makes him cry. Before he leaves he warns the boy in the straw hat to stay out of the Grand Line.',
       },
       status: [
         { episode: 21, value: 'alive' },
@@ -2466,8 +2466,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'Admiral of the Krieg armada',
       },
       log: {
-        it: 'Ha messo insieme la flotta più grande dell’East Blue issando bandiera bianca e attaccando chiunque si avvicinasse. È entrato nella Rotta Maggiore e ne è uscito sconfitto, e la nave con cui arriva al Baratie è ridotta a un relitto. Appena rimesso in piedi, pretende per sé il ristorante che gli ha dato da mangiare.',
-        en: 'He built the largest fleet in the East Blue by running up a white flag and attacking whoever came close. He entered the Grand Line and came out beaten, and the ship he reaches the Baratie in is a wreck. The moment he is back on his feet, he claims the restaurant that fed him for himself.',
+        it: 'Ha messo insieme la flotta più grande dell’East Blue issando bandiera bianca e attaccando chiunque si avvicinasse. La nave con cui arriva al Baratie è ridotta a un relitto. Appena rimesso in piedi, pretende per sé il ristorante che gli ha dato da mangiare.',
+        en: 'He built the largest fleet in the East Blue by running up a white flag and attacking whoever came close. The ship he reaches the Baratie in is a wreck. The moment he is back on his feet, he claims the restaurant that fed him for himself.',
       },
       status: [{ episode: 22, value: 'alive' }],
       affiliation: [
@@ -2996,8 +2996,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'Head of the Revolutionary Army',
       },
       log: {
-        it: 'Garp si lascia scappare il suo nome, davanti a un nipote che non sapeva nemmeno di avere un padre: è a capo dell’Armata Rivoluzionaria ed è l’uomo più ricercato dal Governo Mondiale. A Rogue Town, sotto la pioggia, Smoker aveva già battuto Rufy quando un incappucciato lo ha fermato, e Rufy è riuscito a scappare. Era lui.',
-        en: 'Garp lets his name slip, in front of a grandson who did not know he had a father at all: he leads the Revolutionary Army and is the man the World Government wants most. At Loguetown, in the rain, Smoker had already beaten Luffy when a hooded figure stopped him, and Luffy got away. It was him.',
+        it: 'Garp si lascia scappare il suo nome, davanti a un nipote che non sapeva nemmeno di avere un padre: è a capo dell’Armata Rivoluzionaria ed è l’uomo più ricercato dal Governo Mondiale. A Rogue Town, sotto la pioggia, Smoker aveva già battuto Rufy quando un incappucciato ha fermato il marine, e Rufy è riuscito a scappare. L’incappucciato era lui.',
+        en: 'Garp lets his name slip, in front of a grandson who did not know he had a father at all: he leads the Revolutionary Army and is the man the World Government wants most. At Loguetown, in the rain, Smoker had already beaten Luffy when a hooded figure stopped the Marine, and Luffy got away. The figure was Dragon.',
       },
       status: [{ episode: 314, value: 'alive' }],
       affiliation: [

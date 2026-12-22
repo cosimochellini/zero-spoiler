@@ -721,7 +721,7 @@ export const CHRONICLE_SOURCES = {
   'nami': {
     5: {
       source: 'https://onepiece.fandom.com/wiki/Episode_5',
-      note: 'Threshold entry. Second pass: the first sentence was rewritten to the sourced version — the map stolen from a pirate, the empty chest, three men talked out of their boat (Nami/History, ep 4).',
+      note: 'Threshold entry. Second pass: the first sentence was rewritten to the sourced version — the map stolen from a pirate, the empty chest, three men talked out of their boat (Nami/History, ep 4). #2332: at 5/9 she offers to work with Luffy and changes her mind when he says he is a pirate (Nami/History, chap=9 ep=5); the partnership is chapter 20, episode 8.',
     },
     36: {
       source: 'https://onepiece.fandom.com/wiki/Episode_36',
@@ -4339,7 +4339,7 @@ export const CHRONICLE_SOURCES = {
   'higuma': {
     4: {
       source: 'https://onepiece.fandom.com/wiki/Episode_4',
-      note: 'Threshold entry (#2128). Higuma History, Qref chap=1 ep=4 page=13-18 (bar, smashed bottle, shelf, cowards), page=23-24 and 39 (return, Luffy attacks), page=25-29 and 30-40 (the pirates return, Beckman beats the gang, smoke bomb, the dinghy, Luffy kicked overboard, the sea monster). The bounty of 8,000,000 is his own boast in chapter 1. The Lord of the Coast opens at 504 and is called only a sea monster. Chapter: 1. Verifier (#2150): Italian wording only.',
+      note: 'Threshold entry (#2128). Higuma History, Qref chap=1 ep=4 page=13-18 (bar, smashed bottle, shelf, cowards), page=23-24 and 39 (return, Luffy attacks), page=25-29 and 30-40 (the pirates return, Beckman beats the gang, smoke bomb, the dinghy, Luffy kicked overboard, the sea monster). The bounty of 8,000,000 is his own boast in chapter 1. The Lord of the Coast opens at 504 and is called only a sea monster. Chapter: 1. Verifier (#2150): Italian wording only. #2332: the bottle breaks over Shanks’s head and nothing is poured.',
     },
   },
   'mohji': {
