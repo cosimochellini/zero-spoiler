@@ -126,7 +126,7 @@ const BANKNOTE: Stroke = {
 const AIRSHIP_FIN = 'M30 0 L14 -12 L18 0 L14 12 Z'
 
 /** Tsubone's motorbike, the shape her Rider's High takes. */
-export const MOTORBIKE: Stroke[] = [
+const MOTORBIKE: Stroke[] = [
   { d: `${circle(36, 140, 20)} ${circle(126, 140, 20)}` },
   { d: `${circle(36, 140, 6)} ${circle(126, 140, 6)}`, role: 'soft' },
   { d: 'M36 140 L62 108 H104 L126 140 M62 108 L76 140 H100 L104 108' },

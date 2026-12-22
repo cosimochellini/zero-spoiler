@@ -1478,6 +1478,7 @@ export const egghead: OnePieceSaga = {
       epithet: [
         {
           episode: 1119,
+          chapter: 1085,
           value: { it: 'Nefertari D. Lili', en: 'Nefertari D. Lili' },
         },
       ],

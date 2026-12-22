@@ -93,7 +93,7 @@ export const TROUPE_SPIDER: Stroke[] = [
  * guards: his Dance of the Serpent's Bite stage and the ability's drawing
  * keep it.
  */
-export const KALLUTO_FAN: Stroke[] = [
+const KALLUTO_FAN: Stroke[] = [
   {
     d: 'M110.2 174.3 L84.5 169.7 A36 36 0 0 1 126.3 140.5 L121.7 166.2 Z',
     role: 'accent',

@@ -13,7 +13,7 @@ import { NEN_NEEDLE } from './arena-abilities'
  * Baise's lipstick standing open: both her drawings keep it, and so does
  * Instant Lover's.
  */
-export const LIPSTICK: Stroke[] = [
+const LIPSTICK: Stroke[] = [
   { d: 'M62 150 V96 M98 96 V150' },
   { d: ellipse(80, 150, 18, 5) },
   { d: ellipse(80, 96, 18, 5) },
@@ -38,7 +38,7 @@ const LIPSTICK_CAP: Stroke[] = [
  * A pair of lips in tint, the sign of Baise's kiss: drawn as a symbol, never
  * as part of a face (owner, 2026-11-16). Instant Lover draws it.
  */
-export const KISS: Stroke[] = [
+const KISS: Stroke[] = [
   {
     d: 'M98 98 C102 93 106 88 110 88 C113 88 115 90 116 91 C117 90 119 88 122 88 C126 88 130 93 134 98 C128 106 122 110 116 110 C110 110 104 106 98 98 Z',
     role: 'accent',
@@ -76,7 +76,7 @@ const DOG: Stroke[] = [
  * opening dark and empty, the robe's collar, body and sleeves. Eleven Black
  * Children draws the figures behind with it.
  */
-export const TOCINO_ROBE_OUTLINE: Stroke[] = [
+const TOCINO_ROBE_OUTLINE: Stroke[] = [
   { d: 'M67 40 C62 26 68 10 80 8 C92 10 98 26 93 40' },
   { d: 'M72 39 C70 28 74 18 80 17 C86 18 90 28 88 39', role: 'soft' },
   { d: 'M73 33 L85 22 M74 38 L88 26 M81 39 L88 33', role: 'ambient' },
@@ -90,7 +90,7 @@ export const TOCINO_ROBE_OUTLINE: Stroke[] = [
  * One of Tocino's figures in black: an empty hooded robe, its far half
  * hatched.
  */
-export const TOCINO_ROBE: Stroke[] = [
+const TOCINO_ROBE: Stroke[] = [
   ...TOCINO_ROBE_OUTLINE,
   { d: 'M32 112 A8 3.5 12 1 0 47 117 A8 3.5 12 1 0 32 112', role: 'soft' },
   { d: 'M128 112 A8 3.5 -12 1 1 113 117 A8 3.5 -12 1 1 128 112', role: 'soft' },
@@ -102,7 +102,7 @@ export const TOCINO_ROBE: Stroke[] = [
 ]
 
 /** The figure's sword, the guard in tint. */
-export const TOCINO_SWORD: Stroke[] = [
+const TOCINO_SWORD: Stroke[] = [
   { d: 'M117 104 L148 30 L152 34 L124 106' },
   { d: 'M110 100 L130 110', role: 'accent' },
   { d: 'M118 108 L114 118 M124 110 L120 120', role: 'soft' },
@@ -174,7 +174,7 @@ const CEMETERY_BUILDING: Stroke[] = [
  * Uvogin's bearskin vest in 3/4, open at the front: shaggy fur at the collar
  * and armholes, the fur edging in tint, the far panel turning away hatched.
  */
-export const UVOGIN_VEST: Stroke[] = [
+const UVOGIN_VEST: Stroke[] = [
   { d: 'M62 32 L34 42 C44 54 44 72 36 82 L32 152 H76 L78 66 Z' },
   { d: 'M96 32 L114 40 C106 52 106 70 112 80 L116 150 L92 152 L90 66 Z' },
   { d: 'M62 32 Q79 40 96 32 M76 148 C80 146 88 146 92 148', role: 'soft' },
@@ -276,7 +276,7 @@ const PAKUNODA_READING: Stroke = {
  * turned to the reader with its chambers and the grip's far side hatched:
  * Memory Bomb and both her later stages draw it.
  */
-export const PAKUNODA_REVOLVER: Stroke[] = [
+const PAKUNODA_REVOLVER: Stroke[] = [
   {
     d: 'M64 80 H52 L46 84 L40 78 L36 80 L42 90 L48 100 H64 M48 100 L36 146 Q35 152 41 152 H52 Q57 152 58 147 L64 104',
   },
@@ -301,7 +301,7 @@ export const PAKUNODA_REVOLVER: Stroke[] = [
 ]
 
 /** A conjured Memory Bomb in tint, leaving the revolver's muzzle. */
-export const MEMORY_BOMB_SHOT: Stroke[] = [
+const MEMORY_BOMB_SHOT: Stroke[] = [
   {
     d: 'M132 86 H144 C150 86 154 90.5 154 90.5 C154 90.5 150 95 144 95 H132 Z',
     role: 'accent',
@@ -344,7 +344,7 @@ export const BONOLENOV_GLOVE: Stroke[] = [
 ]
 
 /** The canister of Blinky, the vacuum cleaner Shizuku conjures, in 3/4. */
-export const BLINKY_CANISTER: Stroke[] = [
+const BLINKY_CANISTER: Stroke[] = [
   { d: 'M28 152 V112 C28 92 44 84 64 84 C84 84 100 92 100 112 V152 Z' },
   { d: 'M56 85 C62 77 70 74 78 74 C98 74 114 82 114 102 V142 L100 152' },
   { d: 'M100 112 L114 102', role: 'soft' },
@@ -355,7 +355,7 @@ export const BLINKY_CANISTER: Stroke[] = [
  * the air drawn in by it. Blinky's own drawing puts a face on the canister;
  * Shizuku's stage leaves it out.
  */
-export const BLINKY_HOSE: Stroke[] = [
+const BLINKY_HOSE: Stroke[] = [
   { d: 'M104 140 l7 -6 M104 126 l7 -6 M104 112 l7 -6', role: 'ambient' },
   {
     d: 'M92 76 C100 48 138 40 144 68 C148 88 140 116 140 140 M100 80 C106 60 132 54 136 72 C140 90 132 116 132 140',
@@ -389,7 +389,7 @@ export const KORTOPI_VASE: Stroke[] = [
 ]
 
 /** Basho's writing brush, its tip in tint and the handle's shade hatched. */
-export const BASHO_BRUSH: Stroke[] = [
+const BASHO_BRUSH: Stroke[] = [
   { d: 'M34 58 L42 50 L100 108 L92 116 Z' },
   { d: 'M92 116 L100 108 L107 115 L99 123 Z', role: 'soft' },
   {
@@ -404,7 +404,7 @@ export const BASHO_BRUSH: Stroke[] = [
  * knot on top with its two ends lying over in tint, the folds gathered up
  * into it and the far side hatched. His drawing and Fun Fun Cloth's keep it.
  */
-export const OWL_BUNDLE: Stroke[] = [
+const OWL_BUNDLE: Stroke[] = [
   {
     d: 'M24 146 C14 118 36 92 66 88 M94 88 C124 92 146 118 136 146 C120 158 40 158 24 146',
   },
@@ -474,7 +474,7 @@ export const NEON_PEN: Stroke[] = [
  * flying on from each. Drawn about the origin. Franklin's drawing and
  * Double Machine Gun's keep it.
  */
-export const MACHINE_GUN_HAND: Stroke[] = [
+const MACHINE_GUN_HAND: Stroke[] = [
   { d: 'M12.4 -16.3 C2 -20 -12 -14 -50 -10 M13.5 15.4 C2 20 -12 18 -50 16' },
   {
     d: 'M12.4 -16.3 L40 -39.4 M18.2 -9.4 L45.8 -32.5 M18.3 -9.2 L57.1 -18.9 M20.5 -0.5 L59.3 -10.1 M20.5 -0.6 L57.8 6.6 M18.8 8.2 L56.1 15.5 M18.8 8.1 L43.1 25.7 M13.5 15.4 L37.8 33',
@@ -502,7 +502,7 @@ export const MACHINE_GUN_HAND: Stroke[] = [
  * and the crater it blasts open: Big Bang Impact's drawing and Uvogin's
  * stage keep it.
  */
-export const BIG_BANG_IMPACT: Stroke[] = [
+const BIG_BANG_IMPACT: Stroke[] = [
   { d: 'M68 6 L70 64 M104 6 L102 66' },
   { d: 'M58 100 C56 88 58 74 64 66 C68 60 102 60 106 68 L110 98 L106 122' },
   { d: 'M70 104 V124 M82 104 V124 M94 104 V124', role: 'soft' },
@@ -533,7 +533,7 @@ export const BIG_BANG_IMPACT: Stroke[] = [
  * a bat's wings spread in tint, the blank screen and keys on the front and
  * the side hatched. Black Voice's drawing and his own stage keep it.
  */
-export const SHALNARK_PHONE: Stroke[] = [
+const SHALNARK_PHONE: Stroke[] = [
   {
     d: 'M56 78 H86 Q90 78 90 82 V150 Q90 154 86 154 H56 Q52 154 52 150 V82 Q52 78 56 78 Z',
   },
@@ -555,7 +555,7 @@ export const SHALNARK_PHONE: Stroke[] = [
 ]
 
 /** The open arcs of Black Voice's control, going out from the phone. */
-export const BLACK_VOICE_ARCS: Stroke = {
+const BLACK_VOICE_ARCS: Stroke = {
   d: 'M104 98 Q112 106 104 114 M112 90 Q124 106 112 122 M120 82 Q136 106 120 130',
   role: 'ambient',
 }
@@ -661,7 +661,7 @@ const PHINKS_NEMES: Stroke[] = [
  * the forearm under it: his Ripper Cyclotron stage and the ability's
  * drawing keep it.
  */
-export const PHINKS_FIST: Stroke[] = [
+const PHINKS_FIST: Stroke[] = [
   {
     d: 'M94 112 C94 104 106 104 106 112 C106 104 118 104 118 112 C118 104 130 104 130 112 C130 104 142 104 142 112 V134 C142 144 132 148 118 148 C104 148 94 144 94 134 Z',
   },
@@ -677,7 +677,7 @@ export const PHINKS_FIST: Stroke[] = [
  * spread wings at its top: his Autopilot stage and the ability's drawing
  * keep it.
  */
-export const SHALNARK_ANTENNA: Stroke[] = [
+const SHALNARK_ANTENNA: Stroke[] = [
   { d: 'M0 0 L-2 -40 H2 Z' },
   {
     d: 'M-5 -40 C-6 -48 6 -48 5 -40 M-4 -46 L-7 -52 L-2 -48 M4 -46 L7 -52 L2 -48 M-4 -44 C-10 -50 -18 -50 -22 -46 C-18 -44 -16 -42 -16 -40 C-12 -42 -8 -42 -5 -41 M4 -44 C10 -50 18 -50 22 -46 C18 -44 16 -42 16 -40 C12 -42 8 -42 5 -41',

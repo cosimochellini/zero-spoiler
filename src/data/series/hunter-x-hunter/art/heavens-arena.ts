@@ -89,7 +89,7 @@ const TIGER_JAW: Stroke[] = [
  * upper turned over, with the open lines of the bite closing between them.
  * The ability's drawing and his own share it.
  */
-export const TIGER_BITE_HANDS: Stroke[] = [
+const TIGER_BITE_HANDS: Stroke[] = [
   ...TIGER_JAW,
   ...moved(softened(TIGER_JAW), 'translate(0 236) scale(1 -1)'),
   { d: 'M122 108 l14 -4 M124 118 h16 M122 128 l14 4', role: 'ambient' },
@@ -101,7 +101,7 @@ export const TIGER_BITE_HANDS: Stroke[] = [
  * the handles of his two whips standing in their holder at the back with
  * the lashes coiled. His drawing and Aura Burst's share it.
  */
-export const RIEHLVELT_CHAIR: Stroke[] = [
+const RIEHLVELT_CHAIR: Stroke[] = [
   { d: ellipse(62, 112, 34, 36) },
   { d: ellipse(62, 112, 27, 29), role: 'accent' },
   {
@@ -123,7 +123,7 @@ export const RIEHLVELT_CHAIR: Stroke[] = [
  * Aura Burst: open lines of aura streaming back from the back of
  * Riehlvelt's chair, behind the whip holder.
  */
-export const AURA_JET: Stroke = {
+const AURA_JET: Stroke = {
   d: 'M18 74 L2 68 M18 84 L-2 84 M18 94 L2 100 M20 64 L8 56',
   role: 'ambient',
 }
@@ -134,7 +134,7 @@ export const AURA_JET: Stroke = {
  * its widest part in tint, the stem and the light along its near side. His
  * drawing and the drawings of his three abilities share it.
  */
-export const GIDO_TOP: Stroke[] = [
+const GIDO_TOP: Stroke[] = [
   {
     d: 'M54 72 C54 60 106 60 106 72 C106 84 54 84 54 72 Z M54 72 C54 92 64 112 76 130 L80 140 L84 130 C96 112 106 92 106 72',
   },
@@ -152,7 +152,7 @@ export const GIDO_TOP: Stroke[] = [
  * Gido spinning as a top, Tornado Top: the conical hat in tint, his robe
  * flared into a bell below it and his metal peg leg as the point. No face.
  */
-export const GIDO_SPINNING: Stroke[] = [
+const GIDO_SPINNING: Stroke[] = [
   { d: `M44 60 L80 20 L116 60 ${ellipse(80, 60, 36, 9)}`, role: 'accent' },
   {
     d: `M58 68 C60 96 44 114 24 126 M102 68 C100 96 116 114 136 126 ${ellipse(80, 126, 56, 12)}`,
@@ -161,7 +161,7 @@ export const GIDO_SPINNING: Stroke[] = [
 ]
 
 /** The open lines of Gido's turn round the bell of his robe and his peg. */
-export const SPIN_ARCS: Stroke = {
+const SPIN_ARCS: Stroke = {
   d: 'M14 98 Q6 118 18 136 M146 98 Q154 118 142 136 M56 156 Q80 168 104 156',
   role: 'ambient',
 }

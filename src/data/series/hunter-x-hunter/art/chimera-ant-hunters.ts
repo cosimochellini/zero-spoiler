@@ -55,7 +55,7 @@ const PALM_CUP: Stroke[] = [
  * Palm's crystal ball, its rim, and the glint on the glass. The ball on its
  * merman and the orb on her forehead are both drawn from it.
  */
-export const PALM_BALL: Stroke[] = [
+const PALM_BALL: Stroke[] = [
   { d: circle(0, 0, 10), role: 'accent' },
   { d: 'M-6 -2 Q-5 -6 -1 -7', role: 'soft' },
 ]
@@ -65,7 +65,7 @@ export const PALM_BALL: Stroke[] = [
  * its strands soft and the far side hatched. Her stage and the ability's
  * drawing share it.
  */
-export const BLACK_WIDOW: Stroke[] = [
+const BLACK_WIDOW: Stroke[] = [
   { d: `${ellipse(80, 44, 46, 9)} M58 42 Q60 22 80 20 Q100 22 102 42` },
   { d: 'M38 46 Q80 54 122 46', role: 'soft' },
   {
@@ -142,7 +142,7 @@ const KNUCKLE_COAT: Stroke[] = [
  * the left and the bowl's rim in tint, its far side hatched. Both of Morel's
  * drawings keep it.
  */
-export const MOREL_PIPE: Stroke[] = [
+const MOREL_PIPE: Stroke[] = [
   { d: 'M116 112 Q116 150 132 154 Q148 150 148 112', role: 'soft' },
   { d: ellipse(132, 112, 16, 5), role: 'accent' },
   { d: 'M117 132 L18 135 M117 144 L18 141 M18 135 L8 137 L18 141' },
@@ -174,7 +174,7 @@ const MOREL_PINCE_NEZ: Stroke[] = [
 ]
 
 /** A small smoke rabbit sitting up, facing right, its feet at 0 0. */
-export const SMOKE_RABBIT =
+const SMOKE_RABBIT =
   'M-9 0 Q-13 -10 -4 -13 Q2 -18 6 -14 Q9 -10 4 -8 Q3 -3 6 0 Z M1 -16 L-2 -27 Q0 -29 3 -17 M3 -16 L6 -26 Q8 -26 6 -15'
 
 /**
@@ -197,7 +197,7 @@ const SHOOT_ROBE: Stroke[] = [
 ]
 
 /** One of Shoot's floating hands, open, its fingers up, at 0 0. */
-export const SHOOT_HAND =
+const SHOOT_HAND =
   'M-7 8 Q-9 -2 -7 -8 Q-5 -10 -4 -6 V-14 Q-2 -16 0 -14 V-7 V-15 Q2 -17 4 -15 V-6 Q6 -12 8 -10 Q9 -2 6 8 Z'
 
 /**
@@ -263,7 +263,7 @@ const KNOV_TIE =
  * its edge in tint and the opening hatched. Shared by his portal stage and
  * the ability's drawing.
  */
-export const KNOV_PORTAL: Stroke[] = [
+const KNOV_PORTAL: Stroke[] = [
   { d: ellipse(116, 168, 36, 10), role: 'accent' },
   { d: ellipse(116, 168, 26, 6), role: 'soft' },
   {
@@ -280,7 +280,7 @@ export const KNOV_PORTAL: Stroke[] = [
  * A.P.R., Hakoware's small winged mascot, seen from behind: no face and no
  * number. Shared by Knuckle's stage and the ability's drawing.
  */
-export const APR: Stroke[] = [
+const APR: Stroke[] = [
   { d: ellipse(136, 26, 11, 10) },
   {
     d: 'M126 22 Q116 12 112 20 Q118 22 126 28 M146 22 Q156 12 158 20 Q154 22 146 28',
@@ -293,7 +293,7 @@ export const APR: Stroke[] = [
  * The birdcage of Shoot's Hotel Rafflesia standing on its round base, in
  * tint. Shared by his stage and the ability's drawing.
  */
-export const SHOOT_CAGE: Stroke[] = [
+const SHOOT_CAGE: Stroke[] = [
   {
     d: `M116 150 V128 Q116 112 130 112 Q144 112 144 128 V150 M123 114 V150 M130 112 V150 M137 114 V150 ${ellipse(130, 150, 14, 3)}`,
     role: 'accent',
