@@ -788,24 +788,25 @@ one starts in every unit (One Piece's `east-blue`, the saga filed as an arc,
 #2037). Game of Thrones files no arc record. Each of its seasons has a page
 under its heading's id (`SeriesArchive.seasonPages`). The page opens at the
 season's first episode in the show's table and runs over that season's episodes,
-so season 5 is episodes 41–50, though its heading opens at its first record,
-episode 42 (#2065). A season page is show material: a book reader's copy
-(`~/data/source`) has none, so the index and every season page are a 404 for
-that reader, and no handle stands for one. A reader with no bookmark keeps them,
-gated in both units as on every page he lands on: the index opens season 1,
-whose bands open to the demo's end. Season pages come after the records in the
-handle table, so no record's ordinal moves. A season lists the places first seen
-in it, since the series files places under no arc. `arcTableOf`
-(`src/data/arcs.ts`) holds each arc's saga and its stretch in each unit, from
-its start to the point before the next arc, once per copy of the archive; the
-pages (`src/server/archive/arcs.server.ts`) gate a few dozen arcs per request,
-and the sitemap reads the same table. The table also answers which arc is at a
-point in a unit (`at`, over `route`, every arc the unit tells, saga headings
-included; the later of two that start together), for the home page, a record's
-debut, the filler guide and the saga dialog. The arc pages are linked where a
-reader meets arcs (#2003): the bar, after Places ("Arcs", "Seasons"); the home's
-fold, under the arc it names ("Arc page"); a record's debut, whose arc name goes
-to its page; and the welcome block. Every link names an arc already in the page,
+so season 5 is episodes 41–50. Its heading opens there too: a season heading's
+episode is the table's (`headingEpisode`, #2065), its chapter its first
+record's. A season page is show material: a book reader's copy (`~/data/source`)
+has none, so the index and every season page are a 404 for that reader, and no
+handle stands for one. A reader with no bookmark keeps them, gated in both units
+as on every page he lands on: the index opens season 1, whose bands open to the
+demo's end. Season pages come after the records in the handle table, so no
+record's ordinal moves. A season lists the places first seen in it, since the
+series files places under no arc. `arcTableOf` (`src/data/arcs.ts`) holds each
+arc's saga and its stretch in each unit, from its start to the point before the
+next arc, once per copy of the archive; the pages
+(`src/server/archive/arcs.server.ts`) gate a few dozen arcs per request, and the
+sitemap reads the same table. The table also answers which arc is at a point in
+a unit (`at`, over `route`, every arc the unit tells, saga headings included;
+the later of two that start together), for the home page, a record's debut, the
+filler guide and the saga dialog. The arc pages are linked where a reader meets
+arcs (#2003): the bar, after Places ("Arcs", "Seasons"); the home's fold, under
+the arc it names ("Arc page"); a record's debut, whose arc name goes to its
+page; and the welcome block. Every link names an arc already in the page,
 reached by the reader, so its page is open to them. Whether a reader gets arc
 pages at all is decided in the browser, from the public description and the
 bookmark (`readsPage` in `src/lib/progress/series.ts`, read through

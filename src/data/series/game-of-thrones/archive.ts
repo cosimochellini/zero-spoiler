@@ -21,8 +21,21 @@ import { sagas as seasons } from './sagas'
  * Game of Thrones' archive: its seasons, the first season's main cast
  * (#852), its other recurring characters (#1006, …) and its places (#853). A season with no record has nothing to
  * head, shelve or sweep, so the engine reads only the seasons that file one.
+ * Each season's heading opens at the season's first episode in the show's
+ * table (`Saga.headingEpisode`), as its page does (#2002): records an earlier
+ * module files can debut in a season's first episode before the season's
+ * own first record does, as three do in season 5's (#2065).
  */
-const sagas = seasons.filter((season) => season.entries.length > 0)
+const sagas: (typeof seasons)[number][] = []
+for (const [at, season] of seasons.entries()) {
+  const first = SERIES.seasons.find(({ number }) => number === at + 1)?.first
+  if (first === undefined) {
+    throw new Error(`${season.name.en} is no season of the show's table`)
+  }
+  if (season.entries.length > 0) {
+    sagas.push({ ...season, headingEpisode: first })
+  }
+}
 
 /**
  * The drawings, less the heading drawing of a season with no record yet.
@@ -252,8 +265,8 @@ const { core } = sagaArchive({
 
 /**
  * A season's page (#2002): its heading, opening at the season's first
- * episode in the show's table rather than at its first record, so season 5
- * opens at episode 41. The chapter, the stage's first in the books, only
+ * episode in the show's table, as the heading itself does (`headingEpisode`,
+ * #2065), so season 5 opens at episode 41. The chapter, the stage's first in the books, only
  * gates it for a reader with no bookmark. No source, even for a season the
  * show alone tells: a page is the show's and the books are kept from it by
  * their copy (`copyIn`), so a visitor meets it plain, as seasons 1 to 6,

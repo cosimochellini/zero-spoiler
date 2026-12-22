@@ -369,6 +369,14 @@ export interface Saga<V extends Vocabulary = Vocabulary> {
    */
   heading?: Pick<Entity, 'id' | 'summary' | 'visual'>
   /**
+   * The episode the saga's own heading opens at, where the saga is a season
+   * of the show's table: Game of Thrones' seasons open at their first
+   * episode, not their first record's (#2065). Without it the heading opens
+   * at the earliest record the saga tells in episodes. Its chapter is its
+   * first record's either way.
+   */
+  headingEpisode?: number
+  /**
    * The stretch's own name. Most of One Piece's sagas hold several arcs, so
    * no arc record names the whole of one. Not gated: saga names are not
    * spoilers (owner, 2026-10-17).

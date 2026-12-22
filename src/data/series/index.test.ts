@@ -764,9 +764,10 @@ describe.each(LOADED_SERIES)(
       },
     )
 
-    // The heading opens at the season's first record in each medium
+    // The heading opens at the season's first episode in the show's table
+    // (`Saga.headingEpisode`) and at its first record in the books
     // (`headingOf` in `~/data/shelves`), which a stage still being filed may
-    // hold past the demo's next episode or chapter, never before it.
+    // hold past the demo's next chapter, never before it.
     it.skipIf(second.length > 0 || heading.length === 0)(
       'opens its second season’s heading after its demo',
       () => {

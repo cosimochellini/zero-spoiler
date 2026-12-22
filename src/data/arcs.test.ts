@@ -61,9 +61,6 @@ const holds = (span: ArcStretch | undefined, point: number): boolean =>
   && span.first <= point
   && (span.last === undefined || point <= span.last)
 
-/** Text in alphabetical order. */
-const byText = (a: string, b: string): number => a.localeCompare(b)
-
 /** The arc record at a point that has a page, if any; a season is not one. */
 function arcPagedAt(
   table: ArcTable,
@@ -178,14 +175,10 @@ describe.each(LOADED_SERIES)('$slug’s arc table', ({ archive }) => {
       return season !== null && season !== table.at('episode', point)?.id
     })
 
-    // Season 5's heading opens at its own first record, episode 42, so the
-    // three records of episode 41 that earlier modules file are under
-    // season 4 there and under season 5 on its page (#2065).
-    expect(idsIn(wrong).toSorted(byText)).toStrictEqual(
-      archive.series.slug === 'game-of-thrones' ?
-        ['bowen-marsh', 'rhaegal', 'viserion']
-      : [],
-    )
+    // Game of Thrones' season headings open at the season's first episode,
+    // as its pages do, so the three records of episode 41 that earlier
+    // modules file are under season 5 on both (#2065).
+    expect(idsIn(wrong)).toStrictEqual([])
   })
 
   it('orders the arcs both units tell the same way in both', () => {

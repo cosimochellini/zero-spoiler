@@ -156,7 +156,8 @@ export function shelvesOf(
  * What heads each saga, in saga order: its arc records, or, where it files
  * none, one heading built from the saga itself (`Saga.heading`). A built
  * heading opens in each unit at the earliest entry that unit's source tells,
- * and is one source's alone when the other tells none of the saga.
+ * or, in episodes, at the saga's `headingEpisode` where it gives one, and is
+ * one source's alone when the other tells none of the saga.
  */
 export function headingsOf(sagas: Saga[]): Entity[] {
   return sagas.flatMap((saga) => {
@@ -166,7 +167,7 @@ export function headingsOf(sagas: Saga[]): Entity[] {
 }
 
 /** An arc-less saga's heading, as a record of kind `arc` no page links to. */
-function headingOf({ entries, heading, name }: Saga): Entity {
+function headingOf({ entries, heading, headingEpisode, name }: Saga): Entity {
   if (heading === undefined || entries.length === 0) {
     throw new Error(`${name.en} files no arc record, so it needs a heading`)
   }
@@ -184,7 +185,7 @@ function headingOf({ entries, heading, name }: Saga): Entity {
     ...heading,
     kind: 'arc',
     name,
-    revealedAtEpisode: startIn('episode'),
+    revealedAtEpisode: headingEpisode ?? startIn('episode'),
     revealedAtChapter: startIn('chapter'),
     ...(source !== undefined && { source }),
   }
