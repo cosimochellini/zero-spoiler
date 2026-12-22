@@ -1008,8 +1008,8 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Princess of the Ryugu Kingdom',
       },
       log: {
-        it: 'È la figlia più piccola del re e l’unica femmina, una sirena grande quasi quanto il suo squalo e pronta a piangere per un nonnulla. Quando lo squalo non tornava a casa, ha pianto senza sosta. Si sveglia con Rufy addosso, e gli chiede se anche lui è venuto a prendersi la sua vita.',
-        en: 'She is the king’s youngest child and his only daughter, a mermaid nearly as big as her shark and ready to cry at nothing at all. While the shark was missing, she cried without stopping. She wakes to find Luffy on top of her, and asks him whether he too has come to take her life.',
+        it: 'È la figlia più piccola del re e l’unica femmina, una sirena gigantesca e pronta a piangere per un nonnulla. Quando lo squalo non tornava a casa, ha pianto senza sosta. Si sveglia con Rufy addosso, e gli chiede se anche lui è venuto a ucciderla.',
+        en: 'She is the king’s youngest child and his only daughter, a gigantic mermaid, ready to cry at nothing at all. While the shark was missing, she cried without stopping. She wakes to find Luffy on top of her, and asks him whether he too has come to take her life.',
       },
       status: [
         { episode: 531, value: 'alive' },

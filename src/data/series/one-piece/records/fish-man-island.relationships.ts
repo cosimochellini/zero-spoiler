@@ -370,8 +370,8 @@ const links = {
     character: 'shirahoshi',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'The princes seek to protect Shirahoshi from Decken.',
-      it: 'I principi cercano di proteggere Shirahoshi da Decken.',
+      en: 'Shirahoshi is the princes’ younger sister.',
+      it: 'Shirahoshi è la sorella minore dei principi.',
     },
   },
   fukaboshiOtohimeMother: {
