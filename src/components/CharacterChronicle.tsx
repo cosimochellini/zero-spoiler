@@ -344,7 +344,8 @@ const styles = stylex.create({
     overflowWrap: 'anywhere',
   },
   // The dot between two names, set apart so a run of six still reads as six.
-  dot: { paddingInline: space.xs3, color: color.ink2, whiteSpace: 'pre' },
+  // Its spaces are kept, and a line may end at them rather than inside a name.
+  dot: { paddingInline: space.xs3, color: color.ink2, whiteSpace: 'pre-wrap' },
   title: {
     margin: 0,
     color: color.ink,
