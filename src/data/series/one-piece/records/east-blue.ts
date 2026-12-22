@@ -989,6 +989,11 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
+        // are tied up from 598/672; the step waits for the story (#2294).
+        { episode: 599, chapter: 673, value: 'captured' },
+        // Episode 603 adapts chapter 677: Law gets everyone out.
+        { episode: 603, chapter: 677, value: 'alive' },
         // Episode 811 adapts chapter 846: Big Mom’s army takes him and
         // Nami prisoner outside Sweet City (#1554, #2256).
         { episode: 811, chapter: 846, value: 'captured' },
@@ -1682,6 +1687,16 @@ export const eastBlue: OnePieceSaga = {
         // Episode 366 adapts chapter 471: she wakes at the altar and knocks
         // him out.
         { episode: 366, chapter: 471, value: 'alive' },
+        // Episode 580 adapts chapter 656: men in hazmat suits gas the crew on
+        // the Sunny and carry off four of them (#2294).
+        { episode: 580, chapter: 656, value: 'captured' },
+        // Episode 582 adapts chapter 657: Franky blasts a way out of the cell.
+        { episode: 582, chapter: 657, value: 'alive' },
+        // Episode 592 adapts chapter 666: Rock and Scotch take her, in
+        // Franky’s body (#2294).
+        { episode: 592, chapter: 666, value: 'captured' },
+        // Episode 593 adapts chapter 667: Law cuts Scotch down.
+        { episode: 593, chapter: 667, value: 'alive' },
         // Episode 811 adapts chapter 846: Big Mom’s army takes her and
         // Luffy prisoner outside Sweet City (#1554, #2256).
         { episode: 811, chapter: 846, value: 'captured' },
@@ -2204,6 +2219,11 @@ export const eastBlue: OnePieceSaga = {
       },
       status: [
         { episode: 20, value: 'alive' },
+        // Episode 580 adapts chapter 656: men in hazmat suits gas the crew on
+        // the Sunny and carry off four of them (#2294).
+        { episode: 580, chapter: 656, value: 'captured' },
+        // Episode 582 adapts chapter 657: Franky blasts a way out of the cell.
+        { episode: 582, chapter: 657, value: 'alive' },
         // Episode 842 adapts chapter 871: Galette binds him, Reiju and Luffy
         // on the roof of the chateau (#1554, #2256).
         { episode: 842, chapter: 871, value: 'captured' },
@@ -2843,6 +2863,11 @@ export const eastBlue: OnePieceSaga = {
         { episode: 106, chapter: 169, value: 'captured' },
         // Episode 109 adapts chapter 176: Mr. 3’s wax key opens the cage.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
+        // are tied up from 598/672; the step waits for the story (#2294).
+        { episode: 599, chapter: 673, value: 'captured' },
+        // Episode 603 adapts chapter 677: Law gets everyone out.
+        { episode: 603, chapter: 677, value: 'alive' },
       ],
       affiliation: [
         {
@@ -2899,7 +2924,14 @@ export const eastBlue: OnePieceSaga = {
         it: 'Serve a Rogue Town agli ordini di un capitano che fuma due sigari alla volta, e lo segue con una katana al fianco. Riconosce una spada pregiata a colpo d’occhio e si è messa in testa di strapparle tutte alle mani sbagliate. Cade, perde gli occhiali e chiede scusa, e nessuno dei suoi uomini si permette di riderne.',
         en: 'She serves at Loguetown under a captain who smokes two cigars at once, and follows him with a katana at her side. She knows a fine sword at a glance and has decided to take every one of them out of the wrong hands. She trips, loses her glasses and apologises, and none of her men would dare laugh.',
       },
-      status: [{ episode: 49, value: 'alive' }],
+      status: [
+        { episode: 49, value: 'alive' },
+        // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
+        // are tied up from 598/672; the step waits for the story (#2294).
+        { episode: 599, chapter: 673, value: 'captured' },
+        // Episode 603 adapts chapter 677: Law gets everyone out.
+        { episode: 603, chapter: 677, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 49,

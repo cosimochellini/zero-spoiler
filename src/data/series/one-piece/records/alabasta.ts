@@ -1421,6 +1421,11 @@ export const alabasta: OnePieceSaga = {
       },
       status: [
         { episode: 83, value: 'alive' },
+        // Episode 580 adapts chapter 656: men in hazmat suits gas the crew on
+        // the Sunny and carry off four of them (#2294).
+        { episode: 580, chapter: 656, value: 'captured' },
+        // Episode 582 adapts chapter 657: Franky blasts a way out of the cell.
+        { episode: 582, chapter: 657, value: 'alive' },
         // Episode 797 adapts chapter 836: Brûlée shows him and Carrot shut in
         // her mirror (#2294). At 796/835 the trees only overrun him.
         { episode: 797, chapter: 836, value: 'captured' },
@@ -2148,6 +2153,11 @@ export const alabasta: OnePieceSaga = {
       },
       status: [
         { episode: 130, value: 'alive' },
+        // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
+        // are tied up from 598/672; the step waits for the story (#2294).
+        { episode: 599, chapter: 673, value: 'captured' },
+        // Episode 603 adapts chapter 677: Law gets everyone out.
+        { episode: 603, chapter: 677, value: 'alive' },
         // Episode 1178 adapts chapter 1148, where Sommers restrains her with
         // his thorns just before Gaban arrives (#1554). Sanji burns them away in chapter 1175,
         // past the last aired episode.

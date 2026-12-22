@@ -1099,7 +1099,14 @@ export const summitWar: OnePieceSaga = {
         it: 'Uno degli undici pirati con una taglia sopra i cento milioni approdati a Sabaody nello stesso mese. Siede in un bar con la ciurma, guarda Rufy prendere a pugni un Nobile Mondiale e sorride, cosa che nessun altro nella stanza fa. Porta una spada lunga quanto lui e la usa poco, perché le mani gli bastano.',
         en: 'One of eleven pirates with a bounty above a hundred million to reach Sabaody in the same month. He sits in a bar with his crew, watches Luffy punch a World Noble and smiles, which nobody else in the room does. He carries a sword as long as himself and rarely uses it, because his hands are enough.',
       },
-      status: [{ episode: 392, value: 'alive' }],
+      status: [
+        { episode: 392, value: 'alive' },
+        // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
+        // are tied up from 598/672; the step waits for the story (#2294).
+        { episode: 599, chapter: 673, value: 'captured' },
+        // Episode 603 adapts chapter 677: Law gets everyone out.
+        { episode: 603, chapter: 677, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 392,

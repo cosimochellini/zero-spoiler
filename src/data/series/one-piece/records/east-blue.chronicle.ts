@@ -13,6 +13,61 @@ export const ONE_SHOT = {
   },
 } satisfies Dated<Story>
 
+/** Gassed and carried off from the ship: Nami, Sanji, Chopper, Franky. */
+export const OFF_THE_SUNNY = {
+  episode: 580,
+  chapter: 656,
+  value: {
+    title: { it: 'Gas sulla Sunny', en: 'Gas on the Sunny' },
+    body: {
+      it: 'Sulla Thousand Sunny Sanji ha preparato da mangiare per Nami, ma quando la chiama trova tutti addormentati. Quella che sembra nebbia è gas. Cerca di raggiungere il Lumacofono per avvertire [[monkey-d-luffy|Rufy]], e si addormenta anche lui. A bordo salgono uomini in tuta protettiva, con le lettere PH addosso. Portano via Nami, Sanji, Chopper e Franky, destinati al loro padrone, e lasciano lì [[brook|Brook]].',
+      en: 'On the Thousand Sunny Sanji has cooked for Nami, but when he calls her he finds everyone asleep. What looks like fog is gas. He reaches for the Transponder Snail to warn [[monkey-d-luffy|Luffy]], and falls asleep too. Men in hazmat suits marked PH come aboard. They carry off Nami, Sanji, Chopper and Franky, meant for their master, and leave [[brook|Brook]] where he is.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The head in the corner and the way out: Nami, Sanji, Chopper, Franky. */
+export const OUT_OF_THE_CELL = {
+  episode: 582,
+  chapter: 657,
+  value: {
+    title: { it: 'Una testa nella cella', en: 'A head in the cell' },
+    body: {
+      it: 'Nami, Sanji, Chopper e Franky si risvegliano chiusi in una cella. In un angolo c’è la testa di un uomo tagliata a pezzi, viva e in grado di parlare, e loro la ricompongono come possono. La testa non sopporta i pirati. Franky apre un buco con il suo Radical Beam. Sanji ha capito che l’uomo è un samurai del Paese di Wa, e la testa viene con loro. In fuga, Sanji sfonda una porta a calci, e si ritrovano in una stanza piena di bambini giganteschi.',
+      en: 'Nami, Sanji, Chopper and Franky wake up locked in a cell. In a corner there is a man’s head cut into pieces, alive and able to talk, and they put it back together as best they can. The head cannot stand pirates. Franky blasts a way out with his Radical Beam. Sanji has worked out that the man is a samurai from the Wano Country, and the head comes with them. On the run, Sanji kicks a door down, and they find themselves in a room full of gigantic children.',
+    },
+  },
+} satisfies Dated<Story>
+
+/**
+ * The prisoners in the cage learn who Joker is: Caesar Clown, Monet,
+ * Vergo and the six in the cage.
+ */
+export const PH_CAGE = {
+  episode: 599,
+  chapter: 673,
+  value: {
+    title: { it: 'Il vero nome di Joker', en: 'Joker’s real name' },
+    body: {
+      it: 'Caesar Clown riporta al laboratorio i bambini fuggiti attirandoli con un sacco di caramelle, mentre i suoi prigionieri stanno in gabbia, in catene: Rufy, Robin, Franky, Law, Smoker e Tashigi. Fuori dalle sbarre ci sono Monet e Vergo, il viceammiraglio che comanda la base G-5. Smoker grida che i Marine chiusi fuori moriranno; a Vergo non importa, e dice a Smoker e Tashigi che, ora che sanno chi è, moriranno qui. Law spiega: Vergo lavora per un mediatore della malavita chiamato Joker, come un tempo Law stesso, e Joker è il capo che ha mandato Monet a sorvegliare Caesar e l’uomo per cui Caesar lavora: il suo vero nome è [[donquixote-doflamingo|Donquijote Do Flamingo]].',
+      en: 'Caesar Clown lures the runaway children back to the laboratory with a sack of candy, while his prisoners sit in a cage, in chains: Luffy, Robin, Franky, Law, Smoker and Tashigi. Outside the bars stand Monet and Vergo, the vice admiral who commands the G-5 base. Smoker shouts that the Marines shut outside will die; Vergo does not care, and tells Smoker and Tashigi that, now they know who he is, they will die here. Law explains: Vergo works for an underworld broker called Joker, as Law once did himself, and Joker, the boss who sent Monet to watch Caesar and the man Caesar answers to, is really [[donquixote-doflamingo|Donquixote Doflamingo]].',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Ordinary chains and a smokescreen: Luffy, Robin, Franky, Law, Smoker, Tashigi. */
+export const OUT_OF_THE_CAGE = {
+  episode: 603,
+  chapter: 677,
+  value: {
+    title: { it: 'Catene qualunque', en: 'Ordinary chains' },
+    body: {
+      it: 'Dalla gabbia Law chiede a Franky di dare fuoco a una nave lì sotto. Il fumo li nasconde, e Law si toglie le catene: nel laboratorio aveva sostituito alcune di quelle di agalmatolite con catene normali, nel caso lo avessero catturato. Libera i pirati, poi rimette Smoker e Tashigi nei loro corpi. A Smoker dice che lo scioglierà a una condizione: che dimentichi quello che ha saputo di lui e di Joker. Così escono tutti dalla gabbia.',
+      en: 'From the cage Law asks Franky to set fire to a ship below them. The smoke hides them, and Law takes his chains off: in the laboratory he had swapped some of the seastone ones for ordinary ones, in case he was caught. He cuts the pirates free, then puts Smoker and Tashigi back in their own bodies. He tells Smoker he will release him on one condition: that he forget what he has learned about him and Joker. That gets them all out of the cage.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** Zoro and Tashigi beat Monet: Roronoa Zoro, Monet. */
 export const SNOW_WOMAN = {
   episode: 613,
@@ -709,6 +764,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
     {
       episode: 607,
       chapter: 681,
@@ -1690,6 +1747,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
     {
       episode: 655,
       value: {
@@ -2091,6 +2150,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
     {
       episode: 587,
       value: {
@@ -2098,6 +2159,28 @@ export const eastBlueChronicles = {
         body: {
           it: '[[trafalgar-law|Law]] tira fuori quattro cuori da quattro petti e li rimette a posto nell’ordine sbagliato. Nami si sveglia dentro il corpo di [[franky|Franky]], con la sua voce e le sue braccia; [[sanji|Sanji]] è dentro il suo, [[tony-tony-chopper|Chopper]] dentro quello di Sanji, e Franky è una renna. Sanji è entusiasta e cerca una macchina fotografica. I bambini liberati capiscono cos’è successo prima della ciurma. Solo Law può rimetterli a posto, e Law è occupato là fuori, così Nami parte attraverso la metà ghiacciata dell’isola in un corpo grande il doppio di lei.',
           en: '[[trafalgar-law|Law]] pulls four hearts out of four chests and puts them back in the wrong order. Nami wakes up inside [[franky|Franky]]’s body, with his voice and his arms; [[sanji|Sanji]] is inside hers, [[tony-tony-chopper|Chopper]] is inside Sanji’s, and Franky is a reindeer. Sanji is delighted and goes looking for a camera. The rescued children work out what has happened before the crew do. Only Law can put them back, and Law is busy outside, so Nami sets off across the frozen half of the island in a body twice her size.',
+        },
+      },
+    },
+    {
+      episode: 592,
+      chapter: 666,
+      value: {
+        title: { it: 'Presa al posto di Franky', en: 'Taken in Franky’s body' },
+        body: {
+          it: 'Nami è ancora nel corpo di [[franky|Franky]], accanto ai bambini nel laboratorio in rovina, quando i fratelli [[rock-and-scotch|Rock e Scotch]] attaccano. Sparano a [[brownbeard|Barbamarrone]], che li credeva venuti ad aiutarlo. [[monkey-d-luffy|Rufy]] torna di corsa e li carica, ma i due svaniscono. [[tony-tony-chopper|Chopper]] gli grida che hanno preso Nami. È l’unica che dovevano riportare viva, per il laser che c’è in quel corpo.',
+          en: 'Nami is still in [[franky|Franky]]’s body, beside the children in the ruined laboratory, when the brothers [[rock-and-scotch|Rock and Scotch]] attack. They shoot [[brownbeard|Brownbeard]], who thought they had come to help him. [[monkey-d-luffy|Luffy]] comes running back and charges them, but the two vanish. [[tony-tony-chopper|Chopper]] tells him they have taken Nami. She is the only one they were to bring back alive, for the laser in that body.',
+        },
+      },
+    },
+    {
+      episode: 593,
+      chapter: 667,
+      value: {
+        title: { it: 'Law sbarra la strada', en: 'Law in the way' },
+        body: {
+          it: 'Prigioniera di [[rock-and-scotch|Rock e Scotch]] sulla montagna, Nami li sente lamentarsi del freddo e ribatte che si mettano dei vestiti. [[monkey-d-luffy|Rufy]] arriva a riprenderla, con [[franky|Franky]] fuori controllo alle calcagna, e deve mettere al tappeto anche lui. Scotch afferra Nami e scappa, ma si trova davanti [[trafalgar-law|Law]], che lo taglia in due e lo abbatte con una scarica. Nami è salva. A Rufy, Law propone un’alleanza per far cadere uno dei Quattro Imperatori.',
+          en: 'Held by [[rock-and-scotch|Rock and Scotch]] on the mountain, Nami hears them complain of the cold and snaps that they should put clothes on. [[monkey-d-luffy|Luffy]] comes to get her back, with [[franky|Franky]] out of control behind him, and has to knock him out too. Scotch grabs Nami and runs, but finds [[trafalgar-law|Law]] in front of him, who cuts him in two and brings him down with a shock. Nami is safe. Law proposes an alliance to Luffy, to bring down one of the Four Emperors.',
         },
       },
     },
@@ -2469,6 +2552,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
   ],
   'monkey-d-dragon': [
     {
@@ -3709,5 +3794,7 @@ export const eastBlueChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
   ],
 } satisfies Record<string, Timeline<Story>>

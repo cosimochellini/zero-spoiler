@@ -91,6 +91,36 @@ export const BROOK_OUT_OF_HER_ARMS = {
   note: 'Chapter 855 and episode 823 (Chapter_855, Episode_823): the skeleton with seaweed, the three failed tries, Nami wakes him, he screams at the double, Big Mom throws Prometheus, Jinbe brings them back. The rubbings in his skull are episode 824 and stay out. Alive step at the same pair (#2294).',
 }
 
+export const DRESSROSA_PH_CAGE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_599',
+  note: 'Shared by Caesar Clown, Monet, Vergo and the six in the cage (#2294), so it links none of them. Chapter 673 and episode 599: Caesar lures the children back with a bag of candy; Luffy, Robin, Franky, Law, Smoker and Tashigi caged in chains (Law’s turn out to be ordinary ones at 603/677, so no metal is named); Vergo the vice admiral heading G-5; Smoker shouting about the Marines shut outside and Vergo not caring; Vergo telling Smoker and Tashigi they will die there; Law explaining that Vergo, like him, served the broker Joker, whose real name is Donquixote Doflamingo. Left out: the hamburger (chapter only), Yarisugi and the parents on the G-5 island, Vergo being a pirate from the start (episode only). https://onepiece.fandom.com/wiki/Chapter_673 The last line ties Joker to Monet and Caesar too: Vergo says their boss sent Monet to watch Caesar (chapter 672, episode 598), and Caesar works for the broker Joker; this pair holds Caesar’s “Doflamingo’s employee” step and Monet’s agent step.',
+}
+
+export const PUNK_HAZARD_OFF_THE_SUNNY = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_656',
+  note: 'Chapter 656 and episode 580 (Chapter_656, Episode_580): the gas, Sanji reaching for the Den Den Mushi, the hazmat suits marked PH, the master, Brook left behind. Captured step at the same pair for all four (#2294).',
+}
+
+export const PUNK_HAZARD_OUT_OF_THE_CELL = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_657',
+  note: 'Chapter 657 and episodes 581–582 (Chapter_657, Episode_581, Episode_582): the head in pieces, the Radical Beam, the samurai of Wano, the room of giant children. The head is not named: Kin’emon opens at 598/672. In the episode it refuses at first, so the text only says it comes along. Alive step at the same pair (#2294).',
+}
+
+export const PUNK_HAZARD_TAKEN_IN_FRANKYS_BODY = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_666',
+  note: 'Chapter 666 and episode 592 (Chapter_666, Episode_592): the brothers shoot Brownbeard, vanish from Luffy’s kick, and have Nami, whose body they must bring back alive for the laser. Captured step at the same pair (#2294).',
+}
+
+export const PUNK_HAZARD_LAW_IN_THE_WAY = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_667',
+  note: 'Chapter 667 and episode 593 (Chapter_667, Episode_593): the cold and the clothes, Franky knocked out, Scotch running off with Nami, Law cutting him in two and using Counter Shock, the alliance proposed. Luffy biting her chains is in the chapter page only. Alive step at the same pair (#2294).',
+}
+
+export const PUNK_HAZARD_OUT_OF_THE_CAGE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_603',
+  note: 'Chapter 677 and episode 603 (Chapter_677, Episode_603): the burning ship, the ordinary chains, the bodies given back, the condition put to Smoker. How Luffy gets out differs and is left out. Alive step at the same pair for all six (#2294).',
+}
+
 export const CHRONICLE_SOURCES_2 = {
   'jesus-burgess': {
     '151:234': {

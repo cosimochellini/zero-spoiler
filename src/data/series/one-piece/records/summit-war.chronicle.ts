@@ -1,6 +1,10 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
-import { PRISONER_LIBRARY } from './east-blue.chronicle'
+import {
+  OUT_OF_THE_CAGE,
+  PH_CAGE,
+  PRISONER_LIBRARY,
+} from './east-blue.chronicle'
 import { A_TOUCH_FROM_DEVON } from './egghead.chronicle'
 import { KILLED_FOR_HIS_POWER } from './thriller-bark.chronicle'
 import { FOR_A_BOUNTY } from './water-seven.chronicle'
@@ -434,6 +438,8 @@ export const summitWarChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
     CHEST_SMILE,
     {
       episode: 708,

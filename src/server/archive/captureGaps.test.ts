@@ -1,3 +1,4 @@
+import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
 import { recordIn } from '~/test/gates'
@@ -141,6 +142,94 @@ describe('the prisoners of Totto Land', () => {
   })
 })
 
+describe('the prisoners of Punk Hazard', () => {
+  // Gassed on the Sunny in chapter 656, episode 580, and out of the cell in
+  // 657 / 582. Rock and Scotch hold Nami from 666 / 592 to 667 / 593. The cage
+  // holds six from 673 / 599 to 677 / 603 (#2294).
+  const CELL = [
+    ['captured', 580, 656, 'both'],
+    ['alive', 582, 657, 'both'],
+  ]
+  const BROTHERS = [
+    ['captured', 592, 666, 'both'],
+    ['alive', 593, 667, 'both'],
+  ]
+  const CAGE = [
+    ['captured', 599, 673, 'both'],
+    ['alive', 603, 677, 'both'],
+  ]
+
+  it.each([
+    { owner: 'nami', held: [...CELL, ...BROTHERS] },
+    { owner: 'sanji', held: CELL },
+    { owner: 'tony-tony-chopper', held: CELL },
+    { owner: 'franky', held: [...CELL, ...CAGE] },
+    { owner: 'monkey-d-luffy', held: CAGE },
+    { owner: 'nico-robin', held: CAGE },
+    { owner: 'trafalgar-law', held: CAGE },
+    { owner: 'smoker', held: CAGE },
+    { owner: 'tashigi', held: CAGE },
+  ])('holds $owner, then frees them', ({ held, owner }) => {
+    const steps = statusOf(owner).filter(
+      ([, episode]) => Number(episode) > 570 && Number(episode) < 700,
+    )
+
+    expect(steps).toStrictEqual(held)
+  })
+
+  // Each scene is one text, whoever's page it is on (#1999).
+  it.each([
+    {
+      en: 'Gas on the Sunny',
+      at: [580, 656],
+      owners: ['nami', 'sanji', 'tony-tony-chopper', 'franky'],
+    },
+    {
+      en: 'A head in the cell',
+      at: [582, 657],
+      owners: ['nami', 'sanji', 'tony-tony-chopper', 'franky'],
+    },
+    {
+      en: 'Joker’s real name',
+      at: [599, 673],
+      owners: [
+        'monkey-d-luffy',
+        'nico-robin',
+        'franky',
+        'trafalgar-law',
+        'smoker',
+        'tashigi',
+        'caesar-clown',
+        'monet',
+        'vergo',
+      ],
+    },
+    {
+      en: 'Ordinary chains',
+      at: [603, 677],
+      owners: [
+        'monkey-d-luffy',
+        'nico-robin',
+        'franky',
+        'trafalgar-law',
+        'smoker',
+        'tashigi',
+      ],
+    },
+  ])('tells “$en” once, to all its owners', ({ at, en, owners }) => {
+    const told = archive.stories.filter(({ story }) => story.title.en === en)
+
+    expect(
+      told.map(({ character }) => character.id).toSorted(byString()),
+    ).toStrictEqual(owners.toSorted(byString()))
+    const texts = new Set(told.map(({ story }) => story.body.en))
+    expect(texts.size).toBe(1)
+    for (const { gate } of told) {
+      expect([gate.revealedAtEpisode, gate.revealedAtChapter]).toStrictEqual(at)
+    }
+  })
+})
+
 describe('Zoro at Shells Town', () => {
   // Tied to the post on Helmeppo's month-long terms from his gate, and off it
   // where Luffy brings back his swords: chapter 6, episode 3.
@@ -184,6 +273,11 @@ describe('the stories that tell a capture', () => {
     { owner: 'nami', en: 'In Sanji’s arms', at: [359, 464] },
     { owner: 'nami', en: 'Gone again', at: [364, 469] },
     { owner: 'nami', en: 'The wedding Lola interrupts', at: [366, 471] },
+    { owner: 'nami', en: 'Taken in Franky’s body', at: [592, 666] },
+    { owner: 'nami', en: 'Law in the way', at: [593, 667] },
+    // Violet hands over the map in chapter 713, episode 643: a chapter after
+    // she frees him.
+    { owner: 'viola', en: 'A map for Sanji', at: [643, 713] },
     { owner: 'tony-tony-chopper', en: 'Inside the mirror', at: [797, 836] },
     {
       owner: 'tony-tony-chopper',

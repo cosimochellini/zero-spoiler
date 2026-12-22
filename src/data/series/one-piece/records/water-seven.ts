@@ -1429,7 +1429,19 @@ export const waterSeven: OnePieceSaga = {
         it: 'Nasconde la faccia dietro una maschera e comanda la Franky Family, una banda di smantellatori di navi che spoglia i pirati di passaggio di quello che hanno con sé. Quando i suoi uomini gli portano i duecento milioni presi a Usop, dice che finalmente potranno comprare la cosa che hanno sempre voluto, e ne dà loro cinque milioni da spendere come preferiscono. Quando Usop torna a riprendersi i soldi, Franky gli dice che nessuno aiuterà un pirata, poi se ne va con le valigette e lascia che la sua famiglia lo picchi.',
         en: 'He hides his face behind a mask and runs the Franky Family, a gang of ship dismantlers who strip passing pirates of whatever they carry. When his men bring him the two hundred million they took from Usopp, he says that at last they can buy the thing they have always wanted, and gives them five million to spend as they like. When Usopp comes back for the money, Franky tells him that nobody will help a pirate, then walks off with the cases and leaves his family to beat him.',
       },
-      status: [{ episode: 235, value: 'alive' }],
+      status: [
+        { episode: 235, value: 'alive' },
+        // Episode 580 adapts chapter 656: men in hazmat suits gas the crew on
+        // the Sunny and carry off four of them (#2294).
+        { episode: 580, chapter: 656, value: 'captured' },
+        // Episode 582 adapts chapter 657: Franky blasts a way out of the cell.
+        { episode: 582, chapter: 657, value: 'alive' },
+        // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
+        // are tied up from 598/672; the step waits for the story (#2294).
+        { episode: 599, chapter: 673, value: 'captured' },
+        // Episode 603 adapts chapter 677: Law gets everyone out.
+        { episode: 603, chapter: 677, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 235,

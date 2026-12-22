@@ -1,5 +1,12 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+import {
+  OFF_THE_SUNNY,
+  OUT_OF_THE_CAGE,
+  OUT_OF_THE_CELL,
+  PH_CAGE,
+} from './east-blue.chronicle'
+
 /**
  * Shaka tells Robin who saved Ohara’s books: Robin, Saul (#1999). Neither is
  * linked, as a story never links its own page.
@@ -177,6 +184,8 @@ export const alabastaChronicles = {
         },
       },
     },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
     {
       episode: 622,
       value: {
@@ -516,6 +525,8 @@ export const alabastaChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
     {
       episode: 671,
       chapter: 738,
