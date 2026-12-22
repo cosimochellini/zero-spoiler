@@ -396,8 +396,8 @@ export const summitWarChronicles = {
           en: 'The captain in the spotted hat',
         },
         body: {
-          it: 'Sull’arcipelago di Sabaody, fra le mangrovie e le bolle di sapone, un capitano con un cappello a macchie bianche siede su una panchina come se il resto del mondo potesse aspettare. Alle sue spalle sta in piedi un orso polare in tuta arancione, [[bepo|Bepo]]. Il capitano è uno degli undici pirati con una taglia sopra i cento milioni arrivati sull’arcipelago nello stesso mese, e il primo a non sembrare in cerca di una rissa. Lo chiamano il Chirurgo della Morte, e non alza mai la voce.',
-          en: 'On the Sabaody Archipelago, among the mangroves and the rising soap bubbles, a captain in a white-spotted hat sits on a bench as though the rest of the world can wait. Behind him stands a polar bear in an orange boiler suit, [[bepo|Bepo]]. The captain is one of eleven pirates with a bounty above a hundred million to reach the archipelago in the same month, and the first who does not seem to be looking for a fight. They call him the Surgeon of Death, and he never raises his voice.',
+          it: 'Sull’arcipelago di Sabaody, fra le mangrovie e le bolle di sapone, un capitano con un cappello a macchie bianche siede su una panchina come se il resto del mondo potesse aspettare. Alle sue spalle sta in piedi un orso polare in tuta arancione, [[bepo|Bepo]]. Il capitano è uno degli undici pirati con una taglia sopra i cento milioni arrivati sull’arcipelago nello stesso periodo, e il primo a non sembrare in cerca di una rissa. Lo chiamano il Chirurgo della Morte, e non alza mai la voce.',
+          en: 'On the Sabaody Archipelago, among the mangroves and the rising soap bubbles, a captain in a white-spotted hat sits on a bench as though the rest of the world can wait. Behind him stands a polar bear in an orange boiler suit, [[bepo|Bepo]]. The captain is one of eleven pirates with a bounty above a hundred million to reach the archipelago at the same time, and the first who does not seem to be looking for a fight. They call him the Surgeon of Death, and he never raises his voice.',
         },
       },
     },
@@ -512,7 +512,7 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Il nome dietro l’Haki', en: 'The name behind the Haki' },
         body: {
-          it: 'Dietro le quinte della Casa d’Aste di Sabaody, con i marine ormai in marcia verso l’edificio, il vecchio del rivestimento strappa via il collare esplosivo di [[camie|Kayme]] un attimo prima che possa scoppiare, senza il minimo segno di fretta. Nella sala restano in piedi solo i pirati appena arrivati, nessuno degli altri ha retto alla sua Haki. È [[eustass-kid|Kidd]] a smascherarlo per primo davanti a tutti: quel vecchio è il Re Nero, Silvers Rayleigh, un tempo pirata lui stesso, oggi solo un artigiano del rivestimento.',
+          it: 'Dietro le quinte della Casa d’Aste di Sabaody, con i marine ormai in marcia verso l’edificio, il vecchio del rivestimento strappa via il collare esplosivo di [[camie|Kayme]] un attimo prima che possa scoppiare, senza il minimo segno di fretta. Nella sala restano in piedi solo i pirati appena arrivati, nessuno degli altri ha retto alla sua Haki. È [[eustass-kid|Kidd]] a smascherarlo per primo davanti a tutti: quel vecchio è il Re Oscuro, Silvers Rayleigh, un tempo pirata lui stesso, oggi solo un artigiano del rivestimento.',
           en: 'Backstage at the Sabaody Auction House, with the Marines already marching on the building, the old coating craftsman rips off [[camie|Camie]]’s exploding collar an instant before it can go off, without the smallest sign of hurry. Only the newly arrived pirates are still standing in the hall; nobody else held up against his Haki. It is [[eustass-kid|Kid]] who unmasks him first, in front of everyone: that old man is the Dark King, Silvers Rayleigh, once a pirate himself, now just a coating craftsman.',
         },
       },
@@ -823,8 +823,8 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'L’unico evaso', en: 'The one who got out' },
         body: {
-          it: 'Il grand’ammiraglio [[sengoku|Sengoku]] riceve un rapporto urgente da Impel Down: Cappello di Paglia [[monkey-d-luffy|Rufy]] si è infiltrato nella prigione. [[bartholomew-kuma|Orso Bartholomew]] avrebbe dovuto occuparsi di lui, e Sengoku non capisce perché un pirata voglia entrare di nascosto in un carcere. In ogni caso, dice, per quel ragazzo è la fine: Impel Down ha tenuto centinaia di migliaia di prigionieri e non ne ha mai lasciato evadere nessuno. Poi si corregge. Uno c’è stato. Vent’anni fa un pirata di nome Shiki il Leone dorato è diventato il primo e unico evaso nella storia della prigione.',
-          en: 'Fleet Admiral [[sengoku|Sengoku]] gets an emergency report from Impel Down: Straw Hat [[monkey-d-luffy|Luffy]] has broken in. [[bartholomew-kuma|Kuma]] was supposed to have dealt with the boy, and Sengoku cannot see why a pirate would sneak into a prison. Either way, he says, it is the end of the road for him: Impel Down has held hundreds of thousands of prisoners and never let a single one escape. Then he corrects himself. There was one man. Twenty years ago a pirate named Shiki the Golden Lion became the first and only prisoner in the prison’s history to get out.',
+          it: 'Il grand’ammiraglio [[sengoku|Sengoku]] riceve un rapporto urgente da Impel Down: Cappello di Paglia [[monkey-d-luffy|Rufy]] si è infiltrato nella prigione. [[bartholomew-kuma|Orso Bartholomew]] avrebbe dovuto occuparsi di lui, e Sengoku non capisce perché un pirata voglia entrare di nascosto in un carcere. In ogni caso, dice, per quel ragazzo è la fine: Impel Down ha tenuto migliaia di prigionieri e non ne ha mai lasciato evadere nessuno. Poi si corregge. Uno c’è stato. Vent’anni fa un pirata di nome Shiki il Leone dorato è diventato il primo e unico evaso nella storia della prigione.',
+          en: 'Fleet Admiral [[sengoku|Sengoku]] gets an emergency report from Impel Down: Straw Hat [[monkey-d-luffy|Luffy]] has broken in. [[bartholomew-kuma|Kuma]] was supposed to have dealt with the boy, and Sengoku cannot see why a pirate would sneak into a prison. Either way, he says, it is the end of the road for him: Impel Down has held thousands of prisoners and never let a single one escape. Then he corrects himself. There was one man. Twenty years ago a pirate named Shiki the Golden Lion became the first and only prisoner in the prison’s history to get out.',
         },
       },
     },
@@ -879,7 +879,7 @@ export const summitWarChronicles = {
   ],
   'camie': [
     {
-      episode: 385,
+      episode: 386,
       chapter: 493,
       value: {
         title: {
