@@ -21,6 +21,26 @@ const TOBIROPPO_ROLE = {
   en: 'Beasts Pirates Tobiroppo',
 }
 
+/** Orochi's ninja, who join Kaido at 995/986. */
+const ONIWABANSHU_NINJA = [
+  {
+    episode: 928,
+    chapter: 933,
+    value: {
+      it: 'Oniwabanshu di Orochi, ninja',
+      en: 'Orochi Oniwabanshu, ninja',
+    },
+  },
+  {
+    episode: 995,
+    chapter: 986,
+    value: {
+      it: 'Pirati delle Cento Bestie; un tempo dell’Oniwabanshu di Orochi',
+      en: 'Beasts Pirates; once of the Orochi Oniwabanshu',
+    },
+  },
+]
+
 export const wano: OnePieceSaga = {
   name: { it: 'Saga del Paese di Wano', en: 'Wano Country Saga' },
   entries: [
@@ -2070,24 +2090,7 @@ export const wano: OnePieceSaga = {
         en: 'He is one of the ninja who guard the shogun’s castle, and once the new geisha Orobi is caught where she should not be he hunts her through the banquet. While Orochi, turned into a serpent, holds the oiran in his jaws, the guests beg him to stop his master; he answers that the shogun is free to do as he likes and that the invader matters more. Then a skeleton that floats through the walls sends his comrades running, and a giant hand made of arms sweeps the ninja aside.',
       },
       status: [{ episode: 928, chapter: 933, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 928,
-          chapter: 933,
-          value: {
-            it: 'Oniwabanshu di Orochi, ninja',
-            en: 'Orochi Oniwabanshu, ninja',
-          },
-        },
-        {
-          episode: 995,
-          chapter: 986,
-          value: {
-            it: 'Pirati delle Cento Bestie; un tempo dell’Oniwabanshu di Orochi',
-            en: 'Beasts Pirates; once of the Orochi Oniwabanshu',
-          },
-        },
-      ],
+      affiliation: ONIWABANSHU_NINJA,
       origin: [{ episode: 928, value: WANO }],
     },
     'raijin': {
@@ -2118,24 +2121,7 @@ export const wano: OnePieceSaga = {
         en: 'He is one of the ninja who corner the new geisha in a back room of the shogun’s castle, and one of those who scatter through the banquet to find her when she vanishes. He fights with shuriken and gets about on a giant catfish that moves on land. When a floating skeleton comes after him and Fujin in the corridors, he runs, screaming that the gashadokuro are real.',
       },
       status: [{ episode: 928, chapter: 933, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 928,
-          chapter: 933,
-          value: {
-            it: 'Oniwabanshu di Orochi, ninja',
-            en: 'Orochi Oniwabanshu, ninja',
-          },
-        },
-        {
-          episode: 995,
-          chapter: 986,
-          value: {
-            it: 'Pirati delle Cento Bestie; un tempo dell’Oniwabanshu di Orochi',
-            en: 'Beasts Pirates; once of the Orochi Oniwabanshu',
-          },
-        },
-      ],
+      affiliation: ONIWABANSHU_NINJA,
       origin: [{ episode: 928, value: WANO }],
     },
     'fujin': {
@@ -2166,24 +2152,7 @@ export const wano: OnePieceSaga = {
         en: 'He is one of the ninja who corner the new geisha in the shogun’s castle and then scatter through the banquet to find her again. He works in a pair with Raijin and, like him, rides a giant catfish that moves on land. A skeleton floating in the corridors is enough to send the two of them running back into the hall, shouting that the gashadokuro are real.',
       },
       status: [{ episode: 928, chapter: 933, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 928,
-          chapter: 933,
-          value: {
-            it: 'Oniwabanshu di Orochi, ninja',
-            en: 'Orochi Oniwabanshu, ninja',
-          },
-        },
-        {
-          episode: 995,
-          chapter: 986,
-          value: {
-            it: 'Pirati delle Cento Bestie; un tempo dell’Oniwabanshu di Orochi',
-            en: 'Beasts Pirates; once of the Orochi Oniwabanshu',
-          },
-        },
-      ],
+      affiliation: ONIWABANSHU_NINJA,
       origin: [{ episode: 928, value: WANO }],
     },
     'hotei': {

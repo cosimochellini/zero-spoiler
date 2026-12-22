@@ -1215,7 +1215,7 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 530,
-          chapter: 612,
+          chapter: 611,
           value: { it: 'Regno di Ryugu', en: 'Ryugu Kingdom' },
         },
         {

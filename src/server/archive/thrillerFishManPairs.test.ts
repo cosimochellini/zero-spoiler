@@ -42,7 +42,7 @@ const STEPS = [
     episode: 349,
     chapter: 455,
   },
-  // Spoil names the Victim Association at 375/483, not before.
+  // Spoil names the Victims’ Association at 375/483, not before.
   {
     owner: 'risky-brothers',
     shows: 'Rolling Pirates',

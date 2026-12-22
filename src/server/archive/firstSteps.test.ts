@@ -33,10 +33,7 @@ const TOLD_LATER: Record<string, Told[]> = {
     // Chapter 449 shows only the zombies they lead.
     ['absalom', 452],
     ['perona', 452],
-    ['kumashi', 454],
     ['lola', 476],
-    // Shirahoshi's pet; at 611 he only comes along with Neptune.
-    ['megalo', 612],
     ['vergo', 673],
     ['baby-5', 692],
     ['momonosuke', 694],

@@ -785,7 +785,7 @@ export const thrillerBark: OnePieceSaga = {
       affiliation: [
         {
           episode: 345,
-          chapter: 454,
+          chapter: 451,
           value: {
             it: 'Thriller Bark, servitore di Perona',
             en: 'Thriller Bark, Perona’s servant',
@@ -928,8 +928,8 @@ export const thrillerBark: OnePieceSaga = {
           episode: 375,
           chapter: 483,
           value: {
-            it: 'Pirati di Rolling; Associazione delle Vittime',
-            en: 'Rolling Pirates; Victim Association',
+            it: 'Pirati di Rolling; Associazione vittime del furto d’ombra',
+            en: 'Rolling Pirates; Thriller Bark Victims’ Association',
           },
         },
       ],

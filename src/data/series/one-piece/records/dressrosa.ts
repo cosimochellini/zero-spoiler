@@ -742,8 +742,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 704,
       name: { it: 'Dagama', en: 'Dagama' },
       summary: {
-        it: 'Lo stratega del Regno di Prodence, venuto al torneo del colosseo con il suo re, che accusato di comprarsi gli alleati risponde che nella sala tutti stanno tramando qualcosa.',
-        en: 'The tactician of the Prodence Kingdom, come to the colosseum tournament with his king, who is accused of buying himself allies and answers that everyone in the room is plotting something.',
+        it: 'Un gladiatore del Regno di Prodence, venuto al torneo del colosseo con il suo re, che accusato di comprarsi gli alleati risponde che nella sala tutti stanno tramando qualcosa.',
+        en: 'A gladiator from the Prodence Kingdom, come to the colosseum tournament with his king, who is accused of buying himself allies and answers that everyone in the room is plotting something.',
       },
       visual: { art: 'dagama', tint: 'yellow' },
     },
@@ -3008,12 +3008,12 @@ export const dressrosa: OnePieceSaga = {
       relationships: dressrosaRelationships.dagama,
       chronicle: dressrosaChronicles.dagama,
       role: {
-        it: 'Stratega del Regno di Prodence',
-        en: 'Tactician of the Prodence Kingdom',
+        it: 'Gladiatore del Regno di Prodence',
+        en: 'Gladiator from the Prodence Kingdom',
       },
       log: {
-        it: 'Serve il Regno di Prodence come stratega, ed è venuto al colosseo con il suo re per vincere il Frutto Foco Foco, che darebbe a qualunque paese il coltello dalla parte del manico nella diplomazia. Kelly Funk lo accusa di stringere alleanze nel suo blocco e di corrompere i combattenti, e lui liquida l’accusa. Risponde indicando ogni nome famigerato nella sala e chiedendo se qualcuno creda davvero che loro non stiano tramando niente.',
-        en: 'He serves the Prodence Kingdom as its tactician, and has come to the colosseum with his king to win the Flame-Flame Fruit, which would give any country the upper hand in diplomacy. Kelly Funk accuses him of forming alliances in his block and bribing fighters, and he brushes it off. He answers by pointing out every notorious name in the room and asking whether anyone really believes they are not plotting something too.',
+        it: 'Viene dal Regno di Prodence, ed è al colosseo con il suo re per vincere il Frutto Foco Foco, che darebbe a qualunque paese il coltello dalla parte del manico nella diplomazia. Kelly Funk lo accusa di stringere alleanze nel suo blocco e di corrompere i combattenti, e lui liquida l’accusa. Risponde indicando ogni nome famigerato nella sala e chiedendo se qualcuno creda davvero che loro non stiano tramando niente.',
+        en: 'He comes from the Prodence Kingdom, and is at the colosseum with his king to win the Flame-Flame Fruit, which would give any country the upper hand in diplomacy. Kelly Funk accuses him of forming alliances in his block and bribing fighters, and he brushes it off. He answers by pointing out every notorious name in the room and asking whether anyone really believes they are not plotting something too.',
       },
       status: DROPPED_AT_657,
       affiliation: [

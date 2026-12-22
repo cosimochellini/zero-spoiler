@@ -28,13 +28,13 @@ type Moved = [
 ]
 
 const MOVED: Moved[] = [
-  // #2279: Spoil names the Victim Association; the two are pirates before.
+  // #2279: Spoil names the Victims’ Association; the two are pirates before.
   [
     'risky-brothers',
     375,
     483,
     'Rolling Pirates',
-    'Rolling Pirates; Victim Association',
+    'Rolling Pirates; Thriller Bark Victims’ Association',
   ],
   // #983: ch 608, the waitresses' dormitory; ep 529, her boss at the café.
   [
