@@ -124,6 +124,16 @@ export const skypiea: OnePieceSaga = {
       revealedAtEpisode: 151,
       revealedAtChapter: 234,
       name: { it: 'Marshall D. Teach', en: 'Marshall D. Teach' },
+      // The man Ace says he is hunting.
+      shortNames: {
+        add: [
+          {
+            episode: 95,
+            chapter: 159,
+            name: { it: 'Barbanera', en: 'Blackbeard' },
+          },
+        ],
+      },
       summary: {
         it: 'L’uomo che a Mock Town rideva davanti a una torta di ciliegie dicendo che i sogni degli uomini non finiscono mai, e che un tempo navigava con Barbabianca.',
         en: 'The man who laughed in Mock Town over a cherry pie and said that the dreams of men never end, and who once sailed under Whitebeard.',
@@ -160,6 +170,16 @@ export const skypiea: OnePieceSaga = {
       revealedAtEpisode: 151,
       revealedAtChapter: 234,
       name: { it: 'Edward Newgate', en: 'Edward Newgate' },
+      // Smoker calls Ace one of the Whitebeard Pirates’ commanders.
+      shortNames: {
+        add: [
+          {
+            episode: 94,
+            chapter: 157,
+            name: { it: 'Barbabianca', en: 'Whitebeard' },
+          },
+        ],
+      },
       summary: {
         it: 'Barbabianca: un gigante attaccato alle flebo che beve sakè dalla botte, l’uomo più vicino al trono dei pirati da vent’anni, con una ciurma che chiama i suoi uomini figli.',
         en: 'Whitebeard: a giant on a drip who drinks sake from the barrel, the man closest to the pirate throne for twenty years, with a crew whose men he calls his sons.',
@@ -209,6 +229,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtEpisode: 153,
       revealedAtChapter: 237,
       name: { it: 'Saga di Skypiea', en: 'Skypiea Saga' },
+      // The island, without “Saga”.
+      shortNames: { add: ['Skypiea'] },
       summary: {
         it: 'Un’isola sospesa sopra il mare, raggiunta da una corrente che spara le navi verso l’alto.',
         en: 'An island suspended above the sea, reached by a current that fires ships upward.',

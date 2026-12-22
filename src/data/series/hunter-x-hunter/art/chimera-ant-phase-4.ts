@@ -56,6 +56,28 @@ export const NETERO_GETA: Stroke[] = [
   { d: 'M34 109 l6 4 M118 104 l8 -3', role: 'ambient' },
 ]
 
+// His long earlobes frame the swept moustache and pointed beard.
+export const NETERO_PORTRAIT: Stroke[] = [
+  { d: 'M74 32 Q53 18 32 23 Q46 2 68 13 L76 21 H84 L86 31 M74 23 V31' },
+  { d: 'M36 69 Q41 32 80 31 Q119 32 124 69' },
+  {
+    d: 'M41 62 Q23 48 15 67 Q15 76 24 83 C23 112 40 104 39 85 M119 62 Q137 48 145 67 Q145 76 136 83 C137 112 120 104 121 85',
+  },
+  {
+    d: 'M29 87 h7 M30 94 h6 M124 87 h7 M124 94 h6 M47 20 Q60 15 70 24',
+    role: 'soft',
+  },
+  { d: 'M72 66 Q60 50 40 52 Q49 66 72 66 M88 66 Q100 50 120 52 Q111 66 88 66' },
+  {
+    d: 'M80 79 C66 70 52 95 39 74 Q39 100 80 88 Q121 100 121 74 C108 95 94 70 80 79 Z',
+  },
+  {
+    d: 'M47 91 Q52 108 62 110 L63 103 Q68 121 80 129 Q92 121 97 103 L98 110 Q108 108 113 91',
+  },
+  { d: 'M73 99 L80 117 L86 103 M63 42 Q80 39 97 42', role: 'ambient' },
+  ...moved(NETERO_GETA, 'translate(28 84) scale(0.63)'),
+]
+
 /**
  * The open palm of Netero's bodhisattva, fingers up, and the crease across
  * it, in the muted ink: his stage at chapter 264 and the drawings of his
@@ -161,7 +183,11 @@ export const chimeraAntPhase4Redrawn: Redrawings = {
     {
       episode: 111,
       chapter: 264,
-      value: [...BODHISATTVA_PALM, ...NETERO_GETA, shadow(82, 163, 44)],
+      value: [
+        ...moved(NETERO_PORTRAIT, 'translate(-3 10) scale(0.86)'),
+        ...moved(BODHISATTVA_PALM, 'translate(68 108) scale(0.83)'),
+        shadow(80, 181, 54),
+      ],
     },
     // His own object at rest, not a scene from the show: one single-tooth
     // geta, his object since the Hunter Exam, upturned on broken ground, its
