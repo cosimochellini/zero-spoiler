@@ -40,7 +40,7 @@ export const TB_OUT_OF_THE_COFFIN = {
 } satisfies Dated<Story>
 
 /** The two who vanish from the group: Sanji and Zoro. */
-export const TB_ONE_AT_A_TIME = {
+const TB_ONE_AT_A_TIME = {
   episode: 347,
   chapter: 453,
   value: {
@@ -53,7 +53,7 @@ export const TB_ONE_AT_A_TIME = {
 } satisfies Dated<Story>
 
 /** The three woken on the Sunny: Luffy, Zoro and Sanji. */
-export const TB_AWAKE = {
+const TB_AWAKE = {
   episode: 353,
   chapter: 458,
   value: {
