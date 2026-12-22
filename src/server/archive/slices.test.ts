@@ -819,6 +819,8 @@ describe('a record drawn again later in the story', () => {
     // Three swords again at Loguetown, and one sword missing twice.
     ['roronoa-zoro', 1, 'first'],
     ['roronoa-zoro', 4, 2],
+    // The slingshot dry again after the sea.
+    ['usopp', 2, 'first'],
     // The box back after the raid.
     ['franky', 2, 0],
     // The elephant again.
@@ -1033,18 +1035,34 @@ describe('a record drawn again later in the story', () => {
     expect(drawnAt({ mode: 'chapter', chapter: 75 })).toBe(shot?.value)
   })
 
+  // #2301: he comes out of the sea at 34 (chapter 76) and lights a fire shot at
+  // Chew at 38 (chapter 83).
+  it('keeps Usopp’s slingshot dripping until he fires it at Chew', () => {
+    const usopp = filed('usopp')
+    const dripping = REDRAWINGS['usopp']?.[1]?.value
+    const drawnAt = (bookmark: Bookmark): Stroke[] =>
+      characterOf(usopp, readerFor(bookmark, 'en')).visual.strokes
+
+    expect(drawnAt(ep(34))).toBe(dripping)
+    expect(drawnAt(ep(37))).toBe(dripping)
+    expect(drawnAt(ep(38))).toBe(DRAWINGS.usopp)
+    expect(drawnAt({ mode: 'chapter', chapter: 76 })).toBe(dripping)
+    expect(drawnAt({ mode: 'chapter', chapter: 82 })).toBe(dripping)
+    expect(drawnAt({ mode: 'chapter', chapter: 83 })).toBe(DRAWINGS.usopp)
+  })
+
   // #2297: a masked stranger at 257 (chapter 367), Usopp at 258 (chapter 368).
   it('keeps Sogeking’s mask off Usopp until both media know him', () => {
     const usopp = filed('usopp')
     const stages = REDRAWINGS['usopp'] ?? []
-    const dripping = stages[1]?.value
-    const masked = stages[2]?.value
+    const slingshot = stages[2]?.value
+    const masked = stages[3]?.value
     const drawnAt = (bookmark: Bookmark): Stroke[] =>
       characterOf(usopp, readerFor(bookmark, 'en')).visual.strokes
 
-    expect(drawnAt(ep(257))).toBe(dripping)
+    expect(drawnAt(ep(257))).toBe(slingshot)
     expect(drawnAt(ep(258))).toBe(masked)
-    expect(drawnAt({ mode: 'chapter', chapter: 367 })).toBe(dripping)
+    expect(drawnAt({ mode: 'chapter', chapter: 367 })).toBe(slingshot)
     expect(drawnAt({ mode: 'chapter', chapter: 368 })).toBe(masked)
   })
 

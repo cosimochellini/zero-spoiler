@@ -742,8 +742,8 @@ const retained = {
       it: 'Ex sottoposto diventato nemico',
     },
     summary: {
-      en: 'Doflamingo defeats Law and takes him prisoner after Law tries to dismantle his business.',
-      it: 'Do Flamingo sconfigge Law e lo prende prigioniero dopo che Law ha cercato di distruggere i suoi affari.',
+      en: 'Doflamingo defeats Law and shoots him after Law tries to dismantle his business.',
+      it: 'Do Flamingo sconfigge Law e gli spara dopo che Law ha cercato di distruggere i suoi affari.',
     },
   },
   doffyRosinante: {

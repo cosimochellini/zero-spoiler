@@ -9,6 +9,8 @@ import {
   DRESSROSA_THE_DIE,
   DRESSROSA_VIOLETS_MEMORIES,
   EGGHEAD_A_TOUCH_FROM_DEVON,
+  LAW_CARRIED_TO_THE_PALACE,
+  LAW_THROWN_OUT_OF_THE_PALACE,
   NAMI_GONE_AGAIN,
   NAMI_IN_SANJIS_ARMS,
   NAMI_TAKEN_BY_ABSALOM,
@@ -17,7 +19,12 @@ import {
   PUNK_HAZARD_OUT_OF_THE_CAGE,
   PUNK_HAZARD_OUT_OF_THE_CELL,
   PUNK_HAZARD_TAKEN_IN_FRANKYS_BODY,
+  THRILLER_BARK_AWAKE,
+  THRILLER_BARK_COFFIN,
   THRILLER_BARK_KILLED_FOR_HIS_POWER,
+  THRILLER_BARK_LUFFY_IN_THE_ARMOR,
+  THRILLER_BARK_ONE_AT_A_TIME,
+  THRILLER_BARK_OUT_OF_THE_COFFIN,
   WATER_SEVEN_FOR_A_BOUNTY,
 } from './chronicle-sources-2.mjs'
 
@@ -192,7 +199,7 @@ const WANO_THE_BURN = {
 
 const EGGHEAD_KID_SINKS = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1112',
-  note: 'Chapter 1079 (pages 5, 8–15) and episode 1112: the allied crews, Shanks sending them back, the Damned Punk, one blow, Killer down with his captain, the rubbings handed over, Hakoku. Left out: the griffin shape and Kid’s dream (anime), the York flashback. Shanks’s own story tells the scene from the tavern on; it stays his because its pair (1112, chapter derived 1080) differs from this one. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1079',
+  note: 'Chapter 1079 (pages 5, 8–15) and episode 1112: the allied crews, Shanks sending them back, the Damned Punk, one blow, Killer down with his captain, the rubbings handed over, Hakoku. Left out: the griffin shape and Kid’s dream (anime), the York flashback. The tavern is told earlier (1076/1109). A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1079',
 }
 
 /**
@@ -489,10 +496,12 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_314',
       note: 'Candidate 313–314 (Qref ep=313,314). The wall punch, the rubber not helping and the word grandpa close 313; Garp’s complaints about Luffy not becoming a Marine, the childhood training (ravine, wild, balloon; Luffy History Qref chap=432 ep=314), Shanks as one of the Four Emperors and the rebuilt wall are 314. Dragon left to dragon@314, Koby to koby@315. Chapter (#169): 432, the last event: Garp’s training complaints (ravine, wild, balloon), Shanks as one of the Four Emperors, and Garp ordered to rebuild the wall and helping (Chapter_432 has the Marine wish, Shanks as an Emperor and the wall repair (Luffy/History Qref chap=432 ep=314)).',
     },
+    346: THRILLER_BARK_LUFFY_IN_THE_ARMOR,
     349: {
       source: 'https://onepiece.fandom.com/wiki/Gecko_Moria',
       note: 'Moria’s own history section confirms the shadow cut (chap 455, ep 349, Qref name=Warlord) resolves within this episode; the following episode carries him to the freezer instead. Chapter (#169): 456. The shadow is cut at the end of chapter 455, and Moria’s pleasure at a shadow this strong may fall on the first pages of 456, so the later chapter is kept; episode 349 shows the celebration, so the episode stands.',
     },
+    353: THRILLER_BARK_AWAKE,
     373: {
       source: 'https://onepiece.fandom.com/wiki/Gecko_Moria',
       note: 'Nightmare Luffy stops Oars’s Gomu Gomu no Rifle and slams him down at ep 372 (chap 478); Moria’s history explicitly dates Luffy defeating Oars by shattering his spine to ep 373 (chap 481) — the fall is not confirmed until this episode. Chapter (#169): 480, the last event: Oars gets back up after Nightmare Luffy’s assault while Luffy is exhausted (Chapter_480: Oars looks finished, but rises again just as the celebrating starts (Luffy/History/Summit War Qref chap=480 ep=373)).',
@@ -660,6 +669,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'Poster scene with Zoro’s 60M to 120M and his positive reaction, plus his wondering about a new sword on the Florian Triangle treasure ships, are in 320’s long summary. Yubashiri’s rusted hilt is shown in 313.',
     },
+    347: THRILLER_BARK_ONE_AT_A_TIME,
+    353: THRILLER_BARK_AWAKE,
     362: {
       source: 'https://onepiece.fandom.com/wiki/Ryuma_(Zombie)',
       note: 'Zoro challenges Ryuma at ep 357 (chap 462, Qref), but the duel itself, Ryuma’s defeat and him bestowing Shusui before burning to ash are dated to ep 362 (chap 467) on Ryuma’s own history page. Chapter (#169): 467, the last event: Zoro defeats Ryuma on the roof, gets Shusui, Brook’s shadow returns, corpse burns (Chapter_467: Zoro beats Ryuma with One Sword Style: Hiryu: Kaen, Brook gets his shadow back and Zoro gains the Shusui (Ryuma Qref chap=467 ep=362)).',
@@ -764,6 +775,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'Log Pose set after a week, needle pointing down toward Fish-Man Island, Nami’s Arlong memories, Robin’s treasure-ship remark, then the Cat Burglar 16,000,000 poster with the photographer posing as a reporter/magazine (Nami History Qref chap=435 ep=320). The dossier epithet and bounty were moved from 130 to 320 in this batch to match. Chapter (#169): 436, the last event: Nami explains the photographer said he was a reporter so she posed willingly (Chapter_436: still on the bounties from the chapter before, Nami believed the photographer worked for a newspaper (Nami/History cites chap=435 ep=320; ch 436 is also in ep 320)).',
     },
+    344: THRILLER_BARK_COFFIN,
+    345: THRILLER_BARK_OUT_OF_THE_COFFIN,
     351: NAMI_TAKEN_BY_ABSALOM,
     359: NAMI_IN_SANJIS_ARMS,
     364: NAMI_GONE_AGAIN,
@@ -857,6 +870,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_323',
       note: 'Zoro’s condition in flashback, Garp’s meteor, the apology, Luffy pulls him aboard.',
     },
+    344: THRILLER_BARK_COFFIN,
+    345: THRILLER_BARK_OUT_OF_THE_COFFIN,
     361: {
       source: 'https://onepiece.fandom.com/wiki/Perona',
       note: 'Perona’s history dates Usopp’s immunity reveal to ep 356 (chap 461, Qref name=cheerup) and his outmaneuvering and defeat of her to ep 361 (chap 466); filed at the later episode where the fight actually closes. Chapter (#169): 466, the last event: Usopp exposes/pins Perona’s real body and knocks her out with fake cockroaches and the balloon hammer (Chapter_466: he fires Kurobikashi Boshi, cockroaches cover her body, the hammer turns out to be a balloon, and Perona faints (Perona Qref chap=466 ep=361)).',
@@ -945,6 +960,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'The Franky Family brings the new posters at the end of episode 320: Black Leg Sanji, 77,000,000, with a drawing instead of a photo. The Fish-Man Island talk is earlier in the same episode.',
     },
+    347: THRILLER_BARK_ONE_AT_A_TIME,
+    353: THRILLER_BARK_AWAKE,
     359: {
       source: 'https://onepiece.fandom.com/wiki/Absalom',
       note: 'Absalom’s history dates Sanji identifying his Devil Fruit and defeating him with Extra Hachis to ep 359 (chap 464, Qref); Lola’s interruption and Nami’s own defeat of Absalom come later, at ep 366. Chapter (#169): 464, the last event: Absalom attacks Sanji from behind while he holds Nami (a stab in the chapter, a kick on television, so the story says neither); Sanji gives up the dream and defeats him (Chapter_464 has the stab, Nami put down, the ability renounced and Extra Hachis (Absalom Qref chap=464 ep=359)).',
@@ -1055,6 +1072,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'Episode 320 reveals the crew’s bounties; Chopper, Cotton Candy Lover, gets 50 because he is mistaken for the crew’s pet. Candidate 320 kept.',
     },
+    344: THRILLER_BARK_COFFIN,
+    345: THRILLER_BARK_OUT_OF_THE_COFFIN,
     363: {
       source: 'https://onepiece.fandom.com/wiki/Hogback',
       note: 'Hogback’s history dates his full confrontation with Chopper over his research and values as a doctor to ep 363 (chap 468); the interruption by Oars and his escape attempt follow at 364. Chapter (#169): 468, the last event: Hogback’s history with Cindry (rejected him, revived for her beauty) and Chopper’s outburst: every zombie leaves someone miserable (Chapter_468 has both: the rejecting girl’s character did not matter to him, and each zombie leaves a person miserable (Hogback Qref c468p9, chap 468, ep 363)).',
@@ -1385,6 +1404,8 @@ export const CHRONICLE_SOURCES = {
     },
     599: DRESSROSA_PH_CAGE,
     603: PUNK_HAZARD_OUT_OF_THE_CAGE,
+    662: LAW_CARRIED_TO_THE_PALACE,
+    680: LAW_THROWN_OUT_OF_THE_PALACE,
     706: CHEST_SMILE_SOURCE,
     708: {
       source: 'https://onepiece.fandom.com/wiki/Episode_708',
@@ -1508,42 +1529,39 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'shanks': {
-    4: {
+    '4': {
       source: 'https://onepiece.fandom.com/wiki/Episode_4',
       note: 'Threshold entry. The whole Foosha flashback, Higuma, the Sea King, the arm, the hat.',
     },
-    45: {
+    '45': {
       source: 'https://onepiece.fandom.com/wiki/Episode_45',
       note: 'No Qref citation (manga ch. 96); verified directly. Long Summary: Mihawk brings the news and the Red Hair Pirates celebrate Luffy’s first bounty (30,000,000 berries) — Mihawk sails to Shanks’s crew with word of the straw-hatted boy, at episode 45. Chapter (#169): 96, the last event: Mihawk brings Shanks Luffy’s 30,000,000 bounty; the crew parties (Chapter_96 has the poster news and the party).',
     },
-    151: {
+    '151': {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
       note: 'The Five Elders learn Shanks is trying to reach Whitebeard via messenger and panic; written without naming Whitebeard by choice, even though his revealedAtEpisode (corrected to 151 in the same PR) now matches this story’s own episode and would technically allow the marker.',
     },
-    316: {
+    '316': {
       source: 'https://onepiece.fandom.com/wiki/Episode_316',
       note: 'Whitebeard recalls Loguetown and Buggy, Teach’s scar, the request about Ace refused, the sky splits.',
     },
-    434: {
+    '434': {
       source: 'https://onepiece.fandom.com/wiki/Shanks/History',
       note: 'Confirmed via Qref (chap 533, ep 434): Momonga’s men report that Shanks intercepted a rival Emperor en route to Marineford, ending in a stalemate. Written without naming the Emperor, since his own revealedAtEpisode (739) is far later than 434. Chapter (#169): 533, the last event: Marines learn Shanks intercepted Kaido on the way to Whitebeard (Chapter_533: a Marine reports to Momonga that Shanks stopped Kaido from intercepting Whitebeard (Shanks Qref chap=533 ep=434)).',
     },
-    489: {
+    '489': {
       source: 'https://onepiece.fandom.com/wiki/Episode_489',
       note: 'Koby’s cry and Akainu’s fist stopped (ep 488); hat to Buggy, Teach declines, the burial, the war ends (ep 489).',
     },
-    505: {
+    '505': {
       source: 'https://onepiece.fandom.com/wiki/Shanks/History',
       note: "Confirmed via Qref (chap 590, ep 505): the Red Hair Pirates attend Whitebeard and Ace’s funeral with the Whitebeard Pirates; Marco thanks Shanks. Second pass: the closing line invented a maxim about victories and defeats making a real man; replaced with the episode's actual content — Shanks silently tells Luffy it is okay to cry, but what matters is moving on. Chapter (#169): 590, the last event: Whitebeard and Ace’s funeral; Marco thanks Shanks; Shanks silently tells Luffy to cry and move on (Chapter_590 has Marco’s thanks and Shanks’s silent advice (Shanks Qref chap=590 ep=505)).",
     },
-    1082: {
+    '1082': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1082',
       note: 'The stolen fruit recalled (ep 1081); Momonosuke’s flame, Ryokugyu retreats, the ship departs (ep 1082).',
     },
-    1112: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1112',
-      note: "Candidate was 1112 (Qref ep=1109,1112). The tavern and Kid's approach are in 1109; the one-blow Kamusari on Kid and Killer and the sinking of the Victoria Punk are in 1112.",
-    },
+    '1112:1079': EGGHEAD_KID_SINKS,
   },
   'portgas-d-ace': {
     95: {
@@ -1690,27 +1708,27 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'marshall-d-teach': {
-    151: {
+    '151': {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
       note: 'Threshold entry. Teach is spotted in Mock Town after Luffy’s bounty poster spreads, and Laffitte recommends him for the empty Warlord seat at the same Mary Geoise summit.',
     },
-    325: {
+    '325': {
       source: 'https://onepiece.fandom.com/wiki/Episode_325',
       note: 'Teach kills Thatch and fights Ace on Banaro Island; the Yami Yami no Mi is revealed. Corrected in the Water Seven batch: the episode leaves only Ace’s hat on the ground, not a straw hat.',
     },
-    446: {
+    '446': {
       source: 'https://onepiece.fandom.com/wiki/Episode_446',
       note: 'Teach walks into Impel Down through the front entrance and breaks up the Luffy/Hannyabal confrontation on Level 4.',
     },
-    486: {
+    '486': {
       source: 'https://onepiece.fandom.com/wiki/Episode_486',
       note: 'A black cloth is lowered over Whitebeard’s body and the ground shakes; episodes 485–486 cover Whitebeard’s death and its aftermath.',
     },
-    513: {
+    '513:595': {
       source: 'https://onepiece.fandom.com/wiki/Episode_513',
-      note: 'Teach and his crew make their first move in the New World, capturing and taunting Jewelry Bonney before an admiral arrives.',
+      note: 'The story Bonney’s page shares (#1999), see her note; it links neither. https://onepiece.fandom.com/wiki/Chapter_595',
     },
-    1115: {
+    '1115': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1115',
       note: 'Corrected from the issue’s candidate range 1093/1115: the Blackbeard Pirates’ ambush on Law’s crew at sea is confirmed within episode 1115 itself.',
     },
@@ -1768,27 +1786,27 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'edward-newgate': {
-    151: {
+    '151': {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
       note: 'Second pass: the issue’s repo threshold of 152 was itself a bug. Episode 151’s own charDebut list and Long Summary already carry Shanks’s letter torn up unread by Whitebeard in full; episode 152 is entirely about the Going Merry’s refit and the Knock-Up Stream, with no Whitebeard content. revealedAtEpisode corrected to 151 for this character in skypiea.ts (confirmed every other chronicle entry that names or marks edward-newgate sits at episode 316 or later, above the new threshold, so the move is safe); the story’s episode moved to match.',
     },
-    316: {
+    '316': {
       source: 'https://onepiece.fandom.com/wiki/Episode_316',
       note: 'Shanks boards Whitebeard’s ship in person; the two Emperors meet and the sky splits above them.',
     },
-    434: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_434',
-      note: 'Whitebeard sinks the twenty-three ships that had been watching his fleet and sets sail for Marineford.',
+    '417:523': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_417',
+      note: 'Chapter 523 and episode 417 (wiki pages): the twenty-three ships lost in an instant, Whitebeard’s crew and others in the New World on the move. The order to guard the prison is on the chapter’s page; the episode adapts pages 2–13. https://onepiece.fandom.com/wiki/Chapter_523',
     },
-    461: {
+    '461': {
       source: 'https://onepiece.fandom.com/wiki/Episode_461',
       note: 'Flashback: young Ace tries a hundred times to take Whitebeard’s head; Whitebeard calls him son.',
     },
-    475: {
+    '475': {
       source: 'https://onepiece.fandom.com/wiki/Episode_475',
       note: 'Whitebeard’s submerged ship tilts the whole of Marineford.',
     },
-    486: {
+    '486': {
       source: 'https://onepiece.fandom.com/wiki/Episode_486',
       note: 'Whitebeard dies standing, declaring that the One Piece exists.',
     },
@@ -2024,27 +2042,27 @@ export const CHRONICLE_SOURCES = {
     603: PUNK_HAZARD_OUT_OF_THE_CAGE,
   },
   'monkey-d-dragon': {
-    314: {
+    '314': {
       source: 'https://onepiece.fandom.com/wiki/Episode_314',
       note: 'Garp reveals to the crew, mid-sentence, that Luffy’s father is Monkey D. Dragon, the Revolutionary Army leader the World Government wants most — and that he was the hooded man who saved Luffy from Smoker at Loguetown with a gust of wind (Monkey D. Dragon/History, Loguetown Arc: a huge gust blows the Marines away and frees Luffy; Episode_53’s own summary: no blade or sword involved). Corrected after review: an earlier pass wrongly had Dragon stop Smoker’s blade, contradicting this same PR’s own smoker episode-53 story, which correctly has the stranger do something no fist or sword could answer.',
     },
-    441: {
+    '441:539': {
       source: 'https://onepiece.fandom.com/wiki/Episode_441',
-      note: 'Luffy tells Ivankov (mid-jailbreak in Impel Down) that Dragon is his father; Ivankov, stunned, recalls Dragon always facing East Blue and declares himself Dragon’s friend, vowing to back Luffy.',
+      note: 'Chapter 539 and episode 441 (wiki pages): Luffy’s father, Dragon staring at the East Blue, Ivankov an ally and one of the army’s leaders, jailed for it. Left out: that he cannot watch a friend’s son die (episode 441 alone). Shared (#1999) by Dragon and Ivankov, so it links neither. https://onepiece.fandom.com/wiki/Chapter_539',
     },
-    510: {
+    '510': {
       source: 'https://onepiece.fandom.com/wiki/Episode_510',
       note: 'Dragon calls Ivankov about the newspaper story on his son and Whitebeard’s death; the line about being seen as human is sourced from Monkey D. Dragon’s own wiki page, Revolutionary Army section (Qref chap=593, ep=510). Chapter (#169): 593, the last event: Dragon’s call with Ivankov: son made public, being seen as human, gather the commanders after Whitebeard’s death, Luffy at Marineford (Monkey D. Dragon: the page says Dragon thought it good for his men to find him more human (Qref c593, chap 593, ep 510)). Corrected in the #169 review: chapter 593 has Dragon gather the revolutionary leaders, while commanders as a rank of the Revolutionary Army first appear in chapter 904, so the story now says his leaders.',
     },
-    737: {
+    '737': {
       source: 'https://onepiece.fandom.com/wiki/Episode_737',
       note: 'The issue’s candidate episode 504 does not hold up: that episode only shows Sabo’s boat destroyed and him presumed dead. The actual rescue — a World Noble’s ship firing on ten-year-old Sabo’s stolen boat, Dragon pulling him out of the water barely alive, his name read off his belongings — is the flashback to Sabo’s past at episode 737. Corroborated by the sibling sabo chronicle entry at episode 738 (src/data/series/one-piece/records/summit-war.chronicle.ts), which recaps this same rescue from Sabo’s side one episode later.',
     },
-    1120: {
+    '1120': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1120',
       note: 'The issue’s candidate episode 1116 is when Sabo returns to Momoiro Island, but he only reaches the part of his report naming Im, beyond the Empty Throne, three episodes later. Matches the parallel sabo chronicle entry filed at the same episode 1120 in src/data/series/one-piece/records/summit-war.chronicle.ts.',
     },
-    1131: {
+    '1131': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1131',
       note: 'Twenty-two years before the present (Freedom Fighters/History: the Sorbet Kingdom raid and the group’s transformation into the Revolutionary Army both happened 22 years ago, the same year as the Ohara Incident): Dragon, a Marine who has defected, leads the Freedom Fighters alongside Ivankov to storm King Bekori’s palace on Sorbet Kingdom and free its enslaved southern half — among the freed prisoners is a giant, Kuma, imprisoned for standing against that same law, who joins the group afterward. Corrected after review (twice): originally dated twenty-five years, which was drawn from a separate, earlier data point on the same wiki page (the group already being well-known 25 years ago) rather than this specific raid; a later pass also had Kuma fighting alongside Dragon and Ivankov as a co-attacker, when per Bartholomew_Kuma’s own wiki page he was one of the prisoners the raid freed, not a participant in storming the palace.',
     },
@@ -3815,7 +3833,7 @@ export const CHRONICLE_SOURCES = {
   'hibari': {
     1090: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1090',
-      note: "Threshold entry (on screen and named), confirms the issue's 1090. Caption in the CR subtitles (cr/1090.ass, On Top style, 0:13:23; the plain-text cr/1090.txt drops that style) and in the FD transcript, naming Hibari as Navy HQ Commander and Helmeppo as Navy HQ Lieutenant Commander, then Prince Grus as Navy HQ Rear Admiral. Dialogue: the two beg their comrades, calling on the Prince, to come to the Pirate Island where Koby was taken, Hibari saying Koby-senpai has been so good to her (JP speaker label ひばり on her plea); it is Blackbeard's home turf, known as the Beehive because poking it brings pirates swarming out; a proposal to take the Seraphim from nearby Egghead is called madness, and with Drake unreachable nothing can be done. Earlier caption naming Naval Branch G-14 (0:11:02). The word SWORD is not said or captioned before 1113. Hibari page: debut Qref chap=1061 ep=1090; Chapter_1061 calls her Marine HQ Commander Hibari. Chapter (#169): the last event is chapter 1061, at or below the record’s own chapter 1061, so no pin.",
+      note: 'Threshold entry. Chapter 1061 (page 11) and episode 1090 (Chapter_1061, Episode_1090): Helmeppo and Hibari beg Grus to go and rescue Koby, he refuses, the idea of the Seraphim, no contact with Drake. The Beehive’s name is from the Hachinosu page (Qref chap=1061 page=11 ep=1090). Her debut: Hibari page. Shared (#1999) with Grus and Drake. https://onepiece.fandom.com/wiki/Chapter_1061',
     },
     1114: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1114',
@@ -3833,7 +3851,7 @@ export const CHRONICLE_SOURCES = {
   'prince-grus': {
     1090: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1090',
-      note: "Threshold entry (on screen and named), confirms the issue's 1090. Caption in cr/1090.ass (On Top style, 0:13:29; the plain-text cr/1090.txt drops that style) and in fd/1090.txt, naming Prince Grus as Navy HQ Rear Admiral. In dialogue he is only Prince here, and in the JP subs that is the title 王子 (Ōji), not his name プリンス, so the caption is the naming; Grus is first spoken at 1121 (a call to Koby, Grus and Helmeppo). Dialogue: the begging pair are told to stop and raise their heads; under the JP label グルス the Pirate Island where Koby was taken, Blackbeard's home turf, is called by its common name, the Beehive, since poking it brings bloodthirsty pirates swarming out to shoot you up, and the others are told they must understand (JP label (グルス)); a plan to take the Seraphim is called madness, and with Drake unreachable nothing can be done. Prince Grus page: Qref chap=1061 page=11 ep=1090. Chapter (#169): the last event is chapter 1061, at or below the record’s own chapter 1061, so no pin.",
+      note: 'Threshold entry. Chapter 1061 (page 11) and episode 1090 (Chapter_1061, Episode_1090): Helmeppo and Hibari beg Grus to go and rescue Koby, he refuses, the idea of the Seraphim, no contact with Drake. The Beehive’s name is from the Hachinosu page (Qref chap=1061 page=11 ep=1090). His debut: Prince Grus page. Shared (#1999) with Hibari and Drake. https://onepiece.fandom.com/wiki/Chapter_1061',
     },
     1114: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1114',
@@ -6516,13 +6534,13 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'emporio-ivankov': {
-    '438:540': {
+    '438:537': {
       source: 'https://onepiece.fandom.com/wiki/Episode_438',
-      note: 'Chapters 537–540 and episodes 435–438: Bon Clay and the poisoned Luffy, the wolves’ attack (who downs the wolves is left out), Newkama Land (his imprisoned step, pinned at 438/540: chapter 540 shows him inside Impel Down, on level 6 among the prisoners he frees). https://onepiece.fandom.com/wiki/Chapter_540',
+      note: 'Chapters 536–537 and episodes 437–438: Bon Clay and the poisoned Luffy, the wolves’ attack (who downs the wolves is left out), the party on level 5.5, Ivankov on the stage, known as a miracle worker (his record and first steps, 438/537). Kamabakka is left out: his origin step tells it at 439/537, an episode late, since episode 438 names it too. His fruit is named in chapter 538. https://onepiece.fandom.com/wiki/Chapter_537',
     },
-    '441:540': {
+    '441:539': {
       source: 'https://onepiece.fandom.com/wiki/Episode_441',
-      note: 'Chapter 540 and episode 441 (Ivankov page): Luffy alive, Dragon’s son, the Revolutionary Army (his affiliation step, 441/540), three of them racing across level 5 (Inazuma unnamed: his gate is 438/541). His hormones are left out (fruit step 440/543 told later). https://onepiece.fandom.com/wiki/Chapter_540',
+      note: 'The story Dragon’s page shares (#1999), see his note. Inazuma stays unnamed: his gate is 438/541. https://onepiece.fandom.com/wiki/Chapter_539',
     },
     '451:548': {
       source: 'https://onepiece.fandom.com/wiki/Episode_451',
@@ -6590,7 +6608,7 @@ export const CHRONICLE_SOURCES = {
     '393:499': SABAODY_NOBLE,
     '513:595': {
       source: 'https://onepiece.fandom.com/wiki/Episode_513',
-      note: 'Chapter 595 and episode 513 (Bonney page): Bonney Blackbeard’s prisoner, the ship trade, Van Augur sighting Akainu, the crew running (her captured step, 513/595). https://onepiece.fandom.com/wiki/Chapter_595',
+      note: 'Chapter 595 and episode 513 (Bonney page): Bonney Blackbeard’s prisoner, the ship trade, Van Augur sighting Akainu, the crew running (her captured step, 513/595). Shared (#1999) with Teach. https://onepiece.fandom.com/wiki/Chapter_595',
     },
     '629:700': {
       source: 'https://onepiece.fandom.com/wiki/Episode_629',
@@ -6773,7 +6791,7 @@ export const CHRONICLE_SOURCES = {
     '1079:1052': WANO_ONE_PER_CENT,
     '1090': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1090',
-      note: 'Chapter 1061 (page 11) and episode 1090 (Drake page, Qref chap=1061 page=11 ep=1090): SWORD has lost contact with Drake since Onigashima (his missing step, 1090/1061). Prince Grus’s story, now a shared const (#1999) filed under Grus and Drake and linking neither. https://onepiece.fandom.com/wiki/Chapter_1061',
+      note: 'Chapter 1061 (page 11) and episode 1090 (X Drake page): SWORD has lost contact with Drake since Onigashima (his missing step, 1090/1061). Shared (#1999) with Grus and Hibari, linking neither him nor them. https://onepiece.fandom.com/wiki/Chapter_1061',
     },
     '1150:1117': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1150',

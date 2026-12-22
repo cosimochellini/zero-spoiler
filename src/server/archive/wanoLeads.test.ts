@@ -245,6 +245,8 @@ const CAPTURES: [owner: string, steps: Step[]][] = [
     'sanji',
     [
       ['alive', 20, 53],
+      ['captured', 347, 453],
+      ['alive', 353, 458],
       ['captured', 580, 656],
       ['alive', 582, 657],
       ['captured', 640, 712],

@@ -38,7 +38,7 @@ const RECORDS = [
   { id: 'magellan', episode: 425, chapter: 530 },
   { id: 'hannyabal', episode: 425, chapter: 530 },
   { id: 'shiki', episode: 425, chapter: 962 },
-  { id: 'emporio-ivankov', episode: 438, chapter: 540 },
+  { id: 'emporio-ivankov', episode: 438, chapter: 537 },
   { id: 'inazuma', episode: 438, chapter: 541 },
   { id: 'shiryu', episode: 445, chapter: 543 },
   { id: 'jesus-burgess', episode: 151, chapter: 234 },

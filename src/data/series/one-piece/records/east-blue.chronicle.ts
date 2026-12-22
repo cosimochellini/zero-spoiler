@@ -13,6 +13,61 @@ export const ONE_SHOT = {
   },
 } satisfies Dated<Story>
 
+/** Hogback’s house: Nami, Usopp and Chopper. */
+export const TB_COFFIN = {
+  episode: 344,
+  chapter: 451,
+  value: {
+    title: { it: 'In una bara', en: 'Into a coffin' },
+    body: {
+      it: 'Nella villa del dottore di Thriller Bark, Nami, Usop e Chopper capiscono da dove vengono gli zombie: sono morti a cui qualcuno ha ridato vita. Il dottore, scoperto, manda contro di loro un samurai zombie che ride come [[brook|Brook]]. I tre corrono verso l’uscita e cadono dopo pochi passi: il samurai li aveva già colpiti. Privi di sensi, finiscono ognuno in una bara, e gli zombie li portano fuori dalla villa.',
+      en: 'In the mansion of Thriller Bark’s doctor, Nami, Usopp and Chopper work out where the zombies come from: they are dead people someone has given life again. The doctor, found out, sends a zombie samurai after them who laughs like [[brook|Brook]]. The three run for the way out and fall within a few steps: the samurai had already struck them. Unconscious, each of them ends up in a coffin, and the zombies carry them out of the mansion.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The dropped coffin: Nami, Usopp and Chopper. */
+export const TB_OUT_OF_THE_COFFIN = {
+  episode: 345,
+  chapter: 451,
+  value: {
+    title: { it: 'Due scoiattoli maldestri', en: 'Two clumsy squirrels' },
+    body: {
+      it: 'A portare Nami, Usop e Chopper sono due scoiattoli zombie, che inciampano e fanno cadere il carico. I tre tornano liberi, ma in mezzo a un giardino pieno di animali zombie che li attaccano. Quando uno sta per colpire Nami, si mette in mezzo un pinguino zombie. Combatte per lei con la stessa cavalleria di [[sanji|Sanji]].',
+      en: 'Nami, Usopp and Chopper are being carried by two zombie squirrels, who trip and drop their load. The three are free again, but in the middle of a garden full of zombie animals that attack them. When one is about to strike Nami, a zombie penguin steps in the way. He fights for her with the same chivalry as [[sanji|Sanji]].',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The two who vanish from the group: Sanji and Zoro. */
+const TB_ONE_AT_A_TIME = {
+  episode: 347,
+  chapter: 453,
+  value: {
+    title: { it: 'Spariti uno alla volta', en: 'Gone one at a time' },
+    body: {
+      it: 'Nella villa di Thriller Bark, Sanji sparisce dal gruppo senza che i compagni vedano come. Poi manca anche Zoro. [[franky|Franky]] e [[nico-robin|Robin]] scoprono dove sono finiti solo quando un enorme zombie, mezzo ragno e mezzo scimmia, li blocca su un ponte: li hanno catturati, e con loro [[monkey-d-luffy|Rufy]]. Franky fa crollare il ponte, e lui e Robin riescono a raggiungere l’altro lato.',
+      en: 'In the mansion on Thriller Bark, Sanji disappears from the group without his crewmates seeing how. Then Zoro is missing too. [[franky|Franky]] and [[nico-robin|Robin]] only learn where they have gone when a huge zombie, half spider and half monkey, traps them on a bridge: they have been captured, and [[monkey-d-luffy|Luffy]] with them. Franky brings the bridge down, and he and Robin make it to the other side.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The three woken on the Sunny: Luffy, Zoro and Sanji. */
+const TB_AWAKE = {
+  episode: 353,
+  chapter: 458,
+  value: {
+    title: {
+      it: 'Una spadaccina con tanta carne',
+      en: 'A swordswoman with plenty of meat',
+    },
+    body: {
+      it: '[[franky|Franky]], [[nico-robin|Robin]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] tornano sulla Thousand Sunny e la trovano saccheggiata. Nella sala da pranzo ci sono Rufy, Zoro e Sanji, privi di sensi: gli zombie li hanno riportati a bordo e lasciati in pose ridicole. Non si svegliano. Allora Usop grida che è arrivata una bella spadaccina con tanta carne, e aprono gli occhi tutti e tre.',
+      en: '[[franky|Franky]], [[nico-robin|Robin]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] get back to the Thousand Sunny and find it looted. In the dining room are Luffy, Zoro and Sanji, unconscious: the zombies have brought them back aboard and left them in ridiculous poses. They will not wake up. So Usopp shouts that a beautiful swordswoman has arrived with plenty of meat, and all three open their eyes.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** Gassed and carried off from the ship: Nami, Sanji, Chopper, Franky. */
 export const OFF_THE_SUNNY = {
   episode: 580,
@@ -77,6 +132,35 @@ export const OUT_OF_THE_CAGE = {
     body: {
       it: 'Dalla gabbia Law chiede a Franky di dare fuoco a una nave lì sotto. Il fumo li nasconde, e Law si toglie le catene: nel laboratorio aveva sostituito alcune di quelle di agalmatolite con catene normali, nel caso lo avessero catturato. Libera i pirati, poi rimette Smoker e Tashigi nei loro corpi. A Smoker dice che lo scioglierà a una condizione: che dimentichi quello che ha saputo di lui e di Joker. Escono tutti dalla gabbia.',
       en: 'From the cage Law asks Franky to set fire to a ship below them. The smoke hides them, and Law takes his chains off: in the laboratory he had swapped some of the seastone ones for ordinary ones, in case he was caught. He cuts the pirates free, then puts Smoker and Tashigi back in their own bodies. He tells Smoker he will release him on one condition: that he forget what he has learned about him and Joker. They all get out of the cage.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Shanks sinks the Kid Pirates off Elbaph: Shanks, Kid, Killer. */
+export const THE_KID_PIRATES_SINK = {
+  episode: 1112,
+  chapter: 1079,
+  value: {
+    title: { it: 'Un colpo solo', en: 'A single blow' },
+    body: {
+      it: 'A Erbaf i Pirati di Kidd si trovano davanti le ciurme alleate dei Pirati del Rosso. Shanks le manda indietro, e Kidd raccoglie il metallo per un Damned Punk capace di spazzare via l’intera flotta. Shanks arriva prima e lo abbatte con un solo colpo, e Killer, accanto al suo capitano, cade con lui. Il resto della ciurma supplica Shanks di risparmiare Kidd e gli consegna le copie dei Road Poneglyph. Shanks lascia la nave, e [[dorry|Dori]] e [[brogy|Brogi]] la spaccano in due. Kidd cade in mare.',
+      en: 'At Elbaph the Kid Pirates find the allied crews of the Red Hair Pirates in their way. Shanks sends them back, and Kid gathers metal for a Damned Punk big enough to wipe out the whole fleet. Shanks gets there first and strikes him down with a single blow, and Killer, beside his captain, falls with him. The rest of the crew beg Shanks to spare Kid and hand over their Road Poneglyph copies. Shanks leaves the ship, and [[dorry|Dorry]] and [[brogy|Brogy]] split it in two. Kid falls into the sea.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Luffy tells Ivankov who his father is: Monkey D. Dragon, Emporio Ivankov. */
+export const A_FRIEND_INSIDE_IMPEL_DOWN = {
+  episode: 441,
+  chapter: 539,
+  value: {
+    title: {
+      it: 'Un amico dentro Impel Down',
+      en: 'A friend inside Impel Down',
+    },
+    body: {
+      it: 'Al livello 5.5 di Impel Down, [[monkey-d-luffy|Rufy]] è di nuovo in piedi e ha una gran fame. Quando dice che Dragon è suo padre, Ivankov ci mette un momento a capire, poi resta sbalordito. Gli chiede da dove viene. Dall’East Blue, risponde Rufy, e Ivankov si ricorda di quando aveva sorpreso Dragon a fissare quel mare. Gli dice di essere un alleato di Dragon, uno dei capi dell’Armata Rivoluzionaria, e che è per questo che l’hanno rinchiuso. Andrà con lui al livello 6, dove è prigioniero [[portgas-d-ace|Ace]]. Loro due e un compagno di Ivankov partono di corsa attraverso il livello 5.',
+      en: 'On Impel Down’s level 5.5, [[monkey-d-luffy|Luffy]] is back on his feet and starving. When he says that Dragon is his father, it takes Ivankov a moment to understand, and then he is stunned. He asks Luffy where he comes from. The East Blue, Luffy says, and Ivankov remembers catching Dragon staring out towards that sea. He tells Luffy that he is Dragon’s ally, one of the leaders of the Revolutionary Army, and that this is why he was locked up. He will go with him to level 6, where [[portgas-d-ace|Ace]] is held. The two of them and one of Ivankov’s comrades race off across level 5.',
     },
   },
 } satisfies Dated<Story>
@@ -589,16 +673,31 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 346,
+      chapter: 452,
+      value: {
+        title: {
+          it: 'Un’armatura di troppo',
+          en: 'One suit of armour too many',
+        },
+        body: {
+          it: 'Nella villa di Thriller Bark Rufy si infila un’armatura. Con lui restano solo [[franky|Franky]] e [[nico-robin|Robin]], e in una sala li circondano i generali zombie, guerrieri che da vivi erano famosi per la loro forza. Uno di loro usa un colpo di [[roronoa-zoro|Zoro]], e per un attimo Rufy crede che sia lui. Gli zombie lo prendono e lo chiudono in una bara, che scivola via verso un’altra parte del castello. Franky e Robin escono dalla sala senza di lui, e un enorme zombie sbarra loro la strada.',
+          en: 'In the mansion on Thriller Bark Luffy puts on a suit of armour. Only [[franky|Franky]] and [[nico-robin|Robin]] are left with him, and in one room the General Zombies surround them, warriors who were famous for their strength when they were alive. One of them uses an attack of [[roronoa-zoro|Zoro]]’s, and for a moment Luffy thinks it is him. The zombies grab him and shut him in a coffin, which slides away to another part of the castle. Franky and Robin get out of the room without him, and a huge zombie blocks their way.',
+        },
+      },
+    },
+    {
       episode: 349,
       chapter: 456,
       value: {
         title: { it: 'L’ombra tagliata via', en: 'The shadow cut away' },
         body: {
-          it: 'Sulla nave-isola di Thriller Bark, Rufy viene catturato dai sudditi di [[gecko-moria|Moria]], un membro della Flotta dei Sette che ruba le ombre ai vivi per cucirle sui cadaveri. Prova a scappare, ma una delle ombre negative di [[perona|Perona]] lo lascia troppo abbattuto per muoversi, e Moria gli passa le forbici sotto i piedi. Rufy sente qualcosa staccarsi da sé e cadere a terra: senza quell’ombra, il sole lo ridurrà in cenere. Moria la solleva soddisfatto, dicendo che un pezzo così forte lo avvicina di un passo a diventare Re dei Pirati.',
-          en: 'On the island-ship of Thriller Bark, Luffy is captured by the followers of [[gecko-moria|Moria]], a Warlord of the Sea who steals the shadows of the living and sews them onto corpses. He tries to escape, but one of [[perona|Perona]]’s Negative Hollows leaves him too dejected to move, and Moria slides his scissors under his feet. Luffy feels something come loose and drop to the ground: without that shadow, sunlight will burn him to ash. Moria lifts it, pleased, saying a piece this strong brings him one step closer to becoming Pirate King.',
+          it: 'Sulla nave-isola di Thriller Bark, Rufy è prigioniero di [[gecko-moria|Moria]], un membro della Flotta dei Sette che ruba le ombre ai vivi per cucirle sui cadaveri. Prova a scappare, ma una delle ombre negative di [[perona|Perona]] lo lascia troppo abbattuto per muoversi, e Moria gli passa le forbici sotto i piedi. Rufy sente qualcosa staccarsi da sé e cadere a terra: senza quell’ombra, il sole lo ridurrà in cenere. Moria la solleva soddisfatto, dicendo che un pezzo così forte lo avvicina di un passo a diventare Re dei Pirati.',
+          en: 'On the island-ship of Thriller Bark, Luffy is the prisoner of [[gecko-moria|Moria]], a Warlord of the Sea who steals the shadows of the living and sews them onto corpses. He tries to escape, but one of [[perona|Perona]]’s Negative Hollows leaves him too dejected to move, and Moria slides his scissors under his feet. Luffy feels something come loose and drop to the ground: without that shadow, sunlight will burn him to ash. Moria lifts it, pleased, saying a piece this strong brings him one step closer to becoming Pirate King.',
         },
       },
     },
+    TB_AWAKE,
     {
       episode: 373,
       chapter: 480,
@@ -1071,6 +1170,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TB_ONE_AT_A_TIME,
+    TB_AWAKE,
     {
       episode: 362,
       chapter: 467,
@@ -1299,16 +1400,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 1112,
-      value: {
-        title: { it: 'Un solo colpo per Kidd', en: 'One blow for Kid' },
-        body: {
-          it: 'In una taverna di Erbaf, Shanks beve con la sua ciurma e si diverte con un bambino che implora di essere preso a bordo, quando arriva la notizia: i pirati di [[eustass-kid|Kidd]], l’uomo a cui aveva tagliato un braccio, tornano all’attacco. Shanks salpa con [[dorry|Dori]] e [[brogy|Brogi]] al suo fianco e offre a Kidd di andarsene illeso in cambio delle sue copie dei Poneglifi della Rotta; Kidd accetta la battaglia. La visione del futuro gli mostra Kidd pronto a spazzare via le navi dei suoi alleati: Shanks lo anticipa e lo abbatte con un solo colpo, travolgendo anche [[killer|Killer]]. Dori e Brogi affondano la nave di Kidd.',
-          en: 'In a tavern on Elbaph, Shanks drinks with his crew and plays along with a child begging to join them, when word arrives: the pirates of [[eustass-kid|Kid]], whose arm he once cut off, are attacking again. Shanks sails out with [[dorry|Dorry]] and [[brogy|Brogy]] on his side and offers to let Kid leave unharmed in exchange for his Road Poneglyph copies; Kid chooses to fight. Future sight shows Kid about to wipe out his allies’ ships, so Shanks gets there first and strikes him down with a single blow, [[killer|Killer]] caught in it too. Dorry and Brogy sink Kid’s ship.',
-        },
-      },
-    },
+    THE_KID_PIRATES_SINK,
   ],
 
   'usopp': [
@@ -1437,6 +1529,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TB_COFFIN,
+    TB_OUT_OF_THE_COFFIN,
     {
       episode: 361,
       chapter: 466,
@@ -1697,6 +1791,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TB_ONE_AT_A_TIME,
+    TB_AWAKE,
     {
       episode: 359,
       chapter: 464,
@@ -2077,6 +2173,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TB_COFFIN,
+    TB_OUT_OF_THE_COFFIN,
     {
       episode: 351,
       chapter: 457,
@@ -2597,19 +2695,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 441,
-      value: {
-        title: {
-          it: 'Un amico dentro Impel Down',
-          en: 'A friend inside Impel Down',
-        },
-        body: {
-          it: 'A Impel Down, appena rianimato dagli ormoni di [[emporio-ivankov|Ivankov]], Rufy gli dice senza pensarci che Dragon è suo padre. Ivankov resta senza fiato: chiede da dove viene, e quando sente che è dell’East Blue capisce di colpo perché Dragon guardava sempre verso est, qualunque fosse il mare in cui si trovavano. Si dichiara amico del rivoluzionario, arrestato proprio per questo, e giura che sosterrà Rufy comunque vada: non può guardare il figlio del suo amico morire davanti a sé. Poi torna a preparare la fuga verso il livello sei, con il tempo che stringe.',
-          en: 'In Impel Down, freshly revived by [[emporio-ivankov|Ivankov]]’s hormones, Luffy blurts out that Dragon is his father. Ivankov is stunned speechless; he asks where Luffy is from, and hearing East Blue suddenly understands why Dragon always used to face east, no matter which sea they were in. He declares himself a friend of the revolutionary, arrested for exactly that friendship, and swears he will back Luffy no matter what: he cannot watch his friend’s own son die in front of him. Then he turns back to the breakout, with the clock already running toward level six.',
-        },
-      },
-    },
+    A_FRIEND_INSIDE_IMPEL_DOWN,
     {
       episode: 510,
       chapter: 593,

@@ -1,5 +1,7 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+import { THE_KID_PIRATES_SINK } from './east-blue.chronicle'
+
 /*
  * Stories shared by several of the Egghead leads and seat holders (#2138).
  * The archive merges stories filed at one gate under one English title into a
@@ -145,21 +147,6 @@ const THE_LAST_OPERATION: Timeline<Story> = [
   },
 ]
 
-/** Shanks sinks the Kid Pirates off Elbaph: Kid, Killer. */
-const THE_KID_PIRATES_SINK: Timeline<Story> = [
-  {
-    episode: 1112,
-    chapter: 1079,
-    value: {
-      title: { it: 'Un colpo solo', en: 'A single blow' },
-      body: {
-        it: 'A Erbaf i Pirati di Kidd si trovano davanti le ciurme alleate dei Pirati del Rosso. [[shanks|Shanks]] le manda indietro, e Kidd raccoglie il metallo per un Damned Punk capace di spazzare via l’intera flotta. Shanks arriva prima e lo abbatte con un solo colpo, e Killer, accanto al suo capitano, cade con lui. Il resto della ciurma supplica Shanks di risparmiare Kidd e gli consegna le copie dei Road Poneglyph. Shanks lascia la nave, e [[dorry|Dori]] e [[brogy|Brogi]] la spaccano in due. Kidd cade in mare.',
-        en: 'At Elbaph the Kid Pirates find the allied crews of the Red Hair Pirates in their way. [[shanks|Shanks]] sends them back, and Kid gathers metal for a Damned Punk big enough to wipe out the whole fleet. Shanks gets there first and strikes him down with a single blow, and Killer, beside his captain, falls with him. The rest of the crew beg Shanks to spare Kid and hand over their Road Poneglyph copies. Shanks leaves the ship, and [[dorry|Dorry]] and [[brogy|Brogy]] split it in two. Kid falls into the sea.',
-      },
-    },
-  },
-]
-
 /** Grus refuses to go after Koby and cannot reach Drake: Grus, Drake. */
 const THE_PRINCE_SAYS_NO: Timeline<Story> = [
   {
@@ -167,8 +154,8 @@ const THE_PRINCE_SAYS_NO: Timeline<Story> = [
     value: {
       title: { it: 'Il Principe dice di no', en: 'The Prince says no' },
       body: {
-        it: 'Alla base G-14 della Marina, [[helmeppo|Hermeppo]] e [[hibari|Hibari]] supplicano Grus, che chiamano “Principe”, di andare con loro a salvare [[koby|Kobi]]. Lui dice di smetterla e di alzare la testa. L’isola dei pirati è il territorio di [[marshall-d-teach|Barbanera]], ricorda loro: basta stuzzicarla un poco e ne escono pirati assetati di sangue che ti crivellano di colpi, ed è per questo che la chiamano “Alveare”. Quando Hermeppo propone di prendere i serafini di Egghead, Grus gli chiede se sono impazziti. Non riescono a contattare nemmeno Drake, e non c’è niente che possano fare.',
-        en: 'At the G-14 naval branch, [[helmeppo|Helmeppo]] and [[hibari|Hibari]] beg Grus, whom they call the Prince, to come with them and rescue [[koby|Koby]]. He tells them to stop and raise their heads. The Pirate Island is [[marshall-d-teach|Blackbeard]]’s home turf, he reminds them: poke it even a little and bloodthirsty pirates swarm out and shoot you full of holes, which is why it is known as the Beehive. When Helmeppo proposes taking the Seraphim from Egghead, Grus asks whether they are out of their minds. They cannot contact Drake either, and there is nothing they can do.',
+        it: 'Alla base G-14 della Marina, [[helmeppo|Hermeppo]] e Hibari supplicano Grus, che chiamano “Principe”, di andare con loro a salvare [[koby|Kobi]]. Lui rifiuta. L’isola dei pirati è il territorio di [[marshall-d-teach|Barbanera]], ricorda loro: basta stuzzicarla un poco e ne escono pirati assassini come api, ed è per questo che la chiamano “Alveare”. Quando Hermeppo propone di prendere i serafini di Egghead, Grus gli chiede se sono impazziti. Non riescono a contattare nemmeno Drake, e non c’è niente che possano fare.',
+        en: 'At the G-14 naval branch, [[helmeppo|Helmeppo]] and Hibari beg Grus, whom they call the Prince, to come with them and rescue [[koby|Koby]]. He refuses. The Pirate Island is [[marshall-d-teach|Blackbeard]]’s home turf, he reminds them: poke it even a little and murderous pirates swarm out like bees, which is why it is known as the Beehive. When Helmeppo proposes taking the Seraphim from Egghead, Grus asks whether they are out of their minds. They cannot contact Drake either, and there is nothing they can do.',
       },
     },
   },
@@ -268,16 +255,7 @@ export const A_TOUCH_FROM_DEVON = {
 /** The dated stories for the characters the Egghead arc introduces. */
 export const eggheadChronicles = {
   'hibari': [
-    {
-      episode: 1090,
-      value: {
-        title: { it: 'Ti prego, Principe', en: 'Please, Prince' },
-        body: {
-          it: 'Alla base G-14 della Marina, Hibari e [[helmeppo|Hermeppo]] supplicano il contrammiraglio che chiamano “Principe”, [[prince-grus|Prince Grus]], di andare con loro sull’isola dei pirati dove è prigioniero [[koby|Kobi]]. Kobi è sempre stato buono con lei, dice Hibari. Lui rifiuta: l’isola è il territorio di [[marshall-d-teach|Barbanera]], e la chiamano “Alveare” perché basta toccarla e ne escono sciami di pirati. Quando Hermeppo propone di prendere i serafini di Egghead, che è lì vicino, Grus gli chiede se è impazzito. Non riescono nemmeno a mettersi in contatto con [[x-drake|Drake]], dice, e non c’è niente da fare.',
-          en: 'At the G-14 naval branch, Hibari and [[helmeppo|Helmeppo]] beg the rear admiral they call the Prince, [[prince-grus|Prince Grus]], to come with them to the Pirate Island where [[koby|Koby]] is held. Koby has always been good to her, Hibari says. He refuses: the island is [[marshall-d-teach|Blackbeard]]’s home turf, called the Beehive because pirates swarm out the moment anyone pokes it. When Helmeppo suggests taking the Seraphim from Egghead, which is close by, Grus asks whether he is out of his mind. They cannot even contact [[x-drake|Drake]], he says, so there is nothing to be done.',
-        },
-      },
-    },
+    ...THE_PRINCE_SAYS_NO,
     {
       episode: 1114,
       chapter: 1081,
@@ -1289,8 +1267,8 @@ export const eggheadChronicles = {
     ...SENT_BACK_TO_MARY_GEOISE,
     ...SCIENCE_AND_DEFENCE,
   ],
-  'eustass-kid': [...THE_KID_PIRATES_SINK],
-  'killer': [...THE_KID_PIRATES_SINK],
+  'eustass-kid': [THE_KID_PIRATES_SINK],
+  'killer': [THE_KID_PIRATES_SINK],
   'x-drake': [
     ...THE_PRINCE_SAYS_NO,
     {

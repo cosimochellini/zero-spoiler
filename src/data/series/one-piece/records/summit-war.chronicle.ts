@@ -1,11 +1,13 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
 import {
+  A_FRIEND_INSIDE_IMPEL_DOWN,
   OUT_OF_THE_CAGE,
   PH_CAGE,
   PRISONER_LIBRARY,
 } from './east-blue.chronicle'
 import { A_TOUCH_FROM_DEVON } from './egghead.chronicle'
+import { A_BARGAINING_CHIP } from './skypiea.chronicle'
 import { KILLED_FOR_HIS_POWER } from './thriller-bark.chronicle'
 import { FOR_A_BOUNTY } from './water-seven.chronicle'
 
@@ -440,6 +442,31 @@ export const summitWarChronicles = {
     },
     PH_CAGE,
     OUT_OF_THE_CAGE,
+    {
+      episode: 662,
+      chapter: 730,
+      value: {
+        title: { it: 'Portato a palazzo', en: 'Carried to the palace' },
+        body: {
+          it: 'Fuori dal colosseo di Dressrosa Law è a terra, privo di sensi: [[donquixote-doflamingo|Do Flamingo]] gli ha sparato davanti a tutti. Alla folla dice che la falsa notizia della sua rinuncia al trono era opera di Law. A [[monkey-d-luffy|Rufy]], bloccato dietro le sbarre del colosseo, dice che Law era un suo sottoposto e che punirlo spetta a lui. [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] provano a riprenderselo, ma [[issho|Fujitora]] ferma Zoro. Poi Do Flamingo e l’ammiraglio partono per il palazzo e si portano via Law.',
+          en: 'Outside the colosseum in Dressrosa Law is on the ground, unconscious: [[donquixote-doflamingo|Doflamingo]] has shot him in front of everyone. He tells the crowd that the false news of his giving up the throne was Law’s doing. He tells [[monkey-d-luffy|Luffy]], stuck behind the bars of the colosseum, that Law used to be his subordinate and that punishing him is his business. [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] try to get him back, but [[issho|Fujitora]] stops Zoro. Then Doflamingo and the admiral leave for the palace and take Law with them.',
+        },
+      },
+    },
+    {
+      episode: 680,
+      chapter: 745,
+      value: {
+        title: {
+          it: 'Buttato fuori con gli altri',
+          en: 'Thrown out with the rest',
+        },
+        body: {
+          it: '[[monkey-d-luffy|Rufy]] ha raggiunto Law nel palazzo reale, ma non è riuscito ad aprirgli le manette. Per ordine di [[donquixote-doflamingo|Do Flamingo]], [[pica|Pica]] scaraventa Law giù dal palazzo insieme agli altri. Law è ancora ammanettato, ma non è più nelle mani di Do Flamingo. Quando dal cielo scendono i fili che chiudono l’isola come una gabbia, spiega a Rufy a che cosa servono: Do Flamingo vuole uccidere tutti prima che la verità esca da Dressrosa.',
+          en: '[[monkey-d-luffy|Luffy]] has reached Law in the royal palace, but has not managed to open his handcuffs. On [[donquixote-doflamingo|Doflamingo]]’s orders, [[pica|Pica]] hurls Law from the palace with the others. Law is still in handcuffs, but no longer in Doflamingo’s hands. When strings come down from the sky and close the island in like a cage, he explains to Luffy what they are for: Doflamingo means to kill everyone before the truth gets out of Dressrosa.',
+        },
+      },
+    },
     CHEST_SMILE,
     {
       episode: 708,
@@ -988,29 +1015,19 @@ export const summitWarChronicles = {
   'emporio-ivankov': [
     {
       episode: 438,
-      chapter: 540,
+      chapter: 537,
       value: {
         title: {
           it: 'Benvenuti a Newkama Land',
           en: 'Welcome to Newkama Land',
         },
         body: {
-          it: 'Nella foresta ghiacciata del livello 5 di Impel Down, [[bon-clay|Bon Kure]] trascina [[monkey-d-luffy|Rufy]], avvelenato, in cerca di un uomo capace di miracoli che possa salvarlo. Un branco di lupi li attacca, ed entrambi finiscono svenuti nella neve. Bon Kure si risveglia in tutt’altro posto: una festa piena di okama, nascosta fra il livello 5 e il livello 6, dove le guardie non sanno di dover guardare. Sul palco un uomo enorme con un’acconciatura afro viola gli dà il benvenuto a Newkama Land. È Emporio Ivankov, l’ex regina del Regno di Kamabakka, l’uomo dei miracoli che cercava.',
-          en: 'In the frozen forest on level 5 of Impel Down, [[bon-clay|Bon Clay]] drags the poisoned [[monkey-d-luffy|Luffy]] along, looking for a miracle worker who might save him. Wolves attack them, and both end up unconscious in the snow. Bon Clay wakes up somewhere else entirely: a party full of okama, hidden between levels 5 and 6, where the prison staff do not know to look. On the stage a huge man with a purple afro welcomes him to Newkama Land. It is Emporio Ivankov, the former queen of the Kamabakka Kingdom, the miracle worker he was looking for.',
+          it: 'Nella foresta ghiacciata del livello 5 di Impel Down, [[bon-clay|Bon Kure]] trascina [[monkey-d-luffy|Rufy]], avvelenato, in cerca di un uomo capace di miracoli che possa salvarlo. Un branco di lupi li attacca, ed entrambi finiscono svenuti nella neve. Bon Kure si risveglia in tutt’altro posto: una festa piena di okama, in un livello nascosto, il 5.5, dove le guardie non sanno di dover guardare. Sul palco un uomo enorme con un’acconciatura afro viola gli dà il benvenuto a Newkama Land. È Emporio Ivankov, l’uomo dei miracoli che cercava.',
+          en: 'In the frozen forest on level 5 of Impel Down, [[bon-clay|Bon Clay]] drags the poisoned [[monkey-d-luffy|Luffy]] along, looking for a miracle worker who might save him. Wolves attack them, and both end up unconscious in the snow. Bon Clay wakes up somewhere else entirely: a party full of okama, on a hidden level, 5.5, where the prison staff do not know to look. On the stage a huge man with a purple afro welcomes him to Newkama Land. It is Emporio Ivankov, the miracle worker he was looking for.',
         },
       },
     },
-    {
-      episode: 441,
-      chapter: 540,
-      value: {
-        title: { it: 'Il figlio di Dragon', en: 'Dragon’s son' },
-        body: {
-          it: 'A Newkama Land [[monkey-d-luffy|Rufy]] esce dalla sua stanza vivo e affamato, e Ivankov resta ammirato dalla sua forza. Quando Rufy dice che suo padre è [[monkey-d-dragon|Dragon]], Ivankov ci mette un momento a capire, poi fa un balzo indietro per la sorpresa. Spiega di essere un amico di Dragon nell’Armata Rivoluzionaria. Non può lasciar morire davanti ai suoi occhi il figlio di un amico, quindi aiuterà Rufy, che lui lo voglia o no. Poi Ivankov, Rufy e un compagno di Ivankov attraversano di corsa il livello 5, diretti al livello 6, dove è rinchiuso [[portgas-d-ace|Ace]].',
-          en: 'In Newkama Land [[monkey-d-luffy|Luffy]] walks out of his room alive and starving, and Ivankov marvels at the boy’s strength. When Luffy mentions that [[monkey-d-dragon|Dragon]] is his father, it takes Ivankov a moment to understand, and then he is thrown back by the shock. He explains that he is Dragon’s friend in the Revolutionary Army. He cannot let a friend’s son die in front of him, so he will help Luffy whether Luffy likes it or not. Then Ivankov, Luffy and one of Ivankov’s comrades race across level 5 towards level 6, where [[portgas-d-ace|Ace]] is held.',
-        },
-      },
-    },
+    A_FRIEND_INSIDE_IMPEL_DOWN,
     {
       episode: 451,
       chapter: 548,
@@ -1070,17 +1087,7 @@ export const summitWarChronicles = {
   'jewelry-bonney': [
     ELEVEN_ROOKIES,
     THE_NOBLE_IN_THE_STREET,
-    {
-      episode: 513,
-      chapter: 595,
-      value: {
-        title: { it: 'Merce di scambio', en: 'A bargaining chip' },
-        body: {
-          it: 'Nel Nuovo Mondo Bonney ha perso uno scontro con la ciurma di [[marshall-d-teach|Barbanera]] ed è loro prigioniera. Non hanno una nave, così vogliono consegnarla alla Marina in cambio di una. Teach la prende in giro. Poi [[van-augur|Van Ooger]] vede che a guidare la Marina c’è [[sakazuki|Akainu]], e la ciurma fugge, abbandonando Bonney incatenata.',
-          en: 'In the New World Bonney has lost a fight with [[marshall-d-teach|Blackbeard]]’s crew and is their prisoner. They have no ship, so they plan to hand her over to the Marines in exchange for one. Teach teases her. Then [[van-augur|Van Augur]] sees that [[sakazuki|Akainu]] is leading the Marines, and the crew flees, leaving Bonney behind in chains.',
-        },
-      },
-    },
+    A_BARGAINING_CHIP,
   ],
   'capone-bege': [ELEVEN_ROOKIES, THE_NOBLE_IN_THE_STREET],
   'basil-hawkins': [ELEVEN_ROOKIES, AN_ADMIRAL_ON_THE_ISLAND, ONE_ADMIRAL],

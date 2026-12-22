@@ -5,6 +5,8 @@ import {
   OUT_OF_THE_CAGE,
   OUT_OF_THE_CELL,
   PH_CAGE,
+  TB_COFFIN,
+  TB_OUT_OF_THE_COFFIN,
 } from './east-blue.chronicle'
 
 /**
@@ -121,6 +123,8 @@ export const alabastaChronicles = {
         },
       },
     },
+    TB_COFFIN,
+    TB_OUT_OF_THE_COFFIN,
     {
       episode: 363,
       chapter: 468,
