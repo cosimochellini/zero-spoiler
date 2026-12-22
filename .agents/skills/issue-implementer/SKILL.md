@@ -52,7 +52,7 @@ in Codex or through Claude's `issue-implementer` subagent.
 6. Use the `pr` skill when available and fill
    `.github/pull_request_template.md`, including sources/rights and AI
    attribution to the actual active model. Commit and push. When the change adds
-   or changes a chronicle story, a record's summary or log, or a dated step,
+   or changes a chronicle story, a record's gate, summary or log, or a dated step,
    follow the pipeline in `filing-records`, section "Chronicles", from its Push
    step: it says when to stop and what to return. Otherwise open a **draft** PR
    against `main` with `Closes #N` for the supplied issue. Leave it unmerged.

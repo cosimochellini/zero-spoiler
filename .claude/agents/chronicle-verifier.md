@@ -47,6 +47,8 @@ In scope, under those ids, is what this diff adds or changes:
   the branch writes its character's chronicle. When a step moves later, or a
   record or step moves earlier, also read that record's stories and the texts
   that link it between the old and the new pair (check 2).
+- **Entries with no diff line** whose derived pair moved, as listed with the
+  ids: checks 1 and 2 at the new pair.
 
 ## What to read at the SHA
 
