@@ -4579,7 +4579,7 @@ export const CHRONICLE_SOURCES = {
   'mr-3': {
     70: {
       source: 'https://onepiece.fandom.com/wiki/Episode_70',
-      note: 'Threshold entry. Chapter 117 (Galdino page, debut chap=117 ep=70): on holiday with Miss Goldenweek, the orders she has stared at for days say Mr. 5 is beaten, and he sets out to teach the culprits a lesson. Episode 70 holds the same. The Earl Grey and Kyuka Island are left out (the tea brand is the episode’s alone). The events end in chapter 117; the story declares Mr. 3’s own chapter, 120, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_117',
+      note: 'Threshold entry. Chapter 117 (Galdino page, debut chap=117 ep=70): on holiday with Miss Goldenweek, who shares the orders days late (her boredom is on the chapter’s page alone, so it is left out); they say Mr. 5 is beaten, and he sets out to teach the culprits a lesson. Episode 70 holds the same. The Earl Grey and Kyuka Island are left out (the tea brand is the episode’s alone). The events end in chapter 117; the story declares Mr. 3’s own chapter, 120, since no entry may open before its record. https://onepiece.fandom.com/wiki/Chapter_117',
     },
     73: {
       source: 'https://onepiece.fandom.com/wiki/Episode_73',

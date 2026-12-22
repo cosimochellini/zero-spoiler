@@ -228,8 +228,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Sand Sand', en: 'Sand-Sand Fruit' },
     summary: {
-      it: 'Trasforma il corpo in sabbia: un pugno lo attraversa e si chiude sul vuoto, e anche il terreno sotto i piedi diventa sabbia e inghiotte chi ci sta sopra.',
-      en: 'Turns the body to sand, so a fist goes through it and closes on nothing, and the ground underfoot turns to sand as well and swallows whoever stands on it.',
+      it: 'Trasforma il corpo in sabbia: un colpo lo attraversa senza ferirlo.',
+      en: 'Turns the body to sand, so a blow goes straight through it without hurting.',
     },
     visual: { art: 'sand-sand-fruit', tint: 'sand' },
   },
