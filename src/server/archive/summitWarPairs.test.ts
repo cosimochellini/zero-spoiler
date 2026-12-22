@@ -160,6 +160,59 @@ const FACTS = [
   },
 ] as const
 
+// Records whose first steps opened later than both media tell them (#2263),
+// with the fields whose first step belongs to the record's own pair.
+const OPENINGS = [
+  {
+    owner: 'catarina-devon',
+    fields: ['status', 'affiliation', 'epithet', 'relationships'],
+    episode: 484,
+    chapter: 576,
+  },
+  {
+    owner: 'vasco-shot',
+    fields: ['status', 'affiliation', 'epithet', 'relationships'],
+    episode: 484,
+    chapter: 576,
+  },
+  {
+    owner: 'san-juan-wolf',
+    fields: ['status', 'affiliation', 'epithet', 'relationships'],
+    episode: 484,
+    chapter: 576,
+  },
+  {
+    owner: 'avalo-pizarro',
+    fields: ['status', 'affiliation', 'epithet', 'relationships'],
+    episode: 484,
+    chapter: 576,
+  },
+  {
+    owner: 'jozu',
+    fields: ['status', 'affiliation', 'epithet', 'devilFruit'],
+    episode: 463,
+    chapter: 556,
+  },
+  {
+    owner: 'atmos',
+    fields: ['status', 'affiliation', 'epithet'],
+    episode: 465,
+    chapter: 556,
+  },
+  {
+    owner: 'lacroix',
+    fields: ['status', 'affiliation'],
+    episode: 464,
+    chapter: 555,
+  },
+  {
+    owner: 'salome',
+    fields: ['status', 'affiliation'],
+    episode: 484,
+    chapter: 575,
+  },
+] as const
+
 describe('the Summit War facts', () => {
   it.each(FACTS)(
     'opens $owner’s $field “$shows” at $episode/$chapter',
@@ -172,6 +225,23 @@ describe('the Summit War facts', () => {
         revealedAtEpisode: episode,
         revealedAtChapter: chapter,
       })
+    },
+  )
+
+  it.each(OPENINGS)(
+    'open $owner’s first steps at $episode/$chapter',
+    ({ owner, fields, episode, chapter }) => {
+      const record = recordIn(archive, owner)
+      const gates = fields.map(
+        (field) => archive.datedOf(record, field)[0]?.gate,
+      )
+
+      expect(gates).toMatchObject(
+        fields.map(() => ({
+          revealedAtEpisode: episode,
+          revealedAtChapter: chapter,
+        })),
+      )
     },
   )
 
