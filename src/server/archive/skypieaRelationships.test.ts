@@ -221,3 +221,46 @@ describe.each(LOCALES)(
     })
   },
 )
+
+// #2329: Wyper leads from 165, the lost home is told at 166, and the warning
+// about Enel at 173. A chapter reader opens the four after all three.
+describe.each(LOCALES)(
+  'the Shandia warriors’ cards on Wyper in %s',
+  (locale) => {
+    const fellow = { en: 'Fellow warrior', it: 'Compagno d’armi' }[locale]
+    const leader = { en: 'Battle leader', it: 'Capo in battaglia' }[locale]
+    const home = { en: /homeland/u, it: /riconquistare/u }[locale]
+    const card = (id: string, at: Bookmark): RelationshipView | undefined =>
+      projected(id, at, locale).find(({ person }) => person.id === 'wyper')
+
+    it.each([
+      ['kamakiri', 163],
+      ['braham', 164],
+      ['genbo', 164],
+    ])('keep the lead and the homeland from %s’s until 166', (id, opens) => {
+      expect(card(id, ep(opens - 1))).toBeUndefined()
+
+      for (const at of [ep(opens), ep(165)]) {
+        expect(card(id, at)?.type).toBe(fellow)
+        expect(card(id, at)?.summary).not.toMatch(home)
+      }
+      expect(card(id, ch(279))).toBeUndefined()
+
+      for (const at of [ep(166), ch(280)]) {
+        expect(card(id, at)?.type).toBe(leader)
+        expect(card(id, at)?.summary).toMatch(home)
+      }
+    })
+
+    it('keeps the warning about Enel from Laki’s until 177', () => {
+      const warning = { en: /Enel/u, it: /Ener/u }[locale]
+
+      expect(card('laki', ep(165))?.type).toBe(fellow)
+      expect(card('laki', ep(166))?.type).toBe(leader)
+      expect(card('laki', ep(176))?.summary).not.toMatch(warning)
+      expect(card('laki', ep(177))?.summary).toMatch(warning)
+      expect(card('laki', ch(279))).toBeUndefined()
+      expect(card('laki', ch(280))?.summary).toMatch(warning)
+    })
+  },
+)

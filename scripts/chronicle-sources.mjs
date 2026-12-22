@@ -4852,7 +4852,7 @@ export const CHRONICLE_SOURCES = {
   'wyper': {
     '163:249': {
       source: 'https://onepiece.fandom.com/wiki/Episode_163',
-      note: 'Threshold entry. Chapters 237–238 and episode 153: the masked skater with a bazooka downs three of the crew and is driven off by the knight (Wyper Qref name=Masked Wyper chap=237 page=21-24 ep=153). Chapter 249 and episode 163 reveal him in the hidden village, where the warriors discuss the knight as an enemy like the present God. The reveal is in chapter 249, so the story declares 249 rather than his record’s 245; Kalgara opens at chapter 292 and is not named. https://onepiece.fandom.com/wiki/Chapter_249',
+      note: 'Threshold entry. Chapters 237–238 and episode 153: the masked skater with a bazooka downs three of the crew and is driven off by the knight (Wyper Qref name=Masked Wyper chap=237 page=21-24 ep=153). Chapter 249 and episode 163 reveal him in the hidden village, where the warriors discuss the knight as an enemy like the present God. The reveal is in chapter 249, the pair of his record (#2329); Kalgara opens at chapter 292 and is not named. https://onepiece.fandom.com/wiki/Chapter_249',
     },
     '166:253': {
       source: 'https://onepiece.fandom.com/wiki/Episode_166',

@@ -271,12 +271,13 @@ export const skypiea: OnePieceSaga = {
     {
       id: 'wyper',
       kind: 'character',
+      // Chapter 249 takes off his mask and introduces the Shandia (#2329).
       revealedAtEpisode: 163,
-      revealedAtChapter: 245,
+      revealedAtChapter: 249,
       name: { it: 'Wiper', en: 'Wyper' },
       summary: {
-        it: 'Il capo dei guerrieri shandia, che piomba sulle nuvole con i pattini ai piedi e un bazooka che brucia, e non tratta con nessuno.',
-        en: 'The leader of the Shandia warriors, who comes in over the clouds on skates with a burn bazooka on his shoulder and treats with nobody.',
+        it: 'Un guerriero shandia che piomba sulle nuvole con i pattini ai piedi e un bazooka in spalla, e non tratta con nessuno.',
+        en: 'A Shandia warrior who comes in over the clouds on skates with a bazooka on his shoulder and treats with nobody.',
       },
       visual: { art: 'wyper', tint: 'wine' },
     },
@@ -311,8 +312,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 280,
       name: { it: 'Genbo', en: 'Genbo' },
       summary: {
-        it: 'Un guerriero shandia grosso il doppio dei suoi compagni, che si carica sulle spalle un bazooka incendiario e lo maneggia come un fucile.',
-        en: 'A Shandia warrior twice the size of his companions, who shoulders an incendiary bazooka and handles it like a rifle.',
+        it: 'Un guerriero shandia grosso il doppio dei suoi compagni, che si carica sulle spalle un bazooka e lo maneggia come un fucile.',
+        en: 'A Shandia warrior twice the size of his companions, who shoulders a bazooka and handles it like a rifle.',
       },
       visual: { art: 'genbo', tint: 'sand' },
     },
@@ -1305,18 +1306,30 @@ export const skypiea: OnePieceSaga = {
     'wyper': {
       chronicle: skypieaChronicles.wyper,
       relationships: skypieaRelationships.wyper,
-      role: {
-        it: 'Capo dei guerrieri shandia',
-        en: 'Leader of the Shandia warriors',
-      },
+      // Chapter 251 tells the attack on Upper Yard "led by Wyper". For episode
+      // 165 his lead is inferred: its page only shows him speaking and firing
+      // for the group in that attack (#2329).
+      role: [
+        { episode: 163, chapter: 249, value: SHANDIA_WARRIOR },
+        {
+          episode: 165,
+          chapter: 251,
+          value: {
+            it: 'Capo dei guerrieri shandia',
+            en: 'Leader of the Shandia warriors',
+          },
+        },
+      ],
       log: {
-        it: 'Guida i guerrieri che attaccano la terra del cielo senza preavviso, e nel suo racconto quel suolo è stato rubato ai suoi. Combatte con i pattini ai piedi e un’arma che spara fuoco, e non aspetta ordini da nessuno, nemmeno dai propri. Chi gli si mette davanti, straniero o no, viene trattato come parte della guerra.',
-        en: 'He leads the warriors who strike at the sky land without warning, and in his telling that ground was stolen from his people. He fights on skates with a weapon that fires flame, and takes orders from nobody, his own kin included. Whoever stands in front of him, stranger or not, is treated as part of the war.',
+        it: 'Finché lassù siederà un Dio, per lui la guerra continua, e respinge l’idea di allearsi con il vecchio cavaliere che combatte lo stesso nemico. Combatte con i pattini ai piedi e un bazooka, e non dà retta a nessuno, nemmeno ai suoi. Chi gli si mette davanti, straniero o no, viene trattato come parte della guerra.',
+        en: 'As long as a God sits up there, his war goes on, and he rejects the idea of siding with the old knight who fights the same enemy. He fights on skates with a bazooka, and listens to nobody, his own people included. Whoever stands in front of him, stranger or not, is treated as part of the war.',
       },
       status: [{ episode: 163, value: 'alive' }],
       affiliation: [
+        { episode: 163, chapter: 249, value: SHANDIA },
         {
-          episode: 163,
+          episode: 165,
+          chapter: 251,
           value: {
             it: 'Guerrieri shandia, capo',
             en: 'Shandia warriors, leader',
@@ -1324,7 +1337,7 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       origin: [
-        { episode: 163, chapter: 245, value: SKY_ISLAND },
+        { episode: 163, chapter: 249, value: SKY_ISLAND },
         // Episode 166 adapts chapter 253: Nami lays the map of Jaya beside
         // the old map of Skypiea, and Kamakiri says the Shandia will get back
         // the home they lost 400 years ago. Episode 164 (chapter 251) already
@@ -1351,8 +1364,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.kamakiri,
       role: SHANDIA_WARRIOR,
       log: {
-        it: 'È uno dei guerrieri che seguono Wiper, e porta un lungo coltello con l’elsa a croce. Rimprovera Aisa perché scappa di nascosto a Upper Yard, e perde la calma quando lei gli risponde che lui non è ancora riuscito a battere Dio.',
-        en: 'He is one of the warriors who follow Wyper, and carries a long knife with a cross-guard. He scolds Aisa for slipping off to Upper Yard, and loses his temper when she answers that he still has not beaten God.',
+        it: 'È uno dei guerrieri shandia, come Wiper, e porta un lungo coltello con l’elsa a croce. Rimprovera Aisa perché scappa di nascosto a Upper Yard, e perde la calma quando lei gli risponde che lui non è ancora riuscito a battere Dio.',
+        en: 'He is one of the Shandia warriors, like Wyper, and carries a long knife with a cross-guard. He scolds Aisa for slipping off to Upper Yard, and loses his temper when she answers that he still has not beaten God.',
       },
       status: [{ episode: 163, value: 'alive' }],
       affiliation: [{ episode: 163, value: SHANDIA }],
@@ -1373,8 +1386,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.genbo,
       role: SHANDIA_WARRIOR,
       log: {
-        it: 'Porta da solo l’arma più pesante della banda e apre la strada agli altri fra le nuvole. Nell’assalto alla terra del cielo è la voce che chiama i compagni per nome e li tiene insieme. Della gente di Skypiea non vuole sapere niente: per lui quel suolo ha un solo proprietario, e non è chi ci abita adesso.',
-        en: 'He carries the heaviest weapon in the band on his own and clears the way for the rest through the clouds. In the raid on the sky land his is the voice that calls the others by name and holds them together. He wants nothing to do with the people of Skypiea: to him that ground has one owner, and it is not whoever lives on it now.',
+        it: 'Porta da solo l’arma più pesante della banda. È alla riunione in cui i guerrieri decidono che è il momento di attaccare, e parte all’assalto della terra del cielo insieme agli altri.',
+        en: 'He carries the heaviest weapon in the band on his own. He is at the meeting where the warriors decide the time has come to attack, and sets out with the others to raid the sky land.',
       },
       status: [{ episode: 164, value: 'alive' }],
       affiliation: [{ episode: 164, value: SHANDIA }],

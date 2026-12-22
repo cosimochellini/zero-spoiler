@@ -189,15 +189,15 @@ const SURVIVORS_OF_LEVEL_SIX: Dated<Story> = {
 /** The Blackbeard Pirates fall on Whitebeard: Jesus Burgess, Catarina Devon, Avalo Pizarro. */
 const THE_CREW_FALLS_ON_WHITEBEARD: Dated<Story> = {
   episode: 485,
-  chapter: 577,
+  chapter: 576,
   value: {
     title: {
-      it: 'Tutta la ciurma contro Barbabianca',
-      en: 'The whole crew against Whitebeard',
+      it: 'La ciurma contro Barbabianca',
+      en: 'The crew against Whitebeard',
     },
     body: {
-      it: 'Sul patibolo di Marineford, [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]], che ha tradito la sua ciurma, e per poco non lo uccide. Allora tutti i Pirati di Barbanera si gettano insieme sul vecchio, con pistole e lame: fra loro Jesus Burgess, Katarina Devon e Avalo Pizarro, insieme a [[laffitte|Lafitte]] e [[shiryu|Shiryu]]. Barbabianca incassa ogni colpo e non cade. Muore in piedi.',
-      en: 'On the Marineford scaffold, [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]], who betrayed his crew, and nearly kills him. Then the whole of the Blackbeard Pirates fall on the old man at once, with guns and blades: Jesus Burgess, Catarina Devon and Avalo Pizarro among them, with [[laffitte|Laffitte]] and [[shiryu|Shiryu]]. Whitebeard takes every blow and does not fall. He dies on his feet.',
+      it: 'Sul patibolo di Marineford, [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]], che ha tradito la sua ciurma, e per poco non lo uccide. Allora i Pirati di Barbanera si gettano insieme sul vecchio, con pistole e lame: fra loro Jesus Burgess, Katarina Devon e Avalo Pizarro, insieme a [[laffitte|Lafitte]] e [[shiryu|Shiryu]]. Barbabianca incassa ogni colpo e non cade. Muore in piedi.',
+      en: 'On the Marineford scaffold, [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]], who betrayed his crew, and nearly kills him. Then the Blackbeard Pirates fall on the old man together, with guns and blades: Jesus Burgess, Catarina Devon and Avalo Pizarro among them, with [[laffitte|Laffitte]] and [[shiryu|Shiryu]]. Whitebeard takes every blow and does not fall. He dies on his feet.',
     },
   },
 }
@@ -1228,8 +1228,8 @@ export const summitWarChronicles = {
           en: 'Through the Gates of Justice',
         },
         body: {
-          it: 'Sul patibolo di Marineford, Lafitte spiega a [[sengoku|Sengoku]] come la ciurma è passata: ha ipnotizzato i Marine nella sala di controllo delle Porte della Giustizia. Poi [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]] e per poco non lo uccide, e tutta la ciurma apre il fuoco insieme sul vecchio. Lafitte spara con una pistola. Barbabianca muore in piedi.',
-          en: 'On the Marineford scaffold, Laffitte tells [[sengoku|Sengoku]] how the crew got through: he hypnotised the Marines in the control room of the Gates of Justice. Then [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]] and nearly kills him, and the whole crew opens fire on the old man at once. Laffitte shoots with a pistol. Whitebeard dies on his feet.',
+          it: 'Sul patibolo di Marineford, Lafitte spiega a [[sengoku|Sengoku]] come la ciurma è passata: ha ipnotizzato i Marine nella sala di controllo delle Porte della Giustizia. Poi [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]] e per poco non lo uccide, e Lafitte e i suoi compagni si gettano insieme sul vecchio. Lafitte spara con una pistola. Barbabianca muore in piedi.',
+          en: 'On the Marineford scaffold, Laffitte tells [[sengoku|Sengoku]] how the crew got through: he hypnotised the Marines in the control room of the Gates of Justice. Then [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]] and nearly kills him, and Laffitte and his crewmates fall on the old man together. Laffitte shoots with a pistol. Whitebeard dies on his feet.',
         },
       },
     },
@@ -1309,8 +1309,8 @@ export const summitWarChronicles = {
           en: 'No answer for Sengoku',
         },
         body: {
-          it: '[[sengoku|Sengoku]] vuole sapere che fine hanno fatto [[magellan|Magellan]] e Impel Down. Shiryu non glielo dice: adesso naviga con Barbanera. Poi [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]] e per poco non lo uccide, e tutta la ciurma si getta insieme sul vecchio. Shiryu lo colpisce con la spada. Barbabianca muore in piedi.',
-          en: '[[sengoku|Sengoku]] demands to know what has become of [[magellan|Magellan]] and Impel Down. Shiryu will not tell him: he sails with Blackbeard now. Then [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]] and nearly kills him, and the whole crew falls on the old man at once. Shiryu cuts him with his sword. Whitebeard dies on his feet.',
+          it: '[[sengoku|Sengoku]] vuole sapere che fine hanno fatto [[magellan|Magellan]] e Impel Down. Shiryu non glielo dice: adesso naviga con Barbanera. Poi [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]] e per poco non lo uccide, e Shiryu e i suoi compagni si gettano insieme sul vecchio. Shiryu lo colpisce con la spada. Barbabianca muore in piedi.',
+          en: '[[sengoku|Sengoku]] demands to know what has become of [[magellan|Magellan]] and Impel Down. Shiryu will not tell him: he sails with Blackbeard now. Then [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]] and nearly kills him, and Shiryu and his crewmates fall on the old man together. Shiryu cuts him with his sword. Whitebeard dies on his feet.',
         },
       },
     },
@@ -1342,7 +1342,7 @@ export const summitWarChronicles = {
   'catarina-devon': [
     {
       episode: 484,
-      chapter: 577,
+      chapter: 576,
       value: {
         title: {
           it: 'La donna più pericolosa',
@@ -1387,7 +1387,7 @@ export const summitWarChronicles = {
   'avalo-pizarro': [
     {
       episode: 484,
-      chapter: 577,
+      chapter: 576,
       value: {
         title: { it: 'Il Re Corrotto', en: 'The Corrupt King' },
         body: {
