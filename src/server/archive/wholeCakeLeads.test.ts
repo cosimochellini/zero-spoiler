@@ -740,6 +740,20 @@ describe('Cracker’s relationships', () => {
   })
 })
 
+describe('Wanda’s relationships', () => {
+  // Wanda's page cites her support for Carrot as ruler to both (#2258).
+  it('backs Carrot as ruler at episode 1083 and chapter 1056', () => {
+    const step = archive
+      .datedOf(recordIn(archive, 'wanda'), 'relationships')
+      .find(({ value }) => value[0]?.type.en === 'Ruler she supports')
+
+    expect(step?.gate).toStrictEqual({
+      revealedAtEpisode: 1083,
+      revealedAtChapter: 1056,
+    })
+  })
+})
+
 // Ryokugyu's own name, Aramaki, is printed in chapter 1053 but never said or
 // captioned in the anime (#2136), so no One Piece text uses it: no record's
 // summary, no dossier's log, role or epithet, no card and no story.

@@ -6214,7 +6214,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1083:1056': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1083',
-      note: 'Chapter 1056 and episode 1083 (Carrot page Qref c1056 p4-5 ep=1083; Chapter_1056 and Episode_1083: the dukes staying in Wano to serve Momonosuke, the Mokomo Dukedom entrusted to Carrot, her protest that others are stronger, Pedro’s will). The pair of her role and affiliation steps. Wanda and the Musketeers backing her are chapter only and left out.',
+      note: 'Chapter 1056 and episode 1083 (Carrot page Qref c1056 p4-5 ep=1083; Chapter_1056 and Episode_1083: the dukes staying in Wano to serve Momonosuke, the Mokomo Dukedom entrusted to Carrot, her protest that others are stronger, Pedro’s will). The pair of her role and affiliation steps. Left out: Wanda backing her, which her relationship card tells (Wanda page Qref chap=1056 ep=1083; Episode_1083’s anime notes: Wanda speaks to her of Pedro’s will), and the Musketeers backing her, chapter only.',
     },
   },
   'wanda': {
