@@ -30,7 +30,7 @@ const RECORDS = [
   { id: 'jewelry-bonney', episode: 392, chapter: 498 },
   { id: 'saint-charloss', episode: 396, chapter: 502 },
   { id: 'borsalino', episode: 401, chapter: 510 },
-  { id: 'sentomaru', episode: 403, chapter: 508 },
+  { id: 'sentomaru', episode: 403, chapter: 511 },
   { id: 'boa-sandersonia', episode: 412, chapter: 521 },
   { id: 'boa-marigold', episode: 412, chapter: 521 },
   { id: 'marguerite', episode: 409, chapter: 518 },

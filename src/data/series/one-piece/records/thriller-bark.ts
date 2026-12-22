@@ -58,8 +58,8 @@ export const thrillerBark: OnePieceSaga = {
         ],
       },
       summary: {
-        it: 'Uno scheletro con la permanente afro che suona il violino, chiede alle signore di mostrargli le mutandine e beve il tè con le buone maniere, cinquant’anni dopo essere morto.',
-        en: 'A skeleton with an afro who plays the violin, asks ladies to show him their panties and takes his tea with good manners, fifty years after he died.',
+        it: 'Uno scheletro con la permanente afro che suona il violino, chiede alle signore di mostrargli le mutandine e beve il tè con le buone maniere, molto tempo dopo essere morto.',
+        en: 'A skeleton with an afro who plays the violin, asks ladies to show him their panties and takes his tea with good manners, long after he died.',
       },
       visual: { art: 'brook', tint: 'lavender' },
     },
@@ -325,8 +325,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles.brook,
       role: { it: 'Musicista', en: 'Musician' },
       log: {
-        it: 'Ha vagato per cinquant’anni su una nave fantasma in un mare senza sole, senza compagni e senza ombra. È morto una volta e il suo frutto lo ha riportato indietro, ma il corpo che ha ritrovato era già solo ossa. Accetta l’invito a bordo di Rufy in trenta secondi, poi chiede alla navigatrice di mostrargli le mutandine.',
-        en: 'He drifted for fifty years on a ghost ship in a sunless sea, with no crew and no shadow. He died once and his fruit brought him back, but the body he found again was already bare bones. He accepts Luffy’s invitation aboard within thirty seconds, then asks the navigator to show him her panties.',
+        it: 'Ha vagato a lungo su una nave fantasma in un mare senza sole, senza compagni e senza ombra. È morto una volta e il suo frutto lo ha riportato indietro, ma il corpo che ha ritrovato era già solo ossa. Chiede alla navigatrice di mostrargli le mutandine, poi accetta su due piedi l’invito di Rufy a unirsi alla ciurma.',
+        en: 'He drifted for a long time on a ghost ship in a sunless sea, with no crew and no shadow. He died once and his fruit brought him back, but the body he found again was already bare bones. He asks the navigator to show him her panties, then accepts Luffy’s invitation to join the crew on the spot.',
       },
       status: [
         { episode: 339, value: 'alive' },
@@ -342,8 +342,21 @@ export const thrillerBark: OnePieceSaga = {
         { episode: 1177, chapter: 1147, value: 'captured' },
       ],
       affiliation: [
+        // Chapter 443 and episode 338: once a pirate, he saw his crew die.
         {
           episode: 339,
+          chapter: 443,
+          factions: ['independent'],
+          value: {
+            it: 'Nessuna: un tempo pirata, unico rimasto della sua ciurma',
+            en: 'None: once a pirate, the last of his crew',
+          },
+        },
+        // His infobox cites the crew to chapter 487, episode 379 (#2329).
+        // Chapter 486 already names it, but nothing shows that episode 378 does.
+        {
+          episode: 379,
+          chapter: 487,
           factions: ['independent'],
           value: {
             it: 'Pirati di Rumbar, un tempo',
@@ -358,7 +371,15 @@ export const thrillerBark: OnePieceSaga = {
           value: STRAW_HATS,
         },
       ],
-      origin: [{ episode: 339, value: { it: 'West Blue', en: 'West Blue' } }],
+      // His infobox cites it to chapter 487 (page 9), episode 379. In chapter
+      // 443 he only says that Thriller Bark is from there (#2329).
+      origin: [
+        {
+          episode: 379,
+          chapter: 487,
+          value: { it: 'West Blue', en: 'West Blue' },
+        },
+      ],
       epithet: [{ episode: 517, value: { it: 'Soul King', en: 'Soul King' } }],
       devilFruit: [{ episode: 339, value: ['revive-revive-fruit'] }],
       bounty: [
