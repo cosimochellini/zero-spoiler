@@ -1165,8 +1165,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 746, one per record, plus 437 redrawings of 242 records |
 | Chronicle stories         | 1861, for 353 characters                                |
-| Dated timelines           | 2922                                                    |
-| Affiliation steps         | 838                                                     |
+| Dated timelines           | 2923                                                    |
+| Affiliation steps         | 839                                                     |
 | Status steps              | 868                                                     |
 | Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |

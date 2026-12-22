@@ -838,7 +838,7 @@ const retained = {
     character: 'shanks',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Dorry and Brogy welcome Shanks on Elbaf and support him against Kid.',
+      en: 'Dorry and Brogy welcome Shanks on Elbaph and support him against Kid.',
       it: 'Dori e Brogi accolgono Shanks a Erbaf e lo sostengono contro Kidd.',
     },
   },
@@ -854,7 +854,7 @@ const retained = {
     character: 'brogy',
     type: { en: 'Friend and rival', it: 'Amico e rivale' },
     summary: {
-      en: 'Dorry and Brogy put their duel on hold and return to Elbaf for new weapons.',
+      en: 'Dorry and Brogy put their duel on hold and return to Elbaph for new weapons.',
       it: 'Dori e Brogi sospendono il duello e tornano a Erbaf per procurarsi nuove armi.',
     },
   },
@@ -878,7 +878,7 @@ const retained = {
     character: 'shanks',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Brogy and Dorry welcome Shanks on Elbaf and support him against Kid.',
+      en: 'Brogy and Dorry welcome Shanks on Elbaph and support him against Kid.',
       it: 'Brogi e Dori accolgono Shanks a Erbaf e lo sostengono contro Kidd.',
     },
   },
@@ -894,7 +894,7 @@ const retained = {
     character: 'dorry',
     type: { en: 'Friend and rival', it: 'Amico e rivale' },
     summary: {
-      en: 'Brogy and Dorry put their duel on hold and return to Elbaf for new weapons.',
+      en: 'Brogy and Dorry put their duel on hold and return to Elbaph for new weapons.',
       it: 'Brogi e Dori sospendono il duello e tornano a Erbaf per procurarsi nuove armi.',
     },
   },
@@ -902,7 +902,7 @@ const retained = {
     character: 'usopp',
     type: { en: 'Admirer', it: 'Ammiratore' },
     summary: {
-      en: 'Usopp admires Brogy’s pride as a warrior and wants to visit Elbaf.',
+      en: 'Usopp admires Brogy’s pride as a warrior and wants to visit Elbaph.',
       it: 'Usop ammira l’orgoglio guerriero di Brogi e desidera visitare Erbaf.',
     },
   },
@@ -1422,7 +1422,7 @@ const retained = {
     character: 'jaguar-d-saul',
     type: { en: 'Reunited friend', it: 'Amico ritrovato' },
     summary: {
-      en: 'Robin reunites with Saul on Elbaf after twenty-two years.',
+      en: 'Robin reunites with Saul on Elbaph after twenty-two years.',
       it: 'Robin ritrova Sauro a Erbaf dopo ventidue anni.',
     },
   },
@@ -1433,7 +1433,7 @@ const retained = {
       it: 'Amico sotto lo stesso controllo',
     },
     summary: {
-      en: 'Im transforms Dorry and Brogy and forces them to obey orders against Elbaf.',
+      en: 'Im transforms Dorry and Brogy and forces them to obey orders against Elbaph.',
       it: 'Im trasforma Dori e Brogi e li costringe a eseguire ordini contro Erbaf.',
     },
   },
@@ -1452,7 +1452,7 @@ const retained = {
       it: 'Amico sotto lo stesso controllo',
     },
     summary: {
-      en: 'Im transforms Brogy and Dorry and forces them to obey orders against Elbaf.',
+      en: 'Im transforms Brogy and Dorry and forces them to obey orders against Elbaph.',
       it: 'Im trasforma Brogi e Dori e li costringe a eseguire ordini contro Erbaf.',
     },
   },

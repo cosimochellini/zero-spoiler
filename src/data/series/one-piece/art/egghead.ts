@@ -1784,8 +1784,8 @@ export const eggheadRedrawn: Redrawings = {
       ],
     },
   ],
-  // His Itsumade form, as he comes to Egghead with the other Elders and his
-  // fruit is named (ch. 1110 pp. 5-7, ep. 1144): a great feathered wing as
+  // His Itsumade form, as he comes to Egghead with the other Elders and the
+  // form is named (ch. 1110 pp. 5-7, ep. 1144): a great feathered wing as
   // the accent, its feathers in soft and its underside hatched, the
   // serpent's body that the bird ends in coiling down from it with its
   // scales in soft, in the ribbon of dark, flaming smoke. No face.
@@ -1814,8 +1814,8 @@ export const eggheadRedrawn: Redrawings = {
       ],
     },
   ],
-  // His Fengxi form, as he comes to Egghead with the other Elders and his
-  // fruit is named (ch. 1110 pp. 5-7, ep. 1144): the boar's four tusks as
+  // His Fengxi form, as he comes to Egghead with the other Elders and the
+  // form is named (ch. 1110 pp. 5-7, ep. 1144): the boar's four tusks as
   // the accent, the two great ones curving out and up, the far sides
   // hatched, over the line of the jaw they grow from, in the ribbon of
   // dark, flaming smoke. No face.
@@ -1838,8 +1838,8 @@ export const eggheadRedrawn: Redrawings = {
       ],
     },
   ],
-  // His Bakotsu form, as he comes to Egghead with the other Elders and his
-  // fruit is named (ch. 1110 pp. 4-14, ep. 1144): the katana as before, its
+  // His Bakotsu form, as he comes to Egghead with the other Elders and the
+  // form is named (ch. 1110 pp. 4-14, ep. 1144): the katana as before, its
   // guard soft now, and beside it a skeletal horse's foreleg, the bones
   // with their knobbed joints and the hoof as the accent, in the ribbon of
   // dark, flaming smoke.
@@ -1860,8 +1860,8 @@ export const eggheadRedrawn: Redrawings = {
       ],
     },
   ],
-  // His Sandworm form, as he comes to Egghead with the other Elders and his
-  // fruit is named (ch. 1110 p. 5, ep. 1144): the great worm's body rising
+  // His Sandworm form, as he comes to Egghead with the other Elders and the
+  // form is named (ch. 1110 p. 5, ep. 1144): the great worm's body rising
   // and turning, the folds round it in soft and its far side hatched, the
   // round rim of its open end as the accent, with no teeth, in the ribbon
   // of dark, flaming smoke.

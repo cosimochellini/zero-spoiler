@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
+import type { Bookmark } from '~/lib/progress/episode'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
+
+import { readerFor } from './reader.server'
 
 const { archive } = loadedSeries('one-piece')
 
@@ -418,4 +421,73 @@ describe('Vegapunk in the Labophase cell', () => {
       ['deceased', 1142, 1108],
     ])
   })
+})
+
+describe('the Elders at the turns of Egghead', () => {
+  const SATURN = recordIn(archive, 'jaygarcia-saturn')
+  const GARLING = recordIn(archive, 'figarland-garling')
+
+  /** The forms as each language names them, Saturn's first. */
+  const FORMS = {
+    en: ['gyuki', 'itsumade', 'fengxi', 'bakotsu', 'sandworm'],
+    it: ['gyuki', 'itsumade', 'houki', 'bakotsu', 'verme delle sabbie'],
+  }
+
+  /** The forms Saturn's reached stories name at a bookmark. */
+  const formsTold = (at: Bookmark, locale: 'en' | 'it'): string[] => {
+    const told = archive
+      .reachedOf(readerFor(archive, at, locale), SATURN, 'chronicle')
+      .map(({ value }) => value.body[locale])
+      .join(' ')
+
+    return FORMS[locale].filter((form) => told.includes(form))
+  }
+
+  /** Saturn's role and Garling's at a bookmark, in English. */
+  const rolesAt = (at: Bookmark): (string | undefined)[] =>
+    [SATURN, GARLING].map(
+      (elder) => archive.roleOf(readerFor(archive, at, 'en'), elder)?.en,
+    )
+
+  it.each([
+    [
+      { mode: 'episode', episode: 1143 },
+      { mode: 'episode', episode: 1144 },
+    ],
+    [
+      { mode: 'chapter', chapter: 1109 },
+      { mode: 'chapter', chapter: 1110 },
+    ],
+  ] satisfies [Bookmark, Bookmark][])(
+    'names the five beast forms after %j, at %j',
+    (before, at) => {
+      for (const locale of ['en', 'it'] as const) {
+        expect(formsTold(before, locale)).toStrictEqual([])
+        expect(formsTold(at, locale)).toStrictEqual(FORMS[locale])
+      }
+    },
+  )
+
+  it.each([
+    [
+      { mode: 'episode', episode: 1154 },
+      { mode: 'episode', episode: 1155 },
+    ],
+    [
+      { mode: 'chapter', chapter: 1124 },
+      { mode: 'chapter', chapter: 1125 },
+    ],
+  ] satisfies [Bookmark, Bookmark][])(
+    'passes Saturn’s role to Garling after %j, at %j',
+    (before, at) => {
+      expect(rolesAt(before)).toStrictEqual([
+        'One of the Five Elders',
+        'Supreme Commander of the Knights of God',
+      ])
+      expect(rolesAt(at)).toStrictEqual([
+        'Former Elder',
+        'One of the Five Elders',
+      ])
+    },
+  )
 })
