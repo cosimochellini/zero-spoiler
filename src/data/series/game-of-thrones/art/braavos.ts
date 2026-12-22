@@ -137,7 +137,9 @@ const BOARDS_AND_RUM: Stroke[] = [
  * only one of the company who drinks rum (Game of Thrones Wiki, Lady Crane
  * and Sheelba Square). The valance, the tied-back curtains, the bottle and
  * the cup are drawn by eye. The show's alone, as her record is. The accent
- * is the curtains' drawn-back edges.
+ * is the curtains' drawn-back edges, treated as red: her vermilion tint is
+ * the owner's ruling on the #1981 audit, an exception to #851, since no page
+ * read gives the curtains' colour.
  */
 const OPEN_STAGE: Stroke[] = [
   VALANCE,

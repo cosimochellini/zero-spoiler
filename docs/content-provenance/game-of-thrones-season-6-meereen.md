@@ -187,3 +187,11 @@ only in an editor's bracket. None is on file under another id.
   (`season-3.ts`), the show's name for the same envoy, with his end at 59.
 - **Filed by Tyrion's road (#1957):** Moqorro, books only, at 305, with his
   steps in Victarion's service.
+
+## Drawing audit (#1981)
+
+The owner's answers on the sixth stage's drawing audit, applied after this
+group's drawing work; `game-of-thrones.json` holds the sources and grades.
+
+- `skahaz-mo-kandaq`: the beast helm turned side on, the ears swept back (the
+  accent) and the slit a hatched band along its side (P1).

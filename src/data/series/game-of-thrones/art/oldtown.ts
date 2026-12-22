@@ -139,35 +139,38 @@ const GOLDENHEART_BOW: Stroke[] = [
  * II of A Clash of Kings (chapter 96), his book gate, and the Heartsbane
  * page's book section says he wields it in battle. No page says it
  * rests in its scabbard there; the rests, the mantel, the grip's wrap and
- * the grain are drawn by eye. The scabbard's underside and the shade under
- * the mantel are hatched; the accent is the crossguard's bow.
+ * the grain are drawn by eye. Redrawn by the #1981 audit, which found it
+ * read as a crossbow at tile size: the sword longer and thinner, the
+ * scabbard narrowing to a point, the bow small across the grip, the
+ * fletching short and the mantel set at a slight 3/4. The scabbard's
+ * underside and the shade under the mantel are hatched; the accent is the
+ * crossguard's bow.
  */
 const HEARTSBANE: Stroke[] = [
-  { d: 'M14 124 H146 L140 118 H20 Z' },
-  { d: 'M14 124 V130 H146 V124' },
+  { d: 'M8 128 L22 116 H152 L140 128 Z' },
+  { d: 'M8 128 V136 H140 V128 M140 136 L152 124 V116' },
   {
-    d: 'M30 136 l6 -4 M54 136 l6 -4 M78 136 l6 -4 M102 136 l6 -4 M124 136 l6 -4',
+    d: 'M24 142 l6 -4 M50 142 l6 -4 M76 142 l6 -4 M102 142 l6 -4 M126 142 l6 -4',
     role: 'ambient',
   },
   {
-    d: 'M66 118 Q62 104 64 94 Q60 84 54 78 M64 94 Q70 86 72 78 M64 106 Q58 102 54 104',
+    d: 'M64 122 Q60 106 62 96 Q58 86 52 80 M62 96 Q68 88 70 80 M62 108 Q56 104 52 106',
   },
   {
-    d: 'M120 118 Q124 104 122 94 Q126 84 132 78 M122 94 Q116 86 114 78 M122 106 Q128 102 132 104',
+    d: 'M118 122 Q122 106 120 96 Q124 86 130 80 M120 96 Q114 88 112 80 M120 108 Q126 104 130 106',
   },
-  { d: 'M12 62 L26 70 L12 78 M18 63 L26 70 L18 77' },
-  { d: 'M26 66 H44 M26 74 H44' },
-  { d: 'M31 66 l4 8 M37 66 l4 8', role: 'soft' },
+  { d: 'M14 66 L24 71 L14 76' },
+  { d: 'M24 69 H42 M24 73 H42' },
+  { d: 'M29 69 l3 4 M35 69 l3 4', role: 'soft' },
   {
-    d: 'M45 42 Q40 38 46 37 Q56 54 48 70 Q56 86 46 103 Q40 102 45 98',
+    d: 'M44 56 Q41 54 45 53 Q50 62 45 71 Q50 80 45 89 Q41 88 44 86',
     role: 'accent',
   },
-  { d: 'M50 62 H128 Q146 64 152 70 Q146 76 128 78 H50 Z' },
-  { d: 'M50 62 V78', role: 'soft' },
-  { d: ellipse(92, 70, 8, 3.5), role: 'soft' },
-  { d: 'M58 66 Q74 64 84 68 M102 72 Q116 75 130 72', role: 'soft' },
+  { d: 'M46 67 Q110 66 156 71 Q110 76 46 75 Z' },
+  { d: 'M46 67 V75', role: 'soft' },
+  { d: ellipse(92, 71, 6, 2.5), role: 'soft' },
   {
-    d: 'M60 78 l4 -3 M74 78 l4 -3 M110 78 l4 -3 M124 78 l4 -3',
+    d: 'M60 75 l3 -3 M74 75 l3 -3 M108 75 l3 -3 M124 74 l3 -3',
     role: 'ambient',
   },
 ]

@@ -947,12 +947,13 @@ describe('the new records’ drawings', () => {
       RECORDS.filter(({ id }) => id !== 'nimble-dick').flatMap((record) =>
         LOCALES.map((locale) => ({ ...record, locale })),
       ),
-    ),
+    ).filter(({ id, unit }) => id !== 'euron-greyjoy' || unit === 'chapter'),
   )(
     'keeps $id’s first drawing by $unit to the end of that medium in $locale',
     ({ id, unit, locale }) => {
-      // No stage: the group's steps on these records are roles, a crown no
-      // page of the stage puts on Euron's head, and a captivity (#1755).
+      // No stage: the group's steps on these records are roles and a
+      // captivity (#1755). Euron's show crown at 55 is a stage since the
+      // sixth stage's drawing audit (#1981), so only his book side is here.
       expect(
         drawingOf(character(id), atTheEnd(unit, locale)).strokes,
       ).toStrictEqual(DRAWINGS[artId(id)])
@@ -1031,11 +1032,12 @@ describe.each(
  *   the body (#1755);
  * - Jaime's, Brynden's, Emmon's, Daven's, Addam's, Asha's and Victarion's
  *   new roles touch no object, and no page read crowns Euron at the
- *   kingsmoot;
+ *   books' kingsmoot (the show's crown is a stage since #1981);
  * - the deaths of Rorge, Biter, Beric and Ryman Frey are drawn already.
  */
 const GROUP_STAGES: Record<string, [number, number][]> = {
-  'euron-greyjoy': [],
+  // The show's driftwood crown at his gate, added by #1981.
+  'euron-greyjoy': [[55, 245]],
   'hyle-hunt': [],
   'nimble-dick': [[43, 246]],
   'genna-lannister': [],

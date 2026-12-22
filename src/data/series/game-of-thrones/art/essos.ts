@@ -1225,28 +1225,35 @@ const RAGGED_CLOAK: Stroke[] = [
 ]
 
 /**
- * Skahaz mo Kandaq: a brass helm shaped as a beast's head, two pointed ears
- * over the dome and a slit across the front, for the Shavepate who commands
- * the Brazen Beasts, the city watch masked in brass. A Wiki of Ice and
- * Fire's Skahaz page, read through Firecrawl and not cached, gives him brass
- * helms shaped as a serpent, a cat, a blood bat and a wolf (unverified);
- * this one is none of them in particular, and is drawn by eye. The books'
- * alone, as his record is. The slit is hatched, with nothing behind it; the
- * accent is the ears.
+ * Skahaz mo Kandaq: a brass helm shaped as a beast's head, seen side on:
+ * the dome in profile, a short muzzle forward, two pointed ears swept back
+ * over the crown and the eye slit a hatched band along its side, for the
+ * Shavepate who commands the Brazen Beasts, the city watch masked in brass.
+ * A Wiki of Ice and Fire's Skahaz page, read through Firecrawl and not
+ * cached, gives him brass helms shaped as a serpent, a cat, a blood bat and
+ * a wolf (unverified); this one is none of them in particular, and is drawn
+ * by eye. The books' alone, as his record is. Turned side on by the #1981
+ * audit: seen from the front, the slit and the seam read as a face at tile
+ * size. The back of the helm is hatched; the accent is the ears.
  */
 const BEAST_HELM: Stroke[] = [
-  { d: 'M44 100 Q40 54 80 48 Q120 54 116 100' },
-  { d: 'M44 100 Q46 126 64 138 L80 144 L96 138 Q114 126 116 100' },
-  { d: 'M50 66 L42 28 L68 50 M92 50 L118 28 L110 66', role: 'accent' },
-  { d: 'M52 92 Q80 100 108 92 L106 100 Q80 108 54 100 Z' },
   {
-    d: 'M58 98 l4 -4 M68 101 l4 -4 M78 102 l4 -4 M88 101 l4 -4 M98 99 l4 -4',
+    d: 'M56 140 Q46 124 46 108 L34 102 Q26 94 34 86 L48 76 Q56 52 82 50 Q112 50 120 76 Q128 106 116 142',
+  },
+  { d: 'M56 140 Q86 148 116 142' },
+  {
+    d: 'M86 52 Q100 34 128 24 Q116 42 108 58 M98 56 Q116 44 142 40 Q128 54 118 66',
+    role: 'accent',
+  },
+  { d: 'M48 89 L104 84 L104 94 L49 99 Z' },
+  {
+    d: 'M56 97 l4 -9 M66 96 l4 -9 M76 95 l4 -9 M86 94 l4 -9 M95 93 l4 -8',
     role: 'ambient',
   },
-  { d: 'M80 58 V90 M80 108 V142', role: 'soft' },
-  { d: 'M110 70 l5 -3 M112 84 l5 -3 M110 118 l5 -3', role: 'ambient' },
-  { d: 'M60 140 Q80 154 100 140', role: 'soft' },
-  shadow(80, 160, 34),
+  { d: 'M48 76 Q44 92 46 108', role: 'soft' },
+  { d: 'M60 132 Q86 140 112 134', role: 'soft' },
+  { d: 'M118 88 l5 -3 M120 104 l5 -3 M118 120 l5 -3', role: 'ambient' },
+  shadow(84, 160, 36),
 ]
 
 /**

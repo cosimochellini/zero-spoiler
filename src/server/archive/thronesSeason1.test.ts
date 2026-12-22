@@ -1426,7 +1426,9 @@ const STAGES: {
   // Places destroyed, damaged or rebuilt later (#1236).
   { id: 'winterfell', episode: 20, chapter: 140 },
   { id: 'winterfell', episode: 43, chapter: 309, stage: 1 },
-  { id: 'winterfell', episode: 70, chapter: 344, source: 'episode', stage: 2 },
+  // Retaken, its Stark banner hung again: the show's alone (#1981).
+  { id: 'winterfell', episode: 59, chapter: 344, source: 'episode', stage: 2 },
+  { id: 'winterfell', episode: 70, chapter: 344, source: 'episode', stage: 3 },
   { id: 'winter-town', episode: 20, chapter: 143, source: 'chapter' },
   // Yielded to the Lannisters, its banner struck (#1874).
   { id: 'riverrun', episode: 58, chapter: 270 },
@@ -1553,7 +1555,11 @@ const STAGES: {
   // engine, and its end, stage 5 (#1852).
   { id: 'arya-stark', episode: 48, chapter: 260, source: 'episode', stage: 5 },
   { id: 'arya-stark', episode: 50, chapter: 260, stage: 6 },
-  { id: 'arya-stark', episode: 56, chapter: 344, source: 'episode', stage: 7 },
+  // Her acolyte's robe, the books' alone, and her serving girl's pie and
+  // knife at the Twins, the show's alone (#1981).
+  { id: 'arya-stark', episode: 49, chapter: 336, source: 'chapter', stage: 7 },
+  { id: 'arya-stark', episode: 56, chapter: 344, source: 'episode', stage: 8 },
+  { id: 'arya-stark', episode: 60, chapter: 344, source: 'episode', stage: 9 },
   // The King's Landing court redrawn from the drawing audit (#1289).
   { id: 'meryn-trant', episode: 50, chapter: 344, source: 'episode' },
   // The show's at his gate, where it kills him (#1683, #1779).

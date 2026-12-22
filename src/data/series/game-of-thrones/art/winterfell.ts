@@ -208,6 +208,58 @@ const NEEDLE_UNDER_STONES: Stroke[] = [
 ]
 
 /**
+ * An acolyte's robe hung by its cowl from a hook on a peg rail, open down
+ * the front, one half black and hatched, the other white: the robe of the
+ * House of Black and White the kindly man gives Arya when he raises her to
+ * acolyte. Which half is black, the cut and the rail are drawn by eye; the
+ * accent is the seam down its middle, where the black meets the white.
+ */
+const ACOLYTE_ROBE: Stroke[] = [
+  { d: 'M50 22 H110', role: 'ambient' },
+  { d: 'M80 22 V30 Q80 34 84 33' },
+  {
+    d: 'M66 40 Q80 26 94 40 Q100 52 96 62 L120 140 Q100 148 80 148 Q60 148 40 140 L64 62 Q60 52 66 40 Z',
+  },
+  { d: 'M72 44 Q80 36 88 44 Q92 54 86 62 H74 Q68 54 72 44 Z', role: 'soft' },
+  { d: 'M80 62 V148', role: 'accent' },
+  {
+    d: 'M64 62 Q50 80 44 104 L54 106 Q60 88 68 76 M96 62 Q110 80 116 104 L106 106 Q100 88 92 76',
+    role: 'soft',
+  },
+  {
+    d: 'M48 136 l8 -10 M54 122 l8 -10 M60 108 l8 -10 M66 94 l8 -10 M58 142 l12 -14 M66 130 l10 -12 M72 116 l6 -8 M70 76 l6 -8',
+    role: 'ambient',
+  },
+  shadow(80, 156, 44),
+]
+
+/**
+ * A pie on its dish, its crust scored, and a knife laid beside it: Arya at
+ * the Twins as a serving girl, who brings Walder Frey his pie. No face is
+ * drawn, neither the borrowed one nor her own. The crust's scoring and the
+ * knife are drawn by eye; the accent is the knife's blade.
+ */
+const PIE_AND_KNIFE: Stroke[] = [
+  { d: ellipse(72, 124, 54, 14) },
+  { d: 'M28 118 Q28 96 72 92 Q116 96 116 118' },
+  { d: ellipse(72, 118, 44, 9), role: 'soft' },
+  {
+    d: 'M40 108 Q56 100 72 100 Q88 100 104 108 M48 100 L56 116 M72 98 V117 M96 100 L88 116',
+    role: 'soft',
+  },
+  {
+    d: 'M30 132 l6 -3 M44 136 l6 -3 M92 136 l6 -3 M106 132 l6 -3',
+    role: 'ambient',
+  },
+  {
+    d: 'M94 164 L110 155 L113 160 L97 169 Z M100 162 l3 -2 M104 160 l3 -2',
+    role: 'soft',
+  },
+  { d: 'M111 156 L150 130 Q146 142 114 161 Z', role: 'accent' },
+  shadow(80, 172, 66),
+]
+
+/**
  * A handcart heaped with shellfish, two long handles and a leg at one end
  * and a spoked wheel under the bed: Arya selling oysters, clams and cockles
  * on the canals from her cart under a name not her own. The far side of
@@ -1199,6 +1251,14 @@ export const winterfellRedrawn: Redrawings = {
     // of Cat of the Canals (chapter 260). The blindness is a state of the
     // body and is not drawn.
     { episode: 50, chapter: 260, value: NEEDLE_UNDER_STONES },
+    // The acolyte's robe, a costume: after she kills the insurance man the
+    // kindly man raises her to acolyte and gives her a black and white robe
+    // to wear in the temple, in The Ugly Little Girl of A Dance with Dragons
+    // (chapter 336; A Wiki of Ice and Fire, the chapter's cached synopsis).
+    // The books' alone (#1981, owner decision Q10): the show gives her no
+    // acolyte's robe. Episode 49, the pair of her acolyte role step, only
+    // orders it.
+    { episode: 49, chapter: 336, source: 'chapter', value: ACOLYTE_ROBE },
     // Needle in hand again: she takes it back from the stones in
     // "Blood of My Blood" (episode 56). In the books it is still hidden, so
     // the stage is the show's alone and chapter 344 only orders it. #1987:
@@ -1206,5 +1266,12 @@ export const winterfellRedrawn: Redrawings = {
     // Little Girl (336), has her take it back (A Wiki of Ice and Fire,
     // Chapters 45 and 64).
     { episode: 56, chapter: 344, source: 'episode', value: NEEDLE },
+    // The pie and a knife, a costume: as a serving girl at the Twins she
+    // brings Walder Frey a pie in "The Winds of Winter" (episode 60; Game of
+    // Thrones Wiki, the episode), then shows who she is and kills him. The
+    // show's alone (#1981, owner decision Q10: drawn with no face), so
+    // chapter 344 only orders it. The disguise is a borrowed face, and no
+    // face is drawn.
+    { episode: 60, chapter: 344, source: 'episode', value: PIE_AND_KNIFE },
   ],
 }

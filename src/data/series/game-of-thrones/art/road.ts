@@ -13,45 +13,41 @@ const PEG_RAIL: Stroke[] = [
 ]
 
 /**
- * The outline of the red wolf's hide hung by its head: the ears up and the
- * long muzzle hanging down over the hide, the forelegs hanging at the
- * sides, the hind legs and the bushy tail hanging below.
+ * The outline of the red wolf's hide laid over a rail: the hide over the
+ * top of the rail, the forelegs hanging out at both sides, the head hanging
+ * down the near side with its ears out and its muzzle low, and the tail
+ * hanging down the far side.
  */
 const WOLF_HIDE_OUTLINE =
-  'M64 50 Q62 40 64 32 L66 22 L74 31 Q80 29 86 31 L94 22 L96 32 Q98 40 96 50 Q92 58 88 66 L86 80 Q80 88 74 80 L72 66 Q68 58 64 50 Z M64 50 Q54 54 52 62 L40 72 L38 104 L46 106 L48 82 Q50 110 56 138 L40 160 L50 164 L64 148 Q70 152 75 150 Q70 170 75 186 Q80 194 85 186 Q90 170 85 150 Q90 152 96 148 L110 164 L120 160 L104 138 Q110 110 112 82 L114 106 L122 104 L120 72 L108 62 Q106 54 96 50'
+  'M52 46 Q80 36 108 46 L112 70 L124 96 L128 110 L120 110 L114 98 L102 84 L96 86 L104 100 L94 98 Q90 116 84 132 L80 144 L76 132 Q70 116 66 98 L56 100 L64 86 L58 84 L46 98 L40 110 L32 110 L36 96 L48 70 Z M110 54 Q128 76 130 108 Q132 132 124 138 Q116 136 118 122 Q120 104 116 88'
 /**
- * What both of Griff's drawings share around the hide: the peg rail and its
- * hook, a soft line down the spine, the claws, the tip of the
- * tail, and the far flank hatched.
+ * What both of Griff's drawings share around the hide: the rail on its two
+ * posts, a soft line down the spine, the claws, and the far flank hatched.
  */
 const WOLF_HIDE_DETAIL: Stroke[] = [
-  ...PEG_RAIL,
-  { d: 'M80 92 V146', role: 'soft' },
-  {
-    d: 'M40 106 l-1 4 M44 107 l0 4 M42 162 l-2 3 M47 163 l-1 4 M118 107 l0 4 M122 106 l1 4 M113 163 l1 4 M118 162 l2 3',
-    role: 'soft',
-  },
-  { d: 'M76 168 Q80 180 84 168', role: 'soft' },
-  {
-    d: 'M98 96 l5 -3 M100 110 l5 -3 M100 124 l5 -3 M96 138 l5 -3',
-    role: 'ambient',
-  },
+  { d: 'M6 46 H154' },
+  { d: 'M14 46 V150 M146 46 V150 M8 150 H20 M140 150 H152', role: 'soft' },
+  { d: 'M80 42 V84', role: 'soft' },
+  { d: 'M34 110 l-1 4 M38 110 l0 4 M122 110 l0 4 M126 110 l1 4', role: 'soft' },
+  { d: 'M96 58 l5 -3 M98 70 l5 -3', role: 'ambient' },
 ]
 
 /**
- * Griff: the hide of a red wolf, head and all, hung up by its head from a hook,
- * its legs hanging, the cloak that the sellsword who leads the party on the Shy
- * Maid wears when Tyrion meets him in Tyrion III of A Dance with Dragons
- * (chapter 280; A Wiki of Ice and Fire, Jon Connington, citing Chapter 8: a
- * cloak of the hide and head of a red wolf of the Rhoyne). The hook and the
- * hang of the hide are drawn by eye. The hide is red in the books, so the
- * record takes `red`; the accent is the hide. The record is the books'; who he
- * is comes as a stage.
+ * Griff: the hide of a red wolf, head and all, laid over a rail, the head
+ * hanging down one side and the tail down the other: the cloak that the
+ * sellsword who leads the party on the Shy Maid wears when Tyrion meets him
+ * in Tyrion III of A Dance with Dragons (chapter 280; A Wiki of Ice and
+ * Fire, Jon Connington, citing Chapter 8: a cloak of the hide and head of a
+ * red wolf of the Rhoyne). The rail and the drape are drawn by eye. Laid
+ * over the rail by the #1981 audit: hung up by its head, the hide read as a
+ * standing figure at tile size. The hide is red in the books, so the record
+ * takes `red`; the accent is the hide. The record is the books'; who he is
+ * comes as a stage.
  */
 const WOLF_HIDE: Stroke[] = [
   { d: WOLF_HIDE_OUTLINE, role: 'accent' },
   ...WOLF_HIDE_DETAIL,
-  shadow(80, 194, 40),
+  shadow(80, 158, 70),
 ]
 
 /** A heater shield with its far edge turned away and hatched. */
@@ -72,8 +68,8 @@ const GRIFFIN =
   'M96 70 Q98 60 108 58 Q115 58 117 65 Q118 72 121 77 L124 56 L129 65 L134 50 L137 63 L143 53 L141 72 Q139 82 131 87 Q136 96 131 104 L135 122 L128 122 L124 108 Q118 111 112 107 L113 122 L106 122 L105 104 Q101 96 105 88 L95 91 L97 86 L90 86 L95 81 L105 79 Q103 74 103 71 Q100 73 96 70 Z'
 
 /**
- * Griff found out: the same red wolf's hide, moved aside, and a heater
- * shield hung beside it with a griffin, the arms of House Connington
+ * Griff found out: the same red wolf's hide on its rail, moved aside, and
+ * a heater shield hung beside it with a griffin, the arms of House Connington
  * (Ice and Fire Wiki, House Connington: two griffins on a red and white
  * field; one is drawn). In Tyrion V of A Dance with Dragons (chapter 290)
  * Tyrion works out that Griff is Jon Connington, Rhaegar's friend and the
@@ -84,7 +80,7 @@ const GRIFFIN =
 const WOLF_HIDE_GRIFFIN: Stroke[] = [
   ...moved(
     [{ d: WOLF_HIDE_OUTLINE }, ...WOLF_HIDE_DETAIL],
-    'translate(-6 30) scale(0.72)',
+    'translate(-2 44) scale(0.54)',
   ),
   ...HEATER_SHIELD,
   { d: GRIFFIN, role: 'accent' },
@@ -196,20 +192,30 @@ const SEPTA_ROBE: Stroke[] = [
  * the record opens, Griff presents him to the Golden Company's officers as
  * Prince Aegon Targaryen, Rhaegar's son (A Wiki of Ice and Fire, Chapter
  * 24). Nothing he carries is told there, so the arms of the house he is
- * presented as stand in, on a shield rather than Viserys's banner. The
- * shield is drawn by eye. The accent is the dragon.
+ * presented as stand in, on a shield rather than Viserys's banner. Redrawn
+ * by the #1981 audit so it reads at tile size: one body with two spread bat
+ * wings, three short necks from the shoulders each ending in a blunt head,
+ * and the tail curled under. The shield and the beast are drawn by eye. The
+ * shield's far edge is hatched; the accent is the dragon.
  */
 const DRAGON_SHIELD: Stroke[] = [
   { d: 'M36 34 H124 V78 Q124 128 80 152 Q36 128 36 78 Z' },
   { d: 'M124 34 L130 39 V80 Q128 132 85 156', role: 'soft' },
   {
-    d: 'M78 88 Q66 80 64 66 L57 65 L63 59 M80 86 V60 L75 55 L83 53 M82 88 Q94 80 96 66 L103 65 L97 59 M76 92 Q64 76 42 64 Q47 74 42 82 Q51 82 53 88 Q46 94 49 101 Q60 96 66 102 Q70 96 77 98 M84 92 Q96 76 118 64 Q113 74 118 82 Q109 82 107 88 Q114 94 111 101 Q100 96 94 102 Q90 96 83 98 M77 98 Q74 110 80 118 Q86 110 83 98 M80 118 Q90 126 82 134 Q74 140 84 146',
-    role: 'accent',
-  },
-  {
     d: 'M125 54 l5 -3 M125 74 l5 -3 M124 96 l5 -3 M118 118 l5 -3 M106 138 l5 -3',
     role: 'ambient',
   },
+  { d: 'M42 40 H118', role: 'soft' },
+  {
+    d: 'M74 84 Q66 74 64 62 L58 60 Q56 54 62 54 L68 58 Q72 70 78 80 M80 80 V60 L76 56 Q78 50 84 52 L84 60 V80 M86 84 Q94 74 96 62 L102 60 Q104 54 98 54 L92 58 Q88 70 82 80 M74 86 Q60 72 42 66 Q46 74 42 82 Q50 82 52 88 Q46 94 48 102 Q58 96 64 102 Q68 96 74 98 M86 86 Q100 72 118 66 Q114 74 118 82 Q110 82 108 88 Q114 94 112 102 Q102 96 96 102 Q92 96 86 98 M74 84 Q70 98 76 112 Q80 116 84 112 Q90 98 86 84 M80 116 Q84 128 76 132 Q68 132 70 124',
+    role: 'accent',
+  },
+  {
+    d: 'M72 90 L50 76 M72 94 L52 90 M88 90 L110 76 M88 94 L108 90',
+    role: 'soft',
+  },
+  { d: 'M76 108 l-6 6 M84 108 l6 6', role: 'soft' },
+  { d: 'M78 90 Q80 100 78 108', role: 'soft' },
   shadow(82, 166, 40),
 ]
 
@@ -376,8 +382,11 @@ const OPEN_COLLAR: Stroke[] = [
  * the record opens, he talks Ben into letting him join the company and
  * offers him a game, after telling him he may have more Targaryen blood
  * than he thinks (A Wiki of Ice and Fire, Chapters 47 and 57). The dragon
- * is the game's strongest piece (A Wiki of Ice and Fire, Cyvasse). The
- * pieces' carving is drawn by eye. The accent is the dragon.
+ * is the game's strongest piece (A Wiki of Ice and Fire, Cyvasse). Given
+ * its own silhouette by the #1981 audit, taller than the other pieces: a
+ * crouched dragon in profile on its base, a horn back from the head, one
+ * folded wing and the tail curled. The pieces' carving is drawn by eye. The
+ * accent is the dragon.
  */
 const CYVASSE_BOARD: Stroke[] = [
   { d: 'M16 112 L80 88 L144 112 L80 136 Z' },
@@ -387,17 +396,18 @@ const CYVASSE_BOARD: Stroke[] = [
     role: 'ambient',
   },
   {
-    d: 'M72 104 Q70 92 76 86 Q72 78 70 70 L61 70 L63 66 L58 64 L68 60 Q76 60 79 68 Q82 76 84 84 Q92 74 104 68 Q101 76 104 82 Q97 82 96 88 Q92 86 86 90 Q90 98 88 104',
+    d: 'M70 103 Q64 92 68 84 Q72 76 66 68 L60 66 L50 68 L52 62 L60 60 L66 52 L66 60 Q74 62 76 72 Q80 78 86 80 L90 48 L108 64 Q100 66 102 72 Q94 72 94 78 Q100 84 100 92 Q106 94 106 100 Q104 106 96 104 M100 92 Q98 98 92 103',
     role: 'accent',
   },
   {
-    d: `${ellipse(80, 104, 11, 3.5)} M69 104 V109 A11 3.5 0 0 0 91 109 V104`,
+    d: `${ellipse(80, 104, 12, 3.5)} M68 104 V109 A12 3.5 0 0 0 92 109 V104`,
     role: 'soft',
   },
   {
     d: `M40 112 V104 ${circle(40, 101, 3)} M108 120 V112 ${circle(108, 109, 3)}`,
   },
-  { d: 'M110 104 L118 92 L126 104 M114 98 L118 102', role: 'soft' },
+  { d: 'M112 104 L120 92 L128 104 M116 98 L120 102', role: 'soft' },
+  { d: 'M90 50 L94 74 M96 56 L98 70', role: 'soft' },
   shadow(80, 150, 62),
 ]
 

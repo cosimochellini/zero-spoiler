@@ -657,14 +657,14 @@ const GREAT_ELK: Stroke[] = [
   shadow(84, 154, 50),
 ]
 
-/** The throne of roots without its pale root, under both stages. */
-const ROOT_THRONE: Stroke[] = [
+/** The cave's roof over the throne, its earth hatched. */
+const ROOT_ROOF: Stroke[] = [
   { d: 'M6 16 Q80 6 154 16' },
   { d: 'M14 10 l6 -6 M36 8 l6 -6 M118 8 l6 -6 M140 10 l6 -6', role: 'ambient' },
-  {
-    d: 'M50 12 Q62 28 54 44 Q48 62 58 76 Q62 84 58 92 M128 14 Q114 28 122 46 Q128 64 118 78 Q114 86 118 96',
-  },
-  { d: 'M56 46 Q74 36 90 44 Q106 50 121 46', role: 'soft' },
+]
+
+/** The throne's seat, its arms and the roots it forks into the ground on. */
+const ROOT_SEAT_FRAME: Stroke[] = [
   { d: 'M58 92 L36 106 L36 122 L104 130 L104 114 L118 96' },
   { d: 'M36 106 L104 114', role: 'soft' },
   {
@@ -678,6 +678,16 @@ const ROOT_THRONE: Stroke[] = [
     d: 'M44 128 l6 -4 M58 130 l8 -5 M74 132 l8 -5 M90 133 l7 -4',
     role: 'ambient',
   },
+]
+
+/** The throne of roots without its pale root, under the first drawing. */
+const ROOT_THRONE: Stroke[] = [
+  ...ROOT_ROOF,
+  {
+    d: 'M50 12 Q62 28 54 44 Q48 62 58 76 Q62 84 58 92 M128 14 Q114 28 122 46 Q128 64 118 78 Q114 86 118 96',
+  },
+  { d: 'M56 46 Q74 36 90 44 Q106 50 121 46', role: 'soft' },
+  ...ROOT_SEAT_FRAME,
 ]
 
 /** The far root's hatching and the cave's floor, under both stages. */
@@ -820,40 +830,60 @@ const KARSTARK_BANNER: Stroke[] = [
 ]
 
 /**
- * Lyanna Mormont: her letter to Stannis lying open, rolled at both ends,
- * its two short lines of writing in the accent and its seal broken. Stannis
- * reads it out to Jon in "The House of Black and White" (episode 42), and
- * the record opens on Bear Island in "The Broken Man" (episode 57). The
- * show's alone. The far roll is hatched.
+ * Lyanna Mormont: her letter to Stannis, one sheet lying open at a slight
+ * angle and curled only along its top edge, its two short lines of writing
+ * in the accent and its seal broken below them. Stannis reads it out to Jon
+ * in "The House of Black and White" (episode 42), and the record opens on
+ * Bear Island in "The Broken Man" (episode 57). The show's alone. Laid flat
+ * by the #1981 audit: rolled at both ends, it read as something else at
+ * tile size; flat, it stays apart from Arnolf's folded packet and Wolkan's
+ * letter. The shade under the curl is hatched.
  */
 const SHORT_REPLY: Stroke[] = [
-  { d: 'M40 70 H120 M40 128 H120' },
-  { d: `${ellipse(40, 99, 7, 29)} ${ellipse(120, 99, 7, 29)}` },
-  { d: 'M38 74 Q40 99 38 124 M118 74 Q120 99 118 124', role: 'soft' },
-  { d: 'M54 88 H106 M54 100 H94', role: 'accent' },
-  { d: circle(98, 116, 6), role: 'soft' },
-  { d: 'M124 80 l4 -3 M124 94 l4 -3 M124 108 l4 -3', role: 'ambient' },
-  shadow(80, 142, 54),
+  { d: 'M40 80 L44 146 L132 138 L124 72' },
+  {
+    d: 'M40 80 Q32 70 40 64 L120 56 Q128 56 124 72 M40 64 Q46 64 46 76 M120 56 Q114 58 116 70',
+    role: 'soft',
+  },
+  { d: 'M44 78 L124 70' },
+  { d: 'M56 96 L112 91 M57 108 L100 104', role: 'accent' },
+  {
+    d: 'M84 124 a6 6 0 0 1 6 -7 l-1 6 l3 4 a6 6 0 0 1 -8 -3 Z M94 117 a6 6 0 0 1 4 9 l-3 -4 Z',
+    role: 'soft',
+  },
+  { d: 'M50 72 l6 -4 M60 71 l6 -4 M70 70 l6 -4', role: 'ambient' },
+  shadow(86, 154, 52),
 ]
 
 /**
- * Wylla Manderly: a girl seen from behind, her hair in one long braid down
- * her back, the braid in the accent: it is dyed green, as Davos sees it in
- * the Merman's Court in Davos III of A Dance with Dragons (chapter 291),
- * and the record opens in Davos IV (chapter 301). The books' alone. Seen
- * from behind, the head has no face to draw. The far shoulder is hatched.
+ * Wylla Manderly: her braid alone, long and lying in a loose S, tied at its
+ * end with the loose hair below the tie. It is dyed green, as Davos sees it
+ * in the Merman's Court in Davos III of A Dance with Dragons (chapter 291),
+ * and the record opens in Davos IV (chapter 301). The books' alone. Drawn
+ * as an object by the #1981 audit, which ruled that a figure seen from
+ * behind may not stand for a character. The tie is drawn by eye; it is the
+ * accent.
  */
 const GREEN_BRAID: Stroke[] = [
-  { d: circle(80, 50, 19) },
-  { d: 'M70 36 Q76 54 79 68 M90 36 Q84 54 81 68 M80 32 V66', role: 'soft' },
   {
-    d: 'M80 68 Q90 74 80 80 Q70 86 80 92 Q90 98 80 104 Q70 110 80 116 Q90 122 80 128 M80 68 Q70 74 80 80 Q90 86 80 92 Q70 98 80 104 Q90 110 80 116 Q70 122 80 128 M76 128 H84 M78 132 L74 142 M80 132 V144 M82 132 L86 142',
+    d: 'M41.9 28.7 Q47.8 33.4 55.2 32.4 Q60.3 37.5 67.4 37.5 Q70.8 43.1 76.6 44.4 Q76.3 49.5 80.1 53.0 Q76.9 57.8 78.1 64.3 Q73.1 69.4 72.7 76.9 Q67.0 82.1 66.0 90.1 Q60.3 96.1 59.9 104.9 Q55.6 113.2 58.5 123.1 Q60.2 133.6 68.6 139.3 Q74.7 146.4 83.3 147.8 Q90.0 152.7 98.1 152.5 M46.1 11.3 Q54.4 10.3 60.9 15.7 Q69.6 15.9 75.8 22.4 Q84.9 24.9 89.6 33.7 Q97.3 41.3 96.6 52.2 Q98.5 62.0 93.3 69.8 Q92.7 78.4 86.7 84.1 Q85.6 91.9 79.7 97.0 Q79.1 104.3 74.2 109.4 Q75.4 115.5 72.9 120.3 Q76.6 123.2 77.9 128.5 Q84.1 129.9 88.7 135.0 Q95.7 135.1 101.6 139.4',
+  },
+  {
+    d: 'M41.9 28.7 Q47.8 25.2 51.7 22.0 M46.1 11.3 Q49.9 17.3 51.7 22.0 M55.2 32.4 Q61.4 29.5 65.7 27.0 M60.9 15.7 Q64.4 22.2 65.7 27.0 M67.4 37.5 Q73.8 35.9 78.4 34.4 M75.8 22.4 Q78.2 29.5 78.4 34.4 M76.6 44.4 Q82.6 45.1 87.1 46.1 M89.6 33.7 Q89.3 41.7 87.1 46.1 M80.1 53.0 Q84.4 57.2 87.6 60.6 M96.6 52.2 Q91.8 58.2 87.6 60.6 M78.1 64.3 Q80.5 70.4 82.6 74.6 M93.3 69.8 Q87.2 73.3 82.6 74.6 M72.7 76.9 Q74.2 83.4 75.9 87.7 M86.7 84.1 Q80.4 86.7 75.9 87.7 M66.0 90.1 Q67.5 96.7 69.4 100.9 M79.7 97.0 Q73.8 99.6 69.4 100.9 M59.9 104.9 Q62.5 111.5 65.4 115.0 M74.2 109.4 Q69.1 112.7 65.4 115.0 M58.5 123.1 Q64.4 128.0 68.8 129.1 M72.9 120.3 Q70.3 125.1 68.8 129.1 M68.6 139.3 Q75.7 139.7 80.0 138.5 M77.9 128.5 Q79.1 134.3 80.0 138.5 M83.3 147.8 Q89.8 146.2 93.5 144.1 M88.7 135.0 Q91.8 140.3 93.5 144.1',
+    role: 'soft',
+  },
+  {
+    d: 'M96.8 154.2 L101.2 137.3 L108.7 140.3 L104.8 155.3 Z M100.8 154.7 L105.0 138.8',
     role: 'accent',
   },
-  { d: 'M70 70 Q44 78 40 110 L38 150 M90 70 Q116 78 120 110 L122 150' },
-  { d: 'M70 70 Q80 76 90 70', role: 'soft' },
-  { d: 'M104 92 l6 -3 M108 108 l6 -3 M110 124 l6 -3', role: 'ambient' },
-  shadow(80, 154, 46),
+  {
+    d: 'M105.3 153.3 Q113.0 159.5 119.7 165.4 M106.8 147.8 Q116.3 150.8 125.9 153.8 M108.2 142.2 Q117.7 141.6 125.5 139.5',
+  },
+  {
+    d: 'M41.9 28.7 Q35.8 28.3 31.5 29.3 M46.1 11.3 Q40.5 8.9 37.1 6.0',
+    role: 'soft',
+  },
+  shadow(80, 170, 56),
 ]
 
 /**
@@ -1411,22 +1441,36 @@ export const northRedrawn: Redrawings = {
     },
   ],
   'three-eyed-crow': [
-    // The pale root cut short under the roof, its length fallen to the
-    // floor under the empty seat: he is killed in the cave in "The Door"
-    // (episode 55). In the books he lives, so the stage is the show's alone
-    // and chapter 344 only orders it. How he dies is not drawn.
+    // The throne's roots broken off at the height of the seat, their stumps
+    // hatched, the ends left hanging from the roof, and the pale root lying
+    // cut in a long curve across the floor in front of the empty seat: he
+    // is killed in the cave in "The Door" (episode 55). In the books he
+    // lives, so the stage is the show's alone and chapter 344 only orders
+    // it. How he dies is not drawn. Redrawn by the #1981 audit, so that it
+    // can be told from the first drawing at tile size; the accent is the
+    // fallen root.
     {
       episode: 55,
       chapter: 344,
       source: 'episode',
       value: [
-        ...ROOT_THRONE,
+        ...ROOT_ROOF,
         {
-          d: 'M88 12 Q80 24 86 36 L90 40 M52 150 Q62 142 74 148 Q86 154 96 146 L102 144',
+          d: 'M50 12 Q62 28 54 44 L58 50 L52 52 L55 58 M128 14 Q114 28 122 46 L117 52 L123 55 L119 61',
+        },
+        {
+          d: 'M54 92 Q50 82 54 74 L57 78 L59 72 L62 77 L64 73 Q67 84 64 92 M114 98 Q110 88 114 80 L117 84 L119 78 L122 83 L124 79 Q126 90 122 98',
+        },
+        {
+          d: 'M55 88 l7 -4 M56 82 l6 -4 M115 94 l7 -4 M116 88 l6 -4',
+          role: 'ambient',
+        },
+        ...ROOT_SEAT_FRAME,
+        {
+          d: 'M10 166 Q34 152 62 160 Q92 170 120 160 Q138 154 152 162 M120 160 l6 -8',
           role: 'accent',
         },
-        { d: 'M90 40 l-6 2', role: 'soft' },
-        ...ROOT_FLOOR,
+        { d: 'M4 152 H156', role: 'ambient', dashed: true },
       ],
     },
   ],
