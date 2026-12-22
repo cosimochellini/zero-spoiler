@@ -224,8 +224,9 @@ const askOf = (bookmark: Bookmark, locale: Locale, key: string): string =>
 // A sweep runs one payload at every bookmark the series lists, in both
 // locales: Hunter x Hunter's `loadCharacter` takes about a second alone and
 // ran past the 5s default on a loaded CI runner (main at b955fa9d, #1078), as
-// the art sheet's archive import did (#279).
-const SWEEP_TIMEOUT = 30_000
+// the art sheet's archive import did (#279). Game of Thrones' takes 17 to 26 s
+// in CI and once took 34 (#2300).
+const SWEEP_TIMEOUT = 90_000
 
 describe.each(SERIES)('every payload of $slug', (series) => {
   const { byDesign, payloads } = SWEEPS[series.slug] ?? {
