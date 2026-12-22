@@ -34,7 +34,7 @@ import {
 import {
   CHIMERA_ANT_PHASE_4_DRAWINGS,
   chimeraAntPhase4Redrawn,
-  NETERO_GETA,
+  NETERO_PORTRAIT,
 } from './chimera-ant-phase-4'
 import {
   CHIMERA_ANT_PHASE_5_DRAWINGS,
@@ -125,6 +125,83 @@ const BOKKEN: Stroke[] = [
 /** The second wooden sword: the first, mirrored about x 80. */
 const MIRRORED = 'matrix(-1 0 0 1 160 0)'
 
+// Gon's upright spikes have a high, jagged hairline. His longer hair replaces them at 131.
+const GON_HAIR: Stroke[] = [
+  {
+    d: 'M24 80 L7 42 L23 52 L10 12 L36 37 L35 4 L54 32 L66 5 L70 36 L99 9 L85 50 L101 39 L78 79 L74 55 L63 62 L54 54 L45 61 L36 54 L30 63 Z',
+  },
+  {
+    d: 'M24 53 L29 60 M36 37 L41 49 M54 32 L54 45 M70 36 L66 49 M85 50 L80 56',
+    role: 'soft',
+  },
+  { d: 'M24 39 l6 8 M42 28 l5 10 M77 38 l6 -8 M16 54 l7 10', role: 'ambient' },
+]
+const GON_ROD: Stroke[] = [
+  { d: 'M32 174 L38 178 L64 148 L58 144 Z' },
+  { d: 'M38 166 l5 3.6 M44 159 l5 3.6 M50 152 l5 3.6', role: 'ambient' },
+  { d: 'M58 144 L136 24 M64 148 L136 24' },
+  { d: 'M86 106 l5 3 M106 76 l4.5 2.6 M124 47 l3.6 2', role: 'soft' },
+  { d: 'M66 151 L74 155', role: 'soft' },
+  { d: ellipse(86, 166, 7, 12), role: 'accent' },
+  { d: 'M86 154 H74 A7 12 0 0 0 74 178 H86' },
+  { d: 'M76 161 l7 -4.5 M76 168 l8 -5 M76 175 l8 -5', role: 'ambient' },
+  { d: ellipse(86, 166, 2.5, 4), role: 'soft' },
+  { d: `M86 166 L98 173 ${dot(100, 174)}` },
+  { d: 'M136 24 C142 52 140 82 134 104' },
+  { d: `${ellipse(133.5, 112, 4, 8)} M129.5 112 H137.5` },
+  { d: 'M133.5 120 V128 q0 6 -5 6 q-4 0 -4 -4' },
+  { d: 'M112 142 q10 -5 21 0 q11 5 21 0', role: 'ambient' },
+  { d: 'M118 152 q7 -3.5 15 0 q8 3.5 15 0', role: 'ambient' },
+  shadow(70, 190, 40),
+]
+
+// Killua's layered, windblown fringe above the deck seen nearly side on.
+const KILLUA_HAIR: Stroke[] = [
+  {
+    d: 'M24 78 L5 81 L22 64 L8 59 L28 47 L13 41 L42 33 L36 19 L59 25 L66 9 L83 21 L104 6 L101 23 L131 16 L121 34 L148 37 L133 49 L155 62 L138 68 L152 84 L130 79 L135 95 L114 83 L117 99 L94 79 L81 101 L75 78 L50 97 L54 80 L27 98 Z',
+  },
+  {
+    d: 'M25 77 Q37 55 56 50 L45 64 L74 44 L69 58 L96 37 L91 53 Q109 49 130 77 M50 97 Q60 75 78 65 M93 64 L94 79 M104 68 L114 83',
+    role: 'soft',
+  },
+  {
+    d: 'M42 33 L53 34 M75 26 L81 32 M121 34 L111 37 M29 50 L39 46',
+    role: 'ambient',
+  },
+]
+const KILLUA_DECK: Stroke[] = [
+  {
+    d: 'M6 124 Q21 134 34 134 H126 Q141 134 154 124 Q151 142 127 143 H33 Q9 142 6 124 Z',
+    role: 'accent',
+  },
+  { d: 'M31 143 L36 153 H47 L52 143 M108 143 L113 153 H124 L129 143' },
+  { d: `${circle(41, 162, 10)} ${circle(119, 162, 10)}` },
+  { d: `${circle(41, 162, 3)} ${circle(119, 162, 3)}`, role: 'soft' },
+  {
+    d: 'M34 137 H48 M112 137 H126 M51 158 L55 154 M129 158 L133 154',
+    role: 'ambient',
+  },
+]
+
+// Kurapika's parted bob and the pendant on his left ear.
+const KURAPIKA_HAIR: Stroke[] = [
+  {
+    d: 'M79 14 C41 6 25 36 25 64 L19 97 L37 90 L41 99 L53 86 L48 53 Q61 58 76 74 L71 48 L90 70 L88 44 Q97 66 114 71 L109 87 L121 96 L125 87 L141 95 Q135 79 135 54 Q128 4 79 14 Z',
+  },
+  {
+    d: 'M79 14 Q66 27 71 48 M79 14 Q81 34 88 44 M61 24 Q41 36 42 79 M103 25 Q116 36 119 61 M128 62 V79',
+    role: 'soft',
+  },
+  { d: 'M33 59 l-3 20 M51 37 l-3 7 M121 38 l5 12', role: 'ambient' },
+  { d: `${circle(116, 76, 4)} M116 80 V93 L111 103 L116 110 L121 103 L116 93` },
+]
+
+const HISOKA_PAINT: Stroke[] = [
+  { d: 'M46 10 L52 29 L72 29 L56 41 L62 61 L46 49 L29 61 L36 41 L19 29 H40 Z' },
+  { d: 'M113 10 C110 29 94 37 98 50 C103 67 132 64 129 44 Q127 33 113 10 Z' },
+  { d: 'M106 46 Q105 52 112 54 M42 33 L33 33 L40 38', role: 'soft' },
+]
+
 /**
  * Geretta's heavy short-brimmed hat in 3/4: the brim, the rounded crown with
  * its far side hatched, and the lacing down the centre of the crown in tint.
@@ -179,28 +256,41 @@ const CHERRY_PAIR: Stroke[] = [
   ...moved(CHERRY_SHOE, 'translate(0 16)'),
 ]
 
-/**
- * Leorio's briefcase, without its shadow: his first drawing and the stage
- * of his Nen punch share it.
- */
-const LEORIO_CASE: Stroke[] = [
-  { d: 'M20 106 H120 V162 H20 Z' },
-  { d: 'M20 106 L32 99 H132 L120 106' },
-  { d: 'M120 162 L132 155 V99' },
+// Leorio's high temples and narrow sideburns frame the small round shades.
+const LEORIO: Stroke[] = [
   {
-    d: 'M123 118 l6 -3.5 M123 130 l6 -3.5 M123 142 l6 -3.5 M123 154 l6 -3.5',
+    d: 'M37 69 L29 37 L22 23 L35 27 L30 11 L47 20 L47 7 L61 16 L67 4 L78 14 L91 4 L94 16 L111 6 L108 20 L128 11 L123 27 L137 22 L130 39 L123 69 L117 66 L114 43 L104 31 Q80 37 56 31 L46 43 L43 66 Z',
+  },
+  {
+    d: 'M35 32 L40 45 M44 25 L48 33 M57 22 L61 27 M71 18 L75 27 M88 18 L84 27 M102 22 L98 27 M115 26 L111 33 M125 32 L120 45',
+    role: 'ambient',
+  },
+  { d: 'M49 51 L70 58 L65 52 L49 49 M111 51 L90 58 L95 52 L111 49' },
+  { d: `${circle(59, 73, 13)} ${circle(101, 73, 13)}`, role: 'accent' },
+  { d: 'M71 69 Q80 63 89 69 M46 70 L34 63 M114 70 L126 63' },
+  {
+    d: 'M52 74 L59 66 M58 78 L65 70 M94 74 L101 66 M100 78 L107 70',
+    role: 'soft',
+  },
+  {
+    d: 'M34 63 Q22 55 27 73 Q31 83 39 83 L44 94 L68 110 H92 L116 94 L121 83 Q129 83 133 73 Q138 55 126 63',
+  },
+  {
+    d: 'M49 98 L49 108 L67 130 L80 117 L93 130 L111 108 V98 M70 127 L75 135 H85 L90 127 M75 135 L74 139 M85 135 L86 139',
+  },
+  {
+    d: 'M49 105 L28 116 L40 126 L31 131 L51 148 M111 105 L132 116 L120 126 L129 131 L109 148 M32 114 L12 124 L6 158 M128 114 L148 124 L154 158',
+  },
+  {
+    d: 'M43 115 L63 145 M117 115 L97 145 M16 137 l7 -5 M14 148 l10 -8 M144 137 l-7 -5 M146 148 l-10 -8',
     role: 'ambient',
   },
   {
-    d: 'M64 103 C62 84 94 84 92 101 M68 103 C67 90 89 90 88 101',
-    role: 'accent',
+    d: 'M47 155 H109 V179 H47 Z M47 155 L54 150 H116 L109 155 M109 179 L116 174 V150 M70 150 V143 H90 V150',
   },
-  { d: 'M60 104 h10 M86 102 h10', role: 'soft' },
-  { d: 'M20 116 H120 L132 109', role: 'soft' },
-  { d: 'M34 111 h8 v10 h-8 Z M98 111 h8 v10 h-8 Z' },
-  { d: 'M20 156 H120', role: 'soft' },
+  { d: 'M47 163 H109 L116 158 M59 160 V167 M97 160 V167', role: 'soft' },
+  shadow(80, 184, 47),
 ]
-const LEORIO_SHADOW = shadow(78, 174, 58)
 
 /**
  * The suits of Hisoka's four cards in the record's tint: clubs, diamonds and
@@ -534,24 +624,7 @@ export const DRAWINGS = {
   // hatched, the line run out from the tip to a float and a hook over
   // rings of water: he sits in a tree over the swamp with it in episode 1
   // and chapter 1, and strikes the Kiriko with it in chapter 4.
-  'gon-freecss': [
-    { d: 'M32 174 L38 178 L64 148 L58 144 Z' },
-    { d: 'M38 166 l5 3.6 M44 159 l5 3.6 M50 152 l5 3.6', role: 'ambient' },
-    { d: 'M58 144 L136 24 M64 148 L136 24' },
-    { d: 'M86 106 l5 3 M106 76 l4.5 2.6 M124 47 l3.6 2', role: 'soft' },
-    { d: 'M66 151 L74 155', role: 'soft' },
-    { d: ellipse(86, 166, 7, 12), role: 'accent' },
-    { d: 'M86 154 H74 A7 12 0 0 0 74 178 H86' },
-    { d: 'M76 161 l7 -4.5 M76 168 l8 -5 M76 175 l8 -5', role: 'ambient' },
-    { d: ellipse(86, 166, 2.5, 4), role: 'soft' },
-    { d: `M86 166 L98 173 ${dot(100, 174)}` },
-    { d: 'M136 24 C142 52 140 82 134 104' },
-    { d: `${ellipse(133.5, 112, 4, 8)} M129.5 112 H137.5` },
-    { d: 'M133.5 120 V128 q0 6 -5 6 q-4 0 -4 -4' },
-    { d: 'M112 142 q10 -5 21 0 q11 5 21 0', role: 'ambient' },
-    { d: 'M118 152 q7 -3.5 15 0 q8 3.5 15 0', role: 'ambient' },
-    shadow(70, 190, 40),
-  ],
+  'gon-freecss': [...GON_HAIR, ...GON_ROD],
 
   // The form for the Hunter Exam lying on a table, a stiff card seen from
   // its corner with its blank fields and the line Mito signs on, and her
@@ -578,18 +651,18 @@ export const DRAWINGS = {
     shadow(80, 172, 62),
   ],
 
-  // Leorio's briefcase, a slim attaché case standing on its long edge in
-  // three-quarter view: the front with the lid's seam and two clasps, the
-  // narrow top, the far end hatched, and the handle in the record's tint.
-  // He carries it aboard the ship in episode 1 and chapter 2.
-  'leorio-paradinight': [...LEORIO_CASE, LEORIO_SHADOW],
+  // The suit and briefcase he brings aboard the ship (episode 1, chapter 2).
+  'leorio-paradinight': LEORIO,
 
   // Kurapika's two wooden swords crossed, their grips in the record's tint:
   // he draws them for the duel with Leorio on the deck in episode 1 and
   // chapter 2.
   'kurapika': [
-    ...BOKKEN,
-    ...BOKKEN.map((stroke) => ({ ...stroke, transform: MIRRORED })),
+    ...KURAPIKA_HAIR,
+    ...moved(
+      [...BOKKEN, ...moved(BOKKEN, MIRRORED)],
+      'translate(33 82) scale(0.59)',
+    ),
     shadow(80, 190, 54),
   ],
 
@@ -796,34 +869,13 @@ export const DRAWINGS = {
   // what the Hunter Exam knows him by: he throws them in the Milsy Wetlands
   // (episode 5, chapter 8) and builds a house of them on the airship
   // (episode 7, chapter 13). Throwing cards is no Nen ability the story has
-  // shown yet. No lettering on the cards, no face paint.
-  'hisoka': [...HISOKA_FAN, shadow(80, 182, 40)],
+  // shown yet. His star and teardrop sit above the unlettered cards.
+  'hisoka': [...HISOKA_PAINT, ...HISOKA_FAN, shadow(80, 182, 40)],
 
   // Killua's skateboard, deck in the record's tint and the trucks beneath
   // it: he rides it through the exam tunnel in episode 4 and chapter 6.
   // No arrow or lettering is drawn on the deck.
-  'killua': [
-    {
-      d: 'M28 143 C18 135 24 121 36 105 L94 32 C105 18 121 20 128 31 C135 42 129 55 119 68 L61 141 C50 154 37 151 28 143 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M28 143 L31 151 C41 159 54 160 65 146 L123 73 C134 59 140 45 133 34 L128 31',
-    },
-    { d: 'M36 137 L113 40', role: 'soft' },
-    {
-      d: 'M30 126 C33 134 43 140 52 139 M101 33 C109 31 119 35 123 42',
-      role: 'soft',
-    },
-    { d: 'M47 146 L63 154 M104 73 L120 81' },
-    { d: 'M54 149 L48 157 M111 76 L106 84', role: 'soft' },
-    { d: ellipse(47, 162, 6, 9) },
-    { d: ellipse(66, 153, 6, 9) },
-    { d: ellipse(104, 89, 6, 9) },
-    { d: ellipse(123, 80, 6, 9) },
-    { d: 'M32 149 l4 -3 M39 154 l4 -3 M46 155 l4 -3', role: 'ambient' },
-    shadow(78, 186, 49),
-  ],
+  'killua': [...KILLUA_HAIR, ...KILLUA_DECK, shadow(80, 183, 57)],
 
   // Satotz's red tie, knotted at the collar of his dark coat, turned three
   // quarters so the near shoulder is the wider and the far side of the coat
@@ -929,12 +981,8 @@ export const DRAWINGS = {
     shadow(80, 162, 60),
   ],
 
-  // One of Netero's single-tooth geta, the thong in the record's tint and
-  // the one tooth standing under the sole: his footwear when he drops in on
-  // the Second Phase in episode 6 and chapter 12. No ball from the next
-  // episode.
-  // Graded B (owner ruling): true, spoiler-free and on style, not yet an A.
-  'netero': [...NETERO_GETA, shadow(82, 163, 44)],
+  // Netero's topknot, beard and single-tooth geta (6 / ch. 12).
+  'netero': [...NETERO_PORTRAIT, shadow(80, 190, 45)],
 
   // Zaban's small exam-site restaurant beside the much taller building:
   // the Kiriko points out the real entrance in episode 3 and chapter 5.
@@ -1109,15 +1157,16 @@ const HISOKA_FAN_HELD: Stroke[] = [
 ]
 
 /** Gon's rod with Rock beside it: his drawing from Jajanken on. */
-const GON_ROCK: Stroke[] = [...DRAWINGS['gon-freecss'], ...GON_FIST]
+const GON_ROCK: Stroke[] = [...GON_ROD, ...moved(GON_FIST, 'translate(0 9)')]
+const GON_WITH_ROCK = [...GON_HAIR, ...GON_ROCK]
 
 /**
  * A small spark crackling off the left edge of Killua's deck, open lines
  * in the muted ink: his aura turned to electricity.
  */
 const KILLUA_SPARK: Stroke[] = [
-  { d: 'M58 72 L50 69 L54 64 L45 60 L49 55', role: 'ambient' },
-  { d: 'M62 64 l-4 -7 M64 78 l-9 3', role: 'ambient' },
+  { d: 'M65 124 L46 110 L51 122 L23 108 L32 121', role: 'ambient' },
+  { d: 'M72 115 l-5 -9 M19 121 l-9 -4', role: 'ambient' },
 ]
 
 /** One of Hisoka's cards alone, centred on the origin, corners rounded. */
@@ -1141,7 +1190,11 @@ const hunterExamRedrawn: Redrawings = {
     {
       episode: 40,
       chapter: 68,
-      value: [...DOWSING_CHAIN, shadow(92, 184, 22)],
+      value: [
+        ...KURAPIKA_HAIR,
+        ...moved(DOWSING_CHAIN, 'translate(19 60) scale(0.78)'),
+        shadow(92, 192, 22),
+      ],
     },
   ],
   'geretta': [
@@ -1188,7 +1241,7 @@ const hunterExamRedrawn: Redrawings = {
     // rays of aura: Jajanken's Rock, his Hatsu, shatters a boulder in the
     // badlands, episode 65 / chapter 145. Paper and Scissors are later
     // techniques of the same Hatsu and keep the drawing.
-    { episode: 65, chapter: 145, value: GON_ROCK },
+    { episode: 65, chapter: 145, value: GON_WITH_ROCK },
     // The same, overrun by long open lines streaming from behind the rod,
     // his hair and aura: grief over Kite turns him into an adult with long
     // hair flowing endlessly, his figure first transforming in chapter 305,
@@ -1212,7 +1265,7 @@ const hunterExamRedrawn: Redrawings = {
     // Chapter 309 still shows him long-haired in Killua's arms, and he is
     // next seen in hospital, chapter 316 / episode 136, a twelve-year-old
     // on life support.
-    { episode: 136, chapter: 316, value: GON_ROCK },
+    { episode: 136, chapter: 316, value: GON_WITH_ROCK },
   ],
   'killua': [
     // The same skateboard with a small spark crackling off one edge of the
@@ -1230,9 +1283,9 @@ const hunterExamRedrawn: Redrawings = {
       value: [
         ...DRAWINGS.killua,
         ...KILLUA_SPARK,
-        { d: 'M6 150 L44 102 M10 172 L30 147 M40 72 L62 44', role: 'ambient' },
+        { d: 'M4 147 H23 M2 155 H26 M7 163 H20', role: 'ambient' },
         {
-          d: 'M84 164 L94 154 L90 150 L102 140 L98 136 L110 125 L106 121 L118 110 L114 106 L126 95 L122 91 L134 81 L130 77 L142 66',
+          d: 'M78 120 L99 103 L96 114 L121 104 L115 114 L149 101',
           role: 'ambient',
         },
       ],
@@ -1251,6 +1304,7 @@ const hunterExamRedrawn: Redrawings = {
       episode: 32,
       chapter: 55,
       value: [
+        ...moved(HISOKA_PAINT, 'translate(0 1) scale(0.82)'),
         ...moved(HISOKA_FAN, 'translate(0 -14)'),
         GUM_BANDS,
         { d: 'M14 184 H146', role: 'ambient', dashed: true },
@@ -1302,6 +1356,7 @@ const hunterExamRedrawn: Redrawings = {
       source: 'chapter',
       chapter: 357,
       value: [
+        ...HISOKA_PAINT,
         ...HISOKA_FAN_HELD,
         ...moved(HISOKA_REBUILT_HAND, 'matrix(-0.56 0 0 0.56 115.7 106)'),
       ],
@@ -1319,8 +1374,7 @@ const electionReturningRedrawn: Redrawings = {
       episode: 140,
       chapter: 325,
       value: [
-        ...LEORIO_CASE,
-        LEORIO_SHADOW,
+        ...moved(LEORIO, 'translate(5 0) scale(0.94)'),
         {
           d: `${ellipse(78, 190, 34, 6)} ${ellipse(78, 190, 18, 3)} M36 192 l-10 3 M120 192 l10 3 M60 198 l-4 4 M96 198 l4 4`,
           role: 'ambient',

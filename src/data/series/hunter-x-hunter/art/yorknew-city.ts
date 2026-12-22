@@ -685,6 +685,29 @@ export const SHALNARK_ANTENNA: Stroke[] = [
   },
 ]
 
+const CHROLLO_COAT: Stroke[] = [
+  {
+    d: 'M58 44 L36 54 L26 134 M42 138 L48 86 L46 178 H110 L110 86 L114 132 M126 128 L118 54 L100 44',
+  },
+  {
+    d: 'M58 44 C58 36 70 33 79 34 C88 33 100 36 100 44 C92 50 66 50 58 44 Z M60 47 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 2 6 0',
+    role: 'soft',
+  },
+  {
+    d: 'M26 134 C24 142 40 145 42 138 M126 128 C126 136 114 137 114 132',
+    role: 'soft',
+  },
+  {
+    d: 'M76 64 H80 V92 H90 V96 H80 V110 H76 V96 H66 V92 H76 Z M76 64 C68 64 62 58 62 50 C66 56 72 58 77 59 M80 64 C88 64 94 58 94 50 C90 56 84 58 79 59',
+    role: 'accent',
+  },
+  { d: 'M78 120 V178 M36 78 l5 10 M58 130 Q60 154 56 176', role: 'soft' },
+  {
+    d: 'M98 74 l8 -6 M100 98 l8 -6 M100 122 l8 -6 M100 146 l8 -6 M100 168 l8 -6',
+    role: 'ambient',
+  },
+]
+
 export const YORKNEW_CITY_DRAWINGS = {
   // Noko's two braids, in tint, over a long-sleeved shirt: the wiki's
   // Appearance section gives both. Seen from behind so there is no face; the
@@ -1054,25 +1077,15 @@ export const YORKNEW_CITY_DRAWINGS = {
   // the back; which scene first shows the back is not frame-checked.
   'chrollo': [
     {
-      d: 'M58 44 L36 54 L26 134 M42 138 L48 86 L46 178 H110 L110 86 L114 132 M126 128 L118 54 L100 44',
+      d: 'M37 50 Q26 34 32 21 L41 25 L42 12 L55 16 Q68 3 82 10 L100 6 L99 14 L119 11 L116 21 L130 19 L123 50 Q108 22 80 35 Q52 22 37 50 Z',
     },
     {
-      d: 'M58 44 C58 36 70 33 79 34 C88 33 100 36 100 44 C92 50 66 50 58 44 Z M60 47 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 2 6 0',
-      role: 'soft',
-    },
-    {
-      d: 'M26 134 C24 142 40 145 42 138 M126 128 C126 136 114 137 114 132',
-      role: 'soft',
-    },
-    {
-      d: 'M76 64 H80 V92 H90 V96 H80 V110 H76 V96 H66 V92 H76 Z M76 64 C68 64 62 58 62 50 C66 56 72 58 77 59 M80 64 C88 64 94 58 94 50 C90 56 84 58 79 59',
-      role: 'accent',
-    },
-    { d: 'M78 120 V178 M36 78 l5 10 M58 130 Q60 154 56 176', role: 'soft' },
-    {
-      d: 'M98 74 l8 -6 M100 98 l8 -6 M100 122 l8 -6 M100 146 l8 -6 M100 168 l8 -6',
+      d: 'M53 22 L64 29 M72 15 L77 27 M95 16 L88 27 M108 21 L99 29',
       role: 'ambient',
     },
+    { d: 'M77 40 H83 V47 H93 V53 H83 V66 L80 70 L77 66 V53 H67 V47 H77 Z' },
+    { d: `M37 50 V61 M123 50 V61 ${circle(37, 68, 7)} ${circle(123, 68, 7)}` },
+    ...moved(CHROLLO_COAT, 'translate(24 50) scale(0.72)'),
     shadow(78, 190, 50),
   ],
   // The auction house's catalog, a thick hardback lying closed in 3/4: its
