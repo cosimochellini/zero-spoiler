@@ -774,11 +774,15 @@ describe('Cracker’s relationships', () => {
 describe('Wanda’s relationships', () => {
   // Wanda's page cites her support for Carrot as ruler to both (#2258).
   it('backs Carrot as ruler at episode 1083 and chapter 1056', () => {
-    const step = archive
-      .datedOf(recordIn(archive, 'wanda'), 'relationships')
-      .find(({ value }) => value[0]?.type.en === 'Ruler she supports')
+    const entries = archive.datedOf(recordIn(archive, 'wanda'), 'relationships')
+    const gates: (typeof entries)[number]['gate'][] = []
+    for (const { gate, value } of entries) {
+      if (value.some(({ type }) => type.en === 'Ruler she supports')) {
+        gates.push(gate)
+      }
+    }
 
-    expect(step?.gate).toStrictEqual({
+    expect(gates[0]).toStrictEqual({
       revealedAtEpisode: 1083,
       revealedAtChapter: 1056,
     })
