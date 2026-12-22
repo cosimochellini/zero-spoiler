@@ -1166,8 +1166,8 @@ const links = {
     character: 'kuzan',
     type: { en: 'Rival he defeats', it: 'Rivale che sconfigge' },
     summary: {
-      en: 'Akainu defeats Kuzan in their duel for the position of fleet admiral.',
-      it: 'Akainu sconfigge Kuzan nel duello per il grado di grand’ammiraglio.',
+      en: 'Akainu defeats Aokiji in their duel for the position of fleet admiral.',
+      it: 'Akainu sconfigge Aokiji nel duello per il grado di grandammiraglio.',
     },
   },
   sakazukiBorsalinoSubordinate: {

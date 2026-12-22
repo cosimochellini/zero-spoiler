@@ -240,6 +240,9 @@ export const NAMES_KEPT = {
   ...stage6.THRONES_STAGE_6_KEPT,
   ...KAKIN_NAMES_KEPT,
   ...PLACE_NAMES_KEPT,
+  // His page is titled Kuzan and gives Aokiji as his nickname; the record
+  // keeps the admiral's name, since the real one comes at 276/393 (#2342).
+  'kuzan': 'Aokiji',
   // Election names retained after checking Italian Wikipedia; dub not viewed.
   'beans': 'Beans',
   'cutie-beauty': 'Cutie Beauty',
