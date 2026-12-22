@@ -406,7 +406,7 @@ export const CHRONICLE_SOURCES = {
   'monkey-d-luffy': {
     1: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1',
-      note: 'Threshold entry. Barrel, Koby, Alvida and the Pirate King line are all in episode 1.',
+      note: 'Threshold entry. Barrel, Koby, Alvida and the Pirate King line are all in episode 1. #2332: where the barrel comes from (a cruise ship’s kitchen in the anime, the shore in chapter 2) and where Alvida lands differ, so the story tells neither.',
     },
     8: {
       source: 'https://onepiece.fandom.com/wiki/Episode_8',
@@ -619,7 +619,7 @@ export const CHRONICLE_SOURCES = {
   'roronoa-zoro': {
     2: {
       source: 'https://onepiece.fandom.com/wiki/Episode_2',
-      note: 'Threshold entry. Rika’s rice balls, the one-month deal, Helmeppo’s betrayal, Luffy heads for the swords.',
+      note: 'Threshold entry. Rika’s rice balls, the one-month deal, Helmeppo’s betrayal, Luffy heads for the swords. #2332: the nine days without food are left out, chapter 3 tells them and the page of episode 2 does not.',
     },
     7: {
       source: 'https://onepiece.fandom.com/wiki/Episode_7',
@@ -721,7 +721,7 @@ export const CHRONICLE_SOURCES = {
   'nami': {
     5: {
       source: 'https://onepiece.fandom.com/wiki/Episode_5',
-      note: 'Threshold entry. Second pass: the first sentence was rewritten to the sourced version — the map stolen from a pirate, the empty chest, three men talked out of their boat (Nami/History, ep 4).',
+      note: 'Threshold entry. Second pass: the first sentence was rewritten to the sourced version — the map stolen from a pirate, the empty chest, three men talked out of their boat (Nami/History, ep 4). #2332: at 5/9 she offers to work with Luffy and changes her mind when he says he is a pirate (Nami/History, chap=9 ep=5); the partnership is chapter 20, episode 8.',
     },
     36: {
       source: 'https://onepiece.fandom.com/wiki/Episode_36',
@@ -828,7 +828,7 @@ export const CHRONICLE_SOURCES = {
   'usopp': {
     9: {
       source: 'https://onepiece.fandom.com/wiki/Episode_9',
-      note: 'Threshold entry. Morning lie, Yasopp, Kaya, Klahadore bars him. Chapter (#236): 25, the last event: Luffy tells Usopp he knows his father Yasopp (Yasopp Qref name=c25 chap=25 ep=9: Yasopp revealed as Usopp’s father); Klahadore throws Usopp out at chapters 24–25.',
+      note: 'Threshold entry. Morning lie, Yasopp, Kaya, Klahadore bars him. #2332: he runs through the village, not to the shore (chapter 23, episode 9); his History page calls it a daily run. Chapter (#236): 25, the last event: Luffy tells Usopp he knows his father Yasopp (Yasopp Qref name=c25 chap=25 ep=9: Yasopp revealed as Usopp’s father); Klahadore throws Usopp out at chapters 24–25.',
     },
     18: {
       source: 'https://onepiece.fandom.com/wiki/Episode_18',
@@ -1388,7 +1388,7 @@ export const CHRONICLE_SOURCES = {
   'trafalgar-law': {
     392: {
       source: 'https://onepiece.fandom.com/wiki/Episode_392',
-      note: 'Character-debut episode for Law and Bepo; matches the archive’s own revealedAtEpisode threshold.',
+      note: 'Character-debut episode for Law and Bepo; matches the archive’s own revealedAtEpisode threshold. Chapter 498 and the episode have the eleven reach Sabaody at the same time; neither gives a month (#2334).',
     },
     399: {
       source: 'https://onepiece.fandom.com/wiki/Episode_399',
@@ -1423,7 +1423,7 @@ export const CHRONICLE_SOURCES = {
   'silvers-rayleigh': {
     398: {
       source: 'https://onepiece.fandom.com/wiki/Episode_398',
-      note: "Second pass: rewritten. The chain-breaking and protecting Camie from Shalria are ep397 events; ep398 itself covers Rayleigh defusing Camie's exploding collar and Kid revealing his identity as the Dark King.",
+      note: "Second pass: rewritten. The chain-breaking and protecting Camie from Shalria are ep397 events; ep398 itself covers Rayleigh defusing Camie's exploding collar and Kid revealing his identity as the Dark King. The Italian text now uses “Re Oscuro”, as his epithet does (#2334).",
     },
     400: {
       source: 'https://onepiece.fandom.com/wiki/Episode_400',
@@ -1531,7 +1531,7 @@ export const CHRONICLE_SOURCES = {
   'shanks': {
     '4': {
       source: 'https://onepiece.fandom.com/wiki/Episode_4',
-      note: 'Threshold entry. The whole Foosha flashback, Higuma, the Sea King, the arm, the hat.',
+      note: 'Threshold entry. The whole Foosha flashback, Higuma, the Sea King, the arm, the hat. #2332: Higuma breaks a bottle over his head, as his own record tells; no wine is poured from it.',
     },
     '45': {
       source: 'https://onepiece.fandom.com/wiki/Episode_45',
@@ -1684,7 +1684,7 @@ export const CHRONICLE_SOURCES = {
   'gecko-moria': {
     349: {
       source: 'https://onepiece.fandom.com/wiki/Episode_349',
-      note: 'Threshold entry, moved from 343 for #246. At 343 an old, already-shadowless zombie warns the crew about Moria and that Thriller Bark is a ship, not an island, and Moria wakes from his four-day sleep as a shape in the dark. At 349 (chap 455 p12-13, Qref name=first appearance) Hogback, Perona and Absalom stand before him, with the captured Luffy, and his face and gigantic body are finally revealed.',
+      note: 'Threshold entry, moved from 343 for #246. At 343 a badly wounded old man without his shadow, taken for a zombie (Chapter_448, Episode_375), warns the crew about Moria and that Thriller Bark is a ship, not an island, and Moria wakes from his four-day sleep as a shape in the dark. At 349 (chap 455 p12-13, Qref name=first appearance) Hogback, Perona and Absalom stand before him, with the captured Luffy, and his face and gigantic body are finally revealed. That the old man is badly wounded is left out after the independent verifier (#2338): one medium only.',
     },
     350: {
       source: 'https://onepiece.fandom.com/wiki/Gecko_Moria',
@@ -1930,7 +1930,7 @@ export const CHRONICLE_SOURCES = {
   'koby': {
     1: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1',
-      note: 'Threshold entry. Barrel rolls into the ship’s kitchen, Koby (Alvida’s chore boy) and other pirates find Luffy inside, Alvida attacks with her club and Luffy sends her flying off the ship — same scene as monkey-d-luffy’s own episode-1 story.',
+      note: 'Threshold entry. Barrel rolls into the ship’s kitchen, Koby (Alvida’s chore boy) and other pirates find Luffy inside, Alvida attacks with her club and Luffy sends her flying off the ship — same scene as monkey-d-luffy’s own episode-1 story. #2332: the two years aboard, the barrel’s way in, the food and Alvida’s landing are left out: chapter 2 and episode 1 differ, or only one tells them.',
     },
     3: {
       source: 'https://onepiece.fandom.com/wiki/Episode_3',
@@ -2167,7 +2167,7 @@ export const CHRONICLE_SOURCES = {
   'rika': {
     2: {
       source: 'https://onepiece.fandom.com/wiki/Episode_2',
-      note: 'Long Summary: Rika brings Zoro onigiri, Helmeppo stops her, and Zoro later eats the dirtied rice; she tells the wolf story. Rika page Qref chap=4 page=3 ep=2: her mother hurries her away. Named on screen in episode 2: in the wolf flashback her mother shouts “Rika!” (checked against an ep 2 transcript). Anime-only: the wolf attacked her in the bar (Anime and Manga Differences). Chapter (#169): the last event is chapter 4, at or below the record’s own chapter 4, so no pin.',
+      note: 'Long Summary: Rika brings Zoro onigiri, Helmeppo stops her, and Zoro later eats the dirtied rice; she tells the wolf story. Rika page Qref chap=4 page=3 ep=2: her mother hurries her away. Named on screen in episode 2: in the wolf flashback her mother shouts “Rika!” (checked against an ep 2 transcript). Anime-only, so left out (#2332): the wolf attacked her in the bar (Anime and Manga Differences). Chapter (#169): the last event is chapter 4, at or below the record’s own chapter 4, so no pin.',
     },
     3: {
       source: 'https://onepiece.fandom.com/wiki/Episode_3',
@@ -2754,7 +2754,7 @@ export const CHRONICLE_SOURCES = {
   'hildon': {
     339: {
       source: 'https://onepiece.fandom.com/wiki/Episode_339',
-      note: "Threshold entry (Char Box first = Ch 444 / Ep 339; Episode_339 charDebut lists Hildon). Episode_339 Long Summary: a vampire-like man hanging upside down from a branch introduces himself as Hildon, says he saw the trio chased by Cerberus and followed them in secret to protect them and offers his carriage back to Doctor Hogback's mansion, a name that shocks Chopper. Manga Ch 444 p.18-19: Hildon gives his name. Hogback is not filed until 340, so the story says only “a famous doctor”. Chapter (#169): the last event is chapter 444, at or below the record’s own chapter 444, so no pin.",
+      note: "Threshold entry (Char Box first = Ch 444 / Ep 339; Episode_339 charDebut lists Hildon). Episode_339 Long Summary: a vampire-like man hanging upside down from a branch introduces himself as Hildon, says he saw the trio chased by Cerberus and followed them in secret to protect them and offers his carriage back to Doctor Hogback's mansion, a name that shocks Chopper. Manga Ch 444 p.18-19: Hildon gives his name. Hogback is not filed until 340, so the story says only “a famous doctor”. Chapter (#169): the last event is chapter 444, at or below the record’s own chapter 444, so no pin. Left out after the independent verifier (#2338), each told by one medium only: that he saw the chase, followed them in secret to protect them, and that the forest turns dangerous at night.",
     },
     340: {
       source: 'https://onepiece.fandom.com/wiki/Episode_340',
@@ -2772,7 +2772,7 @@ export const CHRONICLE_SOURCES = {
   'cerberus-thriller-bark': {
     339: {
       source: 'https://onepiece.fandom.com/wiki/Episode_339',
-      note: "Threshold entry (Char Box first = Ch 444 / Ep 339). Episode_339 Long Summary: after bumping the embankment in the fog the trio fall into a very deep ditch between the island and the sea, full of skulls and bones, and meet a three-headed dog that Chopper realises must be Cerberus, the guard dog of hell, angered when Chopper notices one head is a fox's; they find a large staircase and hide up a tree in Usopp's Kemuri Boshi smoke, Usopp remarking that it lacks a normal dog's sense of smell. Manga Ch 444: a stammered line that Cerberus exists. Chapter (#169): the last event is chapter 444, at or below the record’s own chapter 444, so no pin.",
+      note: "Threshold entry (Char Box first = Ch 444 / Ep 339). Rewritten for #2338 on what both media show: Chapter_444: the trio run ashore, meet a creature with two dog heads and a fox head, flee up a flight of stairs into a forest and hide in a tree. Cerberus page: at the island's entrance (Qref debut), the fox head angered when Chopper points it out (Qref c444, page 17, ep 339), still patrolling to look for them after they escape. Episode_339 agrees. Left out as episode only: the ditch full of skulls, the guard dog of hell, the smoke star and the poor sense of smell. Chapter (#169): the last event is chapter 444, at or below the record’s own chapter 444, so no pin.",
     },
     341: {
       source: 'https://onepiece.fandom.com/wiki/Episode_341',
@@ -2796,7 +2796,7 @@ export const CHRONICLE_SOURCES = {
   'kumashi': {
     345: {
       source: 'https://onepiece.fandom.com/wiki/Kumashi',
-      note: "Threshold entry. Candidate was 343 (Char Box first = Ch 449 / Ep 343): the manga names him there (Ch 449 p.10, Perona tells Kumashi by name to stop talking), but no source confirms the anime says the name in ep 343 (the swim squad ep 343 recap calls him only a giant stuffed teddy bear zombie), so the episode is rounded up to 345, where the swim squad ep 345 recap names the bear Kumacy as Perona gives him orders about the coffin, and the adapted Ch 451 has Perona call him by name. Kumashi page: ep 343 greeting and scolding for the deep voice; Qref c451 p.6 ep345, Perona orders the coffins to the dance hall and leaves to command the treasure recovery at the Thousand Sunny, and he waves and is berated. Ryuma knocking the trio out: Episode_344. The Risky Brothers are not filed and stay unnamed. Verifier: ep 343 transcript has only a line telling the stuffed bear to stop talking (no name); ep 345 transcript: “Oye, bearsy!” and the Risky Bros bringing the coffin here (Bearsy = Kumashi), so 345 holds. He is first called a zombie at ep 348 (“I didn't think he was a zombie”), so status is unknown at 345 and deceased from 348. Chapter (#169): 451, the last event: Perona orders Kumashi to take the coffin to the dance hall; he waves and is scolded (Kumashi page agrees (chap 451, ep 345)). Raised from 451 to 462: the story names Ryuma, whose record opens at chapter 462.",
+      note: "Threshold entry. Candidate was 343 (Char Box first = Ch 449 / Ep 343): the manga names him there (Ch 449 p.10, Perona tells Kumashi by name to stop talking), but no source confirms the anime says the name in ep 343 (the swim squad ep 343 recap calls him only a giant stuffed teddy bear zombie), so the episode is rounded up to 345, where the swim squad ep 345 recap names the bear Kumacy as Perona gives him orders about the coffin, and the adapted Ch 451 has Perona call him by name. Kumashi page: ep 343 greeting and scolding for the deep voice; Qref c451 p.6 ep345, Perona orders the coffins to the dance hall and leaves to command the treasure recovery at the Thousand Sunny, and he waves and is berated. Ryuma knocking the trio out: Episode_344. The Risky Brothers are not filed and stay unnamed. Verifier: ep 343 transcript has only a line telling the stuffed bear to stop talking (no name); ep 345 transcript: “Oye, bearsy!” and the Risky Bros bringing the coffin here (Bearsy = Kumashi), so 345 holds. He is first called a zombie at ep 348 (“I didn't think he was a zombie”), so status is unknown at 345 and deceased from 348. Chapter (#169): 451, the last event: Perona orders Kumashi to take the coffin to the dance hall; he waves and is scolded (Kumashi page agrees (chap 451, ep 345)). Raised from 451 to 462: the story names Ryuma, whose record opens at chapter 462. Record at chapter 451 since #2338: the orders in the summary, the log and the cards are told there (page 6, episode 345).",
     },
     349: {
       source: 'https://onepiece.fandom.com/wiki/Episode_349',
@@ -2836,7 +2836,7 @@ export const CHRONICLE_SOURCES = {
   'jigoro': {
     346: {
       source: 'https://onepiece.fandom.com/wiki/Episode_346',
-      note: "Threshold entry (Char Box first = Ch 452 / Ep 346). Episode_346 Long Summary: in the room of armoured General Zombies Buhichuck lures Luffy, Franky and Robin into, a scar-covered sabre fighter, Jigoro, cuts down several zombies with 36 Caliber Phoenix, is first taken by Luffy for Zoro, and declares Luffy his enemy; Luffy is then carried off in a casket. Ep 346 transcript: he calls a scar on the back a warrior's shame, though he is full of scars; asked if he is Zoro, the warrior answers “My name is Jigoroh!”. Chapter_452: the warrior introduces himself as Jigoro; the slight distraction lets the General Zombies capture Luffy. General Zombies said by Buhichuck in the same episode. Chapter (#169): the last event is chapter 452, at or below the record’s own chapter 452, so no pin.",
+      note: "Threshold entry (Char Box first = Ch 452 / Ep 346). Episode_346 Long Summary: in the room of armoured General Zombies Buhichuck lures Luffy, Franky and Robin into, a scar-covered sabre fighter, Jigoro, cuts down several zombies with 36 Caliber Phoenix, is first taken by Luffy for Zoro, and declares Luffy his enemy; Luffy is then carried off in a casket. Ep 346 transcript: he calls a scar on the back a warrior's shame, though he is full of scars; asked if he is Zoro, the warrior answers “My name is Jigoroh!”. Chapter_452: the warrior introduces himself as Jigoro; the slight distraction lets the General Zombies capture Luffy. General Zombies said by Buhichuck in the same episode. Chapter (#169): the last event is chapter 452, at or below the record’s own chapter 452, so no pin. That he declares Luffy his enemy is on the episode page only, so the story leaves it out (#2338).",
     },
     363: {
       source: 'https://onepiece.fandom.com/wiki/Episode_363',
@@ -2856,7 +2856,7 @@ export const CHRONICLE_SOURCES = {
   'risky-brothers': {
     370: {
       source: 'https://onepiece.fandom.com/wiki/Episode_370',
-      note: "Threshold entry, moved from the candidate 369. In Ep 369 they are only unnamed strangers searching for Luffy; the line “We are the Risky Brothers!” there is in the next-episode preview, which does not count. Ep 370 transcript: they introduce themselves by that name as members of Lola's Rolling Pirates. Episode_370 Long Summary: the same identification; Lola proposes and is rejected; three years without shadows; Lola has the Risky Brothers bring in shadows; ten-minute power-up, 20 minutes before daylight. Transcript also: the Victim Association in these forests, Moria inside the belly of the Special Zombie, shadows caught by feeding salt to zombies. Chapter_475: the Risky Brothers identify themselves under Captain Lola. Chapter (#169): 476, the last event: the Rolling Pirates push all hundred shadows into Luffy, who rises as Nightmare Luffy (Chapter_476; Risky Brothers Qref chap 476 ep 370).",
+      note: "Threshold entry, moved from the candidate 369. In Ep 369 they are only unnamed strangers searching for Luffy; the line “We are the Risky Brothers!” there is in the next-episode preview, which does not count. Ep 370 transcript: they introduce themselves by that name as members of Lola's Rolling Pirates. Episode_370 Long Summary: the same identification; Lola proposes and is rejected; three years without shadows; Lola has the Risky Brothers bring in shadows; ten-minute power-up, 20 minutes before daylight. Transcript also: the Victim Association in these forests, Moria inside the belly of the Special Zombie, shadows caught by feeding salt to zombies. Chapter_475: the Risky Brothers identify themselves under Captain Lola. Chapter (#169): 476, the last event: the Rolling Pirates push all hundred shadows into Luffy, who rises as Nightmare Luffy (Chapter_476; Risky Brothers Qref chap 476 ep 370). Record at chapter 476 since #2338: Lola, the shadows and the hiding in the forest are told there. The three years are left out after the independent verifier (#2338): the chapter page does not give them.",
     },
     378: {
       source: 'https://onepiece.fandom.com/wiki/Episode_378',
@@ -3202,7 +3202,7 @@ export const CHRONICLE_SOURCES = {
   'megalo': {
     530: {
       source: 'https://onepiece.fandom.com/wiki/Episode_530',
-      note: 'Threshold entry. First seen unnamed in 525 (JP subs: a shark that seems to wear clothes and to thank them for the rescue). Named in 530 by Neptune, JP subs 12:41 (he asks Megalo whether this is the right person, and Luffy recognises the one Surume had caught); 17:26 Megalo is told to carry the humans to the Ryugu Palace and answers with a shark sound. Episode_530 Long Summary: the king, Neptune, arrives on his whale with Megalo. Ch 611: Neptune checks with Megalo, whom the Straw Hats had rescued from the kraken, that these are the right people. The group on screen is Luffy, Nami, Usopp, Brook, Camie and Pappag. Ryugu Kingdom is said in 530 (Pappag calls Fish-Man Island the Ryugu Kingdom). The pet reveal is 531, so the 530 texts do not say whose pet he is, and Shirahoshi is not named: 530 has only 人魚姫 (Pappag), and しらほし is first spoken in 531. No origin is filed: no line says he was born on the island. Chapter (#169): 612, the last event: Megalo carries the group on his back to the Ryugu Palace (Chapter_612: King Neptune leads the way up to the Ryugu Palace on Hoe while the Straw Hats, Camie and Pappag ride Megalo). Raised from 612 to 615: the story names Surume, whose record opens at chapter 615.',
+      note: 'Threshold entry. First seen unnamed in 525 (JP subs: a shark that seems to wear clothes and to thank them for the rescue). Named in 530 by Neptune, JP subs 12:41 (he asks Megalo whether this is the right person; #2338: chapter 611 has Nami recognise him, so the story names nobody); 17:26 Megalo is told to carry the humans to the Ryugu Palace and answers with a shark sound. Episode_530 Long Summary: the king, Neptune, arrives on his whale with Megalo. Ch 611: Neptune checks with Megalo, whom the Straw Hats had rescued from the kraken, that these are the right people. The group on screen is Luffy, Nami, Usopp, Brook, Camie and Pappag. Ryugu Kingdom is said in 530 (Pappag calls Fish-Man Island the Ryugu Kingdom). The pet reveal is 531, so the 530 texts do not say whose pet he is, and Shirahoshi is not named: 530 has only 人魚姫 (Pappag), and しらほし is first spoken in 531. No origin is filed: no line says he was born on the island. Chapter (#169): 612, the last event: Megalo carries the group on his back to the Ryugu Palace (Chapter_612: King Neptune leads the way up to the Ryugu Palace on Hoe while the Straw Hats, Camie and Pappag ride Megalo). Raised from 612 to 615: the story names Surume, whose record opens at chapter 615. His stopping as if to say thank you is left out after the independent verifier (#2338): one medium only.',
     },
     532: {
       source: 'https://onepiece.fandom.com/wiki/Episode_532',
@@ -4070,7 +4070,7 @@ export const CHRONICLE_SOURCES = {
   'shiki': {
     425: {
       source: 'https://onepiece.fandom.com/wiki/Episode_425',
-      note: "Threshold entry. Episode 425 is a canonical Impel Down episode (chapter 530); the Strong World tie-ins are 426 to 429. Transcript 13x425 (topic title matches the wiki title; its closing preview names 426): Fleet Admiral Sengoku hears that Straw Hat Luffy has infiltrated Impel Down, though Kuma was thought to have dealt with him, and wonders why a pirate would sneak in; the prison has held hundreds of thousands without a single escape, so the boy cannot get out alive; then its first and only escapee, twenty years ago, is recalled as the pirate Shiki the Golden Lion. Episode_425 Anime Notes: Shiki's full silhouette, seen while Sengoku explains, is his first time on screen. Shiki page Qref name=mentioned chap=530 ep=425. The silhouette is an anime addition to a canonical scene; see research.md. Chapter (#169): the last event is chapter 530, at or below the record’s own chapter 962, so no pin.",
+      note: "Threshold entry. Episode 425 is a canonical Impel Down episode (chapter 530); the Strong World tie-ins are 426 to 429. Transcript 13x425 (topic title matches the wiki title; its closing preview names 426): Fleet Admiral Sengoku hears that Straw Hat Luffy has infiltrated Impel Down, though Kuma was thought to have dealt with him, and wonders why a pirate would sneak in; the prison has held hundreds of thousands without a single escape, so the boy cannot get out alive; then its first and only escapee, twenty years ago, is recalled as the pirate Shiki the Golden Lion. Episode_425 Anime Notes: Shiki's full silhouette, seen while Sengoku explains, is his first time on screen. Shiki page Qref name=mentioned chap=530 ep=425. The silhouette is an anime addition to a canonical scene; see research.md. Chapter (#169): the last event is chapter 530, at or below the record’s own chapter 962, so no pin. The number of prisoners is told loosely, as thousands (#2334).",
     },
     958: {
       source: 'https://onepiece.fandom.com/wiki/Episode_958',
@@ -4339,7 +4339,7 @@ export const CHRONICLE_SOURCES = {
   'higuma': {
     4: {
       source: 'https://onepiece.fandom.com/wiki/Episode_4',
-      note: 'Threshold entry (#2128). Higuma History, Qref chap=1 ep=4 page=13-18 (bar, smashed bottle, shelf, cowards), page=23-24 and 39 (return, Luffy attacks), page=25-29 and 30-40 (the pirates return, Beckman beats the gang, smoke bomb, the dinghy, Luffy kicked overboard, the sea monster). The bounty of 8,000,000 is his own boast in chapter 1. The Lord of the Coast opens at 504 and is called only a sea monster. Chapter: 1. Verifier (#2150): Italian wording only.',
+      note: 'Threshold entry (#2128). Higuma History, Qref chap=1 ep=4 page=13-18 (bar, smashed bottle, shelf, cowards), page=23-24 and 39 (return, Luffy attacks), page=25-29 and 30-40 (the pirates return, Beckman beats the gang, smoke bomb, the dinghy, Luffy kicked overboard, the sea monster). The bounty of 8,000,000 is his own boast in chapter 1. The Lord of the Coast opens at 504 and is called only a sea monster. Chapter: 1. Verifier (#2150): Italian wording only. #2332: the bottle breaks over Shanks’s head and nothing is poured.',
     },
   },
   'mohji': {
@@ -5863,9 +5863,9 @@ export const CHRONICLE_SOURCES = {
     '1079:1052': WANO_ONE_PER_CENT,
   },
   'camie': {
-    '385:493': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_385',
-      note: 'Chapter 493 and episode 385: the submarine, the sea rabbit, Camie spat out. https://onepiece.fandom.com/wiki/Chapter_493',
+    '386:493': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_386',
+      note: 'Chapters 490–491 and episodes 385–386: the submarine, the sea rabbit, Camie spat out. Episode 385 ends before she gives her name; she does in 386. Chapter 493 is her record’s chapter gate. https://onepiece.fandom.com/wiki/Chapter_490',
     },
     '393:499': {
       source: 'https://onepiece.fandom.com/wiki/Episode_393',

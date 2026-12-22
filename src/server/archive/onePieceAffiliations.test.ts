@@ -33,7 +33,7 @@ const MOVED: Moved[] = [
     'camie',
     529,
     608,
-    'Takoyaki 8, staff; Hatchan’s friend',
+    'Staff at her friend Hatchan’s takoyaki stand',
     'Mermaid Café, Fish-Man Island',
   ],
   // #986: ch 817, where Kin'emon tells whose son he is; ep 768 adapts it.
