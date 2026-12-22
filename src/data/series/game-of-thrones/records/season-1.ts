@@ -109,9 +109,9 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 5,
       name: { it: 'Arya Stark', en: 'Arya Stark' },
-      // The names she hides under. Only the show’s Arya is Lanna, only the
-      // book’s is Cat, a name chapter 252 gives a girl Sam meets and 260 gives
-      // Arya.
+      // The names she hides under. Only the show’s Arya is Lanna, only
+      // the book’s is Cat, the name she takes at chapter 248; a girl Sam meets
+      // uses it at 252, and 260 calls Arya Cat of the Canals.
       shortNames: {
         add: [
           { episode: 10, chapter: 75, name: { it: 'Arry', en: 'Arry' } },

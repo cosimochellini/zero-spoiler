@@ -403,6 +403,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 412,
       revealedAtChapter: 522,
       name: { it: 'Nyon', en: 'Nyon' },
+      // Her real name. Hancock says it of her at 411/517, before the record.
+      shortNames: { add: ['Gloriosa'] },
       summary: {
         it: 'L’anziana dell’isola delle donne, piccola e curva, che legge i giornali del mondo e discute con l’imperatrice senza abbassare gli occhi.',
         en: 'The elder of the island of women, small and bent, who reads the world’s newspapers and argues with the empress without lowering her eyes.',

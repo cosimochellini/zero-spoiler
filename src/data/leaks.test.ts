@@ -1311,6 +1311,14 @@ const SHORT_NAMES: {
     locale: 'en',
   },
   {
+    slug: 'one-piece',
+    said: 'Gloriosa',
+    id: 'nyon',
+    episode: 412,
+    chapter: 522,
+    locale: 'en',
+  },
+  {
     slug: 'game-of-thrones',
     said: 'Darkstar',
     id: 'gerold-dayne',
@@ -1349,10 +1357,11 @@ const SHORT_NAMES: {
 ]
 
 /**
- * Every short name with a gate of its own (#2250): the first episode and
- * chapter pair where both media say it, from the wiki's episode and chapter
- * pages, or a later pair where those leave the first one unsure (Wano, Iron
- * Giant). The books of Game of Thrones have few chapter pages on its wiki, so
+ * Every short name with a gate of its own. One that opens before its record
+ * (#2250) has the first episode and chapter pair where both media say it, from
+ * the wiki's episode and chapter pages, or a later pair where those leave the
+ * first one unsure (Wano, Iron Giant). One that opens after its record (#2286)
+ * has the pair that ties it to the person. The books of Game of Thrones have few chapter pages on its wiki, so
  * their chapters rest on the archive's own sourced texts.
  */
 const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
@@ -1530,6 +1539,13 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   },
   {
     slug: 'one-piece',
+    id: 'brook',
+    episode: 517,
+    chapter: 598,
+    name: { en: 'Soul King', it: 'Soul King' },
+  },
+  {
+    slug: 'one-piece',
     id: 'killer',
     episode: 942,
     chapter: 944,
@@ -1570,6 +1586,7 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
     chapter: 39,
     name: { en: 'Zoldyck', it: 'Zoldick' },
   },
+  // First mention; the tie, 30/284, is pinned in thronesSeason4Dreadfort.test.ts.
   {
     slug: 'game-of-thrones',
     id: 'theon-greyjoy',
@@ -1653,6 +1670,13 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
     episode: 74,
     chapter: 290,
     name: { en: 'Jon Connington', it: 'Jon Connington' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'griff',
+    episode: 74,
+    chapter: 290,
+    name: { en: 'Lord Connington', it: 'lord Connington' },
   },
 ]
 

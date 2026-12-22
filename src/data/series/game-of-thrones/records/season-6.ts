@@ -1842,6 +1842,11 @@ export const season6: ThronesSaga = {
             chapter: 290,
             name: { it: 'Jon Connington', en: 'Jon Connington' },
           },
+          {
+            episode: 74,
+            chapter: 290,
+            name: { it: 'lord Connington', en: 'Lord Connington' },
+          },
         ],
       },
       summary: {
