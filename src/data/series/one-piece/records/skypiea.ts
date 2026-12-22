@@ -312,8 +312,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 280,
       name: { it: 'Genbo', en: 'Genbo' },
       summary: {
-        it: 'Un guerriero shandia grosso il doppio dei suoi compagni, che si carica sulle spalle un bazooka incendiario e lo maneggia come un fucile.',
-        en: 'A Shandia warrior twice the size of his companions, who shoulders an incendiary bazooka and handles it like a rifle.',
+        it: 'Un guerriero shandia grosso il doppio dei suoi compagni, che si carica sulle spalle un bazooka e lo maneggia come un fucile.',
+        en: 'A Shandia warrior twice the size of his companions, who shoulders a bazooka and handles it like a rifle.',
       },
       visual: { art: 'genbo', tint: 'sand' },
     },
@@ -1386,8 +1386,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.genbo,
       role: SHANDIA_WARRIOR,
       log: {
-        it: 'Porta da solo l’arma più pesante della banda. È alla riunione in cui Wiper decide che è il momento di attaccare, e nell’assalto alla terra del cielo apre la strada agli altri fra le nuvole e chiama i compagni per nome per tenerli insieme.',
-        en: 'He carries the heaviest weapon in the band on his own. He is at the meeting where Wyper decides the time has come to attack, and in the raid on the sky land he clears the way for the rest through the clouds and calls the others by name to hold them together.',
+        it: 'Porta da solo l’arma più pesante della banda. È alla riunione in cui i guerrieri decidono che è il momento di attaccare, e parte all’assalto della terra del cielo insieme agli altri.',
+        en: 'He carries the heaviest weapon in the band on his own. He is at the meeting where the warriors decide the time has come to attack, and sets out with the others to raid the sky land.',
       },
       status: [{ episode: 164, value: 'alive' }],
       affiliation: [{ episode: 164, value: SHANDIA }],
