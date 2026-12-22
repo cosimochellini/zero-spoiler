@@ -421,7 +421,7 @@ export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
   // meet, chapter 243 and episode 102.
   'mandai-city': [
     {
-      d: 'M112 22 h0 M60 30 h0 M144 14 h0 M88 16 h0 M40 44 h0 M124 50 h0',
+      d: 'M112 22 h0.01 M60 30 h0.01 M144 14 h0.01 M88 16 h0.01 M40 44 h0.01 M124 50 h0.01',
       role: 'ambient',
     },
     {

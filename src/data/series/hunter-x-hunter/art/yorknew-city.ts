@@ -1251,8 +1251,7 @@ export const YORKNEW_CITY_DRAWINGS = {
     shadow(80, 176, 52),
   ],
   // The airship coming in over the runway, its envelope in tint, with the
-  // terminal and its control tower beside the lights of the runway: episode 41
-  // / chapter 71.
+  // low lit terminal beside the runway and its lights: episode 41 / chapter 71.
   'lingon-airport': [
     { d: 'M126.6 36.6 L152 20 L149 46 M149 66 L151 90 L124.5 77.3' },
     { d: 'M138.3 50 L158 47 L158 64 L138.4 62' },
@@ -1270,13 +1269,13 @@ export const YORKNEW_CITY_DRAWINGS = {
     },
     { d: 'M50 89 L55 104 H86 L92 89 M60 95 H84' },
     {
-      d: 'M4 142 V130 H30 V122 H54 V142 M42 122 V110 M50 122 V110 M37 110 L40 102 H52 L55 110 Z',
+      d: 'M2 142 V120 L8 114 H50 L56 120 V142 M2 120 H56 M14 114 V108 H40 V114',
     },
-    { d: 'M10 136 H26 M34 129 H50', role: 'soft' },
+    { d: 'M8 127 H50 M8 134 H50', role: 'soft' },
     { d: 'M74 142 L42 188 M98 142 L144 188' },
     { d: 'M86 146 V152 M88 158 V166 M91 172 V184', role: 'soft' },
     {
-      d: 'M66 150 h0 M58 162 h0 M49 175 h0 M110 150 h0 M122 162 h0 M136 175 h0 M112 142 H160 M56 142 H72',
+      d: 'M66 150 h0.01 M58 162 h0.01 M49 175 h0.01 M110 150 h0.01 M122 162 h0.01 M136 175 h0.01 M112 142 H160 M56 142 H72',
       role: 'ambient',
     },
   ],

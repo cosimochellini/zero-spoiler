@@ -652,12 +652,12 @@ export const ELECTION_DRAWINGS = {
   ],
 
   // The airfield from outside its fence: an airship leaving, its envelope in
-  // tint, another behind it, the control tower, the terminal and a hangar:
+  // tint, another behind it, a tall block, the terminal and a hangar:
   // Amane and Canary book the airships here, and Killua leaves in one with his
   // sister, episode 142.
   'parasta-airport': [
     {
-      d: 'M-2 92 H40 M150 92 H162 M-4 178 H164 M-2 132 H98 M136 132 H162',
+      d: 'M-2 92 H36 M68 92 H96 M150 92 H162 M-4 178 H164 M-2 132 H98 M136 132 H162',
       role: 'ambient',
     },
     {
@@ -673,13 +673,8 @@ export const ELECTION_DRAWINGS = {
       d: 'M116.8 84.9 L119 90 L128.8 90 L131 84 M-4 104 H92 V128 M-4 98 H96 V104',
     },
     { d: 'M104 78 C107 67.5 131 66 146 76.5 C132.5 88.5 108.5 88.5 104 78 Z' },
-    {
-      d: 'M104 78 Q125 74.2 146 76.5 M50 72 L49 84 M55 72 L56 84',
-      role: 'soft',
-    },
-    {
-      d: 'M44 104.5 L44 84 M60 84 L60 104.5 M39 84 L43 72 L61 72 L65 84 L39 84 M52 72 L52 64',
-    },
+    { d: 'M104 78 Q125 74.2 146 76.5 M41 84 H57 M41 90 H57', role: 'soft' },
+    { d: 'M36 98 V78 H62 V98 M36 78 L42 74 H68 V98 M62 78 L68 74' },
     {
       d: 'M4 112 H16 M22 112 H34 M40 112 H52 M58 112 H70 M76 112 H86 M4 120 H16 M22 120 H34 M40 120 H52 M58 120 H70',
       role: 'soft',
