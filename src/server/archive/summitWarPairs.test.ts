@@ -62,6 +62,20 @@ const FACTS = [
   },
   {
     owner: 'emporio-ivankov',
+    field: 'epithet',
+    shows: 'Miracle Person',
+    episode: 438,
+    chapter: 537,
+  },
+  {
+    owner: 'emporio-ivankov',
+    field: 'affiliation',
+    shows: 'Impel Down level 5.5, ruler',
+    episode: 438,
+    chapter: 537,
+  },
+  {
+    owner: 'emporio-ivankov',
     field: 'origin',
     shows: 'Kamabakka Kingdom',
     episode: 439,
