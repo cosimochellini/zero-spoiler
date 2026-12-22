@@ -463,7 +463,7 @@ const STORIES = [
   },
   {
     owner: 'jesus-burgess',
-    en: 'The whole crew against Whitebeard',
+    en: 'The crew against Whitebeard',
     episode: 485,
     chapter: 576,
   },
@@ -545,7 +545,7 @@ const STORIES = [
   },
   {
     owner: 'catarina-devon',
-    en: 'The whole crew against Whitebeard',
+    en: 'The crew against Whitebeard',
     episode: 485,
     chapter: 576,
   },
@@ -587,7 +587,7 @@ const STORIES = [
   },
   {
     owner: 'avalo-pizarro',
-    en: 'The whole crew against Whitebeard',
+    en: 'The crew against Whitebeard',
     episode: 485,
     chapter: 576,
   },

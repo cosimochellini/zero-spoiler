@@ -570,8 +570,8 @@ export const summitWar: OnePieceSaga = {
       // An ordinary word (Sanji’s Mouton Shot).
       shortNames: { drop: ['Shot'] },
       summary: {
-        it: 'Un pirata chiamato il Beone, uno dei criminali così crudeli che i giornali si rifiutavano di nominarli, ricomparso a Marineford fra i Pirati di Barbanera.',
-        en: 'A pirate called the Heavy Drinker, one of the criminals so cruel the papers refused to mention them, back in sight at Marineford among the Blackbeard Pirates.',
+        it: 'Un pirata chiamato il Beone, uno dei criminali del sesto livello di Impel Down cancellati dalla storia, ricomparso a Marineford fra i Pirati di Barbanera.',
+        en: 'A pirate called the Heavy Drinker, one of the criminals of Impel Down’s sixth level erased from history, back in sight at Marineford among the Blackbeard Pirates.',
       },
       visual: { art: 'vasco-shot', tint: 'orange' },
     },
@@ -582,8 +582,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 576,
       name: { it: 'San Juan Wolf', en: 'San Juan Wolf' },
       summary: {
-        it: 'Un pirata chiamato Nave da Guerra Colossale, il più grande di tutti gli esseri viventi, che spunta da dietro il quartier generale della Marina insieme ai Pirati di Barbanera.',
-        en: 'A pirate called the Colossal Battleship, the biggest of all living things, rising from behind Marine headquarters with the Blackbeard Pirates.',
+        it: 'Un pirata chiamato Nave da Guerra Colossale, grande quanto il quartier generale della Marina, che spunta da dietro l’edificio insieme ai Pirati di Barbanera.',
+        en: 'A pirate called the Colossal Battleship, as big as Marine headquarters, rising from behind it with the Blackbeard Pirates.',
       },
       visual: { art: 'san-juan-wolf', tint: 'sand' },
     },
@@ -1020,8 +1020,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 575,
       name: { it: 'Salomè', en: 'Salome' },
       summary: {
-        it: 'Il serpente gigante dell’imperatrice, un teschio cornuto e incrinato in testa, che le fa da trono e sibila quando lei confessa di essere in pena per Rufy.',
-        en: 'The empress’s giant snake wears a cracked horned skull on her head. She serves as the empress’s throne and hisses when the empress admits she is worried sick about Luffy.',
+        it: 'Il serpente gigante dell’imperatrice, un teschio cornuto e incrinato in testa, che le fa da trono e a cui lei confessa di essere in pena per Rufy.',
+        en: 'The empress’s giant snake wears a cracked horned skull on her head. She serves as the empress’s throne, and the empress admits to her that she is worried sick about Luffy.',
       },
       visual: { art: 'salome', tint: 'azure' },
     },
@@ -2466,8 +2466,8 @@ export const summitWar: OnePieceSaga = {
       chronicle: summitWarChronicles['catarina-devon'],
       role: BLACKBEARD_ROLE,
       log: {
-        it: 'Ivankov la nomina fra i pirati del sesto livello di Impel Down e la chiama la donna più pericolosa del mondo, per crimini che i giornali si sono rifiutati di raccontare. A Marineford compare sul patibolo insieme a Barbanera, presentata come la Cacciatrice della Luna Crescente. Quello che ha fatto per finire laggiù non è scritto da nessuna parte.',
-        en: 'Ivankov names her among the pirates of Impel Down’s sixth level and calls her the most dangerous woman in the world, for crimes the papers refused to print. At Marineford she appears on the scaffold with Blackbeard, announced as the Crescent Moon Hunter. What she did to end up down there is written nowhere at all.',
+        it: 'Ivankov la nomina fra i pirati del sesto livello di Impel Down, criminali così atroci da essere cancellati dalla storia, e la chiama la donna più pericolosa del mondo. A Marineford compare sul patibolo insieme a Barbanera, presentata come la Cacciatrice della Luna Crescente.',
+        en: 'Ivankov names her among the pirates of Impel Down’s sixth level, criminals so atrocious they were erased from history, and calls her the most dangerous woman in the world. At Marineford she appears on the scaffold with Blackbeard, announced as the Crescent Moon Hunter.',
       },
       status: [{ episode: 484, chapter: 576, value: 'alive' }],
       affiliation: [
@@ -2515,8 +2515,8 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships['vasco-shot'],
       role: BLACKBEARD_ROLE,
       log: {
-        it: 'Il suo nome è fra quelli che Ivankov pronuncia parlando del sesto livello di Impel Down, dove finisce chi ha commesso crimini troppo crudeli per i giornali. A Marineford spunta sul patibolo accanto a Barbanera, presentato come il Beone. La sua esistenza era stata cancellata, e adesso è in mezzo alla guerra.',
-        en: 'His name is among those Ivankov gives when he talks about the sixth level of Impel Down, where people end up for crimes too cruel for the papers. At Marineford he turns up on the scaffold beside Blackbeard, announced as the Heavy Drinker. His existence had been erased, and now he stands in the middle of the war.',
+        it: 'Ivankov lo nomina fra i pirati del sesto livello di Impel Down, criminali così atroci da essere cancellati dalla storia, e lo chiama il Beone. A Marineford spunta sul patibolo accanto a Barbanera. Adesso è in mezzo alla guerra.',
+        en: 'Ivankov names him among the pirates of Impel Down’s sixth level, criminals so atrocious they were erased from history, and calls him the Heavy Drinker. At Marineford he turns up on the scaffold beside Blackbeard. Now he stands in the middle of the war.',
       },
       status: [{ episode: 484, chapter: 576, value: 'alive' }],
       affiliation: [
@@ -2543,8 +2543,8 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships['san-juan-wolf'],
       role: BLACKBEARD_ROLE,
       log: {
-        it: 'Lo chiamano il più grande di tutti gli esseri viventi, e a Marineford lo si vede prima ancora di sapere chi è: qualcosa di enorme dietro il quartier generale della Marina. Ivankov lo aveva nominato fra i pirati del sesto livello di Impel Down, la Nave da Guerra Colossale. Adesso arriva insieme ai Pirati di Barbanera, e la Marina lo riconosce subito.',
-        en: 'They call him the biggest of all living things, and at Marineford he is seen before anyone knows who he is: something enormous behind Marine headquarters. Ivankov had named him among the pirates of Impel Down’s sixth level, the Colossal Battleship. Now he arrives with the Blackbeard Pirates, and the Marines know him at once.',
+        it: 'È grande quanto il quartier generale della Marina, e a Marineford lo si vede prima ancora di sapere chi è: qualcosa di enorme dietro l’edificio. Ivankov lo aveva nominato fra i pirati del sesto livello di Impel Down, la Nave da Guerra Colossale. Adesso arriva insieme ai Pirati di Barbanera, e la Marina lo riconosce subito.',
+        en: 'He is as big as Marine headquarters, and at Marineford he is seen before anyone knows who he is: something enormous behind the building. Ivankov had named him among the pirates of Impel Down’s sixth level, the Colossal Battleship. Now he arrives with the Blackbeard Pirates, and the Marines know him at once.',
       },
       status: [{ episode: 484, chapter: 576, value: 'alive' }],
       affiliation: [
