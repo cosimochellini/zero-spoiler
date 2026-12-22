@@ -1,8 +1,10 @@
 ---
 name: issue-implementer
 description:
-  Implement one GitHub issue in an isolated worktree and open a draft PR. Give
-  the issue number, owner decisions and the round's focus.
+  Implement one GitHub issue in an isolated worktree and open a draft PR, or
+  stop at the pushed branch when a story or dated step still needs its verifier.
+  Give the issue number, the branch and the record ids; owner decisions go in
+  the issue.
 tools:
   Read, Glob, Grep, Bash, Edit, Write, Skill, WebFetch, WebSearch,
   mcp__claude_ai_Firecrawl__firecrawl_scrape,

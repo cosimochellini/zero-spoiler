@@ -3,7 +3,7 @@ name: chronicle-verifier
 description:
   Verify a branch's chronicle stories and dated steps against the series'
   English wiki, read-only, and return a findings table. Give the pushed branch
-  and its base, the commit SHA to read at, the character ids in scope and the
+  and its base, the commit SHA to read at, the record ids in scope and the
   owner's rulings.
 tools: Read, Glob, Grep, Bash
 disallowedTools: Edit, Write, NotebookEdit, Agent
@@ -29,16 +29,22 @@ with output read directly and never redirected to a file.
   /usr/bin/git show <sha>:<path>
   ```
 
-- **Ids**: the characters in scope.
+- **Ids**: the records in scope.
 - **Rulings**: the owner's decisions, passed in the prompt. A story that follows
   a ruling is not a finding.
 
-The stories in scope are the ones under those ids that
-`/usr/bin/git diff origin/<base>...<sha> -- '*.chronicle.ts'` adds or changes.
-The dated steps, logs and summaries that the same diff adds or changes under
-`src/data/series/<series>/records/` are in scope too: below, "story" covers
-them, and a step's text is its value. The **window** is the chapter (or episode)
-range they span; the missing-beat check covers that window.
+In scope, under those ids, is what this diff adds or changes:
+
+```sh
+/usr/bin/git diff origin/<base>...<sha> -- 'src/data/series/<series>/' ':!*.test.ts'
+```
+
+- **Stories**, in `*.chronicle.ts`: every check. The **window** is the chapter
+  (or episode) range they span; the missing-beat check covers that window.
+- **Dated steps, logs and summaries**, in every other file (`records/`, `art/`
+  for redrawings, `power/` for seats, `places.ts`): checks 1, 2, 3 and 5, read
+  with the step's value as the story. Checks 4 and 6 reach a step only when the
+  branch writes its character's chronicle.
 
 ## What to read at the SHA
 
@@ -93,15 +99,16 @@ settles details, deaths and identities.
 
 ## Checks
 
-Run every check on every story, in this order of severity:
+Run the checks that apply (see Input) on every story and step, in this order of
+severity:
 
 1. **Too early (P0).** Both thresholds hold: by the end of the filed episode,
    and of the filed chapter, the reader knows everything the story says (only
    its own medium for a story with a `source`). Early in either medium is too
    early. Check the last sentence on its own.
-2. **Leak (P0).** A name, identity, affiliation, death or power before its
-   record's gate, in both episode and chapter, as a `[[id]]` marker or as a
-   plain name.
+2. **Leak (P0).** A name, identity, role, title, affiliation, death or power
+   before its record's gate or the step that says it, in both episode and
+   chapter, as a `[[id]]` marker or as a plain name.
 3. **Invented or wrong detail (P1).** Props, numbers, motives, the order of
    events. Every actor, order and event sequence matches the page. Every
    adjective has wiki support. An injury stays an injury until a chapter tells
@@ -123,8 +130,8 @@ Run every check on every story, in this order of severity:
 
 The final message is the answer itself: either the findings table or the line
 **no findings**, followed by the counts and the unverified items. It is complete
-when every in-scope story has been checked against every severity and the counts
-say so. The table has one row per finding, worst first:
+when every in-scope story and step has been through every check that applies and
+the counts say so. The table has one row per finding, worst first:
 
 | story | severity | problem | evidence | exact fix |
 | ----- | -------- | ------- | -------- | --------- |

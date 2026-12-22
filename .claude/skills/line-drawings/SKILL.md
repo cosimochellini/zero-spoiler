@@ -163,7 +163,8 @@ B may ship when the pull request says it is a B, and review rates it P3 at most
 
 A redrawing is a later stage of a record's drawing. It is a whole drawing,
 `{ episode, chapter, value }`, filed in the series' `REDRAWINGS` (One Piece
-spreads its sagas' timelines into it; see its file).
+spreads its sagas' timelines into it; see its file). It is a dated step, so its
+PR opens through the pipeline in `filing-records`, section "Chronicles".
 
 **When the drawing changes.** Each of these is a stage, and each is required:
 
