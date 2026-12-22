@@ -89,6 +89,19 @@ describe.each(LOCALES)('Wano verified revelations in %s', (locale) => {
     }
   })
 
+  it('gives the reason for Oden’s dance only once Shinobu has told it', () => {
+    for (const [before, at] of [
+      [ep(972), ep(973)],
+      [ch(972), ch(973)],
+    ] as const) {
+      expect(pair('kurozumi-orochi', 'kozuki-oden', before)).toBeUndefined()
+      expect(pair('kurozumi-orochi', 'kozuki-oden', at)?.type).toBe(
+        locale === 'en' ? 'Heir he supplants' : 'Erede che spodesta',
+      )
+      expect(pair('kozuki-oden', 'kurozumi-orochi', before)).toBeUndefined()
+    }
+  })
+
   it('reveals Denjiro’s final confrontation with Orochi at the reached event', () => {
     for (const [before, at] of [
       [ep(1074), ep(1075)],

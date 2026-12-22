@@ -1930,6 +1930,17 @@ export const wanoRelationships = {
       value: [
         links.orochiKaido,
         links.orochiKomu,
+        links.orochiHig,
+        links.orochiSemi,
+      ],
+    },
+    // Why Oden dances is told in episode 973 and chapter 971.
+    {
+      episode: 973,
+      chapter: 973,
+      value: [
+        links.orochiKaido,
+        links.orochiKomu,
         links.orochiOden,
         links.orochiHig,
         links.orochiSemi,
