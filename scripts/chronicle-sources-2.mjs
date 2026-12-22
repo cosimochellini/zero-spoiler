@@ -56,6 +56,31 @@ const SUMMIT_WAR_CREW_ON_WHITEBEARD = {
   note: 'Chapter 576 and episode 485 (Chapter_576, Episode_485): Whitebeard nearly kills Teach, the crew attacks him with pistols and blades, he dies standing (his deceased step, 485/576); Burgess, Devon, Pizarro, Laffitte and Shiryu are in Episode_485’s cast (Burgess page Qref chap=576 ep=485; Devon page Qref chap=576 ep=484 ep2=485; Pizarro page Qref chap=576 ep=485). Filed at chapter 577, a chapter late, because Devon’s and Pizarro’s records open there. Added after the independent verifier (#2131). Laffitte’s and Shiryu’s own 485/576 stories tell their side of the same attack under other titles. A shared story (#1999) filed under Jesus Burgess, Catarina Devon and Avalo Pizarro, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_577',
 }
 
+export const THRILLER_BARK_COFFIN = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_451',
+  note: 'Chapters 450–451 and episode 344 (Chapter_450: Nami confronts the doctor, the samurai’s blow takes effect a few steps on; Chapter_451: squirrels carry them away in coffins; Episode_344: trapped in a coffin and ferried out). The doctor and the samurai stay unnamed: their records open at chapters 452 and 462. One coffin on television, one each in the manga, so the text puts each of them in one and does not say whether they share it. Captured step at the same pair, shared by three (#2312).',
+}
+
+export const THRILLER_BARK_OUT_OF_THE_COFFIN = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_345',
+  note: 'Chapter 451 and episode 345 (Chapter_451, Episode_345): the squirrels trip, the three are free, zombie animals surround them, and the penguin zombie saves Nami with Sanji’s chivalry. In the manga Chopper frees the other two; on television all three spill out, so the texts say neither. Alive step at the same pair (#2312).',
+}
+
+export const THRILLER_BARK_LUFFY_IN_THE_ARMOR = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_452',
+  note: 'Chapter 452 and episode 346 (Chapter_452, Episode_346): Luffy in armour, the General Zombies, the one with Zoro’s attack, the coffin sent to another part of the castle, the spider monkey zombie in Franky’s and Robin’s way. He stays unnamed: his record opens at 349/456. Captured step at the same pair (#2312).',
+}
+
+export const THRILLER_BARK_ONE_AT_A_TIME = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_453',
+  note: 'Chapter 453 and episode 347 (Chapter_453, Episode_347): the spider monkey zombie tells Franky and Robin that Luffy, Zoro and Sanji are captured, and Franky breaks the bridge. Sanji is gone in 450/344 and Zoro in 451/345; episode 346 shows both held, which chapter 452 does not, so the captured step waits for this pair (#2312).',
+}
+
+export const THRILLER_BARK_AWAKE = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_458',
+  note: 'Chapter 458 and episode 353 (Chapter_458, Episode_353): the ship is looted, the three sit unconscious in the dining room, and Usopp’s shout about a beautiful swordswoman with a lot of meat wakes them. Franky’s attempts to wake them are in the chapter page only and are left out. Alive step at the same pair, shared by three (#2312).',
+}
+
 export const NAMI_TAKEN_BY_ABSALOM = {
   source: 'https://onepiece.fandom.com/wiki/Chapter_457',
   note: 'Chapter 457 and episode 351 (Chapter_457, Episode_351): Moria puts Luffy’s shadow in the giant, the three are found out and run, Absalom burns Usopp and Chopper and disappears with Nami before Usopp’s attack. The giant stays unnamed: his record opens at 358/472. Captured step at the same pair (#2294).',
