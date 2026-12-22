@@ -56,8 +56,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 802,
       name: { it: 'Zo', en: 'Zou' },
       summary: {
-        it: 'Un elefante alto un chilometro che cammina sul mare da mille anni, con una foresta e una città fortificata in cima alla schiena.',
-        en: 'A mile-high elephant that has walked the sea for a thousand years, a forest and a walled city riding on its back.',
+        it: 'Un elefante gigantesco che cammina sul mare da mille anni, con un’intera isola sulla schiena.',
+        en: 'A colossal elephant that has walked the sea for a thousand years, with a whole island on its back.',
       },
       visual: { art: 'zou-arc', tint: 'green' },
     },
@@ -156,8 +156,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 825,
       name: { it: 'Whole Cake Island', en: 'Whole Cake Island' },
       summary: {
-        it: 'Un’isola di Totto Land fatta di dolci, con torte glassate lungo la riva e un castello a piani sopra una torta, dove regna un Imperatore.',
-        en: 'An island of Totto Land built out of sweets, frosted cakes along its shore and a tiered cake with a castle on top, ruled by an Emperor.',
+        it: 'Un’isola fatta di dolci, con torte glassate lungo la riva e un castello a piani sopra una torta, dove regna un Imperatore.',
+        en: 'An island built out of sweets, frosted cakes along its shore and a tiered cake with a castle on top, ruled by an Emperor.',
       },
       visual: { art: 'whole-cake-island-arc', tint: 'pink' },
     },
@@ -238,8 +238,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 834,
       name: { it: 'Charlotte Perospero', en: 'Charlotte Perospero' },
       summary: {
-        it: 'Il primogenito di Big Mom, ministro delle caramelle, che strascica le parole e alza muri di zucchero leccando un bastone a spirale.',
-        en: 'Big Mom’s eldest son, minister of candy, who drawls his words and raises walls of sugar by licking a spiral cane.',
+        it: 'Il primogenito di Big Mom, ministro delle caramelle, che strascica le parole, lecca un bastone a spirale e costruisce con le caramelle.',
+        en: 'Big Mom’s eldest son, minister of candy, who drawls his words, licks a spiral cane and builds things out of candy.',
       },
       visual: { art: 'charlotte-perospero', tint: 'pink' },
     },
@@ -386,8 +386,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 854,
       name: { it: 'Charlotte Smoothie', en: 'Charlotte Smoothie' },
       summary: {
-        it: 'Una Sweet Commander altissima di Totto Land, che strizza fino all’ultima goccia un sottoposto che la implora di avere pietà.',
-        en: 'A very tall Sweet Commander of Totto Land, who wrings a subordinate dry while he begs her for mercy.',
+        it: 'Una Sweet Commander altissima di Totto Land, che strizza fino all’ultima goccia una donna che la implora di avere pietà.',
+        en: 'A very tall Sweet Commander of Totto Land, who wrings a woman dry while she begs her for mercy.',
       },
       visual: { art: 'charlotte-smoothie', tint: 'acid' },
     },
@@ -709,8 +709,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 827,
       name: { it: 'Cacao Island', en: 'Cacao Island' },
       summary: {
-        it: 'Un’isola di Totto Land governata dal ministro del cioccolato, con una città di cioccolato fino ai tavoli, dove la legge vieta di mangiare le tegole.',
-        en: 'An island of Totto Land run by the minister of chocolate, whose town is chocolate down to the tables and where the law forbids eating the roof tiles.',
+        it: 'Un’isola di Totto Land con una città di cioccolato fino ai tavoli, dove la legge vieta di mangiare le tegole.',
+        en: 'An island of Totto Land whose town is chocolate down to the tables and where the law forbids eating the roof tiles.',
       },
       visual: { art: 'cacao-island', tint: 'wine' },
     },
@@ -976,8 +976,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Mink of the Mokomo Dukedom',
       },
       log: {
-        it: 'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando le Guardie attaccano Rufy, che è entrato nella loro foresta, le ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese si chiama Ducato di Mokomo, che esiste da secoli e che mezzo mese fa era ancora pieno di gente felice, poi offre a Rufy un passaggio sulla sua cavalcatura.',
-        en: 'She tells the new arrivals the way to the Rightflank Forest and rides off on Warney. When the Guardians attack Luffy for entering their forest, she stops them: their job is to throw invaders out, and she promises to take him away. She says the country is the Mokomo Dukedom, centuries old, and that half a month ago it was still full of happy faces, then offers Luffy a ride on her mount.',
+        it: 'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando le Guardie attaccano Rufy, che è entrato nella loro foresta, le ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese si chiama Ducato di Mokomo e che è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
+        en: 'She tells the new arrivals the way to the Rightflank Forest and rides off on Warney. When the Guardians attack Luffy for entering their forest, she stops them: their job is to throw invaders out, and she promises to take him away. She says the country is the Mokomo Dukedom and that it has been laid waste, then offers Luffy a ride on her mount.',
       },
       // Seen unnamed at 753, named at 754; she is first shown as one of the
       // duke's musketeers at 758.
@@ -1325,8 +1325,8 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Regna su un arcipelago di isole di zucchero e su una famiglia sterminata di figli, e i suoi capricci decidono il tempo che fa. Quando le viene voglia di un dolce che non ha, perde la testa e travolge tutto finché non glielo portano.',
-        en: 'She rules an archipelago of sugar islands and an enormous family of children, and her whims decide the weather. When she wants a sweet she does not have, she loses her head and flattens whatever is in the way until it is brought to her.',
+        it: 'Regna su un arcipelago di isole di zucchero e su una famiglia sterminata di figli, e a tre giorni dal Tea Party vuole sapere a che punto è la torta nuziale. I suoi sottoposti le procurano gli ingredienti uccidendo chi li custodisce.',
+        en: 'She rules an archipelago of sugar islands and an enormous family of children, and three days before the Tea Party she wants to know how the wedding cake is coming along. Her subordinates get her the ingredients by killing whoever guards them.',
       },
       status: [
         { episode: 786, value: 'alive' },
@@ -1371,8 +1371,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-perospero'],
       role: { it: 'Ministro delle caramelle', en: 'Minister of candy' },
       log: {
-        it: 'È il figlio più grande della famiglia e si comporta come tale, con il cilindro in testa e un modo di parlare che allunga l’ultima sillaba di ogni frase. Governa l’isola delle caramelle e trasforma in zucchero tutto quello che lecca, muri, scale e trappole comprese. Accoglie gli ospiti con una cortesia esagerata e li conta uno per uno.',
-        en: 'He is the eldest child of the house and behaves like it, a top hat above and a drawl that stretches the last syllable of every sentence. He governs the candy island and turns whatever he licks into sugar, walls and stairs and traps included. He welcomes guests with exaggerated courtesy and counts them one by one.',
+        it: 'È il figlio più grande della famiglia e si comporta come tale, con il cilindro in testa e un modo di parlare che allunga l’ultima sillaba di ogni frase. Governa l’isola delle caramelle e trasforma in caramella quello che vuole: con le caramelle ha costruito un laboratorio intero.',
+        en: 'He is the eldest child of the house and behaves like it, a top hat above and a drawl that stretches the last syllable of every sentence. He governs the candy island and turns what he likes into candy: he has built an entire laboratory out of it.',
       },
       status: [{ episode: 795, value: 'alive' }],
       affiliation: [
@@ -1733,8 +1733,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-smoothie'],
       role: SWEET_COMMANDER_ROLE,
       log: {
-        it: 'È una delle tre Sweet Commander, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Un sottoposto la implora di avere pietà, e lei lo strizza finché non resta più niente. Fino al tea party non ha niente da fare, così si offre di sorvegliare lei i Poneglyph. Brook la descrive come una bella donna dalle gambe lunghe.',
-        en: 'She is one of the three Sweet Commanders, the minister of juice and the 14th daughter of the Charlotte family. A subordinate begs her for mercy, and she wrings him until nothing is left. She has nothing to do until the tea party, so she offers to guard the Poneglyphs herself. Brook describes her as a beautiful woman with long legs.',
+        it: 'È una delle tre Sweet Commander, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Una donna la implora di avere pietà, e lei la strizza finché non resta più niente. Fino al tea party non ha niente da fare, così si offre di sorvegliare lei i Poneglyph.',
+        en: 'She is one of the three Sweet Commanders, the minister of juice and the 14th daughter of the Charlotte family. A woman begs her for mercy, and she wrings her until nothing is left. She has nothing to do until the tea party, so she offers to guard the Poneglyphs herself.',
       },
       status: [{ episode: 812, value: 'alive' }],
       affiliation: [
@@ -2584,8 +2584,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.prometheus,
       role: { it: 'Homie sole di Big Mom', en: 'Big Mom’s sun homie' },
       log: {
-        it: 'È un sole vivo, una palla di fuoco con un volto, una delle cose a cui Big Mom ha dato voce, e non risponde a nessun altro. Quando uno dei suoi Sweet Commander fu sconfitto, si racconta, la sua tempesta affondò in pochi istanti le navi nemiche, con la nuvola del tuono Zeus sulla mano sinistra e lui sulla destra. Durante la sua furia in città la supplica di fermarsi insieme agli altri, avvertendola che potrebbe buttare giù perfino il castello.',
-        en: 'He is a living sun, a ball of fire with a face, one of the things Big Mom has given a voice to, and he answers to nobody else. When a Sweet Commander of hers was beaten, the story goes, her storm sank the enemy’s ships in moments, with Zeus the thundercloud on her left hand and him on her right. During her rampage through the city he begs her to stop along with the others, warning that she could bring down even the castle.',
+        it: 'È un sole vivo, una palla di fuoco con un volto, una delle cose a cui Big Mom ha dato voce, e non risponde a nessun altro. Quando uno dei suoi Sweet Commander fu sconfitto, si racconta, la sua tempesta affondò in pochi istanti le navi nemiche, con la nuvola del tuono Zeus sulla mano sinistra e lui sulla destra. Quando lei travolge la città in preda alla furia, lui la supplica di fermarsi.',
+        en: 'He is a living sun, a ball of fire with a face, one of the things Big Mom has given a voice to, and he answers to nobody else. When a Sweet Commander of hers was beaten, the story goes, her storm sank the enemy’s ships in moments, with Zeus the thundercloud on her left hand and him on her right. During her rampage through the city he begs her to stop.',
       },
       status: [
         { episode: 806, value: 'alive' },
@@ -2607,8 +2607,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.napoleon,
       role: { it: 'Homie bicorno di Big Mom', en: 'Big Mom’s bicorne homie' },
       log: {
-        it: 'È il bicorno rosa che Big Mom porta in testa, un cappello con occhi e bocca, e parla come tutti gli altri suoi homie. Durante la sua furia in città la supplicava insieme agli altri, avvertendola che quella città era nei guai. Quando nella Stanza del Tesoro lei affronta un intruso, lo chiama per nome insieme alla sua nuvola e al suo sole, e lui risponde subito: “Sì, mamma.”',
-        en: 'He is the pink bicorne Big Mom wears on her head, a hat with eyes and a mouth, and he talks like the rest of her homies. During her rampage through the city he pleaded with her along with the others, warning that the town was in trouble. When she faces an intruder in the Room of Treasure she calls him by name alongside her thundercloud and her sun, and he answers at once: “Yes, Mama.”',
+        it: 'È il bicorno rosa che Big Mom porta in testa, un cappello con occhi e bocca, e parla come tutti gli altri suoi homie. Quando nella Stanza del Tesoro lei affronta un intruso, lo chiama per nome insieme alla sua nuvola e al suo sole, e lui risponde subito: “Sì, mamma.”',
+        en: 'He is the pink bicorne Big Mom wears on her head, a hat with eyes and a mouth, and he talks like the rest of her homies. When she faces an intruder in the Room of Treasure she calls him by name alongside her thundercloud and her sun, and he answers at once: “Yes, Mama.”',
       },
       status: [
         { episode: 816, value: 'alive' },

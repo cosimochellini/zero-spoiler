@@ -7,6 +7,10 @@ import {
   opRelationshipsPage as relationshipsPage,
   withoutDrawings,
 } from '~/test/archive'
+import { ONE_PIECE_LOADED } from '~/test/series'
+
+import { relationshipsPage as filedRelationshipsPage } from './pages.server'
+import { pageReader } from './reader.server'
 
 const ep = (episode: number): Bookmark => ({ mode: 'episode', episode })
 const ch = (chapter: number): Bookmark => ({ mode: 'chapter', chapter })
@@ -196,6 +200,41 @@ describe.each(LOCALES)('Whole Cake Island verified events in %s', (locale) => {
         'sabo',
       ])
       expect(pair('im', 'dorry', before)).toBeUndefined()
+    }
+  })
+
+  // #2347: the two homies were filed with attacks told after their records.
+  it('tells how Big Mom uses Prometheus and Napoleon only once she does', () => {
+    for (const [homie, before, at, words] of [
+      ['prometheus', ep(822), ep(823), /hurls|scaglia/u],
+      ['prometheus', ch(854), ch(855), /hurls|scaglia/u],
+      ['napoleon', ep(843), ep(844), /sword|spada/u],
+      ['napoleon', ch(872), ch(873), /sword|spada/u],
+    ] as const) {
+      expect(pair(homie, 'charlotte-linlin', before)?.summary).not.toMatch(
+        words,
+      )
+      expect(pair(homie, 'charlotte-linlin', at)?.summary).toMatch(words)
+    }
+  })
+
+  it('shows Napoleon’s mistress to a reader with no bookmark, and Brook later', () => {
+    const visitor = pageReader(ONE_PIECE_LOADED.archive, null, {
+      id: 'napoleon',
+      locale,
+    })
+    expect(
+      filedRelationshipsPage('napoleon', visitor).map(
+        ({ person }) => person.id,
+      ),
+    ).toStrictEqual(['charlotte-linlin'])
+
+    for (const [before, at] of [
+      [ep(817), ep(818)],
+      [ch(853), ch(854)],
+    ] as const) {
+      expect(pair('napoleon', 'brook', before)).toBeUndefined()
+      expect(pair('napoleon', 'brook', at)).toBeDefined()
     }
   })
 
