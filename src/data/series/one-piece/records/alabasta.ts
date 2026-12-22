@@ -821,8 +821,8 @@ export const alabasta: OnePieceSaga = {
         en: 'Whale of Reverse Mountain',
       },
       log: {
-        it: 'Sta ferma davanti alla Reverse Mountain e sbatte la testa contro la scogliera, lanciando un richiamo a cui nessuno risponde. È grande quanto un’isola e ha la fronte coperta di cicatrici. Il vecchio che vive dentro di lei dice che aspetta da cinquant’anni un gruppo di pirati.',
-        en: 'He holds station in front of Reverse Mountain, beating his head against the cliff and calling out to nobody who answers. He is the size of an island and his forehead is covered in scars. The old man who lives inside him says he has been waiting fifty years for a group of pirates.',
+        it: 'Sta ferma davanti alla Reverse Mountain e sbatte la testa contro la scogliera, lanciando un richiamo a cui nessuno risponde. È grande quanto un’isola e ha la fronte coperta di cicatrici. Il vecchio che vive dentro di lei dice che la balena aspetta da cinquant’anni un gruppo di pirati.',
+        en: 'He holds station in front of Reverse Mountain, beating his head against the cliff and calling out to nobody who answers. He is the size of an island and his forehead is covered in scars. The old man who lives inside him says the whale has been waiting fifty years for a group of pirates.',
       },
       status: [{ episode: 62, value: 'alive' }],
       affiliation: [
@@ -1393,8 +1393,8 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships.kureha,
       role: { it: 'Dottoressa di Drum', en: 'Doctor of Drum' },
       log: {
-        it: 'Ha centotrentanove anni, li dichiara a voce alta e ne va fiera. Vive nel castello in cima alla vetta, è l’unico medico rimasto sull’isola e scende in paese solo quando le va. Per aver curato un bambino in una taverna si fa dare provviste e metà dei soldi del locale, poi fa uno sconto dell’uno per cento quando lui la ringrazia.',
-        en: 'She is a hundred and thirty-nine, says so out loud and is proud of it. She lives in the castle at the top of the peak, she is the only doctor left on the island, and she comes down to the town only when she feels like it. For treating a boy in a tavern she charges supplies and half the place’s money, then takes one per cent off when he thanks her.',
+        it: 'Ha centotrentanove anni, li dichiara a voce alta e ne va fiera. Vive nel castello in cima alla vetta, è l’unico medico rimasto sull’isola e scende in paese solo quando le va. Per aver curato un bambino in una taverna chiede metà dei soldi del locale.',
+        en: 'She is a hundred and thirty-nine, says so out loud and is proud of it. She lives in the castle at the top of the peak, she is the only doctor left on the island, and she comes down to the town only when she feels like it. For treating a boy in a tavern she asks for half the place’s money.',
       },
       status: [{ episode: 82, value: 'alive' }],
       affiliation: [

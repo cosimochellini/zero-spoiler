@@ -1014,8 +1014,8 @@ const retained = {
     character: 'hiluluk',
     type: { en: 'Adoptive father', it: 'Padre adottivo' },
     summary: {
-      en: 'Hiluluk takes Chopper in, gives him a name and inspires his wish to become a doctor.',
-      it: 'Hirurukù accoglie Chopper, gli dà un nome e ispira il suo desiderio di diventare medico.',
+      en: 'Hiluluk takes Chopper in, gives him a name and keeps him by his side.',
+      it: 'Hirurukù accoglie Chopper, gli dà un nome e lo tiene con sé.',
     },
   },
   chopperHilulukLate: {
