@@ -927,14 +927,15 @@ export const dressrosaChronicles = {
     LEFT_NO_SWORDS,
     {
       episode: 667,
+      chapter: 735,
       value: {
         title: {
-          it: 'Li guardava da sempre',
+          it: 'La osservava da tempo',
           en: 'She was watching all along',
         },
         body: {
-          it: 'Wicca guida [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] fino all’altopiano del palazzo reale, uno degli accessi alla fabbrica, dove [[viola|Violet]] li aspetta per farli entrare. Violet ammette di essere stata una subordinata di [[donquixote-doflamingo|Do Flamingo]], e Wicca, sbucando dal suo nascondiglio, assicura che fingeva soltanto di obbedirgli. Violet la chiama per nome: con il suo potere ha osservato tutto quello che il piccolo popolo e il soldatino con una gamba sola stavano preparando, il piano per distruggere gli impianti, abbattere la famiglia e riprendersi Dressrosa per [[riku-doldo-iii|re Riku]]. Poi la ringrazia di aver creduto in suo padre, e Wicca scoppia a piangere.',
-          en: 'Wicca guides [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] to the plateau of the royal palace, one of the ways into the factory, where [[viola|Violet]] is waiting to take them inside. Violet admits she was one of [[donquixote-doflamingo|Doflamingo]]’s subordinates, and Wicca, peeking out of her hiding place, insists she was only pretending to obey him. Violet knows her by name: with her power she has watched everything the little people and the one-legged soldier were preparing, the plan to wreck the facilities, bring down the family and take Dressrosa back for [[riku-doldo-iii|King Riku]]. Then she thanks Wicca for believing in her father, and Wicca bursts into tears.',
+          it: 'Wicca guida [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] all’altopiano del palazzo reale, uno degli ingressi alla fabbrica, dove [[viola|Violet]] li aspetta per farli entrare. Wicca fa capolino dal travestimento di Zoro, e Violet la riconosce: con il suo potere l’ha osservata per tutto questo tempo, e sa che il piccolo popolo lavora insieme al soldato con una gamba sola. Wicca scoppia in lacrime, e Violet la ringrazia per aver creduto in suo padre.',
+          en: 'Wicca guides [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] to the plateau of the royal palace, one of the ways into the factory, where [[viola|Violet]] is waiting to take them inside. Wicca peeks out of Zoro’s disguise, and Violet knows her: with her power she has been watching her all this time, and she knows the little people are working with the one-legged soldier. Wicca bursts into tears, and Violet thanks her for believing in her father.',
         },
       },
     },
@@ -1183,7 +1184,7 @@ export const dressrosaChronicles = {
       },
     },
     {
-      episode: 625,
+      episode: 623,
       chapter: 697,
       value: {
         title: { it: 'Il prezzo di Caesar', en: 'The price of Caesar' },
@@ -1538,8 +1539,8 @@ export const dressrosaChronicles = {
   ],
   'diamante': [
     {
-      episode: 633,
-      chapter: 709,
+      episode: 632,
+      chapter: 702,
       value: {
         title: { it: 'L’eroe del colosseo', en: 'The colosseum’s hero' },
         body: {
@@ -1657,8 +1658,8 @@ export const dressrosaChronicles = {
   ],
   'trebol': [
     {
-      episode: 632,
-      chapter: 708,
+      episode: 629,
+      chapter: 700,
       value: {
         title: { it: 'Dal soffitto', en: 'From the ceiling' },
         body: {

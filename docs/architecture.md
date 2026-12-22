@@ -1168,7 +1168,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Chronicle stories         | 1875, for 353 characters                                |
 | Dated timelines           | 2926                                                    |
 | Affiliation steps         | 842                                                     |
-| Status steps              | 880                                                     |
+| Status steps              | 879                                                     |
 | Origins that link a place | 124                                                     |
 | Later visits to places    | 13                                                      |
 
