@@ -2865,8 +2865,11 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       epithet: [
+        // The rebels hail him by it after the Reverie: chapter 1054 (p. 18-19),
+        // episode 1081.
         {
-          episode: 663,
+          episode: 1081,
+          chapter: 1054,
           value: { it: 'Imperatore delle Fiamme', en: 'Flame Emperor' },
         },
       ],

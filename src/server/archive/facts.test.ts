@@ -520,6 +520,30 @@ describe('the facts a bookmark reaches', () => {
     },
   )
 
+  // #2295: each opened before its medium said it.
+  it.each([
+    ['sabo', { mode: 'episode', episode: 1080 }, undefined],
+    ['sabo', { mode: 'episode', episode: 1081 }, 'Flame Emperor'],
+    ['sabo', { mode: 'chapter', chapter: 1053 }, undefined],
+    ['sabo', { mode: 'chapter', chapter: 1054 }, 'Flame Emperor'],
+    ['kiku', { mode: 'episode', episode: 935 }, undefined],
+    ['kiku', { mode: 'episode', episode: 936 }, 'Kikunojo'],
+    ['kiku', { mode: 'episode', episode: 947 }, 'Kikunojo'],
+    [
+      'kiku',
+      { mode: 'episode', episode: 948 },
+      'Kikunojo of the Lingering Snow',
+    ],
+    ['kiku', { mode: 'chapter', chapter: 947 }, undefined],
+    [
+      'kiku',
+      { mode: 'chapter', chapter: 948 },
+      'Kikunojo of the Lingering Snow',
+    ],
+  ] as const)('gives %s at %j the epithet %s', (id, bookmark, epithet) => {
+    expect(factsOf(onFile(id), readerFor(bookmark, 'en')).epithet).toBe(epithet)
+  })
+
   it('answers in the reader’s locale', () => {
     expect(factsOf(LUFFY, ep(45, 'it'))).toMatchObject({
       epithet: 'Cappello di Paglia',
