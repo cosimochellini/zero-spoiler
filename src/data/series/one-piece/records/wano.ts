@@ -30,6 +30,10 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 890,
       revealedAtChapter: 909,
       name: { it: 'Saga del Paese di Wano', en: 'Wano Country Saga' },
+      // The country, named as the samurai Ryuma’s home.
+      shortNames: {
+        add: [{ episode: 345, chapter: 462, name: { it: 'Wano', en: 'Wano' } }],
+      },
       summary: {
         it: 'Un paese chiuso al resto del mondo, con le sue regole, i suoi spadaccini e i suoi conti in sospeso.',
         en: 'A country closed to the rest of the world, with its own rules, its own swordsmen and its own unsettled debts.',
@@ -94,6 +98,16 @@ export const wano: OnePieceSaga = {
       revealedAtEpisode: 910,
       revealedAtChapter: 920,
       name: { it: 'Ashura Doji', en: 'Ashura Doji' },
+      // The thief Holdem takes Luffy to work for.
+      shortNames: {
+        add: [
+          {
+            episode: 904,
+            chapter: 916,
+            name: { it: 'Shutenmaru', en: 'Shutenmaru' },
+          },
+        ],
+      },
       summary: {
         it: 'L’uomo più pericoloso di Kuri ai tempi in cui la regione era una terra senza legge, capo dei suoi furfanti finché il figlio esiliato dello shogun non lo sconfisse.',
         en: 'The most dangerous man in Kuri back when the region was a lawless land, leader of its ruffians until the shogun’s exiled son beat him.',

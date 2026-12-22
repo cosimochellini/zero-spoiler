@@ -148,6 +148,12 @@ export const greedIsland: HunterSaga = {
       revealedAtEpisode: 65,
       revealedAtChapter: 144,
       name: { it: 'Gensul', en: 'Genthru' },
+      // The killer’s name, when he says he is the one.
+      shortNames: {
+        add: [
+          { episode: 64, chapter: 142, name: { it: 'Boomer', en: 'Bomber' } },
+        ],
+      },
       summary: {
         it: 'Il capo del gruppo del Boomer, che ricatta un’alleanza di giocatori con bombe Nen.',
         en: 'The leader of the Bomber group, who blackmails a player alliance with Nen bombs.',
