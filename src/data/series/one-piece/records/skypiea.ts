@@ -27,8 +27,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 218,
       name: { it: 'Jaya', en: 'Jaya' },
       summary: {
-        it: 'Una nave cade dal cielo, il Log Pose punta dritto verso l’alto, e la ciurma cerca su un’isola di pirati qualcuno che sappia dove porta.',
-        en: 'A ship falls out of the sky, the Log Pose points straight up, and the crew looks on an island of pirates for anyone who knows where it leads.',
+        it: 'Una nave cade dal cielo, il Log Pose punta dritto verso l’alto, e Robin dice che lassù deve esserci un’isola.',
+        en: 'A ship falls out of the sky, the Log Pose points straight up, and Robin says there must be an island up there.',
       },
       visual: { art: 'jaya-arc', tint: 'orange' },
     },
@@ -39,8 +39,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 222,
       name: { it: 'Jaya', en: 'Jaya' },
       summary: {
-        it: 'Un’isola primaverile della Rotta Maggiore. Il suo porto, Mock Town, è pieno di pirati che sperperano il bottino, e lì le risse e gli omicidi sono normali.',
-        en: 'A spring island on the Grand Line. Its port, Mock Town, is full of pirates spending their loot, and brawls and murders there are an everyday thing.',
+        it: 'Un’isola primaverile della Rotta Maggiore. Nel suo porto, Mock Town, i pirati bevono, ridono e si azzuffano per strada.',
+        en: 'A spring island on the Grand Line. In its port, Mock Town, pirates drink, laugh and brawl in the streets.',
       },
       visual: { art: 'jaya', tint: 'ocher' },
     },
@@ -63,8 +63,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 226,
       name: { it: 'Orangutan', en: 'Shoujou' },
       summary: {
-        it: 'Il Re del Sonar: un colosso che beve rum, pretende una tassa da chi passa nel suo tratto di mare e con la voce manda onde sonore che fanno a pezzi le navi.',
-        en: 'The Sonar King, a giant who drinks rum, charges a toll to anyone crossing his stretch of sea, and sends out sound waves with his voice that shake ships to pieces.',
+        it: 'Il Re del Sonar: un colosso che pretende una tassa da chi passa nel suo tratto di mare e con la voce manda onde sonore che fanno a pezzi le navi.',
+        en: 'The Sonar King, a giant who charges a toll to anyone crossing his stretch of sea, and sends out sound waves with his voice that shake ships to pieces.',
       },
       visual: { art: 'shoujou', tint: 'violet' },
     },
@@ -113,8 +113,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 229,
       name: { it: 'Montblanc Cricket', en: 'Montblanc Cricket' },
       summary: {
-        it: 'Un sub che vive da solo su Jaya in una casa piena di reperti, con i capelli a forma di castagna, e che si immerge ogni giorno per il nome di un antenato.',
-        en: 'A diver living alone on Jaya in a house full of finds, his hair shaped like a chestnut, who goes down every day for an ancestor’s name.',
+        it: 'Un sub con i capelli a forma di castagna, che vive su Jaya in una casetta dietro la sagoma di un castello e si immerge ogni giorno per chiudere i conti con l’antenato che gli ha rovinato la vita.',
+        en: 'A diver with hair shaped like a chestnut, who lives on Jaya in a small house behind a cut-out castle, and goes down every day to settle accounts with the ancestor who ruined his life.',
       },
       visual: { art: 'montblanc-cricket', tint: 'ocher' },
     },
@@ -181,8 +181,8 @@ export const skypiea: OnePieceSaga = {
         ],
       },
       summary: {
-        it: 'Barbabianca: un gigante attaccato alle flebo che beve sakè dalla botte, l’uomo più vicino al trono dei pirati da vent’anni, con una ciurma che chiama i suoi uomini figli.',
-        en: 'Whitebeard: a giant on a drip who drinks sake from the barrel, the man closest to the pirate throne for twenty years, with a crew whose men he calls his sons.',
+        it: 'Barbabianca, il capitano della ciurma che porta il suo nome: un gigante attaccato alle flebo che beve sakè dalla botte e non dà retta all’infermiera che gli dice di smettere.',
+        en: 'Whitebeard, captain of the pirate crew that bears his name: a giant on a drip who drinks sake from the barrel and does not listen to the nurse who tells him to stop.',
       },
       visual: { art: 'edward-newgate', tint: 'ivory' },
     },
@@ -199,8 +199,8 @@ export const skypiea: OnePieceSaga = {
         ],
       },
       summary: {
-        it: 'Un membro della Flotta dei Sette con un cappotto di piume rosa e occhiali da sole, che si presenta alle riunioni del Governo Mondiale per divertimento e fa muovere gli altri come marionette.',
-        en: 'A member of the Seven Warlords in a pink feather coat and sunglasses, who attends World Government meetings for the fun of it and moves other people like puppets.',
+        it: 'Un membro della Flotta dei Sette con un cappotto di piume rosa e occhiali da sole, uno dei primi due a rispondere alla convocazione del Governo Mondiale a Marijoa.',
+        en: 'A member of the Seven Warlords in a pink feather coat and sunglasses, one of the first two to answer the World Government’s summons to Mary Geoise.',
       },
       visual: { art: 'donquixote-doflamingo', tint: 'flamingo' },
     },
@@ -250,8 +250,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 241,
       name: { it: 'Gan Foll', en: 'Gan Fall' },
       summary: {
-        it: 'Un vecchio cavaliere che gira le nuvole con una lancia e un elmo a forma di zucca, in sella a un cavallo alato, e soccorre chi trova nei guai.',
-        en: 'An old knight who rides the clouds with a lance and a pumpkin-shaped helmet, on a winged horse, and helps whoever he finds in trouble.',
+        it: 'Un vecchio cavaliere in armatura che gira le nuvole con una lancia, in sella a un cavallo alato, e soccorre chi trova nei guai.',
+        en: 'An old knight in full armour who rides the clouds with a lance, on a winged horse, and helps whoever he finds in trouble.',
       },
       visual: { art: 'gan-fall', tint: 'ivory' },
     },
@@ -300,8 +300,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 280,
       name: { it: 'Braham', en: 'Braham' },
       summary: {
-        it: 'Un guerriero shandia con il cappello calato sulla metà superiore del viso, che alla riunione dei guerrieri pulisce una pistola e poi parte con gli altri all’attacco di Upper Yard.',
-        en: 'A Shandia warrior whose hat hides the top half of his face, who cleans a pistol at the warriors’ meeting and then joins the attack on Upper Yard.',
+        it: 'Un guerriero shandia con il cappello calato sulla metà superiore del viso, che ferma Aisa all’ingresso della riunione dei guerrieri e poi parte con gli altri all’attacco di Upper Yard.',
+        en: 'A Shandia warrior whose hat hides the top half of his face, who stops Aisa at the entrance to the warriors’ meeting and then joins the attack on Upper Yard.',
       },
       visual: { art: 'braham', tint: 'ocher' },
     },
@@ -338,8 +338,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 250,
       name: { it: 'Aisa', en: 'Aisa' },
       summary: {
-        it: 'Una bambina shandia che sente le voci di tutto ciò che vive, e sa dire quante persone ci sono su un’isola senza averle mai viste.',
-        en: 'A Shandia child who hears the voices of everything alive, and can say how many people are on an island without ever having seen them.',
+        it: 'Una bambina shandia con una borsetta a tracolla, che va di nascosto a Upper Yard anche se tutti le dicono di non farlo.',
+        en: 'A Shandia child with a little bag at her side, who slips off to Upper Yard however often she is told not to.',
       },
       visual: { art: 'aisa', tint: 'pink' },
     },
@@ -347,7 +347,7 @@ export const skypiea: OnePieceSaga = {
       id: 'su',
       kind: 'character',
       revealedAtEpisode: 154,
-      revealedAtChapter: 239,
+      revealedAtChapter: 240,
       name: { it: 'Suu', en: 'Su' },
       summary: {
         it: 'Una piccola volpe delle nuvole chiara, con gli occhi socchiusi e una lunga coda, che viaggia in braccio a una ragazza con le ali e segue gli stranieri dalla spiaggia fino a cena.',
@@ -362,8 +362,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 240,
       name: { it: 'Upper Yard', en: 'Upper Yard' },
       summary: {
-        it: 'Un’isola di foresta con alberi di cui non si vede la cima, a pochi minuti di waver dalla spiaggia dove sbarca la ciurma, e dove nessuno deve mettere piede.',
-        en: 'A forest island of trees too tall to see the tops of, a short Waver ride from the beach where the crew lands, where no one may set foot.',
+        it: 'Un’isola enorme a pochi minuti di waver dalla spiaggia dove sbarca la ciurma, in cui nessuno deve mettere piede.',
+        en: 'A huge island a short Waver ride from the beach where the crew lands, where no one may set foot.',
       },
       visual: { art: 'upper-yard', tint: 'green' },
     },
@@ -395,7 +395,7 @@ export const skypiea: OnePieceSaga = {
       id: 'mckinley',
       kind: 'character',
       revealedAtEpisode: 156,
-      revealedAtChapter: 241,
+      revealedAtChapter: 242,
       name: { it: 'McKinley', en: 'McKinley' },
       summary: {
         it: 'Il capitano dei White Berets di Skypiea, un ufficiale alato con un cappotto a mantella che si avvicina agli stranieri strisciando sulla spiaggia e legge loro le multe.',
@@ -424,8 +424,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 244,
       name: { it: 'Angel Island', en: 'Angel Island' },
       summary: {
-        it: 'L’isola dove vivono gli abitanti di Skypiea, fatta tutta di nuvola, con una spiaggia dove approdano gli stranieri, una sola via di negozi e un molo pieno di barche dalle forme strane.',
-        en: 'The island where Skypiea’s people live, made entirely of cloud, with a beach where strangers come ashore, a single shopping street and a wharf full of oddly shaped boats.',
+        it: 'L’isola dove vivono gli abitanti di Skypiea, fatta tutta di nuvola, con una spiaggia dove approdano gli stranieri, una via piena di negozi e un molo pieno di barche dalle forme strane.',
+        en: 'The island where Skypiea’s people live, made entirely of cloud, with a beach where strangers come ashore, a street full of shops and a wharf full of oddly shaped boats.',
       },
       visual: { art: 'angel-island', tint: 'ice' },
     },
@@ -437,8 +437,8 @@ export const skypiea: OnePieceSaga = {
       // Rounded up to 256, the chapter that files Enel, whom the text names.
       name: { it: 'Satori', en: 'Satori' },
       summary: {
-        it: 'Un sacerdote di Ener che aspetta gli intrusi in mezzo a sfere di nuvola identiche fra loro, una delle quali nasconde sempre qualcosa.',
-        en: 'One of Enel’s priests, waiting for intruders among identical cloud spheres, one of which is always hiding something.',
+        it: 'Un sacerdote di Ener che aspetta gli intrusi in mezzo a sfere di nuvola identiche fra loro, ognuna con una sorpresa dentro.',
+        en: 'One of Enel’s priests, waiting for intruders among identical cloud spheres, each with a surprise inside.',
       },
       visual: { art: 'satori', tint: 'flamingo' },
     },
@@ -581,7 +581,7 @@ export const skypiea: OnePieceSaga = {
       id: 'mousse',
       kind: 'character',
       revealedAtEpisode: 187,
-      revealedAtChapter: 287,
+      revealedAtChapter: 288,
       name: { it: 'Musse', en: 'Mousse' },
       summary: {
         it: 'Una giovane shandia di quattrocento anni fa, scelta come l’offerta che dovrebbe salvare il suo villaggio dalla febbre.',
@@ -782,16 +782,16 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships['montblanc-cricket'],
       role: { it: 'Sub di Jaya', en: 'Diver of Jaya' },
       log: {
-        it: 'È l’ultimo discendente di Noland, l’esploratore che quattrocento anni fa fu giustiziato per aver raccontato di una città d’oro che nessuno riuscì a trovare. Ha lasciato tutto per immergersi ogni giorno sulle secche di Jaya, e il male dei fondali gli ha rovinato il corpo. Giura di non credere a quella storia: vuole soltanto arrivare in fondo.',
-        en: 'He is the last descendant of Noland, the explorer executed four hundred years ago for telling of a city of gold that nobody could find. He gave up everything to dive the shallows off Jaya day after day, and the diving sickness has wrecked his body. He swears he does not believe the story: he only wants to see it finished.',
+        it: 'È un discendente di Noland, l’esploratore che quattrocento anni fa fu giustiziato per aver raccontato di una città d’oro che nessuno riuscì a trovare. Quando la sua ciurma non ha voluto cercarla con lui è rimasto, e si immerge ogni giorno sulle secche di Jaya: il male dei fondali gli ha rovinato il corpo. Che l’oro esista o no, dice, non gli importa: vuole soltanto arrivare in fondo.',
+        en: 'He is a descendant of Noland, the explorer executed four hundred years ago for telling of a city of gold that nobody could find. When his crew would not look for it with him he stayed, and he dives the shallows off Jaya day after day, though the diving sickness has wrecked his body. Whether the gold exists or not, he says, does not matter to him: he only wants to see it finished.',
       },
       status: [{ episode: 148, value: 'alive' }],
       affiliation: [
         {
           episode: 148,
           value: {
-            it: 'Nessuna: sub di Jaya, discendente di Noland',
-            en: 'None: diver of Jaya, descendant of Noland',
+            it: 'Alleanza Saruyama, capo; discendente di Noland',
+            en: 'Saruyama Alliance, leader; descendant of Noland',
           },
         },
       ],
@@ -804,8 +804,8 @@ export const skypiea: OnePieceSaga = {
         en: 'Captain of the Blackbeard Pirates',
       },
       log: {
-        it: 'A Mock Town beve, mangia a quattro palmenti e ride di tutto, e quando qualcuno gli dice che i sogni sono morti è lui a rispondere che i sogni degli uomini non finiscono mai. Ha navigato sotto Barbabianca, poi ha ucciso un compagno di ciurma ed è scappato, e da allora un comandante di quella ciurma lo insegue per il mare. Dove sia diretto non lo sa nessuno.',
-        en: 'In Mock Town he drinks, eats his fill and laughs at everything, and when somebody tells him dreams are dead he is the one who answers that the dreams of men never end. He sailed under Whitebeard, then killed a crewmate and ran, and a commander of that crew has been hunting him across the sea ever since. Where he is heading, nobody knows.',
+        it: 'A Mock Town beve, mangia a quattro palmenti e ride di tutto, e quando qualcuno gli dice che i sogni sono morti è lui a rispondere che i sogni degli uomini non finiscono mai. Ha navigato sotto Barbabianca, poi ha ucciso un compagno di ciurma ed è scappato, e da allora un comandante di quella ciurma lo insegue per il mare.',
+        en: 'In Mock Town he drinks, eats his fill and laughs at everything, and when somebody tells him dreams are dead he is the one who answers that the dreams of men never end. He sailed under Whitebeard, then killed a crewmate and ran, and a commander of that crew has been hunting him across the sea ever since.',
       },
       status: [{ episode: 151, value: 'alive' }],
       affiliation: [
@@ -952,10 +952,14 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 151, value: { it: 'Il Tiranno', en: 'the Tyrant' } },
+        {
+          episode: 369,
+          chapter: 474,
+          value: { it: 'Il Tiranno', en: 'the Tyrant' },
+        },
       ],
       devilFruit: [{ episode: 376, chapter: 484, value: ['paw-paw-fruit'] }],
-      bounty: [{ episode: 151, value: 296_000_000 }],
+      bounty: [{ episode: 151, chapter: 234, value: 296_000_000 }],
     },
     'sengoku': {
       relationships: skypieaRelationships.sengoku,
@@ -987,8 +991,8 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Convoca i Sette a nome del Governo Mondiale e li tiene a bada senza perdere la calma nemmeno quando la riunione degenera. Uno dei posti al tavolo è vuoto, e quel posto vuoto lo preoccupa più di tutti quelli occupati. Si porta dietro una capra che si mangia le carte, e nessuno dei presenti se ne stupisce.',
-        en: 'He calls the Warlords together for the World Government and keeps them in order without once losing his temper, even when the meeting turns ugly. One seat at the table is empty, and that empty seat worries him more than all the occupied ones. He brings a goat with him that eats the paperwork, and nobody in the room finds it odd.',
+        it: 'Convoca i Sette a nome del Governo Mondiale e li tiene a bada anche quando la riunione degenera. C’è da scegliere chi prenderà il posto di Crocodile. Quando perde la calma con Do Flamingo, si sente dire che non è da “Buddha”. Si porta dietro una capra che si mangia le carte.',
+        en: 'He calls the Warlords together for the World Government and keeps them in order even when the meeting turns ugly. They are there to choose who takes Crocodile’s seat. When he loses his temper with Doflamingo, he is told that it does not suit “the Buddha”. He brings a goat with him that eats the paperwork.',
       },
       status: [{ episode: 151, value: 'alive' }],
       affiliation: [
@@ -1038,8 +1042,8 @@ export const skypiea: OnePieceSaga = {
         en: 'Captain of the Whitebeard Pirates',
       },
       log: {
-        it: 'È l’unico ad aver combattuto il Re dei Pirati alla pari. Riceve la notizia che Shanks vuole vederlo come si riceve la visita di un vecchio conoscente, cioè male. Un suo comandante è partito da solo per inseguire un traditore, e lui ha lasciato fare.',
-        en: 'He is the only man to have fought the Pirate King as an equal. He takes the news that Shanks wants to see him the way one takes a call from an old acquaintance, which is badly. One of his commanders has gone off alone after a traitor, and he let him go.',
+        it: 'È l’unico ad aver combattuto il Re dei Pirati alla pari. Riceve la notizia che Shanks vuole vederlo come si riceve la visita di un vecchio conoscente, cioè male. Un suo comandante è in mare da solo, sulle tracce di un traditore.',
+        en: 'He is the only man to have fought the Pirate King as an equal. He takes the news that Shanks wants to see him the way one takes a call from an old acquaintance, which is badly. One of his commanders is out at sea alone, on the trail of a traitor.',
       },
       status: [
         { episode: 151, value: 'alive' },
@@ -1089,8 +1093,8 @@ export const skypiea: OnePieceSaga = {
         { episode: 746, chapter: 801, value: FORMER_WARLORD_ROLE },
       ],
       log: {
-        it: 'Alla riunione dei Sette ride di tutto e di tutti, e nel frattempo due marinai nella stanza sguainano le spade l’uno contro l’altro senza volerlo. Nessuno dei presenti lo prende alla leggera, nemmeno quelli che non lo sopportano. Il cappotto rosa è l’unica cosa di lui che non fa paura.',
-        en: 'At the Warlords’ meeting he laughs at everything and everyone, and meanwhile two Marines in the room draw their swords on each other without meaning to. Nobody present takes him lightly, not even the ones who cannot stand him. The pink coat is the only thing about him that is not frightening.',
+        it: 'Il Governo Mondiale ha convocato la Flotta dei Sette a Marijoa perché gli serve qualcuno per il posto che Crocodile ha perso, e nessuno sa quanti verranno. Lui e Orso Bartholomew sono i primi due ad arrivare.',
+        en: 'The World Government has called the Seven Warlords to Mary Geoise because it needs someone for the seat Crocodile lost, and nobody knows how many will come. He and Bartholomew Kuma are the first two to arrive.',
       },
       status: [
         { episode: 151, value: 'alive' },
@@ -1137,7 +1141,7 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       devilFruit: [{ episode: 700, value: ['string-string-fruit'] }],
-      bounty: [{ episode: 151, value: 340_000_000 }],
+      bounty: [{ episode: 151, chapter: 234, value: 340_000_000 }],
     },
     'rockstar': {
       relationships: skypieaRelationships.rockstar,
@@ -1259,8 +1263,8 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Si presenta come il Cavaliere del Cielo e arriva dove qualcuno è nei guai, senza chiedere chi sia. Vola in sella a un cavallo alato e conosce le regole di Skypiea meglio di chiunque altro: su quest’isola tutto appartiene a Dio, e chi non paga viene dichiarato criminale. Di quel Dio parla con una durezza che non spiega a nessuno.',
-        en: 'He introduces himself as the Knight of the Sky and turns up wherever somebody is in trouble, without asking who they are. He flies a winged horse and knows the rules of Skypiea better than anyone: on this island everything belongs to God, and whoever does not pay is declared a criminal. He speaks of that God with a hardness he explains to nobody.',
+        it: 'Si presenta come il Cavaliere del Cielo, un mercenario che combatte per chi non è abituato a battersi quassù: cinque milioni di extol a chiamata. Vola in sella a un grosso uccello che sa trasformarsi in un cavallo alato. Alla ciurma, salita con il Knock Up Stream senza perdere nessuno, lascia un fischietto e promette di venire una volta gratis.',
+        en: 'He introduces himself as the Knight of the Sky, a mercenary who fights for people not used to fighting up here: five million extol a call. He flies a big bird that can turn into a winged horse. The crew came up by the Knock Up Stream without losing anyone, so he leaves them a whistle and the promise to come once for free.',
       },
       status: [{ episode: 153, value: 'alive' }],
       affiliation: [
@@ -1277,7 +1281,8 @@ export const skypiea: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 153, value: SKY_ISLAND }],
+      // 158 (chapter 244) first ties him to Skypiea, as its former God.
+      origin: [{ episode: 158, chapter: 244, value: SKY_ISLAND }],
       epithet: [
         {
           episode: 153,
@@ -1375,8 +1380,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.braham,
       role: SHANDIA_WARRIOR,
       log: {
-        it: 'Porta un paio di piccole pistole a due canne, e ne pulisce una mentre Wiper parla alla riunione dei guerrieri. Quando i guerrieri si mettono in marcia, parte con loro all’attacco di Upper Yard.',
-        en: 'He carries a pair of small double-barrelled pistols, and cleans one of them while Wyper talks at the warriors’ meeting. When the warriors set out, he goes with them to attack Upper Yard.',
+        it: 'Alla riunione dei guerrieri ferma Aisa che sta per entrare nella tenda, perché Wiper è arrabbiato. Quando i guerrieri si mettono in marcia, parte con loro all’attacco di Upper Yard.',
+        en: 'At the warriors’ meeting he stops Aisa as she is about to walk into the tent, because Wyper is angry. When the warriors set out, he goes with them to attack Upper Yard.',
       },
       status: [{ episode: 164, value: 'alive' }],
       affiliation: [{ episode: 164, value: SHANDIA }],
@@ -1409,8 +1414,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.aisa,
       role: { it: 'Bambina shandia', en: 'Shandia child' },
       log: {
-        it: 'Vive al villaggio con gli altri bambini ma non sta ferma un momento: scappa verso la guerra ogni volta che può, perché dice di sentire quello che succede laggiù. Sente le vite accendersi e spegnersi una a una, e nessuno degli adulti sa come consolarla. Dei guerrieri parla come si parla dei fratelli maggiori.',
-        en: 'She lives in the village with the other children and never stays put: she slips away toward the war whenever she can, because she says she can feel what happens out there. She feels lives flare up and go out one by one, and none of the grown-ups knows how to comfort her. She speaks of the warriors the way one speaks of older brothers.',
+        it: 'Vive al villaggio degli shandia, ma continua ad andare da sola a Upper Yard a raccogliere terra. Al ritorno un guerriero la avverte che, se non smette, ci lascerà la pelle. Lei gli risponde che lui non è ancora riuscito a battere Dio, e scappa via.',
+        en: 'She lives in the Shandia village, but keeps going off to Upper Yard on her own to gather soil. When she comes back a warrior warns her that it will get her killed if she does not stop. She answers that he still has not beaten God, and runs off.',
       },
       status: [{ episode: 163, value: 'alive' }],
       affiliation: [
@@ -1508,8 +1513,8 @@ export const skypiea: OnePieceSaga = {
         en: 'Captain of the White Berets',
       },
       log: {
-        it: 'Applica la legge di Skypiea alla lettera, e per la ciurma di Cappello di paglia ogni lettera è una multa: entrare senza pagare, possedere un waver, perfino dormire sulla spiaggia. Quando Nami lo investe con un waver, diventa un reato di quinta classe. Battuti i suoi uomini, ride lo stesso: adesso a giudicarli saranno i sacerdoti.',
-        en: 'He enforces the law of Skypiea to the letter, and for the Straw Hats every letter carries a fine: coming in without paying, owning a Waver, even sleeping on the beach. When Nami runs him over with a Waver, that is a crime of the fifth class. Once his men are beaten he laughs anyway: the priests will be the ones to judge them now.',
+        it: 'Applica la legge di Skypiea alla lettera, e la ciurma di Cappello di paglia, entrata senza pagare, si ritrova con una multa. Quando Nami lo investe con un waver, diventa un reato di quinta classe. Battuti i suoi uomini, avverte la ciurma che adesso a giudicarla saranno i sacerdoti.',
+        en: 'He enforces the law of Skypiea to the letter, and the Straw Hats, who came in without paying, are handed a fine. When Nami runs him over with a Waver, that is a crime of the fifth class. Once his men are beaten he warns the crew that the priests will be the ones to judge them now.',
       },
       status: [{ episode: 156, value: 'alive' }],
       affiliation: [
@@ -1537,8 +1542,8 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Regna sulle nuvole come un dio e ne ha i modi: parla piano, non alza mai la testa e decide chi vive senza spiegare perché. Sente ogni voce dell’isola ovunque si trovi, e chi lo nomina male se ne accorge troppo tardi. I sacerdoti che lo servono tengono le prove che quasi nessuno riesce a superare.',
-        en: 'He rules the clouds as a god and has the manner of one: he speaks softly, never lifts his head and decides who lives without explaining himself. He hears every voice on the island wherever it is, and anyone who speaks his name badly finds out too late. The priests who serve him keep the ordeals that almost nobody gets past.',
+        it: 'Regna sulle nuvole come un dio e ne ha i modi: decide chi vive senza spiegare perché. Sente ogni voce dell’isola ovunque si trovi, e chi lo nomina male se ne accorge troppo tardi. I sacerdoti che lo servono tengono le prove che quasi nessuno riesce a superare.',
+        en: 'He rules the clouds as a god and has the manner of one: he decides who lives without explaining himself. He hears every voice on the island wherever it is, and anyone who speaks his name badly finds out too late. The priests who serve him keep the ordeals that almost nobody gets past.',
       },
       status: [{ episode: 167, value: 'alive' }],
       affiliation: [
@@ -1568,8 +1573,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.satori,
       role: ENEL_PRIEST,
       log: {
-        it: 'Tiene la prova delle sfere, dove ogni nuvola può contenere un premio o una bestia, e ride mentre chi è entrato deve scegliere. Prevede i colpi prima che partano, come se leggesse le intenzioni nell’aria. Dice che nessuno degli stranieri arrivati fin lassù ha mai raggiunto l’altare.',
-        en: 'He keeps the ordeal of balls, where every cloud may hold a prize or a beast, and laughs while whoever entered has to choose. He sees blows coming before they are thrown, as though he read intentions straight out of the air. He says that none of the strangers who got that far has ever reached the altar.',
+        it: 'Tiene la prova delle sfere, dove ogni nuvola può contenere un premio o una bestia, e ride mentre chi è entrato deve scegliere. Prevede i colpi prima che partano, come se leggesse le intenzioni nell’aria. Dice che alla sua prova sopravvive uno su dieci.',
+        en: 'He keeps the ordeal of balls, where every cloud may hold a prize or a beast, and laughs while whoever entered has to choose. He sees blows coming before they are thrown, as though he read intentions straight out of the air. He says that one in ten survives his ordeal.',
       },
       status: [
         { episode: 160, value: 'alive' },
@@ -1578,7 +1583,6 @@ export const skypiea: OnePieceSaga = {
         { episode: 193, chapter: 300, value: 'unknown' },
       ],
       affiliation: [{ episode: 160, value: ENEL_PRIESTS }],
-      origin: [{ episode: 160, value: SKY_ISLAND }],
     },
     'shura': {
       relationships: skypieaRelationships.shura,
@@ -1594,7 +1598,6 @@ export const skypiea: OnePieceSaga = {
         { episode: 193, chapter: 300, value: 'unknown' },
       ],
       affiliation: [{ episode: 162, value: ENEL_PRIESTS }],
-      origin: [{ episode: 162, value: SKY_ISLAND }],
     },
     'gedatsu': {
       relationships: skypieaRelationships.gedatsu,
@@ -1610,7 +1613,6 @@ export const skypiea: OnePieceSaga = {
         { episode: 172, chapter: 263, value: 'unknown' },
       ],
       affiliation: [{ episode: 166, chapter: 254, value: ENEL_PRIESTS }],
-      origin: [{ episode: 166, chapter: 254, value: SKY_ISLAND }],
     },
     'ohm': {
       relationships: skypieaRelationships.ohm,
@@ -1626,7 +1628,6 @@ export const skypiea: OnePieceSaga = {
         { episode: 193, chapter: 300, value: 'unknown' },
       ],
       affiliation: [{ episode: 166, chapter: 253, value: ENEL_PRIESTS }],
-      origin: [{ episode: 166, chapter: 253, value: SKY_ISLAND }],
     },
     'fuza': {
       relationships: skypieaRelationships.fuza,
@@ -1655,8 +1656,8 @@ export const skypiea: OnePieceSaga = {
         en: 'Commander of the Divine Soldiers',
       },
       log: {
-        it: 'Sta accanto al trono di Ener e rimprovera i sacerdoti che litigano davanti al dio. Si offende se lo si chiama un semplice membro dell’esercito del dio: lui è il capo dei guerrieri sacri. Per la sua mole salta e calcia come un acrobata, e intende schiacciare gli stranieri di Upper Yard insieme a qualunque cosa si trovi in mezzo.',
-        en: 'He stands beside Enel’s throne and scolds the priests for squabbling in God’s presence. He takes offence at being called just one of God’s army: he leads the Divine Soldiers. For a man his size he jumps and kicks like an acrobat, and he means to flatten the strangers in Upper Yard along with whatever else is in the way.',
+        it: 'Rimprovera i sacerdoti che litigano nel santuario di Ener. Comanda i guerrieri sacri, e quando un guerriero shandia ne ha abbattuti parecchi esce lui ad affrontarlo. Per la sua mole salta e calcia come un acrobata: rispedisce indietro con un calcio la palla di cannone che gli hanno sparato.',
+        en: 'He scolds the priests for squabbling in Enel’s shrine. He commands the Divine Soldiers, and once a Shandia warrior has brought down a good many of them he comes out to face him himself. For a man his size he jumps and kicks like an acrobat: he kicks the cannonball fired at him straight back.',
       },
       status: [
         { episode: 172, value: 'alive' },
@@ -1680,8 +1681,8 @@ export const skypiea: OnePieceSaga = {
         en: 'Dog of one of Enel’s priests',
       },
       log: {
-        it: 'Quando i sacerdoti inseguono un intruso per l’Upper Yard, il cane esce ululando dalla foresta e si lancia dietro di lui, e l’uomo per poco non finisce fra le sue fauci prima che un altro sacerdote allontani il cane con un calcio. Al tramonto del giorno in cui gli shandia attaccano la foresta, siede ansimando accanto al suo padrone, che lo chiama Holy, gli chiede se sente le voci dei caduti e dice che gli assalitori non vedranno l’alba.',
-        en: 'When the priests chase a trespasser across Upper Yard, the dog comes howling out of the forest after him, and the man very nearly ends up in his jaws before another priest kicks the dog aside. As the sun goes down on the day the Shandia raid the forest, he sits panting beside his master, who calls him Holy, asks him whether he can hear the voices of the fallen and says the raiders will not see the dawn.',
+        it: 'Quando i sacerdoti inseguono un intruso per l’Upper Yard, il cane esce ululando dalla foresta e si lancia dietro di lui, e l’uomo per poco non finisce fra le sue fauci prima che un altro sacerdote allontani il cane con un calcio. Quando gli shandia attaccano la foresta, siede ansimando accanto al suo padrone, che lo chiama Holy, gli chiede se sente le voci dei caduti e dice che gli assalitori non vedranno l’alba.',
+        en: 'When the priests chase a trespasser across Upper Yard, the dog comes howling out of the forest after him, and the man very nearly ends up in his jaws before another priest kicks the dog aside. When the Shandia raid the forest, he sits panting beside his master, who calls him Holy, asks him whether he can hear the voices of the fallen and says the raiders will not see the dawn.',
       },
       status: [
         { episode: 164, value: 'alive' },
@@ -1729,8 +1730,8 @@ export const skypiea: OnePieceSaga = {
         en: 'Explorer and ship’s captain',
       },
       log: {
-        it: 'Sbarcò su Jaya con il suo equipaggio e vi trovò una città piena d’oro e un popolo che lo prese per nemico. Guarì il capo di quella gente da una febbre che lo stava uccidendo, e i due finirono per intendersi senza avere una lingua in comune. Tornato in patria raccontò tutto al suo re, e nessuno gli credette.',
-        en: 'He put in at Jaya with his crew and found a city full of gold and a people who took him for an enemy. He cured their chief of a fever that was killing him, and the two of them came to understand each other with no language in common. Back home he told his king everything, and nobody believed a word of it.',
+        it: 'Sbarca su Jaya con il suo equipaggio e trova un popolo decimato da una malattia, che per guarire vuole offrire una ragazza al serpente che venera. Lui taglia la testa al serpente e promette di curarli tutti entro il tramonto del giorno dopo; intanto i suoi uomini restano in gabbia. Anni dopo, in patria, il re lo fa giustiziare come bugiardo.',
+        en: 'He puts in at Jaya with his crew and finds a people dying of a disease, who mean to offer a girl to the snake they worship so that it will end. He cuts off the snake’s head and promises to cure them all by the next day’s sunset; until then his men stay in a cage. Years later, at home, his king has him executed as a liar.',
       },
       status: [{ episode: 187, value: 'deceased' }],
       affiliation: [
@@ -1832,7 +1833,7 @@ export const skypiea: OnePieceSaga = {
       origin: [
         {
           episode: 187,
-          chapter: 287,
+          chapter: 288,
           place: 'jaya',
           value: { it: 'Jaya, Rotta Maggiore', en: 'Jaya, Grand Line' },
         },

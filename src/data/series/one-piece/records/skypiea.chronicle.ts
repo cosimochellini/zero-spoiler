@@ -157,13 +157,10 @@ export const skypieaChronicles = {
     {
       episode: 151,
       value: {
-        title: {
-          it: 'Radunare i lupi in una stanza',
-          en: 'Herding wolves into one room',
-        },
+        title: { it: 'Due dei sei rimasti', en: 'Two of the six who are left' },
         body: {
-          it: 'A Mary Geoise, l’Ammiraglio in capo Sengoku presiede un summit di quel che resta dei Sette Corsari, per scegliere il sostituto di [[crocodile|Crocodile]] dopo la sua caduta ad Alabasta. Due arrivano come convocati: un uomo con un cappotto di piume che per noia fa combattere due marine, e [[bartholomew-kuma|Kuma]], silenzioso come un muro. Poi un terzo entra semplicemente senza essere stato chiamato: [[dracule-mihawk|Mihawk]], che vuole solo osservare, curioso della ciurma che ha abbattuto Crocodile. Sengoku ordina al primo di fermarsi e ammette, tra sé, che tenere tre Corsari nella stessa stanza è già come radunare lupi.',
-          en: 'At Mary Geoise, Fleet Admiral Sengoku chairs a summit of what is left of the Seven Warlords, choosing [[crocodile|Crocodile]]’s replacement after his fall in Alabasta. Two arrive as summoned: a man in a feathered coat who toys with two marines out of boredom, and [[bartholomew-kuma|Kuma]], silent as a wall. Then a third simply walks in uninvited, [[dracule-mihawk|Mihawk]], who wants only to watch, curious about the crew that took Crocodile down. Sengoku orders the first man to stand down and admits, privately, that keeping three Warlords in one room already feels like herding wolves.',
+          it: 'A Mary Geoise, l’Ammiraglio in capo Sengoku presiede un summit di quel che resta dei Sette Corsari, per scegliere il sostituto di [[crocodile|Crocodile]] dopo la sua caduta ad Alabasta. Due arrivano come convocati: un uomo con un cappotto di piume che per noia fa combattere due marine, e [[bartholomew-kuma|Kuma]]. Sengoku ordina al primo di fermarsi, e si stupisce che dei sei rimasti ne siano venuti anche solo due. Poi un terzo entra semplicemente senza essere stato chiamato: [[dracule-mihawk|Mihawk]], che vuole solo osservare, curioso della ciurma che ha abbattuto Crocodile.',
+          en: 'At Mary Geoise, Fleet Admiral Sengoku chairs a summit of what is left of the Seven Warlords, choosing [[crocodile|Crocodile]]’s replacement after his fall in Alabasta. Two arrive as summoned: a man in a feathered coat who toys with two marines out of boredom, and [[bartholomew-kuma|Kuma]]. Sengoku orders the first man to stop, and is surprised that even two of the six who are left have come. Then a third simply walks in uninvited, [[dracule-mihawk|Mihawk]], who wants only to watch, curious about the crew that took Crocodile down.',
         },
       },
     },
@@ -297,13 +294,10 @@ export const skypieaChronicles = {
       episode: 151,
       chapter: 234,
       value: {
-        title: {
-          it: 'Mani che si muovono da sole',
-          en: 'Hands that move by themselves',
-        },
+        title: { it: 'Colpi che nessuno ha scelto', en: 'Blows nobody chose' },
         body: {
-          it: 'A Mary Geoise, un uomo alto in un cappotto piumato arriva per il summit dei Corsari e trova l’attesa noiosa. Doflamingo alza due dita, e due marine sull’attenti si scagliano l’uno contro l’altro, scambiandosi colpi che nessuno dei due ha scelto, con le mani che si muovono da sole. Gli viene detto di smettere; Doflamingo scrolla le spalle e dice di essere venuto solo perché i suoi affari sull’isola andavano così bene da annoiarlo. Nessuno nella sala sa ancora come ci riesca, né fin dove possa arrivare.',
-          en: 'At Mary Geoise, a tall man in a feathered coat arrives for the Warlord summit and finds the wait tedious. Doflamingo raises two fingers, and two marines standing at attention suddenly turn on each other, trading blows neither of them chose, their hands moving by themselves. He is told to stop; Doflamingo shrugs and says he only came because his own island business was running smoothly enough to bore him. No one in the room yet knows how he does it, or how far it goes.',
+          it: 'A Mary Geoise, un uomo alto in un cappotto piumato arriva per il summit dei Corsari e trova l’attesa noiosa. Per passare il tempo fa scagliare due marine l’uno contro l’altro, a scambiarsi colpi che nessuno dei due ha scelto. Gli viene detto di smettere. Cominciata la riunione, Doflamingo racconta che gli affari sulla sua isola vanno bene.',
+          en: 'At Mary Geoise, a tall man in a feathered coat arrives for the Warlord summit and finds the wait tedious. To pass the time he makes two marines go for each other, trading blows neither of them chose. He is told to stop. Once the meeting begins, Doflamingo says that business on his island is going well.',
         },
       },
     },
@@ -618,10 +612,10 @@ export const skypieaChronicles = {
       episode: 156,
       chapter: 242,
       value: {
-        title: { it: 'Multati per tutto', en: 'Fined for everything' },
+        title: { it: 'Multati sulla spiaggia', en: 'Fined on the beach' },
         body: {
-          it: 'I White Berets arrivano sulla spiaggia per la tassa d’ingresso che la ciurma di Cappello di paglia non ha mai pagato. Mentre tutti si preoccupano per [[nami|Nami]], McKinley, il loro capitano, trova un reato in ogni cosa: possedere un waver, colpire un pesce raro che stava per mangiare [[conis|Konis]], le parole di [[roronoa-zoro|Zoro]] sul tagliarlo a pezzi, e infine sdraiarsi a dormire, che è inquinamento. [[usopp|Usop]] cerca di tenere la pace. Poi Nami torna, sente quanto costa la tassa e investe McKinley con il suo waver. I suoi uomini attaccano [[monkey-d-luffy|Rufy]] e vengono battuti subito, e McKinley ride: ormai sono criminali di seconda classe, e a giudicarli saranno i sacerdoti di Upper Yard.',
-          en: 'The White Berets reach the beach over the entry fee the Straw Hats never paid. While the crew worries about [[nami|Nami]], McKinley, their captain, finds a crime in everything they do: owning a Waver, hitting a rare fish that was about to eat [[conis|Conis]], [[roronoa-zoro|Zoro]] talking about cutting him, and finally lying down to sleep, which is pollution. [[usopp|Usopp]] tries to keep the peace. Then Nami comes back, hears the size of the fee and runs McKinley over with her Waver. His men attack [[monkey-d-luffy|Luffy]] and are beaten at once, and McKinley laughs: they are criminals of the second class now, and the priests of Upper Yard will judge them.',
+          it: 'I White Berets arrivano sulla spiaggia per la tassa d’ingresso che la ciurma di Cappello di paglia non ha mai pagato. McKinley, il loro capitano, annuncia la multa, che per la ciurma è troppo alta. Poi [[nami|Nami]] torna sulla spiaggia, sente da [[usopp|Usop]] di quanto si tratta e investe McKinley con il suo waver: un reato di quinta classe, da punire alla deriva su una nuvola. I White Berets attaccano, [[monkey-d-luffy|Rufy]] li batte senza fatica, e McKinley avverte la ciurma: ormai sono criminali di seconda classe, e a giudicarli saranno i sacerdoti di Upper Yard.',
+          en: 'The White Berets reach the beach over the entry fee the Straw Hats never paid. McKinley, their captain, announces the fine, and it is more than the crew can pay. Then [[nami|Nami]] comes back to the beach, hears the sum from [[usopp|Usopp]] and runs McKinley over with her Waver: a crime of the fifth class, punished by being set adrift on a cloud. The White Berets attack, [[monkey-d-luffy|Luffy]] beats them with ease, and McKinley warns the crew: they are criminals of the second class now, and the priests of Upper Yard will judge them.',
         },
       },
     },
@@ -697,8 +691,8 @@ export const skypieaChronicles = {
           en: 'The dog at the priest’s side',
         },
         body: {
-          it: 'Un intruso fugge per l’Upper Yard con un sacerdote alle calcagna, e un cane enorme dal pelo chiaro esce ululando dalla foresta per unirsi alla caccia. L’uomo per poco non finisce fra le fauci del cane, ma un secondo sacerdote, in groppa a un uccello, lo allontana con un calcio e si lancia lui stesso sull’uomo. Poi un colpo di bazooka di [[wyper|Wiper]] disperde gli inseguitori, e quello che sembra un fulmine abbatte l’intruso. Più tardi, al tramonto, il cane siede ansimando accanto al suo padrone, mentre il sacerdote sente che gli shandia attaccano la foresta. Lo chiama Holy, gli chiede se sente le voci dei caduti e dice che gli assalitori non vedranno l’alba.',
-          en: 'A trespasser runs for his life across Upper Yard with a priest on his heels, and an enormous pale dog comes howling out of the forest to join the chase. The man very nearly ends up in the dog’s jaws, but a second priest, riding a bird, kicks the dog aside and goes for the man himself. Then a bazooka shell from [[wyper|Wyper]] scatters the pursuers, and what seems to be a bolt of lightning strikes the trespasser down. Later, as the sun sets, the dog sits panting beside his master while the priest senses that the Shandia are raiding the forest. He calls the dog Holy, asks him whether he can hear the voices of the fallen, and says the raiders will not see the dawn.',
+          it: 'Un intruso fugge per l’Upper Yard con un sacerdote alle calcagna, e un cane enorme dal pelo chiaro esce ululando dalla foresta per unirsi alla caccia. L’uomo per poco non finisce fra le fauci del cane, ma un secondo sacerdote, in groppa a un uccello, lo allontana con un calcio e si lancia lui stesso sull’uomo. Poi un colpo di bazooka di [[wyper|Wiper]] disperde gli inseguitori, e quello che sembra un fulmine abbatte l’intruso. Più tardi il cane siede ansimando accanto al suo padrone, mentre il sacerdote sente che gli shandia attaccano la foresta. Lo chiama Holy, gli chiede se sente le voci dei caduti e dice che gli assalitori non vedranno l’alba.',
+          en: 'A trespasser runs for his life across Upper Yard with a priest on his heels, and an enormous pale dog comes howling out of the forest to join the chase. The man very nearly ends up in the dog’s jaws, but a second priest, riding a bird, kicks the dog aside and goes for the man himself. Then a bazooka shell from [[wyper|Wyper]] scatters the pursuers, and what seems to be a bolt of lightning strikes the trespasser down. Later the dog sits panting beside his master while the priest senses that the Shandia are raiding the forest. He calls the dog Holy, asks him whether he can hear the voices of the fallen, and says the raiders will not see the dawn.',
         },
       },
     },

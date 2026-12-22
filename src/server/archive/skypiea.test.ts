@@ -33,11 +33,11 @@ const RECORDS = [
   { id: 'genbo', episode: 164, chapter: 280 },
   { id: 'laki', episode: 165, chapter: 280 },
   { id: 'aisa', episode: 163, chapter: 250 },
-  { id: 'su', episode: 154, chapter: 239 },
+  { id: 'su', episode: 154, chapter: 240 },
   { id: 'upper-yard', episode: 154, chapter: 240 },
   { id: 'conis', episode: 155, chapter: 242 },
   { id: 'pagaya', episode: 155, chapter: 242 },
-  { id: 'mckinley', episode: 156, chapter: 241 },
+  { id: 'mckinley', episode: 156, chapter: 242 },
   { id: 'enel', episode: 167, chapter: 256 },
   { id: 'angel-island', episode: 158, chapter: 244 },
   { id: 'satori', episode: 160, chapter: 256 },
@@ -51,7 +51,7 @@ const RECORDS = [
   { id: 'montblanc-noland', episode: 187, chapter: 292 },
   { id: 'kalgara', episode: 187, chapter: 292 },
   { id: 'seto', episode: 187, chapter: 292 },
-  { id: 'mousse', episode: 187, chapter: 287 },
+  { id: 'mousse', episode: 187, chapter: 288 },
   { id: 'nola', episode: 189, chapter: 292 },
 ]
 

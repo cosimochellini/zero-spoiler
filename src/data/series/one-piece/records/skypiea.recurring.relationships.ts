@@ -121,8 +121,8 @@ const retained = {
     character: 'roshio',
     type: { en: 'Victim', it: 'Vittima' },
     summary: {
-      en: 'Sarquiss backs Bellamy’s accusation of cheating and throws a lit match at Roshio.',
-      it: 'Cirkeys sostiene l’accusa di Bellamy contro Roshio e gli lancia un fiammifero acceso.',
+      en: 'Sarquiss backs Bellamy’s accusation that Roshio cheated at cards.',
+      it: 'Cirkeys sostiene l’accusa di Bellamy secondo cui Roshio ha barato a carte.',
     },
   },
   sarquissMasira: {
@@ -801,8 +801,8 @@ const retained = {
     character: 'edward-newgate',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
-      en: 'Marco commands Whitebeard’s first division and stays beside him when Shanks visits.',
-      it: 'Marco comanda la prima divisione di Barbabianca e resta al suo fianco durante la visita di Shanks.',
+      en: 'Marco commands Whitebeard’s first division and asks him for orders when Shanks comes aboard.',
+      it: 'Marco comanda la prima divisione di Barbabianca e gli chiede ordini quando Shanks sale a bordo.',
     },
   },
   marcoShanks: {
