@@ -743,7 +743,8 @@ export const waterSeven: OnePieceSaga = {
       ],
       // First said in 209, where the announcer calls him "Silver Fox" Foxy
       // as he rides in on Hamburg, the scene that closes chapter 307.
-      // The titles of chapter 305 and episode 210 both call him so.
+      // At 210, not 209: episode 210 has the name in its title, and no page
+      // read for #2344 gives 209 for it. Chapter 305's title has it too.
       epithet: [
         {
           episode: 210,
@@ -840,8 +841,8 @@ export const waterSeven: OnePieceSaga = {
         en: 'Groggy Monster of the Foxy Pirates',
       },
       log: {
-        it: 'È uno dei Groggy Monsters, i tre uomini più grossi della ciurma di Foxy, che il capitano chiama per nome per il Groggy Ring. Veste di verde, con due spallacci tondi, e ha braccia lunghe che pendono sopra due gambe corte. La sua squadra avrà tre giocatori contro due, perché nella prima prova i Cappello di Paglia hanno perso Chopper.',
-        en: 'He is one of the Groggy Monsters, the three biggest men in Foxy’s crew, whom the captain calls out by name for the Groggy Ring. He dresses in green, with round plates on his shoulders, and his long arms hang over a pair of short legs. His side will field three players against two, because the first round has cost the Straw Hats Chopper.',
+        it: 'È uno dei Groggy Monsters, tre uomini enormi della ciurma di Foxy, che il capitano chiama per nome per il Groggy Ring. Veste di verde, con due spallacci tondi, e ha braccia lunghe che pendono sopra due gambe corte. La sua squadra avrà tre giocatori contro due, perché nella prima prova i Cappello di Paglia hanno perso Chopper.',
+        en: 'He is one of the Groggy Monsters, three huge men from Foxy’s crew, whom the captain calls out by name for the Groggy Ring. He dresses in green, with round plates on his shoulders, and his long arms hang over a pair of short legs. His side will field three players against two, because the first round has cost the Straw Hats Chopper.',
       },
       status: [{ episode: 210, value: 'alive' }],
       affiliation: [
@@ -1528,8 +1529,8 @@ export const waterSeven: OnePieceSaga = {
         { episode: 746, chapter: 801, value: CP0_AGENT },
       ],
       log: {
-        it: 'Arriva dal Cipher Pol N. 5 a cercare Tom, e il saluto di cannone di Franky lo colpisce prima che finisca di dire il suo nome. Vuole i progetti di un’arma antica perché il Governo possa respingere la grande era dei pirati, e quando Tom gli dice di non averli fa venire altri cinque agenti. Poi usa le navi da guerra di Franky per attaccare la nave giudiziaria, deciso a farne ricadere la colpa su Tom.',
-        en: 'He comes from Cipher Pol No. 5 looking for Tom, and Franky’s cannon salute hits him before he can finish saying his name. He wants the blueprints of an ancient weapon so the Government can push back the Great Pirate Era, and when Tom says he has none he calls in five more agents. Then he uses Franky’s battleships to raid the Judicial Ship, meaning to put the blame on Tom.',
+        it: 'Arriva dal Cipher Pol N. 5 a cercare Tom, e il saluto di cannone di Franky lo colpisce prima che finisca di dire il suo nome. Vuole i progetti di un’arma antica perché il Governo possa respingere la grande era dei pirati, e quando Tom gli dice di non averli fa venire altri agenti. Poi usa le navi da guerra di Franky per attaccare la nave giudiziaria, deciso a farne ricadere la colpa su Tom.',
+        en: 'He comes from Cipher Pol No. 5 looking for Tom, and Franky’s cannon salute hits him before he can finish saying his name. He wants the blueprints of an ancient weapon so the Government can push back the Great Pirate Era, and when Tom says he has none he calls in more agents. Then he uses Franky’s battleships to raid the Judicial Ship, meaning to put the blame on Tom.',
       },
       status: [{ episode: 249, value: 'alive' }],
       affiliation: [

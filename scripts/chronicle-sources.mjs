@@ -2565,7 +2565,7 @@ export const CHRONICLE_SOURCES = {
     },
     274: {
       source: 'https://onepiece.fandom.com/wiki/Episode_274',
-      note: "Episode_272 Long Summary: Yokozuna blocks a Juror's ball with his strength; Zoro cuts open the Courthouse door. Episode_273: Yokozuna and the Franky Family hold the door to cover the crew's backs, and the Marines cannot believe Yokozuna is keeping them out. Episode_274: Yokozuna falls under the Jurors' iron balls and the giants cover him, as Oimo and Kashii stop the Marines' shielded charge. #2344: chapter 390, where he falls and the giants arrive.",
+      note: "Episode_272 Long Summary: Yokozuna blocks a Juror's ball with his strength; Zoro cuts open the Courthouse door. Episode_273: Yokozuna and the Franky Family hold the door to cover the crew's backs, and the Marines cannot believe Yokozuna is keeping them out. Episode_274: Yokozuna falls under the Jurors' iron balls and the giants cover him, as Oimo and Kashii stop the Marines' shielded charge. #2344: chapter 391, where the giants hold the door; he falls in 390.",
     },
   },
   'hattori': {
@@ -2593,7 +2593,7 @@ export const CHRONICLE_SOURCES = {
     },
     256: {
       source: 'https://onepiece.fandom.com/wiki/Episode_256',
-      note: "Episode_256 Long Summary: Lulu and Tilestone, aboard the Rocketman with Paulie to avenge Iceburg, are greatly surprised when Paulie names the culprits Lucci, Kaku, Kalifa and Blueno, though they promised not to be, to Paulie's anger; Luffy then offers an alliance against the common enemy, Paulie and Zambai accept, and the Rocketman nears a large wave. Enies Lobby (arc filed 264) left unnamed. #2344: chapter 366, with the four names and the alliance.",
+      note: "Episode_256 Long Summary: Lulu and Tilestone, aboard the Rocketman with Paulie to avenge Iceburg, are greatly surprised when Paulie names the culprits Lucci, Kaku, Kalifa and Blueno, though they promised not to be, to Paulie's anger; Luffy then offers an alliance against the common enemy, Paulie and Zambai accept, and the Rocketman nears a large wave. Enies Lobby (arc filed 264) left unnamed. #2344: chapter 366, with the four names and the alliance; the promise not to be surprised and Paulie's anger are only in the episode, so the text leaves them out.",
     },
   },
   'corgi': {

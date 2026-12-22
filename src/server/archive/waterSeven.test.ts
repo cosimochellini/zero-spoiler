@@ -103,7 +103,7 @@ describe('the Water Seven saga', () => {
   // #2344: the records that moved would have carried these stories with them.
   it.each([
     ['monkey-d-luffy', 'One step higher', 273, 388],
-    ['yokozuna', 'In front of the courthouse', 274, 390],
+    ['yokozuna', 'In front of the courthouse', 274, 391],
     ['peepley-lulu', 'Four names', 256, 366],
     ['sodom-and-gomorrah', 'Go on without me', 270, 383],
     ['sodom-and-gomorrah', 'As far as the courthouse', 272, 385],

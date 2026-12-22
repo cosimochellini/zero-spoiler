@@ -768,7 +768,7 @@ export const waterSevenChronicles = {
     },
     {
       episode: 274,
-      chapter: 390,
+      chapter: 391,
       value: {
         title: { it: 'Davanti al tribunale', en: 'In front of the courthouse' },
         body: {
@@ -842,8 +842,8 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'Quattro nomi', en: 'Four names' },
         body: {
-          it: 'Lulu e [[tilestone|Tilestone]] sono saliti sul Rocketman di [[kokoro|Kokoro]] al seguito di [[paulie|Pauly]], decisi a vendicare [[iceburg|Iceburg]] su chiunque abbia tentato di ucciderlo. Dicci chi sono i colpevoli, gli chiedono, tanto non ci stupiremo. Pauly fa quattro nomi: [[rob-lucci|Lucci]], [[kaku|Kaku]], [[kalifa|Califa]] e [[blueno|Blueno]]. I due caposquadra restano di sasso, perché davano la colpa a tutt’altri, e Pauly si arrabbia per la loro sorpresa. Poi [[monkey-d-luffy|Rufy]] propone un’alleanza: Galley-La, Franky Family e Cappello di Paglia se le sono date, ma adesso hanno un nemico in comune. Pauly e Zanbai accettano, e il treno si lancia contro la prima onda gigante.',
-          en: 'Lulu and [[tilestone|Tilestone]] have climbed aboard [[kokoro|Kokoro]]’s Rocketman behind [[paulie|Paulie]], set on avenging [[iceburg|Iceburg]] on whoever tried to kill him. Tell us who the culprits are, they say, we won’t be shocked. Paulie gives them four names: [[rob-lucci|Lucci]], [[kaku|Kaku]], [[kalifa|Kalifa]] and [[blueno|Blueno]]. The two foremen are floored, because they had been blaming someone else entirely, and Paulie is furious at their surprise. Then [[monkey-d-luffy|Luffy]] offers an alliance: Galley-La, the Franky Family and the Straw Hats have all fought one another, but now they share an enemy. Paulie and Zambai accept, and the train charges at the first great wave.',
+          it: 'Lulu e [[tilestone|Tilestone]] sono saliti sul Rocketman di [[kokoro|Kokoro]] al seguito di [[paulie|Pauly]], decisi a combattere chi ha tentato di uccidere [[iceburg|Iceburg]], anche se non sanno ancora chi sia. Quando glielo chiedono, Pauly fa quattro nomi: [[rob-lucci|Lucci]], [[kaku|Kaku]], [[kalifa|Califa]] e [[blueno|Blueno]]. I due caposquadra restano di sasso. Poi [[monkey-d-luffy|Rufy]] propone un’alleanza: Galley-La, Franky Family e Cappello di Paglia se le sono date, ma adesso hanno un nemico in comune. Pauly e Zanbai accettano, e il treno si lancia contro la prima onda gigante.',
+          en: 'Lulu and [[tilestone|Tilestone]] have climbed aboard [[kokoro|Kokoro]]’s Rocketman behind [[paulie|Paulie]], ready to fight whoever tried to kill [[iceburg|Iceburg]], though they do not yet know who that is. When they ask, Paulie gives them four names: [[rob-lucci|Lucci]], [[kaku|Kaku]], [[kalifa|Kalifa]] and [[blueno|Blueno]]. The two foremen are floored. Then [[monkey-d-luffy|Luffy]] offers an alliance: Galley-La, the Franky Family and the Straw Hats have all fought one another, but now they share an enemy. Paulie and Zambai accept, and the train charges at the first great wave.',
         },
       },
     },
