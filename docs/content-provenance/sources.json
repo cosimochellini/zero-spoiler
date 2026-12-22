@@ -16452,6 +16452,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2110304",
       "contentSha256": "08e71af84489a3d3883e683c55933f1a4e5f7d22325b820d34772a735039459b"
     },
+    "en-Jinbe/History/During_and_After_the_Timeskip.json": {
+      "locale": "en",
+      "title": "Jinbe/History/During and After the Timeskip",
+      "revision": 2141319,
+      "revisionDate": "2026-12-15T03:55:15Z",
+      "url": "https://onepiece.fandom.com/wiki/Jinbe/History/During_and_After_the_Timeskip",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2141319",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2141319",
+      "contentSha256": "c0271189a39beb54f66ae935d0a76bb1ee440c98319f23ad2b8c978758bda95f"
+    },
     "en-Jinbe/Personality_and_Relationships.r2122969.json": {
       "locale": "en",
       "title": "Jinbe/Personality and Relationships",
