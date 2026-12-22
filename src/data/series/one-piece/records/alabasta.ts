@@ -129,8 +129,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 107,
       name: { it: 'Mr. Nine', en: 'Mr. 9' },
       summary: {
-        it: 'Un uomo con la corona in testa che dice di essere un re, entra con la sua socia nello stomaco di una balena per ucciderla e non dice per chi lavora.',
-        en: 'A man in a crown who says he is a king, gets into a whale’s stomach with his partner to kill it, and will not say who he works for.',
+        it: 'Un uomo con la corona in testa che entra con la sua socia nello stomaco di una balena per ucciderla e non dice per chi lavora.',
+        en: 'A man in a crown who gets into a whale’s stomach with his partner to kill it, and will not say who he works for.',
       },
       visual: { art: 'mr-9', tint: 'blue' },
     },
@@ -141,8 +141,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 106,
       name: { it: 'Whisky Peak', en: 'Whisky Peak' },
       summary: {
-        it: 'Una città della Rotta Maggiore fatta di rocce a forma di cactus, dove gli abitanti accolgono i pirati con un banchetto.',
-        en: 'A Grand Line town of cactus-shaped rocks, where the townspeople welcome pirates with a banquet.',
+        it: 'Una città della Rotta Maggiore dove gli abitanti accolgono i pirati con un banchetto.',
+        en: 'A Grand Line town where the townspeople welcome pirates with a banquet.',
       },
       visual: { art: 'whisky-peak-arc', tint: 'acid' },
     },
@@ -165,8 +165,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 114,
       name: { it: 'Miss Monday', en: 'Miss Monday' },
       summary: {
-        it: 'Un’agente vestita da suora che al banchetto sfida i pirati a chi beve di più, con del tè d’orzo nel boccale.',
-        en: 'An agent dressed as a nun who takes on the pirates in a drinking contest at the banquet, with barley tea in her tankard.',
+        it: 'Un’agente vestita da suora che al banchetto sfida i pirati a chi beve di più, finché non crollano addormentati.',
+        en: 'An agent dressed as a nun who takes on the pirates in a drinking contest at the banquet, until they fall asleep.',
       },
       visual: { art: 'miss-monday', tint: 'sand' },
     },
@@ -363,8 +363,8 @@ export const alabasta: OnePieceSaga = {
         ],
       },
       summary: {
-        it: 'Un ballerino con il cappotto da cigno e le scarpe a punta, mandato a Little Garden a occuparsi di Mr. Three.',
-        en: 'A dancer in a swan coat and pointed shoes, sent to Little Garden to deal with Mr. 3.',
+        it: 'Un ballerino con il cappotto da cigno, mandato a Little Garden a occuparsi di Mr. Three.',
+        en: 'A dancer in a swan coat, sent to Little Garden to deal with Mr. 3.',
       },
       visual: { art: 'bon-clay', tint: 'flamingo' },
     },
@@ -415,8 +415,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 136,
       name: { it: 'Kureha', en: 'Kureha' },
       summary: {
-        it: 'Una dottoressa di centotrentanove anni che vive nel castello sulla vetta, beve vino di prugne e per una visita chiede metà dei soldi di una taverna.',
-        en: 'A doctor of a hundred and thirty-nine who lives in the castle on the peak, drinks plum wine and asks half a tavern’s money for a visit.',
+        it: 'Una dottoressa di centotrentanove anni che vive nel castello sulla vetta e per una visita chiede metà dei soldi di una taverna.',
+        en: 'A doctor of a hundred and thirty-nine who lives in the castle on the peak and asks half a tavern’s money for a visit.',
       },
       visual: { art: 'kureha', tint: 'violet' },
     },
@@ -578,8 +578,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 162,
       name: { it: 'Ciglione', en: 'Matsuge' },
       summary: {
-        it: 'Un cammello del deserto con la sella in groppa e le ciglia lunghe, che si lascia cavalcare solo dalle donne della ciurma.',
-        en: 'A saddled desert camel with long eyelashes, who will carry only the women of the crew.',
+        it: 'Un cammello del deserto con la sella e le ciglia lunghe, che porta in groppa Nami e Bibi.',
+        en: 'A saddled desert camel with long eyelashes, who carries Nami and Vivi on his back.',
       },
       visual: { art: 'matsuge', tint: 'ocher' },
     },
@@ -672,8 +672,8 @@ export const alabasta: OnePieceSaga = {
       revealedAtChapter: 170,
       name: { it: 'Miss Merry Christmas', en: 'Miss Merry Christmas' },
       summary: {
-        it: 'Un’agente non più giovane, con la schiena e i fianchi doloranti e la lingua svelta, che allo Spiders Cafe si fa servire un tè orange pekoe e parla al posto del suo compagno lentissimo.',
-        en: 'An older agent with an aching back and hips and a quick tongue, who is served an orange pekoe tea at the Spiders Cafe and does the talking for her slow partner.',
+        it: 'Un’agente non più giovane, con la schiena e i fianchi doloranti e la lingua svelta, che parla al posto del suo compagno lentissimo.',
+        en: 'An older agent with an aching back and hips and a quick tongue, who does the talking for her slow partner.',
       },
       visual: { art: 'miss-merry-christmas', tint: 'red' },
     },
@@ -864,21 +864,21 @@ export const alabasta: OnePieceSaga = {
     },
     'mr-9': {
       relationships: alabastaRelationships['mr-9'],
-      // Ep 63 never names Baroque Works: he says he is a king and that their
-      // work is secret. Zoro names the organisation at the end of ep 64, in
+      // Ep 63 never names Baroque Works: he hunts the whale and says that
+      // their work is secret. Zoro names the organisation at the end of ep 64, in
       // the ch 107 scene where Mr. 9 stands with the agents. The role keeps
       // his cover until then, the pair of his affiliation.
       role: [
         {
           episode: 63,
           chapter: 107,
-          value: { it: 'Sedicente re', en: 'Self-styled king' },
+          value: { it: 'Cacciatore di balene', en: 'Whale hunter' },
         },
         { episode: 64, chapter: 107, value: BW_AGENT_ROLE },
       ],
       log: {
-        it: 'Porta una corona e dice di essere un re. Con la sua socia entra nello stomaco di una balena gigante per ucciderla, perché la sua carne servirebbe alla loro città, e dall’interno prova ad aprirle un buco a colpi di bazooka. Messi fuori combattimento e buttati in mare, i due chiedono un passaggio fino a casa, e sul loro lavoro dicono solo che è segreto.',
-        en: 'He wears a crown and says he is a king. With his partner he gets inside the stomach of a giant whale to kill it, because its meat would serve their town, and tries to blast a hole in it from inside with a bazooka. Knocked out and thrown overboard, the two of them beg a ride home, and say only that their work is secret.',
+        it: 'Porta una corona. Con la sua socia entra nello stomaco di una balena gigante per ucciderla, perché la sua carne servirebbe alla loro città, e dall’interno prova ad aprirle un buco a colpi di bazooka. Messi fuori combattimento e buttati in mare, i due chiedono un passaggio fino a casa, e sul loro lavoro dicono solo che è segreto.',
+        en: 'He wears a crown. With his partner he gets inside the stomach of a giant whale to kill it, because its meat would serve their town, and tries to blast a hole in it from inside with a bazooka. Knocked out and thrown overboard, the two of them beg a ride home, and say only that their work is secret.',
       },
       status: [{ episode: 63, value: 'alive' }],
       affiliation: [
@@ -939,8 +939,8 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships['miss-monday'],
       role: BW_AGENT_ROLE,
       log: {
-        it: 'Al banchetto beve contro Nami vestita da suora, e quello che ha nel boccale è tè d’orzo. Quando i pirati si addormentano si toglie il velo, e si vede che ha le spalle più larghe di chiunque altro in città.',
-        en: 'At the banquet she drinks against Nami in a nun’s habit, and what she has in her tankard is barley tea. When the pirates fall asleep the veil comes off, and her shoulders turn out to be broader than anyone else’s in town.',
+        it: 'Al banchetto, vestita da suora, sfida Nami a chi beve di più. Quando i pirati si addormentano si toglie il velo, e si vede che è una donna alta e muscolosa.',
+        en: 'At the banquet, in a nun’s habit, she takes on Nami in a drinking contest. When the pirates fall asleep the veil comes off, and she turns out to be a tall, muscular woman.',
       },
       status: [{ episode: 64, value: 'alive' }],
       affiliation: [
@@ -1296,8 +1296,8 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships['bon-clay'],
       role: BW_AGENT_ROLE,
       log: {
-        it: 'Veste da ballerino, con le scarpe a punta e un cappotto a tema cigno. Viene mandato a Little Garden a occuparsi di Mr. Three.',
-        en: 'He dresses as a ballet dancer, in pointed shoes and a coat with a swan theme. He is sent to Little Garden to deal with Mr. 3.',
+        it: 'Veste da ballerino, con un cappotto a tema cigno. Viene mandato a Little Garden a occuparsi di Mr. Three.',
+        en: 'He dresses as a ballet dancer, in a coat with a swan theme. He is sent to Little Garden to deal with Mr. 3.',
       },
       status: [
         { episode: 78, value: 'alive' },
@@ -1409,7 +1409,15 @@ export const alabasta: OnePieceSaga = {
       origin: [
         { episode: 82, chapter: 136, place: 'drum-island', value: DRUM_ISLAND },
       ],
-      epithet: [{ episode: 82, value: { it: 'Dottorina', en: 'Doctorine' } }],
+      // Chapter 139 says it first; the first page with it in the anime is that
+      // of episode 85, so both wait for the later pair.
+      epithet: [
+        {
+          episode: 85,
+          chapter: 143,
+          value: { it: 'Dottorina', en: 'Doctorine' },
+        },
+      ],
     },
     'tony-tony-chopper': {
       relationships: alabastaRelationships['tony-tony-chopper'],
@@ -1671,7 +1679,8 @@ export const alabasta: OnePieceSaga = {
       epithet: [
         { episode: 92, value: { it: 'Sir Crocodile', en: 'Sir Crocodile' } },
       ],
-      devilFruit: [{ episode: 112, value: ['sand-sand-fruit'] }],
+      // He names it to Vivi and the crew in his casino.
+      devilFruit: [{ episode: 106, chapter: 170, value: ['sand-sand-fruit'] }],
       bounty: [{ episode: 1086, value: 1_965_000_000 }],
       chronicle: alabastaChronicles.crocodile,
     },
@@ -1883,8 +1892,8 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships.matsuge,
       role: { it: 'Cammello del deserto', en: 'Desert camel' },
       log: {
-        it: 'La ciurma lo ha incontrato nel deserto, il giorno in cui ha sconfitto una lucertola gigante. Si lascia cavalcare solo da Nami e Bibi, e degli uomini non si cura. Nami lo ha chiamato Ciglione, per via delle ciglia.',
-        en: 'The crew met him in the desert, on the day it beat a giant lizard. He lets only Nami and Vivi ride him, and pays the men no attention. Nami named him Matsuge, for his eyelashes.',
+        it: 'La ciurma lo ha incontrato nel deserto, il giorno in cui ha sconfitto una lucertola gigante. Accetta di portare Nami e Bibi nel deserto. Nami lo ha chiamato Ciglione, per via delle ciglia.',
+        en: 'The crew met him in the desert, on the day it beat a giant lizard. He agrees to carry Nami and Vivi across the desert. Nami named him Matsuge, for his eyelashes.',
       },
       status: [{ episode: 97, value: 'alive' }],
       affiliation: [
@@ -1982,8 +1991,8 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships['mr-4'],
       role: BW_OFFICER_ROLE,
       log: {
-        it: 'È lentissimo: gli serve molto tempo anche solo per dire poche parole. Porta con sé una mazza da baseball e un fucile a forma di cane, e allo Spiders Cafe gli servono un tè alla mela. La collega con cui lavora parla per tutti e due, e dà a lui la colpa dei suoi dolori.',
-        en: 'He is extremely slow: it takes him a long time to get out even a few words. He carries a baseball bat and a dog-shaped gun, and is served an apple tea at the Spiders Cafe. The colleague he works with does the talking for both of them, and blames him for her aches.',
+        it: 'È lentissimo: gli serve molto tempo anche solo per dire poche parole. Porta con sé una mazza da baseball e un fucile a forma di cane. La collega con cui lavora parla per tutti e due, e dà a lui la colpa dei suoi dolori.',
+        en: 'He is extremely slow: it takes him a long time to get out even a few words. He carries a baseball bat and a dog-shaped gun. The colleague he works with does the talking for both of them, and blames him for her aches.',
       },
       status: [
         { episode: 103, value: 'alive' },
@@ -1997,8 +2006,8 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships['miss-merry-christmas'],
       role: BW_OFFICER_ROLE,
       log: {
-        it: 'È una donna bassa e robusta che entra allo Spiders Cafe lamentandosi della schiena e dei fianchi e dandone la colpa al suo compagno. Parla in fretta e si fa servire un tè orange pekoe. Lavora con un agente lentissimo e parla al posto suo.',
-        en: 'She is a short, stout woman who walks into the Spiders Cafe complaining about her back and hips and blaming her partner for it. She talks fast and is served an orange pekoe tea. She works with an extremely slow agent and speaks for him.',
+        it: 'È una donna bassa e robusta che entra allo Spiders Cafe lamentandosi della schiena e dei fianchi e dandone la colpa al suo compagno. Parla in fretta. Lavora con un agente lentissimo e parla al posto suo.',
+        en: 'She is a short, stout woman who walks into the Spiders Cafe complaining about her back and hips and blaming her partner for it. She talks fast. She works with an extremely slow agent and speaks for him.',
       },
       status: [
         { episode: 103, value: 'alive' },
@@ -2019,8 +2028,8 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships.toto,
       role: { it: 'Abitante di Yuba', en: 'Resident of Yuba' },
       log: {
-        it: 'Yuba era la base dei ribelli finché la sabbia non l’ha sepolta, e lui è l’unico rimasto. Scava ogni giorno in cerca dell’acqua sparita tre anni fa, e all’inizio ha scambiato i viaggiatori per ribelli e li ha aggrediti. È il padre di Kosa, e piange quando riconosce Bibi.',
-        en: 'Yuba was the rebels’ base until the sand buried it, and he is the only one who stayed. He digs every day for the water that dried up three years ago, and at first took the travellers for rebels and went for them. He is Kohza’s father, and he weeps when he recognises Vivi.',
+        it: 'Yuba era la base dei ribelli finché la sabbia non l’ha sepolta, e lui è l’unico rimasto. Scava ogni giorno in cerca dell’acqua sparita tre anni fa, e all’inizio ha scambiato i viaggiatori per ribelli e li ha aggrediti. È il padre di Kosa, e tra i viaggiatori riconosce Bibi.',
+        en: 'Yuba was the rebels’ base until the sand buried it, and he is the only one who stayed. He digs every day for the water that dried up three years ago, and at first took the travellers for rebels and went for them. He is Kohza’s father, and he recognises Vivi among the travellers.',
       },
       status: [{ episode: 103, value: 'alive' }],
       affiliation: [

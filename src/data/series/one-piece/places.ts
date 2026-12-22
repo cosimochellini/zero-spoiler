@@ -133,7 +133,7 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     landmark: { it: 'I due fari', en: 'The two lighthouses' },
     log: {
       it: 'Ai piedi della Reverse Mountain, dove la corrente che ha portato la nave in cima alla montagna la fa scendere nella Rotta Maggiore. Un vecchio custodisce uno dei due fari e si prende cura di una balena che sbatte la testa contro la scogliera, in attesa da cinquant’anni di un gruppo di pirati.',
-      en: 'At the foot of Reverse Mountain, where the current that carried the ship up the mountain brings it down into the Grand Line. An old man keeps one of the two lighthouses and looks after a whale that rams its head against the cliff, waiting fifty years for a group of pirates.',
+      en: 'At the foot of Reverse Mountain, where the current that carried the ship up the mountain brings it down into the Grand Line. An old man keeps one of the two lighthouses and looks after a whale that rams its head against the cliff, which has been waiting fifty years for a group of pirates.',
     },
     filedHere: ['laboon', 'crocus', 'mr-9'],
   },

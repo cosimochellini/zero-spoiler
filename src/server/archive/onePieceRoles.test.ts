@@ -197,7 +197,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         episode: 64,
         chapter: 107,
         onRecordChapter: true,
-        from: role('Sedicente re', 'Self-styled king'),
+        from: role('Cacciatore di balene', 'Whale hunter'),
         to: role('Agente di Baroque Works', 'Baroque Works agent'),
       },
     ],

@@ -511,7 +511,7 @@ const retained = {
     type: { en: 'Weapon companion', it: 'Compagno d’armi' },
     summary: {
       en: 'Lassoo fires the exploding balls that Mr. 4 strikes with his bat.',
-      it: 'Lassoo spara le palle esplosive che Mr. Four colpisce con la mazza.',
+      it: 'Laassiù spara le palle esplosive che Mr. Four colpisce con la mazza.',
     },
   },
   christmasUsopp: {
@@ -567,7 +567,7 @@ const retained = {
     type: { en: 'Combat partner', it: 'Compagno di combattimento' },
     summary: {
       en: 'Lassoo supplies Mr. 4 with the exploding balls used in their attacks.',
-      it: 'Lassoo fornisce a Mr. Four le palle esplosive usate nei loro attacchi.',
+      it: 'Laassiù fornisce a Mr. Four le palle esplosive usate nei loro attacchi.',
     },
   },
   guardsCobra: {

@@ -1044,8 +1044,8 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Mandato contro Mr. Three', en: 'Sent after Mr. 3' },
         body: {
-          it: 'Ad Alabasta una nave è pronta a salpare, e il suo capitano viene chiamato a bordo. È Mr. Two Bon Kure di Baroque Works, un ballerino con un cappotto a forma di cigno e scarpe da danza a punta. I suoi ordini lo mandano a Little Garden, dove [[mr-3|Mr. Three]] è andato a uccidere la principessa e i pirati che viaggiano con lei. Bon Kure non è mandato ad aiutarlo. Il suo compito è occuparsi proprio di Mr. Three.',
-          en: 'In Alabasta, a ship is ready to sail and its captain is called aboard. He is Bon Clay of Baroque Works, known as Mr. 2: a dancer in a swan coat and pointed ballet shoes. His orders send him to Little Garden, where [[mr-3|Mr. 3]] went to kill the princess and the pirates travelling with her. Bon Clay is not being sent to help him. His job is to deal with Mr. 3 himself.',
+          it: 'Ad Alabasta una nave è pronta a salpare, e il suo capitano viene chiamato a bordo. È Mr. Two Bon Kure di Baroque Works, un ballerino con un cappotto a forma di cigno. I suoi ordini lo mandano a Little Garden, dove [[mr-3|Mr. Three]] è andato a uccidere la principessa e i pirati che viaggiano con lei. Bon Kure non è mandato ad aiutarlo. Il suo compito è occuparsi proprio di Mr. Three.',
+          en: 'In Alabasta, a ship is ready to sail and its captain is called aboard. He is Bon Clay of Baroque Works, known as Mr. 2: a dancer in a swan coat. His orders send him to Little Garden, where [[mr-3|Mr. 3]] went to kill the princess and the pirates travelling with her. Bon Clay is not being sent to help him. His job is to deal with Mr. 3 himself.',
         },
       },
     },

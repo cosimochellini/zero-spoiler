@@ -501,6 +501,7 @@ describe('the facts a bookmark reaches', () => {
     ['usopp', 258, 368, 'Sogeking'],
     ['boa-hancock', 410, 516, 'Pirate Empress'],
     ['caesar-clown', 588, 663, 'Master'],
+    ['kureha', 85, 143, 'Doctorine'],
   ] as const)(
     'opens the epithet of %s at episode %i and chapter %i',
     (...[id, episode, chapter, epithet]) => {
@@ -513,6 +514,18 @@ describe('the facts a bookmark reaches', () => {
       expect(shown({ mode: 'chapter', chapter })).toBe(epithet)
     },
   )
+
+  // #2340: he names it to Vivi and the crew in his casino.
+  it.each([
+    [{ mode: 'episode', episode: 105 }, false],
+    [{ mode: 'episode', episode: 106 }, true],
+    [{ mode: 'chapter', chapter: 169 }, false],
+    [{ mode: 'chapter', chapter: 170 }, true],
+  ] as const)('at %o names Crocodile’s fruit: %s', (bookmark, named) => {
+    const page = JSON.stringify(characterPage('crocodile', bookmark, 'en'))
+
+    expect(page.includes('Sand-Sand Fruit')).toBe(named)
+  })
 
   // #2329: ch 487 p. 9 / ep 379.
   it.each([
