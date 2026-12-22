@@ -692,7 +692,7 @@ export const egghead: OnePieceSaga = {
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
       affiliation: [
-        { episode: 1092, value: SHAKA_SATELLITE },
+        { episode: 1092, chapter: 1065, value: SHAKA_SATELLITE },
         // Episode 1110 adapts chapter 1077, where he is shot in the head.
         { episode: 1110, chapter: 1077, value: DESTROYED },
         // Episode 1155 adapts chapter 1125, where Edison rebuilds a body
@@ -723,6 +723,7 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1092,
+          chapter: 1062,
           value: {
             it: 'Satellite di Vegapunk, Punk-02 Evil',
             en: 'Vegapunk satellite, Punk-02 Evil',
@@ -930,6 +931,7 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1092,
+          chapter: 1062,
           value: {
             it: 'Satellite di Vegapunk, Punk-05 Violence',
             en: 'Vegapunk satellite, Punk-05 Violence',

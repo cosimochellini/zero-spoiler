@@ -327,7 +327,7 @@ export const thrillerBark: OnePieceSaga = {
         en: 'He drifted for a long time on a ghost ship in a sunless sea, with no crew and no shadow. He died once and his fruit brought him back, but the body he found again was already bare bones. He asks the navigator to show him her panties, then accepts Luffy’s invitation to join the crew on the spot.',
       },
       status: [
-        { episode: 339, value: 'alive' },
+        { episode: 339, chapter: 443, value: 'alive' },
         // Episode 820 adapts chapter 853: Big Mom beats him in the Room of
         // Treasure and keeps hold of him (#2294).
         { episode: 820, chapter: 853, value: 'captured' },
@@ -394,12 +394,13 @@ export const thrillerBark: OnePieceSaga = {
         it: 'I fantasmi che vagano per Thriller Bark, attraverso i muri e le persone, sono suoi, e grazie a loro vede quello che succede sull’isola: chi viene attraversato da un fantasma si accascia a terra, dispiaciuto di essere al mondo. Quando loro sono in giro, anche lei è in giro con loro. Comanda un reparto di zombie dell’isola, e nelle sue stanze la serve un grosso orso rattoppato.',
         en: 'The ghosts that drift through Thriller Bark, through walls and through people, are hers, and she sees through them what goes on across the island: whoever a ghost passes through drops to the floor, sorry to be alive. While they are out, she is out with them. She commands a unit of the island’s zombies, and a big patchwork bear waits on her in her rooms.',
       },
-      status: [{ episode: 343, value: 'alive' }],
+      status: [{ episode: 343, chapter: 449, value: 'alive' }],
       affiliation: [
         {
           episode: 343,
+          chapter: 452,
           factions: ['thriller-bark-pirates'],
-          value: { it: 'Pirati di Thriller Bark', en: 'Thriller Bark Pirates' },
+          value: { it: 'Thriller Bark', en: 'Thriller Bark' },
         },
       ],
       epithet: [
@@ -438,7 +439,7 @@ export const thrillerBark: OnePieceSaga = {
       // The zombie carries someone's shadow, and whose is not known until the
       // real Lola comes on at 370, which adapts chapter 476.
       status: [
-        { episode: 345, value: 'unknown' },
+        { episode: 345, chapter: 455, value: 'unknown' },
         { episode: 370, chapter: 476, value: 'alive' },
       ],
       affiliation: [
@@ -532,7 +533,7 @@ export const thrillerBark: OnePieceSaga = {
         en: 'Unseen, he holds five pirates back on their own ship, then corners a woman in the mansion bath and tells her she will be his bride. In the graveyard he calls the zombie soldiers up out of their graves, and lets himself be seen only once they are standing. They chant his name, and in the same breath they call him a pervert.',
       },
       status: [
-        { episode: 343, value: 'alive' },
+        { episode: 343, chapter: 449, value: 'alive' },
         // Episode 917 adapts chapter 925, where Moria finds Shiryu turning
         // invisible with his fruit and learns he was killed for it.
         { episode: 917, chapter: 925, value: 'deceased' },
@@ -540,10 +541,11 @@ export const thrillerBark: OnePieceSaga = {
       affiliation: [
         {
           episode: 343,
+          chapter: 452,
           factions: ['thriller-bark-pirates'],
           value: {
-            it: 'Pirati di Thriller Bark, generale dei soldati zombie',
-            en: 'Thriller Bark Pirates, general of the zombie soldiers',
+            it: 'Thriller Bark, generale dei soldati zombie',
+            en: 'Thriller Bark, general of the zombie soldiers',
           },
         },
       ],
@@ -645,13 +647,14 @@ export const thrillerBark: OnePieceSaga = {
         it: 'È il pezzo più grosso della collezione del padrone dell’isola: un gigante morto da secoli, tenuto in una cella di ghiaccio finché non arriva l’ombra giusta da mettergli dentro. Quando si rialza sfonda con un pugno la parete della cella, e ha la testa di un bambino che scopre il mondo. Le leggende dicono che in vita trascinasse i continenti.',
         en: 'He is the largest piece in the island master’s collection: a giant dead for centuries, kept in an ice cellar until the right shadow comes along to put inside him. Once he stands he punches through the freezer wall, and he has the mind of a child discovering the world. The legends say that in life he dragged continents about.',
       },
-      status: [{ episode: 358, value: 'deceased' }],
+      status: [{ episode: 358, chapter: 472, value: 'deceased' }],
       affiliation: [
         {
           episode: 358,
+          chapter: 472,
           value: {
-            it: 'Pirati di Thriller Bark, zombie speciale',
-            en: 'Thriller Bark Pirates, special zombie',
+            it: 'Thriller Bark, zombie speciale',
+            en: 'Thriller Bark, special zombie',
           },
         },
       ],
@@ -747,10 +750,11 @@ export const thrillerBark: OnePieceSaga = {
         it: 'Per tutta una cena resta appeso alla parete come un trofeo di caccia qualunque, e guarda gli ospiti mangiare. Quando i ritratti e il tappeto prendono vita intorno a loro, ride, si proclama capo degli zombie della stanza e lancia una delle sue spade contro Usop; lo manca e la pianta nella schiena del tappeto di pelle d’orso, che se la prende con l’uomo sbagliato. Ride di tutto, e sorride anche quando le cose gli vanno male.',
         en: 'For a whole dinner he hangs on the wall like any hunting trophy and watches the guests eat. When the portraits and the rug come to life around them, he laughs, declares himself the leader of the zombies in the room and throws one of his swords at Usopp; it misses and lands in the back of the bear-skin rug, which blames the wrong man. He laughs at everything, and keeps grinning even when things go badly for him.',
       },
-      status: [{ episode: 341, value: 'deceased' }],
+      status: [{ episode: 341, chapter: 447, value: 'deceased' }],
       affiliation: [
         {
           episode: 341,
+          chapter: 452,
           value: {
             it: 'Villa di Hogback, capo degli zombie della sala da pranzo',
             en: 'Hogback’s mansion, leader of the dining-room zombies',
@@ -774,13 +778,14 @@ export const thrillerBark: OnePieceSaga = {
         en: 'He welcomes Perona home when her ghosts drift back to the mansion, and she answers by telling him to be quiet: a bear who looks like him has no business with such a deep voice, and whoever is not cute is not fit to work for her. He takes her orders with a nod where he can and a mumble where he cannot, and is scolded for the mumble. When she leaves for the pirates’ ship, he waves her goodbye.',
       },
       status: [
-        { episode: 345, value: 'unknown' },
+        { episode: 345, chapter: 451, value: 'unknown' },
         // Episode 348 adapts chapter 454: the trio realise he is a zombie.
         { episode: 348, chapter: 454, value: 'deceased' },
       ],
       affiliation: [
         {
           episode: 345,
+          chapter: 451,
           value: {
             it: 'Thriller Bark, servitore di Perona',
             en: 'Thriller Bark, Perona’s servant',
@@ -796,10 +801,11 @@ export const thrillerBark: OnePieceSaga = {
         it: 'Absalom lo richiama da sotto terra insieme agli altri generali per la caccia notturna, e lui è l’ultimo a passare dalla porta, con il singhiozzo e una bottiglia che non molla mai. Absalom gli ricorda che da vivo era un pirata famigerato, e si dispera nel vedere che cosa ne è rimasto. Sotto la giacca da capitano, due spade gli sono ancora conficcate nella pancia.',
         en: 'Absalom calls him up out of the ground with the other generals for the night hunt, and he is the last one through the door, hiccuping over a bottle he never puts down. Absalom reminds him that he was a notorious pirate while he lived, and despairs at what is left of him. Under his captain’s coat, two swords are still stuck in his belly.',
       },
-      status: [{ episode: 345, value: 'deceased' }],
+      status: [{ episode: 345, chapter: 455, value: 'deceased' }],
       affiliation: [
         {
           episode: 345,
+          chapter: 455,
           value: {
             it: 'Thriller Bark, generale zombie; un tempo pirata famigerato',
             en: 'Thriller Bark, zombie general; once a notorious pirate',
@@ -821,10 +827,11 @@ export const thrillerBark: OnePieceSaga = {
         it: 'Quando vede una manciata di pirati stendere gli zombie del cimitero, esce dal buio e li supplica di battere l’uomo che gli ha rubato l’ombra, Moria della Flotta dei Sette. Li avverte che chi resta senza ombra brucia alla luce del sole e che l’isola è in realtà una nave gigantesca. Tutti lo hanno preso per uno zombie, ma è soltanto un vecchio malconcio e pieno di ferite.',
         en: 'When he sees a handful of pirates flatten the graveyard zombies, he steps out of the dark and begs them to beat the man who stole his shadow, Moria of the Seven Warlords. He warns them that anyone left without a shadow burns in the sunlight, and that the island is really a gigantic ship. Everyone took him for a zombie, but he is only a battered, badly injured old man.',
       },
-      status: [{ episode: 375, value: 'alive' }],
+      status: [{ episode: 375, chapter: 483, value: 'alive' }],
       affiliation: [
         {
           episode: 375,
+          chapter: 483,
           value: {
             it: 'Associazione vittime del furto d’ombra, presidente onorario',
             en: 'Thriller Bark Victims’ Association, honorary president',
@@ -859,10 +866,11 @@ export const thrillerBark: OnePieceSaga = {
         it: 'È uno dei general zombie della villa, un cadavere pieno di cicatrici con le sue sciabole e un uccellino in testa, rimesso in piedi insieme a guerrieri che in vita si erano fatti un nome. Lancia i fendenti volanti di Zoro e ne ripete le frasi parola per parola, al punto che Rufy lo scambia per il suo compagno. Alla domanda risponde che si chiama Jigoro.',
         en: 'He is one of the mansion’s General Zombies, a scarred corpse with his sabres and a little bird on his head, set back on his feet alongside warriors who made names for themselves in life. He throws Zoro’s flying slashes and repeats Zoro’s words to the letter, so closely that Luffy takes him for his crewmate. Asked, he says his name is Jigoro.',
       },
-      status: [{ episode: 346, value: 'deceased' }],
+      status: [{ episode: 346, chapter: 452, value: 'deceased' }],
       affiliation: [
         {
           episode: 346,
+          chapter: 452,
           value: {
             it: 'Thriller Bark, generale zombie',
             en: 'Thriller Bark, zombie general',
@@ -885,10 +893,11 @@ export const thrillerBark: OnePieceSaga = {
         it: 'Era lui a tessere la ragnatela che ha intrappolato la Sunny, e i suoi topi-ragno hanno portato via i Cappello di Paglia uno alla volta, sbucando dal buio o da un angolo cieco. Fermava gli intrusi sui ponti della villa sparando dai palmi una tela che il fuoco distrugge. Uno spadaccino scheletro lo ha fatto a pezzi con un fendente solo, e la sua ombra è volata via.',
         en: 'He spun the web that trapped the Sunny, and his spider mice carried the Straw Hats off one at a time, out of the dark or from a blind spot. He stopped intruders on the mansion’s bridges by shooting from his palms a web that fire destroys. A skeleton swordsman cut through him with a single stroke, and his shadow flew away.',
       },
-      status: [{ episode: 349, value: 'deceased' }],
+      status: [{ episode: 349, chapter: 456, value: 'deceased' }],
       affiliation: [
         {
           episode: 349,
+          chapter: 456,
           value: {
             it: 'Thriller Bark, capitano dei topi-ragno',
             en: 'Thriller Bark, captain of the spider mice',
@@ -907,13 +916,20 @@ export const thrillerBark: OnePieceSaga = {
         it: 'Sono salpati con i Pirati di Rolling agli ordini di Laura, e si nascondono nella foresta di Thriller Bark senza ombra, insieme alle altre vittime dell’isola. Hanno imparato che l’ombra di uno zombie purificato si può catturare e infilare in un corpo vivo, e ne hanno messe da parte parecchie. Da soli non possono battere Moria, così aspettano qualcuno abbastanza forte a cui prestarle.',
         en: 'They sailed with the Rolling Pirates under Lola, and they hide without shadows in the forest of Thriller Bark, with the island’s other victims. They have learned that the shadow of a purified zombie can be caught and pushed into a living body, and they have put a good many aside. They cannot beat Moria on their own, so they wait for someone strong enough to lend them to.',
       },
-      status: [{ episode: 370, value: 'alive' }],
+      status: [{ episode: 370, chapter: 476, value: 'alive' }],
       affiliation: [
         {
           episode: 370,
+          chapter: 476,
+          value: { it: 'Pirati di Rolling', en: 'Rolling Pirates' },
+        },
+        // Spoil, its president, names the association.
+        {
+          episode: 375,
+          chapter: 483,
           value: {
-            it: 'Pirati di Rolling; Associazione delle Vittime',
-            en: 'Rolling Pirates; Victim Association',
+            it: 'Pirati di Rolling; Associazione vittime del furto d’ombra',
+            en: 'Rolling Pirates; Thriller Bark Victims’ Association',
           },
         },
       ],

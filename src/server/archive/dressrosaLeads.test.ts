@@ -473,7 +473,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'caesar-clown',
     [
-      ['alive', 588, 664],
+      ['alive', 588, 663],
       ['captured', 621, 695],
       ['alive', 843, 872],
     ],
@@ -488,7 +488,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'vergo',
     [
-      ['alive', 598, 673],
+      ['alive', 598, 672],
       ['deceased', 624, 698],
     ],
   ],
@@ -510,14 +510,14 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'pica',
     [
-      ['alive', 652, 742],
+      ['alive', 652, 722],
       ['imprisoned', 735, 792],
     ],
   ],
   [
     'sugar',
     [
-      ['alive', 663, 742],
+      ['alive', 663, 731],
       ['imprisoned', 735, 792],
     ],
   ],
@@ -564,7 +564,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
     ],
   ],
   ['bartolomeo', [['alive', 635, 706]]],
-  ['issho', [['alive', 634, 708]]],
+  ['issho', [['alive', 634, 706]]],
   ['maynard', [['alive', 634, 708]]],
   ['bastille', [['alive', 647, 717]]],
 ]
@@ -578,7 +578,7 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
   [
     'caesar-clown',
     [
-      ['Punk Hazard, master of the laboratory', 588, 664],
+      ['Punk Hazard, master of the laboratory', 588, 663],
       [
         'Punk Hazard, master of the laboratory; Doflamingo’s employee',
         599,
@@ -592,7 +592,7 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
   [
     'kinemon',
     [
-      ['Samurai of Wano, in search of his son', 598, 673],
+      ['Samurai of Wano, in search of his son', 598, 672],
       ['Nine Red Scabbards', 927, 932],
     ],
   ],

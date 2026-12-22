@@ -43,7 +43,7 @@ const WANO = { it: 'Paese di Wano', en: 'Wano Country' }
 // Dagama's, Abdullah's and Jeet's status: they lose in the colosseum and
 // share the dungeon until the toys turn back.
 const DROPPED_AT_657: CharacterDossier['status'] = [
-  { episode: 633, value: 'alive' },
+  { episode: 633, chapter: 704, value: 'alive' },
   // Episode 657 adapts chapter 725: the beaten fighters are dropped into the
   // dungeon under the ring.
   { episode: 657, chapter: 725, value: 'captured' },
@@ -742,8 +742,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 704,
       name: { it: 'Dagama', en: 'Dagama' },
       summary: {
-        it: 'Lo stratega del Regno di Prodence, venuto al torneo del colosseo con il suo re, che accusato di comprarsi gli alleati risponde che nella sala tutti stanno tramando qualcosa.',
-        en: 'The tactician of the Prodence Kingdom, come to the colosseum tournament with his king, who is accused of buying himself allies and answers that everyone in the room is plotting something.',
+        it: 'Un gladiatore del Regno di Prodence, venuto al torneo del colosseo con il suo re, che accusato di comprarsi gli alleati risponde che nella sala tutti stanno tramando qualcosa.',
+        en: 'A gladiator from the Prodence Kingdom, come to the colosseum tournament with his king, who is accused of buying himself allies and answers that everyone in the room is plotting something.',
       },
       visual: { art: 'dagama', tint: 'yellow' },
     },
@@ -1016,10 +1016,11 @@ export const dressrosa: OnePieceSaga = {
         it: 'È stato tagliato in tre, e la testa, il busto e le gambe finiscono in angoli diversi dell’isola. Non sopporta i pirati e glielo dice in faccia, poi si inginocchia per ringraziare chi gli riporta il busto. Con la spada taglia anche le fiamme, ed è venuto sull’isola per suo figlio, senza il quale non intende ripartire.',
         en: 'He has been cut into three, and his head, his torso and his legs end up in different corners of the island. He cannot stand pirates and says so to their faces, then kneels to thank the one who brings back his torso. He cuts flame itself with his sword, and he came to the island for his son, whom he will not leave without.',
       },
-      status: [{ episode: 598, value: 'alive' }],
+      status: [{ episode: 598, chapter: 672, value: 'alive' }],
       affiliation: [
         {
           episode: 598,
+          chapter: 672,
           value: {
             it: 'Samurai di Wano, in cerca di suo figlio',
             en: 'Samurai of Wano, in search of his son',
@@ -1082,7 +1083,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'His men call him the Master, and he gives his orders from the laboratory as a shape of gas. When the G-5 Marines force their way to the island, he has the ships moored at the front hidden and refuses to show himself. Smoker finds the letters CC on a ship hidden beside the laboratory and names him: a scientist who once worked with Vegapunk.',
       },
       status: [
-        { episode: 588, value: 'alive' },
+        { episode: 588, chapter: 663, value: 'alive' },
         // Episode 621 adapts chapter 695, where Usopp's last shot locks him in
         // seastone handcuffs as Buffalo flies off with him; he stays a hostage.
         { episode: 621, chapter: 695, value: 'captured' },
@@ -1093,6 +1094,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 588,
+          chapter: 663,
           factions: ['punk-hazard'],
           value: {
             it: 'Punk Hazard, padrone del laboratorio',
@@ -1218,7 +1220,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'He arrives at the laboratory on a tanker with a scrap of food stuck to his cheek, and Law recognises him at once. He knocks Law down without effort and tells him to say Vergo-san, not Vergo. He knows that Monet was sent to the island to keep an eye on Caesar.',
       },
       status: [
-        { episode: 598, value: 'alive' },
+        { episode: 598, chapter: 672, value: 'alive' },
         // Episode 620 only has an explosion. Episode 624 adapts chapter 698,
         // where the G-5 men say he died.
         { episode: 624, chapter: 698, value: 'deceased' },
@@ -1348,6 +1350,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 618,
+          chapter: 692,
           factions: ['donquixote-pirates'],
           value: {
             it: 'Pirati di Donquijote, assassina e domestica',
@@ -1462,7 +1465,7 @@ export const dressrosa: OnePieceSaga = {
         it: 'Al tavolo della roulette i croupier continuano a dire nero e lui continua a perdere, perché non può vedere la ruota. Quando i loro uomini gli si rivoltano contro chiede a un ragazzo di spostarsi, li schiaccia sotto un peso che lascia un buco nel pavimento, dice che certe brutture è meglio non vederle e si offre di pagare i danni. Più tardi un aiutante gli porge il mantello, e lui chiede navi e medici e vuole contare prima le persone da proteggere che i nemici.',
         en: 'At the roulette table the croupiers keep calling black and he keeps losing, because he cannot see the wheel. When their men turn on him he asks a young man to step aside, crushes them under a weight that leaves a hole in the floor, says some ugly things are better unseen and offers to pay for the repairs. Later an aide hands him his coat, and he asks for ships and medics and wants to count the people he has to protect before the enemy.',
       },
-      status: [{ episode: 634, value: 'alive' }],
+      status: [{ episode: 634, chapter: 706, value: 'alive' }],
       // Chapter 705 shows him put on his admiral's coat as Fujitora, before
       // his record's chapter: both steps sit at the record pair (#2135).
       affiliation: [
@@ -1816,7 +1819,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'He takes part in the tournament of the Corrida Colosseum for the Flame-Flame Fruit. He fights in Block B, where his opponents include the king of Prodence, Bartolomeo and Bellamy.',
       },
       status: [
-        { episode: 636, value: 'alive' },
+        { episode: 636, chapter: 708, value: 'alive' },
         // Episode 657 adapts chapter 725: the tournament's losers, Blue Gilly
         // among them, are dropped into a dungeon under the colosseum.
         { episode: 657, chapter: 725, value: 'captured' },
@@ -1827,6 +1830,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 636,
+          chapter: 708,
           value: { it: 'Combattente del colosseo', en: 'Colosseum fighter' },
         },
         {
@@ -2011,7 +2015,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'When the announcer introduces the fighters of Block B, he calls him a master of fish-man karate and a martial artist of fish-man jujutsu.',
       },
       status: [
-        { episode: 636, value: 'alive' },
+        { episode: 636, chapter: 708, value: 'alive' },
         // Episode 657 adapts chapter 725: the tournament's losers, Hack
         // among them, are dropped into a dungeon under the colosseum.
         { episode: 657, chapter: 725, value: 'captured' },
@@ -2022,6 +2026,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 636,
+          chapter: 708,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
         {
@@ -2118,7 +2123,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'She sits beside Doflamingo outside the palace and eats grapes off her fingers while Baby 5 attacks him. When he leaves the palace, she goes looking for him and tells Lao G that his room is empty and the window wide open.',
       },
       status: [
-        { episode: 663, value: 'alive' },
+        { episode: 663, chapter: 731, value: 'alive' },
         // Episode 735 adapts chapter 792, where the Marines round up the
         // Donquixote officers, Sugar among them, in seastone.
         { episode: 735, chapter: 792, value: 'imprisoned' },
@@ -2126,6 +2131,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 663,
+          chapter: 731,
           factions: ['donquixote-pirates'],
           value: DONQUIXOTE_PIRATES,
         },
@@ -2194,7 +2200,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'He sits in the palace with Diamante and Trebol while Doflamingo leaves the colosseum’s prize with Diamante. The seats of the family’s closest members are marked with card suits, and his is the spade. He stays in shadow and says nothing.',
       },
       status: [
-        { episode: 652, value: 'alive' },
+        { episode: 652, chapter: 722, value: 'alive' },
         // Episode 735 adapts chapter 792, where the Marines round up the
         // Donquixote officers, Pica among them, in seastone.
         { episode: 735, chapter: 792, value: 'imprisoned' },
@@ -2393,7 +2399,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'He wears a long black coat studded with gold, goggles and a white mask over the lower half of his face. When Baby 5 attacks Doflamingo outside the palace, he shoots her to calm her down.',
       },
       status: [
-        { episode: 653, value: 'alive' },
+        { episode: 653, chapter: 723, value: 'alive' },
         // Episode 735 adapts chapter 792, where the Marines round up the
         // Donquixote officers, Gladius among them, in seastone.
         { episode: 735, chapter: 792, value: 'imprisoned' },
@@ -2401,6 +2407,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 653,
+          chapter: 723,
           factions: ['donquixote-pirates'],
           value: DONQUIXOTE_PIRATES,
         },
@@ -2870,10 +2877,11 @@ export const dressrosa: OnePieceSaga = {
         it: 'È una delle stelle del colosseo delle corride e ne ha vinto il torneo mensile cinquantuno volte. Nella sala d’attesa prende l’arrivo di un nuovo concorrente piccolo e barbuto come uno scherzo fatto all’arena, dove il pubblico vuole vedere soltanto i forti, e lo attacca a pugni. Finisce piantato nel pavimento dopo una sola proiezione, e dal torneo viene cacciato lui.',
         en: 'He is one of the stars of the Corrida Colosseum and has won its monthly tournament fifty-one times. In the waiting room he takes the arrival of a small, bearded newcomer as a joke played on the arena, where the crowd wants to see only the strong, and goes at him with his fists. He ends up planted in the floor after a single throw, and it is he who is thrown out of the tournament.',
       },
-      status: [{ episode: 633, value: 'alive' }],
+      status: [{ episode: 633, chapter: 704, value: 'alive' }],
       affiliation: [
         {
           episode: 633,
+          chapter: 704,
           value: {
             it: 'Colosseo delle corride, gladiatore',
             en: 'Corrida Colosseum, gladiator',
@@ -2892,10 +2900,11 @@ export const dressrosa: OnePieceSaga = {
         it: 'Dalla sua postazione presenta al pubblico il premio del torneo e i combattenti, e racconta ogni blocco colpo per colpo. Dovrebbe restare imparziale, ma quando il suo preferito cade si lamenta ad alta voce, e un collega deve ricordargli il suo ruolo. Ama i grandi nomi e i colpi forti, e quando il re combattente ha ripulito il ring con un pugno solo aveva già cominciato ad annunciarne la vittoria.',
         en: 'From his booth he presents the tournament’s prize and its fighters to the crowd, and calls every block blow by blow. He is supposed to stay impartial, but when his favourite goes down he groans out loud, and a colleague has to remind him of his job. He loves a big name and a hard hit, and when the fighting king cleared the ring with a single punch he had already begun to announce the win.',
       },
-      status: [{ episode: 638, value: 'alive' }],
+      status: [{ episode: 638, chapter: 709, value: 'alive' }],
       affiliation: [
         {
           episode: 638,
+          chapter: 709,
           value: {
             it: 'Colosseo delle corride, annunciatore',
             en: 'Corrida Colosseum, announcer',
@@ -2940,7 +2949,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'He and his younger brother Bobby are the Funk Brothers, assassins from a neighbouring country come to fight for the Flame-Flame Fruit. In the waiting room he accuses Dagama of ganging up with the strongest fighters in his block and paying people off, and says it makes him sick. Dagama answers that the brothers are here on their country’s orders too, and asks whether they bought their places in the same block; it is a coincidence, Kelly says.',
       },
       status: [
-        { episode: 633, value: 'alive' },
+        { episode: 633, chapter: 704, value: 'alive' },
         // Episode 658 adapts chapter 726: more of the losers are dropped
         // into the dungeon under the ring.
         { episode: 658, chapter: 726, value: 'captured' },
@@ -2951,6 +2960,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 633,
+          chapter: 704,
           factions: ['independent'],
           value: { it: 'Fratelli Funk', en: 'Funk Brothers' },
         },
@@ -2979,9 +2989,13 @@ export const dressrosa: OnePieceSaga = {
       },
       // A toy until 677 (chapter 743), but the show only reveals it as he
       // turns back, so no capture is filed.
-      status: [{ episode: 633, value: 'alive' }],
+      status: [{ episode: 633, chapter: 704, value: 'alive' }],
       affiliation: [
-        { episode: 633, value: { it: 'Fratelli Funk', en: 'Funk Brothers' } },
+        {
+          episode: 633,
+          chapter: 704,
+          value: { it: 'Fratelli Funk', en: 'Funk Brothers' },
+        },
       ],
       origin: [
         {
@@ -2994,17 +3008,18 @@ export const dressrosa: OnePieceSaga = {
       relationships: dressrosaRelationships.dagama,
       chronicle: dressrosaChronicles.dagama,
       role: {
-        it: 'Stratega del Regno di Prodence',
-        en: 'Tactician of the Prodence Kingdom',
+        it: 'Gladiatore del Regno di Prodence',
+        en: 'Gladiator from the Prodence Kingdom',
       },
       log: {
-        it: 'Serve il Regno di Prodence come stratega, ed è venuto al colosseo con il suo re per vincere il Frutto Foco Foco, che darebbe a qualunque paese il coltello dalla parte del manico nella diplomazia. Kelly Funk lo accusa di stringere alleanze nel suo blocco e di corrompere i combattenti, e lui liquida l’accusa. Risponde indicando ogni nome famigerato nella sala e chiedendo se qualcuno creda davvero che loro non stiano tramando niente.',
-        en: 'He serves the Prodence Kingdom as its tactician, and has come to the colosseum with his king to win the Flame-Flame Fruit, which would give any country the upper hand in diplomacy. Kelly Funk accuses him of forming alliances in his block and bribing fighters, and he brushes it off. He answers by pointing out every notorious name in the room and asking whether anyone really believes they are not plotting something too.',
+        it: 'Viene dal Regno di Prodence, ed è al colosseo con il suo re per vincere il Frutto Foco Foco, che darebbe a qualunque paese il coltello dalla parte del manico nella diplomazia. Kelly Funk lo accusa di stringere alleanze nel suo blocco e di corrompere i combattenti, e lui liquida l’accusa. Risponde indicando ogni nome famigerato nella sala e chiedendo se qualcuno creda davvero che loro non stiano tramando niente.',
+        en: 'He comes from the Prodence Kingdom, and is at the colosseum with his king to win the Flame-Flame Fruit, which would give any country the upper hand in diplomacy. Kelly Funk accuses him of forming alliances in his block and bribing fighters, and he brushes it off. He answers by pointing out every notorious name in the room and asking whether anyone really believes they are not plotting something too.',
       },
       status: DROPPED_AT_657,
       affiliation: [
         {
           episode: 633,
+          chapter: 706,
           value: {
             it: 'Regno di Prodence, stratega',
             en: 'Prodence Kingdom, tactician',
@@ -3027,10 +3042,11 @@ export const dressrosa: OnePieceSaga = {
         en: 'He is a class-A war criminal who fought in the Sea Battle of Dias, and he is known as the Beheader. He has entered the colosseum tournament for the Flame-Flame Fruit, along with the other notorious names in the waiting room. Dagama points to him first when he sets out to prove that everyone there is plotting something.',
       },
       // Never shown in the dungeon or as a toy, so no capture is filed.
-      status: [{ episode: 633, value: 'alive' }],
+      status: [{ episode: 633, chapter: 704, value: 'alive' }],
       affiliation: [
         {
           episode: 633,
+          chapter: 704,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
         {
@@ -3059,6 +3075,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 633,
+          chapter: 704,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
         {
@@ -3084,6 +3101,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 633,
+          chapter: 704,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
         {
@@ -3149,10 +3167,11 @@ export const dressrosa: OnePieceSaga = {
         it: 'È l’ufficiale di stato maggiore di una ciurma pirata il cui capitano si è appena iscritto al torneo, e ha una taglia di 67 milioni. In un corridoio del colosseo sorprende un uomo che prende appunti e sussurra nomi famosi, compreso il suo, e ipotizza ad alta voce che sia un marine. L’uomo dice a chi è in linea che richiamerà fra dieci minuti, e un attimo dopo Gambia ha smesso di fare domande.',
         en: 'He is the staff officer of a pirate crew whose captain has just entered the tournament, and he carries a bounty of 67 million. In a corridor of the colosseum he catches a man taking notes and whispering famous names, his own among them, and guesses aloud that he must be a Marine. The man tells his caller he will ring back in ten minutes, and a moment later Gambia has stopped asking.',
       },
-      status: [{ episode: 634, value: 'alive' }],
+      status: [{ episode: 634, chapter: 705, value: 'alive' }],
       affiliation: [
         {
           episode: 634,
+          chapter: 705,
           value: {
             it: 'Barto Club, ufficiale di stato maggiore',
             en: 'Barto Club, staff officer',
@@ -3184,7 +3203,7 @@ export const dressrosa: OnePieceSaga = {
         en: 'He is the military captain of Dressrosa’s Self-Defence Army, and he is counted among the names to watch in block B. In the ring he sides with a foreign king’s men and clears their way to the pirate they want out first. Asked why the captain of Dressrosa’s army is helping foreigners, he says that money makes the world go round, and that he would rather take easy money than chase a big dream.',
       },
       status: [
-        { episode: 636, value: 'alive' },
+        { episode: 636, chapter: 707, value: 'alive' },
         // Episode 658 adapts chapter 726, where Tank is shown in the
         // dungeon under the colosseum with the tournament's other losers.
         { episode: 658, chapter: 726, value: 'captured' },
@@ -3195,6 +3214,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 636,
+          chapter: 707,
           value: {
             it: 'Esercito di autodifesa di Dressrosa, comandante',
             en: 'Dressrosa Self-Defence Army, military captain',
@@ -3220,10 +3240,11 @@ export const dressrosa: OnePieceSaga = {
         it: 'È una delle creature minuscole che gli isolani chiamano fate, che si prendono quello che vogliono e sostengono che sia stato loro regalato. Fa la ricognitrice, e quando un pirata la acchiappa con la sua spada non riesce più a smettere di parlare: che viene dalla tribù dei Tontatta, che la famiglia Donquijote sta andando ad attaccare la nave della sua ciurma. Con una caviglia storta non può correre, e lo supplica di portarla dal suo comandante al campo di fiori.',
         en: 'She is one of the tiny people the islanders call fairies, who take what they please and insist it was given to them. She is a scout, and once a pirate has caught her with his sword she cannot stop telling him things: that she comes from the Tontatta tribe, that the Donquixote Family is on its way to attack his crew’s ship. With a twisted ankle she cannot run, so she begs him to carry her to her commander at the flower field.',
       },
-      status: [{ episode: 640, value: 'alive' }],
+      status: [{ episode: 640, chapter: 711, value: 'alive' }],
       affiliation: [
         {
           episode: 640,
+          chapter: 711,
           value: {
             it: 'Tribù dei Tontatta, squadra dei ricognitori',
             en: 'Tontatta tribe, scouting unit',
@@ -3351,10 +3372,11 @@ export const dressrosa: OnePieceSaga = {
         it: 'È il padre di Do Flamingo, un Drago Celeste che non si è mai creduto più di un essere umano, e un giorno rinuncia al proprio rango e lascia Mary Geoise con la moglie e i due figli. Nel paese dove si stabiliscono la gente scopre che cosa erano, dà fuoco alla loro casa e li bracca per le strade, e Mary Geoise rifiuta di riprenderli. La moglie muore di malattia; anni dopo Do Flamingo racconta a Rufy e a Law di aver ucciso lui stesso suo padre.',
         en: 'He is Doflamingo’s father, a Celestial Dragon who never believed himself more than a human being, and one day he gives up his rank and leaves Mary Geoise with his wife and two sons. In the country where they settle, people find out what the family was, burn their house and hunt them through the streets, and Mary Geoise refuses to take them back. His wife dies of illness; years later Doflamingo tells Luffy and Law that he killed his father himself.',
       },
-      status: [{ episode: 702, value: 'deceased' }],
+      status: [{ episode: 702, chapter: 763, value: 'deceased' }],
       affiliation: [
         {
           episode: 702,
+          chapter: 763,
           value: {
             it: 'Nobili Mondiali, Draghi Celesti (ha rinunciato al rango)',
             en: 'World Nobles, Celestial Dragons (gave up his rank)',
@@ -3382,13 +3404,14 @@ export const dressrosa: OnePieceSaga = {
         en: 'He was a Marine officer and is now a pirate, and somehow the Op-Op Fruit has come into his hands. He has set up a trade with the Marines for five billion berries, and he waits for the handoff with his crew in a ghost town on an island near the meeting place. Between drinks one of them points out that a doctor who ate it would be famous all over the world, but he and his men care only for the money.',
       },
       status: [
-        { episode: 704, value: 'unknown' },
+        { episode: 704, chapter: 765, value: 'unknown' },
         // Episode 706 adapts chapter 767: Doflamingo shoots him.
         { episode: 706, chapter: 767, value: 'deceased' },
       ],
       affiliation: [
         {
           episode: 704,
+          chapter: 765,
           value: {
             it: 'Ciurma di Barrels, capitano; ex ufficiale della Marina',
             en: 'Barrels’ crew, captain; former Marine officer',

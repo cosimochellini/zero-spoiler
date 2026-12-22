@@ -640,10 +640,11 @@ export const skypiea: OnePieceSaga = {
         it: 'Come Masira, dice che quel tratto di mare è suo, e chi vuole passare deve pagare. Spera di prendere il posto lasciato libero da Crocodile nella Flotta dei Sette. Quando sente che la ciurma ha battuto Masira attacca per vendicarlo, con onde sonore che sfasciano la loro nave e anche la sua.',
         en: 'Like Masira, he says that stretch of sea is his, and anyone who wants to pass has to pay. He hopes to take the seat Crocodile left empty among the Seven Warlords. When he hears the crew beat Masira he attacks to avenge him, with sound waves that wreck their ship and his own as well.',
       },
-      status: [{ episode: 147, value: 'alive' }],
+      status: [{ episode: 147, chapter: 226, value: 'alive' }],
       affiliation: [
         {
           episode: 147,
+          chapter: 226,
           value: {
             it: 'Pirati di Orangutan, capitano',
             en: 'Shoujou Pirates, captain',
@@ -681,7 +682,7 @@ export const skypiea: OnePieceSaga = {
         en: 'He captains a pirate crew with a bounty of fifty-five million berries on his head, and nobody in Mock Town dares contradict him or his men. His crew has rented the whole of the town’s hotel. Over a game of cards he accused the man who beat him of cheating, and beat him down in the street.',
       },
       status: [
-        { episode: 146, value: 'alive' },
+        { episode: 146, chapter: 224, value: 'alive' },
         // Episode 207 adapts chapter 303: Doflamingo makes Sarquiss cut him
         // down in Mock Town, and the story leaves him there.
         { episode: 207, chapter: 303, value: 'unknown' },
@@ -692,6 +693,7 @@ export const skypiea: OnePieceSaga = {
       affiliation: [
         {
           episode: 146,
+          chapter: 224,
           factions: ['independent'],
           value: {
             it: 'Pirati di Bellamy, capitano',
@@ -739,7 +741,7 @@ export const skypiea: OnePieceSaga = {
         // Shot, thrown out of a window and finished off by Bellamy in the
         // same episode that introduces him, so his fate is open from the
         // start.
-        { episode: 146, value: 'unknown' },
+        { episode: 146, chapter: 224, value: 'unknown' },
         // Episode 1149 adapts chapter 1115, where he watches Vegapunk's
         // broadcast in Mock Town.
         { episode: 1149, chapter: 1115, value: 'alive' },
@@ -747,6 +749,7 @@ export const skypiea: OnePieceSaga = {
       affiliation: [
         {
           episode: 146,
+          chapter: 224,
           value: {
             it: 'Pirati di Roshio, capitano',
             en: 'Roshio Pirates, captain',
@@ -766,10 +769,11 @@ export const skypiea: OnePieceSaga = {
         it: 'Dà ragione al suo capitano su tutto, compresa un’accusa di barare fatta per pura convenienza. Crede che una taglia dica quanto è forte un uomo, e secondo quel metro tre straccioni appena sbarcati non meritano uno sguardo. Ride di chiunque a Mock Town parli ancora di sogni.',
         en: 'He backs his captain in everything, a cheating charge made purely for convenience included. He believes a bounty tells you how strong a man is, and by that measure three shabby newcomers are beneath his notice. He laughs at anyone in Mock Town who still talks about dreams.',
       },
-      status: [{ episode: 146, value: 'alive' }],
+      status: [{ episode: 146, chapter: 224, value: 'alive' }],
       affiliation: [
         {
           episode: 146,
+          chapter: 224,
           value: {
             it: 'Pirati di Bellamy, vicecapitano',
             en: 'Bellamy Pirates, first mate',
@@ -785,10 +789,11 @@ export const skypiea: OnePieceSaga = {
         it: 'È un discendente di Noland, l’esploratore che quattrocento anni fa fu giustiziato per aver raccontato di una città d’oro che nessuno riuscì a trovare. Quando la sua ciurma non ha voluto cercarla con lui è rimasto, e si immerge ogni giorno sulle secche di Jaya: il male dei fondali gli ha rovinato il corpo. Dice che è un duello con l’uomo che gli ha rovinato la vita.',
         en: 'He is a descendant of Noland, the explorer executed four hundred years ago for telling of a city of gold that nobody could find. When his crew would not look for it with him he stayed, and he dives the shallows off Jaya day after day, though the diving sickness has wrecked his body. He calls it a duel with the man who ruined his life.',
       },
-      status: [{ episode: 148, value: 'alive' }],
+      status: [{ episode: 148, chapter: 229, value: 'alive' }],
       affiliation: [
         {
           episode: 148,
+          chapter: 229,
           value: {
             it: 'Alleanza Saruyama, capo; discendente di Noland',
             en: 'Saruyama Alliance, leader; descendant of Noland',
@@ -886,10 +891,11 @@ export const skypiea: OnePieceSaga = {
         it: 'È uno della Flotta dei Sette, i pirati che il Governo Mondiale ha autorizzato e preso al proprio servizio. Al Governo serve un nuovo membro della Flotta al posto che Crocodile ha perso, per mantenere l’equilibrio delle forze, ora che Shanks ha mandato un messaggero a Barbabianca e il ragazzo che ha battuto Crocodile non può restare senza risposta. Quando convoca la Flotta dei Sette a Marijoa, lui è uno dei primi due ad arrivare, insieme a Donquijote Do Flamingo.',
         en: 'He is one of the Seven Warlords, the pirates the World Government has authorised and taken into its service. The Government needs a new Warlord in the seat Crocodile lost, to keep the balance of power, now that Shanks has sent a messenger to Whitebeard and the boy who beat Crocodile cannot go unchecked. When it summons the Warlords to Mary Geoise, he is one of the first two to arrive, together with Donquixote Doflamingo.',
       },
-      status: [{ episode: 151, value: 'alive' }],
+      status: [{ episode: 151, chapter: 233, value: 'alive' }],
       affiliation: [
         {
           episode: 151,
+          chapter: 233,
           factions: ['warlords'],
           value: { it: 'Flotta dei Sette', en: 'Seven Warlords of the Sea' },
         },
@@ -1097,7 +1103,7 @@ export const skypiea: OnePieceSaga = {
         en: 'The World Government has called the Seven Warlords to Mary Geoise because it needs someone for the seat Crocodile lost. He and Bartholomew Kuma are the first two to arrive.',
       },
       status: [
-        { episode: 151, value: 'alive' },
+        { episode: 151, chapter: 233, value: 'alive' },
         // Episode 735 adapts chapter 792: the Marines bind him in seastone
         // and take him away.
         { episode: 735, chapter: 792, value: 'imprisoned' },
@@ -1105,6 +1111,7 @@ export const skypiea: OnePieceSaga = {
       affiliation: [
         {
           episode: 151,
+          chapter: 233,
           factions: ['warlords'],
           value: { it: 'Flotta dei Sette', en: 'Seven Warlords of the Sea' },
         },
@@ -1202,7 +1209,7 @@ export const skypiea: OnePieceSaga = {
         it: 'Quando Shanks sale sulla nave di Barbabianca, l’Haki che si porta dietro fa svenire metà dell’equipaggio. Lui resta in piedi e gli grida di smetterla. Shanks lo riconosce come Marco della prima divisione e gli chiede di passare con lui. Marco gli dice di stare zitto e chiede al vecchio che cosa devono fare; Barbabianca risponde che non ci sarà battaglia e che li lascino soli.',
         en: 'When Shanks boards Whitebeard’s ship, the Haki he brings with him knocks out half the crew. He stays on his feet and shouts at him to stop. Shanks recognises him as Marco of the first division and asks him to join his crew. Marco tells him to shut up and asks the old man what they should do; Whitebeard says there will be no battle and tells them to leave the two of them alone.',
       },
-      status: [{ episode: 316, value: 'alive' }],
+      status: [{ episode: 316, chapter: 434, value: 'alive' }],
       affiliation: [
         // Shanks calls him Marco of the first division in chapter 434,
         // episode 316.
@@ -1329,7 +1336,7 @@ export const skypiea: OnePieceSaga = {
         it: 'Finché lassù siederà un Dio, per lui la guerra continua, e respinge l’idea di allearsi con il vecchio cavaliere che combatte lo stesso nemico. Combatte con i pattini ai piedi e un bazooka, e non dà retta a nessuno, nemmeno ai suoi. Chi gli si mette davanti, straniero o no, viene trattato come parte della guerra.',
         en: 'As long as a God sits up there, his war goes on, and he rejects the idea of siding with the old knight who fights the same enemy. He fights on skates with a bazooka, and listens to nobody, his own people included. Whoever stands in front of him, stranger or not, is treated as part of the war.',
       },
-      status: [{ episode: 163, value: 'alive' }],
+      status: [{ episode: 163, chapter: 249, value: 'alive' }],
       affiliation: [
         { episode: 163, chapter: 249, value: SHANDIA },
         {
@@ -1417,10 +1424,11 @@ export const skypiea: OnePieceSaga = {
         it: 'Vive al villaggio degli shandia, ma continua ad andare da sola a Upper Yard a raccogliere terra. Al ritorno un guerriero la avverte che, se non smette, ci lascerà la pelle. Lei gli risponde che lui non è ancora riuscito a battere Dio, e scappa via.',
         en: 'She lives in the Shandia village, but keeps going off to Upper Yard on her own to gather soil. When she comes back a warrior warns her that it will get her killed if she does not stop. She answers that he still has not beaten God, and runs off.',
       },
-      status: [{ episode: 163, value: 'alive' }],
+      status: [{ episode: 163, chapter: 250, value: 'alive' }],
       affiliation: [
         {
           episode: 163,
+          chapter: 250,
           value: {
             it: 'Shandia, una bambina del villaggio',
             en: 'Shandia, a child of the village',
@@ -1437,10 +1445,11 @@ export const skypiea: OnePieceSaga = {
         it: 'È la prima creatura dell’isola ad avvicinarsi agli stranieri e a squadrarli, prima che qualcuno rivolga loro la parola. Sta in braccio alla ragazza che suona sulla spiaggia, e va con loro quando tutta la compagnia torna a casa a mangiare. La bocca non la apre mai.',
         en: 'She is the first creature on the island to come and look the newcomers over, before anyone has said a word to them. She rides in the arms of the girl who plays music on the beach, and goes along when the whole party heads home to eat. She never once opens her mouth.',
       },
-      status: [{ episode: 154, value: 'alive' }],
+      status: [{ episode: 154, chapter: 240, value: 'alive' }],
       affiliation: [
         {
           episode: 154,
+          chapter: 240,
           value: { it: 'Skypiea, animale domestico', en: 'Skypiea, pet' },
         },
       ],
@@ -1545,10 +1554,11 @@ export const skypiea: OnePieceSaga = {
         it: 'Regna sulle nuvole come un dio e ne ha i modi: decide chi vive senza spiegare perché. Sente ogni voce dell’isola ovunque si trovi, e chi lo nomina male se ne accorge troppo tardi. I sacerdoti che lo servono tengono le prove che quasi nessuno riesce a superare.',
         en: 'He rules the clouds as a god and has the manner of one: he decides who lives without explaining himself. He hears every voice on the island wherever it is, and anyone who speaks his name badly finds out too late. The priests who serve him keep the ordeals that almost nobody gets past.',
       },
-      status: [{ episode: 167, value: 'alive' }],
+      status: [{ episode: 167, chapter: 256, value: 'alive' }],
       affiliation: [
         {
           episode: 167,
+          chapter: 256,
           factions: ['independent'],
           value: { it: 'Dio di Skypiea', en: 'God of Skypiea' },
         },
@@ -1608,7 +1618,7 @@ export const skypiea: OnePieceSaga = {
         en: 'After the priests have chased an intruder across Upper Yard, he tells the others that seven people from the blue sea have come in without leave. When the Shandia raid the forest, he fights them alongside the other priests. Once the warriors fall back, he brings word that Enel has called the priests to him.',
       },
       status: [
-        { episode: 166, value: 'alive' },
+        { episode: 166, chapter: 254, value: 'alive' },
         // Episode 172 adapts chapter 263: beaten by Chopper, he flies off
         // upside down and falls to the Blue Sea, and the story leaves him.
         { episode: 172, chapter: 263, value: 'unknown' },
@@ -1623,7 +1633,7 @@ export const skypiea: OnePieceSaga = {
         en: 'He chases a trespasser across Upper Yard with his dog, and the other priests join in until a bolt of lightning strikes the man down. From far away he can tell that Gan Fall has lost to one priest and that the strangers have beaten another, and he says the Shandia raiding the forest will not see the dawn. In the raid his dog snatches warriors up in its jaws while he fights with a sword. When the Shandia fall back he moves to stop Wyper, but another priest calls him off: Enel has summoned them.',
       },
       status: [
-        { episode: 166, value: 'alive' },
+        { episode: 166, chapter: 253, value: 'alive' },
         // Episode 193 adapts chapter 300, where the Shandia order the beaten
         // priests set adrift on a cloud, the sky's death penalty.
         { episode: 193, chapter: 300, value: 'unknown' },
@@ -1637,10 +1647,11 @@ export const skypiea: OnePieceSaga = {
         it: 'Porta Shura ovunque il sacerdote voglia andare, sopra la foresta e sopra i fili della sua prova, dove nessuno a piedi può seguirlo. C’era quando la Going Merry ha preso fuoco all’altare, e ha tenuto in aria il suo padrone per un intero duello con il Cavaliere del Cielo. Quando Shura è caduto davvero, l’uccello non è rimasto a vedere cosa sarebbe successo.',
         en: 'He carries Shura wherever the priest wants to go, over the forest and above the strings of his ordeal, where nobody on foot can follow. He was there when the Going Merry burned at the altar, and he kept his master in the air through a whole duel with the Knight of the Sky. When Shura fell for good, the bird did not stay to see what came next.',
       },
-      status: [{ episode: 169, value: 'alive' }],
+      status: [{ episode: 169, chapter: 260, value: 'alive' }],
       affiliation: [
         {
           episode: 169,
+          chapter: 260,
           value: {
             it: 'Sacerdoti di Ener, cavalcatura di Shura',
             en: 'Enel’s priests, Shura’s mount',
@@ -1661,13 +1672,14 @@ export const skypiea: OnePieceSaga = {
         en: 'He scolds the priests for squabbling in Enel’s shrine. He commands the Divine Soldiers, and once a Shandia warrior has brought down a good many of them he comes out to face him himself. For a man his size he jumps and kicks like an acrobat: he kicks the cannonball fired at him straight back.',
       },
       status: [
-        { episode: 172, value: 'alive' },
+        { episode: 172, chapter: 261, value: 'alive' },
         // Ch 300 / ep 193: exiled to Cloud Drifting with the priests.
         { episode: 193, chapter: 300, value: 'unknown' },
       ],
       affiliation: [
         {
           episode: 172,
+          chapter: 261,
           value: {
             it: 'Guerrieri sacri di Ener, comandante',
             en: 'Enel’s Divine Soldiers, commander',
@@ -1686,7 +1698,7 @@ export const skypiea: OnePieceSaga = {
         en: 'When the priests chase a trespasser across Upper Yard, the dog comes howling out of the forest after him, and the man very nearly ends up in his jaws before another priest kicks the dog aside. When the Shandia raid the forest, he sits panting beside his master, who calls him Holy and says the raiders will not see the dawn.',
       },
       status: [
-        { episode: 164, value: 'alive' },
+        { episode: 164, chapter: 251, value: 'alive' },
         // Ch 300 / ep 193: his fate is unknown after Ohm’s exile.
         { episode: 193, chapter: 300, value: 'unknown' },
       ],
@@ -1717,9 +1729,13 @@ export const skypiea: OnePieceSaga = {
         it: 'Anni fa radunò i bambini del villaggio, Wiper fra loro, e raccontò di una pietra antica che i loro antenati avevano difeso a costo di moltissimi uomini. Raccontò anche di come quattrocento anni fa la loro terra fu scagliata nel cielo e tolta al suo popolo, e con lei il fuoco di Shandora. Qualunque cosa i giovani guerrieri abbiano fatto da allora di quella storia, l’hanno imparata da lui.',
         en: 'Years ago he sat the village children down, Wyper among them, and told them of an ancient stone their ancestors defended at the cost of a great many men. He told them too how their land was blasted into the sky four hundred years ago and taken from his people, and with it the fire of Shandora. Whatever the young warriors have made of that story since, they learned it from him.',
       },
-      status: [{ episode: 181, value: 'alive' }],
+      status: [{ episode: 181, chapter: 275, value: 'alive' }],
       affiliation: [
-        { episode: 181, value: { it: 'Shandia, capo', en: 'Shandia, chief' } },
+        {
+          episode: 181,
+          chapter: 275,
+          value: { it: 'Shandia, capo', en: 'Shandia, chief' },
+        },
       ],
       chronicle: skypieaChronicles['shandia-chief'],
     },
@@ -1821,10 +1837,11 @@ export const skypiea: OnePieceSaga = {
         it: 'Quando il sacerdote morente disse che il villaggio si sarebbe salvato solo offrendo una ragazza agli dèi, lei accettò di andare, e alla madre in lacrime disse che non vedeva l’ora di incontrare il dio. Legata sull’altare, era a un passo dall’essere divorata quando uno straniero si arrampicò fin lassù e tagliò la testa al grande serpente. Chiusa in una gabbia accanto al suo equipaggio, è lei a chiedere che razza di uomo sia il loro capitano.',
         en: 'When the dying priest said the village could only be saved by offering a girl to the gods, she agreed to go, and told her weeping mother she was looking forward to meeting the god. Tied down on the altar, she was a moment from being eaten when a stranger climbed up and cut the great snake’s head off. Locked in a cage beside his crew, she is the one who asks them what kind of man their captain is.',
       },
-      status: [{ episode: 187, value: 'deceased' }],
+      status: [{ episode: 187, chapter: 288, value: 'deceased' }],
       affiliation: [
         {
           episode: 187,
+          chapter: 288,
           value: {
             it: 'Shandia, una giovane del villaggio, quattrocento anni fa',
             en: 'Shandia, a young woman of the village, four hundred years ago',
@@ -1848,10 +1865,11 @@ export const skypiea: OnePieceSaga = {
         it: 'Ha dato la caccia agli intrusi per tutto l’Upper Yard e ne ha inghiottiti diversi interi, uno dei quali continuava a tempestargli lo stomaco di pugni, convinto di essersi perso in una caverna. Quando un fulmine l’ha fatto precipitare fra le rovine della città d’oro si è guardato attorno cercando qualcuno, non ha trovato nessuno e ha pianto finché Ener non l’ha abbattuto. Quattrocento anni fa era un giovane serpente che viveva fra quelle stesse rovine, e due Shandia lo salutavano ogni giorno andando a suonare la campana.',
         en: 'It hunted the intruders across Upper Yard and swallowed several of them whole, one of whom kept punching its stomach, convinced he was lost in a cave. When lightning dropped it into the ruins of the golden city it looked around for someone, found nobody, and cried until Enel struck it down. Four hundred years ago it was a young snake living in those same ruins, and two Shandia greeted it every day on their way to ring the bell.',
       },
-      status: [{ episode: 189, value: 'alive' }],
+      status: [{ episode: 189, chapter: 292, value: 'alive' }],
       affiliation: [
         {
           episode: 189,
+          chapter: 292,
           value: {
             it: 'Nessuna: il serpente delle rovine di Shandora',
             en: 'None: the snake of the Shandora ruins',
