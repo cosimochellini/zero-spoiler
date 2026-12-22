@@ -1312,6 +1312,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133265",
       "contentSha256": "2b8bcfea45021f511ae614879179c163e73c1c072db7dab32bd676e70c16eff4"
     },
+    "en-Chapter_1075.json": {
+      "locale": "en",
+      "title": "Chapter 1075",
+      "revision": 1946833,
+      "revisionDate": "2023-07-30T14:03:51Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_1075",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1946833",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1946833",
+      "contentSha256": "12ef3c9d35e0a01e058d55afd52b29fc3e05a3fd7cda5604fc9fdc78af8d6c96"
+    },
     "en-Chapter_1076-814.json": {
       "locale": "en",
       "title": "Chapter 1076",
@@ -10541,6 +10551,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2053328",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2053328",
       "contentSha256": "5908805ed066ea6687f5490ec72ed442a5da016e11849b095ff625a6f788dc2a"
+    },
+    "en-Episode_242.json": {
+      "locale": "en",
+      "title": "Episode 242",
+      "revision": 2101531,
+      "revisionDate": "2026-02-09T04:38:24Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_242",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2101531",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2101531",
+      "contentSha256": "dda7d00eca7fdb72614532b699673b7d9cd74a2d80341daff34d10777bef4f2a"
     },
     "en-Episode_243.json": {
       "locale": "en",

@@ -11,6 +11,18 @@ const EGGHEAD_BETS = {
   note: 'Threshold entry for Ahiru, Ushiano, Jiron and Gambo. Chapter 1082 (pages 12–13) and episode 1116 (Ahiru, Ushiano, Jiron and Gambo pages, Qref chap=1082 page=12-13 ep=1116): on the Momoiro shore the four deputy commanders see a ship coming, Gambo offers a bet on enemy or Sabo, Jiron bets on Sabo, Ahiru is ready to fire with her cybernetic arm, it is Sabo with refugees from Lulusia, Ushiano rejoices, Ahiru is relieved, Gambo refuses to pay and accuses Jiron of cheating with a telescope, Jiron eats it. Episode_1116 and Chapter_1082: Belo Betty welcomes the Lulusia people. Koala attacking Sabo for his silence is in the chapter summary only and is left out. A shared story (#1999): filed under all four, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1082',
 }
 
+// Kalifa's, Blueno's, Jabra's, Kumadori's and Fukurou's.
+const THE_PRINCESS_UNDER_GUARD = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_1119',
+  note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
+}
+
+// Lucci's and Kaku's.
+const A_TRUCE_IN_CUFFS = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_1109',
+  note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: asleep in the cuffs in the control room (Kaku’s page: Zoro shields the two unconscious men), S-Bear and S-Hawk fire, Shaka, both awake, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
+}
+
 const EGGHEAD_MOTHER_FLAME = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1120',
   note: 'Threshold entry for Mars, Warcury, Nusjuro and Ju Peter. Chapter 1086 and episode 1120 (Five Elders page, Qref c1086 p6-10 ep=1120): after the Levely the Elders discuss Sabo, who knows the truth, and Egghead; Im calls to test Vegapunk’s Mother Flame; the Elders suggest a forest, Im wants Lulusia, close by, whoever lives there; Saturn will prepare it, Mars notes the people show signs of revolt, Warcury calls it a lesson, Nusjuro thinks of the day that power is theirs, Ju Peter says it can end the long battle. The Elders’ titles are named here but are not used in the text. Episode 1119’s Sabo attack and the shapes in the dark belong to the dossiers. A shared story (#1999) filed under all five Elders. https://onepiece.fandom.com/wiki/Chapter_1086',
@@ -2099,10 +2111,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1105',
       note: 'Chapters 1072–1073 and episodes 1104–1105: Lucci orders the Seraphim against the laboratory and Stussy puts Kaku to sleep (1072/1104); Lucci attacks her, the Kami-e, the seastone lipstick, the bite (1073/1104); Stussy as Vegapunk’s spy, Edison stops the Seraphim, the seastone cuffs on both (1073/1105). Kaku’s story at this pair tells his duel with Zoro, so the two are not shared. The pair of Lucci’s captured step (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1073',
     },
-    '1109:1076': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1109',
-      note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: asleep in the cuffs in the control room (Kaku’s page: Zoro shields the two unconscious men), S-Bear and S-Hawk fire, Shaka, both awake, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
-    },
+    '1109:1076': A_TRUCE_IN_CUFFS,
     '1145': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1145',
       note: 'The Elders land and Zoro’s strike after Sanji’s deadweight call are ep.1144; Jinbe’s Gosenmaigawara Shuto, the three chest wounds, Mars asking for York and the plea for Kaku are ep.1145.',
@@ -7374,7 +7383,7 @@ export const CHRONICLE_SOURCES = {
   'kokoro': {
     '229:323': {
       source: 'https://onepiece.fandom.com/wiki/Episode_229',
-      note: 'Chapters 322–323 and episode 229: the Sea Train near miss, Kokoro, Chimney and Gonbe, Water Seven as the city of the best shipwrights, the map and the letter of recommendation. The episode summary has only the map: the letter is in chapter 323 and is shown in episode 231. The useless map is left out, and so is Iceburg, whom the letter is for: his record opens at 230/327. The pair is the record’s own (#2237). https://onepiece.fandom.com/wiki/Chapter_323',
+      note: 'Chapters 322–323 and episode 229: the Sea Train near miss, Kokoro, Chimney and Gonbe, Water Seven as the city of the best shipwrights, the map and the letter of recommendation. Kokoro’s page cites both the note and the map at episode 229; the episode summary has only the map. The useless map is left out, and so is Iceburg, whom the letter is for: his record opens at 230/327. The pair is the record’s own (#2237). https://onepiece.fandom.com/wiki/Chapter_323',
     },
     '240:339': {
       source: 'https://onepiece.fandom.com/wiki/Episode_240',
@@ -7496,10 +7505,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1151',
       note: 'Chapter 1119 page 2 with episode 1151 (Kaku’s page Qref c1119): Stussy frees him from the bubble and offers friendship, he refuses (respected, cold-blooded colleagues, not friends) and warns her that he cannot stop Lucci from killing her. Their tears are in the chapter only. The pair of Kaku’s alive step. https://onepiece.fandom.com/wiki/Chapter_1119',
     },
-    '1109:1076': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1109',
-      note: 'Shared by Lucci and Kaku (#1999). Chapters 1074–1076 and episodes 1106–1109: asleep in the cuffs in the control room (Kaku’s page: Zoro shields the two unconscious men), S-Bear and S-Hawk fire, Shaka, both awake, the truce and the promise, the mission told and scolded, the keys, Lucci strikes S-Bear with Luffy, Kaku strikes S-Hawk with Zoro. The pair of both alive steps (#1554, #2237). https://onepiece.fandom.com/wiki/Chapter_1076',
-    },
+    '1109:1076': A_TRUCE_IN_CUFFS,
   },
   'kalifa': {
     '230:327': {
@@ -7526,10 +7532,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_296',
       note: 'Chapters 402–412 and episodes 286–296: the tea and the hidden key, Sanji will not kick her, smooth and drained, the floor bubbles, the power explained, the mirages and lightning, Chopper mistaken for Nami, the rain, the cloud’s lightning, key number two. Kalifa’s fruit step has no chapter (episode 293), so it opens at chapter 431 in chapter mode; the story declares 431 so it can tell her power. The technique names are left out. https://onepiece.fandom.com/wiki/Chapter_412',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'blueno': {
     '240:339': {
@@ -7556,10 +7559,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_273',
       note: 'Chapters 387–388 and episodes 272–273: the roof, the matched speed and the deflected Rankyaku, the steam, Soru learned, the Air Door ambush, Tekkai Gou against the Jet Bazooka, the collapse. Gear Second is not named. https://onepiece.fandom.com/wiki/Chapter_388',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'tom': {
     '248:357': {
@@ -7626,10 +7626,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_298',
       note: 'Chapters 410–416 and episodes 295–298: the key trap on Sogeking, Sanji’s kick, Tekkai, the long-lost sister lie (both), the key taken, Soru and Geppo, Diable Jambe, the final kick. https://onepiece.fandom.com/wiki/Chapter_415',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'kumadori': {
     '264:385': {
@@ -7644,10 +7641,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_293',
       note: 'Chapters 403–408 and episodes 288–293: Nami chased, the refrigerator, fat and slim again by Seimei Kikan, the thousand years, staff, Shigan and hair, the third Rumble Ball, smashed into the floor. “Lion” (anime) and “manly” (manga) differ and are left out. https://onepiece.fandom.com/wiki/Chapter_408',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'fukurou': {
     '264:385': {
@@ -7662,10 +7656,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_293',
       note: 'Chapters 400–407 and episodes 285–293: the greeting and the keys, Franky without cola, punches and insults, Chopper’s cola, Strong Hammer, Soru and Chopper, into the sea, the ankle and Geppo, smashed down, key four. What happens to the keys if they lose differs and is left out, as is the name of Franky’s last blow. https://onepiece.fandom.com/wiki/Chapter_407',
     },
-    '1119:1085': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Shared by Kalifa, Blueno, Jabra, Kumadori and Fukurou (#1999). Chapter 1085 and episode 1119 (Kalifa’s and Jabra’s pages cite 1085 pages 14–17 with 1119): as the Reverie ends Vivi is held tied up by the agents, she is to disappear into a World Noble’s hands (a “pet” in the chapter, a slave in the episode), Wapol through the wall, Vivi escapes in his mouth. Which agent speaks, and Shirahoshi unhurt, are not in the episode summary and are left out. The agents are not called CP0: Jabra, Kumadori and Fukurou have a CP0 step at 1117/1083, Kalifa and Blueno have none (#2237). https://onepiece.fandom.com/wiki/Chapter_1085',
-    },
+    '1119:1085': THE_PRINCESS_UNDER_GUARD,
   },
   'jaguar-d-saul': {
     '275:392': {

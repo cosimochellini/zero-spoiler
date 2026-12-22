@@ -192,19 +192,19 @@ describe('the facts a bookmark reaches', () => {
       locale: 'en',
       letter: 'a letter of recommendation',
       track: 'the one track',
-      rails: 'breaking the rail guards',
+      contest: 'testing its strength against it',
       backways: 'city’s back ways',
     },
     {
       locale: 'it',
       letter: 'una lettera di raccomandazione',
       track: 'l’unico binario',
-      rails: 'rompendo le protezioni dei binari',
+      contest: 'mettersi alla prova contro di lui',
       backways: 'passaggi della città',
     },
   ] as const)(
     'keeps the introductory station logs within their sourced scenes in $locale',
-    ({ locale, letter, track, rails, backways }) => {
+    ({ locale, letter, track, contest, backways }) => {
       for (const bookmark of [
         { mode: 'episode', episode: 229 },
         { mode: 'chapter', chapter: 323 },
@@ -216,7 +216,7 @@ describe('the facts a bookmark reaches', () => {
 
         expect(kokoro).toContain(letter)
         expect(kokoro).not.toContain(track)
-        expect(chimney).toContain(rails)
+        expect(chimney).toContain(contest)
         expect(chimney).not.toContain(backways)
       }
     },

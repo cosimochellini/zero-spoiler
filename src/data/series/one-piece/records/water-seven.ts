@@ -1069,8 +1069,8 @@ export const waterSeven: OnePieceSaga = {
         en: 'Station master of the sea train',
       },
       log: {
-        it: 'Alla Stazione Shift chiede a Chimney un lumacofono quando arrivano dei pirati, poi si dimentica chi voleva chiamare. È ubriaca. Prima che i Cappello di Paglia ripartano, dà loro una mappa e una lettera di raccomandazione da portare ai cantieri per far riparare la nave.',
-        en: 'At Shift Station she asks Chimney for a Transponder Snail when pirates arrive, then forgets whom she meant to call. She is drunk. Before the Straw Hats leave, she gives them a map and a letter of recommendation to take to the shipyards to have their ship repaired.',
+        it: 'Alla Stazione Shift esce quando Chimney la chiama, all’arrivo dei pirati. È ubriaca. Prima che i Cappello di Paglia ripartano, dà loro una mappa e una lettera di raccomandazione da portare ai cantieri per far riparare la nave.',
+        en: 'At Shift Station she comes out when Chimney calls her, as the pirates arrive. She is drunk. Before the Straw Hats leave, she gives them a map and a letter of recommendation to take to the shipyards to have their ship repaired.',
       },
       status: [{ episode: 229, value: 'alive' }],
       affiliation: [
@@ -1090,8 +1090,8 @@ export const waterSeven: OnePieceSaga = {
         en: 'The station master’s granddaughter',
       },
       log: {
-        it: 'Alla Stazione Shift è con la nonna Kokoro e il loro “gatto” Gonbe. Spiega ai Cappello di Paglia che il treno del mare corre su binari appena sotto il mare e che Yokozuna continua a sfidarlo, rompendo le protezioni dei binari e creando problemi ai passeggeri.',
-        en: 'At Shift Station she is with Grandma Kokoro and their “cat” Gonbe. She explains to the Straw Hats that the sea train runs on tracks just below the sea and that Yokozuna keeps challenging it, breaking the rail guards and troubling passengers.',
+        it: 'Alla Stazione Shift è con la nonna Kokoro e il loro “gatto” Gonbe. Spiega ai Cappello di Paglia che il treno del mare corre su binari appena sotto il mare e che la rana Yokozuna continua a mettersi alla prova contro di lui, creando un sacco di problemi.',
+        en: 'At Shift Station she is with Grandma Kokoro and their “cat” Gonbe. She explains to the Straw Hats that the sea train runs on tracks just below the sea and that the frog Yokozuna keeps testing its strength against it, causing no end of trouble.',
       },
       status: [{ episode: 229, value: 'alive' }],
       affiliation: [
@@ -1274,8 +1274,9 @@ export const waterSeven: OnePieceSaga = {
         },
         { episode: 244, chapter: 345, factions: ['cp9'], value: CIPHER_POL_9 },
       ],
-      // He names it as he shoots Iceburg: chapter 343 (p. 10-11), episode 243.
-      devilFruit: [{ episode: 243, chapter: 343, value: ['door-door-fruit'] }],
+      // The masked man names it in chapter 343, episode 242; the mask comes off,
+      // and he is Blueno, in chapter 345, episode 243.
+      devilFruit: [{ episode: 243, chapter: 345, value: ['door-door-fruit'] }],
     },
     'hattori': {
       relationships: waterSevenRelationships.hattori,

@@ -265,6 +265,7 @@ describe('A truce in cuffs', () => {
 
 describe('The fruits of Kalifa and Blueno', () => {
   // Kalifa's is named at chapter 408, not at 403 where its soap first shows.
+  // A masked man names Blueno's at chapter 343; he is unmasked at 345.
   it.each([
     {
       id: 'kalifa',
@@ -274,7 +275,7 @@ describe('The fruits of Kalifa and Blueno', () => {
     {
       id: 'blueno',
       fruit: 'door-door-fruit',
-      gate: { revealedAtEpisode: 243, revealedAtChapter: 343 },
+      gate: { revealedAtEpisode: 243, revealedAtChapter: 345 },
     },
   ])('names $id’s $fruit in the scene that says it', ({ fruit, gate, id }) => {
     expect(archive.datedOf(recordIn(archive, id), 'devilFruit')).toMatchObject([
