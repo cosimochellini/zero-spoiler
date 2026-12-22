@@ -825,8 +825,8 @@ export const summitWarArt = {
   // Her clam-shell backpack, the one she carries her takoyaki in, sat on its
   // hinge, the ribs fanning out to a scalloped rim, the lower valve and the far
   // side hatched; from behind it, the end of a mermaid's tail curling up, the
-  // fin in her colour. A sea rabbit spits her out onto the Sunny in episode
-  // 385.
+  // fin in her colour. A sea rabbit spits her out onto the Sunny as
+  // episode 385 ends; she gives her name, and her record opens, in 386.
   'camie': [
     {
       d: 'M12.4 143.1 Q8.9 126.5 17.6 116.8 Q18.6 100.3 27.8 95.1 Q32.5 81.4 41.9 80.9 Q49.2 71.5 58 76 Q66.8 71.5 74.1 80.9 Q83.5 81.4 88.2 95.1 Q97.4 100.3 98.4 116.8 Q107.1 126.5 103.6 143.1 L64 154 H52 Z',
@@ -854,7 +854,7 @@ export const summitWarArt = {
 
   // A starfish turned three-quarters to the reader, its arms ridged and their
   // undersides showing, the tam tilted on the top arm. He rides on Camie's
-  // head from episode 385. After the timeskip he wears sunglasses and a bow
+  // head from episode 386. After the timeskip he wears sunglasses and a bow
   // tie, from 529 (ch. 610), in `summitWarRedrawn`.
   'pappag': [...PAPPAG_STAR, shadow(80, 186, 46)],
 
