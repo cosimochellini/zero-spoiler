@@ -719,13 +719,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   ],
   ['wanda', [['alive', 754, 807]]],
   ['jack', [['alive', 757, 810]]],
-  [
-    'raizo',
-    [
-      ['captured', 768, 817],
-      ['alive', 769, 817],
-    ],
-  ],
+  ['raizo', [['alive', 768, 817]]],
   ['belo-betty', [['alive', 880, 905]]],
   ['morley', [['alive', 880, 905]]],
   ['karasu', [['alive', 880, 905]]],

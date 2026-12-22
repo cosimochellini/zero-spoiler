@@ -360,8 +360,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 708,
       name: { it: 'Elizabello II', en: 'Elizabello II' },
       summary: {
-        it: 'Un re che combatte di persona nel colosseo e passa l’intero incontro a caricare un solo pugno, mentre i suoi sudditi lo proteggono.',
-        en: 'A king who fights in the colosseum himself, spending a whole bout charging a single punch while his subjects keep everyone off him.',
+        it: 'Il re di Prodence, che si iscrive di persona al torneo del colosseo per vincere il Frutto Foco Foco.',
+        en: 'The king of Prodence, who enters the colosseum tournament himself to win the Flame-Flame Fruit.',
       },
       visual: { art: 'elizabello-ii', tint: 'yellow' },
     },
@@ -402,8 +402,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 708,
       name: { it: 'Maynard', en: 'Maynard' },
       summary: {
-        it: 'Un viceammiraglio della Marina che combatte nel torneo del colosseo e studia da vicino chi combatte davvero a Dressrosa.',
-        en: 'A Marine vice admiral who fights in the colosseum tournament and gets a close look at who is really fighting in Dressrosa.',
+        it: 'Un viceammiraglio della Marina che si iscrive sotto copertura al torneo del colosseo e studia da vicino chi è venuto a combattere a Dressrosa.',
+        en: 'A Marine vice admiral who enters the colosseum tournament undercover and gets a close look at who has come to fight in Dressrosa.',
       },
       visual: { art: 'maynard', tint: 'ivory' },
     },
@@ -1832,8 +1832,8 @@ export const dressrosa: OnePieceSaga = {
       relationships: dressrosaRelationships['elizabello-ii'],
       role: { it: 'Re di Prodence', en: 'King of Prodence' },
       log: {
-        it: 'Regna su Prodence e scende nell’arena come un gladiatore qualunque, con la corona in testa. Il suo unico colpo richiede un’ora di preparazione e i suoi uomini gli fanno da scudo finché non è pronto. Quando finalmente parte, quel pugno butta giù un muro, e il pubblico del colosseo lo sa e conta i minuti.',
-        en: 'He rules Prodence and steps into the arena like any other gladiator, crown and all. His one punch takes an hour to prepare and his men hold the field until it is ready. When it finally comes it knocks a wall down, and the colosseum crowd knows it and counts the minutes.',
+        it: 'Regna su Prodence e si iscrive al torneo come un gladiatore qualunque, con la corona in testa. È venuto con Dagama, il suo stratega, a vincere il Frutto Foco Foco per il suo regno. Nella sala d’attesa Dagama è accusato di stringere alleanze nel suo blocco, e risponde che lì dentro tramano tutti qualcosa.',
+        en: 'He rules Prodence and enters the tournament like any other gladiator, crown and all. He has come with Dagama, his tactician, to win the Flame-Flame Fruit for his kingdom. In the waiting room Dagama is accused of forming alliances in his block, and answers that everyone there is plotting something.',
       },
       status: [
         { episode: 633, value: 'alive' },
@@ -1858,7 +1858,9 @@ export const dressrosa: OnePieceSaga = {
       ],
       epithet: [
         {
-          episode: 633,
+          // Announced with the Block B fighters, not in his first scene.
+          episode: 636,
+          chapter: 708,
           value: { it: 'Il Re Combattente', en: 'the Fighting King' },
         },
       ],
@@ -1957,8 +1959,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.maynard,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È un istruttore della Marina noto per aver messo in riga generazioni di reclute, e ha la fama di non perdere mai di vista una preda. Si mescola ai gladiatori e studia i favoriti del torneo uno per uno. Quello che vede nell’arena lo preoccupa più di quanto si aspettasse, e non riesce a farlo sapere a nessuno.',
-        en: 'He is a Marine instructor known for straightening out generations of recruits, with a name for never losing sight of his quarry. He mixes with the gladiators and studies the tournament favourites one by one. What he sees in the arena worries him more than he expected, and he cannot get word of it to anybody.',
+        it: 'È un istruttore della Marina noto per aver messo in riga generazioni di reclute, e ha la fama di non perdere mai di vista una preda. Si mescola ai gladiatori e studia i favoriti del torneo uno per uno. Ne riferisce i nomi ai colleghi con un lumacofono, e quando un pirata lo sorprende lo mette fuori combattimento.',
+        en: 'He is a Marine instructor known for straightening out generations of recruits, with a name for never losing sight of his quarry. He mixes with the gladiators and studies the tournament favourites one by one. He reports their names to his colleagues over a transponder snail, and when a pirate catches him at it he knocks him out.',
       },
       status: [{ episode: 634, value: 'alive' }],
       affiliation: [

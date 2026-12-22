@@ -930,7 +930,7 @@ export const dressrosaChronicles = {
       chapter: 735,
       value: {
         title: {
-          it: 'La guardava da sempre',
+          it: 'La osservava da tempo',
           en: 'She was watching all along',
         },
         body: {

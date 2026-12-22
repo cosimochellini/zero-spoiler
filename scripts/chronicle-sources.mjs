@@ -2850,7 +2850,7 @@ export const CHRONICLE_SOURCES = {
   'gatz': {
     638: {
       source: 'https://onepiece.fandom.com/wiki/Episode_638',
-      note: "Threshold entry (naming), moved from the issue's 631 (his debut, unnamed). First on-screen name in the transcripts: ep 638, “Gyats-san, you have to be fair!” (Funimation spelling), after a complaint from someone who rooted for Hack. No Gyats or Gatz in the 631-637 transcripts. Gatz page: name Qref chap=709 ep=638; Chapter_709 notes give the announcer's name as Gatz (chapter threshold 709). Also in 638: Elizabello II wipes out his enemies with a single punch, Bellamy and Blue Gilly are eliminated, the winner starts to be named as from the Prodence Kingdom, then somebody is spotted still there, and Bartolomeo is announced winner of Block B to calls of go away. The barrier fruit is named in this episode but the story does not name it (filed at 660). Chapter (#169): the last event is chapter 709, at or below the record’s own chapter 709, so no pin.",
+      note: "Threshold entry (naming), moved from the issue's 631 (his debut, unnamed). First on-screen name in the transcripts: ep 638, “Gyats-san, you have to be fair!” (Funimation spelling), after a complaint from someone who rooted for Hack. No Gyats or Gatz in the 631-637 transcripts. Gatz page: name Qref chap=709 ep=638; Chapter_709 notes give the announcer's name as Gatz (chapter threshold 709). Also in 638: Elizabello II wipes out his enemies with a single punch, Bellamy and Blue Gilly are eliminated, the winner starts to be named as from the Prodence Kingdom, then somebody is spotted still there, and Bartolomeo is announced winner of Block B to calls of go away. The barrier fruit is named in this episode but the story does not name it (filed at 638/709). Chapter (#169): the last event is chapter 709, at or below the record’s own chapter 709, so no pin.",
     },
     644: {
       source: 'https://onepiece.fandom.com/wiki/Episode_644',
@@ -6304,11 +6304,11 @@ export const CHRONICLE_SOURCES = {
   'raizo': {
     '768:817': {
       source: 'https://onepiece.fandom.com/wiki/Episode_768',
-      note: 'Threshold entry. Chapter 817 and episode 768 (Episode_768: the hidden entrance, the boys excited for a ninja, Raizo chained to the red stone, in tears, asking why the minks who feed him are hurt, the pirates shocked that he is stocky; Chapter_817 via the shared NEVER_HANDED_OVER note). Filed at the record’s pair, 768/817. Pair of his new `captured` step: the minks keep him chained in the cave against his will (#1554).',
+      note: 'Threshold entry. Chapter 817 and episode 768 (Episode_768: the hidden entrance, the boys excited for a ninja, Raizo chained to the red stone, in tears, asking why the minks who feed him are hurt, the pirates shocked that he is stocky; Chapter_817 via the shared NEVER_HANDED_OVER note). Filed at the record’s pair, 768/817. The chains are no `captured` step: the minks protect him (#1554).',
     },
     '769:818': {
       source: 'https://onepiece.fandom.com/wiki/Episode_769',
-      note: 'Chapters 817–818 and episode 769 (Episode_769: the reunion and release, ninja do not perform for show, the sulking pirates, the tricks, the destroyed city from the Whale Tree, the tears and the vow; Chapter_818: the astonished boys, the samurai crying for Zou, Raizo promising to fix everything). The individual techniques (episode only) are left out. Filed at chapter 818, which tells the arts and the vow. His `alive` step sits at 769/817, where his comrades free him.',
+      note: 'Chapters 817–818 and episode 769 (Episode_769: the reunion and release, ninja do not perform for show, the sulking pirates, the tricks, the destroyed city from the Whale Tree, the tears and the vow; Chapter_818: the astonished boys, the samurai crying for Zou, Raizo promising to fix everything). The individual techniques (episode only) are left out. Filed at chapter 818, which tells the arts and the vow.',
     },
     '931:935': {
       source: 'https://onepiece.fandom.com/wiki/Episode_931',

@@ -65,6 +65,13 @@ const FACTS = [
     chapter: 702,
   },
   {
+    owner: 'elizabello-ii',
+    field: 'epithet',
+    shows: 'the Fighting King',
+    episode: 636,
+    chapter: 708,
+  },
+  {
     owner: 'rebecca',
     field: 'epithet',
     shows: 'the Undefeated Woman',
