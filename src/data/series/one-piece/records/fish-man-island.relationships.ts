@@ -370,8 +370,8 @@ const links = {
     character: 'shirahoshi',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'The princes seek to protect Shirahoshi from Decken.',
-      it: 'I principi cercano di proteggere Shirahoshi da Decken.',
+      en: 'Shirahoshi is the princes’ younger sister.',
+      it: 'Shirahoshi è la sorella minore dei principi.',
     },
   },
   fukaboshiOtohimeMother: {
@@ -1067,7 +1067,7 @@ export const fishManIslandRelationships = {
           type: { en: 'Keeper', it: 'Custode' },
           summary: {
             en: 'Wadatsumi stops Ankoro from swallowing the Straw Hats’ ship.',
-            it: 'Wadatsumi impedisce ad Ankoro di inghiottire la nave dei Cappello di Paglia.',
+            it: 'Wadatsumi impedisce a Lucetto di inghiottire la nave dei Cappello di Paglia.',
           },
         },
         {
@@ -1075,7 +1075,7 @@ export const fishManIslandRelationships = {
           type: { en: 'Captain', it: 'Capitano' },
           summary: {
             en: 'Ankoro accompanies Vander Decken’s crew in the deep sea.',
-            it: 'Ankoro accompagna la ciurma di Van Der Decken nelle profondità marine.',
+            it: 'Lucetto accompagna la ciurma di Van Der Decken nelle profondità marine.',
           },
         },
       ],
@@ -1167,7 +1167,7 @@ export const fishManIslandRelationships = {
           },
           summary: {
             en: 'Wadatsumi stops Ankoro from eating the Straw Hats’ ship.',
-            it: 'Wadatsumi impedisce ad Ankoro di mangiare la nave dei Cappello di Paglia.',
+            it: 'Wadatsumi impedisce a Lucetto di mangiare la nave dei Cappello di Paglia.',
           },
         },
       ],
@@ -1313,6 +1313,18 @@ export const fishManIslandRelationships = {
   'neptune': [
     {
       episode: 531,
+      chapter: 618,
+      value: [
+        links.neptuneFukaboshiEldestSon,
+        links.neptuneRyuboshiSon,
+        links.neptuneManboshiSon,
+      ],
+      source: 'episode',
+    },
+    // The tower and Decken’s threats: chapter 613, episode 532. Shirahoshi’s
+    // own chapter is 618.
+    {
+      episode: 532,
       chapter: 618,
       value: [
         links.neptuneShirahoshiDaughter,
@@ -1481,8 +1493,9 @@ export const fishManIslandRelationships = {
     },
   ],
   'shirahoshi': [
+    // The tower and Decken’s threats: chapter 613, episode 532.
     {
-      episode: 531,
+      episode: 532,
       chapter: 618,
       value: [
         links.shirahoshiNeptuneFather,
@@ -1682,6 +1695,13 @@ export const fishManIslandRelationships = {
   'megalo': [
     {
       episode: 531,
+      chapter: 618,
+      value: [links.megaloMonkeyDLuffyRescuer],
+      source: 'episode',
+    },
+    // The tower: chapter 613, episode 532. Shirahoshi’s own chapter is 618.
+    {
+      episode: 532,
       chapter: 618,
       value: [
         links.megaloShirahoshiPrincessHeKeepsCompany,

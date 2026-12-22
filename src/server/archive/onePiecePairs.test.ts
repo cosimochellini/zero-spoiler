@@ -37,6 +37,13 @@ const FACTS = [
     chapter: 1085,
   },
   {
+    owner: 'manmayer-gunko',
+    field: 'epithet',
+    shows: 'Manmayer Gunko',
+    episode: 1167,
+    chapter: 1137,
+  },
+  {
     owner: 'gyukimaru',
     field: 'epithet',
     shows: 'Onimaru',

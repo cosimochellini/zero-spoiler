@@ -121,8 +121,8 @@ const retained = {
     character: 'roshio',
     type: { en: 'Victim', it: 'Vittima' },
     summary: {
-      en: 'Sarquiss backs Bellamy’s accusation of cheating and throws a lit match at Roshio.',
-      it: 'Cirkeys sostiene l’accusa di Bellamy contro Roshio e gli lancia un fiammifero acceso.',
+      en: 'Sarquiss backs Bellamy’s accusation that Roshio cheated at cards.',
+      it: 'Cirkeys sostiene l’accusa di Bellamy secondo cui Roshio ha barato a carte.',
     },
   },
   sarquissMasira: {
@@ -616,8 +616,8 @@ const retained = {
     character: 'marco',
     type: { en: 'Division commander', it: 'Comandante di divisione' },
     summary: {
-      en: 'Marco commands Whitebeard’s first division and consults him when Shanks boards the ship.',
-      it: 'Marco comanda la prima divisione di Barbabianca e si rivolge a lui quando Shanks sale sulla nave.',
+      en: 'Marco commands Whitebeard’s first division and is aboard when Shanks comes onto the ship.',
+      it: 'Marco comanda la prima divisione di Barbabianca ed è a bordo quando Shanks sale sulla nave.',
     },
   },
   whitebeardTeach: {
@@ -801,8 +801,8 @@ const retained = {
     character: 'edward-newgate',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
-      en: 'Marco commands Whitebeard’s first division and stays beside him when Shanks visits.',
-      it: 'Marco comanda la prima divisione di Barbabianca e resta al suo fianco durante la visita di Shanks.',
+      en: 'Marco commands Whitebeard’s first division and, when Shanks comes aboard, tells the younger men to stand back.',
+      it: 'Marco comanda la prima divisione di Barbabianca e, quando Shanks sale a bordo, dice ai più giovani di farsi indietro.',
     },
   },
   marcoShanks: {

@@ -83,8 +83,8 @@ export const thrillerBark: OnePieceSaga = {
       revealedAtChapter: 455,
       name: { it: 'Laura', en: 'Lola' },
       summary: {
-        it: 'Una sposa zombie con il velo impigliato nelle zanne di un cinghiale, che insegue chiunque passi per chiedergli di sposarla.',
-        en: 'A zombie bride whose veil hangs from a warthog’s tusks, chasing down anyone who walks past to ask for their hand in marriage.',
+        it: 'Una sposa zombie con il velo impigliato nelle zanne di un cinghiale, che insegue Absalom per farsi sposare e non accetta un no.',
+        en: 'A zombie bride whose veil hangs from a warthog’s tusks, who chases Absalom to make him marry her and will not take no for an answer.',
       },
       visual: { art: 'lola', tint: 'pink' },
     },
@@ -124,8 +124,8 @@ export const thrillerBark: OnePieceSaga = {
       revealedAtChapter: 452,
       name: { it: 'Hogback', en: 'Hogback' },
       summary: {
-        it: 'Un chirurgo celebre che ha lasciato il mondo dei vivi per cucire insieme i cadaveri, e ride ammirando il lavoro delle proprie mani.',
-        en: 'A celebrated surgeon who left the world of the living to stitch corpses together, and laughs as he admires the work of his own hands.',
+        it: 'Un chirurgo celebre sparito senza lasciare traccia, che vive in una villa nella foresta di Thriller Bark e dice di essere lì per studiare gli zombie.',
+        en: 'A celebrated surgeon who vanished without a trace, living in a mansion in the forest of Thriller Bark, where he says he studies the zombies.',
       },
       visual: { art: 'hogback', tint: 'acid' },
     },
@@ -136,8 +136,8 @@ export const thrillerBark: OnePieceSaga = {
       revealedAtChapter: 452,
       name: { it: 'Victoria Cindry', en: 'Victoria Cindry' },
       summary: {
-        it: 'Una cameriera zombie dal viso cucito, che serve senza dire una parola di troppo e lascia cadere un piatto dopo l’altro.',
-        en: 'A zombie maid with a stitched face who serves without a word more than needed, and lets one plate after another slip out of her hands.',
+        it: 'Una cameriera zombie dal viso cucito, che odia i piatti: li tira a un ospite sulla porta e serve il dolce senza.',
+        en: 'A zombie maid with a stitched face who hates plates: she throws them at a guest on the doorstep and serves dessert without them.',
       },
       visual: { art: 'victoria-cindry', tint: 'ivory' },
     },
@@ -148,8 +148,8 @@ export const thrillerBark: OnePieceSaga = {
       revealedAtChapter: 462,
       name: { it: 'Ryuma', en: 'Ryuma' },
       summary: {
-        it: 'Uno zombie in armatura da samurai con una lama nera al fianco, che si inchina prima di sguainarla e taglia tutto ciò che gli sta davanti.',
-        en: 'A zombie in samurai armour with a black blade at his hip, who bows before drawing it and cuts through whatever stands in front of him.',
+        it: 'Uno zombie vestito da samurai con una lama nera al fianco, così veloce che chi viene colpito se ne accorge solo qualche passo dopo.',
+        en: 'A zombie dressed as a samurai with a black blade at his hip, so fast that whoever he strikes notices only a few steps later.',
       },
       visual: { art: 'ryuma', tint: 'ice' },
     },
@@ -172,8 +172,8 @@ export const thrillerBark: OnePieceSaga = {
       revealedAtChapter: 489,
       name: { it: 'Yooki', en: 'Yorki' },
       summary: {
-        it: 'Il capitano che cinquant’anni fa portò nella Rotta Maggiore una ciurma di musicisti, e teneva il tempo cantando mentre gli altri sparavano.',
-        en: 'The captain who took a crew of musicians into the Grand Line fifty years ago, keeping time by singing while everyone around him was shooting.',
+        it: 'Il capitano che cinquant’anni fa portò nella Rotta Maggiore una ciurma di musicisti.',
+        en: 'The captain who took a crew of musicians into the Grand Line fifty years ago.',
       },
       visual: { art: 'yorki', tint: 'teal' },
     },
@@ -196,8 +196,8 @@ export const thrillerBark: OnePieceSaga = {
       revealedAtChapter: 444,
       name: { it: 'Cerbero', en: 'Cerberus' },
       summary: {
-        it: 'Un cane a tre teste, pieno di cuciture e bende, che si aggira nel fossato ai margini dell’isola; una delle teste è di volpe, e non sopporta che glielo si faccia notare.',
-        en: 'A three-headed dog, stitched and bandaged all over, that prowls the ditch at the edge of the island; one of its heads is a fox’s, and it hates to have that pointed out.',
+        it: 'Un cane a tre teste, pieno di cuciture e bende, che sta all’ingresso dell’isola; una delle teste è di volpe, e non sopporta che glielo si faccia notare.',
+        en: 'A three-headed dog, stitched and bandaged all over, posted at the entrance to the island; one of its heads is a fox’s, and it hates to have that pointed out.',
       },
       visual: { art: 'cerberus-thriller-bark', tint: 'red' },
     },
@@ -229,7 +229,7 @@ export const thrillerBark: OnePieceSaga = {
       id: 'kumashi',
       kind: 'character',
       revealedAtEpisode: 345,
-      revealedAtChapter: 449,
+      revealedAtChapter: 451,
       name: { it: 'Kumacy', en: 'Kumashi' },
       summary: {
         it: 'Un enorme orsacchiotto di pezza rattoppato, con una mascherina da chirurgo sulla bocca, che esegue gli ordini di Perona e viene sgridato ogni volta che apre bocca, perché la sua voce è troppo profonda per essere carina.',
@@ -291,13 +291,13 @@ export const thrillerBark: OnePieceSaga = {
       id: 'risky-brothers',
       kind: 'character',
       revealedAtEpisode: 370,
-      revealedAtChapter: 475,
+      revealedAtChapter: 476,
       name: { it: 'Fratelli Risky', en: 'Risky Brothers' },
       // Ordinary words (the Nyaban Brothers).
       shortNames: { drop: ['Brothers', 'Fratelli'] },
       summary: {
-        it: 'Due pirati, uno basso e mascherato e uno alto e allampanato, che vivono da tre anni senza ombra nella foresta di Thriller Bark e intanto collezionano quelle degli altri.',
-        en: 'Two pirates, one short and masked and one tall and lanky, who have lived three years without their shadows in the forest of Thriller Bark, collecting other people’s in the meantime.',
+        it: 'Due pirati, uno basso e mascherato e uno alto e allampanato, che vivono senza ombra nella foresta di Thriller Bark e intanto collezionano quelle degli altri.',
+        en: 'Two pirates, one short and masked and one tall and lanky, who live without their shadows in the forest of Thriller Bark, collecting other people’s in the meantime.',
       },
       visual: { art: 'risky-brothers', tint: 'azure' },
     },
@@ -432,8 +432,8 @@ export const thrillerBark: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Si aggira per i corridoi della villa con l’abito da sposa addosso e il velo fermato tra le zanne, e chiede la mano a chiunque incontri, uomo o scheletro che sia. Il rifiuto la rattrista per qualche secondo soltanto, poi ricomincia con il primo che passa. Sotto il velo ha la forza di un cinghiale, e una proposta respinta sa diventare una carica.',
-        en: 'She wanders the mansion corridors in a wedding dress, her veil caught between two tusks, and asks for the hand of everyone she meets, man or skeleton alike. A refusal saddens her for a few seconds only, and then she starts over with whoever comes past next. Under the veil is a warthog’s strength, and a rejected proposal turns into a charge.',
+        it: 'Si aggira per la villa con l’abito da sposa addosso e il velo fermato tra le zanne, e vuole sposare Absalom. Lui le dice che ha scelto Nami. Laura non si arrende: parte a caccia della rivale, con la forza di un cinghiale sotto il velo.',
+        en: 'She wanders the mansion in a wedding dress, her veil caught between two tusks, and wants to marry Absalom. He tells her that he has chosen Nami. Lola does not give up: she sets off to hunt down her rival, a warthog’s strength under the veil.',
       },
       // The zombie carries someone's shadow, and whose is not known until the
       // real Lola comes on at 370, which adapts chapter 476.
@@ -559,13 +559,23 @@ export const thrillerBark: OnePieceSaga = {
       relationships: thrillerBarkRelationships.hogback,
       role: { it: 'Chirurgo', en: 'Surgeon' },
       log: {
-        it: 'Era un medico famoso in tutto il mondo, capace di rimettere in piedi chi nessun altro sapeva salvare, poi è sparito senza spiegazioni. Lo si ritrova nella villa di Thriller Bark, con il camice addosso, a cucire pezzi di cadaveri diversi in un corpo solo e a firmarlo come un’opera d’arte. Serve il padrone dell’isola e sembra divertirsi molto.',
-        en: 'He was a doctor known across the world, able to put back on their feet the patients nobody else could save, and then he vanished without explanation. He turns up in the Thriller Bark mansion in a white coat, sewing pieces of different corpses into a single body and signing the result like a work of art. He serves the master of the island and enjoys himself enormously.',
+        it: 'Era un chirurgo famoso in tutto il mondo, poi è sparito senza spiegazioni. Lo si ritrova in una villa nella foresta di Thriller Bark, con una cameriera che odia i piatti. Dice di essere lì per studiare gli zombie, ma il suo laboratorio, avverte, non deve vederlo nessuno.',
+        en: 'He was a surgeon known across the world, and then he vanished without explanation. He turns up in a mansion in the forest of Thriller Bark, with a maid who hates plates. He says he is there to study the zombies, but nobody, he warns, may ever see his laboratory.',
       },
       status: [{ episode: 340, value: 'alive' }],
       affiliation: [
         {
           episode: 340,
+          value: {
+            it: 'Thriller Bark, chirurgo',
+            en: 'Thriller Bark, surgeon',
+          },
+        },
+        {
+          // One of Moria's officers in chapter 455, pages 11-13, which
+          // episode 349 adapts.
+          episode: 349,
+          chapter: 455,
           value: {
             it: 'Pirati di Thriller Bark, chirurgo',
             en: 'Thriller Bark Pirates, surgeon',
@@ -583,8 +593,8 @@ export const thrillerBark: OnePieceSaga = {
       relationships: thrillerBarkRelationships['victoria-cindry'],
       role: { it: 'Cameriera zombie', en: 'Zombie maid' },
       log: {
-        it: 'Porta il vassoio per i corridoi della villa e risponde agli ordini del chirurgo con una voce piatta, mentre i piatti le scivolano dalle dita e si rompono sul pavimento. Le cuciture le attraversano il viso e le braccia, e non sembra importarle. Dicono che prima di finire qui calcasse i palcoscenici, e che fosse fra le più amate.',
-        en: 'She carries the tray along the mansion corridors and answers the surgeon’s orders in a flat voice while the plates slide out of her fingers and break on the floor. Stitches cross her face and her arms, and she does not seem to mind. They say that before she ended up here she was an actress, and a beloved one.',
+        it: 'Accoglie gli ospiti della villa tirando piatti a uno di loro, e il dolce lo serve senza piattini, perché i piatti li odia. Le cuciture le attraversano il viso e le braccia. Risponde al chirurgo con una voce piatta, e spera che la sua ultima creatura sia un fallimento. In vita era un’attrice famosa, morta cadendo dal palcoscenico.',
+        en: 'She greets the mansion’s guests by throwing plates at one of them, and serves dessert without any, because she hates plates. Stitches cross her face and her arms. She answers the surgeon in a flat voice, and hopes his latest creature will be a failure. In life she was a famous actress, who died in a fall from the stage.',
       },
       status: [{ episode: 342, value: 'deceased' }],
       affiliation: [
@@ -632,8 +642,8 @@ export const thrillerBark: OnePieceSaga = {
       relationships: thrillerBarkRelationships.oars,
       role: { it: 'Zombie speciale', en: 'Special zombie' },
       log: {
-        it: 'È il pezzo più grosso della collezione del padrone dell’isola: un gigante morto da secoli, tenuto in una cella di ghiaccio finché non arriva l’ombra giusta da mettergli dentro. Quando si rialza ha la forza di sfondare un edificio con una spallata e la testa di un bambino che scopre il mondo. Le leggende dicono che in vita trascinasse i continenti.',
-        en: 'He is the largest piece in the island master’s collection: a giant dead for centuries, kept in an ice cellar until the right shadow comes along to put inside him. Once he stands he has the strength to take a building down with one shoulder and the mind of a child discovering the world. The legends say that in life he dragged continents about.',
+        it: 'È il pezzo più grosso della collezione del padrone dell’isola: un gigante morto da secoli, tenuto in una cella di ghiaccio finché non arriva l’ombra giusta da mettergli dentro. Quando si rialza sfonda con un pugno la parete della cella, e ha la testa di un bambino che scopre il mondo. Le leggende dicono che in vita trascinasse i continenti.',
+        en: 'He is the largest piece in the island master’s collection: a giant dead for centuries, kept in an ice cellar until the right shadow comes along to put inside him. Once he stands he punches through the freezer wall, and he has the mind of a child discovering the world. The legends say that in life he dragged continents about.',
       },
       status: [{ episode: 358, value: 'deceased' }],
       affiliation: [
@@ -662,8 +672,8 @@ export const thrillerBark: OnePieceSaga = {
         en: 'Rumbar Pirates captain',
       },
       log: {
-        it: 'Guidava i Pirati di Rumbar con l’allegria di chi è salpato per far ballare la gente, e la sua ciurma suonava anche mentre combatteva. Alla vigilia della traversata più dura si ammalò, e scelse di staccarsi dagli altri con una nave sola per non trascinarli con sé. Li salutò ridendo, come se fosse una partenza qualunque.',
-        en: 'He led the Rumbar Pirates with the cheer of a man who set out to make people dance, and his crew played while it fought. On the eve of the hardest crossing he fell ill, and chose to break away with a single ship rather than drag the others down with him. He waved them off laughing, as though it were an ordinary parting.',
+        it: 'Guidava i Pirati di Rumbar con l’allegria di chi è salpato per far ballare la gente, e la sua ciurma suonava anche mentre combatteva. Poi si ammalò, e per non contagiare gli altri ordinò a chi era sano di proseguire su un’altra nave. Prima di separarsi chiese a Brook di suonare la sua canzone preferita.',
+        en: 'He led the Rumbar Pirates with the cheer of a man who set out to make people dance, and his crew played while it fought. Then he fell ill, and so as not to infect the others he ordered those still healthy to go on aboard another ship. Before they parted he asked Brook to play his favourite song.',
       },
       status: [{ episode: 380, value: 'unknown' }],
       affiliation: [
@@ -683,8 +693,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles.hildon,
       role: { it: 'Guida per la villa', en: 'Guide to the mansion' },
       log: {
-        it: 'Ha visto un cane a tre teste inseguire tre pirati appena sbarcati e li ha seguiti di nascosto, per proteggerli in caso di bisogno, o almeno così dice. Avverte che di notte la foresta diventa pericolosa, e che il posto migliore per aspettare i compagni è la villa di un celebre dottore, dove la sua carrozza può portarli. Sopra l’occhio destro ha un numero impresso, e nessuno gli chiede che cosa significhi.',
-        en: 'He watched a three-headed dog chase three newly landed pirates and followed them in secret, to protect them should they need it, or so he says. The forest turns dangerous at night, he warns, and the best place to wait for their friends is the mansion of a celebrated doctor, where his carriage can take them. A number is stamped above his right eye, and nobody asks him what it means.',
+        it: 'Appeso a un ramo, trova tre pirati appena sbarcati che si nascondono da un cane a tre teste, e offre loro un passaggio in carrozza fino alla villa di un celebre dottore. Sopra l’occhio destro ha un numero impresso.',
+        en: 'Hanging from a branch, he finds three newly landed pirates hiding from a three-headed dog, and offers them a carriage ride to the mansion of a celebrated doctor. A number is stamped above his right eye.',
       },
       status: [
         { episode: 339, value: 'unknown' },
@@ -708,8 +718,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles['cerberus-thriller-bark'],
       role: { it: 'Cane da guardia', en: 'Guard dog' },
       log: {
-        it: 'Aspetta nel fossato tra il mare e l’isola, tra i teschi, e insegue chiunque ci cada dentro. Chopper lo scambia per il cane che sorveglia le porte dell’inferno, finché non si accorge che la terza testa è di una volpe, e questo lo fa solo arrabbiare di più. Con tutte quelle teste ha un pessimo fiuto: per seminarlo bastano una nuvola di fumo e un albero.',
-        en: 'It waits in the ditch between the sea and the island, among the skulls, and chases whatever falls in. Chopper takes it for the hound that guards the gates of hell, until he notices that the third head belongs to a fox, which only makes it angrier. For all its heads its nose is poor: a cloud of smoke and a tree are enough to lose it.',
+        it: 'Sta all’ingresso dell’isola, e insegue tre pirati appena sbarcati su per una scalinata fino alla foresta. Due teste sono di cane e la terza di volpe: Chopper glielo fa notare, e questo lo fa solo arrabbiare di più. Quando i tre si nascondono su un albero, li perde e continua a cercarli.',
+        en: 'It stands at the entrance to the island, and chases three newly landed pirates up a flight of stairs and into the forest. Two of its heads are a dog’s and the third is a fox’s: Chopper points this out, which only makes it angrier. When the three hide up a tree, it loses them and goes on looking.',
       },
       status: [
         { episode: 339, value: 'unknown' },
@@ -721,8 +731,8 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 339,
           value: {
-            it: 'Thriller Bark, guardiano del fossato',
-            en: 'Thriller Bark, guard of the moat',
+            it: 'Thriller Bark, guardiano dell’ingresso',
+            en: 'Thriller Bark, guard of the entrance',
           },
         },
       ],
@@ -846,8 +856,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles.jigoro,
       role: { it: 'Generale zombie', en: 'Zombie general' },
       log: {
-        it: 'È uno dei general zombie della villa, un cadavere pieno di cicatrici con le sue sciabole e un uccellino in testa, rimesso in piedi insieme a guerrieri che in vita si erano fatti un nome. Lancia i fendenti volanti di Zoro e ne ripete le frasi parola per parola, al punto che Rufy lo scambia per il suo compagno. Alla domanda risponde che si chiama Jigoro, e che Rufy è il suo nemico.',
-        en: 'He is one of the mansion’s General Zombies, a scarred corpse with his sabres and a little bird on his head, set back on his feet alongside warriors who made names for themselves in life. He throws Zoro’s flying slashes and repeats Zoro’s words to the letter, so closely that Luffy takes him for his crewmate. Asked, he says his name is Jigoro, and that Luffy is his enemy.',
+        it: 'È uno dei general zombie della villa, un cadavere pieno di cicatrici con le sue sciabole e un uccellino in testa, rimesso in piedi insieme a guerrieri che in vita si erano fatti un nome. Lancia i fendenti volanti di Zoro e ne ripete le frasi parola per parola, al punto che Rufy lo scambia per il suo compagno. Alla domanda risponde che si chiama Jigoro.',
+        en: 'He is one of the mansion’s General Zombies, a scarred corpse with his sabres and a little bird on his head, set back on his feet alongside warriors who made names for themselves in life. He throws Zoro’s flying slashes and repeats Zoro’s words to the letter, so closely that Luffy takes him for his crewmate. Asked, he says his name is Jigoro.',
       },
       status: [{ episode: 346, value: 'deceased' }],
       affiliation: [
@@ -872,8 +882,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles.tararan,
       role: { it: 'Capitano dei topi-ragno', en: 'Captain of the spider mice' },
       log: {
-        it: 'Era lui a tessere la ragnatela che ha intrappolato la Sunny, e i suoi cinquecento topi-ragno hanno portato via i Cappello di Paglia uno alla volta, sbucando dal buio o da un angolo cieco. Fermava gli intrusi sui ponti della villa sparando dai palmi una tela che la forza bruta non spezza, anche se il fuoco la scioglie. Uno spadaccino scheletro lo ha fatto a pezzi con un fendente solo, e la sua ombra è volata via.',
-        en: 'He spun the web that trapped the Sunny, and his five hundred spider mice carried the Straw Hats off one at a time, out of the dark or from a blind spot. He stopped intruders on the mansion’s bridges by shooting from his palms a web that brute force cannot break, though fire melts it. A skeleton swordsman cut through him with a single stroke, and his shadow flew away.',
+        it: 'Era lui a tessere la ragnatela che ha intrappolato la Sunny, e i suoi topi-ragno hanno portato via i Cappello di Paglia uno alla volta, sbucando dal buio o da un angolo cieco. Fermava gli intrusi sui ponti della villa sparando dai palmi una tela che il fuoco distrugge. Uno spadaccino scheletro lo ha fatto a pezzi con un fendente solo, e la sua ombra è volata via.',
+        en: 'He spun the web that trapped the Sunny, and his spider mice carried the Straw Hats off one at a time, out of the dark or from a blind spot. He stopped intruders on the mansion’s bridges by shooting from his palms a web that fire destroys. A skeleton swordsman cut through him with a single stroke, and his shadow flew away.',
       },
       status: [{ episode: 349, value: 'deceased' }],
       affiliation: [
@@ -894,8 +904,8 @@ export const thrillerBark: OnePieceSaga = {
         en: 'Rolling Pirates crewmen',
       },
       log: {
-        it: 'Sono salpati con i Pirati di Rolling agli ordini di Laura, e da tre anni si nascondono nella foresta di Thriller Bark senza ombra, insieme alle altre vittime dell’isola. Hanno imparato che l’ombra di uno zombie purificato si può catturare e infilare in un corpo vivo, e ne hanno messe da parte parecchie. Da soli non possono battere Moria, così aspettano qualcuno abbastanza forte a cui prestarle.',
-        en: 'They sailed with the Rolling Pirates under Lola, and for three years they have hidden without shadows in the forest of Thriller Bark, with the island’s other victims. They have learned that the shadow of a purified zombie can be caught and pushed into a living body, and they have put a good many aside. They cannot beat Moria on their own, so they wait for someone strong enough to lend them to.',
+        it: 'Sono salpati con i Pirati di Rolling agli ordini di Laura, e si nascondono nella foresta di Thriller Bark senza ombra, insieme alle altre vittime dell’isola. Hanno imparato che l’ombra di uno zombie purificato si può catturare e infilare in un corpo vivo, e ne hanno messe da parte parecchie. Da soli non possono battere Moria, così aspettano qualcuno abbastanza forte a cui prestarle.',
+        en: 'They sailed with the Rolling Pirates under Lola, and they hide without shadows in the forest of Thriller Bark, with the island’s other victims. They have learned that the shadow of a purified zombie can be caught and pushed into a living body, and they have put a good many aside. They cannot beat Moria on their own, so they wait for someone strong enough to lend them to.',
       },
       status: [{ episode: 370, value: 'alive' }],
       affiliation: [

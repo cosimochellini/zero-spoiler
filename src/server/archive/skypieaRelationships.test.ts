@@ -222,6 +222,22 @@ describe.each(LOCALES)(
   },
 )
 
+/** Who Yama's cards show at a bookmark. */
+function yamaCards(at: Bookmark, locale: Locale): string[] {
+  return projected('yama', at, locale).map(({ person }) => person.id)
+}
+
+// #2335: chapter 261 ends as Yama steps up to Robin; he breaks the ruins at 264.
+describe.each(LOCALES)('Yama’s card on Robin in %s', (locale) => {
+  it('opens at episode 173 and chapter 264', () => {
+    expect(yamaCards(ep(171), locale)).toStrictEqual([])
+    expect(yamaCards(ep(172), locale)).toStrictEqual(['enel'])
+    expect(yamaCards(ep(173), locale)).toStrictEqual(['enel', 'nico-robin'])
+    expect(yamaCards(ch(263), locale)).toStrictEqual(['enel'])
+    expect(yamaCards(ch(264), locale)).toStrictEqual(['enel', 'nico-robin'])
+  })
+})
+
 // #2329: Wyper leads from 165, the lost home is told at 166, and the warning
 // about Enel at 173. A chapter reader opens the four after all three.
 describe.each(LOCALES)(
