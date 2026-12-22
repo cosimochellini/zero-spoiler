@@ -1448,8 +1448,8 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships['kozuki-toki'],
       role: { it: 'Moglie di Oden', en: 'Oden’s wife' },
       log: {
-        it: 'Arriva a Wano da sola, cercando un paese che dice di avere lasciato ottocento anni prima, e non spiega a nessuno come ci sia riuscita. Il suo frutto del diavolo manda le persone avanti nel tempo in una sola direzione: nessuno può tornare indietro. Sposa il daimyo di Kuri e resta con lui anche quando il paese gli si rivolta contro.',
-        en: 'She arrives in Wano alone, looking for a country she says she left eight hundred years earlier, and explains to nobody how she managed it. Her devil fruit sends people forward through time in one direction only: nobody comes back. She marries the daimyo of Kuri and stays with him even when the country turns against him.',
+        it: 'Arriva a Wano da sola, cercando un paese che dice di avere lasciato ottocento anni prima, e non spiega a nessuno come ci sia riuscita. Il suo frutto del diavolo manda le persone avanti nel tempo in una sola direzione: nessuno può tornare indietro. Sposa il daimyo di Kuri.',
+        en: 'She arrives in Wano alone, looking for a country she says she left eight hundred years earlier, and explains to nobody how she managed it. Her devil fruit sends people forward through time in one direction only: nobody comes back. She marries the daimyo of Kuri.',
       },
       status: [{ episode: 963, value: 'deceased' }],
       affiliation: [
