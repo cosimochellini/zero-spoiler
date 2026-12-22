@@ -1,6 +1,12 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
 import { THE_BOOKS_OF_OHARA } from './alabasta.chronicle'
+import {
+  OFF_THE_SUNNY,
+  OUT_OF_THE_CAGE,
+  OUT_OF_THE_CELL,
+  PH_CAGE,
+} from './east-blue.chronicle'
 
 /*
  * Stories several Water Seven leads share (#2132): one scene, filed under each
@@ -276,6 +282,10 @@ export const waterSevenChronicles = {
         },
       },
     },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
     {
       episode: 621,
       value: {

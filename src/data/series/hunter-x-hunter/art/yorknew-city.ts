@@ -149,25 +149,25 @@ const IVLENKOV_JACKET: Stroke[] = [
   },
 ]
 
-/**
- * The Cemetery Building seen from a corner, its floors in rows and the side
- * turned away hatched, the doors in tint.
- */
+/** What both of the Cemetery Building's drawings keep. */
 const CEMETERY_BUILDING: Stroke[] = [
-  { d: 'M42 150 V36 H114 V150' },
-  { d: 'M42 36 L56 26 H128 L114 36 M128 26 V140 L114 150' },
-  { d: 'M38 36 H118 M38 32 H118', role: 'soft' },
+  { d: 'M6 150 V120 H20 V150' },
+  { d: 'M6 120 L11 117 H25 V147 L20 150 M20 120 L25 117', role: 'soft' },
+  { d: 'M26 150 L26 128 L34.5 128' },
+  { d: 'M26 128 L31 125 L34.5 125', role: 'soft' },
+  { d: 'M128 150 V124 H144 V150' },
+  { d: 'M128 124 L133 121 H149 V147 L144 150 M144 124 L149 121', role: 'soft' },
+  { d: 'M34 150 L34 18 L70 10 L70 104.5' },
+  { d: 'M90 104.5 L90 10 L126 18 L126 150' },
   {
-    d: 'M50 52 H106 M50 68 H106 M50 84 H106 M50 100 H106 M50 116 H106',
-    role: 'ambient',
+    d: 'M41 26 L41 140 M48 25 L48 140 M55 23 L55 113.2 M62 22 L62 104 M98 22 L98 104 M105 23 L105 113.2 M112 25 L112 140 M119 26 L119 140',
+    role: 'soft',
   },
-  {
-    d: 'M118 46 l6 -4 M118 66 l6 -4 M118 86 l6 -4 M118 106 l6 -4 M118 126 l6 -4',
-    role: 'ambient',
-  },
-  { d: 'M64 150 V128 H92 V150 M78 128 V150', role: 'accent' },
-  { d: 'M54 128 H58 M98 128 H102 M64 140 h4 M88 140 h4', role: 'soft' },
-  { d: 'M4 150 H156', role: 'ambient' },
+  { d: 'M76 34 V104 M80 20 V104 M84 34 V104', role: 'accent' },
+  { d: 'M54 150 V116 L62 104 H98 L106 116 V150 M50 116 H110' },
+  { d: 'M68 150 V126 H92 V150 M80 126 V150' },
+  { d: 'M60 124 V150 M100 124 V150', role: 'soft' },
+  { d: 'M-2 150 H162', role: 'ambient' },
 ]
 
 /**
@@ -1088,72 +1088,71 @@ export const YORKNEW_CITY_DRAWINGS = {
     ...moved(CHROLLO_COAT, 'translate(24 50) scale(0.72)'),
     shadow(78, 190, 50),
   ],
-  // The auction house's catalog, a thick hardback lying closed in 3/4: its
-  // rounded spine, the page block between the covers, the light trim round
-  // its dark cover in tint and the far corner hatched, and beside it the
-  // admission card that comes with it: Gon, Killua and Leorio buy it there
-  // as their ticket in, episode 48 / chapter 85. No words on the cover.
+  // The auction house from the street: two wings of glass storeys meeting at
+  // an angle over a low entrance hall, its doors in tint, with a tree and a
+  // palm before it: Gon and Killua come here for the auction, episode 48 /
+  // chapter 85.
   'southernpiece-auction-house': [
-    { d: 'M22 98 L98 80 L142 104 L66 124 Z' },
+    { d: 'M84 44 L118 24 L150 40 L150 150 M118 24 L118 118.8' },
     {
-      d: 'M22 98 C12 106 12 124 22 132 L66 158 C58 150 58 132 66 124 M66 158 L142 138 V104',
-    },
-    {
-      d: 'M70 130 L138 112 M70 138 L138 120 M70 146 L138 128 M66 128 L142 108 M66 154 L142 134',
+      d: 'M84 50.4 L118 36 L150 46.8 M84 61.2 L118 48 L150 57.7 M84 72 L118 60 L150 68.6 M84 82.8 L118 72 L150 79.5 M84 93.6 L118 84 L150 90.4 M84 104.4 L118 96 L150 101.4 M84 115.2 L118 108 L150 112.3 M122.4 120.4 L150 123.2',
       role: 'soft',
     },
-    { d: 'M34 98 L98 84 L130 104 L66 119 Z', role: 'accent' },
-    { d: 'M18 110 L62 136 M18 122 L62 148', role: 'soft' },
     {
-      d: 'M102 88 l7 -3 M112 94 l7 -3 M122 100 l6 -3 M106 96 l6 -2',
-      role: 'ambient',
+      d: 'M22 150 L22 140.2 M22 91.8 L22 54 L72 42 L84 50 L84 118.1 M72 42 L72 118.8',
     },
-    { d: 'M108 162 L134 154 L148 163 L122 172 Z', role: 'soft' },
-    shadow(80, 178, 64),
+    {
+      d: 'M22 59.2 L72 53 L84 60 M22 70 L72 65 L84 72 M22 80.8 L72 77 L84 84 M22 91.6 L72 89 L84 96 M36.8 102 L72 101 L84 108 M44 113.1 L72 113 L81 118.3',
+      role: 'soft',
+    },
+    {
+      d: 'M42 150 L42 127.6 M44.2 119.9 L112 116 L128 122 L128 150 M112 116 L112 150 M43 125.9 L112 122 L128 127',
+    },
+    { d: 'M58 150 V132 H98 V150 M71 132 V150 M85 132 V150', role: 'accent' },
+    {
+      d: 'M42 116 C48 118 43.3 132.1 37.3 130.1 C40.5 135.1 28.7 142.7 25.5 137.7 C24.4 143.4 10.9 140.8 12 135.1 C7.1 138.8 -1.7 127.2 3.2 123.5 C-3.2 123.5 -3.2 108.5 3.2 108.5 C-1.7 104.8 7.1 93.2 12 96.9 C10.9 91.2 24.4 88.6 25.5 94.3 C28.7 89.3 40.5 96.9 37.3 101.9 C43.3 99.9 48 114 42 116',
+    },
+    { d: 'M19 141 V151 M26 141 V151' },
+    { d: 'M22 136 V118 M22 128 L14 120 M22 124 L30 116', role: 'soft' },
+    {
+      d: 'M140 150 V122 M140 122 Q132 112 124 118 M140 122 Q136 108 128 106 M140 122 Q146 108 154 107 M140 122 Q150 113 158 121',
+    },
+    { d: 'M-2 150 H162', role: 'ambient' },
+    shadow(80, 159, 66),
   ],
-  // A tall hotel seen from a corner, its rows of windows, the side hatched
-  // and the doors of the lobby in tint: the Troupe waits in its lobby,
-  // episode 57 / chapter 112. No canopy or sign.
+  // The hotel in 3/4: tiers of eaves stepping in over the floors of rooms, to
+  // the lit dome at the top, in tint, its far face hatched: Neon and her
+  // bodyguards stay here, episode 57 / chapter 112.
   'hotel-beitacle': [
-    { d: 'M34 150 V34 H112 V150' },
-    { d: 'M112 34 L128 26 V142 L112 150 M34 34 L50 26 H128', role: 'soft' },
+    { d: 'M50 134.5 L50 73.5 M112 73.5 L112 150 M94 73.5 L94 134.5' },
     {
-      d: dots([
-        [46, 48],
-        [60, 48],
-        [74, 48],
-        [88, 48],
-        [100, 48],
-        [46, 64],
-        [60, 64],
-        [74, 64],
-        [88, 64],
-        [100, 64],
-        [46, 80],
-        [60, 80],
-        [74, 80],
-        [88, 80],
-        [100, 80],
-        [46, 96],
-        [60, 96],
-        [74, 96],
-        [88, 96],
-        [100, 96],
-        [46, 112],
-        [60, 112],
-        [74, 112],
-        [88, 112],
-        [100, 112],
-      ]),
+      d: 'M56 82 H63 M69 82 H76 M82 82 H88 M99 82 H107 M56 92 H63 M69 92 H76 M82 92 H88 M99 92 H107 M56 102 H63 M69 102 H76 M82 102 H88 M99 102 H107 M56 112 H63 M69 112 H76 M82 112 H88 M99 112 H107 M56 122 H63 M69 122 H76 M82 122 H88 M99 122 H107',
       role: 'soft',
     },
     {
-      d: 'M116 48 l8 -4 M116 70 l8 -4 M116 92 l8 -4 M116 114 l8 -4 M116 136 l8 -4',
+      d: 'M99 86 L107 82 M99 96 L107 92 M99 106 L107 102 M99 116 L107 112 M99 130 L107 126 M99.5 141.8 L107 138',
       role: 'ambient',
     },
-    { d: 'M56 150 V126 H90 V150 M67 126 V150 M79 126 V150', role: 'accent' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    shadow(80, 158, 62),
+    {
+      d: 'M46 150 V136 H98 V150 M42 136 H102 M64 150 V142 H80 V150 M72 142 V150',
+    },
+    {
+      d: 'M38 70 L45 62 L47.7 62 M112.3 62 L115 62 L122 70 L118 74 L42 74 L38 70',
+    },
+    {
+      d: 'M44 59 L51 51 L53.7 51 M106.3 51 L109 51 L116 59 L112 63 L48 63 L44 59',
+    },
+    {
+      d: 'M50 48 L57 40 L59.7 40 M100.3 40 L103 40 L110 48 L106 52 L54 52 L50 48',
+    },
+    { d: 'M56 37 L63 29 H97 L104 37 L100 41 H60 Z' },
+    {
+      d: 'M63 29 C63 16 71 10 80 10 C89 10 97 16 97 29 Z M72 29 C72 20 75 13 80 10 C85 13 88 20 88 29',
+      role: 'accent',
+    },
+    { d: 'M80 10 V-2' },
+    { d: 'M-2 150 H162', role: 'ambient' },
+    shadow(80, 159, 54),
   ],
   // Machi's fingerless glove from the back, the finger ends open, with the
   // pincushion on it in tint and three needles stuck in it, and one more
@@ -1196,61 +1195,95 @@ export const YORKNEW_CITY_DRAWINGS = {
   // takes on Gon at arm wrestling, episode 42 / chapter 72. No vacuum
   // cleaner, which she conjures later.
   'shizuku': [...SHIZUKU_GLASSES, shadow(78, 132, 50)],
-  // A fountain in a plaza with tall buildings behind, their sides turned
-  // away hatched, the water in tint: Gon and Killua sell their way into
-  // the night and reach a fountain in a crowded plaza, episode 41 /
-  // chapter 70. No crowd is drawn.
+  // The city's skyline round its tallest stepped tower, and before it the
+  // fountain of the crowded square, its water in tint: Gon and Killua walk the
+  // city as the auction opens, episode 41 / chapter 70.
   'yorknew-city': [
+    { d: 'M40 144.6 L40 62 L60 62 L60 99.1 M98.5 50 L118 50 L118 144.1' },
     {
-      d: 'M10 150 V70 H34 V150 M34 150 V44 H58 V150 M102 150 V56 H126 V150 M126 150 V84 H150 V150',
+      d: 'M40 62 L46 58.4 L62.5 58.4 M60 62 L62.5 60.5 M14 98 H26 M14 108 H26 M14 118 H26 M14 128 H26',
       role: 'soft',
     },
     {
-      d: 'M34 70 L40 66 V44 M58 44 L64 40 V150 M126 84 L132 80 V56',
+      d: 'M46 72 V100 M54 72 V100 M104 60 V100 M112 60 V100 M8 88 L16 83.2 H40 V141.2 L32 146 M32 88 L40 83.2',
       role: 'soft',
     },
     {
-      d: 'M110 72 l8 -6 M110 92 l8 -6 M110 112 l8 -6 M138 100 l8 -6 M138 120 l8 -6',
+      d: 'M98.5 49.7 L105 45.8 L125 45.8 L125 80 M124.5 142.1 L120.2 144.7 M118 50 L125 45.8',
+      role: 'soft',
+    },
+    {
+      d: 'M62 97 L62 34 L90 34 L90 92.7 M68 34 L68 20 L84 20 L84 34 M76 20 L76 4',
+    },
+    {
+      d: 'M90 34 L99 29 L99 98 M84 20 L89 17 L89 29 L99 29 M68 20 L73 17 L89 17',
+      role: 'soft',
+    },
+    {
+      d: 'M69 44 V90 M76 44 V90 M83 44 V90 M73 150 L75.8 127.4 M87 150 L84.2 127.4',
+      role: 'soft',
+    },
+    {
+      d: 'M93 46 L97 43 M93 59 L97 56 M93 72 L97 69 M93 85 L97 82 M2 146 L36.4 146 M123.6 146 L158 146',
       role: 'ambient',
     },
-    { d: ellipse(80, 138, 40, 8) },
-    { d: 'M40 138 V146 C52 156 108 156 120 146 V138' },
-    { d: ellipse(80, 138, 32, 5.5), role: 'soft' },
-    { d: `M74 134 V104 M86 104 V134 ${ellipse(80, 104, 16, 4)}`, role: 'soft' },
     {
-      d: 'M80 100 C76 86 64 84 60 98 M80 100 C84 86 96 84 100 98 M80 100 V84',
+      d: 'M8 146 V88 H32 V146 M124 146 V80 H148 V146 M34 148 V158 C34 170 126 170 126 158 V148',
+    },
+    {
+      d: 'M124 80 L131 75.8 H155 V141.8 L148 146 M148 80 L155 75.8',
+      role: 'soft',
+    },
+    {
+      d: 'M130 90 H142 M130 100 H142 M130 110 H142 M130 120 H142',
+      role: 'soft',
+    },
+    {
+      d: 'M34 148 C34 143.3 51.9 139.6 74.9 139.1 M85.1 139.1 C108.1 139.6 126 143.3 126 148 C126 153 105.4 157 80 157 C54.6 157 34 153 34 148',
+    },
+    {
+      d: 'M63 124 C63 121.8 70.6 120 80 120 C89.4 120 97 121.8 97 124 C97 126.2 89.4 128 80 128 C70.6 128 63 126.2 63 124 Z',
+    },
+    {
+      d: 'M80 120 V98 M80 120 C78 98 56 98 53 141 M80 120 C82 98 104 98 107 141',
       role: 'accent',
     },
-    { d: 'M4 156 H156', role: 'ambient' },
-    shadow(80, 162, 56),
+    shadow(80, 176, 52),
   ],
-  // An airship coming down over a runway, the envelope in tint, its
-  // gondola and fins, the far side of the envelope hatched: the Nostrade
-  // family's airship lands here, episode 41 / chapter 71. No tower, which
-  // neither synopsis describes.
+  // The airship coming in over the runway, its envelope in tint, with the
+  // low lit terminal beside the runway and its lights: episode 41 / chapter 71.
   'lingon-airport': [
+    { d: 'M126.6 36.6 L152 20 L149 46 M149 66 L151 90 L124.5 77.3' },
+    { d: 'M138.3 50 L158 47 L158 64 L138.4 62' },
     {
-      d: 'M18 64 C18 46 46 38 80 38 C118 38 142 48 142 62 C142 76 118 86 80 86 C46 86 18 80 18 64 Z',
+      d: 'M10 62 C16 34 52 20 90 24 C122 28 140 42 140 56 C140 71.2 120.1 84.9 91.1 88.9 M51.4 88.5 C27.5 85.1 11.5 75.9 10 62',
       role: 'accent',
     },
     {
-      d: 'M32 54 C56 46 110 46 134 56 M30 74 C56 80 110 80 134 70',
+      d: 'M10 62 C36 48 104 42 140 56 M10 62 C38 72 104 74 138 62 M52 27 C40 42 40 74 54 88 M94 24 C106 40 106 76 94 88',
       role: 'soft',
     },
     {
-      d: 'M60 86 L62 96 H98 L100 86 M70 96 V90 M80 96 V90 M90 96 V90',
-      role: 'soft',
+      d: 'M104 80 l7 -6 M112 77 l7 -6 M120 74 l7 -6 M128 71 l7 -6',
+      role: 'ambient',
     },
-    { d: 'M138 56 L152 46 L150 64 L152 80 L138 70' },
-    { d: 'M96 82 l6 -4 M108 80 l6 -4 M120 76 l6 -4', role: 'ambient' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    { d: 'M54 150 L34 190 M106 150 L126 190' },
-    { d: 'M80 156 V164 M80 172 V182', role: 'ambient', dashed: true },
+    { d: 'M50 89 L55 104 H86 L92 89 M60 95 H84' },
+    {
+      d: 'M2 142 V120 L8 114 H50 L56 120 V142 M2 120 H56 M14 114 V108 H40 V114',
+    },
+    { d: 'M8 127 H50 M8 134 H50', role: 'soft' },
+    { d: 'M74 142 L42 188 M98 142 L144 188' },
+    { d: 'M86 146 V152 M88 158 V166 M91 172 V184', role: 'soft' },
+    {
+      d: 'M66 150 h0.01 M58 162 h0.01 M49 175 h0.01 M110 150 h0.01 M122 162 h0.01 M136 175 h0.01 M112 142 H160 M56 142 H72',
+      role: 'ambient',
+    },
   ],
-  // The tall building seen from a corner, its rows of floors and the side
-  // turned away hatched, the doors of its entrance in tint: the Mafia's
-  // Underground Auction is held here, episode 42 / chapter 72.
-  'cemetery-building': [...CEMETERY_BUILDING, shadow(84, 158, 60)],
+  // The building at night, from the front: two tall slabs either side of a gap
+  // lit from below, the light in tint, over the guarded entrance and the
+  // city's lower blocks: the Underground Auction is held here, episode 42 /
+  // chapter 72.
+  'cemetery-building': [...CEMETERY_BUILDING, shadow(80, 159, 60)],
 } satisfies Drawings
 
 /**
@@ -1649,11 +1682,11 @@ export const yorknewCityRedrawn: Redrawings = {
       value: [
         ...CEMETERY_BUILDING,
         {
-          d: 'M78 186 V158 M70 186 L54 160 M86 186 L102 160 M64 190 L36 168 M92 190 L120 168 M60 194 L22 182 M96 194 L134 182',
+          d: 'M80 158 V186 M66 158 L54 182 M94 158 L106 182 M50 157 L28 174 M110 157 L132 174 M34 155 L12 162 M126 155 L148 162',
           role: 'ambient',
         },
         {
-          d: 'M34 50 v14 M28 60 v14 M34 96 v14 M136 50 v14 M142 60 v14 M136 96 v14',
+          d: 'M26 24 v16 M19 34 v16 M26 60 v16 M134 24 v16 M141 34 v16 M134 60 v16',
           role: 'soft',
         },
       ],

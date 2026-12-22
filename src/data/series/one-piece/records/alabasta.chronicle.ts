@@ -1,5 +1,12 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+import {
+  OFF_THE_SUNNY,
+  OUT_OF_THE_CAGE,
+  OUT_OF_THE_CELL,
+  PH_CAGE,
+} from './east-blue.chronicle'
+
 /**
  * Shaka tells Robin who saved Ohara’s books: Robin, Saul (#1999). Neither is
  * linked, as a story never links its own page.
@@ -177,6 +184,8 @@ export const alabastaChronicles = {
         },
       },
     },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
     {
       episode: 622,
       value: {
@@ -191,15 +200,27 @@ export const alabastaChronicles = {
       },
     },
     {
+      episode: 797,
+      chapter: 836,
+      value: {
+        title: { it: 'Dentro lo specchio', en: 'Inside the mirror' },
+        body: {
+          it: 'Nella Foresta della Seduzione [[charlotte-brulee|Brulee]] fa tornare animali le copie che ha fatto della ciurma. Quelli veri, Chopper e [[carrot|Carrot]], sono suoi prigionieri, e li mostra a [[monkey-d-luffy|Rufy]] chiusi in uno specchio. Poi lo lascia cadere dall’alto e lo specchio va in pezzi. I due non si sono fatti niente e parlano ancora con Rufy, ma restano dall’altra parte.',
+          en: 'In the Seducing Woods [[charlotte-brulee|Brûlée]] turns the copies she has made of the crew back into animals. The real Chopper and [[carrot|Carrot]] are her prisoners, and she shows them to [[monkey-d-luffy|Luffy]] shut inside a mirror. Then she drops it from high up and the mirror shatters. The two are unhurt and still talk to Luffy, but they stay on the other side.',
+        },
+      },
+    },
+    {
       episode: 815,
+      chapter: 849,
       value: {
         title: {
           it: 'Prigionieri nel Mirro-World',
           en: 'Prisoners in the Mirro-World',
         },
         body: {
-          it: 'Sopraffatto dagli scagnozzi di Brulee, Chopper viene risucchiato attraverso uno specchio nel Mirro-World, dove [[carrot|Carrot]] è già prigioniera. Per ore corrono di specchio in specchio in cerca di uno che mostri [[sanji|Sanji]], mentre [[charlotte-brulee|Brulee]] e le sue guardie li inseguono a loro volta, decise a bollirli entrambi per cena. Lasciandosi catturare apposta, Chopper si libera delle catene, si trasforma in Monster Point e aiuta Carrot a rovesciare la pentola bollente proprio su Brulee. Insieme abbattono quel che resta della sua ciurma e catturano Brulee, priva di sensi, per farsi aprire lo specchio che vogliono.',
-          en: "Overwhelmed by Brûlée's henchmen, Chopper is swallowed through a mirror into the Mirro-World, where [[carrot|Carrot]] is already trapped. For hours they run from mirror to mirror hunting for one that shows [[sanji|Sanji]], while [[charlotte-brulee|Brûlée]] and her guards hunt them back, planning to boil them both for supper. Letting himself be caught on purpose, Chopper slips his chains, turns Monster Point and helps Carrot tip the boiling pot onto Brûlée herself. Together they beat down what is left of her crew and capture Brûlée, unconscious, to force open whichever mirror they choose.",
+          it: 'Nella casa di [[charlotte-brulee|Brulee]], nel Mirro-World, Chopper è in catene mentre tutti aspettano di mangiare [[carrot|Carrot]] in una zuppa. Ma quella appesa sopra la pentola bollente è una rana: la vera Carrot salta giù dalla soffitta e rovescia la pentola addosso a Brulee. Nella confusione Chopper torna piccolo, scivola fuori dalle catene, mangia una Rumble Ball e diventa Monster Point. Afferra un coccodrillo e lo sbatte sulla schiena. L’ultimo rimasto corre ad avvisare [[charlotte-linlin|Big Mom]], ma Carrot gli copre gli occhi e lui si schianta. Liberi tutti e due, si preparano a cercare i compagni attraverso gli specchi.',
+          en: 'In [[charlotte-brulee|Brûlée]]’s house in the Mirro-World, Chopper is in chains while everyone waits to eat [[carrot|Carrot]] in a soup. But the one hanging over the boiling pot is a frog: the real Carrot drops from the attic and kicks the pot over Brûlée. In the confusion Chopper turns small again, slips out of his chains, eats a Rumble Ball and becomes Monster Point. He grabs a crocodile and slams it onto its back. The last one standing runs to warn [[charlotte-linlin|Big Mom]], but Carrot covers his eyes and he crashes. Both free, they get ready to look for their friends through the mirrors.',
         },
       },
     },
@@ -504,6 +525,8 @@ export const alabastaChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
     {
       episode: 671,
       chapter: 738,
