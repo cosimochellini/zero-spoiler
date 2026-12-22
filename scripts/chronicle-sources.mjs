@@ -3305,7 +3305,7 @@ export const CHRONICLE_SOURCES = {
   'nekomamushi': {
     '761': {
       source: 'https://onepiece.fandom.com/wiki/Episode_761',
-      note: 'Threshold entry; the record opens at 761, where Chopper and Wanda set off to see him (Nekomamushi page: Qref chap=811 ep=761). Episode_759: at 6 PM the Guardians led by Nekomamushi race in, he flips Jack by the trunk and licks his paws. Episode_760: he fights Jack until 6 AM and tells him not to let Inuarashi kill him before the next night; after the gas he is crucified and tortured with Inuarashi. Episode_761: ten days earlier the Curly Hat Pirates clear the gas, cure the minks and take the unconscious rulers down from the crucifixes. No chapter pin: the gate is the record’s chapter 813, later than the events (809–811).',
+      note: 'Threshold entry; the record opens at 761, where Chopper and Wanda set off to see him (Nekomamushi page: Qref chap=811 ep=761). Episode_759: at 6 PM the Guardians led by Nekomamushi race in, he flips Jack by the trunk. Episode_760: he fights Jack until 6 AM; after the gas he is crucified and tortured with Inuarashi. Episode_761: ten days earlier the Curly Hat Pirates clear the gas and cure the minks. No chapter pin: the gate is the record’s chapter 813, later than the events (809–811).',
     },
     '768:817': NEVER_HANDED_OVER_SOURCE,
     '772': {

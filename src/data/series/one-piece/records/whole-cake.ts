@@ -911,8 +911,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Beasts Pirates All-Star',
       },
       log: {
-        it: 'I suoi uomini sfondano la porta del ducato dei mink e pretendono la consegna di un ninja di Wano. I mink rispondono che non lo conoscono e propongono a Jack di parlare con il duca. Lui abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. Quando i mink gli offrono di nuovo di trattare, rifiuta e ordina un altro assalto.',
-        en: 'His men break through the gate of the mink dukedom and demand that a ninja from Wano be handed over. The minks answer that they do not know him, and suggest that Jack talk to the duke. He knocks buildings down with his trunk and sends his soldiers in. When the minks offer to talk again, he refuses and orders another attack.',
+        it: 'Lui e i suoi uomini sfondano il cancello del ducato dei mink e pretendono la consegna di un ninja di Wano. I mink rispondono che non lo conoscono. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. Quando i mink gli propongono di parlare con il duca, rifiuta e ordina un altro assalto.',
+        en: 'He and his men break through the gate of the mink dukedom and demand that a ninja from Wano be handed over. The minks answer that they do not know him. Jack knocks buildings down with his trunk and sends his soldiers in. When the minks suggest that he talk to the duke, he refuses and orders another attack.',
       },
       status: [{ episode: 757, value: 'alive' }],
       affiliation: [

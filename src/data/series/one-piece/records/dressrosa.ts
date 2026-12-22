@@ -2626,8 +2626,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Corazon of the Donquixote Pirates',
       },
       log: {
-        it: 'Nella famiglia lo chiamano Corazon e lo credono muto, e lui lascia che lo credano. Inciampa, prende fuoco e rovescia tutto quello che tocca, poi porta via da quella casa un bambino malato e lascia scritto che va a curarlo. Con lui parla, e gli dice che vuole fermare il proprio fratello maggiore, l’uomo che comanda la famiglia. Quando il bambino gli chiede se è un marine, risponde di no.',
-        en: 'In the family they call him Corazon and take him for mute, and he lets them. He trips, catches fire and knocks over whatever he touches, then carries a sick child away from that house, leaving a note that he has gone to cure him. To the boy he speaks, and says he wants to stop his own older brother, the man who runs the family. When the boy asks whether he is a Marine, he answers no.',
+        it: 'Nella famiglia lo chiamano Corazon e lo credono muto, e lui lascia che lo credano. Inciampa, sputa il tè e dà fuoco al proprio mantello. A un bambino malato della famiglia però parla, e gli dice che vuole fermare il proprio fratello maggiore, l’uomo che la comanda. Poi lo porta via e lascia scritto che va a curarlo. Quando il bambino gli chiede se è un marine, risponde di no.',
+        en: 'In the family they call him Corazon and take him for mute, and he lets them. He trips, spits out his tea and sets his own cloak on fire. To a sick boy in the family he speaks, and says he wants to stop his own older brother, the man who runs it. Then he carries the boy away, leaving a note that he has gone to cure him. When the boy asks whether he is a Marine, he answers no.',
       },
       status: [{ episode: 704, value: 'deceased' }],
       affiliation: [
