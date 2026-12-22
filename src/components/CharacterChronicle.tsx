@@ -216,7 +216,7 @@ export function Subjects({
     <p {...stylex.props(styles.subjects)}>
       {subjects.map((subject, at) => (
         <Fragment key={subject.id}>
-          {at > 0 && <span {...stylex.props(styles.dot)}> · </span>}
+          {at > 0 && <span {...stylex.props(styles.dot)}>&nbsp;· </span>}
           <Link
             params={{ series, locale, id: subject.id }}
             to="/$series/$locale/characters/$id"
@@ -344,7 +344,7 @@ const styles = stylex.create({
     overflowWrap: 'anywhere',
   },
   // The dot between two names, set apart so a run of six still reads as six.
-  // Its spaces are kept, and a line may end at them rather than inside a name.
+  // A line may end after it, never before it or inside a name's word.
   dot: { paddingInline: space.xs3, color: color.ink2, whiteSpace: 'pre-wrap' },
   title: {
     margin: 0,
