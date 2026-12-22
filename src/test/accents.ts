@@ -219,7 +219,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/sanji@925': [2, OLD],
   'one-piece/sanji@1061': [2, OLD],
   'one-piece/sanji@1157': [2, OLD],
-  'one-piece/don-krieg@28': [2, OLD],
   'one-piece/chew@34': [3, OLD],
   'one-piece/genzo@44': [2, OLD],
   'one-piece/bell-mere@35': [2, OLD],
