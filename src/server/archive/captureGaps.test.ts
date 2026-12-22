@@ -77,10 +77,28 @@ describe('the holds at Whole Cake Island and Onigashima', () => {
     { owner: 'sanji', held: ROOF },
   ])('holds $owner, and frees them each time', ({ held, owner }) => {
     const steps = statusOf(owner).filter(
-      ([, episode]) => Number(episode) > 109 && Number(episode) < 1000,
+      ([, episode]) => Number(episode) > 810 && Number(episode) < 1000,
     )
 
     expect(steps.slice(0, held.length)).toStrictEqual(held)
+  })
+})
+
+describe('Nami and Absalom', () => {
+  // He carries her off in chapter 457, episode 351. Sanji has her from 463 /
+  // 358 and beats him off in 464 / 359; he takes her again in 469 / 364 and
+  // she knocks him out in 471 / 366 (#2294).
+  it('is held twice, and free in between', () => {
+    const steps = statusOf('nami').filter(
+      ([, episode]) => Number(episode) > 109 && Number(episode) < 580,
+    )
+
+    expect(steps).toStrictEqual([
+      ['captured', 351, 457, 'both'],
+      ['alive', 359, 464, 'both'],
+      ['captured', 364, 469, 'both'],
+      ['alive', 366, 471, 'both'],
+    ])
   })
 })
 
@@ -123,6 +141,10 @@ describe('the stories that tell a capture', () => {
       at: [843, 872],
     },
     { owner: 'sanji', en: 'Out of the falling castle', at: [843, 872] },
+    { owner: 'nami', en: 'Taken by the invisible man', at: [351, 457] },
+    { owner: 'nami', en: 'In Sanji’s arms', at: [359, 464] },
+    { owner: 'nami', en: 'Gone again', at: [364, 469] },
+    { owner: 'nami', en: 'The wedding Lola interrupts', at: [366, 471] },
     { owner: 'nami', en: 'Caught', at: [993, 985] },
     { owner: 'nami', en: 'Free again', at: [996, 987] },
   ])('opens $owner’s “$en” at $at.0/$at.1', ({ at, en, owner }) => {

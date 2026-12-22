@@ -1,6 +1,9 @@
 import {
   DRESSROSA_THE_DIE,
   EGGHEAD_A_TOUCH_FROM_DEVON,
+  NAMI_GONE_AGAIN,
+  NAMI_IN_SANJIS_ARMS,
+  NAMI_TAKEN_BY_ABSALOM,
   THRILLER_BARK_KILLED_FOR_HIS_POWER,
   WATER_SEVEN_FOR_A_BOUNTY,
 } from './chronicle-sources-2.mjs'
@@ -739,6 +742,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'Log Pose set after a week, needle pointing down toward Fish-Man Island, Nami’s Arlong memories, Robin’s treasure-ship remark, then the Cat Burglar 16,000,000 poster with the photographer posing as a reporter/magazine (Nami History Qref chap=435 ep=320). The dossier epithet and bounty were moved from 130 to 320 in this batch to match. Chapter (#169): 436, the last event: Nami explains the photographer said he was a reporter so she posed willingly (Chapter_436: still on the bounties from the chapter before, Nami believed the photographer worked for a newspaper (Nami/History cites chap=435 ep=320; ch 436 is also in ep 320)).',
     },
+    351: NAMI_TAKEN_BY_ABSALOM,
+    359: NAMI_IN_SANJIS_ARMS,
+    364: NAMI_GONE_AGAIN,
     366: {
       source: 'https://onepiece.fandom.com/wiki/Absalom',
       note: 'Absalom’s history dates Lola interrupting the ceremony and Nami knocking him out with Swing Arm to ep 366 (chap 471); the ceremony itself starts at ep 352 and Sanji’s own fight with Absalom ends at 359. Chapter (#169): 471, the last event: Nami wakes at the altar, dodges the kiss, Lola crashes the wedding, Absalom blasts Lola, Nami knocks him out (Chapter_471 has the waking, the kiss avoided, Lola’s crash and the one-blow win (Absalom Qref chap=471 ep=366)).',

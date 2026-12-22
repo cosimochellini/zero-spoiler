@@ -1994,6 +1994,42 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 351,
+      chapter: 457,
+      value: {
+        title: {
+          it: 'Presa dall’uomo invisibile',
+          en: 'Taken by the invisible man',
+        },
+        body: {
+          it: 'Nascosti nella cella frigorifera, Nami, [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] vedono [[gecko-moria|Moria]] mettere l’ombra di [[monkey-d-luffy|Rufy]] nel cadavere di un gigante. Vengono scoperti e scappano. [[absalom|Absalom]], che vuole Nami in sposa, li raggiunge, dà fuoco a Usop e Chopper e la afferra. Usop lo attacca, ma è tardi: Absalom è sparito, e Nami con lui.',
+          en: 'Hidden in the freezer, Nami, [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] watch [[gecko-moria|Moria]] put [[monkey-d-luffy|Luffy]]’s shadow into the corpse of a giant. They are found out and run. [[absalom|Absalom]], who wants Nami for his bride, catches up with them, sets Usopp and Chopper on fire and grabs her. Usopp attacks him, too late: Absalom has vanished, and Nami with him.',
+        },
+      },
+    },
+    {
+      episode: 359,
+      chapter: 464,
+      value: {
+        title: { it: 'Tra le braccia di Sanji', en: 'In Sanji’s arms' },
+        body: {
+          it: '[[sanji|Sanji]] ha interrotto le nozze e tiene in braccio Nami, vestita da sposa e ancora priva di sensi. [[absalom|Absalom]] diventa invisibile e lo riempie di colpi, e Sanji li incassa pur di non metterla giù. Un attacco alle spalle lo costringe a lasciarla. Allora Sanji afferra Absalom e lo scaraventa a calci contro il muro.',
+          en: '[[sanji|Sanji]] has broken up the wedding and is holding Nami, in her bridal dress and still unconscious. [[absalom|Absalom]] turns invisible and rains blows on him, and Sanji takes them rather than put her down. An attack from behind forces him to let go of her. Then Sanji grabs Absalom and kicks him into the wall.',
+        },
+      },
+    },
+    {
+      episode: 364,
+      chapter: 469,
+      value: {
+        title: { it: 'Sparita di nuovo', en: 'Gone again' },
+        body: {
+          it: 'La furia del gigante zombie arriva fino alla chiesa. [[sanji|Sanji]] ha in braccio Nami, ancora priva di sensi, e la guarda sparire: [[absalom|Absalom]], che è ancora lì, invisibile, se l’è ripresa. Sanji resta solo davanti al gigante. Absalom è deciso a finire le nozze.',
+          en: 'The giant zombie’s rampage reaches the church. [[sanji|Sanji]] is carrying Nami, still unconscious, when she disappears: [[absalom|Absalom]] is still there, unseen, and has taken her back. Sanji is left alone in front of the giant. Absalom means to finish the wedding.',
+        },
+      },
+    },
+    {
       episode: 366,
       chapter: 471,
       value: {

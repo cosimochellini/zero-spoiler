@@ -1670,6 +1670,18 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 351 adapts chapter 457: Absalom carries her off as she runs
+        // from the freezer (#2294).
+        { episode: 351, chapter: 457, value: 'captured' },
+        // Episode 359 adapts chapter 464: Sanji has her back from 358/463, and
+        // beats Absalom off here. She is still unconscious, but nobody’s
+        // prisoner.
+        { episode: 359, chapter: 464, value: 'alive' },
+        // Episode 364 adapts chapter 469: Absalom, unseen, takes her again.
+        { episode: 364, chapter: 469, value: 'captured' },
+        // Episode 366 adapts chapter 471: she wakes at the altar and knocks
+        // him out.
+        { episode: 366, chapter: 471, value: 'alive' },
         // Episode 811 adapts chapter 846: Big Mom’s army takes her and
         // Luffy prisoner outside Sweet City (#1554, #2256).
         { episode: 811, chapter: 846, value: 'captured' },

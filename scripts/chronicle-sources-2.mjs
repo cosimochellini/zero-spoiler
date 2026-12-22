@@ -56,6 +56,21 @@ const SUMMIT_WAR_CREW_ON_WHITEBEARD = {
   note: 'Chapter 576 and episode 485 (Chapter_576, Episode_485): Whitebeard nearly kills Teach, the crew attacks him with pistols and blades, he dies standing (his deceased step, 485/576); Burgess, Devon, Pizarro, Laffitte and Shiryu are in Episode_485’s cast (Burgess page Qref chap=576 ep=485; Devon page Qref chap=576 ep=484 ep2=485; Pizarro page Qref chap=576 ep=485). Filed at chapter 577, a chapter late, because Devon’s and Pizarro’s records open there. Added after the independent verifier (#2131). Laffitte’s and Shiryu’s own 485/576 stories tell their side of the same attack under other titles. A shared story (#1999) filed under Jesus Burgess, Catarina Devon and Avalo Pizarro, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_577',
 }
 
+export const NAMI_TAKEN_BY_ABSALOM = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_457',
+  note: 'Chapter 457 and episode 351 (Chapter_457, Episode_351): Moria puts Luffy’s shadow in the giant, the three are found out and run, Absalom burns Usopp and Chopper and disappears with Nami before Usopp’s attack. The giant stays unnamed: his record opens at 358/472. Captured step at the same pair (#2294).',
+}
+
+export const NAMI_IN_SANJIS_ARMS = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_464',
+  note: 'Chapter 464 and episode 359 (Chapter_464, Episode_359): Sanji shields Nami from an invisible Absalom, a blow from behind makes him put her down, and he kicks Absalom into the wall. The blow is a stab in the manga and a kick on television, so the text says neither. Sanji catches her at 358/463; the alive step waits for this pair (#2294).',
+}
+
+export const NAMI_GONE_AGAIN = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_469',
+  note: 'Chapter 469 and episode 364 (Chapter_469, Episode_364): the giant’s rampage reaches Sanji and Absalom, Absalom takes Nami back and plans to finish the wedding. The leg through the ceiling and the sleeping pills are in the chapter page only and are left out. Second captured step (#2294).',
+}
+
 export const CHRONICLE_SOURCES_2 = {
   'jesus-burgess': {
     '151:234': {
