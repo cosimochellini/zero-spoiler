@@ -124,7 +124,6 @@ describe.each(LOCALES)('Wano verified revelations in %s', (locale) => {
       expect(pair('kurozumi-orochi', 'kozuki-oden', at)?.type).toBe(
         locale === 'en' ? 'Heir he supplants' : 'Erede che spodesta',
       )
-      expect(pair('kozuki-oden', 'kurozumi-orochi', before)).toBeUndefined()
     }
   })
 

@@ -108,7 +108,7 @@ const STORIES = [
     owner: 'kozuki-sukiyaki',
     en: 'A notice of disavowal',
     episode: 960,
-    chapter: 962,
+    chapter: 960,
   },
   {
     owner: 'kozuki-sukiyaki',

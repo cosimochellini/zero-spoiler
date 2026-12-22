@@ -870,6 +870,7 @@ export const wanoChronicles = {
   'kozuki-sukiyaki': [
     {
       episode: 960,
+      chapter: 960,
       value: {
         title: { it: 'Un avviso di ripudio', en: 'A notice of disavowal' },
         body: {
@@ -884,7 +885,7 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il reggente dello shogun', en: 'The shogun’s proxy' },
         body: {
-          it: 'Anni prima un uomo con il volto di [[kozuki-oden|Oden]] si presenta al castello e chiede a Sukiyaki di prendere [[kurozumi-orochi|Orochi]] al suo servizio; Sukiyaki accetta. Non è Oden ma la vecchia che ha trovato Orochi, che può prendere il volto di chiunque. Anni dopo, con il volto dello shogun malato, è lei a parlare ai daimyo: sarà Oden, lontano per mare, a succedergli, e finché Oden non torna Orochi governerà al suo posto come reggente. I daimyo la credono la decisione dello shogun. Poi la notizia della morte di Sukiyaki si sparge per tutto il Paese di Wano.',
+          it: 'Anni prima un uomo con il volto di [[kozuki-oden|Oden]] si presenta al castello e chiede a Sukiyaki di prendere [[kurozumi-orochi|Orochi]] al suo servizio; Sukiyaki accetta. Non è Oden ma la vecchia che ha trovato Orochi: lei può prendere il volto di chiunque. Anni dopo, con il volto dello shogun malato, è lei a parlare ai daimyo: sarà Oden, lontano per mare, a succedergli, e finché Oden non torna Orochi governerà al suo posto come reggente. I daimyo credono che sia la decisione dello shogun. Poi la notizia della morte di Sukiyaki si sparge per tutto il Paese di Wano.',
           en: 'Years before, a man with [[kozuki-oden|Oden]]’s face comes to the castle and asks Sukiyaki to take [[kurozumi-orochi|Orochi]] into his service; Sukiyaki agrees. It is not Oden but the old woman who found Orochi, who can wear anyone’s face. Years later, wearing the face of the ailing shogun, it is she who speaks to the daimyo: Oden, away at sea, is to succeed him, and until Oden returns Orochi will rule in his place as proxy. The daimyo take it for the shogun’s decision. Then news of Sukiyaki’s death spreads across Wano.',
         },
       },
