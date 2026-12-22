@@ -589,6 +589,16 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1151,
       revealedAtChapter: 1119,
       name: { it: 'Emet', en: 'Emet' },
+      // The robot that guards Vegapunk’s message, before it has a name.
+      shortNames: {
+        add: [
+          {
+            episode: 1150,
+            chapter: 1117,
+            name: { it: 'Gigante di Ferro', en: 'Iron Giant' },
+          },
+        ],
+      },
       summary: {
         it: 'Un enorme robot arrugginito nascosto su Egghead, con un corno mancante sull’elmo, che si risveglia dopo secoli e attraversa le fiamme dell’isola chiamando Joy Boy.',
         en: 'An enormous rusted robot hidden on Egghead, one horn missing from its helmet, that wakes after centuries and walks through the island’s fires calling for Joy Boy.',

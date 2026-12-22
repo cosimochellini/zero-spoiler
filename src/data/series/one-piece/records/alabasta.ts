@@ -224,6 +224,16 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 67,
       revealedAtChapter: 114,
       name: { it: 'Nefertari Bibi', en: 'Nefertari Vivi' },
+      // Her codename, from her first scene inside Laboon.
+      shortNames: {
+        add: [
+          {
+            episode: 62,
+            chapter: 103,
+            name: { it: 'Miss Wednesday', en: 'Miss Wednesday' },
+          },
+        ],
+      },
       summary: {
         it: 'Una principessa che si è infiltrata sotto falso nome in un’organizzazione criminale per scoprire chi vuole rovesciare il suo regno, e che ora quell’organizzazione vuole morta.',
         en: 'A princess who joined a criminal organisation under a false name to learn who is trying to topple her kingdom, and whom that organisation now wants dead.',
@@ -368,6 +378,10 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 80,
       revealedAtChapter: 134,
       name: { it: 'Isola di Drum', en: 'Drum Island' },
+      // The kingdom Wapol asks the way to.
+      shortNames: {
+        add: [{ episode: 79, chapter: 131, name: { it: 'Drum', en: 'Drum' } }],
+      },
       summary: {
         it: 'Un’isola invernale della Rotta Maggiore sotto montagne a forma di tamburo, un paese che per ora non ha un nome e una sola dottoressa, che vive nel castello sulla vetta più alta.',
         en: 'A winter island on the Grand Line under drum-shaped mountains, a country with no name for now, and a single doctor, who lives in the castle on the highest peak.',
@@ -464,6 +478,16 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 92,
       revealedAtChapter: 155,
       name: { it: 'Saga di Alabasta', en: 'Alabasta Saga' },
+      // The kingdom, named when Vivi is unmasked at Whisky Peak.
+      shortNames: {
+        add: [
+          {
+            episode: 65,
+            chapter: 110,
+            name: { it: 'Alabasta', en: 'Alabasta' },
+          },
+        ],
+      },
       summary: {
         it: 'Un regno del deserto sull’orlo della guerra civile, e la prima volta che la ciurma si oppone a un’organizzazione invece che a un pirata.',
         en: 'A desert kingdom on the edge of civil war, and the first time the crew stands against an organisation rather than a pirate.',
@@ -476,6 +500,12 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 92,
       revealedAtChapter: 155,
       name: { it: 'Crocodile', en: 'Crocodile' },
+      // His codename, on the call Sanji answers.
+      shortNames: {
+        add: [
+          { episode: 76, chapter: 126, name: { it: 'Mr. Zero', en: 'Mr. 0' } },
+        ],
+      },
       summary: {
         it: 'Un pirata autorizzato dal Governo, con un uncino d’oro al posto della mano sinistra, che ad Alabasta viene acclamato come un eroe e dirige in segreto l’organizzazione che il regno teme.',
         en: 'A government-sanctioned pirate with a golden hook for a left hand, hailed as a hero in Alabasta and secretly running the organisation the kingdom fears.',
@@ -745,6 +775,16 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 130,
       revealedAtChapter: 218,
       name: { it: 'Nico Robin', en: 'Nico Robin' },
+      // Her codename, from her first scene on the Going Merry.
+      shortNames: {
+        add: [
+          {
+            episode: 67,
+            chapter: 114,
+            name: { it: 'Miss All Sunday', en: 'Miss All Sunday' },
+          },
+        ],
+      },
       summary: {
         it: 'Un’archeologa con una taglia sulla testa da quando aveva otto anni, l’unica persona al mondo che sa leggere una certa scrittura antica, che si imbarca su una nave che non l’ha invitata.',
         en: 'An archaeologist with a bounty on her head since she was eight, the only person alive who can read a certain ancient script, who boards a ship that did not invite her.',

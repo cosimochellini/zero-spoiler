@@ -430,6 +430,16 @@ export const eastBlue: OnePieceSaga = {
       // 26), but his texts and drawing show the bladed glove he first puts
       // on to cut Merry down, at 12 (chapter 28).
       name: { it: 'Kuro', en: 'Kuro' },
+      // The name he serves Kaya under.
+      shortNames: {
+        add: [
+          {
+            episode: 9,
+            chapter: 23,
+            name: { it: 'Klahadore', en: 'Klahadore' },
+          },
+        ],
+      },
       summary: {
         it: 'Il maggiordomo della villa, che di notte infila la mano in un guanto armato di lame.',
         en: 'The mansion’s butler, who at night slips a hand into a bladed glove.',

@@ -215,6 +215,16 @@ export const wholeCake: OnePieceSaga = {
       revealedAtEpisode: 786,
       revealedAtChapter: 831,
       name: { it: 'Charlotte Linlin', en: 'Charlotte Linlin' },
+      // Fish-Man Island cannot pay her the month’s sweets.
+      shortNames: {
+        add: [
+          {
+            episode: 570,
+            chapter: 650,
+            name: { it: 'Big Mom', en: 'Big Mom' },
+          },
+        ],
+      },
       summary: {
         it: 'L’Imperatore che regna su Totto Land, una donna alta come una casa che pretende dolci a ogni ora e travolge chi si mette in mezzo.',
         en: 'The Emperor who rules Totto Land, a woman the height of a house who demands sweets at all hours and flattens whoever stands in the way.',

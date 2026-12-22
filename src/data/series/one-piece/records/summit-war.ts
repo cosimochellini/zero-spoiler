@@ -100,6 +100,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 385,
       revealedAtChapter: 490,
       name: { it: 'Arcipelago Sabaody', en: 'Sabaody Archipelago' },
+      // The archipelago, without its common noun.
+      shortNames: { add: ['Sabaody'] },
       summary: {
         it: 'La ciurma arriva alla Red Line, a metà della Rotta Maggiore, e cerca una via per scendere all’isola che sta in fondo al mare.',
         en: 'The crew reach the Red Line, halfway along the Grand Line, and look for a way down to the island on the ocean floor.',
