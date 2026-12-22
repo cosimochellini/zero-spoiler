@@ -40,8 +40,9 @@ import { expectedOf, LOADED_SERIES, ONE_PIECE_LOADED } from '~/test/series'
  * records themselves: `nameSaidAt` opens a name before its record,
  * `commonWord` takes a name out of the scan altogether. A record is found by
  * its short names too, "Oden" for Kozuki Oden, which `shortNames` adjusts
- * (#2243); one filed with a gate of its own, "Whitebeard" for Edward Newgate,
- * is held to that gate instead (#2250). See `Entity` in `./types`.
+ * (#2243); one filed with a gate of its own is held to that gate instead,
+ * before its record ("Whitebeard" for Edward Newgate, #2250) or after it
+ * ("Joker" for Donquixote Doflamingo, #2286). See `Entity` in `./types`.
  */
 
 /** One text, the record it belongs to, and when a reader reaches it. */
@@ -768,6 +769,26 @@ function atItsOwnGate(entity: Entity): Entity {
   return { ...entity, shortNames: { ...entity.shortNames, add } }
 }
 
+/** A test of a short name's gate against its record's. */
+type GateAgainst = (gate: Entity, record: Entity) => boolean
+
+const samePair: GateAgainst = (gate, record) =>
+  gate.revealedAtChapter === record.revealedAtChapter
+  && gate.revealedAtEpisode === record.revealedAtEpisode
+
+const opensEarly: GateAgainst = (gate, record) =>
+  gate.revealedAtChapter < record.revealedAtChapter
+  || gate.revealedAtEpisode < record.revealedAtEpisode
+
+/** The `id:Name` of each gated short name whose gate stands so to its record. */
+function gatedWhere(entities: Entity[], stands: GateAgainst): string[] {
+  return entities.flatMap((entity) =>
+    gatedRecordsOf(entity)
+      .filter((gate) => stands(gate, entity))
+      .map(({ id }) => id),
+  )
+}
+
 /** The id each `label (locale) names id` line names. */
 function namedIn(line: string): string {
   return / names (?<id>\S+)/u.exec(line)?.groups?.['id'] ?? ''
@@ -961,36 +982,26 @@ describe.each(LOADED_SERIES)(
       expect(unneeded).toStrictEqual([])
     })
 
-    it('open a gated short name before its record, never after it', () => {
-      for (const entity of entities) {
-        for (const { chapter, episode, name } of gatedNamesOf(entity)) {
-          const label = `${entity.id}: ${name.en}`
-          const { revealedAtChapter, revealedAtEpisode } = entity
-
-          expect(episode, label).toBeLessThanOrEqual(revealedAtEpisode)
-          expect(chapter, label).toBeLessThanOrEqual(revealedAtChapter)
-          expect(
-            episode < revealedAtEpisode || chapter < revealedAtChapter,
-            label,
-          ).toBe(true)
-        }
-      }
+    it('open a gated short name at a pair other than its record’s', () => {
+      // At the record's own pair the gate says nothing: a plain string does.
+      expect(gatedWhere(entities, samePair)).toStrictEqual([])
     })
 
-    it('need every gate a short name has of its own for some text to pass', () => {
-      // At the record's gate some text must say the name too early. If none
-      // does, the name needs no gate and is filed as a plain string.
+    it('need every gate a short name opens early for some text to pass', () => {
+      // At the record's gate, a name that opens before it in either
+      // medium must be said too early by some text. If none does, it needs no
+      // early gate. One that opens after its record is only stricter than a
+      // plain string, so it needs no such text.
       const late = entities.map((entity) => atItsOwnGate(entity))
       const lines = scanOf({ ...reader, entities: late }, placeWords).leaks(
         true,
       )
-      const early = new Set(
+      const said = new Set(
         lines.map((line) => line.slice(line.indexOf(' names ') + 7)),
       )
-      const unneeded = late
-        .flatMap((entity) => gatedRecordsOf(entity))
-        .map(({ id }) => id)
-        .filter((id) => !early.has(id))
+      const unneeded = gatedWhere(entities, opensEarly).filter(
+        (id) => !said.has(id),
+      )
 
       expect(unneeded).toStrictEqual([])
     })
@@ -1190,7 +1201,8 @@ describe('Whitebeard’s home island', () => {
  * Short names pinned to the gate of the record each names, as its record
  * files it (#2243): a word of the name (Oden of Kozuki Oden) or a name added
  * on the record (Fujitora for Issho), said in the locale given, with the
- * series, the episode and the chapter the record opens at in both media.
+ * series, the episode and the chapter the record opens at in both media, and
+ * its `source` when one medium alone tells it.
  */
 const SHORT_NAMES: {
   chapter: number
@@ -1199,6 +1211,7 @@ const SHORT_NAMES: {
   locale: Locale
   said: string
   slug: string
+  source?: Source
 }[] = [
   {
     slug: 'one-piece',
@@ -1297,6 +1310,32 @@ const SHORT_NAMES: {
     chapter: 490,
     locale: 'en',
   },
+  {
+    slug: 'one-piece',
+    said: 'Gloriosa',
+    id: 'nyon',
+    episode: 412,
+    chapter: 522,
+    locale: 'en',
+  },
+  {
+    slug: 'game-of-thrones',
+    said: 'Darkstar',
+    id: 'gerold-dayne',
+    episode: 46,
+    chapter: 247,
+    locale: 'en',
+    source: 'chapter',
+  },
+  {
+    slug: 'game-of-thrones',
+    said: 'Stella Nera',
+    id: 'gerold-dayne',
+    episode: 46,
+    chapter: 247,
+    locale: 'it',
+    source: 'chapter',
+  },
   // Filed as "The Neck" and as "the Twins": the article's capital is no
   // part of the name.
   {
@@ -1318,10 +1357,12 @@ const SHORT_NAMES: {
 ]
 
 /**
- * Every short name with a gate of its own (#2250): the first episode and
- * chapter pair where both media say it, from the wiki's episode and chapter
- * pages, or a later pair where those leave the first one unsure (Wano, Iron
- * Giant).
+ * Every short name with a gate of its own. One that opens before its record
+ * (#2250) has the first episode and chapter pair where both media say it, from
+ * the wiki's episode and chapter pages, or a later pair where those leave the
+ * first one unsure (Wano, Iron Giant). One that opens after its record (#2286)
+ * has the pair that ties it to the person. The books of Game of Thrones have few chapter pages on its wiki, so
+ * their chapters rest on the archive's own sourced texts.
  */
 const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   {
@@ -1415,6 +1456,228 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
     chapter: 142,
     name: { en: 'Bomber', it: 'Boomer' },
   },
+  // Tied to the person only after the record opens (#2286): the pair is the
+  // one that says who bears the name, not the first that says it. A medium
+  // that never says the name has the number past its end: episode 74 or
+  // chapter 345 of Game of Thrones.
+  {
+    slug: 'one-piece',
+    id: 'usopp',
+    episode: 258,
+    chapter: 368,
+    name: { en: 'Sogeking', it: 'Sogeking' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'donquixote-doflamingo',
+    episode: 599,
+    chapter: 673,
+    name: { en: 'Joker', it: 'Joker' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'mr-3',
+    episode: 433,
+    chapter: 532,
+    name: { en: 'Galdino', it: 'Galdino' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'bon-clay',
+    episode: 433,
+    chapter: 532,
+    name: { en: 'Bentham', it: 'Bentham' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'sabo',
+    episode: 1081,
+    chapter: 1054,
+    name: { en: 'Flame Emperor', it: 'Imperatore delle Fiamme' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'franky',
+    episode: 244,
+    chapter: 346,
+    name: { en: 'Cutty Flam', it: 'Cutty Flam' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'gold-roger',
+    episode: 91,
+    chapter: 154,
+    name: { en: 'Gol D.', it: 'Gol D.' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'sanji',
+    episode: 763,
+    chapter: 812,
+    name: { en: 'Vinsmoke', it: 'Vinsmoke' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'momonosuke',
+    episode: 768,
+    chapter: 817,
+    name: { en: 'Kozuki', it: 'Kozuki' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'shirahoshi',
+    episode: 569,
+    chapter: 649,
+    name: { en: 'Poseidon', it: 'Poseidon' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'nefertari-lili',
+    episode: 1119,
+    chapter: 1085,
+    name: { en: 'Nefertari D.', it: 'Nefertari D.' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'brook',
+    episode: 517,
+    chapter: 598,
+    name: { en: 'Soul King', it: 'Soul King' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'killer',
+    episode: 942,
+    chapter: 944,
+    name: { en: 'Kamazo', it: 'Kamazo' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'kiku',
+    episode: 936,
+    chapter: 948,
+    name: { en: 'Kikunojo', it: 'Kikunojo' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'gyukimaru',
+    episode: 954,
+    chapter: 953,
+    name: { en: 'Onimaru', it: 'Onimaru' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'monkey-d-luffy',
+    episode: 633,
+    chapter: 703,
+    name: { en: 'Lucy', it: 'Lucy' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'bakkin',
+    episode: 1105,
+    chapter: 1073,
+    name: { en: 'Buckingham Stussy', it: 'Buckingham Stussy' },
+  },
+  {
+    slug: 'hunter-x-hunter',
+    id: 'killua',
+    episode: 22,
+    chapter: 39,
+    name: { en: 'Zoldyck', it: 'Zoldick' },
+  },
+  // First mention; the tie, 30/284, is pinned in thronesSeason4Dreadfort.test.ts.
+  {
+    slug: 'game-of-thrones',
+    id: 'theon-greyjoy',
+    episode: 30,
+    chapter: 90,
+    name: { en: 'Reek', it: 'Reek' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'catelyn-stark',
+    episode: 74,
+    chapter: 268,
+    name: { en: 'Stoneheart', it: 'Stoneheart' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'sandor-clegane',
+    episode: 4,
+    chapter: 16,
+    name: { en: 'Hound', it: 'Mastino' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'olenna-tyrell',
+    episode: 46,
+    chapter: 150,
+    name: { en: 'Queen of Thorns', it: 'Regina di Spine' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'oberyn-martell',
+    episode: 38,
+    chapter: 182,
+    name: { en: 'Red Viper', it: 'Vipera Rossa' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'ramsay-snow',
+    episode: 38,
+    chapter: 140,
+    name: { en: 'Ramsay Bolton', it: 'Ramsay Bolton' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'sansa-stark',
+    episode: 35,
+    chapter: 212,
+    name: { en: 'Alayne', it: 'Alayne' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'arya-stark',
+    episode: 10,
+    chapter: 75,
+    name: { en: 'Arry', it: 'Arry' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'arya-stark',
+    episode: 48,
+    chapter: 345,
+    name: { en: 'Lanna', it: 'Lanna' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'arya-stark',
+    episode: 74,
+    chapter: 260,
+    name: { en: 'Cat of the Canals', it: 'Cat dei Canali' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'asha-greyjoy',
+    episode: 74,
+    chapter: 98,
+    name: { en: 'Esgred', it: 'Esgred' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'griff',
+    episode: 74,
+    chapter: 290,
+    name: { en: 'Jon Connington', it: 'Jon Connington' },
+  },
+  {
+    slug: 'game-of-thrones',
+    id: 'griff',
+    episode: 74,
+    chapter: 290,
+    name: { en: 'Lord Connington', it: 'lord Connington' },
+  },
 ]
 
 /**
@@ -1440,15 +1703,20 @@ describe('a short name', () => {
 
   it.each(SHORT_NAMES)(
     'of $slug, $said ($locale), is held to the gate of $id in each medium',
-    ({ chapter, episode, id, locale, said, slug }) => {
+    ({ chapter, episode, id, locale, said, slug, source: teller }) => {
       const name = everywhere(said)
       const at = (source: Source, pair: [number, number]): string[] =>
         named(slug, probeOf(source, pair, name), locale)
 
       expect(at('episode', [episode - 1, 1])).toContain(id)
-      expect(at('episode', [episode, 1])).not.toContain(id)
       expect(at('chapter', [1, chapter - 1])).toContain(id)
-      expect(at('chapter', [1, chapter])).not.toContain(id)
+      // From its gate on, a text may say it in a medium that tells the record.
+      expect(at('episode', [episode, 1]).includes(id)).toBe(
+        teller === 'chapter',
+      )
+      expect(at('chapter', [1, chapter]).includes(id)).toBe(
+        teller === 'episode',
+      )
     },
   )
 

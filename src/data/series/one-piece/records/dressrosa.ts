@@ -167,6 +167,13 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 609,
       revealedAtChapter: 685,
       name: { it: 'Momonosuke', en: 'Momonosuke' },
+      // The family he is heir to. Records share it, so the scan does not read
+      // it as a short name.
+      shortNames: {
+        add: [
+          { episode: 768, chapter: 817, name: { it: 'Kozuki', en: 'Kozuki' } },
+        ],
+      },
       summary: {
         it: 'Un bambino arrivato sull’isola insieme agli altri bambini, che si è infilato in una stanza dove nessuno può entrare e si è trasformato in un piccolo drago.',
         en: 'A boy who came to the island with the other children, slipped into a room nobody may enter and turned into a small dragon.',

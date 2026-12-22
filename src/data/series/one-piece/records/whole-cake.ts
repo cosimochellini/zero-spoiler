@@ -637,6 +637,17 @@ export const wholeCake: OnePieceSaga = {
       revealedAtEpisode: 752,
       revealedAtChapter: 802,
       name: { it: 'Miss Bakkin', en: 'Miss Buckin' },
+      // Her full name. Chapter 1072 gives it as the woman Stussy is a clone of;
+      // that she is Weevil’s mother is told at 1105/1073.
+      shortNames: {
+        add: [
+          {
+            episode: 1105,
+            chapter: 1073,
+            name: { it: 'Buckingham Stussy', en: 'Buckingham Stussy' },
+          },
+        ],
+      },
       summary: {
         it: 'Una vecchietta minuscola con gli occhiali da sole e il cappello verde, madre di un membro della Flotta dei Sette, che dice di essere stata la donna amata da Barbabianca e pensa soprattutto ai soldi.',
         en: 'A tiny old woman in sunglasses and a green hat, mother of a Warlord, who says she was the woman Whitebeard loved and cares above all for money.',
@@ -1466,8 +1477,8 @@ export const wholeCake: OnePieceSaga = {
           episode: 1104,
           chapter: 1072,
           value: {
-            it: 'Cipher Pol 0, disertrice, clone di Miss Buckingham Stussy',
-            en: 'Cipher Pol 0, defector, a clone of Miss Buckingham Stussy',
+            it: 'Cipher Pol 0, disertrice, clone creato dal MADS',
+            en: 'Cipher Pol 0, defector, a clone made by MADS',
           },
         },
       ],

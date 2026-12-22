@@ -388,6 +388,13 @@ const earlyExam: HunterSaga = {
       revealedAtEpisode: 4,
       revealedAtChapter: 6,
       name: { it: 'Killua', en: 'Killua' },
+      // The family he was born into. Records share it, so the scan does not
+      // read it as a short name.
+      shortNames: {
+        add: [
+          { episode: 22, chapter: 39, name: { it: 'Zoldick', en: 'Zoldyck' } },
+        ],
+      },
       summary: {
         it: 'Un ragazzino con lo skateboard che fa amicizia con Gon durante la corsa dell’Esame Hunter.',
         en: 'A boy with a skateboard who befriends Gon during the Hunter Exam run.',

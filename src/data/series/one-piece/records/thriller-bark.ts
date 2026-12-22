@@ -47,6 +47,16 @@ export const thrillerBark: OnePieceSaga = {
       revealedAtEpisode: 339,
       revealedAtChapter: 443,
       name: { it: 'Brook', en: 'Brook' },
+      // The star he has become after two years.
+      shortNames: {
+        add: [
+          {
+            episode: 517,
+            chapter: 598,
+            name: { it: 'Soul King', en: 'Soul King' },
+          },
+        ],
+      },
       summary: {
         it: 'Uno scheletro con la permanente afro che suona il violino, chiede alle signore di mostrargli le mutandine e beve il tè con le buone maniere, cinquant’anni dopo essere morto.',
         en: 'A skeleton with an afro who plays the violin, asks ladies to show him their panties and takes his tea with good manners, fifty years after he died.',
