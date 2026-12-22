@@ -2118,7 +2118,7 @@ export const eastBlueChronicles = {
       chapter: 471,
       value: {
         title: {
-          it: 'Le nozze interrotte da Laura',
+          it: 'Laura irrompe alle nozze',
           en: 'The wedding Lola interrupts',
         },
         body: {
@@ -2440,8 +2440,8 @@ export const eastBlueChronicles = {
       chapter: 96,
       value: {
         title: {
-          it: 'Un brindisi per il ragazzo dal cappello di paglia',
-          en: 'A drink for the boy in the straw hat',
+          it: 'La notizia portata da Mihawk',
+          en: 'The news Mihawk brings',
         },
         body: {
           it: 'Mihawk rintraccia [[shanks|Shanks]] su un’isola remota, e il suo arrivo basta a zittire i marinai più giovani dei Capelli Rossi. È venuto solo per consegnare un manifesto: trenta milioni di berry, il più alto dell’East Blue, per un ragazzo con un cappello di paglia. Shanks guarda il volto e Mihawk conferma ciò che già sospettava: è lo stesso bambino per cui Shanks ha perso il braccio sinistro. Shanks ride, felice, e non lascia passare la notizia senza un brindisi. Trascina Mihawk tra i barili della sua ciurma, e per una volta lo lascia riempirgli la coppa.',

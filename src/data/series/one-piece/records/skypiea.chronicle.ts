@@ -120,10 +120,7 @@ export const skypieaChronicles = {
     {
       episode: 405,
       value: {
-        title: {
-          it: 'Uno a uno, spariscono tutti',
-          en: 'One by one, they vanish',
-        },
+        title: { it: 'Una parola con Rayleigh', en: 'A word with Rayleigh' },
         body: {
           it: 'A Sabaody, il vero Kuma raggiunge finalmente i Cappelli di Paglia, e la loro fuga finisce prima ancora di cominciare. Uno dopo l’altro li tocca con una zampa e li scaglia nel cielo verso luoghi che nessuno di loro ha scelto: prima [[roronoa-zoro|Zoro]], poi tutti gli altri, ciascuno sparisce a metà di una parola, a metà di un grido, più in fretta di quanto [[monkey-d-luffy|Rufy]] riesca ad afferrarli. Dice a [[silvers-rayleigh|Rayleigh]] qualcosa che il vecchio fatica a credere, poi si volta per ultimo verso Rufy, promettendogli che non si rivedranno mai più prima di sparire a sua volta nella luce.',
           en: 'At Sabaody, the real Kuma finally reaches the Straw Hats, and the crew’s escape ends before it begins. One by one he touches them with a paw and sends them tumbling through the sky to places none of them chose: [[roronoa-zoro|Zoro]] first, then the rest, each vanishing mid-word, mid-scream, faster than [[monkey-d-luffy|Luffy]] can reach for them. He tells [[silvers-rayleigh|Rayleigh]] something the old man is reluctant to believe, then turns to Luffy last of all, promising they will never meet again before he too disappears into the light.',

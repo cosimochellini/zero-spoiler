@@ -104,8 +104,8 @@ export const greedIslandChronicles = {
       chapter: 169,
       value: {
         title: {
-          it: 'La vittoria a palla avvelenata',
-          en: 'Winning at dodgeball',
+          it: 'Quanta strada hanno fatto i ragazzi',
+          en: 'How far the boys have come',
         },
         body: {
           it: 'Tsezgerah partecipa alla partita di palla avvelenata contro [[razor|Razer]]. I colpi del creatore del gioco mettono fuori combattimento diversi partecipanti, ma [[gon-freecss|Gon]], [[killua|Killua]] e [[hisoka|Hisoka]] continuano a giocare. La squadra riesce a vincere. Tsezgerah vede quanto siano cresciuti i ragazzi che aveva respinto alla prima selezione per Greed Island.',

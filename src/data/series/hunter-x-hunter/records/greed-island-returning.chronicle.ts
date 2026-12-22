@@ -172,7 +172,7 @@ export const greedIslandReturningChronicles = {
       episode: 75,
       chapter: 185,
       value: {
-        title: { it: 'Tre carte da scegliere', en: 'Three cards to choose' },
+        title: { it: 'La gemma di Biscuit', en: 'Biscuit’s jewel' },
         body: {
           it: 'Dopo la vittoria al quiz di [[gon-freecss|Gon]], Killua usa una carta per raggiungere la città del castello e permettere agli altri di seguirlo. Quando il gioco è completo, aiuta Gon a scegliere le tre carte da portare fuori. [[biscuit-krueger|Biscuit]] prende la gemma che cercava. Killua saluta la maestra e accompagna Gon verso il giocatore che potrebbe essere [[ging-freecss|Ging]].',
           en: 'After [[gon-freecss|Gon]] wins the quiz, Killua uses a card to reach the castle’s town so the others can follow. Once the game is complete, he helps Gon choose the three cards to take outside. [[biscuit-krueger|Biscuit]] takes the jewel she was looking for. Killua says goodbye to their teacher and accompanies Gon to the player who might be [[ging-freecss|Ging]].',
@@ -317,7 +317,7 @@ export const greedIslandReturningChronicles = {
       episode: 60,
       chapter: 124,
       value: {
-        title: { it: 'Le copie all’asta', en: 'The copies at auction' },
+        title: { it: 'Battera offre di più', en: 'Outbid by Battera' },
         body: {
           it: 'Milluki partecipa all’asta per comprare Greed Island, ma [[battera|Battera]] continua a superare le sue offerte. Il miliardario si aggiudica tutte le copie disponibili e Milluki rinuncia al gioco. Per calmarsi mangia in un ristorante mentre il televisore trasmette la notizia degli acquisti di Battera. Finito il pasto, decide di tornare a casa.',
           en: 'Milluki attends the auction to buy Greed Island, but [[battera|Battera]] keeps outbidding him. The billionaire wins every available copy, and Milluki gives up on the game. He eats at a restaurant to calm himself while the television reports Battera’s purchases. Once he has finished his meal, he decides to go home.',

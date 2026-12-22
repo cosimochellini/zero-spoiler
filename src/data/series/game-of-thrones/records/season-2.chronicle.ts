@@ -104,7 +104,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [20, 137],
-      { it: 'La camera vuota', en: 'The empty vault' },
+      { it: 'La chiave al collo', en: 'The key around his neck' },
       {
         it: 'Tornata dalla Casa degli Eterni, [[daenerys-targaryen|Daenerys]] trova Xaro a letto con [[doreah|Doreah]]. Xaro le promette delle navi, ma la sua camera del tesoro, aperta con la chiave che lui porta al collo, è vuota. [[malakho|Malakho]] spinge Xaro nella camera vuota, Daenerys fa chiudere dentro Xaro e Doreah e li lascia lì a morire, e la gente di Daenerys spoglia la casa di tutto ciò che ha valore.',
         en: 'Back from the House of the Undying, [[daenerys-targaryen|Daenerys]] finds Xaro in bed with [[doreah|Doreah]]. He promises her ships, but his vault, opened with the key from his neck, is empty. [[malakho|Malakho]] forces Xaro into the empty vault, Daenerys has him and Doreah locked inside and leaves them to die, and her people strip his house of its valuables.',
@@ -1452,7 +1452,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [32, 204],
-      { it: 'Al banchetto di nozze', en: 'At the wedding feast' },
+      { it: 'La domanda di Cersei', en: 'Cersei’s question' },
       {
         it: 'Al banchetto per le nozze di re [[joffrey-baratheon|Joffrey]], Brienne si inchina davanti al re e alla regina [[margaery-tyrell|Margaery]]. Joffrey la scambia per la donna che ha ucciso [[renly-baratheon|Renly]], e Margaery lo corregge subito. [[cersei-lannister|Cersei]] ringrazia Brienne per averle riportato sano e salvo il fratello [[jaime-lannister|Jaime]]; Brienne risponde che è stato Jaime a salvare lei più di una volta. Cersei osserva che Brienne ha servito Renly, poi [[catelyn-stark|Catelyn]], e ora Jaime. Brienne risponde di non servire Jaime. Cersei le chiede se è innamorata di lui, e Brienne se ne va senza rispondere.',
         en: 'At the feast for King [[joffrey-baratheon|Joffrey]]’s wedding, Brienne bows before the king and Queen [[margaery-tyrell|Margaery]]. Joffrey takes her for the woman who killed [[renly-baratheon|Renly]], and Margaery quickly corrects him. [[cersei-lannister|Cersei]] thanks Brienne for bringing her brother [[jaime-lannister|Jaime]] back safely; Brienne answers that it was Jaime who saved her life more than once. Cersei remarks that Brienne served Renly, then [[catelyn-stark|Catelyn]], and now Jaime. Brienne says that she does not serve Jaime. Cersei asks whether Brienne loves Jaime, and Brienne leaves without answering.',
@@ -2194,7 +2194,7 @@ export const season2Chronicles = {
     // so each medium has its own story at the pair.
     onScreen(
       [31, 218],
-      { it: 'I colori del re', en: 'The king’s colours' },
+      { it: 'Ucciso come Lommy', en: 'Killed like Lommy' },
       {
         it: 'Polliver e altri quattro soldati dei Lannister bevono in una taverna delle Terre dei Fiumi. Polliver porta ancora Ago, la spada che aveva tolto ad [[arya-stark|Arya]]. Quando entra il [[sandor-clegane|Mastino]] con Arya, Polliver riconosce il Mastino, ma scambia la ragazzina per la donna del Mastino. Polliver invita il Mastino a unirsi ai soldati, che portano i colori del re e si prendono ciò che vogliono. Il Mastino maledice il re, e scoppia uno scontro. Il Mastino uccide quasi tutti i soldati. Arya ferisce Polliver alla gamba da dietro e si riprende Ago. Ripete le parole che Polliver aveva detto a [[lommy|Lommy]], poi quelle che Polliver le aveva detto prendendole la spada, e solo allora Polliver la riconosce. Arya pianta Ago nella gola di Polliver, come Polliver aveva fatto con Lommy.',
         en: 'Polliver and four other Lannister soldiers are drinking at a tavern in the Riverlands. Polliver still carries Needle, the sword he took from [[arya-stark|Arya]]. When [[sandor-clegane|the Hound]] comes in with Arya, Polliver knows the Hound but takes the girl for the Hound’s woman. Polliver invites the Hound to join the soldiers, who wear the king’s colours and take what they like. The Hound curses the king, and a fight breaks out. The Hound kills most of the soldiers. Arya cuts Polliver behind the leg and takes back Needle. She repeats the words Polliver said to [[lommy|Lommy]], then those Polliver said to her when he took her sword, and only then does Polliver know her. She drives Needle into Polliver’s throat, the way Polliver killed Lommy.',
@@ -3125,7 +3125,7 @@ export const season2Chronicles = {
     // 38, as his role step is.
     onScreen(
       [32, 284],
-      { it: 'La caccia', en: 'The hunt' },
+      { it: 'Il ritorno di Roose', en: 'Roose comes home' },
       {
         it: 'Con archi e cani, Ramsay dà la caccia a una ragazza nei boschi vicino a Forte Terrore, insieme a [[myranda|Myranda]] e a [[theon-greyjoy|Theon]], che ora serve Ramsay con il nome di Reek. La ragazza ha reso gelosa Myranda, spiega Ramsay, e deve sparire. Myranda colpisce la ragazza a una gamba con una freccia, e Ramsay aizza i cani contro la ragazza, che viene uccisa. Poi torna a casa il padre di Ramsay, [[roose-bolton|Roose]], con una nuova moglie. Roose è furioso perché Ramsay ha mutilato un ostaggio prezioso. Per dimostrare quanto Reek sia docile, Ramsay si fa radere da Reek, e Reek ammette che [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono vivi. Roose manda Ramsay e Reek a prendere la roccaforte degli uomini di ferro che sbarra la strada verso il Nord: se Ramsay ci riuscirà, Roose valuterà di legittimare Ramsay.',
         en: 'With bows and dogs, Ramsay hunts a girl through the woods near the Dreadfort, with [[myranda|Myranda]] and with [[theon-greyjoy|Theon]], who now serves Ramsay as Reek. The girl made Myranda jealous, Ramsay explains, so the girl has to go. Myranda hits the girl in the leg with an arrow, and Ramsay lets his dogs kill the girl. Then Ramsay’s father, [[roose-bolton|Roose]], comes home with a new wife. Roose is furious that Ramsay has maimed a valuable hostage. To show how docile Reek is, Ramsay has Reek shave Ramsay, and Reek admits that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are alive. Roose sends Ramsay and Reek to take the ironborn’s stronghold that bars the road north: if Ramsay succeeds, Roose will consider legitimising Ramsay.',
@@ -3174,7 +3174,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [46, 309],
-      { it: 'Il parco degli dèi', en: 'The godswood' },
+      { it: 'Reek consegna la sposa', en: 'Reek gives the bride away' },
       {
         it: 'Ramsay sposa [[sansa-stark|Sansa]] nel parco degli dèi di Grande Inverno, e il padre, [[roose-bolton|Roose Bolton]], celebra il rito davanti a molti lord del Nord. È [[theon-greyjoy|Reek]] a consegnare la sposa, e Ramsay gli permette perfino di presentarsi come Theon Greyjoy. Nella camera nuziale Ramsay interroga Sansa sulla sua verginità, le ordina di spogliarsi e costringe Reek a restare, schernendolo perché è cresciuto con lei. Poi Ramsay le strappa il vestito e la violenta, mentre Reek piange.',
         en: 'Ramsay weds [[sansa-stark|Sansa]] in the godswood of Winterfell, with his father, [[roose-bolton|Roose Bolton]], officiating before many northern lords. [[theon-greyjoy|Reek]] gives the bride away, and Ramsay even lets Reek call himself Theon Greyjoy. In the bedchamber Ramsay questions Sansa about her virginity, orders her to undress and makes Reek stay, taunting Reek for having grown up with her. Then Ramsay tears open her dress and rapes her while Reek weeps.',
@@ -3928,7 +3928,10 @@ export const season2Chronicles = {
     ),
     onScreen(
       [30, 192],
-      { it: 'Tre frecce per Jon', en: 'Three arrows for Jon' },
+      {
+        it: 'Troppa rabbia per il tradimento',
+        en: 'Too angry at his betrayal',
+      },
       {
         it: 'Ygritte raggiunge [[jon-snow|Jon]] mentre lui si ferma a curarsi le ferite, e lo affronta furiosa, con una freccia incoccata. Jon le dice che la ama ancora, ma che lei doveva sapere che non aveva mai smesso di essere leale ai Guardiani della notte. Anche lei lo ama, ma è troppo arrabbiata per il tradimento di lui: mentre Jon fugge a cavallo lo colpisce con tre frecce, e lo guarda andare via con le lacrime agli occhi.',
         en: 'Ygritte catches up with [[jon-snow|Jon]] as he stops to tend his wounds, and confronts him in fury, an arrow nocked. Jon tells her he still loves her, but that she should have known his loyalty to the Night’s Watch was never gone. She loves him too, but she is too angry at his betrayal: as Jon flees on his horse she shoots him three times, and watches him go with tears in her eyes.',
@@ -3936,7 +3939,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [38, 199],
-      { it: 'Città della Talpa', en: 'Mole’s Town' },
+      { it: 'Ygritte risparmia Gilly', en: 'Ygritte spares Gilly' },
       {
         it: 'A sud della Barriera [[tormund|Tormund]] rimprovera Ygritte di non aver finito [[jon-snow|Jon]]. Li raggiunge una banda di Thenn che arrostisce carne umana. I predoni di Tormund e i Thenn massacrano un villaggio e mandano un ragazzo a Castello Nero a raccontarlo. Poi piombano su Città della Talpa e uccidono chiunque incontrino. Ygritte trova [[gilly|Gilly]] nascosta con il bambino, le fa cenno di stare zitta e risparmia entrambi.',
         en: 'South of the Wall, [[tormund|Tormund]] chides Ygritte for not finishing off [[jon-snow|Jon]]. A band of Thenns joins them, roasting human flesh. Tormund’s raiders and the Thenns massacre a village and send a boy to Castle Black to tell of it. Then they fall on Mole’s Town and kill everyone in their path. Ygritte finds [[gilly|Gilly]] hiding with her baby, urges Gilly to keep quiet, and leaves them both alive.',

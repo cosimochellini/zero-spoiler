@@ -541,7 +541,7 @@ export const waterSevenChronicles = {
     {
       episode: 246,
       value: {
-        title: { it: 'Via la maschera', en: 'The mask comes off' },
+        title: { it: 'Metà leopardo', en: 'Half leopard' },
         body: {
           it: 'Nella notte dell’assalto alla Galley-La, l’uomo con la maschera da toro si scopre: è Lucci, e i corpi trovati al suo posto erano di altri. Con [[kaku|Kaku]], [[kalifa|Califa]] e [[blueno|Blueno]] spiega a [[iceburg|Iceburg]] di appartenere al CP9, un’unità che ufficialmente non esiste e ha licenza di uccidere. Dal polso di Iceburg capisce che i progetti veri li ha [[franky|Franky]]. Abbatte [[paulie|Pauly]], che lo credeva un amico, poi si trasforma davanti a tutti in un leopardo umano: taglia in due l’edificio in fiamme, scaglia [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] in mare e lascia Iceburg e Pauly legati nel fuoco.',
           en: 'On the night of the attack on Galley-La, the man in the bull mask takes it off: he is Lucci, and the bodies found in his place were someone else’s. With [[kaku|Kaku]], [[kalifa|Kalifa]] and [[blueno|Blueno]] he tells [[iceburg|Iceburg]] they belong to CP9, a unit that officially does not exist and is licensed to kill. From Iceburg’s pulse he works out that [[franky|Franky]] holds the real blueprints. He cuts down [[paulie|Paulie]], who thought him a friend, then turns into a half-leopard in front of everyone: he slices the burning building in two, hurls [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] into the sea and leaves Iceburg and Paulie tied up in the fire.',
@@ -1747,7 +1747,7 @@ export const waterSevenChronicles = {
       episode: 284,
       chapter: 400,
       value: {
-        title: { it: 'I progetti bruciano', en: 'The blueprints burn' },
+        title: { it: 'Oltre 170 paesi', en: 'Over 170 nations' },
         body: {
           it: 'Quando vede Blueno sconfitto, Spandam va nel panico e chiama a raccolta il CP9. [[nico-robin|Nico Robin]] grida ai Cappello di Paglia che vuole morire, e lui ne gode. Minaccia di chiamare il Buster Call e spiega che oltre 170 paesi stanno con il Governo Mondiale, tutti nemici di Robin. [[monkey-d-luffy|Rufy]] fa bruciare la bandiera del Governo, e Spandam grida che nessuno può sopravvivere con il mondo intero contro. Poi Robin grida che vuole vivere. Spandam scappa trascinandola con sé, ma si trova davanti [[franky|Franky]], che gli mostra i progetti di Pluton, nascosti nel suo corpo fin dall’inizio, e li brucia. Furioso, Spandam spinge Franky giù dalla torre.',
           en: 'When he sees Blueno beaten, Spandam panics and calls CP9 together. [[nico-robin|Nico Robin]] shouts to the Straw Hats that she wants to die, and he enjoys it. He threatens to call the Buster Call and explains that over 170 nations stand with the World Government, every one of them Robin’s enemy. [[monkey-d-luffy|Luffy]] has the Government’s flag burned, and Spandam yells that no one can survive with the whole world against them. Then Robin shouts that she wants to live. Spandam flees, dragging her along, but runs into [[franky|Franky]], who shows him the blueprints of Pluton, hidden in his body all along, and burns them. Furious, Spandam pushes Franky off the tower.',

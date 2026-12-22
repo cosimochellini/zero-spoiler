@@ -173,7 +173,7 @@ export const season3Chronicles = {
     ),
     onScreen(
       [49, 324],
-      { it: 'Nel palco reale', en: 'In the royal box' },
+      { it: 'Pronta a morire', en: 'Ready to die' },
       {
         it: 'Missandei accompagna [[daenerys-targaryen|Daenerys]] nel palco reale della grande fossa, con [[tyrion-lannister|Tyrion]], [[daario-naharis|Daario]] e [[hizdahr-zo-loraq|Hizdahr]], e guarda [[jorah-mormont|Jorah]] vincere la mischia. Quando i Figli dell’Arpia insorgono in tutta l’arena, Daario e Jorah portano via Daenerys, e Tyrion salva Missandei. Accerchiata con gli Immacolati al centro della fossa, Daenerys prende la mano di Missandei, pronta a morire. Allora scende [[drogon|Drogon]] e disperde gli assalitori, e Missandei guarda Daenerys salire in groppa al drago e volare via.',
         en: 'Missandei attends [[daenerys-targaryen|Daenerys]] in the royal box of the great pit, with [[tyrion-lannister|Tyrion]], [[daario-naharis|Daario]] and [[hizdahr-zo-loraq|Hizdahr]], and watches [[jorah-mormont|Jorah]] win the melee. When the Sons of the Harpy rise across the arena, Daario and Jorah hurry Daenerys away, and Tyrion rescues Missandei. Surrounded with the Unsullied in the middle of the pit, Daenerys takes Missandei’s hand, ready to die. Then [[drogon|Drogon]] comes down and scatters the attackers, and Missandei watches Daenerys climb onto the dragon’s back and fly away.',
@@ -699,7 +699,7 @@ export const season3Chronicles = {
     ),
     onScreen(
       [33, 210],
-      { it: 'Il terzo giudice', en: 'The third judge' },
+      { it: 'Tywin ha bisogno di Dorne', en: 'Tywin needs Dorne' },
       {
         it: 'Qualche giorno dopo la morte del re, [[tywin-lannister|Tywin]] sorprende Oberyn ed [[ellaria-sand|Ellaria]] al bordello e chiede di parlare con Oberyn da solo. Tywin tira in ballo ciò che Oberyn sa dei veleni, perché c’è chi dice che il re sia stato avvelenato. Oberyn dice di ritenere Tywin responsabile della morte di Elia. Tywin nega di aver dato l’ordine e promette di organizzare un incontro tra Oberyn e la Montagna. Poi offre a Oberyn un seggio nel Concilio ristretto in cambio di un posto come terzo giudice al processo a [[tyrion-lannister|Tyrion]]: i Greyjoy sono in rivolta, i bruti marciano sulla Barriera, una ragazza Targaryen in Oriente ha dei draghi, e solo Dorne ha mai resistito ai draghi. Oberyn osserva asciutto che Tywin ha bisogno di Dorne, e il seggio convince Oberyn.',
         en: 'Some days after the king’s death, [[tywin-lannister|Tywin]] walks in on Oberyn and [[ellaria-sand|Ellaria]] at the brothel and asks to speak with Oberyn alone. Tywin raises what Oberyn knows of poisons, since some say the king was poisoned. Oberyn says he holds Tywin to blame for Elia’s death. Tywin denies giving the order and promises to arrange a meeting between Oberyn and the Mountain. Tywin then offers Oberyn a seat on the small council in return for sitting as the third judge at [[tyrion-lannister|Tyrion]]’s trial: the Greyjoys are in rebellion, wildlings march on the Wall, a Targaryen girl in the east has dragons, and only Dorne ever withstood dragons. Oberyn notes dryly that Tywin needs Dorne, and the seat wins Oberyn over.',
@@ -1561,7 +1561,7 @@ export const season3Chronicles = {
   'mance-rayder': [
     onScreen(
       [21, 151],
-      { it: 'Per chi combatte per i vivi', en: 'For the living' },
+      { it: 'Nessuno si inginocchia', en: 'No one kneels' },
       {
         it: 'Nell’accampamento dei bruti Jon Snow si inginocchia davanti a un uomo grosso e barbuto e lo chiama “Vostra Grazia”: tutti scoppiano a ridere. Mance Rayder è un uomo qualunque seduto in un angolo. Si presenta e dice a [[jon-snow|Jon]] di alzarsi, perché tra il popolo libero nessuno si inginocchia. È contento che Jon abbia ucciso [[qhorin-halfhand|Qhorin il Monco]], che un tempo era suo confratello. Chiede a Jon perché voglia unirsi a loro. Jon racconta di aver visto [[craster|Craster]] lasciare un figlio neonato nel bosco a una creatura, e che il lord comandante lo sapeva. Jon dice di voler combattere per i vivi. Mance gli dice di procurarsi un mantello nuovo.',
         en: 'In the wildling camp, Jon Snow kneels to a big bearded man and calls him “Your Grace”, and everyone bursts out laughing. Mance Rayder is an unassuming man sitting in a corner. He introduces himself and tells [[jon-snow|Jon]] to stand, because among the free folk no one kneels. He is glad that Jon killed [[qhorin-halfhand|Qhorin Halfhand]], who was his brother once. He asks Jon why he wants to join them. Jon tells him he saw [[craster|Craster]] leave a newborn son in the woods for a creature, and that the Lord Commander knew. Jon says he wants to fight for the living. Mance tells him to get a new cloak.',
@@ -1668,7 +1668,7 @@ export const season3Chronicles = {
     ),
     onScreen(
       [29, 185],
-      { it: 'Il vecchio allevatore', en: 'The old horse breeder' },
+      { it: 'Una prova per Jon', en: 'A test for Jon' },
       {
         it: 'A sud della Barriera la banda trova un vecchio che alleva cavalli per i Guardiani della notte. Tormund e [[orell|Orell]] vogliono ucciderlo perché non dia l’allarme. [[jon-snow|Jon]] lo avverte e il vecchio scappa, ma viene ripreso. Tormund sta per ucciderlo, quando Orell gli dice di farlo fare a Jon, per metterlo alla prova. Jon non ci riesce, e [[ygritte|Ygritte]] uccide il vecchio con una freccia. Ora Tormund sa da che parte sta Jon e ordina ai suoi di ucciderlo, tenendo ferma Ygritte che vuole aiutarlo. Jon uccide Orell e fugge a cavallo.',
         en: 'South of the Wall the band finds an old man who breeds horses for the Night’s Watch. Tormund and [[orell|Orell]] want to kill him so that he cannot raise the alarm. [[jon-snow|Jon]] warns him and the old man runs, but he is caught. Tormund moves to kill him, until Orell tells him to make Jon do it, as a test. Jon cannot, and [[ygritte|Ygritte]] kills the old man with an arrow. Now sure where Jon’s loyalty lies, Tormund orders his men to kill him, holding back Ygritte when she tries to help. Jon kills Orell and escapes on a horse.',

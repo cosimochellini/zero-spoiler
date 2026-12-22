@@ -1677,7 +1677,7 @@ export const kakinChronicles = {
     ),
     told(
       390,
-      { it: 'Dal capo degli Xi-Yu', en: 'Visiting the Xi-Yu boss' },
+      { it: 'In visita da Onior', en: 'A visit to Onior' },
       {
         it: 'Chowrai premia [[tenftory|Tenftory]], che ora vede le bestie, con la prima moneta che consegna, e sogna di distribuirne al popolo una volta re. Poi va a trovare [[onior|Onior]], il capo degli Xi-Yu e fratellastro illegittimo del re, che resta indifferente alla morte di tre principi. Il capo non sa nulla del Nen né delle bestie, ma promette di chiedere ai membri più giovani della famiglia che lo conoscono. Intanto il soldato di [[benjamin-hui-guo-rou|Benjamin]] nota che la moneta che ha tenuto per sé ora porta il numero 10.',
         en: 'Zhang Lei rewards [[tenftory|Tenftory]], who can now see the beasts, with the first coin he hands out, and dreams of giving them to the people once he is king. He then visits [[onior|Onior]], the Xi-Yu boss and an illegitimate half-brother of the king, who is unmoved that three princes have died. The boss knows nothing of Nen or the beasts, but promises to ask the younger members of his family who do. Meanwhile [[benjamin-hui-guo-rou|Benjamin]]’s soldier notices that the coin he kept now shows the number 10.',
@@ -2179,7 +2179,7 @@ export const kakinChronicles = {
   'cashew': [
     told(
       379,
-      { it: 'La testimone', en: 'The witness' },
+      { it: 'La complice dell’assassino', en: 'The killer’s accomplice' },
       {
         it: 'Dopo che venti passeggeri vengono uccisi con una lama sul terzo livello, [[mizaistom-nana|Mizaistom]] interroga l’unica testimone. Lei racconta che l’assassino ha ucciso alla porta un’amica appena conosciuta, l’ha fatta uscire dal bagno e poi vi si è chiuso dentro, sparendo prima che l’esercito lo aprisse. Piange un’amica che non ha fatto in tempo a conoscere. In realtà è Cashew, una degli Heil-Ly e complice dell’assassino: insieme hanno deciso di mescolare verità e bugie per ostacolare l’indagine. Lei decide di procedere con calma e di pensare a salire di livello.',
         en: 'After twenty passengers are killed with a blade on Tier 3, [[mizaistom-nana|Mizaistom]] questions the only witness. She says the killer murdered a friend she had just met at the door, ordered her out of the bathroom, then locked himself inside and vanished before the army opened it. She cries over a friend she never got to know. She is in fact Cashew, a Heil-Ly member and the killer’s accomplice: together they chose to mix truth and lies to obstruct the investigation. She decides to take it slowly and focus on raising her level.',
@@ -2861,7 +2861,7 @@ export const kakinChronicles = {
   'pakunoda': [
     told(
       396,
-      { it: 'Il fratellino', en: 'Her little brother' },
+      { it: 'Il ragazzo che porta i fiori', en: 'The boy who brings flowers' },
       {
         it: 'Anni prima, nella Città delle Stelle Cadenti, Pakunoda trova [[chrollo|Quoll]] a studiare videocassette in chiesa e lo aiuta a doppiare un cartone: presta la voce alla Pink Cleaner e coinvolge [[sheila|Sheila]] e [[sarasa|Sarasa]]. Lo chiama il suo fratellino, anche se lui insiste di essere più grande. Prima della proiezione gli dice che le piace così com’è, un ragazzo che ogni giorno porta fiori alle tombe, e dietro le quinte loda il modo in cui ha dato la voce a tutti i personaggi maschili. Propone di chiamare il loro gruppo compagnia.',
         en: 'Years earlier in Meteor City, Pakunoda finds [[chrollo|Chrollo]] studying videotapes at the church and helps him dub a cartoon: she voices the Pink Cleaner and brings in [[sheila|Sheila]] and [[sarasa|Sarasa]]. She calls him her little brother, though he insists he is older. Before the screening she tells him she likes him just as he is, a boy who brings flowers to the graves every day, and backstage she praises how he voiced every male character. She suggests calling their group a troupe.',
@@ -3060,7 +3060,7 @@ export const kakinChronicles = {
     ),
     told(
       376,
-      { it: 'Il processo', en: 'The trial' },
+      { it: 'Decine di colpi', en: 'Dozens of shots' },
       {
         it: 'Cleapatro presiede l’udienza tra [[benjamin-hui-guo-rou|Benjamin]] e [[camilla-hui-guo-rou|Camilla]]. Il legale di Camilla sostiene che lei ha sparato per difendersi da [[musse|Musse]] e dalle guardie di Benjamin, e chiede che Musse le sia consegnato. [[balsamilco|Balsamilco]], per Benjamin, obietta che Camilla ha sparato decine di colpi a un uomo disarmato. Cleapatro rinvia il processo e confina entrambi i principi nell’area VVIP sotto sorveglianza finché Musse non sarà trovato.',
         en: 'Cleapatro presides over the hearing between [[benjamin-hui-guo-rou|Benjamin]] and [[camilla-hui-guo-rou|Camilla]]. Camilla’s lawyer argues that she fired in self-defence against [[musse|Musse]] and Benjamin’s guards, and demands that Musse be handed over. [[balsamilco|Balsamilco]], for Benjamin, objects that she fired dozens of shots at an unarmed man. Cleapatro postpones the trial and confines both princes to the VVIP area under surveillance until Musse is found.',

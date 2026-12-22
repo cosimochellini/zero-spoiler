@@ -205,7 +205,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 6,
     chapter: 47,
-    title: 'A crown of molten gold',
+    title: 'The melted belt',
   },
   {
     id: 'drogo',
@@ -959,7 +959,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 1,
     chapter: 2,
-    title: 'Lord Stark’s justice',
+    title: 'Caught near Winterfell',
   },
   {
     id: 'waymar-royce',
@@ -994,7 +994,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 7,
     chapter: 49,
-    title: 'To the rangers',
+    title: 'The post Jon had hoped for',
   },
   {
     id: 'grenn',
@@ -1332,7 +1332,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 6,
     chapter: 41,
-    title: 'The trial at the Eyrie',
+    title: 'The gaoler takes his coat',
   },
   {
     id: 'tyrion-lannister',
@@ -1626,7 +1626,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 2,
     chapter: 17,
-    title: 'The butcher’s boy',
+    title: 'Slapped by his uncle',
   },
   {
     id: 'joffrey-baratheon',
@@ -1675,7 +1675,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 10,
     chapter: 68,
-    title: 'The heads on the walls',
+    title: 'A promise of Robb’s head',
   },
   {
     id: 'robert-baratheon',
@@ -1738,7 +1738,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 3,
     chapter: 21,
-    title: 'The small council',
+    title: 'The cost of a tourney',
   },
   {
     id: 'renly-baratheon',
@@ -1885,7 +1885,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 3,
     chapter: 23,
-    title: 'The dancing master',
+    title: 'The water dance',
   },
   {
     id: 'syrio-forel',
@@ -1899,7 +1899,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 8,
     chapter: 51,
-    title: 'The wooden sword',
+    title: 'Armed with wood alone',
   },
   {
     id: 'petyr-baelish',
@@ -2308,7 +2308,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 5,
     chapter: 35,
-    title: 'The ambush on the road',
+    title: 'Killed defending Catelyn',
   },
   {
     id: 'gregor-clegane',
@@ -2490,7 +2490,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 9,
     chapter: 63,
-    title: 'The battle on the Green Fork',
+    title: 'A victory for Lord Tywin',
   },
   {
     id: 'shae',
@@ -2560,7 +2560,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 6,
     chapter: 41,
-    title: 'The trial at the Eyrie',
+    title: 'Her champion, Ser Vardis',
   },
   {
     id: 'lysa-arryn',
@@ -2786,7 +2786,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 10,
     chapter: 70,
-    title: 'At the Green Fork',
+    title: 'Half the clansmen fall',
   },
   {
     id: 'chella',
@@ -3055,7 +3055,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 4,
     chapter: 30,
-    title: 'The tourney and the feast',
+    title: 'The septa falls asleep',
   },
   {
     id: 'mordane',
@@ -3260,7 +3260,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 6,
     chapter: 38,
-    title: 'Outlaws in the woods',
+    title: 'A knife to Bran’s throat',
   },
   {
     id: 'bran-stark',
@@ -3715,7 +3715,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 10,
     chapter: 54,
-    title: 'In the kennels',
+    title: 'As wild as Rickon',
   },
   {
     id: 'wendel-manderly',
@@ -3750,7 +3750,7 @@ const STORIES: Row[] = [
     medium: 'both',
     episode: 4,
     chapter: 29,
-    title: 'The singer at the inn',
+    title: 'No liking for the singer',
   },
   {
     id: 'rodrik-cassel',
@@ -3764,7 +3764,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 10,
     chapter: 72,
-    title: 'With Robb’s host',
+    title: 'Like an old friend',
   },
   {
     id: 'grey-wind',

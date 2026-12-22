@@ -156,7 +156,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 44,
     chapter: 258,
-    title: 'A fortnight for Dragonstone',
+    title: 'Falyse in the black cells',
   },
   {
     id: 'cersei-lannister',
@@ -640,7 +640,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 47,
     chapter: 269,
-    title: 'The many and the few',
+    title: 'The queen mother in custody',
   },
   {
     id: 'high-sparrow',
@@ -689,7 +689,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 44,
     chapter: 262,
-    title: 'News from Dragonstone',
+    title: 'Thousands dead in the assault',
   },
   {
     id: 'aurane-waters',
@@ -1110,7 +1110,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 46,
     chapter: 309,
-    title: 'The godswood',
+    title: 'Reek gives the bride away',
   },
   {
     id: 'ramsay-snow',
@@ -1797,7 +1797,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 50,
     chapter: 341,
-    title: 'In the yard at night',
+    title: 'A mutiny against Jon',
   },
   {
     id: 'bowen-marsh',
@@ -2626,7 +2626,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 57,
     chapter: 259,
-    title: 'A seat under siege',
+    title: 'Emmon’s complaints',
   },
   {
     id: 'emmon-frey',
@@ -2914,7 +2914,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 45,
     chapter: 305,
-    title: 'The ruins of Valyria',
+    title: 'Greyscale on his wrist',
   },
   {
     id: 'jorah-mormont',
@@ -3055,7 +3055,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 49,
     chapter: 324,
-    title: 'In the royal box',
+    title: 'Ready to die',
   },
   {
     id: 'missandei',

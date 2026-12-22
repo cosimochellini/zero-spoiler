@@ -259,10 +259,7 @@ export const dressrosaChronicles = {
     {
       episode: 739,
       value: {
-        title: {
-          it: 'Uno che cade dal cielo',
-          en: 'The man who falls out of the sky',
-        },
+        title: { it: 'Ogni arma ha fallito', en: 'Every weapon failed' },
         body: {
           it: 'Si getta da un’isola del cielo senza nave e senza altro scopo che vedere se la caduta lo ucciderà; [[urouge|Urouge]] lo guarda superare il bordo e si mette a pregare. Diecimila metri più in basso sfonda il covo della ciurma di [[eustass-kid|Kidd]] e rovescia una delle loro navi, poi esce dal cratere lamentandosi soltanto del mal di testa. Sconfitto sette volte, catturato diciotto, condannato a morte quaranta: ogni arma ha fallito. È Kaido, uno dei quattro Imperatori, e vuole che [[donquixote-doflamingo|Do Flamingo]] si sbrighi a procurargli una guerra.',
           en: 'He steps off a sky island with no ship and no plan but to find out whether the fall will kill him; [[urouge|Urouge]] watches him go over the edge and starts to pray. Ten thousand metres below he craters the hideout of [[eustass-kid|Kid]]’s crew and capsizes one of their ships, then climbs out complaining only that his head hurts. Beaten seven times, captured eighteen, sentenced to die forty: every weapon failed. He is Kaido, one of the four Emperors, and he wants [[donquixote-doflamingo|Doflamingo]] to hurry up and get him a war.',
@@ -536,7 +533,10 @@ export const dressrosaChronicles = {
       episode: 685,
       chapter: 749,
       value: {
-        title: { it: 'Su per il gigante di pietra', en: 'Up the stone giant' },
+        title: {
+          it: 'Il toro corre sul braccio',
+          en: 'The bull runs up the arm',
+        },
         body: {
           it: 'Ucy ricompare nelle strade accanto a [[monkey-d-luffy|Rufy]], che ha un’idea, e corre verso il palazzo con lui, [[roronoa-zoro|Zoro]], [[trafalgar-law|Law]] e due gladiatori in groppa. Quando il gigante di pietra di [[pica|Pica]] abbatte un braccio sui combattenti che marciano dietro di loro, il toro ci corre sopra. Rufy frantuma la testa del gigante, ma scopre che era soltanto un guscio; Pica esce dalla pietra con una spada enorme, e Rufy solleva il toro intero lontano dalla lama. Zoro resta indietro a trattenere Pica, e Ucy riparte lungo la schiena del gigante verso il palazzo.',
           en: 'Ucy turns up in the streets beside [[monkey-d-luffy|Luffy]], who has an idea, and runs for the palace with him, [[roronoa-zoro|Zoro]], [[trafalgar-law|Law]] and two gladiators on his back. When [[pica|Pica]]’s stone giant brings an arm down on the fighters marching behind them, the bull runs up it. Luffy shatters the giant’s head, only to learn it was a shell; Pica steps out of the stone with a massive sword, and Luffy lifts the whole bull clear of the blade. Zoro stays behind to hold Pica, and Ucy runs on down the giant’s back toward the palace.',
@@ -845,7 +845,7 @@ export const dressrosaChronicles = {
       episode: 645,
       chapter: 715,
       value: {
-        title: { it: 'Un’ascia che si spezza', en: 'An axe that breaks' },
+        title: { it: 'Secoli di storia', en: 'Centuries of history' },
         body: {
           it: 'Nel blocco C il cronista dice che la Flotta Happo, con i suoi secoli di storia, è semplicemente imbattibile, e Boo lo dimostra: con un solo pugno della sua arte marziale manda a volare [[kelly-funk|Kelly Funk]], e mentre lo fa lo chiama gamberetto. Poi se la prende con il fratello minore dell’assassino, che gli volta le spalle e lo implora di non combattere perché non ha mai fatto a botte in vita sua, e gli cala addosso un’ascia rivestita di ambizione. L’ascia si spezza. Mentre Boo si chiede quanto sia duro quel corpo, Kelly torna ingrandito, come un altro uomo, e lo tempesta di pugni finché non perde i sensi.',
           en: 'In block C the announcer says the Happo Navy, with its centuries of history, is simply unbeatable, and Boo shows why: a single punch of his martial art sends [[kelly-funk|Kelly Funk]] flying, and he calls the boxer a shrimp while he does it. He turns next on the assassin’s younger brother, who turns his back and begs not to fight, since he has never been in a fight in his life, and brings an axe coated in Armament Haki down on him. The axe breaks. While Boo is still wondering how hard that body is, Kelly comes back bigger, like a different man, and batters him until he is out cold.',
@@ -2475,7 +2475,7 @@ export const dressrosaChronicles = {
       episode: 699,
       chapter: 760,
       value: {
-        title: { it: 'La stessa scommessa di Riku', en: 'Riku’s bet' },
+        title: { it: 'La scommessa di Riku', en: 'Riku’s bet' },
         body: {
           it: 'Fujitora e [[sabo|Sabo]] combattono finché nessuno dei due riesce a prevalere, e Fujitora mette fine allo scontro: i loro obiettivi sono gli stessi, dice, ma in questo paese la Marina non può essere l’eroe. Sale sul vecchio altopiano del palazzo, dove i cittadini hanno slegato [[riku-doldo-iii|Riku]] e [[usopp|Usop]] e si inchinano davanti al loro vecchio re. Riku ha deciso di fidarsi di [[monkey-d-luffy|Rufy]], e Fujitora gli dice che anche lui ha fatto la stessa scommessa.',
           en: 'Fujitora and [[sabo|Sabo]] fight until neither can gain ground, and Fujitora calls it off: their aims are the same, he says, but in this country the Marines cannot be the heroes. He goes up to the old palace plateau, where the townspeople have untied [[riku-doldo-iii|Riku]] and [[usopp|Usopp]] and bow before their old king. Riku has decided to put his faith in [[monkey-d-luffy|Luffy]], and Fujitora tells him he has placed the same bet.',
