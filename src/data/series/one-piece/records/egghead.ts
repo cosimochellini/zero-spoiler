@@ -953,8 +953,8 @@ export const egghead: OnePieceSaga = {
         en: 'Vegapunk satellite, Punk-06',
       },
       log: {
-        it: 'La sesta e ultima parte di Vegapunk è quella che vuole tutto: dorme quanto può e mangia per tutti. Quando Edison è troppo occupato per mangiare o Pythagoras per andare in bagno, ci pensa York al posto loro. Mangia, va in bagno e dorme più volte al giorno.',
-        en: 'The sixth and last part of Vegapunk is the one that wants everything: she sleeps as much as she can and eats for all of them. When Edison is too busy to eat or Pythagoras too busy to go to the bathroom, York does it for them. She eats, goes to the bathroom and sleeps several times a day.',
+        it: 'La sesta e ultima parte di Vegapunk è quella che vuole tutto: dorme quanto può e mangia per tutti. Quando Edison è troppo occupato per mangiare o Pythagoras per andare in bagno, ci pensa York al posto loro. Così mangia, va in bagno e dorme più volte al giorno.',
+        en: 'The sixth and last part of Vegapunk is the one that wants everything: she sleeps as much as she can and eats for all of them. When Edison is too busy to eat or Pythagoras too busy to go to the bathroom, York does it for them. So she eats, goes to the bathroom and sleeps several times a day.',
       },
       status: [
         { episode: 1095, value: 'alive' },

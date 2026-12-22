@@ -704,8 +704,8 @@ export const elbaf: OnePieceSaga = {
         en: 'Walrus School principal',
       },
       log: {
-        it: 'È il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Guerrieri Giganti e che ora bada ai bambini. Le voci che lo vogliono ex guerriero si rivelano vere. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
-        en: 'He is the principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now looks after the children. The rumours that he was once a warrior prove true. When a giant serpent tears into the school he charges it with his hammer and has the horn sounded across the country.',
+        it: 'È il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Guerrieri Giganti e che ora bada ai bambini. I bambini hanno sentito dire che un tempo era un guerriero, ed è vero. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
+        en: 'He is the principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now looks after the children. The children have heard that he was once a warrior, and it is true. When a giant serpent tears into the school he charges it with his hammer and has the horn sounded across the country.',
       },
       status: [{ episode: 1172, value: 'alive' }],
       affiliation: [
