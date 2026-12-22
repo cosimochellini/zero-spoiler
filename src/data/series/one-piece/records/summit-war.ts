@@ -1108,6 +1108,12 @@ export const summitWar: OnePieceSaga = {
         { episode: 599, chapter: 673, value: 'captured' },
         // Episode 603 adapts chapter 677: the six get out.
         { episode: 603, chapter: 677, value: 'alive' },
+        // Episode 662 adapts chapter 730: Doflamingo and Fujitora take him,
+        // unconscious, to the palace (#2315).
+        { episode: 662, chapter: 730, value: 'captured' },
+        // Episode 680 adapts chapter 745: Pica throws him out of the palace
+        // with the others. The handcuffs only come off at 696/757.
+        { episode: 680, chapter: 745, value: 'alive' },
       ],
       affiliation: [
         {

@@ -5742,6 +5742,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2128768",
       "contentSha256": "1845d109601e595295f98b0e260790e9d652b2590495d475352261a4f1595c98"
     },
+    "en-Chapter_730.json": {
+      "locale": "en",
+      "title": "Chapter 730",
+      "revision": 2128763,
+      "revisionDate": "2026-08-08T23:39:53Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_730",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2128763",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2128763",
+      "contentSha256": "a35c8e62fb683b5c382ecfbee24f8b2cf3d5eed63a32b99123de4e8b03217111"
+    },
     "en-Chapter_731.json": {
       "locale": "en",
       "title": "Chapter 731",
@@ -13141,6 +13151,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1912315",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1912315",
       "contentSha256": "dbd81091c026016a99097527ab5a3d3463bfd85545fb6c14ef4295af71c1abcc"
+    },
+    "en-Episode_662.json": {
+      "locale": "en",
+      "title": "Episode 662",
+      "revision": 2018675,
+      "revisionDate": "2024-08-14T04:55:51Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_662",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2018675",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018675",
+      "contentSha256": "d957fec30c8641912c8fa56b0790d490d298ee18dc4b8b636278b387030b9e55"
     },
     "en-Episode_663.json": {
       "locale": "en",
