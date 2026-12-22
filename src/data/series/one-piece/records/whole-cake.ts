@@ -637,6 +637,16 @@ export const wholeCake: OnePieceSaga = {
       revealedAtEpisode: 752,
       revealedAtChapter: 802,
       name: { it: 'Miss Bakkin', en: 'Miss Buckin' },
+      // Her full name.
+      shortNames: {
+        add: [
+          {
+            episode: 1104,
+            chapter: 1072,
+            name: { it: 'Buckingham Stussy', en: 'Buckingham Stussy' },
+          },
+        ],
+      },
       summary: {
         it: 'Una vecchietta minuscola con gli occhiali da sole e il cappello verde, madre di un membro della Flotta dei Sette, che dice di essere stata la donna amata da Barbabianca e pensa soprattutto ai soldi.',
         en: 'A tiny old woman in sunglasses and a green hat, mother of a Warlord, who says she was the woman Whitebeard loved and cares above all for money.',

@@ -224,6 +224,12 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 392,
       revealedAtChapter: 498,
       name: { it: 'Killer', en: 'Killer' },
+      // The killer he is made into in Wano.
+      shortNames: {
+        add: [
+          { episode: 918, chapter: 926, name: { it: 'Kamazo', en: 'Kamazo' } },
+        ],
+      },
       summary: {
         it: 'Un combattente dei Pirati di Kidd, con un casco che gli copre tutta la testa e due lame lunghe e ricurve fissate ai guanti.',
         en: 'A combatant of the Kid Pirates, a helmet covering his whole head and a long curved blade fixed to each of his gauntlets.',
@@ -700,6 +706,16 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 497,
       revealedAtChapter: 585,
       name: { it: 'Sabo', en: 'Sabo' },
+      // What the world calls him after the Levely.
+      shortNames: {
+        add: [
+          {
+            episode: 1081,
+            chapter: 1054,
+            name: { it: 'Imperatore delle Fiamme', en: 'Flame Emperor' },
+          },
+        ],
+      },
       summary: {
         it: 'Un bambino in cilindro e occhialoni che vive fra i rottami della città, fratello giurato di Rufy e Ace davanti a tre tazze di sakè.',
         en: 'A boy in a top hat and goggles who lives among the town’s scrap, sworn brother to Luffy and Ace over three cups of sake.',

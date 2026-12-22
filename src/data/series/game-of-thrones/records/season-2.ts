@@ -554,6 +554,12 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 12,
       revealedAtChapter: 98,
       name: { it: 'Asha Greyjoy', en: 'Asha Greyjoy' },
+      // The name she gives Theon in the book; the show never says it.
+      shortNames: {
+        add: [
+          { episode: 74, chapter: 98, name: { it: 'Esgred', en: 'Esgred' } },
+        ],
+      },
       summary: {
         it: 'La figlia di Balon Greyjoy, sorella maggiore di Theon.',
         en: 'Balon Greyjoy’s daughter, Theon’s elder sister.',
@@ -708,6 +714,16 @@ export const season2: ThronesSaga = {
       revealedAtEpisode: 30,
       revealedAtChapter: 140,
       name: { it: 'Ramsay Snow', en: 'Ramsay Snow' },
+      // The name his father’s decree gives him.
+      shortNames: {
+        add: [
+          {
+            episode: 38,
+            chapter: 140,
+            name: { it: 'Ramsay Bolton', en: 'Ramsay Bolton' },
+          },
+        ],
+      },
       summary: {
         it: 'Il figlio bastardo di Roose Bolton.',
         en: 'Roose Bolton’s bastard son.',

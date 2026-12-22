@@ -49,6 +49,16 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 3,
       name: { it: 'Catelyn Stark', en: 'Catelyn Stark' },
+      // What the book calls her once she is back; the show never does.
+      shortNames: {
+        add: [
+          {
+            episode: 74,
+            chapter: 268,
+            name: { it: 'Stoneheart', en: 'Stoneheart' },
+          },
+        ],
+      },
       summary: {
         it: 'La moglie di Eddard Stark e la signora di Grande Inverno.',
         en: 'Eddard Stark’s wife and the lady of Winterfell.',
@@ -78,6 +88,12 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 5,
       name: { it: 'Sansa Stark', en: 'Sansa Stark' },
+      // The name she hides under in the Vale.
+      shortNames: {
+        add: [
+          { episode: 35, chapter: 212, name: { it: 'Alayne', en: 'Alayne' } },
+        ],
+      },
       summary: {
         it: 'La figlia maggiore di Eddard e Catelyn Stark.',
         en: 'The elder daughter of Eddard and Catelyn Stark.',
@@ -93,6 +109,19 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 5,
       name: { it: 'Arya Stark', en: 'Arya Stark' },
+      // The names she hides under. Only the show’s Arya is Lanna, only the
+      // book’s is Cat.
+      shortNames: {
+        add: [
+          { episode: 10, chapter: 75, name: { it: 'Arry', en: 'Arry' } },
+          { episode: 48, chapter: 345, name: { it: 'Lanna', en: 'Lanna' } },
+          {
+            episode: 74,
+            chapter: 252,
+            name: { it: 'Cat dei Canali', en: 'Cat of the Canals' },
+          },
+        ],
+      },
       summary: {
         it: 'La figlia minore di Eddard e Catelyn Stark.',
         en: 'The younger daughter of Eddard and Catelyn Stark.',
@@ -254,6 +283,10 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 2,
       name: { it: 'Theon Greyjoy', en: 'Theon Greyjoy' },
+      // The name Ramsay gives him; the book says it first of Ramsay’s servant.
+      shortNames: {
+        add: [{ episode: 30, chapter: 90, name: { it: 'Reek', en: 'Reek' } }],
+      },
       summary: {
         it: 'Il pupillo di Eddard Stark, cresciuto a Grande Inverno insieme ai suoi figli.',
         en: 'Eddard Stark’s ward, raised at Winterfell alongside his sons.',
@@ -764,6 +797,11 @@ export const season1: ThronesSaga = {
       revealedAtEpisode: 4,
       revealedAtChapter: 5,
       name: { it: 'Sandor Clegane', en: 'Sandor Clegane' },
+      shortNames: {
+        add: [
+          { episode: 4, chapter: 16, name: { it: 'Mastino', en: 'Hound' } },
+        ],
+      },
       summary: {
         it: 'Un uomo enorme che viaggia con il seguito del re e fa da guardia al principe Joffrey.',
         en: 'A huge man who travels with the king’s party and guards Prince Joffrey.',

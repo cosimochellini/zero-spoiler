@@ -127,10 +127,13 @@ export interface Entity {
 }
 
 /**
- * A short name the story says before it opens the record: "Whitebeard" is
- * said from 94/157, Edward Newgate met at 151/234 (#2250). Text may say it
- * from the first pair where both media do, whatever `source` or name facts
- * the record has. It can name an arc or a place too, "Wano" for the Wano
+ * A short name the story says at another pair than the record's gate. It can
+ * say it before: "Whitebeard" from 94/157, Edward Newgate met at 151/234
+ * (#2250). Or it can tell only later who bears it, as with a disguise, a real
+ * name or a family: "Joker" from 592/666, Donquixote Doflamingo met at
+ * 151/233 (#2286). Text may say it from the first pair where both media do,
+ * whatever `source` or name facts the record has; a medium that never says it
+ * takes the number past its end. It can name an arc or a place too, "Wano" for the Wano
  * Country Saga. It is searched whole, each form in its own language.
  */
 export interface GatedName {

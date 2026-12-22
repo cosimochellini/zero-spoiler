@@ -350,6 +350,16 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1118,
       revealedAtChapter: 1084,
       name: { it: 'Nefertari Lili', en: 'Nefertari Lili' },
+      // The initial her family hid.
+      shortNames: {
+        add: [
+          {
+            episode: 1119,
+            chapter: 1085,
+            name: { it: 'Nefertari D.', en: 'Nefertari D.' },
+          },
+        ],
+      },
       summary: {
         it: 'Una regina di Alabasta di ottocento anni fa, tra i venti sovrani che fondarono il Governo Mondiale, partita per tornare a casa e mai arrivata.',
         en: 'A queen of Alabasta eight hundred years ago, one of the twenty monarchs who founded the World Government, who set off for home and never arrived.',
