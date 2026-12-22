@@ -56,6 +56,16 @@ const SUMMIT_WAR_CREW_ON_WHITEBEARD = {
   note: 'Chapter 576 and episode 485 (Chapter_576, Episode_485): Whitebeard nearly kills Teach, the crew attacks him with pistols and blades, he dies standing (his deceased step, 485/576); Burgess, Devon, Pizarro, Laffitte and Shiryu are in Episode_485’s cast (Burgess page Qref chap=576 ep=485; Devon page Qref chap=576 ep=484 ep2=485; Pizarro page Qref chap=576 ep=485). Filed at chapter 577, a chapter late, because Devon’s and Pizarro’s records open there. Added after the independent verifier (#2131). Laffitte’s and Shiryu’s own 485/576 stories tell their side of the same attack under other titles. A shared story (#1999) filed under Jesus Burgess, Catarina Devon and Avalo Pizarro, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_577',
 }
 
+export const LAW_CARRIED_TO_THE_PALACE = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_730',
+  note: 'Chapter 730 and episode 662 (Chapter_730, Episode_662): Doflamingo blames Law for the false news, tells Luffy that Law was his subordinate, Fujitora blocks Zoro, and the two take Law towards the palace. Captured step at the same pair; he is shown chained to the heart seat only at 666/734 (#2315).',
+}
+
+export const LAW_THROWN_OUT_OF_THE_PALACE = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_745',
+  note: 'Chapter 745 and episode 680 (Chapter_745, Episode_680): Pica throws Luffy, Law and the others out, Luffy’s balloon breaks the fall, the strings close the island, and Law explains the plan. The try at the handcuffs is chapter 744 and episode 679; it goes differently on television, so the text only says that it fails. The handcuffs come off at 696/757. Alive step at the same pair (#2315).',
+}
+
 export const NAMI_TAKEN_BY_ABSALOM = {
   source: 'https://onepiece.fandom.com/wiki/Chapter_457',
   note: 'Chapter 457 and episode 351 (Chapter_457, Episode_351): Moria puts Luffy’s shadow in the giant, the three are found out and run, Absalom burns Usopp and Chopper and disappears with Nami before Usopp’s attack. The giant stays unnamed: his record opens at 358/472. Captured step at the same pair (#2294).',
