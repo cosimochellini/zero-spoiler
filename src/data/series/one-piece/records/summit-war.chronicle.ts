@@ -1,5 +1,6 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+import { PRISONER_LIBRARY } from './east-blue.chronicle'
 import { A_TOUCH_FROM_DEVON } from './egghead.chronicle'
 import { KILLED_FOR_HIS_POWER } from './thriller-bark.chronicle'
 import { FOR_A_BOUNTY } from './water-seven.chronicle'
@@ -314,19 +315,7 @@ export const summitWarChronicles = {
         },
       },
     },
-    {
-      episode: 819,
-      value: {
-        title: {
-          it: 'La biblioteca dei prigionieri',
-          en: 'The Prisoner Library',
-        },
-        body: {
-          it: 'Nella biblioteca dei prigionieri di Whole Cake Island, [[monkey-d-luffy|Rufy]] si sta strappando le braccia pur di liberarsi, mentre un carceriere minaccia di sparare a [[nami|Nami]] ogni cinque secondi se non rivela il nascondiglio di una fuggitiva. Jinbe entra senza permesso — non dovrebbe nemmeno trovarsi nel Castello — si scusa e abbatte il carceriere con un solo colpo. Poi dà fuoco al libro che li tiene prigionieri, liberandoli entrambi. Spiega che i Pirati del Sole sono sudditi di [[charlotte-linlin|Big Mom]] e che, da questo momento, è in aperta ribellione: dice loro di nascondersi, prima di correre lui stesso ad avvisare Sanji.',
-          en: 'In the Prisoner Library on Whole Cake Island, [[monkey-d-luffy|Luffy]] is tearing at his own arms to break free, while a guard threatens to shoot [[nami|Nami]] every five seconds unless she gives away a fugitive’s hiding place. Jinbe walks in uninvited — he has no business being inside the Chateau at all — apologises, and drops the guard with a single blow. He then sets fire to the book holding them prisoner, freeing them both. He explains that the Sun Pirates answer to [[charlotte-linlin|Big Mom]] and that, as of this moment, he is in open rebellion: he tells them to hide, then runs off himself to warn Sanji.',
-        },
-      },
-    },
+    PRISONER_LIBRARY,
     {
       episode: 876,
       value: {
