@@ -2398,11 +2398,11 @@ export const waterSevenRedrawn: Redrawings = {
       ],
     },
     // His hat on the books of Ohara he took to Elbaph, a second, smaller
-    // stack beside them; the hat takes the accent the raft had. Robin is
-    // going to see him there, at 1155 (ch. 1124).
+    // stack beside them; the hat takes the accent the raft had. Robin
+    // learns that he saved them, at 1097 (ch. 1066).
     {
-      episode: 1155,
-      chapter: 1124,
+      episode: 1097,
+      chapter: 1066,
       value: [
         ...moved(OHARA_BOOKS, 'translate(4 -6)'),
         ...moved(

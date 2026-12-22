@@ -4,6 +4,7 @@ import { waterSeven } from '~/data/series/one-piece/records/water-seven'
 import { gateCases, opened, recordIds } from '~/test/gates'
 import { ONE_PIECE_LOADED } from '~/test/series'
 
+import { drawingsFor } from './pages.server'
 import { readerFor } from './reader.server'
 
 const { archive } = ONE_PIECE_LOADED
@@ -71,6 +72,31 @@ describe('the Water Seven saga', () => {
     ({ id, before, reached, locale }) => {
       expect(opened(id, readerFor(archive, before, locale))).toBe(false)
       expect(opened(id, readerFor(archive, reached, locale))).toBe(true)
+    },
+  )
+
+  it.each([
+    { mode: 'episode', frozen: 278, before: 1096, books: 1097 },
+    { mode: 'chapter', frozen: 397, before: 1065, books: 1066 },
+  ] as const)(
+    'draws Saul in the ice until $mode $books puts his hat on Ohara’s books',
+    ({ before, books, frozen, mode }) => {
+      const [first, ice, last, saved] = [frozen - 1, frozen, before, books].map(
+        (at) => {
+          const bookmark =
+            mode === 'episode' ? { mode, episode: at } : { mode, chapter: at }
+          return drawingsFor(
+            ['jaguar-d-saul'],
+            readerFor(archive, bookmark, 'en'),
+          )['jaguar-d-saul']
+        },
+      )
+
+      expect(ice).toBeDefined()
+      expect(ice).not.toStrictEqual(first)
+      expect(last).toStrictEqual(ice)
+      expect(saved).toBeDefined()
+      expect(saved).not.toStrictEqual(ice)
     },
   )
 })

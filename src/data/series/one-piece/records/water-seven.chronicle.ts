@@ -1,5 +1,7 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+import { THE_BOOKS_OF_OHARA } from './alabasta.chronicle'
+
 /*
  * Stories several Water Seven leads share (#2132): one scene, filed under each
  * of its owners with the same title and body (#1999), so the owners stay
@@ -1856,6 +1858,7 @@ export const waterSevenChronicles = {
         },
       },
     },
+    THE_BOOKS_OF_OHARA,
     {
       episode: 1165,
       chapter: 1135,

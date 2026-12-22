@@ -377,6 +377,22 @@ describe('the facts a bookmark reaches', () => {
       ],
     },
     {
+      // Frozen at Ohara (ch. 397); Robin learns he lived (ch. 1066).
+      id: 'jaguar-d-saul',
+      episodes: [
+        [277, 'alive'],
+        [278, 'presumed-dead'],
+        [1096, 'presumed-dead'],
+        [1097, 'alive'],
+      ],
+      chapters: [
+        [396, 'alive'],
+        [397, 'presumed-dead'],
+        [1065, 'presumed-dead'],
+        [1066, 'alive'],
+      ],
+    },
+    {
       id: 'jean-bart',
       episodes: [
         [1114, 'alive'],

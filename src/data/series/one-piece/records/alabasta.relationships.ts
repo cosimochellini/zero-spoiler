@@ -1353,7 +1353,7 @@ const retained = {
     type: { en: 'Childhood friend', it: 'Amico d’infanzia' },
     summary: {
       en: 'Saul befriends Robin on Ohara and teaches her to laugh through hardship.',
-      it: 'Saul fa amicizia con Robin a Ohara e le insegna a ridere nelle difficoltà.',
+      it: 'Sauro fa amicizia con Robin a Ohara e le insegna a ridere nelle difficoltà.',
     },
   },
   robinOlvia: {
@@ -1369,7 +1369,7 @@ const retained = {
     type: { en: 'Friend who protects her', it: 'Amico che la protegge' },
     summary: {
       en: 'Saul protects Robin during the destruction of Ohara before Kuzan freezes him.',
-      it: 'Saul protegge Robin durante la distruzione di Ohara prima che Kuzan lo congeli.',
+      it: 'Sauro protegge Robin durante la distruzione di Ohara prima che Kuzan lo congeli.',
     },
   },
   robinOlviaLate: {
@@ -1415,7 +1415,7 @@ const retained = {
     },
     summary: {
       en: 'Robin learns that Saul survived Ohara and helped preserve its books.',
-      it: 'Robin scopre che Saul è sopravvissuto a Ohara e ha contribuito a salvarne i libri.',
+      it: 'Robin scopre che Sauro è sopravvissuto a Ohara e ha contribuito a salvarne i libri.',
     },
   },
   robinSaulReunion: {
@@ -1423,7 +1423,7 @@ const retained = {
     type: { en: 'Reunited friend', it: 'Amico ritrovato' },
     summary: {
       en: 'Robin reunites with Saul on Elbaf after twenty-two years.',
-      it: 'Robin ritrova Saul a Erbaf dopo ventidue anni.',
+      it: 'Robin ritrova Sauro a Erbaf dopo ventidue anni.',
     },
   },
   dorryControlledPair: {

@@ -1081,7 +1081,7 @@ export const CHRONICLE_SOURCES = {
     },
     1097: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1097',
-      note: 'Episode 1097 and Chapter 1066 place the recovery and Robin’s identification here. Shaka answers her indirectly in the manga, so the prose follows Robin’s inference. https://onepiece.fandom.com/wiki/Chapter_1066',
+      note: 'Episode 1097 and Chapter 1066 place the recovery and Robin’s identification here. Shared by Robin and Saul (#1999). Shaka answers her indirectly in the manga and confirms the name in the anime, so the prose follows Robin’s inference. The leader’s bandages and his hiding, explicit in Chapter_1066 only, are left out. https://onepiece.fandom.com/wiki/Chapter_1066',
     },
     1148: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1148',
@@ -7639,6 +7639,10 @@ export const CHRONICLE_SOURCES = {
     '278:397': {
       source: 'https://onepiece.fandom.com/wiki/Episode_278',
       note: 'Chapters 395–397 and episodes 277–278 (Saul’s page cites 396 with 277 and 397 with 278): the promise to Olvia, the thrown ship, Spandine, Kuzan, the exploding ship, frozen, “friends at sea”. https://onepiece.fandom.com/wiki/Chapter_397',
+    },
+    '1097:1066': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1097',
+      note: 'The pair of his alive step. Episode 1097 and Chapter 1066 place the recovery and Robin’s identification here. Shared by Robin and Saul (#1999). Shaka answers her indirectly in the manga and confirms the name in the anime, so the prose follows Robin’s inference. The leader’s bandages and his hiding, explicit in Chapter_1066 only, are left out. https://onepiece.fandom.com/wiki/Chapter_1066',
     },
     '1165:1135': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1165',

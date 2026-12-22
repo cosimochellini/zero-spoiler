@@ -1,4 +1,20 @@
-import type { Story, Timeline } from '~/data/types'
+import type { Dated, Story, Timeline } from '~/data/types'
+
+/**
+ * Shaka tells Robin who saved Ohara’s books: Robin, Saul (#1999). Neither is
+ * linked, as a story never links its own page.
+ */
+export const THE_BOOKS_OF_OHARA = {
+  episode: 1097,
+  chapter: 1066,
+  value: {
+    title: { it: 'I libri di Ohara', en: 'The books of Ohara' },
+    body: {
+      it: '[[shaka|Shaka]] racconta a Robin che dopo la distruzione di Ohara un gruppo di giganti recuperò dal lago i libri degli studiosi e li portò a Erbaf, dove più tardi il dottor [[vegapunk|Vegapunk]] andò a leggerli. Robin capisce che a guidare i giganti era Sauro, che da bambina la aiutò a fuggire dal Buster Call, e che è sopravvissuto a Ohara.',
+      en: '[[shaka|Shaka]] tells Robin that after the destruction of Ohara a group of giants recovered the scholars’ books from the lake and took them to Elbaph, where Dr. [[vegapunk|Vegapunk]] later went to read them. Robin understands that the one who led the giants is Saul, who helped her escape the Buster Call as a child, and that he survived Ohara.',
+    },
+  },
+} satisfies Dated<Story>
 
 /**
  * The dated stories for characters introduced in this saga. Each entry is
@@ -556,17 +572,7 @@ export const alabastaChronicles = {
         },
       },
     },
-    {
-      episode: 1097,
-      chapter: 1066,
-      value: {
-        title: { it: 'I libri di Ohara', en: 'The books of Ohara' },
-        body: {
-          it: '[[shaka|Shaka]] racconta a Robin che i giganti recuperano i libri dal lago di Ohara e li portano a Erbaf. Il dottor Vegapunk va a leggerli di persona. Quando sente che a guidare quei giganti è un uomo coperto di bende, Robin pensa a [[jaguar-d-saul|Sauro]], che l’ha aiutata a fuggire da bambina.',
-          en: '[[shaka|Shaka]] tells Robin that giants recover the books from Ohara’s lake and take them to Elbaph. Dr. Vegapunk goes there to read them himself. When she hears that a man covered in bandages leads the giants, Robin thinks of [[jaguar-d-saul|Saul]], who helped her escape as a child.',
-        },
-      },
-    },
+    THE_BOOKS_OF_OHARA,
     {
       episode: 1148,
       value: {

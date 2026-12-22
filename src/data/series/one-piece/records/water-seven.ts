@@ -1852,9 +1852,9 @@ export const waterSeven: OnePieceSaga = {
         { episode: 275, value: 'alive' },
         // Episode 278 adapts chapter 397: Kuzan freezes him.
         { episode: 278, chapter: 397, value: 'presumed-dead' },
-        // Episode 1155 adapts chapter 1124: at the feast Robin says she will
-        // see Saul once they reach Elbaph.
-        { episode: 1155, chapter: 1124, value: 'alive' },
+        // Episode 1097 adapts chapter 1066: from Shaka’s story Robin
+        // understands that Saul led the giants who saved Ohara’s books.
+        { episode: 1097, chapter: 1066, value: 'alive' },
       ],
       affiliation: [
         {
