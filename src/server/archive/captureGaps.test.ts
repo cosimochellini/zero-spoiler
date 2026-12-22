@@ -161,7 +161,14 @@ describe('the prisoners of Punk Hazard', () => {
 
   it.each([
     { owner: 'nami', held: [...CELL, ...BROTHERS] },
-    { owner: 'sanji', held: CELL },
+    {
+      owner: 'sanji',
+      held: [
+        ...CELL,
+        ['captured', 640, 712, 'both'],
+        ['alive', 641, 712, 'both'],
+      ],
+    },
     { owner: 'tony-tony-chopper', held: CELL },
     { owner: 'franky', held: [...CELL, ...CAGE] },
     { owner: 'monkey-d-luffy', held: CAGE },
@@ -275,6 +282,8 @@ describe('the stories that tell a capture', () => {
     { owner: 'nami', en: 'The wedding Lola interrupts', at: [366, 471] },
     { owner: 'nami', en: 'Taken in Franky’s body', at: [592, 666] },
     { owner: 'nami', en: 'Law in the way', at: [593, 667] },
+    { owner: 'sanji', en: 'The assassin', at: [640, 712] },
+    { owner: 'sanji', en: 'Violet’s memories', at: [641, 712] },
     // Violet hands over the map in chapter 713, episode 643: a chapter after
     // she frees him.
     { owner: 'viola', en: 'A map for Sanji', at: [643, 713] },
@@ -286,6 +295,7 @@ describe('the stories that tell a capture', () => {
     },
     { owner: 'brook', en: 'In Big Mom’s hands', at: [820, 853] },
     { owner: 'brook', en: 'Brook’s double', at: [823, 855] },
+    { owner: 'brook', en: 'A copy in his skull', at: [824, 855] },
     { owner: 'nami', en: 'Caught', at: [993, 985] },
     { owner: 'nami', en: 'Free again', at: [996, 987] },
   ])('opens $owner’s “$en” at $at.0/$at.1', ({ at, en, owner }) => {

@@ -63,7 +63,7 @@ export const NAMI_TAKEN_BY_ABSALOM = {
 
 export const NAMI_IN_SANJIS_ARMS = {
   source: 'https://onepiece.fandom.com/wiki/Chapter_464',
-  note: 'Chapter 464 and episode 359 (Chapter_464, Episode_359): Sanji shields Nami from an invisible Absalom, a blow from behind makes him put her down, and he kicks Absalom into the wall. The blow is a stab in the manga and a kick on television, so the text says neither. Sanji catches her at 358/463; the alive step waits for this pair (#2294).',
+  note: 'Chapter 464 and episode 359 (Chapter_464, Episode_359): Sanji shields Nami from an invisible Absalom, a blow from behind makes him put her down, and he kicks Absalom into the wall. The blow is a stab in the manga and a kick on television, so the texts say neither. Sanji catches her at 358/463; the alive step waits for this pair (#2294).',
 }
 
 export const NAMI_GONE_AGAIN = {
@@ -78,7 +78,7 @@ export const CHOPPER_IN_THE_MIRROR = {
 
 export const CHOPPER_OUT_OF_HIS_CHAINS = {
   source: 'https://onepiece.fandom.com/wiki/Episode_815',
-  note: 'Chapter 849 and episodes 814–815 (Chapter_849, Episode_814, Episode_815): the frog, the pot, Chopper small again and out of his chains, the Rumble Ball, Monster Point on the crocodile, the last man blinded by Carrot. Pinned to 849 and rewritten (#2294): the hours of running, being caught on purpose and the boiling of both had no page behind them.',
+  note: 'Chapter 849 and episodes 814–815 (Chapter_849, Episode_814, Episode_815): the frog, the pot, Chopper small again and out of his chains, the Rumble Ball, Monster Point on the crocodile, the last man blinded by Carrot. Pinned to 849 and rewritten (#2294): the length of the search, being caught on purpose and the boiling of both had no page behind them.',
 }
 
 export const BROOK_HELD_BY_BIG_MOM = {
@@ -88,7 +88,7 @@ export const BROOK_HELD_BY_BIG_MOM = {
 
 export const BROOK_OUT_OF_HER_ARMS = {
   source: 'https://onepiece.fandom.com/wiki/Chapter_855',
-  note: 'Chapter 855 and episode 823 (Chapter_855, Episode_823): the skeleton with seaweed, the three failed tries, Nami wakes him, he screams at the double, Big Mom throws Prometheus, Jinbe brings them back. The rubbings in his skull are episode 824 and stay out. Alive step at the same pair (#2294).',
+  note: 'Chapter 855 and episode 823 (Chapter_855, Episode_823): the skeleton with seaweed, the three failed tries, Nami wakes him, he screams at the double, Big Mom throws Prometheus, wounded in the fight (Prometheus page Qref chap=854 ep=822), Jinbe brings them back. The rubbings in his skull are episode 824 and stay out. Alive step at the same pair (#2294).',
 }
 
 export const DRESSROSA_PH_CAGE = {
@@ -119,6 +119,21 @@ export const PUNK_HAZARD_LAW_IN_THE_WAY = {
 export const PUNK_HAZARD_OUT_OF_THE_CAGE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_603',
   note: 'Chapter 677 and episode 603 (Chapter_677, Episode_603): the burning ship, the ordinary chains, the bodies given back, the condition put to Smoker. How Luffy gets out differs and is left out. Alive step at the same pair for all six (#2294).',
+}
+
+export const DRESSROSA_THE_ASSASSIN = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_640',
+  note: 'Threshold entry. Chapter 712 and episode 640 (Viola page n:c712; Episode_640 Short and Long Summary): Sanji beaten and cuffed, Violet as an assassin of the family who knew who he was, the mind reading, the alliance, the fantasies, the scream, “I never doubt a woman’s tears”, Violet touched. Her name in both media here is Violet; Viola, Riku’s daughter, is told at 660/728, so this story says Violet.',
+}
+
+export const DRESSROSA_VIOLETS_MEMORIES = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_641',
+  note: 'Chapter 712 and episode 641 (Chapter_712, Episode_641): the men decide to kill Sanji, Violet defeats them, thanks him, he invites her aboard, she speaks of the trap and shows him her memories. What the memories show is episode 642 and stays out. Alive step at the same pair (#2294).',
+}
+
+export const BROOK_RUBBINGS = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_824',
+  note: 'Chapter 855 and episode 824 (Chapter_855, Episode_824): back among the others, Brook takes the rubbings out of his skull. Moved from 827; the capture is told at 820/853 (#2294).',
 }
 
 export const CHRONICLE_SOURCES_2 = {

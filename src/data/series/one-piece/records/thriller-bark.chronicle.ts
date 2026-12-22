@@ -147,18 +147,19 @@ export const thrillerBarkChronicles = {
       value: {
         title: { it: 'Il sosia di Brook', en: 'Brook’s double' },
         body: {
-          it: 'Da uno specchio [[nami|Nami]], [[tony-tony-chopper|Chopper]], [[carrot|Carrot]], [[pedro|Pedro]] e [[jinbe|Jinbe]] vedono Brook tra le braccia di [[charlotte-linlin|Big Mom]], che dorme. Per sostituirlo preparano un sosia: uno scheletro della sala delle esecuzioni, con delle alghe al posto dei capelli. Chopper, Carrot e Pedro ci provano uno dopo l’altro, e ognuno deve tornare indietro di corsa. Poi Nami raggiunge Brook e lo sveglia. Lui vede il sosia e urla, Big Mom scaglia contro di loro [[prometheus|Prometheus]], e Jinbe riporta tutti e due nel Mirro-World appena in tempo.',
-          en: 'Through a mirror [[nami|Nami]], [[tony-tony-chopper|Chopper]], [[carrot|Carrot]], [[pedro|Pedro]] and [[jinbe|Jinbe]] see Brook in the arms of [[charlotte-linlin|Big Mom]], who is asleep. They make a double to take his place: a skeleton from the execution room, with seaweed for hair. Chopper, Carrot and Pedro try one after another, and each has to run back. Then Nami reaches Brook and wakes him. He sees the double and screams, Big Mom hurls [[prometheus|Prometheus]] at them, and Jinbe gets them both back into the Mirro-World just in time.',
+          it: 'Da uno specchio [[nami|Nami]], [[tony-tony-chopper|Chopper]], [[carrot|Carrot]], [[pedro|Pedro]] e [[jinbe|Jinbe]] vedono Brook tra le braccia di [[charlotte-linlin|Big Mom]], che dorme. Per sostituirlo preparano un sosia: uno scheletro della sala delle esecuzioni, con delle alghe al posto dei capelli. Chopper, Carrot e Pedro ci provano uno dopo l’altro, e ognuno deve tornare indietro di corsa. Poi Nami raggiunge Brook e lo sveglia. Lui vede il sosia e urla, Big Mom scaglia contro di loro [[prometheus|Prometheus]], il sole che lui era riuscito a ferire, e Jinbe riporta tutti e due nel Mirro-World appena in tempo.',
+          en: 'Through a mirror [[nami|Nami]], [[tony-tony-chopper|Chopper]], [[carrot|Carrot]], [[pedro|Pedro]] and [[jinbe|Jinbe]] see Brook in the arms of [[charlotte-linlin|Big Mom]], who is asleep. They make a double to take his place: a skeleton from the execution room, with seaweed for hair. Chopper, Carrot and Pedro try one after another, and each has to run back. Then Nami reaches Brook and wakes him. He sees the double and screams, Big Mom hurls [[prometheus|Prometheus]], the sun he managed to wound, at them, and Jinbe gets them both back into the Mirro-World just in time.',
         },
       },
     },
     {
-      episode: 827,
+      episode: 824,
+      chapter: 855,
       value: {
         title: { it: 'Una copia nel cranio', en: 'A copy in his skull' },
         body: {
-          it: 'Nel castello di Whole Cake Island Brook affronta una forza che non può battere: [[charlotte-linlin|Big Mom]] lo sopraffà, lo perquisisce e, non trovando nulla, decide di tenerlo come animale da compagnia. Lui sopporta, e resta galante. Il vero scopo era un altro: entrare nella stanza del Road Poneglyph e copiarne il testo per [[monkey-d-luffy|Rufy]]. Quando la ciurma si ricompone, Brook tira fuori dal cranio i fogli che nessuno aveva trovato. Per una volta, il musicista ha battuto un’Imperatrice in casa sua.',
-          en: 'In Whole Cake Island’s castle Brook faces a force he cannot beat: [[charlotte-linlin|Big Mom]] overpowers him, searches him and, finding nothing, decides to keep him as her pet. He endures it, and stays gallant. His real purpose was different: enter the Road Poneglyph room and copy its text for [[monkey-d-luffy|Luffy]]. When the crew comes back together, Brook pulls out of his skull the rubbings nobody had found. For once, the musician has beaten an Emperor in her own house.',
+          it: 'Brook era entrato nella stanza del Road Poneglyph per copiarne il testo per [[monkey-d-luffy|Rufy]], e [[charlotte-linlin|Big Mom]] lo aveva perquisito senza trovare nulla. Quando la ciurma si ricompone, Brook tira fuori dal cranio i fogli che nessuno aveva trovato. Per una volta, il musicista ha battuto un’Imperatrice in casa sua.',
+          en: 'Brook entered the Road Poneglyph room to copy its text for [[monkey-d-luffy|Luffy]], and [[charlotte-linlin|Big Mom]] searched him and found nothing. When the crew comes back together, Brook pulls out of his skull the rubbings nobody had found. For once, the musician has beaten an Emperor in her own house.',
         },
       },
     },

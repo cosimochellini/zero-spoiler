@@ -433,8 +433,8 @@ export const summitWarChronicles = {
           en: 'The Punk Hazard alliance',
         },
         body: {
-          it: 'Sull’isola tossica di Punk Hazard il capitano dal cappello a macchie tende la mano a [[monkey-d-luffy|Rufy]]: un’alleanza fra due ciurme, contro un nemico comune. Gli altri Cappello di Paglia storcono il naso, ma lui avverte subito le regole: una volta iniziato, non si torna indietro, e il primo bersaglio è [[caesar-clown|Caesar Clown]], che tiene un’intera fabbrica di gas velenoso. Scambia i corpi di [[nami|Nami]], [[franky|Franky]] e [[tony-tony-chopper|Chopper]] con la propria abilità, solo per dimostrare fin dove può arrivare.',
-          en: 'On the toxic island of Punk Hazard the captain in the spotted hat offers his hand to [[monkey-d-luffy|Luffy]]: an alliance between two crews, against a common enemy. The rest of the Straw Hats are unconvinced, but he lays out the rule at once: once it starts, there is no turning back, and the first target is [[caesar-clown|Caesar Clown]], who keeps a whole factory of poison gas. He swaps the bodies of [[nami|Nami]], [[franky|Franky]] and [[tony-tony-chopper|Chopper]] with his own ability, just to show how far his reach goes.',
+          it: 'Sull’isola tossica di Punk Hazard il capitano dal cappello a macchie tende la mano a [[monkey-d-luffy|Rufy]]: un’alleanza fra due ciurme, contro un nemico comune. Gli altri Cappello di Paglia storcono il naso, ma lui avverte subito le regole: una volta iniziato, non si torna indietro, e il primo bersaglio è [[caesar-clown|Caesar Clown]], da rapire.',
+          en: 'On the toxic island of Punk Hazard the captain in the spotted hat offers his hand to [[monkey-d-luffy|Luffy]]: an alliance between two crews, against a common enemy. The rest of the Straw Hats are unconvinced, but he lays out the rule at once: once it starts, there is no turning back, and the first target is [[caesar-clown|Caesar Clown]], whom they are to kidnap.',
         },
       },
     },

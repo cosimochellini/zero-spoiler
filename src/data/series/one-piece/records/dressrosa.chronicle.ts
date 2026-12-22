@@ -8,6 +8,7 @@ import {
   PH_CAGE,
   SNOW_WOMAN,
   STONE_GIANT,
+  THE_ASSASSIN,
   TOYS_HUMAN,
 } from './east-blue.chronicle'
 import { CHEST_SMILE, THE_DIE } from './summit-war.chronicle'
@@ -2004,17 +2005,7 @@ export const dressrosaChronicles = {
     },
   ],
   'viola': [
-    {
-      episode: 640,
-      chapter: 712,
-      value: {
-        title: { it: 'L’assassina', en: 'The assassin' },
-        body: {
-          it: 'In un magazzino Violet tiene [[sanji|Sanji]] in manette, pestato e sanguinante, e ride della sua debolezza per le donne: è un’assassina della famiglia di [[donquixote-doflamingo|Do Flamingo]] e sapeva fin dall’inizio chi fosse. Con lo sguardo gli entra nella mente e scopre che i Pirati di Cappello di Paglia si sono alleati con [[trafalgar-law|Law]]. Cercando il loro piano trova solo le sue fantasie, e grida disgustata. Sanji le dice che stava pensando a lei: quando gli ha chiesto di uccidere un uomo per lei, le sue lacrime erano vere, e lui non dubita mai delle lacrime di una donna. Violet ne resta colpita.',
-          en: 'In a warehouse Violet has [[sanji|Sanji]] in handcuffs, beaten and bloody, and laughs at his weakness for women: she is an assassin of [[donquixote-doflamingo|Doflamingo]]’s family and knew who he was all along. With her eyes she looks into his mind and learns that the Straw Hats have allied with [[trafalgar-law|Law]]. Searching for their plan, she finds only his fantasies, and screams in disgust. Sanji tells her he was thinking of her: when she asked him to kill a man for her, her tears were real, and he never doubts a woman’s tears. Violet is shaken.',
-        },
-      },
-    },
+    THE_ASSASSIN,
     {
       episode: 643,
       chapter: 713,

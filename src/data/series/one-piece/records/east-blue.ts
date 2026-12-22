@@ -2224,6 +2224,10 @@ export const eastBlue: OnePieceSaga = {
         { episode: 580, chapter: 656, value: 'captured' },
         // Episode 582 adapts chapter 657: Franky blasts a way out of the cell.
         { episode: 582, chapter: 657, value: 'alive' },
+        // Episode 640 adapts chapter 712: Violet has him in cuffs. She turns
+        // on her own men in the same chapter, in episode 641 (#2294).
+        { episode: 640, chapter: 712, value: 'captured' },
+        { episode: 641, chapter: 712, value: 'alive' },
         // Episode 842 adapts chapter 871: Galette binds him, Reiju and Luffy
         // on the roof of the chateau (#1554, #2256).
         { episode: 842, chapter: 871, value: 'captured' },

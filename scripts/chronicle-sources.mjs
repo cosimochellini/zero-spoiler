@@ -1,10 +1,13 @@
 import {
   BROOK_HELD_BY_BIG_MOM,
   BROOK_OUT_OF_HER_ARMS,
+  BROOK_RUBBINGS,
   CHOPPER_IN_THE_MIRROR,
   CHOPPER_OUT_OF_HIS_CHAINS,
   DRESSROSA_PH_CAGE,
+  DRESSROSA_THE_ASSASSIN,
   DRESSROSA_THE_DIE,
+  DRESSROSA_VIOLETS_MEMORIES,
   EGGHEAD_A_TOUCH_FROM_DEVON,
   NAMI_GONE_AGAIN,
   NAMI_IN_SANJIS_ARMS,
@@ -964,6 +967,8 @@ export const CHRONICLE_SOURCES = {
     },
     580: PUNK_HAZARD_OFF_THE_SUNNY,
     582: PUNK_HAZARD_OUT_OF_THE_CELL,
+    640: DRESSROSA_THE_ASSASSIN,
+    641: DRESSROSA_VIOLETS_MEMORIES,
     655: {
       source: 'https://onepiece.fandom.com/wiki/Episode_655',
       note: "Both halves are inside 655: Sanji pinned by the strings with Overheat winding up, and Law's log-Shambles swap from the shore. Second pass: none of Sanji's kicks connect — the admission is about a blocked one — and the log takes Law's own place, not Sanji's; both corrected.",
@@ -1292,10 +1297,7 @@ export const CHRONICLE_SOURCES = {
     },
     820: BROOK_HELD_BY_BIG_MOM,
     823: BROOK_OUT_OF_HER_ARMS,
-    827: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_827',
-      note: 'Second pass: moved from 869. Big Mom overpowers him and keeps him as a pet (eps 818–820); he pulls the rubbings out of his skull in 827.',
-    },
+    824: BROOK_RUBBINGS,
     834: {
       source: 'https://onepiece.fandom.com/wiki/Episode_834',
       note: 'Brook in disguise smashes the portrait to trigger a private panic in Big Mom, then unmasks to turn that panic into a public rampage — an entirely separate beat from ep 827, no overlap. The portrait’s subject is left unnamed since `carmel` is not filed until episode 836.',
@@ -1379,7 +1381,7 @@ export const CHRONICLE_SOURCES = {
     },
     594: {
       source: 'https://onepiece.fandom.com/wiki/Episode_594',
-      note: 'Alliance formed on Punk Hazard, Caesar Clown named as first target — exact match, no change from the issue’s candidate.',
+      note: 'Chapter_668, Episode_594: the alliance, the last chance to withdraw, Caesar to be kidnapped. Law puts bodies back here; the swap is 586, so that line is cut (#2294).',
     },
     599: DRESSROSA_PH_CAGE,
     603: PUNK_HAZARD_OUT_OF_THE_CAGE,
@@ -7152,10 +7154,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_732',
       note: 'Chapter 789 and episode 732 (Viola page n:c789; Episode_732: bound in Doflamingo’s strings, Viola tells Rebecca to close her eyes and pretend it is a bad dream; Law swaps her with Luffy, who takes the blade on his forehead). This is the pair of her alive status step, after her captured step at 731/789 (owner ruling #1554, #2135 verifier). That she would hold no grudge is episode only and is left out.',
     },
-    '640:712': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_640',
-      note: 'Threshold entry. Chapter 712 and episode 640 (Viola page n:c712; Episode_640 Short and Long Summary): Sanji beaten and cuffed, Violet as an assassin of the family who knew who he was, the mind reading, the alliance, the fantasies, the scream, “I never doubt a woman’s tears”, Violet touched. Her name in both media here is Violet; Viola, Riku’s daughter, is told at 660/728, so this story says Violet.',
-    },
+    '640:712': DRESSROSA_THE_ASSASSIN,
     '643:713': {
       source: 'https://onepiece.fandom.com/wiki/Episode_643',
       note: 'Chapters 712–713 and episodes 641–643 (Viola page Qref c712 p7-12 ep=641, c713 p15-16 ep=643; Episode_641–643): she knocks out her men, frees and thanks Sanji, the trap, her memories (Doflamingo never quit), the map to the toy house, “my superiors already know”, the western shore, “hopeless” (the chapter says a romantic fool), and she runs. Still Violet.',

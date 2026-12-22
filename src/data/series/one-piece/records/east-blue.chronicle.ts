@@ -33,8 +33,8 @@ export const OUT_OF_THE_CELL = {
   value: {
     title: { it: 'Una testa nella cella', en: 'A head in the cell' },
     body: {
-      it: 'Nami, Sanji, Chopper e Franky si risvegliano chiusi in una cella. In un angolo c’è la testa di un uomo tagliata a pezzi, viva e in grado di parlare, e loro la ricompongono come possono. La testa non sopporta i pirati. Franky apre un buco con il suo Radical Beam. Sanji ha capito che l’uomo è un samurai del Paese di Wa, e la testa viene con loro. In fuga, Sanji sfonda una porta a calci, e si ritrovano in una stanza piena di bambini giganteschi.',
-      en: 'Nami, Sanji, Chopper and Franky wake up locked in a cell. In a corner there is a man’s head cut into pieces, alive and able to talk, and they put it back together as best they can. The head cannot stand pirates. Franky blasts a way out with his Radical Beam. Sanji has worked out that the man is a samurai from the Wano Country, and the head comes with them. On the run, Sanji kicks a door down, and they find themselves in a room full of gigantic children.',
+      it: 'Nami, Sanji, Chopper e Franky si risvegliano chiusi in una cella. In un angolo c’è la testa di un uomo tagliata a pezzi, viva e in grado di parlare, e loro la ricompongono come possono. La testa non sopporta i pirati. Franky apre un buco con il suo Radical Beam. Sanji ha capito che l’uomo è un samurai del Paese di Wano, e la testa viene con loro. In fuga, Sanji sfonda una porta a calci, e si ritrovano in una stanza piena di bambini giganteschi.',
+      en: 'Nami, Sanji, Chopper and Franky wake up locked in a cell. In a corner there is a man’s head cut into pieces, alive and able to talk, and they put it back together as best they can. The head cannot stand pirates. Franky blasts a way out with his Radical Beam. Sanji has worked out that the man is a samurai from Wano Country, and the head comes with them. On the run, Sanji kicks a door down, and they find themselves in a room full of gigantic children.',
     },
   },
 } satisfies Dated<Story>
@@ -51,6 +51,19 @@ export const PH_CAGE = {
     body: {
       it: 'Caesar Clown riporta al laboratorio i bambini fuggiti attirandoli con un sacco di caramelle, mentre i suoi prigionieri stanno in gabbia, in catene: Rufy, Robin, Franky, Law, Smoker e Tashigi. Fuori dalle sbarre ci sono Monet e Vergo, il viceammiraglio che comanda la base G-5. Smoker grida che i Marine chiusi fuori moriranno; a Vergo non importa, e dice a Smoker e Tashigi che, ora che sanno chi è, moriranno qui. Law spiega: Vergo lavora per un mediatore della malavita chiamato Joker, come un tempo Law stesso, e Joker è il capo che ha mandato Monet a sorvegliare Caesar e l’uomo per cui Caesar lavora: il suo vero nome è [[donquixote-doflamingo|Donquijote Do Flamingo]].',
       en: 'Caesar Clown lures the runaway children back to the laboratory with a sack of candy, while his prisoners sit in a cage, in chains: Luffy, Robin, Franky, Law, Smoker and Tashigi. Outside the bars stand Monet and Vergo, the vice admiral who commands the G-5 base. Smoker shouts that the Marines shut outside will die; Vergo does not care, and tells Smoker and Tashigi that, now they know who he is, they will die here. Law explains: Vergo works for an underworld broker called Joker, as Law once did himself, and Joker, the boss who sent Monet to watch Caesar and the man Caesar answers to, is really [[donquixote-doflamingo|Donquixote Doflamingo]].',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Violet holds Sanji in the warehouse: Sanji, Viola. */
+export const THE_ASSASSIN = {
+  episode: 640,
+  chapter: 712,
+  value: {
+    title: { it: 'L’assassina', en: 'The assassin' },
+    body: {
+      it: 'In un magazzino Violet tiene Sanji in manette, pestato e sanguinante, e ride della sua debolezza per le donne: è un’assassina della famiglia di [[donquixote-doflamingo|Do Flamingo]] e sapeva fin dall’inizio chi fosse. Con lo sguardo gli entra nella mente e scopre che i Pirati di Cappello di Paglia si sono alleati con [[trafalgar-law|Law]]. Cercando il loro piano trova solo le sue fantasie, e grida disgustata. Sanji le dice che stava pensando a lei: quando gli ha chiesto di uccidere un uomo per lei, le sue lacrime erano vere, e lui non dubita mai delle lacrime di una donna. Violet ne resta colpita.',
+      en: 'In a warehouse Violet has Sanji in handcuffs, beaten and bloody, and laughs at his weakness for women: she is an assassin of [[donquixote-doflamingo|Doflamingo]]’s family and knew who he was all along. With her eyes she looks into his mind and learns that the Straw Hats have allied with [[trafalgar-law|Law]]. Searching for their plan, she finds only his fantasies, and screams in disgust. Sanji tells her he was thinking of her: when she asked him to kill a man for her, her tears were real, and he never doubts a woman’s tears. Violet is shaken.',
     },
   },
 } satisfies Dated<Story>
@@ -1693,8 +1706,8 @@ export const eastBlueChronicles = {
           en: 'The fruit Sanji always wanted',
         },
         body: {
-          it: 'Sanji irrompe alle nozze forzate di [[absalom|Absalom]] e [[nami|Nami]] deciso a riportarla indietro, e i due si scambiano complimenti sulla bellezza della sposa prima che lui lo travolga di calci accusandolo di avergli rubato un sogno: diventare invisibile per spiare le donne senza farsi scoprire, lo stesso potere che il frutto del diavolo di Absalom gli dà già. Absalom lo deride chiamandolo pervertito proprio mentre lo accusa della stessa cosa, poi torna invisibile e lo pugnala alla schiena mentre lui protegge Nami tra le braccia. Sanji lo atterra comunque a calci, sceglie di lasciar perdere quel sogno per sempre, e resta a proteggere Nami.',
-          en: 'Sanji bursts into [[absalom|Absalom]] and [[nami|Nami]]’s forced wedding determined to bring her back, and the two men trade compliments on the bride’s beauty before he overwhelms Absalom with kicks, accusing him of stealing a dream from him: turning invisible to spy on women without being caught, the very power Absalom’s own Devil Fruit already gives him. Absalom calls him a pervert for that while doing the same thing himself, then turns invisible again and stabs him in the back while Sanji is holding Nami in his arms. Sanji still kicks him down, chooses to let that dream go for good, and stays to protect Nami.',
+          it: 'Sanji irrompe alle nozze forzate di [[absalom|Absalom]] e [[nami|Nami]] deciso a riportarla indietro, e i due si scambiano complimenti sulla bellezza della sposa prima che lui lo travolga di calci accusandolo di avergli rubato un sogno: diventare invisibile per spiare le donne senza farsi scoprire, lo stesso potere che il frutto del diavolo di Absalom gli dà già. Absalom lo deride chiamandolo pervertito proprio mentre lo accusa della stessa cosa, poi torna invisibile e lo colpisce alle spalle mentre lui protegge Nami tra le braccia. Sanji lo atterra comunque a calci, sceglie di lasciar perdere quel sogno per sempre, e resta a proteggere Nami.',
+          en: 'Sanji bursts into [[absalom|Absalom]] and [[nami|Nami]]’s forced wedding determined to bring her back, and the two men trade compliments on the bride’s beauty before he overwhelms Absalom with kicks, accusing him of stealing a dream from him: turning invisible to spy on women without being caught, the very power Absalom’s own Devil Fruit already gives him. Absalom calls him a pervert for that while doing the same thing himself, then turns invisible again and attacks him from behind while Sanji is holding Nami in his arms. Sanji still kicks him down, chooses to let that dream go for good, and stays to protect Nami.',
         },
       },
     },
@@ -1749,6 +1762,18 @@ export const eastBlueChronicles = {
     },
     OFF_THE_SUNNY,
     OUT_OF_THE_CELL,
+    THE_ASSASSIN,
+    {
+      episode: 641,
+      chapter: 712,
+      value: {
+        title: { it: 'I ricordi di Violet', en: 'Violet’s memories' },
+        body: {
+          it: 'Le parole di Sanji fanno arrabbiare gli uomini di [[donquixote-doflamingo|Do Flamingo]], che decidono di ucciderlo. A fermarli è [[viola|Violet]]: li mette al tappeto lei stessa, e lo ringrazia per aver creduto in una nemica. Sanji la invita a scappare con lui sulla nave della ciurma. Lei gli risponde che sono caduti in una trappola, e con il suo potere gli lascia vedere i suoi ricordi di quella mattina.',
+          en: 'Sanji’s words anger [[donquixote-doflamingo|Doflamingo]]’s men, and they decide to kill him. It is [[viola|Violet]] who stops them: she takes them down herself, and thanks him for believing in an enemy. Sanji invites her to escape with him on his crew’s ship. She answers that they have fallen into a trap, and with her power she lets him see her memories of that morning.',
+        },
+      },
+    },
     {
       episode: 655,
       value: {
@@ -2166,9 +2191,12 @@ export const eastBlueChronicles = {
       episode: 592,
       chapter: 666,
       value: {
-        title: { it: 'Presa al posto di Franky', en: 'Taken in Franky’s body' },
+        title: {
+          it: 'Presa nel corpo di Franky',
+          en: 'Taken in Franky’s body',
+        },
         body: {
-          it: 'Nami è ancora nel corpo di [[franky|Franky]], accanto ai bambini nel laboratorio in rovina, quando i fratelli [[rock-and-scotch|Rock e Scotch]] attaccano. Sparano a [[brownbeard|Barbamarrone]], che li credeva venuti ad aiutarlo. [[monkey-d-luffy|Rufy]] torna di corsa e li carica, ma i due svaniscono. [[tony-tony-chopper|Chopper]] gli grida che hanno preso Nami. È l’unica che dovevano riportare viva, per il laser che c’è in quel corpo.',
+          it: 'Nami è ancora nel corpo di [[franky|Franky]], accanto ai bambini nel laboratorio in rovina, quando i fratelli [[rock-and-scotch|Rock e Scotch]] attaccano. Sparano a [[brownbeard|Barbabruna]], che li credeva venuti ad aiutarlo. [[monkey-d-luffy|Rufy]] torna di corsa e li carica, ma i due svaniscono. [[tony-tony-chopper|Chopper]] gli dice che hanno preso Nami. È l’unica che dovevano riportare viva, per il laser che c’è in quel corpo.',
           en: 'Nami is still in [[franky|Franky]]’s body, beside the children in the ruined laboratory, when the brothers [[rock-and-scotch|Rock and Scotch]] attack. They shoot [[brownbeard|Brownbeard]], who thought they had come to help him. [[monkey-d-luffy|Luffy]] comes running back and charges them, but the two vanish. [[tony-tony-chopper|Chopper]] tells him they have taken Nami. She is the only one they were to bring back alive, for the laser in that body.',
         },
       },
@@ -2179,8 +2207,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Law sbarra la strada', en: 'Law in the way' },
         body: {
-          it: 'Prigioniera di [[rock-and-scotch|Rock e Scotch]] sulla montagna, Nami li sente lamentarsi del freddo e ribatte che si mettano dei vestiti. [[monkey-d-luffy|Rufy]] arriva a riprenderla, con [[franky|Franky]] fuori controllo alle calcagna, e deve mettere al tappeto anche lui. Scotch afferra Nami e scappa, ma si trova davanti [[trafalgar-law|Law]], che lo taglia in due e lo abbatte con una scarica. Nami è salva. A Rufy, Law propone un’alleanza per far cadere uno dei Quattro Imperatori.',
-          en: 'Held by [[rock-and-scotch|Rock and Scotch]] on the mountain, Nami hears them complain of the cold and snaps that they should put clothes on. [[monkey-d-luffy|Luffy]] comes to get her back, with [[franky|Franky]] out of control behind him, and has to knock him out too. Scotch grabs Nami and runs, but finds [[trafalgar-law|Law]] in front of him, who cuts him in two and brings him down with a shock. Nami is safe. Law proposes an alliance to Luffy, to bring down one of the Four Emperors.',
+          it: 'Prigioniera di [[rock-and-scotch|Rock e Scotch]] sulla montagna, Nami li sente lamentarsi del freddo e ribatte che si mettano dei vestiti. [[monkey-d-luffy|Rufy]] arriva a riprenderla, con [[franky|Franky]] fuori controllo alle calcagna. Batte Rock, poi deve mettere al tappeto Franky. Scotch afferra Nami e scappa, ma si trova davanti [[trafalgar-law|Law]], che lo taglia in due e lo abbatte con una scarica. Nami è salva. A Rufy, Law propone un’alleanza per far cadere uno dei Quattro Imperatori.',
+          en: 'Held by [[rock-and-scotch|Rock and Scotch]] on the mountain, Nami hears them complain of the cold and snaps that they should put clothes on. [[monkey-d-luffy|Luffy]] comes to get her back, with [[franky|Franky]] out of control behind him. He beats Rock, then has to knock Franky out. Scotch grabs Nami and runs, but finds [[trafalgar-law|Law]] in front of him, who cuts him in two and brings him down with a shock. Nami is safe. Law proposes an alliance to Luffy, to bring down one of the Four Emperors.',
         },
       },
     },
