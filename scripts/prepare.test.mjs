@@ -17,11 +17,16 @@ import manifest from '../package.json' with { type: 'json' }
 
 // A Git hook (the pre-push test run) exports GIT_DIR and friends, and Git would
 // then answer for this repository. CI sets LEFTHOOK=0, which turns lefthook off.
-const env = Object.fromEntries(
-  Object.entries(process.env).filter(
-    ([name]) => !name.startsWith('GIT_') && !name.startsWith('LEFTHOOK'),
+// A global core.hooksPath or init.templateDir would move the hooks elsewhere.
+const env = {
+  ...Object.fromEntries(
+    Object.entries(process.env).filter(
+      ([name]) => !name.startsWith('GIT_') && !name.startsWith('LEFTHOOK'),
+    ),
   ),
-)
+  GIT_CONFIG_GLOBAL: '/dev/null',
+  GIT_CONFIG_NOSYSTEM: '1',
+}
 const base = mkdtempSync(path.join(tmpdir(), 'prepare-'))
 const bin = path.join(base, 'bin')
 const checkout = path.join(base, 'checkout')
@@ -58,9 +63,11 @@ beforeAll(() => {
   for (const folder of [bin, checkout, plain]) {
     mkdirSync(folder)
   }
-  writeFileSync(path.join(bin, 'lefthook'), '#!/bin/sh\necho "lefthook $*"\n', {
-    mode: 0o755,
-  })
+  writeFileSync(
+    path.join(bin, 'lefthook'),
+    '#!/bin/sh\necho "lefthook $*"\nexit "${FAKE_EXIT:-0}"\n',
+    { mode: 0o755 },
+  )
   git('init', '--quiet')
   git('config', 'user.name', 't')
   git('config', 'user.email', 't@example.com')
@@ -76,6 +83,10 @@ afterAll(() => {
 describe('the prepare script', () => {
   it('installs the hooks from the main checkout', () => {
     expect(prepare(checkout)).toStrictEqual(installed)
+  })
+
+  it('fails the install when lefthook fails', () => {
+    expect(prepare(checkout, { FAKE_EXIT: '3' }).status).toBe(3)
   })
 
   it('leaves the shared hooks alone in a linked worktree', () => {

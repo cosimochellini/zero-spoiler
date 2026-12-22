@@ -19,7 +19,8 @@ does nothing there; do not run `lefthook install` in one by hand. For the same
 reason `no_auto_install` keeps a hook run from reinstalling the hooks when
 `lefthook.yml` changed. After a change that adds a hook type, run `npm ci` or
 `./node_modules/.bin/lefthook install` in the main checkout; a changed job needs
-nothing.
+nothing. The script is POSIX shell, like `lint` and `check`: on Windows, install
+from WSL.
 
 Agent shells: a Claude Code hook (`scripts/nvm-env.sh`) puts the `.nvmrc` Node
 first on PATH when it finds `$NVM_DIR/nvm.sh` (default `~/.nvm`). Homebrew's nvm
