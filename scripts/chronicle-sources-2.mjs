@@ -63,7 +63,7 @@ export const LAW_CARRIED_TO_THE_PALACE = {
 
 export const LAW_THROWN_OUT_OF_THE_PALACE = {
   source: 'https://onepiece.fandom.com/wiki/Chapter_745',
-  note: 'Chapter 745 and episode 680 (Chapter_745, Episode_680): Pica throws Luffy, Law and the others out, Luffy’s balloon breaks the fall, the strings close the island, and Law explains the plan. The try at the handcuffs is chapter 744 and episode 679; it goes differently on television, so the text only says that it fails. The handcuffs come off at 696/757. Alive step at the same pair (#2315).',
+  note: 'Chapter 745 and episode 680 (Chapter_745, Episode_680): Pica throws Luffy, Law and the others out, the strings close the island, and Law explains the plan. One stone hand in the manga and two on television, so the text names none; Pica’s own story at the same pair tells the rest. The try at the handcuffs is chapter 744 and episode 679; it goes differently on television, so the text only says that it fails. The handcuffs come off at 696/757. Alive step at the same pair (#2315).',
 }
 
 export const NAMI_TAKEN_BY_ABSALOM = {
