@@ -902,7 +902,7 @@ export const waterSeven: OnePieceSaga = {
       ],
       log: {
         it: 'Si presenta alla ciurma da solo, senza scorta e con una bicicletta, e passa più tempo a dormire in piedi che a parlare. Congela il mare e ci cammina sopra, e per lui una ciurma di pirati è una pratica da sbrigare subito o da rimandare, a seconda dell’umore. Chiama pigra la sua idea di giustizia, e nessuno capisce se sia un avvertimento.',
-        en: 'He turns up in front of the crew alone, with no escort and a bicycle, and spends more time asleep on his feet than talking. He freezes the sea and walks on it, and a crew of pirates is a piece of paperwork he will either settle now or put off, depending on his mood. He calls his own justice lazy, and nobody can tell whether that is a warning.',
+        en: 'He turns up in front of the crew alone, with a bicycle and no escort, and spends more time asleep on his feet than talking. He freezes the sea and walks on it, and a crew of pirates is a piece of paperwork he will either settle now or put off, depending on his mood. He calls his own justice lazy, and nobody can tell whether that is a warning.',
       },
       status: [{ episode: 227, value: 'alive' }],
       affiliation: [
@@ -1781,7 +1781,7 @@ export const waterSeven: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Stanno di guardia al cancello di Enies Lobby, uno con una clava e l’altro con una grande ascia. Quando arriva il primo intruso dormono, e i Marine devono svegliarli. Poi abbattono senza fatica gli uomini più grossi della Franky Family.',
+        it: 'Stanno di guardia al cancello di Enies Lobby, uno con una clava e l’altro con una grande ascia. Dormono quando il primo intruso li supera, e i Marine devono svegliarli. Poi abbattono senza fatica gli uomini più grossi della Franky Family.',
         en: 'They guard the gate of Enies Lobby, one with a club and one with a broad axe. They are asleep when the first intruder gets past, and the Marines have to wake them. Then they knock down the biggest men of the Franky Family without effort.',
       },
       status: [
