@@ -1,6 +1,6 @@
 {
   "name": "zero-spoiler",
-  "version": "1.449.5",
+  "version": "1.449.6",
   "private": true,
   "repository": {
     "type": "git",
@@ -35,7 +35,7 @@
     "lint": "NODE_OPTIONS=\"--max-old-space-size=6144 $NODE_OPTIONS\" eslint . --max-warnings=0 --concurrency=2",
     "lint:fix": "NODE_OPTIONS=\"--max-old-space-size=6144 $NODE_OPTIONS\" eslint . --fix",
     "og:images": "node scripts/og-images.mjs",
-    "prepare": "lefthook install",
+    "prepare": "if [ -d .git ] && command -v git >/dev/null; then lefthook install; fi",
     "provenance:pin": "node scripts/provenance-pin.mjs",
     "start": "vite preview",
     "test": "vitest run --coverage",
