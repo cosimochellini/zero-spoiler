@@ -409,7 +409,10 @@ export const kakinChronicles = {
   'giuliano': [
     told(
       372,
-      { it: 'Il libro di Tyson', en: 'Tyson’s book' },
+      {
+        it: 'Le creature sulle spalle',
+        en: 'The creatures on their shoulders',
+      },
       {
         it: '[[tyson-hui-guo-rou|Tyson]] chiede alle sue guardie cosa pensino del suo libro. [[izunavi|Izunabi]] ammette di non averlo ancora letto, mentre Giuliano mente e dice che gli è piaciuto. Poi Giuliano chiede a Izunabi cosa sia la piccola creatura che hanno sulle spalle. Izunabi non lo sa, ma non la crede una minaccia. Giuliano nota che la creatura non c’è sulla spalla di [[orau|Orau]], e ne deduce che faccia una distinzione.',
         en: '[[tyson-hui-guo-rou|Tyson]] asks her guards what they thought of her book. [[izunavi|Izunavi]] admits that he has not read it yet, while Giuliano lies and says that he enjoyed it. Then Giuliano asks Izunavi about the small creature resting on their shoulders. Izunavi does not know, but does not think it is a threat. Giuliano points out that the creature is not on [[orau|Orau]], so it must draw some line.',
@@ -437,7 +440,7 @@ export const kakinChronicles = {
   'theta': [
     told(
       376,
-      { it: 'La prova dell’acqua', en: 'The water divination' },
+      { it: 'L’acqua bolle', en: 'The water boils' },
       {
         it: '[[danjin|Danjin]] riferisce a [[tserriednich-hui-guo-rou|Tserriednich]] la morte di [[myuhan|Myuhan]]. Il principe ipotizza che [[kurapika|Kurapika]] sia un manipolatore che deve insegnare il Nen per attivare la sua capacità. Teta resta colpita dalla rapidità del suo ragionamento e ripensa alla ferita che la bestia del principe le ha lasciato. Poi Tserriednich vuole fare la prova dell’acqua: è uno specialista, e l’acqua bolle, si sporca e manda un odore putrido, con orrore di Teta.',
         en: '[[danjin|Danjin]] reports [[myuhan|Myuhan]]’s death to [[tserriednich-hui-guo-rou|Tserriednich]]. The prince suggests that [[kurapika|Kurapika]] may be a Manipulator who must teach Nen to activate his ability. Theta is struck by how fast he reasons and thinks back to the wound his beast left on her. Then Tserriednich wants to take the water divination test: he is a Specialist, and the water boils, turns filthy and gives off a putrid smell, to Theta’s horror.',
@@ -1674,7 +1677,7 @@ export const kakinChronicles = {
     ),
     told(
       390,
-      { it: 'Dal capo degli Xi-Yu', en: 'Visiting the Xi-Yu boss' },
+      { it: 'In visita da Onior', en: 'A visit to Onior' },
       {
         it: 'Chowrai premia [[tenftory|Tenftory]], che ora vede le bestie, con la prima moneta che consegna, e sogna di distribuirne al popolo una volta re. Poi va a trovare [[onior|Onior]], il capo degli Xi-Yu e fratellastro illegittimo del re, che resta indifferente alla morte di tre principi. Il capo non sa nulla del Nen né delle bestie, ma promette di chiedere ai membri più giovani della famiglia che lo conoscono. Intanto il soldato di [[benjamin-hui-guo-rou|Benjamin]] nota che la moneta che ha tenuto per sé ora porta il numero 10.',
         en: 'Zhang Lei rewards [[tenftory|Tenftory]], who can now see the beasts, with the first coin he hands out, and dreams of giving them to the people once he is king. He then visits [[onior|Onior]], the Xi-Yu boss and an illegitimate half-brother of the king, who is unmoved that three princes have died. The boss knows nothing of Nen or the beasts, but promises to ask the younger members of his family who do. Meanwhile [[benjamin-hui-guo-rou|Benjamin]]’s soldier notices that the coin he kept now shows the number 10.',
@@ -1969,7 +1972,7 @@ export const kakinChronicles = {
     ),
     told(
       372,
-      { it: 'In custodia', en: 'Taken into custody' },
+      { it: 'Presa in custodia', en: 'Taken into custody' },
       {
         it: 'Dopo la morte di [[barrigen|Barrigen]], due guardie di [[zhang-lei-hui-guo-rou|Chowrai]] accusano Loberry dell’omicidio e la bloccano. Chiedono alla Corte Suprema di accusare anche la regina [[seiko-hui-guo-rou|Seiko]] di aver tramato contro [[woble-hui-guo-rou|Woble]], ma il giudice rifiuta e manda solo un investigatore a sorvegliare la regina per 72 ore. Loberry viene presa in custodia dall’esercito. Usa il Nen senza saperlo: un risveglio provocato dall’abilità dell’assassino nascosto, che l’aveva usata come ospite a sua insaputa.',
         en: 'After [[barrigen|Barrigen]]’s death, two of [[zhang-lei-hui-guo-rou|Zhang Lei]]’s guards accuse Loberry of the murder and restrain her. They ask the Supreme Court to charge Queen [[seiko-hui-guo-rou|Seiko]] as well for plotting against [[woble-hui-guo-rou|Woble]], but the judge refuses and only sends an investigator to watch the queen for 72 hours. Loberry is taken into custody by the royal army. She uses Nen without knowing it: an awakening caused by the hidden assassin’s ability, which had used her as its host without her knowing.',
@@ -2176,7 +2179,7 @@ export const kakinChronicles = {
   'cashew': [
     told(
       379,
-      { it: 'La testimone', en: 'The witness' },
+      { it: 'La complice dell’assassino', en: 'The killer’s accomplice' },
       {
         it: 'Dopo che venti passeggeri vengono uccisi con una lama sul terzo livello, [[mizaistom-nana|Mizaistom]] interroga l’unica testimone. Lei racconta che l’assassino ha ucciso alla porta un’amica appena conosciuta, l’ha fatta uscire dal bagno e poi vi si è chiuso dentro, sparendo prima che l’esercito lo aprisse. Piange un’amica che non ha fatto in tempo a conoscere. In realtà è Cashew, una degli Heil-Ly e complice dell’assassino: insieme hanno deciso di mescolare verità e bugie per ostacolare l’indagine. Lei decide di procedere con calma e di pensare a salire di livello.',
         en: 'After twenty passengers are killed with a blade on Tier 3, [[mizaistom-nana|Mizaistom]] questions the only witness. She says the killer murdered a friend she had just met at the door, ordered her out of the bathroom, then locked himself inside and vanished before the army opened it. She cries over a friend she never got to know. She is in fact Cashew, a Heil-Ly member and the killer’s accomplice: together they chose to mix truth and lies to obstruct the investigation. She decides to take it slowly and focus on raising her level.',
@@ -2858,7 +2861,7 @@ export const kakinChronicles = {
   'pakunoda': [
     told(
       396,
-      { it: 'Il fratellino', en: 'Her little brother' },
+      { it: 'Il ragazzo che porta i fiori', en: 'The boy who brings flowers' },
       {
         it: 'Anni prima, nella Città delle Stelle Cadenti, Pakunoda trova [[chrollo|Quoll]] a studiare videocassette in chiesa e lo aiuta a doppiare un cartone: presta la voce alla Pink Cleaner e coinvolge [[sheila|Sheila]] e [[sarasa|Sarasa]]. Lo chiama il suo fratellino, anche se lui insiste di essere più grande. Prima della proiezione gli dice che le piace così com’è, un ragazzo che ogni giorno porta fiori alle tombe, e dietro le quinte loda il modo in cui ha dato la voce a tutti i personaggi maschili. Propone di chiamare il loro gruppo compagnia.',
         en: 'Years earlier in Meteor City, Pakunoda finds [[chrollo|Chrollo]] studying videotapes at the church and helps him dub a cartoon: she voices the Pink Cleaner and brings in [[sheila|Sheila]] and [[sarasa|Sarasa]]. She calls him her little brother, though he insists he is older. Before the screening she tells him she likes him just as he is, a boy who brings flowers to the graves every day, and backstage she praises how he voiced every male character. She suggests calling their group a troupe.',
@@ -3057,7 +3060,7 @@ export const kakinChronicles = {
     ),
     told(
       376,
-      { it: 'Il processo', en: 'The trial' },
+      { it: 'Decine di colpi', en: 'Dozens of shots' },
       {
         it: 'Cleapatro presiede l’udienza tra [[benjamin-hui-guo-rou|Benjamin]] e [[camilla-hui-guo-rou|Camilla]]. Il legale di Camilla sostiene che lei ha sparato per difendersi da [[musse|Musse]] e dalle guardie di Benjamin, e chiede che Musse le sia consegnato. [[balsamilco|Balsamilco]], per Benjamin, obietta che Camilla ha sparato decine di colpi a un uomo disarmato. Cleapatro rinvia il processo e confina entrambi i principi nell’area VVIP sotto sorveglianza finché Musse non sarà trovato.',
         en: 'Cleapatro presides over the hearing between [[benjamin-hui-guo-rou|Benjamin]] and [[camilla-hui-guo-rou|Camilla]]. Camilla’s lawyer argues that she fired in self-defence against [[musse|Musse]] and Benjamin’s guards, and demands that Musse be handed over. [[balsamilco|Balsamilco]], for Benjamin, objects that she fired dozens of shots at an unarmed man. Cleapatro postpones the trial and confines both princes to the VVIP area under surveillance until Musse is found.',
@@ -3255,7 +3258,7 @@ export const kakinChronicles = {
   'coventoba': [
     told(
       374,
-      { it: 'La prima moneta', en: 'The first coin' },
+      { it: 'Una moneta dal nulla', en: 'A coin from nowhere' },
       {
         it: 'Mentre [[zhang-lei-hui-guo-rou|Chowrai]] fa colazione, sente qualcosa cadere dietro di sé: una piccola moneta. Le due guardie presenti dicono che è caduta dal nulla. Coventoba, un soldato di [[benjamin-hui-guo-rou|Benjamin]] assegnato al principe, la raccoglie e gliela porge, senza dire che è caduta dalla bocca della bestia di Nen di Chowrai, né che un’altra era caduta il giorno prima. Sulla moneta ci sono un fiore e il numero uno.',
         en: 'As [[zhang-lei-hui-guo-rou|Zhang Lei]] eats breakfast, he hears something fall behind him: a small coin. The two guards present say that it dropped out of nowhere. Coventoba, one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers posted with the prince, picks it up and hands it to him, without saying that it fell from the mouth of Zhang Lei’s Nen beast, or that another one fell the day before. The coin bears a flower and the number one.',

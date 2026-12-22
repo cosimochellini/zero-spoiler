@@ -341,14 +341,14 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 17,
     chapter: 114,
-    title: 'King of Qarth',
+    title: 'A secret alliance',
   },
   {
     id: 'xaro-xhoan-daxos',
     medium: 'show',
     episode: 20,
     chapter: 137,
-    title: 'The empty vault',
+    title: 'The key around his neck',
   },
   {
     id: 'xaro-xhoan-daxos',
@@ -587,7 +587,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 12,
     chapter: 84,
-    title: 'Thirty ships',
+    title: 'An old pirate friend',
   },
   {
     id: 'davos-seaworth',
@@ -615,7 +615,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 19,
     chapter: 132,
-    title: 'The wildfire',
+    title: 'The trap in the bay',
   },
   {
     id: 'davos-seaworth',
@@ -657,7 +657,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 11,
     chapter: 74,
-    title: 'The red comet',
+    title: 'A toast to her god',
   },
   {
     id: 'matthos-seaworth',
@@ -1247,7 +1247,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 13,
     chapter: 88,
-    title: 'In the burning barn',
+    title: 'Biter’s screams',
   },
   {
     id: 'biter',
@@ -1415,7 +1415,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 13,
     chapter: 93,
-    title: 'Caught at the village',
+    title: 'Shut in a storehouse',
   },
   {
     id: 'gendry',
@@ -1436,7 +1436,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 18,
     chapter: 138,
-    title: 'The postern gate',
+    title: 'Arya’s lie',
   },
   {
     id: 'gendry',
@@ -1745,7 +1745,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 23,
     chapter: 81,
-    title: 'March on Harrenhal',
+    title: 'An omen of victory',
   },
   {
     id: 'edmure-tully',
@@ -2040,7 +2040,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 13,
     chapter: 118,
-    title: 'Storm’s End falls',
+    title: 'Telling Shae about Tysha',
   },
   {
     id: 'tyrion-lannister',
@@ -2327,7 +2327,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 19,
     chapter: 134,
-    title: 'In the queen’s ballroom',
+    title: 'A silent prayer',
   },
   {
     id: 'sansa-stark',
@@ -3058,7 +3058,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 17,
     chapter: 124,
-    title: 'Walnut shells',
+    title: 'The hounds lose the scent',
   },
   {
     id: 'dagmer',
@@ -3807,7 +3807,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 20,
     chapter: 140,
-    title: 'The parley',
+    title: 'Until sunset',
   },
   {
     id: 'mikken',
@@ -3906,7 +3906,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 17,
     chapter: 127,
-    title: 'The wolf dream',
+    title: 'A tree with his brother’s face',
   },
   {
     id: 'jon-snow',

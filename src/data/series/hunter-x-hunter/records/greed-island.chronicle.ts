@@ -104,8 +104,8 @@ export const greedIslandChronicles = {
       chapter: 169,
       value: {
         title: {
-          it: 'La vittoria a palla avvelenata',
-          en: 'The dodgeball victory',
+          it: 'Quanta strada hanno fatto i ragazzi',
+          en: 'How far the boys have come',
         },
         body: {
           it: 'Tsezgerah partecipa alla partita di palla avvelenata contro [[razor|Razer]]. I colpi del creatore del gioco mettono fuori combattimento diversi partecipanti, ma [[gon-freecss|Gon]], [[killua|Killua]] e [[hisoka|Hisoka]] continuano a giocare. La squadra riesce a vincere. Tsezgerah vede quanto siano cresciuti i ragazzi che aveva respinto alla prima selezione per Greed Island.',
@@ -229,10 +229,7 @@ export const greedIslandChronicles = {
       episode: 69,
       chapter: 161,
       value: {
-        title: {
-          it: 'La squadra contro i pirati',
-          en: 'The team against the pirates',
-        },
+        title: { it: 'La sfida cambia', en: 'The challenge changes' },
         body: {
           it: 'Biscuit accompagna [[gon-freecss|Gon]] e [[killua|Killua]] nella ricerca di una squadra capace di affrontare i pirati. Il gruppo trova [[hisoka|Hisoka]] e recluta [[tsezguerra|Tsezgerah]] con i suoi compagni. Dopo una settimana di preparazione torna alla base dei pirati. Le prime vittorie convincono [[razor|Razer]] a cambiare la sfida: propone una partita di palla avvelenata.',
           en: 'Biscuit accompanies [[gon-freecss|Gon]] and [[killua|Killua]] as they seek a team capable of challenging the pirates. The group finds [[hisoka|Hisoka]] and recruits [[tsezguerra|Tsezguerra]] with his companions. After a week of preparation they return to the pirates’ base. Their early victories prompt [[razor|Razor]] to change the challenge: he proposes a dodgeball match.',
