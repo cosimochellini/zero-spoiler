@@ -1853,7 +1853,7 @@ export const CHRONICLE_SOURCES = {
     },
     1120: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1120',
-      note: "Candidate cited both 1119 and 1120; 1119 only has Wapol breaking into the room. The cargo-crate stowaway and the ship's departure, the part the story is actually about, resolves in 1120.",
+      note: 'Chapter 1085 and episode 1119: the wall, Vivi in Wapol’s mouth. Chapter 1086 and episode 1120: stowaways on a ship. The cargo crate is anime only and is left out.',
     },
   },
   'crocodile': {
@@ -2105,7 +2105,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1101': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1101',
-      note: 'Refused entry at 1098; S-Bear’s transport and Atlas dropped by Rokuogan at 1099 (not cut down); Sakazuki’s order, both awakened forms and Sentomaru struck at 1100; Luffy’s Dawn Rocket defeats Lucci, who gets up and finishes Sentomaru, at 1101.',
+      note: 'Refused entry at 1098; S-Bear’s transport and Atlas dropped by Rokuogan at 1099 (not cut down); Sakazuki’s order, both awakened forms and Sentomaru struck at 1100; 1101 adapts chapter 1070: the Dawn Rocket, Lucci up again, Sentomaru passes out, CP0 commands.',
     },
     '1105:1073': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1105',
@@ -7195,9 +7195,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_667',
       note: 'Chapters 733–735 and episodes 665–667 (Cavendish page Qref c733 ep=665, n:c734, Qref c735 ep=667; Episode_666: asleep, the other self, every fighter cut down, Cavendish asleep again; Episode_667 and Chapter_735: the injured of Block D rushed to the infirmary, Cavendish still asleep). His own side of the end of Block D; Rebecca’s 666/734 tells hers. Added after the independent verifier (#2135).',
     },
-    '633:708': {
+    '634:704': {
       source: 'https://onepiece.fandom.com/wiki/Episode_633',
-      note: 'Threshold entry. Chapter 704 and episode 633 (Episode_633: the famous names gathered for the Mera Mera no Mi, Lucy over the weight limit, the “pirate prince” Cavendish appearing to tell him so; Cavendish page n:debut). His crew, epithets and bounty are dated at 634 and are left out; so are the fainting staff, which the episode summaries place after 633. The scene is in chapter 704; the story sits at his record pair 633/708.',
+      note: 'Threshold entry. Chapter 704 and episode 633 (Episode_633: the famous names gathered for the Mera Mera no Mi, Lucy over the weight limit, the “pirate prince” Cavendish appearing to tell him so; Cavendish page n:debut). His crew, epithets and bounty are dated at 634 and are left out; so are the fainting staff, which the episode summaries place after 633. The story sits at his record pair, 634/704.',
     },
     '637:708': {
       source: 'https://onepiece.fandom.com/wiki/Episode_637',

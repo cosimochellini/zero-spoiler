@@ -2225,8 +2225,8 @@ export const dressrosaChronicles = {
   ],
   'cavendish': [
     {
-      episode: 633,
-      chapter: 708,
+      episode: 634,
+      chapter: 704,
       value: {
         title: { it: 'Un limite di peso', en: 'A weight limit' },
         body: {

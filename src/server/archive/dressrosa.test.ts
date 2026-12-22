@@ -27,7 +27,7 @@ const RECORDS = [
   { id: 'bartolomeo', episode: 635, chapter: 706 },
   { id: 'riku-doldo-iii', episode: 659, chapter: 727 },
   { id: 'trebol', episode: 629, chapter: 700 },
-  { id: 'cavendish', episode: 633, chapter: 708 },
+  { id: 'cavendish', episode: 634, chapter: 704 },
   { id: 'sai', episode: 633, chapter: 708 },
   { id: 'don-chinjao', episode: 633, chapter: 708 },
   // Gatz introduces Ideo and Hajrudin earlier in the anime (#386).

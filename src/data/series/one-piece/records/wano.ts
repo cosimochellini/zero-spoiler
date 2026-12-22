@@ -1354,6 +1354,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 954,
+          chapter: 953,
           value: {
             it: 'Famiglia Shimotsuki, Onimaru, la volpe di Shimotsuki Ushimaru a guardia delle tombe di Ringo',
             en: 'Shimotsuki family, Onimaru, Shimotsuki Ushimaru’s fox, guardian of the graves of Ringo',
@@ -1361,7 +1362,9 @@ export const wano: OnePieceSaga = {
         },
       ],
       origin: [{ episode: 934, value: WANO }],
-      epithet: [{ episode: 954, value: { it: 'Onimaru', en: 'Onimaru' } }],
+      epithet: [
+        { episode: 954, chapter: 953, value: { it: 'Onimaru', en: 'Onimaru' } },
+      ],
     },
     'fukurokuju': {
       relationships: wanoRelationships.fukurokuju,

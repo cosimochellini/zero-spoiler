@@ -2268,7 +2268,7 @@ export const wanoRelationships = {
     { episode: 934, chapter: 943, value: [links.gyukiZoro] },
     {
       episode: 954,
-      chapter: 962,
+      chapter: 953,
       value: [links.gyukiKawa, links.gyukiUshi, links.gyukiZoro],
     },
     {

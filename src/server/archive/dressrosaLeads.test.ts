@@ -354,7 +354,7 @@ const STORIES = [
     chapter: 792,
   },
   { owner: 'riku-doldo-iii', en: 'King again', episode: 740, chapter: 796 },
-  { owner: 'cavendish', en: 'A weight limit', episode: 633, chapter: 708 },
+  { owner: 'cavendish', en: 'A weight limit', episode: 634, chapter: 704 },
   { owner: 'cavendish', en: 'His prey', episode: 637, chapter: 708 },
   {
     owner: 'cavendish',
@@ -532,7 +532,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'rebecca',
     [
-      ['alive', 634, 708],
+      ['alive', 634, 706],
       ['imprisoned', 650, 720],
       ['alive', 679, 744],
     ],
@@ -558,12 +558,12 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'cavendish',
     [
-      ['alive', 633, 708],
+      ['alive', 634, 704],
       ['captured', 669, 737],
       ['alive', 677, 743],
     ],
   ],
-  ['bartolomeo', [['alive', 635, 711]]],
+  ['bartolomeo', [['alive', 635, 706]]],
   ['issho', [['alive', 634, 708]]],
   ['maynard', [['alive', 634, 708]]],
   ['bastille', [['alive', 647, 717]]],
@@ -646,14 +646,14 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
   [
     'cavendish',
     [
-      ['Beautiful Pirates, captain', 634, 708],
+      ['Beautiful Pirates, captain', 634, 704],
       ['Straw Hat Grand Fleet', 745, 800],
     ],
   ],
   [
     'bartolomeo',
     [
-      ['Barto Club, captain', 636, 712],
+      ['Barto Club, captain', 636, 706],
       ['Straw Hat Grand Fleet; Barto Club', 745, 800],
     ],
   ],
