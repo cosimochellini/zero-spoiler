@@ -2239,7 +2239,7 @@ export const wholeCakeChronicles = {
   'raizo': [
     {
       episode: 768,
-      chapter: 824,
+      chapter: 817,
       value: {
         title: {
           it: 'Non come se lo immaginavano',
@@ -2253,7 +2253,7 @@ export const wholeCakeChronicles = {
     },
     {
       episode: 769,
-      chapter: 824,
+      chapter: 818,
       value: {
         title: { it: 'Arti ninja', en: 'Ninja arts' },
         body: {
