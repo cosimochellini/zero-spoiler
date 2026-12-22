@@ -3062,6 +3062,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2074447",
       "contentSha256": "c238ac7566a733f8f06a90e115c31c7bfbf9148ce343b4eedf43596b15e62aa9"
     },
+    "en-Chapter_264.json": {
+      "locale": "en",
+      "title": "Chapter 264",
+      "revision": 2080059,
+      "revisionDate": "2025-09-13T15:30:03Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_264",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2080059",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2080059",
+      "contentSha256": "9628849f20be1ca57891d50a601c22a320ea68716c5c0cbd289379e408736dc5"
+    },
     "en-Chapter_27.json": {
       "locale": "en",
       "title": "Chapter 27",

@@ -17,6 +17,10 @@ function ep(episode: number, locale: Locale = 'en'): Reader {
   return readerFor({ mode: 'episode', episode }, locale)
 }
 
+function ch(chapter: number): Reader {
+  return readerFor({ mode: 'chapter', chapter }, 'en')
+}
+
 /** A character the archive is known to file, or the test is wrong. */
 function onFile(id: string): Entity {
   const entity = getCharacter(id)
@@ -494,13 +498,42 @@ describe('the facts a bookmark reaches', () => {
     },
   )
 
+  // #2335: chapter 234 tells what chapter 233, where both arrive, does not.
+  it.each([
+    ['bartholomew-kuma', 296_000_000],
+    ['donquixote-doflamingo', 340_000_000],
+  ])('says %s’s bounty from episode 151 and chapter 234', (id, bounty) => {
+    const warlord = onFile(id)
+
+    expect(factsOf(warlord, ch(233))).not.toHaveProperty('bounty')
+    expect(factsOf(warlord, ch(234))).toMatchObject({ bounty })
+    expect(factsOf(warlord, ep(151))).toMatchObject({ bounty })
+  })
+
+  it('ties Gan Fall to Skypiea only from episode 158 and chapter 244', () => {
+    expect(factsOf(GAN_FALL, ep(157))).not.toHaveProperty('origin')
+    expect(factsOf(GAN_FALL, ep(158))).toMatchObject({ origin: 'Skypiea' })
+    expect(factsOf(GAN_FALL, ch(243))).not.toHaveProperty('origin')
+    expect(factsOf(GAN_FALL, ch(244))).toMatchObject({ origin: 'Skypiea' })
+  })
+
+  it.each(['satori', 'shura', 'gedatsu', 'ohm'])(
+    'gives %s no birthplace, which no page tells',
+    (id) => {
+      expect(factsOf(onFile(id), ep(1180))).not.toHaveProperty('origin')
+    },
+  )
+
   // #2297: the pair at which both media have said each epithet.
   it.each([
+    // #2335: Moria's scene, not the summit where Kuma first appears.
+    ['bartholomew-kuma', 369, 474, 'the Tyrant'],
     ['ryuma', 933, 937, 'the Sword God'],
     ['ideo', 645, 715, 'Destruction Cannon'],
     ['usopp', 258, 368, 'Sogeking'],
     ['boa-hancock', 410, 516, 'Pirate Empress'],
     ['caesar-clown', 588, 663, 'Master'],
+    ['kureha', 85, 143, 'Doctorine'],
   ] as const)(
     'opens the epithet of %s at episode %i and chapter %i',
     (...[id, episode, chapter, epithet]) => {
@@ -513,6 +546,18 @@ describe('the facts a bookmark reaches', () => {
       expect(shown({ mode: 'chapter', chapter })).toBe(epithet)
     },
   )
+
+  // #2340: he names it to Vivi and the crew in his casino.
+  it.each([
+    [{ mode: 'episode', episode: 105 }, false],
+    [{ mode: 'episode', episode: 106 }, true],
+    [{ mode: 'chapter', chapter: 169 }, false],
+    [{ mode: 'chapter', chapter: 170 }, true],
+  ] as const)('at %o names Crocodile’s fruit: %s', (bookmark, named) => {
+    const page = JSON.stringify(characterPage('crocodile', bookmark, 'en'))
+
+    expect(page.includes('Sand-Sand Fruit')).toBe(named)
+  })
 
   // #2329: ch 487 p. 9 / ep 379.
   it.each([
