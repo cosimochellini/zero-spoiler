@@ -13,6 +13,74 @@ export const ONE_SHOT = {
   },
 } satisfies Dated<Story>
 
+/** Gassed and carried off from the ship: Nami, Sanji, Chopper, Franky. */
+export const OFF_THE_SUNNY = {
+  episode: 580,
+  chapter: 656,
+  value: {
+    title: { it: 'Gas sulla Sunny', en: 'Gas on the Sunny' },
+    body: {
+      it: 'Sulla Thousand Sunny Sanji ha preparato da mangiare per Nami, ma quando la chiama trova tutti addormentati. Quella che sembra nebbia è gas. Cerca di raggiungere il Lumacofono per avvertire [[monkey-d-luffy|Rufy]], e si addormenta anche lui. A bordo salgono uomini in tuta protettiva, con le lettere PH addosso. Portano via Nami, Sanji, Chopper e Franky, destinati al loro padrone, e lasciano lì [[brook|Brook]].',
+      en: 'On the Thousand Sunny Sanji has cooked for Nami, but when he calls her he finds everyone asleep. What looks like fog is gas. He reaches for the Transponder Snail to warn [[monkey-d-luffy|Luffy]], and falls asleep too. Men in hazmat suits marked PH come aboard. They carry off Nami, Sanji, Chopper and Franky, meant for their master, and leave [[brook|Brook]] where he is.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The head in the corner and the way out: Nami, Sanji, Chopper, Franky. */
+export const OUT_OF_THE_CELL = {
+  episode: 582,
+  chapter: 657,
+  value: {
+    title: { it: 'Una testa nella cella', en: 'A head in the cell' },
+    body: {
+      it: 'Nami, Sanji, Chopper e Franky si risvegliano chiusi in una cella. In un angolo c’è la testa di un uomo tagliata a pezzi, viva e in grado di parlare, e loro la ricompongono come possono. La testa non sopporta i pirati. Franky apre un buco con il suo Radical Beam. Sanji ha capito che l’uomo è un samurai del Paese di Wano, e la testa viene con loro. In fuga, Sanji sfonda una porta a calci, e si ritrovano in una stanza piena di bambini giganteschi.',
+      en: 'Nami, Sanji, Chopper and Franky wake up locked in a cell. In a corner there is a man’s head cut into pieces, alive and able to talk, and they put it back together as best they can. The head cannot stand pirates. Franky blasts a way out with his Radical Beam. Sanji has worked out that the man is a samurai from Wano Country, and the head comes with them. On the run, Sanji kicks a door down, and they find themselves in a room full of gigantic children.',
+    },
+  },
+} satisfies Dated<Story>
+
+/**
+ * The prisoners in the cage learn who Joker is: Caesar Clown, Monet,
+ * Vergo and the six in the cage.
+ */
+export const PH_CAGE = {
+  episode: 599,
+  chapter: 673,
+  value: {
+    title: { it: 'Il vero nome di Joker', en: 'Joker’s real name' },
+    body: {
+      it: 'Caesar Clown riporta al laboratorio i bambini fuggiti attirandoli con un sacco di caramelle, mentre i suoi prigionieri stanno in gabbia, in catene: Rufy, Robin, Franky, Law, Smoker e Tashigi. Fuori dalle sbarre ci sono Monet e Vergo, il viceammiraglio che comanda la base G-5. Smoker grida che i Marine chiusi fuori moriranno; a Vergo non importa, e dice a Smoker e Tashigi che, ora che sanno chi è, moriranno qui. Law spiega: Vergo lavora per un mediatore della malavita chiamato Joker, come un tempo Law stesso, e Joker è il capo che ha mandato Monet a sorvegliare Caesar e l’uomo per cui Caesar lavora: il suo vero nome è [[donquixote-doflamingo|Donquijote Do Flamingo]].',
+      en: 'Caesar Clown lures the runaway children back to the laboratory with a sack of candy, while his prisoners sit in a cage, in chains: Luffy, Robin, Franky, Law, Smoker and Tashigi. Outside the bars stand Monet and Vergo, the vice admiral who commands the G-5 base. Smoker shouts that the Marines shut outside will die; Vergo does not care, and tells Smoker and Tashigi that, now they know who he is, they will die here. Law explains: Vergo works for an underworld broker called Joker, as Law once did himself, and Joker, the boss who sent Monet to watch Caesar and the man Caesar answers to, is really [[donquixote-doflamingo|Donquixote Doflamingo]].',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Violet holds Sanji in the warehouse: Sanji, Viola. */
+export const THE_ASSASSIN = {
+  episode: 640,
+  chapter: 712,
+  value: {
+    title: { it: 'L’assassina', en: 'The assassin' },
+    body: {
+      it: 'In un magazzino Violet tiene Sanji in manette, pestato e sanguinante, e ride della sua debolezza per le donne: è un’assassina della famiglia di [[donquixote-doflamingo|Do Flamingo]] e sapeva fin dall’inizio chi fosse. Con lo sguardo gli entra nella mente e scopre che i Pirati di Cappello di Paglia si sono alleati con [[trafalgar-law|Law]]. Cercando il loro piano trova solo le sue fantasie, e grida disgustata. Sanji le dice che stava pensando a lei: quando gli ha chiesto di uccidere un uomo per lei, le sue lacrime erano vere, e lui non dubita mai delle lacrime di una donna. Violet ne resta colpita.',
+      en: 'In a warehouse Violet has Sanji in handcuffs, beaten and bloody, and laughs at his weakness for women: she is an assassin of [[donquixote-doflamingo|Doflamingo]]’s family and knew who he was all along. With her eyes she looks into his mind and learns that the Straw Hats have allied with [[trafalgar-law|Law]]. Searching for their plan, she finds only his fantasies, and screams in disgust. Sanji tells her he was thinking of her: when she asked him to kill a man for her, her tears were real, and he never doubts a woman’s tears. Violet is shaken.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Ordinary chains and a smokescreen: Luffy, Robin, Franky, Law, Smoker, Tashigi. */
+export const OUT_OF_THE_CAGE = {
+  episode: 603,
+  chapter: 677,
+  value: {
+    title: { it: 'Catene qualunque', en: 'Ordinary chains' },
+    body: {
+      it: 'Dalla gabbia Law chiede a Franky di dare fuoco a una nave lì sotto. Il fumo li nasconde, e Law si toglie le catene: nel laboratorio aveva sostituito alcune di quelle di agalmatolite con catene normali, nel caso lo avessero catturato. Libera i pirati, poi rimette Smoker e Tashigi nei loro corpi. A Smoker dice che lo scioglierà a una condizione: che dimentichi quello che ha saputo di lui e di Joker. Escono tutti dalla gabbia.',
+      en: 'From the cage Law asks Franky to set fire to a ship below them. The smoke hides them, and Law takes his chains off: in the laboratory he had swapped some of the seastone ones for ordinary ones, in case he was caught. He cuts the pirates free, then puts Smoker and Tashigi back in their own bodies. He tells Smoker he will release him on one condition: that he forget what he has learned about him and Joker. They all get out of the cage.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** Shanks sinks the Kid Pirates off Elbaph: Shanks, Kid, Killer. */
 export const THE_KID_PIRATES_SINK = {
   episode: 1112,
@@ -738,6 +806,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
     {
       episode: 607,
       chapter: 681,
@@ -1656,8 +1726,8 @@ export const eastBlueChronicles = {
           en: 'The fruit Sanji always wanted',
         },
         body: {
-          it: 'Sanji irrompe alle nozze forzate di [[absalom|Absalom]] e [[nami|Nami]] deciso a riportarla indietro, e i due si scambiano complimenti sulla bellezza della sposa prima che lui lo travolga di calci accusandolo di avergli rubato un sogno: diventare invisibile per spiare le donne senza farsi scoprire, lo stesso potere che il frutto del diavolo di Absalom gli dà già. Absalom lo deride chiamandolo pervertito proprio mentre lo accusa della stessa cosa, poi torna invisibile e lo pugnala alla schiena mentre lui protegge Nami tra le braccia. Sanji lo atterra comunque a calci, sceglie di lasciar perdere quel sogno per sempre, e resta a proteggere Nami.',
-          en: 'Sanji bursts into [[absalom|Absalom]] and [[nami|Nami]]’s forced wedding determined to bring her back, and the two men trade compliments on the bride’s beauty before he overwhelms Absalom with kicks, accusing him of stealing a dream from him: turning invisible to spy on women without being caught, the very power Absalom’s own Devil Fruit already gives him. Absalom calls him a pervert for that while doing the same thing himself, then turns invisible again and stabs him in the back while Sanji is holding Nami in his arms. Sanji still kicks him down, chooses to let that dream go for good, and stays to protect Nami.',
+          it: 'Sanji irrompe alle nozze forzate di [[absalom|Absalom]] e [[nami|Nami]] deciso a riportarla indietro, e i due si scambiano complimenti sulla bellezza della sposa prima che lui lo travolga di calci accusandolo di avergli rubato un sogno: diventare invisibile per spiare le donne senza farsi scoprire, lo stesso potere che il frutto del diavolo di Absalom gli dà già. Absalom lo deride chiamandolo pervertito proprio mentre lo accusa della stessa cosa, poi torna invisibile e lo colpisce alle spalle mentre lui protegge Nami tra le braccia. Sanji lo atterra comunque a calci, sceglie di lasciar perdere quel sogno per sempre, e resta a proteggere Nami.',
+          en: 'Sanji bursts into [[absalom|Absalom]] and [[nami|Nami]]’s forced wedding determined to bring her back, and the two men trade compliments on the bride’s beauty before he overwhelms Absalom with kicks, accusing him of stealing a dream from him: turning invisible to spy on women without being caught, the very power Absalom’s own Devil Fruit already gives him. Absalom calls him a pervert for that while doing the same thing himself, then turns invisible again and attacks him from behind while Sanji is holding Nami in his arms. Sanji still kicks him down, chooses to let that dream go for good, and stays to protect Nami.',
         },
       },
     },
@@ -1707,6 +1777,20 @@ export const eastBlueChronicles = {
         body: {
           it: '[[wadatsumi]] si è gonfiato al doppio della sua taglia normale, e Sanji, in piedi sulla sua guancia, lo prende in giro dicendo che è ancora più piccolo di un certo kraken. Quando il gigante non riesce più a trattenere il fiato, [[jinbe|Jinbe]] gli pianta un pugno d’acqua che lo attraversa da parte a parte, e Wadatsumi si spara in cielo rilasciando tutta l’aria che ha ingoiato. Sanji lo segue lassù camminando sul vuoto, ripensa a due anni di torture negli abissi rosa, e lo colpisce con un calcio in fiamme che lo lascia carbonizzato. Ricorda a tutti che nel pesce palla si toglie sempre la parte velenosa.',
           en: '[[wadatsumi]] has puffed himself up to twice his normal size, and Sanji, standing on his cheek, needles him for it, saying he’s still smaller than a certain kraken. When the giant can no longer hold his breath, [[jinbe|Jinbe]] drives a fist of water straight through him, and Wadatsumi rockets into the sky, venting all the air he swallowed. Sanji follows him up there, walking on nothing, thinking back to two years of torture in a pink hell, and kicks him with a burning leg that leaves him charred. He reminds everyone that with blowfish, you always cut away the poisonous part first.',
+        },
+      },
+    },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
+    THE_ASSASSIN,
+    {
+      episode: 641,
+      chapter: 712,
+      value: {
+        title: { it: 'I ricordi di Violet', en: 'Violet’s memories' },
+        body: {
+          it: 'Le parole di Sanji fanno arrabbiare gli uomini di [[donquixote-doflamingo|Do Flamingo]], che decidono di ucciderlo. A fermarli è [[viola|Violet]]: li mette al tappeto lei stessa, e lo ringrazia per aver creduto in una nemica. Gli dice che sono caduti in una trappola, e con il suo potere gli lascia vedere i suoi ricordi di quella mattina.',
+          en: 'Sanji’s words anger [[donquixote-doflamingo|Doflamingo]]’s men, and they decide to kill him. It is [[viola|Violet]] who stops them: she takes them down herself, and thanks him for believing in an enemy. She tells him that they have fallen into a trap, and with her power she lets him see her memories of that morning.',
         },
       },
     },
@@ -2014,6 +2098,42 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 351,
+      chapter: 457,
+      value: {
+        title: {
+          it: 'Presa dall’uomo invisibile',
+          en: 'Taken by the invisible man',
+        },
+        body: {
+          it: 'Nascosti nella cella frigorifera, Nami, [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] vedono [[gecko-moria|Moria]] mettere l’ombra di [[monkey-d-luffy|Rufy]] nel cadavere di un gigante. Vengono scoperti e scappano. [[absalom|Absalom]], che vuole Nami in sposa, li raggiunge, dà fuoco a Usop e Chopper e la afferra. Usop lo attacca, ma è tardi: Absalom è sparito, e Nami con lui.',
+          en: 'Hidden in the freezer, Nami, [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] watch [[gecko-moria|Moria]] put [[monkey-d-luffy|Luffy]]’s shadow into the corpse of a giant. They are found out and run. [[absalom|Absalom]], who wants Nami for his bride, catches up with them, sets Usopp and Chopper on fire and grabs her. Usopp attacks him, too late: Absalom has vanished, and Nami with him.',
+        },
+      },
+    },
+    {
+      episode: 359,
+      chapter: 464,
+      value: {
+        title: { it: 'Tra le braccia di Sanji', en: 'In Sanji’s arms' },
+        body: {
+          it: '[[sanji|Sanji]] ha interrotto le nozze e tiene in braccio Nami, vestita da sposa e ancora priva di sensi. [[absalom|Absalom]] diventa invisibile e lo riempie di colpi, e Sanji li incassa pur di non metterla giù. Un attacco alle spalle lo costringe a lasciarla. Allora Sanji afferra Absalom e lo scaraventa a calci contro il muro.',
+          en: '[[sanji|Sanji]] has broken up the wedding and is holding Nami, in her bridal dress and still unconscious. [[absalom|Absalom]] turns invisible and rains blows on him, and Sanji takes them rather than put her down. An attack from behind forces him to let go of her. Then Sanji grabs Absalom and kicks him into the wall.',
+        },
+      },
+    },
+    {
+      episode: 364,
+      chapter: 469,
+      value: {
+        title: { it: 'Sparita di nuovo', en: 'Gone again' },
+        body: {
+          it: 'La furia del gigante zombie arriva fino alla chiesa. [[sanji|Sanji]] ha in braccio Nami, ancora priva di sensi, e la guarda sparire: [[absalom|Absalom]], che è ancora lì, invisibile, se l’è ripresa. Sanji resta solo davanti al gigante. Absalom è deciso a finire le nozze.',
+          en: 'The giant zombie’s rampage reaches the church. [[sanji|Sanji]] is carrying Nami, still unconscious, when she disappears: [[absalom|Absalom]] is still there, unseen, and has taken her back. Sanji is left alone in front of the giant. Absalom means to finish the wedding.',
+        },
+      },
+    },
+    {
       episode: 366,
       chapter: 471,
       value: {
@@ -2075,6 +2195,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
     {
       episode: 587,
       value: {
@@ -2082,6 +2204,31 @@ export const eastBlueChronicles = {
         body: {
           it: '[[trafalgar-law|Law]] tira fuori quattro cuori da quattro petti e li rimette a posto nell’ordine sbagliato. Nami si sveglia dentro il corpo di [[franky|Franky]], con la sua voce e le sue braccia; [[sanji|Sanji]] è dentro il suo, [[tony-tony-chopper|Chopper]] dentro quello di Sanji, e Franky è una renna. Sanji è entusiasta e cerca una macchina fotografica. I bambini liberati capiscono cos’è successo prima della ciurma. Solo Law può rimetterli a posto, e Law è occupato là fuori, così Nami parte attraverso la metà ghiacciata dell’isola in un corpo grande il doppio di lei.',
           en: '[[trafalgar-law|Law]] pulls four hearts out of four chests and puts them back in the wrong order. Nami wakes up inside [[franky|Franky]]’s body, with his voice and his arms; [[sanji|Sanji]] is inside hers, [[tony-tony-chopper|Chopper]] is inside Sanji’s, and Franky is a reindeer. Sanji is delighted and goes looking for a camera. The rescued children work out what has happened before the crew do. Only Law can put them back, and Law is busy outside, so Nami sets off across the frozen half of the island in a body twice her size.',
+        },
+      },
+    },
+    {
+      episode: 592,
+      chapter: 666,
+      value: {
+        title: {
+          it: 'Presa nel corpo di Franky',
+          en: 'Taken in Franky’s body',
+        },
+        body: {
+          it: 'Nami è ancora nel corpo di [[franky|Franky]], accanto ai bambini nel laboratorio in rovina, quando i fratelli [[rock-and-scotch|Rock e Scotch]] attaccano. Sparano a [[brownbeard|Barbabruna]], che li credeva venuti ad aiutarlo. [[monkey-d-luffy|Rufy]] torna di corsa e li carica, ma i due svaniscono. [[tony-tony-chopper|Chopper]] gli dice che hanno preso Nami. È l’unica che dovevano riportare viva, per il laser che c’è in quel corpo.',
+          en: 'Nami is still in [[franky|Franky]]’s body, beside the children in the ruined laboratory, when the brothers [[rock-and-scotch|Rock and Scotch]] attack. They shoot [[brownbeard|Brownbeard]], who thought they had come to help him. [[monkey-d-luffy|Luffy]] comes running back and charges them, but the two vanish. [[tony-tony-chopper|Chopper]] tells him they have taken Nami. She is the only one they were to bring back alive, for the laser in that body.',
+        },
+      },
+    },
+    {
+      episode: 593,
+      chapter: 667,
+      value: {
+        title: { it: 'Law sbarra la strada', en: 'Law in the way' },
+        body: {
+          it: 'Prigioniera di [[rock-and-scotch|Rock e Scotch]] sulla montagna, Nami li sente lamentarsi del freddo e ribatte che si mettano dei vestiti. [[monkey-d-luffy|Rufy]] arriva a riprenderla, con [[franky|Franky]] fuori controllo alle calcagna. Batte Rock, poi deve mettere al tappeto Franky. Scotch afferra Nami e scappa, ma si trova davanti [[trafalgar-law|Law]], che lo taglia in due e lo abbatte con una scarica. Nami è salva. A Rufy, Law propone un’alleanza per far cadere uno dei Quattro Imperatori.',
+          en: 'Held by [[rock-and-scotch|Rock and Scotch]] on the mountain, Nami hears them complain of the cold and snaps that they should put clothes on. [[monkey-d-luffy|Luffy]] comes to get her back, with [[franky|Franky]] out of control behind him. He beats Rock, then has to knock Franky out. Scotch grabs Nami and runs, but finds [[trafalgar-law|Law]] in front of him, who cuts him in two and brings him down with a shock. Nami is safe. Law proposes an alliance to Luffy, to bring down one of the Four Emperors.',
         },
       },
     },
@@ -2453,6 +2600,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
   ],
   'monkey-d-dragon': [
     {
@@ -3681,5 +3830,7 @@ export const eastBlueChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
   ],
 } satisfies Record<string, Timeline<Story>>

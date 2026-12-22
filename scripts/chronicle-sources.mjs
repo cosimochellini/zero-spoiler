@@ -1,6 +1,22 @@
 import {
+  BROOK_HELD_BY_BIG_MOM,
+  BROOK_OUT_OF_HER_ARMS,
+  BROOK_RUBBINGS,
+  CHOPPER_IN_THE_MIRROR,
+  CHOPPER_OUT_OF_HIS_CHAINS,
+  DRESSROSA_PH_CAGE,
+  DRESSROSA_THE_ASSASSIN,
   DRESSROSA_THE_DIE,
+  DRESSROSA_VIOLETS_MEMORIES,
   EGGHEAD_A_TOUCH_FROM_DEVON,
+  NAMI_GONE_AGAIN,
+  NAMI_IN_SANJIS_ARMS,
+  NAMI_TAKEN_BY_ABSALOM,
+  PUNK_HAZARD_LAW_IN_THE_WAY,
+  PUNK_HAZARD_OFF_THE_SUNNY,
+  PUNK_HAZARD_OUT_OF_THE_CAGE,
+  PUNK_HAZARD_OUT_OF_THE_CELL,
+  PUNK_HAZARD_TAKEN_IN_FRANKYS_BODY,
   THRILLER_BARK_KILLED_FOR_HIS_POWER,
   WATER_SEVEN_FOR_A_BOUNTY,
 } from './chronicle-sources-2.mjs'
@@ -301,11 +317,6 @@ const OFF_TO_MEET_SOURCE = {
   note: 'Shared with Caesar Clown, unlinked in the shared text. Chapter 813 and episode 764: when Sanji throws Nami, Chopper and Brook out, Caesar is left in chains and protests that Sanji did not free him; Sanji holds him at gunpoint; Bege speeds off Zou with both inside. Caesar’s “Capone Bege’s prisoner” affiliation step sits at this pair. Episode_764 Long Summary: Sanji asks for pen and paper, writes the note, says he must sort out this part of his heritage alone, throws Nami, Chopper and Brook out of Bege’s body, holds Caesar at gunpoint, works out that whoever made his bounty Only Alive is arranging the wedding, agrees to go if his crew is spared; Nekomamushi appears behind Bege, who flees with Sanji inside; Sanji promises to come back, and the note says he is going to meet a woman and will be back. Nekomamushi Qref chap=813 ep=764. Chapter (#169): 813 (Chapter_813 Short Summary has the note, Caesar at gunpoint, Nekomamushi and the escape). Second pass: Sanji promises to return before Bege closes his body and runs (Episode_764, Chapter_813), so the promise now comes first. https://onepiece.fandom.com/wiki/Chapter_813',
 }
 
-const DRESSROSA_PH_CAGE = {
-  source: 'https://onepiece.fandom.com/wiki/Episode_599',
-  note: 'Shared with Caesar Clown, Monet and Vergo, unlinked in all three. Chapter 673 and episode 599: Caesar lures the children back with a bag of candy; Luffy, Robin, Franky, Law, Smoker and Tashigi caged in seastone; Vergo the vice admiral heading G-5; Smoker shouting about the Marines shut outside and Vergo not caring; Vergo telling Smoker and Tashigi they will die there; Law explaining that Vergo, like him, served the broker Joker, whose real name is Donquixote Doflamingo. Left out: the hamburger (chapter only), Yarisugi and the parents on the G-5 island, Vergo being a pirate from the start (episode only). https://onepiece.fandom.com/wiki/Chapter_673 The last line ties Joker to Monet and Caesar too: Vergo says their boss sent Monet to watch Caesar (chapter 672, episode 598), and Caesar works for the broker Joker; this pair holds Caesar’s “Doflamingo’s employee” step and Monet’s agent step.',
-}
-
 const DRESSROSA_PH_WRONG_HEART = {
   source: 'https://onepiece.fandom.com/wiki/Episode_620',
   note: 'Shared with Caesar Clown and Monet, unlinked in both. Chapter 694 and episode 620: Caesar on the tanker still holding what he thinks is Smoker’s heart, Monet at the button saying goodbye in her mind to Doflamingo as the next Pirate King, Caesar stabbing the heart, Monet coughing blood with a hole in her chest, Law’s flashback of the two hearts and returning Monet’s, Doflamingo calling for her. Monet’s death is her deceased step at 620/694. https://onepiece.fandom.com/wiki/Chapter_694',
@@ -538,6 +549,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_594',
       note: "593 only carries the offer; 594 has the agreement, Robin's betrayal warning and the first joint objective. The Emperor is deliberately unnamed — he is first named at episode 623. Second pass: the line about the two years is addressed to the crew, over Usopp's objection.",
     },
+    599: DRESSROSA_PH_CAGE,
+    603: PUNK_HAZARD_OUT_OF_THE_CAGE,
     607: {
       source: 'https://onepiece.fandom.com/wiki/Episode_607',
       note: 'Episode 607 and https://onepiece.fandom.com/wiki/Chapter_681 show Luffy getting out of range, Monet raising a barrier and Caesar leaving. Monet’s snow is shown here, before the later fight with Luffy.',
@@ -751,6 +764,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'Log Pose set after a week, needle pointing down toward Fish-Man Island, Nami’s Arlong memories, Robin’s treasure-ship remark, then the Cat Burglar 16,000,000 poster with the photographer posing as a reporter/magazine (Nami History Qref chap=435 ep=320). The dossier epithet and bounty were moved from 130 to 320 in this batch to match. Chapter (#169): 436, the last event: Nami explains the photographer said he was a reporter so she posed willingly (Chapter_436: still on the bounties from the chapter before, Nami believed the photographer worked for a newspaper (Nami/History cites chap=435 ep=320; ch 436 is also in ep 320)).',
     },
+    351: NAMI_TAKEN_BY_ABSALOM,
+    359: NAMI_IN_SANJIS_ARMS,
+    364: NAMI_GONE_AGAIN,
     366: {
       source: 'https://onepiece.fandom.com/wiki/Absalom',
       note: 'Absalom’s history dates Lola interrupting the ceremony and Nami knocking him out with Swing Arm to ep 366 (chap 471); the ceremony itself starts at ep 352 and Sanji’s own fight with Absalom ends at 359. Chapter (#169): 471, the last event: Nami wakes at the altar, dodges the kiss, Lola crashes the wedding, Absalom blasts Lola, Nami knocks him out (Chapter_471 has the waking, the kiss avoided, Lola’s crash and the one-blow win (Absalom Qref chap=471 ep=366)).',
@@ -771,10 +787,14 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_547',
       note: "Jinbe asks Nami's forgiveness for once letting Arlong go free; she answers that she resents only Arlong, not fish-men in general.",
     },
+    580: PUNK_HAZARD_OFF_THE_SUNNY,
+    582: PUNK_HAZARD_OUT_OF_THE_CELL,
     587: {
       source: 'https://onepiece.fandom.com/wiki/Episode_587',
       note: "The swap is performed in 586; 587 is the first episode that states who is in whose body, and its cast list is the first annotated one. The issue's candidate of 591–592 would be four episodes late. Second pass: Law takes four hearts out rather than cutting anyone in four — the one he does cut apart here is Tashigi — and that only he can undo it is not said on screen until 591, so the story says it as its own reading.",
     },
+    592: PUNK_HAZARD_TAKEN_IN_FRANKYS_BODY,
+    593: PUNK_HAZARD_LAW_IN_THE_WAY,
     653: {
       source: 'https://onepiece.fandom.com/wiki/Episode_653',
       note: "Filed at the top of the 648–653 range: Jora is winning at 648, and 653 is where Brook's trick undoes every transformation and Nami brings her down.",
@@ -927,7 +947,7 @@ export const CHRONICLE_SOURCES = {
     },
     359: {
       source: 'https://onepiece.fandom.com/wiki/Absalom',
-      note: 'Absalom’s history dates Sanji identifying his Devil Fruit and defeating him with Extra Hachis to ep 359 (chap 464, Qref); Lola’s interruption and Nami’s own defeat of Absalom come later, at ep 366. Chapter (#169): 464, the last event: Absalom stabs Sanji in the back while he holds Nami; Sanji gives up the dream and defeats him (Chapter_464 has the stab, Nami put down, the ability renounced and Extra Hachis (Absalom Qref chap=464 ep=359)).',
+      note: 'Absalom’s history dates Sanji identifying his Devil Fruit and defeating him with Extra Hachis to ep 359 (chap 464, Qref); Lola’s interruption and Nami’s own defeat of Absalom come later, at ep 366. Chapter (#169): 464, the last event: Absalom attacks Sanji from behind while he holds Nami (a stab in the chapter, a kick on television, so the story says neither); Sanji gives up the dream and defeats him (Chapter_464 has the stab, Nami put down, the ability renounced and Extra Hachis (Absalom Qref chap=464 ep=359)).',
     },
     403: {
       source: 'https://onepiece.fandom.com/wiki/Episode_403',
@@ -945,6 +965,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_566',
       note: "Jinbe's water fist launches Wadatsumi skyward; Sanji follows him up through the air and finishes him with a flaming kick, Hell Memories.",
     },
+    580: PUNK_HAZARD_OFF_THE_SUNNY,
+    582: PUNK_HAZARD_OUT_OF_THE_CELL,
+    640: DRESSROSA_THE_ASSASSIN,
+    641: DRESSROSA_VIOLETS_MEMORIES,
     655: {
       source: 'https://onepiece.fandom.com/wiki/Episode_655',
       note: "Both halves are inside 655: Sanji pinned by the strings with Overheat winding up, and Law's log-Shambles swap from the shore. Second pass: none of Sanji's kicks connect — the admission is about a blocked one — and the log takes Law's own place, not Sanji's; both corrected.",
@@ -1051,14 +1075,14 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_566',
       note: 'Chopper holds his mind for three minutes in Monster Point; the fight against Dosun ends here with the hammer shattered.',
     },
+    580: PUNK_HAZARD_OFF_THE_SUNNY,
+    582: PUNK_HAZARD_OUT_OF_THE_CELL,
     622: {
       source: 'https://onepiece.fandom.com/wiki/Episode_622',
       note: "Moved well past the issue's 611–614: Mocha collapses in 614 and is not confirmed recovered until the celebration in 622. Second pass: Chopper is left choosing between sedating the rest and saving her, and the mass sedation is Sanji's and the marines' — the story no longer credits him with it, nor with the cure, which is Law's surgery.",
     },
-    815: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_815',
-      note: 'Corrected twice from the candidate 805–806: the first pass moved it to 816, but a second, independent pass found the Brûlée defeat/capture fully resolves by the end of 815 itself — 816 only continues the Mirro-World search and adds nothing to this thread. The eleven-hours detail in the original candidate belongs to Luffy’s separate fight against Cracker, not to Chopper’s time here, so it was dropped.',
-    },
+    797: CHOPPER_IN_THE_MIRROR,
+    815: CHOPPER_OUT_OF_HIS_CHAINS,
     928: {
       source: 'https://onepiece.fandom.com/wiki/Episode_928',
       note: 'Candidate 926–928 (Qref ep=926,928). Episode 926 ends on Big Mom waking without memory on the beach (found by Chopper, Tama, Momonosuke and Kiku); the name Olin is 927; the trip to Okobore Town, Tsuru’s red bean soup and Tama’s idea of luring her to Udon, where Luffy is imprisoned, are 928, so the story is filed there. The wiki spells the fake name Olin, not O-Lin. Tsuru is left unnamed because the tsuru record is the Marine vice admiral. The ride to Udon itself starts in 929 and is not told.',
@@ -1113,6 +1137,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_569',
       note: "Robin pulls Neptune aside and he explains Joy Boy was a surface-dweller from the Void Century who apologized to that era's mermaid princess.",
     },
+    599: DRESSROSA_PH_CAGE,
+    603: PUNK_HAZARD_OUT_OF_THE_CAGE,
     671: {
       source: 'https://onepiece.fandom.com/wiki/Episode_671',
       note: 'Episode 671 and https://onepiece.fandom.com/wiki/Chapter_738 show the fly, Robin’s report, Trebol’s departure and Sugar turning the assault against the dwarves.',
@@ -1203,6 +1229,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_566',
       note: "General Franky first appears in this saga at episode 557, against Daruma's sinkhole trap, then is turned on Ikaros Much starting episode 561 (Ikaros Much/History: the two begin their fight there); the fight concludes with the Franky Radical Beam at 566 (Ikaros Much/Major Battles: the fight continues and concludes, ep 564/566). The story is titled without the word debut, since the mecha's actual first use was against Daruma, not Ikaros.",
     },
+    580: PUNK_HAZARD_OFF_THE_SUNNY,
+    582: PUNK_HAZARD_OUT_OF_THE_CELL,
+    599: DRESSROSA_PH_CAGE,
+    603: PUNK_HAZARD_OUT_OF_THE_CAGE,
     621: {
       source: 'https://onepiece.fandom.com/wiki/Episode_621',
       note: "Filed at the top of the 618–621 range: 619 ends with the robot's fate unknown, and 621 is where General Cannon settles it. Second pass: Baby 5 is a woman carried in by Buffalo, her missile only knocks the robot flat — the armour is pierced by the sickle, which is what Franky gives them credit for — the chain is Buffalo's, and the cannon is the ship's own brought ashore.",
@@ -1265,17 +1295,12 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_653',
       note: 'Filed at the bottom of the 653–654 range: the trick, the cut and the whole ship reverting are all inside 653; 654 only opens after the fight. Second pass: she restores his instrument as well as his blade, and his pretext is to play alongside her.',
     },
-    820: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_820',
-      note: 'Corrected from the candidate range 818–820: episode 818 only shows Brook’s stand beginning, and 819 has no Brook content; 820 is where he lands one grounded strike that wounds Big Mom’s fire homie despite its flames. Stops before the strip-search/pet-decision/text-reveal beats that ep 827 alone owns, so the two stories do not overlap.',
-    },
-    827: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_827',
-      note: 'Second pass: moved from 869. Big Mom overpowers him and keeps him as a pet (eps 818–820); he pulls the rubbings out of his skull in 827.',
-    },
+    820: BROOK_HELD_BY_BIG_MOM,
+    823: BROOK_OUT_OF_HER_ARMS,
+    824: BROOK_RUBBINGS,
     834: {
       source: 'https://onepiece.fandom.com/wiki/Episode_834',
-      note: 'Brook in disguise smashes the portrait to trigger a private panic in Big Mom, then unmasks to turn that panic into a public rampage — an entirely separate beat from ep 827, no overlap. The portrait’s subject is left unnamed since `carmel` is not filed until episode 836.',
+      note: 'Brook in disguise smashes the portrait to trigger a private panic in Big Mom, then unmasks to turn that panic into a public rampage — an entirely separate beat from ep 824, no overlap. The portrait’s subject is left unnamed since `carmel` is not filed until episode 836.',
     },
     929: {
       source: 'https://onepiece.fandom.com/wiki/Episode_929',
@@ -1356,8 +1381,10 @@ export const CHRONICLE_SOURCES = {
     },
     594: {
       source: 'https://onepiece.fandom.com/wiki/Episode_594',
-      note: 'Alliance formed on Punk Hazard, Caesar Clown named as first target — exact match, no change from the issue’s candidate.',
+      note: 'Chapter_668, Episode_594: the alliance, the last chance to withdraw, Caesar to be kidnapped. Law puts bodies back here; the swap is 586, so that line is cut (#2294).',
     },
+    599: DRESSROSA_PH_CAGE,
+    603: PUNK_HAZARD_OUT_OF_THE_CAGE,
     706: CHEST_SMILE_SOURCE,
     708: {
       source: 'https://onepiece.fandom.com/wiki/Episode_708',
@@ -1990,6 +2017,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_587',
       note: 'Smoker intervenes to stop Law from killing Tashigi and fights him instead; Law extracts his heart and Smoker collapses. Confirmed again in episode 588’s summary (Tashigi crying over Smoker’s body).',
     },
+    599: DRESSROSA_PH_CAGE,
+    603: PUNK_HAZARD_OUT_OF_THE_CAGE,
   },
   'monkey-d-dragon': {
     '314': {
@@ -4495,6 +4524,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_572',
       note: 'Added after the verifier (#2150), at her captain step. Tashigi History Qref chap=652 page=17 ep=572: after the timeskip Captain Tashigi and Vice Admiral Smoker run G-5, fight pirate ships near the Red Line, she deflects a cannonball, scolds the mast with her glasses on her forehead and her men for disrespecting her as a woman, Smoker tells her to be quiet during his interrogation. Smoker’s vice admiral step is pinned at 572/652. Chapter: 652.',
     },
+    599: DRESSROSA_PH_CAGE,
+    603: PUNK_HAZARD_OUT_OF_THE_CAGE,
   },
   'crocus': {
     62: {
@@ -7120,10 +7151,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_732',
       note: 'Chapter 789 and episode 732 (Viola page n:c789; Episode_732: bound in Doflamingo’s strings, Viola tells Rebecca to close her eyes and pretend it is a bad dream; Law swaps her with Luffy, who takes the blade on his forehead). This is the pair of her alive status step, after her captured step at 731/789 (owner ruling #1554, #2135 verifier). That she would hold no grudge is episode only and is left out.',
     },
-    '640:712': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_640',
-      note: 'Threshold entry. Chapter 712 and episode 640 (Viola page n:c712; Episode_640 Short and Long Summary): Sanji beaten and cuffed, Violet as an assassin of the family who knew who he was, the mind reading, the alliance, the fantasies, the scream, “I never doubt a woman’s tears”, Violet touched. Her name in both media here is Violet; Viola, Riku’s daughter, is told at 660/728, so this story says Violet.',
-    },
+    '640:712': DRESSROSA_THE_ASSASSIN,
     '643:713': {
       source: 'https://onepiece.fandom.com/wiki/Episode_643',
       note: 'Chapters 712–713 and episodes 641–643 (Viola page Qref c712 p7-12 ep=641, c713 p15-16 ep=643; Episode_641–643): she knocks out her men, frees and thanks Sanji, the trap, her memories (Doflamingo never quit), the map to the toy house, “my superiors already know”, the western shore, “hopeless” (the chapter says a romantic fool), and she runs. Still Violet.',

@@ -4,16 +4,7 @@ import {
   type Redrawings,
   softened,
 } from '~/data/art/stroke'
-import {
-  circle,
-  dot,
-  dots,
-  ellipse,
-  house,
-  SEA,
-  shadow,
-  star,
-} from '~/lib/svg/primitives'
+import { circle, dot, dots, ellipse, shadow, star } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
 import { ARENA_ABILITY_DRAWINGS, GUM_BANDS } from './arena-abilities'
@@ -759,51 +750,91 @@ export const DRAWINGS = {
     shadow(84, 184, 56),
   ],
 
-  // Whale Island from the sea: a high mountain at one end and a lower one at
-  // the other, the forest between them in the record's tint, the town's
-  // houses on the shore and a fishing boat at the jetty. Gon's home in
-  // episode 1 and chapter 1.
+  // The island seen from the sea, shaped like a whale: the wooded hump, the
+  // low back, the raised tail at the far end, and over the hump, in tint, the
+  // small clouds that hang there like its spout: episode 1 / chapter 1.
   'whale-island': [
-    { d: 'M2 150 C14 122 26 82 42 76 C56 80 64 110 74 128' },
     {
-      d: 'M46 84 l-6 12 M52 96 l-8 14 M58 108 l-8 14 M64 120 l-6 12',
+      d: 'M4 142 C2 118 10 88 30 72 C44 62 58 60 70 66 C86 74 92 94 106 106 C114 112 126 112 131 104 C134 98 132 90 126 84 C134 82 142 84 146 90 C148 84 153 80 160 80 C158 90 154 98 150 106 C148 118 154 132 158 142 Z',
+    },
+    {
+      d: 'M38 46 C34.5 46 35 41.5 39.5 42 C40 37 47.5 36.5 48.5 41.5 C52 39.5 54.5 42.5 53.5 43.5 C56 43.5 56 46 54 46 Z M60 32 C55.5 32 56.1 26.2 62 26.8 C62.6 20.3 72.4 19.7 73.7 26.2 C78.2 23.5 81.5 27.5 80.2 28.8 C83.4 28.8 83.4 32 80.8 32 Z M92 18 C88.5 18 89 13.5 93.5 14 C94 9 101.5 8.5 102.5 13.5 C106 11.5 108.5 14.5 107.5 15.5 C110 15.5 110 18 108 18 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M16 116 C11.2 112.3 18.2 103.3 23 107 C22.5 101.1 33.5 100.1 34 106 C37.7 101.2 46.7 108.2 43 113 M34 90 C29.2 85.2 38.2 76.2 43 81 C43 74.6 55 74.6 55 81 C59.3 76.2 68.3 84.2 64 89 M56 116 C51.2 111.2 60.2 102.2 65 107 C65 100.6 77 100.6 77 107 C81.3 102.2 90.3 110.2 86 115 M96 130 C92.3 125.7 100.3 118.7 104 123 C104 117.7 114 117.7 114 123 C117.2 118.7 125.2 124.7 122 129',
+      role: 'soft',
+    },
+    {
+      d: 'M84 82 l-7 9 M90 91 l-7 9 M96 100 l-7 9 M102 109 l-7 9',
+      role: 'ambient',
+    },
+    { d: 'M143 98 l-5 9 M145 109 l-6 10 M148 120 l-6 10', role: 'ambient' },
+    {
+      d: 'M20 134 Q32 129 42 134 M52 136 Q64 131 76 136 M130 137 Q138 132 146 137',
+      role: 'soft',
+    },
+    {
+      d: 'M-4 154 Q6 148 16 154 Q26 160 36 154 Q46 148 56 154 Q66 160 76 154 Q86 148 96 154 Q106 160 116 154 Q126 148 136 154 Q146 160 156 154 L164 151',
       role: 'ambient',
     },
     {
-      d: 'M72 132 a6 6 0 0 1 11 -4 a6 6 0 0 1 11 -2 a6 6 0 0 1 11 2 a6 6 0 0 1 9 6 M78 140 a5 5 0 0 1 10 -2 a5 5 0 0 1 10 0 a5 5 0 0 1 9 3',
-      role: 'accent',
+      d: 'M-4 168 Q6 162 16 168 Q26 174 36 168 Q46 162 56 168 Q66 174 76 168 Q86 162 96 168 Q106 174 116 168 Q126 162 136 168 Q146 174 156 168 L164 165',
+      role: 'ambient',
     },
-    { d: 'M108 124 C116 108 124 98 132 100 C142 104 148 128 158 150' },
-    { d: 'M2 150 H158', role: 'soft' },
-    { d: house(86, 10, 140, 134) },
-    { d: house(102, 10, 142, 136) },
-    { d: 'M118 150 V160 M118 154 H144 V160' },
-    { d: 'M126 164 H148 L144 170 H130 Z M137 164 V146' },
-    ...SEA.slice(1),
+    {
+      d: 'M-4 182 Q6 176 16 182 Q26 188 36 182 Q46 176 56 182 Q66 188 76 182 Q86 176 96 182 Q106 188 116 182 Q126 176 136 182 Q146 188 156 182 L164 179',
+      role: 'ambient',
+    },
   ],
 
-  // Dolle Harbor from the water: the quay with its warehouse and houses, a
-  // bollard and a boat moored at it, and on the hill behind the town the
-  // lone tree in the record's tint, where the captain sends Gon in episode 2
-  // and chapter 3.
+  // The port under its hill, the lone pine at the top in tint: round towers
+  // with pointed roofs and gabled houses above the quay, and a sailing ship
+  // coming in. The captain points the candidates to that tree, episode 2 /
+  // chapter 3.
   'dolle-harbor': [
-    { d: 'M4 112 C40 102 70 84 104 82 C128 82 146 90 158 96', role: 'soft' },
     {
-      d: 'M116 30 L106 46 h6 L100 62 h8 L94 78 h44 L130 62 h8 L126 46 h6 Z',
+      d: 'M106 79.8 L106 68 L82 68 L96 51 L88 51 L99 36 L94 36 L109 8 L124 36 L119 36 L130 51 L122 51 L136 68 L112 68 L112 80',
       role: 'accent',
     },
-    { d: 'M116 78 V86', role: 'accent' },
-    { d: house(10, 16, 124, 114) },
-    { d: house(34, 14, 128, 120) },
     {
-      d: 'M56 150 V118 H98 V150 M56 118 L77 106 L98 118 M70 150 V132 H84 V150',
+      d: 'M-4 128 C0.2 126.2 4.4 124.1 8.5 121.8 M20.3 114.8 C39.3 103 58.7 89 84 82 C110 74 140 84 164 104',
     },
-    { d: 'M2 150 H158' },
-    { d: 'M2 150 V156 M158 150 V156', role: 'soft' },
-    { d: 'M110 150 v-6 h6 v6' },
-    { d: 'M112 162 H154 L148 172 H118 Z M134 162 V130' },
-    { d: 'M112 162 Q108 154 113 147', role: 'soft' },
-    ...SEA.slice(1),
+    {
+      d: 'M130 94 l-5 8 M138 100 l-5 8 M146 106 l-5 8 M154 112 l-5 8',
+      role: 'ambient',
+    },
+    {
+      d: 'M64 123.3 L64 112 L73 104 L82 112 L82 133.4 M86 130.2 L86 106 L95 98 L104 106 L104 125.8',
+    },
+    {
+      d: 'M110 124.2 L110 114 L119 106 L128 114 L128 126.2 M8 150 V118 M22 118 V150 M5 118 L15 97 L25 118 Z',
+    },
+    { d: 'M52 150 V128 L61 120 L70 128 V150 M58 164 H126 L116 180 H68 Z' },
+    {
+      d: 'M100.5 128 L108 122 L118 130 L118 150 M120 150 V132 L130 124 L140 132 V150',
+    },
+    {
+      d: 'M15 127 v7 M35 135 v7 M89 128 C76 134 72 148 74 158 H89',
+      role: 'soft',
+    },
+    { d: 'M28 150 V126 M42 126 V150 M25 126 L35 105 L45 126 Z' },
+    {
+      d: 'M61 150 L61 140 M130 150 L130 142 M73 118 L73 124 M95 112 L95 118 M119 120 L119 126',
+      role: 'soft',
+    },
+    {
+      d: 'M-4 150 L74.2 150 M88.5 150 L94.5 150 M111.4 150 L164 150 M-4 160 L164 160',
+    },
+    {
+      d: 'M-4 174 Q6 168 16 174 Q26 180 36 174 Q46 168 56 174 Q61.4 177.2 66.7 177 M120.5 171.9 Q128.2 169.3 136 174 Q146 180 156 174 L164 171',
+      role: 'ambient',
+    },
+    {
+      d: 'M-4 188 Q6 182 16 188 Q26 194 36 188 Q46 182 56 188 Q66 194 76 188 Q86 182 96 188 Q106 194 116 188 Q126 182 136 188 Q146 194 156 188 L164 185',
+      role: 'ambient',
+    },
+    { d: 'M92 164 V120 M95 125 C110 131 114 146 111 158 H95' },
   ],
 
   // Tonpa's open juice can, its pull ring in the record's tint: the drink
@@ -984,116 +1015,167 @@ export const DRAWINGS = {
   // Netero's topknot, beard and single-tooth geta (6 / ch. 12).
   'netero': [...NETERO_PORTRAIT, shadow(80, 190, 45)],
 
-  // Zaban's small exam-site restaurant beside the much taller building:
-  // the Kiriko points out the real entrance in episode 3 and chapter 5.
-  // Door and awning carry no sign or writing.
+  // The small restaurant whose back room is the lift to the exam, in 3/4, its
+  // awning in tint, with the high-rise beside it, far face hatched: episode 3
+  // / chapter 5. The sign carries no lettering.
   'zaban-city': [
-    { d: 'M101 150 V32 H137 V150 M137 32 L151 24 V143 L137 150' },
-    { d: 'M101 32 L115 24 H151', role: 'soft' },
+    { d: 'M88 84.5 L88 14 L134 14 L134 150' },
+    { d: 'M88 14 L104 5 H150 V141 L134 150 M134 14 L150 5', role: 'soft' },
     {
-      d: 'M108 45 h7 v9 h-7 Z M123 45 h7 v9 h-7 Z M108 65 h7 v9 h-7 Z M123 65 h7 v9 h-7 Z M108 85 h7 v9 h-7 Z M123 85 h7 v9 h-7 Z',
+      d: 'M97 26 H125 M97 38 H125 M97 50 H125 M97 62 H125 M97 74 H125 M115 86 H125 M115 98 H125 M115 110 H125 M115 122 H125',
       role: 'soft',
     },
     {
-      d: 'M143 42 l5 -3 M143 57 l5 -3 M143 72 l5 -3 M143 87 l5 -3 M143 102 l5 -3 M143 117 l5 -3',
+      d: 'M138 26 l8 -5 M138 41 l8 -5 M138 56 l8 -5 M138 71 l8 -5 M138 86 l8 -5 M138 101 l8 -5 M138 116 l8 -5 M138 131 l8 -5',
       role: 'ambient',
     },
-    { d: 'M17 150 V104 H87 V150 M17 104 L30 96 H99 L87 104' },
-    { d: 'M87 150 L99 142 V96', role: 'soft' },
-    { d: 'M12 117 L20 106 H83 L91 117 Z', role: 'accent' },
-    { d: 'M12 117 V124 H91 V117', role: 'soft' },
-    { d: 'M26 150 V129 H46 V150 M57 131 H77 V141 H57 Z' },
-    { d: 'M50 107 V116 M68 107 V116 M32 107 V116', role: 'soft' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    shadow(80, 158, 62),
+    {
+      d: 'M12 150 L12 119.5 M12 104.5 L12 92 L96 92 L96 104.5 M96 113.2 L96 150',
+    },
+    {
+      d: 'M12 92 L26 84 L30.5 84 M77.5 84 L110 84 L110 142 L96 150 M96 92 L110 84',
+      role: 'soft',
+    },
+    { d: 'M99 128 l7 -4 M99 139 l7 -4', role: 'ambient' },
+    { d: 'M30 92 V76 H78 V92' },
+    { d: 'M37 84 H71', role: 'soft' },
+    {
+      d: 'M12 104 H96 L102 119 H6 Z M27 104 L24 119 M42 104 L41 119 M57 104 L58 119 M71 104 L74 119 M84 104 L88 119',
+      role: 'accent',
+    },
+    { d: 'M20 150 V126 H42 V150 M52 128 H86 V142 H52 Z' },
+    { d: 'M31 126 V150 M69 128 V142', role: 'soft' },
+    { d: 'M-2 150 H162', role: 'ambient' },
+    shadow(78, 159, 64),
   ],
 
-  // The tunnel's exit cut in the rock, its arch in the record's tint seen
-  // three quarters so the depth of the passage shows, hatched, and beyond it
-  // the wetland: bare trees standing in water under banks of fog. What the
-  // applicants see when they climb out to daylight in episode 4 and chapter
-  // 7. None of the creatures met on the run is drawn.
+  // The wetlands under fog: one old tree on its roots at the water's edge,
+  // reeds, the crowns behind it fading into the mist and the far hills. The
+  // nearest bank of fog is the tint: episode 4 / chapter 7.
   'milsy-wetlands': [
     {
-      d: 'M4 150 V76 L12 62 L24 60 L32 48 L46 46 L56 56 L64 60 L66 78 L70 150',
+      d: 'M-4 44 Q10.3 37.9 24.6 37 M39.4 37.4 Q40.2 37.5 40.9 37.6 M60.7 36.5 Q86.3 27.4 112 36 Q138 28 164 40',
+      role: 'ambient',
     },
-    { d: 'M16 148 V110 C16 94 46 92 48 108 V146', role: 'accent' },
-    { d: 'M48 108 C46 102 40 100 36 102 V140 L48 146', role: 'soft' },
-    { d: 'M18 120 l10 -8 M18 134 l14 -12 M20 146 l12 -10', role: 'ambient' },
-    { d: 'M54 66 l7 7 M57 84 l8 8 M58 102 l9 9 M60 120 l8 8', role: 'ambient' },
+    { d: 'M108 20 q5 -5 8 0 q4 -5 8 0 M130 12 q4 -4 7 0 q4 -4 7 0' },
     {
-      d: 'M100 156 C102 128 94 110 100 90 C104 76 98 62 104 48 M112 156 C112 128 110 110 116 92 C120 78 116 64 120 50',
-    },
-    {
-      d: 'M100 90 C90 82 82 78 76 86 M116 92 L132 78 C138 72 144 74 146 82',
+      d: 'M86.9 60.6 C88.7 59.3 91.4 58.9 92.4 60.8 C93.9 56.6 102.7 59.8 101.2 64 C105 61.7 109.8 69.7 106 72 M108 68 C104.1 66.3 107.7 58.2 111.6 59.9 C109.4 56 117.5 51.5 119.7 55.4 C121.4 50.7 131.3 54.3 129.6 59 C133.9 56.4 139.3 65.4 135 68 M136 72 C132.6 70.5 135.8 63.3 139.2 64.8 C137.3 61.4 144.5 57.4 146.4 60.8 C147.9 56.6 156.7 59.8 155.2 64 C159 61.7 163.8 69.7 160 72',
       role: 'soft',
     },
-    { d: 'M140 156 L141 130 L138 120', role: 'soft' },
+    { d: 'M80 80 H122 M130 80 H162', role: 'ambient' },
     {
-      d: 'M76 106 C90 100 104 106 118 102 C132 98 144 104 156 100 M74 128 C88 122 104 128 120 124 C134 120 146 126 156 122',
-      role: 'ambient',
-    },
-    { d: 'M4 150 H70', role: 'ambient' },
-    {
-      d: 'M60 166 Q72 162 84 166 T108 166 T132 166 T156 166 M70 178 Q82 174 94 178 T118 178 T142 178 M4 172 Q14 168 24 172 T48 172',
-      role: 'ambient',
+      d: 'M82 110 C77.3 107.9 81.7 98 86.4 100.1 C83.8 95.4 93.7 89.9 96.3 94.6 C98.4 88.8 110.5 93.2 108.4 99 C113.7 95.8 120.3 106.8 115 110 M118 106 C112.4 103.5 117.6 91.8 123.2 94.3 C120.1 88.7 131.8 82.2 134.9 87.8 C137.4 81 151.7 86.2 149.2 93 C155.4 89.3 163.2 102.3 157 106',
     },
     {
-      d: 'M66 156 C74 160 92 154 104 158 C120 162 138 154 156 158',
+      d: 'M22 158 C34 150 38 128 36 100 L33.3 89.3 M58.7 89 L56 100 C56 126 60 148 76 158 M40 158 C44 152 45 146 45 138 M58 158 C54 152 52 148 51 142',
+    },
+    { d: 'M54 106 l-6 4 M54 118 l-6 5 M56 130 l-6 5', role: 'ambient' },
+    {
+      d: 'M86 62 C91.2 64.5 84.9 77.5 79.7 75 C83.2 81.8 66.1 90.6 62.6 83.8 C63.4 92.7 41.1 94.7 40.3 85.8 C38 94 17.5 88.3 19.8 80.1 C15.3 85 3.1 73.7 7.6 68.8 C2.2 68.8 2.2 55.2 7.6 55.2 C3.1 50.3 15.3 39 19.8 43.9 C17.5 35.7 38 30 40.3 38.2 C41.1 29.3 63.4 31.3 62.6 40.2 C66.1 33.4 83.2 42.2 79.7 49 C84.9 46.5 91.2 59.5 86 62',
+    },
+    { d: 'M46 84 V70 M46 78 L34 66 M46 76 L58 62', role: 'soft' },
+    { d: 'M20 58 Q26 48 36 48 M62 46 Q70 48 74 56', role: 'soft' },
+    {
+      d: 'M66 122 H130 C142 122 142 108 131 108 C124 108 122 116 128 117 M78 132 H156 M94 142 H142',
+      role: 'accent',
+    },
+    {
+      d: 'M116 170 C117 162 114 158 109 154 M121 170 V152 M126 170 C126 162 130 158 134 156',
+    },
+    {
+      d: 'M2 164 H30 M42 164 H84 M96 172 H142 M14 174 H66 M34 184 H108',
       role: 'ambient',
-      dashed: true,
     },
   ],
 
-  // The cooking mansion and forest at Visca, its open gate in the record's
-  // tint: the second-phase site in episode 6 and chapter 10. The forest's
-  // later meal and the mountain retest are absent.
+  // The park gate at the end of the forest path, between two pointed towers,
+  // its doors in tint, framed by the trunks of the nearest trees: the second
+  // phase waits behind it, episode 6 / chapter 10.
   'visca-forest-preserve': [
-    { d: 'M38 146 V89 H119 V146 M38 89 L77 64 L119 89' },
-    { d: 'M119 146 L137 135 V85 L119 89 M77 64 L95 59 L137 85', role: 'soft' },
-    { d: 'M45 103 H61 V117 H45 Z M96 103 H112 V117 H96 Z' },
-    { d: 'M69 146 V113 H88 V146 M77 78 V91', role: 'soft' },
-    { d: 'M8 147 V106 H21 V147 M143 147 V106 H155 V147' },
     {
-      d: 'M21 116 L40 124 V151 L21 143 M143 116 L124 124 V151 L143 143',
-      role: 'accent',
+      d: 'M28 74 C22.4 71.6 28.4 57.6 34 60 C31.6 55.2 43.6 49.2 46 54 C46.3 52.8 47.3 52 48.5 51.6 M55.7 52.3 C58.5 53.5 60.7 55.6 60 58 C56.8 53.2 68.8 45.2 72 50 C72 43.6 88 43.6 88 50 C91.2 45.2 103.2 53.2 100 58 C99.3 55.6 101.5 53.5 104.3 52.3 M111.5 51.6 C112.7 52 113.7 52.8 114 54 C117.2 49.2 129.2 57.2 126 62 C128.9 60.6 132.1 64.2 133.3 67.9 M133.4 72.5 C133.1 73.2 132.7 73.7 132 74',
+      role: 'ambient',
     },
     {
-      d: 'M27 121 V146 M33 124 V148 M137 121 V146 M131 124 V148',
+      d: 'M24.9 82 L43.5 82 M60.5 82 L63.5 82 M96.5 82 L99.5 82 M116.5 82 L133.5 82 M27.4 122 L132 122',
+    },
+    {
+      d: 'M28 82 L28 122 M36 82 L36 122 M124 82 L124 122 M132 82 L132 121.9',
       role: 'soft',
     },
     {
-      d: 'M6 103 L21 78 L13 79 L27 52 L42 78 L33 77 L41 94 M130 80 L142 55 L156 85 L148 83 L159 105',
+      d: 'M61 122 V84 C68 74 92 74 99 84 V122 M80 77 V122 M70 78.5 V122 M90 78.5 V122',
+      role: 'accent',
+    },
+    { d: 'M43 122 V66 M61 66 V122 M40 66 L52 40 L64 66 Z' },
+    {
+      d: 'M52 78 v8 M108 78 v8 M16 60 V84 M19 96 C19 118 20 130 24 144',
+      role: 'soft',
+    },
+    { d: 'M99 122 V66 M117 66 V122 M96 66 L108 40 L120 66 Z' },
+    {
+      d: 'M66 122 C64 134 82 136 72 146 C62 156 44 160 40 172 M94 122 C98 136 114 138 104 150 C96 160 90 164 92 176',
+    },
+    {
+      d: 'M4 164 C11.7 140.8 12.9 93.4 9.4 45.1 M24.9 47.8 C24.2 94.9 26.6 139.2 38 162',
+    },
+    {
+      d: 'M122 164 C133.4 139.2 134.9 96.3 133.3 49.1 M148.9 47.4 C148 93.7 148.4 140.9 158 164',
+    },
+    {
+      d: 'M147 62 l-7 5 M147 78 l-7 5 M147 94 l-7 5 M147 110 l-8 5 M149 126 l-8 5',
       role: 'ambient',
     },
-    { d: 'M129 104 l5 -3 M129 115 l5 -3 M129 126 l5 -3', role: 'ambient' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    shadow(80, 158, 62),
+    {
+      d: 'M44 30 C48.3 32 43.2 42.9 38.9 40.9 C41.2 46.1 28.1 51.9 25.8 46.7 C25 52.6 10.2 50.6 11 44.7 C7.4 48.6 -2.3 39.7 1.3 35.8 C-3.3 35.8 -3.3 24.2 1.3 24.2 C-2.3 20.3 7.4 11.4 11 15.3 C10.2 9.4 25 7.4 25.8 13.3 C28.1 8.1 41.2 13.9 38.9 19.1 C43.2 17.1 48.3 28 44 30',
+    },
+    {
+      d: 'M159 35.3 C162.9 38.9 153.8 48.7 149.9 45.1 C151 51 136.3 53.8 135.2 47.9 C132.9 53.2 119.6 47.5 121.9 42.2 C117.4 44.6 111.5 33.3 116 30.9 C111.3 29.1 115.8 17.3 120.5 19.1 C117.8 14.1 130.4 7.4 133.1 12.4 C133.7 6.4 148.7 8 148.1 14 C151.7 9.9 161.9 18.9 158.3 23 C163.2 22.7 163.9 35 159 35.3',
+    },
+    {
+      d: 'M44 150 l3 -7 l3 7 M118 156 l3 -7 l3 7 M56 178 l3 -7 l3 7',
+      role: 'ambient',
+    },
   ],
 
-  // Split Mountain's two halves with the ravine between them, the spider
-  // eagles' web strung across it and their eggs in the record's tint: the
-  // retest in episode 6 and chapter 12. No bird is drawn.
+  // The mountain cut in two down the middle, both halves broken into faces of
+  // rock, with trees at its foot. Webs cross the gap and the spider eagles'
+  // eggs hang from them in tint: episode 6 / chapter 12.
   'split-mountain': [
-    { d: 'M4 150 L30 84 L52 32 L58 66 L52 104 L56 150' },
-    { d: 'M108 30 L130 86 L156 150 M108 30 L104 70 L110 108 L104 150' },
-    { d: 'M52 32 L64 46 V150 M108 30 L96 46 V150', role: 'soft' },
     {
-      d: 'M56 62 l7 7 M54 86 l9 9 M54 110 l9 9 M56 132 l8 8 M103 62 l-6 6 M106 88 l-9 9 M108 114 l-11 11 M104 134 l-7 7',
+      d: 'M66 78 Q79.8 87.9 93.6 78.3 M71.4 94.2 Q84.2 101.9 98 94 M66 112 Q79.8 121.9 92.6 112.3 M80 56 L80 138',
       role: 'ambient',
     },
-    { d: 'M18 130 l8 -4 M28 108 l10 -5 M128 112 l8 4', role: 'ambient' },
     {
-      d: 'M58 74 Q80 88 102 72 M56 100 Q80 114 104 98 M70 62 L74 108 M90 60 L86 108',
-      role: 'soft',
-    },
-    { d: 'M73 92 V96 M86 104 V114 M78 108 V122', role: 'soft' },
-    {
-      d: `${ellipse(73, 103, 6, 7.5)} ${ellipse(86, 122, 6, 7.5)} ${ellipse(78, 131, 6, 7.5)}`,
+      d: 'M71.5 88 C71.5 84.6 73.5 81.9 76 81.9 C78.5 81.9 80.5 84.6 80.5 88 C80.5 91.4 78.5 94.1 76 94.1 C73.5 94.1 71.5 91.4 71.5 88 Z M81.5 104 C81.5 100.6 83.5 97.9 86 97.9 C88.5 97.9 90.5 100.6 90.5 104 C90.5 107.4 88.5 110.1 86 110.1 C83.5 110.1 81.5 107.4 81.5 104 Z M72.5 122 C72.5 118.6 74.5 115.9 77 115.9 C79.5 115.9 81.5 118.6 81.5 122 C81.5 125.4 79.5 128.1 77 128.1 C74.5 128.1 72.5 125.4 72.5 122 Z',
       role: 'accent',
     },
-    { d: 'M4 150 H56 M104 150 H156', role: 'ambient' },
-    shadow(80, 156, 64),
+    {
+      d: 'M4.9 140.7 C7.9 116.3 15.6 94 28 78 C38 62 52 52 68 48 L72 62 L66 78 L72 94 L64 112 L70 128 L64 152 C59.7 152.4 55.6 152.6 51.5 152.9',
+    },
+    {
+      d: 'M94 46 C110 48 126 60 136 78 C146.9 94.4 152.9 117.3 155.3 142.4 M106.9 152.9 C102 152.7 97.1 152.4 92 152 L98 128 L92 112 L99 94 L93 78 L98 62 L94 46',
+    },
+    {
+      d: 'M26 82 L40 78 L52 84 L68 78 M14 106 L30 100 L46 108 L64 104 M8 128 L24 124 L42 132 L66 126 M40 78 L38 102 M52 84 L50 62 M30 100 L26 124 M46 108 L44 130',
+      role: 'soft',
+    },
+    {
+      d: 'M96 78 L112 72 L124 80 L136 78 M96 104 L116 98 L132 106 L146 102 M96 130 L114 124 L134 130 L153 126 M112 72 L110 52 M124 80 L120 100 M116 98 L114 124 M132 106 L134 130',
+      role: 'soft',
+    },
+    {
+      d: 'M140 92 l-7 6 M143 104 l-7 6 M146 116 l-7 6 M149 128 l-7 6',
+      role: 'ambient',
+    },
+    {
+      d: 'M-4 156 C-8.5 153.3 -2.5 143.3 2 146 C-0.3 140.6 11.7 135.6 14 141 C16.7 135.6 28.7 141.6 26 147 C24.2 141.6 36.2 137.6 38 143 C43.9 137.6 55.9 150.6 50 156',
+    },
+    {
+      d: 'M108 156 C103.5 152.4 111.5 142.4 116 146 C114.2 139.7 128.2 135.7 130 142 C132.3 136.6 144.3 141.6 142 147 C140.2 142.5 150.2 138.5 152 143 C157.9 137.6 169.9 150.6 164 156',
+    },
+    { d: 'M-2 158 H162', role: 'ambient' },
+    shadow(80, 168, 66),
   ],
 } satisfies Drawings
 
