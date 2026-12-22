@@ -1,186 +1,137 @@
 import { type Drawings, moved, softened, type Stroke } from '~/data/art/stroke'
-import { shadow } from '~/lib/svg/primitives'
+import { circle } from '~/lib/svg/primitives'
 
-import {
-  AURA_JET,
-  GIDO_SPINNING,
-  GIDO_TOP,
-  RIEHLVELT_CHAIR,
-  SPIN_ARCS,
-  TIGER_BITE_HANDS,
-} from './heavens-arena'
-
-/**
- * One of Hisoka's playing cards, centred on the origin: its corners
- * rounded and, along its right and lower edges, its thickness.
- */
-const CARD: Stroke[] = [
-  {
-    d: 'M-12 -20 Q-14 -20 -14 -18 V18 Q-14 20 -12 20 H12 Q14 20 14 18 V-18 Q14 -20 12 -20 Z',
-  },
-  { d: 'M14 -16 L17 -13 V21 Q17 23 15 23 H-9 L-12 20', role: 'soft' },
-]
-
-/**
- * The needle of Nen Stitches with its eye, in tint, point up to the right.
- * Machi's drawing draws it out of her pincushion.
- */
 export const NEN_NEEDLE: Stroke = {
   d: 'M106 58 Q110 52 116 50 L152 20 L120 56 Q114 60 106 58 Z M111 55 l5 -3',
   role: 'accent',
 }
 
-/** The pip in the middle of a card, a diamond. */
-const PIP = 'M0 -7 L5 0 L0 7 L-5 0 Z'
-
-/**
- * Bungee Gum: three bands of Hisoka's aura stretched like pulled gum from
- * the foot of his cards down to the floor, open lines in the muted ink.
- * His chapter 55 stage and the ability's drawing share them.
- */
 export const GUM_BANDS: Stroke = {
   d: 'M56.9 151.7 C58.9 163.9 57.5 167.9 57.9 169.9 C57.9 173.9 50.1 180 49.1 184 M64.9 151.7 C62.9 163.9 59.5 167.9 59.1 169.9 C59.1 173.9 62.1 180 63.1 184 M76 141 C78 158.5 79 162.5 79.4 164.5 C79.4 168.5 74 180 73 184 M84 141 C82 158.5 81 162.5 80.6 164.5 C80.6 168.5 86 180 87 184 M95.1 151.7 C97.1 163.9 100.5 167.9 100.9 169.9 C100.9 173.9 97.9 180 96.9 184 M103.1 151.7 C101.1 163.9 102.5 167.9 102.1 169.9 C102.1 173.9 109.9 180 110.9 184',
   role: 'ambient',
 }
 
+const TOP: Stroke[] = [
+  { d: 'M-13 -21V-41Q0 -49 13 -41V-21M-13 -39Q0 -32 13 -39' },
+  { d: 'M-43 0Q-42 -19 0 -23Q42 -19 43 0L6 37L0 51L-6 37Z' },
+  { d: 'M-42 -6Q0 14 42 -6M-38 6Q0 24 38 6', role: 'accent' },
+  { d: 'M-17 17L-4 35H5L14 20' },
+  {
+    d: 'M18 -13L26 -9M23 -15L31 -11M-53 4Q-43 18 -25 21M25 14Q67 7 47 -8',
+    role: 'ambient',
+  },
+]
+
+const CLAW: Stroke[] = [
+  {
+    d: 'M-58 -33L-33 -49Q-21 -56 -6 -49L29 -37Q41 -33 42 -16L40 7L30 -6L24 -20',
+  },
+  {
+    d: 'M24 -20L19 4L11 -6L8 -23M8 -22L1 3L-6 -10L-7 -26M-7 -26L-18 -9L-23 -20L-19 -34',
+  },
+  { d: 'M-55 -13Q-35 -4 -28 6L-16 8L-26 -9L-34 -14', role: 'accent' },
+  { d: 'M-4 -41L19 -33M-9 -36L8 -30M-48 -31L-40 -37', role: 'ambient' },
+]
+
 export const ARENA_ABILITY_DRAWINGS = {
-  // Three of Gido's tops loose on the ring's stone tiles at different
-  // tilts, the nearest with its band in tint, and the open lines of their
-  // bounces between them: Battle Waltz, the tops he sends spinning round Gon
-  // in his first 200th-floor match, episode 29 / chapter 49.
   'battle-waltz': [
-    ...moved(
-      GIDO_TOP,
-      'translate(56 126) rotate(-12) scale(0.64) translate(-80 -100)',
-    ),
-    ...moved(
-      softened(GIDO_TOP),
-      'translate(122 104) rotate(18) scale(0.46) translate(-80 -100)',
-    ),
-    ...moved(
-      softened(GIDO_TOP),
-      'translate(74 46) rotate(-30) scale(0.36) translate(-80 -100)',
-    ),
+    ...moved(TOP, 'translate(50 125) rotate(21) scale(.86)'),
+    ...moved(softened(TOP), 'translate(121 78) rotate(-23) scale(.65)'),
+    ...moved(softened(TOP), 'translate(50 40) rotate(-15) scale(.5)'),
     {
-      d: 'M80 158 Q108 154 116 128 M126 88 Q120 52 90 44 M60 50 Q34 70 38 104',
+      d: 'M12 88Q1 56 24 47M83 31Q121 17 141 44M140 123Q121 165 61 174M96 157L121 137M16 148L8 156',
       role: 'ambient',
-    },
-    {
-      d: 'M4 162 L156 142 M4 196 L60 188 M96 184 L156 176 M110 154 L104 196 M30 174 L26 196',
-      role: 'ambient',
-      dashed: true,
     },
   ],
-  // Gido spinning on his peg leg as a top on one of the ring's stone tiles,
-  // his conical hat in tint, his robe flared into a bell and the turn as
-  // open lines round it: Tornado Top, which throws Gon out of the ring,
-  // episode 30 / chapter 50. No face.
   'tornado-top': [
-    ...GIDO_SPINNING,
+    { d: 'M58 62L55 36L64 22L89 18L101 33L99 60M56 42L99 35' },
+    { d: 'M63 47L91 43L87 54L68 57Z', role: 'accent' },
     {
-      d: 'M70 70 C70 96 58 116 44 136 M90 70 C92 96 100 118 110 136',
-      role: 'soft',
+      d: 'M58 62Q29 73 25 110Q77 139 136 101Q126 70 99 60M63 71L46 106M96 69L111 102',
     },
-    { d: 'M112 96 l6 -6 M118 108 l7 -6 M124 120 l7 -6', role: 'ambient' },
-    SPIN_ARCS,
-    { d: 'M34 180 L80 168 L126 180 L80 192 Z', role: 'ambient' },
+    { d: 'M69 121L76 163L82 177L88 119M74 139L86 136' },
+    {
+      d: 'M27 89C-48 141 158 128 152 77Q150 68 127 70M18 127C18 154 136 139 143 112M31 161Q75 181 121 152M49 182Q79 191 110 175',
+      role: 'ambient',
+    },
   ],
-  // Three of Gido's tops flying in a line at the reader, the nearest
-  // largest with its band in tint, along straight lines from Gido spinning
-  // far behind them: Shotgun Blues, the volley he throws while he spins, in
-  // his rematch with Gon, episode 34 / chapter 58.
   'shotgun-blues': [
-    ...moved(
-      softened([...GIDO_SPINNING, SPIN_ARCS]),
-      'translate(128 40) scale(0.3) translate(-80 -100)',
-    ),
-    ...moved(
-      softened(GIDO_TOP),
-      'translate(110 64) rotate(-50) scale(0.3) translate(-80 -100)',
-    ),
-    ...moved(
-      softened(GIDO_TOP),
-      'translate(86 96) rotate(-50) scale(0.44) translate(-80 -100)',
-    ),
-    ...moved(
-      GIDO_TOP,
-      'translate(50 140) rotate(-50) scale(0.66) translate(-80 -100)',
-    ),
+    ...moved(TOP, 'translate(104 116) rotate(-42) scale(1.05)'),
+    ...moved(softened(TOP), 'translate(40 101) rotate(-47) scale(.51)'),
+    ...moved(softened(TOP), 'translate(93 46) rotate(-45) scale(.44)'),
     {
-      d: 'M100 44 L80 70 M114 60 L102 76 M90 82 L74 104 M110 82 L96 100 M66 112 L44 140 M84 120 L66 144',
+      d: 'M6 22L56 68M34 14L67 48M5 61L20 76M68 120L111 167M22 124L51 153M124 59L151 84M74 147L102 177',
       role: 'ambient',
     },
   ],
-  // Kastro's two hands side on, set as a tiger's jaws, each from the open
-  // cuff of his white robe, the upper cuff's black edging in tint, with the
-  // bite closing between them: Tiger Bite Fist, which takes Hisoka's arm,
-  // episode 31 / chapter 53.
-  'tiger-bite-fist': TIGER_BITE_HANDS,
-  // Riehlvelt's wheelchair from his own drawing, tipped forward as it
-  // lunges, the hand rim of its big wheel in tint, with the jet of aura
-  // streaming from the back of the chair and speed lines along the floor:
-  // Aura Burst, the dash he dodges with, episode 34 / chapter 59.
+  'tiger-bite-fist': [
+    ...moved(CLAW, 'translate(79 85) rotate(-12)'),
+    ...moved(softened(CLAW), 'translate(80 117) rotate(168)'),
+    {
+      d: 'M13 78L6 101L28 96L14 120M136 67L153 91L131 93L148 111M70 97L78 108L86 93',
+      role: 'ambient',
+    },
+  ],
   'aura-burst': [
-    ...moved(
-      [...RIEHLVELT_CHAIR, AURA_JET],
-      'translate(14 0) rotate(6 142 150)',
-    ),
-    { d: 'M4 140 H44 M10 148 H60 M2 156 H36', role: 'ambient' },
-    shadow(88, 156, 60),
-  ],
-  // A forearm in 3/4, its far end turned away and hatched, ringed by a seam of
-  // cross-stitches, and the needle in tint drawing the thread of aura out
-  // of it in an open curve: the woman at Heavens Arena sews Hisoka's arms
-  // back on, episode 32 / chapter 55. No hand or face of hers.
-  'nen-stitches': [
-    { d: 'M0 130 C40 108 80 86 112 72 M0 178 C44 152 92 120 126 102' },
+    { d: circle(69, 119, 45) },
+    { d: circle(69, 119, 36), role: 'accent' },
+    { d: circle(69, 119, 7) },
     {
-      d: 'M112 72 C126 68 134 90 126 102 M118 76 l6 5 M122 86 l6 4',
+      d: 'M28 99L17 39L31 35L46 80M18 46L9 47M102 89L116 85L137 142L150 139L151 147L129 154L112 113M111 132L127 151',
+    },
+    { d: circle(127, 157, 11) },
+    { d: 'M62 119H33M75 115L99 99M70 126L73 154M63 76L89 68L99 78' },
+    {
+      d: 'M9 65L30 59M4 86L27 80M8 135L45 126M4 151L32 142M5 177L89 166M83 181L150 165',
+      role: 'ambient',
+    },
+  ],
+  'nen-stitches': [
+    {
+      d: 'M39 107Q101 28 126 21Q143 16 132 32Q107 54 39 107ZM113 40L125 29',
+      role: 'accent',
+    },
+    { d: 'M121 35C51 -11 2 43 40 66C77 89 159 25 149 81Q144 105 110 115' },
+    {
+      d: 'M9 152L39 137L59 139L77 121L107 115L148 88M15 169L42 151L64 153L83 134L113 125L151 102',
+    },
+    { d: 'M31 133L53 162M59 123L79 149M92 106L104 138M117 96L132 119' },
+    { d: 'M13 131L24 126M83 160L99 150M118 140L147 119', role: 'ambient' },
+  ],
+  'bungee-gum': [
+    {
+      d: 'M46 81 Q-3 93 11 132 Q22 158 109 155 M50 86 Q-12 135 104 144 M32 76 Q9 89 6 103 M68 164 L127 160',
       role: 'ambient',
     },
     {
-      d: 'M54 98 Q46 122 66 142 M47 100 l12 4 M45 110 l12 2 M46 121 l12 -1 M50 131 l11 -4 M56 139 l10 -6',
-      role: 'soft',
+      d: 'M26 50 L64 21 Q67 19 70 22 L118 81 Q120 84 117 86 L78 115 Q75 117 73 114 L25 55 Q23 52 26 50Z',
     },
-    NEN_NEEDLE,
-    { d: 'M54 98 C56 70 84 50 108 56', role: 'soft' },
-  ],
-  // Three of Hisoka's playing cards flying up off the ring at angles, each
-  // with its thickness, the near card's pip in tint, and under each a band
-  // of his aura stretched like pulled gum down to the floor: the cards he
-  // throws at Kastro, held to the floor with Bungee Gum, episode 32 /
-  // chapter 54. His own Bungee Gum stage, chapter 55, shares the bands.
-  'bungee-gum': [
-    ...moved(CARD, 'translate(38 102) rotate(-22)'),
-    ...moved(CARD, 'translate(122 104) rotate(20)'),
-    ...moved(
-      [...CARD, { d: PIP, role: 'accent' }],
-      'translate(80 80) rotate(6) scale(1.2)',
-    ),
-    { d: PIP, role: 'soft', transform: 'translate(38 102) rotate(-22)' },
-    { d: PIP, role: 'soft', transform: 'translate(122 104) rotate(20)' },
-    ...moved([GUM_BANDS], 'translate(80 184) scale(2 1.5) translate(-80 -184)'),
-    { d: 'M14 184 H146', role: 'ambient', dashed: true },
-  ],
-  // A square handkerchief draped over the end of a forearm, its corners
-  // hanging in soft folds, its hem in tint and the underside hatched where
-  // it turns away: the cloth Hisoka throws over his severed arm in the
-  // Kastro match, episode 32 / chapter 54, given the texture of skin with
-  // Texture Surprise.
-  'texture-surprise': [
-    { d: 'M4 150 C30 128 52 110 74 98 M18 178 C44 158 70 140 92 128' },
+    { d: 'M28 60 L71 117 Q75 122 80 118 L119 89 L120 84' },
     {
-      d: 'M70 96 Q90 60 122 64 Q144 70 142 96 L150 128 Q132 120 120 138 L110 164 Q98 146 82 148 L62 134 Q76 118 70 96 Z',
+      d: 'M52 45 Q68 57 88 56 Q83 73 91 93 Q72 80 55 81 Q60 63 52 45Z M35 54 l2 -5 5 1 -2 5Z M102 84 l2 -5 5 1 -2 5Z',
+      role: 'accent',
+    },
+    { d: 'M78 26 L129 41 Q132 42 131 45 L118 78 M88 39 L120 48 L114 67' },
+    {
+      d: 'M84 114 Q115 131 148 132 M83 119 Q110 140 149 148 M99 108 L129 118 M14 41 L7 34 M28 33 L23 21',
+      role: 'ambient',
+    },
+    { d: 'M131 93 L149 86 L140 103 L129 107Z' },
+  ],
+  'texture-surprise': [
+    {
+      d: 'M9 134L38 122M9 177L62 159M101 71L116 58L111 37Q116 26 123 37L130 47L136 23Q145 16 145 30L142 57Q157 68 143 85L123 103',
+    },
+    {
+      d: 'M26 104Q65 110 96 53Q105 89 139 107Q110 140 70 172Q54 129 26 104Z',
       role: 'accent',
     },
     {
-      d: 'M96 72 Q104 100 100 140 M120 66 Q126 96 132 122 M84 86 Q88 112 84 140',
-      role: 'soft',
+      d: 'M40 112Q68 117 96 74M71 159Q100 135 126 106M56 119L83 114M92 130L111 107',
     },
     {
-      d: 'M114 140 l6 -8 M106 150 l6 -8 M138 118 l6 -6 M66 128 l6 -6',
+      d: 'M13 83Q49 99 79 65M20 70L47 76M117 155L146 129M102 178L125 158',
       role: 'ambient',
     },
-    shadow(84, 188, 50),
   ],
 } satisfies Drawings
