@@ -440,7 +440,7 @@ export const kakinChronicles = {
   'theta': [
     told(
       376,
-      { it: 'La prova dell’acqua', en: 'The water divination' },
+      { it: 'L’acqua bolle', en: 'The water boils' },
       {
         it: '[[danjin|Danjin]] riferisce a [[tserriednich-hui-guo-rou|Tserriednich]] la morte di [[myuhan|Myuhan]]. Il principe ipotizza che [[kurapika|Kurapika]] sia un manipolatore che deve insegnare il Nen per attivare la sua capacità. Teta resta colpita dalla rapidità del suo ragionamento e ripensa alla ferita che la bestia del principe le ha lasciato. Poi Tserriednich vuole fare la prova dell’acqua: è uno specialista, e l’acqua bolle, si sporca e manda un odore putrido, con orrore di Teta.',
         en: '[[danjin|Danjin]] reports [[myuhan|Myuhan]]’s death to [[tserriednich-hui-guo-rou|Tserriednich]]. The prince suggests that [[kurapika|Kurapika]] may be a Manipulator who must teach Nen to activate his ability. Theta is struck by how fast he reasons and thinks back to the wound his beast left on her. Then Tserriednich wants to take the water divination test: he is a Specialist, and the water boils, turns filthy and gives off a putrid smell, to Theta’s horror.',

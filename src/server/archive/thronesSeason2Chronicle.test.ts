@@ -341,7 +341,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 17,
     chapter: 114,
-    title: 'King of Qarth',
+    title: 'A secret alliance',
   },
   {
     id: 'xaro-xhoan-daxos',
@@ -615,7 +615,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 19,
     chapter: 132,
-    title: 'The wildfire',
+    title: 'The trap in the bay',
   },
   {
     id: 'davos-seaworth',
@@ -3058,7 +3058,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 17,
     chapter: 124,
-    title: 'Walnut shells',
+    title: 'The hounds lose the scent',
   },
   {
     id: 'dagmer',

@@ -678,7 +678,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 35,
     chapter: 212,
-    title: 'The wedding at the tower',
+    title: 'Not at the Eyrie',
   },
   {
     id: 'lysa-arryn',
@@ -897,7 +897,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 31,
     chapter: 206,
-    title: 'The golden hand',
+    title: 'No longer a Lannister',
   },
   {
     id: 'jaime-lannister',

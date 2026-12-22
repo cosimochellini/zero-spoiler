@@ -4399,7 +4399,7 @@ export const season1Chronicles = {
     // book story at the episode that adapts its chapter.
     onScreen(
       [31, 206],
-      { it: 'La mano d’oro', en: 'The golden hand' },
+      { it: 'Non più un Lannister', en: 'No longer a Lannister' },
       {
         it: '[[tywin-lannister|Tywin]] fa forgiare da Ghiaccio, lo spadone degli Stark, due spade nuove, e ne regala una a Jaime. Tywin vuole che Jaime lasci la Guardia reale e torni a Castel Granito come erede di Tywin. Jaime rifiuta, e Tywin risponde di non considerarlo più un Lannister. [[qyburn|Qyburn]] applica al moncherino di Jaime la mano d’oro fatta fare da [[cersei-lannister|Cersei]], ma quando Jaime cerca di baciarla, Cersei si volta dall’altra parte: Jaime, dice, è tornato troppo tardi. Con [[meryn-trant|ser Meryn Trant]] e re [[joffrey-baratheon|Joffrey]], Jaime stabilisce i posti di guardia per le nozze reali. Quando Joffrey si vanta di aver vinto la guerra, Jaime gli ricorda che [[stannis-baratheon|Stannis]] è ancora vivo. Joffrey sfoglia il libro della Guardia reale, deride la pagina di Jaime, così breve, e chiede se un uomo con una mano sola possa proteggere un re.',
         en: '[[tywin-lannister|Tywin]] has Ice, the Starks’ greatsword, forged into two new swords, and gives one to Jaime. Tywin wants Jaime to leave the Kingsguard and go home to Casterly Rock as Tywin’s heir. Jaime refuses, and Tywin answers that Jaime is no longer a Lannister to him. [[qyburn|Qyburn]] fits Jaime’s stump with the golden hand [[cersei-lannister|Cersei]] has had made, but when Jaime tries to kiss her, Cersei turns away: Jaime, she says, came back too late. With [[meryn-trant|Ser Meryn Trant]] and King [[joffrey-baratheon|Joffrey]], Jaime goes over the guard posts for the royal wedding. When Joffrey boasts that he has won the war, Jaime reminds him that [[stannis-baratheon|Stannis]] is still alive. Joffrey leafs through the book of the Kingsguard, mocks how short Jaime’s page is, and asks whether a one-handed man can guard a king.',
@@ -10389,7 +10389,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [35, 212],
-      { it: 'Le nozze alla torre', en: 'The wedding at the tower' },
+      { it: 'Non al Nido dell’Aquila', en: 'Not at the Eyrie' },
       {
         it: 'Lysa arriva con un piccolo seguito alla torre nelle Dita dove è sbarcato [[petyr-baelish|Petyr Baelish]], e pretende che lui la sposi lì, subito, invece che al Nido dell’Aquila. Vuole dargli un altro figlio: anni fa il padre le ha fatto perdere il primo. Il mattino dopo Petyr dice a [[sansa-stark|Sansa]], che ora chiama Alayne Stone, che Lysa sa chi è lei. Lysa non vuole la nipote intorno, ma intende darla in sposa al figlio, [[robin-arryn|Robin]].',
         en: 'Lysa comes with a small retinue to the tower in the Fingers where [[petyr-baelish|Petyr Baelish]] has landed, and insists that he marry her there and then, not at the Eyrie. She wants to give him another child: years ago her father took their first one from her. The next morning Petyr tells [[sansa-stark|Sansa]], whom he now calls Alayne Stone, that Lysa knows who she is. Lysa does not want her niece around, but means to marry Sansa to her own son, [[robin-arryn|Robin]].',
@@ -13702,7 +13702,7 @@ export const season1Chronicles = {
   'catelyn-stark': [
     onScreen(
       [1, 3],
-      { it: 'Una lettera segreta', en: 'The letter from her sister' },
+      { it: 'Una lettera dalla sorella', en: 'The letter from her sister' },
       {
         it: 'Un corvo porta a Grande Inverno la notizia che Jon Arryn, che era Primo Cavaliere del Re, è morto, e Catelyn la riferisce al marito [[eddard-stark|Eddard]]. Re Robert e gran parte della corte stanno venendo a nord. Catelyn sorprende il figlio [[bran-stark|Bran]] ad arrampicarsi sulle mura del castello e gli fa promettere di smettere, pur sapendo che mente. Al banchetto lei e la regina Cersei si scambiano parole cortesi. Quella notte maestro Luwin porta una lettera segreta della sorella di Catelyn: Jon Arryn è stato assassinato e i Lannister cospirano contro il re. Catelyn preferirebbe che Eddard restasse, ma lui accetta l’offerta del re di diventare il suo Primo Cavaliere.',
         en: 'A raven brings word to Winterfell that Jon Arryn, who was Hand of the King, is dead, and Catelyn breaks the news to her husband [[eddard-stark|Eddard]]. King Robert and much of his court are riding north. Catelyn catches her son [[bran-stark|Bran]] climbing the castle walls and makes him promise to stop, knowing that he is lying. At the feast she and Queen Cersei exchange polite words. That night Maester Luwin brings a secret letter from her sister: Jon Arryn was murdered, and the Lannisters are plotting against the king. Catelyn would rather Eddard stayed, but he accepts the king’s offer to be his Hand.',

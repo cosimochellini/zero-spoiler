@@ -96,7 +96,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [17, 114],
-      { it: 'Re di Qarth', en: 'King of Qarth' },
+      { it: 'Un’alleanza segreta', en: 'A secret alliance' },
       {
         it: 'Xaro si dice affranto per non aver mantenuto la promessa di proteggere [[daenerys-targaryen|Daenerys]], e riunisce i Tredici nella sua dimora per ascoltarla. Lì uno stregone confessa di aver rubato i draghi e proclama Xaro re di Qarth, e i doppi dello stregone uccidono gli altri membri dei Tredici. Xaro si era alleato in segreto con lo stregone per diventare re.',
         en: 'Xaro claims to be distressed at breaking his promise to protect [[daenerys-targaryen|Daenerys]], and gathers the Thirteen in his house to hear her. There a warlock admits to stealing her dragons and proclaims Xaro King of Qarth, and the warlock’s doubles kill the rest of the Thirteen. Xaro had made a secret alliance with the warlock to become king.',
@@ -191,7 +191,10 @@ export const season2Chronicles = {
     ),
     inBooks(
       [40, 186],
-      { it: 'Un tokar in fiamme', en: 'A tokar on fire' },
+      {
+        it: 'Più difficile che uccidere uno schiavista',
+        en: 'Harder than killing a slaver',
+      },
       {
         it: 'Fuori Yunkai, [[grazdan-mo-eraz|Grazdan mo Eraz]] minaccia [[daenerys-targaryen|Daenerys]]: se Yunkai vincerà, lei sarà venduta come schiava di piacere. A una parola di Daenerys, “dracarys”, Drogon dà fuoco al tokar di Grazdan. Grazdan protesta che gli era stato promesso un salvacondotto, e avverte che Yunkai riempirà il cielo di frecce se i draghi si avvicineranno alla città: uccidere un drago non è così difficile. Più difficile che uccidere uno schiavista, risponde Daenerys.',
         en: 'Outside Yunkai, [[grazdan-mo-eraz|Grazdan mo Eraz]] threatens [[daenerys-targaryen|Daenerys]]: if Yunkai wins, she will be sold as a bedslave. At her word, “dracarys”, Drogon sets Grazdan’s tokar alight. Grazdan protests that he was promised safe conduct, and warns that Yunkai will fill the air with arrows if the dragons come near the city: killing a dragon is not so hard. Harder than killing a slaver, Daenerys answers.',
@@ -878,7 +881,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [19, 132],
-      { it: 'L’altofuoco', en: 'The wildfire' },
+      { it: 'La trappola nella baia', en: 'The trap in the bay' },
       {
         it: 'Di notte la flotta di Davos entra nella baia davanti ad Approdo del Re. Il piano è distruggere la flotta reale e sbarcare sotto le mura, ma la flotta reale non c’è: da sola, una nave perde altofuoco nell’acqua. Davos capisce troppo tardi che è una trappola e grida alle navi di allontanarsi. Al segnale di [[tyrion-lannister|Tyrion]], [[bronn|Bronn]] scocca una freccia infuocata. L’esplosione distrugge l’avanguardia della flotta e la nave di Davos, e uccide suo figlio [[matthos-seaworth|Matthos]]. Lo scoppio sbalza Davos fuori bordo.',
         en: 'At night Davos’s fleet sweeps into the bay before King’s Landing. The plan is to destroy the royal fleet and land under the walls, but the royal fleet is not there: a lone ship is leaking wildfire into the water. Davos sees too late that it is a trap and shouts at the ships to turn away. At [[tyrion-lannister|Tyrion]]’s signal, [[bronn|Bronn]] looses a flaming arrow. The explosion destroys the vanguard of the fleet and Davos’s ship, and kills his son [[matthos-seaworth|Matthos]]. The blast throws Davos overboard.',
@@ -2808,7 +2811,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [17, 124],
-      { it: 'Gusci di noce', en: 'Walnut shells' },
+      { it: 'I cani perdono la traccia', en: 'The hounds lose the scent' },
       {
         it: 'Quando [[osha|Osha]] fugge con i ragazzi Stark, Dagmer guarda con approvazione [[theon-greyjoy|Theon]] che picchia l’uomo di ferro che ha dato la colpa a Theon. Va a caccia con Theon e i cani. In una fattoria il pastore giura di non aver visto nessuno, ma Dagmer trova gusci di noce rotti, che a [[rickon-stark|Rickon]] piacciono tanto: i ragazzi sono passati di lì. I cani perdono la traccia. Theon torna a Grande Inverno con due corpi bruciati di bambini e dice che sono [[bran-stark|Bran]] e Rickon.',
         en: 'When [[osha|Osha]] escapes with the Stark boys, Dagmer watches with approval as [[theon-greyjoy|Theon]] beats the ironman who blamed Theon for it. He rides with Theon and the hounds on the hunt. At a shepherd’s farm the farmer swears he has seen no one, but Dagmer finds cracked walnut shells, which [[rickon-stark|Rickon]] loves, so the boys have been there. The hounds lose the scent. Theon returns to Winterfell with two burned bodies of children and says they are [[bran-stark|Bran]] and Rickon.',

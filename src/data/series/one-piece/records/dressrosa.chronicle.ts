@@ -764,7 +764,10 @@ export const dressrosaChronicles = {
     {
       episode: 637,
       value: {
-        title: { it: 'Una coppia di malvagi', en: 'A pair of evils' },
+        title: {
+          it: 'Di fronte e alle spalle',
+          en: 'From the front and from behind',
+        },
         body: {
           it: 'Nella battaglia reale del blocco B Abdullah affronta gli avversari di fronte mentre [[jeet|Jeet]] li colpisce alle spalle, e quando una delle vittime li chiama vigliacchi, i due ridono che il suono della parola gli piace. Il cronista li chiama una coppia di malvagi. Con gli stessi trucchi sporchi mettono fuori gioco anche [[tank-lepanto|Tank Lepanto]], capitano dell’Esercito di autodifesa di Dressrosa, tra le proteste del pubblico, poi restano sul ring a sfidare chiunque voglia sanguinare a farsi avanti. Si fa avanti [[bellamy|Bellamy]], che li abbatte tutti e due, e il pubblico lo chiama atroce.',
           en: 'In the block B battle royale Abdullah takes on fighters from the front while [[jeet|Jeet]] cuts them down from behind, and when one of their victims calls them cowards, the pair only laugh that they like the sound of it. The announcer calls them a pair of evils. With the same dirty tricks they put [[tank-lepanto|Tank Lepanto]], captain of Dressrosa’s Self-Defense Army, out of the tournament, to the crowd’s outrage, then stand in the ring daring anyone who wants to bleed to come at them. [[bellamy|Bellamy]] does, and takes them both down, and the crowd calls it atrocious.',

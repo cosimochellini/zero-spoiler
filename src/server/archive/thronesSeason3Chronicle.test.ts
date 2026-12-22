@@ -249,7 +249,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 40,
     chapter: 186,
-    title: 'A tokar on fire',
+    title: 'Harder than killing a slaver',
   },
   {
     id: 'rhaegal',

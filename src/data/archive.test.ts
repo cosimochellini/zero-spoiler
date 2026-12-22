@@ -791,6 +791,15 @@ const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
   },
 }
 
+const LEADING_ARTICLE = {
+  en: /^(?:an?|the)\s+/iu,
+  it: /^(?:(?:il|lo|la|i|gli|le|un|uno|una)\s+|(?:l|un)’)/iu,
+}
+
+/** A title without its case and leading article. */
+const bareTitle = (title: string, locale: 'en' | 'it'): string =>
+  title.replace(LEADING_ARTICLE[locale], '').toLowerCase()
+
 describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
   const STORIES = archive.characters.flatMap((character) =>
     archive
@@ -840,6 +849,9 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
     }
     const differing: Record<string, string[]> = {}
     for (const [key, filed] of byKey) {
+      // A merged event shows one Italian title too.
+      const italianTitles = new Set(filed.map(({ story }) => story.title.it))
+      expect([...italianTitles], key).toHaveLength(1)
       const texts = new Set(filed.map(({ story }) => story.body.en))
       if (texts.size > 1) {
         differing[key] = filed
@@ -855,8 +867,9 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
     'gives each event of an arc a %s title of its own',
     (locale) => {
       // The home page and the arc pages list events by title, so two events of
-      // one arc under one title read as a duplicate (#2284). An event is what
-      // `eventsOf` gathers: one gate, source and English title.
+      // one arc under one title read as a duplicate (#2284), also when only
+      // the case or a leading article differs. An event is what `eventsOf`
+      // gathers: one gate, source and English title.
       const { at } = arcTableOf(archive)
       const eventsByTitle = new Map<string, Set<string>>()
       for (const { gate, story } of archive.stories) {
@@ -867,7 +880,7 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
         )
         for (const unit of units) {
           const arc = at(unit, thresholdIn(gate, unit))?.id ?? ''
-          const title = `${unit} ${arc}: ${story.title[locale]}`
+          const title = `${unit} ${arc}: ${bareTitle(story.title[locale], locale)}`
           eventsByTitle.set(
             title,
             (eventsByTitle.get(title) ?? new Set()).add(event),
