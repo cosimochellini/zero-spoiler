@@ -7982,6 +7982,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2126043",
       "contentSha256": "4c84880b172a0d898f146f191215603e8bbc4a6908bc6ff98cd6d6782f45d254"
     },
+    "en-Charlotte_Galette.json": {
+      "locale": "en",
+      "title": "Charlotte Galette",
+      "revision": 2133111,
+      "revisionDate": "2026-09-20T16:34:02Z",
+      "url": "https://onepiece.fandom.com/wiki/Charlotte_Galette",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2133111",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133111",
+      "contentSha256": "595169943994975437460e899b39a6ef6adf1fc2933e6421e3dd244f2afffced"
+    },
     "en-Charlotte_Katakuri-821.json": {
       "locale": "en",
       "title": "Charlotte Katakuri",
@@ -16442,6 +16452,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2110304",
       "contentSha256": "08e71af84489a3d3883e683c55933f1a4e5f7d22325b820d34772a735039459b"
     },
+    "en-Jinbe/History/During_and_After_the_Timeskip.json": {
+      "locale": "en",
+      "title": "Jinbe/History/During and After the Timeskip",
+      "revision": 2141319,
+      "revisionDate": "2026-12-15T03:55:15Z",
+      "url": "https://onepiece.fandom.com/wiki/Jinbe/History/During_and_After_the_Timeskip",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2141319",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2141319",
+      "contentSha256": "c0271189a39beb54f66ae935d0a76bb1ee440c98319f23ad2b8c978758bda95f"
+    },
     "en-Jinbe/Personality_and_Relationships.r2122969.json": {
       "locale": "en",
       "title": "Jinbe/Personality and Relationships",
@@ -17811,6 +17831,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&redirects=1&format=json&formatversion=2&titles=Salome",
       "contentSha256": "c8c63c4b76462d88058225d4c61246af3db584bcbce73551562a8401194c0899",
       "locale": "en"
+    },
+    "en-Sanji/History/During_and_After_the_Timeskip.json": {
+      "locale": "en",
+      "title": "Sanji/History/During and After the Timeskip",
+      "revision": 2141294,
+      "revisionDate": "2026-12-14T21:10:10Z",
+      "url": "https://onepiece.fandom.com/wiki/Sanji/History/During_and_After_the_Timeskip",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2141294",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2141294",
+      "contentSha256": "df4aa0f8129dbc531803b367b02b94a792bd4b8fe6e883cf663b6f0c60da0371"
     },
     "en-Sanjuan_Wolf.r2131579.json": {
       "title": "Sanjuan Wolf",

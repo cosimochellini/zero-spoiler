@@ -42,7 +42,7 @@ describe('Luffy in the Udon mine', () => {
   // The prisoners take the mine in chapter 949, episode 949 (#2235).
   it('is captured, then imprisoned, until the mine falls', () => {
     const steps = statusOf('monkey-d-luffy').filter(
-      ([, episode]) => Number(episode) > 109 && Number(episode) < 1070,
+      ([, episode]) => Number(episode) > 843 && Number(episode) < 1070,
     )
 
     expect(steps).toStrictEqual([
@@ -50,6 +50,37 @@ describe('Luffy in the Udon mine', () => {
       ['imprisoned', 918, 926, 'both'],
       ['alive', 949, 949, 'both'],
     ])
+  })
+})
+
+describe('the holds at Whole Cake Island and Onigashima', () => {
+  // The army takes Luffy and Nami at the end of chapter 846, episode 811, and
+  // Jinbe burns their book in 852 / 819. Galette binds Luffy, Sanji and Reiju
+  // in 871 / 842 and the chateau falls in 872 / 843. The homies hold Nami and
+  // Carrot from 985 / 993 to 987 / 996 (#2256).
+  const LIBRARY = [
+    ['captured', 811, 846, 'both'],
+    ['alive', 819, 852, 'both'],
+  ]
+  const ROOF = [
+    ['captured', 842, 871, 'both'],
+    ['alive', 843, 872, 'both'],
+  ]
+  const HOMIES = [
+    ['captured', 993, 985, 'both'],
+    ['alive', 996, 987, 'both'],
+  ]
+
+  it.each([
+    { owner: 'monkey-d-luffy', held: [...LIBRARY, ...ROOF] },
+    { owner: 'nami', held: [...LIBRARY, ...HOMIES] },
+    { owner: 'sanji', held: ROOF },
+  ])('holds $owner, and frees them each time', ({ held, owner }) => {
+    const steps = statusOf(owner).filter(
+      ([, episode]) => Number(episode) > 109 && Number(episode) < 1000,
+    )
+
+    expect(steps.slice(0, held.length)).toStrictEqual(held)
   })
 })
 
@@ -79,6 +110,21 @@ describe('the stories that tell a capture', () => {
     { owner: 'usopp', en: 'Water, then a cage', at: [106, 169] },
     { owner: 'smoker', en: 'In the cage with the pirates', at: [106, 169] },
     { owner: 'smoker', en: 'Saved by a pirate', at: [109, 176] },
+    { owner: 'monkey-d-luffy', en: 'Taken by the army', at: [811, 846] },
+    { owner: 'nami', en: 'Taken by the army', at: [811, 846] },
+    { owner: 'monkey-d-luffy', en: 'The Prisoner Library', at: [819, 852] },
+    { owner: 'nami', en: 'The Prisoner Library', at: [819, 852] },
+    { owner: 'jinbe', en: 'The Prisoner Library', at: [819, 852] },
+    { owner: 'monkey-d-luffy', en: 'Held on the roof', at: [842, 871] },
+    { owner: 'sanji', en: 'Held on the roof', at: [842, 871] },
+    {
+      owner: 'monkey-d-luffy',
+      en: 'Out of the falling castle',
+      at: [843, 872],
+    },
+    { owner: 'sanji', en: 'Out of the falling castle', at: [843, 872] },
+    { owner: 'nami', en: 'Caught', at: [993, 985] },
+    { owner: 'nami', en: 'Free again', at: [996, 987] },
   ])('opens $owner’s “$en” at $at.0/$at.1', ({ at, en, owner }) => {
     const story = archive
       .datedOf(recordIn(archive, owner), 'chronicle')
