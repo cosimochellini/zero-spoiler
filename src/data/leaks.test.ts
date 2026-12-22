@@ -1508,6 +1508,13 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   },
   {
     slug: 'one-piece',
+    id: 'kuzan',
+    episode: 276,
+    chapter: 393,
+    name: { en: 'Kuzan', it: 'Kuzan' },
+  },
+  {
+    slug: 'one-piece',
     id: 'gold-roger',
     episode: 91,
     chapter: 154,

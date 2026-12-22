@@ -1368,8 +1368,8 @@ const retained = {
     character: 'jaguar-d-saul',
     type: { en: 'Friend who protects her', it: 'Amico che la protegge' },
     summary: {
-      en: 'Saul protects Robin during the destruction of Ohara before Kuzan freezes him.',
-      it: 'Sauro protegge Robin durante la distruzione di Ohara prima che Kuzan lo congeli.',
+      en: 'Saul protects Robin during the destruction of Ohara before Aokiji, then a vice admiral, freezes him.',
+      it: 'Sauro protegge Robin durante la distruzione di Ohara prima che Aokiji, allora viceammiraglio, lo congeli.',
     },
   },
   robinOlviaLate: {
