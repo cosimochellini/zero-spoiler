@@ -486,7 +486,7 @@ export const CHRONICLE_SOURCES = {
     },
     273: {
       source: 'https://onepiece.fandom.com/wiki/Episode_273',
-      note: 'Candidate 272–273 (Qref ep=272,273). Luffy only announces Gear 2 at the end of 272; the Jet Pistol, Blueno recognising Soru, the Tekkai Go and the Jet Bazooka that drops him are all in 273.',
+      note: 'Candidate 272–273 (Qref ep=272,273). Luffy only announces Gear 2 at the end of 272; the Jet Pistol, Blueno recognising Soru, the Tekkai Go and the Jet Bazooka that drops him are all in 273. #2344: chapter 388, where the Jet Bazooka drops him.',
     },
     278: {
       source: 'https://onepiece.fandom.com/wiki/Episode_278',
@@ -2070,7 +2070,7 @@ export const CHRONICLE_SOURCES = {
   'kuzan': {
     227: {
       source: 'https://onepiece.fandom.com/wiki/Episode_227',
-      note: 'Threshold entry. Episode 226 only ends with Chopper waking a sleeping man whom Robin names as Aokiji; 227 has the lazy-justice talk, the castaways who saw him cycle on the sea, the Ice Age road with the Sea King, the grandfather remark, Robin shattering him, and the frozen fist, arm, leg and Robin. The anime replaces the manga’s old man Tonjit with stranded castaways, so no old man’s house appears.',
+      note: 'Threshold entry. Episode 226 only ends with Chopper waking a sleeping man whom Robin names as Aokiji; 227 has the lazy-justice talk, the castaways who saw him cycle on the sea, the Ice Age road with the Sea King, the grandfather remark, Robin shattering him, and the frozen fist, arm, leg and Robin. The anime replaces the manga’s old man Tonjit with stranded castaways, so no old man’s house appears. #2344: the rock, Chopper waking him and the castaways are cut: chapter 319 freezes the sea for Tonjit and Shelly, so the story says only that people had no way across.',
     },
     228: {
       source: 'https://onepiece.fandom.com/wiki/Episode_228',
@@ -2132,7 +2132,7 @@ export const CHRONICLE_SOURCES = {
   'rob-lucci': {
     '230': {
       source: 'https://onepiece.fandom.com/wiki/Episode_230',
-      note: 'Debut: the Galley-La shipwrights beat Mikazuki’s crew with a cannon and the Straw Hats find a crowd praising the shipwrights, including Lucci (episode 230 subtitles also cheer Lulu and Tilestone); Hattori debuts with him here (Hattori page, ch.323/ep.230). The ventriloquism is not in the ep.230 summaries (History cites it at ep.232), so the story only says a pigeon is perched on him. Second pass: the claim that the women think him handsome was unattested and removed. Chapter (#169): the last event is chapter 324, at or below the record’s own chapter 326, so no pin.',
+      note: 'Debut: the Galley-La shipwrights beat Mikazuki’s crew with a cannon and the Straw Hats find a crowd praising the shipwrights, including Lucci (episode 230 subtitles also cheer Lulu and Tilestone); Hattori debuts with him here (Hattori page, ch.323/ep.230). The ventriloquism is not in the ep.230 summaries (History cites it at ep.232), so the story only says a pigeon is perched on him. Second pass: the claim that the women think him handsome was unattested and removed. Chapter (#169): the last event is chapter 324, at or below the record’s own chapter 326, so no pin. #2344: the cannon is cut, chapter 323 only has the pirates beaten with ease, and so is the closing line that hinted at more.',
     },
     '232': {
       source: 'https://onepiece.fandom.com/wiki/Episode_232',
@@ -2515,7 +2515,7 @@ export const CHRONICLE_SOURCES = {
   'itomimizu': {
     209: {
       source: 'https://onepiece.fandom.com/wiki/Episode_209',
-      note: "Threshold entry: anime debut in the Donut Race start (Char Box / both wikis; the Ch 306 self-introduction as the official is adapted here; IT Episodio 209 lists Lombrico and Chuchun). EN Episode_209 Short Summary: the first Davy Back Fight round is a boat race around the island, and Zoro and Chopper's boat is eliminated. IT Episodio 209: boats of three barrels and two oars, the Straw Hats in three groups against seven Foxy boats, exploding barrels, the Foxy Pirates’ offers of food, drink and female company, and Zoro destroying two enemy boats in a blast that disqualifies his own. Itomimizu page History: commentator riding the Super Sparrow Chuchun for a better view. The snail microphone (a named record) is not named. Chapter (#169): 308, the last event: Foxy Pirates’ tricks of food, drink and women against the Straw Hats (Chapter_308: food for Luffy, women for Sanji, rum for Zoro).",
+      note: "Threshold entry: anime debut in the Donut Race start (Char Box / both wikis; the Ch 306 self-introduction as the official is adapted here; IT Episodio 209 lists Lombrico and Chuchun). EN Episode_209 Short Summary: the first Davy Back Fight round is a boat race around the island, and Zoro and Chopper's boat is eliminated. IT Episodio 209: boats of three barrels and two oars, the Straw Hats in three groups against seven Foxy boats, exploding barrels, the Foxy Pirates’ offers of food, drink and female company, and Zoro destroying two enemy boats in a blast that disqualifies his own. Itomimizu page History: commentator riding the Super Sparrow Chuchun for a better view. The snail microphone (a named record) is not named. Chapter (#169): 308, the last event: Foxy Pirates’ tricks of food, drink and women against the Straw Hats (Chapter_308: food for Luffy, women for Sanji, rum for Zoro). #2344: the three and seven boats, the barrels and Zoro’s blast are the anime’s alone and cut: in chapters 306 to 308 each side has one boat, Nami, Usopp and Robin’s against Porche’s.",
     },
     212: {
       source: 'https://onepiece.fandom.com/wiki/Episode_212',
@@ -2525,7 +2525,7 @@ export const CHRONICLE_SOURCES = {
   'pickles': {
     210: {
       source: 'https://onepiece.fandom.com/wiki/Episode_210',
-      note: 'Threshold entry. Episode_210 Long Summary: after Foxy’s Noro Noro no Mi slows the Barrel Tiger so the Cutie Wagon (Porche) wins and Foxy takes Tony Tony Chopper, the Straw Hats, unable to change their order, have only Zoro and Sanji for the Groggy Ring, where each team has one player as the ball to be put through the other team’s ring, and Foxy introduces his teammates, the Groggy Monsters Hamburg, Pickles and Big Pan.',
+      note: 'Threshold entry. Episode_210 Long Summary: after Foxy’s Noro Noro no Mi slows the Barrel Tiger so the Cutie Wagon (Porche) wins and Foxy takes Tony Tony Chopper, the Straw Hats, unable to change their order, have only Zoro and Sanji for the Groggy Ring, where each team has one player as the ball to be put through the other team’s ring, and Foxy introduces his teammates, the Groggy Monsters Hamburg, Pickles and Big Pan. #2344: who explains the rules is left out: Foxy in the anime, Itomimizu in chapter 309.',
     },
     211: {
       source: 'https://onepiece.fandom.com/wiki/Episode_211',
@@ -2539,7 +2539,7 @@ export const CHRONICLE_SOURCES = {
   'big-pan': {
     210: {
       source: 'https://onepiece.fandom.com/wiki/Episode_210',
-      note: 'Threshold entry. Episode_210 Long Summary: after Foxy’s Noro Noro no Mi slows the Barrel Tiger so the Cutie Wagon (Porche) wins and Foxy takes Tony Tony Chopper as the prize, the Straw Hats, unable to change their order, have only Zoro and Sanji for the Groggy Ring, where each team has one player as the ball to be put through the other team’s ring, and Foxy introduces the Groggy Monsters Hamburg, Pickles and Big Pan. Size relative to the others: Big Pan page Appearance (Qref intro, ch 309 / ep 210). Chapter (#169): the last event is chapter 309, at or below the record’s own chapter 315, so no pin.',
+      note: 'Threshold entry. Episode_210 Long Summary: after Foxy’s Noro Noro no Mi slows the Barrel Tiger so the Cutie Wagon (Porche) wins and Foxy takes Tony Tony Chopper as the prize, the Straw Hats, unable to change their order, have only Zoro and Sanji for the Groggy Ring, where each team has one player as the ball to be put through the other team’s ring, and Foxy introduces the Groggy Monsters Hamburg, Pickles and Big Pan. Size relative to the others: Big Pan page Appearance (Qref intro, ch 309 / ep 210). Chapter (#169): the last event is chapter 309, at or below the record’s own chapter 315, so no pin. #2344: who explains the rules is left out: Foxy in the anime, Itomimizu in chapter 309.',
     },
     211: {
       source: 'https://onepiece.fandom.com/wiki/Episode_211',
@@ -2565,7 +2565,7 @@ export const CHRONICLE_SOURCES = {
     },
     274: {
       source: 'https://onepiece.fandom.com/wiki/Episode_274',
-      note: "Episode_272 Long Summary: Yokozuna blocks a Juror's ball with his strength; Zoro cuts open the Courthouse door. Episode_273: Yokozuna and the Franky Family hold the door to cover the crew's backs, and the Marines cannot believe Yokozuna is keeping them out. Episode_274: Yokozuna falls under the Jurors' iron balls and the giants cover him, as Oimo and Kashii stop the Marines' shielded charge.",
+      note: "Episode_272 Long Summary: Yokozuna blocks a Juror's ball with his strength; Zoro cuts open the Courthouse door. Episode_273: Yokozuna and the Franky Family hold the door to cover the crew's backs, and the Marines cannot believe Yokozuna is keeping them out. Episode_274: Yokozuna falls under the Jurors' iron balls and the giants cover him, as Oimo and Kashii stop the Marines' shielded charge. #2344: chapter 390, where he falls and the giants arrive.",
     },
   },
   'hattori': {
@@ -2593,7 +2593,7 @@ export const CHRONICLE_SOURCES = {
     },
     256: {
       source: 'https://onepiece.fandom.com/wiki/Episode_256',
-      note: "Episode_256 Long Summary: Lulu and Tilestone, aboard the Rocketman with Paulie to avenge Iceburg, are greatly surprised when Paulie names the culprits Lucci, Kaku, Kalifa and Blueno, though they promised not to be, to Paulie's anger; Luffy then offers an alliance against the common enemy, Paulie and Zambai accept, and the Rocketman nears a large wave. Enies Lobby (arc filed 264) left unnamed.",
+      note: "Episode_256 Long Summary: Lulu and Tilestone, aboard the Rocketman with Paulie to avenge Iceburg, are greatly surprised when Paulie names the culprits Lucci, Kaku, Kalifa and Blueno, though they promised not to be, to Paulie's anger; Luffy then offers an alliance against the common enemy, Paulie and Zambai accept, and the Rocketman nears a large wave. Enies Lobby (arc filed 264) left unnamed. #2344: chapter 366, with the four names and the alliance.",
     },
   },
   'corgi': {
@@ -2672,11 +2672,11 @@ export const CHRONICLE_SOURCES = {
     },
     270: {
       source: 'https://onepiece.fandom.com/wiki/Episode_270',
-      note: 'Episode_268: Paulie helps the Straw Hats get on. Episode_269: Sodom tells Chopper how Franky helped them and they are now loyal to the Franky Family; Sodom page Qref chap 383 ep 269: saved from the stomach of a Sea King, Franky was full and did not eat them. Episode_270: Sodom hit by the cannon in the heart, the Straw Hats board Gomorrah before he collapses; tearful plea to go on without him per Qref chap 383 ep 269 ep2 270. Chapter (#169): the last event is chapter 383, at or below the record’s own chapter 383, so no pin.',
+      note: 'Episode_268: Paulie helps the Straw Hats get on. Episode_269: Sodom tells Chopper how Franky helped them and they are now loyal to the Franky Family; Sodom page Qref chap 383 ep 269: saved from the stomach of a Sea King, Franky was full and did not eat them. Episode_270: Sodom hit by the cannon in the heart, the Straw Hats board Gomorrah before he collapses; tearful plea to go on without him per Qref chap 383 ep 269 ep2 270. Chapter (#169): 383, the last event: Sodom is hit and tells the crew to go on.',
     },
     272: {
       source: 'https://onepiece.fandom.com/wiki/Episode_272',
-      note: 'Episode_271: Gomorrah knocked down by one of the Guilty Jury; he tells Chopper he can still move and gets up. Episode_272: hit by the giant iron balls, his head hit and blinded, crashing into buildings; Chopper says he promised Sodom to take them to the courtyard and wants to help rescue Franky, who saved them both; Zoro and Sanji break through the building at a dead end; Gomorrah collapses, having reached the Courthouse Plaza.',
+      note: 'Episode_271: Gomorrah knocked down by one of the Guilty Jury; he tells Chopper he can still move and gets up. Episode_272: hit by the giant iron balls, his head hit and blinded, crashing into buildings; Chopper says he promised Sodom to take them to the courtyard and wants to help rescue Franky, who saved them both; Zoro and Sanji break through the building at a dead end; Gomorrah collapses, having reached the Courthouse Plaza. #2344: chapter 385, which ends as Gomorrah collapses in front of the courthouse.',
     },
   },
   'baskerville': {
@@ -2686,7 +2686,7 @@ export const CHRONICLE_SOURCES = {
     },
     274: {
       source: 'https://onepiece.fandom.com/wiki/Episode_274',
-      note: 'Episode_273: the Three-Headed Judge reports to Spandam that the pirates are in the courthouse, begins a trial, is ignored, jumps up angry at Zoro, and the Franky Family pull him back down by his legs. Episode_274: Spandam orders Baskerville to guard the drawbridge to the Tower of Justice at all costs; he reveals the Jurors are pirates condemned to death who only ever say Guilty. Filed at 274; the term Tower of Justice is avoided before 284.',
+      note: 'Episode_273: the Three-Headed Judge reports to Spandam that the pirates are in the courthouse, begins a trial, is ignored, jumps up angry at Zoro, and the Franky Family pull him back down by his legs. Episode_274: Spandam orders Baskerville to guard the drawbridge to the Tower of Justice at all costs; he reveals the Jurors are pirates condemned to death who only ever say Guilty. Filed at 274; the term Tower of Justice is avoided before 284. #2344: chapter 390, where he says what the jurors are; the order to hold the drawbridge is in 389.',
     },
     284: {
       source: 'https://onepiece.fandom.com/wiki/Episode_284',
@@ -2734,7 +2734,7 @@ export const CHRONICLE_SOURCES = {
   'funkfreed': {
     285: {
       source: 'https://onepiece.fandom.com/wiki/Episode_285',
-      note: 'Threshold entry. Episode_285 Long Summary: Spandam summons Funkfreed, the elephant morphs into a sword, and Spandam tells Robin it was imbued with the power of the Zou Zou no Mi; Short Summary: Chimney follows Spandam, Lucci and Robin down a secret corridor. Chapter 400 p6 (ep 285) for the name. The unnamed dinner scene at 254 is only recapped. Fruit named in English only in the timeline; the Italian fruit name is avoided in the text because it spells a later record. Chapter (#169): the last event is chapter 400, at or below the record’s own chapter 400, so no pin.',
+      note: 'Threshold entry. Episode_285 Long Summary: Spandam summons Funkfreed, the elephant morphs into a sword, and Spandam tells Robin it was imbued with the power of the Zou Zou no Mi; Short Summary: Chimney follows Spandam, Lucci and Robin down a secret corridor. Chapter 400 p6 (ep 285) for the name. The unnamed dinner scene at 254 is only recapped. Fruit named in English only in the timeline; the Italian fruit name is avoided in the text because it spells a later record. Chapter (#169): the last event is chapter 400, at or below the record’s own chapter 400, so no pin. #2344: Spandam’s pet: Funkfreed page, Qref chap 379 p. 10, ep 266; trotting after him had no source.',
     },
     306: {
       source: 'https://onepiece.fandom.com/wiki/Episode_306',

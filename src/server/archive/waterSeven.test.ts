@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { waterSeven } from '~/data/series/one-piece/records/water-seven'
-import { gateCases, opened, recordIds } from '~/test/gates'
+import { gateCases, opened, recordIds, recordIn } from '~/test/gates'
 import { ONE_PIECE_LOADED } from '~/test/series'
 
 import { drawingsFor } from './pages.server'
@@ -42,7 +42,7 @@ const RECORDS = [
   { id: 'tom', episode: 248, chapter: 357 },
   { id: 'spandam', episode: 249, chapter: 360 },
   { id: 'jerry', episode: 253, chapter: 362 },
-  { id: 'wanze', episode: 258, chapter: 368 },
+  { id: 'wanze', episode: 258, chapter: 369 },
   { id: 'nero', episode: 259, chapter: 370 },
   { id: 't-bone', episode: 261, chapter: 371 },
   { id: 'jabra', episode: 264, chapter: 385 },
@@ -51,9 +51,9 @@ const RECORDS = [
   { id: 'sodom-and-gomorrah', episode: 264, chapter: 383 },
   { id: 'enies-lobby', episode: 264, chapter: 376 },
   { id: 'oimo-and-kashi', episode: 265, chapter: 385 },
-  { id: 'baskerville', episode: 267, chapter: 379 },
+  { id: 'baskerville', episode: 267, chapter: 380 },
   { id: 'jaguar-d-saul', episode: 275, chapter: 392 },
-  { id: 'clover', episode: 275, chapter: 391 },
+  { id: 'clover', episode: 275, chapter: 392 },
   { id: 'spandine', episode: 276, chapter: 394 },
   { id: 'nico-olvia', episode: 276, chapter: 393 },
   { id: 'funkfreed', episode: 285, chapter: 400 },
@@ -97,6 +97,36 @@ describe('the Water Seven saga', () => {
       expect(last).toStrictEqual(ice)
       expect(saved).toBeDefined()
       expect(saved).not.toStrictEqual(ice)
+    },
+  )
+
+  // #2344: the records that moved would have carried these stories with them.
+  it.each([
+    ['monkey-d-luffy', 'One step higher', 273, 388],
+    ['yokozuna', 'In front of the courthouse', 274, 390],
+    ['peepley-lulu', 'Four names', 256, 366],
+    ['sodom-and-gomorrah', 'Go on without me', 270, 383],
+    ['sodom-and-gomorrah', 'As far as the courthouse', 272, 385],
+    ['baskerville', 'Guilty', 274, 390],
+  ])(
+    'opens %s’s “%s” at episode %i and chapter %i',
+    (...[id, title, revealedAtEpisode, revealedAtChapter]) => {
+      const story = archive
+        .datedOf(recordIn(archive, id), 'chronicle')
+        .find(({ value }) => value.title.en === title)
+
+      expect(story?.gate).toStrictEqual({
+        revealedAtEpisode,
+        revealedAtChapter,
+      })
+    },
+  )
+
+  // #2344: only the databook gives them one.
+  it.each(['iceburg', 'paulie', 'kiwi-and-mozu', 'zambai'])(
+    'gives %s no birthplace',
+    (id) => {
+      expect(archive.datedOf(recordIn(archive, id), 'origin')).toHaveLength(0)
     },
   )
 })

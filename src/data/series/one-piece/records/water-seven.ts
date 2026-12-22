@@ -12,11 +12,6 @@ const STRAW_HATS = {
   en: 'Straw Hat Pirates',
 }
 
-const WATER_SEVEN = {
-  it: 'Water Seven, Rotta Maggiore',
-  en: 'Water Seven, Grand Line',
-}
-
 const CIPHER_POL_9 = { it: 'Cipher Pol 9', en: 'Cipher Pol 9' }
 
 const CIPHER_POL_0 = { it: 'Cipher Pol 0', en: 'Cipher Pol 0' }
@@ -51,8 +46,8 @@ export const waterSeven: OnePieceSaga = {
       // 304, where the island is first seen, as its drawing shows it.
       name: { it: 'Long Ring Long Land', en: 'Long Ring Long Land' },
       summary: {
-        it: 'Un’isola lunghissima e sottile, dove alberi e animali sono stirati per il lungo e una ciurma sfida chi approda a una gara con gli uomini in palio.',
-        en: 'A very long, very thin island where the trees and the animals are stretched out lengthwise, and a crew challenges whoever lands to a contest for crewmates.',
+        it: 'Un’isola lunghissima e sottile, dove alberi e animali sono stirati per il lungo, e dove un’altra ciurma arriva subito dietro alla Going Merry.',
+        en: 'A very long, very thin island where the trees and the animals are stretched out lengthwise, and where another crew turns up right behind the Going Merry.',
       },
       visual: { art: 'long-ring-long-land-arc', tint: 'acid' },
     },
@@ -228,8 +223,8 @@ export const waterSeven: OnePieceSaga = {
       // Rounded up to 323, the chapter that opens its arc.
       name: { it: 'Puffing Tom', en: 'Puffing Tom' },
       summary: {
-        it: 'Un treno a vapore con le ruote a pale che corre su un binario posato appena sotto il mare, e ogni giorno porta passeggeri, navi e posta da un’isola all’altra.',
-        en: 'A steam train with paddlewheels that runs on a rail laid just under the sea, carrying passengers, ships and mail from island to island every day.',
+        it: 'Un treno a vapore con le ruote a pale che corre su un binario posato appena sotto il mare e porta i passeggeri da un’isola all’altra.',
+        en: 'A steam train with paddlewheels that runs on a rail laid just under the sea, carrying passengers from island to island.',
       },
       visual: { art: 'puffing-tom', tint: 'red' },
     },
@@ -356,8 +351,8 @@ export const waterSeven: OnePieceSaga = {
       nameSaidAt: 237,
       name: { it: 'Kiwi e Mozu', en: 'Kiwi and Mozu' },
       summary: {
-        it: 'Due sorelle della Franky Family con la stessa pettinatura squadrata e due katana dalla guardia quadrata, che parlano quasi sempre all’unisono.',
-        en: 'Two sisters of the Franky Family with the same square haircut and two katanas with square guards, who nearly always speak in unison.',
+        it: 'Due sorelle della Franky Family con la stessa pettinatura squadrata e due katana dalla guardia quadrata, che seguono il loro capo dappertutto e copiano ogni sua mossa.',
+        en: 'Two sisters of the Franky Family with the same square haircut and two katanas with square guards, who follow their boss everywhere and copy his every move.',
       },
       visual: { art: 'kiwi-and-mozu', tint: 'blue' },
     },
@@ -374,8 +369,8 @@ export const waterSeven: OnePieceSaga = {
       nameSaidAt: 234,
       name: { it: 'Zanbai', en: 'Zambai' },
       summary: {
-        it: 'Il vice della Franky Family, che porta un bazooka e guida gli smantellatori quando il capo non c’è.',
-        en: 'The Franky Family’s second in command, who carries a bazooka and leads the dismantlers when the boss is away.',
+        it: 'Uno smantellatore della Franky Family, che porta un bazooka e guida i compagni a Enies Lobby per riprendersi il capo.',
+        en: 'A dismantler of the Franky Family, who carries a bazooka and leads his mates into Enies Lobby to get their boss back.',
       },
       visual: { art: 'zambai', tint: 'red' },
     },
@@ -481,7 +476,7 @@ export const waterSeven: OnePieceSaga = {
       id: 'wanze',
       kind: 'character',
       revealedAtEpisode: 258,
-      revealedAtChapter: 368,
+      revealedAtChapter: 369,
       name: { it: 'Wanze', en: 'Wanze' },
       summary: {
         it: 'Un cuoco del treno del mare che fa il ramen mangiando farina e tirandosi i noodle fuori dal naso, e che sbarra la quarta carrozza con uno stile di lotta che chiama Ramen Kenpo.',
@@ -604,7 +599,7 @@ export const waterSeven: OnePieceSaga = {
       id: 'baskerville',
       kind: 'character',
       revealedAtEpisode: 267,
-      revealedAtChapter: 379,
+      revealedAtChapter: 380,
       name: { it: 'Baskerville', en: 'Baskerville' },
       summary: {
         it: 'Il giudice supremo di Enies Lobby, una figura altissima con tre teste, ognuna sotto il suo cappello, a cui tocca guidare la difesa dell’isola quando nessuno riesce a raggiungere Spandam.',
@@ -628,7 +623,7 @@ export const waterSeven: OnePieceSaga = {
       id: 'clover',
       kind: 'character',
       revealedAtEpisode: 275,
-      revealedAtChapter: 391,
+      revealedAtChapter: 392,
       name: { it: 'Clover', en: 'Clover' },
       summary: {
         it: 'Il capo degli studiosi di Ohara, un professore con barba e capelli a forma di foglie, che nomina archeologa la piccola Robin di otto anni e le vieta l’unico argomento che le interessa.',
@@ -668,8 +663,8 @@ export const waterSeven: OnePieceSaga = {
       revealedAtChapter: 400,
       name: { it: 'Funkfleed', en: 'Funkfreed' },
       summary: {
-        it: 'L’elefante di Spandam, che lo segue per Enies Lobby come un animale da compagnia e poi, a un suo comando, diventa la sciabola che il suo padrone porta in spalla.',
-        en: 'Spandam’s elephant, who trots after him around Enies Lobby like a pet and then, at a word from his master, turns into the cutlass Spandam carries on his shoulder.',
+        it: 'L’elefante di Spandam, il suo animale da compagnia a Enies Lobby, che a un suo comando diventa la sciabola che il suo padrone porta in spalla.',
+        en: 'Spandam’s elephant, his pet at Enies Lobby, who at a word from his master turns into the cutlass Spandam carries on his shoulder.',
       },
       visual: { art: 'funkfreed', tint: 'ivory' },
     },
@@ -704,8 +699,8 @@ export const waterSeven: OnePieceSaga = {
       revealedAtChapter: 439,
       name: { it: 'Thousand Sunny', en: 'Thousand Sunny' },
       summary: {
-        it: 'Un brigantino con una testa di leone a prua, costruito di nascosto con un legno rarissimo e varato per una ciurma che aveva appena perso la sua nave.',
-        en: 'A brigantine with a lion’s head at the prow, built in secret from a rare wood and launched for a crew that had just lost the ship it loved.',
+        it: 'Un brigantino con una testa di leone a prua, costruito con un legno rarissimo e varato per una ciurma che aveva appena perso la sua nave.',
+        en: 'A brigantine with a lion’s head at the prow, built from a rare wood and launched for a crew that had just lost the ship it loved.',
       },
       visual: { art: 'thousand-sunny', tint: 'yellow' },
     },
@@ -748,9 +743,10 @@ export const waterSeven: OnePieceSaga = {
       ],
       // First said in 209, where the announcer calls him "Silver Fox" Foxy
       // as he rides in on Hamburg, the scene that closes chapter 307.
+      // The titles of chapter 305 and episode 210 both call him so.
       epithet: [
         {
-          episode: 209,
+          episode: 210,
           chapter: 307,
           value: { it: 'La Volpe d’Argento', en: 'Silver Fox' },
         },
@@ -904,8 +900,8 @@ export const waterSeven: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Compare su Long Ring Long Land senza scorta, in bicicletta, e passa più tempo a dormire in piedi che a parlare. Congela il mare e ci cammina sopra, e per lui una ciurma di pirati è una pratica da sbrigare subito o da rimandare, a seconda dell’umore. Chiama pigra la sua idea di giustizia, e nessuno capisce se sia un avvertimento.',
-        en: 'He turns up on Long Ring Long Land with no escort, on a bicycle, and spends more time asleep on his feet than talking. He freezes the sea and walks on it, and a crew of pirates is a piece of paperwork he will either settle now or put off, depending on his mood. He calls his own justice lazy, and nobody can tell whether that is a warning.',
+        it: 'Si presenta alla ciurma da solo, senza scorta e con una bicicletta, e passa più tempo a dormire in piedi che a parlare. Congela il mare e ci cammina sopra, e per lui una ciurma di pirati è una pratica da sbrigare subito o da rimandare, a seconda dell’umore. Chiama pigra la sua idea di giustizia, e nessuno capisce se sia un avvertimento.',
+        en: 'He turns up in front of the crew alone, with no escort and a bicycle, and spends more time asleep on his feet than talking. He freezes the sea and walks on it, and a crew of pirates is a piece of paperwork he will either settle now or put off, depending on his mood. He calls his own justice lazy, and nobody can tell whether that is a warning.',
       },
       status: [{ episode: 227, value: 'alive' }],
       affiliation: [
@@ -1021,14 +1017,6 @@ export const waterSeven: OnePieceSaga = {
           },
         },
       ],
-      origin: [
-        {
-          episode: 230,
-          chapter: 327,
-          place: 'water-seven',
-          value: WATER_SEVEN,
-        },
-      ],
     },
     'paulie': {
       relationships: waterSevenRelationships.paulie,
@@ -1052,14 +1040,6 @@ export const waterSeven: OnePieceSaga = {
         { episode: 310, chapter: 428, value: 'alive' },
       ],
       affiliation: [{ episode: 232, value: GALLEY_LA_DOCK_ONE }],
-      origin: [
-        {
-          episode: 232,
-          chapter: 326,
-          place: 'water-seven',
-          value: WATER_SEVEN,
-        },
-      ],
     },
     'kokoro': {
       relationships: waterSevenRelationships.kokoro,
@@ -1116,8 +1096,8 @@ export const waterSeven: OnePieceSaga = {
         { episode: 886, chapter: 907, value: CP0_AGENT },
       ],
       log: {
-        it: 'Lavora al Dock 1 con gli altri caposquadra e si arrampica ovunque, con una calma che non lo abbandona nemmeno a venti metri d’altezza. Parla poco e con una cadenza tutta sua, e quando gli chiedono di valutare una nave dice quello che pensa senza girarci intorno. A Water Seven nessuno trova strano che un maestro d’ascia passi la giornata sui tetti.',
-        en: 'He works Dock One alongside the other foremen and climbs anything, with a calm that does not leave him twenty metres up either. He speaks little, in a drawl of his own, and when he is asked to price a ship he says what he thinks without dressing it up. Nobody in Water Seven finds it odd that a shipwright spends his day on the rooftops.',
+        it: 'È caposquadra al Dock 1 e parla come un vecchio, anche se ha ventitré anni. Per andare a vedere la Going Merry si butta giù da un dirupo, davanti ai Cappello di Paglia sbalorditi. Chi lo conosce dice che fa sempre così.',
+        en: 'He is a foreman at Dock One and talks like an old man, though he is twenty-three. To go and look at the Going Merry he jumps off a cliff, in front of the astonished Straw Hats. Those who know him say he always does that.',
       },
       status: [
         { episode: 231, value: 'alive' },
@@ -1259,8 +1239,8 @@ export const waterSeven: OnePieceSaga = {
         { episode: 244, chapter: 345, value: CP9_AGENT },
       ],
       log: {
-        it: 'Gestisce un bar nel centro di Water Seven e lucida i bicchieri dietro un lungo bancone, con le bottiglie sugli scaffali alle spalle e gli sgabelli davanti. Franky è un cliente fisso: entra chiedendo di riempirgli di cola le bottiglie, e Blueno gli domanda prima se ha i soldi. Kiwi e Mozu hanno ancora un milione di berry, così Franky offre da bere a tutto il locale. Anche Kokoro è nel locale e attacca discorso con Franky, e molte delle voci che girano in città partono dal suo bancone.',
-        en: 'He runs a bar in downtown Water Seven and polishes the glasses behind a long counter, with bottles on the shelves at his back and stools along the front. Franky is a regular: he walks in asking for his cola bottles to be filled, and Blueno asks whether he has any money first. Kiwi and Mozu still have a million berries left, so Franky buys a round for the whole bar. Kokoro is in the bar too and strikes up a talk with Franky, and a good deal of the town’s gossip starts at his counter.',
+        it: 'Gestisce un bar nel centro di Water Seven e lucida i bicchieri dietro un lungo bancone, con le bottiglie sugli scaffali alle spalle e gli sgabelli davanti. Franky è un cliente fisso: entra chiedendo di riempirgli di cola le bottiglie, e Blueno gli domanda prima se ha i soldi. Kiwi e Mozu hanno ancora un milione di berry, così Franky offre da bere a tutto il locale. Anche Kokoro è nel locale e attacca discorso con Franky.',
+        en: 'He runs a bar in downtown Water Seven and polishes the glasses behind a long counter, with bottles on the shelves at his back and stools along the front. Franky is a regular: he walks in asking for his cola bottles to be filled, and Blueno asks whether he has any money first. Kiwi and Mozu still have a million berries left, so Franky buys a round for the whole bar. Kokoro is in the bar too and strikes up a talk with Franky.',
       },
       status: [{ episode: 240, value: 'alive' }],
       affiliation: [
@@ -1283,8 +1263,8 @@ export const waterSeven: OnePieceSaga = {
       chronicle: waterSevenChronicles.hattori,
       role: { it: 'Il piccione di Rob Lucci', en: 'Rob Lucci’s pigeon' },
       log: {
-        it: 'Sta appollaiato sulla spalla di Lucci al Dock 1 e parla lui: chiede scusa ai clienti e rimprovera Pauly, mentre il padrone tiene la bocca chiusa. È Nami a capire il trucco: la voce è di Lucci, da ventriloquo, e l’uccello si limita a muovere becco e ali a tempo. Pauly non ci fa più caso, perché per quanto ne sa il cantiere Lucci ha sempre parlato attraverso il suo piccione.',
-        en: 'He perches on Lucci’s shoulder at Dock One and does the talking, apologising to customers and telling Paulie off, while his master keeps his mouth shut. Nami is the one who works out the trick: the voice is Lucci’s, thrown like a ventriloquist’s, and the bird only moves his beak and wings in time with it. Paulie shrugs it off, because as far as the dock is concerned Lucci has always talked through his pigeon.',
+        it: 'Sta appollaiato sulla spalla di Lucci al Dock 1 e parla lui: chiede scusa ai clienti e rimprovera Pauly, mentre il padrone tiene la bocca chiusa. È Nami a capire il trucco: la voce è di Lucci, da ventriloquo, e l’uccello si limita a muovere becco e ali a tempo. Pauly non ci fa più caso: Lucci, dice, parla sempre attraverso il piccione.',
+        en: 'He perches on Lucci’s shoulder at Dock One and does the talking, apologising to customers and telling Paulie off, while his master keeps his mouth shut. Nami is the one who works out the trick: the voice is Lucci’s, thrown like a ventriloquist’s, and the bird only moves his beak and wings in time with it. Paulie shrugs it off: Lucci, he says, always talks through the pigeon.',
       },
       status: [{ episode: 232, value: 'alive' }],
       affiliation: [
@@ -1317,8 +1297,8 @@ export const waterSeven: OnePieceSaga = {
         en: 'Sisters of the Franky Family',
       },
       log: {
-        it: 'Sono le due sorelle che tengono in riga la banda di smantellatori sotto il ponte, con i capelli tagliati a squadra e due katana dalla guardia quadrata. Finiscono le frasi l’una dell’altra e ripetono a memoria gli ordini del capo. Quando c’è da spostare qualcosa di grosso, arrivano loro per prime.',
-        en: 'They are the two sisters who keep the gang of dismantlers under the bridge in order, hair cut square and katanas with square guards. They finish each other’s sentences and repeat their boss’s orders word for word. When something heavy has to be shifted, they are the first to arrive.',
+        it: 'Sbarcano a Enies Lobby con la Franky Family per riprendersi il capo, con i capelli tagliati a squadra e due katana dalla guardia quadrata. Si muovono spesso insieme, come se una fosse lo specchio dell’altra.',
+        en: 'They land on Enies Lobby with the Franky Family to get their boss back, hair cut square and katanas with square guards. They often move together, as if each were the other’s mirror image.',
       },
       status: [
         { episode: 265, value: 'alive' },
@@ -1337,24 +1317,16 @@ export const waterSeven: OnePieceSaga = {
           value: { it: 'Franky Family', en: 'Franky Family' },
         },
       ],
-      origin: [
-        {
-          episode: 265,
-          chapter: 377,
-          place: 'water-seven',
-          value: WATER_SEVEN,
-        },
-      ],
     },
     'zambai': {
       relationships: waterSevenRelationships.zambai,
       role: {
-        it: 'Vice della Franky Family',
-        en: 'Franky Family second in command',
+        it: 'Smantellatore della Franky Family',
+        en: 'Franky Family dismantler',
       },
       log: {
-        it: 'Comanda la banda ogni volta che il capo sparisce, e gli smantellatori lo ascoltano perché urla più forte di tutti. Porta un bazooka ed è ancora fasciato dopo la rissa con i Cappello di Paglia, e tratta ogni relitto come merce da portare via prima di sera. Del capo parla con un’ammirazione che non nasconde nemmeno davanti agli estranei.',
-        en: 'He runs the gang whenever the boss disappears, and the dismantlers listen because he shouts louder than any of them. He carries a bazooka and is still bandaged from the fight with the Straw Hats, and treats every wreck as goods to be hauled off before dark. He speaks of his boss with an admiration he does not hide from strangers.',
+        it: 'Porta un bazooka ed è ancora fasciato dopo la rissa con i Cappello di Paglia. Mette da parte il rancore e supplica proprio loro di portare con sé la Franky Family, pur di salvare il capo.',
+        en: 'He carries a bazooka and is still bandaged from the fight with the Straw Hats. He puts that grudge aside and begs those same pirates to take the Franky Family along, so that they can save their boss.',
       },
       status: [
         { episode: 266, value: 'alive' },
@@ -1370,18 +1342,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 266,
           chapter: 378,
-          value: {
-            it: 'Franky Family, vice',
-            en: 'Franky Family, second in command',
-          },
-        },
-      ],
-      origin: [
-        {
-          episode: 266,
-          chapter: 378,
-          place: 'water-seven',
-          value: WATER_SEVEN,
+          value: { it: 'Franky Family', en: 'Franky Family' },
         },
       ],
     },
@@ -1514,8 +1475,8 @@ export const waterSeven: OnePieceSaga = {
       chronicle: waterSevenChronicles.tom,
       role: { it: 'Maestro d’ascia', en: 'Master shipwright' },
       log: {
-        it: 'Guidava Tom’s Workers, il cantiere dove crebbero i suoi due allievi, e diceva che un uomo deve essere fiero della nave che ha costruito. Per aver costruito la nave del Re dei Pirati una nave giudiziaria venne a condannarlo a morte. Ottenne invece dieci anni di libertà vigilata per costruire un treno che corre sul mare da un’isola all’altra, e il Puffing Tom fece la sua prima corsa.',
-        en: 'He ran Tom’s Workers, the yard where his two apprentices grew up, and he said a man should be proud of the ship he built. For building the Pirate King’s ship, a Judicial Ship came to sentence him to death. He was given ten years’ probation instead to build a train that runs across the sea from island to island, and the Puffing Tom made its first run.',
+        it: 'Guidava Tom’s Workers, il cantiere dove crebbero i suoi due allievi. Per aver costruito la nave del Re dei Pirati una nave giudiziaria venne a condannarlo a morte. Ottenne invece dieci anni di libertà vigilata per costruire un treno che corre sul mare da un’isola all’altra, e il Puffing Tom fece la sua prima corsa.',
+        en: 'He ran Tom’s Workers, the yard where his two apprentices grew up. For building the Pirate King’s ship, a Judicial Ship came to sentence him to death. He was given ten years’ probation instead to build a train that runs across the sea from island to island, and the Puffing Tom made its first run.',
       },
       // Seen only in a flashback at 248. Episode 267 adapts chapter 379,
       // where Spandam says he deserved to be killed.
@@ -1567,8 +1528,8 @@ export const waterSeven: OnePieceSaga = {
         { episode: 746, chapter: 801, value: CP0_AGENT },
       ],
       log: {
-        it: 'Arriva dal Cipher Pol N. 5 a cercare Tom, e il saluto di cannone di Franky lo colpisce prima che finisca di dire il suo nome. Vuole i progetti di un’arma antica perché il Governo possa respingere la grande era dei pirati, e quando Tom gli dice di non averli fa venire altri cinque agenti. Poi usa le navi da guerra di Franky per attaccare la nave giudiziaria, e la colpa ricade su Tom’s Workers.',
-        en: 'He comes from Cipher Pol No. 5 looking for Tom, and Franky’s cannon salute hits him before he can finish saying his name. He wants the blueprints of an ancient weapon so the Government can push back the Great Pirate Era, and when Tom says he has none he calls in five more agents. Then he uses Franky’s battleships to raid the Judicial Ship, and the blame falls on Tom’s Workers.',
+        it: 'Arriva dal Cipher Pol N. 5 a cercare Tom, e il saluto di cannone di Franky lo colpisce prima che finisca di dire il suo nome. Vuole i progetti di un’arma antica perché il Governo possa respingere la grande era dei pirati, e quando Tom gli dice di non averli fa venire altri cinque agenti. Poi usa le navi da guerra di Franky per attaccare la nave giudiziaria, deciso a farne ricadere la colpa su Tom.',
+        en: 'He comes from Cipher Pol No. 5 looking for Tom, and Franky’s cannon salute hits him before he can finish saying his name. He wants the blueprints of an ancient weapon so the Government can push back the Great Pirate Era, and when Tom says he has none he calls in five more agents. Then he uses Franky’s battleships to raid the Judicial Ship, meaning to put the blame on Tom.',
       },
       status: [{ episode: 249, value: 'alive' }],
       affiliation: [
@@ -1741,8 +1702,8 @@ export const waterSeven: OnePieceSaga = {
       chronicle: waterSevenChronicles.kumadori,
       role: ENIES_LOBBY_ROLES,
       log: {
-        it: 'Entra in scena declamando, chiama in causa la madre a ogni occasione e piange sul proprio destino davanti a chiunque. Combatte con un bastone e con i capelli, che manovra come due braccia in più. Quando ritiene di avere fallito tenta subito di togliersi la vita, senza mai riuscirci, e riprende a recitare.',
-        en: 'He makes his entrance declaiming, invokes his mother at every opportunity, and weeps over his own fate in front of anyone at all. He fights with a staff and with his hair, which he works like a second pair of arms. Whenever he decides he has failed he tries at once to take his own life, never manages it, and goes back to performing.',
+        it: 'Parla declamando, come un attore in scena. Quando Spandam rimprovera lui, Jabura e Fukuro per l’ultima missione, tenta subito di togliersi la vita per rimediare, ma il suo stesso Tekkai ferma la lama.',
+        en: 'He declaims whatever he says, like an actor on a stage. When Spandam scolds him, Jabra and Fukurou over their last mission, he tries at once to take his own life to make up for it, but his own Tekkai stops the blade.',
       },
       status: [{ episode: 264, value: 'alive' }],
       affiliation: [
@@ -1760,8 +1721,8 @@ export const waterSeven: OnePieceSaga = {
       chronicle: waterSevenChronicles.fukurou,
       role: ENIES_LOBBY_ROLES,
       log: {
-        it: 'Ha una cerniera sulla bocca che apre e chiude di continuo, e ogni volta che la apre racconta qualcosa che avrebbe dovuto tenere per sé. Ride con un verso tutto suo, ripetuto a ogni battuta, e nonostante la stazza si muove più in fretta di quanto chiunque si aspetti. Sa a memoria i numeri e i livelli di tutti gli agenti dell’unità.',
-        en: 'A zip runs across his mouth and he opens and shuts it constantly, and every time it opens he gives away something he was meant to keep. He laughs with a noise of his own, repeated after every remark, and for all his bulk he moves faster than anyone expects. He knows every agent’s number and rating in the unit by heart.',
+        it: 'Ha una cerniera sulla bocca che apre e chiude di continuo, e ogni volta che la apre racconta qualcosa che avrebbe dovuto tenere per sé. Ride con un verso tutto suo, ripetuto a ogni battuta. Del piano dell’ultima missione ha parlato proprio con chi non doveva saperlo.',
+        en: 'A zip runs across his mouth and he opens and shuts it constantly, and every time it opens he gives away something he was meant to keep. He laughs with a noise of his own, repeated after every remark. He talked about the plan for their last mission to the very people who were not to know.',
       },
       status: [{ episode: 264, value: 'alive' }],
       affiliation: [
@@ -1819,8 +1780,8 @@ export const waterSeven: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Stanno davanti al cancello di Enies Lobby e fermano chiunque provi a entrare, uno con una clava e l’altro con una grande ascia. Lavorano per il Governo Mondiale da anni e non hanno mai discusso un ordine. Vengono da un’isola di guerrieri e si comportano ancora come tali.',
-        en: 'They stand in front of the gate of Enies Lobby and stop anyone who tries to pass, one with a club and one with a broad axe. They have worked for the World Government for years and have never questioned an order. They come from an island of warriors and still carry themselves like it.',
+        it: 'Stanno di guardia al cancello di Enies Lobby, uno con una clava e l’altro con una grande ascia. Quando arriva il primo intruso dormono, e i Marine devono svegliarli. Poi abbattono senza fatica gli uomini più grossi della Franky Family.',
+        en: 'They guard the gate of Enies Lobby, one with a club and one with a broad axe. They are asleep when the first intruder gets past, and the Marines have to wake them. Then they knock down the biggest men of the Franky Family without effort.',
       },
       status: [
         { episode: 265, value: 'alive' },

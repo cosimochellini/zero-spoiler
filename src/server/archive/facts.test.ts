@@ -497,6 +497,8 @@ describe('the facts a bookmark reaches', () => {
   // #2297: the pair at which both media have said each epithet.
   it.each([
     ['ryuma', 933, 937, 'the Sword God'],
+    // #2344: the titles of episode 210 and chapter 305, before his record's.
+    ['foxy', 210, 307, 'Silver Fox'],
     ['ideo', 645, 715, 'Destruction Cannon'],
     ['usopp', 258, 368, 'Sogeking'],
     ['boa-hancock', 410, 516, 'Pirate Empress'],

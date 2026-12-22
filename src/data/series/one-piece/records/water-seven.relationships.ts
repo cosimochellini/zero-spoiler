@@ -228,8 +228,8 @@ const retained = {
     character: 'rob-lucci',
     type: { en: 'Shipwright', it: 'Carpentiere' },
     summary: {
-      en: 'Lucci works as a foreman at Iceburg’s shipyard.',
-      it: 'Lucci lavora come caposquadra nel cantiere di Iceburg.',
+      en: 'Lucci works as a shipwright at Iceburg’s shipyard.',
+      it: 'Lucci lavora come carpentiere nel cantiere di Iceburg.',
     },
   },
   iceburgKalifaBetrayal: {
@@ -605,8 +605,8 @@ const retained = {
     character: 'rob-lucci',
     type: { en: 'Colleague', it: 'Collega' },
     summary: {
-      en: 'Kaku and Lucci work as foremen at Dock One.',
-      it: 'Kaku e Lucci lavorano come capisquadra al Dock 1.',
+      en: 'Kaku and Lucci both work as shipwrights for Galley-La.',
+      it: 'Kaku e Lucci lavorano come carpentieri per la Galley-La.',
     },
   },
   kakuIceburgBetrayal: {
@@ -875,16 +875,16 @@ const retained = {
     character: 'rob-lucci',
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'Hattori stays with Lucci and acts as his voice while Lucci poses as a silent shipwright.',
-      it: 'Hattori resta con Lucci e gli presta la voce mentre finge di essere un carpentiere muto.',
+      en: 'Hattori perches on Lucci’s shoulder and does the talking for him.',
+      it: 'Hattori sta sulla spalla di Lucci e parla al posto suo.',
     },
   },
   corgiIceburg: {
     character: 'iceburg',
     type: { en: 'Person he pressures', it: 'Persona su cui fa pressioni' },
     summary: {
-      en: 'Corgi repeatedly tries to persuade Iceburg to surrender the blueprints, without success.',
-      it: 'Coogy cerca più volte di convincere Iceburg a consegnare i progetti, senza riuscirci.',
+      en: 'Corgi keeps coming back with new offers for “it”, and Iceburg turns him down every time.',
+      it: 'Coogy torna di continuo con nuove offerte per «quella cosa», e Iceburg rifiuta ogni volta.',
     },
   },
   corgiRobin: {
@@ -987,8 +987,8 @@ const retained = {
     character: 'franky',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Nero fights Franky on the roof of the sea train and targets his unprotected back.',
-      it: 'Nero combatte Franky sul tetto del treno del mare e prende di mira la sua schiena non protetta.',
+      en: 'Nero fights Franky on the roof of the sea train, and neither can work out what the other is.',
+      it: 'Nero affronta Franky sul tetto del treno del mare, e nessuno dei due riesce a capire che cosa sia l’altro.',
     },
   },
   neroFrankyDefeat: {
