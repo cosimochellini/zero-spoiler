@@ -482,8 +482,8 @@ const links = {
     character: 'roronoa-zoro',
     type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
-      en: 'Hiyori tells Zoro her name after he saves her and Toko from Kamazo.',
-      it: 'Hiyori rivela il proprio nome a Zoro dopo che lui salva lei e O-Toko da Kamazo.',
+      en: 'Hiyori tells Zoro her name after he saves her and Toko from an assassin.',
+      it: 'Hiyori rivela il proprio nome a Zoro dopo che lui salva lei e O-Toko da un sicario.',
     },
   },
   hiyoriKawa: {

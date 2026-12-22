@@ -2133,6 +2133,15 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 22,
       revealedAtChapter: 150,
       name: { it: 'Olenna Tyrell', en: 'Olenna Tyrell' },
+      shortNames: {
+        add: [
+          {
+            episode: 46,
+            chapter: 150,
+            name: { it: 'Regina di Spine', en: 'Queen of Thorns' },
+          },
+        ],
+      },
       summary: {
         it: 'La nonna di Margaery e Loras Tyrell, matriarca di Casa Tyrell.',
         en: 'The grandmother of Margaery and Loras Tyrell, matriarch of House Tyrell.',
@@ -2195,6 +2204,15 @@ export const season3: ThronesSaga = {
       revealedAtEpisode: 31,
       revealedAtChapter: 182,
       name: { it: 'Oberyn Martell', en: 'Oberyn Martell' },
+      shortNames: {
+        add: [
+          {
+            episode: 38,
+            chapter: 182,
+            name: { it: 'Vipera Rossa', en: 'Red Viper' },
+          },
+        ],
+      },
       summary: {
         it: 'Un principe di Dorne, fratello minore del principe Doran Martell.',
         en: 'A prince of Dorne, the younger brother of Prince Doran Martell.',
