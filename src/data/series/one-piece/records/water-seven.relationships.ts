@@ -1118,7 +1118,7 @@ const retained = {
     character: 'dorry',
     type: { en: 'Reunited captain', it: 'Capitano ritrovato' },
     summary: {
-      en: 'Oimo and Kashi visit Little Garden and persuade Dorry to return to Elbaf for new weapons.',
+      en: 'Oimo and Kashi visit Little Garden and persuade Dorry to return to Elbaph for new weapons.',
       it: 'Oimo e Karsee raggiungono Little Garden e convincono Dori a tornare a Erbaf per procurarsi nuove armi.',
     },
   },
@@ -1126,7 +1126,7 @@ const retained = {
     character: 'brogy',
     type: { en: 'Reunited captain', it: 'Capitano ritrovato' },
     summary: {
-      en: 'Oimo and Kashi help interrupt Brogy’s duel so he can return to Elbaf with Dorry.',
+      en: 'Oimo and Kashi help interrupt Brogy’s duel so he can return to Elbaph with Dorry.',
       it: 'Oimo e Karsee contribuiscono a interrompere il duello di Brogi perché possa tornare a Erbaf con Dori.',
     },
   },
@@ -1344,7 +1344,7 @@ const retained = {
     character: 'nico-robin',
     type: { en: 'Childhood friend', it: 'Amica d’infanzia' },
     summary: {
-      en: 'Robin learns that Saul survived Ohara and helped preserve the scholars’ books on Elbaf.',
+      en: 'Robin learns that Saul survived Ohara and helped preserve the scholars’ books on Elbaph.',
       it: 'Robin scopre che Sauro è sopravvissuto a Ohara e ha contribuito a conservare i libri degli studiosi a Erbaf.',
     },
   },
@@ -1352,7 +1352,7 @@ const retained = {
     character: 'vegapunk',
     type: { en: 'Researcher he helps', it: 'Studioso che aiuta' },
     summary: {
-      en: 'Saul gives Vegapunk access to the books recovered from Ohara and taken to Elbaf.',
+      en: 'Saul gives Vegapunk access to the books recovered from Ohara and taken to Elbaph.',
       it: 'Sauro permette a Vegapunk di consultare i libri recuperati da Ohara e portati a Erbaf.',
     },
   },
@@ -1360,7 +1360,7 @@ const retained = {
     character: 'nico-robin',
     type: { en: 'Reunited friend', it: 'Amica ritrovata' },
     summary: {
-      en: 'Saul and Robin reunite on Elbaf, and he thanks her for surviving the years since Ohara.',
+      en: 'Saul and Robin reunite on Elbaph, and he thanks her for surviving the years since Ohara.',
       it: 'Sauro e Robin si ritrovano a Erbaf e lui la ringrazia per essere sopravvissuta agli anni trascorsi da Ohara.',
     },
   },
@@ -1368,7 +1368,7 @@ const retained = {
     character: 'shepherd-sommers',
     type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
     summary: {
-      en: 'Sommers defeats Saul as he tries to protect the children of Elbaf.',
+      en: 'Sommers defeats Saul as he tries to protect the children of Elbaph.',
       it: 'Sommers sconfigge Sauro mentre cerca di proteggere i bambini di Erbaf.',
     },
   },

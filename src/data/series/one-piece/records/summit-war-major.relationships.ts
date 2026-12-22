@@ -218,7 +218,7 @@ const links = {
     character: 'shanks',
     type: { en: 'Enemy who defeats him', it: 'Nemico che lo sconfigge' },
     summary: {
-      en: 'Shanks strikes down Kid before he can fire on the fleet off Elbaf.',
+      en: 'Shanks strikes down Kid before he can fire on the fleet off Elbaph.',
       it: 'Shanks abbatte Kidd prima che possa sparare contro la flotta al largo di Erbaf.',
     },
   },

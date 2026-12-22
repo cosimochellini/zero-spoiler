@@ -978,10 +978,21 @@ export const egghead: OnePieceSaga = {
       ],
       epithet: [{ episode: 1095, value: { it: 'Greed', en: 'Greed' } }],
     },
+    // No `devilFruit` line: his form is named at 1144 (chapter 1110), a
+    // gyuki, but nobody has named the fruit that gives it to him.
     'jaygarcia-saturn': {
       relationships: eggheadRelationships['jaygarcia-saturn'],
       chronicle: eggheadChronicles['jaygarcia-saturn'],
-      role: ELDER_ROLE,
+      role: [
+        { episode: 1105, chapter: 1073, value: ELDER_ROLE },
+        // Garling has his seat in chapter 1125 (p. 9-10), episode 1155, the
+        // pair of Garling's own steps.
+        {
+          episode: 1155,
+          chapter: 1125,
+          value: { it: 'Ex Astro di Saggezza', en: 'Former Elder' },
+        },
+      ],
       log: {
         it: 'Finora i cinque che decidono per il mondo non si erano mai visti fuori da Mary Geoise. Questo naviga verso Egghead sulla nave dell’ammiraglio Kizaru, dove è l’ammiraglio in persona a servirgli il tè e i dolci vengono prima controllati per escludere il veleno. Ha una lunga barba bianca, una cicatrice sull’occhio sinistro, un piccolo cappello nero e un bastone. Dice di aver incontrato Vegapunk una volta sola, molto tempo fa, e che quello che è successo è un peccato.',
         en: 'Until now the five who decide for the world have never been seen outside Mary Geoise. This one sails toward Egghead on Admiral Kizaru’s ship, where the admiral brings him his tea himself and the cakes are checked for poison first. He has a long white beard, a scar across his left eye, a small black hat and a cane. He says he met Vegapunk once, a long time ago, and that what has happened is a shame.',
@@ -1001,6 +1012,14 @@ export const egghead: OnePieceSaga = {
           value: {
             it: 'Cinque Astri di Saggezza, Dio Guerriero della Scienza e della Difesa',
             en: 'Five Elders, Warrior God of Science and Defence',
+          },
+        },
+        {
+          episode: 1155,
+          chapter: 1125,
+          value: {
+            it: 'Ex membro dei Cinque Astri di Saggezza',
+            en: 'Former member of the Five Elders',
           },
         },
       ],
@@ -1080,6 +1099,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
+    // No `devilFruit` line: his form is named at 1144 (chapter 1110), an
+    // itsumade, but nobody has named the fruit that gives it to him.
     'marcus-mars': {
       relationships: eggheadRelationships['marcus-mars'],
       chronicle: eggheadChronicles['marcus-mars'],
@@ -1107,6 +1128,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
+    // No `devilFruit` line: his form is named at 1144 (chapter 1110), a
+    // fengxi, but nobody has named the fruit that gives it to him.
     'topman-warcury': {
       relationships: eggheadRelationships['topman-warcury'],
       chronicle: eggheadChronicles['topman-warcury'],
@@ -1134,6 +1157,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
+    // No `devilFruit` line: his form is named at 1144 (chapter 1110), a
+    // bakotsu, but nobody has named the fruit that gives it to him.
     'ethanbaron-v-nusjuro': {
       relationships: eggheadRelationships['ethanbaron-v-nusjuro'],
       chronicle: eggheadChronicles['ethanbaron-v-nusjuro'],
@@ -1161,6 +1186,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
+    // No `devilFruit` line: his form is named at 1144 (chapter 1110), a
+    // sandworm, but nobody has named the fruit that gives it to him.
     'shepherd-ju-peter': {
       relationships: eggheadRelationships['shepherd-ju-peter'],
       chronicle: eggheadChronicles['shepherd-ju-peter'],
