@@ -350,6 +350,16 @@ export const egghead: OnePieceSaga = {
       revealedAtEpisode: 1118,
       revealedAtChapter: 1084,
       name: { it: 'Nefertari Lili', en: 'Nefertari Lili' },
+      // The initial her family hid.
+      shortNames: {
+        add: [
+          {
+            episode: 1119,
+            chapter: 1085,
+            name: { it: 'Nefertari D.', en: 'Nefertari D.' },
+          },
+        ],
+      },
       summary: {
         it: 'Una regina di Alabasta di ottocento anni fa, tra i venti sovrani che fondarono il Governo Mondiale, partita per tornare a casa e mai arrivata.',
         en: 'A queen of Alabasta eight hundred years ago, one of the twenty monarchs who founded the World Government, who set off for home and never arrived.',
@@ -682,7 +692,7 @@ export const egghead: OnePieceSaga = {
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
       affiliation: [
-        { episode: 1092, value: SHAKA_SATELLITE },
+        { episode: 1092, chapter: 1065, value: SHAKA_SATELLITE },
         // Episode 1110 adapts chapter 1077, where he is shot in the head.
         { episode: 1110, chapter: 1077, value: DESTROYED },
         // Episode 1155 adapts chapter 1125, where Edison rebuilds a body
@@ -713,6 +723,7 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1092,
+          chapter: 1062,
           value: {
             it: 'Satellite di Vegapunk, Punk-02 Evil',
             en: 'Vegapunk satellite, Punk-02 Evil',
@@ -825,8 +836,8 @@ export const egghead: OnePieceSaga = {
         en: 'Vegapunk satellite, Punk-03',
       },
       log: {
-        it: 'La terza delle sei parti di Vegapunk è quella incaricata di avere le idee. È un piccolo robot, non più alto di un bambino, e le idee gli vengono così spesso che dice di non riuscire a fermarle. Guida i nuovi arrivati nel laboratorio dagli altoparlanti, poi abbandona il test che dovrebbe seguire per andare a disegnare progetti, e fa mangiare York al posto suo per non doversi fermare.',
-        en: 'The third of Vegapunk’s six parts is the one whose job is having ideas. He is a small robot, no taller than a child, and ideas come to him so often that he says he cannot stop them. He guides newcomers through the laboratory over the speakers, then walks out of the test he is meant to be watching to draw blueprints, and has York eat for him so he does not have to stop.',
+        it: 'La terza delle sei parti di Vegapunk è quella incaricata di avere le idee. È un piccolo robot, non più alto di un bambino, e le idee gli vengono di continuo. Abbandona il test che dovrebbe seguire per andare a disegnare progetti, e fa mangiare York al posto suo per non doversi fermare.',
+        en: 'The third of Vegapunk’s six parts is the one whose job is having ideas. He is a small robot, no taller than a child, and ideas come to him all the time. He walks out of the test he is meant to be watching to draw blueprints, and has York eat for him so he does not have to stop.',
       },
       // He flies through the Frontier Dome badly hurt at 1148 (ch. 1114) and
       // is last heard at 1149 (ch. 1115), telling Stussy to run. The anime
@@ -920,6 +931,7 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1092,
+          chapter: 1062,
           value: {
             it: 'Satellite di Vegapunk, Punk-05 Violence',
             en: 'Vegapunk satellite, Punk-05 Violence',
@@ -943,8 +955,8 @@ export const egghead: OnePieceSaga = {
         en: 'Vegapunk satellite, Punk-06',
       },
       log: {
-        it: 'La sesta e ultima parte di Vegapunk è quella che vuole tutto: dorme quanto può, mangia per tutti e si fa portare i piatti dove si trova. Quando Edison è troppo occupato per mangiare o Pythagoras per andare in bagno, ci pensa York al posto loro. I ricercatori la chiamano York-sama e continuano a portarle da mangiare, e lei mangia, va in bagno e dorme più volte al giorno.',
-        en: 'The sixth and last part of Vegapunk is the one that wants everything: she sleeps as much as she can, eats for all of them and has the plates brought to wherever she happens to be. When Edison is too busy to eat or Pythagoras too busy to go to the bathroom, York does it for them. The researchers call her York-sama and keep the food coming, and she eats, goes to the bathroom and sleeps several times a day.',
+        it: 'La sesta e ultima parte di Vegapunk è quella che vuole tutto: dorme quanto può e mangia per tutti. Quando Edison è troppo occupato per mangiare o Pythagoras per andare in bagno, ci pensa York al posto loro. Così mangia, va in bagno e dorme più volte al giorno.',
+        en: 'The sixth and last part of Vegapunk is the one that wants everything: she sleeps as much as she can and eats for all of them. When Edison is too busy to eat or Pythagoras too busy to go to the bathroom, York does it for them. So she eats, goes to the bathroom and sleeps several times a day.',
       },
       status: [
         { episode: 1095, value: 'alive' },
@@ -1468,6 +1480,7 @@ export const egghead: OnePieceSaga = {
       epithet: [
         {
           episode: 1119,
+          chapter: 1085,
           value: { it: 'Nefertari D. Lili', en: 'Nefertari D. Lili' },
         },
       ],
@@ -1867,8 +1880,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.emet,
       role: { it: 'Robot antico', en: 'Ancient robot' },
       log: {
-        it: 'Vegapunk lo tiene nascosto su Egghead: un robot enorme costruito novecento anni fa, che duecento anni fa scalò la Linea Rossa e attaccò Mary Geoise, poi rimase senza energia prima di fare danni. Il Governo Mondiale ne ordinò la distruzione, ma alcuni scienziati lo conservarono, e nemmeno Vegapunk è riuscito a copiarne la fonte di energia. Quando si risveglia attraversa le fiamme chiedendo scusa a Joy Boy, e protegge il lumacofono che trasmette il messaggio di Vegapunk.',
-        en: 'Vegapunk keeps it hidden on Egghead: an enormous robot built nine hundred years ago, which two hundred years ago climbed the Red Line and attacked Mary Geoise, then ran out of power before doing any damage. The World Government ordered it destroyed, but scientists kept it, and not even Vegapunk has managed to copy its power source. When it wakes it walks through the flames apologising to Joy Boy, and it guards the transponder snail that sends out Vegapunk’s broadcast.',
+        it: 'Vegapunk lo tiene nascosto su Egghead: un robot enorme, che duecento anni fa scalò la Linea Rossa e attaccò Mary Geoise, poi rimase senza energia prima di fare danni. Il Governo Mondiale ne ordinò la distruzione, ma alcuni scienziati lo conservarono, e nemmeno Vegapunk è riuscito a copiarne la fonte di energia. Quando si risveglia attraversa le fiamme chiedendo scusa a Joy Boy, e protegge il lumacofono che trasmette il messaggio di Vegapunk.',
+        en: 'Vegapunk keeps it hidden on Egghead: an enormous robot, which two hundred years ago climbed the Red Line and attacked Mary Geoise, then ran out of power before doing any damage. The World Government ordered it destroyed, but scientists kept it, and not even Vegapunk has managed to copy its power source. When it wakes it walks through the flames apologising to Joy Boy, and it guards the transponder snail that sends out Vegapunk’s broadcast.',
       },
       status: [
         { episode: 1151, value: 'alive' },

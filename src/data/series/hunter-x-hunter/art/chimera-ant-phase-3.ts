@@ -63,7 +63,7 @@ const WELFIN_HAIR: Stroke[] = [
  * Missileman on his back: the launcher, its shrunken head drawn as a knob,
  * and its four limbs, each holding a missile, the tips in tint.
  */
-export const WELFIN_MISSILEMAN: Stroke[] = [
+const WELFIN_MISSILEMAN: Stroke[] = [
   { d: `${ellipse(80, 130, 15, 19)} ${circle(80, 106, 5)}` },
   { d: 'M68 124 Q80 129 92 124 M69 140 Q80 145 91 140', role: 'soft' },
   {
@@ -162,7 +162,7 @@ const MELEORON_SHADOW = shadow(84, 180, 32)
  * the half still seen in tint: his Perfect Plan stage and the ability's
  * drawing keep it.
  */
-export const MELEORON_FADING: Stroke[] = [
+const MELEORON_FADING: Stroke[] = [
   ...MELEORON_BRANCH,
   { d: MELEORON_TAIL, role: 'accent' },
   {
@@ -176,7 +176,7 @@ export const MELEORON_FADING: Stroke[] = [
  * muzzle, sight, trigger guard and stock, the stock's far side hatched.
  * His first drawing and his disguise in Flutter's body both draw it.
  */
-export const IKALGO_RIFLE: Stroke[] = [
+const IKALGO_RIFLE: Stroke[] = [
   { d: 'M70.1 87.8 L124.9 46 M74.3 93.3 L129.1 51.5' },
   { d: 'M124.9 46 A1.6 3 -37.3 1 1 129.1 51.5 A1.6 3 -37.3 1 1 124.9 46' },
   { d: 'M114 54.4 L110.5 49.8 L114.1 47 L117.6 51.6', role: 'soft' },
@@ -209,7 +209,7 @@ const IKALGO_TENTACLE: Stroke[] = [
   },
 ]
 /** The bullet-shaped flea leaving the muzzle, with its motion lines. */
-export const IKALGO_FLEA: Stroke[] = [
+const IKALGO_FLEA: Stroke[] = [
   {
     d: 'M138 40.4 Q140 31.6 152.6 29.2 Q147 40.7 138 40.4 Z M143.8 40.3 L145.4 46.3 M148.3 36.8 L152.7 40.7',
     role: 'soft',
@@ -222,29 +222,55 @@ const IKALGO_GROUND: Stroke[] = [
 ]
 
 export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
-  // An apartment block in 3/4 on its street, its windows soft, one
-  // window thrown open in tint and the side wall hatched: the blocks
-  // where Killua tells the residents to flee and one shouts back at him,
-  // chapter 235 and episode 100.
+  // A street of plain apartment blocks with a steel pylon at the corner and an
+  // army tank in the road, its turret in tint: the city where Killua tells the
+  // residents to flee and one shouts back at him, chapter 235 and episode 100.
   'luonton-city': [
-    { d: 'M30 150 V44 H94 V150' },
-    { d: 'M94 44 L122 52 V146 L94 150 M30 44 L58 36 H122' },
+    { d: 'M54 124 L54 44 L94 44 L94 123.6 M-4 124 V78 H20 V124' },
     {
-      d: 'M38 56 h10 v10 h-10 Z M58 56 h10 v10 h-10 Z M78 56 h10 v10 h-10 Z M38 78 h10 v10 h-10 Z M78 78 h10 v10 h-10 Z M38 100 h10 v10 h-10 Z M58 100 h10 v10 h-10 Z M78 100 h10 v10 h-10 Z M38 122 h10 v10 h-10 Z M78 122 h10 v10 h-10 Z',
+      d: 'M54 44 L63 39.1 L103 39.1 L103 112.5 M94 44 L103 39.1',
       role: 'soft',
     },
     {
-      d: 'M58 78 h10 v10 h-10 Z M58 78 L52 75 V91 L58 88 M68 78 L74 75 V91 L68 88',
-      role: 'accent',
+      d: 'M60 54 h6 M71 54 h6 M82 54 h6 M60 65 h6 M71 65 h6 M82 65 h6 M60 76 h6 M71 76 h6 M82 76 h6 M60 87 h6 M71 87 h6 M82 87 h6 M60 98 h6 M71 98 h6 M82 98 h6 M60 109 h6 M71 109 h6 M82 109 h6',
+      role: 'soft',
     },
-    { d: 'M56 150 V126 H72 V150', role: 'soft' },
+    { d: 'M110 112.5 L110 60 L146 60 L146 124' },
+    { d: 'M110 60 L119 55 H155 V119 L146 124 M146 60 L155 55', role: 'soft' },
     {
-      d: 'M100 62 l14 4 M100 80 l14 4 M100 98 l14 4 M100 116 l14 4 M100 134 l14 4',
+      d: 'M116 70 L122 70 M126 70 L132 70 M136 70 L142 70 M116 81 L122 81 M126 81 L132 81 M136 81 L142 81 M116 92 L122 92 M126 92 L132 92 M136 92 L142 92 M116 103 L122 103 M126 103 L132 103 M136 103 L142 103 M126 114 L132 114 M136 114 L142 114',
+      role: 'soft',
+    },
+    {
+      d: 'M-4 78 L4 73.6 H28 V119.6 L20 124 M20 78 L28 73.6 M104 112 V108 H116 V112',
+      role: 'soft',
+    },
+    {
+      d: 'M2 88 h6 M12 88 h6 M2 99 h6 M12 99 h6 M2 110 h6 M12 110 h6',
+      role: 'soft',
+    },
+    {
+      d: 'M-2 124 L93.9 124 M127.4 124 L162 124 M126 118 l6 6 M132 132 l8 8 M142 132 l8 8',
       role: 'ambient',
     },
-    { d: 'M2 150 V86 H24 V150 M128 150 V96 H156', role: 'soft' },
-    { d: 'M2 150 H156', role: 'ambient' },
-    shadow(80, 156, 56),
+    {
+      d: 'M22 150 L36 12 M58 150 L42 12 M36 12 H42 M39 12 V2 M26 40 H52 M22 64 H56',
+    },
+    {
+      d: 'M34 32 L46 50 M44 32 L32 50 M31 58 L51 84 M47 58 L29 84 M28 90 L55 118 M51 90 L26 118 M25 122 L58 148 M55 122 L22 148',
+      role: 'soft',
+    },
+    { d: 'M66 146 L72 128 H146 L156 146 Z M66 146 C64 164 158 164 156 146' },
+    {
+      d: 'M73.8 149 C73.8 146.7 75.7 144.8 78 144.8 C80.3 144.8 82.2 146.7 82.2 149 C82.2 151.3 80.3 153.2 78 153.2 C75.7 153.2 73.8 151.3 73.8 149 Z M87.8 152 C87.8 149.7 89.7 147.8 92 147.8 C94.3 147.8 96.2 149.7 96.2 152 C96.2 154.3 94.3 156.2 92 156.2 C89.7 156.2 87.8 154.3 87.8 152 Z M101.8 152 C101.8 149.7 103.7 147.8 106 147.8 C108.3 147.8 110.2 149.7 110.2 152 C110.2 154.3 108.3 156.2 106 156.2 C103.7 156.2 101.8 154.3 101.8 152 Z M115.8 152 C115.8 149.7 117.7 147.8 120 147.8 C122.3 147.8 124.2 149.7 124.2 152 C124.2 154.3 122.3 156.2 120 156.2 C117.7 156.2 115.8 154.3 115.8 152 Z M129.8 152 C129.8 149.7 131.7 147.8 134 147.8 C136.3 147.8 138.2 149.7 138.2 152 C138.2 154.3 136.3 156.2 134 156.2 C131.7 156.2 129.8 154.3 129.8 152 Z M141.8 149 C141.8 146.7 143.7 144.8 146 144.8 C148.3 144.8 150.2 146.7 150.2 149 C150.2 151.3 148.3 153.2 146 153.2 C143.7 153.2 141.8 151.3 141.8 149 Z',
+      role: 'soft',
+    },
+    {
+      d: 'M92 128 L98 112 H122 L130 128 Z M97 116 L62 108 M96 120 L62 112 M62 106 V114',
+      role: 'accent',
+    },
+    { d: 'M10 164 H162', role: 'ambient' },
+    shadow(100, 172, 48),
   ],
   // A gungi board in 3/4 with three pieces stacked on one square, the
   // top one in tint, two single pieces on the board, the grid soft and
@@ -390,91 +416,118 @@ export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
     { d: 'M92 126 l6 -4 M102 122 l6 -4', role: 'ambient' },
     shadow(70, 150, 50),
   ],
-  // The road into a low city, the buildings small with distance, and a
-  // blank road sign beside it in tint: the city Knuckle names as the
-  // place to meet, chapter 243 and episode 102. No lettering on the sign.
+  // The city at night: thin towers with pointed tops over domed halls, the lit
+  // arches of the largest in tint: the city Knuckle names as the place to
+  // meet, chapter 243 and episode 102.
   'mandai-city': [
-    { d: 'M44 150 L74 104 M116 150 L86 104' },
-    { d: 'M80 146 V136 M80 126 V119 M80 112 V108', role: 'soft' },
     {
-      d: 'M20 104 V86 H34 V92 H46 V76 H60 V104 M98 104 V80 H110 V88 H122 V72 H136 V104',
+      d: 'M112 22 h0.01 M60 30 h0.01 M144 14 h0.01 M88 16 h0.01 M40 44 h0.01 M124 50 h0.01',
+      role: 'ambient',
     },
-    { d: 'M60 80 l4 2 V104 M136 76 l4 2 V104', role: 'soft' },
     {
-      d: 'M50 84 V88 M50 94 V98 M26 94 V98 M114 92 V96 M126 80 V84 M126 90 V94',
-      role: 'soft',
+      d: 'M23 122.5 L23 58 M37 58 L37 150 M20 58 L40 58 M24 58 L24 49 L36 49 L36 58 M24 49 L30 32 L36 49 M20 80 L40 80 L40 84 L20 84 L20 80',
     },
-    { d: 'M2 104 H20 M60 104 H98 M136 104 H158', role: 'ambient' },
-    { d: 'M124 62 H150 V82 H124 Z', role: 'accent' },
-    { d: 'M150 62 L154 64 V84 L150 82 M134 82 V150 M140 82 V150' },
-    { d: 'M138 98 l4 -3 M138 112 l4 -3 M138 126 l4 -3', role: 'ambient' },
-    { d: 'M2 150 H156', role: 'ambient' },
-    shadow(80, 156, 64),
+    { d: 'M30 63 v11 M30 90 v10 M30 110 v10', role: 'soft' },
+    {
+      d: 'M128 106.5 L128 74 M140 74 L140 150 M125 74 L143 74 M129 74 L129 65 L139 65 L139 74 M129 65 L134 48 L139 65 M125 96 L143 96 L143 100 L125 100 L125 96',
+    },
+    { d: 'M134 79 L134 90 M134 106 L134 111.3', role: 'soft' },
+    {
+      d: 'M98 150 L98 48 M110 48 L110 111.3 M95 48 L113 48 M99 48 L99 39 L109 39 L109 48 M99 39 L104 22 L109 39 M95 70 L113 70 L113 74 L95 74 L95 70',
+    },
+    { d: 'M104 53 v11 M104 80 v10 M104 100 v10', role: 'soft' },
+    { d: 'M45 150 V100 C45 71.7 87 71.7 87 100 V150 M43 100 H89' },
+    {
+      d: 'M66 86 V74 M140 150 V128 H160 V150 M0 150 V122 H26 V150 M-2 122 H28',
+    },
+    {
+      d: 'M50 150 V126 C50 118 60 118 60 126 V150 M61.5 150 V126 C61.5 118 71.5 118 71.5 126 V150 M73 150 V126 C73 118 82 118 82 126 V150',
+      role: 'accent',
+    },
+    { d: 'M47 108 H85 M5 130 v6 M12 130 v6 M19 130 v6', role: 'soft' },
+    { d: 'M107 150 V120 C107 99.8 137 99.8 137 120 V150 M105 120 H139' },
+    { d: 'M112 128 v8 M118 128 v8 M125 128 v8 M132 128 v8', role: 'soft' },
+    {
+      d: 'M70 92 l8 -3 M80 98 l5 -3 M107 60 l3 -2 M107 76 l3 -2 M107 90 l3 -2 M33 70 l4 -2 M33 92 l4 -2 M33 106 l4 -2',
+      role: 'ambient',
+    },
+    { d: 'M-2 150 H162', role: 'ambient' },
+    shadow(80, 159, 66),
   ],
-  // The capital's towers in 3/4 on their ground, the tallest in the
-  // middle in tint with its mast, the side faces hatched: Peijin, where
-  // the country's people are gathered, chapter 243, and where Gon asks
-  // Pitou to come with him, episode 116.
+  // The capital's great avenue at night, running between long blocks to a
+  // columned hall under the hills, the street lamps in tint: Peijin, where the
+  // country's people are gathered, chapter 243, and where Gon asks Pitou to
+  // come with him, episode 116.
   'peijin': [
     {
-      d: 'M64 150 V36 H90 V150 M90 36 L100 31 V146 L90 150 M64 36 L74 31 H100 M82 33 V10',
+      d: 'M6.9 53.1 C22.7 44.3 37.7 41.5 54 48 C74 34 98 36 116 46 C131.5 40.8 145.5 43.1 158 50.2',
+      role: 'ambient',
+    },
+    {
+      d: 'M44 98 L44 64 L66.5 64 M93.5 64 L116 64 L116 98 M40 64 L66.5 64 M93.5 64 L120 64 L120 60 L93.5 60 M66.5 60 L40 60 L40 64',
+    },
+    { d: 'M52 70 V98 M60 70 V98 M100 70 V98 M108 70 V98', role: 'soft' },
+    { d: 'M66 98 V54 H94 V98 M62 54 L80 40 L98 54 Z M80 40 V26' },
+    { d: 'M72 62 V88 M80 62 V88 M88 62 V88', role: 'soft' },
+    { d: 'M-4 46 L36 70 V104' },
+    {
+      d: 'M-4 66 L36 80 M-4 86 L36 89 M-4 106 L36 97 M12 56 V124 M25 64 V112',
+      role: 'soft',
+    },
+    { d: 'M164 46 L124 70 V104' },
+    {
+      d: 'M164 66 L124 80 M164 86 L124 89 M164 106 L124 97 M148 56 V124 M135 64 V112',
+      role: 'soft',
+    },
+    {
+      d: 'M160 58 l-8 6 M160 78 l-8 5 M160 98 l-8 3 M144 72 l-6 5',
+      role: 'ambient',
+    },
+    { d: 'M36 98 H124 M66 98 L4 176 M94 98 L156 176' },
+    { d: 'M80 104 V110 M80 118 V127 M80 138 V151 M80 164 V180', role: 'soft' },
+    {
+      d: 'M62 104 V88 M60 85 C60 83.9 60.9 83 62 83 C63.1 83 64 83.9 64 85 C64 86.1 63.1 87 62 87 C60.9 87 60 86.1 60 85 Z M46 124 V96 M43 92.5 C43 90.8 44.3 89.5 46 89.5 C47.7 89.5 49 90.8 49 92.5 C49 94.2 47.7 95.5 46 95.5 C44.3 95.5 43 94.2 43 92.5 Z M24 152 V110 M20 105.5 C20 103.3 21.8 101.5 24 101.5 C26.2 101.5 28 103.3 28 105.5 C28 107.7 26.2 109.5 24 109.5 C21.8 109.5 20 107.7 20 105.5 Z M98 104 V88 M96 85 C96 83.9 96.9 83 98 83 C99.1 83 100 83.9 100 85 C100 86.1 99.1 87 98 87 C96.9 87 96 86.1 96 85 Z M114 124 V96 M111 92.5 C111 90.8 112.3 89.5 114 89.5 C115.7 89.5 117 90.8 117 92.5 C117 94.2 115.7 95.5 114 95.5 C112.3 95.5 111 94.2 111 92.5 Z M136 152 V110 M132 105.5 C132 103.3 133.8 101.5 136 101.5 C138.2 101.5 140 103.3 140 105.5 C140 107.7 138.2 109.5 136 109.5 C133.8 109.5 132 107.7 132 105.5 Z',
       role: 'accent',
     },
-    { d: 'M30 150 V70 H56 V150 M56 70 L62 67 M30 70 L38 66 H62 V146' },
-    {
-      d: 'M108 150 V60 H130 V150 M130 60 L138 56 V146 L130 150 M108 60 L116 56 H138',
-    },
-    {
-      d: 'M4 150 V106 H24 V150 M24 106 L30 103 M4 106 L10 103 H30 M140 150 V100 H156',
-      role: 'soft',
-    },
-    {
-      d: 'M71 46 V140 M77 46 V140 M83 46 V140 M37 80 V140 M43 80 V140 M49 80 V140 M115 70 V140 M123 70 V140',
-      role: 'soft',
-    },
-    {
-      d: 'M92 50 l6 -3 M92 66 l6 -3 M92 82 l6 -3 M92 98 l6 -3 M92 114 l6 -3 M92 130 l6 -3',
-      role: 'ambient',
-    },
-    {
-      d: 'M132 72 l4 -2 M132 88 l4 -2 M132 104 l4 -2 M132 120 l4 -2 M132 136 l4 -2',
-      role: 'ambient',
-    },
-    { d: 'M2 150 H156', role: 'ambient' },
-    shadow(80, 158, 66),
   ],
-  // A heap of things left behind, with an upright tyre in tint, a box,
-  // a pipe and a broken chair in it, its far side hatched, and a steeple
-  // behind: the dump the Troupe walk through on the way back, chapter 224
-  // and episode 96.
+  // Heaps of things left behind, with an upright tyre in tint, a beam, a box
+  // and an old set in them, birds over them, and the steeple of one of the
+  // city's churches behind: the dump the Troupe walk through on the way back,
+  // chapter 224 and episode 96.
   'meteor-city': [
     {
-      d: 'M6 150 C14 128 26 114 40 110 L50 100 L66 104 L80 88 L98 94 L112 86 C126 96 140 120 154 150',
-    },
-    {
-      d: 'M54 112 C46 112 40 124 40 134 C40 144 46 150 54 150 C62 150 68 144 68 134 C68 124 62 112 54 112 Z M54 112 C60 110 70 116 74 126 C76 134 74 146 66 150',
-      role: 'accent',
-    },
-    {
-      d: 'M54 124 C50 124 48 130 48 134 C48 138 50 142 54 142 C58 142 60 138 60 134 C60 130 58 124 54 124 Z M70 118 l-4 2 M74 128 l-5 1 M74 140 l-5 0',
-      role: 'soft',
-    },
-    {
-      d: 'M82 88 L100 82 L110 112 L92 118 Z M86 92 L98 88 L106 110',
-      role: 'soft',
-    },
-    { d: 'M112 88 L138 72 M114 94 L140 78 M138 72 Q142 74 140 78' },
-    { d: 'M30 112 L22 96 M40 108 L36 92 M22 96 L36 92', role: 'soft' },
-    {
-      d: 'M118 108 l8 -5 M124 120 l9 -6 M130 132 l10 -6 M136 144 l10 -6',
+      d: 'M16 34 q5 -5 8 0 q4 -5 8 0 M36 24 q4 -4 7 0 q4 -4 7 0',
       role: 'ambient',
     },
     {
-      d: 'M14 64 V100 M14 64 L22 52 L30 64 V104 M22 52 V44 M18 76 h8',
+      d: 'M112 84.8 L112 52 M132 52 L132 68 M109 52 L122 26 L135 52 L109 52 M122 26 L122 12 M122 60 L122 70',
       role: 'soft',
     },
-    { d: 'M2 150 H156', role: 'ambient' },
-    shadow(80, 156, 66),
+    {
+      d: 'M95 94.6 C102.4 88 110.7 83.4 119.8 82.2 M136.4 87.2 C147 93.9 155.5 106.4 164 122',
+    },
+    { d: 'M118 84 L130 66 L144 76 L134 92 Z M124 78 L138 86', role: 'soft' },
+    {
+      d: 'M-4 154 C3.4 126.1 17.8 103.4 34.2 93.9 M39.5 90.5 L48 82 L66 88 L72.9 82.5 M89.2 89.9 L92 92 C112 104 126 128 138 154',
+    },
+    { d: 'M66 62 L88 56 L98 88 L76 94 Z' },
+    { d: 'M72 68 L85 64.5 L89 78 L76 82 Z', role: 'soft' },
+    { d: 'M20 74 L26 70 L52 108 L46 112 Z' },
+    { d: 'M84 118 L112 112 L118 134 L90 140 Z M98 115 L104 137', role: 'soft' },
+    {
+      d: 'M28 134 C28 121.8 37 112 48 112 C59 112 68 121.8 68 134 C68 146.2 59 156 48 156 C37 156 28 146.2 28 134 Z M37.5 134 C37.5 128.5 41.3 124 46 124 C50.7 124 54.5 128.5 54.5 134 C54.5 139.5 50.7 144 46 144 C41.3 144 37.5 139.5 37.5 134 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M48 112 l1 6 M62 119 l-4 5 M68 134 h-6 M62 149 l-4 -5 M34 119 l3 5 M28 134 h5 M34 149 l3 -5',
+      role: 'soft',
+    },
+    {
+      d: 'M110 146 l10 -6 M122 148 l8 -5 M100 100 l8 -4 M12 134 l8 6 M8 146 l8 5 M140 104 l8 -4 M146 118 l9 -5 M148 132 l8 -5',
+      role: 'ambient',
+    },
+    { d: 'M-2 154 H162', role: 'ambient' },
+    shadow(80, 163, 68),
   ],
   // Meleoron's chameleon tail hanging in front of a branch, its rings
   // soft and its far side hatched, the curl at its tip turned toward the

@@ -54,6 +54,26 @@ describe.each(LOCALES)('Wano verified revelations in %s', (locale) => {
     }
   })
 
+  it('does not tell that Ashura is the bandit who cuts Jack before the manga does', () => {
+    for (const [before, at] of [
+      [ep(911), ep(912)],
+      [ch(923), ch(924)],
+    ] as const) {
+      expect(pair('ashura-doji', 'jack', before)).toBeUndefined()
+      expect(pair('ashura-doji', 'jack', at)).toBeDefined()
+    }
+  })
+
+  it('does not name King’s rank before episode 985 tells it', () => {
+    for (const bookmark of [ep(930), ep(984), ch(935)]) {
+      expect(pair('king', 'kaido', bookmark)?.summary).toBe(
+        locale === 'en' ?
+          'King serves Kaido as an officer of the Beasts Pirates.'
+        : 'King serve Kaido come ufficiale dei Pirati delle Cento Bestie.',
+      )
+    }
+  })
+
   it('respects the later filed endpoints for Kawamatsu and Izo', () => {
     expect(pair('kozuki-hiyori', 'kawamatsu', ch(945))).toBeUndefined()
     expect(pair('kozuki-hiyori', 'kawamatsu', ch(946))).toBeDefined()
@@ -86,6 +106,44 @@ describe.each(LOCALES)('Wano verified revelations in %s', (locale) => {
       expect(pair('kurozumi-orochi', 'kaido', at)?.type).toBe(betrayed)
       expect(pair('kurozumi-orochi', 'kaido', at)?.history).toHaveLength(2)
       expect(pair('kurozumi-orochi', 'kaido', before)?.type).toBe(ally)
+    }
+  })
+
+  it('links Orochi to the two who back him once both media name them', () => {
+    for (const [before, at] of [
+      [ep(969), ep(970)],
+      [ch(968), ch(969)],
+    ] as const) {
+      for (const ally of ['kurozumi-higurashi', 'kurozumi-semimaru']) {
+        expect(pair('kurozumi-orochi', ally, before)).toBeUndefined()
+        expect(pair('kurozumi-orochi', ally, at)).toBeDefined()
+        expect(pair(ally, 'kurozumi-orochi', before)).toBeUndefined()
+        expect(pair(ally, 'kurozumi-orochi', at)).toBeDefined()
+      }
+    }
+  })
+
+  it('keeps Higurashi’s killer behind the scene that names him', () => {
+    for (const [before, at] of [
+      [ep(973), ep(974)],
+      [ch(971), ch(972)],
+    ] as const) {
+      expect(pair('kurozumi-higurashi', 'kaido', before)).toBeUndefined()
+      expect(pair('kurozumi-higurashi', 'kaido', at)?.type).toBe(
+        locale === 'en' ? 'Killer' : 'Uccisore',
+      )
+    }
+  })
+
+  it('gives the reason for Oden’s dance only once Shinobu has told it', () => {
+    for (const [before, at] of [
+      [ep(972), ep(973)],
+      [ch(970), ch(971)],
+    ] as const) {
+      expect(pair('kurozumi-orochi', 'kozuki-oden', before)).toBeUndefined()
+      expect(pair('kurozumi-orochi', 'kozuki-oden', at)?.type).toBe(
+        locale === 'en' ? 'Heir he supplants' : 'Erede che spodesta',
+      )
     }
   })
 

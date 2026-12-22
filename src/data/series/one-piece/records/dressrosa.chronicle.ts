@@ -5,8 +5,10 @@ import {
   OFF_TO_MEET,
   ONE_SHOT,
   PALACE_SHOT,
+  PH_CAGE,
   SNOW_WOMAN,
   STONE_GIANT,
+  THE_ASSASSIN,
   TOYS_HUMAN,
 } from './east-blue.chronicle'
 import { CHEST_SMILE, THE_DIE } from './summit-war.chronicle'
@@ -30,19 +32,6 @@ const LEFT_NO_SWORDS = {
     body: {
       it: 'In spalla a [[roronoa-zoro|Zoro]] per le vie di Acacia, Wicca rinuncia alla destra e alla sinistra e gli spiega che la sinistra è il lato dove non porta le spade. Intanto lo informa: a dare l’assalto alla sua nave è [[jora|Jora]], che disarma gli avversari in modo artistico, e lei ha imparato i nomi, le facce e i poteri di tutti gli ufficiali, soprattutto dei tre che dieci anni fa hanno annientato l’intero esercito di Dressrosa, Trebol, Diamante e Pica. Zoro non riesce a credere all’età che dice di avere. Poi li raggiungono [[sanji|Sanji]] e [[kinemon|Kin’emon]], e [[viola|Violet]] rivela che la nave è stata dirottata verso Green Bit.',
       en: 'Riding with [[roronoa-zoro|Zoro]] through the streets of Acacia, Wicca gives up on right and left and tells him that left is the side without his swords. On the way she briefs him: the officer attacking his ship is [[jora|Jora]], who disarms her opponents in an artistic way, and she has learned the names, faces and powers of every executive, above all the three who wiped out the whole Dressrosa army ten years ago, Trebol, Diamante and Pica. Zoro cannot believe the age she tells him. Then [[sanji|Sanji]] and [[kinemon|Kin’emon]] catch up with them, and [[viola|Violet]] reveals that the ship has been hijacked and taken toward Green Bit.',
-    },
-  },
-} satisfies Dated<Story>
-
-/** The prisoners in the cage learn who Joker is: Caesar Clown, Monet, Vergo. */
-const PH_CAGE = {
-  episode: 599,
-  chapter: 673,
-  value: {
-    title: { it: 'Il vero nome di Joker', en: 'Joker’s real name' },
-    body: {
-      it: 'Caesar Clown riporta al laboratorio i bambini fuggiti attirandoli con un sacco di caramelle, mentre i suoi prigionieri stanno in gabbia, legati con l’agalmatolite: [[monkey-d-luffy|Rufy]], [[nico-robin|Robin]], [[franky|Franky]], [[trafalgar-law|Law]], [[smoker|Smoker]] e [[tashigi|Tashigi]]. Fuori dalle sbarre ci sono Monet e Vergo, il viceammiraglio che comanda la base G-5. Smoker grida che i Marine chiusi fuori moriranno; a Vergo non importa, e dice a Smoker e Tashigi che, ora che sanno chi è, moriranno qui. Law spiega: Vergo lavora per un mediatore della malavita chiamato Joker, come un tempo Law stesso, e Joker è il capo che ha mandato Monet a sorvegliare Caesar e l’uomo per cui Caesar lavora: il suo vero nome è [[donquixote-doflamingo|Donquijote Do Flamingo]].',
-      en: 'Caesar Clown lures the runaway children back to the laboratory with a sack of candy, while his prisoners sit in a cage, bound in seastone: [[monkey-d-luffy|Luffy]], [[nico-robin|Robin]], [[franky|Franky]], [[trafalgar-law|Law]], [[smoker|Smoker]] and [[tashigi|Tashigi]]. Outside the bars stand Monet and Vergo, the vice admiral who commands the G-5 base. Smoker shouts that the Marines shut outside will die; Vergo does not care, and tells Smoker and Tashigi that, now they know who he is, they will die here. Law explains: Vergo works for an underworld broker called Joker, as Law once did himself, and Joker, the boss who sent Monet to watch Caesar and the man Caesar answers to, is really [[donquixote-doflamingo|Donquixote Doflamingo]].',
     },
   },
 } satisfies Dated<Story>
@@ -270,10 +259,7 @@ export const dressrosaChronicles = {
     {
       episode: 739,
       value: {
-        title: {
-          it: 'Uno che cade dal cielo',
-          en: 'The man who falls out of the sky',
-        },
+        title: { it: 'Ogni arma ha fallito', en: 'Every weapon failed' },
         body: {
           it: 'Si getta da un’isola del cielo senza nave e senza altro scopo che vedere se la caduta lo ucciderà; [[urouge|Urouge]] lo guarda superare il bordo e si mette a pregare. Diecimila metri più in basso sfonda il covo della ciurma di [[eustass-kid|Kidd]] e rovescia una delle loro navi, poi esce dal cratere lamentandosi soltanto del mal di testa. Sconfitto sette volte, catturato diciotto, condannato a morte quaranta: ogni arma ha fallito. È Kaido, uno dei quattro Imperatori, e vuole che [[donquixote-doflamingo|Do Flamingo]] si sbrighi a procurargli una guerra.',
           en: 'He steps off a sky island with no ship and no plan but to find out whether the fall will kill him; [[urouge|Urouge]] watches him go over the edge and starts to pray. Ten thousand metres below he craters the hideout of [[eustass-kid|Kid]]’s crew and capsizes one of their ships, then climbs out complaining only that his head hurts. Beaten seven times, captured eighteen, sentenced to die forty: every weapon failed. He is Kaido, one of the four Emperors, and he wants [[donquixote-doflamingo|Doflamingo]] to hurry up and get him a war.',
@@ -547,7 +533,10 @@ export const dressrosaChronicles = {
       episode: 685,
       chapter: 749,
       value: {
-        title: { it: 'Su per il gigante di pietra', en: 'Up the stone giant' },
+        title: {
+          it: 'Il toro corre sul braccio',
+          en: 'The bull runs up the arm',
+        },
         body: {
           it: 'Ucy ricompare nelle strade accanto a [[monkey-d-luffy|Rufy]], che ha un’idea, e corre verso il palazzo con lui, [[roronoa-zoro|Zoro]], [[trafalgar-law|Law]] e due gladiatori in groppa. Quando il gigante di pietra di [[pica|Pica]] abbatte un braccio sui combattenti che marciano dietro di loro, il toro ci corre sopra. Rufy frantuma la testa del gigante, ma scopre che era soltanto un guscio; Pica esce dalla pietra con una spada enorme, e Rufy solleva il toro intero lontano dalla lama. Zoro resta indietro a trattenere Pica, e Ucy riparte lungo la schiena del gigante verso il palazzo.',
           en: 'Ucy turns up in the streets beside [[monkey-d-luffy|Luffy]], who has an idea, and runs for the palace with him, [[roronoa-zoro|Zoro]], [[trafalgar-law|Law]] and two gladiators on his back. When [[pica|Pica]]’s stone giant brings an arm down on the fighters marching behind them, the bull runs up it. Luffy shatters the giant’s head, only to learn it was a shell; Pica steps out of the stone with a massive sword, and Luffy lifts the whole bull clear of the blade. Zoro stays behind to hold Pica, and Ucy runs on down the giant’s back toward the palace.',
@@ -654,15 +643,15 @@ export const dressrosaChronicles = {
   'dagama': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: {
           it: 'Trame nella sala d’attesa',
           en: 'Plots in the waiting room',
         },
         body: {
-          it: '[[kelly-funk|Kelly Funk]] accusa Dagama, lo stratega del Regno di Prodence, di allearsi con i più forti del suo blocco e di comprarsi la gente, e il fratello [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama taglia corto: anche loro sono lì per ordine del proprio paese, perché il Frutto Foco Foco darebbe a qualunque nazione il coltello dalla parte del manico nella diplomazia. Indica i volti famigerati intorno a loro, [[suleiman|Suleiman]] il tagliatore di teste, gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], [[bellamy|Bellamy]], [[cavendish|Cavendish]] e Bartolomeo, e chiede se qualcuno creda davvero che non stiano tramando niente. Poi domanda ai fratelli se si siano comprati il posto nello stesso blocco.',
-          en: '[[kelly-funk|Kelly Funk]] accuses Dagama, the tactician of the Prodence Kingdom, of ganging up with the strongest fighters in his block and paying people off, and his brother [[bobby-funk|Bobby]] adds that a fight is a personal matter. Dagama tells them to cut the crap: they are here on their country’s orders too, because the Flame-Flame Fruit would give any nation the upper hand in diplomacy. He points out the notorious faces around them, [[suleiman|Suleiman]] the Beheader, the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], [[bellamy|Bellamy]], [[cavendish|Cavendish]] and Bartolomeo, and asks whether anyone really believes they are not plotting something. Then he asks the brothers whether they bribed their way into the same block.',
+          it: '[[kelly-funk|Kelly Funk]] accusa Dagama, lo stratega del Regno di Prodence, di allearsi con i più forti del suo blocco e di comprarsi la gente, e il fratello [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama taglia corto: anche loro sono lì per ordine del proprio paese, perché il Frutto Foco Foco darebbe a qualunque nazione il coltello dalla parte del manico nella diplomazia. Indica i volti famigerati intorno a loro, [[suleiman|Suleiman]] il tagliatore di teste, gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], [[bellamy|Bellamy]] e Bartolomeo, e chiede se qualcuno creda davvero che non stiano tramando niente. Poi domanda ai fratelli se si siano comprati il posto nello stesso blocco.',
+          en: '[[kelly-funk|Kelly Funk]] accuses Dagama, the tactician of the Prodence Kingdom, of ganging up with the strongest fighters in his block and paying people off, and his brother [[bobby-funk|Bobby]] adds that a fight is a personal matter. Dagama tells them to cut the crap: they are here on their country’s orders too, because the Flame-Flame Fruit would give any nation the upper hand in diplomacy. He points out the notorious faces around them, [[suleiman|Suleiman]] the Beheader, the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], [[bellamy|Bellamy]] and Bartolomeo, and asks whether anyone really believes they are not plotting something. Then he asks the brothers whether they bribed their way into the same block.',
         },
       },
     },
@@ -752,19 +741,22 @@ export const dressrosaChronicles = {
   'abdullah': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: { it: 'Ex cacciatori di taglie', en: 'Former bounty hunters' },
         body: {
-          it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] sta litigando con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] su chi stia tramando per il Frutto Foco Foco, e per dimostrare che lo fanno tutti indica i nomi famigerati presenti. Dopo [[suleiman|Suleiman]] il tagliatore di teste vengono Abdullah e il suo compagno [[jeet|Jeet]]: ex cacciatori di taglie, dice Dagama, che hanno fatto saltare in aria un’istituzione governativa. Poi passa a [[bellamy|Bellamy]], [[cavendish|Cavendish]] e Bartolomeo, e chiede se qualcuno creda davvero che gente simile non stia tramando niente.',
-          en: 'In the colosseum’s waiting room [[dagama|Dagama]] is quarrelling with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] over who is scheming for the Flame-Flame Fruit, and to prove that everyone is, he points out the notorious names in the room. After [[suleiman|Suleiman]] the Beheader come Abdullah and his partner [[jeet|Jeet]]: former bounty hunters, Dagama says, who bombed a government institution. Then he moves on to [[bellamy|Bellamy]], [[cavendish|Cavendish]] and Bartolomeo, and asks whether anyone really believes that people like these are not plotting something.',
+          it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] sta litigando con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] su chi stia tramando per il Frutto Foco Foco, e per dimostrare che lo fanno tutti indica i nomi famigerati presenti. Dopo [[suleiman|Suleiman]] il tagliatore di teste vengono Abdullah e il suo compagno [[jeet|Jeet]]: ex cacciatori di taglie, dice Dagama, che hanno fatto saltare in aria un’istituzione governativa. Poi passa a [[bellamy|Bellamy]] e Bartolomeo, e chiede se qualcuno creda davvero che gente simile non stia tramando niente.',
+          en: 'In the colosseum’s waiting room [[dagama|Dagama]] is quarrelling with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] over who is scheming for the Flame-Flame Fruit, and to prove that everyone is, he points out the notorious names in the room. After [[suleiman|Suleiman]] the Beheader come Abdullah and his partner [[jeet|Jeet]]: former bounty hunters, Dagama says, who bombed a government institution. Then he moves on to [[bellamy|Bellamy]] and Bartolomeo, and asks whether anyone really believes that people like these are not plotting something.',
         },
       },
     },
     {
       episode: 637,
       value: {
-        title: { it: 'Una coppia di malvagi', en: 'A pair of evils' },
+        title: {
+          it: 'Di fronte e alle spalle',
+          en: 'From the front and from behind',
+        },
         body: {
           it: 'Nella battaglia reale del blocco B Abdullah affronta gli avversari di fronte mentre [[jeet|Jeet]] li colpisce alle spalle, e quando una delle vittime li chiama vigliacchi, i due ridono che il suono della parola gli piace. Il cronista li chiama una coppia di malvagi. Con gli stessi trucchi sporchi mettono fuori gioco anche [[tank-lepanto|Tank Lepanto]], capitano dell’Esercito di autodifesa di Dressrosa, tra le proteste del pubblico, poi restano sul ring a sfidare chiunque voglia sanguinare a farsi avanti. Si fa avanti [[bellamy|Bellamy]], che li abbatte tutti e due, e il pubblico lo chiama atroce.',
           en: 'In the block B battle royale Abdullah takes on fighters from the front while [[jeet|Jeet]] cuts them down from behind, and when one of their victims calls them cowards, the pair only laugh that they like the sound of it. The announcer calls them a pair of evils. With the same dirty tricks they put [[tank-lepanto|Tank Lepanto]], captain of Dressrosa’s Self-Defense Army, out of the tournament, to the crowd’s outrage, then stand in the ring daring anyone who wants to bleed to come at them. [[bellamy|Bellamy]] does, and takes them both down, and the crowd calls it atrocious.',
@@ -795,12 +787,12 @@ export const dressrosaChronicles = {
   'jeet': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: { it: 'Nominati in un fiato', en: 'Named in one breath' },
         body: {
-          it: 'Accusato da [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] di comprarsi gli alleati, [[dagama|Dagama]] ribatte che nella sala d’attesa del colosseo tutti vogliono il Frutto Foco Foco e tutti stanno tramando qualcosa, e passa in rassegna i nomi famigerati presenti. C’è [[suleiman|Suleiman]] il tagliatore di teste, criminale di guerra della battaglia navale di Dias. Ci sono Jeet e il suo compagno [[abdullah|Abdullah]], ex cacciatori di taglie che hanno fatto saltare in aria un’istituzione governativa. E ci sono [[bellamy|Bellamy]], [[cavendish|Cavendish]] e Bartolomeo. È da pazzi, conclude Dagama, pensare che non abbiano un piano.',
-          en: 'Accused by [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] of buying himself allies, [[dagama|Dagama]] retorts that everyone in the colosseum’s waiting room wants the Flame-Flame Fruit and everyone is plotting something, and he runs through the notorious names present. There is [[suleiman|Suleiman]] the Beheader, a war criminal from the Sea Battle of Dias. There are Jeet and his partner [[abdullah|Abdullah]], former bounty hunters who bombed a government institution. And there are [[bellamy|Bellamy]], [[cavendish|Cavendish]] and Bartolomeo. It would be crazy, Dagama concludes, to think they have no plan.',
+          it: 'Accusato da [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] di comprarsi gli alleati, [[dagama|Dagama]] ribatte che nella sala d’attesa del colosseo tutti vogliono il Frutto Foco Foco e tutti stanno tramando qualcosa, e passa in rassegna i nomi famigerati presenti. C’è [[suleiman|Suleiman]] il tagliatore di teste, criminale di guerra della battaglia navale di Dias. Ci sono Jeet e il suo compagno [[abdullah|Abdullah]], ex cacciatori di taglie che hanno fatto saltare in aria un’istituzione governativa. E ci sono [[bellamy|Bellamy]] e Bartolomeo. È da pazzi, conclude Dagama, pensare che non abbiano un piano.',
+          en: 'Accused by [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] of buying himself allies, [[dagama|Dagama]] retorts that everyone in the colosseum’s waiting room wants the Flame-Flame Fruit and everyone is plotting something, and he runs through the notorious names present. There is [[suleiman|Suleiman]] the Beheader, a war criminal from the Sea Battle of Dias. There are Jeet and his partner [[abdullah|Abdullah]], former bounty hunters who bombed a government institution. And there are [[bellamy|Bellamy]] and Bartolomeo. It would be crazy, Dagama concludes, to think they have no plan.',
         },
       },
     },
@@ -853,7 +845,7 @@ export const dressrosaChronicles = {
       episode: 645,
       chapter: 715,
       value: {
-        title: { it: 'Un’ascia che si spezza', en: 'An axe that breaks' },
+        title: { it: 'Secoli di storia', en: 'Centuries of history' },
         body: {
           it: 'Nel blocco C il cronista dice che la Flotta Happo, con i suoi secoli di storia, è semplicemente imbattibile, e Boo lo dimostra: con un solo pugno della sua arte marziale manda a volare [[kelly-funk|Kelly Funk]], e mentre lo fa lo chiama gamberetto. Poi se la prende con il fratello minore dell’assassino, che gli volta le spalle e lo implora di non combattere perché non ha mai fatto a botte in vita sua, e gli cala addosso un’ascia rivestita di ambizione. L’ascia si spezza. Mentre Boo si chiede quanto sia duro quel corpo, Kelly torna ingrandito, come un altro uomo, e lo tempesta di pugni finché non perde i sensi.',
           en: 'In block C the announcer says the Happo Navy, with its centuries of history, is simply unbeatable, and Boo shows why: a single punch of his martial art sends [[kelly-funk|Kelly Funk]] flying, and he calls the boxer a shrimp while he does it. He turns next on the assassin’s younger brother, who turns his back and begs not to fight, since he has never been in a fight in his life, and brings an axe coated in Armament Haki down on him. The axe breaks. While Boo is still wondering how hard that body is, Kelly comes back bigger, like a different man, and batters him until he is out cold.',
@@ -927,14 +919,15 @@ export const dressrosaChronicles = {
     LEFT_NO_SWORDS,
     {
       episode: 667,
+      chapter: 735,
       value: {
         title: {
-          it: 'Li guardava da sempre',
+          it: 'La osservava da tempo',
           en: 'She was watching all along',
         },
         body: {
-          it: 'Wicca guida [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] fino all’altopiano del palazzo reale, uno degli accessi alla fabbrica, dove [[viola|Violet]] li aspetta per farli entrare. Violet ammette di essere stata una subordinata di [[donquixote-doflamingo|Do Flamingo]], e Wicca, sbucando dal suo nascondiglio, assicura che fingeva soltanto di obbedirgli. Violet la chiama per nome: con il suo potere ha osservato tutto quello che il piccolo popolo e il soldatino con una gamba sola stavano preparando, il piano per distruggere gli impianti, abbattere la famiglia e riprendersi Dressrosa per [[riku-doldo-iii|re Riku]]. Poi la ringrazia di aver creduto in suo padre, e Wicca scoppia a piangere.',
-          en: 'Wicca guides [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] to the plateau of the royal palace, one of the ways into the factory, where [[viola|Violet]] is waiting to take them inside. Violet admits she was one of [[donquixote-doflamingo|Doflamingo]]’s subordinates, and Wicca, peeking out of her hiding place, insists she was only pretending to obey him. Violet knows her by name: with her power she has watched everything the little people and the one-legged soldier were preparing, the plan to wreck the facilities, bring down the family and take Dressrosa back for [[riku-doldo-iii|King Riku]]. Then she thanks Wicca for believing in her father, and Wicca bursts into tears.',
+          it: 'Wicca guida [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] all’altopiano del palazzo reale, uno degli ingressi alla fabbrica, dove [[viola|Violet]] li aspetta per farli entrare. Wicca fa capolino dal travestimento di Zoro, e Violet la riconosce: con il suo potere l’ha osservata per tutto questo tempo, e sa che il piccolo popolo lavora insieme al soldato con una gamba sola. Wicca scoppia in lacrime, e Violet la ringrazia per aver creduto in suo padre.',
+          en: 'Wicca guides [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] to the plateau of the royal palace, one of the ways into the factory, where [[viola|Violet]] is waiting to take them inside. Wicca peeks out of Zoro’s disguise, and Violet knows her: with her power she has been watching her all this time, and she knows the little people are working with the one-legged soldier. Wicca bursts into tears, and Violet thanks her for believing in her father.',
         },
       },
     },
@@ -1183,7 +1176,7 @@ export const dressrosaChronicles = {
       },
     },
     {
-      episode: 625,
+      episode: 623,
       chapter: 697,
       value: {
         title: { it: 'Il prezzo di Caesar', en: 'The price of Caesar' },
@@ -1246,8 +1239,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Appunti su Law', en: 'Notes on Law' },
         body: {
-          it: 'Quando arriva la notizia che alcuni Cappello di Paglia sono morti, Monet si stupisce che siano caduti così facilmente dopo tutto quello che ne hanno scritto i giornali, e nota che [[trafalgar-law|Law]] li ha già incontrati due volte. [[caesar-clown|Caesar]] punta una pistola contro Law. Ricorda il giorno in cui Law arrivò: chiese solo di girare liberamente per l’isola, senza domande personali da nessuna delle due parti, e che nessuno sapesse che era lì, nemmeno Joker. Monet, alzando gli occhi dagli appunti su di lui, gli chiese se poteva curare i prigionieri paralizzati dal gas.',
-          en: 'When word comes that some of the Straw Hats are dead, Monet is surprised they went so easily after everything the newspapers wrote about them, and notes that [[trafalgar-law|Law]] has met them twice before. [[caesar-clown|Caesar]] points a gun at Law. He remembers the day Law arrived: Law asked only to roam the island freely, with no personal questions on either side, and for no one to know he was there, not even Joker. Monet, looking up from the notes she was taking on him, asked whether he could heal the prisoners paralysed by the gas.',
+          it: 'Quando arriva la notizia che alcuni Cappello di Paglia sono morti, Monet si stupisce che siano caduti così facilmente dopo tutto quello che ne hanno scritto i giornali, e nota che [[trafalgar-law|Law]] li ha già incontrati due volte. [[caesar-clown|Caesar]] punta una pistola contro Law. Ricorda il giorno in cui Law arrivò: chiese solo di girare liberamente per l’isola, senza domande personali da nessuna delle due parti, e che nessuno sapesse che era lì, nemmeno il datore di lavoro di Caesar. Monet, alzando gli occhi dagli appunti su di lui, gli chiese se poteva curare i prigionieri paralizzati dal gas.',
+          en: 'When word comes that some of the Straw Hats are dead, Monet is surprised they went so easily after everything the newspapers wrote about them, and notes that [[trafalgar-law|Law]] has met them twice before. [[caesar-clown|Caesar]] points a gun at Law. He remembers the day Law arrived: Law asked only to roam the island freely, with no personal questions on either side, and for no one to know he was there, not even Caesar’s employer. Monet, looking up from the notes she was taking on him, asked whether he could heal the prisoners paralysed by the gas.',
         },
       },
     },
@@ -1538,8 +1531,8 @@ export const dressrosaChronicles = {
   ],
   'diamante': [
     {
-      episode: 633,
-      chapter: 709,
+      episode: 632,
+      chapter: 702,
       value: {
         title: { it: 'L’eroe del colosseo', en: 'The colosseum’s hero' },
         body: {
@@ -1657,8 +1650,8 @@ export const dressrosaChronicles = {
   ],
   'trebol': [
     {
-      episode: 632,
-      chapter: 708,
+      episode: 629,
+      chapter: 700,
       value: {
         title: { it: 'Dal soffitto', en: 'From the ceiling' },
         body: {
@@ -2015,17 +2008,7 @@ export const dressrosaChronicles = {
     },
   ],
   'viola': [
-    {
-      episode: 640,
-      chapter: 712,
-      value: {
-        title: { it: 'L’assassina', en: 'The assassin' },
-        body: {
-          it: 'In un magazzino Violet tiene [[sanji|Sanji]] in manette, pestato e sanguinante, e ride della sua debolezza per le donne: è un’assassina della famiglia di [[donquixote-doflamingo|Do Flamingo]] e sapeva fin dall’inizio chi fosse. Con lo sguardo gli entra nella mente e scopre che i Pirati di Cappello di Paglia si sono alleati con [[trafalgar-law|Law]]. Cercando il loro piano trova solo le sue fantasie, e grida disgustata. Sanji le dice che stava pensando a lei: quando gli ha chiesto di uccidere un uomo per lei, le sue lacrime erano vere, e lui non dubita mai delle lacrime di una donna. Violet ne resta colpita.',
-          en: 'In a warehouse Violet has [[sanji|Sanji]] in handcuffs, beaten and bloody, and laughs at his weakness for women: she is an assassin of [[donquixote-doflamingo|Doflamingo]]’s family and knew who he was all along. With her eyes she looks into his mind and learns that the Straw Hats have allied with [[trafalgar-law|Law]]. Searching for their plan, she finds only his fantasies, and screams in disgust. Sanji tells her he was thinking of her: when she asked him to kill a man for her, her tears were real, and he never doubts a woman’s tears. Violet is shaken.',
-        },
-      },
-    },
+    THE_ASSASSIN,
     {
       episode: 643,
       chapter: 713,
@@ -2224,8 +2207,8 @@ export const dressrosaChronicles = {
   ],
   'cavendish': [
     {
-      episode: 633,
-      chapter: 708,
+      episode: 634,
+      chapter: 704,
       value: {
         title: { it: 'Un limite di peso', en: 'A weight limit' },
         body: {
@@ -2492,7 +2475,7 @@ export const dressrosaChronicles = {
       episode: 699,
       chapter: 760,
       value: {
-        title: { it: 'La stessa scommessa di Riku', en: 'Riku’s bet' },
+        title: { it: 'La scommessa di Riku', en: 'Riku’s bet' },
         body: {
           it: 'Fujitora e [[sabo|Sabo]] combattono finché nessuno dei due riesce a prevalere, e Fujitora mette fine allo scontro: i loro obiettivi sono gli stessi, dice, ma in questo paese la Marina non può essere l’eroe. Sale sul vecchio altopiano del palazzo, dove i cittadini hanno slegato [[riku-doldo-iii|Riku]] e [[usopp|Usop]] e si inchinano davanti al loro vecchio re. Riku ha deciso di fidarsi di [[monkey-d-luffy|Rufy]], e Fujitora gli dice che anche lui ha fatto la stessa scommessa.',
           en: 'Fujitora and [[sabo|Sabo]] fight until neither can gain ground, and Fujitora calls it off: their aims are the same, he says, but in this country the Marines cannot be the heroes. He goes up to the old palace plateau, where the townspeople have untied [[riku-doldo-iii|Riku]] and [[usopp|Usopp]] and bow before their old king. Riku has decided to put his faith in [[monkey-d-luffy|Luffy]], and Fujitora tells him he has placed the same bet.',

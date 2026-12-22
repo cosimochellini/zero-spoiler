@@ -1,5 +1,14 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+import {
+  OFF_THE_SUNNY,
+  OUT_OF_THE_CAGE,
+  OUT_OF_THE_CELL,
+  PH_CAGE,
+  TB_COFFIN,
+  TB_OUT_OF_THE_COFFIN,
+} from './east-blue.chronicle'
+
 /**
  * Shaka tells Robin who saved Ohara’s books: Robin, Saul (#1999). Neither is
  * linked, as a story never links its own page.
@@ -114,6 +123,8 @@ export const alabastaChronicles = {
         },
       },
     },
+    TB_COFFIN,
+    TB_OUT_OF_THE_COFFIN,
     {
       episode: 363,
       chapter: 468,
@@ -177,6 +188,8 @@ export const alabastaChronicles = {
         },
       },
     },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
     {
       episode: 622,
       value: {
@@ -191,15 +204,27 @@ export const alabastaChronicles = {
       },
     },
     {
+      episode: 797,
+      chapter: 836,
+      value: {
+        title: { it: 'Dentro lo specchio', en: 'Inside the mirror' },
+        body: {
+          it: 'Nella Foresta della Seduzione [[charlotte-brulee|Brulee]] fa tornare animali le copie che ha fatto della ciurma. Quelli veri, Chopper e [[carrot|Carrot]], sono suoi prigionieri, e li mostra a [[monkey-d-luffy|Rufy]] chiusi in uno specchio. Poi lo lascia cadere dall’alto e lo specchio va in pezzi. I due non si sono fatti niente e parlano ancora con Rufy, ma restano dall’altra parte.',
+          en: 'In the Seducing Woods [[charlotte-brulee|Brûlée]] turns the copies she has made of the crew back into animals. The real Chopper and [[carrot|Carrot]] are her prisoners, and she shows them to [[monkey-d-luffy|Luffy]] shut inside a mirror. Then she drops it from high up and the mirror shatters. The two are unhurt and still talk to Luffy, but they stay on the other side.',
+        },
+      },
+    },
+    {
       episode: 815,
+      chapter: 849,
       value: {
         title: {
           it: 'Prigionieri nel Mirro-World',
           en: 'Prisoners in the Mirro-World',
         },
         body: {
-          it: 'Sopraffatto dagli scagnozzi di Brulee, Chopper viene risucchiato attraverso uno specchio nel Mirro-World, dove [[carrot|Carrot]] è già prigioniera. Per ore corrono di specchio in specchio in cerca di uno che mostri [[sanji|Sanji]], mentre [[charlotte-brulee|Brulee]] e le sue guardie li inseguono a loro volta, decise a bollirli entrambi per cena. Lasciandosi catturare apposta, Chopper si libera delle catene, si trasforma in Monster Point e aiuta Carrot a rovesciare la pentola bollente proprio su Brulee. Insieme abbattono quel che resta della sua ciurma e catturano Brulee, priva di sensi, per farsi aprire lo specchio che vogliono.',
-          en: "Overwhelmed by Brûlée's henchmen, Chopper is swallowed through a mirror into the Mirro-World, where [[carrot|Carrot]] is already trapped. For hours they run from mirror to mirror hunting for one that shows [[sanji|Sanji]], while [[charlotte-brulee|Brûlée]] and her guards hunt them back, planning to boil them both for supper. Letting himself be caught on purpose, Chopper slips his chains, turns Monster Point and helps Carrot tip the boiling pot onto Brûlée herself. Together they beat down what is left of her crew and capture Brûlée, unconscious, to force open whichever mirror they choose.",
+          it: 'Nella casa di [[charlotte-brulee|Brulee]], nel Mirro-World, Chopper è in catene mentre tutti aspettano di mangiare [[carrot|Carrot]] in una zuppa. Ma quella appesa sopra la pentola bollente è una rana: la vera Carrot salta giù dalla soffitta e rovescia la pentola addosso a Brulee. Nella confusione Chopper torna piccolo, scivola fuori dalle catene, mangia una Rumble Ball e diventa Monster Point. Afferra un coccodrillo e lo sbatte sulla schiena. L’ultimo rimasto corre ad avvisare [[charlotte-linlin|Big Mom]], ma Carrot gli copre gli occhi e lui si schianta. Liberi tutti e due, si preparano a cercare i compagni attraverso gli specchi.',
+          en: 'In [[charlotte-brulee|Brûlée]]’s house in the Mirro-World, Chopper is in chains while everyone waits to eat [[carrot|Carrot]] in a soup. But the one hanging over the boiling pot is a frog: the real Carrot drops from the attic and kicks the pot over Brûlée. In the confusion Chopper turns small again, slips out of his chains, eats a Rumble Ball and becomes Monster Point. He grabs a crocodile and slams it onto its back. The last one standing runs to warn [[charlotte-linlin|Big Mom]], but Carrot covers his eyes and he crashes. Both free, they get ready to look for their friends through the mirrors.',
         },
       },
     },
@@ -324,7 +349,7 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Fuori dalle catene', en: 'Out of the shackles' },
         body: {
-          it: 'La guerra esplode intorno al patibolo, ma [[monkey-d-luffy|Rufy]] arriva fino alle catene di Ace con la chiave presa da [[mr-3|Mr. 3]]. Le manette si aprono e i due fratelli sono finalmente liberi. Ace si mette accanto a Rufy e usa il fuoco per aprire loro una strada tra Marines e pirati. Per pochi minuti la missione impossibile è compiuta: devono soltanto lasciare Marineford insieme.',
+          it: 'La guerra esplode intorno al patibolo, ma [[monkey-d-luffy|Rufy]] arriva fino alle catene di Ace con la chiave presa da [[mr-3|Mr. Three]]. Le manette si aprono e i due fratelli sono finalmente liberi. Ace si mette accanto a Rufy e usa il fuoco per aprire loro una strada tra Marines e pirati. Per pochi minuti la missione impossibile è compiuta: devono soltanto lasciare Marineford insieme.',
           en: 'War erupts around the scaffold, but [[monkey-d-luffy|Luffy]] reaches Ace’s shackles with the key taken from [[mr-3|Mr. 3]]. The cuffs open and the two brothers are finally free. Ace stands beside Luffy and uses fire to open a path through Marines and pirates. For a few minutes the impossible mission is complete: they only need to leave Marineford together.',
         },
       },
@@ -504,6 +529,8 @@ export const alabastaChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
     {
       episode: 671,
       chapter: 738,
@@ -707,14 +734,15 @@ export const alabastaChronicles = {
     },
     {
       episode: 1120,
+      chapter: 1086,
       value: {
         title: {
           it: 'Fuori dai denti di Wapol',
           en: "Out through Wapol's teeth",
         },
         body: {
-          it: "La notizia della sorte di suo padre non l'ha ancora raggiunta quando CP0 le spiega, con calma assoluta, che intendono venderla come proprietà a un Nobile Mondiale anche lei. Poi il muro accanto a lei semplicemente si apre: [[wapol|Wapol]], in fuga dal proprio stesso panico, l'ha masticato da parte a parte. Bibi si libera attraverso il buco nelle sue fauci prima che gli agenti possano reagire, e i due attraversano insieme la Terra Santa nascosti dentro una cassa da carico, una principessa in fuga che deve la propria salvezza proprio all'uomo che un tempo vide [[monkey-d-luffy|Rufy]] scacciare dal suo stesso regno.",
-          en: 'Word of her father’s fate has not yet reached her when CP0 explains, quite calmly, that they mean to sell her off as property to some World Noble too. Then the wall beside her simply comes apart: [[wapol|Wapol]], fleeing in a panic of his own, has chewed straight through the stone. Vivi slips free through the hole in his jaws before the agents can react, and the two of them cross the Holy Land hidden together inside a cargo crate, a fugitive princess owing her escape to the very man she once watched [[monkey-d-luffy|Luffy]] drive out of his own kingdom.',
+          it: 'La notizia della sorte di suo padre non l’ha ancora raggiunta quando CP0 le spiega, con calma assoluta, che intendono venderla come proprietà a un Nobile Mondiale anche lei. Poi il muro accanto a lei semplicemente si apre: [[wapol|Wapol]], in fuga dal proprio stesso panico, l’ha masticato da parte a parte. Bibi gli salta in bocca prima che gli agenti possano reagire, e i due scappano insieme. Lasciano Mary Geoise da clandestini su una nave, e la principessa in fuga deve la propria salvezza proprio all’uomo che un tempo vide [[monkey-d-luffy|Rufy]] scacciare dal suo stesso regno.',
+          en: 'Word of her father’s fate has not yet reached her when CP0 explains, quite calmly, that they mean to sell her off as property to some World Noble too. Then the wall beside her simply comes apart: [[wapol|Wapol]], fleeing in a panic of his own, has chewed straight through the stone. Vivi jumps into his mouth before the agents can react, and the two of them run. They leave Mary Geoise as stowaways on a ship, and the princess on the run owes her escape to the very man she once watched [[monkey-d-luffy|Luffy]] drive out of his own kingdom.',
         },
       },
     },
@@ -931,8 +959,8 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Ordini in vacanza', en: 'Orders on holiday' },
         body: {
-          it: 'Mr. Three è in vacanza su un’isola con la sua socia [[miss-goldenweek|Miss Golden Week]]: beve tè e le dice di godersi il riposo. Lei risponde che si annoia. Il foglio che fissa da giorni si rivela essere il loro nuovo ordine del capo, e da lì lui scopre che [[mr-5|Mr. Five]] è stato sconfitto. Non si stupisce: per lui Mr. Five è uno sciocco che si è fidato troppo dei poteri del suo frutto del diavolo. Decide di andare a cercare chi lo ha battuto, per insegnargli cosa significa mettersi contro la loro organizzazione.',
-          en: 'Mr. 3 is on holiday on an island with his partner [[miss-goldenweek|Miss Goldenweek]], drinking tea and telling her to enjoy the time off. She says she is bored. The sheet of paper she has been staring at for days turns out to be their next orders from the boss, and from it he learns that [[mr-5|Mr. 5]] has been beaten. He is not surprised: to him Mr. 5 is a fool who trusted too much in the powers of his devil fruit. He decides to go after whoever beat him and teach them what it means to make an enemy of their organisation.',
+          it: 'Mr. Three è in vacanza su un’isola con la sua socia [[miss-goldenweek|Miss Golden Week]] e beve tè. Lei ha da giorni i nuovi ordini del capo, ma non glielo ha detto. Quando finalmente li legge, lui scopre che [[mr-5|Mr. Five]] è stato sconfitto. Non si stupisce: per lui Mr. Five è uno sciocco che si è fidato troppo dei poteri del suo frutto del diavolo. Decide di andare a cercare chi lo ha battuto, per insegnargli cosa significa mettersi contro la loro organizzazione.',
+          en: 'Mr. 3 is on holiday on an island with his partner [[miss-goldenweek|Miss Goldenweek]], drinking tea. She has had the boss’s next orders for days, but has not told him. When he reads them at last, he learns that [[mr-5|Mr. 5]] has been beaten. He is not surprised: to him Mr. 5 is a fool who trusted too much in the powers of his devil fruit. He decides to go after whoever beat him and teach them what it means to make an enemy of their organisation.',
         },
       },
     },
@@ -1016,8 +1044,8 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Mandato contro Mr. Three', en: 'Sent after Mr. 3' },
         body: {
-          it: 'Ad Alabasta una nave è pronta a salpare, e il suo capitano viene chiamato a bordo. È Mr. Two Bon Kure di Baroque Works, un ballerino con un cappotto a forma di cigno e scarpe da danza a punta. I suoi ordini lo mandano a Little Garden, dove [[mr-3|Mr. Three]] è andato a uccidere la principessa e i pirati che viaggiano con lei. Bon Kure non è mandato ad aiutarlo. Il suo compito è occuparsi proprio di Mr. Three.',
-          en: 'In Alabasta, a ship is ready to sail and its captain is called aboard. He is Bon Clay of Baroque Works, known as Mr. 2: a dancer in a swan coat and pointed ballet shoes. His orders send him to Little Garden, where [[mr-3|Mr. 3]] went to kill the princess and the pirates travelling with her. Bon Clay is not being sent to help him. His job is to deal with Mr. 3 himself.',
+          it: 'Ad Alabasta una nave è pronta a salpare, e il suo capitano viene chiamato a bordo. È Mr. Two Bon Kure di Baroque Works, un ballerino con un cappotto a forma di cigno. I suoi ordini lo mandano a Little Garden, dove [[mr-3|Mr. Three]] è andato a uccidere la principessa e i pirati che viaggiano con lei. Bon Kure non è mandato ad aiutarlo. Il suo compito è occuparsi proprio di Mr. Three.',
+          en: 'In Alabasta, a ship is ready to sail and its captain is called aboard. He is Bon Clay of Baroque Works, known as Mr. 2: a dancer in a swan coat. His orders send him to Little Garden, where [[mr-3|Mr. 3]] went to kill the princess and the pirates travelling with her. Bon Clay is not being sent to help him. His job is to deal with Mr. 3 himself.',
         },
       },
     },

@@ -79,6 +79,9 @@ const config = defineConfig({
             'scripts/**/*.{test,spec}.mjs',
           ],
           exclude: [...configDefaults.exclude, START_TESTS],
+          // The archive sweeps take 1 to 3 s alone and passed the 5 s default,
+          // a different one each time, when several worktrees run at once.
+          testTimeout: 30_000,
           restoreMocks: true,
         },
       },

@@ -191,8 +191,8 @@ const links = {
     character: 'loki',
     type: { en: 'Wielder', it: 'Portatore' },
     summary: {
-      en: 'Loki grips Ragnir, the huge warhammer he carries while chained.',
-      it: 'Loki impugna Ragnir, l’enorme martello da guerra che tiene con sé mentre è incatenato.',
+      en: 'Loki grips Ragnir, his huge warhammer, as soon as only one cuff is left on him.',
+      it: 'Loki impugna Ragnir, il suo enorme martello da guerra, appena gli resta una sola manetta.',
     },
   },
   kibaSaul: {

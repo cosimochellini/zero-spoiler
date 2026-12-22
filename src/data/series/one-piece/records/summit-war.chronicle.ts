@@ -1,6 +1,13 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
+import {
+  A_FRIEND_INSIDE_IMPEL_DOWN,
+  OUT_OF_THE_CAGE,
+  PH_CAGE,
+  PRISONER_LIBRARY,
+} from './east-blue.chronicle'
 import { A_TOUCH_FROM_DEVON } from './egghead.chronicle'
+import { A_BARGAINING_CHIP } from './skypiea.chronicle'
 import { KILLED_FOR_HIS_POWER } from './thriller-bark.chronicle'
 import { FOR_A_BOUNTY } from './water-seven.chronicle'
 
@@ -182,15 +189,15 @@ const SURVIVORS_OF_LEVEL_SIX: Dated<Story> = {
 /** The Blackbeard Pirates fall on Whitebeard: Jesus Burgess, Catarina Devon, Avalo Pizarro. */
 const THE_CREW_FALLS_ON_WHITEBEARD: Dated<Story> = {
   episode: 485,
-  chapter: 577,
+  chapter: 576,
   value: {
     title: {
-      it: 'Tutta la ciurma contro Barbabianca',
-      en: 'The whole crew against Whitebeard',
+      it: 'La ciurma contro Barbabianca',
+      en: 'The crew against Whitebeard',
     },
     body: {
-      it: 'Sul patibolo di Marineford, [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]], che ha tradito la sua ciurma, e per poco non lo uccide. Allora tutti i Pirati di Barbanera si gettano insieme sul vecchio, con pistole e lame: fra loro Jesus Burgess, Katarina Devon e Avalo Pizarro, insieme a [[laffitte|Lafitte]] e [[shiryu|Shiryu]]. Barbabianca incassa ogni colpo e non cade. Muore in piedi.',
-      en: 'On the Marineford scaffold, [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]], who betrayed his crew, and nearly kills him. Then the whole of the Blackbeard Pirates fall on the old man at once, with guns and blades: Jesus Burgess, Catarina Devon and Avalo Pizarro among them, with [[laffitte|Laffitte]] and [[shiryu|Shiryu]]. Whitebeard takes every blow and does not fall. He dies on his feet.',
+      it: 'Sul patibolo di Marineford, [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]], che ha tradito la sua ciurma, e per poco non lo uccide. Allora i Pirati di Barbanera si gettano insieme sul vecchio, con pistole e lame: fra loro Jesus Burgess, Katarina Devon e Avalo Pizarro, insieme a [[laffitte|Lafitte]] e [[shiryu|Shiryu]]. Barbabianca incassa ogni colpo e non cade. Muore in piedi.',
+      en: 'On the Marineford scaffold, [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]], who betrayed his crew, and nearly kills him. Then the Blackbeard Pirates fall on the old man together, with guns and blades: Jesus Burgess, Catarina Devon and Avalo Pizarro among them, with [[laffitte|Laffitte]] and [[shiryu|Shiryu]]. Whitebeard takes every blow and does not fall. He dies on his feet.',
     },
   },
 }
@@ -314,19 +321,7 @@ export const summitWarChronicles = {
         },
       },
     },
-    {
-      episode: 819,
-      value: {
-        title: {
-          it: 'La biblioteca dei prigionieri',
-          en: 'The Prisoner Library',
-        },
-        body: {
-          it: 'Nella biblioteca dei prigionieri di Whole Cake Island, [[monkey-d-luffy|Rufy]] si sta strappando le braccia pur di liberarsi, mentre un carceriere minaccia di sparare a [[nami|Nami]] ogni cinque secondi se non rivela il nascondiglio di una fuggitiva. Jinbe entra senza permesso — non dovrebbe nemmeno trovarsi nel Castello — si scusa e abbatte il carceriere con un solo colpo. Poi dà fuoco al libro che li tiene prigionieri, liberandoli entrambi. Spiega che i Pirati del Sole sono sudditi di [[charlotte-linlin|Big Mom]] e che, da questo momento, è in aperta ribellione: dice loro di nascondersi, prima di correre lui stesso ad avvisare Sanji.',
-          en: 'In the Prisoner Library on Whole Cake Island, [[monkey-d-luffy|Luffy]] is tearing at his own arms to break free, while a guard threatens to shoot [[nami|Nami]] every five seconds unless she gives away a fugitive’s hiding place. Jinbe walks in uninvited — he has no business being inside the Chateau at all — apologises, and drops the guard with a single blow. He then sets fire to the book holding them prisoner, freeing them both. He explains that the Sun Pirates answer to [[charlotte-linlin|Big Mom]] and that, as of this moment, he is in open rebellion: he tells them to hide, then runs off himself to warn Sanji.',
-        },
-      },
-    },
+    PRISONER_LIBRARY,
     {
       episode: 876,
       value: {
@@ -401,8 +396,8 @@ export const summitWarChronicles = {
           en: 'The captain in the spotted hat',
         },
         body: {
-          it: 'Sull’arcipelago di Sabaody, fra le mangrovie e le bolle di sapone, un capitano con un cappello a macchie bianche siede su una panchina come se il resto del mondo potesse aspettare. Alle sue spalle sta in piedi un orso polare in tuta arancione, [[bepo|Bepo]]. Il capitano è uno degli undici pirati con una taglia sopra i cento milioni arrivati sull’arcipelago nello stesso mese, e il primo a non sembrare in cerca di una rissa. Lo chiamano il Chirurgo della Morte, e non alza mai la voce.',
-          en: 'On the Sabaody Archipelago, among the mangroves and the rising soap bubbles, a captain in a white-spotted hat sits on a bench as though the rest of the world can wait. Behind him stands a polar bear in an orange boiler suit, [[bepo|Bepo]]. The captain is one of eleven pirates with a bounty above a hundred million to reach the archipelago in the same month, and the first who does not seem to be looking for a fight. They call him the Surgeon of Death, and he never raises his voice.',
+          it: 'Sull’arcipelago di Sabaody, fra le mangrovie e le bolle di sapone, un capitano con un cappello a macchie bianche siede su una panchina come se il resto del mondo potesse aspettare. Alle sue spalle sta in piedi un orso polare in tuta arancione, [[bepo|Bepo]]. Il capitano è uno degli undici pirati con una taglia sopra i cento milioni arrivati sull’arcipelago nello stesso periodo, e il primo a non sembrare in cerca di una rissa. Lo chiamano il Chirurgo della Morte, e non alza mai la voce.',
+          en: 'On the Sabaody Archipelago, among the mangroves and the rising soap bubbles, a captain in a white-spotted hat sits on a bench as though the rest of the world can wait. Behind him stands a polar bear in an orange boiler suit, [[bepo|Bepo]]. The captain is one of eleven pirates with a bounty above a hundred million to reach the archipelago at the same time, and the first who does not seem to be looking for a fight. They call him the Surgeon of Death, and he never raises his voice.',
         },
       },
     },
@@ -440,8 +435,35 @@ export const summitWarChronicles = {
           en: 'The Punk Hazard alliance',
         },
         body: {
-          it: 'Sull’isola tossica di Punk Hazard il capitano dal cappello a macchie tende la mano a [[monkey-d-luffy|Rufy]]: un’alleanza fra due ciurme, contro un nemico comune. Gli altri Cappello di Paglia storcono il naso, ma lui avverte subito le regole: una volta iniziato, non si torna indietro, e il primo bersaglio è [[caesar-clown|Caesar Clown]], che tiene un’intera fabbrica di gas velenoso. Scambia i corpi di [[nami|Nami]], [[franky|Franky]] e [[tony-tony-chopper|Chopper]] con la propria abilità, solo per dimostrare fin dove può arrivare.',
-          en: 'On the toxic island of Punk Hazard the captain in the spotted hat offers his hand to [[monkey-d-luffy|Luffy]]: an alliance between two crews, against a common enemy. The rest of the Straw Hats are unconvinced, but he lays out the rule at once: once it starts, there is no turning back, and the first target is [[caesar-clown|Caesar Clown]], who keeps a whole factory of poison gas. He swaps the bodies of [[nami|Nami]], [[franky|Franky]] and [[tony-tony-chopper|Chopper]] with his own ability, just to show how far his reach goes.',
+          it: 'Sull’isola tossica di Punk Hazard il capitano dal cappello a macchie tende la mano a [[monkey-d-luffy|Rufy]]: un’alleanza fra due ciurme, contro un nemico comune. Gli altri Cappello di Paglia storcono il naso, ma lui avverte subito le regole: una volta iniziato, non si torna indietro, e il primo bersaglio è [[caesar-clown|Caesar Clown]], da rapire.',
+          en: 'On the toxic island of Punk Hazard the captain in the spotted hat offers his hand to [[monkey-d-luffy|Luffy]]: an alliance between two crews, against a common enemy. The rest of the Straw Hats are unconvinced, but he lays out the rule at once: once it starts, there is no turning back, and the first target is [[caesar-clown|Caesar Clown]], whom they are to kidnap.',
+        },
+      },
+    },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
+    {
+      episode: 662,
+      chapter: 730,
+      value: {
+        title: { it: 'Portato a palazzo', en: 'Carried to the palace' },
+        body: {
+          it: 'Fuori dal colosseo di Dressrosa Law è a terra, privo di sensi: [[donquixote-doflamingo|Do Flamingo]] gli ha sparato davanti a tutti. Alla folla dice che la falsa notizia della sua rinuncia al trono era opera di Law. A [[monkey-d-luffy|Rufy]], bloccato dietro le sbarre del colosseo, dice che Law era un suo sottoposto e che punirlo spetta a lui. [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] provano a riprenderselo, ma [[issho|Fujitora]] ferma Zoro. Poi Do Flamingo e l’ammiraglio partono per il palazzo e si portano via Law.',
+          en: 'Outside the colosseum in Dressrosa Law is on the ground, unconscious: [[donquixote-doflamingo|Doflamingo]] has shot him in front of everyone. He tells the crowd that the false news of his giving up the throne was Law’s doing. He tells [[monkey-d-luffy|Luffy]], stuck behind the bars of the colosseum, that Law used to be his subordinate and that punishing him is his business. [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] try to get him back, but [[issho|Fujitora]] stops Zoro. Then Doflamingo and the admiral leave for the palace and take Law with them.',
+        },
+      },
+    },
+    {
+      episode: 680,
+      chapter: 745,
+      value: {
+        title: {
+          it: 'Buttato fuori con gli altri',
+          en: 'Thrown out with the rest',
+        },
+        body: {
+          it: '[[monkey-d-luffy|Rufy]] ha raggiunto Law nel palazzo reale, ma non è riuscito ad aprirgli le manette. Per ordine di [[donquixote-doflamingo|Do Flamingo]], [[pica|Pica]] scaraventa Law giù dal palazzo insieme agli altri. Law è ancora ammanettato, ma non è più nelle mani di Do Flamingo. Quando dal cielo scendono i fili che chiudono l’isola come una gabbia, spiega a Rufy a che cosa servono: Do Flamingo vuole uccidere tutti prima che la verità esca da Dressrosa.',
+          en: '[[monkey-d-luffy|Luffy]] has reached Law in the royal palace, but has not managed to open his handcuffs. On [[donquixote-doflamingo|Doflamingo]]’s orders, [[pica|Pica]] hurls Law from the palace with the others. Law is still in handcuffs, but no longer in Doflamingo’s hands. When strings come down from the sky and close the island in like a cage, he explains to Luffy what they are for: Doflamingo means to kill everyone before the truth gets out of Dressrosa.',
         },
       },
     },
@@ -490,7 +512,7 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Il nome dietro l’Haki', en: 'The name behind the Haki' },
         body: {
-          it: 'Dietro le quinte della Casa d’Aste di Sabaody, con i marine ormai in marcia verso l’edificio, il vecchio del rivestimento strappa via il collare esplosivo di [[camie|Kayme]] un attimo prima che possa scoppiare, senza il minimo segno di fretta. Nella sala restano in piedi solo i pirati appena arrivati, nessuno degli altri ha retto alla sua Haki. È [[eustass-kid|Kidd]] a smascherarlo per primo davanti a tutti: quel vecchio è il Re Nero, Silvers Rayleigh, un tempo pirata lui stesso, oggi solo un artigiano del rivestimento.',
+          it: 'Dietro le quinte della Casa d’Aste di Sabaody, con i marine ormai in marcia verso l’edificio, il vecchio del rivestimento strappa via il collare esplosivo di [[camie|Kayme]] un attimo prima che possa scoppiare, senza il minimo segno di fretta. Nella sala restano in piedi solo i pirati appena arrivati, nessuno degli altri ha retto alla sua Haki. È [[eustass-kid|Kidd]] a smascherarlo per primo davanti a tutti: quel vecchio è il Re Oscuro, Silvers Rayleigh, un tempo pirata lui stesso, oggi solo un artigiano del rivestimento.',
           en: 'Backstage at the Sabaody Auction House, with the Marines already marching on the building, the old coating craftsman rips off [[camie|Camie]]’s exploding collar an instant before it can go off, without the smallest sign of hurry. Only the newly arrived pirates are still standing in the hall; nobody else held up against his Haki. It is [[eustass-kid|Kid]] who unmasks him first, in front of everyone: that old man is the Dark King, Silvers Rayleigh, once a pirate himself, now just a coating craftsman.',
         },
       },
@@ -801,8 +823,8 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'L’unico evaso', en: 'The one who got out' },
         body: {
-          it: 'Il grand’ammiraglio [[sengoku|Sengoku]] riceve un rapporto urgente da Impel Down: Cappello di Paglia [[monkey-d-luffy|Rufy]] si è infiltrato nella prigione. [[bartholomew-kuma|Orso Bartholomew]] avrebbe dovuto occuparsi di lui, e Sengoku non capisce perché un pirata voglia entrare di nascosto in un carcere. In ogni caso, dice, per quel ragazzo è la fine: Impel Down ha tenuto centinaia di migliaia di prigionieri e non ne ha mai lasciato evadere nessuno. Poi si corregge. Uno c’è stato. Vent’anni fa un pirata di nome Shiki il Leone dorato è diventato il primo e unico evaso nella storia della prigione.',
-          en: 'Fleet Admiral [[sengoku|Sengoku]] gets an emergency report from Impel Down: Straw Hat [[monkey-d-luffy|Luffy]] has broken in. [[bartholomew-kuma|Kuma]] was supposed to have dealt with the boy, and Sengoku cannot see why a pirate would sneak into a prison. Either way, he says, it is the end of the road for him: Impel Down has held hundreds of thousands of prisoners and never let a single one escape. Then he corrects himself. There was one man. Twenty years ago a pirate named Shiki the Golden Lion became the first and only prisoner in the prison’s history to get out.',
+          it: 'Il grand’ammiraglio [[sengoku|Sengoku]] riceve un rapporto urgente da Impel Down: Cappello di Paglia [[monkey-d-luffy|Rufy]] si è infiltrato nella prigione. [[bartholomew-kuma|Orso Bartholomew]] avrebbe dovuto occuparsi di lui, e Sengoku non capisce perché un pirata voglia entrare di nascosto in un carcere. In ogni caso, dice, per quel ragazzo è la fine: Impel Down ha tenuto migliaia di prigionieri e non ne ha mai lasciato evadere nessuno. Poi si corregge. Uno c’è stato. Vent’anni fa un pirata di nome Shiki il Leone dorato è diventato il primo e unico evaso nella storia della prigione.',
+          en: 'Fleet Admiral [[sengoku|Sengoku]] gets an emergency report from Impel Down: Straw Hat [[monkey-d-luffy|Luffy]] has broken in. [[bartholomew-kuma|Kuma]] was supposed to have dealt with the boy, and Sengoku cannot see why a pirate would sneak into a prison. Either way, he says, it is the end of the road for him: Impel Down has held thousands of prisoners and never let a single one escape. Then he corrects himself. There was one man. Twenty years ago a pirate named Shiki the Golden Lion became the first and only prisoner in the prison’s history to get out.',
         },
       },
     },
@@ -857,7 +879,7 @@ export const summitWarChronicles = {
   ],
   'camie': [
     {
-      episode: 385,
+      episode: 386,
       chapter: 493,
       value: {
         title: {
@@ -993,29 +1015,19 @@ export const summitWarChronicles = {
   'emporio-ivankov': [
     {
       episode: 438,
-      chapter: 540,
+      chapter: 537,
       value: {
         title: {
           it: 'Benvenuti a Newkama Land',
           en: 'Welcome to Newkama Land',
         },
         body: {
-          it: 'Nella foresta ghiacciata del livello 5 di Impel Down, [[bon-clay|Bon Kure]] trascina [[monkey-d-luffy|Rufy]], avvelenato, in cerca di un uomo capace di miracoli che possa salvarlo. Un branco di lupi li attacca, ed entrambi finiscono svenuti nella neve. Bon Kure si risveglia in tutt’altro posto: una festa piena di okama, nascosta fra il livello 5 e il livello 6, dove le guardie non sanno di dover guardare. Sul palco un uomo enorme con un’acconciatura afro viola gli dà il benvenuto a Newkama Land. È Emporio Ivankov, l’ex regina del Regno di Kamabakka, l’uomo dei miracoli che cercava.',
-          en: 'In the frozen forest on level 5 of Impel Down, [[bon-clay|Bon Clay]] drags the poisoned [[monkey-d-luffy|Luffy]] along, looking for a miracle worker who might save him. Wolves attack them, and both end up unconscious in the snow. Bon Clay wakes up somewhere else entirely: a party full of okama, hidden between levels 5 and 6, where the prison staff do not know to look. On the stage a huge man with a purple afro welcomes him to Newkama Land. It is Emporio Ivankov, the former queen of the Kamabakka Kingdom, the miracle worker he was looking for.',
+          it: 'Nella foresta ghiacciata del livello 5 di Impel Down, [[bon-clay|Bon Kure]] trascina [[monkey-d-luffy|Rufy]], avvelenato, in cerca di un uomo capace di miracoli che possa salvarlo. Un branco di lupi li attacca, ed entrambi finiscono svenuti nella neve. Bon Kure si risveglia in tutt’altro posto: una festa piena di okama, in un livello nascosto, il 5.5, dove le guardie non sanno di dover guardare. Sul palco un uomo enorme con un’acconciatura afro viola gli dà il benvenuto a Newkama Land. È Emporio Ivankov, l’uomo dei miracoli che cercava.',
+          en: 'In the frozen forest on level 5 of Impel Down, [[bon-clay|Bon Clay]] drags the poisoned [[monkey-d-luffy|Luffy]] along, looking for a miracle worker who might save him. Wolves attack them, and both end up unconscious in the snow. Bon Clay wakes up somewhere else entirely: a party full of okama, on a hidden level, 5.5, where the prison staff do not know to look. On the stage a huge man with a purple afro welcomes him to Newkama Land. It is Emporio Ivankov, the miracle worker he was looking for.',
         },
       },
     },
-    {
-      episode: 441,
-      chapter: 540,
-      value: {
-        title: { it: 'Il figlio di Dragon', en: 'Dragon’s son' },
-        body: {
-          it: 'A Newkama Land [[monkey-d-luffy|Rufy]] esce dalla sua stanza vivo e affamato, e Ivankov resta ammirato dalla sua forza. Quando Rufy dice che suo padre è [[monkey-d-dragon|Dragon]], Ivankov ci mette un momento a capire, poi fa un balzo indietro per la sorpresa. Spiega di essere un amico di Dragon nell’Armata Rivoluzionaria. Non può lasciar morire davanti ai suoi occhi il figlio di un amico, quindi aiuterà Rufy, che lui lo voglia o no. Poi Ivankov, Rufy e un compagno di Ivankov attraversano di corsa il livello 5, diretti al livello 6, dove è rinchiuso [[portgas-d-ace|Ace]].',
-          en: 'In Newkama Land [[monkey-d-luffy|Luffy]] walks out of his room alive and starving, and Ivankov marvels at the boy’s strength. When Luffy mentions that [[monkey-d-dragon|Dragon]] is his father, it takes Ivankov a moment to understand, and then he is thrown back by the shock. He explains that he is Dragon’s friend in the Revolutionary Army. He cannot let a friend’s son die in front of him, so he will help Luffy whether Luffy likes it or not. Then Ivankov, Luffy and one of Ivankov’s comrades race across level 5 towards level 6, where [[portgas-d-ace|Ace]] is held.',
-        },
-      },
-    },
+    A_FRIEND_INSIDE_IMPEL_DOWN,
     {
       episode: 451,
       chapter: 548,
@@ -1075,17 +1087,7 @@ export const summitWarChronicles = {
   'jewelry-bonney': [
     ELEVEN_ROOKIES,
     THE_NOBLE_IN_THE_STREET,
-    {
-      episode: 513,
-      chapter: 595,
-      value: {
-        title: { it: 'Merce di scambio', en: 'A bargaining chip' },
-        body: {
-          it: 'Nel Nuovo Mondo Bonney ha perso uno scontro con la ciurma di [[marshall-d-teach|Barbanera]] ed è loro prigioniera. Non hanno una nave, così vogliono consegnarla alla Marina in cambio di una. Teach la prende in giro. Poi [[van-augur|Van Ooger]] vede che a guidare la Marina c’è [[sakazuki|Akainu]], e la ciurma fugge, abbandonando Bonney incatenata.',
-          en: 'In the New World Bonney has lost a fight with [[marshall-d-teach|Blackbeard]]’s crew and is their prisoner. They have no ship, so they plan to hand her over to the Marines in exchange for one. Teach teases her. Then [[van-augur|Van Augur]] sees that [[sakazuki|Akainu]] is leading the Marines, and the crew flees, leaving Bonney behind in chains.',
-        },
-      },
-    },
+    A_BARGAINING_CHIP,
   ],
   'capone-bege': [ELEVEN_ROOKIES, THE_NOBLE_IN_THE_STREET],
   'basil-hawkins': [ELEVEN_ROOKIES, AN_ADMIRAL_ON_THE_ISLAND, ONE_ADMIRAL],
@@ -1226,8 +1228,8 @@ export const summitWarChronicles = {
           en: 'Through the Gates of Justice',
         },
         body: {
-          it: 'Sul patibolo di Marineford, Lafitte spiega a [[sengoku|Sengoku]] come la ciurma è passata: ha ipnotizzato i Marine nella sala di controllo delle Porte della Giustizia. Poi [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]] e per poco non lo uccide, e tutta la ciurma apre il fuoco insieme sul vecchio. Lafitte spara con una pistola. Barbabianca muore in piedi.',
-          en: 'On the Marineford scaffold, Laffitte tells [[sengoku|Sengoku]] how the crew got through: he hypnotised the Marines in the control room of the Gates of Justice. Then [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]] and nearly kills him, and the whole crew opens fire on the old man at once. Laffitte shoots with a pistol. Whitebeard dies on his feet.',
+          it: 'Sul patibolo di Marineford, Lafitte spiega a [[sengoku|Sengoku]] come la ciurma è passata: ha ipnotizzato i Marine nella sala di controllo delle Porte della Giustizia. Poi [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]] e per poco non lo uccide, e Lafitte e i suoi compagni si gettano insieme sul vecchio. Lafitte spara con una pistola. Barbabianca muore in piedi.',
+          en: 'On the Marineford scaffold, Laffitte tells [[sengoku|Sengoku]] how the crew got through: he hypnotised the Marines in the control room of the Gates of Justice. Then [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]] and nearly kills him, and Laffitte and his crewmates fall on the old man together. Laffitte shoots with a pistol. Whitebeard dies on his feet.',
         },
       },
     },
@@ -1307,8 +1309,8 @@ export const summitWarChronicles = {
           en: 'No answer for Sengoku',
         },
         body: {
-          it: '[[sengoku|Sengoku]] vuole sapere che fine hanno fatto [[magellan|Magellan]] e Impel Down. Shiryu non glielo dice: adesso naviga con Barbanera. Poi [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]] e per poco non lo uccide, e tutta la ciurma si getta insieme sul vecchio. Shiryu lo colpisce con la spada. Barbabianca muore in piedi.',
-          en: '[[sengoku|Sengoku]] demands to know what has become of [[magellan|Magellan]] and Impel Down. Shiryu will not tell him: he sails with Blackbeard now. Then [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]] and nearly kills him, and the whole crew falls on the old man at once. Shiryu cuts him with his sword. Whitebeard dies on his feet.',
+          it: '[[sengoku|Sengoku]] vuole sapere che fine hanno fatto [[magellan|Magellan]] e Impel Down. Shiryu non glielo dice: adesso naviga con Barbanera. Poi [[edward-newgate|Barbabianca]] attacca [[marshall-d-teach|Teach]] e per poco non lo uccide, e Shiryu e i suoi compagni si gettano insieme sul vecchio. Shiryu lo colpisce con la spada. Barbabianca muore in piedi.',
+          en: '[[sengoku|Sengoku]] demands to know what has become of [[magellan|Magellan]] and Impel Down. Shiryu will not tell him: he sails with Blackbeard now. Then [[edward-newgate|Whitebeard]] attacks [[marshall-d-teach|Teach]] and nearly kills him, and Shiryu and his crewmates fall on the old man together. Shiryu cuts him with his sword. Whitebeard dies on his feet.',
         },
       },
     },
@@ -1340,7 +1342,7 @@ export const summitWarChronicles = {
   'catarina-devon': [
     {
       episode: 484,
-      chapter: 577,
+      chapter: 576,
       value: {
         title: {
           it: 'La donna più pericolosa',
@@ -1385,7 +1387,7 @@ export const summitWarChronicles = {
   'avalo-pizarro': [
     {
       episode: 484,
-      chapter: 577,
+      chapter: 576,
       value: {
         title: { it: 'Il Re Corrotto', en: 'The Corrupt King' },
         body: {

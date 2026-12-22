@@ -17,7 +17,7 @@ const RECORDS = [
   { id: 'inuarashi', episode: 758, chapter: 808 },
   { id: 'pedro', episode: 757, chapter: 810 },
   { id: 'nekomamushi', episode: 761, chapter: 813 },
-  { id: 'raizo', episode: 768, chapter: 824 },
+  { id: 'raizo', episode: 768, chapter: 817 },
   { id: 'vinsmoke-reiju', episode: 784, chapter: 826 },
   { id: 'vito', episode: 785, chapter: 830 },
   { id: 'praline', episode: 790, chapter: 830 },

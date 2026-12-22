@@ -11,6 +11,17 @@ TypeScript 7 each arrive as the optional package of your platform.
 pinned one, once:
 `npm i -g npm@$(node -p "require('./package.json').packageManager.split('@')[1]")`.
 
+The `prepare` script installs the Git hooks of `lefthook.yml`, but only from the
+main checkout. Every linked worktree (`git worktree add`) shares that checkout's
+`.git/hooks`, and a hook installed from a worktree points at that worktree's
+`node_modules`. In a worktree `.git` is a file, not a directory, so `prepare`
+does nothing there; do not run `lefthook install` in one by hand. For the same
+reason `no_auto_install` keeps a hook run from reinstalling the hooks when
+`lefthook.yml` changed. After a change that adds a hook type, run `npm ci` or
+`./node_modules/.bin/lefthook install` in the main checkout; a changed job needs
+nothing. The script is POSIX shell, like `lint` and `check`: on Windows, install
+from WSL.
+
 Agent shells: a Claude Code hook (`scripts/nvm-env.sh`) puts the `.nvmrc` Node
 first on PATH when it finds `$NVM_DIR/nvm.sh` (default `~/.nvm`). Homebrew's nvm
 keeps `nvm.sh` outside `NVM_DIR`, so link it in once:
@@ -148,7 +159,10 @@ to the owner through the legal page's contact process.
 Use Conventional Commit titles, at most 100 characters. Fill
 `.github/pull_request_template.md` with verification evidence. Issue PRs are
 **drafts** with `Closes #N`; leave merging to the owner, or to the orchestrator
-the owner asked to land them (`.agents/skills/landing-prs/SKILL.md`).
+the owner asked to land them (`.agents/skills/landing-prs/SKILL.md`). A change
+to a chronicle story, a record’s gate, summary or log, or a dated step is
+verified before its PR opens: `.agents/skills/filing-records/SKILL.md`,
+“Chronicles”.
 
 Codex: invoke `$issue-implementer` with the issue number. Claude: delegate to
 the `issue-implementer` subagent. Both use the

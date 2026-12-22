@@ -228,8 +228,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Sand Sand', en: 'Sand-Sand Fruit' },
     summary: {
-      it: 'Trasforma il corpo in sabbia: un pugno lo attraversa e si chiude sul vuoto, e anche il terreno sotto i piedi diventa sabbia e inghiotte chi ci sta sopra.',
-      en: 'Turns the body to sand, so a fist goes through it and closes on nothing, and the ground underfoot turns to sand as well and swallows whoever stands on it.',
+      it: 'Trasforma il corpo in sabbia: un colpo lo attraversa senza ferirlo.',
+      en: 'Turns the body to sand, so a blow goes straight through it without hurting.',
     },
     visual: { art: 'sand-sand-fruit', tint: 'sand' },
   },
@@ -841,8 +841,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Bari Bari', en: 'Barrier-Barrier Fruit' },
     summary: {
-      it: 'Alza in aria un muro invisibile che niente attraversa: una cannonata, una spada, un pugno, tutti si fermano di netto contro di esso.',
-      en: 'Raises an invisible wall in mid-air that nothing gets past: a cannonball, a sword, a fist, all of them stop flat against it.',
+      it: 'Alza in aria un muro invisibile, e anche un pugno devastante ci si ferma contro di netto.',
+      en: 'Raises an invisible wall in mid-air, and even a devastating punch stops flat against it.',
     },
     visual: { art: 'barrier-barrier-fruit', tint: 'wine' },
   },
@@ -1180,8 +1180,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Toki Toki', en: 'Time-Time Fruit' },
     summary: {
-      it: 'Manda una persona avanti nel tempo, di anni o di secoli, e mai indietro: parte da un giorno e arriva in un altro senza che le sia cambiato niente.',
-      en: 'Sends a person forward in time, by years or by centuries, and never back: they leave one day and arrive on another with nothing about them changed.',
+      it: 'Manda una persona avanti nel tempo, anche di anni, e mai indietro: parte da un giorno e arriva in un altro senza che le sia cambiato niente.',
+      en: 'Sends a person forward in time, even by years, and never back: they leave one day and arrive on another with nothing about them changed.',
     },
     visual: { art: 'time-time-fruit', tint: 'ice' },
   },

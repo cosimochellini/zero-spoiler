@@ -51,8 +51,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 1,
       name: { it: 'Saga del East Blue', en: 'East Blue Saga' },
       summary: {
-        it: 'Il mare più debole dei quattro. Qui la ciurma si forma, una persona per isola.',
-        en: 'The weakest of the four seas. The crew is assembled here, one person per island.',
+        it: 'Il mare in cui Rufy salpa da solo su una barchetta, in cerca di una ciurma.',
+        en: 'The sea Luffy sets out on, alone in a small boat, to look for a crew.',
       },
       visual: { art: 'east-blue', tint: 'ivory' },
     },
@@ -63,8 +63,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 1,
       name: { it: 'Romance Dawn', en: 'Romance Dawn' },
       summary: {
-        it: 'Una botte alla deriva su un mare calmo, una nave pirata poco lontano, e dentro la botte un ragazzo che ha deciso di diventare il Re dei Pirati.',
-        en: 'A barrel adrift on a calm sea, a pirate ship close by, and inside the barrel a boy who has decided he will be King of the Pirates.',
+        it: 'Un ragazzo di gomma prende il mare da solo su una barchetta, deciso a diventare il Re dei Pirati.',
+        en: 'A rubber boy puts out to sea alone in a small boat, set on becoming King of the Pirates.',
       },
       visual: { art: 'romance-dawn', tint: 'ocher' },
     },
@@ -74,9 +74,13 @@ export const eastBlue: OnePieceSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 1,
       name: { it: 'Monkey D. Rufy', en: 'Monkey D. Luffy' },
+      // The name he fights under in the colosseum.
+      shortNames: {
+        add: [{ episode: 633, chapter: 703, name: { it: 'Lucy', en: 'Lucy' } }],
+      },
       summary: {
-        it: 'Un ragazzo di gomma che salpa da solo su una barchetta, con un cappello di paglia che non è suo, e annuncia che diventerà il Re dei Pirati.',
-        en: 'A rubber boy who sets out to sea alone in a small boat, wearing a straw hat that is not his, and declares that he will be King of the Pirates.',
+        it: 'Un ragazzo di gomma che salpa da solo su una barchetta, con un cappello di paglia in testa, e annuncia che diventerà il Re dei Pirati.',
+        en: 'A rubber boy who sets out to sea alone in a small boat, a straw hat on his head, and declares that he will be King of the Pirates.',
       },
       visual: { art: 'monkey-d-luffy', tint: 'red' },
     },
@@ -87,8 +91,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 2,
       name: { it: 'Kobi', en: 'Koby' },
       summary: {
-        it: 'Un mozzo tondo e spaventato che lucida da due anni il ponte di una nave pirata, salito a bordo per sbaglio e rimasto per paura.',
-        en: 'A round, frightened cabin boy who has swabbed a pirate ship’s deck for two years, aboard by mistake and still there out of fear.',
+        it: 'Un mozzo tondo e spaventato che lucida il ponte di una nave pirata e non trova il coraggio di scappare.',
+        en: 'A round, frightened cabin boy who swabs a pirate ship’s deck and cannot find the courage to run.',
       },
       visual: { art: 'koby', tint: 'pink' },
     },
@@ -110,6 +114,12 @@ export const eastBlue: OnePieceSaga = {
       revealedAtEpisode: 1,
       revealedAtChapter: 1,
       name: { it: 'Gold Roger', en: 'Gold Roger' },
+      // His real name, Gol D. Roger.
+      shortNames: {
+        add: [
+          { episode: 91, chapter: 154, name: { it: 'Gol D.', en: 'Gol D.' } },
+        ],
+      },
       summary: {
         it: 'L’uomo che aveva tutto e che muore sul patibolo di una piazza gremita, dicendo al mondo che il suo tesoro è là fuori per chi lo troverà.',
         en: 'The man who had everything and dies on a scaffold before a packed square, telling the world his treasure is out there for whoever finds it.',
@@ -123,8 +133,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 3,
       name: { it: 'Roronoa Zoro', en: 'Roronoa Zoro' },
       summary: {
-        it: 'Un cacciatore di pirati legato a un palo nel cortile di una base della Marina, che resiste da nove giorni senza mangiare per una promessa fatta a una bambina.',
-        en: 'A pirate hunter tied to a post in the yard of a Marine base, nine days without food, over a promise made to a little girl.',
+        it: 'Un cacciatore di pirati legato a un palo nel cortile di una base della Marina per un patto con il figlio del capitano.',
+        en: 'A pirate hunter tied to a post in the yard of a Marine base over a deal with the captain’s son.',
       },
       visual: { art: 'roronoa-zoro', tint: 'green' },
     },
@@ -258,8 +268,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 1,
       name: { it: 'Higuma', en: 'Higuma' },
       summary: {
-        it: 'Il capo dei banditi di montagna, con una taglia di otto milioni sulla testa, che entra in taverna e versa il vino in testa a un pirata.',
-        en: 'The mountain bandit boss, eight million on his head, who walks into the tavern and empties a bottle of wine over a pirate’s head.',
+        it: 'Il capo dei banditi di montagna, con una taglia di otto milioni sulla testa, che entra in taverna e rompe una bottiglia in testa a un pirata.',
+        en: 'The mountain bandit boss, eight million on his head, who walks into the tavern and breaks a bottle over a pirate’s head.',
       },
       visual: { art: 'higuma', tint: 'sand' },
     },
@@ -295,8 +305,8 @@ export const eastBlue: OnePieceSaga = {
       // Rounded up to 9, the chapter that files Buggy, whom the text names.
       name: { it: 'Nami', en: 'Nami' },
       summary: {
-        it: 'Una ladra che ruba solo ai pirati, appena scappata con la carta nautica di un capitano, e che sa leggere una mappa meglio di chiunque abbia mai incontrato.',
-        en: 'A thief who steals only from pirates, fresh from running off with a captain’s sea chart, and who reads a map better than anyone she has met.',
+        it: 'Una ladra che ruba solo ai pirati, appena scappata con la carta nautica di un capitano, e che se ne intende di navigazione.',
+        en: 'A thief who steals only from pirates, fresh from running off with a captain’s sea chart, and who knows how to navigate.',
       },
       visual: { art: 'nami', tint: 'orange' },
     },
@@ -391,9 +401,20 @@ export const eastBlue: OnePieceSaga = {
       revealedAtEpisode: 9,
       revealedAtChapter: 23,
       name: { it: 'Usop', en: 'Usopp' },
+      // The name he fights under in a mask, which Sanji and Franky see
+      // through.
+      shortNames: {
+        add: [
+          {
+            episode: 258,
+            chapter: 368,
+            name: { it: 'Sogeking', en: 'Sogeking' },
+          },
+        ],
+      },
       summary: {
-        it: 'Il bugiardo del villaggio, con un naso lungo, che ogni mattina corre in spiaggia a gridare che i pirati stanno arrivando.',
-        en: 'The village liar, long of nose, who runs to the shore every morning shouting that pirates are coming.',
+        it: 'Il bugiardo del villaggio, con un naso lungo, che ogni mattina attraversa il villaggio gridando che i pirati stanno arrivando.',
+        en: 'The village liar, long of nose, who runs through the village every morning shouting that pirates are coming.',
       },
       visual: { art: 'usopp', tint: 'ocher' },
     },
@@ -404,8 +425,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 23,
       name: { it: 'Villaggio di Shirop', en: 'Syrup Village' },
       summary: {
-        it: 'Un villaggio tranquillo delle isole Gecko, con una villa sulla collina e un ragazzo che ogni mattina grida che i pirati stanno arrivando.',
-        en: 'A quiet village in the Gecko Islands, with a mansion on the hill and a boy who shouts every morning that pirates are coming.',
+        it: 'Un villaggio tranquillo su un’isola dell’East Blue, con una villa sulla collina e un ragazzo che ogni mattina grida che i pirati stanno arrivando.',
+        en: 'A quiet village on an East Blue island, with a mansion on the hill and a boy who shouts every morning that pirates are coming.',
       },
       visual: { art: 'syrup-village', tint: 'yellow' },
     },
@@ -597,6 +618,17 @@ export const eastBlue: OnePieceSaga = {
       revealedAtEpisode: 20,
       revealedAtChapter: 43,
       name: { it: 'Sanji', en: 'Sanji' },
+      // The family he was born into. Records share it, so the scan does not
+      // read it as a short name.
+      shortNames: {
+        add: [
+          {
+            episode: 763,
+            chapter: 812,
+            name: { it: 'Vinsmoke', en: 'Vinsmoke' },
+          },
+        ],
+      },
       summary: {
         it: 'Il vice-cuoco di un ristorante galleggiante, con una sigaretta accesa e un sopracciglio a spirale, che non permette a nessuno di sprecare il cibo che cucina.',
         en: 'The sous-chef of a floating restaurant, a cigarette lit and one eyebrow curled, who lets nobody waste the food he cooks.',
@@ -610,8 +642,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 43,
       name: { it: 'Baratie', en: 'Baratie' },
       summary: {
-        it: 'Un ristorante galleggiante a forma di pesce, in mare aperto, dove i cuochi prendono a calci i clienti che non pagano.',
-        en: 'A floating restaurant shaped like a fish, in open sea, where the cooks kick the customers who do not pay.',
+        it: 'Un ristorante galleggiante a forma di pesce, in mare aperto, dove il vice-cuoco pesta un cliente che ha sprecato il cibo.',
+        en: 'A floating restaurant shaped like a fish, in open sea, where the sous-chef beats up a customer who wasted his food.',
       },
       visual: { art: 'baratie', tint: 'cyan' },
     },
@@ -622,8 +654,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 46,
       name: { it: 'Zef', en: 'Zeff' },
       summary: {
-        it: 'Il proprietario del Baratie, un vecchio con una gamba di legno e un cappello altissimo, che prende a calci i suoi cuochi dentro la cucina.',
-        en: 'The owner of the Baratie, an old man with a peg leg and a very tall hat, who kicks his own cooks around the kitchen.',
+        it: 'Il proprietario e capocuoco del Baratie, un vecchio con una gamba di legno e un cappello altissimo.',
+        en: 'The owner and head chef of the Baratie, an old man with a peg leg and a very tall hat.',
       },
       visual: { art: 'zeff', tint: 'cyan' },
     },
@@ -682,8 +714,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 50,
       name: { it: 'Don Creek', en: 'Don Krieg' },
       summary: {
-        it: 'Il capo di una flotta di cinquanta navi tornato dalla Rotta Maggiore con una sola, che sale sul Baratie in armatura dorata a chiedere da mangiare.',
-        en: 'The head of a fifty-ship fleet who came back from the Grand Line with one, boarding the Baratie in gilded armour to demand food.',
+        it: 'Il capo di una flotta di cinquanta navi, che sale sul Baratie in armatura dorata a chiedere da mangiare.',
+        en: 'The head of a fifty-ship fleet, who boards the Baratie in gilded armour to beg for food.',
       },
       visual: { art: 'don-krieg', tint: 'ocher' },
     },
@@ -827,8 +859,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 78,
       name: { it: 'Bellmer', en: 'Bell-mère' },
       summary: {
-        it: 'La donna che ha accolto due orfane, Nojiko e Nami, e le ha cresciute in una casa tra i mandarini di Coconut Village, e che nessuna delle due dimenticherà mai.',
-        en: 'The woman who took in two orphan girls, Nojiko and Nami, and brought them up in a house among the mandarin trees of Cocoyasi, and whom neither of them will ever forget.',
+        it: 'La donna che ha adottato Nojiko e Nami e le ha cresciute in una casa tra i mandarini di Coconut Village.',
+        en: 'The woman who adopted Nojiko and Nami and brought them up in a house among the mandarin trees of Cocoyasi.',
       },
       visual: { art: 'bell-mere', tint: 'orange' },
     },
@@ -915,8 +947,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 432,
       name: { it: 'Monkey D. Dragon', en: 'Monkey D. Dragon' },
       summary: {
-        it: 'Il rivoluzionario più pericoloso del mondo e il padre di Rufy, un nome che Garp pronuncia una volta sola e controvoglia.',
-        en: 'The most dangerous revolutionary in the world and Luffy’s father, a name Garp says once and unwillingly, in front of a grandson who never knew it.',
+        it: 'Il rivoluzionario più pericoloso del mondo e il padre di Rufy, un nome che Garp si lascia scappare.',
+        en: 'The most dangerous revolutionary in the world and Luffy’s father, a name Garp lets slip.',
       },
       visual: { art: 'monkey-d-dragon', tint: 'green' },
     },
@@ -945,8 +977,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships['monkey-d-luffy'],
       role: { it: 'Capitano', en: 'Captain' },
       log: {
-        it: 'Diciassette anni, un sorriso che non si spegne e nessuna nave: prende il mare da solo su una barchetta. Da bambino ha mangiato un frutto del diavolo e da allora è di gomma, il che vuol dire che il mare lo respinge e che non sa nuotare. Salpa lo stesso.',
-        en: 'Seventeen, a grin that does not switch off, and no ship: he sets out to sea alone in a small boat. He ate a devil fruit as a child and has been rubber ever since, which means the sea rejects him and he cannot swim. He sails anyway.',
+        it: 'Un sorriso che non si spegne e nessuna nave: prende il mare da solo su una barchetta. Ha mangiato un frutto del diavolo e da allora è di gomma: i colpi non gli fanno niente. Vuole diventare il Re dei Pirati.',
+        en: 'A grin that does not switch off, and no ship: he sets out to sea alone in a small boat. He ate a devil fruit and has been rubber ever since: blows do nothing to him. He means to be King of the Pirates.',
       },
       status: [
         { episode: 1, chapter: 1, value: 'alive' },
@@ -957,6 +989,28 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 346 adapts chapter 452: the General Zombies shut him in a
+        // coffin (#2312).
+        { episode: 346, chapter: 452, value: 'captured' },
+        // Episode 353 adapts chapter 458: Usopp wakes him on the Sunny, where
+        // the zombies left him without his shadow.
+        { episode: 353, chapter: 458, value: 'alive' },
+        // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
+        // are tied up from 598/672; the step waits for the story (#2294).
+        { episode: 599, chapter: 673, value: 'captured' },
+        // Episode 603 adapts chapter 677: the six get out.
+        { episode: 603, chapter: 677, value: 'alive' },
+        // Episode 811 adapts chapter 846: Big Mom’s army takes him and
+        // Nami prisoner outside Sweet City (#1554, #2256).
+        { episode: 811, chapter: 846, value: 'captured' },
+        // Episode 819 adapts chapter 852: Jinbe burns the book that holds
+        // them in the Prisoner Library.
+        { episode: 819, chapter: 852, value: 'alive' },
+        // Episode 842 adapts chapter 871: Galette binds him, Reiju and Sanji
+        // on the roof of the chateau (#1554, #2256).
+        { episode: 842, chapter: 871, value: 'captured' },
+        // Episode 843 adapts chapter 872: the chateau falls and they get away.
+        { episode: 843, chapter: 872, value: 'alive' },
         // Episode 916 adapts chapter 924: beaten, he is locked up in Udon on
         // Kaido's order, with no sentence yet: captured (#1554).
         { episode: 916, chapter: 924, value: 'captured' },
@@ -1048,8 +1102,8 @@ export const eastBlue: OnePieceSaga = {
         { episode: 3, chapter: 7, value: MARINE_ROLE },
       ],
       log: {
-        it: 'È salito a dieci anni sulla barca da pesca sbagliata e da allora lucida il ponte di Alvida, che lo picchia quando una risposta non le piace. Sa che potrebbe scappare e non lo fa. Poi un ragazzo di gomma esce da una botte nella stiva e gli chiede che cosa vorrebbe fare davvero: lui risponde che vorrebbe entrare nella Marina, e si sente dire quelle parole ad alta voce per la prima volta.',
-        en: 'He climbed into the wrong fishing boat at ten and has been scrubbing Alvida’s deck ever since, beaten whenever an answer displeases her. He knows he could run, and he does not. Then a rubber boy climbs out of a barrel in the hold and asks what he actually wants: he says he wants to join the Marines, and hears himself say it out loud for the first time.',
+        it: 'Lucida il ponte di Alvida, che lo picchia quando una risposta non le piace. Sogna di scappare e non ne trova il coraggio. Poi un ragazzo di gomma esce da una botte e gli chiede che cosa vorrebbe fare davvero: lui risponde che vorrebbe entrare nella Marina.',
+        en: 'He scrubs Alvida’s deck, beaten whenever an answer displeases her. He dreams of escaping and cannot find the courage. Then a rubber boy climbs out of a barrel and asks what he actually wants: he says he wants to join the Marines.',
       },
       status: [
         { episode: 1, value: 'alive' },
@@ -1113,8 +1167,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'Captain of the Alvida Pirates',
       },
       log: {
-        it: 'Governa la sua nave con una mazza chiodata e una domanda sola, ripetuta finché qualcuno non risponde che la più bella di tutti i mari è lei. Da due anni terrorizza un tratto d’acqua in cui nessun altro pirata si azzarda a entrare. Il primo ragazzo che le dice in faccia di non avere idea di chi sia la manda a volare oltre l’orizzonte.',
-        en: 'She runs her ship with a spiked club and a single question, repeated until somebody answers that the most beautiful woman on any sea is her. For two years she has terrorised a stretch of water no other pirate will enter. The first boy who tells her to her face that he has never heard of her sends her flying past the horizon.',
+        it: 'Governa la sua nave con una mazza chiodata e una domanda sola, ripetuta finché qualcuno non risponde che la più bella di tutti i mari è lei. Terrorizza queste acque. Un ragazzo di gomma incassa un colpo della sua mazza senza farsi niente, e la stende con un pugno.',
+        en: 'She runs her ship with a spiked club and a single question, repeated until somebody answers that the most beautiful woman on any sea is her. She terrorises these waters. A rubber boy takes a blow from her club unhurt, and knocks her out with one punch.',
       },
       status: [{ episode: 1, value: 'alive' }],
       affiliation: [
@@ -1197,14 +1251,14 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'In città la gente trasale a sentire il suo nome. Da nove giorni è legato a un palo nel cortile della base senza mangiare: ha fermato il lupo di Hermeppo che aggrediva una bambina, e Hermeppo lo ha fatto legare promettendogli di lasciarlo andare se resiste un mese. Quando uno sconosciuto con un cappello di paglia gli chiede di entrare nella sua ciurma, rifiuta: non diventerà un pirata, perché ha qualcosa di suo da fare.',
-        en: 'People in the town flinch at his name. For nine days he has been tied to a post in the yard of the base without food: he stopped Helmeppo’s wolf from attacking a little girl, and Helmeppo had him tied up with a promise to let him go if he lasted a month. When a stranger in a straw hat asks him to join his crew, he refuses: he will not become a pirate, because he has something of his own to do.',
+        it: 'In città la gente trasale a sentire il suo nome. È legato a un palo nel cortile della base: ha fermato il lupo di Hermeppo che aggrediva una bambina, e Hermeppo lo ha fatto legare promettendogli di lasciarlo andare se resiste un mese. Quando uno sconosciuto con un cappello di paglia gli chiede di entrare nella sua ciurma, rifiuta: non diventerà un pirata, perché ha qualcosa di suo da fare.',
+        en: 'People in the town flinch at his name. He is tied to a post in the yard of the base: he stopped Helmeppo’s wolf from attacking a little girl, and Helmeppo had him tied up with a promise to let him go if he lasted a month. When a stranger in a straw hat asks him to join his crew, he refuses: he will not become a pirate, because he has something of his own to do.',
       },
       status: [
         // Tied to a post in the base yard for a month on Helmeppo’s terms,
         // serving a sentence like the other prisoners first seen held (Jinbe,
         // Hyogoro, Loki) (#2160).
-        { episode: 2, value: 'imprisoned' },
+        { episode: 2, chapter: 3, value: 'imprisoned' },
         // Chapter 6 and episode 3: Luffy brings back his swords and he gets
         // off the post.
         { episode: 3, chapter: 6, value: 'alive' },
@@ -1220,10 +1274,18 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 347 adapts chapter 453: the giant zombie tells Franky and
+        // Robin that he is captured. He is gone from the group before
+        // that; the step waits for the story (#2312).
+        { episode: 347, chapter: 453, value: 'captured' },
+        // Episode 353 adapts chapter 458: Usopp wakes him on the Sunny, where
+        // the zombies left him without his shadow.
+        { episode: 353, chapter: 458, value: 'alive' },
       ],
       affiliation: [
         {
           episode: 2,
+          chapter: 3,
           value: {
             it: 'Cacciatore di pirati per conto suo',
             en: 'Pirate hunter on his own account',
@@ -1262,13 +1324,14 @@ export const eastBlue: OnePieceSaga = {
         { episode: 68, chapter: 83, value: MARINE_ROLE },
       ],
       log: {
-        it: 'Non ha alcun grado e nessuno glielo chiede: basta il nome di suo padre perché i marinai della base chiudano gli occhi su tutto. Ha promesso a un prigioniero legato nel cortile di liberarlo dopo un mese di digiuno, e si diverte a raccontare in giro che non ha nessuna intenzione di mantenere la parola. Chi lo contraddice finisce davanti a una condanna a morte firmata da suo padre.',
-        en: 'He holds no rank and nobody asks him to: his father’s name is enough for the Marines of the base to look the other way. He promised the prisoner tied up in the yard his freedom after a month without food, and enjoys telling people he has no intention of keeping his word. Anyone who argues ends up in front of an execution notice signed by his father.',
+        it: 'Non ha alcun grado e nessuno glielo chiede: basta il nome di suo padre perché i marinai della base chiudano gli occhi su tutto. Ha promesso a un prigioniero legato nel cortile di liberarlo dopo un mese di digiuno, e si diverte a raccontare in giro che non ha nessuna intenzione di mantenere la parola. Chi lo contraddice viene minacciato di arresto o di morte, in nome di suo padre.',
+        en: 'He holds no rank and nobody asks him to: his father’s name is enough for the Marines of the base to look the other way. He promised the prisoner tied up in the yard his freedom after a month without food, and enjoys telling people he has no intention of keeping his word. Anyone who argues is threatened with arrest or death, in his father’s name.',
       },
-      status: [{ episode: 2, value: 'alive' }],
+      status: [{ episode: 2, chapter: 3, value: 'alive' }],
       affiliation: [
         {
           episode: 2,
+          chapter: 4,
           value: {
             it: 'Figlio del capitano Morgan',
             en: 'Captain Morgan’s son',
@@ -1364,8 +1427,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.rika,
       role: { it: 'Bambina di Sheltz Town', en: 'Shells Town girl' },
       log: {
-        it: 'È la bambina che Zoro ha salvato quando il lupo di Hermeppo l’ha aggredita nel locale, ed è per questo che lui è finito legato nel cortile. Dopo nove giorni senza cibo, gli prepara delle polpette di riso per la prima volta in vita sua, con lo zucchero perché pensava che fossero più buone, e scavalca il muro con una scala per portargliele. Piange quando gliele calpestano, ed esulta ad alta voce quando uno sconosciuto con un cappello di paglia prende a pugni chi l’ha fatto.',
-        en: 'She is the girl Zoro saved when Helmeppo’s wolf went for her in the bar, which is how he ended up tied in the yard. After nine days without food for him, she makes him rice balls for the first time in her life, sweet instead of salty because she thought they would taste better, and climbs the wall on a ladder to bring them. She cries when they are trampled, and cheers out loud when a stranger in a straw hat punches the man who trampled them.',
+        it: 'È la bambina che Zoro ha salvato quando il lupo di Hermeppo l’ha aggredita, ed è per questo che lui è finito legato nel cortile. Gli prepara delle polpette di riso, con lo zucchero perché pensava che fossero più buone, e scavalca il muro con una scala per portargliele. Piange quando gliele calpestano, ed esulta ad alta voce quando uno sconosciuto con un cappello di paglia prende a pugni chi l’ha fatto.',
+        en: 'She is the girl Zoro saved when Helmeppo’s wolf went for her, which is how he ended up tied in the yard. She makes him rice balls, sweet instead of salty because she thought they would taste better, and climbs the wall on a ladder to bring them. She cries when they are trampled, and cheers out loud when a stranger in a straw hat punches the man who trampled them.',
       },
       status: [{ episode: 2, value: 'alive' }],
       affiliation: [
@@ -1388,13 +1451,14 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.shanks,
       role: { it: 'Capitano pirata', en: 'Pirate captain' },
       log: {
-        it: 'Beve, ride e lascia che un bandito gli versi il vino in testa senza reagire, perché una rissa non vale la pena. Poi lo stesso bandito tocca il bambino della taverna, e il mare intero viene a sapere di che cosa è capace. Riparte con un braccio in meno e senza il cappello, entrambi lasciati a Rufy insieme a una promessa.',
-        en: 'He drinks, he laughs, and he lets a bandit pour wine over his head without lifting a finger, because a brawl is not worth it. Then the same bandit lays hands on the boy from the tavern, and the whole sea learns what he can do. He sails on one arm lighter and without his hat, both left with Luffy along with a promise.',
+        it: 'Beve, ride e lascia che un bandito gli rompa una bottiglia in testa senza reagire, perché una rissa non vale la pena. Poi lo stesso bandito se la prende con il bambino della taverna, e la sua ciurma mette fuori combattimento la banda. Riparte con un braccio in meno, perso per salvare Rufy da un mostro marino, e senza il cappello, lasciato a Rufy insieme a una promessa.',
+        en: 'He drinks, he laughs, and he lets a bandit break a bottle over his head without lifting a finger, because a brawl is not worth it. Then the same bandit lays hands on the boy from the tavern, and his crew puts the gang down. He sails on one arm lighter, lost saving Luffy from a sea monster, and without his hat, left with Luffy along with a promise.',
       },
-      status: [{ episode: 4, value: 'alive' }],
+      status: [{ episode: 4, chapter: 1, value: 'alive' }],
       affiliation: [
         {
           episode: 4,
+          chapter: 1,
           value: {
             it: 'Pirati del Rosso, capitano',
             en: 'Red Hair Pirates, captain',
@@ -1418,13 +1482,14 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.makino,
       role: { it: 'Proprietaria del Partys Bar', en: 'Owner of Partys Bar' },
       log: {
-        it: 'Il suo locale è l’unico del villaggio, e per un anno intero una ciurma di pirati ci ha bevuto dentro senza che lei alzasse mai la voce. Asciuga il bancone, ride alle battute e non giudica nessuno, nemmeno il bambino che urla di voler diventare un pirata. Quando i banditi di montagna entrano a rovinare tutto, è lei a finire per terra fra i cocci.',
-        en: 'Hers is the only bar in the village, and for a whole year a pirate crew drank in it without her once raising her voice. She wipes the counter, laughs at the jokes and judges nobody, not even the boy who shouts that he will be a pirate. When the mountain bandits come in and wreck the place, she is the one left on the floor among the broken glass.',
+        it: 'Per un anno intero una ciurma di pirati ha bevuto nel suo locale senza che lei alzasse mai la voce. Asciuga il bancone, ride alle battute e non giudica nessuno, nemmeno il bambino che urla di voler diventare un pirata. Quando i banditi di montagna se la prendono con lui, corre a chiamare il sindaco.',
+        en: 'For a whole year a pirate crew has drunk in her bar without her once raising her voice. She wipes the counter, laughs at the jokes and judges nobody, not even the boy who shouts that he will be a pirate. When the mountain bandits lay hands on him, she runs to fetch the mayor.',
       },
-      status: [{ episode: 4, value: 'alive' }],
+      status: [{ episode: 4, chapter: 1, value: 'alive' }],
       affiliation: [
         {
           episode: 4,
+          chapter: 1,
           value: { it: 'Partys Bar, proprietaria', en: 'Partys Bar, owner' },
         },
       ],
@@ -1448,13 +1513,14 @@ export const eastBlue: OnePieceSaga = {
         en: 'First mate of the Red Hair Pirates',
       },
       log: {
-        it: 'Sta in disparte con la sigaretta accesa mentre gli altri bevono, e parla solo quando c’è qualcosa da dire. Quando una ciurma pirata punta i cannoni sulla taverna, gli basta appoggiarsi al bancone e spiegare con calma quanti uomini ha già messo a terra perché nella sala cali il silenzio. Il suo capitano lo ascolta più di chiunque altro.',
-        en: 'He stands apart with a cigarette while the others drink, and speaks only when there is something to say. When a pirate crew turns its guns on the tavern, he leans on the counter and calmly explains how many men he has already put down, and the room goes quiet. His captain listens to him more than to anyone else.',
+        it: 'Sta in disparte con la sigaretta accesa mentre gli altri bevono, e parla solo quando c’è qualcosa da dire. Quando i banditi di montagna attaccano, dice che ci pensa lui e li stende da solo, usando il fucile come una mazza. Il suo capitano lo ascolta più di chiunque altro.',
+        en: 'He stands apart with a cigarette while the others drink, and speaks only when there is something to say. When the mountain bandits attack, he says he will handle it and puts them down alone, using his rifle as a club. His captain listens to him more than to anyone else.',
       },
-      status: [{ episode: 4, value: 'alive' }],
+      status: [{ episode: 4, chapter: 1, value: 'alive' }],
       affiliation: [
         {
           episode: 4,
+          chapter: 1,
           value: {
             it: 'Pirati del Rosso, primo ufficiale',
             en: 'Red Hair Pirates, first mate',
@@ -1469,13 +1535,14 @@ export const eastBlue: OnePieceSaga = {
         en: 'Red Hair Pirates crewman',
       },
       log: {
-        it: 'Ride più forte di tutti, mangia più di tutti e sembra il meno pericoloso della tavolata. Quando però un bandito di montagna punta una pistola in faccia al suo capitano, è lui a muoversi per primo, con il cosciotto ancora in una mano. Nessuno alla taverna lo ha visto prendere la mira, e dopo quel giorno nessuno discute più con quella ciurma.',
-        en: 'He laughs loudest, eats most and looks the least dangerous man at the table. But when a mountain bandit puts a pistol in his captain’s face, he is the one who moves first, the joint of meat still in one hand. Nobody in the tavern saw him take aim, and after that day nobody argues with the crew.',
+        it: 'Ride più forte di tutti, mangia più di tutti e sembra il meno pericoloso della tavolata. Quando però un bandito di montagna punta una pistola in faccia al suo capitano, è lui a muoversi per primo, con il cosciotto ancora in una mano. Gli arriva accanto senza farsi notare e spara.',
+        en: 'He laughs loudest, eats most and looks the least dangerous man at the table. But when a mountain bandit puts a pistol in his captain’s face, he is the one who moves first, the joint of meat still in one hand. He comes up on the man unnoticed, and shoots.',
       },
-      status: [{ episode: 4, value: 'alive' }],
+      status: [{ episode: 4, chapter: 1, value: 'alive' }],
       affiliation: [
         {
           episode: 4,
+          chapter: 1,
           value: { it: 'Pirati del Rosso', en: 'Red Hair Pirates' },
         },
       ],
@@ -1514,13 +1581,14 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.higuma,
       role: { it: 'Capo dei banditi di montagna', en: 'Mountain bandit boss' },
       log: {
-        it: 'Scende dalla montagna con i suoi uomini quando le provviste finiscono e prende quello che vuole, perché in paese nessuno ha armi. Ha ucciso più di cinquanta persone e lo dice come un altro direbbe il proprio mestiere. Alla taverna trova una ciurma di pirati che ride invece di reagire, e si convince di avere davanti dei codardi.',
-        en: 'He comes down from the mountains with his men when the stores run out and takes what he wants, because nobody in the village is armed. He has killed more than fifty people and says so the way another man names his trade. In the tavern he finds a pirate crew that laughs instead of fighting back, and decides he is looking at cowards.',
+        it: 'Entra in paese con i suoi uomini in cerca di alcol, e si vanta della taglia che ha sulla testa. Ha ucciso più di cinquanta persone e lo dice come un altro direbbe il proprio mestiere. Alla taverna trova un capitano pirata che non reagisce, e si convince di avere davanti dei codardi.',
+        en: 'He comes into the village with his men looking for drink, and boasts of the bounty on his head. He has killed more than fifty people and says so the way another man names his trade. In the tavern he finds a pirate captain who will not fight back, and decides he is looking at cowards.',
       },
-      status: [{ episode: 4, value: 'deceased' }],
+      status: [{ episode: 4, chapter: 1, value: 'deceased' }],
       affiliation: [
         {
           episode: 4,
+          chapter: 1,
           value: {
             it: 'Banditi di montagna, capo',
             en: 'Mountain bandits, boss',
@@ -1541,7 +1609,7 @@ export const eastBlue: OnePieceSaga = {
         en: 'His crew holds Orange Town, and its people are hiding in a shelter away from their houses. He hates any word that sounds like “nose”, and his crew has learned not to say it. He is quick with his cannon: they say he once levelled a whole town because a boy laughed at his nose. A thief has stolen his crew’s map of the Grand Line. When she walks in with a boy in a straw hat tied up in rope, says she quarrelled with her boss and hands the map back, he takes her into the crew and locks the boy in a cage.',
       },
       status: [
-        { episode: 5, value: 'alive' },
+        { episode: 5, chapter: 9, value: 'alive' },
         // Episode 422 adapts chapter 525: his crew say he has been taken to
         // Impel Down.
         { episode: 422, chapter: 525, value: 'imprisoned' },
@@ -1552,6 +1620,7 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 5,
+          chapter: 9,
           factions: ['buggy-pirates'],
           value: {
             it: 'Pirati di Bagy, capitano',
@@ -1610,11 +1679,11 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.nami,
       role: { it: 'Navigatrice e ladra', en: 'Navigator and thief' },
       log: {
-        it: 'Disegna carte nautiche a mano e sente il tempo cambiare prima che cambi. Ha rubato una mappa della Rotta Maggiore a Bagy e si è aggregata a Rufy e Zoro solo per convenienza, come tiene a precisare. Odia i pirati, e non spiega perché.',
-        en: 'She draws sea charts by hand and feels the weather turn before it does. She stole a map of the Grand Line from Buggy and has thrown in with Luffy and Zoro purely for convenience, as she is careful to point out. She hates pirates, and does not say why.',
+        it: 'È una navigatrice, e ha rubato a Bagy una mappa della Rotta Maggiore. Propone a Rufy di lavorare con lei, e cambia idea quando lui le dice di essere un pirata.',
+        en: 'She is a navigator, and she stole a map of the Grand Line from Buggy. She offers to work with Luffy, and changes her mind when he tells her he is a pirate.',
       },
       status: [
-        { episode: 5, value: 'alive' },
+        { episode: 5, chapter: 9, value: 'alive' },
         // Episode 74 adapts chapter 121, where Mr. 5 tells Luffy he has caught
         // her and Zoro and they sit in Mr. 3’s wax on the candle stand (#2144).
         { episode: 74, chapter: 121, value: 'captured' },
@@ -1627,6 +1696,45 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 344 adapts chapter 451: struck down in the doctor’s house,
+        // she lies in a coffin the zombies carry off (#2312).
+        { episode: 344, chapter: 451, value: 'captured' },
+        // Episode 345 adapts chapter 451: the squirrels drop the coffin.
+        { episode: 345, chapter: 451, value: 'alive' },
+        // Episode 351 adapts chapter 457: Absalom carries her off as she runs
+        // from the freezer (#2294).
+        { episode: 351, chapter: 457, value: 'captured' },
+        // Episode 359 adapts chapter 464: Sanji has her back from 358/463, and
+        // beats Absalom off here. She is still unconscious, but nobody’s
+        // prisoner.
+        { episode: 359, chapter: 464, value: 'alive' },
+        // Episode 364 adapts chapter 469: Absalom, unseen, takes her again.
+        { episode: 364, chapter: 469, value: 'captured' },
+        // Episode 366 adapts chapter 471: she wakes at the altar and knocks
+        // him out.
+        { episode: 366, chapter: 471, value: 'alive' },
+        // Episode 580 adapts chapter 656: men in hazmat suits gas the crew on
+        // the Sunny and carry off four of them (#2294).
+        { episode: 580, chapter: 656, value: 'captured' },
+        // Episode 582 adapts chapter 657: Franky blasts a way out of the cell.
+        { episode: 582, chapter: 657, value: 'alive' },
+        // Episode 592 adapts chapter 666: Rock and Scotch take her, in
+        // Franky’s body (#2294).
+        { episode: 592, chapter: 666, value: 'captured' },
+        // Episode 593 adapts chapter 667: Law cuts Scotch down.
+        { episode: 593, chapter: 667, value: 'alive' },
+        // Episode 811 adapts chapter 846: Big Mom’s army takes her and
+        // Luffy prisoner outside Sweet City (#1554, #2256).
+        { episode: 811, chapter: 846, value: 'captured' },
+        // Episode 819 adapts chapter 852: Jinbe burns the book that holds
+        // them in the Prisoner Library.
+        { episode: 819, chapter: 852, value: 'alive' },
+        // Episode 993 adapts chapter 985: Big Mom’s homies seize her and Carrot
+        // in Kaido’s castle (#1554, #2256).
+        { episode: 993, chapter: 985, value: 'captured' },
+        // Episode 996 adapts chapter 987: they break free with lightning and
+        // electro.
+        { episode: 996, chapter: 987, value: 'alive' },
         // Episode 1177 adapts chapter 1147, where Gunko brings her to Sommers
         // bound in arrows (#1554). Only the manga has freed her yet (ch. 1173).
         { episode: 1177, chapter: 1147, value: 'captured' },
@@ -1634,6 +1742,7 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 5,
+          chapter: 9,
           value: { it: 'Ladra per conto suo', en: 'Thief on her own account' },
         },
         // She sails from Cocoyasi with them in chapter 95, episode 44.
@@ -1695,10 +1804,11 @@ export const eastBlue: OnePieceSaga = {
         it: 'Il suo padrone ha aperto il negozio dieci anni fa ed è entrato in ospedale tre mesi fa, senza più tornare. Il sindaco gli porta da mangiare ogni giorno e dice che il cane sa benissimo che il padrone non c’è più: sorveglia il negozio perché è ciò che gli è rimasto. Morde chi lo stuzzica, inghiotte per dispetto la chiave della gabbia di uno sconosciuto, e morde anche un domatore convinto che ogni animale gli obbedisca.',
         en: 'His master opened the shop ten years ago, went into hospital three months ago and never came back. The mayor feeds him every day and says the dog knows perfectly well his master is gone: he guards the shop because it is what he was left. He bites anyone who pokes him, swallows the key to a stranger’s cage out of spite, and bites a beast tamer who claims every animal obeys him.',
       },
-      status: [{ episode: 6, value: 'alive' }],
+      status: [{ episode: 6, chapter: 12, value: 'alive' }],
       affiliation: [
         {
           episode: 6,
+          chapter: 12,
           value: {
             it: 'Il negozio del suo padrone, guardiano',
             en: 'His master’s pet-food shop, guardian',
@@ -1737,8 +1847,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.cabaji,
       role: { it: 'Acrobata e spadaccino', en: 'Acrobat and swordsman' },
       log: {
-        it: 'Non scende mai dal suo monociclo, nemmeno per duellare, e usa ogni trucco da circo che conosce: fumo, fuoco, sabbia negli occhi. L’unica cosa che trova disonorevole è perdere. Quando un avversario ferito si rifiuta di arrendersi, lui colpisce per prime le ferite e chiama strategia quello che tutti gli altri chiamano viltà.',
-        en: 'He never gets off his unicycle, not even to duel, and uses every circus trick he knows: smoke, fire, sand in the eyes. The only thing he finds dishonourable is losing. When a wounded opponent refuses to yield, he goes for the wounds first and calls strategy what everyone else calls cowardice.',
+        it: 'Duella in sella a un monociclo e usa ogni trucco da circo che conosce: fuoco, trottole, polvere negli occhi. L’unica cosa che trova disonorevole è perdere. Quando un avversario ferito si rifiuta di arrendersi, lui colpisce per prime le ferite.',
+        en: 'He duels from a unicycle and uses every circus trick he knows: fire, spinning tops, dust in the eyes. The only thing he finds dishonourable is losing. When a wounded opponent refuses to yield, he goes for the wounds first.',
       },
       status: [{ episode: 7, value: 'alive' }],
       affiliation: [
@@ -1763,10 +1873,11 @@ export const eastBlue: OnePieceSaga = {
         it: 'È arrivato qui quarant’anni fa con gente la cui città era stata distrutta dai pirati, e con loro ha costruito questa, casa per casa. Quando sono arrivati i Pirati di Bagy è fuggito con tutti gli altri, e torna di nascosto solo per dare da mangiare al cane davanti al negozio di animali. Il giorno in cui un cane e uno sconosciuto combattono per la sua città mentre lui è scappato, una palla di cannone gli rade al suolo la casa, e lui prende una lancia e va a sfidare Bagy di persona.',
         en: 'He came here forty years ago with people whose own town pirates had destroyed, and built this one with them, house by house. When the Buggy Pirates arrived he fled with everyone else, and slips back only to feed the dog outside the pet shop. The day a dog and a stranger fight for his town while he has run for cover, a cannonball flattens his own house, and he picks up a spear and goes to challenge Buggy himself.',
       },
-      status: [{ episode: 7, value: 'alive' }],
+      status: [{ episode: 7, chapter: 15, value: 'alive' }],
       affiliation: [
         {
           episode: 7,
+          chapter: 15,
           value: {
             it: 'Villaggio di Orange, sindaco',
             en: 'Orange Town, mayor',
@@ -1783,7 +1894,7 @@ export const eastBlue: OnePieceSaga = {
         en: 'He is the village liar. Every morning he runs through the village shouting that pirates are coming, then admits it was a lie, and the villagers chase him off. He captains a pretend pirate crew of three children with a flag of their own. When one of them sees a real pirate ship he looks for an excuse to stay away, until he hears there are only three pirates. To the strangers he claims to be the toughest pirate in the village, with an army of followers, and gives the lie away himself. Over a meal he tells them to ask for a ship at the mansion on the hill, where a sick girl lives with the fortune her parents left her. The bravery is still a work in progress.',
       },
       status: [
-        { episode: 9, value: 'alive' },
+        { episode: 9, chapter: 23, value: 'alive' },
         // Episode 33 adapts chapter 74: Nami stabs him in Arlong Park and he
         // is thrown into the sea to die (p. 13–15), with Johnny watching.
         { episode: 33, chapter: 74, value: 'presumed-dead' },
@@ -1797,6 +1908,11 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 344 adapts chapter 451: struck down in the doctor’s house,
+        // he lies in a coffin the zombies carry off (#2312).
+        { episode: 344, chapter: 451, value: 'captured' },
+        // Episode 345 adapts chapter 451: the squirrels drop the coffin.
+        { episode: 345, chapter: 451, value: 'alive' },
         // Episode 1177 adapts chapter 1147: beaten on Colon's ship, he is
         // held in Gunko's arrows with Nami's group (#1554); the manga frees
         // them at chapter 1173, which no episode has adapted yet.
@@ -1805,6 +1921,7 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 9,
+          chapter: 23,
           value: {
             it: 'Pirati di Usop, capitano',
             en: 'Usopp Pirates, captain',
@@ -1836,7 +1953,11 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 320, value: { it: 'Sogeking', en: 'Sogeking' } },
+        {
+          episode: 258,
+          chapter: 368,
+          value: { it: 'Sogeking', en: 'Sogeking' },
+        },
         { episode: 746, value: { it: 'Dio Usop', en: 'God Usopp' } },
       ],
       bounty: [
@@ -1853,10 +1974,11 @@ export const eastBlue: OnePieceSaga = {
         it: 'Ha ereditato una grande casa e il patrimonio dei genitori. Il maggiordomo tiene fuori il bugiardo del villaggio e mette due guardie al cancello: dice che proteggerla è il suo dovere verso il padre di lei, che non c’è più. L’unica cosa che aspetta davvero è la voce sotto la finestra di un ragazzo che le racconta mari che non ha mai visto.',
         en: 'She has inherited a large house and her parents’ fortune. Her butler keeps the village liar out and two guards at the gate, saying he owes it to her late father to keep her safe. The only thing she truly waits for is the voice under her window, a boy telling her about seas he has never seen.',
       },
-      status: [{ episode: 9, value: 'alive' }],
+      status: [{ episode: 9, chapter: 24, value: 'alive' }],
       affiliation: [
         {
           episode: 9,
+          chapter: 24,
           value: {
             it: 'Erede della villa del Villaggio di Shirop',
             en: 'Heiress of the Syrup Village mansion',
@@ -1944,10 +2066,11 @@ export const eastBlue: OnePieceSaga = {
         it: 'Consegna a Klahadore il regalo della sua giovane padrona per i suoi tre anni nella villa, e resta sconvolto da quello che Klahadore ne fa. Più tardi lei lo trova ferito. Le dice che è stato Klahadore, che in realtà è un pirata e che le si è avvicinato per il patrimonio di famiglia.',
         en: 'He hands Klahadore a present from his young mistress for his third year in the house, and is shocked by what Klahadore does with it. Later she finds him cut down. He tells her Klahadore did it, that Klahadore is really a pirate, and that he got close to her for the family fortune.',
       },
-      status: [{ episode: 13, value: 'alive' }],
+      status: [{ episode: 13, chapter: 31, value: 'alive' }],
       affiliation: [
         {
           episode: 13,
+          chapter: 31,
           value: {
             it: 'Maggiordomo della villa del Villaggio di Shirop',
             en: 'Butler of the Syrup Village mansion',
@@ -1971,9 +2094,13 @@ export const eastBlue: OnePieceSaga = {
         it: 'Sono tutti i Pirati di Usop: tre ragazzini che seguono il loro capitano ovunque. Quando uno di loro avvista una nave con il teschio sulla bandiera, corrono alla costa per respingere i pirati, e scappano appena i pirati li scoprono.',
         en: 'They are the whole of the Usopp Pirates: three boys who follow their captain everywhere. When one of them spots a ship with a skull on its flag, they rush to the coast to drive the pirates off, and run the moment the pirates spot them.',
       },
-      status: [{ episode: 9, value: 'alive' }],
+      status: [{ episode: 9, chapter: 23, value: 'alive' }],
       affiliation: [
-        { episode: 9, value: { it: 'Pirati di Usop', en: 'Usopp Pirates' } },
+        {
+          episode: 9,
+          chapter: 23,
+          value: { it: 'Pirati di Usop', en: 'Usopp Pirates' },
+        },
         {
           episode: 17,
           value: {
@@ -2054,13 +2181,14 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.gaimon,
       role: { it: 'Guardiano dell’isola', en: 'Keeper of the island' },
       log: {
-        it: 'È arrivato sull’isola da giovane con una ciurma, è caduto in una fenditura ed è rimasto incastrato dentro un baule, e la nave è ripartita senza di lui. Da vent’anni aspetta di aprire i forzieri che vede sulla scogliera, convinto che dentro ci sia il tesoro per cui ha perso tutto. Nel frattempo ha fatto amicizia con ogni animale dell’isola.',
-        en: 'He came ashore young with a crew, fell into a crevice and wedged himself inside a chest, and the ship sailed without him. For twenty years he has been waiting to open the strongboxes he can see on the cliff, certain that the treasure he lost everything for is inside them. In the meantime he has befriended every animal on the island.',
+        it: 'È arrivato sull’isola da giovane con una ciurma, è caduto da una scogliera dentro un baule vuoto e ci è rimasto incastrato, e la nave è ripartita senza di lui. Da vent’anni aspetta di aprire i forzieri che vede sulla scogliera, convinto che dentro ci sia il tesoro per cui ha perso tutto. Nel frattempo ha fatto amicizia con ogni animale dell’isola.',
+        en: 'He came ashore young with a crew, fell off a cliff into an empty chest and got stuck in it, and the ship sailed without him. For twenty years he has been waiting to open the strongboxes he can see on the cliff, certain that the treasure he lost everything for is inside them. In the meantime he has befriended every animal on the island.',
       },
-      status: [{ episode: 18, value: 'alive' }],
+      status: [{ episode: 18, chapter: 22, value: 'alive' }],
       affiliation: [
         {
           episode: 18,
+          chapter: 22,
           value: {
             it: 'Nessuna: custode di un’isola di animali strani',
             en: 'None: keeper of an island of strange animals',
@@ -2072,8 +2200,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.kuina,
       role: { it: 'Spadaccina del dojo', en: 'Swordsman of the dojo' },
       log: {
-        it: 'Nel dojo di suo padre nessuno le tiene testa, men che meno il ragazzo che la sfida ogni giorno con due spade di legno e perde ogni volta. Vuole diventare la più grande spadaccina del mondo e teme che il corpo, crescendo, le tolga quello che adesso ha. Una sera, sulla scala del dojo, i due si promettono che uno dei due ci arriverà.',
-        en: 'In her father’s dojo nobody can hold her, least of all the boy who challenges her daily with two wooden swords and loses every time. She means to become the greatest swordsman in the world, and fears that growing up will take from her what she has now. One evening on the dojo steps the two of them promise that one of them will get there.',
+        it: 'Nel dojo di suo padre nessuno le tiene testa, men che meno il ragazzo che la sfida ogni giorno con due spade di legno e perde ogni volta. Vuole diventare la più grande spadaccina del mondo e teme che il corpo, crescendo, le tolga quello che adesso ha. Dopo un duello con spade vere, i due si promettono che uno dei due ci arriverà.',
+        en: 'In her father’s dojo nobody can hold her, least of all the boy who challenges her daily with two wooden swords and loses every time. She means to become the greatest swordsman in the world, and fears that growing up will take from her what she has now. After a duel with real swords, the two of them promise that one of them will get there.',
       },
       status: [{ episode: 19, value: 'deceased' }],
       affiliation: [
@@ -2094,10 +2222,11 @@ export const eastBlue: OnePieceSaga = {
         it: 'Dice di aver ucciso più pirati di quanti ne possa contare, e piomba sulla nave della ciurma gridando che un pirata senza nome ha cercato di uccidere il suo socio. Poi riconosce lo spadaccino con tre spade e lo chiama fratellone. Lo spadaccino lo chiama per nome e gli chiede dove sia Yosaku.',
         en: 'He says he has killed more pirates than he can count, and he storms the crew’s ship shouting that some nameless pirate tried to kill his partner. Then he recognises the swordsman with three swords and calls him big brother. The swordsman knows him by name and asks where Yosaku is.',
       },
-      status: [{ episode: 19, value: 'alive' }],
+      status: [{ episode: 19, chapter: 43, value: 'alive' }],
       affiliation: [
         {
           episode: 19,
+          chapter: 43,
           value: {
             it: 'Cacciatore di taglie, insieme a Yosaku',
             en: 'Bounty hunter, with Yosaku',
@@ -2112,10 +2241,11 @@ export const eastBlue: OnePieceSaga = {
         it: 'Caccia pirati insieme a Johnny, e un tempo lavorava con lo spadaccino con tre spade. Diventa pallido e perde i sensi, i denti gli cadono e le vecchie ferite sanguinano di nuovo, e nessuno dei due sa perché: è scorbuto, e basta il succo di lime. Rimesso in piedi, indica alla ciurma con il socio un ristorante galleggiante dove cercare un cuoco.',
         en: 'He hunts pirates with Johnny, and once worked with the swordsman with three swords. He turns pale and passes out, his teeth falling out and his old wounds bleeding again, and neither of them knows why: it is scurvy, and lime juice is enough. Back on his feet, he and his partner point the crew to a floating restaurant where they might find a cook.',
       },
-      status: [{ episode: 20, value: 'alive' }],
+      status: [{ episode: 20, chapter: 43, value: 'alive' }],
       affiliation: [
         {
           episode: 20,
+          chapter: 43,
           value: {
             it: 'Cacciatore di taglie, insieme a Johnny',
             en: 'Bounty hunter, with Johnny',
@@ -2132,7 +2262,28 @@ export const eastBlue: OnePieceSaga = {
         en: 'He is the sous-chef of the Baratie, a restaurant in the middle of the sea, and he waits at its tables as well as cooking. He flirts with the women who dine there. Whoever wastes the food he has cooked gets no patience from him at all.',
       },
       status: [
-        { episode: 20, value: 'alive' },
+        { episode: 20, chapter: 43, value: 'alive' },
+        // Episode 347 adapts chapter 453: the giant zombie tells Franky and
+        // Robin that he is captured. He is gone from the group before
+        // that; the step waits for the story (#2312).
+        { episode: 347, chapter: 453, value: 'captured' },
+        // Episode 353 adapts chapter 458: Usopp wakes him on the Sunny, where
+        // the zombies left him without his shadow.
+        { episode: 353, chapter: 458, value: 'alive' },
+        // Episode 580 adapts chapter 656: men in hazmat suits gas the crew on
+        // the Sunny and carry off four of them (#2294).
+        { episode: 580, chapter: 656, value: 'captured' },
+        // Episode 582 adapts chapter 657: Franky blasts a way out of the cell.
+        { episode: 582, chapter: 657, value: 'alive' },
+        // Episode 640 adapts chapter 712: Violet has him in cuffs. She turns
+        // on her own men in the same chapter, in episode 641 (#2294).
+        { episode: 640, chapter: 712, value: 'captured' },
+        { episode: 641, chapter: 712, value: 'alive' },
+        // Episode 842 adapts chapter 871: Galette binds him, Reiju and Luffy
+        // on the roof of the chateau (#1554, #2256).
+        { episode: 842, chapter: 871, value: 'captured' },
+        // Episode 843 adapts chapter 872: the chateau falls and they get away.
+        { episode: 843, chapter: 872, value: 'alive' },
         // Episode 1011 adapts chapter 997: caught in Black Maria's web trap.
         { episode: 1011, chapter: 997, value: 'captured' },
         // Episode 1021 adapts chapter 1005: Brook frees him from the webs.
@@ -2141,6 +2292,7 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 20,
+          chapter: 43,
           value: { it: 'Baratie, vice-cuoco', en: 'Baratie, sous-chef' },
         },
         // He leaves the Baratie with them in chapter 68, episode 30.
@@ -2174,10 +2326,10 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.zeff,
       role: { it: 'Proprietario del Baratie', en: 'Owner of the Baratie' },
       log: {
-        it: 'Comanda il suo ristorante galleggiante come si comanda una nave, a urla e a calci, e nessun cuoco osa rispondergli. Ha una gamba di legno e non spiega a nessuno come l’ha persa. A bordo vale una regola sola, che nemmeno lui si permette di discutere: nessuno che abbia fame se ne va senza mangiare, pirata o marinaio che sia.',
-        en: 'He runs his floating restaurant the way a ship is run, by shouting and by kicking, and no cook dares answer back. He has a peg leg and explains to nobody how he lost it. One rule holds aboard, and not even he argues with it: nobody who is hungry leaves without eating, pirate or Marine.',
+        it: 'Il ristorante galleggiante è suo, e ne dirige la cucina. Ha una gamba di legno. Un ragazzo gli ha sfondato il tetto con una palla di cannone e non ha i soldi per pagare i danni: Zef lo fa lavorare come sguattero per un anno, e non accetta trattative.',
+        en: 'The floating restaurant is his, and he heads its kitchen. He has a peg leg. A boy put a cannonball through his roof and has no money for the damage: Zeff makes him work it off as a chore boy for a year, and will not bargain.',
       },
-      status: [{ episode: 20, value: 'alive' }],
+      status: [{ episode: 20, chapter: 46, value: 'alive' }],
       affiliation: [
         {
           episode: 20,
@@ -2227,11 +2379,11 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Fugge dalla Marina, che lo tiene da tre giorni senza mangiare, e arriva al ristorante quasi morto di fame. Al cuoco che gli chiede se può pagare offre una pallottola. Il riso fritto che il vice-cuoco gli porta fuori lo fa piangere. Prima di andarsene consiglia al ragazzo con il cappello di paglia di non andare nella Rotta Maggiore, e promette al cuoco che non lo dimenticherà.',
-        en: 'He escapes the Marines, who have held him three days without food, and reaches the restaurant half dead of hunger. When a cook asks whether he can pay, he offers a bullet. The fried rice the sous-chef brings out to him makes him cry. Before he leaves he warns the boy in the straw hat to stay out of the Grand Line, and promises the cook he will not forget this.',
+        it: 'Fugge dalla Marina, che lo tiene da tre giorni senza mangiare, e arriva al ristorante quasi morto di fame. Al cuoco che gli chiede se può pagare offre una pallottola. Il riso che il vice-cuoco gli porta fuori lo fa piangere. Prima di andarsene consiglia al ragazzo con il cappello di paglia di non andare nella Rotta Maggiore.',
+        en: 'He escapes the Marines, who have held him three days without food, and reaches the restaurant half dead of hunger. When a cook asks whether he can pay, he offers a bullet. The rice the sous-chef brings out to him makes him cry. Before he leaves he warns the boy in the straw hat to stay out of the Grand Line.',
       },
       status: [
-        { episode: 21, value: 'alive' },
+        { episode: 21, chapter: 47, value: 'alive' },
         // Episode 29 adapts chapter 67: still poisoned by the MH5 gas, he
         // coughs up blood, says he may have only a few hours left to live
         // (p. 4), and sails off with Krieg. The story does not show him again
@@ -2242,7 +2394,7 @@ export const eastBlue: OnePieceSaga = {
         { episode: 1150, chapter: 1117, value: 'alive' },
       ],
       affiliation: [
-        { episode: 21, value: { it: 'Pirata', en: 'Pirate' } },
+        { episode: 21, chapter: 47, value: { it: 'Pirata', en: 'Pirate' } },
         {
           episode: 27,
           value: {
@@ -2283,10 +2435,11 @@ export const eastBlue: OnePieceSaga = {
         it: 'Si presenta come Fullbody Pugno di ferro, tenente della Marina, e porta un tirapugni di ferro per non smentirsi. Porta una donna a cena al ristorante galleggiante, e prima di entrare ordina ai suoi uomini di affondare la piccola nave pirata che si è accostata. A tavola infila una mosca nella zuppa per umiliare il cameriere, spacca il tavolo quando lo scherzo gli si ritorce contro, e il vice-cuoco lo pesta fino a farlo sanguinare.',
         en: 'He introduces himself as Ironfist Fullbody, a Marine lieutenant, and wears an iron knuckle on his fist to match. He brings a woman to dinner at the floating restaurant, and on the way in orders his men to sink the small pirate ship that has pulled up alongside. At the table he slips a fly into his soup to shame the waiter, smashes the table when the trick turns on him, and is beaten bloody by the sous-chef.',
       },
-      status: [{ episode: 20, value: 'alive' }],
+      status: [{ episode: 20, chapter: 43, value: 'alive' }],
       affiliation: [
         {
           episode: 20,
+          chapter: 43,
           value: { it: 'Marina, tenente', en: 'Marines, lieutenant' },
         },
         {
@@ -2310,9 +2463,13 @@ export const eastBlue: OnePieceSaga = {
         it: 'Lavora in cucina accanto a Paty e litiga con lui su tutto, e di solito è quello che pensa prima di urlare. Quando Paty butta fuori dal ristorante un pirata affamato, è tra i cuochi che ricordano a tutti che quell’uomo appartiene a una flotta di cinquanta navi e cinquemila uomini. E ricorda a Paty che i camerieri se ne sono andati tutti per colpa sua.',
         en: 'He works the kitchen beside Patty and argues with him about everything, and he is usually the one who thinks before he shouts. When Patty throws a starving pirate out of the restaurant, he is among the cooks who warn that the man belongs to a fleet of fifty ships and five thousand men. He also reminds Patty that the waiters all quit because of him.',
       },
-      status: [{ episode: 21, value: 'alive' }],
+      status: [{ episode: 21, chapter: 45, value: 'alive' }],
       affiliation: [
-        { episode: 21, value: { it: 'Baratie, cuoco', en: 'Baratie, cook' } },
+        {
+          episode: 21,
+          chapter: 45,
+          value: { it: 'Baratie, cuoco', en: 'Baratie, cook' },
+        },
       ],
     },
     'patty': {
@@ -2323,9 +2480,13 @@ export const eastBlue: OnePieceSaga = {
         it: 'Ripassa in cucina i suoi motti di servizio e si inchina a ogni cliente che entra, chiamandolo con insulti che crede complimenti. Chi non può pagare, per lui, non è un cliente, e per dimostrarlo ne schianta uno a terra spaccando una sedia. Non sopporta il vice-cuoco, che dà da mangiare a chiunque abbia fame, e i due si insultano da un capo all’altro della cucina.',
         en: 'He rehearses his service mottos in the kitchen and bows to every customer who walks in, calling them names he believes are compliments. A man who cannot pay is not a customer to him, and he smashes one down through a chair to prove it. He has no patience for the sous-chef, who feeds whoever is hungry, and the two of them trade insults across the kitchen.',
       },
-      status: [{ episode: 21, value: 'alive' }],
+      status: [{ episode: 21, chapter: 45, value: 'alive' }],
       affiliation: [
-        { episode: 21, value: { it: 'Baratie, cuoco', en: 'Baratie, cook' } },
+        {
+          episode: 21,
+          chapter: 45,
+          value: { it: 'Baratie, cuoco', en: 'Baratie, cook' },
+        },
       ],
     },
     'don-krieg': {
@@ -2336,13 +2497,14 @@ export const eastBlue: OnePieceSaga = {
         en: 'Admiral of the Krieg armada',
       },
       log: {
-        it: 'Ha messo insieme la flotta più grande dell’East Blue issando bandiera bianca e attaccando chiunque si avvicinasse. È entrato nella Rotta Maggiore con cinquanta navi e ne è uscito con una sola, ridotta a un relitto, e non vuole dire che cosa l’abbia distrutta. Appena rimesso in piedi, ordina ai suoi uomini di prendersi il ristorante che gli ha dato da mangiare.',
-        en: 'He built the largest fleet in the East Blue by running up a white flag and attacking whoever came close. He entered the Grand Line with fifty ships and came out with one wreck, and will not say what destroyed it. The moment he is back on his feet, he orders his men to take the restaurant that fed him.',
+        it: 'Ha messo insieme la flotta più grande dell’East Blue issando bandiera bianca e attaccando chiunque si avvicinasse. La nave con cui arriva al Baratie è ridotta a un relitto. Appena rimesso in piedi, pretende per sé il ristorante che gli ha dato da mangiare.',
+        en: 'He built the largest fleet in the East Blue by running up a white flag and attacking whoever came close. The ship he reaches the Baratie in is a wreck. The moment he is back on his feet, he claims the restaurant that fed him for himself.',
       },
-      status: [{ episode: 22, value: 'alive' }],
+      status: [{ episode: 22, chapter: 50, value: 'alive' }],
       affiliation: [
         {
           episode: 22,
+          chapter: 50,
           value: {
             it: 'Pirati di Creek, ammiraglio di una flotta di cinquanta navi',
             en: 'Krieg Pirates, admiral of a fifty-ship armada',
@@ -2375,10 +2537,11 @@ export const eastBlue: OnePieceSaga = {
         it: 'Porta due grandi piastre di ferro, una sul petto e una sulla schiena, e uno scudo più piccolo su ogni pugno, e sostiene di non aver mai perso una goccia di sangue in battaglia. È il vanto dei Pirati di Creek, quello che mandano avanti quando serve un muro. Se però vede il proprio sangue perde la testa, e allora incendia tutto quello che ha intorno senza guardare chi ci sia in mezzo.',
         en: 'He wears two great iron plates, one on his chest and one on his back, and a smaller shield on each fist, and claims he has never lost a drop of blood in battle. He is the Krieg crew’s boast, the one they send forward when a wall is needed. The moment he sees his own blood, though, he loses his head and sets fire to everything around him without looking at who is in the way.',
       },
-      status: [{ episode: 25, value: 'alive' }],
+      status: [{ episode: 25, chapter: 58, value: 'alive' }],
       affiliation: [
         {
           episode: 25,
+          chapter: 58,
           value: {
             it: 'Pirati di Creek, scudo imbattuto',
             en: 'Krieg Pirates, unbeaten shield',
@@ -2400,7 +2563,7 @@ export const eastBlue: OnePieceSaga = {
         it: 'Si dice che sia lo spadaccino più forte del mondo. Ha distrutto una flotta pirata di cinquanta navi nella Rotta Maggiore, poi ha seguito il suo ultimo galeone fin nell’East Blue solo per ammazzare il tempo e l’ha tagliato in due accanto al Baratie. Arriva su una piccola barca e porta un’enorme spada nera; quando uno dei pirati gli spara, con quella devia i proiettili. A uno sconosciuto con tre spade che gli chiede se è stato lui a tagliare la nave e lo sfida, risponde che un vero spadaccino vedrebbe la differenza fra loro due senza bisogno di incrociare le lame, e gli chiede se la sfida nasce dalla convinzione o dall’ignoranza.',
         en: 'He is said to be the greatest swordsman in the world. He wrecked a pirate fleet of fifty ships in the Grand Line, then followed its last galleon into the East Blue only to kill time and cut it in two beside the Baratie. He arrives in a small boat and carries a huge black sword; when one of the pirates fires at him, he turns the bullets aside with it. To a stranger with three swords who asks whether he cut the ship and challenges him, he answers that a true swordsman would see the difference between them without crossing blades, and asks whether the challenge comes from conviction or from ignorance.',
       },
-      status: [{ episode: 24, value: 'alive' }],
+      status: [{ episode: 24, chapter: 50, value: 'alive' }],
       affiliation: [
         // Yosaku names him among the Warlords at 31 (chapter 69).
         {
@@ -2441,7 +2604,7 @@ export const eastBlue: OnePieceSaga = {
         en: 'He built a park on the water and pays a Marine officer, who takes the money and leaves before anyone recognises his ship. His men have wrecked a village on the island. He holds humans to be a lesser species and says so the way a man states a fact. He keeps a human girl in his crew who draws his maps for him, and calls her his cartographer.',
       },
       status: [
-        { episode: 31, value: 'alive' },
+        { episode: 31, chapter: 71, value: 'alive' },
         // Episode 387 adapts chapter 492, where Hatchan says the Marines
         // arrested Arlong and the rest of the crew, and only he escaped.
         { episode: 387, chapter: 492, value: 'imprisoned' },
@@ -2449,6 +2612,7 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 31,
+          chapter: 71,
           value: {
             it: 'Pirati di Arlong, capitano',
             en: 'Arlong Pirates, captain',
@@ -2501,8 +2665,8 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Arlong lo manda a riaccompagnare alla nave un capitano della Marina, e lui gli ride in faccia perché sembra un topo. Quando Arlong gli dice di tenere a freno la lingua, chiede subito scusa. Cucina per la bestia marina della ciurma e la chiama a mangiare con uno squillo di tromba che fa con la bocca.',
-        en: 'Arlong sends him to see a Marine captain back to his ship, and he laughs that the captain’s face looks like a mouse’s. When Arlong tells him to watch his tongue, he apologises at once. He cooks for the crew’s sea beast and calls it to its meal with a trumpet blast he makes with his mouth.',
+        it: 'Arlong lo manda a riaccompagnare alla nave un capitano della Marina, e lui gli ride in faccia perché sembra un topo. Quando Arlong gli dice di tenere a freno la lingua, chiede subito scusa.',
+        en: 'Arlong sends him to see a Marine captain back to his ship, and he laughs that the captain’s face looks like a mouse’s. When Arlong tells him to watch his tongue, he apologises at once.',
       },
       status: [
         { episode: 31, value: 'alive' },
@@ -2551,7 +2715,7 @@ export const eastBlue: OnePieceSaga = {
         en: 'When Zoro gets free, he suspects Nami of letting him go. He has searched her room and found a map of the island with Cocoyasi Village marked on it, and he shows it to Arlong. When a Marine warship comes to attack the park, he goes out with Hatchan and Chew and sinks it.',
       },
       status: [
-        { episode: 36, value: 'alive' },
+        { episode: 36, chapter: 75, value: 'alive' },
         // Episode 387 adapts chapter 492, where Hatchan says the Marines
         // arrested Arlong and the rest of the crew, and only he escaped.
         { episode: 387, chapter: 492, value: 'imprisoned' },
@@ -2567,7 +2731,7 @@ export const eastBlue: OnePieceSaga = {
         en: 'He punctuates what he says with a kissing sound. After Usopp attacks Arlong, he is the one who catches him and brings him into Arlong Park to his captain. When Usopp says he doesn’t know where Zoro is, he tells him to stop lying: he attacked Arlong, and nobody can save him now.',
       },
       status: [
-        { episode: 33, value: 'alive' },
+        { episode: 33, chapter: 75, value: 'alive' },
         // Episode 387 adapts chapter 492, where Hatchan says the Marines
         // arrested Arlong and the rest of the crew, and only he escaped.
         { episode: 387, chapter: 492, value: 'imprisoned' },
@@ -2575,6 +2739,7 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 33,
+          chapter: 75,
           value: { it: 'Pirati di Arlong', en: 'Arlong Pirates' },
         },
         // The crew call the three of them their officers in 34, and a
@@ -2587,8 +2752,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.nojiko,
       role: { it: 'Sorella di Nami', en: 'Nami’s sister' },
       log: {
-        it: 'Coltiva mandarini nella casa dove lei e Nami sono cresciute, due orfane allevate da un genitore adottivo che ora non c’è più. Tra le rovine di Gosa stende Usop prima che si metta contro un uomo-pesce, perché chi li sfida viene ucciso. Poi gli racconta che Nami è sua sorella adottiva e una dei capi dei Pirati di Arlong, e che il villaggio compra la propria vita da Arlong pagando un tributo ogni mese.',
-        en: 'She grows mandarins in the house where she and Nami grew up, two orphans brought up by a foster parent who has since died. In the ruins of Gosa she knocks Usopp out before he can take on a fish-man, because anyone who fights them is killed. Then she tells him that Nami is her adopted sister and one of the leaders of the Arlong Pirates, and that the village buys its life from Arlong with a tribute every month.',
+        it: 'Coltiva mandarini nella casa dove lei e Nami sono cresciute, allevate da un genitore adottivo che ora non c’è più. Tra le rovine di Gosa stende Usop prima che si metta contro un uomo-pesce, perché chi li sfida viene ucciso. Poi gli racconta che Nami è sua sorella adottiva e una dei capi dei Pirati di Arlong, e che il villaggio compra la propria vita da Arlong pagando un tributo ogni mese.',
+        en: 'She grows mandarins in the house where she and Nami grew up, brought up by a foster parent who has since died. In the ruins of Gosa she knocks Usopp out before he can take on a fish-man, because anyone who fights them is killed. Then she tells him that Nami is her adopted sister and one of the leaders of the Arlong Pirates, and that the village buys its life from Arlong with a tribute every month.',
       },
       status: [{ episode: 32, value: 'alive' }],
       affiliation: [
@@ -2614,8 +2779,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.genzo,
       role: { it: 'Poliziotto del villaggio', en: 'Village sheriff' },
       log: {
-        it: 'Tiene l’ordine in un paese che non ha più niente da difendere, e il villaggio ha appena pagato il tributo quando arrivano gli uomini-pesce. Porta una girandola sul cappello e non spiega a nessuno perché. Otto anni fa il villaggio ha giurato di combattere con la pazienza, per sopravvivere, e lui tiene tutti a quel giuramento: nessuno deve combattere, qualunque cosa accada.',
-        en: 'He keeps order in a town with nothing left to defend, and the village has just paid its tribute when the fish-men come. He wears a pinwheel on his cap and explains it to nobody. Eight years ago the village swore to fight with patience, for its survival, and he holds everyone to that: nobody fights, whatever happens.',
+        it: 'Tiene l’ordine in un paese che non ha più niente da difendere, e il villaggio ha appena pagato il tributo quando arrivano gli uomini-pesce. Porta una girandola sul cappello e non spiega a nessuno perché. Quando Arlong sta per ucciderlo, implora il villaggio di restare in silenzio.',
+        en: 'He keeps order in a town with nothing left to defend, and the village has just paid its tribute when the fish-men come. He wears a pinwheel on his cap and explains it to nobody. When Arlong is about to kill him, he begs the villagers to stay quiet.',
       },
       status: [{ episode: 32, value: 'alive' }],
       affiliation: [
@@ -2644,13 +2809,13 @@ export const eastBlue: OnePieceSaga = {
         en: 'Nojiko’s and Nami’s foster mother',
       },
       log: {
-        it: 'Nojiko e Nami erano orfane, e lei le ha cresciute nella casa tra i mandarini, dove le tre vivevano felici a Coconut Village. Nojiko racconta a Usop che chi le ha adottate è morto. Alla ciurma dice che nessuna delle due sorelle la dimenticherà mai, e che tutto risale a otto anni prima.',
-        en: 'Nojiko and Nami were orphans, and she brought them up in the house among the mandarin trees, where the three of them lived happily in Cocoyasi. Nojiko tells Usopp that their foster parent is dead. She tells the crew that neither sister will ever forget her, and that it all goes back to eight years ago.',
+        it: 'Nojiko e Nami sono sorelle adottive, e lei le ha cresciute nella casa tra i mandarini di Coconut Village. Nojiko racconta a Usop che chi le ha adottate è morto, e quando racconta alla ciurma il passato di Nami comincia da Bellmer.',
+        en: 'Nojiko and Nami are adopted sisters, and she brought them up in the house among the mandarin trees of Cocoyasi. Nojiko tells Usopp that their foster parent is dead, and when she tells the crew about Nami’s past she starts with Bell-mère.',
       },
       status: [
         // Dead before she is met: Nojiko says their foster parent is dead at
-        // 32 (chapter 71), and 34 names her as the woman they will never
-        // forget. Her death in 36 (chapter 78) is a flashback.
+        // 32 (chapter 71), and 34 names her as the woman who raised
+        // them. Her death in 36 (chapter 78) is a flashback.
         { episode: 34, value: 'deceased' },
       ],
       affiliation: [
@@ -2710,10 +2875,11 @@ export const eastBlue: OnePieceSaga = {
         it: 'Ha distrutto il villaggio di Gosa per gli uomini-pesce, rovesciandone le case e scavando solchi nella strada. Attirato su una piccola barca dall’odore del pranzo, ha provato a mangiarsi anche il cuoco, è stato battuto due volte ed è stato legato alla prua per trainarla fino all’isola. Richiamato ad Arlong Park, vorrebbe soltanto scappare.',
         en: 'He tore up the town of Gosa for the fish-men, turning its houses upside down and ploughing furrows through its road. Drawn to a small boat by the smell of lunch, he tried to eat the cook along with the food, was beaten twice and harnessed to tow the boat to the island. Called out again at Arlong Park, all he wants is to run.',
       },
-      status: [{ episode: 38, value: 'alive' }],
+      status: [{ episode: 38, chapter: 82, value: 'alive' }],
       affiliation: [
         {
           episode: 38,
+          chapter: 82,
           value: {
             it: 'Pirati di Arlong, bestia marina',
             en: 'Arlong Pirates, sea beast',
@@ -2761,16 +2927,22 @@ export const eastBlue: OnePieceSaga = {
         en: 'He is the Marine captain who commands the base at Loguetown, the town where the Pirate King was born and executed and from which every East Blue pirate sets out for the Grand Line. None of the pirates he has chased has reached open water: in the street, two of them complain that he has arrested their captain and ended their voyage.',
       },
       status: [
-        { episode: 49, value: 'alive' },
+        { episode: 49, chapter: 97, value: 'alive' },
         // Episode 106 adapts chapter 169: he chases Luffy into the casino and
         // falls into Crocodile’s seastone cage with the crew (p. 7) (#2160).
         { episode: 106, chapter: 169, value: 'captured' },
         // Episode 109 adapts chapter 176: Mr. 3’s wax key opens the cage.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
+        // are tied up from 598/672; the step waits for the story (#2294).
+        { episode: 599, chapter: 673, value: 'captured' },
+        // Episode 603 adapts chapter 677: the six get out.
+        { episode: 603, chapter: 677, value: 'alive' },
       ],
       affiliation: [
         {
           episode: 49,
+          chapter: 97,
           factions: ['marines'],
           value: { it: 'Marina, capitano', en: 'Marines, captain' },
         },
@@ -2820,10 +2992,17 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Serve a Rogue Town agli ordini di un capitano che fuma due sigari alla volta, e lo segue con una katana al fianco. Riconosce una spada pregiata a colpo d’occhio e si è messa in testa di strapparle tutte alle mani sbagliate. Cade, perde gli occhiali e chiede scusa, e nessuno dei suoi uomini si permette di riderne.',
-        en: 'She serves at Loguetown under a captain who smokes two cigars at once, and follows him with a katana at her side. She knows a fine sword at a glance and has decided to take every one of them out of the wrong hands. She trips, loses her glasses and apologises, and none of her men would dare laugh.',
+        it: 'Serve a Rogue Town agli ordini di un capitano che fuma due sigari alla volta, e lo segue con una katana al fianco. Riconosce una spada pregiata a colpo d’occhio e si è messa in testa di strapparle tutte alle mani sbagliate. Cade, perde gli occhiali e chiede scusa.',
+        en: 'She serves at Loguetown under a captain who smokes two cigars at once, and follows him with a katana at her side. She knows a fine sword at a glance and has decided to take every one of them out of the wrong hands. She trips, loses her glasses and apologises.',
       },
-      status: [{ episode: 49, value: 'alive' }],
+      status: [
+        { episode: 49, value: 'alive' },
+        // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
+        // are tied up from 598/672; the step waits for the story (#2294).
+        { episode: 599, chapter: 673, value: 'captured' },
+        // Episode 603 adapts chapter 677: the six get out.
+        { episode: 603, chapter: 677, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 49,
@@ -2854,8 +3033,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'Head of the Revolutionary Army',
       },
       log: {
-        it: 'Garp lo nomina una volta sola, a denti stretti, davanti a un nipote che non sapeva nemmeno di avere un padre: è a capo dell’Armata Rivoluzionaria ed è l’uomo più ricercato dal Governo Mondiale. A Rogue Town, sotto la pioggia, un incappucciato aveva fermato la lama sopra la testa di Rufy e se n’era andato senza dire il proprio nome. Era lui.',
-        en: 'Garp names him once, through his teeth, in front of a grandson who did not know he had a father at all: he leads the Revolutionary Army and is the man the World Government wants most. At Loguetown, in the rain, a hooded figure stopped the blade above Luffy’s head and walked away without giving a name. It was him.',
+        it: 'Garp si lascia scappare il suo nome, davanti a un nipote che non sapeva nemmeno di avere un padre: è a capo dell’Armata Rivoluzionaria ed è l’uomo più ricercato dal Governo Mondiale. A Rogue Town, sotto la pioggia, Smoker aveva già battuto Rufy quando un incappucciato ha fermato il marine, e Rufy è riuscito a scappare. L’incappucciato era lui.',
+        en: 'Garp lets his name slip, in front of a grandson who did not know he had a father at all: he leads the Revolutionary Army and is the man the World Government wants most. At Loguetown, in the rain, Smoker had already beaten Luffy when a hooded figure stopped the Marine, and Luffy got away. The figure was Dragon.',
       },
       status: [{ episode: 314, value: 'alive' }],
       affiliation: [

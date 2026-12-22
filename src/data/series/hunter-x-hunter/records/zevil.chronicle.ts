@@ -48,8 +48,8 @@ export const zevilChronicles = {
       chapter: 29,
       value: {
         title: {
-          it: 'Tre fratelli all’esame',
-          en: 'Three brothers at the exam',
+          it: 'Quelli che tornano sempre',
+          en: 'The ones who keep coming back',
         },
         body: {
           it: '[[tonpa|Tonpa]], che ha fallito l’esame trentaquattro volte, si offre di parlare a [[gon-freecss|Gon]] degli aspiranti che continuano a ripresentarsi. Fra quelli che indica ci sono i tre fratelli Amori. Gon e i suoi due compagni hanno appena ricevuto le loro targhette.',

@@ -28,7 +28,7 @@ const RECORDS = [
   { id: 'ryuboshi', episode: 529, chapter: 616 },
   { id: 'manboshi', episode: 529, chapter: 616 },
   { id: 'shirahoshi', episode: 531, chapter: 618 },
-  { id: 'hyouzou', episode: 527, chapter: 610 },
+  { id: 'hyouzou', episode: 529, chapter: 610 },
   { id: 'zeo', episode: 539, chapter: 620 },
   { id: 'daruma', episode: 539, chapter: 620 },
   { id: 'ikaros-much', episode: 530, chapter: 620 },
