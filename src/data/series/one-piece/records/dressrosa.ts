@@ -293,8 +293,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 708,
       name: { it: 'Cavendish', en: 'Cavendish' },
       summary: {
-        it: 'Un pirata così bello che le addette del colosseo svengono quando entra, che avverte Lucy che c’è un limite di peso per l’equipaggiamento e dice che il Frutto Foco Foco sarà soltanto suo.',
-        en: 'A pirate so beautiful that the colosseum’s female staff faint when he walks in, who warns Lucy that there is a weight limit on gear and says the Flame-Flame Fruit will be his alone.',
+        it: 'Un pirata nella sala d’attesa del colosseo, che avverte Lucy che c’è un limite di peso per l’equipaggiamento.',
+        en: 'A pirate in the colosseum’s waiting room, who warns Lucy that there is a weight limit on gear.',
       },
       visual: { art: 'cavendish', tint: 'ivory' },
     },
@@ -348,8 +348,8 @@ export const dressrosa: OnePieceSaga = {
       // An ordinary word (the East Blue).
       shortNames: { drop: ['Blue'] },
       summary: {
-        it: 'Un combattente dalle gambe lunghissime che nel colosseo usa soltanto i calci, e si muove più in alto della testa degli avversari.',
-        en: 'A fighter with enormously long legs who uses nothing but kicks in the colosseum, moving above the heads of his opponents.',
+        it: 'Un combattente dalle gambe lunghissime, iscritto al Blocco B del torneo del colosseo.',
+        en: 'A fighter with enormously long legs, entered in Block B of the colosseum tournament.',
       },
       visual: { art: 'blue-gilly', tint: 'cyan' },
     },
@@ -546,8 +546,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 712,
       name: { it: 'Orlumbus', en: 'Orlumbus' },
       summary: {
-        it: 'Un esploratore con il mantello da ammiraglio che ha lasciato in rada una flotta di cinquantasei navi per combattere nel colosseo.',
-        en: 'An explorer in an admiral’s cloak who has left a fleet of fifty-six ships at anchor in order to fight in the colosseum.',
+        it: 'Un uomo enorme con un lungo cappotto da marina, uno dei grandi nomi riuniti nella sala d’attesa del colosseo per il Frutto Foco Foco.',
+        en: 'A huge man in a long naval coat, one of the big names gathered in the colosseum’s waiting room for the Flame-Flame Fruit.',
       },
       visual: { art: 'orlumbus', tint: 'azure' },
     },
@@ -1611,8 +1611,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Pirate in the colosseum tournament',
       },
       log: {
-        it: 'Quando entra nella sala d’attesa le addette svengono, e i combattenti lo riconoscono subito, stupiti che sia ancora vivo. Ferma Lucy, che sta provando un’armatura e una grossa spada, per avvertirlo che c’è un limite di peso per l’equipaggiamento. Poi dice che vincerà il Frutto Foco Foco, un potere bellissimo che spetta soltanto a lui.',
-        en: 'When he walks into the waiting room the women of the staff faint, and the fighters know him at once, surprised that he is still alive. He stops Lucy, who is trying on armour and a big sword, to warn him that there is a weight limit on gear. Then he says he will win the Flame-Flame Fruit, a beautiful power that belongs to him alone.',
+        it: 'È nella sala d’attesa del colosseo delle corride, tra i combattenti iscritti al torneo per il Frutto Foco Foco. Lucy cerca un’armatura da indossare, e quella che ha scelto pesa troppo. Cavendish gli si avvicina e lo avverte che c’è un limite di peso per l’equipaggiamento.',
+        en: 'He is in the waiting room of the Corrida Colosseum, among the fighters entered in the tournament for the Flame-Flame Fruit. Lucy is looking for armour to wear, and what he has picked is too heavy. Cavendish comes up to him and warns him that there is a weight limit on gear.',
       },
       status: [
         { episode: 633, value: 'alive' },
@@ -1792,8 +1792,8 @@ export const dressrosa: OnePieceSaga = {
       relationships: dressrosaRelationships['blue-gilly'],
       role: { it: 'Combattente del colosseo', en: 'Colosseum fighter' },
       log: {
-        it: 'Ha gambe lunghe il doppio delle nostre e ha fatto dei calci una disciplina con un nome preciso. Nell’arena non usa mai le mani e si sposta a scatti, comparendo dove nessuno lo aspetta. Del premio in palio dice soltanto che gli serve, e non aggiunge altro.',
-        en: 'His legs are twice the length of ours, and he has made kicking a discipline with a name of its own. In the arena he never uses his hands and moves in bursts, appearing where nobody expects him. Of the prize he says only that he needs it, and nothing more.',
+        it: 'Partecipa al torneo del colosseo delle corride per il Frutto Foco Foco. Combatte nel Blocco B, dove trova tra gli avversari il re di Prodence, Bartolomeo e Bellamy.',
+        en: 'He takes part in the tournament of the Corrida Colosseum for the Flame-Flame Fruit. He fights in Block B, where his opponents include the king of Prodence, Bartolomeo and Bellamy.',
       },
       status: [
         { episode: 636, value: 'alive' },
@@ -2319,18 +2319,36 @@ export const dressrosa: OnePieceSaga = {
     },
     'orlumbus': {
       relationships: dressrosaRelationships.orlumbus,
-      role: {
-        it: 'Ammiraglio della Grande Flotta Yonta Maria',
-        en: 'Yonta Maria Grand Fleet admiral',
-      },
+      // His fleet and rank are told in chapter 733, episode 665.
+      role: [
+        {
+          episode: 636,
+          chapter: 712,
+          value: { it: 'Combattente del colosseo', en: 'Colosseum fighter' },
+        },
+        {
+          episode: 665,
+          chapter: 733,
+          value: {
+            it: 'Ammiraglio della Grande Flotta Yonta Maria',
+            en: 'Yonta Maria Grand Fleet admiral',
+          },
+        },
+      ],
       log: {
-        it: 'Comanda una flotta intera e parla di sé come di un navigatore, non di un pirata, elencando le isole che ha toccato. Combatte lanciandosi con tutto il corpo, e il colpo che ne esce somiglia più a un abbordaggio che a una mossa di lotta. Nel torneo si muove come uno che sta valutando qualcuno, più che come uno che vuole vincere.',
-        en: 'He commands an entire fleet and speaks of himself as a navigator rather than a pirate, listing the islands he has touched. He fights by throwing his whole body forward, and what comes of it looks more like a boarding than a wrestling move. In the tournament he moves like a man sizing somebody up rather than chasing a prize.',
+        it: 'Si è iscritto al torneo del colosseo delle corride per vincere il Frutto Foco Foco. Nella sala d’attesa il suo nome viene fatto insieme a quelli degli altri combattenti famosi arrivati da tanti paesi. C’è chi lo chiama un esploratore fasullo.',
+        en: 'He has entered the tournament of the Corrida Colosseum to win the Flame-Flame Fruit. In the waiting room his name comes up with those of the other famous fighters who have come from many countries. Some call him a phony explorer.',
       },
       status: [{ episode: 636, value: 'alive' }],
       affiliation: [
         {
           episode: 636,
+          chapter: 712,
+          value: { it: 'Combattente del colosseo', en: 'Colosseum fighter' },
+        },
+        {
+          episode: 665,
+          chapter: 733,
           value: {
             it: 'Grande Flotta Yonta Maria, ammiraglio',
             en: 'Yonta Maria Grand Fleet, admiral',
@@ -2338,9 +2356,11 @@ export const dressrosa: OnePieceSaga = {
         },
         { episode: 745, chapter: 800, value: GRAND_FLEET },
       ],
+      // The cover story of chapter 904, episode 885, takes him home.
       origin: [
         {
-          episode: 636,
+          episode: 885,
+          chapter: 904,
           value: { it: 'Regno di Standing', en: 'Standing Kingdom' },
         },
       ],
@@ -2635,8 +2655,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Corazon of the Donquixote Pirates',
       },
       log: {
-        it: 'Nella famiglia lo chiamano Corazon e lo credono muto, e lui lascia che lo credano. Inciampa, prende fuoco e rovescia tutto quello che tocca, poi porta via da quella casa un bambino malato senza spiegare perché. Quando resta solo con lui parla, e dice di essere il fratello minore dell’uomo che comanda la famiglia e un ufficiale della Marina.',
-        en: 'In the family they call him Corazon and take him for mute, and he lets them. He trips, catches fire and knocks over whatever he touches, then carries a sick child away from that house without saying why. Alone with the boy he speaks, and says he is the younger brother of the man who runs the family, and a Marine officer.',
+        it: 'Nella famiglia lo chiamano Corazon e lo credono muto, e lui lascia che lo credano. Inciampa, sputa il tè e dà fuoco al proprio mantello. A un bambino malato della famiglia però parla, e gli dice che vuole fermare il proprio fratello maggiore, l’uomo che la comanda. Poi lo porta via e lascia scritto che va a curarlo. Quando il bambino gli chiede se è un marine, risponde di no.',
+        en: 'In the family they call him Corazon and take him for mute, and he lets them. He trips, spits out his tea and sets his own cloak on fire. To a sick boy in the family he speaks, and says he wants to stop his own older brother, the man who runs it. Then he carries the boy away, leaving a note that he has gone to cure him. When the boy asks whether he is a Marine, he answers no.',
       },
       status: [{ episode: 704, value: 'deceased' }],
       affiliation: [
