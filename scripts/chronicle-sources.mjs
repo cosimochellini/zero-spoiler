@@ -17,7 +17,12 @@ import {
   PUNK_HAZARD_OUT_OF_THE_CAGE,
   PUNK_HAZARD_OUT_OF_THE_CELL,
   PUNK_HAZARD_TAKEN_IN_FRANKYS_BODY,
+  THRILLER_BARK_AWAKE,
+  THRILLER_BARK_COFFIN,
   THRILLER_BARK_KILLED_FOR_HIS_POWER,
+  THRILLER_BARK_LUFFY_IN_THE_ARMOR,
+  THRILLER_BARK_ONE_AT_A_TIME,
+  THRILLER_BARK_OUT_OF_THE_COFFIN,
   WATER_SEVEN_FOR_A_BOUNTY,
 } from './chronicle-sources-2.mjs'
 
@@ -489,10 +494,12 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_314',
       note: 'Candidate 313–314 (Qref ep=313,314). The wall punch, the rubber not helping and the word grandpa close 313; Garp’s complaints about Luffy not becoming a Marine, the childhood training (ravine, wild, balloon; Luffy History Qref chap=432 ep=314), Shanks as one of the Four Emperors and the rebuilt wall are 314. Dragon left to dragon@314, Koby to koby@315. Chapter (#169): 432, the last event: Garp’s training complaints (ravine, wild, balloon), Shanks as one of the Four Emperors, and Garp ordered to rebuild the wall and helping (Chapter_432 has the Marine wish, Shanks as an Emperor and the wall repair (Luffy/History Qref chap=432 ep=314)).',
     },
+    346: THRILLER_BARK_LUFFY_IN_THE_ARMOR,
     349: {
       source: 'https://onepiece.fandom.com/wiki/Gecko_Moria',
       note: 'Moria’s own history section confirms the shadow cut (chap 455, ep 349, Qref name=Warlord) resolves within this episode; the following episode carries him to the freezer instead. Chapter (#169): 456. The shadow is cut at the end of chapter 455, and Moria’s pleasure at a shadow this strong may fall on the first pages of 456, so the later chapter is kept; episode 349 shows the celebration, so the episode stands.',
     },
+    353: THRILLER_BARK_AWAKE,
     373: {
       source: 'https://onepiece.fandom.com/wiki/Gecko_Moria',
       note: 'Nightmare Luffy stops Oars’s Gomu Gomu no Rifle and slams him down at ep 372 (chap 478); Moria’s history explicitly dates Luffy defeating Oars by shattering his spine to ep 373 (chap 481) — the fall is not confirmed until this episode. Chapter (#169): 480, the last event: Oars gets back up after Nightmare Luffy’s assault while Luffy is exhausted (Chapter_480: Oars looks finished, but rises again just as the celebrating starts (Luffy/History/Summit War Qref chap=480 ep=373)).',
@@ -660,6 +667,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'Poster scene with Zoro’s 60M to 120M and his positive reaction, plus his wondering about a new sword on the Florian Triangle treasure ships, are in 320’s long summary. Yubashiri’s rusted hilt is shown in 313.',
     },
+    347: THRILLER_BARK_ONE_AT_A_TIME,
+    353: THRILLER_BARK_AWAKE,
     362: {
       source: 'https://onepiece.fandom.com/wiki/Ryuma_(Zombie)',
       note: 'Zoro challenges Ryuma at ep 357 (chap 462, Qref), but the duel itself, Ryuma’s defeat and him bestowing Shusui before burning to ash are dated to ep 362 (chap 467) on Ryuma’s own history page. Chapter (#169): 467, the last event: Zoro defeats Ryuma on the roof, gets Shusui, Brook’s shadow returns, corpse burns (Chapter_467: Zoro beats Ryuma with One Sword Style: Hiryu: Kaen, Brook gets his shadow back and Zoro gains the Shusui (Ryuma Qref chap=467 ep=362)).',
@@ -764,6 +773,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'Log Pose set after a week, needle pointing down toward Fish-Man Island, Nami’s Arlong memories, Robin’s treasure-ship remark, then the Cat Burglar 16,000,000 poster with the photographer posing as a reporter/magazine (Nami History Qref chap=435 ep=320). The dossier epithet and bounty were moved from 130 to 320 in this batch to match. Chapter (#169): 436, the last event: Nami explains the photographer said he was a reporter so she posed willingly (Chapter_436: still on the bounties from the chapter before, Nami believed the photographer worked for a newspaper (Nami/History cites chap=435 ep=320; ch 436 is also in ep 320)).',
     },
+    344: THRILLER_BARK_COFFIN,
+    345: THRILLER_BARK_OUT_OF_THE_COFFIN,
     351: NAMI_TAKEN_BY_ABSALOM,
     359: NAMI_IN_SANJIS_ARMS,
     364: NAMI_GONE_AGAIN,
@@ -857,6 +868,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_323',
       note: 'Zoro’s condition in flashback, Garp’s meteor, the apology, Luffy pulls him aboard.',
     },
+    344: THRILLER_BARK_COFFIN,
+    345: THRILLER_BARK_OUT_OF_THE_COFFIN,
     361: {
       source: 'https://onepiece.fandom.com/wiki/Perona',
       note: 'Perona’s history dates Usopp’s immunity reveal to ep 356 (chap 461, Qref name=cheerup) and his outmaneuvering and defeat of her to ep 361 (chap 466); filed at the later episode where the fight actually closes. Chapter (#169): 466, the last event: Usopp exposes/pins Perona’s real body and knocks her out with fake cockroaches and the balloon hammer (Chapter_466: he fires Kurobikashi Boshi, cockroaches cover her body, the hammer turns out to be a balloon, and Perona faints (Perona Qref chap=466 ep=361)).',
@@ -945,6 +958,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'The Franky Family brings the new posters at the end of episode 320: Black Leg Sanji, 77,000,000, with a drawing instead of a photo. The Fish-Man Island talk is earlier in the same episode.',
     },
+    347: THRILLER_BARK_ONE_AT_A_TIME,
+    353: THRILLER_BARK_AWAKE,
     359: {
       source: 'https://onepiece.fandom.com/wiki/Absalom',
       note: 'Absalom’s history dates Sanji identifying his Devil Fruit and defeating him with Extra Hachis to ep 359 (chap 464, Qref); Lola’s interruption and Nami’s own defeat of Absalom come later, at ep 366. Chapter (#169): 464, the last event: Absalom attacks Sanji from behind while he holds Nami (a stab in the chapter, a kick on television, so the story says neither); Sanji gives up the dream and defeats him (Chapter_464 has the stab, Nami put down, the ability renounced and Extra Hachis (Absalom Qref chap=464 ep=359)).',
@@ -1055,6 +1070,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'Episode 320 reveals the crew’s bounties; Chopper, Cotton Candy Lover, gets 50 because he is mistaken for the crew’s pet. Candidate 320 kept.',
     },
+    344: THRILLER_BARK_COFFIN,
+    345: THRILLER_BARK_OUT_OF_THE_COFFIN,
     363: {
       source: 'https://onepiece.fandom.com/wiki/Hogback',
       note: 'Hogback’s history dates his full confrontation with Chopper over his research and values as a doctor to ep 363 (chap 468); the interruption by Oars and his escape attempt follow at 364. Chapter (#169): 468, the last event: Hogback’s history with Cindry (rejected him, revived for her beauty) and Chopper’s outburst: every zombie leaves someone miserable (Chapter_468 has both: the rejecting girl’s character did not matter to him, and each zombie leaves a person miserable (Hogback Qref c468p9, chap 468, ep 363)).',
