@@ -1214,6 +1214,14 @@ describe('Ashura Doji’s drawing', () => {
     },
   )
 
+  // Written out, so that swapping the two drawings fails too.
+  it('lays the folded kimono down only at episode 912', () => {
+    const kimono = 'M20 118 L104 100 L144 122 L60 142 Z'
+
+    expect(ashuraDrawnAt(ep(911))).not.toContainEqual({ d: kimono })
+    expect(ashuraDrawnAt(ep(912))).toContainEqual({ d: kimono })
+  })
+
   it('shares no stroke with the bandit before then', () => {
     const drawn = stages.flatMap(({ value }) => value)
     const later = new Set(drawn.map(({ d }) => d))

@@ -639,9 +639,9 @@ export const wanoArt = {
   ],
 
   // Two plain swords at the moment a blow is caught, one held almost level
-  // and the other coming down on it, the sparks in his colour, over the
-  // cracked ground of Kuri: his duel with Oden in Kin'emon's story of the
-  // lawless days (910, ch. 920). The story keeps him a silhouette, so
+  // and the other coming down on it, the sparks in his colour, over plain
+  // ground: his duel with Oden in Kin'emon's story of Kuri's lawless days
+  // (910, ch. 920). The story keeps him a silhouette, so
   // neither sword is marked as his and nothing here is what he wears.
   'ashura-doji': [
     { d: 'M38.8 131.8 L132.7 111.8 L123.2 125.1 L41.1 142.5' },
@@ -667,10 +667,6 @@ export const wanoArt = {
       role: 'accent',
     },
     { d: 'M8 172 H46 M58 172 H108 M120 172 H152', role: 'ambient' },
-    {
-      d: 'M30 172 l5 7 l-3 5 M84 172 l-4 6 l5 6 M134 172 l4 7',
-      role: 'ambient',
-    },
   ],
 
   // The spinosaurus he walks into the capital as, seen a little from the
