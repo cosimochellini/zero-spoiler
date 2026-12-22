@@ -740,8 +740,11 @@ export const wholeCakeChronicles = {
         },
       },
     },
+    // Anime only: the manga first shows the sword at chapter 855 (Episode_818
+    // Anime Notes).
     {
       episode: 818,
+      source: 'episode',
       value: {
         title: { it: 'La spada nel cappello', en: 'The sword in the hat' },
         body: {
@@ -1561,8 +1564,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'A guardia dei Poneglyph', en: 'Guarding the Poneglyphs' },
         body: {
-          it: 'Nella Stanza del Tesoro, [[baron-tamago|Baron Tamago]] spiega a Smoothie perché ora i Poneglyph vadano protetti di più, mentre lei strizza una donna come uno straccio e beve quello che ne esce. Smoothie chiede perché serva proprio lei, ma è disposta lo stesso. Fino al tea party non ha altro da fare, e i Poneglyph li sorveglierà lei stessa.',
-          en: 'In the Room of Treasure, [[baron-tamago|Tamago]] explains to Smoothie why the Poneglyphs need more protection now, while she wrings a woman out like a cloth and drinks what comes out. Smoothie asks why they need her for it, but she is willing all the same. She has nothing else to do until the tea party, and she will guard the Poneglyphs herself.',
+          it: 'Nella Stanza del Tesoro, [[baron-tamago|Baron Tamago]] spiega a Smoothie perché ora i Poneglyph vadano protetti di più, mentre lei strizza una donna come uno straccio e beve quello che ne esce. Smoothie chiede perché serva proprio lei, ma è disposta lo stesso.',
+          en: 'In the Room of Treasure, [[baron-tamago|Tamago]] explains to Smoothie why the Poneglyphs need more protection now, while she wrings a woman out like a cloth and drinks what comes out. Smoothie asks why they need her for it, but she is willing all the same.',
         },
       },
     },

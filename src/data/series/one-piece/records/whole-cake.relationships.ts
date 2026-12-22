@@ -1871,8 +1871,16 @@ const links = {
     character: 'charlotte-linlin',
     type: { en: 'Creator and mistress', it: 'Creatrice e padrona' },
     summary: {
-      en: 'Prometheus is Big Mom’s sun homie and attacks her enemies with fire.',
-      it: 'Prometheus è l’homie sole di Big Mom e attacca i suoi nemici con il fuoco.',
+      en: 'Prometheus is Big Mom’s sun homie and rides on her right hand.',
+      it: 'Prometheus è l’homie sole di Big Mom e sta sulla sua mano destra.',
+    },
+  },
+  'promLinlinHurled': {
+    character: 'charlotte-linlin',
+    type: { en: 'Creator and mistress', it: 'Creatrice e padrona' },
+    summary: {
+      en: 'Big Mom grabs Prometheus and hurls him, and he explodes in flames.',
+      it: 'Big Mom afferra Prometheus e lo scaglia, e lui esplode in una fiammata.',
     },
   },
   'promJinbe': {
@@ -1914,16 +1922,24 @@ const links = {
     character: 'charlotte-linlin',
     type: { en: 'Creator and mistress', it: 'Creatrice e padrona' },
     summary: {
-      en: 'Napoleon answers Big Mom’s call and becomes her weapon.',
-      it: 'Napoleon risponde al richiamo di Big Mom e diventa la sua arma.',
+      en: 'Napoleon is Big Mom’s bicorne homie and answers her call.',
+      it: 'Napoleon è l’homie bicorno di Big Mom e risponde al suo richiamo.',
+    },
+  },
+  'napLinlinSword': {
+    character: 'charlotte-linlin',
+    type: { en: 'Creator and mistress', it: 'Creatrice e padrona' },
+    summary: {
+      en: 'Napoleon turns into a sword, and Big Mom wields him against her enemies.',
+      it: 'Napoleon si trasforma in una spada, e Big Mom lo impugna contro i suoi nemici.',
     },
   },
   'napBrook': {
     character: 'brook',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Napoleon strikes Brook when the skeleton charges at Big Mom.',
-      it: 'Napoleon colpisce Brook quando lo scheletro si lancia contro Big Mom.',
+      en: 'Big Mom tells Brook he cannot beat Napoleon, a homie made with a piece of her own soul.',
+      it: 'Big Mom dice a Brook che non può battere Napoleon, un homie fatto con un pezzo della propria anima.',
     },
   },
   'feldStussy': {
@@ -3324,7 +3340,13 @@ export const wholeCakeRelationships = {
   ],
   'prometheus': [
     { episode: 806, chapter: 843, value: [links.promLinlin] },
-    { episode: 846, chapter: 875, value: [links.promLinlin, links.promJinbe] },
+    // She throws him at Nami and Brook in her bedroom (ch 855, p. 11-12).
+    { episode: 823, chapter: 855, value: [links.promLinlinHurled] },
+    {
+      episode: 846,
+      chapter: 875,
+      value: [links.promLinlinHurled, links.promJinbe],
+    },
   ],
   'amande': [
     { episode: 809, chapter: 845, value: [links.amandeLinlin] },
@@ -3340,19 +3362,15 @@ export const wholeCakeRelationships = {
     },
   ],
   'napoleon': [
-    // The manga’s earlier fight waits for Napoleon’s named endpoint.
+    { episode: 816, chapter: 853, value: [links.napLinlin] },
+    // She tells Brook so at ch 853 and ep 820. That chapter is his record’s own,
+    // and two steps cannot share it, so the card waits one more.
+    { episode: 820, chapter: 854, value: [links.napLinlin, links.napBrook] },
+    // She holds her hat out and it turns into a sword (ch 873, p. 16-17).
     {
-      episode: 816,
-      chapter: 853,
-      source: 'chapter',
-      value: [links.napLinlin, links.napBrook],
-    },
-    { episode: 816, chapter: 853, source: 'episode', value: [links.napLinlin] },
-    {
-      episode: 818,
-      chapter: 853,
-      source: 'episode',
-      value: [links.napLinlin, links.napBrook],
+      episode: 844,
+      chapter: 873,
+      value: [links.napLinlinSword, links.napBrook],
     },
   ],
   'lu-feld': [

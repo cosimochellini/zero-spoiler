@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
+import { OP_ARCHIVE, opReaderFor } from '~/test/archive'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
+
+import { chronicleOf } from './chronicle.server'
 
 const { archive } = loadedSeries('one-piece')
 
@@ -785,6 +788,33 @@ describe('Wanda’s relationships', () => {
       revealedAtEpisode: 1083,
       revealedAtChapter: 1056,
     })
+  })
+})
+
+// The sword hidden in the hat is the anime's at episode 818; the manga first
+// shows it at chapter 855 (#2347).
+describe('Napoleon’s stories', () => {
+  const napoleon = recordIn(OP_ARCHIVE, 'napoleon')
+  const titles = (bookmark: Parameters<typeof opReaderFor>[0]): string[] =>
+    chronicleOf(napoleon, opReaderFor(bookmark, 'en')).entries.map(
+      ({ title }) => title,
+    )
+
+  it('tells the sword at episode 818 and never to a chapter reader', () => {
+    expect(titles({ mode: 'episode', episode: 817 })).toStrictEqual([
+      'Yes, Mama',
+    ])
+    expect(titles({ mode: 'episode', episode: 818 })).toStrictEqual([
+      'The sword in the hat',
+      'Yes, Mama',
+    ])
+    expect(titles({ mode: 'chapter', chapter: 854 })).toStrictEqual([])
+    expect(titles({ mode: 'chapter', chapter: 855 })).toStrictEqual([
+      'Yes, Mama',
+    ])
+    expect(titles({ mode: 'chapter', chapter: 1100 })).toStrictEqual([
+      'Yes, Mama',
+    ])
   })
 })
 
