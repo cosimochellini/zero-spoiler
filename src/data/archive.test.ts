@@ -726,12 +726,9 @@ describe.each(LOADED_SERIES)(
 const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
   'one-piece': {
     '316:435::Two Emperors, one sky': ['edward-newgate', 'shanks'],
-    '405:514::One by one, they vanish': ['bartholomew-kuma', 'monkey-d-luffy'],
-    '1151:1118::A child again': ['bluegrass', 'doll'],
   },
   'hunter-x-hunter': {
     '9:18::The spider on his back': ['kurapika', 'majtani'],
-    '53:101::The Scarlet Eyes': ['kurapika', 'neon-nostrade'],
     '59:123::The stolen copy': ['feitan', 'phinks'],
     '62:134::Other players’ cards': ['feitan', 'phinks'],
     '65:145::Arriving by sea': [
@@ -749,36 +746,43 @@ const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
       'shalnark',
       'shizuku',
     ],
-    '148:376:chapter:The trial': ['camilla-hui-guo-rou', 'cleapatro'],
-    '148:379:chapter:The witness': ['cashew', 'luini'],
   },
   'game-of-thrones': {
-    '2:17::The butcher’s boy': ['arya-stark', 'joffrey-baratheon'],
-    '3:21::The small council': ['eddard-stark', 'renly-baratheon'],
-    '3:23::The dancing master': ['arya-stark', 'syrio-forel'],
     '4:25::Tyrion’s saddle': ['bran-stark', 'robb-stark'],
-    '4:29::The singer at the inn': ['marillion', 'rodrik-cassel'],
-    '6:41:chapter:The trial at the Eyrie': [
-      'catelyn-stark',
-      'lysa-arryn',
-      'tyrion-lannister',
-    ],
-    '8:51::The wooden sword': ['arya-stark', 'syrio-forel'],
-    '9:63:chapter:The battle on the Green Fork': ['bronn', 'tyrion-lannister'],
-    '10:68::The heads on the walls': ['joffrey-baratheon', 'sansa-stark'],
-    '20:137:episode:The empty vault': ['malakho', 'xaro-xhoan-daxos'],
-    '29:195:episode:The Lannisters send their regards': [
-      'robb-stark',
-      'roose-bolton',
-    ],
-    '31:218:episode:The king’s colours': ['polliver', 'sandor-clegane'],
-    '33:206:episode:In the Great Sept': ['cersei-lannister', 'jaime-lannister'],
-    '36:214:episode:The deal': ['jaime-lannister', 'tywin-lannister'],
-    '38:214:chapter:Trial by battle': ['gregor-clegane', 'tyrion-lannister'],
     '41:283:episode:In chains': ['rhaegal', 'viserion'],
     '45:295:episode:Out of the dark': ['rhaegal', 'viserion'],
-    '47:269:episode:The many and the few': ['high-sparrow', 'olenna-tyrell'],
   },
+}
+
+/** The articles, simple prepositions, possessives and "and" of a title. */
+const LINKING_WORDS = {
+  en: new Set(
+    'a an the and at by for from in into of on to with her his its my our their your s'.split(
+      ' ',
+    ),
+  ),
+  it: new Set(
+    [
+      'il lo la i gli le l un uno una e ed',
+      'a ad con d da di fra in per su tra',
+      'al allo alla ai agli alle all dal dallo dalla dai dagli dalle dall',
+      'del dello della dei degli delle dell nel nello nella nei negli nelle nell',
+      'sul sullo sulla sui sugli sulle sull',
+      'mio mia miei mie tuo tua tuoi tue suo sua suoi sue',
+      'nostro nostra nostri nostre vostro vostra vostri vostre loro',
+    ]
+      .join(' ')
+      .split(' '),
+  ),
+}
+
+/** What a title says: its words, in any order, without the linking ones. */
+const contentWords = (title: string, locale: 'en' | 'it'): string => {
+  const words = title.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []
+  const content = words.filter((word) => !LINKING_WORDS[locale].has(word))
+  return [...new Set(content.length > 0 ? content : words)]
+    .toSorted(byString())
+    .join(' ')
 }
 
 describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
@@ -830,6 +834,9 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
     }
     const differing: Record<string, string[]> = {}
     for (const [key, filed] of byKey) {
+      // A merged event shows one Italian title too.
+      const italianTitles = new Set(filed.map(({ story }) => story.title.it))
+      expect([...italianTitles], key).toHaveLength(1)
       const texts = new Set(filed.map(({ story }) => story.body.en))
       if (texts.size > 1) {
         differing[key] = filed
@@ -840,6 +847,38 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
 
     expect(differing).toStrictEqual(SAME_SCENE_GROUPS[slug] ?? {})
   })
+
+  it.each(LOCALES)(
+    'gives each event of an arc a %s title of its own',
+    (locale) => {
+      // The home page and the arc pages list events by title, so two events of
+      // one arc under one title read as a duplicate (#2284), also when only
+      // the order or the linking words differ. An event is what `eventsOf`
+      // gathers: one gate, source and English title.
+      const { at } = arcTableOf(archive)
+      const eventsByTitle = new Map<string, Set<string>>()
+      for (const { gate, story } of archive.stories) {
+        const { revealedAtChapter, revealedAtEpisode, source } = gate
+        const event = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${story.title.en}`
+        const units = (['episode', 'chapter'] as const).filter((unit) =>
+          toldIn(gate, unit),
+        )
+        for (const unit of units) {
+          const arc = at(unit, thresholdIn(gate, unit))?.id ?? ''
+          const title = `${unit} ${arc}: ${contentWords(story.title[locale], locale)}`
+          eventsByTitle.set(
+            title,
+            (eventsByTitle.get(title) ?? new Set()).add(event),
+          )
+        }
+      }
+      const repeated = [...eventsByTitle]
+        .filter(([, events]) => events.size > 1)
+        .map(([title, events]) => [title, ...events])
+
+      expect(repeated).toStrictEqual([])
+    },
+  )
 
   it('opens every chronicle at the episode the character is filed at', () => {
     // The band must not be its own spoiler: a chronicle that began at the

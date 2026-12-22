@@ -9,6 +9,8 @@ import {
   DRESSROSA_THE_DIE,
   DRESSROSA_VIOLETS_MEMORIES,
   EGGHEAD_A_TOUCH_FROM_DEVON,
+  LAW_CARRIED_TO_THE_PALACE,
+  LAW_THROWN_OUT_OF_THE_PALACE,
   NAMI_GONE_AGAIN,
   NAMI_IN_SANJIS_ARMS,
   NAMI_TAKEN_BY_ABSALOM,
@@ -1402,6 +1404,8 @@ export const CHRONICLE_SOURCES = {
     },
     599: DRESSROSA_PH_CAGE,
     603: PUNK_HAZARD_OUT_OF_THE_CAGE,
+    662: LAW_CARRIED_TO_THE_PALACE,
+    680: LAW_THROWN_OUT_OF_THE_PALACE,
     706: CHEST_SMILE_SOURCE,
     708: {
       source: 'https://onepiece.fandom.com/wiki/Episode_708',
@@ -7634,9 +7638,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_272',
       note: 'Chapters 379, 382 and 386 with episodes 267–272: Aokiji and the Buster Call, the punch, the deal and its technicality, the emergency call off the hook, Blueno on the roof. Franky’s bite over Tom (379/267) is told once, in Tom’s “A bite for Tom”. The “five casualties” mistake (378) and Robin calling him a coward (chapter 382 only) are left out. https://onepiece.fandom.com/wiki/Chapter_386',
     },
-    '284:399': {
+    '284:400': {
       source: 'https://onepiece.fandom.com/wiki/Episode_284',
-      note: 'Chapters 389–399 and episodes 274–284: the panic, Robin wants to die, the Buster Call threat, the 170 nations, the burned flag, “wants to live”, Franky’s blueprints burned, the push. https://onepiece.fandom.com/wiki/Chapter_399',
+      note: 'Chapters 389–399 and episodes 274–284: the panic, Robin wants to die, the Buster Call threat, the 170 nations, the burned flag, “wants to live”, Franky’s blueprints burned, the push. Held at 400, the gate of Franky’s story of the same scene, whose Rocketman catch may run into 400. https://onepiece.fandom.com/wiki/Chapter_399',
     },
     '301:420': {
       source: 'https://onepiece.fandom.com/wiki/Episode_301',

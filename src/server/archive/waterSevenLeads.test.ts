@@ -142,7 +142,7 @@ const STORIES = [
     chapter: 360,
   },
   { owner: 'spandam', en: 'A deal betrayed', episode: 272, chapter: 386 },
-  { owner: 'spandam', en: 'The blueprints burn', episode: 284, chapter: 399 },
+  { owner: 'spandam', en: 'Over 170 nations', episode: 284, chapter: 400 },
   { owner: 'spandam', en: 'Robin’s slap', episode: 301, chapter: 420 },
   { owner: 'spandam', en: 'A broken back', episode: 311, chapter: 429 },
   { owner: 'spandam', en: 'In CP0', episode: 746, chapter: 801 },

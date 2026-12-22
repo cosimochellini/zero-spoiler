@@ -472,7 +472,7 @@ export const eggheadChronicles = {
       episode: 1151,
       chapter: 1118,
       value: {
-        title: { it: 'Una bambina', en: 'A child again' },
+        title: { it: 'Un buco nello scafo', en: 'A hole in the hull' },
         body: {
           it: 'La nave dei giganti sta virando per lasciare la costa nord-orientale quando Bluegrass le arriva addosso con la sua bestia marina meccanica e spara, aprendole un buco nello scafo. Un marine grida il suo nome. Ma la nave imbarca i suoi, e [[jewelry-bonney|Bonney]] trasforma lei e [[doll|Doll]] in due bambine. Ridotta così, Bluegrass non può che ammirare un potere del genere. Bonney avverte i marine che, se non riescono a prenderla, saranno loro a passare dei guai, e le navi aprono il fuoco mentre i giganti prendono il largo.',
           en: 'The giants’ ship is turning to leave the northeast coast when Bluegrass comes at it on her Sea Beast Weapon and fires, tearing a hole in its hull. A Marine shouts her name. But the ship takes its people aboard, and [[jewelry-bonney|Bonney]] turns Bluegrass and [[doll|Doll]] into two small children. Shrunk like that, Bluegrass can only marvel at the power. Bonney warns the Marines that they will be in trouble if they fail to catch her, and the ships open fire as the giants put out to sea.',

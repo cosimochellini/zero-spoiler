@@ -1785,10 +1785,7 @@ export const wholeCakeChronicles = {
       episode: 812,
       chapter: 855,
       value: {
-        title: {
-          it: 'La biblioteca dei prigionieri',
-          en: 'The Prisoner Library',
-        },
+        title: { it: 'La chiamata di Big Mom', en: 'A call from Big Mom' },
         body: {
           it: 'Mont d’Or rinchiude [[monkey-d-luffy|Rufy]] e [[nami|Nami]] dentro un libro nella biblioteca dei prigionieri, dove i Pirati di Big Mom tengono in mostra i loro prigionieri. Quando [[charlotte-linlin|Big Mom]] vuole parlare con loro, gira la pagina che li contiene perché lei possa farlo attraverso un lumacofono.',
           en: 'Mont-d’Or locks [[monkey-d-luffy|Luffy]] and [[nami|Nami]] inside a book in the Prisoner Library, where the captives of the Big Mom Pirates are kept on display. When [[charlotte-linlin|Big Mom]] wants to speak to them, he turns to the page that holds them so that she can talk to them through a Den Den Mushi.',
@@ -2402,7 +2399,10 @@ export const wholeCakeChronicles = {
       episode: 1117,
       chapter: 1083,
       value: {
-        title: { it: 'Contro un ammiraglio', en: 'Against an admiral' },
+        title: {
+          it: 'Lo scontro a Mary Geoise',
+          en: 'The fight in Mary Geoise',
+        },
         body: {
           it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, due ammiragli scendono in campo contro di loro. Morley se la vede con [[ryokugyu|Ryokugyu]], mentre [[karasu|Karasu]] combatte con [[issho|Fujitora]]. Si combatte nella dimora dei Nobili Mondiali, e Ryokugyu deve trattenersi per non ferirne nessuno. Intanto [[sabo|Sabo]] è nel castello di Pangea, a caccia delle chiavi dei collari degli schiavi.',
           en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, two admirals come against them. Morley takes on [[ryokugyu|Ryokugyu]], while [[karasu|Karasu]] fights [[issho|Fujitora]]. They are fighting in the home of the World Nobles, and Ryokugyu has to hold back so as not to hurt any of them. Meanwhile [[sabo|Sabo]] is inside Pangaea Castle, after the keys to the slaves’ collars.',
