@@ -324,7 +324,7 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Fuori dalle catene', en: 'Out of the shackles' },
         body: {
-          it: 'La guerra esplode intorno al patibolo, ma [[monkey-d-luffy|Rufy]] arriva fino alle catene di Ace con la chiave presa da [[mr-3|Mr. 3]]. Le manette si aprono e i due fratelli sono finalmente liberi. Ace si mette accanto a Rufy e usa il fuoco per aprire loro una strada tra Marines e pirati. Per pochi minuti la missione impossibile è compiuta: devono soltanto lasciare Marineford insieme.',
+          it: 'La guerra esplode intorno al patibolo, ma [[monkey-d-luffy|Rufy]] arriva fino alle catene di Ace con la chiave presa da [[mr-3|Mr. Three]]. Le manette si aprono e i due fratelli sono finalmente liberi. Ace si mette accanto a Rufy e usa il fuoco per aprire loro una strada tra Marines e pirati. Per pochi minuti la missione impossibile è compiuta: devono soltanto lasciare Marineford insieme.',
           en: 'War erupts around the scaffold, but [[monkey-d-luffy|Luffy]] reaches Ace’s shackles with the key taken from [[mr-3|Mr. 3]]. The cuffs open and the two brothers are finally free. Ace stands beside Luffy and uses fire to open a path through Marines and pirates. For a few minutes the impossible mission is complete: they only need to leave Marineford together.',
         },
       },
