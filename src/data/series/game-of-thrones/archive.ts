@@ -26,15 +26,16 @@ import { sagas as seasons } from './sagas'
  * module files can debut in a season's first episode before the season's
  * own first record does, as three do in season 5's (#2065).
  */
-const sagas = seasons
-  .map((season, at) => {
-    const first = SERIES.seasons.find(({ number }) => number === at + 1)?.first
-    if (first === undefined) {
-      throw new Error(`${season.name.en} is no season of the show's table`)
-    }
-    return { ...season, headingEpisode: first }
-  })
-  .filter((season) => season.entries.length > 0)
+const sagas: (typeof seasons)[number][] = []
+for (const [at, season] of seasons.entries()) {
+  const first = SERIES.seasons.find(({ number }) => number === at + 1)?.first
+  if (first === undefined) {
+    throw new Error(`${season.name.en} is no season of the show's table`)
+  }
+  if (season.entries.length > 0) {
+    sagas.push({ ...season, headingEpisode: first })
+  }
+}
 
 /**
  * The drawings, less the heading drawing of a season with no record yet.
