@@ -6343,7 +6343,7 @@ export const CHRONICLE_SOURCES = {
   'jack': {
     '757:809': {
       source: 'https://onepiece.fandom.com/wiki/Episode_757',
-      note: 'Threshold entry. Chapter 808 and episode 757 (Chapter_808 and Episode_757: seventeen days earlier, the gate broken, the mammoth, the demand for the ninja, the trunk, the Pleasures driven back with electro, the offer to talk with the duke, the Gifters; episode 757 also has an earlier offer, not told). Filed at the record’s pair. Raizo (768/817) stays “a ninja”. “The Drought” and his rank are left out: his epithet and affiliation open at chapter 810.',
+      note: 'Threshold entry. Chapter 808 and episode 757 (Chapter_808 and Episode_757: seventeen days earlier, the gate broken, the mammoth, the demand for the ninja, the trunk, the Pleasures driven back with electro, the offer to talk with the duke, the Gifters; episode 757 also has an earlier offer, not told). Filed at the record’s pair. Raizo (768/817) stays “a ninja”. “The Drought” is left to his epithet, at this same pair; his rank is first told at 912/921.',
     },
     '760:810': {
       source: 'https://onepiece.fandom.com/wiki/Episode_760',
