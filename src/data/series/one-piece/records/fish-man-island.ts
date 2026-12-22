@@ -281,6 +281,16 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtEpisode: 531,
       revealedAtChapter: 618,
       name: { it: 'Shirahoshi', en: 'Shirahoshi' },
+      // The ancient weapon she is.
+      shortNames: {
+        add: [
+          {
+            episode: 569,
+            chapter: 649,
+            name: { it: 'Poseidon', en: 'Poseidon' },
+          },
+        ],
+      },
       summary: {
         it: 'La principessa sirena del Regno di Ryugu, alta quanto una torre e spaventata da tutto, chiusa nella stessa stanza da dieci anni.',
         en: 'The mermaid princess of the Ryugu Kingdom, as tall as a tower and frightened of everything, shut in one room for ten years.',

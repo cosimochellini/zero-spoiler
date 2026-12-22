@@ -411,6 +411,16 @@ export const waterSeven: OnePieceSaga = {
       // The Franky Family names itself to Zoro at 231, two episodes before Franky is met.
       nameSaidAt: 231,
       name: { it: 'Franky', en: 'Franky' },
+      // His real name.
+      shortNames: {
+        add: [
+          {
+            episode: 244,
+            chapter: 346,
+            name: { it: 'Cutty Flam', en: 'Cutty Flam' },
+          },
+        ],
+      },
       summary: {
         it: 'Il capo mascherato della Franky Family, una banda di smantellatori di navi di Water Seven, che se ne va con i duecento milioni che i suoi uomini hanno rubato a Usop.',
         en: 'The masked boss of the Franky Family, a gang of ship dismantlers in Water Seven, who walks off with the two hundred million his men stole from Usopp.',

@@ -1881,6 +1881,7 @@ export const season5: ThronesSaga = {
       revealedAtEpisode: 46,
       revealedAtChapter: 247,
       name: { it: 'Gerold Dayne', en: 'Gerold Dayne' },
+      shortNames: { add: ['Darkstar', 'Stella Nera'] },
       summary: {
         it: 'Un cavaliere di Casa Dayne di Alto Eremo detto Stella Nera, tra i compagni della principessa Arianne.',
         en: 'A knight of House Dayne of High Hermitage called Darkstar, one of Princess Arianne’s companions.',

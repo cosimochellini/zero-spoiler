@@ -258,6 +258,16 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 70,
       revealedAtChapter: 120,
       name: { it: 'Mr. Three', en: 'Mr. 3' },
+      // His real name.
+      shortNames: {
+        add: [
+          {
+            episode: 433,
+            chapter: 532,
+            name: { it: 'Galdino', en: 'Galdino' },
+          },
+        ],
+      },
       summary: {
         it: 'Un agente con i capelli a forma di tre che sorseggia Earl Grey, si lamenta di annoiarsi e legge negli ordini del capo che Mr. Five è stato sconfitto.',
         en: 'An agent with hair shaped like a three who sips Earl Grey, complains that he is bored, and reads in the boss’s orders that Mr. 5 has been beaten.',
@@ -342,6 +352,16 @@ export const alabasta: OnePieceSaga = {
       revealedAtEpisode: 78,
       revealedAtChapter: 133,
       name: { it: 'Mr. Two Bon Kure', en: 'Bon Clay' },
+      // His real name.
+      shortNames: {
+        add: [
+          {
+            episode: 433,
+            chapter: 532,
+            name: { it: 'Bentham', en: 'Bentham' },
+          },
+        ],
+      },
       summary: {
         it: 'Un ballerino con il cappotto da cigno e le scarpe a punta, mandato a Little Garden a occuparsi di Mr. Three.',
         en: 'A dancer in a swan coat and pointed shoes, sent to Little Garden to deal with Mr. 3.',

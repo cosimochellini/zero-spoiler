@@ -283,7 +283,7 @@ const MOVED: Moved[] = [
     1104,
     1072,
     'Cipher Pol 0',
-    'Cipher Pol 0, defector, a clone of Miss Buckingham Stussy',
+    'Cipher Pol 0, defector, a clone made by MADS',
   ],
   [
     'sheepshead',

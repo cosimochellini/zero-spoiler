@@ -224,6 +224,13 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 392,
       revealedAtChapter: 498,
       name: { it: 'Killer', en: 'Killer' },
+      // The killer he is made into in Wano, spoken of from 918/926: that he is
+      // Killer is told at 942/944.
+      shortNames: {
+        add: [
+          { episode: 942, chapter: 944, name: { it: 'Kamazo', en: 'Kamazo' } },
+        ],
+      },
       summary: {
         it: 'Un combattente dei Pirati di Kidd, con un casco che gli copre tutta la testa e due lame lunghe e ricurve fissate ai guanti.',
         en: 'A combatant of the Kid Pirates, a helmet covering his whole head and a long curved blade fixed to each of his gauntlets.',
@@ -396,6 +403,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 412,
       revealedAtChapter: 522,
       name: { it: 'Nyon', en: 'Nyon' },
+      // Her real name. Hancock says it of her at 411/517, before the record.
+      shortNames: { add: ['Gloriosa'] },
       summary: {
         it: 'L’anziana dell’isola delle donne, piccola e curva, che legge i giornali del mondo e discute con l’imperatrice senza abbassare gli occhi.',
         en: 'The elder of the island of women, small and bent, who reads the world’s newspapers and argues with the empress without lowering her eyes.',
@@ -700,6 +709,16 @@ export const summitWar: OnePieceSaga = {
       revealedAtEpisode: 497,
       revealedAtChapter: 585,
       name: { it: 'Sabo', en: 'Sabo' },
+      // What the world calls him after the Levely.
+      shortNames: {
+        add: [
+          {
+            episode: 1081,
+            chapter: 1054,
+            name: { it: 'Imperatore delle Fiamme', en: 'Flame Emperor' },
+          },
+        ],
+      },
       summary: {
         it: 'Un bambino in cilindro e occhialoni che vive fra i rottami della città, fratello giurato di Rufy e Ace davanti a tre tazze di sakè.',
         en: 'A boy in a top hat and goggles who lives among the town’s scrap, sworn brother to Luffy and Ace over three cups of sake.',
