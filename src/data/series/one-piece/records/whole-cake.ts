@@ -906,10 +906,26 @@ export const wholeCake: OnePieceSaga = {
     'jack': {
       relationships: wholeCakeRelationships.jack,
       chronicle: wholeCakeChronicles.jack,
-      role: {
-        it: 'All-Star dei Pirati delle Cento Bestie',
-        en: 'Beasts Pirates All-Star',
-      },
+      // Chapter 808 (p. 4), episode 757: Kaido's right-hand man, one of three.
+      // The rank of All-Star is first told at chapter 921 (p. 13), episode 912.
+      role: [
+        {
+          episode: 757,
+          chapter: 809,
+          value: {
+            it: 'Braccio destro di Kaido',
+            en: 'Kaido’s right-hand man',
+          },
+        },
+        {
+          episode: 912,
+          chapter: 921,
+          value: {
+            it: 'All-Star dei Pirati delle Cento Bestie',
+            en: 'Beasts Pirates All-Star',
+          },
+        },
+      ],
       log: {
         it: 'Lui e i suoi uomini sfondano il cancello del ducato dei mink e pretendono la consegna di un ninja di Wano. I mink rispondono che non lo conoscono. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. Quando i mink gli propongono di parlare con il duca, rifiuta e ordina un altro assalto.',
         en: 'He and his men break through the gate of the mink dukedom and demand that a ninja from Wano be handed over. The minks answer that they do not know him. Jack knocks buildings down with his trunk and sends his soldiers in. When the minks suggest that he talk to the duke, he refuses and orders another attack.',
@@ -918,6 +934,16 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 757,
+          chapter: 809,
+          factions: ['beasts-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, uno dei tre bracci destri di Kaido',
+            en: 'Beasts Pirates, one of Kaido’s three right-hand men',
+          },
+        },
+        {
+          episode: 912,
+          chapter: 921,
           factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, All-Star',
@@ -926,7 +952,12 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 757, value: { it: 'la Siccità', en: 'the Drought' } },
+        // Chapter 808 (p. 4), a chapter before his record opens.
+        {
+          episode: 757,
+          chapter: 809,
+          value: { it: 'la Siccità', en: 'the Drought' },
+        },
       ],
       devilFruit: [
         {
@@ -1557,7 +1588,13 @@ export const wholeCake: OnePieceSaga = {
         it: 'È il figlio maggiore della famiglia Vinsmoke e torna nel Regno di Germa con Niji dopo aver chiuso la guerra sull’isola di Broc Coli, mentre i soldati li salutano per nome. Il padre li ringrazia per il lavoro fatto, e quando Niji si lamenta che Sanji non è venuto ad accoglierli lo ferma con una parola.',
         en: 'He is the eldest son of the Vinsmoke family and comes back to the Germa Kingdom with Niji after ending the war on Broc Coli Island, while the soldiers greet them by name. Their father thanks them for their work, and when Niji complains that Sanji has not come out to greet them he stops him with a word.',
       },
-      status: [{ episode: 800, value: 'alive' }],
+      status: [
+        { episode: 800, value: 'alive' },
+        // Bound to the table by Perospero’s candy and freed by Sanji, at the
+        // pairs of Judge and Reiju (#2294).
+        { episode: 834, chapter: 864, value: 'captured' },
+        { episode: 835, chapter: 865, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 800,
@@ -1576,7 +1613,13 @@ export const wholeCake: OnePieceSaga = {
         it: 'È il secondo figlio della famiglia Vinsmoke e torna nel Regno di Germa con Ichiji dopo aver chiuso la guerra sull’isola di Broc Coli. A colazione racconta a Sanji che i fratelli si chiedevano dove e come sarebbe morto nel modo più buffo. Poi lascia il piatto perché la salsa gli fa schifo, e quando Sanji gli dice di mangiare fa chiamare la capocuoca Cosette per prendersela con lei.',
         en: 'He is the second son of the Vinsmoke family and comes back to the Germa Kingdom with Ichiji after ending the war on Broc Coli Island. At breakfast he tells Sanji that the brothers used to wonder where and how he would die in the funniest way. Then he leaves his plate because the sauce disgusts him, and when Sanji tells him to eat it he calls for the head chef, Cosette, to take it out on her.',
       },
-      status: [{ episode: 800, value: 'alive' }],
+      status: [
+        { episode: 800, value: 'alive' },
+        // Bound to the table by Perospero’s candy and freed by Sanji, at the
+        // pairs of Judge and Reiju (#2294).
+        { episode: 834, chapter: 864, value: 'captured' },
+        { episode: 835, chapter: 865, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 800,
@@ -1603,7 +1646,13 @@ export const wholeCake: OnePieceSaga = {
       },
       // Named and captioned at 784; Germa as a kingdom of the North Blue is
       // 785. Chapter 826 tells both episodes.
-      status: [{ episode: 784, value: 'alive' }],
+      status: [
+        { episode: 784, value: 'alive' },
+        // Bound to the table by Perospero’s candy and freed by Sanji, at the
+        // pairs of Judge and Reiju (#2294).
+        { episode: 834, chapter: 864, value: 'captured' },
+        { episode: 835, chapter: 865, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 784,

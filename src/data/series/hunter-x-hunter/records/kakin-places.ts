@@ -53,10 +53,7 @@ export const KAKIN_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
     form: 'vessel',
     // ponytail: no sea region yet; it sails from Kakin's harbour.
     region: 'mainland',
-    landmark: {
-      it: 'Duecentomila passeggeri a bordo',
-      en: 'Two hundred thousand passengers on board',
-    },
+    landmark: { it: 'La nave a forma di balena', en: 'The whale-shaped ship' },
     log: {
       it: 'Cakin la presenta in televisione. I civili vincono un posto a bordo con un sorteggio, una possibilità su 1.300.',
       en: 'Kakin presents it on television. Civilians win a seat on board by lottery, at odds of one in 1,300.',

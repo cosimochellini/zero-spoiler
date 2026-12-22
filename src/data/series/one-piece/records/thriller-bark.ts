@@ -330,6 +330,12 @@ export const thrillerBark: OnePieceSaga = {
       },
       status: [
         { episode: 339, value: 'alive' },
+        // Episode 820 adapts chapter 853: Big Mom beats him in the Room of
+        // Treasure and keeps hold of him (#2294).
+        { episode: 820, chapter: 853, value: 'captured' },
+        // Episode 823 adapts chapter 855: Nami and Jinbe get him out from
+        // under her while she sleeps.
+        { episode: 823, chapter: 855, value: 'alive' },
         // Episode 1177 adapts chapter 1147, where he is bound in Gunko's
         // arrows when she asks him to write music for her forever (#1554).
         // She loosens them herself in chapter 1173, past the last aired episode.
