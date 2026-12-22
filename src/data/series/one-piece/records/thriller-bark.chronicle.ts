@@ -158,8 +158,8 @@ export const thrillerBarkChronicles = {
       value: {
         title: { it: 'Una copia nel cranio', en: 'A copy in his skull' },
         body: {
-          it: 'Brook era entrato nella stanza del Road Poneglyph per copiarne il testo per [[monkey-d-luffy|Rufy]], e [[charlotte-linlin|Big Mom]] lo aveva perquisito senza trovare nulla. Quando la ciurma si ricompone, Brook tira fuori dal cranio i fogli che nessuno aveva trovato. Per una volta, il musicista ha battuto un’Imperatrice in casa sua.',
-          en: 'Brook entered the Road Poneglyph room to copy its text for [[monkey-d-luffy|Luffy]], and [[charlotte-linlin|Big Mom]] searched him and found nothing. When the crew comes back together, Brook pulls out of his skull the rubbings nobody had found. For once, the musician has beaten an Emperor in her own house.',
+          it: 'Brook era entrato nella stanza del Road Poneglyph per copiarne il testo per [[monkey-d-luffy|Rufy]], e [[charlotte-linlin|Big Mom]] lo aveva perquisito senza trovare nulla. Di nuovo nel Mirro-World, Brook tira fuori dal cranio i fogli che nessuno aveva trovato. Per una volta, il musicista ha battuto un’Imperatrice in casa sua.',
+          en: 'Brook entered the Road Poneglyph room to copy its text for [[monkey-d-luffy|Luffy]], and [[charlotte-linlin|Big Mom]] searched him and found nothing. Back in the Mirro-World, Brook pulls out of his skull the rubbings nobody had found. For once, the musician has beaten an Emperor in her own house.',
         },
       },
     },

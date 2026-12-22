@@ -1769,8 +1769,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'I ricordi di Violet', en: 'Violet’s memories' },
         body: {
-          it: 'Le parole di Sanji fanno arrabbiare gli uomini di [[donquixote-doflamingo|Do Flamingo]], che decidono di ucciderlo. A fermarli è [[viola|Violet]]: li mette al tappeto lei stessa, e lo ringrazia per aver creduto in una nemica. Sanji la invita a scappare con lui sulla nave della ciurma. Lei gli risponde che sono caduti in una trappola, e con il suo potere gli lascia vedere i suoi ricordi di quella mattina.',
-          en: 'Sanji’s words anger [[donquixote-doflamingo|Doflamingo]]’s men, and they decide to kill him. It is [[viola|Violet]] who stops them: she takes them down herself, and thanks him for believing in an enemy. Sanji invites her to escape with him on his crew’s ship. She answers that they have fallen into a trap, and with her power she lets him see her memories of that morning.',
+          it: 'Le parole di Sanji fanno arrabbiare gli uomini di [[donquixote-doflamingo|Do Flamingo]], che decidono di ucciderlo. A fermarli è [[viola|Violet]]: li mette al tappeto lei stessa, e lo ringrazia per aver creduto in una nemica. Gli dice che sono caduti in una trappola, e con il suo potere gli lascia vedere i suoi ricordi di quella mattina.',
+          en: 'Sanji’s words anger [[donquixote-doflamingo|Doflamingo]]’s men, and they decide to kill him. It is [[viola|Violet]] who stops them: she takes them down herself, and thanks him for believing in an enemy. She tells him that they have fallen into a trap, and with her power she lets him see her memories of that morning.',
         },
       },
     },

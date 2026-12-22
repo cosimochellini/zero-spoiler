@@ -128,7 +128,7 @@ export const DRESSROSA_THE_ASSASSIN = {
 
 export const DRESSROSA_VIOLETS_MEMORIES = {
   source: 'https://onepiece.fandom.com/wiki/Episode_641',
-  note: 'Chapter 712 and episode 641 (Chapter_712, Episode_641): the men decide to kill Sanji, Violet defeats them, thanks him, he invites her aboard, she speaks of the trap and shows him her memories. What the memories show is episode 642 and stays out. Alive step at the same pair (#2294).',
+  note: 'Chapter 712 and episode 641 (Chapter_712, Episode_641): the men decide to kill Sanji, Violet defeats them, thanks him, she speaks of the trap and shows him her memories. What the memories show is episode 642 and stays out, and so does his invitation aboard: only the episode page has it. Alive step at the same pair (#2294).',
 }
 
 export const BROOK_RUBBINGS = {
