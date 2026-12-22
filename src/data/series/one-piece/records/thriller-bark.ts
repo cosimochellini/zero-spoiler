@@ -98,8 +98,6 @@ export const thrillerBark: OnePieceSaga = {
       // Named at 343, by the old man in the forest and in the title.
       nameSaidAt: 343,
       name: { it: 'Gekko Moria', en: 'Gecko Moria' },
-      // The Gecko Islands, Usopp’s home.
-      shortNames: { drop: ['Gecko'] },
       summary: {
         it: 'Il padrone di Thriller Bark, un gigante pallido con due corna e una fila di punti di sutura lungo il viso, che stacca le ombre alle persone con un paio di forbici e le mette dentro i morti.',
         en: 'The master of Thriller Bark, a pale giant with two horns and a row of stitches down his face, who cuts people’s shadows off with a pair of scissors and puts them into the dead.',
