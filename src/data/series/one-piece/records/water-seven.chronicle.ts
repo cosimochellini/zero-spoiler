@@ -92,6 +92,19 @@ const TOGETHER_AGAIN: Dated<Story> = {
   },
 }
 
+/** Freed from their cuffs at Egghead: Lucci's and Kaku's. */
+const A_TRUCE_IN_CUFFS: Dated<Story> = {
+  episode: 1109,
+  chapter: 1076,
+  value: {
+    title: { it: 'Una tregua in manette', en: 'A truce in cuffs' },
+    body: {
+      it: 'Lucci e Kaku dormono in manette di agalmatolite nella sala di controllo del laboratorio, sorvegliati da [[roronoa-zoro|Zoro]] e [[monkey-d-luffy|Rufy]]. Quando [[s-bear|S-Bear]] e [[s-hawk|S-Hawk]] irrompono e sparano su di loro, Zoro li protegge, e [[shaka|Shaka]] capisce che uno dei Vegapunk vuole morti tutti quanti. I due agenti si svegliano e propongono una tregua, e Kaku promette che, finita la lotta, si lasceranno ammanettare di nuovo senza opporsi. Quando Lucci rivela a Shaka che la missione è uccidere tutti i Vegapunk, Kaku glielo rimprovera. Shaka consegna lo stesso le chiavi a Rufy. Liberi, Lucci colpisce S-Bear insieme a Rufy e Kaku colpisce S-Hawk insieme a Zoro.',
+      en: 'Lucci and Kaku lie asleep in seastone cuffs in the laboratory’s control room, guarded by [[roronoa-zoro|Zoro]] and [[monkey-d-luffy|Luffy]]. When [[s-bear|S-Bear]] and [[s-hawk|S-Hawk]] burst in and open fire on the two of them, Zoro shields them, and [[shaka|Shaka]] realises that one of the Vegapunks wants them all dead. The two agents wake up and propose a truce, and Kaku promises that once it is over they will let themselves be cuffed again without a fight. When Lucci tells Shaka that the mission is to kill every Vegapunk, Kaku scolds him for it. Shaka hands Luffy the keys anyway. Freed, Lucci strikes S-Bear together with Luffy, and Kaku strikes S-Hawk together with Zoro.',
+    },
+  },
+}
+
 /** Vivi held prisoner at the Reverie: Kalifa's, Blueno's, Jabra's, Kumadori's and Fukurou's. */
 const THE_PRINCESS_UNDER_GUARD: Dated<Story> = {
   episode: 1119,
@@ -568,6 +581,18 @@ export const waterSevenChronicles = {
         },
       },
     },
+    {
+      episode: 1105,
+      chapter: 1073,
+      value: {
+        title: { it: 'Addormentato', en: 'Put to sleep' },
+        body: {
+          it: 'Al laboratorio di Egghead [[stussy|Stussy]] ha appena addormentato [[kaku|Kaku]]: è la spia di [[vegapunk|Vegapunk]] nel CP0. Lucci la attacca subito. Lei schiva, gli toglie i poteri con un rossetto che contiene agalmatolite e lo morde: si addormenta anche lui. Quando [[edison|Edison]] ferma i Seraphim che Lucci aveva mandato contro il laboratorio, Stussy chiude i due agenti in manette di agalmatolite.',
+          en: 'At Egghead’s laboratory [[stussy|Stussy]] has just put [[kaku|Kaku]] to sleep: she is [[vegapunk|Vegapunk]]’s spy in CP0. Lucci attacks her at once. She dodges, uses a lipstick with seastone in it to take away his powers, and bites him; he falls asleep too. Once [[edison|Edison]] has stopped the Seraphim that Lucci sent against the laboratory, Stussy locks the two agents in seastone cuffs.',
+        },
+      },
+    },
+    A_TRUCE_IN_CUFFS,
     {
       episode: 1145,
       value: {
@@ -1256,13 +1281,16 @@ export const waterSevenChronicles = {
   ],
   'kokoro': [
     {
-      episode: 230,
-      chapter: 327,
+      episode: 229,
+      chapter: 323,
       value: {
-        title: { it: 'Una lettera per Iceburg', en: 'A letter for Iceburg' },
+        title: {
+          it: 'Una lettera di raccomandazione',
+          en: 'A letter of recommendation',
+        },
         body: {
-          it: 'Dopo che la Going Merry ha appena evitato un treno del mare, i Cappello di Paglia conoscono Kokoro, con la nipotina [[chimney|Chimney]] e il coniglio Gonbe. Kokoro spiega loro che il Log Pose li porta a Water Seven, la città dei migliori carpentieri navali del mondo, e gli dà una mappa per arrivarci e una lettera di raccomandazione per [[iceburg|Iceburg]].',
-          en: 'Just after the Going Merry narrowly escapes a Sea Train, the Straw Hats meet Kokoro, with her granddaughter [[chimney|Chimney]] and the rabbit Gonbe. Kokoro explains that their Log Pose is taking them to Water Seven, the city of the world’s best shipwrights, and gives them a map to get there and a letter of recommendation for [[iceburg|Iceburg]].',
+          it: 'Dopo che la Going Merry ha appena evitato un treno del mare, i Cappello di Paglia conoscono Kokoro, con la nipotina [[chimney|Chimney]] e il coniglio Gonbe. Kokoro spiega loro che il Log Pose li porta a Water Seven, la città dei migliori carpentieri navali del mondo, e gli dà una mappa per arrivarci e una lettera di raccomandazione.',
+          en: 'Just after the Going Merry narrowly escapes a Sea Train, the Straw Hats meet Kokoro, with her granddaughter [[chimney|Chimney]] and the rabbit Gonbe. Kokoro explains that their Log Pose is taking them to Water Seven, the city of the world’s best shipwrights, and gives them a map to get there and a letter of recommendation.',
         },
       },
     },
@@ -1532,17 +1560,7 @@ export const waterSevenChronicles = {
         },
       },
     },
-    {
-      episode: 1109,
-      chapter: 1076,
-      value: {
-        title: { it: 'Una tregua in manette', en: 'A truce in cuffs' },
-        body: {
-          it: 'Kaku si risveglia con le manette di agalmatolite nella sala di controllo del laboratorio, sorvegliato da [[roronoa-zoro|Zoro]] e [[monkey-d-luffy|Rufy]]. Quando S-Bear e [[s-hawk|S-Hawk]] irrompono e sparano su di lui e su [[rob-lucci|Lucci]], Zoro li protegge, e [[shaka|Shaka]] capisce che uno dei Vegapunk vuole morti tutti quanti. Kaku e Lucci propongono una tregua, e Kaku promette che, finita la lotta, si lasceranno ammanettare di nuovo senza opporsi. Quando Lucci rivela a Shaka che la missione è uccidere tutti i Vegapunk, Kaku glielo rimprovera. Shaka consegna lo stesso le chiavi a Rufy. Libero, Kaku colpisce S-Hawk insieme a Zoro.',
-          en: 'Kaku wakes up in seastone cuffs in the laboratory’s control room, guarded by [[roronoa-zoro|Zoro]] and [[monkey-d-luffy|Luffy]]. When S-Bear and [[s-hawk|S-Hawk]] burst in and open fire on him and [[rob-lucci|Lucci]], Zoro shields them, and [[shaka|Shaka]] realises that one of the Vegapunks wants them all dead. Kaku and Lucci propose a truce, and Kaku promises that once it is over they will let themselves be cuffed again without a fight. When Lucci tells Shaka that the mission is to kill every Vegapunk, Kaku scolds him for it. Shaka hands Luffy the keys anyway. Freed, Kaku strikes S-Hawk together with Zoro.',
-        },
-      },
-    },
+    A_TRUCE_IN_CUFFS,
     {
       episode: 1125,
       chapter: 1091,
