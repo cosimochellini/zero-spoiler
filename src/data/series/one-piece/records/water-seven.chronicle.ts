@@ -563,11 +563,12 @@ export const waterSevenChronicles = {
     },
     {
       episode: 1101,
+      chapter: 1070,
       value: {
         title: { it: 'Il leopardo risvegliato', en: 'The awakened leopard' },
         body: {
-          it: 'Mandato con il CP0 a uccidere [[vegapunk|Vegapunk]], Lucci si vede negare l’ingresso a Egghead, abbandona la nave e fa trasportare i suoi uomini dal potere di [[s-bear|S-Bear]]. [[atlas|Atlas]] lo attacca e lui la abbatte con un solo Rokuogan in faccia. Poi gli compare davanti [[monkey-d-luffy|Rufy]]. [[sakazuki|Sakazuki]] gli ha ordinato di aspettare [[borsalino|Kizaru]], [[kaku|Kaku]] e [[stussy|Stussy]] lo sconsigliano, ma Lucci combatte lo stesso, e lo fa nella sua forma risvegliata. Rufy lo mette al tappeto. Lucci però si rialza, finisce [[sentomaru|Sentomaru]] e prende il comando dei Seraphim, mentre i Cappello di Paglia si chiudono nel Labophase.',
-          en: 'Sent with CP0 to kill [[vegapunk|Vegapunk]], Lucci is refused entry to Egghead, abandons his ship and has his men carried inland by [[s-bear|S-Bear]]’s power. [[atlas|Atlas]] attacks him and he drops her with a single Rokuogan to the face. Then [[monkey-d-luffy|Luffy]] appears in front of him. [[sakazuki|Sakazuki]] has ordered him to wait for [[borsalino|Kizaru]], [[kaku|Kaku]] and [[stussy|Stussy]] advise against it, but Lucci fights anyway, and does it in his awakened form. Luffy knocks him down. Lucci gets back up, though, finishes off [[sentomaru|Sentomaru]] and takes command of the Seraphim, while the Straw Hats shut themselves inside the Labophase.',
+          it: 'Mandato con il CP0 a uccidere [[vegapunk|Vegapunk]], Lucci si vede negare l’ingresso a Egghead, abbandona la nave e fa trasportare i suoi uomini dal potere di [[s-bear|S-Bear]]. [[atlas|Atlas]] lo attacca e lui la abbatte con un solo Rokuogan in faccia. Poi gli compare davanti [[monkey-d-luffy|Rufy]]. [[sakazuki|Sakazuki]] gli ha ordinato di aspettare [[borsalino|Kizaru]], [[kaku|Kaku]] e [[stussy|Stussy]] lo sconsigliano, ma Lucci combatte lo stesso, e lo fa nella sua forma risvegliata. Rufy lo mette al tappeto. Lucci però si rialza. [[sentomaru|Sentomaru]], che lui ha ferito, perde i sensi, e il comando dei Seraphim passa al CP0, mentre i Cappello di Paglia si chiudono nel Labophase.',
+          en: 'Sent with CP0 to kill [[vegapunk|Vegapunk]], Lucci is refused entry to Egghead, abandons his ship and has his men carried inland by [[s-bear|S-Bear]]’s power. [[atlas|Atlas]] attacks him and he drops her with a single Rokuogan to the face. Then [[monkey-d-luffy|Luffy]] appears in front of him. [[sakazuki|Sakazuki]] has ordered him to wait for [[borsalino|Kizaru]], [[kaku|Kaku]] and [[stussy|Stussy]] advise against it, but Lucci fights anyway, and does it in his awakened form. Luffy knocks him down. Lucci gets back up, though. [[sentomaru|Sentomaru]], whom he has wounded, passes out, and command of the Seraphim goes to CP0, while the Straw Hats shut themselves inside the Labophase.',
         },
       },
     },
@@ -1602,7 +1603,7 @@ export const waterSevenChronicles = {
     TOGETHER_AGAIN,
     {
       episode: 296,
-      chapter: 431,
+      chapter: 412,
       value: {
         title: { it: 'Bolle di sapone', en: 'Soap bubbles' },
         body: {

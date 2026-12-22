@@ -210,7 +210,7 @@ const YOKOTANI_BOOK: Stroke[] = [
  * One of the puppets LSDF conjures, a plain figure with no face, both hands
  * out to seize the intruder.
  */
-export const LSDF_PUPPET: Stroke[] = [
+const LSDF_PUPPET: Stroke[] = [
   { d: circle(36, 34, 10) },
   { d: 'M26 48 Q36 44 46 48 L48 88 Q36 92 24 88 Z' },
   { d: 'M46 54 L60 48 M46 64 L62 62 M28 90 L22 120 M44 90 L50 120' },
@@ -242,7 +242,7 @@ export const FLOOR: Stroke[] = [
 ]
 
 /** The can and the displaced blade, chapter 399. */
-export const SWEET_HOME: Stroke[] = [
+const SWEET_HOME: Stroke[] = [
   { d: `M56 30 V86 Q56 92 70 92 Q84 92 84 86 V30 ${ellipse(70, 30, 14, 4)}` },
   { d: 'M66 24 H74 M70 54 L76 40 L80 58 Z', role: 'soft' },
   { d: 'M96 70 L130 58 L134 66 L102 80 Z M100 66 L104 82' },

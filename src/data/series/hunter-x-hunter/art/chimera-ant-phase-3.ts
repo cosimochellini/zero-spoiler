@@ -63,7 +63,7 @@ const WELFIN_HAIR: Stroke[] = [
  * Missileman on his back: the launcher, its shrunken head drawn as a knob,
  * and its four limbs, each holding a missile, the tips in tint.
  */
-export const WELFIN_MISSILEMAN: Stroke[] = [
+const WELFIN_MISSILEMAN: Stroke[] = [
   { d: `${ellipse(80, 130, 15, 19)} ${circle(80, 106, 5)}` },
   { d: 'M68 124 Q80 129 92 124 M69 140 Q80 145 91 140', role: 'soft' },
   {
@@ -162,7 +162,7 @@ const MELEORON_SHADOW = shadow(84, 180, 32)
  * the half still seen in tint: his Perfect Plan stage and the ability's
  * drawing keep it.
  */
-export const MELEORON_FADING: Stroke[] = [
+const MELEORON_FADING: Stroke[] = [
   ...MELEORON_BRANCH,
   { d: MELEORON_TAIL, role: 'accent' },
   {
@@ -176,7 +176,7 @@ export const MELEORON_FADING: Stroke[] = [
  * muzzle, sight, trigger guard and stock, the stock's far side hatched.
  * His first drawing and his disguise in Flutter's body both draw it.
  */
-export const IKALGO_RIFLE: Stroke[] = [
+const IKALGO_RIFLE: Stroke[] = [
   { d: 'M70.1 87.8 L124.9 46 M74.3 93.3 L129.1 51.5' },
   { d: 'M124.9 46 A1.6 3 -37.3 1 1 129.1 51.5 A1.6 3 -37.3 1 1 124.9 46' },
   { d: 'M114 54.4 L110.5 49.8 L114.1 47 L117.6 51.6', role: 'soft' },
@@ -209,7 +209,7 @@ const IKALGO_TENTACLE: Stroke[] = [
   },
 ]
 /** The bullet-shaped flea leaving the muzzle, with its motion lines. */
-export const IKALGO_FLEA: Stroke[] = [
+const IKALGO_FLEA: Stroke[] = [
   {
     d: 'M138 40.4 Q140 31.6 152.6 29.2 Q147 40.7 138 40.4 Z M143.8 40.3 L145.4 46.3 M148.3 36.8 L152.7 40.7',
     role: 'soft',
