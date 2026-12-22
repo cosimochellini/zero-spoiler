@@ -667,6 +667,20 @@ const ROLES: { changes: Change[]; id: string }[] = [
     ],
   },
   {
+    id: 'jack',
+    changes: [
+      {
+        episode: 912,
+        chapter: 921,
+        from: role('Braccio destro di Kaido', 'Kaido’s right-hand man'),
+        to: role(
+          'All-Star dei Pirati delle Cento Bestie',
+          'Beasts Pirates All-Star',
+        ),
+      },
+    ],
+  },
+  {
     id: 'emporio-ivankov',
     changes: [
       {

@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest'
 
-import { recordIn, stageMissedAt } from '~/test/gates'
+import type { Bookmark } from '~/lib/progress/episode'
+import { drawingsFor } from '~/server/archive/pages.server'
+import { readerFor } from '~/server/archive/reader.server'
+import { recordIn, sidesOf } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 const { archive } = loadedSeries('one-piece')
@@ -62,7 +65,7 @@ const FACTS = [
     field: 'origin',
     shows: 'Kamabakka Kingdom',
     episode: 439,
-    chapter: 538,
+    chapter: 537,
   },
   {
     owner: 'emporio-ivankov',
@@ -76,14 +79,14 @@ const FACTS = [
     field: 'relationships',
     shows: 'Prisoner who seeks his help',
     episode: 439,
-    chapter: 538,
+    chapter: 537,
   },
   {
     owner: 'emporio-ivankov',
     field: 'relationships',
     shows: 'Patient he treats',
     episode: 439,
-    chapter: 538,
+    chapter: 537,
   },
   {
     owner: 'emporio-ivankov',
@@ -171,13 +174,36 @@ describe('the Summit War facts', () => {
   })
 })
 
+/** Ivankov's drawing at a bookmark, as text to look a stroke up in. */
+function ivankovAt(bookmark: Bookmark): string {
+  const reader = readerFor(archive, bookmark, 'en')
+
+  return JSON.stringify(drawingsFor(['emporio-ivankov'], reader))
+}
+
 describe('the drawings of Ivankov', () => {
   it.each([
-    { shows: 'the needle', episode: 439, chapter: 538 },
-    { shows: 'the pennant', episode: 441, chapter: 539 },
-  ])('show $shows at $episode/$chapter', ({ episode, chapter }) => {
-    expect(
-      stageMissedAt(archive, 'emporio-ivankov', { episode, chapter }),
-    ).toStrictEqual([])
+    {
+      shows: 'the needle',
+      stroke: 'M131 90 V62 h8 V90 M135 62 V38 M131 82 h4 M131 74 h4 M131 66 h4',
+      episode: 439,
+      chapter: 537,
+    },
+    {
+      shows: 'the pennant',
+      stroke: 'M22 28 L54 38 L22 48',
+      episode: 441,
+      chapter: 539,
+    },
+  ])('show $shows from $episode/$chapter', ({ stroke, ...pin }) => {
+    const shown = sidesOf(pin, archive.series).map(({ before, reached }) => [
+      ivankovAt(before).includes(stroke),
+      ivankovAt(reached).includes(stroke),
+    ])
+
+    expect(shown).toStrictEqual([
+      [false, true],
+      [false, true],
+    ])
   })
 })

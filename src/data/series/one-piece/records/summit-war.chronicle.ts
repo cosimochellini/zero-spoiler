@@ -990,7 +990,7 @@ export const summitWarChronicles = {
   'emporio-ivankov': [
     {
       episode: 438,
-      chapter: 538,
+      chapter: 537,
       value: {
         title: {
           it: 'Benvenuti a Newkama Land',

@@ -457,7 +457,7 @@ export const summitWar: OnePieceSaga = {
       id: 'emporio-ivankov',
       kind: 'character',
       revealedAtEpisode: 438,
-      revealedAtChapter: 538,
+      revealedAtChapter: 537,
       name: { it: 'Emporio Ivankov', en: 'Emporio Ivankov' },
       summary: {
         it: 'Un sovrano con una gran testa di capelli viola: regna su un livello nascosto della prigione ed è conosciuto come la Persona dei Miracoli.',
@@ -2169,7 +2169,7 @@ export const summitWar: OnePieceSaga = {
       role: [
         {
           episode: 438,
-          chapter: 538,
+          chapter: 537,
           value: { it: 'Sovrano del livello 5.5', en: 'Ruler of level 5.5' },
         },
         // A leader of the Revolutionary Army since chapter 539 (episode 441);
@@ -2189,8 +2189,8 @@ export const summitWar: OnePieceSaga = {
         en: 'He reigns over a hidden level of the prison, a secret garden where the inmates drink and watch the show instead of running. The guards believe the vanished prisoners were dragged off to hell, and they are all there. Bon Clay knows him by reputation as a man who works miracles, and hopes one will be enough to save the poisoned Luffy.',
       },
       status: [
-        // Chapter 538 tells of level 5.5, where he hides inside Impel Down.
-        { episode: 438, chapter: 538, value: 'imprisoned' },
+        // Chapter 537 shows level 5.5, where he hides inside Impel Down.
+        { episode: 438, chapter: 537, value: 'imprisoned' },
         // Episode 451 adapts chapter 548: the escapees' ship gets through the
         // Gates of Justice and out of Impel Down.
         { episode: 451, chapter: 548, value: 'alive' },
@@ -2198,7 +2198,7 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 438,
-          chapter: 538,
+          chapter: 537,
           factions: ['independent'],
           value: {
             it: 'Livello 5.5 di Impel Down, sovrano',
@@ -2223,14 +2223,14 @@ export const summitWar: OnePieceSaga = {
         // it, but his card waits for episode 439, which adapts that story.
         {
           episode: 439,
-          chapter: 538,
+          chapter: 537,
           value: { it: 'Regno di Kamabakka', en: 'Kamabakka Kingdom' },
         },
       ],
       epithet: [
         {
           episode: 438,
-          chapter: 538,
+          chapter: 537,
           value: { it: 'Persona dei Miracoli', en: 'Miracle Person' },
         },
       ],

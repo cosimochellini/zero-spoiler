@@ -1960,7 +1960,7 @@ export const majorRelationships = {
     },
   ],
   'emporio-ivankov': [
-    { episode: 439, chapter: 538, value: [links.ivaLuffy, links.ivaBon] },
+    { episode: 439, chapter: 537, value: [links.ivaLuffy, links.ivaBon] },
     {
       episode: 441,
       chapter: 539,

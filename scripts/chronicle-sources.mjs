@@ -6323,7 +6323,7 @@ export const CHRONICLE_SOURCES = {
   'jack': {
     '757:809': {
       source: 'https://onepiece.fandom.com/wiki/Episode_757',
-      note: 'Threshold entry. Chapter 808 and episode 757 (Chapter_808 and Episode_757: seventeen days earlier, the gate broken, the mammoth, the demand for the ninja, the trunk, the Pleasures driven back with electro, the offer to talk with the duke, the Gifters; episode 757 also has an earlier offer, not told). Filed at the record’s pair. Raizo (768/817) stays “a ninja”. “The Drought” and his rank are left out: his epithet and affiliation open at chapter 810.',
+      note: 'Threshold entry. Chapter 808 and episode 757 (Chapter_808 and Episode_757: seventeen days earlier, the gate broken, the mammoth, the demand for the ninja, the trunk, the Pleasures driven back with electro, the offer to talk with the duke, the Gifters; episode 757 also has an earlier offer, not told). Filed at the record’s pair. Raizo (768/817) stays “a ninja”. “The Drought” is left to his epithet, at this same pair; his rank is first told at 912/921.',
     },
     '760:810': {
       source: 'https://onepiece.fandom.com/wiki/Episode_760',
@@ -6513,9 +6513,9 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'emporio-ivankov': {
-    '438:538': {
+    '438:537': {
       source: 'https://onepiece.fandom.com/wiki/Episode_438',
-      note: 'Chapters 536–538 and episodes 437–438: Bon Clay and the poisoned Luffy, the wolves’ attack (who downs the wolves is left out), Newkama Land, level 5.5 (his imprisoned step, pinned at 438/538: chapter 538 tells of level 5.5). Kamabakka is left out: episode 439 tells it (his origin step). https://onepiece.fandom.com/wiki/Chapter_538',
+      note: 'Chapters 536–537 and episodes 437–438: Bon Clay and the poisoned Luffy, the wolves’ attack (who downs the wolves is left out), the party on level 5.5, Ivankov on the stage, known as a miracle worker (his record and first steps, 438/537). Kamabakka is left out: his origin step tells it at 439/537, an episode late, since episode 438 names it too. His fruit is named in chapter 538. https://onepiece.fandom.com/wiki/Chapter_537',
     },
     '441:539': {
       source: 'https://onepiece.fandom.com/wiki/Episode_441',

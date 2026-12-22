@@ -3232,11 +3232,10 @@ export const summitWarRedrawn: Redrawings = {
   'emporio-ivankov': [
     // The crowns plain, and beside them a gloved fist from the right whose
     // finger has become a syringe needle, in his colour: he injects Bellett
-    // with hormones and turns him into a woman at 439 (ch. 537 p. 16-17),
-    // pinned at the record's chapter, 538.
+    // with hormones and turns him into a woman at 439 (ch. 537 p. 16-17).
     {
       episode: 439,
-      chapter: 538,
+      chapter: 537,
       value: [
         ...IVANKOV_STAGE,
         ...softened(IVANKOV_CROWNS),

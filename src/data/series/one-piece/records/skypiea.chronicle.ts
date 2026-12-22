@@ -1,6 +1,5 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
-/** The dated stories for the characters the Skypiea saga introduces. */
 /** Bonney is Blackbeard's prisoner until Akainu comes: Marshall D. Teach, Jewelry Bonney. */
 export const A_BARGAINING_CHIP = {
   episode: 513,
@@ -14,6 +13,7 @@ export const A_BARGAINING_CHIP = {
   },
 } satisfies Dated<Story>
 
+/** The dated stories for the characters the Skypiea saga introduces. */
 export const skypieaChronicles = {
   'marshall-d-teach': [
     {

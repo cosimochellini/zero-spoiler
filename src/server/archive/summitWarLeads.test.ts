@@ -400,7 +400,7 @@ const STORIES = [
     owner: 'emporio-ivankov',
     en: 'Welcome to Newkama Land',
     episode: 438,
-    chapter: 538,
+    chapter: 537,
   },
   {
     owner: 'emporio-ivankov',
@@ -804,7 +804,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'emporio-ivankov',
     [
-      ['imprisoned', 438, 538],
+      ['imprisoned', 438, 537],
       ['alive', 451, 548],
     ],
   ],
