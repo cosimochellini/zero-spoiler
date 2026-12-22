@@ -637,6 +637,7 @@ export const eastBlueChronicles = {
     },
     {
       episode: 273,
+      chapter: 388,
       value: {
         title: { it: 'Un passo più in alto', en: 'One step higher' },
         body: {
