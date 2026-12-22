@@ -406,7 +406,7 @@ export const CHRONICLE_SOURCES = {
   'monkey-d-luffy': {
     1: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1',
-      note: 'Threshold entry. Barrel, Koby, Alvida and the Pirate King line are all in episode 1.',
+      note: 'Threshold entry. Barrel, Koby, Alvida and the Pirate King line are all in episode 1. #2332: where the barrel comes from (a cruise ship’s kitchen in the anime, the shore in chapter 2) and where Alvida lands differ, so the story tells neither.',
     },
     8: {
       source: 'https://onepiece.fandom.com/wiki/Episode_8',
@@ -619,7 +619,7 @@ export const CHRONICLE_SOURCES = {
   'roronoa-zoro': {
     2: {
       source: 'https://onepiece.fandom.com/wiki/Episode_2',
-      note: 'Threshold entry. Rika’s rice balls, the one-month deal, Helmeppo’s betrayal, Luffy heads for the swords.',
+      note: 'Threshold entry. Rika’s rice balls, the one-month deal, Helmeppo’s betrayal, Luffy heads for the swords. #2332: the nine days without food are left out, chapter 3 tells them and the page of episode 2 does not.',
     },
     7: {
       source: 'https://onepiece.fandom.com/wiki/Episode_7',
@@ -828,7 +828,7 @@ export const CHRONICLE_SOURCES = {
   'usopp': {
     9: {
       source: 'https://onepiece.fandom.com/wiki/Episode_9',
-      note: 'Threshold entry. Morning lie, Yasopp, Kaya, Klahadore bars him. Chapter (#236): 25, the last event: Luffy tells Usopp he knows his father Yasopp (Yasopp Qref name=c25 chap=25 ep=9: Yasopp revealed as Usopp’s father); Klahadore throws Usopp out at chapters 24–25.',
+      note: 'Threshold entry. Morning lie, Yasopp, Kaya, Klahadore bars him. #2332: he runs through the village, not to the shore (chapter 23, episode 9); his History page calls it a daily run. Chapter (#236): 25, the last event: Luffy tells Usopp he knows his father Yasopp (Yasopp Qref name=c25 chap=25 ep=9: Yasopp revealed as Usopp’s father); Klahadore throws Usopp out at chapters 24–25.',
     },
     18: {
       source: 'https://onepiece.fandom.com/wiki/Episode_18',
@@ -1531,7 +1531,7 @@ export const CHRONICLE_SOURCES = {
   'shanks': {
     '4': {
       source: 'https://onepiece.fandom.com/wiki/Episode_4',
-      note: 'Threshold entry. The whole Foosha flashback, Higuma, the Sea King, the arm, the hat.',
+      note: 'Threshold entry. The whole Foosha flashback, Higuma, the Sea King, the arm, the hat. #2332: Higuma breaks a bottle over his head, as his own record tells; no wine is poured from it.',
     },
     '45': {
       source: 'https://onepiece.fandom.com/wiki/Episode_45',
@@ -1930,7 +1930,7 @@ export const CHRONICLE_SOURCES = {
   'koby': {
     1: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1',
-      note: 'Threshold entry. Barrel rolls into the ship’s kitchen, Koby (Alvida’s chore boy) and other pirates find Luffy inside, Alvida attacks with her club and Luffy sends her flying off the ship — same scene as monkey-d-luffy’s own episode-1 story.',
+      note: 'Threshold entry. Barrel rolls into the ship’s kitchen, Koby (Alvida’s chore boy) and other pirates find Luffy inside, Alvida attacks with her club and Luffy sends her flying off the ship — same scene as monkey-d-luffy’s own episode-1 story. #2332: the two years aboard, the barrel’s way in, the food and Alvida’s landing are left out: chapter 2 and episode 1 differ, or only one tells them.',
     },
     3: {
       source: 'https://onepiece.fandom.com/wiki/Episode_3',
@@ -2167,7 +2167,7 @@ export const CHRONICLE_SOURCES = {
   'rika': {
     2: {
       source: 'https://onepiece.fandom.com/wiki/Episode_2',
-      note: 'Long Summary: Rika brings Zoro onigiri, Helmeppo stops her, and Zoro later eats the dirtied rice; she tells the wolf story. Rika page Qref chap=4 page=3 ep=2: her mother hurries her away. Named on screen in episode 2: in the wolf flashback her mother shouts “Rika!” (checked against an ep 2 transcript). Anime-only: the wolf attacked her in the bar (Anime and Manga Differences). Chapter (#169): the last event is chapter 4, at or below the record’s own chapter 4, so no pin.',
+      note: 'Long Summary: Rika brings Zoro onigiri, Helmeppo stops her, and Zoro later eats the dirtied rice; she tells the wolf story. Rika page Qref chap=4 page=3 ep=2: her mother hurries her away. Named on screen in episode 2: in the wolf flashback her mother shouts “Rika!” (checked against an ep 2 transcript). Anime-only, so left out (#2332): the wolf attacked her in the bar (Anime and Manga Differences). Chapter (#169): the last event is chapter 4, at or below the record’s own chapter 4, so no pin.',
     },
     3: {
       source: 'https://onepiece.fandom.com/wiki/Episode_3',
