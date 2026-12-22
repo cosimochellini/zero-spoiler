@@ -23,7 +23,7 @@ const GROUND_LOW: Stroke = { d: 'M4 176 H156', role: 'ambient', dashed: true }
  * The head of one of Pokkle's Rainbow arrows, point to the upper right:
  * the blade in tint and its rib. Both his Nen stages draw this same head.
  */
-export const RAINBOW_HEAD: Stroke[] = [
+const RAINBOW_HEAD: Stroke[] = [
   { d: 'M101.4 85 L133.2 68.8 L117 100.6 Z', role: 'accent' },
   { d: 'M109.2 92.8 L133.2 68.8', role: 'soft' },
 ]
@@ -32,7 +32,7 @@ export const RAINBOW_HEAD: Stroke[] = [
  * The long carbine of Kite's Crazy Slots lying on the ground, its far side
  * hatched. Shared by his stage and the ability's drawing.
  */
-export const KITE_CARBINE: Stroke[] = [
+const KITE_CARBINE: Stroke[] = [
   { d: 'M86 150 L150 136 L151 140 L87 154 Z' },
   { d: 'M58 150 L88 146 L90 158 L62 162 Z' },
   { d: 'M60 152 L18 160 L16 172 L60 162', role: 'soft' },
