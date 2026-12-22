@@ -22,8 +22,8 @@ const links = {
     character: 'monkey-d-luffy',
     type: { en: 'Rescuer', it: 'Soccorritore' },
     summary: {
-      en: 'Luffy saves Camie from a sea beast and helps her rescue Hatchan.',
-      it: 'Rufy salva Kayme da un mostro marino e la aiuta a liberare Octy.',
+      en: 'Luffy saves Camie from a sea beast and agrees to help her rescue Hatchan.',
+      it: 'Rufy salva Kayme da un mostro marino e accetta di aiutarla a liberare Octy.',
     },
   },
   camieSilversRayleigh: {
@@ -1561,8 +1561,8 @@ const links = {
     character: 'monkey-d-luffy',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Luffy fights Minotaurus with the other prisoners trying to reach Level Six.',
-      it: 'Rufy affronta Minotaurus con gli altri prigionieri che cercano di raggiungere il sesto livello.',
+      en: 'Luffy fights Minotaurus with the other prisoners trying to get down to Level Four.',
+      it: 'Rufy affronta Minotaurus con gli altri prigionieri che cercano di scendere al quarto livello.',
     },
   },
   minotaurusBonClay: {

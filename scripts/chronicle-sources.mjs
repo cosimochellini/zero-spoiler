@@ -5863,9 +5863,9 @@ export const CHRONICLE_SOURCES = {
     '1079:1052': WANO_ONE_PER_CENT,
   },
   'camie': {
-    '385:493': {
-      source: 'https://onepiece.fandom.com/wiki/Episode_385',
-      note: 'Chapter 493 and episode 385: the submarine, the sea rabbit, Camie spat out. https://onepiece.fandom.com/wiki/Chapter_493',
+    '386:493': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_386',
+      note: 'Chapters 490–491 and episodes 385–386: the submarine, the sea rabbit, Camie spat out. Episode 385 ends before she gives her name; she does in 386. Chapter 493 is her record’s chapter gate. https://onepiece.fandom.com/wiki/Chapter_490',
     },
     '393:499': {
       source: 'https://onepiece.fandom.com/wiki/Episode_393',

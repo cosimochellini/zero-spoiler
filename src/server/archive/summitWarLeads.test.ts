@@ -13,7 +13,7 @@ const STORIES = [
   {
     owner: 'camie',
     en: 'Spat out by a sea rabbit',
-    episode: 385,
+    episode: 386,
     chapter: 493,
   },
   {
@@ -749,7 +749,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'camie',
     [
-      ['alive', 385, 493],
+      ['alive', 386, 493],
       ['captured', 393, 499],
       ['alive', 398, 504],
     ],

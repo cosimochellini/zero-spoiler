@@ -11,6 +11,43 @@ const { archive } = loadedSeries('one-piece')
 // Dated facts of the Summit War records whose pair was wrong (#2240), with
 // the first dated entry that shows each one.
 const FACTS = [
+  // Camie and Pappag give their names in 386, not 385, and Dadan's kingdom is
+  // named three chapters after her (#2334).
+  {
+    owner: 'camie',
+    field: 'status',
+    shows: 'alive',
+    episode: 386,
+    chapter: 493,
+  },
+  {
+    owner: 'camie',
+    field: 'affiliation',
+    shows: 'Takoyaki 8, staff; Hatchan’s friend',
+    episode: 386,
+    chapter: 493,
+  },
+  {
+    owner: 'pappag',
+    field: 'status',
+    shows: 'alive',
+    episode: 386,
+    chapter: 493,
+  },
+  {
+    owner: 'pappag',
+    field: 'affiliation',
+    shows: 'Camie’s pet and master',
+    episode: 386,
+    chapter: 493,
+  },
+  {
+    owner: 'curly-dadan',
+    field: 'origin',
+    shows: 'Mount Colubo, Goa Kingdom, East Blue',
+    episode: 496,
+    chapter: 585,
+  },
   {
     owner: 'basil-hawkins',
     field: 'affiliation',

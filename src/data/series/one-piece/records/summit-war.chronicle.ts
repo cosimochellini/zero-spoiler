@@ -879,7 +879,7 @@ export const summitWarChronicles = {
   ],
   'camie': [
     {
-      episode: 385,
+      episode: 386,
       chapter: 493,
       value: {
         title: {
