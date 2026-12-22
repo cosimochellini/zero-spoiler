@@ -168,6 +168,9 @@ export const waterSeven: OnePieceSaga = {
       revealedAtChapter: 321,
       name: { it: 'Aokiji', en: 'Aokiji' },
       // His real name, told in the Ohara flashback (ch. 393 p. 19, ep. 276).
+      // Chapter 393's page names him as the young Aokiji; Marine Ranks cites
+      // ep. 276 for the same reveal; Episode 278 is the first episode page to
+      // spell it out.
       // The title stays his admiral's name for good (owner, #2342).
       shortNames: {
         add: [

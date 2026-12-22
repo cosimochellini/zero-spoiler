@@ -1167,7 +1167,7 @@ const links = {
     type: { en: 'Rival he defeats', it: 'Rivale che sconfigge' },
     summary: {
       en: 'Akainu defeats Aokiji in their duel for the position of fleet admiral.',
-      it: 'Akainu sconfigge Aokiji nel duello per il grado di grand’ammiraglio.',
+      it: 'Akainu sconfigge Aokiji nel duello per il grado di grandammiraglio.',
     },
   },
   sakazukiBorsalinoSubordinate: {

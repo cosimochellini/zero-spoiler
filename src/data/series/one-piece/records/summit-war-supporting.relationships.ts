@@ -949,7 +949,7 @@ const links = {
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
       en: 'Aokiji freezes Jozu after Jozu is distracted by Marco’s injury.',
-      it: 'Aokiji congela Jozu dopo che si è distratto vedendo Marco ferito.',
+      it: 'Aokiji congela Jozu, distratto dalla ferita di Marco.',
     },
   },
   jozuBlenheim: {

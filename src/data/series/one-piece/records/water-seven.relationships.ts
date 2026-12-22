@@ -1234,8 +1234,8 @@ const retained = {
     character: 'sakazuki',
     type: { en: 'Rival who defeats him', it: 'Rivale che lo sconfigge' },
     summary: {
-      en: 'Kuzan loses a ten-day duel against Sakazuki for the position of fleet admiral and leaves the Marines.',
-      it: 'Kuzan perde un duello di dieci giorni contro Sakazuki per il posto di grandammiraglio e lascia la Marina.',
+      en: 'Aokiji loses a ten-day duel against Sakazuki for the position of fleet admiral and leaves the Marines.',
+      it: 'Aokiji perde un duello di dieci giorni contro Sakazuki per il posto di grandammiraglio e lascia la Marina.',
     },
   },
   kuzanSmoker: {
