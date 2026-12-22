@@ -10,8 +10,8 @@ export const THE_BOOKS_OF_OHARA = {
   value: {
     title: { it: 'I libri di Ohara', en: 'The books of Ohara' },
     body: {
-      it: '[[shaka|Shaka]] racconta a Robin che dopo la distruzione di Ohara un gruppo di giganti recuperò dal lago i libri degli studiosi e li portò a Erbaf, dove più tardi il dottor [[vegapunk|Vegapunk]] andò a leggerli. Robin capisce che a guidarli era Sauro, il gigante che da bambina la aiutò a fuggire dal Buster Call, e che è sopravvissuto a Ohara.',
-      en: '[[shaka|Shaka]] tells Robin that after the destruction of Ohara a group of giants recovered the scholars’ books from the lake and took them to Elbaph, where Dr. [[vegapunk|Vegapunk]] later went to read them. Robin understands that the one who led them is Saul, the giant who helped her escape the Buster Call as a child, and that he survived Ohara.',
+      it: '[[shaka|Shaka]] racconta a Robin che dopo la distruzione di Ohara un gruppo di giganti recuperò dal lago i libri degli studiosi e li portò a Erbaf, dove più tardi il dottor [[vegapunk|Vegapunk]] andò a leggerli. Robin capisce che a guidare i giganti era Sauro, che da bambina la aiutò a fuggire dal Buster Call, e che è sopravvissuto a Ohara.',
+      en: '[[shaka|Shaka]] tells Robin that after the destruction of Ohara a group of giants recovered the scholars’ books from the lake and took them to Elbaph, where Dr. [[vegapunk|Vegapunk]] later went to read them. Robin understands that the one who led the giants is Saul, who helped her escape the Buster Call as a child, and that he survived Ohara.',
     },
   },
 } satisfies Dated<Story>
