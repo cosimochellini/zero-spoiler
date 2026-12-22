@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import { heavensArena } from '~/data/series/hunter-x-hunter/records/heavens-arena'
 import { LOCALES } from '~/i18n/locales'
+import { ownerIds } from '~/test/fixtures'
 import {
   bookmarkAt as at,
   gateCases,
@@ -166,7 +167,7 @@ describe('the home inside the arc', () => {
 
       expect(inside.saga.id).toBe('heavens-arena-arc')
       expect(inside.before).toBe(false)
-      expect(inside.stories.map(({ subject }) => subject.id)).toStrictEqual(
+      expect(inside.stories.flatMap((story) => ownerIds(story))).toStrictEqual(
         expect.arrayContaining(['zushi', 'killua']),
       )
     },

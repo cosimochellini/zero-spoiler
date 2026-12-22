@@ -1,12 +1,16 @@
 import { describe, expect, it } from 'vitest'
 
-import type { SeriesArchive } from '~/data/types'
+import type { Entity, FiledStory, SeriesArchive } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Gated } from '~/lib/progress/spoiler'
-import type { Unit } from '~/test/gates'
+import type { ArcStory } from '~/lib/view/arcs'
+import type { HomeStory } from '~/lib/view/records'
+import { ownerIds } from '~/test/fixtures'
+import { bookmarkAt, type Unit } from '~/test/gates'
 import { LOADED_SERIES, loadedSeries, ONE_PIECE_LOADED } from '~/test/series'
 
+import { arcBands, arcStoriesRest } from './arcs.server'
 import { homePage } from './home.server'
 import { readerFor } from './reader.server'
 
@@ -116,8 +120,9 @@ function subjectNamed(
       readerFor(loadedSeries(slug).archive, bookmark, locale),
     )
     const names = home.stories
-      .filter(({ subject }) => subject.id === id)
-      .map(({ subject }) => subject.name)
+      .flatMap(({ subjects }) => subjects)
+      .filter((subject) => subject.id === id)
+      .map(({ name }) => name)
     return [...new Set(names)]
   })
 }
@@ -151,3 +156,142 @@ describe('a story’s subject', () => {
     ).toStrictEqual(['Yara Greyjoy', 'Yara Greyjoy'])
   })
 })
+
+/** One Piece's home stories at a count of a unit, in English. */
+const storiesAt = (unit: Unit, count: number): HomeStory[] =>
+  homePage(readerFor(archive, bookmarkAt(unit, count), 'en')).stories
+
+/** The stories under one title. */
+const titled = <T extends { title: string }>(
+  stories: T[],
+  title: string,
+): T[] => stories.filter((story) => story.title === title)
+
+/**
+ * Chapter 498 and episode 392 (One Piece Wiki, Chapter 498 and Episode 392):
+ * the rookies with a bounty over a hundred million are on Sabaody. One text,
+ * filed under eight of them.
+ */
+const ROOKIES = [
+  'eustass-kid',
+  'killer',
+  'scratchmen-apoo',
+  'basil-hawkins',
+  'x-drake',
+  'urouge',
+  'capone-bege',
+  'jewelry-bonney',
+]
+
+/** One Piece's stories on an arc's page, whole, at a count of a unit. */
+function arcStoriesAt(id: string, unit: Unit, count: number): ArcStory[] {
+  const r = readerFor(archive, bookmarkAt(unit, count), 'en')
+  return [...(arcBands(id, r)?.stories.entries ?? []), ...arcStoriesRest(id, r)]
+}
+
+describe('a scene several chronicles tell (#2245)', () => {
+  it.each([
+    { unit: 'episode', count: 392 },
+    { unit: 'chapter', count: 498 },
+  ] as const)('shows once with every owner, by $unit', ({ count, unit }) => {
+    const stories = storiesAt(unit, count)
+    const open = stories.slice(0, 3).map(({ title }) => title)
+    const distinct = new Set(open)
+
+    expect(
+      titled(stories, 'Eleven rookies').map((story) => ownerIds(story)),
+    ).toStrictEqual([ROOKIES])
+    expect(open).toContain('Eleven rookies')
+    expect(distinct.size).toBe(3)
+    expect(titled(storiesAt(unit, count - 1), 'Eleven rookies')).toStrictEqual(
+      [],
+    )
+  })
+
+  // Shanks boards Whitebeard's ship (chapter 435, episode 316): each tells it
+  // in his own chronicle, in his own words, and Shanks is filed first.
+  it.each([
+    { unit: 'episode', count: 316 },
+    { unit: 'chapter', count: 435 },
+  ] as const)(
+    'is the event its arc’s page shows, by $unit (#2244)',
+    ({ count, unit }) => {
+      const title = 'Two Emperors, one sky'
+      const { id } = homePage(
+        readerFor(archive, bookmarkAt(unit, count), 'en'),
+      ).saga
+      const home = titled(storiesAt(unit, count), title)
+
+      expect(home.map((story) => ownerIds(story))).toStrictEqual([
+        ['shanks', 'edward-newgate'],
+      ])
+      expect(home).toStrictEqual(titled(arcStoriesAt(id, unit, count), title))
+    },
+  )
+
+  it('counts for the cast once, and only as the telling shown', () => {
+    // Three owners file one scene naming Carrot, Pedro only in the last one's
+    // words; two other stories name Wanda.
+    const stories = [
+      planted('usopp', 'One scene', '[[carrot]] leaps.'),
+      planted('nami', 'One scene', '[[carrot]] leaps.'),
+      planted('brook', 'One scene', '[[carrot]] and [[pedro]] leap.'),
+      planted('usopp', 'A walk', '[[wanda]] walks.'),
+      planted('nami', 'A run', '[[wanda]] runs.'),
+    ]
+    const { cast } = homePage(
+      readerFor({ ...archive, stories }, bookmarkAt('episode', 754), 'en'),
+    )
+
+    expect(cast.map(({ id }) => id)).toStrictEqual(['wanda', 'carrot'])
+  })
+
+  it.each(
+    LOADED_SERIES.flatMap(({ archive: filed, slug }) =>
+      (['episode', 'chapter'] as const).map((unit) => ({ filed, slug, unit })),
+    ),
+  )(
+    'names no owner still under fog, at any $unit of $slug',
+    ({ filed, unit }) => {
+      const { chapterCeiling, episodeCeiling } = filed.series
+      const last = unit === 'chapter' ? chapterCeiling : episodeCeiling
+      const fogged: string[] = []
+      for (let count = 1; count <= last; count += 1) {
+        const r = readerFor(filed, bookmarkAt(unit, count), 'en')
+        const owners = new Set(
+          homePage(r).stories.flatMap((story) => ownerIds(story)),
+        )
+        fogged.push(
+          ...[...owners]
+            .filter((id) => !r.sees(filedAs(id, r.archive)))
+            .map((id) => `${id} @ ${String(count)}`),
+        )
+      }
+
+      expect(fogged).toStrictEqual([])
+    },
+    15_000,
+  )
+})
+
+/** A character as an archive files it, or the test is wrong. */
+function filedAs(
+  id: string,
+  from: Pick<SeriesArchive, 'getCharacter'>,
+): Entity {
+  const entity = from.getCharacter(id)
+  if (entity === undefined) {
+    throw new Error(`${id} is not filed`)
+  }
+  return entity
+}
+
+/** A story of Zou at episode 754, chapter 808, for the cast's fixture. */
+function planted(id: string, title: string, body: string): FiledStory {
+  return {
+    character: filedAs(id, archive),
+    episode: 754,
+    gate: { revealedAtEpisode: 754, revealedAtChapter: 808 },
+    story: { title: { en: title, it: title }, body: { en: body, it: body } },
+  }
+}

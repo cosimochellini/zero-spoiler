@@ -312,8 +312,9 @@ function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
 
 /**
  * Stories gathered into events, in the order given: one per gate (source
- * included) and English title, shown as the first one filed. Exported for
- * its test.
+ * included) and English title, shown as the first one filed. The one rule for
+ * what counts as one scene (#2244): the home page gathers its stories and
+ * ranks its cast with it too (`./home.server`).
  */
 export function eventsOf(stories: FiledStory[]): ArcEvent[] {
   const events: ArcEvent[] = []
@@ -337,9 +338,9 @@ export function eventsOf(stories: FiledStory[]): ArcEvent[] {
  * An event as the page prints it, in the reader's language, its markers
  * resolved as a character's chronicle resolves them. Its subjects come from
  * the reader's copy, which already names them as the reader's medium does
- * (`~/data/source`).
+ * (`~/data/source`). The home page prints its events with it too.
  */
-function arcStoryOf({ subjects, told }: ArcEvent, r: Reader): ArcStory {
+export function arcStoryOf({ subjects, told }: ArcEvent, r: Reader): ArcStory {
   return {
     ...told.gate,
     title: told.story.title[r.locale],
