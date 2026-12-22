@@ -834,12 +834,12 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     region: 'new-world',
     form: 'region',
     arc: 'wano',
-    // The ruins are shown at 900 (ch. 914) and the drawing has them from
-    // the threshold on arc latitude. The castle is left unnamed: Oden's own
-    // record opens only at 960.
+    // The castle comes at 900 (ch. 914) and its ruins at 909 (ch. 919), so
+    // the caption keeps to the beach of the threshold. The drawing has the
+    // ruins from the start, on arc latitude.
     landmark: {
-      it: 'Le rovine di un castello in cima a un monte',
-      en: 'The ruins of a castle on a mountain top',
+      it: 'Una spiaggia sotto un bosco',
+      en: 'A beach below a forest',
     },
     log: {
       it: 'Rufy ci arriva da solo con la nave, spinto a riva dopo che un vortice lo ha separato dagli altri, senza sapere se sia davvero Wano. Sulla spiaggia una bestia simile a un cane si batte con un babbuino armato di spada, poi arrivano due uomini in sella a un rettile con una bambina rapita per le sue parole. Sistemati loro, la bambina risponde alla sua domanda: questa è Kuri, nel Paese di Wano.',
@@ -916,8 +916,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'A rock dome with two horns',
     },
     log: {
-      it: 'La base dei Pirati delle Cento Bestie, un’isola al largo di Wano così vicina che per arrivarci non serve una grande nave. Qui vive Kaido, in una residenza costruita per lui da un carpentiere di Wano; qui beve, passa dalle lacrime alla rabbia, e una volta ha scaraventato i suoi uomini attraverso il tetto. Nel paese Kaido è venerato come la divinità che lo protegge, e la notte della Festa del Fuoco lo shogun guida fin qui una processione per rendergli omaggio. Qui arrivano anche le offerte di Kuri, e chi comanda si lamenta che sono troppo poche.',
-      en: 'The Beasts Pirates’ base, an island off Wano so close that no big ship is needed to reach it. Kaido lives here, in a residence a Wano carpenter built for him; it is where he drinks, swings from tears to rage, and once sent his own men flying through the roof. In the country Kaido is worshipped as the deity who protects it, and on the night of the Fire Festival the shogun leads a procession here to pay him homage. The offerings from Kuri come here too, and those in charge complain that they are too few.',
+      it: 'La base dei Pirati delle Cento Bestie, un’isola al largo di Wano così vicina che per arrivarci non serve una grande nave. Qui vive Kaido, in una residenza costruita per lui da un carpentiere di Wano; qui beve, passa dalle lacrime alla rabbia, e una volta ha scaraventato i suoi uomini attraverso il tetto. Nel paese si racconta che i Pirati delle Cento Bestie lo abbiano salvato, e la notte della Festa del Fuoco lo shogun guida fin qui una processione per ringraziarli. Qui arrivano anche le offerte di Kuri, e chi comanda si lamenta che sono troppo poche.',
+      en: 'The Beasts Pirates’ base, an island off Wano so close that no big ship is needed to reach it. Kaido lives here, in a residence a Wano carpenter built for him; it is where he drinks, swings from tears to rage, and once sent his own men flying through the roof. In the country they say the Beasts Pirates saved it, and on the night of the Fire Festival the shogun leads a procession here to thank them. The offerings from Kuri come here too, and those in charge complain that they are too few.',
     },
     filedHere: [
       'king',
