@@ -230,7 +230,7 @@ describe.each(LOCALES)('Whole Cake Island verified events in %s', (locale) => {
     ).toStrictEqual(['charlotte-linlin'])
 
     for (const [before, at] of [
-      [ep(817), ep(818)],
+      [ep(819), ep(820)],
       [ch(853), ch(854)],
     ] as const) {
       expect(pair('napoleon', 'brook', before)).toBeUndefined()

@@ -1879,8 +1879,8 @@ const links = {
     character: 'charlotte-linlin',
     type: { en: 'Creator and mistress', it: 'Creatrice e padrona' },
     summary: {
-      en: 'Big Mom hurls Prometheus at intruders, and he explodes in flames.',
-      it: 'Big Mom scaglia Prometheus contro gli intrusi, e lui esplode in una fiammata.',
+      en: 'Big Mom grabs Prometheus and hurls him, and he explodes in flames.',
+      it: 'Big Mom afferra Prometheus e lo scaglia, e lui esplode in una fiammata.',
     },
   },
   'promJinbe': {
@@ -1938,8 +1938,8 @@ const links = {
     character: 'brook',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Napoleon, Zeus and Prometheus batter Brook, who keeps getting back up.',
-      it: 'Napoleon, Zeus e Prometheus colpiscono Brook, che continua a rialzarsi.',
+      en: 'Big Mom tells Brook he cannot beat Napoleon, a homie made with a piece of her own soul.',
+      it: 'Big Mom dice a Brook che non può battere Napoleon, un homie fatto con un pezzo della propria anima.',
     },
   },
   'feldStussy': {
@@ -3363,10 +3363,9 @@ export const wholeCakeRelationships = {
   ],
   'napoleon': [
     { episode: 816, chapter: 853, value: [links.napLinlin] },
-    // The manga’s earlier fight waits one chapter after his record: a second
-    // step at its pair would need a source, which hides the card from a reader
-    // with no bookmark.
-    { episode: 818, chapter: 854, value: [links.napLinlin, links.napBrook] },
+    // She tells Brook so at ch 853 and ep 820. That chapter is his record’s own,
+    // and two steps cannot share it, so the card waits one more.
+    { episode: 820, chapter: 854, value: [links.napLinlin, links.napBrook] },
     // She holds her hat out and it turns into a sword (ch 873, p. 16-17).
     {
       episode: 844,

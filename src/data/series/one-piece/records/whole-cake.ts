@@ -387,7 +387,7 @@ export const wholeCake: OnePieceSaga = {
       name: { it: 'Charlotte Smoothie', en: 'Charlotte Smoothie' },
       summary: {
         it: 'Una Sweet Commander altissima di Totto Land, che strizza fino all’ultima goccia una donna che la implora di avere pietà.',
-        en: 'A very tall Sweet Commander of Totto Land, who wrings a woman dry while she begs her for mercy.',
+        en: 'A very tall Sweet Commander of Totto Land, who wrings dry a woman who begs her for mercy.',
       },
       visual: { art: 'charlotte-smoothie', tint: 'acid' },
     },
@@ -1734,7 +1734,7 @@ export const wholeCake: OnePieceSaga = {
       role: SWEET_COMMANDER_ROLE,
       log: {
         it: 'È una delle tre Sweet Commander, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Una donna la implora di avere pietà, e lei la strizza finché non resta più niente. Chiede perché serva proprio lei a sorvegliare i Poneglyph, ma è disposta a farlo lo stesso.',
-        en: 'She is one of the three Sweet Commanders, the minister of juice and the 14th daughter of the Charlotte family. A woman begs her for mercy, and she wrings her until nothing is left. She asks why she is needed to guard the Poneglyphs, but she is willing to do it all the same.',
+        en: 'She is one of the three Sweet Commanders, the minister of juice and the 14th daughter of the Charlotte family. When a woman begs for mercy, Smoothie wrings her until nothing is left. She asks why she is needed to guard the Poneglyphs, but she is willing to do it all the same.',
       },
       status: [{ episode: 812, value: 'alive' }],
       affiliation: [
@@ -2607,8 +2607,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.napoleon,
       role: { it: 'Homie bicorno di Big Mom', en: 'Big Mom’s bicorne homie' },
       log: {
-        it: 'È il bicorno rosa che Big Mom porta in testa, un cappello con occhi e bocca, e parla come tutti gli altri suoi homie. Quando lei travolge la città in preda alla furia, cerca di convincerla a non distruggerla. Quando nella Stanza del Tesoro lei affronta un intruso, lo chiama per nome insieme alla sua nuvola e al suo sole, e lui risponde subito: “Sì, mamma.”',
-        en: 'He is the pink bicorne Big Mom wears on her head, a hat with eyes and a mouth, and he talks like the rest of her homies. During her rampage through the city he tries to talk her out of destroying it. When she faces an intruder in the Room of Treasure she calls him by name alongside her thundercloud and her sun, and he answers at once: “Yes, Mama.”',
+        it: 'È il bicorno rosa che Big Mom porta in testa, un cappello con occhi e bocca, e parla come tutti gli altri suoi homie. Quando lei travolge la città in preda alla furia, cerca di convincerla a non distruggere tutto. Quando nella Stanza del Tesoro lei affronta un intruso, lo chiama per nome insieme alla sua nuvola e al suo sole, e lui risponde subito: “Sì, mamma.”',
+        en: 'He is the pink bicorne Big Mom wears on her head, a hat with eyes and a mouth, and he talks like the rest of her homies. During her rampage through the city he tries to talk her out of destroying the place. When she faces an intruder in the Room of Treasure she calls him by name alongside her thundercloud and her sun, and he answers at once: “Yes, Mama.”',
       },
       status: [
         { episode: 816, value: 'alive' },
