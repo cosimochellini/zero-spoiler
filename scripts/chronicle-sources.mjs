@@ -3648,15 +3648,15 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'kozuki-sukiyaki': {
-    960: {
+    '960:960': {
       source: 'https://onepiece.fandom.com/wiki/Episode_960',
-      note: "Threshold entry (naming and first sight), moved from the issue's claim that he is named at 912. Named from ep 910 (Oden is called a son of Kozuki Sukiyaki-sama, Shogun of the Land of Wano at the time; 939: Sukiyaki-sama is said to have thrown the listener out because he loves him) but not shown before 960 (absent from the Episode_910 and Episode_939 cast lists). Ep 960 transcript (topic 20x960): Oden is back alive from yet another failed attempt to leave the country illegally; a caption names Kozuki Sukiyaki, Oden's father, Shogun of the Land of Wano; a recital of Oden's life (a nanny sent flying before he was one, a bear knocked out with a boulder at four, a gambling parlour set on fire, a river turned towards the capital that flooded it, a harem forced on a mountain temple and the Harem War) is cut short, he wants no commentary, and a notice of disavowal to Oden breaks off the relationship. Sukiyaki page: Sukiyaki appears in Oden's flashback (Qref chap=960 page=7-9 ep=960). The number of the failed attempt is dropped in the transcript, so the story says only yet again. Chapter (#169): the last event is chapter 960, at or below the record’s own chapter 960, so no pin.",
+      note: "Threshold entry (naming and first sight), moved from the issue's claim that he is named at 912. Named from ep 910 (Oden is called a son of Kozuki Sukiyaki-sama, Shogun of the Land of Wano at the time; 939: Sukiyaki-sama is said to have thrown the listener out because he loves him) but not shown before 960 (absent from the Episode_910 and Episode_939 cast lists). Ep 960 transcript (topic 20x960): Oden is back alive from yet another failed attempt to leave the country illegally; a caption names Kozuki Sukiyaki, Oden's father, Shogun of the Land of Wano; a recital of Oden's life (a nanny sent flying before he was one, a bear knocked out with a boulder at four, a gambling parlour set on fire, a river turned towards the capital that flooded it, a harem forced on a mountain temple and the Harem War) is cut short, he wants no commentary, and a notice of disavowal to Oden breaks off the relationship. Sukiyaki page: Sukiyaki appears in Oden's flashback (Qref chap=960 page=7-9 ep=960). The number of the failed attempt is dropped in the transcript, so the story says only yet again. Chapter (#169): the last event is chapter 960, the record’s own.",
     },
-    965: {
+    '965:965': {
       source: 'https://onepiece.fandom.com/wiki/Episode_965',
-      note: "Ep 965 transcript (topic 20x965, title card matches): with the Daimyo summoned to the Flower Capital, Oden is named successor as Shogun and Kurozumi Orochi, whom Oden treated like a little brother, proxy until Oden returns, accepted as Sukiyaki-sama's decision; Higurashi shows a copied face by the Clone-Clone Fruit; under a caption naming Kozuki Sukiyaki (Oden's father), a visitor taken for Oden, without retainers, asks him to keep a hard-working medicine maker; years later Sukiyaki-sama is begged to stay with them, and soon Shogun Sukiyaki's death is news across Wano. Episode_965 Long Summary: wearing Oden's face, Higurashi talked the shogun into taking Orochi into the palace. The Long Summary also says the dying shogun was Higurashi in disguise, but the transcript does not make it plain and the Sukiyaki page has him really ill, so the story leaves that open. The proxy scene is also at the end of ep 964; filed at 965, where the fake Oden and the death news complete it. Status becomes presumed-dead here.",
+      note: 'Chapter 965 and episode 965: the old woman with Oden’s face gets Orochi a place at the castle, then, with the ailing Sukiyaki’s face, speaks to the daimyo and names Oden successor and Orochi proxy until he returns. News of the death: Episode_965, and the Kozuki Sukiyaki page (Qref chap=965 page=14 ep=965). Higurashi opens at chapter 969, so she stays an old woman. Left out, with no page of both media behind them: Orochi’s hard work and medicines, the little brother (chapter only), who called the daimyo, and that they could not refuse. https://onepiece.fandom.com/wiki/Chapter_965',
     },
-    1080: {
+    '1080': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1080',
       note: "The reveal (Sukiyaki page Qref chap=1053 page=8-10 ep=1080, where Hitetsu is revealed as Sukiyaki). Ep 1080 transcript (topic 21x1080, title card matches): Robin finds a Poneglyph beside a collection of girl kokeshi dolls in the secret hobby room where the speaker was confined for years; a caption names Kozuki Sukiyaki, former Shogun of the Land of Wano; he names himself Kozuki Sukiyaki, Kozuki Oden's father, unknown to Momo-chan, whom he will not tell, though the retainers may have noticed, owns that he let Orochi take over Wano, got out of the room barely alive to find Oden dead and Wano completely changed, gave up cutting his stomach to hide for his remaining mission, and confirms the Ancient Weapon Pluton is here. Episode_1080 Long Summary: Tenguyama is waiting at Wano's Poneglyph when Robin reaches it, and tells her he is Kouzuki Sukiyaki. The sunken old Wano and the Road Poneglyph (1082) stay in Robin's 1083 story. Chapter (#169): 1053, the last event: Hitetsu reveals himself as Sukiyaki to Robin, explains his confinement, the near-seppuku, and confirms Pluton is in Wano (Chapter_1053: he takes off his mask to show he is the former shogun Kouzuki Sukiyaki and confirms Pluton is in Wano (Sukiyaki page Qref c1053, ep 1080)).",
     },
@@ -5007,7 +5007,7 @@ export const CHRONICLE_SOURCES = {
     '949:949': UDON_FALLS_SOURCE,
     '972:970': {
       source: 'https://onepiece.fandom.com/wiki/Episode_972',
-      note: 'Shared with Kozuki Oden, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
+      note: 'Shared with Kozuki Oden, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi is open by then (970 / 969), but the story leaves the trick unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
     },
     '1023:1007': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1023',
@@ -5034,11 +5034,11 @@ export const CHRONICLE_SOURCES = {
     },
     '970:969': {
       source: 'https://onepiece.fandom.com/wiki/Episode_970',
-      note: 'Chapters 968–969 and episodes 969–970: home after the crew disbands, Orochi ruling with Kaido, the palace attack stopped by a barrier, the people struck outside, the weekly naked dance, and the news of Roger’s execution a year later. Semimaru opens at chapter 972, so the barrier’s maker stays unnamed. https://onepiece.fandom.com/wiki/Chapter_969',
+      note: 'Chapters 968–969 and episodes 969–970: home after the crew disbands, Orochi ruling with Kaido, the palace attack stopped by a barrier, the people struck outside, the weekly naked dance, and the news of Roger’s execution a year later. Semimaru opens at this same pair, but the story leaves the barrier’s maker unnamed. https://onepiece.fandom.com/wiki/Chapter_969',
     },
     '972:970': {
       source: 'https://onepiece.fandom.com/wiki/Episode_972',
-      note: 'Shared with Hyogoro, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi opens at chapter 972, so the trick stays unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
+      note: 'Shared with Hyogoro, unlinked in both. Chapters 969–970 and episodes 971–972: Hyogoro taken and his wife killed, the march on Kaido, the spy, Kaido mocking Orochi’s lies, Shinobu joining, Oden wounding Kaido, the false Momonosuke and Kaido’s blow, prison and the sentence of boiling. Higurashi is open by then (970 / 969), but the story leaves the trick unnamed. https://onepiece.fandom.com/wiki/Chapter_970',
     },
     '974:972': {
       source: 'https://onepiece.fandom.com/wiki/Episode_974',
@@ -5064,7 +5064,7 @@ export const CHRONICLE_SOURCES = {
     },
     '965:965': {
       source: 'https://onepiece.fandom.com/wiki/Episode_965',
-      note: 'Chapter 965 and episode 965: the old woman who changes her face, the Kurozumi’s near rise and fall, her offer, theft from Yasuie and unpaid loans from Oden, the false Oden at the castle and the false ailing Sukiyaki naming Orochi. Higurashi opens at chapter 972, so she stays an old woman; the fruit she gives him is anime-only here and left out. https://onepiece.fandom.com/wiki/Chapter_965',
+      note: 'Chapter 965 and episode 965: the old woman who changes her face, the Kurozumi’s near rise and fall, her offer, theft from Yasuie and unpaid loans from Oden, the false Oden at the castle and the false ailing Sukiyaki naming Orochi. Higurashi opens at chapter 969, so she stays an old woman; the fruit she gives him is anime-only here and left out. https://onepiece.fandom.com/wiki/Chapter_965',
     },
     '994:985': {
       source: 'https://onepiece.fandom.com/wiki/Episode_994',

@@ -1926,7 +1926,18 @@ export const wanoRelationships = {
     },
     {
       episode: 970,
-      chapter: 972,
+      chapter: 969,
+      value: [
+        links.orochiKaido,
+        links.orochiKomu,
+        links.orochiHig,
+        links.orochiSemi,
+      ],
+    },
+    // Why Oden dances is told in episode 973 and chapter 971.
+    {
+      episode: 973,
+      chapter: 971,
       value: [
         links.orochiKaido,
         links.orochiKomu,
@@ -2456,11 +2467,11 @@ export const wanoRelationships = {
     },
   ],
   'kurozumi-higurashi': [
-    { episode: 970, chapter: 972, source: 'episode', value: [links.higOrochi] },
+    { episode: 970, chapter: 969, value: [links.higOrochi] },
     { episode: 974, chapter: 972, value: [links.higOrochi, links.higKaido] },
   ],
   'kurozumi-semimaru': [
-    { episode: 970, chapter: 972, value: [links.semiOrochi] },
+    { episode: 970, chapter: 969, value: [links.semiOrochi] },
   ],
   'izo': [
     {
