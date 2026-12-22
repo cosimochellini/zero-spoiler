@@ -2337,7 +2337,7 @@ export const dressrosa: OnePieceSaga = {
       ],
       log: {
         it: 'Si è iscritto al torneo del colosseo delle corride per vincere il Frutto Foco Foco. Nella sala d’attesa il suo nome viene fatto insieme a quelli degli altri combattenti famosi arrivati da tanti paesi. C’è chi lo chiama un esploratore fasullo.',
-        en: 'He has entered the tournament of the Corrida Colosseum to win the Flame-Flame Fruit. In the waiting room his name comes up with those of the other famous fighters who have come from many countries. Some call him a made-up explorer.',
+        en: 'He has entered the tournament of the Corrida Colosseum to win the Flame-Flame Fruit. In the waiting room his name comes up with those of the other famous fighters who have come from many countries. Some call him a phony explorer.',
       },
       status: [{ episode: 636, value: 'alive' }],
       affiliation: [

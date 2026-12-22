@@ -28,9 +28,24 @@ const FACTS = [
     chapter: 733,
   },
   { field: 'origin', shows: 'Standing Kingdom', episode: 885, chapter: 904 },
+  {
+    field: 'affiliation',
+    shows: 'Straw Hat Grand Fleet',
+    episode: 745,
+    chapter: 800,
+  },
 ] as const
 
 describe('the facts of Orlumbus', () => {
+  it.each(['role', 'affiliation', 'origin'] as const)(
+    'lists every step of his %s here',
+    (field) => {
+      expect(
+        archive.datedOf(recordIn(archive, 'orlumbus'), field),
+      ).toHaveLength(FACTS.filter((fact) => fact.field === field).length)
+    },
+  )
+
   it.each(FACTS)(
     'opens his $field “$shows” at $episode/$chapter',
     ({ field, shows, episode, chapter }) => {
