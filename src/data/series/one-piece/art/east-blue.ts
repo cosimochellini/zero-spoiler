@@ -1319,7 +1319,7 @@ export const eastBlueArt = {
   // hatched, the grip wrapped. Episode 9 shows it on him, and he knocks out
   // the mansion's guards with it in chapter 27 (episode 11), in the same
   // arc. Into the sea at 33 and back out of it at 34, then Sogeking's mask
-  // from 257, Kabuto from 274 and Kuro Kabuto from 517, in `eastBlueRedrawn`.
+  // from 258, Kabuto from 274 and Kuro Kabuto from 517, in `eastBlueRedrawn`.
   'usopp': USOPP_SLINGSHOT,
 
   // A mansion on a hill, its gate at the foot, a path down to the shore.
@@ -3155,11 +3155,12 @@ export const eastBlueRedrawn: Redrawings = {
     // the plate in his colour with its three wavy blades standing out behind
     // it, a soft edge down each blade, the band across the brow, the far
     // cheek hatched, and no eye holes, so no face. The slingshot is his first
-    // drawing, set down smaller. He first puts the mask on as the Sea Train
-    // heads for Enies Lobby in 257 (ch. 367); Kabuto takes over at 274.
+    // drawing, set down smaller. A stranger in the mask helps Sanji and Franky on
+    // the Sea Train in 257 (ch. 367); they see it is Usopp in 258 (ch. 368), so
+    // it opens there. Kabuto takes over at 274.
     {
-      episode: 257,
-      chapter: 367,
+      episode: 258,
+      chapter: 368,
       value: [...SLINGSHOT_ASIDE, ...SOGEKING_MASK, shadow(80, 186, 64)],
     },
     // Kabuto set down smaller beside the mask in place of the slingshot,

@@ -1725,8 +1725,8 @@ export const dressrosa: OnePieceSaga = {
       relationships: dressrosaRelationships.ideo,
       role: { it: 'Combattente del colosseo', en: 'Colosseum fighter' },
       log: {
-        it: 'Gats lo nomina per primo fra i combattenti da tenere d’occhio nel blocco C: è stato due volte campione del Torneo Centrale di Lotta del Nuovo Mondo.',
-        en: 'Gatz names him first among the fighters to watch in Block C: he has twice been champion of the New World Central Fighting Tournament.',
+        it: 'Gats lo nomina fra i combattenti da tenere d’occhio nel blocco C: è stato due volte campione del Torneo Centrale di Lotta del Nuovo Mondo.',
+        en: 'Gatz names him among the fighters to watch in Block C: he has twice been champion of the New World Central Fighting Tournament.',
       },
       status: [
         { episode: 639, value: 'alive' },

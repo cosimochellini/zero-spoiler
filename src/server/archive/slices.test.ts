@@ -1033,6 +1033,21 @@ describe('a record drawn again later in the story', () => {
     expect(drawnAt({ mode: 'chapter', chapter: 75 })).toBe(shot?.value)
   })
 
+  // #2297: a masked stranger at 257 (chapter 367), Usopp at 258 (chapter 368).
+  it('keeps Sogeking’s mask off Usopp until both media know him', () => {
+    const usopp = filed('usopp')
+    const stages = REDRAWINGS['usopp'] ?? []
+    const dripping = stages[1]?.value
+    const masked = stages[2]?.value
+    const drawnAt = (bookmark: Bookmark): Stroke[] =>
+      characterOf(usopp, readerFor(bookmark, 'en')).visual.strokes
+
+    expect(drawnAt(ep(257))).toBe(dripping)
+    expect(drawnAt(ep(258))).toBe(masked)
+    expect(drawnAt({ mode: 'chapter', chapter: 367 })).toBe(dripping)
+    expect(drawnAt({ mode: 'chapter', chapter: 368 })).toBe(masked)
+  })
+
   it('sets the CP0 mask beside Lucci’s hat only from episode 746', () => {
     const lucci = filed('rob-lucci')
     const hat = DRAWINGS['rob-lucci']

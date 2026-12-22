@@ -498,7 +498,7 @@ describe('the facts a bookmark reaches', () => {
   it.each([
     ['ryuma', 933, 937, 'the Sword God'],
     ['ideo', 645, 715, 'Destruction Cannon'],
-    ['usopp', 257, 367, 'Sogeking'],
+    ['usopp', 258, 368, 'Sogeking'],
     ['boa-hancock', 410, 516, 'Pirate Empress'],
     ['caesar-clown', 588, 663, 'Master'],
   ] as const)(
