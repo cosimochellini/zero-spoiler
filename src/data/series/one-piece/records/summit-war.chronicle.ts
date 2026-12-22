@@ -189,7 +189,7 @@ const SURVIVORS_OF_LEVEL_SIX: Dated<Story> = {
 /** The Blackbeard Pirates fall on Whitebeard: Jesus Burgess, Catarina Devon, Avalo Pizarro. */
 const THE_CREW_FALLS_ON_WHITEBEARD: Dated<Story> = {
   episode: 485,
-  chapter: 577,
+  chapter: 576,
   value: {
     title: {
       it: 'Tutta la ciurma contro Barbabianca',
@@ -1317,7 +1317,7 @@ export const summitWarChronicles = {
   'catarina-devon': [
     {
       episode: 484,
-      chapter: 577,
+      chapter: 576,
       value: {
         title: {
           it: 'La donna più pericolosa',
@@ -1362,7 +1362,7 @@ export const summitWarChronicles = {
   'avalo-pizarro': [
     {
       episode: 484,
-      chapter: 577,
+      chapter: 576,
       value: {
         title: { it: 'Il Re Corrotto', en: 'The Corrupt King' },
         body: {

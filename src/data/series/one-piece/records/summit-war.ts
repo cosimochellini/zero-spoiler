@@ -553,7 +553,7 @@ export const summitWar: OnePieceSaga = {
       id: 'catarina-devon',
       kind: 'character',
       revealedAtEpisode: 484,
-      revealedAtChapter: 577,
+      revealedAtChapter: 576,
       name: { it: 'Katarina Devon', en: 'Catarina Devon' },
       summary: {
         it: 'Una pirata che chiamano la donna più pericolosa del mondo, comparsa sul patibolo di Marineford accanto a Barbanera fra i criminali che il mondo ha cancellato.',
@@ -565,7 +565,7 @@ export const summitWar: OnePieceSaga = {
       id: 'vasco-shot',
       kind: 'character',
       revealedAtEpisode: 484,
-      revealedAtChapter: 577,
+      revealedAtChapter: 576,
       name: { it: 'Vasco Shot', en: 'Vasco Shot' },
       // An ordinary word (Sanji’s Mouton Shot).
       shortNames: { drop: ['Shot'] },
@@ -579,7 +579,7 @@ export const summitWar: OnePieceSaga = {
       id: 'san-juan-wolf',
       kind: 'character',
       revealedAtEpisode: 484,
-      revealedAtChapter: 577,
+      revealedAtChapter: 576,
       name: { it: 'San Juan Wolf', en: 'San Juan Wolf' },
       summary: {
         it: 'Un pirata chiamato Nave da Guerra Colossale, il più grande di tutti gli esseri viventi, che spunta da dietro il quartier generale della Marina insieme ai Pirati di Barbanera.',
@@ -591,7 +591,7 @@ export const summitWar: OnePieceSaga = {
       id: 'avalo-pizarro',
       kind: 'character',
       revealedAtEpisode: 484,
-      revealedAtChapter: 577,
+      revealedAtChapter: 576,
       name: { it: 'Avalo Pizarro', en: 'Avalo Pizarro' },
       summary: {
         it: 'Un pirata chiamato il Re Corrotto, uno dei criminali che il mondo ha cancellato per la loro crudeltà, ricomparso sul patibolo di Marineford accanto a Barbanera.',
@@ -2469,10 +2469,11 @@ export const summitWar: OnePieceSaga = {
         it: 'Ivankov la nomina fra i pirati del sesto livello di Impel Down e la chiama la donna più pericolosa del mondo, per crimini che i giornali si sono rifiutati di raccontare. A Marineford compare sul patibolo insieme a Barbanera, presentata come la Cacciatrice della Luna Crescente. Quello che ha fatto per finire laggiù non è scritto da nessuna parte.',
         en: 'Ivankov names her among the pirates of Impel Down’s sixth level and calls her the most dangerous woman in the world, for crimes the papers refused to print. At Marineford she appears on the scaffold with Blackbeard, announced as the Crescent Moon Hunter. What she did to end up down there is written nowhere at all.',
       },
-      status: [{ episode: 484, value: 'alive' }],
+      status: [{ episode: 484, chapter: 576, value: 'alive' }],
       affiliation: [
         {
           episode: 484,
+          chapter: 576,
           factions: ['blackbeard-pirates'],
           value: {
             it: 'Pirati di Barbanera; ex prigioniera del sesto livello di Impel Down',
@@ -2495,6 +2496,7 @@ export const summitWar: OnePieceSaga = {
       epithet: [
         {
           episode: 484,
+          chapter: 576,
           value: {
             it: 'Cacciatrice della Luna Crescente',
             en: 'Crescent Moon Hunter',
@@ -2516,16 +2518,21 @@ export const summitWar: OnePieceSaga = {
         it: 'Il suo nome è fra quelli che Ivankov pronuncia parlando del sesto livello di Impel Down, dove finisce chi ha commesso crimini troppo crudeli per i giornali. A Marineford spunta sul patibolo accanto a Barbanera, presentato come il Beone. La sua esistenza era stata cancellata, e adesso è in mezzo alla guerra.',
         en: 'His name is among those Ivankov gives when he talks about the sixth level of Impel Down, where people end up for crimes too cruel for the papers. At Marineford he turns up on the scaffold beside Blackbeard, announced as the Heavy Drinker. His existence had been erased, and now he stands in the middle of the war.',
       },
-      status: [{ episode: 484, value: 'alive' }],
+      status: [{ episode: 484, chapter: 576, value: 'alive' }],
       affiliation: [
         {
           episode: 484,
+          chapter: 576,
           factions: ['blackbeard-pirates'],
           value: LEVEL_SIX_ESCAPEE,
         },
       ],
       epithet: [
-        { episode: 484, value: { it: 'il Beone', en: 'Heavy Drinker' } },
+        {
+          episode: 484,
+          chapter: 576,
+          value: { it: 'il Beone', en: 'Heavy Drinker' },
+        },
       ],
       // Pinned at 1087, where he first breathes fire with it (1121).
       devilFruit: [
@@ -2539,10 +2546,11 @@ export const summitWar: OnePieceSaga = {
         it: 'Lo chiamano il più grande di tutti gli esseri viventi, e a Marineford lo si vede prima ancora di sapere chi è: qualcosa di enorme dietro il quartier generale della Marina. Ivankov lo aveva nominato fra i pirati del sesto livello di Impel Down, la Nave da Guerra Colossale. Adesso arriva insieme ai Pirati di Barbanera, e la Marina lo riconosce subito.',
         en: 'They call him the biggest of all living things, and at Marineford he is seen before anyone knows who he is: something enormous behind Marine headquarters. Ivankov had named him among the pirates of Impel Down’s sixth level, the Colossal Battleship. Now he arrives with the Blackbeard Pirates, and the Marines know him at once.',
       },
-      status: [{ episode: 484, value: 'alive' }],
+      status: [{ episode: 484, chapter: 576, value: 'alive' }],
       affiliation: [
         {
           episode: 484,
+          chapter: 576,
           factions: ['blackbeard-pirates'],
           value: LEVEL_SIX_ESCAPEE,
         },
@@ -2550,6 +2558,7 @@ export const summitWar: OnePieceSaga = {
       epithet: [
         {
           episode: 484,
+          chapter: 576,
           value: { it: 'Nave da Guerra Colossale', en: 'Colossal Battleship' },
         },
       ],
@@ -2565,10 +2574,11 @@ export const summitWar: OnePieceSaga = {
         it: 'A Marineford sale sul patibolo insieme a Barbanera, uno dei criminali più feroci, la cui esistenza è stata cancellata per la loro crudeltà. La Marina lo riconosce e lo chiama per nome: il Re Corrotto. Che cosa abbia fatto per meritarsi quel nome non viene detto.',
         en: 'At Marineford he stands on the scaffold with Blackbeard, one of the most heinous criminals, whose existence was erased because of their brutality. The Marines know him and call him by name: the Corrupt King. What he did to earn that name is not said.',
       },
-      status: [{ episode: 484, value: 'alive' }],
+      status: [{ episode: 484, chapter: 576, value: 'alive' }],
       affiliation: [
         {
           episode: 484,
+          chapter: 576,
           factions: ['blackbeard-pirates'],
           value: LEVEL_SIX_ESCAPEE,
         },
@@ -2585,7 +2595,11 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 484, value: { it: 'il Re Corrotto', en: 'Corrupt King' } },
+        {
+          episode: 484,
+          chapter: 576,
+          value: { it: 'il Re Corrotto', en: 'Corrupt King' },
+        },
       ],
       // Ch 1080 / ep 1113: Pizarro merges with Hachinosu.
       devilFruit: [
@@ -2646,10 +2660,11 @@ export const summitWar: OnePieceSaga = {
         it: 'Comanda la terza divisione della ciurma di Barbabianca ed è largo quanto una porta. Si copre il corpo di diamante e incassa colpi che dovrebbero attraversarlo, restando dove si trova. Parla poco e sta vicino al vecchio, perché è lì che serve.',
         en: 'He commands the third division of Whitebeard’s crew and is as wide as a doorway. He covers his body in diamond and takes blows that ought to go straight through him without giving ground. He says little and stays near the old man, because that is where he is needed.',
       },
-      status: [{ episode: 463, value: 'alive' }],
+      status: [{ episode: 463, chapter: 556, value: 'alive' }],
       affiliation: [
         {
           episode: 463,
+          chapter: 556,
           factions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbabianca, comandante della terza divisione',
@@ -2666,9 +2681,15 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 463, value: { it: 'Jozu il Diamante', en: 'Diamond Jozu' } },
+        {
+          episode: 463,
+          chapter: 556,
+          value: { it: 'Jozu il Diamante', en: 'Diamond Jozu' },
+        },
       ],
-      devilFruit: [{ episode: 463, value: ['sparkle-sparkle-fruit'] }],
+      devilFruit: [
+        { episode: 463, chapter: 556, value: ['sparkle-sparkle-fruit'] },
+      ],
     },
     'vista': {
       relationships: summitWarRelationships.vista,
@@ -3254,10 +3275,11 @@ export const summitWar: OnePieceSaga = {
         it: 'È un gigante con la divisa della Marina, il cappello, la cravatta e il cappotto sulle spalle, di guardia davanti al patibolo insieme agli altri giganti. Quando un gigante ancora più alto carica la baia, ammette che è la prima volta che deve alzare gli occhi per guardare qualcuno. È il primo a lanciarglisi contro, e la sua sciabola si spezza contro la lama dell’altro.',
         en: 'He is a giant in Marine uniform, cap, tie and coat over his shoulders, standing guard before the scaffold with the other giants. When a giant taller still charges the bay, he admits it is the first time he has had to look up at anyone. He is the first to go at him, and his sabre shatters against the other’s blade.',
       },
-      status: [{ episode: 464, value: 'alive' }],
+      status: [{ episode: 464, chapter: 555, value: 'alive' }],
       affiliation: [
         {
           episode: 464,
+          chapter: 555,
           value: {
             it: 'Marina, viceammiraglio, squadra dei giganti',
             en: 'Marines, vice admiral, Giant Squad',
@@ -3300,10 +3322,11 @@ export const summitWar: OnePieceSaga = {
         it: 'Comanda la tredicesima divisione e porta un elmo con un paio di corna da bufalo e due grandi spade. Nella baia va dritto contro Doflamingo con i suoi uomini, ma prima che possa colpirlo il suo corpo smette di obbedirgli: le spade si alzano contro i compagni, e lui riesce solo a gridargli di stare lontani.',
         en: 'He commands the thirteenth division and wears a helmet with a pair of buffalo horns, and two great swords. In the bay he goes straight at Doflamingo with his men, but before he can strike his body stops obeying him: his swords turn on his crewmates, and all he can do is shout at them to keep away.',
       },
-      status: [{ episode: 465, value: 'alive' }],
+      status: [{ episode: 465, chapter: 556, value: 'alive' }],
       affiliation: [
         {
           episode: 465,
+          chapter: 556,
           value: {
             it: 'Pirati di Barbabianca, comandante della tredicesima divisione',
             en: 'Whitebeard Pirates, thirteenth division commander',
@@ -3311,7 +3334,11 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 465, value: { it: 'Bufalo d’acqua', en: 'Water Buffalo' } },
+        {
+          episode: 465,
+          chapter: 556,
+          value: { it: 'Bufalo d’acqua', en: 'Water Buffalo' },
+        },
       ],
     },
     'blenheim': {
@@ -3350,10 +3377,11 @@ export const summitWar: OnePieceSaga = {
         it: 'È il serpente che accompagna l’imperatrice dalla nave fino al campo di battaglia, bianco a macchie rosa, con un teschio cornuto calato sulla testa come un elmo. Si arrotola sotto di lei per farle da trono, e non se ne allontana mai di molto. È a Salomè che l’imperatrice, in mezzo alla guerra, confida di non riuscire a smettere di preoccuparsi per Rufy.',
         en: 'She is the snake that goes with the empress from her ship to the battlefield, white with pink spots, a horned skull pulled down over her head like a helmet. Salome coils beneath the empress to serve as her throne, and never strays far from her. It is to Salome that the empress, in the middle of a war, confides that she cannot stop worrying about Luffy.',
       },
-      status: [{ episode: 484, value: 'alive' }],
+      status: [{ episode: 484, chapter: 575, value: 'alive' }],
       affiliation: [
         {
           episode: 484,
+          chapter: 575,
           value: {
             it: 'Pirate Kuja, serpente dell’imperatrice',
             en: 'Kuja Pirates, the empress’s snake',

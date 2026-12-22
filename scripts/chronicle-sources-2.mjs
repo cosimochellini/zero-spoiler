@@ -53,7 +53,7 @@ const SUMMIT_WAR_BALTIGO_CALL = {
 
 const SUMMIT_WAR_CREW_ON_WHITEBEARD = {
   source: 'https://onepiece.fandom.com/wiki/Episode_485',
-  note: 'Chapter 576 and episode 485 (Chapter_576, Episode_485): Whitebeard nearly kills Teach, the crew attacks him with pistols and blades, he dies standing (his deceased step, 485/576); Burgess, Devon, Pizarro, Laffitte and Shiryu are in Episode_485’s cast (Burgess page Qref chap=576 ep=485; Devon page Qref chap=576 ep=484 ep2=485; Pizarro page Qref chap=576 ep=485). Filed at chapter 577, a chapter late, because Devon’s and Pizarro’s records open there. Added after the independent verifier (#2131). Laffitte’s and Shiryu’s own 485/576 stories tell their side of the same attack under other titles. A shared story (#1999) filed under Jesus Burgess, Catarina Devon and Avalo Pizarro, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_577',
+  note: 'Chapter 576 and episode 485 (Chapter_576, Episode_485): Whitebeard nearly kills Teach, the crew attacks him with pistols and blades, he dies standing (his deceased step, 485/576); Burgess, Devon, Pizarro, Laffitte and Shiryu are in Episode_485’s cast (Burgess page Qref chap=576 ep=485; Devon page Qref chap=576 ep=484 ep2=485; Pizarro page Qref chap=576 ep=485). Added after the independent verifier (#2131). Laffitte’s and Shiryu’s own 485/576 stories tell their side of the same attack under other titles. A shared story (#1999) filed under Jesus Burgess, Catarina Devon and Avalo Pizarro, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_576',
 }
 
 export const THRILLER_BARK_COFFIN = {
@@ -171,7 +171,7 @@ export const CHRONICLE_SOURCES_2 = {
       source: 'https://onepiece.fandom.com/wiki/Episode_325',
       note: 'Chapters 440–441 and episode 325 (Chapter_440, Chapter_441, Episode_325; Burgess page Qref chap=440 chap2=441 ep=325): Ace catches up with Teach on Banaro Island, refuses to join, Augur shoots him, Burgess throws a building at him (a house in the chapter, a hotel in the episode) and Ace burns it; Teach yells that they are out of their league; the crew flees saying Teach is about to go wild. Looting: Episode_325 (Burgess carrying a sack) and the Laffitte page (ransacking the village, chap=434 ep=325). Dragging Doc Q and Stronger (episode only) is left out. https://onepiece.fandom.com/wiki/Chapter_441',
     },
-    '485:577': SUMMIT_WAR_CREW_ON_WHITEBEARD,
+    '485:576': SUMMIT_WAR_CREW_ON_WHITEBEARD,
     '634:704': {
       source: 'https://onepiece.fandom.com/wiki/Episode_634',
       note: 'Chapter 704 (pages 17–19) and episode 634 (Chapter_704, Episode_634; Burgess page Qref name=c704 chap=704 page=17-19 ep=634): the A Block battle royale ends and the announcer reveals the winner, Jesus Burgess, captain of the first ship of Blackbeard’s crew (his first-ship affiliation step, 634/704). The paper bag and “Mr. Store” are not in either summary and are left out; the prize is not named, since the fruit is filed on its own record. https://onepiece.fandom.com/wiki/Chapter_704',
@@ -246,11 +246,11 @@ export const CHRONICLE_SOURCES_2 = {
     },
   },
   'catarina-devon': {
-    '484:577': {
+    '484:576': {
       source: 'https://onepiece.fandom.com/wiki/Episode_484',
-      note: 'Threshold entry. Chapters 575–576 (pages 2–3) and episode 484 (Episode_484: Blackbeard explains he used the Warlord title to break into Impel Down and free the Level 6 prisoners, Sanjuan Wolf, Pizarro, Shot, Shiryu and Devon; Chapter_576: the Level 6 escapees are introduced; Devon page Qref name=debut): the epithet and “most dangerous woman in the world” are the record’s own (Ivankov, Qref name=c538 chap=538 ep=440). The giant behind the headquarters is left out. https://onepiece.fandom.com/wiki/Chapter_577',
+      note: 'Threshold entry. Chapters 575–576 (pages 2–3) and episode 484 (Episode_484: Blackbeard explains he used the Warlord title to break into Impel Down and free the Level 6 prisoners, Sanjuan Wolf, Pizarro, Shot, Shiryu and Devon; Chapter_576: the names of the pirates who joined the crew are revealed, so her record opens there, not at 575, where she is only seen; Devon page Qref name=debut): the epithet and “most dangerous woman in the world” are the record’s own (Ivankov, Qref name=c538 chap=538 ep=440). The giant behind the headquarters is left out. https://onepiece.fandom.com/wiki/Chapter_576',
     },
-    '485:577': SUMMIT_WAR_CREW_ON_WHITEBEARD,
+    '485:576': SUMMIT_WAR_CREW_ON_WHITEBEARD,
     '490:581': SUMMIT_WAR_LEVEL_SIX,
     '513:595': {
       source: 'https://onepiece.fandom.com/wiki/Episode_513',
@@ -264,11 +264,11 @@ export const CHRONICLE_SOURCES_2 = {
     '1141:1107': EGGHEAD_A_TOUCH_FROM_DEVON,
   },
   'avalo-pizarro': {
-    '484:577': {
+    '484:576': {
       source: 'https://onepiece.fandom.com/wiki/Episode_484',
-      note: 'Threshold entry. Chapters 575–576 (pages 2–3) and episode 484 (Episode_484: Blackbeard says he used the Warlord title to get into Impel Down and free the Level 6 prisoners, Pizarro among them; Chapter_576: the escapees are introduced; Pizarro page Qref chap=575 ep=484). The Marines knowing him and the epithet are the record’s own (summary, log, epithet step at 484). https://onepiece.fandom.com/wiki/Chapter_577',
+      note: 'Threshold entry. Chapters 575–576 (pages 2–3) and episode 484 (Episode_484: Blackbeard says he used the Warlord title to get into Impel Down and free the Level 6 prisoners, Pizarro among them; Chapter_576: the names of the pirates who joined the crew are revealed, so his record opens there, not at 575, where he is only seen; Pizarro page Qref chap=575 ep=484). The Marines knowing him and the epithet are the record’s own (summary, log, epithet step at 484). https://onepiece.fandom.com/wiki/Chapter_576',
     },
-    '485:577': SUMMIT_WAR_CREW_ON_WHITEBEARD,
+    '485:576': SUMMIT_WAR_CREW_ON_WHITEBEARD,
     '490:581': SUMMIT_WAR_LEVEL_SIX,
     '513:595': {
       source: 'https://onepiece.fandom.com/wiki/Episode_513',
