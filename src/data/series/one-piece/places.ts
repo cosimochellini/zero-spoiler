@@ -38,8 +38,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'The Marine base tower',
     },
     log: {
-      it: 'La prima terra su cui la ciurma mette piede, se due persone senza nave si possono chiamare ciurma. La base tiene la città come una caserma, i marinai temono il proprio capitano più dei pirati, e nel cortile un cacciatore di pirati è legato a un palo da giorni, senza mangiare, per un patto con il figlio del capitano.',
-      en: 'The first land the crew sets foot on, if two people with no ship can be called a crew. The base runs the town like a barracks, the Marines fear their own captain more than any pirate, and in the yard a pirate hunter has been tied to a post for days, unfed, over a deal with the captain’s son.',
+      it: 'La prima terra su cui la ciurma mette piede, se due persone senza nave si possono chiamare ciurma. La base tiene la città come una caserma, i marinai temono il proprio capitano più dei pirati, e nel cortile un cacciatore di pirati è legato a un palo per un patto con il figlio del capitano.',
+      en: 'The first land the crew sets foot on, if two people with no ship can be called a crew. The base runs the town like a barracks, the Marines fear their own captain more than any pirate, and in the yard a pirate hunter is tied to a post over a deal with the captain’s son.',
     },
     filedHere: ['roronoa-zoro', 'rika'],
   },

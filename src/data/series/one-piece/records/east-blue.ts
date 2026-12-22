@@ -2304,8 +2304,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.zeff,
       role: { it: 'Proprietario del Baratie', en: 'Owner of the Baratie' },
       log: {
-        it: 'Il ristorante galleggiante è suo, e ne dirige la cucina. Ha una gamba di legno. Un ragazzo gli ha sfondato il tetto con una palla di cannone e non ha i soldi per pagare i danni: lui lo fa lavorare come sguattero per un anno, e non accetta trattative.',
-        en: 'The floating restaurant is his, and he heads its kitchen. He has a peg leg. A boy put a cannonball through his roof and has no money for the damage: he makes him work it off as a chore boy for a year, and will not bargain.',
+        it: 'Il ristorante galleggiante è suo, e ne dirige la cucina. Ha una gamba di legno. Un ragazzo gli ha sfondato il tetto con una palla di cannone e non ha i soldi per pagare i danni: Zef lo fa lavorare come sguattero per un anno, e non accetta trattative.',
+        en: 'The floating restaurant is his, and he heads its kitchen. He has a peg leg. A boy put a cannonball through his roof and has no money for the damage: Zeff makes him work it off as a chore boy for a year, and will not bargain.',
       },
       status: [{ episode: 20, value: 'alive' }],
       affiliation: [
@@ -2774,8 +2774,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'Nojiko’s and Nami’s foster mother',
       },
       log: {
-        it: 'Nojiko e Nami sono sorelle adottive, e lei le ha cresciute nella casa tra i mandarini di Coconut Village. Nojiko racconta a Usop che chi le ha adottate è morto. Quando racconta alla ciurma il passato di Nami, comincia da lei.',
-        en: 'Nojiko and Nami are adopted sisters, and she brought them up in the house among the mandarin trees of Cocoyasi. Nojiko tells Usopp that their foster parent is dead. When she tells the crew about Nami’s past, she starts with her.',
+        it: 'Nojiko e Nami sono sorelle adottive, e lei le ha cresciute nella casa tra i mandarini di Coconut Village. Nojiko racconta a Usop che chi le ha adottate è morto, e quando racconta alla ciurma il passato di Nami comincia da Bellmer.',
+        en: 'Nojiko and Nami are adopted sisters, and she brought them up in the house among the mandarin trees of Cocoyasi. Nojiko tells Usopp that their foster parent is dead, and when she tells the crew about Nami’s past she starts with Bell-mère.',
       },
       status: [
         // Dead before she is met: Nojiko says their foster parent is dead at
