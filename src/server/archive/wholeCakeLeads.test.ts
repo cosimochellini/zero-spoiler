@@ -631,11 +631,23 @@ describe('the Whole Cake Island leads’ chronicles', () => {
   )
 })
 
+const CUFFS = /cuffs|manett/iu
+const FAKE = /\bfak|swap|switch|\bfint|\bfals|scambi/iu
+
+/** Whether one sentence, in English or Italian, tells the cuffs are fakes. */
+function tellsFakeCuffs(text: string): boolean {
+  return text
+    .split('.')
+    .some((sentence) => CUFFS.test(sentence) && FAKE.test(sentence))
+}
+
 // The anime tells the cuffs are fakes in episode 820; 819 gave it away (#2256).
 describe('Sanji’s fake cuffs', () => {
   it('are told to him and by Reiju at 820/852, and by nobody before', () => {
     const told = archive.stories
-      .filter(({ story }) => /cuffs[^.]*fakes/u.test(story.body.en))
+      .filter(({ story: { body, title } }) =>
+        tellsFakeCuffs([title.en, body.en, title.it, body.it].join('. ')),
+      )
       .map(({ character, gate }) => [
         character.id,
         gate.revealedAtEpisode,

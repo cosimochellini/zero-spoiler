@@ -17832,6 +17832,16 @@
       "contentSha256": "c8c63c4b76462d88058225d4c61246af3db584bcbce73551562a8401194c0899",
       "locale": "en"
     },
+    "en-Sanji/History/During_and_After_the_Timeskip.json": {
+      "locale": "en",
+      "title": "Sanji/History/During and After the Timeskip",
+      "revision": 2141294,
+      "revisionDate": "2026-12-14T21:10:10Z",
+      "url": "https://onepiece.fandom.com/wiki/Sanji/History/During_and_After_the_Timeskip",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2141294",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2141294",
+      "contentSha256": "df4aa0f8129dbc531803b367b02b94a792bd4b8fe6e883cf663b6f0c60da0371"
+    },
     "en-Sanjuan_Wolf.r2131579.json": {
       "title": "Sanjuan Wolf",
       "revision": 2131579,
