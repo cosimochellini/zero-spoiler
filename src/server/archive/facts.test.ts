@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { getCharacter } from '~/data/series/one-piece/characters'
 import type { Entity } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
+import type { Bookmark } from '~/lib/progress/episode'
 import {
   opCharacterPage as characterPage,
   opReaderFor as readerFor,
@@ -492,6 +493,37 @@ describe('the facts a bookmark reaches', () => {
       }
     },
   )
+
+  // #2297: the pair at which both media have said each epithet.
+  it.each([
+    ['ryuma', 933, 937, 'the Sword God'],
+    ['ideo', 645, 715, 'Destruction Cannon'],
+    ['usopp', 257, 367, 'Sogeking'],
+    ['boa-hancock', 410, 516, 'Pirate Empress'],
+    ['caesar-clown', 588, 663, 'Master'],
+  ] as const)(
+    'opens the epithet of %s at episode %i and chapter %i',
+    (...[id, episode, chapter, epithet]) => {
+      const shown = (bookmark: Bookmark): string | undefined =>
+        factsOf(onFile(id), readerFor(bookmark, 'en')).epithet
+
+      expect(shown({ mode: 'episode', episode: episode - 1 })).toBeUndefined()
+      expect(shown({ mode: 'episode', episode })).toBe(epithet)
+      expect(shown({ mode: 'chapter', chapter: chapter - 1 })).toBeUndefined()
+      expect(shown({ mode: 'chapter', chapter })).toBe(epithet)
+    },
+  )
+
+  it.each([
+    ['en', 'Destruction Cannon'],
+    ['it', 'Cannone Distruttore'],
+  ] as const)('introduces Ideo without his epithet (%s)', (locale, epithet) => {
+    const at: Bookmark = { mode: 'episode', episode: 639 }
+    const page = JSON.stringify(characterPage('ideo', at, locale))
+
+    expect(page).toContain('Ideo')
+    expect(page).not.toContain(epithet)
+  })
 
   it.each(['en', 'it'] as const)(
     'calls Wyper the Berserker only from episode 169 and chapter 256 (%s)',

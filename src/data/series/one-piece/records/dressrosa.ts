@@ -327,8 +327,8 @@ export const dressrosa: OnePieceSaga = {
       unanchored: true,
       name: { it: 'Ideo', en: 'Ideo' },
       summary: {
-        it: 'Un combattente dalle braccia lunghe, due volte campione del Torneo Centrale di Lotta del Nuovo Mondo, che il colosseo presenta come Cannone Distruttore fra i combattenti del blocco C.',
-        en: 'A fighter with long arms, twice champion of the New World Central Fighting Tournament, whom the colosseum announces as Destruction Cannon among the fighters of Block C.',
+        it: 'Un combattente dalle braccia lunghe, due volte campione del Torneo Centrale di Lotta del Nuovo Mondo, che il colosseo presenta fra i combattenti del blocco C.',
+        en: 'A fighter with long arms, twice champion of the New World Central Fighting Tournament, whom the colosseum announces among the fighters of Block C.',
       },
       visual: { art: 'ideo', tint: 'orange' },
     },
@@ -1118,7 +1118,9 @@ export const dressrosa: OnePieceSaga = {
           value: { it: 'Prigioniero di Big Mom', en: 'Big Mom’s prisoner' },
         },
       ],
-      epithet: [{ episode: 588, value: { it: 'Maestro', en: 'Master' } }],
+      epithet: [
+        { episode: 588, chapter: 663, value: { it: 'Maestro', en: 'Master' } },
+      ],
       devilFruit: [{ episode: 594, chapter: 664, value: ['gas-gas-fruit'] }],
       bounty: [{ episode: 589, value: 300_000_000 }],
     },
@@ -1723,8 +1725,8 @@ export const dressrosa: OnePieceSaga = {
       relationships: dressrosaRelationships.ideo,
       role: { it: 'Combattente del colosseo', en: 'Colosseum fighter' },
       log: {
-        it: 'Gats lo nomina per primo fra i combattenti da tenere d’occhio nel blocco C: Cannone Distruttore, due volte campione del Torneo Centrale di Lotta del Nuovo Mondo.',
-        en: 'Gatz names him first among the fighters to watch in Block C: Destruction Cannon, twice champion of the New World Central Fighting Tournament.',
+        it: 'Gats lo nomina per primo fra i combattenti da tenere d’occhio nel blocco C: è stato due volte campione del Torneo Centrale di Lotta del Nuovo Mondo.',
+        en: 'Gatz names him first among the fighters to watch in Block C: he has twice been champion of the New World Central Fighting Tournament.',
       },
       status: [
         { episode: 639, value: 'alive' },
@@ -1748,8 +1750,10 @@ export const dressrosa: OnePieceSaga = {
         { episode: 745, chapter: 800, value: GRAND_FLEET },
       ],
       epithet: [
+        // The title of episode 645 says it, in the match of chapter 715.
         {
-          episode: 639,
+          episode: 645,
+          chapter: 715,
           value: { it: 'Cannone Distruttore', en: 'Destruction Cannon' },
         },
       ],
