@@ -289,6 +289,8 @@ export const dressrosa: OnePieceSaga = {
     {
       id: 'cavendish',
       kind: 'character',
+      // Episode 633 ends as he appears; episode 634 has his caption, with crew,
+      // epithets and bounty, so the record waits for it.
       revealedAtEpisode: 634,
       revealedAtChapter: 704,
       name: { it: 'Cavendish', en: 'Cavendish' },

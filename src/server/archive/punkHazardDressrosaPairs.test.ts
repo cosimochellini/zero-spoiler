@@ -215,6 +215,27 @@ const FACTS = [
     episode: 634,
     chapter: 704,
   },
+  {
+    owner: 'dagama',
+    field: 'chronicle',
+    shows: 'Plots in the waiting room',
+    episode: 633,
+    chapter: 706,
+  },
+  {
+    owner: 'abdullah',
+    field: 'chronicle',
+    shows: 'Former bounty hunters',
+    episode: 633,
+    chapter: 706,
+  },
+  {
+    owner: 'jeet',
+    field: 'chronicle',
+    shows: 'Named in one breath',
+    episode: 633,
+    chapter: 706,
+  },
 ] as const
 
 describe('the Punk Hazard and Dressrosa facts', () => {

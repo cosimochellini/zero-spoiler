@@ -654,7 +654,7 @@ export const dressrosaChronicles = {
   'dagama': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: {
           it: 'Trame nella sala d’attesa',
@@ -752,7 +752,7 @@ export const dressrosaChronicles = {
   'abdullah': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: { it: 'Ex cacciatori di taglie', en: 'Former bounty hunters' },
         body: {
@@ -795,7 +795,7 @@ export const dressrosaChronicles = {
   'jeet': [
     {
       episode: 633,
-      chapter: 708,
+      chapter: 706,
       value: {
         title: { it: 'Nominati in un fiato', en: 'Named in one breath' },
         body: {
