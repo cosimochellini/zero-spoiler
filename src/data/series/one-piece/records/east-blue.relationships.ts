@@ -2892,7 +2892,7 @@ export const eastBlueRelationships = {
     },
     {
       episode: 441,
-      chapter: 540,
+      chapter: 539,
       value: [
         retained.monkeyDDragonMonkeyDLuffySon,
         retained.monkeyDDragonEmporioIvankovRevolutionaryComrade,

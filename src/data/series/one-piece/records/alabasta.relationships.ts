@@ -2140,10 +2140,9 @@ export const alabastaRelationships = {
       chapter: 536,
       value: [retained.bonLuffyPrison, retained.bonSanji],
     },
-    // Healing card waits for Ivankov's endpoint (chapter 540).
     {
-      episode: 443,
-      chapter: 540,
+      episode: 440,
+      chapter: 538,
       value: [retained.bonLuffyPrison, retained.bonIvankov, retained.bonSanji],
     },
     {

@@ -3232,11 +3232,10 @@ export const summitWarRedrawn: Redrawings = {
   'emporio-ivankov': [
     // The crowns plain, and beside them a gloved fist from the right whose
     // finger has become a syringe needle, in his colour: he injects Bellett
-    // with hormones and turns him into a woman at 439 (ch. 537 p. 16-17),
-    // pinned at the record's chapter, 540.
+    // with hormones and turns him into a woman at 439 (ch. 537 p. 16-17).
     {
       episode: 439,
-      chapter: 540,
+      chapter: 537,
       value: [
         ...IVANKOV_STAGE,
         ...softened(IVANKOV_CROWNS),
@@ -3257,13 +3256,11 @@ export const summitWarRedrawn: Redrawings = {
     // The crowns plain on the stage, and the Revolutionaries' plain
     // triangular pennant on a pole beside them, in his colour, with no
     // letters: he tells Luffy he is one of the army's leaders at 441
-    // (ch. 539 p. 13). The record's chapter, 540, already holds the needle,
-    // and two stages cannot share a chapter, so this one waits for 541, a
-    // chapter late. The needle hand is left out so the stage stays readable
-    // at tile size.
+    // (ch. 539 p. 13). The needle hand is left out so the stage stays
+    // readable at tile size.
     {
       episode: 441,
-      chapter: 541,
+      chapter: 539,
       value: [
         ...IVANKOV_STAGE,
         ...softened(IVANKOV_CROWNS),
