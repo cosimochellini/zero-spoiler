@@ -1,8 +1,27 @@
-import { type Drawings, moved, type Redrawings } from '~/data/art/stroke'
+import {
+  type Drawings,
+  moved,
+  type Redrawings,
+  type Stroke,
+} from '~/data/art/stroke'
 import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
 import { zevilArt } from './zevil'
 import { TROUPE_SPIDER } from './zoldyck'
+
+const ILLUMI_NEEDLE: Stroke[] = [
+  { d: circle(88, 46, 17), role: 'accent' },
+  { d: 'M71 47 C73 57 103 57 105 47', role: 'soft' },
+  { d: 'M76 38 Q80 32 88 31', role: 'soft' },
+  { d: 'M86 62 L92 57 M92 61 L100 54 M98 58 L103 53', role: 'ambient' },
+  { d: ellipse(86.5, 65, 5, 2), role: 'soft' },
+  { d: 'M81.5 66 L70 170 L91.5 66' },
+  { d: 'M86.5 68 L70.5 165', role: 'soft' },
+  {
+    d: 'M89 80 L87.5 84 M87.3 100 L85.6 104 M85.4 120 L83.8 124',
+    role: 'ambient',
+  },
+]
 
 export const FINAL_PHASE_DRAWINGS = {
   // Masta’s black sunglasses, seen with the referee’s suit in episode 19 /
@@ -25,18 +44,19 @@ export const FINAL_PHASE_DRAWINGS = {
   // of his ear to become Illumi again, episode 20 / chapter 35. A single
   // pin upright, where the disguise's pins fan out; no face, no later throw.
   illumi: [
-    { d: circle(88, 46, 17), role: 'accent' },
-    { d: 'M71 47 C73 57 103 57 105 47', role: 'soft' },
-    { d: 'M76 38 Q80 32 88 31', role: 'soft' },
-    { d: 'M86 62 L92 57 M92 61 L100 54 M98 58 L103 53', role: 'ambient' },
-    { d: ellipse(86.5, 65, 5, 2), role: 'soft' },
-    { d: 'M81.5 66 L70 170 L91.5 66' },
-    { d: 'M86.5 68 L70.5 165', role: 'soft' },
     {
-      d: 'M89 80 L87.5 84 M87.3 100 L85.6 104 M85.4 120 L83.8 124',
+      d: 'M75 15 C29 10 18 46 20 85 Q22 146 6 167 L27 159 L24 173 Q56 158 52 99 L49 70 Q48 46 75 30 Q110 46 109 74 L105 121 Q104 158 135 175 L131 158 L154 169 Q140 145 140 74 Q139 10 75 15 Z',
+    },
+    {
+      d: 'M75 15 V30 M57 28 C17 58 51 115 24 151 M105 32 C139 59 107 109 133 148 M43 60 Q38 83 46 112 Q47 131 38 144',
+      role: 'soft',
+    },
+    {
+      d: 'M27 86 l6 -12 M27 104 l6 -12 M26 122 l7 -12 M128 79 l6 -12 M128 97 l7 -12 M129 115 l7 -12',
       role: 'ambient',
     },
-    shadow(80, 186, 30),
+    ...moved(ILLUMI_NEEDLE, 'translate(7 34) scale(0.85)'),
+    shadow(80, 186, 60),
   ],
 } satisfies Drawings
 
@@ -58,8 +78,8 @@ export const finalPhaseRedrawn: Redrawings = {
       chapter: 377,
       source: 'chapter',
       value: [
-        ...FINAL_PHASE_DRAWINGS.illumi,
-        ...moved(TROUPE_SPIDER, 'translate(36 100) scale(1.6)'),
+        ...moved(FINAL_PHASE_DRAWINGS.illumi, 'translate(49 20) scale(0.7)'),
+        ...moved(TROUPE_SPIDER, 'translate(29 100) scale(1.25)'),
       ],
     },
   ],

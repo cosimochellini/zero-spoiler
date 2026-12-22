@@ -10,6 +10,8 @@ import { chimeraAntReturningRedrawn } from './chimera-ant-returning'
 import {
   CHIMERA_ANT_ROYALS_DRAWINGS,
   chimeraAntRoyalsRedrawn,
+  MERUEM_SHELL,
+  MERUEM_TAIL,
   POUF_SHIRT,
   YOUPI_ROCK,
   YOUPI_SHELL,
@@ -288,16 +290,17 @@ export const chimeraAntPhase5Redrawn: Redrawings = {
       episode: 128,
       chapter: 301,
       value: [
-        ...CHIMERA_ANT_ROYALS_DRAWINGS.meruem.slice(0, -1),
+        ...MERUEM_SHELL,
+        ...MERUEM_TAIL,
         {
-          d: 'M116 70 C124 42 142 16 154 14 C160 18 154 48 118 80 M118 92 C134 80 152 74 157 82 C160 94 140 102 118 100',
+          d: 'M113 136 C128 115 147 106 154 112 Q156 125 113 144 M112 151 Q155 128 155 145 Q152 156 110 158',
           role: 'soft',
         },
-        { d: 'M118 76 Q134 46 152 20 M120 96 Q138 88 154 84', role: 'soft' },
-        shadow(70, 168, 60),
+        { d: 'M118 137 L142 119 M119 153 L143 146', role: 'ambient' },
+        shadow(80, 191, 62),
       ],
     },
-    // The same tail lowered to the floor, flat, the stinger in tint resting
+    // The tail rests beneath the shell, the stinger in tint resting
     // at its end: he dies holding Komugi's hand over the Gungi board,
     // episode 135 / chapter 318. The board is Komugi's drawing, so it is
     // not here; nor are the wings, which he grows only to fly.
@@ -305,10 +308,8 @@ export const chimeraAntPhase5Redrawn: Redrawings = {
       episode: 135,
       chapter: 318,
       value: [
-        ...moved(
-          CHIMERA_ANT_ROYALS_DRAWINGS.meruem.slice(0, -2),
-          'translate(84 132) scale(1 0.5) translate(-60 -110)',
-        ),
+        ...moved(MERUEM_SHELL, 'translate(0 13)'),
+        ...moved(MERUEM_TAIL, 'translate(-16 49) scale(1.2 0.6)'),
         { d: 'M4 158 H156', role: 'ambient' },
         shadow(80, 166, 60),
       ],
