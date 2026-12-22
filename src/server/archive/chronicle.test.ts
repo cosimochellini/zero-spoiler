@@ -127,6 +127,36 @@ describe('the stories left for the button', () => {
   })
 })
 
+// #2319: two stories one chapter opens, and the later one is filed second.
+describe('two stories of one chapter', () => {
+  it('come out latest first, like an episode reader’s', () => {
+    // At 726 and 734, both chapter 795.
+    const titles = [
+      ...chronicleOf(LUFFY, ch(795)).entries,
+      ...chronicleRestOf('monkey-d-luffy', ch(795)),
+    ].map((entry) => entry.title)
+
+    expect(titles.slice(0, 2)).toStrictEqual([
+      'The cage comes apart',
+      'Gear Fourth',
+    ])
+    expect(titles).toStrictEqual(
+      LUFFYS.filter((story) => titles.includes(story.value.title.en))
+        .map((story) => story.value.title.en)
+        .toReversed(),
+    )
+  })
+
+  it('leave the earlier one for the button when the cut falls between', () => {
+    // Enel's 171 and 167, both chapter 280, are his fifth and sixth from last.
+    const page = chronicleOf(onFile('enel'), ch(2000)).entries
+    const rest = chronicleRestOf('enel', ch(2000))
+
+    expect(page.at(-1)?.title).toBe('Only five will remain')
+    expect(rest[0]?.title).toBe('No failures like Satori’s')
+  })
+})
+
 describe('the markers in a story', () => {
   it('prints the record’s own name for a bare marker', () => {
     expect(segmentsOf('Meets [[koby]] below deck.', resolve)).toStrictEqual([
