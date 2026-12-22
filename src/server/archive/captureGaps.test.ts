@@ -210,7 +210,16 @@ describe('the prisoners of Punk Hazard', () => {
     { owner: 'franky', held: [...CELL, ...CAGE] },
     { owner: 'monkey-d-luffy', held: CAGE },
     { owner: 'nico-robin', held: CAGE },
-    { owner: 'trafalgar-law', held: CAGE },
+    {
+      owner: 'trafalgar-law',
+      held: [
+        ...CAGE,
+        // Doflamingo takes him to the palace in chapter 730, episode 662, and
+        // Pica throws him out of it in 745 / 680 (#2315).
+        ['captured', 662, 730, 'both'],
+        ['alive', 680, 745, 'both'],
+      ],
+    },
     { owner: 'smoker', held: CAGE },
     { owner: 'tashigi', held: CAGE },
   ])('holds $owner, then frees them', ({ held, owner }) => {
@@ -351,6 +360,8 @@ describe('the stories that tell a capture', () => {
     // Violet hands over the map in chapter 713, episode 643: a chapter after
     // she frees him.
     { owner: 'viola', en: 'A map for Sanji', at: [643, 713] },
+    { owner: 'trafalgar-law', en: 'Carried to the palace', at: [662, 730] },
+    { owner: 'trafalgar-law', en: 'Thrown out with the rest', at: [680, 745] },
     { owner: 'tony-tony-chopper', en: 'Inside the mirror', at: [797, 836] },
     {
       owner: 'tony-tony-chopper',
