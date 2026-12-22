@@ -1,10 +1,17 @@
 # Local guards in front of `npm run check`, which is what CI runs and what
 # decides. These only shorten the loop.
 #
-# The hooks install themselves on `npm install` through the `prepare` script.
-# To reinstall by hand: `./node_modules/.bin/lefthook install`. To skip them for one command:
+# The hooks install themselves on `npm install` through the `prepare` script, in
+# the main checkout only: every linked worktree shares its .git/hooks. To
+# reinstall by hand, there: `./node_modules/.bin/lefthook install`. To skip them for one command:
 # `LEFTHOOK=0 git commit`. CI sets LEFTHOOK=0 for the whole workflow.
 min_version: 2.1.12
+
+# Without this, a hook that runs in a worktree whose copy of this file differs
+# reinstalls the shared hooks from that worktree. A new hook type, such as
+# post-merge, therefore needs an install in the main checkout; a changed job
+# does not, because the file is read on every run.
+no_auto_install: true
 
 pre-commit:
   parallel: true

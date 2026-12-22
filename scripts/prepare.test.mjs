@@ -1,6 +1,13 @@
 // @vitest-environment node
 import { spawnSync } from 'node:child_process'
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import {
+  copyFileSync,
+  mkdirSync,
+  mkdtempSync,
+  readdirSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import process from 'node:process'
@@ -9,9 +16,11 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 import manifest from '../package.json' with { type: 'json' }
 
 // A Git hook (the pre-push test run) exports GIT_DIR and friends, and Git would
-// then answer for this repository.
+// then answer for this repository. CI sets LEFTHOOK=0, which turns lefthook off.
 const env = Object.fromEntries(
-  Object.entries(process.env).filter(([name]) => !name.startsWith('GIT_')),
+  Object.entries(process.env).filter(
+    ([name]) => !name.startsWith('GIT_') && !name.startsWith('LEFTHOOK'),
+  ),
 )
 const base = mkdtempSync(path.join(tmpdir(), 'prepare-'))
 const bin = path.join(base, 'bin')
@@ -82,5 +91,26 @@ describe('the prepare script', () => {
   it('does not fail an install outside a repository or without git', () => {
     expect(prepare(plain)).toStrictEqual(skipped)
     expect(prepare(checkout, { PATH: bin })).toStrictEqual(skipped)
+  })
+})
+
+describe('a hook run in a linked worktree', () => {
+  it('does not install the shared hooks from there', () => {
+    const root = path.resolve(import.meta.dirname, '..')
+    copyFileSync(
+      path.join(root, 'lefthook.yml'),
+      path.join(linked, 'lefthook.yml'),
+    )
+    const hooks = path.join(checkout, '.git', 'hooks')
+    const before = readdirSync(hooks)
+
+    const run = spawnSync(
+      path.join(root, 'node_modules', '.bin', 'lefthook'),
+      ['run', 'pre-commit'],
+      { cwd: linked, encoding: 'utf8', env },
+    )
+
+    expect(run.status, run.stderr).toBe(0)
+    expect(readdirSync(hooks)).toStrictEqual(before)
   })
 })
