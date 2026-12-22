@@ -264,8 +264,8 @@ const { core } = sagaArchive({
 
 /**
  * A season's page (#2002): its heading, opening at the season's first
- * episode in the show's table rather than at its first record, so season 5
- * opens at episode 41. The chapter, the stage's first in the books, only
+ * episode in the show's table, as the heading itself does (`headingEpisode`,
+ * #2065), so season 5 opens at episode 41. The chapter, the stage's first in the books, only
  * gates it for a reader with no bookmark. No source, even for a season the
  * show alone tells: a page is the show's and the books are kept from it by
  * their copy (`copyIn`), so a visitor meets it plain, as seasons 1 to 6,

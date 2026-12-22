@@ -13,7 +13,8 @@ import { season5Relationships } from './season-5.relationships'
  * steps in the module that filed it. Chapters are site chapters: A Feast for
  * Crows' prologue is chapter 226, so its chapter N (prologue 0) is 226 + N.
  *
- * The heading opens with the season's first record in each medium, so its
+ * The heading opens at the season's first episode in the show's table
+ * (#2065) and at its first record's chapter in the books, so its
  * summary names only the season and the book, as the earlier seasons' do.
  * Its `visual.art` names the season's own drawing in `../art/seasons.ts`,
  * which the home page's frame draws (#1601); the archive keeps it out until
