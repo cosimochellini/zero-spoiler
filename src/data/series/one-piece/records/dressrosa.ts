@@ -219,6 +219,8 @@ export const dressrosa: OnePieceSaga = {
       visual: { art: 'dressrosa-arc', tint: 'flamingo' },
     },
     {
+      // The wiki has her from chapter 704; 706 stays because her log has clauses
+      // that chapter 704 could not be shown to tell (#2306).
       id: 'rebecca',
       kind: 'character',
       revealedAtEpisode: 634,
