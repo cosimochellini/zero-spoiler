@@ -27,7 +27,7 @@ const RECORDS = [
   { id: 'marco', episode: 316, chapter: 434 },
   { id: 'gan-fall', episode: 153, chapter: 241 },
   { id: 'pierre', episode: 153, chapter: 241 },
-  { id: 'wyper', episode: 163, chapter: 245 },
+  { id: 'wyper', episode: 163, chapter: 249 },
   { id: 'kamakiri', episode: 163, chapter: 280 },
   { id: 'braham', episode: 164, chapter: 280 },
   { id: 'genbo', episode: 164, chapter: 280 },

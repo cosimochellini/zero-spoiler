@@ -82,6 +82,20 @@ const ROLES: { changes: Change[]; id: string }[] = [
     ],
   },
   {
+    id: 'wyper',
+    changes: [
+      {
+        episode: 165,
+        chapter: 251,
+        from: role('Guerriero shandia', 'Shandia warrior'),
+        to: role(
+          'Capo dei guerrieri shandia',
+          'Leader of the Shandia warriors',
+        ),
+      },
+    ],
+  },
+  {
     id: 'morgan',
     changes: [
       {
