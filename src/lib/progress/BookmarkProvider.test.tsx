@@ -193,7 +193,14 @@ function pushes(): MockInstance<typeof fetch> {
     .mockResolvedValue(new Response(null, { status: 204 }))
 }
 
-describe('a synced device (#1560)', () => {
+/**
+ * A save on a synced device loads the sync code before it sends anything, and
+ * a loaded machine can take longer than the one second a wait lasts by default
+ * (#2300).
+ */
+const SLOW_LOAD = { timeout: 4000 }
+
+describe('a synced device (#1560)', { timeout: 15_000 }, () => {
   const id = '0f8fad5b-d9cb-469f-a165-70867728950e'
 
   afterEach(() => {
@@ -205,16 +212,20 @@ describe('a synced device (#1560)', () => {
   it('pushes a saved and a cleared bookmark to its record', async () => {
     const user = userEvent.setup()
     const sent = pushes()
+    const bodies = (): unknown[] =>
+      sent.mock.calls.map(([, init]) => init?.body)
     writeCookie('zs_sync', id)
     renderWithProviders(<Controls />)
 
     await user.click(screen.getByRole('button', { name: 'Save' }))
     await user.click(screen.getByRole('button', { name: 'Forget' }))
 
-    expect(sent.mock.calls.map(([, init]) => init?.body)).toStrictEqual([
-      '{"op":"push","series":"one-piece"}',
-      '{"op":"push","series":"one-piece"}',
-    ])
+    await vi.waitFor(() => {
+      expect(bodies()).toStrictEqual([
+        '{"op":"push","series":"one-piece"}',
+        '{"op":"push","series":"one-piece"}',
+      ])
+    }, SLOW_LOAD)
   })
 
   it('keeps the saved cookie when the push fails', async () => {
@@ -226,7 +237,7 @@ describe('a synced device (#1560)', () => {
     await user.click(screen.getByRole('button', { name: 'Save' }))
 
     // The save lands although its push failed.
-    await screen.findByText('one-piece:45')
+    await screen.findByText('one-piece:45', {}, SLOW_LOAD)
 
     expect(document.cookie).toContain('zs_one-piece=45')
     // The next full load writes it to the record instead of reading over it.
@@ -241,7 +252,7 @@ describe('a synced device (#1560)', () => {
     renderWithProviders(<Controls />)
 
     await user.click(screen.getByRole('button', { name: 'Save' }))
-    await screen.findByText('one-piece:45')
+    await screen.findByText('one-piece:45', {}, SLOW_LOAD)
 
     expect(document.cookie).not.toContain('zs_sync_pending')
   })
@@ -252,6 +263,8 @@ describe('a synced device (#1560)', () => {
     renderWithProviders(<Controls />)
 
     await user.click(screen.getByRole('button', { name: 'Save' }))
+    // The bookmark shows only once a push would have been sent.
+    await screen.findByText('one-piece:45', {}, SLOW_LOAD)
 
     expect(sent).not.toHaveBeenCalled()
   })
