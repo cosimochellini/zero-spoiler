@@ -257,6 +257,24 @@ describe('a synced device (#1560)', { timeout: 15_000 }, () => {
     expect(document.cookie).not.toContain('zs_sync_pending')
   })
 
+  // The endpoint reads the bookmark from the request's own cookies.
+  it('writes the cookie before it pushes', async () => {
+    const user = userEvent.setup()
+    const cookiesSent: string[] = []
+    pushes().mockImplementation(async () => {
+      cookiesSent.push(document.cookie)
+      await Promise.resolve()
+      return new Response(null, { status: 204 })
+    })
+    writeCookie('zs_sync', id)
+    renderWithProviders(<Controls />)
+
+    await user.click(screen.getByRole('button', { name: 'Save' }))
+    await screen.findByText('one-piece:45', {}, SLOW_LOAD)
+
+    expect(cookiesSent[0]).toContain('zs_one-piece=45')
+  })
+
   it('sends nothing from a device that is not synced', async () => {
     const user = userEvent.setup()
     const sent = pushes()
