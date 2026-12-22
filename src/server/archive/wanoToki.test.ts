@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { recordIn, sidesOf } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
+import { fruitPage } from './fruitPage.server'
 import { characterPage } from './pages.server'
 import { readerFor } from './reader.server'
 
@@ -56,4 +57,20 @@ describe('Toki’s dossier', () => {
       },
     ])
   })
+
+  // Her eight hundred years come at 964, after the fruit opens with her. #2234.
+  it.each(sidesOf(TOKI, archive.series))(
+    'opens her fruit at $unit $gate without the centuries it carried her',
+    ({ reached }) => {
+      const pageIn = (locale: 'en' | 'it'): string =>
+        JSON.stringify(
+          fruitPage('time-time-fruit', readerFor(archive, reached, locale)),
+        )
+
+      expect(pageIn('en')).toContain('forward in time, even by years')
+      expect(pageIn('en')).not.toMatch(/centur/u)
+      expect(pageIn('it')).toContain('avanti nel tempo, anche di anni')
+      expect(pageIn('it')).not.toMatch(/secol/u)
+    },
+  )
 })

@@ -1180,8 +1180,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Toki Toki', en: 'Time-Time Fruit' },
     summary: {
-      it: 'Manda una persona avanti nel tempo, di anni o di secoli, e mai indietro: parte da un giorno e arriva in un altro senza che le sia cambiato niente.',
-      en: 'Sends a person forward in time, by years or by centuries, and never back: they leave one day and arrive on another with nothing about them changed.',
+      it: 'Manda una persona avanti nel tempo, anche di anni, e mai indietro: parte da un giorno e arriva in un altro senza che le sia cambiato niente.',
+      en: 'Sends a person forward in time, even by years, and never back: they leave one day and arrive on another with nothing about them changed.',
     },
     visual: { art: 'time-time-fruit', tint: 'ice' },
   },
