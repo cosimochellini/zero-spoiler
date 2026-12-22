@@ -127,8 +127,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 525,
       name: { it: 'Impel Down', en: 'Impel Down' },
       summary: {
-        it: 'La prigione del Governo Mondiale, una torre che scende nel mare di livello in livello e da cui, a sentire la Marina, non si esce.',
-        en: 'The prison of the World Government, a tower sinking into the sea one marked level after another, out of which, to hear the Marines tell it, nobody walks.',
+        it: 'La prigione del Governo Mondiale, che scende nel mare di livello in livello, dove Ace è rinchiuso in attesa dell’esecuzione.',
+        en: 'The prison of the World Government, sinking into the sea one level after another, where Ace is held until his execution.',
       },
       visual: { art: 'impel-down-arc', tint: 'wine' },
     },
@@ -141,8 +141,8 @@ export const summitWar: OnePieceSaga = {
       nameSaidAt: 410,
       name: { it: 'Marineford', en: 'Marineford' },
       summary: {
-        it: 'La Marina raduna le sue forze intorno al patibolo di Ace, e il mondo aspetta di vedere se Barbabianca verrà a riprenderselo.',
-        en: 'The Marines gather their forces around Ace’s scaffold, and the world waits to see whether Whitebeard will come for him.',
+        it: 'La Marina raduna le sue forze a Marineford, dove Ace aspetta l’esecuzione. Mancano tre ore.',
+        en: 'The Marines gather their forces at Marineford, where Ace is waiting to be executed. Three hours remain.',
       },
       visual: { art: 'marineford-arc', tint: 'blue' },
     },
@@ -165,8 +165,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 493,
       name: { it: 'Kayme', en: 'Camie' },
       summary: {
-        it: 'Una sirena dalla coda verde che serve takoyaki al banco di un vecchio amico e parla con i pesci come si parla ai vicini di casa.',
-        en: 'A green-tailed mermaid who serves takoyaki at an old friend’s counter and talks to fish the way other people talk to neighbours.',
+        it: 'Una sirena dalla coda rosa che serve takoyaki al banco di un vecchio amico e parla con i pesci come si parla ai vicini di casa.',
+        en: 'A pink-tailed mermaid who serves takoyaki at an old friend’s counter and talks to fish the way other people talk to neighbours.',
       },
       visual: { art: 'camie', tint: 'cyan' },
     },
@@ -328,8 +328,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 502,
       name: { it: 'Sant Charloss', en: 'Saint Charloss' },
       summary: {
-        it: 'Un Nobile Mondiale con una bolla di vetro sulla testa, che spara ai passanti e compra le persone perché nessuno può toccarlo.',
-        en: 'A World Noble with a glass bubble over his head, who shoots passers-by and buys people because nobody is allowed to touch him.',
+        it: 'Un Nobile Mondiale con una bolla di resina sulla testa, che spara ai passanti e compra le persone perché nessuno può toccarlo.',
+        en: 'A World Noble with a resin bubble over his head, who shoots passers-by and buys people because nobody is allowed to touch him.',
       },
       visual: { art: 'saint-charloss', tint: 'flamingo' },
     },
@@ -1476,8 +1476,8 @@ export const summitWar: OnePieceSaga = {
       ],
       role: { it: 'Padrona del bar', en: 'Bar owner' },
       log: {
-        it: 'Tiene un locale fra le mangrovie dove il conto è sempre più alto di quanto dovrebbe, e l’insegna lo ammette apertamente. Conosce per nome ogni pirata sbarcato sull’arcipelago e ne segue le taglie sui giornali come altri seguono il tempo. L’uomo capace di rivestire una nave manca da sei mesi, e lei può solo suggerire dove cercarlo.',
-        en: 'She keeps a place among the mangroves where the bill always comes out higher than it should, which the sign admits outright. She knows by name every pirate who has landed on the archipelago and follows their bounties in the papers the way others follow the weather. The man who can coat a ship has been gone for six months, and she can only suggest where to look.',
+        it: 'Tiene un locale fra le mangrovie dove il conto è sempre più alto di quanto dovrebbe, e l’insegna lo ammette apertamente. Sa quali pirati esordienti con una taglia alta sono sbarcati sull’arcipelago, e avverte la ciurma. L’uomo capace di rivestire una nave manca da sei mesi, e lei può solo suggerire dove cercarlo.',
+        en: 'She keeps a place among the mangroves where the bill always comes out higher than it should, which the sign admits outright. She knows which rookies with high bounties have landed on the archipelago, and warns the crew. The man who can coat a ship has been gone for six months, and she can only suggest where to look.',
       },
       status: [{ episode: 392, value: 'alive' }],
       affiliation: [
@@ -1602,8 +1602,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Captain of the On Air Pirates',
       },
       log: {
-        it: 'Arriva a Sabaody nello stesso mese degli altri capitani con la taglia sopra i cento milioni, e si fa notare più di tutti perché non smette mai di fare rumore. Ha braccia lunghissime. Nella zona senza legge provoca Kidd mentre i due si battono.',
-        en: 'He reaches Sabaody in the same month as the other captains with bounties above a hundred million, and stands out because he never stops making noise. His arms are extremely long. In the lawless zone he taunts Kid while the two of them fight.',
+        it: 'Arriva a Sabaody nello stesso periodo degli altri capitani con la taglia sopra i cento milioni, e si fa notare più di tutti perché non smette mai di fare rumore. Ha braccia lunghissime. Nella zona senza legge provoca Kidd mentre i due si battono.',
+        en: 'He reaches Sabaody at the same time as the other captains with bounties above a hundred million, and stands out because he never stops making noise. His arms are extremely long. In the lawless zone he taunts Kid while the two of them fight.',
       },
       status: [{ episode: 392, value: 'alive' }],
       affiliation: [
@@ -1794,8 +1794,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Captain of the Fallen Monk Pirates',
       },
       log: {
-        it: 'Viene dalle isole del cielo, cosa che sulla Rotta Maggiore quasi nessuno crede possibile, e si porta dietro un pilastro di ferro come bastone. Sorride sempre, anche mentre colpisce. A Sabaody si batte con Killer finché X Drake non si mette in mezzo.',
-        en: 'He comes from the islands in the sky, which almost nobody on the Grand Line believes is possible, and carries an iron pillar as a staff. He smiles constantly, even mid-swing. At Sabaody he fights Killer until X Drake steps in.',
+        it: 'Viene dalle isole del cielo, e si porta dietro un pilastro di ferro come bastone. Sorride sempre, anche mentre colpisce. A Sabaody si batte con Killer finché X Drake non si mette in mezzo.',
+        en: 'He comes from the islands in the sky and carries an iron pillar as a staff. He smiles constantly, even mid-swing. At Sabaody he fights Killer until X Drake steps in.',
       },
       status: [{ episode: 392, value: 'alive' }],
       affiliation: [
@@ -1951,8 +1951,8 @@ export const summitWar: OnePieceSaga = {
       ],
       role: { it: 'Nobile Mondiale', en: 'World Noble' },
       log: {
-        it: 'Cammina sull’arcipelago dentro una bolla di vetro, perché l’aria che respirano gli altri non è degna di lui, e spara a chiunque gli passi troppo vicino. Alla casa d’aste compra persone come si comprano i mobili. Nessuno reagisce, perché alzare una mano su di lui significa chiamare un ammiraglio.',
-        en: 'He walks the archipelago inside a glass bubble, because the air everyone else breathes is beneath him, and shoots whoever comes too close. At the auction house he buys people the way other men buy furniture. Nobody moves against him, because raising a hand to him calls down an admiral.',
+        it: 'Attraversa l’arcipelago a cavalcioni di uno schiavo, con la testa in una bolla di resina, perché l’aria che respirano gli altri non è degna di lui, e spara a chiunque gli passi troppo vicino. Alla casa d’aste compra persone come si comprano i mobili. Quasi nessuno reagisce, perché alzare una mano su di lui significa chiamare un ammiraglio.',
+        en: 'He crosses the archipelago on a slave’s back, his head in a resin bubble, because the air everyone else breathes is beneath him, and shoots whoever comes too close. At the auction house he buys people the way other men buy furniture. Hardly anyone moves against him, because raising a hand to him calls down an admiral.',
       },
       status: [{ episode: 396, value: 'alive' }],
       affiliation: [{ episode: 396, value: CELESTIAL_DRAGONS }],
@@ -2032,8 +2032,8 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships['boa-sandersonia'],
       role: { it: 'Sorella dell’imperatrice', en: 'Sister of the empress' },
       log: {
-        it: 'È alta e magra, con i capelli verdi raccolti in cima, e insieme alla sorella minore fa la guardia al bagno dell’imperatrice. Quando l’imperatrice ordina alle due di giustiziare l’intruso, nell’arena si trasforma in un serpente. Sulla schiena porta qualcosa che nessuno deve vedere.',
-        en: 'She is tall and thin, her green hair bound up above her head, and with her younger sister she stands guard over the empress’s bath. When the empress orders the two of them to execute the intruder, she turns into a snake in the arena. On her back is something nobody must see.',
+        it: 'È alta e magra, con lunghi capelli verdi, e insieme alla sorella minore fa la guardia al bagno dell’imperatrice. Quando l’imperatrice ordina alle due di giustiziare l’intruso, nell’arena si trasforma in un serpente. Sulla schiena porta qualcosa che nessuno deve vedere.',
+        en: 'She is tall and thin, with long green hair, and with her younger sister she stands guard over the empress’s bath. When the empress orders the two of them to execute the intruder, she turns into a snake in the arena. On her back is something nobody must see.',
       },
       status: [{ episode: 412, value: 'alive' }],
       affiliation: [
@@ -2891,8 +2891,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Sworn brother of Luffy and Ace',
       },
       log: {
-        it: 'È nato in una famiglia nobile del regno ed è scappato di casa. È vissuto fra i rottami fuori dalle mura, dove con Ace ha messo da parte un tesoro per comprare una nave pirata. Adesso sta dai briganti con Ace e Rufy, e davanti a tre tazze di sakè i tre si sono dichiarati fratelli.',
-        en: 'He was born into a noble family of the kingdom and ran away from home. He lived among the scrap outside the walls, where he and Ace put aside a treasure to buy a pirate ship. Now he stays with the bandits alongside Ace and Luffy, and over three cups of sake the three have called each other brothers.',
+        it: 'È nato in una famiglia nobile del regno ed è scappato di casa. È vissuto fra i rottami fuori dalle mura, dove con Ace ha messo da parte un tesoro per comprare una nave pirata. Poi è andato a stare dai briganti con Ace e Rufy, e davanti a tre tazze di sakè i tre si sono dichiarati fratelli.',
+        en: 'He was born into a noble family of the kingdom and ran away from home. He lived among the scrap outside the walls, where he and Ace put aside a treasure to buy a pirate ship. Then he moved in with the bandits alongside Ace and Luffy, and over three cups of sake the three called each other brothers.',
       },
       status: [
         { episode: 497, value: 'alive' },
@@ -3503,8 +3503,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Pirate who escaped Impel Down',
       },
       log: {
-        it: 'Impel Down si vanta che da lì non esce nessuno e che non c’è mai stata una sola evasione. Quando arriva la notizia che Cappello di Paglia Rufy ci è entrato di nascosto, il grand’ammiraglio è sicuro che il ragazzo non ne uscirà vivo, e poi si corregge: uno c’è stato. Vent’anni fa un pirata chiamato Shiki il Leone dorato è diventato il primo e unico prigioniero nella storia della prigione a evadere.',
-        en: 'Impel Down boasts that nobody leaves it and that it has never had a single breakout. When word comes that Straw Hat Luffy has slipped inside, the Fleet Admiral is sure the boy will not walk out alive, and then corrects himself: there was one man. Twenty years ago a pirate called Shiki the Golden Lion became the first and only prisoner in the prison’s history to escape.',
+        it: 'Impel Down si vanta che da lì non esce nessuno e che non c’è mai stata una sola evasione. Eppure una c’è stata: vent’anni fa un pirata chiamato Shiki il Leone dorato è diventato il primo e unico prigioniero nella storia della prigione a evadere.',
+        en: 'Impel Down boasts that nobody leaves it and that it has never had a single breakout. Yet there was one: twenty years ago a pirate called Shiki the Golden Lion became the first and only prisoner in the prison’s history to escape.',
       },
       status: [{ episode: 425, value: 'alive' }],
       affiliation: [

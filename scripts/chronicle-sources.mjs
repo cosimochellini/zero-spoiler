@@ -1388,7 +1388,7 @@ export const CHRONICLE_SOURCES = {
   'trafalgar-law': {
     392: {
       source: 'https://onepiece.fandom.com/wiki/Episode_392',
-      note: 'Character-debut episode for Law and Bepo; matches the archive’s own revealedAtEpisode threshold.',
+      note: 'Character-debut episode for Law and Bepo; matches the archive’s own revealedAtEpisode threshold. Chapter 498 and the episode have the eleven reach Sabaody at the same time; neither gives a month (#2334).',
     },
     399: {
       source: 'https://onepiece.fandom.com/wiki/Episode_399',
@@ -1423,7 +1423,7 @@ export const CHRONICLE_SOURCES = {
   'silvers-rayleigh': {
     398: {
       source: 'https://onepiece.fandom.com/wiki/Episode_398',
-      note: "Second pass: rewritten. The chain-breaking and protecting Camie from Shalria are ep397 events; ep398 itself covers Rayleigh defusing Camie's exploding collar and Kid revealing his identity as the Dark King.",
+      note: "Second pass: rewritten. The chain-breaking and protecting Camie from Shalria are ep397 events; ep398 itself covers Rayleigh defusing Camie's exploding collar and Kid revealing his identity as the Dark King. The Italian text now uses “Re Oscuro”, as his epithet does (#2334).",
     },
     400: {
       source: 'https://onepiece.fandom.com/wiki/Episode_400',
@@ -4070,7 +4070,7 @@ export const CHRONICLE_SOURCES = {
   'shiki': {
     425: {
       source: 'https://onepiece.fandom.com/wiki/Episode_425',
-      note: "Threshold entry. Episode 425 is a canonical Impel Down episode (chapter 530); the Strong World tie-ins are 426 to 429. Transcript 13x425 (topic title matches the wiki title; its closing preview names 426): Fleet Admiral Sengoku hears that Straw Hat Luffy has infiltrated Impel Down, though Kuma was thought to have dealt with him, and wonders why a pirate would sneak in; the prison has held hundreds of thousands without a single escape, so the boy cannot get out alive; then its first and only escapee, twenty years ago, is recalled as the pirate Shiki the Golden Lion. Episode_425 Anime Notes: Shiki's full silhouette, seen while Sengoku explains, is his first time on screen. Shiki page Qref name=mentioned chap=530 ep=425. The silhouette is an anime addition to a canonical scene; see research.md. Chapter (#169): the last event is chapter 530, at or below the record’s own chapter 962, so no pin.",
+      note: "Threshold entry. Episode 425 is a canonical Impel Down episode (chapter 530); the Strong World tie-ins are 426 to 429. Transcript 13x425 (topic title matches the wiki title; its closing preview names 426): Fleet Admiral Sengoku hears that Straw Hat Luffy has infiltrated Impel Down, though Kuma was thought to have dealt with him, and wonders why a pirate would sneak in; the prison has held hundreds of thousands without a single escape, so the boy cannot get out alive; then its first and only escapee, twenty years ago, is recalled as the pirate Shiki the Golden Lion. Episode_425 Anime Notes: Shiki's full silhouette, seen while Sengoku explains, is his first time on screen. Shiki page Qref name=mentioned chap=530 ep=425. The silhouette is an anime addition to a canonical scene; see research.md. Chapter (#169): the last event is chapter 530, at or below the record’s own chapter 962, so no pin. The number of prisoners is told loosely, as thousands (#2334).",
     },
     958: {
       source: 'https://onepiece.fandom.com/wiki/Episode_958',
