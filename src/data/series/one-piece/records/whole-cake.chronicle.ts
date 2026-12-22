@@ -1,6 +1,13 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
-import { FIRST_TO_SAY_IT } from './east-blue.chronicle'
+import {
+  CAUGHT_BY_HOMIES,
+  FAKE_CUFFS,
+  FIRST_TO_SAY_IT,
+  FREE_OF_THE_HOMIES,
+  HELD_ON_THE_ROOF,
+  OUT_OF_THE_CASTLE,
+} from './east-blue.chronicle'
 
 /** The dukes bow to Momonosuke and lead everyone to the ninja: Nekomamushi, Kin’emon, Momonosuke. */
 export const NEVER_HANDED_OVER = {
@@ -1909,11 +1916,12 @@ export const wholeCakeChronicles = {
           en: 'What their mother wanted',
         },
         body: {
-          it: 'Reiju si sveglia in infermeria con [[sanji|Sanji]] accanto al letto. Lui le racconta che cosa le ha fatto [[charlotte-pudding|Pudding]], e lei gli crede subito: Pudding le sembrava sospetta e stava indagando su di lei. Ma non devono mettersi in mezzo al massacro, dice. Lei non può disobbedire al loro padre. Racconta a Sanji quello che ricorda della loro madre, [[vinsmoke-sora|Sora]]: è stata felice fino alla fine e non si è pentita di nulla. Sanji è più gentile di chiunque altro, dice Reiju, e le sue manette sono finte, le ha scambiate lei. Deve tornare dai suoi amici. Non incontrerà mai più persone come loro.',
-          en: 'Reiju wakes in the infirmary with [[sanji|Sanji]] at her bedside. He tells her what [[charlotte-pudding|Pudding]] did to her, and she believes him at once: she found Pudding suspicious and had been looking into her. But they should not stand in the way of the massacre, she says. She cannot disobey their father. She tells Sanji what she remembers of their mother, [[vinsmoke-sora|Sora]]: she was happy to the end and regretted nothing. Sanji is kinder than anyone, Reiju says, and his cuffs are fakes she swapped herself. He should go back to his friends. He will never meet people like them again.',
+          it: 'Reiju si sveglia in infermeria con [[sanji|Sanji]] accanto al letto. Il suo ricordo di come è stata ferita è falso, le dice lui, e le racconta che cosa le ha fatto davvero [[charlotte-pudding|Pudding]]. Lei gli crede. Poi gli parla della loro madre, [[vinsmoke-sora|Sora]]. Sora non voleva che i figli che portava in grembo diventassero soldati senza sentimenti, e di nascosto prese un farmaco contro l’operazione. Funzionò solo con Sanji, e le costò la vita. Da bambina Reiju andava a trovarla mentre era malata, e la sentiva parlare con orgoglio di lui.',
+          en: 'Reiju wakes in the infirmary with [[sanji|Sanji]] at her bedside. Her memory of being shot is false, he says, and he tells her what [[charlotte-pudding|Pudding]] really did to her. She believes him. Then she talks to him about their mother, [[vinsmoke-sora|Sora]]. Sora did not want the sons she was carrying to become soldiers without feelings, and in secret she took a drug against the surgery. It worked only on Sanji, and it cost her her life. As a child Reiju used to visit her sickbed, and heard her speak of him with pride.',
         },
       },
     },
+    FAKE_CUFFS,
     {
       episode: 821,
       chapter: 853,
@@ -1961,31 +1969,8 @@ export const wholeCakeChronicles = {
         },
       },
     },
-    {
-      episode: 842,
-      chapter: 871,
-      value: {
-        title: { it: 'Bloccata sul tetto', en: 'Held on the roof' },
-        body: {
-          it: 'Mentre [[caesar-clown|Caesar]] cerca di portare via in volo [[capone-bege|Bege]], Reiju resta sul tetto con [[sanji|Sanji]] e [[monkey-d-luffy|Rufy]], ormai sfinito, per trattenere i Pirati di Big Mom. Vengono sopraffatti. Galette blocca tutti e tre dove si trovano, e [[charlotte-smoothie|Smoothie]] e [[charlotte-daifuku|Daifuku]] si fanno avanti. Il loro padre giace privo di sensi, e [[charlotte-linlin|Big Mom]] ha in pugno il resto della famiglia.',
-          en: 'While [[caesar-clown|Caesar]] tries to fly [[capone-bege|Bege]] away, Reiju stays on the roof with [[sanji|Sanji]] and [[monkey-d-luffy|Luffy]], who is worn out, to hold off the Big Mom Pirates. They are overwhelmed. Galette binds the three of them where they stand, and [[charlotte-smoothie|Smoothie]] and [[charlotte-daifuku|Daifuku]] close in. Their father lies unconscious, and [[charlotte-linlin|Big Mom]] has the rest of the family in her hands.',
-        },
-      },
-    },
-    {
-      episode: 843,
-      chapter: 872,
-      value: {
-        title: {
-          it: 'Fuori dal castello che crolla',
-          en: 'Out of the falling castle',
-        },
-        body: {
-          it: 'Prima che [[charlotte-linlin|Big Mom]] possa finirli, un’esplosione alla base dello Whole Cake Chateau fa crollare l’intero castello, e i Pirati di Big Mom precipitano con lui. Reiju è libera dai legami. [[sanji|Sanji]] porta [[monkey-d-luffy|Rufy]] al sicuro dentro la fortezza di [[capone-bege|Bege]], [[caesar-clown|Caesar]] porta via in volo l’alleanza, e i Vinsmoke fuggono con loro. Alle loro spalle il castello che cade si trasforma in una torta morbida.',
-          en: 'Before [[charlotte-linlin|Big Mom]] can finish them, an explosion at the foot of Whole Cake Chateau brings the whole castle down, and the Big Mom Pirates fall with it. Reiju is free of the bonds. [[sanji|Sanji]] carries [[monkey-d-luffy|Luffy]] to safety inside [[capone-bege|Bege]]’s fortress, [[caesar-clown|Caesar]] flies the alliance away, and the Vinsmokes get away with them. Behind them the falling castle turns into soft cake.',
-        },
-      },
-    },
+    HELD_ON_THE_ROOF,
+    OUT_OF_THE_CASTLE,
     {
       episode: 873,
       chapter: 898,
@@ -2076,28 +2061,8 @@ export const wholeCakeChronicles = {
         },
       },
     },
-    {
-      episode: 993,
-      chapter: 985,
-      value: {
-        title: { it: 'Prese', en: 'Caught' },
-        body: {
-          it: 'A Onigashima, Carrot, [[nami|Nami]] e [[shinobu|Shinobu]] si staccano dall’alleanza per cercare [[momonosuke|Momonosuke]] nel castello di [[kaido|Kaido]]. [[prometheus|Prometheus]] le avvista, e [[charlotte-linlin|Big Mom]], che rivuole [[zeus|Zeus]] da Nami, le insegue per i corridoi creando nuovi homie al suo passaggio. Scappano, ma gli homie le raggiungono. Carrot e Nami vengono afferrate e tenute strette.',
-          en: 'On Onigashima, Carrot, [[nami|Nami]] and [[shinobu|Shinobu]] break away from the alliance to search [[kaido|Kaido]]’s castle for [[momonosuke|Momonosuke]]. [[prometheus|Prometheus]] spots them, and [[charlotte-linlin|Big Mom]], who wants [[zeus|Zeus]] back from Nami, comes after them through the halls, making new homies as she goes. They run, but the homies catch up with them. Carrot and Nami are seized and held fast.',
-        },
-      },
-    },
-    {
-      episode: 996,
-      chapter: 987,
-      value: {
-        title: { it: 'Di nuovo libere', en: 'Free again' },
-        body: {
-          it: 'Carrot e [[nami|Nami]] sono ancora nella stretta degli homie di [[charlotte-linlin|Big Mom]], mentre la battaglia di Onigashima infuria nel castello di [[kaido|Kaido]]. Poi colgono il momento e reagiscono insieme: Carrot scarica l’elettro sugli homie e Nami li colpisce con i suoi fulmini. Gli homie mollano la presa, e le due sono di nuovo libere in mezzo alla battaglia.',
-          en: 'Carrot and [[nami|Nami]] are still in the grip of [[charlotte-linlin|Big Mom]]’s homies while the battle for Onigashima rages through [[kaido|Kaido]]’s castle. Then they see their chance and strike back together: Carrot sends electro through the homies and Nami hits them with her lightning. The homies let go, and the two of them are free again in the middle of the fighting.',
-        },
-      },
-    },
+    CAUGHT_BY_HOMIES,
+    FREE_OF_THE_HOMIES,
     {
       episode: 1009,
       chapter: 995,
