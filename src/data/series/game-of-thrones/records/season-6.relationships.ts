@@ -335,8 +335,8 @@ const wall = {
     character: 'alys-karstark',
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
-      en: 'Rickard Karstark’s daughter, whom he weds at Castle Black. She believes Karhold will open to them and his two hundred Thenns.',
-      it: 'La figlia di Rickard Karstark, che lui sposa a Castello Nero. Lei crede che Karhold aprirà le porte a loro e ai suoi duecento Thenn.',
+      en: 'Rickard Karstark’s daughter, whom he weds at Castle Black. She believes Karhold will open its gates to the couple and to Sigorn’s two hundred Thenns.',
+      it: 'La figlia di Rickard Karstark, che lui sposa a Castello Nero. Lei crede che Karhold aprirà le porte agli sposi e ai duecento Thenn di Sigorn.',
     },
   },
   sgJon321: {
@@ -428,8 +428,8 @@ const wall = {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
-      en: 'The Lord Commander, who agreed to present his three daughters to the queen.',
-      it: 'Il Lord Comandante, che ha accettato di presentare le sue tre figlie alla regina.',
+      en: 'The Lord Commander, who agreed to present Gerrick’s three daughters to the queen.',
+      it: 'Il Lord Comandante, che ha accettato di presentare alla regina le tre figlie di Gerrick.',
     },
   },
 } satisfies Record<string, Relationship>

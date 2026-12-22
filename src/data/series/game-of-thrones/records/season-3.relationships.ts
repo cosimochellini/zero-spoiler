@@ -5323,6 +5323,70 @@ const wall6 = {
       it: 'Ramsay Bolton, la cui lettera a Jon sostiene di tenere Mance in gabbia e di aver scuoiato le sue mogli di lancia.',
     },
   },
+  toMance325: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Tormund believes Mance burned at Castle Black.',
+      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. Tormund crede che Mance sia bruciato a Castello Nero.',
+    },
+  },
+  toMance341: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
+      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
+    },
+  },
+  toStannis325: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The king whose knights broke Tormund’s spearmen beneath the Wall. Stannis has since marched south against the Boltons.',
+      it: 'Il re i cui cavalieri hanno spezzato i lancieri di Tormund sotto la Barriera. Da allora Stannis è partito verso sud contro i Bolton.',
+    },
+  },
+  toStannis341: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The king whose knights broke Tormund’s spearmen beneath the Wall. Ramsay Bolton’s letter to Jon claims Stannis died in battle.',
+      it: 'Il re i cui cavalieri hanno spezzato i lancieri di Tormund sotto la Barriera. La lettera di Ramsay Bolton a Jon sostiene che Stannis è morto in battaglia.',
+    },
+  },
+  maVal303: {
+    character: 'val',
+    type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
+    summary: {
+      en: 'His wife’s sister, held captive at Castle Black.',
+      it: 'La sorella di sua moglie, prigioniera a Castello Nero.',
+    },
+  },
+  maVal341: {
+    character: 'val',
+    type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
+    summary: {
+      en: 'His wife’s sister. Jon freed her to find Tormund, and she came back with the free folk.',
+      it: 'La sorella di sua moglie. Jon l’ha liberata perché cercasse Tormund, e lei è tornata con il popolo libero.',
+    },
+  },
+  maMelisandre341: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who spared him from the fire and sent him south with six spearwives to find a girl she saw in her flames.',
+      it: 'La sacerdotessa rossa, che lo ha risparmiato dal fuoco e lo ha mandato a sud con sei mogli di lancia a cercare una ragazza vista nelle fiamme.',
+    },
+  },
+  maJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sent him south on Melisandre’s word. Ramsay Bolton’s letter to Jon claims Mance is caged at Winterfell.',
+      it: 'Il Lord Comandante, che lo ha mandato a sud sulla parola di Melisandre. La lettera di Ramsay Bolton a Jon sostiene che Mance è in gabbia a Grande Inverno.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season3Relationships = {
@@ -6987,7 +7051,7 @@ export const season3Relationships = {
         wall6.maMelisandre303,
         wall6.maLordOfBones303,
         wall6.maJon303,
-        wall4.maVal219,
+        wall6.maVal303,
         wall4.maDalla219,
       ],
     },
@@ -6997,10 +7061,10 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         wall6.maRamsay341,
-        wall6.maMelisandre303,
-        wall6.maJon303,
+        wall6.maMelisandre341,
+        wall6.maJon341,
         wall6.maLordOfBones303,
-        wall4.maVal219,
+        wall6.maVal341,
       ],
     },
   ],
@@ -7227,8 +7291,8 @@ export const season3Relationships = {
       value: [
         wall6.toJon325,
         wall6.toVal325,
-        wall4.toMance217,
-        wall4.toStannis217,
+        wall6.toMance325,
+        wall6.toStannis325,
         wall4.toYgritte199,
       ],
     },
@@ -7239,8 +7303,8 @@ export const season3Relationships = {
       value: [
         wall6.toJon330,
         wall6.toVal325,
-        wall4.toMance217,
-        wall4.toStannis217,
+        wall6.toMance325,
+        wall6.toStannis325,
         wall4.toYgritte199,
       ],
     },
@@ -7252,8 +7316,8 @@ export const season3Relationships = {
         wall6.toJon341,
         wall6.toGerrick341,
         wall6.toVal325,
-        wall4.toMance217,
-        wall4.toStannis217,
+        wall6.toMance341,
+        wall6.toStannis341,
       ],
     },
   ],

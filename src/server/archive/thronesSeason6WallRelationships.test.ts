@@ -1,12 +1,15 @@
 import { describe, expect, it } from 'vitest'
 
-import { LOCALES } from '~/i18n/locales'
+import { type Locale, LOCALES } from '~/i18n/locales'
+import type { Unit } from '~/test/gates'
 import {
+  cardOn,
   checkPins,
   people,
   pinnedSteps,
   type RelationshipPin,
   stageSixSteps,
+  typeOn,
 } from '~/test/thronesRelationships'
 
 // The sixth stage at the Wall (#1964): one step per row, in the unit that
@@ -1701,7 +1704,10 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 321,
     order: 57,
-    words: { en: 'and his two hundred Thenns', it: 'e ai suoi duecento Thenn' },
+    words: {
+      en: 'to Sigorn’s two hundred Thenns',
+      it: 'ai duecento Thenn di Sigorn',
+    },
   },
   {
     owner: 'sigorn',
@@ -1757,6 +1763,388 @@ const PINS: RelationshipPin[] = [
   },
 ]
 
+/**
+ * Cards rewritten in review round 1: an earlier card carried into a later
+ * entry, where it was no longer true. Each row checks the new words at the
+ * pin and that the stale ones are gone.
+ */
+interface Refreshed {
+  at: number
+  fresh: Record<Locale, string>
+  owner: string
+  person: string
+  stale: Record<Locale, string>
+  unit: Unit
+}
+
+const REFRESHED: Refreshed[] = [
+  {
+    owner: 'bowen-marsh',
+    person: 'samwell-tarly',
+    unit: 'chapter',
+    at: 282,
+    fresh: { en: 'Jon has sent Sam south', it: 'Jon lo ha mandato a sud' },
+    stale: {
+      en: 'A new brother of the Watch',
+      it: 'Un nuovo confratello dei Guardiani',
+    },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'othell-yarwyck',
+    unit: 'chapter',
+    at: 282,
+    fresh: {
+      en: 'pressed to withdraw for Janos',
+      it: 'hanno spinto a ritirarsi',
+    },
+    stale: { en: 'press to withdraw for Janos', it: 'spingono a ritirarsi' },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 311,
+    fresh: {
+      en: 'has since marched south',
+      it: 'ha lasciato la Barriera verso sud',
+    },
+    stale: {
+      en: 'kneel as they come through',
+      it: 'si inginocchia il popolo libero',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'othell-yarwyck',
+    unit: 'chapter',
+    at: 300,
+    fresh: {
+      en: 'pressed to back Janos',
+      it: 'hanno spinto a sostenere Janos',
+    },
+    stale: {
+      en: 'press to withdraw and back Janos',
+      it: 'spingono a ritirarsi',
+    },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'lord-of-bones',
+    unit: 'chapter',
+    at: 300,
+    fresh: { en: 'now in Jon’s keeping', it: 'sotto la custodia di Jon' },
+    stale: { en: 'Janos bring out', it: 'fanno parlare' },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'alliser-thorne',
+    unit: 'chapter',
+    at: 311,
+    fresh: {
+      en: 'at the choosing that Jon won',
+      it: 'alla scelta vinta da Jon',
+    },
+    stale: { en: 'presses him to withdraw', it: 'lo spinge a ritirarsi' },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'alliser-thorne',
+    unit: 'chapter',
+    at: 341,
+    fresh: {
+      en: 'at the choosing that Jon won',
+      it: 'alla scelta vinta da Jon',
+    },
+    stale: { en: 'presses him to withdraw', it: 'lo spinge a ritirarsi' },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'samwell-tarly',
+    unit: 'episode',
+    at: 53,
+    fresh: { en: 'Jon has sent Sam south', it: 'Jon lo ha mandato a sud' },
+    stale: {
+      en: 'Othell is there as a witness',
+      it: 'Othell è presente come testimone',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'samwell-tarly',
+    unit: 'chapter',
+    at: 279,
+    fresh: { en: 'whom Jon sends south', it: 'che Jon manda a sud' },
+    stale: {
+      en: 'Craster marries his own daughters',
+      it: 'Craster sposa le proprie figlie',
+    },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'samwell-tarly',
+    unit: 'chapter',
+    at: 307,
+    fresh: {
+      en: 'The steward who kept the ravens',
+      it: 'si occupava dei corvi',
+    },
+    stale: {
+      en: 'Craster marries his own daughters',
+      it: 'Craster sposa le proprie figlie',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 275,
+    fresh: {
+      en: 'followed north to save the Wall',
+      it: 'a nord per salvare la Barriera',
+    },
+    stale: { en: 'wrong about Tommen', it: 'si sbaglia su Tommen' },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'chapter',
+    at: 275,
+    fresh: {
+      en: 'stayed behind when the king sailed north',
+      it: 'è rimasto indietro',
+    },
+    stale: { en: 'reads him the letter', it: 'gli legge la lettera' },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'chapter',
+    at: 300,
+    fresh: {
+      en: 'stayed behind when the king sailed north',
+      it: 'è rimasto indietro',
+    },
+    stale: { en: 'reads him the letter', it: 'gli legge la lettera' },
+  },
+  {
+    owner: 'melisandre',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 321,
+    fresh: {
+      en: 'She sent him south with six spearwives',
+      it: 'Lo ha mandato a sud con sei mogli di lancia',
+    },
+    stale: { en: 'hides under a glamour', it: 'nasconde con un incantesimo' },
+  },
+  {
+    owner: 'shireen-baratheon',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 316,
+    fresh: {
+      en: 'stayed at Castle Black when the king marched south',
+      it: 'rimasta a Castello Nero',
+    },
+    stale: { en: 'comet in the sky', it: 'cometa nel cielo' },
+  },
+  {
+    owner: 'tormund',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 325,
+    fresh: {
+      en: 'Tormund believes Mance burned',
+      it: 'Tormund crede che Mance sia bruciato',
+    },
+    stale: { en: 'threatens to have Tormund', it: 'minaccia di far suonare' },
+  },
+  {
+    owner: 'tormund',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 330,
+    fresh: {
+      en: 'Tormund believes Mance burned',
+      it: 'Tormund crede che Mance sia bruciato',
+    },
+    stale: { en: 'threatens to have Tormund', it: 'minaccia di far suonare' },
+  },
+  {
+    owner: 'tormund',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 341,
+    fresh: {
+      en: 'claims to hold Mance in a cage',
+      it: 'sostiene di tenere Mance in gabbia',
+    },
+    stale: { en: 'threatens to have Tormund', it: 'minaccia di far suonare' },
+  },
+  {
+    owner: 'tormund',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 325,
+    fresh: {
+      en: 'has since marched south against the Boltons',
+      it: 'è partito verso sud contro i Bolton',
+    },
+    stale: { en: 'Tormund escapes them', it: 'Tormund riesce a sfuggire' },
+  },
+  {
+    owner: 'tormund',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 341,
+    fresh: {
+      en: 'claims Stannis died in battle',
+      it: 'sostiene che Stannis è morto',
+    },
+    stale: { en: 'Tormund escapes them', it: 'Tormund riesce a sfuggire' },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'val',
+    unit: 'chapter',
+    at: 303,
+    fresh: {
+      en: 'held captive at Castle Black',
+      it: 'prigioniera a Castello Nero',
+    },
+    stale: {
+      en: 'will not let her bring the baby',
+      it: 'non le permette di portare il bambino',
+    },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'val',
+    unit: 'chapter',
+    at: 341,
+    fresh: { en: 'Jon freed her to find Tormund', it: 'Jon l’ha liberata' },
+    stale: {
+      en: 'will not let her bring the baby',
+      it: 'non le permette di portare il bambino',
+    },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 341,
+    fresh: {
+      en: 'sent him south with six spearwives',
+      it: 'lo ha mandato a sud con sei mogli di lancia',
+    },
+    stale: {
+      en: 'hides him under a glamour',
+      it: 'lo nasconde con un incantesimo',
+    },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 341,
+    fresh: {
+      en: 'claims Mance is caged at Winterfell',
+      it: 'sostiene che Mance è in gabbia',
+    },
+    stale: {
+      en: 'the Lord of Bones in his keeping',
+      it: 'il Lord delle Ossa che tiene con sé',
+    },
+  },
+  {
+    owner: 'cotter-pyke',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 321,
+    fresh: {
+      en: 'gone south from the Wall',
+      it: 'partito dalla Barriera verso sud',
+    },
+    stale: { en: 'The king at Castle Black', it: 'Il re a Castello Nero' },
+  },
+  {
+    owner: 'cotter-pyke',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 330,
+    fresh: {
+      en: 'gone south from the Wall',
+      it: 'partito dalla Barriera verso sud',
+    },
+    stale: { en: 'The king at Castle Black', it: 'Il re a Castello Nero' },
+  },
+  {
+    owner: 'cotter-pyke',
+    person: 'samwell-tarly',
+    unit: 'chapter',
+    at: 321,
+    fresh: {
+      en: 'Jon has since sent Sam south',
+      it: 'Jon lo ha mandato a sud',
+    },
+    stale: {
+      en: 'who comes to see him during the choosing',
+      it: 'che va da lui durante la scelta',
+    },
+  },
+  {
+    owner: 'olly',
+    person: 'samwell-tarly',
+    unit: 'episode',
+    at: 52,
+    fresh: {
+      en: 'Sam has left for the Citadel',
+      it: 'Sam è partito per la Cittadella',
+    },
+    stale: { en: 'who tells Olly that Jon knows', it: 'che rassicura Olly' },
+  },
+  {
+    owner: 'olly',
+    person: 'samwell-tarly',
+    unit: 'episode',
+    at: 53,
+    fresh: {
+      en: 'Sam has left for the Citadel',
+      it: 'Sam è partito per la Cittadella',
+    },
+    stale: { en: 'who tells Olly that Jon knows', it: 'che rassicura Olly' },
+  },
+  {
+    owner: 'gerrick-kingsblood',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 341,
+    fresh: {
+      en: 'present Gerrick’s three daughters',
+      it: 'le tre figlie di Gerrick',
+    },
+    stale: {
+      en: 'present his three daughters',
+      it: 'presentare le sue tre figlie',
+    },
+  },
+  {
+    owner: 'sigorn',
+    person: 'alys-karstark',
+    unit: 'chapter',
+    at: 321,
+    fresh: {
+      en: 'to the couple and to Sigorn’s two hundred Thenns',
+      it: 'agli sposi e ai duecento Thenn di Sigorn',
+    },
+    stale: {
+      en: 'open to them and his two hundred',
+      it: 'a loro e ai suoi duecento',
+    },
+  },
+]
+
 /** The group's books-only owners. */
 const BOOKS_ONLY = [
   'alys-karstark',
@@ -1797,6 +2185,25 @@ describe.each(LOCALES)(
   'Game of Thrones sixth-stage Wall relationships in %s',
   (locale) => {
     checkPins(PINS, locale)
+
+    it.each(REFRESHED)(
+      'keeps $owner’s card on $person true at $unit $at',
+      ({ owner, person, unit, at, fresh, stale }) => {
+        const summary = cardOn([owner, person], [unit, at], locale)
+
+        expect(summary).toContain(fresh[locale])
+        expect(summary).not.toContain(stale[locale])
+      },
+    )
+
+    it('names Jon King in the North on every Wall page at episode 60', () => {
+      for (const owner of ['melisandre', 'davos-seaworth', 'tormund']) {
+        expect(
+          typeOn([owner, 'jon-snow'], ['episode', 60], locale),
+          owner,
+        ).toBe(locale === 'en' ? 'King in the North' : 'Re del Nord')
+      }
+    })
 
     it.each(BOOKS_ONLY)('gives %s no page for a show reader', (owner) => {
       for (const count of [51, 60, 73]) {

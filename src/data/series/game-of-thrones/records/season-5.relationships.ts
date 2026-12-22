@@ -2833,6 +2833,14 @@ const wall6 = {
       it: 'Il Primo Ranger che ha guidato l’ammutinamento, impiccato accanto a Olly.',
     },
   },
+  olSam52: {
+    character: 'samwell-tarly',
+    type: { en: 'Jon’s friend', it: 'Amico di Jon' },
+    summary: {
+      en: 'Jon’s friend, who once told Olly that Jon always comes back. Sam has left for the Citadel.',
+      it: 'L’amico di Jon, che un tempo ha detto a Olly che Jon torna sempre. Sam è partito per la Cittadella.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season5Relationships = {
@@ -3828,7 +3836,7 @@ export const season5Relationships = {
         wall6.olTormund52,
         wall6.olAlliser52,
         wall6.olJon52,
-        wall.olSam48,
+        wall6.olSam52,
         wall.olJanos43,
       ],
     },
@@ -3840,7 +3848,7 @@ export const season5Relationships = {
         wall6.olJon53,
         wall6.olAlliser53,
         wall6.olTormund52,
-        wall.olSam48,
+        wall6.olSam52,
         wall.olJanos43,
       ],
     },

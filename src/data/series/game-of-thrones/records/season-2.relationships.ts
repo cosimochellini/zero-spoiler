@@ -9906,7 +9906,7 @@ const wall6 = {
   },
   mlJon60: {
     character: 'jon-snow',
-    type: { en: 'Lord of Winterfell', it: 'Signore di Grande Inverno' },
+    type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
       en: 'Jon, who banishes her south and will hang her as a murderer if she returns.',
       it: 'Jon, che la bandisce verso sud e la impiccherà come assassina se tornerà.',
@@ -10226,6 +10226,54 @@ const wall6 = {
     summary: {
       en: 'The king who had him burned as Mance, for desertion.',
       it: 'Il re che lo ha fatto bruciare come Mance, per diserzione.',
+    },
+  },
+  edSam279: {
+    character: 'samwell-tarly',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'The steward who keeps the ravens, whom Jon sends south to the Citadel with Maester Aemon and Gilly.',
+      it: 'L’attendente che si occupa dei corvi, che Jon manda a sud alla Cittadella con maestro Aemon e Gilly.',
+    },
+  },
+  edSam307: {
+    character: 'samwell-tarly',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'The steward who kept the ravens, gone south with Maester Aemon and Gilly to train as a maester.',
+      it: 'L’attendente che si occupava dei corvi, partito per il sud con maestro Aemon e Gilly per diventare maestro.',
+    },
+  },
+  mlStannis275: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king she followed north to save the Wall. She is sure Stannis is the one the prophecy foretold.',
+      it: 'Il re che ha seguito a nord per salvare la Barriera. Lei è certa che Stannis sia colui che la profezia ha annunciato.',
+    },
+  },
+  mlDavos275: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The king’s Hand, who read Stannis the Watch’s plea for help and stayed behind when the king sailed north.',
+      it: 'Il Primo Cavaliere del re, che ha letto a Stannis la richiesta d’aiuto dei Guardiani ed è rimasto indietro quando il re è salpato verso nord.',
+    },
+  },
+  mlMance321: {
+    character: 'mance-rayder',
+    type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
+    summary: {
+      en: 'The wildling king she spared from the fire. She sent him south with six spearwives to find the girl she saw in her flames.',
+      it: 'Il re dei bruti che lei ha risparmiato dal fuoco. Lo ha mandato a sud con sei mogli di lancia a cercare la ragazza vista nelle fiamme.',
+    },
+  },
+  shMelisandre316: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who stayed at Castle Black when the king marched south.',
+      it: 'La sacerdotessa rossa, rimasta a Castello Nero quando il re è partito verso sud.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -11290,7 +11338,7 @@ export const season2Relationships = {
         wall6.edJanos279,
         wall3.edGrenn177,
         wall3.edJeor177,
-        wall.eddSamBook,
+        wall6.edSam279,
       ],
     },
     {
@@ -11302,7 +11350,7 @@ export const season2Relationships = {
         wall6.edJanos279,
         wall3.edGrenn177,
         wall3.edJeor177,
-        wall.eddSamBook,
+        wall6.edSam307,
       ],
     },
   ],
@@ -13780,8 +13828,8 @@ export const season2Relationships = {
       value: [
         wall6.mlJon275,
         wall6.mlMance275,
-        wall4.mlStannis207,
-        wall4.mlDavos207,
+        wall6.mlStannis275,
+        wall6.mlDavos275,
         wall5.mlAemon261,
       ],
     },
@@ -13793,7 +13841,7 @@ export const season2Relationships = {
         wall6.mlMance282,
         wall6.mlJon282,
         wall6.mlStannis282,
-        wall4.mlDavos207,
+        wall6.mlDavos275,
         wall5.mlAemon261,
       ],
     },
@@ -13805,7 +13853,7 @@ export const season2Relationships = {
         wall6.mlStannis289,
         wall6.mlJon289,
         wall6.mlMance282,
-        wall4.mlDavos207,
+        wall6.mlDavos275,
         wall5.mlAemon261,
       ],
     },
@@ -13817,7 +13865,7 @@ export const season2Relationships = {
         wall6.mlJon300,
         wall6.mlStannis289,
         wall6.mlMance282,
-        wall4.mlDavos207,
+        wall6.mlDavos275,
         wall5.mlAemon261,
       ],
     },
@@ -13841,7 +13889,7 @@ export const season2Relationships = {
         wall6.mlAlys321,
         wall6.mlSigorn321,
         wall6.mlJon303,
-        wall6.mlMance303,
+        wall6.mlMance321,
         wall6.mlStannis303,
       ],
     },
@@ -14528,7 +14576,7 @@ export const season2Relationships = {
         wall6.shWunWun316,
         wall6.shJon316,
         wall6.shStannis316,
-        stormlands.shiMelisandre,
+        wall6.shMelisandre316,
       ],
     },
     {

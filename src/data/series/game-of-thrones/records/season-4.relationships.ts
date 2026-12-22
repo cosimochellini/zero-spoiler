@@ -512,6 +512,25 @@ const wall6 = {
       it: 'Il Lord Comandante, a cui Cotter scrive da Aspra Dimora per chiedere aiuto. È bloccato, i capitani braavosiani accettano a bordo solo donne e bambini, e nei boschi e nell’acqua ci sono i morti.',
     },
   },
+  cpStannis321: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, gone south from the Wall to fight the Boltons for the North.',
+      it: 'Il re, partito dalla Barriera verso sud per strappare il Nord ai Bolton.',
+    },
+  },
+  cpSam321: {
+    character: 'samwell-tarly',
+    type: {
+      en: 'Steward who won him over',
+      it: 'Attendente che lo ha convinto',
+    },
+    summary: {
+      en: 'The steward who talked him into backing Jon at the choosing. Jon has since sent Sam south to the Citadel.',
+      it: 'L’attendente che lo ha convinto a sostenere Jon alla scelta. Da allora Jon lo ha mandato a sud, alla Cittadella.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season4Relationships = {
@@ -682,8 +701,8 @@ export const season4Relationships = {
       value: [
         wall6.cpJon321,
         wall6.cpJanos321,
-        wall.cpSam222,
-        wall.cpStannis223,
+        wall6.cpSam321,
+        wall6.cpStannis321,
       ],
     },
     {
@@ -693,8 +712,8 @@ export const season4Relationships = {
       value: [
         wall6.cpJon330,
         wall6.cpJanos321,
-        wall.cpSam222,
-        wall.cpStannis223,
+        wall6.cpSam321,
+        wall6.cpStannis321,
       ],
     },
   ],

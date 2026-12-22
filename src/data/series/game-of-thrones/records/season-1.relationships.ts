@@ -33594,6 +33594,65 @@ const wall6 = {
       it: 'Il Primo Costruttore, che esce dalla sala con Bowen.',
     },
   },
+  boSam282: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The brother Bowen once sent to Maester Aemon’s library and rookery. Jon has sent Sam south to the Citadel.',
+      it: 'Il confratello che Bowen ha mandato un tempo nella biblioteca e nella voliera di maestro Aemon. Jon lo ha mandato a sud, alla Cittadella.',
+    },
+  },
+  boOthell282: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, whom Bowen and Alliser pressed to withdraw for Janos at the choosing. Othell withdrew for Jon instead.',
+      it: 'Il Primo Costruttore, che Bowen e Alliser hanno spinto a ritirarsi a favore di Janos alla scelta. Othell si è ritirato a favore di Jon.',
+    },
+  },
+  boStannis311: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who let the free folk through the gate and has since marched south from the Wall.',
+      it: 'Il re, che ha fatto passare il popolo libero dalla porta e da allora ha lasciato la Barriera verso sud.',
+    },
+  },
+  alOthell300: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, whom Alliser and Bowen Marsh pressed to back Janos at the choosing. Othell backed Jon instead.',
+      it: 'Il Primo Costruttore, che Alliser e Bowen Marsh hanno spinto a sostenere Janos alla scelta. Othell ha sostenuto Jon.',
+    },
+  },
+  alLordOfBones300: {
+    character: 'lord-of-bones',
+    type: { en: 'Witness', it: 'Testimone' },
+    summary: {
+      en: 'The captive wildling Alliser and Janos once brought out to say that Jon killed Qhorin Halfhand. He is now in Jon’s keeping.',
+      it: 'Il bruto prigioniero che Alliser e Janos hanno portato un tempo a dire che Jon aveva ucciso Qhorin il Monco. Ora è sotto la custodia di Jon.',
+    },
+  },
+  otAlliser311: {
+    character: 'alliser-thorne',
+    type: {
+      en: 'Brother who pressed him',
+      it: 'Confratello che lo ha incalzato',
+    },
+    summary: {
+      en: 'The knight who, with Bowen Marsh, pressed Othell to withdraw for Janos at the choosing that Jon won.',
+      it: 'Il cavaliere che, con Bowen Marsh, ha spinto Othell a ritirarsi a favore di Janos alla scelta vinta da Jon.',
+    },
+  },
+  otSam53: {
+    character: 'samwell-tarly',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'The brother who swore his vow beside Jon at the heart tree, with Othell as a witness. Jon has sent Sam south to the Citadel.',
+      it: 'Il confratello che ha pronunciato i voti accanto a Jon davanti all’albero del cuore, con Othell come testimone. Jon lo ha mandato a sud, alla Cittadella.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season1Relationships = {
@@ -41332,8 +41391,8 @@ export const season1Relationships = {
       value: [
         wall6.alJon300,
         wall6.alJanos300,
-        wall4.alOthell223,
-        wall4.alLord213,
+        wall6.alOthell300,
+        wall6.alLordOfBones300,
         wall3.alJeorPast,
       ],
     },
@@ -41726,12 +41785,7 @@ export const season1Relationships = {
       episode: 53,
       chapter: 344,
       source: 'episode',
-      value: [
-        wall6.otJon53,
-        wall6.otAlliser53,
-        wall6.otOlly53,
-        links.othlSamwell,
-      ],
+      value: [wall6.otJon53, wall6.otAlliser53, wall6.otOlly53, wall6.otSam53],
     },
     {
       episode: 56,
@@ -41741,7 +41795,7 @@ export const season1Relationships = {
         wall6.otJon311,
         wall6.otBowen311,
         wall6.otLeathers311,
-        wall4.otAlliser223,
+        wall6.otAlliser311,
       ],
     },
     {
@@ -41752,7 +41806,7 @@ export const season1Relationships = {
         wall6.otJon341,
         wall6.otBowen341,
         wall6.otLeathers311,
-        wall4.otAlliser223,
+        wall6.otAlliser311,
       ],
     },
   ],
@@ -41824,8 +41878,8 @@ export const season1Relationships = {
       value: [
         wall6.boJon282,
         wall6.boStannis282,
-        wall4.boOthell223,
-        links.bowSamwell,
+        wall6.boOthell282,
+        wall6.boSam282,
         wall3.boJeorPast,
       ],
     },
@@ -41837,7 +41891,7 @@ export const season1Relationships = {
         wall6.boJon311,
         wall6.boLeathers311,
         wall6.boOthell311,
-        wall6.boStannis282,
+        wall6.boStannis311,
       ],
     },
     {
