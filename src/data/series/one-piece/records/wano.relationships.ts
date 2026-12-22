@@ -169,8 +169,8 @@ const links = {
     character: 'jack',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Ashura cuts Jack across the chest when he invades Kuri.',
-      it: 'Ashura ferisce Jack al petto quando invade Kuri.',
+      en: 'Ashura cuts Jack across the chest when Jack confronts him in Okobore Town.',
+      it: 'Ashura ferisce Jack al petto quando Jack lo affronta a Okobore.',
     },
   },
   ashuraKin: {
@@ -1863,7 +1863,7 @@ export const wanoRelationships = {
     },
   ],
   'ashura-doji': [
-    { episode: 912, chapter: 921, value: [links.ashuraJack] },
+    { episode: 912, chapter: 924, value: [links.ashuraJack] },
     { episode: 918, chapter: 925, value: [links.ashuraKin, links.ashuraJack] },
     {
       episode: 951,
