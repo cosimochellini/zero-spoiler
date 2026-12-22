@@ -911,7 +911,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 33,
     chapter: 206,
-    title: 'Jaime will not kill Tyrion',
+    title: 'Jaime refuses to kill Tyrion',
   },
   {
     id: 'jaime-lannister',

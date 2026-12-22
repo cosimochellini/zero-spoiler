@@ -2938,7 +2938,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [7, 49],
-      { it: 'Il posto che sperava Jon', en: 'The post Jon had hoped for' },
+      { it: 'Il posto che voleva Jon', en: 'The post Jon had hoped for' },
       {
         it: 'Il lord comandante [[jeor-mormont|Jeor Mormont]] accoglie nei Guardiani della notte il gruppo di reclute di [[jon-snow|Jon Snow]] e assegna gli incarichi. Grenn viene assegnato ai ranger, l’incarico che Jon sperava di ottenere. Jon, il migliore combattente del gruppo, finisce invece agli attendenti.',
         en: 'Lord Commander [[jeor-mormont|Jeor Mormont]] takes the group of recruits of [[jon-snow|Jon Snow]] into the Night’s Watch and gives out their posts. Grenn is named to the rangers, the post Jon had hoped for. Jon, the best fighter of the group, is sent to the stewards instead.',
@@ -4421,7 +4421,10 @@ export const season1Chronicles = {
     ),
     onScreen(
       [33, 206],
-      { it: 'Jaime non ucciderà Tyrion', en: 'Jaime will not kill Tyrion' },
+      {
+        it: 'Jaime rifiuta di uccidere Tyrion',
+        en: 'Jaime refuses to kill Tyrion',
+      },
       {
         it: 'Nel Grande Tempio di Baelor, dove è esposto il corpo di re [[joffrey-baratheon|Joffrey]], Jaime trova [[cersei-lannister|Cersei]] e chiede a [[tommen-baratheon|Tommen]] come stia. Poi manda via il septon e le septe. Cersei vuole la morte di [[tyrion-lannister|Tyrion]] e della moglie di Tyrion, [[sansa-stark|Sansa]], e chiede a Jaime di uccidere Tyrion. Jaime rifiuta: è quasi certo che Tyrion non c’entri. Cersei lo bacia, poi si stacca e torna a voltarsi verso il figlio morto. Jaime si infuria e le strappa il vestito. Cersei gli dice che quello non è il luogo, e gli chiede più volte di fermarsi. Jaime non si ferma, e la prende sul pavimento accanto al corpo di Joffrey.',
         en: 'In the Great Sept of Baelor, where King [[joffrey-baratheon|Joffrey]]’s body lies, Jaime finds [[cersei-lannister|Cersei]] and asks [[tommen-baratheon|Tommen]] how he is bearing it. Then Jaime sends the septon and the septas away. Cersei wants [[tyrion-lannister|Tyrion]] and his wife [[sansa-stark|Sansa]] dead, and asks Jaime to kill Tyrion. Jaime refuses: he is almost certain that Tyrion did not do it. Cersei kisses Jaime, then pulls away and turns back to their dead son. Jaime grows angry and tears at her dress. Cersei tells him that this is not the place, and asks him again and again to stop. Jaime will not stop, and has sex with her on the floor beside Joffrey’s body.',
@@ -8988,7 +8991,10 @@ export const season1Chronicles = {
     ),
     inBooks(
       [25, 183],
-      { it: 'Non ha finito con Beric', en: 'Not done with Beric' },
+      {
+        it: 'I piani del dio rosso per Beric',
+        en: 'The red god’s plans for Beric',
+      },
       {
         it: 'Thoros combatte accanto a [[beric-dondarrion|Beric]] con la spada in fiamme nella battaglia al monastero in fiamme. Quella notte Beric gli chiede quante volte lo ha riportato indietro. Thoros dice che è il Signore della Luce ad aver restituito la vita a Beric, sei volte, e la settima potrebbe essere la fine per tutti e due. Crede che il dio rosso non abbia ancora finito con Beric. Quando [[sandor-clegane|Sandor Clegane]] torna a reclamare il suo oro, Thoros rifiuta di restituirlo e gli ordina di andarsene.',
         en: 'Thoros fights beside [[beric-dondarrion|Beric]] with a flaming sword in the battle at the burning septry. That night Beric asks him how many times he has brought him back. Thoros says it is the Lord of Light who has restored Beric’s life, six times, and the seventh may be the end of them both. He believes the red god is not done with Beric yet. When [[sandor-clegane|Sandor Clegane]] comes back to demand his gold, Thoros refuses to return it and orders him to leave.',
@@ -14739,7 +14745,10 @@ export const season1Chronicles = {
     ),
     onScreen(
       [29, 195],
-      { it: 'La maglia sotto la manica', en: 'Mail under the sleeve' },
+      {
+        it: 'La cotta di maglia sotto la manica',
+        en: 'Chainmail under the sleeve',
+      },
       {
         it: 'Alle Torri Gemelle, per le nozze di [[edmure-tully|Edmure Tully]] e [[roslin-frey|Roslin Frey]], Roose siede accanto a [[catelyn-stark|Catelyn]] al banchetto. Mentre [[walder-frey|lord Walder]] si alza per brindare a [[robb-stark|Robb]] e i musici suonano “Le piogge di Castamere”, Roose le fa notare il proprio braccio, e lei trova la maglia di ferro sotto la manica. Lui sorride. Catelyn lo schiaffeggia e grida a Robb di fuggire, ma è troppo tardi: i Frey si scagliano sugli Stark, e Roose si mette in salvo. Quando il massacro si ferma e Robb, ferito, si rialza, Roose lo afferra, gli dice che i Lannister gli mandano i loro saluti e lo pugnala al cuore.',
         en: 'At the Twins, for the wedding of [[edmure-tully|Edmure Tully]] and [[roslin-frey|Roslin Frey]], Roose sits beside [[catelyn-stark|Catelyn]] at the feast. As [[walder-frey|Lord Walder]] rises to toast [[robb-stark|Robb]] and the musicians play “The Rains of Castamere”, Roose draws her eye to his arm, and she finds mail under his sleeve. He smiles. Catelyn slaps him and screams a warning to Robb, but it is too late: the Freys turn on the Starks, and Roose runs to safety. When the slaughter stops and Robb, wounded, rises, Roose seizes him, says “The Lannisters send their regards”, and stabs him in the heart.',

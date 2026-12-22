@@ -2227,7 +2227,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 25,
     chapter: 183,
-    title: 'Not done with Beric',
+    title: 'The red god’s plans for Beric',
   },
   {
     id: 'thoros-of-myr',
@@ -2655,7 +2655,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 29,
     chapter: 195,
-    title: 'Mail under the sleeve',
+    title: 'Chainmail under the sleeve',
   },
   {
     id: 'roose-bolton',
