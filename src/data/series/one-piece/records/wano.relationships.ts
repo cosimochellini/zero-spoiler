@@ -355,12 +355,13 @@ const links = {
       it: 'L’antivirus di Chopper salva Hyogoro dall’infezione degli Oni di Ghiaccio.',
     },
   },
+  // The anime tells his rank only at episode 985, after this card opens.
   kingKaido: {
     character: 'kaido',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
-      en: 'King serves Kaido as one of the Beasts Pirates’ All-Stars.',
-      it: 'King serve Kaido come uno dei Pezzi da Novanta dei Pirati delle Cento Bestie.',
+      en: 'King serves Kaido as an officer of the Beasts Pirates.',
+      it: 'King serve Kaido come ufficiale dei Pirati delle Cento Bestie.',
     },
   },
   kingQueen: {
@@ -419,7 +420,7 @@ const links = {
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'Queen runs the Udon prison as one of Kaido’s All-Stars.',
-      it: 'Queen dirige la prigione di Udon come uno dei Pezzi da Novanta di Kaido.',
+      it: 'Queen dirige la prigione di Udon come uno degli All-Star di Kaido.',
     },
   },
   queenKing: {

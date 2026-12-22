@@ -8,8 +8,11 @@ import type { OnePieceVocabulary } from '~/data/series/one-piece/records/saga'
  */
 const TOLD = { revealedAtEpisode: 739, revealedAtChapter: 795 }
 
-/** Jack is one of the three Calamities closest to Kaido: ch. 808 p.4, ep 757. */
-const ALL_STARS_TOLD = { revealedAtEpisode: 757, revealedAtChapter: 808 }
+/**
+ * The rank is first told at ch. 921 p.13, ep 912. Jack is one of Kaido's three
+ * closest men from ch. 808 p.4, ep 757, but the seats wait for their title.
+ */
+const ALL_STARS_TOLD = { revealedAtEpisode: 912, revealedAtChapter: 921 }
 
 /** Two of Kaido's six strongest Headliners set out: ch. 929 p.17–18, ep 923. */
 const TOBIROPPO_TOLD = { revealedAtEpisode: 923, revealedAtChapter: 929 }
@@ -34,11 +37,11 @@ function tobiroppo(holders: Seat['holders']): Seat {
 }
 
 /**
- * The Beasts Pirates (#1092), a crew under its leader: the three All-Stars,
- * then the six Tobiroppo. The rank of governor-general is told only at ch 922
- * (p.10, ep 913), so the lead seat is titled Leader, as Cross Guild's is. Drake's seat empties when he is found
- * out, and no one takes it. Kaido falls at Wano, but the story never says
- * the crew ends.
+ * The Beasts Pirates (#1092), a crew under its leader, alone until the rank
+ * of his three All-Stars is told; then the six Tobiroppo. The rank of governor-general is told only at ch 922
+ * (p.10, ep 913), so the lead seat is titled Leader, as Cross Guild's is.
+ * Drake's seat empties when he is found out, and no one takes it. Kaido falls
+ * at Wano, but the story never says the crew ends.
  */
 export const BEASTS_PIRATES: PowerBody<OnePieceVocabulary> = {
   ...TOLD,
@@ -68,8 +71,7 @@ export const BEASTS_PIRATES: PowerBody<OnePieceVocabulary> = {
       title: { en: 'Leader', it: 'Capo' },
       holders: [{ episode: 739, chapter: 795, value: 'kaido' }],
     },
-    // Ch. 808 p.4: Jack the Drought, one of the three.
-    allStar([{ episode: 757, chapter: 808, value: 'jack' }]),
+    allStar([{ episode: 912, chapter: 921, value: 'jack' }]),
     // Ch. 925 p.16–17: Queen's and King's captions call them All-Stars.
     // Episode 918 adapts the scene, but the archive files the anime as
     // dropping the captions (King's record): Queen's rank waits for his

@@ -906,10 +906,26 @@ export const wholeCake: OnePieceSaga = {
     'jack': {
       relationships: wholeCakeRelationships.jack,
       chronicle: wholeCakeChronicles.jack,
-      role: {
-        it: 'All-Star dei Pirati delle Cento Bestie',
-        en: 'Beasts Pirates All-Star',
-      },
+      // Chapter 808 (p. 4), episode 757: Kaido's right-hand man, one of three.
+      // The rank of All-Star is first told at chapter 921 (p. 13), episode 912.
+      role: [
+        {
+          episode: 757,
+          chapter: 809,
+          value: {
+            it: 'Braccio destro di Kaido',
+            en: 'Kaido’s right-hand man',
+          },
+        },
+        {
+          episode: 912,
+          chapter: 921,
+          value: {
+            it: 'All-Star dei Pirati delle Cento Bestie',
+            en: 'Beasts Pirates All-Star',
+          },
+        },
+      ],
       log: {
         it: 'Lui e i suoi uomini sfondano il cancello del ducato dei mink e pretendono la consegna di un ninja di Wano. I mink rispondono che non lo conoscono. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. Quando i mink gli propongono di parlare con il duca, rifiuta e ordina un altro assalto.',
         en: 'He and his men break through the gate of the mink dukedom and demand that a ninja from Wano be handed over. The minks answer that they do not know him. Jack knocks buildings down with his trunk and sends his soldiers in. When the minks suggest that he talk to the duke, he refuses and orders another attack.',
@@ -918,6 +934,16 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 757,
+          chapter: 809,
+          factions: ['beasts-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, uno dei tre bracci destri di Kaido',
+            en: 'Beasts Pirates, one of Kaido’s three right-hand men',
+          },
+        },
+        {
+          episode: 912,
+          chapter: 921,
           factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, All-Star',
@@ -926,7 +952,12 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       epithet: [
-        { episode: 757, value: { it: 'la Siccità', en: 'the Drought' } },
+        // Chapter 808 (p. 4), a chapter before his record opens.
+        {
+          episode: 757,
+          chapter: 809,
+          value: { it: 'la Siccità', en: 'the Drought' },
+        },
       ],
       devilFruit: [
         {
