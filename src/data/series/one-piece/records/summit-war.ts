@@ -127,8 +127,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 525,
       name: { it: 'Impel Down', en: 'Impel Down' },
       summary: {
-        it: 'La prigione del Governo Mondiale, una torre che scende nel mare di livello in livello e da cui non è mai uscito nessuno.',
-        en: 'The prison of the World Government, a tower sinking into the sea one marked level after another, out of which nobody has ever walked.',
+        it: 'La prigione del Governo Mondiale, che scende nel mare di livello in livello, dove Ace è rinchiuso in attesa dell’esecuzione.',
+        en: 'The prison of the World Government, sinking into the sea one level after another, where Ace is held until his execution.',
       },
       visual: { art: 'impel-down-arc', tint: 'wine' },
     },
@@ -141,8 +141,8 @@ export const summitWar: OnePieceSaga = {
       nameSaidAt: 410,
       name: { it: 'Marineford', en: 'Marineford' },
       summary: {
-        it: 'La Marina e i pirati più forti del mondo si trovano nello stesso porto, nello stesso giorno.',
-        en: 'The Marines and the strongest pirates in the world end up in the same harbour on the same day.',
+        it: 'La Marina raduna le sue forze a Marineford, dove Ace aspetta l’esecuzione. Mancano tre ore.',
+        en: 'The Marines gather their forces at Marineford, where Ace is waiting to be executed. Three hours remain.',
       },
       visual: { art: 'marineford-arc', tint: 'blue' },
     },
@@ -153,27 +153,27 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 581,
       name: { it: 'Dopoguerra', en: 'Post-War' },
       summary: {
-        it: 'La guerra è finita e il mondo festeggia la vittoria della Marina, mentre i pirati contro cui è stata combattuta tornano a muoversi su tutti i mari.',
-        en: 'The war is over and the world celebrates a Marine victory, while the pirates it was fought against start moving again across every sea.',
+        it: 'La guerra è finita e il mondo festeggia la vittoria della Marina, mentre su tutti i mari altri pirati ne approfittano per farsi avanti.',
+        en: 'The war is over and the world celebrates a Marine victory, while on every sea other pirates seize the chance to come forward.',
       },
       visual: { art: 'post-war', tint: 'ivory' },
     },
     {
       id: 'camie',
       kind: 'character',
-      revealedAtEpisode: 385,
+      revealedAtEpisode: 386,
       revealedAtChapter: 493,
       name: { it: 'Kayme', en: 'Camie' },
       summary: {
-        it: 'Una sirena dalla coda verde che serve takoyaki al banco di un vecchio amico e parla con i pesci come si parla ai vicini di casa.',
-        en: 'A green-tailed mermaid who serves takoyaki at an old friend’s counter and talks to fish the way other people talk to neighbours.',
+        it: 'Una sirena dalla coda rosa che serve takoyaki al banco di un vecchio amico e parla con i pesci come si parla ai vicini di casa.',
+        en: 'A pink-tailed mermaid who serves takoyaki at an old friend’s counter and talks to fish the way other people talk to neighbours.',
       },
       visual: { art: 'camie', tint: 'cyan' },
     },
     {
       id: 'pappag',
       kind: 'character',
-      revealedAtEpisode: 385,
+      revealedAtEpisode: 386,
       revealedAtChapter: 493,
       name: { it: 'Pappagu', en: 'Pappag' },
       summary: {
@@ -189,8 +189,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 497,
       name: { it: 'Duval', en: 'Duval' },
       summary: {
-        it: 'Il capo dei Cavalieri del Pesce Volante, chiuso in una maschera di ferro, che dà la caccia alla ciurma per colpa di una faccia non sua.',
-        en: 'The boss of the Flying Fish Riders, shut inside an iron mask, hunting the crew because of a face that was never his to begin with.',
+        it: 'Il capo di una banda che vola sui pesci: dava la caccia a Sanji per colpa di una faccia identica a quella sulla sua taglia, finché un calcio non gliene ha data una nuova.',
+        en: 'The boss of a gang that rides flying fish: he hunted Sanji over a face identical to his wanted poster, until a kick gave him a new one.',
       },
       visual: { art: 'duval', tint: 'sand' },
     },
@@ -328,8 +328,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 502,
       name: { it: 'Sant Charloss', en: 'Saint Charloss' },
       summary: {
-        it: 'Un Nobile Mondiale con una bolla di vetro sulla testa, che spara ai passanti e compra le persone perché nessuno può toccarlo.',
-        en: 'A World Noble with a glass bubble over his head, who shoots passers-by and buys people because nobody is allowed to touch him.',
+        it: 'Un Nobile Mondiale con una bolla di resina sulla testa, che spara ai passanti e compra le persone perché nessuno può toccarlo.',
+        en: 'A World Noble with a resin bubble over his head, who shoots passers-by and buys people because nobody is allowed to touch him.',
       },
       visual: { art: 'saint-charloss', tint: 'flamingo' },
     },
@@ -394,8 +394,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 518,
       name: { it: 'Margaret', en: 'Marguerite' },
       summary: {
-        it: 'Una guerriera kuja con un arco più alto di lei, la prima a trovare un uomo svenuto nella foresta e a non ucciderlo subito.',
-        en: 'A Kuja warrior with a bow taller than she is, the first to find a man lying unconscious in the forest and not kill him at once.',
+        it: 'Una guerriera kuja che trova nella foresta uno straniero svenuto, lo scambia per una ragazza e lo porta al villaggio per salvarlo.',
+        en: 'A Kuja warrior who finds a stranger unconscious in the forest, takes him for a girl, and brings him to the village to save him.',
       },
       visual: { art: 'marguerite', tint: 'teal' },
     },
@@ -420,8 +420,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 530,
       name: { it: 'Magellan', en: 'Magellan' },
       summary: {
-        it: 'Il direttore di Impel Down, un uomo enorme e cornuto che a colazione mangia zuppa velenosa e passa in bagno più tempo che in ufficio.',
-        en: 'The chief warden of Impel Down, a horned giant of a man who eats poison soup for breakfast and spends more time in the lavatory than at his desk.',
+        it: 'Il direttore di Impel Down, un uomo enorme e cornuto che mangia veleno e passa in bagno più tempo che in ufficio.',
+        en: 'The chief warden of Impel Down, a horned giant of a man who eats poison and spends more time in the lavatory than at his desk.',
       },
       visual: { art: 'magellan', tint: 'violet' },
     },
@@ -474,8 +474,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 541,
       name: { it: 'Inazuma', en: 'Inazuma' },
       summary: {
-        it: 'Un uomo che trova Rufy e Bon Kure mezzi assiderati dentro la prigione e li porta al sicuro, in un livello che non dovrebbe esistere.',
-        en: 'A man who finds Luffy and Bon Clay half frozen inside the prison and carries them to safety, on a level that should not exist.',
+        it: 'La persona che trova Rufy e Bon Kure mezzi assiderati dentro la prigione e li porta al sicuro, in un livello che non dovrebbe esistere.',
+        en: 'The person who finds Luffy and Bon Clay half frozen inside the prison and carries them to safety, on a level that should not exist.',
       },
       visual: { art: 'inazuma', tint: 'wine' },
     },
@@ -510,8 +510,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 234,
       name: { it: 'Van Ooger', en: 'Van Augur' },
       summary: {
-        it: 'Il tiratore della ciurma di Barbanera, altissimo e silenzioso, che a Mock Town tiene il fucile sulle ginocchia e guarda lontano.',
-        en: 'The gunman of Blackbeard’s crew, very tall and very quiet, who sits in Mock Town with a rifle across his knees, watching the distance.',
+        it: 'Il tiratore della ciurma di Barbanera, capace di colpire un uccello in volo sopra una nave ancora lontana dall’isola.',
+        en: 'The gunman of Blackbeard’s crew, able to hit a bird in flight over a ship still far from the island.',
       },
       visual: { art: 'van-augur', tint: 'blue' },
     },
@@ -638,8 +638,8 @@ export const summitWar: OnePieceSaga = {
       unanchored: true,
       name: { it: 'Vista', en: 'Vista' },
       summary: {
-        it: 'Un comandante di Barbabianca con i baffi all’insù e due spade, lo spadaccino più elegante della ciurma, che saluta con un inchino prima di tagliare.',
-        en: 'A Whitebeard commander with an upturned moustache and two swords, the most elegant swordsman of the crew, who bows before he cuts.',
+        it: 'Un comandante di Barbabianca con i baffi all’insù, un cilindro in testa e due spade, soprannominato Spada Fiorita.',
+        en: 'A Whitebeard commander with an upturned moustache, a top hat and two swords, nicknamed Flower Sword.',
       },
       visual: { art: 'vista', tint: 'flamingo' },
     },
@@ -664,8 +664,8 @@ export const summitWar: OnePieceSaga = {
       // An ordinary word.
       shortNames: { drop: ['Little'] },
       summary: {
-        it: 'Un gigante alto quanto una torre, con un cappello di paglia intrecciata in testa, che avanza da solo verso la baia della Marina.',
-        en: 'A giant as tall as a tower, a hat of woven straw on his head, walking alone towards the bay the Marines are holding.',
+        it: 'Un gigante alto quanto una torre, con un cappello di paglia intrecciata in testa, che si è fatto strada fin quasi al patibolo di Ace prima di cadere.',
+        en: 'A giant as tall as a tower, a hat of woven straw on his head, who fought his way almost to Ace’s scaffold before he fell.',
       },
       visual: { art: 'little-oars-jr', tint: 'red' },
     },
@@ -688,8 +688,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 523,
       name: { it: 'Momonga', en: 'Momonga' },
       summary: {
-        it: 'Un viceammiraglio della Marina che sbarca sull’isola delle donne per consegnare una convocazione e non alza mai gli occhi.',
-        en: 'A Marine vice admiral who lands on the island of women to deliver a summons and never once lifts his eyes from the ground.',
+        it: 'Un viceammiraglio della Marina che porta una convocazione all’imperatrice delle Kuja e resiste al suo potere piantandosi un coltello nella mano.',
+        en: 'A Marine vice admiral who brings the Kuja empress a summons, and resists her power by driving a knife into his own hand.',
       },
       visual: { art: 'momonga', tint: 'azure' },
     },
@@ -722,8 +722,8 @@ export const summitWar: OnePieceSaga = {
         ],
       },
       summary: {
-        it: 'Un bambino in cilindro e occhialoni che vive fra i rottami della città, fratello giurato di Rufy e Ace davanti a tre tazze di sakè.',
-        en: 'A boy in a top hat and goggles who lives among the town’s scrap, sworn brother to Luffy and Ace over three cups of sake.',
+        it: 'Un bambino in cilindro e occhialoni scappato da una famiglia nobile, fratello giurato di Rufy e Ace davanti a tre tazze di sakè.',
+        en: 'A boy in a top hat and goggles who ran away from a noble family, sworn brother to Luffy and Ace over three cups of sake.',
       },
       visual: { art: 'sabo', tint: 'blue' },
     },
@@ -776,8 +776,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 501,
       name: { it: 'Disco', en: 'Disco' },
       summary: {
-        it: 'Il banditore della casa d’aste dell’arcipelago, occhiali a stella e complici in sala per gonfiare i prezzi, che schiaffeggia una sirena perché gli ha fatto la linguaccia.',
-        en: 'The auctioneer of the archipelago’s auction house, in star-shaped glasses and with plants in the crowd to push prices up, who slaps a mermaid for sticking out her tongue.',
+        it: 'Il banditore della casa d’aste dell’arcipelago, occhiali a stella, che schiaffeggia una sirena perché gli ha fatto la linguaccia.',
+        en: 'The auctioneer of the archipelago’s auction house, in star-shaped glasses, who slaps a mermaid for sticking out her tongue.',
       },
       visual: { art: 'disco', tint: 'violet' },
     },
@@ -816,8 +816,8 @@ export const summitWar: OnePieceSaga = {
       revealedAtChapter: 515,
       name: { it: 'Aphelandra', en: 'Aphelandra' },
       summary: {
-        it: 'Una guerriera kuja alta il doppio delle compagne, che obbedisce allegra a ogni ordine e porta fino al villaggio un ragazzo coperto di funghi.',
-        en: 'A Kuja warrior twice the height of her companions, who cheerfully answers every order and carries a boy covered in mushrooms all the way to the village.',
+        it: 'Una guerriera kuja altissima, che obbedisce allegra a ogni ordine e porta fino al villaggio un ragazzo coperto di funghi.',
+        en: 'An extremely tall Kuja warrior who cheerfully answers every order and carries a boy covered in mushrooms all the way to the village.',
       },
       visual: { art: 'aphelandra', tint: 'sand' },
     },
@@ -1098,8 +1098,8 @@ export const summitWar: OnePieceSaga = {
       chronicle: summitWarChronicles['trafalgar-law'],
       role: { it: 'Capitano e chirurgo', en: 'Captain and surgeon' },
       log: {
-        it: 'Uno degli undici pirati con una taglia sopra i cento milioni approdati a Sabaody nello stesso mese. Siede in un bar con la ciurma, guarda Rufy prendere a pugni un Nobile Mondiale e sorride, cosa che nessun altro nella stanza fa. Porta una spada lunga quanto lui e la usa poco, perché le mani gli bastano.',
-        en: 'One of eleven pirates with a bounty above a hundred million to reach Sabaody in the same month. He sits in a bar with his crew, watches Luffy punch a World Noble and smiles, which nobody else in the room does. He carries a sword as long as himself and rarely uses it, because his hands are enough.',
+        it: 'Uno degli undici pirati con una taglia sopra i cento milioni approdati a Sabaody nello stesso periodo. Quando X Drake ferma uno scontro fra altri due pirati, Law gli chiede con calma quante persone abbia ucciso. Lo chiamano Chirurgo della Morte.',
+        en: 'One of the eleven pirates with a bounty above a hundred million to reach Sabaody at the same time. When X Drake stops a fight between two other pirates, Law calmly asks him how many people he has killed. They call him the Surgeon of Death.',
       },
       status: [
         { episode: 392, value: 'alive' },
@@ -1305,8 +1305,8 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Il Governo gli ha chiesto di schierarsi contro Barbabianca, e lui ha preferito la cella. Nel livello più basso di Impel Down condivide la prigionia con Ace, e ha smesso di mangiare per protesta. Rufy lo libera perché gli serve un braccio in più; Jinbe lo segue perché quel braccio vuole salvare la stessa persona.',
-        en: 'The Government asked him to take arms against Whitebeard, and he chose the cell instead. On the lowest level of Impel Down he shares his imprisonment with Ace, and has stopped eating in protest. Luffy frees him because he needs another pair of hands; Jinbe follows because those hands want to save the same man.',
+        it: 'Il Governo gli ha chiesto di schierarsi contro Barbabianca, e lui ha preferito la cella. Nel livello più basso di Impel Down condivide la prigionia con Ace. Rinuncerebbe al titolo e alla vita, dice, pur di fermare la guerra.',
+        en: 'The Government asked him to take arms against Whitebeard, and he chose the cell instead. On the lowest level of Impel Down he shares his imprisonment with Ace. He would give up his title and his life, he says, to stop the war.',
       },
       status: [
         { episode: 430, value: 'imprisoned' },
@@ -1358,10 +1358,14 @@ export const summitWar: OnePieceSaga = {
         ...fishManIslandChronicles.camie,
       ],
       role: [
+        // The anime first names the stand, Takoyaki 8, in episode 390.
         {
-          episode: 385,
+          episode: 386,
           chapter: 493,
-          value: { it: 'Sirena del Takoyaki 8', en: 'Mermaid of Takoyaki 8' },
+          value: {
+            it: 'Sirena del banco di takoyaki',
+            en: 'Mermaid of the takoyaki stand',
+          },
         },
         // A waitress at the Mermaid Café: chapter 608 says so; the anime first
         // does in episode 529, at the café with her boss (as #983).
@@ -1375,11 +1379,11 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Viene inseguita per mare da una banda a cavallo di pesci volanti e se la cava perché un ragazzo di gomma decide che non se ne parla nemmeno. Serve al banco dei takoyaki di Octy, che la tratta come una figlia, e si scusa in continuazione per il disturbo che crede di dare. Nei guai ci finisce con facilità, e qualcuno deve sempre andare a riprenderla.',
-        en: 'She is chased across the sea by a gang riding flying fish and gets away because a rubber boy decides the matter is not up for discussion. She works the takoyaki counter for Hatchan, who treats her like a daughter, and apologises constantly for trouble she thinks she is causing. Danger finds her easily, and somebody always has to fetch her back.',
+        it: 'Un mostro marino la sputa sul ponte dei Cappello di Paglia: è la ventesima volta che la mangiano, dice, e per ringraziare offre dei takoyaki. Lavora al banco di Octy, e i pesci la ascoltano quando chiede la strada. Poi viene a sapere che Octy è stato rapito, e vuole andare a riprenderlo.',
+        en: 'A sea monster spits her out onto the Straw Hats’ deck: it is the twentieth time she has been eaten, she says, and she offers them takoyaki as thanks. She works at Hatchan’s stand, and the fish listen when she asks the way. Then she learns that Hatchan has been kidnapped, and she wants to go and get him back.',
       },
       status: [
-        { episode: 385, value: 'alive' },
+        { episode: 386, chapter: 493, value: 'alive' },
         // Episode 393 adapts chapter 499, where Peterman's gang kidnaps
         // Camie at Sabaody Park to sell her at the auction.
         { episode: 393, chapter: 499, value: 'captured' },
@@ -1389,10 +1393,11 @@ export const summitWar: OnePieceSaga = {
       ],
       affiliation: [
         {
-          episode: 385,
+          episode: 386,
+          chapter: 493,
           value: {
-            it: 'Takoyaki 8, banconista; amica di Octy',
-            en: 'Takoyaki 8, staff; Hatchan’s friend',
+            it: 'Banconista al banco di takoyaki del suo amico Octy',
+            en: 'Staff at her friend Hatchan’s takoyaki stand',
           },
         },
         // Her home is the dormitory of the café's waitresses, herself among
@@ -1422,13 +1427,14 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships.pappag,
       role: { it: 'Stella marina parlante', en: 'Talking starfish' },
       log: {
-        it: 'Sta appollaiato sulla testa di Kayme e sostiene di esserne il padrone, anche se è lei a portarlo in giro e a dargli da mangiare. Parla senza fermarsi mai, distribuisce consigli che nessuno gli ha chiesto e si offende se qualcuno lo scambia per un cappello. Quando la sirena sparisce è il primo a correre da chiunque possa aiutarla.',
-        en: 'He perches on Camie’s head and insists that he is her master, though she is the one who carries him about and feeds him. He talks without pause, hands out advice nobody asked for, and takes offence when he is mistaken for a hat. When the mermaid goes missing he is the first to run to anyone who might help.',
+        it: 'Kayme lo presenta come il suo animale e il suo padrone, e lui non ci trova niente di strano. Canta una canzone e si dice stilista. Ha imparato a parlare quando si credeva umano: il giorno in cui ha capito di essere una stella marina, ormai sapeva farlo.',
+        en: 'Camie introduces him as her pet and her master, and he sees nothing odd in it. He sings a song and calls himself a designer. He learned to talk while he believed he was human: by the day he realised he was a starfish, he already could.',
       },
-      status: [{ episode: 385, value: 'alive' }],
+      status: [{ episode: 386, chapter: 493, value: 'alive' }],
       affiliation: [
         {
-          episode: 385,
+          episode: 386,
+          chapter: 493,
           value: {
             it: 'Animale e padrone di Kayme',
             en: 'Camie’s pet and master',
@@ -1449,12 +1455,12 @@ export const summitWar: OnePieceSaga = {
     'duval': {
       relationships: summitWarRelationships.duval,
       role: {
-        it: 'Capo dei Cavalieri del Pesce Volante',
-        en: 'Boss of the Flying Fish Riders',
+        it: 'Capo dei Cavalieri della Vita Rosa',
+        en: 'Boss of the Rosy Life Riders',
       },
       log: {
-        it: 'Comanda una banda che vola sopra il mare su pesci addestrati e dà la caccia a un cuoco che non ha mai incontrato. La colpa è di un disegno: la sua faccia è identica a quella stampata su una taglia, e da allora la Marina e i cacciatori non gli danno tregua. Per questo porta una maschera di ferro e non se la toglie davanti a nessuno.',
-        en: 'He leads a gang that flies over the sea on trained fish, and hunts a cook he has never met. The fault lies with a drawing: his face is the one printed on a wanted poster, and Marines and bounty hunters have not left him alone since. So he wears an iron mask, and takes it off for nobody.',
+        it: 'La sua faccia era identica al disegno sulla taglia di Sanji, e la Marina e i cacciatori non gli davano tregua. Si era chiuso in una maschera di ferro e cercava vendetta. Poi i calci di Sanji gli hanno cambiato i lineamenti: adesso si trova bello, e gliene è grato.',
+        en: 'His face was the drawing on Sanji’s wanted poster, and Marines and bounty hunters never left him alone. He shut himself in an iron mask and went looking for revenge. Then Sanji’s kicks rearranged his features: now he thinks himself handsome, and he is grateful.',
       },
       status: [{ episode: 391, value: 'alive' }],
       affiliation: [
@@ -1476,8 +1482,8 @@ export const summitWar: OnePieceSaga = {
       ],
       role: { it: 'Padrona del bar', en: 'Bar owner' },
       log: {
-        it: 'Tiene un locale fra le mangrovie dove il conto è sempre più alto di quanto dovrebbe, e l’insegna lo ammette apertamente. Conosce per nome ogni pirata sbarcato sull’arcipelago e ne segue le taglie sui giornali come altri seguono il tempo. Sa dove si trova l’uomo capace di rivestire una nave, e non spiega a nessuno come faccia a saperlo.',
-        en: 'She keeps a place among the mangroves where the bill always comes out higher than it should, which the sign admits outright. She knows by name every pirate who has landed on the archipelago and follows their bounties in the papers the way others follow the weather. She knows where to find the man who can coat a ship, and never explains how.',
+        it: 'Tiene un locale fra le mangrovie dove il conto è sempre più alto di quanto dovrebbe, e l’insegna lo ammette apertamente. Sa quali pirati esordienti con una taglia alta sono sbarcati sull’arcipelago, e avverte la ciurma. L’uomo capace di rivestire una nave manca da sei mesi, e lei può solo suggerire dove cercarlo.',
+        en: 'She keeps a place among the mangroves where the bill always comes out higher than it should, which the sign admits outright. She knows which rookies with high bounties have landed on the archipelago, and warns the crew. The man who can coat a ship has been gone for six months, and she can only suggest where to look.',
       },
       status: [{ episode: 392, value: 'alive' }],
       affiliation: [
@@ -1495,8 +1501,8 @@ export const summitWar: OnePieceSaga = {
       chronicle: summitWarChronicles['silvers-rayleigh'],
       role: { it: 'Artigiano del rivestimento', en: 'Coating craftsman' },
       log: {
-        it: 'A Sabaody lo chiamano il vecchio che riveste le navi, e per quel lavoro chiede cifre che nessuno si azzarda a discutere. Nella casa d’aste stende una sala intera di uomini armati senza toccarne uno, poi strappa a una sirena il collare esplosivo un attimo prima che salti. Quando Kidd lo riconosce come il Re Oscuro, gli chiede di non andarlo a dire in giro: adesso riveste soltanto le navi.',
-        en: 'At Sabaody they call him the old man who coats ships, and for that work he asks prices nobody dares argue with. In the auction house he drops a whole hall of armed men without touching one of them, then pulls the explosive collar off a mermaid’s neck a moment before it goes off. When Kid recognises him as the Dark King, he asks them not to go around saying so: these days he only coats ships.',
+        it: 'A Sabaody lo chiamano il vecchio che riveste le navi. Nella casa d’aste stende una sala intera di uomini armati senza toccarne uno, poi strappa a una sirena il collare esplosivo un attimo prima che salti. Quando Kidd lo riconosce come il Re Oscuro, gli chiede di non andarlo a dire in giro: adesso riveste soltanto le navi.',
+        en: 'At Sabaody they call him the old man who coats ships. In the auction house he drops a whole hall of armed men without touching one of them, then pulls the explosive collar off a mermaid’s neck a moment before it goes off. When Kid recognises him as the Dark King, he asks them not to go around saying so: these days he only coats ships.',
       },
       status: [{ episode: 398, value: 'alive' }],
       affiliation: [
@@ -1602,8 +1608,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Captain of the On Air Pirates',
       },
       log: {
-        it: 'Arriva a Sabaody nello stesso mese degli altri capitani con la taglia sopra i cento milioni, e si fa notare più di tutti perché non smette mai di fare rumore. Ha braccia lunghissime. Delle risse altrui ride come se avesse pagato il biglietto per vederle.',
-        en: 'He reaches Sabaody in the same month as the other captains with bounties above a hundred million, and stands out because he never stops making noise. His arms are extremely long. He laughs at other people’s brawls like a spectator who paid for the seat.',
+        it: 'Arriva a Sabaody nello stesso periodo degli altri capitani con la taglia sopra i cento milioni, e si fa notare più di tutti perché non smette mai di fare rumore. Ha braccia lunghissime. Nella zona senza legge provoca Kidd mentre i due si battono.',
+        en: 'He reaches Sabaody at the same time as the other captains with bounties above a hundred million, and stands out because he never stops making noise. His arms are extremely long. In the lawless zone he taunts Kid while the two of them fight.',
       },
       status: [{ episode: 392, value: 'alive' }],
       affiliation: [
@@ -1794,8 +1800,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Captain of the Fallen Monk Pirates',
       },
       log: {
-        it: 'Viene dalle isole del cielo, cosa che sulla Rotta Maggiore quasi nessuno crede possibile, e si porta dietro un pilastro di ferro come bastone. Sorride sempre, anche mentre colpisce. A Sabaody passeggia tranquillo in mezzo a capitani che non si sopportano.',
-        en: 'He comes from the islands in the sky, which almost nobody on the Grand Line believes is possible, and carries an iron pillar as a staff. He smiles constantly, even mid-swing. At Sabaody he strolls calmly among captains who cannot stand each other.',
+        it: 'Viene dalle isole del cielo, e si porta dietro un pilastro di ferro come bastone. Sorride sempre, anche mentre colpisce. A Sabaody si batte con Killer finché X Drake non si mette in mezzo.',
+        en: 'He comes from the islands in the sky and carries an iron pillar as a staff. He smiles constantly, even mid-swing. At Sabaody he fights Killer until X Drake steps in.',
       },
       status: [{ episode: 392, value: 'alive' }],
       affiliation: [
@@ -1896,8 +1902,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Captain of the Bonney Pirates',
       },
       log: {
-        it: 'È l’unica donna fra gli undici capitani arrivati a Sabaody con una taglia sopra i cento milioni, e mangia mentre parla, mentre cammina e mentre minaccia. Non ha nessuna educazione a tavola, e ha una ciurma che la segue senza fiatare. Mangia e beve a spese di chiunque le capiti davanti, e non ringrazia.',
-        en: 'She is the only woman among the eleven captains who reach Sabaody with a bounty above a hundred million, and she eats while she talks, while she walks and while she threatens. She has no table manners, and her crew follows her without a murmur. She eats and drinks at the expense of whoever is nearest, and never says thank you.',
+        it: 'È l’unica donna fra gli undici pirati arrivati a Sabaody con una taglia sopra i cento milioni. Mangia tutto quello che ha davanti e continua a chiederne ancora. Non ha nessuna educazione a tavola.',
+        en: 'She is the only woman among the eleven pirates who reach Sabaody with a bounty above a hundred million. She eats everything in front of her and keeps calling for more. She has no table manners.',
       },
       status: [
         { episode: 392, value: 'alive' },
@@ -1951,8 +1957,8 @@ export const summitWar: OnePieceSaga = {
       ],
       role: { it: 'Nobile Mondiale', en: 'World Noble' },
       log: {
-        it: 'Cammina sull’arcipelago dentro una bolla di vetro, perché l’aria che respirano gli altri non è degna di lui, e spara a chiunque gli passi troppo vicino. Alla casa d’aste compra persone come si comprano i mobili e pretende che la sala si inginocchi. Nessuno reagisce, perché alzare una mano su di lui significa chiamare un ammiraglio.',
-        en: 'He walks the archipelago inside a glass bubble, because the air everyone else breathes is beneath him, and shoots whoever comes too close. At the auction house he buys people the way other men buy furniture and expects the room to kneel. Nobody moves against him, because raising a hand to him calls down an admiral.',
+        it: 'Attraversa l’arcipelago a cavalcioni di uno schiavo, con la testa in una bolla di resina, perché l’aria che respirano gli altri non è degna di lui, e spara a chiunque gli passi troppo vicino. Alla casa d’aste compra persone come si comprano i mobili. Quasi nessuno reagisce, perché alzare una mano su di lui significa chiamare un ammiraglio.',
+        en: 'He crosses the archipelago on a slave’s back, his head in a resin bubble, because the air everyone else breathes is beneath him, and shoots whoever comes too close. At the auction house he buys people the way other men buy furniture. Hardly anyone moves against him, because raising a hand to him calls down an admiral.',
       },
       status: [{ episode: 396, value: 'alive' }],
       affiliation: [{ episode: 396, value: CELESTIAL_DRAGONS }],
@@ -2032,8 +2038,8 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships['boa-sandersonia'],
       role: { it: 'Sorella dell’imperatrice', en: 'Sister of the empress' },
       log: {
-        it: 'È la più alta e la più magra delle tre sorelle, con i capelli verdi raccolti in cima, e sull’isola tutti la chiamano principessa. Nell’arena combatte insieme alla sorella minore e si trasforma in un serpente lungo quanto la gradinata. Sulla schiena porta qualcosa che non mostra a nessuno, e se il mantello scivola si copre di corsa.',
-        en: 'She is the tallest and thinnest of the three sisters, her green hair bound up above her head, and everyone on the island calls her princess. In the arena she fights beside her younger sister and turns into a snake as long as the stands. On her back is something she shows to nobody, and when her cloak slips she covers up in a hurry.',
+        it: 'È alta e magra, con lunghi capelli verdi, e insieme alla sorella minore fa la guardia al bagno dell’imperatrice. Quando l’imperatrice ordina alle due di giustiziare l’intruso, nell’arena si trasforma in un serpente. Sulla schiena porta qualcosa che nessuno deve vedere.',
+        en: 'She is tall and thin, with long green hair, and with her younger sister she stands guard over the empress’s bath. When the empress orders the two of them to execute the intruder, she turns into a snake in the arena. On her back is something nobody must see.',
       },
       status: [{ episode: 412, value: 'alive' }],
       affiliation: [
@@ -2084,8 +2090,8 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships.marguerite,
       role: KUJA_WARRIOR_ROLE,
       log: {
-        it: 'Trova un uomo svenuto nella foresta, il primo che vede in vita sua, e invece di ucciderlo lo porta al villaggio e lo nasconde. Caccia con un arco più alto di lei e tira frecce che colpiscono molto più forte di quanto il legno lasci immaginare. Fa domande su tutto quello che sta fuori dall’isola, e non ha mai potuto farle a nessuno.',
-        en: 'She finds a man unconscious in the forest, the first she has ever seen, and instead of killing him she carries him to the village and hides him. She hunts with a bow taller than she is and looses arrows that land far harder than the wood suggests. She asks questions about everything outside the island, and has never had anyone to ask.',
+        it: 'Con due compagne trova nella foresta uno straniero coperto di funghi, e lo cura credendolo una ragazza. Quando scopre che è un uomo, il primo che vede in vita sua, vuole sapere tutto. Tira con un arco fatto di un serpente, e le sue frecce colpiscono molto più forte di quanto il legno lasci immaginare.',
+        en: 'With two companions she finds a stranger covered in mushrooms in the forest, and nurses him believing he is a girl. When she learns he is a man, the first she has ever seen, she wants to know everything. She shoots with a bow made of a snake, and her arrows land far harder than the wood suggests.',
       },
       status: [{ episode: 409, value: 'alive' }],
       affiliation: [{ episode: 409, value: KUJA_WARRIOR }],
@@ -2102,8 +2108,8 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships.nyon,
       role: { it: 'Anziana di Amazon Lily', en: 'Elder of Amazon Lily' },
       log: {
-        it: 'Vive in una casa in cima al villaggio e legge i giornali che arrivano dal mondo, cosa che sull’isola non fa nessun altro. È stata imperatrice prima di quella attuale, e oggi le due si trattano male in pubblico e si cercano in privato. Da giovane ha lasciato l’isola ed è tornata, e di quegli anni parla poco e malvolentieri.',
-        en: 'She lives in a house above the village and reads the newspapers that reach it from the world, which nobody else on the island does. She was empress before the present one, and now the two of them are rude to each other in public and seek each other out in private. She left the island young and came back, and speaks of those years rarely and unwillingly.',
+        it: 'Legge i giornali che le pirate portano dal mondo, e sa che cosa rischia l’isola se il Governo si arrabbia. È stata imperatrice molto prima di Hancock. Le chiede di rispondere alla convocazione del Governo, e Hancock la butta fuori dal palazzo.',
+        en: 'She reads the newspapers the pirates bring back from the world, and knows what the island risks if the Government takes offence. She was empress long before Hancock. She asks Hancock to answer the Government’s summons, and Hancock throws her out of the palace.',
       },
       status: [{ episode: 412, value: 'alive' }],
       affiliation: [
@@ -2129,8 +2135,8 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships.magellan,
       role: { it: 'Direttore di Impel Down', en: 'Chief warden of Impel Down' },
       log: {
-        it: 'Dirige la prigione più profonda del mondo da un ufficio al quarto livello, l’unica stanza fresca di un piano in fiamme. È un uomo veleno: il veleno gli piace al punto da mangiarlo in zuppa a colazione, e il suo fiato è un gas che stende il vicedirettore. Lo stesso veleno lo tiene chiuso in bagno dieci ore al giorno, e in quelle ore la prigione va avanti da sola.',
-        en: 'He runs the deepest prison in the world from an office on the fourth level, the one cool room on a floor that is all fire. He is a poison man: he likes poison enough to eat it as soup for breakfast, and his breath is a gas that floors the vice warden. The same poison keeps him in the lavatory ten hours a day, and in those hours the prison runs itself.',
+        it: 'Dirige la prigione più profonda del mondo da un ufficio al quarto livello, in mezzo a un piano in fiamme. È un uomo veleno: il veleno gli piace al punto da mangiarlo, e il suo fiato è un gas che stende il vicedirettore. Lo stesso veleno lo tiene chiuso in bagno dieci ore al giorno, e in quelle ore la prigione va avanti da sola.',
+        en: 'He runs the deepest prison in the world from an office on the fourth level, in the middle of a floor that is all fire. He is a poison man: he likes poison enough to eat it, and his breath is a gas that floors the vice warden. The same poison keeps him in the lavatory ten hours a day, and in those hours the prison runs itself.',
       },
       // No vice-chief-warden entry: only the chapter 665 cover says it.
       status: [{ episode: 425, value: 'alive' }],
@@ -2246,10 +2252,10 @@ export const summitWar: OnePieceSaga = {
     },
     'inazuma': {
       relationships: summitWarRelationships.inazuma,
-      role: { it: 'Braccio destro di Ivankov', en: 'Ivankov’s right hand' },
+      role: { it: 'Abitante di Newkama Land', en: 'Resident of Newkama Land' },
       log: {
-        it: 'Trova Rufy e Bon Kure mezzi assiderati dentro la prigione e li porta al sicuro, dove Bon Kure si risveglia dieci ore dopo. Quando gli chiede dove si trova, non risponde e lo porta davanti al palco, perché sarà qualcun altro a spiegarglielo. Di sé dice soltanto il proprio nome.',
-        en: 'He finds Luffy and Bon Clay half frozen inside the prison and moves them somewhere safe, where Bon Clay wakes ten hours later. When Bon Clay asks where he is, he gives no answer and takes him to the front of the stage, because someone else will explain. About himself he says only his name.',
+        it: 'Trova Rufy e Bon Kure mezzi assiderati dentro la prigione e li porta al sicuro. Sembra un uomo, ma quando Bon Kure si risveglia è una donna a dirgli di chiamarsi Inazuma. Lui la riempie di domande, finché comincia uno spettacolo e la risposta arriva dal palco.',
+        en: 'Inazuma finds Luffy and Bon Clay half frozen inside the prison and moves them somewhere safe. The rescuer looks like a man, but when Bon Clay wakes it is a woman who tells him her name is Inazuma. He showers her with questions, until a show begins and the answer comes from the stage.',
       },
       status: [
         { episode: 438, value: 'imprisoned' },
@@ -2382,8 +2388,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Gunman of the Blackbeard Pirates',
       },
       log: {
-        it: 'È il più alto e il più silenzioso del gruppo che beve a Mock Town, e tiene il fucile appoggiato alle ginocchia anche al tavolo. Vede a distanze che gli altri non coprono nemmeno con il cannocchiale, e quando parla è per dire dove si trova qualcosa. Gli ordini del suo capitano li esegue senza commentarli mai.',
-        en: 'He is the tallest and the quietest of the group drinking in Mock Town, and keeps his rifle across his knees even at the table. He sees distances the others cannot cover with a spyglass, and when he speaks it is to say where something is. He carries out his captain’s orders and never once comments on them.',
+        it: 'È il tiratore della ciurma, soprannominato il Supersonico. Da Jaya abbatte i gabbiani che volano sopra una nave ancora lontana, e poi dice che era il loro destino.',
+        en: 'He is the crew’s gunman, nicknamed the Supersonic. From Jaya he shoots down gulls flying over a ship still far away, and then says that it was their fate.',
       },
       status: [{ episode: 151, value: 'alive' }],
       affiliation: [
@@ -2410,8 +2416,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Doctor of the Blackbeard Pirates',
       },
       log: {
-        it: 'È il medico della ciurma ed è anche l’uomo più malato che si veda a Mock Town: tossisce a ogni frase e si regge appena in sella. Gira su un cavallo magro quanto lui e offre mele a chi incontra, lasciando scegliere se accettarle. Il suo capitano lo tiene accanto e ride della sua sfortuna come di uno scherzo riuscito.',
-        en: 'He is the crew’s doctor and also the sickest man in Mock Town: he coughs through every sentence and barely stays in the saddle. He rides a horse as thin as himself and offers apples to whoever he meets, leaving them to decide whether to take one. His captain keeps him close and laughs at his bad luck as if it were a good joke.',
+        it: 'È il medico della ciurma ed è anche l’uomo più malato che si veda a Mock Town: tossisce a ogni frase e si regge appena in sella. Gira su un cavallo magro quanto lui e offre mele a chi incontra, lasciando scegliere se accettarle.',
+        en: 'He is the crew’s doctor and also the sickest man in Mock Town: he coughs through every sentence and barely stays in the saddle. He rides a horse as thin as himself and offers apples to whoever he meets, leaving them to decide whether to take one.',
       },
       status: [{ episode: 151, value: 'alive' }],
       affiliation: [
@@ -2665,8 +2671,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Third division commander',
       },
       log: {
-        it: 'Comanda la terza divisione della ciurma di Barbabianca ed è largo quanto una porta. Si copre il corpo di diamante e incassa colpi che dovrebbero attraversarlo, restando dove si trova. Parla poco e sta vicino al vecchio, perché è lì che serve.',
-        en: 'He commands the third division of Whitebeard’s crew and is as wide as a doorway. He covers his body in diamond and takes blows that ought to go straight through him without giving ground. He says little and stays near the old man, because that is where he is needed.',
+        it: 'Comanda la terza divisione della ciurma di Barbabianca ed è largo quanto una porta. Si copre il corpo di diamante e incassa colpi che dovrebbero attraversarlo, restando dove si trova. Con quel corpo ferma il fendente che Mihawk lancia verso Barbabianca.',
+        en: 'He commands the third division of Whitebeard’s crew and is as wide as a doorway. He covers his body in diamond and takes blows that ought to go straight through him without giving ground. With that body he stops the slash Mihawk sends at Whitebeard.',
       },
       status: [{ episode: 463, chapter: 556, value: 'alive' }],
       affiliation: [
@@ -2723,8 +2729,8 @@ export const summitWar: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Combatte con due spade e i baffi arricciati, e si muove come se fosse a un ballo invece che in battaglia. Nella baia tiene la prima linea davanti alla nave del vecchio, e nessuno la passa. Fra i comandanti è quello che alza meno la voce e che sorride di più.',
-        en: 'He fights with two swords and curled moustaches, and moves as though he were at a ball rather than a battle. In the bay he holds the front line before the old man’s ship, and nobody gets past it. Of all the commanders he raises his voice least and smiles most.',
+        it: 'Combatte con due spade, i baffi arricciati e un cilindro in testa. È uno dei comandanti che Barbabianca porta con sé a Marineford per salvare Ace.',
+        en: 'He fights with two swords, a curled moustache and a top hat. He is one of the commanders Whitebeard brings with him to Marineford to save Ace.',
       },
       status: [{ episode: 462, chapter: 561, value: 'alive' }],
       affiliation: [
@@ -2799,8 +2805,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Captain of the Little Pirates',
       },
       log: {
-        it: 'È un gigante talmente alto che le navi nella baia gli arrivano alla vita, e porta in testa un cappello di paglia intrecciata grande come una vela. Si è alleato con Barbabianca e avanza da solo verso il muro della Marina, senza aspettare che gli altri lo seguano. Discende da un uomo di cui a bordo si racconta ancora.',
-        en: 'He is a giant so tall that the ships in the bay reach only his waist, and he wears a hat of woven straw as broad as a sail. He has allied himself with Whitebeard and walks alone at the Marine wall, without waiting for anyone to follow him. He is descended from a man the crews still tell stories about.',
+        it: 'È un gigante che fa sembrare piccoli gli altri giganti, e porta in testa il cappello che Ace ha intrecciato per lui. Alleato di Barbabianca, ha sfondato la linea della Marina per salvare Ace. È caduto a pochi passi dal patibolo, con la mano tesa verso l’amico.',
+        en: 'He is a giant who makes other giants look small, and he wears the hat Ace wove for him. An ally of Whitebeard, he broke through the Marine line to save Ace. He fell a few steps from the scaffold, his hand stretched out towards his friend.',
       },
       status: [
         { episode: 466, value: 'alive' },
@@ -2853,8 +2859,8 @@ export const summitWar: OnePieceSaga = {
       chronicle: summitWarChronicles.momonga,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'Sbarca su un’isola dove agli uomini è vietato mettere piede, con l’ordine di consegnare una convocazione all’imperatrice e nessuna voglia di discutere. Tiene gli occhi bassi per tutto il tempo, e quando lo sguardo di lei lo raggiunge si conficca una lama nella gamba per non cedere. Aspetta la risposta e riparte senza aggiungere altro.',
-        en: 'He lands on an island where men are forbidden to set foot, carrying a summons for the empress and no wish to argue about it. He keeps his eyes down the whole time, and when her gaze reaches him he drives a blade into his own leg rather than give way. He waits for the answer and sails off without another word.',
+        it: 'Ferma la nave al largo dell’isola delle donne, perché un trattato gli vieta di avvicinarsi, e chiede di parlare con l’imperatrice. Quando lei trasforma in pietra tutto il suo equipaggio, lui si pianta un coltello nella mano e resta l’unico in piedi. Le concede due giorni per rispondere alla convocazione, e aspetta.',
+        en: 'He anchors off the island of women, because a treaty forbids him to come closer, and asks to speak to the empress. When she turns his whole crew to stone, he drives a knife into his own hand and is the only one left standing. He gives her two days to answer the summons, and waits.',
       },
       status: [{ episode: 410, value: 'alive' }],
       affiliation: [
@@ -2871,8 +2877,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Boss of the mountain bandits',
       },
       log: {
-        it: 'Comanda una banda di briganti sul monte Colubo e paga la Marina per essere lasciata in pace, cosa che le è costata due bambini da crescere. Urla a tutti, si lamenta di tutto e mette in tavola più cibo di quanto quei due possano mangiare. Quando tornano pieni di lividi finge di non guardarli, e intanto li conta.',
-        en: 'She runs a band of bandits on Mount Colubo and pays the Marines to be left alone, which has cost her two children to raise. She shouts at everyone, complains about everything, and puts more food on the table than the two of them could ever finish. When they come home covered in bruises she pretends not to look, and counts them.',
+        it: 'Comanda una banda di briganti di montagna. Garp le ha già lasciato Ace da crescere, e adesso bussa alla sua porta con Rufy. Lei protesta che un altro non può tenerlo, ma lui le ricorda che l’alternativa è la prigione.',
+        en: 'She runs a band of mountain bandits. Garp has already left her Ace to raise, and now he knocks at her door with Luffy. She protests that she cannot take another one, but he reminds her that the alternative is prison.',
       },
       status: [{ episode: 493, value: 'alive' }],
       affiliation: [
@@ -2887,6 +2893,16 @@ export const summitWar: OnePieceSaga = {
       origin: [
         {
           episode: 493,
+          chapter: 582,
+          value: {
+            it: 'Monte Colubo, East Blue',
+            en: 'Mount Colubo, East Blue',
+          },
+        },
+        // The kingdom is named in chapter 585 (p. 6), episode 496.
+        {
+          episode: 496,
+          chapter: 585,
           value: {
             it: 'Monte Colubo, Regno di Goa, East Blue',
             en: 'Mount Colubo, Goa Kingdom, East Blue',
@@ -2902,8 +2918,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Sworn brother of Luffy and Ace',
       },
       log: {
-        it: 'È un bambino nato in una famiglia ricca del regno e scappato di casa, che vive fra i rottami e si costruisce una barca di nascosto. Con Ace e Rufy divide il bottino, le botte e un tubo di ferro usato come arma. In una radura dei boschi i tre bevono da tre tazze e si dichiarano fratelli, senza dirlo a nessun altro.',
-        en: 'He is a boy born into a rich family of the kingdom who ran away from it, living among the scrap and quietly building himself a boat. With Ace and Luffy he shares the loot, the beatings and a length of iron pipe used as a weapon. In a clearing in the woods the three of them drink from three cups and call each other brothers, and tell nobody.',
+        it: 'È nato in una famiglia nobile del regno ed è scappato di casa. È vissuto fra i rottami fuori dalle mura, dove con Ace ha messo da parte un tesoro per comprare una nave pirata. Poi è andato a stare dai briganti con Ace e Rufy, e davanti a tre tazze di sakè i tre si sono dichiarati fratelli.',
+        en: 'He was born into a noble family of the kingdom and ran away from home. He lived among the scrap outside the walls, where he and Ace put aside a treasure to buy a pirate ship. Then he moved in with the bandits alongside Ace and Luffy, and over three cups of sake the three called each other brothers.',
       },
       status: [
         { episode: 497, value: 'alive' },
@@ -2970,8 +2986,8 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships['portgas-d-rouge'],
       role: { it: 'Madre di Ace', en: 'Ace’s mother' },
       log: {
-        it: 'Ha aspettato il figlio venti mesi invece di nove, trattenendolo dentro di sé perché la Marina cercava il bambino del Re dei Pirati e setacciava le isole. Ha tenuto duro finché non è nato, e poi ha avuto il tempo di dargli un nome e niente di più. Sull’isola dove è morta nessuno sapeva chi fosse il padre.',
-        en: 'She carried her son for twenty months instead of nine, holding him inside her because the Marines were combing the islands for the Pirate King’s child. She held on until he was born, and then had time enough to give him a name and nothing more. On the island where she died, nobody knew who the father was.',
+        it: 'Ha aspettato il figlio venti mesi invece di nove, trattenendolo dentro di sé perché la Marina cercava il bambino del Re dei Pirati e setacciava le isole. Ha tenuto duro finché non è nato, e poi ha avuto il tempo di dargli un nome e niente di più.',
+        en: 'She carried her son for twenty months instead of nine, holding him inside her because the Marines were combing the islands for the Pirate King’s child. She held on until he was born, and then had time enough to give him a name and nothing more.',
       },
       status: [{ episode: 493, value: 'deceased' }],
       affiliation: [
@@ -3302,8 +3318,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Captain allied to Whitebeard',
       },
       log: {
-        it: 'Guida una delle ciurme alleate di Barbabianca e risponde alla sua chiamata insieme alle altre bandiere del Nuovo Mondo. Quando il mare della baia gela e blocca tutte le navi, la sua non si ferma: è un rompighiaccio, e avanza spaccando la lastra. La chiamano la Strega del Ghiaccio, e nessuno a bordo si stupisce che passi dove le altre restano ferme.',
-        en: 'She leads one of the crews allied to Whitebeard and answers his call along with the other flags of the New World. When the bay freezes and locks every ship in place, hers does not stop: it is an icebreaker, and it drives on splitting the sheet. They call her the Ice Witch, and nobody aboard is surprised that she goes where the others stay stuck.',
+        it: 'Guida una delle ciurme alleate di Barbabianca e risponde alla sua chiamata insieme alle altre bandiere del Nuovo Mondo. Quando il mare della baia gela e blocca tutte le navi, la sua non si ferma: è un rompighiaccio, e avanza spaccando la lastra. La chiamano la Strega del Ghiaccio.',
+        en: 'She leads one of the crews allied to Whitebeard and answers his call along with the other flags of the New World. When the bay freezes and locks every ship in place, hers does not stop: it is an icebreaker, and it drives on splitting the sheet. They call her the Ice Witch.',
       },
       status: [{ episode: 465, value: 'alive' }],
       affiliation: [
@@ -3404,8 +3420,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Captain of the Bluejam Pirates',
       },
       log: {
-        it: 'Comanda la ciurma di pirati che fa da padrona nella discarica fuori dalle mura del regno, e i suoi uomini la setacciano in cerca di chi ha rubato loro i soldi. Quando trova il suo sottoposto a terra, battuto da due bambini, non lo aiuta ad alzarsi: gli spara. Da quel giorno i suoi uomini cercano quei due in ogni angolo della discarica, e sul monte i briganti tremano all’idea che li trovino.',
-        en: 'He runs the pirate crew that lords it over the rubbish tip outside the kingdom’s walls, and his men comb it for whoever stole their money. When he finds his underling on the ground, beaten by two boys, he does not help him up: he shoots him. From that day his men hunt those two through every corner of the tip, and up on the mountain the bandits shudder at the thought of them being found.',
+        it: 'Comanda la ciurma di pirati che fa da padrona nella discarica fuori dalle mura del regno, e i suoi uomini la setacciano in cerca di chi ha rubato loro i soldi. Quando trova il suo sottoposto a terra, battuto da due bambini, non lo aiuta ad alzarsi: gli spara.',
+        en: 'He runs the pirate crew that lords it over the rubbish tip outside the kingdom’s walls, and his men comb it for whoever stole their money. When he finds his underling on the ground, beaten by two boys, he does not help him up: he shoots him.',
       },
       status: [
         { episode: 495, value: 'alive' },
@@ -3521,8 +3537,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Pirate who escaped Impel Down',
       },
       log: {
-        it: 'Impel Down si vanta che da lì non esce nessuno: la grande prigione ha tenuto centinaia di migliaia di detenuti senza una sola evasione. Quando arriva la notizia che Cappello di Paglia Rufy ci è entrato di nascosto, il grand’ammiraglio è sicuro che il ragazzo non ne uscirà vivo, e poi si corregge: uno c’è stato. Vent’anni fa un pirata chiamato Shiki il Leone dorato è diventato il primo e unico prigioniero nella storia della prigione a evadere.',
-        en: 'Impel Down boasts that nobody leaves it: the great prison has held hundreds of thousands of prisoners without a single breakout. When word comes that Straw Hat Luffy has slipped inside, the Fleet Admiral is sure the boy will not walk out alive, and then corrects himself: there was one man. Twenty years ago a pirate called Shiki the Golden Lion became the first and only prisoner in the prison’s history to escape.',
+        it: 'Impel Down si vanta che da lì non esce nessuno e che non c’è mai stata una sola evasione. Eppure una c’è stata: vent’anni fa un pirata chiamato Shiki il Leone dorato è diventato il primo e unico prigioniero nella storia della prigione a evadere.',
+        en: 'Impel Down boasts that nobody leaves it and that it has never had a single breakout. Yet there was one: twenty years ago a pirate called Shiki the Golden Lion became the first and only prisoner in the prison’s history to escape.',
       },
       status: [{ episode: 425, value: 'alive' }],
       affiliation: [

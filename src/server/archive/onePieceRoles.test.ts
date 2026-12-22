@@ -661,7 +661,10 @@ const ROLES: { changes: Change[]; id: string }[] = [
       {
         episode: 529,
         chapter: 608,
-        from: role('Sirena del Takoyaki 8', 'Mermaid of Takoyaki 8'),
+        from: role(
+          'Sirena del banco di takoyaki',
+          'Mermaid of the takoyaki stand',
+        ),
         to: role('Cameriera del Caffè delle Sirene', 'Mermaid Café waitress'),
       },
     ],

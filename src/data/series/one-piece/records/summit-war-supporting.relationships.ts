@@ -22,8 +22,8 @@ const links = {
     character: 'monkey-d-luffy',
     type: { en: 'Rescuer', it: 'Soccorritore' },
     summary: {
-      en: 'Luffy saves Camie from a sea beast and helps her rescue Hatchan.',
-      it: 'Rufy salva Kayme da un mostro marino e la aiuta a liberare Octy.',
+      en: 'Luffy saves Camie from a sea beast and agrees to help her rescue Hatchan.',
+      it: 'Rufy salva Kayme da un mostro marino e accetta di aiutarla a liberare Octy.',
     },
   },
   camieSilversRayleigh: {
@@ -1538,7 +1538,7 @@ const links = {
     },
     summary: {
       en: 'Sadi commands the Jailer Beasts, including Minotaurus.',
-      it: 'Sadi comanda i guardiani demoniaci, fra cui Minotaurus.',
+      it: 'Sadi comanda i guardiani demoniaci, fra cui Minotauros.',
     },
   },
   sadiEmporioIvankov: {
@@ -1554,15 +1554,15 @@ const links = {
     type: { en: 'Commander', it: 'Comandante' },
     summary: {
       en: 'Minotaurus is one of the Jailer Beasts under Sadi’s command.',
-      it: 'Minotaurus è uno dei guardiani demoniaci agli ordini di Sadi.',
+      it: 'Minotauros è uno dei guardiani demoniaci agli ordini di Sadi.',
     },
   },
   minotaurusMonkeyDLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Luffy fights Minotaurus with the other prisoners trying to reach Level Six.',
-      it: 'Rufy affronta Minotaurus con gli altri prigionieri che cercano di raggiungere il sesto livello.',
+      en: 'Luffy fights Minotaurus with the other prisoners trying to get down to Level Four.',
+      it: 'Rufy affronta Minotauros con gli altri prigionieri che cercano di scendere al quarto livello.',
     },
   },
   minotaurusBonClay: {
@@ -1570,7 +1570,7 @@ const links = {
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
       en: 'Minotaurus strikes Bentham before the prisoners fight back together.',
-      it: 'Minotaurus colpisce Bentham prima che i prigionieri contrattacchino insieme.',
+      it: 'Minotauros colpisce Bentham prima che i prigionieri contrattacchino insieme.',
     },
   },
   domaEdwardNewgate: {

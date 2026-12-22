@@ -38,8 +38,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'The Marine base tower',
     },
     log: {
-      it: 'La prima terra su cui la ciurma mette piede, se due persone senza nave si possono chiamare ciurma. La base tiene la città come una caserma, i marinai temono il proprio capitano più dei pirati, e nel cortile un cacciatore di pirati è legato a un palo da giorni, senza mangiare, per una promessa fatta a una bambina.',
-      en: 'The first land the crew sets foot on, if two people with no ship can be called a crew. The base runs the town like a barracks, the Marines fear their own captain more than any pirate, and in the yard a pirate hunter has been tied to a post for days, unfed, over a promise made to a little girl.',
+      it: 'La prima terra su cui la ciurma mette piede, se due persone senza nave si possono chiamare ciurma. La base tiene la città come una caserma, i marinai temono il proprio capitano più dei pirati, e nel cortile un cacciatore di pirati è legato a un palo per un patto con il figlio del capitano.',
+      en: 'The first land the crew sets foot on, if two people with no ship can be called a crew. The base runs the town like a barracks, the Marines fear their own captain more than any pirate, and in the yard a pirate hunter is tied to a post over a deal with the captain’s son.',
     },
     filedHere: ['roronoa-zoro', 'rika'],
   },
@@ -99,8 +99,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'baratie-arc',
     landmark: { it: 'La prua a testa di pesce', en: 'The fish-head prow' },
     log: {
-      it: 'Il primo scalo che non è un’isola. Il proprietario è un vecchio cuoco con una gamba di legno; il suo vice dà da mangiare a chiunque abbia fame e prende a calci chiunque manchi di rispetto alla cucina. La ciurma arriva per cercare un cuoco e il capitano finisce a lavare i piatti per pagare un tetto sfondato.',
-      en: 'The first port of call that is not an island. The owner is an old cook with a peg leg; his sous-chef feeds anyone who is hungry and kicks anyone who disrespects the kitchen. The crew comes looking for a cook, and the captain ends up washing dishes to pay for a hole in the roof.',
+      it: 'Il primo scalo che non è un’isola. Il proprietario è un vecchio cuoco con una gamba di legno; il suo vice prende a calci chiunque manchi di rispetto alla cucina. La ciurma arriva per cercare un cuoco e il capitano finisce a lavare i piatti per pagare un tetto sfondato.',
+      en: 'The first port of call that is not an island. The owner is an old cook with a peg leg; his sous-chef kicks anyone who disrespects the kitchen. The crew comes looking for a cook, and the captain ends up washing dishes to pay for a hole in the roof.',
     },
     filedHere: ['sanji', 'dracule-mihawk', 'fullbody', 'carne', 'patty'],
   },
