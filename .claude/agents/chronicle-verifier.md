@@ -42,9 +42,9 @@ In scope, under those ids, is what this diff adds or changes:
 - **Stories**, in `*.chronicle.ts`: every check. The **window** is the chapter
   (or episode) range they span; the missing-beat check covers that window.
 - **Dated steps, logs and summaries**, in every other file (`records/`, `art/`
-  for redrawings, `power/` for seats, `places.ts`): checks 1, 2, 3 and 5, read
-  with the step's value as the story. Checks 4 and 6 reach a step only when the
-  branch writes its character's chronicle.
+  for redrawings, `power/` for seats, `places.ts`): checks 1, 2, 3, 5 and 7,
+  read with the step's value as the story. Checks 4 and 6 reach a step only when
+  the branch writes its character's chronicle.
 
 ## What to read at the SHA
 
