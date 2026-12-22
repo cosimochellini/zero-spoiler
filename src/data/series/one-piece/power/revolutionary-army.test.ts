@@ -32,9 +32,7 @@ const DEPUTIES = ['ahiru', 'ushiano', 'jiron', 'gambo']
 // does, so the two media's steps are not the same list.
 const CHAPTERS: Steps = [
   [432, [DRAGON]],
-  // Ivankov says he is one of its leaders a chapter before his record opens.
-  [539, [DRAGON, U]],
-  [540, [DRAGON, IVANKOV]],
+  [539, [DRAGON, IVANKOV]],
   [731, [DRAGON, IVANKOV, 'koala']],
   [744, [DRAGON, 'sabo', IVANKOV, 'koala']],
   // The four commanders are captioned a chapter before their records open.
@@ -93,7 +91,7 @@ describe('the Revolutionary Army', () => {
     expect(body?.seats.map(({ title }) => title)).toStrictEqual([
       'Comandante supremo',
       'Capo di stato maggiore',
-      'Comandante',
+      'Dirigente',
       'Comandante dell’armata dell’Est',
       'Comandante dell’armata dell’Ovest',
       'Comandante dell’armata del Nord',
@@ -171,17 +169,14 @@ describe('the Revolutionary Army’s character pages', () => {
     },
   )
 
-  // His record opens at chapter 540, the one after he says it; the anime
-  // tells it three episodes after his record opens.
-  it('make Ivankov a commander from his record in the manga, at 441 in the anime', () => {
-    const commander =
-      'Impel Down level 5.5, queen; Revolutionary Army, commander'
+  it('make Ivankov one of its leaders at chapter 539 and episode 441', () => {
+    const ruler = 'Impel Down level 5.5, queen'
+    const leader = `${ruler}; Revolutionary Army, one of its leaders`
 
-    expect(affiliationAt(IVANKOV, chapter(540))).toBe(commander)
-    expect(affiliationAt(IVANKOV, episode(440))).toBe(
-      'Impel Down level 5.5, queen',
-    )
-    expect(affiliationAt(IVANKOV, episode(441))).toBe(commander)
+    expect(affiliationAt(IVANKOV, chapter(538))).toBe(ruler)
+    expect(affiliationAt(IVANKOV, chapter(539))).toBe(leader)
+    expect(affiliationAt(IVANKOV, episode(440))).toBe(ruler)
+    expect(affiliationAt(IVANKOV, episode(441))).toBe(leader)
   })
 })
 

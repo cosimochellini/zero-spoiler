@@ -48,6 +48,7 @@ export const skypieaChronicles = {
     },
     {
       episode: 513,
+      chapter: 595,
       value: {
         title: {
           it: 'Un primo passo nel Nuovo Mondo',

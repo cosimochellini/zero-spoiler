@@ -1960,13 +1960,10 @@ export const majorRelationships = {
     },
   ],
   'emporio-ivankov': [
-    // The manga selection waits for Ivankov’s archived chapter-540 endpoint.
-    { episode: 439, chapter: 540, value: [links.ivaLuffy, links.ivaBon] },
-    // Anime reaches Dragon’s connection before Ivankov’s archived manga endpoint.
+    { episode: 439, chapter: 538, value: [links.ivaLuffy, links.ivaBon] },
     {
       episode: 441,
-      chapter: 540,
-      source: 'episode',
+      chapter: 539,
       value: [links.ivaLuffy, links.ivaDragon, links.ivaBon],
     },
     {

@@ -982,21 +982,21 @@ export const summitWarChronicles = {
   'emporio-ivankov': [
     {
       episode: 438,
-      chapter: 540,
+      chapter: 538,
       value: {
         title: {
           it: 'Benvenuti a Newkama Land',
           en: 'Welcome to Newkama Land',
         },
         body: {
-          it: 'Nella foresta ghiacciata del livello 5 di Impel Down, [[bon-clay|Bon Kure]] trascina [[monkey-d-luffy|Rufy]], avvelenato, in cerca di un uomo capace di miracoli che possa salvarlo. Un branco di lupi li attacca, ed entrambi finiscono svenuti nella neve. Bon Kure si risveglia in tutt’altro posto: una festa piena di okama, nascosta fra il livello 5 e il livello 6, dove le guardie non sanno di dover guardare. Sul palco un uomo enorme con un’acconciatura afro viola gli dà il benvenuto a Newkama Land. È Emporio Ivankov, l’ex regina del Regno di Kamabakka, l’uomo dei miracoli che cercava.',
-          en: 'In the frozen forest on level 5 of Impel Down, [[bon-clay|Bon Clay]] drags the poisoned [[monkey-d-luffy|Luffy]] along, looking for a miracle worker who might save him. Wolves attack them, and both end up unconscious in the snow. Bon Clay wakes up somewhere else entirely: a party full of okama, hidden between levels 5 and 6, where the prison staff do not know to look. On the stage a huge man with a purple afro welcomes him to Newkama Land. It is Emporio Ivankov, the former queen of the Kamabakka Kingdom, the miracle worker he was looking for.',
+          it: 'Nella foresta ghiacciata del livello 5 di Impel Down, [[bon-clay|Bon Kure]] trascina [[monkey-d-luffy|Rufy]], avvelenato, in cerca di un uomo capace di miracoli che possa salvarlo. Un branco di lupi li attacca, ed entrambi finiscono svenuti nella neve. Bon Kure si risveglia in tutt’altro posto: una festa piena di okama, nascosta fra il livello 5 e il livello 6, dove le guardie non sanno di dover guardare. Sul palco un uomo enorme con un’acconciatura afro viola gli dà il benvenuto a Newkama Land. È Emporio Ivankov, l’uomo dei miracoli che cercava.',
+          en: 'In the frozen forest on level 5 of Impel Down, [[bon-clay|Bon Clay]] drags the poisoned [[monkey-d-luffy|Luffy]] along, looking for a miracle worker who might save him. Wolves attack them, and both end up unconscious in the snow. Bon Clay wakes up somewhere else entirely: a party full of okama, hidden between levels 5 and 6, where the prison staff do not know to look. On the stage a huge man with a purple afro welcomes him to Newkama Land. It is Emporio Ivankov, the miracle worker he was looking for.',
         },
       },
     },
     {
       episode: 441,
-      chapter: 540,
+      chapter: 539,
       value: {
         title: { it: 'Il figlio di Dragon', en: 'Dragon’s son' },
         body: {

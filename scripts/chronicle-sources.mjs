@@ -176,7 +176,7 @@ const WANO_THE_BURN = {
 
 const EGGHEAD_KID_SINKS = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1112',
-  note: 'Chapter 1079 (pages 5, 8–15) and episode 1112: the allied crews, Shanks sending them back, the Damned Punk, one blow, Killer down with his captain, the rubbings handed over, Hakoku. Left out: the griffin shape and Kid’s dream (anime), the York flashback. Shanks’s own story tells the scene from the tavern on; it stays his because its pair (1112, chapter derived 1080) differs from this one. A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1079',
+  note: 'Chapter 1079 (pages 5, 8–15) and episode 1112: the allied crews, Shanks sending them back, the Damned Punk, one blow, Killer down with his captain, the rubbings handed over, Hakoku. Left out: the griffin shape and Kid’s dream (anime), the York flashback. The tavern is told earlier (1076/1109). A shared story (#1999): filed under all its owners, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1079',
 }
 
 /**
@@ -1481,42 +1481,39 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'shanks': {
-    4: {
+    '4': {
       source: 'https://onepiece.fandom.com/wiki/Episode_4',
       note: 'Threshold entry. The whole Foosha flashback, Higuma, the Sea King, the arm, the hat.',
     },
-    45: {
+    '45': {
       source: 'https://onepiece.fandom.com/wiki/Episode_45',
       note: 'No Qref citation (manga ch. 96); verified directly. Long Summary: Mihawk brings the news and the Red Hair Pirates celebrate Luffy’s first bounty (30,000,000 berries) — Mihawk sails to Shanks’s crew with word of the straw-hatted boy, at episode 45. Chapter (#169): 96, the last event: Mihawk brings Shanks Luffy’s 30,000,000 bounty; the crew parties (Chapter_96 has the poster news and the party).',
     },
-    151: {
+    '151': {
       source: 'https://onepiece.fandom.com/wiki/Episode_151',
       note: 'The Five Elders learn Shanks is trying to reach Whitebeard via messenger and panic; written without naming Whitebeard by choice, even though his revealedAtEpisode (corrected to 151 in the same PR) now matches this story’s own episode and would technically allow the marker.',
     },
-    316: {
+    '316': {
       source: 'https://onepiece.fandom.com/wiki/Episode_316',
       note: 'Whitebeard recalls Loguetown and Buggy, Teach’s scar, the request about Ace refused, the sky splits.',
     },
-    434: {
+    '434': {
       source: 'https://onepiece.fandom.com/wiki/Shanks/History',
       note: 'Confirmed via Qref (chap 533, ep 434): Momonga’s men report that Shanks intercepted a rival Emperor en route to Marineford, ending in a stalemate. Written without naming the Emperor, since his own revealedAtEpisode (739) is far later than 434. Chapter (#169): 533, the last event: Marines learn Shanks intercepted Kaido on the way to Whitebeard (Chapter_533: a Marine reports to Momonga that Shanks stopped Kaido from intercepting Whitebeard (Shanks Qref chap=533 ep=434)).',
     },
-    489: {
+    '489': {
       source: 'https://onepiece.fandom.com/wiki/Episode_489',
       note: 'Koby’s cry and Akainu’s fist stopped (ep 488); hat to Buggy, Teach declines, the burial, the war ends (ep 489).',
     },
-    505: {
+    '505': {
       source: 'https://onepiece.fandom.com/wiki/Shanks/History',
       note: "Confirmed via Qref (chap 590, ep 505): the Red Hair Pirates attend Whitebeard and Ace’s funeral with the Whitebeard Pirates; Marco thanks Shanks. Second pass: the closing line invented a maxim about victories and defeats making a real man; replaced with the episode's actual content — Shanks silently tells Luffy it is okay to cry, but what matters is moving on. Chapter (#169): 590, the last event: Whitebeard and Ace’s funeral; Marco thanks Shanks; Shanks silently tells Luffy to cry and move on (Chapter_590 has Marco’s thanks and Shanks’s silent advice (Shanks Qref chap=590 ep=505)).",
     },
-    1082: {
+    '1082': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1082',
       note: 'The stolen fruit recalled (ep 1081); Momonosuke’s flame, Ryokugyu retreats, the ship departs (ep 1082).',
     },
-    1112: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1112',
-      note: "Candidate was 1112 (Qref ep=1109,1112). The tavern and Kid's approach are in 1109; the one-blow Kamusari on Kid and Killer and the sinking of the Victoria Punk are in 1112.",
-    },
+    '1112:1079': EGGHEAD_KID_SINKS,
   },
   'portgas-d-ace': {
     95: {
@@ -6485,13 +6482,13 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'emporio-ivankov': {
-    '438:540': {
+    '438:538': {
       source: 'https://onepiece.fandom.com/wiki/Episode_438',
-      note: 'Chapters 537–540 and episodes 435–438: Bon Clay and the poisoned Luffy, the wolves’ attack (who downs the wolves is left out), Newkama Land (his imprisoned step, pinned at 438/540: chapter 540 shows him inside Impel Down, on level 6 among the prisoners he frees). https://onepiece.fandom.com/wiki/Chapter_540',
+      note: 'Chapters 536–538 and episodes 437–438: Bon Clay and the poisoned Luffy, the wolves’ attack (who downs the wolves is left out), Newkama Land (his imprisoned step, pinned at 438/538: chapter 538 tells of level 5.5). Kamabakka is left out: episode 439 tells it (his origin step). https://onepiece.fandom.com/wiki/Chapter_538',
     },
-    '441:540': {
+    '441:539': {
       source: 'https://onepiece.fandom.com/wiki/Episode_441',
-      note: 'Chapter 540 and episode 441 (Ivankov page): Luffy alive, Dragon’s son, the Revolutionary Army (his affiliation step, 441/540), three of them racing across level 5 (Inazuma unnamed: his gate is 438/541). His hormones are left out (fruit step 440/543 told later). https://onepiece.fandom.com/wiki/Chapter_540',
+      note: 'Chapter 539 and episode 441 (Ivankov page): Luffy alive, Dragon’s son, the Revolutionary Army (his affiliation step, 441/539), three of them racing across level 5 (Inazuma unnamed: his gate is 438/541). His hormones are left out. https://onepiece.fandom.com/wiki/Chapter_539',
     },
     '451:548': {
       source: 'https://onepiece.fandom.com/wiki/Episode_451',

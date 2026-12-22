@@ -674,8 +674,8 @@ const ROLES: { changes: Change[]; id: string }[] = [
         chapter: 548,
         from: role('Sovrano del livello 5.5', 'Ruler of level 5.5'),
         to: role(
-          'Comandante dell’Armata Rivoluzionaria',
-          'Revolutionary Army commander',
+          'Uno dei capi dell’Armata Rivoluzionaria',
+          'One of the leaders of the Revolutionary Army',
         ),
       },
     ],

@@ -13,6 +13,19 @@ export const ONE_SHOT = {
   },
 } satisfies Dated<Story>
 
+/** Shanks sinks the Kid Pirates off Elbaph: Shanks, Kid, Killer. */
+export const THE_KID_PIRATES_SINK = {
+  episode: 1112,
+  chapter: 1079,
+  value: {
+    title: { it: 'Un colpo solo', en: 'A single blow' },
+    body: {
+      it: 'A Erbaf i Pirati di Kidd si trovano davanti le ciurme alleate dei Pirati del Rosso. Shanks le manda indietro, e Kidd raccoglie il metallo per un Damned Punk capace di spazzare via l’intera flotta. Shanks arriva prima e lo abbatte con un solo colpo, e Killer, accanto al suo capitano, cade con lui. Il resto della ciurma supplica Shanks di risparmiare Kidd e gli consegna le copie dei Road Poneglyph. Shanks lascia la nave, e [[dorry|Dori]] e [[brogy|Brogi]] la spaccano in due. Kidd cade in mare.',
+      en: 'At Elbaph the Kid Pirates find the allied crews of the Red Hair Pirates in their way. Shanks sends them back, and Kid gathers metal for a Damned Punk big enough to wipe out the whole fleet. Shanks gets there first and strikes him down with a single blow, and Killer, beside his captain, falls with him. The rest of the crew beg Shanks to spare Kid and hand over their Road Poneglyph copies. Shanks leaves the ship, and [[dorry|Dorry]] and [[brogy|Brogy]] split it in two. Kid falls into the sea.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** Zoro and Tashigi beat Monet: Roronoa Zoro, Monet. */
 export const SNOW_WOMAN = {
   episode: 613,
@@ -1229,16 +1242,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 1112,
-      value: {
-        title: { it: 'Un solo colpo per Kidd', en: 'One blow for Kid' },
-        body: {
-          it: 'In una taverna di Erbaf, Shanks beve con la sua ciurma e si diverte con un bambino che implora di essere preso a bordo, quando arriva la notizia: i pirati di [[eustass-kid|Kidd]], l’uomo a cui aveva tagliato un braccio, tornano all’attacco. Shanks salpa con [[dorry|Dori]] e [[brogy|Brogi]] al suo fianco e offre a Kidd di andarsene illeso in cambio delle sue copie dei Poneglifi della Rotta; Kidd accetta la battaglia. La visione del futuro gli mostra Kidd pronto a spazzare via le navi dei suoi alleati: Shanks lo anticipa e lo abbatte con un solo colpo, travolgendo anche [[killer|Killer]]. Dori e Brogi affondano la nave di Kidd.',
-          en: 'In a tavern on Elbaph, Shanks drinks with his crew and plays along with a child begging to join them, when word arrives: the pirates of [[eustass-kid|Kid]], whose arm he once cut off, are attacking again. Shanks sails out with [[dorry|Dorry]] and [[brogy|Brogy]] on his side and offers to let Kid leave unharmed in exchange for his Road Poneglyph copies; Kid chooses to fight. Future sight shows Kid about to wipe out his allies’ ships, so Shanks gets there first and strikes him down with a single blow, [[killer|Killer]] caught in it too. Dorry and Brogy sink Kid’s ship.',
-        },
-      },
-    },
+    THE_KID_PIRATES_SINK,
   ],
 
   'usopp': [

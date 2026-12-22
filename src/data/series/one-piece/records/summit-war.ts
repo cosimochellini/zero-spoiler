@@ -457,11 +457,11 @@ export const summitWar: OnePieceSaga = {
       id: 'emporio-ivankov',
       kind: 'character',
       revealedAtEpisode: 438,
-      revealedAtChapter: 540,
+      revealedAtChapter: 538,
       name: { it: 'Emporio Ivankov', en: 'Emporio Ivankov' },
       summary: {
-        it: 'Il sovrano di un livello nascosto della prigione, con una gran testa di capelli viola, leggendaria regina del Regno di Kamabakka che i detenuti chiamano la Persona dei Miracoli.',
-        en: 'The ruler of a hidden level of the prison, crowned with a great head of violet hair, the legendary Queen of Kamabakka Kingdom whom the inmates call the Miracle Person.',
+        it: 'Un sovrano con una gran testa di capelli viola: regna su un livello nascosto della prigione, e i detenuti lo chiamano la Persona dei Miracoli.',
+        en: 'A ruler with a great head of violet hair: he reigns over a hidden level of the prison, and the inmates call him the Miracle Person.',
       },
       visual: { art: 'emporio-ivankov', tint: 'magenta' },
     },
@@ -1652,7 +1652,13 @@ export const summitWar: OnePieceSaga = {
             en: 'Hawkins Pirates, captain',
           },
         },
-        { episode: 895, factions: ['beasts-pirates'], value: BEASTS_HEADLINER },
+        // Chapter 911 (p. 19), episode 894: he is one of Kaido's headliners.
+        {
+          episode: 894,
+          chapter: 911,
+          factions: ['beasts-pirates'],
+          value: BEASTS_HEADLINER,
+        },
       ],
       origin: [{ episode: 392, value: { it: 'North Blue', en: 'North Blue' } }],
       epithet: [{ episode: 392, value: { it: 'il Mago', en: 'the Magician' } }],
@@ -1724,7 +1730,13 @@ export const summitWar: OnePieceSaga = {
             en: 'Drake Pirates, captain, former Marine rear admiral',
           },
         },
-        { episode: 895, factions: ['beasts-pirates'], value: BEASTS_HEADLINER },
+        // Chapter 912 (p. 6), episode 894: how he destroyed Tama's village.
+        {
+          episode: 894,
+          chapter: 912,
+          factions: ['beasts-pirates'],
+          value: BEASTS_HEADLINER,
+        },
         // Chapter 929 (pp. 17–18), episode 923: he is one of the two
         // Tobiroppo sent after the soba seller.
         {
@@ -1813,7 +1825,9 @@ export const summitWar: OnePieceSaga = {
           },
         },
         {
-          episode: 785,
+          // Chapter 812 (p. 2), episode 762: he comes to Zou with Pekoms.
+          episode: 762,
+          chapter: 812,
           factions: ['big-mom-pirates'],
           value: {
             it: 'Pirati di Big Mom, combattente',
@@ -1821,7 +1835,9 @@ export const summitWar: OnePieceSaga = {
           },
         },
         {
-          episode: 838,
+          // Chapter 871, episode 841: Caesar flies him out of the wedding.
+          episode: 841,
+          chapter: 871,
           factions: ['independent'],
           value: {
             it: 'Pirati Fire Tank, in fuga',
@@ -1833,10 +1849,13 @@ export const summitWar: OnePieceSaga = {
       epithet: [
         { episode: 392, value: { it: 'Bege il Gangster', en: 'Gang Bege' } },
       ],
-      devilFruit: [{ episode: 785, value: ['castle-castle-fruit'] }],
+      // Chapter 812 (p. 10-17), episode 763: the fruit is named.
+      devilFruit: [
+        { episode: 763, chapter: 812, value: ['castle-castle-fruit'] },
+      ],
       bounty: [
         { episode: 392, value: 138_000_000 },
-        { episode: 763, value: 300_000_000 },
+        { episode: 763, chapter: 812, value: 300_000_000 },
       ],
     },
     'jewelry-bonney': {
@@ -1974,10 +1993,12 @@ export const summitWar: OnePieceSaga = {
           },
         },
         {
-          episode: 1099,
+          // Chapter 1069, episode 1100: he arrives and gives the orders.
+          episode: 1100,
+          chapter: 1069,
           value: {
-            it: 'Marina, capo della sicurezza di Egghead',
-            en: 'Marines, Egghead security chief',
+            it: 'Marina, al comando dei serafini a Egghead',
+            en: 'Marines, in command of the Seraphim at Egghead',
           },
         },
       ],
@@ -2131,7 +2152,7 @@ export const summitWar: OnePieceSaga = {
       role: [
         {
           episode: 438,
-          chapter: 540,
+          chapter: 538,
           value: { it: 'Sovrano del livello 5.5', en: 'Ruler of level 5.5' },
         },
         // A leader of the Revolutionary Army since chapter 539 (episode 441);
@@ -2141,8 +2162,8 @@ export const summitWar: OnePieceSaga = {
           episode: 451,
           chapter: 548,
           value: {
-            it: 'Comandante dell’Armata Rivoluzionaria',
-            en: 'Revolutionary Army commander',
+            it: 'Uno dei capi dell’Armata Rivoluzionaria',
+            en: 'One of the leaders of the Revolutionary Army',
           },
         },
       ],
@@ -2151,9 +2172,8 @@ export const summitWar: OnePieceSaga = {
         en: 'He reigns over a level of the prison that appears on no map, a secret garden where the inmates drink, play games and watch the show instead of running. The guards believe the vanished prisoners were dragged off to hell, and they are all there. Bon Clay knows him by reputation as a man who works miracles, and hopes one will be enough to save the poisoned Luffy.',
       },
       status: [
-        // Chapter 540 shows him inside Impel Down, on its lowest level among
-        // the prisoners he frees; his story sits at 438/540.
-        { episode: 438, chapter: 540, value: 'imprisoned' },
+        // Chapter 538 tells of level 5.5, where he hides inside Impel Down.
+        { episode: 438, chapter: 538, value: 'imprisoned' },
         // Episode 451 adapts chapter 548: the escapees' ship gets through the
         // Gates of Justice and out of Impel Down.
         { episode: 451, chapter: 548, value: 'alive' },
@@ -2161,6 +2181,7 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 438,
+          chapter: 538,
           factions: ['independent'],
           value: {
             it: 'Livello 5.5 di Impel Down, sovrano',
@@ -2168,31 +2189,34 @@ export const summitWar: OnePieceSaga = {
           },
         },
         // Chapter 539 (p. 13), episode 441: he tells Luffy he is one of the
-        // Revolutionary Army's leaders, the commander's seat on the power
-        // page. Pinned at his record's chapter, 540, the one after.
+        // Revolutionary Army's leaders. No chapter or episode calls him a
+        // commander: that is SBS volume 93.
         {
           episode: 441,
-          chapter: 540,
+          chapter: 539,
           factions: ['revolutionary-army'],
           value: {
-            it: 'Livello 5.5 di Impel Down, sovrano; Armata Rivoluzionaria, comandante',
-            en: 'Impel Down level 5.5, queen; Revolutionary Army, commander',
+            it: 'Livello 5.5 di Impel Down, sovrano; Armata Rivoluzionaria, uno dei capi',
+            en: 'Impel Down level 5.5, queen; Revolutionary Army, one of its leaders',
           },
         },
       ],
       origin: [
+        // Chapter 537, episode 439: Bellett's story of his father.
         {
-          episode: 438,
+          episode: 439,
+          chapter: 538,
           value: { it: 'Regno di Kamabakka', en: 'Kamabakka Kingdom' },
         },
       ],
       epithet: [
         {
           episode: 438,
+          chapter: 538,
           value: { it: 'Persona dei Miracoli', en: 'Miracle Person' },
         },
       ],
-      devilFruit: [{ episode: 440, value: ['horm-horm-fruit'] }],
+      devilFruit: [{ episode: 440, chapter: 538, value: ['horm-horm-fruit'] }],
     },
     'inazuma': {
       relationships: summitWarRelationships.inazuma,
