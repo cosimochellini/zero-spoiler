@@ -911,7 +911,7 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il daimyo con la volpe', en: 'The daimyo with the fox' },
         body: {
-          it: '[[kawamatsu|Kawamatsu]] racconta la storia di Ringo: come la vicina Hakumai, la regione del nord era governata dal clan Shimotsuki, e il suo daimyo, Shimotsuki Ushimaru, aveva per compagna una volpe. Anni dopo la morte del daimyo, Kawamatsu ha ritrovato quella volpe, [[gyukimaru|Onimaru]], che da sola respingeva ancora i ladri di tombe alle Tombe Eterne, dove ogni tomba è segnata dalla spada di chi vi riposa. Alla fine la volpe ha lasciato che Kawamatsu raccogliesse quelle spade per la battaglia che verrà.',
+          it: '[[kawamatsu|Kawamatsu]] racconta la storia di Ringo: come la vicina Hakumai, la regione del nord era governata dal clan Shimotsuki, e il suo daimyo, Shimotsuki Ushimaru, aveva una volpe come compagna. Anni dopo la morte del daimyo, Kawamatsu ha ritrovato quella volpe, [[gyukimaru|Onimaru]], che da sola respingeva ancora i ladri di tombe alle Tombe Eterne, dove ogni tomba è segnata dalla spada di chi vi riposa. Alla fine la volpe ha lasciato che Kawamatsu raccogliesse quelle spade per la battaglia che verrà.',
           en: '[[kawamatsu|Kawamatsu]] tells the story of Ringo: like neighbouring Hakumai, the northern region was governed by the Shimotsuki Clan, and its daimyo, Shimotsuki Ushimaru, had a fox for a companion. Years after the daimyo’s death, Kawamatsu found that fox, [[gyukimaru|Onimaru]], still fighting off grave robbers alone at the Eternal Graves, where each grave is marked by the sword of the one who lies there. In the end the fox let Kawamatsu gather those swords for the battle to come.',
         },
       },

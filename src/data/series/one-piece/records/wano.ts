@@ -653,7 +653,7 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 962,
       name: { it: 'Shimotsuki Ushimaru', en: 'Shimotsuki Ushimaru' },
       summary: {
-        it: 'Il defunto daimyo di Ringo, del clan Shimotsuki, che aveva per compagna una volpe.',
+        it: 'Il defunto daimyo di Ringo, del clan Shimotsuki, che aveva una volpe come compagna.',
         en: 'The late daimyo of Ringo, of the Shimotsuki Clan, who had a fox for a companion.',
       },
       visual: { art: 'shimotsuki-ushimaru', tint: 'blue' },
@@ -1281,8 +1281,8 @@ export const wano: OnePieceSaga = {
         en: 'Boss of the Kyoshiro Family',
       },
       log: {
-        it: 'Comanda la famiglia yakuza che porta il suo nome e gestisce il denaro dello shogun. I suoi uomini pretendono soldi da chi vende per strada. Quando un cuoco di soba li sconfigge, lui non si scompone, e fa chiedere ai pirati di Kaido di mandargli contro dei sicari.',
-        en: 'He runs the yakuza family that bears his name and handles the shogun’s money. His men demand payment from people who sell in the street. When a soba cook beats them, he is unmoved, and has Kaido’s pirates asked for assassins to send after him.',
+        it: 'Comanda la famiglia yakuza che porta il suo nome e gestisce il denaro dello shogun. I suoi uomini pretendono soldi da chi vende per strada. Quando un cuoco di soba li sconfigge, lui non si scompone, e fa chiedere ai pirati di Kaido dei sicari per dare la caccia al cuoco.',
+        en: 'He runs the yakuza family that bears his name and handles the shogun’s money. His men demand payment from people who sell in the street. When a soba cook beats them, he is unmoved, and sends word to Kaido’s pirates asking for assassins to go after the cook.',
       },
       status: [{ episode: 921, value: 'alive' }],
       affiliation: [
@@ -2340,8 +2340,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles['shimotsuki-ushimaru'],
       role: { it: 'Defunto daimyo di Ringo', en: 'Late daimyo of Ringo' },
       log: {
-        it: 'Ringo, nel nord di Wano, era governata dal clan Shimotsuki, e il suo daimyo aveva per compagna una volpe. Di lui ormai si parla soltanto come del defunto signore. Nella sua terra a segnare la tomba di un morto è la sua spada, e la volpe ha continuato a sorvegliare quelle tombe anche dopo di lui.',
-        en: 'Ringo, in the north of Wano, was governed by the Shimotsuki Clan, and its daimyo had a fox for a companion. He is spoken of now only as the late lord. In his land the sword of the dead marks the grave, and the fox went on guarding those graves long after he was gone.',
+        it: 'Ringo, nel nord di Wano, era governata dal clan Shimotsuki, e il suo daimyo aveva una volpe come compagna. Di lui ormai si parla soltanto come del defunto signore. Nella sua terra ogni tomba è segnata dalla spada del morto, e la volpe ha continuato a sorvegliare quelle tombe anche dopo di lui.',
+        en: 'Ringo, in the north of Wano, was governed by the Shimotsuki Clan, and its daimyo had a fox for a companion. He is spoken of now only as the late lord. In his land each grave is marked by the sword of the dead, and the fox went on guarding those graves long after he was gone.',
       },
       status: [{ episode: 954, value: 'deceased' }],
       affiliation: [

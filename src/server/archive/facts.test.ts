@@ -481,6 +481,23 @@ describe('the facts a bookmark reaches', () => {
   )
 
   it.each(['en', 'it'] as const)(
+    'says Rocks is from God Valley only from chapter 1159, and to no episode reader (%s)',
+    (locale) => {
+      // #2349: he tells Harald, ch 1159 p. 13-14; no episode adapts it yet.
+      const rocks = onFile('rocks-d-xebec')
+      const marks = [
+        [{ mode: 'chapter', chapter: 1158 }, undefined],
+        [{ mode: 'chapter', chapter: 1159 }, 'God Valley, West Blue'],
+        [{ mode: 'episode', episode: 1180 }, undefined],
+      ] as const
+
+      for (const [bookmark, origin] of marks) {
+        expect(factsOf(rocks, readerFor(bookmark, locale)).origin).toBe(origin)
+      }
+    },
+  )
+
+  it.each(['en', 'it'] as const)(
     'says Karoo is from Alabasta only from episode 113 and chapter 183 (%s)',
     (locale) => {
       // #2243: "Captain Karoo" of Alabasta's duck squad, ch 183 p. 13, ep 113.
