@@ -243,7 +243,7 @@ export const TRICK_TOWER_DRAWINGS = {
       role: 'ambient',
     },
     {
-      d: 'M72 12 L79 9 L88 11.500 L82 15 Z M72 12 L74 1 L82 -2 L79 9',
+      d: 'M72 12 L79 9 L88 11.5 L82 15 Z M72 12 L74 1 L82 -2 L79 9',
       role: 'accent',
     },
     {

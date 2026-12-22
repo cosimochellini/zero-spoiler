@@ -22,7 +22,7 @@ const ROYAL_PALACE: Stroke[] = [
     role: 'soft',
   },
   {
-    d: 'M57 57 C57 26 103 26 103 57 M70 35 C70 26 90 26 90 35 M73 28 C73 22 87 22 87 28 M76 23 L79 2 H81 L84 23 M77.500 14 H82.500',
+    d: 'M57 57 C57 26 103 26 103 57 M70 35 C70 26 90 26 90 35 M73 28 C73 22 87 22 87 28 M76 23 L79 2 H81 L84 23 M77.5 14 H82.5',
     role: 'accent',
   },
   {
@@ -151,9 +151,9 @@ export const CHIMERA_ANT_PLACE_DRAWINGS = {
       d: 'M48 66 V112 M62 60 V100 M78 56 V96 M92 60 V98 M106 68 V110',
       role: 'soft',
     },
-    { d: 'M67 152 V121 C67 103.71 93 103.71 93 121 V152 Z', role: 'accent' },
+    { d: 'M67 152 V121 C67 103.7 93 103.7 93 121 V152 Z', role: 'accent' },
     {
-      d: 'M44 152 V129 C44 117.03 62 117.03 62 129 V152 Z M98 152 V129 C98 117.03 116 117.03 116 129 V152 Z',
+      d: 'M44 152 V129 C44 117 62 117 62 129 V152 Z M98 152 V129 C98 117 116 117 116 129 V152 Z',
     },
     {
       d: 'M72 146 l16 -16 M72 132 l12 -12 M48 146 l8 -8 M102 146 l8 -8',
@@ -209,9 +209,9 @@ export const CHIMERA_ANT_PLACE_DRAWINGS = {
     { d: 'M10 152 L14 156 L52 141 L104 159 L150 143 V138', role: 'ambient' },
     shadow(80, 168, 64),
   ],
-  // The twin spires of the city's church, in tint, over its steep roofs: the
-  // city where Killua takes Gon and Palm introduces herself, episode 93 /
-  // chapter 218.
+  // The twin spires of the city's church, in tint, over its steep roofs:
+  // Killua takes Gon to the city in episode 85 / chapter 199, and Palm
+  // introduces herself there in episode 86 / chapter 200.
   'doli-city': [
     {
       d: 'M66 68 L80 48 L94 68 M46 111.3 L46 56 M66 56 L66 96.1 M94 96.1 L94 56 M114 56 L114 109.3',
@@ -265,8 +265,8 @@ export const CHIMERA_ANT_PLACE_DRAWINGS = {
     shadow(80, 163, 66),
   ],
   // The city's stone bridges over the river, the nearest in tint, under a row
-  // of tall houses on the far bank: the city Cheetu runs through with the
-  // police behind him, episode 93 / chapter 218.
+  // of tall houses on the far bank: the city where the police surround Cheetu,
+  // episode 93 / chapter 218.
   'pata-city': [
     {
       d: 'M-4 34 C20 22 44 24 66 32 C92 18 132 20 164 32 M22 158 l8 -8 M22 170 l12 -12 M102 158 l8 -8 M102 170 l12 -12',
@@ -276,7 +276,7 @@ export const CHIMERA_ANT_PLACE_DRAWINGS = {
       d: 'M-4 92 L-4 54 L30 54 L30 84.5 M-4 54 L0 45 L26 45 L30 54 M-4 84 H164 M66 176 V160 L80 154 L94 160 V176 M80 154 V176',
     },
     {
-      d: 'M2 61 v5 M9.333333333333332 61 v5 M16.666666666666664 61 v5 M24 61 v5 M2 73 v5 M9.333333333333332 73 v5 M16.666666666666664 73 v5 M24 73 v5',
+      d: 'M2 61 v5 M9.3 61 v5 M16.7 61 v5 M24 61 v5 M2 73 v5 M9.3 73 v5 M16.7 73 v5 M24 73 v5',
       role: 'soft',
     },
     {
@@ -287,7 +287,7 @@ export const CHIMERA_ANT_PLACE_DRAWINGS = {
       role: 'soft',
     },
     {
-      d: 'M62 65 v5 M68.66666666666667 65 v5 M75.33333333333333 65 v5 M82 65 v5 M62 77 v5 M68.66666666666667 77 v5 M75.33333333333333 77 v5 M82 77 v5',
+      d: 'M62 65 v5 M68.7 65 v5 M75.3 65 v5 M82 65 v5 M62 77 v5 M68.7 77 v5 M75.3 77 v5 M82 77 v5',
       role: 'soft',
     },
     { d: 'M88 84.5 L88 48 L116 48 L116 84.5 M88 48 L92 39 L112 39 L116 48' },

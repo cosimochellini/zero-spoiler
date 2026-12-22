@@ -499,14 +499,14 @@ export const GREED_ISLAND_DRAWINGS = {
       role: 'accent',
     },
     {
-      d: 'M54 22 C54 14 62 11 67 14 M107.5 153 L107.5 157.7 M49.500 122 v6 M80 166 v-10 M110.500 122 v6 M28.500 141 v7',
+      d: 'M54 22 C54 14 62 11 67 14 M107.5 153 L107.5 157.7 M49.5 122 v6 M80 166 v-10 M110.5 122 v6 M28.5 141 v7',
       role: 'soft',
     },
     {
       d: 'M73 104 V92 L80 70 L87 92 V104 M73 92 H87 M62 126 V104 H98 V126 M58 104 H102',
     },
     {
-      d: 'M71 110 v8 M80 110 v8 M89 110 v8 M131.500 141 v7 M52.5 153 L52.5 157.7',
+      d: 'M71 110 v8 M80 110 v8 M89 110 v8 M131.5 141 v7 M52.5 153 L52.5 157.7',
       role: 'soft',
     },
     {
@@ -655,7 +655,8 @@ export const GREED_ISLAND_DRAWINGS = {
   ],
   // The town of prizes: half-timbered gables round a clock tower, hills
   // behind, and in the street the board of posters and monthly contests, one
-  // poster in tint: episode 61 / chapter 134. No lettering on the posters.
+  // poster in tint: the boys reach it in episode 61 / chapter 129. No
+  // lettering on the posters.
   'antokiba': [
     {
       d: 'M-4 58 C20 52 30 36 52 34 C59.6 33.2 66.2 35.5 72.9 38.4 M89.5 44.8 C93.9 45.9 98.7 46.5 104 46 C124 44 140 52 164 56',
@@ -671,7 +672,7 @@ export const GREED_ISLAND_DRAWINGS = {
       d: 'M70 150 L70 145.5 M70 100.5 L70 44 M90 44 L90 100.5 M90 145.5 L90 150 M66 46 L80 18 L94 46 L66 46',
     },
     {
-      d: 'M74.5 58 C74.5 55 77 52.5 80 52.5 C83 52.5 85.5 55 85.5 58 C85.5 61 83 63.5 80 63.5 C77 63.5 74.5 61 74.5 58 Z M80 58 V54.500 M80 58 L83 59',
+      d: 'M74.5 58 C74.5 55 77 52.5 80 52.5 C83 52.5 85.5 55 85.5 58 C85.5 61 83 63.5 80 63.5 C77 63.5 74.5 61 74.5 58 Z M80 58 V54.5 M80 58 L83 59',
       role: 'soft',
     },
     {
@@ -761,8 +762,8 @@ export const GREED_ISLAND_DRAWINGS = {
   ],
   // The tower the players arrive in: a great cone of thatch over a round room,
   // a small turret joined to it, the pillars it stands on and the stair round
-  // the middle one. The band of zigzags under the room is the tint: episode 62
-  // / chapter 134.
+  // the middle one. The band of zigzags under the room is the tint: episode 60
+  // / chapter 127, named on the map of chapter 134.
   'shiso-tree': [
     {
       d: 'M-2 126 H24 M112 126 H162 M80 32 l7 14 M85 44 l7 14 M90 57 l6 12',
@@ -775,7 +776,7 @@ export const GREED_ISLAND_DRAWINGS = {
     { d: 'M56 158 L80 150 M56 148 L80 140 M56 138 L80 130', role: 'soft' },
     { d: 'M43 106 L43 122 C43 130 93 130 93 122 L93 106' },
     {
-      d: 'M43 108 L49.500 120 L56 112 L62 124 L68 113 L74 124 L80 112 L86.500 120 L93 108',
+      d: 'M43 108 L49.5 120 L56 112 L62 124 L68 113 L74 124 L80 112 L86.5 120 L93 108',
       role: 'accent',
     },
     {
@@ -788,8 +789,8 @@ export const GREED_ISLAND_DRAWINGS = {
     { d: 'M99 82 L120.1 82 M95 92 L121.1 92' },
     { d: 'M118 70.2 L121 96 C121 102 139 102 139 96 L142 70.2' },
     { d: 'M126 74 V98 M134 74 V98', role: 'soft' },
-    { d: 'M114 68 L130 28 L146 68 C146 73.32 114 73.32 114 68 Z' },
-    { d: 'M26 74 L68 4 L110 74 C110 84.64 26 84.64 26 74 Z' },
+    { d: 'M114 68 L130 28 L146 68 C146 73.3 114 73.3 114 68 Z' },
+    { d: 'M26 74 L68 4 L110 74 C110 84.6 26 84.6 26 74 Z' },
     {
       d: 'M68 14 L44 70 M68 14 L58 78 M68 14 L78 78 M68 14 L92 70 M130 36 L125 68 M130 36 L135 68',
       role: 'soft',

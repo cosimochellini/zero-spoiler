@@ -865,11 +865,11 @@ export const KAKIN_PHASE_4_DRAWINGS = {
       d: 'M31 72 C31 67 35 63 40 63 C45 63 49 67 49 72 C49 77 45 81 40 81 C35 81 31 77 31 72 Z',
     },
     {
-      d: 'M40 63 V81 M31 72 H49 M34 65.500 L46 78.500 M46 65.500 L34 78.500',
+      d: 'M40 63 V81 M31 72 H49 M34 65.5 L46 78.5 M46 65.5 L34 78.5',
       role: 'soft',
     },
     { d: 'M26 150 V120 C26 98 54 98 54 120 V150 M40 104 V150', role: 'accent' },
-    { d: 'M20 156 H60 M16 162 H64 M20 150 V156 M60 150 V156', role: 'soft' },
+    { d: 'M20 156 H60 M20 150 V156 M60 150 V156', role: 'soft' },
     { d: 'M88 184 V169 C88 158 103 158 103 169 V184' },
     { d: 'M118 178 V163 C118 152 132 152 132 163 V178' },
     { d: 'M140 190 V175 C140 164 155 164 155 175 V190' },
@@ -878,6 +878,7 @@ export const KAKIN_PHASE_4_DRAWINGS = {
       role: 'ambient',
     },
     { d: 'M-2 150 H18 M64 150 H162', role: 'ambient' },
+    shadow(40, 160, 30),
   ],
 
   // Two of Uga Forest's huge trees, their roots spreading over the ground and
