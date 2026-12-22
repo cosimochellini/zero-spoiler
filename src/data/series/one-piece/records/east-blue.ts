@@ -989,6 +989,12 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 346 adapts chapter 452: the General Zombies shut him in a
+        // coffin (#2312).
+        { episode: 346, chapter: 452, value: 'captured' },
+        // Episode 353 adapts chapter 458: Usopp wakes him on the Sunny, where
+        // the zombies left him without his shadow.
+        { episode: 353, chapter: 458, value: 'alive' },
         // Episode 599 adapts chapter 673: six prisoners in Caesar’s cage. They
         // are tied up from 598/672; the step waits for the story (#2294).
         { episode: 599, chapter: 673, value: 'captured' },
@@ -1268,6 +1274,13 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 347 adapts chapter 453: the giant zombie tells Franky and
+        // Robin that he is captured. He is gone from the group before
+        // that; the step waits for the story (#2312).
+        { episode: 347, chapter: 453, value: 'captured' },
+        // Episode 353 adapts chapter 458: Usopp wakes him on the Sunny, where
+        // the zombies left him without his shadow.
+        { episode: 353, chapter: 458, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1675,6 +1688,11 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 344 adapts chapter 451: struck down in the doctor’s house,
+        // she lies in a coffin the zombies carry off (#2312).
+        { episode: 344, chapter: 451, value: 'captured' },
+        // Episode 345 adapts chapter 451: the squirrels drop the coffin.
+        { episode: 345, chapter: 451, value: 'alive' },
         // Episode 351 adapts chapter 457: Absalom carries her off as she runs
         // from the freezer (#2294).
         { episode: 351, chapter: 457, value: 'captured' },
@@ -1879,6 +1897,11 @@ export const eastBlue: OnePieceSaga = {
         // Episode 109 adapts chapter 176: Mr. 3 makes a wax key and the cage
         // opens.
         { episode: 109, chapter: 176, value: 'alive' },
+        // Episode 344 adapts chapter 451: struck down in the doctor’s house,
+        // he lies in a coffin the zombies carry off (#2312).
+        { episode: 344, chapter: 451, value: 'captured' },
+        // Episode 345 adapts chapter 451: the squirrels drop the coffin.
+        { episode: 345, chapter: 451, value: 'alive' },
         // Episode 1177 adapts chapter 1147: beaten on Colon's ship, he is
         // held in Gunko's arrows with Nami's group (#1554); the manga frees
         // them at chapter 1173, which no episode has adapted yet.
@@ -2219,6 +2242,13 @@ export const eastBlue: OnePieceSaga = {
       },
       status: [
         { episode: 20, value: 'alive' },
+        // Episode 347 adapts chapter 453: the giant zombie tells Franky and
+        // Robin that he is captured. He is gone from the group before
+        // that; the step waits for the story (#2312).
+        { episode: 347, chapter: 453, value: 'captured' },
+        // Episode 353 adapts chapter 458: Usopp wakes him on the Sunny, where
+        // the zombies left him without his shadow.
+        { episode: 353, chapter: 458, value: 'alive' },
         // Episode 580 adapts chapter 656: men in hazmat suits gas the crew on
         // the Sunny and carry off four of them (#2294).
         { episode: 580, chapter: 656, value: 'captured' },

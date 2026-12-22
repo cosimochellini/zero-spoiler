@@ -1421,6 +1421,11 @@ export const alabasta: OnePieceSaga = {
       },
       status: [
         { episode: 83, value: 'alive' },
+        // Episode 344 adapts chapter 451: struck down in the doctor’s house,
+        // he lies in a coffin the zombies carry off (#2312).
+        { episode: 344, chapter: 451, value: 'captured' },
+        // Episode 345 adapts chapter 451: the squirrels drop the coffin.
+        { episode: 345, chapter: 451, value: 'alive' },
         // Episode 580 adapts chapter 656: men in hazmat suits gas the crew on
         // the Sunny and carry off four of them (#2294).
         { episode: 580, chapter: 656, value: 'captured' },

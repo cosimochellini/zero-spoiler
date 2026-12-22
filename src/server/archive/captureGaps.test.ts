@@ -85,21 +85,48 @@ describe('the holds at Whole Cake Island and Onigashima', () => {
   })
 })
 
-describe('Nami and Absalom', () => {
-  // He carries her off in chapter 457, episode 351. Sanji has her from 463 /
-  // 358 and beats him off in 464 / 359; he takes her again in 469 / 364 and
-  // she knocks him out in 471 / 366 (#2294).
-  it('is held twice, and free in between', () => {
-    const steps = statusOf('nami').filter(
+describe('the prisoners of Thriller Bark', () => {
+  // Zombies carry Nami, Usopp and Chopper off in a coffin in chapter 451,
+  // episode 344, and drop it in the same chapter, episode 345. The General
+  // Zombies take Luffy in 452 / 346, and 453 / 347 tells that Sanji and Zoro
+  // are held too. Usopp wakes all three on the Sunny in 458 / 353 (#2312).
+  const COFFIN = [
+    ['captured', 344, 451, 'both'],
+    ['alive', 345, 451, 'both'],
+  ]
+  // Absalom carries Nami off in chapter 457, episode 351. Sanji has her from
+  // 463 / 358 and beats him off in 464 / 359; he takes her again in 469 / 364
+  // and she knocks him out in 471 / 366 (#2294).
+  const ABSALOM = [
+    ['captured', 351, 457, 'both'],
+    ['alive', 359, 464, 'both'],
+    ['captured', 364, 469, 'both'],
+    ['alive', 366, 471, 'both'],
+  ]
+  const VANISHED = [
+    ['captured', 347, 453, 'both'],
+    ['alive', 353, 458, 'both'],
+  ]
+
+  it.each([
+    { owner: 'nami', held: [...COFFIN, ...ABSALOM] },
+    { owner: 'usopp', held: COFFIN },
+    { owner: 'tony-tony-chopper', held: COFFIN },
+    {
+      owner: 'monkey-d-luffy',
+      held: [
+        ['captured', 346, 452, 'both'],
+        ['alive', 353, 458, 'both'],
+      ],
+    },
+    { owner: 'sanji', held: VANISHED },
+    { owner: 'roronoa-zoro', held: VANISHED },
+  ])('holds $owner, then frees them', ({ held, owner }) => {
+    const steps = statusOf(owner).filter(
       ([, episode]) => Number(episode) > 109 && Number(episode) < 580,
     )
 
-    expect(steps).toStrictEqual([
-      ['captured', 351, 457, 'both'],
-      ['alive', 359, 464, 'both'],
-      ['captured', 364, 469, 'both'],
-      ['alive', 366, 471, 'both'],
-    ])
+    expect(steps).toStrictEqual(held)
   })
 })
 
@@ -202,9 +229,31 @@ describe('the prisoners of Punk Hazard', () => {
 
     expect(steps).toStrictEqual(held)
   })
+})
 
+describe('the scenes several prisoners share', () => {
   // Each scene is one text, whoever's page it is on (#1999).
   it.each([
+    {
+      en: 'Into a coffin',
+      at: [344, 451],
+      owners: ['nami', 'usopp', 'tony-tony-chopper'],
+    },
+    {
+      en: 'Two clumsy squirrels',
+      at: [345, 451],
+      owners: ['nami', 'usopp', 'tony-tony-chopper'],
+    },
+    {
+      en: 'Gone one at a time',
+      at: [347, 453],
+      owners: ['sanji', 'roronoa-zoro'],
+    },
+    {
+      en: 'A swordswoman with plenty of meat',
+      at: [353, 458],
+      owners: ['monkey-d-luffy', 'sanji', 'roronoa-zoro'],
+    },
     {
       en: 'Gas on the Sunny',
       at: [580, 656],
@@ -295,6 +344,11 @@ describe('the stories that tell a capture', () => {
       at: [843, 872],
     },
     { owner: 'sanji', en: 'Out of the falling castle', at: [843, 872] },
+    {
+      owner: 'monkey-d-luffy',
+      en: 'One suit of armour too many',
+      at: [346, 452],
+    },
     { owner: 'nami', en: 'Taken by the invisible man', at: [351, 457] },
     { owner: 'nami', en: 'In Sanji’s arms', at: [359, 464] },
     { owner: 'nami', en: 'Gone again', at: [364, 469] },
