@@ -299,29 +299,56 @@ export const GREED_ISLAND_DRAWINGS = {
     { d: 'M108 80 l7 -4 M112 94 l7 -4 M114 108 l7 -4', role: 'ambient' },
     shadow(81, 192, 44),
   ],
-  // Limeiro's castle, the city's symbol, which Gon enters in chapter 183 /
-  // episode 75: the keep in 3/4 with its far side hatched, two towers and a
-  // few roofs of the town beside it. The gate he walks in by is in tint.
+  // The castle on its rock, the caps of its corner towers in tint, over the
+  // woods and the roofs of the capital: episode 75 / chapter 183.
   'limeiro': [
-    { d: 'M4 150 H156', role: 'ambient' },
-    { d: 'M60 150 V74 H100 V150' },
-    { d: 'M100 74 L110 68 V146 L100 150', role: 'soft' },
     {
-      d: 'M102 90 l6 -3 M102 104 l6 -3 M102 118 l6 -3 M102 132 l6 -3',
-      role: 'ambient',
+      d: 'M46 54.5 L46 34 M57 34 L57 54.5 M72 88 V74 C72 66 88 66 88 74 V88 M-2 172 V156 L6 146 L14 156 V172 M6 146 H26 L34 156 V172 M14 156 H34',
     },
-    { d: 'M56 74 L80 46 L104 74 Z M80 46 L90 41 L114 69 L104 74' },
-    { d: 'M70 150 V128 Q80 116 90 128 V150', role: 'accent' },
-    { d: 'M76 88 V100 M84 88 V100', role: 'soft' },
-    { d: 'M30 150 V88 H50 V150 M26 88 L40 60 L54 88 Z' },
-    { d: 'M116 150 V92 H134 V150 M112 92 L125 64 L138 92 Z' },
-    { d: 'M134 92 L140 88 V146 L134 150 M138 92 L141 89', role: 'soft' },
-    { d: 'M40 102 V112 M125 106 V116', role: 'soft' },
     {
-      d: 'M6 150 V134 L15 124 L24 134 V150 M142 150 V136 L149 128 L156 136 V150',
+      d: 'M103 54.5 L103 34 M114 34 L114 54.5 M31 90 V52 M44 52 V90 M116 90 V52 M129 52 V90',
+    },
+    {
+      d: 'M60 54.5 L60 28 M100 54.5 L100 28 M60 28 L60 23 L64 23 L64 28 L68 28 L68 23 L72 23 L72 28 L76 28 L76 23 L80 23 L80 28 L84 28 L84 23 L88 23 L88 28 L92 28 L92 23 L96 23 L96 28 L100 28',
+    },
+    {
+      d: 'M70 38 V48 M80 38 V48 M90 38 V48 M50 68 v8 M60 68 v8 M100 68 v8 M110 68 v8',
       role: 'soft',
     },
-    shadow(80, 158, 62),
+    {
+      d: 'M44 53 L44 58 L48 58 L48 53 L52 53 L52 58 L56 58 L56 53 L60 53 L60 58 L64 58 L64 53 L68 53 L68 58 L72 58 L72 53 L76 53 L76 58 L80 58 L80 53 L84 53 L84 58 L88 58 L88 53 L92 53 L92 58 L96 58 L96 53 L100 53 L100 58 L104 58 L104 53 L108 53 L108 58 L112 58 L112 53 L116 53 L116 58',
+    },
+    {
+      d: 'M29 52 L37.5 31 L46 52 Z M114 52 L122.5 31 L131 52 Z M44 34 L51.5 14 L59 34 Z M101 34 L108.5 14 L116 34 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M4.4 148.8 L10 132 L22 112 L30 106 L34 90 L126 90 L132 104 L142 112 L150 132 L156 150',
+    },
+    {
+      d: 'M44 94 L40 108 M58 94 L62 112 M82 94 L78 110 M100 94 L104 112 M118 94 L122 106',
+      role: 'ambient',
+    },
+    {
+      d: 'M16 134 C10.6 130.4 18.6 118.4 24 122 C22.6 115.7 36.6 112.7 38 119 C40.3 113.6 52.3 118.6 50 124 C48.2 118.6 60.2 114.6 62 120 C63.8 113.7 77.8 117.7 76 124 C73.7 117.7 87.7 112.7 90 119 C92.3 112.7 106.3 117.7 104 124 C101.7 117.7 115.7 112.7 118 119 C119.4 111.8 135.4 114.8 134 122 C139.4 117.5 149.4 129.5 144 134',
+    },
+    {
+      d: 'M20 146.5 L20 142 L28 132 L36 142 L36 158 M28 132 L48 132 L56 142 L56 148.5 M36 142 L56 142',
+    },
+    {
+      d: 'M66 148.5 L66 140 L74 130 L82 140 L82 158 M74 130 L94 130 L102 140 L102 146.5 M82 140 L102 140',
+    },
+    {
+      d: 'M110 146.5 L110 142 L118 132 L126 142 L126 158 M118 132 L136 132 L144 142 L144 148.5 M126 142 L144 142',
+    },
+    {
+      d: 'M42 172 V158 L50 148 L58 158 V172 M50 148 H72 L80 158 V172 M58 158 H80 M88 172 V156 L96 146 L104 156 V172 M96 146 H116 L124 156 V172 M104 156 H124',
+    },
+    {
+      d: 'M130 172 V158 L137 148 L144 158 V172 M137 148 H153 L160 158 V172 M144 158 H160',
+    },
+    { d: 'M-4 172 H164', role: 'ambient' },
+    shadow(80, 181, 66),
   ],
 
   // Genthru's open hand with a Little Flower blast in its palm, the power
@@ -369,61 +396,141 @@ export const GREED_ISLAND_DRAWINGS = {
   // The ball of Razor's dodgeball match, wrapped in open aura lines for the
   // aura ball he spikes into the Troupe's boat in chapter 145 / episode 65.
   'razor': [...RAZOR_BALL, ...RAZOR_AURA_BALL, shadow(80, 182, 32)],
-  // Dorias's casino slot machine, chapter 151: blank reels and a lever.
-  // The cabinet is an original construction, with no letters or logo.
+  // The city of gambling: its round tower with two flagged turrets, the
+  // battlements in tint, half-timbered houses and palms at its foot: episode
+  // 66 / chapter 151.
   'dorias': [
-    { d: 'M33 150 V55 H109 V150 Z M109 55 L128 45 V140 L109 150' },
-    { d: 'M33 55 L52 45 H128', role: 'soft' },
-    { d: 'M43 69 H99 V105 H43 Z', role: 'accent' },
-    { d: 'M61 70 V104 M81 70 V104', role: 'soft' },
-    { d: 'M47 78 H57 M65 86 H77 M85 78 H95', role: 'soft' },
-    { d: 'M42 116 H99 L105 129 H38 Z M38 129 V136 H105 V129' },
-    { d: 'M48 140 H93 V149 M120 108 L144 83 V67', role: 'soft' },
-    { d: circle(144, 62, 5), role: 'soft' },
     {
-      d: 'M115 65 l7 -4 M115 80 l7 -4 M115 95 l7 -4 M115 125 l7 -4',
-      role: 'ambient',
+      d: 'M61 58.5 L61 42 M79 42 L79 58.5 M59 42 L70 22 L81 42 L59 42 M70 22 L70 10 L81 14 L70 18',
     },
-    { d: 'M8 150 H150', role: 'ambient' },
-    shadow(80, 158, 60),
-  ],
-  // Soufrabi's lighthouse on the coastal headland described in its page
-  // at chapter 155 / episode 67. Plain original geometry, no copied facade.
-  'soufrabi': [
-    { d: 'M7 150 L21 135 L40 130 L49 113 L103 115 L121 130 L153 141' },
-    { d: 'M51 115 L59 47 H91 L99 115 Z' },
-    { d: 'M91 47 L102 43 L110 111 L99 115 M59 47 L69 43 H102', role: 'soft' },
-    { d: 'M55 47 V34 H96 V47 Z', role: 'accent' },
-    { d: 'M55 34 L75 21 L96 34 M96 34 L107 30 L87 18 L75 21', role: 'soft' },
-    { d: 'M96 34 L107 30 V43 L96 47 M65 35 V46 M84 35 V46', role: 'soft' },
-    { d: 'M70 113 V92 H82 V114 M70 63 H81 V76 H70 Z', role: 'soft' },
-    { d: 'M97 63 l6 -3 M99 78 l6 -3 M101 93 l6 -3', role: 'ambient' },
     {
-      d: 'M45 127 L60 132 L53 143 M109 127 L115 145 M76 136 L81 147',
+      d: 'M88 58.5 L88 52 M102 52 L102 58.5 M86 52 L95 37 L104 52 L86 52 M95 37 L95 25 L106 29 L95 33',
+    },
+    {
+      d: 'M51 76.4 L51 111.4 M59.5 146.1 C71.2 148.8 92 148.6 102.5 145.6 M109 114.4 L109 76.4',
+    },
+    {
+      d: 'M62 90 v8 M73 92 v8 M87 92 v8 M98 90 v8 M62 112 v8 M73 114 v8 M87 114 v8 M98 112 v8',
       role: 'soft',
     },
-    { d: 'M5 163 Q32 155 59 163 M89 172 Q119 164 153 172', role: 'ambient' },
-  ],
-  // Aiai's floating heart, the city's symbol at episode 68, in an
-  // original three-quarter outline above the street. No NPC or lettering.
-  'aiai': [
     {
-      d: 'M78 123 C62 105 30 87 30 63 C30 39 61 31 78 53 C95 28 127 34 128 59 C130 83 96 108 78 123 Z',
+      d: 'M107 88 L101 93 M107 100 L101 105 M107 112 L101 117 M102.5 127.8 L101 129 M102.5 139.8 L101 141',
+      role: 'ambient',
+    },
+    {
+      d: 'M46 72 C46 84 114 84 114 72 V58 L107 60 V66 L100 68 V62 L91 63 V69 L83 70 V64 L74 64 V70 L66 69 V63 L58 62 V67 L52 65 V59 L46 58 Z',
+      role: 'accent',
+    },
+    { d: 'M8 150 L8 112 M38 112 L38 121.9 M5 114 L23 88 L41 114' },
+    {
+      d: 'M23 90 L23 112 M8 112 L38 112 M14 112 L21 130 M32 112 L25 130 M8 130 L36.5 130 M48 150 V136 M114 150 V136',
+      role: 'soft',
+    },
+    { d: 'M122 118.9 L122 108 M152 108 L152 150 M119 110 L137 84 L155 110' },
+    {
+      d: 'M137 86 L137 108 M122 108 L152 108 M128 108 L135 128 M146 108 L139 128 M125.5 128 L152 128',
+      role: 'soft',
+    },
+    {
+      d: 'M36 150 V124 M60 124 V150 M33 126 L48 106 L63 126 M70 150 V136 C70 128 90 128 90 136 V150',
+    },
+    { d: 'M102 150 V124 M126 124 V150 M99 126 L114 106 L129 126' },
+    {
+      d: 'M16 150 Q20 104 18 58 M18 58 Q8 48 0 58 M18 58 Q10 42 2 44 M18 58 Q26 42 34 44 M18 58 Q28 48 36 58 M18 58 Q12 62 7 69 M18 58 Q24 62 29 69',
+    },
+    {
+      d: 'M142 150 Q146 101 144 52 M144 52 Q134 42 126 52 M144 52 Q136 36 128 38 M144 52 Q152 36 160 38 M144 52 Q154 42 162 52 M144 52 Q138 56 133 63 M144 52 Q150 56 155 63',
+    },
+    { d: 'M-2 150 H162', role: 'ambient' },
+    shadow(80, 159, 64),
+  ],
+  // The lighthouse on the headland, its lamp and beam in tint, with the
+  // flat-roofed buildings under it, the broken cliff and the sea: episode 67 /
+  // chapter 155.
+  'soufrabi': [
+    { d: 'M99 35.5 L99 90.5 M117 90.5 L117 35.5' },
+    {
+      d: 'M114 46 l-5 4 M114 58 l-5 4 M114 70 l-5 4 M142 122 l-7 6 M141 136 l-7 6 M136 150 l-6 5',
+      role: 'ambient',
+    },
+    {
+      d: 'M97 33 V20 C97 10 119 10 119 20 V33 M94 34 H122 M104 33 V15 M112 33 V15 M130 22 L150 16 M130 28 H152 M86 22 L66 16 M86 28 H64',
+      role: 'accent',
+    },
+    { d: 'M48 69.5 L48 60 L78 60 L78 90.5 M22 102 L22 74 L48 74 L48 90.5' },
+    {
+      d: 'M48 60 L57 55 L87 55 L87 90.5 M78 60 L87 55 M28 82 H34 M28 90 H34',
+      role: 'soft',
+    },
+    {
+      d: 'M54 68 L60 68 M66 68 L72 68 M55.5 78 L60 78 M66 78 L72 78',
+      role: 'soft',
+    },
+    { d: 'M22 74 L30 69 L56 69 L56 90.5 M48 74 L56 69', role: 'soft' },
+    { d: 'M44 103.9 L44 90 L132 90 L132 104 M40 90 L138 90 L134 85 L86 85' },
+    {
+      d: 'M58 90 L58 103.8 M74 90 L74 103.8 M90 90 L90 103.7 M106 90 L106 103.3 M120 90 L120 103.4',
+      role: 'soft',
+    },
+    {
+      d: 'M-4 106 C20 102 60 104 100 103 C126 102 142 104 152 110 L144 124 L148 138 L136 150 L139 162',
+    },
+    { d: 'M152 110 L130 118 L112 115 L92 124 L70 120 L46 128 L22 124 L-4 130' },
+    {
+      d: 'M130 118 L126 136 L130 150 L125 162 M112 115 L114 134 L108 148 M92 124 L96 144 L90 162 M70 120 L66 138 M46 128 L50 146 L44 162 M22 124 L18 142',
+      role: 'soft',
+    },
+    {
+      d: 'M-4 172 Q6 166 16 172 Q26 178 36 172 Q46 166 56 172 Q66 178 76 172 Q86 166 96 172 Q106 178 116 172 Q126 166 136 172 Q146 178 156 172 L164 169',
+      role: 'ambient',
+    },
+    {
+      d: 'M-4 186 Q6 180 16 186 Q26 192 36 186 Q46 180 56 186 Q66 192 76 186 Q86 180 96 186 Q106 192 116 186 Q126 180 136 186 Q146 192 156 186 L164 183',
+      role: 'ambient',
+    },
+  ],
+  // The heart that floats over the city of love, in tint, above the spire of a
+  // town heaped on its hill: episode 68 / chapter 159. The heart's face is
+  // left out.
+  'aiai': [
+    { d: 'M66 78 L56 62 M94 78 L104 62 M-2 168 H162', role: 'ambient' },
+    {
+      d: 'M80 64 C60 48 44 38 44 22 C44 6 68 2 80 18 C92 2 116 6 116 22 C116 38 100 48 80 64 Z',
       role: 'accent',
     },
     {
-      d: 'M78 123 L88 127 C107 111 142 86 140 61 C139 44 128 35 116 35',
+      d: 'M54 22 C54 14 62 11 67 14 M107.5 153 L107.5 157.7 M49.500 122 v6 M80 166 v-10 M110.500 122 v6 M28.500 141 v7',
       role: 'soft',
     },
-    { d: 'M78 53 L88 56 M39 62 C39 49 54 44 65 53', role: 'soft' },
-    { d: 'M125 75 l7 -5 M117 89 l8 -6 M107 103 l8 -6', role: 'ambient' },
     {
-      d: 'M12 150 H150 M22 150 V137 H42 V150 M119 150 V134 H141 V150',
-      role: 'ambient',
+      d: 'M73 104 V92 L80 70 L87 92 V104 M73 92 H87 M62 126 V104 H98 V126 M58 104 H102',
     },
-    { d: 'M29 137 L33 131 L42 137 M119 134 L130 126 L141 134', role: 'soft' },
-    { d: 'M49 166 L70 153 M112 167 L94 153', role: 'ambient' },
-    shadow(82, 155, 25),
+    {
+      d: 'M71 110 v8 M80 110 v8 M89 110 v8 M131.500 141 v7 M52.5 153 L52.5 157.7',
+      role: 'soft',
+    },
+    {
+      d: 'M38 129.2 L38 114 M61 114 L61 126.5 M35 116 L49.5 100 L64 116 M16 150.1 L16 132 M41 132 L41 157.1 M13 134 L28.5 117 L44 134',
+    },
+    { d: 'M99 126.5 L99 114 M122 114 L122 129.2 M96 116 L110.5 100 L125 116' },
+    {
+      d: 'M54 134.5 L54 126 L106 126 L106 134.5 M50 126 L110 126 M68 162.3 L68 147 M92 147 L92 162.3 M65 149 L80 133 L95 149',
+    },
+    {
+      d: 'M64 133 L64 140 M75 133 L75 139.6 M85 133 L85 139.6 M96 133 L96 140',
+      role: 'soft',
+    },
+    {
+      d: 'M119 157.1 L119 132 M144 132 L144 150.1 M116 134 L131.5 117 L147 134',
+    },
+    { d: 'M41 157.1 L41 145 M64 145 L64 159.9 M38 147 L52.5 132 L67 147' },
+    { d: 'M96 159.9 L96 145 M119 145 L119 157.1 M93 147 L107.5 132 L122 147' },
+    {
+      d: 'M-4 168 C-9.4 164.4 -1.4 152.4 4 156 C2.2 149.7 16.2 145.7 18 152 C20.3 145.7 34.3 150.7 32 157 C34.7 151.6 46.7 157.6 44 163 C43.1 156.7 57.1 154.7 58 161 C61.2 155.6 73.2 162.6 70 168',
+    },
+    {
+      d: 'M90 168 C86.8 162.6 98.8 155.6 102 161 C102.9 154.7 116.9 156.7 116 163 C113.3 157.6 125.3 151.6 128 157 C125.7 150.7 139.7 145.7 142 152 C143.8 145.7 157.8 149.7 156 156 C161.4 152.4 169.4 164.4 164 168',
+    },
   ],
 
   // Battera's bow tie and the rose pinned to his suit, chapter 120 /
@@ -546,89 +653,149 @@ export const GREED_ISLAND_DRAWINGS = {
     { d: 'M48 156 Q80 166 112 156', role: 'soft' },
     shadow(80, 182, 52),
   ],
-  // The reward posters Gon and Killua find on reaching Antokiba in chapter
-  // 129 / episode 61, on a board seen 3/4, and the monthly contest list where
-  // Gon reads that September is rock-paper-scissors. The scissors hand in
-  // tint stands for that contest: a convention, not the list's own artwork.
+  // The town of prizes: half-timbered gables round a clock tower, hills
+  // behind, and in the street the board of posters and monthly contests, one
+  // poster in tint: episode 61 / chapter 134. No lettering on the posters.
   'antokiba': [
-    { d: 'M34 46 L116 36 L127 43 V144 L45 154 L34 146 Z' },
-    { d: 'M34 46 L45 53 L127 43 M45 53 V154', role: 'soft' },
-    { d: 'M54 64.9 L96 59.8 L96 111.8 L54 116.9 Z', role: 'soft' },
     {
-      d: 'M68 94.2 L62 73.9 Q61 70 65 68.6 Q68 68.2 69 72.1 L73 90.6 L78 69 Q79 64.9 83 65.4 Q86 66 85 70.1 L80 91.7 Q86 90 87 94.9 Q91 96.4 88 101.8 Q90 106.5 84 108.2 L69 111.1 Q64 110.7 65 103.6 Q64 96.7 68 94.2 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M65 103.6 Q72 104.7 80 98.7 M80 91.7 Q82 94.5 87 94.9',
-      role: 'soft',
-    },
-    {
-      d: 'M101 55.2 L120 52.9 L120 78.9 L101 81.2 Z M101 89.2 L120 86.9 L120 110.9 L101 113.2 Z M54 124.9 L84 121.2 L84 139.2 L54 142.9 Z M90 122.5 L120 118.9 L120 132.9 L90 136.5 Z',
-      role: 'soft',
-    },
-    {
-      d: 'M34 70 l7 4 M34 88 l7 4 M34 106 l7 4 M34 124 l7 4 M34 140 l7 4',
+      d: 'M-4 58 C20 52 30 36 52 34 C59.6 33.2 66.2 35.5 72.9 38.4 M89.5 44.8 C93.9 45.9 98.7 46.5 104 46 C124 44 140 52 164 56',
       role: 'ambient',
     },
     {
-      d: 'M54 153 V174 L63 178 V152 M105 146 V168 L114 171 V145',
+      d: 'M-4 80 C-8.8 75.2 3.2 63.2 8 68 C7.2 61.6 23.2 59.6 24 66 C27.2 60.4 41.2 68.4 38 74',
+    },
+    {
+      d: 'M118.2 70.8 C120.9 66.1 129.1 61.9 132 66 C132 59.6 148 59.6 148 66 C152.8 59.6 168.8 71.6 164 78',
+    },
+    {
+      d: 'M70 150 L70 145.5 M70 100.5 L70 44 M90 44 L90 100.5 M90 145.5 L90 150 M66 46 L80 18 L94 46 L66 46',
+    },
+    {
+      d: 'M74.5 58 C74.5 55 77 52.5 80 52.5 C83 52.5 85.5 55 85.5 58 C85.5 61 83 63.5 80 63.5 C77 63.5 74.5 61 74.5 58 Z M80 58 V54.500 M80 58 L83 59',
       role: 'soft',
     },
-    { d: 'M28 177 H129', role: 'ambient' },
-    shadow(80, 186, 56),
+    {
+      d: 'M38 150 L38 78 M68 78 L68 100.5 M68 145.5 L68 150 M35 80 L53 54 L71 80 M46 156 V102 H114 V156 M42 102 L80 92 L118 102 Z M46 142 H114',
+    },
+    {
+      d: 'M53 54 V78 M38 78 H68 M38 98 H68 M44 78 V98 M62 78 V98 M53 78 V98',
+      role: 'soft',
+    },
+    {
+      d: 'M92 150 L92 145.5 M92 100.5 L92 76 M122 76 L122 150 M89 78 L107 52 L125 78',
+    },
+    {
+      d: 'M107 52 V76 M92 76 H122 M92 96 H122 M98 76 V96 M116 76 V96 M107 76 V96',
+      role: 'soft',
+    },
+    {
+      d: 'M4 150 V96 M36 96 V150 M1 98 L20 70 L39 98 M124 150 V94 M156 94 V150 M121 96 L140 68 L159 96',
+    },
+    {
+      d: 'M20 70 V96 M4 96 H36 M4 118 H36 M11 96 L18 118 M29 96 L22 118 M14 150 V132 H26 V150',
+      role: 'soft',
+    },
+    {
+      d: 'M140 68 V94 M124 94 H156 M124 116 H156 M131 94 L138 116 M149 94 L142 116 M134 150 V130 H146 V150',
+      role: 'soft',
+    },
+    { d: 'M52 109 H70 V135 H52 Z M55 115 H67 M55 121 H64', role: 'accent' },
+    {
+      d: 'M76 109 H90 V120 H76 Z M76 125 H90 V136 H76 Z M96 109 H108 V130 H96 Z',
+      role: 'soft',
+    },
+    { d: 'M-2 156 H162', role: 'ambient' },
+    shadow(80, 165, 64),
   ],
-  // Three spell cards, as Masadora's card shop sells them, chapter 140 /
-  // episode 63, fanned from one corner like a hand of cards, each with its
-  // thin edge. The front card's inner frame is in tint; the frames are a
-  // card's usual border, not G.I card artwork.
+  // The magic city from the path to its gate: round and striped towers on
+  // stems, the largest ball in tint, over domes and a belt of trees: episode
+  // 63 / chapter 140.
   'masadora': [
     {
-      d: 'M14.6 92.2 L41 79.3 M53.4 73.2 L65 67.6 L67.2 72.3 M70.2 163 L53.2 171.3 L49.9 164.4 M49.2 162.9 L48.6 161.8 M46.4 157.4 L14.6 92.2 M40.6 74.1 L69.9 72.1 M83.7 71.1 L96.5 70.2 L96.9 75.4 M68.5 160.4 L46.8 161.9 L46 151.4 M45.7 146.5 L40.6 74.1',
+      d: 'M29 60 C29 86.3 27.6 109.2 26.5 125.6 M42.3 137.6 C41.2 121.4 39 93.5 39 60 M133 141.5 L133 100 C133 81.3 155 81.3 155 100 L155 141',
     },
-    { d: 'M71.5 67.2 L124.7 84.5 L97.5 168.2 L44.3 150.9 L71.5 67.2' },
     {
-      d: 'M75.3 74.7 L117.2 88.3 L93.7 160.6 L51.8 147 L75.3 74.7',
+      d: 'M19 46 C19 37.7 25.7 31 34 31 C42.3 31 49 37.7 49 46 C49 54.3 42.3 61 34 61 C25.7 61 19 54.3 19 46 Z',
+    },
+    {
+      d: 'M20 42 Q34 50 48 42 M20 50 Q34 58 48 50 M5 104 Q16 109.5 27 104 M5 116 Q16 121.5 27 116',
+      role: 'soft',
+    },
+    {
+      d: 'M121 50 C121 88.2 118.7 120.6 117.6 138.2 M133.5 123.4 C132.4 105 131 79.2 131 50',
+    },
+    {
+      d: 'M109 34 C109 24.6 116.6 17 126 17 C135.4 17 143 24.6 143 34 C143 43.4 135.4 51 126 51 C116.6 51 109 43.4 109 34 Z',
+    },
+    {
+      d: 'M126 17 C116 24 116 44 126 51 M126 17 C136 24 136 44 126 51 M133 100 Q144 105.5 155 100 M133 112 Q144 117.5 155 112',
+      role: 'soft',
+    },
+    {
+      d: 'M72 54.2 C72 76.1 70.3 95.9 68.5 112 M94.5 135.6 C94.2 133.3 93.9 130.8 93.5 128.1 M92.8 122.5 C90.6 105.1 88 81.2 88 54.2',
+    },
+    {
+      d: 'M55 32 C55 18.7 66.2 8 80 8 C93.8 8 105 18.7 105 32 C105 45.3 93.8 56 80 56 C66.2 56 55 45.3 55 32 Z M56 26 Q80 38 104 26 M55 37 Q80 50 105 37',
       role: 'accent',
     },
     {
-      d: 'M22.7 94.9 L41.4 85.8 M45.3 141.4 L22.7 94.9 M47 79.7 L67.9 78.3 M50.6 131.3 L47 79.7',
+      d: 'M98 44 l5 -6 M93 48 l5 -6 M88 52 l5 -6 M72 156 C72 166 60 170 56 182 M88 156 C90 168 100 172 104 182',
+      role: 'ambient',
+    },
+    {
+      d: 'M43 137.5 L43 92 C43 69.9 69 69.9 69 92 L69 119.9 M94 150 L94 96 C94 75.6 118 75.6 118 96 L118 138.4',
+    },
+    {
+      d: 'M43 92 Q56 98.5 69 92 M43 104 Q56 110.5 69 104 M43 116 Q56 122.5 69 116 M94 96 Q106 102 118 96 M94 108 Q106 114 118 108 M94 120 Q106 126 118 120',
       role: 'soft',
     },
     {
-      d: 'M67.5 70.1 L68.5 72.2 M77.3 163.3 L55.7 173.8 M65 67.6 L67.5 70.1 M53.2 171.3 L55.7 173.8 M99 72.7 L99.2 76.2 M104.8 156 L105.1 160.5 L103.3 160.7 M75.3 162.6 L49.3 164.4 M96.5 70.2 L99 72.7 M46.8 161.9 L49.3 164.4 M127.2 87 L100 170.7 L46.8 153.4 M124.7 84.5 L127.2 87 M44.3 150.9 L46.8 153.4',
-      role: 'soft',
+      d: 'M5 139.8 L5 104 C5 85.3 27 85.3 27 104 L27 141 M80 8 V0 M16 86 V78 M144 81 V73 M66 150 V126 C66 112 94 112 94 126 V150 M73 150 V130 C73 122 87 122 87 130 V150',
     },
-    { d: 'M120 96 l5 -2 M115 112 l5 -2 M110 128 l5 -2', role: 'ambient' },
-    shadow(78, 184, 48),
+    {
+      d: 'M-4 154 C-9.4 150.4 -1.4 138.4 4 142 C3.1 136.6 15.1 134.6 16 140 C17.8 134.6 29.8 138.6 28 144 C25.7 138.6 37.7 133.6 40 139 C42.7 133.6 54.7 139.6 52 145 C56.1 140.5 66.1 149.5 62 154',
+    },
+    {
+      d: 'M98 154 C93.5 149.5 103.5 139.5 108 144 C106.2 138.6 118.2 134.6 120 140 C122.3 134.6 134.3 139.6 132 145 C129.7 139.6 141.7 134.6 144 140 C145.8 134.6 157.8 138.6 156 144 C160.5 140.4 168.5 150.4 164 154',
+    },
   ],
-  // The Starting Point's tower, where Gon enters the game in chapter 127 /
-  // episode 60, named Shiso Tree on chapter 134's map. Its outside of wood,
-  // stone and straw: the roof and upper room in 3/4, the far side hatched,
-  // the stair winding down round the large central pillar (in tint) and the
-  // two front pillars of the four smaller ones.
+  // The tower the players arrive in: a great cone of thatch over a round room,
+  // a small turret joined to it, the pillars it stands on and the stair round
+  // the middle one. The band of zigzags under the room is the tint: episode 62
+  // / chapter 134.
   'shiso-tree': [
-    { d: 'M42 68 L82 24 L122 62 L74 80 Z' },
     {
-      d: 'M82 24 L74 80 M60 50 L56 74 M70 38 L64 77 M90 40 L92 74 M102 50 L106 70',
-      role: 'soft',
+      d: 'M-2 126 H24 M112 126 H162 M80 32 l7 14 M85 44 l7 14 M90 57 l6 12',
+      role: 'ambient',
     },
-    { d: 'M100 52 l6 -2 M104 60 l8 -3 M108 68 l7 -3', role: 'ambient' },
-    { d: 'M48 72 V98 L74 106 L116 92 V66 M74 80 V106' },
-    { d: 'M100 80 l6 -3 M106 84 l6 -3 M100 92 l6 -3', role: 'ambient' },
     {
-      d: 'M76 105 V132.1 M76 137.1 V150 M86 102 V130.5 M86 135.5 V150',
+      d: 'M45 123.9 L45 162 M91 123.9 L91 162 M56 126.8 L56 158 M80 126.8 L80 158',
+    },
+    { d: 'M62 127.3 L62 166 M74 127.3 L74 166' },
+    { d: 'M56 158 L80 150 M56 148 L80 140 M56 138 L80 130', role: 'soft' },
+    { d: 'M43 106 L43 122 C43 130 93 130 93 122 L93 106' },
+    {
+      d: 'M43 108 L49.500 120 L56 112 L62 124 L68 113 L74 124 L80 112 L86.500 120 L93 108',
       role: 'accent',
     },
-    { d: 'M52 99 V150 M112 94 V150', role: 'soft' },
     {
-      d: 'M107 112 C107 116.5 104.2 121 99.4 124.4 C94.6 127.9 87.8 130.4 81 131.5 C74.2 132.6 67.4 132.3 62.6 130.9 C57.8 129.6 55 127.3 55 125 M55 125 C55 123 57.1 120.9 60.9 119.6 C64.7 118.2 70.1 117.6 76 117.9 M86 119.5 C91.9 121.1 97.3 123.6 101.1 126.9 C104.9 130.1 107 134.1 107 138 C107 140.7 106 143.4 104.2 145.8 M107 112 V117 M104.2 145.8 V150.8',
+      d: 'M35.1 78.7 L46 104 C46 113 90 113 90 104 L95.4 91.5 M99.2 82.5 L100.9 78.7',
     },
     {
-      d: 'M107 117 C107 121.5 104.2 126 99.4 129.4 C94.6 132.9 87.8 135.4 81 136.5 C74.2 137.6 67.4 137.3 62.6 135.9 C57.8 134.6 55 132.3 55 130 M55 130 C55 128 57.1 125.9 60.9 124.6 C64.7 123.2 70.1 122.6 76 122.9 M86 124.5 C91.9 126.1 97.3 128.6 101.1 131.9 C104.9 135.1 107 139.1 107 143 C107 145.7 106 148.4 104.2 150.8',
+      d: 'M44 88 L51 107 M56 90 L60 110 M80 90 L76 110 M92 88 L85 107',
       role: 'soft',
     },
-    { d: 'M20 152 H140', role: 'ambient' },
-    shadow(80, 162, 50),
+    { d: 'M99 82 L120.1 82 M95 92 L121.1 92' },
+    { d: 'M118 70.2 L121 96 C121 102 139 102 139 96 L142 70.2' },
+    { d: 'M126 74 V98 M134 74 V98', role: 'soft' },
+    { d: 'M114 68 L130 28 L146 68 C146 73.32 114 73.32 114 68 Z' },
+    { d: 'M26 74 L68 4 L110 74 C110 84.64 26 84.64 26 74 Z' },
+    {
+      d: 'M68 14 L44 70 M68 14 L58 78 M68 14 L78 78 M68 14 L92 70 M130 36 L125 68 M130 36 L135 68',
+      role: 'soft',
+    },
+    { d: 'M20 166 H126', role: 'ambient' },
+    shadow(72, 175, 50),
   ],
   'puhat': [...PUHAT_JACKET, shadow(82, 186, 51)],
 } satisfies Drawings
