@@ -542,8 +542,8 @@ const links = {
     character: 'kurozumi-orochi',
     type: { en: 'Shogun he serves', it: 'Shogun che serve' },
     summary: {
-      en: 'Kyoshiro handles Orochi’s money and is welcomed at his banquets.',
-      it: 'Kyoshiro amministra il denaro di Orochi ed è accolto ai suoi banchetti.',
+      en: 'Kyoshiro handles Orochi’s money.',
+      it: 'Kyoshiro amministra il denaro di Orochi.',
     },
   },
   denjiroKin: {
@@ -679,8 +679,8 @@ const links = {
     character: 'hyogoro',
     type: { en: 'Prisoner he protects', it: 'Prigioniero che protegge' },
     summary: {
-      en: 'From his cell, Kawamatsu asks Luffy not to let Hyogoro die.',
-      it: 'Dalla propria cella, Kawamatsu chiede a Rufy di non lasciar morire Hyogoro.',
+      en: 'From his cell, Kawamatsu hopes that Luffy will not let Hyogoro die.',
+      it: 'Dalla propria cella, Kawamatsu spera che Rufy non lasci morire Hyogoro.',
     },
   },
   kawaHiyori: {

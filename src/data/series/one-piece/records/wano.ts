@@ -160,8 +160,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 930,
       name: { it: 'Shinobu', en: 'Shinobu' },
       summary: {
-        it: 'Una kunoichi veterana al servizio dei Kozuki, un tempo come una sorella minore per Kin’emon, che come tecnica speciale usa la seduzione e si definisce una donna matura.',
-        en: 'A veteran kunoichi in the service of the Kozuki, once like a younger sister to Kin’emon, whose signature move is Seduction Jutsu and who calls herself a mature woman.',
+        it: 'Una kunoichi veterana al servizio dei Kozuki, che come tecnica speciale usa la seduzione e si definisce una donna matura.',
+        en: 'A veteran kunoichi in the service of the Kozuki, whose signature move is Seduction Jutsu and who calls herself a mature woman.',
       },
       visual: { art: 'shinobu', tint: 'lavender' },
     },
@@ -212,8 +212,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 933,
       name: { it: 'Komurasaki', en: 'Komurasaki' },
       summary: {
-        it: 'La cortigiana più famosa della Capitale fiorita, che sfila tra la folla con gli spilloni d’oro tra i capelli e rifiuta chiunque.',
-        en: 'The most celebrated courtesan of the Flower Capital, who parades through the crowd in golden hairpins and turns down everyone.',
+        it: 'La cortigiana più famosa della Capitale fiorita, che sfila tra la folla e spenna gli uomini che si innamorano di lei.',
+        en: 'The most celebrated courtesan of the Flower Capital, who parades through the crowd and fleeces the men who fall for her.',
       },
       visual: { art: 'komurasaki', tint: 'lavender' },
     },
@@ -236,8 +236,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 933,
       name: { it: 'Kyoshiro', en: 'Kyoshiro' },
       summary: {
-        it: 'Il boss yakuza che tiene la Capitale fiorita e cambia il denaro dello shogun, con una sciabola alla cintura e un sorriso di circostanza.',
-        en: 'The yakuza boss who holds the Flower Capital and changes the shogun’s money, a sabre at his belt and a smile kept for business.',
+        it: 'Il boss di una famiglia yakuza della Capitale fiorita, che cambia il denaro dello shogun.',
+        en: 'The boss of a yakuza family in the Flower Capital, who changes the shogun’s money.',
       },
       visual: { art: 'kyoshiro', tint: 'blue' },
     },
@@ -294,8 +294,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 946,
       name: { it: 'Kawamatsu', en: 'Kawamatsu' },
       summary: {
-        it: 'Un prigioniero enorme del campo di Udon, chiuso in una gabbia in fondo alla prigione, che tutti chiamano il kappa.',
-        en: 'An enormous prisoner of the Udon camp, shut in a cage at the back of the jail, whom everybody calls the kappa.',
+        it: 'Un prigioniero del campo di Udon, incatenato in una cella, che le guardie nutrono di pesce velenoso.',
+        en: 'A prisoner of the Udon camp, chained in a cell, whom the guards feed poisonous fish.',
       },
       visual: { art: 'kawamatsu', tint: 'green' },
     },
@@ -1041,8 +1041,8 @@ export const wano: OnePieceSaga = {
         en: 'Kozuki alliance kunoichi',
       },
       log: {
-        it: 'Kin’emon la chiama come guida mentre la ciurma si traveste per muoversi nel Paese di Wano, e lei si presenta come una vera kunoichi. Da giovane era per lui come una sorella minore. Si definisce una donna matura, e a un ragazzo che non ne capisce il fascino dice che un giorno lo capirà.',
-        en: 'Kin’emon calls her in as a guide while the crew put on disguises to move about Wano, and she introduces herself as a real kunoichi. When she was young she was like a younger sister to him. She calls herself a mature woman, and tells a young man who does not see the charm of one that someday he will.',
+        it: 'Kin’emon la chiama come guida mentre la ciurma si traveste per muoversi nel Paese di Wano, e lei si presenta come una vera kunoichi. Si definisce una donna matura, e a un ragazzo che non ne capisce il fascino dice che un giorno lo capirà.',
+        en: 'Kin’emon calls her in as a guide while the crew put on disguises to move about Wano, and she introduces herself as a real kunoichi. She calls herself a mature woman, and tells a young man who does not see the charm of one that someday he will.',
       },
       status: [{ episode: 912, value: 'alive' }],
       affiliation: [
@@ -1224,8 +1224,8 @@ export const wano: OnePieceSaga = {
         en: 'Oiran of the Flower Capital',
       },
       log: {
-        it: 'Quando esce dalla casa di piacere la città intera si ferma a guardarla, e i mercanti si rovinano per una sua serata. Ha fama di essere avida e crudele, e ha già respinto uomini abbastanza potenti da farla uccidere per molto meno. Si porta dietro una bambina che le fa da paggio e che sembra l’unica a non temerla.',
-        en: 'When she leaves the pleasure house the whole city stops to watch, and merchants ruin themselves for one evening of her time. She has a name for greed and cruelty, and has already turned down men powerful enough to kill her for far less. A small girl attends her as her page, and seems to be the only person not afraid of her.',
+        it: 'Quando esce dalla casa di piacere la città intera si ferma a guardarla, e c’è chi si rovina per lei. A un uomo ha promesso di vivere insieme se avesse pagato la sua libertà, poi ha speso tutto il denaro. Quando lui e altri due provano a ucciderla per strada, vengono fermati, e lei non nasconde di averli usati. Una bambina le fa da assistente.',
+        en: 'When she leaves the pleasure house the whole city stops to watch, and there are men who ruin themselves for her. She promised one of them a life together if he paid for her freedom, then spent all the money. When he and two others try to kill her in the street, they are stopped, and she does not hide that she used them. A small girl works as her attendant.',
       },
       status: [
         { episode: 921, value: 'alive' },
@@ -1281,8 +1281,8 @@ export const wano: OnePieceSaga = {
         en: 'Boss of the Kyoshiro Family',
       },
       log: {
-        it: 'Comanda la famiglia più potente della capitale e gestisce il denaro dello shogun, che lo tiene vicino e lo porta alle proprie feste. I suoi uomini sorvegliano le case di piacere e riscuotono dove nessun altro oserebbe. Beve con i pirati dell’Imperatore come se fossero soci, e chi gli dà fastidio per strada non arriva alla fine della serata.',
-        en: 'He runs the most powerful family in the capital and handles the shogun’s money, which keeps him close to the man and welcome at his parties. His men watch over the pleasure houses and collect where nobody else would dare. He drinks with the Emperor’s pirates as though they were partners, and anyone who troubles him in the street does not see the end of the evening.',
+        it: 'Comanda la famiglia yakuza che porta il suo nome e gestisce il denaro dello shogun. I suoi uomini pretendono soldi da chi vende per strada. Quando un cuoco di soba li sconfigge, lui non si scompone, e fa chiedere ai pirati di Kaido dei sicari da mandargli contro.',
+        en: 'He runs the yakuza family that bears his name and handles the shogun’s money. His men demand payment from people who sell in the street. When a soba cook beats them, he is unmoved, and has Kaido’s pirates asked for assassins to send after him.',
       },
       status: [{ episode: 921, value: 'alive' }],
       affiliation: [
@@ -1340,8 +1340,8 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships.gyukimaru,
       role: { it: 'Ladro di spade', en: 'Sword thief' },
       log: {
-        it: 'Sta in piedi sul ponte di Oihagi con una naginata e il cappuccio calato, e lascia passare soltanto chi gli consegna la spada. Alle sue spalle si è accumulata una montagna di lame prese a samurai, banditi e viandanti. Combatte bene, parla poco e non dice a nessuno che cosa se ne faccia di tutto quel ferro.',
-        en: 'He stands on the Oihagi Bridge with a naginata and his hood down, and lets across only those who hand over their sword. Behind him a mountain of blades has piled up, taken from samurai, bandits and travellers alike. He fights well, says little, and tells nobody what he does with all that steel.',
+        it: 'Sta in piedi sul ponte di Oihagi con una naginata e il cappuccio calato, e lascia passare soltanto chi gli consegna la spada. Sulla schiena porta un gran numero di armi. Combatte bene, e tiene testa a Zoro.',
+        en: 'He stands on the Oihagi Bridge with a naginata and his hood down, and lets across only those who hand over their sword. On his back he carries a great many weapons. He fights well, and holds his own against Zoro.',
       },
       status: [{ episode: 934, value: 'alive' }],
       affiliation: [
@@ -1411,8 +1411,8 @@ export const wano: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'È rinchiuso da anni in fondo alla prigione di Udon, in una gabbia troppo piccola per lui, e i carcerieri lo tengono d’occhio più di chiunque altro. Divide il poco cibo con i detenuti più deboli e sopporta le percosse ridendo, con la testa piatta che gli è valsa il soprannome di kappa. I carcerieri sanno che è più pericoloso di quanto sembri, e nessuno gli passa vicino.',
-        en: 'He has spent years at the bottom of the Udon jail, in a cage far too small for him, watched more closely than any other prisoner. He shares what little food he gets with the weakest convicts and takes his beatings laughing, the flat head that earned him the kappa name held high. The jailers know he is more dangerous than he looks, and none of them goes near him.',
+        it: 'È incatenato in una cella della prigione di Udon. Le guardie gli danno pesce velenoso, e lui è ancora vivo. Quando una di loro attacca Rufy, appena arrivato, lui le sputa una lisca nel collo. Raizo lo ritrova lì e scopre che il suo vecchio compagno non è morto.',
+        en: 'He is chained in a cell of the Udon jail. The guards feed him poisonous fish, and he is still alive. When one of them attacks Luffy, who has only just been brought in, he spits a fish bone into the man’s neck. Raizo finds him there, and learns that his old comrade is not dead.',
       },
       status: [
         { episode: 936, value: 'imprisoned' },
@@ -1461,15 +1461,14 @@ export const wano: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 958, value: { it: 'Hachinosu', en: 'Hachinosu' } }],
     },
     'kozuki-oden': {
       chronicle: wanoChronicles['kozuki-oden'],
       relationships: wanoRelationships['kozuki-oden'],
       role: { it: 'Daimyo di Kuri', en: 'Daimyo of Kuri' },
       log: {
-        it: 'A Wano lo ricordano come un disastro: rubava, si azzuffava e metteva in imbarazzo il castello di suo padre, e la gente di Kuri lo adorava lo stesso. Prese il mare con la ciurma di Barbabianca e poi con quella del Re dei Pirati, e tornò in un paese che non era più il suo. Vent’anni fa lo giustiziarono nella capitale, e da allora Wano è chiusa.',
-        en: 'Wano remembers him as a walking disaster: he stole, he brawled and he shamed his father’s castle, and the people of Kuri loved him for it. He took to the sea with Whitebeard’s crew and then with the King of the Pirates, and came home to a country that was no longer his. Twenty years ago they executed him in the capital, and Wano has been shut ever since.',
+        it: 'A Wano lo ricordano come un disastro: rubava, si azzuffava e metteva in imbarazzo il castello di suo padre, e la gente di Kuri lo adorava lo stesso. Prese il mare con la ciurma di Barbabianca e poi con quella del Re dei Pirati, e tornò a casa. Vent’anni fa lo giustiziarono nella capitale.',
+        en: 'Wano remembers him as a walking disaster: he stole, he brawled and he shamed his father’s castle, and the people of Kuri loved him for it. He took to the sea with Whitebeard’s crew and then with the King of the Pirates, and came home. Twenty years ago they executed him in the capital.',
       },
       status: [{ episode: 960, value: 'deceased' }],
       affiliation: [
@@ -1487,8 +1486,8 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships['kozuki-toki'],
       role: { it: 'Moglie di Oden', en: 'Oden’s wife' },
       log: {
-        it: 'Una banda l’ha messa alle strette su un’isola quando Oden, in mare, sente le sue grida, viene a riva e mette tutti in fuga. Il suo frutto del diavolo manda le persone avanti nel tempo in una sola direzione: nessuno può tornare indietro. Sposa Oden, il daimyo di Kuri.',
-        en: 'A gang has cornered her on an island when Oden, out at sea, hears her scream, comes ashore and scares them off. Her devil fruit sends people forward through time in one direction only: nobody comes back. She marries Oden, the daimyo of Kuri.',
+        it: 'Una banda l’ha messa alle strette su un’isola quando Oden, in mare, sente le sue grida, viene a riva e mette tutti in fuga. Il suo frutto del diavolo manda le persone avanti nel tempo. Sposa Oden, il daimyo di Kuri.',
+        en: 'A gang has cornered her on an island when Oden, out at sea, hears her scream, comes ashore and scares them off. Her devil fruit sends people forward through time. She marries Oden, the daimyo of Kuri.',
       },
       status: [{ episode: 963, value: 'deceased' }],
       affiliation: [
@@ -2204,8 +2203,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles.guernica,
       role: { it: 'Agente del CP0', en: 'CP0 agent' },
       log: {
-        it: 'È uno dei due agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti. Quando i Cinque Anziani ordinano di eliminare subito Cappello di Paglia, sale sul tetto della cupola del teschio e si infila nel duello tra Rufy e Kaido, che non gli perdona l’interruzione. Il suo nome arriva al mondo solo dopo, da una redazione che ristampa le sue fotografie di Wano, con la notizia che del Cipher Pol non si sa più niente.',
-        en: 'He is one of the two masked CP0 agents who came to Wano to deal with the shogun and then watched the raid on Onigashima from a guest room. When the Five Elders order Straw Hat erased at once, he climbs to the roof of the Skull Dome and breaks into the duel between Luffy and Kaido, who does not forgive the interruption. His name reaches the world only afterwards, from a newsroom reprinting his photographs of Wano, with word that nothing has been heard from Cipher Pol since.',
+        it: 'È uno dei due agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti. Quando i Cinque Anziani ordinano di eliminare subito Cappello di Paglia, sale sul tetto della cupola del teschio e si infila nel duello tra Rufy e Kaido, che non gli perdona l’interruzione. Il suo nome si sente solo dopo, quando un marine riferisce a uno dei Cinque Anziani chi ha mandato la fotografia di Rufy, e che dal Cipher Pol non arriva più niente.',
+        en: 'He is one of the two masked CP0 agents who came to Wano to deal with the shogun and then watched the raid on Onigashima from a guest room. When the Five Elders order Straw Hat erased at once, he climbs to the roof of the Skull Dome and breaks into the duel between Luffy and Kaido, who does not forgive the interruption. His name is heard only afterwards, when a Marine tells one of the Five Elders who sent in the photograph of Luffy, and that Cipher Pol has gone silent.',
       },
       status: [{ episode: 1080, value: 'deceased' }],
       affiliation: [
@@ -2220,7 +2219,7 @@ export const wano: OnePieceSaga = {
         en: 'Momonosuke’s younger sister',
       },
       log: {
-        it: 'Vent’anni fa, il giorno in cui il suo signore fu giustiziato nella capitale, rimase con la madre e il fratello nel castello che i pirati dell’Imperatore avevano dato alle fiamme. I samurai che si aprirono la strada fin dentro trovarono i tre intrappolati dal fuoco, e la madre mandò via soltanto il fratello, insieme a loro. Di che fine abbia fatto la bambina rimasta indietro, nessuno di loro sa niente.',
+        it: 'Vent’anni fa, il giorno in cui suo padre fu giustiziato nella capitale, rimase con la madre e il fratello nel castello che i pirati dell’Imperatore avevano dato alle fiamme. I samurai che si aprirono la strada fin dentro trovarono i tre intrappolati dal fuoco, e la madre mandò via soltanto il fratello, insieme a loro. Di che fine abbia fatto la bambina rimasta indietro, nessuno di loro sa niente.',
         en: 'Twenty years ago, on the day her father was executed in the capital, she was left with her mother and brother in the castle the Emperor’s men had set on fire. The samurai who cut their way inside found the three of them trapped by the flames, and her mother sent only her brother away with them. What became of the little girl left behind, none of them knows.',
       },
       status: [
@@ -2331,8 +2330,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles['shimotsuki-ushimaru'],
       role: { it: 'Defunto daimyo di Ringo', en: 'Late daimyo of Ringo' },
       log: {
-        it: 'Ringo, nel nord di Wano, era governata dal clan Shimotsuki, famoso per la sua tempra, e il suo daimyo andava ovunque in compagnia di una volpe. Come le altre regioni, Ringo è stata distrutta da Kaido, e di lui ormai si parla soltanto come del defunto signore. Nella sua terra i morti vengono sepolti sotto la spada che hanno portato fin dalla nascita, e la sua volpe ha continuato a sorvegliarne le tombe anche dopo di lui.',
-        en: 'Ringo, in the north of Wano, was governed by the Shimotsuki Clan, famous for their toughness, and its daimyo went everywhere in the company of a fox. Like the other regions, Ringo was destroyed by Kaido, and he is spoken of now only as the late lord. In his land the dead are buried under the swords they carried from birth, and his fox went on guarding their graves long after he was gone.',
+        it: 'Ringo, nel nord di Wano, era governata dal clan Shimotsuki, e il suo daimyo aveva per compagna una volpe. Di lui ormai si parla soltanto come del defunto signore. Nella sua terra a segnare la tomba di un morto è la sua spada, e la volpe ha continuato a sorvegliare quelle tombe anche dopo di lui.',
+        en: 'Ringo, in the north of Wano, was governed by the Shimotsuki Clan, and its daimyo had a fox for a companion. He is spoken of now only as the late lord. In his land the sword of the dead marks the grave, and the fox went on guarding those graves long after he was gone.',
       },
       status: [{ episode: 954, value: 'deceased' }],
       affiliation: [
@@ -2462,8 +2461,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles['shimotsuki-kozaburo'],
       role: { it: 'Forgiatore leggendario', en: 'Legendary swordsmith' },
       log: {
-        it: 'Nel villaggio natale di Zoro era il vecchio seduto in riva al mare, un samurai secondo le chiacchiere del dojo, che al ragazzo diceva di tacere perché altrimenti sarebbe arrivata la Marina. Al piccolo Zoro regalò due spade da allenamento senza filo, le sole che ormai sapesse forgiare, e gli spiegò che una spada maledetta è soltanto una spada che i deboli temono. Quando morì Zoro seppe soltanto che era il nonno di Kuina; il suo nome, Shimotsuki Kozaburo, lo ricostruisce anni dopo a Onigashima.',
-        en: 'In Zoro’s home village he was the old man who sat by the sea, a samurai according to the dojo gossip, who told the boy to keep quiet or the Marines would come. He gave young Zoro two blunt practice swords, the only kind he could still forge, and told him that a cursed sword is only what the weak call a sword they fear. When he died, Zoro learned only that he was Kuina’s grandfather; his name, Shimotsuki Kozaburo, Zoro pieces together years later on Onigashima.',
+        it: 'Nel villaggio natale di Zoro era il vecchio seduto in riva al mare, un samurai secondo le chiacchiere del dojo, che al ragazzo diceva di tacere perché altrimenti sarebbe arrivata la Marina. Al piccolo Zoro regalò due spade da allenamento senza filo e gli spiegò che una spada maledetta è soltanto una spada che i deboli temono. Quando morì Zoro seppe soltanto che era il nonno di Kuina; il suo nome, Shimotsuki Kozaburo, lo ricostruisce anni dopo a Onigashima.',
+        en: 'In Zoro’s home village he was the old man who sat by the sea, a samurai according to the dojo gossip, who told the boy to keep quiet or the Marines would come. He gave young Zoro two blunt practice swords, and told him that a cursed sword is only what the weak call a sword they fear. When he died, Zoro learned only that he was Kuina’s grandfather; his name, Shimotsuki Kozaburo, Zoro pieces together years later on Onigashima.',
       },
       status: [{ episode: 1060, value: 'deceased' }],
       affiliation: [
