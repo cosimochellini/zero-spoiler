@@ -1959,8 +1959,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.maynard,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È un istruttore della Marina noto per aver messo in riga generazioni di reclute, e ha la fama di non perdere mai di vista una preda. Si mescola ai gladiatori e studia i favoriti del torneo uno per uno. Ne riferisce i nomi ai colleghi con un lumacofono, e quando un pirata lo sorprende lo mette fuori combattimento.',
-        en: 'He is a Marine instructor known for straightening out generations of recruits, with a name for never losing sight of his quarry. He mixes with the gladiators and studies the tournament favourites one by one. He reports their names to his colleagues over a transponder snail, and when a pirate catches him at it he knocks him out.',
+        it: 'Ha la fama di non perdere mai di vista una preda. Si mescola ai gladiatori e studia i favoriti del torneo uno per uno. Ne riferisce i nomi ai colleghi con un lumacofono, e quando un pirata lo sorprende lo mette fuori combattimento.',
+        en: 'He has a name for never losing sight of his quarry. He mixes with the gladiators and studies the tournament favourites one by one. He reports their names to his colleagues over a transponder snail, and when a pirate catches him at it he knocks him out.',
       },
       status: [{ episode: 634, value: 'alive' }],
       affiliation: [
