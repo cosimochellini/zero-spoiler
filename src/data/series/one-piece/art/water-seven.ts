@@ -1803,10 +1803,11 @@ export const waterSevenRedrawn: Redrawings = {
       ],
     },
     {
-      // Bubbles and a smooth sheen mark what she does to Sanji
-      // (287, ch. 403), before she names the fruit.
-      episode: 287,
-      chapter: 403,
+      // Her bubbles are first seen in chapter 407 and she names the soap in
+      // chapter 408, both in episode 293. Episode 287 (ch. 403) shows only
+      // Sanji left smooth, not what did it (#2306).
+      episode: 293,
+      chapter: 408,
       value: [
         ...plainInk(waterSevenArt.kalifa),
         {

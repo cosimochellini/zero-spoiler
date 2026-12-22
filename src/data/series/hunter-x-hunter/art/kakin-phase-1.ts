@@ -335,7 +335,7 @@ const PORTRAIT: Stroke[] = [
  * Kacho's headphones in 3/4: the band in tint, the near cup's
  * shell and depth, the far cup showing its cushion, hatched.
  */
-export const KACHO_HEADPHONES: Stroke[] = [
+const KACHO_HEADPHONES: Stroke[] = [
   { d: 'M34 120 C28 56 132 56 126 120', role: 'accent' },
   { d: 'M42 120 C38 68 122 68 118 120' },
   { d: 'M58 76 Q80 68 102 76 M56 82 Q80 74 104 82', role: 'soft' },
@@ -352,7 +352,7 @@ export const KACHO_HEADPHONES: Stroke[] = [
  * true ellipses and the water in each at its own height, the rim she plays
  * in tint with open lines where it rings, the table's top seen from above.
  */
-export const FUGETSU_HARP: Stroke[] = [
+const FUGETSU_HARP: Stroke[] = [
   {
     d: 'M6 156 L28 134 H154 L134 156 Z M6 156 V162 H134 V156 M134 162 L154 140 V134',
   },
@@ -497,7 +497,7 @@ const NASUBI_HEAD: Stroke[] = [
 ]
 
 /** The prince’s jar twice, once in the position Theta sees, chapter 385. */
-export const LAPLACE_DEVIL: Stroke[] = [
+const LAPLACE_DEVIL: Stroke[] = [
   ...moved(
     SCARLET_EYES_JAR.map((stroke) => ({ ...stroke, role: 'ambient' as const })),
     'translate(22 -22)',
@@ -965,7 +965,7 @@ const DHARMACHAKRA: Stroke[] = [
  * open lines round the two that hold an inherited ability: Benjamin Baton.
  * His stage and the ability's drawing keep it.
  */
-export const BENJAMIN_PALM: Stroke[] = [
+const BENJAMIN_PALM: Stroke[] = [
   {
     d: 'M56 112 L52 50 Q52 44 57 44 Q62 44 62 50 V72 M62 72 V34 Q62 28 67 28 Q72 28 72 34 V70 M72 70 V26 Q72 20 77 20 Q82 20 82 26 V70 M82 70 V32 Q82 26 87 26 Q92 26 92 32 V80 C100 72 110 70 114 76 Q116 82 110 86 C102 94 100 102 98 112',
   },
@@ -981,13 +981,13 @@ export const BENJAMIN_PALM: Stroke[] = [
 ]
 
 /** The drop of life falling from the tip of the cat's tail. */
-export const CAT_DROP = 'M136 60 C133 64 133 68 136 68 C139 68 139 64 136 60 Z'
+const CAT_DROP = 'M136 60 C133 64 133 68 136 68 C139 68 139 64 136 60 Z'
 
 /**
  * The huge cat of Cat's Name, its tail tip turned white and a drop falling
  * from it. Camilla's stage and the ability's drawing keep it. No face.
  */
-export const CAMILLA_CAT: Stroke[] = [
+const CAMILLA_CAT: Stroke[] = [
   {
     d: 'M42 108 C34 78 42 52 58 44 L56 18 L72 34 Q80 32 88 34 L104 18 L102 44 C118 52 126 78 118 108',
   },
@@ -1003,7 +1003,7 @@ export const CAMILLA_CAT: Stroke[] = [
  * handle on the left: the door of Fugetsu's Guardian Spirit Beast, Magical
  * Worm. Her stage and the ability's drawing keep it.
  */
-export const FUGETSU_DOOR: Stroke[] = [
+const FUGETSU_DOOR: Stroke[] = [
   { d: 'M48 108 V52 C48 26 112 26 112 52 V108' },
   { d: 'M56 108 V56 C56 36 104 36 104 56 V108', role: 'soft' },
   { d: circle(64, 80, 3) },
@@ -1016,7 +1016,7 @@ export const FUGETSU_DOOR: Stroke[] = [
  * aura on its string and open lines round it: Grimmel the Dissonance. His
  * stage and the ability's drawing keep it.
  */
-export const HALKENBURG_BOW: Stroke[] = [
+const HALKENBURG_BOW: Stroke[] = [
   { d: 'M60 12 C34 34 34 88 60 110' },
   { d: 'M60 12 L106 61 L60 110', role: 'soft' },
   { d: 'M110 61 H14 M14 61 l10 -6 M14 61 l10 6' },

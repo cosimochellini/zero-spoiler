@@ -111,7 +111,7 @@ const STORIES = [
   { owner: 'kalifa', en: 'The masks come off', episode: 244, chapter: 346 },
   { owner: 'kalifa', en: 'The thorn whip', episode: 251, chapter: 359 },
   { owner: 'kalifa', en: 'Together again', episode: 271, chapter: 385 },
-  { owner: 'kalifa', en: 'Soap bubbles', episode: 296, chapter: 431 },
+  { owner: 'kalifa', en: 'Soap bubbles', episode: 296, chapter: 412 },
   {
     owner: 'kalifa',
     en: 'The princess under guard',
