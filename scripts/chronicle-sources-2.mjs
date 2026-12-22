@@ -56,6 +56,86 @@ const SUMMIT_WAR_CREW_ON_WHITEBEARD = {
   note: 'Chapter 576 and episode 485 (Chapter_576, Episode_485): Whitebeard nearly kills Teach, the crew attacks him with pistols and blades, he dies standing (his deceased step, 485/576); Burgess, Devon, Pizarro, Laffitte and Shiryu are in Episode_485’s cast (Burgess page Qref chap=576 ep=485; Devon page Qref chap=576 ep=484 ep2=485; Pizarro page Qref chap=576 ep=485). Filed at chapter 577, a chapter late, because Devon’s and Pizarro’s records open there. Added after the independent verifier (#2131). Laffitte’s and Shiryu’s own 485/576 stories tell their side of the same attack under other titles. A shared story (#1999) filed under Jesus Burgess, Catarina Devon and Avalo Pizarro, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_577',
 }
 
+export const NAMI_TAKEN_BY_ABSALOM = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_457',
+  note: 'Chapter 457 and episode 351 (Chapter_457, Episode_351): Moria puts Luffy’s shadow in the giant, the three are found out and run, Absalom burns Usopp and Chopper and disappears with Nami before Usopp’s attack. The giant stays unnamed: his record opens at 358/472. Captured step at the same pair (#2294).',
+}
+
+export const NAMI_IN_SANJIS_ARMS = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_464',
+  note: 'Chapter 464 and episode 359 (Chapter_464, Episode_359): Sanji shields Nami from an invisible Absalom, a blow from behind makes him put her down, and he kicks Absalom into the wall. The blow is a stab in the manga and a kick on television, so the texts say neither. Sanji catches her at 358/463; the alive step waits for this pair (#2294).',
+}
+
+export const NAMI_GONE_AGAIN = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_469',
+  note: 'Chapter 469 and episode 364 (Chapter_469, Episode_364): the giant’s rampage reaches Sanji and Absalom, Absalom takes Nami back and plans to finish the wedding. The leg through the ceiling and the sleeping pills are in the chapter page only and are left out. Second captured step (#2294).',
+}
+
+export const CHOPPER_IN_THE_MIRROR = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_836',
+  note: 'Chapter 836 and episode 797 (Chapter_836, Episode_797): Brûlée turns the copies back into animals, shows Chopper and Carrot in a mirror, drops it, and they still talk to Luffy. Captured step at the same pair; at 796/835 the trees overrun him and nobody says he is held (#2294).',
+}
+
+export const CHOPPER_OUT_OF_HIS_CHAINS = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_815',
+  note: 'Chapter 849 and episodes 814–815 (Chapter_849, Episode_814, Episode_815): the frog, the pot, Chopper small again and out of his chains, the Rumble Ball, Monster Point on the crocodile, the last man blinded by Carrot. Pinned to 849 and rewritten (#2294): the length of the search, being caught on purpose and the boiling of both had no page behind them.',
+}
+
+export const BROOK_HELD_BY_BIG_MOM = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_820',
+  note: 'Chapters 851 and 853 and episodes 818–820 (Chapter_851, Chapter_853, Episode_818, Episode_820): Brook keeps getting up against Zeus and Prometheus, is captured, his clothes are searched, nothing is missing, Big Mom praises him and pets him. Replaces a story of his cut on Prometheus: the chapter pages do not show it before 854. Captured step at the same pair (#2294).',
+}
+
+export const BROOK_OUT_OF_HER_ARMS = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_855',
+  note: 'Chapter 855 and episode 823 (Chapter_855, Episode_823): the skeleton with seaweed, the three failed tries, Nami wakes him, he screams at the double, Big Mom throws Prometheus, wounded in the fight (Prometheus page Qref chap=854 ep=822), Jinbe brings them back. The rubbings in his skull are episode 824 and stay out. Alive step at the same pair (#2294).',
+}
+
+export const DRESSROSA_PH_CAGE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_599',
+  note: 'Shared by Caesar Clown, Monet, Vergo and the six in the cage (#2294), so it links none of them. Chapter 673 and episode 599: Caesar lures the children back with a bag of candy; Luffy, Robin, Franky, Law, Smoker and Tashigi caged in chains (Law’s turn out to be ordinary ones at 603/677, so no metal is named); Vergo the vice admiral heading G-5; Smoker shouting about the Marines shut outside and Vergo not caring; Vergo telling Smoker and Tashigi they will die there; Law explaining that Vergo, like him, served the broker Joker, whose real name is Donquixote Doflamingo. Left out: the hamburger (chapter only), Yarisugi and the parents on the G-5 island, Vergo being a pirate from the start (episode only). https://onepiece.fandom.com/wiki/Chapter_673 The last line ties Joker to Monet and Caesar too: Vergo says their boss sent Monet to watch Caesar (chapter 672, episode 598), and Caesar works for the broker Joker; this pair holds Caesar’s “Doflamingo’s employee” step and Monet’s agent step.',
+}
+
+export const PUNK_HAZARD_OFF_THE_SUNNY = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_656',
+  note: 'Chapter 656 and episode 580 (Chapter_656, Episode_580): the gas, Sanji reaching for the Den Den Mushi, the hazmat suits marked PH, the master, Brook left behind. Captured step at the same pair for all four (#2294).',
+}
+
+export const PUNK_HAZARD_OUT_OF_THE_CELL = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_657',
+  note: 'Chapter 657 and episodes 581–582 (Chapter_657, Episode_581, Episode_582): the head in pieces, the Radical Beam, the samurai of Wano, the room of giant children. The head is not named: Kin’emon opens at 598/672. In the episode it refuses at first, so the text only says it comes along. Alive step at the same pair (#2294).',
+}
+
+export const PUNK_HAZARD_TAKEN_IN_FRANKYS_BODY = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_666',
+  note: 'Chapter 666 and episode 592 (Chapter_666, Episode_592): the brothers shoot Brownbeard, vanish from Luffy’s kick, and have Nami, whose body they must bring back alive for the laser. Captured step at the same pair (#2294).',
+}
+
+export const PUNK_HAZARD_LAW_IN_THE_WAY = {
+  source: 'https://onepiece.fandom.com/wiki/Chapter_667',
+  note: 'Chapter 667 and episode 593 (Chapter_667, Episode_593): the cold and the clothes, Franky knocked out, Scotch running off with Nami, Law cutting him in two and using Counter Shock, the alliance proposed. Luffy biting her chains is in the chapter page only. Alive step at the same pair (#2294).',
+}
+
+export const PUNK_HAZARD_OUT_OF_THE_CAGE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_603',
+  note: 'Chapter 677 and episode 603 (Chapter_677, Episode_603): the burning ship, the ordinary chains, the bodies given back, the condition put to Smoker. How Luffy gets out differs and is left out. Alive step at the same pair for all six (#2294).',
+}
+
+export const DRESSROSA_THE_ASSASSIN = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_640',
+  note: 'Shared by Viola and Sanji (#1999). Viola’s threshold entry. Chapter 712 and episode 640 (Viola page n:c712; Episode_640 Short and Long Summary): Sanji beaten and cuffed, Violet as an assassin of the family who knew who he was, the mind reading, the alliance, the fantasies, the scream, “I never doubt a woman’s tears”, Violet touched. Her name in both media here is Violet; Viola, Riku’s daughter, is told at 660/728, so this story says Violet.',
+}
+
+export const DRESSROSA_VIOLETS_MEMORIES = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_641',
+  note: 'Chapter 712 and episode 641 (Chapter_712, Episode_641): the men decide to kill Sanji, Violet defeats them, thanks him, she speaks of the trap and shows him her memories. What the memories show is episode 642 and stays out, and so does his invitation aboard: only the episode page has it. Alive step at the same pair (#2294).',
+}
+
+export const BROOK_RUBBINGS = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_824',
+  note: 'Chapter 855 and episode 824 (Chapter_855, Episode_824): back among the others, Brook takes the rubbings out of his skull. Moved from 827; the capture is told at 820/853 (#2294).',
+}
+
 export const CHRONICLE_SOURCES_2 = {
   'jesus-burgess': {
     '151:234': {

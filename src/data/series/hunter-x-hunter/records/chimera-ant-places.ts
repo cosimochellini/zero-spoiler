@@ -41,7 +41,7 @@ export const CHIMERA_ANT_PLACE_RECORDS: HunterEntity[] = [
       it: 'Un paese dove il gruppo di Kaito svolge una ricerca biologica per conto del governo.',
       en: 'A country where Kite’s team carries out a biological survey for its government.',
     },
-    visual: { art: 'kakin-empire', tint: 'ocher' },
+    visual: { art: 'kakin-empire', tint: 'orange' },
   },
   // Named in chapter 102 / episode 24 but first visited in chapter 224 /
   // episode 96, when the Phantom Troupe returns to it.
@@ -69,7 +69,7 @@ export const CHIMERA_ANT_PLACE_RECORDS: HunterEntity[] = [
       it: 'La capitale del Golt Orientale.',
       en: 'The capital of East Gorteau.',
     },
-    visual: { art: 'peijin', tint: 'ocher' },
+    visual: { art: 'peijin', tint: 'yellow' },
   },
   {
     id: 'mandai-city',
@@ -93,7 +93,7 @@ export const CHIMERA_ANT_PLACE_RECORDS: HunterEntity[] = [
       it: 'Una città del Golt Orientale dove Killua cerca di avvertire gli abitanti.',
       en: 'A city in East Gorteau where Killua tries to warn the residents.',
     },
-    visual: { art: 'luonton-city', tint: 'ocher' },
+    visual: { art: 'luonton-city', tint: 'vermilion' },
   },
   // The caption of chapter 188 and the narrator of episode 78 tell how the
   // worker ants build it; the cave of chapter 187 / episode 77 is not yet it.
@@ -107,7 +107,7 @@ export const CHIMERA_ANT_PLACE_RECORDS: HunterEntity[] = [
       it: 'Il nido che le formiche operaie costruiscono per la loro regina, che ci resta fino alla morte.',
       en: 'The nest the worker ants build for their Queen, who stays in it until her death.',
     },
-    visual: { art: 'chimera-ant-nest', tint: 'ocher' },
+    visual: { art: 'chimera-ant-nest', tint: 'violet' },
   },
   // Kite works out what the caves hold in chapter 192; Killua calls it a
   // drug factory in episode 82, the episode that reaches it.
@@ -121,7 +121,7 @@ export const CHIMERA_ANT_PLACE_RECORDS: HunterEntity[] = [
       it: 'Una fabbrica di droga ricavata nelle grotte di una parete di roccia, in NGL.',
       en: 'A drug factory in the caves of a rock face in NGL.',
     },
-    visual: { art: 'd2-manufacturing-plant', tint: 'violet' },
+    visual: { art: 'd2-manufacturing-plant', tint: 'ice' },
   },
   // Killua checks the country's map during the news in chapter 218. Episode
   // 79 says the name in narration only.
@@ -271,7 +271,10 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
     form: 'city',
     region: 'islands',
     arc: 'chimera-ant-arc',
-    landmark: { it: 'La bacheca della città', en: 'The message board in town' },
+    landmark: {
+      it: 'I due campanili sopra i tetti',
+      en: 'The twin spires above the rooftops',
+    },
     log: {
       it: 'Killua porta qui Gon dopo che Netero gli ha detto che due assassini li aspettano in questa città. Un messaggio su una bacheca della città sfida i ragazzi, e lì Pahm si presenta a loro. Gon e Killua si allenano qui e dividono un appartamento con Pahm.',
       en: 'Killua brings Gon here after Netero tells him that two assassins are waiting for them in this city. A message on a board in town challenges the boys, and Palm introduces herself to them there. Gon and Killua train here and share an apartment with Palm.',
@@ -283,8 +286,8 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
     region: 'islands',
     arc: 'chimera-ant-arc',
     landmark: {
-      it: 'Le auto della polizia che corrono in periferia',
-      en: 'The police cars racing through the suburbs',
+      it: 'I ponti di pietra sul fiume',
+      en: 'The stone bridges over the river',
     },
     log: {
       it: 'Jeedo uccide qui sette persone. Quando la polizia apre il fuoco, schiva i proiettili e strappa le dita agli agenti. Fugge sui monti Miera dicendo di mandare qualcuno più veloce il giorno dopo, e il governo chiede all’Associazione Hunter di catturarlo.',
@@ -345,7 +348,7 @@ export const CHIMERA_ANT_PLACES: Record<
     form: 'city',
     region: 'mainland',
     arc: 'chimera-ant-arc',
-    landmark: { it: 'La città', en: 'The city' },
+    landmark: { it: 'I cumuli di rifiuti', en: 'The heaps of refuse' },
     log: {
       it: 'Una città che non compare nei registri ufficiali.',
       en: 'A city outside official records.',
@@ -356,7 +359,10 @@ export const CHIMERA_ANT_PLACES: Record<
     form: 'city',
     region: 'islands',
     arc: 'chimera-ant-arc',
-    landmark: { it: 'La città', en: 'The city' },
+    landmark: {
+      it: 'Il grande viale della capitale',
+      en: 'The capital’s great avenue',
+    },
     log: {
       it: 'La capitale del Golt Orientale.',
       en: 'The capital of East Gorteau.',
@@ -367,7 +373,10 @@ export const CHIMERA_ANT_PLACES: Record<
     form: 'city',
     region: 'islands',
     arc: 'chimera-ant-arc',
-    landmark: { it: 'La città', en: 'The city' },
+    landmark: {
+      it: 'Le torri sottili della città',
+      en: 'The city’s thin towers',
+    },
     log: {
       it: 'Una città scelta come punto di ritrovo.',
       en: 'A city chosen as a rendezvous.',

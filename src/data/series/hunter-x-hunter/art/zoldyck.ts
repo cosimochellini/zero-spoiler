@@ -289,50 +289,93 @@ export const ZOLDYCK_DRAWINGS = {
   // side hatched: he follows his mother to the gate in episode 24 / chapter
   // 42. No fan, no paper.
   'kalluto': [...KALLUTO_FURISODE, shadow(72, 186, 46)],
-  // The tour bus that takes the three from town towards Kukuroo Mountain,
-  // its summit over the roof and the windscreen in tint: the arrival in
-  // Padokea in episode 22 / chapter 39. No route board, no company name.
-  // A bus, not a train: episode 22 and chapter 39 both have the bus tour,
-  // the train is in the chapter alone.
+  // The sightseeing bus that takes the boys to the estate, in 3/4, its
+  // windscreen in tint, on the road under Kukuroo Mountain and its clouds:
+  // episode 22 / chapter 39. No lettering on the bus.
   'republic-of-padokea': [
-    { d: 'M64 81.6 L90 46 L100 51 L110 44 L160 98', role: 'soft' },
-    { d: 'M24 90 L50 80 V142 L24 138 Z' },
-    { d: 'M50 80 L138 90 V136 L50 142' },
-    { d: 'M28 94 L46 87 V110 L28 114 Z', role: 'accent' },
-    { d: 'M24 130 L50 134 M50 128 L138 124', role: 'soft' },
     {
-      d: 'M58 88.9 L73 90.6 V112.6 L58 110.9 Z M77 91.1 L92 92.8 V114.8 L77 113.1 Z M96 93.2 L111 94.9 V116.9 L96 115.2 Z M115 95.4 L130 97.1 V119.1 L115 117.4 Z',
+      d: 'M39.6 86.5 C49.7 78 58 67.7 65 57.5 M70.4 49.2 C74.7 42.4 78.5 35.8 82 30 L90 34 L100 30 C112 52 128 80 160 96',
     },
+    { d: 'M104 44 l-6 8 M110 56 l-7 9 M118 68 l-8 10', role: 'ambient' },
     {
-      d: 'M58.5 140.8 A9.5 9.5 0 0 0 77.5 140.8 M111.5 137.6 A9 9 0 0 0 128.5 137.6',
-    },
-    { d: `${circle(68, 143, 3)} ${circle(120, 142, 2.6)}`, role: 'soft' },
-    { d: 'M27 120 L33 117.6 M27 127 L35 123.8', role: 'ambient' },
-    { d: 'M6 150 H154', role: 'ambient' },
-    shadow(84, 151, 58),
-  ],
-  // The Testing Gate in 3/4, set in the stone wall round the estate: its
-  // tall double doors in tint, the smaller doors nested inside them marked
-  // without their numbers, the jamb showing its depth and the dormant
-  // summit behind. Zebro opens it and the three train to push it in
-  // episode 22 / chapter 39 onwards.
-  'kukuroo-mountain': [
-    { d: 'M8 69 L40 22 L54 16 L66 20 L80 14 L150 77', role: 'soft' },
-    { d: 'M4 70 L44 64 M4 156 L44 154 M104 70 L156 78 M104 148 L156 144' },
-    { d: 'M44 54 L50 50 V152 L44 156 Z', role: 'soft' },
-    { d: 'M50 50 L104 58 V148 L50 152 Z', role: 'accent' },
-    { d: 'M77 54 V150' },
-    {
-      d: 'M73.1 150.3 V136.4 L80.9 136.1 V149.7 M69.3 150.6 V122.7 L84.7 122.5 V149.4 M65.4 150.9 V108.6 L88.6 109.1 V149.1 M61.6 151.1 V94.3 L92.4 96 V148.9 M57.7 151.4 V79.8 L96.3 83.1 V148.6 M53.9 151.7 V65 L100.1 70.4 V148.3',
+      d: 'M48 58 C41.7 58 42.6 49.9 50.7 50.8 C51.6 41.8 65.1 40.9 66.9 49.9 C73.2 46.3 77.7 51.7 75.9 53.5 C80.4 53.5 80.4 58 76.8 58 Z',
       role: 'soft',
     },
     {
-      d: 'M114 84 l6 -4 M126 90 l6 -4 M138 96 l6 -4 M114 116 l6 -4 M126 120 l6 -4 M138 124 l6 -4',
+      d: 'M112 46 C106.1 46 106.9 38.4 114.6 39.2 C115.4 30.7 128.2 29.9 129.9 38.4 C135.8 35 140.1 40.1 138.4 41.8 C142.6 41.8 142.6 46 139.2 46 Z',
+      role: 'soft',
+    },
+    {
+      d: 'M-4 98 C-7.7 92.4 4.3 84.4 8 90 C8 84.4 20 84.4 20 90 C20.6 89.2 21.3 88.7 22.2 88.5',
       role: 'ambient',
     },
-    { d: 'M14 96 l8 -2 M12 120 l10 -2', role: 'ambient' },
-    { d: 'M2 158 H158', role: 'ambient' },
-    shadow(78, 166, 48),
+    {
+      d: 'M20 144 L20 94 Q20 86 28 86 L46 86 Q52 86 52 94 L52 150 L22 146 Q20 146 20 144 M48 86 L142 95 Q148 96 148 103 L148 138 L132.5 139.9 M119.6 141.5 L79.5 146.6 M64.6 148.4 L52 150',
+    },
+    { d: 'M52 122 L148 116 M52 128 L148 121', role: 'soft' },
+    { d: 'M25 94 H46 V118 H25 Z', role: 'accent' },
+    {
+      d: 'M60 96 L76 97.5 V114 L60 115 Z M82 98 L98 99.5 V113 L82 114 Z M104 100 L119 101.5 V111.5 L104 112.5 Z M125 102 L140 103.5 V110 L125 111 Z',
+    },
+    { d: 'M25 128 H30 M41 128 H46 M27 137 H45', role: 'soft' },
+    {
+      d: 'M64 147 C64 142 67.6 138 72 138 C76.4 138 80 142 80 147 C80 152 76.4 156 72 156 C67.6 156 64 152 64 147 Z',
+    },
+    {
+      d: 'M69.5 147 C69.5 145.3 70.6 144 72 144 C73.4 144 74.5 145.3 74.5 147 C74.5 148.7 73.4 150 72 150 C70.6 150 69.5 148.7 69.5 147 Z',
+      role: 'soft',
+    },
+    {
+      d: 'M119 140 C119 135.6 122.1 132 126 132 C129.9 132 133 135.6 133 140 C133 144.4 129.9 148 126 148 C122.1 148 119 144.4 119 140 Z',
+    },
+    {
+      d: 'M123.8 140 C123.8 138.5 124.8 137.3 126 137.3 C127.2 137.3 128.2 138.5 128.2 140 C128.2 141.5 127.2 142.7 126 142.7 C124.8 142.7 123.8 141.5 123.8 140 Z',
+      role: 'soft',
+    },
+    { d: 'M-2 156 H18 M88 156 H162', role: 'ambient' },
+    shadow(80, 164, 62),
+  ],
+  // The Testing Gate in the wall round the estate, its outer doors in tint and
+  // the smaller ones nested inside them, with the volcano and its clouds
+  // behind: episode 22 / chapter 39.
+  'kukuroo-mountain': [
+    {
+      d: 'M21.6 78.5 C30.2 69.9 37.4 59.6 43.9 49.5 M48.4 42.4 C53.1 34.8 57.6 27.7 62 22 L72 27 L84 23 L98 26 C100.3 29 102.7 32.3 105.2 35.8 M109.1 41.5 C117.7 53.9 127.4 67.9 139.2 78.5',
+    },
+    {
+      d: 'M102 38 L96 47 M109 50 L102 60 M117 62 L113.4 66.5',
+      role: 'ambient',
+    },
+    { d: 'M70 32 L64 50 M82 30 L82 46', role: 'soft' },
+    {
+      d: 'M18 50 C11 50 12 41 21 42 C22 32 37 31 39 41 C46 37 51 43 49 45 C54 45 54 50 50 50 Z',
+      role: 'soft',
+    },
+    {
+      d: 'M108 42 C101 42 102 33 111 34 C112 24 127 23 129 33 C136 29 141 35 139 37 C144 37 144 42 140 42 Z',
+      role: 'soft',
+    },
+    { d: 'M-4 80 L42.5 76.3 M117.5 76.3 L164 80' },
+    {
+      d: 'M4 94 L20 94 M26 104 L42 104 M2 114 L16 114 M22 124 L38 124 M120 94 L136 94 M140 104 L156 104 M122 114 L138 114 M142 124 L158 124 M124 134 L126.4 134',
+      role: 'ambient',
+    },
+    { d: 'M46 150 V70 H114 V150 M40 70 V62 H120 V70 Z' },
+    { d: 'M54 70 V150 M106 70 V150', role: 'soft' },
+    { d: 'M58 150 V78 H102 V150 M80 78 V150', role: 'accent' },
+    {
+      d: 'M63 150 V88 H97 V150 M68 150 V100 H92 V150 M72.5 150 V113 H87.5 V150',
+      role: 'soft',
+    },
+    {
+      d: 'M35 140 C38.9 142.1 33.9 151.3 30 149.2 C31.6 154.3 19.6 158.1 18 153 C16.4 158.1 4.4 154.3 6 149.2 C2.1 151.3 -2.9 142.1 1 140 C-2.9 137.9 2.1 128.7 6 130.8 C4.4 125.7 16.4 121.9 18 127 C19.6 121.9 31.6 125.7 30 130.8 C33.9 128.7 38.9 137.9 35 140',
+    },
+    {
+      d: 'M157.7 145.1 C160.6 149.1 151.3 156 148.4 152 C148.4 157.5 135.4 157.5 135.4 152 C132.4 155.9 123.2 148.8 126.2 144.9 C121.9 144.9 122 134.9 126.3 134.9 C123.4 130.9 132.7 124 135.6 128 C135.6 122.5 148.6 122.5 148.6 128 C151.6 124.1 160.8 131.2 157.8 135.1 C162.1 135.1 162 145.1 157.7 145.1',
+    },
+    { d: 'M16 153 V160 M21 153 V160 M140 153 V160 M145 153 V160' },
+    { d: 'M34 150 H126', role: 'ambient' },
+    shadow(80, 166, 60),
   ],
 } satisfies Drawings
 

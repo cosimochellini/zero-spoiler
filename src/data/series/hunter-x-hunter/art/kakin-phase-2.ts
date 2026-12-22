@@ -5,7 +5,7 @@ import {
   softened,
   type Stroke,
 } from '~/data/art/stroke'
-import { circle, ellipse, SEA, shadow } from '~/lib/svg/primitives'
+import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
 /**
  * A head and shoulders from behind tipped onto the floor, head to the
@@ -189,35 +189,6 @@ const MYUHAN_ROLL: Stroke[] = [
 ]
 
 /**
- * The Black Whale 1 in 3/4 from the bow: the hull and its deck, the five
- * tiers stepped up the ship with a row of windows each, the dome on top in
- * tint, on the water.
- */
-const BLACK_WHALE: Stroke[] = [
-  { d: 'M4 120 L28 130 H150 L134 114 H16 Z' },
-  { d: 'M4 120 C8 138 16 148 32 152 H144 L150 130' },
-  {
-    d: 'M40 126 H132 V115 H40 Z M40 126 l-12 -12 v-11 l12 12 M45 112 H119 V101 H45 Z M45 112 l-7.8 -7.8 v-11 l7.8 7.8 M51 99 H107 V88 H51 Z M51 99 l-5 -5 v-11 l5 5 M58 87 H96 V76 H58 Z M58 87 l-3.3 -3.3 v-11 l3.3 3.3 M65 75 H85 V64 H65 Z M65 75 l-2.1 -2.1 v-11 l2.1 2.1',
-  },
-  {
-    d: 'M28 103 H120 L132 115 M37 93 H111 L119 101 M46 83 H102 L107 88 M55 73 H93 L96 76 M62.9 61.9 H82.9 L85 64',
-    role: 'soft',
-  },
-  { d: 'M64 64 C64 44 86 44 86 64', role: 'accent' },
-  { d: 'M64 64 C68 67 82 67 86 64 M75 46 V66', role: 'soft' },
-  {
-    d: 'M44 120.5 H128 M49 106.5 H115 M55 93.5 H103 M62 81.5 H92 M69 69.5 H81',
-    role: 'soft',
-    dashed: true,
-  },
-  {
-    d: 'M40 150 l8 -14 M60 150 l8 -14 M80 150 l8 -14 M100 150 l8 -14 M120 150 l8 -14',
-    role: 'ambient',
-  },
-  ...SEA,
-]
-
-/**
  * Sayird's medium-length fair hair from behind and a little to his left,
  * its outline in tint, parted on the near side and falling over his ears
  * to the collar of his black suit, where the ends turn out. The turn of the
@@ -280,11 +251,46 @@ const COMBO_MASTER: Stroke[] = [
 ]
 
 export const KAKIN_PHASE_2_DRAWINGS = {
-  // The Black Whale 1 in 3/4 from the bow, on the water: the hull, the
-  // five tiers its habitable areas are split into stepped up the ship with
-  // their rows of windows, and the top dome in tint. Kakin presents it in
-  // chapter 342.
-  'black-whale': BLACK_WHALE,
+  // The Black Whale 1 at sea among small boats, as Kakin presents it in
+  // chapter 342: a black hull shaped like a whale, hatched, its toothed bow in
+  // tint, the decks in the opening on its back and a fin in the water. The
+  // whale's eye is left out.
+  'black-whale': [
+    { d: 'M-4 46 H164', role: 'ambient' },
+    {
+      d: 'M4 45 C-1.9 45 -1.1 37.4 6.6 38.2 C7.4 29.7 20.2 28.9 21.8 37.4 C27.8 34 32.1 39.1 30.4 40.8 C34.6 40.8 34.6 45 31.2 45 Z M122 45 C116.1 45 116.9 37.4 124.6 38.2 C125.4 29.7 138.2 28.9 139.9 37.4 C145.8 34 150.1 39.1 148.4 40.8 C152.6 40.8 152.6 45 149.2 45 Z',
+      role: 'soft',
+    },
+    { d: 'M80 64 V50 H88 V42 H96 V64 M96 52 H106 V66 M92 42 V32' },
+    {
+      d: 'M4 138 C0 116 6 96 24 82 C44 66 78 60 106 68 C132 76 150 98 157 126 C158 134 156 138 152 142 H10 C6 142 5 140 4 138 Z',
+    },
+    { d: 'M56 76 C66 67 106 68 116 79 C106 88 66 86 56 76 Z' },
+    {
+      d: 'M68 78 V71 H76 V80 M82 81 V70 H92 V82 M98 81 V73 H106 V80',
+      role: 'soft',
+    },
+    {
+      d: 'M3 122 C7 109 14 105 22 107 C36 111 48 122 66 126 C64 134 60 138 54 142 M3 128 C20 124 40 128 63 134 M14 107 V141 M23 107.5 V141 M32 111 V141 M41 116 V141 M50 121 V141',
+      role: 'accent',
+    },
+    {
+      d: 'M30 100 l16 -15 M38 104 l22 -20 M46 110 l24 -22 M56 114 l26 -24 M66 118 l30 -28 M76 122 l34 -32 M84 128 l38 -35 M92 134 l38 -35 M104 137 l32 -30 M118 138 l24 -23 M132 138 l15 -14',
+      role: 'ambient',
+    },
+    { d: 'M108 144 L122 156 H138 L130 144' },
+    {
+      d: 'M-2 150 Q8 145 18 150 Q28 155 38 150 Q48 145 58 150 Q68 155 78 150 Q88 145 98 150 M142 150 Q152 145 162 150',
+      role: 'ambient',
+    },
+    { d: 'M20 170 H34 L31 175 H23 Z M27 170 V162 L32 168', role: 'soft' },
+    { d: 'M112 176 H126 L123 181 H115 Z M119 176 V168 L124 174', role: 'soft' },
+    { d: 'M66 184 H80 L77 189 H69 Z M73 184 V176 L78 182', role: 'soft' },
+    {
+      d: 'M-4 164 Q4 160 12 164 M42 168 Q52 163 62 168 M134 166 Q144 161 156 166 M86 174 Q94 170 102 174 M34 186 Q42 182 50 186',
+      role: 'ambient',
+    },
+  ],
 
   // Tokarine's dark bob from behind and a little to her left, the top dyed
   // lighter in tint, the two locks pointing out to the sides and the earring

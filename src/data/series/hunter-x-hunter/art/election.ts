@@ -4,7 +4,7 @@ import {
   type Redrawings,
   type Stroke,
 } from '~/data/art/stroke'
-import { circle, ellipse, house, shadow } from '~/lib/svg/primitives'
+import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
 import { ZOLDYCK_DRAWINGS } from './zoldyck'
 
@@ -651,82 +651,139 @@ export const ELECTION_DRAWINGS = {
     { ...BANKNOTE, transform: 'translate(92 166) rotate(-10)' },
   ],
 
-  // An airship over the airport's terminal, its envelope in tint: Amane
-  // and Canary book the airships here, and Killua leaves in one with his
+  // The airfield from outside its fence: an airship leaving, its envelope in
+  // tint, another behind it, a tall block, the terminal and a hangar:
+  // Amane and Canary book the airships here, and Killua leaves in one with his
   // sister, episode 142.
   'parasta-airport': [
-    { d: ellipse(80, 66, 50, 16), role: 'accent' },
-    { d: AIRSHIP_FIN, transform: 'translate(0 66)' },
-    { d: 'M30 66 Q80 58 130 66', role: 'soft' },
-    { d: 'M66 82 H94 L90 90 H70 Z', role: 'soft' },
     {
-      d: 'M20 150 V120 H140 V150 M32 130 H48 M58 130 H74 M86 130 H102 M112 130 H128 M72 150 V136 H88 V150',
-      role: 'soft',
-    },
-    { d: 'M16 120 L24 112 H136 L144 120', role: 'soft' },
-    {
-      d: 'M50 78 l6 -4 M64 80 l6 -4 M96 80 l6 -4 M110 78 l6 -4',
+      d: 'M-2 92 H36 M68 92 H96 M150 92 H162 M-4 178 H164 M-2 132 H98 M136 132 H162',
       role: 'ambient',
     },
-    { d: 'M4 150 H156', role: 'ambient', dashed: true },
+    {
+      d: 'M89.9 20.4 L113 7.3 L109.7 28.7 L113 51.8 L90.4 38.9 M42.5 47.9 L47 58.4 L68.4 58.4 L73.3 45.4',
+    },
+    {
+      d: 'M14 32 C20.6 8.9 73.4 5.6 106.4 28.7 C76.7 55.1 23.9 55.1 14 32 Z',
+      role: 'accent',
+    },
+    { d: 'M14 32 Q60.2 23.8 106.4 28.7', role: 'soft' },
+    { d: 'M138.5 72.8 L149 66.8 L147.5 76.5 L149 87 L138.5 81' },
+    {
+      d: 'M116.8 84.9 L119 90 L128.8 90 L131 84 M-4 104 H92 V128 M-4 98 H96 V104',
+    },
+    { d: 'M104 78 C107 67.5 131 66 146 76.5 C132.5 88.5 108.5 88.5 104 78 Z' },
+    { d: 'M104 78 Q125 74.2 146 76.5 M41 84 H57 M41 90 H57', role: 'soft' },
+    { d: 'M36 98 V78 H62 V98 M36 78 L42 74 H68 V98 M62 78 L68 74' },
+    {
+      d: 'M4 112 H16 M22 112 H34 M40 112 H52 M58 112 H70 M76 112 H86 M4 120 H16 M22 120 H34 M40 120 H52 M58 120 H70',
+      role: 'soft',
+    },
+    {
+      d: 'M98 132 V116.8 C98 94 136 94 136 116.8 V132 Z M117 99.7 L139 92 C152.3 93.9 158 101.5 158 109.1 V124.3 L136 132',
+    },
+    { d: 'M104.8 132 V116 H129.2 V132 M117 116 V132', role: 'soft' },
+    { d: 'M20 146 H70 L58 158 H4 Z M92 144 H146 L154 156 H90 Z', role: 'soft' },
+    {
+      d: 'M-4 170 H164 M8 162 V182 M36 162 V182 M64 162 V182 M92 162 V182 M120 162 V182 M148 162 V182',
+    },
   ],
 
-  // The city hospital with the cross on its front in tint, towers behind
-  // it, and the private room planned for Gon in its car park (chapter 325): the
-  // place's own landmark, the hospital and its car park, where Gon lies
-  // while his friends look for help, episode 142.
+  // The city's high-rises round the headquarters of the Hunter Association,
+  // the crossed emblem on its front in tint: the election is held here,
+  // episode 142 / chapter 328.
   'swardani-city': [
-    { d: 'M40 150 V66 H120 V150' },
     {
-      d: 'M76 48 H84 V56 H92 V64 H84 V72 H76 V64 H68 V56 H76 Z',
-      role: 'accent',
+      d: 'M36 109.4 L36 58 L56 58 L56 106.3 M34 150 L34 110 L58 110 L58 128.5 M105.5 66 L124 66 L124 112.3 M10 119.5 L10 84 L30 84 L30 150',
     },
     {
-      d: 'M50 80 H62 M70 80 H90 M98 80 H110 M50 98 H62 M70 98 H90 M98 98 H110 M50 116 H62 M98 116 H110 M72 150 V124 H88 V150',
-      role: 'soft',
-    },
-    { d: 'M12 150 V40 H32 V150 M128 150 V30 H150 V150', role: 'soft' },
-    { d: 'M18 60 h8 M18 80 h8 M134 50 h10 M134 72 h10', role: 'ambient' },
-    {
-      d: 'M104 172 V158 H140 V172 Z M104 158 L110 152 H146 L140 158',
+      d: 'M36 58 L42 54.4 L62 54.4 L62 106.3 M56 58 L62 54.4 M142 124 L147 121 H163 V147 L158 150 M158 124 L163 121',
       role: 'soft',
     },
     {
-      d: 'M16 176 L24 160 M36 176 L44 160 M56 176 L64 160 M76 176 L84 160',
+      d: 'M42 66 L42 106.3 M48 66 L48 106.3 M147 132 v10 M153 132 v10 M100 116 L107 111.8 H131 V145.8 L124 150 M124 116 L131 111.8',
+      role: 'soft',
+    },
+    {
+      d: 'M105.5 65.1 L110 62.4 L130 62.4 L130 87.4 M128.5 147.3 L124 150 M124 66 L130 62.4 M39 118 h14 M39 128 h14 M39 138 h14 M105 124 h14 M105 134 h14 M105 144 h14',
+      role: 'soft',
+    },
+    {
+      d: 'M108 74 L120 74 M108 84 L120 84 M108 94 L120 94 M108 104 L120 104 M69 80 L69 128.5 M76 80 L76 128.5 M84 80 L84 128.5 M91 80 L91 128.5',
+      role: 'soft',
+    },
+    {
+      d: 'M62 106.3 L62 40 L98 40 L98 128.5 M66 40 L66 22 L94 22 L94 40 M80 22 L80 2',
+    },
+    {
+      d: 'M98 40 L106 35 L106 113 M94 22 L101 18 L101 37 M66 22 L73 18 L101 18 M10 84 L16 80.4 L36 80.4 L36 109.4 M34.5 147.3 L30 150 M30 84 L36 80.4',
+      role: 'soft',
+    },
+    { d: 'M70 48 H90 V72 H70 Z M73 51 L87 69 M87 51 L73 69', role: 'accent' },
+    {
+      d: 'M100 52 L104 48 M100 65 L104 61 M100 78 L104 74 M100 91 L104 87 M100 104 L104 100 M101 116 L104 113',
       role: 'ambient',
     },
     {
-      d: 'M112 66 l6 -4 M112 90 l6 -4 M112 114 l6 -4 M112 138 l6 -4',
-      role: 'ambient',
+      d: 'M14 92 L26 92 M14 102 L26 102 M14 112 L26 112 M18.5 122 L26 122 M18.5 132 L26 132',
+      role: 'soft',
     },
-    { d: 'M4 150 H156', role: 'ambient', dashed: true },
+    {
+      d: 'M128 150 L128 147 M128 112.3 L128 88 L146 88 L146 122.2 M56 150 V130 H102 V150 M52 130 H106 M74 150 V138 H86 V150',
+    },
+    {
+      d: 'M128 88 L134 84.4 L152 84.4 L152 121.5 M146 88 L152 84.4 M34 110 L41 105.8 L65 105.8 L65 128.5 M58 110 L65 105.8',
+      role: 'soft',
+    },
+    {
+      d: 'M134 96 V140 M140 96 V140 M3 130 v12 M9 130 v12 M-2 122 L3 119 H19 V147 L14 150 M14 122 L19 119',
+      role: 'soft',
+    },
+    {
+      d: 'M100 128.5 L100 116 L124 116 L124 150 M-2 150 V122 H14 V150 M142 150 V124 H158 V150',
+    },
+    { d: 'M-2 150 H162', role: 'ambient' },
+    shadow(80, 159, 68),
   ],
 
-  // The World Tree rising out of the town, its trunk climbing past the
-  // clouds and its branches in tint near the top: Ging waits for Gon at
-  // the top of it, episode 147 / chapter 337.
+  // The tree over the town at its foot: a trunk that flares wide among the
+  // roofs and rises past the clouds, its crowns in tiers, in tint: episode 147
+  // / chapter 337.
   'world-tree': [
-    { d: 'M62 150 C68 120 70 70 72 -4 M98 150 C92 120 90 70 88 -4' },
     {
-      d: 'M62 150 C56 154 46 156 38 158 M98 150 C104 154 114 156 122 158 M74 150 L72 160 M86 150 L88 160',
+      d: 'M75.2 25.8 C74.9 29.4 74.6 33 74.2 36.6 M72.8 48.8 C72.3 53.4 71.7 57.8 71 62.2 M68.8 75.7 C66.7 87.7 64.4 98.6 62 108 C58 125.2 51.4 138 42.2 147.6 M34.5 154.5 C33.2 155.5 31.9 156.4 30.5 157.3 M124.5 153.7 C111.7 143.6 102.9 129.1 98 108 C95.3 97.1 92.5 84.1 90.2 69.8 M88.1 56.3 C87.5 51.8 86.9 47.2 86.4 42.5 M85.2 30.8 C85.1 29.1 84.9 27.5 84.8 25.8',
+    },
+    {
+      d: 'M82 44 Q84.7 43.5 87.2 42.8 M77 52 Q70 50.7 63.3 48.6 M86 70 Q88.4 70 90.6 69.8 M95.7 69.1 Q96.7 68.8 97.6 68.6 M72 78 Q67.9 77.2 63.9 76 M61.8 75.4 Q60.6 75.1 59.3 74.7',
+    },
+    {
+      d: 'M76 70 C74 98 68 128 54 152 M80 60 C80 92 80 120 76 156 M84 78 C86 106 92 132 106 152',
       role: 'soft',
     },
     {
-      d: 'M76 140 C76 100 78 60 79 10 M84 120 C84 90 85 50 85 20',
-      role: 'soft',
-    },
-    {
-      d: 'M72 30 C58 26 46 30 38 20 C50 18 62 18 72 22 M88 40 C102 34 116 38 124 28 C112 26 98 28 88 32 M72 60 C60 58 52 62 44 56 C54 52 64 52 72 54',
-      role: 'accent',
-    },
-    { d: 'M30 100 Q46 92 62 98 M96 86 Q112 78 132 86', role: 'ambient' },
-    { d: house(14, 16, 134, 126), role: 'soft' },
-    { d: house(124, 18, 132, 124), role: 'soft' },
-    {
-      d: 'M92 140 l5 -4 M91 120 l5 -4 M90 100 l5 -4 M89 80 l5 -4',
+      d: 'M92 92 l-6 5 M95 104 l-7 5 M98 116 l-8 6 M102 128 l-8 6 M108 140 l-8 6',
       role: 'ambient',
     },
-    { d: 'M4 150 H156', role: 'ambient', dashed: true },
+    {
+      d: 'M58 20 C55.2 18.3 60.1 10.3 62.8 12 C61.5 9.1 69.8 5.1 71.2 8 C70.5 5 79.3 3 80 6 C80.7 3 89.5 5 88.8 8 C90.2 5.1 98.5 9.1 97.2 12 C99.9 10.3 104.8 18.3 102 20 C103.4 23.8 92.4 27.8 91 24 C90.7 27.8 79.7 26.8 80 23 C80.3 26.8 69.3 27.8 69 24 C67.6 27.8 56.6 23.8 58 20 M82 38 C79.2 36 85 28 87.7 30 C86.3 26.6 96.2 22.6 97.6 26 C96.9 22.4 107.3 20.4 108 24 C108.7 20.4 119.1 22.4 118.4 26 C119.8 22.6 129.7 26.6 128.3 30 C131 28 136.8 36 134 38 C135.4 42.5 122.4 46.5 121 42 C120.7 46.5 107.7 45.5 108 41 C108.3 45.5 95.3 46.5 95 42 C93.6 46.5 80.6 42.5 82 38 M22 44 C19.2 41.9 25.4 33.9 28.2 36 C26.8 32.3 37.4 28.3 38.8 32 C38.1 28.1 49.3 26.1 50 30 C50.7 26.1 61.9 28.1 61.2 32 C62.6 28.3 73.2 32.3 71.8 36 C74.6 33.9 80.8 41.9 78 44 C79.4 48.8 65.4 52.8 64 48 C63.7 52.8 49.7 51.8 50 47 C50.3 51.8 36.3 52.8 36 48 C34.6 52.8 20.6 48.8 22 44 M82 64 C79.2 61.7 85.8 53.7 88.6 56 C87.2 52.1 98.6 48.1 100 52 C99.3 47.9 111.3 45.9 112 50 C112.7 45.9 124.7 47.9 124 52 C125.4 48.1 136.8 52.1 135.4 56 C138.2 53.7 144.8 61.7 142 64 C143.4 69.2 128.4 73.2 127 68 C126.7 73.2 111.7 72.2 112 67 C112.3 72.2 97.3 73.2 97 68 C95.6 73.2 80.6 69.2 82 64 M12 70 C9.2 67.6 16.3 59.6 19 62 C17.7 57.8 29.8 53.8 31.2 58 C30.5 53.6 43.3 51.6 44 56 C44.7 51.6 57.5 53.6 56.8 58 C58.2 53.8 70.3 57.8 69 62 C71.7 59.6 78.8 67.6 76 70 C77.4 75.5 61.4 79.5 60 74 C59.7 79.5 43.7 78.5 44 73 C44.3 78.5 28.3 79.5 28 74 C26.6 79.5 10.6 75.5 12 70',
+      role: 'accent',
+    },
+    {
+      d: 'M8 112 C0 112 1.1 101.7 11.5 102.8 C12.6 91.3 29.9 90.2 32.2 101.7 C40.2 97.1 45.9 104 43.7 106.3 C49.4 106.3 49.4 112 44.8 112 Z',
+      role: 'ambient',
+    },
+    {
+      d: 'M108 100 C100 100 101.1 89.7 111.5 90.8 C112.6 79.3 129.9 78.2 132.2 89.7 C140.2 85.1 146 92 143.7 94.3 C149.4 94.3 149.4 100 144.8 100 Z',
+      role: 'ambient',
+    },
+    { d: 'M2 160 V150 L8.5 143 L15 150 V160' },
+    { d: 'M18 160 V146 L24.5 139 L31 146 V160' },
+    { d: 'M34 160 V152 L40.5 145 L47 152 V160' },
+    { d: 'M108 160 V152 L114.5 145 L121 152 V160' },
+    { d: 'M124 160 V146 L130.5 139 L137 146 V160' },
+    { d: 'M142 160 V150 L148.5 143 L155 150 V160' },
+    { d: 'M-2 160 H162', role: 'ambient' },
+    shadow(80, 168, 66),
   ],
 } satisfies Drawings
 

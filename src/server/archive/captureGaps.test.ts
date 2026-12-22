@@ -1,3 +1,4 @@
+import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
 import { recordIn } from '~/test/gates'
@@ -77,10 +78,172 @@ describe('the holds at Whole Cake Island and Onigashima', () => {
     { owner: 'sanji', held: ROOF },
   ])('holds $owner, and frees them each time', ({ held, owner }) => {
     const steps = statusOf(owner).filter(
-      ([, episode]) => Number(episode) > 109 && Number(episode) < 1000,
+      ([, episode]) => Number(episode) > 700 && Number(episode) < 1000,
     )
 
     expect(steps.slice(0, held.length)).toStrictEqual(held)
+  })
+})
+
+describe('Nami and Absalom', () => {
+  // He carries her off in chapter 457, episode 351. Sanji has her from 463 /
+  // 358 and beats him off in 464 / 359; he takes her again in 469 / 364 and
+  // she knocks him out in 471 / 366 (#2294).
+  it('is held twice, and free in between', () => {
+    const steps = statusOf('nami').filter(
+      ([, episode]) => Number(episode) > 109 && Number(episode) < 580,
+    )
+
+    expect(steps).toStrictEqual([
+      ['captured', 351, 457, 'both'],
+      ['alive', 359, 464, 'both'],
+      ['captured', 364, 469, 'both'],
+      ['alive', 366, 471, 'both'],
+    ])
+  })
+})
+
+describe('the prisoners of Totto Land', () => {
+  // Brûlée shows Chopper in her mirror in chapter 836, episode 797, and he is
+  // out in 849 / 815. Big Mom holds Brook from 853 / 820 to 855 / 823.
+  // Perospero's candy binds the Vinsmokes in 864 / 834 and Sanji breaks it in
+  // 865 / 835 (#2294).
+  const TABLE = [
+    ['captured', 834, 864, 'both'],
+    ['alive', 835, 865, 'both'],
+  ]
+
+  it.each([
+    {
+      owner: 'tony-tony-chopper',
+      held: [
+        ['captured', 797, 836, 'both'],
+        ['alive', 815, 849, 'both'],
+      ],
+    },
+    {
+      owner: 'brook',
+      held: [
+        ['captured', 820, 853, 'both'],
+        ['alive', 823, 855, 'both'],
+      ],
+    },
+  ])('holds $owner, then frees them', ({ held, owner }) => {
+    const steps = statusOf(owner).filter(
+      ([, episode]) => Number(episode) > 700 && Number(episode) < 1000,
+    )
+
+    expect(steps).toStrictEqual(held)
+  })
+
+  // The galette holds Reiju until 819, so the table starts after it.
+  it.each([
+    { owner: 'vinsmoke-judge', held: TABLE },
+    { owner: 'vinsmoke-reiju', held: TABLE },
+    { owner: 'vinsmoke-ichiji', held: TABLE },
+    { owner: 'vinsmoke-niji', held: TABLE },
+    { owner: 'vinsmoke-yonji', held: TABLE },
+  ])('binds $owner at the table', ({ held, owner }) => {
+    const steps = statusOf(owner).filter(
+      ([, episode]) => Number(episode) > 819 && Number(episode) < 842,
+    )
+
+    expect(steps).toStrictEqual(held)
+  })
+})
+
+describe('the prisoners of Punk Hazard', () => {
+  // Gassed on the Sunny in chapter 656, episode 580, and out of the cell in
+  // 657 / 582. Rock and Scotch hold Nami from 666 / 592 to 667 / 593. The cage
+  // holds six from 673 / 599 to 677 / 603 (#2294).
+  const CELL = [
+    ['captured', 580, 656, 'both'],
+    ['alive', 582, 657, 'both'],
+  ]
+  const BROTHERS = [
+    ['captured', 592, 666, 'both'],
+    ['alive', 593, 667, 'both'],
+  ]
+  const CAGE = [
+    ['captured', 599, 673, 'both'],
+    ['alive', 603, 677, 'both'],
+  ]
+
+  it.each([
+    { owner: 'nami', held: [...CELL, ...BROTHERS] },
+    {
+      owner: 'sanji',
+      held: [
+        ...CELL,
+        ['captured', 640, 712, 'both'],
+        ['alive', 641, 712, 'both'],
+      ],
+    },
+    { owner: 'tony-tony-chopper', held: CELL },
+    { owner: 'franky', held: [...CELL, ...CAGE] },
+    { owner: 'monkey-d-luffy', held: CAGE },
+    { owner: 'nico-robin', held: CAGE },
+    { owner: 'trafalgar-law', held: CAGE },
+    { owner: 'smoker', held: CAGE },
+    { owner: 'tashigi', held: CAGE },
+  ])('holds $owner, then frees them', ({ held, owner }) => {
+    const steps = statusOf(owner).filter(
+      ([, episode]) => Number(episode) > 392 && Number(episode) < 700,
+    )
+
+    expect(steps).toStrictEqual(held)
+  })
+
+  // Each scene is one text, whoever's page it is on (#1999).
+  it.each([
+    {
+      en: 'Gas on the Sunny',
+      at: [580, 656],
+      owners: ['nami', 'sanji', 'tony-tony-chopper', 'franky'],
+    },
+    {
+      en: 'A head in the cell',
+      at: [582, 657],
+      owners: ['nami', 'sanji', 'tony-tony-chopper', 'franky'],
+    },
+    {
+      en: 'Joker’s real name',
+      at: [599, 673],
+      owners: [
+        'monkey-d-luffy',
+        'nico-robin',
+        'franky',
+        'trafalgar-law',
+        'smoker',
+        'tashigi',
+        'caesar-clown',
+        'monet',
+        'vergo',
+      ],
+    },
+    {
+      en: 'Ordinary chains',
+      at: [603, 677],
+      owners: [
+        'monkey-d-luffy',
+        'nico-robin',
+        'franky',
+        'trafalgar-law',
+        'smoker',
+        'tashigi',
+      ],
+    },
+  ])('tells “$en” once, to all its owners', ({ at, en, owners }) => {
+    const told = archive.stories.filter(({ story }) => story.title.en === en)
+
+    expect(
+      told.map(({ character }) => character.id).toSorted(byString()),
+    ).toStrictEqual(owners.toSorted(byString()))
+    const texts = new Set(told.map(({ story }) => story.body.en))
+    expect(texts.size).toBe(1)
+    for (const { gate } of told) {
+      expect([gate.revealedAtEpisode, gate.revealedAtChapter]).toStrictEqual(at)
+    }
   })
 })
 
@@ -123,6 +286,26 @@ describe('the stories that tell a capture', () => {
       at: [843, 872],
     },
     { owner: 'sanji', en: 'Out of the falling castle', at: [843, 872] },
+    { owner: 'nami', en: 'Taken by the invisible man', at: [351, 457] },
+    { owner: 'nami', en: 'In Sanji’s arms', at: [359, 464] },
+    { owner: 'nami', en: 'Gone again', at: [364, 469] },
+    { owner: 'nami', en: 'The wedding Lola interrupts', at: [366, 471] },
+    { owner: 'nami', en: 'Taken in Franky’s body', at: [592, 666] },
+    { owner: 'nami', en: 'Law in the way', at: [593, 667] },
+    { owner: 'sanji', en: 'The assassin', at: [640, 712] },
+    { owner: 'sanji', en: 'Violet’s memories', at: [641, 712] },
+    // Violet hands over the map in chapter 713, episode 643: a chapter after
+    // she frees him.
+    { owner: 'viola', en: 'A map for Sanji', at: [643, 713] },
+    { owner: 'tony-tony-chopper', en: 'Inside the mirror', at: [797, 836] },
+    {
+      owner: 'tony-tony-chopper',
+      en: 'Prisoners in the Mirro-World',
+      at: [815, 849],
+    },
+    { owner: 'brook', en: 'In Big Mom’s hands', at: [820, 853] },
+    { owner: 'brook', en: 'Brook’s double', at: [823, 855] },
+    { owner: 'brook', en: 'A copy in his skull', at: [824, 855] },
     { owner: 'nami', en: 'Caught', at: [993, 985] },
     { owner: 'nami', en: 'Free again', at: [996, 987] },
   ])('opens $owner’s “$en” at $at.0/$at.1', ({ at, en, owner }) => {

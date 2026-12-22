@@ -27,7 +27,7 @@ export const ELECTION_PLACE_ENTRIES: HunterEntity[] = [
       it: 'La città dove si trova l’ospedale in cui è ricoverato Gon.',
       en: 'The city where Gon is in hospital.',
     },
-    visual: { art: 'swardani-city', tint: 'sand' },
+    visual: { art: 'swardani-city', tint: 'azure' },
   },
   {
     id: 'world-tree',
@@ -60,8 +60,8 @@ export const ELECTION_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
     region: 'mainland',
     arc: 'election-arc',
     landmark: {
-      it: 'L’ospedale e il suo parcheggio',
-      en: 'The hospital and its car park',
+      it: 'La sede dell’Associazione Hunter',
+      en: 'The headquarters of the Hunter Association',
     },
     log: {
       it: 'Nell’ospedale della città gli amici di Gon cercano di curarlo. Killua cerca di raggiungerli in dirigibile.',
