@@ -239,6 +239,11 @@ const JUST_THIS_ONCE_SOURCE = {
   note: 'Shared with Momonosuke, unlinked in the shared text. Episode_774 is the title episode (Zunesha is in its title). JP 774: Pedro 00:05:15 has heard that Gol D. Roger and Oden-sama said the same here, a great voice that could be heard but not talked with (Oden, filed 960, is left out); as five ships attack, Momonosuke relays that the elephant, guilty of a crime long ago, may only walk and obeys orders; Zunesha asks for permission just once, Luffy tells Momonosuke to say it since his voice will reach it, Momonosuke cries to it not to lose or fall and to drive Jack away, and Zunesha 00:16:11 says it understands, before its trunk throws the flagship into the air. Transcript: one blow of its own trunk. Zunesha page: Qref chap=821 ep=774 (the crime, the fleet wiped out). Chapter (#169): 821, the last event: Momonosuke orders Zunesha to drive Jack away; it answers that it understands and wipes out the fleet with one swing of its trunk (Chapter_821: Zunesha brings its leg back down into the sea, answers that it understood, and one sweep of its trunk destroys the attacking ships; Zunesha Qref chap=821 ep=774).',
 }
 
+const FAKE_CUFFS_SOURCE = {
+  source: 'https://onepiece.fandom.com/wiki/Episode_820',
+  note: 'Shared by Sanji and Reiju (#1999, #2256) as FAKE_CUFFS. Episode_820, short and long summaries: Reiju pleads with Sanji to leave, calls Germa warmongers who deserve to be erased from history, accepts her own death, was made to obey her father and has taken part in Germa’s actions; with Sanji still not leaving, she reveals she replaced the exploding cuffs with fakes. Chapter_852 tells the same (Vinsmoke_Reiju page: “Just abandon Germa…”, chap=852 page=16 ep=820). Split from her 819/852 story, which gave the cuffs away one episode early: Episode_819’s long summary is a copy of Chapter_852’s and does not date the anime.',
+}
+
 const FIVE_BLOCKS_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_918',
   note: 'Shared by Luffy and Kid, unlinked in the shared text. Their imprisoned step (918/926). Episode 918 shows Luffy and Kid at work in the mine; the chapter has it in 926, from page 10, which episode 919 also adapts (Prisoner Mine Qref chap=926 page=10-12 ep=919, Kid Qref chap=926 page=11-17 ep=919). Both show the forced labour, the stone blocks, one dumpling for five blocks (Hyogoro’s pay in the chapter, Luffy’s in the episode) and Kid’s speed and heap of dumplings. The vow against Kaido is chapter 924 / episode 916. Left out: Kid trampling Luffy’s dumpling (anime only), Luffy’s own heap (episode 919) and the handcuffs, which the Episode 918 page does not mention. https://onepiece.fandom.com/wiki/Chapter_926',
@@ -911,6 +916,7 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_803',
       note: 'Episode 803 and Chapter 840 show the threat to Zeff, the unchanged body, the funeral and Sanji’s confinement. His escape follows in Episode 804 and Chapter 841. Chapter source: https://onepiece.fandom.com/wiki/Chapter_840.',
     },
+    820: FAKE_CUFFS_SOURCE,
     825: {
       source: 'https://onepiece.fandom.com/wiki/Episode_825',
       note: 'The bento, the punch, Sanji saying he wants to go back, Luffy decides to crash the wedding.',
@@ -6136,8 +6142,9 @@ export const CHRONICLE_SOURCES = {
     },
     '819:852': {
       source: 'https://onepiece.fandom.com/wiki/Episode_819',
-      note: "Chapter 852 and episode 819 (Chapter_852 and Episode_819, the same scene): waking in the infirmary and seeing Sanji, believing him because she had been investigating the suspicious Pudding, not standing in the way of the assassinations, not disobeying their father's commands, the memory of Sora, happy from the bottom of her heart and regretting nothing, Sanji kinder than anyone, the fake cuffs she switched, he will never again meet people as amazing as his crew. Where she was shot is left out: no chapter up to 852 names the leg (independent verifier, #2136). The pair of her `alive` step: she wakes free in the infirmary, no longer Pudding's prisoner. Sora's drug and the clone details are Sora's own record. https://onepiece.fandom.com/wiki/Chapter_852",
+      note: 'Trimmed (#2256): the plea to leave, obeying their father and the fake cuffs are episode 820 and moved there. Episode_819’s short summary: Sanji tells her the truth about Pudding, and she tells him how their mother gave her life for his humanity. Chapter_852 tells the same: the foggy memory of a crossfire that Sanji says was overwritten, her believing him, the refused surgery, the drug that worked only on Sanji. Her visits to Sora’s sickbed: Vinsmoke_Reiju page, chap=852 page=10-13 ep=819, and Episode_819’s anime notes. Left out: Sora happy and without regrets, and “kinder than anyone”, which only Chapter_852 and the copied long summary of Episode_819 give. It tells the alive step at this pair.',
     },
+    '820:852': FAKE_CUFFS_SOURCE,
     '821:853': {
       source: 'https://onepiece.fandom.com/wiki/Episode_821',
       note: 'Chapter 853 (pages 12–15) and episode 821 (Reiju page Qref c853 p12-15 ep=821; Chapter_853; Episode_821): pulling Luffy into the infirmary and closing the door on his pursuers, Luffy telling her about Pudding, the bandaged leg, Sanji already aware, his concern for the Baratie hostages and the Straw Hats, Luffy thanking her and jumping out of the window to her shock. https://onepiece.fandom.com/wiki/Chapter_853',

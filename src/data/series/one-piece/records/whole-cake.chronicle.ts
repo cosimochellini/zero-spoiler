@@ -1,6 +1,6 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
-import { FIRST_TO_SAY_IT } from './east-blue.chronicle'
+import { FAKE_CUFFS, FIRST_TO_SAY_IT } from './east-blue.chronicle'
 
 /** The dukes bow to Momonosuke and lead everyone to the ninja: Nekomamushi, Kin’emon, Momonosuke. */
 export const NEVER_HANDED_OVER = {
@@ -1909,11 +1909,12 @@ export const wholeCakeChronicles = {
           en: 'What their mother wanted',
         },
         body: {
-          it: 'Reiju si sveglia in infermeria con [[sanji|Sanji]] accanto al letto. Lui le racconta che cosa le ha fatto [[charlotte-pudding|Pudding]], e lei gli crede subito: Pudding le sembrava sospetta e stava indagando su di lei. Ma non devono mettersi in mezzo al massacro, dice. Lei non può disobbedire al loro padre. Racconta a Sanji quello che ricorda della loro madre, [[vinsmoke-sora|Sora]]: è stata felice fino alla fine e non si è pentita di nulla. Sanji è più gentile di chiunque altro, dice Reiju, e le sue manette sono finte, le ha scambiate lei. Deve tornare dai suoi amici. Non incontrerà mai più persone come loro.',
-          en: 'Reiju wakes in the infirmary with [[sanji|Sanji]] at her bedside. He tells her what [[charlotte-pudding|Pudding]] did to her, and she believes him at once: she found Pudding suspicious and had been looking into her. But they should not stand in the way of the massacre, she says. She cannot disobey their father. She tells Sanji what she remembers of their mother, [[vinsmoke-sora|Sora]]: she was happy to the end and regretted nothing. Sanji is kinder than anyone, Reiju says, and his cuffs are fakes she swapped herself. He should go back to his friends. He will never meet people like them again.',
+          it: 'Reiju si sveglia in infermeria con [[sanji|Sanji]] accanto al letto. I suoi ricordi sono falsi, le dice lui, e le racconta che cosa le ha fatto davvero [[charlotte-pudding|Pudding]]. Lei gli crede. Poi gli parla della loro madre, [[vinsmoke-sora|Sora]]. Sora non voleva che i figli che portava in grembo diventassero soldati senza sentimenti, e di nascosto prese un farmaco contro l’operazione. Funzionò solo con Sanji, e le costò la vita. Da bambina Reiju andava a trovarla mentre era malata, e la sentiva parlare con orgoglio di lui.',
+          en: 'Reiju wakes in the infirmary with [[sanji|Sanji]] at her bedside. Her memories are false, he says, and he tells her what [[charlotte-pudding|Pudding]] really did to her. She believes him. Then she talks to him about their mother, [[vinsmoke-sora|Sora]]. Sora did not want the sons she was carrying to become soldiers without feelings, and in secret she took a drug against the surgery. It worked only on Sanji, and it cost her her life. As a child Reiju used to visit her sickbed, and heard her speak of him with pride.',
         },
       },
     },
+    FAKE_CUFFS,
     {
       episode: 821,
       chapter: 853,

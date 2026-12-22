@@ -139,6 +139,19 @@ export const UDON_FALLS = {
   },
 } satisfies Dated<Story>
 
+/** Reiju tells Sanji to run, his cuffs are fakes: Sanji, Reiju. */
+export const FAKE_CUFFS = {
+  episode: 820,
+  chapter: 852,
+  value: {
+    title: { it: 'Manette finte', en: 'Fake cuffs' },
+    body: {
+      it: 'In infermeria Reiju dice a Sanji di scappare e di lasciare la loro famiglia al suo destino. Germa sa solo distruggere, dice, e il mondo non ne ha bisogno. Lei ha avuto la sua parte in quello che ha fatto e non può disobbedire al loro padre, [[vinsmoke-judge|Judge]], quindi morirà con gli altri. Sanji non se ne va. Allora lei gli rivela che le manette esplosive ai suoi polsi sono finte: le ha scambiate lei. Può tornare da [[monkey-d-luffy|Rufy]] e dai suoi amici.',
+      en: 'In the infirmary Reiju tells Sanji to run and leave their family to its fate. All Germa does is destroy, she says, and the world does not need it. She has had her part in what it has done and cannot disobey their father, [[vinsmoke-judge|Judge]], so she will die with the others. Sanji does not leave. Then she tells him that the exploding cuffs on his wrists are fakes: she swapped them herself. He can go back to [[monkey-d-luffy|Luffy]] and his friends.',
+    },
+  },
+} satisfies Dated<Story>
+
 /**
  * The dated stories for characters introduced in this saga. Each entry is
  * filed at the first episode by whose end its full account is known.
@@ -1655,6 +1668,7 @@ export const eastBlueChronicles = {
         },
       },
     },
+    FAKE_CUFFS,
     {
       episode: 825,
       value: {

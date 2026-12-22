@@ -450,6 +450,7 @@ const STORIES = [
     episode: 819,
     chapter: 852,
   },
+  { owner: 'vinsmoke-reiju', en: 'Fake cuffs', episode: 820, chapter: 852 },
   {
     owner: 'vinsmoke-reiju',
     en: 'Through the infirmary window',
@@ -628,6 +629,24 @@ describe('the Whole Cake Island leads’ chronicles', () => {
       )
     },
   )
+})
+
+// The anime tells the cuffs are fakes in episode 820; 819 gave it away (#2256).
+describe('Sanji’s fake cuffs', () => {
+  it('are told to him and by Reiju at 820/852, and by nobody before', () => {
+    const told = archive.stories
+      .filter(({ story }) => /cuffs[^.]*fakes/u.test(story.body.en))
+      .map(({ character, gate }) => [
+        character.id,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+
+    expect(told).toStrictEqual([
+      ['sanji', 820, 852],
+      ['vinsmoke-reiju', 820, 852],
+    ])
+  })
 })
 
 // Every status step the group holds, each told by a story at its own pair
