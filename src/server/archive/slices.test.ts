@@ -1191,3 +1191,34 @@ describe('a record drawn again later in the story', () => {
     })
   })
 })
+
+// Episode 912 says the bandit Shutenmaru is Ashura; the manga shows the
+// bandit in chapter 921 and names him Ashura only in 924 (#2302).
+const ashuraDrawnAt = (bookmark: Bookmark): Stroke[] =>
+  recordOf(filed('ashura-doji'), readerFor(bookmark, 'en')).visual.strokes
+
+describe('Ashura Doji’s drawing', () => {
+  const stages = REDRAWINGS['ashura-doji'] ?? []
+
+  it.each([ep(910), ep(911), { mode: 'chapter', chapter: 923 }] as const)(
+    'keeps the bandit’s kimono and katana out at %o',
+    (bookmark) => {
+      expect(ashuraDrawnAt(bookmark)).toBe(DRAWINGS['ashura-doji'])
+    },
+  )
+
+  it.each([ep(912), { mode: 'chapter', chapter: 924 }] as const)(
+    'shows them at %o',
+    (bookmark) => {
+      expect(ashuraDrawnAt(bookmark)).toBe(stages[0]?.value)
+    },
+  )
+
+  it('shares no stroke with the bandit before then', () => {
+    const drawn = stages.flatMap(({ value }) => value)
+    const later = new Set(drawn.map(({ d }) => d))
+    const shared = DRAWINGS['ashura-doji'].filter(({ d }) => later.has(d))
+
+    expect(shared).toStrictEqual([])
+  })
+})
