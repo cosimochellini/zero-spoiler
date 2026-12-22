@@ -41,7 +41,7 @@ const NEAR_WING = 'matrix(-1.1 0 0 1 182.4 0)'
  * One of Netero's single-tooth geta, without its shadow: his first drawing
  * (`'netero'` in `./index`) and the stage of his bodhisattva share it.
  */
-export const NETERO_GETA: Stroke[] = [
+const NETERO_GETA: Stroke[] = [
   { d: 'M28 100 L110 70 L136 92 L54 122 Z' },
   { d: 'M28 100 V110 L54 132 L136 102 V92 M54 122 V132' },
   { d: 'M62.4 128.9 V137.4 L88.4 159.4 V119.4' },
@@ -83,7 +83,7 @@ export const NETERO_PORTRAIT: Stroke[] = [
  * it, in the muted ink: his stage at chapter 264 and the drawings of his
  * abilities share it.
  */
-export const BODHISATTVA_PALM: Stroke[] = [
+const BODHISATTVA_PALM: Stroke[] = [
   {
     d: 'M70 84 L67 56 C62 52 56 45 51 38 C48 33 53 29 57 32 L67 42 L69 18 C69 13 76 13 76 18 L77 40 M77 40 L78 11 C78 6 85 6 85 11 L86 40 M86 40 L88 15 C88 10 95 10 95 15 L93 43 M93 43 L98 25 C99 20 105 21 104 26 L98 52 L97 75',
     role: 'ambient',

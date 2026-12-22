@@ -73,7 +73,7 @@ const BISCUIT_GEM: Stroke[] = [
  * the masseuse Biscuit forms out of aura, with drops of her aura lotion as
  * open lines. No figure and no face.
  */
-export const BISCUIT_COOKIE: Stroke[] = [
+const BISCUIT_COOKIE: Stroke[] = [
   {
     d: 'M126 14 V40 Q116 44 112 54 Q111 59 116 57 L125 50 V66 Q128 72 131 66 V70 Q134 76 137 70 V69 Q140 75 143 69 V66 Q146 71 149 65 V40 L152 14',
   },
@@ -118,7 +118,7 @@ const BISCUIT_WITH_COOKIE: Stroke[] = [
  * Binolt's open scissors, steel blades and rounded grips, both grips in tint.
  * Shared by his drawing and Scissor Hands'.
  */
-export const BINOLT_SCISSORS: Stroke[] = [
+const BINOLT_SCISSORS: Stroke[] = [
   { d: 'M74 118 L42 40 Q38 32 44 28 L88 110 Z' },
   { d: 'M84 118 L124 44 Q130 34 126 28 L72 110 Z' },
   { d: 'M44 28 L78 108 M126 28 L82 108', role: 'soft' },
@@ -145,7 +145,7 @@ const DEVIL_HEAD: Stroke[] = [
  * and two white hands. Shared by his 14 Devils stage and the ability's
  * drawing.
  */
-export const DEVIL: Stroke[] = [
+const DEVIL: Stroke[] = [
   ...DEVIL_HEAD,
   { d: 'M70 66 L68 76 L38 84 L36 110 M90 66 L92 76 L122 84 L124 110' },
   {
