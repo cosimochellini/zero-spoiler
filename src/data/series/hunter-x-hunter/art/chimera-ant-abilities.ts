@@ -1,880 +1,677 @@
-import {
-  accented,
-  type Drawings,
-  moved,
-  softened,
-  type Stroke,
-} from '~/data/art/stroke'
-import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
+import { type Drawings, moved, softened, type Stroke } from '~/data/art/stroke'
+import { circle, dots, ellipse, polygon } from '~/lib/svg/primitives'
 
-import {
-  APR,
-  BLACK_WIDOW,
-  KNOV_PORTAL,
-  MOREL_PIPE,
-  PALM_BALL,
-  SHOOT_CAGE,
-  SHOOT_HAND,
-  SMOKE_RABBIT,
-} from './chimera-ant-hunters'
-import {
-  IKALGO_FLEA,
-  IKALGO_RIFLE,
-  MELEORON_FADING,
-  WELFIN_MISSILEMAN,
-} from './chimera-ant-phase-3'
-import { BODHISATTVA_PALM, NETERO_GETA } from './chimera-ant-phase-4'
-import {
-  DOCTOR_BLYTHE,
-  PITOU_HEAD,
-  POUF_SCALES,
-  TERPSICHORA,
-} from './chimera-ant-phase-5'
-import { KITE_CARBINE, RAINBOW_HEAD } from './chimera-ant-returning'
-import { POUF_WINGS } from './chimera-ant-royals'
-import { ZAZAN_TAIL } from './chimera-ant-squads'
-import { BISCUIT_COOKIE } from './greed-island'
-import { DRAGON_HEAD } from './yorknew-abilities'
-import {
-  BONOLENOV_SPEAR,
-  PHINKS_FIST,
-  SHALNARK_ANTENNA,
-  SHALNARK_PHONE,
-} from './yorknew-city'
-import { KALLUTO_FAN } from './zoldyck'
+import { AURA_DRAGON, CLOSED_FIST, CONTROL_PHONE } from './yorknew-abilities'
 
-/**
- * A dragonfly seen from above, its body and head, the fore wings in tint
- * and the hind wings plain: Satellite Dragonflies and Super Eye draw it.
- */
-const DRAGONFLY: Stroke[] = [
+const ARROW: Stroke[] = [
+  { d: 'M-25 -26L42 0L-25 26L-8 0Z', role: 'accent' },
   {
-    d: 'M80 56 C62 44 28 40 14 48 C20 58 56 62 80 60 M80 56 C98 44 132 40 146 48 C140 58 104 62 80 60',
+    d: 'M-14 -15L18 0L-10 3M-8 0H-100L-118 -16H-91L-78 -4M-100 0L-118 16H-91L-78 4',
+  },
+]
+
+const MASSAGING_HAND: Stroke[] = [
+  {
+    d: 'M-63 -19L-24 -35Q-8 -43 4 -36L40 -23L56 12Q60 28 47 22L29 -8L21 -9L32 21Q30 34 19 26L4 0L-14 -6L-52 15',
+    role: 'accent',
+  },
+  { d: 'M-17 -6Q-5 -2 -1 18Q8 26 13 16M-40 -20L-18 -26M12 -26L26 -19' },
+]
+
+const BUNNY: Stroke[] = [
+  {
+    d: 'M-19 22Q-42 -9 -12 -15Q-38 -57 -23 -59Q-15 -59 -2 -23Q1 -67 13 -59L11 -18L31 -9L22 2L8 4L28 21H-5L-28 30L-30 21Z',
+  },
+  { d: 'M-19 20Q-2 0 4 19M-28 -5Q-51 -21 -37 2' },
+]
+
+const DRAGONFLY: Stroke[] = [
+  { d: 'M-6 -23Q0 -37 6 -23L4 14L0 63L-4 14ZM-4 -9H4M-4 7H4', role: 'accent' },
+  {
+    d: 'M-6 -12C-68 -72 -101 -25 -5 -1C-88 1 -76 50 -4 9M6 -12C68 -72 101 -25 5 -1C88 1 76 50 4 9',
+  },
+  { d: circle(-6, -29, 6) },
+  { d: circle(6, -29, 6) },
+  {
+    d: 'M-17 -10L-48 -26M18 -11L53 -27M16 10L44 17M-17 10L-42 17',
+    role: 'ambient',
+  },
+]
+
+export const HAND_IN_PROFILE: Stroke[] = [
+  {
+    d: 'M-14 68L-22 18L-21 -48Q-18 -62 -11 -56Q-9 -78 0 -64L9 -46L15 0L23 -14Q34 -19 30 -1L22 30L11 46L13 68Z',
+    role: 'accent',
+  },
+  { d: 'M-11 -56L-5 -3M15 0L5 19M-16 42L13 42M-15 51L12 51' },
+  { d: 'M-12 21L-4 12M-11 30L-5 24', role: 'ambient' },
+]
+
+const WINGS: Stroke[] = [
+  {
+    d: 'M0 0C-21 -41 -76 -76 -69 -37Q-65 -3 -28 6Q-75 41 -36 52Q-16 55 0 7C18 62 56 70 54 38Q54 23 29 5Q72 -8 70 -53Q58 -76 0 0Z',
     role: 'accent',
   },
   {
-    d: 'M80 66 C62 62 28 68 18 80 C28 86 60 78 80 70 M80 66 C98 62 132 68 142 80 C132 86 100 78 80 70',
+    d: 'M-56 -38Q-23 -24 -8 -2L-46 -17ZM12 -5L56 -42Q57 -20 12 -5ZM-16 11L-38 38L-30 20M14 9L40 41L33 23',
   },
-  {
-    d: `M77 46 Q75 54 77 62 L78 130 Q80 134 82 130 L83 62 Q85 54 83 46 Z ${circle(80, 40, 6)}`,
-  },
-  {
-    d: 'M78 82 H82 M78 94 H82 M78 106 H82 M78 118 H82 M40 50 Q48 54 60 54 M120 50 Q112 54 100 54',
-    role: 'soft',
-  },
+  { d: 'M0 -12V24M0 -11L-10 -25M0 -11L8 -29' },
 ]
 
-/**
- * One of Shaiapouf's small winged copies at the origin, a stalk and two
- * wings: Beelzebub and Wink Blue draw it. No face.
- */
-const POUF_COPY = 'M0 0 v9 M0 2 q-8 -7 -9 1 q3 4 9 -1 q8 -7 9 1 q-3 4 -9 -1'
-
-/** The bodhisattva's palm laid about its own centre, to be moved. */
-const PALM_AT_ORIGIN = 'translate(-77 -45)'
-
-/** A surfboard of Inamura, its rail and fin: three drawings keep it. */
-const SURFBOARD: Stroke[] = [
-  { d: 'M0 -70 C16 -50 18 40 0 70 C-18 40 -16 -50 0 -70 Z', role: 'accent' },
-  { d: 'M0 -66 V66 M4 62 C10 40 12 -40 4 -64', role: 'soft' },
-]
-
-/**
- * The abilities first shown in Chimera Ant chapters 186–222 (#2095),
- * 223–260 (#2146) and 261–318 (#2147).
- */
 export const CHIMERA_ANT_ABILITY_DRAWINGS = {
-  // Pokkle's arrow of aura flying up to the right, its head in tint as on
-  // his own stage, the shaft in open muted lines and flames bursting from
-  // the head: Red Arrow, which kills an Ant, episode 79 / chapter 190.
   'red-arrow': [
-    ...moved(RAINBOW_HEAD, 'translate(104 70) scale(1.5) translate(-117 -85)'),
-    { d: 'M80.6 70 L84 74 L104 93.4', role: 'soft' },
+    ...moved(ARROW, 'translate(106 63) rotate(-46)'),
     {
-      d: 'M88 80 L72 96 M66 102 L50 118 M44 124 L28 140 M93 85 L77 101 M71 107 L55 123 M49 129 L33 145',
-      role: 'ambient',
+      d: 'M39 106Q17 86 47 44L45 69Q76 57 77 19Q90 23 89 47M77 122Q137 121 150 66L122 86L131 58',
     },
-    {
-      d: 'M124 38 Q134 30 130 18 M132 50 Q146 50 152 40 M116 34 Q110 24 116 12 M138 60 Q150 64 156 58',
-      role: 'ambient',
-    },
-    { d: 'M26 150 l-8 4 M22 142 l-10 -2 M34 154 l-2 8', role: 'ambient' },
+    { d: 'M15 99L22 71M81 135L112 127M66 158L96 138', role: 'ambient' },
   ],
-  // The same arrowhead turned to fly level, with the shaft and long speed
-  // lines trailing it: Orange Arrow, the fastest of Pokkle's arrows, which
-  // an Ant catches in flight, episode 80 / chapter 190.
   'orange-arrow': [
-    ...moved(
-      RAINBOW_HEAD,
-      'translate(116 100) rotate(45) scale(1.3) translate(-117 -85)',
-    ),
-    { d: 'M101.7 85.7 L104 90 L101.7 114.3', role: 'soft' },
-    { d: 'M102 96 H40 M102 104 H40', role: 'ambient' },
+    ...moved(ARROW, 'translate(113 94) rotate(-8) scale(.96)'),
+    { d: 'M37 68L100 61M21 142L115 122' },
     {
-      d: 'M30 96 H14 M30 104 H6 M60 82 H20 M70 118 H28 M86 74 H58 M92 126 H64',
+      d: 'M9 49L79 46M21 57L63 54M4 78L68 71M49 129L145 109M8 156L89 139M6 97L56 90',
       role: 'ambient',
     },
-    shadow(84, 160, 60),
   ],
-  // A bolt of lightning striking the ground, its outline in tint and its
-  // second face drawn behind it, with crackles and the burst where it
-  // lands: Thunderbolt, which Killua brings down on Rammot from a leap,
-  // episode 81 / chapter 191.
   'thunderbolt': [
-    { d: 'M58 6 H104 L82 64 H112 L66 150 L76 88 H46 Z', role: 'accent' },
-    { d: 'M104 6 L109 10 L88 64 M112 64 L117 68 L72 148', role: 'soft' },
     {
-      d: 'M30 34 l-6 6 l6 4 l-6 6 M130 24 l6 6 l-6 4 l6 6 M132 96 l8 4 l-4 6 M24 110 l-8 2 l4 6',
-      role: 'ambient',
+      d: 'M55 12 L57 43 L32 65 Q26 70 25 83 L21 107 Q24 114 31 106 L40 84 L56 77',
     },
     {
-      d: 'M44 148 l-12 -6 M88 148 l12 -6 M58 138 l-6 -10 M76 138 l6 -10',
+      d: 'M45 85 L41 117 Q42 128 51 121 L64 88 L72 82 M65 88 L62 108 Q65 118 72 108 L84 85 L88 77 M87 83 L86 98 Q89 106 96 95 L105 70 Q112 84 121 79 Q126 76 117 67 L101 47 L109 14',
+    },
+    { d: 'M57 43 Q74 49 85 43 M42 68 L52 62 M69 29 L72 39 M95 31 L92 40' },
+    {
+      d: 'M55 12 L55 28 Q78 37 106 30 L110 14 M56 21 Q78 29 107 23',
+      role: 'accent',
+    },
+    { d: 'M114 57 L148 43 L125 94 L143 85 L81 161 L101 117 L85 122 L110 85' },
+    {
+      d: 'M125 49 L145 20 L143 35 L155 31 M25 63 L7 80 L16 48 L5 53 M31 121 L11 145 L41 134 L28 163 L61 147 M126 123 L134 116 L131 135 L152 126',
       role: 'ambient',
     },
-    { d: 'M4 152 H156', role: 'ambient', dashed: true },
-    shadow(66, 164, 44),
+    { d: 'M39 180 L71 173 L54 164 L80 169 L110 149 L100 166 L144 159' },
+    {
+      d: 'M80 181 L72 193 M107 175 L131 184 M139 149 L150 144',
+      role: 'ambient',
+    },
   ],
-  // The long carbine of Crazy Slots, its barrel in tint, with the flash of
-  // a shot at its muzzle: the weapon Kite draws in his first scene, episode
-  // 76, and shoots the Ants with in chapter 193. The clown at one end is
-  // left off: the wiki does not say how it looks.
   'crazy-slots': [
-    ...moved(
-      accented(KITE_CARBINE),
-      'translate(80 104) rotate(-14) scale(1.15) translate(-84 -154)',
-    ),
     {
-      d: 'M150 64 l6 -8 M154 72 h6 M152 80 l6 4 M142 62 l0 -8',
+      d: 'M12 148L59 89L80 79L94 99L73 119L45 130L33 165ZM32 150L42 121L67 110M73 87L83 101',
+    },
+    {
+      d: 'M78 80L116 39L133 56L94 100ZM88 69L104 86M95 63L111 79M116 39L127 32L140 45L133 56',
+      role: 'accent',
+    },
+    { d: 'M55 126L54 151L71 146L75 119M112 42L99 38L74 64L78 79' },
+    {
+      d: 'M122 22L118 8M138 28L150 12M143 55L155 58M12 116L39 84M99 118L134 79',
       role: 'ambient',
     },
-    shadow(80, 150, 66),
   ],
-  // Gon's right hand held up in the scissors of his chant, the hand's
-  // outline in tint, and the blade of aura along the two fingers in open
-  // lines: Scissors, which cuts an Ant in two, episode 82 / chapter 193.
   'scissors': [
     {
-      d: 'M58 176 L56 122 Q54 108 62 104 V52 Q62 44 68 44 Q74 44 74 52 V102 H76 V44 Q76 36 82 36 Q88 36 88 44 V104 Q100 102 108 108 Q114 114 110 124 Q112 134 104 138 L102 176',
+      d: 'M34 174L39 148L22 112Q19 96 33 100L46 110L40 95Q37 85 51 84L105 26Q124 16 117 35L81 87L140 54Q157 54 151 68L105 103L94 141L84 153L80 179',
       role: 'accent',
     },
     {
-      d: 'M88 104 Q98 110 96 122 M94 124 Q102 128 104 138 M68 92 V102 M82 92 V102',
-      role: 'soft',
+      d: 'M51 84L66 104Q70 119 57 118L46 110M24 111L38 128Q52 131 52 116M94 141L91 115Q78 94 61 96',
     },
-    { d: 'M56 124 Q72 116 92 124 Q98 128 92 134 Q74 132 58 136', role: 'soft' },
-    { d: 'M58 50 L76 2 L92 40', role: 'ambient' },
-    { d: 'M70 34 L77 12 M84 26 L78 10', role: 'ambient' },
-    { d: 'M98 150 l6 -4 M98 162 l6 -4 M100 138 l6 -4', role: 'ambient' },
+    { d: 'M54 152L79 152' },
     {
-      d: 'M52 176 L50 196 M108 176 L110 196 M52 176 Q80 184 108 176',
-      role: 'soft',
+      d: 'M16 93L103 10L78 55M105 69L155 43M121 105L149 82M104 146L114 124',
+      role: 'ambient',
     },
   ],
-  // Kite's huge scythe of aura, its blade in tint, the circle of its swing
-  // in open lines and two tree stumps cut clean beside it: Silent Waltz,
-  // episode 83 / chapter 196. No clown is drawn.
   'silent-waltz': [
-    { d: 'M116 26 C92 6 50 8 20 36 C50 24 86 24 112 40 Z', role: 'accent' },
-    { d: 'M112 34 L34 178 M121 39 L43 182 M34 178 L43 182' },
-    { d: 'M108 30 L124 38 M76 110 l10 5 M64 132 l10 5', role: 'soft' },
-    { d: 'M100 54 l6 3 M88 76 l6 3 M52 142 l6 3', role: 'ambient' },
     {
-      d: 'M6 112 C24 98 136 98 154 112 M6 112 C24 126 136 126 154 112',
-      role: 'ambient',
-    },
-    {
-      d: 'M14 162 V134 L32 128 V162 M128 162 V130 L148 136 V162',
-      role: 'soft',
-    },
-    { d: 'M4 162 H156', role: 'ambient', dashed: true },
-  ],
-  // Doctor Blythe, the giant doll Neferpitou conjures, sitting with no
-  // face, its head in tint, the cord from Neferpitou's tail running to
-  // it: the aura that takes shape as Neferpitou decides to fix Kite's
-  // body, episode 86 / chapter 200. No tools: the wiki describes them only
-  // from later chapters.
-  'doctor-blythe': [
-    ...moved(
-      accented(DOCTOR_BLYTHE.slice(0, 3)),
-      'translate(72 104) scale(2) translate(-30 -140)',
-    ),
-    { d: 'M96 122 l7 -5 M98 136 l7 -5 M96 150 l6 -4', role: 'ambient' },
-    { d: 'M98 150 C124 156 146 146 156 118', role: 'soft' },
-    shadow(72, 180, 50),
-  ],
-  // One of Cookie's hands pressing on a sleeper's back, its outline in
-  // tint, with the quick strokes of the massage above the fingers and her
-  // other hand behind it: Piano Massage, which gives Gon and Killua a
-  // night's rest in half an hour, episode 86 / chapter 201. No figure and
-  // no face.
-  'piano-massage': [
-    ...moved(
-      accented(BISCUIT_COOKIE.slice(0, 2)),
-      'translate(-142 52) scale(1.5)',
-    ),
-    ...moved(
-      softened(BISCUIT_COOKIE.slice(0, 1)),
-      'translate(302 70) scale(-1.3 1.3)',
-    ),
-    {
-      d: 'M44 168 l-2 -6 M53 170 l0 -7 M62 170 l2 -6 M70 168 l3 -6',
-      role: 'ambient',
-    },
-    { d: 'M2 176 Q40 160 86 166 Q124 170 158 158', role: 'soft' },
-    { d: 'M2 190 Q60 184 158 184', role: 'soft' },
-    { d: 'M30 182 l6 -4 M72 182 l6 -4 M114 180 l6 -4', role: 'ambient' },
-  ],
-  // A portal of Hide and Seek on the ground, its edge in tint, with the
-  // long bundle wrapped in cloth rising out of it, its far side hatched:
-  // Knov pulls Morel's pipe out of the ground, episode 86 / chapter 202.
-  'hide-and-seek': [
-    ...moved(KNOV_PORTAL, 'translate(80 160) scale(1.7) translate(-116 -168)'),
-    { d: 'M66 158 L104 32 M92 162 L128 40' },
-    { d: ellipse(116, 36, 12, 5), role: 'soft' },
-    {
-      d: 'M74 132 Q88 138 100 140 M84 98 Q98 104 110 106 M94 64 Q108 70 120 72',
-      role: 'soft',
-    },
-    { d: 'M108 116 l6 -3 M114 92 l6 -3 M120 66 l5 -3', role: 'ambient' },
-  ],
-  // Smoke rising from the bowl of Morel's pipe, lying small at the bottom,
-  // and taking the shape of rabbits running off to the right, the nearest
-  // in tint: Deep Purple, which he sends towards the nest, episode 86 /
-  // chapter 202.
-  'deep-purple': [
-    ...moved(softened(MOREL_PIPE), 'translate(2 82) scale(0.6)'),
-    {
-      d: 'M81 148 Q72 136 80 124 Q88 112 76 100 Q66 90 72 78',
-      role: 'ambient',
-    },
-    {
-      d: SMOKE_RABBIT,
+      d: 'M41 39Q147 7 151 119Q119 51 46 69ZM53 53Q105 37 135 80',
       role: 'accent',
-      transform: 'translate(60 78) scale(2.6)',
+    },
+    { d: 'M40 23L50 20L82 177L72 180ZM48 81L62 78M50 89L64 86' },
+    {
+      d: 'M12 154L17 117Q31 108 46 115L50 153M17 117Q31 127 46 115M109 159L111 132Q124 123 142 131L147 160M111 132Q130 141 142 131',
     },
     {
-      d: SMOKE_RABBIT,
-      role: 'soft',
-      transform: 'translate(106 64) scale(1.8)',
-    },
-    {
-      d: SMOKE_RABBIT,
-      role: 'ambient',
-      transform: 'translate(136 44) scale(1.2)',
-    },
-    {
-      d: 'M72 78 Q96 72 100 64 M100 64 Q122 52 130 44 M130 44 Q144 36 150 30',
+      d: 'M39 62C-59 138 133 127 155 94M6 85Q16 51 112 22M72 141Q127 130 153 111',
       role: 'ambient',
     },
   ],
-  // A.P.R., Hakoware's winged mascot, seen from behind and clinging to a
-  // forearm, its body in tint: Knuckle's first punch lends Gon aura,
-  // episode 90 / chapter 210. No face and no number.
-  'hakoware': [
-    ...moved(accented(APR), 'translate(80 86) scale(2.6) translate(-136 -30)'),
-    { d: 'M94 66 l6 -5 M98 78 l6 -5 M96 90 l5 -4', role: 'ambient' },
-    { d: 'M0 140 C44 130 100 124 160 116 M0 182 C46 172 102 162 160 152' },
-    { d: 'M124 132 l6 -4 M138 130 l6 -4 M150 128 l6 -4', role: 'ambient' },
-    { d: 'M40 40 Q34 30 40 20 M120 40 Q126 30 120 20', role: 'ambient' },
-  ],
-  // The birdcage of Hotel Rafflesia, in tint and empty, hanging from one
-  // of Shoot's floating hands: the ability first shows at episode 90 /
-  // chapter 212, where part of Killua's face is gone after Shoot's blow.
-  // What the cage holds is told only at chapter 222 / episode 95, so
-  // nothing is drawn inside it.
-  'hotel-rafflesia': [
-    ...moved(SHOOT_CAGE, 'translate(80 112) scale(2.6) translate(-130 -131)'),
-    { d: SHOOT_HAND, transform: 'translate(80 24) rotate(180) scale(1.8)' },
-    { d: `${circle(80, 56, 4)} M80 40 V52`, role: 'soft' },
-    { d: 'M100 80 l6 -4 M104 110 l6 -4 M104 140 l6 -4', role: 'ambient' },
-    shadow(80, 176, 44),
-  ],
-  // Zazan's stinger close up, the bulb and barb in tint as on her own
-  // drawing, and open lines round it: Queen Shot, which turns a captured
-  // human into her servant, episode 96 / chapter 224.
-  'queen-shot': [
-    ...moved(ZAZAN_TAIL, 'translate(84 96) scale(1.3) translate(-100 -76)'),
+  // The surgical tools appear later.
+  'doctor-blythe': [
     {
-      d: 'M146 70 l10 -4 M148 92 h10 M144 114 l9 5 M100 54 l-4 -9 M118 50 l2 -10',
+      d: 'M30 94Q8 71 32 45Q45 21 81 25Q132 19 141 71L126 95M46 51Q77 68 111 47L124 87L110 124L80 141L51 122L35 86Z',
+    },
+    {
+      d: 'M40 75Q54 62 68 79L54 92L42 87M89 78Q102 61 119 72L113 87L100 91Z',
+      role: 'accent',
+    },
+    {
+      d: 'M63 112L97 110M69 106V117M80 106V117M90 105V116M51 122L25 153L10 179M110 124L139 147L150 175',
+    },
+    {
+      d: 'M28 119L9 145M61 143L40 171M103 142L120 173M133 103L153 126M22 39L9 63',
       role: 'ambient',
     },
   ],
-  // Bonolenov's spear standing upright, in tint as on his stage, and on
-  // both sides of it the open lines of the music his dance plays: Battle
-  // Cantabile: Prologue, episode 96 / chapter 225. No body.
-  'battle-cantabile-prologue': [
-    ...moved(BONOLENOV_SPEAR, 'translate(-23 -4)'),
-    {
-      d: 'M58 60 Q50 70 58 80 M48 52 Q36 70 48 88 M38 44 Q22 70 38 96',
-      role: 'ambient',
-    },
-    {
-      d: 'M100 92 Q108 102 100 112 M110 84 Q122 102 110 120 M120 76 Q136 102 120 128',
-      role: 'ambient',
-    },
-    { d: 'M4 174 H156', role: 'ambient', dashed: true },
-    shadow(80, 184, 40),
-  ],
-  // A huge round boulder in tint, banded like the planet Jupiter, its far
-  // side hatched, rushing over a crater with open lines of motion behind
-  // it: Battle Cantabile: Jupiter, episode 96 / chapter 227.
-  'battle-cantabile-jupiter': [
-    { d: circle(80, 92, 46), role: 'accent' },
-    {
-      d: 'M37 76 Q80 88 123 76 M35 98 Q80 110 125 98 M42 118 Q80 128 118 118',
-      role: 'soft',
-    },
-    {
-      d: 'M112 112 l8 -6 M104 124 l8 -6 M94 132 l8 -6 M118 96 l6 -4',
-      role: 'ambient',
-    },
-    { d: 'M24 74 H6 M28 92 H4 M24 110 H6', role: 'ambient' },
-    { d: ellipse(80, 160, 66, 12), role: 'soft' },
-    {
-      d: 'M14 160 l-8 -4 M146 160 l8 -4 M40 170 l-4 8 M120 170 l4 8',
-      role: 'ambient',
-    },
-  ],
-  // Phinks's fist and forearm, the fist's outline in tint, with the open
-  // lines of his arm's turns wound round it: Ripper Cyclotron, which kills
-  // an Ant at the fifteenth turn, episode 96 / chapter 226.
-  'ripper-cyclotron': [
+  'piano-massage': [
+    ...moved(MASSAGING_HAND, 'translate(80 126) rotate(-10)'),
     ...moved(
-      accented(PHINKS_FIST),
-      'translate(80 108) scale(1.6) translate(-118 -130)',
+      softened(MASSAGING_HAND),
+      'translate(87 57) rotate(9) scale(-.84 .84)',
     ),
-    { d: 'M30 128 C14 96 34 50 80 44 C120 40 148 70 140 104', role: 'ambient' },
+    { d: 'M8 169Q69 140 151 151' },
     {
-      d: 'M24 150 C10 120 16 84 36 62 M136 128 C146 148 140 168 124 180',
+      d: 'M20 86L26 99M45 79L51 96M143 92L149 112M88 166L80 181M122 161L121 176',
       role: 'ambient',
     },
-    shadow(80, 192, 40),
   ],
-  // Kalluto's paper fan held open, its leaf in tint as on his stage, and
-  // a stream of confetti winding up from it: Dance of the Serpent's Bite,
-  // which cuts an Ant apart, episode 96 / chapter 226.
+  'hide-and-seek': [
+    {
+      d: 'M54 126C-11 132 -14 175 82 176C182 174 167 119 108 125M51 138Q-7 158 77 163Q158 160 105 136',
+      role: 'accent',
+    },
+    { d: 'M44 145L86 32Q98 10 126 26Q142 37 133 60L98 151Q68 162 44 145Z' },
+    {
+      d: 'M72 70L118 97M62 94L110 122M55 117L98 151M87 35L131 64M64 94L132 60',
+    },
+    { d: 'M27 120L53 50M116 146L147 70M100 185L136 179', role: 'ambient' },
+  ],
+  'deep-purple': [
+    {
+      d: 'M10 128L52 114L60 148Q60 176 27 174ZM12 135L55 122M58 144L149 119L152 128L57 156',
+      role: 'accent',
+    },
+    ...moved(BUNNY, 'translate(52 77) rotate(-18) scale(.88)'),
+    ...moved(BUNNY, 'translate(118 68) rotate(17) scale(.69)'),
+    {
+      d: 'M25 121C-7 105 17 75 29 89M52 105Q76 124 105 94M76 78Q91 62 86 39M74 171L121 155',
+      role: 'ambient',
+    },
+  ],
+  'hakoware': [
+    {
+      d: 'M42 84Q39 39 77 33Q116 26 119 78L107 105Q130 145 79 149Q37 147 51 105Z',
+      role: 'accent',
+    },
+    {
+      d: 'M46 64Q76 52 115 61M57 77L101 73L103 90L59 94ZM66 82L95 80M53 109L104 105',
+    },
+    {
+      d: 'M45 92Q8 51 6 76Q7 96 29 103Q13 118 48 116M114 94Q149 47 155 77L136 99Q154 113 113 114',
+    },
+    { d: 'M8 163L55 144M109 137L152 123M30 183L149 148' },
+    { d: 'M26 50L14 34M44 32L39 15M121 41L139 23', role: 'ambient' },
+  ],
+  // The contents of the cage are revealed in chapter 222.
+  'hotel-rafflesia': [
+    { d: 'M30 98Q27 56 74 53Q123 51 131 92L138 157Q91 185 23 165Z' },
+    {
+      d: 'M23 148Q78 164 136 141L138 158Q81 186 23 165ZM30 98Q87 112 131 92',
+      role: 'accent',
+    },
+    {
+      d: 'M77 54L81 154M77 54Q42 65 44 152M77 54Q112 65 115 149M76 53Q85 38 72 38Q60 40 71 53',
+    },
+    { d: 'M48 22L60 31L93 35Q108 32 122 13M65 19L81 25L103 15' },
+    { d: 'M18 88L12 122M135 62L149 95M55 181L116 177', role: 'ambient' },
+  ],
+  'queen-shot': [
+    { d: 'M11 35Q65 1 112 37Q153 59 136 108L111 94Q116 53 73 58L27 83L9 69Z' },
+    {
+      d: 'M39 24Q62 38 64 63M73 21Q96 33 89 58M112 37Q124 51 102 66M134 59L111 77',
+    },
+    {
+      d: 'M110 85Q150 91 137 120Q130 141 104 138Q71 141 32 180L85 114Q85 94 110 85ZM85 114L104 138',
+      role: 'accent',
+    },
+    {
+      d: 'M101 110L112 100M114 127L127 117M26 153L68 112M60 179L89 154',
+      role: 'ambient',
+    },
+  ],
+  'battle-cantabile-prologue': [
+    { d: 'M134 13L123 76L104 71L86 55ZM134 13L104 71', role: 'accent' },
+    { d: 'M94 65L104 72L32 184L23 178ZM79 88L91 96M73 96L85 104' },
+    {
+      d: 'M28 60Q13 84 32 109M44 69Q33 84 45 100M121 103Q145 123 119 149M109 111Q124 124 108 138',
+    },
+    {
+      d: 'M8 47Q-9 85 18 123M137 91Q170 130 131 163M65 29L48 52M88 156L70 181',
+      role: 'ambient',
+    },
+  ],
+  'battle-cantabile-jupiter': [
+    { d: circle(81, 95, 66) },
+    {
+      d: 'M23 64Q69 67 111 37M16 86Q89 88 126 47M20 118Q79 127 143 72M43 148Q110 139 146 99',
+    },
+    {
+      d: 'M17 98Q79 102 137 60M24 129Q51 132 77 123M120 103L146 87',
+      role: 'accent',
+    },
+    { d: ellipse(98, 116, 21, 10) },
+    { d: 'M86 116Q97 107 109 116' },
+    { d: 'M9 48Q40 13 89 15M71 179Q136 175 153 130', role: 'ambient' },
+  ],
+  'ripper-cyclotron': [
+    ...moved(CLOSED_FIST, 'translate(81 82) rotate(34)'),
+    { d: 'M28 99L12 153Q21 178 59 184L83 135M20 136L41 161', role: 'accent' },
+    {
+      d: 'M16 88C-6 28 112 -14 146 66Q166 120 83 152M30 57C82 -10 176 64 119 113M19 114Q68 158 111 120M119 157Q151 138 154 104',
+      role: 'ambient',
+    },
+  ],
   'dance-of-the-serpents-bite': [
-    ...moved(KALLUTO_FAN, 'translate(64 150) scale(2) translate(-110 -165)'),
     {
-      d: 'M90 98 C112 80 142 76 140 54 C138 34 110 40 112 22 C113 12 124 6 136 6',
-      role: 'soft',
+      d: 'M8 90Q32 17 117 36L83 147ZM24 103L79 144L90 126M77 139L87 160L95 155L83 135',
     },
+    { d: 'M13 78Q47 27 111 49L104 67Q64 54 28 92Z', role: 'accent' },
+    { d: 'M39 82L80 139M59 68L82 137M82 64L84 133' },
     {
-      d: 'M100 86 l4 2 M120 76 l3 3 M138 68 l4 -1 M134 42 l3 3 M116 34 l4 -1 M110 16 l3 3 M128 10 l4 1 M146 52 l3 2',
-      role: 'ambient',
+      d: 'M132 28L150 36L140 48L128 40ZM119 86L134 72L142 87L126 96ZM108 117L124 117L121 132L108 129Z',
     },
-    shadow(70, 186, 40),
+    { d: 'M10 117Q31 180 120 174M127 159Q151 148 152 116', role: 'ambient' },
   ],
-  // One of Shalnark's antennas, tip down, in tint, with open lines of aura
-  // bursting round it, and his phone small beside it: he stabs it into
-  // himself and turns Autopilot on, episode 96 / chapter 227.
   'autopilot': [
-    ...moved(accented(SHALNARK_ANTENNA), 'translate(70 150) scale(2.4)'),
+    ...moved(CONTROL_PHONE, 'translate(56 127) rotate(-14) scale(.75)'),
     {
-      d: 'M24 52 l-10 -6 M116 52 l10 -6 M14 96 h-10 M126 96 h10 M24 140 l-10 6 M70 4 V-6',
+      d: 'M91 141L113 55Q94 39 108 23Q130 11 141 35L133 56L118 57L98 144Z',
+      role: 'accent',
+    },
+    { d: 'M110 34L116 40L132 30M44 111L61 92L65 108L51 103' },
+    {
+      d: 'M13 68L28 29L39 61L72 13L67 48L89 32M115 144L148 93L137 144L151 139L124 175',
       role: 'ambient',
     },
-    ...moved(softened(SHALNARK_PHONE), 'translate(100 104) scale(0.45)'),
-    shadow(80, 180, 50),
   ],
-  // A net of silk hanging from the ceiling and closing in a dome, its
-  // outline in tint, its threads and rings soft: Love Shower, which Pike
-  // casts over Shizuku, episode 97 / chapter 227.
   'love-shower': [
     {
-      d: 'M14 166 C20 110 44 50 80 14 C116 50 140 110 146 166',
+      d: 'M13 21Q75 77 147 20L109 157Q78 184 45 155ZM33 35L68 163M69 48L82 164M105 42L94 164M132 31L102 157',
       role: 'accent',
     },
-    {
-      d: 'M80 14 C66 70 58 120 56 168 M80 14 V170 M80 14 C94 70 102 120 104 168',
-      role: 'soft',
-    },
-    {
-      d: 'M42 66 Q80 80 118 66 M28 108 Q80 126 132 108 M18 146 Q80 166 142 146',
-      role: 'soft',
-    },
-    { d: 'M0 10 H160', role: 'soft' },
-    { d: 'M10 6 l6 -6 M40 6 l6 -6 M110 6 l6 -6 M140 6 l6 -6', role: 'ambient' },
-    { d: 'M4 172 H156', role: 'ambient', dashed: true },
-    shadow(80, 182, 64),
+    { d: 'M22 63Q81 104 136 60M30 96Q79 131 124 95M39 128Q77 153 116 126' },
+    { d: 'M45 155L88 177L110 161M61 164L44 180M100 165L117 179' },
+    { d: 'M8 77L20 125M151 69L136 128', role: 'ambient' },
   ],
-  // The three inverted crosses of Feitan's suit, as a symbol, the middle
-  // one in tint, with open lines of aura rising round them: Pain Packer,
-  // which covers him once he is hurt, episode 97 / chapter 229.
   'pain-packer': [
     {
-      d: 'M76 26 H84 V116 H100 V124 H84 V160 H76 V124 H60 V116 H76 Z',
+      d: 'M25 94L28 51Q77 -11 129 47L137 94L149 158L109 178L80 146L48 178L11 156Z',
+    },
+    { d: 'M29 60L78 83L130 59M28 70L79 94L133 70M25 98L80 127L137 94' },
+    {
+      d: 'M74 32H86V54H98V64H86V78H74V64H61V54H74ZM43 79V108M33 95L53 103M115 79V108M105 103L125 95',
       role: 'accent',
     },
     {
-      d: 'M38 46 H46 V124 H58 V131 H46 V160 H38 V131 H26 V124 H38 Z M114 46 H122 V124 H134 V131 H122 V160 H114 V131 H102 V124 H114 Z',
-    },
-    { d: 'M84 26 l3 3 V113 M122 46 l3 3 V121', role: 'soft' },
-    {
-      d: 'M14 150 Q8 120 16 92 Q22 70 14 44 M146 150 Q152 120 144 92 Q138 70 146 44',
+      d: 'M12 90L6 46M143 65L150 37M26 143L43 129M34 153L52 139M108 150L121 137',
       role: 'ambient',
     },
-    { d: 'M4 166 H156', role: 'ambient', dashed: true },
-    shadow(80, 176, 60),
   ],
-  // A small sun in tint rising over the ground, its rays and the heat
-  // under it in open lines: Rising Sun, which burns Zazan to death,
-  // episode 97 / chapter 229.
   'rising-sun': [
-    { d: circle(80, 66, 30), role: 'accent' },
-    { d: circle(80, 66, 20), role: 'soft' },
+    { d: circle(80, 90, 51), role: 'accent' },
     {
-      d: 'M80 26 V12 M80 106 V120 M40 66 H26 M120 66 H134 M52 38 l-10 -10 M108 38 l10 -10 M52 94 l-10 10 M108 94 l10 10',
-      role: 'ambient',
+      d: 'M47 54Q93 24 113 76Q86 53 67 78M43 92Q46 127 82 131L65 116Q111 132 122 90',
     },
     {
-      d: 'M44 140 Q52 132 60 140 Q68 148 76 140 Q84 132 92 140 Q100 148 108 140 Q116 132 124 140',
+      d: 'M13 85L27 63L21 28L53 41L76 9L90 31L129 17L122 46L153 57L140 89L152 119L134 113L129 149L104 140L78 167L64 143L21 159L31 127L8 118Z',
+    },
+    {
+      d: 'M8 171L50 161M50 190L68 165M106 159L121 181M136 157L153 173',
       role: 'ambient',
     },
-    { d: 'M4 156 H156', role: 'ambient', dashed: true },
-    shadow(80, 168, 50),
   ],
-  // The bullet-shaped flea of Ikalgo's rifle close up, in tint, with its
-  // motion lines, and the rifle small behind it: Fleadom, fired at Killua
-  // from a high cliff, episode 100 / chapter 236.
   'fleadom': [
-    ...moved(
-      accented(IKALGO_FLEA.slice(0, 1)),
-      'translate(104 70) scale(3.6) translate(-145 -36)',
-    ),
-    { d: 'M78 112 L92 98 M70 100 L84 86 M88 124 L100 112', role: 'ambient' },
-    ...moved(softened(IKALGO_RIFLE), 'translate(-6 96) scale(0.62)'),
+    {
+      d: 'M8 134L70 89L92 116L28 165ZM50 108L71 133M61 100L83 125M66 83L94 63L125 106L98 126Z',
+    },
+    { d: ellipse(110, 84, 20, 25) },
+    {
+      d: 'M113 61L125 29Q137 13 151 25L149 43L128 69ZM120 45L142 56M137 30L145 35',
+      role: 'accent',
+    },
+    { d: 'M112 44L97 32L98 55M133 63L149 75L150 58' },
+    { d: 'M17 103L74 65M55 162L125 119M92 159L143 111', role: 'ambient' },
   ],
-  // A dragonfly flying, its fore wings in tint, another small behind it
-  // and the treetops below: Satellite Dragonflies, which keep watch from
-  // above, episode 100 / chapter 237.
   'satellite-dragonflies': [
-    ...DRAGONFLY,
-    ...moved(softened(DRAGONFLY.slice(0, 3)), 'translate(116 2) scale(0.3)'),
-    {
-      d: 'M4 172 Q14 156 26 166 Q36 150 50 164 Q62 152 74 166 Q86 154 98 166 Q112 150 124 164 Q136 154 146 166 Q152 160 156 164',
-      role: 'soft',
-    },
-    {
-      d: 'M20 176 l6 -4 M60 176 l6 -4 M100 176 l6 -4 M140 176 l6 -4',
-      role: 'ambient',
-    },
-  ],
-  // A dragonfly high above a grid laid on the ground in perspective, its
-  // fore wings in tint, the dashed lines of its sight falling on one
-  // square: Super Eye, which shows Killua's position as coordinates,
-  // episode 100 / chapter 237.
-  'super-eye': [
-    ...moved(DRAGONFLY, 'translate(80 18) scale(0.6) translate(-80 -40)'),
-    {
-      d: 'M36 120 H124 L156 186 H4 Z M58 120 L40 186 M80 120 V186 M102 120 L120 186 M28 136 H132 M18 158 H142',
-      role: 'soft',
-    },
-    { d: 'M80 72 L92 146 M80 72 L108 146', role: 'ambient', dashed: true },
-    { d: 'M88 136 H110 L116 158 H90 Z', role: 'ambient' },
-  ],
-  // A cave's ceiling with its stalactites and, from the tip of one, an
-  // octopus tentacle hanging in tint, its suckers soft, over the ripples
-  // of the lake below: Ikalgo, out of the body he moved once it was
-  // struck down, as the fight in the cave ends, episode 101 / chapter 238.
-  'living-dead-dolls': [
-    { d: 'M0 8 H160', role: 'soft' },
-    {
-      d: 'M14 8 L24 40 L34 8 M56 8 L70 58 L84 8 M112 8 L120 36 L128 8 M140 8 L146 26 L152 8',
-    },
-    {
-      d: 'M66 52 C58 76 78 90 68 112 C58 134 74 152 94 142 C106 134 100 118 88 122 M74 54 C70 78 88 92 78 114 C70 130 80 140 92 134',
-      role: 'accent',
-    },
-    {
-      d: dots([
-        [64, 80],
-        [66, 96],
-        [60, 116],
-        [64, 132],
-      ]),
-      role: 'soft',
-    },
-    {
-      d: 'M14 166 Q30 160 46 166 M60 174 Q80 166 100 174 M112 164 Q128 158 146 164',
-      role: 'ambient',
-    },
-    { d: `${circle(108, 154, 3)} ${circle(116, 144, 2)}`, role: 'ambient' },
-  ],
-  // Meleoron's tail fading out over its branch, the half still seen in
-  // tint, as on his stage: Perfect Plan, which hides him while he holds
-  // his breath, episode 102 / chapter 242.
-  'perfect-plan': [
+    ...moved(DRAGONFLY, 'translate(77 119) rotate(33) scale(1.08)'),
     ...moved(
-      MELEORON_FADING,
-      'translate(80 96) scale(1.25) translate(-76 -64)',
+      softened(DRAGONFLY.slice(0, 2)),
+      'translate(43 37) rotate(44) scale(.48)',
     ),
-    shadow(84, 186, 36),
+    ...moved(
+      softened(DRAGONFLY.slice(0, 2)),
+      'translate(129 35) rotate(20) scale(.33)',
+    ),
+    { d: 'M7 111L30 83M84 178L103 150M124 147L148 122', role: 'ambient' },
   ],
-  // A small bird in tint on Meleoron's branch, and a finger touching it,
-  // both inside the same open lines: God's Accomplice, which hides whoever
-  // he touches, episode 102 / chapter 243. No face.
-  'gods-accomplice': [
-    { d: 'M0 132 Q80 118 160 104 M0 144 Q80 130 160 116' },
+  'super-eye': [
+    { d: 'M8 84Q78 13 152 83Q81 158 8 84Z' },
+    { d: circle(81, 83, 34), role: 'accent' },
+    { d: polygon(81, 83, 16, 6) },
     {
-      d: 'M24 140 l5 -4 M64 134 l5 -4 M112 126 l5 -4 M144 120 l5 -4',
+      d: 'M65 83H47M97 83H115M73 69L64 54M89 69L98 54M72 97L63 112M89 97L98 112',
+    },
+    ...moved(softened(DRAGONFLY.slice(0, 2)), 'translate(83 152) scale(.55)'),
+    {
+      d: 'M28 53L13 39M57 37L52 18M82 32V9M107 38L119 18M130 53L149 38',
       role: 'ambient',
     },
+  ],
+  'living-dead-dolls': [
+    { d: 'M8 25L18 64L35 30L53 74L72 29L95 54L111 21L127 45L150 24' },
     {
-      d: 'M74 102 C74 82 98 74 112 84 L126 78 L120 92 C124 108 110 118 94 118 C84 118 74 112 74 102 Z M74 106 L50 116 L56 102',
+      d: 'M110 36C151 88 120 152 63 136C5 120 21 65 58 79Q78 86 62 106Q65 87 49 97Q37 115 80 114Q112 109 88 48',
       role: 'accent',
     },
-    { d: 'M92 118 V126 M102 118 V124 M84 110 Q92 114 100 112', role: 'soft' },
+    { d: circle(104, 86, 6) },
+    { d: circle(98, 102, 5) },
+    { d: circle(85, 109, 4) },
     {
-      d: 'M0 76 H52 Q64 76 64 88 Q64 100 52 100 H0 M48 78 Q56 80 56 88 Q56 96 48 98',
-      role: 'soft',
-    },
-    {
-      d: 'M10 66 Q70 50 116 62 Q138 70 132 96 M10 110 Q40 118 66 114',
+      d: 'M11 153Q36 145 81 157Q128 166 152 145M34 170Q78 186 132 167',
       role: 'ambient',
     },
   ],
-  // The small device of Rental Pod in 3/4, its outline in tint, the
-  // display soft and the side hatched, with a receipt printing out of its
-  // top: Leol borrows Flutter's abilities with it, episode 104 / chapter
-  // 248.
+  'perfect-plan': [
+    { d: 'M21 25C127 6 166 114 85 135Q45 141 36 102', role: 'accent' },
+    {
+      d: 'M36 85Q48 50 85 73M93 83Q97 99 79 102M24 46Q64 34 95 60M106 70Q121 91 101 109',
+    },
+    { d: 'M9 155L152 132M12 172L146 153L155 139M107 138L139 110' },
+    {
+      d: 'M16 68L41 65M8 83L25 80M17 104L34 101M33 124L52 120M54 159L82 154',
+      role: 'ambient',
+    },
+  ],
+  'gods-accomplice': [
+    {
+      d: 'M47 120L31 89L14 83L30 73Q49 41 72 76Q89 101 131 105L104 114L139 133L86 125Q62 142 47 120Z',
+      role: 'accent',
+    },
+    {
+      d: 'M54 87Q79 88 94 111Q57 115 54 87ZM60 128L57 146M76 131L73 144M10 151L151 136M10 166L151 153',
+    },
+    { d: 'M141 19L91 51Q77 65 76 79Q80 90 94 76L109 63L145 59' },
+    {
+      d: 'M13 123L34 120M7 109L24 106M26 42L35 55M64 26L62 48M120 80L149 78',
+      role: 'ambient',
+    },
+  ],
   'rental-pod': [
     {
-      d: 'M60 70 H96 Q100 70 100 74 V156 Q100 160 96 160 H60 Q56 160 56 156 V74 Q56 70 60 70 Z',
+      d: 'M28 81L110 59L135 157L52 179ZM110 59L121 64L144 153L135 157M36 89L104 71L114 108L46 126Z',
+    },
+    {
+      d: 'M40 77L33 24L45 30L63 16L74 22L94 12L103 60ZM46 41L84 31M52 55L90 45',
       role: 'accent',
     },
-    { d: 'M60 70 L66 64 H102 Q106 64 106 68 V150 L100 156 M100 74 L105 67' },
-    { d: 'M62 78 H94 V110 H62 Z', role: 'soft' },
-    { d: 'M68 67 L70 18 H94 L92 67', role: 'soft' },
-    { d: 'M70 18 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4', role: 'soft' },
-    { d: 'M101 96 l4 -4 M101 116 l4 -4 M101 136 l4 -4', role: 'ambient' },
-    shadow(80, 176, 40),
+    { d: circle(83, 144, 12) },
+    { d: 'M57 101L92 91M61 110L83 103M104 134L116 131' },
+    { d: 'M14 50L21 74M115 24L119 47M26 121L38 169', role: 'ambient' },
   ],
-  // Two hands held palm to palm and opened, and between them a portal of
-  // Hide and Seek standing upright, its edge in tint: Scream, which Knov
-  // closes round an Ant's head, episode 106 / chapter 251.
   'scream': [
-    ...moved(
-      KNOV_PORTAL,
-      'translate(80 104) rotate(90) scale(1.2) translate(-116 -168)',
-    ),
+    { d: ellipse(80, 96, 31, 76), role: 'accent' },
+    { d: 'M78 32Q40 108 80 162M90 49Q109 92 90 141' },
     {
-      d: 'M22 182 L30 130 Q24 96 34 74 Q40 64 46 72 L52 100 Q60 114 58 136 L56 182 M138 182 L130 130 Q136 96 126 74 Q120 64 114 72 L108 100 Q100 114 102 136 L104 182',
-    },
-    { d: 'M34 120 Q42 116 50 122 M126 120 Q118 116 110 122', role: 'soft' },
-  ],
-  // A surfboard standing on its tail in tint, a small trident harpoon
-  // beside it and rain falling across both, a wave rising behind: Inamura,
-  // episode 107 / chapter 253.
-  'inamura': [
-    ...moved(SURFBOARD, 'translate(70 104) rotate(-12)'),
-    {
-      d: 'M120 48 V176 M112 48 V60 Q120 64 128 60 V48 M120 40 V60',
-      role: 'soft',
+      d: 'M27 176L8 120L15 51Q22 34 28 51L25 103L37 78Q47 71 45 90L35 129L49 163M133 176L152 120L145 51Q138 34 132 51L135 103L123 78Q113 71 115 90L125 129L111 163',
     },
     {
-      d: 'M14 20 l-6 12 M40 10 l-6 12 M108 12 l-6 12 M140 22 l-6 12 M22 70 l-6 12 M146 80 l-6 12',
+      d: 'M22 116L27 140M138 116L133 140M34 29L48 43M127 28L112 41',
       role: 'ambient',
     },
-    {
-      d: 'M2 178 C30 166 52 186 80 176 C108 166 130 186 158 176',
-      role: 'soft',
-    },
-    shadow(80, 190, 50),
   ],
-  // A whirlpool turning in on itself and, above its centre, the trident
-  // harpoon pointing down in tint: Tornave, the move Leol calls his own,
-  // episode 107 / chapter 253.
+  'inamura': [
+    { d: 'M23 148Q5 60 118 16Q138 96 23 148ZM24 146L116 19', role: 'accent' },
+    {
+      d: 'M39 99L69 122M76 45L107 67M64 165L135 49L145 33L146 67L138 60L75 166',
+    },
+    {
+      d: 'M6 156Q35 169 66 145Q107 123 119 144Q125 113 154 94M15 175Q56 186 91 157Q121 151 133 165',
+    },
+    {
+      d: 'M12 80L28 46M41 49L57 16M119 126L141 88M78 42L88 20',
+      role: 'ambient',
+    },
+  ],
   'tornave': [
     {
-      d: 'M14 136 C14 110 146 110 146 136 C146 158 34 160 34 138 C34 122 126 122 126 138 C126 150 56 152 56 140 C56 132 104 132 104 140 C104 146 80 146 80 142',
-    },
-    {
-      d: 'M80 12 V100 M68 100 H92 M68 100 V112 L64 106 M80 100 V122 M92 100 V112 L96 106',
+      d: 'M11 57C17 10 151 18 153 65C154 106 21 114 28 66C36 33 131 42 130 68C130 93 47 90 55 66Q79 47 103 66L83 72',
       role: 'accent',
     },
+    { d: 'M11 57Q15 125 93 117Q129 113 145 85M31 104Q56 146 117 124L136 99' },
+    { d: 'M50 130Q76 163 106 141L119 126M65 146L88 173L105 143' },
     {
-      d: 'M14 136 C18 152 40 164 80 166 M146 136 C142 152 120 164 80 166',
-      role: 'soft',
-    },
-    {
-      d: 'M8 120 l-6 -6 M152 120 l6 -6 M20 108 l-4 -8 M140 108 l4 -8',
+      d: 'M6 112Q21 144 49 151M33 170L66 180M109 170L146 144',
       role: 'ambient',
     },
-    shadow(80, 180, 60),
   ],
-  // A giant wave curling over, a surfboard in tint riding its crest:
-  // Big Wall, which holds Morel under the water, episode 107 / chapter
-  // 254.
   'big-wall': [
     {
-      d: 'M4 182 C8 120 36 54 96 34 C136 22 158 44 150 64 C140 52 122 54 118 68 C114 86 128 98 142 96',
+      d: 'M5 164Q42 150 56 85C77 -3 149 16 153 85Q132 55 107 69Q86 85 120 114L98 110L120 134Q75 114 60 167',
+      role: 'accent',
     },
     {
-      d: 'M24 182 C30 130 54 80 100 62 M44 182 C50 146 70 110 104 92',
-      role: 'soft',
+      d: 'M34 166C61 143 70 34 125 46M48 173Q86 141 87 108M112 77Q142 60 144 92Q123 77 129 104',
     },
-    ...moved(SURFBOARD, 'translate(96 22) rotate(70) scale(0.4)'),
-    { d: 'M150 64 l6 -6 M146 50 l8 -2 M136 36 l6 -6', role: 'ambient' },
-    { d: 'M60 188 Q90 180 120 188 Q140 194 158 186', role: 'ambient' },
+    { d: 'M10 178Q45 183 94 160Q121 149 151 165' },
+    {
+      d: 'M7 140Q24 133 40 95M13 105L36 66M48 62L59 42M133 120L150 136',
+      role: 'ambient',
+    },
   ],
-  // Zeno's aura dragon diving head first, its horns in tint, a smaller
-  // dragon falling beside it and the palace's roofs below: Dragon Dive,
-  // which breaks the dragon apart over the palace, episode 111 / chapter
-  // 263. No eye.
   'dragon-dive': [
+    ...moved(AURA_DRAGON, 'translate(66 75) rotate(72) scale(.8)'),
     ...moved(
-      DRAGON_HEAD,
-      'translate(84 92) rotate(142) scale(0.85) translate(-80 -100)',
+      softened(AURA_DRAGON.slice(0, 2)),
+      'translate(128 106) rotate(88) scale(.37)',
     ),
     ...moved(
-      softened(DRAGON_HEAD.slice(0, 5)),
-      'translate(28 56) rotate(142) scale(0.32) translate(-80 -100)',
+      softened(AURA_DRAGON.slice(0, 2)),
+      'translate(27 122) rotate(60) scale(.3)',
     ),
     {
-      d: 'M4 184 H34 V168 L42 158 L50 168 V184 H96 V166 Q108 150 120 166 V184 H156',
+      d: 'M8 172L49 149L79 163L117 140L153 162M9 182L47 161L79 175L116 152L152 175',
+    },
+    {
+      d: 'M9 26L25 88M9 72L14 95M91 11L110 77M127 12L132 60M143 41L153 101',
       role: 'ambient',
     },
   ],
-  // The fingertips of Terpsichora, the puppet behind Neferpitou, in tint,
-  // their strings running down to Neferpitou's head, as on its stage:
-  // Neferpitou leaps at Netero in the sky, episode 111 / chapter 264. No
-  // face.
   'terpsichora': [
-    ...moved(accented(TERPSICHORA.slice(0, 1)), 'translate(10 6) scale(1.5)'),
-    ...moved(TERPSICHORA.slice(1), 'translate(10 6) scale(1.5)'),
-    ...moved(
-      softened(PITOU_HEAD.slice(0, 3)),
-      'translate(144 146) scale(0.3) translate(-80 -86)',
-    ),
-    { d: 'M18 108 l-8 6 M30 126 l-8 6 M100 34 l8 -6', role: 'ambient' },
-    { d: 'M4 188 H156', role: 'ambient', dashed: true },
-  ],
-  // The bodhisattva's open palm in tint, striking out of a ring in the air,
-  // with Netero's geta small below it: 100-Type Guanyin Bodhisattva sends
-  // Neferpitou flying, episode 111 / chapter 264.
-  'hundred-type-guanyin-bodhisattva': [
-    ...moved(
-      accented(BODHISATTVA_PALM),
-      `translate(80 72) scale(1.5) ${PALM_AT_ORIGIN}`,
-    ),
-    { d: ellipse(80, 134, 30, 8), role: 'soft' },
     {
-      d: 'M24 60 H8 M28 80 H6 M136 60 H152 M132 80 H154 M30 40 l-10 -8 M130 40 l10 -8',
+      d: 'M15 79L20 39L64 17L90 33L126 24L148 68L136 77L117 48L105 80L95 77L95 46L78 81L66 77L69 42L43 57L29 90Z',
+      role: 'accent',
+    },
+    {
+      d: 'M32 182L42 146L34 111L62 130Q86 119 106 131L131 109L123 151L133 179',
+    },
+    { d: 'M23 86L42 148M73 80L64 131M100 78L104 131M142 71L122 153' },
+    {
+      d: 'M66 158L57 176M84 153L77 184M102 154L100 170M7 117L17 153',
       role: 'ambient',
     },
-    ...moved(
-      softened(NETERO_GETA.slice(0, 4)),
-      'translate(80 168) scale(0.34) translate(-82 -115)',
-    ),
-    shadow(80, 186, 30),
   ],
-  // A wall of smoke closing into a dome over the floor, its outline in
-  // tint, and Morel's pipe small inside it: Smoky Jail shuts Shaiapouf in
-  // the throne room with him, episode 113 / chapter 270.
+  'hundred-type-guanyin-bodhisattva': [
+    ...moved(HAND_IN_PROFILE, 'translate(58 108) rotate(12) scale(-.91 .95)'),
+    ...moved(
+      softened(HAND_IN_PROFILE),
+      'translate(102 108) rotate(-12) scale(.91 .95)',
+    ),
+    {
+      d: 'M17 128Q-4 74 40 38M117 37Q157 64 144 124M33 22L52 43M80 9V35M129 16L109 45M11 155L25 145',
+      role: 'ambient',
+    },
+  ],
   'smoky-jail': [
     {
-      d: 'M14 170 Q6 150 18 138 Q10 116 28 104 Q26 80 48 74 Q54 52 80 54 Q106 52 112 74 Q134 80 132 104 Q150 116 142 138 Q154 150 146 170',
+      d: 'M32 154Q-4 139 19 109Q-3 81 30 66Q20 36 56 40Q72 10 100 37Q138 26 132 64Q160 71 142 102Q164 135 128 151Q111 175 78 158Q43 177 32 154Z',
       role: 'accent',
     },
+    { d: 'M36 135Q12 93 50 82Q40 51 77 58Q109 44 115 79Q142 98 118 131' },
+    { d: 'M48 144Q76 126 116 142M59 120Q43 105 67 92M100 122Q113 99 90 85' },
     {
-      d: 'M34 160 Q28 140 40 128 Q36 108 52 98 Q56 80 80 78 Q104 80 108 98 Q124 108 120 128 Q132 140 126 160',
-      role: 'soft',
+      d: 'M9 176L56 169M97 176L153 162M9 50L17 31M130 17L149 40',
+      role: 'ambient',
     },
-    ...moved(
-      softened(MOREL_PIPE.slice(0, 4)),
-      'translate(80 150) scale(0.46) translate(-78 -135)',
-    ),
-    { d: 'M70 50 Q64 40 72 30 M92 50 Q98 38 90 26', role: 'ambient' },
-    { d: 'M4 170 H156', role: 'ambient' },
-    shadow(80, 182, 70),
   ],
-  // Shaiapouf's two pairs of wings, the near pair in tint, with the scales
-  // shed from them drifting round as open dots: Spiritual Message, which he
-  // turns on Morel inside the smoke, episode 113 / chapter 270.
   'spiritual-message': [
-    ...moved(
-      accented(POUF_WINGS),
-      'translate(80 84) scale(0.9) translate(-78 -88)',
-    ),
-    POUF_SCALES,
+    ...moved(WINGS, 'translate(79 85) rotate(-11) scale(.96)'),
     {
-      d: 'M100 70 l8 -2 M108 92 l10 0 M100 116 l8 4 M118 60 l6 -4 M120 128 l6 4',
+      d: dots([
+        [20, 115],
+        [29, 132],
+        [15, 153],
+        [56, 149],
+        [68, 135],
+        [109, 162],
+        [133, 133],
+        [128, 178],
+        [86, 152],
+        [81, 170],
+        [43, 170],
+        [145, 110],
+      ]),
+    },
+    {
+      d: 'M8 131L17 142M34 147L45 158M91 135L96 147M115 144L126 153M139 113L148 132',
       role: 'ambient',
     },
   ],
-  // Welfin's launcher, its four missiles' tips in tint, two of them flying
-  // off on their trails: Missileman, which he readies when he senses
-  // Meleoron, episode 115 / chapter 276. No face on the launcher's head.
   'missileman': [
-    ...moved(
-      WELFIN_MISSILEMAN,
-      'translate(80 104) scale(1.5) translate(-80 -128)',
-    ),
     {
-      d: 'M50 44 Q44 30 52 18 M110 44 Q116 30 108 18',
-      role: 'ambient',
-      dashed: true,
+      d: 'M16 108L98 67L145 96L142 149L55 187L16 159ZM16 108L55 133L145 96M55 133V187',
     },
-    { d: 'M48 18 L52 10 L56 18 M104 18 L108 10 L112 18', role: 'soft' },
-    shadow(80, 172, 50),
-  ],
-  // A hand, in tint, closed round a fish-shaped dart the moment it touches,
-  // electricity crackling round it: Whirlwind, which Killua first used to
-  // catch the Ortho Siblings' last dart and names against Youpi, episode
-  // 119 / chapter 281.
-  'whirlwind': [
+    { d: circle(79, 152, 13) },
+    { d: circle(116, 136, 13) },
     {
-      d: 'M54 90 Q52 70 68 66 L100 64 Q114 64 114 78 V104 Q114 118 100 120 L72 122 Q56 122 54 108 Z',
+      d: 'M69 154L83 142L86 158ZM106 139L120 126L124 142ZM41 78L57 32L81 51ZM96 49L127 14L132 39Z',
       role: 'accent',
     },
+    { d: 'M41 78L29 99M63 63L49 90M96 49L84 71M124 42L106 66' },
+    { d: 'M11 74L40 37M100 15L86 38M145 42L130 66', role: 'ambient' },
+  ],
+  'whirlwind': [
+    ...moved(CLOSED_FIST, 'translate(69 121) rotate(-19) scale(.91)'),
     {
-      d: 'M68 66 Q62 78 68 86 M82 65 Q76 78 82 87 M96 64 Q90 78 96 88 M58 98 Q76 92 100 98',
-      role: 'soft',
+      d: 'M6 78L35 59L77 56L112 65L142 43L137 65L148 85L112 75L60 86Z',
+      role: 'accent',
     },
-    { d: 'M76 122 L72 176 M104 120 L110 176' },
-    { d: 'M54 88 Q38 82 28 92 Q38 102 54 96 M28 92 L16 84 L18 100 Z' },
-    { d: 'M114 92 H132 M128 88 L134 92 L128 96', role: 'soft' },
+    { d: circle(36, 71, 5) },
+    { d: 'M46 59L52 83M66 59L88 71L72 78' },
     {
-      d: 'M42 62 l6 6 l-6 4 l6 6 M124 52 l-6 6 l6 4 l-6 6 M130 110 l8 4 l-4 6 M40 120 l-8 2 l4 6',
+      d: 'M15 116L5 93L23 99M26 51L12 22L60 45L54 12L101 41L132 16L125 41M124 94L152 108L127 119L148 142L113 135L130 172',
       role: 'ambient',
     },
   ],
-  // A bolt of lightning lying level, in tint, with long speed lines trailing
-  // it over the ground: Speed of Lightning, Killua faster than his limits
-  // against Youpi, episode 119 / chapter 281.
   'speed-of-lightning': [
     {
-      d: 'M150 80 L106 96 L112 84 L64 104 L70 92 L14 116 L58 110 L52 122 L100 104 L94 116 Z',
+      d: 'M15 114L111 30L92 78L154 55L47 164L75 107ZM49 97L89 63L78 93',
       role: 'accent',
     },
-    { d: 'M106 96 L112 98 M64 104 L70 106', role: 'soft' },
+    { d: 'M9 71L55 62' },
+    { d: 'M54 127L7 142M96 127L144 113' },
     {
-      d: 'M60 72 H20 M92 64 H40 M70 140 H12 M100 132 H50 M130 124 H90',
+      d: 'M6 46L77 34M21 57L65 48M9 87L31 84M4 158L36 148M29 180L140 149M83 154L150 133',
       role: 'ambient',
     },
-    { d: 'M150 70 l6 -6 M154 92 l6 4 M140 62 l2 -8', role: 'ambient' },
-    { d: 'M4 164 H156', role: 'ambient', dashed: true },
   ],
-  // Several of Shaiapouf's small winged copies scattering, the largest in
-  // tint and the rest soft or muted: Beelzebub, which breaks him into
-  // hundreds of them, episode 120 / chapter 284. No faces.
   'beelzebub': [
-    { d: POUF_COPY, role: 'accent', transform: 'translate(80 72) scale(3.6)' },
+    ...moved(WINGS, 'translate(56 127) rotate(17) scale(.65)'),
+    ...moved(
+      softened(WINGS.slice(0, 1)),
+      'translate(108 59) rotate(-19) scale(.49)',
+    ),
+    ...moved(
+      softened(WINGS.slice(0, 1)),
+      'translate(34 42) rotate(-33) scale(.36)',
+    ),
+    ...moved(
+      softened(WINGS.slice(0, 1)),
+      'translate(124 144) rotate(15) scale(.37)',
+    ),
     {
-      d: 'M30 40 v16.2 M30 43.6 q-14.4 -12.6 -16.2 1.8 q5.4 7.2 16.2 -1.8 q14.4 -12.6 16.2 1.8 q-5.4 7.2 -16.2 -1.8 M128 34 v14.4 M128 37.2 q-12.8 -11.2 -14.4 1.6 q4.8 6.4 14.4 -1.6 q12.8 -11.2 14.4 1.6 q-4.8 6.4 -14.4 -1.6 M44 128 v13.5 M44 131 q-12 -10.5 -13.5 1.5 q4.5 6 13.5 -1.5 q12 -10.5 13.5 1.5 q-4.5 6 -13.5 -1.5 M122 120 v15.3 M122 123.4 q-13.6 -11.9 -15.3 1.7 q5.1 6.8 15.3 -1.7 q13.6 -11.9 15.3 1.7 q-5.1 6.8 -15.3 -1.7',
-      role: 'soft',
-    },
-    {
-      d: 'M24 86 v10.8 M24 88.4 q-9.6 -8.4 -10.8 1.2 q3.6 4.8 10.8 -1.2 q9.6 -8.4 10.8 1.2 q-3.6 4.8 -10.8 -1.2 M140 78 v11.7 M140 80.6 q-10.4 -9.1 -11.7 1.3 q3.9 5.2 11.7 -1.3 q10.4 -9.1 11.7 1.3 q-3.9 5.2 -11.7 -1.3 M60 24 v8.1 M60 25.8 q-7.2 -6.3 -8.1 0.9 q2.7 3.6 8.1 -0.9 q7.2 -6.3 8.1 0.9 q-2.7 3.6 -8.1 -0.9 M100 18 v7.2 M100 19.6 q-6.4 -5.6 -7.2 0.8 q2.4 3.2 7.2 -0.8 q6.4 -5.6 7.2 0.8 q-2.4 3.2 -7.2 -0.8',
+      d: 'M9 111L29 78M69 70L82 39M110 128L135 98M64 183L90 161',
       role: 'ambient',
     },
-    {
-      d: 'M80 160 v9 M80 162 q-8 -7 -9 1 q3 4 9 -1 q8 -7 9 1 q-3 4 -9 -1 M108 150 v7.2 M108 151.6 q-6.4 -5.6 -7.2 0.8 q2.4 3.2 7.2 -0.8 q6.4 -5.6 7.2 0.8 q-2.4 3.2 -7.2 -0.8 M52 168 v6.3 M52 169.4 q-5.6 -4.9 -6.3 0.7 q2.1 2.8 6.3 -0.7 q5.6 -4.9 6.3 0.7 q-2.1 2.8 -6.3 -0.7',
-      role: 'ambient',
-    },
-    { d: 'M64 112 l-8 8 M96 112 l8 8 M80 116 v10', role: 'ambient' },
   ],
-  // The edge of a giant hand coming down, in tint, its fingers together
-  // and the thumb folded, over open ground: First Hand, the
-  // bodhisattva's chop at the King, episode 122 / chapter 288.
   'first-hand': [
+    ...moved(HAND_IN_PROFILE, 'translate(86 86) rotate(-147) scale(1.09)'),
+    { d: 'M8 164L44 160L21 123L56 147L74 136L80 159L132 143L104 166L147 173' },
     {
-      d: 'M62 14 L100 14 L102 92 Q104 124 90 146 Q80 156 70 146 Q58 124 58 92 Z',
-      role: 'accent',
-      transform: 'rotate(-16 80 80)',
-    },
-    {
-      d: 'M70 116 Q70 136 74 146 M80 114 Q80 136 82 150 M90 116 Q92 134 88 146',
-      role: 'soft',
-      transform: 'rotate(-16 80 80)',
-    },
-    {
-      d: 'M100 62 Q116 72 112 92 Q108 100 102 96',
-      transform: 'rotate(-16 80 80)',
-    },
-    { d: 'M124 30 l12 -6 M128 52 l14 -2 M126 74 l12 4', role: 'ambient' },
-    { d: 'M4 184 H156', role: 'ambient', dashed: true },
-  ],
-  // Two of the bodhisattva's giant palms, fingers up, turned to face each
-  // other and about to meet palm to palm, the near one in tint: Third Hand,
-  // its clap on the King, episode 122 / chapter 290.
-  'third-hand': [
-    ...moved(
-      accented(BODHISATTVA_PALM),
-      `translate(56 100) scale(0.65 1.3) ${PALM_AT_ORIGIN}`,
-    ),
-    ...moved(
-      BODHISATTVA_PALM,
-      `matrix(-1 0 0 1 160 0) translate(56 100) scale(0.65 1.3) ${PALM_AT_ORIGIN}`,
-    ),
-    {
-      d: 'M80 44 V30 M80 156 V170 M73 48 l-6 -9 M87 48 l6 -9 M73 152 l-6 9 M87 152 l6 9',
+      d: 'M14 83L51 13M37 69L66 19M87 129L150 41M105 128L153 71M46 182L67 173',
       role: 'ambient',
     },
-    { d: 'M4 184 H156', role: 'ambient', dashed: true },
   ],
-  // The bodhisattva's palms raining down fingers first, one in tint, into a
-  // crater opening under them: Ninety-Ninth Hand, all its hands at once on
-  // the King, episode 125 / chapter 291.
+  'third-hand': [
+    ...moved(HAND_IN_PROFILE, 'translate(40 104) rotate(16) scale(.93)'),
+    ...moved(
+      softened(HAND_IN_PROFILE),
+      'translate(120 104) rotate(-16) scale(-.93 .93)',
+    ),
+    { d: 'M68 90L59 70L78 80L92 61L90 89M68 118L80 141L93 116' },
+    {
+      d: 'M5 45L34 64M7 65L22 75M155 45L125 64M156 69L140 76M81 22V50',
+      role: 'ambient',
+    },
+  ],
   'ninety-ninth-hand': [
     ...moved(
-      accented(BODHISATTVA_PALM),
-      `translate(80 120) rotate(180) scale(0.55) ${PALM_AT_ORIGIN}`,
+      softened(HAND_IN_PROFILE),
+      'translate(25 80) rotate(-28) scale(.49)',
     ),
     ...moved(
-      BODHISATTVA_PALM,
-      `translate(38 76) rotate(170) scale(0.45) ${PALM_AT_ORIGIN}`,
+      softened(HAND_IN_PROFILE),
+      'translate(135 80) rotate(28) scale(-.49 .49)',
+    ),
+    ...moved(HAND_IN_PROFILE, 'translate(80 60) scale(.73)'),
+    ...moved(
+      softened(HAND_IN_PROFILE),
+      'translate(43 156) rotate(-43) scale(.57)',
     ),
     ...moved(
-      BODHISATTVA_PALM,
-      `translate(122 76) rotate(190) scale(0.45) ${PALM_AT_ORIGIN}`,
-    ),
-    ...moved(
-      BODHISATTVA_PALM,
-      `translate(80 40) rotate(180) scale(0.4) ${PALM_AT_ORIGIN}`,
+      softened(HAND_IN_PROFILE),
+      'translate(117 156) rotate(43) scale(-.57 .57)',
     ),
     {
-      d: 'M4 166 Q40 162 50 176 Q80 196 110 176 Q120 162 156 166',
-      role: 'soft',
-    },
-    { d: 'M36 182 l-6 6 M124 182 l6 6 M60 190 l-2 8', role: 'ambient' },
-  ],
-  // Palm's hair wrapped into a dress and a wide-brimmed hat, the brim in
-  // tint, the orb on her forehead plain under it, as on her stage: Black
-  // Widow, in which she charges Killua, episode 124 / chapter 293. No face.
-  'black-widow': [
-    ...moved(softened(PALM_BALL), 'translate(80 64) scale(0.8)'),
-    ...accented(BLACK_WIDOW),
-    shadow(80, 186, 50),
-  ],
-  // Two of the bodhisattva's giant palms raised side by side round
-  // something unseen, the near one in tint, and the blast coming down
-  // between them in open lines: Zero Hand, episode 126 / chapter 297. No face.
-  'zero-hand': [
-    ...moved(
-      accented(BODHISATTVA_PALM),
-      `translate(50 116) rotate(-6) ${PALM_AT_ORIGIN}`,
-    ),
-    ...moved(
-      BODHISATTVA_PALM,
-      `matrix(-1 0 0 1 160 0) translate(50 116) rotate(-6) ${PALM_AT_ORIGIN}`,
-    ),
-    {
-      d: 'M80 112 V178 M76 118 L68 178 M84 118 L92 178 M72 124 L58 176 M88 124 L102 176',
+      d: 'M8 132L52 108M57 104L34 33M105 103L122 26M113 111L153 128M75 132L79 174',
       role: 'ambient',
     },
-    { d: 'M4 184 H156', role: 'ambient', dashed: true },
-    shadow(80, 194, 40),
   ],
-  // Palm's orb large, its rim in tint, and inside it, small, one of
-  // Shaiapouf's winged copies she is watching: Wink Blue, which shows her
-  // his copy coming, episode 128 / chapter 301. No eye.
-  'wink-blue': [
-    ...moved(PALM_BALL, 'translate(80 96) scale(5)'),
-    { d: POUF_COPY, role: 'soft', transform: 'translate(86 92) scale(2.4)' },
+  'black-widow': [
     {
-      d: 'M14 96 H24 M136 96 H146 M80 30 V40 M80 152 V162 M34 50 l7 7 M126 50 l-7 7',
+      d: 'M8 72Q24 58 76 52Q140 43 152 58Q128 75 82 79Q22 88 8 72Z',
+      role: 'accent',
+    },
+    { d: 'M41 58Q35 20 69 14Q105 6 115 49M43 40Q78 48 109 31' },
+    { d: circle(81, 88, 9) },
+    {
+      d: 'M52 82L58 109L38 125L60 136Q56 155 26 179Q80 166 130 183L101 136L122 119L101 109L113 76M53 119L102 142M61 133L108 118M76 151L58 171M92 152L107 171',
+    },
+    {
+      d: 'M42 89Q41 110 18 120M117 86L141 114M110 146L146 167',
+      role: 'ambient',
+    },
+  ],
+  'zero-hand': [
+    ...moved(HAND_IN_PROFILE, 'translate(37 115) rotate(-17) scale(.88)'),
+    ...moved(
+      softened(HAND_IN_PROFILE),
+      'translate(123 115) rotate(17) scale(-.88 .88)',
+    ),
+    { d: 'M59 126L66 45L79 87L97 12L103 122M68 116L80 152L93 118' },
+    { d: 'M19 21L43 62M146 24L115 65M44 15L59 51M80 9L76 54', role: 'ambient' },
+  ],
+  'wink-blue': [
+    { d: circle(81, 95, 61), role: 'accent' },
+    ...moved(
+      softened(WINGS.slice(0, 1)),
+      'translate(83 95) rotate(-17) scale(.56)',
+    ),
+    { d: 'M35 86Q43 51 79 48M54 146L43 167Q80 178 121 165L108 150' },
+    {
+      d: 'M113 133L128 114M92 142L119 119M20 49L7 34M43 29L36 13M121 26L138 11',
       role: 'ambient',
     },
   ],

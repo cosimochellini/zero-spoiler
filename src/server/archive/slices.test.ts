@@ -819,6 +819,8 @@ describe('a record drawn again later in the story', () => {
     // Three swords again at Loguetown, and one sword missing twice.
     ['roronoa-zoro', 1, 'first'],
     ['roronoa-zoro', 4, 2],
+    // The slingshot dry again after the sea.
+    ['usopp', 2, 'first'],
     // The box back after the raid.
     ['franky', 2, 0],
     // The elephant again.
@@ -1033,6 +1035,37 @@ describe('a record drawn again later in the story', () => {
     expect(drawnAt({ mode: 'chapter', chapter: 75 })).toBe(shot?.value)
   })
 
+  // #2301: he comes out of the sea at 34 (chapter 76) and lights a fire shot at
+  // Chew at 38 (chapter 83).
+  it('keeps Usopp’s slingshot dripping until he fires it at Chew', () => {
+    const usopp = filed('usopp')
+    const dripping = REDRAWINGS['usopp']?.[1]?.value
+    const drawnAt = (bookmark: Bookmark): Stroke[] =>
+      characterOf(usopp, readerFor(bookmark, 'en')).visual.strokes
+
+    expect(drawnAt(ep(34))).toBe(dripping)
+    expect(drawnAt(ep(37))).toBe(dripping)
+    expect(drawnAt(ep(38))).toBe(DRAWINGS.usopp)
+    expect(drawnAt({ mode: 'chapter', chapter: 76 })).toBe(dripping)
+    expect(drawnAt({ mode: 'chapter', chapter: 82 })).toBe(dripping)
+    expect(drawnAt({ mode: 'chapter', chapter: 83 })).toBe(DRAWINGS.usopp)
+  })
+
+  // #2297: a masked stranger at 257 (chapter 367), Usopp at 258 (chapter 368).
+  it('keeps Sogeking’s mask off Usopp until both media know him', () => {
+    const usopp = filed('usopp')
+    const stages = REDRAWINGS['usopp'] ?? []
+    const slingshot = stages[2]?.value
+    const masked = stages[3]?.value
+    const drawnAt = (bookmark: Bookmark): Stroke[] =>
+      characterOf(usopp, readerFor(bookmark, 'en')).visual.strokes
+
+    expect(drawnAt(ep(257))).toBe(slingshot)
+    expect(drawnAt(ep(258))).toBe(masked)
+    expect(drawnAt({ mode: 'chapter', chapter: 367 })).toBe(slingshot)
+    expect(drawnAt({ mode: 'chapter', chapter: 368 })).toBe(masked)
+  })
+
   it('sets the CP0 mask beside Lucci’s hat only from episode 746', () => {
     const lucci = filed('rob-lucci')
     const hat = DRAWINGS['rob-lucci']
@@ -1174,5 +1207,44 @@ describe('a record drawn again later in the story', () => {
       expect(drawnAt({ mode: 'chapter', chapter: 1033 })).toBe(cape?.value)
       expect(drawnAt({ mode: 'chapter', chapter: 1034 })).toBe(ifrit?.value)
     })
+  })
+})
+
+// Episode 912 says the bandit Shutenmaru is Ashura; the manga shows the
+// bandit in chapter 921 and names him Ashura only in 924 (#2302).
+const ashuraDrawnAt = (bookmark: Bookmark): Stroke[] =>
+  recordOf(filed('ashura-doji'), readerFor(bookmark, 'en')).visual.strokes
+
+describe('Ashura Doji’s drawing', () => {
+  const stages = REDRAWINGS['ashura-doji'] ?? []
+
+  it.each([ep(910), ep(911), { mode: 'chapter', chapter: 923 }] as const)(
+    'keeps the bandit’s kimono and katana out at %o',
+    (bookmark) => {
+      expect(ashuraDrawnAt(bookmark)).toBe(DRAWINGS['ashura-doji'])
+    },
+  )
+
+  it.each([ep(912), { mode: 'chapter', chapter: 924 }] as const)(
+    'shows them at %o',
+    (bookmark) => {
+      expect(ashuraDrawnAt(bookmark)).toBe(stages[0]?.value)
+    },
+  )
+
+  // Written out, so that swapping the two drawings fails too.
+  it('lays the folded kimono down only at episode 912', () => {
+    const kimono = 'M20 118 L104 100 L144 122 L60 142 Z'
+
+    expect(ashuraDrawnAt(ep(911))).not.toContainEqual({ d: kimono })
+    expect(ashuraDrawnAt(ep(912))).toContainEqual({ d: kimono })
+  })
+
+  it('shares no stroke with the bandit before then', () => {
+    const drawn = stages.flatMap(({ value }) => value)
+    const later = new Set(drawn.map(({ d }) => d))
+    const shared = DRAWINGS['ashura-doji'].filter(({ d }) => later.has(d))
+
+    expect(shared).toStrictEqual([])
   })
 })

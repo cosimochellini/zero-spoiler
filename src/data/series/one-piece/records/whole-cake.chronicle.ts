@@ -1,6 +1,13 @@
 import type { Dated, Story, Timeline } from '~/data/types'
 
-import { FIRST_TO_SAY_IT } from './east-blue.chronicle'
+import {
+  CAUGHT_BY_HOMIES,
+  FAKE_CUFFS,
+  FIRST_TO_SAY_IT,
+  FREE_OF_THE_HOMIES,
+  HELD_ON_THE_ROOF,
+  OUT_OF_THE_CASTLE,
+} from './east-blue.chronicle'
 
 /** The dukes bow to Momonosuke and lead everyone to the ninja: Nekomamushi, Kin’emon, Momonosuke. */
 export const NEVER_HANDED_OVER = {
@@ -247,8 +254,8 @@ export const wholeCakeChronicles = {
           en: 'Nothing sweet in his presence',
         },
         body: {
-          it: 'Davanti al sanatorio del duca, Sicilian sta buttando nel burrone un mink dopo l’altro: continuavano a dire cose dolci, gentilezza, amore, bambini, zucchero, miele, e lui non vuole sentirle. Risalite da soli, ruggisce, e quando due di loro decidono che è il suo modo di volergli bene, giù anche loro. Poi [[wanda|Wanda]] gli presenta la ciurma di Cappello di paglia, e il leone cade in ginocchio per ringraziarli di aver salvato il suo paese: non lo dimenticherà mai. Stritola [[monkey-d-luffy|Rufy]] in un garchu bollente e li fa entrare da [[inuarashi|Cane-tempesta]]. Alle sei di sera, con il duca già addormentato, si presenta gridando: Sicilian, a tutta forza! Spiega che la città vive di giorno e la foresta di notte, e si addormenta sul posto.',
-          en: 'Outside the duke’s sanatorium, Shishilian is throwing minks into the bottomless ravine one after another: they kept saying sweet things, kindness, love, babies, sugar, honey, and he will not hear them. Climb back up on your own, he roars, and when two of them decide it is his way of loving them, over they go as well. Then [[wanda|Wanda]] presents the Straw Hats, and the lion drops to his knees to thank them for saving his country: he will never forget it. He crushes [[monkey-d-luffy|Luffy]] in a scalding garchu and shows them in to [[inuarashi|Inuarashi]]. At six in the evening, with the duke already asleep, he announces himself at a shout: Shishilian, at full power! He explains that the city lives by day and the forest by night, and falls asleep on the spot.',
+          it: 'Davanti al sanatorio del duca, Sicilian sta buttando nel burrone un mink dopo l’altro: continuavano a dire cose dolci, gentilezza, amore, bambini, zucchero, miele, e lui non vuole sentirle. Risalite da soli, ruggisce, e quando due di loro decidono che è il suo modo di volergli bene, giù anche loro. Poi [[wanda|Wanda]] gli presenta la ciurma di Cappello di paglia, e il leone cade in ginocchio per ringraziarli di aver salvato il suo paese: non lo dimenticherà mai. Poi li fa entrare da [[inuarashi|Cane-tempesta]]. Alle sei di sera, con il duca già addormentato, si presenta gridando: Sicilian, a tutta forza! Spiega che la città vive di giorno e la foresta di notte, e si addormenta sul posto.',
+          en: 'Outside the duke’s sanatorium, Shishilian is throwing minks into the bottomless ravine one after another: they kept saying sweet things, kindness, love, babies, sugar, honey, and he will not hear them. Climb back up on your own, he roars, and when two of them decide it is his way of loving them, over they go as well. Then [[wanda|Wanda]] presents the Straw Hats, and the lion drops to his knees to thank them for saving his country: he will never forget it. Then he shows them in to [[inuarashi|Inuarashi]]. At six in the evening, with the duke already asleep, he announces himself at a shout: Shishilian, at full power! He explains that the city lives by day and the forest by night, and falls asleep on the spot.',
         },
       },
     },
@@ -367,8 +374,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il sovrano della notte', en: 'The ruler of the night' },
         body: {
-          it: 'Alle sei di sera, mentre [[jack|Jack]] combatte contro i Moschettieri, un grido sale dalla foresta e i Guardiani si precipitano in città dietro il loro sovrano, Gatto-vipera. L’enorme mink gatto afferra Jack per la proboscide, lo ribalta sulla schiena e si lecca le zampe. Si batte con Jack fino all’alba, poi lascia il campo a [[inuarashi|Cane-tempesta]] e dice a Jack di non farsi uccidere da lui prima della notte dopo. Dopo il gas viene crocifisso insieme al duca cane e non dice niente. Dieci giorni fa il gruppo di [[sanji|Sanji]] dissolve il gas e cura i mink, e lui viene tirato giù dalla croce privo di sensi.',
-          en: 'At six in the evening, while [[jack|Jack]] is fighting the Musketeers, a cry rises from the forest and the Guardians race into the city behind their ruler, Nekomamushi. The huge cat mink grabs Jack by the trunk, flips him onto his back and licks his paws. He fights Jack until dawn, then leaves the field to [[inuarashi|Inuarashi]], telling Jack not to let the dog kill him before the next night. After the gas he is crucified with the dog duke and says nothing. Ten days ago [[sanji|Sanji]]’s group clears the gas and cures the minks, and he is taken down from the cross unconscious.',
+          it: 'Alle sei di sera, mentre [[jack|Jack]] combatte contro i Moschettieri, un grido sale dalla foresta e i Guardiani si precipitano in città dietro il loro sovrano, Gatto-vipera. L’enorme mink gatto afferra Jack per la proboscide e lo ribalta sulla schiena. Si batte con Jack fino all’alba, poi lascia il campo a [[inuarashi|Cane-tempesta]]. Dopo il gas viene crocifisso insieme al duca cane e continua a dire di non sapere niente. Dieci giorni fa il gruppo di [[sanji|Sanji]] dissolve il gas e cura i mink, lui compreso.',
+          en: 'At six in the evening, while [[jack|Jack]] is fighting the Musketeers, a cry rises from the forest and the Guardians race into the city behind their ruler, Nekomamushi. The huge cat mink grabs Jack by the trunk and flips him onto his back. He fights Jack until dawn, then leaves the field to [[inuarashi|Inuarashi]]. After the gas he is crucified with the dog duke and goes on saying that he knows nothing. Ten days ago [[sanji|Sanji]]’s group clears the gas and cures the minks, him among them.',
         },
       },
     },
@@ -733,8 +740,11 @@ export const wholeCakeChronicles = {
         },
       },
     },
+    // Anime only: the manga first shows the sword at chapter 855 (Episode_818
+    // Anime Notes).
     {
       episode: 818,
+      source: 'episode',
       value: {
         title: { it: 'La spada nel cappello', en: 'The sword in the hat' },
         body: {
@@ -1554,8 +1564,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'A guardia dei Poneglyph', en: 'Guarding the Poneglyphs' },
         body: {
-          it: 'Nella Stanza del Tesoro, [[baron-tamago|Baron Tamago]] spiega a Smoothie perché ora i Poneglyph vadano protetti di più, mentre lei strizza una donna come uno straccio e beve quello che ne esce. Smoothie chiede perché serva proprio lei, ma è disposta lo stesso. Fino al tea party non ha altro da fare, e i Poneglyph li sorveglierà lei stessa.',
-          en: 'In the Room of Treasure, [[baron-tamago|Tamago]] explains to Smoothie why the Poneglyphs need more protection now, while she wrings a woman out like a cloth and drinks what comes out. Smoothie asks why they need her for it, but she is willing all the same. She has nothing else to do until the tea party, and she will guard the Poneglyphs herself.',
+          it: 'Nella Stanza del Tesoro, [[baron-tamago|Baron Tamago]] spiega a Smoothie perché ora i Poneglyph vadano protetti di più, mentre lei strizza una donna come uno straccio e beve quello che ne esce. Smoothie chiede perché serva proprio lei, ma è disposta lo stesso.',
+          en: 'In the Room of Treasure, [[baron-tamago|Tamago]] explains to Smoothie why the Poneglyphs need more protection now, while she wrings a woman out like a cloth and drinks what comes out. Smoothie asks why they need her for it, but she is willing all the same.',
         },
       },
     },
@@ -1778,10 +1788,7 @@ export const wholeCakeChronicles = {
       episode: 812,
       chapter: 855,
       value: {
-        title: {
-          it: 'La biblioteca dei prigionieri',
-          en: 'The Prisoner Library',
-        },
+        title: { it: 'La chiamata di Big Mom', en: 'A call from Big Mom' },
         body: {
           it: 'Mont d’Or rinchiude [[monkey-d-luffy|Rufy]] e [[nami|Nami]] dentro un libro nella biblioteca dei prigionieri, dove i Pirati di Big Mom tengono in mostra i loro prigionieri. Quando [[charlotte-linlin|Big Mom]] vuole parlare con loro, gira la pagina che li contiene perché lei possa farlo attraverso un lumacofono.',
           en: 'Mont-d’Or locks [[monkey-d-luffy|Luffy]] and [[nami|Nami]] inside a book in the Prisoner Library, where the captives of the Big Mom Pirates are kept on display. When [[charlotte-linlin|Big Mom]] wants to speak to them, he turns to the page that holds them so that she can talk to them through a Den Den Mushi.',
@@ -1909,11 +1916,12 @@ export const wholeCakeChronicles = {
           en: 'What their mother wanted',
         },
         body: {
-          it: 'Reiju si sveglia in infermeria con [[sanji|Sanji]] accanto al letto. Lui le racconta che cosa le ha fatto [[charlotte-pudding|Pudding]], e lei gli crede subito: Pudding le sembrava sospetta e stava indagando su di lei. Ma non devono mettersi in mezzo al massacro, dice. Lei non può disobbedire al loro padre. Racconta a Sanji quello che ricorda della loro madre, [[vinsmoke-sora|Sora]]: è stata felice fino alla fine e non si è pentita di nulla. Sanji è più gentile di chiunque altro, dice Reiju, e le sue manette sono finte, le ha scambiate lei. Deve tornare dai suoi amici. Non incontrerà mai più persone come loro.',
-          en: 'Reiju wakes in the infirmary with [[sanji|Sanji]] at her bedside. He tells her what [[charlotte-pudding|Pudding]] did to her, and she believes him at once: she found Pudding suspicious and had been looking into her. But they should not stand in the way of the massacre, she says. She cannot disobey their father. She tells Sanji what she remembers of their mother, [[vinsmoke-sora|Sora]]: she was happy to the end and regretted nothing. Sanji is kinder than anyone, Reiju says, and his cuffs are fakes she swapped herself. He should go back to his friends. He will never meet people like them again.',
+          it: 'Reiju si sveglia in infermeria con [[sanji|Sanji]] accanto al letto. Il suo ricordo di come è stata ferita è falso, le dice lui, e le racconta che cosa le ha fatto davvero [[charlotte-pudding|Pudding]]. Lei gli crede. Poi gli parla della loro madre, [[vinsmoke-sora|Sora]]. Sora non voleva che i figli che portava in grembo diventassero soldati senza sentimenti, e di nascosto prese un farmaco contro l’operazione. Funzionò solo con Sanji, e le costò la vita. Da bambina Reiju andava a trovarla mentre era malata, e la sentiva parlare con orgoglio di lui.',
+          en: 'Reiju wakes in the infirmary with [[sanji|Sanji]] at her bedside. Her memory of being shot is false, he says, and he tells her what [[charlotte-pudding|Pudding]] really did to her. She believes him. Then she talks to him about their mother, [[vinsmoke-sora|Sora]]. Sora did not want the sons she was carrying to become soldiers without feelings, and in secret she took a drug against the surgery. It worked only on Sanji, and it cost her her life. As a child Reiju used to visit her sickbed, and heard her speak of him with pride.',
         },
       },
     },
+    FAKE_CUFFS,
     {
       episode: 821,
       chapter: 853,
@@ -1961,31 +1969,8 @@ export const wholeCakeChronicles = {
         },
       },
     },
-    {
-      episode: 842,
-      chapter: 871,
-      value: {
-        title: { it: 'Bloccata sul tetto', en: 'Held on the roof' },
-        body: {
-          it: 'Mentre [[caesar-clown|Caesar]] cerca di portare via in volo [[capone-bege|Bege]], Reiju resta sul tetto con [[sanji|Sanji]] e [[monkey-d-luffy|Rufy]], ormai sfinito, per trattenere i Pirati di Big Mom. Vengono sopraffatti. Galette blocca tutti e tre dove si trovano, e [[charlotte-smoothie|Smoothie]] e [[charlotte-daifuku|Daifuku]] si fanno avanti. Il loro padre giace privo di sensi, e [[charlotte-linlin|Big Mom]] ha in pugno il resto della famiglia.',
-          en: 'While [[caesar-clown|Caesar]] tries to fly [[capone-bege|Bege]] away, Reiju stays on the roof with [[sanji|Sanji]] and [[monkey-d-luffy|Luffy]], who is worn out, to hold off the Big Mom Pirates. They are overwhelmed. Galette binds the three of them where they stand, and [[charlotte-smoothie|Smoothie]] and [[charlotte-daifuku|Daifuku]] close in. Their father lies unconscious, and [[charlotte-linlin|Big Mom]] has the rest of the family in her hands.',
-        },
-      },
-    },
-    {
-      episode: 843,
-      chapter: 872,
-      value: {
-        title: {
-          it: 'Fuori dal castello che crolla',
-          en: 'Out of the falling castle',
-        },
-        body: {
-          it: 'Prima che [[charlotte-linlin|Big Mom]] possa finirli, un’esplosione alla base dello Whole Cake Chateau fa crollare l’intero castello, e i Pirati di Big Mom precipitano con lui. Reiju è libera dai legami. [[sanji|Sanji]] porta [[monkey-d-luffy|Rufy]] al sicuro dentro la fortezza di [[capone-bege|Bege]], [[caesar-clown|Caesar]] porta via in volo l’alleanza, e i Vinsmoke fuggono con loro. Alle loro spalle il castello che cade si trasforma in una torta morbida.',
-          en: 'Before [[charlotte-linlin|Big Mom]] can finish them, an explosion at the foot of Whole Cake Chateau brings the whole castle down, and the Big Mom Pirates fall with it. Reiju is free of the bonds. [[sanji|Sanji]] carries [[monkey-d-luffy|Luffy]] to safety inside [[capone-bege|Bege]]’s fortress, [[caesar-clown|Caesar]] flies the alliance away, and the Vinsmokes get away with them. Behind them the falling castle turns into soft cake.',
-        },
-      },
-    },
+    HELD_ON_THE_ROOF,
+    OUT_OF_THE_CASTLE,
     {
       episode: 873,
       chapter: 898,
@@ -2076,28 +2061,8 @@ export const wholeCakeChronicles = {
         },
       },
     },
-    {
-      episode: 993,
-      chapter: 985,
-      value: {
-        title: { it: 'Prese', en: 'Caught' },
-        body: {
-          it: 'A Onigashima, Carrot, [[nami|Nami]] e [[shinobu|Shinobu]] si staccano dall’alleanza per cercare [[momonosuke|Momonosuke]] nel castello di [[kaido|Kaido]]. [[prometheus|Prometheus]] le avvista, e [[charlotte-linlin|Big Mom]], che rivuole [[zeus|Zeus]] da Nami, le insegue per i corridoi creando nuovi homie al suo passaggio. Scappano, ma gli homie le raggiungono. Carrot e Nami vengono afferrate e tenute strette.',
-          en: 'On Onigashima, Carrot, [[nami|Nami]] and [[shinobu|Shinobu]] break away from the alliance to search [[kaido|Kaido]]’s castle for [[momonosuke|Momonosuke]]. [[prometheus|Prometheus]] spots them, and [[charlotte-linlin|Big Mom]], who wants [[zeus|Zeus]] back from Nami, comes after them through the halls, making new homies as she goes. They run, but the homies catch up with them. Carrot and Nami are seized and held fast.',
-        },
-      },
-    },
-    {
-      episode: 996,
-      chapter: 987,
-      value: {
-        title: { it: 'Di nuovo libere', en: 'Free again' },
-        body: {
-          it: 'Carrot e [[nami|Nami]] sono ancora nella stretta degli homie di [[charlotte-linlin|Big Mom]], mentre la battaglia di Onigashima infuria nel castello di [[kaido|Kaido]]. Poi colgono il momento e reagiscono insieme: Carrot scarica l’elettro sugli homie e Nami li colpisce con i suoi fulmini. Gli homie mollano la presa, e le due sono di nuovo libere in mezzo alla battaglia.',
-          en: 'Carrot and [[nami|Nami]] are still in the grip of [[charlotte-linlin|Big Mom]]’s homies while the battle for Onigashima rages through [[kaido|Kaido]]’s castle. Then they see their chance and strike back together: Carrot sends electro through the homies and Nami hits them with her lightning. The homies let go, and the two of them are free again in the middle of the fighting.',
-        },
-      },
-    },
+    CAUGHT_BY_HOMIES,
+    FREE_OF_THE_HOMIES,
     {
       episode: 1009,
       chapter: 995,
@@ -2210,8 +2175,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Oltre il cancello', en: 'Through the gate' },
         body: {
-          it: 'Diciassette giorni prima che i Cappello di Paglia arrivino a Zo, dei pirati sfondano il cancello del Ducato di Mokomo e irrompono in città dietro a un mammut. Il mammut è Jack, e i suoi uomini pretendono che i mink consegnino un ninja di Wano. I mink rispondono di non conoscere nessun ninja e gli propongono di parlare in pace con il duca. Jack risponde abbattendo edifici con la proboscide e mandando avanti i suoi soldati. I mink, giovani e vecchi, li respingono con l’elettro. Quando i mink gli offrono di nuovo di trattare, Jack rifiuta e manda all’attacco i Gifters.',
-          en: 'Seventeen days before the Straw Hats reach Zou, pirates break down the gate of the Mokomo Dukedom and charge into the city behind a mammoth. The mammoth is Jack, and his men demand that the minks hand over a ninja from Wano. The minks answer that they know no such ninja, and offer to let him talk with the duke in peace. Jack answers by smashing buildings with his trunk and sending his soldiers in. The minks, young and old, drive them back with electro. When the minks offer talks again, Jack refuses and sends in the Gifters.',
+          it: 'Diciassette giorni prima che i Cappello di Paglia arrivino a Zo, dei pirati sfondano il cancello del Ducato di Mokomo e irrompono in città dietro a un mammut. Il mammut è Jack, e i suoi uomini pretendono che i mink consegnino un ninja di Wano. I mink rispondono di non conoscere nessun ninja. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. I mink, giovani e vecchi, li respingono con l’elettro. Quando i mink gli propongono di parlare con il duca, Jack rifiuta e manda all’attacco i Gifters.',
+          en: 'Seventeen days before the Straw Hats reach Zou, pirates break down the gate of the Mokomo Dukedom and charge into the city behind a mammoth. The mammoth is Jack, and his men demand that the minks hand over a ninja from Wano. The minks answer that they know no such ninja. Jack smashes buildings with his trunk and sends his soldiers in. The minks, young and old, drive them back with electro. When the minks suggest that he talk to the duke, Jack refuses and sends in the Gifters.',
         },
       },
     },
@@ -2274,7 +2239,7 @@ export const wholeCakeChronicles = {
   'raizo': [
     {
       episode: 768,
-      chapter: 824,
+      chapter: 817,
       value: {
         title: {
           it: 'Non come se lo immaginavano',
@@ -2288,7 +2253,7 @@ export const wholeCakeChronicles = {
     },
     {
       episode: 769,
-      chapter: 824,
+      chapter: 818,
       value: {
         title: { it: 'Arti ninja', en: 'Ninja arts' },
         body: {
@@ -2437,7 +2402,10 @@ export const wholeCakeChronicles = {
       episode: 1117,
       chapter: 1083,
       value: {
-        title: { it: 'Contro un ammiraglio', en: 'Against an admiral' },
+        title: {
+          it: 'Lo scontro a Mary Geoise',
+          en: 'The fight in Mary Geoise',
+        },
         body: {
           it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, due ammiragli scendono in campo contro di loro. Morley se la vede con [[ryokugyu|Ryokugyu]], mentre [[karasu|Karasu]] combatte con [[issho|Fujitora]]. Si combatte nella dimora dei Nobili Mondiali, e Ryokugyu deve trattenersi per non ferirne nessuno. Intanto [[sabo|Sabo]] è nel castello di Pangea, a caccia delle chiavi dei collari degli schiavi.',
           en: 'On the day the revolutionaries attack Mary Geoise during the Reverie, two admirals come against them. Morley takes on [[ryokugyu|Ryokugyu]], while [[karasu|Karasu]] fights [[issho|Fujitora]]. They are fighting in the home of the World Nobles, and Ryokugyu has to hold back so as not to hurt any of them. Meanwhile [[sabo|Sabo]] is inside Pangaea Castle, after the keys to the slaves’ collars.',

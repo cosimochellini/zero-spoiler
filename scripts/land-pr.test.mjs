@@ -210,7 +210,10 @@ function land(
   }
 }
 
-describe('land-pr.sh', () => {
+// Each test starts dozens of short processes, the most when GitHub's answer
+// stays UNKNOWN: 27 `gh pr view` calls. A loaded machine starts them slowly
+// (#2300).
+describe('land-pr.sh', { timeout: 30_000 }, () => {
   it("drops gh's event-listen hint and keeps its other stderr", () => {
     const { status, stderr } = land([[run(1, 'completed', 'success')]])
 

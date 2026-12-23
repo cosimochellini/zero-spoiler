@@ -161,7 +161,7 @@ export const season5Chronicles = {
     ),
     onScreen(
       [47, 269],
-      { it: 'I molti e i pochi', en: 'The many and the few' },
+      { it: 'La regina madre in custodia', en: 'The queen mother in custody' },
       {
         it: '[[olenna-tyrell|Olenna Tyrell]] pretende che l’Alto Passero liberi i nipoti, [[loras-tyrell|Loras]] e [[margaery-tyrell|Margaery]]. Lui rifiuta: le leggi degli dèi devono valere per tutti allo stesso modo. Olenna non riesce a comprarlo, e quando minaccia di fermare il cibo dei Tyrell, l’Alto Passero le dice di pensare a che cosa accade quando i molti smettono di temere i pochi. Poi [[cersei-lannister|Cersei]] lo raggiunge in una cappella più antica del Grande Tempio di Baelor per parlare del processo a Margaery. L’Alto Passero rivolge il discorso contro Cersei, entra fratello [[lancel-lannister|Lancel]], e l’Alto Passero fa prendere in custodia la regina madre da alcune septa.',
         en: '[[olenna-tyrell|Olenna Tyrell]] demands that the High Sparrow free her grandchildren, [[loras-tyrell|Loras]] and [[margaery-tyrell|Margaery]]. He refuses: the gods’ laws must apply to everyone alike. Olenna cannot buy him, and when she threatens to stop the Tyrells’ food, he tells her to think about what happens when the many stop fearing the few. Then [[cersei-lannister|Cersei]] comes to him in a chapel older than the Great Sept to talk about Margaery’s trial. The High Sparrow turns the talk on Cersei, Brother [[lancel-lannister|Lancel]] steps in, and the High Sparrow has septas take the queen mother into custody.',
@@ -289,7 +289,10 @@ export const season5Chronicles = {
     ),
     inBooks(
       [44, 262],
-      { it: 'Notizie da Roccia del Drago', en: 'News from Dragonstone' },
+      {
+        it: 'Migliaia di morti nell’assalto',
+        en: 'Thousands dead in the assault',
+      },
       {
         it: 'Lord Aurane torna da Roccia del Drago con una notizia per [[cersei-lannister|Cersei]]: la fortezza è caduta. Ser [[loras-tyrell|Loras Tyrell]] è stato ferito gravemente durante l’assalto, colpito dall’olio bollente versato dalle mura, e sta morendo. Aurane accusa Loras di aver trasformato l’attacco in un massacro: migliaia di soldati della corona sono morti nell’assalto al mastio, molti di loro cavalieri e lord. Cersei, euforica, porta lei stessa la notizia a [[margaery-tyrell|Margaery]].',
         en: 'Lord Aurane comes back from Dragonstone with news for [[cersei-lannister|Cersei]]: the fortress has fallen. Ser [[loras-tyrell|Loras Tyrell]] was grievously wounded in the assault, with boiling oil poured on him from the walls, and lies dying. Aurane blames Loras for turning the attack into a massacre: thousands of the crown’s soldiers died storming the keep, many of them knights and lords. Cersei, delighted, carries the news to [[margaery-tyrell|Margaery]] herself.',
@@ -922,7 +925,7 @@ export const season5Chronicles = {
   'emmon-frey': [
     inBooks(
       [57, 259],
-      { it: 'Un castello sotto assedio', en: 'A seat under siege' },
+      { it: 'Le lamentele di Emmon', en: 'Emmon’s complaints' },
       {
         it: 'Ser Emmon Frey, figlio di [[walder-frey|lord Walder Frey]] e marito di [[genna-lannister|Genna]], sorella di Tywin Lannister, è stato nominato lord di Delta delle Acque, ma il castello resiste ancora. Agli accampamenti Emmon mette alla prova la pazienza di [[daven-lannister|Daven Lannister]] lamentandosi che l’assedio rovinerà il suo nuovo castello. Emmon e Genna vanno a trovare il nipote di Genna, [[jaime-lannister|Jaime]], nella sua tenda, e Jaime mente dicendo che il loro figlio [[cleos-frey|Cleos]] è morto da valoroso. Emmon si lamenta dell’assedio anche con Jaime, e si indigna quando Jaime gli spiega che il lord di Delta delle Acque è vassallo di [[petyr-baelish|Petyr Baelish]], lord supremo del Tridente. Poi Genna manda via Emmon per parlare con Jaime da sola.',
         en: 'Ser Emmon Frey, [[walder-frey|Lord Walder Frey]]’s son and husband to Tywin Lannister’s sister [[genna-lannister|Genna]], has been named Lord of Riverrun, but the castle still holds out. In the camps Emmon tries the patience of [[daven-lannister|Daven Lannister]] by complaining that a siege will damage his new seat. Emmon and Genna visit Genna’s nephew [[jaime-lannister|Jaime]] in his tent, and Jaime lies that their son [[cleos-frey|Cleos]] died bravely. Emmon complains to Jaime about the siege too, and is outraged when Jaime explains that the Lord of Riverrun is a vassal of [[petyr-baelish|Petyr Baelish]], the Lord Paramount of the Trident. Then Genna sends Emmon away so that she can speak with Jaime alone.',

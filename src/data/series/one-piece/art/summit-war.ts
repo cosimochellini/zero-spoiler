@@ -33,10 +33,28 @@ const ATMOS_HORN =
 /** The ridges across one of his horns. */
 const ATMOS_RIDGES = 'M22 74 l5 -5 M30 80 l4 -6 M39 84 l3 -6'
 
-/**
- * Salome's head under the cracked horned skull, turned away: hers, and
- * Hancock's smaller.
- */
+// One side of Hancock's centre part, blunt sidelock and hanging serpent.
+const HANCOCK_SIDE: Stroke[] = [
+  {
+    d: 'M80 10 C52 4 25 21 24 61 Q24 70 21 81 M17 121 Q14 143 7 159 L22 151 L28 141 L29 148 L40 140 L43 118',
+  },
+  {
+    d: 'M80 25 Q55 37 51 59 L52 111 L43 107 L43 82 M39 65 Q37 32 65 19',
+    role: 'soft',
+  },
+  {
+    d: 'M31 46 l4 -11 M30 59 l4 -10 M24 129 l-4 14 M32 125 l-4 15 M38 124 l-3 12',
+    role: 'ambient',
+  },
+  { d: 'M54 84 Q61 98 80 106 M57 57 Q63 54 72 61', role: 'soft' },
+  { d: circle(34, 75, 5) },
+  {
+    d: 'M32 80 C8 83 7 101 23 103 Q35 105 27 111 L19 110 Q23 120 33 115 C44 109 40 98 29 96 Q14 94 25 89 L31 93 L39 89 L36 84 L28 85 Z',
+  },
+  { d: 'M25 89 L28 85 M22 99 L26 99', role: 'soft' },
+]
+
+// Salome's head under the cracked horned skull, turned away.
 const SALOME_HEAD: Stroke[] = [
   {
     d: 'M62.8 61.2 C61.2 46.8 75.6 35.6 93.2 37.2 C109.2 38.8 118.8 51.6 115.6 64.4 C114 70.8 110.8 75.6 106 78.8',
@@ -668,34 +686,27 @@ export const summitWarArt = {
     },
   ],
 
-  // Salome leaning out from her coils, her head turned away under the
-  // horned skull, with the empress's white cape sliding off her to the
-  // right, the collar standing round her neck and the far side hatched; above
-  // her, flying off, the heart Hancock makes with her hands. She comes on deck
-  // in that cape in episode 410 and turns Momonga's Marines to stone with the
-  // heart, and Salome is never far from her.
+  // The empress's hair and snake earrings above her cape and the heart
+  // she sends towards Momonga's crew on deck (410).
   'boa-hancock': [
-    ...moved(SALOME_HEAD, 'translate(-4 18) scale(0.78)'),
+    ...HANCOCK_SIDE,
+    ...moved(HANCOCK_SIDE, MIRROR),
     {
-      d: 'M58 92 C64 86 80 86 86 94 L90 84 C82 78 66 78 54 84 Z M58 92 C46 90 36 94 34 100 C44 102 54 100 58 92 M86 94 C98 94 108 98 110 104 C100 106 90 102 86 94',
+      d: 'M80 10 V25 M63 97 L60 114 L47 124 L50 138 M97 97 L100 114 L113 124 L110 138',
     },
     {
-      d: 'M34 100 C28 116 30 128 26 142 C24 150 26 156 28 158 C40 166 54 160 66 163 C80 167 92 160 106 164 C120 168 132 166 142 168 C150 160 155 148 157 136 C146 128 130 118 110 104',
+      d: 'M60 114 L69 120 M100 114 L91 120 M45 142 Q24 166 4 170 Q18 183 49 169 L64 156 M115 142 Q136 166 156 170 Q142 183 111 169 L96 156',
     },
     {
-      d: 'M52 102 C48 122 50 142 56 162 M76 96 C82 118 90 140 102 164 M98 104 C112 120 128 134 146 152',
+      d: 'M14 171 L12 180 M22 171 L20 183 M30 170 L29 183 M38 167 L38 181 M146 171 L148 180 M138 171 L140 183 M130 170 L131 183 M122 167 L122 181',
       role: 'soft',
     },
-    { d: 'M120 126 l6 -4 M128 138 l6 -4 M138 148 l6 -4', role: 'ambient' },
     {
-      d: 'M28 158 C16 166 20 180 46 184 C76 188 110 188 134 182 C154 176 158 162 154 150 C160 142 160 132 154 128 C150 126 147 130 150 134',
-    },
-    {
-      d: 'M118 46 C111 40 102 34 102 24 C102 18 106 14 111 14 C114 14 117 16 118 19 C119 16 122 14 125 14 C130 14 134 18 134 24 C134 34 125 40 118 46 Z',
+      d: 'M80 167 C72 159 56 149 56 136 C56 122 73 118 80 131 C87 118 104 122 104 136 C104 149 88 159 80 167 Z',
       role: 'accent',
     },
-    { d: 'M140 18 l8 -4 M142 30 h10 M140 42 l8 4', role: 'ambient' },
-    shadow(86, 194, 64),
+    { d: 'M64 138 Q64 130 71 131', role: 'soft' },
+    shadow(80, 193, 51),
   ],
 
   // The chain and cuffs beneath his topknot and fangs at Impel Down (430).
@@ -814,8 +825,8 @@ export const summitWarArt = {
   // Her clam-shell backpack, the one she carries her takoyaki in, sat on its
   // hinge, the ribs fanning out to a scalloped rim, the lower valve and the far
   // side hatched; from behind it, the end of a mermaid's tail curling up, the
-  // fin in her colour. A sea rabbit spits her out onto the Sunny in episode
-  // 385.
+  // fin in her colour. A sea rabbit spits her out onto the Sunny as
+  // episode 385 ends; she gives her name, and her record opens, in 386.
   'camie': [
     {
       d: 'M12.4 143.1 Q8.9 126.5 17.6 116.8 Q18.6 100.3 27.8 95.1 Q32.5 81.4 41.9 80.9 Q49.2 71.5 58 76 Q66.8 71.5 74.1 80.9 Q83.5 81.4 88.2 95.1 Q97.4 100.3 98.4 116.8 Q107.1 126.5 103.6 143.1 L64 154 H52 Z',
@@ -843,7 +854,7 @@ export const summitWarArt = {
 
   // A starfish turned three-quarters to the reader, its arms ridged and their
   // undersides showing, the tam tilted on the top arm. He rides on Camie's
-  // head from episode 385. After the timeskip he wears sunglasses and a bow
+  // head from episode 386. After the timeskip he wears sunglasses and a bow
   // tie, from 529 (ch. 610), in `summitWarRedrawn`.
   'pappag': [...PAPPAG_STAR, shadow(80, 186, 46)],
 
@@ -3221,11 +3232,10 @@ export const summitWarRedrawn: Redrawings = {
   'emporio-ivankov': [
     // The crowns plain, and beside them a gloved fist from the right whose
     // finger has become a syringe needle, in his colour: he injects Bellett
-    // with hormones and turns him into a woman at 439 (ch. 537 p. 16-17),
-    // pinned at the record's chapter, 540.
+    // with hormones and turns him into a woman at 439 (ch. 537 p. 16-17).
     {
       episode: 439,
-      chapter: 540,
+      chapter: 537,
       value: [
         ...IVANKOV_STAGE,
         ...softened(IVANKOV_CROWNS),
@@ -3246,13 +3256,11 @@ export const summitWarRedrawn: Redrawings = {
     // The crowns plain on the stage, and the Revolutionaries' plain
     // triangular pennant on a pole beside them, in his colour, with no
     // letters: he tells Luffy he is one of the army's leaders at 441
-    // (ch. 539 p. 13). The record's chapter, 540, already holds the needle,
-    // and two stages cannot share a chapter, so this one waits for 541, a
-    // chapter late. The needle hand is left out so the stage stays readable
-    // at tile size.
+    // (ch. 539 p. 13). The needle hand is left out so the stage stays
+    // readable at tile size.
     {
       episode: 441,
-      chapter: 541,
+      chapter: 539,
       value: [
         ...IVANKOV_STAGE,
         ...softened(IVANKOV_CROWNS),

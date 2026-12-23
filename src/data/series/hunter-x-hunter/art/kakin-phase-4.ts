@@ -210,7 +210,7 @@ const YOKOTANI_BOOK: Stroke[] = [
  * One of the puppets LSDF conjures, a plain figure with no face, both hands
  * out to seize the intruder.
  */
-export const LSDF_PUPPET: Stroke[] = [
+const LSDF_PUPPET: Stroke[] = [
   { d: circle(36, 34, 10) },
   { d: 'M26 48 Q36 44 46 48 L48 88 Q36 92 24 88 Z' },
   { d: 'M46 54 L60 48 M46 64 L62 62 M28 90 L22 120 M44 90 L50 120' },
@@ -242,7 +242,7 @@ export const FLOOR: Stroke[] = [
 ]
 
 /** The can and the displaced blade, chapter 399. */
-export const SWEET_HOME: Stroke[] = [
+const SWEET_HOME: Stroke[] = [
   { d: `M56 30 V86 Q56 92 70 92 Q84 92 84 86 V30 ${ellipse(70, 30, 14, 4)}` },
   { d: 'M66 24 H74 M70 54 L76 40 L80 58 Z', role: 'soft' },
   { d: 'M96 70 L130 58 L134 66 L102 80 Z M100 66 L104 82' },
@@ -842,55 +842,86 @@ export const KAKIN_PHASE_4_DRAWINGS = {
     shadow(80, 150, 40),
   ],
 
-  // The church in Meteor City in 3/4, its gabled front with the arched door
-  // in tint and the side wall turning away, hatched, and before it the
-  // small graves outside that Chrollo mentions to the priest, chapter 395.
-  // The wiki only calls it a large church: the gable, the round window and
-  // the graves' stones are drawn by convention and are a frame check. Its
-  // faith is not named, so no symbol is drawn.
+  // The church in Meteor City in 3/4, its gabled front with the arched doors
+  // in tint and the side wall turning away, and before it the small graves
+  // outside that Chrollo mentions to the priest, chapter 395. The wiki only
+  // calls it a large church: the gable, the round window and the graves'
+  // stones are drawn by convention and are a frame check. No faith's symbol is
+  // drawn.
   'all-faiths-church': [
-    { d: 'M22 150 V96 L54 50 L86 96 V150' },
-    { d: 'M86 96 L138 86 V146 L86 150 M54 50 L108 42 L138 86' },
     {
-      d: 'M96 112 l16 -12 M96 130 l28 -21 M100 144 l32 -24 M118 98 l14 -10',
-      role: 'ambient',
-    },
-    { d: circle(54, 80, 7), role: 'soft' },
-    { d: 'M42 150 V128 C42 114 66 114 66 128 V150', role: 'accent' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    {
-      d: 'M28 184 V170 Q34 162 40 170 V184 M74 188 V174 Q80 166 86 174 V188 M118 184 V170 Q124 162 130 170 V184',
+      d: 'M44 34 L112 24 L150 72 L150 144 M66 150 L150 144 M69.4 77.9 L150 72',
     },
     {
-      d: 'M20 186 Q34 180 48 186 M66 190 Q80 184 94 190 M110 186 Q124 180 138 186',
+      d: 'M80 124 V102 C80 94 90 92 90 100 V122 Z M102 122 V100 C102 92 112 90 112 98 V120 Z M124 120 V98 C124 90 134 88 134 96 V118 Z',
       role: 'soft',
     },
-    shadow(80, 158, 62),
+    {
+      d: 'M58 42 l10 12 M72 40 l14 18 M88 38 l16 20 M104 36 l16 20 M94 88 V148 M116 86 V146 M138 84 V144',
+      role: 'ambient',
+    },
+    { d: 'M10 150 V78 M70 78 V150 M4 84 L40 26 L76 84' },
+    {
+      d: 'M31 72 C31 67 35 63 40 63 C45 63 49 67 49 72 C49 77 45 81 40 81 C35 81 31 77 31 72 Z',
+    },
+    {
+      d: 'M40 63 V81 M31 72 H49 M34 65.5 L46 78.5 M46 65.5 L34 78.5',
+      role: 'soft',
+    },
+    { d: 'M26 150 V120 C26 98 54 98 54 120 V150 M40 104 V150', role: 'accent' },
+    { d: 'M20 156 H60 M20 150 V156 M60 150 V156', role: 'soft' },
+    { d: 'M88 184 V169 C88 158 103 158 103 169 V184' },
+    { d: 'M118 178 V163 C118 152 132 152 132 163 V178' },
+    { d: 'M140 190 V175 C140 164 155 164 155 175 V190' },
+    {
+      d: 'M82 184 H108 M112 178 H138 M134 190 H160 M20 178 l3 -6 l3 6 M44 186 l3 -6 l3 6',
+      role: 'ambient',
+    },
+    { d: 'M-2 150 H18 M64 150 H162', role: 'ambient' },
+    shadow(40, 160, 30),
   ],
 
-  // Uga Forest's large trees, their trunks marked with bark and hatched on
-  // the side that turns away, over the very short layer of vegetation at
-  // their feet, and before them the pile of videotapes at the corporate
-  // dump near the forest, one tape in tint: Sarasa sets off for it, chapter
-  // 396. Where the dump lies is a convention.
+  // Two of Uga Forest's huge trees, their roots spreading over the ground and
+  // the wood dark behind them, and between them the pile of videotapes from
+  // the dump near the forest, one tape in tint: Sarasa sets off for it,
+  // chapter 396. Where the dump lies is a convention.
   'uga-forest': [
-    { d: 'M18 150 C24 140 26 120 26 4 M52 150 C46 140 46 120 46 4' },
-    { d: 'M76 150 V20 M96 150 V20' },
-    { d: 'M120 150 V40 M134 150 V40' },
     {
-      d: 'M40 30 l6 -4 M40 60 l6 -4 M40 90 l6 -4 M40 120 l6 -4 M90 50 l6 -4 M90 90 l6 -4 M90 130 l6 -4 M130 70 l4 -3 M130 110 l4 -3',
+      d: 'M66 126 V8 M74 126 V6 M90 122 V10 M97 122 V8 M52 118 V14 M112 124 V12',
       role: 'ambient',
     },
-    { d: 'M32 44 q4 6 0 12 M84 70 q3 6 0 12 M126 90 q3 5 0 10', role: 'soft' },
+    { d: 'M52.7 126 L119.8 126', role: 'ambient' },
     {
-      d: 'M4 150 l4 -6 l4 6 l4 -6 l4 6 M58 150 l4 -6 l4 6 l4 -6 l4 6 M100 150 l4 -6 l4 6 l4 -6 l4 6 M140 150 l4 -6 l4 6 l4 -6 l4 6',
+      d: 'M2 168 C14 156 18 130 16 96 C16 60 12 28 8 -2 M50 -2 C44 30 44 62 48 96 C50 126 58 146 78 156 C62 158 54 162 46 170 C38 160 26 158 18 172',
+    },
+    {
+      d: 'M20 10 C24 40 24 62 22 88 M32 4 C30 34 34 58 32 80 M38 60 C36 84 40 108 38 130 M24 104 C26 122 24 138 18 154 M30 100 C32 122 32 138 34 152 M44 120 C46 134 52 146 60 154',
       role: 'soft',
     },
-    { d: 'M4 150 H156', role: 'ambient' },
-    { d: 'M60 182 C68 166 84 160 100 160 C116 160 130 168 136 182' },
-    { d: 'M78 172 L100 166 L103 176 L81 182 Z', role: 'accent' },
-    { d: 'M104 168 L124 172 L120 180 L104 178 M70 178 L84 170', role: 'soft' },
-    { d: 'M44 186 H152', role: 'ambient', dashed: true },
+    {
+      d: 'M112 150 C120 136 122 112 120 84 C120 52 116 26 112 -2 M156 -2 C152 26 150 56 152 88 C154 118 158 138 168 152 M112 150 C120 148 124 152 126 160 C134 150 142 150 150 156',
+    },
+    {
+      d: 'M126 8 C130 40 128 62 128 86 M138 0 C134 30 138 54 136 80 M130 100 C132 118 128 134 124 146 M142 94 C140 116 144 132 146 146',
+      role: 'soft',
+    },
+    {
+      d: 'M151 20 l-7 6 M149 40 l-7 6 M149 60 l-7 6 M150 80 l-7 6 M151 100 l-7 6 M154 120 l-8 6',
+      role: 'ambient',
+    },
+    {
+      d: 'M50 186 C57.8 166.4 73.3 154.5 90.9 154 M105.6 156.4 C117.8 160.8 128.1 171.2 134 186',
+    },
+    {
+      d: 'M74 158 L104 150 L110 168 L80 177 Z M80 162 L101 156 L104 164 L83 170 Z',
+      role: 'accent',
+    },
+    { d: 'M98 176 L122 172 L128 184 M98 176 L100 186' },
+    { d: 'M60 178 L74 172 L80 184 M112 164 L120 166', role: 'soft' },
+    {
+      d: 'M4 184 l3 -7 l3 7 M18 188 l3 -7 l3 7 M146 178 l3 -7 l3 7 M36 186 H150',
+      role: 'ambient',
+    },
   ],
   // #1144: the deferred names of chapters 384–400, each filed at its naming
   // scene.

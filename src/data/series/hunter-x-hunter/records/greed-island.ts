@@ -148,6 +148,12 @@ export const greedIsland: HunterSaga = {
       revealedAtEpisode: 65,
       revealedAtChapter: 144,
       name: { it: 'Gensul', en: 'Genthru' },
+      // The killer’s name, when he says he is the one.
+      shortNames: {
+        add: [
+          { episode: 64, chapter: 142, name: { it: 'Boomer', en: 'Bomber' } },
+        ],
+      },
       summary: {
         it: 'Il capo del gruppo del Boomer, che ricatta un’alleanza di giocatori con bombe Nen.',
         en: 'The leader of the Bomber group, who blackmails a player alliance with Nen bombs.',
@@ -266,7 +272,7 @@ export const greedIsland: HunterSaga = {
         it: 'La città dei casinò di Greed Island, dove Killua usa i Dadi del Rischio per vincere carte.',
         en: 'Greed Island’s casino town, where Killua uses Risky Dice to win cards.',
       },
-      visual: { art: 'dorias', tint: 'yellow' },
+      visual: { art: 'dorias', tint: 'vermilion' },
     },
     // Guidepost supplies the destination at chapter 154; the next chapter
     // shows the visited coast and lighthouse used by the drawing.
@@ -1075,8 +1081,8 @@ export const GREED_ISLAND_PLACES: Record<
     region: 'islands',
     arc: 'greed-island-arc',
     landmark: {
-      it: 'I casinò e le loro slot machine',
-      en: 'The casinos and their slot machines',
+      it: 'La torre merlata sopra le case',
+      en: 'The battlemented tower above the houses',
     },
     log: {
       it: 'Gon, Killua e Biscuit scambiano carte nei pressi della città, poi entrano in un casinò. Killua usa i Dadi del Rischio per vincere alle slot machine e a poker; Biscuit lo ferma prima che rischi ancora.',
@@ -1131,8 +1137,8 @@ export const GREED_ISLAND_PLACES: Record<
     region: 'islands',
     arc: 'greed-island-arc',
     landmark: {
-      it: 'Il negozio che vende le carte incantesimo',
-      en: 'The shop selling spell cards',
+      it: 'Le torri tonde e a strisce della città',
+      en: 'The city’s round, striped towers',
     },
     log: {
       it: 'Biscuit accompagna Gon e Killua in città. Invece di comprare gli incantesimi che i ragazzi vogliono, acquista attrezzi e li riporta tra le rocce per continuare l’allenamento.',

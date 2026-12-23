@@ -1,4 +1,17 @@
-import type { Story, Timeline } from '~/data/types'
+import type { Dated, Story, Timeline } from '~/data/types'
+
+/** Bonney is Blackbeard's prisoner until Akainu comes: Marshall D. Teach, Jewelry Bonney. */
+export const A_BARGAINING_CHIP = {
+  episode: 513,
+  chapter: 595,
+  value: {
+    title: { it: 'Merce di scambio', en: 'A bargaining chip' },
+    body: {
+      it: 'Nel Nuovo Mondo Bonney ha perso uno scontro con la ciurma di Barbanera ed è loro prigioniera. Non hanno una nave, così vogliono consegnarla alla Marina in cambio di una. Teach la prende in giro. Poi [[van-augur|Van Ooger]] vede che a guidare la Marina c’è [[sakazuki|Akainu]], e la ciurma fugge, abbandonando Bonney incatenata.',
+      en: 'In the New World Bonney has lost a fight with Blackbeard’s crew and is their prisoner. They have no ship, so they plan to hand her over to the Marines in exchange for one. Teach teases her. Then [[van-augur|Van Augur]] sees that [[sakazuki|Akainu]] is leading the Marines, and the crew flees, leaving Bonney behind in chains.',
+    },
+  },
+} satisfies Dated<Story>
 
 /** The dated stories for the characters the Skypiea saga introduces. */
 export const skypieaChronicles = {
@@ -46,19 +59,7 @@ export const skypieaChronicles = {
         },
       },
     },
-    {
-      episode: 513,
-      value: {
-        title: {
-          it: 'Un primo passo nel Nuovo Mondo',
-          en: 'A first step into the New World',
-        },
-        body: {
-          it: 'I Pirati di Barbanera circondano [[jewelry-bonney|Bonney]] su un’isola isolata e passano il tempo a prenderla in giro, senza fretta, certi che nessuno li disturberà così addentro nel Nuovo Mondo. Si sbagliano: compare [[sakazuki|Akainu]], e la ciurma che ha appena umiliato una compagna rookie si disperde senza combattere, portandosi via ogni piano per lei nella fuga. È un primo passo piccolo, quasi casuale, di Teach nel Nuovo Mondo: nessuna grande vittoria, solo la prova che perfino la ciurma di Teach sa ancora da quale ammiraglio scappare.',
-          en: 'The Blackbeard Pirates corner [[jewelry-bonney|Bonney]] on a lonely island and pass the time teasing her, unhurried, certain no one will interrupt this far into the New World. They are wrong: [[sakazuki|Akainu]] appears, and the crew that has just humiliated a fellow rookie scatters without a fight, dragging their plans for her away in the escape. It is a small, almost accidental first step for Teach into the New World: no great victory, only proof that even Teach’s crew still knows which admiral to run from.',
-        },
-      },
-    },
+    A_BARGAINING_CHIP,
     // Kuzan's flashback and Law's defeat at Winner Island are both told in
     // chapter 1081.
     {
@@ -80,14 +81,15 @@ export const skypieaChronicles = {
   'bartholomew-kuma': [
     {
       episode: 151,
+      chapter: 234,
       value: {
         title: {
           it: 'Un frate alla convocazione',
           en: 'A friar at the summons',
         },
         body: {
-          it: 'A Mary Geoise, [[sengoku|Sengoku]] convoca quel che resta dei Sette Corsari, e tra loro arriva una figura enorme in un cappotto da frate: Bartholomew Kuma, una zampa stampata su ogni guanto, una Bibbia legata sulla schiena. Non dice nulla oltre il dovere, immobile mentre un altro Corsaro fa combattere due marine per pura noia, tanto per passare il tempo. Un tempo pirata con una taglia di 296 milioni, Kuma ora risponde alla chiamata del Governo Mondiale come un soldato: silenzioso, indecifrabile, e ubbidiente a qualunque cosa venga dopo.',
-          en: 'At Mary Geoise, [[sengoku|Sengoku]] convenes what is left of the Seven Warlords, and a towering figure in a friar’s coat arrives among them: Bartholomew Kuma, a paw printed on each glove, a Bible strapped to his back. He says nothing beyond what duty requires, standing perfectly still while another Warlord toys with two marines out of sheer boredom just to pass the time. Once a pirate with a bounty of 296 million, Kuma now answers to the World Government’s summons like a soldier: silent, unreadable, and utterly obedient to whatever comes next.',
+          it: 'A Mary Geoise, [[sengoku|Sengoku]] convoca quel che resta dei Sette Corsari, e tra loro arriva una figura enorme in un cappotto da frate: Bartholomew Kuma, una zampa stampata su ogni guanto, una Bibbia con sé. Mentre aspettano, un altro Corsaro fa combattere due marine per pura noia. Un tempo pirata con una taglia di 296 milioni, Kuma ora risponde alla chiamata del Governo Mondiale.',
+          en: 'At Mary Geoise, [[sengoku|Sengoku]] convenes what is left of the Seven Warlords, and a towering figure in a friar’s coat arrives among them: Bartholomew Kuma, a paw printed on each glove, a Bible with him. While they wait, another Warlord makes two marines fight out of sheer boredom. Once a pirate with a bounty of 296 million, Kuma now answers the World Government’s summons.',
         },
       },
     },
@@ -120,10 +122,7 @@ export const skypieaChronicles = {
     {
       episode: 405,
       value: {
-        title: {
-          it: 'Uno alla volta, spariscono tutti',
-          en: 'One by one, they vanish',
-        },
+        title: { it: 'Una parola con Rayleigh', en: 'A word with Rayleigh' },
         body: {
           it: 'A Sabaody, il vero Kuma raggiunge finalmente i Cappelli di Paglia, e la loro fuga finisce prima ancora di cominciare. Uno dopo l’altro li tocca con una zampa e li scaglia nel cielo verso luoghi che nessuno di loro ha scelto: prima [[roronoa-zoro|Zoro]], poi tutti gli altri, ciascuno sparisce a metà di una parola, a metà di un grido, più in fretta di quanto [[monkey-d-luffy|Rufy]] riesca ad afferrarli. Dice a [[silvers-rayleigh|Rayleigh]] qualcosa che il vecchio fatica a credere, poi si volta per ultimo verso Rufy, promettendogli che non si rivedranno mai più prima di sparire a sua volta nella luce.',
           en: 'At Sabaody, the real Kuma finally reaches the Straw Hats, and the crew’s escape ends before it begins. One by one he touches them with a paw and sends them tumbling through the sky to places none of them chose: [[roronoa-zoro|Zoro]] first, then the rest, each vanishing mid-word, mid-scream, faster than [[monkey-d-luffy|Luffy]] can reach for them. He tells [[silvers-rayleigh|Rayleigh]] something the old man is reluctant to believe, then turns to Luffy last of all, promising they will never meet again before he too disappears into the light.',
@@ -159,13 +158,10 @@ export const skypieaChronicles = {
     {
       episode: 151,
       value: {
-        title: {
-          it: 'Radunare i lupi in una stanza',
-          en: 'Herding wolves into one room',
-        },
+        title: { it: 'Due dei sei rimasti', en: 'Two of the six who are left' },
         body: {
-          it: 'A Mary Geoise, l’Ammiraglio in capo Sengoku presiede un summit di quel che resta dei Sette Corsari, per scegliere il sostituto di [[crocodile|Crocodile]] dopo la sua caduta ad Alabasta. Due arrivano come convocati: un uomo con un cappotto di piume che per noia fa combattere due marine, e [[bartholomew-kuma|Kuma]], silenzioso come un muro. Poi un terzo entra semplicemente senza essere stato chiamato: [[dracule-mihawk|Mihawk]], che vuole solo osservare, curioso della ciurma che ha abbattuto Crocodile. Sengoku ordina al primo di fermarsi e ammette, tra sé, che tenere tre Corsari nella stessa stanza è già come radunare lupi.',
-          en: 'At Mary Geoise, Fleet Admiral Sengoku chairs a summit of what is left of the Seven Warlords, choosing [[crocodile|Crocodile]]’s replacement after his fall in Alabasta. Two arrive as summoned: a man in a feathered coat who toys with two marines out of boredom, and [[bartholomew-kuma|Kuma]], silent as a wall. Then a third simply walks in uninvited, [[dracule-mihawk|Mihawk]], who wants only to watch, curious about the crew that took Crocodile down. Sengoku orders the first man to stand down and admits, privately, that keeping three Warlords in one room already feels like herding wolves.',
+          it: 'A Mary Geoise, l’Ammiraglio in capo Sengoku presiede un summit di quel che resta dei Sette Corsari, per scegliere il sostituto di [[crocodile|Crocodile]] dopo la sua caduta ad Alabasta. Due arrivano come convocati: un uomo con un cappotto di piume che per noia fa combattere due marine, e [[bartholomew-kuma|Kuma]]. Sengoku ordina al primo di fermarsi, e si stupisce che dei sei rimasti ne siano venuti anche solo due. Poi un terzo entra semplicemente senza essere stato chiamato: [[dracule-mihawk|Mihawk]], che vuole solo osservare, curioso della ciurma che ha abbattuto Crocodile.',
+          en: 'At Mary Geoise, Fleet Admiral Sengoku chairs a summit of what is left of the Seven Warlords, choosing [[crocodile|Crocodile]]’s replacement after his fall in Alabasta. Two arrive as summoned: a man in a feathered coat who toys with two marines out of boredom, and [[bartholomew-kuma|Kuma]]. Sengoku orders the first man to stop, and is surprised that even two of the six who are left have come. Then a third simply walks in uninvited, [[dracule-mihawk|Mihawk]], who wants only to watch, curious about the crew that took Crocodile down.',
         },
       },
     },
@@ -249,12 +245,13 @@ export const skypieaChronicles = {
       },
     },
     {
-      episode: 434,
+      episode: 417,
+      chapter: 523,
       value: {
         title: { it: 'Ventitré navi, sparite', en: 'Twenty-three ships, gone' },
         body: {
-          it: 'Un marine riferisce a [[sengoku|Sengoku]] che si sono perse le tracce di tutte e ventitré le navi incaricate di sorvegliare Barbabianca: sparite in un istante, quasi certamente affondate dalla sua stessa flotta. È il segnale più chiaro che Barbabianca si sta muovendo, e si muove verso la guerra. Gli ufficiali già in preparazione per lo scontro ammettono che qualunque cosa accada, vittoria o sconfitta, il mondo intero se lo ricorderà. Barbabianca non ha ancora sparato un colpo, eppure tutta la Rotta Maggiore sa già esattamente dove è diretto: verso Impel Down, e [[portgas-d-ace|Ace]].',
-          en: 'A marine reports to [[sengoku|Sengoku]] that contact has been lost with all twenty-three ships assigned to watch Whitebeard: gone in an instant, most likely taken out by his own fleet. It is the clearest sign yet that Whitebeard is moving, and moving to war. Officers already bracing for the coming battle admit that whatever happens next, win or lose, the whole world will remember it. Whitebeard has not fired a single shot yet, and the entire Grand Line already knows exactly where he is headed: toward Impel Down, and [[portgas-d-ace|Ace]].',
+          it: 'Un marine riferisce a [[sengoku|Sengoku]] che si sono persi i contatti con tutte e ventitré le navi incaricate di sorvegliare Barbabianca: sparite in un istante, quasi certamente affondate dalla sua stessa ciurma. I Pirati di Barbabianca si sono mossi, e con loro altre ciurme del Nuovo Mondo. Sengoku ordina di sorvegliare la prigione dove è rinchiuso [[portgas-d-ace|Ace]], nel caso Barbabianca provi a liberarlo.',
+          en: 'A marine reports to [[sengoku|Sengoku]] that contact has been lost with all twenty-three ships assigned to watch Whitebeard: gone in an instant, most likely taken out by his own crew. The Whitebeard Pirates are on the move, and so are other crews in the New World. Sengoku orders a guard on the prison where [[portgas-d-ace|Ace]] is held, in case Whitebeard tries to break him out.',
         },
       },
     },
@@ -298,13 +295,10 @@ export const skypieaChronicles = {
       episode: 151,
       chapter: 234,
       value: {
-        title: {
-          it: 'Mani che si muovono da sole',
-          en: 'Hands that move by themselves',
-        },
+        title: { it: 'Colpi che nessuno ha scelto', en: 'Blows nobody chose' },
         body: {
-          it: 'A Mary Geoise, un uomo alto in un cappotto piumato arriva per il summit dei Corsari e trova l’attesa noiosa. Doflamingo alza due dita, e due marine sull’attenti si scagliano l’uno contro l’altro, scambiandosi colpi che nessuno dei due ha scelto, con le mani che si muovono da sole. Gli viene detto di smettere; Doflamingo scrolla le spalle e dice di essere venuto solo perché i suoi affari sull’isola andavano così bene da annoiarlo. Nessuno nella sala sa ancora come ci riesca, né fin dove possa arrivare.',
-          en: 'At Mary Geoise, a tall man in a feathered coat arrives for the Warlord summit and finds the wait tedious. Doflamingo raises two fingers, and two marines standing at attention suddenly turn on each other, trading blows neither of them chose, their hands moving by themselves. He is told to stop; Doflamingo shrugs and says he only came because his own island business was running smoothly enough to bore him. No one in the room yet knows how he does it, or how far it goes.',
+          it: 'A Mary Geoise, un uomo alto in un cappotto piumato arriva per il summit dei Corsari e trova l’attesa noiosa. Per passare il tempo fa scagliare due marine l’uno contro l’altro, a scambiarsi colpi che nessuno dei due ha scelto. Gli viene detto di smettere. Cominciata la riunione, Doflamingo racconta che gli affari sulla sua isola vanno bene.',
+          en: 'At Mary Geoise, a tall man in a feathered coat arrives for the Warlord summit and finds the wait tedious. To pass the time he makes two marines go for each other, trading blows neither of them chose. He is told to stop. Once the meeting begins, Doflamingo says that business on his island is going well.',
         },
       },
     },
@@ -404,6 +398,7 @@ export const skypieaChronicles = {
     },
     {
       episode: 183,
+      chapter: 281,
       value: {
         title: { it: 'La gomma non conduce', en: 'Rubber does not conduct' },
         body: {
@@ -557,6 +552,7 @@ export const skypieaChronicles = {
     },
     {
       episode: 185,
+      chapter: 283,
       value: {
         title: { it: 'Uno scudo di piume', en: 'A shield of feathers' },
         body: {
@@ -619,15 +615,16 @@ export const skypieaChronicles = {
       episode: 156,
       chapter: 242,
       value: {
-        title: { it: 'Multati per tutto', en: 'Fined for everything' },
+        title: { it: 'Multati sulla spiaggia', en: 'Fined on the beach' },
         body: {
-          it: 'I White Berets arrivano sulla spiaggia per la tassa d’ingresso che la ciurma di Cappello di paglia non ha mai pagato. Mentre tutti si preoccupano per [[nami|Nami]], McKinley, il loro capitano, trova un reato in ogni cosa: possedere un waver, colpire un pesce raro che stava per mangiare [[conis|Konis]], le parole di [[roronoa-zoro|Zoro]] sul tagliarlo a pezzi, e infine sdraiarsi a dormire, che è inquinamento. [[usopp|Usop]] cerca di tenere la pace. Poi Nami torna, sente quanto costa la tassa e investe McKinley con il suo waver. I suoi uomini attaccano [[monkey-d-luffy|Rufy]] e vengono battuti subito, e McKinley ride: ormai sono criminali di seconda classe, e a giudicarli saranno i sacerdoti di Upper Yard.',
-          en: 'The White Berets reach the beach over the entry fee the Straw Hats never paid. While the crew worries about [[nami|Nami]], McKinley, their captain, finds a crime in everything they do: owning a Waver, hitting a rare fish that was about to eat [[conis|Conis]], [[roronoa-zoro|Zoro]] talking about cutting him, and finally lying down to sleep, which is pollution. [[usopp|Usopp]] tries to keep the peace. Then Nami comes back, hears the size of the fee and runs McKinley over with her Waver. His men attack [[monkey-d-luffy|Luffy]] and are beaten at once, and McKinley laughs: they are criminals of the second class now, and the priests of Upper Yard will judge them.',
+          it: 'I White Berets arrivano sulla spiaggia per la tassa d’ingresso che la ciurma di Cappello di paglia non ha mai pagato. McKinley, il loro capitano, annuncia la multa, che per la ciurma è troppo alta. Poi [[nami|Nami]] torna sulla spiaggia, sente da [[usopp|Usop]] di quanto si tratta e investe McKinley con il suo waver: un reato di quinta classe, da punire alla deriva su una nuvola. I White Berets attaccano e vengono battuti senza fatica, e McKinley avverte la ciurma: ormai sono criminali di seconda classe, e a giudicarli saranno i sacerdoti di Upper Yard.',
+          en: 'The White Berets reach the beach over the entry fee the Straw Hats never paid. McKinley, their captain, announces the fine, and it is more than the crew can pay. Then [[nami|Nami]] comes back to the beach, hears the sum from [[usopp|Usopp]] and runs McKinley over with her Waver: a crime of the fifth class, punished by being set adrift on a cloud. The White Berets attack and are beaten with ease, and McKinley warns the crew: they are criminals of the second class now, and the priests of Upper Yard will judge them.',
         },
       },
     },
     {
       episode: 182,
+      chapter: 279,
       value: {
         title: { it: 'Perché ha servito', en: 'Why he served' },
         body: {
@@ -638,6 +635,7 @@ export const skypieaChronicles = {
     },
     {
       episode: 186,
+      chapter: 286,
       value: {
         title: {
           it: 'Prima la gente, poi i bagagli',
@@ -698,8 +696,8 @@ export const skypieaChronicles = {
           en: 'The dog at the priest’s side',
         },
         body: {
-          it: 'Un intruso fugge per l’Upper Yard con un sacerdote alle calcagna, e un cane enorme dal pelo chiaro esce ululando dalla foresta per unirsi alla caccia. L’uomo per poco non finisce fra le fauci del cane, ma un secondo sacerdote, in groppa a un uccello, lo allontana con un calcio e si lancia lui stesso sull’uomo. Poi un colpo di bazooka di [[wyper|Wiper]] disperde gli inseguitori, e quello che sembra un fulmine abbatte l’intruso. Più tardi, al tramonto, il cane siede ansimando accanto al suo padrone, mentre il sacerdote sente che gli shandia attaccano la foresta. Lo chiama Holy, gli chiede se sente le voci dei caduti e dice che gli assalitori non vedranno l’alba.',
-          en: 'A trespasser runs for his life across Upper Yard with a priest on his heels, and an enormous pale dog comes howling out of the forest to join the chase. The man very nearly ends up in the dog’s jaws, but a second priest, riding a bird, kicks the dog aside and goes for the man himself. Then a bazooka shell from [[wyper|Wyper]] scatters the pursuers, and what seems to be a bolt of lightning strikes the trespasser down. Later, as the sun sets, the dog sits panting beside his master while the priest senses that the Shandia are raiding the forest. He calls the dog Holy, asks him whether he can hear the voices of the fallen, and says the raiders will not see the dawn.',
+          it: 'Un intruso fugge per l’Upper Yard con un sacerdote alle calcagna, e un cane enorme dal pelo chiaro esce ululando dalla foresta per unirsi alla caccia. L’uomo per poco non finisce fra le fauci del cane, ma un secondo sacerdote, in groppa a un uccello, lo allontana con un calcio e si lancia lui stesso sull’uomo. Poi un colpo di bazooka di [[wyper|Wiper]] disperde gli inseguitori, e quello che sembra un fulmine abbatte l’intruso. Più tardi il cane siede ansimando accanto al suo padrone, mentre il sacerdote sente che gli shandia attaccano la foresta. Lo chiama Holy e dice che gli assalitori non vedranno l’alba.',
+          en: 'A trespasser runs for his life across Upper Yard with a priest on his heels, and an enormous pale dog comes howling out of the forest to join the chase. The man very nearly ends up in the dog’s jaws, but a second priest, riding a bird, kicks the dog aside and goes for the man himself. Then a bazooka shell from [[wyper|Wyper]] scatters the pursuers, and what seems to be a bolt of lightning strikes the trespasser down. Later the dog sits panting beside his master while the priest senses that the Shandia are raiding the forest. He calls the dog Holy, and says the raiders will not see the dawn.',
         },
       },
     },

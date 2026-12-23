@@ -278,14 +278,14 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 33,
     chapter: 210,
-    title: 'A third judge',
+    title: 'The third judge',
   },
   {
     id: 'tywin-lannister',
     medium: 'show',
     episode: 36,
     chapter: 214,
-    title: 'The deal',
+    title: 'A bounty on the Hound',
   },
   {
     id: 'tywin-lannister',
@@ -425,7 +425,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 32,
     chapter: 202,
-    title: 'Left-handed',
+    title: 'The sparring partner',
   },
   {
     id: 'bronn',
@@ -678,7 +678,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 35,
     chapter: 212,
-    title: 'The wedding at the tower',
+    title: 'Not at the Eyrie',
   },
   {
     id: 'lysa-arryn',
@@ -763,7 +763,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 33,
     chapter: 210,
-    title: 'The third judge',
+    title: 'Tywin needs Dorne',
   },
   {
     id: 'oberyn-martell',
@@ -882,7 +882,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 38,
     chapter: 214,
-    title: 'Trial by battle',
+    title: 'With his bare hands',
   },
   {
     id: 'gregor-clegane',
@@ -897,7 +897,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 31,
     chapter: 206,
-    title: 'The golden hand',
+    title: 'No longer a Lannister',
   },
   {
     id: 'jaime-lannister',
@@ -911,7 +911,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 33,
     chapter: 206,
-    title: 'In the Great Sept',
+    title: 'Jaime refuses to kill Tyrion',
   },
   {
     id: 'jaime-lannister',
@@ -981,7 +981,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 32,
     chapter: 204,
-    title: 'At the wedding feast',
+    title: 'Cersei’s question',
   },
   {
     id: 'brienne-of-tarth',
@@ -1157,7 +1157,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 40,
     chapter: 218,
-    title: 'The inn at the crossroads',
+    title: 'Passage to Braavos',
   },
   {
     id: 'sandor-clegane',
@@ -1227,7 +1227,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 31,
     chapter: 218,
-    title: 'The king’s colours',
+    title: 'Killed like Lommy',
   },
   {
     id: 'polliver',
@@ -1656,7 +1656,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 38,
     chapter: 199,
-    title: 'Mole’s Town',
+    title: 'Ygritte spares Gilly',
   },
   {
     id: 'ygritte',
@@ -2014,14 +2014,14 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 38,
     chapter: 216,
-    title: 'The king’s papers',
+    title: 'A girl for the Dreadfort',
   },
   {
     id: 'ramsay-snow',
     medium: 'show',
     episode: 32,
     chapter: 284,
-    title: 'The hunt',
+    title: 'Roose comes home',
   },
   {
     id: 'ramsay-snow',
@@ -2056,7 +2056,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 32,
     chapter: 284,
-    title: 'Jealousy',
+    title: 'The hunt',
   },
   {
     id: 'myranda',

@@ -555,7 +555,7 @@ export const yorknewCity: HunterSaga = {
         it: 'La casa d’aste di York Shin City dove Gon e Killua sperano di comprare il gioco della scheda di memoria di Ging.',
         en: 'The Yorknew City auction house where Gon and Killua hope to buy the game on Ging’s memory card.',
       },
-      visual: { art: 'southernpiece-auction-house', tint: 'ivory' },
+      visual: { art: 'southernpiece-auction-house', tint: 'teal' },
     },
     // The chapters name it from 79; the episodes first in 57, which adapts
     // chapter 112, where the Troupe waits in its lobby.
@@ -569,7 +569,7 @@ export const yorknewCity: HunterSaga = {
         it: 'L’albergo di York Shin City dove alloggiano Neon e le sue guardie del corpo.',
         en: 'The Yorknew City hotel where Neon and her bodyguards stay.',
       },
-      visual: { art: 'hotel-beitacle', tint: 'cyan' },
+      visual: { art: 'hotel-beitacle', tint: 'red' },
     },
     {
       id: 'yorknew-city',
@@ -607,7 +607,7 @@ export const yorknewCity: HunterSaga = {
         it: 'L’edificio di York Shin City dove si tiene l’asta sotterranea.',
         en: 'The building in Yorknew City where the Underground Auction is held.',
       },
-      visual: { art: 'cemetery-building', tint: 'ivory' },
+      visual: { art: 'cemetery-building', tint: 'yellow' },
     },
   ],
   dossiers: {
@@ -1664,7 +1664,10 @@ export const YORKNEW_CITY_PLACES: Record<
     form: 'building',
     region: 'mainland',
     arc: 'yorknew-city-arc',
-    landmark: { it: 'L’ingresso sorvegliato', en: 'The guarded entrance' },
+    landmark: {
+      it: 'Le due torri con la luce nel mezzo',
+      en: 'The twin towers with the light between them',
+    },
     log: {
       it: 'Qui si tiene l’asta sotterranea. Dalzorne manda tre guardie del corpo all’asta e ne mette due all’ingresso principale e due a quello posteriore.',
       en: 'The Underground Auction is held here. Dalzollene sends three bodyguards in to attend it and posts two at the front entrance and two at the back.',
@@ -1676,8 +1679,8 @@ export const YORKNEW_CITY_PLACES: Record<
     region: 'mainland',
     arc: 'yorknew-city-arc',
     landmark: {
-      it: 'Il catalogo della casa d’aste',
-      en: 'The auction house’s catalogue',
+      it: 'L’edificio di vetro della casa d’aste',
+      en: 'The glass building of the auction house',
     },
     log: {
       it: 'Qui verrà messo all’asta il gioco della scheda di memoria di Ging. Per raccogliere i soldi, Gon usa la sua licenza Hunter.',
@@ -1689,7 +1692,10 @@ export const YORKNEW_CITY_PLACES: Record<
     form: 'building',
     region: 'mainland',
     arc: 'yorknew-city-arc',
-    landmark: { it: 'L’atrio dell’albergo', en: 'The hotel lobby' },
+    landmark: {
+      it: 'La cupola illuminata in cima all’albergo',
+      en: 'The lit dome at the top of the hotel',
+    },
     log: {
       it: 'Qui alloggiano Neon e le sue guardie del corpo. Membri della Brigata Fantasma, con Gon e Killua prigionieri, aspettano nell’atrio gli altri che sono andati dietro a Squala.',
       en: 'Neon and her bodyguards stay here. Phantom Troupe members, holding Gon and Killua, wait in its lobby for the others, who went after Squala.',

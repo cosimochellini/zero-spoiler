@@ -26,12 +26,12 @@ const RECORDS = [
   { id: 'cerberus-thriller-bark', episode: 339, chapter: 444 },
   { id: 'buhichuck', episode: 341, chapter: 447 },
   { id: 'thriller-bark', episode: 343, chapter: 449 },
-  { id: 'kumashi', episode: 345, chapter: 449 },
+  { id: 'kumashi', episode: 345, chapter: 451 },
   { id: 'john', episode: 345, chapter: 455 },
   { id: 'jigoro', episode: 346, chapter: 452 },
   { id: 'tararan', episode: 349, chapter: 456 },
   { id: 'gyoro-nin-and-bao', episode: 350, chapter: 486 },
-  { id: 'risky-brothers', episode: 370, chapter: 475 },
+  { id: 'risky-brothers', episode: 370, chapter: 476 },
   { id: 'spoil', episode: 375, chapter: 483 },
 ]
 

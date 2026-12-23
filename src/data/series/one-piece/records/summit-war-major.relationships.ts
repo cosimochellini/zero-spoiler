@@ -218,7 +218,7 @@ const links = {
     character: 'shanks',
     type: { en: 'Enemy who defeats him', it: 'Nemico che lo sconfigge' },
     summary: {
-      en: 'Shanks strikes down Kid before he can fire on the fleet off Elbaf.',
+      en: 'Shanks strikes down Kid before he can fire on the fleet off Elbaph.',
       it: 'Shanks abbatte Kidd prima che possa sparare contro la flotta al largo di Erbaf.',
     },
   },
@@ -1051,7 +1051,7 @@ const links = {
   },
   ivaLuffy: {
     character: 'monkey-d-luffy',
-    type: { en: 'Passenger he carries', it: 'Passeggero che porta' },
+    type: { en: 'Patient he treats', it: 'Paziente che cura' },
     summary: {
       en: 'Ivankov treats Luffy’s poisoning after being moved by his concern for Bon Clay.',
       it: 'Ivankov cura l’avvelenamento di Rufy dopo essere stato colpito dalla sua preoccupazione per Bon Kure.',
@@ -1064,16 +1064,16 @@ const links = {
       it: 'Prigioniero che chiede il suo aiuto',
     },
     summary: {
-      en: 'Bon Clay brings the poisoned Luffy to Ivankov and asks him to save his friend.',
-      it: 'Bon Kure porta Rufy avvelenato da Ivankov e gli chiede di salvare il suo amico.',
+      en: 'Bon Clay looks for Ivankov with the poisoned Luffy, and begs him to save his friend.',
+      it: 'Bon Kure cerca Ivankov insieme a Rufy avvelenato, e lo supplica di salvare il suo amico.',
     },
   },
   ivaDragon: {
     character: 'monkey-d-dragon',
     type: { en: 'Revolutionary leader', it: 'Capo rivoluzionario' },
     summary: {
-      en: 'Ivankov follows Dragon and decides to help Luffy escape after learning that he is Dragon’s son.',
-      it: 'Ivankov segue Dragon e decide di aiutare Rufy a fuggire dopo aver scoperto che è suo figlio.',
+      en: 'Ivankov follows Dragon and decides to help Luffy after learning that he is Dragon’s son.',
+      it: 'Ivankov segue Dragon e decide di aiutare Rufy dopo aver scoperto che è suo figlio.',
     },
   },
   ivaKuma: {
@@ -1166,8 +1166,8 @@ const links = {
     character: 'kuzan',
     type: { en: 'Rival he defeats', it: 'Rivale che sconfigge' },
     summary: {
-      en: 'Akainu defeats Kuzan in their duel for the position of fleet admiral.',
-      it: 'Akainu sconfigge Kuzan nel duello per il grado di grand’ammiraglio.',
+      en: 'Akainu defeats Aokiji in their duel for the position of fleet admiral.',
+      it: 'Akainu sconfigge Aokiji nel duello per il grado di grandammiraglio.',
     },
   },
   sakazukiBorsalinoSubordinate: {
@@ -1960,13 +1960,10 @@ export const majorRelationships = {
     },
   ],
   'emporio-ivankov': [
-    // The manga selection waits for Ivankov’s archived chapter-540 endpoint.
-    { episode: 439, chapter: 540, value: [links.ivaLuffy, links.ivaBon] },
-    // Anime reaches Dragon’s connection before Ivankov’s archived manga endpoint.
+    { episode: 439, chapter: 537, value: [links.ivaLuffy, links.ivaBon] },
     {
       episode: 441,
-      chapter: 540,
-      source: 'episode',
+      chapter: 539,
       value: [links.ivaLuffy, links.ivaDragon, links.ivaBon],
     },
     {

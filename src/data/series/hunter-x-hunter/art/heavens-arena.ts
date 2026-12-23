@@ -89,7 +89,7 @@ const TIGER_JAW: Stroke[] = [
  * upper turned over, with the open lines of the bite closing between them.
  * The ability's drawing and his own share it.
  */
-export const TIGER_BITE_HANDS: Stroke[] = [
+const TIGER_BITE_HANDS: Stroke[] = [
   ...TIGER_JAW,
   ...moved(softened(TIGER_JAW), 'translate(0 236) scale(1 -1)'),
   { d: 'M122 108 l14 -4 M124 118 h16 M122 128 l14 4', role: 'ambient' },
@@ -101,7 +101,7 @@ export const TIGER_BITE_HANDS: Stroke[] = [
  * the handles of his two whips standing in their holder at the back with
  * the lashes coiled. His drawing and Aura Burst's share it.
  */
-export const RIEHLVELT_CHAIR: Stroke[] = [
+const RIEHLVELT_CHAIR: Stroke[] = [
   { d: ellipse(62, 112, 34, 36) },
   { d: ellipse(62, 112, 27, 29), role: 'accent' },
   {
@@ -123,7 +123,7 @@ export const RIEHLVELT_CHAIR: Stroke[] = [
  * Aura Burst: open lines of aura streaming back from the back of
  * Riehlvelt's chair, behind the whip holder.
  */
-export const AURA_JET: Stroke = {
+const AURA_JET: Stroke = {
   d: 'M18 74 L2 68 M18 84 L-2 84 M18 94 L2 100 M20 64 L8 56',
   role: 'ambient',
 }
@@ -134,7 +134,7 @@ export const AURA_JET: Stroke = {
  * its widest part in tint, the stem and the light along its near side. His
  * drawing and the drawings of his three abilities share it.
  */
-export const GIDO_TOP: Stroke[] = [
+const GIDO_TOP: Stroke[] = [
   {
     d: 'M54 72 C54 60 106 60 106 72 C106 84 54 84 54 72 Z M54 72 C54 92 64 112 76 130 L80 140 L84 130 C96 112 106 92 106 72',
   },
@@ -152,7 +152,7 @@ export const GIDO_TOP: Stroke[] = [
  * Gido spinning as a top, Tornado Top: the conical hat in tint, his robe
  * flared into a bell below it and his metal peg leg as the point. No face.
  */
-export const GIDO_SPINNING: Stroke[] = [
+const GIDO_SPINNING: Stroke[] = [
   { d: `M44 60 L80 20 L116 60 ${ellipse(80, 60, 36, 9)}`, role: 'accent' },
   {
     d: `M58 68 C60 96 44 114 24 126 M102 68 C100 96 116 114 136 126 ${ellipse(80, 126, 56, 12)}`,
@@ -161,7 +161,7 @@ export const GIDO_SPINNING: Stroke[] = [
 ]
 
 /** The open lines of Gido's turn round the bell of his robe and his peg. */
-export const SPIN_ARCS: Stroke = {
+const SPIN_ARCS: Stroke = {
   d: 'M14 98 Q6 118 18 136 M146 98 Q154 118 142 136 M56 156 Q80 168 104 156',
   role: 'ambient',
 }
@@ -321,23 +321,63 @@ export const HEAVENS_ARENA_DRAWINGS = {
     ),
     shadow(92, 186, 56),
   ],
-  // The ring of the 200th floor seen from a corner, its rim in tint, its
-  // platform paved with stone tiles, its far side hatched, on the floor of
-  // the hall: the ring of Gon's, Killua's and Hisoka's 200th-floor matches,
-  // from Gon's first, against Gido, episode 29 / chapter 49, to the tiles
-  // Gon tears up against Gido, Riehlvelt and Hisoka. No crowd.
+  // The tower from the city at its foot: round storeys stepping in to a mast
+  // far above the blocks and the clouds, the highest of its ledges in tint:
+  // episode 27 / chapter 44. The arc keeps its own view of the tower.
   'heavens-arena': [
-    { d: 'M8 104 L80 76 L152 104 L80 132 Z', role: 'accent' },
     {
-      d: 'M26 111 L98 83 M44 118 L116 90 M62 125 L134 97 M26 97 L98 125 M44 90 L116 118 M62 83 L134 111',
+      d: 'M38 131.5 L38 118 L50 118 L50 137.5 M108 135.5 L108 114 L120 114 L120 154 M60 115.3 L60 137.5 M60 152.2 C60.9 156.8 92.1 157.2 98.8 153.5 M100 136.2 L100 115.3',
+    },
+    {
+      d: 'M38 118 L43 115 L55 115 L55 137.5 M50 118 L55 115 M44 140 L49 137 H63 V151 L58 154 M58 140 L63 137 M75 24 C75 23.4 77.2 23 80 23 C82.8 23 85 23.4 85 24 C85 24.6 82.8 25 80 25 C77.2 25 75 24.6 75 24 Z',
       role: 'soft',
     },
-    { d: 'M8 104 V118 L80 146 L152 118 V104 M80 132 V146' },
     {
-      d: 'M92 141 l6 -7 M106 136 l6 -7 M120 130 l6 -7 M134 125 l6 -7',
+      d: 'M108 114 L113 111 L125 111 L125 128 M124.5 151.3 L120 154 M120 114 L125 111 M12 134 v12 M17 134 v12 M27 142 H33 M27 148 H33 M129 136 v12 M134 136 v12',
+      role: 'soft',
+    },
+    {
+      d: 'M56 110 L56 113 C56 119.4 104 119.4 104 113 L104 110 M56 110 C56 108.3 60.2 106.9 66.5 106 M93.5 106 C99.8 106.9 104 108.3 104 110 C104 112.7 93.3 114.8 80 114.8 C66.7 114.8 56 112.7 56 110',
+    },
+    {
+      d: 'M66 82.8 L66 110 C66 113.7 94 113.7 94 110 L94 82.8 M80 23 V0 M8 154 V126 H22 V154 M138 154 V136 H151 V154',
+    },
+    {
+      d: 'M66 76 C66 75.1 68.2 74.3 71.5 73.8 M88.5 73.8 C91.8 74.3 94 75.1 94 76 M124 128 L129 125 L143 125 L143 133.6 M138 128 L143 125',
+      role: 'soft',
+    },
+    {
+      d: 'M62 78 L62 81 C62 85.8 98 85.8 98 81 L98 78 M62 78 C62 76.6 65.9 75.4 71.5 74.8 M88.5 74.8 C94.1 75.4 98 76.6 98 78 C98 80 89.9 81.6 80 81.6 C70.1 81.6 62 80 62 78',
+    },
+    {
+      d: 'M71 45.3 L71 78 C71 80.4 89 80.4 89 78 L89 45.3 M124 154 V128 H138 V154 M96 154 V138 H111 V154 M75 24 L75 40 C75 41.3 85 41.3 85 40 L85 24 M22 154 V134 H38 V154 M44 154 V140 H58 V154',
+    },
+    {
+      d: 'M65 40 L65 43 C65 47.5 95 47.5 95 43 L95 40 M65 40 C65 38.5 69.4 37.2 75.5 36.8 M84.5 36.8 C90.6 37.2 95 38.5 95 40 C95 41.9 88.3 43.4 80 43.4 C71.7 43.4 65 41.9 65 40',
+      role: 'accent',
+    },
+    {
+      d: 'M71 122 V150 M80 122 V152 M89 122 V150 M75 88 V108 M80 88 V109 M85 88 V108 M80 52 V74 M8 126 L13 123 L27 123 L27 131.6 M22 126 L27 123 M22 134 L27 131 H43 V151 L38 154 M38 134 L43 131',
+      role: 'soft',
+    },
+    {
+      d: 'M98 122 L92 127 M98 133 L92 138 M96.5 145.3 L92 149 M93 90 l-5 4 M93 100 l-5 4 M88 54 l-4 3 M88 64 l-4 3',
       role: 'ambient',
     },
-    shadow(80, 152, 70),
+    {
+      d: 'M14 92 C6 92 7.1 81.7 17.5 82.8 C18.6 71.3 35.8 70.2 38.2 81.7 C46.2 77.1 52 84 49.7 86.3 C55.4 86.3 55.4 92 50.8 92 Z',
+      role: 'ambient',
+    },
+    {
+      d: 'M106 64 C98 64 99.1 53.7 109.5 54.8 C110.6 43.3 127.9 42.2 130.2 53.7 C138.2 49.1 144 56 141.7 58.3 C147.4 58.3 147.4 64 142.8 64 Z',
+      role: 'ambient',
+    },
+    {
+      d: 'M138 136 L143 133 H156 V151 L151 154 M151 136 L156 133 M96 138 L101 135 H116 V151 L111 154 M111 138 L116 135',
+      role: 'soft',
+    },
+    { d: 'M-2 154 H162', role: 'ambient' },
+    shadow(80, 163, 66),
   ],
 } satisfies Drawings
 

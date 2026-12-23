@@ -180,8 +180,8 @@ const links = {
     character: 'kalgara',
     type: { en: 'Estranged friend', it: 'Amico allontanato' },
     summary: {
-      en: 'Kalgara refuses to see Noland after his crew cuts down the trees sacred to the Shandia.',
-      it: 'Calgara non vuole più vedere Noland dopo che la sua ciurma ha abbattuto gli alberi sacri agli Shandia.',
+      en: 'Kalgara refuses to see Noland any more, and Noland does not understand what his crew has done.',
+      it: 'Calgara non vuole più vedere Noland, e Noland non capisce che cosa abbia fatto il suo equipaggio.',
     },
   },
   nolandKalgaraPromise: {
@@ -207,8 +207,8 @@ const links = {
     character: 'montblanc-noland',
     type: { en: 'Friend he rejects', it: 'Amico che respinge' },
     summary: {
-      en: 'Kalgara rejects Noland after his crew cuts down the sacred trees without explaining why.',
-      it: 'Calgara respinge Noland dopo che la sua ciurma ha abbattuto gli alberi sacri senza spiegare il motivo.',
+      en: 'Kalgara hurls a spear at Noland and orders him to leave, without telling him why.',
+      it: 'Calgara scaglia una lancia contro Noland e gli ordina di andarsene, senza dirgli il perché.',
     },
   },
   kalgaraNolandPromise: {
@@ -271,8 +271,8 @@ const links = {
     character: 'montblanc-noland',
     type: { en: 'Explorer he rejects', it: 'Esploratore che respinge' },
     summary: {
-      en: 'Seto tells Noland to leave after his crew cuts down the sacred trees.',
-      it: 'Set dice a Noland di andarsene dopo che la sua ciurma ha abbattuto gli alberi sacri.',
+      en: 'Seto tells Noland that Kalgara does not want to see him any more and that he should leave soon.',
+      it: 'Set dice a Noland che Calgara non vuole più vederlo e che farebbe bene ad andarsene presto.',
     },
   },
   setoNolandFriend: {

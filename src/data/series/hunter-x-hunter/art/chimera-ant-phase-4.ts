@@ -41,7 +41,7 @@ const NEAR_WING = 'matrix(-1.1 0 0 1 182.4 0)'
  * One of Netero's single-tooth geta, without its shadow: his first drawing
  * (`'netero'` in `./index`) and the stage of his bodhisattva share it.
  */
-export const NETERO_GETA: Stroke[] = [
+const NETERO_GETA: Stroke[] = [
   { d: 'M28 100 L110 70 L136 92 L54 122 Z' },
   { d: 'M28 100 V110 L54 132 L136 102 V92 M54 122 V132' },
   { d: 'M62.4 128.9 V137.4 L88.4 159.4 V119.4' },
@@ -56,12 +56,34 @@ export const NETERO_GETA: Stroke[] = [
   { d: 'M34 109 l6 4 M118 104 l8 -3', role: 'ambient' },
 ]
 
+// His long earlobes frame the swept moustache and pointed beard.
+export const NETERO_PORTRAIT: Stroke[] = [
+  { d: 'M74 32 Q53 18 32 23 Q46 2 68 13 L76 21 H84 L86 31 M74 23 V31' },
+  { d: 'M36 69 Q41 32 80 31 Q119 32 124 69' },
+  {
+    d: 'M41 62 Q23 48 15 67 Q15 76 24 83 C23 112 40 104 39 85 M119 62 Q137 48 145 67 Q145 76 136 83 C137 112 120 104 121 85',
+  },
+  {
+    d: 'M29 87 h7 M30 94 h6 M124 87 h7 M124 94 h6 M47 20 Q60 15 70 24',
+    role: 'soft',
+  },
+  { d: 'M72 66 Q60 50 40 52 Q49 66 72 66 M88 66 Q100 50 120 52 Q111 66 88 66' },
+  {
+    d: 'M80 79 C66 70 52 95 39 74 Q39 100 80 88 Q121 100 121 74 C108 95 94 70 80 79 Z',
+  },
+  {
+    d: 'M47 91 Q52 108 62 110 L63 103 Q68 121 80 129 Q92 121 97 103 L98 110 Q108 108 113 91',
+  },
+  { d: 'M73 99 L80 117 L86 103 M63 42 Q80 39 97 42', role: 'ambient' },
+  ...moved(NETERO_GETA, 'translate(28 84) scale(0.63)'),
+]
+
 /**
  * The open palm of Netero's bodhisattva, fingers up, and the crease across
  * it, in the muted ink: his stage at chapter 264 and the drawings of his
  * abilities share it.
  */
-export const BODHISATTVA_PALM: Stroke[] = [
+const BODHISATTVA_PALM: Stroke[] = [
   {
     d: 'M70 84 L67 56 C62 52 56 45 51 38 C48 33 53 29 57 32 L67 42 L69 18 C69 13 76 13 76 18 L77 40 M77 40 L78 11 C78 6 85 6 85 11 L86 40 M86 40 L88 15 C88 10 95 10 95 15 L93 43 M93 43 L98 25 C99 20 105 21 104 26 L98 52 L97 75',
     role: 'ambient',
@@ -161,7 +183,11 @@ export const chimeraAntPhase4Redrawn: Redrawings = {
     {
       episode: 111,
       chapter: 264,
-      value: [...BODHISATTVA_PALM, ...NETERO_GETA, shadow(82, 163, 44)],
+      value: [
+        ...moved(NETERO_PORTRAIT, 'translate(-3 10) scale(0.86)'),
+        ...moved(BODHISATTVA_PALM, 'translate(68 108) scale(0.83)'),
+        shadow(80, 181, 54),
+      ],
     },
     // His own object at rest, not a scene from the show: one single-tooth
     // geta, his object since the Hunter Exam, upturned on broken ground, its

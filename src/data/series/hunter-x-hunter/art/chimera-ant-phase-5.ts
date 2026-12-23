@@ -10,6 +10,8 @@ import { chimeraAntReturningRedrawn } from './chimera-ant-returning'
 import {
   CHIMERA_ANT_ROYALS_DRAWINGS,
   chimeraAntRoyalsRedrawn,
+  MERUEM_SHELL,
+  MERUEM_TAIL,
   POUF_SHIRT,
   YOUPI_ROCK,
   YOUPI_SHELL,
@@ -33,7 +35,7 @@ const POUF_COCOON: Stroke[] = [
 ]
 
 /** The scales of his wings scattered round him, in open dots. */
-export const POUF_SCALES: Stroke = {
+const POUF_SCALES: Stroke = {
   d: dots([
     [30, 96],
     [20, 110],
@@ -55,7 +57,7 @@ export const POUF_SCALES: Stroke = {
  * hair hatched, and the collar of the blue overcoat below. No face. Every
  * stage keeps it.
  */
-export const PITOU_HEAD: Stroke[] = [
+const PITOU_HEAD: Stroke[] = [
   {
     d: 'M80 44 C98 44 112 52 118 64 Q128 72 124 84 Q132 94 126 106 Q130 118 120 122 Q112 130 104 122 Q96 132 88 124 Q80 132 72 124 Q64 132 56 122 Q48 130 40 122 Q30 118 34 106 Q28 94 36 84 Q32 72 42 64 C48 52 62 44 80 44 Z',
   },
@@ -90,7 +92,7 @@ const PITOU_SMALL = 'translate(96 120) scale(0.7) translate(-80 -104)'
  * low on the left with no face, and the cord that ties it to Neferpitou's
  * tail running to it from below.
  */
-export const DOCTOR_BLYTHE: Stroke[] = [
+const DOCTOR_BLYTHE: Stroke[] = [
   { d: circle(30, 112, 19) },
   { d: 'M20 129 C14 140 14 152 18 160 H42 C46 152 46 140 40 129' },
   {
@@ -113,7 +115,7 @@ const PITOU_PUPPETEER: Stroke = {
  * Terpsichora: the fingertips of the monstrous ballerina above, and the
  * strings that join them to Neferpitou's body.
  */
-export const TERPSICHORA: Stroke[] = [
+const TERPSICHORA: Stroke[] = [
   {
     d: 'M22 2 C20 12 16 18 10 26 C8 30 12 32 15 29 L22 22 C20 30 18 38 20 44 C22 48 26 46 26 42 L29 30 C30 38 32 44 36 48 C39 50 42 47 40 43 L36 30 C40 36 44 40 49 41 C53 42 53 38 50 36 L40 24 C44 18 48 10 48 2',
   },
@@ -288,16 +290,17 @@ export const chimeraAntPhase5Redrawn: Redrawings = {
       episode: 128,
       chapter: 301,
       value: [
-        ...CHIMERA_ANT_ROYALS_DRAWINGS.meruem.slice(0, -1),
+        ...MERUEM_SHELL,
+        ...MERUEM_TAIL,
         {
-          d: 'M116 70 C124 42 142 16 154 14 C160 18 154 48 118 80 M118 92 C134 80 152 74 157 82 C160 94 140 102 118 100',
+          d: 'M113 136 C128 115 147 106 154 112 Q156 125 113 144 M112 151 Q155 128 155 145 Q152 156 110 158',
           role: 'soft',
         },
-        { d: 'M118 76 Q134 46 152 20 M120 96 Q138 88 154 84', role: 'soft' },
-        shadow(70, 168, 60),
+        { d: 'M118 137 L142 119 M119 153 L143 146', role: 'ambient' },
+        shadow(80, 191, 62),
       ],
     },
-    // The same tail lowered to the floor, flat, the stinger in tint resting
+    // The tail rests beneath the shell, the stinger in tint resting
     // at its end: he dies holding Komugi's hand over the Gungi board,
     // episode 135 / chapter 318. The board is Komugi's drawing, so it is
     // not here; nor are the wings, which he grows only to fly.
@@ -305,10 +308,8 @@ export const chimeraAntPhase5Redrawn: Redrawings = {
       episode: 135,
       chapter: 318,
       value: [
-        ...moved(
-          CHIMERA_ANT_ROYALS_DRAWINGS.meruem.slice(0, -2),
-          'translate(84 132) scale(1 0.5) translate(-60 -110)',
-        ),
+        ...moved(MERUEM_SHELL, 'translate(0 13)'),
+        ...moved(MERUEM_TAIL, 'translate(-16 49) scale(1.2 0.6)'),
         { d: 'M4 158 H156', role: 'ambient' },
         shadow(80, 166, 60),
       ],

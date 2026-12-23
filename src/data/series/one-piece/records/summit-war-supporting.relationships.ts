@@ -22,8 +22,8 @@ const links = {
     character: 'monkey-d-luffy',
     type: { en: 'Rescuer', it: 'Soccorritore' },
     summary: {
-      en: 'Luffy saves Camie from a sea beast and helps her rescue Hatchan.',
-      it: 'Rufy salva Kayme da un mostro marino e la aiuta a liberare Octy.',
+      en: 'Luffy saves Camie from a sea beast and agrees to help her rescue Hatchan.',
+      it: 'Rufy salva Kayme da un mostro marino e accetta di aiutarla a liberare Octy.',
     },
   },
   camieSilversRayleigh: {
@@ -948,8 +948,8 @@ const links = {
     character: 'kuzan',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Kuzan freezes Jozu after Jozu is distracted by Marco’s injury.',
-      it: 'Kuzan congela Jozu dopo che si è distratto vedendo Marco ferito.',
+      en: 'Aokiji freezes Jozu after Jozu is distracted by Marco’s injury.',
+      it: 'Jozu si distrae vedendo Marco ferito e Aokiji lo congela.',
     },
   },
   jozuBlenheim: {
@@ -1518,16 +1518,16 @@ const links = {
     character: 'buggy',
     type: { en: 'Escaped prisoner', it: 'Prigioniero evaso' },
     summary: {
-      en: 'Saldeath traps Buggy together with Luffy and Galdino.',
-      it: 'Saldeath intrappola Bagy insieme a Rufy e Galdino.',
+      en: 'Saldeath traps Buggy together with Luffy and Mr. 3.',
+      it: 'Saldeath intrappola Bagy insieme a Rufy e Mr. Three.',
     },
   },
   saldeathMr3: {
     character: 'mr-3',
     type: { en: 'Escaped prisoner', it: 'Prigioniero evaso' },
     summary: {
-      en: 'Galdino is caught in Saldeath’s net with the other intruders.',
-      it: 'Galdino viene catturato nella rete di Saldeath insieme agli altri intrusi.',
+      en: 'Mr. 3 is caught in Saldeath’s net with the other intruders.',
+      it: 'Mr. Three viene catturato nella rete di Saldeath insieme agli altri intrusi.',
     },
   },
   sadiMinotaurus: {
@@ -1538,7 +1538,7 @@ const links = {
     },
     summary: {
       en: 'Sadi commands the Jailer Beasts, including Minotaurus.',
-      it: 'Sadi comanda i guardiani demoniaci, fra cui Minotaurus.',
+      it: 'Sadi comanda i guardiani demoniaci, fra cui Minotauros.',
     },
   },
   sadiEmporioIvankov: {
@@ -1554,15 +1554,15 @@ const links = {
     type: { en: 'Commander', it: 'Comandante' },
     summary: {
       en: 'Minotaurus is one of the Jailer Beasts under Sadi’s command.',
-      it: 'Minotaurus è uno dei guardiani demoniaci agli ordini di Sadi.',
+      it: 'Minotauros è uno dei guardiani demoniaci agli ordini di Sadi.',
     },
   },
   minotaurusMonkeyDLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Luffy fights Minotaurus with the other prisoners trying to reach Level Six.',
-      it: 'Rufy affronta Minotaurus con gli altri prigionieri che cercano di raggiungere il sesto livello.',
+      en: 'Luffy fights Minotaurus with the other prisoners trying to get down to Level Four.',
+      it: 'Rufy affronta Minotauros con gli altri prigionieri che cercano di scendere al quarto livello.',
     },
   },
   minotaurusBonClay: {
@@ -1570,7 +1570,7 @@ const links = {
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
       en: 'Minotaurus strikes Bentham before the prisoners fight back together.',
-      it: 'Minotaurus colpisce Bentham prima che i prigionieri contrattacchino insieme.',
+      it: 'Minotauros colpisce Bentham prima che i prigionieri contrattacchino insieme.',
     },
   },
   domaEdwardNewgate: {
@@ -2354,7 +2354,7 @@ export const supportingRelationships = {
     },
   ],
   'catarina-devon': [
-    { episode: 484, chapter: 577, value: [links.catarinaDevonMarshallDTeach] },
+    { episode: 484, chapter: 576, value: [links.catarinaDevonMarshallDTeach] },
     {
       episode: 1088,
       chapter: 1059,
@@ -2372,7 +2372,7 @@ export const supportingRelationships = {
     },
   ],
   'vasco-shot': [
-    { episode: 484, chapter: 577, value: [links.vascoShotMarshallDTeach] },
+    { episode: 484, chapter: 576, value: [links.vascoShotMarshallDTeach] },
     {
       episode: 1088,
       chapter: 1059,
@@ -2389,7 +2389,7 @@ export const supportingRelationships = {
     },
   ],
   'san-juan-wolf': [
-    { episode: 484, chapter: 577, value: [links.sanJuanWolfMarshallDTeach] },
+    { episode: 484, chapter: 576, value: [links.sanJuanWolfMarshallDTeach] },
     {
       episode: 1121,
       chapter: 1087,
@@ -2397,7 +2397,7 @@ export const supportingRelationships = {
     },
   ],
   'avalo-pizarro': [
-    { episode: 484, chapter: 577, value: [links.avaloPizarroMarshallDTeach] },
+    { episode: 484, chapter: 576, value: [links.avaloPizarroMarshallDTeach] },
     {
       episode: 1122,
       chapter: 1088,

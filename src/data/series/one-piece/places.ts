@@ -38,8 +38,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'The Marine base tower',
     },
     log: {
-      it: 'La prima terra su cui la ciurma mette piede, se due persone senza nave si possono chiamare ciurma. La base tiene la città come una caserma, i marinai temono il proprio capitano più dei pirati, e nel cortile un cacciatore di pirati è legato a un palo da giorni, senza mangiare, per una promessa fatta a una bambina.',
-      en: 'The first land the crew sets foot on, if two people with no ship can be called a crew. The base runs the town like a barracks, the Marines fear their own captain more than any pirate, and in the yard a pirate hunter has been tied to a post for days, unfed, over a promise made to a little girl.',
+      it: 'La prima terra su cui la ciurma mette piede, se due persone senza nave si possono chiamare ciurma. La base tiene la città come una caserma, i marinai temono il proprio capitano più dei pirati, e nel cortile un cacciatore di pirati è legato a un palo per un patto con il figlio del capitano.',
+      en: 'The first land the crew sets foot on, if two people with no ship can be called a crew. The base runs the town like a barracks, the Marines fear their own captain more than any pirate, and in the yard a pirate hunter is tied to a post over a deal with the captain’s son.',
     },
     filedHere: ['roronoa-zoro', 'rika'],
   },
@@ -82,8 +82,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'syrup-village-arc',
     landmark: { it: 'La villa sulla collina', en: 'The mansion on the hill' },
     log: {
-      it: 'Tre bambini con una bandiera, il bugiardo che li comanda e una ragazza malata che ascolta le sue storie dalla finestra della villa. Il villaggio ha imparato a non credere a una parola di quello che sente gridare all’alba, il che è un problema il giorno in cui la bugia è vera.',
-      en: 'Three children with a flag, the liar who leads them, and a sick girl who listens to his stories from a window of the mansion. The village has learned not to believe a word of what it hears shouted at dawn, which is a problem on the day the lie is true.',
+      it: 'Tre bambini, il bugiardo che li comanda e una ragazza malata che vive nella villa e vorrebbe vederlo. Quando lui grida che arrivano i pirati, il villaggio ci casca.',
+      en: 'Three children, the liar who leads them, and a sick girl who lives in the mansion and would like to see him. When he shouts that pirates are coming, the village falls for it.',
     },
     filedHere: [
       'usopp',
@@ -99,8 +99,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'baratie-arc',
     landmark: { it: 'La prua a testa di pesce', en: 'The fish-head prow' },
     log: {
-      it: 'Il primo scalo che non è un’isola. Il proprietario è un vecchio cuoco con una gamba di legno; il suo vice dà da mangiare a chiunque abbia fame e prende a calci chiunque manchi di rispetto alla cucina. La ciurma arriva per cercare un cuoco e il capitano finisce a lavare i piatti per pagare un tetto sfondato.',
-      en: 'The first port of call that is not an island. The owner is an old cook with a peg leg; his sous-chef feeds anyone who is hungry and kicks anyone who disrespects the kitchen. The crew comes looking for a cook, and the captain ends up washing dishes to pay for a hole in the roof.',
+      it: 'Il primo scalo che non è un’isola. Il proprietario è un vecchio cuoco con una gamba di legno; il suo vice prende a calci chiunque manchi di rispetto alla cucina. La ciurma arriva per cercare un cuoco e il capitano finisce a lavare i piatti per pagare un tetto sfondato.',
+      en: 'The first port of call that is not an island. The owner is an old cook with a peg leg; his sous-chef kicks anyone who disrespects the kitchen. The crew comes looking for a cook, and the captain ends up washing dishes to pay for a hole in the roof.',
     },
     filedHere: ['sanji', 'dracule-mihawk', 'fullbody', 'carne', 'patty'],
   },
@@ -132,8 +132,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'reverse-mountain',
     landmark: { it: 'I due fari', en: 'The two lighthouses' },
     log: {
-      it: 'Ai piedi della Reverse Mountain, dove la corrente che ha portato la nave in cima alla montagna la fa scendere nella Rotta Maggiore. Un vecchio custodisce uno dei due fari e si prende cura di una balena che sbatte la testa contro la scogliera, in attesa di una ciurma entrata nella Rotta Maggiore cinquant’anni fa e mai tornata.',
-      en: 'At the foot of Reverse Mountain, where the current that carried the ship up the mountain brings it down into the Grand Line. An old man keeps one of the two lighthouses and looks after a whale that rams its head against the cliff, waiting for a crew that sailed into the Grand Line fifty years ago and never came back.',
+      it: 'Ai piedi della Reverse Mountain, dove la corrente che ha portato la nave in cima alla montagna la fa scendere nella Rotta Maggiore. Un vecchio custodisce uno dei due fari e si prende cura di una balena che da cinquant’anni aspetta un gruppo di pirati e sbatte la testa contro la scogliera.',
+      en: 'At the foot of Reverse Mountain, where the current that carried the ship up the mountain brings it down into the Grand Line. An old man keeps one of the two lighthouses and looks after a whale that rams its head against the cliff, which has been waiting fifty years for a group of pirates.',
     },
     filedHere: ['laboon', 'crocus', 'mr-9'],
   },
@@ -238,8 +238,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'jaya-arc',
     landmark: { it: 'Il porto di Mock Town', en: 'Mock Town harbour' },
     log: {
-      it: 'La ciurma vi arriva con un Log Pose che punta dritto verso il cielo e nessuna idea di come seguirlo. Mock Town è una città di pirati senza legge, dove nessuno paga il conto e chi parla di un’isola nel cielo viene deriso ad alta voce.',
-      en: 'The crew arrives with a Log Pose pointing straight up at the sky and no idea how to follow it. Mock Town is a lawless pirate town where nobody pays their bill and anyone who mentions an island in the sky is laughed at out loud.',
+      it: 'La ciurma vi arriva con un Log Pose che punta dritto verso il cielo e nessuna idea di come seguirlo. Mock Town è una città di pirati, dove si beve, si ride e ci si picchia.',
+      en: 'The crew arrives with a Log Pose pointing straight up at the sky and no idea how to follow it. Mock Town is a pirate town, where people drink, laugh and fight.',
     },
     filedHere: [
       'bellamy',
@@ -834,12 +834,12 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     region: 'new-world',
     form: 'region',
     arc: 'wano',
-    // The ruins are shown at 900 (ch. 914) and the drawing has them from
-    // the threshold on arc latitude. The castle is left unnamed: Oden's own
-    // record opens only at 960.
+    // The castle comes at 900 (ch. 914) and its ruins at 909 (ch. 919), so
+    // the caption keeps to the beach of the threshold. The drawing has the
+    // ruins from the start, on arc latitude.
     landmark: {
-      it: 'Le rovine di un castello in cima a un monte',
-      en: 'The ruins of a castle on a mountain top',
+      it: 'Una spiaggia sotto un bosco',
+      en: 'A beach below a forest',
     },
     log: {
       it: 'Rufy ci arriva da solo con la nave, spinto a riva dopo che un vortice lo ha separato dagli altri, senza sapere se sia davvero Wano. Sulla spiaggia una bestia simile a un cane si batte con un babbuino armato di spada, poi arrivano due uomini in sella a un rettile con una bambina rapita per le sue parole. Sistemati loro, la bambina risponde alla sua domanda: questa è Kuri, nel Paese di Wano.',
@@ -861,13 +861,9 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     region: 'new-world',
     form: 'city',
     arc: 'wano',
-    // The castle on its plant is shown at 920 (ch. 927 p. 13); the shogun
-    // living here is said at the threshold, so naming it as his gives
-    // nothing away.
-    landmark: {
-      it: 'Il castello dello shogun su una pianta gigante',
-      en: 'The shogun’s castle on a giant plant',
-    },
+    // The shogun living here is said at the threshold. The plant his castle
+    // stands on is cited at 920 (ch. 927 p. 13), so the caption leaves it out.
+    landmark: { it: 'Il castello dello shogun', en: 'The shogun’s castle' },
     log: {
       it: 'L’unico posto di Wano che prospera ancora: qui vive lo shogun, mentre il resto del paese è stato ridotto a una landa senza legge. Una parte della ciurma ne percorre già le strade travestita, e uno spadaccino che lì ha abbattuto un magistrato è ricercato in tutto il paese. A scuola i bambini imparano che tenere chiuso il paese ne mantiene la pace, e ridono dei samurai che volevano aprirlo.',
       en: 'The one place in Wano that still prospers: the shogun lives here, while the rest of the country has been left a lawless wasteland. Part of the crew already walks its streets in disguise, and a swordsman who cut down a magistrate there is wanted across the country. At school the children learn that keeping the country closed keeps the peace, and laugh at the samurai who wanted to open it.',
@@ -916,8 +912,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'A rock dome with two horns',
     },
     log: {
-      it: 'La base dei Pirati delle Cento Bestie, un’isola al largo di Wano così vicina che per arrivarci non serve una grande nave. Qui vive Kaido, in una residenza costruita per lui da un carpentiere di Wano; qui beve, passa dalle lacrime alla rabbia, e una volta ha scaraventato i suoi uomini attraverso il tetto. Nel paese Kaido è venerato come la divinità che lo protegge, e la notte della Festa del Fuoco lo shogun guida fin qui una processione per rendergli omaggio. Qui arrivano anche le offerte di Kuri, e chi comanda si lamenta che sono troppo poche.',
-      en: 'The Beasts Pirates’ base, an island off Wano so close that no big ship is needed to reach it. Kaido lives here, in a residence a Wano carpenter built for him; it is where he drinks, swings from tears to rage, and once sent his own men flying through the roof. In the country Kaido is worshipped as the deity who protects it, and on the night of the Fire Festival the shogun leads a procession here to pay him homage. The offerings from Kuri come here too, and those in charge complain that they are too few.',
+      it: 'La base dei Pirati delle Cento Bestie, un’isola al largo di Wano così vicina che per arrivarci non serve una grande nave. Qui vive Kaido, in una residenza costruita per lui da un carpentiere di Wano; qui beve, passa dalle lacrime alla rabbia, e una volta ha scaraventato i suoi uomini attraverso il tetto. Nel paese si racconta che i Pirati delle Cento Bestie lo abbiano salvato, e la notte della Festa del Fuoco lo shogun guida fin qui una processione per ringraziarli. Qui arrivano anche le offerte di Kuri, e chi comanda si lamenta che sono troppo poche.',
+      en: 'The Beasts Pirates’ base, an island off Wano so close that no big ship is needed to reach it. Kaido lives here, in a residence a Wano carpenter built for him; it is where he drinks, swings from tears to rage, and once sent his own men flying through the roof. In the country they say the Beasts Pirates saved it, and on the night of the Fire Festival the shogun leads a procession here to thank them. The offerings from Kuri come here too, and those in charge complain that they are too few.',
     },
     filedHere: [
       'king',

@@ -591,7 +591,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [6, 47],
-      { it: 'Una corona di oro fuso', en: 'A crown of molten gold' },
+      { it: 'La cintura fusa', en: 'The melted belt' },
       {
         it: 'A Vaes Dothrak la moglie di Drogo, [[daenerys-targaryen|Daenerys]], mangia il cuore di uno stallone davanti alle vecchie, che annunciano che il loro figlio sarà lo stallone che monta il mondo. A una festa il fratello di lei, [[viserys-targaryen|Viserys]], sguaina la spada, cosa che nella città sacra nessuno può fare, e reclama la sua corona. Drogo gli promette una corona d’oro che farà tremare chi la guarda. I suoi cavalieri di sangue tengono fermo Viserys, mentre Drogo fonde in una pentola la sua cintura di medaglioni e gli versa l’oro sulla testa.',
         en: 'In Vaes Dothrak, Drogo’s wife [[daenerys-targaryen|Daenerys]] eats a stallion’s heart before the crones, who foretell that their son will be the stallion who mounts the world. At a feast her brother [[viserys-targaryen|Viserys]] draws a sword, which no one may do in the sacred city, and demands his crown. Drogo promises him a golden crown that men will tremble to behold. His bloodriders hold Viserys while Drogo melts his medallion belt in a pot and pours the gold over his head.',
@@ -944,7 +944,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [45, 305],
-      { it: 'Le rovine di Valyria', en: 'The ruins of Valyria' },
+      { it: 'Il morbo grigio sul polso', en: 'Greyscale on his wrist' },
       {
         it: 'Jorah conduce la barca con [[tyrion-lannister|Tyrion]] tra le rovine di Valyria, una via più breve per Meereen che i pirati evitano. Tyrion recita una poesia sulla fine di Valyria, e Jorah si unisce a Tyrion nei versi finali. Poi [[drogon|Drogon]] passa in volo, e i due restano a guardarlo. Uomini di pietra malati di morbo grigio saltano sulla barca da un acquedotto. Jorah li respinge, ma Tyrion, ancora legato, si getta in acqua e viene trascinato sotto. Jorah lo porta in salvo su una riva, ed entrambi dicono di non essere stati toccati. Jorah spera di trovare una barca in un villaggio di pescatori, o dovranno girare a piedi intorno alla Baia degli Schiavisti. Mentre cerca legna, non visto da Tyrion, Jorah si guarda il polso: la pelle è screpolata dal morbo grigio. Jorah guarda Tyrion, poi verso Meereen.',
         en: 'Jorah takes [[tyrion-lannister|Tyrion]] by boat through the ruins of Valyria, a shorter way to Meereen that pirates avoid. Tyrion recites a poem about the Doom of Valyria, and Jorah joins in at the end. Then [[drogon|Drogon]] flies past, and both men stare. Stone men, sick with greyscale, leap from an aqueduct onto the boat. Jorah fights them off, but Tyrion, still bound, rolls into the water and is pulled under. Jorah drags Tyrion out onto a shore, and both say they were not touched. Jorah hopes to find a boat in a fishing village; otherwise they must walk around Slaver’s Bay. Going for firewood, out of Tyrion’s sight, Jorah looks at his wrist: the skin is cracked with greyscale. Jorah looks back at Tyrion, then towards Meereen.',
@@ -1717,7 +1717,10 @@ export const season1Chronicles = {
     ),
     inBooks(
       [17, 127],
-      { it: 'Il sogno del lupo', en: 'The wolf dream' },
+      {
+        it: 'Un albero con il volto del fratello',
+        en: 'A tree with his brother’s face',
+      },
       {
         it: 'Jon racconta a [[qhorin-halfhand|Qhorin]] che cosa gli ha detto [[ygritte|Ygritte]], e ammette di averla lasciata andare. Qhorin non si arrabbia: se l’avesse voluta morta, l’avrebbe fatta uccidere da [[ebben|Ebben]]. Mentre il gruppo viaggia di notte, Jon sogna con gli occhi di [[ghost-direwolf|Spettro]]. Un albero-diga con il volto di suo fratello e tre occhi lo chiama, e da una rupe Jon vede migliaia di bruti e giganti in groppa ai mammut, finché un’aquila non gli piomba addosso. Qhorin non lo deride. Al tramonto un’aquila li osserva. Dopo aver trovato Spettro ferito, Qhorin decide di tornare al Pugno, temendo che siano stati visti, e lo scudiero [[dalbridge|Dalbridge]] resta indietro nel passo con tutte le frecce.',
         en: 'Jon tells [[qhorin-halfhand|Qhorin]] what [[ygritte|Ygritte]] said, and admits that he let her go. Qhorin is not angry: had he wanted her dead, he would have had [[ebben|Ebben]] do it. As the party travels by night, Jon dreams with the eyes of [[ghost-direwolf|Ghost]]. A weirwood with his brother’s face and three eyes calls to him, and from a cliff he sees thousands of wildlings and giants riding mammoths, until an eagle dives at him. Qhorin does not laugh at it. At dusk an eagle watches them. After they find Ghost wounded, Qhorin turns back for the Fist, fearing they have been seen, and Squire [[dalbridge|Dalbridge]] stays behind in the pass with all their arrows.',
@@ -2706,7 +2709,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [30, 192],
-      { it: 'Attraverso il Forte della Notte', en: 'Through the Nightfort' },
+      { it: 'Tutto il suo vetro di drago', en: 'All his dragonglass' },
       {
         it: 'Sam porta [[gilly|Gilly]] attraverso la Barriera dal pozzo del Forte della Notte. Uscendo, viene atterrato da [[meera-reed|Meera Reed]]. Riconosce [[bran-stark|Bran]] dal meta-lupo e da [[hodor|Hodor]], e dopo aver protestato accetta di guidare Bran e i suoi compagni a nord della Barriera, dando loro tutto il suo vetro di drago. A Castello Nero maestro [[aemon|Aemon]] è furioso con lui, finché Sam non recita il giuramento e non dice che Gilly era una moglie di [[craster|Craster]]. Aemon le dà riparo e ordina a Sam di mandare tutti i corvi: gli Estranei sono tornati. Poi Sam rivede [[jon-snow|Jon]], ferito, ed è felice che sia vivo.',
         en: 'Sam brings [[gilly|Gilly]] through the Wall by the well of the Nightfort. As he climbs out, [[meera-reed|Meera Reed]] overpowers him. He knows [[bran-stark|Bran]] by his direwolf and by [[hodor|Hodor]], and after protesting he agrees to lead Bran’s party north of the Wall, giving them all his dragonglass. At Castle Black, Maester [[aemon|Aemon]] is furious with him, until Sam recites his oath and says that Gilly was one of [[craster|Craster]]’s wives. Aemon gives her shelter and orders Sam to send every raven: the White Walkers have returned. Then Sam sees [[jon-snow|Jon]] again, wounded, and is overjoyed that he is alive.',
@@ -2829,8 +2832,8 @@ export const season1Chronicles = {
       [42, 252],
       { it: 'Nel canale', en: 'Into the canal' },
       {
-        it: 'A Braavos Sam non sa più che fare. [[dareon|Dareon]] li ha lasciati per i bordelli, [[gilly|Gilly]] è inconsolabile e maestro [[aemon|Aemon]] peggiora ogni giorno. Sam ha speso quasi tutto il denaro, e non sono potuti salire sulla loro nave per la salute di Aemon. In preda alla febbre, Aemon supplica Sam di saperne di più su una voce che parla di draghi. Quella notte due bravi fermano Sam perché porta la spada, finché una ragazza chiamata Cat dei Canali non lo salva e gli parla di un altro confratello in nero. In un bordello Dareon dice a Sam che con il nero ha chiuso. Sam gli dà un pugno e viene gettato nel canale, e [[xhondo|Xhondo]], secondo su una nave delle Isole dell’Estate, lo tira fuori e gli dice di sapere di quei draghi.',
-        en: 'In Braavos, Sam is at his wits’ end. [[dareon|Dareon]] has left them for the brothels, [[gilly|Gilly]] cannot be consoled, and Maester [[aemon|Aemon]] grows worse every day. Sam has spent nearly all their coin, and they could not board their ship because of Aemon’s health. Feverish, Aemon begs Sam to learn more of a rumour of dragons. That night two bravos stop Sam for wearing a sword, until a girl called Cat of the Canals saves him and tells him of another black brother. At a brothel Dareon tells Sam he is done with the black. Sam punches him and is thrown into the canal, and [[xhondo|Xhondo]], a mate from the Summer Isles, pulls him out and says he knows of these dragons.',
+        it: 'A Braavos Sam non sa più che fare. [[dareon|Dareon]] li ha lasciati per i bordelli, [[gilly|Gilly]] è inconsolabile e maestro [[aemon|Aemon]] peggiora ogni giorno. Sam ha speso quasi tutto il denaro, e non sono potuti salire sulla loro nave per la salute di Aemon. In preda alla febbre, Aemon supplica Sam di saperne di più su una voce che parla di draghi. Quella notte due bravi fermano Sam perché porta la spada, finché una ragazza chiamata Cat non lo salva e gli parla di un altro confratello in nero. In un bordello Dareon dice a Sam che con il nero ha chiuso. Sam gli dà un pugno e viene gettato nel canale, e [[xhondo|Xhondo]], secondo su una nave delle Isole dell’Estate, lo tira fuori e gli dice di sapere di quei draghi.',
+        en: 'In Braavos, Sam is at his wits’ end. [[dareon|Dareon]] has left them for the brothels, [[gilly|Gilly]] cannot be consoled, and Maester [[aemon|Aemon]] grows worse every day. Sam has spent nearly all their coin, and they could not board their ship because of Aemon’s health. Feverish, Aemon begs Sam to learn more of a rumour of dragons. That night two bravos stop Sam for wearing a sword, until a girl called Cat saves him and tells him of another black brother. At a brothel Dareon tells Sam he is done with the black. Sam punches him and is thrown into the canal, and [[xhondo|Xhondo]], a mate from the Summer Isles, pulls him out and says he knows of these dragons.',
       },
     ),
     inBooks(
@@ -3093,7 +3096,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [1, 2],
-      { it: 'La giustizia di lord Stark', en: 'Lord Stark’s justice' },
+      { it: 'Catturato vicino a Grande Inverno', en: 'Caught near Winterfell' },
       {
         it: 'Gared, terrorizzato, fugge a sud della Barriera e diserta i Guardiani della notte. Viene catturato vicino a Grande Inverno: è un vecchio vestito di stracci neri che ha perso le orecchie e un dito per il gelo. Lord [[eddard-stark|Eddard Stark]] lo interroga brevemente, lo condanna a morte per diserzione e lo decapita di persona con la sua spada. [[theon-greyjoy|Theon Greyjoy]] ride e allontana la testa con un calcio, e [[jon-snow|Jon Snow]] dà sottovoce dell’idiota a Theon.',
         en: 'Gared flees south of the Wall in terror and deserts the Night’s Watch. He is caught near Winterfell, an old man in ragged black who has lost his ears and a finger to frostbite. Lord [[eddard-stark|Eddard Stark]] questions him briefly, sentences him to death for desertion and beheads him himself with his sword. [[theon-greyjoy|Theon Greyjoy]] laughs and kicks the head away, and [[jon-snow|Jon Snow]] calls Theon an ass under his breath.',
@@ -3140,7 +3143,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [7, 49],
-      { it: 'Ai ranger', en: 'To the rangers' },
+      { it: 'Il posto che voleva Jon', en: 'The post Jon had hoped for' },
       {
         it: 'Il lord comandante [[jeor-mormont|Jeor Mormont]] accoglie nei Guardiani della notte il gruppo di reclute di [[jon-snow|Jon Snow]] e assegna gli incarichi. Grenn viene assegnato ai ranger, l’incarico che Jon sperava di ottenere. Jon, il migliore combattente del gruppo, finisce invece agli attendenti.',
         en: 'Lord Commander [[jeor-mormont|Jeor Mormont]] takes the group of recruits of [[jon-snow|Jon Snow]] into the Night’s Watch and gives out their posts. Grenn is named to the rangers, the post Jon had hoped for. Jon, the best fighter of the group, is sent to the stewards instead.',
@@ -3462,7 +3465,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [31, 49],
-      { it: 'Tra i ranger', en: 'Named to the rangers' },
+      { it: 'Fine dell’addestramento', en: 'Out of training' },
       {
         it: 'Ser [[alliser-thorne|Alliser Thorne]] dichiara Rospo pronto insieme ad altre sette reclute, tra cui [[jon-snow|Jon Snow]]. Alla cerimonia che li rende confratelli dei Guardiani della notte, il lord comandante [[jeor-mormont|Jeor Mormont]] assegna Rospo ai ranger, con [[grenn|Grenn]], [[pypar|Pyp]] e Matthar, mentre Jon finisce agli attendenti.',
         en: 'Ser [[alliser-thorne|Alliser Thorne]] passes Toad out of training with seven other recruits, [[jon-snow|Jon Snow]] among them. At the ceremony that makes them brothers of the Night’s Watch, Lord Commander [[jeor-mormont|Jeor Mormont]] names Toad to the rangers, with [[grenn|Grenn]], [[pypar|Pyp]] and Matthar, while Jon is sent to the stewards.',
@@ -3505,7 +3508,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [50, 341],
-      { it: 'Di notte nel cortile', en: 'In the yard at night' },
+      { it: 'Un ammutinamento contro Jon', en: 'A mutiny against Jon' },
       {
         it: 'Othell aiuta a organizzare un ammutinamento contro il Lord Comandante [[jon-snow|Jon Snow]], che secondo molti confratelli ha tradito i Guardiani della notte per i bruti. [[olly|Olly]] attira Jon nel cortile con notizie dello zio di Jon, e Jon trova un cartello con la scritta traditore. [[alliser-thorne|Alliser Thorne]] pugnala Jon per primo e Othell per secondo, poi [[bowen-marsh|Bowen Marsh]] e altri, e Olly per ultimo. Othell e gli altri ammutinati lasciano il loro Lord Comandante a dissanguarsi nella neve.',
         en: 'Othell helps to organise a mutiny against Lord Commander [[jon-snow|Jon Snow]], who many brothers believe has forsaken the Night’s Watch for the wildlings. [[olly|Olly]] lures Jon into the yard with word of Jon’s uncle, and Jon finds a placard reading traitor. [[alliser-thorne|Alliser Thorne]] stabs Jon first and Othell second, then [[bowen-marsh|Bowen Marsh]] and others, and Olly last. Othell and the other mutineers leave their Lord Commander to bleed out in the snow.',
@@ -3875,7 +3878,10 @@ export const season1Chronicles = {
     ),
     inBooks(
       [6, 41],
-      { it: 'Il processo al Nido dell’Aquila', en: 'The trial at the Eyrie' },
+      {
+        it: 'Il carceriere gli prende la giubba',
+        en: 'The gaoler takes his coat',
+      },
       {
         it: 'Al Nido dell’Aquila [[lysa-arryn|Lysa Arryn]] accusa Tyrion dell’omicidio di suo marito, Jon Arryn, e lo fa chiudere in una cella del cielo, dove il carceriere [[mord|Mord]] gli prende la giubba. Tyrion chiede un processo per combattimento per dimostrare la propria innocenza. Ser [[vardis-egen|Vardis Egen]] viene scelto come campione di Lysa, ma non vuole battersi con un uomo della statura di Tyrion, così Tyrion chiede un campione per sé, e risponde il mercenario [[bronn|Bronn]]. Vardis combatte in un’armatura pesante, e Bronn si muove rapido finché il vecchio cavaliere non si stanca, poi gli fa crollare addosso una statua e lo uccide. Lysa lascia partire Tyrion e Bronn lungo la strada alta.',
         en: 'At the Eyrie [[lysa-arryn|Lysa Arryn]] accuses Tyrion of murdering her husband, Jon Arryn, and has him locked in a sky cell, where the gaoler [[mord|Mord]] takes his coat. Tyrion demands a trial by combat to prove his innocence. Ser [[vardis-egen|Vardis Egen]] is chosen as Lysa’s champion but will not fight a man of Tyrion’s size, so Tyrion calls for a champion of his own, and the sellsword [[bronn|Bronn]] answers. Vardis fights in heavy plate, and Bronn moves quickly until the older knight tires, then topples a statue onto him and kills him. Lysa lets Tyrion and Bronn leave by the high road.',
@@ -4095,7 +4101,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [13, 118],
-      { it: 'La caduta di Capo Tempesta', en: 'Storm’s End falls' },
+      { it: 'Raccontare di Tysha a Shae', en: 'Telling Shae about Tysha' },
       {
         it: '[[lancel-lannister|Lancel]] rivela che la regina vuole nascondere [[tommen-baratheon|Tommen]] a Rosby, e Tyrion manda [[jacelyn-bywater|ser Jacelyn]] a prendere il gruppo del principe e a tenerlo al sicuro lì. Nella casa dove Tyrion tiene Shae, [[varys|Varys]], travestito da fratello mendicante, porta la notizia che Capo Tempesta è caduta e che Stannis marcerà sulla città. Rimasta sola con Tyrion, [[shae|Shae]] gli chiede di farne la sua dama a corte e lo deride perché ha paura del padre; Tyrion la schiaffeggia, poi le racconta di Tysha. Dopo, Varys propone di mettere Shae al servizio di [[lollys-stokeworth|Lollys Stokeworth]] come cameriera, con un passaggio segreto verso la Torre del Primo Cavaliere.',
         en: '[[lancel-lannister|Lancel]] reveals that the queen means to hide [[tommen-baratheon|Tommen]] at Rosby, and Tyrion sends [[jacelyn-bywater|Ser Jacelyn]] to seize the boy’s party and keep him safe there. At the manse, [[varys|Varys]], disguised as a begging brother, brings word that Storm’s End has fallen and Stannis will march on the city. Alone with Tyrion, [[shae|Shae]] asks to be his lady at court and mocks his fear of his father; he slaps her, then tells her about Tysha. Afterwards Varys suggests Shae serve as maid to [[lollys-stokeworth|Lollys Stokeworth]], with a secret passage to the Tower of the Hand.',
@@ -4355,7 +4361,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [40, 221],
-      { it: 'La scala', en: 'The ladder' },
+      { it: 'La scala a pioli', en: 'The ladder' },
       {
         it: 'Alla vigilia della decapitazione [[jaime-lannister|Jaime]] fa uscire Tyrion dalle celle nere, e ha costretto [[varys|Varys]] a trovargli una nave. Tyrion insiste e scopre che Tysha, la sua prima moglie, non era una puttana: il padre costrinse Jaime a mentire. Tyrion colpisce Jaime con un pugno, dice falsamente di aver avvelenato Joffrey e gli rivela che [[cersei-lannister|Cersei]] è andata a letto con [[lancel-lannister|Lancel]] e con [[osmund-kettleblack|Osmund Kettleblack]]. Varys porta Tyrion a una scala che sale fino alla Torre del Primo Cavaliere. Nel letto del padre Tyrion trova [[shae|Shae]], con al collo la catena del Primo Cavaliere, e la strangola con quella. Con una balestra trova [[tywin-lannister|Tywin]] nella latrina. Tywin non sa dire che fine abbia fatto Tysha, e Tyrion lo uccide con un dardo.',
         en: 'On the eve of his beheading, [[jaime-lannister|Jaime]] frees Tyrion from the black cells, and has made [[varys|Varys]] find him a ship. Tyrion presses him and learns that Tysha, his first wife, was no whore: their father made Jaime lie. Tyrion punches Jaime, falsely claims to have poisoned Joffrey, and tells him that [[cersei-lannister|Cersei]] has slept with [[lancel-lannister|Lancel]] and [[osmund-kettleblack|Osmund Kettleblack]]. Varys leads Tyrion to a ladder up into the Tower of the Hand. In his father’s bed Tyrion finds [[shae|Shae]], wearing the Hand’s chain, and strangles her with it. With a crossbow he finds [[tywin-lannister|Tywin]] in the privy. Tywin cannot say what became of Tysha, and Tyrion kills him with a bolt.',
@@ -4697,7 +4703,7 @@ export const season1Chronicles = {
     // book story at the episode that adapts its chapter.
     onScreen(
       [31, 206],
-      { it: 'La mano d’oro', en: 'The golden hand' },
+      { it: 'Non più un Lannister', en: 'No longer a Lannister' },
       {
         it: '[[tywin-lannister|Tywin]] fa forgiare da Ghiaccio, lo spadone degli Stark, due spade nuove, e ne regala una a Jaime. Tywin vuole che Jaime lasci la Guardia reale e torni a Castel Granito come erede di Tywin. Jaime rifiuta, e Tywin risponde di non considerarlo più un Lannister. [[qyburn|Qyburn]] applica al moncherino di Jaime la mano d’oro fatta fare da [[cersei-lannister|Cersei]], ma quando Jaime cerca di baciarla, Cersei si volta dall’altra parte: Jaime, dice, è tornato troppo tardi. Con [[meryn-trant|ser Meryn Trant]] e re [[joffrey-baratheon|Joffrey]], Jaime stabilisce i posti di guardia per le nozze reali. Quando Joffrey si vanta di aver vinto la guerra, Jaime gli ricorda che [[stannis-baratheon|Stannis]] è ancora vivo. Joffrey sfoglia il libro della Guardia reale, deride la pagina di Jaime, così breve, e chiede se un uomo con una mano sola possa proteggere un re.',
         en: '[[tywin-lannister|Tywin]] has Ice, the Starks’ greatsword, forged into two new swords, and gives one to Jaime. Tywin wants Jaime to leave the Kingsguard and go home to Casterly Rock as Tywin’s heir. Jaime refuses, and Tywin answers that Jaime is no longer a Lannister to him. [[qyburn|Qyburn]] fits Jaime’s stump with the golden hand [[cersei-lannister|Cersei]] has had made, but when Jaime tries to kiss her, Cersei turns away: Jaime, she says, came back too late. With [[meryn-trant|Ser Meryn Trant]] and King [[joffrey-baratheon|Joffrey]], Jaime goes over the guard posts for the royal wedding. When Joffrey boasts that he has won the war, Jaime reminds him that [[stannis-baratheon|Stannis]] is still alive. Joffrey leafs through the book of the Kingsguard, mocks how short Jaime’s page is, and asks whether a one-handed man can guard a king.',
@@ -4713,7 +4719,10 @@ export const season1Chronicles = {
     ),
     onScreen(
       [33, 206],
-      { it: 'Nel Grande Tempio', en: 'In the Great Sept' },
+      {
+        it: 'Jaime rifiuta di uccidere Tyrion',
+        en: 'Jaime refuses to kill Tyrion',
+      },
       {
         it: 'Nel Grande Tempio di Baelor, dove è esposto il corpo di re [[joffrey-baratheon|Joffrey]], Jaime trova [[cersei-lannister|Cersei]] e chiede a [[tommen-baratheon|Tommen]] come stia. Poi manda via il septon e le septe. Cersei vuole la morte di [[tyrion-lannister|Tyrion]] e della moglie di Tyrion, [[sansa-stark|Sansa]], e chiede a Jaime di uccidere Tyrion. Jaime rifiuta: è quasi certo che Tyrion non c’entri. Cersei lo bacia, poi si stacca e torna a voltarsi verso il figlio morto. Jaime si infuria e le strappa il vestito. Cersei gli dice che quello non è il luogo, e gli chiede più volte di fermarsi. Jaime non si ferma, e la prende sul pavimento accanto al corpo di Joffrey.',
         en: 'In the Great Sept of Baelor, where King [[joffrey-baratheon|Joffrey]]’s body lies, Jaime finds [[cersei-lannister|Cersei]] and asks [[tommen-baratheon|Tommen]] how he is bearing it. Then Jaime sends the septon and the septas away. Cersei wants [[tyrion-lannister|Tyrion]] and his wife [[sansa-stark|Sansa]] dead, and asks Jaime to kill Tyrion. Jaime refuses: he is almost certain that Tyrion did not do it. Cersei kisses Jaime, then pulls away and turns back to their dead son. Jaime grows angry and tears at her dress. Cersei tells him that this is not the place, and asks him again and again to stop. Jaime will not stop, and has sex with her on the floor beside Joffrey’s body.',
@@ -4968,7 +4977,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [9, 63],
-      { it: 'L’avanguardia', en: 'The vanguard' },
+      { it: 'Le tribù nell’avanguardia', en: 'Tribes in the vanguard' },
       {
         it: '[[tyrion-lannister|Tyrion]] arriva all’accampamento di Tywin con [[shagga|Shagga]], [[timett|Timmet]] e [[chella|Chella]] delle tribù delle montagne. Tywin accetta l’alleanza, e lo diverte che le tribù combattano solo se Tyrion combatte con loro. Quando gli dicono che l’esercito degli Stark scende verso sud, prevede di battere [[robb-stark|Robb Stark]], un ragazzo inesperto. Prima della battaglia mette le tribù nell’avanguardia e ordina a Tyrion di guidarle in prima linea. I Lannister vincono, ma le forze degli Stark che hanno sconfitto sono molto meno numerose del previsto: Robb ha portato il resto del suo esercito contro [[jaime-lannister|Jaime]] e lo ha fatto prigioniero.',
         en: '[[tyrion-lannister|Tyrion]] reaches Tywin’s camp with [[shagga|Shagga]], [[timett|Timett]] and [[chella|Chella]] of the hill tribes. Tywin accepts the alliance, and is amused when the tribes say they will fight only if Tyrion fights with them. Told that the Stark army is moving south, he predicts victory over [[robb-stark|Robb Stark]], a green boy. Before the battle he puts the tribes in the vanguard and orders Tyrion to lead them from the front. The Lannisters win, but the Stark force they beat is far smaller than reported: Robb has led the rest of his army against [[jaime-lannister|Jaime]] and taken him prisoner.',
@@ -5172,7 +5181,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [33, 210],
-      { it: 'Il terzo giudice', en: 'A third judge' },
+      { it: 'Il terzo giudice', en: 'The third judge' },
       {
         it: 'Tywin fa chiudere la città. Nel Grande Tempio di Baelor, accanto al corpo di [[joffrey-baratheon|Joffrey]], comincia a insegnare a [[tommen-baratheon|Tommen]] le qualità di un buon re. Poi interrompe [[oberyn-martell|Oberyn Martell]] con [[ellaria-sand|Ellaria]] per parlare del processo a [[tyrion-lannister|Tyrion]] e di quanto Oberyn sappia di veleni. Tywin nega di aver ordinato la morte di Elia, la sorella di Oberyn, ma gli promette un incontro con [[gregor-clegane|Gregor Clegane]] e gli offre un posto nel Concilio ristretto se farà da terzo giudice. Tywin vuole riportare Dorne nel regno contro la ribellione dei Greyjoy, i bruti alla Barriera e una ragazza Targaryen a est con tre draghi.',
         en: 'Tywin has the city sealed. In the Great Sept of Baelor, beside [[joffrey-baratheon|Joffrey]]’s body, he begins to teach [[tommen-baratheon|Tommen]] the qualities of a good king. Then he interrupts [[oberyn-martell|Oberyn Martell]] with [[ellaria-sand|Ellaria]] to talk about [[tyrion-lannister|Tyrion]]’s trial and Oberyn’s knowledge of poisons. Tywin denies ordering the death of Oberyn’s sister Elia, but promises him a meeting with [[gregor-clegane|Gregor Clegane]] and offers a seat on the small council if Oberyn will be the third judge. Tywin wants Dorne back in the fold against the Greyjoys’ rebellion, the wildlings at the Wall and a Targaryen girl in the east with three dragons.',
@@ -5180,7 +5189,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [36, 214],
-      { it: 'Il patto', en: 'The deal' },
+      { it: 'Una taglia sul Mastino', en: 'A bounty on the Hound' },
       {
         it: 'Al Concilio ristretto Tywin mette una taglia sulla testa del [[sandor-clegane|Mastino]] e decide di impedire a [[daenerys-targaryen|Daenerys]], che ha preso Meereen, di invadere il regno. Poi siede come giudice al processo a [[tyrion-lannister|Tyrion]]. Durante una pausa [[jaime-lannister|Jaime]] si offre di lasciare la Guardia reale e tornare a Castel Granito come erede di Tywin, se Tyrion sarà risparmiato. Tywin accetta: una volta dichiarato colpevole, Tyrion potrà chiedere clemenza e unirsi ai Guardiani della notte. Poi Tywin chiama a testimoniare [[shae|Shae]]. Quando Tyrion si scaglia contro la corte, Tywin ordina di riportarlo in cella, ma prima che lo portino via Tyrion chiede un processo per combattimento.',
         en: 'At the small council Tywin puts a bounty on [[sandor-clegane|the Hound]]’s head and resolves to stop [[daenerys-targaryen|Daenerys]], who has taken Meereen, from invading. Then he sits as a judge at [[tyrion-lannister|Tyrion]]’s trial. At a recess [[jaime-lannister|Jaime]] offers to leave the Kingsguard and go home to Casterly Rock as Tywin’s heir if Tyrion is spared. Tywin accepts: once found guilty, Tyrion may plead for mercy and join the Night’s Watch. Then Tywin calls [[shae|Shae]] to testify. When Tyrion rages at the court, Tywin orders him taken back to the cells, but before he is led out Tyrion demands a trial by combat.',
@@ -5847,10 +5856,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [44, 258],
-      {
-        it: 'Due settimane per Roccia del Drago',
-        en: 'A fortnight for Dragonstone',
-      },
+      { it: 'Falyse nelle celle nere', en: 'Falyse in the black cells' },
       {
         it: 'Gli uomini di ferro hanno preso le Isole Scudo, e [[loras-tyrell|Loras]] chiede a Cersei di ritirare la flotta di lord Redwyne dall’assedio di Roccia del Drago. Cersei rifiuta finché Roccia del Drago non sarà caduta, e allora Loras chiede di guidare lui stesso l’assalto. Cersei acconsente. Nonostante le obiezioni di [[pycelle|Pycelle]], spera che Loras muoia sotto le mura. Quella notte [[falyse-stokeworth|Falyse Stokeworth]] si presenta da lei malconcia: [[bronn|Bronn]] ha ucciso in duello il marito di Falyse, [[balman-byrch|Balman]], dopo avergli fatto confessare chi lo aveva mandato. Temendo che Falyse sveli il ruolo della regina, Cersei fa portare Falyse da [[qyburn|Qyburn]] nelle celle nere.',
         en: 'The ironborn have taken the Shields, and [[loras-tyrell|Loras]] asks Cersei to pull Lord Redwyne’s fleet from the siege of Dragonstone. Cersei refuses until Dragonstone falls, so Loras asks to lead the assault himself, and Cersei grants it. Over [[pycelle|Pycelle]]’s objection she hopes that Loras will die beneath the walls. That night [[falyse-stokeworth|Falyse Stokeworth]] comes to her battered: [[bronn|Bronn]] has killed Falyse’s husband [[balman-byrch|Balman]] in single combat, after making Balman confess who put him up to it. Fearing that Falyse will spread word of Cersei’s part in it, Cersei has [[qyburn|Qyburn]] take Falyse down to the black cells.',
@@ -5989,7 +5995,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [2, 17],
-      { it: 'Il figlio del macellaio', en: 'The butcher’s boy' },
+      { it: 'Schiaffeggiato dallo zio', en: 'Slapped by his uncle' },
       {
         it: 'Joffrey non vuole far visita ai genitori di [[bran-stark|Bran]], ferito in una caduta, e lo zio [[tyrion-lannister|Tyrion]] lo prende a schiaffi. Durante il viaggio verso sud, in compagnia di [[sansa-stark|Sansa]], trova [[arya-stark|Arya]] che si allena con la spada insieme a [[mycah|Mycah]], il figlio del macellaio. Joffrey minaccia il ragazzo con la sua spada, Dente di Leone, e comincia a fargli del male. Arya lo colpisce, la sua lupa [[nymeria|Nymeria]] gli morde il braccio e Arya getta la spada nel fiume. Davanti al re Joffrey mente su quanto è accaduto, e Sansa non dà ragione alla sorella. Mycah viene ucciso dalla guardia del corpo del principe.',
         en: 'Joffrey will not call on the parents of [[bran-stark|Bran]], hurt in a fall, and his uncle [[tyrion-lannister|Tyrion]] slaps him. On the journey south, out with [[sansa-stark|Sansa]], he comes upon [[arya-stark|Arya]] practising swordplay with [[mycah|Mycah]], the butcher’s boy. Joffrey threatens the boy with his sword, Lion’s Tooth, and starts to hurt him. Arya hits him, her wolf [[nymeria|Nymeria]] bites his arm and Arya throws the sword into the river. Before the king Joffrey lies about what happened, and Sansa does not back her sister. Mycah is cut down by the prince’s sworn shield.',
@@ -6045,7 +6051,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [10, 68],
-      { it: 'Le teste sulle mura', en: 'The heads on the walls' },
+      { it: 'La promessa della testa di Robb', en: 'A promise of Robb’s head' },
       {
         it: 'Joffrey porta [[sansa-stark|Sansa]] sugli spalti della Fortezza Rossa e la costringe a guardare le teste infilzate sulle picche: quella di suo padre, [[eddard-stark|Eddard]], e quella della septa [[mordane|Mordane]]. Le promette che un giorno le darà anche la testa di suo fratello Robb. Fa anche colpire Sansa da ser [[meryn-trant|Meryn Trant]]. Lei pensa di spingere Joffrey giù dagli spalti, ma il [[sandor-clegane|Mastino]] la ferma.',
         en: 'Joffrey takes [[sansa-stark|Sansa]] up on the battlements of the Red Keep and makes her look at the heads on the spikes: her father [[eddard-stark|Eddard]]’s, and Septa [[mordane|Mordane]]’s. He promises that one day he will give her the head of her brother Robb too. He also has Ser [[meryn-trant|Meryn Trant]] strike Sansa. She thinks of pushing Joffrey off the battlements, but [[sandor-clegane|the Hound]] stops her.',
@@ -6311,7 +6317,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [3, 21],
-      { it: 'Il Concilio ristretto', en: 'The small council' },
+      { it: 'Il costo di un torneo', en: 'The cost of a tourney' },
       {
         it: 'Renly siede nel Concilio ristretto del fratello, re [[robert-baratheon|Robert]], insieme a [[petyr-baelish|Ditocorto]], al gran maestro [[pycelle|Pycelle]] e a [[varys|Varys]]. Quando [[eddard-stark|Eddard Stark]] arriva nella capitale come nuovo Primo Cavaliere del Re, viene subito convocato al concilio. Lì scopre che la corona è piena di debiti e che Robert ha ordinato un torneo in suo onore. Eddard vuole parlarne con il re prima di approvare una spesa simile.',
         en: 'Renly sits on the small council of his brother, King [[robert-baratheon|Robert]], with [[petyr-baelish|Littlefinger]], Grand Maester [[pycelle|Pycelle]] and [[varys|Varys]]. When [[eddard-stark|Eddard Stark]] reaches the capital as the new Hand of the King, he is summoned to the council at once. There he learns that the crown is deep in debt and that Robert has ordered a tourney in his honour. Eddard wants to speak to the king before agreeing to such an expense.',
@@ -6319,7 +6325,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [5, 30],
-      { it: 'Il Cavaliere di Fiori', en: 'The Knight of Flowers' },
+      { it: 'Quarto in linea di successione', en: 'Fourth in line' },
       {
         it: 'Al torneo Renly scommette con [[petyr-baelish|Ditocorto]] sul suo amante, ser [[loras-tyrell|Loras Tyrell]], contro [[gregor-clegane|Gregor Clegane]], e vince. Al Concilio ristretto sostiene il re, che vuole morta [[daenerys-targaryen|Daenerys Targaryen]]. In camera, Loras lo esorta a reclamare la corona per sé e gli offre l’appoggio della sua ricca casata. Renly risponde di essere solo quarto nella linea di successione, ma Loras ribatte che il popolo lo ama perché è gentile e non gode della violenza come i suoi fratelli.',
         en: 'At the tourney Renly bets with [[petyr-baelish|Littlefinger]] on his lover, Ser [[loras-tyrell|Loras Tyrell]], against [[gregor-clegane|Gregor Clegane]], and wins. At the small council he backs the king, who wants [[daenerys-targaryen|Daenerys Targaryen]] dead. In their chamber, Loras urges him to claim the crown for himself and offers the support of his rich house. Renly answers that he is only fourth in line to the throne, but Loras argues that the people love him because he is kind and takes no joy in violence, unlike his brothers.',
@@ -6805,7 +6811,7 @@ export const season1Chronicles = {
   'barristan-selmy': [
     onScreen(
       [3, 16],
-      { it: 'Vecchie storie di guerra', en: 'Old war stories' },
+      { it: 'La prima uccisione', en: 'The first kill' },
       {
         it: 'Barristan Selmy è il Lord Comandante della Guardia reale, i cavalieri che hanno giurato di proteggere il re. Nella Fortezza Rossa si scambia storie di guerra con [[robert-baratheon|re Robert]] e [[jaime-lannister|Jaime Lannister]]. Il primo uomo che uccise fu un soldato straniero di cui non seppe mai il nome, trafitto al cuore con una lancia. Ricorda anche la campagna contro una fratellanza di fuorilegge, quando uccise il loro capo, Simon Toyne, in duello e Jaime, allora scudiero, uccise il suo primo uomo.',
         en: 'Barristan Selmy is the Lord Commander of the Kingsguard, the knights sworn to protect the king. In the Red Keep he swaps war stories with [[robert-baratheon|King Robert]] and [[jaime-lannister|Jaime Lannister]]. His first kill was a foreign soldier whose name he never learned, struck through the heart with a lance. He also recalls the campaign against a brotherhood of outlaws, when he slew their leader, Simon Toyne, in single combat and Jaime, then a squire, made his first kill.',
@@ -6958,7 +6964,7 @@ export const season1Chronicles = {
   'syrio-forel': [
     inBoth(
       [3, 23],
-      { it: 'Il maestro di danza', en: 'The dancing master' },
+      { it: 'La danza dell’acqua', en: 'The water dance' },
       {
         it: 'Syrio Forel viene da Braavos, dove era la Prima Spada. Ad Approdo del Re [[eddard-stark|Eddard Stark]] trova la figlia [[arya-stark|Arya]] con Ago, la spada sottile che le ha regalato il fratellastro [[jon-snow|Jon Snow]] prima di partire per la Barriera, e le permette di tenerla. Poi assume Syrio perché le insegni a usarla alla maniera di Braavos: la danza dell’acqua. Le lezioni cominciano con spade di legno. Per tutti gli altri, Arya sta prendendo lezioni di danza.',
         en: 'Syrio Forel comes from Braavos, where he was the First Sword. In King’s Landing, [[eddard-stark|Eddard Stark]] finds his daughter [[arya-stark|Arya]] with Needle, the slender sword her half-brother [[jon-snow|Jon Snow]] gave her before he left for the Wall, and he lets her keep it. Then he hires Syrio to teach her to use it in the Braavosi way: the water dance. Their lessons begin with wooden swords. To everyone else, Arya is taking dancing lessons.',
@@ -6974,7 +6980,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [8, 51],
-      { it: 'La spada di legno', en: 'The wooden sword' },
+      { it: 'Armato solo di legno', en: 'Armed with wood alone' },
       {
         it: 'Dopo l’arresto di [[eddard-stark|Eddard Stark]], il cavaliere della Guardia reale [[meryn-trant|Meryn Trant]] arriva con alcune guardie dei Lannister per prendere [[arya-stark|Arya]] durante una lezione. Syrio si mette tra lei e loro, armato solo di una spada di legno, e tiene testa alle guardie. Meryn gli spezza la spada di legno, ma Syrio continua a combattere e dice ad Arya di scappare. Lei fugge, e non vede come finisce lo scontro.',
         en: 'After [[eddard-stark|Eddard Stark]]’s arrest, the Kingsguard knight [[meryn-trant|Meryn Trant]] comes with Lannister guardsmen to take [[arya-stark|Arya]] during a lesson. Syrio stands between her and them, armed only with a wooden sword, and fights off the guardsmen. Meryn breaks his wooden sword, but Syrio keeps fighting and tells Arya to run. She escapes, and does not see how the fight ends.',
@@ -7303,7 +7309,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [5, 33],
-      { it: 'Sotto la Fortezza Rossa', en: 'Beneath the Red Keep' },
+      { it: 'Le lacrime di Lys', en: 'The tears of Lys' },
       {
         it: 'Varys dice in segreto a [[eddard-stark|Eddard Stark]] che [[robert-baratheon|re Robert]] morirà presto, a meno che Eddard non riesca a salvarlo, e che Jon Arryn è stato ucciso con un veleno chiamato lacrime di Lys dopo che aveva cominciato a fare domande. Indica in [[hugh-of-the-vale|Hugh della Valle]] uno dei responsabili. Nei passaggi sotto il castello incontra il magistro [[illyrio-mopatis|Illyrio]] di Pentos. Varys dice che il leone e il lupo saranno presto in guerra, prima di quanto avessero previsto, mentre [[drogo|khal Drogo]] non attraverserà il mare finché non sarà nato suo figlio. [[arya-stark|Arya]] li sente parlare.',
         en: 'Varys tells [[eddard-stark|Eddard Stark]] in secret that [[robert-baratheon|King Robert]] will soon be dead unless Eddard can save him, and that Jon Arryn was killed with a poison called the tears of Lys after he started asking questions. He names [[hugh-of-the-vale|Hugh of the Vale]] as part of the murder. In the passages beneath the castle, he meets Magister [[illyrio-mopatis|Illyrio]] of Pentos. Varys says the lion and the wolf will soon be at war, sooner than they planned, while [[drogo|Khal Drogo]] will not cross the sea until his son is born. [[arya-stark|Arya]] overhears them.',
@@ -7760,7 +7766,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [4, 17],
-      { it: 'Il garzone del macellaio', en: 'The butcher’s boy' },
+      { it: 'La ricerca lungo il Tridente', en: 'The search by the Trident' },
       {
         it: 'Lungo la strada verso sud, dopo che [[arya-stark|Arya]] e la sua metalupa [[nymeria|Nymeria]] hanno aggredito il [[joffrey-baratheon|principe Joffrey]] presso il Tridente, Sandor guida uno dei gruppi di uomini dei Lannister mandati a cercare Arya e il suo amico [[mycah|Mycah]], il garzone del macellaio. Cavalca a nord del fiume. Non trova Arya, ma quando Mycah cerca di fuggire lo insegue e lo uccide. [[eddard-stark|Eddard Stark]] lo incontra al suo ritorno e viene a sapere che ha ucciso il ragazzo.',
         en: 'On the road south, after [[arya-stark|Arya]] and her direwolf [[nymeria|Nymeria]] attack [[joffrey-baratheon|Prince Joffrey]] by the Trident, Sandor leads one of the Lannister parties sent to search for Arya and her friend [[mycah|Mycah]], the butcher’s boy. He rides north of the river. He does not find Arya, but when Mycah tries to flee he runs the boy down and kills him. [[eddard-stark|Eddard Stark]] meets him on his return and learns that he has cut the boy down.',
@@ -7937,7 +7943,10 @@ export const season1Chronicles = {
     ),
     onScreen(
       [28, 191],
-      { it: 'Il riscatto alle Torri Gemelle', en: 'A ransom at the Twins' },
+      {
+        it: 'Da riscattare alle Torri Gemelle',
+        en: 'To be ransomed at the Twins',
+      },
       {
         it: 'Una notte [[arya-stark|Arya]] sta sopra Sandor con un sasso. Lui apre gli occhi e le dice che ha un solo colpo: se fallisce, le spezzerà le mani. Sul cavallo di Sandor lei tiene il broncio e rifiuta il cibo, e lui le dice che poteva essere presa da uomini molto peggiori. Ha salvato la sorella di lei, [[sansa-stark|Sansa]], da uomini che volevano violentarla, dice: chiedilo a lei, se mai la rivedrai. Alla Forca Rossa rivela il suo piano. Porta Arya alle Torri Gemelle, dove la madre e il fratello di lei saranno alle nozze dello zio, per chiederne il riscatto. Se lei non continuasse a cercare di ucciderlo, forse arriverebbero in tempo.',
         en: 'One night [[arya-stark|Arya]] stands over Sandor with a rock. He opens his eyes and tells her she has one chance: if she fails, he will break her hands. On his horse she sulks and refuses his food, and he tells her she could have been taken by far worse men. He saved her sister [[sansa-stark|Sansa]] from would-be rapists, he says: ask her, if you ever see her again. At the Red Fork he reveals his plan. He is taking Arya to the Twins, where her mother and brother will be at her uncle’s wedding, to ransom her. If she would stop trying to kill him, they might make it in time.',
@@ -8220,7 +8229,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [13, 93],
-      { it: 'Preso al villaggio', en: 'Caught at the village' },
+      { it: 'Chiuso in un magazzino', en: 'Shut in a storehouse' },
       {
         it: 'Dopo lo scontro al fortino, Gendry aiuta [[arya-stark|Arya]] a portare Lommy, ferito, lungo l’Occhio degli Dei. Le dice che secondo lui Lommy morirà, e che sa che lei è una ragazza; Arya gli rivela di essere Arya Stark, e Gendry comincia a chiamarla “mia signora” finché lei non lo butta a terra. Mentre esplora un villaggio, Gendry viene catturato dagli uomini di ser [[gregor-clegane|Gregor Clegane]], picchiato e chiuso in un magazzino. Arya e [[hot-pie|Frittella]] vengono presi mentre cercano di liberarlo.',
         en: 'After the fight at the holdfast, Gendry helps [[arya-stark|Arya]] carry the wounded Lommy along the Gods Eye. He tells her he thinks Lommy will die, and that he knows she is a girl; she tells him she is Arya Stark, and he starts calling her “m’lady” until she knocks him down. Scouting a village, Gendry is caught by Ser [[gregor-clegane|Gregor Clegane]]’s men, beaten and shut in a storehouse. Arya and [[hot-pie|Hot Pie]] are taken trying to free him.',
@@ -8244,7 +8253,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [18, 138],
-      { it: 'La postierla', en: 'The postern gate' },
+      { it: 'La bugia di Arya', en: 'Arya’s lie' },
       {
         it: 'Gendry lavora alla forgia di Harrenhal e gli sta bene restarci: si è rifiutato di aiutare [[arya-stark|Arya]] a liberare i prigionieri del Nord. Quando [[roose-bolton|Roose Bolton]] si prepara a lasciare il castello, Arya mente a Gendry dicendo che [[vargo-hoat|Vargo Hoat]] vuole tagliare un piede a ogni servo, e lo manda a prendere delle spade e [[hot-pie|Frittella]]. I tre si ritrovano vicino alla Torre degli Spettri. Arya uccide la guardia della postierla, e insieme escono a cavallo dal castello.',
         en: 'Gendry works at the forge of Harrenhal and is content to stay: he refused to help [[arya-stark|Arya]] free the northern prisoners. When [[roose-bolton|Roose Bolton]] prepares to leave the castle, Arya lies to Gendry that [[vargo-hoat|Vargo Hoat]] means to cut a foot off every servant, and sends him for swords and [[hot-pie|Hot Pie]]. The three meet near the Tower of Ghosts. Arya kills the guard at the postern, and they ride out of the castle together.',
@@ -8287,7 +8296,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [27, 196],
-      { it: 'Il sangue del re', en: 'A king’s blood' },
+      { it: 'Il nome di suo padre', en: 'His father’s name' },
       {
         it: 'Su una nave che attraversa la Baia delle Acque Nere, [[melisandre|Melisandre]] interroga Gendry e si stupisce che non sappia chi era suo padre. Lui dice di essere solo un bastardo. Mentre passano davanti alla Fortezza Rossa, lei glielo rivela: è il figlio bastardo di [[robert-baratheon|Robert Baratheon]], il defunto re. Per questo le cappe dorate lo cercavano. C’è potere nel sangue di un re, e lei lo sta portando dal fratello di Robert, [[stannis-baratheon|Stannis]], a Roccia del Drago.',
         en: 'On a ship crossing Blackwater Bay, [[melisandre|Melisandre]] questions Gendry and is surprised that he does not know who his father was. He is just a bastard, he says. As they pass the Red Keep, she tells him: he is the bastard son of [[robert-baratheon|Robert Baratheon]], the late king. That is why the gold cloaks wanted him. There is power in a king’s blood, and she is taking him to Robert’s brother, [[stannis-baratheon|Stannis]], on Dragonstone.',
@@ -8505,7 +8514,7 @@ export const season1Chronicles = {
   'meryn-trant': [
     inBooks(
       [8, 30],
-      { it: 'Il torneo del Primo Cavaliere', en: 'The Hand’s tourney' },
+      { it: 'Due giostre', en: 'Two tilts' },
       {
         it: 'Ser Meryn Trant è un cavaliere della Guardia reale. Ha cavalcato verso nord con [[robert-baratheon|re Robert]] quando il re è andato a nominare [[eddard-stark|Eddard Stark]] suo Primo Cavaliere. Insieme ai suoi confratelli giurati partecipa al torneo indetto per il nuovo Primo Cavaliere: disarciona [[harwin|Harwin]], uno degli uomini di Eddard, e viene poi sconfitto da [[loras-tyrell|ser Loras Tyrell]].',
         en: 'Ser Meryn Trant is a knight of the Kingsguard. He rode north with [[robert-baratheon|King Robert]] when the king went to name [[eddard-stark|Eddard Stark]] his Hand. With his sworn brothers he rides in the tourney held for the new Hand: he unhorses [[harwin|Harwin]], one of Eddard’s men, and is then beaten by [[loras-tyrell|Ser Loras Tyrell]].',
@@ -8588,7 +8597,7 @@ export const season1Chronicles = {
   'arys-oakheart': [
     inBooks(
       [8, 58],
-      { it: 'Nella sala del trono', en: 'In the throne room' },
+      { it: 'Selmy congedato', en: 'Selmy dismissed' },
       {
         it: 'Ser Arys Oakheart è un cavaliere della Guardia reale. Ha partecipato con i suoi confratelli giurati al torneo per il nuovo Primo Cavaliere ed è rimasto al fianco di [[robert-baratheon|re Robert]] quando [[gregor-clegane|Gregor]] e [[sandor-clegane|Sandor Clegane]] si sono affrontati nella lizza. Ora che Robert è morto, serve re [[joffrey-baratheon|Joffrey]]. È nella sala del trono quando [[barristan-selmy|Barristan Selmy]] viene allontanato dalla Guardia reale e al suo posto viene nominato Lord Comandante [[jaime-lannister|Jaime Lannister]].',
         en: 'Ser Arys Oakheart is a knight of the Kingsguard. He rode with his sworn brothers in the tourney for the new Hand, and stood by [[robert-baratheon|King Robert]] when [[gregor-clegane|Gregor]] and [[sandor-clegane|Sandor Clegane]] fought in the lists. Now that Robert is dead, he serves King [[joffrey-baratheon|Joffrey]]. He is in the throne room when [[barristan-selmy|Barristan Selmy]] is dismissed from the Kingsguard and [[jaime-lannister|Jaime Lannister]] is named Lord Commander in his place.',
@@ -8680,7 +8689,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [5, 31],
-      { it: 'La giumenta in calore', en: 'The mare in heat' },
+      { it: 'Un trucco in lizza', en: 'A trick in the lists' },
       {
         it: 'Nel secondo giorno del torneo Loras affronta [[gregor-clegane|Gregor Clegane]] in sella a una giumenta in calore, che agita lo stallone di Gregor, e vince. Gregor, furioso, uccide il proprio cavallo e aggredisce Loras con la spada. [[sandor-clegane|Sandor Clegane]] protegge Loras finché [[robert-baratheon|re Robert]] non ordina di fermarsi. Per ringraziarlo, Loras concede poi a Sandor la vittoria nella giostra finale. [[barristan-selmy|Barristan Selmy]] giudica la giumenta un trucco.',
         en: 'On the second day of the tourney, Loras rides against [[gregor-clegane|Gregor Clegane]] on a mare in heat, which upsets Gregor’s stallion, and wins. Gregor, in a rage, kills his own horse and attacks Loras with a sword. [[sandor-clegane|Sandor Clegane]] protects Loras until [[robert-baratheon|King Robert]] orders them to stop. To thank him, Loras then gives Sandor the victory in their final joust. [[barristan-selmy|Barristan Selmy]] calls the mare a trick.',
@@ -8952,7 +8961,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [5, 35],
-      { it: 'L’agguato sulla strada', en: 'The ambush on the road' },
+      { it: 'Morto difendendo Catelyn', en: 'Killed defending Catelyn' },
       {
         it: 'Ser Willis cavalca verso est con il gruppo di [[catelyn-stark|Catelyn Stark]], che porta il prigioniero [[tyrion-lannister|Tyrion Lannister]] non a nord ma nella Valle, dalla sorella di lei. Con loro ci sono [[rodrik-cassel|ser Rodrik]], il mercenario [[bronn|Bronn]] e il cantore [[marillion|Marillion]]. Lungo la strada il gruppo viene attaccato dagli uomini delle tribù delle montagne. Ser Willis muore difendendo Catelyn, e i sopravvissuti proseguono fino al Nido dell’Aquila.',
         en: 'Ser Willis rides east with [[catelyn-stark|Catelyn Stark]]’s party, which takes the captive [[tyrion-lannister|Tyrion Lannister]] not north but into the Vale, to her sister. With them ride [[rodrik-cassel|Ser Rodrik]], the sellsword [[bronn|Bronn]] and the singer [[marillion|Marillion]]. On the road the party is attacked by men of the hill tribes. Ser Willis dies defending Catelyn, and the survivors go on to the Eyrie.',
@@ -9091,7 +9100,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [38, 214],
-      { it: 'Il processo per combattimento', en: 'Trial by battle' },
+      { it: 'A mani nude', en: 'With his bare hands' },
       {
         it: 'Gregor è il campione della regina quando [[tyrion-lannister|Tyrion]] chiede un processo per combattimento, e Tyrion sceglie [[oberyn-martell|Oberyn Martell]] per battersi al suo posto. Il duello si tiene nel cortile esterno della Fortezza Rossa. Oberyn, con una lancia e un’armatura leggera, resta fuori dalla portata di Gregor e intanto lo accusa dello stupro e dell’omicidio di Elia. Ferisce gravemente Gregor, lo disarma e lo getta a terra. Prima che Oberyn possa finirlo, Gregor lo afferra per una gamba e lo trascina giù. A mani nude Gregor spacca i denti a Oberyn e gli schiaccia la testa, ammettendo di aver violentato e ucciso Elia e di averne ucciso i figli.',
         en: 'Gregor is the queen’s champion when [[tyrion-lannister|Tyrion]] demands a trial by battle, and Tyrion names [[oberyn-martell|Oberyn Martell]] to fight for him. The combat is held in the outer yard of the Red Keep. Oberyn, with a spear and light armour, keeps out of Gregor’s reach, accusing him all the while of the rape and murder of Elia. He wounds Gregor badly, disarms him and knocks him to the ground. Before Oberyn can finish him, Gregor grabs Oberyn by the leg and drags him down. With his bare hands Gregor smashes Oberyn’s teeth and crushes the prince’s head, admitting to the rape and murder of Elia and the murder of her children.',
@@ -9289,7 +9298,10 @@ export const season1Chronicles = {
     ),
     inBooks(
       [25, 183],
-      { it: 'Riportato sei volte', en: 'Brought back six times' },
+      {
+        it: 'I piani del dio rosso per Beric',
+        en: 'The red god’s plans for Beric',
+      },
       {
         it: 'Thoros combatte accanto a [[beric-dondarrion|Beric]] con la spada in fiamme nella battaglia al monastero in fiamme. Quella notte Beric gli chiede quante volte lo ha riportato indietro. Thoros dice che è il Signore della Luce ad aver restituito la vita a Beric, sei volte, e la settima potrebbe essere la fine per tutti e due. Crede che il dio rosso non abbia ancora finito con Beric. Quando [[sandor-clegane|Sandor Clegane]] torna a reclamare il suo oro, Thoros rifiuta di restituirlo e gli ordina di andarsene.',
         en: 'Thoros fights beside [[beric-dondarrion|Beric]] with a flaming sword in the battle at the burning septry. That night Beric asks him how many times he has brought him back. Thoros says it is the Lord of Light who has restored Beric’s life, six times, and the seventh may be the end of them both. He believes the red god is not done with Beric yet. When [[sandor-clegane|Sandor Clegane]] comes back to demand his gold, Thoros refuses to return it and orders him to leave.',
@@ -9403,7 +9415,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [23, 81],
-      { it: 'Marciare su Harrenhal', en: 'March on Harrenhal' },
+      { it: 'Un presagio di vittoria', en: 'An omen of victory' },
       {
         it: 'Edmure esorta [[robb-stark|Robb]] a marciare contro lord [[tywin-lannister|Tywin]] a Harrenhal mentre i Lannister saccheggiano le Terre dei Fiumi, ma Robb dice di non avere la forza. [[catelyn-stark|Catelyn]] ricorda al fratello che è stata sua l’idea di lasciar tornare a casa i lord dei fiumi a difendere le loro terre. Quando Edmure chiama Robb “il ragazzo”, Robb gli grida di non farlo. Edmure vede nella cometa rossa un presagio di vittoria, un pesce con i colori dei Tully.',
         en: 'Edmure urges [[robb-stark|Robb]] to march on Lord [[tywin-lannister|Tywin]] at Harrenhal while the Lannisters pillage the riverlands, but Robb says he lacks the strength. [[catelyn-stark|Catelyn]] reminds her brother that it was his idea to let the river lords go home to defend their lands. When Edmure calls Robb “the boy”, Robb roars at him not to. Edmure takes the red comet for an omen of victory, a fish in Tully colours.',
@@ -9443,7 +9455,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [23, 179],
-      { it: 'Tre frecce', en: 'Three arrows' },
+      { it: 'L’ordine di aspettare', en: 'Orders to wait' },
       {
         it: 'Edmure presiede a Delta delle Acque il funerale del padre, [[hoster-tully|lord Hoster]]. Tira tre frecce infuocate alla barca funebre e la manca ogni volta, finché lo zio [[brynden-tully|Brynden]] lo spinge da parte e la colpisce con un solo tiro. Dopo, Edmure si vanta della vittoria ai guadi, che ha fatto scappare [[gregor-clegane|Gregor Clegane]]. [[robb-stark|Robb]] gli ricorda che l’ordine era di aspettare: voleva attirare la Montagna a ovest e intrappolarla. I prigionieri di Edmure, [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]], non valgono nulla, e i suoi duecentootto morti sono uomini che a Robb servono. Edmure chiede scusa.',
         en: 'Edmure presides over the funeral of his father, [[hoster-tully|Lord Hoster]], at Riverrun. He shoots three flaming arrows at the funeral boat and misses each time, until his uncle [[brynden-tully|Brynden]] pushes him aside and hits it with one shot. Afterwards Edmure boasts of his victory at the fords, which sent [[gregor-clegane|Gregor Clegane]] running. [[robb-stark|Robb]] reminds him that his orders were to wait: he meant to draw the Mountain west and trap him. Edmure’s captives, [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]], are worth nothing, and his 208 dead are men Robb needs. Edmure apologises.',
@@ -9737,10 +9749,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [9, 63],
-      {
-        it: 'La battaglia sulla Forca Verde',
-        en: 'The battle on the Green Fork',
-      },
+      { it: 'Una vittoria per lord Tywin', en: 'A victory for Lord Tywin' },
       {
         it: 'Nell’accampamento dei Lannister, Bronn porta via a un cavaliere una giovane donna al seguito dell’esercito, [[shae|Shae]], e la conduce da [[tyrion-lannister|Tyrion]] per la notte che precede la battaglia. Il mattino dopo sia Bronn sia Tyrion combattono nella battaglia sulla Forca Verde contro un esercito del Nord, che i Lannister di [[tywin-lannister|lord Tywin]] sconfiggono.',
         en: 'In the Lannister camp, Bronn takes a young camp follower, [[shae|Shae]], from a knight and brings her to [[tyrion-lannister|Tyrion]] for the night before the battle. The next morning both Bronn and Tyrion fight in the battle on the Green Fork against a northern army, which [[tywin-lannister|Lord Tywin]]’s Lannisters defeat.',
@@ -9856,7 +9865,7 @@ export const season1Chronicles = {
     // King’s Landing, the fourth stage (#1771).
     onScreen(
       [32, 202],
-      { it: 'Con la sinistra', en: 'Left-handed' },
+      { it: 'Il compagno d’allenamento', en: 'The sparring partner' },
       {
         it: '[[tyrion-lannister|Tyrion]] sceglie Bronn come compagno di allenamento per [[jaime-lannister|Jaime]], che non sa combattere con la mano sinistra. Bronn ha la meglio con i suoi soliti trucchi sporchi e gli insegna a combattere in modo ancora più sporco. Il giorno delle nozze del re, Bronn viene a prendere [[shae|Shae]] per portarla alla nave, e lei gli dà uno schiaffo e corre via. Bronn dice a Tyrion che Shae è salita a bordo, che nessuno li ha seguiti e che lo sanno solo loro due e [[varys|Varys]]. Gli consiglia di bere finché non gli sembrerà di aver fatto la cosa giusta.',
         en: '[[tyrion-lannister|Tyrion]] picks Bronn as a training partner for [[jaime-lannister|Jaime]], who cannot fight with his left hand. Bronn gets the better of him with his usual dirty tricks and teaches him to fight dirtier still. On the day of the royal wedding, Bronn comes to take [[shae|Shae]] to her ship, and she slaps him and runs off. Bronn tells Tyrion that Shae has boarded, that no one followed them and that only the two of them and [[varys|Varys]] know. He advises Tyrion to drink until it feels like he did the right thing.',
@@ -10617,7 +10626,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [13, 88],
-      { it: 'Nel fienile in fiamme', en: 'In the burning barn' },
+      { it: 'Le urla di Mordente', en: 'Biter’s screams' },
       {
         it: 'Quando il fortino di [[yoren|Yoren]] viene attaccato, il fienile intorno al carro dei prigionieri prende fuoco, e Mordente urla e si dibatte nelle catene. Tornando in mezzo al fumo, [[arya-stark|Arya]] non riesce a vedere il carro e striscia verso le urla di Mordente. Getta dentro un’ascia, e [[rorge|Rorge]] comincia ad aprire il carro a colpi mentre lei si butta nel cunicolo sotto il fienile.',
         en: 'When [[yoren|Yoren]]’s holdfast is attacked, the barn around the prisoners’ wagon catches fire, and Biter screams and struggles against his chains. Coming back through the smoke, [[arya-stark|Arya]] cannot see the wagon and crawls towards his screams. She throws an axe inside, and [[rorge|Rorge]] starts hacking the wagon open as she dives into the tunnel under the barn.',
@@ -10660,7 +10669,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [6, 41],
-      { it: 'Il processo al Nido dell’Aquila', en: 'The trial at the Eyrie' },
+      { it: 'Il suo campione, ser Vardis', en: 'Her champion, Ser Vardis' },
       {
         it: 'Lysa tiene in una cella del cielo [[tyrion-lannister|Tyrion Lannister]], il prigioniero della sorella [[catelyn-stark|Catelyn]], e lo accusa della morte del marito, Jon Arryn. Quando Tyrion chiede di confessare, Lysa lo riceve davanti ai signori della Valle con il figlio [[robin-arryn|Robin]], che allatta ancora, e Tyrion pretende un processo per singolar tenzone. Come campione Lysa sceglie ser [[vardis-egen|Vardis Egen]], il capitano della sua guardia, e gli affida lo spadone di Jon Arryn. Il campione di Tyrion, il mercenario [[bronn|Bronn]], lo sfianca e lo uccide. Lysa lascia partire Tyrion e Bronn per la strada alta, controvoglia.',
         en: 'Lysa holds [[tyrion-lannister|Tyrion Lannister]], her sister [[catelyn-stark|Catelyn]]’s prisoner, in a sky cell and accuses him of the death of her husband, Jon Arryn. When Tyrion asks to confess, Lysa hears him before the lords of the Vale with her son [[robin-arryn|Robin]], whom she still nurses, and Tyrion demands a trial by combat. As her champion Lysa chooses Ser [[vardis-egen|Vardis Egen]], the captain of her guard, and gives him Jon Arryn’s greatsword. Tyrion’s champion, the sellsword [[bronn|Bronn]], wears him down and kills him. Lysa reluctantly lets Tyrion and Bronn leave by the high road.',
@@ -10693,7 +10702,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [35, 212],
-      { it: 'Le nozze alla torre', en: 'The wedding at the tower' },
+      { it: 'Non al Nido dell’Aquila', en: 'Not at the Eyrie' },
       {
         it: 'Lysa arriva con un piccolo seguito alla torre nelle Dita dove è sbarcato [[petyr-baelish|Petyr Baelish]], e pretende che lui la sposi lì, subito, invece che al Nido dell’Aquila. Vuole dargli un altro figlio: anni fa il padre le ha fatto perdere il primo. Il mattino dopo Petyr dice a [[sansa-stark|Sansa]], che ora chiama Alayne Stone, che Lysa sa chi è lei. Lysa non vuole la nipote intorno, ma intende darla in sposa al figlio, [[robin-arryn|Robin]].',
         en: 'Lysa comes with a small retinue to the tower in the Fingers where [[petyr-baelish|Petyr Baelish]] has landed, and insists that he marry her there and then, not at the Eyrie. She wants to give him another child: years ago her father took their first one from her. The next morning Petyr tells [[sansa-stark|Sansa]], whom he now calls Alayne Stone, that Lysa knows who she is. Lysa does not want her niece around, but means to marry Sansa to her own son, [[robin-arryn|Robin]].',
@@ -10798,7 +10807,7 @@ export const season1Chronicles = {
   'hugh-of-the-vale': [
     inBoth(
       [4, 30],
-      { it: 'Il torneo del Primo Cavaliere', en: 'The Hand’s tourney' },
+      { it: 'Da scudiero a cavaliere', en: 'A squire made knight' },
       {
         it: 'Hugh è stato lo scudiero di Jon Arryn, il Primo Cavaliere morto da poco, e ora è cavaliere. [[petyr-baelish|Ditocorto]] parla di lui a [[eddard-stark|Eddard Stark]], che manda il capitano della sua guardia, [[jory-cassel|Jory Cassel]], a fargli delle domande, ma Hugh si rifiuta di parlargli. Al torneo in onore del nuovo Primo Cavaliere, Hugh giostra contro ser [[gregor-clegane|Gregor Clegane]], la Montagna, e la lancia di Gregor lo uccide.',
         en: 'Hugh was the squire of Jon Arryn, the late Hand of the King, and is now a knight. [[petyr-baelish|Littlefinger]] tells [[eddard-stark|Eddard Stark]] about him, and Eddard sends the captain of his guard, [[jory-cassel|Jory Cassel]], to question him, but Hugh refuses to talk to him. At the tourney held for the new Hand, Hugh rides against Ser [[gregor-clegane|Gregor Clegane]], the Mountain, and Gregor’s lance kills him.',
@@ -10914,7 +10923,7 @@ export const season1Chronicles = {
   'vardis-egen': [
     inBooks(
       [6, 35],
-      { it: 'Il capitano della guardia', en: 'The captain of the guard' },
+      { it: 'La guardia del Nido dell’Aquila', en: 'The guard of the Eyrie' },
       {
         it: 'Ser Vardis Egen comanda la guardia di Casa Arryn al Nido dell’Aquila, come la comandava quando Jon Arryn era Primo Cavaliere del Re. Quando [[catelyn-stark|Catelyn Stark]] arriva al Nido dell’Aquila, è lui ad accoglierla e ad accompagnarla dalla sorella, lady [[lysa-arryn|Lysa Arryn]]. Catelyn porta con sé un prigioniero, [[tyrion-lannister|Tyrion Lannister]], che accusa di aver cercato di far uccidere suo figlio Bran.',
         en: 'Ser Vardis Egen commands House Arryn’s guard at the Eyrie, as he did when Jon Arryn was Hand of the King. When [[catelyn-stark|Catelyn Stark]] reaches the Eyrie, he is the one who greets her and takes her to see her sister, Lady [[lysa-arryn|Lysa Arryn]]. Catelyn has brought a prisoner, [[tyrion-lannister|Tyrion Lannister]], whom she accuses of trying to have her son Bran killed.',
@@ -11184,7 +11193,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [10, 70],
-      { it: 'Alla Forca Verde', en: 'At the Green Fork' },
+      { it: 'Cade metà degli uomini', en: 'Half the clansmen fall' },
       {
         it: 'Timmet e i suoi Uomini Bruciati sono tra i clan che seguono [[tyrion-lannister|Tyrion Lannister]] nella battaglia della Forca Verde, al fianco dei Corvi di Pietra di [[shagga|Shagga]] e delle Orecchie Nere di [[chella|Chella]]. Gli uomini dei clan si battono bene, ma circa la metà di loro cade. Dopo la battaglia [[tywin-lannister|lord Tywin]] li lascerebbe liberi di saccheggiare, ma Tyrion preferisce tenerli con sé.',
         en: 'Timett and his Burned Men are among the clans who follow [[tyrion-lannister|Tyrion Lannister]] in the battle on the Green Fork, beside [[shagga|Shagga]]’s Stone Crows and [[chella|Chella]]’s Black Ears. The clansmen fight well, but about half of them fall. After the battle [[tywin-lannister|Lord Tywin]] would let them go plundering, but Tyrion prefers to keep them with him.',
@@ -11233,7 +11242,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [1, 5],
-      { it: 'Il re a Grande Inverno', en: 'The king at Winterfell' },
+      { it: 'L’offerta del re', en: 'The king’s offer' },
       {
         it: 'Eddard decapita di persona un disertore dei Guardiani della notte, perché chi pronuncia la sentenza deve brandire la spada. Al ritorno lascia tenere ai figli i cuccioli di una meta-lupa morta. Poi [[catelyn-stark|Catelyn]] gli porta la notizia che Jon Arryn, che era Primo Cavaliere del Re, è morto e che il re sta arrivando. Nelle cripte di Grande Inverno [[robert-baratheon|re Robert]] gli offre la carica di Primo Cavaliere e propone di dare in sposa [[sansa-stark|Sansa]] a suo figlio [[joffrey-baratheon|Joffrey]]. Quella notte una lettera della sorella di Catelyn accusa i Lannister di aver ucciso Jon Arryn, ed Eddard accetta la carica.',
         en: 'Eddard beheads a deserter from the Night’s Watch himself, because the man who passes the sentence should swing the sword. On the way back he lets his children keep the pups of a dead direwolf. Then [[catelyn-stark|Catelyn]] brings him word that Jon Arryn, who was Hand of the King, is dead and that the king is on his way. In the crypts of Winterfell [[robert-baratheon|King Robert]] offers him the post of Hand and proposes that [[sansa-stark|Sansa]] marry his son [[joffrey-baratheon|Joffrey]]. That night a letter from Catelyn’s sister accuses the Lannisters of murdering Jon Arryn, and Eddard accepts the post.',
@@ -11494,7 +11503,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [19, 134],
-      { it: 'Nella sala da ballo della regina', en: 'In the queen’s ballroom' },
+      { it: 'Una preghiera silenziosa', en: 'A silent prayer' },
       {
         it: 'Prima della battaglia [[joffrey-baratheon|Joffrey]] costringe Sansa a baciare la sua spada. Lei accende candele nel tempio e prega in silenzio per la sua sconfitta, poi raggiunge le nobildonne nella sala da ballo della regina. Lì [[cersei-lannister|Cersei]] beve e le racconta che cosa farebbero loro gli uomini di Stannis se la città cadesse. Cersei sa delle sue visite al parco degli dèi e non crede che preghi per Joffrey. [[ilyn-payne|Ser Ilyn Payne]] è lì, le rivela la regina, perché Stannis non le prenda vive.',
         en: 'Before the battle [[joffrey-baratheon|Joffrey]] makes Sansa kiss his sword. She lights candles in the sept and silently prays for his defeat, then joins the highborn women in the Queen’s Ballroom. There [[cersei-lannister|Cersei]] drinks and tells her what Stannis’s men would do to them if the city fell. Cersei knows about her visits to the godswood and does not believe she prays for Joffrey. [[ilyn-payne|Ser Ilyn Payne]] is there, Cersei reveals, so that Stannis will not take them alive.',
@@ -11822,7 +11831,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [2, 17],
-      { it: 'Il ragazzo del macellaio', en: 'The butcher’s boy' },
+      { it: 'Il figlio del macellaio', en: 'The butcher’s boy' },
       {
         it: 'Prima di partire per la Barriera, [[jon-snow|Jon Snow]] regala ad Arya una spada sottile, che lei chiama Ago. Lungo la strada verso sud Arya si allena con [[mycah|Mycah]], il figlio del macellaio. Il principe [[joffrey-baratheon|Joffrey]] minaccia Mycah con la spada, Arya colpisce Joffrey e la sua meta-lupa, Nymeria, morde il principe. Arya getta nel fiume la spada di Joffrey e scaccia Nymeria a sassate, perché non la uccidano. Davanti al re [[sansa-stark|Sansa]] dice di non ricordare, e Arya le si scaglia contro. La regina fa uccidere Lady al posto di Nymeria, e la guardia giurata di Joffrey uccide Mycah.',
         en: 'Before leaving for the Wall, [[jon-snow|Jon Snow]] gives Arya a slender sword, which she calls Needle. On the road south Arya practises with [[mycah|Mycah]], the butcher’s boy. Prince [[joffrey-baratheon|Joffrey]] threatens him with his sword, Arya strikes the prince, and her direwolf, Nymeria, bites him. Arya throws Joffrey’s sword into the river and drives Nymeria away with stones so that she will not be killed. Before the king, [[sansa-stark|Sansa]] says she does not remember, and Arya flies at her. The queen has Lady killed in Nymeria’s place, and Joffrey’s sworn shield kills Mycah.',
@@ -12109,7 +12118,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [23, 161],
-      { it: 'Verso lord Beric', en: 'To Lord Beric' },
+      { it: 'A sud, non a Delta delle Acque', en: 'South, not to Riverrun' },
       {
         it: 'Ad Arya manca [[hot-pie|Frittella]], che è rimasto alla locanda a fare il fornaio. Lei ha raccontato a [[harwin|Harwin]] come il padre di lui, [[hullen|Hullen]], è stato ucciso quando hanno arrestato il padre di lei, e Harwin le racconta di come gli uomini di lord [[beric-dondarrion|Beric]] siano partiti contro [[gregor-clegane|Gregor Clegane]] finendo in una trappola, e abbiano continuato a combattere come fuorilegge in nome di re Robert. Un mattino la banda lascia la strada. Quando Arya si accorge che vanno a sud e non a ovest, verso Delta delle Acque, i fuorilegge ammettono di portarla da lord Beric, come fanno con tutti i prigionieri di nobile nascita. Lei prova a fuggire a cavallo, ma Harwin la riprende e le chiede scusa: ora appartiene a una fratellanza fedele a Beric.',
         en: 'Arya misses [[hot-pie|Hot Pie]], who has stayed at the inn as a baker. She has told [[harwin|Harwin]] how his father, [[hullen|Hullen]], was killed when her own father was arrested, and Harwin tells her how Lord [[beric-dondarrion|Beric]]’s men rode out against [[gregor-clegane|Gregor Clegane]] into a trap, and kept fighting as outlaws in King Robert’s name. One morning the band leaves the road. When Arya sees they are heading south, not west to Riverrun, the outlaws admit they are taking her to Lord Beric, as they do with every highborn captive. She tries to ride off, but Harwin catches her and apologizes: he now belongs to a brotherhood loyal to Beric.',
@@ -12157,7 +12166,10 @@ export const season1Chronicles = {
     ),
     inBooks(
       [28, 191],
-      { it: 'Verso le Torri Gemelle', en: 'Bound for the Twins' },
+      {
+        it: 'Da riscattare alle Torri Gemelle',
+        en: 'To be ransomed at the Twins',
+      },
       {
         it: 'Una notte Arya cerca di uccidere [[sandor-clegane|il Mastino]] con un sasso mentre dorme, ma lui si sveglia e glielo toglie di mano. A Città di Lord Harroway il fiume è in piena, e lui fa passare loro due dall’altra parte dando ai traghettatori la promessa scritta di lord Beric invece delle monete. Arya gli dice che una volta il fratello di lui l’aveva catturata, e il Mastino ride perché [[gregor-clegane|Gregor]] non ha mai saputo chi aveva preso. Dalla faccia di Arya capisce che lei e la sorella non vanno d’accordo. Forse è un mostro, dice, ma ha salvato [[sansa-stark|Sansa]] dalla folla. Sta portando Arya alle Torri Gemelle, per chiederne il riscatto a [[robb-stark|Robb]] e forse entrare al suo servizio.',
         en: 'One night Arya tries to kill [[sandor-clegane|the Hound]] with a rock while he sleeps, but he wakes and takes it from her. At Lord Harroway’s Town the river is in flood, and he gets the ferrymen to take them across with Lord Beric’s promise on paper instead of coin. Arya tells him his brother once caught her, and the Hound laughs that [[gregor-clegane|Gregor]] never knew who he had. From her face he sees that she and her sister do not get along. Maybe he is a monster, he says, but he saved [[sansa-stark|Sansa]] from the mob. He is taking Arya to the Twins to ransom her to [[robb-stark|Robb]], and perhaps to take service with him.',
@@ -12245,7 +12257,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [40, 218],
-      { it: 'La locanda all’incrocio', en: 'The inn at the crossroads' },
+      { it: 'Un passaggio per Braavos', en: 'Passage to Braavos' },
       {
         it: 'Il [[sandor-clegane|Mastino]] porta Arya alla Locanda all’Incrocio, dove bevono [[polliver|Polliver]], il [[tickler|Tickler]] e uno scudiero brufoloso. Il Tickler racconta le notizie: la morte di [[joffrey-baratheon|Joffrey]], l’arresto di [[tyrion-lannister|Tyrion]] e [[gregor-clegane|Gregor]] a Harrenhal. Quando il Mastino rifiuta di tornare dal fratello, il Tickler gli lancia un coltello. Il Mastino abbatte Polliver; Arya pugnala lo scudiero, poi pugnala il Tickler più e più volte, ripetendo le domande che il Tickler faceva ai prigionieri, e si riprende Ago. Il Mastino esce dallo scontro gravemente ferito: il giorno dopo cade di sella, febbricitante, e la incita a concedergli il dono della pietà. Arya lo lascia lì e va da sola fino a un porto, dove mostra al capitano di una nave per Braavos la moneta di [[jaqen-hghar|Jaqen]], dice “valar morghulis” e ottiene il passaggio.',
         en: '[[sandor-clegane|The Hound]] brings Arya to the inn at the crossroads, where [[polliver|Polliver]], the [[tickler|Tickler]] and a pimply squire are drinking. The Tickler tells the news: [[joffrey-baratheon|Joffrey]]’s death, [[tyrion-lannister|Tyrion]]’s arrest, [[gregor-clegane|Gregor]] at Harrenhal. When the Hound refuses to go back to his brother, the Tickler throws a knife at the Hound. The Hound cuts Polliver down; Arya stabs the squire, then stabs the Tickler over and over, asking the questions the Tickler asked his prisoners, and takes back Needle. The Hound comes out badly wounded: the next day he falls from his saddle in a fever and urges her to give him the gift of mercy. She leaves him and rides alone to a port, where she shows the captain of a ship bound for Braavos the coin [[jaqen-hghar|Jaqen]] gave her, says “valar morghulis”, and is given passage.',
@@ -12377,7 +12389,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [4, 30],
-      { it: 'Il torneo e la festa', en: 'The tourney and the feast' },
+      { it: 'La septa si addormenta', en: 'The septa falls asleep' },
       {
         it: 'Mordane segue le ragazze degli Stark ad Approdo del Re. Al torneo del Primo Cavaliere siede con [[sansa-stark|Sansa]] e [[jeyne-poole|Jeyne Poole]]. Quando ser [[gregor-clegane|Gregor Clegane]] uccide ser [[hugh-of-the-vale|Hugh della Valle]] davanti a loro, Jeyne non regge e la septa la riaccompagna alla Fortezza Rossa. Alla festa della sera beve tanto vino da addormentarsi sul tavolo, così Sansa accetta che il principe [[joffrey-baratheon|Joffrey]] la faccia riaccompagnare.',
         en: 'Mordane follows the Stark girls to King’s Landing. At the Hand’s tourney she sits with [[sansa-stark|Sansa]] and [[jeyne-poole|Jeyne Poole]]. When Ser [[gregor-clegane|Gregor Clegane]] kills Ser [[hugh-of-the-vale|Hugh of the Vale]] in front of them, Jeyne cannot bear it, and the septa takes her back to the Red Keep. At the feast that night she drinks so much wine that she falls asleep on the table, so Sansa lets Prince [[joffrey-baratheon|Joffrey]] arrange an escort for her.',
@@ -12524,7 +12536,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [5, 31],
-      { it: 'Il torneo del Primo Cavaliere', en: 'The Hand’s tourney' },
+      { it: 'In lizza per Grande Inverno', en: 'In the lists for Winterfell' },
       {
         it: 'Ad Approdo del Re Alyn è di guardia quando [[petyr-baelish|Ditocorto]] viene a trovare [[eddard-stark|Eddard Stark]]. Insieme a [[jory-cassel|Jory Cassel]] e ad [[harwin|Harwin]] rappresenta Grande Inverno al torneo del Primo Cavaliere, dove viene disarcionato da ser [[balon-swann|Balon Swann]]. Eddard lo manda a offrire un posto nella sua guardia ad Anguy, il vincitore della gara di tiro con l’arco, che rifiuta. Quella notte Alyn è di guardia sulle scale quando [[varys|Varys]] va da Eddard.',
         en: 'In King’s Landing Alyn is on guard when [[petyr-baelish|Littlefinger]] comes to see [[eddard-stark|Eddard Stark]]. With [[jory-cassel|Jory Cassel]] and [[harwin|Harwin]] he rides for Winterfell in the Hand’s tourney, where Ser [[balon-swann|Balon Swann]] unhorses him. Eddard sends him to offer Anguy, the winner of the archery, a place in his guard, and Anguy refuses. That night Alyn stands guard on the stairs when [[varys|Varys]] comes to Eddard.',
@@ -12668,7 +12680,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [6, 38],
-      { it: 'I fuorilegge nella foresta', en: 'Outlaws in the woods' },
+      { it: 'Un coltello alla gola di Bran', en: 'A knife to Bran’s throat' },
       {
         it: 'Con la sella disegnata da Tyrion, Bran esce a cavallo con il fratello [[robb-stark|Robb]] e con [[theon-greyjoy|Theon]], e si ritrova da solo nella Foresta del Lupo. Lo circonda una banda di fuorilegge che vuole derubarlo. Robb arriva e la attacca, ma uno degli uomini tiene un coltello alla gola di Bran. Theon uccide l’uomo con una freccia, e Robb è furioso. L’unica sopravvissuta, [[osha|Osha]], si arrende, e Robb la porta a Grande Inverno come prigioniera.',
         en: 'With the saddle Tyrion designed, Bran rides out with his brother [[robb-stark|Robb]] and [[theon-greyjoy|Theon]], and ends up alone in the wolfswood. A band of outlaws surrounds him, meaning to rob him. Robb comes and attacks them, but one of the men holds a knife to Bran’s throat. Theon kills him with an arrow, and Robb is furious. The only survivor, [[osha|Osha]], yields, and Robb takes her back to Winterfell as a prisoner.',
@@ -13795,7 +13807,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [10, 54],
-      { it: 'Nei canili', en: 'In the kennels' },
+      { it: 'Selvaggio come Rickon', en: 'As wild as Rickon' },
       {
         it: 'Da quando ha saputo che [[robb-stark|Robb]] parte per la guerra, [[rickon-stark|Rickon]] è diventato selvatico, e Cagnaccio con lui. Una volta Rickon viene trovato nelle cripte e colpisce con una spada gli uomini venuti a prenderlo, mentre Cagnaccio morde Gage a un braccio e strappa un pezzo di coscia a [[mikken|Mikken]]. Servono Robb e [[grey-wind|Vento Grigio]] per tenere a bada Cagnaccio, che viene incatenato nei canili.',
         en: 'Since he learned that [[robb-stark|Robb]] is leaving for the war, [[rickon-stark|Rickon]] has grown wild, and Shaggydog with him. Once Rickon is found in the crypts and slashes with a sword at the men who come for him, while Shaggydog bites Gage on the arm and takes a chunk out of [[mikken|Mikken]]’s thigh. It takes Robb and [[grey-wind|Grey Wind]] to master Shaggydog, and Shaggydog is chained in the kennels.',
@@ -14020,7 +14032,7 @@ export const season1Chronicles = {
   'catelyn-stark': [
     onScreen(
       [1, 3],
-      { it: 'Una lettera segreta', en: 'The letter from her sister' },
+      { it: 'Una lettera dalla sorella', en: 'The letter from her sister' },
       {
         it: 'Un corvo porta a Grande Inverno la notizia che Jon Arryn, che era Primo Cavaliere del Re, è morto, e Catelyn la riferisce al marito [[eddard-stark|Eddard]]. Re Robert e gran parte della corte stanno venendo a nord. Catelyn sorprende il figlio [[bran-stark|Bran]] ad arrampicarsi sulle mura del castello e gli fa promettere di smettere, pur sapendo che mente. Al banchetto lei e la regina Cersei si scambiano parole cortesi. Quella notte maestro Luwin porta una lettera segreta della sorella di Catelyn: Jon Arryn è stato assassinato e i Lannister cospirano contro il re. Catelyn preferirebbe che Eddard restasse, ma lui accetta l’offerta del re di diventare il suo Primo Cavaliere.',
         en: 'A raven brings word to Winterfell that Jon Arryn, who was Hand of the King, is dead, and Catelyn breaks the news to her husband [[eddard-stark|Eddard]]. King Robert and much of his court are riding north. Catelyn catches her son [[bran-stark|Bran]] climbing the castle walls and makes him promise to stop, knowing that he is lying. At the feast she and Queen Cersei exchange polite words. That night Maester Luwin brings a secret letter from her sister: Jon Arryn was murdered, and the Lannisters are plotting against the king. Catelyn would rather Eddard stayed, but he accepts the king’s offer to be his Hand.',
@@ -14084,7 +14096,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [6, 41],
-      { it: 'Il duello al Nido dell’Aquila', en: 'The trial at the Eyrie' },
+      { it: 'Il processo al Nido dell’Aquila', en: 'The trial at the Eyrie' },
       {
         it: 'Al Nido dell’Aquila ser [[rodrik-cassel|Rodrik]] porta la notizia che ser [[jaime-lannister|Jaime Lannister]] sta radunando un esercito, e Catelyn vuole ripartire per Grande Inverno. Suo zio, ser Brynden Tully, lascia il suo incarico quando [[lysa-arryn|Lysa]] gli nega degli uomini, e accetta di partire con lei. Catelyn sostiene che uccidere [[tyrion-lannister|Tyrion]] non porterebbe nulla e lo reclama come suo prigioniero, ma Lysa non le dà ascolto. Il campione di Tyrion, [[bronn|Bronn]], uccide ser [[vardis-egen|Vardis Egen]] in un duello giudiziario, e Lysa deve ammettere che gli dei hanno giudicato Tyrion innocente. Lo lascia andare per la strada alta, solo con Bronn.',
         en: 'At the Eyrie Ser [[rodrik-cassel|Rodrik]] brings news that Ser [[jaime-lannister|Jaime Lannister]] is gathering an army, and Catelyn wants to leave for Winterfell. Her uncle Ser Brynden Tully gives up his post when [[lysa-arryn|Lysa]] refuses him men, and agrees to ride with her. Catelyn argues that killing [[tyrion-lannister|Tyrion]] gains nothing and claims him as her own prisoner, but Lysa will not listen. Tyrion’s champion [[bronn|Bronn]] kills Ser [[vardis-egen|Vardis Egen]] in a trial by combat, and Lysa has to admit that the gods have found Tyrion innocent. She sends him off down the high road with Bronn alone.',
@@ -14662,7 +14674,7 @@ export const season1Chronicles = {
   'rodrik-cassel': [
     onScreen(
       [1, 8],
-      { it: 'Il disertore', en: 'The deserter' },
+      { it: 'La notizia del disertore', en: 'Word of a deserter' },
       {
         it: 'Ser Rodrik Cassel è il maestro d’armi di Grande Inverno, un vecchio cavaliere al servizio di [[eddard-stark|lord Eddard Stark]]. Durante una lezione di tiro con l’arco porta a Eddard e a [[catelyn-stark|Catelyn]] la notizia che è stato catturato un disertore dei Guardiani della notte. Accompagna Eddard all’esecuzione e, sulla via del ritorno, è presente quando trovano una cucciolata di meta-lupi accanto alla madre morta.',
         en: 'Ser Rodrik Cassel is the master-at-arms of Winterfell and an old knight in the service of [[eddard-stark|Lord Eddard Stark]]. During an archery lesson he brings Eddard and [[catelyn-stark|Catelyn]] word that a deserter from the Night’s Watch has been caught. He rides with Eddard to the execution, and on the way back he is there when the party finds a litter of direwolf pups beside their dead mother.',
@@ -14686,7 +14698,7 @@ export const season1Chronicles = {
     ),
     inBoth(
       [4, 29],
-      { it: 'Il cantastorie della locanda', en: 'The singer at the inn' },
+      { it: 'Nessuna simpatia per il cantore', en: 'No liking for the singer' },
       {
         it: 'Mentre riaccompagna [[catelyn-stark|Catelyn]] verso nord, ser Rodrik si ferma con lei in una locanda dove sperano di non essere riconosciuti. Il cantastorie [[marillion|Marillion]], che cerca di ingraziarsi Catelyn, non gli piace per niente. Quando arriva [[tyrion-lannister|Tyrion Lannister]] e la riconosce, Catelyn si rivolge agli uomini presenti al servizio dei vassalli di suo padre. Rodrik è al suo fianco quando lei accusa Tyrion di aver tramato la morte di [[bran-stark|Bran]] e fa catturare Tyrion.',
         en: 'Escorting [[catelyn-stark|Catelyn]] back north, Ser Rodrik stops with her at an inn where they hope to go unrecognised. He has no liking for the singer [[marillion|Marillion]], who tries to win Catelyn’s favour. When [[tyrion-lannister|Tyrion Lannister]] arrives and recognises her, Catelyn calls on the men present who are sworn to her father’s bannermen. Rodrik is at her side when she accuses Tyrion of plotting [[bran-stark|Bran]]’s death and has him seized.',
@@ -14702,7 +14714,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [10, 72],
-      { it: 'Con l’esercito di Robb', en: 'With Robb’s host' },
+      { it: 'Come un vecchio amico', en: 'Like an old friend' },
       {
         it: 'Ser Rodrik accompagna [[catelyn-stark|Catelyn]] dal Nido dell’Aquila all’esercito di [[robb-stark|Robb]], dove saluta [[greatjon-umber|Greatjon Umber]] come un vecchio amico. Alle Torri Gemelle consiglia a Catelyn di non andare da sola a trattare con lord [[walder-frey|Walder Frey]], ma lei ci va comunque e ottiene il passaggio. Dopo la vittoria di Robb su [[jaime-lannister|Jaime Lannister]] arriva la notizia che [[eddard-stark|Eddard]] è stato decapitato, e Rodrik è tra coloro che proclamano Robb Re del Nord.',
         en: 'Ser Rodrik rides with [[catelyn-stark|Catelyn]] from the Eyrie to [[robb-stark|Robb]]’s army, where he greets [[greatjon-umber|Greatjon Umber]] like an old friend. At the Twins he advises Catelyn not to go alone to bargain with Lord [[walder-frey|Walder Frey]], but she goes anyway and wins the crossing. After Robb’s victory over [[jaime-lannister|Jaime Lannister]], word comes that [[eddard-stark|Eddard]] has been beheaded, and Rodrik is among those who proclaim Robb King in the North.',
@@ -14756,7 +14768,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [20, 140],
-      { it: 'Il colloquio', en: 'The parley' },
+      { it: 'Fino al tramonto', en: 'Until sunset' },
       {
         it: 'Ser Rodrik raduna gli uomini del Nord fuori da Grande Inverno e, in un colloquio nel villaggio d’inverno, pretende che [[theon-greyjoy|Theon]] ceda il castello e si sottometta al giudizio di Robb. Theon risponde facendo mostrare a [[black-lorren|Black Lorren]] sulle mura Beth, la figlia di Rodrik, con un cappio al collo: sarà impiccata al tramonto. Rodrik gli dà del codardo e si offre al posto di lei, ma Theon rifiuta. Poi gli uomini di Forte Terrore, che Rodrik credeva alleati, piombano sul suo esercito, e il corpo di Rodrik viene portato a Theon.',
         en: 'Ser Rodrik gathers the northmen outside Winterfell and, at a parley in the winter town, demands that [[theon-greyjoy|Theon]] yield the castle and be judged by Robb. Theon answers by having [[black-lorren|Black Lorren]] show Beth, the daughter of Rodrik, on the walls with a noose around her neck: she will hang at sunset. Rodrik calls him craven and offers himself in her place, but Theon refuses. Then men from the Dreadfort, whom Rodrik took for allies, fall on his army, and the body of Rodrik is brought to Theon.',
@@ -14843,7 +14855,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [8, 56],
-      { it: 'Il comando della fanteria', en: 'Passed over for the foot' },
+      { it: 'Scartato per il comando', en: 'Passed over for the foot' },
       {
         it: 'Il Greatjon diventa il più fedele sostenitore di [[robb-stark|Robb]], e l’esercito raggiunge Moat Cailin. Robb intende affidargli la fanteria che marcerà lungo la strada del re contro i Lannister. [[catelyn-stark|Catelyn]] fa notare a Robb che [[eddard-stark|Eddard]] considerava il Greatjon un uomo senza paura, e che non avere paura non è come essere coraggiosi. Robb decide che per la fanteria serve un uomo prudente e astuto, e la affida invece a Roose Bolton.',
         en: 'The Greatjon becomes [[robb-stark|Robb]]’s staunchest supporter, and the host reaches Moat Cailin. Robb means to give him command of the foot that will march down the kingsroad against the Lannisters. [[catelyn-stark|Catelyn]] points out that [[eddard-stark|Eddard]] thought the Greatjon fearless, and that being fearless is not the same as being brave. Robb decides he needs a man of caution and cunning for the foot, and gives it to Roose Bolton instead.',
@@ -14885,7 +14897,7 @@ export const season1Chronicles = {
   'smalljon-umber': [
     inBooks(
       [53, 64],
-      { it: 'Nella guardia di Robb', en: 'In Robb’s guard' },
+      { it: 'Il figlio del Greatjon', en: 'The Greatjon’s son' },
       {
         it: 'Smalljon Umber è il figlio di [[greatjon-umber|Greatjon Umber]], lord dell’Ultimo Focolare, e marcia con il padre nell’esercito di [[robb-stark|Robb Stark]]. Cavalca nella guardia personale di Robb quando l’esercito piomba sulle truppe di [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. Quando Jaime, vedendosi perduto, carica il gruppo di Robb, la guardia difende Robb e i figli di lord Karstark muoiono per farlo. Robb fa prigioniero Jaime.',
         en: 'Smalljon Umber is the son of [[greatjon-umber|Greatjon Umber]], the lord of Last Hearth, and marches with his father in [[robb-stark|Robb Stark]]’s host. He rides in Robb’s own guard when the host falls on the army of [[jaime-lannister|Jaime Lannister]] in the Whispering Wood. When Jaime sees he is lost and charges Robb’s party, the guard defends Robb, and Lord Karstark’s sons die doing it. Robb takes Jaime prisoner.',
@@ -15058,8 +15070,8 @@ export const season1Chronicles = {
     onScreen(
       [29, 195],
       {
-        it: 'I Lannister mandano i loro saluti',
-        en: 'The Lannisters send their regards',
+        it: 'La cotta di maglia sotto la manica',
+        en: 'Chainmail under the sleeve',
       },
       {
         it: 'Alle Torri Gemelle, per le nozze di [[edmure-tully|Edmure Tully]] e [[roslin-frey|Roslin Frey]], Roose siede accanto a [[catelyn-stark|Catelyn]] al banchetto. Mentre [[walder-frey|lord Walder]] si alza per brindare a [[robb-stark|Robb]] e i musici suonano “Le piogge di Castamere”, Roose le fa notare il proprio braccio, e lei trova la maglia di ferro sotto la manica. Lui sorride. Catelyn lo schiaffeggia e grida a Robb di fuggire, ma è troppo tardi: i Frey si scagliano sugli Stark, e Roose si mette in salvo. Quando il massacro si ferma e Robb, ferito, si rialza, Roose lo afferra, gli dice che i Lannister gli mandano i loro saluti e lo pugnala al cuore.',
@@ -15125,7 +15137,7 @@ export const season1Chronicles = {
     // it, as it orders Ramsay's role step.
     inBooks(
       [38, 216],
-      { it: 'I documenti del re', en: 'The king’s papers' },
+      { it: 'Una ragazza per Forte Terrore', en: 'A girl for the Dreadfort' },
       {
         it: 'Ad Approdo del Re, re [[tommen-baratheon|Tommen]] firma i documenti che [[kevan-lannister|ser Kevan]] porta davanti al Concilio ristretto. Con questi la corona nomina Roose Bolton Protettore del Nord e legittima il figlio bastardo di Roose, [[ramsay-snow|Ramsay Snow]]. [[steelshanks-walton|Steelshanks Walton]], uomo di Roose, si prepara a lasciare la città con i propri soldati e con una ragazza che dice di essere [[arya-stark|Arya Stark]], da presentare a Roose e a Ramsay a Forte Terrore. [[jaime-lannister|Jaime]] è quasi certo che non sia la vera Arya, ma una ragazza del Nord trovata da [[tywin-lannister|lord Tywin]].',
         en: 'In King’s Landing, King [[tommen-baratheon|Tommen]] signs the papers that [[kevan-lannister|Ser Kevan]] brings before the small council. With them the crown names Roose Bolton Warden of the North and legitimises Roose’s bastard son, [[ramsay-snow|Ramsay Snow]]. [[steelshanks-walton|Steelshanks Walton]], Roose’s man, makes ready to leave the city with his soldiers and a girl who claims to be [[arya-stark|Arya Stark]], to be presented to Roose and Ramsay at the Dreadfort. [[jaime-lannister|Jaime]] is fairly sure she is not the real Arya, but a northern girl [[tywin-lannister|Lord Tywin]] has found.',
@@ -15256,7 +15268,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [29, 64],
-      { it: 'Nella guardia di Robb', en: 'In Robb’s guard' },
+      { it: 'Uno dei più anziani', en: 'One of the older men' },
       {
         it: 'Ser Wendel Manderly marcia a sud nell’esercito di [[robb-stark|Robb]] e cavalca nella guardia personale di Robb, tra gli uomini più anziani, quando l’esercito piomba sulle truppe di [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. Quando Jaime carica il gruppo di Robb, la guardia difende Robb, e Robb fa prigioniero Jaime.',
         en: 'Ser Wendel Manderly marches south in [[robb-stark|Robb]]’s host and rides in his personal guard, one of its older men, when the host falls on [[jaime-lannister|Jaime Lannister]]’s army in the Whispering Wood. When Jaime charges Robb’s party, the guard defends Robb, and Robb takes Jaime prisoner.',

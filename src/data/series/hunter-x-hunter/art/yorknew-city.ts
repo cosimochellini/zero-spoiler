@@ -13,7 +13,7 @@ import { NEN_NEEDLE } from './arena-abilities'
  * Baise's lipstick standing open: both her drawings keep it, and so does
  * Instant Lover's.
  */
-export const LIPSTICK: Stroke[] = [
+const LIPSTICK: Stroke[] = [
   { d: 'M62 150 V96 M98 96 V150' },
   { d: ellipse(80, 150, 18, 5) },
   { d: ellipse(80, 96, 18, 5) },
@@ -38,7 +38,7 @@ const LIPSTICK_CAP: Stroke[] = [
  * A pair of lips in tint, the sign of Baise's kiss: drawn as a symbol, never
  * as part of a face (owner, 2026-11-16). Instant Lover draws it.
  */
-export const KISS: Stroke[] = [
+const KISS: Stroke[] = [
   {
     d: 'M98 98 C102 93 106 88 110 88 C113 88 115 90 116 91 C117 90 119 88 122 88 C126 88 130 93 134 98 C128 106 122 110 116 110 C110 110 104 106 98 98 Z',
     role: 'accent',
@@ -76,7 +76,7 @@ const DOG: Stroke[] = [
  * opening dark and empty, the robe's collar, body and sleeves. Eleven Black
  * Children draws the figures behind with it.
  */
-export const TOCINO_ROBE_OUTLINE: Stroke[] = [
+const TOCINO_ROBE_OUTLINE: Stroke[] = [
   { d: 'M67 40 C62 26 68 10 80 8 C92 10 98 26 93 40' },
   { d: 'M72 39 C70 28 74 18 80 17 C86 18 90 28 88 39', role: 'soft' },
   { d: 'M73 33 L85 22 M74 38 L88 26 M81 39 L88 33', role: 'ambient' },
@@ -90,7 +90,7 @@ export const TOCINO_ROBE_OUTLINE: Stroke[] = [
  * One of Tocino's figures in black: an empty hooded robe, its far half
  * hatched.
  */
-export const TOCINO_ROBE: Stroke[] = [
+const TOCINO_ROBE: Stroke[] = [
   ...TOCINO_ROBE_OUTLINE,
   { d: 'M32 112 A8 3.5 12 1 0 47 117 A8 3.5 12 1 0 32 112', role: 'soft' },
   { d: 'M128 112 A8 3.5 -12 1 1 113 117 A8 3.5 -12 1 1 128 112', role: 'soft' },
@@ -102,7 +102,7 @@ export const TOCINO_ROBE: Stroke[] = [
 ]
 
 /** The figure's sword, the guard in tint. */
-export const TOCINO_SWORD: Stroke[] = [
+const TOCINO_SWORD: Stroke[] = [
   { d: 'M117 104 L148 30 L152 34 L124 106' },
   { d: 'M110 100 L130 110', role: 'accent' },
   { d: 'M118 108 L114 118 M124 110 L120 120', role: 'soft' },
@@ -149,32 +149,32 @@ const IVLENKOV_JACKET: Stroke[] = [
   },
 ]
 
-/**
- * The Cemetery Building seen from a corner, its floors in rows and the side
- * turned away hatched, the doors in tint.
- */
+/** What both of the Cemetery Building's drawings keep. */
 const CEMETERY_BUILDING: Stroke[] = [
-  { d: 'M42 150 V36 H114 V150' },
-  { d: 'M42 36 L56 26 H128 L114 36 M128 26 V140 L114 150' },
-  { d: 'M38 36 H118 M38 32 H118', role: 'soft' },
+  { d: 'M6 150 V120 H20 V150' },
+  { d: 'M6 120 L11 117 H25 V147 L20 150 M20 120 L25 117', role: 'soft' },
+  { d: 'M26 150 L26 128 L34.5 128' },
+  { d: 'M26 128 L31 125 L34.5 125', role: 'soft' },
+  { d: 'M128 150 V124 H144 V150' },
+  { d: 'M128 124 L133 121 H149 V147 L144 150 M144 124 L149 121', role: 'soft' },
+  { d: 'M34 150 L34 18 L70 10 L70 104.5' },
+  { d: 'M90 104.5 L90 10 L126 18 L126 150' },
   {
-    d: 'M50 52 H106 M50 68 H106 M50 84 H106 M50 100 H106 M50 116 H106',
-    role: 'ambient',
+    d: 'M41 26 L41 140 M48 25 L48 140 M55 23 L55 113.2 M62 22 L62 104 M98 22 L98 104 M105 23 L105 113.2 M112 25 L112 140 M119 26 L119 140',
+    role: 'soft',
   },
-  {
-    d: 'M118 46 l6 -4 M118 66 l6 -4 M118 86 l6 -4 M118 106 l6 -4 M118 126 l6 -4',
-    role: 'ambient',
-  },
-  { d: 'M64 150 V128 H92 V150 M78 128 V150', role: 'accent' },
-  { d: 'M54 128 H58 M98 128 H102 M64 140 h4 M88 140 h4', role: 'soft' },
-  { d: 'M4 150 H156', role: 'ambient' },
+  { d: 'M76 34 V104 M80 20 V104 M84 34 V104', role: 'accent' },
+  { d: 'M54 150 V116 L62 104 H98 L106 116 V150 M50 116 H110' },
+  { d: 'M68 150 V126 H92 V150 M80 126 V150' },
+  { d: 'M60 124 V150 M100 124 V150', role: 'soft' },
+  { d: 'M-2 150 H162', role: 'ambient' },
 ]
 
 /**
  * Uvogin's bearskin vest in 3/4, open at the front: shaggy fur at the collar
  * and armholes, the fur edging in tint, the far panel turning away hatched.
  */
-export const UVOGIN_VEST: Stroke[] = [
+const UVOGIN_VEST: Stroke[] = [
   { d: 'M62 32 L34 42 C44 54 44 72 36 82 L32 152 H76 L78 66 Z' },
   { d: 'M96 32 L114 40 C106 52 106 70 112 80 L116 150 L92 152 L90 66 Z' },
   { d: 'M62 32 Q79 40 96 32 M76 148 C80 146 88 146 92 148', role: 'soft' },
@@ -276,7 +276,7 @@ const PAKUNODA_READING: Stroke = {
  * turned to the reader with its chambers and the grip's far side hatched:
  * Memory Bomb and both her later stages draw it.
  */
-export const PAKUNODA_REVOLVER: Stroke[] = [
+const PAKUNODA_REVOLVER: Stroke[] = [
   {
     d: 'M64 80 H52 L46 84 L40 78 L36 80 L42 90 L48 100 H64 M48 100 L36 146 Q35 152 41 152 H52 Q57 152 58 147 L64 104',
   },
@@ -301,7 +301,7 @@ export const PAKUNODA_REVOLVER: Stroke[] = [
 ]
 
 /** A conjured Memory Bomb in tint, leaving the revolver's muzzle. */
-export const MEMORY_BOMB_SHOT: Stroke[] = [
+const MEMORY_BOMB_SHOT: Stroke[] = [
   {
     d: 'M132 86 H144 C150 86 154 90.5 154 90.5 C154 90.5 150 95 144 95 H132 Z',
     role: 'accent',
@@ -344,7 +344,7 @@ export const BONOLENOV_GLOVE: Stroke[] = [
 ]
 
 /** The canister of Blinky, the vacuum cleaner Shizuku conjures, in 3/4. */
-export const BLINKY_CANISTER: Stroke[] = [
+const BLINKY_CANISTER: Stroke[] = [
   { d: 'M28 152 V112 C28 92 44 84 64 84 C84 84 100 92 100 112 V152 Z' },
   { d: 'M56 85 C62 77 70 74 78 74 C98 74 114 82 114 102 V142 L100 152' },
   { d: 'M100 112 L114 102', role: 'soft' },
@@ -355,7 +355,7 @@ export const BLINKY_CANISTER: Stroke[] = [
  * the air drawn in by it. Blinky's own drawing puts a face on the canister;
  * Shizuku's stage leaves it out.
  */
-export const BLINKY_HOSE: Stroke[] = [
+const BLINKY_HOSE: Stroke[] = [
   { d: 'M104 140 l7 -6 M104 126 l7 -6 M104 112 l7 -6', role: 'ambient' },
   {
     d: 'M92 76 C100 48 138 40 144 68 C148 88 140 116 140 140 M100 80 C106 60 132 54 136 72 C140 90 132 116 132 140',
@@ -389,7 +389,7 @@ export const KORTOPI_VASE: Stroke[] = [
 ]
 
 /** Basho's writing brush, its tip in tint and the handle's shade hatched. */
-export const BASHO_BRUSH: Stroke[] = [
+const BASHO_BRUSH: Stroke[] = [
   { d: 'M34 58 L42 50 L100 108 L92 116 Z' },
   { d: 'M92 116 L100 108 L107 115 L99 123 Z', role: 'soft' },
   {
@@ -404,7 +404,7 @@ export const BASHO_BRUSH: Stroke[] = [
  * knot on top with its two ends lying over in tint, the folds gathered up
  * into it and the far side hatched. His drawing and Fun Fun Cloth's keep it.
  */
-export const OWL_BUNDLE: Stroke[] = [
+const OWL_BUNDLE: Stroke[] = [
   {
     d: 'M24 146 C14 118 36 92 66 88 M94 88 C124 92 146 118 136 146 C120 158 40 158 24 146',
   },
@@ -474,7 +474,7 @@ export const NEON_PEN: Stroke[] = [
  * flying on from each. Drawn about the origin. Franklin's drawing and
  * Double Machine Gun's keep it.
  */
-export const MACHINE_GUN_HAND: Stroke[] = [
+const MACHINE_GUN_HAND: Stroke[] = [
   { d: 'M12.4 -16.3 C2 -20 -12 -14 -50 -10 M13.5 15.4 C2 20 -12 18 -50 16' },
   {
     d: 'M12.4 -16.3 L40 -39.4 M18.2 -9.4 L45.8 -32.5 M18.3 -9.2 L57.1 -18.9 M20.5 -0.5 L59.3 -10.1 M20.5 -0.6 L57.8 6.6 M18.8 8.2 L56.1 15.5 M18.8 8.1 L43.1 25.7 M13.5 15.4 L37.8 33',
@@ -502,7 +502,7 @@ export const MACHINE_GUN_HAND: Stroke[] = [
  * and the crater it blasts open: Big Bang Impact's drawing and Uvogin's
  * stage keep it.
  */
-export const BIG_BANG_IMPACT: Stroke[] = [
+const BIG_BANG_IMPACT: Stroke[] = [
   { d: 'M68 6 L70 64 M104 6 L102 66' },
   { d: 'M58 100 C56 88 58 74 64 66 C68 60 102 60 106 68 L110 98 L106 122' },
   { d: 'M70 104 V124 M82 104 V124 M94 104 V124', role: 'soft' },
@@ -533,7 +533,7 @@ export const BIG_BANG_IMPACT: Stroke[] = [
  * a bat's wings spread in tint, the blank screen and keys on the front and
  * the side hatched. Black Voice's drawing and his own stage keep it.
  */
-export const SHALNARK_PHONE: Stroke[] = [
+const SHALNARK_PHONE: Stroke[] = [
   {
     d: 'M56 78 H86 Q90 78 90 82 V150 Q90 154 86 154 H56 Q52 154 52 150 V82 Q52 78 56 78 Z',
   },
@@ -555,7 +555,7 @@ export const SHALNARK_PHONE: Stroke[] = [
 ]
 
 /** The open arcs of Black Voice's control, going out from the phone. */
-export const BLACK_VOICE_ARCS: Stroke = {
+const BLACK_VOICE_ARCS: Stroke = {
   d: 'M104 98 Q112 106 104 114 M112 90 Q124 106 112 122 M120 82 Q136 106 120 130',
   role: 'ambient',
 }
@@ -661,7 +661,7 @@ const PHINKS_NEMES: Stroke[] = [
  * the forearm under it: his Ripper Cyclotron stage and the ability's
  * drawing keep it.
  */
-export const PHINKS_FIST: Stroke[] = [
+const PHINKS_FIST: Stroke[] = [
   {
     d: 'M94 112 C94 104 106 104 106 112 C106 104 118 104 118 112 C118 104 130 104 130 112 C130 104 142 104 142 112 V134 C142 144 132 148 118 148 C104 148 94 144 94 134 Z',
   },
@@ -677,11 +677,34 @@ export const PHINKS_FIST: Stroke[] = [
  * spread wings at its top: his Autopilot stage and the ability's drawing
  * keep it.
  */
-export const SHALNARK_ANTENNA: Stroke[] = [
+const SHALNARK_ANTENNA: Stroke[] = [
   { d: 'M0 0 L-2 -40 H2 Z' },
   {
     d: 'M-5 -40 C-6 -48 6 -48 5 -40 M-4 -46 L-7 -52 L-2 -48 M4 -46 L7 -52 L2 -48 M-4 -44 C-10 -50 -18 -50 -22 -46 C-18 -44 -16 -42 -16 -40 C-12 -42 -8 -42 -5 -41 M4 -44 C10 -50 18 -50 22 -46 C18 -44 16 -42 16 -40 C12 -42 8 -42 5 -41',
     role: 'soft',
+  },
+]
+
+const CHROLLO_COAT: Stroke[] = [
+  {
+    d: 'M58 44 L36 54 L26 134 M42 138 L48 86 L46 178 H110 L110 86 L114 132 M126 128 L118 54 L100 44',
+  },
+  {
+    d: 'M58 44 C58 36 70 33 79 34 C88 33 100 36 100 44 C92 50 66 50 58 44 Z M60 47 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 2 6 0',
+    role: 'soft',
+  },
+  {
+    d: 'M26 134 C24 142 40 145 42 138 M126 128 C126 136 114 137 114 132',
+    role: 'soft',
+  },
+  {
+    d: 'M76 64 H80 V92 H90 V96 H80 V110 H76 V96 H66 V92 H76 Z M76 64 C68 64 62 58 62 50 C66 56 72 58 77 59 M80 64 C88 64 94 58 94 50 C90 56 84 58 79 59',
+    role: 'accent',
+  },
+  { d: 'M78 120 V178 M36 78 l5 10 M58 130 Q60 154 56 176', role: 'soft' },
+  {
+    d: 'M98 74 l8 -6 M100 98 l8 -6 M100 122 l8 -6 M100 146 l8 -6 M100 168 l8 -6',
+    role: 'ambient',
   },
 ]
 
@@ -1054,93 +1077,82 @@ export const YORKNEW_CITY_DRAWINGS = {
   // the back; which scene first shows the back is not frame-checked.
   'chrollo': [
     {
-      d: 'M58 44 L36 54 L26 134 M42 138 L48 86 L46 178 H110 L110 86 L114 132 M126 128 L118 54 L100 44',
+      d: 'M37 50 Q26 34 32 21 L41 25 L42 12 L55 16 Q68 3 82 10 L100 6 L99 14 L119 11 L116 21 L130 19 L123 50 Q108 22 80 35 Q52 22 37 50 Z',
     },
     {
-      d: 'M58 44 C58 36 70 33 79 34 C88 33 100 36 100 44 C92 50 66 50 58 44 Z M60 47 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 3 6 1 q3 2 6 0',
-      role: 'soft',
-    },
-    {
-      d: 'M26 134 C24 142 40 145 42 138 M126 128 C126 136 114 137 114 132',
-      role: 'soft',
-    },
-    {
-      d: 'M76 64 H80 V92 H90 V96 H80 V110 H76 V96 H66 V92 H76 Z M76 64 C68 64 62 58 62 50 C66 56 72 58 77 59 M80 64 C88 64 94 58 94 50 C90 56 84 58 79 59',
-      role: 'accent',
-    },
-    { d: 'M78 120 V178 M36 78 l5 10 M58 130 Q60 154 56 176', role: 'soft' },
-    {
-      d: 'M98 74 l8 -6 M100 98 l8 -6 M100 122 l8 -6 M100 146 l8 -6 M100 168 l8 -6',
+      d: 'M53 22 L64 29 M72 15 L77 27 M95 16 L88 27 M108 21 L99 29',
       role: 'ambient',
     },
+    { d: 'M77 40 H83 V47 H93 V53 H83 V66 L80 70 L77 66 V53 H67 V47 H77 Z' },
+    { d: `M37 50 V61 M123 50 V61 ${circle(37, 68, 7)} ${circle(123, 68, 7)}` },
+    ...moved(CHROLLO_COAT, 'translate(24 50) scale(0.72)'),
     shadow(78, 190, 50),
   ],
-  // The auction house's catalog, a thick hardback lying closed in 3/4: its
-  // rounded spine, the page block between the covers, the light trim round
-  // its dark cover in tint and the far corner hatched, and beside it the
-  // admission card that comes with it: Gon, Killua and Leorio buy it there
-  // as their ticket in, episode 48 / chapter 85. No words on the cover.
+  // The auction house from the street: two wings of glass storeys meeting at
+  // an angle over a low entrance hall, its doors in tint, with a tree and a
+  // palm before it: Gon and Killua come here for the auction, episode 48 /
+  // chapter 85.
   'southernpiece-auction-house': [
-    { d: 'M22 98 L98 80 L142 104 L66 124 Z' },
+    { d: 'M84 44 L118 24 L150 40 L150 150 M118 24 L118 118.8' },
     {
-      d: 'M22 98 C12 106 12 124 22 132 L66 158 C58 150 58 132 66 124 M66 158 L142 138 V104',
-    },
-    {
-      d: 'M70 130 L138 112 M70 138 L138 120 M70 146 L138 128 M66 128 L142 108 M66 154 L142 134',
+      d: 'M84 50.4 L118 36 L150 46.8 M84 61.2 L118 48 L150 57.7 M84 72 L118 60 L150 68.6 M84 82.8 L118 72 L150 79.5 M84 93.6 L118 84 L150 90.4 M84 104.4 L118 96 L150 101.4 M84 115.2 L118 108 L150 112.3 M122.4 120.4 L150 123.2',
       role: 'soft',
     },
-    { d: 'M34 98 L98 84 L130 104 L66 119 Z', role: 'accent' },
-    { d: 'M18 110 L62 136 M18 122 L62 148', role: 'soft' },
     {
-      d: 'M102 88 l7 -3 M112 94 l7 -3 M122 100 l6 -3 M106 96 l6 -2',
-      role: 'ambient',
+      d: 'M22 150 L22 140.2 M22 91.8 L22 54 L72 42 L84 50 L84 118.1 M72 42 L72 118.8',
     },
-    { d: 'M108 162 L134 154 L148 163 L122 172 Z', role: 'soft' },
-    shadow(80, 178, 64),
+    {
+      d: 'M22 59.2 L72 53 L84 60 M22 70 L72 65 L84 72 M22 80.8 L72 77 L84 84 M22 91.6 L72 89 L84 96 M36.8 102 L72 101 L84 108 M44 113.1 L72 113 L81 118.3',
+      role: 'soft',
+    },
+    {
+      d: 'M42 150 L42 127.6 M44.2 119.9 L112 116 L128 122 L128 150 M112 116 L112 150 M43 125.9 L112 122 L128 127',
+    },
+    { d: 'M58 150 V132 H98 V150 M71 132 V150 M85 132 V150', role: 'accent' },
+    {
+      d: 'M42 116 C48 118 43.3 132.1 37.3 130.1 C40.5 135.1 28.7 142.7 25.5 137.7 C24.4 143.4 10.9 140.8 12 135.1 C7.1 138.8 -1.7 127.2 3.2 123.5 C-3.2 123.5 -3.2 108.5 3.2 108.5 C-1.7 104.8 7.1 93.2 12 96.9 C10.9 91.2 24.4 88.6 25.5 94.3 C28.7 89.3 40.5 96.9 37.3 101.9 C43.3 99.9 48 114 42 116',
+    },
+    { d: 'M19 141 V151 M26 141 V151' },
+    { d: 'M22 136 V118 M22 128 L14 120 M22 124 L30 116', role: 'soft' },
+    {
+      d: 'M140 150 V122 M140 122 Q132 112 124 118 M140 122 Q136 108 128 106 M140 122 Q146 108 154 107 M140 122 Q150 113 158 121',
+    },
+    { d: 'M-2 150 H162', role: 'ambient' },
+    shadow(80, 159, 66),
   ],
-  // A tall hotel seen from a corner, its rows of windows, the side hatched
-  // and the doors of the lobby in tint: the Troupe waits in its lobby,
-  // episode 57 / chapter 112. No canopy or sign.
+  // The hotel in 3/4: tiers of eaves stepping in over the floors of rooms, to
+  // the lit dome at the top, in tint, its far face hatched: Neon and her
+  // bodyguards stay here, episode 57 / chapter 112.
   'hotel-beitacle': [
-    { d: 'M34 150 V34 H112 V150' },
-    { d: 'M112 34 L128 26 V142 L112 150 M34 34 L50 26 H128', role: 'soft' },
+    { d: 'M50 134.5 L50 73.5 M112 73.5 L112 150 M94 73.5 L94 134.5' },
     {
-      d: dots([
-        [46, 48],
-        [60, 48],
-        [74, 48],
-        [88, 48],
-        [100, 48],
-        [46, 64],
-        [60, 64],
-        [74, 64],
-        [88, 64],
-        [100, 64],
-        [46, 80],
-        [60, 80],
-        [74, 80],
-        [88, 80],
-        [100, 80],
-        [46, 96],
-        [60, 96],
-        [74, 96],
-        [88, 96],
-        [100, 96],
-        [46, 112],
-        [60, 112],
-        [74, 112],
-        [88, 112],
-        [100, 112],
-      ]),
+      d: 'M56 82 H63 M69 82 H76 M82 82 H88 M99 82 H107 M56 92 H63 M69 92 H76 M82 92 H88 M99 92 H107 M56 102 H63 M69 102 H76 M82 102 H88 M99 102 H107 M56 112 H63 M69 112 H76 M82 112 H88 M99 112 H107 M56 122 H63 M69 122 H76 M82 122 H88 M99 122 H107',
       role: 'soft',
     },
     {
-      d: 'M116 48 l8 -4 M116 70 l8 -4 M116 92 l8 -4 M116 114 l8 -4 M116 136 l8 -4',
+      d: 'M99 86 L107 82 M99 96 L107 92 M99 106 L107 102 M99 116 L107 112 M99 130 L107 126 M99.5 141.8 L107 138',
       role: 'ambient',
     },
-    { d: 'M56 150 V126 H90 V150 M67 126 V150 M79 126 V150', role: 'accent' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    shadow(80, 158, 62),
+    {
+      d: 'M46 150 V136 H98 V150 M42 136 H102 M64 150 V142 H80 V150 M72 142 V150',
+    },
+    {
+      d: 'M38 70 L45 62 L47.7 62 M112.3 62 L115 62 L122 70 L118 74 L42 74 L38 70',
+    },
+    {
+      d: 'M44 59 L51 51 L53.7 51 M106.3 51 L109 51 L116 59 L112 63 L48 63 L44 59',
+    },
+    {
+      d: 'M50 48 L57 40 L59.7 40 M100.3 40 L103 40 L110 48 L106 52 L54 52 L50 48',
+    },
+    { d: 'M56 37 L63 29 H97 L104 37 L100 41 H60 Z' },
+    {
+      d: 'M63 29 C63 16 71 10 80 10 C89 10 97 16 97 29 Z M72 29 C72 20 75 13 80 10 C85 13 88 20 88 29',
+      role: 'accent',
+    },
+    { d: 'M80 10 V-2' },
+    { d: 'M-2 150 H162', role: 'ambient' },
+    shadow(80, 159, 54),
   ],
   // Machi's fingerless glove from the back, the finger ends open, with the
   // pincushion on it in tint and three needles stuck in it, and one more
@@ -1183,61 +1195,95 @@ export const YORKNEW_CITY_DRAWINGS = {
   // takes on Gon at arm wrestling, episode 42 / chapter 72. No vacuum
   // cleaner, which she conjures later.
   'shizuku': [...SHIZUKU_GLASSES, shadow(78, 132, 50)],
-  // A fountain in a plaza with tall buildings behind, their sides turned
-  // away hatched, the water in tint: Gon and Killua sell their way into
-  // the night and reach a fountain in a crowded plaza, episode 41 /
-  // chapter 70. No crowd is drawn.
+  // The city's skyline round its tallest stepped tower, and before it the
+  // fountain of the crowded square, its water in tint: Gon and Killua walk the
+  // city as the auction opens, episode 41 / chapter 70.
   'yorknew-city': [
+    { d: 'M40 144.6 L40 62 L60 62 L60 99.1 M98.5 50 L118 50 L118 144.1' },
     {
-      d: 'M10 150 V70 H34 V150 M34 150 V44 H58 V150 M102 150 V56 H126 V150 M126 150 V84 H150 V150',
+      d: 'M40 62 L46 58.4 L62.5 58.4 M60 62 L62.5 60.5 M14 98 H26 M14 108 H26 M14 118 H26 M14 128 H26',
       role: 'soft',
     },
     {
-      d: 'M34 70 L40 66 V44 M58 44 L64 40 V150 M126 84 L132 80 V56',
+      d: 'M46 72 V100 M54 72 V100 M104 60 V100 M112 60 V100 M8 88 L16 83.2 H40 V141.2 L32 146 M32 88 L40 83.2',
       role: 'soft',
     },
     {
-      d: 'M110 72 l8 -6 M110 92 l8 -6 M110 112 l8 -6 M138 100 l8 -6 M138 120 l8 -6',
+      d: 'M98.5 49.7 L105 45.8 L125 45.8 L125 80 M124.5 142.1 L120.2 144.7 M118 50 L125 45.8',
+      role: 'soft',
+    },
+    {
+      d: 'M62 97 L62 34 L90 34 L90 92.7 M68 34 L68 20 L84 20 L84 34 M76 20 L76 4',
+    },
+    {
+      d: 'M90 34 L99 29 L99 98 M84 20 L89 17 L89 29 L99 29 M68 20 L73 17 L89 17',
+      role: 'soft',
+    },
+    {
+      d: 'M69 44 V90 M76 44 V90 M83 44 V90 M73 150 L75.8 127.4 M87 150 L84.2 127.4',
+      role: 'soft',
+    },
+    {
+      d: 'M93 46 L97 43 M93 59 L97 56 M93 72 L97 69 M93 85 L97 82 M2 146 L36.4 146 M123.6 146 L158 146',
       role: 'ambient',
     },
-    { d: ellipse(80, 138, 40, 8) },
-    { d: 'M40 138 V146 C52 156 108 156 120 146 V138' },
-    { d: ellipse(80, 138, 32, 5.5), role: 'soft' },
-    { d: `M74 134 V104 M86 104 V134 ${ellipse(80, 104, 16, 4)}`, role: 'soft' },
     {
-      d: 'M80 100 C76 86 64 84 60 98 M80 100 C84 86 96 84 100 98 M80 100 V84',
+      d: 'M8 146 V88 H32 V146 M124 146 V80 H148 V146 M34 148 V158 C34 170 126 170 126 158 V148',
+    },
+    {
+      d: 'M124 80 L131 75.8 H155 V141.8 L148 146 M148 80 L155 75.8',
+      role: 'soft',
+    },
+    {
+      d: 'M130 90 H142 M130 100 H142 M130 110 H142 M130 120 H142',
+      role: 'soft',
+    },
+    {
+      d: 'M34 148 C34 143.3 51.9 139.6 74.9 139.1 M85.1 139.1 C108.1 139.6 126 143.3 126 148 C126 153 105.4 157 80 157 C54.6 157 34 153 34 148',
+    },
+    {
+      d: 'M63 124 C63 121.8 70.6 120 80 120 C89.4 120 97 121.8 97 124 C97 126.2 89.4 128 80 128 C70.6 128 63 126.2 63 124 Z',
+    },
+    {
+      d: 'M80 120 V98 M80 120 C78 98 56 98 53 141 M80 120 C82 98 104 98 107 141',
       role: 'accent',
     },
-    { d: 'M4 156 H156', role: 'ambient' },
-    shadow(80, 162, 56),
+    shadow(80, 176, 52),
   ],
-  // An airship coming down over a runway, the envelope in tint, its
-  // gondola and fins, the far side of the envelope hatched: the Nostrade
-  // family's airship lands here, episode 41 / chapter 71. No tower, which
-  // neither synopsis describes.
+  // The airship coming in over the runway, its envelope in tint, with the
+  // low lit terminal beside the runway and its lights: episode 41 / chapter 71.
   'lingon-airport': [
+    { d: 'M126.6 36.6 L152 20 L149 46 M149 66 L151 90 L124.5 77.3' },
+    { d: 'M138.3 50 L158 47 L158 64 L138.4 62' },
     {
-      d: 'M18 64 C18 46 46 38 80 38 C118 38 142 48 142 62 C142 76 118 86 80 86 C46 86 18 80 18 64 Z',
+      d: 'M10 62 C16 34 52 20 90 24 C122 28 140 42 140 56 C140 71.2 120.1 84.9 91.1 88.9 M51.4 88.5 C27.5 85.1 11.5 75.9 10 62',
       role: 'accent',
     },
     {
-      d: 'M32 54 C56 46 110 46 134 56 M30 74 C56 80 110 80 134 70',
+      d: 'M10 62 C36 48 104 42 140 56 M10 62 C38 72 104 74 138 62 M52 27 C40 42 40 74 54 88 M94 24 C106 40 106 76 94 88',
       role: 'soft',
     },
     {
-      d: 'M60 86 L62 96 H98 L100 86 M70 96 V90 M80 96 V90 M90 96 V90',
-      role: 'soft',
+      d: 'M104 80 l7 -6 M112 77 l7 -6 M120 74 l7 -6 M128 71 l7 -6',
+      role: 'ambient',
     },
-    { d: 'M138 56 L152 46 L150 64 L152 80 L138 70' },
-    { d: 'M96 82 l6 -4 M108 80 l6 -4 M120 76 l6 -4', role: 'ambient' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    { d: 'M54 150 L34 190 M106 150 L126 190' },
-    { d: 'M80 156 V164 M80 172 V182', role: 'ambient', dashed: true },
+    { d: 'M50 89 L55 104 H86 L92 89 M60 95 H84' },
+    {
+      d: 'M2 142 V120 L8 114 H50 L56 120 V142 M2 120 H56 M14 114 V108 H40 V114',
+    },
+    { d: 'M8 127 H50 M8 134 H50', role: 'soft' },
+    { d: 'M74 142 L42 188 M98 142 L144 188' },
+    { d: 'M86 146 V152 M88 158 V166 M91 172 V184', role: 'soft' },
+    {
+      d: 'M66 150 h0.01 M58 162 h0.01 M49 175 h0.01 M110 150 h0.01 M122 162 h0.01 M136 175 h0.01 M112 142 H160 M56 142 H72',
+      role: 'ambient',
+    },
   ],
-  // The tall building seen from a corner, its rows of floors and the side
-  // turned away hatched, the doors of its entrance in tint: the Mafia's
-  // Underground Auction is held here, episode 42 / chapter 72.
-  'cemetery-building': [...CEMETERY_BUILDING, shadow(84, 158, 60)],
+  // The building at night, from the front: two tall slabs either side of a gap
+  // lit from below, the light in tint, over the guarded entrance and the
+  // city's lower blocks: the Underground Auction is held here, episode 42 /
+  // chapter 72.
+  'cemetery-building': [...CEMETERY_BUILDING, shadow(80, 159, 60)],
 } satisfies Drawings
 
 /**
@@ -1636,11 +1682,11 @@ export const yorknewCityRedrawn: Redrawings = {
       value: [
         ...CEMETERY_BUILDING,
         {
-          d: 'M78 186 V158 M70 186 L54 160 M86 186 L102 160 M64 190 L36 168 M92 190 L120 168 M60 194 L22 182 M96 194 L134 182',
+          d: 'M80 158 V186 M66 158 L54 182 M94 158 L106 182 M50 157 L28 174 M110 157 L132 174 M34 155 L12 162 M126 155 L148 162',
           role: 'ambient',
         },
         {
-          d: 'M34 50 v14 M28 60 v14 M34 96 v14 M136 50 v14 M142 60 v14 M136 96 v14',
+          d: 'M26 24 v16 M19 34 v16 M26 60 v16 M134 24 v16 M141 34 v16 M134 60 v16',
           role: 'soft',
         },
       ],

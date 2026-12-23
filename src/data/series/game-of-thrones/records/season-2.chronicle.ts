@@ -96,7 +96,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [17, 114],
-      { it: 'Re di Qarth', en: 'King of Qarth' },
+      { it: 'Un’alleanza segreta', en: 'A secret alliance' },
       {
         it: 'Xaro si dice affranto per non aver mantenuto la promessa di proteggere [[daenerys-targaryen|Daenerys]], e riunisce i Tredici nella sua dimora per ascoltarla. Lì uno stregone confessa di aver rubato i draghi e proclama Xaro re di Qarth, e i doppi dello stregone uccidono gli altri membri dei Tredici. Xaro si era alleato in segreto con lo stregone per diventare re.',
         en: 'Xaro claims to be distressed at breaking his promise to protect [[daenerys-targaryen|Daenerys]], and gathers the Thirteen in his house to hear her. There a warlock admits to stealing her dragons and proclaims Xaro King of Qarth, and the warlock’s doubles kill the rest of the Thirteen. Xaro had made a secret alliance with the warlock to become king.',
@@ -104,7 +104,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [20, 137],
-      { it: 'La camera vuota', en: 'The empty vault' },
+      { it: 'La chiave al collo', en: 'The key around his neck' },
       {
         it: 'Tornata dalla Casa degli Eterni, [[daenerys-targaryen|Daenerys]] trova Xaro a letto con [[doreah|Doreah]]. Xaro le promette delle navi, ma la sua camera del tesoro, aperta con la chiave che lui porta al collo, è vuota. [[malakho|Malakho]] spinge Xaro nella camera vuota, Daenerys fa chiudere dentro Xaro e Doreah e li lascia lì a morire, e la gente di Daenerys spoglia la casa di tutto ciò che ha valore.',
         en: 'Back from the House of the Undying, [[daenerys-targaryen|Daenerys]] finds Xaro in bed with [[doreah|Doreah]]. He promises her ships, but his vault, opened with the key from his neck, is empty. [[malakho|Malakho]] forces Xaro into the empty vault, Daenerys has him and Doreah locked inside and leaves them to die, and her people strip his house of its valuables.',
@@ -191,7 +191,10 @@ export const season2Chronicles = {
     ),
     inBooks(
       [40, 186],
-      { it: 'Un tokar in fiamme', en: 'A tokar on fire' },
+      {
+        it: 'Più difficile che uccidere uno schiavista',
+        en: 'Harder than killing a slaver',
+      },
       {
         it: 'Fuori Yunkai, [[grazdan-mo-eraz|Grazdan mo Eraz]] minaccia [[daenerys-targaryen|Daenerys]]: se Yunkai vincerà, lei sarà venduta come schiava di piacere. A una parola di Daenerys, “dracarys”, Drogon dà fuoco al tokar di Grazdan. Grazdan protesta che gli era stato promesso un salvacondotto, e avverte che Yunkai riempirà il cielo di frecce se i draghi si avvicineranno alla città: uccidere un drago non è così difficile. Più difficile che uccidere uno schiavista, risponde Daenerys.',
         en: 'Outside Yunkai, [[grazdan-mo-eraz|Grazdan mo Eraz]] threatens [[daenerys-targaryen|Daenerys]]: if Yunkai wins, she will be sold as a bedslave. At her word, “dracarys”, Drogon sets Grazdan’s tokar alight. Grazdan protests that he was promised safe conduct, and warns that Yunkai will fill the air with arrows if the dragons come near the city: killing a dragon is not so hard. Harder than killing a slaver, Daenerys answers.',
@@ -938,7 +941,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [12, 84],
-      { it: 'Trenta navi', en: 'Thirty ships' },
+      { it: 'Un vecchio amico pirata', en: 'An old pirate friend' },
       {
         it: 'Su una spiaggia, Davos e il figlio Matthos incontrano il pirata [[salladhor-saan|Salladhor Saan]], vecchio amico di Davos. Davos gli promette oro e gloria se seguirà [[stannis-baratheon|Stannis]], un comandante provato e l’uomo più onorevole dei Sette Regni. Salladhor vuole anche la regina [[cersei-lannister|Cersei]], e Davos non può prometterla. Alla fine il pirata accetta di salpare con le sue trenta navi. Matthos esorta il padre a imparare a leggere per conoscere i testi del Signore della Luce, ma Davos preferisce avere fede in Stannis. A Stannis dice di conoscere Salladhor da trent’anni, e di non essersi mai fidato di lui.',
         en: 'On a beach, Davos and his son Matthos meet the pirate [[salladhor-saan|Salladhor Saan]], his old friend. Davos promises him gold and glory if he follows [[stannis-baratheon|Stannis]], a proven commander and the most honorable man in the Seven Kingdoms. Salladhor also wants Queen [[cersei-lannister|Cersei]], and Davos cannot promise her. In the end the pirate agrees to sail with his thirty ships. Matthos urges his father to learn to read so he can know the Lord of Light’s holy books, but Davos would rather put his faith in Stannis. He tells Stannis he has known Salladhor for thirty years and never trusted him.',
@@ -970,7 +973,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [19, 132],
-      { it: 'L’altofuoco', en: 'The wildfire' },
+      { it: 'La trappola nella baia', en: 'The trap in the bay' },
       {
         it: 'Di notte la flotta di Davos entra nella baia davanti ad Approdo del Re. Il piano è distruggere la flotta reale e sbarcare sotto le mura, ma la flotta reale non c’è: da sola, una nave perde altofuoco nell’acqua. Davos capisce troppo tardi che è una trappola e grida alle navi di allontanarsi. Al segnale di [[tyrion-lannister|Tyrion]], [[bronn|Bronn]] scocca una freccia infuocata. L’esplosione distrugge l’avanguardia della flotta e la nave di Davos, e uccide suo figlio [[matthos-seaworth|Matthos]]. Lo scoppio sbalza Davos fuori bordo.',
         en: 'At night Davos’s fleet sweeps into the bay before King’s Landing. The plan is to destroy the royal fleet and land under the walls, but the royal fleet is not there: a lone ship is leaking wildfire into the water. Davos sees too late that it is a trap and shouts at the ships to turn away. At [[tyrion-lannister|Tyrion]]’s signal, [[bronn|Bronn]] looses a flaming arrow. The explosion destroys the vanguard of the fleet and Davos’s ship, and kills his son [[matthos-seaworth|Matthos]]. The blast throws Davos overboard.',
@@ -1201,7 +1204,7 @@ export const season2Chronicles = {
     ),
     inBooks(
       [11, 74],
-      { it: 'La cometa rossa', en: 'The red comet' },
+      { it: 'Un brindisi al suo dio', en: 'A toast to her god' },
       {
         it: 'Dal suo balcone il vecchio maestro di Roccia del Drago guarda la cometa rossa, e mostra alla piccola principessa Shireen il corvo bianco che annuncia la fine dell’estate. [[davos-seaworth|Davos]] è tornato senza alleati. Cressen consiglia a [[stannis-baratheon|Stannis]] di allearsi con [[renly-baratheon|Renly]] o con [[robb-stark|Robb Stark]], ma la regina Selyse dice che [[melisandre|Melisandre]] ha visto Renly morto nelle fiamme, e Stannis lo congeda. Cressen decide di avvelenare la sacerdotessa. Al banchetto Stannis affida i suoi compiti a un altro maestro. Cressen lascia cadere il veleno nella coppa di Davos e propone a Melisandre di brindare al suo dio. Lei beve, e muore lui.',
         en: 'From his balcony the old maester of Dragonstone watches the red comet, and shows little Princess Shireen the white raven that announces the end of summer. [[davos-seaworth|Davos]] has come back without allies. Cressen advises [[stannis-baratheon|Stannis]] to ally with [[renly-baratheon|Renly]] or [[robb-stark|Robb Stark]], but Queen Selyse says that [[melisandre|Melisandre]] has seen Renly dead in the flames, and Stannis sends him away. Cressen resolves to poison the priestess. At the feast Stannis gives his duties to another maester. Cressen drops the poison into Davos’s cup and proposes to Melisandre that they drink to her god. She drinks, and he is the one who dies.',
@@ -1648,7 +1651,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [32, 204],
-      { it: 'Al banchetto di nozze', en: 'At the wedding feast' },
+      { it: 'La domanda di Cersei', en: 'Cersei’s question' },
       {
         it: 'Al banchetto per le nozze di re [[joffrey-baratheon|Joffrey]], Brienne si inchina davanti al re e alla regina [[margaery-tyrell|Margaery]]. Joffrey la scambia per la donna che ha ucciso [[renly-baratheon|Renly]], e Margaery lo corregge subito. [[cersei-lannister|Cersei]] ringrazia Brienne per averle riportato sano e salvo il fratello [[jaime-lannister|Jaime]]; Brienne risponde che è stato Jaime a salvare lei più di una volta. Cersei osserva che Brienne ha servito Renly, poi [[catelyn-stark|Catelyn]], e ora Jaime. Brienne risponde di non servire Jaime. Cersei le chiede se è innamorata di lui, e Brienne se ne va senza rispondere.',
         en: 'At the feast for King [[joffrey-baratheon|Joffrey]]’s wedding, Brienne bows before the king and Queen [[margaery-tyrell|Margaery]]. Joffrey takes her for the woman who killed [[renly-baratheon|Renly]], and Margaery quickly corrects him. [[cersei-lannister|Cersei]] thanks Brienne for bringing her brother [[jaime-lannister|Jaime]] back safely; Brienne answers that it was Jaime who saved her life more than once. Cersei remarks that Brienne served Renly, then [[catelyn-stark|Catelyn]], and now Jaime. Brienne says that she does not serve Jaime. Cersei asks whether Brienne loves Jaime, and Brienne leaves without answering.',
@@ -2031,7 +2034,7 @@ export const season2Chronicles = {
     ),
     inBooks(
       [44, 262],
-      { it: 'Notizie da Roccia del Drago', en: 'Word from Dragonstone' },
+      { it: 'Notizie da Roccia del Drago', en: 'News from Dragonstone' },
       {
         it: 'Roccia del Drago è caduta, e [[cersei-lannister|Cersei]] porta di persona la notizia a Margaery: durante l’assalto il fratello di Margaery, [[loras-tyrell|Loras]], è stato colpito dall’olio bollente versato dalle mura, e sta morendo. Cersei descrive a Margaery la sorte di Loras. Margaery, sconvolta, ordina a Cersei di uscire dai suoi appartamenti. Margaery continua a spingere [[tommen-baratheon|Tommen]] a partecipare alle udienze di corte, come il re racconta alla madre a cena.',
         en: 'Dragonstone has fallen, and [[cersei-lannister|Cersei]] brings the news to Margaery herself: during the assault Margaery’s brother [[loras-tyrell|Loras]] had boiling oil poured on him from the walls, and he lies dying. Cersei describes Loras’s fate to Margaery. Margaery, appalled, orders Cersei out of her rooms. Margaery keeps urging [[tommen-baratheon|Tommen]] to attend court, as the king tells his mother at dinner.',
@@ -2390,7 +2393,7 @@ export const season2Chronicles = {
     // so each medium has its own story at the pair.
     onScreen(
       [31, 218],
-      { it: 'I colori del re', en: 'The king’s colours' },
+      { it: 'Ucciso come Lommy', en: 'Killed like Lommy' },
       {
         it: 'Polliver e altri quattro soldati dei Lannister bevono in una taverna delle Terre dei Fiumi. Polliver porta ancora Ago, la spada che aveva tolto ad [[arya-stark|Arya]]. Quando entra il [[sandor-clegane|Mastino]] con Arya, Polliver riconosce il Mastino, ma scambia la ragazzina per la donna del Mastino. Polliver invita il Mastino a unirsi ai soldati, che portano i colori del re e si prendono ciò che vogliono. Il Mastino maledice il re, e scoppia uno scontro. Il Mastino uccide quasi tutti i soldati. Arya ferisce Polliver alla gamba da dietro e si riprende Ago. Ripete le parole che Polliver aveva detto a [[lommy|Lommy]], poi quelle che Polliver le aveva detto prendendole la spada, e solo allora Polliver la riconosce. Arya pianta Ago nella gola di Polliver, come Polliver aveva fatto con Lommy.',
         en: 'Polliver and four other Lannister soldiers are drinking at a tavern in the Riverlands. Polliver still carries Needle, the sword he took from [[arya-stark|Arya]]. When [[sandor-clegane|the Hound]] comes in with Arya, Polliver knows the Hound but takes the girl for the Hound’s woman. Polliver invites the Hound to join the soldiers, who wear the king’s colours and take what they like. The Hound curses the king, and a fight breaks out. The Hound kills most of the soldiers. Arya cuts Polliver behind the leg and takes back Needle. She repeats the words Polliver said to [[lommy|Lommy]], then those Polliver said to her when he took her sword, and only then does Polliver know her. She drives Needle into Polliver’s throat, the way Polliver killed Lommy.',
@@ -3007,7 +3010,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [17, 124],
-      { it: 'Gusci di noce', en: 'Walnut shells' },
+      { it: 'I cani perdono la traccia', en: 'The hounds lose the scent' },
       {
         it: 'Quando [[osha|Osha]] fugge con i ragazzi Stark, Dagmer guarda con approvazione [[theon-greyjoy|Theon]] che picchia l’uomo di ferro che ha dato la colpa a Theon. Va a caccia con Theon e i cani. In una fattoria il pastore giura di non aver visto nessuno, ma Dagmer trova gusci di noce rotti, che a [[rickon-stark|Rickon]] piacciono tanto: i ragazzi sono passati di lì. I cani perdono la traccia. Theon torna a Grande Inverno con due corpi bruciati di bambini e dice che sono [[bran-stark|Bran]] e Rickon.',
         en: 'When [[osha|Osha]] escapes with the Stark boys, Dagmer watches with approval as [[theon-greyjoy|Theon]] beats the ironman who blamed Theon for it. He rides with Theon and the hounds on the hunt. At a shepherd’s farm the farmer swears he has seen no one, but Dagmer finds cracked walnut shells, which [[rickon-stark|Rickon]] loves, so the boys have been there. The hounds lose the scent. Theon returns to Winterfell with two burned bodies of children and says they are [[bran-stark|Bran]] and Rickon.',
@@ -3321,7 +3324,7 @@ export const season2Chronicles = {
     // 38, as his role step is.
     onScreen(
       [32, 284],
-      { it: 'La caccia', en: 'The hunt' },
+      { it: 'Il ritorno di Roose', en: 'Roose comes home' },
       {
         it: 'Con archi e cani, Ramsay dà la caccia a una ragazza nei boschi vicino a Forte Terrore, insieme a [[myranda|Myranda]] e a [[theon-greyjoy|Theon]], che ora serve Ramsay con il nome di Reek. La ragazza ha reso gelosa Myranda, spiega Ramsay, e deve sparire. Myranda colpisce la ragazza a una gamba con una freccia, e Ramsay aizza i cani contro la ragazza, che viene uccisa. Poi torna a casa il padre di Ramsay, [[roose-bolton|Roose]], con una nuova moglie. Roose è furioso perché Ramsay ha mutilato un ostaggio prezioso. Per dimostrare quanto Reek sia docile, Ramsay si fa radere da Reek, e Reek ammette che [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono vivi. Roose manda Ramsay e Reek a prendere la roccaforte degli uomini di ferro che sbarra la strada verso il Nord: se Ramsay ci riuscirà, Roose valuterà di legittimare Ramsay.',
         en: 'With bows and dogs, Ramsay hunts a girl through the woods near the Dreadfort, with [[myranda|Myranda]] and with [[theon-greyjoy|Theon]], who now serves Ramsay as Reek. The girl made Myranda jealous, Ramsay explains, so the girl has to go. Myranda hits the girl in the leg with an arrow, and Ramsay lets his dogs kill the girl. Then Ramsay’s father, [[roose-bolton|Roose]], comes home with a new wife. Roose is furious that Ramsay has maimed a valuable hostage. To show how docile Reek is, Ramsay has Reek shave Ramsay, and Reek admits that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are alive. Roose sends Ramsay and Reek to take the ironborn’s stronghold that bars the road north: if Ramsay succeeds, Roose will consider legitimising Ramsay.',
@@ -3370,7 +3373,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [46, 309],
-      { it: 'Il parco degli dèi', en: 'The godswood' },
+      { it: 'Reek consegna la sposa', en: 'Reek gives the bride away' },
       {
         it: 'Ramsay sposa [[sansa-stark|Sansa]] nel parco degli dèi di Grande Inverno, e il padre, [[roose-bolton|Roose Bolton]], celebra il rito davanti a molti lord del Nord. È [[theon-greyjoy|Reek]] a consegnare la sposa, e Ramsay gli permette perfino di presentarsi come Theon Greyjoy. Nella camera nuziale Ramsay interroga Sansa sulla sua verginità, le ordina di spogliarsi e costringe Reek a restare, schernendolo perché è cresciuto con lei. Poi Ramsay le strappa il vestito e la violenta, mentre Reek piange.',
         en: 'Ramsay weds [[sansa-stark|Sansa]] in the godswood of Winterfell, with his father, [[roose-bolton|Roose Bolton]], officiating before many northern lords. [[theon-greyjoy|Reek]] gives the bride away, and Ramsay even lets Reek call himself Theon Greyjoy. In the bedchamber Ramsay questions Sansa about her virginity, orders her to undress and makes Reek stay, taunting Reek for having grown up with her. Then Ramsay tears open her dress and rapes her while Reek weeps.',
@@ -4193,7 +4196,10 @@ export const season2Chronicles = {
     ),
     onScreen(
       [30, 192],
-      { it: 'Tre frecce per Jon', en: 'Three arrows for Jon' },
+      {
+        it: 'Troppa rabbia per il tradimento',
+        en: 'Too angry at his betrayal',
+      },
       {
         it: 'Ygritte raggiunge [[jon-snow|Jon]] mentre lui si ferma a curarsi le ferite, e lo affronta furiosa, con una freccia incoccata. Jon le dice che la ama ancora, ma che lei doveva sapere che non aveva mai smesso di essere leale ai Guardiani della notte. Anche lei lo ama, ma è troppo arrabbiata per il tradimento di lui: mentre Jon fugge a cavallo lo colpisce con tre frecce, e lo guarda andare via con le lacrime agli occhi.',
         en: 'Ygritte catches up with [[jon-snow|Jon]] as he stops to tend his wounds, and confronts him in fury, an arrow nocked. Jon tells her he still loves her, but that she should have known his loyalty to the Night’s Watch was never gone. She loves him too, but she is too angry at his betrayal: as Jon flees on his horse she shoots him three times, and watches him go with tears in her eyes.',
@@ -4201,7 +4207,7 @@ export const season2Chronicles = {
     ),
     onScreen(
       [38, 199],
-      { it: 'Città della Talpa', en: 'Mole’s Town' },
+      { it: 'Ygritte risparmia Gilly', en: 'Ygritte spares Gilly' },
       {
         it: 'A sud della Barriera [[tormund|Tormund]] rimprovera Ygritte di non aver finito [[jon-snow|Jon]]. Li raggiunge una banda di Thenn che arrostisce carne umana. I predoni di Tormund e i Thenn massacrano un villaggio e mandano un ragazzo a Castello Nero a raccontarlo. Poi piombano su Città della Talpa e uccidono chiunque incontrino. Ygritte trova [[gilly|Gilly]] nascosta con il bambino, le fa cenno di stare zitta e risparmia entrambi.',
         en: 'South of the Wall, [[tormund|Tormund]] chides Ygritte for not finishing off [[jon-snow|Jon]]. A band of Thenns joins them, roasting human flesh. Tormund’s raiders and the Thenns massacre a village and send a boy to Castle Black to tell of it. Then they fall on Mole’s Town and kill everyone in their path. Ygritte finds [[gilly|Gilly]] hiding with her baby, urges Gilly to keep quiet, and leaves them both alive.',

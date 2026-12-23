@@ -169,8 +169,8 @@ const links = {
     character: 'jack',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Ashura cuts Jack across the chest when he invades Kuri.',
-      it: 'Ashura ferisce Jack al petto quando invade Kuri.',
+      en: 'Ashura cuts Jack across the chest when Jack confronts him in Okobore Town.',
+      it: 'Ashura ferisce Jack al petto quando Jack lo affronta a Okobore.',
     },
   },
   ashuraKin: {
@@ -355,12 +355,13 @@ const links = {
       it: 'L’antivirus di Chopper salva Hyogoro dall’infezione degli Oni di Ghiaccio.',
     },
   },
+  // The anime tells his rank only at episode 985, after this card opens.
   kingKaido: {
     character: 'kaido',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
-      en: 'King serves Kaido as one of the Beasts Pirates’ All-Stars.',
-      it: 'King serve Kaido come uno dei Pezzi da Novanta dei Pirati delle Cento Bestie.',
+      en: 'King serves Kaido as an officer of the Beasts Pirates.',
+      it: 'King serve Kaido come ufficiale dei Pirati delle Cento Bestie.',
     },
   },
   kingQueen: {
@@ -419,7 +420,7 @@ const links = {
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'Queen runs the Udon prison as one of Kaido’s All-Stars.',
-      it: 'Queen dirige la prigione di Udon come uno dei Pezzi da Novanta di Kaido.',
+      it: 'Queen dirige la prigione di Udon come uno degli All-Star di Kaido.',
     },
   },
   queenKing: {
@@ -482,8 +483,8 @@ const links = {
     character: 'roronoa-zoro',
     type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
-      en: 'Hiyori tells Zoro her name after he saves her and Toko from Kamazo.',
-      it: 'Hiyori rivela il proprio nome a Zoro dopo che lui salva lei e O-Toko da Kamazo.',
+      en: 'Hiyori tells Zoro her name after he saves her and Toko from an assassin.',
+      it: 'Hiyori rivela il proprio nome a Zoro dopo che lui salva lei e O-Toko da un sicario.',
     },
   },
   hiyoriKawa: {
@@ -541,8 +542,8 @@ const links = {
     character: 'kurozumi-orochi',
     type: { en: 'Shogun he serves', it: 'Shogun che serve' },
     summary: {
-      en: 'Kyoshiro handles Orochi’s money and is welcomed at his banquets.',
-      it: 'Kyoshiro amministra il denaro di Orochi ed è accolto ai suoi banchetti.',
+      en: 'Kyoshiro handles Orochi’s money.',
+      it: 'Kyoshiro amministra il denaro di Orochi.',
     },
   },
   denjiroKin: {
@@ -676,10 +677,10 @@ const links = {
   },
   kawaHyo: {
     character: 'hyogoro',
-    type: { en: 'Prisoner he protects', it: 'Prigioniero che protegge' },
+    type: { en: 'Fellow prisoner', it: 'Compagno di prigionia' },
     summary: {
-      en: 'From his cell, Kawamatsu asks Luffy not to let Hyogoro die.',
-      it: 'Dalla propria cella, Kawamatsu chiede a Rufy di non lasciar morire Hyogoro.',
+      en: 'From his cell, Kawamatsu hopes that Luffy will not let Hyogoro die.',
+      it: 'Dalla propria cella, Kawamatsu spera che Rufy non lasci morire Hyogoro.',
     },
   },
   kawaHiyori: {
@@ -1863,7 +1864,7 @@ export const wanoRelationships = {
     },
   ],
   'ashura-doji': [
-    { episode: 912, chapter: 921, value: [links.ashuraJack] },
+    { episode: 912, chapter: 924, value: [links.ashuraJack] },
     { episode: 918, chapter: 925, value: [links.ashuraKin, links.ashuraJack] },
     {
       episode: 951,
@@ -1926,7 +1927,18 @@ export const wanoRelationships = {
     },
     {
       episode: 970,
-      chapter: 972,
+      chapter: 969,
+      value: [
+        links.orochiKaido,
+        links.orochiKomu,
+        links.orochiHig,
+        links.orochiSemi,
+      ],
+    },
+    // Why Oden dances is told in episode 973 and chapter 971.
+    {
+      episode: 973,
+      chapter: 971,
       value: [
         links.orochiKaido,
         links.orochiKomu,
@@ -2255,6 +2267,14 @@ export const wanoRelationships = {
   ],
   'gyukimaru': [
     { episode: 934, chapter: 943, value: [links.gyukiZoro] },
+    // Ushimaru's record opens at chapter 962, so the manga gets his card then.
+    // The anime tells both in episode 954.
+    {
+      episode: 954,
+      chapter: 953,
+      source: 'chapter',
+      value: [links.gyukiKawa, links.gyukiZoro],
+    },
     {
       episode: 954,
       chapter: 962,
@@ -2456,11 +2476,11 @@ export const wanoRelationships = {
     },
   ],
   'kurozumi-higurashi': [
-    { episode: 970, chapter: 972, source: 'episode', value: [links.higOrochi] },
+    { episode: 970, chapter: 969, value: [links.higOrochi] },
     { episode: 974, chapter: 972, value: [links.higOrochi, links.higKaido] },
   ],
   'kurozumi-semimaru': [
-    { episode: 970, chapter: 972, value: [links.semiOrochi] },
+    { episode: 970, chapter: 969, value: [links.semiOrochi] },
   ],
   'izo': [
     {

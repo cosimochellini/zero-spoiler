@@ -28,12 +28,20 @@ type Moved = [
 ]
 
 const MOVED: Moved[] = [
+  // #2279: Spoil names the Victims’ Association; the two are pirates before.
+  [
+    'risky-brothers',
+    375,
+    483,
+    'Rolling Pirates',
+    'Rolling Pirates; Thriller Bark Victims’ Association',
+  ],
   // #983: ch 608, the waitresses' dormitory; ep 529, her boss at the café.
   [
     'camie',
     529,
     608,
-    'Takoyaki 8, staff; Hatchan’s friend',
+    'Staff at her friend Hatchan’s takoyaki stand',
     'Mermaid Café, Fish-Man Island',
   ],
   // #986: ch 817, where Kin'emon tells whose son he is; ep 768 adapts it.
@@ -150,6 +158,9 @@ const MOVED: Moved[] = [
   ],
   ['x-drake', 957, 956, 'Beasts Pirates, Tobiroppo', 'Marines, SWORD captain'],
   ['t-bone', 1116, 1082, 'Marines, captain', 'Marines, vice admiral'],
+  ['jabra', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
+  ['kumadori', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
+  ['fukurou', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
   [
     'vergo',
     599,
@@ -280,7 +291,7 @@ const MOVED: Moved[] = [
     1104,
     1072,
     'Cipher Pol 0',
-    'Cipher Pol 0, defector, a clone of Miss Buckingham Stussy',
+    'Cipher Pol 0, defector, a clone made by MADS',
   ],
   [
     'sheepshead',
@@ -332,6 +343,14 @@ const MOVED: Moved[] = [
     918,
     'Beasts Pirates, headliner in Bakura Town',
     'Tama’s servant, tamed by one of her dango',
+  ],
+  // #2231: Garling takes his seat before Im kills him.
+  [
+    'jaygarcia-saturn',
+    1155,
+    1125,
+    'Five Elders, Warrior God of Science and Defence',
+    'Former member of the Five Elders',
   ],
   [
     'figarland-garling',
@@ -516,6 +535,16 @@ const MOVED: Moved[] = [
     'Ryugu Kingdom, princess, at the Reverie',
     'Ryugu Kingdom, princess',
   ],
+  // #2329: his crew is named in ch 487 p. 2 / ep 379.
+  [
+    'brook',
+    379,
+    487,
+    'None: once a pirate, the last of his crew',
+    'Rumbar Pirates, once',
+  ],
+  // #2329: the attack "led by Wyper", ch 251; inferred for ep 165.
+  ['wyper', 165, 251, 'Shandia warriors', 'Shandia warriors, leader'],
 ]
 
 const CASES = MOVED.flatMap(([id, episode, chapter, from, to, onRecord]) =>
@@ -539,6 +568,12 @@ const FACTIONS: [
   ['momonosuke', 'kozuki-family', true, 768, 817],
   ['mr-3', 'buggy-pirates', true, 512, 593],
   ['kaku', 'cp9', true, 244, 345],
+  ['jabra', 'cp9', false, 1117, 1083],
+  ['jabra', 'cp0', true, 1117, 1083],
+  ['kumadori', 'cp9', false, 1117, 1083],
+  ['kumadori', 'cp0', true, 1117, 1083],
+  ['fukurou', 'cp9', false, 1117, 1083],
+  ['fukurou', 'cp0', true, 1117, 1083],
   ['shiryu', 'blackbeard-pirates', true, 452, 549],
   ['bartolomeo', 'straw-hat-grand-fleet', true, 745, 800],
   ['x-drake', 'marines', true, 957, 956],

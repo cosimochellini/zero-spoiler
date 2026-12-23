@@ -165,7 +165,7 @@ const POUF_TURNED =
  * His butterfly wings opened behind the shirt: the near pair with a vein
  * each, the far pair smaller and hatched.
  */
-export const POUF_WINGS: Stroke[] = [
+const POUF_WINGS: Stroke[] = [
   {
     d: 'M56 69 C44 42 22 22 8 28 C0 34 6 58 22 74 C30 82 38 88 45 90 M57 128 C40 122 18 124 16 140 C16 154 36 152 57 138',
   },
@@ -225,6 +225,49 @@ export const COLT_FLAG: Stroke[] = [
 ]
 
 /** The King, the Royal Guards and the Squadron Leaders closest to the Queen (#1021). */
+// Flared brow, patterned carapace and the long antennae on either side.
+export const MERUEM_SHELL: Stroke[] = [
+  {
+    d: 'M24 49 Q25 15 46 12 Q80 4 114 12 Q135 15 136 49 L152 58 Q135 73 111 71 L80 90 L49 71 Q25 73 8 58 Z',
+  },
+  { d: 'M24 49 Q80 31 136 49 M8 58 Q80 40 152 58 M49 71 Q80 64 111 71' },
+  {
+    d: 'M46 12 Q56 22 58 42 M114 12 Q104 22 102 42 M63 10 Q68 27 80 36 Q92 27 97 10',
+    role: 'soft',
+  },
+  {
+    d: 'M37 24 l6 -2 1 7 -6 3 Z M45 36 l4 -1 1 5 -4 1 Z M123 24 l-6 -2 -1 7 6 3 Z M115 36 l-4 -1 -1 5 4 1 Z',
+    role: 'soft',
+  },
+  {
+    d: 'M25 67 Q16 93 38 114 Q27 89 39 71 M135 67 Q144 93 122 114 Q133 89 121 71',
+  },
+  { d: 'M57 71 l7 5 M67 70 l9 8 M79 70 l7 5 M91 69 l4 3', role: 'ambient' },
+]
+
+export const MERUEM_TAIL = moved(
+  [
+    {
+      d: 'M-8.7 157 L8.8 157.6 L26 157.5 L42.6 156.6 L58.3 154.5 L72.9 151.2 L86.2 146.2 L97.8 139.3 L107.3 130.1 L114 118.6 L117.4 105.2 L118.2 92.6 L117.6 80.8 L115.7 69.9 L112.4 60 L108 51.2 L102.5 43.7 L96 37.7 L88.6 33.2 L80.6 30.6 L72.1 30',
+    },
+    {
+      d: 'M-7.3 135 L9.6 136.3 L25.9 136.9 L41.3 136.7 L55.4 135.5 L68.1 133.3 L79 129.9 L87.9 125.4 L94.7 119.6 L99.6 112.3 L102.6 102.8 L104 92.1 L104.1 81.9 L103 72.6 L101 64.2 L98 56.8 L94.2 50.5 L89.6 45.5 L84.4 41.6 L78.5 39.1 L71.9 38',
+    },
+    {
+      d: 'M17.5 157.6 Q25 147.3 17.9 136.7 M46.6 156.2 Q52.7 145.7 44.9 136.5 M72.9 151.2 Q76.8 140.6 68.1 133.3 M95.1 141.2 Q95.6 130.7 85.9 126.6 M111 124.7 Q107.2 115.7 97.4 116.2 M117.8 101.9 Q111 95.9 103 100.1 M117.6 80.8 Q110.4 76.6 104.1 81.9 M113.3 62.3 Q106.1 60.2 101.6 66.2 M105.4 47.3 Q98.6 47.2 96.2 53.5 M94.2 36.4 Q88.5 38.3 88.4 44.4',
+      role: 'soft',
+    },
+    {
+      d: 'M25.9 136.9 L26 146.2 M37.5 136.8 L38 145.9 M73.8 131.8 L76.5 139.5 M81.4 128.9 L84.9 136 M99.6 112.3 L106.1 115.2 M102 105.5 L108.7 106.9 M103.7 77.2 L109.6 76.3 M102.6 70.4 L108.2 69 M94.2 50.5 L97.9 47.5 M90.8 46.6 L93.9 43.2',
+      role: 'ambient',
+    },
+    { d: 'M72.1 30 C62 24 50 28 49 36 C48 45 62 46 71.9 38' },
+    { d: 'M60 27 Q57 36 61 44.5', role: 'soft' },
+    { d: 'M50 40 Q38 50 43 68 Q46 54 56 44', role: 'accent' },
+  ],
+  'translate(39 86) scale(0.61)',
+)
+
 export const CHIMERA_ANT_ROYALS_DRAWINGS = {
   // The Queen in profile on the floor of her nest, her abdomen swollen with
   // the King: the giant ant whose leg the surveyors identify, episode 77 /
@@ -291,31 +334,8 @@ export const CHIMERA_ANT_ROYALS_DRAWINGS = {
     { d: 'M4 154 H156', role: 'ambient' },
     shadow(80, 166, 44),
   ],
-  // The King's tail, lying on the floor and rising to its stinger: the rings
-  // drawn soft, the dark ones hatched on the inner side, and the needle in
-  // tint, the weapon he is born with. Named by the dying Queen, episode 92 /
-  // chapter 215. No head, no face.
-  'meruem': [
-    {
-      d: 'M-8.7 157 L8.8 157.6 L26 157.5 L42.6 156.6 L58.3 154.5 L72.9 151.2 L86.2 146.2 L97.8 139.3 L107.3 130.1 L114 118.6 L117.4 105.2 L118.2 92.6 L117.6 80.8 L115.7 69.9 L112.4 60 L108 51.2 L102.5 43.7 L96 37.7 L88.6 33.2 L80.6 30.6 L72.1 30',
-    },
-    {
-      d: 'M-7.3 135 L9.6 136.3 L25.9 136.9 L41.3 136.7 L55.4 135.5 L68.1 133.3 L79 129.9 L87.9 125.4 L94.7 119.6 L99.6 112.3 L102.6 102.8 L104 92.1 L104.1 81.9 L103 72.6 L101 64.2 L98 56.8 L94.2 50.5 L89.6 45.5 L84.4 41.6 L78.5 39.1 L71.9 38',
-    },
-    {
-      d: 'M17.5 157.6 Q25 147.3 17.9 136.7 M46.6 156.2 Q52.7 145.7 44.9 136.5 M72.9 151.2 Q76.8 140.6 68.1 133.3 M95.1 141.2 Q95.6 130.7 85.9 126.6 M111 124.7 Q107.2 115.7 97.4 116.2 M117.8 101.9 Q111 95.9 103 100.1 M117.6 80.8 Q110.4 76.6 104.1 81.9 M113.3 62.3 Q106.1 60.2 101.6 66.2 M105.4 47.3 Q98.6 47.2 96.2 53.5 M94.2 36.4 Q88.5 38.3 88.4 44.4',
-      role: 'soft',
-    },
-    {
-      d: 'M25.9 136.9 L26 146.2 M37.5 136.8 L38 145.9 M73.8 131.8 L76.5 139.5 M81.4 128.9 L84.9 136 M99.6 112.3 L106.1 115.2 M102 105.5 L108.7 106.9 M103.7 77.2 L109.6 76.3 M102.6 70.4 L108.2 69 M94.2 50.5 L97.9 47.5 M90.8 46.6 L93.9 43.2',
-      role: 'ambient',
-    },
-    { d: 'M72.1 30 C62 24 50 28 49 36 C48 45 62 46 71.9 38' },
-    { d: 'M60 27 Q57 36 61 44.5', role: 'soft' },
-    { d: 'M50 40 Q38 50 43 68 Q46 54 56 44', role: 'accent' },
-    { d: 'M4 158 H156', role: 'ambient' },
-    shadow(70, 168, 60),
-  ],
+  // The King's helmet-like shell above the curved tail (92 / ch. 215).
+  'meruem': [...MERUEM_SHELL, ...MERUEM_TAIL, shadow(80, 191, 62)],
 } satisfies Drawings
 
 /** Their later stages, each with its true chapter pin. */
