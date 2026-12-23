@@ -146,19 +146,45 @@ export async function cached(file, label, url, isAnswer) {
 }
 
 /**
- * One wiki page, from the cache or the API.
+ * Whether the wiki rendered an arc page without the chapters its infobox
+ * works out itself (`|chapter = auto`): it now and then does, and the page
+ * then gives no chapter to read (#2364).
+ * @param {Answer['parse']} parse The parsed page, when there is one.
+ * @returns {boolean} Whether the row is missing.
+ */
+function isHalfRendered(parse) {
+  return (
+    /\|\s*chapter\s*=\s*auto\b/u.test(parse?.wikitext?.['*'])
+    && !parse.text['*'].includes('data-source="chapter"')
+  )
+}
+
+/**
+ * One wiki page, from the cache or the API. A half-rendered one is asked once
+ * more and never stays in the cache; if it comes back the same, it is returned
+ * as it is, so that only its record goes unresolved.
  * @param {string} title The page title.
  * @param {Wiki} wiki The series' wiki.
  * @returns {Promise<Page | undefined>} The page, or nothing when it does not exist.
  */
 export async function fetchPage(title, wiki) {
-  const { parse } = await cached(
-    path.join(wiki.cache, `${encodeURIComponent(title)}.json`),
-    title,
-    wiki.en + PARSE + encodeURIComponent(title),
-    (answer) =>
-      answer.parse !== undefined || answer.error?.code === 'missingtitle',
-  )
+  const file = path.join(wiki.cache, `${encodeURIComponent(title)}.json`)
+  const ask = () =>
+    cached(
+      file,
+      title,
+      wiki.en + PARSE + encodeURIComponent(title),
+      (answer) =>
+        answer.parse !== undefined || answer.error?.code === 'missingtitle',
+    )
+  let { parse } = await ask()
+  if (isHalfRendered(parse)) {
+    rmSync(file)
+    ;({ parse } = await ask())
+    if (isHalfRendered(parse)) {
+      rmSync(file)
+    }
+  }
 
   return parse === undefined ? undefined : (
       {

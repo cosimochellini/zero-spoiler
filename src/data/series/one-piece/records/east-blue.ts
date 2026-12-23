@@ -181,8 +181,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 4,
       name: { it: 'Rica', en: 'Rika' },
       summary: {
-        it: 'Una bambina di Sheltz Town che scavalca il muro della base della Marina con delle polpette di riso fatte da lei, per il cacciatore di pirati che nessun altro osa sfamare.',
-        en: 'A little girl of Shells Town who climbs the wall of the Marine base with rice balls she made herself, for the pirate hunter nobody else dares to feed.',
+        it: 'Una bambina di Sheltz Town che si intrufola nella base della Marina con delle polpette di riso fatte da lei, per il cacciatore di pirati che nessun altro osa sfamare.',
+        en: 'A little girl of Shells Town who slips into the Marine base with rice balls she made herself, for the pirate hunter nobody else dares to feed.',
       },
       visual: { art: 'rika', tint: 'ivory' },
     },
@@ -505,8 +505,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'Ninjin, Piiman and Tamanegi',
       },
       summary: {
-        it: 'Tre ragazzini del Villaggio di Shirop, con le spade di legno e l’aria di tre ortaggi, che formano la ciurma pirata di Usop e vanno a spiare la nave pirata che uno di loro ha avvistato.',
-        en: 'Three small boys of Syrup Village with wooden swords and the look of three vegetables, who make up Usopp’s pirate crew and go to spy on the pirate ship one of them has sighted.',
+        it: 'Tre ragazzini del Villaggio di Shirop, con l’aria di tre ortaggi, che formano la ciurma pirata di Usop e gli portano la notizia quando arrivano dei pirati veri.',
+        en: 'Three small boys of Syrup Village with the look of three vegetables, who make up Usopp’s pirate crew and bring him the news when real pirates arrive.',
       },
       visual: { art: 'ninjin-piiman-and-tamanegi', tint: 'orange' },
     },
@@ -690,8 +690,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 45,
       name: { it: 'Carne', en: 'Carne' },
       summary: {
-        it: 'Un cuoco del Baratie con gli occhiali scuri, più prudente del resto della cucina, che sa quanto possa essere pericolosa la flotta dietro il pirata appena cacciato.',
-        en: 'A Baratie cook in dark glasses, more cautious than the rest of the kitchen, who knows how dangerous the fleet behind the pirate just thrown out can be.',
+        it: 'Un cuoco del Baratie con gli occhiali scuri, più prudente del resto della cucina, che sa quanto possa essere pericolosa la ciurma dietro il pirata appena cacciato.',
+        en: 'A Baratie cook in dark glasses, more cautious than the rest of the kitchen, who knows how dangerous the crew behind the pirate just thrown out can be.',
       },
       visual: { art: 'carne', tint: 'wine' },
     },
@@ -1427,8 +1427,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.rika,
       role: { it: 'Bambina di Sheltz Town', en: 'Shells Town girl' },
       log: {
-        it: 'È la bambina che Zoro ha salvato quando il lupo di Hermeppo l’ha aggredita, ed è per questo che lui è finito legato nel cortile. Gli prepara delle polpette di riso, con lo zucchero perché pensava che fossero più buone, e scavalca il muro con una scala per portargliele. Piange quando gliele calpestano, ed esulta ad alta voce quando uno sconosciuto con un cappello di paglia prende a pugni chi l’ha fatto.',
-        en: 'She is the girl Zoro saved when Helmeppo’s wolf went for her, which is how he ended up tied in the yard. She makes him rice balls, sweet instead of salty because she thought they would taste better, and climbs the wall on a ladder to bring them. She cries when they are trampled, and cheers out loud when a stranger in a straw hat punches the man who trampled them.',
+        it: 'È la bambina che Zoro ha salvato quando il lupo di Hermeppo l’ha aggredita, ed è per questo che lui è finito legato nel cortile. Gli prepara delle polpette di riso, con lo zucchero al posto del sale, e gliele porta. Esulta ad alta voce quando uno sconosciuto con un cappello di paglia prende a pugni l’uomo che le ha calpestate.',
+        en: 'She is the girl Zoro saved when Helmeppo’s wolf went for her, which is how he ended up tied in the yard. She makes him rice balls, with sugar instead of salt, and brings them to him. She cheers out loud when a stranger in a straw hat punches the man who trampled them.',
       },
       status: [{ episode: 2, value: 'alive' }],
       affiliation: [
@@ -2091,8 +2091,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships['ninjin-piiman-and-tamanegi'],
       role: { it: 'Pirati di Usop', en: 'Usopp Pirates' },
       log: {
-        it: 'Sono tutti i Pirati di Usop: tre ragazzini che seguono il loro capitano ovunque. Quando uno di loro avvista una nave con il teschio sulla bandiera, corrono alla costa per respingere i pirati, e scappano appena i pirati li scoprono.',
-        en: 'They are the whole of the Usopp Pirates: three boys who follow their captain everywhere. When one of them spots a ship with a skull on its flag, they rush to the coast to drive the pirates off, and run the moment the pirates spot them.',
+        it: 'Sono tutti i Pirati di Usop: tre ragazzini che seguono il loro capitano ovunque. Quando uno di loro avvista dei pirati, corrono alla costa per ricacciarli indietro, ma lasciano il capitano ad affrontarli da solo.',
+        en: 'They are the whole of the Usopp Pirates: three boys who follow their captain everywhere. When one of them spots pirates, they rush to the coast to drive them off, but leave their captain to face them alone.',
       },
       status: [{ episode: 9, chapter: 23, value: 'alive' }],
       affiliation: [
@@ -2432,8 +2432,8 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Si presenta come Fullbody Pugno di ferro, tenente della Marina, e porta un tirapugni di ferro per non smentirsi. Porta una donna a cena al ristorante galleggiante, e prima di entrare ordina ai suoi uomini di affondare la piccola nave pirata che si è accostata. A tavola infila una mosca nella zuppa per umiliare il cameriere, spacca il tavolo quando lo scherzo gli si ritorce contro, e il vice-cuoco lo pesta fino a farlo sanguinare.',
-        en: 'He introduces himself as Ironfist Fullbody, a Marine lieutenant, and wears an iron knuckle on his fist to match. He brings a woman to dinner at the floating restaurant, and on the way in orders his men to sink the small pirate ship that has pulled up alongside. At the table he slips a fly into his soup to shame the waiter, smashes the table when the trick turns on him, and is beaten bloody by the sous-chef.',
+        it: 'Fullbody Pugno di ferro è un tenente della Marina e porta un tirapugni di ferro per non smentirsi. Porta una donna a cena al ristorante galleggiante, e prima di entrare ordina ai suoi uomini di affondare la piccola nave pirata che si è accostata. A tavola infila una mosca nella zuppa per umiliare il cameriere, spacca il tavolo quando lo scherzo gli si ritorce contro, e il vice-cuoco lo pesta fino a farlo sanguinare.',
+        en: 'Ironfist Fullbody is a Marine lieutenant and wears an iron knuckle on his fist to match. He brings a woman to dinner at the floating restaurant, and on the way in orders his men to sink the small pirate ship that has pulled up alongside. At the table he slips a fly into his soup to shame the waiter, smashes the table when the trick turns on him, and is beaten bloody by the sous-chef.',
       },
       status: [{ episode: 20, chapter: 43, value: 'alive' }],
       affiliation: [
@@ -2460,8 +2460,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.carne,
       role: { it: 'Cuoco del Baratie', en: 'Baratie cook' },
       log: {
-        it: 'Lavora in cucina accanto a Paty e litiga con lui su tutto, e di solito è quello che pensa prima di urlare. Quando Paty butta fuori dal ristorante un pirata affamato, è tra i cuochi che ricordano a tutti che quell’uomo appartiene a una flotta di cinquanta navi e cinquemila uomini. E ricorda a Paty che i camerieri se ne sono andati tutti per colpa sua.',
-        en: 'He works the kitchen beside Patty and argues with him about everything, and he is usually the one who thinks before he shouts. When Patty throws a starving pirate out of the restaurant, he is among the cooks who warn that the man belongs to a fleet of fifty ships and five thousand men. He also reminds Patty that the waiters all quit because of him.',
+        it: 'Lavora in cucina accanto a Paty e litiga con lui su tutto, e di solito è quello che pensa prima di urlare. Quando Paty butta fuori dal ristorante un pirata affamato, è tra i cuochi che ricordano a tutti che quell’uomo appartiene a una ciurma di cinquemila uomini.',
+        en: 'He works the kitchen beside Patty and argues with him about everything, and he is usually the one who thinks before he shouts. When Patty throws a starving pirate out of the restaurant, he is among the cooks who warn that the man belongs to a crew of five thousand men.',
       },
       status: [{ episode: 21, chapter: 45, value: 'alive' }],
       affiliation: [
@@ -2872,8 +2872,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'Sea beast of the Arlong Pirates',
       },
       log: {
-        it: 'Ha distrutto il villaggio di Gosa per gli uomini-pesce, rovesciandone le case e scavando solchi nella strada. Attirato su una piccola barca dall’odore del pranzo, ha provato a mangiarsi anche il cuoco, è stato battuto due volte ed è stato legato alla prua per trainarla fino all’isola. Richiamato ad Arlong Park, vorrebbe soltanto scappare.',
-        en: 'He tore up the town of Gosa for the fish-men, turning its houses upside down and ploughing furrows through its road. Drawn to a small boat by the smell of lunch, he tried to eat the cook along with the food, was beaten twice and harnessed to tow the boat to the island. Called out again at Arlong Park, all he wants is to run.',
+        it: 'Ha raso al suolo Gosa per gli uomini-pesce, lasciandovi solchi profondi. Attirato su una piccola barca dall’odore del pranzo, ha provato a mangiarsi anche il cuoco, è stato battuto due volte ed è stato legato alla prua per trainarla fino all’isola. Richiamato ad Arlong Park, vorrebbe soltanto scappare.',
+        en: 'He flattened the town of Gosa for the fish-men and left deep furrows across it. Drawn to a small boat by the smell of lunch, he tried to eat the cook along with the food, was beaten twice and harnessed to tow the boat to the island. Called out again at Arlong Park, all he wants is to run.',
       },
       status: [{ episode: 38, chapter: 82, value: 'alive' }],
       affiliation: [

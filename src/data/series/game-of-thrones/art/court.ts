@@ -62,8 +62,8 @@ const STAG_BANNER: Stroke[] = [
     d: 'M42 30 Q70 22 92 32 Q112 40 132 32 L122 62 L136 92 Q112 84 92 94 Q70 104 42 98',
   },
   { d: 'M108 38 Q102 64 110 88', role: 'soft' },
-  ...moved(STAG.slice(0, 8), 'translate(48 34) scale(0.42)'),
-  { d: 'M67 45 L66 39 L70 42 L72.5 37 L75 42 L79 39 L78 45 Z', role: 'soft' },
+  ...moved(STAG.slice(0, -1), 'translate(51 34) scale(0.36)'),
+  { d: 'M68 54 L68 50 L70 52 L72 48 L74 52 L76 50 L76 54 Z', role: 'soft' },
   { d: 'M116 50 l5 -3 M118 76 l5 -3', role: 'ambient' },
 ]
 /**

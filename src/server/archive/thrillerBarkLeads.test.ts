@@ -78,3 +78,15 @@ describe('the Thriller Bark leads’ chronicles', () => {
     },
   )
 })
+
+describe('the pin moved by the #2270 re-check', () => {
+  // Chapter 468 tells the whole fall from the tower (Chapter_468); without the
+  // pin, episode 363 would give 486.
+  it('opens Jigoro’s fall at 363/468', () => {
+    expect(
+      archive
+        .datedOf(recordIn(archive, 'jigoro'), 'chronicle')
+        .find(({ value }) => value.title.en === 'Jump out of the window')?.gate,
+    ).toStrictEqual({ revealedAtEpisode: 363, revealedAtChapter: 468 })
+  })
+})

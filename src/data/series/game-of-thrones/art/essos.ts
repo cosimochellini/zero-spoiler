@@ -2,6 +2,7 @@ import {
   type Drawings,
   moved,
   type Redrawings,
+  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import {
@@ -58,22 +59,27 @@ const BANNER: Stroke[] = [
  */
 const BRAID: Stroke[] = [
   {
-    d: 'M85.6 28.2 L83.2 34.9 L81.4 41.6 L80 48 L79.3 54.3 L79 60.5 L79.3 66.5 L80 72.4 L81.3 78.2 L83.1 83.9 L85.4 89.5 L88.1 95.5 L90.3 101.3 L92 106.8 L93.3 112 L94 116.9 L94.2 121.6 L93.8 126.1 L92.7 130.4 L91 134.3 L88.6 137.8',
+    d: 'M47 29 Q65 7 95 18 Q106 25 95 43 Q111 59 97 71 Q112 84 102 96 Q110 110 93 126',
+  },
+  { d: 'M47 29 Q32 42 51 58 Q42 76 63 84 Q56 99 77 106 Q70 116 81 126' },
+  { d: 'M47 29 Q54 45 82 53 Q97 58 97 71' },
+  { d: 'M60 42 Q69 27 95 18 M65 67 Q71 56 78 52 M87 55 Q90 48 95 43' },
+  { d: 'M51 58 Q58 70 82 75 Q100 80 102 96' },
+  { d: 'M63 84 Q69 74 77 74 M79 95 Q82 83 88 78 M93 82 L97 71' },
+  {
+    d: 'M63 84 Q66 93 89 99 L98 111 M77 106 L83 98 M82 120 L94 105 M98 101 L102 96',
   },
   {
-    d: 'M74.4 23.8 L71.8 31.3 L69.7 38.8 L68.2 46.1 L67.3 53.3 L67 60.5 L67.3 67.6 L68.2 74.5 L69.7 81.3 L71.8 88 L74.6 94.5 L77 100.1 L79 105.3 L80.5 110 L81.5 114.3 L82 118.1 L82.2 121.4 L81.9 124.2 L81.3 126.6 L80.5 128.5 L79.4 130.2',
-  },
-  {
-    d: 'M84.3 31.6 L76.9 34.9 L73 27.6 M80 48 L73.4 52.2 L68.2 46.1 M79.1 63.5 L73.4 68.7 L67.1 64 M81.3 78.2 L76.9 84.4 L69.7 81.3 M86.8 92.5 L83.1 99.2 L75.8 97.4 M92 106.8 L87.1 112 L80.5 110 M94.1 119.3 L88.1 122.5 L82.1 119.8',
+    d: 'M47 42 L54 49 M66 22 L72 32 M61 73 L66 76 M68 50 L77 53',
     role: 'soft',
   },
-  { d: 'M79.4 130.2 L88.6 137.8 M80 132 L86 140', role: 'soft' },
+  { d: 'M91 26 l6 -4 M89 36 l9 -6 M91 53 l5 -4 M94 83 l6 -5', role: 'ambient' },
+  { d: 'M78 123 H96 V131 H78 Z' },
   {
-    d: 'M82 140 Q78 148 82 152 H92 Q96 148 92 140 Z M87 152 V155',
+    d: 'M87 131 C73 131 79 144 68 150 Q87 156 106 150 C95 144 101 131 87 131 Z M82 153 Q87 166 92 153',
     role: 'accent',
   },
-  { d: 'M73 24 Q80 18 87 28', role: 'soft' },
-  { d: 'M90 100 l5 -3 M93 112 l5 -3', role: 'ambient' },
+  { d: 'M79 146 Q87 149 95 146', role: 'soft' },
 ]
 
 /**
@@ -82,14 +88,18 @@ const BRAID: Stroke[] = [
  * first drawing, his stage and his death share it.
  */
 const LONGSWORD: Stroke[] = [
-  { d: circle(80, 34, 5) },
-  { d: 'M76 39 H84 V60 H76 Z' },
-  { d: 'M76 45 L84 49 M76 52 L84 56', role: 'accent' },
-  { d: 'M60 60 H100 V66 H60 Z' },
-  { d: 'M72 66 V140 L76 150 M88 66 V140 L84 150' },
-  { d: 'M80 68 V146', role: 'soft' },
+  { d: 'M69 27 L74 15 H86 L91 27 L85 33 H75 Z' },
+  { d: circle(80, 24, 4), role: 'soft' },
+  { d: 'M74 33 H86 V59 H74 Z' },
+  { d: 'M74 35 L86 42 L74 49 L86 56 M74 42 L86 49', role: 'accent' },
   {
-    d: 'M83 76 l4 -3 M83 90 l4 -3 M83 104 l4 -3 M83 118 l4 -3 M83 132 l4 -3',
+    d: 'M36 53 Q56 61 80 59 Q104 61 124 53 L119 65 L95 69 L80 76 L65 69 L41 65 Z',
+  },
+  { d: 'M45 61 L65 65 M115 61 L95 65', role: 'soft' },
+  { d: 'M67 70 L71 134 L80 150 L89 134 L93 70' },
+  { d: 'M80 76 L77 84 L80 143 L83 84 Z', role: 'soft' },
+  {
+    d: 'M85 89 l6 -5 M85 101 l6 -5 M85 113 l5 -4 M85 125 l4 -4',
     role: 'ambient',
   },
 ]
@@ -103,11 +113,16 @@ const LONGSWORD: Stroke[] = [
  */
 const PLANTED_SWORD: Stroke[] = [
   ...LONGSWORD,
+  { d: 'M23 150 H137' },
   {
-    d: 'M40 150 q3 -10 6 0 q3 -12 6 0 M108 150 q3 -10 6 0 q3 -12 6 0 M30 150 H130',
-    role: 'ambient',
+    d: 'M61 150 Q50 118 18 105 Q35 119 42 150 M97 150 Q104 109 141 87 Q120 115 118 150',
   },
-  shadow(80, 154, 30),
+  {
+    d: 'M50 150 Q44 134 33 120 M57 130 L54 106 Q69 123 67 150 M105 150 Q110 121 124 109 M120 140 Q132 121 149 119 Q133 131 130 150',
+    role: 'soft',
+  },
+  { d: 'M20 146 L15 135 M30 146 L26 129 M137 145 L144 135', role: 'ambient' },
+  shadow(80, 159, 55),
 ]
 
 /**
@@ -1264,7 +1279,7 @@ const BEAST_HELM: Stroke[] = [
  */
 export const ESSOS_DRAWINGS = {
   'viserys-targaryen': [...BANNER, shadow(36, 153, 14)],
-  'drogo': [...BRAID, shadow(87, 160, 18)],
+  'drogo': [...BRAID, shadow(87, 168, 29)],
   'jorah-mormont': PLANTED_SWORD,
   'illyrio-mopatis': EGG_CHEST,
   'irri': BRAZIER,
@@ -1391,9 +1406,9 @@ export const essosRedrawn: Redrawings = {
       episode: 5,
       chapter: 13,
       value: [
-        ...PLANTED_SWORD,
+        ...softened(PLANTED_SWORD),
         {
-          d: 'M60 60 Q56 50 62 46 Q66 44 70 48 Q74 54 70 60 M70 50 l8 -2 l-7 4 M60 56 L50 62 L58 60',
+          d: 'M44 56 Q37 40 48 35 Q64 32 61 59 M61 41 l10 2 l-10 4 M41 48 L26 51 L43 54',
           role: 'accent',
         },
       ],
@@ -1407,9 +1422,9 @@ export const essosRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...moved(LONGSWORD, 'translate(0 52) rotate(-90 80 90)'),
+        ...moved(LONGSWORD, 'translate(85 108) rotate(-90) translate(-80 -90)'),
         {
-          d: 'M12 150 q14 -6 28 0 M64 156 q16 -6 32 0 M116 150 q16 -6 32 0',
+          d: 'M8 116 q14 -6 28 0 M75 119 q16 -6 32 0 M120 116 q16 -6 32 0',
           role: 'ambient',
         },
         shadow(80, 154, 62),
@@ -1569,11 +1584,17 @@ export const essosRedrawn: Redrawings = {
       chapter: 69,
       value: [
         {
-          d: 'M24 120 Q20 104 34 100 H126 Q140 104 136 120 Q140 136 126 140 H34 Q20 136 24 120 Z',
+          d: 'M23 118 Q12 90 30 88 H134 Q150 88 140 118 Q150 147 130 147 H30 Q12 147 23 118 Z',
         },
-        { d: 'M34 104 Q30 120 34 136 M126 104 Q130 120 126 136', role: 'soft' },
-        ...moved(BRAID, 'rotate(-62 80 90) translate(-10 10)'),
-        shadow(80, 150, 60),
+        {
+          d: 'M26 96 L35 102 M137 96 L129 103 M27 139 L37 133 M136 139 L128 133',
+          role: 'soft',
+        },
+        ...moved(
+          BRAID,
+          'translate(80 117) rotate(-90) scale(0.7) translate(-76 -86)',
+        ),
+        shadow(80, 157, 60),
       ],
     },
   ],

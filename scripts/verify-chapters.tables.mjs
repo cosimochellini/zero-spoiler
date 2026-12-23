@@ -25,7 +25,9 @@ export const TITLES = {
     'rock-and-scotch': ['Rock', 'Scotch'],
     'ryuma': 'Ryuma (Zombie)',
     'sodom-and-gomorrah': ['Sodom', 'Gomorrah'],
+    'tsurujo': 'Tsurujo',
     'water-seven-arc': 'Water 7 Arc',
+    'wolf-elbaph': 'Wolf (Elbaph)',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
@@ -201,6 +203,7 @@ export const ABILITY_SCENES = {
   'paper': [65, 145],
   'fourteen-devils': [69, 161],
   'magical-esthetician': [72, 171],
+  'lightning-palm': [73, 178],
   // Chimera Ant, chapters 186–222 (#2095).
   'crazy-slots': [76, 193],
   'red-arrow': [79, 190],
