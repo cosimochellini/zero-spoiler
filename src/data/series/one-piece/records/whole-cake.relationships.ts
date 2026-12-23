@@ -1496,7 +1496,7 @@ const links = {
     character: 'edward-weevil',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Bakkin directs Weevil to pursue Whitebeard’s alleged fortune.',
+      en: 'Miss Buckin directs Weevil to pursue Whitebeard’s alleged fortune.',
       it: 'Miss Bakkin indirizza Weeble alla ricerca della presunta fortuna di Barbabianca.',
     },
   },
@@ -1504,7 +1504,7 @@ const links = {
     character: 'edward-newgate',
     type: { en: 'Claimed former lover', it: 'Ex amante dichiarato' },
     summary: {
-      en: 'Bakkin claims Whitebeard loved her and that Weevil is his son.',
+      en: 'Miss Buckin claims Whitebeard loved her and that Weevil is his son.',
       it: 'Miss Bakkin sostiene che Barbabianca l’amasse e che Weeble sia suo figlio.',
     },
   },
@@ -1520,7 +1520,7 @@ const links = {
     character: 'marco',
     type: { en: 'Pirate she asks for help', it: 'Pirata a cui chiede aiuto' },
     summary: {
-      en: 'Bakkin asks Marco to rescue Weevil after Ryokugyu takes him away.',
+      en: 'Miss Buckin asks Marco to rescue Weevil after Ryokugyu takes him away.',
       it: 'Miss Bakkin chiede a Marco di salvare Weeble dopo che Ryokugyu lo ha portato via.',
     },
   },
@@ -2037,8 +2037,8 @@ const links = {
     character: 'monkey-d-garp',
     type: { en: 'Marine colleague', it: 'Collega della Marina' },
     summary: {
-      en: 'Tokikake reminds Garp that his grandson caused the greatest upheaval at Marineford.',
-      it: 'Tokikake ricorda a Garp che suo nipote ha creato più scompiglio di tutti a Marineford.',
+      en: 'Tokikake talks with Garp about two Emperors joining forces against Garp’s grandson.',
+      it: 'Tokikake parla con Garp di due Imperatori che si alleano contro il nipote di Garp.',
     },
   },
   'tokiGion': {
