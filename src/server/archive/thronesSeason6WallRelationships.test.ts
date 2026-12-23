@@ -2084,12 +2084,12 @@ const PINS: RelationshipPin[] = [
 ]
 
 /**
- * Cards rewritten in review rounds 1 and 2: an earlier card carried into a
+ * Cards rewritten in review rounds 1 to 3: an earlier card carried into a
  * later entry where it was no longer true, or a card that stopped being true
  * before the owner's next snapshot. A card stays on the page until that next
- * snapshot, so each row checks the new words at the pin and the stale ones
- * at every count from the pin to the count before the next snapshot, and at
- * every stage-6 count of the other medium.
+ * snapshot, or longer when a later snapshot reuses it, so each row checks the
+ * new words at the pin and the stale ones at every count the card stays on
+ * the page, and at every stage-6 count of the other medium.
  */
 interface Refreshed {
   at: number
@@ -2101,6 +2101,22 @@ interface Refreshed {
 }
 
 const REFRESHED: Refreshed[] = [
+  {
+    owner: 'val',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 272,
+    fresh: { en: 'Jon is now Lord Commander', it: 'Ora Jon è Lord Comandante' },
+    stale: { en: ['tells her she may not'], it: ['le dice che non può'] },
+  },
+  {
+    owner: 'alliser-thorne',
+    person: 'lord-of-bones',
+    unit: 'chapter',
+    at: 272,
+    fresh: { en: 'then a captive', it: 'allora prigioniero' },
+    stale: { en: ['The captive wildling'], it: ['Il bruto prigioniero'] },
+  },
   {
     owner: 'alliser-thorne',
     person: 'jon-snow',
@@ -2532,7 +2548,10 @@ const REFRESHED: Refreshed[] = [
     person: 'lord-of-bones',
     unit: 'chapter',
     at: 300,
-    fresh: { en: 'once brought out', it: 'hanno portato un tempo' },
+    fresh: {
+      en: 'whom Alliser and Janos brought out',
+      it: 'che Alliser e Janos hanno portato a dire',
+    },
     stale: {
       en: ['Janos bring out', 'in Jon’s keeping'],
       it: ['fanno parlare', 'custodia di Jon'],
@@ -3005,19 +3024,27 @@ function countsFrom(from: number, to: number): number[] {
 }
 
 /**
- * The counts a row's card stays on the page: from its pin to the count
- * before the owner's next stage-6 snapshot in the same unit, or to the
- * stage's end.
+ * The counts a row's card stays on the page: from its pin for as long as the
+ * page shows the same card, across any later snapshot that reuses it, up to
+ * the stage's end.
  */
-function inForce({ owner, unit, at }: Refreshed): number[] {
+function inForce(
+  { owner, person, unit, at }: Refreshed,
+  locale: Locale,
+): number[] {
   const [, end] = STAGE_SIX_COUNTS[unit]
-  const later = stageSixSteps(owner)
-    .filter((label) => label.startsWith(`${unit} `))
-    .map((label) => Number(label.slice(unit.length + 1)))
-    .filter((count) => count > at)
-  const next = later.length > 0 ? Math.min(...later) : end + 1
+  const shown = cardOn([owner, person], [unit, at], locale)
+  const counts = [at]
+  const later = countsFrom(at + 1, end)
 
-  return countsFrom(at, next - 1)
+  for (const count of later) {
+    if (cardOn([owner, person], [unit, count], locale) !== shown) {
+      break
+    }
+    counts.push(count)
+  }
+
+  return counts
 }
 
 /** The group's books-only owners. */
@@ -3072,7 +3099,7 @@ describe.each(LOCALES)(
 
         const other: Unit = unit === 'episode' ? 'chapter' : 'episode'
         const checks: [Unit, number][] = [
-          ...inForce(row).map((count): [Unit, number] => [unit, count]),
+          ...inForce(row, locale).map((count): [Unit, number] => [unit, count]),
           ...countsFrom(...STAGE_SIX_COUNTS[other]).map(
             (count): [Unit, number] => [other, count],
           ),

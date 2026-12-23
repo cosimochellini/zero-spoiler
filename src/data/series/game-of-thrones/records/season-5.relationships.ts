@@ -3826,6 +3826,19 @@ export const season5Relationships = {
         wall.olJanos43,
       ],
     },
+    // Stage 6, the Wall (#1964): "The Red Woman" (51), with Sam gone south.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall.olJon50,
+        wall.olAlliser50,
+        wall.olTormund48,
+        wall6.olSam52,
+        wall.olJanos43,
+      ],
+    },
     // Stage 6, the Wall (#1964): "Home" (52) and his hanging in
     // "Oathbreaker" (53). See `wall6`.
     {
@@ -3848,19 +3861,6 @@ export const season5Relationships = {
         wall6.olJon53,
         wall6.olAlliser53,
         wall6.olTormund52,
-        wall6.olSam52,
-        wall.olJanos43,
-      ],
-    },
-    // Stage 6, the Wall (#1964): "The Red Woman" (51), with Sam gone south.
-    {
-      episode: 51,
-      chapter: 344,
-      source: 'episode',
-      value: [
-        wall.olJon50,
-        wall.olAlliser50,
-        wall.olTormund48,
         wall6.olSam52,
         wall.olJanos43,
       ],

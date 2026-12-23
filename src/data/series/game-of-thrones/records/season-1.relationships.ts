@@ -33630,8 +33630,8 @@ const wall6 = {
     character: 'lord-of-bones',
     type: { en: 'Witness', it: 'Testimone' },
     summary: {
-      en: 'The captive wildling Alliser and Janos once brought out to say that Jon killed Qhorin Halfhand.',
-      it: 'Il bruto prigioniero che Alliser e Janos hanno portato un tempo a dire che Jon aveva ucciso Qhorin il Monco.',
+      en: 'The wildling, then a captive, whom Alliser and Janos brought out to say that Jon killed Qhorin Halfhand.',
+      it: 'Il bruto, allora prigioniero, che Alliser e Janos hanno portato a dire che Jon aveva ucciso Qhorin il Monco.',
     },
   },
   otAlliser311: {
@@ -41456,18 +41456,6 @@ export const season1Relationships = {
         wall6.alTormund52,
       ],
     },
-    {
-      episode: 54,
-      chapter: 300,
-      source: 'chapter',
-      value: [
-        wall6.alJon300,
-        wall6.alJanos300,
-        wall6.alOthell300,
-        wall6.alLordOfBones300,
-        wall3.alJeorPast,
-      ],
-    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -41477,6 +41465,18 @@ export const season1Relationships = {
       value: [
         wall6.alJon272,
         wall6.alJanos272,
+        wall6.alOthell300,
+        wall6.alLordOfBones300,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 300,
+      source: 'chapter',
+      value: [
+        wall6.alJon300,
+        wall6.alJanos300,
         wall6.alOthell300,
         wall6.alLordOfBones300,
         wall3.alJeorPast,
@@ -41865,6 +41865,13 @@ export const season1Relationships = {
         links.othlSamwell,
       ],
     },
+    // Stage 6, the Wall (#1964): "The Red Woman" (51), with Sam gone south.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [wall5.otJon50, wall5.otAlliser50, wall5.otOlly50, wall6.otSam53],
+    },
     // Stage 6, the Wall (#1964): his hanging in "Oathbreaker" (53); the
     // books' Jon VIII (311) and Jon XIII (341). See `wall6`.
     {
@@ -41872,6 +41879,14 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [wall6.otJon53, wall6.otAlliser53, wall6.otOlly53, wall6.otSam53],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [wall6.otJon272, wall6.otAlliser311, wall6.otJanos272],
     },
     {
       episode: 56,
@@ -41894,21 +41909,6 @@ export const season1Relationships = {
         wall6.otLeathers311,
         wall6.otAlliser311,
       ],
-    },
-    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
-    // made true for the whole stretch before the next snapshot.
-    {
-      episode: 51,
-      chapter: 272,
-      source: 'chapter',
-      value: [wall6.otJon272, wall6.otAlliser311, wall6.otJanos272],
-    },
-    // Stage 6, the Wall (#1964): "The Red Woman" (51), with Sam gone south.
-    {
-      episode: 51,
-      chapter: 344,
-      source: 'episode',
-      value: [wall5.otJon50, wall5.otAlliser50, wall5.otOlly50, wall6.otSam53],
     },
   ],
   // Books only: his show gate (episode 41) is past the stage.
@@ -41968,6 +41968,20 @@ export const season1Relationships = {
         wall3.boJeorPast,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.boJon272,
+        wall6.boJanos272,
+        wall6.boOthell282,
+        wall6.boSam272,
+        wall3.boJeorPast,
+      ],
+    },
     // Stage 6, the Wall (#1964): the books' Jon III (282), VIII (311), XI
     // (325) and XIII (341). His page stays the books' alone; his show
     // hanging in "Oathbreaker" (53) is told on Jon's, Alliser's and Othell's
@@ -42015,20 +42029,6 @@ export const season1Relationships = {
         wall6.boOthell341,
         wall6.boTormund325,
         wall6.boLeathers311,
-      ],
-    },
-    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
-    // made true for the whole stretch before the next snapshot.
-    {
-      episode: 51,
-      chapter: 272,
-      source: 'chapter',
-      value: [
-        wall6.boJon272,
-        wall6.boJanos272,
-        wall6.boOthell282,
-        wall6.boSam272,
-        wall3.boJeorPast,
       ],
     },
   ],
@@ -46916,19 +46916,6 @@ export const season1Relationships = {
         wall4.jaTyrion31,
       ],
     },
-    // Stage 6, the Wall (#1964): the books' Jon II (279), where Jon beheads
-    // him. See `wall6`.
-    {
-      episode: 51,
-      chapter: 279,
-      source: 'chapter',
-      value: [
-        wall6.jaJon279,
-        wall6.jaStannis279,
-        wall6.jaAlliser279,
-        wall4.jaBowen223,
-      ],
-    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -46941,6 +46928,19 @@ export const season1Relationships = {
         wall6.jaOthell272,
         wall4.jaBowen223,
         wall4.jaAlliser213,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the books' Jon II (279), where Jon beheads
+    // him. See `wall6`.
+    {
+      episode: 51,
+      chapter: 279,
+      source: 'chapter',
+      value: [
+        wall6.jaJon279,
+        wall6.jaStannis279,
+        wall6.jaAlliser279,
+        wall4.jaBowen223,
       ],
     },
   ],

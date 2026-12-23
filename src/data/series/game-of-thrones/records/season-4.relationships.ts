@@ -727,30 +727,6 @@ export const season4Relationships = {
       source: 'chapter',
       value: [wall.cpJon223, wall.cpSam222, wall.cpJanos223, wall.cpStannis223],
     },
-    // Stage 6, the Wall (#1964): the books' Jon X (321) and Jon XII (330).
-    // See `wall6`.
-    {
-      episode: 57,
-      chapter: 321,
-      source: 'chapter',
-      value: [
-        wall6.cpJon321,
-        wall6.cpJanos321,
-        wall6.cpSam321,
-        wall6.cpStannis321,
-      ],
-    },
-    {
-      episode: 58,
-      chapter: 330,
-      source: 'chapter',
-      value: [
-        wall6.cpJon330,
-        wall6.cpJanos321,
-        wall6.cpSam321,
-        wall6.cpStannis321,
-      ],
-    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -773,6 +749,30 @@ export const season4Relationships = {
         wall6.cpJon272,
         wall6.cpSam321,
         wall6.cpJanos321,
+        wall6.cpStannis321,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the books' Jon X (321) and Jon XII (330).
+    // See `wall6`.
+    {
+      episode: 57,
+      chapter: 321,
+      source: 'chapter',
+      value: [
+        wall6.cpJon321,
+        wall6.cpJanos321,
+        wall6.cpSam321,
+        wall6.cpStannis321,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 330,
+      source: 'chapter',
+      value: [
+        wall6.cpJon330,
+        wall6.cpJanos321,
+        wall6.cpSam321,
         wall6.cpStannis321,
       ],
     },

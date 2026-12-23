@@ -5427,6 +5427,14 @@ const wall6 = {
       it: 'Il marito di sua sorella. Melisandre lo ha risparmiato dal fuoco, e al suo posto è bruciato un altro uomo.',
     },
   },
+  vaJon272: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who told her she might not bring her sister’s son to Mance. Jon is now Lord Commander.',
+      it: 'Il corvo che le ha detto che non poteva portare da Mance il figlio di sua sorella. Ora Jon è Lord Comandante.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season3Relationships = {
@@ -7324,6 +7332,19 @@ export const season3Relationships = {
         wall5.toMance41,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall4.toJon217,
+        wall6.toMance272,
+        wall6.toStannis272,
+        wall4.toYgritte199,
+      ],
+    },
     {
       episode: 58,
       chapter: 325,
@@ -7358,19 +7379,6 @@ export const season3Relationships = {
         wall6.toVal325,
         wall6.toMance341,
         wall6.toStannis341,
-      ],
-    },
-    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
-    // made true for the whole stretch before the next snapshot.
-    {
-      episode: 51,
-      chapter: 272,
-      source: 'chapter',
-      value: [
-        wall4.toJon217,
-        wall6.toMance272,
-        wall6.toStannis272,
-        wall4.toYgritte199,
       ],
     },
   ],
@@ -7529,6 +7537,46 @@ export const season3Relationships = {
         wall.valJarlDead,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall6.vaMance272,
+        wall6.vaJon272,
+        wall4.vaGilly219,
+        wall.valJarlDead,
+      ],
+    },
+    // Jon III (282): Mance burns, as the reader believes until Melisandre I.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall6.vaMance282,
+        wall6.vaJon272,
+        wall4.vaGilly219,
+        wall.valJarlDead,
+      ],
+    },
+    // Melisandre I (303): Mance lives.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall6.vaMance303,
+        wall6.vaJon272,
+        wall4.vaGilly219,
+        wall.valJarlDead,
+      ],
+    },
     // Stage 6, the Wall (#1964): the books' Jon VIII (311), where Jon sends
     // her to find Tormund, and Jon XI (325). See `wall6`.
     {
@@ -7553,46 +7601,6 @@ export const season3Relationships = {
         wall6.vaShireen325,
         wall6.vaTormund325,
         wall6.vaMance311,
-      ],
-    },
-    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
-    // made true for the whole stretch before the next snapshot.
-    {
-      episode: 51,
-      chapter: 272,
-      source: 'chapter',
-      value: [
-        wall4.vaDalla219,
-        wall6.vaMance272,
-        wall4.vaJon219,
-        wall4.vaGilly219,
-        wall.valJarlDead,
-      ],
-    },
-    // Jon III (282): Mance burns, as the reader believes until Melisandre I.
-    {
-      episode: 52,
-      chapter: 282,
-      source: 'chapter',
-      value: [
-        wall4.vaDalla219,
-        wall6.vaMance282,
-        wall4.vaJon219,
-        wall4.vaGilly219,
-        wall.valJarlDead,
-      ],
-    },
-    // Melisandre I (303): Mance lives.
-    {
-      episode: 55,
-      chapter: 303,
-      source: 'chapter',
-      value: [
-        wall4.vaDalla219,
-        wall6.vaMance303,
-        wall4.vaJon219,
-        wall4.vaGilly219,
-        wall.valJarlDead,
       ],
     },
   ],

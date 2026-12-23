@@ -11474,6 +11474,20 @@ export const season2Relationships = {
         wall4.edGrenn39,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.edJon272,
+        wall6.edSam272,
+        wall3.edJeor177,
+        wall3.edCraster177,
+        wall3.edGrenn177,
+      ],
+    },
     {
       episode: 51,
       chapter: 279,
@@ -11496,20 +11510,6 @@ export const season2Relationships = {
         wall3.edGrenn177,
         wall3.edJeor177,
         wall6.edSam307,
-      ],
-    },
-    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
-    // made true for the whole stretch before the next snapshot.
-    {
-      episode: 51,
-      chapter: 272,
-      source: 'chapter',
-      value: [
-        wall6.edJon272,
-        wall6.edSam272,
-        wall3.edJeor177,
-        wall3.edCraster177,
-        wall3.edGrenn177,
       ],
     },
   ],
@@ -12111,20 +12111,6 @@ export const season2Relationships = {
         wall4.lbMance217,
       ],
     },
-    // Stage 6, the Wall (#1964): Melisandre I (303), which tells that he was
-    // the man burned in Mance's place. See `wall6`.
-    {
-      episode: 55,
-      chapter: 303,
-      source: 'chapter',
-      value: [
-        wall6.lbMance303,
-        wall6.lbMelisandre303,
-        wall6.lbJon303,
-        wall6.lbStannis303,
-        wall4.lbYgritte199,
-      ],
-    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -12163,6 +12149,20 @@ export const season2Relationships = {
         wall6.lbMance282,
         wall6.lbJanos272,
         wall6.lbAlliser272,
+      ],
+    },
+    // Stage 6, the Wall (#1964): Melisandre I (303), which tells that he was
+    // the man burned in Mance's place. See `wall6`.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall6.lbMance303,
+        wall6.lbMelisandre303,
+        wall6.lbJon303,
+        wall6.lbStannis303,
+        wall4.lbYgritte199,
       ],
     },
   ],
@@ -14020,6 +14020,20 @@ export const season2Relationships = {
         wall6.mlBrienne54,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.mlStannis275,
+        wall5.mlJon231,
+        wall5.mlMance231,
+        wall5.mlAemon261,
+        wall6.mlDavos275,
+      ],
+    },
     {
       episode: 51,
       chapter: 275,
@@ -14102,20 +14116,6 @@ export const season2Relationships = {
         wall6.mlAlys321,
         wall6.mlSigorn321,
         wall6.mlStannis303,
-      ],
-    },
-    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
-    // made true for the whole stretch before the next snapshot.
-    {
-      episode: 51,
-      chapter: 272,
-      source: 'chapter',
-      value: [
-        wall6.mlStannis275,
-        wall5.mlJon231,
-        wall5.mlMance231,
-        wall5.mlAemon261,
-        wall6.mlDavos275,
       ],
     },
   ],
@@ -14645,6 +14645,14 @@ export const season2Relationships = {
       source: 'episode',
       value: [wall5.selShireen49, wall5.selStannis49, wall5.selMelisandre49],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [wall6.seStannis272, wall6.seMelisandre272, wall6.seShireen272],
+    },
     // Stage 6, the Wall (#1964): the books' Jon IX (316), Jon XI (325) and
     // Jon XIII (341), at Castle Black. See `wall6`.
     {
@@ -14682,14 +14690,6 @@ export const season2Relationships = {
         wall6.seStannis341,
         wall6.seShireen316,
       ],
-    },
-    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
-    // made true for the whole stretch before the next snapshot.
-    {
-      episode: 51,
-      chapter: 272,
-      source: 'chapter',
-      value: [wall6.seStannis272, wall6.seMelisandre272, wall6.seShireen272],
     },
   ],
   'shireen-baratheon': [
@@ -14786,6 +14786,20 @@ export const season2Relationships = {
         wall5.shiGilly42,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.shEdric272,
+        wall6.shSelyse272,
+        wall6.shMelisandre272,
+        stormlands.shiStannis,
+        dragonstone3.shiCressenDead180,
+      ],
+    },
     // Stage 6, the Wall (#1964): the books' Jon IX (316) and Jon XI (325).
     // See `wall6`.
     {
@@ -14810,20 +14824,6 @@ export const season2Relationships = {
         wall6.shWunWun316,
         wall6.shJon316,
         wall6.shStannis316,
-      ],
-    },
-    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
-    // made true for the whole stretch before the next snapshot.
-    {
-      episode: 51,
-      chapter: 272,
-      source: 'chapter',
-      value: [
-        wall6.shEdric272,
-        wall6.shSelyse272,
-        wall6.shMelisandre272,
-        stormlands.shiStannis,
-        dragonstone3.shiCressenDead180,
       ],
     },
   ],
