@@ -421,7 +421,7 @@ export const eastBlueChronicles = {
           en: 'The dog that ate the key',
         },
         body: {
-          it: '[[roronoa-zoro|Zoro]], ferito, porta via Rufy dagli uomini di [[buggy|Bagy]] con tutta la gabbia, fino a un negozio di cibo per animali. [[nami|Nami]] arriva con la chiave, ma [[chouchou|Shushu]], il cane di guardia al negozio, la ingoia prima che qualcuno possa usarla. Poi uno degli uomini di Bagy arriva in groppa a un leone e glielo aizza contro. Il leone sfonda la gabbia, e Rufy è libero.',
+          it: '[[roronoa-zoro|Zoro]], ferito, porta via Rufy dagli uomini di [[buggy|Bagy]] con tutta la gabbia, fino a un negozio di cibo per animali. [[nami|Nami]] arriva con la chiave, ma [[chouchou|Shushu]], il cane di guardia al negozio, la ingoia prima che qualcuno possa usarla. Poi uno degli uomini di Bagy arriva in groppa a un leone e lo aizza contro Rufy. Il leone sfonda la gabbia, e Rufy è libero.',
           en: '[[roronoa-zoro|Zoro]], wounded, gets Luffy away from [[buggy|Buggy]]’s men, cage and all, as far as a pet-food shop. [[nami|Nami]] comes with the key, but [[chouchou|Chouchou]], the dog guarding the shop, swallows it before anyone can use it. Then one of Buggy’s men rides up on a lion and sets it on Luffy. The lion smashes the cage, and Luffy is free.',
         },
       },

@@ -367,6 +367,11 @@ describe('the stories that tell a capture', () => {
     { owner: 'nefertari-vivi', en: 'Taken to Crocodile', at: [106, 170] },
     { owner: 'nefertari-vivi', en: 'Out of the flooding room', at: [108, 174] },
     { owner: 'mr-3', en: 'A way out made of wax', at: [109, 176] },
+    {
+      owner: 'portgas-d-ace',
+      en: 'A new name among the Seven',
+      at: [378, 486],
+    },
     { owner: 'portgas-d-ace', en: 'Out of the shackles', at: [480, 571] },
     { owner: 'portgas-d-ace', en: 'Side by side', at: [481, 572] },
     { owner: 'monkey-d-luffy', en: 'The VIP room is a trap', at: [106, 169] },

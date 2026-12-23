@@ -697,7 +697,7 @@ export const CHRONICLE_SOURCES_2 = {
     },
     378: {
       source: 'https://onepiece.fandom.com/wiki/Episode_378',
-      note: 'Issue candidate for the world learning that his public execution is scheduled, but the episode 378 summary and character list (Ace, Iceberg, Peepley Lulu, marked as newspaper) only show Hogback handing Absalom a newspaper revealing Blackbeard’s capture of Ace and his new Warlord seat; the execution itself is not announced on screen until 395, already the subject of the existing 416 entry. Filed here as the capture becoming public, distinct from that later reveal.',
+      note: 'Episode 378: Hogback and Absalom leave Thriller Bark with the unconscious Moria and reveal that Blackbeard became a Warlord by defeating Ace; the newspaper shows Ace. Chapter 486: Kuma’s news of the new Warlord, and the article on Whitebeard’s second division commander, held by the World Government. The prison is not named: the archive files that arc at 422. Rewritten and pinned to chapter 486, the pair of his imprisoned step, by #2378: the story had told a fact both media reveal at 459 / 550. https://onepiece.fandom.com/wiki/Chapter_486',
     },
     416: {
       source: 'https://onepiece.fandom.com/wiki/Episode_416',

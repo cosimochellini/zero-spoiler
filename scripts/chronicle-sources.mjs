@@ -2075,7 +2075,7 @@ export const CHRONICLE_SOURCES = {
     },
     422: {
       source: 'https://onepiece.fandom.com/wiki/Episode_422',
-      note: 'Garp’s visit to Ace’s cell starts at the end of 421 (Ace asks to die; his death will not stop Whitebeard); the pride in Luffy, the criminal’s blood, the Marines complaint (History Qref ep=422) and Whitebeard as Ace’s only father are in 422.',
+      note: 'Garp’s visit to Ace’s cell starts at the end of 421 (Ace asks to die; his death will not stop Whitebeard); the pride in Luffy, the Marines complaint (History Qref ep=422) and Whitebeard as Ace’s only father are in 422. The remark about their blood is left out: Garp says it in the episode and Ace in chapter 525, and it points ahead to 459 / 550 (#2378).',
     },
     480: {
       source: 'https://onepiece.fandom.com/wiki/Episode_480',

@@ -311,14 +311,15 @@ export const alabastaChronicles = {
     },
     {
       episode: 378,
+      chapter: 486,
       value: {
         title: {
           it: 'Un nome nuovo tra i Sette',
           en: 'A new name among the Seven',
         },
         body: {
-          it: 'Sulla nave-isola di Thriller Bark, [[hogback|Hogback]] mostra ad [[absalom|Absalom]] un giornale prima di fuggire con [[gecko-moria|Moria]] svenuto: [[marshall-d-teach|Barbanera]] ha sconfitto Ace, l’ha consegnato al Governo Mondiale, e in cambio ha ottenuto il posto lasciato libero nella Flotta dei Sette. È così che la notizia comincia a viaggiare per i mari, ben prima che Rufy la legga di persona: il figlio del Re dei Pirati è stato catturato, e un uomo che nessuno considerava temibile è appena salito di rango sul suo corpo prigioniero.',
-          en: 'On the island-ship Thriller Bark, [[hogback|Hogback]] shows [[absalom|Absalom]] a newspaper before fleeing with an unconscious [[gecko-moria|Moria]]: [[marshall-d-teach|Blackbeard]] has beaten Ace, handed him to the World Government, and earned the empty seat among the Seven Warlords in exchange. This is how the news begins to travel across the seas, long before Luffy reads it himself: the son of the Pirate King has been captured, and a man nobody thought dangerous has just risen in rank on top of his prisoner.',
+          it: '[[hogback|Hogback]] e [[absalom|Absalom]] lasciano Thriller Bark con [[gecko-moria|Moria]] svenuto, e parlano delle ultime notizie. Un pirata chiamato [[marshall-d-teach|Barbanera]] ha sconfitto Ace ed è entrato nella Flotta dei Sette. Un giornale dice che Ace, il comandante della seconda divisione dei pirati di Barbabianca, è ora prigioniero del Governo Mondiale.',
+          en: '[[hogback|Hogback]] and [[absalom|Absalom]] leave Thriller Bark with an unconscious [[gecko-moria|Moria]], and talk over the latest news. A pirate called [[marshall-d-teach|Blackbeard]] has defeated Ace and become one of the Seven Warlords. A newspaper says that Ace, the commander of the Whitebeard Pirates’ second division, is now a prisoner of the World Government.',
         },
       },
     },
@@ -705,8 +706,8 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'Portata da Crocodile', en: 'Taken to Crocodile' },
         body: {
-          it: 'Per le strade di Rainbase gli uomini di Baroque Works circondano Bibi. [[pell|Pell]] arriva a salvarla, ma Miss All Sunday sconfigge anche lui e porta Bibi al casinò di [[crocodile|Crocodile]], dove [[monkey-d-luffy|Rufy]] e gli altri sono chiusi in una gabbia. Bibi si scaglia contro Crocodile, ma il corpo di lui diventa sabbia e il colpo non gli fa niente. Crocodile annuncia che il piano per distruggere il suo regno sta per cominciare.',
-          en: 'In the streets of Rainbase, Baroque Works’ men surround Vivi. [[pell|Pell]] comes to her rescue, but Miss All Sunday beats him too and takes Vivi to [[crocodile|Crocodile]]’s casino, where [[monkey-d-luffy|Luffy]] and the others are shut in a cage. Vivi goes for Crocodile, but his body turns to sand and the blow does nothing to him. Crocodile announces that the plan to destroy her kingdom is about to begin.',
+          it: 'Per le strade di Rainbase gli uomini di Baroque Works circondano Bibi. [[pell|Pell]] arriva a salvarla, ma Miss All Sunday sconfigge tutti e due e porta Bibi al casinò di [[crocodile|Crocodile]], dove [[monkey-d-luffy|Rufy]] e gli altri sono chiusi in una gabbia. Bibi si scaglia contro Crocodile, ma il corpo di lui diventa sabbia e il colpo non gli fa niente. Crocodile annuncia che il piano per distruggere Alabasta sta per cominciare.',
+          en: 'In the streets of Rainbase, Baroque Works’ men surround Vivi. [[pell|Pell]] comes to her rescue, but Miss All Sunday beats them both and takes Vivi to [[crocodile|Crocodile]]’s casino, where [[monkey-d-luffy|Luffy]] and the others are shut in a cage. Vivi goes for Crocodile, but his body turns to sand and the blow does nothing to him. Crocodile announces that the plan to destroy her kingdom is about to begin.',
         },
       },
     },
