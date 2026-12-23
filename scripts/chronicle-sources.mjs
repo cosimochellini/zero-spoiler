@@ -3326,7 +3326,7 @@ export const CHRONICLE_SOURCES = {
   'gotti': {
     783: {
       source: 'https://onepiece.fandom.com/wiki/Episode_783',
-      note: 'Episode_783 Long Summary and Chapter_825: Sanji sends the crewmate (Vito, filed 785) out of his room, Gotti threatens him, the crewmate tries to calm him, and a woman (Chiffon, filed 795) stops him: harm to Sanji would be punished on their captain. Gotti page Qref chap=825 page=5-6 ep=783: his fear of her and the ear. Episode_783 calls him Hitman Gotti of the Fire Tank Pirates. Chapter (#169): the last event is chapter 825, the record’s own chapter, so no pin.',
+      note: 'Episode_783 Long Summary and Chapter_825: Sanji sends the crewmate (Vito, filed 785) out of his room, Gotti threatens him, the crewmate tries to calm him, and a woman (Chiffon, filed 795) stops him: harm to Sanji would be punished. Who pays differs (their leader in the chapter, their own heads in the episode) and is left out. Gotti page Qref chap=825 page=5-6 ep=783: his fear of her and the ear. Episode_783 calls him Hitman Gotti of the Fire Tank Pirates. Chapter (#169): the last event is chapter 825, the record’s own chapter, so no pin.',
     },
     828: {
       source: 'https://onepiece.fandom.com/wiki/Episode_828',
@@ -3344,7 +3344,7 @@ export const CHRONICLE_SOURCES = {
     },
     798: {
       source: 'https://onepiece.fandom.com/wiki/Episode_798',
-      note: 'Chapter 837 and episode 798 (Chapter_837, Episode_798; Pound page Qref chap=837 page=10-12 ep=798): Brûlée drags Nami by the ankle toward the Mirro-World, Nami calls for Pound, Brûlée dodges his punch but lets go and calls it rebellion against Big Mom, Nami strikes her with lightning, Pound warns she can return through any mirror, says his fate was settled when Big Mom allowed his killing, and asks whether Nami is Lola’s friend. Chapter 837, the last event. https://onepiece.fandom.com/wiki/Chapter_837',
+      note: 'Chapter 837 and episode 798 (Chapter_837, Episode_798; Pound page Qref chap=837 page=10-12 ep=798): Brûlée drags Nami by the ankle toward the Mirro-World, Nami calls for Pound, Brûlée dodges his punch but lets go and calls it rebellion against Big Mom, Nami strikes her with lightning, Pound warns she will return (that she can use any mirror is on Chapter_837 only and is left out), says his fate was settled when Big Mom allowed his killing, and asks whether Nami is Lola’s friend. Chapter 837, the last event. https://onepiece.fandom.com/wiki/Chapter_837',
     },
     861: {
       source: 'https://onepiece.fandom.com/wiki/Episode_861',
