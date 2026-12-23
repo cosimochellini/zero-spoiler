@@ -243,6 +243,7 @@ export const alabastaChronicles = {
     },
     {
       episode: 1023,
+      chapter: 1007,
       value: {
         title: {
           it: 'La cura per i demoni di ghiaccio',
@@ -410,6 +411,7 @@ export const alabastaChronicles = {
     },
     {
       episode: 1015,
+      chapter: 1006,
       value: {
         title: { it: 'Un amico a Onigashima', en: 'A friend on Onigashima' },
         body: {

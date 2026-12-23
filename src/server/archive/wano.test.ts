@@ -61,7 +61,7 @@ const RECORDS = [
   { id: 'denjiro', episode: 960, chapter: 960 },
   { id: 'kozuki-sukiyaki', episode: 960, chapter: 960 },
   { id: 'hatcha', episode: 987, chapter: 981 },
-  { id: 'hotei', episode: 1023, chapter: 1006 },
+  { id: 'hotei', episode: 995, chapter: 986 },
   { id: 'fuga', episode: 1055, chapter: 1030 },
   { id: 'kazenbo', episode: 1055, chapter: 1030 },
   { id: 'shimotsuki-kozaburo', episode: 1060, chapter: 1033 },

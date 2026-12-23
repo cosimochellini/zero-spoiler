@@ -49,8 +49,38 @@ const WHOS_WHO_DRAWN = 'translate(16 -12) rotate(-18 40 112)'
 /** Wado Ichimonji drawn level and then laid along the slope of Kozaburo's rock. */
 const KOZABURO_WADO = 'translate(0 -12) rotate(-5 80 120)'
 
-/** Hotei's sword that is still whole, laid above the one that was snapped. */
+/** Hotei's sword that is still whole, laid above the other. */
 const HOTEI_WHOLE = 'translate(0 30)'
+
+/**
+ * One of Hotei's two swords, sheathed and laid aslant, set down at `lay`:
+ * the bound hilt, the guard, the scabbard in `role`.
+ */
+function hoteiSword(lay: string, role?: Stroke['role']): Stroke[] {
+  const guard = `${lay} rotate(-18 49 78)`
+
+  return [
+    { d: 'M14 86 L44 76 L46 82 L16 92 Z', transform: lay },
+    { d: 'M18 86 L24 80 L30 86 L36 78 L42 84', role: 'soft', transform: lay },
+    { d: ellipse(49, 78, 3, 8), transform: guard },
+    {
+      d: 'M49 70 C52 70 53.5 74 53 79 C52.5 84 50.5 87 48 86',
+      role: 'soft',
+      transform: guard,
+    },
+    {
+      d: 'M53 74 L146 44 Q152 46 148 52 L55 82 Z',
+      transform: lay,
+      ...(role !== undefined && { role }),
+    },
+    { d: 'M55 82 L57 87 L149 57 Q153 55 148 52', role: 'soft', transform: lay },
+    {
+      d: 'M72 82 l2 -4 M92 76 l2 -4 M112 69 l2 -4 M132 63 l2 -4',
+      role: 'ambient',
+      transform: lay,
+    },
+  ]
+}
 
 /**
  * Shinobu's katana, level, the guard at (0, 0) and the sheath to the right:
@@ -1600,44 +1630,11 @@ export const wanoArt = {
     shadow(84, 178, 70),
   ],
 
-  // His two swords: one still whole in its scabbard, the scabbard's
-  // underside turning away and hatched, the other snapped in two, the grip
-  // with a stub of blade and the rest of the blade, its ridge along it,
-  // lying apart in his colour. Hyogoro breaks it with a single stroke at
-  // 1022 (ch. 1006 p. 12), one episode before his record opens.
+  // The captain's two swords (951), both sheathed, one laid above the other,
+  // the lower scabbard in his colour.
   'hotei': [
-    { d: 'M14 86 L44 76 L46 82 L16 92 Z', transform: HOTEI_WHOLE },
-    {
-      d: 'M18 86 L24 80 L30 86 L36 78 L42 84',
-      role: 'soft',
-      transform: HOTEI_WHOLE,
-    },
-    { d: ellipse(49, 78, 3, 8), transform: `${HOTEI_WHOLE} rotate(-18 49 78)` },
-    {
-      d: 'M49 70 C52 70 53.5 74 53 79 C52.5 84 50.5 87 48 86',
-      role: 'soft',
-      transform: `${HOTEI_WHOLE} rotate(-18 49 78)`,
-    },
-    { d: 'M53 74 L146 44 Q152 46 148 52 L55 82 Z', transform: HOTEI_WHOLE },
-    {
-      d: 'M55 82 L57 87 L149 57 Q153 55 148 52',
-      role: 'soft',
-      transform: HOTEI_WHOLE,
-    },
-    {
-      d: 'M72 82 l2 -4 M92 76 l2 -4 M112 69 l2 -4 M132 63 l2 -4',
-      role: 'ambient',
-      transform: HOTEI_WHOLE,
-    },
-    { d: 'M14 160 L44 154 L45 160 L15 166 Z' },
-    { d: 'M18 162 L24 156 L30 161 L36 154 L42 159', role: 'soft' },
-    { d: ellipse(48, 156, 3, 8), transform: 'rotate(-10 48 156)' },
-    { d: 'M52 153 L76 149 L79 152 L76 154 L78 157 L53 159 Z', role: 'accent' },
-    {
-      d: 'M92 166 L95 162 L93 160 L96 157 L140 150 L152 151 L142 156 L94 169 Z',
-      role: 'accent',
-    },
-    { d: 'M98 163 L142 153.5', role: 'soft' },
+    ...hoteiSword(HOTEI_WHOLE),
+    ...hoteiSword('translate(0 80)', 'accent'),
     shadow(82, 184, 70),
   ],
 
@@ -2124,6 +2121,27 @@ const ONIGASHIMA_SPRAY: Stroke = {
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const wanoRedrawn: Redrawings = {
+  // One of his two swords broken in two, the point fallen apart from the
+  // hilt, the other still whole above it: Hyogoro breaks it as he beats him
+  // (ep 1022, ch. 1006 p. 12).
+  'hotei': [
+    {
+      episode: 1022,
+      chapter: 1006,
+      value: [
+        ...hoteiSword(HOTEI_WHOLE),
+        { d: 'M14 160 L44 154 L45 160 L15 166 Z' },
+        { d: 'M18 162 L24 156 L30 161 L36 154 L42 159', role: 'soft' },
+        { d: ellipse(48, 156, 3, 8), transform: 'rotate(-10 48 156)' },
+        {
+          d: 'M52 153 L76 149 L79 152 L76 154 L78 157 L53 159 Z M92 166 L95 162 L93 160 L96 157 L140 150 L152 151 L142 156 L94 169 Z',
+          role: 'accent',
+        },
+        { d: 'M98 163 L142 153.5', role: 'soft' },
+        shadow(82, 184, 70),
+      ],
+    },
+  ],
   // Her katana laid lower down, with fruit ripening beside it: she names
   // the Ripe-Ripe Enticement Jutsu at 916 (ch. 924, below her record's
   // chapter, so pinned at 930 with her record).
@@ -2790,7 +2808,8 @@ export const wanoRedrawn: Redrawings = {
     },
     // The crane pin as she wears it, her pot upright again, and a roll of
     // bandage beside them, its end unwound: she is alive at the ruins of the
-    // town, a bandage across her burned brow, at 1083 (ch. 1056).
+    // town, a bandage across her burned brow, at 1083 (ch. 1056). Her status
+    // turns alive at 1080 (ch. 1053); the drawing waits for the burn.
     {
       episode: 1083,
       chapter: 1056,

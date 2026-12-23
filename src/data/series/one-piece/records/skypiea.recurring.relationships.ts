@@ -930,7 +930,7 @@ const retained = {
     character: 'bakkin',
     type: { en: 'Mother asking for help', it: 'Madre che chiede aiuto' },
     summary: {
-      en: 'Bakkin asks Marco to rescue Weevil after his capture.',
+      en: 'Miss Buckin asks Marco to rescue Weevil after his capture.',
       it: 'Miss Bakkin chiede a Marco di salvare Weeble dopo la sua cattura.',
     },
   },
