@@ -1403,13 +1403,10 @@ const links = {
   },
   'imCobra': {
     character: 'nefertari-cobra',
-    type: {
-      en: 'King whose death Im orders',
-      it: 'Re di cui Im ordina la morte',
-    },
+    type: { en: 'King Im kills', it: 'Re che Im uccide' },
     summary: {
-      en: 'Im confronts Cobra about the Nefertari family and orders his death after revealing the Empty Throne’s secret.',
-      it: 'Im affronta Cobra sulla famiglia Nefertari e ne ordina la morte dopo aver rivelato il segreto del Trono Vuoto.',
+      en: 'Im tells Cobra about the D. and Queen Lili, then kills him.',
+      it: 'Im parla a Cobra della D. e della regina Lili, poi lo uccide.',
     },
   },
   'imSabo': {

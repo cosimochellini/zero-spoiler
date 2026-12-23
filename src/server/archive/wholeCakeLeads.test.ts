@@ -585,7 +585,7 @@ const STORIES = [
   { owner: 'im', en: 'The Empty Throne', episode: 889, chapter: 908 },
   { owner: 'im', en: 'Lulusia', episode: 1089, chapter: 1060 },
   { owner: 'im', en: 'Overheard', episode: 1118, chapter: 1084 },
-  { owner: 'im', en: 'The worst outcome', episode: 1119, chapter: 1085 },
+  { owner: 'im', en: 'The name Im asks for', episode: 1119, chapter: 1085 },
   { owner: 'im', en: 'Joy Boy’s Haki', episode: 1153, chapter: 1122 },
   { owner: 'im', en: 'Stripped of immortality', episode: 1155, chapter: 1125 },
   // Randolph (#2255), at the Qrefs of his page: chap=832 ep=792, chap=836

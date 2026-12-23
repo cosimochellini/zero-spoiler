@@ -68,12 +68,12 @@ const EGGHEAD_TWO_HUNDRED = {
 
 const EGGHEAD_SENT_BACK = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1153',
-  note: 'Chapter 1122 and episode 1153 (Chapter_1122; Episode_1153; Saturn page Qref c1122 ep=1153): Warcury damages Emet again and destroys the broadcast Den Den Mushi, ending the message; the Elders keep trying to stop the escape, Ju Peter going for the giants’ ship and Nusjuro after the falling Sunny; Emet asks Luffy’s name, unties a knot in its body and releases a blast of Haki that forces the Elders back to human form and sends Warcury, Nusjuro and Ju Peter to Mary Geoise (Pangaea Castle in the anime summary); Saturn alone stays on Egghead. Rewritten after the independent verifier (#2138): Warcury and a recovered Saturn going for Luffy and Bonney and Emet getting up again are anime only and are left out. The Haki’s kind (Supreme King) is left out, as in Emet’s own story; Mars shown at Mary Geoise is chapter only. A shared story (#1999) filed under Saturn, Warcury, Nusjuro and Ju Peter, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1122',
+  note: 'Chapter 1122 and episode 1153 (Chapter_1122; Episode_1153; Saturn page Qref c1122 ep=1153): Warcury damages Emet again and destroys the broadcast Den Den Mushi, ending the message; the Elders keep trying to stop the escape, Ju Peter going for the giants’ ship and Nusjuro after the falling Sunny; Emet asks Luffy’s name, unties a knot in its body and releases a blast of Haki that forces the Elders back to human form and sends Warcury, Nusjuro and Ju Peter to Mary Geoise (Pangaea Castle in the anime summary); Saturn alone stays on Egghead. Rewritten after the independent verifier (#2138): Warcury and a recovered Saturn going for Luffy and Bonney and Emet getting up again are anime only and are left out. The Haki’s kind (Supreme King) is left out, as in Emet’s own story; Mars shown at Mary Geoise is chapter only. The knot is not in the summary of Episode_1153: Emet page Qref chap=1122 page=6-17 ep=1153 (owner’s exception, #2275; owner check). A shared story (#1999) filed under Saturn, Warcury, Nusjuro and Ju Peter, so it links none of them. https://onepiece.fandom.com/wiki/Chapter_1122',
 }
 
 const EGGHEAD_SCIENCE_AND_DEFENCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1155',
-  note: 'Episode_1155 and Chapter_1125: at Mary Geoise Garling meets the other Elders as the new Warrior God of Science and Defence, taking the place of Saturn; for the failure on Egghead Imu kills Saturn, who withers to a skeleton. Garling’s order and York passing under his command, the Elders’ reaction and his warning of an age of war are not in the episode summary; the stripped immortality is not in the chapter summary: left out. Filed as a shared story (#1999) under Garling and the four Elders who sit there (Mars, Warcury, Nusjuro, Ju Peter; Marcus Mars page Qref chap=1125 page=9-10 ep=1155). https://onepiece.fandom.com/wiki/Chapter_1125',
+  note: 'Episode_1155 and Chapter_1125: at Mary Geoise Garling meets the other Elders as the new Warrior God of Science and Defence, taking the place of Saturn; for the failure on Egghead Imu kills Saturn, who withers to a skeleton. The Elders’ shock is not in the episode summary either: it rests on their pages’ Qref chap=1125 page=9-10 ep=1155 (owner’s exception, #2275; owner check). Garling’s order and York passing under his command and his warning of an age of war are not in the episode summary; the stripped immortality is not in the chapter summary: left out. Filed as a shared story (#1999) under Garling and the four Elders who sit there (Mars, Warcury, Nusjuro, Ju Peter; Marcus Mars page Qref chap=1125 page=9-10 ep=1155). https://onepiece.fandom.com/wiki/Chapter_1125',
 }
 const EGGHEAD_CONDITIONS = {
   source: 'https://onepiece.fandom.com/wiki/Episode_1134',
@@ -613,7 +613,7 @@ export const CHRONICLE_SOURCES = {
     },
     1152: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1152',
-      note: 'Candidate was 1152 (Qref ep=1152). Episode 1151 only has Emet rise from the sea and punch Warcury; Emet addressing Luffy as Joy Boy, its failed weapons, Ju Peter biting off its arm and Luffy and Bonney’s joint attack on Saturn are in 1152 (Luffy history and Emet page cite chap 1120–1121, ep=1152). Chapter (#169): 1121, the last event: Luffy shields Bonney, then their joint punches blow holes in Saturn and knock him off the ship (Luffy/History/Final: their barrage of punches holes Saturn’s body and knocks him back off the ship (Qref chap=1121 ep=1152)).',
+      note: 'Candidate was 1152 (Qref ep=1152). Episode 1151 only has Emet rise from the sea and punch Warcury; Emet addressing Luffy as Joy Boy, its failed weapons, Ju Peter biting off its arm and Luffy and Bonney’s joint attack on Saturn are in 1152 (Luffy history and Emet page cite chap 1120–1121, ep=1152). Chapter (#169): 1121, the last event: Luffy shields Bonney, then their joint punches blow holes in Saturn and knock him off the ship (Luffy/History/Final: their barrage of punches holes Saturn’s body and knocks him back off the ship (Qref chap=1121 ep=1152)). The name Joy Boy, Luffy’s confusion and the failed weapons are not in the summary of Episode_1152: they rest on the character page’s Qref chap=1120 page=11-16 ep=1152 (owner’s exception, #2275; owner check).',
     },
   },
   'roronoa-zoro': {
@@ -3888,7 +3888,7 @@ export const CHRONICLE_SOURCES = {
   'clapp': {
     1129: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1129',
-      note: 'Threshold entry (on screen and named). Episode_1129 (debut of Clapp) and Chapter_1095: Saturn reveals Kuma’s Buccaneer blood; Kuma is born in the Sorbet Kingdom to the Buccaneer Clapp and a human mother; the World Government enslaves the family; the mother dies; Clapp urges Kuma to endure until Nika comes to free him, dances to cheer him and is shot by a World Noble for the noise. Clapp page, Qref debut chap=1095 ep=1129. The doctor and Clapp’s plea are not in Episode_1129 and are not told. https://onepiece.fandom.com/wiki/Chapter_1095',
+      note: 'Threshold entry (on screen and named). Episode_1129 (debut of Clapp) and Chapter_1095: Saturn reveals Kuma’s Buccaneer blood; Kuma is born in the Sorbet Kingdom to the Buccaneer Clapp and a human mother; the World Government enslaves the family; the mother dies; Clapp urges Kuma to endure until Nika comes to free him, dances to cheer him and is shot by a World Noble for the noise. Clapp page, Qref debut chap=1095 ep=1129. The doctor and Clapp’s plea are not in Episode_1129 and are not told. Also the source of the Sorbet Kingdom origin entry (Clapp page: Qref debut chap=1095 ep=1129). https://onepiece.fandom.com/wiki/Chapter_1095',
     },
   },
   'bekori': {
@@ -3920,11 +3920,11 @@ export const CHRONICLE_SOURCES = {
   'alpha': {
     1134: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1134',
-      note: 'Threshold entry (on screen and named). Episode_1134 and Chapter_1100: after six months at Vegapunk’s laboratory Bonney returns to the church in Sorbet at Kuma’s request, watched by Alpha; she stays in the World Government’s custody on Saturn’s terms and will be enslaved if Kuma breaks them. Alpha page, Qref debut chap=1100 page=13-14 ep=1134 (posing as a nurse). The nurse’s routine, the lodgings and the unspoken thoughts are not told. https://onepiece.fandom.com/wiki/Chapter_1100',
+      note: 'Threshold entry (on screen and named). Episode_1134 and Chapter_1100: after six months at Vegapunk’s laboratory Bonney returns to the church in Sorbet at Kuma’s request, watched by Alpha; she stays in the World Government’s custody on Saturn’s terms and will be enslaved if Kuma breaks them. Alpha page, Qref debut chap=1100 page=13-14 ep=1134 (posing as a nurse). The nurse is not in the long summary of Episode_1134: it rests on the Alpha page at that exact episode (owner check), as her role does. The nurse’s routine, the lodgings and the unspoken thoughts are not told. https://onepiece.fandom.com/wiki/Chapter_1100',
     },
     1135: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1135',
-      note: 'Episode_1135 and Chapter_1101: Alpha intercepts and destroys Kuma’s letters and will not let the cured Bonney leave; Bonney escapes disguised as Conney; Alpha chases the ship through the air to recapture her and kill those aboard; Bonney grows with her Devil Fruit power and strikes her down. Also the source of the intelligence-agent affiliation entry (Alpha page: Cipher Pol). https://onepiece.fandom.com/wiki/Chapter_1101 Chapter (#169): 1101, the last event; the derived chapter, 1107, would open it six chapters late.',
+      note: 'Episode_1135 and Chapter_1101: Alpha intercepts and destroys Kuma’s letters and will not let the cured Bonney leave; Conney finds out that she is a Government agent; Bonney escapes disguised as Conney; Alpha chases the ship through the air to recapture her and kill those aboard; Bonney grows with her Devil Fruit power and strikes her down. Also the source of the intelligence-agent affiliation entry (Alpha page: Cipher Pol). https://onepiece.fandom.com/wiki/Chapter_1101 Chapter (#169): 1101, the last event; the derived chapter, 1107, would open it six chapters late.',
     },
   },
   'red-king': {
@@ -3988,7 +3988,7 @@ export const CHRONICLE_SOURCES = {
     },
     1153: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1153',
-      note: 'Episode_1153 (short and long summary) and Chapter_1122: Emet releases the Haki Joy Boy stored inside it to save Luffy and his allies, the Elders other than Saturn are sent back to Mary Geoise, Emet remembers Joy Boy telling it to use the Haki only when the time was right, and powers down. The knot, the danger it was meant for and Emet’s joy are in the chapter and not in the episode summary: left out. https://onepiece.fandom.com/wiki/Chapter_1122',
+      note: 'Episode_1153 (short and long summary) and Chapter_1122: Emet releases the Haki Joy Boy stored inside it to save Luffy and his allies, the Elders still on the island other than Saturn are sent back to Mary Geoise, Emet remembers Joy Boy telling it to use the Haki only when the time was right, and powers down. The knot, the danger it was meant for and Emet’s joy are in the chapter and not in the episode summary: left out. https://onepiece.fandom.com/wiki/Chapter_1122',
     },
   },
   'emet': {
@@ -3998,11 +3998,11 @@ export const CHRONICLE_SOURCES = {
     },
     1152: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1152',
-      note: 'Episode_1152 (long summary) and Chapter_1120: the Iron Giant speaks to Luffy and joins his fight, the Elders attack it and Ju Peter bites off one of its arms. That the broadcast comes from inside it is on Episode_1149 and 1151 and Chapter_1116 and 1119. The name it calls Luffy, its failed weapon and its words about the right moment are in Chapter_1120 and not in the episode summary: left out. https://onepiece.fandom.com/wiki/Chapter_1120 Chapter (#169): 1120, the last event; the derived chapter, 1126, would open it six chapters late.',
+      note: 'Episode_1152 (long summary) and Chapter_1120: the Iron Giant speaks to Luffy and joins his fight, the Elders attack it and Ju Peter bites off one of its arms. That the broadcast comes from inside it is on Episode_1149 and 1151 and Chapter_1116 and 1119. That it mistakes Luffy for Joy Boy is in Chapter_1120 and on the Emet page at the exact episode (Qref chap=1120 page=11-19 ep=1152), not in the episode summary: told on that citation (owner’s exception, #2275; owner check). Its failed weapon and its words about the right moment are left out. https://onepiece.fandom.com/wiki/Chapter_1120 Chapter (#169): 1120, the last event; the derived chapter, 1126, would open it six chapters late.',
     },
     1153: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1153',
-      note: 'Episode_1153 (short and long summary) and Chapter_1122: Warcury knocks Emet down and the broadcast ends; Emet asks Luffy’s name and releases Joy Boy’s stored Haki to save him; the Marines pass out and the Elders other than Saturn return to Mary Geoise; Emet remembers Joy Boy telling it to use the Haki only at the right time, and powers down. The knot and the apology to Joy Boy are in the chapter and not in the episode summary: left out. https://onepiece.fandom.com/wiki/Chapter_1122 Chapter (#169): 1122, the last event; the derived chapter, 1126, would open it four chapters late.',
+      note: 'Episode_1153 (short and long summary) and Chapter_1122: Warcury knocks Emet down and the broadcast ends; Emet asks Luffy’s name and releases Joy Boy’s stored Haki to save him; the Marines pass out and the Elders other than Saturn return to Mary Geoise; Emet remembers Joy Boy telling it to use the Haki only at the right time, and powers down. The apology to Luffy for mistaking him for Joy Boy and the knot that held Joy Boy’s Haki are in Chapter_1122 and on the Emet page at the exact episode (Qref chap=1122 page=6-17 ep=1153), not in the episode summary: told on that citation (owner’s exception, #2275; owner check). The apology to Joy Boy is left out. https://onepiece.fandom.com/wiki/Chapter_1122 Chapter (#169): 1122, the last event; the derived chapter, 1126, would open it four chapters late.',
     },
   },
   'shiki': {
@@ -4663,7 +4663,7 @@ export const CHRONICLE_SOURCES = {
     },
     1119: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Chapters 1084 and 1085, episode 1119 (Nefertari Cobra page, Egghead Arc): Cobra’s audience about Lili and the D., Im on the empty throne, the full name Nefertari D. Lili, the stab, Sabo’s attack and the photograph, the message for Luffy and Vivi that the Nefertari carry the D., and Im killing him. No single elder is named (Saturn is open, the others open at episode 1120), and the photograph is left out. Lili’s letter is in Chapter_1085 alone and is not told (#2275). The events end in chapter 1085. https://onepiece.fandom.com/wiki/Chapter_1085',
+      note: 'Chapters 1084 and 1085, episodes 1118 and 1119 (Nefertari Cobra page, Egghead Arc): Cobra’s audience about Lili and the D., Im on the empty throne, the full name Nefertari D. Lili, the stab, Sabo’s attack and the photograph, the message for Luffy and Vivi that the Nefertari carry the D., and Im killing him. No single elder is named (Saturn is open, the others open at episode 1120), and the photograph is left out. Lili’s letter is in Chapter_1085 alone and is not told (#2275). The events end in chapter 1085. https://onepiece.fandom.com/wiki/Chapter_1085 https://onepiece.fandom.com/wiki/Episode_1118',
     },
   },
   // The Skypiea leads and seat holders that had no chronicle (#2130).
@@ -5493,7 +5493,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1152:1120': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1152',
-      note: 'Chapter 1120 and episode 1152 (Episode_1152; Emet’s 1152 story): the Elders keep attacking the Iron Giant and Vegapunk’s remaining satellites; Emet sides with Luffy and aims its nine-hundred-year-old weapon, which fails; Ju Peter bites off its arm. https://onepiece.fandom.com/wiki/Chapter_1120',
+      note: 'Chapter 1120 and episode 1152 (Episode_1152; Emet’s 1152 story): the Elders keep attacking the Iron Giant and Vegapunk’s remaining satellites; Emet sides with Luffy and aims its nine-hundred-year-old weapon, which fails; Ju Peter bites off its arm. https://onepiece.fandom.com/wiki/Chapter_1120 The nine-hundred-year-old weapon that fails to fire is not in the summary of Episode_1152: it rests on the character page’s Qref c1120 ep=1152 (owner’s exception, #2275; owner check).',
     },
     '1153:1122': EGGHEAD_SENT_BACK,
     '1155:1125': EGGHEAD_SCIENCE_AND_DEFENCE,
@@ -6158,7 +6158,7 @@ export const CHRONICLE_SOURCES = {
     },
     '1119:1085': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1119',
-      note: 'Chapter 1085 and episode 1119 (Im page Qref c1085 p2-12 ep=1119; Chapter_1085 and Episode_1119: Im on the D. as the name of their enemies and Lili’s responsibility for the scattered Poneglyphs, the Elders’ weapons, Cobra giving the name Nefertari D. Lili, Im running him through, Sabo’s flames stopped, Im striking Sabo and Cobra as Sabo tries to carry him away). Cobra’s death is filed at 1081/1054, but the story stops at the strike, as Cobra’s own story tells his last words. The Elders’ forms, “Nerona” and the First Twenty are left out. Im naming Lulusia (1120/1086) is not told: the Elders’ shared story already tells it.',
+      note: 'Chapter 1085 and episode 1119 (Im page Qref c1085 p2-12 ep=1119; Chapter_1085 and Episode_1119: Im on the D. as the name of their enemies and Lili’s responsibility for the scattered Poneglyphs, the Elders’ weapons, Cobra giving the name Nefertari D. Lili, Im running him through, Sabo attacking with his flames, Im running him through as well while he tries to carry Cobra away; Im blocking the flames is in Chapter_1085 alone and is not told). Cobra’s death is filed at 1081/1054, but the story stops at the strike, as Cobra’s own story tells his last words. The Elders’ forms, “Nerona” and the First Twenty are left out. Im naming Lulusia (1120/1086) is not told: the Elders’ shared story already tells it.',
     },
     '1153:1122': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1153',

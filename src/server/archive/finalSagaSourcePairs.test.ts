@@ -40,7 +40,7 @@ const FACTS = [
   {
     owner: 'im',
     field: 'chronicle',
-    shows: 'The worst outcome',
+    shows: 'The name Im asks for',
     episode: 1119,
     chapter: 1085,
   },
@@ -120,6 +120,13 @@ const FACTS = [
     shows: 'The escape',
     episode: 1135,
     chapter: 1101,
+  },
+  {
+    owner: 'clapp',
+    field: 'origin',
+    shows: 'Sorbet Kingdom',
+    episode: 1129,
+    chapter: 1095,
   },
 ] as const
 

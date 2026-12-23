@@ -1374,10 +1374,13 @@ export const alabastaChronicles = {
       episode: 1119,
       chapter: 1085,
       value: {
-        title: { it: 'Il nome nella lettera', en: 'The name in the letter' },
+        title: {
+          it: 'L’ultimo messaggio di Cobra',
+          en: 'Cobra’s last message',
+        },
         body: {
           it: 'Alla Reverie, Cobra ha chiesto di vedere da solo i Cinque Astri di Saggezza, davanti al trono vuoto. Chiede che fine abbia fatto la sua antenata [[nefertari-lili|Nefertari Lili]], l’unica dei sovrani fondatori che rifiutò di diventare un Nobile Mondiale, e che cosa significhi la D. nel suo nome. Compare [[im|Im]] e si siede sul trono. La D., dice Im, è il nome del loro nemico, ed è stata Lili a spargere i Poneglyph per il mondo. Quando gli chiedono il nome completo di lei, Cobra sa che non uscirà vivo da quella stanza e lo pronuncia: Nefertari D. Lili. Im lo trafigge. [[sabo|Sabo]], che ascoltava di nascosto, prova a salvarlo. Cobra gli chiede di lasciarlo lì e di portare un messaggio a [[monkey-d-luffy|Rufy]] e [[nefertari-vivi|Bibi]]: tutta la famiglia Nefertari porta la D. Poi Im lo uccide.',
-          en: 'At the Reverie, Cobra has asked to see the Five Elders alone, before the empty throne. He asks what became of his ancestor [[nefertari-lili|Nefertari Lili]], the one founding monarch who refused to become a World Noble, and what the D. in her name means. [[im|Im]] appears and sits on the throne. The D., Im says, is the name of their enemy, and it was Lili who spread the poneglyphs across the world. Asked for her full name, Cobra knows he will not leave the room alive and gives it: Nefertari D. Lili. Im runs him through. [[sabo|Sabo]], who has been listening, tries to save him. Cobra makes him leave him behind and take a message to [[monkey-d-luffy|Luffy]] and [[nefertari-vivi|Vivi]]: the whole Nefertari family carries the D. Then Im kills him.',
+          en: 'At the Reverie, Cobra has asked to see the Five Elders alone, before the empty throne. He asks what became of his ancestor [[nefertari-lili|Nefertari Lili]], the one founding monarch who refused to become a World Noble, and what the D. in her name means. [[im|Im]] appears and sits on the throne. The D., Im says, is the name of their enemy, and it was Lili who spread the Poneglyphs across the world. Asked for her full name, Cobra knows he will not leave the room alive and gives it: Nefertari D. Lili. Im runs him through. [[sabo|Sabo]], who has been listening, tries to save him. Cobra makes him leave him behind and take a message to [[monkey-d-luffy|Luffy]] and [[nefertari-vivi|Vivi]]: the whole Nefertari family carries the D. Then Im kills him.',
         },
       },
     },

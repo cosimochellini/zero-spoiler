@@ -849,8 +849,8 @@ export const egghead: OnePieceSaga = {
         // many Vegapunks are still alive and is told two, Lilith and Atlas
         // (p. 5).
         { episode: 1151, chapter: 1118, value: 'presumed-dead' },
-        // Episode 1155 adapts chapter 1125: "It's Edison!! He was supposed
-        // to be dead" (p. 7), and he rebuilds a body for the three others.
+        // Episode 1155 adapts chapter 1125: York finds that Edison survived,
+        // and he rebuilds a body for the three others.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
       affiliation: [
@@ -1054,7 +1054,7 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // Filed at 1129, the caption "EMPORIO IVANKOV AND GINNY, SLAVES". She
+    // Filed at 1129, where she is first named, a slave like Ivankov. She
     // lives in Sorbet from 1130 but is not from there: Porco Kingdom comes
     // from her Vivre Card alone, so there is no origin line. The anime
     // caption at 1131 makes her a captain, not a commander.
@@ -1445,7 +1445,7 @@ export const egghead: OnePieceSaga = {
       ],
     },
     // Filed as the bare "Nefertari Lili": at 1118 (chapter 1084) she is
-    // "Queen Lili of the Nefertari family", and the "D." in her name is
+    // Queen Lili of the Nefertari family, and the D. in her name is
     // the reveal of 1119 (chapter 1085), so the full name is a dated
     // epithet here instead, as Onimaru's is on gyukimaru. Seen at 1118
     // only as a silhouette, which counts as on screen, as Hiyori's
@@ -1483,8 +1483,7 @@ export const egghead: OnePieceSaga = {
     // Nothing here says whose father he is: the anime does not say it by
     // the last episode filed, and the manga says it only from chapter 1137.
     // The Five Elders title is dated at 1155, the episode that gives it
-    // (caption "ST. FIGARLAND GARLING / GODHEAD OF SCIENCE & DEFENSE, FIVE
-    // ELDERS").
+    // (Figarland Garling page, Qref chap=1125 page=9-10 ep=1155).
     'figarland-garling': {
       relationships: eggheadRelationships['figarland-garling'],
       chronicle: eggheadChronicles['figarland-garling'],
@@ -1580,15 +1579,15 @@ export const egghead: OnePieceSaga = {
     },
     // Dies in the same flashback that names him, decades before the present,
     // so the fate a viewer holds at the threshold is already `deceased`, as
-    // for Shimotsuki Ushimaru. A 1129 caption already reads "Sorbet
-    // Kingdom, South Blue"; the origin waits for 1131, where the family's
-    // church is shown there, which is later and so safe.
+    // for Shimotsuki Ushimaru. The Clapp page
+    // gives the origin, South Blue and the Sorbet Kingdom, from 1129 (Qref
+    // debut chap=1095 ep=1129).
     'clapp': {
       relationships: eggheadRelationships.clapp,
       chronicle: eggheadChronicles.clapp,
       role: { it: 'Padre di Kuma', en: 'Kuma’s father' },
       log: {
-        it: 'È un Bucaniere sposato con un’umana, e loro figlio Kuma nasce nel Regno di Sorbet. Il Governo Mondiale li cattura tutti e tre, che diventano schiavi dei Nobili Mondiali. Quando la moglie muore in prigionia, dice a Kuma di resistere e sopravvivere, perché un giorno Nika verrà a liberarlo.',
+        it: 'È un Bucaniere sposato con un’umana, e loro figlio Kuma nasce nel Regno di Sorbet. Il Governo Mondiale li cattura tutti e tre, e diventano schiavi dei Nobili Mondiali. Quando la moglie muore in prigionia, dice a Kuma di resistere e sopravvivere, perché un giorno Nika verrà a liberarlo.',
         en: 'He is a Buccaneer with a human wife, and their son Kuma is born in the Sorbet Kingdom. The World Government captures all three, and they become slaves of the World Nobles. After his wife dies in captivity, he tells Kuma to endure and survive, because one day Nika will come to set him free.',
       },
       status: [{ episode: 1129, value: 'deceased' }],
@@ -1603,7 +1602,7 @@ export const egghead: OnePieceSaga = {
       ],
       origin: [
         {
-          episode: 1131,
+          episode: 1129,
           value: {
             it: 'Regno di Sorbet, South Blue',
             en: 'Sorbet Kingdom, South Blue',
@@ -1611,8 +1610,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // `unknown` from 1133: he is last seen shouting from the Navy fleet that
-    // Kuma sinks, and the anime does not say whether he came out of the sea.
+    // `unknown` from 1133, where Kuma sinks his fleet. Bekori page: "It is
+    // unknown whether Bekori survived".
     'bekori': {
       relationships: eggheadRelationships.bekori,
       chronicle: eggheadChronicles.bekori,
@@ -1719,9 +1718,9 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // Never Kalifa's sister: that is SBS 109 alone. The 1134 caption already
-    // calls her a Cipher Pol No. 8 agent, but the affiliation waits for 1135,
-    // where the story says what she and her people are; later is safe.
+    // Never Kalifa's sister: that is SBS 109 alone. The Alpha page
+    // already gives her as Cipher Pol at 1134, but the affiliation waits for
+    // 1135, where the story says what she and her people are; later is safe.
     'alpha': {
       relationships: eggheadRelationships.alpha,
       chronicle: eggheadChronicles.alpha,
@@ -1853,8 +1852,9 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // No devil fruit: by 1158 the anime says only that he fought "with an
-    // elastic body... just like Nika" (1148), never which fruit he ate.
+    // No devil fruit: at 1148 the wiki gives him a body like rubber, as
+    // Nika's (Joy_Boy, Qref chap=1114 page=14-15 ep=1148); which fruit he
+    // ate is not told there.
     'joy-boy': {
       relationships: eggheadRelationships['joy-boy'],
       chronicle: eggheadChronicles['joy-boy'],
@@ -1867,8 +1867,9 @@ export const egghead: OnePieceSaga = {
       affiliation: [{ episode: 1148, value: { it: 'Pirata', en: 'Pirate' } }],
     },
     // No status: the robot powers down at 1153, and "deceased" would say
-    // more than the show does about a machine. No origin: "no one knows
-    // where this iron giant came from" (1098). The waking in the log and the
+    // more than the show does about a machine. No origin: at 1098
+    // nobody knows where the iron giant came from (Emet page, Qref c1067
+    // ep=1098). The waking in the log and the
     // summary, through the fire and saying sorry to Joy Boy, is 1145 (ch 1111).
     'emet': {
       relationships: eggheadRelationships.emet,

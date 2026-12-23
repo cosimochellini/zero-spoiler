@@ -725,8 +725,8 @@ const links = {
     character: 'jewelry-bonney',
     type: { en: 'Child she helps escape', it: 'Bambina che aiuta a fuggire' },
     summary: {
-      en: 'Conney lends Bonney her clothes and helps arrange her escape from Alpha.',
-      it: 'Conney presta i propri vestiti a Bonney e contribuisce a organizzare la sua fuga da Alpha.',
+      en: 'Conney helps arrange Bonney’s escape from Alpha, with the girl disguised as her.',
+      it: 'Conney contribuisce a organizzare la fuga di Bonney da Alpha, con la bambina travestita da lei.',
     },
   },
   'conneyAlpha': {
@@ -1228,7 +1228,7 @@ const links = {
     },
     summary: {
       en: 'Emet releases the Haki Joy Boy stored inside it to save Luffy and his allies.',
-      it: 'Per salvare Rufy e i suoi alleati, Emet libera l’Haki che Joy Boy gli aveva conservato dentro.',
+      it: 'Per salvare Rufy e i suoi alleati, Emet libera l’Haki che Joy Boy aveva conservato dentro di lui.',
     },
   },
   'emetWarcury': {

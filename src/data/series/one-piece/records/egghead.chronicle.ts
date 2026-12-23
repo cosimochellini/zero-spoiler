@@ -110,8 +110,8 @@ const SCIENCE_AND_DEFENCE: Timeline<Story> = [
     value: {
       title: { it: 'Scienza e Difesa', en: 'Science and Defence' },
       body: {
-        it: 'A Mary Geoise Garling si presenta agli Astri di Saggezza e annuncia di essere diventato uno di loro. Ora è il Dio Guerriero della Scienza e della Difesa, e prende il posto che era di [[jaygarcia-saturn|Saturn]]. Saturn ha fallito su Egghead, e per questo [[im|Im]] lo uccide: il suo corpo avvizzisce finché non ne resta che uno scheletro.',
-        en: 'At Mary Geoise, Garling meets the Elders and announces that he has joined them. He is now the Warrior God of Science and Defence, and he takes the place that was [[jaygarcia-saturn|Saturn]]’s. Saturn has failed on Egghead, and for that [[im|Im]] kills him: he withers away until only a skeleton is left.',
+        it: 'A Mary Geoise Garling si presenta agli Astri di Saggezza e annuncia di essere diventato uno di loro. I quattro restano sconvolti: nessuno li aveva avvertiti. Ora Garling è il Dio Guerriero della Scienza e della Difesa, e prende il posto che era di [[jaygarcia-saturn|Saturn]]. Saturn ha fallito su Egghead, e per questo [[im|Im]] lo uccide: il suo corpo avvizzisce finché non ne resta che uno scheletro.',
+        en: 'At Mary Geoise, Garling meets the Elders and announces that he has joined them. The four are shocked: they had not been told. Garling is now the Warrior God of Science and Defence, and he takes the place that was [[jaygarcia-saturn|Saturn]]’s. Saturn has failed on Egghead, and for that [[im|Im]] kills him: he withers away until only a skeleton is left.',
       },
     },
   },
@@ -403,8 +403,8 @@ export const eggheadChronicles = {
           en: 'The queen who never returned',
         },
         body: {
-          it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] chiede ai Cinque Astri di Saggezza della regina Lili, sua antenata. Ottocento anni fa, dice, venti sovrani fondarono il Governo Mondiale, e lei fu l’unica a non diventare un Drago Celeste: ripartì per Alabasta. Nessun documento del regno successivo al Secolo Vuoto la nomina, e Cobra vuole sapere perché. Gli Astri rispondono che non lo sanno. Poi [[im|Im]] compare e si siede sul Trono Vuoto.',
-          en: 'In front of the Empty Throne, [[nefertari-cobra|Cobra]] asks the Five Elders about Queen Lili, his ancestor. Eight hundred years ago, he says, twenty monarchs founded the World Government, and she was the only one who did not become a Celestial Dragon: she set off back to Alabasta. No record of the kingdom from after the Void Century mentions her, and Cobra wants to know why. The Elders say they do not know. Then [[im|Im]] appears and sits on the Empty Throne.',
+          it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] interroga i Cinque Astri di Saggezza sulla regina Lili, sua antenata. Ottocento anni fa, dice, venti sovrani fondarono il Governo Mondiale, e lei fu l’unica a non diventare un Drago Celeste: ripartì per Alabasta, ma scomparve prima di arrivarci. Nei documenti del regno successivi al Secolo Vuoto il suo nome non compare, e Cobra vuole sapere perché. Gli Astri rispondono che non lo sanno. Poi [[im|Im]] compare e si siede sul Trono Vuoto.',
+          en: 'In front of the Empty Throne, [[nefertari-cobra|Cobra]] asks the Five Elders about Queen Lili, his ancestor. Eight hundred years ago, he says, twenty monarchs founded the World Government, and she was the only one who did not become a Celestial Dragon: she set off back to Alabasta but disappeared before she got there. No record of the kingdom from after the Void Century mentions her, and Cobra wants to know why. The Elders say they do not know. Then [[im|Im]] appears and sits on the Empty Throne.',
         },
       },
     },
@@ -519,7 +519,7 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Resisti e sopravvivi', en: 'Endure and survive' },
         body: {
-          it: 'Su Egghead [[jaygarcia-saturn|Saturn]] rivela che [[bartholomew-kuma|Kuma]] è un Bucaniere, e la storia torna alla sua nascita a Sorbet. Suo padre, Klap, è un Bucaniere, sua madre è un’umana. Il Governo Mondiale li cattura tutti e tre e ne fa degli schiavi. Più tardi Kuma viene a sapere che sua madre è morta. Quando il bambino perde la voglia di vivere, Klap gli dice di resistere: un giorno Nika verrà a liberarlo. Klap balla per tirare su il figlio, e per quel rumore un Nobile Mondiale uccide Klap con un colpo di pistola.',
+          it: 'Su Egghead [[jaygarcia-saturn|Saturn]] rivela che [[bartholomew-kuma|Kuma]] è un Bucaniere, e la storia torna alla sua nascita a Sorbet. Suo padre, Klap, è un Bucaniere, sua madre è un’umana. Il Governo Mondiale li cattura tutti e tre e ne fa degli schiavi. Più tardi Kuma viene a sapere che sua madre è morta. Quando il bambino perde la voglia di vivere, Klap gli dice di resistere: un giorno Nika verrà a liberarlo. Klap balla per tirare su il figlio, e per quel rumore un Nobile Mondiale gli spara e lo uccide.',
           en: 'On Egghead, [[jaygarcia-saturn|Saturn]] reveals that [[bartholomew-kuma|Kuma]] is a Buccaneer, and the story goes back to his birth in Sorbet. His father, Clapp, is a Buccaneer, and his mother is human. The World Government captures all three and makes them slaves. Later Kuma learns that his mother has died. When the boy loses the will to live, Clapp tells him to keep going: one day Nika will come and set him free. Clapp dances to cheer him up, and a World Noble shoots Clapp dead for the noise.',
         },
       },
@@ -591,8 +591,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'L’arrivo di Alpha', en: 'Alpha arrives' },
         body: {
-          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], la cura di [[jewelry-bonney|Bonney]] è conclusa, e su richiesta di [[bartholomew-kuma|Kuma]] la bambina torna alla chiesa di Sorbet per finire di guarire. Lì rimane Alpha a sorvegliarla. Le condizioni sono di San [[jaygarcia-saturn|Saturn]]: il Governo Mondiale tiene la bambina in suo potere, e se Kuma verrà meno ai patti lei diventerà una schiava.',
-          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[jewelry-bonney|Bonney]]’s treatment is over, and at [[bartholomew-kuma|Kuma]]’s request she goes back to the church in Sorbet to finish recovering. Alpha stays there to watch over her. The terms are Saint [[jaygarcia-saturn|Saturn]]’s: the World Government keeps the girl in its hands, and if Kuma breaks his side of the deal, she will be made a slave.',
+          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], la cura di [[jewelry-bonney|Bonney]] è conclusa, e su richiesta di [[bartholomew-kuma|Kuma]] la bambina torna alla chiesa di Sorbet per finire di guarire. Lì rimane un’infermiera, Alpha, a sorvegliarla. Le condizioni sono di San [[jaygarcia-saturn|Saturn]]: il Governo Mondiale tiene la bambina in suo potere, e se Kuma verrà meno ai patti lei diventerà una schiava.',
+          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[jewelry-bonney|Bonney]]’s treatment is over, and at [[bartholomew-kuma|Kuma]]’s request she goes back to the church in Sorbet to finish recovering. A nurse, Alpha, stays there to watch over her. The terms are Saint [[jaygarcia-saturn|Saturn]]’s: the World Government keeps the girl in its hands, and if Kuma breaks his side of the deal, she will be made a slave.',
         },
       },
     },
@@ -602,8 +602,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'La fuga', en: 'The escape' },
         body: {
-          it: '[[bartholomew-kuma|Kuma]] scrive a [[jewelry-bonney|Bonney]], ma Alpha intercetta le lettere e le distrugge. Quando Bonney è guarita, Alpha si rifiuta ancora di lasciarla andare. Bonney sfugge travestita da [[conney|Conney]] e prende il mare, e Alpha insegue la nave correndo in aria, decisa a riprendersi la bambina e a uccidere chi l’accompagna. Bonney usa il potere del suo frutto del diavolo per ingrandirsi e abbatte Alpha.',
-          en: '[[bartholomew-kuma|Kuma]] writes to [[jewelry-bonney|Bonney]], but Alpha intercepts the letters and destroys them. When Bonney is cured, Alpha still refuses to let her leave. Bonney slips out disguised as [[conney|Conney]] and puts to sea, and Alpha chases the ship through the air, meaning to take the girl back and kill the people with her. Bonney uses her Devil Fruit power to grow and strikes Alpha down.',
+          it: '[[bartholomew-kuma|Kuma]] scrive a [[jewelry-bonney|Bonney]], ma Alpha intercetta le lettere e le distrugge. Quando Bonney è guarita, Alpha si rifiuta ancora di lasciarla andare, e [[conney|Conney]] scopre che Alpha è un’agente del Governo. Bonney esce di nascosto travestita da Conney e prende il mare, e Alpha insegue la nave correndo in aria, decisa a riprendersi la bambina e a uccidere chi l’accompagna. Bonney usa il potere del suo frutto del diavolo per ingrandirsi e abbatte Alpha.',
+          en: '[[bartholomew-kuma|Kuma]] writes to [[jewelry-bonney|Bonney]], but Alpha intercepts the letters and destroys them. When Bonney is cured, Alpha still refuses to let her leave, and [[conney|Conney]] finds out that Alpha is a Government agent. Bonney slips out disguised as Conney and puts to sea, and Alpha chases the ship through the air, meaning to take the girl back and kill the people with her. Bonney uses her Devil Fruit power to grow and strikes Alpha down.',
         },
       },
     },
@@ -757,8 +757,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Quando sarà il momento', en: 'When the time is right' },
         body: {
-          it: '[[emet|Emet]] ripensa a Joy Boy. Tanto tempo fa, Joy Boy ha conservato il proprio Haki dentro il robot e gli ha detto di usarlo solo al momento giusto. Secoli dopo, su Egghead, Emet libera quell’Haki per salvare [[monkey-d-luffy|Rufy]] e i suoi alleati, e l’ondata rispedisce a Mary Geoise gli Astri di Saggezza, tranne [[jaygarcia-saturn|Saturn]]. Poi il robot si spegne.',
-          en: '[[emet|Emet]] remembers Joy Boy. Long ago, Joy Boy stored his Haki inside the robot and told it to use it only when the time was right. Centuries later, on Egghead, Emet releases that Haki to save [[monkey-d-luffy|Luffy]] and his allies, and the burst drives the Elders, all but [[jaygarcia-saturn|Saturn]], back to Mary Geoise. Then the robot powers down.',
+          it: '[[emet|Emet]] ripensa a Joy Boy. Tanto tempo fa, Joy Boy ha conservato il proprio Haki dentro il robot e gli ha detto di usarlo solo al momento giusto. Secoli dopo, su Egghead, Emet libera quell’Haki per salvare [[monkey-d-luffy|Rufy]] e i suoi alleati, e l’ondata rispedisce a Mary Geoise gli Astri di Saggezza che combattono ancora sull’isola, tranne [[jaygarcia-saturn|Saturn]]. Poi il robot si spegne.',
+          en: '[[emet|Emet]] remembers Joy Boy. Long ago, Joy Boy stored his Haki inside the robot and told it to use it only when the time was right. Centuries later, on Egghead, Emet releases that Haki to save [[monkey-d-luffy|Luffy]] and his allies, and the burst drives the Elders still fighting on the island, all but [[jaygarcia-saturn|Saturn]], back to Mary Geoise. Then the robot powers down.',
         },
       },
     },
@@ -780,8 +780,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Al fianco di Rufy', en: 'At Luffy’s side' },
         body: {
-          it: 'Riemerso dal mare, il Gigante di Ferro, Emet, parla a [[monkey-d-luffy|Rufy]] e si schiera con lui contro i Cinque Astri di Saggezza. Il messaggio di [[vegapunk|Vegapunk]] continua a essere trasmesso dall’interno del robot, così gli Astri lo attaccano, e [[shepherd-ju-peter|Ju Peter]] gli stacca un braccio a morsi.',
-          en: 'Back out of the sea, the Iron Giant, Emet, speaks to [[monkey-d-luffy|Luffy]] and takes his side against the Five Elders. [[vegapunk|Vegapunk]]’s broadcast is still going out from inside the robot, so the Elders turn on it, and [[shepherd-ju-peter|Ju Peter]] bites off one of its arms.',
+          it: 'Riemerso dal mare, il Gigante di Ferro, Emet, parla a [[monkey-d-luffy|Rufy]], che scambia per [[joy-boy|Joy Boy]], e si schiera con lui contro i Cinque Astri di Saggezza. Il messaggio di [[vegapunk|Vegapunk]] continua a essere trasmesso dall’interno del robot, così gli Astri lo attaccano, e [[shepherd-ju-peter|Ju Peter]] gli stacca un braccio a morsi.',
+          en: 'Back out of the sea, the Iron Giant, Emet, speaks to [[monkey-d-luffy|Luffy]], whom it mistakes for [[joy-boy|Joy Boy]], and sides with him against the Five Elders. [[vegapunk|Vegapunk]]’s broadcast is still going out from inside the robot, so the Elders turn on it, and [[shepherd-ju-peter|Ju Peter]] bites off one of its arms.',
         },
       },
     },
@@ -791,8 +791,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'L’Haki custodito', en: 'The stored Haki' },
         body: {
-          it: '[[topman-warcury|Warcury]] abbatte il robot, e la trasmissione di [[vegapunk|Vegapunk]] si interrompe per sempre. Emet chiede a [[monkey-d-luffy|Rufy]] come si chiama, e per salvarlo libera l’Haki che [[joy-boy|Joy Boy]] aveva conservato dentro il robot tanto tempo prima. L’ondata fa svenire i Marine, e gli Astri di Saggezza che combattono sull’isola, tranne [[jaygarcia-saturn|Saturn]], vengono rispediti a Mary Geoise. Emet ricorda che Joy Boy gli aveva detto di usare quella forza solo al momento giusto. Poi si spegne.',
-          en: '[[topman-warcury|Warcury]] knocks the robot down, and [[vegapunk|Vegapunk]]’s broadcast ends for good. Emet asks [[monkey-d-luffy|Luffy]] his name and, to save him, releases the Haki that [[joy-boy|Joy Boy]] once stored inside it. The burst knocks out the Marines, and the Elders still fighting on the island, all but [[jaygarcia-saturn|Saturn]], are sent back to Mary Geoise. Emet remembers Joy Boy telling it to use that power only when the time was right. Then it powers down.',
+          it: '[[topman-warcury|Warcury]] abbatte il robot, e la trasmissione di [[vegapunk|Vegapunk]] si interrompe per sempre. Emet si scusa con [[monkey-d-luffy|Rufy]] per averlo scambiato per [[joy-boy|Joy Boy]], gli chiede come si chiama e, per salvarlo, scioglie il nodo in cui Joy Boy aveva conservato il proprio Haki dentro il robot. L’ondata fa svenire i Marine, e gli Astri di Saggezza che combattono sull’isola, tranne [[jaygarcia-saturn|Saturn]], vengono rispediti a Mary Geoise. Emet ricorda che Joy Boy gli aveva detto di usare quella forza solo al momento giusto. Poi si spegne.',
+          en: '[[topman-warcury|Warcury]] knocks the robot down, and [[vegapunk|Vegapunk]]’s broadcast ends for good. Emet apologises to [[monkey-d-luffy|Luffy]] for mistaking him for [[joy-boy|Joy Boy]], asks him his name and, to save him, unties the knot in which Joy Boy once stored his Haki inside the robot. The burst knocks out the Marines, and the Elders still fighting on the island, all but [[jaygarcia-saturn|Saturn]], are sent back to Mary Geoise. Emet remembers Joy Boy telling it to use that power only when the time was right. Then it powers down.',
         },
       },
     },
