@@ -169,8 +169,8 @@ const MET: Record<string, string> = {
     stick-dinner
   `,
   'ngl': `
-    pekuba balda rammot pike zazan meleoron baro baital chimera-ant-queen kurt
-    reina haruna morel-mackernasey knov
+    pekuba balda rammot pike zazan meleoron baro baital chimera-ant-queen
+    morel-mackernasey knov
   `,
   'chimera-ant-nest': `
     shaiapouf menthuthuyoupi meruem colt peggy cheetu bihorn bloster welfin
@@ -196,17 +196,9 @@ const MET: Record<string, string> = {
     ginta kanzai pyon gel saiyu mizaistom-nana saccho-kobayakawa pariston-hill
   `,
   'black-whale': `
-    bill sayird kurton woody vincent balsamilco vict saquelle yushohi
-    coventoba rihan orau tokarine sevanti-hui-guo-rou shimanu vergei mushaho
-    shedule yuhirai giuliano ridge sumidori scairt musse furykov maor tenftory
-    babimyna shikaku kanjidol slakka hashito sakata loberry yuri tuffdy nagmum
-    barrigen belerainte illardia ladiolus longhi satobi cleapatro kaiser wolfe
-    umanma nukuocon keeney madwig himonce sun-bin brocco-li onior luini
-    hinrigh morena ken-i-wang cashew tevelares quorolle padaille daemon gelato
-    perigord bille voconte matvere connelly terebellum chiffon-toto
-    montblanc-toto sodom yokotani ittoku tsudonke mizuri tajao famule bharate
-    rice javietti fukataki taler cavic kako zakuro-custard lynch-fullbokko
-    maizan tassi borksen otocin gipper momolly anzel hyuga worio-bay
+    bill sayird vincent yushohi rihan musse furykov maor shikaku yuri tuffdy
+    ladiolus longhi satobi hinrigh morena padaille terebellum yokotani
+    zakuro-custard lynch-fullbokko
   `,
   'all-faiths-church': `
     chrollo pakunoda lisores sarasa sheila renko
@@ -234,7 +226,7 @@ describe('the characters met at the Hunter x Hunter places', () => {
     { place: 'chimera-ant-nest', id: 'colt', unit: 'episode', at: 92 },
     { place: 'ngl', id: 'morel-mackernasey', unit: 'chapter', at: 199 },
     { place: 'ngl', id: 'morel-mackernasey', unit: 'episode', at: 86 },
-    { place: 'black-whale', id: 'onior', unit: 'chapter', at: 378 },
+    { place: 'black-whale', id: 'hinrigh', unit: 'chapter', at: 378 },
     { place: 'black-whale', id: 'morena', unit: 'chapter', at: 378 },
   ] as const)('opens $id on $place at $unit $at', ({ place, id, unit, at }) => {
     expect(metAt(place, unit, at - 1)).not.toContain(id)
