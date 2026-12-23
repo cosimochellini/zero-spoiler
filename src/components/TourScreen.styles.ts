@@ -53,8 +53,9 @@ export const styles = stylex.create({
   body: {
     padding: { [TALL]: space.lg, default: space.sm },
     overflow: 'auto',
-    // Beside the words the view stands mid-screen; on a phone, at its top.
-    alignContent: { [TALL]: 'center', default: 'start' },
+    // Beside the words the view stands mid-screen; on a phone, at its top. A
+    // view taller than the screen starts at its top, where a scroll reaches it.
+    alignContent: { [TALL]: 'safe center', default: 'start' },
     display: 'grid',
     rowGap: space.md,
   },
@@ -170,15 +171,18 @@ export const styles = stylex.create({
     lineHeight: leading.heading,
   },
 
+  // Two columns that fill in turn, so a long house leaves no hole beside it
+  // and twelve cards fit the screen.
   groups: {
-    gap: space.md,
-    display: 'grid',
-    gridTemplateColumns: {
-      [TALL]: 'repeat(2, minmax(0, 1fr))',
-      default: 'minmax(0, 1fr)',
-    },
+    columnCount: 2,
+    columnGap: { [TALL]: space.md, default: space.sm },
   },
-  group: { alignContent: 'start', display: 'grid', rowGap: space.xs },
+  group: {
+    breakInside: 'avoid',
+    display: 'grid',
+    rowGap: space.xs,
+    marginBottom: space.md,
+  },
   groupName: { color: color.accent },
   members: {
     listStyle: 'none',
@@ -188,11 +192,15 @@ export const styles = stylex.create({
   },
   member: {
     alignItems: 'center',
-    columnGap: space.sm,
+    columnGap: { [TALL]: space.sm, default: space.xs },
     display: 'grid',
-    gridTemplateColumns: '3rem minmax(0, 1fr)',
+    gridTemplateColumns: {
+      [TALL]: '3rem minmax(0, 1fr)',
+      default: '2.25rem minmax(0, 1fr)',
+    },
   },
-  memberCrest: { aspectRatio: '1', display: 'block', width: '3rem' },
+  // As wide as the column its row gives it.
+  memberCrest: { aspectRatio: '1', display: 'block', width: '100%' },
   memberWords: { display: 'grid' },
 
   bonds: { display: 'grid', rowGap: space.md },
