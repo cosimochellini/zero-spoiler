@@ -548,8 +548,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1108,
       name: { it: 'Guillotine', en: 'Guillotine' },
       summary: {
-        it: 'Un viceammiraglio della Marina alto, con una lunga barba arancione arricciata e una lama a mezzaluna sulla testa, che chiama Vegapunk traditore e non vuole fermare il Buster Call.',
-        en: 'A tall Marine vice admiral with a long curled orange beard and a crescent blade worn on his head, who calls Vegapunk a traitor and will not stop the Buster Call.',
+        it: 'Un viceammiraglio della Marina alto, con una lunga barba arancione arricciata e una lama a mezzaluna sulla testa, che non vuole fermare il Buster Call finché una pirata comanda i Pacifista.',
+        en: 'A tall Marine vice admiral with a long curled orange beard and a crescent blade worn on his head, who will not stop the Buster Call while a pirate commands the Pacifistas.',
       },
       visual: { art: 'guillotine', tint: 'green' },
     },
@@ -1542,8 +1542,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.bluegrass,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È una dei viceammiragli che sbarcano su Egghead con la flotta della Marina: una donna anziana e minuta, con le cuffie in testa e il cappotto sulle spalle. Tutto ciò che cavalca le obbedisce, e un Pacifista che il laboratorio ha rivoltato contro la Marina risponde ancora a lei finché gli sta in groppa, qualunque sia la gerarchia di comando. Dice di essere un’umana pilota che ha mangiato il Frutto Nori Nori, e vuole che la ragazza pirata restituisca ai suoi uomini l’età che ha cambiato loro.',
-        en: 'She is one of the vice admirals who land on Egghead with the Marine fleet, a small old woman with headphones on her head and her coat over her shoulders. Whatever she rides obeys her: a Pacifista the laboratory has turned against the Marines still answers to her while she sits on its back, whatever the authority hierarchy says. She calls herself a Driving Human who ate the Ride-Ride Fruit, and she wants the pirate girl who changed her men’s ages to change them back.',
+        it: 'È una dei viceammiragli che combattono su Egghead con la flotta della Marina: una donna anziana e minuta, con le cuffie in testa e il cappotto sulle spalle. Tutto ciò che cavalca le obbedisce, e un Pacifista che il laboratorio ha rivoltato contro la Marina risponde ancora a lei finché gli sta in groppa, qualunque sia la gerarchia di comando. Lo usa per dare la caccia alla ragazza pirata che la Marina cerca.',
+        en: 'She is one of the vice admirals on Egghead with the Marine fleet, a small old woman with headphones on her head and her coat over her shoulders. Whatever she rides obeys her: a Pacifista the laboratory has turned against the Marines still answers to her while she sits on its back, whatever the chain of command says. She uses it to go after the pirate girl the Marines are hunting.',
       },
       status: [{ episode: 1128, value: 'alive' }],
       affiliation: [
@@ -1566,8 +1566,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.pomsky,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli che sbarcano su Egghead, e il primo a trovare la ragazza pirata che la Marina cerca. Lei gli stende gli uomini con un colpo che fa credere loro di essere morti, e lui la prende come un affronto personale: vuole fargliela pagare per ciò che ha fatto ai suoi soldati. Quando un cuoco della ciurma di Cappello di Paglia arriva a portarla via, si trasforma per metà in lontra e cala su di loro una mazza con una conchiglia per testa.',
-        en: 'He is one of the vice admirals who land on Egghead, and the first to find the pirate girl the Marines are hunting. She drops his men with a move that makes them believe they have died, and he takes it personally: he wants her to pay for what she has done to his soldiers. When a Straw Hat cook comes to take her away, he changes into a half-otter shape and brings down on them a maul with a seashell for a head.',
+        it: 'È uno dei viceammiragli che sbarcano su Egghead, e il primo a trovare la ragazza pirata che la Marina cerca. Lei gli stende gli uomini con un colpo che fa credere loro di essere morti. Quando un cuoco della ciurma di Cappello di Paglia arriva a portarla via, Pomsky si trasforma per metà in lontra e cala sul cuoco e sulla ragazza una mazza con una conchiglia per testa.',
+        en: 'He is one of the vice admirals who land on Egghead, and the first to find the pirate girl the Marines are hunting. She drops his men with a move that makes them believe they have died. When a Straw Hat cook comes to take her away, Pomsky changes into a half-otter shape and brings down on the two of them a maul with a seashell for a head.',
       },
       status: [{ episode: 1128, value: 'alive' }],
       affiliation: [
@@ -1766,8 +1766,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles['red-king'],
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: un omone calvo con una pila di menti su un collo lungo e un solo guanto enorme, con cui manda a terra le bestie marine meccaniche del laboratorio in una sbuffata di vapore. Quando i Pacifista si rivoltano contro la flotta e una trentina di navi piccole e medie sono già affondate, ritira le navi piccole, manda avanti quelle da guerra e fa sparare sui Pacifista, anche se sono armi della Marina.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead, a bald giant of a man with a stack of chins on a long neck and one enormous gauntlet, which he drives into the laboratory’s Sea Beast Weapons in a burst of steam. When the Pacifistas turn on the fleet and some thirty small and medium ships have already gone down, he pulls the small ships back, sends the warships forward and has them fire on the Pacifistas, although they are the Marines’ own weapons.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: un omone calvo con una pila di menti su un collo lungo e un solo guanto enorme, con cui manda a terra le bestie marine meccaniche del laboratorio in una sbuffata di vapore. Quando i Pacifista si rivoltano contro la flotta, fa sparare le navi da guerra su di loro, anche se sono armi della Marina.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead, a bald giant of a man with a stack of chins on a long neck and one enormous gauntlet, which he drives into the laboratory’s Sea Beast Weapons in a burst of steam. When the Pacifistas turn on the fleet, he has the warships fire on them, although they are the Marines’ own weapons.',
       },
       status: [{ episode: 1141, value: 'alive' }],
       affiliation: [
@@ -1784,8 +1784,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.hound,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, la mascella squadrata, un completo gessato, i guanti neri e un paio di occhiali che finiscono a punta. Quando i Pacifista si rivoltano contro le navi e i giganti sbarcano dall’altra parte dell’isola, è lui a chiedere ad alta voce se il Buster Call si possa annullare, anche se non è mai successo. Un collega non vuole sentirne parlare, e l’ordine che parte è un altro: uccidere la ragazza che comanda i Pacifista.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead: tall and square-jawed, in a pinstriped suit, black gloves and a pair of glasses that end in points. When the Pacifistas turn on the ships and giants land on the far side of the island, he is the one who asks aloud whether the Buster Call could be called off, although it has never been done. A colleague will not hear of it, and the order that goes out is a different one: kill the girl who commands the Pacifistas.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, la mascella squadrata, un completo gessato, i guanti neri e un paio di occhiali che finiscono a punta. Quando i Pacifista si rivoltano contro le navi, è lui a chiedere se il Buster Call si possa ancora annullare. Un collega non vuole sentirne parlare, e l’ordine che parte è un altro: uccidere la ragazza che comanda i Pacifista.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead: tall and square-jawed, in a pinstriped suit, black gloves and a pair of glasses that end in points. When the Pacifistas turn on the ships, he is the one who asks whether the Buster Call could still be called off. A colleague will not hear of it, and the order that goes out is a different one: kill the girl who commands the Pacifistas.',
       },
       status: [{ episode: 1142, value: 'alive' }],
       affiliation: [
@@ -1800,8 +1800,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.guillotine,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, occhiali da sole, una barba arancione che gli arriva alla pancia e una lama a mezzaluna posata sulla testa come un ornamento. Quando i Pacifista si rivoltano contro le navi e un collega chiede se il Buster Call si possa annullare, lui rifiuta senza pensarci. Lo scienziato ha dato a un pirata il comando delle armi della Marina, dice, e questo ne fa un traditore del Governo: l’unico modo di rimettere in piedi la battaglia è riprendersele.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead: tall, in sunglasses, with an orange beard down to his stomach and a crescent-shaped blade sitting on his head like an ornament. When the Pacifistas turn on the ships and a colleague asks whether the Buster Call could be called off, he refuses outright. The scientist gave a pirate command of the Marines’ own weapons, he says, which makes him a complete traitor to the Government, and the only way to turn the battle around is to take those weapons back.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, occhiali da sole, una barba arancione che gli arriva alla pancia e una lama a mezzaluna posata sulla testa come un ornamento. Quando i Pacifista si rivoltano contro le navi e un collega chiede se il Buster Call si possa annullare, Guillotine dice di no: è stato lo scienziato del laboratorio a lasciare a una pirata il controllo di quelle armi della Marina.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead: tall, in sunglasses, with an orange beard down to his stomach and a crescent-shaped blade sitting on his head like an ornament. When the Pacifistas turn on the ships and a colleague asks whether the Buster Call could be called off, he says no: the laboratory’s own scientist let a pirate take control of those Marine weapons.',
       },
       status: [{ episode: 1142, value: 'alive' }],
       affiliation: [
@@ -1818,8 +1818,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.tosa,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: un uomo massiccio con una barba nera e tonda, braccia pelose e un berretto con la scritta MARINES. Quando arriva l’ordine di lasciare i posti e uccidere la ragazza che comanda i Pacifista, è il primo a dire di averla nel mirino, e le va dietro di persona. Dice che le sue dita sono dieci Shigan capaci di tranciare una corazza, e le chiude sulla preda come una mascella, con una tecnica che porta il suo nome.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead, a heavy man with a round black beard, hairy arms and a cap that reads MARINES. When the order comes to leave their posts and kill the girl who commands the Pacifistas, he is the first to report her in sight, and he goes after her himself. He says his fingers are ten Finger Pistols that will shred armour, and he closes them on his prey like a jaw, with a move that carries his own name.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: un uomo massiccio con una barba nera e tonda, braccia pelose e un berretto con la scritta MARINES. Quando arriva l’ordine di uccidere la ragazza che comanda i Pacifista, le va dietro di persona. Le sue dita sono dure abbastanza da forare una corazza, e le chiude sulla preda come una mascella, con una tecnica che porta il suo nome.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead, a heavy man with a round black beard, hairy arms and a cap that reads MARINES. When the order comes to kill the girl who commands the Pacifistas, he goes after her himself. His fingers are hard enough to pierce armour, and he closes them on his prey like a jaw, with a move that carries his own name.',
       },
       status: [
         { episode: 1142, value: 'unknown' },
@@ -1841,8 +1841,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.urban,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, pallido, con le zanne in bocca e i capelli rossi che gli arrivano ai piedi. Quando Saturn tiene sollevata la ragazza pirata perché i marine le sparino, la cima del suo cilindro diventa la bocca di un cannone puntata su di lei. Tiene d’occhio la battaglia intera: è lui ad avvisare che anche i giganti sono sbarcati dall’altra parte dell’isola, e il primo ad accorgersi quando un collega smette di rispondere.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead, tall and pale, with fangs in his mouth and red hair that reaches his feet. When Saturn holds the pirate girl up for the Marines to shoot, the top of his hat turns into the mouth of a cannon aimed at her. He keeps an eye on the whole battle: he is the one who reports that giants have landed on the far side of the island too, and the first to notice when a colleague stops answering.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, pallido, con le zanne in bocca e i capelli rossi che gli arrivano ai piedi. Quando Saturn tiene sollevata la ragazza pirata perché i marine le sparino, la cima del suo cilindro diventa la bocca di un cannone puntata su di lei. Tiene d’occhio anche i compagni: si accorge quando il contatto con uno di loro si interrompe.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead, tall and pale, with fangs in his mouth and red hair that reaches his feet. When Saturn holds the pirate girl up for the Marines to shoot, the top of his hat turns into the mouth of a cannon aimed at her. He keeps track of his comrades too: he notices when contact with one of them is lost.',
       },
       status: [{ episode: 1142, value: 'alive' }],
       affiliation: [

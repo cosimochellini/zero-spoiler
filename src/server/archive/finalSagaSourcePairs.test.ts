@@ -22,6 +22,14 @@ const FACTS = [
     episode: 1142,
     chapter: 1108,
   },
+  {
+    owner: 'bluegrass',
+    field: 'relationships',
+    shows:
+      'Bluegrass carries Doll on a Sea Beast Weapon to take on the giants.',
+    episode: 1142,
+    chapter: 1108,
+  },
 ] as const
 
 describe('the re-sourced final saga facts', () => {
@@ -45,17 +53,20 @@ describe('the re-sourced final saga facts', () => {
 const ESCAPE = /escap|in fuga|giants’ ship|nave dei giganti/u
 
 describe('the cards before the giants leave', () => {
-  it.each(['doll'])('keeps the escape off %s’s early cards', (owner) => {
-    const early = archive
-      .datedOf(recordIn(archive, owner), 'relationships')
-      .filter(
-        ({ gate }) =>
-          gate.revealedAtEpisode < 1150 || gate.revealedAtChapter < 1117,
-      )
-      .flatMap(({ value }) => value)
-      .flatMap(({ summary }) => [summary.en, summary.it])
+  it.each(['doll', 'bluegrass'])(
+    'keeps the escape off %s’s early cards',
+    (owner) => {
+      const early = archive
+        .datedOf(recordIn(archive, owner), 'relationships')
+        .filter(
+          ({ gate }) =>
+            gate.revealedAtEpisode < 1150 || gate.revealedAtChapter < 1117,
+        )
+        .flatMap(({ value }) => value)
+        .flatMap(({ summary }) => [summary.en, summary.it])
 
-    expect(early.length).toBeGreaterThan(0)
-    expect(early.filter((text) => ESCAPE.test(text))).toStrictEqual([])
-  })
+      expect(early.length).toBeGreaterThan(0)
+      expect(early.filter((text) => ESCAPE.test(text))).toStrictEqual([])
+    },
+  )
 })

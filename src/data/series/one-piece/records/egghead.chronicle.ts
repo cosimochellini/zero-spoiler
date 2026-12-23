@@ -452,8 +452,8 @@ export const eggheadChronicles = {
           en: 'The Pacifista she rides',
         },
         body: {
-          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]], che gli stende gli uomini con il suo N.D.E., e la ragazza scappa dritta davanti a Bluegrass. La vecchia è in groppa a un Pacifista, e anche se le macchine si sono appena rivoltate contro la Marina, questa le obbedisce ancora: con un esemplare solo, dice, la gerarchia di comando non conta, perché lei ha mangiato il Frutto Nori Nori e comanda qualunque cosa cavalchi. Chiede se uccidere Bonney basterà a sciogliere la maledizione sui suoi uomini, e le ordina di restituire loro la loro età. [[sanji|Sanji]] toglie Bonney di mezzo, e i due salgono sul carro armato dove li aspetta [[vegapunk|Vegapunk]].',
-          en: 'In the Fabiriophase, a vice admiral finds [[jewelry-bonney|Bonney]], who drops his men with her N.D.E., and the girl runs straight into Bluegrass. The old woman is sitting on a Pacifista, and although the machines have just turned on the Marines, this one still obeys her: with only one of them, she says, the authority hierarchy does not matter, because she is a Driving Human who ate the Ride-Ride Fruit and controls anything she rides. She asks whether killing Bonney would lift the curse on her men, and orders her to give them back their ages. [[sanji|Sanji]] pulls Bonney out of the way, and the two climb into the tank where [[vegapunk|Vegapunk]] is waiting.',
+          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]] nascosta, e Bluegrass le dà addosso in groppa a un Pacifista. Le macchine hanno appena cominciato ad attaccare la Marina, ma questa obbedisce ancora a lei: con il suo Frutto del Diavolo la comanda lei. Bluegrass ordina al Pacifista di sparare sulla ragazza. [[sanji|Sanji]] toglie Bonney dalla linea di tiro e la riporta al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
+          en: 'In the Fabiriophase, a vice admiral finds [[jewelry-bonney|Bonney]] hiding, and Bluegrass goes after her from the back of a Pacifista. The machines have just begun attacking the Marines, but this one still obeys her: she controls it with her Devil Fruit. She sets it to fire on the girl. [[sanji|Sanji]] pulls Bonney out of the way and takes her back to the tank where [[vegapunk|Vegapunk]] is waiting.',
         },
       },
     },
@@ -463,8 +463,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Per mare', en: 'By sea' },
         body: {
-          it: 'Protetti dai loro scudi a bolla, i Pacifista sparano sulla flotta, e Bluegrass si lamenta che contro di loro non c’è gusto: a vincere ci si rimette, a perdere è un’ingiustizia. Quando i viceammiragli ricevono l’ordine di lasciare i loro posti e uccidere [[jewelry-bonney|Bonney]], lei sceglie il mare. Prende il comando di una delle bestie marine meccaniche del laboratorio e fa salire con sé [[doll|Doll]], diretta verso la nave dei giganti sulla costa nord-orientale. Durante la traversata le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa aveva un gigante come superiore, e Bluegrass se lo ricorda: [[jaguar-d-saul|Sauro]], uno forte.',
-          en: 'Behind their bubble shields the Pacifistas are firing on the fleet, and Bluegrass complains that there is no joy in fighting them: beating them is a loss, being beaten is an injustice. When the vice admirals are ordered to leave their posts and kill [[jewelry-bonney|Bonney]], she chooses the sea. She takes control of one of the Sea Beast Weapons and has [[doll|Doll]] climb on with her, heading for the giants’ ship on the northeast coast. On the way she asks whether Doll has ever fought a giant. More than twenty years ago, Doll answers, her superior was one, and Bluegrass remembers him: [[jaguar-d-saul|Saul]], who was strong.',
+          it: 'I Pacifista si sono rivoltati contro la flotta, e a Bluegrass non va giù di doverli combattere: sono forza militare della Marina. Mentre gli altri viceammiragli discutono su chi debba occuparsi di [[jewelry-bonney|Bonney]], lei prende il comando di una delle bestie marine meccaniche e ci sale con [[doll|Doll]], per affrontare i giganti dal mare. Durante la traversata le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa ha prestato servizio agli ordini di uno, [[jaguar-d-saul|Sauro]], e Bluegrass osserva che a quei tempi era davvero forte.',
+          en: 'The Pacifistas have turned on the fleet, and Bluegrass does not like having to fight them: they are part of the Marines’ own military power. While the other vice admirals discuss who should deal with [[jewelry-bonney|Bonney]], she takes control of one of the Sea Beast Weapons and rides it with [[doll|Doll]] to take on the giants from the sea. On the way she asks whether Doll has ever fought a giant. More than twenty years ago, Doll answers, she served under one, [[jaguar-d-saul|Saul]], and Bluegrass remarks on how strong he was in those days.',
         },
       },
     },
@@ -474,8 +474,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un buco nello scafo', en: 'A hole in the hull' },
         body: {
-          it: 'La nave dei giganti sta virando per lasciare la costa nord-orientale quando Bluegrass le arriva addosso con la sua bestia marina meccanica e spara, aprendole un buco nello scafo. Un marine grida il suo nome. Ma la nave imbarca i suoi, e [[jewelry-bonney|Bonney]] trasforma lei e [[doll|Doll]] in due bambine. Ridotta così, Bluegrass non può che ammirare un potere del genere. Bonney avverte i marine che, se non riescono a prenderla, saranno loro a passare dei guai, e le navi aprono il fuoco mentre i giganti prendono il largo.',
-          en: 'The giants’ ship is turning to leave the northeast coast when Bluegrass comes at it on her Sea Beast Weapon and fires, tearing a hole in its hull. A Marine shouts her name. But the ship takes its people aboard, and [[jewelry-bonney|Bonney]] turns Bluegrass and [[doll|Doll]] into two small children. Shrunk like that, Bluegrass can only marvel at the power. Bonney warns the Marines that they will be in trouble if they fail to catch her, and the ships open fire as the giants put out to sea.',
+          it: 'La nave dei giganti cerca di lasciare Egghead, travolgendo le navi della Marina che le sbarrano la strada. Bluegrass la affronta in groppa alla sua bestia marina meccanica e le apre un buco nello scafo. Poi [[monkey-d-luffy|Rufy]], [[dorry|Dori]] e [[brogy|Brogi]] raggiungono la nave, e [[jewelry-bonney|Bonney]] trasforma Bluegrass e [[doll|Doll]] in due bambine.',
+          en: 'The giants’ ship is trying to leave Egghead, ploughing through the Marine ships in its way. Bluegrass comes at it on her Sea Beast Weapon and tears a hole in its hull. Then [[monkey-d-luffy|Luffy]], [[dorry|Dorry]] and [[brogy|Brogy]] reach the ship, and [[jewelry-bonney|Bonney]] turns Bluegrass and [[doll|Doll]] into two small children.',
         },
       },
     },
@@ -486,8 +486,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il martello della lontra', en: 'Otter Hammer' },
         body: {
-          it: 'Il radar di [[sanji|Sanji]] lo porta da [[jewelry-bonney|Bonney]], ma Pomsky arriva prima: finalmente l’ha trovata, grida, e vuole che paghi per quello che ha fatto ai suoi uomini. Bonney lancia il suo N.D.E., e i soldati intorno a lui crollano, gemendo di aver visto l’aldilà. Pomsky resta lì a chiedere che cosa sia successo. Mentre [[bluegrass|Bluegrass]] mette la ragazza alle strette in groppa a un Pacifista, arriva Sanji, e Pomsky, per metà lontra, cala su tutti e due il suo Otter Hammer. Lo schivano e corrono verso il carro armato dove li aspetta [[vegapunk|Vegapunk]].',
-          en: '[[sanji|Sanji]]’s radar leads him to [[jewelry-bonney|Bonney]], but Pomsky gets there first: at last he has found her, he shouts, and he wants her to pay for what she did to his men. Bonney fires her N.D.E., and the soldiers around him drop, groaning that they have seen the other side. Pomsky is left asking them what is wrong. While [[bluegrass|Bluegrass]] corners the girl from the back of a Pacifista, Sanji arrives, and Pomsky, half otter now, brings his Otter Hammer down on the two of them. They dodge it and run for the tank where [[vegapunk|Vegapunk]] is waiting.',
+          it: '[[sanji|Sanji]] va a cercare [[jewelry-bonney|Bonney]], ma Pomsky la trova per primo. La ragazza usa il suo N.D.E., e i soldati intorno a lui crollano. Mentre [[bluegrass|Bluegrass]] le scaglia contro un Pacifista, Sanji la toglie di mezzo. Allora Pomsky, cala su tutti e due il suo Otter Hammer. Sanji e Bonney tornano al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
+          en: '[[sanji|Sanji]] goes looking for [[jewelry-bonney|Bonney]], but Pomsky finds her first. She uses her N.D.E., and the soldiers around him drop. While [[bluegrass|Bluegrass]] turns a Pacifista on the girl, Sanji gets her out of the way. Then Pomsky, brings his Otter Hammer down on the two of them. Sanji and Bonney get back to the tank where [[vegapunk|Vegapunk]] is waiting.',
         },
       },
     },
@@ -496,8 +496,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Dentro l’isola', en: 'Onto the island' },
         body: {
-          it: 'I Pacifista sparano sulla flotta, e i viceammiragli ricevono l’ordine di lasciare i loro posti e uccidere [[jewelry-bonney|Bonney]], che ha il comando delle macchine. [[tosa|Tosa]] annuncia di averla nel mirino e le va dietro. Poi la sua linea tace. Pomsky si chiede se sia stato battuto dalla reazione della preda o se abbia incontrato uno dei giganti sbarcati dall’altra parte dell’isola, e decide di andare a vedere: lui attraverserà l’isola, mentre [[bluegrass|Bluegrass]] prende la via del mare.',
-          en: 'The Pacifistas are firing on the fleet, and the vice admirals are ordered to leave their posts and kill [[jewelry-bonney|Bonney]], who has command of the machines. [[tosa|Tosa]] reports that he has her in sight and goes after her. Then his line goes dead. Pomsky wonders whether his prey struck back and beat him, or whether he ran into one of the giants who have landed on the far side of the island, and decides to find out: he will go through the island, while [[bluegrass|Bluegrass]] takes the sea.',
+          it: 'I Pacifista si sono rivoltati contro la flotta, e i viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], che ha il comando delle macchine. [[tosa|Tosa]] comunica che le sta dando la caccia, poi il contatto con lui si interrompe. Pomsky decide di scendere a terra e di occuparsi lui della ragazza.',
+          en: 'The Pacifistas have turned on the fleet, and the vice admirals are ordered to kill [[jewelry-bonney|Bonney]], who has command of the machines. [[tosa|Tosa]] reports that he is going after her, and then contact with him is lost. Pomsky decides to go ashore and deal with the girl himself.',
         },
       },
     },
@@ -505,10 +505,10 @@ export const eggheadChronicles = {
       episode: 1146,
       chapter: 1112,
       value: {
-        title: { it: 'Non chiamarlo arma', en: 'Not a weapon' },
+        title: { it: 'Battuto dalla preda', en: 'Beaten by his quarry' },
         body: {
-          it: 'Con [[guillotine|Guillotine]] e [[red-king|Red King]] aspetta davanti alla nave dei giganti per impedire a [[jewelry-bonney|Bonney]] di salire a bordo. [[franky|Franky]] mette a terra Red King, e Pomsky punta sulla ragazza: quelle armi, grida, non se le terrà. Bonney affida [[bartholomew-kuma|Kuma]] a un gigante e dice a Pomsky di non chiamare arma suo padre. Poi lo trasforma in un bambino piccolo e lo spedisce via con un calcio, gridando che suo padre è un eroe e ordinandogli di rimangiarsi quello che ha detto. Guillotine le chiede di smettere: la scena è troppo penosa.',
-          en: 'With [[guillotine|Guillotine]] and [[red-king|Red King]] he waits in front of the giants’ ship to stop [[jewelry-bonney|Bonney]] from boarding it. [[franky|Franky]] knocks Red King down, and Pomsky goes for the girl: she will not keep those weapons, he shouts. Bonney leaves [[bartholomew-kuma|Kuma]] to a giant and tells Pomsky not to call her father a weapon. Then she turns him into a small child and kicks him away, shouting that her father is a hero and telling him to take it back. Guillotine begs her to stop: the scene is too pathetic.',
+          it: '[[guillotine|Guillotine]], [[red-king|Red King]] e Pomsky intercettano [[jewelry-bonney|Bonney]] e i suoi prima che salgano sulla nave dei giganti. Pomsky punta sulla ragazza, ma questa volta la preda si rivela troppo forte per lui: [[franky|Franky]] e Bonney sconfiggono sia Pomsky sia Red King.',
+          en: '[[guillotine|Guillotine]], [[red-king|Red King]] and Pomsky cut off [[jewelry-bonney|Bonney]] and her group before they can board the giants’ ship. Pomsky goes after the girl, but this time his quarry proves too much for him: [[franky|Franky]] and Bonney defeat both Pomsky and Red King.',
         },
       },
     },
@@ -623,8 +623,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Avanti le navi da guerra', en: 'Warships forward' },
         body: {
-          it: 'I Pacifista si sono rivoltati contro la flotta della Marina, e i rapporti sui danni non smettono di arrivare: una trentina di navi piccole e medie sono già affondate, e il numero cresce. Dall’altoparlante Red King chiede il conto, poi dà l’ordine: le navi piccole e medie si ritirano, avanzano solo quelle da guerra, perché così non si va da nessuna parte. I suoi uomini rispondono, sissignore, viceammiraglio Red King, e le navi da guerra aprono il fuoco sui Pacifista. Qualcuno chiede perché debbano attaccare le loro stesse armi.',
-          en: 'The Pacifistas have turned on the Marine fleet, and the damage reports keep coming in: some thirty small and medium ships have already sunk, and the number is rising. Over the speakers Red King asks for the count, then gives the order: the small and medium vessels fall back, only the warships move forward, because this is getting them nowhere. His men answer, yes, Vice Admiral Red King, and the warships open fire on the Pacifistas. Someone asks why they have to attack their own weapons.',
+          it: 'I Pacifista si sono rivoltati contro la flotta della Marina e stanno facendo a pezzi le navi piccole e medie. Red King, uno dei viceammiragli che guidano l’attacco a Egghead, ordina alle navi da guerra di concentrare il fuoco sui Pacifista, anche se quelle macchine sono armi della Marina stessa.',
+          en: 'The Pacifistas have turned on the Marine fleet and are wrecking its small and medium ships. Red King, one of the vice admirals leading the attack on Egghead, orders the warships to turn their fire on the Pacifistas, although those machines are the Marines’ own weapons.',
         },
       },
     },
@@ -632,13 +632,10 @@ export const eggheadChronicles = {
       episode: 1146,
       chapter: 1112,
       value: {
-        title: {
-          it: 'Il destro di Franky',
-          en: 'Steam against a Strong Right',
-        },
+        title: { it: 'Sulla strada di Franky', en: 'In Franky’s way' },
         body: {
-          it: 'La nave dei giganti aspetta sulla costa nord-orientale, e Red King le sta davanti con [[guillotine|Guillotine]] e [[pomsky|Pomsky]] per impedire a [[jewelry-bonney|Bonney]] di salire a bordo. Quando arrivano i giganti che portano lei, [[franky|Franky]] e [[bartholomew-kuma|Kuma]], Franky dice ai viceammiragli di togliersi di mezzo, e Red King risponde che non li lascerà passare. I due colpiscono nello stesso momento: lo Steam Knuckle di Red King contro lo Strong Right di Franky. Red King non fa in tempo a finire il nome della sua tecnica che il pugno di Franky lo manda a terra.',
-          en: 'The giants’ ship is waiting on the northeast coast, and Red King stands in front of it with [[guillotine|Guillotine]] and [[pomsky|Pomsky]] to keep [[jewelry-bonney|Bonney]] from boarding. When the giants carrying her, [[franky|Franky]] and [[bartholomew-kuma|Kuma]] arrive, Franky tells the vice admirals to get out of the way, and Red King answers that he will not let them pass. The two punch at the same moment: Red King’s Steam Knuckle against Franky’s Strong Right. Red King has not finished calling the name of his technique when Franky’s fist knocks him down.',
+          it: 'Mentre il gruppo di [[jewelry-bonney|Bonney]] va verso la nave dei giganti, Red King lo intercetta con [[guillotine|Guillotine]] e [[pomsky|Pomsky]] per impedire alla ragazza di fuggire. I viceammiragli attaccano Bonney, [[franky|Franky]] e [[bartholomew-kuma|Kuma]], ma Franky e Bonney sconfiggono Red King e Pomsky.',
+          en: 'As [[jewelry-bonney|Bonney]]’s group makes for the giants’ ship, Red King cuts it off with [[guillotine|Guillotine]] and [[pomsky|Pomsky]] to stop the girl from escaping. The vice admirals attack Bonney, [[franky|Franky]] and [[bartholomew-kuma|Kuma]], but Franky and Bonney defeat Red King and Pomsky.',
         },
       },
     },
@@ -649,8 +646,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Annullare il Buster Call', en: 'Calling it off' },
         body: {
-          it: 'Protetti dai loro scudi a bolla, i Pacifista continuano ad affondare la flotta, i giganti sono sbarcati dall’altra parte dell’isola e gli imprevisti si susseguono. Hound chiede se il Buster Call si possa annullare, anche se sarebbe la prima volta. [[guillotine|Guillotine]] non ne vuole sapere: è stato [[vegapunk|Vegapunk]] a dare a un pirata il potere sui Pacifista, il che fa di lui un traditore del Governo e un criminale, e annullare non è possibile. Per rimettere in piedi la battaglia bisogna riprendersi le macchine, e a ogni viceammiraglio arriva l’ordine: lasciare il proprio posto e uccidere [[jewelry-bonney|Bonney]].',
-          en: 'Behind their bubble shields the Pacifistas keep sinking the fleet, the giants have landed on the far side of the island, and one unexpected event follows another. Hound asks whether the Buster Call could be called off, although that would be unprecedented. [[guillotine|Guillotine]] will not have it: it was [[vegapunk|Vegapunk]] who gave a pirate power over the Pacifistas, which makes him a complete traitor to the Government and a major offender, and calling it off is not an option. To turn things around they have to take the machines back, and the order goes out to every vice admiral: leave your post and kill [[jewelry-bonney|Bonney]].',
+          it: 'Con i Pacifista rivoltati contro la flotta, Hound chiede se non si possa ancora annullare il Buster Call. [[guillotine|Guillotine]] non ne vuole sapere: è stato lo stesso [[vegapunk|Vegapunk]] a lasciare che una pirata prendesse il controllo di quelle macchine. Poco dopo ai viceammiragli viene ordinato di puntare su [[jewelry-bonney|Bonney]], per riportare i Pacifista agli ordini della Marina.',
+          en: 'With the Pacifistas turned against the fleet, Hound asks whether the Buster Call could still be called off. [[guillotine|Guillotine]] will not hear of it: [[vegapunk|Vegapunk]] himself let a pirate take control of those machines. Soon the vice admirals are ordered to go after [[jewelry-bonney|Bonney]], so that the Pacifistas answer to the Marines again.',
         },
       },
     },
@@ -658,10 +655,13 @@ export const eggheadChronicles = {
       episode: 1152,
       chapter: 1120,
       value: {
-        title: { it: 'Nessuna informazione', en: 'No information' },
+        title: {
+          it: 'Il gigante di ferro si schiera',
+          en: 'The giant takes a side',
+        },
         body: {
-          it: 'La nave dei giganti si sta allontanando dalla costa nord-orientale quando sopra Egghead si alzano quattro sagome enormi: un cinghiale, un serpente, un uccello e un robot. Un marine si volta verso Hound e gli chiede che cosa stia succedendo. Hound non ha una risposta: non lo sa, dice, e non ha nessuna informazione. Il robot è [[emet|Emet]], il gigante di ferro, e parla. Si mette tra [[monkey-d-luffy|Rufy]] e gli Astri di Saggezza che lo inseguono, e dice di essere felice di poter combattere di nuovo per lui.',
-          en: 'The giants’ ship is pulling away from the northeast coast when four enormous shapes rise over Egghead: a boar, a snake, a bird and a robot. A Marine turns to Hound and asks what is going on. Hound has no answer: he does not know, he says, and he has no information. The robot is [[emet|Emet]], the iron giant, and it speaks. It steps between [[monkey-d-luffy|Luffy]] and the Elders who are chasing him, and says it is happy to fight for him again.',
+          it: 'Hound è tra i marine che cercano di impedire ai giganti di lasciare Egghead, e ha ordinato di prendere di mira la loro nave. Poi vedono il gigante di ferro, [[emet|Emet]], difendere [[monkey-d-luffy|Rufy]] da [[topman-warcury|Warcury]] e [[shepherd-ju-peter|Ju Peter]]. Sotto i loro occhi, il robot si è schierato con il pirata.',
+          en: 'Hound is among the Marines trying to keep the giants from leaving Egghead, and has ordered them to take aim at their ship. Then they see the iron giant, [[emet|Emet]], defend [[monkey-d-luffy|Luffy]] against [[topman-warcury|Warcury]] and [[shepherd-ju-peter|Ju Peter]]. Before their eyes, the robot has taken the pirate’s side.',
         },
       },
     },
@@ -669,10 +669,13 @@ export const eggheadChronicles = {
       episode: 1155,
       chapter: 1125,
       value: {
-        title: { it: 'Duecento anni fermo', en: 'Two hundred years still' },
+        title: {
+          it: 'Risparmiato duecento anni fa',
+          en: 'Spared two hundred years ago',
+        },
         body: {
-          it: 'I pirati sono scappati, e i nove viceammiragli si scusano con [[jaygarcia-saturn|Saturn]]: hanno guidato il Buster Call e hanno comunque lasciato fuggire la ciurma di Cappello di Paglia e [[jewelry-bonney|Bonney]]. Saturn non permette loro di inseguirli fino a Erbaf. Il vero errore, dice, è stata la trasmissione di [[vegapunk|Vegapunk]], ed è un’ironia che a salvare i pirati sia stato il gigante di ferro, [[emet|Emet]]: duecento anni fa l’ordine era di smantellarlo, ma lui disse di studiarlo, e da allora non si era più mosso, fino a muoversi per proteggere [[monkey-d-luffy|Rufy]]. Poco dopo il corpo di Saturn avvizzisce davanti ai viceammiragli, e di lui restano solo le ossa.',
-          en: 'The pirates have got away, and the nine vice admirals apologise to [[jaygarcia-saturn|Saturn]]: they led the Buster Call and still let the Straw Hats and [[jewelry-bonney|Bonney]] escape. Saturn will not let them follow to Elbaph. The real blunder, he says, was [[vegapunk|Vegapunk]]’s broadcast, and it is ironic that the iron giant, [[emet|Emet]], helped the pirates escape: two hundred years ago the order was to scrap it, but he told them to study it instead, and it never moved again until it moved to protect [[monkey-d-luffy|Luffy]]. Soon after, Saturn’s body withers in front of the vice admirals, and nothing is left of him but bones.',
+          it: 'I pirati sono scappati, e [[jaygarcia-saturn|Saturn]] non permette ai viceammiragli di inseguirli fino a Erbaf. Ripensa al gigante di ferro, [[emet|Emet]], che ha aiutato la loro fuga: duecento anni fa era stato proprio Saturn a risparmiarlo. Poco dopo il suo corpo avvizzisce davanti ai viceammiragli, e di Saturn restano solo le ossa.',
+          en: 'The pirates have got away, and [[jaygarcia-saturn|Saturn]] will not let the vice admirals follow them to Elbaph. He dwells on the iron giant, [[emet|Emet]], which helped them escape: two hundred years ago it was Saturn himself who had it spared. Soon his body withers in front of the vice admirals, and nothing is left of him but bones.',
         },
       },
     },
@@ -681,10 +684,10 @@ export const eggheadChronicles = {
     {
       episode: 1142,
       value: {
-        title: { it: 'Un traditore', en: 'A complete traitor' },
+        title: { it: 'Il comando a una pirata', en: 'A pirate in command' },
         body: {
-          it: 'Protetti dai loro scudi a bolla, i Pacifista affondano una nave della Marina dopo l’altra, e [[hound|Hound]] si chiede se il Buster Call si possa annullare. Guillotine non vuole sentirne parlare. È stato [[vegapunk|Vegapunk]], dice, a dare a un pirata il potere sui Pacifista, e questo fa di lui un traditore del Governo e un criminale: annullare l’operazione non è possibile. Per rimettere in piedi la battaglia bisogna prima riportare i Pacifista sotto il loro comando. L’ordine che segue chiede a ogni viceammiraglio di lasciare il proprio posto e uccidere la pirata che ha quel potere, [[jewelry-bonney|Bonney]].',
-          en: 'Behind their bubble shields the Pacifistas are sinking one Marine ship after another, and [[hound|Hound]] wonders whether the Buster Call could be called off. Guillotine will not hear of it. It was [[vegapunk|Vegapunk]], he says, who gave a pirate power over the Pacifistas, which makes him a complete traitor to the Government and a major offender, and calling the operation off is not an option. To turn the battle around they must first bring the Pacifistas back under their own command. The order that follows tells every vice admiral to leave his post and kill the pirate who holds that power, [[jewelry-bonney|Bonney]].',
+          it: '[[hound|Hound]] chiede se il Buster Call si possa ancora annullare, ora che i Pacifista si sono rivoltati contro la flotta. Guillotine risponde di no: è stato lo stesso [[vegapunk|Vegapunk]] a lasciare che una pirata prendesse il controllo delle macchine. Ai viceammiragli viene quindi ordinato di dare la caccia a quella pirata, [[jewelry-bonney|Bonney]], per riprendersele.',
+          en: '[[hound|Hound]] asks whether the Buster Call can still be called off, now that the Pacifistas have turned on the fleet. Guillotine says it cannot: [[vegapunk|Vegapunk]] himself let a pirate take control of the machines. So the vice admirals are ordered after that pirate, [[jewelry-bonney|Bonney]], to win them back.',
         },
       },
     },
@@ -692,10 +695,10 @@ export const eggheadChronicles = {
       episode: 1146,
       chapter: 1112,
       value: {
-        title: { it: 'Una scena penosa', en: 'Too pathetic to watch' },
+        title: { it: 'Strada sbarrata', en: 'The way is blocked' },
         body: {
-          it: 'I giganti portano [[franky|Franky]], [[jewelry-bonney|Bonney]] e [[bartholomew-kuma|Kuma]] verso la loro nave sulla costa nord-orientale, e davanti alla nave c’è Guillotine con [[red-king|Red King]] e [[pomsky|Pomsky]]: Bonney non deve salire a bordo. Franky mette a terra Red King. Pomsky dice a Bonney che quelle armi non se le terrà, e lei gli risponde di non chiamare arma suo padre. Trasforma Pomsky in un bambino piccolo e lo spedisce via con un calcio, gridando che suo padre è un eroe. Guillotine non riesce a guardare: la scena è troppo penosa, grida, e le chiede di smettere.',
-          en: 'The giants are carrying [[franky|Franky]], [[jewelry-bonney|Bonney]] and [[bartholomew-kuma|Kuma]] to their ship on the northeast coast, and Guillotine stands in front of it with [[red-king|Red King]] and [[pomsky|Pomsky]]: Bonney is not to board. Franky knocks Red King down. Pomsky tells Bonney she will not keep those weapons, and she tells him not to call her father a weapon. She turns Pomsky into a small child and kicks him away, shouting that her father is a hero. Guillotine cannot bear to watch: the scene is too pathetic, he cries, and he asks her to stop.',
+          it: '[[franky|Franky]], [[jewelry-bonney|Bonney]] e [[bartholomew-kuma|Kuma]] stanno andando verso la nave dei giganti quando Guillotine sbarra loro la strada con [[red-king|Red King]] e [[pomsky|Pomsky]]. I viceammiragli attaccano il gruppo per impedirgli di lasciare Egghead, ma Franky e Bonney sconfiggono Red King e Pomsky.',
+          en: '[[franky|Franky]], [[jewelry-bonney|Bonney]] and [[bartholomew-kuma|Kuma]] are making for the giants’ ship when Guillotine blocks their way with [[red-king|Red King]] and [[pomsky|Pomsky]]. The vice admirals attack the group to stop it from leaving Egghead, but Franky and Bonney defeat Red King and Pomsky.',
         },
       },
     },
@@ -706,8 +709,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il morso di Tosa', en: 'Tosa Bite' },
         body: {
-          it: 'I viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], e Tosa è il primo a rispondere: qui Tosa, bersaglio individuato, si avvicina ed esegue. Lei fugge verso la costa nord-orientale con [[franky|Franky]] e [[atlas|Atlas]], e anche quando Franky spinge al massimo le sue scarpe a razzo, Tosa li raggiunge. Le sue unghie, dice, sono dieci Shigan che tranciano anche una corazza. Si lancia su di loro con il suo Tosa Bite, e un colpo di [[brogy|Brogi]], appena arrivato con [[dorry|Dori]], lo pianta nel terreno. Sulle navi, gli altri si accorgono che la linea di Tosa è muta.',
-          en: 'The vice admirals are ordered to kill [[jewelry-bonney|Bonney]], and Tosa is the first to answer: this is Tosa, target confirmed, he will close in and carry out the order. She is fleeing towards the northeast coast with [[franky|Franky]] and [[atlas|Atlas]], and even when Franky pushes his rocket shoes to full power, Tosa catches up. His claws, he says, are ten Finger Pistols that will shred armour. He springs at them with his Tosa Bite, and a blow from [[brogy|Brogy]], just arrived with [[dorry|Dorry]], drives him into the ground. On the ships, the others notice that Tosa’s line has gone dead.',
+          it: 'I viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], e Tosa si mette sulle sue tracce. La raggiunge mentre fugge con i suoi, e la attacca con il suo Tosa Bite. Prima che possa finirla, i giganti [[dorry|Dori]] e [[brogy|Brogi]] compaiono e lo schiacciano a terra.',
+          en: 'The vice admirals are ordered to kill [[jewelry-bonney|Bonney]], and Tosa sets off after her. He catches up with her as she flees with her group, and attacks with his Tosa Bite. Before he can finish her, the giants [[dorry|Dorry]] and [[brogy|Brogy]] appear and stamp him into the ground.',
         },
       },
     },
@@ -717,8 +720,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Di nuovo tra i nove', en: 'Back among the nine' },
         body: {
-          it: 'I pirati sono scappati, e Tosa è di nuovo in piedi tra i viceammiragli che si presentano a [[jaygarcia-saturn|Saturn]]. Si scusano insieme: in nove hanno guidato il Buster Call e hanno comunque lasciato fuggire la ciurma di Cappello di Paglia e [[jewelry-bonney|Bonney]], e ora vogliono inseguirli fino a Erbaf. Saturn dice di no: il vero errore è stata la trasmissione di [[vegapunk|Vegapunk]]. Quando il viceammiraglio Doberman gli chiede se Vegapunk abbia detto la verità, Saturn lo ferisce. Poi il corpo di Saturn comincia ad avvizzire, e prima che qualcuno possa aiutarlo scoppia, lasciando soltanto le ossa.',
-          en: 'The pirates have escaped, and Tosa is back on his feet among the vice admirals who come before [[jaygarcia-saturn|Saturn]]. They apologise together: the nine of them led the Buster Call and still let the Straw Hats and [[jewelry-bonney|Bonney]] get away, and now they want to follow them to Elbaph. Saturn says no: the real blunder was [[vegapunk|Vegapunk]]’s broadcast. When Vice Admiral Doberman asks him whether Vegapunk told the truth, Saturn wounds him. Then Saturn’s own body begins to wither, and before anyone can help him it bursts, leaving only bones.',
+          it: 'I pirati sono scappati da Egghead, e Tosa, che i giganti avevano messo fuori combattimento, è di nuovo tra i viceammiragli che si ritrovano con [[jaygarcia-saturn|Saturn]]. Saturn non permette ai marine di inseguire i pirati fino a Erbaf. Poco dopo il suo corpo avvizzisce, e di lui resta solo uno scheletro.',
+          en: 'The pirates have got away from Egghead, and Tosa, whom the giants had put out of the fight, is back among the vice admirals who gather with [[jaygarcia-saturn|Saturn]]. Saturn will not let the Marines follow the pirates to Elbaph. Soon his body withers, and nothing is left of him but a skeleton.',
         },
       },
     },
@@ -729,8 +732,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'La linea di Tosa', en: 'Tosa’s line' },
         body: {
-          it: 'I Pacifista si sono rivoltati contro la flotta, e Urban riferisce che dall’altra parte dell’isola sono sbarcati anche i giganti: un imprevisto dopo l’altro. I viceammiragli vengono mandati a uccidere [[jewelry-bonney|Bonney]], e [[tosa|Tosa]] annuncia di averla nel mirino. Poi più niente. È Urban il primo a dirlo: la linea di Tosa è muta. [[pomsky|Pomsky]] si chiede se sia stato battuto o se abbia incontrato un gigante, e si avvia verso l’interno dell’isola, mentre [[bluegrass|Bluegrass]] sceglie il mare.',
-          en: 'The Pacifistas have turned on the fleet, and Urban reports that giants have landed on the far side of the island too: one unexpected event after another. The vice admirals are sent to kill [[jewelry-bonney|Bonney]], and [[tosa|Tosa]] reports that he has her in sight. Then nothing. Urban is the first to say it: Tosa’s line has gone dead. [[pomsky|Pomsky]] wonders whether he was beaten or ran into a giant and sets off into the island, while [[bluegrass|Bluegrass]] chooses the sea.',
+          it: 'I Pacifista si sono rivoltati contro la flotta, e i viceammiragli vengono mandati a uccidere [[jewelry-bonney|Bonney]] per riprendersi le macchine. [[tosa|Tosa]] comunica che le sta dando la caccia. Poi Urban si accorge che il contatto con lui è saltato: Tosa si è imbattuto in [[brogy|Brogi]], che lo ha schiacciato a terra.',
+          en: 'The Pacifistas have turned on the fleet, and the vice admirals are sent to kill [[jewelry-bonney|Bonney]] and win the machines back. [[tosa|Tosa]] reports that he is going after her. Then Urban notices that contact with him has been lost: Tosa has run into [[brogy|Brogy]], who has slammed him into the ground.',
         },
       },
     },

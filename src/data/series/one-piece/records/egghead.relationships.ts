@@ -1087,8 +1087,8 @@ const links = {
     character: 'doll',
     type: { en: 'Partner in battle', it: 'Compagna di battaglia' },
     summary: {
-      en: 'Bluegrass carries Doll on a Sea Beast Weapon towards the giants’ ship.',
-      it: 'Bluegrass trasporta Doll su una bestia marina meccanica verso la nave dei giganti.',
+      en: 'Bluegrass carries Doll on a Sea Beast Weapon to take on the giants.',
+      it: 'Bluegrass trasporta Doll su una bestia marina meccanica per affrontare i giganti.',
     },
   },
   'bluegrassBonneyChild': {
@@ -1114,8 +1114,8 @@ const links = {
     character: 'jewelry-bonney',
     type: { en: 'Opponent who defeats him', it: 'Avversaria che lo sconfigge' },
     summary: {
-      en: 'Bonney turns Pomsky into a child and kicks him away after he calls her father a weapon.',
-      it: 'Bonney trasforma Pomsky in un bambino e lo allontana con un calcio dopo che ha chiamato suo padre un’arma.',
+      en: 'Bonney turns Pomsky into a child and kicks him away when he goes after her.',
+      it: 'Bonney trasforma Pomsky in un bambino e lo spedisce via con un calcio quando lui la attacca.',
     },
   },
   'redKingBonney': {
@@ -1136,10 +1136,10 @@ const links = {
   },
   'guillotineVp': {
     character: 'vegapunk',
-    type: { en: 'Scientist he condemns', it: 'Scienziato che condanna' },
+    type: { en: 'Scientist he blames', it: 'Scienziato che incolpa' },
     summary: {
-      en: 'Guillotine calls Vegapunk a traitor for giving a pirate command over the Pacifista.',
-      it: 'Guillotine definisce Vegapunk un traditore per aver dato a una pirata il comando dei Pacifista.',
+      en: 'Guillotine says it was Vegapunk who let a pirate take control of the Pacifistas.',
+      it: 'Guillotine dice che è stato Vegapunk a lasciare a una pirata il controllo dei Pacifista.',
     },
   },
   'guillotineBonney': {
@@ -1181,8 +1181,8 @@ const links = {
       it: 'Collega con cui perde i contatti',
     },
     summary: {
-      en: 'Urban reports that Tosa’s line has gone silent during the pursuit of Bonney.',
-      it: 'Urban riferisce che la linea di Tosa è muta durante l’inseguimento di Bonney.',
+      en: 'Urban notices that contact with Tosa has been lost during the pursuit of Bonney.',
+      it: 'Urban si accorge che il contatto con Tosa è saltato durante l’inseguimento di Bonney.',
     },
   },
   'joyEmet': {
