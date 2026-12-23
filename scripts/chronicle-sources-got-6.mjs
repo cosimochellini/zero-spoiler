@@ -935,7 +935,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '52:323': {
       source: EPISODE_52,
-      note: 'Show: the North synopsis (GOT602): the guilt, the choice to go home rather than join the Watch, Brienne and Pod as better guardians, the tearful offer to go all the way to Castle Black, the horse, the embrace. The episode page lists A Ghost in Winterfell (318) for Theon’s certainty that Jon would kill him, and Theon I, Chapter 51 (323), for Theon telling Ramsay’s bride that she will be taken to Jon; the later one orders it (the page’s other Theon I listing, for the parting itself, is the sample chapter of The Winds of Winter). Theon’s show role “On his way home” stays at 52 / 344 (owner check).',
+      note: 'Show: the North synopsis (GOT602): the guilt, the choice to go home rather than join the Watch, Brienne and Pod as better guardians, the tearful offer to go all the way to Castle Black, the horse, the embrace. The episode page lists A Ghost in Winterfell (318) for Theon’s certainty that Jon would kill him, and Theon I, Chapter 51 (323), for Theon telling Ramsay’s bride that she will be taken to Jon; the later one orders it (the page’s other Theon I listing, for the parting itself, is the sample chapter of The Winds of Winter). Theon’s show role “On his way home” moves to the same pair, 52 / 323.',
     },
     '53:284': {
       source: NORTH6_284,
@@ -1169,7 +1169,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '57:318': {
       source: NORTH6_318,
-      note: 'Books: A Ghost in Winterfell (site 318), cached synopsis: Hosteen and Aenys blaming Wyman for their three kin, the near duel calmed by Barbrey and Roger Ryswell, Theon questioned by Roose and cleared by his weakness as Barbrey and Roger remark. Barbrey’s record opens at episode 55, after the listing episodes (51, 52), so the step rule 51 + ⌊10 × (318 − 272) ÷ 73⌋ = 57 orders it. Wyman’s record opens at episode 60, so he is named without a link. No season-6 episode at which every record the story links is open lists A Ghost in Winterfell, so the step rule 51 + ⌊10 × (318 − 272) ÷ 73⌋ = 57 orders it.',
+      note: 'Books: A Ghost in Winterfell (site 318), cached synopsis: Hosteen and Aenys blaming Wyman for their three kin, the near duel calmed by Barbrey and Roger Ryswell, Theon questioned by Roose and cleared by his weakness as Barbrey and Roger remark. Wyman’s record opens at episode 60, so he is named without a link. No season-6 episode at which every record the story links is open lists A Ghost in Winterfell, so the step rule 51 + ⌊10 × (318 − 272) ÷ 73⌋ = 57 orders it.',
     },
   },
   'arnolf-karstark': {
@@ -1275,7 +1275,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '55:307': {
       source: EPISODE_55,
-      note: 'Show: the Wall synopsis (GOT605): Mole’s Town with Sansa and the threat, the war council and who attends, Brynden at Riverrun, Brienne and Podrick sent for his help. The episode page lists Jon VII (307) for the council, which orders it. Brienne’s show role “sent to Riverrun” stays at 55 / 344 (owner check).',
+      note: 'Show: the Wall synopsis (GOT605): Mole’s Town with Sansa and the threat, the war council and who attends, Brynden at Riverrun, Brienne and Podrick sent for his help. The episode page lists Jon VII (307) for the council, which orders it. Brienne’s show role “sent to Riverrun” moves to the same pair, 55 / 307.',
     },
   },
   'podrick-payne': {

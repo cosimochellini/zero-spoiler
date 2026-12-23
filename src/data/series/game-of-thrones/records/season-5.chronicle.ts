@@ -461,7 +461,7 @@ export const season5Chronicles = {
     ),
     inBooks(
       [55, 304],
-      { it: 'Una moglie feconda', en: 'A fertile feel' },
+      { it: 'Una moglie feconda', en: 'A fertile wife' },
       {
         it: 'Walda è venuta a nord con il marito [[roose-bolton|Roose]], e ha conosciuto il figliastro [[ramsay-snow|Ramsay]] e [[theon-greyjoy|Theon]] dopo la caduta di Moat Cailin. Durante la cavalcata verso Barrow Hall, Roose confida a Theon di essersi stranamente affezionato alla sua giovane moglie grassoccia, e che lei potrebbe dargli molti figli. Si aspetta che Ramsay li uccida tutti, e pensa che sia meglio così, perché non vivrà abbastanza da vederli crescere e i lord bambini sono la rovina di ogni casata. Walda, aggiunge, soffrirà nel vederli morire.',
         en: 'Walda has travelled north with her husband [[roose-bolton|Roose]], and has met her stepson [[ramsay-snow|Ramsay]] and [[theon-greyjoy|Theon]] after the fall of Moat Cailin. On the ride to Barrow Hall, Roose tells Theon that he has grown oddly fond of his plump young wife, and that she may give him many sons. He expects Ramsay to kill them all, and thinks that is for the best, since he will not live to see new sons grown and boy lords are the bane of any house. Walda, he adds, will grieve to see them die.',
