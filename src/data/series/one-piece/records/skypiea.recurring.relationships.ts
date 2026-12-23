@@ -923,7 +923,7 @@ const retained = {
     type: { en: 'Defender of the island', it: 'Difensore dell’isola' },
     summary: {
       en: 'Marco learns that Weevil defended Whitebeard’s home island from the Marines before being captured.',
-      it: 'Marco scopre che Weevil ha difeso l’isola natale di Barbabianca dalla Marina prima di essere catturato.',
+      it: 'Marco scopre che Weeble ha difeso l’isola natale di Barbabianca dalla Marina prima di essere catturato.',
     },
   },
   marcoBakkin: {
@@ -931,7 +931,7 @@ const retained = {
     type: { en: 'Mother asking for help', it: 'Madre che chiede aiuto' },
     summary: {
       en: 'Bakkin asks Marco to rescue Weevil after his capture.',
-      it: 'Bakkin chiede a Marco di salvare Weevil dopo la sua cattura.',
+      it: 'Miss Bakkin chiede a Marco di salvare Weeble dopo la sua cattura.',
     },
   },
 } satisfies Record<string, Relationship>

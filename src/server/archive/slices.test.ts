@@ -401,9 +401,9 @@ describe('the slice of the archive a page is given', () => {
   })
 
   it('leaves the cast off when no lead is named and none is met yet', () => {
-    // Zou's first stories name none of its leads, and none of them is met
-    // before episode 753, so the fallback finds nobody.
-    const home = homePage(ep(752), 'en')
+    // Zou's first story, at episode 751, names none of its leads, and none of
+    // them is met before episode 753, so the fallback finds nobody.
+    const home = homePage(ep(751), 'en')
 
     expect(home.saga.id).toBe('zou-arc')
     expect(home.stories.length).toBeGreaterThan(0)

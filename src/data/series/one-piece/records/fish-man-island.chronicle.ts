@@ -123,11 +123,12 @@ export const fishManIslandChronicles = {
     },
     {
       episode: 876,
+      chapter: 901,
       value: {
         title: { it: 'Nella bocca del gigante', en: 'In the giant’s mouth' },
         body: {
-          it: 'Mentre le flotte di Whole Cake Island stringono il cerchio, il mare si gonfia e Wadatsumi spunta in mezzo alle navi, urlando che nessuno deve dare fastidio al suo capo [[jinbe|Jinbe]]. Chiude la bocca su [[monkey-d-luffy|Rufy]] e la sua ciurma e se li porta via sott’acqua, finché [[charlotte-oven|Oven]] non arroventa il mare intorno a lui e lui grida che scotta. Ustionato, chiede scusa a Rufy per quello che ha fatto sull’Isola degli Uomini-Pesce, e dice di essere grato a Jinbe per averlo preso con sé. I Pirati del Sole, [[aladine|Aladin]] compreso, hanno deciso insieme di sbarrare la strada agli inseguitori perché Jinbe possa ripartire, e Wadatsumi ha deciso con loro.',
-          en: 'With the fleets of Whole Cake Island closing in, the sea swells and Wadatsumi bursts up among the ships, roaring that nobody troubles his boss [[jinbe|Jinbe]]. He closes his mouth over [[monkey-d-luffy|Luffy]] and his crew and swims off with them underwater, until [[charlotte-oven|Oven]] heats the sea around him and he howls that it burns. Scalded, he tells Luffy he is sorry for what he did on Fish-Man Island, and that he is grateful to Jinbe for taking him in. The Sun Pirates, [[aladine|Aladine]] among them, decided together to hold off the pursuit so that Jinbe could sail on, and Wadatsumi decided with them.',
+          it: 'Wadatsumi trascina sott’acqua la Thousand Sunny, mette al suo posto la nave dei Pirati del Sole e nuota via con [[monkey-d-luffy|Rufy]] e la sua ciurma in bocca. I Pirati di [[charlotte-linlin|Big Mom]] se ne accorgono, e [[charlotte-oven|Oven]] manda il suo calore attraverso l’acqua. Wadatsumi non resiste e sputa la nave. Sofferente, chiede scusa ai Cappello di paglia per quello che ha fatto sull’Isola degli Uomini-Pesce, e dice di essere grato a [[jinbe|Jinbe]] per averlo preso con sé. I Pirati del Sole, [[aladine|Aladin]] compreso, hanno deciso di sbarrare la strada agli inseguitori perché Jinbe possa ripartire, anche a costo della vita, e Wadatsumi è con loro.',
+          en: 'Wadatsumi pulls the Thousand Sunny underwater, puts the Sun Pirates’ ship in its place, and swims off with [[monkey-d-luffy|Luffy]] and his crew in his mouth. The [[charlotte-linlin|Big Mom]] Pirates find out, and [[charlotte-oven|Oven]] sends his heat through the water. Wadatsumi cannot bear it and spits the ship out. In pain, he tells the Straw Hats he is sorry for what he did on Fish-Man Island, and that he is grateful to [[jinbe|Jinbe]] for taking him in. The Sun Pirates, [[aladine|Aladine]] among them, have made up their minds to hold off the pursuit so that Jinbe can sail on, even at the cost of their lives, and Wadatsumi is with them.',
         },
       },
     },
@@ -302,31 +303,34 @@ export const fishManIslandChronicles = {
     },
     {
       episode: 811,
+      chapter: 846,
       value: {
-        title: { it: 'Finalmente a terra', en: 'Down at last' },
+        title: { it: 'Tra le file dell’esercito', en: 'In the army’s ranks' },
         body: {
-          it: 'Bobbin è fra gli ufficiali dell’esercito che si chiude intorno a [[monkey-d-luffy|Rufy]], e [[vinsmoke-yonji|Yonji]] lo riconosce subito: Bobbin il Taccagno. Dondolando la testa da una parte all’altra, fa addormentare Rufy in piena battaglia, e solo una raffica di [[nami|Nami]] ferma la sua spada. Quando Rufy crolla davvero, Bobbin è soddisfatto: finalmente. Poi si scopre che Nami porta con sé una vivre card di Mama con sopra il nome di [[lola|Laura]], e lui resta di sasso: l’hanno uccisa, quella ragazza scappata di casa? Nami giura che Laura è sua amica. [[charlotte-mont-dor|Mont d’Or]] ricorda a tutti che gli ordini sono di prenderli vivi.',
-          en: 'Bobbin is among the officers of the army closing in on [[monkey-d-luffy|Luffy]], and [[vinsmoke-yonji|Yonji]] knows him at once: Bobbin the Sweeper. Swaying his head from side to side, he puts Luffy to sleep in the middle of the fight, and only a gust from [[nami|Nami]] stops his sword. When Luffy finally drops for good, Bobbin is satisfied: at last. Then Nami turns out to be carrying one of Mama’s vivre cards with the name [[lola|Lola]] on it, and he is stunned: has that runaway girl been killed? Nami swears Lola is her friend. [[charlotte-mont-dor|Mont-d’Or]] reminds everyone that the orders are to take them alive.',
+          it: 'Bobbin marcia nell’esercito che si chiude intorno a [[monkey-d-luffy|Rufy]] e [[nami|Nami]], e partecipa all’assalto contro Rufy. I due vengono sopraffatti: Nami è legata, e Rufy, colpito da ogni parte, finisce a terra. Poi addosso a Nami spunta una vivre card con il nome di [[lola|Laura]], e i pirati temono che i due l’abbiano uccisa. L’esercito porta via i prigionieri.',
+          en: 'Bobbin marches in the army that closes in on [[monkey-d-luffy|Luffy]] and [[nami|Nami]], and joins the attack on Luffy. The two are overwhelmed: Nami is bound, and Luffy, battered from all sides, goes down. Then a vivre card with [[lola|Lola]]’s name turns up on Nami, and the pirates fear the two have killed her. The army takes its prisoners away.',
         },
       },
     },
     {
       episode: 823,
+      chapter: 855,
       value: {
         title: { it: 'Un calcio di Sanji', en: 'One kick from Sanji' },
         body: {
-          it: 'A notte fonda, in una cucina del castello, Bobbin sorprende [[sanji|Sanji]] mentre prepara il pranzo per [[monkey-d-luffy|Rufy]], che ha giurato di aspettarlo, e allunga le mani su un pezzo di carne. Sanji gli dice di mollarla: quella carne non è sua. Un calcio solo manda Bobbin dentro il muro, e Sanji sparisce. Quando i soldati accorrono e chiedono che cosa sia successo davanti a quel buco, Bobbin risponde che non è niente, li fa addormentare dondolando la testa e promette che se ne occuperà con le sue mani.',
-          en: 'Late at night, in a kitchen of the castle, Bobbin catches [[sanji|Sanji]] packing a lunch for [[monkey-d-luffy|Luffy]], who has sworn to wait for him, and helps himself to a piece of the meat. Sanji tells him to let go: that meat is not his. One kick sends Bobbin into the wall, and Sanji slips away. When the soldiers come running and ask what happened in front of the hole, Bobbin says it is nothing, sways his head until they fall asleep, and promises to deal with it with his own hands.',
+          it: 'In un corridoio del castello Bobbin si imbatte in [[sanji|Sanji]] e si serve un pezzo di carne dal suo cestino del pranzo. Quella carne è per [[monkey-d-luffy|Rufy]]: con un calcio Sanji scaraventa Bobbin nel muro, poi corre via. Quando accorrono altri pirati di [[charlotte-linlin|Big Mom]], Bobbin dondola la testa finché non si addormentano e parte per sistemare Sanji con le sue mani.',
+          en: 'Bobbin comes upon [[sanji|Sanji]] in a hallway of the castle and helps himself to a piece of meat from his lunch basket. That meat is meant for [[monkey-d-luffy|Luffy]]: one kick from Sanji sends Bobbin into the wall, and Sanji runs off. When more of [[charlotte-linlin|Big Mom]]’s pirates come running, Bobbin sways his head until they fall asleep, and sets out to deal with Sanji himself.',
         },
       },
     },
     {
-      episode: 827,
+      episode: 824,
+      chapter: 856,
       value: {
-        title: { it: 'Tolto di mezzo', en: 'Taken out of the way' },
+        title: { it: 'Uno sparo dall’ombra', en: 'A shot from the shadows' },
         body: {
-          it: 'Bobbin passa la notte a cercare [[sanji|Sanji]] per la città, giurando che sarà lui a farlo fuori. In una strada buia si ferma senza fiato, vede qualcuno e crolla a terra. Più tardi [[capone-bege|Capone Bege]] chiede al suo uomo [[vito|Vito]] se è stato lui a far sparire Bobbin, e Vito risponde di sì: stava inseguendo Gamba Nera. Chi doveva sistemare Sanji è stato sistemato prima di arrivarci.',
-          en: 'Bobbin spends the night hunting [[sanji|Sanji]] through the city, swearing he will be the one to finish him. In a dark street he stops out of breath, sees someone and collapses. Later [[capone-bege|Capone Bege]] asks his man [[vito|Vito]] whether he made Bobbin disappear, and Vito says yes: he was chasing Black Leg. The man sent to deal with Sanji has been dealt with before he got there.',
+          it: 'Bobbin è in giro per Sweet City, ancora sulle tracce di [[sanji|Sanji]] e deciso a sistemarlo di persona. Dall’ombra qualcuno gli spara, e lui non riesce a portare a termine la caccia: ferito, maledice le tre figure che lo hanno aggredito, poi crolla a terra.',
+          en: 'Bobbin is out in Sweet City, still after [[sanji|Sanji]] and set on dealing with him himself. Out of the shadows someone shoots him, and he never sees the hunt through: injured, he curses the three figures who attacked him, and then he collapses.',
         },
       },
     },
