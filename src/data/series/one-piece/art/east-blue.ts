@@ -206,6 +206,34 @@ const LUFFY_HAT_ALONE: Stroke[] = [...LUFFY_BRIM, ...LUFFY_CROWN, LUFFY_BAND]
 const LUFFY_HAT: Stroke[] = [...LUFFY_HAT_ALONE, shadow(80, 172, 56)]
 
 /** The drawings of the records filed in the east blue stretch of the route. */
+// Buggy's cannon at Orange Town (ch. 10, ep. 5). The stepped muzzle
+// sits between the two wheels, behind the Buggy Ball.
+const BUGGY_CANNON: Stroke[] = [
+  { d: 'M49 105 A53 53 0 1 1 111 105' },
+  { d: 'M36 49 A46 46 0 0 1 75 16 M94 18 A46 46 0 0 1 121 41', role: 'soft' },
+  { d: 'M42 99 L35 157 H45.5 M118 99 L125 157 H114.5' },
+  { d: `${ellipse(16, 136, 9, 29)} ${ellipse(144, 136, 9, 29)}` },
+  {
+    d: 'M16 107 H24 C37 107 37 165 24 165 H16 M144 107 H136 C123 107 123 165 136 165 H144',
+  },
+  {
+    d: `${ellipse(16, 136, 3, 7)} ${ellipse(144, 136, 3, 7)} M34 136 H38 M126 136 H122`,
+    role: 'soft',
+  },
+  { d: 'M43 62 A37 37 0 0 1 117 62' },
+  { d: 'M48 54 A33 33 0 0 1 106 42', role: 'soft' },
+  {
+    d: 'M58 38 L70 50 M69 31 L88 50 M82 29 L109 56 M100 36 L116 52',
+    role: 'ambient',
+  },
+  { d: 'M44 130 Q45 123 49 117', role: 'soft' },
+  {
+    d: 'M119 143 l-4 -4 M116 151 l-4 -4 M100 167 l-4 -4 M90 172 l-4 -4',
+    role: 'ambient',
+  },
+  shadow(80, 185, 68),
+]
+
 /** Jango's heart-shaped lens, drawn once and set down twice. */
 const HEART =
   'M0 11 C-13 3 -16 -6 -11 -10.5 C-6.5 -14 -1.5 -11.5 0 -6.5 C1.5 -11.5 6.5 -14 11 -10.5 C16 -6 13 3 0 11 Z'
@@ -414,31 +442,6 @@ const BUGGY_JOLLY_ROGER: Stroke[] = [
     role: 'soft',
   },
   { d: circle(0, 2, 4.6), role: 'accent' },
-]
-
-// The muzzle turns towards the reader above the carriage wheel. The
-// Buggy Ball hides the breech and carries the crew's flag (ch. 10, ep. 5).
-const BUGGY_CANNON: Stroke[] = [
-  { d: ellipse(116, 49, 31, 39), transform: 'rotate(28 116 49)' },
-  { d: ellipse(116, 49, 21, 28), transform: 'rotate(28 116 49)' },
-  {
-    d: 'M110 27 l24 24 M102 34 l27 27 M96 43 l25 25 M94 56 l16 16',
-    role: 'ambient',
-  },
-  { d: 'M99 85 C68 84 67 34 99 19 L111 14', role: 'soft' },
-  { d: 'M78 96.1 L129 94 L151 129 L147 144 H140' },
-  { d: 'M93.6 123.8 A25 30 0 1 1 91.7 144' },
-  { d: ellipse(116, 137, 8, 10), role: 'soft' },
-  { d: 'M116 107 H107 Q98 107 91.6 115.7 M116 167 H107 Q95 167 88 155' },
-  { d: 'M114 116 Q128 115 133 132', role: 'soft' },
-  { d: 'M14 126 Q15 118 18 114', role: 'soft' },
-  {
-    d: 'M91 143 l-4 -4 M87 152 l-4 -4 M71 168 l-4 -4 M61 171 l-4 -4',
-    role: 'ambient',
-  },
-  ...moved(BUGGY_JOLLY_ROGER, 'translate(50 130) scale(1.2)'),
-  { d: 'M20 77 Q9 48 41 38 L99 19 M74 93 L99 85' },
-  shadow(80, 182, 68),
 ]
 
 // The same street frames the pub before and after the blast.
@@ -1104,11 +1107,16 @@ export const eastBlueArt = {
     },
     ...moved(PUB_FLAG, 'translate(47 17)'),
   ],
-  // His cannon and the Buggy Ball at Orange Town (ch. 10, ep. 5).
+  // The Buggy Ball carries his crew's Jolly Roger (ch. 10, ep. 5).
   'buggy': [
     ...BUGGY_CANNON,
-    { d: 'M20 77 L26 93.1 M32 57 L65 46', role: 'soft' },
-    { d: circle(50, 130, 44) },
+    { d: 'M43 62 A37 37 0 0 0 63 94.9 M117 62 A37 37 0 0 1 97 94.9' },
+    {
+      d: 'M70 50 L105 85 M88 50 L113 75 M109 56 L116 63 M51 46 L94 89 M44 54 L80 90 M44 69 L66 91',
+      role: 'ambient',
+    },
+    { d: circle(80, 133, 42) },
+    ...moved(BUGGY_JOLLY_ROGER, 'translate(80 133) scale(1.15)'),
   ],
 
   // The sea chart she ran off with, half unrolled towards the reader, its
@@ -2317,7 +2325,7 @@ export const eastBlueArt = {
 } satisfies Drawings
 
 /** Buggy's crown, drawn upright and tipped onto the cannonball as one piece. */
-const CROWN_TILT = 'translate(-28 0.5) rotate(-12 70 91.5)'
+const CROWN_TILT = 'translate(6 5) rotate(-7 70 91.5)'
 
 /** Koby's bandanna, drawn at ground size and lifted, larger, over the bucket. */
 const BANDANNA_LIFT = 'translate(-1 -120) scale(1.35)'
@@ -2971,7 +2979,7 @@ export const eastBlueRedrawn: Redrawings = {
       ],
     },
   ],
-  // The crown tips over the Buggy Ball when he becomes an Emperor.
+  // The crown tips over the ball, hiding part of the bore.
   // The world names him one of the new Four Emperors in 1080 (ch. 1053).
   'buggy': [
     {
@@ -2979,7 +2987,12 @@ export const eastBlueRedrawn: Redrawings = {
       chapter: 1053,
       value: [
         ...BUGGY_CANNON,
-        { d: 'M22 96.1 A44 44 0 1 0 62 87.7' },
+        { d: 'M43 62 A37 37 0 0 0 52.2 86.4 M117 62 A37 37 0 0 1 97 94.9' },
+        {
+          d: 'M109 56 L116 63 M102 64 L113 75 M98 78 L105 85',
+          role: 'ambient',
+        },
+        { d: 'M55.7 99 A42 42 0 1 0 96.3 94.3', role: 'accent' },
         {
           d: 'M49.5 91.5 Q70 97 90.5 91.5 V81.5 Q70 87 49.5 81.5 Z',
           transform: CROWN_TILT,
