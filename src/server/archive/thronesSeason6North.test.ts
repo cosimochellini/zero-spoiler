@@ -124,7 +124,7 @@ const STEPS: (Text & {
     en: 'Fled from Winterfell, under Brienne of Tarth’s protection',
     it: 'Fuggita da Grande Inverno, sotto la protezione di Brienne di Tarth',
     episode: 51,
-    chapter: 344,
+    chapter: 323,
     source: 'episode',
   },
   {
@@ -148,7 +148,7 @@ const STEPS: (Text & {
     en: 'Sworn sword of Sansa Stark',
     it: 'Spada giurata di Sansa Stark',
     episode: 51,
-    chapter: 344,
+    chapter: 323,
     source: 'episode',
   },
   {
@@ -156,7 +156,7 @@ const STEPS: (Text & {
     en: 'Sworn sword of Sansa Stark, sent to Riverrun',
     it: 'Spada giurata di Sansa Stark, mandata a Delta delle Acque',
     episode: 55,
-    chapter: 344,
+    chapter: 307,
     source: 'episode',
   },
   {

@@ -807,7 +807,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 51,
     chapter: 323,
-    title: 'Found in the snow',
+    title: 'Found dead',
   },
   {
     id: 'wyman-manderly',
@@ -821,7 +821,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 60,
     chapter: 301,
-    title: 'The north remembers',
+    title: 'A debt to the Starks',
   },
   {
     id: 'wyman-manderly',
@@ -997,6 +997,20 @@ const STORIES: Row[] = [
     episode: 54,
     chapter: 334,
     title: 'Fire against the snow',
+  },
+  {
+    id: 'ramsay-snow',
+    medium: 'books',
+    episode: 52,
+    chapter: 341,
+    title: 'A letter to Castle Black',
+  },
+  {
+    id: 'stannis-baratheon',
+    medium: 'books',
+    episode: 55,
+    chapter: 307,
+    title: 'News from Deepwood Motte',
   },
   {
     id: 'sansa-stark',
