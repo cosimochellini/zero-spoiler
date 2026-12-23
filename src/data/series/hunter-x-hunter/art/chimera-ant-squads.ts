@@ -93,9 +93,10 @@ const HAGYA_FOOT: Stroke[] = [
 
 /**
  * Rental Pod in 3/4 view: a small slab like a music player, its far edge
- * hatched, the display listing the names he may borrow from with a dot for
- * the uses each has left, and the receipt it prints, its end torn, in tint.
- * No button or wheel: no source read for it describes one.
+ * hatched, the receipt it prints, its end torn, in tint, and the display
+ * listing the names he may borrow from; the dot beside each, for the uses
+ * the device records, is the drawing's own reading. No button or wheel: no
+ * source read for it describes one.
  */
 const RENTAL_POD: Stroke[] = [
   ...moved(
