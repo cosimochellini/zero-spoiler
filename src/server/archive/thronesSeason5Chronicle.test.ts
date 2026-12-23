@@ -3238,6 +3238,13 @@ const STORIES: Row[] = [
  * Each new character's first story, at its own gate in each medium it is
  * told in. A record one medium has opens its chronicle in that medium only.
  */
+/**
+ * Owners whose first book story is a later stage's and opens before the
+ * chapter that orders their first stage-5 story: Walda's Reek III (304), from
+ * the sixth stage (#1974), opens at her chapter gate.
+ */
+const TOLD_FROM: Partial<Record<string, number>> = { 'walda-frey': 304 }
+
 const FIRST: { chapter: number; episode: number; id: string }[] = [
   // King’s Landing (#1866).
   { id: 'high-sparrow', episode: 43, chapter: 262 },
@@ -3464,7 +3471,7 @@ describe.each(LOCALES)('the chronicles of the fifth stage in %s', (locale) => {
       const owner = recordIn(archive, id)
 
       expect(at(owner, ep(episode - 1))).toStrictEqual([])
-      expect(at(owner, ch(chapter - 1))).toStrictEqual([])
+      expect(at(owner, ch((TOLD_FROM[id] ?? chapter) - 1))).toStrictEqual([])
     },
   )
 
