@@ -630,11 +630,21 @@ const FLUTTER_WATCHING: Stroke[] = [
   FLUTTER_SHADOW,
 ]
 
-/** Ikalgo's rifle under Flutter's folded wings, his tentacle's tip out. */
-const IKALGO_DISGUISED: Stroke[] = [
+/** Flutter's two wings with their ends torn off. */
+const TORN_FORE_WING =
+  'M20 140 C40 128 80 125 113 127 L107 130 L117 132 L104 134 L110 138.5 C88 140.5 48 142 20 140 Z'
+const TORN_HIND_WING =
+  'M20 140 C42 136 72 136 95 138 L90 141 L100 143 L88 145 L94 149.5 C78 149 48 146 20 140 Z'
+
+/**
+ * Ikalgo's rifle under Flutter's folded wings, his tentacle's tip out.
+ * @param wings The fore and the hind wing, whole or torn.
+ * @returns The drawing's strokes.
+ */
+const ikalgoDisguised = (...wings: [fore: string, hind: string]): Stroke[] => [
   ...IKALGO_RIFLE,
   ...moved(
-    [{ d: FLUTTER_FORE_WING }, { d: FLUTTER_HIND_WING }],
+    wings.map((d) => ({ d })),
     'translate(60 116) rotate(-37) scale(0.8 1.5) translate(-80 -137)',
   ),
   { d: 'M30 140 C18 144 12 158 20 164 C28 168 32 158 26 156', role: 'accent' },
@@ -679,24 +689,29 @@ export const chimeraAntPhase3Redrawn: Redrawings = {
     // Flutter's folded wings over the same rifle, the tip of a tentacle
     // showing from under them in tint: Ikalgo moves inside Flutter's body
     // with Living Dead Dolls from the raid, chapter 263 and episode 111.
-    { episode: 111, chapter: 263, value: IKALGO_DISGUISED },
-    // The same, with two of Flutter's Satellite Dragonflies flying out: from
-    // inside his body Ikalgo searches the basement for Palm through them,
-    // chapter 273 and episode 115.
+    {
+      episode: 111,
+      chapter: 263,
+      value: ikalgoDisguised(FLUTTER_FORE_WING, FLUTTER_HIND_WING),
+    },
+    // The same, the wings torn, as Bloster finds them in chapter 271 and
+    // episode 114, with two of Flutter's Satellite Dragonflies flying out:
+    // from inside his body Ikalgo searches the basement for Palm through
+    // them, chapter 273 and episode 115.
     {
       episode: 115,
       chapter: 273,
       value: [
-        ...IKALGO_DISGUISED,
+        ...ikalgoDisguised(TORN_FORE_WING, TORN_HIND_WING),
         {
           d: DRAGONFLY_OUT,
           role: 'ambient',
-          transform: 'translate(40 40) rotate(215) scale(1.35)',
+          transform: 'translate(40 40) rotate(-35) scale(1.35)',
         },
         {
           d: DRAGONFLY_OUT,
           role: 'ambient',
-          transform: 'translate(136 130) rotate(225)',
+          transform: 'translate(134 128) rotate(115) scale(1.15)',
         },
       ],
     },

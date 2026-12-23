@@ -139,7 +139,7 @@ const KNUCKLE_COAT: Stroke[] = [
 
 /**
  * Morel's man-sized pipe lying on the table in 3/4, the stem running off to
- * the left and the bowl's rim in tint, its far side hatched. Both of Morel's
+ * the left and the bowl's rim in tint, its far side hatched. All of Morel's
  * drawings keep it.
  */
 const MOREL_PIPE: Stroke[] = [
@@ -475,15 +475,15 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
         shadow(80, 186, 50),
       ],
     },
-    // Out of the dress again, the orb on her forehead larger and open lines
-    // spreading round it: Wink Blue, she says she can watch Shaiapouf from
+    // Out of the dress again, with open lines spreading round the orb on her
+    // forehead: Wink Blue, she says she can watch Shaiapouf from
     // anywhere since she saw him with her own eye, episode 128 / chapter
     // 301. How her eyes work it is told later, so no eye is drawn. No face.
     {
       episode: 128,
       chapter: 301,
       value: [
-        ...moved(PALM_BALL, 'translate(80 54) scale(1.5)'),
+        ...moved(PALM_BALL, 'translate(80 50) scale(0.9)'),
         ...PALM_ANT_HAIR,
         ...PALM_FOREARM,
         ...moved(PALM_FOREARM, MIRRORED),
