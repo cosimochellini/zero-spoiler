@@ -105,6 +105,17 @@ describe('the wiki cache', () => {
     await expect(fetchPage('Arc', wiki)).resolves.toMatchObject({ text: whole })
   })
 
+  it('gives an arc page that stays half-rendered, without caching it', async () => {
+    const wiki = { cache: directory, en: 'https://x', it: '', slug: 'x' }
+    const fetch = answering(arcPage('<aside></aside>'))
+
+    await expect(fetchPage('Arc', wiki)).resolves.toMatchObject({
+      text: '<aside></aside>',
+    })
+    expect(fetch).toHaveBeenCalledTimes(2)
+    expect(existsSync(path.join(directory, 'Arc.json'))).toBe(false)
+  })
+
   it('names the page when what is cached is not JSON', async () => {
     const file = path.join(directory, 'page.json')
     writeFileSync(file, '<html>challenge</html>')
