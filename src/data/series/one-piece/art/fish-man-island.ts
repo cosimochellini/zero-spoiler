@@ -1569,11 +1569,12 @@ export const fishManIslandRedrawn: Redrawings = {
   // His sword fallen flat on the wet street, and his hat knocked off and
   // tipped over against it, the tuft still in his colour, in the rain.
   // Hunting Sanji through Sweet City at night, he is shot and collapses at
-  // 824 (ch. 856), and his sword clatters away.
+  // 824 (ch. 856), and his sword clatters away. It waits for 827 (ch. 857),
+  // where Vito says he got rid of him, the step of his status.
   'bobbin': [
     {
-      episode: 824,
-      chapter: 856,
+      episode: 827,
+      chapter: 857,
       value: [
         ...moved(
           BOBBIN_HAT,
