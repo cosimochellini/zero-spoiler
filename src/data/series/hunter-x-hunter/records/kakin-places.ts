@@ -112,6 +112,7 @@ export const KAKIN_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
       'himonce',
       'sun-bin',
       'brocco-li',
+      'onior',
       'luini',
       'hinrigh',
       'morena',

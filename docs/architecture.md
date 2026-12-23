@@ -1192,7 +1192,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |
-| Later visits to places    | 11                                                      |
+| Later visits to places    | 10                                                      |
 
 ### `game-of-thrones`
 

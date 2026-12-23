@@ -1707,10 +1707,11 @@ export const YORKNEW_CITY_PLACES: Record<
     },
     filedHere: ['ivlenkov', 'linssen'],
     visits: [
-      // Kurapika and Melody leave, ch 124 and episode 60.
+      // Kurapika and Melody leave, ch 124. Episode 60 does not name the airport.
       {
         episode: 60,
         chapter: 124,
+        source: 'chapter',
         value: {
           it: 'Kurapika e Melody ripartono in dirigibile. Leorio li saluta.',
           en: 'Kurapika and Melody leave by airship. Leorio sees them off.',
@@ -1760,8 +1761,8 @@ export const YORKNEW_CITY_PLACES: Record<
         episode: 60,
         chapter: 125,
         value: {
-          it: 'Battera ha comprato tutte e sette le copie di Greed Island. Tsezgerah esamina chi vuole giocare per lui, e Killua supera la prova.',
-          en: 'Battera has bought all seven copies of Greed Island. Tsezguerra tests those who want to play for him, and Killua passes.',
+          it: 'Battera compra all’asta l’ultima copia e ora le ha tutte e sette. Poi Tsezgerah esamina chi vuole giocare per lui, e Killua supera la prova.',
+          en: 'Battera buys the last copy in the auction and now has all seven. Tsezguerra then tests those who want to play for him, and Killua passes.',
         },
       },
       // Kite and the limb, ch 187. Episode 77 does not name the auction house.

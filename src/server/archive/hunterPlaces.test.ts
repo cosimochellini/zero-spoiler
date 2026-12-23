@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { bookmarkAt, recordIn } from '~/test/gates'
+import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { placePage } from './placePage.server'
@@ -51,7 +51,6 @@ const BOTH = [
   { place: 'kukuroo-mountain', episode: 138, chapter: 321 },
   { place: 'southernpiece-auction-house', episode: 59, chapter: 121 },
   { place: 'southernpiece-auction-house', episode: 60, chapter: 125 },
-  { place: 'lingon-airport', episode: 60, chapter: 124 },
 ]
 
 const MANGA_ALONE = [
@@ -59,15 +58,8 @@ const MANGA_ALONE = [
   { place: 'dolle-harbor', chapter: 185 },
   { place: 'heavens-arena', chapter: 351 },
   { place: 'southernpiece-auction-house', chapter: 187 },
-  { place: 'kakin-empire', chapter: 358 },
+  { place: 'lingon-airport', chapter: 124 },
 ]
-
-// Read from the dossier: Kakin's page never opens for an anime reader, so the
-// page alone cannot tell the medium of its visit.
-function sourceOf(place: string, chapter: number): string | undefined {
-  const dossier = archive.placeDossierOf(recordIn(archive, place))
-  return dossier?.visits?.find((visit) => visit.chapter === chapter)?.source
-}
 
 const LAST_EPISODE = 148
 
@@ -88,15 +80,6 @@ describe('the later visits of the Hunter x Hunter places', () => {
       expect(visitsAt(place, 'chapter', chapter - 1)).not.toContain(chapter)
       expect(visitsAt(place, 'chapter', chapter)).toContain(chapter)
 
-      expect(sourceOf(place, chapter)).toBe('chapter')
-    },
-  )
-})
-
-describe('an anime reader at the last episode', () => {
-  it.each(MANGA_ALONE.filter(({ place }) => place !== 'kakin-empire'))(
-    'gets no visit of chapter $chapter on $place',
-    ({ place, chapter }) => {
       expect(visitsAt(place, 'episode', LAST_EPISODE)).not.toContain(chapter)
     },
   )
@@ -115,7 +98,7 @@ describe('the characters met at the Hunter x Hunter places', () => {
     { place: 'antokiba', id: 'genthru', unit: 'chapter', at: 144 },
     { place: 'chimera-ant-nest', id: 'colt', unit: 'chapter', at: 214 },
     { place: 'chimera-ant-nest', id: 'colt', unit: 'episode', at: 92 },
-    { place: 'kakin-empire', id: 'gantai', unit: 'chapter', at: 383 },
+    { place: 'black-whale', id: 'onior', unit: 'chapter', at: 378 },
     { place: 'black-whale', id: 'morena', unit: 'chapter', at: 378 },
   ] as const)('opens $id on $place at $unit $at', ({ place, id, unit, at }) => {
     expect(metAt(place, unit, at - 1)).not.toContain(id)

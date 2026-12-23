@@ -409,7 +409,10 @@
     "sources": ["https://hunterxhunter.fandom.com/wiki/Split_Mountain"]
   },
   "trick-tower": {
-    "sources": ["https://hunterxhunter.fandom.com/wiki/Trick_Tower"]
+    "sources": ["https://hunterxhunter.fandom.com/wiki/Trick_Tower"],
+    "unverified": [
+      "#2081: Bodoro, Goz, Agon, Siper, Ryu, Shishito, Kyu, Ponzu and Pokkle are filed here because the manga first shows them at the foot of the tower (chapter 22); the 2011 anime first shows them in the tunnel (episode 3)."
+    ]
   },
   "lippo": {
     "sources": [
@@ -1571,7 +1574,7 @@
       "Episode 41 showing the airship landing at the airport rests on the place page’s anime-debut field (Episode 41 (2011)); the episode 41 synopsis says only that the bodyguards lead their boss to her hotel",
       "Italian name “Aeroporto di Lingon” is a hand translation: no Italian Wikipedia entry; the 2011 Italian dub form is not viewed",
       "Drawing motif against the threshold page/frame (first pass; graded in #901)",
-      "Visit 60 / 124 (#2081): the wiki’s Lingon Airport page cites chapter 124; Episode 60 (2011) says Leorio watches their airship leave the city, without naming the airport."
+      "Visit at chapter 124 (#2081): the wiki’s Lingon Airport page cites the chapter; Episode 60 (2011) says Leorio watches their airship leave the city without naming the airport, so the visit is the manga’s alone."
     ]
   },
   "cemetery-building": {
@@ -6123,7 +6126,8 @@
       "https://hunterxhunter.fandom.com/wiki/Episode_142_%282011%29"
     ],
     "unverified": [
-      "Exact manga page, licensed anime timestamp and 2011 Italian dub form were not directly checked. See the Election coverage inventory for explicit naming evidence."
+      "Exact manga page, licensed anime timestamp and 2011 Italian dub form were not directly checked. See the Election coverage inventory for explicit naming evidence.",
+      "#2081: the seven other candidates (Bushidora, Cutie, Ickshonpe, Linne, Loupe, Sanbica, Teradein) are not filed among those met here: they are first shown on video (chapter 326)."
     ]
   },
   "world-tree": {
@@ -6725,7 +6729,8 @@
     "unverified": [
       "#1135: Presented by name in chapter 342 and first visited on board in 358; both lawful chapter synopses were read, licensed manga pages unviewed. Italian Wikipedia uses Black Whale in the Cakin and Phantom Troupe sections.",
       "#1334: the first drawing is the Black Whale 1 in 3/4 from the bow, the five tiers (chapter 358) and the top dome (chapter 359) on the hull; the bow's eyes (spotlights, chapter 366) are not drawn and the outline is a frame check. Frames not viewed.",
-      "#1342: the Kakin arc's first drawing is now this same ship."
+      "#1342: the Kakin arc's first drawing is now this same ship.",
+      "#2081: not filed among those met aboard: Misha Hao (seen aboard only as a corpse, her Nen active after death), Odessa, Gadeau and Macne (at their gate only in a portrait in Kanjidol’s reasoning). Onior is first met aboard in chapter 378."
     ]
   },
   "vergei": {
@@ -8449,7 +8454,7 @@
       "#1141: Gon and Killua arrive at chapter 185; Kakin is first named in a speech balloon at chapter 186 (owner-accepted, 2026-11-28, VIZ page not viewed). The 2011 anime never says the name (Chimera Ant phase 2 inventory for episodes 76–95; the owner confirms episode 75), so the record is manga-only and episode 76 only orders it.",
       "#1141: the tree by the water and the campfire of Kite's survey camp, from the synopses of chapters 185 and 186 and the Kakin Empire page; nothing from the Kakin arc. Frames not viewed.",
       "#1141 review: the trees on the far shore are a drawing convention; the synopses give only the water, the tree where Kite fishes and the fire.",
-      "Visit at chapter 358 (#2081): the synopsis says a port beside the Black Whale; no episode adapts it. Pages not viewed."
+      "No visit at chapter 358, and Gantai and Tamazo not filed here (#2081): no page read says the port of the eve festival is in Kakin. Chapter 358 says a port beside the Black Whale, the Kakin Empire page a large harbor; Chapter 340 has the king declare that the voyage starts in Kakin, without naming a port."
     ]
   },
   "woody": {

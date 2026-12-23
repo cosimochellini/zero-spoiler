@@ -427,20 +427,6 @@ export const CHIMERA_ANT_PLACES: Record<
       'banana-kavaro',
       'monta-yuras',
       'stick-dinner',
-      'gantai',
-      'tamazo',
-    ],
-    visits: [
-      // The eve of the voyage, ch 358; no episode adapts it.
-      {
-        episode: 148,
-        chapter: 358,
-        source: 'chapter',
-        value: {
-          it: 'Migliaia di persone si radunano al porto per la partenza della Black Whale. Il re parla alla folla, poi i principi raggiungono la nave.',
-          en: 'Thousands of people gather at the port for the departure of the Black Whale. The king speaks to the crowd, then the princes go to the ship.',
-        },
-      },
     ],
   },
   'ngl': {
