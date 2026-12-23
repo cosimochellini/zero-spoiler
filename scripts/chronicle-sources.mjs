@@ -2816,7 +2816,7 @@ export const CHRONICLE_SOURCES = {
     },
     614: {
       source: 'https://onepiece.fandom.com/wiki/Episode_614',
-      note: 'Chapter 688, the last event: the examination room. Chapter_688 Long Summary: the truth about the candy, the promise to guard it, the overdose, Sanji and the G-5 sedating the children, the examination room. Episode_614 Long Summary has the chase, the overdose and the flashback. Mocha page cites the whole scene and Chopper’s promise at chap=688 ep=614. Sanji’s arrival, the sedation and the examination room are not in Episode_614’s summary; unconfirmed for the anime beyond the Mocha page’s ep=614. Her recovery is the next story.',
+      note: 'Chapter 688, the last event: the overdose. Chapter_688 Long Summary: the truth about the candy, the promise to guard it, the overdose and the blood. Episode_614 has the chase, the overdose, the flashback and, in its Anime Notes, the blood. Sanji’s arrival, the sedation and the examination room are not in Episode_614’s summary (Episode_615 has the sedation) and are left out. Her recovery is the next story.',
     },
     622: {
       source: 'https://onepiece.fandom.com/wiki/Episode_622',

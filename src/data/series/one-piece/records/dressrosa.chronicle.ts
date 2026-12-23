@@ -365,8 +365,8 @@ export const dressrosaChronicles = {
           en: 'All the candy at once',
         },
         body: {
-          it: '[[tony-tony-chopper|Chopper]] le ha detto la verità: le caramelle di [[caesar-clown|Caesar]] sono veleno, i bambini sono le sue cavie, e continuando così nessuno di loro diventerà grande. Lei promette di custodire la scorta perché gli altri non la mangino. Quando i bambini la mettono alle strette urlando per averla, se la ingoia tutta perché nessuno possa averne, e sputa sangue. [[sanji|Sanji]] e i marine arrivano a sedare gli altri, e mentre la portano in un ambulatorio Chopper le promette di salvarla.',
-          en: '[[tony-tony-chopper|Chopper]] has told her the truth: [[caesar-clown|Caesar]]’s candy is poison, the children are his test subjects, and none of them will live to grow up this way. She promises to guard the batch so the others cannot eat it. When the children corner her screaming for it, she swallows the whole lot so that none of them can have it, and coughs up blood. [[sanji|Sanji]] and the Marines arrive to sedate the rest, and as she is carried to an examination room Chopper promises to save her.',
+          it: '[[tony-tony-chopper|Chopper]] le ha detto la verità: le caramelle di [[caesar-clown|Caesar]] sono veleno, i bambini sono le sue cavie, e continuando così nessuno di loro diventerà grande. Lei promette di custodire la scorta perché gli altri non la mangino. Quando i bambini la mettono alle strette urlando per averla, se la ingoia tutta perché nessuno possa averne, e sputa sangue.',
+          en: '[[tony-tony-chopper|Chopper]] has told her the truth: [[caesar-clown|Caesar]]’s candy is poison, the children are his test subjects, and none of them will live to grow up this way. She promises to guard the batch so the others cannot eat it. When the children corner her screaming for it, she swallows the whole lot so that none of them can have it, and coughs up blood.',
         },
       },
     },
