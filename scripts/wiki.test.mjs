@@ -48,6 +48,20 @@ function answering(body) {
   return fetch
 }
 
+/**
+ * The API's answer for an arc page whose infobox works out its own chapters.
+ * @param {string} text - The rendered page.
+ * @returns {string} The body.
+ */
+const arcPage = (text) =>
+  JSON.stringify({
+    parse: {
+      title: 'Arc',
+      wikitext: { '*': '{{Arc Box\n|chapter    = auto\n}}' },
+      text: { '*': text },
+    },
+  })
+
 describe('the wiki cache', () => {
   let directory = ''
 
@@ -80,6 +94,15 @@ describe('the wiki cache', () => {
     await expect(
       cached(path.join(directory, 'page.json'), 'Luffy', 'https://x', isPage),
     ).rejects.toThrow('Luffy: ratelimited')
+  })
+
+  it('asks again for an arc page cached without its chapter row', async () => {
+    const wiki = { cache: directory, en: 'https://x', it: '', slug: 'x' }
+    writeFileSync(path.join(directory, 'Arc.json'), arcPage('<aside></aside>'))
+    const whole = '<div data-source="chapter">1</div>'
+    answering(arcPage(whole))
+
+    await expect(fetchPage('Arc', wiki)).resolves.toMatchObject({ text: whole })
   })
 
   it('names the page when what is cached is not JSON', async () => {

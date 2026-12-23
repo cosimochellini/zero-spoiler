@@ -25,7 +25,9 @@ export const TITLES = {
     'rock-and-scotch': ['Rock', 'Scotch'],
     'ryuma': 'Ryuma (Zombie)',
     'sodom-and-gomorrah': ['Sodom', 'Gomorrah'],
+    'tsurujo': 'Tsurujo',
     'water-seven-arc': 'Water 7 Arc',
+    'wolf-elbaph': 'Wolf (Elbaph)',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',

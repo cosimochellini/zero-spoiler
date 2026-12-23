@@ -4,7 +4,8 @@
 // run of several hundred pages is paid once; only a real answer (a parsed
 // page, a missing title, a complete batch of chapter pages) is written, so a
 // challenge page, a throttling error or a truncated batch does not stick to
-// the next run. Nothing expires: delete the folder to read afresh.
+// the next run, and one already on disk is asked again. Nothing else expires:
+// delete the folder to read afresh.
 import { createHash } from 'node:crypto'
 import {
   existsSync,
@@ -128,7 +129,10 @@ function parsed(label, body) {
  * @returns {Promise<Answer>} The answer, parsed.
  */
 export async function cached(file, label, url, isAnswer) {
-  if (!existsSync(file)) {
+  if (
+    !existsSync(file)
+    || !isAnswer(parsed(label, readFileSync(file, 'utf8')))
+  ) {
     const body = await download(url, label)
     const answer = parsed(label, body)
     if (!isAnswer(answer)) {
@@ -146,6 +150,20 @@ export async function cached(file, label, url, isAnswer) {
 }
 
 /**
+ * Whether the wiki rendered an arc page without the chapters its infobox
+ * works out itself (`|chapter = auto`): it now and then does, and the page
+ * then gives no chapter to read (#2364).
+ * @param {NonNullable<Answer['parse']>} parse The parsed page.
+ * @returns {boolean} Whether the row is missing.
+ */
+function isHalfRendered({ wikitext, text }) {
+  return (
+    /\|\s*chapter\s*=\s*auto\b/u.test(wikitext?.['*'])
+    && !text['*'].includes('data-source="chapter"')
+  )
+}
+
+/**
  * One wiki page, from the cache or the API.
  * @param {string} title The page title.
  * @param {Wiki} wiki The series' wiki.
@@ -157,7 +175,9 @@ export async function fetchPage(title, wiki) {
     title,
     wiki.en + PARSE + encodeURIComponent(title),
     (answer) =>
-      answer.parse !== undefined || answer.error?.code === 'missingtitle',
+      answer.parse === undefined ?
+        answer.error?.code === 'missingtitle'
+      : !isHalfRendered(answer.parse),
   )
 
   return parse === undefined ? undefined : (
