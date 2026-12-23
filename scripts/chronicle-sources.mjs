@@ -3376,7 +3376,7 @@ export const CHRONICLE_SOURCES = {
     },
     811: {
       source: 'https://onepiece.fandom.com/wiki/Episode_811',
-      note: 'Chapter 846 and episodes 810–811 (Chapter_846, Episode_810, Episode_811; Charlotte_Opera page Qref chap=846 page=4-5 ep=810): Opera burns Luffy with sweetened cream, Luffy goes for him, Mont-d’Or traps Luffy in a book, two brothers hit him from both sides, he falls and is taken away with Nami. Left out as anime only: the cream tentacles, Luffy breaking free and the second flood (Episode_810). Pinned at chapter 846: without the pin the story opened at 855. https://onepiece.fandom.com/wiki/Chapter_846',
+      note: 'Chapter 846 and episodes 810–811 (Chapter_846, Episode_810, Episode_811; Charlotte_Opera page Qref chap=846 page=4-5 ep=810): Opera burns Luffy with sweetened cream, Luffy goes for him, Mont-d’Or traps Luffy in a book, two brothers hit him from both sides, he falls and is taken away with Nami. The story does not name Mont-d’Or: his record opens at chapter 855. Left out as anime only: the cream tentacles, Luffy breaking free and the second flood (Episode_810). Pinned at chapter 846: without the pin the story opened at 855. https://onepiece.fandom.com/wiki/Chapter_846',
     },
     818: {
       source: 'https://onepiece.fandom.com/wiki/Episode_818',
@@ -3390,7 +3390,7 @@ export const CHRONICLE_SOURCES = {
   'charlotte-compote': {
     831: {
       source: 'https://onepiece.fandom.com/wiki/Episode_831',
-      note: 'Threshold entry (naming). Episode_831 and Chapter_861: from the venue wall Vito tells Bege that Morgans is talking to Judge and names Perospero, Compote, Katakuri, Smoothie, Daifuku and Oven as dangerous guests to have against them. Compote page, Qref chap=861 p.2-3 ep=831 (Vito identifies her; Minister of Fruits). The line with her name and titles is unconfirmed by the episode summary. Not named in 830, her wiki debut. Chapter (#169): 861.',
+      note: 'Threshold entry (naming). Episode_831 and Chapter_861: from the venue wall Vito tells Bege that Morgans is talking to Judge and names Perospero, Compote, Katakuri, Smoothie, Daifuku and Oven as dangerous guests to have against them. Daifuku and Oven are left to “others of the Charlotte family”: their records open at chapter 864. Compote page, Qref chap=861 p.2-3 ep=831 (Vito identifies her; Minister of Fruits). The line with her name and titles is unconfirmed by the episode summary. Not named in 830, her wiki debut. Chapter (#169): 861.',
     },
   },
   'charlotte-nusstorte': {
