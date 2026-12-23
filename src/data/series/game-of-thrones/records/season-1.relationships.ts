@@ -39560,10 +39560,10 @@ export const season1Relationships = {
         north6.sjRickon59,
       ],
     },
-    // The books: the stage's opening (272), where Robb is typed as the late
-    // king. See the `north6` block.
+    // The books: the stage's opening (272), at his episode gate (53), where
+    // Robb is typed as the late king. See the `north6` block.
     {
-      episode: 51,
+      episode: 53,
       chapter: 272,
       source: 'chapter',
       value: [north6.sjRobb272, north6.sjGreatjon272],
@@ -40031,8 +40031,8 @@ export const season1Relationships = {
       source: 'episode',
       value: [north6.rgJon60, north6.rgLyanna60, north6.rgRobb57],
     },
-    // The books, from the stage's opening (272).
-    { episode: 51, chapter: 272, source: 'chapter', value: [north6.rgRobb272] },
+    // The books, from the stage's opening (272), at his episode gate (57).
+    { episode: 57, chapter: 272, source: 'chapter', value: [north6.rgRobb272] },
     {
       episode: 60,
       chapter: 301,
