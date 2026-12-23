@@ -700,8 +700,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il morso di Tosa', en: 'Tosa Bite' },
         body: {
-          it: 'I viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], e Tosa si mette sulle sue tracce. La raggiunge mentre fugge con [[franky|Franky]], e la attacca con il suo Tosa Bite. Prima che possa finirla, i giganti [[dorry|Dori]] e [[brogy|Brogi]] compaiono e lo schiacciano a terra.',
-          en: 'The vice admirals are ordered to kill [[jewelry-bonney|Bonney]], and Tosa sets off after her. He catches up with her as she flees with [[franky|Franky]], and attacks with his Tosa Bite. Before he can finish her, the giants [[dorry|Dorry]] and [[brogy|Brogy]] appear and smash him into the ground.',
+          it: 'I viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], e Tosa si mette sulle sue tracce. La raggiunge mentre fugge con [[franky|Franky]], e la attacca con il suo Tosa Bite. Prima che possa finirla, compaiono i giganti [[dorry|Dori]] e [[brogy|Brogi]], e lui finisce schiacciato a terra.',
+          en: 'The vice admirals are ordered to kill [[jewelry-bonney|Bonney]], and Tosa sets off after her. He catches up with her as she flees with [[franky|Franky]], and attacks with his Tosa Bite. Before he can finish her, the giants [[dorry|Dorry]] and [[brogy|Brogy]] appear, and he is smashed into the ground.',
         },
       },
     },

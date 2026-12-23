@@ -3970,7 +3970,7 @@ export const CHRONICLE_SOURCES = {
   'tosa': {
     1142: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
-      note: "Threshold entry. Tosa page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); he reports he is going after Bonney's group, attacks with Tosa Bite and is struck down by Brogy before he reaches her; his fingers can pierce armour (Qref chap=1108 page=6-8 ep=1142). Episode_1142 and Chapter_1108 hold the chase and the giants' blow; the episode has both giants stamp on him, Chapter_1108 has Brogy strike him with his axe, so the story says they smash him into the ground; the short summary of Episode_1142 names Franky among those the giants save. The line and caption that name him are unconfirmed for the anime; the gate stays (owner, #2269). The anime-only tree-breaking chase is not told. Chapter (#169): 1108.",
+      note: "Threshold entry. Tosa page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); he reports he is going after Bonney's group, attacks with Tosa Bite and is struck down by Brogy before he reaches her; his fingers can pierce armour (Qref chap=1108 page=6-8 ep=1142). Episode_1142 and Chapter_1108 hold the chase and the giants' blow; the episode has both giants stamp on him, Chapter_1108 has Brogy strike him with his axe, so the story says the giants appear and he is smashed into the ground, without saying by whom; the short summary of Episode_1142 names Franky among those the giants save. The line and caption that name him are unconfirmed for the anime; the gate stays (owner, #2269). The anime-only tree-breaking chase is not told. Chapter (#169): 1108.",
     },
     1155: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1155',

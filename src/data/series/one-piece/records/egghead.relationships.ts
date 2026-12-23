@@ -726,7 +726,7 @@ const links = {
     type: { en: 'Child she helps escape', it: 'Bambina che aiuta a fuggire' },
     summary: {
       en: 'Conney helps arrange Bonney’s escape from Alpha, with the girl disguised as her.',
-      it: 'Conney contribuisce a organizzare la fuga di Bonney da Alpha, con la bambina travestita da lei.',
+      it: 'Conney contribuisce a organizzare la fuga di Bonney da Alpha: la bambina esce travestita da Conney.',
     },
   },
   'conneyAlpha': {
