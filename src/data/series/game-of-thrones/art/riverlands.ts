@@ -114,19 +114,20 @@ const BURNING_TREE: Stroke[] = [
  * spear's point.
  */
 const SPEAR_JUG: Stroke[] = [
-  { d: 'M42 152 L109 45 M47 154 L113 48' },
-  { d: 'M107 44 L114 49 L118 43 L111 38 Z' },
-  { d: 'M112 40 Q114 26 132 16 Q127 34 117 45', role: 'accent' },
-  { d: 'M115 42 L129 21 M42 152 l5 2', role: 'soft' },
+  { d: 'M12 148 L75 55 L84 61 L21 155 Z' },
+  { d: 'M71 51 L89 64 L95 54 L77 42 Z' },
+  { d: 'M80 44 Q91 19 122 8 Q113 41 91 52 Z', role: 'accent' },
+  { d: 'M86 48 L115 17 M23 132 L31 138 M29 123 L37 129', role: 'soft' },
   {
-    d: 'M104 150 Q94 134 100 120 Q104 112 102 104 H122 Q120 112 124 120 Q130 134 120 150 Z M102 104 L95 100',
+    d: 'M87 89 L81 78 Q86 70 121 77 L116 94 C122 110 150 122 123 149 Q96 158 79 146 Q57 127 84 105 Z',
   },
+  { d: 'M119 88 C152 76 159 122 134 126 M122 96 C144 90 146 113 132 118' },
   {
-    d: `${ellipse(112, 104, 10, 2.5)} M122 110 Q134 114 131 127 Q129 134 122 134`,
+    d: 'M80 80 L115 83 M86 92 Q99 98 116 92 M78 111 Q102 122 125 108 M72 128 Q98 142 135 126',
     role: 'soft',
   },
-  { d: 'M116 124 l5 -3 M117 136 l5 -3', role: 'ambient' },
-  shadow(84, 158, 48),
+  { d: 'M114 146 l10 -7 M117 129 l9 -5 M113 122 l7 -5', role: 'ambient' },
+  shadow(79, 162, 59),
 ]
 
 /**
@@ -134,11 +135,16 @@ const SPEAR_JUG: Stroke[] = [
  * The accent is the blade.
  */
 const TYRION_AXE: Stroke[] = [
-  { d: 'M44 152 L112 40 M50 154 L117 43' },
-  { d: 'M104 46 Q88 40 82 56 Q90 72 108 66 L112 56', role: 'accent' },
-  { d: 'M117 43 L124 34 L128 40 L120 48' },
-  { d: 'M50 144 l6 4 M54 138 l6 4', role: 'soft' },
-  { d: 'M94 52 l5 -3 M96 61 l5 -3', role: 'ambient' },
+  { d: 'M27 145 L109 22 L119 30 L38 153 Z' },
+  { d: 'M102 32 L119 41 L130 29 L120 19 L114 26' },
+  { d: 'M98 39 Q66 47 39 21 Q20 49 23 87 Q59 65 78 71 Z', role: 'accent' },
+  { d: 'M46 27 Q34 43 33 80' },
+  {
+    d: 'M46 135 L36 128 M51 126 L41 120 M57 117 L47 111 M64 107 L54 102 M69 98 L59 93',
+    role: 'soft',
+  },
+  { d: 'M57 59 l19 -11 M62 65 l22 -13 M45 56 l13 -8', role: 'ambient' },
+  { d: circle(92, 45, 3) },
 ]
 
 /**
@@ -309,15 +315,18 @@ const TANKARD_CAGE: Stroke[] = [
       { d: 'M50 40 V150 M70 40 V150 M90 40 V150 M110 40 V150', role: 'soft' },
       CAGE_RAIL,
     ],
-    'translate(64 14) scale(0.55)',
+    'translate(59 1) scale(0.65)',
   ),
-  { d: 'M36 104 V144 Q60 154 84 144 V104' },
-  { d: ellipse(60, 104, 24, 6) },
-  { d: ellipse(60, 106, 20, 4), role: 'accent' },
-  { d: 'M84 112 Q102 114 100 128 Q98 140 84 138' },
-  { d: 'M36 118 Q60 126 84 118 M36 134 Q60 142 84 134', role: 'soft' },
-  { d: 'M72 112 l5 -3 M74 126 l5 -3 M72 140 l5 -3', role: 'ambient' },
-  shadow(64, 156, 34),
+  { d: ellipse(45, 88, 26, 10) },
+  { d: 'M22 92 Q45 77 68 92 Q45 104 22 92 Z', role: 'accent' },
+  { d: 'M19 88 L14 143 Q44 160 76 143 L71 88' },
+  { d: 'M73 108 C116 93 118 141 76 140 M74 116 C103 105 103 134 75 132' },
+  {
+    d: 'M18 105 Q46 119 72 105 M15 133 Q47 148 75 133 M31 111 L29 137 M55 112 L57 137',
+    role: 'soft',
+  },
+  { d: 'M62 122 l7 -4 M62 131 l8 -4', role: 'ambient' },
+  shadow(57, 161, 49),
 ]
 /**
  * Rorge: the cage on its wagon side on, wheels and shaft, for the noseless
@@ -1342,12 +1351,12 @@ export const riverlandsRedrawn: Redrawings = {
       chapter: 121,
       value: [
         CAGE_BOX,
-        { d: 'M50 40 V150 M110 40 V150 M70 40 V96 M90 40 V96', role: 'soft' },
+        { d: 'M50 40 V101 M110 40 V150 M70 40 V96 M90 40 V96', role: 'soft' },
         CAGE_RAIL,
-        { d: 'M70 96 L52 104 V158 L70 150' },
-        { d: 'M61 100 V154', role: 'soft' },
-        { d: circle(90, 124, 10), role: 'accent' },
-        { d: circle(90, 124, 6.5), role: 'soft' },
+        { d: 'M70 96 L19 110 V167 L70 150 M21 119 L69 105 M21 154 L69 140' },
+        { d: 'M36 116 V150 M53 111 V146', role: 'soft' },
+        { d: circle(90, 124, 17), role: 'accent' },
+        { d: circle(90, 124, 11), role: 'soft' },
         {
           d: 'M132 60 l6 -4 M132 80 l6 -4 M132 100 l6 -4 M132 120 l6 -4',
           role: 'ambient',

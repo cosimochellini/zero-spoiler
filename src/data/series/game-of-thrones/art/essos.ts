@@ -40,13 +40,14 @@ export const DRAGON_SIGIL: Stroke[] = [
  * its shadow, and his death share it.
  */
 const BANNER: Stroke[] = [
-  { d: `${circle(36, 20, 4)} M36 24 V150` },
-  { d: 'M36 32 H124' },
-  { d: 'M48 32 V124 L80 110 L112 124 V32' },
-  { d: 'M60 36 Q58 76 62 116 M100 36 Q102 76 98 116', role: 'soft' },
-  ...DRAGON_SIGIL,
+  { d: `${circle(23, 18, 6)} M19 23 V150 H27 V23` },
   {
-    d: 'M104 44 l5 -3 M104 58 l5 -3 M104 72 l5 -3 M104 86 l5 -3 M104 100 l5 -3',
+    d: 'M27 29 Q59 17 88 29 Q110 36 147 23 L136 81 L145 136 Q112 151 81 137 Q56 127 27 139 Z',
+  },
+  { d: 'M35 34 V130 M42 32 V128 M131 37 L123 82 L131 132', role: 'soft' },
+  ...moved(DRAGON_SIGIL, 'translate(84 80) scale(1.32) translate(-80 -92)'),
+  {
+    d: 'M131 58 l8 -6 M129 69 l7 -5 M131 103 l5 -4 M133 118 l5 -4',
     role: 'ambient',
   },
 ]
@@ -780,27 +781,26 @@ const STAFF_AND_BOX: Stroke[] = [
  * staff's are hatched.
  */
 const STAFF_AND_SWORD: Stroke[] = [
-  ...moved([{ d: STAFF_OUTLINE }, ...STAFF_GRAIN], 'translate(-34 0)'),
-  ...moved(SCABBARDED_SWORD, 'translate(64 0) rotate(-32 80 150)'),
+  ...moved([{ d: STAFF_OUTLINE }, ...STAFF_GRAIN], 'translate(-51 0)'),
+  ...moved(SCABBARDED_SWORD, 'translate(56 0) rotate(-26 80 150)'),
   { d: 'M14 150 H146', role: 'ambient' },
   shadow(82, 156, 56),
 ]
 
 /** The low block in 3/4 that Missandei's collar rests on, in every drawing. */
 const COLLAR_BLOCK: Stroke[] = [
-  { d: 'M20 150 V140 H124 V150 Z M124 150 L140 142 V132 L124 140' },
-  { d: 'M20 140 L36 132 H140', role: 'soft' },
-  { d: 'M128 146 l8 -4', role: 'ambient' },
+  { d: 'M10 132 L30 115 M130 115 H147 V136 L128 152 H10 V132' },
+  { d: 'M10 132 H48 M74 132 H128 L147 115 M128 132 V152' },
+  { d: 'M20 143 H92 M133 144 l10 -9', role: 'soft' },
 ]
 
-/** The hinge at the back of the collar, which every drawing of it keeps. */
-const COLLAR_HINGE: Stroke = { d: 'M76 99 h8 v6 h-8 Z M80 99 v6', role: 'soft' }
-/** The hatching on the collar band's turned-away side. */
-const COLLAR_HATCH: Stroke = {
-  d: 'M110 126 l6 -3 M118 120 l4 -3',
-  role: 'ambient',
-}
-
+/** Both halves turn on the same hinge. */
+const COLLAR_BAND: Stroke[] = [
+  { d: 'M24 89 C22 31 137 31 136 89 M34 90 C35 50 125 50 126 90' },
+  { d: 'M70 38 H90 V60 H70 Z M80 38 V60', role: 'soft' },
+  { d: 'M24 89 V106 Q26 120 54 126 M136 89 V106 Q134 120 106 126' },
+  { d: 'M115 113 l15 -8 M118 119 l10 -5', role: 'ambient' },
+]
 /**
  * Missandei: the slave collar she wears as Kraznys's interpreter (the Game
  * of Thrones Wiki has it as her "obligatory slave collar" in her first
@@ -810,26 +810,23 @@ const COLLAR_HATCH: Stroke = {
  * accent is the clasp.
  */
 const STANDING_COLLAR: Stroke[] = [
-  { d: ellipse(80, 118, 44, 16) },
-  { d: 'M36 118 V125 A44 16 0 0 0 124 125 V118' },
-  { d: ellipse(80, 117, 37, 11), role: 'soft' },
-  COLLAR_HINGE,
-  COLLAR_HATCH,
-  { d: 'M74 130 h12 v12 h-12 Z M80 134 v4', role: 'accent' },
+  ...COLLAR_BAND,
+  {
+    d: 'M24 89 Q28 105 68 107 M136 89 Q132 105 92 107 M54 126 L68 128 M106 126 L92 128',
+  },
+  { d: 'M34 90 Q58 107 126 90', role: 'soft' },
+  { d: 'M68 100 H92 V132 H68 Z M80 110 V121', role: 'accent' },
   ...COLLAR_BLOCK,
-  shadow(80, 156, 64),
+  { d: 'M48 132 H68' },
+  shadow(80, 162, 63),
 ]
 
 /** The collar sprung open at the front, its clasp hanging undone. */
 const OPEN_COLLAR: Stroke[] = [
-  { d: 'M66 133.2 A44 16 0 1 1 94 133.2' },
-  {
-    d: 'M36 118 V125 A44 16 0 0 0 66 140.2 V133.2 M124 118 V125 A44 16 0 0 1 94 140.2 V133.2',
-  },
-  { d: 'M70 127.4 A37 11 0 1 1 90 127.4', role: 'soft' },
-  COLLAR_HINGE,
-  COLLAR_HATCH,
-  { d: 'M66 134 l-6 10 l10 5 l6 -10 Z M66 141 l3 2', role: 'accent' },
+  ...COLLAR_BAND,
+  { d: 'M24 89 Q28 102 54 106 V126 M136 89 Q132 102 106 106 V126' },
+  { d: 'M34 90 Q43 97 54 98 V106 M126 90 Q117 97 106 98 V106', role: 'soft' },
+  { d: 'M54 106 L77 117 L69 137 L46 126 Z M61 117 L65 125', role: 'accent' },
 ]
 
 /**
@@ -840,7 +837,8 @@ const OPEN_COLLAR: Stroke[] = [
 const FREED_COLLAR: Stroke[] = [
   ...OPEN_COLLAR,
   ...COLLAR_BLOCK,
-  shadow(80, 156, 64),
+  { d: 'M78 115 H106', role: 'soft' },
+  shadow(80, 162, 64),
 ]
 
 /**
@@ -884,15 +882,20 @@ const DROPPED_SCOURGE: Stroke[] = [
  * and spears. The accent is the helm's spike; its far side is hatched.
  */
 const HELM_AND_SPEAR: Stroke[] = [
-  { d: 'M28 142 Q28 102 58 98 Q88 102 88 142' },
-  { d: ellipse(58, 142, 32, 7) },
-  { d: 'M54 99 L58 74 L62 99', role: 'accent' },
-  { d: 'M30 126 Q58 134 86 126', role: 'soft' },
-  { d: 'M76 108 l6 -3 M80 118 l6 -3 M82 130 l5 -3', role: 'ambient' },
-  { d: 'M111 46 V150 M117 46 V150' },
-  { d: 'M114 12 Q125 30 118 46 H110 Q103 30 114 12 Z' },
-  { d: 'M114 18 V42 M110 52 H118 M110 57 H118', role: 'soft' },
-  shadow(78, 154, 52),
+  { d: 'M13 136 Q10 62 59 55 Q107 64 105 136' },
+  { d: ellipse(59, 136, 46, 13) },
+  { d: ellipse(59, 136, 36, 7), role: 'soft' },
+  { d: 'M50 56 L59 12 L68 56 Z', role: 'accent' },
+  { d: 'M15 111 Q59 93 103 111 M14 120 Q59 100 104 120' },
+  { d: 'M54 57 Q45 72 46 102 M64 57 Q74 72 72 102', role: 'soft' },
+  { d: 'M78 80 l8 -6 M82 89 l10 -7 M86 99 l10 -7', role: 'ambient' },
+  { d: 'M124 62 V151 H134 V62 M120 53 H138 V62 H120 Z' },
+  { d: 'M129 9 Q150 37 137 53 H121 Q109 36 129 9 Z' },
+  {
+    d: 'M129 17 V51 M124 75 L134 70 M124 84 L134 79 M124 93 L134 88',
+    role: 'soft',
+  },
+  shadow(78, 159, 61),
 ]
 
 /** Grazdan mo Eraz's chest: the box in 3/4 and its domed lid thrown back. */
@@ -951,7 +954,7 @@ const FALLEN_BARREL: Stroke[] = [
  * A golden hilt in the shape of a woman, upright at x 80 from y 20 to 58,
  * with no face: the head, the shoulders, the waist and the hips.
  */
-const WOMAN_HILT = `${circle(80, 17, 5)} M77 23 Q67 28 73 38 Q77 44 72 50 Q69 56 76 59 M83 23 Q93 28 87 38 Q83 44 88 50 Q91 56 84 59`
+const WOMAN_HILT = `${circle(80, 16, 7)} M77 23 L76 27 Q64 27 72 36 L75 41 Q64 48 73 60 M83 23 L84 27 Q96 27 88 36 L85 41 Q96 48 87 60 M75 41 H85 M80 51 V60`
 
 /**
  * Daario Naharis: his arakh and his Myrish stiletto crossed, their golden
@@ -960,26 +963,24 @@ const WOMAN_HILT = `${circle(80, 17, 5)} M77 23 Q67 28 73 38 Q77 44 72 50 Q69 56
  * hatched.
  */
 const CROSSED_BLADES: Stroke[] = [
-  ...moved(
-    [
-      { d: 'M68 60 H92' },
-      {
-        d: 'M76 62 Q72 100 88 128 Q98 144 92 154 Q108 136 96 116 Q86 96 86 62',
-      },
-      { d: 'M90 120 l4 -3 M88 104 l4 -3 M86 88 l4 -3', role: 'ambient' },
-    ],
-    'rotate(-24 80 100)',
-  ),
-  ...moved(
-    [
-      { d: 'M70 60 H90 M77 62 L80 154 L83 62' },
-      { d: 'M80 64 V146', role: 'soft' },
-    ],
-    'rotate(24 80 100)',
-  ),
-  { d: WOMAN_HILT, transform: 'rotate(-24 80 100)', role: 'accent' },
-  { d: WOMAN_HILT, transform: 'rotate(24 80 100)', role: 'soft' },
-  shadow(80, 160, 40),
+  {
+    d: 'M35 69 Q68 130 106 132 Q130 135 137 157 Q151 120 107 110 Q70 103 53 59 Z',
+  },
+  { d: 'M46 69 Q66 110 106 120 Q129 126 136 141', role: 'soft' },
+  { d: 'M102 116 l5 -4 M112 119 l6 -5 M122 123 l7 -5', role: 'ambient' },
+  { d: 'M25 73 L61 53 M99 53 L135 73' },
+  { d: 'M108 59 L79 97 M121 65 L95 106 M62 112 L27 158 L78 124' },
+  { d: 'M114 64 L87 101 M69 118 L38 147', role: 'soft' },
+  {
+    d: WOMAN_HILT,
+    transform: 'translate(44 63) rotate(-30) translate(-80 -60)',
+    role: 'accent',
+  },
+  {
+    d: WOMAN_HILT,
+    transform: 'translate(116 63) rotate(30) translate(-80 -60)',
+  },
+  shadow(84, 166, 55),
 ]
 
 /**
@@ -1105,8 +1106,14 @@ const PIT_DAGGER: Stroke[] = [
  * (episode 71).
  */
 const FALLEN_COLLAR: Stroke[] = [
-  ...COLLAR_BLOCK,
-  ...moved(OPEN_COLLAR, 'translate(-14 22) rotate(-20 80 120) scale(0.9)'),
+  ...moved(
+    [...COLLAR_BLOCK, { d: 'M30 115 H130 M48 132 H74' }],
+    'translate(40 -50) scale(0.73)',
+  ),
+  ...moved(
+    OPEN_COLLAR,
+    'translate(65 115) rotate(-27) scale(0.76) translate(-80 -86)',
+  ),
   { d: 'M8 158 H152', role: 'ambient', dashed: true },
 ]
 
@@ -1278,7 +1285,7 @@ const BEAST_HELM: Stroke[] = [
  * Meereen cast (#1855) and the sixth's Meereen and Dothraki cast (#1956).
  */
 export const ESSOS_DRAWINGS = {
-  'viserys-targaryen': [...BANNER, shadow(36, 153, 14)],
+  'viserys-targaryen': [...BANNER, shadow(29, 158, 24)],
   'drogo': [...BRAID, shadow(87, 168, 29)],
   'jorah-mormont': PLANTED_SWORD,
   'illyrio-mopatis': EGG_CHEST,
@@ -1531,13 +1538,10 @@ export const essosRedrawn: Redrawings = {
       episode: 6,
       chapter: 47,
       value: [
-        ...moved(BANNER, 'translate(120 0) rotate(-90 36 150)'),
-        { d: 'M104 44 L126 28 Q138 34 136 48 L112 60 Q100 56 104 44 Z' },
-        { d: ellipse(131, 38, 5, 10), role: 'soft' },
-        {
-          d: `M110 60 Q116 70 112 80 ${ellipse(112, 84, 10, 3)}`,
-          role: 'accent',
-        },
+        ...moved(softened(BANNER), 'translate(24 164) rotate(-90) scale(0.66)'),
+        { d: 'M64 34 L101 9 Q135 8 134 34 L99 52 Q69 55 64 34 Z' },
+        { d: ellipse(118, 22, 9, 11), role: 'soft' },
+        { d: `M74 47 Q66 50 60 55 ${ellipse(53, 59, 13, 4)}`, role: 'accent' },
         { d: 'M10 156 H150', role: 'ambient', dashed: true },
       ],
     },

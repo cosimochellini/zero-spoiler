@@ -373,25 +373,34 @@ const MANTLE: Stroke[] = [
  * Jon I (chapter 6).
  */
 /** The peg the cloak hangs from, and the rail it is set in. */
-const PEG_HOOK: Stroke = { d: 'M60 30 H100 M80 30 V40', role: 'soft' }
-const RAIL: Stroke = { d: 'M28 30 H132', role: 'ambient' }
+const PEG_HOOK: Stroke = { d: 'M72 30 V40 H88 V30', role: 'soft' }
+const RAIL: Stroke = {
+  d: 'M13 30 H147 V19 H13 Z M25 25 H46 M121 24 H132',
+  role: 'ambient',
+}
 const PEG: Stroke[] = [PEG_HOOK, RAIL]
 
 const BLACK_CLOAK: Stroke[] = [
-  PEG_HOOK,
-  { d: 'M66 44 Q80 38 94 44 Q112 70 118 148 Q80 156 42 148 Q48 70 66 44' },
-  { d: 'M66 44 Q72 56 80 56 Q88 56 94 44', role: 'soft' },
+  ...PEG,
   {
-    d: `${circle(80, 58, 4)} M76 58 Q60 50 56 40 M84 58 Q100 50 104 40`,
+    d: 'M70 40 L44 48 L28 72 L36 70 L15 143 Q40 159 65 147 Q90 166 144 143 L125 70 L137 74 L116 47 L90 40',
+  },
+  {
+    d: 'M44 48 L43 65 L55 60 L60 76 L73 68 M116 47 L117 65 L105 60 L100 76 L87 68',
+  },
+  {
+    d: `${circle(80, 61, 10)} ${circle(80, 61, 4)} M70 59 L48 47 M90 59 L111 45`,
     role: 'accent',
   },
-  { d: 'M70 70 Q66 110 60 146 M90 70 Q96 110 100 146', role: 'soft' },
   {
-    d: 'M98 80 l8 -4 M100 94 l9 -4 M103 108 l9 -4 M105 122 l9 -4 M106 136 l9 -4 M50 100 l7 -4 M48 116 l7 -4 M46 132 l7 -4',
+    d: 'M73 78 L65 147 M87 78 L95 150 M57 85 Q54 120 33 142 M103 85 Q105 117 126 142',
+    role: 'soft',
+  },
+  {
+    d: 'M38 97 l12 -7 M34 115 l14 -8 M28 131 l14 -8 M111 89 l10 -6 M114 105 l11 -7 M119 119 l10 -5 M123 132 l10 -5',
     role: 'ambient',
   },
-  RAIL,
-  shadow(80, 156, 40),
+  shadow(80, 165, 61),
 ]
 
 /**
@@ -400,26 +409,26 @@ const BLACK_CLOAK: Stroke[] = [
  */
 const TORN_CLOAK: Stroke[] = [
   {
-    d: 'M66 44 Q80 38 94 44 Q110 70 114 140 L106 132 L100 146 L92 134 L84 148 L78 134 L70 146 L64 132 L56 144 L50 130 L44 140 Q48 70 66 44',
+    d: 'M72 40 L42 47 L30 70 L37 67 L16 149 L38 134 L42 151 L58 125 L69 145 L82 132 L105 148 L98 115 L103 70 L111 74 L97 45 L88 40',
   },
-  { d: 'M66 44 Q72 56 80 56 Q88 56 94 44', role: 'soft' },
-  { d: circle(80, 58, 4), role: 'accent' },
-  { d: 'M70 70 Q66 100 62 130 M90 70 Q94 100 98 132', role: 'soft' },
+  { d: 'M43 48 L55 64 L62 58 L67 69 M97 45 L88 64' },
+  { d: `${circle(78, 61, 9)} ${circle(78, 61, 3)}`, role: 'accent' },
+  { d: 'M66 76 L57 114 M84 76 L89 127 M51 79 L40 120', role: 'soft' },
   {
-    d: 'M98 80 l8 -4 M100 94 l9 -4 M103 108 l8 -4 M104 122 l8 -4 M50 100 l7 -4 M48 116 l7 -4',
+    d: 'M36 86 l11 -7 M32 103 l10 -6 M28 120 l10 -7 M89 90 l10 -5 M90 104 l9 -6',
     role: 'ambient',
   },
 ]
 
 /** The flail he swings, its chain hanging from the rail to an iron ball. */
 const FLAIL: Stroke[] = [
-  { d: 'M126 30 V96 M123 40 h6 M123 52 h6 M123 64 h6 M123 76 h6 M123 88 h6' },
-  { d: circle(126, 104, 7) },
+  { d: 'M129 30 V96 M123 42 H135 M123 56 H135 M123 70 H135 M124 83 H134' },
+  { d: circle(129, 111, 14) },
 ]
 
 /** The fire on the flail's ball. */
 const FLAME: Stroke = {
-  d: 'M120 112 Q108 100 116 84 Q118 94 122 96 Q120 82 128 70 Q134 84 130 96 Q136 92 138 82 Q146 100 132 112',
+  d: 'M119 127 Q105 113 113 78 L122 95 Q117 76 136 61 L137 92 L149 77 Q159 115 138 129',
 }
 
 /**
@@ -551,27 +560,31 @@ const KNITTING_BASKET: Stroke[] = [
  * hoop.
  */
 const BUCKET: Stroke[] = [
-  { d: ellipse(64, 104, 26, 8) },
-  { d: 'M38 104 L44 148 Q64 156 84 148 L90 104' },
-  { d: 'M40 118 Q64 126 88 118', role: 'accent' },
-  { d: 'M43 138 Q64 146 85 138', role: 'soft' },
-  { d: 'M54 112 L56 150 M74 112 L72 150', role: 'soft' },
-  { d: 'M82 112 l5 -3 M82 128 l5 -3', role: 'ambient' },
+  { d: ellipse(56, 85, 44, 14) },
+  { d: ellipse(56, 85, 35, 8), role: 'soft' },
+  { d: 'M12 85 L22 145 Q59 159 91 145 L100 85' },
+  { d: 'M14 101 Q55 124 98 101 L96 112 Q56 132 16 112 Z', role: 'accent' },
+  {
+    d: 'M20 133 Q56 149 93 133 M35 98 L40 150 M73 98 L69 150 M55 123 V149',
+    role: 'soft',
+  },
+  { d: 'M80 126 l11 -7 M80 135 l9 -6', role: 'ambient' },
 ]
 
 /** The stall post and the hayfork leaning on it. */
 const HAYFORK: Stroke[] = [
-  { d: 'M110 150 L124 40' },
+  { d: 'M104 150 L113 63 L122 65 L114 150 Z' },
   {
-    d: 'M114 44 Q124 36 134 44 M116 44 L112 24 M124 40 L124 20 M132 44 L136 24',
+    d: 'M116 64 Q90 58 88 21 Q95 47 113 49 L117 12 L122 50 Q140 47 149 20 Q146 57 119 65',
   },
-  { d: 'M128 150 V30 M134 150 V34', role: 'soft' },
+  { d: 'M134 150 V62 M144 150 V51' },
+  { d: 'M114 74 L120 76 M113 83 L119 85 M139 75 V122', role: 'soft' },
 ]
 
 const STABLE: Stroke[] = [
   ...BUCKET,
   ...HAYFORK,
-  { d: 'M92 150 q4 -8 8 0 q4 -10 8 0 q4 -6 8 0', role: 'ambient' },
+  { d: 'M93 151 L100 130 M97 151 L116 137 M100 150 L128 146', role: 'ambient' },
   shadow(70, 156, 34),
 ]
 
@@ -970,7 +983,7 @@ export const winterfellRedrawn: Redrawings = {
       value: [
         ...PEG,
         {
-          d: `M80 40 Q70 52 76 62 M80 40 Q90 52 84 62 ${circle(80, 66, 4)}`,
+          d: `M74 40 C41 59 50 99 70 108 M86 40 C119 59 110 99 90 108 ${circle(80, 121, 16)} ${circle(80, 121, 8)} M52 63 L63 69 M51 82 L62 80 M108 63 L97 69 M109 82 L98 80`,
           role: 'accent',
         },
         { d: 'M40 156 H120', role: 'ambient', dashed: true },
@@ -997,7 +1010,7 @@ export const winterfellRedrawn: Redrawings = {
       value: [
         ...moved(
           TORN_CLOAK,
-          'translate(0 80) scale(1 0.55) rotate(-90 80 100)',
+          'translate(76 103) rotate(-76) scale(0.84) translate(-66 -95)',
         ),
         {
           d: `M90 160 Q104 166 116 158 Q126 152 136 157 ${circle(142, 157, 6)}`,
@@ -1184,9 +1197,12 @@ export const winterfellRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...moved(BUCKET, 'rotate(-90 64 128) translate(-4 -18)'),
+        ...moved(BUCKET, 'translate(62 111) rotate(-82) translate(-56 -112)'),
         ...HAYFORK,
-        { d: 'M14 150 q4 -6 8 0 q4 -8 8 0 q4 -6 8 0', role: 'ambient' },
+        {
+          d: 'M8 152 L27 125 M11 133 L25 140 M23 158 L37 146 M16 115 L29 120',
+          role: 'ambient',
+        },
         shadow(64, 156, 44),
       ],
     },
