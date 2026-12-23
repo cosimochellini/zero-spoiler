@@ -191,7 +191,7 @@ const FACTS = [
   {
     owner: 'hibari',
     field: 'chronicle',
-    shows: 'The Prince says no',
+    shows: 'Grus says no',
     episode: 1090,
     chapter: 1061,
   },

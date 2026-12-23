@@ -236,8 +236,24 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
     },
     // Shaiapouf meets Neferpitou outside the nest and names Menthuthuyoupi,
     // still in his egg, in chapter 202 / episode 86; the King is born here
-    // and named at the Queen's death in chapter 215 / episode 92.
-    filedHere: ['shaiapouf', 'menthuthuyoupi', 'meruem'],
+    // and named at the Queen's death in chapter 215 / episode 92. The Queen is
+    // first seen in an unnamed cave, in chapter 185 / episode 76.
+    filedHere: [
+      'chimera-ant-queen',
+      'shaiapouf',
+      'menthuthuyoupi',
+      'meruem',
+      'colt',
+      'peggy',
+      'cheetu',
+      'bihorn',
+      'bloster',
+      'welfin',
+      'hagya',
+      'flutter',
+      'neferpitou',
+      'dr-lee',
+    ],
   },
   'd2-manufacturing-plant': {
     form: 'building',
@@ -251,7 +267,7 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
       it: 'Gon scambia le grotte per il nido delle formiche, ma Kaito gli spiega che le formiche non fanno il nido nelle buche. Dentro c’è una fabbrica di droga, che si pensa sia nota solo ai capi di NGL. Le formiche l’hanno scoperta e hanno ucciso chi ci lavorava.',
       en: 'Gon takes the caves for the ants’ nest, but Kite tells him the ants do not nest in holes. Inside is a drug factory, which only NGL’s leaders are thought to know about. The ants have found it and killed the people who worked there.',
     },
-    filedHere: [],
+    filedHere: ['yunju'],
   },
   'republic-of-rokario': {
     form: 'country',
@@ -279,7 +295,7 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
       it: 'Killua porta qui Gon dopo che Netero gli ha detto che due assassini li aspettano in questa città. Un messaggio su una bacheca della città sfida i ragazzi, e lì Pahm si presenta a loro. Gon e Killua si allenano qui e dividono un appartamento con Pahm.',
       en: 'Killua brings Gon here after Netero tells him that two assassins are waiting for them in this city. A message on a board in town challenges the boys, and Palm introduces herself to them there. Gon and Killua train here and share an apartment with Palm.',
     },
-    filedHere: [],
+    filedHere: ['palm-siberia', 'knuckle-bine', 'shoot-mcmahon', 'gyro'],
   },
   'pata-city': {
     form: 'city',
@@ -307,7 +323,7 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
       it: 'Se ne parla insieme a NGL quando il gruppo di Kaito cerca il punto in cui la formica è arrivata a riva. Dopo aver lasciato il nido, il re e le sue guardie reali lo raggiungono.',
       en: 'It comes up beside NGL when Kite’s group works out where the ant came ashore. After leaving the nest, the King and his Royal Guards reach it.',
     },
-    filedHere: [],
+    filedHere: ['ikalgo', 'remora'],
   },
   'royal-palace-of-east-gorteau': {
     form: 'building',
@@ -321,7 +337,7 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
       it: 'Il re atterra nel cortile e uccide i soldati che lo minacciano. All’interno, il capo del paese liquida una telefonata sugli intrusi. Un soldato che sa usare il Nen si para davanti al re e alle sue guardie reali.',
       en: 'The King lands in the courtyard and kills the soldiers who threaten him. Inside, the country’s leader waves off a call about intruders. A soldier who can use Nen stands in the way of the King and his Royal Guards.',
     },
-    filedHere: [],
+    filedHere: ['komugi', 'bizeff', 'taragetter'],
   },
   'tri-orb-hotel': {
     form: 'building',
@@ -353,7 +369,7 @@ export const CHIMERA_ANT_PLACES: Record<
       it: 'Una città che non compare nei registri ufficiali.',
       en: 'A city outside official records.',
     },
-    filedHere: [],
+    filedHere: ['pell'],
   },
   'peijin': {
     form: 'city',
@@ -406,7 +422,14 @@ export const CHIMERA_ANT_PLACES: Record<
       it: 'Gon e Killua ci arrivano da Greed Island e trovano Kaito. Lui e il suo gruppo lavorano qui da tre anni per il governo, studiando gli animali e cercando nuove specie.',
       en: 'Gon and Killua arrive from Greed Island and find Kite. He and his team have worked here for three years for the government, studying the wildlife and looking for new species.',
     },
-    filedHere: [],
+    filedHere: [
+      'lin-koshi',
+      'podungo-lapoy',
+      'spinner-clow',
+      'banana-kavaro',
+      'monta-yuras',
+      'stick-dinner',
+    ],
   },
   'ngl': {
     form: 'country',
@@ -420,6 +443,17 @@ export const CHIMERA_ANT_PLACES: Record<
       it: 'Se ne parla quando il gruppo di Kaito cerca il punto in cui la formica è arrivata a riva. I suoi abitanti hanno scelto di vivere nella natura.',
       en: 'It comes up when Kite’s group works out where the ant came ashore. Its people have chosen to live in nature.',
     },
-    filedHere: [],
+    filedHere: [
+      'pekuba',
+      'balda',
+      'rammot',
+      'pike',
+      'zazan',
+      'meleoron',
+      'baro',
+      'baital',
+      'morel-mackernasey',
+      'knov',
+    ],
   },
 }

@@ -79,6 +79,7 @@ const EXPECTED: Record<string, Expected> = {
       'role',
       'seat',
       'summary',
+      'visit',
     ],
     namesSaidEarly: true,
   },

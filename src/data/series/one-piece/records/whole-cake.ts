@@ -896,8 +896,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 907,
       name: { it: 'Tokikake', en: 'Tokikake' },
       summary: {
-        it: 'Un viceammiraglio della Marina con il cappello di feltro e il cappotto a quadri, che al Red Port si intromette scusandosi e scommette che Big Mom abbia già messo in conto una Marina sguarnita.',
-        en: 'A Marine vice admiral in a fedora and a checked coat, who at the Red Port cuts in with an apology and wagers that Big Mom has already counted on the Marines being short of men.',
+        it: 'Un viceammiraglio della Marina con il cappello di feltro e il cappotto a quadri, che al Red Port parla con Garp di due Imperatori che si alleano contro il nipote dello stesso Garp.',
+        en: 'A Marine vice admiral in a fedora and a checked coat, who at the Red Port talks with Garp about two Emperors joining forces against Garp’s grandson.',
       },
       visual: { art: 'tokikake', tint: 'ocher' },
     },
@@ -2745,8 +2745,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.gion,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È un viceammiraglio del quartier generale della Marina, conosciuta come Momousagi, e porta il cappotto sulle spalle come un mantello. Al Red Port, mentre la Reverie tiene la Marina occupata a scortare i reali, chiama Garp «Garp-chan» e lo rimprovera perché ride mentre due Imperatori danno la caccia a suo nipote. Riferisce la risposta di Sakazuki, che Wano è fuori dalla loro giurisdizione, e ammette di non aver mai pensato che Cappello di Paglia sarebbe diventato così grande.',
-        en: 'She is a vice admiral of Marine Headquarters, known as Momousagi, and wears her coat over her shoulders like a cape. At the Red Port, while the Reverie keeps the Marines busy guarding royalty, she calls Garp “Garp-chan” and tells him off for laughing while two Emperors go after his grandson. She passes on Sakazuki’s answer, that Wano lies outside their jurisdiction, and admits she never thought Straw Hat would grow so big.',
+        it: 'È un viceammiraglio del quartier generale della Marina, conosciuta come Momousagi, e porta il cappotto sulle spalle come un mantello. Al Red Port rimprovera Garp perché non si preoccupa mentre due Imperatori danno la caccia a suo nipote. La Marina non interverrà, perché Wano è fuori dalla sua giurisdizione.',
+        en: 'She is a vice admiral of Marine Headquarters, known as Momousagi, and wears her coat over her shoulders like a cape. At the Red Port she tells Garp off for not worrying while two Emperors go after his grandson. The Marines will not step in, since Wano lies outside their jurisdiction.',
       },
       status: [{ episode: 887, value: 'alive' }],
       affiliation: [
@@ -2762,8 +2762,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.tokikake,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È un viceammiraglio del quartier generale della Marina, conosciuto come Chaton, con un cappello di feltro e un cappotto a quadri. Al Red Port si intromette nella discussione di Gion chiedendo scusa, e dice che Big Mom ha di sicuro messo in conto una Marina a corto di uomini per via della Reverie. Chiama Sakazuki «il capo» e ricorda a Garp chi ha messo più scompiglio a Marineford: suo nipote.',
-        en: 'He is a vice admiral of Marine Headquarters, known as Chaton, in a fedora and a coat with a checked pattern. At the Red Port he cuts into Gion’s argument with an apology and says Big Mom has surely counted on the Reverie leaving the Marines short of men. He calls Sakazuki “the boss”, and reminds Garp who stirred up Marineford the most: his own grandson.',
+        it: 'È un viceammiraglio del quartier generale della Marina, conosciuto come Chaton, con un cappello di feltro e un cappotto a quadri. Al Red Port discute con Garp e Gion della possibilità che due Imperatori si alleino per uccidere il nipote di Garp, e resta per lo più tranquillo.',
+        en: 'He is a vice admiral of Marine Headquarters, known as Chaton, in a fedora and a coat with a checked pattern. At the Red Port he discusses with Garp and Gion whether two Emperors will join forces to kill Garp’s grandson, and he stays mostly relaxed about it.',
       },
       status: [{ episode: 887, value: 'alive' }],
       affiliation: [

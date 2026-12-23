@@ -1201,6 +1201,59 @@ describe('Whitebeard’s home island', () => {
   })
 })
 
+/** The pair where both media say whose son Ace is (#2378). */
+const PARENTAGE_TOLD = { chapter: 550, episode: 459 }
+
+/**
+ * The ways a text calls somebody Roger's child, as `asWords` reads them. A
+ * link to Roger reads as its id first: "son of the gold roger Pirate King".
+ */
+const ROGERS_CHILD = [
+  ...['son', 'child', 'heir'].flatMap((child) => [
+    `${child} of the Pirate King`,
+    `${child} of Roger`,
+    `${child} of Gold Roger`,
+    `${child} of Gol D Roger`,
+    `${child} of gold roger`,
+    `${child} of the gold roger`,
+    `Pirate King s ${child}`,
+    `Roger s ${child}`,
+    `Roger s unborn ${child}`,
+  ]),
+  'figlio del Re dei Pirati',
+  'figlio di Roger',
+  'figlio di Gold Roger',
+  'figlio di Gol D Roger',
+  'figlio di gold roger',
+  'figlio del gold roger',
+]
+
+/** Whether a text calls somebody Roger's child, in either language. */
+function tellsParentage({ text }: Text): boolean {
+  return LOCALES.some((locale) => {
+    const words = asWords(text[locale])
+
+    return ROGERS_CHILD.some((phrase) => words.includes(` ${phrase} `))
+  })
+}
+
+describe('Ace’s parentage', () => {
+  it('is told by no text before the story says it', () => {
+    const { archive, placeWords } = ONE_PIECE_LOADED
+    const { texts } = scanOf(withFeatures(archive), placeWords)
+    const telling = texts.filter((text) => tellsParentage(text))
+    const early = telling.filter(
+      ({ chapter, episode, source }) =>
+        (source !== 'chapter' && episode < PARENTAGE_TOLD.episode)
+        || (source !== 'episode' && chapter < PARENTAGE_TOLD.chapter),
+    )
+
+    // Later texts do say it, so the pattern is known to match.
+    expect(telling).not.toHaveLength(0)
+    expect(early.map(({ label }) => label)).toStrictEqual([])
+  })
+})
+
 /**
  * Short names pinned to the gate of the record each names, as its record
  * files it (#2243): a word of the name (Oden of Kozuki Oden) or a name added

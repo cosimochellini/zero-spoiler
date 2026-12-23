@@ -1183,7 +1183,7 @@ const retained = {
     type: { en: 'Assailant', it: 'Aggressore' },
     summary: {
       en: 'Im attacks Cobra during the audience at Mary Geoise.',
-      it: 'Im attacca Cobra durante l’udienza a Marijoa.',
+      it: 'Im attacca Cobra durante l’udienza a Mary Geoise.',
     },
   },
   aceLuffy: {
