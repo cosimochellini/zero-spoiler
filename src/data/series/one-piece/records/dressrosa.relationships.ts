@@ -1122,8 +1122,8 @@ const retained = {
     character: 'gambia',
     type: { en: 'Pirate opponent', it: 'Avversario pirata' },
     summary: {
-      en: 'Maynard defeats Gambia after the pirate discovers his Marine affiliation.',
-      it: 'Maynard sconfigge Gambia dopo che il pirata scopre la sua appartenenza alla Marina.',
+      en: 'Maynard knocks Gambia out after the pirate overhears his report.',
+      it: 'Maynard mette fuori combattimento Gambia dopo che il pirata ha sentito il suo rapporto.',
     },
   },
   mayBarto: {
@@ -1935,8 +1935,8 @@ const retained = {
     character: 'nami',
     type: { en: 'Rescuer', it: 'Soccorritrice' },
     summary: {
-      en: 'Nami promises Mocha that she will take her home.',
-      it: 'Nami promette a Mocia che la riporterà a casa.',
+      en: 'Nami decides to save Mocha and the other children.',
+      it: 'Nami decide di salvare Mocia e gli altri bambini.',
     },
   },
   mochaChopper: {
@@ -2213,8 +2213,8 @@ const retained = {
     character: 'maynard',
     type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
     summary: {
-      en: 'Maynard defeats Gambia after he discovers the undercover Marine.',
-      it: 'Maynard sconfigge Gambia dopo che scopre il marine sotto copertura.',
+      en: 'Maynard knocks Gambia out after Gambia overhears his report.',
+      it: 'Maynard mette fuori combattimento Gambia dopo che questi ha sentito il suo rapporto.',
     },
   },
   tankRiku: {
@@ -2309,8 +2309,8 @@ const retained = {
     character: 'viola',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'Viola helps Scarlett keep her new family life hidden from the public.',
-      it: 'Viola aiuta Scarlet a tenere nascosta al pubblico la sua nuova vita familiare.',
+      en: 'Viola visits Scarlett’s new family from time to time.',
+      it: 'Viola va a trovare la nuova famiglia di Scarlet di tanto in tanto.',
     },
   },
   scarDiam: {
