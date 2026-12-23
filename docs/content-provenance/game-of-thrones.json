@@ -2918,10 +2918,12 @@
       "https://gameofthrones.fandom.com/wiki/Winter_Is_Coming",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_12",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Isola_dell'Orso",
-      "https://gameofthrones.fandom.com/wiki/The_Broken_Man"
+      "https://gameofthrones.fandom.com/wiki/The_Broken_Man",
+      "https://gameofthrones.fandom.com/wiki/Winter_Is_Coming/Appearances",
+      "https://iceandfire.fandom.com/wiki/Bear_Island"
     ],
     "unverified": [
-      "Show gate: Jorah's line in episode 1 is taken from a fan transcript matched to the Fandom ref GOT101; the episode was not viewed.",
+      "Show gate: the Bear Island page says Jorah states he is from the island (ref \"Winter Is Coming\"), and that episode's appearance list mentions it; episode not viewed.",
       "Book gate: Eddard II, where Ned recalls riding to Bear Island; checked against the text, not against the wiki's footnotes alone. No earlier chapter names it (Daenerys II, a lead, does not).",
       "Visit (#1985), show only: Jon, Sansa and Davos before Lyanna Mormont at 57, ordered by 344. Episode not viewed."
     ]
@@ -2932,10 +2934,12 @@
       "https://gameofthrones.fandom.com/wiki/Cripples,_Bastards,_and_Broken_Things",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_19",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#La_Barriera",
-      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf"
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf",
+      "https://gameofthrones.fandom.com/wiki/Cripples,_Bastards,_and_Broken_Things/Appearances",
+      "https://iceandfire.fandom.com/wiki/Eastwatch-by-the-Sea"
     ],
     "unverified": [
-      "Show gate: Thorne's line in episode 4, from a fan transcript matched to the Fandom ref GOT104; season 1 says only \"Eastwatch\".",
+      "Show gate: the appearance list of \"Cripples, Bastards, and Broken Things\" (episode 4) mentions Eastwatch-by-the-Sea, and the place's page cites ref GOT104 for the short name. No quoted line was found and the episode was not viewed.",
       "Italian: \"Forte Orientale\" is Italian Wikipedia's form; the dub form is unconfirmed.",
       "Stage (#1236): destroyed with its stretch of the Wall in episode 67 (Fandom ref GOT707), the show's alone, ordered by chapter 344. Episode not viewed."
     ]
@@ -2946,11 +2950,15 @@
       "https://gameofthrones.fandom.com/wiki/Cripples,_Bastards,_and_Broken_Things",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_24",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Pyke",
-      "https://gameofthrones.fandom.com/wiki/The_Night_Lands"
+      "https://gameofthrones.fandom.com/wiki/The_Night_Lands",
+      "https://gameofthrones.fandom.com/wiki/Cripples,_Bastards,_and_Broken_Things/Appearances",
+      "https://gameofthrones.fandom.com/wiki/Jory_Cassel",
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_4",
+      "https://iceandfire.fandom.com/wiki/Pyke"
     ],
     "unverified": [
-      "Show gate: Jory's line on the siege of Pyke in episode 4, from a fan transcript matched to the Fandom ref GOT104.",
-      "Book gate: Bran IV, the first chapter that names the castle (Jon III names the person Cotter Pyke); checked against the text.",
+      "Show gate: the appearance list of \"Cripples, Bastards, and Broken Things\" (episode 4) mentions Pyke, and the Jory Cassel page has Jaime and Jory recall the siege of Pyke (ref GOT104). No quoted line with the name was found and the episode was not viewed.",
+      "Book gate: Bran IV (site chapter 25), checked against the text; Jon III names the person Cotter Pyke. The wiki lists Pyke among the places of site chapter 5 already (Eddard I, Chapter 4); the gate stays at 25 (owner, #2276).",
       "Region: the Iron Islands are a region, not a record, so Pyke's region label does not name a record before it opens (owner, #1248).",
       "Visit 12 / 85 (#1469): Theon comes home (\"The Night Lands\", Theon I); not viewed."
     ]
@@ -2961,10 +2969,12 @@
       "https://gameofthrones.fandom.com/wiki/A_Golden_Crown",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_14",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Porto_Bianco",
-      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_15"
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_15",
+      "https://gameofthrones.fandom.com/wiki/A_Golden_Crown/Appearances",
+      "https://iceandfire.fandom.com/wiki/White_Harbor"
     ],
     "unverified": [
-      "Show gate: Ros's line in episode 6, from a fan transcript matched to the Fandom ref GOT106.",
+      "Show gate: the White Harbor page quotes Ros naming the city in \"A Golden Crown\" (ref GOT106), and that episode's appearance list mentions it; episode not viewed.",
       "Visit (#1985), books only: Davos II (287, Chapter 15); 53, at the same point of the stage, orders it. Rests on A Wiki of Ice and Fire's cached chapter synopsis; the chapter's own text was not read."
     ]
   },
@@ -2973,10 +2983,12 @@
       "https://gameofthrones.fandom.com/wiki/The_Neck",
       "https://gameofthrones.fandom.com/wiki/The_Pointy_End",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_4",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco",
+      "https://gameofthrones.fandom.com/wiki/Addam_Marbrand",
+      "https://iceandfire.fandom.com/wiki/Neck"
     ],
     "unverified": [
-      "Show gate: the messenger's line in episode 8, from a fan transcript matched to the Fandom ref GOT108.",
+      "Show gate: the Addam Marbrand page says a messenger reports Robb Stark's army across the Neck (ref GOT108). No quoted line was found and the episode was not viewed.",
       "Filed as named only (owner, #1035): the scenes there are set at Moat Cailin, a place of its own, and at Robb's camp.",
       "Italian: \"Incollatura\" is the books' form on Italian Wikipedia; the dub form is unconfirmed."
     ]
