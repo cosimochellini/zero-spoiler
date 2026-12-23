@@ -20,12 +20,6 @@
   "game-of-thrones": {
     "chronicle": {
       "lady-crane": "#1944",
-      "wun-weg-wun-dar-wun": "#1944",
-      "leathers": "#1944",
-      "alys-karstark": "#1944",
-      "sigorn": "#1944",
-      "patrek-of-kings-mountain": "#1944",
-      "gerrick-kingsblood": "#1944",
       "wolkan": "#1944",
       "arnolf-karstark": "#1944",
       "harald-karstark": "#1944",
@@ -51,26 +45,16 @@
     },
     "deathDrawing": {},
     "leadsNamed": {
-      "season-6:jon-snow": "#1944",
-      "season-6:melisandre": "#1944",
-      "season-6:alys-karstark": "#1944",
-      "season-6:arya-stark": "#1944",
       "season-6:waif": "#1944",
       "season-6:lady-crane": "#1944",
-      "season-6:sansa-stark": "#1944",
-      "season-6:ramsay-snow": "#1944",
-      "season-6:lyanna-mormont": "#1944",
       "season-6:barbrey-dustin": "#1944",
       "season-6:bran-stark": "#1944",
-      "season-6:night-king": "#1944",
-      "season-6:brynden-tully": "#1944",
       "season-6:asha-greyjoy": "#1944",
       "season-6:euron-greyjoy": "#1944",
       "season-6:daenerys-targaryen": "#1944",
       "season-6:moro": "#1944",
       "season-6:quentyn-martell": "#1944",
-      "season-6:doran-martell": "#1944",
-      "season-6:samwell-tarly": "#1944"
+      "season-6:doran-martell": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
