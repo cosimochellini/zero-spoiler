@@ -337,11 +337,11 @@ row (episode 44 / chapter 77). #2173 covers chapters 384–420. Bill and Shikaku
 gain their types at 388, Luini at 393, Morena at 408 and Furykov at 413.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
-and Yorknew City at their own gates (#924), those of Greed Island (#2094), those
-Chimera Ant first shows through chapter 222 (#2095), through chapter 260 (#2146)
-and through chapter 318 (#2147), those of the Election (#2096), and those Kakin
-first shows through chapter 370 (#2097), 383 (#2162) and 420 (#2173), with the
-two the Election shows before Kakin names them.
+and Yorknew City at their own gates (#924), those of Greed Island (#2094,
+#2154), those Chimera Ant first shows through chapter 222 (#2095), through
+chapter 260 (#2146) and through chapter 318 (#2147), those of the Election
+(#2096), and those Kakin first shows through chapter 370 (#2097), 383 (#2162)
+and 420 (#2173), with the two the Election shows before Kakin names them.
 
 A Nen ability is a record kind of its own (`ability`, #923), Hunter x Hunter's
 answer to the devil fruits. It opens at its own threshold, where the story first
@@ -1176,15 +1176,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 503                                                     |
+| Records                   | 504                                                     |
 | Characters                | 333                                                     |
-| Nen abilities             | 119                                                     |
+| Nen abilities             | 120                                                     |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 503, one per record, plus 189 redrawings of 128 records |
+| Line drawings             | 504, one per record, plus 189 redrawings of 128 records |
 | Chronicle stories         | 1076, for 333 characters                                |
-| Dated timelines           | 1706                                                    |
+| Dated timelines           | 1718                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |

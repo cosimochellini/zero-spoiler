@@ -646,11 +646,9 @@ export const yorknewCity: HunterSaga = {
         ...electionChronicles['ging-freecss'],
         ...kakinChronicles['ging-freecss'],
       ],
-      // He shapes bubbles of aura for Beyond's team in a game of Pip-Play,
-      // chapter 346 (#2097). His type is never told by chapter 370.
-      nen: [
-        { episode: 148, chapter: 346, value: 'unknown', source: 'chapter' },
-      ],
+      // The tape he left Gon rewinds and erases itself, wrapped in the aura he
+      // put in it, chapter 66 and episode 38 (#2154). His type is never told.
+      nen: [{ episode: 38, chapter: 66, value: 'unknown' }],
       role: [
         {
           episode: 37,
@@ -800,6 +798,12 @@ export const yorknewCity: HunterSaga = {
       affiliation: [NEON_GUARD],
     },
     'squala': {
+      // He says he is a Manipulator who has already given his orders, chapter
+      // 68. Episode 40 gives no type (#2154).
+      nen: [
+        { episode: 40, chapter: 68, value: 'unknown', source: 'episode' },
+        { episode: 40, chapter: 68, value: 'manipulator', source: 'chapter' },
+      ],
       relationships: yorknewCityRelationships.squala,
       chronicle: yorknewCityChronicles.squala,
       role: PLANT,
@@ -1006,9 +1010,16 @@ export const yorknewCity: HunterSaga = {
     },
     'feitan': {
       // Pain Packer and its Rising Sun burn Zazan, chapter 229 and episode
-      // 97 (#2146). His Nen row waits for Yorknew's.
+      // 97 (#2146).
       ability: [
         { episode: 97, chapter: 229, value: ['pain-packer', 'rising-sun'] },
+      ],
+      // He readies his Nen against the Shadow Beasts, chapter 77. No synopsis
+      // of episode 45 says so: the anime's row waits for his face-off with
+      // Nobunaga over Gon, episode 50 (#2154).
+      nen: [
+        { episode: 45, chapter: 77, value: 'unknown', source: 'chapter' },
+        { episode: 50, chapter: 92, value: 'unknown', source: 'episode' },
       ],
       relationships: yorknewCityRelationships.feitan,
       chronicle: [
@@ -1076,6 +1087,9 @@ export const yorknewCity: HunterSaga = {
       ],
     },
     'nobunaga': {
+      // Aura surrounds him as he faces Feitan over Gon, chapter 92; episode 50
+      // goes on to his En. His type is told only outside the story (#2154).
+      nen: [{ episode: 50, chapter: 92, value: 'unknown' }],
       relationships: yorknewCityRelationships.nobunaga,
       chronicle: [
         ...yorknewCityChronicles.nobunaga,
@@ -1099,9 +1113,10 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 45, chapter: 77, value: TROUPE }],
     },
     'phinks': {
-      // He readies Ripper Cyclotron in chapter 225 and kills an Ant with
-      // it in chapter 226, both in episode 96 (#2146).
-      nen: [{ episode: 96, chapter: 225, value: 'unknown' }],
+      // He tails Gon and Killua under Zetsu, unseen, chapter 90 and episode
+      // 49 (#2154).
+      nen: [{ episode: 49, chapter: 90, value: 'unknown' }],
+      // Ripper Cyclotron kills an Ant in chapter 226, episode 96 (#2146).
       ability: [{ episode: 96, chapter: 226, value: ['ripper-cyclotron'] }],
       relationships: yorknewCityRelationships.phinks,
       chronicle: [
@@ -1228,6 +1243,9 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 45, chapter: 77, value: SHADOW_BEASTS }],
     },
     'worm': {
+      // Shalnark, watching the fight, praises the Shadow Beasts' Nen,
+      // chapter 76; episode 44 shows the same fight (#2154).
+      nen: [{ episode: 44, chapter: 76, value: 'unknown' }],
       relationships: yorknewCityRelationships.worm,
       chronicle: yorknewCityChronicles.worm,
       role: SHADOW_BEAST,
@@ -1249,6 +1267,9 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 43, chapter: 75, value: SHADOW_BEASTS }],
     },
     'rabid-dog': {
+      // Shalnark, watching the fight, praises the Shadow Beasts' Nen,
+      // chapter 76; episode 44 shows the same fight (#2154).
+      nen: [{ episode: 44, chapter: 76, value: 'unknown' }],
       relationships: yorknewCityRelationships['rabid-dog'],
       chronicle: yorknewCityChronicles['rabid-dog'],
       role: SHADOW_BEAST,
@@ -1265,6 +1286,9 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 43, chapter: 75, value: SHADOW_BEASTS }],
     },
     'porcupine': {
+      // Shalnark, watching the fight, praises the Shadow Beasts' Nen,
+      // chapter 76; episode 44 shows the same fight (#2154).
+      nen: [{ episode: 44, chapter: 76, value: 'unknown' }],
       relationships: yorknewCityRelationships.porcupine,
       chronicle: yorknewCityChronicles.porcupine,
       role: SHADOW_BEAST,
@@ -1283,6 +1307,9 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 44, chapter: 76, value: SHADOW_BEASTS }],
     },
     'leech': {
+      // Shalnark, watching the fight, praises the Shadow Beasts' Nen,
+      // chapter 76; episode 44 shows the same fight (#2154).
+      nen: [{ episode: 44, chapter: 76, value: 'unknown' }],
       relationships: yorknewCityRelationships.leech,
       chronicle: yorknewCityChronicles.leech,
       role: SHADOW_BEAST,
@@ -1294,6 +1321,9 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 44, chapter: 76, value: SHADOW_BEASTS }],
     },
     'zepile': {
+      // Gon tells him the vase he made is wrapped in his own Nen, though he
+      // has never heard of it, chapter 87 and episode 48 (#2154).
+      nen: [{ episode: 48, chapter: 87, value: 'unknown' }],
       relationships: yorknewCityRelationships.zepile,
       chronicle: [
         ...yorknewCityChronicles.zepile,

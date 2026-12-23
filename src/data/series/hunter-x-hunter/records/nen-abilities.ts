@@ -194,6 +194,14 @@ export const NEN_ABILITIES: FiledAbilities = {
       en: 'Figures made of aura take the court as a dodgeball team. One of them acts as the referee.',
       it: 'Figure fatte di aura scendono in campo come squadra di palla avvelenata. Una di loro fa da arbitro.',
     }),
+    // Chapter 178 alone: no synopsis of episode 73 shows it (#2154).
+    {
+      ...ability(['lightning-palm', 'Lightning Palm'], [73, 178, 'vermilion'], {
+        en: 'Both palms strike the target and send an electric shock through the body. It does not knock an opponent out, but leaves them stunned for a few seconds.',
+        it: 'I due palmi colpiscono il bersaglio e gli trasmettono una scossa elettrica in tutto il corpo. Non mette fuori combattimento l’avversario, ma lo lascia stordito per qualche secondo.',
+      }),
+      source: 'chapter',
+    },
     ability(
       ['magical-esthetician', 'Magical Esthetician'],
       [72, 171, 'vermilion'],

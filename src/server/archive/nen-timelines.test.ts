@@ -11,6 +11,35 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 // Fixed scene pins for the reviewed dossiers. Each ability value lists the
 // links the character has by then.
 const TIMELINES: Timeline[] = [
+  // Rows earlier passes left out (#2154).
+  ['ging-freecss', 'nen', [[38, 66, 'unknown']]],
+  [
+    'squala',
+    'nen',
+    [
+      [40, 68, 'unknown', 'episode'],
+      [40, 68, 'manipulator', 'chapter'],
+    ],
+  ],
+  ['worm', 'nen', [[44, 76, 'unknown']]],
+  ['rabid-dog', 'nen', [[44, 76, 'unknown']]],
+  ['porcupine', 'nen', [[44, 76, 'unknown']]],
+  ['leech', 'nen', [[44, 76, 'unknown']]],
+  [
+    'feitan',
+    'nen',
+    [
+      [45, 77, 'unknown', 'chapter'],
+      [50, 92, 'unknown', 'episode'],
+    ],
+  ],
+  ['zepile', 'nen', [[48, 87, 'unknown']]],
+  ['phinks', 'nen', [[49, 90, 'unknown']]],
+  ['nobunaga', 'nen', [[50, 92, 'unknown']]],
+  ['silva', 'nen', [[52, 99, 'unknown']]],
+  ['tenftory', 'nen', [[148, 389, 'unknown', 'chapter']]],
+  ['bille', 'nen', [[148, 394, 'conjurer', 'chapter']]],
+  ['danjin', 'nen', [[148, 416, 'unknown', 'chapter']]],
   // Kakin, chapters 384–420 (#2173).
   [
     'tserriednich-hui-guo-rou',
@@ -124,7 +153,6 @@ const TIMELINES: Timeline[] = [
   ['saiyu', 'nen', [[139, 321, 'unknown']]],
   ['saiyu', 'ability', [[139, 321, 'priest-staff']]],
   ['marione', 'nen', [[148, 344, 'unknown', 'chapter']]],
-  ['ging-freecss', 'nen', [[148, 346, 'unknown', 'chapter']]],
   ['golem', 'nen', [[148, 347, 'unknown', 'chapter']]],
   ['sayird', 'nen', [[148, 361, 'emitter', 'chapter']]],
   ['sayird', 'ability', [[148, 361, 'little-eye', 'chapter']]],
@@ -162,7 +190,8 @@ const TIMELINES: Timeline[] = [
     'leorio-paradinight',
     'nen',
     [
-      [140, 325, 'unknown'],
+      [44, 76, 'unknown', 'chapter'],
+      [140, 325, 'unknown', 'episode'],
       [141, 326, 'emitter'],
     ],
   ],
@@ -267,7 +296,6 @@ const TIMELINES: Timeline[] = [
       ],
     ],
   ],
-  ['phinks', 'nen', [[96, 225, 'unknown']]],
   ['phinks', 'ability', [[96, 226, 'ripper-cyclotron']]],
   ['kalluto', 'ability', [[96, 226, 'dance-of-the-serpents-bite']]],
   [
@@ -402,8 +430,16 @@ const TIMELINES: Timeline[] = [
     'killua',
     'ability',
     [
-      [81, 191, 'thunderbolt'],
-      [119, 281, 'thunderbolt whirlwind speed-of-lightning'],
+      [73, 178, 'lightning-palm', 'chapter'],
+      [81, 191, 'thunderbolt', 'episode'],
+      [81, 191, 'lightning-palm thunderbolt', 'chapter'],
+      [119, 281, 'thunderbolt whirlwind speed-of-lightning', 'episode'],
+      [
+        119,
+        281,
+        'lightning-palm thunderbolt whirlwind speed-of-lightning',
+        'chapter',
+      ],
     ],
   ],
   [

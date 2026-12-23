@@ -882,10 +882,11 @@ const earlyExam: HunterSaga = {
       },
       status: [{ episode: 1, value: 'alive' }],
       nen: [
-        // His punch through the podium comes up under Ging, chapter 325 and
-        // episode 140 (#2096). The manga's Ten in Yorknew City, chapter 76,
-        // is #2154.
-        { episode: 140, chapter: 325, value: 'unknown' },
+        // He shows Gon and Killua his Ten in Yorknew City, chapter 76. The
+        // 2011 anime skips the scene, so its viewers first see his Nen when
+        // his punch comes up under Ging, episode 140 (#2154).
+        { episode: 44, chapter: 76, value: 'unknown', source: 'chapter' },
+        { episode: 140, chapter: 325, value: 'unknown', source: 'episode' },
         // Killua, watching the conference, guesses he is an Emitter, episode
         // 141 / chapter 326.
         { episode: 141, chapter: 326, value: 'emitter' },
@@ -1549,16 +1550,47 @@ const earlyExam: HunterSaga = {
       ],
       // The water turns sweet.
       nen: wingsPupil('transmuter'),
+      // Lightning Palm stuns one of the Bombers, chapter 178. No synopsis of
+      // episode 73 has him use it, so it is the manga's alone (#2154).
       // Chimera Ant (#2095): Thunderbolt stuns Rammot, chapter 191 and
       // episode 81.
       // Godspeed's two functions, Whirlwind and Speed of Lightning, against
       // Youpi, chapter 281 and episode 119 (#2147).
       ability: [
-        { episode: 81, chapter: 191, value: ['thunderbolt'] },
+        {
+          episode: 73,
+          chapter: 178,
+          value: ['lightning-palm'],
+          source: 'chapter',
+        },
+        {
+          episode: 81,
+          chapter: 191,
+          value: ['thunderbolt'],
+          source: 'episode',
+        },
+        {
+          episode: 81,
+          chapter: 191,
+          value: ['lightning-palm', 'thunderbolt'],
+          source: 'chapter',
+        },
         {
           episode: 119,
           chapter: 281,
           value: ['thunderbolt', 'whirlwind', 'speed-of-lightning'],
+          source: 'episode',
+        },
+        {
+          episode: 119,
+          chapter: 281,
+          value: [
+            'lightning-palm',
+            'thunderbolt',
+            'whirlwind',
+            'speed-of-lightning',
+          ],
+          source: 'chapter',
         },
       ],
       affiliation: [
