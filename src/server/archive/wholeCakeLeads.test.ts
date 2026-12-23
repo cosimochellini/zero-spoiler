@@ -801,19 +801,20 @@ describe('Napoleon’s stories', () => {
     )
 
   it('tells the sword at episode 818 and never to a chapter reader', () => {
-    expect(titles({ mode: 'episode', episode: 817 })).toStrictEqual([
-      'Yes, Mama',
-    ])
+    expect(titles({ mode: 'episode', episode: 817 })).toStrictEqual([])
     expect(titles({ mode: 'episode', episode: 818 })).toStrictEqual([
       'The sword in the hat',
-      'Yes, Mama',
     ])
-    expect(titles({ mode: 'chapter', chapter: 854 })).toStrictEqual([])
-    expect(titles({ mode: 'chapter', chapter: 855 })).toStrictEqual([
-      'Yes, Mama',
+    expect(titles({ mode: 'episode', episode: 820 })).toStrictEqual([
+      'Pieces of her soul',
+      'The sword in the hat',
+    ])
+    expect(titles({ mode: 'chapter', chapter: 852 })).toStrictEqual([])
+    expect(titles({ mode: 'chapter', chapter: 853 })).toStrictEqual([
+      'Pieces of her soul',
     ])
     expect(titles({ mode: 'chapter', chapter: 1100 })).toStrictEqual([
-      'Yes, Mama',
+      'Pieces of her soul',
     ])
   })
 })
