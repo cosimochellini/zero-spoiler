@@ -28,34 +28,39 @@ const CROWN_BAND: Stroke = { d: 'M34 112 V134 Q80 150 126 134 V112' }
  */
 const CROWN: Stroke[] = [
   CROWN_BAND,
-  { d: 'M34 112 Q80 128 126 112' },
-  { d: 'M34 112 Q80 96 126 112', role: 'soft' },
+  { d: 'M34 112 Q80 119 126 112' },
   {
-    d: 'M72 119.8 L80 84 L88 119.8 M51 116.8 L57 96 L63 118.9 M97 118.9 L103 96 L109 116.8',
+    d: 'M47 108 L56 106 M66 105 L74 104 M86 104 L94 105 M104 106 L113 108',
+    role: 'soft',
   },
   {
-    d: dots([
-      [80, 79],
-      [57, 91],
-      [103, 91],
-    ]),
+    d: 'M34 112 L30 79 Q49 120 57 77 Q70 117 80 54 Q90 117 103 77 Q111 120 130 79 L126 112',
   },
-  { d: 'M44 108 L48 95 L52 106.5 M108 106.5 L112 95 L116 108', role: 'soft' },
+  {
+    d: 'M42 110 Q53 115 58 98 Q65 114 72 109 M88 109 Q95 114 102 98 Q107 115 118 110',
+    role: 'soft',
+  },
+  { d: 'M80 87 L86 103 L80 114 L74 103 Z' },
+  { d: 'M38 93 L45 71 L50 98 M110 98 L115 71 L122 93', role: 'soft' },
+  { d: `${circle(80, 50, 4)} ${circle(57, 74, 3)} ${circle(103, 74, 3)}` },
   { d: CROWN_LION, role: 'accent' },
   { d: CROWN_LION, role: 'soft', transform: 'translate(160 0) scale(-1 1)' },
-  { d: ellipse(80, 131, 4, 5), role: 'soft' },
+  { d: ellipse(80, 131, 5, 7), role: 'soft' },
   { d: 'M116 119 l6 -3 M116 127 l6 -3 M115 135 l6 -3', role: 'ambient' },
 ]
 
 /** The crown on the table: Cersei Lannister's first drawing. */
-const STANDING_CROWN: Stroke[] = [...CROWN, shadow(80, 151, 50)]
+const STANDING_CROWN: Stroke[] = [
+  ...moved(CROWN, 'translate(-26 -38) scale(1.32)'),
+  shadow(80, 159, 61),
+]
 
 /** The legs of the bench Jaime Lannister's cloak lies on. */
 const BENCH_LEGS: Stroke = { d: 'M30 110 V150 M116 110 V150 M130 101 V140' }
 
 /** The hatching on the far end of that bench. */
 const BENCH_HATCH: Stroke = {
-  d: 'M122 104 l6 -3 M122 116 l6 -3 M122 128 l6 -3',
+  d: 'M122 104 l6 -3 M122 111 l6 -3 M122 118 l6 -3',
   role: 'ambient',
 }
 
@@ -66,24 +71,30 @@ const BENCH_HATCH: Stroke = {
  * accent is the plain clasp at its shoulder.
  */
 const WHITE_CLOAK: Stroke[] = [
-  { d: 'M58 88 H44 L22 102 H54 M106 102 H116 L138 88 H102' },
-  { d: 'M22 102 V110 H52 M108 110 H116 L138 96 V88' },
-  BENCH_LEGS,
+  { d: 'M47 88 H44 L22 102 H43 M110 102 H116 L138 88 H106' },
+  { d: 'M22 102 V110 H40 M113 110 H116 L138 96 V88' },
+  { d: 'M30 110 V150 M116 110 V121 M130 101 V136' },
   {
-    d: 'M58 88 Q80 80 102 88 L106 104 Q100 130 104 148 Q80 156 54 148 Q60 126 54 104 Z',
+    d: 'M47 88 Q46 69 61 54 L88 37 Q100 39 110 51 L106 88 Q114 125 130 140 Q116 154 99 147 Q85 161 66 150 Q54 153 38 144 Q49 124 43 102 Z',
   },
-  { d: 'M60 94 Q80 102 100 94', role: 'soft' },
   {
-    d: 'M68 106 Q72 128 68 148 M82 108 Q80 130 82 151 M94 106 Q90 128 94 149',
+    d: 'M50 71 Q74 86 110 51 M48 83 Q76 99 108 66 M51 98 Q84 111 106 83 M80 49 L91 43',
     role: 'soft',
   },
-  { d: `${circle(68, 96, 5)} M73 96 H80`, role: 'accent' },
+  {
+    d: 'M59 102 Q63 124 51 142 M75 106 Q76 128 66 150 M87 103 Q92 139 99 147 M101 98 Q104 123 119 141',
+    role: 'soft',
+  },
+  {
+    d: `${circle(72, 59, 10)} ${circle(72, 59, 5)} M82 59 L101 45`,
+    role: 'accent',
+  },
   BENCH_HATCH,
-  shadow(80, 155, 52),
+  shadow(80, 159, 55),
 ]
 
 /** The rim of Tywin Lannister's tankard. */
-const TANKARD_RIM = ellipse(76, 66, 28, 8)
+const TANKARD_RIM = ellipse(70, 45, 37, 13)
 
 /**
  * Tywin Lannister: a pewter tankard of ale on a plank table, the owner's
@@ -93,15 +104,21 @@ const TANKARD_RIM = ellipse(76, 66, 28, 8)
  */
 const TANKARD: Stroke[] = [
   { d: TANKARD_RIM },
-  { d: ellipse(76, 66, 24, 6), role: 'accent' },
-  { d: 'M48 66 V124 Q76 136 104 124 V66' },
-  { d: 'M48 80 Q76 90 104 80 M48 114 Q76 124 104 114', role: 'soft' },
-  { d: 'M104 78 Q130 76 130 96 Q130 114 104 114' },
-  { d: 'M104 86 Q120 86 120 96 Q120 106 104 106', role: 'soft' },
-  { d: 'M90 92 l8 -4 M90 102 l8 -4 M90 112 l8 -4', role: 'ambient' },
-  { d: 'M14 136 H146 M14 150 H146 M14 136 V150 M146 136 V150' },
+  { d: 'M38 49 Q69 31 102 49 Q71 65 38 49 Z', role: 'accent' },
+  { d: 'M33 45 L28 119 C28 141 112 141 112 119 L107 45' },
+  {
+    d: 'M33 58 C44 74 97 74 108 58 M30 108 C42 124 98 124 111 108 M29 116 C43 132 95 132 112 116',
+    role: 'soft',
+  },
+  { d: 'M108 60 C159 40 158 111 112 114' },
+  { d: 'M109 72 C143 56 141 97 111 103', role: 'soft' },
+  {
+    d: 'M85 78 l16 -8 M87 88 l15 -8 M88 98 l15 -8 M88 108 l16 -8',
+    role: 'ambient',
+  },
+  { d: 'M14 136 H146 V150 H14 Z' },
   { d: 'M52 136 V150 M112 136 V150', role: 'soft' },
-  shadow(80, 156, 60),
+  shadow(80, 158, 60),
 ]
 
 /**
@@ -112,19 +129,23 @@ const TANKARD: Stroke[] = [
  */
 export const STAG: Stroke[] = [
   {
-    d: 'M68 100 Q64 88 60 76 Q50 80 42 82 Q34 82 34 76 Q36 70 46 66 L58 56 Q66 56 72 68 Q78 86 92 90 Q110 92 122 92 Q134 94 134 108 Q134 120 126 126',
+    d: 'M66 56 Q59 52 51 54 L46 65 L26 72 L29 82 Q42 85 53 78 L52 94 L47 105 L54 103 Q57 116 71 119 Q85 120 95 114 Q112 111 120 120',
   },
-  { d: 'M68 100 Q70 116 78 124 Q100 130 126 126' },
-  { d: 'M78 124 V152 M86 127 V152 M116 128 V152 M124 126 V152' },
   {
-    d: 'M56 56 Q52 40 40 26 M50 42 Q40 42 32 34 M44 32 Q44 24 38 14 M62 56 Q68 40 82 30 M72 42 Q82 44 90 38 M78 34 Q80 24 88 16',
+    d: 'M66 56 C76 72 70 91 96 89 Q114 85 126 91 Q136 97 130 116 L139 130 L134 151 H126 L131 133 L115 120 Q106 111 111 101',
+  },
+  {
+    d: 'M68 118 L62 133 L64 151 H56 L54 130 L59 114 M78 120 L86 139 L84 151 H77 L78 141 L69 129 L69 119 M108 115 L102 132 L107 151 H99 L94 132 L97 115',
+  },
+  {
+    d: 'M51 54 Q24 40 22 17 M33 40 L16 36 L11 28 M27 32 L34 16 M66 56 Q99 40 104 12 M86 42 Q106 43 118 28 M96 31 L89 14 M77 48 L76 29 M42 47 L45 33',
     role: 'accent',
   },
-  { d: 'M66 58 Q74 52 80 56 Q76 62 70 64', role: 'soft' },
-  { d: 'M134 100 Q142 98 142 90', role: 'soft' },
-  { d: 'M72 92 Q80 104 78 118', role: 'soft' },
-  { d: 'M116 106 l6 -3 M118 114 l6 -3', role: 'ambient' },
-  shadow(100, 154, 36),
+  { d: 'M66 59 Q80 52 87 57 Q78 68 70 66' },
+  { d: 'M126 91 L141 83 Q141 95 133 99' },
+  { d: 'M62 75 Q64 95 79 102 M65 99 Q78 104 73 115', role: 'soft' },
+  { d: 'M85 99 l10 -5 M90 105 l12 -6 M100 107 l7 -4', role: 'ambient' },
+  shadow(93, 157, 49),
 ]
 
 /**
@@ -239,8 +260,11 @@ export const GLOVE: Stroke[] = [
   { d: 'M50 98 Q52 116 58 126' },
   { d: 'M58 126 Q80 134 106 122 L112 146 Q82 156 50 148 Z' },
   { d: 'M60 132 Q82 140 106 130', role: 'soft' },
-  { d: 'M61 92 V104 M77 88 V104 M92 88 V104', role: 'soft' },
-  { d: 'M64 112 Q80 120 98 112', role: 'soft' },
+  {
+    d: 'M61 92 L66 104 M77 88 V104 M92 88 L88 104 M65 70 H72 M81 63 H87 M98 71 H104',
+    role: 'soft',
+  },
+  { d: 'M61 110 Q77 121 97 108 M65 118 Q79 126 91 119', role: 'soft' },
   { d: 'M96 136 l8 -4 M98 144 l8 -4', role: 'ambient' },
 ]
 
@@ -253,7 +277,7 @@ const DAGGER: Stroke[] = [
   { d: circle(130, 66, 4) },
   { d: 'M127 70 H133 V88 H127 Z' },
   { d: 'M119 88 Q130 85 141 88 V92 Q130 89 119 92 Z' },
-  { d: 'M125 92 V136 L130 150 L135 136 V92' },
+  { d: 'M124 92 Q119 125 130 150 Q138 133 136 92 Z' },
   { d: 'M130 95 q-2 5 0 10 t0 10 t0 10 t0 10', role: 'soft' },
 ]
 
@@ -261,16 +285,16 @@ const DAGGER: Stroke[] = [
 const DAGGER_WRAP = 'M127 75 L133 78 M127 81 L133 84'
 
 /**
- * Petyr Baelish: the glove, and the dagger leaning on it, the one he looks
+ * Petyr Baelish: the glove, and the dagger beside it, the one he looks
  * over and claims as his own when Catelyn shows it to him in "Lord Snow"
  * (episode 3) and in Catelyn IV (chapter 19), the scenes he is first named
  * in. The owner keeps the glove and adds the dagger (#1287).
  */
 const GLOVE_DAGGER: Stroke[] = [
-  ...moved(GLOVE, 'translate(-10.5 21) scale(0.86)'),
+  ...moved(GLOVE, 'translate(-26 0)'),
   ...moved(
     [...DAGGER, { d: DAGGER_WRAP, role: 'soft' }],
-    'rotate(-24 130 150)',
+    'translate(133 150) rotate(-9) scale(1.36) translate(-130 -150)',
   ),
   shadow(80, 155, 50),
 ]
@@ -473,13 +497,16 @@ const WALKING_STICK: Stroke[] = [
  */
 const LITTLE_BIRD: Stroke[] = [
   {
-    d: 'M56 66 Q60 50 74 50 Q84 52 88 62 Q100 78 112 100 Q92 98 78 96 Q60 90 56 66',
+    d: 'M39 54 C42 28 76 19 88 47 Q96 64 115 78 L140 101 L112 94 Q90 105 67 95 Q41 84 44 62 Z',
   },
-  { d: 'M56 62 L46 64 L57 69' },
-  { d: 'M112 100 L134 118 L122 100', role: 'soft' },
-  { d: 'M74 66 Q88 72 102 92 Q84 90 74 82 Q70 74 74 66', role: 'soft' },
-  { d: 'M74 96 V108 M84 97 V108', role: 'soft' },
-  { d: 'M88 76 l6 -3 M94 86 l5 -3', role: 'ambient' },
+  { d: 'M39 54 L18 55 L44 62' },
+  { d: 'M112 94 L137 113 L133 101' },
+  { d: 'M65 64 C70 40 96 70 113 88 Q78 89 65 64 Z' },
+  { d: 'M73 63 Q84 76 102 80 M71 72 Q76 82 92 87', role: 'soft' },
+  {
+    d: 'M68 96 L65 106 L59 110 M65 106 L72 110 M87 99 L84 106 L91 110 M84 106 L79 110',
+  },
+  { d: 'M49 68 l8 -4 M53 77 l8 -4 M60 85 l7 -4', role: 'ambient' },
 ]
 
 /**
@@ -601,15 +628,26 @@ const GRAND_CHAIN: Stroke[] = [
  */
 export const HOUND_HELM: Stroke[] = [
   {
-    d: 'M60 72 Q64 56 78 48 L82 24 L98 44 L110 22 Q120 44 120 62 Q128 88 118 124',
+    d: 'M48 68 L56 53 Q65 44 80 41 L75 21 L98 39 L123 26 L119 51 Q145 75 126 121',
   },
-  { d: 'M60 106 Q62 118 66 128' },
-  { d: 'M60 72 L28 84 Q22 92 28 98 L60 106', role: 'accent' },
-  { d: 'M66 128 Q92 136 118 124 L124 148 Q92 158 60 148 Z' },
-  { d: 'M78 48 Q90 56 104 54', role: 'soft' },
-  { d: 'M66 136 Q92 146 120 134', role: 'soft' },
   {
-    d: 'M112 70 l6 -3 M114 84 l6 -3 M114 98 l6 -3 M112 112 l6 -3',
+    d: 'M40 104 L57 108 L64 130 Q102 136 126 121 L134 143 Q106 161 55 149 L64 130',
+  },
+  {
+    d: 'M48 68 L17 77 L12 90 L20 100 L40 104 L60 96 L72 78 L56 77 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M17 77 L30 81 L26 91 L13 90 M57 108 L75 95 L95 98 L84 112 L96 115 L81 128',
+  },
+  { d: 'M98 39 L88 58 L110 49 L123 26 M56 53 L80 60 L69 69 L52 65' },
+  {
+    d: 'M108 57 L102 73 L119 89 L108 108 L121 105 M61 138 Q97 145 129 131',
+    role: 'soft',
+  },
+  { d: circle(86, 83, 7), role: 'soft' },
+  {
+    d: 'M118 64 l6 -3 M120 74 l7 -4 M125 83 l5 -3 M122 96 l7 -4 M37 87 l5 -3 M43 93 l6 -4',
     role: 'ambient',
   },
 ]
@@ -618,7 +656,7 @@ export const HOUND_HELM: Stroke[] = [
  * Sandor Clegane: his helm standing, the one he wears at the tourney in
  * episode 4 and rides in with in Eddard I (chapter 5).
  */
-const DOG_HELM: Stroke[] = [...HOUND_HELM, shadow(90, 156, 40)]
+const DOG_HELM: Stroke[] = [...HOUND_HELM, shadow(92, 161, 48)]
 
 /**
  * A bare tree, its trunk forked and its branches leafless, on a dashed
@@ -637,7 +675,7 @@ const BARE_TREE: Stroke[] = [
 /** The dog's-head helm fallen on its side, the snout turned up. */
 const FALLEN_HOUND_HELM: Stroke[] = moved(
   HOUND_HELM,
-  'translate(66 112) scale(0.75) rotate(60) translate(-80 -100)',
+  'translate(61 105) scale(0.68) rotate(60) translate(-80 -100)',
 )
 
 /** A spear's leaf-shaped head, its far edge hatched. */
@@ -1023,7 +1061,8 @@ export const southRedrawn: Redrawings = {
         { d: 'M24 138 V78 H136 V138' },
         { d: 'M14 140 H34 M126 140 H146 M14 140 V112 H24 M136 112 H146 V140' },
         { d: 'M128 84 l6 -3 M128 96 l6 -3 M128 108 l6 -3', role: 'ambient' },
-        ...STANDING_CROWN,
+        ...moved(CROWN, 'translate(26 49) scale(0.68)'),
+        shadow(80, 153, 40),
       ],
     },
     // The crown fallen on its side among stones, the lions gone out and the
@@ -1121,10 +1160,10 @@ export const southRedrawn: Redrawings = {
       value: [
         ...moved(
           [{ d: TANKARD_RIM, role: 'accent' }, ...TANKARD.slice(2, 7)],
-          'rotate(-90 76 107)',
+          'translate(80 99) rotate(-90) scale(0.88) translate(-70 -87)',
         ),
         {
-          d: 'M44 136 Q30 131 18 134 Q12 136 16 137 M20 137 V146 M27 137 V142',
+          d: 'M34 136 Q30 131 18 134 Q12 136 16 137 M20 137 V146 M27 137 V142',
           role: 'ambient',
         },
         ...TANKARD.slice(7),
@@ -1511,7 +1550,7 @@ export const southRedrawn: Redrawings = {
       chapter: 143,
       value: [
         ...CURTAINED_BED,
-        ...moved(LITTLE_BIRD, 'translate(39.5 -2.6) scale(0.45)'),
+        ...moved(LITTLE_BIRD, 'translate(61 -5.2) scale(0.32)'),
       ],
     },
     // The curtains torn down and fallen in a heap before the empty bed,
@@ -1549,7 +1588,7 @@ export const southRedrawn: Redrawings = {
             { d: circle(82, 140, 8) },
             { d: 'M84 134 A6 6 0 1 0 84 146 A4.5 4.5 0 0 1 84 134' },
           ],
-          'translate(-10.5 21) scale(0.86)',
+          'translate(-26 0)',
         ),
       ],
     },
@@ -1596,7 +1635,7 @@ export const southRedrawn: Redrawings = {
         { d: ellipse(80, 149, 24, 6) },
         ...moved(
           LITTLE_BIRD,
-          'translate(128 142) scale(0.55) rotate(180) translate(-90 -79)',
+          'translate(127 135) scale(0.42) rotate(180) translate(-80 -70)',
         ),
         { d: 'M14 158 H150', role: 'ambient', dashed: true },
       ],
