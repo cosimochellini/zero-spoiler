@@ -257,3 +257,111 @@ describe('Franky’s meeting with Den', () => {
     })
   })
 })
+
+// Stories whose chapter is pinned apart from the episode (#2271).
+const PINNED = [
+  {
+    owner: 'surume',
+    en: 'The kraken changes sides',
+    episode: 556,
+    chapter: 636,
+  },
+  {
+    owner: 'wadatsumi',
+    en: 'Abandoned by his captain',
+    episode: 560,
+    chapter: 639,
+  },
+  { owner: 'wadatsumi', en: 'No cell big enough', episode: 569, chapter: 649 },
+  { owner: 'megalo', en: 'The only witness', episode: 553, chapter: 633 },
+  {
+    owner: 'minister-of-the-right',
+    en: 'Five minutes in the princess’s tower',
+    episode: 532,
+    chapter: 618,
+  },
+  {
+    owner: 'minister-of-the-right',
+    en: 'The empty tower',
+    episode: 534,
+    chapter: 618,
+  },
+  {
+    owner: 'minister-of-the-right',
+    en: 'The army joins in',
+    episode: 563,
+    chapter: 642,
+  },
+  {
+    owner: 'minister-of-the-right',
+    en: 'A ten-year-old bomb',
+    episode: 573,
+    chapter: 653,
+  },
+  {
+    owner: 'minister-of-the-left',
+    en: 'The broadcast left on',
+    episode: 544,
+    chapter: 626,
+  },
+  {
+    owner: 'minister-of-the-left',
+    en: 'The kingdom was wrong',
+    episode: 568,
+    chapter: 648,
+  },
+  {
+    owner: 'minister-of-the-left',
+    en: 'A Log Pose for the New World',
+    episode: 573,
+    chapter: 653,
+  },
+] as const
+
+describe('the Fish-Man Island pinned stories', () => {
+  it.each(PINNED)(
+    'opens $owner’s “$en” at episode $episode and chapter $chapter',
+    ({ chapter, en, episode, owner }) => {
+      const story = archive
+        .datedOf(recordIn(archive, owner), 'chronicle')
+        .find(({ value }) => value.title.en === en)
+      expect(story?.gate).toStrictEqual({
+        revealedAtEpisode: episode,
+        revealedAtChapter: chapter,
+      })
+    },
+  )
+})
+
+function gatesOf(
+  owner: string,
+  kind: 'affiliation' | 'origin' | 'status',
+): number[][] {
+  return archive
+    .datedOf(recordIn(archive, owner), kind)
+    .map(({ gate }) => [gate.revealedAtEpisode, gate.revealedAtChapter])
+}
+
+describe('the Fish-Man Island dated steps', () => {
+  it('ties the Minister of the Right at 533/614 and frees him at 536/617', () => {
+    expect(
+      archive
+        .datedOf(recordIn(archive, 'minister-of-the-right'), 'status')
+        .map(({ value }) => value),
+    ).toStrictEqual(['alive', 'captured', 'alive'])
+    expect(gatesOf('minister-of-the-right', 'status')).toStrictEqual([
+      [532, 613],
+      [533, 614],
+      [536, 617],
+    ])
+  })
+
+  it('keeps Surume’s slave past and North Pole until 557/636', () => {
+    expect(gatesOf('surume', 'affiliation')).toStrictEqual([
+      [526, 615],
+      [556, 636],
+      [557, 636],
+    ])
+    expect(gatesOf('surume', 'origin')).toStrictEqual([[557, 636]])
+  })
+})

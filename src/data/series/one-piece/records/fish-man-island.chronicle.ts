@@ -11,8 +11,8 @@ export const fishManIslandChronicles = {
           en: 'A Straw Hat in name only',
         },
         body: {
-          it: 'A Sabaody un pirata con un cappello di paglia sfilacciato si fa chiamare [[monkey-d-luffy|Rufy]] e arruola solo capitani da settanta milioni in su, sparando a chi lo contraddice. Non riconosce la vera [[nami|Nami]], né [[usopp|Usop]], né Rufy in persona, che schiva il suo proiettile e lascia svenuta tutta la banda senza toccarla. Al raduno del Grove 46 ordina a [[caribou|Caribou]] di farsi scudo con un marine catturato, ma Caribou lo ignora e lo uccide sul posto. Quando arrivano i Pacifista scappa, finisce addosso a [[sentomaru|Sentomaru]] e prova a spaventarlo spacciando per suoi il padre e il nonno di [[monkey-d-luffy|Rufy]]. Sentomaru lo schiaccia: il vero Cappello di Paglia non è feccia come lui. Un Pacifista lo identifica, Demaro Black detto Tre Lingue, taglia ventisei milioni, e la sua falsa ciurma se la dà a gambe.',
-          en: 'On Sabaody a pirate in a frayed straw hat calls himself [[monkey-d-luffy|Luffy]] and recruits only captains worth seventy million or more, shooting at anyone who argues. He fails to recognise the real [[nami|Nami]], [[usopp|Usopp]] or Luffy himself, who dodges his bullet and leaves the whole gang out cold without touching them. At Grove 46 he orders [[caribou|Caribou]] to hold up a captured Marine as a shield, but Caribou ignores him and kills the man outright. When the Pacifista arrive he runs, crashes into [[sentomaru|Sentomaru]] and tries to frighten him by claiming [[monkey-d-luffy|Luffy]]’s father and grandfather as his own. Sentomaru flattens him: the Straw Hat is not trash like him. A Pacifista names him, Three-Tongued Demalo Black, bounty twenty-six million, and his fake crew scatter.',
+          it: 'A Sabaody un pirata con un cappello di paglia sfilacciato si fa chiamare [[monkey-d-luffy|Rufy]] e arruola solo capitani da settanta milioni in su, sparando a chi lo contraddice. Non riconosce la vera [[nami|Nami]], né [[usopp|Usop]], né Rufy in persona, che schiva il suo proiettile e lascia svenuta tutta la banda senza toccarla. Al raduno del Grove 46 ordina a [[caribou|Caribou]] di farsi scudo con un marine catturato, ma Caribou lo ignora e lo uccide sul posto. Quando arrivano i Pacifista scappa, ma [[sentomaru|Sentomaru]] gli sbarra la strada, e il pirata prova a spaventarlo spacciando per suoi il padre e il nonno di [[monkey-d-luffy|Rufy]]. Sentomaru lo schiaccia: il vero Cappello di Paglia non è feccia come lui. Un Pacifista lo identifica, Demaro Black detto Tre Lingue, taglia ventisei milioni, e la sua falsa ciurma se la dà a gambe.',
+          en: 'On Sabaody a pirate in a frayed straw hat calls himself [[monkey-d-luffy|Luffy]] and recruits only captains worth seventy million or more, shooting at anyone who argues. He fails to recognise the real [[nami|Nami]], [[usopp|Usopp]] or Luffy himself, who dodges his bullet and leaves the whole gang out cold without touching them. At Grove 46 he orders [[caribou|Caribou]] to hold up a captured Marine as a shield, but Caribou ignores him and kills the man outright. When the Pacifista arrive he runs, but [[sentomaru|Sentomaru]] cuts him off, and the pirate tries to frighten him by claiming [[monkey-d-luffy|Luffy]]’s father and grandfather as his own. Sentomaru flattens him: the Straw Hat is not trash like him. A Pacifista names him, Three-Tongued Demalo Black, bounty twenty-six million, and his fake crew scatter.',
         },
       },
     },
@@ -21,7 +21,7 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Colpa del capitano', en: 'The captain’s fault' },
         body: {
-          it: 'Qualcuno dei falsi Cappello di Paglia riesce a sfuggire alla retata, solo per finire nelle mani di [[caribou|Caribou]]. Caribou si era unito al raduno per entrare nella ciurma e ucciderli tutti dall’interno, e ha trovato soltanto un impostore. Mentre [[coribou|Coribou]] scava le fosse, gli impostori implorano pietà: è stato il capitano a costringerli, quel Black. Il loro capitano non va da nessuna parte: Black giace legato e svenuto davanti a [[sentomaru|Sentomaru]].',
+          it: 'Alcuni dei falsi Cappello di Paglia riescono a sfuggire alla retata, solo per finire nelle mani di [[caribou|Caribou]]. Caribou si era unito al raduno per entrare nella ciurma e ucciderli tutti dall’interno, e ha trovato soltanto un impostore. Mentre [[coribou|Coribou]] scava le fosse, gli impostori implorano pietà: è stato il capitano a costringerli, quel Black. Il loro capitano non va da nessuna parte: Black giace legato e svenuto davanti a [[sentomaru|Sentomaru]].',
           en: 'A few of the Fake Straw Hats slip away from the round-up, only to fall into the hands of [[caribou|Caribou]]. Caribou joined the gathering meaning to get inside the crew and kill them all from within, and found nothing but an impostor. While [[coribou|Coribou]] digs their graves, the impostors beg for their lives: it was the captain who made them do it, that Black. Their captain is going nowhere: Black lies tied up and out cold in front of [[sentomaru|Sentomaru]].',
         },
       },
@@ -36,8 +36,8 @@ export const fishManIslandChronicles = {
           en: 'Ships are not for eating',
         },
         body: {
-          it: 'Con [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[sanji|Sanji]] trascinati via dalla corrente, il resto della ciurma scende da solo, e ogni Coup de Burst che [[franky|Franky]] spara per seminare un’altra creatura degli abissi costa alla bolla un po’ d’aria. Poi la Sunny si ritrova davanti alle fauci di una rana pescatrice gigante con un’esca luminosa. Dalle rocce si alza un’enorme sagoma che colpisce il pesce: Lucetto, lo sgrida, le navi non si mangiano. Alle spalle del gigante, dal buio, esce una nave fantasma.',
-          en: 'With [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] swept away by the current, the rest of the crew dives on alone, and every Coup de Burst [[franky|Franky]] fires to shake off another creature of the deep costs the bubble some air. Then the Sunny finds itself at the jaws of a giant anglerfish with a glowing lure. A huge figure rises from the rocks and punches the fish: Ankoro, he scolds, ships are not for eating. Behind the giant, a ghost ship comes out of the dark.',
+          it: 'Con [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[sanji|Sanji]] trascinati via dalla corrente, il resto della ciurma scende da solo, e il Coup de Burst che [[franky|Franky]] spara per seminare una creatura degli abissi costa alla bolla un po’ d’aria. Poi la Sunny si ritrova davanti alle fauci di una rana pescatrice gigante con un’esca luminosa. Dalle rocce si alza un’enorme sagoma che colpisce il pesce: Lucetto, lo sgrida, le navi non si mangiano. Alle spalle del gigante, dal buio, esce una nave fantasma.',
+          en: 'With [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] swept away by the current, the rest of the crew dives on alone, and the Coup de Burst [[franky|Franky]] fires to shake off a creature of the deep costs the bubble some air. Then the Sunny finds itself at the jaws of a giant anglerfish with a glowing lure. A huge figure rises from the rocks and punches the fish: Ankoro, he scolds, ships are not for eating. Behind the giant, a ghost ship comes out of the dark.',
         },
       },
     },
@@ -48,18 +48,19 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Il kraken addomesticato', en: 'The tamed kraken' },
         body: {
-          it: 'Van Der Decken ha ordinato a [[wadatsumi|Wadatsumi]] di abbattere la Sunny, e il gigante sta caricando il colpo quando un kraken gli piomba addosso e lo tempesta di colpi finché non sviene. Con il kraken arrivano in soccorso [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[sanji|Sanji]]: Rufy ha addomesticato il mostro, vuole usarlo per navigare da esperto e lo chiama Seppy. Quando il vulcano sottomarino erutta, Seppy scappa con la Sunny in testa e si tuffa nella fossa al comando di Rufy. Le alghe di [[usopp|Usop]] trattengono la frana, e mentre tutti festeggiano il kraken, un ultimo masso lo mette fuori combattimento.',
-          en: 'Vander Decken has ordered [[wadatsumi|Wadatsumi]] to knock the Sunny down, and the giant is winding up when a kraken lands on him and pounds him senseless. With the kraken, [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] come to the rescue: Luffy has tamed the monster, means to use him for some advanced sailing, and names him Surume. When the undersea volcano erupts, Surume bolts with the Sunny on his head and dives into the trench at Luffy’s word. [[usopp|Usopp]]’s seaweed holds back the falling rocks, and as everyone cheers the kraken, one last boulder knocks him out cold.',
+          it: 'Van Der Decken ha ordinato a [[wadatsumi|Wadatsumi]] di abbattere la Sunny, e il gigante sta caricando il colpo quando un kraken gli piomba addosso e lo tempesta di colpi finché non sviene. Con il kraken arrivano in soccorso [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[sanji|Sanji]]: Rufy ha addomesticato il mostro, vuole farne un navigatore provetto e lo chiama Seppy. Quando il vulcano sottomarino erutta, Seppy scappa con la Sunny in testa e si tuffa nella fossa al comando di Rufy. Le alghe di [[usopp|Usop]] trattengono la frana, e mentre tutti festeggiano, un ultimo masso mette Seppy fuori combattimento.',
+          en: 'Vander Decken has ordered [[wadatsumi|Wadatsumi]] to knock the Sunny down, and the giant is winding up when a kraken lands on him and pounds him senseless. With the kraken, [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[sanji|Sanji]] come to the rescue: Luffy has tamed the monster, means to turn him into a top-notch navigator, and names him Surume. When the undersea volcano erupts, Surume bolts with the Sunny on his head and dives into the trench at Luffy’s word. [[usopp|Usopp]]’s seaweed holds back the falling rocks, and as everyone celebrates, one last boulder knocks Surume out cold.',
         },
       },
     },
     {
       episode: 556,
+      chapter: 636,
       value: {
         title: { it: 'Il kraken cambia parte', en: 'The kraken changes sides' },
         body: {
-          it: 'In Piazza Gyoncorde, [[hody-jones|Hody Jones]] chiama un kraken: il suo schiavo, dice, portato fin dal Polo Nord. [[monkey-d-luffy|Rufy]] lo riconosce subito, lo chiama Seppy e gli ricorda che è stato il loro animale domestico, quindi sono amici. Seppy prende Rufy sul dorso e si rivolta contro i Nuovi Pirati Uomini-Pesce. Rufy lo lascia a fare la guardia a [[shirahoshi|Shirahoshi]].',
-          en: 'In Gyoncorde Plaza, [[hody-jones|Hody Jones]] calls up a kraken: his slave, he says, brought all the way from the North Pole. [[monkey-d-luffy|Luffy]] recognises him at once, calls him Surume and reminds him that he was their pet, so they are friends. Surume takes Luffy up on his back and turns on the New Fish-Man Pirates. Luffy leaves him to guard [[shirahoshi|Shirahoshi]].',
+          it: 'In Piazza Gyoncorde, [[hody-jones|Hody Jones]] chiama un kraken e gli ordina di schiacciare la ciurma di Cappello di Paglia. [[monkey-d-luffy|Rufy]] lo riconosce subito, lo chiama Seppy e gli ricorda che è stato il loro animale domestico, quindi sono amici. Seppy prende Rufy sul dorso e si rivolta contro i Nuovi Pirati Uomini-Pesce. Rufy lo lascia a fare la guardia a [[shirahoshi|Shirahoshi]].',
+          en: 'In Gyoncorde Plaza, [[hody-jones|Hody Jones]] calls up a kraken and orders it to crush the Straw Hats. [[monkey-d-luffy|Luffy]] recognises him at once, calls him Surume and reminds him that he was their pet, so they are friends. Surume takes Luffy up on his back and turns on the New Fish-Man Pirates. Luffy leaves him to guard [[shirahoshi|Shirahoshi]].',
         },
       },
     },
@@ -87,26 +88,28 @@ export const fishManIslandChronicles = {
           en: 'The ghost ship’s giant',
         },
         body: {
-          it: 'Emerge dalle rocce degli abissi, enorme, e dà un pugno a [[ankoro|Lucetto]]: le navi non si mangiano. Il suo capitano, Van Der Decken, vuole il tesoro che c’è sulla Sunny, e gli ordina piuttosto di abbattere la nave. Wadatsumi fa per colpire, finché un kraken non gli piomba addosso e lo tempesta di pugni fino a stenderlo: è [[surume|Seppy]], appena addomesticato da [[monkey-d-luffy|Rufy]]. Ma il vulcano sottomarino erutta. Ora l’ordine è di trainare l’Olandese Volante al sicuro, e le correnti impazzite si portano via insieme gigante e nave.',
-          en: 'He rises out of the rocks of the deep, huge, and punches [[ankoro|Ankoro]]: ships are not for eating. His captain, Vander Decken, wants the treasure on board the Sunny, and tells him to knock the ship down instead. Wadatsumi goes to strike, until a kraken drops on him and pounds him senseless: [[surume|Surume]], just tamed by [[monkey-d-luffy|Luffy]]. But the undersea volcano erupts. Now the order is to tow the Flying Dutchman clear, and the swirling currents toss giant and ship away together.',
+          it: 'Emerge dalle rocce degli abissi, enorme, e dà un pugno a [[ankoro|Lucetto]]: le navi non si mangiano. Il suo capitano, Van Der Decken, vuole il tesoro che c’è sulla Sunny, e gli ordina piuttosto di abbattere la nave. Wadatsumi fa per colpire, ma un kraken gli piomba addosso e lo tempesta di pugni fino a stenderlo: è [[surume|Seppy]], appena addomesticato da [[monkey-d-luffy|Rufy]]. Decken urla a Wadatsumi di rialzarsi, ma il vulcano sottomarino sta per eruttare. Ora l’ordine è di trainare l’Olandese Volante al sicuro, e le correnti impazzite si portano via insieme gigante e nave.',
+          en: 'He rises out of the rocks of the deep, huge, and punches [[ankoro|Ankoro]]: ships are not for eating. His captain, Vander Decken, wants the treasure on board the Sunny, and tells him to knock the ship down instead. Wadatsumi goes to strike, but a kraken drops on him and pounds him senseless: [[surume|Surume]], just tamed by [[monkey-d-luffy|Luffy]]. Decken yells at Wadatsumi to get up, but the undersea volcano is about to erupt. Now the order is to tow the Flying Dutchman clear, and the swirling currents toss giant and ship away together.',
         },
       },
     },
     {
       episode: 560,
+      chapter: 639,
       value: {
         title: {
           it: 'Abbandonato dal capitano',
           en: 'Abandoned by his captain',
         },
         body: {
-          it: 'In Piazza Gyoncorde il gigante piange a dirotto. Wadatsumi è scivolato ed è caduto mentre [[vander-decken-ix|Van Der Decken IX]] scagliava la sua grande nave sull’isola. Ha chiesto di fermare la nave, e Decken ha risposto che salvarlo è impossibile: il gigante dovrà essere sacrificato. Wadatsumi non ha più nessuna voglia di combattere. Allora [[zeo|Zeo]] gli dice che ha capito male: Decken in realtà ha affidato la piazza a lui. È una bugia, ma Wadatsumi si rianima all’istante e manda giù lo steroide energetico che gli viene offerto. Gonfio di forza, massacra di colpi [[surume|Seppy]], poi si volge contro [[jinbe|Jinbe]], il cui calcio ferma il pugno del gigante e lo manda a terra.',
-          en: 'In Gyoncorde Plaza the giant is sobbing. Wadatsumi slipped and fell as [[vander-decken-ix|Vander Decken IX]] sent his great ship at the island. He called for the ship to be stopped, and Decken answered that there was no saving him: the giant would have to be sacrificed. Wadatsumi has lost all will to fight. Then [[zeo|Zeo]] tells him he misheard: what Decken really said was that he was leaving the plaza in the giant’s hands. It is a lie, but Wadatsumi brightens at once and swallows the energy steroid he is handed. Swollen with strength, he batters [[surume|Surume]], then turns on [[jinbe|Jinbe]], whose kick stops the giant’s fist and sends him toppling.',
+          it: 'In Piazza Gyoncorde il gigante piange a dirotto. Wadatsumi è scivolato ed è caduto mentre [[vander-decken-ix|Van Der Decken IX]] scagliava sull’isola la gigantesca nave Noah. Ha chiesto di fermare la nave, e Decken ha risposto che salvarlo è impossibile: il gigante dovrà essere sacrificato. Wadatsumi non ha più nessuna voglia di combattere. Allora [[zeo|Zeo]] gli dice che ha capito male: Decken in realtà ha affidato la piazza a lui. È una bugia, ma Wadatsumi si rianima all’istante e manda giù lo steroide energetico che gli viene offerto. Gonfio di forza, massacra di colpi [[surume|Seppy]], poi si volge contro [[jinbe|Jinbe]], il cui calcio ferma il pugno del gigante e lo manda a terra.',
+          en: 'In Gyoncorde Plaza the giant is sobbing. Wadatsumi slipped and fell as [[vander-decken-ix|Vander Decken IX]] sent the giant ship Noah at the island. He called for the ship to be stopped, and Decken answered that there was no saving him: the giant would have to be sacrificed. Wadatsumi has lost all will to fight. Then [[zeo|Zeo]] tells him he misheard: what Decken really said was that he was leaving the plaza in the giant’s hands. It is a lie, but Wadatsumi brightens at once and swallows the energy steroid he is handed. Swollen with strength, he batters [[surume|Surume]], then turns on [[jinbe|Jinbe]], whose kick stops the giant’s fist and sends him toppling.',
         },
       },
     },
     {
       episode: 569,
+      chapter: 649,
       value: {
         title: {
           it: 'Nessuna cella abbastanza grande',
@@ -139,8 +142,8 @@ export const fishManIslandChronicles = {
           en: 'The shark in the T-shirt',
         },
         body: {
-          it: 'Nelle profondità, uno squalo enorme con una maglietta addosso era uscito dal kraken davanti a [[monkey-d-luffy|Rufy]] e ai suoi compagni. Ora ricompare sull’Isola degli Uomini-Pesce, accanto al re, [[neptune|Nettuno]], arrivato in groppa alla sua balena. Il re gli chiede se sono proprio quelli giusti: è lo squalo che [[surume|Seppy]] teneva stretto. Nettuno invita Rufy, [[nami|Nami]], [[usopp|Usop]] e [[brook|Brook]], insieme a [[camie|Kayme]] e [[pappag|Pappagu]], al Palazzo di Ryugu, e il gruppo si mette in viaggio.',
-          en: 'Down in the deep, a huge shark wearing a T-shirt had come out of the kraken in front of [[monkey-d-luffy|Luffy]] and his crew. Now it turns up again on Fish-Man Island, beside the king, [[neptune|Neptune]], who has ridden in on his whale. He asks the shark whether these are truly the right people: it is the one [[surume|Surume]] had caught. Neptune invites Luffy, [[nami|Nami]], [[usopp|Usopp]] and [[brook|Brook]], with [[camie|Camie]] and [[pappag|Pappag]], to the Ryugu Palace, and the group sets off.',
+          it: 'Nelle profondità, uno squalo enorme con una maglietta addosso era uscito dal kraken davanti a [[monkey-d-luffy|Rufy]] e ai suoi compagni. Ora ricompare sull’Isola degli Uomini-Pesce, accanto al re, [[neptune|Nettuno]], arrivato in groppa alla sua balena. Lo squalo è quello che [[surume|Seppy]] teneva stretto. Nettuno invita Rufy, [[nami|Nami]], [[usopp|Usop]] e [[brook|Brook]], insieme a [[camie|Kayme]] e [[pappag|Pappagu]], al Palazzo di Ryugu, e il gruppo si mette in viaggio.',
+          en: 'Down in the deep, a huge shark wearing a T-shirt had come out of the kraken in front of [[monkey-d-luffy|Luffy]] and his crew. Now it turns up again on Fish-Man Island, beside the king, [[neptune|Neptune]], who has ridden in on his whale. The shark is the one [[surume|Surume]] had caught. Neptune invites Luffy, [[nami|Nami]], [[usopp|Usopp]] and [[brook|Brook]], with [[camie|Camie]] and [[pappag|Pappag]], to the Ryugu Palace, and the group sets off.',
         },
       },
     },
@@ -152,8 +155,8 @@ export const fishManIslandChronicles = {
           en: 'The princess’s only friend',
         },
         body: {
-          it: 'Sulla strada per il Palazzo di Ryugu, [[neptune|Nettuno]] spiega perché ci teneva tanto a ringraziare quegli umani: lo squalo Megalo è l’animale che sua figlia adora, e quando non era tornato a casa, preso dal kraken, lei aveva pianto senza che nessuno riuscisse a calmarla. Nella sua stanza la principessa, [[shirahoshi|Shirahoshi]], racconta a [[monkey-d-luffy|Rufy]], piombato lì dentro, che Megalo è stato il suo unico compagno.',
-          en: 'On the way to the Ryugu Palace, [[neptune|Neptune]] explains why he was so keen to thank those humans: the shark Megalo is the pet his daughter adores, and when he failed to come home, caught by the kraken, she cried until nobody could calm her. In her room, the princess [[shirahoshi|Shirahoshi]] tells [[monkey-d-luffy|Luffy]], who has crashed in on her, that Megalo has been her only companion.',
+          it: 'Sulla strada per il Palazzo di Ryugu, [[neptune|Nettuno]] spiega perché ci teneva tanto a ringraziare quegli umani: lo squalo Megalo è l’animale che sua figlia adora, e quando non era tornato a casa, preso dal kraken, lei aveva pianto senza che nessuno riuscisse a calmarla. Nella sua stanza la principessa, [[shirahoshi|Shirahoshi]], racconta a [[monkey-d-luffy|Rufy]], capitato lì in cerca di cibo, che Megalo è stato il suo unico compagno.',
+          en: 'On the way to the Ryugu Palace, [[neptune|Neptune]] explains why he was so keen to thank those humans: the shark Megalo is the pet his daughter adores, and when he failed to come home, caught by the kraken, she cried and nobody could calm her. In her room, the princess [[shirahoshi|Shirahoshi]] tells [[monkey-d-luffy|Luffy]], who has wandered in looking for food, that Megalo has been her only companion.',
         },
       },
     },
@@ -169,6 +172,7 @@ export const fishManIslandChronicles = {
     },
     {
       episode: 553,
+      chapter: 633,
       value: {
         title: { it: 'L’unico testimone', en: 'The only witness' },
         body: {
@@ -181,6 +185,7 @@ export const fishManIslandChronicles = {
   'minister-of-the-right': [
     {
       episode: 532,
+      chapter: 618,
       value: {
         title: {
           it: 'Cinque minuti nella torre della principessa',
@@ -194,16 +199,18 @@ export const fishManIslandChronicles = {
     },
     {
       episode: 534,
+      chapter: 618,
       value: {
         title: { it: 'La torre vuota', en: 'The empty tower' },
         body: {
-          it: 'Ancora legato dopo lo scontro nel palazzo, il ministro si fa portare da [[brook|Brook]] alla torre, dove sono piovuti dei pirati umani. [[megalo|Megalo]] ne esce di slancio, e dentro la principessa non c’è più: il ministro è sicuro che l’abbiano rapita. In realtà [[shirahoshi|Shirahoshi]] è uscita di sua volontà per una passeggiata con [[monkey-d-luffy|Rufy]], ma il ministro non ha modo di saperlo. I pirati attaccano ed esigono l’interruttore che apre la via per il palazzo, e Brook torna di corsa a dire a [[neptune|Nettuno]] che la principessa è sparita.',
-          en: 'Still tied up after the fight in the palace, the minister has [[brook|Brook]] take him to the tower, where human pirates have come raining down. [[megalo|Megalo]] bursts out of the tower, and inside the princess is gone: the minister is sure she has been kidnapped. In truth [[shirahoshi|Shirahoshi]] has slipped out of her own accord for a walk with [[monkey-d-luffy|Luffy]], but the minister has no way of knowing. The pirates attack, demanding the switch that opens the way into the palace, and Brook hurries back to tell [[neptune|Neptune]] that the princess is gone.',
+          it: 'Ancora legato dopo lo scontro nel palazzo, il ministro si fa portare da [[brook|Brook]] alla torre, dove sono piovuti dei pirati umani. [[megalo|Megalo]] ne esce di slancio, e dentro la principessa non c’è più. In realtà [[shirahoshi|Shirahoshi]] è uscita di sua volontà per una passeggiata con [[monkey-d-luffy|Rufy]], ma il ministro non ha modo di saperlo. I pirati attaccano ed esigono l’interruttore che apre la via per il palazzo, e Brook torna di corsa dagli altri, che vengono a sapere che cosa è successo.',
+          en: 'Still tied up after the fight in the palace, the minister has [[brook|Brook]] take him to the tower, where human pirates have come raining down. [[megalo|Megalo]] bursts out of the tower, and inside the princess is gone. In truth [[shirahoshi|Shirahoshi]] has slipped out of her own accord for a walk with [[monkey-d-luffy|Luffy]], but the minister has no way of knowing. The pirates attack, demanding the switch that opens the way into the palace, and Brook runs back to the others, who learn what has happened.',
         },
       },
     },
     {
       episode: 563,
+      chapter: 642,
       value: {
         title: { it: 'L’esercito scende in campo', en: 'The army joins in' },
         body: {
@@ -214,6 +221,7 @@ export const fishManIslandChronicles = {
     },
     {
       episode: 573,
+      chapter: 653,
       value: {
         title: {
           it: 'Una bomba vecchia di dieci anni',
@@ -229,14 +237,15 @@ export const fishManIslandChronicles = {
   'minister-of-the-left': [
     {
       episode: 544,
+      chapter: 626,
       value: {
         title: {
           it: 'La trasmissione rimasta accesa',
           en: 'The broadcast left on',
         },
         body: {
-          it: 'Anni fa, dopo che la gente ritira le firme, [[otohime|Otohime]] beve e piange, e la sua voce arriva in tutto il regno. Il ministro la avverte che la trasmissione nazionale è accesa e le chiede se ha bevuto. Lei chiede alla sua gente perché si accontenti di un fondale buio quando lassù c’è più luce. Qualche tempo prima il ministro aveva chiesto a [[neptune|Nettuno]] perché la regina non potesse semplicemente registrare i suoi discorsi, invece di scendere tra la gente.',
-          en: 'Years ago, after the people take back their signatures, [[otohime|Otohime]] drinks and weeps, and her voice goes out across the whole kingdom. The minister warns her that the national broadcast is on and asks whether she has been drinking. She asks her people why they settle for a dark sea floor when there is more light above. Some time before, the minister had asked [[neptune|Neptune]] why the queen could not simply record her speeches instead of going out among the people.',
+          it: 'Anni fa, dopo che la gente ritira le firme, [[otohime|Otohime]] beve e piange, e la sua voce arriva in tutto il regno. Il ministro la avverte che la trasmissione nazionale è accesa e le chiede se ha bevuto. Poi Otohime dice alla sua gente che il regno vive sul fondale perché ci arrivano un po’ di luce e d’aria, e che il futuro potrebbe essere migliore se tutti trovassero il coraggio di cambiare. Anni prima, [[neptune|Nettuno]] aveva chiesto al ministro di vegliare sulla regina.',
+          en: 'Years ago, after the people take back their signatures, [[otohime|Otohime]] drinks and weeps, and her voice goes out across the whole kingdom. The minister warns her that the national broadcast is on and asks whether she has been drinking. She tells her people that they live on the sea floor because a little light and air reach it, and that the future could be better if they found the courage to change. Years earlier, [[neptune|Neptune]] had asked the minister to watch over the queen.',
         },
       },
     },
@@ -246,23 +255,25 @@ export const fishManIslandChronicles = {
       value: {
         title: { it: 'Davanti alla torre', en: 'Outside the tower' },
         body: {
-          it: '[[otohime|Otohime]] è stata uccisa a colpi di pistola, e [[neptune|Nettuno]] si chiude in una torre del palazzo per non cedere alla rabbia. Il ministro gli resta accanto fuori dalla porta, e attraverso quella porta il re gli dice che avrebbe ucciso l’umano anche se quell’uomo fosse stato disarmato, ma che Otohime non glielo avrebbe mai perdonato.',
-          en: '[[otohime|Otohime]] has been shot dead, and [[neptune|Neptune]] locks himself in a tower of the palace so as not to give way to his rage. The minister keeps him company outside the door, and through it the king says that he would have killed the human even if the man had been unarmed, but that Otohime would never have forgiven him for it.',
+          it: '[[otohime|Otohime]] è stata uccisa a colpi di pistola, e [[neptune|Nettuno]] si chiude in una torre del palazzo per non cedere alla rabbia. Il ministro gli resta accanto fuori dalla porta, e attraverso quella porta il re gli dice che avrebbe ucciso l’umano indicato come l’assassino anche se fosse stato disarmato, ma che Otohime non glielo avrebbe mai perdonato.',
+          en: '[[otohime|Otohime]] has been shot dead, and [[neptune|Neptune]] locks himself in a tower of the palace so as not to give way to his rage. The minister keeps him company outside the door, and through it the king says that he would have killed the human named as the killer even if the man had been unarmed, but that Otohime would never have forgiven him for it.',
         },
       },
     },
     {
       episode: 568,
+      chapter: 648,
       value: {
         title: { it: 'Il regno si era sbagliato', en: 'The kingdom was wrong' },
         body: {
-          it: 'Salvata l’isola, al ministro arrivano due notizie insieme: le sirene rapite sono state ritrovate dentro il palazzo, e il tesoro reale è stato svuotato, compreso il Tamatebako, lo scrigno nazionale. Riferisce tutto a [[neptune|Nettuno]], che gli dice di lasciar perdere i ladri, di far sapere a tutto il paese che le ragazze sono salve e di scagionare finalmente i Cappello di Paglia. Così il ministro si rivolge all’intera isola: la ciurma non ha avuto alcun ruolo nei rapimenti, e il regno si era sbagliato.',
-          en: 'With the island saved, two pieces of news reach the minister at once: the kidnapped mermaids have been found inside the palace, and the treasury has been emptied, the Tamatebako, the national chest, included. He reports it all to [[neptune|Neptune]], who tells him to forget the thieves, let the whole country know the girls are safe, and clear the Straw Hats’ name at last. So the minister addresses the whole island: the crew had nothing to do with the kidnappings, and the kingdom made a mistake.',
+          it: 'Salvata l’isola, al ministro arrivano due notizie insieme: le sirene rapite sono state ritrovate dentro il palazzo, e il tesoro reale è stato svuotato, compreso il Tamatebako, lo scrigno nazionale. Riferisce tutto a [[neptune|Nettuno]], che gli dice di lasciar perdere il furto e di scagionare finalmente i Cappello di Paglia. Così il ministro si rivolge all’intera isola: la ciurma non ha avuto alcun ruolo nei rapimenti, e il regno si era sbagliato.',
+          en: 'With the island saved, two pieces of news reach the minister at once: the kidnapped mermaids have been found inside the palace, and the treasury has been emptied, the Tamatebako, the national chest, included. He reports it all to [[neptune|Neptune]], who tells him to forget the theft and clear the Straw Hats’ name at last. So the minister addresses the whole island: the crew had nothing to do with the kidnappings, and the kingdom made a mistake.',
         },
       },
     },
     {
       episode: 573,
+      chapter: 653,
       value: {
         title: {
           it: 'Un Log Pose per il Nuovo Mondo',
@@ -284,8 +295,8 @@ export const fishManIslandChronicles = {
           en: 'A country burned for its sweets',
         },
         body: {
-          it: 'Mentre Big Mom pregusta i dolci dell’Isola degli Uomini-Pesce per il tè di qui a pochi giorni, entra uno dei suoi uomini: è Bobbin, di ritorno da un paese che non era riuscito a sfornare i dolci che le aveva promesso. Lo ha dato alle fiamme, riferisce. Big Mom è entusiasta: i dolci di quel paese erano i migliori, e l’incendio deve aver avuto un profumo delizioso. Bobbin chiede se c’è qualcosa da mangiare, mentre lei aggiunge che chi non le dà dolci va ucciso. Poi Bobbin le passa un messaggio di [[pekoms|Pekoms]]: forse questo mese l’Isola degli Uomini-Pesce non avrà niente da consegnare. E chiede se deve bruciare anche quell’isola.',
-          en: 'While Big Mom looks forward to the Fish-Man Island sweets for her tea party in a few days, one of her men comes in: Bobbin, back from a country that failed to bake the sweets it had promised her. He burned it, he reports. Big Mom is delighted: that country’s baked sweets were the best, and the fire must have smelled delicious. Bobbin asks whether there are any snacks, while she adds that anyone who gives her no sweets has to die. Then Bobbin passes on word from [[pekoms|Pekoms]]: this month Fish-Man Island may have nothing to hand over. He asks whether he should burn that island too.',
+          it: 'Mentre Big Mom pregusta i dolci dell’Isola degli Uomini-Pesce per il tè che si terrà fra pochi giorni, entra uno dei suoi uomini: è Bobbin, di ritorno da un paese che non le aveva consegnato in tempo i dolci dovuti. Lo ha dato alle fiamme, riferisce. Big Mom è entusiasta: i dolci di quel paese erano i migliori, e l’incendio deve aver avuto un profumo delizioso. Bobbin chiede se c’è qualcosa da mangiare, mentre lei aggiunge che chi non le dà dolci va ucciso. Poi Bobbin le passa un messaggio di [[pekoms|Pekoms]]: forse questo mese l’Isola degli Uomini-Pesce non avrà niente da consegnare. E chiede se deve bruciare anche quell’isola.',
+          en: 'While Big Mom looks forward to the Fish-Man Island sweets for her tea party in a few days, one of her men comes in: Bobbin, back from a country that failed to deliver the sweets it owed her in time. He burned it, he reports. Big Mom is delighted: that country’s baked sweets were the best, and the fire must have smelled delicious. Bobbin asks whether there are any snacks, while she adds that anyone who gives her no sweets has to die. Then Bobbin passes on word from [[pekoms|Pekoms]]: this month Fish-Man Island may have nothing to hand over. He asks whether he should burn that island too.',
         },
       },
     },
