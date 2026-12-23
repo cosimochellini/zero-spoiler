@@ -2666,7 +2666,7 @@ export const season2Chronicles = {
       [44, 262],
       { it: 'Lady di Stokeworth', en: 'Lady of Stokeworth' },
       {
-        it: 'La madre di Lollys, lady Tanda, si era rotta l’anca cadendo da cavallo. Ora un raffreddamento l’ha uccisa, e Lollys diventa lady di Stokeworth. Suo marito [[bronn|Bronn]] si fa chiamare lord Stokeworth. A [[cersei-lannister|Cersei]] non piace che Bronn sia signore di un castello così vicino ad Approdo del Re. Dato che il suo diritto viene solo da Lollys, si chiede se far tornare la sorella maggiore di Lollys, [[falyse-stokeworth|Falyse]]. [[qyburn|Qyburn]] risponde che Falyse non è più in grado nemmeno di mangiare da sola.',
+        it: 'La madre di Lollys, lady Tanda, si era rotta l’anca cadendo da cavallo. Ora un raffreddamento l’ha uccisa, e Lollys diventa lady di Stokeworth. Suo marito [[bronn|Bronn]] si fa chiamare lord Stokeworth. A [[cersei-lannister|Cersei]] non piace che Bronn sia signore di un castello così vicino ad Approdo del Re. Dato che il diritto di Bronn viene solo da Lollys, Cersei si chiede se far tornare la sorella maggiore di Lollys, [[falyse-stokeworth|Falyse]]. [[qyburn|Qyburn]] risponde che Falyse non è più in grado nemmeno di mangiare da sola.',
         en: 'Lollys’s mother, Lady Tanda, had broken her hip in a fall from her horse. Now a chill has killed her, and Lollys becomes Lady of Stokeworth. Her husband, [[bronn|Bronn]], calls himself Lord Stokeworth. [[cersei-lannister|Cersei]] does not like having Bronn as lord of a castle so close to King’s Landing. Since his claim comes only from Lollys, she wonders whether to bring back Lollys’s elder sister, [[falyse-stokeworth|Falyse]]. [[qyburn|Qyburn]] answers that Falyse can no longer even feed herself.',
       },
     ),

@@ -2207,7 +2207,7 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
   'gregor-clegane': {
     '42:243': {
       source: KL5_243,
-      note: 'Books only: Cersei IV (site 243), synopsis: Balon Swann sent to Dorne with Gregor’s head as promised. A Wiki of Ice and Fire’s Gregor Clegane page: the black blood, the rotting side, the screams and Qyburn taking him to the dungeons, citing Cersei II (233), and Cersei reporting his death to the council, citing 243. Episode 42 orders it: the show’s Gregor does not die here.',
+      note: 'Books only: Cersei IV (site 243), synopsis: Balon Swann sent to Dorne with Gregor’s head as promised. A Wiki of Ice and Fire’s Gregor Clegane page: the black blood, the hole the venom eats in his side, the screams and Qyburn taking him to the dungeons, citing Cersei II (233), and Cersei reporting his death to the council, citing 243. Prince Doran opens on screen at 44, so he stays unlinked. Episode 42 orders it: the show’s Gregor does not die here.',
     },
   },
   'lollys-stokeworth': {
@@ -2217,7 +2217,7 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
     },
     '44:262': {
       source: KL5_262,
-      note: 'Books only: A Wiki of Ice and Fire’s Lollys Stokeworth page, citing Cersei VIII (site 262): Lady Tanda dead of a chill after her broken hip, Lollys Lady of Stokeworth, Bronn calling himself Lord Stokeworth, Cersei uneasy with him so near, and Qyburn on Falyse. The chapter’s synopsis has Qyburn saying it is too late to use Falyse, and lists Lollys and Tanda among the mentioned. Episode 44 orders it.',
+      note: 'Books only: A Wiki of Ice and Fire’s Lollys Stokeworth page, citing Cersei VIII (site 262): Lady Tanda dead of a chill after her broken hip, Lollys Lady of Stokeworth, Bronn calling himself Lord Stokeworth, Cersei uneasy with him so near, and Qyburn on Falyse; its Tanda Stokeworth page (https://awoiaf.westeros.org/index.php/Tanda_Stokeworth), citing Cersei V (250) and the same chapter, has the fall that breaks her hip and the chill that kills her. The chapter’s synopsis has Qyburn saying it is too late to use Falyse, and lists Lollys and Tanda among the mentioned. Episode 44 orders it.',
     },
   },
   'raynald-westerling': {
