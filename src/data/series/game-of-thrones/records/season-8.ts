@@ -6,7 +6,7 @@ export const season8: ThronesSaga = {
   heading: {
     id: 'season-8',
     summary: {
-      it: 'La ottava stagione della serie.',
+      it: 'L’ottava stagione della serie.',
       en: 'The show’s eighth season.',
     },
     visual: { art: 'season-8', tint: 'ice' },
