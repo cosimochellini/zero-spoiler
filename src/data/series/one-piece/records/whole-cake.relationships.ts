@@ -1871,8 +1871,8 @@ const links = {
     character: 'charlotte-linlin',
     type: { en: 'Creator and mistress', it: 'Creatrice e padrona' },
     summary: {
-      en: 'Prometheus is Big Mom’s sun homie and rides on her right hand.',
-      it: 'Prometheus è l’homie sole di Big Mom e sta sulla sua mano destra.',
+      en: 'Prometheus is Big Mom’s sun homie and helps her call up storms.',
+      it: 'Prometheus è l’homie sole di Big Mom e la aiuta a scatenare tempeste.',
     },
   },
   'promLinlinHurled': {
@@ -1887,8 +1887,8 @@ const links = {
     character: 'jinbe',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Jinbe uses river water to put out Prometheus’ flames during the pursuit.',
-      it: 'Jinbe usa l’acqua del fiume per spegnere le fiamme di Prometheus durante l’inseguimento.',
+      en: 'Jinbe blasts Prometheus with river water to stop him during the pursuit.',
+      it: 'Jinbe investe Prometheus con l’acqua del fiume per fermarlo durante l’inseguimento.',
     },
   },
   'amandeLinlin': {
@@ -1897,6 +1897,22 @@ const links = {
     summary: {
       en: 'Amande marches with the army Big Mom sends against Luffy.',
       it: 'Amande marcia con l’esercito che Big Mom manda contro Rufy.',
+    },
+  },
+  'amandeLinlinCaptain': {
+    character: 'charlotte-linlin',
+    type: { en: 'Captain', it: 'Capitana' },
+    summary: {
+      en: 'Amande marches with the army Big Mom sends against Luffy.',
+      it: 'Amande marcia con l’esercito che Big Mom manda contro Rufy.',
+    },
+  },
+  'amandeMontPursuit': {
+    character: 'charlotte-mont-dor',
+    type: { en: 'Coordinator of the pursuit', it: 'Coordina l’inseguimento' },
+    summary: {
+      en: 'Amande’s tarte ship is among those Mont-d’Or sends to block the Sunny.',
+      it: 'La tarte di Amande è tra quelle che Mont d’Or manda a sbarrare la strada alla Sunny.',
     },
   },
   'amandeNami': {
@@ -1914,16 +1930,16 @@ const links = {
       it: 'Fratello che coordina l’inseguimento',
     },
     summary: {
-      en: 'Amande reports to Mont-d’Or after the Sunny escapes her ships by flying through the air.',
-      it: 'Amande fa rapporto a Mont d’Or dopo che la Sunny sfugge alle sue navi volando.',
+      en: 'Amande’s tarte ship is among those Mont-d’Or sends to block the Sunny.',
+      it: 'La tarte di Amande è tra quelle che Mont d’Or manda a sbarrare la strada alla Sunny.',
     },
   },
   'napLinlin': {
     character: 'charlotte-linlin',
     type: { en: 'Creator and mistress', it: 'Creatrice e padrona' },
     summary: {
-      en: 'Napoleon is Big Mom’s bicorne homie and answers her call.',
-      it: 'Napoleon è l’homie bicorno di Big Mom e risponde al suo richiamo.',
+      en: 'Napoleon is Big Mom’s bicorne homie, and she wears him on her head.',
+      it: 'Napoleon è l’homie bicorno di Big Mom, che lo porta in testa.',
     },
   },
   'napLinlinSword': {
@@ -1964,14 +1980,6 @@ const links = {
     summary: {
       en: 'Compote is introduced at the tea party as Big Mom’s eldest daughter.',
       it: 'Compote viene presentata al Tea Party come la primogenita di Big Mom.',
-    },
-  },
-  'compotePero': {
-    character: 'charlotte-perospero',
-    type: { en: 'Brother', it: 'Fratello' },
-    summary: {
-      en: 'Compote questions Perospero about the replacement cake during their mother’s rampage.',
-      it: 'Compote interroga Perospero sulla torta sostitutiva durante la furia della madre.',
     },
   },
   'nussNiji': {
@@ -3349,15 +3357,25 @@ export const wholeCakeRelationships = {
     },
   ],
   'amande': [
-    { episode: 809, chapter: 845, value: [links.amandeLinlin] },
+    { episode: 809, chapter: 845, value: [links.amandeLinlinCaptain] },
     {
       episode: 811,
       chapter: 846,
-      value: [links.amandeLinlin, links.amandeNami],
+      value: [links.amandeLinlinCaptain, links.amandeNami],
     },
     {
       episode: 850,
       chapter: 878,
+      value: [
+        links.amandeLinlinCaptain,
+        links.amandeMontPursuit,
+        links.amandeNami,
+      ],
+    },
+    // Ch 885 confirms her as one of the Charlotte family.
+    {
+      episode: 859,
+      chapter: 885,
       value: [links.amandeLinlin, links.amandeMont, links.amandeNami],
     },
   ],
@@ -3379,11 +3397,6 @@ export const wholeCakeRelationships = {
   ],
   'charlotte-compote': [
     { episode: 831, chapter: 861, value: [links.compoteLinlin] },
-    {
-      episode: 844,
-      chapter: 873,
-      value: [links.compoteLinlin, links.compotePero],
-    },
   ],
   'jorul': [
     { episode: 836, chapter: 866, value: [links.jorulJarul] },

@@ -1555,7 +1555,7 @@ export const fishManIsland: OnePieceSaga = {
       epithet: [
         { episode: 809, value: { it: 'il Taccagno', en: 'the Sweeper' } },
       ],
-      bounty: [{ episode: 823, value: 105_500_000 }],
+      bounty: [{ episode: 823, chapter: 855, value: 105_500_000 }],
     },
   },
 }

@@ -880,6 +880,10 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
     },
   )
 
+  // Owner, #2273: no lawful page holds a scene of Napoleon at 816, so his
+  // record opens there with no story until the sword at 818.
+  const LATER_FIRST_STORY = new Map([['napoleon', 818]])
+
   it('opens every chronicle at the episode the character is filed at', () => {
     // The band must not be its own spoiler: a chronicle that began at the
     // episode of a defeat would announce it by appearing.
@@ -889,7 +893,9 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
       (c) => archive.dossierOf(c)?.chronicle,
     )
     for (const { character, label, timeline } of chronicles) {
-      expect(timeline[0]?.episode, label).toBe(character.revealedAtEpisode)
+      expect(timeline[0]?.episode, label).toBe(
+        LATER_FIRST_STORY.get(character.id) ?? character.revealedAtEpisode,
+      )
     }
   })
 

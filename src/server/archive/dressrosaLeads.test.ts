@@ -143,7 +143,7 @@ const STORIES = [
   { owner: 'momonosuke', en: 'Father and son', episode: 622, chapter: 696 },
   { owner: 'momonosuke', en: 'Never handed over', episode: 768, chapter: 817 },
   { owner: 'momonosuke', en: 'Ask it yourself', episode: 771, chapter: 819 },
-  { owner: 'momonosuke', en: 'Just this once', episode: 774, chapter: 821 },
+  { owner: 'momonosuke', en: 'An order to fight', episode: 774, chapter: 821 },
   {
     owner: 'momonosuke',
     en: 'The girl left in the fire',
