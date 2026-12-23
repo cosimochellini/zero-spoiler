@@ -117,7 +117,7 @@ const STORIES = [
   },
   {
     owner: 'nefertari-cobra',
-    en: 'The name in the letter',
+    en: 'Cobra’s last message',
     episode: 1119,
     chapter: 1085,
   },
