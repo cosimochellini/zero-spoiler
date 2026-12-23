@@ -237,7 +237,6 @@ episode 106, so his rows are pinned there.
 | --------- | -------------------------------------------------- | ----------------------- |
 | Zazan     | 96 / 224 (Queen Shot)                              | never told (a databook) |
 | Bonolenov | 96 / 225 (Battle Cantabile: Prologue)              | not told by chapter 260 |
-| Phinks    | 96 / 225 (readies Ripper Cyclotron)                | not told by chapter 260 |
 | Pike      | 97 / 227, manga only (Love Shower)                 | never told              |
 | Flutter   | 100 / 237 (Super Eye)                              | never told              |
 | Ikalgo    | 101 / 238 (Fleadom at ch. 236, before the gate)    | not told by chapter 260 |
@@ -248,12 +247,10 @@ episode 106, so his rows are pinned there.
 | Komugi    | 108 / 257 (the King says she has awakened to Nen)  | not told by chapter 260 |
 | Meruem    | 108, anime only (a surge of aura)                  | not told by chapter 260 |
 
-Kalluto, Shalnark and Knov already had a Nen row. Phinks first uses Nen in
-Yorknew City (Zetsu, chapter 90); his row opens later, at chapter 225, which is
-allowed, while Feitan gets none. Both earlier Yorknew rows are #2154. Feitan
-first uses Nen in Yorknew City, which files no row for him, so none is filed
-here either. Meruem's row is the anime's alone: episode 108 has him release a
-surge of aura as he plays Komugi, and no synopsis of chapters 257–260 does.
+Kalluto, Shalnark and Knov already had a Nen row. Phinks and Feitan first use
+Nen in Yorknew City, where #2154 files their rows. Meruem's row is the anime's
+alone: episode 108 has him release a surge of aura as he plays Komugi, and no
+synopsis of chapters 257–260 does.
 
 ## Other candidates
 
@@ -339,7 +336,7 @@ chapter whose synopsis shows his aura.
 - Named but never shown: Cheetu's Monroe Walk (chapter 261).
 - Users with no record: Hina and Shidore. Knuckle's A.P.R. is part of Hakoware.
 - Killua's Lightning Palm (Greed Island) and Silva's Yorknew Nen are older and
-  out of this range.
+  out of this range (filed in #2154).
 
 # Election Nen types and abilities (#2096)
 
@@ -363,7 +360,7 @@ English name: the site's Italian text never names them.
 | Character | Shown using Nen                                  | Type                                  |
 | --------- | ------------------------------------------------ | ------------------------------------- |
 | Gel       | 137 / 321 (snake arm, ep. 137; named at ch. 321) | not told by chapter 339               |
-| Leorio    | 140 / 325 (his punch comes up under Ging)        | Emitter at 141 / 326 (Killua's guess) |
+| Leorio    | 140, anime only (his punch; manga in #2154)      | Emitter at 141 / 326 (Killua's guess) |
 | Gotoh     | 142 / 327 (coins with aura; Gyo in ep. 142)      | none in the story (an omnibus)        |
 | Illumi    | 142 / 328 (needles charged with Nen)             | not told by chapter 339               |
 | Tsubone   | 142 / 328 (Rider's High)                         | not told in the story (owner check)   |
@@ -392,7 +389,6 @@ Killua, Hisoka, Kite, Morel and Knov were shown using Nen in earlier arcs.
   earlier, through the corpses he controls in Yorknew City (chapter 100 /
   episode 53) and the drivers and his aura at 326 / 141, but no earlier row is
   filed here.
-- Leorio's Ten in Yorknew City (manga, chapter 76) is tracked in #2154.
 - Pariston, Cheadle, Botobai, Ginta, Ging and Kurapika are not shown using Nen
   in this arc.
 
@@ -438,7 +434,6 @@ filed.
 | Mizaistom    | 138 / 321 (warning card), pinned at his gate, 326 | not told by chapter 370            |
 | Saiyu        | 139 / 321 (staff; anime gate moved in #2162)      | not told (chapter 349: "conjures") |
 | Marione      | 344 (battle stance)                               | not told                           |
-| Ging         | 346 (Pip-Play)                                    | not told                           |
 | Golem        | 347 (conjured guns)                               | not told ("symbiotic" is no type)  |
 | Sayird       | 361 (Steal Chain drains his aura)                 | Emitter at 361 (Bill)              |
 | Vincent      | 364 (readies his ability against Bill)            | not told                           |
@@ -528,7 +523,7 @@ beast's ability is not the prince using Nen.
 
 ## Other candidates
 
-- Told, not shown: Keeney's En (chapter 377, before his record opens at 381).
+- Keeney's En (chapter 377): his row opens at his gate, 381, filed in #2154.
 - Unnamed: Luini's teleportation (378), so only his row is filed.
 - No record for the user: Silent Majority's user.
 - First shown after chapter 383 (left to #2173): Laplace Devil (385, named at
@@ -595,3 +590,62 @@ Licensed pages, drawing frames and Italian ability names remain unverified.
 - [417](https://hunterxhunter.fandom.com/wiki/Chapter_417) explains Bohemian
   Rhapsody. Benjamin’s beast has yet to transfer to a new host by 420. The
   prince gets the link when the transfer is shown.
+
+# Rows the arc passes left out (#2154)
+
+Every character with no Nen row (221) was checked against their page on the
+English Hunter x Hunter Wiki and the synopses of the scenes it cites, read
+through its API. Manga pages and episode frames were not viewed.
+
+## Nen types
+
+| Character | Shown using Nen                                       | Type                            |
+| --------- | ----------------------------------------------------- | ------------------------------- |
+| Ging      | 38 / 66 (his tape rewinds and erases itself)          | never told                      |
+| Squala    | ch. 68, manga only (his orders)                       | Manipulator at ch. 68           |
+| Worm      | 44 / 76 (drags Uvogin's arm underground)              | a guidebook only                |
+| Rabid Dog | 44 / 76 (Shalnark praises the Nen in his bite)        | a guidebook only                |
+| Porcupine | 44 / 76 (the same praise, for his hairs)              | a guidebook only                |
+| Leech     | 44 / 76 (his leeches in Uvogin's wound)               | a guidebook only                |
+| Leorio    | ch. 76, manga only (his Ten); the anime waits for 140 | Emitter at 141 / 326            |
+| Feitan    | ch. 77 (readies his Nen); ep. 97 (aura on his blade)  | a databook and the ep. 55 omake |
+| Zepile    | 48 / 87 (the aura in his vase)                        | never told                      |
+| Phinks    | ch. 90 (Zetsu); ep. 96 (Ripper Cyclotron)             | a databook and the ep. 51 omake |
+| Nobunaga  | 50 / 92 (aura against Feitan; En in ep. 50)           | an exhibition only              |
+| Silva     | 52 / 99 (two orbs of aura)                            | an exhibition only              |
+| Giuliano  | 372 (sees the Nen beasts on their shoulders)          | never told                      |
+| Izunavi   | 372 (the same scene)                                  | the 13th omake only             |
+| Shedule   | 372 (uses Nen without knowing it)                     | not told                        |
+| Yuhirai   | 372 (the same; he cannot control it)                  | not told                        |
+| Keeney    | 381 (his En, at 377, comes before he is named)        | not told                        |
+| Tenftory  | 389 (sees the Nen beast after his training)           | not told                        |
+| Bille     | 394 (Water Divination)                                | Conjurer at 394                 |
+| Danjin    | 416 (Benjamin notices his aura)                       | not told                        |
+
+The omake is the Huncyclopedia segment after each episode. It is not the story,
+so a type only it tells is not filed.
+
+Killua's Lightning Palm opens at chapter 178, for manga readers alone: no
+synopsis of episode 73 shows it.
+
+## Other candidates
+
+- Hunters, examiners, Zodiacs, butlers and Greed Island players the wiki counts
+  as users only because of who they are: Satotz, Menchi, Buhara, Lippo, Togari,
+  Khara, Masta, Seaquant, Beans, Botobai, Cheadle, Ginta, Kanzai, Pyon, Saccho,
+  the election's candidates, Mitsuba, Kasuga, Yasuha, Hishita, Jeitsari, Puhat,
+  Kosofftro, Jispa, Dwun, List, Zigg, Curly, Pekotero, Mascher and Scairt.
+- Told, not shown: Dalzollene (Light, chapter 79), Tokarine's and Kurton's
+  abilities, Orau, Vict, Belerainte, Sun-bin, Makaha, Peggy, Baital, Bihorn, the
+  types of Matvere, Sodom, Chiffon and Montblanc (394) and of Borksen (408), and
+  the levels of Gelato and Perigord. The synopses never have Illardia or Usamen
+  show their aura. Linssen's Gyo (343) and Nasubi seeing two Nen beasts are only
+  on their own pages, and Muherr is called a Nen user at 347.
+- Nothing in the scene calls it Nen: Zebro and the gate, Ponzu's bees (190), Eta
+  and Elena, Milluki's look at Nanika's aura (333), Pariston (333, 335), Cheadle
+  (333) and Cluck's pigeons (320).
+- Someone else's Nen: Pell, moved by the Small Beetle; Loberry, possessed;
+  Halkenburg's marked guards Sumidori and Worio; the princes and their Guardian
+  Spirit Beasts; Alluka and Nanika.
+- Gittarackur is Illumi, who has the row.
+- Neither Taler, Kako, Cavic, Nukuocon nor Umanma is shown casting the curse.

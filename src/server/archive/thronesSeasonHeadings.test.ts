@@ -17,7 +17,7 @@ const { archive } = loadedSeries('game-of-thrones')
  * archive holds a season's drawing once it files a record (#1740).
  */
 const SEASONS = [
-  { id: 'season-1', tint: 'ice', episode: 10, chapter: 73 },
+  { id: 'season-1', tint: 'ocher', episode: 10, chapter: 73 },
   { id: 'season-2', tint: 'red', episode: 20, chapter: 143 },
   { id: 'season-3', tint: 'ocher', episode: 30, chapter: 196 },
   { id: 'season-4', tint: 'wine', episode: 40, chapter: 225 },

@@ -427,12 +427,12 @@ describe('the home page’s frame', () => {
   // and chapter, so a season-3 record leaves them standing (#1627); the
   // later seasons' rows go in their own tests.
   it.each([
-    { unit: 'episode', count: 1, id: 'season-1', tint: 'ice' },
-    { unit: 'episode', count: 10, id: 'season-1', tint: 'ice' },
+    { unit: 'episode', count: 1, id: 'season-1', tint: 'ocher' },
+    { unit: 'episode', count: 10, id: 'season-1', tint: 'ocher' },
     { unit: 'episode', count: 11, id: 'season-2', tint: 'red' },
     { unit: 'episode', count: 20, id: 'season-2', tint: 'red' },
-    { unit: 'chapter', count: 1, id: 'season-1', tint: 'ice' },
-    { unit: 'chapter', count: 73, id: 'season-1', tint: 'ice' },
+    { unit: 'chapter', count: 1, id: 'season-1', tint: 'ocher' },
+    { unit: 'chapter', count: 73, id: 'season-1', tint: 'ocher' },
     { unit: 'chapter', count: 74, id: 'season-2', tint: 'red' },
     { unit: 'chapter', count: 143, id: 'season-2', tint: 'red' },
   ] as const)('at $unit $count draws $id', ({ unit, count, id, tint }) => {
