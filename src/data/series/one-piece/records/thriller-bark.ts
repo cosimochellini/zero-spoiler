@@ -747,8 +747,8 @@ export const thrillerBark: OnePieceSaga = {
         en: 'Leader of the dining-room zombies',
       },
       log: {
-        it: 'Per tutta una cena resta appeso alla parete come un trofeo di caccia qualunque. Quando i ritratti e il tappeto prendono vita intorno a loro, ride e si proclama capo degli zombie della stanza. Il tappeto di pelle d’orso viene trafitto e si avventa su Usop.',
-        en: 'Through a whole dinner he hangs on the wall like any hunting trophy. When the portraits and the rug come to life around them, he laughs and declares himself the leader of the zombies in the room. The bear-skin rug is stabbed and goes for Usopp.',
+        it: 'Per tutta una cena resta appeso alla parete come un trofeo di caccia qualunque. Quando i ritratti e il tappeto prendono vita intorno agli ospiti, ride e si proclama capo degli zombie della stanza. Il tappeto di pelle d’orso viene trafitto e si avventa su Usop.',
+        en: 'Through a whole dinner he hangs on the wall like any hunting trophy. When the portraits and the rug come to life around the guests, he laughs and declares himself the leader of the zombies in the room. The bear-skin rug is stabbed and goes for Usopp.',
       },
       status: [{ episode: 341, chapter: 447, value: 'deceased' }],
       affiliation: [
@@ -824,8 +824,8 @@ export const thrillerBark: OnePieceSaga = {
         en: 'Chairman of the Victims’ Association',
       },
       log: {
-        it: 'Quando vede una manciata di pirati stendere gli zombie del cimitero, esce dal buio e li supplica di battere l’uomo che gli ha rubato l’ombra, Moria della Flotta dei Sette. Li avverte che chi resta senza ombra brucia alla luce del sole e che l’isola è in realtà una nave gigantesca. Tutti lo hanno preso per uno zombie, ma è soltanto un vecchio malconcio e pieno di ferite.',
-        en: 'When he sees a handful of pirates flatten the graveyard zombies, he steps out of the dark and begs them to beat the man who stole his shadow, Moria of the Seven Warlords. He warns them that anyone left without a shadow burns in the sunlight, and that the island is really a gigantic ship. Everyone took him for a zombie, but he is only a battered, badly injured old man.',
+        it: 'Quando vede una manciata di pirati stendere gli zombie del cimitero, esce dal buio e li supplica di battere l’uomo che gli ha rubato l’ombra, Moria della Flotta dei Sette. Li avverte che chi resta senza ombra brucia alla luce del sole e che l’isola è in realtà una nave gigantesca. Tutti lo hanno preso per uno zombie, ma è soltanto una delle vittime di Moria, un vecchio pieno di cicatrici.',
+        en: 'When he sees a handful of pirates flatten the graveyard zombies, he steps out of the dark and begs them to beat the man who stole his shadow, Moria of the Seven Warlords. He warns them that anyone left without a shadow burns in the sunlight, and that the island is really a gigantic ship. Everyone took him for a zombie, but he is only one of Moria’s victims, an old man covered in scars.',
       },
       status: [{ episode: 375, chapter: 483, value: 'alive' }],
       affiliation: [
@@ -844,8 +844,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles['gyoro-nin-and-bao'],
       role: { it: 'Servitori zombie di Moria', en: 'Moria’s zombie servants' },
       log: {
-        it: 'Tengono gli orari del padrone: quando è ora della caccia notturna corrono per i corridoi a svegliarlo, e l’arciere gli fa scoppiare con una freccia la bolla che gli pende dal naso. Gli portano ogni notizia, dai pirati in giro per l’isola agli ospiti in arrivo nella sua sala, e al suo ordine corrono ad aprire la porta della cella frigorifera dove riposa il suo cadavere più grande.',
-        en: 'They keep their master’s hours: when the night hunt is due they run through the corridors to wake him, and the archer pops the bubble at his nose with an arrow. They bring him every piece of news, from the pirates loose on the island to the guests arriving in his hall, and at his order they run to open the door of the freezer where his largest corpse lies.',
+        it: 'Tengono gli orari del padrone: quando è ora dell’attacco notturno corrono per i corridoi a svegliarlo, e l’arciere gli fa scoppiare con una freccia la bolla che gli pende dal naso. Gli portano ogni notizia, dai pirati in giro per l’isola all’arrivo dei suoi ufficiali nella sala, e al suo ordine corrono ad aprire la porta della cella frigorifera dove riposa il suo cadavere più grande.',
+        en: 'They keep their master’s hours: when the night attack is due they run through the corridors to wake him, and the archer pops the bubble at his nose with an arrow. They bring him every piece of news, from the pirates loose on the island to his officers arriving in his hall, and at his order they run to open the door of the freezer where his largest corpse lies.',
       },
       status: [{ episode: 350, value: 'deceased' }],
       affiliation: [

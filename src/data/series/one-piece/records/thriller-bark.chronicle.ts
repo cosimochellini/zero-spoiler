@@ -307,13 +307,10 @@ export const thrillerBarkChronicles = {
       episode: 341,
       chapter: 447,
       value: {
-        title: {
-          it: 'Appeso al lampadario',
-          en: 'Hanging from the chandelier',
-        },
+        title: { it: 'Già andati a dormire', en: 'Already gone to bed' },
         body: {
-          it: 'Di ritorno dal bagno, [[nami|Nami]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] entrano nella sala da pranzo, e Hildon è lì, appeso al lampadario. Il dottore e la sua cameriera sono già andati a dormire, dice. Usop è arrabbiato perché li ha abbandonati nel cimitero; Hildon ha le scuse pronte e si offre di accompagnarli nelle loro stanze, ma Nami e Usop non credono più a una sola parola. Poi un ritratto alla parete si mette a parlare, e tutta la stanza si anima intorno a loro.',
-          en: 'Back from the bathroom, [[nami|Nami]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] walk into the dining room, and there is Hildon, hanging from the chandelier. The doctor and his maid have already gone to bed, he says. Usopp is angry that he abandoned them in the graveyard; Hildon has excuses ready and offers to guide them to their rooms, but Nami and Usopp no longer believe a word he says. Then a portrait on the wall starts to talk, and the whole room comes to life around them.',
+          it: 'Di ritorno dal bagno, [[nami|Nami]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] entrano nella sala da pranzo, e Hildon è lì, appeso sopra di loro. Il dottore e la sua cameriera sono già andati a dormire, dice. Usop è arrabbiato perché li ha abbandonati nel cimitero; Hildon ha le scuse pronte e si offre di accompagnarli nelle loro stanze, ma Nami e Usop non credono più a una sola parola. Poi un ritratto alla parete si mette a parlare, e tutta la stanza si anima intorno a loro.',
+          en: 'Back from the bathroom, [[nami|Nami]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] walk into the dining room, and there is Hildon, hanging above them. The doctor and his maid have already gone to bed, he says. Usopp is angry that he abandoned them in the graveyard; Hildon has excuses ready and offers to guide them to their rooms, but Nami and Usopp no longer believe a word he says. Then a portrait on the wall starts to talk, and the whole room comes to life around them.',
         },
       },
     },
@@ -460,7 +457,7 @@ export const thrillerBarkChronicles = {
           en: 'Only an injured old man',
         },
         body: {
-          it: 'Con le ombre rubate tornate ai loro proprietari, il vecchio con la lanterna che la ciurma di [[monkey-d-luffy|Rufy]] aveva incontrato al cimitero si fa avanti. Non è uno zombie ma una delle vittime di [[gecko-moria|Moria]], e ringrazia i Cappello di Paglia per aver finalmente sconfitto. È Spoil, il presidente dell’Associazione vittime del furto d’ombra, la gente senza ombra che si nascondeva nella foresta. Anche [[lola|Laura]] ringrazia la ciurma, poi chiede un marito, e riceve un rifiuto.',
+          it: 'Con le ombre rubate tornate ai loro proprietari, il vecchio con la lanterna che la ciurma di [[monkey-d-luffy|Rufy]] aveva incontrato al cimitero si fa avanti. Non è uno zombie ma una delle vittime di [[gecko-moria|Moria]], e ringrazia i Cappello di Paglia per averlo finalmente sconfitto. È Spoil, il presidente dell’Associazione vittime del furto d’ombra, la gente senza ombra che si nascondeva nella foresta. Anche [[lola|Laura]] ringrazia la ciurma, poi chiede un marito, e riceve un rifiuto.',
           en: 'With the stolen shadows back with their owners, the old man with the lantern whom [[monkey-d-luffy|Luffy]]’s crew met at the graveyard turns up. He is no zombie but one of [[gecko-moria|Moria]]’s victims, and he thanks the Straw Hats for finally defeating him. He is Spoil, chairman of the Thriller Bark Victims’ Association, the shadowless people who hid in the forest. [[lola|Lola]] thanks the crew too, then asks for a husband, and is turned down.',
         },
       },
@@ -470,10 +467,10 @@ export const thrillerBarkChronicles = {
     {
       episode: 350,
       value: {
-        title: { it: 'To the freezer', en: 'Alla cella frigorifera' },
+        title: { it: 'Alla cella frigorifera', en: 'To the freezer' },
         body: {
-          it: 'Con l’ombra di [[monkey-d-luffy|Rufy]] appena tagliata, [[gecko-moria|Moria]] manda Gyoro, Nin e Bao, i tre piccoli zombie che lo avevano svegliato per la caccia notturna, con l’arciere che gli faceva scoppiare con una freccia la bolla al naso. Devono aprire la strada per la cella frigorifera speciale, dove aspetta il cadavere gigantesco che [[hogback|Hogback]] ha preparato, e Moria li segue dentro per dargli l’ombra appena presa.',
-          en: 'With [[monkey-d-luffy|Luffy]]’s shadow freshly cut away, [[gecko-moria|Moria]] sends Gyoro, Nin and Bao, the three little zombies who woke him for the night hunt, the archer popping the bubble at his nose with an arrow. They are to open the way to the special freezer, where the giant corpse [[hogback|Hogback]] has been preparing lies waiting, and Moria follows them in to give it the shadow he has just taken.',
+          it: 'Con l’ombra di [[monkey-d-luffy|Rufy]] appena tagliata, [[gecko-moria|Moria]] manda Gyoro, Nin e Bao, i tre piccoli zombie che lo avevano svegliato per l’attacco notturno, con l’arciere che gli faceva scoppiare con una freccia la bolla al naso. Devono aprire la strada per la cella frigorifera speciale, dove aspetta il cadavere gigantesco che [[hogback|Hogback]] ha preparato, e Moria li segue dentro per dargli l’ombra appena presa.',
+          en: 'With [[monkey-d-luffy|Luffy]]’s shadow freshly cut away, [[gecko-moria|Moria]] sends Gyoro, Nin and Bao, the three little zombies who woke him for the night attack, the archer popping the bubble at his nose with an arrow. They are to open the way to the special freezer, where the giant corpse [[hogback|Hogback]] has been preparing lies waiting, and Moria follows them in to give it the shadow he has just taken.',
         },
       },
     },
@@ -482,8 +479,8 @@ export const thrillerBarkChronicles = {
       value: {
         title: { it: 'Un ospite inatteso', en: 'An unexpected guest' },
         body: {
-          it: 'Thriller Bark è uscita dalla nebbia, e Gyoro, Nin e Bao corrono in preda al panico da [[gecko-moria|Moria]]: dopo tutto questo tempo l’isola ha lasciato le acque nebbiose, ed è tutta colpa di [[oars|Ozu]]. Trovano il padrone con un ospite fuori dal comune: [[bartholomew-kuma|Orso]], un altro membro della Flotta dei Sette. Orso è venuto a riferire chi occuperà il posto lasciato libero da [[crocodile|Crocodile]]: un pirata chiamato [[marshall-d-teach|Barbanera]], la cui taglia originale era pari a zero.',
-          en: 'Thriller Bark has slipped out of the fog, and Gyoro, Nin and Bao run to [[gecko-moria|Moria]] in a panic: after all this time the island has left the foggy waters, and it is all the fault of [[oars|Oars]]. They find their master with an unusual guest: [[bartholomew-kuma|Kuma]], a fellow Warlord. Kuma has come to report who will fill the seat left empty by [[crocodile|Crocodile]]: a pirate called [[marshall-d-teach|Blackbeard]], whose original bounty was zero.',
+          it: 'Thriller Bark è uscita dalla nebbia, e Gyoro, Nin e Bao corrono ad avvertire [[gecko-moria|Moria]]: l’isola ha lasciato le acque nebbiose, ed è colpa di [[oars|Ozu]]. Trovano il padrone con un ospite fuori dal comune: [[bartholomew-kuma|Orso]], un altro membro della Flotta dei Sette. Orso è venuto a riferire chi occuperà il posto lasciato libero da [[crocodile|Crocodile]]: un pirata chiamato [[marshall-d-teach|Barbanera]], la cui taglia originale era pari a zero.',
+          en: 'Thriller Bark has slipped out of the fog, and Gyoro, Nin and Bao run to alert [[gecko-moria|Moria]]: the island has left the foggy waters, and it is the fault of [[oars|Oars]]. They find their master with an unusual guest: [[bartholomew-kuma|Kuma]], a fellow Warlord. Kuma has come to report who will fill the seat left empty by [[crocodile|Crocodile]]: a pirate called [[marshall-d-teach|Blackbeard]], whose original bounty was zero.',
         },
       },
     },
@@ -501,6 +498,7 @@ export const thrillerBarkChronicles = {
     },
     {
       episode: 363,
+      chapter: 468,
       value: {
         title: { it: 'Salta dalla finestra', en: 'Jump out of the window' },
         body: {
@@ -533,8 +531,8 @@ export const thrillerBarkChronicles = {
           en: 'The spider monkey on the bridge',
         },
         body: {
-          it: 'Sul ponte fra le due ville, una gigantesca scimmia-ragno sbarra la strada a [[franky|Franky]] e [[nico-robin|Robin]] proprio mentre la bara di [[monkey-d-luffy|Rufy]] scivola via sopra le loro teste. Si vanta che la ragnatela che tiene prigioniera la Sunny sia opera sua, e che i fantasmi di [[perona|Perona]] abbiano spiato ogni loro mossa. Franky fa crollare il ponte, ma lo zombie risale sulla propria tela, e i suoi topi-ragno intrappolano Robin e Franky. Poi compare [[brook|Brook]], che lo attraversa con un solo fendente. Il colpo sembra non fare nulla, finché dalla bocca dello zombie esce un’ombra nera che vola via, sotto gli occhi sbigottiti dei topi-ragno.',
-          en: 'On the bridge between the two mansions, a giant spider monkey blocks [[franky|Franky]] and [[nico-robin|Robin]] just as the coffin holding [[monkey-d-luffy|Luffy]] slides away overhead. He boasts that the web holding the Sunny is his work, and that [[perona|Perona]]’s ghosts have watched their every move. Franky brings the bridge down, but the zombie climbs back up on his own webbing, and his spider mice trap Robin and Franky. Then [[brook|Brook]] appears and cuts through him in a single stroke. The cut seems to do nothing, until a black shadow pours out of the zombie’s mouth and flies away, to the shock of his spider mice.',
+          it: 'Sul ponte fra le due ville, una gigantesca scimmia-ragno sbarra la strada a [[franky|Franky]] e [[nico-robin|Robin]] proprio mentre la bara di [[monkey-d-luffy|Rufy]] scivola via sopra le loro teste. Si vanta che la ragnatela che tiene prigioniera la Sunny sia opera sua, e che i fantasmi di [[perona|Perona]] abbiano spiato ogni loro mossa. Franky fa crollare il ponte, ma lo zombie risale sulla propria tela, e i suoi topi-ragno intrappolano Robin e Franky. Poi compare [[brook|Brook]], che lo attraversa con un solo fendente. [[franky|Franky]] avverte che lo zombie non è ancora battuto, ma dal suo corpo esce un’ombra nera che vola via, sotto gli occhi sbigottiti dei topi-ragno.',
+          en: 'On the bridge between the two mansions, a giant spider monkey blocks [[franky|Franky]] and [[nico-robin|Robin]] just as the coffin holding [[monkey-d-luffy|Luffy]] slides away overhead. He boasts that the web holding the Sunny is his work, and that [[perona|Perona]]’s ghosts have watched their every move. Franky brings the bridge down, but the zombie climbs back up on his own webbing, and his spider mice trap Robin and Franky. Then [[brook|Brook]] appears and cuts through him in a single stroke. [[franky|Franky]] warns that the zombie is not beaten yet, but a black shadow leaves its body and flies away, to the shock of the spider mice.',
         },
       },
     },
@@ -549,7 +547,7 @@ export const thrillerBarkChronicles = {
           en: 'A hundred shadows in one body',
         },
         body: {
-          it: 'Mentre corre verso la villa, [[monkey-d-luffy|Rufy]] viene fermato nella foresta da degli sconosciuti: ci sono i fratelli Risky dei Pirati di Rolling, la ciurma di [[lola|Laura]], che gli chiede subito di sposarla e si sente dire di no. Come tutti gli altri che si nascondono in quel bosco, vivono senza ombra. Gli mostrano cosa hanno scoperto: un’ombra catturata si può infilare in un corpo vivo, che per dieci minuti ne prende la forza. Con l’alba vicina, gli infilano dentro tutte le ombre che hanno raccolto, e Rufy si rialza traboccante di potenza.',
+          it: 'Mentre corre verso la villa, [[monkey-d-luffy|Rufy]] viene fermato nella foresta da degli sconosciuti: sono i fratelli Risky dei Pirati di Rolling, la ciurma di [[lola|Laura]], che gli chiede subito di sposarla e si sente dire di no. Come tutti gli altri che si nascondono in quel bosco, vivono senza ombra. Gli mostrano cosa hanno scoperto: un’ombra catturata si può infilare in un corpo vivo, che per dieci minuti ne prende la forza. Con l’alba vicina, gli infilano dentro tutte le ombre che hanno raccolto, e Rufy si rialza traboccante di potenza.',
           en: 'Racing back to the mansion, [[monkey-d-luffy|Luffy]] is stopped in the forest by strangers: the Risky Brothers of the Rolling Pirates, the crew of [[lola|Lola]], who proposes to him on the spot and is turned down. Like everyone else hiding in these woods, they live without shadows. They show him what they have learned: a captured shadow can be pushed into a living body, which takes on its strength for ten minutes. With dawn close, they push in every shadow they have collected, and Luffy stands up bursting with power.',
         },
       },

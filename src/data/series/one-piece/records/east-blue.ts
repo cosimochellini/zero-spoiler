@@ -690,8 +690,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 45,
       name: { it: 'Carne', en: 'Carne' },
       summary: {
-        it: 'Un cuoco del Baratie con gli occhiali scuri, più prudente del resto della cucina, che sa quanto possa essere pericolosa la flotta dietro il pirata appena cacciato.',
-        en: 'A Baratie cook in dark glasses, more cautious than the rest of the kitchen, who knows how dangerous the fleet behind the pirate just thrown out can be.',
+        it: 'Un cuoco del Baratie con gli occhiali scuri, più prudente del resto della cucina, che sa quanto possa essere pericolosa la ciurma dietro il pirata appena cacciato.',
+        en: 'A Baratie cook in dark glasses, more cautious than the rest of the kitchen, who knows how dangerous the crew behind the pirate just thrown out can be.',
       },
       visual: { art: 'carne', tint: 'wine' },
     },
@@ -1427,7 +1427,7 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.rika,
       role: { it: 'Bambina di Sheltz Town', en: 'Shells Town girl' },
       log: {
-        it: 'È la bambina che Zoro ha salvato quando il lupo di Hermeppo l’ha aggredita, ed è per questo che lui è finito legato nel cortile. Gli prepara delle polpette di riso, con lo zucchero al posto del sale, e gliele porta. Esulta ad alta voce quando uno sconosciuto con un cappello di paglia prende a pugni chi l’ha fatto.',
+        it: 'È la bambina che Zoro ha salvato quando il lupo di Hermeppo l’ha aggredita, ed è per questo che lui è finito legato nel cortile. Gli prepara delle polpette di riso, con lo zucchero al posto del sale, e gliele porta. Esulta ad alta voce quando uno sconosciuto con un cappello di paglia prende a pugni l’uomo che le ha calpestate.',
         en: 'She is the girl Zoro saved when Helmeppo’s wolf went for her, which is how he ended up tied in the yard. She makes him rice balls, with sugar instead of salt, and brings them to him. She cheers out loud when a stranger in a straw hat punches the man who trampled them.',
       },
       status: [{ episode: 2, value: 'alive' }],

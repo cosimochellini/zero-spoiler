@@ -2078,7 +2078,7 @@ export const CHRONICLE_SOURCES = {
   'rob-lucci': {
     '230': {
       source: 'https://onepiece.fandom.com/wiki/Episode_230',
-      note: 'Debut: Episode_230 Long Summary and Chapter_323-324: the Galley-La shipwrights beat Mikazuki’s crew and the Straw Hats find a crowd praising the shipwrights, Lucci among them; Hattori debuts with him here (Hattori page, Qref chap=323 p18 ep=230). The ventriloquism is not in the episode 230 summaries (History cites it at episode 232), so the story only says a pigeon is perched on him. The cannon is on the episode page only and the ease on the chapter page only, so neither is told. The claim that the women think him handsome was unattested and removed. Chapter (#169): the last event is chapter 324, at or below the record’s own chapter 326, so no pin. #2344: the cannon is cut, chapter 323 only has the pirates beaten with ease, and so is the closing line that hinted at more.',
+      note: 'Debut: Episode_230 Long Summary and Chapter_323-324: the Galley-La shipwrights beat Mikazuki’s crew and the Straw Hats find a crowd praising the shipwrights, Lucci among them; Hattori debuts with him here (Hattori page, Qref chap=323 p18 ep=230). The ventriloquism is not in the episode 230 summaries (History cites it at episode 232), so the story only says a pigeon is perched on him. The cannon is on the episode page only and the ease on the chapter page only, so neither is told. The women of Water 7 finding him good looking is a passing remark and is left out (Rob Lucci page, Qref chap=324 ep=230). Chapter (#169): the last event is chapter 324, at or below the record’s own chapter 326, so no pin. #2344: the cannon is cut, chapter 323 only has the pirates beaten with ease, and so is the closing line that hinted at more.',
     },
     '232': {
       source: 'https://onepiece.fandom.com/wiki/Episode_232',
@@ -2161,7 +2161,7 @@ export const CHRONICLE_SOURCES = {
   'ninjin-piiman-and-tamanegi': {
     9: {
       source: 'https://onepiece.fandom.com/wiki/Episode_9',
-      note: 'charDebut lists Ninjin, Piiman, Tamanegi. Episode_9 Long Summary and Chapter_23: one of the boys tells Usopp that pirates have arrived, and the four go to the coast, where Usopp faces the strangers himself. Running away is Chapter_23 only and hiding in the bushes Episode_9 only (Anime Notes), so the story says neither. The restaurant scene of Chapter_24 is left out. The line with the name is unconfirmed. Chapter (#169): 24, kept from the earlier, longer story; the events told now end in chapter 23, so the pin is later than it needs to be.',
+      note: 'charDebut lists Ninjin, Piiman, Tamanegi. Episode_9 Long Summary and Chapter_23: one of the boys tells Usopp that pirates have arrived, and the four go to the coast, where Usopp faces the strangers himself. Running away is Chapter_23 only and hiding in the bushes Episode_9 only (Anime Notes), so the story says neither. The restaurant scene of Chapter_24 is left out. The line with the name is unconfirmed. Chapter (#169): 23, the last event: the boys run off and Usopp is left to face the strangers alone (Chapter_23); episode 9 alone would give 25.',
     },
     11: {
       source: 'https://onepiece.fandom.com/wiki/Episode_11',
@@ -2179,7 +2179,7 @@ export const CHRONICLE_SOURCES = {
   'buchi': {
     13: {
       source: 'https://onepiece.fandom.com/wiki/Episode_13',
-      note: 'Episode_13 Long Summary and Chapter_32 name the Nyaban Brothers, Sham and Buchi. Buchi page (Qref chap=31 p13-19 ep=13, chap=32 p7-8 ep=13): he wants no part of the battle, the act, the stomp that splits the ground; Usopp’s stray shot hits Zoro, the brothers wound him, Kuro arrives. The line with the name is unconfirmed. Chapter (#169, #236): the last event is chapter 32, the record’s own chapter, so no pin.',
+      note: 'Episode_13 Long Summary and Chapter_32 name the Nyaban Brothers, Sham and Buchi. Buchi page (Qref chap=31 p13-19 ep=13, chap=32 p7-8 ep=13): he wants no part of the battle, the act, the stomp that splits the ground; Usopp’s stray shot hits Zoro, the brothers slash his chest (Chapter_32, Episode_13), Kuro arrives. The line with the name is unconfirmed. Chapter (#169, #236): the last event is chapter 32, the record’s own chapter, so no pin.',
     },
     14: {
       source: 'https://onepiece.fandom.com/wiki/Episode_14',
@@ -2193,7 +2193,7 @@ export const CHRONICLE_SOURCES = {
   'sham': {
     13: {
       source: 'https://onepiece.fandom.com/wiki/Episode_13',
-      note: 'Episode_13 Long Summary and Chapter_32: Jango calls in the Nyaban Brothers; Sham takes two of Zoro’s swords and throws them away; Zoro’s cut does not stop him; Usopp’s shot hits Zoro, the brothers wound him; Kuro arrives. Sham page, chap=32 ep=13. The cut shirt and the slope are in the chapter only and the slashed chest on the episode page only, so none is told. The line with the name is unconfirmed. Chapter (#169, #236): the last event is chapter 32, the record’s own chapter, so no pin.',
+      note: 'Episode_13 Long Summary and Chapter_32: Jango calls in the Nyaban Brothers; Sham takes two of Zoro’s swords and throws them away; Zoro’s cut does not stop him; Usopp’s shot hits Zoro, the brothers slash his chest; Kuro arrives. Sham page, chap=32 ep=13. The cut shirt is in the chapter only and is left out. The line with the name is unconfirmed. Chapter (#169, #236): the last event is chapter 32, the record’s own chapter, so no pin.',
     },
     14: {
       source: 'https://onepiece.fandom.com/wiki/Episode_14',
@@ -2203,7 +2203,7 @@ export const CHRONICLE_SOURCES = {
   'fullbody': {
     20: {
       source: 'https://onepiece.fandom.com/wiki/Episode_20',
-      note: 'Episode_20 Long Summary and Chapter_43: Marine lieutenant Fullbody comes in for a date, orders the crew’s ship destroyed, Luffy sends the cannonball into the restaurant roof, the fly in the soup, the smashed table. Chapter_43 and Chapter_44: Sanji beats him for wasting food. Hitting Zeff and fighting with the legs alone are on the episode page only and are left out. The line with the name is unconfirmed. Chapter (#169): the last event is chapter 43, at or below the record’s own chapter 43, so no pin.',
+      note: 'Episode_20 Long Summary and Chapter_43: Marine lieutenant Fullbody comes in for a date, orders the crew’s ship destroyed, Luffy sends the cannonball back, the fly in the soup, the smashed table. Zeff page: the cannonball into the restaurant roof. Episode_20 and Patty page (Qref chap=44 ep=21): Sanji beats him for misusing food. Hitting Zeff and fighting with the legs alone are on the episode page only and are left out. The line with the name is unconfirmed. Chapter (#169): the last event is chapter 43, at or below the record’s own chapter 43, so no pin.',
     },
     21: {
       source: 'https://onepiece.fandom.com/wiki/Episode_21',
@@ -2253,7 +2253,7 @@ export const CHRONICLE_SOURCES = {
   'momoo': {
     38: {
       source: 'https://onepiece.fandom.com/wiki/Episode_38',
-      note: 'THRESHOLD MOVED 32 -> 38. First episode where he is on screen and named; episode 31 gives the name (spelt Mohmoo) without showing him and episode 32 shows him unnamed. Episode_32 and Episode_33 Long Summaries, Chapter_73-75 and Chapter_82-83, Momoo page (ep=33 and ep=38): beaten by Luffy and Sanji, harnessed to tow, the crash, the fright at Arlong Park, the windmill throw that lands him past the front gate. Gosa flattened and furrowed: Momoo page (chap 70 p15-16, ep=32). The line with the name is unconfirmed. Chapter (#169): the last event is chapter 82, at or below the record’s own chapter 82, so no pin.',
+      note: 'THRESHOLD MOVED 32 -> 38. First episode where he is on screen and named; episode 31 names him as the beast that destroyed Gosa (spelt Mohmoo), though whether he is seen there is unconfirmed, and episode 32 shows him unnamed. Episode_32 and Episode_33 Long Summaries, Chapter_73-75 and Chapter_82, Momoo page (ep=33 and ep=38): beaten by Luffy and Sanji, harnessed to tow, the crash, the fright at Arlong Park, the windmill throw that tosses him to the other side of the park (chap 82, ep 38). Gosa flattened and furrowed: Momoo page (chap 70 p15-16, ep=32). The line with the name is unconfirmed. Chapter (#169): the last event is chapter 82, at or below the record’s own chapter 82, so no pin.',
     },
     524: {
       source: 'https://onepiece.fandom.com/wiki/Episode_524',
@@ -2680,7 +2680,7 @@ export const CHRONICLE_SOURCES = {
   'funkfreed': {
     285: {
       source: 'https://onepiece.fandom.com/wiki/Episode_285',
-      note: 'Threshold entry. Episode_285 Long Summary: Spandam summons Funkfreed, the elephant morphs into a sword, and Spandam tells Robin it was imbued with the power of the Zou Zou no Mi; Short Summary: Chimney follows Spandam, Lucci and Robin down a secret corridor. Chapter 400 p6 (ep 285) for the name. The unnamed dinner scene at 254 is only retold. Fruit named in English only in the timeline; the Italian fruit name is avoided in the text because it spells a later record. Chapter (#169): the last event is chapter 400, at or below the record’s own chapter 400, so no pin. #2344: Spandam’s pet: Funkfreed page, Qref chap 379 p. 10, ep 266; trotting after him had no source.',
+      note: 'Threshold entry. Episode_285 Long Summary: Spandam summons Funkfreed, the elephant morphs into a sword, and Spandam tells Robin it was imbued with the power of the Zou Zou no Mi; Short Summary: Chimney follows Spandam, Lucci and Robin down a secret corridor. Chapter 400 p6 (ep 285) for the name. The dinner scene at 254 is left out. Fruit named in English only in the timeline; the Italian fruit name is avoided in the text because it spells a later record. Chapter (#169): the last event is chapter 400, at or below the record’s own chapter 400, so no pin. #2344: Spandam’s pet: Funkfreed page, Qref chap 379 p. 10, ep 266; trotting after him had no source.',
     },
     306: {
       source: 'https://onepiece.fandom.com/wiki/Episode_306',
@@ -2708,7 +2708,7 @@ export const CHRONICLE_SOURCES = {
     },
     341: {
       source: 'https://onepiece.fandom.com/wiki/Episode_341',
-      note: 'Episode_341 Long Summary and Chapter_447: back in the dining room Hildon speaks from the chandelier, saying the doctor and his maid have gone to bed; Usopp is angry at being left in the graveyard, Hildon offers to guide them to their rooms, Nami and Usopp refuse to believe him, and a portrait speaks. Cindry is not filed until 342, so she is only “his maid”. The darkness and the lights coming on are on the episode page only, and the portrait’s mockery in the chapter only, so none is told. Chapter (#169): 447, the last event: Hildon hangs from the chandelier and the room comes alive (Hildon Qref chap 447 ep 341).',
+      note: 'Episode_341 Long Summary and Chapter_447: back in the dining room Hildon speaks up, saying the doctor and his maid have gone to bed; Usopp is angry at being left in the graveyard, Hildon offers to guide them to their rooms, Nami and Usopp refuse to believe him, and a portrait speaks. Cindry is not filed until 342, so she is only “his maid”. The darkness and the lights coming on are on the episode page only, and the portrait’s mockery in the chapter only, so none is told. The chandelier he hangs from is in the chapter only, so the story says only that he hangs above them. Chapter (#169): 447, the last event: Hildon speaks up and the room comes alive (Hildon Qref chap 447 ep 341).',
     },
     348: {
       source: 'https://onepiece.fandom.com/wiki/Episode_348',
@@ -2732,7 +2732,7 @@ export const CHRONICLE_SOURCES = {
     },
     344: {
       source: 'https://onepiece.fandom.com/wiki/Episode_344',
-      note: 'Episode_344 Long Summary and Chapter_450: Buhichuck, the living bear rug and the portrait zombies attack; Luffy beats the rug; Buhichuck claims three of Luffy’s crew are asleep upstairs; Sanji is found missing and the mounted pig is taken as guide (Buhichuck Qref chap 450 ep 344). The laugh at their nerve, the shock, and who notices or decides differ between the two and are left out. The Surprise Zombies affiliation stays dated 344. Chapter (#169): 450, the last event: Buhichuck claims the trio are sleeping upstairs, Sanji has vanished, and he is taken as guide (Chapter_450 agrees (Buhichuck Qref chap 450 ep 344)).',
+      note: 'Episode_344 Long Summary and Chapter_450: Buhichuck, the living bear rug and the portrait zombies attack; Luffy beats the rug (Zombies page, Rug Bear, Qref chap=450 ep=344); Buhichuck claims three of Luffy’s crew are asleep upstairs; Sanji is found missing and the mounted pig is taken as guide (Buhichuck Qref chap 450 ep 344). The laugh at their nerve, the shock, and who notices or decides differ between the two and are left out. The Surprise Zombies affiliation stays dated 344. The line with the name is unconfirmed. Chapter (#169): 450, the last event: Buhichuck claims the trio are sleeping upstairs, Sanji has vanished, and he is taken as guide (Chapter_450 agrees (Buhichuck Qref chap 450 ep 344)).',
     },
     346: {
       source: 'https://onepiece.fandom.com/wiki/Episode_346',
@@ -2742,7 +2742,7 @@ export const CHRONICLE_SOURCES = {
   'kumashi': {
     345: {
       source: 'https://onepiece.fandom.com/wiki/Kumashi',
-      note: 'Threshold entry. Candidate was 343 (Char Box first = Ch 449 / Ep 343): the manga names him there (Chapter_449), but no source confirms the episode says the name, so the threshold stays at 345, the episode that adapts chapter 451, where Perona gives him his orders by name. The line with the name is unconfirmed. Kumashi page: the welcome and the scolding for the deep voice (ep=343); Qref c451 p.6 ep345, Perona orders the coffins to the dance hall and leaves for the Thousand Sunny, and he is scolded again. Ryuma knocking the trio out: Episode_344. The line that only the cute may work for her is in Chapter_449 only and is left out. He is first called a zombie at episode 348, so status is unknown at 345 and deceased from 348. Chapter (#169): 451, the last event: Perona orders Kumashi to take the coffin to the dance hall; he waves and is scolded (Kumashi page agrees (chap 451, ep 345)). Raised from 451 to 462: the story names Ryuma, whose record opens at chapter 462. Record at chapter 451 since #2338: the orders in the summary, the log and the cards are told there (page 6, episode 345).',
+      note: 'Threshold entry. Candidate was 343 (Char Box first = Ch 449 / Ep 343): Chapter_449 lists him, but no source confirms the episode says the name, so the threshold stays at 345, the episode that adapts chapter 451, where Perona gives him his orders. The line with the name is unconfirmed. Kumashi page: the welcome and the scolding for the deep voice (ep=343); Qref c451 p.6 ep345, Perona orders the coffins to the dance hall and leaves for the Thousand Sunny, and he is scolded again. Ryuma knocking the trio out: Episode_344. The line that only the cute may work for her is in Chapter_449 only and is left out. He is first called a zombie at episode 348, so status is unknown at 345 and deceased from 348; the line that calls him one is unconfirmed. Chapter (#169): 451, the last event: Perona orders Kumashi to take the coffin to the dance hall; he waves and is scolded (Kumashi page agrees (chap 451, ep 345)). Raised from 451 to 462: the story names Ryuma, whose record opens at chapter 462. Record at chapter 451 since #2338: the orders in the summary, the log and the cards are told there (page 6, episode 345).',
     },
     349: {
       source: 'https://onepiece.fandom.com/wiki/Episode_349',
@@ -2766,7 +2766,7 @@ export const CHRONICLE_SOURCES = {
   'spoil': {
     375: {
       source: 'https://onepiece.fandom.com/wiki/Episode_375',
-      note: 'Threshold entry (naming). Episode_375 Long Summary and Chapter_483: the old man with the lantern, a victim of Moria, thanks the crew; Lola asks for a husband and is refused (Lola page Qref chap=483 ep=375). Spoil page: chairman of the Victims’ Association (Qref chap=448 ep=343). The manga never names him (Chapter_448, 449 and 483 call him the old man), so the chapter threshold is 483, the chapter episode 375 adapts. The line with the name is unconfirmed. Chapter (#169): the last event is chapter 483, at or below the record’s own chapter 483, so no pin.',
+      note: 'Threshold entry (naming). Episode_375 Long Summary and Chapter_483: the old man with the lantern, a victim of Moria, thanks the crew; Lola asks for a husband and is refused (Lola page Qref chap=483 ep=375). Episode_375: Lola recognises him as Spoil. Spoil page: chairman of the Victims’ Association (Qref chap=448 ep=343). The manga never names him (Chapter_448, 449 and 483 call him the old man), so the chapter threshold is 483, the chapter episode 375 adapts. Chapter (#169): the last event is chapter 483, at or below the record’s own chapter 483, so no pin.',
     },
   },
   'gyoro-nin-and-bao': {
@@ -2782,11 +2782,11 @@ export const CHRONICLE_SOURCES = {
   'jigoro': {
     346: {
       source: 'https://onepiece.fandom.com/wiki/Episode_346',
-      note: 'Threshold entry (Char Box first = Ch 452 / Ep 346). Episode_346 Long Summary: in the room of armoured General Zombies a scar-covered sabre fighter, Jigoro, cuts down several zombies, is first taken by Luffy for Zoro; Luffy is then carried off in a casket. Jigoro page (Qref chap=452 p9-14 ep=346): he calls a wound on the back a warrior’s shame and gives his name when Luffy asks whether he is Zoro. Chapter_452 agrees. That he declares Luffy his enemy is on the episode page only, so the story leaves it out (#2338). Chapter (#169): the last event is chapter 452, at or below the record’s own chapter 452, so no pin. That he declares Luffy his enemy is on the episode page only, so the story leaves it out (#2338).',
+      note: 'Threshold entry (Char Box first = Ch 452 / Ep 346). Episode_346 Long Summary: in the room of armoured General Zombies a scar-covered sabre fighter, Jigoro, cuts down several zombies, is first taken by Luffy for Zoro; Luffy is then carried off in a casket. Jigoro page (Qref chap=452 p9-14 ep=346): he calls a wound on the back a warrior’s shame and gives his name when Luffy asks whether he is Zoro. Chapter_452 agrees. Chapter (#169): the last event is chapter 452, at or below the record’s own chapter 452, so no pin. That he declares Luffy his enemy is on the episode page only, so the story leaves it out (#2338).',
     },
     363: {
       source: 'https://onepiece.fandom.com/wiki/Episode_363',
-      note: 'Episode_356 and Episode_363 Long Summaries, Chapter_461 and Chapter_468, Jigoro page: Jigoro and the penguin zombie step in on the doctor’s orders, carrying Zoro’s and Sanji’s shadows; Hogback orders them to protect Cindry from salt, they quarrel, and Robin gets Hogback to order them out of the tower, so they fall. Details only one of the two gives are left out. The penguin zombie (Inuppe, not filed) is left unnamed.',
+      note: 'Episode_356 and Episode_363 Long Summaries, Chapter_461 and Chapter_468, Jigoro page: Jigoro and the penguin zombie step in on the doctor’s orders, carrying Zoro’s and Sanji’s shadows; Hogback orders them to protect Cindry from salt, they quarrel, and Robin gets Hogback to order them out of the tower, so they fall. Details only one of the two gives are left out. The penguin zombie (Inuppe, not filed) is left unnamed. Chapter (#169): 468, the last event: the two zombies jump out of the tower (Chapter_468).',
     },
     373: {
       source: 'https://onepiece.fandom.com/wiki/Episode_373',
@@ -2796,7 +2796,7 @@ export const CHRONICLE_SOURCES = {
   'tararan': {
     349: {
       source: 'https://onepiece.fandom.com/wiki/Episode_349',
-      note: 'Threshold entry, moved from the candidate 346: Episode_346 Long Summary only describes a spider-monkey-like zombie. The line with the name is unconfirmed. Episode_347-349 Long Summaries and Chapter_452-455: the web that holds the Thousand Sunny, Perona’s ghosts, the broken bridge, the spider mice trapping Robin and Franky, Brook cutting him, the shadow leaving his mouth (Tararan page, Qref chap=452 and chap=453 ep=347). The pinning to the ground, the song and the cry of his name are not in both media and are left out.',
+      note: 'Threshold entry, moved from the candidate 346: Episode_346 Long Summary only describes a spider-monkey-like zombie. The line with the name is unconfirmed. Episode_347-349 Long Summaries and Chapter_452-455: the web that holds the Thousand Sunny, Perona’s ghosts, the broken bridge, the spider mice trapping Robin and Franky, Brook cutting him, the shadow leaving his body (Tararan page, Qref chap=455 ep=349); Franky warns he is not beaten (Chapter_455, Episode_349). The bridge and the web: Tararan page, Qref chap=452 ep=346 and chap=453 ep=347. The pinning to the ground and the cry of his name are not in both media and are left out; the song is left out for length.',
     },
   },
   'risky-brothers': {
@@ -2806,7 +2806,7 @@ export const CHRONICLE_SOURCES = {
     },
     378: {
       source: 'https://onepiece.fandom.com/wiki/Episode_378',
-      note: 'Episode_378 Long Summary and Chapter_485-486: the two who saw what happened to Zoro after everyone else was knocked out tell Sanji that Zoro took in all of Luffy’s pain, and Sanji makes them keep it to themselves, above all from Luffy. Risky Brothers page: they told Sanji after the crisis (Ch 485-486 / Ep 378). The scream, the reason Zoro gives no credit to himself and the opening scene of the chapter are not in both media and are left out. Chapter (#169): 486, the last event: Sanji takes the brothers aside, hears about Zoro and Kuma, and swears them to silence (Chapter_486; Risky Brothers page: Ch 485-486 / Ep 378).',
+      note: 'Episode_378 Long Summary and Chapter_485-486 (Zoro floored by the small sample: Chapter_485, Episode_377): the two who saw what happened to Zoro after everyone else was knocked out tell Sanji that Zoro took in all of Luffy’s pain, and Sanji makes them keep it to themselves, above all from Luffy. Risky Brothers page: they told Sanji after the crisis (Ch 485-486 / Ep 378). The scream, the reason Zoro gives no credit to himself and the opening scene of the chapter are not in both media and are left out. Chapter (#169): 486, the last event: Sanji takes the brothers aside, hears about Zoro and Kuma, and swears them to silence (Chapter_486; Risky Brothers page: Ch 485-486 / Ep 378).',
     },
   },
   'mocha': {
@@ -4016,7 +4016,7 @@ export const CHRONICLE_SOURCES = {
   'shiki': {
     425: {
       source: 'https://onepiece.fandom.com/wiki/Episode_425',
-      note: 'Threshold entry. Episode 425 is a canonical Impel Down episode (chapter 530); the Strong World tie-ins are 426 to 429. Episode_425 Long Summary and Chapter_530: Sengoku learns that Luffy has broken into Impel Down although Kuma was to deal with him, and recalls Shiki, the first prisoner to escape, twenty years ago (Shiki page Qref chap=530 ep=425). The doubt about why a pirate would break in and the prisoner count are on the episode page only, and another escape makes “the only one” untrue, so none is told. Episode_425 Anime Notes: his silhouette is his first time on screen. Chapter (#169): the last event is chapter 530, at or below the record’s own chapter 962, so no pin. The number of prisoners is told loosely, as thousands (#2334).',
+      note: 'Threshold entry. Episode 425 is a canonical Impel Down episode (chapter 530); the Strong World tie-ins are 426 to 429. Episode_425 Long Summary and Chapter_530: Sengoku learns that Luffy has broken into Impel Down although Kuma was to deal with him, and recalls Shiki, the first prisoner to escape, twenty years ago (Shiki page Qref chap=530 ep=425). The doubt about why a pirate would break in and the prisoner count are on the episode page only, and another escape makes “the only one” untrue, so none is told. Episode_425 Anime Notes: his silhouette is his first time on screen. Chapter (#169): the last event is chapter 530, at or below the record’s own chapter 962, so no pin.',
     },
     958: {
       source: 'https://onepiece.fandom.com/wiki/Episode_958',

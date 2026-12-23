@@ -3544,8 +3544,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Pirate who escaped Impel Down',
       },
       log: {
-        it: 'Vent’anni fa un pirata chiamato Shiki il Leone dorato è diventato il primo prigioniero nella storia della prigione a evadere.',
-        en: 'Twenty years ago a pirate called Shiki the Golden Lion became the first prisoner in the prison’s history to escape.',
+        it: 'Vent’anni fa un pirata chiamato Shiki il Leone dorato è diventato il primo prigioniero nella storia di Impel Down a evadere.',
+        en: 'Twenty years ago a pirate called Shiki the Golden Lion became the first prisoner in Impel Down’s history to escape.',
       },
       status: [{ episode: 425, value: 'alive' }],
       affiliation: [

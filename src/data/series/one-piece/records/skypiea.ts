@@ -513,13 +513,12 @@ export const skypiea: OnePieceSaga = {
       kind: 'character',
       revealedAtEpisode: 164,
       revealedAtChapter: 251,
-      // Both name him on screen in the same scene, with the dog panting at the
-      // priest's side: "Do you hear the lamentations of the fallen, Holly?"
-      // (ch 251 p.9). Ohm opens later (166/253), so the texts do not name him.
+      // Named at ch 251 p.9 (VIZ); the line with the name is unconfirmed for
+      // episode 164. Ohm opens later (166/253), so the texts do not name him.
       name: { it: 'Holy', en: 'Holy' },
       summary: {
-        it: 'Un enorme cane dal pelo chiaro con la lingua di fuori, che corre con un sacerdote di Ener e gli siede accanto ansimando.',
-        en: 'An enormous pale dog with his tongue hanging out, who runs with one of Enel’s priests and sits panting at his side.',
+        it: 'Un enorme cane dal pelo chiaro con la lingua di fuori, che corre con un sacerdote di Ener e gli sta sempre accanto.',
+        en: 'An enormous pale dog with his tongue hanging out, who runs with one of Enel’s priests and stays at his side.',
       },
       visual: { art: 'holy', tint: 'sand' },
     },
@@ -1862,8 +1861,8 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.nola,
       role: { it: 'Serpente dell’Upper Yard', en: 'Snake of Upper Yard' },
       log: {
-        it: 'Ha dato la caccia agli intrusi per tutto l’Upper Yard e ne ha inghiottiti diversi interi, uno dei quali continuava a tempestargli lo stomaco di pugni, convinto di essersi perso in una caverna. Quando un fulmine l’ha fatto precipitare fra le rovine della città d’oro si è guardato attorno cercando qualcuno, non ha trovato nessuno e ha pianto finché Ener non l’ha abbattuto. Quattrocento anni fa era un giovane serpente che viveva fra quelle stesse rovine, e due Shandia passavano da lui andando a suonare la campana.',
-        en: 'It hunted the intruders across Upper Yard and swallowed several of them whole, one of whom kept punching its stomach, convinced he was lost in a cave. When lightning dropped it into the ruins of the golden city it looked around for someone, found nobody, and cried until Enel struck it down. Four hundred years ago it was a young snake living in those same ruins, and two Shandia stopped by it on their way to ring the bell.',
+        it: 'Ha dato la caccia agli intrusi per tutto l’Upper Yard e ne ha inghiottiti diversi interi, uno dei quali continuava a tempestargli lo stomaco di pugni, convinto di essersi perso in una caverna. Quando un fulmine l’ha fatto precipitare fra le rovine della città d’oro si è guardato attorno cercando qualcuno, non ha trovato nessuno e ha pianto finché Ener non l’ha abbattuto. Quattrocento anni fa era un giovane serpente che viveva fra quelle stesse rovine, e due Shandia gli passavano accanto andando a suonare la campana.',
+        en: 'It hunted the intruders across Upper Yard and swallowed several of them whole, one of whom kept punching its stomach, convinced he was lost in a cave. When lightning dropped it into the ruins of the golden city it looked around for someone, found nobody, and cried until Enel struck it down. Four hundred years ago it was a young snake living in those same ruins, and two Shandia passed it on their way to ring the bell.',
       },
       status: [{ episode: 189, chapter: 292, value: 'alive' }],
       affiliation: [
