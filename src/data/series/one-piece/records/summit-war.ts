@@ -450,8 +450,8 @@ export const summitWar: OnePieceSaga = {
       unanchored: true,
       name: { it: 'Shiki', en: 'Shiki' },
       summary: {
-        it: 'Il pirata che Sengoku ricorda quando viene a sapere che Rufy si è infiltrato a Impel Down: vent’anni fa è stato il primo e unico prigioniero a evaderne.',
-        en: 'The pirate Sengoku remembers on hearing that Luffy has broken into Impel Down: twenty years ago he became the first and only prisoner ever to escape it.',
+        it: 'Il pirata che Sengoku ricorda quando viene a sapere che Rufy si è infiltrato a Impel Down: vent’anni fa è stato il primo prigioniero a evaderne.',
+        en: 'The pirate Sengoku remembers on hearing that Luffy has broken into Impel Down: twenty years ago he became the first prisoner ever to escape it.',
       },
       visual: { art: 'shiki', tint: 'yellow' },
     },
@@ -3544,8 +3544,8 @@ export const summitWar: OnePieceSaga = {
         en: 'Pirate who escaped Impel Down',
       },
       log: {
-        it: 'Impel Down si vanta che da lì non esce nessuno e che non c’è mai stata una sola evasione. Eppure una c’è stata: vent’anni fa un pirata chiamato Shiki il Leone dorato è diventato il primo e unico prigioniero nella storia della prigione a evadere.',
-        en: 'Impel Down boasts that nobody leaves it and that it has never had a single breakout. Yet there was one: twenty years ago a pirate called Shiki the Golden Lion became the first and only prisoner in the prison’s history to escape.',
+        it: 'Vent’anni fa un pirata chiamato Shiki il Leone dorato è diventato il primo prigioniero nella storia di Impel Down a evadere.',
+        en: 'Twenty years ago a pirate called Shiki the Golden Lion became the first prisoner in Impel Down’s history to escape.',
       },
       status: [{ episode: 425, value: 'alive' }],
       affiliation: [
