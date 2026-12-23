@@ -799,9 +799,9 @@ export const yorknewCity: HunterSaga = {
     },
     'squala': {
       // He says he is a Manipulator who has already given his orders, chapter
-      // 68. The synopsis of episode 40 gives no type (#2154).
+      // 68. No synopsis of the anime shows his Nen, so the row is the
+      // manga's alone (#2154).
       nen: [
-        { episode: 40, chapter: 68, value: 'unknown', source: 'episode' },
         { episode: 40, chapter: 68, value: 'manipulator', source: 'chapter' },
       ],
       relationships: yorknewCityRelationships.squala,
@@ -1015,12 +1015,11 @@ export const yorknewCity: HunterSaga = {
         { episode: 97, chapter: 229, value: ['pain-packer', 'rising-sun'] },
       ],
       // He readies his Nen against the Shadow Beasts, chapter 77. No synopsis
-      // of episode 45 says so: the anime's row waits for his face-off with
-      // Nobunaga over Gon, episode 50, where chapter 92 gives him an aura and
-      // the synopsis does not mention it (#2154).
+      // of episode 45 or 50 says so: the anime's row waits for the aura on
+      // his blade against Zazan, episode 97 (#2154).
       nen: [
         { episode: 45, chapter: 77, value: 'unknown', source: 'chapter' },
-        { episode: 50, chapter: 92, value: 'unknown', source: 'episode' },
+        { episode: 97, chapter: 228, value: 'unknown', source: 'episode' },
       ],
       relationships: yorknewCityRelationships.feitan,
       chronicle: [
@@ -1115,8 +1114,12 @@ export const yorknewCity: HunterSaga = {
     },
     'phinks': {
       // He tails Gon and Killua unseen, chapter 90 and episode 49; chapter 90
-      // calls it Zetsu (#2154).
-      nen: [{ episode: 49, chapter: 90, value: 'unknown' }],
+      // calls it Zetsu. The synopsis of episode 49 names no Nen, so the
+      // anime's row waits for Ripper Cyclotron, episode 96 (#2154).
+      nen: [
+        { episode: 49, chapter: 90, value: 'unknown', source: 'chapter' },
+        { episode: 96, chapter: 225, value: 'unknown', source: 'episode' },
+      ],
       // Ripper Cyclotron kills an Ant in chapter 226, episode 96 (#2146).
       ability: [{ episode: 96, chapter: 226, value: ['ripper-cyclotron'] }],
       relationships: yorknewCityRelationships.phinks,

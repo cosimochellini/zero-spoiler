@@ -125,7 +125,8 @@ export const GREED_ISLAND_ABILITY_DRAWINGS = {
     },
   ],
   // The two open palms of the strike, side by side, the current running
-  // between them and off the fingers, chapter 178. The palms are in tint.
+  // between them and off the fingers, chapter 178. The palms' creases are
+  // in tint.
   'lightning-palm': [
     ...moved(PALM_OUTLINE, 'translate(121 116) rotate(10) scale(.8)'),
     ...moved(PALM_OUTLINE, 'translate(39 116) rotate(-10) scale(-.8 .8)'),

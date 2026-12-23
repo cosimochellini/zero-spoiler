@@ -13,14 +13,7 @@ type Timeline = [id: string, field: 'ability' | 'nen', pins: Pin[]]
 const TIMELINES: Timeline[] = [
   // Rows earlier passes left out (#2154).
   ['ging-freecss', 'nen', [[38, 66, 'unknown']]],
-  [
-    'squala',
-    'nen',
-    [
-      [40, 68, 'unknown', 'episode'],
-      [40, 68, 'manipulator', 'chapter'],
-    ],
-  ],
+  ['squala', 'nen', [[40, 68, 'manipulator', 'chapter']]],
   ['worm', 'nen', [[44, 76, 'unknown']]],
   ['rabid-dog', 'nen', [[44, 76, 'unknown']]],
   ['porcupine', 'nen', [[44, 76, 'unknown']]],
@@ -30,11 +23,18 @@ const TIMELINES: Timeline[] = [
     'nen',
     [
       [45, 77, 'unknown', 'chapter'],
-      [50, 92, 'unknown', 'episode'],
+      [97, 228, 'unknown', 'episode'],
     ],
   ],
   ['zepile', 'nen', [[48, 87, 'unknown']]],
-  ['phinks', 'nen', [[49, 90, 'unknown']]],
+  [
+    'phinks',
+    'nen',
+    [
+      [49, 90, 'unknown', 'chapter'],
+      [96, 225, 'unknown', 'episode'],
+    ],
+  ],
   ['nobunaga', 'nen', [[50, 92, 'unknown']]],
   ['silva', 'nen', [[52, 99, 'unknown']]],
   ['giuliano', 'nen', [[148, 372, 'unknown', 'chapter']]],
