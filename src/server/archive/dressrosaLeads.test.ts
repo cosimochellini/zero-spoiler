@@ -176,12 +176,7 @@ const STORIES = [
     chapter: 1057,
   },
   { owner: 'diamante', en: 'The colosseum’s hero', episode: 632, chapter: 702 },
-  {
-    owner: 'diamante',
-    en: 'Left is where the swords are not',
-    episode: 652,
-    chapter: 722,
-  },
+  { owner: 'diamante', en: 'The three at the top', episode: 652, chapter: 722 },
   { owner: 'diamante', en: 'In a single night', episode: 660, chapter: 728 },
   { owner: 'diamante', en: 'A blunt sword', episode: 672, chapter: 739 },
   {
@@ -197,12 +192,7 @@ const STORIES = [
     episode: 735,
     chapter: 792,
   },
-  {
-    owner: 'pica',
-    en: 'Left is where the swords are not',
-    episode: 652,
-    chapter: 722,
-  },
+  { owner: 'pica', en: 'The three at the top', episode: 652, chapter: 722 },
   { owner: 'pica', en: 'In a single night', episode: 660, chapter: 728 },
   { owner: 'pica', en: 'Walls that move', episode: 670, chapter: 740 },
   { owner: 'pica', en: 'Out of the palace', episode: 680, chapter: 745 },
@@ -229,12 +219,7 @@ const STORIES = [
   { owner: 'sugar', en: 'A shot into the palace', episode: 697, chapter: 758 },
   { owner: 'sugar', en: 'Seastone for the family', episode: 735, chapter: 792 },
   { owner: 'trebol', en: 'From the ceiling', episode: 629, chapter: 700 },
-  {
-    owner: 'trebol',
-    en: 'Left is where the swords are not',
-    episode: 652,
-    chapter: 722,
-  },
+  { owner: 'trebol', en: 'The three at the top', episode: 652, chapter: 722 },
   { owner: 'trebol', en: 'In a single night', episode: 660, chapter: 728 },
   { owner: 'trebol', en: 'The underground port', episode: 664, chapter: 732 },
   {
