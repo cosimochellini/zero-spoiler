@@ -747,8 +747,8 @@ export const thrillerBark: OnePieceSaga = {
         en: 'Leader of the dining-room zombies',
       },
       log: {
-        it: 'Per tutta una cena resta appeso alla parete come un trofeo di caccia qualunque, e guarda gli ospiti mangiare. Quando i ritratti e il tappeto prendono vita intorno a loro, ride, si proclama capo degli zombie della stanza e lancia una delle sue spade contro Usop; lo manca e la pianta nella schiena del tappeto di pelle d’orso, che se la prende con l’uomo sbagliato. Ride di tutto, e sorride anche quando le cose gli vanno male.',
-        en: 'For a whole dinner he hangs on the wall like any hunting trophy and watches the guests eat. When the portraits and the rug come to life around them, he laughs, declares himself the leader of the zombies in the room and throws one of his swords at Usopp; it misses and lands in the back of the bear-skin rug, which blames the wrong man. He laughs at everything, and keeps grinning even when things go badly for him.',
+        it: 'Per tutta una cena resta appeso alla parete come un trofeo di caccia qualunque. Quando i ritratti e il tappeto prendono vita intorno a loro, ride e si proclama capo degli zombie della stanza. Il tappeto di pelle d’orso viene trafitto e si avventa su Usop.',
+        en: 'Through a whole dinner he hangs on the wall like any hunting trophy. When the portraits and the rug come to life around them, he laughs and declares himself the leader of the zombies in the room. The bear-skin rug is stabbed and goes for Usopp.',
       },
       status: [{ episode: 341, chapter: 447, value: 'deceased' }],
       affiliation: [
@@ -774,8 +774,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles.kumashi,
       role: { it: 'Servitore di Perona', en: 'Perona’s servant' },
       log: {
-        it: 'Dà il bentornato a Perona quando i suoi fantasmi rientrano alla villa, e lei gli risponde di stare zitto: un orso con quell’aspetto non ha il diritto di avere una voce così profonda, e chi non è carino non è degno di lavorare per lei. Esegue i suoi ordini annuendo quando può e borbottando quando non può, e viene sgridato per il borbottio. Quando lei parte per la nave dei pirati, la saluta con la zampa.',
-        en: 'He welcomes Perona home when her ghosts drift back to the mansion, and she answers by telling him to be quiet: a bear who looks like him has no business with such a deep voice, and whoever is not cute is not fit to work for her. He takes her orders with a nod where he can and a mumble where he cannot, and is scolded for the mumble. When she leaves for the pirates’ ship, he waves her goodbye.',
+        it: 'Dà il bentornato a Perona quando i suoi fantasmi rientrano alla villa, e lei gli risponde di stare zitto: un orso con quell’aspetto non ha il diritto di avere una voce così profonda. Esegue i suoi ordini, e viene sgridato ogni volta che risponde a voce alta. Quando lei parte per la nave dei pirati, la saluta con la zampa.',
+        en: 'He welcomes Perona home when her ghosts drift back to the mansion, and she answers by telling him to be quiet: a bear who looks like him has no business with such a deep voice. He takes her orders, and is scolded whenever he answers aloud. When she leaves for the pirates’ ship, he waves her goodbye.',
       },
       status: [
         { episode: 345, chapter: 451, value: 'unknown' },
@@ -820,8 +820,8 @@ export const thrillerBark: OnePieceSaga = {
       relationships: thrillerBarkRelationships.spoil,
       chronicle: thrillerBarkChronicles.spoil,
       role: {
-        it: 'Presidente onorario dell’associazione delle vittime',
-        en: 'Honorary President of the Victims’ Association',
+        it: 'Presidente dell’associazione delle vittime',
+        en: 'Chairman of the Victims’ Association',
       },
       log: {
         it: 'Quando vede una manciata di pirati stendere gli zombie del cimitero, esce dal buio e li supplica di battere l’uomo che gli ha rubato l’ombra, Moria della Flotta dei Sette. Li avverte che chi resta senza ombra brucia alla luce del sole e che l’isola è in realtà una nave gigantesca. Tutti lo hanno preso per uno zombie, ma è soltanto un vecchio malconcio e pieno di ferite.',
@@ -833,8 +833,8 @@ export const thrillerBark: OnePieceSaga = {
           episode: 375,
           chapter: 483,
           value: {
-            it: 'Associazione vittime del furto d’ombra, presidente onorario',
-            en: 'Thriller Bark Victims’ Association, honorary president',
+            it: 'Associazione vittime del furto d’ombra, presidente',
+            en: 'Thriller Bark Victims’ Association, chairman',
           },
         },
       ],
@@ -844,8 +844,8 @@ export const thrillerBark: OnePieceSaga = {
       chronicle: thrillerBarkChronicles['gyoro-nin-and-bao'],
       role: { it: 'Servitori zombie di Moria', en: 'Moria’s zombie servants' },
       log: {
-        it: 'Tengono gli orari del padrone: quando è ora della caccia notturna corrono per i corridoi a svegliarlo, con quattro giorni di cibo già pronti, e l’arciere gli fa scoppiare con una freccia la bolla che gli pende dal naso. Gli portano ogni notizia, dai pirati che hanno messo in ginocchio Enies Lobby agli ospiti in arrivo nella sua sala, e quando lui li chiama per nome corrono ad aprire la porta della cella frigorifera dove riposa il suo cadavere più grande.',
-        en: 'They keep their master’s hours: when the night hunt is due they run through the corridors to wake him, four days’ worth of food ready, and the archer pops the bubble at his nose with an arrow. They bring him every piece of news, from the pirates who took down Enies Lobby to the guests arriving in his hall, and when he calls their names they run to open the door of the freezer where his largest corpse lies.',
+        it: 'Tengono gli orari del padrone: quando è ora della caccia notturna corrono per i corridoi a svegliarlo, e l’arciere gli fa scoppiare con una freccia la bolla che gli pende dal naso. Gli portano ogni notizia, dai pirati in giro per l’isola agli ospiti in arrivo nella sua sala, e al suo ordine corrono ad aprire la porta della cella frigorifera dove riposa il suo cadavere più grande.',
+        en: 'They keep their master’s hours: when the night hunt is due they run through the corridors to wake him, and the archer pops the bubble at his nose with an arrow. They bring him every piece of news, from the pirates loose on the island to the guests arriving in his hall, and at his order they run to open the door of the freezer where his largest corpse lies.',
       },
       status: [{ episode: 350, value: 'deceased' }],
       affiliation: [
@@ -913,8 +913,8 @@ export const thrillerBark: OnePieceSaga = {
         en: 'Rolling Pirates crewmen',
       },
       log: {
-        it: 'Sono salpati con i Pirati di Rolling agli ordini di Laura, e si nascondono nella foresta di Thriller Bark senza ombra, insieme alle altre vittime dell’isola. Hanno imparato che l’ombra di uno zombie purificato si può catturare e infilare in un corpo vivo, e ne hanno messe da parte parecchie. Da soli non possono battere Moria, così aspettano qualcuno abbastanza forte a cui prestarle.',
-        en: 'They sailed with the Rolling Pirates under Lola, and they hide without shadows in the forest of Thriller Bark, with the island’s other victims. They have learned that the shadow of a purified zombie can be caught and pushed into a living body, and they have put a good many aside. They cannot beat Moria on their own, so they wait for someone strong enough to lend them to.',
+        it: 'Sono salpati con i Pirati di Rolling agli ordini di Laura, e si nascondono nella foresta di Thriller Bark senza ombra, insieme alle altre vittime dell’isola. Hanno imparato che un’ombra rubata si può catturare e infilare in un corpo vivo, e ne hanno messe da parte parecchie. Da soli non possono battere Moria, così aspettano qualcuno abbastanza forte a cui prestarle.',
+        en: 'They sailed with the Rolling Pirates under Lola, and they hide without shadows in the forest of Thriller Bark, with the island’s other victims. They have learned that a stolen shadow can be caught and pushed into a living body, and they have put a good many aside. They cannot beat Moria on their own, so they wait for someone strong enough to lend them to.',
       },
       status: [{ episode: 370, chapter: 476, value: 'alive' }],
       affiliation: [

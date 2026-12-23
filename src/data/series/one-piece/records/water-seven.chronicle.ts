@@ -522,8 +522,8 @@ export const waterSevenChronicles = {
           en: 'The name the crowd chants',
         },
         body: {
-          it: 'Una ciurma pirata si rifiuta di pagare le riparazioni della propria nave, e i carpentieri della Galley-La la mettono al tappeto senza fatica. Quando [[monkey-d-luffy|Rufy]], [[nami|Nami]] e [[usopp|Usop]] risalgono con l’ascensore fino all’isola dei cantieri, trovano una folla che acclama i carpentieri. Tra loro c’è Lucci, con un piccione posato addosso. Un abitante spiega ai pirati che la Galley-La è l’orgoglio di Water Seven.',
-          en: 'A pirate crew refuses to pay for the repairs to their ship, and the Galley-La shipwrights knock them flat without effort. When [[monkey-d-luffy|Luffy]], [[nami|Nami]] and [[usopp|Usopp]] ride the lift up to the shipbuilding island, they find a crowd cheering the shipwrights. Among them is Lucci, with a pigeon perched on him. A local explains to the pirates that Galley-La is the pride of Water 7.',
+          it: 'Una ciurma pirata si rifiuta di pagare le riparazioni della propria nave, e i carpentieri della Galley-La la battono. Quando [[monkey-d-luffy|Rufy]], [[nami|Nami]] e [[usopp|Usop]] risalgono con l’ascensore fino all’isola dei cantieri, trovano una folla che acclama i carpentieri. Tra loro c’è Lucci, con un piccione posato addosso. Un abitante spiega ai pirati che la Galley-La è l’orgoglio di Water Seven.',
+          en: 'A pirate crew refuses to pay for the repairs to their ship, and the Galley-La shipwrights beat them. When [[monkey-d-luffy|Luffy]], [[nami|Nami]] and [[usopp|Usopp]] ride the lift up to the shipbuilding island, they find a crowd cheering the shipwrights. Among them is Lucci, with a pigeon perched on him. A local explains to the pirates that Galley-La is the pride of Water 7.',
         },
       },
     },
