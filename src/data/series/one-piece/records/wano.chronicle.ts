@@ -479,29 +479,30 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il leone nella pancia', en: 'The lion in his belly' },
         body: {
-          it: 'Un Gifter lo chiama da Okobore: ha preso la mocciosa che ha addomesticato il babbuino. Bel lavoro, risponde Holdem, gli sarà utile, portala qui. Nella sua residenza di Bakura manda via il rapitore ansimante, poi se la prende con la testa di leone che gli spunta dalla pancia perché lo fissa. La colpisce, e il leone risponde con un colpo sotto la cintura che fa male a tutti e due, perché il corpo è lo stesso. Poi interroga [[tama|O-Tama]]: come ha fatto una mocciosa debole come lei ad addomesticare il babbuino feroce? I suoi uomini l’hanno vista, ed è sicuro che si tratti del potere di un vero frutto del diavolo.',
-          en: 'A Gifter calls him from Okobore Town: he has caught the brat who tamed the baboon. Well done, Holdem answers; she will be of use, so bring her here. In his residence in Bakura Town he sends the panting kidnapper away, then turns on the lion’s head that grows out of his belly for staring at him. He hits it, and the lion hits back below the belt, which hurts them both, since the body is the same. Then he questions [[tama|Tama]]: how could a weak little thing like her tame the savage baboon? His men saw her do it, and he is sure it is a real devil fruit power.',
+          it: 'Un Gifter lo chiama da Okobore: ha preso la mocciosa che ha addomesticato il babbuino. Holdem ordina di portargliela: la ragazzina gli tornerà utile. Nella sua residenza di Bakura attacca briga con la testa di leone che gli spunta dalla pancia, e il leone lo colpisce sotto la cintura: fa male a tutti e due, perché il corpo è lo stesso. Poi interroga [[tama|O-Tama]] su come abbia addomesticato l’animale. Lei non gli dice la verità, ma i suoi uomini l’hanno vista staccarsi qualcosa dalla guancia, e Holdem chiede delle pinze.',
+          en: 'A Gifter calls him from Okobore Town: he has caught the brat who tamed the baboon. Holdem orders him to bring her, since she will be of use. In his residence in Bakura Town he picks a fight with the lion’s head that grows out of his belly, and the lion strikes him below the belt, which hurts them both, since they share one body. Then he questions [[tama|Tama]] about how she tamed the animal. She will not tell him the truth, but his men saw her pull something from her cheek, and he calls for pliers.',
         },
       },
     },
     {
       episode: 906,
+      chapter: 917,
       value: {
         title: { it: 'Un colpo solo', en: 'One blow' },
         body: {
-          it: 'Gli ha distrutto la casa [[urashima|Urashima]], scagliato fuori da un ring di sumo, e Holdem esce con [[tama|O-Tama]] tra le fauci del suo leone per scoprire chi è stato. Scambia [[monkey-d-luffy|Rufy]] e i suoi amici per i briganti del monte Atama, quelli che derubano la fattoria, e vuole tenerli tutti in ostaggio; [[kiku|Kiku]] avverte che alle sue spalle c’è [[jack|Jack]], il vero padrone di Kuri. Quando arriva [[speed|Speed]] con il carro del cibo, Rufy gli strappa la bambina. Holdem sferra la sua spada meccanica infuocata e fa sputare fuoco al leone, ma un solo pugno di Rufy lo mette al tappeto; i suoi uomini non credono che un headliner sia caduto con un colpo solo.',
-          en: 'His house is flattened by [[urashima|Urashima]], thrown clean out of a sumo ring, and Holdem comes out with [[tama|Tama]] between his lion’s jaws to find out who did it. He takes [[monkey-d-luffy|Luffy]] and his friends for the Mt. Atama thieves, the ones robbing the farm, and means to hold them all hostage; [[kiku|Kiku]] warns that the man behind him is [[jack|Jack]], the true ruler of Kuri. When [[speed|Speed]] arrives with the food cart, Luffy snatches the girl away. Holdem swings his flaming trick sword and has the lion breathe fire, but a single Red Hawk knocks him out; his men cannot believe that a headliner went down to one blow.',
+          it: '[[urashima|Urashima]], scagliato fuori da un ring di sumo, ha distrutto la casa di Holdem, e Holdem compare su un tetto con [[tama|O-Tama]] tra le fauci del suo leone. Scambia [[monkey-d-luffy|Rufy]] e i suoi amici per ladri al servizio di un certo Shutenmaru. [[kiku|Kiku]] avverte che chi lo attacca si tirerà addosso [[jack|Jack]], insieme a tutta la città. Quando arriva [[speed|Speed]] con il cibo, Rufy strappa la bambina dalla bocca del leone. Holdem mette mano alla spada e fa sputare fuoco al leone, ma un solo Red Hawk lo mette al tappeto.',
+          en: '[[urashima|Urashima]], sent flying out of a sumo ring, has wrecked Holdem’s house, and Holdem appears on a rooftop with [[tama|Tama]] between his lion’s jaws. He takes [[monkey-d-luffy|Luffy]] and his friends for thieves who work for a man called Shutenmaru. [[kiku|Kiku]] warns that attacking him will bring [[jack|Jack]] down on the town. When [[speed|Speed]] arrives with the food, Luffy snatches the girl out of the lion’s mouth. Holdem goes for his sword and has the lion breathe fire, but a single Red Hawk knocks him out.',
         },
       },
     },
     {
-      episode: 960,
+      episode: 959,
       chapter: 959,
       value: {
         title: { it: 'Chi ha mangiato il cibo', en: 'Who ate the food' },
         body: {
-          it: 'I suoi uomini hanno dato alle fiamme il monte dei briganti, ma la fattoria continua a essere derubata, e poco prima della Festa del Fuoco Holdem va a Okobore a scoprire chi è stato. Gli abitanti bisbigliano che i samurai devono star preparando un’incursione e decidono di tacere. [[tsurujo|O-Tsuru]] si offre di guidarlo lei stessa fino al cibo, purché nessuno si faccia male, ma i vicini la interrompono: l’hanno mangiato loro, gridano, per potersi saziare una volta prima di morire. Allora siete stati voi, dice Holdem. La notte della festa, al porto di Tokage, [[kinemon|Kin’emon]] racconta agli altri che cosa hanno saputo prima di lasciare Kuri: gli abitanti di Okobore sono stati bruciati vivi.',
-          en: 'His men have burned the thieves’ mountain, but the farm is still being robbed, and shortly before the Fire Festival Holdem comes to Okobore Town to find out who is doing it. The townspeople whisper that the samurai must be preparing a raid and agree to keep quiet. [[tsurujo|Tsuru]] offers to guide him to the food herself, as long as nobody is hurt, but her neighbours cut her off: they ate it, they shout, so that they could eat their fill once before they die. So it was you, says Holdem. On the night of the festival, at Tokage Port, [[kinemon|Kin’emon]] tells the others what they heard before leaving Kuri: the people of Okobore were burned alive.',
+          it: 'Holdem ha dato alle fiamme il covo dei briganti della montagna, ma la fattoria continua a essere derubata, e poco prima della Festa del Fuoco va a chiederne conto agli abitanti di Okobore. Loro pensano che a prendere il cibo siano stati i samurai tornati, e decidono di non dire niente. [[tsurujo|O-Tsuru]] si fa avanti: lo guiderà lei stessa fino al cibo, per aiutare suo marito, [[kinemon|Kin’emon]]. I vicini la fermano dichiarando di aver mangiato loro il cibo rubato. O-Tsuru resta di sasso, e Holdem va su tutte le furie.',
+          en: 'Holdem has burned down the hideout of the mountain thieves, but the farm is still being robbed, and shortly before the Fire Festival he confronts the people of Okobore Town about it. They think the samurai who have come back took the food, and decide to say nothing. [[tsurujo|Tsuru]] steps forward: she will guide him to the food herself, to help her husband, [[kinemon|Kin’emon]]. Her neighbours stop her by claiming that they ate the stolen food themselves. Tsuru is shocked, and Holdem is furious.',
         },
       },
     },
@@ -510,33 +511,35 @@ export const wanoChronicles = {
     {
       episode: 904,
       value: {
-        title: { it: 'Occhi da cavallo', en: 'A horse’s eyes' },
+        title: { it: 'Incendio a Bakura', en: 'Fire in Bakura Town' },
         body: {
-          it: 'Alla fattoria in fondo a Bakura si ritira il raccolto del giorno, e a un contadino che protesta perché cinque monete d’argento non bastano a sfamare la sua famiglia per una settimana si risponde di stare zitto e di tornarsene a casa dal retro. Speed esamina il cibo senza voltarsi: dalla vita in giù è un cavallo, e i suoi occhi vedono quasi tutto intorno a lei. Poi suona la campana dell’incendio. Fa spegnere il fuoco e scopre che la casa di [[holdem|Holdem]] è stata distrutta, proprio in un giorno in cui credeva che in città ci fosse soltanto un incontro di sumo.',
-          en: 'At the Paradise Farm at the far end of Bakura Town the day’s harvest is being collected, and a farmer who says five silver coins will not feed his family for a week is told to shut up and go home by the back way. Speed looks the food over without turning round: from the waist down she is a horse, and her eyes see nearly all the way round her. Then the fire bell rings. She has the fire put out, and finds that the house of [[holdem|Holdem]] has been wrecked, on a day when she thought there was only a sumo match in town.',
+          it: 'A Bakura, dove il cibo e l’acqua pulita non mancano, un lavoratore che si lamenta della paga troppo bassa viene picchiato. Poi Speed, headliner dei Pirati delle Cento Bestie, che dalla vita in giù è un cavallo, trova un incendio in città e la casa di [[holdem|Holdem]], un altro headliner del posto, ridotta in macerie.',
+          en: 'In Bakura Town, where food and clean water are plentiful, a worker who complains that his pay is too small is beaten for it. Then Speed, a Beasts Pirates headliner who is a horse from the waist down, finds a fire burning in the town and the house of [[holdem|Holdem]], another of its headliners, in ruins.',
         },
       },
     },
     {
       episode: 906,
+      chapter: 918,
       value: {
-        title: { it: 'Padrona', en: 'Master-sama' },
+        title: {
+          it: 'Un dango e una nuova padrona',
+          en: 'A dumpling and a new master',
+        },
         body: {
-          it: '[[monkey-d-luffy|Rufy]], in fuga con [[tama|O-Tama]], vede la metà posteriore di un cavallo e ci salta in groppa, e solo allora scopre che appartiene a una donna; i suoi uomini gli urlano di scendere da Speed-sama. Lui dice a O-Tama di tirare fuori un dango e addomesticare il cavallo. Con le persone non funziona, dice la bambina, e Speed giura che non mangerà niente di così sospetto, finché non lo mangia. Subito chiede alla sua padrona dove portarla. Rufy le dà un nomignolo da cavallo e lei ribatte che si chiama Speed, ma quando è O-Tama a chiederlo parte al galoppo dietro al carro di cibo rubato, più veloce di quanto i suoi uomini riescano a seguirla.',
-          en: '[[monkey-d-luffy|Luffy]], running off with [[tama|Tama]], sees the back half of a horse and jumps on, and only then finds that it belongs to a woman; her men shout at him to get off Speed-sama. He tells Tama to bring out a dango and tame the horse. It will never work on a person, the girl says, and Speed swears she will not eat anything so suspicious, until she does. At once she asks her master where to take her. Luffy calls her Horselina, and she snaps that her name is Speed, but when Tama asks, she gallops off after the stolen food cart, faster than her men can follow.',
+          it: 'In fuga con [[tama|O-Tama]], [[monkey-d-luffy|Rufy]] scambia Speed per un cavallo e le salta in groppa, cosa che Speed non prende affatto bene. Poi O-Tama fa uno dei suoi dango e riesce a farglielo mangiare, e la donna cavallo diventa docile. Ora obbedisce alla bambina e li porta via tutti e due al galoppo, finché raggiungono il carro di cibo che [[roronoa-zoro|Zoro]] ha preso.',
+          en: 'Running off with [[tama|Tama]], [[monkey-d-luffy|Luffy]] takes Speed for a horse and jumps on her back, which Speed does not take well at all. Then Tama makes one of her dumplings and gets her to eat it, and the headliner turns tame. Now she does as the girl says and gallops away with them both, until they catch up with the cart of food [[roronoa-zoro|Zoro]] has taken.',
         },
       },
     },
     {
       episode: 914,
+      chapter: 923,
       value: {
-        title: {
-          it: 'Non ho saputo proteggerla',
-          en: 'I could not protect her',
-        },
+        title: { it: 'Sulla via di casa', en: 'On the way home' },
         body: {
-          it: 'Mandata via da Okobore per riportare a casa [[tama|O-Tama]], dice a [[monkey-d-luffy|Rufy]] di essere Speed, headliner dei Pirati delle Cento Bestie, e di non prendere ordini da uno sciocco come lui; poi aggiunge che una serva protegge per forza la sua padrona. Per strada le avvista [[kaido|Kaido]], che ha ricevuto uno strano rapporto. I suoi uomini la ritrovano dopo che è caduta dal corpo del drago, e quando Rufy le chiede dove sia O-Tama lei può solo dirgli che ha combattuto, e che non è riuscita a proteggere la sua padrona.',
-          en: 'Sent off from Okobore Town to take [[tama|Tama]] home, she tells [[monkey-d-luffy|Luffy]] that she is Speed, a headliner of the Beasts Pirates, and takes no orders from a fool like him; then she adds that a servant naturally protects her master. On the road they are spotted by [[kaido|Kaido]], who has had a strange report. Her men find her after she has fallen from the dragon’s body, and when Luffy demands to know where Tama is, she can only tell him that she fought, and could not protect her master.',
+          it: 'Speed lascia Okobore per riportare a casa [[tama|O-Tama]], che ora considera la sua padrona, ma per strada le avvista [[kaido|Kaido]] e le colpisce tutte e due. Più tardi [[monkey-d-luffy|Rufy]] trova Speed gravemente ferita e le chiede di O-Tama, e lei gli racconta che cosa è successo: stava riportando a casa la bambina quando Kaido le ha attaccate.',
+          en: 'Speed leaves Okobore Town to carry [[tama|Tama]], now her master, back home, but on the way [[kaido|Kaido]] spots them and strikes them both. Later [[monkey-d-luffy|Luffy]] finds Speed badly hurt and asks after Tama, and she tells him what happened: she was taking the girl home when Kaido attacked them.',
         },
       },
     },
@@ -546,8 +549,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'La medicina di Queen', en: 'Queen’s medicine' },
         body: {
-          it: 'Quando tutti gli altri sono partiti per Onigashima, [[tama|O-Tama]] le dice che non può restare ad aspettare mentre loro rischiano la vita. Speed le promette subito una nave, e salpano con altri due Pirati delle Cento Bestie che hanno mangiato i dango della bambina. Durante il viaggio O-Tama prepara dango finché Speed non la supplica di fermarsi prima di ammalarsi. Sull’isola Speed li distribuisce ai Gifter, giurando che li ha fatti [[queen|Queen]] per guarire le ferite e rafforzare i muscoli, e ce n’è per tutti. Ogni Gifter che ne mangia uno diventa servo di O-Tama, e quando la bambina lo chiede si rivoltano contro i Pirati delle Cento Bestie.',
-          en: 'When everyone else has left for Onigashima, [[tama|Tama]] tells her she cannot just wait while they fight for their lives. Speed promises her a ship at once, and they sail with two more of the Beasts Pirates who have eaten Tama’s dango. On the way the girl makes dumplings until Speed begs her to stop before she falls ill. On the island Speed hands them out to the Gifters, swearing that [[queen|Queen]] made them to heal wounds and build muscle, and there are enough for all. Every Gifter who eats one becomes Tama’s servant, and when the girl asks, they turn on the Beasts Pirates.',
+          it: 'Quando tutti gli altri sono partiti per Onigashima, [[tama|O-Tama]] le chiede di portarla sull’isola, per dare una mano nell’incursione. Speed accetta subito, e con la sua nave salpano anche altri due Pirati delle Cento Bestie che hanno mangiato i dango della bambina. Durante il viaggio O-Tama ne prepara di nuovi. Arrivata sull’isola, Speed li offre ai Gifter dicendo che sono una medicina di [[queen|Queen]] che dà forza, e chi ne mangia uno passa dalla parte di O-Tama.',
+          en: 'When everyone else has left for Onigashima, [[tama|Tama]] asks her for a lift to the island, so she can help in the raid. Speed agrees at once, and two more of the Beasts Pirates who have eaten Tama’s dango sail with them on her ship. On the way the girl makes more. Once on the island, Speed offers them to the Gifters as a medicine from [[queen|Queen]] that makes them stronger, and whoever eats one comes over to Tama’s side.',
         },
       },
     },
@@ -555,11 +558,12 @@ export const wanoChronicles = {
   'dobon': [
     {
       episode: 919,
+      chapter: 926,
       value: {
-        title: { it: 'Tre dango rimasti', en: 'Three dumplings left' },
+        title: { it: 'Dentro l’ippopotamo', en: 'Inside the hippo' },
         body: {
-          it: 'Il magazzino del cibo del campo di lavoro di Udon è vuoto, e il vicedirettore Dobon vuole il colpevole. [[monkey-d-luffy|Rufy]] e [[eustass-kid|Kidd]] hanno trascinato così tanti blocchi di pietra, con le manette di kairoseki ai polsi, che le guardie hanno perso il conto, e sono stati pagati con una montagna di dango. A Dobon, che è un gran mangione, ne restano tre. Le guardie ricordano ai due le regole: alla prima offesa si perdono le braccia, alla seconda le gambe, alla terza la vita. Dobon li fa inghiottire dal suo ippopotamo per punirli là dentro. Un attimo dopo l’ippopotamo crolla, e Dobon con lui. Le guardie invocano l’esecuzione; Kidd chiede se abbiano delle prove, e i prigionieri esultano.',
-          en: 'The food store of the Udon labour camp is empty, and the vice warden Dobon wants the culprits. [[monkey-d-luffy|Luffy]] and [[eustass-kid|Kid]] have hauled so many stone blocks, Seastone cuffs and all, that the guards lost count, and they were paid a mountain of dumplings for it. That leaves three for Dobon, who is a big eater. The guards remind the pair of the rules: a first offence costs the arms, a second the legs, a third a life. Dobon has his hippo swallow the two of them to punish them inside it. A moment later the hippo falls, and Dobon with it. The guards call for an execution; Kid asks whether they have any proof, and the prisoners cheer.',
+          it: 'Nel campo di lavoro di Udon le scorte di dango sono finite, e il vicedirettore Dobon è furioso: [[monkey-d-luffy|Rufy]] e [[eustass-kid|Kidd]] hanno trasportato così tanti blocchi di pietra, con le manette di kairoseki ai polsi, da guadagnarsene una montagna a testa. Dobon li fa inghiottire dal suo ippopotamo per punirli là dentro. Anche ammanettati, i due hanno la meglio: Dobon rotola fuori dalle fauci, e loro se ne vanno tra le grida di gioia dei prigionieri.',
+          en: 'The dango stores of the Udon labour camp have run out, and the vice warden Dobon is furious: [[monkey-d-luffy|Luffy]] and [[eustass-kid|Kid]] have hauled so many stone blocks, Seastone cuffs and all, that they have earned a mountain of dumplings each. Dobon has his hippo swallow them so he can punish them inside it. Even in cuffs the two come out on top: Dobon spills out of its mouth, and they walk away as the prisoners cheer.',
         },
       },
     },
@@ -567,12 +571,12 @@ export const wanoChronicles = {
   'alpacaman': [
     {
       episode: 929,
-      chapter: 935,
+      chapter: 934,
       value: {
-        title: { it: 'Sputi e regole', en: 'Spit and the rules' },
+        title: { it: 'Domande e sputi', en: 'Questions and spit' },
         body: {
-          it: 'Nel campo di lavoro di Udon si sparge la voce che [[eustass-kid|Kidd]] è evaso, e la guardia con la testa d’alpaca, Alpacaman, è sicura che [[monkey-d-luffy|Rufy]] sappia qualcosa: quei due parlavano sempre. Glielo chiede sputandogli addosso. Rufy si lamenta soltanto che il suo sputo puzza, e Alpacaman lo prende per una presa in giro, così gli ripete le regole: alla prima offesa si perdono le braccia, alla seconda le gambe, alla terza la vita. Kidd sarà ripreso presto, dice, perché è scappato con le manette di kairoseki ancora ai polsi. Poco più in là, un vicedirettore sta picchiando un vecchio prigioniero che mangia con i buoni di un altro.',
-          en: 'Word goes round the Udon labour camp that [[eustass-kid|Kid]] has escaped, and the guard with an alpaca’s head, Alpacaman, is sure [[monkey-d-luffy|Luffy]] knows something: the two of them were always talking. He asks by spitting on him. Luffy only complains that his spit stinks, which Alpacaman takes for mockery, so he goes over the rules again: a first offence costs the arms, a second the legs, a third a life. Kid will be caught soon, he says, since he ran with his Seastone cuffs still on. A few steps away, a vice warden is beating an old prisoner who has been eating on someone else’s tickets.',
+          it: 'Nel campo di lavoro di Udon arriva la notizia che [[eustass-kid|Kidd]] è evaso, e Alpacaman, una guardia con la testa d’alpaca, sospetta che [[monkey-d-luffy|Rufy]] c’entri qualcosa. Interroga Rufy e lo ricopre di sputi puzzolenti. Poco più in là, qualcuno sta picchiando un vecchio prigioniero che ha mangiato con i buoni pasto di un altro, e Rufy si fa avanti per fermarlo.',
+          en: 'News reaches the Udon labour camp that [[eustass-kid|Kid]] has escaped, and Alpacaman, a guard with an alpaca’s head, suspects that [[monkey-d-luffy|Luffy]] had something to do with it. He questions Luffy and covers him in stinking spit. A few steps away, an old prisoner is being beaten for eating on someone else’s meal tickets, and Luffy steps in to stop it.',
         },
       },
     },
@@ -580,10 +584,10 @@ export const wanoChronicles = {
       episode: 936,
       chapter: 939,
       value: {
-        title: { it: 'La scherma dell’alpaca', en: 'Alpaca Fencing' },
+        title: { it: 'Senza toccarlo', en: 'Without touching him' },
         body: {
-          it: 'Alpacaman, con due sciabole, e un altro Gifter entrano nel ring del Sumo Infernale decisi a fare di [[monkey-d-luffy|Rufy]] e del vecchio in coppia con lui un esempio per gli altri prigionieri, e cominciano dal vecchio. Va storto subito. Rufy annuncia ogni colpo prima che arrivi, a destra, giù, salta, e il vecchio li schiva tutti. Alpacaman fa roteare le lame e sfoggia la sua Scherma dell’Alpaca, e non ne mette a segno nemmeno una. Alla fine [[hyogoro|Hyogoro]] chiede un’indicazione, e Rufy la dà: il Gifter calerà la spada destra con tutta la forza. Il vecchio la evita e manda il Gifter al tappeto, e il pubblico si chiede quanto sia ancora giovane.',
-          en: 'Alpacaman, two sabres in hand, and another Gifter step into the ring of the Sumo Inferno meaning to make [[monkey-d-luffy|Luffy]] and the old man tagged with him an example to the other prisoners, and they start with the old man. It goes wrong at once. Luffy calls every blow before it comes, go right, crouch, jump, and the old man dodges them all. Alpacaman spins his blades and shows off his Alpaca Fencing, and still cannot land a single cut. At last [[hyogoro|Hyogoro]] asks for directions, and Luffy calls it: the Gifter will bring his right sword down full force. The old man slips it and knocks the Gifter down, and the crowd wonders how young he still is.',
+          it: 'Nel Sumo Infernale Alpacaman e un altro Gifter entrano nel ring contro [[monkey-d-luffy|Rufy]] e il vecchio che combatte al suo fianco, [[hyogoro|Hyogoro]]. Rufy intuisce i colpi in arrivo e dice a Hyogoro come muoversi, e il vecchio li schiva. Poi Hyogoro mostra la tecnica che Rufy sta cercando di imparare: abbatte Alpacaman senza nemmeno toccarlo.',
+          en: 'In the Sumo Inferno, Alpacaman and another Gifter step into the ring against [[monkey-d-luffy|Luffy]] and the old man fighting at his side, [[hyogoro|Hyogoro]]. Luffy reads the blows that are coming and tells Hyogoro how to move, and the old man dodges them. Then Hyogoro shows the technique Luffy is trying to learn: he brings Alpacaman down without even touching him.',
         },
       },
     },
@@ -594,18 +598,19 @@ export const wanoChronicles = {
       value: {
         title: { it: 'I buoni di un altro', en: 'Someone else’s tickets' },
         body: {
-          it: 'Nel campo di lavoro di Udon i dango si guadagnano con il lavoro della giornata, pagati in buoni, e un vecchio prigioniero troppo debole per lavorare ha mangiato bene. Il vicedirettore Daifugo, con una coda di scorpione alle spalle, sa che non può averli guadagnati. Lo picchia davanti a tutti e lo chiede ai prigionieri: potrebbero perdonare un imbroglione che mangia con i buoni di un altro? Le regole sono regole, ripetono le guardie: chi non lavora muoia di fame. Il vecchio stringe i suoi dango e non dice chi glieli ha dati, e [[monkey-d-luffy|Rufy]], che è stato lui, sta già camminando verso di loro.',
-          en: 'In the Udon labour camp dumplings are earned by the day’s work and paid out in tickets, and an old prisoner too weak to work has been eating well. The vice warden Daifugo, a scorpion’s tail behind him, knows he cannot have earned them. He beats him in front of everyone and puts it to the prisoners: could any of them forgive a cheater who eats on someone else’s tickets? Rules are rules, the guards agree: whoever cannot work should starve. The old man clutches his dumplings and will not say who gave them to him, and [[monkey-d-luffy|Luffy]], who did, is already walking towards them.',
+          it: 'Nel campo di lavoro di Udon i prigionieri mangiano quello che il lavoro frutta loro, pagato in buoni pasto. Daifugo, con una coda di scorpione alle spalle, vede che un vecchio ne ha usati più di quanti potesse guadagnarne e si mette a picchiarlo. Quei buoni glieli ha dati [[monkey-d-luffy|Rufy]], che non resta a guardare: va dritto da Daifugo ad affrontarlo.',
+          en: 'In the Udon labour camp prisoners eat what their work earns them, paid out in meal tickets. Daifugo, a scorpion’s tail behind him, sees that an old man has used more than he could have earned and starts beating him for it. The tickets came from [[monkey-d-luffy|Luffy]], who will not stand by and watch: he walks straight up to face Daifugo.',
         },
       },
     },
     {
       episode: 947,
+      chapter: 948,
       value: {
         title: { it: 'I proiettili della peste', en: 'The plague rounds' },
         body: {
-          it: 'Con la maggior parte delle guardie partite, [[babanuki|Babanuki]] dice a Daifugo di tenersi pronto e ordina ai prigionieri di tenere fermo [[monkey-d-luffy|Rufy]] con le loro mani, e loro obbediscono. Allora il vicedirettore spara a uno di loro, e in pochi istanti l’uomo brucia in tutto il corpo, e così i due che lo toccano. È una peste contagiosa, spiega Daifugo, e ha sparato per dare l’esempio: sono i proiettili della peste di [[queen|Queen]], che si diverte a costruire armi e a creare virus. Chi fa qualcosa di stupido si prende il prossimo. Dice a Rufy che lo spirito dei prigionieri è spezzato e prende di nuovo la mira, finché da una cella che nessuno apre mai non arriva una voce.',
-          en: 'With most of the guards gone, [[babanuki|Babanuki]] tells Daifugo to get it ready and orders the prisoners to hold [[monkey-d-luffy|Luffy]] down with their own hands, and they do. Then the vice warden shoots one of them, and within moments the man is burning all over, and so are the two who touch him. It is a contagious plague, Daifugo explains, and he fired to make an example: these are the plague rounds of [[queen|Queen]], who likes to build weapons and brew viruses. Whoever does something stupid gets the next one. He tells Luffy the prisoners’ spirit is broken and takes aim again, until a voice calls out of a cell that nobody ever opens.',
+          it: 'Ora che gran parte delle guardie è partita, [[babanuki|Babanuki]] ordina ai prigionieri di aiutare a fermare [[monkey-d-luffy|Rufy]], e loro obbediscono. Poi il vicedirettore Daifugo spara a uno di loro con un proiettile speciale: l’uomo comincia a bruciare, e chi lo tocca si ammala allo stesso modo. Daifugo sta prendendo di nuovo la mira quando da una delle celle arriva una voce.',
+          en: 'With most of the guards gone, [[babanuki|Babanuki]] orders the prisoners to help stop [[monkey-d-luffy|Luffy]], and they obey. Then the vice warden Daifugo shoots one of them with a special bullet: the man starts to burn, and whoever touches him falls sick the same way. Daifugo is taking aim again when a voice calls out from one of the cells.',
         },
       },
     },
@@ -615,8 +620,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Una nave per Onigashima', en: 'A ship for Onigashima' },
         body: {
-          it: 'Daifugo ha mangiato uno degli gnocchi di miglio di [[tama|O-Tama]], e ora la chiama padrona. Quando lei vuole seguire i samurai a Onigashima, [[speed|Speed]] le trova una nave, e Daifugo e un Gifter addomesticato partono con loro, tenendola nascosta a bordo: nessuno sa ancora da che parte stanno. Durante la traversata O-Tama si stacca gnocchi dalla guancia finché gli altri non la pregano di smettere, perché ogni gnocco è un nuovo alleato. Sull’isola i prigionieri di Udon che combattono con i samurai riconoscono il vicedirettore che li ha tormentati e gli si scagliano contro; lui chiede scusa, li prega di lasciar perdere per ora, e continua a distribuire gnocchi ai Gifter.',
-          en: 'Daifugo has eaten one of [[tama|Tama]]’s millet dumplings, and now he calls her Master. When she wants to follow the samurai to Onigashima, [[speed|Speed]] finds her a ship, and Daifugo and a tamed Gifter sail with them, keeping her hidden aboard: nobody knows yet whose side they are on. On the crossing Tama pulls dumpling after dumpling from her cheek until the others beg her to stop, because every dumpling is one more ally. On the island the Udon prisoners fighting with the samurai spot the vice warden who tormented them and go for him; he says sorry, asks them to forget it for now, and goes on feeding dumplings to the Gifters.',
+          it: 'Daifugo ha mangiato uno dei dango di [[tama|O-Tama]] e ora sta dalla sua parte. Quando la bambina chiede a [[speed|Speed]] di portarla a Onigashima, Daifugo salpa con loro insieme a un altro Gifter addomesticato, e durante il viaggio O-Tama prepara altri dango. Una volta sull’isola, Daifugo li caccia in bocca agli altri Gifter, trasformando i vecchi compagni in alleati di O-Tama.',
+          en: 'Daifugo has eaten one of [[tama|Tama]]’s dumplings and is now on her side. When the girl asks [[speed|Speed]] to take her to Onigashima, he sails with them along with another tamed Gifter, and on the way Tama makes more dumplings. Once on the island, Daifugo shoves them into the mouths of other Gifters, turning his old comrades into Tama’s allies.',
         },
       },
     },
@@ -624,10 +629,10 @@ export const wanoChronicles = {
       episode: 1040,
       chapter: 1018,
       value: {
-        title: { it: 'Amici preziosi', en: 'Precious friends' },
+        title: { it: 'La guardia di O-Tama', en: 'Tama’s guard' },
         body: {
-          it: 'Quando [[tama|O-Tama]] sale sul palco del Piano degli Spettacoli e chiede a ogni Gifter che ha mangiato i suoi gnocchi di abbattere [[kaido|Kaido]], Daifugo risponde subito. I Pirati delle Cento Bestie che non ne hanno mangiato uno si convincono che uccidere la bambina spezzerà l’incantesimo, e le danno la caccia. Daifugo li accoglie con la coda: Ago Mortale dello Scorpione, e sono avvelenati prima di accorgersene. Le fa da guardia e giura che nessuno toccherà la sua padrona. O-Tama lo ringrazia, chiede a lui e al Gifter al suo fianco di stare attenti e dice che per lei sono tutti e due amici preziosi. Amici, ripete Daifugo.',
-          en: 'When [[tama|Tama]] climbs onto the stage of the Performance Floor and asks every Gifter who ate her dumplings to take down [[kaido|Kaido]], Daifugo answers at once. The Beasts Pirates who never ate one decide that killing the girl will break the spell, and come for her. Daifugo meets them with his tail: Scorpion Death Needle, and they are poisoned before they know it. He stands guard over her and swears that nobody will touch his Master. Tama thanks him, asks him and the Gifter at his side to be careful, and tells them they are both precious friends to her. Friends, Daifugo repeats.',
+          it: '[[tama|O-Tama]] ha chiesto a tutti i Gifter che hanno mangiato i suoi dango di rivoltarsi contro [[kaido|Kaido]], e Daifugo è uno di loro. I Pirati delle Cento Bestie rimasti fedeli al capitano si mettono a dare la caccia alla bambina. Daifugo interviene a difenderla, e arriva anche [[speed|Speed]], che offre un passaggio per portare via il gruppo.',
+          en: '[[tama|Tama]] has called on every Gifter who ate her dumplings to turn on [[kaido|Kaido]], and Daifugo is one of them. The Beasts Pirates still loyal to their captain set out to hunt the girl down. Daifugo steps in to protect her, and [[speed|Speed]] arrives too, offering a ride to carry the group away.',
         },
       },
     },
@@ -638,19 +643,20 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Tre guai', en: 'Three troubles' },
         body: {
-          it: 'Il direttore del campo di lavoro di Udon arriva e trova che un prigioniero, [[monkey-d-luffy|Rufy]], ha preso a calci il vicedirettore [[daifugo|Daifugo]], un’offesa che si paga con la morte sul posto, e che tiene ancora testa alle guardie con le manette di kairoseki ai polsi. Babanuki chiede perché un uomo senza futuro si ostini ad allenarsi; Rufy gli propone di fargli da compagno di allenamento, e l’elefante sul petto di Babanuki risponde con uno starnuto che esplode come una cannonata. Poi viene a sapere che lo spettacolo di [[queen|Queen]] è già cominciato. Quando Queen gli chiede di mettere in classifica i suoi guai, li elenca: [[eustass-kid|Kidd]] è evaso; le chiavi delle manette sono state rubate; e al primo posto, Cappello di Paglia sta scappando proprio adesso.',
-          en: 'The warden of the Udon labour camp arrives to find that a prisoner, [[monkey-d-luffy|Luffy]], has kicked the vice warden [[daifugo|Daifugo]], an offence punished by death on the spot, and that he is still fighting off the guards in Seastone cuffs. Babanuki asks why a man with no future bothers to train; Luffy asks him to be his sparring partner, and the elephant on Babanuki’s chest answers with a sneeze that goes off like a cannon, Elephant’s Marchoo. Then he hears that [[queen|Queen]]’s show has already begun. Asked to rank his troubles, he counts them off: [[eustass-kid|Kid]] has escaped; the keys to the cuffs have been stolen; and, at number one, Straw Hat Luffy is on the run right now.',
+          it: 'Il direttore del campo di lavoro di Udon trova che un prigioniero, [[monkey-d-luffy|Rufy]], ha preso a calci il vicedirettore [[daifugo|Daifugo]] e tiene testa alle guardie nonostante le manette di kairoseki. L’elefante di Babanuki starnutisce una cannonata che scaraventa Rufy all’indietro. Poi arriva [[queen|Queen]], e il direttore ha tre brutte notizie per lui: [[eustass-kid|Kidd]] è evaso, le chiavi delle manette sono state rubate e Rufy sta cercando di scappare proprio adesso.',
+          en: 'The warden of the Udon labour camp finds that a prisoner, [[monkey-d-luffy|Luffy]], has kicked the vice warden [[daifugo|Daifugo]] and is holding off the guards despite his Seastone cuffs. Babanuki’s elephant sneezes a cannonball of a blast that knocks Luffy back. Then [[queen|Queen]] arrives, and the warden has three pieces of bad news for him: [[eustass-kid|Kid]] has escaped, the keys to the cuffs have been stolen, and Luffy is trying to escape right now.',
         },
       },
     },
     {
       episode: 945,
       chapter: 946,
+      source: 'chapter',
       value: {
         title: { it: 'Non per il cibo', en: 'Not over food' },
         body: {
-          it: '[[charlotte-linlin|Big Mom]] entra nel campo di lavoro di Udon pretendendo zuppa di fagioli rossi, e [[queen|Queen]], che quella zuppa la considera sua, è pronto a battersi con lei per averla. Babanuki lo prega di aspettare: litigare con Big Mom per il cibo vuol dire guai seri. Queen non lo ascolta, e lei lo mette fuori combattimento in due colpi. Quando i suoi uomini chiedono di aprire il fuoco, Babanuki risponde di no, non bisogna provocarla, e chiede invece gli ordini di [[kaido|Kaido]]; ma i lumacofoni non riescono a collegarsi, e nessuno riesce a raggiungere Onigashima. Poi una guardia gli porta la notizia peggiore: la pentola di zuppa verso cui lei si sta dirigendo è vuota.',
-          en: '[[charlotte-linlin|Big Mom]] walks into the Udon labour camp demanding red bean soup, and [[queen|Queen]], who counts that soup as his own, is ready to fight her for it. Babanuki begs him to wait: picking a fight with Big Mom over food means serious trouble. Queen does not listen, and she knocks him out in two blows. When his men ask to open fire, Babanuki says no, they must not provoke her, and asks for [[kaido|Kaido]]’s orders instead; but the transponder snails cannot get through, and nobody can reach Onigashima. Then a guard brings him the worst news of all: the pot of soup she is heading for is empty.',
+          it: '[[charlotte-linlin|Big Mom]] entra nel campo di lavoro di Udon pretendendo zuppa di fagioli rossi, e [[queen|Queen]] non vuole dividere la sua. Babanuki cerca di fargli capire che battersi con lei per il cibo è una pessima idea, ma Queen la affronta lo stesso e finisce scagliato contro un muro. Babanuki dice allora ai suoi uomini di non provocarla finché non arrivano ordini da [[kaido|Kaido]]. I lumacofoni, però, non funzionano.',
+          en: '[[charlotte-linlin|Big Mom]] walks into the Udon labour camp demanding red bean soup, and [[queen|Queen]] will not share his. Babanuki tries to make him see that fighting her over food is a very bad idea, but Queen takes her on anyway and ends up hurled into a wall. Babanuki then tells his men not to provoke her until orders come from [[kaido|Kaido]]. The transponder snails, however, are not working.',
         },
       },
     },
@@ -658,10 +664,13 @@ export const wanoChronicles = {
       episode: 949,
       chapter: 949,
       value: {
-        title: { it: 'Il colpo della peste', en: 'The Plague Shot' },
+        title: {
+          it: 'Un proiettile carico di virus',
+          en: 'A shell full of virus',
+        },
         body: {
-          it: 'I prigionieri esitano: [[monkey-d-luffy|Rufy]] si è lasciato toccare dagli infetti, giura che la peste non gli fa niente e chiede loro se stanno con lui o con [[kaido|Kaido]]. Babanuki decide che un solo colpo in mezzo a loro basterà a ribaltare la situazione. Carica nella proboscide del suo elefante un colpo della peste, tutto il virus dei proiettili della peste in un proiettile solo, per spararlo con uno starnuto gigante, mentre le sue stesse guardie lo supplicano di non farlo. Rufy lo vede arrivare, si avvicina e gli annoda la proboscide. Il colpo esplode dentro Babanuki, che crolla, e i prigionieri, a cui Rufy lascia il resto, si rivoltano contro le guardie.',
-          en: 'The prisoners are wavering: [[monkey-d-luffy|Luffy]] has let the infected touch him, swears the plague is not affecting him at all, and asks them whether they side with him or with [[kaido|Kaido]]. Babanuki decides that one shot into the middle of them will turn the tide back. He loads a Plague Shot, the virus of the plague rounds packed into a single shell, into his elephant’s trunk to fire it with a giant sneeze, while his own guards beg him not to. Luffy sees it coming, walks up and ties the trunk in a knot. The shot goes off inside Babanuki, who drops, and the prisoners, left to finish the job, rise against their guards.',
+          it: '[[monkey-d-luffy|Rufy]] abbraccia i prigionieri infetti, prende il virus su di sé e li invita a scegliere tra lui e [[kaido|Kaido]]. Babanuki decide di sistemare tutta la folla in un colpo solo: infila nella proboscide del suo elefante un proiettile che contiene duecento volte il virus di un colpo normale, pronto a spararlo con uno starnuto. Rufy annoda la proboscide, il proiettile esplode dentro Babanuki e lui crolla. I prigionieri si rivoltano contro [[daifugo|Daifugo]].',
+          en: '[[monkey-d-luffy|Luffy]] wraps his arms around the infected prisoners, takes the virus on himself and asks them to choose between him and [[kaido|Kaido]]. Babanuki decides to deal with the whole crowd at once: he puts a shell holding two hundred times the virus of a single bullet into his elephant’s trunk, ready to sneeze it out. Luffy ties the trunk in a knot, the shell goes off inside Babanuki, and he drops. The prisoners turn on [[daifugo|Daifugo]].',
         },
       },
     },
@@ -671,8 +680,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Tutto tranquillo a Udon', en: 'All quiet in Udon' },
         body: {
-          it: 'A Onigashima [[queen|Queen]] cerca una scusa qualsiasi per allontanarsi dallo scontro tra [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]] quando squilla il suo lumacofono: è Babanuki, direttore del campo di Udon, che chiama ora che la linea è tornata. [[monkey-d-luffy|Cappello di Paglia Rufy]], [[eustass-kid|Capitan Kidd]] e gli altri teppisti sono tutti tranquilli dietro le sbarre, riferisce; non serve mandare nessuno. Quando riattacca, chiede se è andato bene. È andato benissimo: sta parlando con [[tama|O-Tama]], che dopo la sua sconfitta gli ha dato uno dei suoi gnocchi di miglio, e ora lui la chiama padrona. Fuori da Udon, tutti credono che migliaia di prigionieri se ne stiano buoni nelle loro celle.',
-          en: 'On Onigashima [[queen|Queen]] is looking for any excuse to get away from the fight between [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]] when his transponder snail rings: it is Babanuki, chief warden of Udon, calling now that the line works again. [[monkey-d-luffy|Straw Hat Luffy]], [[eustass-kid|Captain Kid]] and the other hoodlums are all quietly behind bars, he reports; there is no need to send anyone. When he hangs up, he asks whether that was all right. It was: he is talking to [[tama|Tama]], who fed him one of her millet dumplings after his defeat, and he now calls her Master. Outside Udon, everyone believes thousands of prisoners are sitting quietly in their cells.',
+          it: 'A Onigashima [[queen|Queen]] cerca una scusa qualsiasi per allontanarsi dallo scontro tra [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]], quando riceve una chiamata da Udon: è Babanuki, e gli assicura che là è tutto sotto controllo. Non è vero. Dopo la sua sconfitta [[tama|O-Tama]] gli ha dato uno dei suoi gnocchi di miglio, e ora il direttore fa quello che vuole lei.',
+          en: 'On Onigashima [[queen|Queen]] is looking for any excuse to get away from the fight between [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]] when a call comes in from Udon: it is Babanuki, assuring him that everything there is under control. It is not true. After his defeat [[tama|Tama]] fed him one of her millet dumplings, and now the warden does what she wants.',
         },
       },
     },
@@ -683,8 +692,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Le chiavi rubate', en: 'The stolen keys' },
         body: {
-          it: 'Nella torre di comando del campo di lavoro di Udon le chiavi delle manette di kairoseki che portano i prigionieri con un frutto del diavolo sono chiuse in una cassaforte, perché se quei prigionieri si liberassero e si ribellassero le guardie ci rimetterebbero la testa. Poi a Solitaire, una delle vicedirettrici, viene riferito che le chiavi sono state rubate. L’unico testimone è una guardia con il corpo da granchio che può camminare solo di lato: un uomo con una faccia grande gli ha detto di mettere nella cassaforte una chiave falsa, e lui ci è cascato. Solitaire gli dice che come guardia non serve a niente, e ordina di perquisire la torre da cima a fondo, soffitta compresa: il ladro dev’essere ancora dentro.',
-          en: 'In the Executive Tower of the Udon labour camp the keys to the Seastone cuffs worn by the prisoners with devil fruits are kept in a safe, because if those prisoners ever freed themselves and rose up, the guards’ heads would roll. Then Solitaire, one of the vice wardens, is told that the keys have been stolen. The only witness is a guard with a crab’s body who can walk only sideways: a man with a big face told him to put a fake key in the safe, and he fell for it. Solitaire tells him he is useless as a guard and orders the tower searched high and low, even the attic: the thief must still be inside.',
+          it: 'Nella torre di comando del campo di lavoro di Udon sono custodite le chiavi delle manette di kairoseki dei prigionieri. Poi a Solitaire, una vicedirettrice con il potere di una scimmia, arriva la notizia che un ladro se le è portate via. Lei se la prende con le guardie che se le sono lasciate scappare e le rimprovera per la loro incapacità.',
+          en: 'The keys to the prisoners’ Seastone cuffs are kept in the Executive Tower of the Udon labour camp. Then word reaches Solitaire, a vice warden with the power of a monkey, that a thief has got away with them. She turns on the guards who let it happen and scolds them for their incompetence.',
         },
       },
     },

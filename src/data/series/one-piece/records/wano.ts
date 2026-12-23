@@ -1860,8 +1860,8 @@ export const wano: OnePieceSaga = {
         en: 'Beasts Pirates headliner',
       },
       log: {
-        it: 'È uno dei tre headliner dei Pirati delle Cento Bestie di Bakura, la città dei funzionari che vende i propri avanzi a Okobore. Una testa di leone gli sporge dalla pancia, e quando lui la prende a pugni perché lo fissa, il leone risponde con un colpo sotto la cintura che fa male a tutti e due. Quando un Gifter gli porta la bambina di Amigasa che ha addomesticato il babbuino feroce, è sicuro che si tratti del potere di un vero frutto del diavolo e intende costringerla a mostrarlo.',
-        en: 'He is one of the three headliners of the Beasts Pirates in Bakura Town, the town of officials that sells its leftovers to Okobore. A lion’s head juts out of his belly, and when he punches it for staring at him it strikes back below the belt, which hurts them both. When a Gifter brings him the girl from Amigasa who tamed the savage baboon, he is sure it was a real devil fruit power and means to make her show it.',
+        it: 'È uno dei tre headliner dei Pirati delle Cento Bestie di Bakura, la città dei funzionari che vende i propri avanzi a Okobore. Una testa di leone gli sporge dalla pancia, e quando lui la prende a pugni perché lo fissa, il leone risponde con un colpo sotto la cintura che fa male a tutti e due. Quando un Gifter gli porta la bambina di Amigasa che ha addomesticato il babbuino feroce, sospetta il potere di un frutto del diavolo e intende costringerla a mostrarlo.',
+        en: 'He is one of the three headliners of the Beasts Pirates in Bakura Town, the town of officials that sells its leftovers to Okobore. A lion’s head juts out of his belly, and when he punches it for staring at him it strikes back below the belt, which hurts them both. When a Gifter brings him the girl from Amigasa who tamed the savage baboon, he suspects a devil fruit power and means to make her show it.',
       },
       status: [{ episode: 901, value: 'alive' }],
       affiliation: [
@@ -1896,8 +1896,8 @@ export const wano: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Sorveglia il cibo della fattoria in fondo a Bakura, dove il raccolto finisce ai Pirati delle Cento Bestie e un contadino viene pagato cinque monete d’argento che non bastano a sfamare la sua famiglia per una settimana. Dalla vita in giù è un cavallo, e i suoi occhi vedono quasi tutto intorno a lei, così il cibo alle sue spalle non le sfugge mai. Quando suona la campana dell’incendio fa spegnere il fuoco e trova in rovina la casa di Holdem, un altro headliner della città.',
-        en: 'She keeps watch over the food of the Paradise Farm at the far end of Bakura Town, where the harvest goes to the Beasts Pirates and a farmer is paid five silver coins that will not feed his family for a week. From the waist down she is a horse, and her eyes see nearly all the way round her, so the food behind her is never out of sight. When the fire bell rings she has the fire put out and finds the house of Holdem, another of the town’s headliners, in ruins.',
+        it: 'Sorveglia il cibo della fattoria in fondo a Bakura, dove il raccolto finisce ai Pirati delle Cento Bestie e un lavoratore che si lamenta della paga viene picchiato. Dalla vita in giù è un cavallo, e i suoi occhi vedono quasi tutto intorno a lei, così il cibo alle sue spalle non le sfugge mai. Quando suona la campana dell’incendio fa spegnere il fuoco e trova in rovina la casa di Holdem, un altro headliner della città.',
+        en: 'She keeps watch over the food of the Paradise Farm at the far end of Bakura Town, where the harvest goes to the Beasts Pirates and a worker who complains about his pay is beaten. From the waist down she is a horse, and her eyes see nearly all the way round her, so the food behind her is never out of sight. When the fire bell rings she has the fire put out and finds the house of Holdem, another of the town’s headliners, in ruins.',
       },
       status: [{ episode: 904, value: 'alive' }],
       affiliation: [
@@ -1960,8 +1960,8 @@ export const wano: OnePieceSaga = {
         en: 'Guard of the Udon labour camp',
       },
       log: {
-        it: 'È un Gifter, una delle guardie del campo di lavoro di Udon, con il lungo collo e la testa di un alpaca al posto dei suoi. Interroga i prigionieri sputando loro addosso, e il suo sputo puzza. A chi gli risponde ricorda le regole del campo: alla prima offesa si perdono le braccia, alla seconda le gambe, alla terza la vita.',
-        en: 'He is a Gifter, one of the guards of the Udon labour camp, with the long neck and head of an alpaca in place of his own. He questions prisoners by spitting on them, and his spit stinks. Anyone who talks back hears the camp’s rules from him: a first offence costs the arms, a second the legs, a third the prisoner’s life.',
+        it: 'È un Gifter, una delle guardie del campo di lavoro di Udon, con il lungo collo e la testa di un alpaca al posto dei suoi. Interroga i prigionieri sputando loro addosso, e il suo sputo puzza. A chi gli risponde ricorda subito che cosa succede a chi reagisce.',
+        en: 'He is a Gifter, one of the guards of the Udon labour camp, with the long neck and head of an alpaca in place of his own. He questions prisoners by spitting on them, and his spit stinks. Anyone who talks back is quickly reminded what happens to prisoners who hit back.',
       },
       status: [{ episode: 929, chapter: 934, value: 'alive' }],
       affiliation: [
@@ -2017,8 +2017,8 @@ export const wano: OnePieceSaga = {
         en: 'Warden of the Udon labour camp',
       },
       log: {
-        it: 'Dirige il campo di lavoro di Udon per i Pirati delle Cento Bestie, e vicedirettori e guardie rispondono a lui. Dal petto gli spunta la testa di un elefante, e il suo starnuto esplode come una cannonata, abbastanza da scaraventare lontano un prigioniero con le manette di kairoseki. Non capisce perché un uomo senza futuro si ostini ad allenarsi, e quando arriva il suo superiore gli elenca i guai del campo tenendo il peggiore per ultimo.',
-        en: 'He runs the Udon labour camp for the Beasts Pirates, and the vice wardens and guards answer to him. An elephant’s head grows out of his chest, and its sneeze goes off like a cannonball, enough to throw a prisoner in Seastone cuffs across the yard. He cannot see why a man with no future bothers to train, and when his superior arrives he lists the camp’s troubles, saving the worst for last.',
+        it: 'Dirige il campo di lavoro di Udon per i Pirati delle Cento Bestie, e vicedirettori e guardie rispondono a lui. Dal petto gli spunta la testa di un elefante, e il suo starnuto esplode come una cannonata, abbastanza da scaraventare lontano un prigioniero con le manette di kairoseki. Quando arriva il suo superiore gli riferisce i guai del campo.',
+        en: 'He runs the Udon labour camp for the Beasts Pirates, and the vice wardens and guards answer to him. An elephant’s head grows out of his chest, and its sneeze goes off like a cannonball, enough to throw a prisoner in Seastone cuffs across the yard. When his superior arrives, he reports the camp’s troubles to him.',
       },
       status: [{ episode: 930, value: 'alive' }],
       affiliation: [
@@ -2049,8 +2049,8 @@ export const wano: OnePieceSaga = {
         en: 'Vice warden of the Udon labour camp',
       },
       log: {
-        it: 'È una dei vicedirettori del campo di lavoro di Udon, con sei braccia, una coda di scimmia e un casco da aviatore calato sugli occhi. Risponde della torre di comando, dove in una cassaforte sono chiuse le chiavi delle manette di kairoseki dei prigionieri con un frutto del diavolo: se quei prigionieri si liberassero, le guardie ci rimetterebbero la testa. Non ha pazienza per le guardie che si fanno prendere in giro da un ladro.',
-        en: 'She is one of the vice wardens of the Udon labour camp, with six arms, a monkey’s tail and a flier’s helmet pulled down over her eyes. She answers for the Executive Tower, where the keys to the Seastone cuffs of the prisoners with devil fruits are locked in a safe: if those prisoners ever freed themselves, the guards would pay with their heads. She has no patience for guards who let a thief make fools of them.',
+        it: 'È una dei vicedirettori del campo di lavoro di Udon, con sei braccia, una coda di scimmia e un casco da aviatore calato sugli occhi. Presta servizio nella torre di comando, dove sono custodite le chiavi delle manette di kairoseki dei prigionieri. Non ha pazienza per le guardie che si lasciano portare via quelle chiavi da un ladro.',
+        en: 'She is one of the vice wardens of the Udon labour camp, with six arms, a monkey’s tail and a flier’s helmet pulled down over her eyes. She is posted in the Executive Tower, where the keys to the prisoners’ Seastone cuffs are kept. She has no patience for guards who let a thief walk off with them.',
       },
       status: [{ episode: 930, value: 'alive' }],
       affiliation: [
