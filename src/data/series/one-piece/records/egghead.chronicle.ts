@@ -598,6 +598,7 @@ export const eggheadChronicles = {
     },
     {
       episode: 1135,
+      chapter: 1101,
       value: {
         title: { it: 'La fuga', en: 'The escape' },
         body: {
@@ -734,8 +735,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il primo pirata', en: 'The first pirate' },
         body: {
-          it: 'Nel messaggio che ha registrato, [[vegapunk|Vegapunk]] racconta al mondo del Secolo Vuoto, il secolo cancellato dalla storia, e ne nomina il protagonista. Era un uomo nato novecento anni fa in un regno incredibilmente avanzato, che combatteva con un corpo elastico come Nika, il Dio del Sole, ed è stato il primo uomo al mondo a essere chiamato pirata. Il suo nome era Joy Boy. Combatté contro l’Alleanza di venti regni da cui sarebbe nato l’attuale Governo Mondiale, e la sua parte era così forte da costringerli a unire le forze.',
-          en: 'In the broadcast he recorded, [[vegapunk|Vegapunk]] tells the world about the Void Century, the hundred years erased from history, and names its main character. He was a man born nine hundred years ago in an impossibly advanced kingdom, who fought with an elastic body like Nika, the Sun God, and he was the first man in the world to be called a pirate. His name was Joy Boy. He fought the Alliance of twenty kingdoms that came before today’s World Government, and his side was so strong that it forced them to join forces.',
+          it: 'Nel messaggio che ha registrato, [[vegapunk|Vegapunk]] confessa di aver studiato il Secolo Vuoto decifrando i Poneglyph, e fa il nome di un uomo di quell’epoca: Joy Boy, il primo pirata della storia. Joy Boy combatteva contro i venti regni da cui sarebbe nato l’attuale Governo Mondiale, e li costrinse a unirsi in un’unica alleanza.',
+          en: 'In the broadcast he recorded, [[vegapunk|Vegapunk]] confesses to having studied the Void Century by deciphering the Poneglyphs, and he names a man who lived in it: Joy Boy, the first pirate in history. Joy Boy fought the twenty kingdoms that would become today’s World Government, and he forced them to join in a single alliance.',
         },
       },
     },
@@ -745,8 +746,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'La sconfitta', en: 'The defeat' },
         body: {
-          it: 'Il messaggio di [[vegapunk|Vegapunk]] continua: il Secolo Vuoto finì con la sconfitta di Joy Boy, e lasciò dietro di sé i danni di una guerra che non si possono più riparare. Poi Vegapunk passa alle tre armi ancestrali che esistevano in passato, e dice che Joy Boy cercò di tramandarle alle generazioni future. Perché l’avrebbe fatto, e voleva forse che il mondo sprofondasse ancora di più? Vegapunk non dice chi fosse il buono e chi il cattivo: verrà un momento, dice, in cui tutte le risposte saranno chiare, ed è proprio allora che il mondo potrebbe sprofondare.',
-          en: '[[vegapunk|Vegapunk]]’s broadcast goes on: the Void Century came to an end with Joy Boy’s defeat, and left behind the ravages of a war that can never be repaired. Then Vegapunk turns to the three ancient weapons that existed in the past, and says that Joy Boy sought to pass them on to future generations. Why would he do that, and did he want the world to sink further? Vegapunk does not say who was good and who was evil: a time will come, he says, when all the answers are clear, and that is exactly when the world could sink.',
+          it: 'Il messaggio di [[vegapunk|Vegapunk]] continua: il Secolo Vuoto finì con la sconfitta di Joy Boy, e il mondo non si è mai ripreso da quella guerra. Le armi ancestrali che fecero sprofondare le terre esistono ancora, e Joy Boy voleva tramandarle alle generazioni future. Per questo Vegapunk non riesce a schierarsi con nessuna delle due parti.',
+          en: '[[vegapunk|Vegapunk]]’s broadcast goes on: the Void Century came to an end with Joy Boy’s defeat, and the world never recovered from that war. He says that the ancient weapons which sank the land still exist, and that Joy Boy meant them for the generations after him. For that reason Vegapunk cannot side with either of those who fought.',
         },
       },
     },
@@ -756,8 +757,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Quando sarà il momento', en: 'When the time is right' },
         body: {
-          it: '[[emet|Emet]] ricorda un giorno lontano, quando Joy Boy gli parla. Ha legato in un nodo il suo Haki più potente e l’ha chiuso dentro il robot: Emet vivrà ancora a lungo dopo di lui, e verrà il giorno in cui lui non potrà più aiutarlo. Quando la sua vita sarà in pericolo, o quella di qualcuno che vuole proteggere, sarà il momento giusto: dovrà sciogliere il nodo, e lui lo aiuterà dal passato, come fa sempre. Emet dice di essere felice: sarà come se lui ci fosse ancora, anche dopo la sua morte. Secoli dopo, su Egghead, Emet scioglie il nodo per salvare [[monkey-d-luffy|Rufy]].',
-          en: '[[emet|Emet]] remembers a day long ago when Joy Boy talks to it. He has tied a knot of his greatest Haki and sealed it inside the robot: Emet will go on living long after he is gone, and one day he will no longer be able to help it. When its life is in danger, or the life of someone it wants to protect, that is the right time: it must untie the knot, and he will reach out from the past to help, as he always does. Emet says it is happy: it will be as if he were still there after his death. Centuries later, on Egghead, Emet unties the knot to save [[monkey-d-luffy|Luffy]].',
+          it: '[[emet|Emet]] ripensa a Joy Boy. Tanto tempo fa, Joy Boy ha conservato il proprio Haki dentro il robot e gli ha detto di usarlo solo al momento giusto. Secoli dopo, su Egghead, Emet libera quell’Haki per salvare [[monkey-d-luffy|Rufy]] e i suoi alleati, e l’ondata rispedisce a Mary Geoise gli Astri di Saggezza, tranne [[jaygarcia-saturn|Saturn]]. Poi il robot si spegne.',
+          en: '[[emet|Emet]] remembers Joy Boy. Long ago, Joy Boy stored his Haki inside the robot and told it to use it only when the time was right. Centuries later, on Egghead, Emet releases that Haki to save [[monkey-d-luffy|Luffy]] and his allies, and the burst drives the Elders, all but [[jaygarcia-saturn|Saturn]], back to Mary Geoise. Then the robot powers down.',
         },
       },
     },
@@ -768,31 +769,30 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Fuori dal mare', en: 'Out of the sea' },
         body: {
-          it: 'Scaraventato in mare da [[topman-warcury|Warcury]], il Gigante di Ferro affonda fino al fondale davanti a Egghead, chiedendosi ancora dove sia finito [[joy-boy|Joy Boy]]. Poi nota un bagliore sopra l’acqua, dove [[monkey-d-luffy|Rufy]] ha ripreso la forma del Gear 5, e chiama Joy Boy. Ricorda una voce di tanto tempo fa: ascolta, Emet, solo quando sarà il momento. In superficie Warcury, nella sua forma di cinghiale, carica la nave dei giganti per schiacciarla. Il robot esce dal mare e lo allontana dalla nave con un pugno.',
-          en: 'Knocked into the sea by [[topman-warcury|Warcury]], the Iron Giant sinks to the seabed off Egghead, still asking where [[joy-boy|Joy Boy]] has gone. Then it notices a glow above the water, where [[monkey-d-luffy|Luffy]] is back in his Gear 5 form, and it calls out for Joy Boy. It remembers a voice from long ago: listen, Emet, only when the time is right. On the surface Warcury, in his boar form, is charging the giants’ ship to crush it. The robot bursts out of the sea and punches him away from the ship.',
+          it: 'Scaraventato in mare da [[topman-warcury|Warcury]], il Gigante di Ferro affonda fino al fondale davanti a Egghead, e continua a cercare [[joy-boy|Joy Boy]]. Sopra l’acqua [[monkey-d-luffy|Rufy]] torna nel Gear 5, e il robot se ne accorge. Intanto Warcury si lancia contro la nave dei giganti per distruggerla. Prima che la raggiunga, Emet esce dal mare e lo colpisce.',
+          en: 'Knocked into the sea by [[topman-warcury|Warcury]], the Iron Giant sinks to the seabed off Egghead, still looking for [[joy-boy|Joy Boy]]. Above the water, [[monkey-d-luffy|Luffy]] goes into Gear 5 again, and the robot notices. Meanwhile Warcury charges at the giants’ ship to destroy it. Before he can reach it, Emet bursts out of the sea and strikes him.',
         },
       },
     },
     {
       episode: 1152,
+      chapter: 1120,
       value: {
-        title: {
-          it: 'Il tuo nemico è il mio nemico',
-          en: 'Your enemy is my enemy',
-        },
+        title: { it: 'Al fianco di Rufy', en: 'At Luffy’s side' },
         body: {
-          it: 'Uscito dal mare, il robot parla a [[monkey-d-luffy|Rufy]]. Lo chiama [[joy-boy|Joy Boy]], dice di essere felice di rivederlo e di poter combattere ancora per lui, e che i nemici di Rufy sono anche i suoi. Rufy lo sente; chi gli sta intorno non sente niente. Il robot prende la mira e prova a sparare, ma l’arma, vecchia di novecento anni, non funziona, e [[shepherd-ju-peter|Ju Peter]] gli stacca un braccio a morsi. Più tardi, arrugginito e malconcio, chiede a Joy Boy se questo sia il momento giusto, e gli dice che lo userà.',
-          en: 'Out of the sea, the robot speaks to [[monkey-d-luffy|Luffy]]. It calls him [[joy-boy|Joy Boy]], says it is happy to see him again and to fight for him again, and that his enemy is its enemy. Luffy can hear it; the people around him hear nothing. The robot takes aim and tries to fire, but the nine-hundred-year-old weapon does not work, and [[shepherd-ju-peter|Ju Peter]] bites off one of its arms. Later, rusted and battered, it asks Joy Boy whether this is the right time, and tells him it will use it.',
+          it: 'Riemerso dal mare, il Gigante di Ferro, Emet, parla a [[monkey-d-luffy|Rufy]] e si schiera con lui contro i Cinque Astri di Saggezza. Il messaggio di [[vegapunk|Vegapunk]] continua a essere trasmesso dall’interno del robot, così gli Astri lo attaccano, e [[shepherd-ju-peter|Ju Peter]] gli stacca un braccio a morsi.',
+          en: 'Back out of the sea, the Iron Giant, Emet, speaks to [[monkey-d-luffy|Luffy]] and takes his side against the Five Elders. [[vegapunk|Vegapunk]]’s broadcast is still going out from inside the robot, so the Elders turn on it, and [[shepherd-ju-peter|Ju Peter]] bites off one of its arms.',
         },
       },
     },
     {
       episode: 1153,
+      chapter: 1122,
       value: {
-        title: { it: 'Il nodo', en: 'The knot' },
+        title: { it: 'L’Haki custodito', en: 'The stored Haki' },
         body: {
-          it: '[[topman-warcury|Warcury]] abbatte il robot e il messaggio di [[vegapunk|Vegapunk]] si interrompe. Il robot si rialza e chiede scusa a [[joy-boy|Joy Boy]]: sa che non può essere vivo, ma [[monkey-d-luffy|Rufy]] gli somiglia moltissimo, e non è riuscito a farlo diventare re. Chiede a Rufy come si chiama; lui glielo dice, e aggiunge che sarà lui a diventare il Re dei Pirati. Emet lo ringrazia per avergli fatto sentire di nuovo quel ritmo e gli promette che non lo lascerà morire. Poi libera un’ondata di Haki così forte che gli Astri di Saggezza che combattono sull’isola, tranne [[jaygarcia-saturn|Saturn]], spariscono. Tanto tempo prima, ricorda, Joy Boy aveva legato in un nodo il suo Haki più potente e glielo aveva chiuso dentro, da sciogliere al momento giusto. Poi Emet si spegne.',
-          en: '[[topman-warcury|Warcury]] knocks the robot down and [[vegapunk|Vegapunk]]’s broadcast goes dead. It gets up again and apologises to [[joy-boy|Joy Boy]]: it knows he cannot be alive, but [[monkey-d-luffy|Luffy]] looks just like him, and it could not make him king. It asks Luffy his name; he gives it, and adds that he is the one who will be King of the Pirates. Emet thanks him for letting it hear that rhythm again and promises it will not let him die. Then it lets out a burst of Haki so strong that the Elders fighting on the island, all but [[jaygarcia-saturn|Saturn]], vanish. Long ago, it remembers, Joy Boy tied a knot of his greatest Haki and sealed it inside it, to be untied when the time was right. Then Emet powers down.',
+          it: '[[topman-warcury|Warcury]] abbatte il robot, e la trasmissione di [[vegapunk|Vegapunk]] si interrompe per sempre. Emet chiede a [[monkey-d-luffy|Rufy]] come si chiama, e per salvarlo libera l’Haki che [[joy-boy|Joy Boy]] aveva conservato dentro il robot tanto tempo prima. L’ondata fa svenire i Marine, e gli Astri di Saggezza che combattono sull’isola, tranne [[jaygarcia-saturn|Saturn]], vengono rispediti a Mary Geoise. Emet ricorda che Joy Boy gli aveva detto di usare quella forza solo al momento giusto. Poi si spegne.',
+          en: '[[topman-warcury|Warcury]] knocks the robot down, and [[vegapunk|Vegapunk]]’s broadcast ends for good. Emet asks [[monkey-d-luffy|Luffy]] his name and, to save him, releases the Haki that [[joy-boy|Joy Boy]] once stored inside it. The burst knocks out the Marines, and the Elders still fighting on the island, all but [[jaygarcia-saturn|Saturn]], are sent back to Mary Geoise. Emet remembers Joy Boy telling it to use that power only when the time was right. Then it powers down.',
         },
       },
     },

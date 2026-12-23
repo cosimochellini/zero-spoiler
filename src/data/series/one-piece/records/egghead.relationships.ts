@@ -1200,16 +1200,16 @@ const links = {
       it: 'Amico che protegge attraverso il tempo',
     },
     summary: {
-      en: 'Joy Boy leaves his strongest Haki tied in a knot inside Emet for a future moment of danger.',
-      it: 'Joy Boy lascia il suo Haki più potente legato in un nodo dentro Emet per un futuro momento di pericolo.',
+      en: 'Joy Boy stored his Haki inside Emet, to be used only when the time was right.',
+      it: 'Joy Boy ha conservato il proprio Haki dentro Emet, da usare solo al momento giusto.',
     },
   },
   'emetJoy': {
     character: 'joy-boy',
     type: { en: 'Friend he remembers', it: 'Amico che ricorda' },
     summary: {
-      en: 'Emet recalls Joy Boy’s voice telling him to wait for the right moment.',
-      it: 'Emet ricorda la voce di Joy Boy che gli dice di aspettare il momento giusto.',
+      en: 'Emet still reaches for Joy Boy, centuries after his time.',
+      it: 'Secoli dopo, Emet cerca ancora Joy Boy.',
     },
   },
   'emetLuffy': {
@@ -1227,8 +1227,8 @@ const links = {
       it: 'Amico di cui libera l’Haki',
     },
     summary: {
-      en: 'Emet unties the knot of Haki Joy Boy left inside him to protect Luffy and the escaping ships.',
-      it: 'Emet scioglie il nodo di Haki lasciato dentro di lui da Joy Boy per proteggere Rufy e le navi in fuga.',
+      en: 'Emet releases the Haki Joy Boy stored inside it to save Luffy and his allies.',
+      it: 'Per salvare Rufy e i suoi alleati, Emet libera l’Haki che Joy Boy gli aveva conservato dentro.',
     },
   },
   'emetWarcury': {
