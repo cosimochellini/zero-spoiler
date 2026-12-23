@@ -207,7 +207,10 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 53,
     order: 344,
-    words: { en: 'Harald stood by', it: 'Harald è rimasto a guardare' },
+    words: {
+      en: 'Harald was there when Ramsay stabbed Roose',
+      it: 'Harald era presente quando Ramsay ha pugnalato Roose',
+    },
   },
   {
     owner: 'harald-karstark',
@@ -633,8 +636,8 @@ const PINS: RelationshipPin[] = [
     at: 272,
     order: 51,
     words: {
-      en: 'once shared needlework lessons',
-      it: 'un tempo condividevano le lezioni di ricamo',
+      en: 'with whom Jeyne and Sansa once shared',
+      it: 'con cui Jeyne e Sansa un tempo condividevano',
     },
   },
   {
@@ -873,6 +876,17 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'robett-glover',
+    person: 'robb-stark',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'Lord Eddard’s heir and the late king',
+      it: 'L’erede di lord Eddard e defunto re',
+    },
+  },
+  {
+    owner: 'robett-glover',
     person: 'davos-seaworth',
     unit: 'chapter',
     at: 301,
@@ -1032,6 +1046,28 @@ const PINS: RelationshipPin[] = [
     words: {
       en: 'joins him at the crofters’ village',
       it: 'lo raggiunge al villaggio di contadini',
+    },
+  },
+  {
+    owner: 'smalljon-umber',
+    person: 'robb-stark',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'The late young king he guarded',
+      it: 'Il defunto giovane re che proteggeva',
+    },
+  },
+  {
+    owner: 'petyr-baelish',
+    person: 'cersei-lannister',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'The king’s mother, whose downfall',
+      it: 'La madre del re, della cui caduta',
     },
   },
 ]
@@ -1494,7 +1530,7 @@ const OPENED: Opened[] = [
 /**
  * Stale words and types found in review round 3 (#2357). Each must be off
  * the owner's card on the person at every count of the stage in that unit,
- * from `from` when a row gives it. A `type` row matches the whole type; a
+ * from `from` and to `to` when a row gives them. A `type` row matches the whole type; a
  * `summary` row any part of the text.
  */
 interface Stale {
@@ -1503,6 +1539,7 @@ interface Stale {
   owner: string
   person: string
   stale: Record<Locale, string>
+  to?: number
   unit: Unit
 }
 
@@ -1656,6 +1693,86 @@ const STALE: Stale[] = [
     unit: 'chapter',
     field: 'type',
     stale: { en: 'Prisoner', it: 'Prigioniero' },
+  },
+  {
+    owner: 'sansa-stark',
+    person: 'petyr-baelish',
+    unit: 'episode',
+    field: 'summary',
+    from: 57,
+    to: 58,
+    stale: { en: 'Vale', it: 'Valle' },
+  },
+  {
+    owner: 'harald-karstark',
+    person: 'ramsay-snow',
+    unit: 'episode',
+    field: 'summary',
+    stale: { en: 'fed Walda', it: 'dava Walda' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'joffrey-baratheon',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Rival king', it: 'Re rivale' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'robb-stark',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Slandered king', it: 'Re calunniato' },
+  },
+  {
+    owner: 'robett-glover',
+    person: 'robb-stark',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'King', it: 'Re' },
+  },
+  {
+    owner: 'robett-glover',
+    person: 'robb-stark',
+    unit: 'episode',
+    field: 'type',
+    stale: { en: 'King', it: 'Re' },
+  },
+  {
+    owner: 'wyman-manderly',
+    person: 'robb-stark',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'King', it: 'Re' },
+  },
+  {
+    owner: 'smalljon-umber',
+    person: 'robb-stark',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'King', it: 'Re' },
+  },
+  {
+    owner: 'jeyne-poole',
+    person: 'arya-stark',
+    unit: 'chapter',
+    field: 'summary',
+    stale: { en: 'with whom they once', it: 'con cui un tempo' },
+  },
+  {
+    owner: 'sansa-stark',
+    person: 'ramsay-snow',
+    unit: 'episode',
+    field: 'type',
+    from: 59,
+    stale: { en: 'Husband', it: 'Marito' },
+  },
+  {
+    owner: 'petyr-baelish',
+    person: 'cersei-lannister',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Queen regent', it: 'Regina reggente' },
   },
 ]
 
@@ -1959,8 +2076,8 @@ describe.each(LOCALES)(
 
     it.each(STALE)(
       'keeps the stale $field off $owner’s card on $person',
-      ({ owner, person, unit, field, from, stale }) => {
-        const counts = countsOf(from ?? FIRST[unit], EDGE[unit])
+      ({ owner, person, unit, field, from, to, stale }) => {
+        const counts = countsOf(from ?? FIRST[unit], to ?? EDGE[unit])
 
         for (const count of counts) {
           const shown = cardAt([owner, person], [unit, count], locale)

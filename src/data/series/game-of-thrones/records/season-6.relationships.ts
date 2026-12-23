@@ -252,8 +252,8 @@ const north = {
     character: 'ramsay-snow',
     type: { en: 'Liege', it: 'Signore' },
     summary: {
-      en: 'Lord Bolton, to whom he has sworn House Karstark. Harald stood by as Ramsay killed Roose and fed Walda and her son to the hounds.',
-      it: 'Lord Bolton, a cui ha giurato fedeltà per Casa Karstark. Harald è rimasto a guardare mentre Ramsay uccideva Roose e dava Walda e suo figlio in pasto ai cani.',
+      en: 'Lord Bolton, to whom he has sworn House Karstark. Harald was there when Ramsay stabbed Roose.',
+      it: 'Lord Bolton, a cui ha giurato fedeltà per Casa Karstark. Harald era presente quando Ramsay ha pugnalato Roose.',
     },
   },
   haSmalljon53: {

@@ -10136,10 +10136,10 @@ const north6 = {
   },
   wmRobb291: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Defunto re' },
     summary: {
-      en: 'The young king whose name the Freys blacken at Wyman’s court.',
-      it: 'Il giovane re di cui i Frey infangano il nome alla corte di Wyman.',
+      en: 'The late young king whose name the Freys blacken at Wyman’s court.',
+      it: 'Il defunto giovane re di cui i Frey infangano il nome alla corte di Wyman.',
     },
   },
   wmDavos301: {
@@ -10233,10 +10233,10 @@ const north6 = {
   },
   dvJoffrey272: {
     character: 'joffrey-baratheon',
-    type: { en: 'Rival king', it: 'Re rivale' },
+    type: { en: 'Late king', it: 'Defunto re' },
     summary: {
-      en: 'The boy king. Davos brought Stannis word of Joffrey’s death.',
-      it: 'Il re ragazzo. Davos ha portato a Stannis la notizia della morte di Joffrey.',
+      en: 'The late boy king. Davos brought Stannis word of Joffrey’s death.',
+      it: 'Il defunto re ragazzo. Davos ha portato a Stannis la notizia della morte di Joffrey.',
     },
   },
   dvStannis281: {
@@ -10281,10 +10281,10 @@ const north6 = {
   },
   dvRobb291: {
     character: 'robb-stark',
-    type: { en: 'Slandered king', it: 'Re calunniato' },
+    type: { en: 'Late king', it: 'Defunto re' },
     summary: {
-      en: 'The young king the Freys slander at court: they say he turned into a wolf at the wedding. Davos doubts them.',
-      it: 'Il giovane re che i Frey calunniano a corte: dicono che si sia trasformato in lupo alle nozze. Davos dubita di loro.',
+      en: 'The late young king the Freys slander at court: they say he turned into a wolf at the wedding. Davos doubts them.',
+      it: 'Il defunto giovane re che i Frey calunniano a corte: dicono che si sia trasformato in lupo alle nozze. Davos dubita di loro.',
     },
   },
   dvWyman301: {

@@ -32779,21 +32779,21 @@ const north6 = {
     character: 'petyr-baelish',
     type: { en: 'Former protector', it: 'Ex protettore' },
     summary: {
-      en: 'Littlefinger, to whom she writes in secret for the knights of the Vale when Jon will not wait for more men.',
-      it: 'Ditocorto, a cui scrive in segreto per avere i cavalieri della Valle quando Jon non vuole aspettare altri uomini.',
+      en: 'Littlefinger, whose help she refused at Mole’s Town.',
+      it: 'Ditocorto, di cui ha rifiutato l’aiuto a Mole’s Town.',
     },
   },
   saJon57: {
     character: 'jon-snow',
     type: { en: 'Half-brother', it: 'Fratellastro' },
     summary: {
-      en: 'Her half-brother, who means to attack Winterfell at once, though few houses have joined them.',
-      it: 'Il suo fratellastro, che vuole attaccare subito Grande Inverno anche se poche casate si sono unite a loro.',
+      en: 'Her half-brother, who means to attack Winterfell at once, though few houses have joined them. Sansa writes a letter in secret.',
+      it: 'Il suo fratellastro, che vuole attaccare subito Grande Inverno anche se poche casate si sono unite a loro. Sansa scrive una lettera in segreto.',
     },
   },
   saRamsay59: {
     character: 'ramsay-snow',
-    type: { en: 'Husband', it: 'Marito' },
+    type: { en: 'Late husband', it: 'Defunto marito' },
     summary: {
       en: 'Her husband, beaten at Winterfell. She visits him bound in his kennels and walks away as his starving hounds fall on him.',
       it: 'Suo marito, sconfitto a Grande Inverno. Lei va a trovarlo legato nei suoi canili e se ne va mentre i suoi cani affamati gli si avventano contro.',
@@ -33151,10 +33151,10 @@ const north6 = {
   },
   rgRobb57: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Defunto re' },
     summary: {
-      en: 'The young king for whom the Glovers fought. It cost them their home and many lives, and the Boltons, not Robb, helped Robett retake Deepwood Motte from the ironborn.',
-      it: 'Il giovane re per cui i Glover hanno combattuto. È costato loro la casa e molte vite, e sono stati i Bolton, non Robb, ad aiutare Robett a riprendere Deepwood Motte agli uomini di ferro.',
+      en: 'The late young king for whom the Glovers fought. It cost them their home and many lives, and the Boltons, not Robb, helped Robett retake Deepwood Motte from the ironborn.',
+      it: 'Il defunto giovane re per cui i Glover hanno combattuto. È costato loro la casa e molte vite, e sono stati i Bolton, non Robb, ad aiutare Robett a riprendere Deepwood Motte agli uomini di ferro.',
     },
   },
   rgJon60: {
@@ -33800,8 +33800,8 @@ const north6 = {
     character: 'arya-stark',
     type: { en: 'Friend’s sister', it: 'Sorella dell’amica' },
     summary: {
-      en: 'Sansa’s younger sister, with whom they once shared needlework lessons at Winterfell.',
-      it: 'La sorella minore di Sansa, con cui un tempo condividevano le lezioni di ricamo a Grande Inverno.',
+      en: 'Sansa’s younger sister, with whom Jeyne and Sansa once shared needlework lessons at Winterfell.',
+      it: 'La sorella minore di Sansa, con cui Jeyne e Sansa un tempo condividevano le lezioni di ricamo a Grande Inverno.',
     },
   },
   jpSansa272: {
@@ -33909,6 +33909,14 @@ const north6 = {
     },
   },
   // Robett, the books.
+  rgRobb272: {
+    character: 'robb-stark',
+    type: { en: 'Late king', it: 'Defunto re' },
+    summary: {
+      en: 'Lord Eddard’s heir and the late king, for whom Robett came to Winterfell. Robb was killed at the Twins.',
+      it: 'L’erede di lord Eddard e defunto re, per cui Robett era venuto a Grande Inverno. Robb è stato ucciso alle Torri Gemelle.',
+    },
+  },
   rgDavos301: {
     character: 'davos-seaworth',
     type: { en: 'Envoy', it: 'Inviato' },
@@ -33939,6 +33947,64 @@ const north6 = {
     summary: {
       en: 'The turncloak, whom the Boltons took at Winterfell and are flaying, as Robett tells Davos.',
       it: 'Il voltagabbana, che i Bolton hanno catturato a Grande Inverno e stanno scuoiando, come Robett racconta a Davos.',
+    },
+  },
+  // The Smalljon, the books.
+  sjRobb272: {
+    character: 'robb-stark',
+    type: { en: 'Late king', it: 'Defunto re' },
+    summary: {
+      en: 'The late young king he guarded. When the crossbows loosed, he threw a table over Robb to shield him, and Robb was killed all the same.',
+      it: 'Il defunto giovane re che proteggeva. Quando le balestre hanno tirato, ha rovesciato un tavolo su Robb per fargli scudo, e Robb è stato ucciso lo stesso.',
+    },
+  },
+  sjGreatjon272: {
+    character: 'greatjon-umber',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who drank with the Freys at the wedding feast and carried the bride to bed.',
+      it: 'Suo padre, che al banchetto ha bevuto con i Frey e ha portato la sposa a letto.',
+    },
+  },
+  // Petyr, the books.
+  pbCersei272: {
+    character: 'cersei-lannister',
+    type: { en: 'King’s mother', it: 'Madre del re' },
+    summary: {
+      en: 'The king’s mother, whose downfall he tells Sansa about at the Gates of the Moon.',
+      it: 'La madre del re, della cui caduta Petyr parla a Sansa alle Porte della Luna.',
+    },
+  },
+  pbSansa272: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The girl he calls his daughter Alayne. At the Gates of the Moon he gives her a marriage contract with Harrold Hardyng, young Lord Robin’s heir, and tells her that when Robin dies the knights of the Vale will win back Winterfell for her.',
+      it: 'La ragazza che chiama sua figlia Alayne. Alle Porte della Luna le dà un contratto di matrimonio con Harrold Hardyng, erede del giovane lord Robin, e le dice che quando Robin morirà i cavalieri della Valle riconquisteranno Grande Inverno per lei.',
+    },
+  },
+  pbRobin272: {
+    character: 'robin-arryn',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Lysa’s young son, the lord of the Eyrie. The boy’s heir, Petyr tells Sansa, is Harrold Hardyng.',
+      it: 'Il figlio piccolo di Lysa, lord del Nido dell’Aquila. L’erede del ragazzo, dice Petyr a Sansa, è Harrold Hardyng.',
+    },
+  },
+  pbAnya272: {
+    character: 'anya-waynwood',
+    type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
+    summary: {
+      en: 'The lady of Ironoaks, who agrees to a marriage contract between Harrold Hardyng and Petyr’s daughter Alayne. House Waynwood is deep in debt, much of it now owed to Petyr.',
+      it: 'La lady di Ironoaks, che accetta un contratto di matrimonio tra Harrold Hardyng e Alayne, la figlia di Petyr. La casata Waynwood è piena di debiti, molti dei quali ora con Petyr.',
+    },
+  },
+  pbYohn272: {
+    character: 'yohn-royce',
+    type: { en: 'Lord Declarant', it: 'Lord dichiarante' },
+    summary: {
+      en: 'The lord of Runestone, who leads the Lords Declarant up to the Eyrie to remove Petyr and foster young Lord Robin at Runestone. Every lord but Yohn gives Petyr a year.',
+      it: 'Il lord di Runestone, che guida i lord dichiaranti al Nido dell’Aquila per deporre Petyr e crescere il giovane lord Robin a Runestone. Tutti i lord tranne Yohn concedono un anno a Petyr.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -39494,6 +39560,14 @@ export const season1Relationships = {
         north6.sjRickon59,
       ],
     },
+    // The books: the stage's opening (272), where Robb is typed as the late
+    // king. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [north6.sjRobb272, north6.sjGreatjon272],
+    },
   ],
   'rickard-karstark': [
     { episode: 17, chapter: 54, source: 'chapter', value: [north.rkRobb] },
@@ -39957,7 +40031,8 @@ export const season1Relationships = {
       source: 'episode',
       value: [north6.rgJon60, north6.rgLyanna60, north6.rgRobb57],
     },
-    // Stage 6 (#1965), the books: Davos IV (301). See the `north6` block.
+    // The books, from the stage's opening (272).
+    { episode: 51, chapter: 272, source: 'chapter', value: [north6.rgRobb272] },
     {
       episode: 60,
       chapter: 301,
@@ -46283,6 +46358,20 @@ export const season1Relationships = {
         north6.pbJon60,
         north6.pbYohn60,
         north6.pbRobin54,
+      ],
+    },
+    // The books: the stage's opening (272), where Cersei is the king's mother,
+    // not the regent. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.pbCersei272,
+        north6.pbSansa272,
+        north6.pbRobin272,
+        north6.pbAnya272,
+        north6.pbYohn272,
       ],
     },
   ],
