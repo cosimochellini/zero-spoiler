@@ -41,6 +41,32 @@ const KL6_337 = `${ADWD_AWOIAF}65`
 const SHOW_UNELLA = `${SHOW}Unella`
 const UNELLA_AWOIAF = `${AWOIAF}Unella`
 
+// Winterfell and the North in the sixth stage (#1974): the North's chapters
+// of A Dance with Dragons, by site chapter, and the character pages read.
+const NORTH6_275 = `${ADWD_AWOIAF}3`
+const NORTH6_279 = `${ADWD_AWOIAF}7`
+const NORTH6_281 = `${ADWD_AWOIAF}9`
+const NORTH6_282 = `${ADWD_AWOIAF}10`
+const NORTH6_284 = `${ADWD_AWOIAF}12`
+const NORTH6_287 = `${ADWD_AWOIAF}15`
+const NORTH6_289 = `${ADWD_AWOIAF}17`
+const NORTH6_291 = `${ADWD_AWOIAF}19`
+const NORTH6_292 = `${ADWD_AWOIAF}20`
+const NORTH6_298 = `${ADWD_AWOIAF}26`
+const NORTH6_301 = `${ADWD_AWOIAF}29`
+const NORTH6_304 = `${ADWD_AWOIAF}32`
+const NORTH6_309 = `${ADWD_AWOIAF}37`
+const NORTH6_313 = `${ADWD_AWOIAF}41`
+const NORTH6_314 = `${ADWD_AWOIAF}42`
+const NORTH6_318 = `${ADWD_AWOIAF}46`
+const NORTH6_323 = `${ADWD_AWOIAF}51`
+const NORTH6_334 = `${ADWD_AWOIAF}62`
+const WALDA_IAF =
+  'https://iceandfire.fandom.com/wiki/Walda_Frey_(daughter_of_Merrett)'
+const WYLLA_AWOIAF = `${AWOIAF}Wylla_Manderly`
+const SHOW_HARALD = `${SHOW}Harald_Karstark`
+const SHOW_YOHN = `${SHOW}Yohn_Royce`
+
 /** The sixth stage's notes, by character; its chronicle children fill it. */
 export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   // King’s Landing (#1972).
@@ -392,6 +418,477 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '60:344': {
       source: ADWD_EPILOGUE,
       note: 'Books: the Epilogue (site 344), cached synopsis, and A Wiki of Ice and Fire’s Robert Strong page (cached), citing it: Kevan announcing Cersei’s trial by battle with Robert Strong as champion, Randyll grimacing and Mace asking who he is, Meryn Trant on eating and drinking and Boros Blount on the privy, Kevan’s unspoken suspicions, Tommen’s legitimacy and Margaery’s place at stake. The Winds of Winter (60) lists the Epilogue and orders it.',
+    },
+  },
+  // Winterfell and the North (#1974).
+  'theon-greyjoy': {
+    '51:episode': {
+      source: EPISODE_51,
+      note: 'Show: the North synopsis (GOT601): the river, the fallen tree, Theon going to lead the dogs away and sending Sansa north to Jon, his claim that she was hurt and left to die, the dogs finding her, the leader’s mockery, Brienne and Podrick’s attack, Theon killing the man who downed Podrick. The episode page lists Theon I (323) for the flight, which orders it, as Theon’s show status of 51 / 323 does.',
+    },
+    '52:323': {
+      source: EPISODE_52,
+      note: 'Show: the North synopsis (GOT602): the guilt, the choice to go home rather than join the Watch, Brienne and Pod as better guardians, the tearful offer to go all the way to Castle Black, the horse, the embrace. The episode page lists A Ghost in Winterfell (318) for Theon’s certainty that Jon would kill him, and Theon I (323) for his parting from Ramsay’s bride; the later one orders it. Theon’s show role “On his way home” stays at 52 / 344 (owner check).',
+    },
+    '53:284': {
+      source: NORTH6_284,
+      note: 'Books: Reek I (site 284), cached synopsis: the Frey boys in the cell, Reek’s terror of them, Kyra and the ruse, the lost fingers and toes, Ramsay with Arnolf Karstark and Hother Umber, Arnolf recognising Stark’s ward, the bath and the virgin bride. Oathbreaker (53) is the first season-6 episode to list Reek I, and every record the story links is open there, so it orders it.',
+    },
+    '53:292': {
+      source: NORTH6_292,
+      note: 'Books: Reek II (site 292), cached synopsis: the peace banner, the starving garrison, Ralf Kenning dying of a poisoned arrow and Theon’s mercy killing, Dagon Codd killed by Adrack Humble, the surrender and the stakes, the promotion to a dog, Roose’s arrival with the Freys and the bride, Theon recognising Jeyne Poole. No season-6 episode at which every record the story links is open lists Reek II, so the step rule 51 + ⌊10 × (292 − 272) ÷ 73⌋ = 53 orders it.',
+    },
+    '55:304': {
+      source: NORTH6_304,
+      note: 'Books: Reek III (site 304), cached synopsis: the severed head Theon cannot catch, Big Walder on the old man who called Ramsay Lord Snow, the feast, Roose’s reproach, the Karstarks’ trap for Stannis, the wedding moved to Winterfell, the ride to Barrow Hall, the first Reek, the rape, Theon presented by his name to Barbrey Dustin, the turncloak who died at Winterfell. No season-6 episode at which every record the story links is open lists Reek III, so the step rule 51 + ⌊10 × (304 − 272) ÷ 73⌋ = 55 orders it.',
+    },
+    '60:309': {
+      source: NORTH6_309,
+      note: 'Books: The Prince of Winterfell (site 309), cached synopsis: Jeyne preparing to wed as Arya, Theon’s reminder, Theon giving her away as Eddard’s ward, his name whispered in the godswood, the feast, Wyman pleased with the meal, Barbrey’s frank mistrust of Manderly, the Boltons and the maesters, Ramsay making Theon cut away her clothes and prepare her for bedding. The Winds of Winter (60) is the first season-6 episode to list The Prince of Winterfell, and every record the story links is open there, so it orders it.',
+    },
+    '56:313': {
+      source: NORTH6_313,
+      note: 'Books: The Turncloak (site 313), cached synopsis: the snowstorm, Theon as handmaid and the bruises, his advice to obey Ramsay, Rowan questioning him about the taking of Winterfell, his flight, the heart tree and the plea for strength, Barbrey asking the way to the crypts, the tears of Arya hurting the Boltons, Brandon Stark preferring her, the missing swords. No season-6 episode at which every record the story links is open lists The Turncloak, so the step rule 51 + ⌊10 × (313 − 272) ÷ 73⌋ = 56 orders it.',
+    },
+    '51:318': {
+      source: NORTH6_318,
+      note: 'Books: A Ghost in Winterfell (site 318), cached synopsis: the storms, the Ryswell man, the Frey squire, Yellow Dick, Holly asking about the crypts, the women wanting out, the Freys blaming Wyman Manderly, the fear in Roose’s eyes, Steelshanks bringing Theon to Roose, Theon seen where the deaths happened and too weak to be suspected, the horns, the washerwomen coming for him. Wyman’s record opens at episode 60, so he is named without a link. The Red Woman (51) is the first season-6 episode to list A Ghost in Winterfell, and every record the story links is open there, so it orders it.',
+    },
+    '51:chapter': {
+      source: NORTH6_323,
+      note: 'Books: Theon I (site 323), cached synopsis: Theon calling the escape madness and begging not to be taken alive, Hosteen announcing Little Walder’s death, the fight with the Manderly men, Abel playing for Roose, the bride fetched and disguised, Holly and Frenya killing the guards, Jeyne’s scream, Holly shot, the leap. The Red Woman (51) is the first season-6 episode to list Theon I, and every record the story links is open there, so it orders it.',
+    },
+    '54:334': {
+      source: NORTH6_334,
+      note: 'Books: The Sacrifice (site 334), cached synopsis: the riders at the crofters’ village, Tycho Nestoris of the Iron Bank, two men of the Night’s Watch and seven ransomed ironmen, the road by Winterfell, Theon and Jeyne brought along, her frostbitten nose, Theon looking decades older, Asha failing to recognise him until he names himself. Book of the Stranger (54) is the first season-6 episode to list The Sacrifice, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'ramsay-snow': {
+    '51:318': {
+      source: EPISODE_51,
+      note: 'Show: the North synopsis (GOT601) and the Game of Thrones Wiki’s Wolkan page: Myranda’s body, the memory of their first meeting, the question of burial or pyre, the hounds; Roose on Stannis’s army, the Lannister threat, the need for Sansa, Ramsay’s best men, the unborn brother as heir. The episode page lists A Ghost in Winterfell (318) for a servant of Ramsay’s found dead, which orders it. Wolkan’s record opens at chapter 344, so he is named without a link.',
+    },
+    '52:344': {
+      source: EPISODE_52,
+      note: 'Show: the North synopsis (GOT602): the council on Sansa and Jon, Ramsay’s plan to storm Castle Black, Roose’s warning, Wolkan’s news of the birth, the firstborn, the stabbing, the false word of poison, Walda and the baby fed to the hounds. Harald Karstark is at the council but not yet named (his gate is 53), so the story leaves him out. No book chapter adapts the scene, so 344 orders it, as Ramsay’s show role of 52 / 344 does.',
+    },
+    '53:episode': {
+      source: EPISODE_53,
+      note: 'Show: the Winterfell synopsis (GOT603): the Smalljon’s arrival, the talk about their fathers, the denial of Roose’s murder, the refusal to bow over Robb’s betrayal, the gift of Osha and Rickon, Shaggydog’s head, the welcome home. The episode page lists Reek I (284) for Ramsay’s meeting with the Karstark and Umber leaders, which orders it.',
+    },
+    '54:341': {
+      source: EPISODE_54,
+      note: 'Show: the Winterfell and Wall synopses (GOT604): Osha’s worth, the seduction, the knife, Theon’s confession, the slashed throat; Ramsay’s letter at Castle Black, Rickon held, the demand for Sansa and the threats. The episode page lists Jon XIII (341) for the letter, which orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the North synopsis (GOT609): the pardon offered for Sansa, the refused duel, Rickon’s game and death, the volleys into the melee, the shield wall, the Vale, the retreat, the giant at the gates, the shield and the beating, the kennels and the hounds. The giant is the books’ Wun Wun, whose record the show does not file, so he stays unnamed. No chapter of A Dance with Dragons adapts the battle, so 344 orders it, as Ramsay’s show death and role of 59 / 344 do.',
+    },
+    '53:chapter': {
+      source: NORTH6_284,
+      note: 'Books: Reek I (site 284), cached synopsis: the Frey boys bringing Reek, Ramsay with Arnolf Karstark and Hother Umber, the taunting, Arnolf recognising Stark’s ward, Reek’s view of a merciful master, the bath, the war and the virgin bride. Oathbreaker (53) is the first season-6 episode to list Reek I, and every record the story links is open there, so it orders it.',
+    },
+    '53:292': {
+      source: NORTH6_292,
+      note: 'Books: Reek II (site 292), cached synopsis: Theon sent under a peace banner, the surrender, the killing and the stakes, the reward, the wine, the promotion to a dog, Roose’s arrival with the Freys and the bride Theon knows as Jeyne Poole. No season-6 episode at which every record the story links is open lists Reek II, so the step rule 51 + ⌊10 × (292 − 272) ÷ 73⌋ = 53 orders it.',
+    },
+    '55:304': {
+      source: NORTH6_304,
+      note: 'Books: Reek III (site 304), cached synopsis: the return from the search for the Frey men, the severed head, Roose’s reproach about the cruel amusements and the northmen’s grudging acceptance, the anger at Ramsay’s talk of the sack of Winterfell, Stannis marching from the Wall, the wedding at Winterfell, Ramsay’s order to Theon to observe and report and keep silent. No season-6 episode at which every record the story links is open lists Reek III, so the step rule 51 + ⌊10 × (304 − 272) ÷ 73⌋ = 55 orders it.',
+    },
+    '60:309': {
+      source: NORTH6_309,
+      note: 'Books: The Prince of Winterfell (site 309), cached synopsis: the hard frost and Stannis’s coming, the wedding in the godswood, Theon giving the bride away, Abel and his six women arriving uninvited, the feast, the chambers in the Great Keep, the knife and the order to prepare her for bedding. The Winds of Winter (60) is the first season-6 episode to list The Prince of Winterfell, and every record the story links is open there, so it orders it.',
+    },
+    '51:323': {
+      source: NORTH6_323,
+      note: 'Books: Theon I (site 323), cached synopsis: Hosteen’s announcement, Big Walder blaming the Manderly men, Wyman’s insult and Hosteen’s attack, the fight, Luton of the Bastard’s Boys among the dead, Ramsay and Roose turning the anger on Stannis, the bride taken from her room, the leap. Wyman’s record opens at episode 60, so he is named without a link. The Red Woman (51) is the first season-6 episode to list Theon I, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'roose-bolton': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the North synopsis (GOT601): Roose’s question about Stannis’s army, the Lannister army marching north, Winterfell and the Dreadfort, Sansa needed to rally the North, Ramsay’s best men, the subtle warning about the unborn brother. No book chapter adapts the scene, so 344 orders it.',
+    },
+    '52:344': {
+      source: EPISODE_52,
+      note: 'Show: the North synopsis (GOT602): Ramsay’s plan, Roose’s warning that the North would turn on them and that Ramsay would be discarded, Wolkan’s news, the promise to treat Ramsay as firstborn, the stabbing before Wolkan. No book chapter adapts it, so 344 orders it, as Roose’s show death of 52 / 344 does.',
+    },
+    '53:292': {
+      source: NORTH6_292,
+      note: 'Books: Reek II (site 292), cached synopsis: Roose as Lord of the Dreadfort and new Warden of the North, his arrival at Moat Cailin after the surrender, Hosteen and Aenys Frey recognised from Robb’s war, a fifth of the northmen home alive, the bride Theon recognises as Jeyne Poole. No season-6 episode at which every record the story links is open lists Reek II, so the step rule 51 + ⌊10 × (292 − 272) ÷ 73⌋ = 53 orders it.',
+    },
+    '55:304': {
+      source: NORTH6_304,
+      note: 'Books: Reek III (site 304), cached synopsis: the reproach, the Karstarks’ trap for Stannis, the wedding at Winterfell to draw the siege, the ride to Barrow Hall, the first Reek, the miller hanged and his wife taken, Domeric, the sons of his new wife whom Ramsay will likely kill, Theon presented to Barbrey Dustin. No season-6 episode at which every record the story links is open lists Reek III, so the step rule 51 + ⌊10 × (304 − 272) ÷ 73⌋ = 55 orders it.',
+    },
+    '56:313': {
+      source: NORTH6_313,
+      note: 'Books: The Turncloak (site 313), cached synopsis: the snowstorm, Roose on the northern gods and Stannis at the mercy of the weather, the cheer, the Freys silent, Abel’s song with its words switched to a northman, Theon’s fear, both Boltons laughing and the hall joining in. No season-6 episode at which every record the story links is open lists The Turncloak, so the step rule 51 + ⌊10 × (313 − 272) ÷ 73⌋ = 56 orders it.',
+    },
+    '51:318': {
+      source: NORTH6_318,
+      note: 'Books: A Ghost in Winterfell (site 318), cached synopsis: the host shut in by the storms, waiting for Stannis, scarce food, the deaths, Hosteen and Aenys blaming Wyman Manderly, the near duel, Roose doing nothing and the fear in his eyes, the stable collapse and the horses brought inside, Yellow Dick’s murder, Theon questioned and cleared by his weakness. Wyman’s record opens at episode 60, so he is named without a link. The Red Woman (51) is the first season-6 episode to list A Ghost in Winterfell, and every record the story links is open there, so it orders it.',
+    },
+    '51:323': {
+      source: NORTH6_323,
+      note: 'Books: Theon I (site 323), cached synopsis: Hosteen’s announcement, Wyman’s insult, the sword and the wound, the fight between the Freys and the White Harbor men, Roose and Ramsay turning the anger on Stannis, Hosteen’s threat, Roose asking Abel for a song, the Freys leaving. Wyman’s record opens at episode 60, so he is named without a link. The Red Woman (51) is the first season-6 episode to list Theon I, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'jeyne-poole': {
+    '53:292': {
+      source: NORTH6_292,
+      note: 'Books: Reek II (site 292), cached synopsis: the bride arriving with Roose and the Freys at Moat Cailin after the surrender, presented as Arya, Theon recognising Jeyne Poole, Sansa’s friend. No season-6 episode at which every record the story links is open lists Reek II, so the step rule 51 + ⌊10 × (292 − 272) ÷ 73⌋ = 53 orders it.',
+    },
+    '60:309': {
+      source: NORTH6_309,
+      note: 'Books: The Prince of Winterfell (site 309), cached synopsis: Jeyne preparing out of fear, Theon’s reminder to think of herself as Arya, Theon giving her away, the godswood, the feast, Ramsay’s chambers, the knife, the order to prepare the frightened girl. The Winds of Winter (60) is the first season-6 episode to list The Prince of Winterfell, and every record the story links is open there, so it orders it.',
+    },
+    '56:313': {
+      source: NORTH6_313,
+      note: 'Books: The Turncloak (site 313), cached synopsis: Jeyne locked in her room with guards, Theon as her handmaid seeing the bruises, his advice that Ramsay hurts only those who anger him, her tears and the name Theon, his correction to Reek, Barbrey asking him to get Ramsay to treat Arya better, the tears that harm the Boltons. No season-6 episode at which every record the story links is open lists The Turncloak, so the step rule 51 + ⌊10 × (313 − 272) ÷ 73⌋ = 56 orders it.',
+    },
+    '51:323': {
+      source: NORTH6_323,
+      note: 'Books: Theon I (site 323), cached synopsis: the fight in the hall, Theon and the women at her room in the Great Keep, her fear of Ramsay’s trap, trained not to escape, Squirrel’s clothes, following Holly, the guards killed by Holly and Frenya, the scream, Holly shot, the leap. The Red Woman (51) is the first season-6 episode to list Theon I, and every record the story links is open there, so it orders it.',
+    },
+    '54:334': {
+      source: NORTH6_334,
+      note: 'Books: The Sacrifice (site 334), cached synopsis: the arrival at the crofters’ village, Tycho Nestoris, two men of the Night’s Watch and seven ironmen, the frostbitten nose, no one naming her, unclear whether they know she is not Arya, Asha failing to recognise Theon. Book of the Stranger (54) is the first season-6 episode to list The Sacrifice, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'walda-frey': {
+    '52:344': {
+      source: EPISODE_52,
+      note: 'Show: the North synopsis (GOT602) and the Game of Thrones Wiki’s Wolkan page: the birth, Wolkan’s news, Roose stabbed for fear of the new heir, Walda and the baby sent for, Wolkan’s plea that she is resting, Ramsay’s glare, the hounds. No book chapter adapts it, so 344 orders it, as Walda’s show death of 52 / 344 does.',
+    },
+    '55:304': {
+      source: WALDA_IAF,
+      note: 'Books: the Ice and Fire Wiki’s Walda Frey (daughter of Merrett) page, citing Reek III: the journey north with Roose, meeting Ramsay and Theon after Moat Cailin, Roose’s fondness for his wife, the sons she may give him, Ramsay killing them, boy lords the bane of a house, Walda’s grief to come; and the cached synopsis of Reek III for the ride to Barrow Hall. No season-6 episode at which every record the story links is open lists Reek III, so the step rule 51 + ⌊10 × (304 − 272) ÷ 73⌋ = 55 orders it.',
+    },
+    '51:323': {
+      source: WALDA_IAF,
+      note: 'Books: the Ice and Fire Wiki’s Walda Frey (daughter of Merrett) page: the signs of pregnancy at Winterfell that Theon notes, the grief for Little Walder, fostered at Winterfell and found murdered; A Wiki of Ice and Fire’s cached Wylla Manderly page for the betrothal his death ends; and the cached synopsis of Theon I for Hosteen’s announcement and the fight. Wyman’s record opens at episode 60, so he is named without a link. Walda’s books role “expecting a child” sits at this pin. The Red Woman (51) is the first season-6 episode to list Theon I, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'big-walder-frey': {
+    '53:284': {
+      source: NORTH6_284,
+      note: 'Books: Reek I (site 284), cached synopsis: the two Freys in the cell, Reek’s terror of the eight-year-olds, the prisoner brought to Ramsay, Arnolf Karstark and Hother Umber, Arnolf recognising Stark’s ward. Oathbreaker (53) is the first season-6 episode to list Reek I, and every record the story links is open there, so it orders it.',
+    },
+    '55:304': {
+      source: NORTH6_304,
+      note: 'Books: Reek III (site 304), cached synopsis: the return from the search for the Freys, the severed head, Theon sent to the horses, Big Walder following, without his cousin’s malice, the old man who called Ramsay Lord Snow. No season-6 episode at which every record the story links is open lists Reek III, so the step rule 51 + ⌊10 × (304 − 272) ÷ 73⌋ = 55 orders it.',
+    },
+    '51:323': {
+      source: NORTH6_323,
+      note: 'Books: Theon I (site 323), cached synopsis: Hosteen’s announcement, Big Walder blaming the Manderly men, the silver owed, the fight between the Freys and the White Harbor men, Roose and Ramsay turning the anger on Stannis. The Red Woman (51) is the first season-6 episode to list Theon I, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'little-walder-frey': {
+    '53:284': {
+      source: NORTH6_284,
+      note: 'Books: Reek I (site 284), cached synopsis: the two Freys in the cell, Reek cowering before the eight-year-olds, the prisoner brought to Ramsay, the taunting before Arnolf Karstark and Hother Umber, Arnolf recognising Stark’s ward. Oathbreaker (53) is the first season-6 episode to list Reek I, and every record the story links is open there, so it orders it.',
+    },
+    '51:323': {
+      source: NORTH6_323,
+      note: 'Books: Theon I (site 323), cached synopsis: Little Walder’s death, Hosteen’s announcement, Big Walder blaming the Manderly men and the silver owed, Wyman’s insult, Hosteen’s attack, the fight stopped by Roose and Ramsay. Wyman’s record opens at episode 60, so he is named without a link, as Little Walder’s books death of 50 / 323 is filed. The Red Woman (51) is the first season-6 episode to list Theon I, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'wyman-manderly': {
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Winterfell synopsis (GOT610): Lyanna’s reminder of the son murdered at the Red Wedding and the refused summons, Wyman’s answer that she speaks harshly but truly, the lost cause, the Red Wedding avenged, the White Wolf, the sword bared and the kneeling. The episode page lists Davos IV (301) for Wyman’s loyalty to the Starks, but the story links Lyanna, whose record opens at 344, so 344 orders it.',
+    },
+    '60:291': {
+      source: NORTH6_291,
+      note: 'Books: Davos III (site 291), cached synopsis: the Merman’s Court, Davos’s plea for Stannis, the Frey envoys with Wendel’s remains, their tale of Robb turned wolf, Davos’s doubt, Ser Jared’s challenge and Wyman preventing it, the granddaughter speaking out, Davos’s head called for and the Wolf’s Den. Wylla’s record opens at chapter 301, so she stays unnamed. Wyman’s books role “pledged to King Tommen” sits at this pin. The Winds of Winter (60) is the first episode listing Davos III at which every record the story links, and the owner, is open, so it orders it.',
+    },
+    '60:301': {
+      source: NORTH6_301,
+      note: 'Books: Davos IV (site 301), cached synopsis: the secret room in the New Castle and the Freys above, the apology, the criminal executed in Davos’s place, Wylis held hostage, Wendel’s death called murder, Wylla’s bravery, Robett on Ramsay, Roose’s darker part in the Red Wedding, the fleet, silver and heavy horse, the one price of Rickon, Wex and the map. Wyman’s books role “secretly working against the Freys and the Boltons” sits at this pin. The Winds of Winter (60) is the first season-6 episode to list Davos IV, and every record the story links is open there, so it orders it.',
+    },
+    '60:318': {
+      source: NORTH6_318,
+      note: 'Books: A Ghost in Winterfell (site 318), cached synopsis: the host shut in Winterfell, the scarce food and the deaths, Hosteen and Aenys blaming Wyman for Rhaegar, Jared and Symond, the near duel, Barbrey Dustin and Roger Ryswell calming them, Roose doing nothing. Wyman’s record opens at episode 60, so the episode rule gives way to his gate. Neither a listing episode nor the step rule (57) reaches the owner’s episode gate, so the gate, 60, orders it.',
+    },
+    '60:323': {
+      source: NORTH6_323,
+      note: 'Books: Theon I (site 323), cached synopsis: Hosteen’s announcement, Big Walder blaming the Manderly men, Wyman’s insult, the cut under his chins and his collapse, his knights, six White Harbor men and two Freys dead, Roose and Ramsay turning the anger on Stannis, Hosteen’s threat. Wyman’s record opens at episode 60, so the episode rule gives way to his gate. Neither a listing episode nor the step rule (57) reaches the owner’s episode gate, so the gate, 60, orders it.',
+    },
+  },
+  'robett-glover': {
+    '57:291': {
+      source: EPISODE_57,
+      note: 'Show: the North synopsis (GOT607): the visit to Deepwood Motte, the frosty reception, Robb’s failure to come when the ironborn took the castle and held Robett’s wife and children, the fealty pledged, the respect for their father, the welcome outstayed. The episode page lists Davos III (291) for someone speaking ill of Robb, which orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Winterfell synopsis (GOT610): Lyanna’s reminder of the oath and the refused aid, Wyman kneeling first, Robett’s regret and plea for forgiveness, nothing to forgive, more fights to come, a thousand years behind House Stark, the sword bared and Jon hailed. The story links Lyanna, whose record opens at 344, so 344 orders it, as Robett’s show role of 60 / 344 does.',
+    },
+    '60:301': {
+      source: NORTH6_301,
+      note: 'Books: Davos IV (site 301), cached synopsis: Robett at the cell, the polite request, the secret hallways, the room in the New Castle and Wyman waiting, Theon captured and flayed, the women hunted with dogs, the evil in Ramsay’s blood sired from rape. Robett’s books role “in secret with Lord Wyman Manderly at White Harbor” sits at this pin. The Winds of Winter (60) is the first season-6 episode to list Davos IV, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'wex-pyke': {
+    '60:301': {
+      source: NORTH6_301,
+      note: 'Books: Davos IV (site 301), cached synopsis: Wyman summoning Theon’s mute squire, Wex hidden in the godswood through the sack, Rodrik Cassel murdered by Ramsay, six survivors and two of Eddard’s sons, four north and two another way, the dagger thrown at the map. The Winds of Winter (60) is the first season-6 episode to list Davos IV, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'wylla-manderly': {
+    '60:301': {
+      source: WYLLA_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s cached Wylla Manderly page, citing Davos III and Davos IV: the betrothal to Little Walder, the Merman’s Court, her agreement with Davos’s call for vengeance for Robb, the refusal to marry, the Manderlys’ promises to the Starks, her mother dragging her out, Wyman calling her brave after the faked execution. Her record opens at chapter 301, so her Davos III scene is told here. The Winds of Winter (60) is the first season-6 episode to list Davos IV, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'davos-seaworth': {
+    '52:281': {
+      source: NORTH6_281,
+      note: 'Books: Davos I (site 281), cached synopsis: Salladhor abandoning Stannis and leaving Davos on Sweetsister, the capture by Godric Borrell’s men, the hidden desertion, the news of Lysa and Tywin, Wyman pledged to Tommen, Eddard’s passage through Sisterton in the Rebellion, Davos let go on the same terms. Wyman’s record opens at episode 60, so he is named without a link. No season-6 episode at which every record the story links is open lists Davos I, so the step rule 51 + ⌊10 × (281 − 272) ÷ 73⌋ = 52 orders it.',
+    },
+    '53:287': {
+      source: NORTH6_287,
+      note: 'Books: Davos II (site 287), cached synopsis: the newly fortified city, the Lionstar with Tommen’s standard, the Lazy Eel, Wendel’s bones and the marriage proposals, Wylis captive, the Braavosi oarsman and Daenerys, the New Castle and the King’s Hand’s seals. Wyman’s record opens at episode 60, so he is named without a link. No season-6 episode at which every record the story links is open lists Davos II, so the step rule 51 + ⌊10 × (287 − 272) ÷ 73⌋ = 53 orders it.',
+    },
+    '57:291': {
+      source: NORTH6_291,
+      note: 'Books: Davos III (site 291), cached synopsis: the eighteen days in the airy chamber, the Merman’s Court, the plea for Stannis, the Frey envoys with Wendel’s remains, Robb turned wolf, Davos’s skepticism, Ser Jared’s challenge, the granddaughter speaking for Stannis, the head called for, the Wolf’s Den. The Broken Man (57) lists Davos III, and Wyman, whose record opens at episode 60, is named without a link, as Davos’s books imprisonment of 57 / 291 is filed. Wylla’s record opens at chapter 301, so she stays unnamed. The Broken Man (57) is the first season-6 episode to list Davos III, and every record the story links is open there, so it orders it.',
+    },
+    '60:301': {
+      source: NORTH6_301,
+      note: 'Books: Davos IV (site 301), cached synopsis: the letters to his sons, Robett leading him through the secret hallways, Wyman and the beheaded double, Wylis held hostage, Wendel’s death called murder, the lands east of the White Knife, a smuggler not a king, Rickon, Wex’s dagger on the map. Davos’s books status back to alive sits at this pin. The Winds of Winter (60) is the first season-6 episode to list Davos IV, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'barbrey-dustin': {
+    '55:304': {
+      source: NORTH6_304,
+      note: 'Books: Reek III (site 304), cached synopsis: Barbrey as Lady of Barrowton, her fondness for Domeric, Ramsay blamed for his death, the support Ramsay would cast aside, the one exception among the northmen, Theon presented at Barrow Hall as the true Lord of the Iron Islands, his fits, the question of madness and Roose’s answer. No season-6 episode at which every record the story links is open lists Reek III, so the step rule 51 + ⌊10 × (304 − 272) ÷ 73⌋ = 55 orders it.',
+    },
+    '60:309': {
+      source: NORTH6_309,
+      note: 'Books: The Prince of Winterfell (site 309), cached synopsis: the wedding, Theon giving the bride away, the feast with many northern guests, Barbrey’s frank talk with Theon and her mistrust of Manderly, the Boltons and the maesters of the Citadel. The Winds of Winter (60) is the first season-6 episode to list The Prince of Winterfell, and every record the story links is open there, so it orders it.',
+    },
+    '56:313': {
+      source: NORTH6_313,
+      note: 'Books: The Turncloak (site 313), cached synopsis: the way to the crypts, the plea for Arya, the northmen’s love of the Starks and the tears that harm the Boltons, Brandon preferring her to Catelyn, Lord Dustin’s death blamed on Ned, his burial in Dorne while Ned’s sister was brought home, Ned’s bones for her dogs, nothing repeated to the Boltons. No season-6 episode at which every record the story links is open lists The Turncloak, so the step rule 51 + ⌊10 × (313 − 272) ÷ 73⌋ = 56 orders it.',
+    },
+    '57:318': {
+      source: NORTH6_318,
+      note: 'Books: A Ghost in Winterfell (site 318), cached synopsis: Hosteen and Aenys blaming Wyman for their three kin, the near duel calmed by Barbrey and Roger Ryswell, Theon questioned by Roose and cleared by his weakness as Barbrey and Roger remark. Barbrey’s record opens at episode 55, after the listing episodes (51, 52), so the step rule 51 + ⌊10 × (318 − 272) ÷ 73⌋ = 57 orders it. Wyman’s record opens at episode 60, so he is named without a link. No season-6 episode at which every record the story links is open lists A Ghost in Winterfell, so the step rule 51 + ⌊10 × (318 − 272) ÷ 73⌋ = 57 orders it.',
+    },
+  },
+  'arnolf-karstark': {
+    '53:284': {
+      source: NORTH6_284,
+      note: 'Books: Reek I (site 284), cached synopsis: Arnolf with Ramsay and Hother Umber at the Dreadfort, the prisoner brought by the Frey boys, the taunting, Arnolf recognising Stark’s ward, the war Ramsay rides to. Oathbreaker (53) is the first season-6 episode to list Reek I, and every record the story links is open there, so it orders it.',
+    },
+    '55:304': {
+      source: NORTH6_304,
+      note: 'Books: Reek III (site 304), cached synopsis: Stannis marching from the Wall, not towards the Dreadfort trap the Karstarks baited, the double-cross, the wedding moved to Winterfell to draw the clansmen, Arnolf to turn on Stannis at the siege. Arnolf’s books role at this pin. No season-6 episode at which every record the story links is open lists Reek III, so the step rule 51 + ⌊10 × (304 − 272) ÷ 73⌋ = 55 orders it.',
+    },
+    '54:334': {
+      source: NORTH6_334,
+      note: 'Books: The Sacrifice (site 334), cached synopsis: Arnolf’s men joining eight days past, the castellan of Karhold returning with Stannis and Richard Horpe, the four days on the tower roof by the fire, the rumour that Arnolf may hold Winterfell, the sacrifice of the four cannibals authorised and watched. Arnolf’s books role at this pin. Book of the Stranger (54) is the first season-6 episode to list The Sacrifice, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'asha-greyjoy': {
+    '52:298': {
+      source: NORTH6_298,
+      note: 'Books: The Wayward Bride (site 298), cached synopsis: the news of Moat Cailin, Ramsay’s letter in ironborn blood with Theon’s skin, Stannis’s earlier request for homage, the marriage Euron arranged, the Flint men on the wall and the three thousand coming, the flight towards the ships, the northmen in shrubs and branches, the loss of Qarl and the axe. Euron’s record opens at episode 55, so he is named without a link. Home (52) is the first season-6 episode to list The Wayward Bride, and every record the story links is open there, so it orders it.',
+    },
+    '57:314': {
+      source: NORTH6_314,
+      note: 'Books: The King’s Prize (site 314), cached synopsis: the knee bent at Deepwood Motte, the ironborn spared and imprisoned there, the chains at the back of the baggage train, the march on Winterfell, Robert’s name angering Stannis, the snowstorms, thirty days and Winterfell not reached, the crofters’ village, the starvation, Stannis gaunt. Asha’s books capture and role sit at this pin. The Broken Man (57) is the first season-6 episode to list The King’s Prize, and every record the story links is open there, so it orders it.',
+    },
+    '54:334': {
+      source: NORTH6_334,
+      note: 'Books: The Sacrifice (site 334), cached synopsis: the camp between the lakes, the nineteen days of snow, the four Peasebury men eating a dead man, the queen’s men’s sacrifice authorised by Stannis, Arnolf’s men in the camp, the riders from Winterfell, the aged man Asha fails to recognise until Theon reveals himself. Book of the Stranger (54) is the first season-6 episode to list The Sacrifice, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'stannis-baratheon': {
+    '51:275': {
+      source: NORTH6_275,
+      note: 'Books: Jon I (site 275), cached synopsis: the King’s Tower, the rejections from the northern lords and the latest from Bear Island, only the Karstarks declared, the gold for Salladhor Saan, White Harbor suggested and its lord dismissed, Mance to burn as a deserter, Gilly sent south, the castles refused and the Watch’s officers offered, the grumbling. The writer of the Bear Island letter is a show-only record, so she stays unnamed. No season-6 episode at which every record the story links is open lists Jon I, so the step rule 51 + ⌊10 × (275 − 272) ÷ 73⌋ = 51 orders it.',
+    },
+    '51:279': {
+      source: NORTH6_279,
+      note: 'Books: Jon II (site 279), cached synopsis: Greyguard given to Slynt, the curse and the refusal, the second refusal and the mockery before Jon’s men and Stannis’s, Slynt dragged out and beheaded by Jon with Longclaw, Stannis watching from the King’s Tower steps and nodding. No season-6 episode at which every record the story links is open lists Jon II, so the step rule 51 + ⌊10 × (279 − 272) ÷ 73⌋ = 51 orders it.',
+    },
+    '52:282': {
+      source: NORTH6_282,
+      note: 'Books: Jon III (site 282), cached synopsis: Jon’s pleas, Mance burned in the weirwood cage, Melisandre proclaiming Stannis the true king and Azor Ahai reborn, Lightbringer’s blinding light, food, land and justice promised, the gates opened, the wildlings kneeling, the light without heat. No season-6 episode at which every record the story links is open lists Jon III, so the step rule 51 + ⌊10 × (282 − 272) ÷ 73⌋ = 52 orders it.',
+    },
+    '53:289': {
+      source: NORTH6_289,
+      note: 'Books: Jon IV (site 289), cached synopsis: the Lord of Bones handed to Jon, the plan to attack the Dreadfort urged by Arnolf, Jon’s three reasons, Winterfell offered again and refused, Arnolf to have it, the Karstarks who abandoned Robb, the mountain clans and Deepwood Motte, Stannis’s agreement. No season-6 episode at which every record the story links is open lists Jon IV, so the step rule 51 + ⌊10 × (289 − 272) ÷ 73⌋ = 53 orders it.',
+    },
+    '57:314': {
+      source: NORTH6_314,
+      note: 'Books: The King’s Prize (site 314), cached synopsis: Deepwood Motte, the ironborn spared and imprisoned, Asha in chains as a sign of strength, Robert’s name angering him, the snow slowing the southern men, the queen’s men’s talk of sacrifice, the refusal to listen or to camp, thirty days, the crofters’ village, the starvation, Stannis gaunt. The Broken Man (57) is the first season-6 episode to list The King’s Prize, and every record the story links is open there, so it orders it.',
+    },
+    '54:334': {
+      source: NORTH6_334,
+      note: 'Books: The Sacrifice (site 334), cached synopsis: the nineteen days stranded three days from Winterfell, the dying horses, the four cannibals, the four days on the tower roof since Bryen Farring died of cold, the return with Arnolf, the sacrifice authorised and watched, Tycho’s riders bringing Theon and Jeyne. Book of the Stranger (54) is the first season-6 episode to list The Sacrifice, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'sansa-stark': {
+    '51:323': {
+      source: EPISODE_51,
+      note: 'Show: the North synopsis (GOT601): the flight through the woods, the river crossing, Theon keeping her warm and trying to lead the dogs away, the Bolton men finding them, Brienne and Podrick’s arrival, the kills by Brienne, Podrick and Theon, Sansa accepting Brienne’s service. The episode page lists Theon I (323) for the flight from Winterfell with Ramsay’s men in pursuit until help comes, which orders it.',
+    },
+    '52:323': {
+      source: EPISODE_52,
+      note: 'Show: the North synopsis (GOT602): Brienne’s account of Arya, Sansa’s reluctance about Ramsay and her admission about Brienne’s help, Theon’s guilt and his choice to go home, Brienne and Pod to look after her, Castle Black, the horse and the embrace. The episode page lists A Ghost in Winterfell (318) for Theon’s certainty that Jon would kill him, and Theon I (323) for his parting from Ramsay’s bride; the later one orders the parting.',
+    },
+    '54:341': {
+      source: EPISODE_54,
+      note: 'Show: the Wall synopsis (GOT604): the arrival with Brienne and Podrick, the reunion, the talk of childhood, the proposal to retake Winterfell and Jon done with fighting, Ramsay’s letter and its threats, Sansa’s insistence on Ned’s son, Jon’s decision. The episode page lists Jon XIII (341) for the letter, which orders it.',
+    },
+    '55:307': {
+      source: EPISODE_55,
+      note: 'Show: the Wall synopsis (GOT605): the Baelish message, the meeting in Mole’s Town with Brienne, the confrontation, the refusal, the Vale at Moat Cailin, Brynden at Riverrun; the war council, the Karstarks and Umbers, the North remembers, the raven she claims, Brienne and Podrick sent, the new cloak. The episode page lists Jon VII (307) for the northern houses of the council, which orders it.',
+    },
+    '57:344': {
+      source: EPISODE_57,
+      note: 'Show: the North synopsis (GOT607): the wildling elders won with Tormund’s help, Bear Island, Lyanna’s scorn for a bastard and a twice-married girl, Davos’s plea and the sixty-two men, Robett Glover’s frosty reception at Deepwood Motte over Robb, the few houses won, Jon set on attacking, Sansa’s letter. Lyanna’s record opens at 344, so 344 orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the North synopsis (GOT609): the parley and the refusal, the reproach about attacking early, the warning, no one can keep anyone safe, the arrival with Littlefinger and the Vale, the kennels, Ramsay’s name forgotten, the starving hounds. The episode page lists Theon I (323) for Sansa’s warning about Ramsay, but no chapter for the parley, the battle or the kennels, so 344 orders it, as Sansa’s show role of 59 / 344 does.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Winterfell synopsis (GOT610): the master bedroom offered, the Lady of Winterfell, the apology about the Vale, no trust in Littlefinger, trust each other, the white raven; the godswood and the Iron Throne, the trueborn daughter or the bastard, Sansa walking on. The story leaves out the great hall, which the episode page gives to Davos III and Davos IV; no chapter of A Dance with Dragons is listed for its scenes, so 344 orders it.',
+    },
+  },
+  'brienne-of-tarth': {
+    '51:323': {
+      source: EPISODE_51,
+      note: 'Show: the North synopsis (GOT601): Brienne and Podrick’s arrival as the Bolton men take Sansa and Theon, Brienne killing most of them, Podrick’s kill with the techniques she taught him, Theon killing the man who downed Podrick, Sansa accepting Brienne’s service. The episode page lists Theon I (323) for the flight, which orders it.',
+    },
+    '52:323': {
+      source: EPISODE_52,
+      note: 'Show: the North synopsis (GOT602): Brienne’s account of Arya, Sansa’s reluctance and admission, Theon’s departure, Brienne and Pod as her guardians, the horse and the embrace. The episode page lists Theon I (323) for Theon’s parting from Ramsay’s bride, which orders it.',
+    },
+    '54:344': {
+      source: EPISODE_54,
+      note: 'Show: the Wall synopsis (GOT604): the ride into Castle Black, the reunion, the interrupted talk, the recognition of Stannis’s former entourage, the grudge for Renly, the execution of Stannis over the blood magic. No book chapter adapts the scene, so 344 orders it.',
+    },
+    '55:307': {
+      source: EPISODE_55,
+      note: 'Show: the Wall synopsis (GOT605): Mole’s Town with Sansa and the threat, the war council and who attends, Brynden at Riverrun, Brienne and Podrick sent for his help. The episode page lists Jon VII (307) for the council, which orders it. Brienne’s show role “sent to Riverrun” stays at 55 / 344 (owner check).',
+    },
+  },
+  'podrick-payne': {
+    '51:323': {
+      source: EPISODE_51,
+      note: 'Show: the North synopsis (GOT601): Podrick using the techniques Brienne taught him, his kill, holding his own before being knocked down, Theon killing his attacker, Sansa accepting Brienne’s service. The episode page lists Theon I (323) for the flight, which orders it.',
+    },
+    '55:307': {
+      source: EPISODE_55,
+      note: 'Show: the Wall synopsis (GOT605): the war council and who attends, the Karstarks and Umbers for Ramsay, the minor houses, Brynden at Riverrun, Brienne and Podrick tasked. The episode page lists Jon VII (307) for the council, which orders it.',
+    },
+  },
+  'wolkan': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the North synopsis (GOT601) and the Game of Thrones Wiki’s Wolkan page: Ramsay’s memory of Myranda, who did not fear him as the maester did, the question of burial or pyre, the hounds. The scene is the one the episode page gives to A Ghost in Winterfell (318), but Wolkan’s record opens at 344, so 344 orders it.',
+    },
+    '52:344': {
+      source: EPISODE_52,
+      note: 'Show: the North synopsis (GOT602) and the Game of Thrones Wiki’s Wolkan page: the news of the birth, the murder witnessed, the false word of poison sent to the northern houses, Walda said to be resting as a plea, the glare. No book chapter adapts it, so 344 orders it.',
+    },
+  },
+  'smalljon-umber': {
+    '53:284': {
+      source: EPISODE_53,
+      note: 'Show: the Winterfell synopsis (GOT603): the Umbers’ journey to Winterfell, the talk about fathers and the Greatjon’s death, the disbelief about Roose, the refusal to bow, the gift and the direwolf’s head. The episode page lists Reek I (284) for the meeting, which orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the North synopsis (GOT609): Shaggydog’s head thrown at the parley, the attack across the mound of corpses, the distraction at the Vale’s arrival, Tormund’s bite and dagger. No chapter of A Dance with Dragons adapts it, so 344 orders it, as the Smalljon’s show role of 59 / 344 does.',
+    },
+  },
+  'rickon-stark': {
+    '53:284': {
+      source: EPISODE_53,
+      note: 'Show: the Winterfell synopsis (GOT603): the two hooded figures, their unease, the proof asked, Shaggydog’s head, Rickon’s dismay, the welcome home. The episode page lists Reek I (284) for the meeting, which orders it; Rickon’s show status (captured, 53 / 344) stays where #1949 filed it (owner check).',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the North synopsis (GOT609): Rickon brought out, the knife, the bonds cut, the game and its rule, the arrows, Jon’s ride, the arrow in the back, the burial beside Ned. No chapter of A Dance with Dragons adapts it, so 344 orders it, as Rickon’s show death does.',
+    },
+  },
+  'osha': {
+    '53:284': {
+      source: EPISODE_53,
+      note: 'Show: the Winterfell synopsis (GOT603): Osha as the first hooded figure, the gift to Ramsay, the unease, Shaggydog’s head as proof. The episode page lists Reek I (284) for the meeting, which orders it; Osha’s show status and role (53 / 344) stay where #1949 filed them (owner check).',
+    },
+    '54:344': {
+      source: EPISODE_54,
+      note: 'Show: the Winterfell synopsis (GOT604): Osha brought before Ramsay, Rickon’s worth and hers, the denunciation of the Starks, the seduction and the apple knife, Theon’s confession of her ruse, the slashed throat, the apple. The episode page lists only Bran VI of A Clash of Kings for the false offer of service, and no chapter of A Dance with Dragons, so 344 orders it, as Osha’s show death does.',
+    },
+  },
+  'shaggydog': {
+    '53:284': {
+      source: EPISODE_53,
+      note: 'Show: the Winterfell synopsis (GOT603): the gift, the proof asked, the severed head, Rickon’s dismay. The episode page lists Reek I (284) for the meeting, which orders it; Shaggydog’s show death (53 / 344) stays where it was filed.',
+    },
+  },
+  'harald-karstark': {
+    '53:344': {
+      source: SHOW_HARALD,
+      note: 'Show: the Game of Thrones Wiki’s Harald Karstark page (GOT603): the meeting with the Smalljon, the Umbers’ loyalty to the Starks, the Karstarks’ shared blood, the doubt about the wildlings, the quip about young boys. Harald’s record opens at 344, so 344 orders it.',
+    },
+    '59:344': {
+      source: SHOW_HARALD,
+      note: 'Show: the Game of Thrones Wiki’s Harald Karstark page (GOT609) and the North synopsis: the parley and the return, the charge against Jon, the Stark cavalry head on, Ramsay’s archers firing on their own men, Harald killed. His record opens at 344, so 344 orders it, as his show death and role of 59 / 344 do.',
+    },
+  },
+  'petyr-baelish': {
+    '54:344': {
+      source: EPISODE_54,
+      note: 'Show: the Runestone synopsis (GOT604): the falcon, Royce’s reminder of the Fingers and of Sansa’s marriage, the Bolton ambush claimed, the accusation, Robin’s judgment and the Moon Door, the pardon on Petyr’s advice, the Vale’s muster. The episode page lists only Alayne II of A Feast for Crows for Petyr’s designs on Winterfell, and no chapter of A Dance with Dragons, so 344 orders it.',
+    },
+    '55:344': {
+      source: EPISODE_55,
+      note: 'Show: the Wall synopsis (GOT605): the message with the Baelish sigil, Mole’s Town, Sansa’s fury, the Vale at Moat Cailin, the wedding night, the silent horror and apology, the threat of Brienne, the dismissal, Brynden at Riverrun, the half-brother. The episode page lists only Sansa I of A Feast for Crows for the news of Riverrun, and no chapter of A Dance with Dragons, so 344 orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the North synopsis (GOT609): the horn, the arrival with Sansa and the Vale under the Arryn banners, the Bolton soldiers cut down from behind, the encirclement broken, the Smalljon distracted and killed, Ramsay’s retreat. No chapter of A Dance with Dragons adapts it, so 344 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Winterfell synopsis (GOT610): the godswood, the Iron Throne with Sansa at his side, the kiss stopped, House Stark declared for, the other houses before, the trueborn daughter or the motherless bastard, Sansa walking on without looking at him. No chapter of A Dance with Dragons is listed for the godswood, so 344 orders it.',
+    },
+  },
+  'robin-arryn': {
+    '54:344': {
+      source: EPISODE_54,
+      note: 'Show: the Runestone synopsis (GOT604): the archery with Royce, as poor as at swords, the falcon, the accusation, Robin’s judgment, the Moon Door, the knights mustering themselves, Royce’s oath and pardon, the Vale’s march north. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+  },
+  'yohn-royce': {
+    '54:344': {
+      source: SHOW_YOHN,
+      note: 'Show: the Runestone synopsis (GOT604) and the Game of Thrones Wiki’s Yohn Royce page: the archery, the outrage over Sansa’s marriage, the claimed ambush and the route only Royce knew, the Moon Door, the realisation, the oath, the command of the Vale’s armies. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '60:344': {
+      source: SHOW_YOHN,
+      note: 'Show: the Winterfell synopsis (GOT610) and the Game of Thrones Wiki’s Yohn Royce page: Royce against the wildling invaders, Tormund’s answer that they were invited, not by Royce, the pledges of Lyanna, Wyman and Robett, the lords of the Vale hailing Jon. The story links Lyanna, whose record opens at 344, so 344 orders it.',
+    },
+  },
+  'lyanna-mormont': {
+    '57:344': {
+      source: EPISODE_57,
+      note: 'Show: the North synopsis (GOT607) and the Game of Thrones Wiki’s Lyanna Mormont page: the small talk about Maege and Jeor, House Stark dead, her men for Bear Island, the bastard and the twice-married girl, Davos’s background and the war of the living and the dead, the sixty-two men worth ten each. Her record opens at 344, so 344 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Winterfell synopsis (GOT610) and the Game of Thrones Wiki’s Lyanna Mormont page: the bickering, Lyanna calling out the Manderlys, the Glovers and the Cerwyns, no king but the King in the North whose name is Stark, Ned’s blood, the first to proclaim Jon, her cheer. Her record opens at 344, so 344 orders it.',
     },
   },
 }
