@@ -152,7 +152,7 @@ const THE_PRINCE_SAYS_NO: Timeline<Story> = [
   {
     episode: 1090,
     value: {
-      title: { it: 'Il Principe dice di no', en: 'The Prince says no' },
+      title: { it: 'Grus dice di no', en: 'Grus says no' },
       body: {
         it: 'Alla base G-14 della Marina, [[helmeppo|Hermeppo]] e Hibari supplicano Grus di aiutarli a salvare [[koby|Kobi]]. Lui rifiuta, perché l’isola dei pirati è il territorio di [[marshall-d-teach|Barbanera]]. Quando Hermeppo propone di prendere dei serafini a Egghead, che è lì vicino, Grus boccia anche questa idea. Non si riesce a contattare nemmeno Drake, e per ora nessuno è in condizione di muoversi.',
         en: 'At the G-14 naval branch, [[helmeppo|Helmeppo]] and Hibari beg Grus to help them rescue [[koby|Koby]]. He refuses, since the Pirate Island is [[marshall-d-teach|Blackbeard]]’s home ground. When Helmeppo suggests getting some Seraphim from Egghead, which is close by, Grus turns that down as well. Drake cannot be reached either, and for now nobody is in a position to act.',
@@ -273,7 +273,7 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il disgelo', en: 'Thawed out' },
         body: {
-          it: 'Sulla nave di [[monkey-d-garp|Garp]], tornata al largo, Hibari è stata scongelata e [[tashigi|Tashigi]] veglia su di lei. Hibari chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio. [[kujaku|Kujaku]] la rassicura, dicendole che Kobi e gli altri torneranno e che è un sollievo vedere Hibari stare bene.',
+          it: 'Sulla nave di [[monkey-d-garp|Garp]], tornata al largo, Hibari è stata scongelata e [[tashigi|Tashigi]] veglia su di lei. Hibari chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio. [[kujaku|Kujaku]] la rassicura, dicendole che Kobi e gli altri torneranno, ed è sollevata nel vedere che sta bene.',
           en: 'Aboard [[monkey-d-garp|Garp]]’s ship, now back at sea, Hibari has been thawed out and [[tashigi|Tashigi]] is watching over her. Hibari asks about [[koby|Koby]] and apologises for being a nuisance. [[kujaku|Kujaku]] reassures her that Koby and the others will come back, and is relieved that Hibari is all right.',
         },
       },
@@ -343,8 +343,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un gigante per capo', en: 'A giant for a boss' },
         body: {
-          it: 'I giganti sono intervenuti a difendere [[jewelry-bonney|Bonney]], e i viceammiragli le danno la caccia. [[bluegrass|Bluegrass]], che comanda le bestie marine meccaniche, dice a Doll di salire su una di loro per attaccare dal mare, e le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa aveva per superiore proprio un gigante: [[jaguar-d-saul|Sauro]].',
-          en: 'Giants have stepped in to protect [[jewelry-bonney|Bonney]], and the vice admirals go after her. [[bluegrass|Bluegrass]], who is controlling the Sea Beast Weapons, tells Doll to climb onto one so they can attack from the sea, and asks whether she has ever fought a giant. Doll answers that more than twenty years ago she had a giant for a commanding officer: [[jaguar-d-saul|Saul]].',
+          it: 'I viceammiragli danno la caccia a [[jewelry-bonney|Bonney]], ma i giganti intervengono a difenderla. [[bluegrass|Bluegrass]], che comanda le bestie marine meccaniche, dice a Doll di salire su una di loro per attaccare dal mare, e le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa aveva per superiore proprio un gigante: [[jaguar-d-saul|Sauro]].',
+          en: 'The vice admirals go after [[jewelry-bonney|Bonney]], but giants step in to protect her. [[bluegrass|Bluegrass]], who is controlling the Sea Beast Weapons, tells Doll to climb onto one so they can attack from the sea, and asks whether she has ever fought a giant. Doll answers that more than twenty years ago she had a giant for a commanding officer: [[jaguar-d-saul|Saul]].',
         },
       },
     },
@@ -388,8 +388,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'In attesa degli altri', en: 'Waiting for the others' },
         body: {
-          it: 'Dalla nave di [[monkey-d-garp|Garp]], tornata al largo, Kujaku lo chiama per sapere come va. I civili che erano prigionieri e i marine feriti sono partiti tutti, gli riferisce, quindi lui può andarsene quando vuole. [[hibari|Hibari]], scongelata, chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio, e Kujaku la rassicura: Kobi e gli altri torneranno.',
-          en: 'From [[monkey-d-garp|Garp]]’s ship, now back at sea, Kujaku calls him for news. The captured civilians and the injured Marines have all set out, she reports, so he can leave whenever he likes. [[hibari|Hibari]], thawed out, asks about [[koby|Koby]] and apologises for being a nuisance, and Kujaku reassures her that Koby and the others will come back.',
+          it: 'Dalla nave di [[monkey-d-garp|Garp]], tornata al largo, Kujaku lo chiama per sapere come va. I civili che erano prigionieri e i marine feriti sono partiti tutti, gli riferisce, quindi possono andarsene quando vogliono. [[hibari|Hibari]], scongelata, chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio, e Kujaku la rassicura: Kobi e gli altri torneranno.',
+          en: 'From [[monkey-d-garp|Garp]]’s ship, now back at sea, Kujaku calls him for news. The captured civilians and the injured Marines have all set out, she reports, so they can leave whenever they like. [[hibari|Hibari]], thawed out, asks about [[koby|Koby]] and apologises for being a nuisance, and Kujaku reassures her that Koby and the others will come back.',
         },
       },
     },
@@ -452,7 +452,7 @@ export const eggheadChronicles = {
           en: 'The Pacifista she rides',
         },
         body: {
-          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]] nascosta, e Bluegrass le dà addosso in groppa a un Pacifista. Le macchine hanno appena cominciato ad attaccare la Marina, ma questa obbedisce ancora a lei: con il suo Frutto del Diavolo la comanda lei. Bluegrass ordina al Pacifista di sparare sulla ragazza. [[sanji|Sanji]] toglie Bonney dalla linea di tiro e la riporta al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
+          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]] nascosta, e Bluegrass le dà addosso in groppa a un Pacifista. Le macchine hanno appena cominciato ad attaccare la Marina, ma questa obbedisce ancora a lei, che la comanda con il suo Frutto del Diavolo. Bluegrass ordina al Pacifista di sparare sulla ragazza. [[sanji|Sanji]] toglie Bonney dalla linea di tiro e la riporta al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
           en: 'In the Fabiriophase, a vice admiral finds [[jewelry-bonney|Bonney]] hiding, and Bluegrass goes after her from the back of a Pacifista. The machines have just begun attacking the Marines, but this one still obeys her: she controls it with her Devil Fruit. She sets it to fire on the girl. [[sanji|Sanji]] pulls Bonney out of the way and takes her back to the tank where [[vegapunk|Vegapunk]] is waiting.',
         },
       },
@@ -474,8 +474,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un buco nello scafo', en: 'A hole in the hull' },
         body: {
-          it: 'La nave dei giganti cerca di lasciare Egghead, travolgendo le navi della Marina che le sbarrano la strada. Bluegrass la affronta in groppa alla sua bestia marina meccanica e le apre un buco nello scafo. Poi [[monkey-d-luffy|Rufy]], [[dorry|Dori]] e [[brogy|Brogi]] raggiungono la nave, e [[jewelry-bonney|Bonney]] trasforma Bluegrass e [[doll|Doll]] in due bambine.',
-          en: 'The giants’ ship is trying to leave Egghead, ploughing through the Marine ships in its way. Bluegrass comes at it on her Sea Beast Weapon and tears a hole in its hull. Then [[monkey-d-luffy|Luffy]], [[dorry|Dorry]] and [[brogy|Brogy]] reach the ship, and [[jewelry-bonney|Bonney]] turns Bluegrass and [[doll|Doll]] into two small children.',
+          it: 'La nave dei giganti cerca di lasciare Egghead, travolgendo le navi della Marina che le sbarrano la strada. Bluegrass la affronta in groppa alla sua bestia marina meccanica e le apre un buco nello scafo. Mentre [[monkey-d-luffy|Rufy]], [[dorry|Dori]] e [[brogy|Brogi]] vanno verso la nave, [[jewelry-bonney|Bonney]] trasforma Bluegrass e [[doll|Doll]] in due bambine.',
+          en: 'The giants’ ship is trying to leave Egghead, ploughing through the Marine ships in its way. Bluegrass comes at it on her Sea Beast Weapon and tears a hole in its hull. As [[monkey-d-luffy|Luffy]], [[dorry|Dorry]] and [[brogy|Brogy]] make for the ship, [[jewelry-bonney|Bonney]] turns Bluegrass and [[doll|Doll]] into two small children.',
         },
       },
     },
@@ -486,8 +486,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il martello della lontra', en: 'Otter Hammer' },
         body: {
-          it: '[[sanji|Sanji]] va a cercare [[jewelry-bonney|Bonney]], ma Pomsky la trova per primo. La ragazza usa il suo N.D.E., e i soldati intorno a lui crollano. Mentre [[bluegrass|Bluegrass]] le scaglia contro un Pacifista, Sanji la toglie di mezzo. Allora Pomsky, cala su tutti e due il suo Otter Hammer. Sanji e Bonney tornano al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
-          en: '[[sanji|Sanji]] goes looking for [[jewelry-bonney|Bonney]], but Pomsky finds her first. She uses her N.D.E., and the soldiers around him drop. While [[bluegrass|Bluegrass]] turns a Pacifista on the girl, Sanji gets her out of the way. Then Pomsky, brings his Otter Hammer down on the two of them. Sanji and Bonney get back to the tank where [[vegapunk|Vegapunk]] is waiting.',
+          it: '[[sanji|Sanji]] va a cercare [[jewelry-bonney|Bonney]], ma Pomsky la trova per primo. La ragazza usa il suo N.D.E., e i soldati intorno a lui crollano. Mentre [[bluegrass|Bluegrass]] le scaglia contro un Pacifista, Sanji la toglie di mezzo. Allora Pomsky, per metà lontra, cala su tutti e due il suo Otter Hammer, ma Sanji e Bonney riescono a tornare al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
+          en: '[[sanji|Sanji]] goes looking for [[jewelry-bonney|Bonney]], but Pomsky finds her first. She uses her N.D.E., and the soldiers around him drop. While [[bluegrass|Bluegrass]] turns a Pacifista on the girl, Sanji gets her out of the way. Then Pomsky, half sea otter now, brings his Otter Hammer down on the two of them, but Sanji and Bonney get back to the tank where [[vegapunk|Vegapunk]] is waiting.',
         },
       },
     },
@@ -507,8 +507,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Battuto dalla preda', en: 'Beaten by his quarry' },
         body: {
-          it: '[[guillotine|Guillotine]], [[red-king|Red King]] e Pomsky intercettano [[jewelry-bonney|Bonney]] e i suoi prima che salgano sulla nave dei giganti. Pomsky punta sulla ragazza, ma questa volta la preda si rivela troppo forte per lui: [[franky|Franky]] e Bonney sconfiggono sia Pomsky sia Red King.',
-          en: '[[guillotine|Guillotine]], [[red-king|Red King]] and Pomsky cut off [[jewelry-bonney|Bonney]] and her group before they can board the giants’ ship. Pomsky goes after the girl, but this time his quarry proves too much for him: [[franky|Franky]] and Bonney defeat both Pomsky and Red King.',
+          it: '[[guillotine|Guillotine]], [[red-king|Red King]] e Pomsky intercettano [[jewelry-bonney|Bonney]] e i suoi prima che salgano sulla nave dei giganti. Pomsky punta sulla ragazza, ma questa volta la preda si rivela troppo forte per lui: Bonney lo sconfigge, mentre [[franky|Franky]] sconfigge Red King.',
+          en: '[[guillotine|Guillotine]], [[red-king|Red King]] and Pomsky cut off [[jewelry-bonney|Bonney]] and her group before they can board the giants’ ship. Pomsky goes after the girl, but this time his quarry proves too much for him: Bonney defeats him, while [[franky|Franky]] defeats Red King.',
         },
       },
     },
@@ -625,8 +625,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Sulla strada di Franky', en: 'In Franky’s way' },
         body: {
-          it: 'Mentre il gruppo di [[jewelry-bonney|Bonney]] va verso la nave dei giganti, Red King lo intercetta con [[guillotine|Guillotine]] e [[pomsky|Pomsky]] per impedire alla ragazza di fuggire. I viceammiragli attaccano Bonney, [[franky|Franky]] e [[bartholomew-kuma|Kuma]], ma Franky e Bonney sconfiggono Red King e Pomsky.',
-          en: 'As [[jewelry-bonney|Bonney]]’s group makes for the giants’ ship, Red King cuts it off with [[guillotine|Guillotine]] and [[pomsky|Pomsky]] to stop the girl from escaping. The vice admirals attack Bonney, [[franky|Franky]] and [[bartholomew-kuma|Kuma]], but Franky and Bonney defeat Red King and Pomsky.',
+          it: 'Mentre il gruppo di [[jewelry-bonney|Bonney]] va verso la nave dei giganti, Red King lo intercetta con [[guillotine|Guillotine]] e [[pomsky|Pomsky]] per impedire alla ragazza di fuggire. I viceammiragli attaccano Bonney, [[franky|Franky]] e [[bartholomew-kuma|Kuma]], ma Franky sconfigge Red King, e Bonney sconfigge Pomsky.',
+          en: 'As [[jewelry-bonney|Bonney]]’s group makes for the giants’ ship, Red King cuts it off with [[guillotine|Guillotine]] and [[pomsky|Pomsky]] to stop the girl from escaping. The vice admirals attack Bonney, [[franky|Franky]] and [[bartholomew-kuma|Kuma]], but Franky defeats Red King, and Bonney defeats Pomsky.',
         },
       },
     },
@@ -651,8 +651,8 @@ export const eggheadChronicles = {
           en: 'The giant takes a side',
         },
         body: {
-          it: 'Hound è tra i marine che cercano di impedire ai giganti di lasciare Egghead, e ha ordinato di prendere di mira la loro nave. Poi vedono il gigante di ferro, [[emet|Emet]], difendere [[monkey-d-luffy|Rufy]] da [[topman-warcury|Warcury]] e [[shepherd-ju-peter|Ju Peter]]. Sotto i loro occhi, il robot si è schierato con il pirata.',
-          en: 'Hound is among the Marines trying to keep the giants from leaving Egghead, and has ordered them to take aim at their ship. Then they see the iron giant, [[emet|Emet]], defend [[monkey-d-luffy|Luffy]] against [[topman-warcury|Warcury]] and [[shepherd-ju-peter|Ju Peter]]. Before their eyes, the robot has taken the pirate’s side.',
+          it: 'Hound è tra i marine che cercano di impedire ai giganti di lasciare Egghead, e ha ordinato di prendere di mira la loro nave. Poi vedono il gigante di ferro, [[emet|Emet]], difendere [[monkey-d-luffy|Rufy]] da due dei Cinque Astri di Saggezza, [[topman-warcury|Warcury]] e [[shepherd-ju-peter|Ju Peter]].',
+          en: 'Hound is among the Marines trying to keep the giants from leaving Egghead, and has ordered them to take aim at their ship. Then they see the iron giant, [[emet|Emet]], defend [[monkey-d-luffy|Luffy]] against two of the Five Elders, [[topman-warcury|Warcury]] and [[shepherd-ju-peter|Ju Peter]].',
         },
       },
     },
@@ -665,8 +665,8 @@ export const eggheadChronicles = {
           en: 'Spared two hundred years ago',
         },
         body: {
-          it: 'I pirati sono scappati, e [[jaygarcia-saturn|Saturn]] non permette ai viceammiragli di inseguirli fino a Erbaf. Ripensa al gigante di ferro, [[emet|Emet]], che ha aiutato la loro fuga: duecento anni fa era stato proprio Saturn a risparmiarlo. Poco dopo il suo corpo avvizzisce davanti ai viceammiragli, e di Saturn restano solo le ossa.',
-          en: 'The pirates have got away, and [[jaygarcia-saturn|Saturn]] will not let the vice admirals follow them to Elbaph. He dwells on the iron giant, [[emet|Emet]], which helped them escape: two hundred years ago it was Saturn himself who had it spared. Soon his body withers in front of the vice admirals, and nothing is left of him but bones.',
+          it: 'I pirati sono scappati, e [[jaygarcia-saturn|Saturn]] non permette a Hound e agli altri viceammiragli di inseguirli fino a Erbaf. Ripensa al gigante di ferro, [[emet|Emet]], che ha aiutato la loro fuga: duecento anni fa era stato proprio Saturn a risparmiarlo. Poco dopo il suo corpo avvizzisce davanti ai viceammiragli, e di Saturn restano solo le ossa.',
+          en: 'The pirates have got away, and [[jaygarcia-saturn|Saturn]] will not let Hound and the other vice admirals follow them to Elbaph. He dwells on the iron giant, [[emet|Emet]], which helped them escape: two hundred years ago it was Saturn himself who had it spared. Soon his body withers in front of the vice admirals, and nothing is left of him but bones.',
         },
       },
     },
@@ -688,8 +688,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Strada sbarrata', en: 'The way is blocked' },
         body: {
-          it: '[[franky|Franky]], [[jewelry-bonney|Bonney]] e [[bartholomew-kuma|Kuma]] stanno andando verso la nave dei giganti quando Guillotine sbarra loro la strada con [[red-king|Red King]] e [[pomsky|Pomsky]]. I viceammiragli attaccano il gruppo per impedirgli di lasciare Egghead, ma Franky e Bonney sconfiggono Red King e Pomsky.',
-          en: '[[franky|Franky]], [[jewelry-bonney|Bonney]] and [[bartholomew-kuma|Kuma]] are making for the giants’ ship when Guillotine blocks their way with [[red-king|Red King]] and [[pomsky|Pomsky]]. The vice admirals attack the group to stop it from leaving Egghead, but Franky and Bonney defeat Red King and Pomsky.',
+          it: '[[franky|Franky]], [[jewelry-bonney|Bonney]] e [[bartholomew-kuma|Kuma]] stanno andando verso la nave dei giganti quando Guillotine sbarra loro la strada con [[red-king|Red King]] e [[pomsky|Pomsky]]. I viceammiragli attaccano il gruppo per impedirgli di lasciare Egghead, ma Franky sconfigge Red King, e Bonney sconfigge Pomsky.',
+          en: '[[franky|Franky]], [[jewelry-bonney|Bonney]] and [[bartholomew-kuma|Kuma]] are making for the giants’ ship when Guillotine blocks their way with [[red-king|Red King]] and [[pomsky|Pomsky]]. The vice admirals attack the group to stop it from leaving Egghead, but Franky defeats Red King, and Bonney defeats Pomsky.',
         },
       },
     },
@@ -700,8 +700,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il morso di Tosa', en: 'Tosa Bite' },
         body: {
-          it: 'I viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], e Tosa si mette sulle sue tracce. La raggiunge mentre fugge con i suoi, e la attacca con il suo Tosa Bite. Prima che possa finirla, i giganti [[dorry|Dori]] e [[brogy|Brogi]] compaiono e lo schiacciano a terra.',
-          en: 'The vice admirals are ordered to kill [[jewelry-bonney|Bonney]], and Tosa sets off after her. He catches up with her as she flees with her group, and attacks with his Tosa Bite. Before he can finish her, the giants [[dorry|Dorry]] and [[brogy|Brogy]] appear and stamp him into the ground.',
+          it: 'I viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], e Tosa si mette sulle sue tracce. La raggiunge mentre fugge con [[franky|Franky]], e la attacca con il suo Tosa Bite. Prima che possa finirla, i giganti [[dorry|Dori]] e [[brogy|Brogi]] compaiono e lo schiacciano a terra.',
+          en: 'The vice admirals are ordered to kill [[jewelry-bonney|Bonney]], and Tosa sets off after her. He catches up with her as she flees with [[franky|Franky]], and attacks with his Tosa Bite. Before he can finish her, the giants [[dorry|Dorry]] and [[brogy|Brogy]] appear and smash him into the ground.',
         },
       },
     },

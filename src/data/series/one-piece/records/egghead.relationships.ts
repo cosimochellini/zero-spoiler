@@ -101,7 +101,7 @@ const links = {
     type: { en: 'Enemy who freezes her', it: 'Nemico che la congela' },
     summary: {
       en: 'Kuzan freezes Hibari while she is helping Koby escape from Hachinosu.',
-      it: 'Kuzan congela Hibari mentre aiuta Kobi a fuggire da Hachinosu.',
+      it: 'Kuzan congela Hibari mentre lei aiuta Kobi a fuggire da Hachinosu.',
     },
   },
   'hibariKobySafe': {
@@ -1080,7 +1080,7 @@ const links = {
     type: { en: 'Target', it: 'Bersaglio' },
     summary: {
       en: 'Bluegrass corners Bonney while riding a Pacifista, but Sanji takes Bonney away.',
-      it: 'Bluegrass mette alle strette Bonney in groppa a un Pacifista, ma Sanji porta via la ragazza.',
+      it: 'In groppa a un Pacifista, Bluegrass mette alle strette Bonney, ma Sanji porta via la ragazza.',
     },
   },
   'bluegrassDoll': {

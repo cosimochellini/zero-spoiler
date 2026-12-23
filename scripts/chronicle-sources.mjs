@@ -3775,7 +3775,7 @@ export const CHRONICLE_SOURCES = {
   'hibari': {
     1090: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1090',
-      note: 'Threshold entry. Chapter 1061 and episode 1090 (Chapter_1061, Episode_1090): Helmeppo and Hibari ask Grus to help rescue Koby, he refuses because of where Koby is held, the Seraphim from Egghead are suggested and refused. Drake out of reach is in Chapter_1061 and on the Prince Grus page (Qref chap=1061 page=11 ep=1090); Episode_1090 lists X Drake as imagined in the scene, but its summary does not say so: unconfirmed for the anime. Her debut: Hibari page. Shared (#1999) with Grus and Drake. https://onepiece.fandom.com/wiki/Chapter_1061',
+      note: 'Threshold entry. Chapter 1061 and episode 1090 (Chapter_1061, Episode_1090): Helmeppo and Hibari ask Grus to help rescue Koby, he refuses because of where Koby is held, the Seraphim from Egghead are suggested and refused. Drake out of reach is in Chapter_1061 and on the Prince Grus page (Qref chap=1061 page=11 ep=1090); Episode_1090 lists X Drake as imagined in the scene, but its summary does not say so: unconfirmed for the anime (owner check, #2275). Her debut: Hibari page. Shared (#1999) with Grus and Drake. https://onepiece.fandom.com/wiki/Chapter_1061',
     },
     1114: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1114',
@@ -3787,7 +3787,7 @@ export const CHRONICLE_SOURCES = {
     },
     1122: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1122',
-      note: "Chapter 1088 (Chapter_1088; Hibari page Qref chap=1088 page=14-19 ep=1122): Koby destroys the hand, Grus protects the ship, Helmeppo brings Koby back, Hibari hugs him, Garp orders them away without him. Episode_1122's summary does not mention Hibari; the scene is held by the character page citation and stays for both media (owner, #2275): owner check. https://onepiece.fandom.com/wiki/Chapter_1088",
+      note: "Chapter 1088 (Chapter_1088; Hibari page Qref chap=1088 page=14-19 ep=1122): Koby destroys the hand, Grus protects the ship, Helmeppo brings Koby back, Hibari hugs him, Garp orders them away without him. The hug is on the Hibari page only, not in Chapter_1088’s summary. Episode_1122's summary does not mention Hibari; the scene is held by the character page citation and stays for both media (owner, #2275): owner check. https://onepiece.fandom.com/wiki/Chapter_1088",
     },
   },
   'prince-grus': {
@@ -3815,7 +3815,7 @@ export const CHRONICLE_SOURCES = {
     },
     1142: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
-      note: "Chapter 1108 (Chapter_1108; Doll page Qref chap=1108 page=10 ep=1142): the giants save Bonney, the vice admirals go after her, Bluegrass has Doll mount a Sea Beast Weapon and asks about giants, Doll served under one, Saul, over twenty years ago. Episode_1142's summary does not tell the exchange; the scene is held by the character page citation and stays for both media (owner, #2275): owner check. https://onepiece.fandom.com/wiki/Chapter_1108",
+      note: "Chapter 1108 (Chapter_1108; Doll page Qref chap=1108 page=10 ep=1142): the vice admirals go after Bonney, the giants save her, Bluegrass has Doll mount a Sea Beast Weapon and asks about giants, Doll served under one, Saul, over twenty years ago. Episode_1142's summary does not tell the exchange; the scene is held by the character page citation and stays for both media (owner, #2275): owner check. https://onepiece.fandom.com/wiki/Chapter_1108",
     },
     1151: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1151',
@@ -3874,11 +3874,11 @@ export const CHRONICLE_SOURCES = {
   'pomsky': {
     1128: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1128',
-      note: "Threshold entry. Pomsky page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); he finds Bonney, she uses NDE on his men, Sanji tries to rescue her and Pomsky strikes at them in sea otter form, they dodge (the dodge and the otter shape are not in the episode summary, so the story leaves them out; Qref chap=1094 page=6-7, 9 ep=1128). Episode_1128: Pomsky spots Bonney, Bluegrass turns a Pacifista on her, Sanji rescues her and they return to the tank; NDE and Rakko Hammer debut (infobox). The caption that names him in the anime is unconfirmed; the gate stays (owner, #2269). The manga names him in chapter 1108, hence the record's chapter. The anime-only Pacifista hold-off is not told. Chapter (#169): 1108, the record's own, so no pin.",
+      note: "Threshold entry. Pomsky page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); he finds Bonney, she uses NDE on his men, Sanji tries to rescue her and Pomsky strikes at them in sea otter form, they dodge (the dodge is not in the episode summary, so the story leaves it out; the half-otter shape rests on the Episode_1128 infobox, which lists the fruit’s debut and the Rakko Hammer, and on the Rako_Rako_no_Mi page; Qref chap=1094 page=6-7, 9 ep=1128). Episode_1128: Pomsky spots Bonney, Bluegrass turns a Pacifista on her, Sanji rescues her and they return to the tank; NDE and Rakko Hammer debut (infobox). The caption that names him in the anime is unconfirmed; the gate stays (owner, #2269). The manga names him in chapter 1108, hence the record's chapter. The anime-only Pacifista hold-off is not told. Chapter (#169): 1108, the record's own, so no pin.",
     },
     1142: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
-      note: "Pomsky page (Qref chap=1108 page=6-7, 10 ep=1142): Tosa reports he has gone after Bonney; getting no further contact, Pomsky goes to deal with it. Episode_1142: Doberman orders the vice admirals to attack Bonney, Tosa chases her, the remaining vice admirals make landfall. Chapter_1108: the others note Tosa's line was cut off and Pomsky heads to land. Chapter (#169): 1108.",
+      note: "Pomsky page (Qref chap=1108 page=6-7, 10 ep=1142): Tosa reports he has gone after Bonney; getting no further contact, Pomsky goes to deal with it. Episode_1142: Doberman orders the vice admirals to attack Bonney, Tosa chases her, the remaining vice admirals make landfall. Chapter_1108: the others note Tosa's line was cut off and Pomsky heads to land. The report and the lost contact rest on that citation, not on the episode summary (owner check). Chapter (#169): 1108.",
     },
     1146: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1146',
@@ -3940,7 +3940,7 @@ export const CHRONICLE_SOURCES = {
   'hound': {
     1142: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
-      note: 'Threshold entry. Hound page: debut unnamed (Qref chap=1078 page=11 ep=1111); he considers calling off the Buster Call as the Pacifistas attack the ships (Qref chap=1108 page=6 ep=1142). Chapter_1108: Hound asks, Guillotine refuses because Vegapunk gave a pirate command; Guillotine page cites the same answer at ep=1142. Episode_1142: the vice admirals are sent after Bonney to regain the Pacifistas; its summary lacks the exchange, which rests on those citations. The caption that names him is unconfirmed; the gate stays (owner, #2269). Chapter (#169): 1108.',
+      note: 'Threshold entry. Hound page: debut unnamed (Qref chap=1078 page=11 ep=1111); he considers calling off the Buster Call as the Pacifistas attack the ships (Qref chap=1108 page=6 ep=1142). Chapter_1108: Hound asks, Guillotine refuses because Vegapunk gave a pirate command; Guillotine page cites the same answer at ep=1142. Episode_1142: the vice admirals are sent after Bonney to regain the Pacifistas; its summary lacks the exchange, which rests on those citations (owner check). The caption that names him is unconfirmed; the gate stays (owner, #2269). Chapter (#169): 1108.',
     },
     1152: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1152',
@@ -3954,7 +3954,7 @@ export const CHRONICLE_SOURCES = {
   'guillotine': {
     1142: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
-      note: "Threshold entry. Guillotine page: debut unnamed (Qref chap=1078 page=11 ep=1111); when the Marines consider holding fire, he says they cannot, as Vegapunk himself allowed the Pacifistas to be under a pirate's control (Qref chap=1108 page=6 ep=1142). Chapter_1108 holds it, with Hound asking about the Buster Call. Episode_1142: the vice admirals target Bonney to regain control of the Pacifistas; its summary lacks the exchange, which rests on that citation. The caption that names him is unconfirmed; the gate stays (owner, #2269). Chapter (#169): 1108.",
+      note: "Threshold entry. Guillotine page: debut unnamed (Qref chap=1078 page=11 ep=1111); when the Marines consider holding fire, he says they cannot, as Vegapunk himself allowed the Pacifistas to be under a pirate's control (Qref chap=1108 page=6 ep=1142). Chapter_1108 holds it, with Hound asking about the Buster Call. Episode_1142: the vice admirals target Bonney to regain control of the Pacifistas; its summary lacks the exchange, which rests on that citation (owner check). The caption that names him is unconfirmed; the gate stays (owner, #2269). Chapter (#169): 1108.",
     },
     1146: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1146',
@@ -3964,7 +3964,7 @@ export const CHRONICLE_SOURCES = {
   'tosa': {
     1142: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
-      note: "Threshold entry. Tosa page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); he reports he is going after Bonney's group, attacks with Tosa Bite and is struck down by Brogy before he reaches her; his fingers can pierce armour (Qref chap=1108 page=6-8 ep=1142). Episode_1142 and Chapter_1108 hold the chase and the giants' blow; the episode has both giants stamp on him, and its summary does not name those with Bonney. The line and caption that name him are unconfirmed for the anime; the gate stays (owner, #2269). The anime-only tree-breaking chase is not told. Chapter (#169): 1108.",
+      note: "Threshold entry. Tosa page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); he reports he is going after Bonney's group, attacks with Tosa Bite and is struck down by Brogy before he reaches her; his fingers can pierce armour (Qref chap=1108 page=6-8 ep=1142). Episode_1142 and Chapter_1108 hold the chase and the giants' blow; the episode has both giants stamp on him, Chapter_1108 has Brogy strike him with his axe, so the story says they smash him into the ground; the short summary of Episode_1142 names Franky among those the giants save. The line and caption that name him are unconfirmed for the anime; the gate stays (owner, #2269). The anime-only tree-breaking chase is not told. Chapter (#169): 1108.",
     },
     1155: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1155',
@@ -3974,7 +3974,7 @@ export const CHRONICLE_SOURCES = {
   'urban': {
     1142: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
-      note: "Threshold entry. Urban page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); his hat becomes a cannon (Qref chap=1095 page=9 ep=1129); after Tosa reports going for Bonney, Urban notices contact with him is lost once Brogy defeats him (Qref chap=1108 page=6-7, 10 ep=1142). Chapter_1108 and Episode_1142 hold the order, the chase and the giants' blow; the episode summary does not name Urban. The caption that names him is unconfirmed; the gate stays (owner, #2269). Chapter (#169): 1108.",
+      note: "Threshold entry. Urban page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); his hat becomes a cannon (Qref chap=1095 page=9 ep=1129); after Tosa reports going for Bonney, Urban notices contact with him is lost once Brogy defeats him (Qref chap=1108 page=6-7, 10 ep=1142). Chapter_1108 and Episode_1142 hold the order, the chase and the giants' blow; the episode summary does not name Urban (owner check). The caption that names him is unconfirmed; the gate stays (owner, #2269). Chapter (#169): 1108.",
     },
   },
   'joy-boy': {

@@ -1237,7 +1237,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // SWORD is dated at 1114: her 1090 introduction gives the rank only. North
+    // The wiki cites SWORD from 1090/1061, but Episode_1090's summary does not
+    // say it, so the step waits for 1114/1080. North
     // Blue comes from her Vivre Card alone, so there is no origin line.
     'hibari': {
       relationships: eggheadRelationships.hibari,
@@ -1277,8 +1278,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles['prince-grus'],
       role: { it: 'Contrammiraglio della Marina', en: 'Marine rear admiral' },
       log: {
-        it: 'Contrammiraglio al Quartier Generale della Marina, i più giovani lo chiamano “Principe”. Porta una pelliccia sopra la camicia aperta e un berretto della Marina con una visiera che sporge molto oltre il viso. Quando Hermeppo e Hibari gli chiedono di aiutarli a salvare Kobi, prigioniero sull’isola dei pirati, rifiuta: l’isola è la tana di Barbanera, e senza Drake, che non si riesce a contattare, nessuno può muoversi.',
-        en: 'A rear admiral at Marine Headquarters whom his juniors call the Prince. He wears a fur coat over an open shirt and a Marine cap whose bill sticks far out in front of his face. When Helmeppo and Hibari ask him to help rescue Koby, who is held on the Pirate Island, he refuses: the island is Blackbeard’s home, and without Drake, who cannot be reached, nobody is in a position to act.',
+        it: 'È un contrammiraglio del Quartier Generale della Marina che i più giovani chiamano “Principe”. Porta una pelliccia sopra la camicia aperta e un berretto della Marina con una visiera che sporge molto oltre il viso. Quando Hermeppo e Hibari gli chiedono di aiutarli a salvare Kobi, prigioniero sull’isola dei pirati, rifiuta: l’isola è il territorio di Barbanera, e senza Drake, che non si riesce a contattare, nessuno può muoversi.',
+        en: 'A rear admiral at Marine Headquarters whom his juniors call the Prince. He wears a fur coat over an open shirt and a Marine cap whose bill sticks far out in front of his face. When Helmeppo and Hibari ask him to help rescue Koby, who is held on the Pirate Island, he refuses: the island is Blackbeard’s home ground, and without Drake, who cannot be reached, nobody is in a position to act.',
       },
       status: [{ episode: 1090, value: 'alive' }],
       affiliation: [
