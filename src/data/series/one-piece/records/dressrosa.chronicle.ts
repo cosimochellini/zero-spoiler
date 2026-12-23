@@ -930,6 +930,7 @@ export const dressrosaChronicles = {
   'wicca': [
     {
       episode: 640,
+      chapter: 711,
       value: {
         title: { it: 'Una fata con la spada', en: 'A fairy with a sword' },
         body: {

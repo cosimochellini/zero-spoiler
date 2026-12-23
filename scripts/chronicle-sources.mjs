@@ -3025,7 +3025,7 @@ export const CHRONICLE_SOURCES = {
   'wicca': {
     '640': {
       source: 'https://onepiece.fandom.com/wiki/Episode_640',
-      note: 'Threshold entry (naming). Chapter_711 and Episode_640 Long Summaries: the sword thief caught at Acacia, the dwarf Wicca, the supposed fairy, the ankle, the flower field and her report that the Donquixote Family is going to attack the Straw Hats’ ship. Wicca page: Tontatta scouting unit (chap=711 ep=640); her people pose as fairies and take offerings (chap=705). The line that says her name is unconfirmed. Chapter: derived, no pin.',
+      note: 'Threshold entry (naming). Chapter_711 and Episode_640 Long Summaries: the sword thief caught at Acacia, the dwarf Wicca, the supposed fairy, the ankle, the flower field and her report that the Donquixote Family is going to attack the Straw Hats’ ship. Wicca page: Tontatta scouting unit (chap=711 ep=640); her people pose as fairies and take offerings (chap=705). The line that says her name is unconfirmed. Chapter: 711.',
     },
     '652': THREE_AT_THE_TOP_SOURCE,
     '667:735': {

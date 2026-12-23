@@ -102,6 +102,13 @@ const FACTS = [
   {
     owner: 'wicca',
     field: 'chronicle',
+    shows: 'A fairy with a sword',
+    episode: 640,
+    chapter: 711,
+  },
+  {
+    owner: 'wicca',
+    field: 'chronicle',
     shows: 'She was watching all along',
     episode: 667,
     chapter: 735,
