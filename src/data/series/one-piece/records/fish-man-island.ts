@@ -139,8 +139,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 606,
       name: { it: 'Lucetto', en: 'Ankoro' },
       summary: {
-        it: 'Una rana pescatrice gigante la cui esca luminosa, nel buio, passa per le luci di un’isola, e che un gigante sgrida come un animale di casa per aver provato, ancora una volta, a inghiottire una nave.',
-        en: 'A giant anglerfish whose glowing lure passes for an island’s lights in the dark, and whom a giant scolds like a pet for trying, once again, to swallow a ship whole.',
+        it: 'Una rana pescatrice gigante che nel buio degli abissi tiene accesa un’esca luminosa, e che un gigante sgrida come un animale di casa per aver provato a inghiottire una nave.',
+        en: 'A giant anglerfish that carries a glowing lure through the dark of the deep, and that a giant scolds like a pet for trying to swallow a ship.',
       },
       visual: { art: 'ankoro', tint: 'yellow' },
     },
@@ -180,8 +180,8 @@ export const fishManIsland: OnePieceSaga = {
       // Rounded up to 615, the chapter that files Vander Decken IX, whom the text names.
       name: { it: 'Wadatsumi', en: 'Wadatsumi' },
       summary: {
-        it: 'Un gigante grande quanto un kraken al servizio del capitano dell’Olandese Volante, che allontana a pugni una rana pescatrice da una nave che il capitano vuole depredare, finché un kraken addomesticato non lo stende.',
-        en: 'A giant as big as a kraken who serves the captain of the Flying Dutchman, punching an anglerfish off a ship his captain means to rob, until a tamed kraken beats him senseless.',
+        it: 'Un gigante al servizio del capitano dell’Olandese Volante, che allontana a pugni una rana pescatrice da una nave che il capitano vuole depredare, finché un kraken addomesticato non lo stende.',
+        en: 'A giant who serves the captain of the Flying Dutchman, punching an anglerfish off a ship his captain means to rob, until a tamed kraken beats him senseless.',
       },
       visual: { art: 'wadatsumi', tint: 'ocher' },
     },
@@ -371,8 +371,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 611,
       name: { it: 'Megalo', en: 'Megalo' },
       summary: {
-        it: 'Uno squalo enorme con la maglietta, lo stesso che il kraken teneva stretto, che compare accanto al re dell’Isola degli Uomini-Pesce e conferma che sono quelli i pirati giusti.',
-        en: 'A huge shark in a T-shirt, the one the kraken had been holding, who turns up beside the king of Fish-Man Island and confirms these are the right pirates.',
+        it: 'Uno squalo enorme con la maglietta, lo stesso che il kraken teneva stretto, che compare accanto al re dell’Isola degli Uomini-Pesce quando il re invita i pirati a palazzo.',
+        en: 'A huge shark in a T-shirt, the one the kraken had been holding, who turns up beside the king of Fish-Man Island when the king invites the pirates to his palace.',
       },
       visual: { art: 'megalo', tint: 'ice' },
     },
@@ -388,9 +388,8 @@ export const fishManIsland: OnePieceSaga = {
       },
       visual: { art: 'den', tint: 'cyan' },
     },
-    // Filed at 532, not at his 531 debut: in 531 he scolds the king but
-    // nobody calls him by his title, and the first spoken 右大臣 is the
-    // soldier in the princess's tower at 532.
+    // Filed at 532, not at his 531 debut; the line with the name is
+    // unconfirmed (#2271).
     {
       id: 'minister-of-the-right',
       kind: 'character',
@@ -398,8 +397,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 613,
       name: { it: 'Ministro della Destra', en: 'Minister of the Right' },
       summary: {
-        it: 'Un tritone cavalluccio marino con tridente e spada al fianco che rimprovera re Nettuno come un ragazzino, poi irrompe nella torre della principessa, parla cinque minuti e fa chiudere la porta a chiave.',
-        en: 'A seahorse merman with a trident and a sword at his hip who scolds King Neptune like a boy, then bursts into the princess’s tower, talks for five minutes and has the door locked.',
+        it: 'Un tritone cavalluccio marino con tridente e spada al fianco che rimprovera re Nettuno come un ragazzino, poi accorre nella torre della principessa e se ne va allo scadere dei cinque minuti.',
+        en: 'A seahorse merman with a trident and a sword at his hip who scolds King Neptune like a boy, then rushes to the princess’s tower and leaves when his five minutes are up.',
       },
       visual: { art: 'minister-of-the-right', tint: 'orange' },
     },
@@ -447,8 +446,8 @@ export const fishManIsland: OnePieceSaga = {
       },
       visual: { art: 'aladine', tint: 'teal' },
     },
-    // Filed at 544, well after his 531 debut: nobody says 左大臣 aloud
-    // until the drunk queen shouts it at him in the flashback of 544.
+    // Filed at 544, well after his 531 debut; the line with the name is
+    // unconfirmed (#2271).
     {
       id: 'minister-of-the-left',
       kind: 'character',
@@ -459,8 +458,8 @@ export const fishManIsland: OnePieceSaga = {
       // An ordinary word.
       shortNames: { drop: ['Left'] },
       summary: {
-        it: 'Un tritone pesce gatto basso e tondo, con monocolo, cilindro e bastone, che fa arrestare i Cappello di Paglia e che anni prima corse ad avvertire la regina ubriaca che tutto il regno la stava ascoltando.',
-        en: 'A short, round catfish merman with monocle, top hat and cane who has the Straw Hats arrested, and who years ago ran to warn a drunken queen that the whole kingdom could hear her.',
+        it: 'Un tritone pesce gatto basso e tondo, con monocolo, cilindro e bastone, che fa arrestare i Cappello di Paglia e che anni prima avvertì la regina ubriaca che tutto il regno la stava ascoltando.',
+        en: 'A short, round catfish merman with monocle, top hat and cane who has the Straw Hats arrested, and who years ago warned a drunken queen that the whole kingdom could hear her.',
       },
       visual: { art: 'minister-of-the-left', tint: 'sand' },
     },
@@ -498,8 +497,8 @@ export const fishManIsland: OnePieceSaga = {
       // Rounded up to 653, the chapter that files Pekoms, whom the text names.
       name: { it: 'Bobbin', en: 'Bobbin' },
       summary: {
-        it: 'Un pirata basso e largo, con una maschera bianca, un gran sorriso e una spada più alta di lui, che torna da Big Mom dopo aver bruciato un paese che non le aveva sfornato i dolci promessi.',
-        en: 'A short, broad pirate with a white mask, a wide grin and a sword taller than he is, who comes home to Big Mom after burning a country that failed to bake her promised sweets.',
+        it: 'Un pirata basso e largo, con una maschera bianca, un gran sorriso e una spada più alta di lui, che torna da Big Mom dopo aver bruciato un paese che non le aveva consegnato i dolci dovuti.',
+        en: 'A short, broad pirate with a white mask, a wide grin and a sword taller than he is, who comes home to Big Mom after burning a country that failed to deliver the sweets it owed her.',
       },
       visual: { art: 'bobbin', tint: 'flamingo' },
     },
@@ -610,8 +609,8 @@ export const fishManIsland: OnePieceSaga = {
       },
       status: [
         { episode: 521, chapter: 601, value: 'alive' },
-        // Episode 523 adapts chapter 603: Sentomaru says they caught the rest
-        // of the fakes.
+        // Episode 523 adapts chapter 603: Black lies tied up in front of
+        // Sentomaru.
         { episode: 523, chapter: 603, value: 'captured' },
         // Episode 1148 adapts chapter 1115 (page 2): a caption names him in a
         // cell of the G-4 prison.
@@ -705,8 +704,8 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Giant anglerfish of the deep',
       },
       log: {
-        it: 'Negli abissi, in un buio dove non brilla nulla, tiene accesa la sua esca luminosa e aspetta che una nave venga a cercare la luce. Una ciurma in cerca dei compagni dispersi la scambia per le luci dell’Isola degli Uomini-Pesce e ci punta dritta, finché dietro la luce non si spalancano le fauci. Risponde a un gigante che la stacca a pugni dalla preda e la sgrida come un animale di casa: le navi non si mangiano, quante volte deve ripeterlo, il capitano si arrabbierà.',
-        en: 'In the deep, in a dark where nothing shines, it hangs out its glowing lure and waits for a ship to come looking for the light. A crew searching for their lost friends takes it for the lights of Fish-Man Island and sails straight at it, until the jaws open behind the glow. It answers to a giant who punches it off its prey and scolds it like a pet: ships are not for eating, how many times must he say it, the captain will be angry.',
+        it: 'Negli abissi, in un buio dove non brilla nulla, tiene accesa la sua esca luminosa, finché una ciurma in cerca dei compagni dispersi non si ritrova davanti le sue fauci. Risponde a un gigante che la stacca a pugni dalla preda e la sgrida come un animale di casa: le navi non si mangiano.',
+        en: 'In the deep, in a dark where nothing shines, it hangs out its glowing lure, until a crew searching for their lost friends finds its jaws in front of them. It answers to a giant who punches it off its prey and scolds it like a pet: ships are not for eating.',
       },
       status: [{ episode: 525, value: 'alive' }],
       affiliation: [
@@ -761,8 +760,8 @@ export const fishManIsland: OnePieceSaga = {
       chronicle: fishManIslandChronicles.surume,
       role: { it: 'Kraken addomesticato da Rufy', en: 'Kraken tamed by Luffy' },
       log: {
-        it: 'Viveva all’imbocco della corrente che scende verso l’Isola degli Uomini-Pesce e afferrava con i tentacoli le navi che la attraversavano, finché tre dei Cappello di Paglia non lo hanno messo al tappeto. Poi tempesta di colpi un gigante finché non sviene e si porta la Sunny in testa, e Rufy gli dà il nome di Seppy, un nome da seppia per un polpo. Van Der Decken lo conosce di fama come il mostro dell’Artico. Il vulcano sottomarino lo terrorizza: scappa a tutta velocità e si butta nella fossa appena Rufy glielo dice.',
-        en: 'He lived at the mouth of the current that runs down to Fish-Man Island, grabbing the ships that came through it in his tentacles, until three of the Straw Hats knocked him out. Then he beats a giant senseless with a flurry of blows and carries the Sunny on his head, and Luffy names him Surume, a squid’s name for an octopus. Vander Decken knows him by reputation as the monster of the Arctic. The undersea volcano terrifies him: he bolts flat out, and dives into the trench the moment Luffy tells him to.',
+        it: 'Viveva all’imbocco della corrente che scende verso l’Isola degli Uomini-Pesce e afferrava con i tentacoli le navi che la attraversavano, finché tre dei Cappello di Paglia non lo hanno messo al tappeto. Poi tempesta di colpi un gigante finché non sviene e si porta la Sunny in testa, e Rufy gli dà il nome di Seppy. Van Der Decken lo conosce di fama come il mostro dell’Artico. Il vulcano sottomarino lo terrorizza: scappa a tutta velocità e si butta nella fossa appena Rufy glielo dice.',
+        en: 'He lived at the mouth of the current that runs down to Fish-Man Island, grabbing the ships that came through it in his tentacles, until three of the Straw Hats knocked him out. Then he beats a giant senseless with a flurry of blows and carries the Sunny on his head, and Luffy names him Surume. Vander Decken knows him by reputation as the monster of the Arctic. The undersea volcano terrifies him: he bolts flat out, and dives into the trench the moment Luffy tells him to.',
       },
       status: [{ episode: 526, value: 'alive' }],
       affiliation: [
@@ -775,13 +774,28 @@ export const fishManIsland: OnePieceSaga = {
         },
         {
           episode: 556,
+          chapter: 636,
+          value: {
+            it: 'Pirati di Cappello di Paglia, animale domestico',
+            en: 'Straw Hat Pirates, pet',
+          },
+        },
+        {
+          episode: 557,
+          chapter: 636,
           value: {
             it: 'Pirati di Cappello di Paglia, animale domestico; già schiavo di Hody Jones',
             en: 'Straw Hat Pirates, pet; formerly Hody Jones’s slave',
           },
         },
       ],
-      origin: [{ episode: 556, value: { it: 'Polo Nord', en: 'North Pole' } }],
+      origin: [
+        {
+          episode: 557,
+          chapter: 636,
+          value: { it: 'Polo Nord', en: 'North Pole' },
+        },
+      ],
       epithet: [
         {
           episode: 526,
@@ -812,8 +826,8 @@ export const fishManIsland: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Emerge dalle rocce degli abissi, una sagoma d’uomo grande quanto un kraken, e la ciurma che sorprende lo prende per un mostro marino. Obbedisce al capitano Van Der Decken e bada alla rana pescatrice Lucetto come a un animale di casa, ricordandole ogni volta che le navi non si mangiano, se no il capitano si arrabbia. Quando il capitano dice di abbattere una nave, carica il pugno; quando dice di tirare, si mette a trainare l’Olandese Volante lontano dal pericolo.',
-        en: 'He rises out of the rocks of the deep, a man-shaped figure the size of a kraken, and the crew he surprises take him for a sea monster. He obeys Captain Vander Decken and minds the anglerfish Ankoro like a pet, forever reminding it that ships are not for eating, or the captain will be angry. When his captain says knock a ship down, he winds up his fist; when the captain says pull, he tows the Flying Dutchman out of harm’s way.',
+        it: 'Emerge dalle rocce degli abissi, una sagoma enorme. Obbedisce al capitano Van Der Decken e bada alla rana pescatrice Lucetto come a un animale di casa, ricordandole che le navi non si mangiano. Quando il capitano dice di abbattere una nave, fa per colpirla; quando dice di tirare, si mette a trainare l’Olandese Volante lontano dal pericolo.',
+        en: 'He rises out of the rocks of the deep, a huge figure. He obeys Captain Vander Decken and minds the anglerfish Ankoro like a pet, reminding it that ships are not for eating. When his captain says knock a ship down, he goes to punch it; when the captain says pull, he tows the Flying Dutchman out of harm’s way.',
       },
       status: [{ episode: 526, value: 'alive' }],
       affiliation: [
@@ -1208,8 +1222,8 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Shark of the Ryugu Palace',
       },
       log: {
-        it: 'Nelle profondità, i Cappello di Paglia mettono al tappeto il kraken che lo teneva stretto. Ricompare sull’Isola degli Uomini-Pesce accanto al re, che gli chiede se sono davvero quelli giusti. Sono loro, e il re li invita al Palazzo di Ryugu.',
-        en: 'Down in the deep, the Straw Hats knock out the kraken that had him in its grip. He turns up again on Fish-Man Island beside the king, who asks him whether these are really the right people. They are, and the king invites them to the Ryugu Palace.',
+        it: 'Nelle profondità, i Cappello di Paglia mettono al tappeto il kraken che lo teneva stretto. Ricompare sull’Isola degli Uomini-Pesce accanto al re, che invita la ciurma al Palazzo di Ryugu.',
+        en: 'Down in the deep, the Straw Hats knock out the kraken that had him in its grip. He turns up again on Fish-Man Island beside the king, who invites the crew to the Ryugu Palace.',
       },
       status: [{ episode: 530, chapter: 611, value: 'alive' }],
       affiliation: [
@@ -1227,6 +1241,7 @@ export const fishManIsland: OnePieceSaga = {
         },
         {
           episode: 553,
+          chapter: 633,
           value: {
             it: 'Regno di Ryugu, animale della principessa; un tempo dell’Armata di Nettuno',
             en: 'Ryugu Kingdom, the princess’s pet; formerly the Neptune Army’s',
@@ -1266,10 +1281,17 @@ export const fishManIsland: OnePieceSaga = {
       chronicle: fishManIslandChronicles['minister-of-the-right'],
       role: { it: 'Ministro di re Nettuno', en: 'Minister of King Neptune' },
       log: {
-        it: 'Rimprovera il re come si fa con un ragazzino: è uscito dal palazzo da solo, senza scorta, proprio mentre il paese attraversa un momento delicato. Quando la principessa grida corre alla torre con le guardie, è sicuro di aver sentito una voce che non dovrebbe esserci e lascia perdere quando lei gli dice che era la sua pancia. Le spiega che i Cappello di Paglia verranno arrestati, sospettati di aver rapito le sirene scomparse e indicati da una predizione di madame Shirley, e gli dispiace mettere le corde a chi ha salvato Megalo. Allo scadere dei cinque minuti se ne va e ordina di chiudere la porta a doppia mandata.',
-        en: 'He scolds the king the way one scolds a boy: he left the palace alone, with no escort, at the very moment the country is on edge. When the princess cries out he runs to her tower with the guards, is sure he heard a voice that should not be there, and lets it go when she tells him it was her stomach. He explains that the Straw Hats are to be arrested, suspected of carrying off the missing mermaids and named by a prediction of Madam Shyarly, and he is sorry to put ropes on the people who saved Megalo. When his five minutes are up he leaves, and orders the door locked tight.',
+        it: 'Rimprovera il re come si fa con un ragazzino: è uscito dal palazzo da solo, senza scorta, proprio mentre il paese attraversa un momento delicato. Quando la principessa grida, corre alla torre con le guardie, e lei gli dice che era un brutto sogno. Le spiega che i Cappello di Paglia verranno arrestati, sospettati di aver rapito le sirene scomparse e indicati da una predizione di madame Shirley. Allo scadere dei cinque minuti se ne va.',
+        en: 'He scolds the king the way one scolds a boy: he left the palace alone, with no escort, at the very moment the country is on edge. When the princess cries out he runs to her tower with the guards, and she tells him it was a bad dream. He explains that the Straw Hats are to be arrested, suspected of carrying off the missing mermaids and named by a prediction of Madam Shyarly. When his five minutes are up he leaves.',
       },
-      status: [{ episode: 532, chapter: 613, value: 'alive' }],
+      status: [
+        { episode: 532, chapter: 613, value: 'alive' },
+        // Episode 533 adapts chapter 614: the crew hold him tied up with the
+        // king.
+        { episode: 533, chapter: 614, value: 'captured' },
+        // Episode 536 adapts chapter 617: Zoro has the hostages cut loose.
+        { episode: 536, chapter: 617, value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 532,
@@ -1408,8 +1430,8 @@ export const fishManIsland: OnePieceSaga = {
       chronicle: fishManIslandChronicles['minister-of-the-left'],
       role: { it: 'Ministro di re Nettuno', en: 'Minister of King Neptune' },
       log: {
-        it: 'Sbuffa mentre il re viene rimproverato per le sue uscite senza scorta, e quando arriva la notizia della predizione è lui a dichiarare in arresto i Cappello di Paglia: la loro resistenza, dice, è il prologo del futuro annunciato. Legato dopo la sconfitta, spiega a Nami che con un Log Pose così semplice il Nuovo Mondo non si attraversa, e concede a Zoro che offrire un tè e parlare sarebbe forse stata una strada. Quando nel palazzo compaiono Van Der Decken e Hody, accusa la ciurma di essere loro complice. Anni prima avrebbe voluto che la regina Otohime facesse i suoi discorsi in video, e il giorno in cui lei parlò ubriaca a tutto il regno fu lui a correre ad avvertirla.',
-        en: 'He groans along while the king is scolded for slipping out without an escort, and when word of the prediction arrives it is he who declares the Straw Hats under arrest: their resistance, he says, is the prologue of the future foretold. Tied up after the defeat, he tells Nami that a Log Pose that simple will never cross the New World, and grants Zoro that offering tea and talking might have been one way. When Vander Decken and Hody turn up in the palace, he accuses the crew of being in league with them. Years before, he wished the queen, Otohime, would give her speeches by video, and on the day she spoke drunk to the whole kingdom it was he who ran to warn her.',
+        it: 'Insieme all’altro ministro rimprovera il re per essere uscito senza scorta, e quando arriva la notizia della predizione è lui a dichiarare in arresto i Cappello di Paglia: la loro resistenza, dice, è il prologo del futuro annunciato. Legato dopo la sconfitta, spiega a Nami che con un Log Pose così semplice il Nuovo Mondo non si attraversa, e concede a Zoro che offrire un tè e parlare sarebbe forse stata una strada. Quando nel palazzo compaiono Van Der Decken e Hody, accusa la ciurma di essere loro complice. Anni prima il re gli aveva chiesto di vegliare sulla regina Otohime, e il giorno in cui lei parlò ubriaca a tutto il regno fu lui ad avvertirla.',
+        en: 'Together with the other minister he scolds the king for slipping out without an escort, and when word of the prediction arrives it is he who declares the Straw Hats under arrest: their resistance, he says, is the prologue of the future foretold. Tied up after the defeat, he tells Nami that a Log Pose that simple will never cross the New World, and grants Zoro that offering tea and talking might have been one way. When Vander Decken and Hody turn up in the palace, he accuses the crew of being in league with them. Years before, the king had asked him to watch over the queen, Otohime, and on the day she spoke drunk to the whole kingdom it was he who warned her.',
       },
       status: [{ episode: 544, chapter: 626, value: 'alive' }],
       affiliation: [
@@ -1509,8 +1531,8 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Combatant of the Big Mom Pirates',
       },
       log: {
-        it: 'Chiama Mama l’Imperatrice che serve e torna da lei a lavoro finito: il paese che le aveva promesso dei dolci senza riuscire a sfornarli è stato battuto e dato alle fiamme. A lei dispiace soltanto per i suoi biscotti. La prima cosa che lui chiede, dopo, è se c’è qualcosa da mangiare. Poi riferisce una chiamata di Pekoms e domanda, con la stessa leggerezza, se deve bruciare anche l’Isola degli Uomini-Pesce.',
-        en: 'He calls the Emperor he serves Mama, and comes home to her with the job done: the country that promised her sweets and failed to bake them has been beaten and burned. She only regrets its pastries. The first thing he asks afterwards is whether there are any snacks. Then he passes on a call from Pekoms and asks, just as lightly, whether Fish-Man Island should burn too.',
+        it: 'A lavoro finito torna dall’Imperatrice di cui è al servizio: il paese che non le aveva consegnato i dolci dovuti è stato dato alle fiamme. Lei è entusiasta al pensiero del profumo. La prima cosa che lui chiede, dopo, è se c’è qualcosa da mangiare. Poi riferisce una chiamata di Pekoms e domanda, con la stessa leggerezza, se deve bruciare anche l’Isola degli Uomini-Pesce.',
+        en: 'He comes home to the Emperor he serves with the job done: the country that failed to deliver the sweets it owed her has been burned. She is delighted, thinking how it must have smelled. The first thing he asks afterwards is whether there are any snacks. Then he passes on a call from Pekoms and asks, just as lightly, whether Fish-Man Island should burn too.',
       },
       status: [
         { episode: 571, value: 'alive' },
