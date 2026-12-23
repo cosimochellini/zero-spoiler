@@ -10321,8 +10321,8 @@ const wall6 = {
     character: 'samwell-tarly',
     type: { en: 'Fellow brother', it: 'Confratello' },
     summary: {
-      en: 'The steward who keeps the ravens at Castle Black, Jon’s friend.',
-      it: 'L’attendente che si occupa dei corvi a Castello Nero, amico di Jon.',
+      en: 'Jon’s friend, a fellow steward whom Jon sent to the Citadel with Maester Aemon and Gilly.',
+      it: 'Amico di Jon, un attendente che Jon ha mandato alla Cittadella con maestro Aemon e Gilly.',
     },
   },
   seStannis272: {

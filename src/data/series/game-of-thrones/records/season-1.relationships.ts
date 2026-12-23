@@ -33169,7 +33169,7 @@ const wall6 = {
     type: { en: 'Lady he shelters', it: 'Lady che protegge' },
     summary: {
       en: 'Rickard Karstark’s daughter, who fled to Jon from a forced marriage to Cregan Karstark. She warns that the Karstarks are false to Stannis. Jon weds her to Sigorn.',
-      it: 'La figlia di Rickard Karstark, fuggita da Jon per sottrarsi alle nozze forzate con Cregan Karstark. Lo avverte che i Karstark tradiscono Stannis. Jon le dà in sposo Sigorn.',
+      it: 'La figlia di Rickard Karstark, rifugiatasi presso Jon per sottrarsi alle nozze forzate con Cregan Karstark. Lo avverte che i Karstark tradiscono Stannis. Jon le dà in sposo Sigorn.',
     },
   },
   jbSigorn321: {
@@ -33703,7 +33703,7 @@ const wall6 = {
   },
   otJanos272: {
     character: 'janos-slynt',
-    type: { en: 'Candidate', it: 'Candidato' },
+    type: { en: 'Rejected candidate', it: 'Candidato respinto' },
     summary: {
       en: 'The candidate Alliser and Bowen wanted Othell to back. Othell backed Jon instead.',
       it: 'Il candidato che Alliser e Bowen volevano far sostenere a Othell. Othell ha sostenuto invece Jon.',

@@ -155,10 +155,7 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 272,
     order: 51,
-    words: {
-      en: 'keeps the ravens at Castle Black',
-      it: 'si occupa dei corvi a Castello Nero',
-    },
+    words: { en: 'sent to the Citadel', it: 'mandato alla Cittadella' },
   },
   {
     owner: 'melisandre',
@@ -2342,13 +2339,10 @@ const REFRESHED: Refreshed[] = [
     person: 'samwell-tarly',
     unit: 'chapter',
     at: 272,
-    fresh: {
-      en: 'keeps the ravens at Castle Black',
-      it: 'si occupa dei corvi a Castello Nero',
-    },
+    fresh: { en: 'sent to the Citadel', it: 'mandato alla Cittadella' },
     stale: {
-      en: ['Craster marries his own daughters'],
-      it: ['Craster sposa le proprie figlie'],
+      en: ['Craster marries his own daughters', 'keeps the ravens'],
+      it: ['Craster sposa le proprie figlie', 'si occupa dei corvi'],
     },
   },
   {

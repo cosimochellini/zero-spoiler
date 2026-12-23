@@ -310,7 +310,7 @@ const wall = {
     type: { en: 'Protector', it: 'Protettore' },
     summary: {
       en: 'The Lord Commander, to whom she fled from a forced marriage. She warns Jon that the Karstarks mean to betray Stannis, and he weds her to Sigorn.',
-      it: 'Il Lord Comandante, da cui è fuggita per sottrarsi a nozze forzate. Lo avverte che i Karstark vogliono tradire Stannis, e Jon le dà in sposo Sigorn.',
+      it: 'Il Lord Comandante, presso cui si è rifugiata per sottrarsi a nozze forzate. Lo avverte che i Karstark vogliono tradire Stannis, e Jon le dà in sposo Sigorn.',
     },
   },
   akArnolf321: {
