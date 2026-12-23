@@ -3311,8 +3311,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.scarlett,
       role: { it: 'Madre di Rebecca', en: 'Rebecca’s mother' },
       log: {
-        it: 'Vendeva fiori in città insieme alla sua bambina, e poi mangiavano insieme. La notte in cui il palazzo andò a fuoco fuggì con lei, e dopo giorni senza cibo uscì da sola a cercare da mangiare e non tornò più viva. Un soldatino giocattolo la riportò alla figlia, e spiegò alla bambina che la madre era una persona importante: per questo il nuovo re cerca anche lei.',
-        en: 'She sold flowers in town with her little girl, and afterwards they ate together. The night the palace caught fire she fled with her, and after days without food she went out alone to find food and did not come back alive. A toy soldier carried her back to her daughter and told the girl that her mother was somebody important, which is why the new king is after her too.',
+        it: 'Vendeva fiori in città insieme alla sua bambina, e poi mangiavano insieme. La notte in cui il palazzo andò a fuoco fuggì con lei, e più tardi uscì da sola a cercare da mangiare e non tornò più viva. Un soldatino giocattolo la riportò alla figlia, e spiegò alla bambina che la madre era una persona importante: per questo il nuovo re cerca anche lei.',
+        en: 'She sold flowers in town with her little girl, and afterwards they ate together. The night the palace caught fire she fled with her, and later she went out alone to find food and did not come back alive. A toy soldier carried her back to her daughter and told the girl that her mother was somebody important, which is why the new king is after her too.',
       },
       status: [{ episode: 651, value: 'deceased' }],
       affiliation: [

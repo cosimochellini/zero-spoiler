@@ -128,6 +128,20 @@ const FACTS = [
     chapter: 817,
   },
   {
+    owner: 'ideo',
+    field: 'relationships',
+    shows: 'Jeet joins Ideo’s crew after the battle in Dressrosa.',
+    episode: 744,
+    chapter: 799,
+  },
+  {
+    owner: 'blue-gilly',
+    field: 'relationships',
+    shows: 'Blue Gilly joins Ideo’s crew after fighting in Dressrosa.',
+    episode: 744,
+    chapter: 799,
+  },
+  {
     owner: 'raizo',
     field: 'relationships',
     shows:

@@ -3207,6 +3207,16 @@ export const dressrosaRelationships = {
   'ideo': [
     { episode: 712, chapter: 772, value: [retained.ideoDellinger] },
     {
+      episode: 744,
+      chapter: 799,
+      value: [
+        retained.ideoGilly,
+        retained.ideoAbdullah,
+        retained.ideoJeet,
+        retained.ideoDellinger,
+      ],
+    },
+    {
       episode: 745,
       chapter: 800,
       value: [
@@ -3221,8 +3231,8 @@ export const dressrosaRelationships = {
   'blue-gilly': [
     { episode: 638, chapter: 709, value: [retained.gillyDagama] },
     {
-      episode: 745,
-      chapter: 800,
+      episode: 744,
+      chapter: 799,
       value: [
         retained.gillyIdeo,
         retained.gillyAbdullah,

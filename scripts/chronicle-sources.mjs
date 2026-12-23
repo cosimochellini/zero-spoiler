@@ -3056,7 +3056,7 @@ export const CHRONICLE_SOURCES = {
   'scarlett': {
     651: {
       source: 'https://onepiece.fandom.com/wiki/Episode_651',
-      note: 'Threshold entry (naming), moved from the issue candidate 675. Episode_651 and Chapter_721 Long Summaries: the flowers and the meal, the palace on fire, the flight, her leaving to find food, the toy soldier bringing back her body and the food, the mother an important person and Doflamingo after the girl. Scarlett page: the toy soldier helps them escape (chap=721 ep=651); two days on the run (no citation of its own). Only Episode_651 says two days without food (Chapter_721: she leaves for food and comes back days later), so the story says days. The line that says her name is unconfirmed; the gate stays. Chapter threshold 742, rounded up: the Chapter 721 summaries name her only in the editors’ words. Chapter 742 names her as the princess (Scarlett page chap=742 ep=675).',
+      note: 'Threshold entry (naming), moved from the issue candidate 675. Episode_651 and Chapter_721 Long Summaries: the flowers and the meal, the palace on fire, the flight, her leaving to find food, the toy soldier bringing back her body and the food, the mother an important person and Doflamingo after the girl. Scarlett page: the toy soldier helps them escape (chap=721 ep=651); two days on the run (no citation of its own). The two days without food are on Episode_651 only and are left out. The line that says her name is unconfirmed; the gate stays. Chapter threshold 742, rounded up: the Chapter 721 summaries name her only in the editors’ words. Chapter 742 names her as the princess (Scarlett page chap=742 ep=675).',
     },
     675: {
       source: 'https://onepiece.fandom.com/wiki/Episode_675',
