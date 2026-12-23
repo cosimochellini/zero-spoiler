@@ -5387,6 +5387,46 @@ const wall6 = {
       it: 'Il Lord Comandante, che lo ha mandato a sud sulla parola di Melisandre. La lettera di Ramsay Bolton a Jon sostiene che Mance è in gabbia a Grande Inverno.',
     },
   },
+  toMance272: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk.',
+      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero.',
+    },
+  },
+  toStannis272: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The king whose knights broke Tormund’s spearmen beneath the Wall.',
+      it: 'Il re i cui cavalieri hanno spezzato i lancieri di Tormund sotto la Barriera.',
+    },
+  },
+  vaMance272: {
+    character: 'mance-rayder',
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
+    summary: {
+      en: 'Her sister’s husband, a captive at Castle Black.',
+      it: 'Il marito di sua sorella, tenuto prigioniero a Castello Nero.',
+    },
+  },
+  vaMance282: {
+    character: 'mance-rayder',
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
+    summary: {
+      en: 'Her sister’s husband, burned in a cage before the free folk.',
+      it: 'Il marito di sua sorella, bruciato in una gabbia davanti al popolo libero.',
+    },
+  },
+  vaMance303: {
+    character: 'mance-rayder',
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
+    summary: {
+      en: 'Her sister’s husband. Melisandre spared him from the fire, and another man burned in his place.',
+      it: 'Il marito di sua sorella. Melisandre lo ha risparmiato dal fuoco, e al suo posto è bruciato un altro uomo.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season3Relationships = {
@@ -7320,6 +7360,19 @@ export const season3Relationships = {
         wall6.toStannis341,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall4.toJon217,
+        wall6.toMance272,
+        wall6.toStannis272,
+        wall4.toYgritte199,
+      ],
+    },
   ],
   // The show: "Dark Wings, Dark Words" (22) to "The Rains of Castamere"
   // (29), where Jon kills him. The books open him dead in Jon I (151): the
@@ -7500,6 +7553,46 @@ export const season3Relationships = {
         wall6.vaShireen325,
         wall6.vaTormund325,
         wall6.vaMance311,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall6.vaMance272,
+        wall4.vaJon219,
+        wall4.vaGilly219,
+        wall.valJarlDead,
+      ],
+    },
+    // Jon III (282): Mance burns, as the reader believes until Melisandre I.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall6.vaMance282,
+        wall4.vaJon219,
+        wall4.vaGilly219,
+        wall.valJarlDead,
+      ],
+    },
+    // Melisandre I (303): Mance lives.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall6.vaMance303,
+        wall4.vaJon219,
+        wall4.vaGilly219,
+        wall.valJarlDead,
       ],
     },
   ],

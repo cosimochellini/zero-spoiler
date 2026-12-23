@@ -167,15 +167,20 @@ drawn.
 
 ## Relationships (#1964)
 
-23 owners get stage-6 snapshots: 38 show entries and 55 book entries, 299 new
+23 owners get stage-6 snapshots: 40 show entries and 72 book entries, 331 new
 cards. The six records this filing opened get theirs in
 `season-6.relationships.ts`, in a `wall` block; a returning owner's stay in the
 module that filed it, in a `wall6` block. The Wall row of `STAGE_6_GROUPS` lists
-them; `thronesSeason6WallRelationships.test.ts` checks 93 steps, in both
+them; `thronesSeason6WallRelationships.test.ts` checks 202 steps, in both
 locales, at each pin and one before, and keeps each out of the other medium. It
 also keeps the books-only owners off show pages, opens each new record at its
 gate, and holds the pages of the hanged mutineers and of Ser Patrek from their
 deaths on.
+
+An owner's earlier-stage cards stay on the page until its first stage-6
+snapshot, so owners whose earlier cards would be false somewhere between the
+stage's start and that snapshot get an entry at the stage's first count (chapter
+272, episode 51) that makes them true for the whole stretch.
 
 Ordering: a show entry carries the Dance chapter its episode adapts (341 for 54,
 which adapts Jon XIII; 307 for 55, Jon VII; 344 otherwise); a book entry carries

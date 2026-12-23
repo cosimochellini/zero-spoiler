@@ -30292,7 +30292,7 @@ const wall5 = {
     type: { en: 'Master’s friend', it: 'Amico del padrone' },
     summary: {
       en: 'Jon’s friend. When two brothers beat Sam for defending Gilly, Ghost comes to their rescue.',
-      it: 'L’amico di Jon. Quando due confratelli picchiano Sam che difende Gilly, Ghost accorre in loro aiuto.',
+      it: 'L’amico di Jon. Quando due confratelli picchiano Sam che difende Gilly, Spettro accorre in loro aiuto.',
     },
   },
   ghJon50: {
@@ -33651,6 +33651,78 @@ const wall6 = {
     summary: {
       en: 'The brother who swore his vow beside Jon at the heart tree, with Othell as a witness. Jon has sent Sam south to the Citadel.',
       it: 'Il confratello che ha pronunciato i voti accanto a Jon davanti all’albero del cuore, con Othell come testimone. Jon lo ha mandato a sud, alla Cittadella.',
+    },
+  },
+  alJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander over Janos, though Alliser shouted against him.',
+      it: 'L’attendente scelto Lord Comandante al posto di Janos, nonostante le proteste di Alliser.',
+    },
+  },
+  alJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Candidate he backed', it: 'Candidato che ha sostenuto' },
+    summary: {
+      en: 'The candidate Alliser backed for Lord Commander, with a letter from Lord Tywin. Janos lost to Jon.',
+      it: 'Il candidato che Alliser ha sostenuto come Lord Comandante, con una lettera di Lord Tywin. Janos ha perso contro Jon.',
+    },
+  },
+  boJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander. Bowen and Alliser had pressed Othell to back Janos, with a letter from Lord Tywin.',
+      it: 'L’attendente scelto Lord Comandante. Bowen e Alliser avevano spinto Othell a sostenere Janos, con una lettera di Lord Tywin.',
+    },
+  },
+  boJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Candidate he backed', it: 'Candidato che ha sostenuto' },
+    summary: {
+      en: 'The candidate Bowen backed for Lord Commander after withdrawing his own name. Janos lost to Jon.',
+      it: 'Il candidato che Bowen ha sostenuto come Lord Comandante dopo aver ritirato il proprio nome. Janos ha perso contro Jon.',
+    },
+  },
+  boSam272: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The brother Bowen once sent to Maester Aemon’s library and rookery.',
+      it: 'Il confratello che Bowen ha mandato un tempo nella biblioteca e nella voliera di maestro Aemon.',
+    },
+  },
+  otJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward Othell backed at the choosing, now Lord Commander.',
+      it: 'L’attendente che Othell ha sostenuto alla scelta, ora Lord Comandante.',
+    },
+  },
+  otJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Candidate', it: 'Candidato' },
+    summary: {
+      en: 'The candidate Alliser and Bowen wanted Othell to back. Othell backed Jon instead.',
+      it: 'Il candidato che Alliser e Bowen volevano far sostenere a Othell. Othell ha sostenuto invece Jon.',
+    },
+  },
+  jaOthell272: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, whom Alliser and Bowen wanted to withdraw and back Janos. At the choosing Othell withdrew for Jon instead.',
+      it: 'Il Primo Costruttore, che Alliser e Bowen volevano far ritirare a favore di Janos. Alla scelta Othell si è ritirato invece a favore di Jon.',
+    },
+  },
+  jbStannis300: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, gone from the Wall to win the mountain clans and take Deepwood Motte, as Jon advised.',
+      it: 'Il re, partito dalla Barriera per conquistare i clan delle montagne e prendere Deepwood Motte, come gli ha consigliato Jon.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -40231,7 +40303,7 @@ export const season1Relationships = {
         wall6.jbLordOfBones300,
         wall6.jbArya300,
         wall6.jbMelisandre300,
-        wall6.jbStannis289,
+        wall6.jbStannis300,
       ],
     },
     {
@@ -41396,6 +41468,20 @@ export const season1Relationships = {
         wall3.alJeorPast,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.alJon272,
+        wall6.alJanos272,
+        wall6.alOthell300,
+        wall6.alLordOfBones300,
+        wall3.alJeorPast,
+      ],
+    },
   ],
   // The show names him at Castle Black as he leaves with Tyrion; the book
   // has him join the party on the road north (Tyrion II, chapter 14). Only
@@ -41809,6 +41895,21 @@ export const season1Relationships = {
         wall6.otAlliser311,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [wall6.otJon272, wall6.otAlliser311, wall6.otJanos272],
+    },
+    // Stage 6, the Wall (#1964): "The Red Woman" (51), with Sam gone south.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [wall5.otJon50, wall5.otAlliser50, wall5.otOlly50, wall6.otSam53],
+    },
   ],
   // Books only: his show gate (episode 41) is past the stage.
   'bowen-marsh': [
@@ -41914,6 +42015,20 @@ export const season1Relationships = {
         wall6.boOthell341,
         wall6.boTormund325,
         wall6.boLeathers311,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.boJon272,
+        wall6.boJanos272,
+        wall6.boOthell282,
+        wall6.boSam272,
+        wall3.boJeorPast,
       ],
     },
   ],
@@ -46812,6 +46927,20 @@ export const season1Relationships = {
         wall6.jaStannis279,
         wall6.jaAlliser279,
         wall4.jaBowen223,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall4.jaJon223,
+        wall4.jaStannis222,
+        wall6.jaOthell272,
+        wall4.jaBowen223,
+        wall4.jaAlliser213,
       ],
     },
   ],

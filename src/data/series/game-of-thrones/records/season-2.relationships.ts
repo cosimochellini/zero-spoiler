@@ -10046,8 +10046,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
-      en: 'The Lord Commander, who means to lead a rescue to Hardhome. With the queen, she urges him to leave the free folk there to their fate.',
-      it: 'Il Lord Comandante, che vuole guidare i soccorsi ad Aspra Dimora. Con la regina, lei lo esorta ad abbandonare al loro destino quelli rimasti lì.',
+      en: 'The Lord Commander. With the queen, she urges him to leave the free folk at Hardhome to their fate. After Ramsay’s letter Jon gives the rescue to Tormund and means to ride for Winterfell.',
+      it: 'Il Lord Comandante. Con la regina, lei lo esorta ad abbandonare al loro destino quelli rimasti ad Aspra Dimora. Dopo la lettera di Ramsay, Jon affida i soccorsi a Tormund e vuole partire per Grande Inverno.',
     },
   },
   mlMance341: {
@@ -10307,6 +10307,118 @@ const wall6 = {
     summary: {
       en: 'Jon, who has given up his command and left the Night’s Watch.',
       it: 'Jon, che ha rinunciato al comando e ha lasciato i Guardiani della notte.',
+    },
+  },
+  edJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The young steward who served Lord Commander Mormont, now Lord Commander himself.',
+      it: 'Il giovane attendente che ha servito il Lord Comandante Mormont, ora a sua volta Lord Comandante.',
+    },
+  },
+  edSam272: {
+    character: 'samwell-tarly',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'The steward who keeps the ravens at Castle Black, Jon’s friend.',
+      it: 'L’attendente che si occupa dei corvi a Castello Nero, amico di Jon.',
+    },
+  },
+  seStannis272: {
+    character: 'stannis-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband the king, gone north to save the Wall.',
+      it: 'Suo marito il re, partito verso nord per salvare la Barriera.',
+    },
+  },
+  seMelisandre272: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess who converted her to the Lord of Light, now with the king in the North.',
+      it: 'La sacerdotessa rossa che l’ha convertita al Signore della Luce, ora con il re nel Nord.',
+    },
+  },
+  seShireen272: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: { en: 'Her only daughter.', it: 'La sua unica figlia.' },
+  },
+  shEdric272: {
+    character: 'edric-storm',
+    type: { en: 'Playmate', it: 'Compagno di giochi' },
+    summary: {
+      en: 'King Robert’s bastard son, once her playmate on Dragonstone. Davos smuggled him away before Melisandre could burn him.',
+      it: 'Il figlio bastardo di re Robert, un tempo suo compagno di giochi a Roccia del Drago. Davos lo ha portato via di nascosto prima che Melisandre potesse bruciarlo.',
+    },
+  },
+  shSelyse272: {
+    character: 'selyse-baratheon',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother the queen, a follower of the Lord of Light.',
+      it: 'Sua madre la regina, seguace del Signore della Luce.',
+    },
+  },
+  shMelisandre272: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, gone north with the king.',
+      it: 'La sacerdotessa rossa, partita verso nord con il re.',
+    },
+  },
+  lbJon272: {
+    character: 'jon-snow',
+    type: { en: 'Crow he accused', it: 'Corvo che ha accusato' },
+    summary: {
+      en: 'The crow he took to Mance and bore witness against. Jon is now Lord Commander.',
+      it: 'Il corvo che ha portato da Mance e contro cui ha testimoniato. Ora Jon è Lord Comandante.',
+    },
+  },
+  lbJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Brother who mocked him', it: 'Confratello che lo ha deriso' },
+    summary: {
+      en: 'The brother who mocked him at Jon’s trial.',
+      it: 'Il confratello che lo ha deriso al processo di Jon.',
+    },
+  },
+  lbAlliser272: {
+    character: 'alliser-thorne',
+    type: {
+      en: 'Knight who brought him out',
+      it: 'Cavaliere che lo ha fatto testimoniare',
+    },
+    summary: {
+      en: 'The knight who brought him out as a witness against Jon.',
+      it: 'Il cavaliere che lo ha portato a testimoniare contro Jon.',
+    },
+  },
+  lbMance282: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken during the parley and burned in a cage at Castle Black.',
+      it: 'Il Re oltre la Barriera, catturato durante il colloquio e bruciato in una gabbia a Castello Nero.',
+    },
+  },
+  lbJon289: {
+    character: 'jon-snow',
+    type: { en: 'Keeper', it: 'Custode' },
+    summary: {
+      en: 'The Lord Commander, into whose keeping Stannis hands him.',
+      it: 'Il Lord Comandante, alla cui custodia Stannis lo affida.',
+    },
+  },
+  lbStannis289: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who hands him over to Jon.',
+      it: 'Il re, che lo affida a Jon.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -11386,6 +11498,20 @@ export const season2Relationships = {
         wall6.edSam307,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.edJon272,
+        wall6.edSam272,
+        wall3.edJeor177,
+        wall3.edCraster177,
+        wall3.edGrenn177,
+      ],
+    },
   ],
   // The show's Craster beats Jon and sends the Watch away in episodes 12–13;
   // those cards wait for Gilly's gate at 15, which they name her in. The
@@ -11997,6 +12123,46 @@ export const season2Relationships = {
         wall6.lbJon303,
         wall6.lbStannis303,
         wall4.lbYgritte199,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.lbJon272,
+        wall6.lbJanos272,
+        wall6.lbAlliser272,
+        wall4.lbYgritte199,
+        wall4.lbMance217,
+      ],
+    },
+    // Jon III (282): Mance burns, as the reader believes until Melisandre I.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall6.lbJon272,
+        wall6.lbJanos272,
+        wall6.lbAlliser272,
+        wall4.lbYgritte199,
+        wall6.lbMance282,
+      ],
+    },
+    // Jon IV (289): Stannis hands him over to Jon.
+    {
+      episode: 53,
+      chapter: 289,
+      source: 'chapter',
+      value: [
+        wall6.lbJon289,
+        wall6.lbStannis289,
+        wall6.lbMance282,
+        wall6.lbJanos272,
+        wall6.lbAlliser272,
       ],
     },
   ],
@@ -13938,6 +14104,20 @@ export const season2Relationships = {
         wall6.mlStannis303,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.mlStannis275,
+        wall5.mlJon231,
+        wall5.mlMance231,
+        wall5.mlAemon261,
+        wall6.mlDavos275,
+      ],
+    },
   ],
   'davos-seaworth': [
     {
@@ -14503,6 +14683,14 @@ export const season2Relationships = {
         wall6.seShireen316,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [wall6.seStannis272, wall6.seMelisandre272, wall6.seShireen272],
+    },
   ],
   'shireen-baratheon': [
     {
@@ -14622,6 +14810,20 @@ export const season2Relationships = {
         wall6.shWunWun316,
         wall6.shJon316,
         wall6.shStannis316,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.shEdric272,
+        wall6.shSelyse272,
+        wall6.shMelisandre272,
+        stormlands.shiStannis,
+        dragonstone3.shiCressenDead180,
       ],
     },
   ],

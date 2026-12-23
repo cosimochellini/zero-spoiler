@@ -531,6 +531,41 @@ const wall6 = {
       it: 'L’attendente che lo ha convinto a sostenere Jon alla scelta. Da allora Jon lo ha mandato a sud, alla Cittadella.',
     },
   },
+  cpJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The young brother he backed at the choosing, now Lord Commander.',
+      it: 'Il giovane confratello che ha sostenuto alla scelta, ora Lord Comandante.',
+    },
+  },
+  cpSam272: {
+    character: 'samwell-tarly',
+    type: {
+      en: 'Steward who won him over',
+      it: 'Attendente che lo ha convinto',
+    },
+    summary: {
+      en: 'The steward who talked him into backing Jon at the choosing.',
+      it: 'L’attendente che lo ha convinto a sostenere Jon alla scelta.',
+    },
+  },
+  cpJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Rival candidate', it: 'Candidato rivale' },
+    summary: {
+      en: 'The rival candidate at the choosing, who lost to Jon.',
+      it: 'Il candidato rivale alla scelta, sconfitto da Jon.',
+    },
+  },
+  cpStannis272: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who was angry at how long the Watch took to choose.',
+      it: 'Il re a Castello Nero, irritato per quanto i Guardiani della notte hanno impiegato a scegliere.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season4Relationships = {
@@ -713,6 +748,31 @@ export const season4Relationships = {
         wall6.cpJon330,
         wall6.cpJanos321,
         wall6.cpSam321,
+        wall6.cpStannis321,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.cpJon272,
+        wall6.cpSam272,
+        wall6.cpJanos272,
+        wall6.cpStannis272,
+      ],
+    },
+    // Jon IV (289): Stannis marches south from the Wall.
+    {
+      episode: 53,
+      chapter: 289,
+      source: 'chapter',
+      value: [
+        wall6.cpJon272,
+        wall6.cpSam321,
+        wall6.cpJanos321,
         wall6.cpStannis321,
       ],
     },
