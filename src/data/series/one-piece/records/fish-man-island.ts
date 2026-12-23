@@ -1241,6 +1241,7 @@ export const fishManIsland: OnePieceSaga = {
         },
         {
           episode: 553,
+          chapter: 633,
           value: {
             it: 'Regno di Ryugu, animale della principessa; un tempo dell’Armata di Nettuno',
             en: 'Ryugu Kingdom, the princess’s pet; formerly the Neptune Army’s',

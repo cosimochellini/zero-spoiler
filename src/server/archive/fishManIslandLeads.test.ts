@@ -364,4 +364,12 @@ describe('the Fish-Man Island dated steps', () => {
     ])
     expect(gatesOf('surume', 'origin')).toStrictEqual([[557, 636]])
   })
+
+  it('keeps Megalo’s Neptune Army past until 553/633', () => {
+    expect(gatesOf('megalo', 'affiliation')).toStrictEqual([
+      [530, 611],
+      [531, 620],
+      [553, 633],
+    ])
+  })
 })
