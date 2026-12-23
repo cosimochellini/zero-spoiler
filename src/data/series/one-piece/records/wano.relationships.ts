@@ -550,8 +550,8 @@ const links = {
     character: 'kinemon',
     type: { en: 'Childhood friend', it: 'Amico d’infanzia' },
     summary: {
-      en: 'Denjiro warns Kin’emon about the danger of the stolen white boar.',
-      it: 'Denjiro avverte Kin’emon del pericolo legato al cinghiale bianco rubato.',
+      en: 'Kin’emon and Denjiro both get by on the streets of the Flower Capital.',
+      it: 'Kin’emon e Denjiro si arrangiano entrambi per le strade della Capitale fiorita.',
     },
   },
   denjiroOden: {

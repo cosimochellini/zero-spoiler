@@ -119,7 +119,7 @@ const STORIES = [
   },
   {
     owner: 'kozuki-sukiyaki',
-    en: 'The tengu’s secret room',
+    en: 'Tenguyama’s real name',
     episode: 1080,
     chapter: 1053,
   },

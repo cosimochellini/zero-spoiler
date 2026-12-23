@@ -322,6 +322,19 @@ const KID_AND_LAW_BRING_HER_DOWN = {
 } satisfies Dated<Story>
 
 /** Toki sends the retainers into the future: Kozuki Hiyori, Kin’emon, Momonosuke. */
+// Orochi’s death, told the same on his chronicle and on Denjiro’s.
+export const LAST_HEAD = {
+  episode: 1075,
+  chapter: 1048,
+  value: {
+    title: { it: 'L’ultima testa', en: 'The last head' },
+    body: {
+      it: 'Bloccato sotto le macerie con un chiodo di agalmatolite nel corpo, Orochi supplica [[kozuki-hiyori|Hiyori]] di liberarlo, e lei rifiuta. La creatura di fuoco [[kazenbo|Kazenbo]], a cui ordina di bruciarla, dà fuoco a lui. In fiamme, con una sola testa di serpente rimasta, Orochi si avventa su Hiyori. Denjiro arriva in tempo e gli taglia quell’ultima testa. In tutta Wano, sulle lanterne della Festa del Fuoco, la gente ha scritto i suoi desideri. Uno chiede che Orochi sparisca.',
+      en: 'Pinned under the rubble with a seastone nail in his body, Orochi begs [[kozuki-hiyori|Hiyori]] to set him free, and she refuses. The fire creature [[kazenbo|Kazenbo]], which he orders to burn her, sets him alight instead. Burning, with a single serpent head left, Orochi goes for Hiyori. Denjiro arrives in time and cuts that last head off. All across Wano, people have written their wishes on the lanterns of the Fire Festival. One asks for Orochi to disappear.',
+    },
+  },
+} satisfies Dated<Story>
+
 export const GIRL_IN_FIRE = {
   episode: 910,
   value: {
@@ -330,8 +343,8 @@ export const GIRL_IN_FIRE = {
       en: 'The girl left in the fire',
     },
     body: {
-      it: 'Vent’anni fa, dopo l’esecuzione del loro signore nella capitale, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] e [[kiku|Kiku]] si aprono la strada a colpi di spada fin dentro il castello a cui [[kaido|Kaido]] ha dato fuoco. Dentro trovano Momonosuke, la sua sorellina Hiyori e la loro madre, intrappolati dalle fiamme. La madre non vuole andarsene: viene da un passato lontanissimo, dice, e qui il suo viaggio finisce; i samurai devono invece andare avanti, nel futuro, e badare a Momonosuke. Lui la supplica di lasciarlo con lei. Poi il fuoco sparisce, e con lui il castello: i cinque si ritrovano a Kuri accanto alle proprie vecchie tombe, a chiamare la madre del bambino e Hiyori.',
-      en: 'Twenty years ago, after their lord’s execution in the capital, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] and [[kiku|Kiku]] cut their way into the castle [[kaido|Kaido]] has set on fire. Inside they find Momonosuke, his little sister Hiyori and their mother, trapped by the flames. Their mother will not leave: she has come from far in the past, she says, and her journey ends here; the samurai are to go forward into the future instead, and look after Momonosuke. He begs to stay with her. Then the fire is gone, and so is the castle: the five of them stand in Kuri beside their own old graves, calling for the boy’s mother and for Hiyori.',
+      it: 'Vent’anni fa, dopo l’esecuzione del loro signore nella capitale, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] e [[kiku|Kiku]] si aprono la strada a colpi di spada fin dentro il suo castello in fiamme. Dentro trovano Momonosuke, la sua sorellina Hiyori e la loro madre, intrappolati dal fuoco. La madre non vuole andarsene: intende finire qui i suoi giorni. Con un potere tutto suo manda i samurai e Momonosuke avanti nel futuro, lontano dalle fiamme. I cinque si ritrovano tra le rovine del castello, dove li aspettano le loro stesse vecchie tombe.',
+      en: 'Twenty years ago, after their lord’s execution in the capital, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] and [[kiku|Kiku]] cut their way into his burning castle. Inside they find Momonosuke, his little sister Hiyori and their mother, trapped by the flames. Their mother will not leave: she means to meet her end here. With a power of her own, she sends the samurai and Momonosuke forward into the future, away from the fire. The five of them find themselves among the ruins of the castle, where their own old graves stand.',
     },
   },
 } satisfies Dated<Story>
@@ -813,12 +826,12 @@ export const wanoChronicles = {
     GIRL_IN_FIRE,
     {
       episode: 935,
-      chapter: 943,
+      chapter: 938,
       value: {
         title: { it: 'Il segreto dell’oiran', en: 'The oiran’s secret' },
         body: {
-          it: 'Colpita da [[kyoshiro|Kyoshiro]] al banchetto dello shogun e pianta da tutta la capitale, l’oiran [[komurasaki|Komurasaki]] è viva, e fugge con [[toko|O-Toko]] dal sicario mandato a ucciderle. Sul ponte di Ringo [[roronoa-zoro|Zoro]] abbatte l’assassino e crolla con una lama nella spalla. In una capanna del cimitero settentrionale lei gli cura la ferita con l’olio di rospo, lo trattiene quando vuole inseguire [[gyukimaru|Gyukimaru]] e Shusui, e gli dà da mangiare. Hanno fatto infuriare [[kurozumi-orochi|Orochi]], spiega, e a Wano questo vuol dire morire. Poi gli confida un segreto: cerca il fratello maggiore da cui è stata separata anni fa, [[momonosuke|Kozuki Momonosuke]]. Lei è sua sorella, Hiyori.',
-          en: 'Cut down by [[kyoshiro|Kyoshiro]] at the shogun’s banquet and mourned by the whole capital, the oiran [[komurasaki|Komurasaki]] is alive, running with [[toko|Toko]] from the assassin sent after them. On the bridge at Ringo [[roronoa-zoro|Zoro]] beats the killer and collapses with a blade in his shoulder. In a hut in the northern graveyard she dresses the wound with toad oil, holds him back when he tries to chase [[gyukimaru|Gyukimaru]] and Shusui, and feeds him. They angered [[kurozumi-orochi|Orochi]], she explains, and in Wano that means death. Then she trusts him with a secret: she is searching for the older brother she lost years ago, [[momonosuke|Kozuki Momonosuke]]. She is his sister, Hiyori.',
+          it: 'Colpita da [[kyoshiro|Kyoshiro]] al banchetto dello shogun e pianta da tutta la capitale, l’oiran [[komurasaki|Komurasaki]] è viva, e fugge con [[toko|O-Toko]] da un sicario. Sul ponte di Ringo [[roronoa-zoro|Zoro]] abbatte l’assassino e crolla con una ferita alla spalla. Le due lo portano in una capanna e lo curano, e quando lui vuole andare a riprendersi la sua spada, Shusui, prima di essere guarito, Komurasaki lo trattiene. Lei e O-Toko hanno fatto infuriare [[kurozumi-orochi|Orochi]], spiega, ed è per questo che il sicario dava loro la caccia. Poi gli confida un segreto: è Hiyori, la sorella minore di [[momonosuke|Kozuki Momonosuke]], che lui ha perso da tempo.',
+          en: 'Cut down by [[kyoshiro|Kyoshiro]] at the shogun’s banquet and mourned by the whole capital, the oiran [[komurasaki|Komurasaki]] is alive, fleeing with [[toko|Toko]] from an assassin. On the bridge at Ringo [[roronoa-zoro|Zoro]] beats the killer and collapses with a wound in his shoulder. The two take him to a hut and tend the wound, and when he tries to go after his sword, Shusui, before it has healed, Komurasaki holds him back. She and Toko have angered [[kurozumi-orochi|Orochi]], she explains, and that is why the assassin was after them. Then she trusts him with a secret: she is Hiyori, the younger sister of [[momonosuke|Kozuki Momonosuke]], long lost to him.',
         },
       },
     },
@@ -835,11 +848,12 @@ export const wanoChronicles = {
     },
     {
       episode: 1071,
+      chapter: 1044,
       value: {
-        title: { it: 'La canzone che Oden amava', en: 'The song Oden loved' },
+        title: { it: 'Nessuna pietà per Orochi', en: 'No mercy for Orochi' },
         body: {
-          it: 'Nel deposito del tesoro di Onigashima il soffitto è crollato su [[kurozumi-orochi|Orochi]], e la donna mascherata al suo fianco, la sua [[komurasaki|Komurasaki]], gli ha piantato addosso un chiodo di kairoseki perché non possa trasformarsi. Gli suona la canzone che [[kozuki-oden|Oden]] amava. Orochi giura di aver voluto bene anche lui a Oden e la supplica di liberarlo. Lei gli ricorda che suo padre la promessa l’ha mantenuta: cinque anni a fare lo stolto ballando, nemmeno una scusa con la sua famiglia, un’ora nell’olio bollente con il sorriso sulle labbra. Poi gli dice il suo nome, Kozuki Hiyori. Orochi ordina a una creatura di fuoco di [[kanjuro|Kanjuro]] di bruciarla, ma quella dà fuoco a lui. Un’alba verrà di sicuro, gli dice lei: i Kozuki mantengono le promesse.',
-          en: 'In the treasure repository on Onigashima the ceiling has come down on [[kurozumi-orochi|Orochi]], and the masked woman at his side, his [[komurasaki|Komurasaki]], has driven a seastone nail into him so that he cannot transform. She plays him the song [[kozuki-oden|Oden]] loved. Orochi swears he loved Oden too and begs to be set free. She reminds him that her father kept his promise: five years of playing the fool and dancing, not one excuse to his family, an hour in the boiling oil with a smile on his face. Then she gives her name, Kozuki Hiyori. Orochi orders a fiery creature of [[kanjuro|Kanjuro]]’s to burn her, but it sets him alight instead. A dawn will surely come, she tells him: the Kozuki keep their promises.',
+          it: 'Nel deposito del tesoro di Onigashima [[kurozumi-orochi|Orochi]] è bloccato sotto le macerie, con il chiodo di agalmatolite che la sua [[komurasaki|Komurasaki]] gli ha piantato addosso. Non può trasformarsi, e la supplica di liberarlo. Ma lei è Hiyori, la figlia di [[kozuki-oden|Oden]], e non gli perdona quello che ha fatto a suo padre e a Wano. Rifiuta. Appare una creatura di fuoco ridotta a una fiammella, e Orochi le ordina di bruciare la ragazza. Le fiamme, invece, avvolgono lui.',
+          en: 'In the treasure repository on Onigashima, [[kurozumi-orochi|Orochi]] is pinned under the rubble, with the seastone nail his [[komurasaki|Komurasaki]] drove into him. He cannot transform, and he begs her to set him free. But she is Hiyori, [[kozuki-oden|Oden]]’s daughter, and she does not forgive what he did to her father and to Wano. She refuses. A creature of fire, shrunk to a small wisp, appears, and Orochi orders it to burn her. The flames take him instead.',
         },
       },
     },
@@ -847,11 +861,12 @@ export const wanoChronicles = {
   'denjiro': [
     {
       episode: 960,
+      chapter: 960,
       value: {
         title: { it: 'L’orfano e la pentola', en: 'The orphan and the pot' },
         body: {
-          it: 'Un orfano della Capitale fiorita che vive di espedienti: paga una pentola piccola, poi dice che gli serviva quella grande e conta come resto del prezzo la piccola che restituisce. Quando [[kinemon|Kin’emon]] arriva con un cinghiale bianco da portare al boss dei Kurokoma per farci una fortuna, Denjiro gli dice di sbarazzarsene: i Kurokoma vogliono usarlo come esca per distruggere la famiglia di [[hyogoro|Hyogoro]]. Secondo un documento antico il genitore del cinghialino è un cinghiale bianco grande come una montagna, il dio della montagna, che secoli fa rase al suolo un’intera regione in una notte, e dovunque sia il suo piccolo, lui arriva alla carica. È già lì. Poi si fa avanti [[kozuki-oden|Kozuki Oden]] e chiede il cinghiale.',
-          en: 'An orphan of the Flower Capital living on his wits, he pays for a small pot, says he needed the big one after all, and counts the small pot he hands back as the rest of the price. When [[kinemon|Kin’emon]] turns up with a white boar he means to take to the Kurokoma boss for a fortune, Denjiro tells him to get rid of it: the Kurokoma want it as a decoy to destroy the [[hyogoro|Hyogoro]] Family. An old document says the piglet’s parent is a white boar the size of a mountain, the mountain god, which once flattened a whole region in a night, and wherever its young is, it comes charging. It is already here. Then [[kozuki-oden|Kozuki Oden]] steps in and asks for the boar.',
+          it: 'Orfano della Capitale fiorita che si arrangia rubacchiando, Denjiro imbroglia un bottegaio su una pentola. [[kinemon|Kin’emon]] ha messo le mani su un cucciolo di cinghiale bianco e l’ha portato nella capitale per ricavarne dei soldi. Il genitore del cucciolo, un gigante chiamato il dio della montagna, arriva in città a cercarlo e travolge le strade. Poi si fa avanti [[kozuki-oden|Kozuki Oden]] e chiede a Kin’emon di dargli il cinghialino.',
+          en: 'An orphan of the Flower Capital who steals to survive, Denjiro cheats a shopkeeper over a pot. [[kinemon|Kin’emon]] has got hold of a baby white boar and brought it to the capital to make money from it. The boar’s parent, a giant called the mountain god, comes into town looking for its young and rampages through the streets. Then [[kozuki-oden|Kozuki Oden]] steps in and asks Kin’emon to give him the little boar.',
         },
       },
     },
@@ -861,22 +876,12 @@ export const wanoChronicles = {
       value: {
         title: { it: 'L’uomo dietro Kyoshiro', en: 'The man behind Kyoshiro' },
         body: {
-          it: 'Dopo la morte di [[kozuki-oden|Oden]], Denjiro si chiude in una capanna finché la rabbia non gli ha cambiato il volto fino a renderlo irriconoscibile. Ne esce come [[kyoshiro|Kyoshiro]], si fa una famiglia tutta sua, prende il posto di [[hyogoro|Hyogoro]] come boss della yakuza della capitale e diventa la guardia di [[kurozumi-orochi|Orochi]], mentre di notte, come il ladro Ushimitsu Kozo, svuota i magazzini e distribuisce il denaro nel quartiere di Ebisu. Quando alla sua porta si presenta una bambina affamata, la riconosce subito: è [[kozuki-hiyori|Hiyori]], scappata da [[kawamatsu|Kawamatsu]] perché lui non morisse di fame per lei. Le rivela di essere Denjiro dei Nove Foderi Rossi, giura di proteggerla, le dà il nome di [[komurasaki|Komurasaki]] e le fa portare sangue finto, per il giorno in cui Orochi dovrà crederla morta.',
-          en: 'After [[kozuki-oden|Oden]]’s death Denjiro shuts himself in a cabin until rage has changed his face past recognising. He comes out as [[kyoshiro|Kyoshiro]], gathers a family of his own, takes [[hyogoro|Hyogoro]]’s place as the capital’s yakuza boss and becomes [[kurozumi-orochi|Orochi]]’s guard, while by night, as the thief Ushimitsu Kozo, he robs storehouses and hands the money out in Ebisu Town. When a starving girl turns up at his door, he knows her at once: [[kozuki-hiyori|Hiyori]], who ran from [[kawamatsu|Kawamatsu]] so that he would not starve for her. He tells her he is Denjiro of the Nine Red Scabbards, swears to protect her, names her [[komurasaki|Komurasaki]] and has her carry fake blood, for the day Orochi must believe her dead.',
+          it: 'Dopo la morte di [[kozuki-oden|Oden]], il dolore e la rabbia fanno di Denjiro un altro uomo. Prende il nome di [[kyoshiro|Kyoshiro]], mette insieme una famiglia tutta sua e, da boss della yakuza, si finge fedele a [[kurozumi-orochi|Orochi]], mentre di notte è il ladro Ushimitsu Kozo. Tempo dopo [[kozuki-hiyori|Hiyori]], che ha lasciato [[kawamatsu|Kawamatsu]], arriva da lui, e Denjiro la riconosce subito. La accoglie, la cresce e ne fa l’oiran [[komurasaki|Komurasaki]]. Le fa portare addosso del sangue finto, per il giorno in cui dovrà fingersi morta.',
+          en: 'After [[kozuki-oden|Oden]]’s death, grief and rage turn Denjiro into another man. He takes the name [[kyoshiro|Kyoshiro]], gathers a family of his own and, as a yakuza boss, feigns loyalty to [[kurozumi-orochi|Orochi]], while by night he is the thief Ushimitsu Kozo. Later [[kozuki-hiyori|Hiyori]], who has left [[kawamatsu|Kawamatsu]], reaches him, and he knows her at once. He takes her in, raises her and makes her the oiran [[komurasaki|Komurasaki]]. He has her carry fake blood, for the day she needs to fake her death.',
         },
       },
     },
-    {
-      episode: 1076,
-      chapter: 1049,
-      value: {
-        title: { it: 'Dopo tanto tempo', en: 'After so long' },
-        body: {
-          it: 'Libero dal chiodo di kairoseki, a [[kurozumi-orochi|Orochi]] resta una sola testa di serpente, e vuole portarsi dietro [[kozuki-hiyori|Hiyori]]: berranno di nuovo insieme nella prossima vita, dice, e nessuno deve prendere alla leggera il rancore dei Kurozumi. Denjiro raggiunge il deposito del tesoro in tempo e gli taglia quell’ultima testa. Poi stringe Hiyori tra le braccia. Ha sopportato tanto, le dice, e per così tanto tempo. Per anni l’ha cresciuta nella capitale sotto un altro nome, e ha nascosto il proprio dietro un altro volto.',
-          en: 'Freed of the seastone nail, [[kurozumi-orochi|Orochi]] has one serpent head left, and he means to take [[kozuki-hiyori|Hiyori]] with him: they will drink together again in the next life, he says, and nobody should take the Kurozumi grudge lightly. Denjiro reaches the treasure repository in time and cuts that last head off. Then he takes Hiyori in his arms. She has endured a great deal, he tells her, and for such a long time. For years he raised her in the capital under another name, and hid his own behind another face.',
-        },
-      },
-    },
+    LAST_HEAD,
   ],
   'kozuki-sukiyaki': [
     {
@@ -885,8 +890,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Un avviso di ripudio', en: 'A notice of disavowal' },
         body: {
-          it: 'Nel castello dello shogun uno scrivano riferisce a Kozuki Sukiyaki, shogun del Paese di Wano, che suo figlio [[kozuki-oden|Oden]] ha fallito ancora una volta il tentativo di lasciare il paese ed è tornato vivo, poi gli legge l’intera vita di Oden: una balia scaraventata dall’altra parte della stanza prima del suo primo compleanno, un orso abbattuto con un masso a quattro anni, una bisca data alle fiamme, un fiume deviato verso la capitale che l’ha allagata, un harem in un tempio di montagna e la guerra che ne è seguita. Sukiyaki ne ha abbastanza. Non vuole commenti, soltanto una lettera da consegnare a suo figlio: un avviso di ripudio. Rompe ogni legame con lui.',
-          en: 'In the shogun’s castle a scribe tells Kozuki Sukiyaki, shogun of Wano, that his son [[kozuki-oden|Oden]] has failed to leave the country yet again and come back alive, then reads out the whole of Oden’s life: a nanny thrown across the room before his first birthday, a bear felled with a boulder at four, a gambling parlour set on fire, a river turned towards the capital that flooded it, a harem at a mountain temple and the war it started. Sukiyaki has heard enough. He wants no commentary, only a letter delivered to his son: a notice of disavowal. He is breaking off all ties with him.',
+          it: 'Nella Capitale fiorita un attendente elenca a Kozuki Sukiyaki, shogun del Paese di Wano, le imprese di suo figlio [[kozuki-oden|Oden]]: una balia scaraventata da Oden ancora in fasce, risse con i giocatori d’azzardo, un fiume deviato verso la capitale, la guerra dell’harem che ha scatenato e un altro tentativo di lasciare il paese. Oden ha ormai diciotto anni. Sukiyaki ne ha abbastanza. Manda al figlio un avviso di ripudio e rompe ogni legame con lui.',
+          en: 'In the Flower Capital an aide recounts to Kozuki Sukiyaki, shogun of Wano, the deeds of his son [[kozuki-oden|Oden]]: a nurse thrown by Oden while he was still a baby, fights with gamblers, a river turned towards the capital, the Harem War he set off and yet another attempt to leave the country. Oden is now eighteen. Sukiyaki has had enough. He sends his son a notice of disavowal and breaks off all ties with him.',
         },
       },
     },
@@ -896,8 +901,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il reggente dello shogun', en: 'The shogun’s proxy' },
         body: {
-          it: 'Anni prima un uomo con il volto di [[kozuki-oden|Oden]] si presenta al castello e chiede a Sukiyaki di prendere [[kurozumi-orochi|Orochi]] al suo servizio; Sukiyaki accetta. Non è Oden ma la vecchia che ha trovato Orochi: lei può prendere il volto di chiunque. Anni dopo, con il volto dello shogun malato, è lei a parlare ai daimyo: sarà Oden, lontano per mare, a succedergli, e finché Oden non torna Orochi governerà al suo posto come reggente. I daimyo credono che sia la decisione dello shogun. Poi la notizia della morte di Sukiyaki si sparge per tutto il Paese di Wano.',
-          en: 'Years before, a man with [[kozuki-oden|Oden]]’s face comes to the castle and asks Sukiyaki to take [[kurozumi-orochi|Orochi]] into his service; Sukiyaki agrees. It is not Oden but the old woman who found Orochi, who can wear anyone’s face. Years later, wearing the face of the ailing shogun, it is she who speaks to the daimyo: Oden, away at sea, is to succeed him, and until Oden returns Orochi will rule in his place as proxy. The daimyo take it for the shogun’s decision. Then news of Sukiyaki’s death spreads across Wano.',
+          it: 'Anni prima un uomo con il volto di [[kozuki-oden|Oden]] si presenta al castello e chiede a Sukiyaki di prendere [[kurozumi-orochi|Orochi]] al suo servizio; Sukiyaki accetta. Non è Oden ma la vecchia che ha trovato Orochi: lei può prendere il volto di chiunque. Anni dopo, mentre Oden è lontano per mare, la vecchia prende il volto dello shogun malato, e Orochi viene nominato reggente per governare al posto di Oden. Poi la notizia della morte di Sukiyaki si sparge per tutto il Paese di Wano.',
+          en: 'Years before, a man with [[kozuki-oden|Oden]]’s face comes to the castle and asks Sukiyaki to take [[kurozumi-orochi|Orochi]] into his service; Sukiyaki agrees. It is not Oden but the old woman who found Orochi, who can wear anyone’s face. Years later, with Oden away at sea, she takes the face of the ailing shogun, and Orochi is made proxy to rule in Oden’s place. Then news of Sukiyaki’s death spreads across Wano.',
         },
       },
     },
@@ -906,12 +911,12 @@ export const wanoChronicles = {
       chapter: 1053,
       value: {
         title: {
-          it: 'La stanza segreta del tengu',
-          en: 'The tengu’s secret room',
+          it: 'Il vero nome di Tengu Yama',
+          en: 'Tenguyama’s real name',
         },
         body: {
-          it: 'Cercando il Poneglifo di Wano, [[nico-robin|Robin]] ne trova uno in una stanza nascosta piena di bambole kokeshi, e accanto [[tenguyama-hitetsu|Hitetsu]], lo spadaio con la maschera da tengu, ad aspettarla. È la sua stanza segreta per gli hobby, dice, e il posto dove è rimasto rinchiuso per anni. Poi le rivela chi è: Kozuki Sukiyaki, ex shogun del Paese di Wano, il padre di [[kozuki-oden|Oden]]. [[momonosuke|Momonosuke]] non lo sa, e non glielo dirà. È stato lui a lasciare il paese a [[kurozumi-orochi|Orochi]], e quando è uscito da quella stanza, vivo per miracolo, Oden era morto e Wano era cambiata. Ha pensato di aprirsi il ventre lì stesso, ma si è nascosto, per una missione che gli restava da compiere. Robin gli chiede di Pluton; è qui, conferma lui.',
-          en: 'Searching Wano for its Poneglyph, [[nico-robin|Robin]] finds one in a hidden room lined with kokeshi dolls, and [[tenguyama-hitetsu|Hitetsu]], the swordsmith in the tengu mask, waiting beside it. It is his secret hobby room, he says, and the place where he was confined for years. Then he tells her who he is: Kozuki Sukiyaki, former shogun of Wano, [[kozuki-oden|Oden]]’s father. [[momonosuke|Momonosuke]] does not know, and will not be told. It was he who let [[kurozumi-orochi|Orochi]] take the country, and when he got out of that room, barely alive, Oden was dead and Wano was changed. He thought of cutting his stomach on the spot, but hid instead, for a mission still left to him. Robin asks about Pluton; it is here, he confirms.',
+          it: 'Cercando il Poneglifo di Wano, [[nico-robin|Robin]] lo trova, e lì la raggiunge [[tenguyama-hitetsu|Hitetsu]], lo spadaio di Amigasa. Lui le rivela chi è: Kozuki Sukiyaki, ex shogun del Paese di Wano e padre di [[kozuki-oden|Oden]]. I Kurozumi lo hanno tenuto prigioniero per anni. Quando finalmente è riuscito a fuggire e ha visto che cosa [[kurozumi-orochi|Orochi]] aveva fatto del paese, si è nascosto. Robin gli chiede di Pluton, l’arma ancestrale, e lui conferma che si trova a Wano.',
+          en: 'Searching Wano for its Poneglyph, [[nico-robin|Robin]] finds it, and [[tenguyama-hitetsu|Hitetsu]], the swordsmith of Amigasa, comes upon her there. He reveals who he is: Kozuki Sukiyaki, former shogun of Wano and [[kozuki-oden|Oden]]’s father. The Kurozumi held him prisoner for years. When at last he got away and saw what [[kurozumi-orochi|Orochi]] had done to the country, he went into hiding. Robin asks about Pluton, the ancient weapon, and he confirms that it is in Wano.',
         },
       },
     },
@@ -922,18 +927,19 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il daimyo con la volpe', en: 'The daimyo with the fox' },
         body: {
-          it: '[[kawamatsu|Kawamatsu]] racconta la storia di Ringo: come la vicina Hakumai, la regione del nord era governata dal clan Shimotsuki, e il suo daimyo, Shimotsuki Ushimaru, aveva una volpe come compagna. Anni dopo la morte del daimyo, Kawamatsu ha ritrovato quella volpe, [[gyukimaru|Onimaru]], che da sola respingeva ancora i ladri di tombe alle Tombe Eterne, dove ogni tomba è segnata dalla spada di chi vi riposa. Alla fine la volpe ha lasciato che Kawamatsu raccogliesse quelle spade per la battaglia che verrà.',
-          en: '[[kawamatsu|Kawamatsu]] tells the story of Ringo: like neighbouring Hakumai, the northern region was governed by the Shimotsuki Clan, and its daimyo, Shimotsuki Ushimaru, had a fox for a companion. Years after the daimyo’s death, Kawamatsu found that fox, [[gyukimaru|Onimaru]], still fighting off grave robbers alone at the Eternal Graves, where each grave is marked by the sword of the one who lies there. In the end the fox let Kawamatsu gather those swords for the battle to come.',
+          it: '[[kawamatsu|Kawamatsu]] racconta la storia di Ringo e del suo daimyo, Shimotsuki Ushimaru, che aveva una volpe come compagna. Anni dopo la morte del daimyo, Kawamatsu ha ritrovato quella volpe, [[gyukimaru|Onimaru]], che da sola respingeva ancora i ladri di tombe alle Tombe Eterne, dove ogni tomba è segnata dalla spada di chi vi riposa. Alla fine la volpe ha lasciato che Kawamatsu raccogliesse quelle spade per la battaglia che verrà.',
+          en: '[[kawamatsu|Kawamatsu]] tells the story of Ringo and its daimyo, Shimotsuki Ushimaru, who had a fox for a companion. Years after the daimyo’s death, Kawamatsu found that fox, [[gyukimaru|Onimaru]], still fighting off grave robbers alone at the Eternal Graves, where each grave is marked by the sword of the one who lies there. In the end the fox let Kawamatsu gather those swords for the battle to come.',
         },
       },
     },
     {
       episode: 1046,
+      chapter: 1023,
       value: {
         title: { it: 'Lo stesso modo di tirare', en: 'The same swordplay' },
         body: {
-          it: '[[kawamatsu|Kawamatsu]] e [[hyogoro|Hyogoro]] guardano [[roronoa-zoro|Zoro]] battersi accanto a [[sanji|Sanji]] contro [[king|King]] e [[queen|Queen]], con Enma in pugno, e Kawamatsu confessa che c’era un motivo se non ha fermato [[kozuki-hiyori|Hiyori]] quando gliel’ha data. Hyogoro lo ha capito da solo: quel pirata venuto da fuori è identico al daimyo di Ringo, Shimotsuki Ushimaru, da giovane. Kawamatsu aggiunge che la somiglianza arriva fino al modo di tirare di spada. Ushimaru discendeva dal leggendario samurai [[ryuma|Ryuma]] ed era un grande spadaccino; che sia stato proprio quello straniero a riportare Shusui a Wano sembra loro un segno del destino, e anche Ryuma, come lui, aveva un occhio solo.',
-          en: '[[kawamatsu|Kawamatsu]] and [[hyogoro|Hyogoro]] watch [[roronoa-zoro|Zoro]] fight beside [[sanji|Sanji]] against [[king|King]] and [[queen|Queen]], Enma in his hand, and Kawamatsu admits there was a reason he did not stop [[kozuki-hiyori|Hiyori]] giving it to him. Hyogoro has seen it for himself: the pirate from abroad looks just like the daimyo of Ringo, Shimotsuki Ushimaru, in his youth. Kawamatsu adds that the likeness goes all the way down to his swordplay. Ushimaru was a descendant of the legendary samurai [[ryuma|Ryuma]], and a great swordsman; that this foreigner is the one who brought Shusui back to Wano feels to them like fate, and Ryuma, like him, had only one eye.',
+          it: '[[kawamatsu|Kawamatsu]] e [[hyogoro|Hyogoro]] guardano [[roronoa-zoro|Zoro]] battersi accanto a [[sanji|Sanji]] contro [[king|King]] e [[queen|Queen]], e in lui rivedono l’ex daimyo di Ringo, Shimotsuki Ushimaru, fin nel modo di tirare di spada. Ushimaru discendeva dal leggendario samurai [[ryuma|Ryuma]]. Zoro è anche quello che ha riportato Shusui a Wano, e Kawamatsu ci vede la mano del destino.',
+          en: '[[kawamatsu|Kawamatsu]] and [[hyogoro|Hyogoro]] watch [[roronoa-zoro|Zoro]] fight beside [[sanji|Sanji]] against [[king|King]] and [[queen|Queen]], and in him they see Ringo’s former daimyo, Shimotsuki Ushimaru, down to the way he handles a sword. Ushimaru was a descendant of the legendary samurai [[ryuma|Ryuma]]. Zoro is also the one who brought Shusui back to Wano, and Kawamatsu sees the hand of fate in it.',
         },
       },
     },
@@ -1461,17 +1467,7 @@ export const wanoChronicles = {
         },
       },
     },
-    {
-      episode: 1075,
-      chapter: 1048,
-      value: {
-        title: { it: 'L’ultima testa', en: 'The last head' },
-        body: {
-          it: 'Bloccato sotto le macerie con un chiodo di agalmatolite nel corpo, Orochi supplica [[kozuki-hiyori|Hiyori]] di liberarlo, e lei rifiuta. La creatura di fuoco [[kazenbo|Kazenbo]], a cui ordina di bruciarla, dà fuoco a lui. In fiamme, con una sola testa di serpente rimasta, Orochi si avventa su Hiyori. [[denjiro|Denjiro]] arriva in tempo e gli taglia quell’ultima testa. In tutta Wano, sulle lanterne della Festa del Fuoco, la gente ha scritto i suoi desideri. Uno chiede che Orochi sparisca.',
-          en: 'Pinned under the rubble with a seastone nail in his body, Orochi begs [[kozuki-hiyori|Hiyori]] to set him free, and she refuses. The fire creature [[kazenbo|Kazenbo]], which he orders to burn her, sets him alight instead. Burning, with a single serpent head left, Orochi goes for Hiyori. [[denjiro|Denjiro]] arrives in time and cuts that last head off. All across Wano, people have written their wishes on the lanterns of the Fire Festival. One asks for Orochi to disappear.',
-        },
-      },
-    },
+    LAST_HEAD,
   ],
   'page-one': [
     HUNTING_THE_SOBA_SELLER,

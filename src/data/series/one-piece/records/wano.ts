@@ -685,8 +685,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 960,
       name: { it: 'Denjiro', en: 'Denjiro' },
       summary: {
-        it: 'Un orfano sveglio della Capitale fiorita, con gli occhiali scuri e il codino, che imbroglia un bottegaio su una pentola e avverte un amico di un cinghiale rubato.',
-        en: 'A sharp orphan of the Flower Capital, in dark glasses and a ponytail, who cheats a shopkeeper over a pot and warns a friend about a stolen boar.',
+        it: 'Un orfano sveglio della Capitale fiorita, con gli occhiali scuri e il codino, che si arrangia come può e imbroglia un bottegaio su una pentola.',
+        en: 'A sharp orphan of the Flower Capital, in dark glasses and a ponytail, who gets by as he can and cheats a shopkeeper over a pot.',
       },
       visual: { art: 'denjiro', tint: 'cyan' },
     },
@@ -1272,6 +1272,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 935,
+          chapter: 938,
           value: { it: 'Famiglia Kozuki, Hiyori', en: 'Kozuki family, Hiyori' },
         },
       ],
@@ -2213,8 +2214,8 @@ export const wano: OnePieceSaga = {
         en: 'Momonosuke’s younger sister',
       },
       log: {
-        it: 'Vent’anni fa, il giorno in cui suo padre fu giustiziato nella capitale, rimase con la madre e il fratello nel castello che i pirati dell’Imperatore avevano dato alle fiamme. I samurai che si aprirono la strada fin dentro trovarono i tre intrappolati dal fuoco, e la madre mandò via soltanto il fratello, insieme a loro. Di che fine abbia fatto la bambina rimasta indietro, nessuno di loro sa niente.',
-        en: 'Twenty years ago, on the day her father was executed in the capital, she was left with her mother and brother in the castle the Emperor’s men had set on fire. The samurai who cut their way inside found the three of them trapped by the flames, and her mother sent only her brother away with them. What became of the little girl left behind, none of them knows.',
+        it: 'Vent’anni fa, il giorno in cui suo padre fu giustiziato nella capitale, rimase con la madre e il fratello nel loro castello in fiamme. I samurai che si aprirono la strada fin dentro trovarono i tre intrappolati dal fuoco, e la madre mandò via soltanto il fratello, insieme a loro. Di che fine abbia fatto la bambina rimasta indietro, nessuno di loro sa niente.',
+        en: 'Twenty years ago, on the day her father was executed in the capital, she was left with her mother and brother in their burning castle. The samurai who cut their way inside found the three of them trapped by the flames, and her mother sent only her brother away with them. What became of the little girl left behind, none of them knows.',
       },
       status: [
         { episode: 910, value: 'unknown' },
@@ -2231,6 +2232,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 935,
+          chapter: 938,
           value: {
             it: 'Famiglia Kozuki, sorella minore di Momonosuke; l’oiran Komurasaki della Capitale fiorita',
             en: 'Kozuki family, Momonosuke’s younger sister; Komurasaki, oiran of the Flower Capital',
@@ -2239,7 +2241,11 @@ export const wano: OnePieceSaga = {
       ],
       origin: [{ episode: 910, value: WANO }],
       epithet: [
-        { episode: 935, value: { it: 'Komurasaki', en: 'Komurasaki' } },
+        {
+          episode: 935,
+          chapter: 938,
+          value: { it: 'Komurasaki', en: 'Komurasaki' },
+        },
       ],
     },
     'denjiro': {
@@ -2250,8 +2256,8 @@ export const wano: OnePieceSaga = {
         en: 'Samurai in Oden’s service',
       },
       log: {
-        it: 'Cresce da solo per le strade della Capitale fiorita, strappando una moneta alla volta ai bottegai e tenendo d’occhio le famiglie della yakuza. È amico di Kin’emon, e lo avverte in tempo quando un cinghiale bianco rubato sta per tirarsi dietro sulla città il suo genitore gigante. È uno dei nove samurai che servirono Oden, e dalla morte del suo signore nessuno sa che fine abbia fatto.',
-        en: 'He grows up alone on the streets of the Flower Capital, cheating shopkeepers out of a coin at a time and keeping an ear on the yakuza families. He is a friend of Kin’emon’s, and warns him in time when a stolen white boar is about to bring its giant parent down on the city. He is one of the nine samurai who served Oden, and since his lord’s death nobody knows what has become of him.',
+        it: 'Cresce orfano per le strade della Capitale fiorita, e per tirare avanti imbroglia un bottegaio su una pentola. È amico di Kin’emon, il cui cinghiale bianco rubato si tira dietro sulla città il suo genitore gigante. È uno dei nove samurai che servirono Oden, e dalla morte del suo signore nessuno sa che fine abbia fatto.',
+        en: 'He grows up an orphan on the streets of the Flower Capital, cheating a shopkeeper over a pot to get by. He is a friend of Kin’emon’s, whose stolen white boar brings its giant parent down on the city. He is one of the nine samurai who served Oden, and since his lord’s death nobody knows what has become of him.',
       },
       status: [
         { episode: 960, chapter: 960, value: 'unknown' },
@@ -2268,7 +2274,7 @@ export const wano: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 960, value: WANO }],
+      origin: [{ episode: 960, chapter: 960, value: WANO }],
       epithet: [
         {
           episode: 976,
@@ -2285,8 +2291,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles['kozuki-sukiyaki'],
       role: { it: 'Ex shogun del Paese di Wano', en: 'Former shogun of Wano' },
       log: {
-        it: 'Governa Wano dal castello della Capitale fiorita mentre il suo erede, Oden, disonora la famiglia a ogni occasione. Dopo aver ascoltato da uno scrivano l’elenco di tutto quello che Oden ha combinato fin da prima di compiere un anno, non vuole sentire altri commenti e manda al figlio un avviso di ripudio. È lui, più tardi, a dare a Oden il titolo di daimyo di Kuri, quando il figlio ha domato quella terra senza legge.',
-        en: 'He rules Wano from the castle in the Flower Capital while his heir, Oden, shames the family at every turn. After hearing a scribe list everything Oden has done since before his first birthday, he wants no more commentary and sends his son a notice of disavowal. It is he who later gives Oden the title of daimyo of Kuri, once his son has tamed that lawless land.',
+        it: 'Governa Wano dal castello della Capitale fiorita mentre il suo erede, Oden, disonora la famiglia a ogni occasione. Dopo aver ascoltato da un attendente l’elenco di quello che Oden ha combinato fin da quando era in fasce, manda al figlio un avviso di ripudio. È lui, più tardi, a dare a Oden il titolo di daimyo di Kuri, quando il figlio ha domato quella terra senza legge.',
+        en: 'He rules Wano from the castle in the Flower Capital while his heir, Oden, shames the family at every turn. After hearing an aide list what Oden has done since he was a baby, he sends his son a notice of disavowal. It is he who later gives Oden the title of daimyo of Kuri, once his son has tamed that lawless land.',
       },
       status: [
         { episode: 960, chapter: 960, value: 'unknown' },
@@ -2312,7 +2318,7 @@ export const wano: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 960, value: WANO }],
+      origin: [{ episode: 960, chapter: 960, value: WANO }],
       epithet: [
         {
           episode: 1080,
@@ -2325,8 +2331,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles['shimotsuki-ushimaru'],
       role: { it: 'Defunto daimyo di Ringo', en: 'Late daimyo of Ringo' },
       log: {
-        it: 'Ringo, nel nord di Wano, era governata dal clan Shimotsuki, e il suo daimyo aveva una volpe come compagna. Di lui ormai si parla soltanto come del defunto signore. Nella sua terra ogni tomba è segnata dalla spada del morto, e la volpe ha continuato a sorvegliare quelle tombe anche dopo di lui.',
-        en: 'Ringo, in the north of Wano, was governed by the Shimotsuki Clan, and its daimyo had a fox for a companion. He is spoken of now only as the late lord. In his land each grave is marked by the sword of the dead, and the fox went on guarding those graves long after he was gone.',
+        it: 'Ringo, una regione di Wano, era governata dal suo daimyo, che aveva una volpe come compagna. Di lui ormai si parla soltanto come del defunto signore. Nella sua terra ogni tomba è segnata dalla spada del morto, e la volpe ha continuato a sorvegliare quelle tombe anche dopo di lui.',
+        en: 'Ringo, a region of Wano, was governed by its daimyo, who had a fox for a companion. He is spoken of now only as the late lord. In his land each grave is marked by the sword of the dead, and the fox went on guarding those graves long after he was gone.',
       },
       status: [{ episode: 954, value: 'deceased' }],
       affiliation: [
@@ -2339,6 +2345,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 1046,
+          chapter: 1023,
           value: {
             it: 'Ringo, daimyo; famiglia Shimotsuki, discendente di Ryuma',
             en: 'Ringo, daimyo; Shimotsuki family, descendant of Ryuma',
