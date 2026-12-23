@@ -42,27 +42,29 @@ const CRASTER_AXE: Stroke[] = [
  * hatched.
  */
 const THIMBLE: Stroke[] = [
-  { d: 'M54 128 L60 70 Q62 46 80 46 Q98 46 100 70 L106 128' },
-  { d: ellipse(80, 128, 26, 7) },
+  { d: 'M20 124 L31 50 C35 13 96 17 99 50 L109 124' },
+  { d: ellipse(64.5, 124, 44.5, 14), role: 'accent' },
+  { d: ellipse(64.5, 124, 36, 8), role: 'soft' },
+  { d: 'M22 105 Q65 83 107 105 M28 65 Q65 48 101 65' },
   {
     d: dots([
-      [70, 60],
-      [80, 56],
-      [90, 60],
-      [66, 76],
-      [76, 74],
-      [86, 74],
-      [64, 92],
-      [74, 90],
-      [84, 90],
-      [62, 108],
-      [72, 106],
-      [82, 106],
+      [44, 47],
+      [57, 41],
+      [70, 41],
+      [83, 47],
+      [38, 73],
+      [51, 69],
+      [64, 67],
+      [77, 69],
+      [90, 73],
+      [36, 87],
+      [49, 83],
+      [62, 81],
+      [75, 82],
+      [88, 86],
     ]),
-    role: 'soft',
   },
-  { d: 'M54 120 Q80 130 106 120', role: 'accent' },
-  { d: 'M94 70 l5 -3 M96 88 l5 -3 M98 106 l5 -3', role: 'ambient' },
+  { d: 'M88 38 l5 -3 M90 49 l6 -4 M95 81 l5 -3 M95 93 l6 -4', role: 'ambient' },
 ]
 
 /**
@@ -73,9 +75,10 @@ const THIMBLE: Stroke[] = [
  */
 const GILLY_THIMBLE: Stroke[] = [
   ...THIMBLE,
-  { d: 'M112 146 L146 118' },
-  { d: 'M144 120 Q132 104 118 116 Q108 126 122 132', role: 'soft' },
-  shadow(80, 140, 34),
+  { d: 'M105 150 L137 63 C143 51 152 58 147 68 Z' },
+  { d: 'M141 63 L137 74', role: 'soft' },
+  { d: 'M142 62 C105 24 110 112 139 98 C162 87 154 136 122 149' },
+  shadow(70, 160, 50),
 ]
 
 /**
@@ -85,21 +88,22 @@ const GILLY_THIMBLE: Stroke[] = [
  */
 const ARCHER_BACK: Stroke[] = [
   {
-    d: 'M60 78 q-8 -6 -4 -14 q-6 -8 2 -14 q-2 -10 8 -12 q2 -10 12 -8 q6 -8 14 -2 q10 -2 10 8 q10 2 6 12 q8 6 2 14 q4 8 -4 14 q2 8 -6 10 q-6 8 -14 4 q-8 6 -14 0 q-10 2 -10 -6 q-8 -2 -2 -6',
+    d: 'M49 85 C29 74 53 60 41 52 Q31 37 50 32 Q54 15 69 21 Q87 8 96 24 Q117 22 111 45 Q122 51 108 66 Q111 81 93 86 Q88 99 75 90 Q56 102 49 85 M59 32 C42 52 72 49 56 70 Q52 80 66 84 M83 27 C103 42 73 56 91 69 Q98 74 91 78',
     role: 'accent',
   },
+  { d: 'M73 33 Q64 48 73 54 Q83 63 71 80 M105 44 Q93 53 101 60', role: 'soft' },
   {
-    d: 'M62 86 q-5 6 -1 12 q-4 5 0 10 M98 86 q5 6 1 12 q4 5 0 10 M80 90 q-4 6 0 12',
+    d: 'M44 84 L27 92 L32 97 L15 108 L21 111 L10 146 M106 86 L129 95 L123 102 L143 107 L138 112 L150 146',
+  },
+  { d: 'M22 107 L48 118 L43 110 L66 117 M104 114 L121 108 L118 117 L137 113' },
+  { d: 'M30 148 Q92 144 131 49 Q114 139 30 148 Z' },
+  { d: 'M30 148 L131 49', role: 'soft' },
+  { d: 'M114 81 L128 24 M119 83 L145 38 M124 87 L151 62' },
+  {
+    d: 'M119 32 L125 44 L135 33 M135 43 L135 56 L150 49 M140 62 L139 72 L152 72',
     role: 'soft',
   },
-  { d: 'M52 96 Q36 100 30 120 L26 150 M108 96 Q124 100 130 120 L134 150' },
-  {
-    d: 'M52 96 q4 -6 10 -2 q4 -6 10 -2 q4 -6 10 -2 q4 -6 10 -2 q4 -6 10 -2 q4 -4 6 4',
-    role: 'soft',
-  },
-  { d: 'M36 150 L120 40 M42 150 L126 44', role: 'soft' },
-  { d: 'M116 34 l-6 -10 M120 36 l2 -12 M126 38 l8 -8' },
-  { d: 'M110 120 l5 -4 M114 132 l5 -4 M118 144 l5 -4', role: 'ambient' },
+  { d: 'M121 132 l11 -7 M117 144 l18 -10 M24 130 l10 -6', role: 'ambient' },
 ]
 
 /**
@@ -150,16 +154,20 @@ const LORD_OF_BONES: Stroke[] = [
  * and the pegbox bent back. The accent is the rose, the sound hole.
  */
 const LUTE: Stroke[] = [
-  { d: 'M71 70 Q48 84 46 114 Q46 148 80 150 Q114 148 114 114 Q112 84 89 70 Z' },
-  { d: 'M89 70 Q118 82 121 114 Q120 146 86 153', role: 'soft' },
-  { d: circle(80, 104, 9), role: 'accent' },
-  { d: 'M74 70 L76 32 H84 L86 70' },
-  { d: 'M74.6 60 H85.4 M75.1 50 H84.9 M75.6 40 H84.4', role: 'soft' },
-  { d: 'M76 32 L66 12 L72 9 L84 32' },
-  { d: 'M67 17 l-6 1 M69 22 l-6 1 M72 27 l-6 1', role: 'soft' },
-  { d: 'M68 132 H92 M77 132 L78 36 M83 132 L82 36', role: 'soft' },
+  { d: 'M65 68 C11 96 20 154 75 154 C130 154 137 98 85 68 Z' },
+  { d: 'M85 68 C145 89 146 152 83 154' },
+  { d: 'M63 77 Q28 100 44 131 M86 77 Q118 102 105 130', role: 'soft' },
+  { d: `${circle(75, 105, 18)} ${circle(75, 105, 11)}`, role: 'accent' },
+  { d: 'M65 68 L68 32 H82 L85 68' },
+  { d: 'M68 32 L47 15 L58 9 L82 32' },
   {
-    d: 'M108 96 l6 -3 M111 110 l6 -3 M111 124 l6 -3 M107 138 l6 -3',
+    d: 'M68 42 H82 M67 52 H83 M66 60 H84 M53 20 L44 25 M59 26 L51 31 M65 31 L59 36',
+    role: 'soft',
+  },
+  { d: 'M53 132 H97 V138 H53 Z' },
+  { d: 'M71 132 L73 34 M79 132 L77 34', role: 'soft' },
+  {
+    d: 'M116 96 l5 -4 M120 108 l7 -5 M121 120 l8 -5 M118 133 l7 -5',
     role: 'ambient',
   },
 ]
@@ -227,23 +235,23 @@ const EMPTY_BRANCH: Stroke[] = [
  * face hatched; the accent is the pick's point.
  */
 const TORMUND_PICK: Stroke[] = [
-  { d: 'M50 10 L54 40 L50 62 L56 92 L52 118 L58 150' },
+  { d: 'M39 13 L31 39 L39 62 M36 84 L46 112 L35 147' },
+  { d: 'M8 28 L31 39 L20 60 M14 132 L46 112' },
+  { d: 'M39 13 L11 48 M39 62 L20 67 M35 147 L21 129', role: 'soft' },
   {
-    d: 'M10 30 Q30 34 51 28 M10 78 Q30 74 53 80 M10 126 Q32 130 55 124',
-    role: 'soft',
-  },
-  {
-    d: 'M40 46 l6 -4 M42 58 l6 -4 M44 96 l6 -4 M42 108 l6 -4 M46 140 l6 -4',
+    d: 'M16 51 l8 -5 M29 54 l6 -4 M27 108 l11 -7 M34 115 l9 -6',
     role: 'ambient',
   },
-  { d: 'M78 72 L140 136 L135 141 L73 77' },
-  { d: 'M70 70 L86 50 L96 58 L78 78 Z' },
-  { d: 'M70 72 Q58 80 54 96 Q64 86 76 78', role: 'accent' },
-  { d: 'M84 54 L92 60', role: 'soft' },
-  { d: 'M118 114 l-5 5 M124 120 l-5 5', role: 'soft' },
-  { d: 'M136 140 Q146 158 132 162 Q118 164 124 152', role: 'soft' },
-  { d: 'M58 100 l6 6 M60 108 l2 8', role: 'soft' },
-  shadow(84, 154, 60),
+  { d: 'M86 63 Q116 90 144 128 L132 140 Q110 107 70 69' },
+  { d: 'M65 49 L95 18 L115 34 L80 69 Z' },
+  { d: 'M65 49 Q34 55 28 93 Q45 71 80 69 Z', role: 'accent' },
+  {
+    d: 'M88 25 L107 42 M80 33 L99 50 M103 89 L96 98 M112 98 L104 107 M121 107 L112 116 M130 116 L121 125',
+    role: 'soft',
+  },
+  { d: 'M136 136 C169 167 91 169 111 139 Q118 131 136 136' },
+  { d: 'M28 93 L11 88 M28 93 L22 109', role: 'soft' },
+  shadow(90, 169, 55),
 ]
 
 /**
@@ -576,7 +584,10 @@ export const wildlingsRedrawn: Redrawings = {
       episode: 39,
       chapter: 199,
       value: [
-        ...moved(ARCHER_BACK, 'rotate(-90 80 100) translate(-40 6)'),
+        ...moved(
+          ARCHER_BACK,
+          'translate(80 89) rotate(-83) scale(0.78) translate(-80 -82)',
+        ),
         { d: 'M10 152 H150', role: 'ambient', dashed: true },
       ],
     },
@@ -610,7 +621,7 @@ export const wildlingsRedrawn: Redrawings = {
       value: [
         ...moved(
           LUTE,
-          'translate(80 120) rotate(-90) scale(0.85) translate(-83 -81)',
+          'translate(80 106) rotate(-90) scale(0.88) translate(-80 -81)',
         ),
         shadow(80, 156, 62),
       ],
@@ -627,9 +638,9 @@ export const wildlingsRedrawn: Redrawings = {
       value: [
         ...moved(
           softened([...BONE_SHIRT, { d: SHOULDER_BONE, role: 'accent' }]),
-          'translate(-28 4) scale(0.95)',
+          'translate(-25 14) scale(0.89)',
         ),
-        ...moved(LUTE, 'translate(52 26) scale(0.76)'),
+        ...moved(LUTE, 'translate(69 40) scale(0.68)'),
         shadow(80, 156, 60),
       ],
     },

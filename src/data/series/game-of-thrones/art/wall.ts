@@ -19,20 +19,26 @@ import { DRAGON_SIGIL } from './essos'
  */
 const BEAR_BODY: Stroke[] = [
   {
-    d: 'M40 58 Q44 50 54 48 Q58 40 66 38 Q68 28 76 30 Q82 32 80 40 Q100 46 106 72 Q112 100 106 124 Q104 134 108 140 L110 150 H94 L92 140 Q80 130 76 112',
+    d: 'M22 51 L43 43 Q48 30 68 29 C69 7 92 14 88 34 L108 44 L105 49 Q133 70 123 113 L119 134 L128 148 H95 L90 128 L79 123 Q67 112 62 96',
   },
-  { d: 'M40 58 Q42 64 50 64 Q58 66 62 74' },
-  { d: 'M62 74 Q52 78 44 80 Q36 84 42 90 Q54 90 70 92 Q74 100 76 112' },
-  { d: 'M70 70 Q60 64 52 66 Q46 70 52 74 L62 74', role: 'soft' },
-  { d: 'M96 128 Q86 136 86 150 H76', role: 'soft' },
-  { d: 'M40 81 l-6 -3 M38 85 h-7 M40 89 l-6 3', role: 'accent' },
-  { d: 'M71 34 Q75 32 77 37', role: 'soft' },
+  { d: 'M22 51 Q19 66 40 66 L55 74' },
+  { d: 'M85 65 Q73 82 39 77 Q19 81 26 96 L62 96 Q86 99 94 83' },
+  { d: 'M67 72 Q45 57 42 68 L44 77' },
+  { d: 'M88 128 L78 146 H57 Q55 136 67 135 L70 113' },
   {
-    d: 'M94 56 l6 -3 M98 70 l6 -3 M100 84 l6 -3 M100 98 l6 -3 M99 112 l5 -3',
+    d: 'M28 80 L14 74 M23 86 L9 84 M24 93 L10 97 M31 96 L22 105',
+    role: 'accent',
+  },
+  {
+    d: 'M74 26 Q81 19 83 30 M67 42 L75 52 L76 45 L89 54 M78 110 Q97 100 106 115 L105 131',
+    role: 'soft',
+  },
+  {
+    d: 'M99 61 l8 -6 M107 71 l8 -6 M111 82 l9 -6 M113 95 l9 -6 M107 112 l12 -8',
     role: 'ambient',
   },
 ]
-const BEAR: Stroke[] = [...BEAR_BODY, shadow(92, 154, 30)]
+const BEAR: Stroke[] = [...BEAR_BODY, shadow(91, 158, 46)]
 
 /** The rookery perch: its bar, and the post on its foot. */
 const PERCH: Stroke[] = [
@@ -1412,7 +1418,10 @@ export const wallRedrawn: Redrawings = {
       episode: 24,
       chapter: 177,
       value: [
-        ...moved(BEAR_BODY, 'translate(11 2) rotate(-90 80 100)'),
+        ...moved(
+          BEAR_BODY,
+          'translate(80 94) rotate(-90) scale(0.85) translate(-80 -82)',
+        ),
         { d: 'M10 154 H150', role: 'ambient', dashed: true },
       ],
     },
