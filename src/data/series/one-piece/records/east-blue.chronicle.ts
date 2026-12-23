@@ -1975,6 +1975,7 @@ export const eastBlueChronicles = {
     },
     {
       episode: 1020,
+      chapter: 1006,
       value: {
         title: { it: 'La tela di Black Maria', en: 'Black Maria’s web' },
         body: {

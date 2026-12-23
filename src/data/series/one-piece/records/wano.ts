@@ -719,8 +719,8 @@ export const wano: OnePieceSaga = {
     {
       id: 'hotei',
       kind: 'character',
-      revealedAtEpisode: 1023,
-      revealedAtChapter: 1006,
+      revealedAtEpisode: 995,
+      revealedAtChapter: 986,
       name: { it: 'Hotei', en: 'Hotei' },
       summary: {
         it: 'Il capitano con gli occhiali scuri della squadra di samurai dello shogun, due spade alla cintura, che alla caduta del suo signore ha messo i suoi uomini al servizio dell’Imperatore.',
@@ -737,8 +737,8 @@ export const wano: OnePieceSaga = {
       commonWord: true,
       name: { it: 'Fuga', en: 'Fuga' },
       summary: {
-        it: 'Uno dei tre giganti enormi che mangiano e bevono in una sala della fortezza di Kaido mentre fuori infuria la battaglia, e che Scratchmen Apoo mostra a X Drake come la forza che gli resta.',
-        en: 'One of three enormous giants eating and drinking in a chamber of Kaido’s fortress while the battle rages outside, whom Scratchmen Apoo shows off to X Drake as the strength he still has.',
+        it: 'Uno dei tre giganti enormi che mangiano e bevono in una sala della fortezza di Kaido mentre fuori infuria la battaglia, e che Scratchmen Apoo conta dalla sua parte quando propone un’alleanza a X Drake.',
+        en: 'One of three enormous giants eating and drinking in a chamber of Kaido’s fortress while the battle rages outside, whom Scratchmen Apoo counts on his side as he offers X Drake an alliance.',
       },
       visual: { art: 'fuga', tint: 'orange' },
     },
@@ -2118,8 +2118,8 @@ export const wano: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'È uno dei ninja che mettono alle strette la nuova geisha in una stanza del castello dello shogun, e uno di quelli che si sparpagliano per il banchetto a cercarla quando lei svanisce. Combatte con gli shuriken e si sposta in groppa a un pesce gatto gigante che cammina sulla terraferma. Quando uno scheletro fluttuante insegue lui e Fujin per i corridoi, scappa urlando che i gashadokuro esistono davvero.',
-        en: 'He is one of the ninja who corner the new geisha in a back room of the shogun’s castle, and one of those who scatter through the banquet to find her when she vanishes. He fights with shuriken and gets about on a giant catfish that moves on land. When a floating skeleton comes after him and Fujin in the corridors, he runs, screaming that the gashadokuro are real.',
+        it: 'È uno dei ninja che mettono alle strette la nuova geisha in una stanza del castello dello shogun, e uno di quelli che si sparpagliano per il banchetto a cercarla quando lei svanisce. Combatte con gli shuriken e si sposta in groppa a un pesce gatto gigante che cammina sulla terraferma. Quando uno scheletro fluttuante insegue lui e Fujin, scappa a gambe levate, convinto di avere davanti un gashadokuro.',
+        en: 'He is one of the ninja who corner the new geisha in a back room of the shogun’s castle, and one of those who scatter through the banquet to find her when she vanishes. He fights with shuriken and gets about on a giant catfish that moves on land. When a floating skeleton comes after him and Fujin, he runs for his life, taking it for a gashadokuro.',
       },
       status: [{ episode: 928, chapter: 933, value: 'alive' }],
       affiliation: ONIWABANSHU_NINJA,
@@ -2149,8 +2149,8 @@ export const wano: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'È uno dei ninja che mettono alle strette la nuova geisha nel castello dello shogun e poi si sparpagliano per il banchetto a cercarla di nuovo. Lavora in coppia con Raijin e, come lui, va in groppa a un pesce gatto gigante che cammina sulla terraferma. Basta uno scheletro che fluttua nei corridoi perché i due tornino di corsa nella sala urlando che i gashadokuro esistono davvero.',
-        en: 'He is one of the ninja who corner the new geisha in the shogun’s castle and then scatter through the banquet to find her again. He works in a pair with Raijin and, like him, rides a giant catfish that moves on land. A skeleton floating in the corridors is enough to send the two of them running back into the hall, shouting that the gashadokuro are real.',
+        it: 'È uno dei ninja che mettono alle strette la nuova geisha nel castello dello shogun e poi si sparpagliano per il banchetto a cercarla di nuovo. Lavora in coppia con Raijin e, come lui, va in groppa a un pesce gatto gigante che cammina sulla terraferma. Basta uno scheletro che fluttua perché i due scappino, convinti che sia un gashadokuro.',
+        en: 'He is one of the ninja who corner the new geisha in the shogun’s castle and then scatter through the banquet to find her again. He works in a pair with Raijin and, like him, rides a giant catfish that moves on land. A floating skeleton is enough to send the two of them running, sure that it is a gashadokuro.',
       },
       status: [{ episode: 928, chapter: 933, value: 'alive' }],
       affiliation: ONIWABANSHU_NINJA,
@@ -2164,21 +2164,21 @@ export const wano: OnePieceSaga = {
         en: 'Captain of the Mimawarigumi',
       },
       log: {
-        it: 'Comandava il Mimawarigumi, la squadra di samurai che pattugliava la capitale per lo shogun, e quando Kaido ha decapitato Orochi ha offerto all’Imperatore l’intera forza dei samurai di Wano pur di non morire con il suo signore. A Onigashima lui e i suoi uomini combattono dalla parte dei Pirati delle Cento Bestie contro i samurai venuti all’assalto, mentre il virus Ice Oni contagia entrambi gli schieramenti. Quando Hyogoro torna a essere lo spadaccino di un tempo, il Mimawarigumi lo sfida, e un solo colpo lascia a terra anche il loro capitano.',
-        en: 'He commanded the Mimawarigumi, the samurai squad that patrolled the capital for the shogun, and when Kaido beheaded Orochi he offered the Emperor the whole samurai force of Wano rather than die with his lord. On Onigashima he and his men fight on the Beasts Pirates’ side against the samurai of the raid, while the Ice Oni virus spreads through both sides. When Hyogoro becomes the swordsman he used to be, the Mimawarigumi challenge him, and a single stroke leaves their captain on the floor with the rest.',
+        it: 'Comandava il Mimawarigumi, la squadra di samurai al servizio dello shogun, e quando Kaido ha decapitato Orochi e ha offerto ai suoi uomini un posto nella sua ciurma oppure la morte, non ha avuto esitazioni. Pur di non morire con il suo signore ha messo il Mimawarigumi al servizio dell’Imperatore, e da allora la squadra di samurai fa parte dei Pirati delle Cento Bestie.',
+        en: 'He commanded the Mimawarigumi, the samurai squad that served the shogun, and when Kaido beheaded Orochi and offered the shogun’s men a place in his crew or death, he did not hesitate. He put the Mimawarigumi at the Emperor’s service rather than die with his lord, and from then on the samurai squad was part of the Beasts Pirates.',
       },
-      status: [{ episode: 1023, chapter: 1006, value: 'alive' }],
+      status: [{ episode: 995, chapter: 986, value: 'alive' }],
       affiliation: [
         {
-          episode: 1023,
-          chapter: 1006,
+          episode: 995,
+          chapter: 986,
           value: {
             it: 'Pirati delle Cento Bestie; un tempo capitano del Mimawarigumi di Orochi',
             en: 'Beasts Pirates; once captain of Orochi’s Mimawarigumi',
           },
         },
       ],
-      origin: [{ episode: 1023, value: WANO }],
+      origin: [{ episode: 995, chapter: 986, value: WANO }],
     },
     'maha': {
       relationships: wanoRelationships.maha,
@@ -2373,6 +2373,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 1002,
+          chapter: 1006,
           value: {
             it: 'Pirati delle Cento Bestie, Numbers',
             en: 'Beasts Pirates, Numbers',
@@ -2398,8 +2399,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles.fuga,
       role: { it: 'Gigante di Onigashima', en: 'Giant of Onigashima' },
       log: {
-        it: 'Siede a mangiare e bere con altri due giganti in una sala scavata nella roccia della fortezza, lontano dai combattimenti, mentre Scratchmen Apoo cerca di convincere X Drake a un’alleanza. Apoo li mostra tutti e tre come la prova che ha ancora della forza: giganti, dice, più potenti di quanto chiunque possa credere. Che cosa ne pensi Fuga, lui non lo dice.',
-        en: 'He sits eating and drinking with two other giants in a cave chamber of the fortress, well away from the fighting, while Scratchmen Apoo tries to talk X Drake into an alliance. Apoo shows the three of them off as proof that he still has power: giants, he says, stronger than anyone would believe. What Fuga himself thinks of it, he does not say.',
+        it: 'Mangia insieme ad altri due giganti in una sala scavata nella roccia della fortezza, lontano dai combattimenti, mentre Scratchmen Apoo cerca di convincere X Drake a un’alleanza e conta tutti e tre dalla sua parte.',
+        en: 'He sits eating with two other giants in a cave chamber of the fortress, well away from the fighting, while Scratchmen Apoo tries to talk X Drake into an alliance and counts the three of them on his side.',
       },
       status: [{ episode: 1055, value: 'alive' }],
       affiliation: [
@@ -2444,8 +2445,8 @@ export const wano: OnePieceSaga = {
         en: 'Flame specter drawn by Kanjuro',
       },
       log: {
-        it: 'In punto di morte, Kanjuro risponde un’ultima volta a Orochi, che gli chiede un bis: il rancore ardente del clan Kurozumi, disegnato e lasciato libero. Lo spettro sfila per il castello attraversando i muri e dando fuoco a tutto, e gli uomini della fortezza gli scappano davanti come davanti a un fantasma. Orochi vuole che scenda fino nell’abisso, e che il fondo dove finisce la sua corsa diventi la loro tomba.',
-        en: 'Dying, Kanjuro answers Orochi one last time, and Orochi asks him for an encore: the burning grudge of the Kurozumi Clan, drawn and set loose. The specter parades through the castle, passing through walls and setting everything alight, and the men of the fortress run from it as from a ghost. Orochi means it to walk down into the abyss, and the bottom where it ends to become their graveyard.',
+        it: 'In punto di morte, Kanjuro obbedisce a Orochi un’ultima volta e disegna l’odio ardente del clan Kurozumi. Lo spettro sfila per il castello, attraversa i muri e dà fuoco a tutto quello che tocca, e nella fortezza si sparge la voce che il castello è in fiamme.',
+        en: 'Dying, Kanjuro obeys Orochi one last time and draws the burning hatred of the Kurozumi Clan. The specter parades through the castle, passing through walls and setting alight whatever it touches, and word spreads through the fortress that the castle is on fire.',
       },
       status: [{ episode: 1055, value: 'unknown' }],
       affiliation: [

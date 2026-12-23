@@ -185,7 +185,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/dobon@first': [3, OLD],
   'one-piece/daikoku@first': [2, OLD],
   'one-piece/raijin@first': [4, OLD],
-  'one-piece/hotei@first': [2, OLD],
   'one-piece/udon@first': [2, OLD],
   'one-piece/onigashima@first': [2, OLD],
   'one-piece/shimotsuki-ushimaru@first': [2, OLD],

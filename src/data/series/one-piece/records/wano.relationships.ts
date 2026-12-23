@@ -1383,8 +1383,8 @@ const links = {
     character: 'kurozumi-orochi',
     type: { en: 'Master it burns', it: 'Padrone che incendia' },
     summary: {
-      en: 'Kazenbo sets Orochi on fire instead of obeying his order to burn Hiyori.',
-      it: 'Kazenbo dà fuoco a Orochi invece di obbedire al suo ordine di bruciare Hiyori.',
+      en: 'Orochi orders Kazenbo to burn Hiyori, and its flames catch him instead.',
+      it: 'Orochi ordina a Kazenbo di bruciare Hiyori, ma le fiamme avvolgono lui.',
     },
   },
   kozaburoZoro: {
@@ -2776,7 +2776,8 @@ export const wanoRelationships = {
     },
   ],
   'hotei': [
-    { episode: 1023, chapter: 1006, value: [links.hoteiKaido, links.hoteiHyo] },
+    { episode: 995, chapter: 986, value: [links.hoteiKaido] },
+    { episode: 1022, chapter: 1006, value: [links.hoteiKaido, links.hoteiHyo] },
   ],
   'fuga': [
     { episode: 1055, chapter: 1030, value: [links.fugaApoo] },

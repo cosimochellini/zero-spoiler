@@ -326,6 +326,7 @@ export const dressrosaChronicles = {
     },
     {
       episode: 1017,
+      chapter: 1006,
       value: {
         title: { it: 'Cinque sul tetto', en: 'Five on the roof' },
         body: {

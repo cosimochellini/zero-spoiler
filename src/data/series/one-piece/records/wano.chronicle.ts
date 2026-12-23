@@ -701,32 +701,23 @@ export const wanoChronicles = {
   'daikoku': [
     {
       episode: 928,
+      chapter: 933,
       value: {
         title: { it: 'Prima c’è l’intruso', en: 'The intruder comes first' },
         body: {
-          it: 'Al banchetto dello shogun l’oiran [[komurasaki|Komurasaki]] ha sfidato [[kurozumi-orochi|Orochi]], e lui, trasformato in un serpente dalle molte teste, la stringe tra le fauci. Gli ospiti si rivolgono a Daikoku: se i ninja sono lì, che fermino lo shogun e salvino l’oiran. Lui risponde che lo shogun è libero e che nulla lo lega; più importante è l’intruso nel castello, e gli ospiti capiscono che parla della nuova geisha, Orobi. Poi uno scheletro attraversa la sala fluttuando, e [[fujin|Fujin]] e [[raijin|Raijin]] gli scappano davanti urlando di una maledizione. Il fantasma è [[brook|Brook]], la geisha è [[nico-robin|Robin]], e una mano gigante fatta delle sue braccia spazza via i ninja.',
-          en: 'At the shogun’s banquet the oiran [[komurasaki|Komurasaki]] has defied [[kurozumi-orochi|Orochi]], and he has turned into a many-headed serpent and caught her in his jaws. The guests turn to Daikoku: if the ninja are here, stop the shogun, save the oiran. He answers that the shogun is free and nothing binds him; what matters more is the invader in the castle, and the guests realise he means the new geisha, Orobi. Then a skeleton comes floating through the hall, and [[fujin|Fujin]] and [[raijin|Raijin]] run from it screaming about a curse. The ghost is [[brook|Brook]], the geisha is [[nico-robin|Robin]], and a giant hand made of her arms sweeps the ninja aside.',
-        },
-      },
-    },
-    {
-      episode: 943,
-      chapter: 945,
-      value: {
-        title: { it: 'Inseguite quella donna', en: 'Chase that woman' },
-        body: {
-          it: 'Dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] la piazza è diventata un campo di battaglia: [[roronoa-zoro|Zoro]] incrocia le spade con [[kyoshiro|Kyoshiro]] e [[sanji|Sanji]] tiene testa a [[x-drake|Drake]]. Poi arriva l’Oniwabanshu, che chiama il ronin con il suo vero nome, Roronoa Zoro dei Pirati di Cappello di Paglia, e dice che [[basil-hawkins|Hawkins]] aveva ragione: a Wano c’è tutta la ciurma. Nella confusione Daikoku nota una donna tra la folla e si ricorda che era con Zorojuro. Manda [[fujin|Fujin]] e [[raijin|Raijin]] a prenderla. L’hanno quasi raggiunta quando Zoro si mette in mezzo, e per i ninja è la prova che cercavano: se la protegge, è dei suoi.',
-          en: 'After [[shimotsuki-yasuie|Yasuie]]’s execution the square has turned into a battlefield: [[roronoa-zoro|Zoro]] is crossing swords with [[kyoshiro|Kyoshiro]] and [[sanji|Sanji]] is holding off [[x-drake|Drake]]. Then the Oniwabanshu arrive, calling the ronin by his real name, Roronoa Zoro of the Straw Hat Pirates, and saying [[basil-hawkins|Hawkins]] was right that the whole crew is in Wano. In the confusion Daikoku spots a woman in the crowd and remembers that she was with Zorojuro. He sends [[fujin|Fujin]] and [[raijin|Raijin]] after her. They have all but caught her when Zoro cuts in, and for the ninja that is the proof they wanted: if he protects her, she is one of his.',
+          it: 'Al banchetto dello shogun l’oiran [[komurasaki|Komurasaki]] ha rifiutato di chiedere scusa a [[kurozumi-orochi|Orochi]], e lui, trasformato in un serpente a otto teste, la stringe tra le fauci. A Daikoku chiedono di fermare la furia dello shogun, e lui rifiuta: lui e gli altri ninja devono pensare a un’intrusa, la geisha Orobi, che in realtà è [[nico-robin|Robin]]. Poi compare un fantasma: è l’anima di [[brook|Brook]]. Quasi tutti i ninja scappano spaventati, e Robin ne respinge alcuni con il potere del suo frutto del diavolo.',
+          en: 'At the shogun’s banquet the oiran [[komurasaki|Komurasaki]] has refused to apologise to [[kurozumi-orochi|Orochi]], and he, turned into an eight-headed serpent, seizes her in his jaws. Daikoku is asked to stop the rampage and refuses: he and the other ninja are busy with an intruder, the geisha Orobi, who is really [[nico-robin|Robin]]. Then a ghost appears: it is the soul of [[brook|Brook]]. Most of the ninja are scared off, and Robin fights some of them off with her devil fruit power.',
         },
       },
     },
     {
       episode: 1023,
+      chapter: 1007,
       value: {
-        title: { it: 'Lo yakuza leggendario', en: 'The legendary yakuza' },
+        title: { it: 'Tra gli sconfitti', en: 'Among the beaten' },
         body: {
-          it: 'Da quando [[kaido|Kaido]] ha decapitato lo shogun, l’Oniwabanshu combatte per i Pirati delle Cento Bestie, e a Onigashima si schiera contro i samurai dell’assalto mentre il virus Ice Oni di [[queen|Queen]] contagia entrambe le parti. Poi [[hyogoro|Hyogoro]] tocca il virus e, invece di diventare un oni, torna l’uomo forte che era ai tempi in cui Kaido voleva arruolarlo. Vuole abbattere i loro capi prima che il virus lo prenda, e un solo colpo del suo Stile a una spada del Fiore lascia a terra quasi tutto l’Oniwabanshu e il Mimawarigumi. Tra i caduti qualcuno chiama Daikoku, e poi il capitano [[hotei|Hotei]]: è questo che sa fare lo yakuza leggendario?',
-          en: 'Since [[kaido|Kaido]] beheaded the shogun, the Oniwabanshu fight for the Beasts Pirates, and on Onigashima they stand against the samurai of the raid while [[queen|Queen]]’s Ice Oni virus spreads through both sides. Then [[hyogoro|Hyogoro]] touches the virus and, instead of turning into an oni, is back to the strong man he was in the days when Kaido tried to recruit him. He means to cut down their leaders before the virus takes him, and a single stroke of his One-Sword Style of the Flower leaves most of the Oniwabanshu and the Mimawarigumi on the floor. Among the fallen someone calls out for Daikoku, then for Captain [[hotei|Hotei]]: is this what the legendary yakuza can do?',
+          it: 'Da quando [[kaido|Kaido]] ha decapitato lo shogun, l’Oniwabanshu serve i Pirati delle Cento Bestie, e a Onigashima combatte contro i samurai dell’assalto mentre il virus Ice Oni di [[queen|Queen]] si diffonde. Anche [[hyogoro|Hyogoro]] viene contagiato, e con le ultime forze si scaglia contro i nemici. Quando ha finito, l’Oniwabanshu e il Mimawarigumi sono quasi al completo a terra, e Daikoku è tra gli sconfitti.',
+          en: 'Since [[kaido|Kaido]] beheaded the shogun, the Oniwabanshu have served the Beasts Pirates, and on Onigashima they fight the samurai of the raid while [[queen|Queen]]’s Ice Oni virus spreads. [[hyogoro|Hyogoro]] is infected too, and with the last of his strength he goes after the enemy. By the time he is done, nearly all of the Oniwabanshu and the Mimawarigumi lie beaten, and Daikoku is one of them.',
         },
       },
     },
@@ -734,11 +725,15 @@ export const wanoChronicles = {
   'raijin': [
     {
       episode: 928,
+      chapter: 933,
       value: {
-        title: { it: 'Che tu sia maledetto', en: 'A curse on you' },
+        title: {
+          it: 'Uno scheletro al castello',
+          en: 'A skeleton in the castle',
+        },
         body: {
-          it: 'L’intrusa che l’Oniwabanshu aveva messo alle strette in una stanza del castello di [[kurozumi-orochi|Orochi]] si è dissolta tra le loro mani, e i ninja si sono sparpagliati per il banchetto a cercare la vera geisha. In un corridoio Raijin e [[fujin|Fujin]] trovano qualcosa di peggio: uno scheletro che attraversa il muro fluttuando e augura loro una maledizione. Tornano di corsa nella sala urlando che i gashadokuro esistono davvero, e un compagno chiede che cosa stiano combinando. Il fantasma è l’anima di [[brook|Brook]], uscita dal corpo per proteggere [[nico-robin|Robin]], e per un po’ tiene in fuga tutti i ninja del castello, finché non si accorgono che non attacca mai.',
-          en: 'The intruder the Oniwabanshu had cornered in a back room of [[kurozumi-orochi|Orochi]]’s castle melted away in their hands, and the ninja have scattered through the banquet to find the real geisha. In a corridor Raijin and [[fujin|Fujin]] meet something worse: a skeleton floating through the wall, wishing a curse on them. They run back into the hall shouting that the gashadokuro really exist, and a comrade demands to know what they are doing. The ghost is [[brook|Brook]]’s soul, out of his body to protect [[nico-robin|Robin]], and for a while it keeps every ninja in the castle on the run, until they notice that it never actually attacks.',
+          it: 'La geisha che l’Oniwabanshu aveva messo alle strette nel castello di [[kurozumi-orochi|Orochi]] si è dissolta quando i ninja l’hanno attaccata, e loro si sono divisi per trovare quella vera. Durante la ricerca Raijin e [[fujin|Fujin]] incontrano qualcosa di peggio, uno scheletro fluttuante che scambiano per un fantasma. Scappano, e anche gli altri si spaventano. È l’anima di [[brook|Brook]], uscita per proteggere [[nico-robin|Robin]], e alla fine i ninja si accorgono che non li attacca.',
+          en: 'The geisha the Oniwabanshu had cornered in [[kurozumi-orochi|Orochi]]’s castle fell apart when they attacked her, and the ninja have split up to find the real one. While searching, Raijin and [[fujin|Fujin]] meet something worse, a floating skeleton that they take for a ghost. They run from it, and the others take fright too. It is the soul of [[brook|Brook]], out to protect [[nico-robin|Robin]], and in the end the ninja realise that it is not attacking them.',
         },
       },
     },
@@ -746,10 +741,10 @@ export const wanoChronicles = {
       episode: 943,
       chapter: 945,
       value: {
-        title: { it: 'L’alleata di Zoro', en: 'Zoro’s ally' },
+        title: { it: 'Il suo grido', en: 'Her scream' },
         body: {
-          it: 'Dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] i Cappello di Paglia combattono in piazza contro gli uomini di [[kurozumi-orochi|Orochi]], e nella confusione [[daikoku|Daikoku]] indica una donna che era con Zorojuro e manda Raijin e [[fujin|Fujin]] a prenderla. I due ninja la inseguono tra la folla e l’hanno quasi afferrata quando arriva [[roronoa-zoro|Zoro]] e si avventa su Raijin. Per i ninja quel colpo chiude la questione: se il ronin la protegge, lei è sua alleata. Zoro non si ferma a discutere, e la porta via al sicuro.',
-          en: 'After [[shimotsuki-yasuie|Yasuie]]’s execution the Straw Hats are fighting [[kurozumi-orochi|Orochi]]’s men in the square, and in the confusion [[daikoku|Daikoku]] points out a woman who had been with Zorojuro and sends Raijin and [[fujin|Fujin]] after her. The two ninja chase her through the crowd and have her all but caught when [[roronoa-zoro|Zoro]] arrives and strikes at Raijin. For the ninja the blow settles it: if the ronin is protecting her, she must be his ally. Zoro does not stay to argue, and takes her away to safety.',
+          it: 'Dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] i Cappello di Paglia combattono contro gli uomini di [[kurozumi-orochi|Orochi]], e nella lotta entra anche l’Oniwabanshu. Raijin e [[fujin|Fujin]] si avventano su [[kozuki-hiyori|Hiyori]], e il grido di lei si sente in mezzo allo scontro. [[roronoa-zoro|Zoro]] la raggiunge per primo: allontana Raijin e la porta al sicuro.',
+          en: 'After [[shimotsuki-yasuie|Yasuie]]’s execution the Straw Hats are fighting [[kurozumi-orochi|Orochi]]’s men, and the Oniwabanshu join in. Raijin and [[fujin|Fujin]] go for [[kozuki-hiyori|Hiyori]], and her scream is heard across the fight. [[roronoa-zoro|Zoro]] is the first to reach her: he drives Raijin away from her and carries her out of danger.',
         },
       },
     },
@@ -757,11 +752,12 @@ export const wanoChronicles = {
   'fujin': [
     {
       episode: 928,
+      chapter: 933,
       value: {
-        title: { it: 'Il gashadokuro esiste', en: 'The gashadokuro are real' },
+        title: { it: 'Paura di un fantasma', en: 'Afraid of a ghost' },
         body: {
-          it: 'Fujin è tra i ninja che hanno sorpreso la nuova geisha, Orobi, in una stanza del castello di [[kurozumi-orochi|Orochi]], e l’hanno vista dissolversi appena l’hanno presa. Mentre cercano la vera geisha nel banchetto, lui e [[raijin|Raijin]] si trovano davanti uno scheletro che fluttua nel corridoio e augura loro una maledizione. Scappano urlando nella sala, dove l’oiran è tra le fauci dello shogun, e mettono in fuga anche gli altri ninja. Lo scheletro è [[brook|Brook]], la geisha è [[nico-robin|Robin]], e i ninja capiscono solo tardi che il fantasma non attacca nessuno.',
-          en: 'Fujin is one of the ninja who caught the new geisha, Orobi, in a back room of [[kurozumi-orochi|Orochi]]’s castle, and saw her dissolve the moment they seized her. While they search the banquet for the real geisha, he and [[raijin|Raijin]] come face to face with a skeleton floating down the corridor and wishing a curse on them. They flee screaming into the hall, where the oiran is in the shogun’s jaws, and set the other ninja running too. The skeleton is [[brook|Brook]], the geisha is [[nico-robin|Robin]], and the ninja realise only late that the ghost attacks nobody.',
+          it: 'Fujin è tra i ninja che hanno attaccato la geisha in una stanza del castello di [[kurozumi-orochi|Orochi]] e l’hanno vista dissolversi: era solo un doppio di [[nico-robin|Robin]]. Mentre cercano quella vera, lui e [[raijin|Raijin]] si imbattono in uno scheletro fluttuante, l’anima di [[brook|Brook]], e lo scambiano per un fantasma. La loro fuga fa scappare anche gli altri ninja.',
+          en: 'Fujin is one of the ninja who attacked the geisha in a back room of [[kurozumi-orochi|Orochi]]’s castle and saw her fall apart: it was only a double of [[nico-robin|Robin]]. While they look for the real one, he and [[raijin|Raijin]] run into a floating skeleton, the soul of [[brook|Brook]], and take it for a ghost. Their flight sets the other ninja running as well.',
         },
       },
     },
@@ -769,10 +765,10 @@ export const wanoChronicles = {
       episode: 943,
       chapter: 945,
       value: {
-        title: { it: 'La donna di Zorojuro', en: 'Zorojuro’s woman' },
+        title: { it: 'In due su Hiyori', en: 'Two after Hiyori' },
         body: {
-          it: 'In piazza, dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]], l’Oniwabanshu ha appena dato un nome al ronin che combatte contro [[kyoshiro|Kyoshiro]]: è Roronoa Zoro dei Pirati di Cappello di Paglia. [[daikoku|Daikoku]] nota tra la folla una donna che era con lui e ordina a Fujin e a [[raijin|Raijin]] di inseguirla. I due la braccano tra la gente e stanno per prenderla quando [[roronoa-zoro|Zoro]] piomba su di loro. Se la protegge, dicono i ninja, allora è sua alleata; Zoro la porta via senza rispondere.',
-          en: 'In the square after [[shimotsuki-yasuie|Yasuie]]’s execution, the Oniwabanshu have just put a name to the ronin fighting [[kyoshiro|Kyoshiro]]: he is Roronoa Zoro of the Straw Hat Pirates. [[daikoku|Daikoku]] spots a woman in the crowd who had been with him and orders Fujin and [[raijin|Raijin]] to chase her. The two hunt her down through the crowd and are about to take her when [[roronoa-zoro|Zoro]] comes down on them. If he is protecting her, the ninja say, then she is his ally; Zoro carries her off without answering.',
+          it: 'L’Oniwabanshu arriva nello scontro scoppiato dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] e, grazie a [[basil-hawkins|Hawkins]], riconosce i Pirati di Cappello di Paglia. Fujin e [[raijin|Raijin]] attaccano [[kozuki-hiyori|Hiyori]], che grida. Prima che i due possano fare altro, [[roronoa-zoro|Zoro]] la raggiunge e la porta al sicuro.',
+          en: 'The Oniwabanshu reach the fight that has broken out after [[shimotsuki-yasuie|Yasuie]]’s execution and, with [[basil-hawkins|Hawkins]]’s help, recognise the Straw Hat Pirates. Fujin and [[raijin|Raijin]] attack [[kozuki-hiyori|Hiyori]], who screams. Before the two of them can do more, [[roronoa-zoro|Zoro]] gets to her and takes her away to safety.',
         },
       },
     },
@@ -785,21 +781,35 @@ export const wanoChronicles = {
           en: 'The shogun’s hunting party',
         },
         body: {
-          it: '[[roronoa-zoro|Zoro]] e la donna che ha salvato sono fuggiti dalla capitale, e [[kurozumi-orochi|Orochi]] ha mandato i suoi ninja a stanarli. Nel bosco la battuta di caccia li raggiunge, e Zoro manda avanti lei e resta a vedersela con loro. Fujin guida il branco e gli sbarra la strada con una lama corta in ciascuna mano. Zoro abbatte i ninja uno dopo l’altro e poi anche lui, e riparte chiedendosi quanti ce ne siano ancora. Al castello Orochi va su tutte le furie perché se li sono lasciati scappare, e dice a [[fukurokuju|Fukurokuju]] di essere deluso da loro.',
-          en: '[[roronoa-zoro|Zoro]] and the woman he rescued have fled the capital, and [[kurozumi-orochi|Orochi]] has sent his ninja to run them down. In the woods the hunting party catches up, and Zoro sends her on ahead and stays to deal with them. Fujin leads the pack and bars his way, a short blade in each hand. Zoro cuts through the ninja one after another and then through Fujin, and walks on wondering how many of them there are. At the castle Orochi rages that they let the pair get away, and tells [[fukurokuju|Fukurokuju]] he is disappointed in them.',
+          it: 'I ninja di [[fukurokuju|Fukurokuju]] tendono un agguato a [[roronoa-zoro|Zoro]] e [[kozuki-hiyori|Hiyori]]. Zoro ne abbatte quasi tutti senza troppa fatica, finché gli sbarra la strada uno più forte: Fujin. Zoro stende anche lui senza farsi un graffio, e i due se ne vanno. [[kurozumi-orochi|Orochi]] è furioso perché Zoro gli è sfuggito, e se la prende con Fukurokuju.',
+          en: '[[fukurokuju|Fukurokuju]]’s ninja ambush [[roronoa-zoro|Zoro]] and [[kozuki-hiyori|Hiyori]]. Zoro cuts down most of them without much trouble, until a stronger one stands in his way: Fujin. Zoro fells him too, without taking a wound, and the pair get away. [[kurozumi-orochi|Orochi]] is furious that Zoro has escaped, and takes it out on Fukurokuju.',
         },
       },
     },
   ],
   'hotei': [
     {
-      episode: 1023,
-      chapter: 1007,
+      episode: 995,
+      chapter: 986,
       value: {
-        title: { it: 'Il capitano Hotei', en: 'Captain Hotei' },
+        title: { it: 'Un nuovo padrone', en: 'A new master' },
         body: {
-          it: 'Quando [[kaido|Kaido]] ha decapitato [[kurozumi-orochi|Orochi]] e ha dato ai suoi uomini la scelta tra morire con il loro signore o unirsi a lui, il capitano dei samurai con gli occhiali scuri non ha esitato: dopo che [[fukurokuju|Fukurokuju]] ha offerto i ninja, lui ha messo al servizio dell’Imperatore la forza dei samurai di Wano, e [[hyogoro|Hyogoro]] ha detto che non meritano di chiamarsi samurai. Ora il Mimawarigumi combatte a Onigashima accanto all’Oniwabanshu, e quando Hyogoro, contagiato dal virus di [[queen|Queen]], torna nel pieno delle forze e decide di abbattere i loro capi, i samurai dello shogun lo sfidano. Basta un colpo dello Stile a una spada del Fiore. Tra i caduti qualcuno chiama [[daikoku|Daikoku]], e poi il capitano Hotei.',
-          en: 'When [[kaido|Kaido]] beheaded [[kurozumi-orochi|Orochi]] and gave his men the choice of dying with their lord or joining him, the samurai captain in dark glasses did not hesitate: after [[fukurokuju|Fukurokuju]] offered up the ninja, he put Wano’s samurai force at the Emperor’s service, and [[hyogoro|Hyogoro]] said they did not deserve to be called samurai. Now the Mimawarigumi fight beside the Oniwabanshu on Onigashima, and when Hyogoro, infected by [[queen|Queen]]’s virus, comes back in his prime and sets out to cut down their leaders, the shogun’s samurai challenge him. One stroke of the One-Sword Style of the Flower is enough. Among the fallen someone calls out for [[daikoku|Daikoku]], and then for Captain Hotei.',
+          it: '[[kaido|Kaido]] ha appena decapitato [[kurozumi-orochi|Orochi]], e mette gli uomini dello shogun davanti a una scelta: unirsi alla sua ciurma o morire. [[fukurokuju|Fukurokuju]] risponde per i ninja. Per i samurai del Mimawarigumi parla il loro capitano, l’uomo con gli occhiali scuri: Hotei non esita a metterli al servizio dell’Imperatore. [[hyogoro|Hyogoro]] è indignato nel vedere lo shogun abbandonato così in fretta.',
+          en: '[[kaido|Kaido]] has just beheaded [[kurozumi-orochi|Orochi]], and he gives the shogun’s men a choice: join his crew or die. [[fukurokuju|Fukurokuju]] answers for the ninja. For the samurai of the Mimawarigumi it is their captain, the man in dark glasses, who speaks: Hotei does not hesitate to put them at the Emperor’s service. [[hyogoro|Hyogoro]] is outraged to see the shogun abandoned so readily.',
+        },
+      },
+    },
+    {
+      episode: 1022,
+      chapter: 1006,
+      value: {
+        title: {
+          it: 'Sconfitto con i suoi samurai',
+          en: 'Beaten with his samurai',
+        },
+        body: {
+          it: 'A Onigashima il Mimawarigumi combatte ormai per i Pirati delle Cento Bestie, mentre il virus Ice Oni di [[queen|Queen]] si diffonde nel salone. [[hyogoro|Hyogoro]] è contagiato, e vuole spendere le ultime forze contro i nemici prima che il virus lo domini. I samurai di Hotei si scontrano con lui, e lui li batte tutti, capitano compreso.',
+          en: 'On Onigashima the Mimawarigumi now fight for the Beasts Pirates, while [[queen|Queen]]’s Ice Oni virus spreads through the hall. [[hyogoro|Hyogoro]] is infected, and means to spend the last of his strength on the enemy before the virus takes him over. Hotei’s samurai come up against him, and he beats every one of them, their captain included.',
         },
       },
     },
@@ -993,28 +1003,30 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Tre giganti di riserva', en: 'Three giants in reserve' },
         body: {
-          it: 'Mentre i Pirati delle Cento Bestie e i samurai si battono per tutta la fortezza, in una sala scavata nella roccia [[scratchmen-apoo|Apoo]] affronta [[x-drake|Drake]]: ha capito che Drake è una spia della Marina, e non gliene importa niente. Quando la battaglia sarà finita, dice, chiunque abbia vinto sarà malconcio e facile da schiacciare. Poi presenta i giganti uno per uno, Fuga fra loro, come la forza che gli resta, e propone a Drake di allearsi con loro e prendersi il bottino alla fine. Drake gli dà del vigliacco.',
-          en: 'While the Beasts Pirates and the samurai fight their way through the fortress, [[scratchmen-apoo|Apoo]] confronts [[x-drake|Drake]] in a cave chamber: he has guessed that Drake is a Marine spy, and he does not care. When the battle is over, he says, whoever wins will be badly bruised and easy to crush. Then he names the giants one by one, Fuga among them, as the power he still has, and asks Drake to ally with them and snatch up the spoils at the end. Drake calls him a coward.',
+          it: 'Mentre l’assalto a Onigashima infuria, [[scratchmen-apoo|Apoo]] avvicina [[x-drake|Drake]] con una proposta sleale. Chiunque vinca, sostiene, ne uscirà malconcio, e allora conviene unire le forze e abbattere il vincitore. Dalla sua ha tre giganti dei Numbers, tra cui Fuga. Drake però non ha nessuna intenzione di fidarsi di Apoo.',
+          en: 'While the raid on Onigashima rages, [[scratchmen-apoo|Apoo]] approaches [[x-drake|Drake]] with an underhanded offer. Whoever wins, he argues, will come out of it badly battered, so the two of them should join forces and bring the winner down. He has three giants of the Numbers to count on, Fuga among them. Drake, though, has no intention of trusting Apoo.',
         },
       },
     },
     {
       episode: 1059,
+      chapter: 1032,
       value: {
         title: { it: 'Un letto di capelli', en: 'A bed of hair' },
         body: {
-          it: '[[kazenbo|Kazenbo]], lo spettro di fiamme, scende bruciando attraverso il castello, e [[yamato|Yamato]] corre per arrivare prima di lui all’armeria. Quando [[scratchmen-apoo|Apoo]] gli va dietro, Fuga sfonda la parete della sala e li insegue tutti e due. [[nico-robin|Robin]] e [[brook|Brook]], saltati giù per sfuggire al fuoco, atterrano su qualcosa di morbido: i capelli di Fuga. Yamato lo saluta come un vecchio amico e, quando lo spettro cala su di loro, gli grida di scappare; poi gli chiede aiuto e se lo porta dietro verso le scale, finché Robin e Brook non saltano giù per andare per la loro strada.',
-          en: '[[kazenbo|Kazenbo]], the flame specter, is burning its way down through the castle, and [[yamato|Yamato]] is running to reach the armory before it. When [[scratchmen-apoo|Apoo]] goes after him, Fuga bursts out of the chamber and chases them both. [[nico-robin|Robin]] and [[brook|Brook]], jumping to escape the fire, land on something soft: Fuga’s hair. Yamato greets him like an old friend and, when the specter comes down on them, shouts at him to run; then he asks for his help and takes him along, until Robin and Brook jump off to go their own way.',
+          it: '[[kazenbo|Kazenbo]], lo spettro di fiamme, scende attraverso le pareti del castello verso l’armeria, e [[yamato|Yamato]] deve arrivarci prima di lui. Fuga gli sta correndo dietro. Lungo la strada [[nico-robin|Robin]] e [[brook|Brook]] atterrano tra i capelli in cima alla testa del gigante. Yamato chiede aiuto a Fuga e lo ottiene, e i due passeggeri saltano presto giù per allontanarsi dagli agenti del CP0.',
+          en: '[[kazenbo|Kazenbo]], the flame specter, is moving down through the walls of the castle towards the armory, and [[yamato|Yamato]] has to get there first. Fuga has been chasing after him. On the way [[nico-robin|Robin]] and [[brook|Brook]] land in the hair on the giant’s head. Yamato asks Fuga for help and gets it, and the two passengers soon hop off to put some distance between themselves and the CP0 agents.',
         },
       },
     },
     {
       episode: 1063,
+      chapter: 1036,
       value: {
         title: { it: 'Le porte dell’armeria', en: 'The armory doors' },
         body: {
-          it: 'Se [[monkey-d-luffy|Rufy]] batte [[kaido|Kaido]], le nuvole che reggono Onigashima si dissolvono e l’isola cade sulla Capitale fiorita; intanto [[kazenbo|Kazenbo]] scende ancora verso gli esplosivi del sotterraneo. [[yamato|Yamato]] arriva alle sei porte dell’armeria e le trova sbarrate da una guardia gigante. Non ha il tempo di batterla, prenderle la chiave e tirare la leva, e allora lascia fare a Fuga. Fuga carica, le porte si aprono, e mentre lui tiene occupata la guardia Yamato lo ringrazia e corre dentro.',
-          en: 'If [[monkey-d-luffy|Luffy]] beats [[kaido|Kaido]], the clouds holding Onigashima up will vanish and the island will crash onto the Flower Capital; meanwhile [[kazenbo|Kazenbo]] is still descending towards the explosives in the basement. [[yamato|Yamato]] reaches the six doors to the armory and finds them blocked by a giant guard. He has no time to beat him, take the key and pull the lever, so he leaves it to Fuga. Fuga charges, the doors open, and while he keeps the guard busy Yamato thanks him and runs on inside.',
+          it: 'Se [[monkey-d-luffy|Rufy]] batte [[kaido|Kaido]], le nuvole che reggono Onigashima si dissolveranno, l’isola precipiterà sulla Capitale fiorita e gli esplosivi nei suoi sotterranei salteranno in aria. Intanto [[kazenbo|Kazenbo]] continua a scendere verso di loro. [[yamato|Yamato]] raggiunge la porta dell’armeria sotterranea, dove una guardia gli sbarra la strada. Con l’aiuto di Fuga il passaggio viene sfondato, e Yamato si precipita dentro.',
+          en: 'If [[monkey-d-luffy|Luffy]] beats [[kaido|Kaido]], the clouds holding Onigashima up will vanish, the island will crash onto the Flower Capital, and the explosives in its basement will go off. And [[kazenbo|Kazenbo]] is still on its way down to them. [[yamato|Yamato]] reaches the door of the basement armory, where a guard stands in the way. With Fuga’s help the way is forced open, and Yamato hurries through.',
         },
       },
     },
@@ -1023,40 +1035,43 @@ export const wanoChronicles = {
     {
       episode: 1055,
       value: {
-        title: { it: 'Il bis', en: 'The encore' },
+        title: { it: 'L’ultimo spettacolo', en: 'The final performance' },
         body: {
-          it: '[[kanjuro|Kanjuro]] respira appena quando [[kurozumi-orochi|Orochi]] lo raggiunge e gli fa i complimenti per lo spettacolo. I loro antenati, dice Orochi, aspettano un bis grandioso: che Kanjuro disegni il rancore ardente del clan Kurozumi e lo lasci sfilare per il castello, finché non scenda nell’abisso e il fondo dove si ferma diventi la loro tomba. Kanjuro risponde che gli mostrerà il suo ultimo spettacolo, e il nome che grida è Kazenbo. Si leva uno spettro gigantesco di fiamme che attraversa i muri, e per la fortezza corre la voce che il castello brucia.',
-          en: '[[kanjuro|Kanjuro]] is barely breathing when [[kurozumi-orochi|Orochi]] reaches him and praises his performance. Their ancestors, Orochi says, are waiting for a spectacular encore: let Kanjuro draw the Kurozumi Clan’s burning grudge and send it parading through the castle, until it walks into the abyss and the bottom where it ends becomes their graveyard. Kanjuro answers that he will show him his own final performance, and the name he cries out is Kazenbo. A giant specter of flame rises and moves through the walls, and word spreads through the fortress that the castle is on fire.',
+          it: '[[kanjuro|Kanjuro]] è in fin di vita quando [[kurozumi-orochi|Orochi]] lo contatta e gli chiede un ultimo spettacolo: un dipinto dell’odio ardente del clan Kurozumi. Kanjuro obbedisce. Disegna Kazenbo, un’enorme figura spettrale avvolta dalle fiamme, e poi si accascia. Lo spettro passa dritto attraverso i muri, incendiando tutto quello che tocca, e si sparge la voce che il castello sta bruciando.',
+          en: '[[kanjuro|Kanjuro]] is barely alive when [[kurozumi-orochi|Orochi]] contacts him and asks for one last performance: a painting of the Kurozumi Clan’s burning hatred. Kanjuro obeys. He draws Kazenbo, a huge ghostly figure wreathed in flames, and then collapses. The specter passes straight through walls, setting on fire whatever it touches, and word spreads that the castle is burning.',
         },
       },
     },
     {
       episode: 1059,
+      chapter: 1032,
       value: {
-        title: { it: 'Nell’abisso', en: 'Into the abyss' },
+        title: { it: 'Attraverso i muri', en: 'Through the walls' },
         body: {
-          it: 'Nell’abisso, nell’abisso, ripete Kazenbo mentre scende bruciando attraverso il castello, e pirati e samurai saltano giù o scappano per non finire arsi vivi. Passa dritto attraverso gli agenti che danno la caccia a [[nico-robin|Robin]]. Nel deposito del tesoro [[kurozumi-orochi|Orochi]] ascolta e gongola: la stirpe dei Kozuki finirà. Poi la fortezza scopre dove sta andando lo spettro: all’armeria del sotterraneo, dove gli esplosivi ammassati prenderebbero fuoco al suo arrivo.',
-          en: 'Into the abyss, into the abyss, Kazenbo chants as it burns its way down through the castle, and pirates and samurai alike jump or run to keep from burning to death. It passes straight through the agents hunting [[nico-robin|Robin]]. In the treasure repository [[kurozumi-orochi|Orochi]] listens and gloats that the Kozuki bloodline will end. Then the fortress learns where the specter is heading: to the armory in the basement, where the stockpiled explosives would go up the moment it reached them.',
+          it: 'Kazenbo continua a scendere bruciando per il castello, e i Pirati delle Cento Bestie cercano di scappare. Sul suo cammino incontra gli agenti del CP0 che inseguono [[nico-robin|Robin]]. [[yamato|Yamato]] vede che niente ferma lo spettro, perché passa dritto attraverso i muri, e capisce dove sta andando: all’armeria sotterranea, dove gli esplosivi ammassati salterebbero in aria al suo arrivo.',
+          en: 'Kazenbo keeps burning its way down through the castle, and the Beasts Pirates try to get away from it. In its path it meets the CP0 agents who are chasing [[nico-robin|Robin]]. [[yamato|Yamato]] sees that nothing stops the specter, since it passes straight through walls, and understands where it is heading: the armory in the basement, where the stored explosives would blow up once it got there.',
         },
       },
     },
     {
       episode: 1067,
+      chapter: 1040,
       value: {
         title: { it: 'Le bombe ghiacciate', en: 'The frozen bombs' },
         body: {
-          it: 'Kazenbo raggiunge l’armeria nello stesso momento di [[yamato|Yamato]], che congela l’intera sala, esplosivi compresi, prima che le fiamme li tocchino. Yamato colpisce lo spettro e gli intima di fermarsi; lo spettro invoca [[kurozumi-orochi|Orochi]] e avvolge Yamato nel fuoco. Poi [[charlotte-linlin|Big Mom]] piomba dal soffitto e afferra una delle bombe ghiacciate, che le esplode in mano. Yamato ripara le altre dallo scoppio, e l’esplosione fa a pezzi quasi tutto Kazenbo. Quello che ne resta si allontana, di nuovo verso il suo padrone.',
-          en: 'Kazenbo reaches the armory at the same moment as [[yamato|Yamato]], who freezes the whole room, explosives and all, before the flames can touch them. Yamato strikes the specter and warns it to stop; it calls out to [[kurozumi-orochi|Orochi]] and engulfs Yamato in fire. Then [[charlotte-linlin|Big Mom]] comes crashing through the ceiling and grabs one of the frozen bombs, and it explodes in her hand. Yamato shields the rest from the blast, and the explosion tears most of Kazenbo apart. What is left of it drifts away, back towards its master.',
+          it: 'Kazenbo raggiunge l’armeria insieme a [[yamato|Yamato]], che congela gli esplosivi prima che le fiamme possano farli saltare. Yamato colpisce lo spettro, e lo spettro lo avvolge nel fuoco. Poi [[charlotte-linlin|Big Mom]] precipita dall’alto nell’armeria, e una delle bombe ghiacciate le esplode in mano. Yamato protegge le altre dallo scoppio, ma Kazenbo ne esce gravemente danneggiato.',
+          en: 'Kazenbo reaches the armory at the same time as [[yamato|Yamato]], who freezes the explosives before the flames can set them off. Yamato strikes at the specter, and it engulfs him in fire. Then [[charlotte-linlin|Big Mom]] falls into the armory from above, and one of the frozen bombs explodes under her hand. Yamato keeps the blast away from the others, but it leaves Kazenbo badly damaged.',
         },
       },
     },
     {
       episode: 1071,
+      chapter: 1044,
       value: {
-        title: { it: 'Non da me', en: 'Not to me' },
+        title: { it: 'L’ultimo ordine', en: 'The last order' },
         body: {
-          it: 'Bloccato sotto le macerie del deposito del tesoro, [[kurozumi-orochi|Orochi]] supplica [[kozuki-hiyori|Hiyori]] di liberarlo, e lei rifiuta. Allora dal pavimento sale una piccola fiammella, tutto ciò che resta di Kazenbo: ha fallito, dice, è finito, e Orochi le chiede se sia [[kanjuro|Kanjuro]]. Felice, Orochi le offre un nuovo palcoscenico e le ordina di bruciare viva Hiyori. Lo spettro invece si volta e va dritto verso di lui. Non da me, urla Orochi, e il fuoco lo avvolge.',
-          en: 'Pinned under the rubble of the treasure repository, [[kurozumi-orochi|Orochi]] begs [[kozuki-hiyori|Hiyori]] to set him free, and she refuses. Then a small wisp of flame rises through the floor, all that is left of Kazenbo: it has failed, it says, it is finished, and Orochi asks whether it is [[kanjuro|Kanjuro]]. Delighted, he offers it a new stage and orders it to burn Hiyori alive. The specter turns instead and comes straight at him. Not to me, Orochi screams, and the fire takes hold of him.',
+          it: 'Bloccato sotto le macerie del deposito del tesoro, [[kurozumi-orochi|Orochi]] supplica [[kozuki-hiyori|Hiyori]] di liberarlo, e lei rifiuta. Poi compare Kazenbo, ridotto a una fiammella dallo scoppio nell’armeria. Orochi gli ordina di bruciare Hiyori. A prendere fuoco è invece lo stesso Orochi, ancora intrappolato dov’è.',
+          en: 'Pinned under the rubble in the treasure repository, [[kurozumi-orochi|Orochi]] begs [[kozuki-hiyori|Hiyori]] to set him free, and she refuses. Then Kazenbo appears, shrunk to a small wisp since the blast in the armory. Orochi orders it to burn Hiyori. It is Orochi himself, still trapped where he lies, who goes up in flames.',
         },
       },
     },

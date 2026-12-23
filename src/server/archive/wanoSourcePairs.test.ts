@@ -121,6 +121,210 @@ const FACTS = [
     episode: 1046,
     chapter: 1023,
   },
+  {
+    owner: 'holdem',
+    field: 'chronicle',
+    shows: 'One blow',
+    episode: 906,
+    chapter: 917,
+  },
+  {
+    owner: 'holdem',
+    field: 'chronicle',
+    shows: 'Who ate the food',
+    episode: 959,
+    chapter: 959,
+  },
+  {
+    owner: 'speed',
+    field: 'chronicle',
+    shows: 'A dumpling and a new master',
+    episode: 906,
+    chapter: 918,
+  },
+  {
+    owner: 'speed',
+    field: 'chronicle',
+    shows: 'On the way home',
+    episode: 914,
+    chapter: 923,
+  },
+  {
+    owner: 'dobon',
+    field: 'chronicle',
+    shows: 'Inside the hippo',
+    episode: 919,
+    chapter: 926,
+  },
+  {
+    owner: 'alpacaman',
+    field: 'chronicle',
+    shows: 'Questions and spit',
+    episode: 929,
+    chapter: 934,
+  },
+  {
+    owner: 'daifugo',
+    field: 'chronicle',
+    shows: 'The plague rounds',
+    episode: 947,
+    chapter: 948,
+  },
+  {
+    owner: 'daikoku',
+    field: 'chronicle',
+    shows: 'The intruder comes first',
+    episode: 928,
+    chapter: 933,
+  },
+  {
+    owner: 'raijin',
+    field: 'chronicle',
+    shows: 'A skeleton in the castle',
+    episode: 928,
+    chapter: 933,
+  },
+  {
+    owner: 'fujin',
+    field: 'chronicle',
+    shows: 'Afraid of a ghost',
+    episode: 928,
+    chapter: 933,
+  },
+  {
+    owner: 'fuga',
+    field: 'chronicle',
+    shows: 'A bed of hair',
+    episode: 1059,
+    chapter: 1032,
+  },
+  {
+    owner: 'fuga',
+    field: 'chronicle',
+    shows: 'The armory doors',
+    episode: 1063,
+    chapter: 1036,
+  },
+  {
+    owner: 'kazenbo',
+    field: 'chronicle',
+    shows: 'Through the walls',
+    episode: 1059,
+    chapter: 1032,
+  },
+  {
+    owner: 'kazenbo',
+    field: 'chronicle',
+    shows: 'The frozen bombs',
+    episode: 1067,
+    chapter: 1040,
+  },
+  {
+    owner: 'kazenbo',
+    field: 'chronicle',
+    shows: 'The last order',
+    episode: 1071,
+    chapter: 1044,
+  },
+  {
+    owner: 'hotei',
+    field: 'chronicle',
+    shows: 'A new master',
+    episode: 995,
+    chapter: 986,
+  },
+  {
+    owner: 'hotei',
+    field: 'chronicle',
+    shows: 'Beaten with his samurai',
+    episode: 1022,
+    chapter: 1006,
+  },
+  {
+    owner: 'hotei',
+    field: 'status',
+    shows: 'alive',
+    episode: 995,
+    chapter: 986,
+  },
+  {
+    owner: 'hotei',
+    field: 'affiliation',
+    shows: 'Beasts Pirates',
+    episode: 995,
+    chapter: 986,
+  },
+  {
+    owner: 'hotei',
+    field: 'origin',
+    shows: 'Wano',
+    episode: 995,
+    chapter: 986,
+  },
+  {
+    owner: 'hotei',
+    field: 'relationships',
+    shows: 'kaido',
+    episode: 995,
+    chapter: 986,
+  },
+  {
+    owner: 'hotei',
+    field: 'relationships',
+    shows: 'hyogoro',
+    episode: 1022,
+    chapter: 1006,
+  },
+  // Read off the chapter table from Hotei’s record until it moved to 995/986.
+  {
+    owner: 'sanji',
+    field: 'chronicle',
+    shows: 'Black Maria’s web',
+    episode: 1020,
+    chapter: 1006,
+  },
+  {
+    owner: 'tony-tony-chopper',
+    field: 'chronicle',
+    shows: 'A cure for the ice demons',
+    episode: 1023,
+    chapter: 1007,
+  },
+  {
+    owner: 'portgas-d-ace',
+    field: 'chronicle',
+    shows: 'A friend on Onigashima',
+    episode: 1015,
+    chapter: 1006,
+  },
+  {
+    owner: 'kaido',
+    field: 'chronicle',
+    shows: 'A new country, and the shogun’s head',
+    episode: 995,
+    chapter: 986,
+  },
+  {
+    owner: 'kaido',
+    field: 'chronicle',
+    shows: 'Five on the roof',
+    episode: 1017,
+    chapter: 1006,
+  },
+  {
+    owner: 'daikoku',
+    field: 'chronicle',
+    shows: 'Among the beaten',
+    episode: 1023,
+    chapter: 1007,
+  },
+  {
+    owner: 'hatcha',
+    field: 'affiliation',
+    shows: 'Numbers',
+    episode: 1002,
+    chapter: 1006,
+  },
 ] as const
 
 describe('the re-sourced Wano facts', () => {
@@ -139,10 +343,8 @@ describe('the re-sourced Wano facts', () => {
   )
 })
 
-function tsuruAt(unit: string, count: number): string {
-  return JSON.stringify(
-    opCharacterPage('tsurujo', bookmarkAt(unit, count), 'en'),
-  )
+function pageAt(id: string, unit: string, count: number): string {
+  return JSON.stringify(opCharacterPage(id, bookmarkAt(unit, count), 'en'))
 }
 
 // Chapter 1056 alone has Tsuru’s move to the capital; episode 1084, filler,
@@ -166,9 +368,33 @@ describe('Tsuru’s two farewells', () => {
   ])(
     'tells “$title” to $unit readers alone, from $gate',
     ({ title, unit, gate, other, beyond }) => {
-      expect(tsuruAt(unit, gate)).toContain(title)
-      expect(tsuruAt(unit, gate - 1)).not.toContain(title)
-      expect(tsuruAt(other, beyond)).not.toContain(title)
+      expect(pageAt('tsurujo', unit, gate)).toContain(title)
+      expect(pageAt('tsurujo', unit, gate - 1)).not.toContain(title)
+      expect(pageAt('tsurujo', other, beyond)).not.toContain(title)
     },
   )
+})
+
+// Hotei opens at his naming, his swords whole; Hyogoro breaks one later.
+describe('Hotei’s record and drawings', () => {
+  it('opens at 995/986 and is redrawn at 1022/1006', () => {
+    const hotei = recordIn(archive, 'hotei')
+
+    expect(hotei).toMatchObject({
+      revealedAtEpisode: 995,
+      revealedAtChapter: 986,
+    })
+    expect(archive.redrawn(hotei).map(({ gate }) => gate)).toMatchObject([
+      { revealedAtEpisode: 1022, revealedAtChapter: 1006 },
+    ])
+  })
+})
+
+// No episode summary has Babanuki in the fight with Big Mom (episode 945).
+describe('Babanuki’s warning to Queen', () => {
+  it('tells it to chapter readers alone, from 946', () => {
+    expect(pageAt('babanuki', 'chapter', 946)).toContain('Not over food')
+    expect(pageAt('babanuki', 'chapter', 945)).not.toContain('Not over food')
+    expect(pageAt('babanuki', 'episode', 1133)).not.toContain('Not over food')
+  })
 })
