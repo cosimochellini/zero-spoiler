@@ -829,6 +829,98 @@ export const season2Chronicles = {
         en: 'As the snow begins to melt, Melisandre is elated. Then [[stannis-baratheon|Stannis]] learns that nearly half his men have deserted, and that [[selyse-baratheon|Selyse]] has hanged herself, and his general reports that Melisandre has fled. She rides back to Castle Black, where [[jon-snow|Jon Snow]] and [[davos-seaworth|Davos]] see her arrive speechless and despondent. Davos presses her for news and asks after [[shireen-baratheon|Shireen]], but Melisandre says nothing, and after seeing the empty look in her eyes Davos lets her go.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [51, 344],
+      { it: 'Senza la collana', en: 'Without the necklace' },
+      {
+        it: 'Dopo l’ammutinamento, Melisandre dice a [[davos-seaworth|Davos]] e ai confratelli che vegliano il corpo di [[jon-snow|Jon]] di aver visto Jon nelle fiamme, a combattere a Grande Inverno, ma loro ne dubitano. Sola nella sua stanza, scossa perché le visioni l’hanno ingannata, si spoglia davanti a uno specchio e si toglie la collana, la cui gemma smette di brillare. Lo specchio la mostra com’è davvero: una donna fragile e vecchissima. Si mette a letto.',
+        en: 'After the mutiny, Melisandre tells [[davos-seaworth|Davos]] and the brothers guarding [[jon-snow|Jon]]’s body that she saw Jon in the flames, fighting at Winterfell, and they doubt her. Alone in her room, shaken that her visions have led her astray, she undresses before a mirror and takes off her necklace, whose gem stops glowing. The mirror shows her as she truly is: a frail, very old woman. She lies down to sleep.',
+      },
+    ),
+    onScreen(
+      [52, 344],
+      { it: 'Parole sul corpo', en: 'Words over the body' },
+      {
+        it: 'Melisandre ha ripreso il suo aspetto giovane, ma la sua fede nel Signore della Luce vacilla: ciò che aveva predetto per [[stannis-baratheon|Stannis]] non si è avverato. Quando [[davos-seaworth|Davos]] le chiede se possa riportare in vita [[jon-snow|Jon]], Melisandre ammette di averlo visto fare, ma crede di non esserne capace. Davos le chiede di provarci. Melisandre lava le ferite di Jon, gli brucia i capelli e prega sul corpo in alto valyriano, poi implora nella lingua comune. Non accade nulla, e Melisandre lascia la stanza disperata, senza sapere che Jon si sveglia dopo che lei se n’è andata.',
+        en: 'Melisandre has her youthful look back, but her faith in the Lord of Light is shaken: what she foretold for [[stannis-baratheon|Stannis]] has not come true. When [[davos-seaworth|Davos]] asks whether she can bring [[jon-snow|Jon]] back, she admits she has seen it done, but believes she cannot do it herself. Davos asks her to try. She washes Jon’s wounds, burns his hair and prays over him in High Valyrian, then pleads in the Common Tongue. Nothing happens, and she leaves the room in despair, unaware that Jon wakes after she has gone.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Una ragione per il ritorno', en: 'A reason for his return' },
+      {
+        it: 'Melisandre entra, sconvolta dal fatto che [[jon-snow|Jon]] sia vivo. Gli chiede che cosa abbia visto dopo la morte, e Jon risponde di non aver visto nulla. Aggrappata alla speranza, Melisandre dice che il Signore della Luce ha riportato indietro Jon per una ragione: [[stannis-baratheon|Stannis]] non era il Principe Promesso, ma qualcuno deve esserlo. [[davos-seaworth|Davos]] le chiede di lasciarli soli.',
+        en: 'Melisandre comes in, shocked that [[jon-snow|Jon]] lives. She asks him what he saw after his death, and he answers that he saw nothing. Clinging to her hope, Melisandre says that the Lord of Light brought Jon back for a reason: [[stannis-baratheon|Stannis]] was not the Prince That Was Promised, but someone must be. [[davos-seaworth|Davos]] asks her to leave them alone.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Sconfitto in battaglia', en: 'Defeated in battle' },
+      {
+        it: 'Melisandre dice a [[davos-seaworth|Davos]] che farà ciò che le ordinerà [[jon-snow|Jon]], perché ora crede che sia lui il Principe Promesso. Davos chiede che ne è stato di [[stannis-baratheon|Stannis]]; Melisandre risponde che è stato sconfitto in battaglia. Quando Davos le chiede di [[shireen-baratheon|Shireen]], non risponde. [[brienne-of-tarth|Brienne]] li interrompe: li riconosce come seguaci di Stannis, e avverte Melisandre che non perdona, perché ha giustiziato Stannis di persona dopo che lui ha confessato di aver ucciso [[renly-baratheon|Renly]] con la magia del sangue.',
+        en: 'Melisandre tells [[davos-seaworth|Davos]] that she will do as [[jon-snow|Jon]] commands, for she now believes Jon is the Prince That Was Promised. Davos asks what happened to [[stannis-baratheon|Stannis]]; she says he was defeated in battle. Asked about [[shireen-baratheon|Shireen]], she does not answer. [[brienne-of-tarth|Brienne]] interrupts them, knowing them from Stannis’s camp, and warns Melisandre that she does not forgive: she executed Stannis herself, after he confessed to killing [[renly-baratheon|Renly]] with blood magic.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Non riportarlo indietro', en: 'Not to bring him back' },
+      {
+        it: 'Alla vigilia della battaglia, [[jon-snow|Jon]] ordina a Melisandre di non riportarlo in vita se cadrà. Melisandre risponde che ci proverà comunque: non è stato un suo dono a riportarlo indietro, ma quello del Signore della Luce, e solo il dio può decidere il destino di Jon. Si chiede se il Signore della Luce abbia riportato Jon in vita solo perché muoia in questa battaglia. Dopo la vittoria guarda il cortile di Grande Inverno mentre [[davos-seaworth|Davos]] la fissa, con in mano il cervo bruciato di [[shireen-baratheon|Shireen]].',
+        en: 'On the eve of the battle, [[jon-snow|Jon]] orders Melisandre not to bring him back if he falls. Melisandre says she will try anyway: it was not her gift but the Lord of Light’s that brought Jon back, and only the god can decide his fate. She wonders whether the Lord of Light returned Jon only to die in this battle. After the victory she looks over the yard of Winterfell while [[davos-seaworth|Davos]] glares at her, holding [[shireen-baratheon|Shireen]]’s burned stag.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Bandita', en: 'Banished' },
+      {
+        it: 'A Grande Inverno [[davos-seaworth|Davos]] getta ai piedi di Melisandre il cervo bruciato di [[shireen-baratheon|Shireen]]. Melisandre ammette di aver convinto [[stannis-baratheon|Stannis]] a sacrificare la figlia, dice che anche i genitori di Shireen hanno deciso così, e riconosce di essersi sbagliata su Stannis. Dice a [[jon-snow|Jon]] di aver solo seguito il Signore della Luce, che ha riportato in vita Jon, e di poter ancora servire nella guerra contro il [[night-king|Re della Notte]]. Jon le ordina di andare a sud e di non tornare mai più, o la impiccherà come assassina.',
+        en: 'At Winterfell, [[davos-seaworth|Davos]] throws [[shireen-baratheon|Shireen]]’s burned stag at Melisandre’s feet. She admits she persuaded [[stannis-baratheon|Stannis]] to sacrifice his daughter, says that Shireen’s parents agreed, and concedes that she was wrong about Stannis. She tells [[jon-snow|Jon]] that she only followed the Lord of Light, who brought Jon back, and that she can still serve in the war against the [[night-king|Night King]]. Jon orders her to ride south and never return, or he will hang her as a murderer.',
+      },
+    ),
+    inBooks(
+      [51, 275],
+      { it: 'Pugnali nel buio', en: 'Daggers in the dark' },
+      {
+        it: 'Melisandre è accanto a [[stannis-baratheon|Stannis]] quando il re riceve il Lord Comandante [[jon-snow|Jon Snow]] nella Torre del Re. Quando Jon se ne va, Melisandre lo segue. Gli dice di non rifiutare la sua amicizia, perché lo ha visto nelle sue visioni. Sotto la Barriera lo mette in guardia dai nemici alle spalle e dai pugnali nel buio. Jon risponde di sapere di avere nemici tra i Guardiani, e Melisandre gli dice che non sa niente.',
+        en: 'Melisandre is at [[stannis-baratheon|Stannis]]’s side when the king meets Lord Commander [[jon-snow|Jon Snow]] in the King’s Tower. When Jon leaves, she follows him out. She tells Jon not to refuse her friendship, for she has seen him in her visions. Beneath the Wall she warns him of foes behind his back and of daggers in the dark. Jon answers that he knows he has enemies in the Watch, and Melisandre tells him that he knows nothing.',
+      },
+    ),
+    inBooks(
+      [52, 282],
+      { it: 'Il vero re', en: 'The true king' },
+      {
+        it: 'A Castello Nero Melisandre brucia [[mance-rayder|Mance Rayder]] in una gabbia di legno della Foresta Stregata, nonostante il Lord Comandante [[jon-snow|Jon Snow]] abbia supplicato di risparmiarlo. Brucia anche il Corno di Joramun. Poi proclama [[stannis-baratheon|Stannis]] vero re dei bruti, Azor Ahai rinato. Stannis leva una spada splendente, e gran parte dei bruti prigionieri attraversa il cancello e si inginocchia davanti al re.',
+        en: 'At Castle Black, Melisandre burns [[mance-rayder|Mance Rayder]] in a cage of wood from the haunted forest, despite the pleas of Lord Commander [[jon-snow|Jon Snow]] to spare him. She burns the Horn of Joramun too. Then she proclaims [[stannis-baratheon|Stannis]] the wildlings’ true king, Azor Ahai reborn. Stannis raises a shining sword, and most of the captive wildlings pass through the gate and kneel to him.',
+      },
+    ),
+    inBooks(
+      [54, 300],
+      {
+        it: 'Una sorella su un cavallo morente',
+        en: 'A sister on a dying horse',
+      },
+      {
+        it: 'Melisandre incontra [[jon-snow|Jon]], che sulle prime la scambia per [[ygritte|Ygritte]]. Gli dice di non tormentarsi per le questioni del cuore: nelle fiamme ha visto la sorella di Jon fuggire dalle nozze e cavalcare verso la Barriera su un cavallo morente. Prevede anche che tre degli esploratori mandati da Jon oltre la Barriera moriranno e torneranno senza occhi. Quando i morti torneranno, dice a Jon, lui dovrà prenderle la mano, e lei salverà la sorella di Jon.',
+        en: 'Melisandre comes upon [[jon-snow|Jon]], who at first takes her for [[ygritte|Ygritte]]. She tells him not to fret over matters of the heart: in her fires she has seen his sister flee her marriage and ride towards the Wall on a dying horse. She also foresees that three of the rangers Jon has sent out will die and come back without eyes. When the dead men return, she tells Jon, he should take her hand, and she will save his sister.',
+      },
+    ),
+    inBooks(
+      [55, 303],
+      { it: 'L’incantesimo sciolto', en: 'Lifting the glamour' },
+      {
+        it: 'Nelle sue stanze Melisandre cerca [[stannis-baratheon|Stannis]] nel fuoco e vede volti senza occhi che piangono sangue; la ragazza sul cavallo morente non riesce più a trovarla. Tiene con sé Devan, il figlio di [[davos-seaworth|Davos]], per risparmiare a Davos la perdita di un altro figlio. Manda a chiamare l’uomo che a Castello Nero tutti credono il [[lord-of-bones|Lord delle Ossa]], e gli chiede di andare a prendere la ragazza; l’uomo pensa che sia a ovest del Lago Lungo. Quando gli esploratori tornano come tre teste infilzate sulle lance, Melisandre porta [[jon-snow|Jon]] nelle sue stanze e scioglie l’incantesimo: l’uomo con le ossa è [[mance-rayder|Mance Rayder]], risparmiato dalle fiamme, e al suo posto è bruciato il Lord delle Ossa.',
+        en: 'In her chambers Melisandre searches the fire for [[stannis-baratheon|Stannis]] and sees eyeless faces weeping blood, and she cannot find the girl on the dying horse again. She keeps [[davos-seaworth|Davos]]’s son Devan by her side, to spare Davos the loss of another son. She sends for the man Castle Black takes for the [[lord-of-bones|Lord of Bones]], and asks him to fetch the girl; he guesses she is west of the Long Lake. When the rangers come back as three heads on spears, she brings [[jon-snow|Jon]] to her chambers and lifts the glamour: the man in the bones is [[mance-rayder|Mance Rayder]], spared from the fire, and the Lord of Bones burned in his place.',
+      },
+    ),
+    inBooks(
+      [57, 321],
+      { it: 'Il fuoco delle nozze', en: 'Fire for a wedding' },
+      {
+        it: 'Melisandre celebra a Castello Nero le nozze di [[alys-karstark|Alys Karstark]] e [[sigorn|Sigorn]], il nuovo Magnar di Thenn. Chiede a ciascuno dei due di condividere il proprio fuoco con l’altro, e gli sposi saltano insieme un fossato in fiamme. Assistono soltanto pochi confratelli dei Guardiani della notte, la regina [[selyse-baratheon|Selyse]] con gli uomini della regina e i pochi uomini del re che [[stannis-baratheon|Stannis]] ha lasciato indietro. Il matrimonio è un’idea del Lord Comandante [[jon-snow|Jon Snow]].',
+        en: 'Melisandre performs the marriage of [[alys-karstark|Alys Karstark]] and [[sigorn|Sigorn]], the new Magnar of Thenn, at Castle Black. She asks each of them to share their fire with the other, and the bride and groom leap together across a burning ditch. Only a few brothers of the Night’s Watch attend, with Queen [[selyse-baratheon|Selyse]], her queen’s men and the few king’s men [[stannis-baratheon|Stannis]] has left behind. The match is Lord Commander [[jon-snow|Jon Snow]]’s plan.',
+      },
+    ),
   ],
   'davos-seaworth': [
     inBooks(
@@ -1035,6 +1127,71 @@ export const season2Chronicles = {
         en: 'Sent back to Castle Black by [[stannis-baratheon|Stannis]], Davos urges [[jon-snow|Jon Snow]] to ask the wildlings to fight for Stannis. Jon refuses: the wildlings would not side with Stannis, and it is not their fight. Then both are shocked to see [[melisandre|Melisandre]] ride back to the Wall, speechless and despondent. Davos presses her for news and asks after [[shireen-baratheon|Shireen]], but Melisandre says nothing. After seeing the empty look in her eyes, Davos lets her go.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [51, 344],
+      { it: 'Montone per il viaggio', en: 'Mutton for the road' },
+      {
+        it: 'Richiamato dagli ululati di [[ghost-direwolf|Spettro]], Davos trova il corpo di [[jon-snow|Jon]] nella neve di Castello Nero e, con [[eddison-tollett|Edd]] e pochi confratelli leali, lo porta al riparo. Davos fa liberare Spettro da Edd, e [[melisandre|Melisandre]] dice di aver visto Jon nelle fiamme, a combattere a Grande Inverno. Poi Davos ricorda ai confratelli che i bruti devono la vita a Jon, ed Edd esce di nascosto a chiamarli. Attraverso la porta sbarrata, [[alliser-thorne|Alliser Thorne]] offre a Davos un cavallo e un passaggio sicuro verso sud se si arrenderanno entro il tramonto, e Davos chiede, beffardo, del montone per il viaggio.',
+        en: 'Drawn by [[ghost-direwolf|Ghost]]’s howling, Davos finds [[jon-snow|Jon]]’s body in the snow at Castle Black, and with [[eddison-tollett|Edd]] and a few loyal brothers carries it inside. Davos has Edd bring Ghost in, and [[melisandre|Melisandre]] says she saw Jon in the flames, fighting at Winterfell. Davos then reminds the brothers that the wildlings owe Jon their lives, and Edd slips out to fetch them. Through the barred door, [[alliser-thorne|Alliser Thorne]] offers Davos a horse and safe passage south if they surrender by sundown, and Davos mockingly asks for mutton for the road.',
+      },
+    ),
+    onScreen(
+      [52, 341],
+      { it: 'Chiederle di provare', en: 'Ask her to try' },
+      {
+        it: 'Al calar della notte Davos respinge l’ultimo ultimatum di [[alliser-thorne|Alliser Thorne]] sguainando la spada di [[jon-snow|Jon]], Lungo Artiglio, e gli ammutinati cominciano a sfondare la porta. Poi [[eddison-tollett|Edd]] torna con [[tormund|Tormund]] e i bruti, e gli ammutinati si arrendono. Davos va da [[melisandre|Melisandre]], che ha perso la fede dopo la caduta di [[stannis-baratheon|Stannis]]. Melisandre ammette di aver visto riportare in vita dei morti, ma dice di non poterlo fare. Davos le chiede solo di provarci, e lei accetta. Quando il rito sembra fallire, Davos è l’ultimo a lasciare il corpo di Jon.',
+        en: 'At nightfall Davos refuses [[alliser-thorne|Alliser Thorne]]’s last ultimatum, drawing [[jon-snow|Jon]]’s sword Longclaw, and the mutineers begin to batter the door. Then [[eddison-tollett|Edd]] returns with [[tormund|Tormund]] and the wildlings, and the mutineers surrender. Davos goes to [[melisandre|Melisandre]], who has lost her faith since [[stannis-baratheon|Stannis]] fell. She admits that she has seen the dead brought back, but says she cannot do it. Davos asks her simply to try, and she agrees. When her rite seems to fail, Davos is the last to leave Jon’s body.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Continuare a combattere', en: 'Go on fighting' },
+      {
+        it: 'Sentendo un rumore, Davos torna nella stanza, trova [[jon-snow|Jon]] vivo e lo aiuta ad alzarsi. Chiede a [[melisandre|Melisandre]] di lasciarli soli. Jon dice di aver cercato di fare la cosa giusta e di essere stato ucciso per questo, e non sa perché sia tornato. Davos gli risponde che non importa: conta continuare a combattere finché si può. Quando Jon dice di aver fallito, Davos risponde che deve andare e riprovarci.',
+        en: 'Hearing a noise, Davos comes back into the room, finds [[jon-snow|Jon]] alive and helps him up. He asks [[melisandre|Melisandre]] to leave them. Jon says he tried to do what was right and was murdered for it, and does not know why he has come back. Davos tells him that it does not matter: what matters is to keep fighting for as long as he can. When Jon says that he has failed, Davos answers that he should go and try again.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'La dama di Tarth', en: 'The lady of Tarth' },
+      {
+        it: 'Davos chiede a [[melisandre|Melisandre]] se resterà a Castello Nero; lei risponde che farà ciò che le ordinerà [[jon-snow|Jon]], che ora chiama il Principe Promesso. Racconta a Davos che [[stannis-baratheon|Stannis]] è stato sconfitto, ma non vuole parlare di [[shireen-baratheon|Shireen]]. Poi [[brienne-of-tarth|Brienne]], appena arrivata con [[sansa-stark|Sansa]], li riconosce entrambi. Ancora addolorata per [[renly-baratheon|Renly]], Brienne dice loro che non perdona, e che ha giustiziato Stannis con le proprie mani dopo che lui ha ammesso di aver ucciso Renly con la magia del sangue.',
+        en: 'Davos asks [[melisandre|Melisandre]] whether she will stay at Castle Black; she answers that she will serve [[jon-snow|Jon]], whom she now calls the Prince That Was Promised. She tells Davos that [[stannis-baratheon|Stannis]] was defeated, but will not speak of [[shireen-baratheon|Shireen]]. Then [[brienne-of-tarth|Brienne]], newly arrived with [[sansa-stark|Sansa]], recognises them both. Still grieving for [[renly-baratheon|Renly]], Brienne tells them that she does not forgive, and that she executed Stannis herself after he admitted killing Renly with blood magic.',
+      },
+    ),
+    onScreen(
+      [55, 307],
+      { it: 'Al servizio di Jon', en: 'In Jon’s service' },
+      {
+        it: 'A Castello Nero Davos siede al consiglio di guerra che [[jon-snow|Jon]] riunisce con [[sansa-stark|Sansa]], [[tormund|Tormund]], [[brienne-of-tarth|Brienne]], [[podrick-payne|Podrick]], [[melisandre|Melisandre]] ed [[eddison-tollett|Edd]]. Poiché i Karstark e gli Umber si sono schierati con [[ramsay-snow|Ramsay]], Jon elenca le casate minori che possono radunare. Poi Davos lascia Castello Nero con Jon e Sansa per sollevare il Nord.',
+        en: 'At Castle Black, Davos sits at the council of war that [[jon-snow|Jon]] holds with [[sansa-stark|Sansa]], [[tormund|Tormund]], [[brienne-of-tarth|Brienne]], [[podrick-payne|Podrick]], [[melisandre|Melisandre]] and [[eddison-tollett|Edd]]. With the Karstarks and the Umbers sworn to [[ramsay-snow|Ramsay]], Jon names the smaller houses they can rally. Then Davos leaves Castle Black with Jon and Sansa to raise the North.',
+      },
+    ),
+    onScreen(
+      [57, 344],
+      { it: 'Sessantadue uomini', en: 'Sixty-two men' },
+      {
+        it: 'Prima di partire per l’Isola dell’Orso, Davos mostra a [[jon-snow|Jon]] e [[sansa-stark|Sansa]] la lettera con cui [[lyanna-mormont|Lyanna Mormont]] ha respinto [[stannis-baratheon|Stannis]]. Sull’isola la lady di dieci anni congeda gli Stark, finché Davos non le parla del proprio passato e degli Estranei, che non risparmieranno nessuno. Lyanna promette sessantadue uomini, tutti quelli che ha. Più tardi, all’accampamento, Davos separa bruti e soldati del Nord venuti alle mani.',
+        en: 'Before they travel to Bear Island, Davos shows [[jon-snow|Jon]] and [[sansa-stark|Sansa]] the letter in which [[lyanna-mormont|Lyanna Mormont]] refused [[stannis-baratheon|Stannis]]. On the island the ten-year-old lady dismisses the Starks, until Davos speaks to her of his own background and of the White Walkers, who will spare no one. Lyanna pledges sixty-two men, all she has. Later, in the camp, Davos breaks up a brawl between wildlings and northern soldiers.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Il cervo di Shireen', en: 'Shireen’s stag' },
+      {
+        it: 'Alla vigilia della battaglia, Davos e [[tormund|Tormund]] parlano dei re che hanno servito, [[stannis-baratheon|Stannis]] e [[mance-rayder|Mance]], e si chiedono se abbiano creduto negli uomini sbagliati. All’alba, camminando, Davos trova i resti di una pira e il cervo di legno che aveva intagliato per [[shireen-baratheon|Shireen]], e capisce come è morta. In battaglia manda la cavalleria dietro a [[jon-snow|Jon]] e trattiene gli arcieri dal tirare nella mischia. Dopo la vittoria fissa [[melisandre|Melisandre]] nel cortile di Grande Inverno, con il cervo bruciato in mano.',
+        en: 'On the eve of the battle, Davos and [[tormund|Tormund]] talk of the kings they served, [[stannis-baratheon|Stannis]] and [[mance-rayder|Mance]], and wonder whether they believed in the wrong men. Walking at dawn, Davos comes upon the remains of a pyre and finds the wooden stag he carved for [[shireen-baratheon|Shireen]], and understands how she died. In the battle he sends the cavalry after [[jon-snow|Jon]] and holds the archers back from the melee. After the victory he glares at [[melisandre|Melisandre]] in the yard of Winterfell, the burned stag in his hand.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Giustizia per Shireen', en: 'Justice for Shireen' },
+      {
+        it: 'A Grande Inverno Davos getta davanti a [[melisandre|Melisandre]] il cervo bruciato di [[shireen-baratheon|Shireen]] e pretende la verità. Melisandre ammette di aver convinto [[stannis-baratheon|Stannis]] a bruciare la figlia, e di essersi sbagliata su di lui. Davos, che amava Shireen come una figlia, chiede a [[jon-snow|Jon]] il permesso di giustiziare Melisandre. Jon invece la bandisce verso sud, e Davos giura che la giustizierà lui stesso se tornerà mai nel Nord. Nella sala grande Davos si unisce ai lord che acclamano Jon Re del Nord.',
+        en: 'At Winterfell, Davos throws [[shireen-baratheon|Shireen]]’s burned stag before [[melisandre|Melisandre]] and demands the truth. She admits that she persuaded [[stannis-baratheon|Stannis]] to burn his daughter, and that she was wrong about him. Davos, who loved Shireen as his own daughter, asks [[jon-snow|Jon]] for leave to execute Melisandre. Jon banishes her south instead, and Davos swears to execute Melisandre himself if she ever returns to the North. In the great hall Davos joins the lords who hail Jon as King in the North.',
+      },
+    ),
   ],
   'cressen': [
     onScreen(
@@ -1183,6 +1340,31 @@ export const season2Chronicles = {
         en: 'After [[shireen-baratheon|Shireen]]’s burning, the snow begins to melt, and [[melisandre|Melisandre]] is elated. Still grieving, [[stannis-baratheon|Stannis]] prepares to march on Winterfell, but nearly half his men have deserted, the sellswords with all their horses. Then a soldier brings more news: Selyse has hanged herself out of grief for her daughter. Stannis goes to see Selyse’s body, and while he looks at it his general reports that Melisandre has fled.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    inBooks(
+      [57, 316],
+      { it: 'La regina a Castello Nero', en: 'The queen at Castle Black' },
+      {
+        it: 'La regina Selyse arriva a Castello Nero dal Forte Orientale con la figlia [[shireen-baratheon|Shireen]], lo zio ser [[axell-florent|Axell Florent]], gli uomini della regina e un banchiere di Braavos, diretta al Forte della Notte. Il Lord Comandante [[jon-snow|Jon Snow]] la avverte che il Forte della Notte è ancora in gran parte in rovina e le suggerisce il Forte Orientale, ma la regina risponde che lì non è al sicuro. Quando il gigante [[wun-weg-wun-dar-wun|Wun Wun]] si inginocchia davanti a lei e poi ride, uno dei cavalieri della regina sguaina la spada. A Selyse e agli uomini della regina la presenza del gigante non piace.',
+        en: 'Queen Selyse comes to Castle Black from Eastwatch with her daughter [[shireen-baratheon|Shireen]], her uncle Ser [[axell-florent|Axell Florent]], her queen’s men and a banker of Braavos, bound for the Nightfort. Lord Commander [[jon-snow|Jon Snow]] warns her that the Nightfort is still mostly a ruin and suggests Eastwatch, but the queen says she is not safe there. When the giant [[wun-weg-wun-dar-wun|Wun Wun]] kneels to her and then laughs, one of her knights draws his sword. Selyse and her queen’s men are displeased by the giant’s presence.',
+      },
+    ),
+    inBooks(
+      [58, 325],
+      { it: 'Nessuno in ginocchio', en: 'No kneeling' },
+      {
+        it: '[[jon-snow|Jon]] e [[val|Val]] vanno a informare la regina Selyse dell’accordo con [[tormund|Tormund]]. Selyse ne è entusiasta e dice che il marito sarà fiero: basta che i bruti giurino fedeltà a re [[stannis-baratheon|Stannis]] e accolgano il Signore della Luce. Jon le dice che questo non fa parte dell’accordo, e Val aggiunge che il popolo libero non si inginocchia. La regina se ne irrita molto. Vedendo il morbo grigio sul viso di [[shireen-baratheon|Shireen]], Val avverte Jon che è morte, e né la regina né i suoi uomini la sentono.',
+        en: '[[jon-snow|Jon]] and [[val|Val]] come to tell Queen Selyse of the bargain with [[tormund|Tormund]]. Selyse is delighted and says her husband will be proud: the wildlings need only swear fealty to King [[stannis-baratheon|Stannis]] and accept the Lord of Light. Jon tells her that this is not part of the bargain, and Val adds that the free folk do not kneel. The queen is greatly displeased. Seeing the greyscale on [[shireen-baratheon|Shireen]]’s face, Val warns Jon that it is death, and neither the queen nor her men hear it.',
+      },
+    ),
+    inBooks(
+      [57, 341],
+      { it: 'Fidanzamenti a Castello Nero', en: 'Betrothals at Castle Black' },
+      {
+        it: 'La regina Selyse e [[melisandre|Melisandre]] esortano [[jon-snow|Jon]] a lasciare al loro destino i bruti di Aspra Dimora. La regina veste [[gerrick-kingsblood|Gerrick Kingsblood]] con abiti appartenuti al marito, re [[stannis-baratheon|Stannis]], e sostiene che Gerrick sia il vero Re dei bruti, discendente in linea diretta da Raymun Barbarossa. Promette in sposa le tre figlie di Gerrick al Primo Cavaliere della regina, ser [[axell-florent|Axell Florent]], e a due degli uomini della regina. Decide anche che [[val|Val]] sposerà ser [[patrek-of-kings-mountain|Patrek]]. Jon le spiega che tra il popolo libero un uomo deve rapire la propria sposa.',
+        en: 'Queen Selyse and [[melisandre|Melisandre]] urge [[jon-snow|Jon]] to leave the wildlings at Hardhome to their fate. The queen dresses [[gerrick-kingsblood|Gerrick Kingsblood]] in clothes that belonged to her husband, King [[stannis-baratheon|Stannis]], and holds that Gerrick is the true King of the Wildlings, of the unbroken line of Raymun Redbeard. She betroths Gerrick’s three daughters to her Hand, Ser [[axell-florent|Axell Florent]], and to two of her queen’s men. She also decides that [[val|Val]] shall marry Ser [[patrek-of-kings-mountain|Patrek]]. Jon tells her that among the free folk a man must steal his wife.',
+      },
+    ),
   ],
   'shireen-baratheon': [
     inBooks(
@@ -1232,6 +1414,23 @@ export const season2Chronicles = {
       {
         it: 'Nell’accampamento sulla strada per Grande Inverno, Shireen sta leggendo della Danza dei Draghi quando [[davos-seaworth|Davos]] viene a salutarla e le regala un cervo di legno che ha intagliato. Più tardi suo padre, [[stannis-baratheon|Stannis]], visibilmente scosso, le chiede del libro. Shireen dice che in quella guerra non avrebbe scelto nessuna delle due parti. Vuole aiutarlo, dice, perché è sua figlia, e Stannis la stringe a sé e le chiede perdono. Poi alcuni soldati trascinano Shireen a una pira e la legano al palo. Shireen implora la madre e il padre di aiutarla, ma [[melisandre|Melisandre]] accende la pira, e Shireen muore bruciata.',
         en: 'In camp on the road to Winterfell, Shireen is reading about the Dance of the Dragons when [[davos-seaworth|Davos]] comes to say goodbye and gives her a wooden stag he has carved. Later her father, [[stannis-baratheon|Stannis]], visibly shaken, asks about her book. Shireen says she would have chosen neither side in that war. She wants to help him, she says, because she is his daughter, and he holds her and asks her forgiveness. Then soldiers drag Shireen to a pyre and tie her to the stake. She begs her mother and father for help, but [[melisandre|Melisandre]] lights the pyre, and Shireen burns to death.',
+      },
+    ),
+    // The sixth stage, the Wall (#1973).
+    inBooks(
+      [57, 316],
+      { it: 'Il gigante', en: 'The giant' },
+      {
+        it: 'La principessa Shireen arriva a Castello Nero con la madre, la regina [[selyse-baratheon|Selyse]], e con la corte della regina, giullare compreso. Quando il gigante [[wun-weg-wun-dar-wun|Wun Wun]] si inginocchia davanti alla regina e alla principessa, Shireen ne resta affascinata. Il giullare saltella via e cade in un cumulo di neve, e la risata fragorosa del gigante spaventa le dame. Uno dei cavalieri della regina sguaina la spada, e il Lord Comandante [[jon-snow|Jon Snow]] avverte il cavaliere che il gigante è protetto dal diritto dell’ospite.',
+        en: 'Princess Shireen comes to Castle Black with her mother, Queen [[selyse-baratheon|Selyse]], and the queen’s court, the fool among them. When the giant [[wun-weg-wun-dar-wun|Wun Wun]] kneels before the queen and the princess, Shireen is fascinated by him. The fool hops away and falls into a snowdrift, and the giant’s loud laugh frightens the ladies. One of the queen’s knights draws his sword, and Lord Commander [[jon-snow|Jon Snow]] warns him that the giant is protected by guest right.',
+      },
+    ),
+    inBooks(
+      [58, 325],
+      { it: 'Morte grigia', en: 'Grey death' },
+      {
+        it: '[[jon-snow|Jon]] porta [[val|Val]] davanti alla regina [[selyse-baratheon|Selyse]] e alla principessa Shireen. Val vede il morbo grigio sul viso di Shireen e dice a Jon che è la morte grigia. Jon risponde che non sempre uccide, ma Val insiste che la bambina non è pulita, e che il piccolo che Val chiama Mostro va portato subito via da quella torre e tenuto accanto a Val. Per Val, Shireen è già morta, e né la regina né Jon se ne accorgono.',
+        en: '[[jon-snow|Jon]] brings [[val|Val]] before Queen [[selyse-baratheon|Selyse]] and Princess Shireen. Val sees the greyscale on Shireen’s face and tells Jon that it is the grey death. Jon answers that it does not always kill, but Val insists that the girl is not clean, and that the baby Val calls Monster must be moved out of the tower at once and kept close to Val. To Val, Shireen is already dead, and neither the queen nor Jon can see it.',
       },
     ),
   ],
@@ -3418,6 +3617,66 @@ export const season2Chronicles = {
         en: 'Edd goes with [[jon-snow|Jon Snow]] and [[tormund|Tormund]] to Hardhome. After the talks Jon has Edd gather the dragonglass weapons. A giant holding one of them will not give it up and, in the Old Tongue, asks what Edd is looking at, and Edd walks away without it. Then the White Walkers attack with a host of the dead. Edd, the giant and others are trapped in the burning hall, and in the confusion the bag of dragonglass is lost. Edd fights his way out, finds Jon, and they reach the last boat with Tormund, rowing clear as the slain wildlings rise.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [51, 344],
+      { it: 'Di chi fidarsi', en: 'The ones he trusts' },
+      {
+        it: 'Edd trova il corpo di [[jon-snow|Jon]] con [[davos-seaworth|Davos]] e lo porta al riparo, chiude gli occhi di Jon e maledice [[alliser-thorne|Alliser Thorne]]. Quando Davos gli chiede di chi si fidi, Edd nomina solo i confratelli presenti nella stanza. Su consiglio di Davos libera [[ghost-direwolf|Spettro]] e porta il meta-lupo accanto al corpo. Edd vuole vendicarsi di Alliser, ma Davos gli ricorda che sono in inferiorità numerica e che i bruti devono la vita a Jon. Edd dice agli altri di sbarrare la porta ed esce di nascosto a cercare aiuto.',
+        en: 'Edd finds [[jon-snow|Jon]]’s body with [[davos-seaworth|Davos]] and carries it inside, closes Jon’s eyes and curses [[alliser-thorne|Alliser Thorne]]. Asked whom he trusts, Edd names only the brothers in the room. On Davos’s advice he frees [[ghost-direwolf|Ghost]] and brings the direwolf to the body. Edd wants revenge on Alliser, but Davos reminds him that they are outnumbered and that the wildlings owe Jon their lives. Edd tells the others to bar the door and slips out to find help.',
+      },
+    ),
+    onScreen(
+      [52, 341],
+      { it: 'Nelle celle di ghiaccio', en: 'To the ice cells' },
+      {
+        it: 'Edd torna con [[tormund|Tormund]] e i bruti prima che gli ammutinati riescano a fare irruzione dove si trova [[davos-seaworth|Davos]]. Un gigante sbatte contro un muro un arciere che lo ha colpito, e i confratelli gettano le armi. Edd indica [[alliser-thorne|Alliser Thorne]] e i suoi uomini come i veri traditori, e li fa portare nelle celle di ghiaccio, [[olly|Olly]] compreso. Accompagna Tormund dal corpo di [[jon-snow|Jon]], ed è presente quando il rito di [[melisandre|Melisandre]] sembra fallire.',
+        en: 'Edd returns with [[tormund|Tormund]] and the wildlings before the mutineers can break in on [[davos-seaworth|Davos]]. A giant smashes an archer who shoots him, and the brothers throw down their arms. Edd names [[alliser-thorne|Alliser Thorne]] and his men as the true traitors, and has them taken to the ice cells, [[olly|Olly]] among them. He brings Tormund to see [[jon-snow|Jon]]’s body, and is there when [[melisandre|Melisandre]]’s rite seems to fail.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      {
+        it: 'Il mantello del Lord Comandante',
+        en: 'The Lord Commander’s cloak',
+      },
+      {
+        it: 'Quando [[jon-snow|Jon]] esce vivo nel cortile, Edd lo abbraccia, scherzando sul fatto che gli occhi di Jon non sono azzurri. Edd assiste mentre Jon fa impiccare [[alliser-thorne|Alliser Thorne]], [[olly|Olly]] e gli altri ammutinati, e suggerisce di bruciare i corpi. Poi Jon consegna a Edd il suo mantello e, con il mantello, Castello Nero. Jon se ne va dicendo che il suo turno di guardia è finito, e lascia Edd e i confratelli a guardarlo sbalorditi.',
+        en: 'When [[jon-snow|Jon]] walks into the yard alive, Edd embraces him, joking that Jon’s eyes are not blue. Edd stands by as Jon hangs [[alliser-thorne|Alliser Thorne]], [[olly|Olly]] and the other mutineers, and suggests burning the bodies. Then Jon gives Edd his cloak and, with it, Castle Black. Jon walks away, saying that his watch has ended, and leaves Edd and the brothers staring.',
+      },
+    ),
+    onScreen(
+      [54, 341],
+      { it: 'Voti per la vita', en: 'Vows for life' },
+      {
+        it: 'Edd rimprovera [[jon-snow|Jon]] perché lascia i Guardiani: i voti valgono per tutta la vita, e il nemico che hanno visto ad Aspra Dimora sta ancora arrivando. Jon risponde di aver già dato la vita. Suona un corno, ed Edd vede Jon abbracciare [[sansa-stark|Sansa]], arrivata con [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]]. A cena Edd si scusa con Sansa per il cibo. Quando Jon legge ad alta voce la lettera minacciosa di [[ramsay-snow|Ramsay]], Edd ascolta pieno di rabbia.',
+        en: 'Edd reproaches [[jon-snow|Jon]] for leaving the Watch: the vows are for life, and the enemy they saw at Hardhome is still coming. Jon answers that he has already given his life. A horn sounds, and Edd watches Jon embrace [[sansa-stark|Sansa]], who arrives with [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]]. At supper Edd apologises to Sansa for the food. When Jon reads [[ramsay-snow|Ramsay]]’s threatening letter aloud, Edd listens in anger.',
+      },
+    ),
+    onScreen(
+      [55, 307],
+      { it: 'Chiudere il cancello', en: 'Close the gate' },
+      {
+        it: 'Edd siede in silenzio al consiglio di guerra in cui [[jon-snow|Jon]], [[sansa-stark|Sansa]] e [[davos-seaworth|Davos]] preparano la lotta contro [[ramsay-snow|Ramsay]]. Quando partono da Castello Nero, Edd abbraccia Jon e gli augura buona fortuna, e Jon, scherzando, gli chiede di non abbattere la Barriera in sua assenza. Partiti tutti, un confratello chiama Edd Lord Comandante e chiede di chiudere il cancello; dopo un attimo Edd ricorda di essere lui al comando, e dà l’ordine.',
+        en: 'Edd sits in silence at the council of war where [[jon-snow|Jon]], [[sansa-stark|Sansa]] and [[davos-seaworth|Davos]] plan the fight against [[ramsay-snow|Ramsay]]. As they leave Castle Black, Edd hugs Jon and wishes him luck, and Jon jokingly asks him not to knock the Wall down while he is away. Once they are gone, a brother addresses Edd as Lord Commander and asks to close the gate; after a moment, Edd remembers that he is now in command and gives the order.',
+      },
+    ),
+    inBooks(
+      [51, 279],
+      { it: 'Lord Janos sotto scorta', en: 'Escorting Lord Janos' },
+      {
+        it: 'Edd e Kegs scortano [[janos-slynt|Janos Slynt]] da [[jon-snow|Jon]], che affida a Janos il comando di Guardia Grigia. Janos maledice Jon ed esce infuriato. Il mattino dopo, quando Janos rifiuta di nuovo l’ordine davanti a tutta la sala, Jon ordina a Edd e a Iron Emmett di portare Janos sulla Barriera e impiccarlo. Mentre lo trascinano fuori, Jon cambia idea, fa portare un ceppo e decapita Janos di persona.',
+        en: 'Edd and Kegs escort [[janos-slynt|Janos Slynt]] to [[jon-snow|Jon]], who gives Janos command of Greyguard. Janos curses Jon and storms out. The next morning, when Janos refuses the order again before the hall, Jon tells Edd and Iron Emmett to take Janos to the Wall and hang him. As they drag him out, Jon changes his mind, sends for a block and beheads Janos himself.',
+      },
+    ),
+    inBooks(
+      [55, 307],
+      { it: 'Un incarico per Edd', en: 'A posting for Edd' },
+      {
+        it: 'Tra i bruti arrivati alla Barriera, diciannove ragazze e donne sono alloggiate nella Torre di Hardin, lontano dagli uomini, per evitare guai; c’è già stato un incidente, e tre uomini sono nelle celle di ghiaccio. [[jon-snow|Jon]] intende presidiare tre castelli abbandonati con dei bruti, e mandare a Long Barrow una guarnigione fatta quasi solo di donne, con Iron Emmett al comando ed Edd come primo attendente.',
+        en: 'Among the wildlings who have come to the Wall, nineteen girls and women are lodged in Hardin’s Tower, apart from the men, to avoid trouble; there has already been one incident, and three men are in the ice cells. [[jon-snow|Jon]] means to garrison three abandoned castles with wildlings, and to send a garrison made up almost entirely of women to Long Barrow, under Iron Emmett as commander and Edd as chief steward.',
+      },
+    ),
   ],
   'jarman-buckwell': [
     inBooks(
@@ -3703,6 +3962,15 @@ export const season2Chronicles = {
       {
         it: 'La nave degli isolani dell’Estate porta Gilly e [[samwell-tarly|Sam]] a Vecchia Città attraverso gli stretti di Redwyne, sfuggendo due volte alle navi lunghe degli uomini di ferro e respingendole una volta. Ora gli uomini di ferro tengono città intorno ad Arbor e lungo il Mander, e perfino Vecchia Città è in pericolo. Sam si chiede se Collina del Corno sarà sicura per Gilly, ora che lì è rimasta solo una piccola guarnigione. Per adesso Gilly resta a bordo, dove sarà al sicuro mentre Sam va alla Cittadella e scopre come stanno le cose a Vecchia Città.',
         en: 'The Summer Islanders’ ship carries Gilly and [[samwell-tarly|Sam]] through the Redwyne Straits to Oldtown, twice evading the ironborn’s longships and once driving them off. The ironborn now hold towns around the Arbor and along the Mander, and even Oldtown is at risk. Sam wonders whether Horn Hill will be safe for Gilly, with only a small guard left there. For now Gilly stays aboard the ship, where she will be safe while Sam goes to the Citadel and learns more of how things stand in Oldtown.',
+      },
+    ),
+    // The sixth stage, the Wall (#1973).
+    inBooks(
+      [51, 279],
+      { it: 'Lo scambio dei figli', en: 'Two babies' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] costringe Gilly a separarsi dal proprio figlio e a portare con sé il bambino di [[mance-rayder|Mance Rayder]], facendolo passare per suo. [[melisandre|Melisandre]] brucerebbe il figlio di un Re oltre la Barriera per il potere del sangue reale, le dice Jon, e se quel bambino brucerà morirà anche il figlio di Gilly. Gilly è sconvolta, ma se ne va senza una parola. Il mattino dopo parte per il Forte Orientale con [[samwell-tarly|Sam]] e maestro [[aemon|Aemon]].',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] forces Gilly to give up her own son and take [[mance-rayder|Mance Rayder]]’s baby away with her, as if it were hers. [[melisandre|Melisandre]] would burn the son of a King-Beyond-the-Wall for the power in his blood, Jon tells her, and if that child burns, Gilly’s son will die too. Gilly is distraught, but leaves without a word. The next morning she sets out for Eastwatch with [[samwell-tarly|Sam]] and Maester [[aemon|Aemon]].',
       },
     ),
   ],
@@ -4014,6 +4282,15 @@ export const season2Chronicles = {
       {
         it: '[[jon-snow|Jon]] e [[ygritte|Ygritte]] hanno lasciato la banda del Lord delle Ossa per quella di [[tormund|Tormund]]. Mentre i bruti di Tormund finiscono una canzone, arriva il Lord delle Ossa: deve portare Jon da [[mance-rayder|Mance]] al Pugno dei Primi Uomini. Lì, mentre Mance interroga Jon sui confratelli che tenevano il Pugno, il Lord delle Ossa e [[styr|Styr]] continuano a diffidare di Jon. Ygritte lo salva dicendo che sono amanti.',
         en: '[[jon-snow|Jon]] and [[ygritte|Ygritte]] have left the Lord of Bones’s band for [[tormund|Tormund]]’s. As Tormund’s wildlings finish a song, the Lord of Bones arrives: he is to take Jon to [[mance-rayder|Mance]] at the Fist of the First Men. There, while Mance questions Jon about the brothers who held the Fist, the Lord of Bones and [[styr|Styr]] still distrust Jon. Ygritte saves him by saying they are lovers.',
+      },
+    ),
+    // The sixth stage, the Wall (#1973).
+    inBooks(
+      [55, 303],
+      { it: 'Bruciato al posto di un altro', en: 'Burned in another’s place' },
+      {
+        it: 'L’uomo bruciato nella gabbia a Castello Nero non è [[mance-rayder|Mance Rayder]] ma il Lord delle Ossa. Con un incantesimo [[melisandre|Melisandre]] ha fatto sembrare ciascuno dei due l’altro. Da allora l’uomo con l’armatura di ossa e il rubino al polso è Mance: è Mance che ha provocato [[jon-snow|Jon]] davanti a [[stannis-baratheon|Stannis]] e che lo ha battuto nel cortile. Nelle sue stanze Melisandre scioglie l’incantesimo e mostra a Jon la verità.',
+        en: 'The man burned in the cage at Castle Black is not [[mance-rayder|Mance Rayder]] but the Lord of Bones. [[melisandre|Melisandre]] has glamoured the two men so that each looks like the other. Since the burning, the man in the Lord of Bones’s armour of bones, with a ruby on his wrist, has been Mance: it was Mance who taunted [[jon-snow|Jon]] before [[stannis-baratheon|Stannis]] and bested Jon in the yard. In her chambers Melisandre lifts the glamour and shows Jon the truth.',
       },
     ),
   ],

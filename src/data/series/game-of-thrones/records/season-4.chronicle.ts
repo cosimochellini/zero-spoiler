@@ -253,6 +253,23 @@ export const season4Chronicles = {
         en: 'Cotter Pyke commands Eastwatch-by-the-Sea. In the choosing of a new Lord Commander he is one of the two leading candidates, with a rival from the Shadow Tower whom he hates, and their split lets [[janos-slynt|Janos Slynt]] gain votes. [[samwell-tarly|Sam]] meets Cotter, who knows he will not be chosen and says he stands only to keep his rival out. Cotter agrees that Janos would be a bad choice. Playing on Cotter’s hatred of the rival, Sam persuades Cotter to back [[jon-snow|Jon]].',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    inBooks(
+      [57, 321],
+      { it: 'La flotta per Aspra Dimora', en: 'The fleet for Hardhome' },
+      {
+        it: 'Per ordine del Lord Comandante [[jon-snow|Jon Snow]], Cotter Pyke salpa dal Forte Orientale verso Aspra Dimora con undici navi, per salvare i bruti radunati lì. Una strega dei boschi ha promesso loro che arriveranno navi a portarli a sud. Il maltempo ha ritardato la flotta. Cotter lascia al comando del Forte Orientale ser Glendon Hewett, della cui lealtà Jon non è sicuro. La notizia arriva a Castello Nero con un corvo durante il banchetto nuziale di [[alys-karstark|Alys Karstark]] e [[sigorn|Sigorn]].',
+        en: 'By the command of Lord Commander [[jon-snow|Jon Snow]], Cotter Pyke sails from Eastwatch for Hardhome with eleven ships, to rescue the wildlings gathered there. A woods witch has promised them that ships will come to carry them south. Bad weather has delayed the fleet. Cotter leaves Ser Glendon Hewett in command of Eastwatch, a man of whose loyalty Jon is unsure. The news reaches Castle Black by raven during the wedding feast of [[alys-karstark|Alys Karstark]] and [[sigorn|Sigorn]].',
+      },
+    ),
+    inBooks(
+      [58, 330],
+      { it: 'Bloccato ad Aspra Dimora', en: 'Stranded at Hardhome' },
+      {
+        it: 'Cotter Pyke scrive a [[jon-snow|Jon]] da Aspra Dimora. Ha perso cinque navi, e i bruti lì mangiano i propri morti. I capitani braavosiani prestati dalla Banca di Ferro accettano a bordo soltanto donne e bambini, e la strega dei boschi ora li chiama schiavisti. Nei boschi e nell’acqua ci sono cose morte. Cotter supplica Jon di mandare aiuto via terra, perché il mare è troppo ostile.',
+        en: 'Cotter Pyke writes to [[jon-snow|Jon]] from Hardhome. He has lost five ships, and the wildlings there are eating their own dead. The Braavosi captains lent by the Iron Bank will take only women and children aboard, and the woods witch now calls them slavers. There are dead things in the woods and in the water. Cotter begs Jon to send help by land, since the sea is too harsh.',
+      },
+    ),
   ],
   'three-eyed-crow': [
     onScreen(

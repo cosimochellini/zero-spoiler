@@ -107,6 +107,7 @@ export const season6: ThronesSaga = {
     // Weg Wun Dar Wun).
     'wun-weg-wun-dar-wun': {
       relationships: season6Relationships['wun-weg-wun-dar-wun'], // #1964
+      chronicle: season6Chronicles['wun-weg-wun-dar-wun'], // #1973
       role: {
         it: 'Gigante condotto a Castello Nero da Jon Snow',
         en: 'Giant brought to Castle Black by Jon Snow',
@@ -134,13 +135,14 @@ export const season6: ThronesSaga = {
     // and Fire, Chapters 35 and 39 and Leathers).
     'leathers': {
       relationships: season6Relationships.leathers, // #1964
+      chronicle: season6Chronicles.leathers, // #1973
       role: {
         it: 'Maestro d’armi di Castello Nero',
         en: 'Master-at-arms of Castle Black',
       },
       log: {
-        it: 'Ha combattuto per Mance Rayder sotto la Barriera, ed è uno dei bruti che Jon Snow porta da Città della Talpa a Castello Nero. Presta giuramento nel boschetto di alberi-diga a nord della Barriera, dove calma in Antica Lingua un gruppo di bruti che ha con sé un gigante. Jon nomina Leathers maestro d’armi di Castello Nero, nonostante le proteste di Bowen Marsh.',
-        en: 'He fought for Mance Rayder beneath the Wall, and is one of the wildlings Jon Snow brings from Mole’s Town to Castle Black. He swears his vows in the weirwood grove north of the Wall, where he calms a band of wildlings with a giant among them in the Old Tongue. Jon makes Leathers master-at-arms of Castle Black, over Bowen Marsh’s objection.',
+        it: 'È uno dei bruti che Jon Snow porta da Città della Talpa a Castello Nero. Presta giuramento nel boschetto di alberi-diga a nord della Barriera, dove calma in Antica Lingua un gruppo di bruti che ha con sé un gigante. Jon nomina Leathers maestro d’armi di Castello Nero, nonostante le proteste di Bowen Marsh.',
+        en: 'He is one of the wildlings Jon Snow brings from Mole’s Town to Castle Black. He swears his vows in the weirwood grove north of the Wall, where he calms a band of wildlings with a giant among them in the Old Tongue. Jon makes Leathers master-at-arms of Castle Black, over Bowen Marsh’s objection.',
       },
       status: [
         { episode: 56, chapter: 311, source: 'chapter', value: 'alive' },
@@ -161,6 +163,7 @@ export const season6: ThronesSaga = {
     // of Ice and Fire, Chapters 44 and 49 and Alys Karstark).
     'alys-karstark': {
       relationships: season6Relationships['alys-karstark'], // #1964
+      chronicle: season6Chronicles['alys-karstark'], // #1973
       role: {
         it: 'Figlia di Rickard Karstark, moglie di Sigorn',
         en: 'Rickard Karstark’s daughter, wife of Sigorn',
@@ -187,6 +190,7 @@ export const season6: ThronesSaga = {
     // and Sigorn).
     'sigorn': {
       relationships: season6Relationships.sigorn, // #1964
+      chronicle: season6Chronicles.sigorn, // #1973
       role: {
         it: 'Magnar di Thenn, marito di Alys Karstark',
         en: 'Magnar of Thenn, husband of Alys Karstark',
@@ -214,6 +218,7 @@ export const season6: ThronesSaga = {
     // Patrek of King's Mountain).
     'patrek-of-kings-mountain': {
       relationships: season6Relationships['patrek-of-kings-mountain'], // #1964
+      chronicle: season6Chronicles['patrek-of-kings-mountain'], // #1973
       role: {
         it: 'Cavaliere al servizio della regina Selyse',
         en: 'Knight in Queen Selyse’s service',
@@ -247,6 +252,7 @@ export const season6: ThronesSaga = {
     // Kingsblood).
     'gerrick-kingsblood': {
       relationships: season6Relationships['gerrick-kingsblood'], // #1964
+      chronicle: season6Chronicles['gerrick-kingsblood'], // #1973
       role: {
         it: 'Bruto che la regina Selyse proclama Re dei bruti',
         en: 'Wildling hailed by Queen Selyse as King of the Wildlings',
