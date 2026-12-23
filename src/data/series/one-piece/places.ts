@@ -82,8 +82,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'syrup-village-arc',
     landmark: { it: 'La villa sulla collina', en: 'The mansion on the hill' },
     log: {
-      it: 'Tre bambini con una bandiera, il bugiardo che li comanda e una ragazza malata che ascolta le sue storie dalla finestra della villa. Il villaggio ha imparato a non credere a una parola di quello che sente gridare all’alba, il che è un problema il giorno in cui la bugia è vera.',
-      en: 'Three children with a flag, the liar who leads them, and a sick girl who listens to his stories from a window of the mansion. The village has learned not to believe a word of what it hears shouted at dawn, which is a problem on the day the lie is true.',
+      it: 'Tre bambini, il bugiardo che li comanda e una ragazza malata che vive nella villa e vorrebbe vederlo. Quando lui grida che arrivano i pirati, il villaggio ci casca.',
+      en: 'Three children, the liar who leads them, and a sick girl who lives in the mansion and would like to see him. When he shouts that pirates are coming, the village falls for it.',
     },
     filedHere: [
       'usopp',
@@ -238,8 +238,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'jaya-arc',
     landmark: { it: 'Il porto di Mock Town', en: 'Mock Town harbour' },
     log: {
-      it: 'La ciurma vi arriva con un Log Pose che punta dritto verso il cielo e nessuna idea di come seguirlo. Mock Town è una città di pirati senza legge, dove nessuno paga il conto e chi parla di un’isola nel cielo viene deriso ad alta voce.',
-      en: 'The crew arrives with a Log Pose pointing straight up at the sky and no idea how to follow it. Mock Town is a lawless pirate town where nobody pays their bill and anyone who mentions an island in the sky is laughed at out loud.',
+      it: 'La ciurma vi arriva con un Log Pose che punta dritto verso il cielo e nessuna idea di come seguirlo. Mock Town è una città di pirati, dove si beve, si ride e ci si picchia.',
+      en: 'The crew arrives with a Log Pose pointing straight up at the sky and no idea how to follow it. Mock Town is a pirate town, where people drink, laugh and fight.',
     },
     filedHere: [
       'bellamy',
@@ -861,13 +861,9 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     region: 'new-world',
     form: 'city',
     arc: 'wano',
-    // The castle on its plant is shown at 920 (ch. 927 p. 13); the shogun
-    // living here is said at the threshold, so naming it as his gives
-    // nothing away.
-    landmark: {
-      it: 'Il castello dello shogun su una pianta gigante',
-      en: 'The shogun’s castle on a giant plant',
-    },
+    // The shogun living here is said at the threshold. The plant his castle
+    // stands on is cited at 920 (ch. 927 p. 13), so the caption leaves it out.
+    landmark: { it: 'Il castello dello shogun', en: 'The shogun’s castle' },
     log: {
       it: 'L’unico posto di Wano che prospera ancora: qui vive lo shogun, mentre il resto del paese è stato ridotto a una landa senza legge. Una parte della ciurma ne percorre già le strade travestita, e uno spadaccino che lì ha abbattuto un magistrato è ricercato in tutto il paese. A scuola i bambini imparano che tenere chiuso il paese ne mantiene la pace, e ridono dei samurai che volevano aprirlo.',
       en: 'The one place in Wano that still prospers: the shogun lives here, while the rest of the country has been left a lawless wasteland. Part of the crew already walks its streets in disguise, and a swordsman who cut down a magistrate there is wanted across the country. At school the children learn that keeping the country closed keeps the peace, and laugh at the samurai who wanted to open it.',
