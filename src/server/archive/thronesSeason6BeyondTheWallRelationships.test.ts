@@ -115,7 +115,7 @@ const PINS: RelationshipPin[] = [
     order: 344,
     words: {
       en: 'to go on fighting for the living',
-      it: 'continuerà a combattere per i vivi',
+      it: 'per continuare a combattere per i vivi',
     },
   },
   {
@@ -314,8 +314,8 @@ const PINS: RelationshipPin[] = [
     at: 285,
     order: 56,
     words: {
-      en: 'fights the dead outside it',
-      it: 'combatte i morti davanti all’ingresso',
+      en: 'fought the dead outside it',
+      it: 'ha combattuto i morti davanti all’ingresso',
     },
   },
   {
@@ -639,8 +639,8 @@ const PINS: RelationshipPin[] = [
     at: 285,
     order: 56,
     words: {
-      en: 'the cave’s wards keep Coldhands out',
-      it: 'tengono fuori Manifredde',
+      en: 'the cave’s wards kept Coldhands out',
+      it: 'hanno tenuto fuori Manifredde',
     },
   },
   {
@@ -858,6 +858,135 @@ const REFRESHED: Refreshed[] = [
     fresh: { en: 'Ned’s sister Lyanna', it: 'Lyanna, la sorella di Ned' },
     stale: { en: ['their sister'], it: ['trova la sorella Lyanna'] },
     type: { en: 'Father', it: 'Padre' },
+  },
+  {
+    owner: 'coldhands',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'Coldhands brought Bran to the cave',
+      it: 'Manifredde ha portato Bran alla grotta',
+    },
+    stale: {
+      en: ['he guides', 'brings Bran'],
+      it: ['che guida', 'porta Bran'],
+    },
+    type: { en: 'Boy he guided', it: 'Ragazzo che ha guidato' },
+  },
+  {
+    owner: 'coldhands',
+    person: 'meera-reed',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'helped her brother up to the cave',
+      it: 'ha aiutato il fratello a salire',
+    },
+    stale: { en: ['helps her brother'], it: ['aiuta il fratello'] },
+    type: { en: 'Girl he guided', it: 'Ragazza che ha guidato' },
+  },
+  {
+    owner: 'coldhands',
+    person: 'jojen-reed',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'whom Meera helped up to the cave',
+      it: 'che Meera ha aiutato a salire',
+    },
+    stale: { en: ['now the weakest'], it: ['ormai il più debole del gruppo.'] },
+    type: { en: 'Boy he guided', it: 'Ragazzo che ha guidato' },
+  },
+  {
+    owner: 'coldhands',
+    person: 'meera-reed',
+    unit: 'chapter',
+    at: 276,
+    fresh: {
+      en: 'sees that he never eats',
+      it: 'nota come Manifredde non mangi',
+    },
+    stale: { en: [], it: ['che nota come non mangi'] },
+    type: { en: 'Girl he guides', it: 'Ragazza che guida' },
+  },
+  {
+    owner: 'summer-direwolf',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'brought them to the cave and fought the dead',
+      it: 'li ha portati alla grotta e ha combattuto',
+    },
+    stale: { en: ['brings them'], it: ['li porta alla grotta'] },
+    type: { en: 'Former guide', it: 'Ex guida' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'The cave’s wards keep Coldhands out',
+      it: 'protezioni della grotta',
+    },
+    stale: { en: ['leads them north'], it: ['li guida a nord'] },
+    type: { en: 'Former guide', it: 'Ex guida' },
+  },
+  {
+    owner: 'hodor',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    fresh: { en: 'cannot follow them in', it: 'davanti alla grotta' },
+    stale: { en: ['leads them north'], it: ['li guida a nord'] },
+    type: { en: 'Former guide', it: 'Ex guida' },
+  },
+  {
+    owner: 'jojen-reed',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'brings them to the cave and cannot enter it',
+      it: 'li porta alla grotta e non può',
+    },
+    stale: { en: ['leading them north'], it: ['li guida a nord'] },
+    type: { en: 'Former guide', it: 'Ex guida' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    fresh: { en: 'leads them to the cave', it: 'alla grotta' },
+    stale: { en: ['leading them north'], it: ['li guida a nord'] },
+    type: { en: 'Former guide', it: 'Ex guida' },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 306,
+    fresh: {
+      en: 'brought Bran to the cave and could not enter it',
+      it: 'ha portato Bran alla grotta senza potervi entrare',
+    },
+    stale: { en: ['brings Bran'], it: ['porta Bran'] },
+    type: { en: 'Bran’s former guide', it: 'Ex guida di Bran' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'benjen-stark',
+    unit: 'episode',
+    at: 60,
+    fresh: {
+      en: 'so Benjen leaves them there and rides away',
+      it: 'così Benjen li lascia lì e se ne va a cavallo',
+    },
+    stale: { en: ['rides away there'], it: ['se ne va a cavallo:'] },
+    type: { en: 'Uncle', it: 'Zio' },
   },
 ]
 

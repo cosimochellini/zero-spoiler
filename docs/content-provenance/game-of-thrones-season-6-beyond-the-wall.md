@@ -180,7 +180,7 @@ group's drawing work; `game-of-thrones.json` holds the sources and grades.
 
 ## Relationships (#1966)
 
-Nine owners get stage-6 snapshots: 18 show entries and 17 book entries, 114 new
+Nine owners get stage-6 snapshots: 18 show entries and 17 book entries, 119 new
 cards. The Night King, the one record this filing opened, gets his in
 `season-6.relationships.ts`, in a `beyondTheWall` block; a returning owner's
 stay in the module that filed it, in a `beyond6` block: Bran, Hodor, Summer and
@@ -222,6 +222,11 @@ The group's sweep, from 51 / 272 to 60 / 344 in both locales:
   Meera's on Hodor, Summer's on Meera); Bran's show card on Ned at 60 calls
   Lyanna Ned's sister; the crow's show cards on Meera (53) and Jojen (from 40)
   name who speaks; Benjen's show card on Jon is in the past from 56.
+- Review round 2 (#2372): from 285, when the cave's wards keep Coldhands out,
+  the cards between Coldhands and the party are typed in the past (Boy he
+  guided, Girl he guided, Former guide; the crow's Bran's former guide at 306),
+  and Summer's and Coldhands' own cards tell the climb in the past. The
+  `REFRESHED` table in the test has 26 rows, each checking type and text.
 - No card names a record still pending: Leaf is "a child of the forest", Howland
   Reed "Meera's father", Arthur Dayne and Gerold Hightower "two knights of the
   Kingsguard", and the Tower of Joy "a tower". Lyanna is named in prose only.

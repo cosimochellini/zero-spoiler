@@ -9650,7 +9650,7 @@ const beyond6 = {
   },
   meColdhands285: {
     character: 'coldhands',
-    type: { en: 'Guide', it: 'Guida' },
+    type: { en: 'Former guide', it: 'Ex guida' },
     summary: {
       en: 'The rider in black, who leads them to the cave and fights the dead outside it. The cave’s wards keep Coldhands out.',
       it: 'Il cavaliere in nero, che li porta alla grotta e combatte i morti davanti all’ingresso. Le protezioni della grotta tengono fuori Manifredde.',
@@ -9731,7 +9731,7 @@ const beyond6 = {
   },
   joColdhands285: {
     character: 'coldhands',
-    type: { en: 'Guide', it: 'Guida' },
+    type: { en: 'Former guide', it: 'Ex guida' },
     summary: {
       en: 'The rider in black, who brings them to the cave and cannot enter it.',
       it: 'Il cavaliere in nero, che li porta alla grotta e non può entrarvi.',

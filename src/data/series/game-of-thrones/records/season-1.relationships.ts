@@ -32774,8 +32774,8 @@ const beyond6 = {
     character: 'benjen-stark',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
-      en: 'His uncle, who brings Bran and Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, so Benjen rides away there, to go on fighting for the living.',
-      it: 'Suo zio, che porta Bran e Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, così Benjen se ne va a cavallo: continuerà a combattere per i vivi.',
+      en: 'His uncle, who brings Bran and Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, so Benjen leaves them there and rides away, to go on fighting for the living.',
+      it: 'Suo zio, che porta Bran e Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, così Benjen li lascia lì e se ne va a cavallo, per continuare a combattere per i vivi.',
     },
   },
   brMeera60: {
@@ -32845,7 +32845,7 @@ const beyond6 = {
   },
   brColdhands285: {
     character: 'coldhands',
-    type: { en: 'Guide', it: 'Guida' },
+    type: { en: 'Former guide', it: 'Ex guida' },
     summary: {
       en: 'The rider in black, who brings them to a cave in a hill and fights the dead outside it. The cave’s wards keep Coldhands out. A child of the forest tells Bran that Coldhands was killed long ago.',
       it: 'Il cavaliere in nero, che li porta a una grotta in una collina e combatte i morti davanti all’ingresso. Le protezioni della grotta tengono fuori Manifredde. Una figlia della foresta dice a Bran che Manifredde è stato ucciso tanto tempo fa.',
@@ -33007,7 +33007,7 @@ const beyond6 = {
   },
   hoColdhands285: {
     character: 'coldhands',
-    type: { en: 'Guide', it: 'Guida' },
+    type: { en: 'Former guide', it: 'Ex guida' },
     summary: {
       en: 'The rider in black, who fights the dead outside the cave and cannot follow them in.',
       it: 'Il cavaliere in nero, che combatte i morti davanti alla grotta e non può seguirli all’interno.',
@@ -33113,10 +33113,10 @@ const beyond6 = {
   },
   suColdhands285: {
     character: 'coldhands',
-    type: { en: 'Guide', it: 'Guida' },
+    type: { en: 'Former guide', it: 'Ex guida' },
     summary: {
-      en: 'The rider in black, who brings them to the cave and fights the dead outside it.',
-      it: 'Il cavaliere in nero, che li porta alla grotta e combatte i morti davanti all’ingresso.',
+      en: 'The rider in black, who brought them to the cave and fought the dead outside it.',
+      it: 'Il cavaliere in nero, che li ha portati alla grotta e ha combattuto i morti davanti all’ingresso.',
     },
   },
   // Benjen, the show.

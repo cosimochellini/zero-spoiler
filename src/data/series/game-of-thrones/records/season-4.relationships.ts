@@ -586,7 +586,7 @@ const beyond6 = {
   },
   tcColdhands306: {
     character: 'coldhands',
-    type: { en: 'Bran’s guide', it: 'Guida di Bran' },
+    type: { en: 'Bran’s former guide', it: 'Ex guida di Bran' },
     summary: {
       en: 'The dead rider in black who brought Bran to the cave and could not enter it.',
       it: 'Il cavaliere in nero, morto, che ha portato Bran alla grotta senza potervi entrare.',
@@ -606,7 +606,7 @@ const beyond6 = {
     type: { en: 'Girl he guides', it: 'Ragazza che guida' },
     summary: {
       en: 'The Reed girl, who sees that he never eats, sleeps or breathes mist, and asks to see his face. Coldhands refuses.',
-      it: 'La ragazza dei Reed, che nota come non mangi, non dorma e non abbia fiato che fumi, e chiede di vederne il viso. Manifredde rifiuta.',
+      it: 'La ragazza dei Reed, che nota come Manifredde non mangi, non dorma e non abbia fiato che fumi, e chiede di vederne il viso. Lui rifiuta.',
     },
   },
   chJojen276: {
@@ -627,26 +627,26 @@ const beyond6 = {
   },
   chBran285: {
     character: 'bran-stark',
-    type: { en: 'Boy he guides', it: 'Ragazzo che guida' },
+    type: { en: 'Boy he guided', it: 'Ragazzo che ha guidato' },
     summary: {
-      en: 'The boy he guides. Coldhands brings Bran to the cave in the hill and fights the dead outside it, but the cave’s wards keep Coldhands out.',
-      it: 'Il ragazzo che guida. Manifredde porta Bran alla grotta nella collina e combatte i morti davanti all’ingresso, ma le protezioni della grotta tengono fuori Manifredde.',
+      en: 'The boy he guided. Coldhands brought Bran to the cave in the hill and fought the dead outside it, but the cave’s wards kept Coldhands out.',
+      it: 'Il ragazzo che ha guidato. Manifredde ha portato Bran alla grotta nella collina e ha combattuto i morti davanti all’ingresso, ma le protezioni della grotta hanno tenuto fuori Manifredde.',
     },
   },
   chMeera285: {
     character: 'meera-reed',
-    type: { en: 'Girl he guides', it: 'Ragazza che guida' },
+    type: { en: 'Girl he guided', it: 'Ragazza che ha guidato' },
     summary: {
-      en: 'The Reed girl, who helps her brother up to the cave as the dead attack.',
-      it: 'La ragazza dei Reed, che aiuta il fratello a salire fino alla grotta mentre i morti attaccano.',
+      en: 'The Reed girl, who helped her brother up to the cave as the dead attacked.',
+      it: 'La ragazza dei Reed, che ha aiutato il fratello a salire fino alla grotta mentre i morti attaccavano.',
     },
   },
   chJojen285: {
     character: 'jojen-reed',
-    type: { en: 'Boy he guides', it: 'Ragazzo che guida' },
+    type: { en: 'Boy he guided', it: 'Ragazzo che ha guidato' },
     summary: {
-      en: 'The Reed boy, now the weakest of them.',
-      it: 'Il ragazzo dei Reed, ormai il più debole del gruppo.',
+      en: 'The Reed boy, by then the weakest of them, whom Meera helped up to the cave.',
+      it: 'Il ragazzo dei Reed, ormai il più debole del gruppo, che Meera ha aiutato a salire fino alla grotta.',
     },
   },
   chHodor285: {
