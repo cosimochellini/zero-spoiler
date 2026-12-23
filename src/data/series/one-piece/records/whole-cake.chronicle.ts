@@ -499,8 +499,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Nel cielo', en: 'Into the sky' },
         body: {
-          it: 'La ciurma di Cappello di paglia cerca di portare la Thousand Sunny via da Whole Cake Island, con [[charlotte-linlin|Big Mom]] alle calcagna e le tarte a sbarrare la strada: tra loro c’è la flotta della ministra Amande, che apre il fuoco sulla nave. Sembra non esserci via d’uscita. Ma [[nami|Nami]] e [[jinbe|Jinbe]] azionano il Coup de Burst, e la Sunny vola sopra il blocco, lontano dalla costa.',
-          en: 'The Straw Hats try to get the Thousand Sunny away from Whole Cake Island with [[charlotte-linlin|Big Mom]] on their heels and tarte ships barring the way, Minister Amande’s fleet among them, firing on the ship. There seems to be no way out. But [[nami|Nami]] and [[jinbe|Jinbe]] set off a Coup de Burst, and the Sunny flies over the blockade, far from the coast.',
+          it: 'La ciurma di Cappello di paglia cerca di portare la Thousand Sunny via da Whole Cake Island, con [[charlotte-linlin|Big Mom]] alle calcagna e le tarte a sbarrare la strada: tra loro c’è la flotta di Amande, che apre il fuoco sulla nave. Sembra non esserci via d’uscita. Ma [[nami|Nami]] e [[jinbe|Jinbe]] azionano il Coup de Burst, e la Sunny vola sopra il blocco, lontano dalla costa.',
+          en: 'The Straw Hats try to get the Thousand Sunny away from Whole Cake Island with [[charlotte-linlin|Big Mom]] on their heels and tarte ships barring the way, Amande’s fleet among them, firing on the ship. There seems to be no way out. But [[nami|Nami]] and [[jinbe|Jinbe]] set off a Coup de Burst, and the Sunny flies over the blockade, far from the coast.',
         },
       },
     },
@@ -525,8 +525,8 @@ export const wholeCakeChronicles = {
           en: 'A Sweet Commander falls from the sky',
         },
         body: {
-          it: '[[charlotte-cracker|Cracker]], uno degli Sweet Commander, vola fino a Sweet City e si schianta contro il bordo del castello. Opera, il ministro della panna montata, resta a fissare il fratello sconfitto insieme a un altro fratello e a una sorella. Dev’essere stato [[monkey-d-luffy|Rufy]], capiscono, e proclamano lo stato d’emergenza a Sweet City.',
-          en: '[[charlotte-cracker|Cracker]], one of the Sweet Commanders, flies into Sweet City and crashes into the edge of the castle. Opera, the minister of cream, stares at his beaten brother with two other siblings. This must be [[monkey-d-luffy|Luffy]]’s doing, they realise, and they declare a state of emergency in Sweet City.',
+          it: '[[charlotte-cracker|Cracker]], uno degli Sweet Commander, vola fino a Sweet City e si schianta contro il bordo del castello. Opera resta a fissare il fratello sconfitto insieme a un altro fratello e a una sorella. Dev’essere stato [[monkey-d-luffy|Rufy]], capiscono, e proclamano lo stato d’emergenza a Sweet City.',
+          en: '[[charlotte-cracker|Cracker]], one of the Sweet Commanders, flies into Sweet City and crashes into the edge of the castle. Opera stares at his beaten brother with two other siblings. This must be [[monkey-d-luffy|Luffy]]’s doing, they realise, and they declare a state of emergency in Sweet City.',
         },
       },
     },
@@ -589,8 +589,8 @@ export const wholeCakeChronicles = {
           en: 'A call from Germa’s ship',
         },
         body: {
-          it: 'I Vinsmoke sconfiggono l’esercito di Nusstorte nel Regno di Germa. Quando il lumacofono squilla è [[vinsmoke-niji|Niji]] a rispondere, tenendo per il collo Nusstorte sconfitto e parlando con la sua voce. Racconta a [[charlotte-mont-dor|Mont d’Or]] di aver schiacciato il Germa con diecimila soldati. Mont d’Or, che lo scambia per il fratello maggiore, gli dice che Cappello di Paglia fa rotta verso ovest.',
-          en: 'The Vinsmokes defeat Nusstorte’s army in the Germa Kingdom. When the transponder snail rings, [[vinsmoke-niji|Niji]] answers, holding the beaten Nusstorte by the neck and speaking in his voice. He tells [[charlotte-mont-dor|Mont-d’Or]] they crushed Germa with ten thousand soldiers. Mont-d’Or, who takes him for his big brother, tells him the Straw Hats are heading west.',
+          it: 'I Vinsmoke sconfiggono l’esercito di Nusstorte nel Regno di Germa. Quando il lumacofono squilla è [[vinsmoke-niji|Niji]] a rispondere, tenendo per il collo Nusstorte sconfitto e parlando con la sua voce. Racconta a [[charlotte-mont-dor|Mont d’Or]] di aver schiacciato il Germa. Mont d’Or, che lo scambia per il fratello maggiore, gli dice che Cappello di Paglia fa rotta verso ovest.',
+          en: 'The Vinsmokes defeat Nusstorte’s army in the Germa Kingdom. When the transponder snail rings, [[vinsmoke-niji|Niji]] answers, holding the beaten Nusstorte by the neck and speaking in his voice. He tells [[charlotte-mont-dor|Mont-d’Or]] that they have crushed Germa. Mont-d’Or, who takes him for his big brother, tells him the Straw Hats are heading west.',
         },
       },
     },
