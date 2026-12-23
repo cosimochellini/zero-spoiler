@@ -428,6 +428,14 @@ const MOREL_JAIL: Stroke[] = [
   },
 ]
 
+/** Palm reborn: the orb on her forehead, her long hair, scaled forearms. */
+const PALM_REBORN: Stroke[] = [
+  ...moved(PALM_BALL, 'translate(80 50) scale(0.9)'),
+  ...PALM_ANT_HAIR,
+  ...PALM_FOREARM,
+  ...moved(PALM_FOREARM, MIRRORED),
+]
+
 /** Their later stages, each with its true chapter pin. */
 export const chimeraAntHuntersRedrawn: Redrawings = {
   'palm-siberia': [
@@ -453,16 +461,7 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
     // forehead, in tint, under her long, wavy hair, and scales cover her
     // forearms. Episode 123 ends as she leaves the cocoon; chapter 293. No
     // face.
-    {
-      episode: 123,
-      chapter: 293,
-      value: [
-        ...moved(PALM_BALL, 'translate(80 50) scale(0.9)'),
-        ...PALM_ANT_HAIR,
-        ...PALM_FOREARM,
-        ...moved(PALM_FOREARM, MIRRORED),
-      ],
-    },
+    { episode: 123, chapter: 293, value: PALM_REBORN },
     // Black Widow: her hair wraps her whole body into a dress with a
     // wide-brimmed hat, the orb on her forehead still in tint under the
     // brim, as she attacks Killua: episode 124 / chapter 293. No face.
@@ -483,10 +482,7 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
       episode: 128,
       chapter: 301,
       value: [
-        ...moved(PALM_BALL, 'translate(80 50) scale(0.9)'),
-        ...PALM_ANT_HAIR,
-        ...PALM_FOREARM,
-        ...moved(PALM_FOREARM, MIRRORED),
+        ...PALM_REBORN,
         {
           d: 'M41.9 45.9 A39 39 0 0 1 74.6 15.4 M85.4 15.4 A39 39 0 0 1 118.1 45.9 M29 55.8 A51 51 0 0 1 60.9 6.7 M99.1 6.7 A51 51 0 0 1 131 55.8',
           role: 'ambient',
