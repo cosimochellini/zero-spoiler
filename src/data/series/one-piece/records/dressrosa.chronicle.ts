@@ -302,14 +302,15 @@ export const dressrosaChronicles = {
     },
     {
       episode: 995,
+      chapter: 986,
       value: {
         title: {
           it: 'Un paese nuovo, e la testa dello shogun',
           en: 'A new country, and the shogun’s head',
         },
         body: {
-          it: 'Davanti a tutta la ciurma dice cosa vuole fare: prendere le armi ancestrali, spezzare il mondo in una guerra sola e mettere al lavoro per sé il paese che ha preso, capitale compresa. [[kurozumi-orochi|Orochi]] obietta che la capitale è l’orgoglio della sua famiglia. Lui sfodera la spada e gli stacca la testa, poi ordina ai servitori dello shogun morto di servirlo o morire, e quelli si inginocchiano. Poi conclude: lascerà cadere l’isola stessa sulla capitale e chiamerà quello che resta Nuova Onigashima, con [[yamato|Yamato]] messo lì come shogun, che Yamato lo voglia o no.',
-          en: 'In front of his whole crew he lays out what he means to do: take the ancient weapons, break the world into one long war, and put the country he has taken to work for him, capital included. [[kurozumi-orochi|Orochi]] objects that the capital is his family’s pride. He draws his sword and takes his head, then tells the dead shogun’s retainers to serve him or die, and they kneel. Then he finishes: he will drop the island itself onto that capital and call what is left New Onigashima, with [[yamato|Yamato]] installed as its shogun, whether Yamato wants it or not.',
+          it: 'Davanti a tutta la ciurma dice cosa vuole fare: prendere le armi ancestrali, spezzare il mondo in una guerra sola e mettere al lavoro per sé il paese che ha preso, capitale compresa. [[kurozumi-orochi|Orochi]] obietta che la capitale è l’orgoglio della sua famiglia. Lui sfodera la spada e gli stacca la testa, poi ordina ai servitori dello shogun morto di servirlo o morire, e quelli si inginocchiano. Poi conclude: sposterà l’isola stessa sulla capitale e chiamerà il paese Nuova Onigashima, con [[yamato|Yamato]] messo lì come shogun, che Yamato lo voglia o no.',
+          en: 'In front of his whole crew he lays out what he means to do: take the ancient weapons, break the world into one long war, and put the country he has taken to work for him, capital included. [[kurozumi-orochi|Orochi]] objects that the capital is his family’s pride. He draws his sword and takes his head, then tells the dead shogun’s retainers to serve him or die, and they kneel. Then he finishes: he will move the island itself to that capital and call the country New Onigashima, with [[yamato|Yamato]] installed as its shogun, whether Yamato wants it or not.',
         },
       },
     },

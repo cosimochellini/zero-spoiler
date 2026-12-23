@@ -1496,7 +1496,7 @@ const links = {
     character: 'edward-weevil',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Bakkin directs Weevil to pursue Whitebeard’s alleged fortune.',
+      en: 'Miss Buckin directs Weevil to pursue Whitebeard’s alleged fortune.',
       it: 'Miss Bakkin indirizza Weeble alla ricerca della presunta fortuna di Barbabianca.',
     },
   },
@@ -1504,7 +1504,7 @@ const links = {
     character: 'edward-newgate',
     type: { en: 'Claimed former lover', it: 'Ex amante dichiarato' },
     summary: {
-      en: 'Bakkin claims Whitebeard loved her and that Weevil is his son.',
+      en: 'Miss Buckin claims Whitebeard loved her and that Weevil is his son.',
       it: 'Miss Bakkin sostiene che Barbabianca l’amasse e che Weeble sia suo figlio.',
     },
   },
@@ -1520,7 +1520,7 @@ const links = {
     character: 'marco',
     type: { en: 'Pirate she asks for help', it: 'Pirata a cui chiede aiuto' },
     summary: {
-      en: 'Bakkin asks Marco to rescue Weevil after Ryokugyu takes him away.',
+      en: 'Miss Buckin asks Marco to rescue Weevil after Ryokugyu takes him away.',
       it: 'Miss Bakkin chiede a Marco di salvare Weeble dopo che Ryokugyu lo ha portato via.',
     },
   },

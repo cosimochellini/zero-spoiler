@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
-import { opCharacterPage } from '~/test/archive'
+import type { Bookmark } from '~/lib/progress/episode'
+import type { RelationshipView } from '~/lib/view/relationships'
+import { opCharacterPage, opRelationshipsPage } from '~/test/archive'
 import { bookmarkAt, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -82,7 +84,7 @@ const FACTS = [
   {
     owner: 'denjiro',
     field: 'chronicle',
-    shows: 'The orphan and the pot',
+    shows: 'The shopkeeper’s pot',
     episode: 960,
     chapter: 960,
   },
@@ -125,7 +127,7 @@ const FACTS = [
     owner: 'holdem',
     field: 'chronicle',
     shows: 'One blow',
-    episode: 906,
+    episode: 905,
     chapter: 917,
   },
   {
@@ -325,6 +327,76 @@ const FACTS = [
     episode: 1002,
     chapter: 1006,
   },
+  {
+    owner: 'daifugo',
+    field: 'chronicle',
+    shows: 'Tama’s guard',
+    episode: 1039,
+    chapter: 1018,
+  },
+  {
+    owner: 'sasaki',
+    field: 'relationships',
+    shows: 'kyoshiro',
+    episode: 989,
+    chapter: 982,
+  },
+  {
+    owner: 'urashima',
+    field: 'relationships',
+    shows: 'monkey-d-luffy',
+    episode: 903,
+    chapter: 916,
+  },
+  {
+    owner: 'tsurujo',
+    field: 'affiliation',
+    shows: 'wife',
+    episode: 911,
+    chapter: 921,
+  },
+  {
+    owner: 'tsurujo',
+    field: 'relationships',
+    shows: 'reunites',
+    episode: 1080,
+    chapter: 1053,
+  },
+  {
+    owner: 'fuga',
+    field: 'affiliation',
+    shows: 'Numbers',
+    episode: 1055,
+    chapter: 1030,
+  },
+  {
+    owner: 'kazenbo',
+    field: 'relationships',
+    shows: 'kanjuro',
+    episode: 1055,
+    chapter: 1030,
+  },
+  {
+    owner: 'daikoku',
+    field: 'relationships',
+    shows: 'he served',
+    episode: 995,
+    chapter: 986,
+  },
+  {
+    owner: 'fukurokuju',
+    field: 'affiliation',
+    shows: 'once leader',
+    episode: 995,
+    chapter: 986,
+  },
+  {
+    owner: 'fukurokuju',
+    field: 'affiliation',
+    shows: 'side again',
+    episode: 1025,
+    chapter: 1008,
+  },
 ] as const
 
 describe('the re-sourced Wano facts', () => {
@@ -396,5 +468,76 @@ describe('Babanuki’s warning to Queen', () => {
     expect(pageAt('babanuki', 'chapter', 946)).toContain('Not over food')
     expect(pageAt('babanuki', 'chapter', 945)).not.toContain('Not over food')
     expect(pageAt('babanuki', 'episode', 1133)).not.toContain('Not over food')
+  })
+})
+
+// Chapter 1053 and episode 1080 show her alive; the steps before it read
+// “alive” too, so the whole timeline is pinned.
+describe('Tsuru’s status', () => {
+  it('turns back to alive at 1080/1053', () => {
+    expect(
+      archive
+        .datedOf(recordIn(archive, 'tsurujo'), 'status')
+        .map(({ value, gate }) => [
+          value,
+          gate.revealedAtEpisode,
+          gate.revealedAtChapter,
+        ]),
+    ).toStrictEqual([
+      ['alive', 899, 914],
+      ['presumed-dead', 960, 959],
+      ['alive', 1080, 1053],
+    ])
+  })
+})
+
+function cardOf(
+  owner: string,
+  target: string,
+  bookmark: Bookmark,
+): RelationshipView | undefined {
+  return opRelationshipsPage(owner, bookmark, 'en').find(
+    ({ person }) => person.id === target,
+  )
+}
+
+// Both cards told these early: the staged death is chapter 974, Sasaki’s
+// capture episode 989.
+describe('what the cards tell', () => {
+  it.each([
+    ['kozuki-hiyori', 'denjiro'],
+    ['komurasaki', 'denjiro'],
+    ['denjiro', 'kozuki-hiyori'],
+    ['kyoshiro', 'kozuki-hiyori'],
+  ] as const)(
+    'keeps the staged death off %s’s card at chapter 973',
+    (owner, target) => {
+      const card = JSON.stringify(
+        cardOf(owner, target, bookmarkAt('chapter', 973)),
+      )
+
+      expect(card).toContain('raises her')
+      expect(card).not.toMatch(/stages|fake her death/iu)
+    },
+  )
+
+  it('ties Sasaki to the tree at episode 989, never before', () => {
+    const at = bookmarkAt('episode', 989)
+    const before = bookmarkAt('episode', 988)
+
+    expect(cardOf('sasaki', 'kyoshiro', at)?.summary).toContain(
+      'chains him to a tree',
+    )
+    expect(cardOf('sasaki', 'kyoshiro', before)).toBeUndefined()
+  })
+
+  // The story leaves the cave samurai without a name; only SBS 101 gives it.
+  it('never ties Ushimaru to Yamato', () => {
+    expect(
+      cardOf('shimotsuki-ushimaru', 'yamato', bookmarkAt('chapter', 1100)),
+    ).toBeUndefined()
+    expect(
+      cardOf('yamato', 'shimotsuki-ushimaru', bookmarkAt('chapter', 1100)),
+    ).toBeUndefined()
   })
 })

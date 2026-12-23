@@ -896,8 +896,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 907,
       name: { it: 'Tokikake', en: 'Tokikake' },
       summary: {
-        it: 'Summary IT: Un viceammiraglio della Marina con il cappello di feltro e il cappotto a quadri, che al Red Port parla con Garp di due Imperatori che si alleano contro suo nipote.',
-        en: 'Summary EN: A Marine vice admiral in a fedora and a checked coat, who at the Red Port talks with Garp about two Emperors joining forces against his grandson.',
+        it: 'Un viceammiraglio della Marina con il cappello di feltro e il cappotto a quadri, che al Red Port parla con Garp di due Imperatori che si alleano contro suo nipote.',
+        en: 'A Marine vice admiral in a fedora and a checked coat, who at the Red Port talks with Garp about two Emperors joining forces against his grandson.',
       },
       visual: { art: 'tokikake', tint: 'ocher' },
     },

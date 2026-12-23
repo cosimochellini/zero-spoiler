@@ -685,8 +685,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 960,
       name: { it: 'Denjiro', en: 'Denjiro' },
       summary: {
-        it: 'Un orfano sveglio della Capitale fiorita, con gli occhiali scuri e il codino, che si arrangia come può e imbroglia un bottegaio su una pentola.',
-        en: 'A sharp orphan of the Flower Capital, in dark glasses and a ponytail, who gets by as he can and cheats a shopkeeper over a pot.',
+        it: 'Un ragazzo sveglio della Capitale fiorita, con gli occhiali scuri e il codino, che si arrangia come può e imbroglia un bottegaio su una pentola.',
+        en: 'A sharp youth of the Flower Capital, in dark glasses and a ponytail, who gets by as he can and cheats a shopkeeper over a pot.',
       },
       visual: { art: 'denjiro', tint: 'cyan' },
     },
@@ -1410,6 +1410,23 @@ export const wano: OnePieceSaga = {
             en: 'Orochi Oniwabanshu, leader',
           },
         },
+        {
+          episode: 995,
+          chapter: 986,
+          value: {
+            it: 'Pirati delle Cento Bestie; un tempo capo dell’Oniwabanshu di Orochi',
+            en: 'Beasts Pirates; once leader of the Orochi Oniwabanshu',
+          },
+        },
+        // Orochi is alive and Fukurokuju is back with him (ch. 1008, ep 1025).
+        {
+          episode: 1025,
+          chapter: 1008,
+          value: {
+            it: 'Di nuovo al fianco di Orochi',
+            en: 'At Orochi’s side again',
+          },
+        },
       ],
       origin: [{ episode: 934, value: WANO }],
     },
@@ -1808,9 +1825,9 @@ export const wano: OnePieceSaga = {
         // Episode 960 adapts chapter 959: Okobore Town was burned with its
         // people.
         { episode: 960, chapter: 959, value: 'presumed-dead' },
-        // Episode 1083 adapts chapter 1056: Kin'emon says she survived, and
-        // she is seen at the town's remains.
-        { episode: 1083, chapter: 1056, value: 'alive' },
+        // Episode 1080 adapts chapter 1053: she is seen alive, back with
+        // Kin'emon. The burn her drawing shows is told at 1083 (ch. 1056).
+        { episode: 1080, chapter: 1053, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1821,7 +1838,8 @@ export const wano: OnePieceSaga = {
           },
         },
         {
-          episode: 913,
+          episode: 911,
+          chapter: 921,
           value: {
             it: 'Casa da tè di Okobore, proprietaria; moglie di Kin’emon',
             en: 'Tea house of Okobore Town, owner; Kin’emon’s wife',
@@ -1897,7 +1915,7 @@ export const wano: OnePieceSaga = {
       ],
       log: {
         it: 'Sorveglia il cibo della fattoria in fondo a Bakura, dove il raccolto finisce ai Pirati delle Cento Bestie e un lavoratore che si lamenta della paga viene picchiato. Dalla vita in giù è un cavallo, e i suoi occhi vedono quasi tutto intorno a lei, così il cibo alle sue spalle non le sfugge mai. Quando suona la campana dell’incendio fa spegnere il fuoco e trova in rovina la casa di Holdem, un altro headliner della città.',
-        en: 'She keeps watch over the food of the Paradise Farm at the far end of Bakura Town, where the harvest goes to the Beasts Pirates and a worker who complains about his pay is beaten. From the waist down she is a horse, and her eyes see nearly all the way round her, so the food behind her is never out of sight. When the fire bell rings she has the fire put out and finds the house of Holdem, another of the town’s headliners, in ruins.',
+        en: 'She keeps watch over the food of the farm at the far end of Bakura Town, where the harvest goes to the Beasts Pirates and a worker who complains about his pay is beaten. From the waist down she is a horse, and her eyes see nearly all the way round her, so the food behind her is never out of sight. When the fire bell rings she has the fire put out and finds the house of Holdem, another of the town’s headliners, in ruins.',
       },
       status: [{ episode: 904, value: 'alive' }],
       affiliation: [
@@ -2119,7 +2137,7 @@ export const wano: OnePieceSaga = {
       ],
       log: {
         it: 'È uno dei ninja che mettono alle strette la nuova geisha in una stanza del castello dello shogun, e uno di quelli che si sparpagliano per il banchetto a cercarla quando lei svanisce. Combatte con gli shuriken e si sposta in groppa a un pesce gatto gigante che cammina sulla terraferma. Quando uno scheletro fluttuante insegue lui e Fujin, scappa a gambe levate, convinto di avere davanti un gashadokuro.',
-        en: 'He is one of the ninja who corner the new geisha in a back room of the shogun’s castle, and one of those who scatter through the banquet to find her when she vanishes. He fights with shuriken and gets about on a giant catfish that moves on land. When a floating skeleton comes after him and Fujin, he runs for his life, taking it for a gashadokuro.',
+        en: 'He is one of the ninja who corner the new geisha in a room of the shogun’s castle, and one of those who scatter through the banquet to find her when she vanishes. He fights with shuriken and gets about on a giant catfish that moves on land. When a floating skeleton comes after him and Fujin, he runs for his life, taking it for a gashadokuro.',
       },
       status: [{ episode: 928, chapter: 933, value: 'alive' }],
       affiliation: ONIWABANSHU_NINJA,
@@ -2185,7 +2203,7 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles.maha,
       role: { it: 'Agente del CP0', en: 'CP0 agent' },
       log: {
-        it: 'È uno degli agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti; secondo Robin, quelli con la maschera sono l’élite dei servizi segreti del Governo. Quando arriva l’ordine di portare via Nico Robin, la insegue per la fortezza insieme al suo compagno e abbatte chiunque si metta in mezzo. In un sotterraneo Izo rifiuta di lasciarli passare, e Maha lo colpisce con uno Shigan nello stesso istante in cui un colpo di pistola di Izo manda a terra l’agente.',
+        it: 'È uno degli agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti; secondo Robin, quelli con la maschera sono l’élite dei servizi segreti del Governo. Quando arriva l’ordine di portare via Nico Robin, la insegue per la fortezza insieme al suo compagno e abbatte chiunque si metta in mezzo. In un sotterraneo Izo rifiuta di lasciarli passare, e Maha lo colpisce con uno Shigan nello stesso istante in cui Izo, con un colpo di pistola, lo abbatte a sua volta.',
         en: 'He is one of the masked CP0 agents who came to Wano to deal with the shogun and then watched the raid on Onigashima from a guest room; by Robin’s account, the masked ones are the elite of the Government’s intelligence. When the order comes to bring in Nico Robin, he chases her through the fortress beside his partner and cuts down anyone in the way. In a basement Izo refuses to let them pass, and Maha hits him with a Shigan in the same instant that Izo’s shot brings Maha down.',
       },
       status: [{ episode: 1068, value: 'unknown' }],
@@ -2256,8 +2274,8 @@ export const wano: OnePieceSaga = {
         en: 'Samurai in Oden’s service',
       },
       log: {
-        it: 'Cresce orfano per le strade della Capitale fiorita, e per tirare avanti imbroglia un bottegaio su una pentola. È amico di Kin’emon, il cui cinghiale bianco rubato si tira dietro sulla città il suo genitore gigante. È uno dei nove samurai che servirono Oden, e dalla morte del suo signore nessuno sa che fine abbia fatto.',
-        en: 'He grows up an orphan on the streets of the Flower Capital, cheating a shopkeeper over a pot to get by. He is a friend of Kin’emon’s, whose stolen white boar brings its giant parent down on the city. He is one of the nine samurai who served Oden, and since his lord’s death nobody knows what has become of him.',
+        it: 'Cresce per le strade della Capitale fiorita, e per tirare avanti imbroglia un bottegaio su una pentola. È amico di Kin’emon, il cui cinghiale bianco rubato si tira dietro sulla città il suo genitore gigante. È uno dei nove samurai che servirono Oden, e dalla morte del suo signore nessuno sa che fine abbia fatto.',
+        en: 'He grows up on the streets of the Flower Capital, cheating a shopkeeper over a pot to get by. He is a friend of Kin’emon’s, whose stolen white boar brings its giant parent down on the city. He is one of the nine samurai who served Oden, and since his lord’s death nobody knows what has become of him.',
       },
       status: [
         { episode: 960, chapter: 960, value: 'unknown' },
@@ -2406,13 +2424,7 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 1055,
-          value: {
-            it: 'Onigashima, gigante della sala nella roccia',
-            en: 'Onigashima, giant of the Cave Chamber',
-          },
-        },
-        {
-          episode: 1057,
+          chapter: 1030,
           value: {
             it: 'Pirati delle Cento Bestie, Numbers',
             en: 'Beasts Pirates, Numbers',

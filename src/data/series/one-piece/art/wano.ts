@@ -2808,7 +2808,8 @@ export const wanoRedrawn: Redrawings = {
     },
     // The crane pin as she wears it, her pot upright again, and a roll of
     // bandage beside them, its end unwound: she is alive at the ruins of the
-    // town, a bandage across her burned brow, at 1083 (ch. 1056).
+    // town, a bandage across her burned brow, at 1083 (ch. 1056). Her status
+    // turns alive at 1080 (ch. 1053); the drawing waits for the burn.
     {
       episode: 1083,
       chapter: 1056,

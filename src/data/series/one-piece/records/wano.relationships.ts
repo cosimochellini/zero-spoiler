@@ -502,8 +502,8 @@ const links = {
       it: 'Tutore sotto il nome di Kyoshiro',
     },
     summary: {
-      en: 'Denjiro shelters Hiyori under the name Komurasaki and stages her death to protect her.',
-      it: 'Denjiro accoglie Hiyori sotto il nome di Komurasaki e ne inscena la morte per proteggerla.',
+      en: 'Denjiro takes Hiyori in and raises her under the name Komurasaki.',
+      it: 'Denjiro accoglie Hiyori e la cresce sotto il nome di Komurasaki.',
     },
   },
   hiyoriOrochi: {
@@ -566,8 +566,8 @@ const links = {
     character: 'kozuki-hiyori',
     type: { en: 'Woman he protects', it: 'Donna che protegge' },
     summary: {
-      en: 'Disguised as Kyoshiro, Denjiro shelters Hiyori and stages Komurasaki’s death.',
-      it: 'Sotto le sembianze di Kyoshiro, Denjiro protegge Hiyori e inscena la morte di Komurasaki.',
+      en: 'Under the name Kyoshiro, Denjiro takes Hiyori in and raises her.',
+      it: 'Sotto il nome di Kyoshiro, Denjiro accoglie Hiyori e la cresce.',
     },
   },
   denjiroOrochi: {
@@ -1114,8 +1114,8 @@ const links = {
     character: 'roronoa-zoro',
     type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
-      en: 'Tsuru follows Zoro to thank him for saving her from robbers.',
-      it: 'O-Tsuru segue Zoro per ringraziarlo di averla salvata dai briganti.',
+      en: 'Tsuru follows Zoro to thank him for saving her from two Beasts Pirates.',
+      it: 'O-Tsuru segue Zoro per ringraziarlo di averla salvata da due Pirati delle Cento Bestie.',
     },
   },
   tsuruTama: {
@@ -1226,6 +1226,14 @@ const links = {
       it: 'Daikoku rifiuta di fermare Orochi mentre dà la caccia a Robin durante il banchetto.',
     },
   },
+  daikokuOrochiPast: {
+    character: 'kurozumi-orochi',
+    type: { en: 'Shogun he served', it: 'Shogun che serviva' },
+    summary: {
+      en: 'Daikoku refuses to restrain Orochi while hunting Robin at the banquet.',
+      it: 'Daikoku rifiuta di fermare Orochi mentre dà la caccia a Robin durante il banchetto.',
+    },
+  },
   daikokuHyo: {
     character: 'hyogoro',
     type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
@@ -1312,14 +1320,6 @@ const links = {
       it: 'Onimaru, la volpe di Ushimaru, continua a sorvegliare le tombe di Ringo dopo la sua morte.',
     },
   },
-  ushiYamato: {
-    character: 'yamato',
-    type: { en: 'Child he helps escape', it: 'Bambino che aiuta a fuggire' },
-    summary: {
-      en: 'Ushimaru shares food with Yamato and breaks out of the cave to give him a chance to live.',
-      it: 'Ushimaru divide il cibo con Yamato ed esce dalla grotta per dargli una possibilità di vivere.',
-    },
-  },
   hatchaFranky: {
     character: 'franky',
     type: { en: 'Opponent he pursues', it: 'Avversario che insegue' },
@@ -1381,7 +1381,7 @@ const links = {
   },
   kazenboOrochi: {
     character: 'kurozumi-orochi',
-    type: { en: 'Master it burns', it: 'Padrone che incendia' },
+    type: { en: 'Master it burns', it: 'Padrone a cui dà fuoco' },
     summary: {
       en: 'Orochi orders Kazenbo to burn Hiyori, and its flames catch him instead.',
       it: 'Orochi ordina a Kazenbo di bruciare Hiyori, ma le fiamme avvolgono lui.',
@@ -2565,7 +2565,7 @@ export const wanoRelationships = {
     },
   ],
   'sasaki': [
-    { episode: 988, chapter: 982, value: [links.sasakiKyoshiro] },
+    { episode: 989, chapter: 982, value: [links.sasakiKyoshiro] },
     {
       episode: 1012,
       chapter: 998,
@@ -2678,8 +2678,8 @@ export const wanoRelationships = {
       ],
     },
     {
-      episode: 1083,
-      chapter: 1056,
+      episode: 1080,
+      chapter: 1053,
       value: [
         links.tsuruKinReturn,
         links.tsuruKiku,
@@ -2723,7 +2723,7 @@ export const wanoRelationships = {
   'urashima': [
     { episode: 902, chapter: 915, value: [links.urashimaKiku] },
     {
-      episode: 904,
+      episode: 903,
       chapter: 916,
       value: [links.urashimaKiku, links.urashimaLuffy],
     },
@@ -2737,10 +2737,11 @@ export const wanoRelationships = {
   ],
   'daikoku': [
     { episode: 928, chapter: 933, value: [links.daikokuOrochi] },
+    { episode: 995, chapter: 986, value: [links.daikokuOrochiPast] },
     {
       episode: 1023,
       chapter: 1007,
-      value: [links.daikokuHyo, links.daikokuOrochi],
+      value: [links.daikokuHyo, links.daikokuOrochiPast],
     },
   ],
   'raijin': [{ episode: 928, chapter: 933, value: [links.raijinFujin] }],
@@ -2761,11 +2762,6 @@ export const wanoRelationships = {
   'solitaire': [{ episode: 932, chapter: 936, value: [links.solitaireRaizo] }],
   'shimotsuki-ushimaru': [
     { episode: 954, chapter: 962, value: [links.ushiGyuki] },
-    {
-      episode: 1048,
-      chapter: 1024,
-      value: [links.ushiGyuki, links.ushiYamato],
-    },
   ],
   'hatcha': [
     { episode: 1002, chapter: 991, value: [links.hatchaFranky] },
@@ -2784,7 +2780,7 @@ export const wanoRelationships = {
     { episode: 1063, chapter: 1036, value: [links.fugaYamato, links.fugaApoo] },
   ],
   'kazenbo': [
-    { episode: 1056, chapter: 1030, value: [links.kazenboKanjuro] },
+    { episode: 1055, chapter: 1030, value: [links.kazenboKanjuro] },
     {
       episode: 1065,
       chapter: 1038,

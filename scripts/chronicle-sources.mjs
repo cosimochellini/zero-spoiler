@@ -251,7 +251,7 @@ const LAST_HEAD_SOURCE = {
 
 const GIRL_IN_FIRE_SOURCE = {
   source: 'https://onepiece.fandom.com/wiki/Episode_910',
-  note: 'Shared with Kin’emon and Momonosuke, unlinked in the shared text. Threshold entry (naming and first sight, by the maintainer’s decision that the flashback silhouette counts). Episode_910 (Long Summary, cast list with Hiyori in flashback) and Chapter_920: after the execution the four samurai reach the burning castle and find Toki, Momonosuke and his sister trapped; Toki stays to meet her end and sends the samurai and Momonosuke into the future, where they find the ruins and their own graves. Toki (963) and the Time-Time Fruit (963) open later, so the story says their mother and a power of her own. Who set the fire, and anything said or cried in the castle, are left out: the two pages do not both hold them. https://onepiece.fandom.com/wiki/Chapter_920',
+  note: 'Shared with Kin’emon and Momonosuke, unlinked in the shared text. Threshold entry (naming and first sight, by the maintainer’s decision that the flashback silhouette counts). Episode_910 (Long Summary, cast list with Hiyori in flashback) and Chapter_920: after the execution the four samurai reach the burning castle and find Toki, Momonosuke and his sister trapped; Toki stays to meet her end and sends the samurai and Momonosuke into the future, where they find the ruins and their own graves. Toki (963) and the Time-Time Fruit (963) open later, so the story says their mother and a power of her own. Who set the fire, and anything said or cried in the castle, are left out: the two pages do not both hold them. The line with Hiyori’s name is unconfirmed for the anime: Episode_910 says only his sister. https://onepiece.fandom.com/wiki/Chapter_920',
 }
 
 const MOUNTAIN_GOD_SOURCE = {
@@ -1587,7 +1587,7 @@ export const CHRONICLE_SOURCES = {
     },
     995: {
       source: 'https://onepiece.fandom.com/wiki/Episode_995',
-      note: "Moved twice. The issue filed it at 993, but 992 only names the project and 993 adds the Big Mom announcement; the plan's contents and Orochi's beheading are in 994. The second pass moved it again: the retainers' choice between serving him and dying is only shown in 995. The beats were reordered too — on screen the beheading comes before the New Onigashima plan, not after.",
+      note: "Moved twice. The issue filed it at 993, but 992 only names the project and 993 adds the Big Mom announcement; the plan's contents and Orochi's beheading are in 994. The second pass moved it again: the retainers' choice between serving him and dying is only shown in 995. The beats were reordered too — on screen the beheading comes before the New Onigashima plan, not after. Chapter pinned at 986: the plan is told as moving the island there (Episode_994, Chapter_985); that Kaido will drop it comes later (New_Onigashima_Project, chap=999 ep=1014).",
     },
     1005: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1005',
@@ -3282,7 +3282,7 @@ export const CHRONICLE_SOURCES = {
     },
     1032: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1032',
-      note: 'Episode_1032 Long Summary and Anime Notes and Chapter_1012: Shishilian and Bariete tell Nekomamushi of Pedro’s sacrifice and death and that Perospero is on Onigashima, and Nekomamushi goes to join Wanda and Carrot against him (Shishilian page, Qref chap=1012 ep=1032). Left out, on the chapter only: where Pedro died and whom his sacrifice saved. Pinned at chapter 1012. https://onepiece.fandom.com/wiki/Chapter_1012',
+      note: 'Episode_1032 Long Summary and Anime Notes and Chapter_1012: Shishilian and Bariete tell Nekomamushi of Pedro’s sacrifice and death and that Perospero is on Onigashima, and Nekomamushi sets off against him (Shishilian page, Qref chap=1012 ep=1032); that he goes to join Wanda and Carrot is in the episode only and is left out. Left out, on the chapter only: where Pedro died and whom his sacrifice saved. Pinned at chapter 1012. https://onepiece.fandom.com/wiki/Chapter_1012',
     },
   },
   'pedro': {
@@ -3535,9 +3535,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_901',
       note: "Episode 901 and Chapters 914–915 (Holed'em page: debut Qref chap=914 page=15-16 ep=901): the Gifter reports the capture and is told to bring her; in Bakura Town Holdem picks a fight with the lion on his belly, which strikes him in the groin and hurts them both; he questions Tama, who does not give her secret away; his men know she pulls something from her cheek and he calls for pliers. Kamijiro is not filed, so the text says the lion. https://onepiece.fandom.com/wiki/Chapter_915",
     },
-    906: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_906',
-      note: "Episodes 903–905 and Chapters 916–917 (Holed'em page: Qref chap=917 page=6-17 ep=905): Urashima crashes into the house; Holdem holds Tama in the lion's mouth on a roof and takes Luffy's group for Shutenmaru's men; Kiku warns of Jack; Speed arrives with the food; Luffy frees Tama and knocks Holdem out with Red Hawk despite the sword and the lion's fire. Ashura Doji is not linked. Filed at 906, whose summary opens with the defeat; chapter 917 is the knockout. https://onepiece.fandom.com/wiki/Chapter_917",
+    905: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_905',
+      note: "Episodes 903–905 and Chapters 916–917 (Holed'em page: Qref chap=917 page=6-17 ep=905): Urashima crashes into the house; Holdem holds Tama in the lion's mouth on a roof and takes Luffy's group for Shutenmaru's men; Kiku warns of Jack; Speed arrives with the food; Luffy frees Tama and knocks Holdem out with Red Hawk despite the sword and the lion's fire. Ashura Doji is not linked. Filed at 905, where the knockout is; chapter 917. https://onepiece.fandom.com/wiki/Chapter_917",
     },
     959: {
       source: 'https://onepiece.fandom.com/wiki/Episode_959',
@@ -3591,8 +3591,8 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1019',
       note: "Episode 1019 and Chapter 1004 (Daifugo page: Qref chap=1004 page=5 ep=1019): tamed, he goes to Onigashima on Speed's ship with Tama and feeds her dango to Gifters. Gazelleman is not filed. https://onepiece.fandom.com/wiki/Chapter_1004",
     },
-    1040: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_1040',
+    1039: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_1039',
       note: 'Episodes 1038–1040 and Chapters 1017–1018 (Daifugo page: Qref chap=1018 page=3 ep=1039): Tama turns the tamed Gifters on Kaido; the loyal crew go after her; Daifugo saves her and Speed offers a lift. https://onepiece.fandom.com/wiki/Chapter_1018',
     },
   },
@@ -3627,7 +3627,7 @@ export const CHRONICLE_SOURCES = {
     },
     1023: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1023',
-      note: 'Ep 1023 cast list shows Daikoku knocked out; Daikoku page: Hyougoro beat most of the Oniwabanshu, Daikoku among them, and the Mimawarigumi (Qref chap=1007 page=2 ep=1023). Episode_1022 Long Summary and Chapter_1007: Hyougoro defeats both groups while infected by Ice Oni. Oniwabanshu under Kaido: Daikoku page (Qref chap=986 ep=995, chap=990 ep=1001). Chapter 1007, derived. https://onepiece.fandom.com/wiki/Chapter_1007',
+      note: 'Ep 1023 cast list shows Daikoku knocked out; Daikoku page: Hyougoro beat most of the Oniwabanshu, Daikoku among them, and the Mimawarigumi (Qref chap=1007 page=2 ep=1023). Episode_1022 Long Summary and Chapter_1007: Hyougoro defeats both groups while infected by Ice Oni. Oniwabanshu under Kaido: Daikoku page (Qref chap=986 ep=995, chap=990 ep=1001). Chapter pinned at 1007, where the last event is. https://onepiece.fandom.com/wiki/Chapter_1007',
     },
   },
   'raijin': {
@@ -3651,7 +3651,7 @@ export const CHRONICLE_SOURCES = {
     },
     951: {
       source: 'https://onepiece.fandom.com/wiki/Episode_951',
-      note: "Ep 951 and Ch 950-951. Episode_951 Long Summary: Fukurokuju's ninja ambush Zoro and Hiyori, Zoro defeats most, cuts down the stronger Fujin unharmed, and Orochi berates Fukurokuju for letting Zoro get away. Chapter_950 and the Fujin page: Zoro defeats the group and Fujin. Chapter_951: Orochi is angry that his attackers escaped despite Fukurokuju. Chapter 951. https://onepiece.fandom.com/wiki/Chapter_951",
+      note: "Ep 951 and Ch 950-951. Episode_951 Long Summary: Fukurokuju's ninja ambush Zoro and Hiyori, Zoro defeats most, cuts down the stronger Fujin unharmed, and Orochi berates Fukurokuju for letting Zoro get away; the ambush and the unharmed win are in the episode alone and are left out. Chapter_950 and the Fujin page: Zoro defeats the group and Fujin. Chapter_951: Orochi is angry that his attackers escaped despite Fukurokuju. Chapter 951. https://onepiece.fandom.com/wiki/Chapter_951",
     },
   },
   'hotei': {
@@ -3680,7 +3680,7 @@ export const CHRONICLE_SOURCES = {
     910: GIRL_IN_FIRE_SOURCE,
     935: {
       source: 'https://onepiece.fandom.com/wiki/Episode_935',
-      note: 'The reveal of Komurasaki as Hiyori. Episode_935 (Long Summary) and Chapter_938: after the fight with the assassin the two women take Zoro in and tend his wound; she keeps him from leaving after his sword, says Orochi is angry with them, which is why the assassin came (the episode has her say she angered him and the assassin was sent to kill her; the chapter has both women angering him, and Chapter_937 makes Toko the target), and tells him she is Hiyori, Momonosuke’s sister (Chapter_937 and 938 for the bridge and the fall). Kamazo and Gyukimaru are not named: the first would give the killer away, the second opens at chapter 943. That she is Komurasaki: Hiyori page (Qref chap=938 page=12-13 ep=935) and Episode_935; Chapter_938’s own summary calls her the woman until she gives the name Hiyori. The toad oil, the food and the graveyard are on the chapter page only and are left out. Chapter: 938, the last event. https://onepiece.fandom.com/wiki/Chapter_938',
+      note: 'The reveal of Komurasaki as Hiyori. Episode_935 (Long Summary) and Chapter_938: after the fight with the assassin the two women take Zoro in and tend his wound; she keeps him from leaving after his sword, says Orochi is angry with them, which is why the assassin came (Episode_933: Kamazo means to kill Toko for laughing and Komurasaki for disrespecting the shogun, so both media have the two angering him), and tells him she is Hiyori, Momonosuke’s sister (Chapter_937 and 938 for the bridge and the fall). Kamazo and Gyukimaru are not named: the first would give the killer away, the second opens at chapter 943. That she is Komurasaki: Hiyori page (Qref chap=938 page=12-13 ep=935) and Episode_935; Chapter_938’s own summary calls her the woman until she gives the name Hiyori. The toad oil, the food and the graveyard are on the chapter page only and are left out. Chapter: 938, the last event. https://onepiece.fandom.com/wiki/Chapter_938',
     },
     940: {
       source: 'https://onepiece.fandom.com/wiki/Episode_940',
@@ -3688,13 +3688,13 @@ export const CHRONICLE_SOURCES = {
     },
     1071: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1071',
-      note: 'Episodes 1068 and 1071 with Chapters 1041 and 1044: the fallen ceiling and the seastone nail (1068 / 1041), Orochi’s plea, Hiyori’s refusal, the shrunken Kazenbo appearing and setting Orochi alight instead of her (Episode_1071 Long Summary, Chapter_1044). Kazenbo is not named. Her speech about Oden’s five years and her proclaiming her name are on Chapter_1044 and a character-page citation but not in Episode_1071’s summary, so they are left out. Chapter: 1044, the last event. https://onepiece.fandom.com/wiki/Chapter_1044',
+      note: 'Episodes 1068 and 1071 with Chapters 1041 and 1044: the fallen ceiling and the seastone nail (1068 / 1041), Orochi’s plea, Hiyori’s refusal, the shrunken Kazenbo appearing and setting Orochi alight instead of her (Episode_1071 Long Summary, Chapter_1044). Kazenbo is not named. Her father’s favourite song on the shamisen and her name given to Orochi: Episode_1068 and Chapter_1041. Her speech about Oden’s five years is not in Episode_1071’s summary and is left out. Chapter: 1044, the last event. https://onepiece.fandom.com/wiki/Chapter_1044',
     },
   },
   'denjiro': {
     '960': {
       source: 'https://onepiece.fandom.com/wiki/Episode_960',
-      note: 'Threshold entry (naming). Episode_960 (Long Summary, cast list) and Chapter_960: the orphan Denjiro swindles a merchant over a pot, Kin’emon takes a baby white boar to the capital, the Mountain God comes for it and Oden asks Kin’emon for the boar. Denjiro’s warning about the boar, and Kurokoma’s plan, are on the chapter and character pages but not in Episode_960’s summary, so they are left out. Chapter: 960. https://onepiece.fandom.com/wiki/Chapter_960',
+      note: 'Threshold entry (naming). Episode_960 (Long Summary, cast list) and Chapter_960: Denjiro swindles a merchant over a pot, Kin’emon takes a baby white boar to the capital, the Mountain God comes for it and Oden asks Kin’emon for the boar. Denjiro’s warning about the boar, and Kurokoma’s plan, are on the chapter and character pages but not in Episode_960’s summary, so they are left out, and so is “orphan” (Chapter_960 and his page only). Chapter: 960. https://onepiece.fandom.com/wiki/Chapter_960',
     },
     '976': {
       source: 'https://onepiece.fandom.com/wiki/Episode_976',
@@ -3719,11 +3719,11 @@ export const CHRONICLE_SOURCES = {
   'shimotsuki-ushimaru': {
     954: {
       source: 'https://onepiece.fandom.com/wiki/Episode_954',
-      note: 'Threshold entry (naming). Episode_954 (Long Summary) and Chapter_953: Kawamatsu tells of Ringo, its daimyo Shimotsuki Ushimaru and the daimyo’s fox Onimaru, which guards the Eternal Graves after his death and lets Kawamatsu gather the swords. “Master swordsman” is first said in the manga at chapter 1023 and is told in the 1046 story. The Shimotsuki Clan ruling Ringo and Hakumai is on the chapter page only and is left out. Chapter threshold 962: Chapter_953 has him only as a silhouette. https://onepiece.fandom.com/wiki/Chapter_953',
+      note: 'Threshold entry (naming). Episode_954 (Long Summary) and Chapter_953: Kawamatsu tells of Ringo, its daimyo Shimotsuki Ushimaru and the daimyo’s fox Onimaru, which guards the Eternal Graves after his death and lets Kawamatsu gather the swords. The Shimotsuki Clan ruling Ringo and Hakumai is on the chapter page only and is left out. Chapter threshold 962: Chapter_953 has him only as a silhouette. https://onepiece.fandom.com/wiki/Chapter_953',
     },
     1046: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1046',
-      note: 'Episode_1046 (Long Summary) and Chapter_1023: watching Zoro, Hyogoro and Kawamatsu see the former daimyo of Ringo in him, down to the swordplay; Ushimaru descended from Ryuma; Zoro returning Shusui to Wano is taken as fate. The cave samurai of episode 1048 (So-and-So) is never named on screen, so no story is filed for him there (SBS 101 only). Chapter: 1023, the last event. https://onepiece.fandom.com/wiki/Chapter_1023',
+      note: 'Episode_1046 (Long Summary) and Chapter_1023: watching Zoro, Hyogoro and Kawamatsu see the former daimyo of Ringo in him, down to the swordplay; Ushimaru descended from Ryuma; Zoro returning Shusui to Wano is taken as fate. The cave samurai of episode 1048 (So-and-So) is never named on screen, so no story or relationship card is filed for him there (only SBS 101 gives the name). Chapter: 1023, the last event. https://onepiece.fandom.com/wiki/Chapter_1023',
     },
   },
   'hatcha': {
@@ -3775,7 +3775,7 @@ export const CHRONICLE_SOURCES = {
   'shimotsuki-kozaburo': {
     1060: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1060',
-      note: 'Episode_1060 Long Summary and Chapter_1033: pressed by King and drained by Enma, Zoro recalls Hitetsu naming Kozaburo as maker of Wado Ichimonji and Enma, and the old man by the sea who taught him Sunacchi, gave him two swords to practise with and told of his finest work, and works out that they are one man. Kuina’s grandfather: Kozaburo page (SBS 96), kept on the affiliation and card, left out of the story since the episode summary lacks it. Chapter 1033, the record’s own. https://onepiece.fandom.com/wiki/Chapter_1033',
+      note: 'Episode_1060 Long Summary and Chapter_1033: pressed by King and drained by Enma, Zoro recalls Hitetsu naming Kozaburo as maker of Wado Ichimonji and Enma, and the old man by the sea who taught him Sunacchi, gave him two swords to practise with and told of his finest work, and works out that they are one man. Kuina’s grandfather: Chapter_1033 and Kozaburo page (Qref c1033 ep=1060), unconfirmed for the anime by Episode_1060’s summary; kept on the affiliation and card, left out of the story. Chapter 1033, the record’s own. https://onepiece.fandom.com/wiki/Chapter_1033',
     },
   },
   'hibari': {
