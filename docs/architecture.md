@@ -881,6 +881,10 @@ its bit parts may go untold (owner, 2026-12-16, #2073). The `chronicle` rule of
 `src/data/coverage.test.ts` holds both, and a gap is waived by character in
 `docs/content-provenance/coverage.json` with the issue that fills it.
 
+Game of Thrones' chronicles end with the books. Its status and role steps of
+seasons 7 and 8 (episodes 61–73) stay, and need no story: a show reader there
+may see a change no chronicle tells (owner, 2026-12-16, #2075).
+
 ### Bookmark sync
 
 A reader can keep one bookmark per series on several devices (#1560). "More
