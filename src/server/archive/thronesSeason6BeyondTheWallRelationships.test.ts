@@ -1,0 +1,911 @@
+import { describe, expect, it } from 'vitest'
+
+import { type Locale, LOCALES } from '~/i18n/locales'
+import type { Unit } from '~/test/gates'
+import {
+  cardOn,
+  checkPins,
+  people,
+  pinnedSteps,
+  type RelationshipPin,
+  stageSixSteps,
+} from '~/test/thronesRelationships'
+
+// The sixth stage beyond the Wall (#1966): one step per row, in the unit
+// that tells it, and the count of the other medium that orders its entry.
+// `checkPins` checks each row at its pin, one count before it, and in the
+// other medium; that last check means something only for an owner both
+// media tell, so the one-medium owners get their own checks below. Every
+// stage-6 entry of an owner listed here has two rows, so a card hidden by
+// its person's gate still leaves one that moves with the pin.
+const PINS: RelationshipPin[] = [
+  {
+    owner: 'bran-stark',
+    person: 'three-eyed-crow',
+    unit: 'episode',
+    at: 52,
+    order: 306,
+    words: {
+      en: 'pulls Bran out before he can stay too long',
+      it: 'prima che ci resti troppo a lungo',
+    },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'hodor',
+    unit: 'episode',
+    at: 52,
+    order: 306,
+    words: { en: 'a stableboy named Wylis', it: 'uno stalliere di nome Wylis' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'eddard-stark',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'stabs the last knight from behind',
+      it: 'colpisce alle spalle l’ultimo cavaliere',
+    },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'three-eyed-crow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'waited a thousand years',
+      it: 'aspettato Bran per mille anni',
+    },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'night-king',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: {
+      en: 'grabs his arm, leaving a mark',
+      it: 'gli afferra il braccio',
+    },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'hodor',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: { en: 'dies holding it', it: 'muore tenendola' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'benjen-stark',
+    unit: 'episode',
+    at: 56,
+    order: 344,
+    words: { en: 'rides in with a burning chain', it: 'catena in fiamme' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'three-eyed-crow',
+    unit: 'episode',
+    at: 56,
+    order: 344,
+    words: {
+      en: 'the Three-Eyed Raven is now Bran',
+      it: 'ora il Corvo con tre occhi è Bran',
+    },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: { en: 'realizes the baby is Jon', it: 'quel bambino è Jon' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'benjen-stark',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'to go on fighting for the living',
+      it: 'continuerà a combattere per i vivi',
+    },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: {
+      en: 'Bran comes to see that Coldhands is dead',
+      it: 'Bran capisce che Manifredde è morto',
+    },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'summer-direwolf',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: { en: 'takes over the pack', it: 'ne prende il comando' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: { en: 'was killed long ago', it: 'è stato ucciso tanto tempo fa' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'hodor',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: { en: 'Hodor falls', it: 'Hodor cade' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'three-eyed-crow',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: { en: 'a lord named Brynden', it: 'un lord di nome Brynden' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'eddard-stark',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: { en: 'young and praying', it: 'giovane e in preghiera' },
+  },
+  {
+    owner: 'hodor',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 52,
+    order: 306,
+    words: { en: 'can only say “Hodor”', it: 'sa dire solo “Hodor”' },
+  },
+  {
+    owner: 'hodor',
+    person: 'meera-reed',
+    unit: 'episode',
+    at: 52,
+    order: 306,
+    words: {
+      en: 'then back in when she will not talk',
+      it: 'quando lei non vuole parlare',
+    },
+  },
+  {
+    owner: 'hodor',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: {
+      en: 'The dead kill Hodor at the door',
+      it: 'I morti uccidono Hodor alla porta',
+    },
+  },
+  {
+    owner: 'hodor',
+    person: 'summer-direwolf',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: { en: 'as they flee the cave', it: 'durante la fuga dalla grotta' },
+  },
+  {
+    owner: 'hodor',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: {
+      en: 'Hodor seems to dislike it',
+      it: 'a Hodor sembra non piacere',
+    },
+  },
+  {
+    owner: 'hodor',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: { en: 'leads them north on an elk', it: 'in sella a un alce' },
+  },
+  {
+    owner: 'hodor',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: { en: 'grabs Hodor’s leg', it: 'afferra Hodor per una gamba' },
+  },
+  {
+    owner: 'hodor',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: { en: 'cannot follow them in', it: 'non può seguirli' },
+  },
+  {
+    owner: 'hodor',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: { en: 'through the cave and to bed', it: 'fino a letto' },
+  },
+  {
+    owner: 'hodor',
+    person: 'three-eyed-crow',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: { en: 'who teaches Bran', it: 'fa da maestro a Bran' },
+  },
+  {
+    owner: 'summer-direwolf',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: {
+      en: 'stays behind to fight them',
+      it: 'resta indietro a combatterli',
+    },
+  },
+  {
+    owner: 'summer-direwolf',
+    person: 'hodor',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: {
+      en: 'while Summer holds back the dead',
+      it: 'mentre Estate trattiene i morti',
+    },
+  },
+  {
+    owner: 'summer-direwolf',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: { en: 'takes over the pack', it: 'ne prende il comando' },
+  },
+  {
+    owner: 'summer-direwolf',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: { en: 'with ravens about him', it: 'circondato da corvi' },
+  },
+  {
+    owner: 'summer-direwolf',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: {
+      en: 'tears the arm and throat',
+      it: 'strappa il braccio e la gola',
+    },
+  },
+  {
+    owner: 'summer-direwolf',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: {
+      en: 'fights the dead outside it',
+      it: 'combatte i morti davanti all’ingresso',
+    },
+  },
+  {
+    owner: 'benjen-stark',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 56,
+    order: 344,
+    words: {
+      en: 'must now be the Three-Eyed Raven',
+      it: 'il Corvo con tre occhi deve essere Bran',
+    },
+  },
+  {
+    owner: 'benjen-stark',
+    person: 'three-eyed-crow',
+    unit: 'episode',
+    at: 56,
+    order: 344,
+    words: {
+      en: 'who sent Benjen to find Bran',
+      it: 'ha mandato Benjen a cercare Bran',
+    },
+  },
+  {
+    owner: 'benjen-stark',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'to go on fighting for the living',
+      it: 'continuerà a combattere per i vivi',
+    },
+  },
+  {
+    owner: 'benjen-stark',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'raised as his brother’s bastard son',
+      it: 'cresciuto come figlio bastardo',
+    },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 52,
+    order: 306,
+    words: { en: 'Bran will need her', it: 'Bran avrà bisogno di lei' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'hodor',
+    unit: 'episode',
+    at: 52,
+    order: 306,
+    words: { en: 'at the mouth of the cave', it: 'all’ingresso della grotta' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: { en: 'out of the cave on a sled', it: 'su una slitta' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'night-king',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: { en: 'marks Bran in a vision', it: 'marchia Bran in una visione' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'benjen-stark',
+    unit: 'episode',
+    at: 56,
+    order: 344,
+    words: { en: 'rides up with a burning chain', it: 'catena in fiamme' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 56,
+    order: 344,
+    words: { en: 'says she is sorry', it: 'gli chiede scusa' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'benjen-stark',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'leaves them at a weirwood near the Wall',
+      it: 'li lascia a un albero-diga',
+    },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: { en: 'and touches the tree', it: 'e tocca l’albero' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: { en: 'asks to see his face', it: 'chiede di vederne il viso' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'jojen-reed',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: {
+      en: 'this is not the day he dies',
+      it: 'non è questo il giorno in cui morirà',
+    },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'jojen-reed',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: {
+      en: 'too weak to climb alone',
+      it: 'troppo debole per salire da solo',
+    },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: { en: 'keep Coldhands out', it: 'tengono fuori Manifredde' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'jojen-reed',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: { en: 'still shaking with fits', it: 'ancora scosso da tremiti' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'three-eyed-crow',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: { en: 'who teaches Bran', it: 'fa da maestro a Bran' },
+  },
+  {
+    owner: 'jojen-reed',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: {
+      en: 'already knows they were brothers',
+      it: 'sa già che erano confratelli',
+    },
+  },
+  {
+    owner: 'jojen-reed',
+    person: 'meera-reed',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: { en: 'not the day he dies', it: 'non è questo il giorno' },
+  },
+  {
+    owner: 'jojen-reed',
+    person: 'meera-reed',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: {
+      en: 'when he is too weak to climb',
+      it: 'quando lui è troppo debole',
+    },
+  },
+  {
+    owner: 'jojen-reed',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: { en: 'cannot enter it', it: 'non può entrarvi' },
+  },
+  {
+    owner: 'jojen-reed',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: { en: 'grows sad and solemn', it: 'si fa triste e cupo' },
+  },
+  {
+    owner: 'jojen-reed',
+    person: 'three-eyed-crow',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: {
+      en: 'to whom Jojen brought Bran',
+      it: 'da cui Jojen ha portato Bran',
+    },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 52,
+    order: 306,
+    words: {
+      en: 'dangerous to stay too long',
+      it: 'restarci troppo a lungo è pericoloso',
+    },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'hodor',
+    unit: 'episode',
+    at: 52,
+    order: 306,
+    words: {
+      en: 'a stableboy who could talk',
+      it: 'uno stalliere che sapeva parlare',
+    },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: { en: 'waited a thousand years', it: 'per mille anni' },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'meera-reed',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'he shows Bran her father',
+      it: 'mostra a Bran il padre di lei',
+    },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: { en: 'listen to Meera', it: 'di ascoltare Meera' },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'night-king',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: {
+      en: 'kills the old man in the roots',
+      it: 'uccide il vecchio tra le radici',
+    },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: { en: 'a lord named Brynden', it: 'un lord di nome Brynden' },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 306,
+    order: 52,
+    words: { en: 'could not enter it', it: 'senza potervi entrare' },
+  },
+  {
+    owner: 'coldhands',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: { en: 'five men in black', it: 'cinque uomini in nero' },
+  },
+  {
+    owner: 'coldhands',
+    person: 'meera-reed',
+    unit: 'chapter',
+    at: 276,
+    order: 34,
+    words: { en: 'asks to see his face', it: 'chiede di vederne il viso' },
+  },
+  {
+    owner: 'coldhands',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: {
+      en: 'the cave’s wards keep Coldhands out',
+      it: 'tengono fuori Manifredde',
+    },
+  },
+  {
+    owner: 'coldhands',
+    person: 'hodor',
+    unit: 'chapter',
+    at: 285,
+    order: 56,
+    words: { en: 'pulls Hodor down in the snow', it: 'trascina Hodor a terra' },
+  },
+  {
+    owner: 'night-king',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: { en: 'grabs his arm', it: 'gli afferra il braccio' },
+  },
+  {
+    owner: 'night-king',
+    person: 'three-eyed-crow',
+    unit: 'episode',
+    at: 55,
+    order: 344,
+    words: { en: 'finds the old man there', it: 'trova il vecchio lì' },
+  },
+]
+
+/**
+ * Cards that replace an earlier stage's card on the same person, where the
+ * earlier one no longer held. A card stays on the page until the owner's
+ * next snapshot, so each row checks the new words at the pin and the stale
+ * ones at every count from the pin to the count before the owner's next
+ * snapshot. `both` rows are shared in words across
+ * the media and are checked at every stage-6 count of the other medium too.
+ */
+interface Refreshed {
+  at: number
+  both?: boolean
+  fresh: Record<Locale, string>
+  owner: string
+  person: string
+  stale: Record<Locale, string[]>
+  unit: Unit
+}
+
+const REFRESHED: Refreshed[] = [
+  {
+    owner: 'bran-stark',
+    person: 'coldhands',
+    unit: 'chapter',
+    at: 276,
+    fresh: {
+      en: 'leads them north on an elk',
+      it: 'li guida a nord in sella a un alce',
+    },
+    stale: {
+      en: ['Sam and Gilly describe'],
+      it: ['di cui parlano Sam e Gilly'],
+    },
+  },
+  {
+    owner: 'hodor',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 276,
+    fresh: {
+      en: 'The boy he carries north',
+      it: 'Il ragazzo che porta a nord',
+    },
+    stale: { en: ['At the Nightfort'], it: ['Al Forte della Notte'] },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 276,
+    fresh: { en: 'led by Coldhands', it: 'guidati da Manifredde' },
+    stale: { en: ['through the Black Gate'], it: ['attraverso la Porta Nera'] },
+  },
+  {
+    owner: 'jojen-reed',
+    person: 'meera-reed',
+    unit: 'chapter',
+    at: 276,
+    fresh: { en: 'not the day he dies', it: 'non è questo il giorno' },
+    stale: { en: ['ruined tower'], it: ['torre in rovina'] },
+  },
+  {
+    owner: 'summer-direwolf',
+    person: 'bran-stark',
+    unit: 'chapter',
+    at: 276,
+    fresh: { en: 'takes over the pack', it: 'ne prende il comando' },
+    stale: { en: ['the village by the lake'], it: ['villaggio sul lago'] },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'hodor',
+    unit: 'episode',
+    at: 52,
+    fresh: { en: 'brings Bran out to her', it: 'lo accompagna da lei' },
+    stale: { en: ['shouting at the thunder'], it: ['urla per il tuono'] },
+  },
+  {
+    owner: 'benjen-stark',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 60,
+    fresh: {
+      en: 'raised as his brother’s bastard son',
+      it: 'cresciuto come figlio bastardo',
+    },
+    stale: { en: ['whom he takes north'], it: ['che porta al nord'] },
+  },
+  {
+    owner: 'night-king',
+    person: 'bran-stark',
+    unit: 'episode',
+    at: 55,
+    fresh: {
+      en: 'the cave that hid Bran',
+      it: 'la grotta che nascondeva Bran',
+    },
+    stale: { en: ['where Bran hides'], it: ['dove Bran si nasconde'] },
+  },
+]
+
+/** The stage-6 counts of each unit. */
+const STAGE_SIX_COUNTS: Record<Unit, [number, number]> = {
+  episode: [51, 60],
+  chapter: [272, 344],
+}
+
+/** The counts from `from` to `to`, both included. */
+function countsFrom(from: number, to: number): number[] {
+  return Array.from({ length: to - from + 1 }, (_, index) => from + index)
+}
+
+/**
+ * The counts a row's new card stays on the page: from its pin to the count
+ * before the owner's next stage-6 snapshot in the same unit, or to the
+ * stage's end.
+ */
+function inForce({ owner, unit, at }: Refreshed): number[] {
+  const [, end] = STAGE_SIX_COUNTS[unit]
+  const later = stageSixSteps(owner)
+    .filter((label) => label.startsWith(`${unit} `))
+    .map((label) => Number(label.slice(unit.length + 1)))
+    .filter((count) => count > at)
+  const next = later.length > 0 ? Math.min(...later) : end + 1
+
+  return countsFrom(at, next - 1)
+}
+
+/** The group's dead in the show, and the episode each dies in. */
+const SHOW_DEAD: [string, number][] = [
+  ['hodor', 55],
+  ['summer-direwolf', 55],
+  ['three-eyed-crow', 55],
+  ['jojen-reed', 40],
+]
+
+describe('Game of Thrones sixth-stage pin table beyond the Wall', () => {
+  it.each([...new Set(PINS.map(({ owner }) => owner))])(
+    'lists a row for every stage-6 entry of %s',
+    (owner) => {
+      expect(
+        pinnedSteps(PINS, owner).toSorted((a, b) => a.localeCompare(b)),
+      ).toStrictEqual(
+        stageSixSteps(owner).toSorted((a, b) => a.localeCompare(b)),
+      )
+    },
+  )
+})
+
+describe.each(LOCALES)(
+  'Game of Thrones sixth-stage relationships beyond the Wall in %s',
+  (locale) => {
+    checkPins(PINS, locale)
+
+    it.each(REFRESHED)(
+      'keeps $owner’s card on $person at $unit $at true until the next snapshot',
+      (row) => {
+        const { owner, person, unit, at, both, fresh, stale } = row
+
+        expect(cardOn([owner, person], [unit, at], locale)).toContain(
+          fresh[locale],
+        )
+
+        const other: Unit = unit === 'episode' ? 'chapter' : 'episode'
+        const checks: [Unit, number][] = [
+          ...inForce(row).map((count): [Unit, number] => [unit, count]),
+          ...(both === true ?
+            countsFrom(...STAGE_SIX_COUNTS[other]).map(
+              (count): [Unit, number] => [other, count],
+            )
+          : []),
+        ]
+
+        for (const [where, count] of checks) {
+          const summary = cardOn([owner, person], [where, count], locale) ?? ''
+          const words = stale[locale]
+
+          for (const word of words) {
+            expect(summary, `${where} ${String(count)}`).not.toContain(word)
+          }
+        }
+      },
+    )
+
+    it('gives Coldhands no page for a show reader', () => {
+      for (const count of [51, 60, 73]) {
+        expect(people('coldhands', ['episode', count], locale)).toStrictEqual(
+          [],
+        )
+      }
+    })
+
+    it('gives the Night King no page for a book reader and opens it at episode 55', () => {
+      expect(people('night-king', ['chapter', 344], locale)).toStrictEqual([])
+      expect(people('night-king', ['episode', 54], locale)).toStrictEqual([])
+      expect(people('night-king', ['episode', 55], locale)).not.toStrictEqual(
+        [],
+      )
+    })
+
+    it('opens the three-eyed crow’s book page at Bran III', () => {
+      expect(people('three-eyed-crow', ['chapter', 305], locale)).toStrictEqual(
+        [],
+      )
+      expect(
+        people('three-eyed-crow', ['chapter', 306], locale),
+      ).not.toStrictEqual([])
+    })
+
+    it.each(SHOW_DEAD)(
+      'keeps the cards %s dies with in the show',
+      (owner, death) => {
+        expect(people(owner, ['episode', 73], locale)).toStrictEqual(
+          people(owner, ['episode', death], locale),
+        )
+      },
+    )
+
+    it('keeps Benjen’s book page as it was before the stage', () => {
+      expect(people('benjen-stark', ['chapter', 344], locale)).toStrictEqual(
+        people('benjen-stark', ['chapter', 271], locale),
+      )
+    })
+
+    it('keeps the show’s return of Benjen and the Night King off book pages', () => {
+      for (const owner of ['bran-stark', 'meera-reed', 'hodor']) {
+        const shown = people(owner, ['chapter', 344], locale)
+
+        expect(shown, owner).not.toContain('benjen-stark')
+        expect(shown, owner).not.toContain('night-king')
+      }
+    })
+
+    it('keeps Coldhands off show pages', () => {
+      for (const owner of ['bran-stark', 'meera-reed', 'hodor', 'jojen-reed']) {
+        expect(people(owner, ['episode', 60], locale), owner).not.toContain(
+          'coldhands',
+        )
+      }
+    })
+  },
+)

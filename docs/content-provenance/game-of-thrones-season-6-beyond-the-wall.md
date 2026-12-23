@@ -177,3 +177,59 @@ group's drawing work; `game-of-thrones.json` holds the sources and grades.
 - `three-eyed-crow`: tint ivory to lavender (P7), and the 55 / 344 stage
   redrawn: the roots broken off at seat height, their stumps hatched, and the
   cut pale root lying across the floor in front of the seat (P6).
+
+## Relationships (#1966)
+
+Nine owners get stage-6 snapshots: 18 show entries and 17 book entries, 114 new
+cards. The Night King, the one record this filing opened, gets his in
+`season-6.relationships.ts`, in a `beyondTheWall` block; a returning owner's
+stay in the module that filed it, in a `beyond6` block: Bran, Hodor, Summer and
+Benjen (season 1), Meera and Jojen (season 2), the three-eyed crow and Coldhands
+(season 4). The group's row of `STAGE_6_GROUPS` lists the nine;
+`thronesSeason6BeyondTheWallRelationships.test.ts` checks 70 steps, two per
+entry, in both locales, at each pin and one before, and keeps each out of the
+other medium.
+
+| Owner           | Show                   | Books         |
+| --------------- | ---------------------- | ------------- |
+| Bran            | 52, 53, 55, 56, 60     | 276, 285, 306 |
+| Hodor           | 52, 55                 | 276, 285, 306 |
+| Summer          | 55                     | 276, 285      |
+| Benjen          | 56, 60                 | none          |
+| Meera           | 52, 55, 56, 60         | 276, 285, 306 |
+| Jojen           | none (dead since 40)   | 276, 285, 306 |
+| Three-eyed crow | 52, 53, 55             | 306 (gate)    |
+| Coldhands       | none (the books' only) | 276, 285      |
+| Night King      | 55 (gate)              | none (show)   |
+
+Ordering: a show entry carries 306 for "Home" (52), which adapts Bran III, and
+344 otherwise; a book entry carries the episode the filing ordered its steps at:
+34 for Bran I, 56 for Bran II and 52 for Bran III.
+
+The group's sweep, from 51 / 272 to 60 / 344 in both locales:
+
+- The dead keep the cards they died with: Hodor, Summer and the crow in the show
+  from 55, Jojen from 40. Benjen's book page is the one from before the stage:
+  the books leave him off the page.
+- Earlier cards replaced where they no longer held: Bran's book card on
+  Coldhands (no longer a rider Sam describes, at 276), Hodor's, Meera's and
+  Summer's book cards on Bran and Jojen's on Meera (the Nightfort, the Black
+  Gate and Bran II of the third book, at 276), Meera's show card on Hodor (the
+  thunder at the mill, at 52) and Benjen's show card on Jon (raised as his
+  brother's bastard, at 60, once the show tells whose son Jon is).
+- No card names a record still pending: Leaf is "a child of the forest", Howland
+  Reed "Meera's father", Arthur Dayne and Gerold Hightower "two knights of the
+  Kingsguard", and the Tower of Joy "a tower". Lyanna is named in prose only.
+- The man the children turn into the first White Walker is not called the Night
+  King: the episode leaves it open.
+
+Sources: the Game of Thrones Wiki's "Home", "Oathbreaker", "The Door", "Blood of
+My Blood" and "The Winds of Winter" and its Bran Stark, Hodor, Meera Reed,
+Benjen Stark, Summer, Three-Eyed Raven and Night King pages, at the revisions in
+`sources.json` (Meera Reed was read at a later revision than the pinned one); A
+Wiki of Ice and Fire's Dance chapters 4, 13 and 34 and its Coldhands, Three-eyed
+crow and Leaf pages, from the Firecrawl cache, unpinned (#1009).
+
+No owner is split with another group: the open Wall (#1964) and North (#1965)
+rows list none of the nine, and other owners' cards on them stay with those
+owners' groups.

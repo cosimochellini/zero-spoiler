@@ -44,7 +44,7 @@ function projected(
 }
 
 /** The summary an owner shows on a person at a count, if any. */
-function cardOn(
+export function cardOn(
   [owner, person]: [string, string],
   [unit, count]: [Unit, number],
   locale: Locale,
