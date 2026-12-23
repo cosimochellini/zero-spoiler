@@ -386,7 +386,7 @@ const DRESSROSA_THE_FLAG = {
 
 const DRESSROSA_ONE_QUESTION = {
   source: 'https://onepiece.fandom.com/wiki/Episode_634',
-  note: 'Threshold entry (naming). Chapter_705 and Episode_634 Long Summaries: the Missionary Gambia of the Barto Club crosses the undercover Vice Admiral Maynard after block A and is taken out. Gambia page (chap=705 ep=634): staff officer, 67,000,000 bounty, the notes, the question whether Maynard is talking to someone outside or to himself, unconscious and dumped. The line that says his name is unconfirmed. Left out: Maynard telling his caller to cross Gambia off (no page citation). Chapter 708: the story names Maynard, whose record opens there; the Barto Club is named without Bartolomeo, whose record and captain step come later. Shared with Maynard (#2135), who is unlinked.',
+  note: 'Threshold entry (naming). Chapter_705 and Episode_634 Long Summaries: the Missionary Gambia of the Barto Club crosses the undercover Vice Admiral Maynard after block A and is taken out. Gambia page (chap=705 ep=634): staff officer, 67,000,000 bounty, the notes, the question whether Maynard is talking to someone outside or to himself, unconscious and dumped. The line that says his name is unconfirmed. Left out for length: Maynard telling his caller to cross Gambia off (Gambia page, chap=705 ep=634). Chapter 708: the story names Maynard, whose record opens there; the Barto Club is named without Bartolomeo, whose record and captain step come later. Shared with Maynard (#2135), who is unlinked.',
 }
 
 const ONE_SHOT_SOURCE = {
@@ -2816,7 +2816,7 @@ export const CHRONICLE_SOURCES = {
     },
     614: {
       source: 'https://onepiece.fandom.com/wiki/Episode_614',
-      note: 'Chapter 688, the last event: the examination room. Chapter_688 Long Summary: the truth about the candy, the promise to guard it, the overdose, Sanji and the G-5 sedating the children, the examination room. Episode_614 Long Summary has the chase, the overdose and the flashback. Mocha page cites the whole scene and Chopper’s promise at chap=688 ep=614. Her recovery is the next story.',
+      note: 'Chapter 688, the last event: the examination room. Chapter_688 Long Summary: the truth about the candy, the promise to guard it, the overdose, Sanji and the G-5 sedating the children, the examination room. Episode_614 Long Summary has the chase, the overdose and the flashback. Mocha page cites the whole scene and Chopper’s promise at chap=688 ep=614. Sanji’s arrival, the sedation and the examination room are not in Episode_614’s summary; unconfirmed for the anime beyond the Mocha page’s ep=614. Her recovery is the next story.',
     },
     622: {
       source: 'https://onepiece.fandom.com/wiki/Episode_622',
@@ -2830,7 +2830,7 @@ export const CHRONICLE_SOURCES = {
     },
     593: {
       source: 'https://onepiece.fandom.com/wiki/Episode_593',
-      note: 'Chapter_667 and Episode_593 Long Summaries: the cold and the hostage’s answer, the ice spikes broken with Haki, Rock’s shot sent back, the tip of the peak shot down and thrown back by Franky, Scotch cut in half and shocked by Law. Yeti Cool Brothers page: chap=667 page=5-18 ep=593. Left out, chapter only: the brothers waiting for the pirates to follow their tracks, and Luffy running off the cliff.',
+      note: 'Chapter_667 and Episode_593 Long Summaries: the cold and the hostage’s answer, the ice spikes broken with Haki, Rock’s shot sent back, the tip of the peak shot down and thrown at Rock by Franky, Scotch cut in half and shocked by Law. Yeti Cool Brothers page: chap=667 page=5-18 ep=593. Left out, chapter only: the brothers waiting for the pirates to follow their tracks, and Luffy running off the cliff.',
     },
   },
   'smiley': {
@@ -2854,7 +2854,7 @@ export const CHRONICLE_SOURCES = {
     },
     634: {
       source: 'https://onepiece.fandom.com/wiki/Episode_634',
-      note: 'The Rebecca page tells the scene, citing chapter 704 and episode 634: her thanks, two fighters teasing her about Spartan, who had bullied her, her answer to Luffy and her vow against Doflamingo. The Spartan page cites chap=704 page=16 ep=634 for the bullying. Neither the Episode_634 nor the Chapter_704 summary mentions the thanks. https://onepiece.fandom.com/wiki/Rebecca https://onepiece.fandom.com/wiki/Spartan',
+      note: 'The Rebecca page tells the scene, citing chapter 704 and episode 634: her thanks, two fighters teasing her about Spartan, who had bullied her, her answer to Luffy and her vow against Doflamingo. The Spartan page cites chap=704 page=16 ep=634 for the bullying. Neither the Episode_634 nor the Chapter_704 summary mentions the thanks. Chapter: 706, where Rebecca’s record opens. https://onepiece.fandom.com/wiki/Rebecca https://onepiece.fandom.com/wiki/Spartan',
     },
   },
   'gatz': {
@@ -2886,7 +2886,7 @@ export const CHRONICLE_SOURCES = {
     },
     689: {
       source: 'https://onepiece.fandom.com/wiki/Episode_689',
-      note: 'Chapter 752 and episode 689: the well, the string bullets that drop Ucy, the clone struck by the two gladiators, the hole to the next level, Ucy left with them. The false guide, the shortcut and the gladiators falling off: Ucy page. https://onepiece.fandom.com/wiki/Chapter_752 https://onepiece.fandom.com/wiki/Ucy',
+      note: 'Chapter 752 and episode 689: the well, the string attack that drops Ucy (one shot in the manga, several in the anime), the clone struck by the two gladiators, the hole to the next level, Ucy left with them. The false guide, the shortcut and the gladiators falling off: Ucy page. https://onepiece.fandom.com/wiki/Chapter_752 https://onepiece.fandom.com/wiki/Ucy',
     },
   },
   'kelly-funk': {
@@ -2918,7 +2918,7 @@ export const CHRONICLE_SOURCES = {
     },
     646: {
       source: 'https://onepiece.fandom.com/wiki/Episode_646',
-      note: "Episode_646 and Chapter_716: a bigger Kelly knocks fighters out, a fallen fighter recalls Bobby putting him on as a jacket, Kelly explains the fruit and his brother's strong body and weak will, Sai defeats them with one kick.",
+      note: "Episode_646 and Chapter_716: a bigger Kelly knocks fighters out, a fallen fighter recalls Bobby putting him on as a jacket, Kelly explains the fruit and his brother's strong body and weak will, Sai defeats them with one kick. Chapter: 716.",
     },
   },
   'dagama': {
@@ -2928,7 +2928,7 @@ export const CHRONICLE_SOURCES = {
     },
     636: {
       source: 'https://onepiece.fandom.com/wiki/Episode_636',
-      note: 'Chapters 706–707 and episode 636: the alliance, Bellamy first, Bartolomeo’s remark, Dagama’s answer, the announcer naming him, Elizabello shielded while the others thin the field, Tank paid. The fort and the hour: Elizabello II page (Qref chap=707 ep=636); Tank’s pay: Tank Lepanto page. https://onepiece.fandom.com/wiki/Chapter_707 https://onepiece.fandom.com/wiki/Dagama',
+      note: 'Chapters 706–707 and episode 636: the alliance, Bellamy first, Bartolomeo’s remark, Dagama’s answer, the announcer naming him, Elizabello shielded while the others thin the field, Tank paid. The fort and the hour: Elizabello II page (Qref chap=707 ep=636); Episode_636’s Long Summary has neither, so they are unconfirmed for the anime beyond that citation. Tank’s pay: Tank Lepanto page. Chapter: 708, where Elizabello II’s record opens. https://onepiece.fandom.com/wiki/Chapter_707 https://onepiece.fandom.com/wiki/Dagama',
     },
     638: {
       source: 'https://onepiece.fandom.com/wiki/Episode_638',
@@ -2936,7 +2936,7 @@ export const CHRONICLE_SOURCES = {
     },
     691: {
       source: 'https://onepiece.fandom.com/wiki/Episode_691',
-      note: 'Chapter 753 and episode 691: the fighters organise to hold the officers so Luffy, Cavendish and Kyros can pass; Dellinger stabs Dagama with a headbutt and Dagama wraps himself around him, shouting to go on. That Dagama rallied them and that Dellinger sees he is the mind behind it: Dagama page (Qref chap=753). Pride set aside: Episode_690. https://onepiece.fandom.com/wiki/Chapter_753 https://onepiece.fandom.com/wiki/Dagama https://onepiece.fandom.com/wiki/Episode_690',
+      note: 'Chapter 753 and episode 691: the fighters organise to hold the officers so Luffy, Cavendish and Kyros can pass; Dellinger stabs Dagama with a headbutt and Dagama wraps himself around him, shouting to go on. That Dagama rallied them and that Dellinger sees he is the mind behind it: Dagama page (Qref chap=753). https://onepiece.fandom.com/wiki/Chapter_753 https://onepiece.fandom.com/wiki/Dagama',
     },
   },
   'suleiman': {
@@ -2946,7 +2946,7 @@ export const CHRONICLE_SOURCES = {
     },
     666: {
       source: 'https://onepiece.fandom.com/wiki/Episode_666',
-      note: "Suleiman page (Qref chap=733 ep=665): he fights Rebecca, says he did everything for his country and loved it, and asks how she copes in a country that despises her. Episode_666 and Chapter_734: Cavendish falls asleep, wakes sinister and cuts down every other fighter too fast to see; Rebecca alone avoids it. Episode_665 has no long summary. The announcer's recap and Rebecca's reply are not held, so they are left out. Chapter: 734, where the outcome is shown.",
+      note: "Suleiman page (Qref chap=733 ep=665): he fights Rebecca, says he did everything for his country and loved it, and asks how she copes in a country that despises her. Episode_666 and Chapter_734: Cavendish falls asleep, wakes sinister and cuts down every other fighter too fast to see; Rebecca alone avoids it. Episode_665 has no long summary, so the words to Rebecca rest on the ep=665 citation alone and are unconfirmed for the anime. The announcer's recap and Rebecca's reply are not held, so they are left out. Chapter: 734, where the outcome is shown.",
     },
     690: {
       source: 'https://onepiece.fandom.com/wiki/Episode_690',
@@ -2968,7 +2968,7 @@ export const CHRONICLE_SOURCES = {
     },
     689: {
       source: 'https://onepiece.fandom.com/wiki/Episode_689',
-      note: 'Episode_688 and Chapter_751: Abdullah and Jeet fall off Ucy at the passage Kelly shows. Episode_689 and Chapter_752: they slash and pierce the Doflamingo clone from behind, get Luffy, Law and the bull out, Jeet says Kelly betrayed them and the clone slashed him down, and Abdullah reports the colosseum army at the second level. Chapter: 752.',
+      note: 'Episode_688 and Chapter_751: Abdullah and Jeet fall off Ucy at the passage Kelly shows. Episode_689 and Chapter_752: the clone shoots the bull down, they slash and pierce the clone from behind, get Luffy, Law and the bull out, Jeet says Kelly betrayed them and the clone slashed him down, and Abdullah reports the colosseum army at the second level. Chapter: 752.',
     },
     744: {
       source: 'https://onepiece.fandom.com/wiki/Episode_744',
@@ -2990,13 +2990,13 @@ export const CHRONICLE_SOURCES = {
     },
     689: {
       source: 'https://onepiece.fandom.com/wiki/Episode_689',
-      note: 'Episode_688 and Chapter_751: Abdullah and Jeet fall off Ucy at the passage. Episode_689 and Chapter_752: the two strike the Doflamingo clone from behind, pull Luffy, Law and the bull out, and Jeet says Kelly betrayed them and the clone slashed him down. Chapter: 752.',
+      note: 'Episode_688 and Chapter_751: Abdullah and Jeet fall off Ucy at the passage. Episode_689 and Chapter_752: the clone shoots the bull down, the two strike the clone from behind, pull Luffy, Law and the bull out, and Jeet says Kelly betrayed them and the clone slashed him down. Chapter: 752.',
     },
   },
   'boo': {
     633: {
       source: 'https://onepiece.fandom.com/wiki/Episode_633',
-      note: "Boo page and Sai page (Qref chap=704 ep=633): after Luffy knocks Spartan out, Sai and Boo say the big man started it, Sai rages at being thanked, Boo holds him back and apologises; Chinjao sits by. Chinjao_Family page (Qref chap=704 ep=633): a gang from the Kano Country. Episode_633 and Chapter_704: the family defends Luffy. The line that says the name on screen is unconfirmed. The record's chapter 708 holds the story, so no pin.",
+      note: "Boo page and Sai page (Qref chap=704 ep=633): after Luffy knocks Spartan out, Sai and Boo say the big man started it, Sai rages at being thanked, Boo holds him back and apologises; Chapter_704: the three of the Chinjao Family step in together. Chinjao_Family page (Qref chap=704 ep=633): a gang from the Kano Country. Episode_633 and Chapter_704: the family defends Luffy. The line that says the name on screen is unconfirmed. The record's chapter 708 holds the story, so no pin.",
     },
     645: {
       source: 'https://onepiece.fandom.com/wiki/Episode_645',
@@ -3011,7 +3011,7 @@ export const CHRONICLE_SOURCES = {
   'tank-lepanto': {
     636: {
       source: 'https://onepiece.fandom.com/wiki/Episode_636',
-      note: 'Threshold entry (naming). Chapters 706–707 and episode 636: the names to watch in block B, Tank with Dagama’s alliance around Elizabello, Bellamy’s mockery, Tank’s answer about money and the clash. The wiki pages do not confirm the line in which Tank is named. https://onepiece.fandom.com/wiki/Chapter_707 https://onepiece.fandom.com/wiki/Tank_Lepanto',
+      note: 'Threshold entry (naming). Chapters 706–707 and episode 636: the names to watch in block B, Tank with Dagama’s alliance around Elizabello, Bellamy’s mockery, Tank’s answer about money and the clash. The wiki pages do not confirm the line in which Tank is named. Chapter: 708, where Elizabello II’s record opens. https://onepiece.fandom.com/wiki/Chapter_707 https://onepiece.fandom.com/wiki/Tank_Lepanto',
     },
     637: {
       source: 'https://onepiece.fandom.com/wiki/Episode_637',
@@ -3050,13 +3050,13 @@ export const CHRONICLE_SOURCES = {
     },
     693: {
       source: 'https://onepiece.fandom.com/wiki/Episode_693',
-      note: 'Chapter 755 and episode 693: the door opened, Franky recognised, the boss of the factory, the hammer blow, the threat, the kiss, her demand and Senor Pink’s answer. https://onepiece.fandom.com/wiki/Chapter_755 https://onepiece.fandom.com/wiki/Kyuin',
+      note: 'Chapter 755 and episode 693: the door opened, Franky recognised, the hammer blow, the boss of the factory, the threat, the kiss, her demand and Senor Pink’s answer. https://onepiece.fandom.com/wiki/Chapter_755 https://onepiece.fandom.com/wiki/Kyuin',
     },
   },
   'scarlett': {
     651: {
       source: 'https://onepiece.fandom.com/wiki/Episode_651',
-      note: 'Threshold entry (naming), moved from the issue candidate 675. Episode_651 and Chapter_721 Long Summaries: the flowers and the meal, the palace on fire, the flight, her leaving to find food, the toy soldier bringing back her body and the food, the mother an important person and Doflamingo after the girl. Scarlett page: the toy soldier helps them escape (chap=721 ep=651); two days on the run. The line that says her name is unconfirmed; the gate stays. Chapter threshold 742, rounded up: the Chapter 721 summaries name her only in the editors’ words. Chapter 742 names her as the princess (Scarlett page chap=742 ep=675).',
+      note: 'Threshold entry (naming), moved from the issue candidate 675. Episode_651 and Chapter_721 Long Summaries: the flowers and the meal, the palace on fire, the flight, her leaving to find food, the toy soldier bringing back her body and the food, the mother an important person and Doflamingo after the girl. Scarlett page: the toy soldier helps them escape (chap=721 ep=651); two days on the run (no citation of its own). Only Episode_651 says two days without food (Chapter_721: she leaves for food and comes back days later), so the story says days. The line that says her name is unconfirmed; the gate stays. Chapter threshold 742, rounded up: the Chapter 721 summaries name her only in the editors’ words. Chapter 742 names her as the princess (Scarlett page chap=742 ep=675).',
     },
     675: {
       source: 'https://onepiece.fandom.com/wiki/Episode_675',

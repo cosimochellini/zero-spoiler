@@ -426,6 +426,48 @@ const FACTS = [
     episode: 634,
     chapter: 706,
   },
+  {
+    owner: 'bobby-funk',
+    field: 'chronicle',
+    shows: 'Wearing his brother',
+    episode: 646,
+    chapter: 716,
+  },
+  {
+    owner: 'suleiman',
+    field: 'epithet',
+    shows: 'the Beheader',
+    episode: 633,
+    chapter: 704,
+  },
+  {
+    owner: 'abdullah',
+    field: 'relationships',
+    shows: 'Abdullah joins Ideo’s fighting crew after the battle.',
+    episode: 744,
+    chapter: 799,
+  },
+  {
+    owner: 'abdullah',
+    field: 'relationships',
+    shows: 'Abdullah and Blue Gilly join the same fighting crew.',
+    episode: 744,
+    chapter: 799,
+  },
+  {
+    owner: 'jeet',
+    field: 'relationships',
+    shows: 'Jeet joins Ideo’s fighting crew after the battle.',
+    episode: 744,
+    chapter: 799,
+  },
+  {
+    owner: 'jeet',
+    field: 'relationships',
+    shows: 'Jeet and Blue Gilly join the same fighting crew.',
+    episode: 744,
+    chapter: 799,
+  },
 ] as const
 
 describe('the Punk Hazard and Dressrosa facts', () => {

@@ -1975,8 +1975,8 @@ const retained = {
     character: 'brownbeard',
     type: { en: 'Target', it: 'Bersaglio' },
     summary: {
-      en: 'Rock and Scotch attack Brownbeard despite his belief that they have come to rescue him.',
-      it: 'Rock e Scotch attaccano Barbabruna nonostante creda che siano venuti a salvarlo.',
+      en: 'Scotch shoots Brownbeard on Caesar’s orders, though Brownbeard insists there must be a mistake.',
+      it: 'Scotch spara a Barbabruna per ordine di Caesar, anche se Barbabruna insiste che dev’esserci un errore.',
     },
   },
   broLuffy: {
@@ -2253,8 +2253,8 @@ const retained = {
     character: 'viola',
     type: { en: 'Ally she trusts', it: 'Alleata di cui si fida' },
     summary: {
-      en: 'Wicca defends Viola’s loyalty, and Viola thanks her for believing in her father.',
-      it: 'Wicca difende la fedeltà di Viola e Viola la ringrazia per aver creduto in suo padre.',
+      en: 'Viola has watched over Wicca with her power, and thanks her for believing in her father.',
+      it: 'Viola ha osservato Wicca con il suo potere, e la ringrazia per aver creduto in suo padre.',
     },
   },
   ucyLuffy: {
@@ -3883,8 +3883,8 @@ export const dressrosaRelationships = {
       value: [retained.abdJeet, retained.abdLuffy],
     },
     {
-      episode: 745,
-      chapter: 800,
+      episode: 744,
+      chapter: 799,
       value: [
         retained.abdJeet,
         retained.abdIdeo,
@@ -3901,8 +3901,8 @@ export const dressrosaRelationships = {
       value: [retained.jeetAbd, retained.jeetLuffy],
     },
     {
-      episode: 745,
-      chapter: 800,
+      episode: 744,
+      chapter: 799,
       value: [
         retained.jeetAbd,
         retained.jeetIdeo,

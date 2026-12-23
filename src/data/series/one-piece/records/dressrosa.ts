@@ -802,8 +802,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 705,
       name: { it: 'Gambia', en: 'Gambia' },
       summary: {
-        it: 'Un pirata con qualche dente in meno e una croce tatuata sul petto, che nel colosseo sorprende uno sconosciuto a sussurrare i nomi di combattenti famosi in un lumacofono, e fa una domanda di troppo.',
-        en: 'A gap-toothed pirate with a cross tattooed on his chest, who catches a stranger in the colosseum whispering the names of famous fighters into a transponder snail, and asks one question too many.',
+        it: 'Un pirata con qualche dente in meno e una croce tatuata sul petto, che nel colosseo sorprende uno sconosciuto a riferire i nomi degli altri combattenti in un lumacofono, e fa una domanda di troppo.',
+        en: 'A gap-toothed pirate with a cross tattooed on his chest, who catches a stranger in the colosseum reporting the names of other fighters over a transponder snail, and asks one question too many.',
       },
       visual: { art: 'gambia', tint: 'sand' },
     },
@@ -2820,8 +2820,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Assassins in Caesar Clown’s pay',
       },
       log: {
-        it: 'Nessuno li ha mai visti in faccia: di loro si sa soltanto che hanno impronte enormi, che sono giganti pelosi simili a bestie e che uccidono chiunque per il giusto prezzo. Il padrone del laboratorio li manda a caccia dei pirati sulle montagne innevate, e loro annunciano via radio di averne già uccisi tre. Poi puntano i fucili sul capo delle guardie che aspettava di essere liberato da loro, perché anche il suo nome è sulla loro lista.',
-        en: 'Nobody has ever seen their faces: all anyone knows is that their footprints are huge, that they are furry, beast-like giants, and that they will kill anyone for the right price. The master of the laboratory sends them after the pirates on the snowy mountains, and they radio in that they have already killed three of them. Then they turn their rifles on the guard captain who was waiting for them to set him free, because his name is on their list too.',
+        it: 'Nessuno li ha mai visti in faccia: di loro si sa soltanto che hanno impronte enormi, che sono giganti pelosi simili a bestie e che uccidono chiunque per il giusto prezzo. Il padrone del laboratorio li manda a caccia dei pirati sulle montagne innevate, e loro annunciano via radio di averne già uccisi tre. Poi puntano i fucili sul capo delle guardie, che sperava che qualcuno venisse a liberarlo, perché anche il suo nome è sulla loro lista.',
+        en: 'Nobody has ever seen their faces: all anyone knows is that their footprints are huge, that they are furry, beast-like giants, and that they will kill anyone for the right price. The master of the laboratory sends them after the pirates on the snowy mountains, and they radio in that they have already killed three of them. Then they turn their rifles on the guard captain, who had hoped somebody was coming to free him, because his name is on their list too.',
       },
       status: [{ episode: 592, value: 'alive' }],
       affiliation: [
@@ -3059,6 +3059,7 @@ export const dressrosa: OnePieceSaga = {
       epithet: [
         {
           episode: 633,
+          chapter: 704,
           value: { it: 'Il tagliatore di teste', en: 'the Beheader' },
         },
       ],
@@ -3123,8 +3124,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Chinjao Family gladiator',
       },
       log: {
-        it: 'Arriva al colosseo con il resto della famiglia Chinjao, una banda del Paese di Kano. Quando uno sconosciuto con la barba finta stende uno dei beniamini del colosseo e un addetto fa per cacciarlo, Boo e suo fratello dicono che ha cominciato quello grosso. Il fratello si scaglia contro lo sconosciuto solo perché li ha ringraziati, ed è Boo a trattenerlo e a scusarsi: suo fratello, dice, si scalda facilmente.',
-        en: 'He arrives at the colosseum with the rest of the Chinjao Family, a gang from Kano Country. When a stranger in a fake beard knocks down one of the house favourites and a staff member moves to throw him out, Boo and his brother say the big man started it. His brother flies at the stranger for thanking them, and Boo is the one who holds him back and apologises: his brother, he says, is easily excited.',
+        it: 'Arriva al colosseo con il resto della famiglia Chinjao, una banda del Paese di Kano. Quando uno sconosciuto con la barba finta stende un enorme gladiatore e un addetto fa per cacciarlo, Boo e suo fratello dicono che ha cominciato quello grosso. Il fratello si scaglia contro lo sconosciuto solo perché li ha ringraziati, ed è Boo a trattenerlo e a scusarsi: suo fratello, dice, si scalda facilmente.',
+        en: 'He arrives at the colosseum with the rest of the Chinjao Family, a gang from Kano Country. When a stranger in a fake beard knocks down a huge gladiator and a staff member moves to throw him out, Boo and his brother say the big man started it. His brother flies at the stranger for thanking them, and Boo is the one who holds him back and apologises: his brother, he says, is easily excited.',
       },
       status: [
         { episode: 633, value: 'alive' },
@@ -3266,8 +3267,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles['jean-ango'],
       role: { it: 'Cacciatore di taglie', en: 'Bounty hunter' },
       log: {
-        it: 'I grandi pirati del Nuovo Mondo ce l’hanno tutti con lui, dice il cronista, e lui si definisce un cecchino i cui proiettili sono le armi che trova in giro. Quando un gladiatore lo insegue per avergli mandato in prigione il compagno, gli rivolge contro quelle armi e lo deride: un vero amico avrebbe assaltato la prigione, come ha fatto un idiota due anni fa. Poi strappa l’elmo a un combattente travestito e ripete una voce: Cappello di Paglia Rufy sarebbe nel torneo in incognito.',
-        en: 'The big pirates of the New World all bear him a grudge, the announcer says, and he calls himself a sniper whose bullets are whatever weapons he finds lying about. When a gladiator comes after him for sending his partner to prison, he turns those weapons on him and sneers that a real friend would have raided the prison, as some idiot did two years ago. Then he snatches a disguised fighter’s helmet and repeats a rumour: Straw Hat Luffy is secretly in the tournament.',
+        it: 'Molti pirati del Nuovo Mondo ce l’hanno con lui, dice il cronista, e lui si definisce un cecchino i cui proiettili sono le armi che trova in giro. Quando un gladiatore lo insegue per avergli mandato in prigione il compagno, gli rivolge contro quelle armi e lo deride: un vero amico avrebbe assaltato la prigione, come ha fatto un idiota due anni fa. Poi si ritrova in mano l’elmo di un combattente travestito e ripete una voce: Cappello di Paglia Rufy sarebbe nel torneo in incognito.',
+        en: 'Many pirates of the New World bear him a grudge, the announcer says, and he calls himself a sniper whose bullets are whatever weapons he finds lying about. When a gladiator comes after him for sending his partner to prison, he turns those weapons on him and sneers that a real friend would have raided the prison, as some idiot did two years ago. Then he gets hold of a disguised fighter’s helmet and repeats a rumour: Straw Hat Luffy is secretly in the tournament.',
       },
       status: [{ episode: 645, value: 'alive' }],
       affiliation: [
@@ -3310,8 +3311,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.scarlett,
       role: { it: 'Madre di Rebecca', en: 'Rebecca’s mother' },
       log: {
-        it: 'Vendeva fiori in città insieme alla sua bambina, e poi mangiavano insieme. La notte in cui il palazzo andò a fuoco fuggì con lei, e dopo due giorni senza cibo uscì da sola a cercare qualcosa e non tornò più viva. Un soldatino giocattolo la riportò alla figlia, e spiegò alla bambina che la madre era una persona importante: per questo il nuovo re cerca anche lei.',
-        en: 'She sold flowers in town with her little girl, and afterwards they ate together. The night the palace caught fire she fled with her, and after two days without food she went out alone to find something and did not come back alive. A toy soldier carried her back to her daughter and told the girl that her mother was somebody important, which is why the new king is after her too.',
+        it: 'Vendeva fiori in città insieme alla sua bambina, e poi mangiavano insieme. La notte in cui il palazzo andò a fuoco fuggì con lei, e dopo giorni senza cibo uscì da sola a cercare da mangiare e non tornò più viva. Un soldatino giocattolo la riportò alla figlia, e spiegò alla bambina che la madre era una persona importante: per questo il nuovo re cerca anche lei.',
+        en: 'She sold flowers in town with her little girl, and afterwards they ate together. The night the palace caught fire she fled with her, and after days without food she went out alone to find food and did not come back alive. A toy soldier carried her back to her daughter and told the girl that her mother was somebody important, which is why the new king is after her too.',
       },
       status: [{ episode: 651, value: 'deceased' }],
       affiliation: [
@@ -3369,8 +3370,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles['donquixote-homing'],
       role: { it: 'Ex Nobile Mondiale', en: 'Former World Noble' },
       log: {
-        it: 'È il padre di Do Flamingo, un Drago Celeste che non si è mai creduto più di un essere umano, e un giorno rinuncia al proprio rango e lascia Mary Geoise con la moglie e i due figli. Nel paese dove si stabiliscono la gente scopre che cosa erano, dà fuoco alla loro casa e li bracca per le strade, e Mary Geoise rifiuta di riprenderli. La moglie muore di malattia; anni dopo Do Flamingo racconta a Rufy e a Law di aver ucciso lui stesso suo padre.',
-        en: 'He is Doflamingo’s father, a Celestial Dragon who never believed himself more than a human being, and one day he gives up his rank and leaves Mary Geoise with his wife and two sons. In the country where they settle, people find out what the family was, burn their house and hunt them through the streets, and Mary Geoise refuses to take them back. His wife dies of illness; years later Doflamingo tells Luffy and Law that he killed his father himself.',
+        it: 'È il padre di Do Flamingo, un Drago Celeste che non si è mai creduto più di un essere umano, e un giorno rinuncia al proprio rango e lascia Mary Geoise con la moglie e i due figli. Nel paese dove si stabiliscono la gente scopre che cosa erano, dà fuoco alla loro casa e dà loro la caccia, e Mary Geoise rifiuta di riprenderli. La moglie muore di malattia; anni dopo Do Flamingo racconta a Rufy e a Law di aver ucciso lui stesso suo padre.',
+        en: 'He is Doflamingo’s father, a Celestial Dragon who never believed himself more than a human being, and one day he gives up his rank and leaves Mary Geoise with his wife and two sons. In the country where they settle, people find out what the family was, burn their house and hunt them, and Mary Geoise refuses to take them back. His wife dies of illness; years later Doflamingo tells Luffy and Law that he killed his father himself.',
       },
       status: [{ episode: 702, chapter: 763, value: 'deceased' }],
       affiliation: [
