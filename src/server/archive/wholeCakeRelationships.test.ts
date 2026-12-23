@@ -176,10 +176,12 @@ describe.each(LOCALES)('Whole Cake Island verified events in %s', (locale) => {
     }
   })
 
-  it('never turns an anime-only scene into manga content', () => {
+  // Chapter 882 has Niji pose as Nusstorte too, so manga readers get the card.
+  it('tells Niji’s impersonation of Nusstorte to both sources', () => {
     expect(projected('charlotte-nusstorte', ep(854), locale)).toStrictEqual([])
     expect(pair('charlotte-nusstorte', 'vinsmoke-niji', ep(855))).toBeDefined()
-    expect(projected('charlotte-nusstorte', ch(1150), locale)).toStrictEqual([])
+    expect(projected('charlotte-nusstorte', ch(881), locale)).toStrictEqual([])
+    expect(pair('charlotte-nusstorte', 'vinsmoke-niji', ch(882))).toBeDefined()
   })
 
   it('updates Im’s selection at the archived Elbaph possession and transformation', () => {

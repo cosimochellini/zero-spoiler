@@ -1244,7 +1244,7 @@ const links = {
     type: { en: 'Former companion', it: 'Antico compagno' },
     summary: {
       en: 'Zunesha was Joy Boy’s companion and recognises his return in the drums of liberation.',
-      it: 'Zunesha era un compagno di Joy Boy e riconosce il suo ritorno nei tamburi della liberazione.',
+      it: 'Zunisha era un compagno di Joy Boy e riconosce il suo ritorno nei tamburi della liberazione.',
     },
   },
   'lilithKuma': {
