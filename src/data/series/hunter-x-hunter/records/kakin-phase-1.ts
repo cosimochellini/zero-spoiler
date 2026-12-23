@@ -965,6 +965,9 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'izunavi': {
+      // He sees the small Nen beasts on their shoulders, chapter 372 (#2154).
+      // His lessons to Kurapika, chapter 83, come before his record opens.
+      nen: [{ ...at(372), value: 'unknown' }],
       role: {
         it: 'Maestro di Nen e guardia del corpo',
         en: 'Nen teacher and bodyguard',

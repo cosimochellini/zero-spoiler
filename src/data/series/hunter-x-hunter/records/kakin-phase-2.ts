@@ -895,7 +895,12 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    'shedule': classmate(NINTH_GUARDS, 'yuhirai'),
+    // In class Kurapika and Furykov see that both already use Nen, without
+    // knowing it, chapter 372 (#2154).
+    'shedule': {
+      ...classmate(NINTH_GUARDS, 'yuhirai'),
+      nen: [{ ...at(372), value: 'unknown' }],
+    },
     'tenftory': {
       // His training done, he can see the prince's Nen beast, chapter 389
       // (#2154).
@@ -942,7 +947,10 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    'yuhirai': classmate(NINTH_GUARDS, 'shedule'),
+    'yuhirai': {
+      ...classmate(NINTH_GUARDS, 'shedule'),
+      nen: [{ ...at(372), value: 'unknown' }],
+    },
     'yuri': {
       nen: [{ ...at(388), value: 'unknown' }],
       ability: [{ ...at(388), value: ['erigeron'] }],

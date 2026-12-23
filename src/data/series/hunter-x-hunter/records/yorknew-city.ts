@@ -799,7 +799,7 @@ export const yorknewCity: HunterSaga = {
     },
     'squala': {
       // He says he is a Manipulator who has already given his orders, chapter
-      // 68. Episode 40 gives no type (#2154).
+      // 68. The synopsis of episode 40 gives no type (#2154).
       nen: [
         { episode: 40, chapter: 68, value: 'unknown', source: 'episode' },
         { episode: 40, chapter: 68, value: 'manipulator', source: 'chapter' },
@@ -1016,7 +1016,8 @@ export const yorknewCity: HunterSaga = {
       ],
       // He readies his Nen against the Shadow Beasts, chapter 77. No synopsis
       // of episode 45 says so: the anime's row waits for his face-off with
-      // Nobunaga over Gon, episode 50 (#2154).
+      // Nobunaga over Gon, episode 50, where chapter 92 gives him an aura and
+      // the synopsis does not mention it (#2154).
       nen: [
         { episode: 45, chapter: 77, value: 'unknown', source: 'chapter' },
         { episode: 50, chapter: 92, value: 'unknown', source: 'episode' },
@@ -1113,8 +1114,8 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 45, chapter: 77, value: TROUPE }],
     },
     'phinks': {
-      // He tails Gon and Killua under Zetsu, unseen, chapter 90 and episode
-      // 49 (#2154).
+      // He tails Gon and Killua unseen, chapter 90 and episode 49; chapter 90
+      // calls it Zetsu (#2154).
       nen: [{ episode: 49, chapter: 90, value: 'unknown' }],
       // Ripper Cyclotron kills an Ant in chapter 226, episode 96 (#2146).
       ability: [{ episode: 96, chapter: 226, value: ['ripper-cyclotron'] }],
@@ -1243,8 +1244,8 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 45, chapter: 77, value: SHADOW_BEASTS }],
     },
     'worm': {
-      // Shalnark, watching the fight, praises the Shadow Beasts' Nen,
-      // chapter 76; episode 44 shows the same fight (#2154).
+      // He drags Uvogin's arm under the ground, chapter 76 and episode 44
+      // (#2154). Whether the burrowing is an ability of its own is not told.
       nen: [{ episode: 44, chapter: 76, value: 'unknown' }],
       relationships: yorknewCityRelationships.worm,
       chronicle: yorknewCityChronicles.worm,
@@ -1267,7 +1268,7 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 43, chapter: 75, value: SHADOW_BEASTS }],
     },
     'rabid-dog': {
-      // Shalnark, watching the fight, praises the Shadow Beasts' Nen,
+      // Shalnark praises the Nen that let his teeth pierce Uvogin's skin,
       // chapter 76; episode 44 shows the same fight (#2154).
       nen: [{ episode: 44, chapter: 76, value: 'unknown' }],
       relationships: yorknewCityRelationships['rabid-dog'],
@@ -1286,7 +1287,7 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 43, chapter: 75, value: SHADOW_BEASTS }],
     },
     'porcupine': {
-      // Shalnark, watching the fight, praises the Shadow Beasts' Nen,
+      // Shalnark praises the Nen that let his hairs pierce Uvogin's skin,
       // chapter 76; episode 44 shows the same fight (#2154).
       nen: [{ episode: 44, chapter: 76, value: 'unknown' }],
       relationships: yorknewCityRelationships.porcupine,
@@ -1307,8 +1308,8 @@ export const yorknewCity: HunterSaga = {
       affiliation: [{ episode: 44, chapter: 76, value: SHADOW_BEASTS }],
     },
     'leech': {
-      // Shalnark, watching the fight, praises the Shadow Beasts' Nen,
-      // chapter 76; episode 44 shows the same fight (#2154).
+      // He fills Uvogin's wound with his leeches, chapter 76 and episode 44
+      // (#2154).
       nen: [{ episode: 44, chapter: 76, value: 'unknown' }],
       relationships: yorknewCityRelationships.leech,
       chronicle: yorknewCityChronicles.leech,
