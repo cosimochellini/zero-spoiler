@@ -982,6 +982,12 @@ export const eastBlue: OnePieceSaga = {
       },
       status: [
         { episode: 1, chapter: 1, value: 'alive' },
+        // Episode 5 adapts chapter 9: Nami hands him over tied up and Buggy
+        // puts him in a cage (#2168).
+        { episode: 5, chapter: 9, value: 'captured' },
+        // Episode 6 adapts chapter 12: Zoro carries him off still locked in,
+        // and Mohji's lion breaks the cage.
+        { episode: 6, chapter: 12, value: 'alive' },
         // Episode 106 adapts chapter 169: the casino’s VIP room is a trap,
         // and he falls into Crocodile’s seastone cage with the crew and
         // Smoker (p. 7) (#2160).

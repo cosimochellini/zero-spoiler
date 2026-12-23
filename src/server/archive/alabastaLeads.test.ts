@@ -15,6 +15,7 @@ const STORIES = [
   { owner: 'mr-3', en: 'A work of art in wax', episode: 73, chapter: 120 },
   { owner: 'mr-3', en: 'Lit by his own hair', episode: 76, chapter: 126 },
   { owner: 'mr-3', en: 'No second chance', episode: 104, chapter: 166 },
+  { owner: 'mr-3', en: 'A way out made of wax', episode: 109, chapter: 176 },
   {
     owner: 'mr-3',
     en: 'A cell in the Wild Beast Hell',
@@ -117,7 +118,7 @@ const STORIES = [
   },
   {
     owner: 'nefertari-cobra',
-    en: 'The name in the letter',
+    en: 'Cobra’s last message',
     episode: 1119,
     chapter: 1085,
   },

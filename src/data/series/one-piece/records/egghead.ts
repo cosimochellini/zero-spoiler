@@ -373,8 +373,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1086,
       name: { it: 'Figarland Garling', en: 'Figarland Garling' },
       summary: {
-        it: 'Il comandante supremo dei Cavalieri di Dio, capelli tirati in punte rigide e occhiali rotondi rossi, che a Mary Geoise giudica un Drago Celeste e lo manda a morte.',
-        en: 'The Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses, who judges a Celestial Dragon at Mary Geoise and sends him to his death.',
+        it: 'Il comandante supremo dei Cavalieri di Dio, capelli tirati in punte rigide e occhiali rotondi rossi, che a Mary Geoise giustizia un Drago Celeste.',
+        en: 'The Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses, who executes a Celestial Dragon at Mary Geoise.',
       },
       visual: { art: 'figarland-garling', tint: 'red' },
     },
@@ -462,8 +462,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1095,
       name: { it: 'Klap', en: 'Clapp' },
       summary: {
-        it: 'Il padre di Kuma, un bucaniere ridotto in schiavitù con la moglie e il figlio, che racconta al bambino di Nika, il Dio del Sole, e balla per farlo ridere.',
-        en: 'Kuma’s father, a Buccaneer taken into slavery with his wife and son, who tells the boy about Nika, the Sun God, and dances to make him laugh.',
+        it: 'Il padre di Kuma, un Bucaniere ridotto in schiavitù con la moglie e il figlio, che dice al bambino che Nika verrà a liberarlo e balla per tirarlo su.',
+        en: 'Kuma’s father, a Buccaneer taken into slavery with his wife and son, who tells the boy that Nika will come to set him free, and dances to cheer him up.',
       },
       visual: { art: 'clapp', tint: 'ocher' },
     },
@@ -474,8 +474,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1097,
       name: { it: 'Bekori', en: 'Bekori' },
       summary: {
-        it: 'Il nuovo re del Regno di Sorbet, un uomo corpulento con la corona in testa, che si inchina ai Draghi Celesti e lascia morire di fame i poveri nelle sue prigioni.',
-        en: 'The new king of the Sorbet Kingdom, a stout man in a crown who bows low to the Celestial Dragons and lets the poor starve in his prisons.',
+        it: 'Il nuovo re del Regno di Sorbet, un uomo corpulento con la corona in testa: un tiranno che imprigiona chi non può pagare il tributo celeste.',
+        en: 'The new king of the Sorbet Kingdom, a stout man in a crown and a tyrant who imprisons those who cannot pay the Heavenly Tribute.',
       },
       visual: { art: 'bekori', tint: 'wine' },
     },
@@ -486,8 +486,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1099,
       name: { it: 'Conney', en: 'Conney' },
       summary: {
-        it: 'L’ex regina madre del Regno di Sorbet, una vecchina minuta e piena di rughe, così simile a una Bonney invecchiata che nella chiesa di Kuma la scambiano per lei.',
-        en: 'The former queen dowager of the Sorbet Kingdom, a tiny, wrinkled old woman so like an aged Bonney that Kuma’s household takes her for the girl.',
+        it: 'L’ex regina madre del Regno di Sorbet, una vecchina minuta e piena di rughe che si prende cura di Bonney quando Kuma va a combattere.',
+        en: 'The former queen dowager of the Sorbet Kingdom, a tiny, wrinkled old woman who takes care of Bonney when Kuma goes to fight.',
       },
       visual: { art: 'conney', tint: 'yellow' },
     },
@@ -498,8 +498,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1099,
       name: { it: 'Bulldog', en: 'Bulldog' },
       summary: {
-        it: 'Un vecchio con un colbacco a paraorecchie, re di Sorbet due regni fa, che ora governa il paese dal palazzo mentre Kuma è re soltanto di nome.',
-        en: 'An old man in a fur hat with ear flaps, king of Sorbet two reigns ago, who now runs the country from the palace while Kuma is king in name only.',
+        it: 'Un vecchio con un colbacco a paraorecchie, re di Sorbet prima di Bekori, che ora aiuta re Kuma a governare il paese.',
+        en: 'An old man in a fur hat with ear flaps, who reigned in Sorbet before Bekori and now helps King Kuma run the country.',
       },
       visual: { art: 'bulldog', tint: 'azure' },
     },
@@ -510,8 +510,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1100,
       name: { it: 'Alpha', en: 'Alpha' },
       summary: {
-        it: 'Un’infermiera con gli occhiali che arriva alla chiesa di Sorbet per assistere Bonney fino alla guarigione, e che pensa a quanto sia facile spezzare il collo a un bambino.',
-        en: 'A nurse in glasses who comes to the church in Sorbet to look after Bonney until she is cured, and who thinks of how easily a child’s neck snaps.',
+        it: 'Un’infermiera con gli occhiali che arriva alla chiesa di Sorbet per sorvegliare Bonney dopo la cura.',
+        en: 'A nurse in glasses who comes to the church in Sorbet to watch over Bonney after her treatment.',
       },
       visual: { art: 'alpha', tint: 'teal' },
     },
@@ -548,8 +548,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1108,
       name: { it: 'Guillotine', en: 'Guillotine' },
       summary: {
-        it: 'Un viceammiraglio della Marina alto, con una lunga barba arancione arricciata e una lama a mezzaluna sulla testa, che chiama Vegapunk traditore e non vuole fermare il Buster Call.',
-        en: 'A tall Marine vice admiral with a long curled orange beard and a crescent blade worn on his head, who calls Vegapunk a traitor and will not stop the Buster Call.',
+        it: 'Un viceammiraglio della Marina alto, con una lunga barba arancione arricciata e una lama a mezzaluna sulla testa, che non vuole fermare il Buster Call perché a comandare i Pacifista è una pirata.',
+        en: 'A tall Marine vice admiral with a long curled orange beard and a crescent blade worn on his head, who will not stop the Buster Call because a pirate commands the Pacifistas.',
       },
       visual: { art: 'guillotine', tint: 'green' },
     },
@@ -849,8 +849,8 @@ export const egghead: OnePieceSaga = {
         // many Vegapunks are still alive and is told two, Lilith and Atlas
         // (p. 5).
         { episode: 1151, chapter: 1118, value: 'presumed-dead' },
-        // Episode 1155 adapts chapter 1125: "It's Edison!! He was supposed
-        // to be dead" (p. 7), and he rebuilds a body for the three others.
+        // Episode 1155 adapts chapter 1125: York finds that Edison survived,
+        // and he rebuilds a body for the three others.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
       affiliation: [
@@ -1054,7 +1054,7 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // Filed at 1129, the caption "EMPORIO IVANKOV AND GINNY, SLAVES". She
+    // Filed at 1129, where she is first named, a slave like Ivankov. She
     // lives in Sorbet from 1130 but is not from there: Porco Kingdom comes
     // from her Vivre Card alone, so there is no origin line. The anime
     // caption at 1131 makes her a captain, not a commander.
@@ -1237,17 +1237,16 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // SWORD is dated at 1114, the caption "HIBARI, NAVY HQ COMMANDER
-    // (SWORD)": her 1090 caption gives the rank only, and the show first
-    // says the word SWORD at 1113. North Blue comes from her Vivre Card
-    // alone, so there is no origin line.
+    // The wiki cites SWORD from 1090/1061, but Episode_1090's summary does not
+    // say it, so the step waits for 1114/1080. North
+    // Blue comes from her Vivre Card alone, so there is no origin line.
     'hibari': {
       relationships: eggheadRelationships.hibari,
       chronicle: eggheadChronicles.hibari,
       role: { it: 'Capitano di fregata della Marina', en: 'Marine commander' },
       log: {
-        it: 'Ha il grado di capitano di fregata al Quartier Generale della Marina e si trova alla base G-14 con Hermeppo: da quando Kobi è stato portato via, nessuno dei due si dà pace. Porta le cuffie sulle orecchie e uno zaino con un orsetto appeso, e parla con un forte accento di provincia. Insieme a Hermeppo supplica il contrammiraglio che chiamano “Principe” di andare con loro sull’isola dei pirati, perché Kobi è sempre stato buono con lei.',
-        en: 'She holds the rank of commander at Marine Headquarters and is at the G-14 naval branch with Helmeppo, and since Koby was taken neither of them has let the matter rest. She wears headphones over her ears and a backpack with a teddy bear hanging from it, and speaks with a strong regional accent. Together with Helmeppo she begs the rear admiral they call the Prince to come to the Pirate Island with them, because Koby has always been good to her.',
+        it: 'Ha il grado di capitano di fregata al Quartier Generale della Marina e si trova alla base G-14 con Hermeppo. Porta le cuffie sulle orecchie e uno zaino con un orsetto appeso, e parla con un forte accento di provincia. Insieme a Hermeppo supplica il contrammiraglio che chiamano “Principe” di aiutarli a salvare Kobi, prigioniero sull’isola dei pirati.',
+        en: 'She holds the rank of commander at Marine Headquarters and is at the G-14 naval branch with Helmeppo. She wears headphones over her ears and a backpack with a teddy bear hanging from it, and speaks with a strong regional accent. Together with Helmeppo she begs the rear admiral they call the Prince to help them rescue Koby, who is held on the Pirate Island.',
       },
       status: [{ episode: 1090, value: 'alive' }],
       affiliation: [
@@ -1270,18 +1269,17 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // No `devilFruit` line: the Glorp-Glorp Fruit is named on screen at
-    // 1114 (caption "GLORP-GLORP FRUIT, CLAY-MAN"), but the wiki gives its
-    // type as unknown, so no fruit record can be filed for it yet. SWORD is
-    // dated at 1114, his caption "PRINCE GRUS, NAVY HQ REAR ADMIRAL (SWORD)";
-    // West Blue comes from his Vivre Card alone, so there is no origin line.
+    // No `devilFruit` line: the Glorp-Glorp Fruit is named at 1114, but the
+    // wiki gives its type as unknown, so no fruit record can be filed for it
+    // yet. SWORD is dated at 1114; West Blue comes from his Vivre Card alone, so
+    // there is no origin line.
     'prince-grus': {
       relationships: eggheadRelationships['prince-grus'],
       chronicle: eggheadChronicles['prince-grus'],
       role: { it: 'Contrammiraglio della Marina', en: 'Marine rear admiral' },
       log: {
-        it: 'Contrammiraglio al Quartier Generale della Marina, i più giovani lo chiamano “Principe”. Porta una pelliccia sopra la camicia aperta e un berretto della Marina con una visiera che sporge molto oltre il viso. Quando Hermeppo e Hibari lo supplicano di attaccare l’isola dei pirati dove è prigioniero Kobi, rifiuta: l’isola è la tana di Barbanera, la chiamano “Alveare”, e senza Drake, che non si riesce a contattare, nessuno può muoversi. Dice loro di calmarsi.',
-        en: 'A rear admiral at Marine Headquarters whom his juniors call the Prince. He wears a fur coat over an open shirt and a Marine cap whose bill sticks far out in front of his face. When Helmeppo and Hibari beg him to attack the Pirate Island where Koby is held, he refuses: the island is Blackbeard’s home, known as the Beehive, and without Drake, who cannot be reached, nobody is in a position to act. He tells them to calm down.',
+        it: 'È un contrammiraglio del Quartier Generale della Marina che i più giovani chiamano “Principe”. Porta una pelliccia sopra la camicia aperta e un berretto della Marina con una visiera che sporge molto oltre il viso. Quando Hermeppo e Hibari gli chiedono di aiutarli a salvare Kobi, prigioniero sull’isola dei pirati, rifiuta: l’isola è il territorio di Barbanera, e senza Drake, che non si riesce a contattare, nessuno può muoversi.',
+        en: 'A rear admiral at Marine Headquarters whom his juniors call the Prince. He wears a fur coat over an open shirt and a Marine cap whose bill sticks far out in front of his face. When Helmeppo and Hibari ask him to help rescue Koby, who is held on the Pirate Island, he refuses: the island is Blackbeard’s home ground, and without Drake, who cannot be reached, nobody is in a position to act.',
       },
       status: [{ episode: 1090, value: 'alive' }],
       affiliation: [
@@ -1309,8 +1307,8 @@ export const egghead: OnePieceSaga = {
         en: 'Vice admiral, G-14 base commander',
       },
       log: {
-        it: 'Comanda la base G-14 della Marina con il grado di viceammiraglio, sull’isola dove Tashigi cura i bambini riportati da Punk Hazard. Ha i capelli neri corti, un collare borchiato e due cerchi alle orecchie. Le suppliche di Hermeppo per Kobi si sentono in tutta la base, e lei ne ha abbastanza: chiede a Tashigi di fare qualcosa con quel moccioso fastidioso. Tashigi risponde che non può farci niente, perché non si sa ancora che fine abbia fatto Kobi.',
-        en: 'She commands the G-14 naval branch with the rank of vice admiral, on the island where Tashigi is treating the children brought back from Punk Hazard. She has short black hair, a spiked choker and hoops at her ears. Helmeppo’s pleading about Koby carries across the base, and she has had enough of it: she asks Tashigi to do something about that annoying brat. Tashigi answers that there is nothing she can do, because Koby’s fate is still unknown.',
+        it: 'Comanda la base G-14 della Marina con il grado di viceammiraglio, dove Tashigi si prende cura dei bambini salvati a Punk Hazard. Ha i capelli neri corti, un collare borchiato e due cerchi alle orecchie. Hermeppo supplica perché qualcuno salvi Kobi, e lei chiede a Tashigi di fare qualcosa per farlo smettere.',
+        en: 'She commands the G-14 naval branch with the rank of vice admiral, where Tashigi is caring for the children rescued from Punk Hazard. She has short black hair, a spiked choker and hoops at her ears. Helmeppo is pleading for Koby to be rescued, and she asks Tashigi to do something to quiet him.',
       },
       status: [{ episode: 1090, value: 'alive' }],
       affiliation: [
@@ -1330,19 +1328,16 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // Filed at 1113, not 1090: she is on screen at G-14 in 1090 but not
-    // named there. The 1113 caption names her, her rank, SWORD, Tsuru and
-    // the Whip-Whip Fruit at once ("KUJAKU, NAVY HQ REAR ADMIRAL (SWORD) /
-    // GRANDDAUGHTER OF GREAT ADVISER TSURU / WHIP-WHIP FRUIT,
-    // DISCIPLINE-WOMAN"). North Blue comes from her Vivre Card alone, so
-    // there is no origin line.
+    // Filed at 1113, not 1090: the wiki shows her at G-14 in 1090, and 1113 is
+    // the first episode whose summary names her. North Blue comes from her Vivre
+    // Card alone, so there is no origin line.
     'kujaku': {
       relationships: eggheadRelationships.kujaku,
       chronicle: eggheadChronicles.kujaku,
       role: { it: 'Contrammiraglio dello SWORD', en: 'SWORD rear admiral' },
       log: {
-        it: 'È contrammiraglio al Quartier Generale della Marina, fa parte dello SWORD ed è la nipote di Tsuru. Sbarca a Hachinosu con un vestito rosa e un cappello a campana, il cappotto della Marina sulle spalle e una frusta in mano. Tutto ciò che frusta le obbedisce, edifici compresi, e lei li spinge per le strade sotto gli occhi dei pirati. Ai pirati che la fissano dice che sono carini, e promette di addestrarli.',
-        en: 'She is a rear admiral at Marine Headquarters, a member of SWORD and the granddaughter of Tsuru. She comes ashore on Hachinosu in a pink dress and a cloche hat, a Marine coat over her shoulders and a whip in her hand. Whatever she whips obeys her, buildings included, and she drives them through the streets while the pirates watch. She calls the pirates who stare at her cute, and promises to discipline them.',
+        it: 'È contrammiraglio al Quartier Generale della Marina, fa parte dello SWORD ed è la nipote di Tsuru. Sbarca a Hachinosu con un vestito rosa e un cappello a campana, il cappotto della Marina sulle spalle e una frusta in mano. Tutto ciò che frusta le obbedisce, edifici compresi.',
+        en: 'She is a rear admiral at Marine Headquarters, a member of SWORD and the granddaughter of Tsuru. She comes ashore on Hachinosu in a pink dress and a cloche hat, a Marine coat over her shoulders and a whip in her hand. Whatever she whips obeys her, buildings included.',
       },
       status: [{ episode: 1113, value: 'alive' }],
       affiliation: [
@@ -1450,7 +1445,7 @@ export const egghead: OnePieceSaga = {
       ],
     },
     // Filed as the bare "Nefertari Lili": at 1118 (chapter 1084) she is
-    // "Queen Lili of the Nefertari family", and the "D." in her name is
+    // Queen Lili of the Nefertari family, and the D. in her name is
     // the reveal of 1119 (chapter 1085), so the full name is a dated
     // epithet here instead, as Onimaru's is on gyukimaru. Seen at 1118
     // only as a silhouette, which counts as on screen, as Hiyori's
@@ -1463,8 +1458,8 @@ export const egghead: OnePieceSaga = {
         en: 'Queen of Alabasta, eight hundred years ago',
       },
       log: {
-        it: 'Ottocento anni fa venti sovrani fondarono il Governo Mondiale, trasferirono le loro famiglie a Mary Geoise e diventarono i Draghi Celesti. La regina di Alabasta era una dei venti, e l’unica a non restare: ripartì per il suo paese, ed è per questo che laggiù regna ancora la famiglia Nefertari. Secondo Cobra non arrivò mai, e dopo di lei regnò il fratello minore. Il suo nome non compare in nessuno dei libri successivi al Secolo Vuoto che Cobra è riuscito a leggere.',
-        en: 'Eight hundred years ago twenty monarchs founded the World Government, moved their families to Mary Geoise and became the Celestial Dragons. The queen of Alabasta was one of the twenty, and the only one who did not stay: she set off for her own country, which is why the Nefertari family still reigns there. According to Cobra she never arrived, and her younger brother ruled after her. Her name appears in none of the books from after the Void Century that Cobra has been able to read.',
+        it: 'Ottocento anni fa venti sovrani fondarono il Governo Mondiale, e le loro famiglie diventarono i Draghi Celesti. La regina di Alabasta era una dei venti, e l’unica a non seguire quella strada: ripartì per il suo paese. Secondo Cobra non ci arrivò mai, e nessuno dei documenti successivi al Secolo Vuoto che lui è riuscito a trovare la nomina.',
+        en: 'Eight hundred years ago twenty monarchs founded the World Government, and their families became the Celestial Dragons. The queen of Alabasta was one of the twenty, and the only one who did not become one: she set off back to her own country. According to Cobra she never got there, and none of the records from after the Void Century that he has been able to find mentions her.',
       },
       status: [{ episode: 1118, value: 'missing' }],
       affiliation: [
@@ -1488,8 +1483,7 @@ export const egghead: OnePieceSaga = {
     // Nothing here says whose father he is: the anime does not say it by
     // the last episode filed, and the manga says it only from chapter 1137.
     // The Five Elders title is dated at 1155, the episode that gives it
-    // (caption "ST. FIGARLAND GARLING / GODHEAD OF SCIENCE & DEFENSE, FIVE
-    // ELDERS").
+    // (Figarland Garling page, Qref chap=1125 page=9-10 ep=1155).
     'figarland-garling': {
       relationships: eggheadRelationships['figarland-garling'],
       chronicle: eggheadChronicles['figarland-garling'],
@@ -1513,8 +1507,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'A Mary Geoise viene giustiziato un Drago Celeste, e la notizia non arriverà mai al resto del mondo. Il giudice è San Figarland Garling, un tempo campione su un’isola chiamata God Valley e oggi comandante supremo dei Cavalieri di Dio: capelli tirati in punte rigide, occhiali rotondi rossi. Il giustiziato è Donquijote Myosgard, che aveva difeso gli uomini-pesce. Intorno, gli altri nobili si lamentano perché il cibo sta finendo. Chi difende la feccia, dice Garling, vale meno della feccia che protegge.',
-        en: 'A Celestial Dragon is executed at Mary Geoise, and the news will never reach the rest of the world. The judge is Saint Figarland Garling, once a champion on an island called God Valley and now the Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses. The man executed is Donquixote Mjosgard, who defended the fish-men, while the other nobles complain that their food is running out. Anyone who defends scum, Garling says, is lower than the scum he protects.',
+        it: 'A Mary Geoise Donquijote Myosgard viene giustiziato per aver difeso la famiglia reale del Regno di Ryugu. A eseguire la condanna è San Figarland Garling, comandante supremo dei Cavalieri di Dio: capelli tirati in punte rigide, occhiali rotondi rossi. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
+        en: 'At Mary Geoise, Donquixote Mjosgard is executed for defending the royal family of the Ryugu Kingdom. The man who carries out the execution is Saint Figarland Garling, Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses. Meanwhile the Celestial Dragons complain that their food is running out.',
       },
       status: [{ episode: 1120, value: 'alive' }],
       affiliation: [
@@ -1548,8 +1542,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.bluegrass,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È una dei viceammiragli che sbarcano su Egghead con la flotta della Marina: una donna anziana e minuta, con le cuffie in testa e il cappotto sulle spalle. Tutto ciò che cavalca le obbedisce, e un Pacifista che il laboratorio ha rivoltato contro la Marina risponde ancora a lei finché gli sta in groppa, qualunque sia la gerarchia di comando. Dice di essere un’umana pilota che ha mangiato il Frutto Nori Nori, e vuole che la ragazza pirata restituisca ai suoi uomini l’età che ha cambiato loro.',
-        en: 'She is one of the vice admirals who land on Egghead with the Marine fleet, a small old woman with headphones on her head and her coat over her shoulders. Whatever she rides obeys her: a Pacifista the laboratory has turned against the Marines still answers to her while she sits on its back, whatever the authority hierarchy says. She calls herself a Driving Human who ate the Ride-Ride Fruit, and she wants the pirate girl who changed her men’s ages to change them back.',
+        it: 'È una dei viceammiragli che combattono su Egghead con la flotta della Marina: una donna anziana e minuta, con le cuffie in testa e il cappotto sulle spalle. Tutto ciò che cavalca le obbedisce, e un Pacifista che il laboratorio ha rivoltato contro la Marina risponde ancora a lei finché gli sta in groppa, qualunque sia la gerarchia di comando. Lo usa per dare la caccia alla ragazza pirata che la Marina cerca.',
+        en: 'She is one of the vice admirals on Egghead with the Marine fleet, a small old woman with headphones on her head and her coat over her shoulders. Whatever she rides obeys her: a Pacifista the laboratory has turned against the Marines still answers to her while she sits on its back, whatever the chain of command says. She uses it to go after the pirate girl the Marines are hunting.',
       },
       status: [{ episode: 1128, value: 'alive' }],
       affiliation: [
@@ -1572,8 +1566,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.pomsky,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli che sbarcano su Egghead, e il primo a trovare la ragazza pirata che la Marina cerca. Lei gli stende gli uomini con un colpo che fa credere loro di essere morti, e lui la prende come un affronto personale: vuole fargliela pagare per ciò che ha fatto ai suoi soldati. Quando un cuoco della ciurma di Cappello di Paglia arriva a portarla via, si trasforma per metà in lontra e cala su di loro una mazza con una conchiglia per testa.',
-        en: 'He is one of the vice admirals who land on Egghead, and the first to find the pirate girl the Marines are hunting. She drops his men with a move that makes them believe they have died, and he takes it personally: he wants her to pay for what she has done to his soldiers. When a Straw Hat cook comes to take her away, he changes into a half-otter shape and brings down on them a maul with a seashell for a head.',
+        it: 'È uno dei viceammiragli che sbarcano su Egghead, e il primo a trovare la ragazza pirata che la Marina cerca. Lei gli stende gli uomini con un colpo che fa credere loro di essere morti. Quando un cuoco della ciurma di Cappello di Paglia arriva a portarla via, Pomsky si trasforma per metà in lontra e cala sul cuoco e sulla ragazza una mazza con una conchiglia per testa.',
+        en: 'He is one of the vice admirals who land on Egghead, and the first to find the pirate girl the Marines are hunting. She drops his men with a move that makes them believe they have died. When a Straw Hat cook comes to take her away, Pomsky changes into a half-otter shape and brings down on the two of them a maul with a seashell for a head.',
       },
       status: [{ episode: 1128, value: 'alive' }],
       affiliation: [
@@ -1585,16 +1579,16 @@ export const egghead: OnePieceSaga = {
     },
     // Dies in the same flashback that names him, decades before the present,
     // so the fate a viewer holds at the threshold is already `deceased`, as
-    // for Shimotsuki Ushimaru. A 1129 caption already reads "Sorbet
-    // Kingdom, South Blue"; the origin waits for 1131, where the family's
-    // church is shown there, which is later and so safe.
+    // for Shimotsuki Ushimaru. The Clapp page
+    // gives the origin, South Blue and the Sorbet Kingdom, from 1129 (Qref
+    // debut chap=1095 ep=1129).
     'clapp': {
       relationships: eggheadRelationships.clapp,
       chronicle: eggheadChronicles.clapp,
       role: { it: 'Padre di Kuma', en: 'Kuma’s father' },
       log: {
-        it: 'Quando nasce suo figlio, il medico promette di non dire mai a nessuno del sangue del bambino. Anni dopo lo stesso medico corre ad avvisarlo che al suo ospedale sono arrivati gli uomini del Governo. Klap li supplica di prendere solo lui, perché il sangue dei Bucanieri ce l’ha lui e non sua moglie, ma li portano via tutti e tre come schiavi. Quando la moglie muore, dice a Kuma di resistere e sopravvivere finché Nika non verrà a liberarlo.',
-        en: 'When his son is born, the doctor promises never to tell anyone about the baby’s blood. Years later the same doctor runs in to warn him that Government men have come to the hospital. Clapp begs them to take only him, since he alone has Buccaneer blood and his wife does not, but all three are taken as slaves. When his wife dies, he tells Kuma to endure and survive until Nika comes to set him free.',
+        it: 'È un Bucaniere sposato con un’umana, e loro figlio Kuma nasce nel Regno di Sorbet. Il Governo Mondiale li cattura tutti e tre, e diventano schiavi dei Nobili Mondiali. Quando la moglie muore in prigionia, dice a Kuma di resistere e sopravvivere, perché un giorno Nika verrà a liberarlo.',
+        en: 'He is a Buccaneer with a human wife, and their son Kuma is born in the Sorbet Kingdom. The World Government captures all three, and they become slaves of the World Nobles. After his wife dies in captivity, he tells Kuma to endure and survive, because one day Nika will come to set him free.',
       },
       status: [{ episode: 1129, value: 'deceased' }],
       affiliation: [
@@ -1608,7 +1602,7 @@ export const egghead: OnePieceSaga = {
       ],
       origin: [
         {
-          episode: 1131,
+          episode: 1129,
           value: {
             it: 'Regno di Sorbet, South Blue',
             en: 'Sorbet Kingdom, South Blue',
@@ -1616,8 +1610,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // `unknown` from 1133: he is last seen shouting from the Navy fleet that
-    // Kuma sinks, and the anime does not say whether he came out of the sea.
+    // `unknown` from 1133, where Kuma sinks his fleet. Bekori page: "It is
+    // unknown whether Bekori survived".
     'bekori': {
       relationships: eggheadRelationships.bekori,
       chronicle: eggheadChronicles.bekori,
@@ -1641,8 +1635,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'I sudditi del sud dicono che non ha cuore: chi si ammala e non può pagare il tributo celeste finisce in prigione, e un vecchio rinchiuso lì è appena morto di fame. Poi ridisegna il regno. Da oggi il Regno di Sorbet è soltanto il nord dell’isola, perché il tributo si calcola sul numero dei cittadini e il sud, pieno di vecchi che pagano poco, trascina giù tutti. Chi abita al sud è lasciato ai suoi soldati, che possono farne ciò che vogliono. Kuma lo chiama il burattino dei Draghi Celesti.',
-        en: 'His subjects in the South call him cold and heartless: whoever falls ill and cannot pay the Heavenly Tribute goes to prison, and an old man jailed there has just starved to death. Then he redraws the kingdom. From today only the north of the island is the Sorbet Kingdom, since the tribute is set by the number of citizens and the South, full of old people who pay little, drags the rest down. Its people are left to his soldiers to use as they like. Kuma calls him the Celestial Dragons’ puppet.',
+        it: 'È il nuovo re di Sorbet, ed è un tiranno: chi non può pagare il tributo celeste finisce in prigione. Poi ridisegna il regno. Il Regno di Sorbet è ormai soltanto il nord dell’isola, così il tributo si riduce, e i suoi soldati sono liberi di rendere schiava la gente del sud.',
+        en: 'He is the new king of Sorbet, and a tyrant: whoever cannot pay the Heavenly Tribute goes to prison. Then he redraws the kingdom. Only the north of the island is still the Sorbet Kingdom, which lowers the tribute, and his soldiers are free to enslave the people of the South.',
       },
       status: [
         { episode: 1131, value: 'alive' },
@@ -1682,8 +1676,8 @@ export const egghead: OnePieceSaga = {
         en: 'Former queen dowager of Sorbet',
       },
       log: {
-        it: 'È la madre di Bulldog, che era re di Sorbet due regni fa e che ora governa il paese dal palazzo per conto di re Kuma. Arriva con il figlio alla chiesa di Kuma proprio mentre Bonney ha appena scoperto di poter cambiare età, e Gyogyo scambia quella vecchina rugosa per la bambina invecchiata; lei risponde che non importa. Bulldog porta la notizia che Bekori tornerà con le navi da guerra, e prima di partire Kuma dice a Bonney di ascoltare Bulldog e Conney.',
-        en: 'She is the mother of Bulldog, who was king of Sorbet two reigns ago and now runs the country from the palace for King Kuma. She comes with her son to Kuma’s church just as Bonney has found out she can change her age, and Gyogyo takes the wrinkled little woman for the girl grown old; she tells them it is fine. Bulldog brings word that Bekori will come back with warships, and before he leaves Kuma tells Bonney to listen to Bulldog and Conney.',
+        it: 'È la madre di Bulldog e l’ex regina madre di Sorbet. Quando Bekori si muove per riprendersi il trono, re Kuma affida Bonney a lei e a Bulldog e va a difendere il paese.',
+        en: 'She is Bulldog’s mother and the former queen dowager of Sorbet. When Bekori moves to take the throne back, King Kuma leaves Bonney in her care and in Bulldog’s, and goes to defend the country.',
       },
       status: [{ episode: 1133, value: 'alive' }],
       affiliation: [
@@ -1701,8 +1695,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.bulldog,
       role: { it: 'Ex re del Regno di Sorbet', en: 'Former king of Sorbet' },
       log: {
-        it: 'A Sorbet ricordano il suo regno, due re fa, come un tempo povero ma ricco di spirito. Dopo che Kuma ha abbattuto il castello di Bekori, il popolo lo vuole re e lui resta nella sua chiesa: il lavoro vero lo fa Bulldog dal palazzo, e con Bonney si presenta come l’aiutante di suo padre. Quando un giornale scrive che Kuma ha bruciato un villaggio e preso il trono con la forza, capisce che dietro c’è Bekori e avverte che si preparano navi da guerra. Kuma gli chiede di prendere il trono e di dare riparo a Bonney.',
-        en: 'In Sorbet his reign, two kings back, is remembered as poor but spiritually rich. After Kuma brings down Bekori’s castle, the people make Kuma king and he stays in his church; the real work is done by Bulldog from the palace, and to Bonney he introduces himself as her father’s aide. When a newspaper says Kuma burned a village and took the throne by force, he sees Bekori behind it and warns that warships are being prepared. Kuma asks him to take the throne and shelter Bonney.',
+        it: 'Ha regnato a Sorbet prima di Bekori. Ora che Kuma ha rovesciato Bekori ed è diventato re, Bulldog lo aiuta a svolgere il suo compito. Quando Bekori si muove per riprendersi il trono, con il Governo Mondiale dalla sua, Kuma affida Bonney a Bulldog e a Conney e va a difendere il paese.',
+        en: 'He reigned in Sorbet before Bekori. Now that Kuma has overthrown Bekori and become king, Bulldog helps him do the job. When Bekori moves to take the throne back with the World Government behind him, Kuma entrusts Bonney to Bulldog and Conney and goes to defend the country.',
       },
       status: [{ episode: 1133, value: 'alive' }],
       affiliation: [
@@ -1724,9 +1718,9 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // Never Kalifa's sister: that is SBS 109 alone. The 1134 caption already
-    // calls her a Cipher Pol No. 8 agent, but the affiliation waits for 1135,
-    // where the story says what she and her people are; later is safe.
+    // Never Kalifa's sister: that is SBS 109 alone. The Alpha page
+    // already gives her as Cipher Pol at 1134, but the affiliation waits for
+    // 1135, where the story says what she and her people are; later is safe.
     'alpha': {
       relationships: eggheadRelationships.alpha,
       chronicle: eggheadChronicles.alpha,
@@ -1748,8 +1742,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Arriva alla chiesa di Sorbet il giorno in cui Kuma riporta a casa Bonney dal laboratorio di Vegapunk. Per ordine del medico, dice, resterà con la bambina finché non sarà guarita del tutto: ogni giorno le misurerà la febbre, le darà la medicina e controllerà ogni minimo cambiamento. I suoi si costruiscono un alloggio davanti alla chiesa e chiedono a tutti di portare con sé un documento. Mentre Kuma se ne va, lei pensa che il collo di un bambino non è niente da spezzare, e lui pensa che lo sa, e che non tornerà.',
-        en: 'She arrives at the church in Sorbet on the day Kuma brings Bonney home from Vegapunk’s laboratory. By the doctor’s orders, she says, she will stay with the girl until she is fully cured, taking her temperature, giving her medicine and watching for the slightest change every day. Her people build their lodgings in front of the church and tell everyone to carry ID. As Kuma leaves, she thinks that a child’s neck is nothing to snap, and he thinks that he knows, and will not come back.',
+        it: 'Arriva alla chiesa di Sorbet quando Bonney torna dal laboratorio di Vegapunk, per sorvegliarla finché non sarà guarita. La bambina è l’ostaggio del Governo Mondiale: Kuma ne ha accettato le condizioni, e se verrà meno ai patti lei diventerà una schiava.',
+        en: 'She comes to the church in Sorbet when Bonney returns from Vegapunk’s laboratory, to watch over her for the rest of her recovery. The girl is the World Government’s hostage: Kuma has accepted its terms, and if he breaks the deal she will be made a slave.',
       },
       status: [{ episode: 1134, value: 'alive' }],
       affiliation: [
@@ -1772,8 +1766,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles['red-king'],
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: un omone calvo con una pila di menti su un collo lungo e un solo guanto enorme, con cui manda a terra le bestie marine meccaniche del laboratorio in una sbuffata di vapore. Quando i Pacifista si rivoltano contro la flotta e una trentina di navi piccole e medie sono già affondate, ritira le navi piccole, manda avanti quelle da guerra e fa sparare sui Pacifista, anche se sono armi della Marina.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead, a bald giant of a man with a stack of chins on a long neck and one enormous gauntlet, which he drives into the laboratory’s Sea Beast Weapons in a burst of steam. When the Pacifistas turn on the fleet and some thirty small and medium ships have already gone down, he pulls the small ships back, sends the warships forward and has them fire on the Pacifistas, although they are the Marines’ own weapons.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: un omone calvo con una pila di menti su un collo lungo e un solo guanto enorme, con cui manda a terra le bestie marine meccaniche del laboratorio in una sbuffata di vapore. Quando i Pacifista si rivoltano contro la flotta, fa sparare le navi da guerra su di loro, anche se sono armi della Marina.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead, a bald giant of a man with a stack of chins on a long neck and one enormous gauntlet, which he drives into the laboratory’s Sea Beast Weapons in a burst of steam. When the Pacifistas turn on the fleet, he has the warships fire on them, although they are the Marines’ own weapons.',
       },
       status: [{ episode: 1141, value: 'alive' }],
       affiliation: [
@@ -1790,8 +1784,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.hound,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, la mascella squadrata, un completo gessato, i guanti neri e un paio di occhiali che finiscono a punta. Quando i Pacifista si rivoltano contro le navi e i giganti sbarcano dall’altra parte dell’isola, è lui a chiedere ad alta voce se il Buster Call si possa annullare, anche se non è mai successo. Un collega non vuole sentirne parlare, e l’ordine che parte è un altro: uccidere la ragazza che comanda i Pacifista.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead: tall and square-jawed, in a pinstriped suit, black gloves and a pair of glasses that end in points. When the Pacifistas turn on the ships and giants land on the far side of the island, he is the one who asks aloud whether the Buster Call could be called off, although it has never been done. A colleague will not hear of it, and the order that goes out is a different one: kill the girl who commands the Pacifistas.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, la mascella squadrata, un completo gessato, i guanti neri e un paio di occhiali che finiscono a punta. Quando i Pacifista si rivoltano contro le navi, è lui a chiedere se il Buster Call si possa ancora annullare. Un collega non vuole sentirne parlare, e l’ordine che parte è un altro: uccidere la ragazza che comanda i Pacifista.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead: tall and square-jawed, in a pinstriped suit, black gloves and a pair of glasses that end in points. When the Pacifistas turn on the ships, he is the one who asks whether the Buster Call could still be called off. A colleague will not hear of it, and the order that goes out is a different one: kill the girl who commands the Pacifistas.',
       },
       status: [{ episode: 1142, value: 'alive' }],
       affiliation: [
@@ -1806,8 +1800,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.guillotine,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, occhiali da sole, una barba arancione che gli arriva alla pancia e una lama a mezzaluna posata sulla testa come un ornamento. Quando i Pacifista si rivoltano contro le navi e un collega chiede se il Buster Call si possa annullare, lui rifiuta senza pensarci. Lo scienziato ha dato a un pirata il comando delle armi della Marina, dice, e questo ne fa un traditore del Governo: l’unico modo di rimettere in piedi la battaglia è riprendersele.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead: tall, in sunglasses, with an orange beard down to his stomach and a crescent-shaped blade sitting on his head like an ornament. When the Pacifistas turn on the ships and a colleague asks whether the Buster Call could be called off, he refuses outright. The scientist gave a pirate command of the Marines’ own weapons, he says, which makes him a complete traitor to the Government, and the only way to turn the battle around is to take those weapons back.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, occhiali da sole, una barba arancione che gli arriva alla pancia e una lama a mezzaluna posata sulla testa come un ornamento. Quando i Pacifista si rivoltano contro le navi e un collega chiede se il Buster Call si possa annullare, Guillotine dice di no: è stato lo scienziato del laboratorio a lasciare a una pirata il controllo di quelle armi della Marina.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead: tall, in sunglasses, with an orange beard down to his stomach and a crescent-shaped blade sitting on his head like an ornament. When the Pacifistas turn on the ships and a colleague asks whether the Buster Call could be called off, he says no: the laboratory’s own scientist let a pirate take control of those Marine weapons.',
       },
       status: [{ episode: 1142, value: 'alive' }],
       affiliation: [
@@ -1824,8 +1818,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.tosa,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: un uomo massiccio con una barba nera e tonda, braccia pelose e un berretto con la scritta MARINES. Quando arriva l’ordine di lasciare i posti e uccidere la ragazza che comanda i Pacifista, è il primo a dire di averla nel mirino, e le va dietro di persona. Dice che le sue dita sono dieci Shigan capaci di tranciare una corazza, e le chiude sulla preda come una mascella, con una tecnica che porta il suo nome.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead, a heavy man with a round black beard, hairy arms and a cap that reads MARINES. When the order comes to leave their posts and kill the girl who commands the Pacifistas, he is the first to report her in sight, and he goes after her himself. He says his fingers are ten Finger Pistols that will shred armour, and he closes them on his prey like a jaw, with a move that carries his own name.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: un uomo massiccio con una barba nera e tonda, braccia pelose e un berretto con la scritta MARINES. Quando arriva l’ordine di uccidere la ragazza che comanda i Pacifista, le va dietro di persona. Le sue dita sono dure abbastanza da forare una corazza, e le chiude sulla preda come una mascella, con una tecnica che porta il suo nome.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead, a heavy man with a round black beard, hairy arms and a cap that reads MARINES. When the order comes to kill the girl who commands the Pacifistas, he goes after her himself. His fingers are hard enough to pierce armour, and he closes them on his prey like a jaw, with a move that carries his own name.',
       },
       status: [
         { episode: 1142, value: 'unknown' },
@@ -1847,8 +1841,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.urban,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, pallido, con le zanne in bocca e i capelli rossi che gli arrivano ai piedi. Quando Saturn tiene sollevata la ragazza pirata perché i marine le sparino, la cima del suo cilindro diventa la bocca di un cannone puntata su di lei. Tiene d’occhio la battaglia intera: è lui ad avvisare che anche i giganti sono sbarcati dall’altra parte dell’isola, e il primo ad accorgersi quando un collega smette di rispondere.',
-        en: 'He is one of the vice admirals of the fleet besieging Egghead, tall and pale, with fangs in his mouth and red hair that reaches his feet. When Saturn holds the pirate girl up for the Marines to shoot, the top of his hat turns into the mouth of a cannon aimed at her. He keeps an eye on the whole battle: he is the one who reports that giants have landed on the far side of the island too, and the first to notice when a colleague stops answering.',
+        it: 'È uno dei viceammiragli della flotta che assedia Egghead: alto, pallido, con le zanne in bocca e i capelli rossi che gli arrivano ai piedi. Quando Saturn tiene sollevata la ragazza pirata perché i marine le sparino, la cima del suo cilindro diventa la bocca di un cannone puntata su di lei. Tiene d’occhio anche i compagni: si accorge quando il contatto con uno di loro si interrompe.',
+        en: 'He is one of the vice admirals of the fleet besieging Egghead, tall and pale, with fangs in his mouth and red hair that reaches his feet. When Saturn holds the pirate girl up for the Marines to shoot, the top of his hat turns into the mouth of a cannon aimed at her. He keeps track of his comrades too: he notices when contact with one of them is lost.',
       },
       status: [{ episode: 1142, value: 'alive' }],
       affiliation: [
@@ -1858,8 +1852,9 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // No devil fruit: by 1158 the anime says only that he fought "with an
-    // elastic body... just like Nika" (1148), never which fruit he ate.
+    // No devil fruit: at 1148 the wiki gives him a body like rubber, as
+    // Nika's (Joy_Boy, Qref chap=1114 page=14-15 ep=1148); which fruit he
+    // ate is not told there.
     'joy-boy': {
       relationships: eggheadRelationships['joy-boy'],
       chronicle: eggheadChronicles['joy-boy'],
@@ -1872,8 +1867,9 @@ export const egghead: OnePieceSaga = {
       affiliation: [{ episode: 1148, value: { it: 'Pirata', en: 'Pirate' } }],
     },
     // No status: the robot powers down at 1153, and "deceased" would say
-    // more than the show does about a machine. No origin: "no one knows
-    // where this iron giant came from" (1098). The waking in the log and the
+    // more than the show does about a machine. No origin: at 1098
+    // nobody knows where the iron giant came from (Emet page, Qref c1067
+    // ep=1098). The waking in the log and the
     // summary, through the fire and saying sorry to Joy Boy, is 1145 (ch 1111).
     'emet': {
       relationships: eggheadRelationships.emet,

@@ -321,6 +321,19 @@ const KID_AND_LAW_BRING_HER_DOWN = {
   },
 } satisfies Dated<Story>
 
+// Orochi’s death, told the same on his chronicle and on Denjiro’s.
+const LAST_HEAD = {
+  episode: 1075,
+  chapter: 1048,
+  value: {
+    title: { it: 'L’ultima testa', en: 'The last head' },
+    body: {
+      it: 'Bloccato sotto le macerie con un chiodo di agalmatolite nel corpo, Orochi supplica [[kozuki-hiyori|Hiyori]] di liberarlo, e lei rifiuta. La creatura di fuoco [[kazenbo|Kazenbo]], a cui ordina di bruciarla, dà fuoco a lui. In fiamme, con una sola testa di serpente rimasta, Orochi si avventa su Hiyori. Denjiro arriva in tempo e gli taglia quell’ultima testa. Alla Festa del Fuoco la gente ha scritto i suoi desideri sulle lanterne. Uno chiede che Orochi sparisca.',
+      en: 'Pinned under the rubble with a seastone nail in his body, Orochi begs [[kozuki-hiyori|Hiyori]] to set him free, and she refuses. The fire creature [[kazenbo|Kazenbo]], which he orders to burn her, sets him alight instead. Burning, with a single serpent head left, Orochi goes for Hiyori. Denjiro arrives in time and cuts that last head off. At the Fire Festival, people have written their wishes on the lanterns. One asks for Orochi to disappear.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** Toki sends the retainers into the future: Kozuki Hiyori, Kin’emon, Momonosuke. */
 export const GIRL_IN_FIRE = {
   episode: 910,
@@ -330,8 +343,8 @@ export const GIRL_IN_FIRE = {
       en: 'The girl left in the fire',
     },
     body: {
-      it: 'Vent’anni fa, dopo l’esecuzione del loro signore nella capitale, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] e [[kiku|Kiku]] si aprono la strada a colpi di spada fin dentro il castello a cui [[kaido|Kaido]] ha dato fuoco. Dentro trovano Momonosuke, la sua sorellina Hiyori e la loro madre, intrappolati dalle fiamme. La madre non vuole andarsene: viene da un passato lontanissimo, dice, e qui il suo viaggio finisce; i samurai devono invece andare avanti, nel futuro, e badare a Momonosuke. Lui la supplica di lasciarlo con lei. Poi il fuoco sparisce, e con lui il castello: i cinque si ritrovano a Kuri accanto alle proprie vecchie tombe, a chiamare la madre del bambino e Hiyori.',
-      en: 'Twenty years ago, after their lord’s execution in the capital, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] and [[kiku|Kiku]] cut their way into the castle [[kaido|Kaido]] has set on fire. Inside they find Momonosuke, his little sister Hiyori and their mother, trapped by the flames. Their mother will not leave: she has come from far in the past, she says, and her journey ends here; the samurai are to go forward into the future instead, and look after Momonosuke. He begs to stay with her. Then the fire is gone, and so is the castle: the five of them stand in Kuri beside their own old graves, calling for the boy’s mother and for Hiyori.',
+      it: 'Vent’anni fa, dopo l’esecuzione del loro signore nella capitale, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] e [[kiku|Kiku]] si aprono la strada a colpi di spada fin dentro il suo castello in fiamme. Dentro trovano Momonosuke, la sua sorellina Hiyori e la loro madre, intrappolati dal fuoco. La madre non vuole andarsene: intende finire qui i suoi giorni. Con un potere tutto suo manda i samurai e Momonosuke avanti nel futuro, lontano dalle fiamme. I cinque si ritrovano tra le rovine del castello, dove li aspettano le loro stesse vecchie tombe.',
+      en: 'Twenty years ago, after their lord’s execution in the capital, Kin’emon, [[kanjuro|Kanjuro]], [[raizo|Raizo]] and [[kiku|Kiku]] cut their way into his burning castle. Inside they find Momonosuke, his little sister Hiyori and their mother, trapped by the flames. Their mother will not leave: she means to meet her end here. With a power of her own, she sends the samurai and Momonosuke forward into the future, away from the fire. The five of them find themselves among the ruins of the castle, where their own old graves stand.',
     },
   },
 } satisfies Dated<Story>
@@ -386,42 +399,53 @@ export const wanoChronicles = {
           en: 'The woman in the dog’s tail',
         },
         body: {
-          it: 'Nella landa desolata di Kuri dei banditi le intimano di lasciare tutto quello che ha, e [[roronoa-zoro|Zoro]] li abbatte: da lei vuole soltanto del sakè. Più tardi, quando lui e [[monkey-d-luffy|Rufy]] sono sfuggiti a [[basil-hawkins|Hawkins]], lei sbuca dalla coda del grosso cane che li trasporta, dove è rimasta nascosta per tutto il tempo, e si presenta: si chiama Tsuru. Conosce la bambina febbricitante che hanno con sé: [[tama|O-Tama]] ha bevuto l’acqua avvelenata del fiume per calmare la fame. Non cercate un medico, dice loro, venite alla mia casa da tè: lì c’è un’erba che funziona bene contro il veleno del fiume. E indica loro la strada per Okobore.',
-          en: 'In the Kuri wasteland robbers order her to leave them everything she has, and [[roronoa-zoro|Zoro]] cuts them down; all he wants from her is sake. Later, once he and [[monkey-d-luffy|Luffy]] have got away from [[basil-hawkins|Hawkins]], she climbs out of the tail of the great dog carrying them, where she has been hiding all along, and introduces herself as Tsuru. She knows the feverish girl they have with them: [[tama|Tama]] has drunk the poisoned river water to ease her hunger. Do not look for a doctor, she tells them, come to my tea house: there is an herb there that works well against the river’s poison. And she shows them the way to Okobore Town.',
+          it: 'Nella landa desolata di Kuri due Pirati delle Cento Bestie la inseguono, e [[roronoa-zoro|Zoro]] li abbatte. Lei vuole ricambiare, ma lui chiede soltanto del sakè. Più tardi, quando Zoro e [[monkey-d-luffy|Rufy]] sono sfuggiti a [[basil-hawkins|Hawkins]], lei sbuca dalla coda del grosso cane che li trasporta, dove è rimasta nascosta per tutto il tempo. Si chiama Tsuru. La bambina che hanno con sé, [[tama|O-Tama]], sta sempre peggio, così O-Tsuru li guida a Okobore, nella sua casa da tè, dove può preparare una medicina per la piccola.',
+          en: 'In the Kuri wasteland two Beasts Pirates are after her, and [[roronoa-zoro|Zoro]] cuts them down. She wants to repay him, but all he asks for is sake. Later, once he and [[monkey-d-luffy|Luffy]] have got away from [[basil-hawkins|Hawkins]], she comes out of the tail of the great dog carrying them, where she has been hiding all along. Her name is Tsuru. The girl they have with them, [[tama|Tama]], is getting worse, so Tsuru leads them to Okobore Town, to her tea house, where she can make medicine for the child.',
         },
       },
     },
     {
       episode: 900,
+      chapter: 914,
       value: {
         title: { it: 'Zuppa di fagioli rossi', en: 'Sweet red-bean soup' },
         body: {
-          it: 'La medicina fa effetto, e O-Tsuru avverte [[tama|O-Tama]] che il veleno non potrà mai uscire del tutto dal suo corpo. Poi le mette davanti una scodella di zuppa dolce di fagioli rossi. La bambina rifiuta, perché non può pagare nemmeno le erbe, finché O-Tsuru non minaccia di rovesciarla in strada e gliela offre come regalo di compleanno. È la prima volta che la assaggia, e dice che è il giorno più bello della sua vita. Poi O-Tsuru racconta a [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] che Okobore vive degli avanzi della città dei funzionari, che fino a qualche anno fa Wano era governata da un clan chiamato Kozuki, e che la grande fattoria ai piedi del monte era nata per sfamare tutta Kuri.',
-          en: 'The medicine works, and Tsuru warns [[tama|Tama]] that the poison can never be taken out of her body completely. Then she sets a bowl of sweet red-bean soup in front of her. The girl refuses, since she cannot even pay for the herbs, until Tsuru threatens to spill it in the street and gives it to her as a birthday present. It is Tama’s first taste of it, and she says it is the greatest day of her life. Afterwards Tsuru tells [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] that Okobore lives on the leftovers of the officials’ town, that until some years ago a clan called Kozuki governed Wano, and that the vast farm below the mountain was made to feed everyone in Kuri.',
+          it: 'La medicina fa effetto, ma O-Tsuru non lascia che [[tama|O-Tama]] torni a bere dal fiume avvelenato. Poi le serve una scodella di zuppa dolce di fagioli rossi. La bambina la rifiuta, perché non può pagarla, finché O-Tsuru non perde la pazienza. O-Tama la mangia e dice che è il giorno più bello della sua vita. Poi O-Tsuru racconta a [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] che Okobore vive di quello che arriva dalla città vicina, dove stanno i funzionari, che un tempo Wano era governata da un clan chiamato Kozuki e che la fattoria con l’acqua pulita e il cibo buono è ormai preclusa agli abitanti.',
+          en: 'The medicine works, but Tsuru will not let [[tama|Tama]] go back to the poisoned river for a drink. Then she serves the girl a bowl of sweet red-bean soup. Tama turns it down, since she cannot pay for it, until Tsuru loses her temper. The girl eats it and calls this the best day of her life. Afterwards Tsuru tells [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] that Okobore lives on what comes from the neighbouring town where the officials live, that a clan called Kozuki once governed Wano, and that the farm with clean water and good food is now closed to the townspeople.',
         },
       },
     },
     {
       episode: 960,
+      chapter: 959,
       value: {
-        title: {
-          it: 'Riprenditi il paese dei Kozuki',
-          en: 'Take back the Kozuki’s country',
-        },
+        title: { it: 'Il cibo rubato', en: 'The stolen food' },
         body: {
-          it: 'Poco prima della Festa del Fuoco, [[holdem|Holdem]] si presenta a Okobore: il monte dei briganti è stato dato alle fiamme, eppure qualcuno continua a rubare il cibo della fattoria. Gli abitanti sospettano dei samurai che preparano l’incursione e decidono di tacere, e O-Tsuru si fa avanti per guidarlo lei stessa fino al cibo, purché nessuno si faccia male. Lo sa già da un po’: vedendo [[kiku|Kikunojo]] ha capito che suo marito, [[kinemon|Kin’emon]], è tornato, e ora vuole allontanare i pirati da lui. I vicini la fermano gridando che il cibo l’hanno mangiato loro. La notte della festa, al porto di Tokage, Kin’emon racconta agli altri che gli abitanti di Okobore sono stati bruciati vivi, e sua moglie con loro.',
-          en: 'Shortly before the Fire Festival, [[holdem|Holdem]] comes to Okobore Town: the thieves’ mountain has been burned, yet someone is still stealing food from the farm. The townspeople suspect the samurai preparing the raid and agree to say nothing, and Tsuru steps forward to guide him to the food herself, as long as nobody is hurt. She has known for a while: when she saw [[kiku|Kikunojo]] she understood that her husband, [[kinemon|Kin’emon]], was back, and now she means to draw the pirates away from him. Her neighbours stop her by shouting that they ate the food themselves. On the night of the festival, at Tokage Port, Kin’emon tells the others that the people of Okobore were burned alive, and his wife with them.',
+          it: 'Poco prima della Festa del Fuoco, [[holdem|Holdem]] affronta gli abitanti di Okobore: ha dato alle fiamme il covo dei briganti, eppure qualcuno continua a rubare il cibo della fattoria. Gli abitanti sospettano che i samurai siano tornati e decidono di tacere. O-Tsuru, però, si offre di guidare Holdem fino al cibo, per aiutare il marito [[kinemon|Kin’emon]] e il piano dei Kozuki. I vicini la fermano dicendo che il cibo l’hanno mangiato loro, e Holdem va su tutte le furie. Poi Okobore viene data alle fiamme e rasa al suolo.',
+          en: 'Shortly before the Fire Festival, [[holdem|Holdem]] confronts the people of Okobore Town: he has burned the thieves’ hideout, yet someone is still stealing food from the farm. The townspeople suspect that the samurai are back and agree to say nothing. Tsuru, though, offers to lead him to the food, meaning to help her husband [[kinemon|Kin’emon]] and the Kozuki plan. Her neighbours stop her by claiming that they ate it themselves, and Holdem is furious. Okobore Town is then burned to the ground.',
+        },
+      },
+    },
+    {
+      episode: 1083,
+      chapter: 1056,
+      source: 'chapter',
+      value: {
+        title: { it: 'Accanto al marito', en: 'By her husband’s side' },
+        body: {
+          it: 'Okobore è andata a fuoco, ma O-Tsuru è salva: [[kinemon|Kin’emon]] racconta a [[nekomamushi|Gatto-vipera]] che lei se l’è cavata con una brutta ustione al viso. Tra le macerie del paese, O-Tsuru parla del ritorno del marito e dice che intende trasferirsi nella Capitale fiorita per restargli accanto.',
+          en: 'Okobore Town has burned down, but Tsuru is safe: [[kinemon|Kin’emon]] tells [[nekomamushi|Nekomamushi]] that she came away with only a serious burn on her face. Among the remains of the town, Tsuru talks about her husband’s return and says that she means to move to the Flower Capital, so that she can stay by his side.',
         },
       },
     },
     {
       episode: 1084,
-      chapter: 1056,
+      source: 'episode',
       value: {
-        title: { it: 'La zuppa migliore', en: 'The best red-bean soup' },
+        title: { it: 'Zuppa e saluti', en: 'Soup and a goodbye' },
         body: {
-          it: 'Okobore, bruciata prima della festa, viene ricostruita, e O-Tsuru chiama gli operai a fare una pausa con la zuppa di fagioli rossi; loro la ringraziano, come sempre, per il ristoro, e dicono che nessuno la fa meglio di lei. [[monkey-d-luffy|Rufy]] passa a salutare prima che la ciurma salpi, e lei gli dice di mangiare anche il mochi. [[tama|O-Tama]] mangia quanto vuole accanto a lui, finché il pensiero dell’addio non le stringe la gola: prima [[portgas-d-ace|Ace]], poi Rufy, tutti quelli che ama se ne vanno. Rufy le dice che non dimenticherà mai il riso che lei gli aveva dato.',
-          en: 'Okobore Town, burned before the festival, is being built again, and Tsuru calls the workers to take a break over red-bean soup; they thank her, as always, for the refreshments, and agree that nobody makes it better. [[monkey-d-luffy|Luffy]] comes by before the Straw Hats sail, and she tells him to eat the rice cake too. [[tama|Tama]] eats as much as she wants beside him, until the thought of saying goodbye gives her a lump in her throat: first [[portgas-d-ace|Ace]], then Luffy, everyone she loves leaves her. Luffy tells her he will never forget the rice she once gave him.',
+          it: 'Okobore è in ricostruzione. Prima che la ciurma di Cappello di paglia lasci Wano, [[monkey-d-luffy|Rufy]] si ferma alla casa da tè di O-Tsuru per una scodella di zuppa dolce di fagioli rossi. È uno dei saluti che gli restano da fare: [[tama|O-Tama]] non parte con lui, e qui, sotto il tetto di O-Tsuru, Rufy la saluta.',
+          en: 'Okobore Town is being built again. Before the Straw Hats leave Wano, [[monkey-d-luffy|Luffy]] stops at Tsuru’s tea house for a bowl of sweet red-bean soup. It is one of the farewells he has to make: [[tama|Tama]] is staying behind, and here, under Tsuru’s roof, he says goodbye to the girl.',
         },
       },
     },
@@ -430,10 +454,10 @@ export const wanoChronicles = {
     {
       episode: 902,
       value: {
-        title: { it: 'La crocchia tagliata', en: 'The topknot' },
+        title: { it: 'La crocchia tagliata', en: 'The severed topknot' },
         body: {
-          it: 'A Bakura è la star di un’esibizione di sumo: chi lo butta giù vince una fortuna in monete d’oro, e nessuno sfidante, nemmeno due alla volta, riesce a smuoverlo. Quando arriva [[kiku|Kiku]] con [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]], che cercano una bambina rapita, annuncia alla folla che è venuta per sposarlo e la fa portare sul ring dai suoi uomini. La folla deride una ragazza della città degli avanzi, e lui la zittisce: per la classe dei samurai sono tutti gentaglia, e decidere se risparmiare le loro vite o prenderle spetta a lui. Poi chiede a Kiku di essere sua. L’unica cosa volgare qui è il tuo cuore, risponde lei, e gli taglia la crocchia.',
-          en: 'In Bakura Town he is the star of a sumo exhibition: whoever takes him down wins a fortune in gold coins, and no challengers, not even two at once, can move him. When [[kiku|Kiku]] turns up with [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]], who are hunting for a kidnapped girl, he tells the crowd she has come to be his wife and has his men carry her to the ring. The crowd jeers at a girl from the leftovers town, and he silences it: to the samurai class they are all lowly, and whether their lives are spared or taken is his to choose. Then he asks Kiku to be his. The only vulgar thing here is your heart, she answers, and cuts off his topknot.',
+          it: 'A Bakura si combatte a sumo, e lui scaraventa a terra ogni avversario. Arriva [[kiku|Kiku]] insieme a [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]], che cercano [[tama|O-Tama]]. Urashima si convince che Kiku sia venuta per sposarlo e se la fa portare da altri lottatori. Gli spettatori la deridono perché è un’umile cameriera di una casa da tè, e lui se la prende con loro, chiamandoli a sua volta gentaglia. Vuole sempre fare di Kiku sua moglie, ma lei sguaina la spada e gli taglia la crocchia.',
+          en: 'There is sumo in Bakura Town, and he is throwing every opponent. [[kiku|Kiku]] arrives with [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]], who are looking for [[tama|Tama]]. Urashima takes it that she has come to marry him and has other wrestlers bring her to him. The spectators jeer at a low-class tea house waitress, and he turns on them, calling them lowly himself. He still means to make Kiku his wife, but she draws her sword and cuts off his topknot.',
         },
       },
     },
@@ -443,8 +467,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Fuori dal ring', en: 'Out of the ring' },
         body: {
-          it: 'Senza più la crocchia, sferra contro [[kiku|Kiku]] uno schiaffo mortale, e [[monkey-d-luffy|Rufy]] lo ferma palmo contro palmo. Urashima dice che deve farla a pezzi o perderà la faccia; Rufy è d’accordo, purché prima lo batta in un incontro di sumo. Lo yokozuna tira schiaffi su schiaffi, poi mira a orecchie e occhi con mosse che il pubblico chiama irregolari, e Rufy le schiva tutte. Sono il più grande yokozuna del Paese di Wano, ruggisce Urashima; e io sono l’uomo che diventerà il Re dei pirati, risponde Rufy, con uno schiaffo gigantesco a mano aperta che lo scaraventa fuori dal ring e lontano, sopra la città.',
-          en: 'His topknot gone, he swings a killing slap at [[kiku|Kiku]], and [[monkey-d-luffy|Luffy]] meets it palm to palm. Urashima says he must tear her to pieces or lose face; Luffy agrees, as long as he wins a sumo bout first. The yokozuna slaps and slaps, then goes for the ears and eyes with moves the crowd calls illegal, and Luffy dodges them all. I am the greatest yokozuna in the Land of Wano, Urashima roars; and I am the man who will be King of the Pirates, Luffy answers, with a giant open-handed slap that sends him flying out of the ring and far over the town.',
+          it: 'Furioso per la crocchia tagliata, Urashima si avventa su [[kiku|Kiku]], e [[monkey-d-luffy|Rufy]] si mette in mezzo. I due si spingono fino all’orlo del ring, e la cosa diventa un incontro di sumo. Urashima tempesta Rufy di schiaffi, ma Rufy li schiva, così lo yokozuna passa alle mosse irregolari. Non gli bastano. Rufy si gonfia la mano fino a farla gigantesca e lo colpisce, scaraventandolo fuori dal ring, attraverso vari edifici e dentro la casa di [[holdem|Holdem]].',
+          en: 'Furious at losing his topknot, Urashima goes for [[kiku|Kiku]], and [[monkey-d-luffy|Luffy]] steps in. The two push each other to the edge of the ring, and it turns into a sumo bout. Urashima rains slaps on Luffy, who dodges them, so the yokozuna turns to illegal moves. They do not save him. Luffy blows up his own hand to a giant size and strikes him with it, sending him flying out of the ring, through several buildings and into [[holdem|Holdem]]’s house.',
         },
       },
     },
@@ -455,29 +479,30 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il leone nella pancia', en: 'The lion in his belly' },
         body: {
-          it: 'Un Gifter lo chiama da Okobore: ha preso la mocciosa che ha addomesticato il babbuino. Bel lavoro, risponde Holdem, gli sarà utile, portala qui. Nella sua residenza di Bakura manda via il rapitore ansimante, poi se la prende con la testa di leone che gli spunta dalla pancia perché lo fissa. La colpisce, e il leone risponde con un colpo sotto la cintura che fa male a tutti e due, perché il corpo è lo stesso. Poi interroga [[tama|O-Tama]]: come ha fatto una mocciosa debole come lei ad addomesticare il babbuino feroce? I suoi uomini l’hanno vista, ed è sicuro che si tratti del potere di un vero frutto del diavolo.',
-          en: 'A Gifter calls him from Okobore Town: he has caught the brat who tamed the baboon. Well done, Holdem answers; she will be of use, so bring her here. In his residence in Bakura Town he sends the panting kidnapper away, then turns on the lion’s head that grows out of his belly for staring at him. He hits it, and the lion hits back below the belt, which hurts them both, since the body is the same. Then he questions [[tama|Tama]]: how could a weak little thing like her tame the savage baboon? His men saw her do it, and he is sure it is a real devil fruit power.',
+          it: 'Un Gifter in fuga da Okobore lo chiama: ha preso la mocciosa che ha addomesticato il babbuino. Holdem ordina di portargliela: la ragazzina gli tornerà utile. Nella sua residenza di Bakura attacca briga con la testa di leone che gli spunta dalla pancia, e il leone lo colpisce sotto la cintura: fa male a tutti e due, perché il corpo è lo stesso. Poi interroga [[tama|O-Tama]] su come abbia addomesticato l’animale. Lei non gli dice la verità, ma i suoi uomini l’hanno vista staccarsi qualcosa dalla guancia, e Holdem chiede delle pinze.',
+          en: 'A Gifter running from Okobore Town calls him: he has caught the brat who tamed the baboon. Holdem orders him to bring her, since she will be of use. In his residence in Bakura Town he picks a fight with the lion’s head that grows out of his belly, and the lion strikes him below the belt, which hurts them both, since they share one body. Then he questions [[tama|Tama]] about how she tamed the animal. She will not tell him the truth, but his men saw her pull something from her cheek, and he calls for pliers.',
         },
       },
     },
     {
-      episode: 906,
+      episode: 905,
+      chapter: 917,
       value: {
         title: { it: 'Un colpo solo', en: 'One blow' },
         body: {
-          it: 'Gli ha distrutto la casa [[urashima|Urashima]], scagliato fuori da un ring di sumo, e Holdem esce con [[tama|O-Tama]] tra le fauci del suo leone per scoprire chi è stato. Scambia [[monkey-d-luffy|Rufy]] e i suoi amici per i briganti del monte Atama, quelli che derubano la fattoria, e vuole tenerli tutti in ostaggio; [[kiku|Kiku]] avverte che alle sue spalle c’è [[jack|Jack]], il vero padrone di Kuri. Quando arriva [[speed|Speed]] con il carro del cibo, Rufy gli strappa la bambina. Holdem sferra la sua spada meccanica infuocata e fa sputare fuoco al leone, ma un solo pugno di Rufy lo mette al tappeto; i suoi uomini non credono che un headliner sia caduto con un colpo solo.',
-          en: 'His house is flattened by [[urashima|Urashima]], thrown clean out of a sumo ring, and Holdem comes out with [[tama|Tama]] between his lion’s jaws to find out who did it. He takes [[monkey-d-luffy|Luffy]] and his friends for the Mt. Atama thieves, the ones robbing the farm, and means to hold them all hostage; [[kiku|Kiku]] warns that the man behind him is [[jack|Jack]], the true ruler of Kuri. When [[speed|Speed]] arrives with the food cart, Luffy snatches the girl away. Holdem swings his flaming trick sword and has the lion breathe fire, but a single Red Hawk knocks him out; his men cannot believe that a headliner went down to one blow.',
+          it: '[[urashima|Urashima]], scagliato fuori da un ring di sumo, ha distrutto la casa di Holdem, e Holdem compare su un tetto con [[tama|O-Tama]] tra le fauci del suo leone. Scambia [[monkey-d-luffy|Rufy]] e i suoi amici per ladri al servizio di un certo Shutenmaru. [[kiku|Kiku]] avverte che attaccarlo farà piombare [[jack|Jack]] sulla città. Quando arriva [[speed|Speed]] con il cibo, Rufy strappa la bambina dalla bocca del leone. Holdem mette mano alla spada e fa sputare fuoco al leone, ma un solo Red Hawk lo mette al tappeto.',
+          en: '[[urashima|Urashima]], sent flying out of a sumo ring, has wrecked Holdem’s house, and Holdem appears on a rooftop with [[tama|Tama]] between his lion’s jaws. He takes [[monkey-d-luffy|Luffy]] and his friends for thieves who work for a man called Shutenmaru. [[kiku|Kiku]] warns that attacking him will bring [[jack|Jack]] down on the town. When [[speed|Speed]] arrives with the food, Luffy snatches the girl out of the lion’s mouth. Holdem goes for his sword and has the lion breathe fire, but a single Red Hawk knocks him out.',
         },
       },
     },
     {
-      episode: 960,
+      episode: 959,
       chapter: 959,
       value: {
         title: { it: 'Chi ha mangiato il cibo', en: 'Who ate the food' },
         body: {
-          it: 'I suoi uomini hanno dato alle fiamme il monte dei briganti, ma la fattoria continua a essere derubata, e poco prima della Festa del Fuoco Holdem va a Okobore a scoprire chi è stato. Gli abitanti bisbigliano che i samurai devono star preparando un’incursione e decidono di tacere. [[tsurujo|O-Tsuru]] si offre di guidarlo lei stessa fino al cibo, purché nessuno si faccia male, ma i vicini la interrompono: l’hanno mangiato loro, gridano, per potersi saziare una volta prima di morire. Allora siete stati voi, dice Holdem. La notte della festa, al porto di Tokage, [[kinemon|Kin’emon]] racconta agli altri che cosa hanno saputo prima di lasciare Kuri: gli abitanti di Okobore sono stati bruciati vivi.',
-          en: 'His men have burned the thieves’ mountain, but the farm is still being robbed, and shortly before the Fire Festival Holdem comes to Okobore Town to find out who is doing it. The townspeople whisper that the samurai must be preparing a raid and agree to keep quiet. [[tsurujo|Tsuru]] offers to guide him to the food herself, as long as nobody is hurt, but her neighbours cut her off: they ate it, they shout, so that they could eat their fill once before they die. So it was you, says Holdem. On the night of the festival, at Tokage Port, [[kinemon|Kin’emon]] tells the others what they heard before leaving Kuri: the people of Okobore were burned alive.',
+          it: 'Holdem ha dato alle fiamme il covo dei briganti della montagna, ma la fattoria continua a essere derubata, e poco prima della Festa del Fuoco va a chiederne conto agli abitanti di Okobore. Loro pensano che a prendere il cibo siano stati i samurai tornati, e decidono di non dire niente. [[tsurujo|O-Tsuru]] si fa avanti: lo guiderà lei stessa fino al cibo, per aiutare suo marito, [[kinemon|Kin’emon]]. I vicini la fermano dichiarando di aver mangiato loro il cibo rubato. O-Tsuru resta di sasso, e Holdem va su tutte le furie.',
+          en: 'Holdem has burned down the hideout of the mountain thieves, but the farm is still being robbed, and shortly before the Fire Festival he confronts the people of Okobore Town about it. They think the samurai who have come back took the food, and decide to say nothing. [[tsurujo|Tsuru]] steps forward: she will guide him to the food herself, to help her husband, [[kinemon|Kin’emon]]. Her neighbours stop her by claiming that they ate the stolen food themselves. Tsuru is shocked, and Holdem is furious.',
         },
       },
     },
@@ -486,33 +511,35 @@ export const wanoChronicles = {
     {
       episode: 904,
       value: {
-        title: { it: 'Occhi da cavallo', en: 'A horse’s eyes' },
+        title: { it: 'Incendio a Bakura', en: 'Fire in Bakura Town' },
         body: {
-          it: 'Alla fattoria in fondo a Bakura si ritira il raccolto del giorno, e a un contadino che protesta perché cinque monete d’argento non bastano a sfamare la sua famiglia per una settimana si risponde di stare zitto e di tornarsene a casa dal retro. Speed esamina il cibo senza voltarsi: dalla vita in giù è un cavallo, e i suoi occhi vedono quasi tutto intorno a lei. Poi suona la campana dell’incendio. Fa spegnere il fuoco e scopre che la casa di [[holdem|Holdem]] è stata distrutta, proprio in un giorno in cui credeva che in città ci fosse soltanto un incontro di sumo.',
-          en: 'At the Paradise Farm at the far end of Bakura Town the day’s harvest is being collected, and a farmer who says five silver coins will not feed his family for a week is told to shut up and go home by the back way. Speed looks the food over without turning round: from the waist down she is a horse, and her eyes see nearly all the way round her. Then the fire bell rings. She has the fire put out, and finds that the house of [[holdem|Holdem]] has been wrecked, on a day when she thought there was only a sumo match in town.',
+          it: 'A Bakura, dove il cibo e l’acqua pulita non mancano, un lavoratore che si lamenta della paga troppo bassa viene picchiato. Poi Speed, headliner dei Pirati delle Cento Bestie, che dalla vita in giù è un cavallo, trova un incendio in città e la casa di [[holdem|Holdem]], un altro headliner del posto, ridotta in macerie.',
+          en: 'In Bakura Town, where food and clean water are plentiful, a worker who complains that his pay is too small is beaten for it. Then Speed, a Beasts Pirates headliner who is a horse from the waist down, finds a fire burning in the town and the house of [[holdem|Holdem]], another of its headliners, in ruins.',
         },
       },
     },
     {
       episode: 906,
+      chapter: 918,
       value: {
-        title: { it: 'Padrona', en: 'Master-sama' },
+        title: {
+          it: 'Un dango e una nuova padrona',
+          en: 'A dumpling and a new master',
+        },
         body: {
-          it: '[[monkey-d-luffy|Rufy]], in fuga con [[tama|O-Tama]], vede la metà posteriore di un cavallo e ci salta in groppa, e solo allora scopre che appartiene a una donna; i suoi uomini gli urlano di scendere da Speed-sama. Lui dice a O-Tama di tirare fuori un dango e addomesticare il cavallo. Con le persone non funziona, dice la bambina, e Speed giura che non mangerà niente di così sospetto, finché non lo mangia. Subito chiede alla sua padrona dove portarla. Rufy le dà un nomignolo da cavallo e lei ribatte che si chiama Speed, ma quando è O-Tama a chiederlo parte al galoppo dietro al carro di cibo rubato, più veloce di quanto i suoi uomini riescano a seguirla.',
-          en: '[[monkey-d-luffy|Luffy]], running off with [[tama|Tama]], sees the back half of a horse and jumps on, and only then finds that it belongs to a woman; her men shout at him to get off Speed-sama. He tells Tama to bring out a dango and tame the horse. It will never work on a person, the girl says, and Speed swears she will not eat anything so suspicious, until she does. At once she asks her master where to take her. Luffy calls her Horselina, and she snaps that her name is Speed, but when Tama asks, she gallops off after the stolen food cart, faster than her men can follow.',
+          it: 'In fuga con [[tama|O-Tama]], [[monkey-d-luffy|Rufy]] scambia Speed per un cavallo e le salta in groppa, cosa che Speed non prende affatto bene. Poi O-Tama fa uno dei suoi dango e riesce a farglielo mangiare, e la donna cavallo diventa docile. Ora obbedisce alla bambina e li porta via tutti e due al galoppo, finché raggiungono il carro di cibo che [[roronoa-zoro|Zoro]] ha preso.',
+          en: 'Running off with [[tama|Tama]], [[monkey-d-luffy|Luffy]] takes Speed for a horse and jumps on her back, which Speed does not take well at all. Then Tama makes one of her dumplings and gets her to eat it, and the headliner turns tame. Now she does as the girl says and gallops away with them both, until they catch up with the cart of food [[roronoa-zoro|Zoro]] has taken.',
         },
       },
     },
     {
       episode: 914,
+      chapter: 923,
       value: {
-        title: {
-          it: 'Non ho saputo proteggerla',
-          en: 'I could not protect her',
-        },
+        title: { it: 'Sulla via di casa', en: 'On the way home' },
         body: {
-          it: 'Mandata via da Okobore per riportare a casa [[tama|O-Tama]], dice a [[monkey-d-luffy|Rufy]] di essere Speed, headliner dei Pirati delle Cento Bestie, e di non prendere ordini da uno sciocco come lui; poi aggiunge che una serva protegge per forza la sua padrona. Per strada le avvista [[kaido|Kaido]], che ha ricevuto uno strano rapporto. I suoi uomini la ritrovano dopo che è caduta dal corpo del drago, e quando Rufy le chiede dove sia O-Tama lei può solo dirgli che ha combattuto, e che non è riuscita a proteggere la sua padrona.',
-          en: 'Sent off from Okobore Town to take [[tama|Tama]] home, she tells [[monkey-d-luffy|Luffy]] that she is Speed, a headliner of the Beasts Pirates, and takes no orders from a fool like him; then she adds that a servant naturally protects her master. On the road they are spotted by [[kaido|Kaido]], who has had a strange report. Her men find her after she has fallen from the dragon’s body, and when Luffy demands to know where Tama is, she can only tell him that she fought, and could not protect her master.',
+          it: 'Speed lascia Okobore per riportare a casa [[tama|O-Tama]], che ora considera la sua padrona, ma per strada le avvista [[kaido|Kaido]] e le colpisce tutte e due. Più tardi [[monkey-d-luffy|Rufy]] trova Speed gravemente ferita e le chiede di O-Tama, e lei gli racconta che cosa è successo: stava riportando a casa la bambina quando Kaido le ha attaccate.',
+          en: 'Speed leaves Okobore Town to carry [[tama|Tama]], now her master, back home, but on the way [[kaido|Kaido]] spots them and strikes them both. Later [[monkey-d-luffy|Luffy]] finds Speed badly hurt and asks after Tama, and she tells him what happened: she was taking the girl home when Kaido attacked them.',
         },
       },
     },
@@ -522,8 +549,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'La medicina di Queen', en: 'Queen’s medicine' },
         body: {
-          it: 'Quando tutti gli altri sono partiti per Onigashima, [[tama|O-Tama]] le dice che non può restare ad aspettare mentre loro rischiano la vita. Speed le promette subito una nave, e salpano con altri due Pirati delle Cento Bestie che hanno mangiato i dango della bambina. Durante il viaggio O-Tama prepara dango finché Speed non la supplica di fermarsi prima di ammalarsi. Sull’isola Speed li distribuisce ai Gifter, giurando che li ha fatti [[queen|Queen]] per guarire le ferite e rafforzare i muscoli, e ce n’è per tutti. Ogni Gifter che ne mangia uno diventa servo di O-Tama, e quando la bambina lo chiede si rivoltano contro i Pirati delle Cento Bestie.',
-          en: 'When everyone else has left for Onigashima, [[tama|Tama]] tells her she cannot just wait while they fight for their lives. Speed promises her a ship at once, and they sail with two more of the Beasts Pirates who have eaten Tama’s dango. On the way the girl makes dumplings until Speed begs her to stop before she falls ill. On the island Speed hands them out to the Gifters, swearing that [[queen|Queen]] made them to heal wounds and build muscle, and there are enough for all. Every Gifter who eats one becomes Tama’s servant, and when the girl asks, they turn on the Beasts Pirates.',
+          it: 'Quando tutti gli altri sono partiti per Onigashima, [[tama|O-Tama]] le chiede di portarla sull’isola, per dare una mano nell’incursione. Speed accetta subito, e con la sua nave salpano anche altri due Pirati delle Cento Bestie che hanno mangiato i dango della bambina. Durante il viaggio O-Tama ne prepara di nuovi. Arrivata sull’isola, Speed li offre ai Gifter dicendo che sono una medicina di [[queen|Queen]] che dà forza, e chi ne mangia uno passa dalla parte di O-Tama.',
+          en: 'When everyone else has left for Onigashima, [[tama|Tama]] asks her for a lift to the island, so she can help in the raid. Speed agrees at once, and two more of the Beasts Pirates who have eaten Tama’s dango sail with them on her ship. On the way the girl makes more. Once on the island, Speed offers them to the Gifters as a medicine from [[queen|Queen]] that makes them stronger, and whoever eats one comes over to Tama’s side.',
         },
       },
     },
@@ -531,11 +558,12 @@ export const wanoChronicles = {
   'dobon': [
     {
       episode: 919,
+      chapter: 926,
       value: {
-        title: { it: 'Tre dango rimasti', en: 'Three dumplings left' },
+        title: { it: 'Dentro l’ippopotamo', en: 'Inside the hippo' },
         body: {
-          it: 'Il magazzino del cibo del campo di lavoro di Udon è vuoto, e il vicedirettore Dobon vuole il colpevole. [[monkey-d-luffy|Rufy]] e [[eustass-kid|Kidd]] hanno trascinato così tanti blocchi di pietra, con le manette di kairoseki ai polsi, che le guardie hanno perso il conto, e sono stati pagati con una montagna di dango. A Dobon, che è un gran mangione, ne restano tre. Le guardie ricordano ai due le regole: alla prima offesa si perdono le braccia, alla seconda le gambe, alla terza la vita. Dobon li fa inghiottire dal suo ippopotamo per punirli là dentro. Un attimo dopo l’ippopotamo crolla, e Dobon con lui. Le guardie invocano l’esecuzione; Kidd chiede se abbiano delle prove, e i prigionieri esultano.',
-          en: 'The food store of the Udon labour camp is empty, and the vice warden Dobon wants the culprits. [[monkey-d-luffy|Luffy]] and [[eustass-kid|Kid]] have hauled so many stone blocks, Seastone cuffs and all, that the guards lost count, and they were paid a mountain of dumplings for it. That leaves three for Dobon, who is a big eater. The guards remind the pair of the rules: a first offence costs the arms, a second the legs, a third a life. Dobon has his hippo swallow the two of them to punish them inside it. A moment later the hippo falls, and Dobon with it. The guards call for an execution; Kid asks whether they have any proof, and the prisoners cheer.',
+          it: 'Nel campo di lavoro di Udon le scorte di dango sono finite, e il vicedirettore Dobon è furioso: [[monkey-d-luffy|Rufy]] e [[eustass-kid|Kidd]] hanno trasportato così tanti blocchi di pietra, con le manette di kairoseki ai polsi, da guadagnarsene una montagna a testa. Dobon li fa inghiottire dal suo ippopotamo per punirli là dentro. Anche ammanettati, i due hanno la meglio: Dobon rotola fuori dalle fauci, e loro se ne vanno tra le grida di gioia dei prigionieri.',
+          en: 'The dango stores of the Udon labour camp have run out, and the vice warden Dobon is furious: [[monkey-d-luffy|Luffy]] and [[eustass-kid|Kid]] have hauled so many stone blocks, Seastone cuffs and all, that they have earned a mountain of dumplings each. Dobon has his hippo swallow them so he can punish them inside it. Even in cuffs the two come out on top: Dobon spills out of its mouth, and they walk away as the prisoners cheer.',
         },
       },
     },
@@ -543,12 +571,12 @@ export const wanoChronicles = {
   'alpacaman': [
     {
       episode: 929,
-      chapter: 935,
+      chapter: 934,
       value: {
-        title: { it: 'Sputi e regole', en: 'Spit and the rules' },
+        title: { it: 'Domande e sputi', en: 'Questions and spit' },
         body: {
-          it: 'Nel campo di lavoro di Udon si sparge la voce che [[eustass-kid|Kidd]] è evaso, e la guardia con la testa d’alpaca, Alpacaman, è sicura che [[monkey-d-luffy|Rufy]] sappia qualcosa: quei due parlavano sempre. Glielo chiede sputandogli addosso. Rufy si lamenta soltanto che il suo sputo puzza, e Alpacaman lo prende per una presa in giro, così gli ripete le regole: alla prima offesa si perdono le braccia, alla seconda le gambe, alla terza la vita. Kidd sarà ripreso presto, dice, perché è scappato con le manette di kairoseki ancora ai polsi. Poco più in là, un vicedirettore sta picchiando un vecchio prigioniero che mangia con i buoni di un altro.',
-          en: 'Word goes round the Udon labour camp that [[eustass-kid|Kid]] has escaped, and the guard with an alpaca’s head, Alpacaman, is sure [[monkey-d-luffy|Luffy]] knows something: the two of them were always talking. He asks by spitting on him. Luffy only complains that his spit stinks, which Alpacaman takes for mockery, so he goes over the rules again: a first offence costs the arms, a second the legs, a third a life. Kid will be caught soon, he says, since he ran with his Seastone cuffs still on. A few steps away, a vice warden is beating an old prisoner who has been eating on someone else’s tickets.',
+          it: 'Nel campo di lavoro di Udon arriva la notizia che [[eustass-kid|Kidd]] è evaso, e Alpacaman, una guardia con la testa d’alpaca, sospetta che [[monkey-d-luffy|Rufy]] c’entri qualcosa. Interroga Rufy e lo ricopre di sputi puzzolenti. Intanto qualcuno sta picchiando un vecchio prigioniero che ha mangiato con i buoni pasto di un altro, e Rufy si fa avanti per fermarlo.',
+          en: 'News reaches the Udon labour camp that [[eustass-kid|Kid]] has escaped, and Alpacaman, a guard with an alpaca’s head, suspects that [[monkey-d-luffy|Luffy]] had something to do with it. He questions Luffy and covers him in stinking spit. Meanwhile an old prisoner is being beaten for eating on someone else’s meal tickets, and Luffy steps in to stop it.',
         },
       },
     },
@@ -556,10 +584,10 @@ export const wanoChronicles = {
       episode: 936,
       chapter: 939,
       value: {
-        title: { it: 'La scherma dell’alpaca', en: 'Alpaca Fencing' },
+        title: { it: 'Senza toccarlo', en: 'Without touching him' },
         body: {
-          it: 'Alpacaman, con due sciabole, e un altro Gifter entrano nel ring del Sumo Infernale decisi a fare di [[monkey-d-luffy|Rufy]] e del vecchio in coppia con lui un esempio per gli altri prigionieri, e cominciano dal vecchio. Va storto subito. Rufy annuncia ogni colpo prima che arrivi, a destra, giù, salta, e il vecchio li schiva tutti. Alpacaman fa roteare le lame e sfoggia la sua Scherma dell’Alpaca, e non ne mette a segno nemmeno una. Alla fine [[hyogoro|Hyogoro]] chiede un’indicazione, e Rufy la dà: il Gifter calerà la spada destra con tutta la forza. Il vecchio la evita e manda il Gifter al tappeto, e il pubblico si chiede quanto sia ancora giovane.',
-          en: 'Alpacaman, two sabres in hand, and another Gifter step into the ring of the Sumo Inferno meaning to make [[monkey-d-luffy|Luffy]] and the old man tagged with him an example to the other prisoners, and they start with the old man. It goes wrong at once. Luffy calls every blow before it comes, go right, crouch, jump, and the old man dodges them all. Alpacaman spins his blades and shows off his Alpaca Fencing, and still cannot land a single cut. At last [[hyogoro|Hyogoro]] asks for directions, and Luffy calls it: the Gifter will bring his right sword down full force. The old man slips it and knocks the Gifter down, and the crowd wonders how young he still is.',
+          it: 'Nel Sumo Inferno Alpacaman e un altro Gifter entrano nel ring contro [[monkey-d-luffy|Rufy]] e il vecchio che combatte al suo fianco, [[hyogoro|Hyogoro]]. Rufy intuisce i colpi in arrivo e dice a Hyogoro come muoversi, e il vecchio li schiva. Poi Hyogoro mostra la tecnica che Rufy sta cercando di imparare: abbatte Alpacaman senza nemmeno toccarlo.',
+          en: 'In the Sumo Inferno, Alpacaman and another Gifter step into the ring against [[monkey-d-luffy|Luffy]] and the old man fighting at his side, [[hyogoro|Hyogoro]]. Luffy reads the blows that are coming and tells Hyogoro how to move, and the old man dodges them. Then Hyogoro shows the technique Luffy is trying to learn: he brings Alpacaman down without even touching him.',
         },
       },
     },
@@ -570,18 +598,19 @@ export const wanoChronicles = {
       value: {
         title: { it: 'I buoni di un altro', en: 'Someone else’s tickets' },
         body: {
-          it: 'Nel campo di lavoro di Udon i dango si guadagnano con il lavoro della giornata, pagati in buoni, e un vecchio prigioniero troppo debole per lavorare ha mangiato bene. Il vicedirettore Daifugo, con una coda di scorpione alle spalle, sa che non può averli guadagnati. Lo picchia davanti a tutti e lo chiede ai prigionieri: potrebbero perdonare un imbroglione che mangia con i buoni di un altro? Le regole sono regole, ripetono le guardie: chi non lavora muoia di fame. Il vecchio stringe i suoi dango e non dice chi glieli ha dati, e [[monkey-d-luffy|Rufy]], che è stato lui, sta già camminando verso di loro.',
-          en: 'In the Udon labour camp dumplings are earned by the day’s work and paid out in tickets, and an old prisoner too weak to work has been eating well. The vice warden Daifugo, a scorpion’s tail behind him, knows he cannot have earned them. He beats him in front of everyone and puts it to the prisoners: could any of them forgive a cheater who eats on someone else’s tickets? Rules are rules, the guards agree: whoever cannot work should starve. The old man clutches his dumplings and will not say who gave them to him, and [[monkey-d-luffy|Luffy]], who did, is already walking towards them.',
+          it: 'Nel campo di lavoro di Udon i prigionieri mangiano quello che il lavoro frutta loro, pagato in buoni pasto. Daifugo, con una coda di scorpione alle spalle, vede che un vecchio ne ha usati più di quanti potesse guadagnarne e si mette a picchiarlo. Quei buoni glieli ha dati [[monkey-d-luffy|Rufy]], che non resta a guardare: va dritto da Daifugo ad affrontarlo.',
+          en: 'In the Udon labour camp prisoners eat what their work earns them, paid out in meal tickets. Daifugo, a scorpion’s tail behind him, sees that an old man has used more than he could have earned and starts beating him for it. The tickets came from [[monkey-d-luffy|Luffy]], who will not stand by and watch: he walks straight up to face Daifugo.',
         },
       },
     },
     {
       episode: 947,
+      chapter: 948,
       value: {
         title: { it: 'I proiettili della peste', en: 'The plague rounds' },
         body: {
-          it: 'Con la maggior parte delle guardie partite, [[babanuki|Babanuki]] dice a Daifugo di tenersi pronto e ordina ai prigionieri di tenere fermo [[monkey-d-luffy|Rufy]] con le loro mani, e loro obbediscono. Allora il vicedirettore spara a uno di loro, e in pochi istanti l’uomo brucia in tutto il corpo, e così i due che lo toccano. È una peste contagiosa, spiega Daifugo, e ha sparato per dare l’esempio: sono i proiettili della peste di [[queen|Queen]], che si diverte a costruire armi e a creare virus. Chi fa qualcosa di stupido si prende il prossimo. Dice a Rufy che lo spirito dei prigionieri è spezzato e prende di nuovo la mira, finché da una cella che nessuno apre mai non arriva una voce.',
-          en: 'With most of the guards gone, [[babanuki|Babanuki]] tells Daifugo to get it ready and orders the prisoners to hold [[monkey-d-luffy|Luffy]] down with their own hands, and they do. Then the vice warden shoots one of them, and within moments the man is burning all over, and so are the two who touch him. It is a contagious plague, Daifugo explains, and he fired to make an example: these are the plague rounds of [[queen|Queen]], who likes to build weapons and brew viruses. Whoever does something stupid gets the next one. He tells Luffy the prisoners’ spirit is broken and takes aim again, until a voice calls out of a cell that nobody ever opens.',
+          it: 'Ora che gran parte delle guardie è partita, [[babanuki|Babanuki]] ordina ai prigionieri di aiutare a fermare [[monkey-d-luffy|Rufy]], e loro obbediscono. Poi il vicedirettore Daifugo spara a uno di loro con un proiettile speciale: l’uomo comincia a bruciare, e chi lo tocca si ammala allo stesso modo. Daifugo sta prendendo di nuovo la mira quando da una delle celle arriva una voce.',
+          en: 'With most of the guards gone, [[babanuki|Babanuki]] orders the prisoners to help stop [[monkey-d-luffy|Luffy]], and they obey. Then the vice warden Daifugo shoots one of them with a special bullet: the man starts to burn, and whoever touches him falls sick the same way. Daifugo is taking aim again when a voice calls out from one of the cells.',
         },
       },
     },
@@ -591,19 +620,19 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Una nave per Onigashima', en: 'A ship for Onigashima' },
         body: {
-          it: 'Daifugo ha mangiato uno degli gnocchi di miglio di [[tama|O-Tama]], e ora la chiama padrona. Quando lei vuole seguire i samurai a Onigashima, [[speed|Speed]] le trova una nave, e Daifugo e un Gifter addomesticato partono con loro, tenendola nascosta a bordo: nessuno sa ancora da che parte stanno. Durante la traversata O-Tama si stacca gnocchi dalla guancia finché gli altri non la pregano di smettere, perché ogni gnocco è un nuovo alleato. Sull’isola i prigionieri di Udon che combattono con i samurai riconoscono il vicedirettore che li ha tormentati e gli si scagliano contro; lui chiede scusa, li prega di lasciar perdere per ora, e continua a distribuire gnocchi ai Gifter.',
-          en: 'Daifugo has eaten one of [[tama|Tama]]’s millet dumplings, and now he calls her Master. When she wants to follow the samurai to Onigashima, [[speed|Speed]] finds her a ship, and Daifugo and a tamed Gifter sail with them, keeping her hidden aboard: nobody knows yet whose side they are on. On the crossing Tama pulls dumpling after dumpling from her cheek until the others beg her to stop, because every dumpling is one more ally. On the island the Udon prisoners fighting with the samurai spot the vice warden who tormented them and go for him; he says sorry, asks them to forget it for now, and goes on feeding dumplings to the Gifters.',
+          it: 'Daifugo ha mangiato uno dei dango di [[tama|O-Tama]] e ora sta dalla sua parte. Quando la bambina chiede a [[speed|Speed]] di portarla a Onigashima, Daifugo salpa con loro insieme a un altro Gifter addomesticato, e durante il viaggio O-Tama prepara altri dango. Una volta sull’isola, Daifugo li caccia in bocca agli altri Gifter, trasformando i vecchi compagni in alleati di O-Tama.',
+          en: 'Daifugo has eaten one of [[tama|Tama]]’s dumplings and is now on her side. When the girl asks [[speed|Speed]] to take her to Onigashima, he sails with them along with another tamed Gifter, and on the way Tama makes more dumplings. Once on the island, Daifugo shoves them into the mouths of other Gifters, turning his old comrades into Tama’s allies.',
         },
       },
     },
     {
-      episode: 1040,
+      episode: 1039,
       chapter: 1018,
       value: {
-        title: { it: 'Amici preziosi', en: 'Precious friends' },
+        title: { it: 'La guardia di O-Tama', en: 'Tama’s guard' },
         body: {
-          it: 'Quando [[tama|O-Tama]] sale sul palco del Piano degli Spettacoli e chiede a ogni Gifter che ha mangiato i suoi gnocchi di abbattere [[kaido|Kaido]], Daifugo risponde subito. I Pirati delle Cento Bestie che non ne hanno mangiato uno si convincono che uccidere la bambina spezzerà l’incantesimo, e le danno la caccia. Daifugo li accoglie con la coda: Ago Mortale dello Scorpione, e sono avvelenati prima di accorgersene. Le fa da guardia e giura che nessuno toccherà la sua padrona. O-Tama lo ringrazia, chiede a lui e al Gifter al suo fianco di stare attenti e dice che per lei sono tutti e due amici preziosi. Amici, ripete Daifugo.',
-          en: 'When [[tama|Tama]] climbs onto the stage of the Performance Floor and asks every Gifter who ate her dumplings to take down [[kaido|Kaido]], Daifugo answers at once. The Beasts Pirates who never ate one decide that killing the girl will break the spell, and come for her. Daifugo meets them with his tail: Scorpion Death Needle, and they are poisoned before they know it. He stands guard over her and swears that nobody will touch his Master. Tama thanks him, asks him and the Gifter at his side to be careful, and tells them they are both precious friends to her. Friends, Daifugo repeats.',
+          it: '[[tama|O-Tama]] ha chiesto a tutti i Gifter che hanno mangiato i suoi dango di rivoltarsi contro [[kaido|Kaido]], e Daifugo è uno di loro. I Pirati delle Cento Bestie rimasti fedeli al capitano si mettono a dare la caccia alla bambina. Daifugo interviene a difenderla, e arriva anche [[speed|Speed]], che offre un passaggio per portare via il gruppo.',
+          en: '[[tama|Tama]] has called on every Gifter who ate her dumplings to turn on [[kaido|Kaido]], and Daifugo is one of them. The Beasts Pirates still loyal to their captain set out to hunt the girl down. Daifugo steps in to protect her, and [[speed|Speed]] arrives too, offering a ride to carry the group away.',
         },
       },
     },
@@ -614,19 +643,20 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Tre guai', en: 'Three troubles' },
         body: {
-          it: 'Il direttore del campo di lavoro di Udon arriva e trova che un prigioniero, [[monkey-d-luffy|Rufy]], ha preso a calci il vicedirettore [[daifugo|Daifugo]], un’offesa che si paga con la morte sul posto, e che tiene ancora testa alle guardie con le manette di kairoseki ai polsi. Babanuki chiede perché un uomo senza futuro si ostini ad allenarsi; Rufy gli propone di fargli da compagno di allenamento, e l’elefante sul petto di Babanuki risponde con uno starnuto che esplode come una cannonata. Poi viene a sapere che lo spettacolo di [[queen|Queen]] è già cominciato. Quando Queen gli chiede di mettere in classifica i suoi guai, li elenca: [[eustass-kid|Kidd]] è evaso; le chiavi delle manette sono state rubate; e al primo posto, Cappello di Paglia sta scappando proprio adesso.',
-          en: 'The warden of the Udon labour camp arrives to find that a prisoner, [[monkey-d-luffy|Luffy]], has kicked the vice warden [[daifugo|Daifugo]], an offence punished by death on the spot, and that he is still fighting off the guards in Seastone cuffs. Babanuki asks why a man with no future bothers to train; Luffy asks him to be his sparring partner, and the elephant on Babanuki’s chest answers with a sneeze that goes off like a cannon, Elephant’s Marchoo. Then he hears that [[queen|Queen]]’s show has already begun. Asked to rank his troubles, he counts them off: [[eustass-kid|Kid]] has escaped; the keys to the cuffs have been stolen; and, at number one, Straw Hat Luffy is on the run right now.',
+          it: 'Il direttore del campo di lavoro di Udon trova che un prigioniero, [[monkey-d-luffy|Rufy]], ha preso a calci il vicedirettore [[daifugo|Daifugo]] e tiene testa alle guardie nonostante le manette di kairoseki. L’elefante di Babanuki starnutisce una cannonata che scaraventa Rufy all’indietro. Poi arriva [[queen|Queen]], e il direttore ha tre brutte notizie per lui: [[eustass-kid|Kidd]] è evaso, le chiavi delle manette sono state rubate e Rufy sta cercando di scappare proprio adesso.',
+          en: 'The warden of the Udon labour camp finds that a prisoner, [[monkey-d-luffy|Luffy]], has kicked the vice warden [[daifugo|Daifugo]] and is holding off the guards despite his Seastone cuffs. Babanuki’s elephant sneezes a cannonball of a blast that knocks Luffy back. Then [[queen|Queen]] arrives, and the warden has three pieces of bad news for him: [[eustass-kid|Kid]] has escaped, the keys to the cuffs have been stolen, and Luffy is trying to escape right now.',
         },
       },
     },
     {
       episode: 945,
       chapter: 946,
+      source: 'chapter',
       value: {
         title: { it: 'Non per il cibo', en: 'Not over food' },
         body: {
-          it: '[[charlotte-linlin|Big Mom]] entra nel campo di lavoro di Udon pretendendo zuppa di fagioli rossi, e [[queen|Queen]], che quella zuppa la considera sua, è pronto a battersi con lei per averla. Babanuki lo prega di aspettare: litigare con Big Mom per il cibo vuol dire guai seri. Queen non lo ascolta, e lei lo mette fuori combattimento in due colpi. Quando i suoi uomini chiedono di aprire il fuoco, Babanuki risponde di no, non bisogna provocarla, e chiede invece gli ordini di [[kaido|Kaido]]; ma i lumacofoni non riescono a collegarsi, e nessuno riesce a raggiungere Onigashima. Poi una guardia gli porta la notizia peggiore: la pentola di zuppa verso cui lei si sta dirigendo è vuota.',
-          en: '[[charlotte-linlin|Big Mom]] walks into the Udon labour camp demanding red bean soup, and [[queen|Queen]], who counts that soup as his own, is ready to fight her for it. Babanuki begs him to wait: picking a fight with Big Mom over food means serious trouble. Queen does not listen, and she knocks him out in two blows. When his men ask to open fire, Babanuki says no, they must not provoke her, and asks for [[kaido|Kaido]]’s orders instead; but the transponder snails cannot get through, and nobody can reach Onigashima. Then a guard brings him the worst news of all: the pot of soup she is heading for is empty.',
+          it: '[[charlotte-linlin|Big Mom]] entra nel campo di lavoro di Udon pretendendo zuppa di fagioli rossi, e [[queen|Queen]] non vuole dividere la sua. Babanuki cerca di fargli capire che battersi con lei per il cibo è una pessima idea, ma Queen la affronta lo stesso e finisce scagliato contro un muro. Babanuki dice allora ai suoi uomini di non provocarla finché non arrivano ordini da [[kaido|Kaido]]. I lumacofoni, però, non funzionano.',
+          en: '[[charlotte-linlin|Big Mom]] walks into the Udon labour camp demanding red bean soup, and [[queen|Queen]] will not share his. Babanuki tries to make him see that fighting her over food is a very bad idea, but Queen takes her on anyway and ends up hurled into a wall. Babanuki then tells his men not to provoke her until orders come from [[kaido|Kaido]]. The transponder snails, however, are not working.',
         },
       },
     },
@@ -634,10 +664,13 @@ export const wanoChronicles = {
       episode: 949,
       chapter: 949,
       value: {
-        title: { it: 'Il colpo della peste', en: 'The Plague Shot' },
+        title: {
+          it: 'Un proiettile carico di virus',
+          en: 'A shell full of virus',
+        },
         body: {
-          it: 'I prigionieri esitano: [[monkey-d-luffy|Rufy]] si è lasciato toccare dagli infetti, giura che la peste non gli fa niente e chiede loro se stanno con lui o con [[kaido|Kaido]]. Babanuki decide che un solo colpo in mezzo a loro basterà a ribaltare la situazione. Carica nella proboscide del suo elefante un colpo della peste, tutto il virus dei proiettili della peste in un proiettile solo, per spararlo con uno starnuto gigante, mentre le sue stesse guardie lo supplicano di non farlo. Rufy lo vede arrivare, si avvicina e gli annoda la proboscide. Il colpo esplode dentro Babanuki, che crolla, e i prigionieri, a cui Rufy lascia il resto, si rivoltano contro le guardie.',
-          en: 'The prisoners are wavering: [[monkey-d-luffy|Luffy]] has let the infected touch him, swears the plague is not affecting him at all, and asks them whether they side with him or with [[kaido|Kaido]]. Babanuki decides that one shot into the middle of them will turn the tide back. He loads a Plague Shot, the virus of the plague rounds packed into a single shell, into his elephant’s trunk to fire it with a giant sneeze, while his own guards beg him not to. Luffy sees it coming, walks up and ties the trunk in a knot. The shot goes off inside Babanuki, who drops, and the prisoners, left to finish the job, rise against their guards.',
+          it: '[[monkey-d-luffy|Rufy]] abbraccia i prigionieri infetti, prende il virus su di sé e li invita a scegliere tra lui e [[kaido|Kaido]]. Babanuki decide di sistemare tutta la folla in un colpo solo: infila nella proboscide del suo elefante un proiettile che contiene duecento volte il virus di un colpo normale, pronto a spararlo con uno starnuto. Rufy annoda la proboscide, il proiettile esplode dentro Babanuki e lui crolla. I prigionieri si rivoltano contro [[daifugo|Daifugo]].',
+          en: '[[monkey-d-luffy|Luffy]] wraps his arms around the infected prisoners, takes the virus on himself and asks them to choose between him and [[kaido|Kaido]]. Babanuki decides to deal with the whole crowd at once: he puts a shell holding two hundred times the virus of a single bullet into his elephant’s trunk, ready to sneeze it out. Luffy ties the trunk in a knot, the shell goes off inside Babanuki, and he drops. The prisoners turn on [[daifugo|Daifugo]].',
         },
       },
     },
@@ -647,8 +680,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Tutto tranquillo a Udon', en: 'All quiet in Udon' },
         body: {
-          it: 'A Onigashima [[queen|Queen]] cerca una scusa qualsiasi per allontanarsi dallo scontro tra [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]] quando squilla il suo lumacofono: è Babanuki, direttore del campo di Udon, che chiama ora che la linea è tornata. [[monkey-d-luffy|Cappello di Paglia Rufy]], [[eustass-kid|Capitan Kidd]] e gli altri teppisti sono tutti tranquilli dietro le sbarre, riferisce; non serve mandare nessuno. Quando riattacca, chiede se è andato bene. È andato benissimo: sta parlando con [[tama|O-Tama]], che dopo la sua sconfitta gli ha dato uno dei suoi gnocchi di miglio, e ora lui la chiama padrona. Fuori da Udon, tutti credono che migliaia di prigionieri se ne stiano buoni nelle loro celle.',
-          en: 'On Onigashima [[queen|Queen]] is looking for any excuse to get away from the fight between [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]] when his transponder snail rings: it is Babanuki, chief warden of Udon, calling now that the line works again. [[monkey-d-luffy|Straw Hat Luffy]], [[eustass-kid|Captain Kid]] and the other hoodlums are all quietly behind bars, he reports; there is no need to send anyone. When he hangs up, he asks whether that was all right. It was: he is talking to [[tama|Tama]], who fed him one of her millet dumplings after his defeat, and he now calls her Master. Outside Udon, everyone believes thousands of prisoners are sitting quietly in their cells.',
+          it: 'A Onigashima [[queen|Queen]] cerca una scusa qualsiasi per allontanarsi dallo scontro tra [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]], quando riceve una chiamata da Udon: è Babanuki, e gli assicura che là è tutto sotto controllo. Non è vero. Dopo la sua sconfitta [[tama|O-Tama]] gli ha dato uno dei suoi dango, e ora il direttore fa quello che vuole lei.',
+          en: 'On Onigashima [[queen|Queen]] is looking for any excuse to get away from the fight between [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]] when a call comes in from Udon: it is Babanuki, assuring him that everything there is under control. It is not true. After his defeat [[tama|Tama]] fed him one of her dumplings, and now the warden does what she wants.',
         },
       },
     },
@@ -659,8 +692,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Le chiavi rubate', en: 'The stolen keys' },
         body: {
-          it: 'Nella torre di comando del campo di lavoro di Udon le chiavi delle manette di kairoseki che portano i prigionieri con un frutto del diavolo sono chiuse in una cassaforte, perché se quei prigionieri si liberassero e si ribellassero le guardie ci rimetterebbero la testa. Poi a Solitaire, una delle vicedirettrici, viene riferito che le chiavi sono state rubate. L’unico testimone è una guardia con il corpo da granchio che può camminare solo di lato: un uomo con una faccia grande gli ha detto di mettere nella cassaforte una chiave falsa, e lui ci è cascato. Solitaire gli dice che come guardia non serve a niente, e ordina di perquisire la torre da cima a fondo, soffitta compresa: il ladro dev’essere ancora dentro.',
-          en: 'In the Executive Tower of the Udon labour camp the keys to the Seastone cuffs worn by the prisoners with devil fruits are kept in a safe, because if those prisoners ever freed themselves and rose up, the guards’ heads would roll. Then Solitaire, one of the vice wardens, is told that the keys have been stolen. The only witness is a guard with a crab’s body who can walk only sideways: a man with a big face told him to put a fake key in the safe, and he fell for it. Solitaire tells him he is useless as a guard and orders the tower searched high and low, even the attic: the thief must still be inside.',
+          it: 'Nella torre di comando del campo di lavoro di Udon sono custodite le chiavi delle manette di kairoseki dei prigionieri. Poi a Solitaire, una vicedirettrice con il potere di una scimmia, arriva la notizia che un ladro se le è portate via. Lei se la prende con le guardie che se le sono lasciate scappare e le rimprovera per la loro incapacità.',
+          en: 'The keys to the prisoners’ Seastone cuffs are kept in the Executive Tower of the Udon labour camp. Then word reaches Solitaire, a vice warden with the power of a monkey, that a thief has got away with them. She turns on the guards who let it happen and scolds them for their incompetence.',
         },
       },
     },
@@ -668,32 +701,23 @@ export const wanoChronicles = {
   'daikoku': [
     {
       episode: 928,
+      chapter: 933,
       value: {
         title: { it: 'Prima c’è l’intruso', en: 'The intruder comes first' },
         body: {
-          it: 'Al banchetto dello shogun l’oiran [[komurasaki|Komurasaki]] ha sfidato [[kurozumi-orochi|Orochi]], e lui, trasformato in un serpente dalle molte teste, la stringe tra le fauci. Gli ospiti si rivolgono a Daikoku: se i ninja sono lì, che fermino lo shogun e salvino l’oiran. Lui risponde che lo shogun è libero e che nulla lo lega; più importante è l’intruso nel castello, e gli ospiti capiscono che parla della nuova geisha, Orobi. Poi uno scheletro attraversa la sala fluttuando, e [[fujin|Fujin]] e [[raijin|Raijin]] gli scappano davanti urlando di una maledizione. Il fantasma è [[brook|Brook]], la geisha è [[nico-robin|Robin]], e una mano gigante fatta delle sue braccia spazza via i ninja.',
-          en: 'At the shogun’s banquet the oiran [[komurasaki|Komurasaki]] has defied [[kurozumi-orochi|Orochi]], and he has turned into a many-headed serpent and caught her in his jaws. The guests turn to Daikoku: if the ninja are here, stop the shogun, save the oiran. He answers that the shogun is free and nothing binds him; what matters more is the invader in the castle, and the guests realise he means the new geisha, Orobi. Then a skeleton comes floating through the hall, and [[fujin|Fujin]] and [[raijin|Raijin]] run from it screaming about a curse. The ghost is [[brook|Brook]], the geisha is [[nico-robin|Robin]], and a giant hand made of her arms sweeps the ninja aside.',
-        },
-      },
-    },
-    {
-      episode: 943,
-      chapter: 945,
-      value: {
-        title: { it: 'Inseguite quella donna', en: 'Chase that woman' },
-        body: {
-          it: 'Dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] la piazza è diventata un campo di battaglia: [[roronoa-zoro|Zoro]] incrocia le spade con [[kyoshiro|Kyoshiro]] e [[sanji|Sanji]] tiene testa a [[x-drake|Drake]]. Poi arriva l’Oniwabanshu, che chiama il ronin con il suo vero nome, Roronoa Zoro dei Pirati di Cappello di Paglia, e dice che [[basil-hawkins|Hawkins]] aveva ragione: a Wano c’è tutta la ciurma. Nella confusione Daikoku nota una donna tra la folla e si ricorda che era con Zorojuro. Manda [[fujin|Fujin]] e [[raijin|Raijin]] a prenderla. L’hanno quasi raggiunta quando Zoro si mette in mezzo, e per i ninja è la prova che cercavano: se la protegge, è dei suoi.',
-          en: 'After [[shimotsuki-yasuie|Yasuie]]’s execution the square has turned into a battlefield: [[roronoa-zoro|Zoro]] is crossing swords with [[kyoshiro|Kyoshiro]] and [[sanji|Sanji]] is holding off [[x-drake|Drake]]. Then the Oniwabanshu arrive, calling the ronin by his real name, Roronoa Zoro of the Straw Hat Pirates, and saying [[basil-hawkins|Hawkins]] was right that the whole crew is in Wano. In the confusion Daikoku spots a woman in the crowd and remembers that she was with Zorojuro. He sends [[fujin|Fujin]] and [[raijin|Raijin]] after her. They have all but caught her when Zoro cuts in, and for the ninja that is the proof they wanted: if he protects her, she is one of his.',
+          it: 'Al banchetto dello shogun l’oiran [[komurasaki|Komurasaki]] ha rifiutato di chiedere scusa a [[kurozumi-orochi|Orochi]], e lui, trasformato in un serpente a otto teste, la stringe tra le fauci. A Daikoku chiedono di fermare la furia dello shogun, e lui rifiuta: lui e gli altri ninja devono pensare a un’intrusa, la geisha Orobi, che in realtà è [[nico-robin|Robin]]. Poi compare un fantasma: è l’anima di [[brook|Brook]]. Quasi tutti i ninja scappano spaventati, e Robin ne respinge alcuni con il potere del suo frutto del diavolo.',
+          en: 'At the shogun’s banquet the oiran [[komurasaki|Komurasaki]] has refused to apologise to [[kurozumi-orochi|Orochi]], and he, turned into an eight-headed serpent, seizes her in his jaws. Daikoku is asked to stop the rampage and refuses: he and the other ninja are busy with an intruder, the geisha Orobi, who is really [[nico-robin|Robin]]. Then a ghost appears: it is the soul of [[brook|Brook]]. Most of the ninja are scared off, and Robin fights some of them off with her devil fruit power.',
         },
       },
     },
     {
       episode: 1023,
+      chapter: 1007,
       value: {
-        title: { it: 'Lo yakuza leggendario', en: 'The legendary yakuza' },
+        title: { it: 'Tra gli sconfitti', en: 'Among the beaten' },
         body: {
-          it: 'Da quando [[kaido|Kaido]] ha decapitato lo shogun, l’Oniwabanshu combatte per i Pirati delle Cento Bestie, e a Onigashima si schiera contro i samurai dell’assalto mentre il virus Ice Oni di [[queen|Queen]] contagia entrambe le parti. Poi [[hyogoro|Hyogoro]] tocca il virus e, invece di diventare un oni, torna l’uomo forte che era ai tempi in cui Kaido voleva arruolarlo. Vuole abbattere i loro capi prima che il virus lo prenda, e un solo colpo del suo Stile a una spada del Fiore lascia a terra quasi tutto l’Oniwabanshu e il Mimawarigumi. Tra i caduti qualcuno chiama Daikoku, e poi il capitano [[hotei|Hotei]]: è questo che sa fare lo yakuza leggendario?',
-          en: 'Since [[kaido|Kaido]] beheaded the shogun, the Oniwabanshu fight for the Beasts Pirates, and on Onigashima they stand against the samurai of the raid while [[queen|Queen]]’s Ice Oni virus spreads through both sides. Then [[hyogoro|Hyogoro]] touches the virus and, instead of turning into an oni, is back to the strong man he was in the days when Kaido tried to recruit him. He means to cut down their leaders before the virus takes him, and a single stroke of his One-Sword Style of the Flower leaves most of the Oniwabanshu and the Mimawarigumi on the floor. Among the fallen someone calls out for Daikoku, then for Captain [[hotei|Hotei]]: is this what the legendary yakuza can do?',
+          it: 'Da quando [[kaido|Kaido]] ha decapitato lo shogun, l’Oniwabanshu serve i Pirati delle Cento Bestie, e a Onigashima combatte contro i samurai dell’assalto mentre il virus Ice Oni di [[queen|Queen]] si diffonde. Anche [[hyogoro|Hyogoro]] viene contagiato, e con le ultime forze si scaglia contro i nemici. Quando ha finito, l’Oniwabanshu e il Mimawarigumi sono quasi al completo a terra, e Daikoku è tra gli sconfitti.',
+          en: 'Since [[kaido|Kaido]] beheaded the shogun, the Oniwabanshu have served the Beasts Pirates, and on Onigashima they fight the samurai of the raid while [[queen|Queen]]’s Ice Oni virus spreads. [[hyogoro|Hyogoro]] is infected too, and with the last of his strength he goes after the enemy. By the time he is done, nearly all of the Oniwabanshu and the Mimawarigumi lie beaten, and Daikoku is one of them.',
         },
       },
     },
@@ -701,11 +725,15 @@ export const wanoChronicles = {
   'raijin': [
     {
       episode: 928,
+      chapter: 933,
       value: {
-        title: { it: 'Che tu sia maledetto', en: 'A curse on you' },
+        title: {
+          it: 'Uno scheletro al castello',
+          en: 'A skeleton in the castle',
+        },
         body: {
-          it: 'L’intrusa che l’Oniwabanshu aveva messo alle strette in una stanza del castello di [[kurozumi-orochi|Orochi]] si è dissolta tra le loro mani, e i ninja si sono sparpagliati per il banchetto a cercare la vera geisha. In un corridoio Raijin e [[fujin|Fujin]] trovano qualcosa di peggio: uno scheletro che attraversa il muro fluttuando e augura loro una maledizione. Tornano di corsa nella sala urlando che i gashadokuro esistono davvero, e un compagno chiede che cosa stiano combinando. Il fantasma è l’anima di [[brook|Brook]], uscita dal corpo per proteggere [[nico-robin|Robin]], e per un po’ tiene in fuga tutti i ninja del castello, finché non si accorgono che non attacca mai.',
-          en: 'The intruder the Oniwabanshu had cornered in a back room of [[kurozumi-orochi|Orochi]]’s castle melted away in their hands, and the ninja have scattered through the banquet to find the real geisha. In a corridor Raijin and [[fujin|Fujin]] meet something worse: a skeleton floating through the wall, wishing a curse on them. They run back into the hall shouting that the gashadokuro really exist, and a comrade demands to know what they are doing. The ghost is [[brook|Brook]]’s soul, out of his body to protect [[nico-robin|Robin]], and for a while it keeps every ninja in the castle on the run, until they notice that it never actually attacks.',
+          it: 'La geisha che l’Oniwabanshu aveva messo alle strette nel castello di [[kurozumi-orochi|Orochi]] si è dissolta quando i ninja l’hanno attaccata, e loro si sono divisi per trovare quella vera. Durante la ricerca Raijin e [[fujin|Fujin]] incontrano qualcosa di peggio, uno scheletro fluttuante che scambiano per un fantasma. Scappano, e anche gli altri si spaventano. È l’anima di [[brook|Brook]], uscita per proteggere [[nico-robin|Robin]], e alla fine i ninja si accorgono che non li attacca.',
+          en: 'The geisha the Oniwabanshu had cornered in [[kurozumi-orochi|Orochi]]’s castle fell apart when they attacked her, and the ninja have split up to find the real one. While searching, Raijin and [[fujin|Fujin]] meet something worse, a floating skeleton that they take for a ghost. They run from it, and the others take fright too. It is the soul of [[brook|Brook]], out to protect [[nico-robin|Robin]], and in the end the ninja realise that it is not attacking them.',
         },
       },
     },
@@ -713,10 +741,10 @@ export const wanoChronicles = {
       episode: 943,
       chapter: 945,
       value: {
-        title: { it: 'L’alleata di Zoro', en: 'Zoro’s ally' },
+        title: { it: 'Il suo grido', en: 'Her scream' },
         body: {
-          it: 'Dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] i Cappello di Paglia combattono in piazza contro gli uomini di [[kurozumi-orochi|Orochi]], e nella confusione [[daikoku|Daikoku]] indica una donna che era con Zorojuro e manda Raijin e [[fujin|Fujin]] a prenderla. I due ninja la inseguono tra la folla e l’hanno quasi afferrata quando arriva [[roronoa-zoro|Zoro]] e si avventa su Raijin. Per i ninja quel colpo chiude la questione: se il ronin la protegge, lei è sua alleata. Zoro non si ferma a discutere, e la porta via al sicuro.',
-          en: 'After [[shimotsuki-yasuie|Yasuie]]’s execution the Straw Hats are fighting [[kurozumi-orochi|Orochi]]’s men in the square, and in the confusion [[daikoku|Daikoku]] points out a woman who had been with Zorojuro and sends Raijin and [[fujin|Fujin]] after her. The two ninja chase her through the crowd and have her all but caught when [[roronoa-zoro|Zoro]] arrives and strikes at Raijin. For the ninja the blow settles it: if the ronin is protecting her, she must be his ally. Zoro does not stay to argue, and takes her away to safety.',
+          it: 'Dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] i Cappello di Paglia combattono contro gli uomini di [[kurozumi-orochi|Orochi]], e nella lotta entra anche l’Oniwabanshu. Raijin e [[fujin|Fujin]] si avventano su [[kozuki-hiyori|Hiyori]], e il grido di lei si sente in mezzo allo scontro. [[roronoa-zoro|Zoro]] la raggiunge per primo: allontana Raijin e la porta al sicuro.',
+          en: 'After [[shimotsuki-yasuie|Yasuie]]’s execution the Straw Hats are fighting [[kurozumi-orochi|Orochi]]’s men, and the Oniwabanshu join in. Raijin and [[fujin|Fujin]] go for [[kozuki-hiyori|Hiyori]], and her scream is heard across the fight. [[roronoa-zoro|Zoro]] is the first to reach her: he drives Raijin away from her and carries her out of danger.',
         },
       },
     },
@@ -724,11 +752,12 @@ export const wanoChronicles = {
   'fujin': [
     {
       episode: 928,
+      chapter: 933,
       value: {
-        title: { it: 'Il gashadokuro esiste', en: 'The gashadokuro are real' },
+        title: { it: 'Paura di un fantasma', en: 'Afraid of a ghost' },
         body: {
-          it: 'Fujin è tra i ninja che hanno sorpreso la nuova geisha, Orobi, in una stanza del castello di [[kurozumi-orochi|Orochi]], e l’hanno vista dissolversi appena l’hanno presa. Mentre cercano la vera geisha nel banchetto, lui e [[raijin|Raijin]] si trovano davanti uno scheletro che fluttua nel corridoio e augura loro una maledizione. Scappano urlando nella sala, dove l’oiran è tra le fauci dello shogun, e mettono in fuga anche gli altri ninja. Lo scheletro è [[brook|Brook]], la geisha è [[nico-robin|Robin]], e i ninja capiscono solo tardi che il fantasma non attacca nessuno.',
-          en: 'Fujin is one of the ninja who caught the new geisha, Orobi, in a back room of [[kurozumi-orochi|Orochi]]’s castle, and saw her dissolve the moment they seized her. While they search the banquet for the real geisha, he and [[raijin|Raijin]] come face to face with a skeleton floating down the corridor and wishing a curse on them. They flee screaming into the hall, where the oiran is in the shogun’s jaws, and set the other ninja running too. The skeleton is [[brook|Brook]], the geisha is [[nico-robin|Robin]], and the ninja realise only late that the ghost attacks nobody.',
+          it: 'Fujin è tra i ninja che hanno attaccato la geisha in una stanza del castello di [[kurozumi-orochi|Orochi]] e l’hanno vista dissolversi: era solo un doppio di [[nico-robin|Robin]]. Mentre cercano quella vera, lui e [[raijin|Raijin]] si imbattono in uno scheletro fluttuante, l’anima di [[brook|Brook]], e lo scambiano per un fantasma. La loro fuga fa scappare anche gli altri ninja.',
+          en: 'Fujin is one of the ninja who attacked the geisha in a room of [[kurozumi-orochi|Orochi]]’s castle and saw her fall apart: it was only a double of [[nico-robin|Robin]]. While they look for the real one, he and [[raijin|Raijin]] run into a floating skeleton, the soul of [[brook|Brook]], and take it for a ghost. Their flight sets the other ninja running as well.',
         },
       },
     },
@@ -736,10 +765,10 @@ export const wanoChronicles = {
       episode: 943,
       chapter: 945,
       value: {
-        title: { it: 'La donna di Zorojuro', en: 'Zorojuro’s woman' },
+        title: { it: 'In due su Hiyori', en: 'Two after Hiyori' },
         body: {
-          it: 'In piazza, dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]], l’Oniwabanshu ha appena dato un nome al ronin che combatte contro [[kyoshiro|Kyoshiro]]: è Roronoa Zoro dei Pirati di Cappello di Paglia. [[daikoku|Daikoku]] nota tra la folla una donna che era con lui e ordina a Fujin e a [[raijin|Raijin]] di inseguirla. I due la braccano tra la gente e stanno per prenderla quando [[roronoa-zoro|Zoro]] piomba su di loro. Se la protegge, dicono i ninja, allora è sua alleata; Zoro la porta via senza rispondere.',
-          en: 'In the square after [[shimotsuki-yasuie|Yasuie]]’s execution, the Oniwabanshu have just put a name to the ronin fighting [[kyoshiro|Kyoshiro]]: he is Roronoa Zoro of the Straw Hat Pirates. [[daikoku|Daikoku]] spots a woman in the crowd who had been with him and orders Fujin and [[raijin|Raijin]] to chase her. The two hunt her down through the crowd and are about to take her when [[roronoa-zoro|Zoro]] comes down on them. If he is protecting her, the ninja say, then she is his ally; Zoro carries her off without answering.',
+          it: 'L’Oniwabanshu arriva nello scontro scoppiato dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] e, grazie a [[basil-hawkins|Hawkins]], riconosce i Pirati di Cappello di Paglia. Fujin e [[raijin|Raijin]] attaccano [[kozuki-hiyori|Hiyori]], che grida. Prima che i due possano fare altro, [[roronoa-zoro|Zoro]] la raggiunge e la porta al sicuro.',
+          en: 'The Oniwabanshu reach the fight that has broken out after [[shimotsuki-yasuie|Yasuie]]’s execution and, with [[basil-hawkins|Hawkins]]’s help, recognise the Straw Hat Pirates. Fujin and [[raijin|Raijin]] attack [[kozuki-hiyori|Hiyori]], who screams. Before the two of them can do more, [[roronoa-zoro|Zoro]] gets to her and takes her away to safety.',
         },
       },
     },
@@ -752,21 +781,35 @@ export const wanoChronicles = {
           en: 'The shogun’s hunting party',
         },
         body: {
-          it: '[[roronoa-zoro|Zoro]] e la donna che ha salvato sono fuggiti dalla capitale, e [[kurozumi-orochi|Orochi]] ha mandato i suoi ninja a stanarli. Nel bosco la battuta di caccia li raggiunge, e Zoro manda avanti lei e resta a vedersela con loro. Fujin guida il branco e gli sbarra la strada con una lama corta in ciascuna mano. Zoro abbatte i ninja uno dopo l’altro e poi anche lui, e riparte chiedendosi quanti ce ne siano ancora. Al castello Orochi va su tutte le furie perché se li sono lasciati scappare, e dice a [[fukurokuju|Fukurokuju]] di essere deluso da loro.',
-          en: '[[roronoa-zoro|Zoro]] and the woman he rescued have fled the capital, and [[kurozumi-orochi|Orochi]] has sent his ninja to run them down. In the woods the hunting party catches up, and Zoro sends her on ahead and stays to deal with them. Fujin leads the pack and bars his way, a short blade in each hand. Zoro cuts through the ninja one after another and then through Fujin, and walks on wondering how many of them there are. At the castle Orochi rages that they let the pair get away, and tells [[fukurokuju|Fukurokuju]] he is disappointed in them.',
+          it: 'I ninja di [[fukurokuju|Fukurokuju]] raggiungono [[roronoa-zoro|Zoro]] e [[kozuki-hiyori|Hiyori]]. Zoro ne abbatte quasi tutti senza troppa fatica, finché gli sbarra la strada uno più forte: Fujin. Zoro stende anche lui, e i due se ne vanno. [[kurozumi-orochi|Orochi]] è furioso perché Zoro gli è sfuggito, e se la prende con Fukurokuju.',
+          en: '[[fukurokuju|Fukurokuju]]’s ninja catch up with [[roronoa-zoro|Zoro]] and [[kozuki-hiyori|Hiyori]]. Zoro cuts down most of them without much trouble, until a stronger one stands in his way: Fujin. Zoro fells him too, and the pair get away. [[kurozumi-orochi|Orochi]] is furious that Zoro has escaped, and takes it out on Fukurokuju.',
         },
       },
     },
   ],
   'hotei': [
     {
-      episode: 1023,
-      chapter: 1007,
+      episode: 995,
+      chapter: 986,
       value: {
-        title: { it: 'Il capitano Hotei', en: 'Captain Hotei' },
+        title: { it: 'Un nuovo padrone', en: 'A new master' },
         body: {
-          it: 'Quando [[kaido|Kaido]] ha decapitato [[kurozumi-orochi|Orochi]] e ha dato ai suoi uomini la scelta tra morire con il loro signore o unirsi a lui, il capitano dei samurai con gli occhiali scuri non ha esitato: dopo che [[fukurokuju|Fukurokuju]] ha offerto i ninja, lui ha messo al servizio dell’Imperatore la forza dei samurai di Wano, e [[hyogoro|Hyogoro]] ha detto che non meritano di chiamarsi samurai. Ora il Mimawarigumi combatte a Onigashima accanto all’Oniwabanshu, e quando Hyogoro, contagiato dal virus di [[queen|Queen]], torna nel pieno delle forze e decide di abbattere i loro capi, i samurai dello shogun lo sfidano. Basta un colpo dello Stile a una spada del Fiore. Tra i caduti qualcuno chiama [[daikoku|Daikoku]], e poi il capitano Hotei.',
-          en: 'When [[kaido|Kaido]] beheaded [[kurozumi-orochi|Orochi]] and gave his men the choice of dying with their lord or joining him, the samurai captain in dark glasses did not hesitate: after [[fukurokuju|Fukurokuju]] offered up the ninja, he put Wano’s samurai force at the Emperor’s service, and [[hyogoro|Hyogoro]] said they did not deserve to be called samurai. Now the Mimawarigumi fight beside the Oniwabanshu on Onigashima, and when Hyogoro, infected by [[queen|Queen]]’s virus, comes back in his prime and sets out to cut down their leaders, the shogun’s samurai challenge him. One stroke of the One-Sword Style of the Flower is enough. Among the fallen someone calls out for [[daikoku|Daikoku]], and then for Captain Hotei.',
+          it: '[[kaido|Kaido]] ha appena decapitato [[kurozumi-orochi|Orochi]], e mette gli uomini dello shogun davanti a una scelta: unirsi alla sua ciurma o morire. [[fukurokuju|Fukurokuju]] risponde per i ninja. Per i samurai del Mimawarigumi parla il loro capitano, l’uomo con gli occhiali scuri: Hotei non esita a metterli al servizio dell’Imperatore. [[hyogoro|Hyogoro]] è indignato nel vedere lo shogun abbandonato così in fretta.',
+          en: '[[kaido|Kaido]] has just beheaded [[kurozumi-orochi|Orochi]], and he gives the shogun’s men a choice: join his crew or die. [[fukurokuju|Fukurokuju]] answers for the ninja. For the samurai of the Mimawarigumi it is their captain, the man in dark glasses, who speaks: Hotei does not hesitate to put them at the Emperor’s service. [[hyogoro|Hyogoro]] is outraged to see the shogun abandoned so readily.',
+        },
+      },
+    },
+    {
+      episode: 1022,
+      chapter: 1006,
+      value: {
+        title: {
+          it: 'Sconfitto con i suoi samurai',
+          en: 'Beaten with his samurai',
+        },
+        body: {
+          it: 'A Onigashima il Mimawarigumi combatte ormai per i Pirati delle Cento Bestie, mentre il virus Ice Oni di [[queen|Queen]] si diffonde nel salone. [[hyogoro|Hyogoro]] è contagiato, e vuole spendere le ultime forze contro i nemici prima che il virus lo domini. I samurai di Hotei si scontrano con lui, e lui li batte tutti, capitano compreso.',
+          en: 'On Onigashima the Mimawarigumi now fight for the Beasts Pirates, while [[queen|Queen]]’s Ice Oni virus spreads through the hall. [[hyogoro|Hyogoro]] is infected, and means to spend the last of his strength on the enemy before the virus takes him over. Hotei’s samurai come up against him, and he beats every one of them, their captain included.',
         },
       },
     },
@@ -777,8 +820,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Cadono insieme', en: 'They fall together' },
         body: {
-          it: 'Inseguendo [[nico-robin|Robin]] per la fortezza di [[kaido|Kaido]], i due agenti mascherati del CP0 incontrano in un sotterraneo [[izo|Izo]], che sanguina da una pugnalata. Gli propongono di fare finta di non essersi visti: i superstiti dei Pirati di Barbabianca possono aspettare, i loro affari sono con i Cappello di Paglia. Izo non li lascia passare. I due lo travolgono con il Soru e lo Shigan, ma lui aveva deciso fin dall’inizio di dare la vita in cambio: mentre Maha gli pianta un dito nel petto, Izo gli spara, e cadono insieme. Il compagno di Maha grida il suo nome, maledice Izo e prosegue da solo.',
-          en: 'Chasing [[nico-robin|Robin]] through [[kaido|Kaido]]’s fortress, the two masked agents of CP0 meet [[izo|Izo]] in a basement, bleeding from a stab wound. They offer to pretend they never saw each other: the remnants of the Whitebeard Pirates can wait, their business is with the Straw Hats. Izo will not let them pass. The two of them beat him down with Soru and Shigan, but he had meant to trade his life from the start: as Maha drives a finger into his chest, Izo shoots him, and they fall together. Maha’s partner shouts his name, curses Izo and goes on alone.',
+          it: 'Mentre inseguono [[nico-robin|Robin]] nella fortezza di [[kaido|Kaido]], i due agenti mascherati del CP0 si imbattono in [[izo|Izo]] in un sotterraneo. Sono disposti a ignorarlo, perché cercano i pirati di Cappello di Paglia, ma Izo non li lascia passare. I due lo sopraffanno, ma lui è deciso a portarne uno con sé: Maha lo colpisce con uno Shigan nello stesso istante in cui Izo spara a Maha, e cadono insieme. Il compagno di Maha prosegue da solo.',
+          en: 'Chasing [[nico-robin|Robin]] through [[kaido|Kaido]]’s fortress, the two masked agents of CP0 run into [[izo|Izo]] in a basement. They are ready to ignore him, since it is the Straw Hats they are after, but Izo will not let them pass. The two of them overpower him, but he means to take one of them down with him: Maha hits him with a Shigan just as Izo’s shot hits Maha, and they fall together. Maha’s partner goes on alone.',
         },
       },
     },
@@ -802,12 +845,12 @@ export const wanoChronicles = {
     GIRL_IN_FIRE,
     {
       episode: 935,
-      chapter: 943,
+      chapter: 938,
       value: {
         title: { it: 'Il segreto dell’oiran', en: 'The oiran’s secret' },
         body: {
-          it: 'Colpita da [[kyoshiro|Kyoshiro]] al banchetto dello shogun e pianta da tutta la capitale, l’oiran [[komurasaki|Komurasaki]] è viva, e fugge con [[toko|O-Toko]] dal sicario mandato a ucciderle. Sul ponte di Ringo [[roronoa-zoro|Zoro]] abbatte l’assassino e crolla con una lama nella spalla. In una capanna del cimitero settentrionale lei gli cura la ferita con l’olio di rospo, lo trattiene quando vuole inseguire [[gyukimaru|Gyukimaru]] e Shusui, e gli dà da mangiare. Hanno fatto infuriare [[kurozumi-orochi|Orochi]], spiega, e a Wano questo vuol dire morire. Poi gli confida un segreto: cerca il fratello maggiore da cui è stata separata anni fa, [[momonosuke|Kozuki Momonosuke]]. Lei è sua sorella, Hiyori.',
-          en: 'Cut down by [[kyoshiro|Kyoshiro]] at the shogun’s banquet and mourned by the whole capital, the oiran [[komurasaki|Komurasaki]] is alive, running with [[toko|Toko]] from the assassin sent after them. On the bridge at Ringo [[roronoa-zoro|Zoro]] beats the killer and collapses with a blade in his shoulder. In a hut in the northern graveyard she dresses the wound with toad oil, holds him back when he tries to chase [[gyukimaru|Gyukimaru]] and Shusui, and feeds him. They angered [[kurozumi-orochi|Orochi]], she explains, and in Wano that means death. Then she trusts him with a secret: she is searching for the older brother she lost years ago, [[momonosuke|Kozuki Momonosuke]]. She is his sister, Hiyori.',
+          it: 'Colpita da [[kyoshiro|Kyoshiro]] al banchetto dello shogun e pianta da tutta la capitale, l’oiran [[komurasaki|Komurasaki]] è viva, e fugge con [[toko|O-Toko]] da un sicario. Sul ponte di Ringo [[roronoa-zoro|Zoro]] abbatte l’assassino e crolla con una ferita alla spalla. Le due lo portano in una capanna e lo curano, e quando lui vuole andare a riprendersi la sua spada, Shusui, prima di essere guarito, Komurasaki lo trattiene. Lei e O-Toko hanno fatto infuriare [[kurozumi-orochi|Orochi]], spiega, ed è per questo che il sicario dava loro la caccia. Poi gli confida un segreto: è Hiyori, la sorella minore di [[momonosuke|Kozuki Momonosuke]], perduta da tempo.',
+          en: 'Cut down by [[kyoshiro|Kyoshiro]] at the shogun’s banquet and mourned by the whole capital, the oiran [[komurasaki|Komurasaki]] is alive, fleeing with [[toko|Toko]] from an assassin. On the bridge at Ringo [[roronoa-zoro|Zoro]] beats the killer and collapses with a wound in his shoulder. The two take him to a hut and tend the wound, and when he tries to go after his sword, Shusui, before it has healed, Komurasaki holds him back. She and Toko have angered [[kurozumi-orochi|Orochi]], she explains, and that is why the assassin was after them. Then she trusts him with a secret: she is Hiyori, the younger sister of [[momonosuke|Kozuki Momonosuke]], long lost to him.',
         },
       },
     },
@@ -824,11 +867,12 @@ export const wanoChronicles = {
     },
     {
       episode: 1071,
+      chapter: 1044,
       value: {
-        title: { it: 'La canzone che Oden amava', en: 'The song Oden loved' },
+        title: { it: 'Nessuna pietà per Orochi', en: 'No mercy for Orochi' },
         body: {
-          it: 'Nel deposito del tesoro di Onigashima il soffitto è crollato su [[kurozumi-orochi|Orochi]], e la donna mascherata al suo fianco, la sua [[komurasaki|Komurasaki]], gli ha piantato addosso un chiodo di kairoseki perché non possa trasformarsi. Gli suona la canzone che [[kozuki-oden|Oden]] amava. Orochi giura di aver voluto bene anche lui a Oden e la supplica di liberarlo. Lei gli ricorda che suo padre la promessa l’ha mantenuta: cinque anni a fare lo stolto ballando, nemmeno una scusa con la sua famiglia, un’ora nell’olio bollente con il sorriso sulle labbra. Poi gli dice il suo nome, Kozuki Hiyori. Orochi ordina a una creatura di fuoco di [[kanjuro|Kanjuro]] di bruciarla, ma quella dà fuoco a lui. Un’alba verrà di sicuro, gli dice lei: i Kozuki mantengono le promesse.',
-          en: 'In the treasure repository on Onigashima the ceiling has come down on [[kurozumi-orochi|Orochi]], and the masked woman at his side, his [[komurasaki|Komurasaki]], has driven a seastone nail into him so that he cannot transform. She plays him the song [[kozuki-oden|Oden]] loved. Orochi swears he loved Oden too and begs to be set free. She reminds him that her father kept his promise: five years of playing the fool and dancing, not one excuse to his family, an hour in the boiling oil with a smile on his face. Then she gives her name, Kozuki Hiyori. Orochi orders a fiery creature of [[kanjuro|Kanjuro]]’s to burn her, but it sets him alight instead. A dawn will surely come, she tells him: the Kozuki keep their promises.',
+          it: 'Nel deposito del tesoro di Onigashima [[kurozumi-orochi|Orochi]] è bloccato sotto le macerie, con il chiodo di agalmatolite che la sua [[komurasaki|Komurasaki]] gli ha piantato addosso. Non può trasformarsi, e la supplica di liberarlo. Allo shamisen gli ha suonato la sua canzone preferita, che era anche quella di suo padre, e gli ha detto chi è: Hiyori, la figlia di [[kozuki-oden|Oden]]. Non gli perdona quello che ha fatto a suo padre e a Wano. Rifiuta. Appare una creatura di fuoco ridotta a una fiammella, e Orochi le ordina di bruciare la ragazza. Le fiamme, invece, avvolgono lui.',
+          en: 'In the treasure repository on Onigashima, [[kurozumi-orochi|Orochi]] is pinned under the rubble, with the seastone nail his [[komurasaki|Komurasaki]] drove into him. He cannot transform, and he begs her to set him free. On her shamisen she has played his favourite song, which was also her father’s, and told him who she is: Hiyori, [[kozuki-oden|Oden]]’s daughter. She does not forgive what he did to her father and to Wano. She refuses. A creature of fire, shrunk to a small wisp, appears, and Orochi orders it to burn her. The flames take him instead.',
         },
       },
     },
@@ -836,11 +880,12 @@ export const wanoChronicles = {
   'denjiro': [
     {
       episode: 960,
+      chapter: 960,
       value: {
-        title: { it: 'L’orfano e la pentola', en: 'The orphan and the pot' },
+        title: { it: 'La pentola del bottegaio', en: 'The shopkeeper’s pot' },
         body: {
-          it: 'Un orfano della Capitale fiorita che vive di espedienti: paga una pentola piccola, poi dice che gli serviva quella grande e conta come resto del prezzo la piccola che restituisce. Quando [[kinemon|Kin’emon]] arriva con un cinghiale bianco da portare al boss dei Kurokoma per farci una fortuna, Denjiro gli dice di sbarazzarsene: i Kurokoma vogliono usarlo come esca per distruggere la famiglia di [[hyogoro|Hyogoro]]. Secondo un documento antico il genitore del cinghialino è un cinghiale bianco grande come una montagna, il dio della montagna, che secoli fa rase al suolo un’intera regione in una notte, e dovunque sia il suo piccolo, lui arriva alla carica. È già lì. Poi si fa avanti [[kozuki-oden|Kozuki Oden]] e chiede il cinghiale.',
-          en: 'An orphan of the Flower Capital living on his wits, he pays for a small pot, says he needed the big one after all, and counts the small pot he hands back as the rest of the price. When [[kinemon|Kin’emon]] turns up with a white boar he means to take to the Kurokoma boss for a fortune, Denjiro tells him to get rid of it: the Kurokoma want it as a decoy to destroy the [[hyogoro|Hyogoro]] Family. An old document says the piglet’s parent is a white boar the size of a mountain, the mountain god, which once flattened a whole region in a night, and wherever its young is, it comes charging. It is already here. Then [[kozuki-oden|Kozuki Oden]] steps in and asks for the boar.',
+          it: 'Denjiro, un ragazzo della Capitale fiorita che si arrangia rubacchiando, imbroglia un bottegaio su una pentola. [[kinemon|Kin’emon]] ha messo le mani su un cucciolo di cinghiale bianco e l’ha portato nella capitale per ricavarne dei soldi. Il genitore del cucciolo, un gigante chiamato il dio della montagna, arriva in città a cercarlo e travolge le strade. Poi si fa avanti [[kozuki-oden|Kozuki Oden]] e chiede a Kin’emon di dargli il cinghialino.',
+          en: 'Denjiro, a youth of the Flower Capital who steals to survive, cheats a shopkeeper over a pot. [[kinemon|Kin’emon]] has got hold of a baby white boar and brought it to the capital to make money from it. The boar’s parent, a giant called the mountain god, comes into town looking for its young and rampages through the streets. Then [[kozuki-oden|Kozuki Oden]] steps in and asks Kin’emon to give him the little boar.',
         },
       },
     },
@@ -850,22 +895,12 @@ export const wanoChronicles = {
       value: {
         title: { it: 'L’uomo dietro Kyoshiro', en: 'The man behind Kyoshiro' },
         body: {
-          it: 'Dopo la morte di [[kozuki-oden|Oden]], Denjiro si chiude in una capanna finché la rabbia non gli ha cambiato il volto fino a renderlo irriconoscibile. Ne esce come [[kyoshiro|Kyoshiro]], si fa una famiglia tutta sua, prende il posto di [[hyogoro|Hyogoro]] come boss della yakuza della capitale e diventa la guardia di [[kurozumi-orochi|Orochi]], mentre di notte, come il ladro Ushimitsu Kozo, svuota i magazzini e distribuisce il denaro nel quartiere di Ebisu. Quando alla sua porta si presenta una bambina affamata, la riconosce subito: è [[kozuki-hiyori|Hiyori]], scappata da [[kawamatsu|Kawamatsu]] perché lui non morisse di fame per lei. Le rivela di essere Denjiro dei Nove Foderi Rossi, giura di proteggerla, le dà il nome di [[komurasaki|Komurasaki]] e le fa portare sangue finto, per il giorno in cui Orochi dovrà crederla morta.',
-          en: 'After [[kozuki-oden|Oden]]’s death Denjiro shuts himself in a cabin until rage has changed his face past recognising. He comes out as [[kyoshiro|Kyoshiro]], gathers a family of his own, takes [[hyogoro|Hyogoro]]’s place as the capital’s yakuza boss and becomes [[kurozumi-orochi|Orochi]]’s guard, while by night, as the thief Ushimitsu Kozo, he robs storehouses and hands the money out in Ebisu Town. When a starving girl turns up at his door, he knows her at once: [[kozuki-hiyori|Hiyori]], who ran from [[kawamatsu|Kawamatsu]] so that he would not starve for her. He tells her he is Denjiro of the Nine Red Scabbards, swears to protect her, names her [[komurasaki|Komurasaki]] and has her carry fake blood, for the day Orochi must believe her dead.',
+          it: 'Dopo la morte di [[kozuki-oden|Oden]], il dolore e la rabbia fanno di Denjiro un altro uomo. Prende il nome di [[kyoshiro|Kyoshiro]], mette insieme una famiglia tutta sua e, da boss della yakuza, si finge fedele a [[kurozumi-orochi|Orochi]], mentre di notte è il ladro Ushimitsu Kozo. Tempo dopo [[kozuki-hiyori|Hiyori]], che ha lasciato [[kawamatsu|Kawamatsu]], arriva da lui, e Denjiro la riconosce subito. La accoglie, la cresce e ne fa l’oiran [[komurasaki|Komurasaki]]. Le fa portare addosso del sangue finto, per il giorno in cui dovrà fingersi morta.',
+          en: 'After [[kozuki-oden|Oden]]’s death, grief and rage turn Denjiro into another man. He takes the name [[kyoshiro|Kyoshiro]], gathers a family of his own and, as a yakuza boss, feigns loyalty to [[kurozumi-orochi|Orochi]], while by night he is the thief Ushimitsu Kozo. Later [[kozuki-hiyori|Hiyori]], who has left [[kawamatsu|Kawamatsu]], reaches him, and he knows her at once. He takes her in, raises her and makes her the oiran [[komurasaki|Komurasaki]]. He has her carry fake blood, for the day she needs to fake her death.',
         },
       },
     },
-    {
-      episode: 1076,
-      chapter: 1049,
-      value: {
-        title: { it: 'Dopo tanto tempo', en: 'After so long' },
-        body: {
-          it: 'Libero dal chiodo di kairoseki, a [[kurozumi-orochi|Orochi]] resta una sola testa di serpente, e vuole portarsi dietro [[kozuki-hiyori|Hiyori]]: berranno di nuovo insieme nella prossima vita, dice, e nessuno deve prendere alla leggera il rancore dei Kurozumi. Denjiro raggiunge il deposito del tesoro in tempo e gli taglia quell’ultima testa. Poi stringe Hiyori tra le braccia. Ha sopportato tanto, le dice, e per così tanto tempo. Per anni l’ha cresciuta nella capitale sotto un altro nome, e ha nascosto il proprio dietro un altro volto.',
-          en: 'Freed of the seastone nail, [[kurozumi-orochi|Orochi]] has one serpent head left, and he means to take [[kozuki-hiyori|Hiyori]] with him: they will drink together again in the next life, he says, and nobody should take the Kurozumi grudge lightly. Denjiro reaches the treasure repository in time and cuts that last head off. Then he takes Hiyori in his arms. She has endured a great deal, he tells her, and for such a long time. For years he raised her in the capital under another name, and hid his own behind another face.',
-        },
-      },
-    },
+    LAST_HEAD,
   ],
   'kozuki-sukiyaki': [
     {
@@ -874,8 +909,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Un avviso di ripudio', en: 'A notice of disavowal' },
         body: {
-          it: 'Nel castello dello shogun uno scrivano riferisce a Kozuki Sukiyaki, shogun del Paese di Wano, che suo figlio [[kozuki-oden|Oden]] ha fallito ancora una volta il tentativo di lasciare il paese ed è tornato vivo, poi gli legge l’intera vita di Oden: una balia scaraventata dall’altra parte della stanza prima del suo primo compleanno, un orso abbattuto con un masso a quattro anni, una bisca data alle fiamme, un fiume deviato verso la capitale che l’ha allagata, un harem in un tempio di montagna e la guerra che ne è seguita. Sukiyaki ne ha abbastanza. Non vuole commenti, soltanto una lettera da consegnare a suo figlio: un avviso di ripudio. Rompe ogni legame con lui.',
-          en: 'In the shogun’s castle a scribe tells Kozuki Sukiyaki, shogun of Wano, that his son [[kozuki-oden|Oden]] has failed to leave the country yet again and come back alive, then reads out the whole of Oden’s life: a nanny thrown across the room before his first birthday, a bear felled with a boulder at four, a gambling parlour set on fire, a river turned towards the capital that flooded it, a harem at a mountain temple and the war it started. Sukiyaki has heard enough. He wants no commentary, only a letter delivered to his son: a notice of disavowal. He is breaking off all ties with him.',
+          it: 'Nella Capitale fiorita un attendente elenca a Kozuki Sukiyaki, shogun del Paese di Wano, le imprese di suo figlio [[kozuki-oden|Oden]]: una balia scaraventata da Oden ancora in fasce, risse con i giocatori d’azzardo, un fiume deviato verso la capitale, la guerra dell’harem che ha scatenato e un altro tentativo di lasciare il paese. Oden ha ormai diciotto anni. Sukiyaki ne ha abbastanza. Manda al figlio un avviso di ripudio e rompe ogni legame con lui.',
+          en: 'In the Flower Capital an aide recounts to Kozuki Sukiyaki, shogun of Wano, the deeds of his son [[kozuki-oden|Oden]]: a nurse thrown by Oden while he was still a baby, fights with gamblers, a river turned towards the capital, the Harem War he set off and yet another attempt to leave the country. Oden is now eighteen. Sukiyaki has had enough. He sends his son a notice of disavowal and breaks off all ties with him.',
         },
       },
     },
@@ -885,8 +920,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il reggente dello shogun', en: 'The shogun’s proxy' },
         body: {
-          it: 'Anni prima un uomo con il volto di [[kozuki-oden|Oden]] si presenta al castello e chiede a Sukiyaki di prendere [[kurozumi-orochi|Orochi]] al suo servizio; Sukiyaki accetta. Non è Oden ma la vecchia che ha trovato Orochi: lei può prendere il volto di chiunque. Anni dopo, con il volto dello shogun malato, è lei a parlare ai daimyo: sarà Oden, lontano per mare, a succedergli, e finché Oden non torna Orochi governerà al suo posto come reggente. I daimyo credono che sia la decisione dello shogun. Poi la notizia della morte di Sukiyaki si sparge per tutto il Paese di Wano.',
-          en: 'Years before, a man with [[kozuki-oden|Oden]]’s face comes to the castle and asks Sukiyaki to take [[kurozumi-orochi|Orochi]] into his service; Sukiyaki agrees. It is not Oden but the old woman who found Orochi, who can wear anyone’s face. Years later, wearing the face of the ailing shogun, it is she who speaks to the daimyo: Oden, away at sea, is to succeed him, and until Oden returns Orochi will rule in his place as proxy. The daimyo take it for the shogun’s decision. Then news of Sukiyaki’s death spreads across Wano.',
+          it: 'Anni prima un uomo con il volto di [[kozuki-oden|Oden]] si presenta al castello e chiede a Sukiyaki di prendere [[kurozumi-orochi|Orochi]] al suo servizio; Sukiyaki accetta. Non è Oden ma la vecchia che sta aiutando Orochi: lei può prendere il volto di chiunque. Anni dopo, mentre Oden è lontano per mare, la vecchia prende il volto dello shogun malato, e Orochi viene nominato reggente per governare al posto di Oden. Poi la notizia della morte di Sukiyaki si sparge per tutto il Paese di Wano.',
+          en: 'Years before, a man with [[kozuki-oden|Oden]]’s face comes to the castle and asks Sukiyaki to take [[kurozumi-orochi|Orochi]] into his service; Sukiyaki agrees. It is not Oden but the old woman who is helping Orochi, and who can wear anyone’s face. Years later, with Oden away at sea, she takes the face of the ailing shogun, and Orochi is made proxy to rule in Oden’s place. Then news of Sukiyaki’s death spreads across Wano.',
         },
       },
     },
@@ -895,12 +930,12 @@ export const wanoChronicles = {
       chapter: 1053,
       value: {
         title: {
-          it: 'La stanza segreta del tengu',
-          en: 'The tengu’s secret room',
+          it: 'Il vero nome di Tengu Yama',
+          en: 'Tenguyama’s real name',
         },
         body: {
-          it: 'Cercando il Poneglifo di Wano, [[nico-robin|Robin]] ne trova uno in una stanza nascosta piena di bambole kokeshi, e accanto [[tenguyama-hitetsu|Hitetsu]], lo spadaio con la maschera da tengu, ad aspettarla. È la sua stanza segreta per gli hobby, dice, e il posto dove è rimasto rinchiuso per anni. Poi le rivela chi è: Kozuki Sukiyaki, ex shogun del Paese di Wano, il padre di [[kozuki-oden|Oden]]. [[momonosuke|Momonosuke]] non lo sa, e non glielo dirà. È stato lui a lasciare il paese a [[kurozumi-orochi|Orochi]], e quando è uscito da quella stanza, vivo per miracolo, Oden era morto e Wano era cambiata. Ha pensato di aprirsi il ventre lì stesso, ma si è nascosto, per una missione che gli restava da compiere. Robin gli chiede di Pluton; è qui, conferma lui.',
-          en: 'Searching Wano for its Poneglyph, [[nico-robin|Robin]] finds one in a hidden room lined with kokeshi dolls, and [[tenguyama-hitetsu|Hitetsu]], the swordsmith in the tengu mask, waiting beside it. It is his secret hobby room, he says, and the place where he was confined for years. Then he tells her who he is: Kozuki Sukiyaki, former shogun of Wano, [[kozuki-oden|Oden]]’s father. [[momonosuke|Momonosuke]] does not know, and will not be told. It was he who let [[kurozumi-orochi|Orochi]] take the country, and when he got out of that room, barely alive, Oden was dead and Wano was changed. He thought of cutting his stomach on the spot, but hid instead, for a mission still left to him. Robin asks about Pluton; it is here, he confirms.',
+          it: 'Cercando il Poneglifo di Wano, [[nico-robin|Robin]] lo trova, e lì la raggiunge [[tenguyama-hitetsu|Hitetsu]], lo spadaio di Amigasa. Lui le rivela chi è: Kozuki Sukiyaki, ex shogun del Paese di Wano e padre di [[kozuki-oden|Oden]]. I Kurozumi lo hanno tenuto prigioniero per anni. Quando finalmente è riuscito a fuggire e ha visto che cosa [[kurozumi-orochi|Orochi]] aveva fatto del paese, si è nascosto. Robin gli chiede di Pluton, l’arma ancestrale, e lui conferma che si trova a Wano.',
+          en: 'Searching Wano for its Poneglyph, [[nico-robin|Robin]] finds it, and [[tenguyama-hitetsu|Hitetsu]], the swordsmith of Amigasa, comes upon her there. He reveals who he is: Kozuki Sukiyaki, former shogun of Wano and [[kozuki-oden|Oden]]’s father. The Kurozumi held him prisoner for years. When at last he got away and saw what [[kurozumi-orochi|Orochi]] had done to the country, he went into hiding. Robin asks about Pluton, the ancient weapon, and he confirms that it is in Wano.',
         },
       },
     },
@@ -911,18 +946,19 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il daimyo con la volpe', en: 'The daimyo with the fox' },
         body: {
-          it: '[[kawamatsu|Kawamatsu]] racconta la storia di Ringo: come la vicina Hakumai, la regione del nord era governata dal clan Shimotsuki, e il suo daimyo, Shimotsuki Ushimaru, aveva una volpe come compagna. Anni dopo la morte del daimyo, Kawamatsu ha ritrovato quella volpe, [[gyukimaru|Onimaru]], che da sola respingeva ancora i ladri di tombe alle Tombe Eterne, dove ogni tomba è segnata dalla spada di chi vi riposa. Alla fine la volpe ha lasciato che Kawamatsu raccogliesse quelle spade per la battaglia che verrà.',
-          en: '[[kawamatsu|Kawamatsu]] tells the story of Ringo: like neighbouring Hakumai, the northern region was governed by the Shimotsuki Clan, and its daimyo, Shimotsuki Ushimaru, had a fox for a companion. Years after the daimyo’s death, Kawamatsu found that fox, [[gyukimaru|Onimaru]], still fighting off grave robbers alone at the Eternal Graves, where each grave is marked by the sword of the one who lies there. In the end the fox let Kawamatsu gather those swords for the battle to come.',
+          it: '[[kawamatsu|Kawamatsu]] racconta la storia di Ringo e del suo daimyo, Shimotsuki Ushimaru, che aveva una volpe come compagna. Anni dopo la morte del daimyo, Kawamatsu ha ritrovato quella volpe, [[gyukimaru|Onimaru]], che da sola respingeva ancora i ladri di tombe alle Tombe Eterne, dove ogni tomba è segnata dalla spada di chi vi riposa. Alla fine la volpe ha lasciato che Kawamatsu raccogliesse quelle spade per la battaglia che verrà.',
+          en: '[[kawamatsu|Kawamatsu]] tells the story of Ringo and its daimyo, Shimotsuki Ushimaru, who had a fox for a companion. Years after the daimyo’s death, Kawamatsu found that fox, [[gyukimaru|Onimaru]], still fighting off grave robbers alone at the Eternal Graves, where each grave is marked by the sword of the one who lies there. In the end the fox let Kawamatsu gather those swords for the battle to come.',
         },
       },
     },
     {
       episode: 1046,
+      chapter: 1023,
       value: {
-        title: { it: 'Lo stesso modo di tirare', en: 'The same swordplay' },
+        title: { it: 'La stessa mano con la spada', en: 'The same swordplay' },
         body: {
-          it: '[[kawamatsu|Kawamatsu]] e [[hyogoro|Hyogoro]] guardano [[roronoa-zoro|Zoro]] battersi accanto a [[sanji|Sanji]] contro [[king|King]] e [[queen|Queen]], con Enma in pugno, e Kawamatsu confessa che c’era un motivo se non ha fermato [[kozuki-hiyori|Hiyori]] quando gliel’ha data. Hyogoro lo ha capito da solo: quel pirata venuto da fuori è identico al daimyo di Ringo, Shimotsuki Ushimaru, da giovane. Kawamatsu aggiunge che la somiglianza arriva fino al modo di tirare di spada. Ushimaru discendeva dal leggendario samurai [[ryuma|Ryuma]] ed era un grande spadaccino; che sia stato proprio quello straniero a riportare Shusui a Wano sembra loro un segno del destino, e anche Ryuma, come lui, aveva un occhio solo.',
-          en: '[[kawamatsu|Kawamatsu]] and [[hyogoro|Hyogoro]] watch [[roronoa-zoro|Zoro]] fight beside [[sanji|Sanji]] against [[king|King]] and [[queen|Queen]], Enma in his hand, and Kawamatsu admits there was a reason he did not stop [[kozuki-hiyori|Hiyori]] giving it to him. Hyogoro has seen it for himself: the pirate from abroad looks just like the daimyo of Ringo, Shimotsuki Ushimaru, in his youth. Kawamatsu adds that the likeness goes all the way down to his swordplay. Ushimaru was a descendant of the legendary samurai [[ryuma|Ryuma]], and a great swordsman; that this foreigner is the one who brought Shusui back to Wano feels to them like fate, and Ryuma, like him, had only one eye.',
+          it: '[[kawamatsu|Kawamatsu]] e [[hyogoro|Hyogoro]] guardano [[roronoa-zoro|Zoro]] battersi accanto a [[sanji|Sanji]] contro [[king|King]] e [[queen|Queen]], e in lui rivedono l’ex daimyo di Ringo, Shimotsuki Ushimaru, fin nel modo di tirare di spada. Ushimaru discendeva dal leggendario samurai [[ryuma|Ryuma]]. Zoro è anche quello che ha riportato Shusui a Wano, e Kawamatsu ci vede la mano del destino.',
+          en: '[[kawamatsu|Kawamatsu]] and [[hyogoro|Hyogoro]] watch [[roronoa-zoro|Zoro]] fight beside [[sanji|Sanji]] against [[king|King]] and [[queen|Queen]], and in him they see Ringo’s former daimyo, Shimotsuki Ushimaru, down to the way he handles a sword. Ushimaru was a descendant of the legendary samurai [[ryuma|Ryuma]]. Zoro is also the one who brought Shusui back to Wano, and Kawamatsu sees the hand of fate in it.',
         },
       },
     },
@@ -931,30 +967,32 @@ export const wanoChronicles = {
     {
       episode: 987,
       value: {
-        title: { it: 'Fuori controllo', en: 'Out of control' },
+        title: { it: 'La mazza chiodata', en: 'The spiked club' },
         body: {
-          it: 'Dentro la fortezza i pirati evasi sono circondati, e [[queen|Queen]] dà ai suoi il permesso di uccidere [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]], [[eustass-kid|Kidd]] e [[killer|Killer]] invece di prenderli vivi. Allora arriva Hatcha, che rotea una mazza chiodata con tanta furia che i Pirati delle Cento Bestie intorno a lui gli urlano di fermarsi prima di colpire anche loro. Gli intrusi non capiscono che cosa sia: un gigante, ma molto più grande di un gigante. Una freccia esplosiva lo respinge, gli uomini di Kidd restano indietro a trattenerlo, e gli altri quattro corrono verso il castello.',
-          en: 'Inside the fortress the escaped pirates are surrounded, and [[queen|Queen]] gives his men leave to kill [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]], [[eustass-kid|Kid]] and [[killer|Killer]] rather than take them alive. Then Hatcha wades in, swinging a spiked club so wildly that the Beasts Pirates around him scream at him to stop before he hurts them too. The intruders cannot tell what he is: a giant, but far bigger than a giant. An explosive arrow knocks him back, Kid’s men stay behind to hold him off, and the other four run for the castle.',
+          it: 'Dentro la fortezza [[queen|Queen]] scopre che anche [[eustass-kid|Kidd]] è evaso, e dà ai suoi il permesso di uccidere i pirati fuggiti. Nella mischia arriva Hatcha, un gigante, che rotea un’enorme mazza chiodata contro gli intrusi. [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e Kidd non restano a vedersela con lui: proseguono verso il castello.',
+          en: 'Inside the fortress, [[queen|Queen]] learns that [[eustass-kid|Kid]] is loose too, and gives his men leave to kill the escaped pirates. Into the middle of this comes Hatcha, a giant, swinging a huge spiked club at the intruders. [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and Kid do not stay to have it out with him: they push on toward the castle.',
         },
       },
     },
     {
       episode: 1002,
+      chapter: 991,
       value: {
-        title: { it: 'Un giocattolo gigante', en: 'A giant toy' },
+        title: { it: 'All’inseguimento del robot', en: 'Chasing the robot' },
         body: {
-          it: 'Al banchetto, [[scratchmen-apoo|Apoo]] si ferma sopra i giganti ubriachi che l’alleanza ha steso: non è giusto, dice, prenderle da ubriachi, e loro dieci hanno distrutto parecchie città. Poi si rivolge a Hatcha, ormai sobrio, perché mostri che cosa succede quando un antico gigante perde davvero il controllo; qualcuno capisce che Apoo è il loro domatore. Ma Hatcha ha notato il robot gigante di [[franky|Franky]], il Generale Franky, e sembra averlo preso per un giocattolo. A Franky gridano di correre fuori dalla cupola prima che il gigante devasti tutto il piano, e lui scappa, con Hatcha che gli arranca dietro.',
-          en: 'At the banquet, [[scratchmen-apoo|Apoo]] stands over the drunken giants the alliance has knocked down: it is not fair, he says, to be beaten while drunk, and the ten of them have destroyed a lot of towns. Then he turns to Hatcha, sober now, to show what happens when an ancient giant really goes out of control, and someone realises that Apoo is their tamer. But Hatcha has spotted [[franky|Franky]]’s giant robot, General Franky, and seems to take it for a toy. Franky is told to run straight out of the dome before the giant wrecks the whole floor, and he goes, with Hatcha lumbering after him.',
+          it: 'Al banchetto [[scratchmen-apoo|Apoo]] chiama Hatcha perché si occupi dei pirati di Cappello di Paglia e dei loro alleati. Hatcha però ha occhi soltanto per il Generale Franky, il robot gigante di [[franky|Franky]], e gli va dietro. Franky scappa per allontanare il gigante da tutti gli altri presenti sul piano, e Hatcha lo insegue.',
+          en: 'At the banquet, [[scratchmen-apoo|Apoo]] calls on Hatcha to deal with the Straw Hats and their allies. Hatcha, though, has eyes only for General Franky, [[franky|Franky]]’s giant robot, and goes after it. Franky runs for it, drawing the giant away from everyone else on the floor, and Hatcha chases after him.',
         },
       },
     },
     {
       episode: 1009,
+      chapter: 996,
       value: {
         title: { it: 'Il colpo di Yamato', en: 'Yamato’s blow' },
         body: {
-          it: 'Nella torre dove [[yamato|Yamato]] sta sfondando gli scudi della fanteria corazzata, [[sasaki|Sasaki]] si prepara ad affrontarlo di persona. Non ne ha il tempo: nella sala piombano [[franky|Franky]] e, dietro di lui, Hatcha, ancora all’inseguimento del suo robot. Yamato affronta il gigante e lo abbatte con un colpo solo. Poi scappa con [[shinobu|Shinobu]] e [[momonosuke|Momonosuke]], mentre Sasaki manda una squadra a inseguirli e la sua fanteria si prepara a combattere Franky. Hatcha resta a terra.',
-          en: 'In the tower where [[yamato|Yamato]] is breaking through the shields of the armoured division, [[sasaki|Sasaki]] gets ready to fight him himself. He never gets the chance: [[franky|Franky]] bursts in, and behind him Hatcha, still chasing his robot. Yamato takes on the giant and brings him down with a single blow. Then he escapes with [[shinobu|Shinobu]] and [[momonosuke|Momonosuke]], while Sasaki sends a squad after them and his armoured division turns to fight Franky. Hatcha stays down.',
+          it: 'Nella torre dove [[yamato|Yamato]] sta combattendo contro la divisione corazzata, [[sasaki|Sasaki]] si prepara ad affrontarlo di persona. Non ne ha il tempo: nella sala piomba [[franky|Franky]], con Hatcha ancora all’inseguimento del suo robot. Yamato affronta il gigante e lo abbatte con un colpo solo. Poi Yamato scappa con [[shinobu|Shinobu]] e [[momonosuke|Momonosuke]], mentre Sasaki manda i suoi a inseguirli e Franky resta a vedersela con la divisione corazzata.',
+          en: 'In the tower where [[yamato|Yamato]] is battling the armoured division, [[sasaki|Sasaki]] gets ready to fight him himself. He never gets the chance: [[franky|Franky]] bursts in with Hatcha behind him, still chasing his robot. Yamato takes on the giant and brings him down with a single blow. Then Yamato escapes with [[shinobu|Shinobu]] and [[momonosuke|Momonosuke]], while Sasaki sends men after them and Franky is left to face the armoured division.',
         },
       },
     },
@@ -965,28 +1003,30 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Tre giganti di riserva', en: 'Three giants in reserve' },
         body: {
-          it: 'Mentre i Pirati delle Cento Bestie e i samurai si battono per tutta la fortezza, in una sala scavata nella roccia [[scratchmen-apoo|Apoo]] affronta [[x-drake|Drake]]: ha capito che Drake è una spia della Marina, e non gliene importa niente. Quando la battaglia sarà finita, dice, chiunque abbia vinto sarà malconcio e facile da schiacciare. Poi presenta i giganti uno per uno, Fuga fra loro, come la forza che gli resta, e propone a Drake di allearsi con loro e prendersi il bottino alla fine. Drake gli dà del vigliacco.',
-          en: 'While the Beasts Pirates and the samurai fight their way through the fortress, [[scratchmen-apoo|Apoo]] confronts [[x-drake|Drake]] in a cave chamber: he has guessed that Drake is a Marine spy, and he does not care. When the battle is over, he says, whoever wins will be badly bruised and easy to crush. Then he names the giants one by one, Fuga among them, as the power he still has, and asks Drake to ally with them and snatch up the spoils at the end. Drake calls him a coward.',
+          it: 'Mentre l’assalto a Onigashima infuria, [[scratchmen-apoo|Apoo]] avvicina [[x-drake|Drake]] con una proposta sleale. Chiunque vinca, sostiene, ne uscirà malconcio, e allora conviene unire le forze e abbattere il vincitore. Dalla sua ha tre giganti dei Numbers, tra cui Fuga. Drake però non ha nessuna intenzione di fidarsi di Apoo.',
+          en: 'While the raid on Onigashima rages, [[scratchmen-apoo|Apoo]] approaches [[x-drake|Drake]] with an underhanded offer. Whoever wins, he argues, will come out of it badly battered, so the two of them should join forces and bring the winner down. He has three giants of the Numbers to count on, Fuga among them. Drake, though, has no intention of trusting Apoo.',
         },
       },
     },
     {
       episode: 1059,
+      chapter: 1032,
       value: {
         title: { it: 'Un letto di capelli', en: 'A bed of hair' },
         body: {
-          it: '[[kazenbo|Kazenbo]], lo spettro di fiamme, scende bruciando attraverso il castello, e [[yamato|Yamato]] corre per arrivare prima di lui all’armeria. Quando [[scratchmen-apoo|Apoo]] gli va dietro, Fuga sfonda la parete della sala e li insegue tutti e due. [[nico-robin|Robin]] e [[brook|Brook]], saltati giù per sfuggire al fuoco, atterrano su qualcosa di morbido: i capelli di Fuga. Yamato lo saluta come un vecchio amico e, quando lo spettro cala su di loro, gli grida di scappare; poi gli chiede aiuto e se lo porta dietro verso le scale, finché Robin e Brook non saltano giù per andare per la loro strada.',
-          en: '[[kazenbo|Kazenbo]], the flame specter, is burning its way down through the castle, and [[yamato|Yamato]] is running to reach the armory before it. When [[scratchmen-apoo|Apoo]] goes after him, Fuga bursts out of the chamber and chases them both. [[nico-robin|Robin]] and [[brook|Brook]], jumping to escape the fire, land on something soft: Fuga’s hair. Yamato greets him like an old friend and, when the specter comes down on them, shouts at him to run; then he asks for his help and takes him along, until Robin and Brook jump off to go their own way.',
+          it: '[[kazenbo|Kazenbo]], lo spettro di fiamme, scende attraverso le pareti del castello verso l’armeria, e [[yamato|Yamato]] deve arrivarci prima di lui. Fuga sta correndo dietro a Yamato. Lungo la strada [[nico-robin|Robin]] e [[brook|Brook]] atterrano tra i capelli in cima alla testa del gigante. Yamato chiede aiuto a Fuga e lo ottiene, e i due passeggeri saltano presto giù per allontanarsi dagli agenti del CP0.',
+          en: '[[kazenbo|Kazenbo]], the flame specter, is moving down through the walls of the castle towards the armory, and [[yamato|Yamato]] has to get there first. Fuga has been chasing after him. On the way [[nico-robin|Robin]] and [[brook|Brook]] land in the hair on the giant’s head. Yamato asks Fuga for help and gets it, and the two passengers soon hop off to put some distance between themselves and the CP0 agents.',
         },
       },
     },
     {
       episode: 1063,
+      chapter: 1036,
       value: {
         title: { it: 'Le porte dell’armeria', en: 'The armory doors' },
         body: {
-          it: 'Se [[monkey-d-luffy|Rufy]] batte [[kaido|Kaido]], le nuvole che reggono Onigashima si dissolvono e l’isola cade sulla Capitale fiorita; intanto [[kazenbo|Kazenbo]] scende ancora verso gli esplosivi del sotterraneo. [[yamato|Yamato]] arriva alle sei porte dell’armeria e le trova sbarrate da una guardia gigante. Non ha il tempo di batterla, prenderle la chiave e tirare la leva, e allora lascia fare a Fuga. Fuga carica, le porte si aprono, e mentre lui tiene occupata la guardia Yamato lo ringrazia e corre dentro.',
-          en: 'If [[monkey-d-luffy|Luffy]] beats [[kaido|Kaido]], the clouds holding Onigashima up will vanish and the island will crash onto the Flower Capital; meanwhile [[kazenbo|Kazenbo]] is still descending towards the explosives in the basement. [[yamato|Yamato]] reaches the six doors to the armory and finds them blocked by a giant guard. He has no time to beat him, take the key and pull the lever, so he leaves it to Fuga. Fuga charges, the doors open, and while he keeps the guard busy Yamato thanks him and runs on inside.',
+          it: 'Se [[monkey-d-luffy|Rufy]] batte [[kaido|Kaido]], le nuvole che reggono Onigashima si dissolveranno, l’isola precipiterà sulla Capitale fiorita e gli esplosivi nei suoi sotterranei salteranno in aria. Intanto [[kazenbo|Kazenbo]] continua a scendere verso di loro. [[yamato|Yamato]] raggiunge la porta dell’armeria sotterranea, dove una guardia gli sbarra la strada. Con l’aiuto di Fuga il passaggio viene sfondato, e Yamato si precipita dentro.',
+          en: 'If [[monkey-d-luffy|Luffy]] beats [[kaido|Kaido]], the clouds holding Onigashima up will vanish, the island will crash onto the Flower Capital, and the explosives in its basement will go off. And [[kazenbo|Kazenbo]] is still on its way down to them. [[yamato|Yamato]] reaches the door of the basement armory, where a guard stands in the way. With Fuga’s help the way is forced open, and Yamato hurries through.',
         },
       },
     },
@@ -995,40 +1035,43 @@ export const wanoChronicles = {
     {
       episode: 1055,
       value: {
-        title: { it: 'Il bis', en: 'The encore' },
+        title: { it: 'L’ultimo spettacolo', en: 'The final performance' },
         body: {
-          it: '[[kanjuro|Kanjuro]] respira appena quando [[kurozumi-orochi|Orochi]] lo raggiunge e gli fa i complimenti per lo spettacolo. I loro antenati, dice Orochi, aspettano un bis grandioso: che Kanjuro disegni il rancore ardente del clan Kurozumi e lo lasci sfilare per il castello, finché non scenda nell’abisso e il fondo dove si ferma diventi la loro tomba. Kanjuro risponde che gli mostrerà il suo ultimo spettacolo, e il nome che grida è Kazenbo. Si leva uno spettro gigantesco di fiamme che attraversa i muri, e per la fortezza corre la voce che il castello brucia.',
-          en: '[[kanjuro|Kanjuro]] is barely breathing when [[kurozumi-orochi|Orochi]] reaches him and praises his performance. Their ancestors, Orochi says, are waiting for a spectacular encore: let Kanjuro draw the Kurozumi Clan’s burning grudge and send it parading through the castle, until it walks into the abyss and the bottom where it ends becomes their graveyard. Kanjuro answers that he will show him his own final performance, and the name he cries out is Kazenbo. A giant specter of flame rises and moves through the walls, and word spreads through the fortress that the castle is on fire.',
+          it: '[[kanjuro|Kanjuro]] è in fin di vita quando [[kurozumi-orochi|Orochi]] lo contatta e gli chiede un ultimo spettacolo: un dipinto dell’odio ardente del clan Kurozumi. Kanjuro obbedisce. Disegna Kazenbo, un’enorme figura spettrale avvolta dalle fiamme, e poi si accascia. Lo spettro passa dritto attraverso i muri, incendiando tutto quello che tocca, e si sparge la voce che il castello sta bruciando.',
+          en: '[[kanjuro|Kanjuro]] is barely alive when [[kurozumi-orochi|Orochi]] contacts him and asks for one last performance: a painting of the Kurozumi Clan’s burning hatred. Kanjuro obeys. He draws Kazenbo, a huge ghostly figure wreathed in flames, and then collapses. The specter passes straight through walls, setting on fire whatever it touches, and word spreads that the castle is burning.',
         },
       },
     },
     {
       episode: 1059,
+      chapter: 1032,
       value: {
-        title: { it: 'Nell’abisso', en: 'Into the abyss' },
+        title: { it: 'Attraverso i muri', en: 'Through the walls' },
         body: {
-          it: 'Nell’abisso, nell’abisso, ripete Kazenbo mentre scende bruciando attraverso il castello, e pirati e samurai saltano giù o scappano per non finire arsi vivi. Passa dritto attraverso gli agenti che danno la caccia a [[nico-robin|Robin]]. Nel deposito del tesoro [[kurozumi-orochi|Orochi]] ascolta e gongola: la stirpe dei Kozuki finirà. Poi la fortezza scopre dove sta andando lo spettro: all’armeria del sotterraneo, dove gli esplosivi ammassati prenderebbero fuoco al suo arrivo.',
-          en: 'Into the abyss, into the abyss, Kazenbo chants as it burns its way down through the castle, and pirates and samurai alike jump or run to keep from burning to death. It passes straight through the agents hunting [[nico-robin|Robin]]. In the treasure repository [[kurozumi-orochi|Orochi]] listens and gloats that the Kozuki bloodline will end. Then the fortress learns where the specter is heading: to the armory in the basement, where the stockpiled explosives would go up the moment it reached them.',
+          it: 'Kazenbo continua a scendere bruciando per il castello, e i Pirati delle Cento Bestie cercano di scappare. Sul suo cammino incontra gli agenti del CP0 che inseguono [[nico-robin|Robin]]. [[yamato|Yamato]] vede che niente ferma lo spettro, perché passa dritto attraverso i muri, e capisce dove sta andando: all’armeria sotterranea, dove gli esplosivi ammassati salterebbero in aria al suo arrivo.',
+          en: 'Kazenbo keeps burning its way down through the castle, and the Beasts Pirates try to get away from it. In its path it meets the CP0 agents who are chasing [[nico-robin|Robin]]. [[yamato|Yamato]] sees that nothing stops the specter, since it passes straight through walls, and understands where it is heading: the armory in the basement, where the stored explosives would blow up once it got there.',
         },
       },
     },
     {
       episode: 1067,
+      chapter: 1040,
       value: {
         title: { it: 'Le bombe ghiacciate', en: 'The frozen bombs' },
         body: {
-          it: 'Kazenbo raggiunge l’armeria nello stesso momento di [[yamato|Yamato]], che congela l’intera sala, esplosivi compresi, prima che le fiamme li tocchino. Yamato colpisce lo spettro e gli intima di fermarsi; lo spettro invoca [[kurozumi-orochi|Orochi]] e avvolge Yamato nel fuoco. Poi [[charlotte-linlin|Big Mom]] piomba dal soffitto e afferra una delle bombe ghiacciate, che le esplode in mano. Yamato ripara le altre dallo scoppio, e l’esplosione fa a pezzi quasi tutto Kazenbo. Quello che ne resta si allontana, di nuovo verso il suo padrone.',
-          en: 'Kazenbo reaches the armory at the same moment as [[yamato|Yamato]], who freezes the whole room, explosives and all, before the flames can touch them. Yamato strikes the specter and warns it to stop; it calls out to [[kurozumi-orochi|Orochi]] and engulfs Yamato in fire. Then [[charlotte-linlin|Big Mom]] comes crashing through the ceiling and grabs one of the frozen bombs, and it explodes in her hand. Yamato shields the rest from the blast, and the explosion tears most of Kazenbo apart. What is left of it drifts away, back towards its master.',
+          it: 'Kazenbo raggiunge l’armeria insieme a [[yamato|Yamato]], che congela gli esplosivi prima che le fiamme possano farli saltare. Yamato colpisce lo spettro, e lo spettro lo avvolge nel fuoco. Poi [[charlotte-linlin|Big Mom]] precipita dall’alto nell’armeria, e una delle bombe ghiacciate esplode sotto la sua mano. Yamato protegge le altre dallo scoppio, ma Kazenbo ne esce gravemente danneggiato.',
+          en: 'Kazenbo reaches the armory at the same time as [[yamato|Yamato]], who freezes the explosives before the flames can set them off. Yamato strikes at the specter, and it engulfs him in fire. Then [[charlotte-linlin|Big Mom]] falls into the armory from above, and one of the frozen bombs explodes under her hand. Yamato keeps the blast away from the others, but it leaves Kazenbo badly damaged.',
         },
       },
     },
     {
       episode: 1071,
+      chapter: 1044,
       value: {
-        title: { it: 'Non da me', en: 'Not to me' },
+        title: { it: 'L’ultimo ordine', en: 'The last order' },
         body: {
-          it: 'Bloccato sotto le macerie del deposito del tesoro, [[kurozumi-orochi|Orochi]] supplica [[kozuki-hiyori|Hiyori]] di liberarlo, e lei rifiuta. Allora dal pavimento sale una piccola fiammella, tutto ciò che resta di Kazenbo: ha fallito, dice, è finito, e Orochi le chiede se sia [[kanjuro|Kanjuro]]. Felice, Orochi le offre un nuovo palcoscenico e le ordina di bruciare viva Hiyori. Lo spettro invece si volta e va dritto verso di lui. Non da me, urla Orochi, e il fuoco lo avvolge.',
-          en: 'Pinned under the rubble of the treasure repository, [[kurozumi-orochi|Orochi]] begs [[kozuki-hiyori|Hiyori]] to set him free, and she refuses. Then a small wisp of flame rises through the floor, all that is left of Kazenbo: it has failed, it says, it is finished, and Orochi asks whether it is [[kanjuro|Kanjuro]]. Delighted, he offers it a new stage and orders it to burn Hiyori alive. The specter turns instead and comes straight at him. Not to me, Orochi screams, and the fire takes hold of him.',
+          it: 'Bloccato sotto le macerie del deposito del tesoro, [[kurozumi-orochi|Orochi]] supplica [[kozuki-hiyori|Hiyori]] di liberarlo, e lei rifiuta. Poi compare Kazenbo, ridotto a una fiammella dallo scoppio nell’armeria. Orochi gli ordina di bruciare Hiyori. A prendere fuoco è invece lo stesso Orochi, ancora intrappolato dov’è.',
+          en: 'Pinned under the rubble in the treasure repository, [[kurozumi-orochi|Orochi]] begs [[kozuki-hiyori|Hiyori]] to set him free, and she refuses. Then Kazenbo appears, shrunk to a small wisp since the blast in the armory. Orochi orders it to burn Hiyori. It is Orochi himself, still trapped where he lies, who goes up in flames.',
         },
       },
     },
@@ -1039,8 +1082,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il vecchio della riva', en: 'The old man by the shore' },
         body: {
-          it: 'A Onigashima [[king|King]] tiene [[roronoa-zoro|Zoro]] alle strette, ed Enma continua a succhiargli le forze. Mentre precipita nel castello, Zoro si chiede come una spada di Wano sia finita nel East Blue, e ricorda il vecchio in riva al mare del suo villaggio, quello che gli insegnò la parola Sunacchi e di cui non seppe mai il nome. Quel vecchio gli regalò due spade senza filo per allenarsi e gli disse che ogni spada ha un carattere da domare, e che la più bella che avesse forgiato, da giovane, l’aveva chiamata come il grande re degli inferi: Enma. Il giorno in cui morì, Zoro scoprì che era il nonno di [[kuina|Kuina]]. Ora, ripensando alle parole di [[tenguyama-hitetsu|Hitetsu]], capisce: Wado Ichimonji ed Enma vengono dalla stessa mano, quella del leggendario forgiatore Shimotsuki Kozaburo.',
-          en: 'On Onigashima [[king|King]] has [[roronoa-zoro|Zoro]] cornered, and Enma keeps draining him. Falling through the castle, Zoro wonders how a sword of Wano ended up in the East Blue, and remembers the old man by the sea in his village, who taught him the word Sunacchi and whose name he never learned. That old man gave him two blunt swords to practise with and told him that every sword has a personality to be tamed, and that the finest he ever made, in his youth, he named after the great king of hell: Enma. On the day he died, Zoro learned he was [[kuina|Kuina]]’s grandfather. Now, remembering [[tenguyama-hitetsu|Hitetsu]]’s words, he understands: Wado Ichimonji and Enma came from the same hand, the legendary swordsmith Shimotsuki Kozaburo.',
+          it: 'A Onigashima [[king|King]] mette in difficoltà [[roronoa-zoro|Zoro]], ed Enma continua a succhiargli le forze. Zoro ricorda che [[tenguyama-hitetsu|Hitetsu]] gli ha detto che la Wado Ichimonji ed Enma sono state forgiate dallo stesso uomo, Shimotsuki Kozaburo. Poi ripensa a un vecchio che nel suo villaggio sedeva in riva al mare e gli insegnò la parola Sunacchi. Quell’uomo gli regalò due spade per allenarsi, gli disse che ogni spada ha un carattere da domare e gli parlò della più bella che avesse forgiato da giovane, chiamata come il grande re degli inferi. Zoro capisce: quella spada è Enma, e il vecchio era Kozaburo in persona.',
+          en: 'On Onigashima [[king|King]] has [[roronoa-zoro|Zoro]] in trouble, and Enma keeps draining him. Zoro remembers [[tenguyama-hitetsu|Hitetsu]] saying that Wado Ichimonji and Enma were forged by the same man, Shimotsuki Kozaburo. Then he thinks of an old man who sat by the sea in his village and taught him the word Sunacchi. That man gave him two swords to practise with, told him that every sword has a personality to be tamed, and spoke of the finest one he had made in his youth, named after the great king of hell. Zoro understands: that sword is Enma, and the old man was Kozaburo himself.',
         },
       },
     },
@@ -1274,8 +1317,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Con le ultime forze', en: 'With his last strength' },
         body: {
-          it: 'Su Onigashima il virus Ice Oni di [[queen|Queen]] colpisce anche Hyogoro. Con le ultime forze che gli restano respinge i ninja di [[kurozumi-orochi|Orochi]] e le sue guardie, poi ordina a uno dei suoi uomini di ucciderlo, prima che il virus lo trasformi e lo metta contro gli amici. [[tony-tony-chopper|Chopper]] ferma la lama: ha preparato la cura, e Hyogoro è salvo.',
-          en: 'On Onigashima [[queen|Queen]]’s Ice Oni virus strikes Hyogoro too. With the last of his strength he beats back [[kurozumi-orochi|Orochi]]’s ninja and his guards, then orders one of his men to kill him before the virus can turn him against his friends. [[tony-tony-chopper|Chopper]] stops the blade: he has made the cure, and Hyogoro is saved.',
+          it: 'Su Onigashima il virus Ice Oni di [[queen|Queen]] colpisce anche Hyogoro. Con le ultime forze che gli restano respinge i ninja e i samurai che un tempo servivano [[kurozumi-orochi|Orochi]], poi ordina a uno dei suoi uomini di ucciderlo, prima che il virus lo trasformi e lo metta contro gli amici. [[tony-tony-chopper|Chopper]] ferma la lama: ha preparato la cura, e Hyogoro è salvo.',
+          en: 'On Onigashima [[queen|Queen]]’s Ice Oni virus strikes Hyogoro too. With the last of his strength he beats back the ninja and samurai who once served [[kurozumi-orochi|Orochi]], then orders one of his men to kill him before the virus can turn him against his friends. [[tony-tony-chopper|Chopper]] stops the blade: he has made the cure, and Hyogoro is saved.',
         },
       },
     },
@@ -1448,17 +1491,7 @@ export const wanoChronicles = {
         },
       },
     },
-    {
-      episode: 1075,
-      chapter: 1048,
-      value: {
-        title: { it: 'L’ultima testa', en: 'The last head' },
-        body: {
-          it: 'Bloccato sotto le macerie con un chiodo di agalmatolite nel corpo, Orochi supplica [[kozuki-hiyori|Hiyori]] di liberarlo, e lei rifiuta. La creatura di fuoco [[kazenbo|Kazenbo]], a cui ordina di bruciarla, dà fuoco a lui. In fiamme, con una sola testa di serpente rimasta, Orochi si avventa su Hiyori. [[denjiro|Denjiro]] arriva in tempo e gli taglia quell’ultima testa. In tutta Wano, sulle lanterne della Festa del Fuoco, la gente ha scritto i suoi desideri. Uno chiede che Orochi sparisca.',
-          en: 'Pinned under the rubble with a seastone nail in his body, Orochi begs [[kozuki-hiyori|Hiyori]] to set him free, and she refuses. The fire creature [[kazenbo|Kazenbo]], which he orders to burn her, sets him alight instead. Burning, with a single serpent head left, Orochi goes for Hiyori. [[denjiro|Denjiro]] arrives in time and cuts that last head off. All across Wano, people have written their wishes on the lanterns of the Fire Festival. One asks for Orochi to disappear.',
-        },
-      },
-    },
+    LAST_HEAD,
   ],
   'page-one': [
     HUNTING_THE_SOBA_SELLER,

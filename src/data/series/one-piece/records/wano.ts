@@ -501,8 +501,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 915,
       name: { it: 'Urashima', en: 'Urashima' },
       summary: {
-        it: 'Un lottatore di sumo enorme, a sentir lui lo yokozuna più famoso della capitale, che corteggia la cameriera di una casa da tè vantando il proprio rango.',
-        en: 'An enormous sumo wrestler, by his own account the most famous yokozuna of the capital, who courts a tea house waitress by boasting of his rank.',
+        it: 'Un lottatore di sumo enorme, yokozuna della capitale, che corteggia la cameriera di una casa da tè vantando il proprio rango.',
+        en: 'An enormous sumo wrestler, a yokozuna of the capital, who courts a tea house waitress by boasting of his rank.',
       },
       visual: { art: 'urashima', tint: 'flamingo' },
     },
@@ -685,8 +685,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 960,
       name: { it: 'Denjiro', en: 'Denjiro' },
       summary: {
-        it: 'Un orfano sveglio della Capitale fiorita, con gli occhiali scuri e il codino, che imbroglia un bottegaio su una pentola e avverte un amico di un cinghiale rubato.',
-        en: 'A sharp orphan of the Flower Capital, in dark glasses and a ponytail, who cheats a shopkeeper over a pot and warns a friend about a stolen boar.',
+        it: 'Un ragazzo sveglio della Capitale fiorita, con gli occhiali scuri e il codino, che si arrangia come può e imbroglia un bottegaio su una pentola.',
+        en: 'A sharp youth of the Flower Capital, in dark glasses and a ponytail, who gets by as he can and cheats a shopkeeper over a pot.',
       },
       visual: { art: 'denjiro', tint: 'cyan' },
     },
@@ -711,16 +711,16 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 981,
       name: { it: 'Hatcha', en: 'Hatcha' },
       summary: {
-        it: 'Un gigante dei Pirati delle Cento Bestie, molto più grande di un gigante qualsiasi, che si getta sugli intrusi di Onigashima roteando una mazza chiodata e travolge insieme a loro anche i suoi compagni.',
-        en: 'A giant of the Beasts Pirates, far larger than any ordinary giant, who charges the intruders on Onigashima swinging a spiked club and bowls over his own crewmates along with them.',
+        it: 'Un gigante enorme dei Pirati delle Cento Bestie, che si getta sugli intrusi di Onigashima roteando una grande mazza chiodata.',
+        en: 'An enormous giant of the Beasts Pirates, who charges the intruders on Onigashima swinging a huge spiked club.',
       },
       visual: { art: 'hatcha', tint: 'yellow' },
     },
     {
       id: 'hotei',
       kind: 'character',
-      revealedAtEpisode: 1023,
-      revealedAtChapter: 1006,
+      revealedAtEpisode: 995,
+      revealedAtChapter: 986,
       name: { it: 'Hotei', en: 'Hotei' },
       summary: {
         it: 'Il capitano con gli occhiali scuri della squadra di samurai dello shogun, due spade alla cintura, che alla caduta del suo signore ha messo i suoi uomini al servizio dell’Imperatore.',
@@ -737,8 +737,8 @@ export const wano: OnePieceSaga = {
       commonWord: true,
       name: { it: 'Fuga', en: 'Fuga' },
       summary: {
-        it: 'Uno dei tre giganti enormi che mangiano e bevono in una sala della fortezza di Kaido mentre fuori infuria la battaglia, e che Scratchmen Apoo mostra a X Drake come la forza che gli resta.',
-        en: 'One of three enormous giants eating and drinking in a chamber of Kaido’s fortress while the battle rages outside, whom Scratchmen Apoo shows off to X Drake as the strength he still has.',
+        it: 'Uno dei tre giganti enormi che mangiano e bevono in una sala della fortezza di Kaido mentre fuori infuria la battaglia, e che Scratchmen Apoo conta dalla sua parte quando propone un’alleanza a X Drake.',
+        en: 'One of three enormous giants eating and drinking in a chamber of Kaido’s fortress while the battle rages outside, whom Scratchmen Apoo counts on his side as he offers X Drake an alliance.',
       },
       visual: { art: 'fuga', tint: 'orange' },
     },
@@ -761,8 +761,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 1033,
       name: { it: 'Shimotsuki Kozaburo', en: 'Shimotsuki Kozaburo' },
       summary: {
-        it: 'Il vecchio brontolone che passava le giornate in riva al mare nel villaggio natale di Zoro, e che si rivela il leggendario forgiatore di Wano, l’autore di Enma e della Wado Ichimonji.',
-        en: 'The grumpy old man who spent his days by the sea in Zoro’s home village, and who turns out to be Wano’s legendary swordsmith, the maker of Enma and Wado Ichimonji.',
+        it: 'Il vecchio che passava le giornate in riva al mare nel villaggio natale di Zoro, e che si rivela il leggendario forgiatore di Wano, l’autore di Enma e della Wado Ichimonji.',
+        en: 'The old man who spent his days by the sea in Zoro’s home village, and who turns out to be Wano’s legendary swordsmith, the maker of Enma and Wado Ichimonji.',
       },
       visual: { art: 'shimotsuki-kozaburo', tint: 'teal' },
     },
@@ -1272,6 +1272,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 935,
+          chapter: 938,
           value: { it: 'Famiglia Kozuki, Hiyori', en: 'Kozuki family, Hiyori' },
         },
       ],
@@ -1407,6 +1408,23 @@ export const wano: OnePieceSaga = {
           value: {
             it: 'Oniwabanshu di Orochi, capo',
             en: 'Orochi Oniwabanshu, leader',
+          },
+        },
+        {
+          episode: 995,
+          chapter: 986,
+          value: {
+            it: 'Pirati delle Cento Bestie; un tempo capo dell’Oniwabanshu di Orochi',
+            en: 'Beasts Pirates; once leader of the Orochi Oniwabanshu',
+          },
+        },
+        // Orochi is alive and Fukurokuju is back with him (ch. 1008, ep 1025).
+        {
+          episode: 1025,
+          chapter: 1008,
+          value: {
+            it: 'Di nuovo al fianco di Orochi',
+            en: 'At Orochi’s side again',
           },
         },
       ],
@@ -1799,17 +1817,17 @@ export const wano: OnePieceSaga = {
         en: 'Owner of the Okobore tea house',
       },
       log: {
-        it: 'Tiene una casa da tè a Okobore e conosce l’erba che funziona contro il veleno del fiume di Kuri. Quando nella landa desolata dei banditi pretendono tutto quello che ha, uno spadaccino a cui interessa soltanto il suo sakè li abbatte, e lei si nasconde nella coda del grosso cane che lo porta via, per poterlo ringraziare. Conosce per nome la bambina di Amigasa e si offre di prendersene cura.',
-        en: 'She keeps a tea house in Okobore Town and knows the herb that works against the poisoned river water of Kuri. When robbers in the wasteland demand everything she has, a swordsman who wants only her sake cuts them down, and she hides in the tail of the great dog that carries him off, so that she can thank him. She knows the girl from Amigasa by name and offers to look after her.',
+        it: 'Tiene una casa da tè a Okobore e sa quale erba usare per chi è stato avvelenato dall’acqua del fiume di Kuri. Quando nella landa desolata due Pirati delle Cento Bestie la inseguono, uno spadaccino che chiede soltanto del sakè li abbatte, e lei si nasconde nella coda del grosso cane che lo porta via. Vedendo quanto sta male la bambina che è con lui, si offre di prepararle una medicina.',
+        en: 'She keeps a tea house in Okobore Town and knows which herb to brew for someone poisoned by the river water of Kuri. When two Beasts Pirates go after her in the wasteland, a swordsman who asks only for sake cuts them down, and she hides in the tail of the great dog that carries him off. Seeing how ill the girl with him is, she offers to make her a medicine.',
       },
       status: [
         { episode: 899, value: 'alive' },
         // Episode 960 adapts chapter 959: Okobore Town was burned with its
         // people.
         { episode: 960, chapter: 959, value: 'presumed-dead' },
-        // Episode 1083 adapts chapter 1056: Kin'emon says she survived, and
-        // she is seen at the town's remains.
-        { episode: 1083, chapter: 1056, value: 'alive' },
+        // Episode 1080 adapts chapter 1053: she is seen alive, back with
+        // Kin'emon. The burn her drawing shows is told at 1083 (ch. 1056).
+        { episode: 1080, chapter: 1053, value: 'alive' },
       ],
       affiliation: [
         {
@@ -1820,7 +1838,8 @@ export const wano: OnePieceSaga = {
           },
         },
         {
-          episode: 913,
+          episode: 911,
+          chapter: 921,
           value: {
             it: 'Casa da tè di Okobore, proprietaria; moglie di Kin’emon',
             en: 'Tea house of Okobore Town, owner; Kin’emon’s wife',
@@ -1834,8 +1853,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles.urashima,
       role: { it: 'Yokozuna della capitale', en: 'Yokozuna of the capital' },
       log: {
-        it: 'Si presenta come un famoso yokozuna della capitale e il primo lottatore di sumo di Wano, e non tocca un dango fatto con gli avanzi di cui vive Okobore. Vuole in moglie la cameriera della casa da tè, le promette che non dovrà più lavorare né preoccuparsi della tassa sulla strada, e non prende sul serio nessuno dei suoi rifiuti. Quando uno spadaccino gli dice di togliersi di mezzo se ne va, non prima di averla invitata a vederlo combattere a Bakura.',
-        en: 'He calls himself a famous yokozuna of the capital and the first sumo wrestler in Wano, and will not touch a dango made from the leftovers Okobore Town lives on. He wants the tea house waitress for his wife, promises her that she will never have to work or worry about the street tax again, and takes none of her refusals seriously. When a swordsman tells him to get out of the way he leaves, but not before inviting her to come and watch him fight in Bakura Town.',
+        it: 'Yokozuna della capitale, corteggia Kiku nella casa da tè di Okobore vantando il proprio rango, e non prende sul serio il suo rifiuto. Quando insieme a O-Tsuru arriva uno spadaccino, se ne va, inquieto per quella presenza, non prima di aver parlato a Kiku di un torneo di sumo a Bakura.',
+        en: 'A yokozuna of the capital, he courts Kiku at the Okobore tea house, bragging about his status, and does not take her brush-off seriously. When a swordsman arrives with Tsuru he leaves, uneasy about the man, after telling Kiku about a sumo tournament in Bakura Town.',
       },
       status: [{ episode: 902, value: 'alive' }],
       affiliation: [
@@ -1859,8 +1878,8 @@ export const wano: OnePieceSaga = {
         en: 'Beasts Pirates headliner',
       },
       log: {
-        it: 'È uno dei tre headliner dei Pirati delle Cento Bestie di Bakura, la città dei funzionari che vende i propri avanzi a Okobore. Una testa di leone gli sporge dalla pancia, e quando lui la prende a pugni perché lo fissa, il leone risponde con un colpo sotto la cintura che fa male a tutti e due. Quando un Gifter gli porta la bambina di Amigasa che ha addomesticato il babbuino feroce, è sicuro che si tratti del potere di un vero frutto del diavolo e intende costringerla a mostrarlo.',
-        en: 'He is one of the three headliners of the Beasts Pirates in Bakura Town, the town of officials that sells its leftovers to Okobore. A lion’s head juts out of his belly, and when he punches it for staring at him it strikes back below the belt, which hurts them both. When a Gifter brings him the girl from Amigasa who tamed the savage baboon, he is sure it was a real devil fruit power and means to make her show it.',
+        it: 'È uno dei tre headliner dei Pirati delle Cento Bestie di Bakura, la città dei funzionari che vende i propri avanzi a Okobore. Una testa di leone gli sporge dalla pancia, e quando lui la prende a pugni perché lo fissa, il leone risponde con un colpo sotto la cintura che fa male a tutti e due. Quando un Gifter gli porta la bambina di Amigasa che ha addomesticato il babbuino feroce, sospetta il potere di un frutto del diavolo e intende costringerla a mostrarlo.',
+        en: 'He is one of the three headliners of the Beasts Pirates in Bakura Town, the town of officials that sells its leftovers to Okobore. A lion’s head juts out of his belly, and when he punches it for staring at him it strikes back below the belt, which hurts them both. When a Gifter brings him the girl from Amigasa who tamed the savage baboon, he suspects a devil fruit power and means to make her show it.',
       },
       status: [{ episode: 901, value: 'alive' }],
       affiliation: [
@@ -1895,8 +1914,8 @@ export const wano: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Sorveglia il cibo della fattoria in fondo a Bakura, dove il raccolto finisce ai Pirati delle Cento Bestie e un contadino viene pagato cinque monete d’argento che non bastano a sfamare la sua famiglia per una settimana. Dalla vita in giù è un cavallo, e i suoi occhi vedono quasi tutto intorno a lei, così il cibo alle sue spalle non le sfugge mai. Quando suona la campana dell’incendio fa spegnere il fuoco e trova in rovina la casa di Holdem, un altro headliner della città.',
-        en: 'She keeps watch over the food of the Paradise Farm at the far end of Bakura Town, where the harvest goes to the Beasts Pirates and a farmer is paid five silver coins that will not feed his family for a week. From the waist down she is a horse, and her eyes see nearly all the way round her, so the food behind her is never out of sight. When the fire bell rings she has the fire put out and finds the house of Holdem, another of the town’s headliners, in ruins.',
+        it: 'Sorveglia il cibo della fattoria in fondo a Bakura, dove il raccolto finisce ai Pirati delle Cento Bestie e un lavoratore che si lamenta della paga viene picchiato. Dalla vita in giù è un cavallo, e i suoi occhi vedono quasi tutto intorno a lei, così il cibo alle sue spalle non le sfugge mai. Quando suona la campana dell’incendio fa spegnere il fuoco e trova in rovina la casa di Holdem, un altro headliner della città.',
+        en: 'She keeps watch over the food of the farm at the far end of Bakura Town, where the harvest goes to the Beasts Pirates and a worker who complains about his pay is beaten. From the waist down she is a horse, and her eyes see nearly all the way round her, so the food behind her is never out of sight. When the fire bell rings she has the fire put out and finds the house of Holdem, another of the town’s headliners, in ruins.',
       },
       status: [{ episode: 904, value: 'alive' }],
       affiliation: [
@@ -1959,8 +1978,8 @@ export const wano: OnePieceSaga = {
         en: 'Guard of the Udon labour camp',
       },
       log: {
-        it: 'È un Gifter, una delle guardie del campo di lavoro di Udon, con il lungo collo e la testa di un alpaca al posto dei suoi. Interroga i prigionieri sputando loro addosso, e il suo sputo puzza. A chi gli risponde ricorda le regole del campo: alla prima offesa si perdono le braccia, alla seconda le gambe, alla terza la vita.',
-        en: 'He is a Gifter, one of the guards of the Udon labour camp, with the long neck and head of an alpaca in place of his own. He questions prisoners by spitting on them, and his spit stinks. Anyone who talks back hears the camp’s rules from him: a first offence costs the arms, a second the legs, a third the prisoner’s life.',
+        it: 'È un Gifter, una delle guardie del campo di lavoro di Udon, con il lungo collo e la testa di un alpaca al posto dei suoi. Interroga i prigionieri sputando loro addosso, e il suo sputo puzza. A chi gli risponde ricorda subito che cosa succede a chi reagisce.',
+        en: 'He is a Gifter, one of the guards of the Udon labour camp, with the long neck and head of an alpaca in place of his own. He questions prisoners by spitting on them, and his spit stinks. Anyone who talks back is quickly reminded what happens to prisoners who hit back.',
       },
       status: [{ episode: 929, chapter: 934, value: 'alive' }],
       affiliation: [
@@ -2016,8 +2035,8 @@ export const wano: OnePieceSaga = {
         en: 'Warden of the Udon labour camp',
       },
       log: {
-        it: 'Dirige il campo di lavoro di Udon per i Pirati delle Cento Bestie, e vicedirettori e guardie rispondono a lui. Dal petto gli spunta la testa di un elefante, e il suo starnuto esplode come una cannonata, abbastanza da scaraventare lontano un prigioniero con le manette di kairoseki. Non capisce perché un uomo senza futuro si ostini ad allenarsi, e quando arriva il suo superiore gli elenca i guai del campo tenendo il peggiore per ultimo.',
-        en: 'He runs the Udon labour camp for the Beasts Pirates, and the vice wardens and guards answer to him. An elephant’s head grows out of his chest, and its sneeze goes off like a cannonball, enough to throw a prisoner in Seastone cuffs across the yard. He cannot see why a man with no future bothers to train, and when his superior arrives he lists the camp’s troubles, saving the worst for last.',
+        it: 'Dirige il campo di lavoro di Udon per i Pirati delle Cento Bestie, e vicedirettori e guardie rispondono a lui. Dal petto gli spunta la testa di un elefante, e il suo starnuto esplode come una cannonata, abbastanza da scaraventare lontano un prigioniero con le manette di kairoseki. Quando arriva il suo superiore gli riferisce i guai del campo.',
+        en: 'He runs the Udon labour camp for the Beasts Pirates, and the vice wardens and guards answer to him. An elephant’s head grows out of his chest, and its sneeze goes off like a cannonball, enough to throw a prisoner in Seastone cuffs across the yard. When his superior arrives, he reports the camp’s troubles to him.',
       },
       status: [{ episode: 930, value: 'alive' }],
       affiliation: [
@@ -2048,8 +2067,8 @@ export const wano: OnePieceSaga = {
         en: 'Vice warden of the Udon labour camp',
       },
       log: {
-        it: 'È una dei vicedirettori del campo di lavoro di Udon, con sei braccia, una coda di scimmia e un casco da aviatore calato sugli occhi. Risponde della torre di comando, dove in una cassaforte sono chiuse le chiavi delle manette di kairoseki dei prigionieri con un frutto del diavolo: se quei prigionieri si liberassero, le guardie ci rimetterebbero la testa. Non ha pazienza per le guardie che si fanno prendere in giro da un ladro.',
-        en: 'She is one of the vice wardens of the Udon labour camp, with six arms, a monkey’s tail and a flier’s helmet pulled down over her eyes. She answers for the Executive Tower, where the keys to the Seastone cuffs of the prisoners with devil fruits are locked in a safe: if those prisoners ever freed themselves, the guards would pay with their heads. She has no patience for guards who let a thief make fools of them.',
+        it: 'È una dei vicedirettori del campo di lavoro di Udon, con sei braccia, una coda di scimmia e un casco da aviatore calato sugli occhi. Presta servizio nella torre di comando, dove sono custodite le chiavi delle manette di kairoseki dei prigionieri. Non ha pazienza per le guardie che si lasciano portare via quelle chiavi da un ladro.',
+        en: 'She is one of the vice wardens of the Udon labour camp, with six arms, a monkey’s tail and a flier’s helmet pulled down over her eyes. She is posted in the Executive Tower, where the keys to the prisoners’ Seastone cuffs are kept. She has no patience for guards who let a thief walk off with them.',
       },
       status: [{ episode: 930, value: 'alive' }],
       affiliation: [
@@ -2117,8 +2136,8 @@ export const wano: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'È uno dei ninja che mettono alle strette la nuova geisha in una stanza del castello dello shogun, e uno di quelli che si sparpagliano per il banchetto a cercarla quando lei svanisce. Combatte con gli shuriken e si sposta in groppa a un pesce gatto gigante che cammina sulla terraferma. Quando uno scheletro fluttuante insegue lui e Fujin per i corridoi, scappa urlando che i gashadokuro esistono davvero.',
-        en: 'He is one of the ninja who corner the new geisha in a back room of the shogun’s castle, and one of those who scatter through the banquet to find her when she vanishes. He fights with shuriken and gets about on a giant catfish that moves on land. When a floating skeleton comes after him and Fujin in the corridors, he runs, screaming that the gashadokuro are real.',
+        it: 'È uno dei ninja che mettono alle strette la nuova geisha in una stanza del castello dello shogun, e uno di quelli che si sparpagliano per il banchetto a cercarla quando lei svanisce. Combatte con gli shuriken e si sposta in groppa a un pesce gatto gigante che cammina sulla terraferma. Quando uno scheletro fluttuante insegue lui e Fujin, scappa a gambe levate, convinto di avere davanti un gashadokuro.',
+        en: 'He is one of the ninja who corner the new geisha in a room of the shogun’s castle, and one of those who scatter through the banquet to find her when she vanishes. He fights with shuriken and gets about on a giant catfish that moves on land. When a floating skeleton comes after him and Fujin, he runs for his life, taking it for a gashadokuro.',
       },
       status: [{ episode: 928, chapter: 933, value: 'alive' }],
       affiliation: ONIWABANSHU_NINJA,
@@ -2148,8 +2167,8 @@ export const wano: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'È uno dei ninja che mettono alle strette la nuova geisha nel castello dello shogun e poi si sparpagliano per il banchetto a cercarla di nuovo. Lavora in coppia con Raijin e, come lui, va in groppa a un pesce gatto gigante che cammina sulla terraferma. Basta uno scheletro che fluttua nei corridoi perché i due tornino di corsa nella sala urlando che i gashadokuro esistono davvero.',
-        en: 'He is one of the ninja who corner the new geisha in the shogun’s castle and then scatter through the banquet to find her again. He works in a pair with Raijin and, like him, rides a giant catfish that moves on land. A skeleton floating in the corridors is enough to send the two of them running back into the hall, shouting that the gashadokuro are real.',
+        it: 'È uno dei ninja che mettono alle strette la nuova geisha nel castello dello shogun e poi si sparpagliano per il banchetto a cercarla di nuovo. Lavora in coppia con Raijin e, come lui, va in groppa a un pesce gatto gigante che cammina sulla terraferma. Basta uno scheletro che fluttua perché i due scappino, convinti che sia un gashadokuro.',
+        en: 'He is one of the ninja who corner the new geisha in the shogun’s castle and then scatter through the banquet to find her again. He works in a pair with Raijin and, like him, rides a giant catfish that moves on land. A floating skeleton is enough to send the two of them running, sure that it is a gashadokuro.',
       },
       status: [{ episode: 928, chapter: 933, value: 'alive' }],
       affiliation: ONIWABANSHU_NINJA,
@@ -2163,29 +2182,29 @@ export const wano: OnePieceSaga = {
         en: 'Captain of the Mimawarigumi',
       },
       log: {
-        it: 'Comandava il Mimawarigumi, la squadra di samurai che pattugliava la capitale per lo shogun, e quando Kaido ha decapitato Orochi ha offerto all’Imperatore l’intera forza dei samurai di Wano pur di non morire con il suo signore. A Onigashima lui e i suoi uomini combattono dalla parte dei Pirati delle Cento Bestie contro i samurai venuti all’assalto, mentre il virus Ice Oni contagia entrambi gli schieramenti. Quando Hyogoro torna a essere lo spadaccino di un tempo, il Mimawarigumi lo sfida, e un solo colpo lascia a terra anche il loro capitano.',
-        en: 'He commanded the Mimawarigumi, the samurai squad that patrolled the capital for the shogun, and when Kaido beheaded Orochi he offered the Emperor the whole samurai force of Wano rather than die with his lord. On Onigashima he and his men fight on the Beasts Pirates’ side against the samurai of the raid, while the Ice Oni virus spreads through both sides. When Hyogoro becomes the swordsman he used to be, the Mimawarigumi challenge him, and a single stroke leaves their captain on the floor with the rest.',
+        it: 'Comandava il Mimawarigumi, la squadra di samurai al servizio dello shogun, e quando Kaido ha decapitato Orochi e ha offerto ai suoi uomini un posto nella sua ciurma oppure la morte, non ha avuto esitazioni. Pur di non morire con il suo signore ha messo il Mimawarigumi al servizio dell’Imperatore, e da allora la squadra di samurai fa parte dei Pirati delle Cento Bestie.',
+        en: 'He commanded the Mimawarigumi, the samurai squad that served the shogun, and when Kaido beheaded Orochi and offered the shogun’s men a place in his crew or death, he did not hesitate. He put the Mimawarigumi at the Emperor’s service rather than die with his lord, and from then on the samurai squad was part of the Beasts Pirates.',
       },
-      status: [{ episode: 1023, chapter: 1006, value: 'alive' }],
+      status: [{ episode: 995, chapter: 986, value: 'alive' }],
       affiliation: [
         {
-          episode: 1023,
-          chapter: 1006,
+          episode: 995,
+          chapter: 986,
           value: {
             it: 'Pirati delle Cento Bestie; un tempo capitano del Mimawarigumi di Orochi',
             en: 'Beasts Pirates; once captain of Orochi’s Mimawarigumi',
           },
         },
       ],
-      origin: [{ episode: 1023, value: WANO }],
+      origin: [{ episode: 995, chapter: 986, value: WANO }],
     },
     'maha': {
       relationships: wanoRelationships.maha,
       chronicle: wanoChronicles.maha,
       role: { it: 'Agente del CP0', en: 'CP0 agent' },
       log: {
-        it: 'È uno degli agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti; secondo Robin, quelli con la maschera sono l’élite dei servizi segreti del Governo. Quando arriva l’ordine di portare via Nico Robin, la insegue per la fortezza insieme al suo compagno e abbatte chiunque si metta in mezzo. In un sotterraneo Izo, ferito, rifiuta di lasciarli passare, e Maha lo trafigge con uno Shigan nello stesso istante in cui il colpo di pistola di Izo lo manda a terra.',
-        en: 'He is one of the masked CP0 agents who came to Wano to deal with the shogun and then watched the raid on Onigashima from a guest room; by Robin’s account, the masked ones are the elite of the Government’s intelligence. When the order comes to bring in Nico Robin, he chases her through the fortress beside his partner and cuts down anyone in the way. In a basement the wounded Izo refuses to let them pass, and Maha drives a Shigan into him in the same instant that Izo’s shot brings him down.',
+        it: 'È uno degli agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti; secondo Robin, quelli con la maschera sono l’élite dei servizi segreti del Governo. Quando arriva l’ordine di portare via Nico Robin, la insegue per la fortezza insieme al suo compagno e abbatte chiunque si metta in mezzo. In un sotterraneo Izo rifiuta di lasciarli passare, e Maha lo colpisce con uno Shigan nello stesso istante in cui Izo, con un colpo di pistola, lo abbatte a sua volta.',
+        en: 'He is one of the masked CP0 agents who came to Wano to deal with the shogun and then watched the raid on Onigashima from a guest room; by Robin’s account, the masked ones are the elite of the Government’s intelligence. When the order comes to bring in Nico Robin, he chases her through the fortress beside his partner and cuts down anyone in the way. In a basement Izo refuses to let them pass, and Maha hits him with a Shigan in the same instant that Izo’s shot brings Maha down.',
       },
       status: [{ episode: 1068, value: 'unknown' }],
       affiliation: [
@@ -2213,8 +2232,8 @@ export const wano: OnePieceSaga = {
         en: 'Momonosuke’s younger sister',
       },
       log: {
-        it: 'Vent’anni fa, il giorno in cui suo padre fu giustiziato nella capitale, rimase con la madre e il fratello nel castello che i pirati dell’Imperatore avevano dato alle fiamme. I samurai che si aprirono la strada fin dentro trovarono i tre intrappolati dal fuoco, e la madre mandò via soltanto il fratello, insieme a loro. Di che fine abbia fatto la bambina rimasta indietro, nessuno di loro sa niente.',
-        en: 'Twenty years ago, on the day her father was executed in the capital, she was left with her mother and brother in the castle the Emperor’s men had set on fire. The samurai who cut their way inside found the three of them trapped by the flames, and her mother sent only her brother away with them. What became of the little girl left behind, none of them knows.',
+        it: 'Vent’anni fa, il giorno in cui suo padre fu giustiziato nella capitale, rimase con la madre e il fratello nel loro castello in fiamme. I samurai che si aprirono la strada fin dentro trovarono i tre intrappolati dal fuoco, e la madre mandò via soltanto il fratello, insieme a loro. Di che fine abbia fatto la bambina rimasta indietro, nessuno di loro sa niente.',
+        en: 'Twenty years ago, on the day her father was executed in the capital, she was left with her mother and brother in their burning castle. The samurai who cut their way inside found the three of them trapped by the flames, and her mother sent only her brother away with them. What became of the little girl left behind, none of them knows.',
       },
       status: [
         { episode: 910, value: 'unknown' },
@@ -2231,6 +2250,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 935,
+          chapter: 938,
           value: {
             it: 'Famiglia Kozuki, sorella minore di Momonosuke; l’oiran Komurasaki della Capitale fiorita',
             en: 'Kozuki family, Momonosuke’s younger sister; Komurasaki, oiran of the Flower Capital',
@@ -2239,7 +2259,11 @@ export const wano: OnePieceSaga = {
       ],
       origin: [{ episode: 910, value: WANO }],
       epithet: [
-        { episode: 935, value: { it: 'Komurasaki', en: 'Komurasaki' } },
+        {
+          episode: 935,
+          chapter: 938,
+          value: { it: 'Komurasaki', en: 'Komurasaki' },
+        },
       ],
     },
     'denjiro': {
@@ -2250,8 +2274,8 @@ export const wano: OnePieceSaga = {
         en: 'Samurai in Oden’s service',
       },
       log: {
-        it: 'Cresce da solo per le strade della Capitale fiorita, strappando una moneta alla volta ai bottegai e tenendo d’occhio le famiglie della yakuza. È amico di Kin’emon, e lo avverte in tempo quando un cinghiale bianco rubato sta per tirarsi dietro sulla città il suo genitore gigante. È uno dei nove samurai che servirono Oden, e dalla morte del suo signore nessuno sa che fine abbia fatto.',
-        en: 'He grows up alone on the streets of the Flower Capital, cheating shopkeepers out of a coin at a time and keeping an ear on the yakuza families. He is a friend of Kin’emon’s, and warns him in time when a stolen white boar is about to bring its giant parent down on the city. He is one of the nine samurai who served Oden, and since his lord’s death nobody knows what has become of him.',
+        it: 'Cresce per le strade della Capitale fiorita, e per tirare avanti imbroglia un bottegaio su una pentola. È amico di Kin’emon, il cui cinghiale bianco rubato si tira dietro sulla città il suo genitore gigante. È uno dei nove samurai che servirono Oden, e dalla morte del suo signore nessuno sa che fine abbia fatto.',
+        en: 'He grows up on the streets of the Flower Capital, cheating a shopkeeper over a pot to get by. He is a friend of Kin’emon’s, whose stolen white boar brings its giant parent down on the city. He is one of the nine samurai who served Oden, and since his lord’s death nobody knows what has become of him.',
       },
       status: [
         { episode: 960, chapter: 960, value: 'unknown' },
@@ -2268,7 +2292,7 @@ export const wano: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 960, value: WANO }],
+      origin: [{ episode: 960, chapter: 960, value: WANO }],
       epithet: [
         {
           episode: 976,
@@ -2285,8 +2309,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles['kozuki-sukiyaki'],
       role: { it: 'Ex shogun del Paese di Wano', en: 'Former shogun of Wano' },
       log: {
-        it: 'Governa Wano dal castello della Capitale fiorita mentre il suo erede, Oden, disonora la famiglia a ogni occasione. Dopo aver ascoltato da uno scrivano l’elenco di tutto quello che Oden ha combinato fin da prima di compiere un anno, non vuole sentire altri commenti e manda al figlio un avviso di ripudio. È lui, più tardi, a dare a Oden il titolo di daimyo di Kuri, quando il figlio ha domato quella terra senza legge.',
-        en: 'He rules Wano from the castle in the Flower Capital while his heir, Oden, shames the family at every turn. After hearing a scribe list everything Oden has done since before his first birthday, he wants no more commentary and sends his son a notice of disavowal. It is he who later gives Oden the title of daimyo of Kuri, once his son has tamed that lawless land.',
+        it: 'Governa Wano dal castello della Capitale fiorita mentre il suo erede, Oden, disonora la famiglia a ogni occasione. Dopo aver ascoltato da un attendente l’elenco di quello che Oden ha combinato fin da quando era in fasce, manda al figlio un avviso di ripudio. È lui, più tardi, a dare a Oden il titolo di daimyo di Kuri, quando il figlio ha domato quella terra senza legge.',
+        en: 'He rules Wano from the castle in the Flower Capital while his heir, Oden, shames the family at every turn. After hearing an aide list what Oden has done since he was a baby, he sends his son a notice of disavowal. It is he who later gives Oden the title of daimyo of Kuri, once his son has tamed that lawless land.',
       },
       status: [
         { episode: 960, chapter: 960, value: 'unknown' },
@@ -2312,7 +2336,7 @@ export const wano: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 960, value: WANO }],
+      origin: [{ episode: 960, chapter: 960, value: WANO }],
       epithet: [
         {
           episode: 1080,
@@ -2325,8 +2349,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles['shimotsuki-ushimaru'],
       role: { it: 'Defunto daimyo di Ringo', en: 'Late daimyo of Ringo' },
       log: {
-        it: 'Ringo, nel nord di Wano, era governata dal clan Shimotsuki, e il suo daimyo aveva una volpe come compagna. Di lui ormai si parla soltanto come del defunto signore. Nella sua terra ogni tomba è segnata dalla spada del morto, e la volpe ha continuato a sorvegliare quelle tombe anche dopo di lui.',
-        en: 'Ringo, in the north of Wano, was governed by the Shimotsuki Clan, and its daimyo had a fox for a companion. He is spoken of now only as the late lord. In his land each grave is marked by the sword of the dead, and the fox went on guarding those graves long after he was gone.',
+        it: 'Ringo, una regione di Wano, era governata dal suo daimyo, che aveva una volpe come compagna. Di lui ormai si parla soltanto come del defunto signore. Nella sua terra ogni tomba è segnata dalla spada del morto, e la volpe ha continuato a sorvegliare quelle tombe anche dopo di lui.',
+        en: 'Ringo, a region of Wano, was governed by its daimyo, who had a fox for a companion. He is spoken of now only as the late lord. In his land each grave is marked by the sword of the dead, and the fox went on guarding those graves long after he was gone.',
       },
       status: [{ episode: 954, value: 'deceased' }],
       affiliation: [
@@ -2339,6 +2363,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 1046,
+          chapter: 1023,
           value: {
             it: 'Ringo, daimyo; famiglia Shimotsuki, discendente di Ryuma',
             en: 'Ringo, daimyo; Shimotsuki family, descendant of Ryuma',
@@ -2355,8 +2380,8 @@ export const wano: OnePieceSaga = {
         en: 'Giant of the Beasts Pirates',
       },
       log: {
-        it: 'Quando Queen dà ai suoi il permesso di uccidere i pirati evasi dentro la fortezza, si butta nella mischia roteando una mazza chiodata, e i Pirati delle Cento Bestie intorno a lui gli urlano di fermarsi prima di colpire anche loro. Nessuno sembra in grado di controllarlo. Gli intrusi lo prendono per un gigante, poi si accorgono che è molto più grande di un gigante, e scelgono di correre verso il castello invece di affrontarlo lì.',
-        en: 'When Queen gives his men leave to kill the escaped pirates inside the fortress, he wades in swinging a spiked club, and the Beasts Pirates around him shout at him to stop before he hurts them too. Nobody seems able to control him. The intruders take him for a giant, then see that he is far bigger than one, and choose to run for the castle rather than fight him there.',
+        it: 'Quando Queen dà ai suoi il permesso di uccidere i pirati evasi dentro la fortezza, si butta nella mischia roteando un’enorme mazza chiodata. Gli intrusi non si fermano a vedersela con lui: proseguono verso il castello.',
+        en: 'When Queen gives his men leave to kill the escaped pirates inside the fortress, he wades in swinging a huge spiked club. The intruders do not stop to fight it out with him: they push on toward the castle.',
       },
       status: [{ episode: 987, value: 'alive' }],
       affiliation: [
@@ -2366,6 +2391,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 1002,
+          chapter: 1006,
           value: {
             it: 'Pirati delle Cento Bestie, Numbers',
             en: 'Beasts Pirates, Numbers',
@@ -2391,20 +2417,14 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles.fuga,
       role: { it: 'Gigante di Onigashima', en: 'Giant of Onigashima' },
       log: {
-        it: 'Siede a mangiare e bere con altri due giganti in una sala scavata nella roccia della fortezza, lontano dai combattimenti, mentre Scratchmen Apoo cerca di convincere X Drake a un’alleanza. Apoo li mostra tutti e tre come la prova che ha ancora della forza: giganti, dice, più potenti di quanto chiunque possa credere. Che cosa ne pensi Fuga, lui non lo dice.',
-        en: 'He sits eating and drinking with two other giants in a cave chamber of the fortress, well away from the fighting, while Scratchmen Apoo tries to talk X Drake into an alliance. Apoo shows the three of them off as proof that he still has power: giants, he says, stronger than anyone would believe. What Fuga himself thinks of it, he does not say.',
+        it: 'Mangia insieme ad altri due giganti in una sala scavata nella roccia della fortezza, lontano dai combattimenti, mentre Scratchmen Apoo cerca di convincere X Drake a un’alleanza e conta tutti e tre dalla sua parte.',
+        en: 'He sits eating with two other giants in a cave chamber of the fortress, well away from the fighting, while Scratchmen Apoo tries to talk X Drake into an alliance and counts the three of them on his side.',
       },
       status: [{ episode: 1055, value: 'alive' }],
       affiliation: [
         {
           episode: 1055,
-          value: {
-            it: 'Onigashima, gigante della sala nella roccia',
-            en: 'Onigashima, giant of the Cave Chamber',
-          },
-        },
-        {
-          episode: 1057,
+          chapter: 1030,
           value: {
             it: 'Pirati delle Cento Bestie, Numbers',
             en: 'Beasts Pirates, Numbers',
@@ -2437,8 +2457,8 @@ export const wano: OnePieceSaga = {
         en: 'Flame specter drawn by Kanjuro',
       },
       log: {
-        it: 'In punto di morte, Kanjuro risponde un’ultima volta a Orochi, che gli chiede un bis: il rancore ardente del clan Kurozumi, disegnato e lasciato libero. Lo spettro sfila per il castello attraversando i muri e dando fuoco a tutto, e gli uomini della fortezza gli scappano davanti come davanti a un fantasma. Orochi vuole che scenda fino nell’abisso, e che il fondo dove finisce la sua corsa diventi la loro tomba.',
-        en: 'Dying, Kanjuro answers Orochi one last time, and Orochi asks him for an encore: the burning grudge of the Kurozumi Clan, drawn and set loose. The specter parades through the castle, passing through walls and setting everything alight, and the men of the fortress run from it as from a ghost. Orochi means it to walk down into the abyss, and the bottom where it ends to become their graveyard.',
+        it: 'In punto di morte, Kanjuro obbedisce a Orochi un’ultima volta e disegna l’odio ardente del clan Kurozumi. Lo spettro sfila per il castello, attraversa i muri e dà fuoco a tutto quello che tocca, e nella fortezza si sparge la voce che il castello è in fiamme.',
+        en: 'Dying, Kanjuro obeys Orochi one last time and draws the burning hatred of the Kurozumi Clan. The specter parades through the castle, passing through walls and setting alight whatever it touches, and word spreads through the fortress that the castle is on fire.',
       },
       status: [{ episode: 1055, value: 'unknown' }],
       affiliation: [
@@ -2456,8 +2476,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles['shimotsuki-kozaburo'],
       role: { it: 'Forgiatore leggendario', en: 'Legendary swordsmith' },
       log: {
-        it: 'Nel villaggio natale di Zoro era il vecchio seduto in riva al mare, un samurai secondo le chiacchiere del dojo, che al ragazzo diceva di tacere perché altrimenti sarebbe arrivata la Marina. Al piccolo Zoro regalò due spade da allenamento senza filo e gli spiegò che una spada maledetta è soltanto una spada che i deboli temono. Quando morì Zoro seppe soltanto che era il nonno di Kuina; il suo nome, Shimotsuki Kozaburo, lo ricostruisce anni dopo a Onigashima.',
-        en: 'In Zoro’s home village he was the old man who sat by the sea, a samurai according to the dojo gossip, who told the boy to keep quiet or the Marines would come. He gave young Zoro two blunt practice swords, and told him that a cursed sword is only what the weak call a sword they fear. When he died, Zoro learned only that he was Kuina’s grandfather; his name, Shimotsuki Kozaburo, Zoro pieces together years later on Onigashima.',
+        it: 'Nel villaggio natale di Zoro era il vecchio seduto in riva al mare, un samurai secondo le chiacchiere del dojo. Al piccolo Zoro regalò due spade per allenarsi e gli spiegò che una spada maledetta è soltanto una spada che i deboli temono. Il suo nome, Shimotsuki Kozaburo, Zoro lo ricostruisce anni dopo a Onigashima.',
+        en: 'In Zoro’s home village he was the old man who sat by the sea, a samurai according to the dojo gossip. He gave young Zoro two swords to practise with, and told him that a cursed sword is only what the weak call a sword they fear. His name, Shimotsuki Kozaburo, Zoro pieces together years later on Onigashima.',
       },
       status: [{ episode: 1060, value: 'deceased' }],
       affiliation: [

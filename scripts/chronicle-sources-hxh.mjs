@@ -3535,7 +3535,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
     '148:404': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_404',
-      note: 'Chapters 402 and 404: 9.67 seconds on the treadmill, a day’s learning against six months, Salkov’s guess about an ability during Zetsu, Vantine’s report and the order to win Melody over (402); under 3.5 seconds in three days, the vow for the last second and the ball of aura (404). Salkov and Vantine have no record and are described. Corrected after independent verification: he is under ten seconds at 402 (9.67) and under 3.5 “in only three days” at 404.',
+      note: 'Chapters 402 and 404: 9.67 seconds on the treadmill, a day’s learning against six months, Salkov’s guess about an ability during Zetsu, Vantine’s report and the order to win Melody over (402); under 3.5 seconds in three days, the vow for the last second and the ball of aura (404). Salkov is linked by name: his record opens at 386 (#1144). Vantine has no record and is described. Corrected after independent verification: he is under ten seconds at 402 (9.67) and under 3.5 “in only three days” at 404.',
     },
     '148:418': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_418',

@@ -1024,6 +1024,13 @@ export const alabasta: OnePieceSaga = {
         { episode: 73, chapter: 120, value: 'captured' },
         // Episode 76 adapts chapter 126, where the burning wax frees her.
         { episode: 76, chapter: 126, value: 'alive' },
+        // Episode 106 adapts chapter 170: Miss All Sunday beats Pell and takes
+        // her to Crocodile's casino (#2168).
+        { episode: 106, chapter: 170, value: 'captured' },
+        // Episode 108 adapts chapter 174: she gets out of the room she is held
+        // in. The anime unties her earlier in the episode; the chapters from
+        // 172 only show her crawling and running inside the room.
+        { episode: 108, chapter: 174, value: 'alive' },
         // Ch 1054 / ep 1081: reported missing after the Levely.
         { episode: 1081, chapter: 1054, value: 'missing' },
         // Ch 1074 / ep 1106: seen aboard Morgans’s airship.
@@ -1864,9 +1871,10 @@ export const alabasta: OnePieceSaga = {
         { episode: 95, chapter: 159, value: 'alive' },
         // Episode 378 adapts chapter 486: the paper Absalom reads says he is
         // now held in Impel Down.
-        // His cuffs come off at 480 (chapter 571), but he never leaves
-        // Marineford, so he stays a prisoner until he dies.
         { episode: 378, chapter: 486, value: 'imprisoned' },
+        // Episode 480 adapts chapter 571: the scaffold he is held on falls,
+        // his cuffs come off and he fights on as a free man (#2168).
+        { episode: 480, chapter: 571, value: 'alive' },
         // Episode 483 adapts chapter 574, where he dies in Luffy's arms.
         { episode: 483, chapter: 574, value: 'deceased' },
       ],
