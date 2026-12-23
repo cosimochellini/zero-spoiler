@@ -1,14 +1,14 @@
 {
   "one-piece": {
     "arcFields": {
-      "wano:visits": "#2100",
-      "egghead:visits": "#2100",
-      "elbaf:visits": "#2100"
+      "wano:visits": "ruling:#2100",
+      "egghead:visits": "ruling:#2100",
+      "elbaf:visits": "ruling:#2100"
     },
     "features": { "nen": "ruling:#921" }
   },
   "hunter-x-hunter": {
-    "arcFields": { "kakin-arc:epithet": "#2100" },
+    "arcFields": { "kakin-arc:epithet": "ruling:#2100" },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factions": "#2022",

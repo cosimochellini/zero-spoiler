@@ -828,6 +828,17 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
           en: 'The other four Elders talk with Saturn about Vegapunk’s broadcast, then are pulled away to Egghead.',
         },
       },
+      // Ch 1179 p. 2-7, not adapted (#2100). The call that ends chapter 1178 only
+      // announces it.
+      {
+        episode: 1180,
+        chapter: 1179,
+        source: 'chapter',
+        value: {
+          it: 'Quattro dei Cinque Astri di Saggezza cercano di convincere Im a non scendere di persona su Erbaf, ma Im parte lo stesso.',
+          en: 'Four of the Five Elders try to talk Im out of going down to Elbaph in person, but Im leaves all the same.',
+        },
+      },
     ],
   },
   'kuri': {
