@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
-import { LOCALES } from '~/i18n/locales'
+import { toldIn } from '~/data/reveal'
+import { type Locale, LOCALES } from '~/i18n/locales'
+import type { RelationshipView } from '~/lib/view/relationships'
+import { relationshipsPage } from '~/server/archive/pages.server'
+import { readerFor } from '~/server/archive/reader.server'
+import { bookmarkAt, type Unit } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
 import {
   checkPins,
   people,
@@ -239,6 +245,17 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'rickon-stark',
+    person: 'osha',
+    unit: 'episode',
+    at: 54,
+    order: 344,
+    words: {
+      en: 'Ramsay kills her at Winterfell',
+      it: 'Ramsay la uccide a Grande Inverno',
+    },
+  },
+  {
+    owner: 'rickon-stark',
     person: 'ramsay-snow',
     unit: 'episode',
     at: 59,
@@ -390,8 +407,8 @@ const PINS: RelationshipPin[] = [
     at: 54,
     order: 344,
     words: {
-      en: 'does not forgive or forget',
-      it: 'non perdona e non dimentica',
+      en: 'neither forgiven nor forgotten',
+      it: 'non è perdonata né dimenticata',
     },
   },
   {
@@ -649,7 +666,10 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 304,
     order: 55,
-    words: { en: 'He brings Theon to her', it: 'Le porta Theon' },
+    words: {
+      en: 'brings Theon before her at Barrowton',
+      it: 'le presenta Theon come Theon Greyjoy',
+    },
   },
   {
     owner: 'barbrey-dustin',
@@ -684,7 +704,7 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 284,
     order: 53,
-    words: { en: 'at whose table he sits', it: 'alla cui tavola siede' },
+    words: { en: 'Arnolf among them', it: 'tra cui Arnolf' },
   },
   {
     owner: 'arnolf-karstark',
@@ -799,8 +819,8 @@ const PINS: RelationshipPin[] = [
     at: 281,
     order: 52,
     words: {
-      en: 'reach White Harbor for Stannis',
-      it: 'raggiungere Porto Bianco per conto di Stannis',
+      en: 'he seeks Lord Manderly’s support',
+      it: 'cerca l’appoggio di lord Manderly',
     },
   },
   {
@@ -862,6 +882,47 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'stannis-baratheon',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 275,
+    order: 51,
+    words: {
+      en: 'refuses him the Watch’s castles',
+      it: 'gli rifiuta i castelli dei Guardiani',
+    },
+  },
+  {
+    owner: 'stannis-baratheon',
+    person: 'janos-slynt',
+    unit: 'chapter',
+    at: 279,
+    order: 51,
+    words: { en: 'nods his approval', it: 'annuisce in segno di approvazione' },
+  },
+  {
+    owner: 'stannis-baratheon',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 282,
+    order: 52,
+    words: {
+      en: 'proclaims him Azor Ahai reborn',
+      it: 'lo proclama Azor Ahai rinato',
+    },
+  },
+  {
+    owner: 'stannis-baratheon',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 289,
+    order: 53,
+    words: {
+      en: 'counsels him to win the mountain clans',
+      it: 'conquistare i clan delle montagne',
+    },
+  },
+  {
+    owner: 'stannis-baratheon',
     person: 'asha-greyjoy',
     unit: 'chapter',
     at: 314,
@@ -881,6 +942,451 @@ const PINS: RelationshipPin[] = [
   },
 ]
 
+/**
+ * Cards rewritten in review round 1 (#2357): a card carried into a later
+ * entry, or left in force to the owner's next snapshot, where it was no
+ * longer true. Each row checks the fresh words at every count from `from`
+ * to `to` and that the stale ones are gone over the same counts.
+ */
+interface Refreshed {
+  fresh: Record<Locale, string>
+  from: number
+  owner: string
+  person: string
+  stale: Record<Locale, string>
+  to: number
+  unit: Unit
+}
+
+const REFRESHED: Refreshed[] = [
+  {
+    owner: 'big-walder-frey',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    from: 284,
+    to: 344,
+    fresh: { en: 'serve as squires', it: 'servono come scudieri' },
+    stale: { en: 'serve at the Dreadfort', it: 'servono a Forte Terrore' },
+  },
+  {
+    owner: 'little-walder-frey',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    from: 284,
+    to: 344,
+    fresh: { en: 'he and Big Walder serve', it: 'lui e Big Walder servono' },
+    stale: {
+      en: 'in whose service the two Frey boys are',
+      it: 'al cui servizio sono i due ragazzi Frey',
+    },
+  },
+  {
+    owner: 'arnolf-karstark',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    from: 284,
+    to: 303,
+    fresh: { en: 'Arnolf among them', it: 'tra cui Arnolf' },
+    stale: {
+      en: 'as a guest at the Dreadfort',
+      it: 'come ospite a Forte Terrore',
+    },
+  },
+  {
+    owner: 'barbrey-dustin',
+    person: 'roose-bolton',
+    unit: 'chapter',
+    from: 304,
+    to: 344,
+    fresh: {
+      en: 'brings Theon before her at Barrowton',
+      it: 'le presenta Theon come Theon Greyjoy',
+    },
+    stale: { en: 'whose host she lodges', it: 'il cui esercito ospita' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    from: 281,
+    to: 344,
+    fresh: {
+      en: 'he seeks Lord Manderly’s support',
+      it: 'cerca l’appoggio di lord Manderly',
+    },
+    stale: {
+      en: 'means to reach White Harbor',
+      it: 'intende raggiungere Porto Bianco',
+    },
+  },
+  {
+    owner: 'stannis-baratheon',
+    person: 'roose-bolton',
+    unit: 'chapter',
+    from: 314,
+    to: 344,
+    fresh: {
+      en: 'the castle Stannis marches to take',
+      it: 'il castello che Stannis vuole prendere',
+    },
+    stale: { en: 'marches through the snow', it: 'marcia nella neve' },
+  },
+  {
+    owner: 'asha-greyjoy',
+    person: 'theon-greyjoy',
+    unit: 'chapter',
+    from: 298,
+    to: 333,
+    fresh: { en: 'A strip of his skin', it: 'Un lembo della sua pelle' },
+    stale: { en: 'Ramsay’s prisoner', it: 'prigioniero di Ramsay' },
+  },
+  {
+    owner: 'stannis-baratheon',
+    person: 'janos-slynt',
+    unit: 'chapter',
+    from: 279,
+    to: 313,
+    fresh: { en: 'nods his approval', it: 'annuisce in segno di approvazione' },
+    stale: {
+      en: 'whose fawning Stannis sees through',
+      it: 'le cui lusinghe non ingannano Stannis',
+    },
+  },
+  {
+    owner: 'stannis-baratheon',
+    person: 'melisandre',
+    unit: 'chapter',
+    from: 275,
+    to: 281,
+    fresh: {
+      en: 'at his side at Castle Black',
+      it: 'al suo fianco a Castello Nero',
+    },
+    stale: { en: 'asks again for Edric', it: 'chiede di nuovo Edric' },
+  },
+  {
+    owner: 'ramsay-snow',
+    person: 'sansa-stark',
+    unit: 'episode',
+    from: 54,
+    to: 58,
+    fresh: { en: 'who has fled to Jon', it: 'fuggita da Jon' },
+    stale: { en: 'at Castle Black with Jon', it: 'a Castello Nero con Jon' },
+  },
+  {
+    owner: 'ramsay-snow',
+    person: 'jon-snow',
+    unit: 'episode',
+    from: 54,
+    to: 58,
+    fresh: { en: 'Ramsay writes to him', it: 'Ramsay gli scrive' },
+    stale: {
+      en: 'Sansa’s half-brother at Castle Black',
+      it: 'Il fratellastro di Sansa a Castello Nero',
+    },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'ramsay-snow',
+    unit: 'episode',
+    from: 52,
+    to: 60,
+    fresh: {
+      en: 'whose hunters Brienne and Podrick',
+      it: 'i cui cacciatori Brienne e Podrick',
+    },
+    stale: {
+      en: 'hunt them through the woods',
+      it: 'danno loro la caccia nel bosco',
+    },
+  },
+  {
+    owner: 'smalljon-umber',
+    person: 'osha',
+    unit: 'episode',
+    from: 53,
+    to: 58,
+    fresh: {
+      en: 'hands to Ramsay with Rickon',
+      it: 'consegna a Ramsay insieme a Rickon',
+    },
+    stale: {
+      en: 'brought to Winterfell with Rickon',
+      it: 'portata a Grande Inverno con Rickon',
+    },
+  },
+  {
+    owner: 'rickon-stark',
+    person: 'osha',
+    unit: 'episode',
+    from: 54,
+    to: 60,
+    fresh: {
+      en: 'Ramsay kills her at Winterfell',
+      it: 'Ramsay la uccide a Grande Inverno',
+    },
+    stale: {
+      en: 'taken with him to Winterfell',
+      it: 'portata con lui a Grande Inverno',
+    },
+  },
+  {
+    owner: 'smalljon-umber',
+    person: 'rickon-stark',
+    unit: 'episode',
+    from: 59,
+    to: 60,
+    fresh: {
+      en: 'whom Ramsay shoots with an arrow',
+      it: 'che Ramsay colpisce con una freccia',
+    },
+    stale: { en: 'brings to Ramsay as a gift', it: 'porta in dono a Ramsay' },
+  },
+  {
+    owner: 'robin-arryn',
+    person: 'yohn-royce',
+    unit: 'episode',
+    from: 54,
+    to: 60,
+    fresh: {
+      en: 'swears his loyalty to Robin and is spared',
+      it: 'giura fedeltà a Robin e viene risparmiato',
+    },
+    stale: {
+      en: 'now teaches him archery',
+      it: 'ora gli insegna il tiro con l’arco',
+    },
+  },
+  {
+    owner: 'brienne-of-tarth',
+    person: 'melisandre',
+    unit: 'episode',
+    from: 54,
+    to: 54,
+    fresh: {
+      en: 'neither forgiven nor forgotten',
+      it: 'non è perdonata né dimenticata',
+    },
+    stale: {
+      en: 'does not forgive or forget',
+      it: 'non perdona e non dimentica',
+    },
+  },
+  {
+    owner: 'robett-glover',
+    person: 'theon-greyjoy',
+    unit: 'chapter',
+    from: 301,
+    to: 344,
+    fresh: { en: 'as Robett tells Davos', it: 'come Robett racconta a Davos' },
+    stale: {
+      en: 'taken at Winterfell and being flayed',
+      it: 'catturato a Grande Inverno e scuoiato dai Bolton',
+    },
+  },
+  {
+    owner: 'roose-bolton',
+    person: 'wyman-manderly',
+    unit: 'chapter',
+    from: 323,
+    to: 344,
+    fresh: { en: 'wounded by Hosteen Frey', it: 'colpito da Hosteen Frey' },
+    stale: { en: 'cut down by Hosteen Frey', it: 'ucciso da Hosteen Frey' },
+  },
+  {
+    owner: 'brienne-of-tarth',
+    person: 'brynden-tully',
+    unit: 'episode',
+    from: 55,
+    to: 60,
+    fresh: {
+      en: 'who took back Riverrun',
+      it: 'che ha ripreso Delta delle Acque',
+    },
+    stale: { en: 'who holds Riverrun', it: 'che tiene Delta delle Acque' },
+  },
+  {
+    owner: 'podrick-payne',
+    person: 'brynden-tully',
+    unit: 'episode',
+    from: 55,
+    to: 60,
+    fresh: {
+      en: 'who took back Riverrun',
+      it: 'che ha ripreso Delta delle Acque',
+    },
+    stale: { en: 'who holds Riverrun', it: 'che tiene Delta delle Acque' },
+  },
+  {
+    owner: 'petyr-baelish',
+    person: 'brynden-tully',
+    unit: 'episode',
+    from: 55,
+    to: 58,
+    fresh: {
+      en: 'Petyr tells her the Blackfish',
+      it: 'Petyr le dice che il Pesce Nero',
+    },
+    stale: {
+      en: 'who has retaken Riverrun',
+      it: 'che ha ripreso Delta delle Acque.',
+    },
+  },
+  {
+    owner: 'yohn-royce',
+    person: 'robin-arryn',
+    unit: 'episode',
+    from: 54,
+    to: 60,
+    fresh: {
+      en: 'whose training Yohn oversees at Runestone',
+      it: 'di cui Yohn segue l’addestramento a Runestone',
+    },
+    stale: { en: 'he trains at Runestone', it: 'che addestra a Runestone' },
+  },
+  {
+    owner: 'robett-glover',
+    person: 'wyman-manderly',
+    unit: 'chapter',
+    from: 301,
+    to: 344,
+    fresh: { en: 'faked Davos’s death', it: 'finto la morte di Davos' },
+    stale: {
+      en: 'while his son is a hostage',
+      it: 'finché suo figlio è un ostaggio',
+    },
+  },
+  {
+    owner: 'stannis-baratheon',
+    person: 'val',
+    unit: 'chapter',
+    from: 275,
+    to: 288,
+    fresh: { en: 'whom he and Jon discuss', it: 'di cui lui e Jon discutono' },
+    stale: {
+      en: 'whom Stannis meant to wed to Jon',
+      it: 'che Stannis voleva dare in sposa a Jon',
+    },
+  },
+]
+
+/** Card types retyped in review round 1, held over the same kind of range. */
+interface Retyped {
+  from: number
+  owner: string
+  person: string
+  to: number
+  type: Record<Locale, string>
+  unit: Unit
+}
+
+const RETYPED: Retyped[] = [
+  {
+    owner: 'theon-greyjoy',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    from: 334,
+    to: 344,
+    type: { en: 'Former master', it: 'Ex padrone' },
+  },
+  {
+    owner: 'big-walder-frey',
+    person: 'theon-greyjoy',
+    unit: 'chapter',
+    from: 304,
+    to: 322,
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
+  },
+  {
+    owner: 'robett-glover',
+    person: 'theon-greyjoy',
+    unit: 'chapter',
+    from: 301,
+    to: 344,
+    type: { en: 'Turncloak', it: 'Voltagabbana' },
+  },
+  {
+    owner: 'barbrey-dustin',
+    person: 'roose-bolton',
+    unit: 'chapter',
+    from: 304,
+    to: 344,
+    type: { en: 'Warden of the North', it: 'Protettore del Nord' },
+  },
+  {
+    owner: 'roose-bolton',
+    person: 'barbrey-dustin',
+    unit: 'chapter',
+    from: 304,
+    to: 317,
+    type: { en: 'Ally', it: 'Alleata' },
+  },
+  {
+    owner: 'jeyne-poole',
+    person: 'roose-bolton',
+    unit: 'chapter',
+    from: 292,
+    to: 333,
+    type: { en: 'Ramsay’s father', it: 'Padre di Ramsay' },
+  },
+  {
+    owner: 'robin-arryn',
+    person: 'yohn-royce',
+    unit: 'episode',
+    from: 54,
+    to: 60,
+    type: { en: 'Lord of Runestone', it: 'Lord di Runestone' },
+  },
+  {
+    owner: 'roose-bolton',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    from: 51,
+    to: 51,
+    type: { en: 'Defeated claimant', it: 'Pretendente sconfitto' },
+  },
+  {
+    owner: 'smalljon-umber',
+    person: 'osha',
+    unit: 'episode',
+    from: 53,
+    to: 58,
+    type: { en: 'Wildling', it: 'Bruta' },
+  },
+  {
+    owner: 'brienne-of-tarth',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    from: 54,
+    to: 54,
+    type: { en: 'Stannis’s former Hand', it: 'Ex Primo Cavaliere di Stannis' },
+  },
+  {
+    owner: 'ramsay-snow',
+    person: 'osha',
+    unit: 'episode',
+    from: 54,
+    to: 58,
+    type: { en: 'Wildling', it: 'Bruta' },
+  },
+  {
+    owner: 'ramsay-snow',
+    person: 'rickon-stark',
+    unit: 'episode',
+    from: 59,
+    to: 60,
+    type: { en: 'Youngest Stark', it: 'Il più giovane degli Stark' },
+  },
+  {
+    owner: 'smalljon-umber',
+    person: 'rickon-stark',
+    unit: 'episode',
+    from: 59,
+    to: 60,
+    type: { en: 'Youngest Stark', it: 'Il più giovane degli Stark' },
+  },
+]
+
 /** The group's books-only owners with stage-6 entries. */
 const BOOKS_ONLY = [
   'arnolf-karstark',
@@ -893,6 +1399,46 @@ const BOOKS_ONLY = [
 
 /** The group's show-only owners with stage-6 entries. */
 const SHOW_ONLY = ['harald-karstark', 'lyanna-mormont', 'wolkan']
+
+const { archive } = loadedSeries('game-of-thrones')
+
+/** The last count of stage 6 in each unit. */
+const EDGE: Record<Unit, number> = { episode: 60, chapter: 344 }
+
+/** An owner's card on a person at a count, if any. */
+function cardAt(
+  [owner, person]: [string, string],
+  [unit, count]: [Unit, number],
+  locale: Locale,
+): RelationshipView | undefined {
+  return relationshipsPage(
+    owner,
+    readerFor(archive, bookmarkAt(unit, count), locale),
+  ).find((relation) => relation.person.id === person)
+}
+
+/**
+ * The last count a pinned step holds in its unit: one before the owner's
+ * next snapshot told in that unit, or the stage's edge.
+ */
+function lastOf({ owner, unit, at }: RelationshipPin): number {
+  const entity = archive.getCharacter(owner)
+  if (entity === undefined) {
+    throw new Error(`${owner} is not a character`)
+  }
+  const later = archive
+    .datedOf(entity, 'relationships')
+    .filter((entry) => toldIn(entry, unit))
+    .map((entry) => (unit === 'episode' ? entry.episode : entry.chapter))
+    .filter((count): count is number => count !== undefined && count > at)
+
+  return Math.min(EDGE[unit] + 1, ...later) - 1
+}
+
+/** The counts from `from` to `to`, both included. */
+function countsOf(from: number, to: number): number[] {
+  return Array.from({ length: to - from + 1 }, (_, index) => from + index)
+}
 
 describe('Game of Thrones sixth-stage North pin table', () => {
   it.each([...new Set(PINS.map(({ owner }) => owner))])(
@@ -911,6 +1457,46 @@ describe.each(LOCALES)(
   'Game of Thrones sixth-stage North relationships in %s',
   (locale) => {
     checkPins(PINS, locale)
+
+    it.each(PINS)(
+      'holds $owner’s step on $person from $unit $at to the next snapshot',
+      (pin) => {
+        const counts = countsOf(pin.at, lastOf(pin))
+        for (const count of counts) {
+          expect(
+            cardAt([pin.owner, pin.person], [pin.unit, count], locale)?.summary,
+            `${pin.unit} ${String(count)}`,
+          ).toContain(pin.words[locale])
+        }
+      },
+    )
+
+    it.each(REFRESHED)(
+      'keeps $owner’s card on $person true from $unit $from to $to',
+      ({ owner, person, unit, from, to, fresh, stale }) => {
+        for (const count of countsOf(from, to)) {
+          const summary =
+            cardAt([owner, person], [unit, count], locale)?.summary ?? ''
+
+          expect(summary, `${unit} ${String(count)}`).toContain(fresh[locale])
+          expect(summary, `${unit} ${String(count)}`).not.toContain(
+            stale[locale],
+          )
+        }
+      },
+    )
+
+    it.each(RETYPED)(
+      'types $owner’s card on $person from $unit $from to $to',
+      ({ owner, person, unit, from, to, type }) => {
+        for (const count of countsOf(from, to)) {
+          expect(
+            cardAt([owner, person], [unit, count], locale)?.type,
+            `${unit} ${String(count)}`,
+          ).toBe(type[locale])
+        }
+      },
+    )
 
     it.each(BOOKS_ONLY)('gives %s no page for a show reader', (owner) => {
       for (const count of [51, 60, 73]) {
@@ -977,6 +1563,24 @@ describe.each(LOCALES)(
       expect(
         people('stannis-baratheon', ['episode', 60], locale),
       ).not.toContain('arnolf-karstark')
+    })
+
+    it('drops the cards whose people are gone by the next snapshot', () => {
+      expect(people('petyr-baelish', ['episode', 60], locale)).not.toContain(
+        'ramsay-snow',
+      )
+      expect(people('big-walder-frey', ['chapter', 323], locale)).not.toContain(
+        'theon-greyjoy',
+      )
+      expect(people('arnolf-karstark', ['chapter', 304], locale)).not.toContain(
+        'ramsay-snow',
+      )
+      expect(
+        people('stannis-baratheon', ['chapter', 289], locale),
+      ).not.toContain('val')
+      expect(
+        people('stannis-baratheon', ['chapter', 282], locale),
+      ).not.toContain('mance-rayder')
     })
 
     it('drops Lancel from Petyr’s show page once he leaves for the Vale', () => {

@@ -9513,7 +9513,7 @@ const kingsLanding6 = {
  * Stage 6, Winterfell and the North (#1965): the stage-6 snapshots of
  * the season-2 characters in the North group. The show: Ramsay, Wyman
  * and Brienne to "The Door" (55). The books: Ramsay, Wyman, Davos,
- * Asha, Stannis's North chapters, Big Walder and Little Walder.
+ * Asha, Stannis's Wall and North chapters, Big Walder and Little Walder.
  * Entries are ordered as `season-6.relationships.ts` explains. Facts
  * from the Game of Thrones Wiki's season-6 episode and character pages
  * and A Wiki of Ice and Fire's Dance chapters.
@@ -9626,7 +9626,7 @@ const north6 = {
   },
   raOsha54: {
     character: 'osha',
-    type: { en: 'Prisoner', it: 'Prigioniera' },
+    type: { en: 'Wildling', it: 'Bruta' },
     summary: {
       en: 'The wildling, who disowns the Starks and climbs onto his lap, reaching for his knife. Reek has told him how she tricked Theon, and Ramsay cuts her throat.',
       it: 'La bruta, che rinnega gli Stark e gli sale in grembo, cercando di prendergli il coltello. Reek gli ha raccontato come lei abbia ingannato Theon, e Ramsay le taglia la gola.',
@@ -9636,16 +9636,16 @@ const north6 = {
     character: 'jon-snow',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'Sansa’s half-brother at Castle Black. Ramsay writes to him that he holds Rickon, and demands Sansa back.',
-      it: 'Il fratellastro di Sansa a Castello Nero. Ramsay gli scrive di avere Rickon e pretende che Sansa gli sia restituita.',
+      en: 'Sansa’s half-brother. Ramsay writes to him that he holds Rickon, and demands Sansa back.',
+      it: 'Il fratellastro di Sansa. Ramsay gli scrive di avere Rickon e pretende che Sansa gli sia restituita.',
     },
   },
   raSansa54: {
     character: 'sansa-stark',
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
-      en: 'His wife, at Castle Black with Jon. Ramsay’s letter demands her return.',
-      it: 'Sua moglie, a Castello Nero con Jon. La lettera di Ramsay ne pretende il ritorno.',
+      en: 'His wife, who has fled to Jon. Ramsay’s letter demands her return.',
+      it: 'Sua moglie, fuggita da Jon. La lettera di Ramsay ne pretende il ritorno.',
     },
   },
   raJon59: {
@@ -9658,10 +9658,10 @@ const north6 = {
   },
   raRickon59: {
     character: 'rickon-stark',
-    type: { en: 'Prisoner', it: 'Prigioniero' },
+    type: { en: 'Youngest Stark', it: 'Il più giovane degli Stark' },
     summary: {
-      en: 'The boy he sends running to Jon across the field, and shoots with an arrow before Jon can reach him.',
-      it: 'Il ragazzo che manda di corsa verso Jon attraverso il campo, e colpisce con una freccia prima che Jon lo raggiunga.',
+      en: 'The boy Ramsay sends running to Jon across the field, and shoots with an arrow before Jon can reach him.',
+      it: 'Il ragazzo che Ramsay manda di corsa verso Jon attraverso il campo e colpisce con una freccia prima che Jon lo raggiunga.',
     },
   },
   raSansa59: {
@@ -9750,13 +9750,13 @@ const north6 = {
     character: 'melisandre',
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
-      en: 'The red priestess, at Castle Black. Brienne warns her that she does not forgive or forget.',
-      it: 'La sacerdotessa rossa, a Castello Nero. Brienne la avverte che lei non perdona e non dimentica.',
+      en: 'The red priestess, at Castle Black. Brienne warns her that Renly’s death is neither forgiven nor forgotten.',
+      it: 'La sacerdotessa rossa, a Castello Nero. Brienne la avverte che la morte di Renly non è perdonata né dimenticata.',
     },
   },
   brDavos54: {
     character: 'davos-seaworth',
-    type: { en: 'Stannis’s Hand', it: 'Primo Cavaliere di Stannis' },
+    type: { en: 'Stannis’s former Hand', it: 'Ex Primo Cavaliere di Stannis' },
     summary: {
       en: 'Stannis’s former Hand, at Castle Black. Brienne tells Davos that she executed Stannis.',
       it: 'L’ex Primo Cavaliere di Stannis, a Castello Nero. Brienne dice a Davos di aver giustiziato Stannis.',
@@ -9798,8 +9798,8 @@ const north6 = {
     character: 'brynden-tully',
     type: { en: 'Blackfish', it: 'Pesce Nero' },
     summary: {
-      en: 'Sansa’s great-uncle, who holds Riverrun. Brienne rides to ask for his help.',
-      it: 'Il prozio di Sansa, che tiene Delta delle Acque. Brienne parte per chiedergli aiuto.',
+      en: 'Sansa’s great-uncle, who took back Riverrun. Sansa sends Brienne to ask for his help.',
+      it: 'Il prozio di Sansa, che ha ripreso Delta delle Acque. Sansa manda Brienne a chiedergli aiuto.',
     },
   },
   // Ramsay, the books.
@@ -9952,13 +9952,13 @@ const north6 = {
     character: 'ramsay-snow',
     type: { en: 'Lord he serves', it: 'Signore che serve' },
     summary: {
-      en: 'Lord Ramsay, whom the two Frey boys serve at the Dreadfort.',
-      it: 'Lord Ramsay, che i due ragazzi Frey servono a Forte Terrore.',
+      en: 'Lord Ramsay, whom he and his cousin serve as squires.',
+      it: 'Lord Ramsay, che lui e suo cugino servono come scudieri.',
     },
   },
   bwTheon304: {
     character: 'theon-greyjoy',
-    type: { en: 'Prisoner', it: 'Prigioniero' },
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
     summary: {
       en: 'Reek, whom he follows to the stables. Big Walder tells him the severed head was an old man’s, one who called Ramsay Lord Snow.',
       it: 'Reek, che segue alle stalle. Big Walder gli dice che la testa mozzata era di un vecchio, uno che chiamava Ramsay lord Snow.',
@@ -9993,8 +9993,8 @@ const north6 = {
     character: 'ramsay-snow',
     type: { en: 'Lord he serves', it: 'Signore che serve' },
     summary: {
-      en: 'Lord Ramsay, in whose service the two Frey boys are at the Dreadfort.',
-      it: 'Lord Ramsay, al cui servizio sono i due ragazzi Frey a Forte Terrore.',
+      en: 'Lord Ramsay, whom he and Big Walder serve as squires.',
+      it: 'Lord Ramsay, che lui e Big Walder servono come scudieri.',
     },
   },
   // Wyman, the books.
@@ -10083,8 +10083,8 @@ const north6 = {
     character: 'stannis-baratheon',
     type: { en: 'King', it: 'Re' },
     summary: {
-      en: 'His king, whose cause Salladhor Saan has given up. Davos means to reach White Harbor for Stannis.',
-      it: 'Il suo re, la cui causa Salladhor Saan ha abbandonato. Davos intende raggiungere Porto Bianco per conto di Stannis.',
+      en: 'His king, for whom he seeks Lord Manderly’s support. Salladhor Saan has given up Stannis’s cause.',
+      it: 'Il suo re, per il quale cerca l’appoggio di lord Manderly. Salladhor Saan ha abbandonato la causa di Stannis.',
     },
   },
   dvSalladhor281: {
@@ -10172,8 +10172,8 @@ const north6 = {
     character: 'theon-greyjoy',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'Her brother, Ramsay’s prisoner.',
-      it: 'Suo fratello, prigioniero di Ramsay.',
+      en: 'Her brother. A strip of his skin comes with Ramsay’s letter.',
+      it: 'Suo fratello. Un lembo della sua pelle arriva con la lettera di Ramsay.',
     },
   },
   agStannis298: {
@@ -10233,6 +10233,94 @@ const north6 = {
     },
   },
   // Stannis, the books.
+  stJon275: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who refuses him the Watch’s castles and offers to man the empty forts with his own officers. Stannis threatens him before letting him go.',
+      it: 'Il Lord Comandante, che gli rifiuta i castelli dei Guardiani e si offre di presidiare i forti abbandonati con i propri ufficiali. Stannis lo minaccia prima di lasciarlo andare.',
+    },
+  },
+  stMance275: {
+    character: 'mance-rayder',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, his prisoner, whom Stannis means to burn as a deserter.',
+      it: 'Il Re oltre la Barriera, suo prigioniero, che Stannis intende bruciare come disertore.',
+    },
+  },
+  stVal275: {
+    character: 'val',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'Dalla’s sister, a captive at Castle Black, whom he and Jon discuss along with Mance and his son.',
+      it: 'La sorella di Dalla, prigioniera a Castello Nero, di cui lui e Jon discutono insieme a Mance e a suo figlio.',
+    },
+  },
+  stWyman275: {
+    character: 'wyman-manderly',
+    type: { en: 'Northern lord', it: 'Lord del Nord' },
+    summary: {
+      en: 'The lord of White Harbor, whom Stannis dismisses as fat and useless when Jon tells him to seek gold there.',
+      it: 'Il lord di Porto Bianco, che Stannis liquida come grasso e inutile quando Jon gli suggerisce di cercare oro lì.',
+    },
+  },
+  stMelisandre275: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, at his side at Castle Black.',
+      it: 'La sacerdotessa rossa, al suo fianco a Castello Nero.',
+    },
+  },
+  stJanos279: {
+    character: 'janos-slynt',
+    type: { en: 'Executed brother', it: 'Confratello giustiziato' },
+    summary: {
+      en: 'The brother Jon beheads for refusing his command. Stannis watches from the King’s Tower and nods his approval.',
+      it: 'Il confratello che Jon decapita per aver rifiutato il suo comando. Stannis guarda dalla Torre del Re e annuisce in segno di approvazione.',
+    },
+  },
+  stJon279: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who beheads Janos Slynt with his own sword for defying him, as Stannis looks on.',
+      it: 'Il Lord Comandante, che decapita Janos Slynt con la propria spada per averlo sfidato, sotto gli occhi di Stannis.',
+    },
+  },
+  stMelisandre282: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who proclaims him Azor Ahai reborn before the wildlings as he draws Lightbringer. Most of them kneel to him.',
+      it: 'La sacerdotessa rossa, che davanti ai bruti lo proclama Azor Ahai rinato mentre lui sguaina Portatrice di Luce. Quasi tutti si inginocchiano davanti a lui.',
+    },
+  },
+  stJon289: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who warns him off the Dreadfort and counsels him to win the mountain clans and take Deepwood Motte from the ironborn. Jon refuses Winterfell again.',
+      it: 'Il Lord Comandante, che lo dissuade dall’attaccare Forte Terrore e gli consiglia di conquistare i clan delle montagne e strappare Deepwood Motte agli uomini di ferro. Jon rifiuta di nuovo Grande Inverno.',
+    },
+  },
+  stArnolf289: {
+    character: 'arnolf-karstark',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The castellan of Karhold, who urges him to strike at the Dreadfort, which Arnolf says is lightly held. Stannis means to give him Winterfell.',
+      it: 'Il castellano di Karhold, che lo spinge ad attaccare Forte Terrore, secondo Arnolf poco difeso. Stannis intende dargli Grande Inverno.',
+    },
+  },
+  stMelisandre289: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who tells Jon she will stay at the Wall when Stannis marches.',
+      it: 'La sacerdotessa rossa, che dice a Jon che resterà alla Barriera quando Stannis partirà.',
+    },
+  },
   stAsha314: {
     character: 'asha-greyjoy',
     type: { en: 'Captive', it: 'Prigioniera' },
@@ -10245,8 +10333,8 @@ const north6 = {
     character: 'roose-bolton',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'Lord Bolton, at Winterfell, against whom Stannis marches through the snow.',
-      it: 'Lord Bolton, a Grande Inverno, contro cui Stannis marcia nella neve.',
+      en: 'Lord Bolton, who holds Winterfell, the castle Stannis marches to take.',
+      it: 'Lord Bolton, che tiene Grande Inverno, il castello che Stannis vuole prendere.',
     },
   },
   stArnolf334: {
@@ -12801,12 +12889,7 @@ export const season2Relationships = {
       episode: 51,
       chapter: 323,
       source: 'chapter',
-      value: [
-        north6.bwLittleWalder323,
-        north6.bwWyman323,
-        north6.bwTheon304,
-        north6.bwRamsay284,
-      ],
+      value: [north6.bwLittleWalder323, north6.bwWyman323, north6.bwRamsay284],
     },
   ],
   'little-walder-frey': [
@@ -13623,14 +13706,66 @@ export const season2Relationships = {
         wall5.staDavos49,
       ],
     },
-    // Stage 6 (#1965), the books: The King's Prize (314) and The Sacrifice
-    // (334). His Dance chapters at the Wall are the Wall group's (#1964). See
+    // Stage 6 (#1965), the books: Jon I (275), Jon II (279), Jon III (282) and
+    // Jon IV (289) at the Wall, The King's Prize (314) and The Sacrifice
+    // (334), each ordered by the season-6 episode that lists its chapter. See
     // the `north6` block.
+    {
+      episode: 51,
+      chapter: 275,
+      source: 'chapter',
+      value: [
+        north6.stJon275,
+        north6.stMance275,
+        north6.stVal275,
+        north6.stWyman275,
+        north6.stMelisandre275,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 279,
+      source: 'chapter',
+      value: [
+        north6.stJanos279,
+        north6.stJon279,
+        north6.stMance275,
+        north6.stVal275,
+        north6.stMelisandre275,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        north6.stMelisandre282,
+        north6.stJon279,
+        north6.stJanos279,
+        north6.stVal275,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 289,
+      source: 'chapter',
+      value: [
+        north6.stJon289,
+        north6.stArnolf289,
+        north6.stMelisandre289,
+        north6.stJanos279,
+      ],
+    },
     {
       episode: 57,
       chapter: 314,
       source: 'chapter',
-      value: [north6.stAsha314, north6.stRoose314],
+      value: [
+        north6.stAsha314,
+        north6.stRoose314,
+        north6.stJon289,
+        north6.stMelisandre289,
+      ],
     },
     {
       episode: 54,

@@ -237,12 +237,13 @@ stage.
 
 ## Relationships (#1965)
 
-27 owners get stage-6 snapshots: 45 show entries and 49 book entries, 288 new
+27 owners get stage-6 snapshots: 46 show entries and 53 book entries, 308 new
 cards. Wolkan's, Harald's, Lyanna's, Wylla's, Barbrey's and Arnolf's are in
 `season-6.relationships.ts`; a returning owner's stay in the module that filed
 it, in a `north6` block. The North row of `STAGE_6_GROUPS` lists them;
-`thronesSeason6NorthRelationships.test.ts` checks 94 steps, in both locales, at
-each pin and one before, and keeps each out of the other medium. Its helpers are
+`thronesSeason6NorthRelationships.test.ts` checks 99 steps, in both locales, at
+each pin and one before, at every count from the pin to the owner's next
+snapshot in that medium, and keeps each out of the other medium. Its helpers are
 in `src/test/thronesRelationships.ts`.
 
 Ordering: a show entry carries the Dance chapter its episode adapts (318 or 323
@@ -250,16 +251,18 @@ for 51, 318 for 52, 284 for 53, 341 for Ramsay's letter in 54, 307 for the
 northern houses in 55 and 57, 291 for Glover's refusal, 301 for the lords at
 60), 344 otherwise; a show-only record's entries all sit at 344, its chapter
 gate. A book entry carries the first season-6 episode whose "In the books" list
-names its chapter (51 for A Ghost in Winterfell and Theon I, 52 for The Wayward
-Bride, 53 for Reek I, 54 for The Sacrifice, 57 for Davos III and The King's
-Prize, 60 for Davos IV and The Prince of Winterfell), or the stage's pace (52
-for Davos I, 53 for Davos II and Reek II, 55 for Reek III, 56 for The
-Turncloak), floored at the owner's episode gate (Barbrey's 318 sits at 55,
-Wyman's and Wylla's at 60).
+names its chapter (51 for Jon I, Jon II, A Ghost in Winterfell and Theon I, 52
+for Jon III and The Wayward Bride, 53 for Reek I and Jon IV, 54 for The
+Sacrifice, 57 for Davos III and The King's Prize, 60 for Davos IV and The Prince
+of Winterfell), or the stage's pace (52 for Davos I, 53 for Davos II and Reek
+II, 55 for Reek III, 56 for The Turncloak), floored at the owner's episode gate
+(Barbrey's 318 sits at 55, Wyman's and Wylla's at 60).
 
 Left to other groups: Theon's show side from 54 and Asha's show side (#1968,
-#1970), Brienne's and Podrick's show side from 57 (#1970), Jon's (#1964),
-Davos's show side and Stannis's Wall chapters (#1964).
+#1970), Brienne's and Podrick's show side from 57 (#1970), Jon's (#1964), and
+Davos's show side (#1964). Stannis's Wall chapters (Jon I to Jon IV, 275 to 289)
+are here, so that his stage-4 page (Janos alive, Val's match, Melisandre asking
+for Edric) stops at 275.
 
 Owner checks:
 

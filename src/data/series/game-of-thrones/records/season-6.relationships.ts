@@ -300,8 +300,8 @@ const north = {
     character: 'jon-snow',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The bastard he rides out to meet in battle. Harald leads the Bolton horse against Jon, who stands alone on the field.',
-      it: 'Il bastardo che va ad affrontare in battaglia. Harald guida la cavalleria dei Bolton contro Jon, rimasto solo in mezzo al campo.',
+      en: 'The bastard Harald rides out to meet in battle. Harald leads the Bolton horse against Jon, who stands alone on the field.',
+      it: 'Il bastardo che Harald va ad affrontare in battaglia. Harald guida la cavalleria dei Bolton contro Jon, rimasto solo in mezzo al campo.',
     },
   },
   haSmalljon59: {
@@ -365,8 +365,8 @@ const north = {
     character: 'wyman-manderly',
     type: { en: 'Northern lord', it: 'Lord del Nord' },
     summary: {
-      en: 'Lord Manderly, whom she shames for ignoring the Starks’ call, though his son was murdered at the Red Wedding.',
-      it: 'Lord Manderly, che svergogna per aver ignorato la chiamata degli Stark, anche se suo figlio è stato assassinato alle Nozze Rosse.',
+      en: 'Lord Manderly, whom Lyanna shames for ignoring the Starks’ call, though his son was murdered at the Red Wedding.',
+      it: 'Lord Manderly, che Lyanna svergogna per aver ignorato la chiamata degli Stark, anche se suo figlio è stato assassinato alle Nozze Rosse.',
     },
   },
   lyRobett60: {
@@ -380,10 +380,10 @@ const north = {
   // Barbrey, the books.
   bdRoose304: {
     character: 'roose-bolton',
-    type: { en: 'Guest', it: 'Ospite' },
+    type: { en: 'Warden of the North', it: 'Protettore del Nord' },
     summary: {
-      en: 'Lord Bolton, whose host she lodges at Barrowton. He brings Theon to her as Theon Greyjoy.',
-      it: 'Lord Bolton, il cui esercito ospita a Città delle Tombe. Le porta Theon presentandolo come Theon Greyjoy.',
+      en: 'Lord Bolton, who brings Theon before her at Barrowton as Theon Greyjoy.',
+      it: 'Lord Bolton, che a Città delle Tombe le presenta Theon come Theon Greyjoy.',
     },
   },
   bdRamsay304: {
@@ -438,8 +438,8 @@ const north = {
     character: 'eddard-stark',
     type: { en: 'Old grudge', it: 'Vecchio rancore' },
     summary: {
-      en: 'Lord Eddard, whom she blames for her husband’s death in the rebellion. He buried Lord Dustin in Dorne; she means to feed Eddard’s bones to her dogs.',
-      it: 'Lord Eddard, che incolpa della morte di suo marito durante la ribellione. Lui ha sepolto lord Dustin a Dorne; lei intende dare le ossa di Eddard ai suoi cani.',
+      en: 'Lord Eddard, whom Barbrey blames for her husband’s death in the rebellion. Eddard buried Lord Dustin in Dorne; she means to feed Eddard’s bones to her dogs.',
+      it: 'Lord Eddard, che Barbrey incolpa della morte di suo marito durante la ribellione. Eddard ha sepolto lord Dustin a Dorne; lei intende dare le ossa di Eddard ai suoi cani.',
     },
   },
   bdJeyne313: {
@@ -471,8 +471,8 @@ const north = {
     character: 'ramsay-snow',
     type: { en: 'Host', it: 'Ospite' },
     summary: {
-      en: 'Lord Ramsay, at whose table he sits as a guest at the Dreadfort.',
-      it: 'Lord Ramsay, alla cui tavola siede come ospite a Forte Terrore.',
+      en: 'Lord Ramsay, who mocks Reek before his guests at the Dreadfort, Arnolf among them.',
+      it: 'Lord Ramsay, che a Forte Terrore deride Reek davanti ai suoi ospiti, tra cui Arnolf.',
     },
   },
   akTheon284: {
@@ -505,6 +505,14 @@ const north = {
     summary: {
       en: 'The snowbound king, whose camp he joins with his men. Rumour has it Arnolf may hold Winterfell for Stannis.',
       it: 'Il re bloccato dalla neve, al cui campo si unisce con i suoi uomini. Si dice che Arnolf potrebbe tenere Grande Inverno per Stannis.',
+    },
+  },
+  akTheon334: {
+    character: 'theon-greyjoy',
+    type: { en: 'Stark’s ward', it: 'Pupillo di Stark' },
+    summary: {
+      en: 'Theon Greyjoy, brought to Stannis’s camp from Winterfell with a girl.',
+      it: 'Theon Greyjoy, portato al campo di Stannis da Grande Inverno insieme a una ragazza.',
     },
   },
   // Wylla, the books.
@@ -775,23 +783,13 @@ export const season6Relationships = {
       episode: 55,
       chapter: 304,
       source: 'chapter',
-      value: [
-        north.akStannis304,
-        north.akRoose304,
-        north.akRamsay284,
-        north.akTheon284,
-      ],
+      value: [north.akStannis304, north.akRoose304, north.akTheon284],
     },
     {
       episode: 54,
       chapter: 334,
       source: 'chapter',
-      value: [
-        north.akStannis334,
-        north.akRoose304,
-        north.akRamsay284,
-        north.akTheon284,
-      ],
+      value: [north.akStannis334, north.akRoose304, north.akTheon334],
     },
   ],
   'wylla-manderly': [

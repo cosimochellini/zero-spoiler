@@ -18080,7 +18080,7 @@ describe.each(LOCALES)(
 
     // Walda's book cards open in Reek III (304), with the North's stage 6
     // (#1965).
-    it('keeps walda-frey off book pages through the stage', () => {
+    it('opens no book page for walda-frey before Reek III (304)', () => {
       expect(projected('walda-frey', ch(303), locale)).toStrictEqual([])
     })
 

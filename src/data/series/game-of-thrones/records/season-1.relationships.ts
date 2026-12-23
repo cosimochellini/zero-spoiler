@@ -32888,6 +32888,14 @@ const north6 = {
       it: 'La spada giurata di Sansa, che si prenderà cura di lei meglio di lui, dice Theon.',
     },
   },
+  thRamsay52: {
+    character: 'ramsay-snow',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'His master, whose hunters Brienne and Podrick have cut down. Theon leaves Sansa with them and rides for home.',
+      it: 'Il suo padrone, i cui cacciatori Brienne e Podrick hanno abbattuto. Theon lascia Sansa con loro e parte per tornare a casa.',
+    },
+  },
   // Roose, the show.
   roRamsay51: {
     character: 'ramsay-snow',
@@ -32915,9 +32923,9 @@ const north6 = {
   },
   roStannis51: {
     character: 'stannis-baratheon',
-    type: { en: 'Enemy', it: 'Nemico' },
+    type: { en: 'Defeated claimant', it: 'Pretendente sconfitto' },
     summary: {
-      en: 'The claimant whose army Ramsay rode out to destroy. Roose fears what a Lannister army could do if it marched north.',
+      en: 'The claimant whose army Ramsay rode out and destroyed. Roose fears what a Lannister army could do if it marched north.',
       it: 'Il pretendente al trono di cui Ramsay è uscito a distruggere l’esercito. Roose teme che cosa potrebbe fare un esercito Lannister se marciasse a nord.',
     },
   },
@@ -32972,10 +32980,10 @@ const north6 = {
   },
   sjOsha53: {
     character: 'osha',
-    type: { en: 'Prisoner', it: 'Prigioniera' },
+    type: { en: 'Wildling', it: 'Bruta' },
     summary: {
-      en: 'The wildling brought to Winterfell with Rickon.',
-      it: 'La bruta portata a Grande Inverno con Rickon.',
+      en: 'The wildling he hands to Ramsay with Rickon.',
+      it: 'La bruta che consegna a Ramsay insieme a Rickon.',
     },
   },
   sjHarald53: {
@@ -33008,6 +33016,14 @@ const north6 = {
     summary: {
       en: 'Lord Bolton, beside whom he rides to the parley. The Smalljon throws down Shaggydog’s head to prove they hold Rickon.',
       it: 'Lord Bolton, al cui fianco va alla trattativa. Smalljon getta a terra la testa di Cagnaccio per provare che hanno Rickon.',
+    },
+  },
+  sjRickon59: {
+    character: 'rickon-stark',
+    type: { en: 'Youngest Stark', it: 'Il più giovane degli Stark' },
+    summary: {
+      en: 'The boy he gave to Ramsay, whom Ramsay shoots with an arrow before the battle.',
+      it: 'Il ragazzo che ha consegnato a Ramsay, e che Ramsay colpisce con una freccia prima della battaglia.',
     },
   },
   // Rickon, the show.
@@ -33043,6 +33059,14 @@ const north6 = {
       it: 'Il suo meta-lupo, ucciso. La sua testa viene mostrata a Ramsay.',
     },
   },
+  riOsha59: {
+    character: 'osha',
+    type: { en: 'Guardian', it: 'Protettrice' },
+    summary: {
+      en: 'The wildling who kept him. Ramsay kills her at Winterfell.',
+      it: 'La bruta che si è presa cura di lui. Ramsay la uccide a Grande Inverno.',
+    },
+  },
   riRamsay59: {
     character: 'ramsay-snow',
     type: { en: 'Captor', it: 'Carceriere' },
@@ -33057,14 +33081,6 @@ const north6 = {
     summary: {
       en: 'His half-brother, who rides out to reach him and comes too late.',
       it: 'Il suo fratellastro, che gli corre incontro a cavallo e arriva troppo tardi.',
-    },
-  },
-  riOsha59: {
-    character: 'osha',
-    type: { en: 'Guardian', it: 'Protettrice' },
-    summary: {
-      en: 'The wildling who kept him, killed by Ramsay.',
-      it: 'La bruta che si è presa cura di lui, uccisa da Ramsay.',
     },
   },
   // Osha, the show.
@@ -33170,8 +33186,8 @@ const north6 = {
     character: 'robin-arryn',
     type: { en: 'Ward', it: 'Pupillo' },
     summary: {
-      en: 'The boy lord he trains at Runestone, as poor an archer as a swordsman. Yohn swears his loyalty to Robin.',
-      it: 'Il giovane lord che addestra a Runestone, scarso con l’arco quanto con la spada. Yohn giura fedeltà a Robin.',
+      en: 'The boy lord, as poor an archer as a swordsman, whose training Yohn oversees at Runestone. Yohn swears his loyalty to Robin.',
+      it: 'Il giovane lord, scarso con l’arco quanto con la spada, di cui Yohn segue l’addestramento a Runestone. Yohn giura fedeltà a Robin.',
     },
   },
   yrSansa54: {
@@ -33243,8 +33259,8 @@ const north6 = {
     character: 'brynden-tully',
     type: { en: 'Blackfish', it: 'Pesce Nero' },
     summary: {
-      en: 'Sansa’s great-uncle, who has retaken Riverrun. Petyr tells her to seek him out.',
-      it: 'Il prozio di Sansa, che ha ripreso Delta delle Acque. Petyr le dice di cercarlo.',
+      en: 'Sansa’s great-uncle. Petyr tells her the Blackfish has taken back Riverrun, and to seek him out.',
+      it: 'Il prozio di Sansa. Petyr le dice che il Pesce Nero ha ripreso Delta delle Acque e di cercarlo.',
     },
   },
   pbJon55: {
@@ -33314,10 +33330,10 @@ const north6 = {
   },
   rbYohn54: {
     character: 'yohn-royce',
-    type: { en: 'Guardian', it: 'Tutore' },
+    type: { en: 'Lord of Runestone', it: 'Lord di Runestone' },
     summary: {
-      en: 'Lord Royce, who now teaches him archery at Runestone, with no more success than the sword. Royce swears his loyalty to him.',
-      it: 'Lord Royce, che ora gli insegna il tiro con l’arco a Runestone, con lo stesso scarso successo della spada. Royce gli giura fedeltà.',
+      en: 'Lord Royce, whom Petyr accuses at Runestone. Royce swears his loyalty to Robin and is spared.',
+      it: 'Lord Royce, che Petyr accusa a Runestone. Royce giura fedeltà a Robin e viene risparmiato.',
     },
   },
   rbSansa54: {
@@ -33373,8 +33389,8 @@ const north6 = {
     character: 'brynden-tully',
     type: { en: 'Blackfish', it: 'Pesce Nero' },
     summary: {
-      en: 'Sansa’s great-uncle, who holds Riverrun.',
-      it: 'Il prozio di Sansa, che tiene Delta delle Acque.',
+      en: 'Sansa’s great-uncle, who took back Riverrun.',
+      it: 'Il prozio di Sansa, che ha ripreso Delta delle Acque.',
     },
   },
   // Theon, the books.
@@ -33602,6 +33618,14 @@ const north6 = {
       it: 'Il re bloccato dalla neve con il suo esercito in un villaggio di contadini, dove Theon viene portato.',
     },
   },
+  thRamsay334: {
+    character: 'ramsay-snow',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'Lord Ramsay, from whom he has fled with Ramsay’s bride.',
+      it: 'Lord Ramsay, da cui è fuggito con la sposa di Ramsay.',
+    },
+  },
   // Roose, the books.
   roRamsay292: {
     character: 'ramsay-snow',
@@ -33645,7 +33669,7 @@ const north6 = {
   },
   roBarbrey304: {
     character: 'barbrey-dustin',
-    type: { en: 'Host', it: 'Ospite' },
+    type: { en: 'Ally', it: 'Alleata' },
     summary: {
       en: 'The lady of Barrowton, who hates Ramsay. She was fond of Roose’s trueborn son Domeric.',
       it: 'La lady di Città delle Tombe, che odia Ramsay. Era affezionata a Domeric, il figlio legittimo di Roose.',
@@ -33711,7 +33735,7 @@ const north6 = {
     character: 'wyman-manderly',
     type: { en: 'Bannerman', it: 'Alfiere' },
     summary: {
-      en: 'Lord Manderly, cut down by Hosteen Frey in the hall.',
+      en: 'Lord Manderly, wounded by Hosteen Frey in the hall.',
       it: 'Lord Manderly, colpito da Hosteen Frey nella sala.',
     },
   },
@@ -33742,10 +33766,10 @@ const north6 = {
   },
   jpRoose292: {
     character: 'roose-bolton',
-    type: { en: 'Escort', it: 'Scorta' },
+    type: { en: 'Ramsay’s father', it: 'Padre di Ramsay' },
     summary: {
-      en: 'Lord Bolton, who brings her to Moat Cailin.',
-      it: 'Lord Bolton, che la porta a Moat Cailin.',
+      en: 'Lord Bolton, Ramsay’s father, who brings her north to Moat Cailin.',
+      it: 'Lord Bolton, padre di Ramsay, che la porta al nord fino a Moat Cailin.',
     },
   },
   jpTheon292: {
@@ -33825,8 +33849,8 @@ const north6 = {
     character: 'wyman-manderly',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Lord Manderly, who plays along with the Freys while his son is a hostage.',
-      it: 'Lord Manderly, che asseconda i Frey finché suo figlio è un ostaggio.',
+      en: 'Lord Manderly, his secret ally, who faked Davos’s death to win the release of his son Wylis.',
+      it: 'Lord Manderly, suo alleato segreto, che ha finto la morte di Davos per ottenere la liberazione di suo figlio Wylis.',
     },
   },
   rgRamsay301: {
@@ -33839,10 +33863,10 @@ const north6 = {
   },
   rgTheon301: {
     character: 'theon-greyjoy',
-    type: { en: 'Captive', it: 'Prigioniero' },
+    type: { en: 'Turncloak', it: 'Voltagabbana' },
     summary: {
-      en: 'The turncloak, taken at Winterfell and being flayed by the Boltons, as Robett tells Davos.',
-      it: 'Il voltagabbana, catturato a Grande Inverno e scuoiato dai Bolton, come Robett racconta a Davos.',
+      en: 'The turncloak, whom the Boltons took at Winterfell and are flaying, as Robett tells Davos.',
+      it: 'Il voltagabbana, che i Bolton hanno catturato a Grande Inverno e stanno scuoiando, come Robett racconta a Davos.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -36509,6 +36533,17 @@ export const season1Relationships = {
       ],
     },
     {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.riOsha59,
+        north6.riRamsay53,
+        north6.riSmalljon53,
+        north6.riShaggydog53,
+      ],
+    },
+    {
       episode: 59,
       chapter: 344,
       source: 'episode',
@@ -38557,7 +38592,7 @@ export const season1Relationships = {
       value: [
         north6.thSansa52,
         north6.thBrienne52,
-        north6.thRamsay51,
+        north6.thRamsay52,
         north6.thPodrick51,
       ],
     },
@@ -38655,7 +38690,7 @@ export const season1Relationships = {
         north6.thAsha334,
         north6.thJeyne334,
         north6.thStannis334,
-        north6.thRamsay323,
+        north6.thRamsay334,
       ],
     },
   ],
@@ -39378,7 +39413,7 @@ export const season1Relationships = {
         north6.sjJon59,
         north6.sjTormund59,
         north6.sjRamsay59,
-        north6.sjRickon53,
+        north6.sjRickon59,
       ],
     },
   ],
@@ -46157,7 +46192,6 @@ export const season1Relationships = {
         north6.pbSansa60,
         north6.pbJon60,
         north6.pbYohn60,
-        north6.pbRamsay59,
         north6.pbRobin54,
       ],
     },
