@@ -3027,7 +3027,7 @@ export const dressrosaRelationships = {
     },
   ],
   'trebol': [
-    { episode: 632, chapter: 708, value: [retained.trebolDoffy] },
+    { episode: 629, chapter: 700, value: [retained.trebolDoffy] },
     {
       episode: 663,
       chapter: 731,
@@ -3401,7 +3401,7 @@ export const dressrosaRelationships = {
     },
   ],
   'diamante': [
-    { episode: 633, chapter: 709, value: [retained.diamDoffy] },
+    { episode: 632, chapter: 702, value: [retained.diamDoffy] },
     {
       episode: 672,
       chapter: 739,

@@ -13,6 +13,158 @@ export const ONE_SHOT = {
   },
 } satisfies Dated<Story>
 
+/** Hogback’s house: Nami, Usopp and Chopper. */
+export const TB_COFFIN = {
+  episode: 344,
+  chapter: 451,
+  value: {
+    title: { it: 'In una bara', en: 'Into a coffin' },
+    body: {
+      it: 'Nella villa del dottore di Thriller Bark, Nami, Usop e Chopper capiscono da dove vengono gli zombie: sono morti a cui qualcuno ha ridato vita. Il dottore, scoperto, manda contro di loro un samurai zombie che ride come [[brook|Brook]]. I tre corrono verso l’uscita e cadono dopo pochi passi: il samurai li aveva già colpiti. Privi di sensi, finiscono ognuno in una bara, e gli zombie li portano fuori dalla villa.',
+      en: 'In the mansion of Thriller Bark’s doctor, Nami, Usopp and Chopper work out where the zombies come from: they are dead people someone has given life again. The doctor, found out, sends a zombie samurai after them who laughs like [[brook|Brook]]. The three run for the way out and fall within a few steps: the samurai had already struck them. Unconscious, each of them ends up in a coffin, and the zombies carry them out of the mansion.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The dropped coffin: Nami, Usopp and Chopper. */
+export const TB_OUT_OF_THE_COFFIN = {
+  episode: 345,
+  chapter: 451,
+  value: {
+    title: { it: 'Due scoiattoli maldestri', en: 'Two clumsy squirrels' },
+    body: {
+      it: 'A portare Nami, Usop e Chopper sono due scoiattoli zombie, che inciampano e fanno cadere il carico. I tre tornano liberi, ma in mezzo a un giardino pieno di animali zombie che li attaccano. Quando uno sta per colpire Nami, si mette in mezzo un pinguino zombie. Combatte per lei con la stessa cavalleria di [[sanji|Sanji]].',
+      en: 'Nami, Usopp and Chopper are being carried by two zombie squirrels, who trip and drop their load. The three are free again, but in the middle of a garden full of zombie animals that attack them. When one is about to strike Nami, a zombie penguin steps in the way. He fights for her with the same chivalry as [[sanji|Sanji]].',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The two who vanish from the group: Sanji and Zoro. */
+const TB_ONE_AT_A_TIME = {
+  episode: 347,
+  chapter: 453,
+  value: {
+    title: { it: 'Spariti uno alla volta', en: 'Gone one at a time' },
+    body: {
+      it: 'Nella villa di Thriller Bark, Sanji sparisce dal gruppo senza che i compagni vedano come. Poi manca anche Zoro. [[franky|Franky]] e [[nico-robin|Robin]] scoprono dove sono finiti solo quando un enorme zombie, mezzo ragno e mezzo scimmia, li blocca su un ponte: li hanno catturati, e con loro [[monkey-d-luffy|Rufy]]. Franky fa crollare il ponte, e lui e Robin riescono a raggiungere l’altro lato.',
+      en: 'In the mansion on Thriller Bark, Sanji disappears from the group without his crewmates seeing how. Then Zoro is missing too. [[franky|Franky]] and [[nico-robin|Robin]] only learn where they have gone when a huge zombie, half spider and half monkey, traps them on a bridge: they have been captured, and [[monkey-d-luffy|Luffy]] with them. Franky brings the bridge down, and he and Robin make it to the other side.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The three woken on the Sunny: Luffy, Zoro and Sanji. */
+const TB_AWAKE = {
+  episode: 353,
+  chapter: 458,
+  value: {
+    title: {
+      it: 'Una spadaccina con tanta carne',
+      en: 'A swordswoman with plenty of meat',
+    },
+    body: {
+      it: '[[franky|Franky]], [[nico-robin|Robin]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] tornano sulla Thousand Sunny e la trovano saccheggiata. Nella sala da pranzo ci sono Rufy, Zoro e Sanji, privi di sensi: gli zombie li hanno riportati a bordo e lasciati in pose ridicole. Non si svegliano. Allora Usop grida che è arrivata una bella spadaccina con tanta carne, e aprono gli occhi tutti e tre.',
+      en: '[[franky|Franky]], [[nico-robin|Robin]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] get back to the Thousand Sunny and find it looted. In the dining room are Luffy, Zoro and Sanji, unconscious: the zombies have brought them back aboard and left them in ridiculous poses. They will not wake up. So Usopp shouts that a beautiful swordswoman has arrived with plenty of meat, and all three open their eyes.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Gassed and carried off from the ship: Nami, Sanji, Chopper, Franky. */
+export const OFF_THE_SUNNY = {
+  episode: 580,
+  chapter: 656,
+  value: {
+    title: { it: 'Gas sulla Sunny', en: 'Gas on the Sunny' },
+    body: {
+      it: 'Sulla Thousand Sunny Sanji ha preparato da mangiare per Nami, ma quando la chiama trova tutti addormentati. Quella che sembra nebbia è gas. Cerca di raggiungere il Lumacofono per avvertire [[monkey-d-luffy|Rufy]], e si addormenta anche lui. A bordo salgono uomini in tuta protettiva, con le lettere PH addosso. Portano via Nami, Sanji, Chopper e Franky, destinati al loro padrone, e lasciano lì [[brook|Brook]].',
+      en: 'On the Thousand Sunny Sanji has cooked for Nami, but when he calls her he finds everyone asleep. What looks like fog is gas. He reaches for the Transponder Snail to warn [[monkey-d-luffy|Luffy]], and falls asleep too. Men in hazmat suits marked PH come aboard. They carry off Nami, Sanji, Chopper and Franky, meant for their master, and leave [[brook|Brook]] where he is.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The head in the corner and the way out: Nami, Sanji, Chopper, Franky. */
+export const OUT_OF_THE_CELL = {
+  episode: 582,
+  chapter: 657,
+  value: {
+    title: { it: 'Una testa nella cella', en: 'A head in the cell' },
+    body: {
+      it: 'Nami, Sanji, Chopper e Franky si risvegliano chiusi in una cella. In un angolo c’è la testa di un uomo tagliata a pezzi, viva e in grado di parlare, e loro la ricompongono come possono. La testa non sopporta i pirati. Franky apre un buco con il suo Radical Beam. Sanji ha capito che l’uomo è un samurai del Paese di Wano, e la testa viene con loro. In fuga, Sanji sfonda una porta a calci, e si ritrovano in una stanza piena di bambini giganteschi.',
+      en: 'Nami, Sanji, Chopper and Franky wake up locked in a cell. In a corner there is a man’s head cut into pieces, alive and able to talk, and they put it back together as best they can. The head cannot stand pirates. Franky blasts a way out with his Radical Beam. Sanji has worked out that the man is a samurai from Wano Country, and the head comes with them. On the run, Sanji kicks a door down, and they find themselves in a room full of gigantic children.',
+    },
+  },
+} satisfies Dated<Story>
+
+/**
+ * The prisoners in the cage learn who Joker is: Caesar Clown, Monet,
+ * Vergo and the six in the cage.
+ */
+export const PH_CAGE = {
+  episode: 599,
+  chapter: 673,
+  value: {
+    title: { it: 'Il vero nome di Joker', en: 'Joker’s real name' },
+    body: {
+      it: 'Caesar Clown riporta al laboratorio i bambini fuggiti attirandoli con un sacco di caramelle, mentre i suoi prigionieri stanno in gabbia, in catene: Rufy, Robin, Franky, Law, Smoker e Tashigi. Fuori dalle sbarre ci sono Monet e Vergo, il viceammiraglio che comanda la base G-5. Smoker grida che i Marine chiusi fuori moriranno; a Vergo non importa, e dice a Smoker e Tashigi che, ora che sanno chi è, moriranno qui. Law spiega: Vergo lavora per un mediatore della malavita chiamato Joker, come un tempo Law stesso, e Joker è il capo che ha mandato Monet a sorvegliare Caesar e l’uomo per cui Caesar lavora: il suo vero nome è [[donquixote-doflamingo|Donquijote Do Flamingo]].',
+      en: 'Caesar Clown lures the runaway children back to the laboratory with a sack of candy, while his prisoners sit in a cage, in chains: Luffy, Robin, Franky, Law, Smoker and Tashigi. Outside the bars stand Monet and Vergo, the vice admiral who commands the G-5 base. Smoker shouts that the Marines shut outside will die; Vergo does not care, and tells Smoker and Tashigi that, now they know who he is, they will die here. Law explains: Vergo works for an underworld broker called Joker, as Law once did himself, and Joker, the boss who sent Monet to watch Caesar and the man Caesar answers to, is really [[donquixote-doflamingo|Donquixote Doflamingo]].',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Violet holds Sanji in the warehouse: Sanji, Viola. */
+export const THE_ASSASSIN = {
+  episode: 640,
+  chapter: 712,
+  value: {
+    title: { it: 'L’assassina', en: 'The assassin' },
+    body: {
+      it: 'In un magazzino Violet tiene Sanji in manette, pestato e sanguinante, e ride della sua debolezza per le donne: è un’assassina della famiglia di [[donquixote-doflamingo|Do Flamingo]] e sapeva fin dall’inizio chi fosse. Con lo sguardo gli entra nella mente e scopre che i Pirati di Cappello di Paglia si sono alleati con [[trafalgar-law|Law]]. Cercando il loro piano trova solo le sue fantasie, e grida disgustata. Sanji le dice che stava pensando a lei: quando gli ha chiesto di uccidere un uomo per lei, le sue lacrime erano vere, e lui non dubita mai delle lacrime di una donna. Violet ne resta colpita.',
+      en: 'In a warehouse Violet has Sanji in handcuffs, beaten and bloody, and laughs at his weakness for women: she is an assassin of [[donquixote-doflamingo|Doflamingo]]’s family and knew who he was all along. With her eyes she looks into his mind and learns that the Straw Hats have allied with [[trafalgar-law|Law]]. Searching for their plan, she finds only his fantasies, and screams in disgust. Sanji tells her he was thinking of her: when she asked him to kill a man for her, her tears were real, and he never doubts a woman’s tears. Violet is shaken.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Ordinary chains and a smokescreen: Luffy, Robin, Franky, Law, Smoker, Tashigi. */
+export const OUT_OF_THE_CAGE = {
+  episode: 603,
+  chapter: 677,
+  value: {
+    title: { it: 'Catene qualunque', en: 'Ordinary chains' },
+    body: {
+      it: 'Dalla gabbia Law chiede a Franky di dare fuoco a una nave lì sotto. Il fumo li nasconde, e Law si toglie le catene: nel laboratorio aveva sostituito alcune di quelle di agalmatolite con catene normali, nel caso lo avessero catturato. Libera i pirati, poi rimette Smoker e Tashigi nei loro corpi. A Smoker dice che lo scioglierà a una condizione: che dimentichi quello che ha saputo di lui e di Joker. Escono tutti dalla gabbia.',
+      en: 'From the cage Law asks Franky to set fire to a ship below them. The smoke hides them, and Law takes his chains off: in the laboratory he had swapped some of the seastone ones for ordinary ones, in case he was caught. He cuts the pirates free, then puts Smoker and Tashigi back in their own bodies. He tells Smoker he will release him on one condition: that he forget what he has learned about him and Joker. They all get out of the cage.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Shanks sinks the Kid Pirates off Elbaph: Shanks, Kid, Killer. */
+export const THE_KID_PIRATES_SINK = {
+  episode: 1112,
+  chapter: 1079,
+  value: {
+    title: { it: 'Un colpo solo', en: 'A single blow' },
+    body: {
+      it: 'A Erbaf i Pirati di Kidd si trovano davanti le ciurme alleate dei Pirati del Rosso. Shanks le manda indietro, e Kidd raccoglie il metallo per un Damned Punk capace di spazzare via l’intera flotta. Shanks arriva prima e lo abbatte con un solo colpo, e Killer, accanto al suo capitano, cade con lui. Il resto della ciurma supplica Shanks di risparmiare Kidd e gli consegna le copie dei Road Poneglyph. Shanks lascia la nave, e [[dorry|Dori]] e [[brogy|Brogi]] la spaccano in due. Kidd cade in mare.',
+      en: 'At Elbaph the Kid Pirates find the allied crews of the Red Hair Pirates in their way. Shanks sends them back, and Kid gathers metal for a Damned Punk big enough to wipe out the whole fleet. Shanks gets there first and strikes him down with a single blow, and Killer, beside his captain, falls with him. The rest of the crew beg Shanks to spare Kid and hand over their Road Poneglyph copies. Shanks leaves the ship, and [[dorry|Dorry]] and [[brogy|Brogy]] split it in two. Kid falls into the sea.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Luffy tells Ivankov who his father is: Monkey D. Dragon, Emporio Ivankov. */
+export const A_FRIEND_INSIDE_IMPEL_DOWN = {
+  episode: 441,
+  chapter: 539,
+  value: {
+    title: {
+      it: 'Un amico dentro Impel Down',
+      en: 'A friend inside Impel Down',
+    },
+    body: {
+      it: 'Al livello 5.5 di Impel Down, [[monkey-d-luffy|Rufy]] è di nuovo in piedi e ha una gran fame. Quando dice che Dragon è suo padre, Ivankov ci mette un momento a capire, poi resta sbalordito. Gli chiede da dove viene. Dall’East Blue, risponde Rufy, e Ivankov si ricorda di quando aveva sorpreso Dragon a fissare quel mare. Gli dice di essere un alleato di Dragon, uno dei capi dell’Armata Rivoluzionaria, e che è per questo che l’hanno rinchiuso. Andrà con lui al livello 6, dove è prigioniero [[portgas-d-ace|Ace]]. Loro due e un compagno di Ivankov partono di corsa attraverso il livello 5.',
+      en: 'On Impel Down’s level 5.5, [[monkey-d-luffy|Luffy]] is back on his feet and starving. When he says that Dragon is his father, it takes Ivankov a moment to understand, and then he is stunned. He asks Luffy where he comes from. The East Blue, Luffy says, and Ivankov remembers catching Dragon staring out towards that sea. He tells Luffy that he is Dragon’s ally, one of the leaders of the Revolutionary Army, and that this is why he was locked up. He will go with him to level 6, where [[portgas-d-ace|Ace]] is held. The two of them and one of Ivankov’s comrades race off across level 5.',
+    },
+  },
+} satisfies Dated<Story>
+
 /** Zoro and Tashigi beat Monet: Roronoa Zoro, Monet. */
 export const SNOW_WOMAN = {
   episode: 613,
@@ -139,6 +291,100 @@ export const UDON_FALLS = {
   },
 } satisfies Dated<Story>
 
+/** Reiju tells Sanji to run, his cuffs are fakes: Sanji, Reiju. */
+export const FAKE_CUFFS = {
+  episode: 820,
+  chapter: 852,
+  value: {
+    title: { it: 'Manette finte', en: 'Fake cuffs' },
+    body: {
+      it: 'In infermeria Reiju dice a Sanji di scappare e di lasciare che la loro famiglia sia massacrata alle nozze. Germa sa solo distruggere, dice, e il mondo non ne ha bisogno. Lei ha avuto la sua parte in quello che Germa ha fatto e non può disobbedire al loro padre, [[vinsmoke-judge|Judge]], quindi morirà con gli altri. Sanji non se ne va. Allora lei gli rivela che le manette esplosive ai suoi polsi sono finte: le ha scambiate lei. Può tornare da [[monkey-d-luffy|Rufy]] e dai suoi amici.',
+      en: 'In the infirmary Reiju tells Sanji to run and leave their family to be massacred at the wedding. All Germa does is destroy, she says, and the world does not need it. She has had her part in what it has done and cannot disobey their father, [[vinsmoke-judge|Judge]], so she will die with the others. Sanji does not leave. Then she tells him that the exploding cuffs on his wrists are fakes: she swapped them herself. He can go back to [[monkey-d-luffy|Luffy]] and his friends.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Big Mom’s army takes them prisoner: Luffy, Nami. */
+const TAKEN_BY_THE_ARMY = {
+  episode: 811,
+  chapter: 846,
+  value: {
+    title: { it: 'Presi dall’esercito', en: 'Taken by the army' },
+    body: {
+      it: 'Alle porte di Sweet City Rufy non lascia il posto dove ha promesso di aspettare [[sanji|Sanji]], nemmeno con l’esercito di [[charlotte-linlin|Big Mom]] addosso. Il potere di Galette tiene ferma Nami. Rufy si lancia contro [[charlotte-opera|Opera]], ma uno dei figli di Big Mom lo intrappola nel mondo di un libro, e altri due lo prendono a pugni dai due lati. Rufy crolla. Quando l’esercito se ne va con i due prigionieri, Rufy si aggrappa al terreno per non farsi spostare, e uno dei pirati di Big Mom deve pestarlo per portarlo via.',
+      en: 'Outside Sweet City, Luffy will not leave the spot where he promised to wait for [[sanji|Sanji]], even with [[charlotte-linlin|Big Mom]]’s army upon him. Galette’s power holds Nami where she is. Luffy goes for [[charlotte-opera|Opera]], but one of Big Mom’s sons traps him in the world of a book, and two more punch him from both sides. He falls. When the army leaves with its two prisoners, Luffy clings to the ground so as not to be moved, and one of Big Mom’s pirates has to stamp on him to take him away.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Jinbe burns the book that holds them: Luffy, Nami, Jinbe. */
+export const PRISONER_LIBRARY = {
+  episode: 819,
+  chapter: 852,
+  value: {
+    title: { it: 'La biblioteca dei prigionieri', en: 'The Prisoner Library' },
+    body: {
+      it: 'Nella biblioteca dei prigionieri di Whole Cake Island Rufy è pronto a strapparsi le mani pur di uscire dal libro che imprigiona lui e Nami, mentre [[charlotte-opera|Opera]] minaccia di sparare a Nami ogni cinque secondi se non rivela il nascondiglio di una fuggitiva. Jinbe non ha il permesso di stare nel castello, ma entra, chiede scusa e abbatte Opera con un solo colpo. Poi dà fuoco al libro, e i due prigionieri sono liberi. I suoi Pirati del Sole sono al servizio di [[charlotte-linlin|Big Mom]], spiega, ma lui intende ribellarsi. Rufy non si ferma con loro: corre fuori dalla biblioteca.',
+      en: 'In the Prisoner Library on Whole Cake Island, Luffy is ready to tear his own hands off to get out of the book that holds him and Nami, while [[charlotte-opera|Opera]] threatens to shoot Nami every five seconds unless she gives away a fugitive’s hiding place. Jinbe is not allowed in the chateau, but he walks in, apologises and drops Opera with a single blow. Then he sets fire to the book, and the two prisoners are free. His Sun Pirates serve [[charlotte-linlin|Big Mom]], he tells them, but he means to rebel against her. Luffy does not stay with them: he rushes out of the library.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Galette binds them on the chateau’s roof: Luffy, Sanji, Reiju. */
+export const HELD_ON_THE_ROOF = {
+  episode: 842,
+  chapter: 871,
+  value: {
+    title: { it: 'Bloccati sul tetto', en: 'Held on the roof' },
+    body: {
+      it: 'Mentre [[caesar-clown|Caesar]] cerca di portare via in volo [[capone-bege|Bege]], Rufy, Sanji e Reiju restano sul tetto a trattenere i Pirati di Big Mom. Rufy ha esaurito il Gear 4, e vengono sopraffatti. Galette blocca tutti e tre dove si trovano, e [[charlotte-smoothie|Smoothie]] e [[charlotte-daifuku|Daifuku]] si fanno avanti. Anche gli altri Vinsmoke sono battuti, e [[charlotte-linlin|Big Mom]] si prepara a giustiziarli tutti.',
+      en: 'While [[caesar-clown|Caesar]] tries to fly [[capone-bege|Bege]] away, Luffy, Sanji and Reiju stay on the roof to hold off the Big Mom Pirates. Luffy’s Gear 4 has run out, and they are overwhelmed. Galette binds the three of them where they stand, and [[charlotte-smoothie|Smoothie]] and [[charlotte-daifuku|Daifuku]] close in. The rest of the Vinsmokes are beaten too, and [[charlotte-linlin|Big Mom]] gets ready to execute them all.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** The chateau falls and they get away: Luffy, Sanji, Reiju. */
+export const OUT_OF_THE_CASTLE = {
+  episode: 843,
+  chapter: 872,
+  value: {
+    title: {
+      it: 'Fuori dal castello che crolla',
+      en: 'Out of the falling castle',
+    },
+    body: {
+      it: 'Prima che [[charlotte-linlin|Big Mom]] possa finirli, un’esplosione alla base dello Whole Cake Chateau fa crollare l’intero castello, e i Pirati di Big Mom precipitano con lui. Rufy, Sanji e Reiju sono liberi dai legami. Sanji porta via Rufy, [[caesar-clown|Caesar]] mette in salvo l’alleanza in volo, e i Vinsmoke fuggono con loro. Alle loro spalle il castello che cade si trasforma in una torta morbida.',
+      en: 'Before [[charlotte-linlin|Big Mom]] can finish them, an explosion at the foot of Whole Cake Chateau brings the whole castle down, and the Big Mom Pirates fall with it. Luffy, Sanji and Reiju are free of the bonds. Sanji gets Luffy away, [[caesar-clown|Caesar]] flies the alliance off, and the Vinsmokes escape with them. Behind them the falling castle turns into soft cake.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** Big Mom’s homies seize them in Kaido’s castle: Nami, Carrot. */
+export const CAUGHT_BY_HOMIES = {
+  episode: 993,
+  chapter: 985,
+  value: {
+    title: { it: 'Prese', en: 'Caught' },
+    body: {
+      it: 'A Onigashima, Carrot, Nami e [[shinobu|Shinobu]] si staccano dall’alleanza per cercare [[momonosuke|Momonosuke]] nel castello di [[kaido|Kaido]]. [[prometheus|Prometheus]] le avvista, e [[charlotte-linlin|Big Mom]], che rivuole [[zeus|Zeus]] da Nami, le insegue per i corridoi creando nuovi homie al suo passaggio. Scappano, ma gli homie le raggiungono. Carrot e Nami vengono afferrate e tenute strette.',
+      en: 'On Onigashima, Carrot, Nami and [[shinobu|Shinobu]] break away from the alliance to search [[kaido|Kaido]]’s castle for [[momonosuke|Momonosuke]]. [[prometheus|Prometheus]] spots them, and [[charlotte-linlin|Big Mom]], who wants [[zeus|Zeus]] back from Nami, comes after them through the halls, making new homies as she goes. They run, but the homies catch up with them. Carrot and Nami are seized and held fast.',
+    },
+  },
+} satisfies Dated<Story>
+
+/** They break free of the homies: Nami, Carrot. */
+export const FREE_OF_THE_HOMIES = {
+  episode: 996,
+  chapter: 987,
+  value: {
+    title: { it: 'Di nuovo libere', en: 'Free again' },
+    body: {
+      it: 'Carrot e Nami sono ancora nella stretta degli homie di [[charlotte-linlin|Big Mom]], mentre la battaglia di Onigashima infuria nel castello di [[kaido|Kaido]]. Poi colgono il momento e reagiscono insieme: Carrot scarica l’elettro sugli homie e Nami li colpisce con i suoi fulmini. Gli homie mollano la presa, e le due sono di nuovo libere in mezzo alla battaglia.',
+      en: 'Carrot and Nami are still in the grip of [[charlotte-linlin|Big Mom]]’s homies while the battle for Onigashima rages through [[kaido|Kaido]]’s castle. Then they see their chance and strike back together: Carrot sends electro through the homies and Nami hits them with her lightning. The homies let go, and the two of them are free again in the middle of the fighting.',
+    },
+  },
+} satisfies Dated<Story>
+
 /**
  * The dated stories for characters introduced in this saga. Each entry is
  * filed at the first episode by whose end its full account is known.
@@ -150,8 +396,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Un ragazzo in una botte', en: 'A boy in a barrel' },
         body: {
-          it: 'Una botte rotola fuori dal mare nella stiva di una nave pirata e ne esce un ragazzo, affamato e allegro, che chiede dove si trova. È Rufy, diciassette anni, solo, con un cappello di paglia e una barca perduta in un vortice. Incontra [[koby|Kobi]], il mozzo che lucida il ponte per [[alvida|Alvida]] e non ha mai osato andarsene, e gli chiede che cosa vorrebbe fare davvero della sua vita. Quando Alvida cala la mazza di ferro su di loro, il corpo di Rufy si allunga come gomma e lui la manda a volare con un solo pugno. Poi dice a Kobi, con semplicità, che diventerà il Re dei Pirati.',
-          en: 'A barrel rolls out of the sea into the hold of a pirate ship, and a boy climbs out of it, hungry and cheerful, asking where he is. He is Luffy, seventeen, alone, with a straw hat and a boat lost to a whirlpool. He meets [[koby|Koby]], the cabin boy who scrubs the deck for [[alvida|Alvida]] and has never dared to leave, and asks him what he really wants to do with his life. When Alvida swings her iron club at them, Luffy’s body stretches like rubber and he sends her flying with a single punch. Then he tells Koby, plainly, that he will become the greatest pirate.',
+          it: 'Un ragazzo esce da una botte, affamato e allegro, e chiede dove si trova. È Rufy, solo, con un cappello di paglia e una barca perduta in un vortice. Incontra [[koby|Kobi]], il mozzo che lucida il ponte per [[alvida|Alvida]] e non ha mai osato andarsene, e gli chiede che cosa vorrebbe fare davvero della sua vita. Quando Alvida cala la mazza di ferro su di loro, il corpo di Rufy si allunga come gomma e lui la stende con un solo pugno. Poi dice a Kobi, con semplicità, che diventerà il Re dei Pirati.',
+          en: 'A boy climbs out of a barrel, hungry and cheerful, asking where he is. He is Luffy, alone, with a straw hat and a boat lost to a whirlpool. He meets [[koby|Koby]], the cabin boy who scrubs the deck for [[alvida|Alvida]] and has never dared to leave, and asks him what he really wants to do with his life. When Alvida swings her iron club at them, Luffy’s body stretches like rubber and he knocks her out with a single punch. Then he tells Koby, plainly, that he will become King of the Pirates.',
         },
       },
     },
@@ -391,6 +637,7 @@ export const eastBlueChronicles = {
     },
     {
       episode: 273,
+      chapter: 388,
       value: {
         title: { it: 'Un passo più in alto', en: 'One step higher' },
         body: {
@@ -427,16 +674,31 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 346,
+      chapter: 452,
+      value: {
+        title: {
+          it: 'Un’armatura di troppo',
+          en: 'One suit of armour too many',
+        },
+        body: {
+          it: 'Nella villa di Thriller Bark Rufy si infila un’armatura. Con lui restano solo [[franky|Franky]] e [[nico-robin|Robin]], e in una sala li circondano i generali zombie, guerrieri che da vivi erano famosi per la loro forza. Uno di loro usa un colpo di [[roronoa-zoro|Zoro]], e per un attimo Rufy crede che sia lui. Gli zombie lo prendono e lo chiudono in una bara, che scivola via verso un’altra parte del castello. Franky e Robin escono dalla sala senza di lui, e un enorme zombie sbarra loro la strada.',
+          en: 'In the mansion on Thriller Bark Luffy puts on a suit of armour. Only [[franky|Franky]] and [[nico-robin|Robin]] are left with him, and in one room the General Zombies surround them, warriors who were famous for their strength when they were alive. One of them uses an attack of [[roronoa-zoro|Zoro]]’s, and for a moment Luffy thinks it is him. The zombies grab him and shut him in a coffin, which slides away to another part of the castle. Franky and Robin get out of the room without him, and a huge zombie blocks their way.',
+        },
+      },
+    },
+    {
       episode: 349,
       chapter: 456,
       value: {
         title: { it: 'L’ombra tagliata via', en: 'The shadow cut away' },
         body: {
-          it: 'Sulla nave-isola di Thriller Bark, Rufy viene catturato dai sudditi di [[gecko-moria|Moria]], un membro della Flotta dei Sette che ruba le ombre ai vivi per cucirle sui cadaveri. Prova a scappare, ma una delle ombre negative di [[perona|Perona]] lo lascia troppo abbattuto per muoversi, e Moria gli passa le forbici sotto i piedi. Rufy sente qualcosa staccarsi da sé e cadere a terra: senza quell’ombra, il sole lo ridurrà in cenere. Moria la solleva soddisfatto, dicendo che un pezzo così forte lo avvicina di un passo a diventare Re dei Pirati.',
-          en: 'On the island-ship of Thriller Bark, Luffy is captured by the followers of [[gecko-moria|Moria]], a Warlord of the Sea who steals the shadows of the living and sews them onto corpses. He tries to escape, but one of [[perona|Perona]]’s Negative Hollows leaves him too dejected to move, and Moria slides his scissors under his feet. Luffy feels something come loose and drop to the ground: without that shadow, sunlight will burn him to ash. Moria lifts it, pleased, saying a piece this strong brings him one step closer to becoming Pirate King.',
+          it: 'Sulla nave-isola di Thriller Bark, Rufy è prigioniero di [[gecko-moria|Moria]], un membro della Flotta dei Sette che ruba le ombre ai vivi per cucirle sui cadaveri. Prova a scappare, ma una delle ombre negative di [[perona|Perona]] lo lascia troppo abbattuto per muoversi, e Moria gli passa le forbici sotto i piedi. Rufy sente qualcosa staccarsi da sé e cadere a terra: senza quell’ombra, il sole lo ridurrà in cenere. Moria la solleva soddisfatto, dicendo che un pezzo così forte lo avvicina di un passo a diventare Re dei Pirati.',
+          en: 'On the island-ship of Thriller Bark, Luffy is the prisoner of [[gecko-moria|Moria]], a Warlord of the Sea who steals the shadows of the living and sews them onto corpses. He tries to escape, but one of [[perona|Perona]]’s Negative Hollows leaves him too dejected to move, and Moria slides his scissors under his feet. Luffy feels something come loose and drop to the ground: without that shadow, sunlight will burn him to ash. Moria lifts it, pleased, saying a piece this strong brings him one step closer to becoming Pirate King.',
         },
       },
     },
+    TB_AWAKE,
     {
       episode: 373,
       chapter: 480,
@@ -615,6 +877,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
     {
       episode: 607,
       chapter: 681,
@@ -657,6 +921,10 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TAKEN_BY_THE_ARMY,
+    PRISONER_LIBRARY,
+    HELD_ON_THE_ROOF,
+    OUT_OF_THE_CASTLE,
     {
       episode: 869,
       chapter: 894,
@@ -756,8 +1024,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Legato a un palo', en: 'Tied to a post' },
         body: {
-          it: 'Nel cortile della base della Marina di Sheltz Town un uomo sta legato a un palo, bruciato dal sole, da nove giorni senza mangiare. È Roronoa Zoro, il cacciatore di pirati: ha fermato il lupo domestico di [[helmeppo|Hermeppo]], il figlio del capitano della base, che aggrediva [[rika|una bambina]], e Hermeppo lo ha fatto legare promettendogli di lasciarlo andare se resiste un mese. [[monkey-d-luffy|Rufy]] e [[koby|Kobi]] lo trovano; Zoro mangia la polpetta di riso schiacciata che la bambina aveva preparato per lui e chiede che le venga detto che era buona. Quando Hermeppo si vanta di non aver mai voluto tenere la parola, Rufy va a prendere le spade di Zoro.',
-          en: 'In the yard of the Marine base at Shells Town a man stands tied to a post, sun-blackened, nine days without food. He is Roronoa Zoro, the pirate hunter: he stopped the pet wolf of [[helmeppo|Helmeppo]], the base captain’s son, from attacking [[rika|a little girl]], and Helmeppo had him tied up with a promise to let him go if he lasted a month. [[monkey-d-luffy|Luffy]] and [[koby|Koby]] find him; Zoro eats the crushed rice ball the girl made for him and asks that she be told it was good. When Helmeppo boasts that he never meant to keep his word, Luffy goes to fetch Zoro’s swords.',
+          it: 'Nel cortile della base della Marina di Sheltz Town un uomo sta legato a un palo, bruciato dal sole. È Roronoa Zoro, il cacciatore di pirati: ha fermato il lupo domestico di [[helmeppo|Hermeppo]], il figlio del capitano della base, che aggrediva [[rika|una bambina]], e Hermeppo lo ha fatto legare promettendogli di lasciarlo andare se resiste un mese. [[monkey-d-luffy|Rufy]] e [[koby|Kobi]] lo trovano; Zoro mangia la polpetta di riso schiacciata che la bambina aveva preparato per lui e chiede che le venga detto che era buona. Quando Hermeppo si vanta di non aver mai voluto tenere la parola, Rufy va a prendere le spade di Zoro.',
+          en: 'In the yard of the Marine base at Shells Town a man stands tied to a post, sun-blackened. He is Roronoa Zoro, the pirate hunter: he stopped the pet wolf of [[helmeppo|Helmeppo]], the base captain’s son, from attacking [[rika|a little girl]], and Helmeppo had him tied up with a promise to let him go if he lasted a month. [[monkey-d-luffy|Luffy]] and [[koby|Koby]] find him; Zoro eats the crushed rice ball the girl made for him and asks that she be told it was good. When Helmeppo boasts that he never meant to keep his word, Luffy goes to fetch Zoro’s swords.',
         },
       },
     },
@@ -903,6 +1171,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TB_ONE_AT_A_TIME,
+    TB_AWAKE,
     {
       episode: 362,
       chapter: 467,
@@ -1038,8 +1308,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Un cappello e una promessa', en: 'A hat and a promise' },
         body: {
-          it: 'Per un anno la sua ciurma ha bevuto nella taverna del Villaggio di Foosha, e un bambino di sette anni, [[monkey-d-luffy|Rufy]], lo ha supplicato ogni giorno di portarlo per mare. Shanks ride e dice no. Quando il bandito [[higuma|Higuma]] gli versa il vino in testa, lascia correre: una rissa non vale niente. Quando lo stesso bandito getta [[monkey-d-luffy|Rufy]] in mare, si tuffa e lo strappa a un mostro marino, lasciando il braccio sinistro fra quelle fauci. Il giorno della partenza, [[monkey-d-luffy|Rufy]] giura che avrà una ciurma più forte della sua e diventerà il Re dei Pirati. Shanks gli posa in testa il suo cappello di paglia: glielo restituirà quando sarà un grande pirata.',
-          en: 'For a year his crew has drunk in the tavern of Foosha Village, and a seven-year-old boy, [[monkey-d-luffy|Luffy]], has begged him every day to take him to sea. Shanks laughs and says no. When the bandit [[higuma|Higuma]] empties a bottle of wine over his head, he lets it go: a brawl is worth nothing. When the same bandit throws [[monkey-d-luffy|Luffy]] into the sea, he dives in and tears him from a sea monster, leaving his left arm in its jaws. On the day he sails, [[monkey-d-luffy|Luffy]] swears he will gather a crew stronger than his and become King of the Pirates. Shanks sets his straw hat on the boy’s head: give it back when you are a great pirate.',
+          it: 'Per un anno la sua ciurma ha bevuto nella taverna del Villaggio di Foosha, e un bambino di sette anni, [[monkey-d-luffy|Rufy]], lo ha supplicato ogni giorno di portarlo per mare. Shanks ride e dice no. Quando il bandito [[higuma|Higuma]] gli rompe una bottiglia in testa, lascia correre: una rissa non vale niente. Quando lo stesso bandito getta [[monkey-d-luffy|Rufy]] in mare, si tuffa e lo strappa a un mostro marino, lasciando il braccio sinistro fra quelle fauci. Il giorno della partenza, [[monkey-d-luffy|Rufy]] giura che avrà una ciurma più forte della sua e diventerà il Re dei Pirati. Shanks gli posa in testa il suo cappello di paglia: glielo restituirà quando sarà un grande pirata.',
+          en: 'For a year his crew has drunk in the tavern of Foosha Village, and a seven-year-old boy, [[monkey-d-luffy|Luffy]], has begged him every day to take him to sea. Shanks laughs and says no. When the bandit [[higuma|Higuma]] breaks a bottle over his head, he lets it go: a brawl is worth nothing. When the same bandit throws [[monkey-d-luffy|Luffy]] into the sea, he dives in and tears him from a sea monster, leaving his left arm in its jaws. On the day he sails, [[monkey-d-luffy|Luffy]] swears he will gather a crew stronger than his and become King of the Pirates. Shanks sets his straw hat on the boy’s head: give it back when you are a great pirate.',
         },
       },
     },
@@ -1131,16 +1401,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 1112,
-      value: {
-        title: { it: 'Un solo colpo per Kidd', en: 'One blow for Kid' },
-        body: {
-          it: 'In una taverna di Erbaf, Shanks beve con la sua ciurma e si diverte con un bambino che implora di essere preso a bordo, quando arriva la notizia: i pirati di [[eustass-kid|Kidd]], l’uomo a cui aveva tagliato un braccio, tornano all’attacco. Shanks salpa con [[dorry|Dori]] e [[brogy|Brogi]] al suo fianco e offre a Kidd di andarsene illeso in cambio delle sue copie dei Poneglifi della Rotta; Kidd accetta la battaglia. La visione del futuro gli mostra Kidd pronto a spazzare via le navi dei suoi alleati: Shanks lo anticipa e lo abbatte con un solo colpo, travolgendo anche [[killer|Killer]]. Dori e Brogi affondano la nave di Kidd.',
-          en: 'In a tavern on Elbaph, Shanks drinks with his crew and plays along with a child begging to join them, when word arrives: the pirates of [[eustass-kid|Kid]], whose arm he once cut off, are attacking again. Shanks sails out with [[dorry|Dorry]] and [[brogy|Brogy]] on his side and offers to let Kid leave unharmed in exchange for his Road Poneglyph copies; Kid chooses to fight. Future sight shows Kid about to wipe out his allies’ ships, so Shanks gets there first and strikes him down with a single blow, [[killer|Killer]] caught in it too. Dorry and Brogy sink Kid’s ship.',
-        },
-      },
-    },
+    THE_KID_PIRATES_SINK,
   ],
 
   'usopp': [
@@ -1150,8 +1411,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Il bugiardo del villaggio', en: 'The village liar' },
         body: {
-          it: 'Ogni mattina corre sulla spiaggia gridando che i pirati stanno arrivando, e ogni mattina il villaggio lo insegue con le scope. Poi i pirati arrivano davvero: [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[nami|Nami]] cercano una nave, e lui li accoglie con una flotta inventata di ottanta milioni di uomini a cui nessuno crede. [[monkey-d-luffy|Rufy]] gli dice di conoscere suo padre, [[yasopp|Yasop]], il tiratore salpato con la ciurma di [[shanks|Shanks]]. Poi lo seguono fino alla villa sulla collina, dove ogni giorno racconta le sue storie a [[kaya|Kaya]], una ragazza malata, finché il maggiordomo Klahadore non lo scaccia come un teppista.',
-          en: 'Every morning he runs down to the shore shouting that pirates are coming, and every morning the village chases him off with brooms. Then pirates really come: [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[nami|Nami]] are looking for a ship, and he greets them with an invented fleet of eighty million men that nobody believes in. [[monkey-d-luffy|Luffy]] tells him he knows his father, [[yasopp|Yasopp]], the marksman who sailed away with [[shanks|Shanks]]’s crew. Then they follow him up to the mansion on the hill, where he tells his stories every day to [[kaya|Kaya]], a sick girl, until the butler Klahadore throws him out as a delinquent.',
+          it: 'Ogni mattina attraversa il villaggio gridando che i pirati stanno arrivando, e ogni mattina il villaggio lo insegue con le scope. Poi i pirati arrivano davvero: [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[nami|Nami]] cercano una nave, e lui li accoglie con una flotta inventata di ottanta milioni di uomini a cui nessuno crede. [[monkey-d-luffy|Rufy]] gli dice di conoscere suo padre, [[yasopp|Yasop]], il tiratore salpato con la ciurma di [[shanks|Shanks]]. Poi lo seguono fino alla villa sulla collina, dove ogni giorno racconta le sue storie a [[kaya|Kaya]], una ragazza malata, finché il maggiordomo Klahadore non lo scaccia come un teppista.',
+          en: 'Every morning he runs through the village shouting that pirates are coming, and every morning the village chases him off with brooms. Then pirates really come: [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[nami|Nami]] are looking for a ship, and he greets them with an invented fleet of eighty million men that nobody believes in. [[monkey-d-luffy|Luffy]] tells him he knows his father, [[yasopp|Yasopp]], the marksman who sailed away with [[shanks|Shanks]]’s crew. Then they follow him up to the mansion on the hill, where he tells his stories every day to [[kaya|Kaya]], a sick girl, until the butler Klahadore throws him out as a delinquent.',
         },
       },
     },
@@ -1215,6 +1476,7 @@ export const eastBlueChronicles = {
     },
     {
       episode: 186,
+      chapter: 285,
       value: {
         title: { it: 'Lo porta via dall’Arca', en: 'Carrying him off the Ark' },
         body: {
@@ -1269,6 +1531,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TB_COFFIN,
+    TB_OUT_OF_THE_COFFIN,
     {
       episode: 361,
       chapter: 466,
@@ -1454,7 +1718,7 @@ export const eastBlueChronicles = {
           en: 'Mr. Prince fools the boss',
         },
         body: {
-          it: 'Quando Sanji capisce di chi è la lumaca telefonica che ha in mano, finge di essere [[mr-3|Mr. Three]] e dice al misterioso Mr. 0 che Bibi e la sua scorta di pirati sono già morti. Due messaggeri del capo in persona, una lontra e un avvoltoio che lavorano insieme, piombano per consegnare a Mr. Three un Eternal Pose e attaccano subito Sanji; lui li uccide entrambi senza perdere il filo della telefonata. Per spiegare il rumore, dichiara che uno dei Cappelli di Paglia è sopravvissuto. Mr. 0 crede a ogni parola, e Sanji chiude la chiamata con in mano proprio l’Eternal Pose che servirà ad Alabasta.',
+          it: 'Quando Sanji capisce di chi è la lumaca telefonica che ha in mano, finge di essere [[mr-3|Mr. Three]] e dice al misterioso Mr. Zero che Bibi e la sua scorta di pirati sono già morti. Due messaggeri del capo in persona, una lontra e un avvoltoio che lavorano insieme, piombano per consegnare a Mr. Three un Eternal Pose e attaccano subito Sanji; lui li uccide entrambi senza perdere il filo della telefonata. Per spiegare il rumore, dichiara che uno dei Cappelli di Paglia è sopravvissuto. Mr. Zero crede a ogni parola, e Sanji chiude la chiamata con in mano proprio l’Eternal Pose che servirà ad Alabasta.',
           en: 'Once Sanji realises whose responder snail he is holding, he pretends to be [[mr-3|Mr. 3]] and tells the mysterious Mr. 0 that Vivi and her pirate escort are already dead. Two of the boss’s own messengers, an otter and a vulture working as one, swoop in to deliver an Eternal Pose meant for Mr. 3 and attack Sanji outright; he kills them both without missing a beat of the call. To explain the noise, he claims one Straw Hat somehow survived. Mr. 0 believes every word of it, and Sanji hangs up holding the very pose Alabasta will need.',
         },
       },
@@ -1487,6 +1751,7 @@ export const eastBlueChronicles = {
     },
     {
       episode: 186,
+      chapter: 285,
       value: {
         title: { it: 'L’ingranaggio che ha rotto', en: 'The gear he broke' },
         body: {
@@ -1529,6 +1794,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TB_ONE_AT_A_TIME,
+    TB_AWAKE,
     {
       episode: 359,
       chapter: 464,
@@ -1538,8 +1805,8 @@ export const eastBlueChronicles = {
           en: 'The fruit Sanji always wanted',
         },
         body: {
-          it: 'Sanji irrompe alle nozze forzate di [[absalom|Absalom]] e [[nami|Nami]] deciso a riportarla indietro, e i due si scambiano complimenti sulla bellezza della sposa prima che lui lo travolga di calci accusandolo di avergli rubato un sogno: diventare invisibile per spiare le donne senza farsi scoprire, lo stesso potere che il frutto del diavolo di Absalom gli dà già. Absalom lo deride chiamandolo pervertito proprio mentre lo accusa della stessa cosa, poi torna invisibile e lo pugnala alla schiena mentre lui protegge Nami tra le braccia. Sanji lo atterra comunque a calci, sceglie di lasciar perdere quel sogno per sempre, e resta a proteggere Nami.',
-          en: 'Sanji bursts into [[absalom|Absalom]] and [[nami|Nami]]’s forced wedding determined to bring her back, and the two men trade compliments on the bride’s beauty before he overwhelms Absalom with kicks, accusing him of stealing a dream from him: turning invisible to spy on women without being caught, the very power Absalom’s own Devil Fruit already gives him. Absalom calls him a pervert for that while doing the same thing himself, then turns invisible again and stabs him in the back while Sanji is holding Nami in his arms. Sanji still kicks him down, chooses to let that dream go for good, and stays to protect Nami.',
+          it: 'Sanji irrompe alle nozze forzate di [[absalom|Absalom]] e [[nami|Nami]] deciso a riportarla indietro, e i due si scambiano complimenti sulla bellezza della sposa prima che lui lo travolga di calci accusandolo di avergli rubato un sogno: diventare invisibile per spiare le donne senza farsi scoprire, lo stesso potere che il frutto del diavolo di Absalom gli dà già. Absalom lo deride chiamandolo pervertito proprio mentre lo accusa della stessa cosa, poi torna invisibile e lo colpisce alle spalle mentre lui protegge Nami tra le braccia. Sanji lo atterra comunque a calci, sceglie di lasciar perdere quel sogno per sempre, e resta a proteggere Nami.',
+          en: 'Sanji bursts into [[absalom|Absalom]] and [[nami|Nami]]’s forced wedding determined to bring her back, and the two men trade compliments on the bride’s beauty before he overwhelms Absalom with kicks, accusing him of stealing a dream from him: turning invisible to spy on women without being caught, the very power Absalom’s own Devil Fruit already gives him. Absalom calls him a pervert for that while doing the same thing himself, then turns invisible again and attacks him from behind while Sanji is holding Nami in his arms. Sanji still kicks him down, chooses to let that dream go for good, and stays to protect Nami.',
         },
       },
     },
@@ -1589,6 +1856,20 @@ export const eastBlueChronicles = {
         body: {
           it: '[[wadatsumi]] si è gonfiato al doppio della sua taglia normale, e Sanji, in piedi sulla sua guancia, lo prende in giro dicendo che è ancora più piccolo di un certo kraken. Quando il gigante non riesce più a trattenere il fiato, [[jinbe|Jinbe]] gli pianta un pugno d’acqua che lo attraversa da parte a parte, e Wadatsumi si spara in cielo rilasciando tutta l’aria che ha ingoiato. Sanji lo segue lassù camminando sul vuoto, ripensa a due anni di torture negli abissi rosa, e lo colpisce con un calcio in fiamme che lo lascia carbonizzato. Ricorda a tutti che nel pesce palla si toglie sempre la parte velenosa.',
           en: '[[wadatsumi]] has puffed himself up to twice his normal size, and Sanji, standing on his cheek, needles him for it, saying he’s still smaller than a certain kraken. When the giant can no longer hold his breath, [[jinbe|Jinbe]] drives a fist of water straight through him, and Wadatsumi rockets into the sky, venting all the air he swallowed. Sanji follows him up there, walking on nothing, thinking back to two years of torture in a pink hell, and kicks him with a burning leg that leaves him charred. He reminds everyone that with blowfish, you always cut away the poisonous part first.',
+        },
+      },
+    },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
+    THE_ASSASSIN,
+    {
+      episode: 641,
+      chapter: 712,
+      value: {
+        title: { it: 'I ricordi di Violet', en: 'Violet’s memories' },
+        body: {
+          it: 'Le parole di Sanji fanno arrabbiare gli uomini di [[donquixote-doflamingo|Do Flamingo]], che decidono di ucciderlo. A fermarli è [[viola|Violet]]: li mette al tappeto lei stessa, e lo ringrazia per aver creduto in una nemica. Gli dice che sono caduti in una trappola, e con il suo potere gli lascia vedere i suoi ricordi di quella mattina.',
+          en: 'Sanji’s words anger [[donquixote-doflamingo|Doflamingo]]’s men, and they decide to kill him. It is [[viola|Violet]] who stops them: she takes them down herself, and thanks him for believing in an enemy. She tells him that they have fallen into a trap, and with her power she lets him see her memories of that morning.',
         },
       },
     },
@@ -1655,6 +1936,7 @@ export const eastBlueChronicles = {
         },
       },
     },
+    FAKE_CUFFS,
     {
       episode: 825,
       value: {
@@ -1666,6 +1948,8 @@ export const eastBlueChronicles = {
       },
     },
     FIRST_TO_SAY_IT,
+    HELD_ON_THE_ROOF,
+    OUT_OF_THE_CASTLE,
     {
       episode: 866,
       value: {
@@ -1729,8 +2013,8 @@ export const eastBlueChronicles = {
           en: 'The thief looking for a map',
         },
         body: {
-          it: 'Nami ha rubato a un pirata una mappa della Rotta Maggiore e, alla deriva con un baule vuoto, si è fatta consegnare la barca da tre dei suoi uomini. Quando [[monkey-d-luffy|Rufy]] la incontra, lei si presenta come una ladra di pirati e come navigatrice. Accetta di viaggiare con lui solo finché le serve, tiene i soldi stretti e non lascia che nessuno le faccia domande sul villaggio da cui viene. Per ora, la ciurma è un affare e il mare è una via di fuga.',
-          en: 'Nami has stolen a map of the Grand Line from a pirate and, adrift with an empty treasure chest, talked three of his men out of their boat. When [[monkey-d-luffy|Luffy]] meets her, she introduces herself as a pirate thief and a navigator. She agrees to travel with him only while it is useful, keeps money close and will not let anyone ask about the village she comes from. For now, the crew is a bargain and the sea is an escape route.',
+          it: 'Nami ha rubato a un pirata una mappa della Rotta Maggiore e, alla deriva con un baule vuoto, si è fatta consegnare la barca da tre dei suoi uomini. Quando [[monkey-d-luffy|Rufy]] la incontra, lei si presenta come una ladra di pirati e come navigatrice. Gli propone di lavorare insieme, ma quando lui le dice di essere un pirata cambia idea.',
+          en: 'Nami has stolen a map of the Grand Line from a pirate and, adrift with an empty treasure chest, talked three of his men out of their boat. When [[monkey-d-luffy|Luffy]] meets her, she introduces herself as a pirate thief and a navigator. She offers to work with him, but changes her mind when he tells her he is a pirate.',
         },
       },
     },
@@ -1892,12 +2176,50 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TB_COFFIN,
+    TB_OUT_OF_THE_COFFIN,
+    {
+      episode: 351,
+      chapter: 457,
+      value: {
+        title: {
+          it: 'Presa dall’uomo invisibile',
+          en: 'Taken by the invisible man',
+        },
+        body: {
+          it: 'Nascosti nella cella frigorifera, Nami, [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] vedono [[gecko-moria|Moria]] mettere l’ombra di [[monkey-d-luffy|Rufy]] nel cadavere di un gigante. Vengono scoperti e scappano. [[absalom|Absalom]], che vuole Nami in sposa, li raggiunge, dà fuoco a Usop e Chopper e la afferra. Usop lo attacca, ma è tardi: Absalom è sparito, e Nami con lui.',
+          en: 'Hidden in the freezer, Nami, [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] watch [[gecko-moria|Moria]] put [[monkey-d-luffy|Luffy]]’s shadow into the corpse of a giant. They are found out and run. [[absalom|Absalom]], who wants Nami for his bride, catches up with them, sets Usopp and Chopper on fire and grabs her. Usopp attacks him, too late: Absalom has vanished, and Nami with him.',
+        },
+      },
+    },
+    {
+      episode: 359,
+      chapter: 464,
+      value: {
+        title: { it: 'Tra le braccia di Sanji', en: 'In Sanji’s arms' },
+        body: {
+          it: '[[sanji|Sanji]] ha interrotto le nozze e tiene in braccio Nami, vestita da sposa e ancora priva di sensi. [[absalom|Absalom]] diventa invisibile e lo riempie di colpi, e Sanji li incassa pur di non metterla giù. Un attacco alle spalle lo costringe a lasciarla. Allora Sanji afferra Absalom e lo scaraventa a calci contro il muro.',
+          en: '[[sanji|Sanji]] has broken up the wedding and is holding Nami, in her bridal dress and still unconscious. [[absalom|Absalom]] turns invisible and rains blows on him, and Sanji takes them rather than put her down. An attack from behind forces him to let go of her. Then Sanji grabs Absalom and kicks him into the wall.',
+        },
+      },
+    },
+    {
+      episode: 364,
+      chapter: 469,
+      value: {
+        title: { it: 'Sparita di nuovo', en: 'Gone again' },
+        body: {
+          it: 'La furia del gigante zombie arriva fino alla chiesa. [[sanji|Sanji]] ha in braccio Nami, ancora priva di sensi, e la guarda sparire: [[absalom|Absalom]], che è ancora lì, invisibile, se l’è ripresa. Sanji resta solo davanti al gigante. Absalom è deciso a finire le nozze.',
+          en: 'The giant zombie’s rampage reaches the church. [[sanji|Sanji]] is carrying Nami, still unconscious, when she disappears: [[absalom|Absalom]] is still there, unseen, and has taken her back. Sanji is left alone in front of the giant. Absalom means to finish the wedding.',
+        },
+      },
+    },
     {
       episode: 366,
       chapter: 471,
       value: {
         title: {
-          it: 'Le nozze interrotte da Laura',
+          it: 'Laura irrompe alle nozze',
           en: 'The wedding Lola interrupts',
         },
         body: {
@@ -1954,6 +2276,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    OFF_THE_SUNNY,
+    OUT_OF_THE_CELL,
     {
       episode: 587,
       value: {
@@ -1961,6 +2285,31 @@ export const eastBlueChronicles = {
         body: {
           it: '[[trafalgar-law|Law]] tira fuori quattro cuori da quattro petti e li rimette a posto nell’ordine sbagliato. Nami si sveglia dentro il corpo di [[franky|Franky]], con la sua voce e le sue braccia; [[sanji|Sanji]] è dentro il suo, [[tony-tony-chopper|Chopper]] dentro quello di Sanji, e Franky è una renna. Sanji è entusiasta e cerca una macchina fotografica. I bambini liberati capiscono cos’è successo prima della ciurma. Solo Law può rimetterli a posto, e Law è occupato là fuori, così Nami parte attraverso la metà ghiacciata dell’isola in un corpo grande il doppio di lei.',
           en: '[[trafalgar-law|Law]] pulls four hearts out of four chests and puts them back in the wrong order. Nami wakes up inside [[franky|Franky]]’s body, with his voice and his arms; [[sanji|Sanji]] is inside hers, [[tony-tony-chopper|Chopper]] is inside Sanji’s, and Franky is a reindeer. Sanji is delighted and goes looking for a camera. The rescued children work out what has happened before the crew do. Only Law can put them back, and Law is busy outside, so Nami sets off across the frozen half of the island in a body twice her size.',
+        },
+      },
+    },
+    {
+      episode: 592,
+      chapter: 666,
+      value: {
+        title: {
+          it: 'Presa nel corpo di Franky',
+          en: 'Taken in Franky’s body',
+        },
+        body: {
+          it: 'Nami è ancora nel corpo di [[franky|Franky]], accanto ai bambini nel laboratorio in rovina, quando i fratelli [[rock-and-scotch|Rock e Scotch]] attaccano. Sparano a [[brownbeard|Barbabruna]], che li credeva venuti ad aiutarlo. [[monkey-d-luffy|Rufy]] torna di corsa e li carica, ma i due svaniscono. [[tony-tony-chopper|Chopper]] gli dice che hanno preso Nami. È l’unica che dovevano riportare viva, per il laser che c’è in quel corpo.',
+          en: 'Nami is still in [[franky|Franky]]’s body, beside the children in the ruined laboratory, when the brothers [[rock-and-scotch|Rock and Scotch]] attack. They shoot [[brownbeard|Brownbeard]], who thought they had come to help him. [[monkey-d-luffy|Luffy]] comes running back and charges them, but the two vanish. [[tony-tony-chopper|Chopper]] tells him they have taken Nami. She is the only one they were to bring back alive, for the laser in that body.',
+        },
+      },
+    },
+    {
+      episode: 593,
+      chapter: 667,
+      value: {
+        title: { it: 'Law sbarra la strada', en: 'Law in the way' },
+        body: {
+          it: 'Prigioniera di [[rock-and-scotch|Rock e Scotch]] sulla montagna, Nami li sente lamentarsi del freddo e ribatte che si mettano dei vestiti. [[monkey-d-luffy|Rufy]] arriva a riprenderla, con [[franky|Franky]] fuori controllo alle calcagna. Batte Rock, poi deve mettere al tappeto Franky. Scotch afferra Nami e scappa, ma si trova davanti [[trafalgar-law|Law]], che lo taglia in due e lo abbatte con una scarica. Nami è salva. A Rufy, Law propone un’alleanza per far cadere uno dei Quattro Imperatori.',
+          en: 'Held by [[rock-and-scotch|Rock and Scotch]] on the mountain, Nami hears them complain of the cold and snaps that they should put clothes on. [[monkey-d-luffy|Luffy]] comes to get her back, with [[franky|Franky]] out of control behind him. He beats Rock, then has to knock Franky out. Scotch grabs Nami and runs, but finds [[trafalgar-law|Law]] in front of him, who cuts him in two and brings him down with a shock. Nami is safe. Law proposes an alliance to Luffy, to bring down one of the Four Emperors.',
         },
       },
     },
@@ -1974,6 +2323,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    TAKEN_BY_THE_ARMY,
+    PRISONER_LIBRARY,
     {
       episode: 865,
       chapter: 890,
@@ -1985,6 +2336,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    CAUGHT_BY_HOMIES,
+    FREE_OF_THE_HOMIES,
     {
       episode: 1038,
       chapter: 1016,
@@ -2006,8 +2359,8 @@ export const eastBlueChronicles = {
           en: 'The chore boy who never ran',
         },
         body: {
-          it: 'Kobi lava il ponte di questa nave da due anni, troppo spaventato da [[alvida|Alvida]] per scappare. Una botte rotola fuori dalla stiva, e Kobi la apre: ne esce un ragazzo affamato e sorridente. Tra le mele rubate il ragazzo, [[monkey-d-luffy|Rufy]], gli chiede cosa vorrebbe davvero fare della sua vita; per una volta lo dice ad alta voce, la giacca della Marina, non i pavimenti lavati. Alvida irrompe agitando la mazza, e il braccio di Rufy si allunga come gomma e la manda fuori dalla nave con un solo pugno. Kobi fissa lo spazio dove stava la sua capitana, tremante, e comincia a credere di poter essere libero.',
-          en: 'Koby has scrubbed this ship’s deck for two years, too afraid of [[alvida|Alvida]] to run. A barrel rolls out of the hold, and Koby cracks it open: a hungry, grinning boy climbs out. Over stolen apples the boy, [[monkey-d-luffy|Luffy]], asks what Koby really wants from his life; for once he says it aloud, a Marine’s coat, not scrubbed floors. Alvida storms in swinging her club, and Luffy’s arm stretches like rubber, knocking her off the ship in one punch. Koby stares at the space where his captain stood, shaking, and starts to believe he might be free.',
+          it: 'Kobi lava il ponte della nave di [[alvida|Alvida]], troppo spaventato da lei per scappare. Da una botte che Kobi ha trovato esce un ragazzo affamato e sorridente. Il ragazzo, [[monkey-d-luffy|Rufy]], gli chiede cosa vorrebbe davvero fare della sua vita; per una volta lo dice ad alta voce, la giacca della Marina, non i pavimenti lavati. Alvida irrompe agitando la mazza, e il braccio di Rufy si allunga come gomma e la stende con un solo pugno. Kobi, ancora tremante, ha appena visto la sua capitana sconfitta, e comincia a credere di poter essere libero.',
+          en: 'Koby scrubs the deck of [[alvida|Alvida]]’s ship, too afraid of her to run. Out of a barrel Koby has found climbs a hungry, grinning boy. The boy, [[monkey-d-luffy|Luffy]], asks what Koby really wants from his life; for once he says it aloud, a Marine’s coat, not scrubbed floors. Alvida storms in swinging her club, and Luffy’s arm stretches like rubber, knocking her out with one punch. Koby has just seen his captain beaten and, still shaking, starts to believe he might be free.',
         },
       },
     },
@@ -2188,8 +2541,8 @@ export const eastBlueChronicles = {
       chapter: 96,
       value: {
         title: {
-          it: 'Un brindisi per il ragazzo dal cappello di paglia',
-          en: 'A drink for the boy in the straw hat',
+          it: 'La notizia portata da Mihawk',
+          en: 'The news Mihawk brings',
         },
         body: {
           it: 'Mihawk rintraccia [[shanks|Shanks]] su un’isola remota, e il suo arrivo basta a zittire i marinai più giovani dei Capelli Rossi. È venuto solo per consegnare un manifesto: trenta milioni di berry, il più alto dell’East Blue, per un ragazzo con un cappello di paglia. Shanks guarda il volto e Mihawk conferma ciò che già sospettava: è lo stesso bambino per cui Shanks ha perso il braccio sinistro. Shanks ride, felice, e non lascia passare la notizia senza un brindisi. Trascina Mihawk tra i barili della sua ciurma, e per una volta lo lascia riempirgli la coppa.',
@@ -2328,6 +2681,8 @@ export const eastBlueChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
   ],
   'monkey-d-dragon': [
     {
@@ -2343,19 +2698,7 @@ export const eastBlueChronicles = {
         },
       },
     },
-    {
-      episode: 441,
-      value: {
-        title: {
-          it: 'Un amico dentro Impel Down',
-          en: 'A friend inside Impel Down',
-        },
-        body: {
-          it: 'A Impel Down, appena rianimato dagli ormoni di [[emporio-ivankov|Ivankov]], Rufy gli dice senza pensarci che Dragon è suo padre. Ivankov resta senza fiato: chiede da dove viene, e quando sente che è dell’East Blue capisce di colpo perché Dragon guardava sempre verso est, qualunque fosse il mare in cui si trovavano. Si dichiara amico del rivoluzionario, arrestato proprio per questo, e giura che sosterrà Rufy comunque vada: non può guardare il figlio del suo amico morire davanti a sé. Poi torna a preparare la fuga verso il livello sei, con il tempo che stringe.',
-          en: 'In Impel Down, freshly revived by [[emporio-ivankov|Ivankov]]’s hormones, Luffy blurts out that Dragon is his father. Ivankov is stunned speechless; he asks where Luffy is from, and hearing East Blue suddenly understands why Dragon always used to face east, no matter which sea they were in. He declares himself a friend of the revolutionary, arrested for exactly that friendship, and swears he will back Luffy no matter what: he cannot watch his friend’s own son die in front of him. Then he turns back to the breakout, with the clock already running toward level six.',
-        },
-      },
-    },
+    A_FRIEND_INSIDE_IMPEL_DOWN,
     {
       episode: 510,
       chapter: 593,
@@ -2416,8 +2759,8 @@ export const eastBlueChronicles = {
           en: 'Sweet rice balls',
         },
         body: {
-          it: 'Una bambina sale con una scala oltre il muro della base della Marina di Sheltz Town e si avvicina al cacciatore di pirati legato nel cortile, con delle polpette di riso fatte da lei. [[roronoa-zoro|Zoro]] le dice di andarsene. [[helmeppo|Hermeppo]] ne prende una, la sputa perché lei ha messo lo zucchero al posto del sale, calpesta le altre nella terra e ordina a un marine di buttarla oltre il muro. [[monkey-d-luffy|Rufy]] la prende al volo. Zoro mangia lo stesso il riso schiacciato e chiede che le si dica che era buono. Lei spiega perché è legato lì: un lupo lasciato libero da Hermeppo nel locale l’aveva aggredita, e Zoro lo aveva abbattuto. Quando Rufy prende a pugni Hermeppo, lei esulta, finché sua madre non la trascina a casa.',
-          en: 'A little girl climbs a ladder over the wall of the Marine base at Shells Town and walks up to the pirate hunter tied in the yard, carrying rice balls she made herself. [[roronoa-zoro|Zoro]] tells her to go away. [[helmeppo|Helmeppo]] takes one, spits it out because she made them sweet instead of salty, stamps the rest into the dirt and has a Marine throw her over the wall. [[monkey-d-luffy|Luffy]] catches her. Zoro eats the trampled rice anyway and asks that she be told it was good. She explains why he is there: a wolf Helmeppo let loose in the bar went for her, and Zoro cut it down. When Luffy punches Helmeppo she cheers, until her mother drags her home.',
+          it: 'Una bambina sale con una scala oltre il muro della base della Marina di Sheltz Town e si avvicina al cacciatore di pirati legato nel cortile, con delle polpette di riso fatte da lei. [[roronoa-zoro|Zoro]] le dice di andarsene. [[helmeppo|Hermeppo]] ne prende una, la sputa perché lei ha messo lo zucchero al posto del sale, calpesta le altre nella terra e ordina a un marine di buttarla oltre il muro. [[monkey-d-luffy|Rufy]] la prende al volo. Zoro mangia lo stesso il riso schiacciato e chiede che le si dica che era buono. Lei spiega perché è legato lì: un lupo lasciato libero da Hermeppo l’aveva aggredita, e Zoro lo aveva abbattuto. Quando Rufy prende a pugni Hermeppo, lei esulta, finché sua madre non la trascina a casa.',
+          en: 'A little girl climbs a ladder over the wall of the Marine base at Shells Town and walks up to the pirate hunter tied in the yard, carrying rice balls she made herself. [[roronoa-zoro|Zoro]] tells her to go away. [[helmeppo|Helmeppo]] takes one, spits it out because she made them sweet instead of salty, stamps the rest into the dirt and has a Marine throw her over the wall. [[monkey-d-luffy|Luffy]] catches her. Zoro eats the trampled rice anyway and asks that she be told it was good. She explains why he is there: a wolf Helmeppo let loose went for her, and Zoro cut it down. When Luffy punches Helmeppo she cheers, until her mother drags her home.',
         },
       },
     },
@@ -3030,8 +3373,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Il bandito e il bambino', en: 'The bandit and the boy' },
         body: {
-          it: 'Higuma, un bandito di montagna con una taglia di otto milioni di berry, entra nel locale del Villaggio di Foosha in cerca di alcol e scopre che la ciurma di [[shanks|Shanks]] l’ha già finito tutto. Fracassa la bottiglia che Shanks gli offre e, visto che il pirata resta calmo, gli rovescia addosso uno scaffale intero e se ne va, dando ai pirati dei vigliacchi. Giorni dopo torna, e [[monkey-d-luffy|Rufy]] lo attacca per gli insulti a Shanks. I pirati rientrano, e [[benn-beckman|Beckman]] sbaraglia da solo tutta la sua banda. Higuma fugge in barca con Rufy, lo butta in mare con un calcio, e un mostro marino inghiotte il bandito in un boccone.',
-          en: 'Higuma, a mountain bandit with a bounty of eight million berries, walks into the bar in Foosha Village looking for drink and finds that [[shanks|Shanks]]’s crew has drunk it all. He smashes the bottle Shanks offers him and, when the pirate stays calm, pours a whole shelf over him and leaves, calling the pirates cowards. Days later he is back, and [[monkey-d-luffy|Luffy]] goes for him over his insults to Shanks. The pirates return, and [[benn-beckman|Beckman]] beats his whole gang alone. Higuma escapes by boat with Luffy, kicks him into the sea, and a sea monster swallows the bandit whole.',
+          it: 'Higuma, un bandito di montagna con una taglia di otto milioni di berry, entra nel locale del Villaggio di Foosha in cerca di alcol e scopre che la ciurma di [[shanks|Shanks]] l’ha già finito tutto. Shanks gli offre una bottiglia: Higuma gliela rompe in testa e, visto che il pirata resta calmo, se ne va, dando ai pirati dei vigliacchi. Giorni dopo torna, e [[monkey-d-luffy|Rufy]] lo attacca per gli insulti a Shanks. I pirati rientrano, e [[benn-beckman|Beckman]] sbaraglia da solo tutta la sua banda. Higuma fugge in barca con Rufy, lo butta in mare con un calcio, e un mostro marino inghiotte il bandito in un boccone.',
+          en: 'Higuma, a mountain bandit with a bounty of eight million berries, walks into the bar in Foosha Village looking for drink and finds that [[shanks|Shanks]]’s crew has drunk it all. He smashes the bottle Shanks offers him over the pirate’s head and, when Shanks stays calm, leaves, calling the pirates cowards. Days later he is back, and [[monkey-d-luffy|Luffy]] goes for him over his insults to Shanks. The pirates return, and [[benn-beckman|Beckman]] beats his whole gang alone. Higuma escapes by boat with Luffy, kicks him into the sea, and a sea monster swallows the bandit whole.',
         },
       },
     },
@@ -3568,5 +3911,7 @@ export const eastBlueChronicles = {
         },
       },
     },
+    PH_CAGE,
+    OUT_OF_THE_CAGE,
   ],
 } satisfies Record<string, Timeline<Story>>

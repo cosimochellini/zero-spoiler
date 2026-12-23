@@ -806,7 +806,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         it: 'La chiesa della Città delle Stelle Cadenti ha una sala video e un auditorium per i bambini.',
         en: 'Meteor City’s church has a video room and an auditorium for the children.',
       },
-      visual: { art: 'all-faiths-church', tint: 'sand' },
+      visual: { art: 'all-faiths-church', tint: 'lavender' },
     },
     {
       id: 'uga-forest',

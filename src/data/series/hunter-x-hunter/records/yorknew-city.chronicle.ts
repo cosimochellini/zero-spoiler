@@ -261,7 +261,7 @@ export const yorknewCityChronicles = {
       episode: 53,
       chapter: 101,
       value: {
-        title: { it: 'Gli occhi scarlatti', en: 'The Scarlet Eyes' },
+        title: { it: 'Neon si sveglia', en: 'Neon wakes up' },
         body: {
           it: 'Dopo che il capo della Brigata l’ha stordita, Neon viene portata in ospedale, e un medico dice che dovrebbe stare bene. Intanto suo padre fa comprare a [[kurapika|Kurapika]] gli occhi scarlatti, superando [[zenji|Zenji]] a 2,9 miliardi di Jenny. Quando Neon si sveglia, è contenta degli occhi e ringrazia il padre.',
           en: 'After the Troupe’s leader knocks her out, Neon is taken to hospital, and a doctor says she should be fine. Meanwhile her father has [[kurapika|Kurapika]] buy her the Scarlet Eyes, outbidding [[zenji|Zenji]] at 2.9 billion Jenny. When Neon wakes, she is happy with them and thanks her father.',
@@ -368,7 +368,7 @@ export const yorknewCityChronicles = {
       episode: 42,
       chapter: 72,
       value: {
-        title: { it: 'Braccio di ferro con Gon', en: 'Arm wrestling with Gon' },
+        title: { it: 'Gon deve fare sul serio', en: 'Gon has to try for real' },
         body: {
           it: 'Shizuku è uno dei membri della Brigata Fantasma che si riuniscono fuori da York Shin City, dove il loro capo ordina di rubare tutto all’asta sotterranea. Prima dell’asta si ferma a una sfida per strada: chi batte [[gon-freecss|Gon]] a braccio di ferro vince un diamante. Gon ha battuto uno sfidante dopo l’altro, ma contro di lei deve impegnarsi davvero per vincere. Poi lei raggiunge altri membri della Brigata.',
           en: 'Shizuku is one of the Phantom Troupe members who gather outside Yorknew City, where their leader orders them to steal everything at the Underground Auction. Before the auction she stops at a street contest: whoever beats [[gon-freecss|Gon]] at arm wrestling wins a diamond. Gon has beaten one challenger after another, but against her he has to try for real to win. Then she joins other members of the Troupe.',
@@ -1043,7 +1043,7 @@ export const yorknewCityChronicles = {
       episode: 56,
       chapter: 112,
       value: {
-        title: { it: 'Nei ricordi di Squala', en: 'In Squala’s memories' },
+        title: { it: 'Squala aspetta Eliza', en: 'Squala waits for Eliza' },
         body: {
           it: 'Eliza è al seguito di [[neon-nostrade|Neon]] ed è fuori con lei a fare acquisti, mentre [[squala|Squala]], che la ama, aspetta in albergo e pensa al loro futuro insieme. Quando la Brigata Fantasma cattura Squala, [[pakunoda|Pakunoda]] legge il nome di Eliza nei suoi ricordi, e [[nobunaga|Nobunaga]] uccide Squala.',
           en: 'Eliza attends [[neon-nostrade|Neon]] and is out shopping with her, while [[squala|Squala]], who loves her, waits at the hotel and thinks about their future together. When the Phantom Troupe catches Squala, [[pakunoda|Pakunoda]] reads Eliza’s name in his memories, and [[nobunaga|Nobunaga]] kills Squala.',

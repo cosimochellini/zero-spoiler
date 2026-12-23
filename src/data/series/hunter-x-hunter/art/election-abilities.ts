@@ -1,42 +1,38 @@
-import type { Drawings } from '~/data/art/stroke'
+import { type Drawings, moved, softened, type Stroke } from '~/data/art/stroke'
 import { circle } from '~/lib/svg/primitives'
 
-import { MOTORBIKE } from './election'
+const PUPPET: Stroke[] = [
+  {
+    d: 'M-11 23Q-32 6 -23 -18C-16 -40 19 -39 24 -19Q31 8 12 23L14 34Q47 40 51 71M-11 23L-14 34Q-47 40 -51 71',
+  },
+  { d: 'M-15 35L0 53L15 35M-20 -9L-16 -19' },
+  { d: circle(30, -68, 10), role: 'accent' },
+  { d: 'M6 -22L26 -59' },
+]
 
-/** The abilities first shown in the Election arc (#2096). */
 export const ELECTION_ABILITY_DRAWINGS = {
-  // Three people, each with a single round-headed needle stuck in the head,
-  // as the wiki describes them; the near needle's head in tint and short
-  // open lines of aura around it: Needle People, the passers-by Illumi turns
-  // into soldiers, episode 142 / chapter 328. No faces.
   'needle-people': [
-    { d: circle(111.5, 29.5, 4.5), role: 'accent' },
-    { d: 'M89 74 L108.5 33.5' },
-    { d: circle(80, 92, 22) },
-    { d: 'M58 94 Q53 96 56 103 M102 94 Q107 96 104 103', role: 'soft' },
-    { d: 'M73 113 L71 124 M87 113 L89 124', role: 'soft' },
-    { d: 'M108 26.5 Q110 24.5 113 25', role: 'soft' },
-    { d: 'M36 170 Q40 128 80 124 Q120 128 124 170' },
-    { d: circle(32, 74, 13) },
-    { d: 'M10 120 Q12 94 32 90 Q52 94 54 112' },
-    { d: 'M27 62 L17 41', role: 'soft' },
-    { d: circle(15.5, 37.5, 3.5), role: 'soft' },
-    { d: circle(128, 72, 13) },
-    { d: 'M106 112 Q108 92 128 88 Q148 92 150 120' },
-    { d: 'M133 60 L143 39', role: 'soft' },
-    { d: circle(144.5, 35.5, 3.5), role: 'soft' },
-    { d: 'M118 22 l6 -5 M121 32 l8 1 M104 22 l-4 -7', role: 'ambient' },
-  ],
-  // Tsubone's motorbike, its headlamp in tint as on her own stage, with
-  // the riders' aura rising off the seat in open lines and speed lines
-  // trailing behind: Rider's High, which Amane and Canary fuel with their
-  // aura, episode 142 / chapter 328. The riders are left off.
-  'riders-high': [
-    ...MOTORBIKE,
+    ...moved(softened(PUPPET), 'translate(33 71) scale(-.55 .55)'),
+    ...moved(softened(PUPPET), 'translate(127 71) scale(.55)'),
+    ...moved(PUPPET, 'translate(80 108) scale(1.04)'),
     {
-      d: 'M68 90 Q72 82 68 74 M80 88 Q84 80 80 72 M92 90 Q96 82 92 74',
+      d: 'M92 14L99 23M133 30L148 25M122 44L139 52M15 134L30 123M141 131L154 144',
       role: 'ambient',
     },
-    { d: 'M2 112 H24 M8 124 H20 M0 136 H12', role: 'ambient' },
+  ],
+  'riders-high': [
+    { d: circle(116, 131, 34) },
+    { d: circle(116, 131, 21) },
+    { d: circle(35, 140, 26) },
+    { d: circle(35, 140, 12) },
+    {
+      d: 'M116 132L91 61L72 58M107 125L86 75L68 88L41 87L13 75L24 99L59 119L80 117L67 139L35 140L63 121',
+    },
+    { d: 'M94 69L121 60L140 77L105 89ZM116 64L126 79', role: 'accent' },
+    { d: 'M36 99L70 101L84 86M21 109L51 114' },
+    {
+      d: 'M8 179L104 170M72 184L150 171M5 53L52 64M51 78Q12 48 36 23L43 48L62 13L62 62',
+      role: 'ambient',
+    },
   ],
 } satisfies Drawings

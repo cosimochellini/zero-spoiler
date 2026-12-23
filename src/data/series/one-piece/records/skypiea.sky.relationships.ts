@@ -1,5 +1,8 @@
 import type { Relationship, Timeline } from '~/data/types'
 
+// Before episode 165 nothing shows that Wyper leads the warriors (#2329).
+const FELLOW_WARRIOR = { en: 'Fellow warrior', it: 'Compagno d’armi' }
+
 /** Pinned research: docs/content-provenance/one-piece-relationships.json and sources.json. */
 const retained = {
   ganPierre: {
@@ -130,6 +133,14 @@ const retained = {
       it: 'Wiper guida le guardie che proteggono Skypiea sotto il governo di Gan Foll.',
     },
   },
+  kamakiriWyperFellow: {
+    character: 'wyper',
+    type: FELLOW_WARRIOR,
+    summary: {
+      en: 'Kamakiri is one of the Shandia warriors who fight alongside Wyper.',
+      it: 'Kamakiri è uno dei guerrieri shandia che combattono al fianco di Wiper.',
+    },
+  },
   kamakiriWyper: {
     character: 'wyper',
     type: { en: 'Battle leader', it: 'Capo in battaglia' },
@@ -146,6 +157,14 @@ const retained = {
       it: 'Kamakiri presta servizio sotto Wiper nelle guardie che proteggono Skypiea.',
     },
   },
+  brahamWyperFellow: {
+    character: 'wyper',
+    type: FELLOW_WARRIOR,
+    summary: {
+      en: 'Braham is one of the Shandia warriors who fight alongside Wyper.',
+      it: 'Braham è uno dei guerrieri shandia che combattono al fianco di Wiper.',
+    },
+  },
   brahamWyper: {
     character: 'wyper',
     type: { en: 'Battle leader', it: 'Capo in battaglia' },
@@ -160,6 +179,14 @@ const retained = {
     summary: {
       en: 'Braham serves under Wyper in the guards protecting Skypiea.',
       it: 'Braham presta servizio sotto Wiper nelle guardie che proteggono Skypiea.',
+    },
+  },
+  genboWyperFellow: {
+    character: 'wyper',
+    type: FELLOW_WARRIOR,
+    summary: {
+      en: 'Genbo is one of the Shandia warriors who fight alongside Wyper.',
+      it: 'Genbo è uno dei guerrieri shandia che combattono al fianco di Wiper.',
     },
   },
   genboWyper: {
@@ -224,6 +251,22 @@ const retained = {
     summary: {
       en: 'Kamakiri is injured while shielding Laki during the attack on Upper Yard.',
       it: 'Kamakiri viene ferito mentre difende Laki durante l’attacco a Upper Yard.',
+    },
+  },
+  lakiWyperFellow: {
+    character: 'wyper',
+    type: FELLOW_WARRIOR,
+    summary: {
+      en: 'Laki follows Wyper into the attack on Upper Yard.',
+      it: 'Laki segue Wiper nell’attacco a Upper Yard.',
+    },
+  },
+  lakiWyperAttack: {
+    character: 'wyper',
+    type: { en: 'Battle leader', it: 'Capo in battaglia' },
+    summary: {
+      en: 'Laki follows Wyper into the attack on Upper Yard.',
+      it: 'Laki segue Wiper nell’attacco a Upper Yard.',
     },
   },
   lakiWyper: {
@@ -779,7 +822,7 @@ export const skyRelationships = {
       episode: 163,
       chapter: 280,
       source: 'episode',
-      value: [retained.kamakiriWyper],
+      value: [retained.kamakiriWyperFellow],
     },
     {
       episode: 166,
@@ -824,6 +867,13 @@ export const skyRelationships = {
       episode: 164,
       chapter: 280,
       source: 'episode',
+      value: [retained.brahamWyperFellow],
+    },
+    // Episode 166 tells of the lost home (#2329).
+    {
+      episode: 166,
+      chapter: 281,
+      source: 'episode',
       value: [retained.brahamWyper],
     },
     {
@@ -850,6 +900,13 @@ export const skyRelationships = {
     {
       episode: 164,
       chapter: 280,
+      source: 'episode',
+      value: [retained.genboWyperFellow],
+    },
+    // Episode 166 tells of the lost home (#2329).
+    {
+      episode: 166,
+      chapter: 281,
       source: 'episode',
       value: [retained.genboWyper],
     },
@@ -878,13 +935,17 @@ export const skyRelationships = {
       episode: 165,
       chapter: 280,
       source: 'episode',
-      value: [retained.lakiAisa, retained.lakiWyper],
+      value: [retained.lakiAisa, retained.lakiWyperFellow],
     },
     {
       episode: 166,
       chapter: 281,
       source: 'episode',
-      value: [retained.lakiAisa, retained.lakiKamakiri, retained.lakiWyper],
+      value: [
+        retained.lakiAisa,
+        retained.lakiKamakiri,
+        retained.lakiWyperAttack,
+      ],
     },
     {
       episode: 177,
@@ -1202,9 +1263,13 @@ export const skyRelationships = {
   ],
   'fuza': [{ episode: 169, chapter: 260, value: [retained.fuzaShura] }],
   'yama': [
+    // He starts breaking the ruins at 264. Episode 172 already shows it, but a
+    // timeline takes one entry an episode, and a `source` on the first would
+    // leave a reader with no bookmark without a card.
+    { episode: 172, chapter: 261, value: [retained.yamaEnel] },
     {
-      episode: 172,
-      chapter: 261,
+      episode: 173,
+      chapter: 264,
       value: [retained.yamaEnel, retained.yamaRobin],
     },
     {

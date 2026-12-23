@@ -120,9 +120,33 @@ export interface Entity {
    * its own name does not hold (Fujitora for Issho); `drop` takes out a word
    * a text uses for something else, an ordinary word or another person
    * ("Night" of the Night King is the Night's Watch's). A short name is held
-   * to the record's gate and its other name facts, like the full name.
+   * to the record's gate and its other name facts, like the full name, unless
+   * `add` gives it a gate of its own (`GatedName`).
    */
-  shortNames?: { add?: string[]; drop?: string[] }
+  shortNames?: { add?: (GatedName | string)[]; drop?: string[] }
+}
+
+/**
+ * A short name the story says at another pair than the record's gate. Text may
+ * use it from its own gate on, whatever `source` or name facts the record has.
+ *
+ * It can open before the record: "Whitebeard" from 94/157, Edward Newgate met
+ * at 151/234 (#2250). That gate is the first pair where both media say it.
+ *
+ * Or it can tell only later who bears it, as with a disguise, a real name or a
+ * family: "Joker" from 599/673, Donquixote Doflamingo met at 151/233 (#2286).
+ * That gate is the pair that ties the name to the person, not the first that
+ * says it ("Joker", of an unknown broker, from 592/666); an exception is
+ * documented beside the record.
+ *
+ * A medium that never says the name takes the number past its end. It can name
+ * an arc or a place too, "Wano" for the Wano Country Saga. It is searched
+ * whole, each form in its own language.
+ */
+export interface GatedName {
+  chapter: number
+  episode: number
+  name: LocalizedText
 }
 
 /**

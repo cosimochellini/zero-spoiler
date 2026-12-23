@@ -1840,6 +1840,21 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 52,
       revealedAtChapter: 280,
       name: { it: 'Griff', en: 'Griff' },
+      // Who he is, which only the book tells.
+      shortNames: {
+        add: [
+          {
+            episode: 74,
+            chapter: 290,
+            name: { it: 'Jon Connington', en: 'Jon Connington' },
+          },
+          {
+            episode: 74,
+            chapter: 290,
+            name: { it: 'lord Connington', en: 'Lord Connington' },
+          },
+        ],
+      },
       summary: {
         it: 'Un mercenario che guida un gruppo lungo il Rhoyne per raggiungere Daenerys Targaryen.',
         en: 'A sellsword who leads a party down the Rhoyne to reach Daenerys Targaryen.',

@@ -87,14 +87,18 @@ export function chronicleRestOf(id: string, r: Reader): ChronicleEntry[] {
   return entity === undefined ? [] : storiesOf(entity, r).slice(CHRONICLE_OPEN)
 }
 
+/**
+ * Every reached story, latest first. Sorted ascending and then reversed, as on
+ * the home page, so of two stories one chapter opens the one filed later comes
+ * first (#2319): a descending sort is stable and would keep them as filed.
+ */
 function storiesOf(entity: Entity, r: Reader): ChronicleEntry[] {
   const resolve = characterName(r)
 
   return r.archive
     .reachedOf(r, entity, 'chronicle')
-    .toSorted(
-      byValue((entry) => r.threshold(entry.gate), byNumber({ desc: true })),
-    )
+    .toSorted(byValue((entry) => r.threshold(entry.gate), byNumber()))
+    .toReversed()
     .map((entry): ChronicleEntry => {
       return {
         ...entry.gate,

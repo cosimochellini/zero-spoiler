@@ -102,8 +102,8 @@ const retained = {
     character: 'kuzan',
     type: { en: 'Benefactor', it: 'Benefattore' },
     summary: {
-      en: 'Kuzan freezes a route across the sea so Tonjit can catch up with his tribe.',
-      it: 'Kuzan congela un percorso sul mare per permettere a Tonjit di raggiungere la sua tribù.',
+      en: 'Aokiji freezes a route across the sea so Tonjit can catch up with his tribe.',
+      it: 'Aokiji congela un percorso sul mare per permettere a Tonjit di raggiungere la sua tribù.',
     },
   },
   itomimizuFoxy: {
@@ -114,7 +114,7 @@ const retained = {
     },
     summary: {
       en: 'Itomimizu announces the Davy Back Fight held by Foxy’s crew.',
-      it: 'Itomimizu presenta le gare del Davy Back Fight della ciurma di Foxy.',
+      it: 'Lombrico presenta le gare del Davy Back Fight della ciurma di Foxy.',
     },
   },
   picklesFoxy: {
@@ -213,7 +213,7 @@ const retained = {
     type: { en: 'Secretary', it: 'Segretaria' },
     summary: {
       en: 'Kalifa works as Iceburg’s secretary and accompanies him in Water Seven.',
-      it: 'Kalifa lavora come segretaria di Iceburg e lo accompagna a Water Seven.',
+      it: 'Califa lavora come segretaria di Iceburg e lo accompagna a Water Seven.',
     },
   },
   iceburgPaulie: {
@@ -221,15 +221,15 @@ const retained = {
     type: { en: 'Trusted shipwright', it: 'Carpentiere di fiducia' },
     summary: {
       en: 'Paulie works for Iceburg at Dock One.',
-      it: 'Paulie lavora per Iceburg al Dock 1.',
+      it: 'Pauly lavora per Iceburg al Dock 1.',
     },
   },
   iceburgLucci: {
     character: 'rob-lucci',
     type: { en: 'Shipwright', it: 'Carpentiere' },
     summary: {
-      en: 'Lucci works as a foreman at Iceburg’s shipyard.',
-      it: 'Lucci lavora come caposquadra nel cantiere di Iceburg.',
+      en: 'Lucci works as a shipwright at Iceburg’s shipyard.',
+      it: 'Lucci lavora come carpentiere nel cantiere di Iceburg.',
     },
   },
   iceburgKalifaBetrayal: {
@@ -237,7 +237,7 @@ const retained = {
     type: { en: 'Undercover enemy', it: 'Nemica sotto copertura' },
     summary: {
       en: 'Kalifa reveals that her job with Iceburg was a cover for a CP9 mission.',
-      it: 'Kalifa rivela che il suo lavoro per Iceburg era una copertura per una missione del CP9.',
+      it: 'Califa rivela che il suo lavoro per Iceburg era una copertura per una missione del CP9.',
     },
   },
   iceburgLucciBetrayal: {
@@ -285,7 +285,7 @@ const retained = {
     type: { en: 'Employer he protects', it: 'Datore di lavoro che protegge' },
     summary: {
       en: 'Paulie works for Iceburg and helps guard him after the attack on his life.',
-      it: 'Paulie lavora per Iceburg e contribuisce a proteggerlo dopo l’attentato.',
+      it: 'Pauly lavora per Iceburg e contribuisce a proteggerlo dopo l’attentato.',
     },
   },
   paulieLucci: {
@@ -293,7 +293,7 @@ const retained = {
     type: { en: 'Colleague', it: 'Collega' },
     summary: {
       en: 'Paulie works with Lucci at Dock One and argues with him over his conduct.',
-      it: 'Paulie lavora con Lucci al Dock 1 e litiga con lui per il suo comportamento.',
+      it: 'Pauly lavora con Lucci al Dock 1 e litiga con lui per il suo comportamento.',
     },
   },
   paulieLucciBetrayal: {
@@ -301,7 +301,7 @@ const retained = {
     type: { en: 'Colleague who betrays him', it: 'Collega che lo tradisce' },
     summary: {
       en: 'Lucci reveals his CP9 allegiance and attacks Paulie when he tries to protect Iceburg.',
-      it: 'Lucci rivela di appartenere al CP9 e attacca Paulie quando cerca di proteggere Iceburg.',
+      it: 'Lucci rivela di appartenere al CP9 e attacca Pauly quando cerca di proteggere Iceburg.',
     },
   },
   paulieLuffy: {
@@ -309,7 +309,7 @@ const retained = {
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
       en: 'Luffy helps Paulie escape the trap laid by the assassins in Iceburg’s office.',
-      it: 'Rufy aiuta Paulie a liberarsi dalla trappola degli assassini nell’ufficio di Iceburg.',
+      it: 'Rufy aiuta Pauly a liberarsi dalla trappola degli assassini nell’ufficio di Iceburg.',
     },
   },
   paulieChopper: {
@@ -317,7 +317,7 @@ const retained = {
     type: { en: 'Rescuer', it: 'Soccorritore' },
     summary: {
       en: 'Chopper carries Paulie and Iceburg out of the burning headquarters.',
-      it: 'Chopper porta Paulie e Iceburg fuori dalla sede in fiamme.',
+      it: 'Chopper porta Pauly e Iceburg fuori dalla sede in fiamme.',
     },
   },
   kokoroChimney: {
@@ -325,7 +325,7 @@ const retained = {
     type: { en: 'Granddaughter', it: 'Nipote' },
     summary: {
       en: 'Chimney stays with her grandmother Kokoro at Shift Station.',
-      it: 'Chimney vive con la nonna Kokoro alla stazione del mare.',
+      it: 'Chimney sta con la nonna Kokoro alla Stazione Shift.',
     },
   },
   kokoroTom: {
@@ -362,8 +362,8 @@ const retained = {
     character: 'kokoro',
     type: { en: 'Grandmother', it: 'Nonna' },
     summary: {
-      en: 'Chimney lives with Kokoro and accompanies her around Water Seven.',
-      it: 'Chimney vive con Kokoro e la accompagna a Water Seven.',
+      en: 'Chimney lives with her grandmother Kokoro at Shift Station.',
+      it: 'Chimney vive con la nonna Kokoro alla Stazione Shift.',
     },
   },
   kiwiFranky: {
@@ -605,8 +605,8 @@ const retained = {
     character: 'rob-lucci',
     type: { en: 'Colleague', it: 'Collega' },
     summary: {
-      en: 'Kaku and Lucci work as foremen at Dock One.',
-      it: 'Kaku e Lucci lavorano come capisquadra al Dock 1.',
+      en: 'Kaku and Lucci both work as shipwrights for Galley-La.',
+      it: 'Kaku e Lucci lavorano come carpentieri per la Galley-La.',
     },
   },
   kakuIceburgBetrayal: {
@@ -812,7 +812,7 @@ const retained = {
     type: { en: 'Employer', it: 'Datore di lavoro' },
     summary: {
       en: 'Kalifa serves as Iceburg’s secretary in Water Seven.',
-      it: 'Kalifa lavora come segretaria di Iceburg a Water Seven.',
+      it: 'Califa lavora come segretaria di Iceburg a Water Seven.',
     },
   },
   kalifaIceburgBetrayal: {
@@ -820,7 +820,7 @@ const retained = {
     type: { en: 'Target of her mission', it: 'Bersaglio della sua missione' },
     summary: {
       en: 'Kalifa’s secretarial job is a cover for a CP9 mission against Iceburg.',
-      it: 'Il lavoro di Kalifa come segretaria è una copertura per una missione del CP9 contro Iceburg.',
+      it: 'Il lavoro di Califa come segretaria è una copertura per una missione del CP9 contro Iceburg.',
     },
   },
   kalifaLucci: {
@@ -828,7 +828,7 @@ const retained = {
     type: { en: 'Cipher Pol colleague', it: 'Collega nel Cipher Pol' },
     summary: {
       en: 'Kalifa infiltrates Water Seven alongside Lucci and the other CP9 agents.',
-      it: 'Kalifa si infiltra a Water Seven insieme a Lucci e agli altri agenti del CP9.',
+      it: 'Califa si infiltra a Water Seven insieme a Lucci e agli altri agenti del CP9.',
     },
   },
   kalifaNami: {
@@ -836,7 +836,7 @@ const retained = {
     type: { en: 'Opponent who defeats her', it: 'Avversaria che la sconfigge' },
     summary: {
       en: 'Nami defeats Kalifa in the Tower of Justice and takes the key she carries.',
-      it: 'Nami sconfigge Kalifa nella Torre della Giustizia e prende la chiave che porta con sé.',
+      it: 'Nami sconfigge Califa nella Torre della Giustizia e prende la chiave che porta con sé.',
     },
   },
   bluenoLucci: {
@@ -875,16 +875,16 @@ const retained = {
     character: 'rob-lucci',
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'Hattori stays with Lucci and acts as his voice while Lucci poses as a silent shipwright.',
-      it: 'Hattori resta con Lucci e gli presta la voce mentre finge di essere un carpentiere muto.',
+      en: 'Hattori perches on Lucci’s shoulder and does the talking for him.',
+      it: 'Hattori sta sulla spalla di Lucci e parla al posto suo.',
     },
   },
   corgiIceburg: {
     character: 'iceburg',
     type: { en: 'Person he pressures', it: 'Persona su cui fa pressioni' },
     summary: {
-      en: 'Corgi repeatedly tries to persuade Iceburg to surrender the blueprints, without success.',
-      it: 'Coogy cerca più volte di convincere Iceburg a consegnare i progetti, senza riuscirci.',
+      en: 'Corgi keeps coming back with new offers for “it”, and Iceburg turns him down every time.',
+      it: 'Coogy torna di continuo con nuove offerte per «quella cosa», e Iceburg rifiuta ogni volta.',
     },
   },
   corgiRobin: {
@@ -987,8 +987,8 @@ const retained = {
     character: 'franky',
     type: { en: 'Opponent', it: 'Avversario' },
     summary: {
-      en: 'Nero fights Franky on the roof of the sea train and targets his unprotected back.',
-      it: 'Nero combatte Franky sul tetto del treno del mare e prende di mira la sua schiena non protetta.',
+      en: 'Nero fights Franky on the roof of the sea train, and neither can work out what the other is.',
+      it: 'Nero affronta Franky sul tetto del treno del mare, e nessuno dei due riesce a capire che cosa sia l’altro.',
     },
   },
   neroFrankyDefeat: {
@@ -1169,16 +1169,16 @@ const retained = {
     character: 'nico-robin',
     type: { en: 'Pirate he confronts', it: 'Piratessa che affronta' },
     summary: {
-      en: 'Kuzan confronts Robin and warns the Straw Hats about her past.',
-      it: 'Kuzan affronta Robin e mette in guardia i Cappello di Paglia sul suo passato.',
+      en: 'Aokiji confronts Robin and warns the Straw Hats about her past.',
+      it: 'Aokiji affronta Robin e mette in guardia i Cappello di Paglia sul suo passato.',
     },
   },
   kuzanLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Opponent he spares', it: 'Avversario che risparmia' },
     summary: {
-      en: 'Kuzan defeats Luffy in their duel but leaves him alive.',
-      it: 'Kuzan sconfigge Rufy nel loro duello ma lo lascia in vita.',
+      en: 'Aokiji defeats Luffy in their duel but leaves him alive.',
+      it: 'Aokiji sconfigge Rufy nel loro duello ma lo lascia in vita.',
     },
   },
   kuzanRobinEscape: {
@@ -1207,8 +1207,8 @@ const retained = {
       it: 'Amico di cui rispetta il desiderio',
     },
     summary: {
-      en: 'Kuzan tells Robin that Saul was his friend and that he let her escape to honor Saul’s wishes.',
-      it: 'Kuzan racconta a Robin che Sauro era suo amico e che l’ha lasciata fuggire per rispettarne il desiderio.',
+      en: 'Aokiji tells Robin that Saul was his friend and that he let her escape to honor Saul’s wishes.',
+      it: 'Aokiji racconta a Robin che Sauro era suo amico e che l’ha lasciata fuggire per rispettarne il desiderio.',
     },
   },
   kuzanRobinCrew: {
@@ -1218,24 +1218,24 @@ const retained = {
       it: 'Sopravvissuta che tiene d’occhio',
     },
     summary: {
-      en: 'Kuzan checks that Robin has found companions she can trust and leaves her with the Straw Hats.',
-      it: 'Kuzan si accerta che Robin abbia trovato compagni di cui fidarsi e la lascia con i Cappello di Paglia.',
+      en: 'Aokiji checks that Robin has found companions she can trust and leaves her with the Straw Hats.',
+      it: 'Aokiji si accerta che Robin abbia trovato compagni di cui fidarsi e la lascia con i Cappello di Paglia.',
     },
   },
   kuzanGarpDebt: {
     character: 'monkey-d-garp',
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
     summary: {
-      en: 'Kuzan says he has known Luffy’s grandfather for a long time.',
-      it: 'Kuzan dice di conoscere da tempo il nonno di Rufy.',
+      en: 'Aokiji says he has known Luffy’s grandfather for a long time.',
+      it: 'Aokiji dice di conoscere da tempo il nonno di Rufy.',
     },
   },
   kuzanAkainu: {
     character: 'sakazuki',
     type: { en: 'Rival who defeats him', it: 'Rivale che lo sconfigge' },
     summary: {
-      en: 'Kuzan loses a ten-day duel against Sakazuki for the position of fleet admiral and leaves the Marines.',
-      it: 'Kuzan perde un duello di dieci giorni contro Sakazuki per il posto di grandammiraglio e lascia la Marina.',
+      en: 'Aokiji loses a ten-day duel against Sakazuki for the position of fleet admiral and leaves the Marines.',
+      it: 'Aokiji perde un duello di dieci giorni contro Sakazuki per il posto di grandammiraglio e lascia la Marina.',
     },
   },
   kuzanSmoker: {
@@ -1336,8 +1336,8 @@ const retained = {
     character: 'kuzan',
     type: { en: 'Friend who freezes him', it: 'Amico che lo congela' },
     summary: {
-      en: 'Kuzan reveals that he and Saul were friends, and that he let Robin escape in deference to Saul.',
-      it: 'Kuzan rivela di essere stato amico di Sauro e di aver lasciato fuggire Robin per rispetto verso di lui.',
+      en: 'Aokiji reveals that he and Saul were friends, and that he let Robin escape in deference to Saul.',
+      it: 'Aokiji rivela di essere stato amico di Sauro e di aver lasciato fuggire Robin per rispetto verso di lui.',
     },
   },
   saulRobinSurvived: {
@@ -1833,7 +1833,7 @@ export const waterSevenRelationships = {
     },
   ],
   'kokoro': [
-    { episode: 230, chapter: 325, value: [retained.kokoroChimney] },
+    { episode: 229, chapter: 323, value: [retained.kokoroChimney] },
     // Tom’s endpoint delays the workshop selection to chapter 357.
     {
       episode: 248,
@@ -1846,7 +1846,7 @@ export const waterSevenRelationships = {
       ],
     },
   ],
-  'chimney': [{ episode: 230, chapter: 325, value: [retained.chimneyKokoro] }],
+  'chimney': [{ episode: 229, chapter: 323, value: [retained.chimneyKokoro] }],
   'kiwi-and-mozu': [
     { episode: 265, chapter: 377, value: [retained.kiwiFranky] },
   ],

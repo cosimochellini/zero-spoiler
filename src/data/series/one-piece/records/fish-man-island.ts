@@ -281,17 +281,28 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtEpisode: 531,
       revealedAtChapter: 618,
       name: { it: 'Shirahoshi', en: 'Shirahoshi' },
+      // The ancient weapon she is.
+      shortNames: {
+        add: [
+          {
+            episode: 569,
+            chapter: 649,
+            name: { it: 'Poseidon', en: 'Poseidon' },
+          },
+        ],
+      },
       summary: {
-        it: 'La principessa sirena del Regno di Ryugu, alta quanto una torre e spaventata da tutto, chiusa nella stessa stanza da dieci anni.',
-        en: 'The mermaid princess of the Ryugu Kingdom, as tall as a tower and frightened of everything, shut in one room for ten years.',
+        it: 'La principessa sirena del Regno di Ryugu, alta quanto una torre e spaventata da tutto, che il re e i suoi ministri fanno di tutto per non far piangere.',
+        en: 'The mermaid princess of the Ryugu Kingdom, as tall as a tower and frightened of everything, whom the king and his ministers do all they can to keep from crying.',
       },
       visual: { art: 'shirahoshi', tint: 'pink' },
     },
     {
       id: 'hyouzou',
       kind: 'character',
-      // A caption names him at the island's entrance in 527; the manga names him in 610.
-      revealedAtEpisode: 527,
+      // At the island's entrance in 527, unnamed; chapter 610, page 5, names
+      // him, and episode 529 adapts it.
+      revealedAtEpisode: 529,
       revealedAtChapter: 610,
       name: { it: 'Hyozo', en: 'Hyouzou' },
       summary: {
@@ -360,8 +371,8 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 611,
       name: { it: 'Megalo', en: 'Megalo' },
       summary: {
-        it: 'Uno squalo enorme con la maglietta, lo stesso che il kraken teneva stretto, che compare accanto al re dell’Isola degli Uomini-Pesce per confermare che sono quelli i pirati giusti, poi se li carica sul dorso per portarli a palazzo.',
-        en: 'A huge shark in a T-shirt, the one the kraken had been holding, who turns up beside the king of Fish-Man Island to confirm these are the right pirates, then sets off to carry them to the palace.',
+        it: 'Uno squalo enorme con la maglietta, lo stesso che il kraken teneva stretto, che compare accanto al re dell’Isola degli Uomini-Pesce e conferma che sono quelli i pirati giusti.',
+        en: 'A huge shark in a T-shirt, the one the kraken had been holding, who turns up beside the king of Fish-Man Island and confirms these are the right pirates.',
       },
       visual: { art: 'megalo', tint: 'ice' },
     },
@@ -598,7 +609,7 @@ export const fishManIsland: OnePieceSaga = {
         en: 'On Sabaody he wears a frayed straw hat and a fake scar, calls himself Luffy, and signs up only captains worth seventy million or more; anyone who talks back gets shot at. He boasts of a revolutionary father, a hero for a grandfather and a four-hundred-million bounty, and none of it is his. The rest of his crew are impostors dressed as the other Straw Hats. When a Marine who has already fought the real Luffy flattens him with one blow, a Pacifista reads out his true bounty: twenty-six million.',
       },
       status: [
-        { episode: 521, value: 'alive' },
+        { episode: 521, chapter: 601, value: 'alive' },
         // Episode 523 adapts chapter 603: Sentomaru says they caught the rest
         // of the fakes.
         { episode: 523, chapter: 603, value: 'captured' },
@@ -609,6 +620,7 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 521,
+          chapter: 601,
           value: {
             it: 'Finti Pirati di Cappello di Paglia, capitano',
             en: 'Fake Straw Hat Crew, captain',
@@ -627,13 +639,14 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Combatant of the New Fish-Man Pirates',
       },
       log: {
-        it: 'Esce in groppa a un mostro marino con altri due uomini-pesce incontro ai pirati che scendono dalla superficie. Porta sul collo il simbolo dei Pirati di Arlong, e mette sul piatto la battaglia di Rufy contro di loro, l’aiuto dato a Hatchan e il Nobile che ha preso a pugni. L’offerta è unirsi ai Nuovi Pirati Uomini-Pesce o morire, e Rufy dice di no.',
-        en: 'He rides out on a sea beast with two other fish-men to meet the pirates coming down from the surface. He wears the Arlong Pirates’ mark on his neck, and weighs Luffy’s fight with them against the help he gave Hatchan and the Noble he punched. The offer is to join the New Fish-Man Pirates or die, and Luffy says no.',
+        it: 'Esce in groppa a un mostro marino con due compagni incontro ai pirati che scendono dalla superficie. Porta sul collo il simbolo dei Pirati di Arlong, e mette sul piatto la battaglia di Rufy contro di loro, l’aiuto dato a Hatchan e il Nobile che ha preso a pugni. L’offerta è unirsi ai Nuovi Pirati Uomini-Pesce o morire, e Rufy dice di no.',
+        en: 'He rides out on a sea beast with two companions to meet the pirates coming down from the surface. He wears the Arlong Pirates’ mark on his neck, and weighs Luffy’s fight with them against the help he gave Hatchan and the Noble he punched. The offer is to join the New Fish-Man Pirates or die, and Luffy says no.',
       },
-      status: [{ episode: 527, value: 'alive' }],
+      status: [{ episode: 527, chapter: 610, value: 'alive' }],
       affiliation: [
         {
           episode: 527,
+          chapter: 610,
           value: {
             it: 'Nuovi Pirati Uomini-Pesce',
             en: 'New Fish-Man Pirates',
@@ -661,13 +674,14 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Owner of the Mermaid Café',
       },
       log: {
-        it: 'Gestisce il Caffè delle Sirene e presta il retro del locale alla ciurma mentre il suo cuoco si riprende. Le sue visioni nella sfera di cristallo sono famose sull’isola: da bambina previde l’arrivo dei pirati, e di recente la guerra di Marineford e la morte di Barbabianca. Dice di aver smesso, perché il futuro è meglio non conoscerlo. Dopo aver incontrato il ragazzo con il cappello di paglia guarda di nuovo, e quello che vede la manda in strada a gridare che va cacciato dall’isola.',
-        en: 'She runs the Mermaid Café and lends its back room to the crew while their cook recovers. Her visions in a crystal ball are famous on the island: as a child she foresaw the pirates who would come, and more recently the war at Marineford and Whitebeard’s death. She says she has given it up, because the future is better not known. After meeting the boy in the straw hat she looks again, and what she sees sends her into the street shouting that he must be thrown off the island.',
+        it: 'Gestisce il Caffè delle Sirene e presta il retro del locale alla ciurma mentre il suo cuoco si riprende. Le sue visioni nella sfera di cristallo sono famose sull’isola: previde l’era dei pirati con un anno di anticipo, e di recente la guerra di Marineford e la morte di Barbabianca. Dice di aver smesso, perché il futuro è meglio non conoscerlo. Dopo aver incontrato il ragazzo con il cappello di paglia guarda di nuovo, e quello che vede la manda in strada a gridare che va cacciato dall’isola.',
+        en: 'She runs the Mermaid Café and lends its back room to the crew while their cook recovers. Her visions in a crystal ball are famous on the island: she foresaw the age of pirates a year ahead, and more recently the war at Marineford and Whitebeard’s death. She says she has given it up, because the future is better not known. After meeting the boy in the straw hat she looks again, and what she sees sends her into the street shouting that he must be thrown off the island.',
       },
-      status: [{ episode: 529, value: 'alive' }],
+      status: [{ episode: 529, chapter: 612, value: 'alive' }],
       affiliation: [
         {
           episode: 529,
+          chapter: 612,
           value: {
             it: 'Caffè delle Sirene, proprietaria; veggente',
             en: 'Mermaid Café, owner; fortune teller',
@@ -691,8 +705,8 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Giant anglerfish of the deep',
       },
       log: {
-        it: 'A meno di tremila metri di profondità, in un buio dove non brilla nulla, tiene accesa la sua esca luminosa e aspetta che una nave venga a cercare la luce. Una ciurma in cerca dei compagni dispersi la scambia per le luci dell’Isola degli Uomini-Pesce e ci punta dritta, finché dietro la luce non si spalancano le fauci. Risponde a un gigante che la stacca a pugni dalla preda e la sgrida come un animale di casa: le navi non si mangiano, quante volte deve ripeterlo, il capitano si arrabbierà.',
-        en: 'Less than three thousand metres down, in a dark where nothing shines, it hangs out its glowing lure and waits for a ship to come looking for the light. A crew searching for their lost friends takes it for the lights of Fish-Man Island and sails straight at it, until the jaws open behind the glow. It answers to a giant who punches it off its prey and scolds it like a pet: ships are not for eating, how many times must he say it, the captain will be angry.',
+        it: 'Negli abissi, in un buio dove non brilla nulla, tiene accesa la sua esca luminosa e aspetta che una nave venga a cercare la luce. Una ciurma in cerca dei compagni dispersi la scambia per le luci dell’Isola degli Uomini-Pesce e ci punta dritta, finché dietro la luce non si spalancano le fauci. Risponde a un gigante che la stacca a pugni dalla preda e la sgrida come un animale di casa: le navi non si mangiano, quante volte deve ripeterlo, il capitano si arrabbierà.',
+        en: 'In the deep, in a dark where nothing shines, it hangs out its glowing lure and waits for a ship to come looking for the light. A crew searching for their lost friends takes it for the lights of Fish-Man Island and sails straight at it, until the jaws open behind the glow. It answers to a giant who punches it off its prey and scolds it like a pet: ships are not for eating, how many times must he say it, the captain will be angry.',
       },
       status: [{ episode: 525, value: 'alive' }],
       affiliation: [
@@ -720,11 +734,11 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Captain of the Flying Dutchman',
       },
       log: {
-        it: 'Naviga sull’Olandese Volante, la nave fantasma della vecchia leggenda di un capitano maledetto a vagare per sempre. Canta che ogni tesoro sommerso è suo e si proclama l’uomo più ricco del mondo. Quando il suo gigante e la sua rana pescatrice raggiungono la Sunny, vuole la nave abbattuta e non mangiata, per prendersi il tesoro, e si ritira solo quando erutta il vulcano sottomarino.',
-        en: 'He sails the Flying Dutchman, the ghost ship of an old sailors’ legend about a captain cursed to drift forever. He sings that every sunken treasure is his and calls himself the richest man in the world. When his giant and his anglerfish catch the Sunny, he wants the ship knocked down rather than eaten, so he can take its treasure, and he pulls back only when the undersea volcano erupts.',
+        it: 'Naviga sull’Olandese Volante, la nave fantasma della vecchia leggenda di un capitano maledetto a vagare per sempre. Canta che ogni tesoro sommerso è suo. Quando il suo gigante e la sua rana pescatrice raggiungono la Sunny, vuole la nave abbattuta e non mangiata, per prendersi il tesoro, e si ritira solo quando erutta il vulcano sottomarino.',
+        en: 'He sails the Flying Dutchman, the ghost ship of an old sailors’ legend about a captain cursed to drift forever. He sings that every sunken treasure is his. When his giant and his anglerfish catch the Sunny, he wants the ship knocked down rather than eaten, so he can take its treasure, and he pulls back only when the undersea volcano erupts.',
       },
       status: [
-        { episode: 529, value: 'alive' },
+        { episode: 529, chapter: 615, value: 'alive' },
         // Episode 569 adapts chapter 649: Decken lies in a palace prison cell
         // with Hody and the New Fish-Man Pirates' officers.
         { episode: 569, chapter: 649, value: 'imprisoned' },
@@ -732,6 +746,7 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 529,
+          chapter: 615,
           factions: ['independent'],
           value: {
             it: 'Olandese Volante, capitano',
@@ -797,8 +812,8 @@ export const fishManIsland: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Emerge dalle rocce degli abissi, una sagoma d’uomo grande quanto un kraken, e la ciurma che sorprende lo prende per un mostro marino. Obbedisce al capitano Van Der Decken, a cui si rivolge con tutto il rispetto, e bada alla rana pescatrice Lucetto come a un animale di casa, ricordandole ogni volta che le navi non si mangiano, se no il capitano si arrabbia. Quando il capitano dice di abbattere una nave, carica il pugno; quando dice di tirare, si mette a trainare l’Olandese Volante lontano dal pericolo.',
-        en: 'He rises out of the rocks of the deep, a man-shaped figure the size of a kraken, and the crew he surprises take him for a sea monster. He obeys Captain Vander Decken, whom he never names without a respectful “sir”, and minds the anglerfish Ankoro like a pet, forever reminding it that ships are not for eating, or the captain will be angry. When his captain says knock a ship down, he winds up his fist; when the captain says pull, he tows the Flying Dutchman out of harm’s way.',
+        it: 'Emerge dalle rocce degli abissi, una sagoma d’uomo grande quanto un kraken, e la ciurma che sorprende lo prende per un mostro marino. Obbedisce al capitano Van Der Decken e bada alla rana pescatrice Lucetto come a un animale di casa, ricordandole ogni volta che le navi non si mangiano, se no il capitano si arrabbia. Quando il capitano dice di abbattere una nave, carica il pugno; quando dice di tirare, si mette a trainare l’Olandese Volante lontano dal pericolo.',
+        en: 'He rises out of the rocks of the deep, a man-shaped figure the size of a kraken, and the crew he surprises take him for a sea monster. He obeys Captain Vander Decken and minds the anglerfish Ankoro like a pet, forever reminding it that ships are not for eating, or the captain will be angry. When his captain says knock a ship down, he winds up his fist; when the captain says pull, he tows the Flying Dutchman out of harm’s way.',
       },
       status: [{ episode: 526, value: 'alive' }],
       affiliation: [
@@ -868,11 +883,11 @@ export const fishManIsland: OnePieceSaga = {
       chronicle: fishManIslandChronicles.neptune,
       role: { it: 'Re del Regno di Ryugu', en: 'King of the Ryugu Kingdom' },
       log: {
-        it: 'Scende dal palazzo in groppa alla sua balena, senza guardie, e nella piazza la gente non lo ha mai visto di persona. Arrivando grida il proprio nome. È venuto per gli umani che lo squalo Megalo gli indica, e li invita al Palazzo di Ryugu.',
-        en: 'He rides down from the palace on his whale with no guards, and in the square below people have never seen him in person. He shouts his own name as he arrives. He has come for the humans the shark Megalo points out, and he invites them to the Ryugu Palace.',
+        it: 'Scende dal palazzo in groppa alla sua balena, senza guardie, e la gente resta sbalordita nel vederlo. Arrivando grida il proprio nome. È venuto per gli umani che lo squalo Megalo gli indica, e li invita al Palazzo di Ryugu.',
+        en: 'He rides down from the palace on his whale with no guards, and the locals are astonished to see him. He shouts his own name as he arrives. He has come for the humans the shark Megalo points out, and he invites them to the Ryugu Palace.',
       },
       status: [
-        { episode: 530, value: 'alive' },
+        { episode: 530, chapter: 611, value: 'alive' },
         // Episode 533 adapts chapter 614: Zoro beats him and the crew hold
         // him in chains as a hostage. Hody's crew take him over in 538.
         { episode: 533, chapter: 614, value: 'captured' },
@@ -883,6 +898,7 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 530,
+          chapter: 611,
           value: { it: 'Regno di Ryugu, re', en: 'Ryugu Kingdom, king' },
         },
       ],
@@ -967,8 +983,8 @@ export const fishManIsland: OnePieceSaga = {
       relationships: fishManIslandRelationships.manboshi,
       role: { it: 'Principe di Ryugu', en: 'Prince of Ryugu' },
       log: {
-        it: 'Arriva alla Baia delle Sirene con i due fratelli sulla gondola reale, in cerca di chi è entrato illegalmente sull’isola. Mentre i fratelli interrogano le sirene non riesce a stare fermo: dice che vuole restare a giocare e chiama tutti a ballare. Quando Kayme parte con la gondola e i Cappello di Paglia a bordo, resta alla baia con i fratelli.',
-        en: 'He comes to Mermaid Cove with his two brothers on the royal gondola, looking for whoever entered the island illegally. While his brothers question the mermaids he cannot keep still: he says he wants to stay and play, and calls on everyone to dance. When Camie takes off in the gondola with the Straw Hats aboard, he is left at the cove with his brothers.',
+        it: 'Arriva alla Baia delle Sirene con i due fratelli sulla gondola reale, in cerca di chi è entrato illegalmente sull’isola. Mentre i fratelli interrogano le sirene non riesce a stare fermo: chiama tutti a ballare. Quando Kayme parte con la gondola e i Cappello di Paglia a bordo, resta alla baia con i fratelli.',
+        en: 'He comes to Mermaid Cove with his two brothers on the royal gondola, looking for whoever entered the island illegally. While his brothers question the mermaids he cannot keep still: he calls on everyone to dance. When Camie takes off in the gondola with the Straw Hats aboard, he is left at the cove with his brothers.',
       },
       status: [{ episode: 529, value: 'alive' }],
       affiliation: [
@@ -997,11 +1013,11 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Princess of the Ryugu Kingdom',
       },
       log: {
-        it: 'È la figlia più piccola del re e l’unica femmina, una sirena alta quanto il salone che la ospita e pronta a piangere per un nonnulla. Da dieci anni non esce dalla torre in cui vive: le hanno detto che là fuori c’è qualcuno che la vuole morta e lei ha smesso di chiedere perché. Dalla finestra guarda un mare che non le è mai stato concesso.',
-        en: 'She is the king’s youngest child and his only daughter, a mermaid as tall as the hall that holds her and ready to cry at nothing at all. She has not left her tower in ten years: she was told that somebody out there wants her dead and she stopped asking why. From the window she watches a sea she has never been allowed into.',
+        it: 'È la figlia più piccola del re e l’unica femmina, una sirena gigantesca e pronta a piangere per un nonnulla. Quando lo squalo non tornava a casa, ha pianto senza sosta. Si sveglia con Rufy addosso, e gli chiede se anche lui è venuto a ucciderla.',
+        en: 'She is the king’s youngest child and his only daughter, a gigantic mermaid, ready to cry at nothing at all. While the shark was missing, she cried without stopping. She wakes to find Luffy on top of her, and asks him whether he too has come to take her life.',
       },
       status: [
-        { episode: 531, value: 'alive' },
+        { episode: 531, chapter: 618, value: 'alive' },
         // Episode 552 adapts chapter 632: caught in Hody's trap, she is brought
         // down in chains into Gyoncorde Plaza.
         { episode: 552, chapter: 632, value: 'captured' },
@@ -1010,7 +1026,7 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 553, chapter: 633, value: 'alive' },
       ],
       affiliation: [
-        { episode: 531, value: RYUGU_PRINCESS },
+        { episode: 531, chapter: 618, value: RYUGU_PRINCESS },
         {
           episode: 878,
           value: {
@@ -1048,15 +1064,15 @@ export const fishManIsland: OnePieceSaga = {
         en: 'He is the New Fish-Man Pirates’ assassin. He has octopus tentacles in place of legs, and carries a guardless katana in a sheath with long spots and a gourd. He is with Hammond among the sea monsters that block the entrance to Fish-Man Island while the Straw Hats are told to join the crew or be sunk. The Straw Hats get away by charging their ship into the island.',
       },
       status: [
-        { episode: 527, value: 'alive' },
+        { episode: 529, chapter: 610, value: 'alive' },
         // Episode 569 adapts chapter 649: Hyouzou lies in a palace prison cell
         // with Hody and the other leaders after the battle.
         { episode: 569, chapter: 649, value: 'imprisoned' },
       ],
       affiliation: [
         {
-          // The crew's assassin: a caption says so in 527, and ch. 610, p. 5, in the manga.
-          episode: 527,
+          // The crew's assassin: chapter 610, page 5, and episode 529.
+          episode: 529,
           chapter: 610,
           value: {
             it: 'Nuovi Pirati Uomini-Pesce, assassino',
@@ -1192,12 +1208,16 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Shark of the Ryugu Palace',
       },
       log: {
-        it: 'Nelle profondità, i Cappello di Paglia mettono al tappeto il kraken che lo teneva stretto, e lui si ferma davanti a loro come per ringraziarli. Ricompare sull’Isola degli Uomini-Pesce accanto al re, che gli chiede se sono davvero quelli giusti. Quando gli ordina di portarli, risponde con un verso allegro e parte con tutto il gruppo sul dorso verso il Palazzo di Ryugu, dove li aspetta un banchetto.',
-        en: 'Down in the deep, the Straw Hats knock out the kraken that had him in its grip, and he stops in front of them as if to say thank you. He turns up again on Fish-Man Island beside the king, who asks him whether these are really the right people. Told to carry them, he answers with a cheerful sound and sets off with the whole group on his back for the Ryugu Palace, where a feast is ready.',
+        it: 'Nelle profondità, i Cappello di Paglia mettono al tappeto il kraken che lo teneva stretto. Ricompare sull’Isola degli Uomini-Pesce accanto al re, che gli chiede se sono davvero quelli giusti. Sono loro, e il re li invita al Palazzo di Ryugu.',
+        en: 'Down in the deep, the Straw Hats knock out the kraken that had him in its grip. He turns up again on Fish-Man Island beside the king, who asks him whether these are really the right people. They are, and the king invites them to the Ryugu Palace.',
       },
-      status: [{ episode: 530, value: 'alive' }],
+      status: [{ episode: 530, chapter: 611, value: 'alive' }],
       affiliation: [
-        { episode: 530, value: { it: 'Regno di Ryugu', en: 'Ryugu Kingdom' } },
+        {
+          episode: 530,
+          chapter: 611,
+          value: { it: 'Regno di Ryugu', en: 'Ryugu Kingdom' },
+        },
         {
           episode: 531,
           value: {
@@ -1221,10 +1241,11 @@ export const fishManIsland: OnePieceSaga = {
         it: 'Studia la Foresta Marina, dove la corrente porta le navi che affondano intorno all’isola, ed è carpentiere come il fratello maggiore Tom. Dalle lettere di Kokoro sa che cosa è stato di Tom, e ha già sentito parlare di Franky e Iceburg. A Tom non somiglia per niente, e spiega che sull’Isola degli Uomini-Pesce i figli prendono spesso da un antenato lontano invece che dai genitori. Si offre di rivestire lui stesso la Thousand Sunny.',
         en: 'He studies the Sea Forest, where the tide carries the ships that sink around the island, and he is a shipwright like his elder brother Tom. Kokoro’s letters have told him what became of Tom, and about Franky and Iceburg. He looks nothing like Tom, and he explains that on Fish-Man Island children often take after a distant ancestor rather than their parents. He offers to coat the Thousand Sunny himself.',
       },
-      status: [{ episode: 535, value: 'alive' }],
+      status: [{ episode: 535, chapter: 616, value: 'alive' }],
       affiliation: [
         {
           episode: 535,
+          chapter: 616,
           value: {
             it: 'Carpentiere dell’Isola degli Uomini-Pesce; fratello minore di Tom',
             en: 'Shipwright of Fish-Man Island; Tom’s younger brother',
@@ -1248,10 +1269,11 @@ export const fishManIsland: OnePieceSaga = {
         it: 'Rimprovera il re come si fa con un ragazzino: è uscito dal palazzo da solo, senza scorta, proprio mentre il paese attraversa un momento delicato. Quando la principessa grida corre alla torre con le guardie, è sicuro di aver sentito una voce che non dovrebbe esserci e lascia perdere quando lei gli dice che era la sua pancia. Le spiega che i Cappello di Paglia verranno arrestati, sospettati di aver rapito le sirene scomparse e indicati da una predizione di madame Shirley, e gli dispiace mettere le corde a chi ha salvato Megalo. Allo scadere dei cinque minuti se ne va e ordina di chiudere la porta a doppia mandata.',
         en: 'He scolds the king the way one scolds a boy: he left the palace alone, with no escort, at the very moment the country is on edge. When the princess cries out he runs to her tower with the guards, is sure he heard a voice that should not be there, and lets it go when she tells him it was her stomach. He explains that the Straw Hats are to be arrested, suspected of carrying off the missing mermaids and named by a prediction of Madam Shyarly, and he is sorry to put ropes on the people who saved Megalo. When his five minutes are up he leaves, and orders the door locked tight.',
       },
-      status: [{ episode: 532, value: 'alive' }],
+      status: [{ episode: 532, chapter: 613, value: 'alive' }],
       affiliation: [
         {
           episode: 532,
+          chapter: 613,
           value: {
             it: 'Regno di Ryugu, ministro',
             en: 'Ryugu Kingdom, minister',
@@ -1301,17 +1323,18 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Captain of the Sun Pirates',
       },
       log: {
-        it: 'È un avventuriero uomo-pesce. Scala a mani nude la Red Line, entra da solo a Mary Geoise e libera migliaia di schiavi di ogni razza, anche se odia gli umani. Con gli uomini-pesce tra i liberati fonda una ciurma, e sui loro corpi trasforma il marchio dei Nobili in un sole.',
-        en: 'He is a fish-man adventurer. He climbs the Red Line with his bare hands, gets into Mary Geoise alone and frees thousands of slaves of every race, though he hates humans. With the fish-men among the freed he founds a crew, and on their bodies he turns the Nobles’ mark into a sun.',
+        it: 'È un avventuriero uomo-pesce. Scala a mani nude la Red Line, entra da solo a Mary Geoise e libera schiavi di ogni razza, anche se odia gli umani. Con gli uomini-pesce tra i liberati fonda una ciurma, e sui loro corpi trasforma il marchio dei Nobili in un sole.',
+        en: 'He is a fish-man adventurer. He climbs the Red Line with his bare hands, gets into Mary Geoise alone and frees slaves of every race, though he hates humans. With the fish-men among the freed he founds a crew, and on their bodies he turns the Nobles’ mark into a sun.',
       },
       status: [
         // Dead before he is met: the show says so at 528 and 530, and he is
         // seen only in the flashback.
-        { episode: 540, value: 'deceased' },
+        { episode: 540, chapter: 620, value: 'deceased' },
       ],
       affiliation: [
         {
           episode: 540,
+          chapter: 620,
           value: {
             it: 'Pirati del Sole, capitano',
             en: 'Sun Pirates, captain',
@@ -1388,10 +1411,11 @@ export const fishManIsland: OnePieceSaga = {
         it: 'Sbuffa mentre il re viene rimproverato per le sue uscite senza scorta, e quando arriva la notizia della predizione è lui a dichiarare in arresto i Cappello di Paglia: la loro resistenza, dice, è il prologo del futuro annunciato. Legato dopo la sconfitta, spiega a Nami che con un Log Pose così semplice il Nuovo Mondo non si attraversa, e concede a Zoro che offrire un tè e parlare sarebbe forse stata una strada. Quando nel palazzo compaiono Van Der Decken e Hody, accusa la ciurma di essere loro complice. Anni prima avrebbe voluto che la regina Otohime facesse i suoi discorsi in video, e il giorno in cui lei parlò ubriaca a tutto il regno fu lui a correre ad avvertirla.',
         en: 'He groans along while the king is scolded for slipping out without an escort, and when word of the prediction arrives it is he who declares the Straw Hats under arrest: their resistance, he says, is the prologue of the future foretold. Tied up after the defeat, he tells Nami that a Log Pose that simple will never cross the New World, and grants Zoro that offering tea and talking might have been one way. When Vander Decken and Hody turn up in the palace, he accuses the crew of being in league with them. Years before, he wished the queen, Otohime, would give her speeches by video, and on the day she spoke drunk to the whole kingdom it was he who ran to warn her.',
       },
-      status: [{ episode: 544, value: 'alive' }],
+      status: [{ episode: 544, chapter: 626, value: 'alive' }],
       affiliation: [
         {
           episode: 544,
+          chapter: 626,
           value: {
             it: 'Regno di Ryugu, ministro',
             en: 'Ryugu Kingdom, minister',

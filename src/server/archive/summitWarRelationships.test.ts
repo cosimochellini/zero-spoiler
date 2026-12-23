@@ -45,6 +45,19 @@ describe.each(LOCALES)('Summit War verified story events in %s', (locale) => {
     }
   })
 
+  // Mr. 3 says his real name at 433/532; Saldeath's page opens at 431/530.
+  it.each([ep(432), ch(531)])(
+    'calls Mr. 3 by his agent name while Saldeath hunts him, at %j',
+    (bookmark) => {
+      for (const target of ['buggy', 'mr-3']) {
+        const summary = pair('saldeath', target, bookmark)?.summary
+
+        expect(summary).toContain(label('Mr. 3', 'Mr. Three'))
+        expect(summary).not.toContain('Galdino')
+      }
+    },
+  )
+
   it('keeps the prison promotions exclusive to manga cover stories', () => {
     expect(pair('hannyabal', 'magellan', ch(660))?.type).toBe(
       label('Superior', 'Superiore'),

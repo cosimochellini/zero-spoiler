@@ -286,8 +286,8 @@ export const HEAVENS_ARENA_PLACES: Record<
     region: 'mainland',
     arc: 'heavens-arena-arc',
     landmark: {
-      it: 'Il ring del 200º piano, lastricato di pietra',
-      en: 'The stone-tiled ring of the 200th floor',
+      it: 'La torre che si alza sopra la città',
+      en: 'The tower rising above the city',
     },
     log: {
       it: 'Killua porta Gon fin lì in dirigibile: devono allenarsi e guadagnare prima di settembre, e il viaggio li ha lasciati senza un soldo. La torre è il quarto edificio più alto del mondo. Gon e Killua si mettono nella lunga fila di chi aspetta di combattere: per entrare basta battere un avversario, e più si sale di piano più si guadagna. I nuovi iscritti combattono su sedici piccoli ring in un’unica grande sala. Killua c’è già stato: suo padre ce lo ha lasciato a sei anni senza soldi, e gli ci sono voluti due anni per arrivare al 200º piano. Al primo incontro Gon manda a volare l’avversario con una spinta, e l’arbitro lo manda al 50º piano. I lottatori forti come Hisoka, dice Killua, si trovano molto più in alto.',

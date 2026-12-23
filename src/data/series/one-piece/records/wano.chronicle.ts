@@ -788,12 +788,12 @@ export const wanoChronicles = {
       episode: 1080,
       value: {
         title: {
-          it: 'Una firma sulle fotografie',
-          en: 'A name on the photographs',
+          it: 'Chi ha mandato la fotografia',
+          en: 'Who sent the photograph',
         },
         body: {
-          it: 'Sul tetto della cupola del teschio, [[monkey-d-luffy|Rufy]] e [[kaido|Kaido]] si battono quando un agente mascherato del CP0 sale fin lassù, con l’ordine dei Cinque Anziani di eliminare Cappello di Paglia prima che quel duello lo renda troppo pericoloso, e si getta addosso a Rufy nel momento sbagliato. Kaido, privato del suo scontro, non glielo perdona. Il nome dell’agente arriva al mondo solo più tardi, in una redazione di giornale dove ristampano di corsa le fotografie che “Guernica-sama del CP-0” ha fatto a Wano: dal Cipher Pol non si è più saputo niente.',
-          en: 'On the roof of the Skull Dome, [[monkey-d-luffy|Luffy]] and [[kaido|Kaido]] are fighting when a masked CP0 agent climbs all the way up, carrying the Five Elders’ order to erase Straw Hat before that duel makes him too dangerous, and throws himself at Luffy at the worst moment. Kaido, robbed of his fight, does not forgive it. The agent’s name reaches the world only later, in a newspaper office hurrying to reprint the photographs “Guernica-sama of CP-0” took in Wano: nothing has been heard from Cipher Pol since.',
+          it: 'Sul tetto della cupola del teschio, [[monkey-d-luffy|Rufy]] e [[kaido|Kaido]] si battono quando un agente mascherato del CP0 sale fin lassù, con l’ordine dei Cinque Anziani di eliminare Cappello di Paglia prima che quel duello lo renda troppo pericoloso, e si getta addosso a Rufy nel momento sbagliato. Kaido, privato del suo scontro, non glielo perdona. Il nome dell’agente si sente solo più tardi, quando un marine riferisce a uno dei Cinque Anziani che la fotografia di Rufy l’ha mandata Guernica, del CP0.',
+          en: 'On the roof of the Skull Dome, [[monkey-d-luffy|Luffy]] and [[kaido|Kaido]] are fighting when a masked CP0 agent climbs all the way up, carrying the Five Elders’ order to erase Straw Hat before that duel makes him too dangerous, and throws himself at Luffy at the worst moment. Kaido, robbed of his fight, does not forgive it. The agent’s name is heard only later, when a Marine tells one of the Five Elders that the photograph of Luffy was sent in by Guernica of CP0.',
         },
       },
     },
@@ -859,7 +859,7 @@ export const wanoChronicles = {
       episode: 1076,
       chapter: 1049,
       value: {
-        title: { it: 'L’ultima testa', en: 'The last head' },
+        title: { it: 'Dopo tanto tempo', en: 'After so long' },
         body: {
           it: 'Libero dal chiodo di kairoseki, a [[kurozumi-orochi|Orochi]] resta una sola testa di serpente, e vuole portarsi dietro [[kozuki-hiyori|Hiyori]]: berranno di nuovo insieme nella prossima vita, dice, e nessuno deve prendere alla leggera il rancore dei Kurozumi. Denjiro raggiunge il deposito del tesoro in tempo e gli taglia quell’ultima testa. Poi stringe Hiyori tra le braccia. Ha sopportato tanto, le dice, e per così tanto tempo. Per anni l’ha cresciuta nella capitale sotto un altro nome, e ha nascosto il proprio dietro un altro volto.',
           en: 'Freed of the seastone nail, [[kurozumi-orochi|Orochi]] has one serpent head left, and he means to take [[kozuki-hiyori|Hiyori]] with him: they will drink together again in the next life, he says, and nobody should take the Kurozumi grudge lightly. Denjiro reaches the treasure repository in time and cuts that last head off. Then he takes Hiyori in his arms. She has endured a great deal, he tells her, and for such a long time. For years he raised her in the capital under another name, and hid his own behind another face.',
@@ -870,6 +870,7 @@ export const wanoChronicles = {
   'kozuki-sukiyaki': [
     {
       episode: 960,
+      chapter: 960,
       value: {
         title: { it: 'Un avviso di ripudio', en: 'A notice of disavowal' },
         body: {
@@ -880,11 +881,12 @@ export const wanoChronicles = {
     },
     {
       episode: 965,
+      chapter: 965,
       value: {
         title: { it: 'Il reggente dello shogun', en: 'The shogun’s proxy' },
         body: {
-          it: 'Anni prima un uomo con il volto di [[kozuki-oden|Oden]] si presentò al castello e chiese a Sukiyaki di accogliere [[kurozumi-orochi|Orochi]], che lavorava sodo, sapeva preparare medicine ed era per lui come un fratello minore; Sukiyaki lo accolse. Non era Oden ma la vecchia che aveva trovato Orochi, che può prendere il volto di chiunque. Anni dopo lo shogun, gravemente malato, convoca i daimyo di ogni regione: sarà Oden, lontano per mare, a succedergli, e finché Oden non torna Orochi governerà al suo posto come reggente. I daimyo non possono opporsi alla decisione dello shogun. Poco tempo dopo, la notizia della morte di Sukiyaki si sparge per tutto il Paese di Wano.',
-          en: 'Years before, a man with [[kozuki-oden|Oden]]’s face came to the castle and asked Sukiyaki to take in [[kurozumi-orochi|Orochi]], who worked hard, could prepare medicine and was like a little brother to him; Sukiyaki welcomed him. It was not Oden but the old woman who had found Orochi, who can wear anyone’s face. Years later the shogun, gravely ill, summons the daimyo of every region: Oden, away at sea, is to succeed him, and until Oden returns Orochi will rule in his place as proxy. The daimyo cannot refuse the shogun’s decision. Not long afterwards, news of Sukiyaki’s death spreads across Wano.',
+          it: 'Anni prima un uomo con il volto di [[kozuki-oden|Oden]] si presenta al castello e chiede a Sukiyaki di prendere [[kurozumi-orochi|Orochi]] al suo servizio; Sukiyaki accetta. Non è Oden ma la vecchia che ha trovato Orochi: lei può prendere il volto di chiunque. Anni dopo, con il volto dello shogun malato, è lei a parlare ai daimyo: sarà Oden, lontano per mare, a succedergli, e finché Oden non torna Orochi governerà al suo posto come reggente. I daimyo credono che sia la decisione dello shogun. Poi la notizia della morte di Sukiyaki si sparge per tutto il Paese di Wano.',
+          en: 'Years before, a man with [[kozuki-oden|Oden]]’s face comes to the castle and asks Sukiyaki to take [[kurozumi-orochi|Orochi]] into his service; Sukiyaki agrees. It is not Oden but the old woman who found Orochi, who can wear anyone’s face. Years later, wearing the face of the ailing shogun, it is she who speaks to the daimyo: Oden, away at sea, is to succeed him, and until Oden returns Orochi will rule in his place as proxy. The daimyo take it for the shogun’s decision. Then news of Sukiyaki’s death spreads across Wano.',
         },
       },
     },
@@ -909,8 +911,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il daimyo con la volpe', en: 'The daimyo with the fox' },
         body: {
-          it: '[[kawamatsu|Kawamatsu]] racconta la storia di Ringo: come la vicina Hakumai, la regione del nord era governata dal clan Shimotsuki, famoso per la sua tempra, e il suo daimyo, Shimotsuki Ushimaru, si vedeva sempre in compagnia di una volpe. [[kaido|Kaido]] ha distrutto Ringo come ha distrutto le altre regioni. Anni dopo Kawamatsu ha ritrovato quella volpe, [[gyukimaru|Onimaru]], che da sola respingeva ancora i ladri di tombe alle Tombe Eterne, dove ogni morto riposa sotto la spada che ha portato fin dalla nascita. Sorvegliava la tomba del suo defunto padrone, e alla fine ha lasciato che Kawamatsu raccogliesse quelle spade per la battaglia che verrà.',
-          en: '[[kawamatsu|Kawamatsu]] tells the story of Ringo: like neighbouring Hakumai, the northern region was governed by the Shimotsuki Clan, famous for their toughness, and its daimyo, Shimotsuki Ushimaru, was always seen in the company of a fox. [[kaido|Kaido]] destroyed Ringo as he destroyed the other regions. Years later Kawamatsu found that fox, [[gyukimaru|Onimaru]], still fighting off grave robbers alone at the Eternal Graves, where each of the dead lies under the sword they carried from birth. It was guarding its late master’s grave, and in the end it let Kawamatsu gather those swords for the battle to come.',
+          it: '[[kawamatsu|Kawamatsu]] racconta la storia di Ringo: come la vicina Hakumai, la regione del nord era governata dal clan Shimotsuki, e il suo daimyo, Shimotsuki Ushimaru, aveva una volpe come compagna. Anni dopo la morte del daimyo, Kawamatsu ha ritrovato quella volpe, [[gyukimaru|Onimaru]], che da sola respingeva ancora i ladri di tombe alle Tombe Eterne, dove ogni tomba è segnata dalla spada di chi vi riposa. Alla fine la volpe ha lasciato che Kawamatsu raccogliesse quelle spade per la battaglia che verrà.',
+          en: '[[kawamatsu|Kawamatsu]] tells the story of Ringo: like neighbouring Hakumai, the northern region was governed by the Shimotsuki Clan, and its daimyo, Shimotsuki Ushimaru, had a fox for a companion. Years after the daimyo’s death, Kawamatsu found that fox, [[gyukimaru|Onimaru]], still fighting off grave robbers alone at the Eternal Graves, where each grave is marked by the sword of the one who lies there. In the end the fox let Kawamatsu gather those swords for the battle to come.',
         },
       },
     },
@@ -949,7 +951,7 @@ export const wanoChronicles = {
     {
       episode: 1009,
       value: {
-        title: { it: 'Un colpo solo', en: 'A single blow' },
+        title: { it: 'Il colpo di Yamato', en: 'Yamato’s blow' },
         body: {
           it: 'Nella torre dove [[yamato|Yamato]] sta sfondando gli scudi della fanteria corazzata, [[sasaki|Sasaki]] si prepara ad affrontarlo di persona. Non ne ha il tempo: nella sala piombano [[franky|Franky]] e, dietro di lui, Hatcha, ancora all’inseguimento del suo robot. Yamato affronta il gigante e lo abbatte con un colpo solo. Poi scappa con [[shinobu|Shinobu]] e [[momonosuke|Momonosuke]], mentre Sasaki manda una squadra a inseguirli e la sua fanteria si prepara a combattere Franky. Hatcha resta a terra.',
           en: 'In the tower where [[yamato|Yamato]] is breaking through the shields of the armoured division, [[sasaki|Sasaki]] gets ready to fight him himself. He never gets the chance: [[franky|Franky]] bursts in, and behind him Hatcha, still chasing his robot. Yamato takes on the giant and brings him down with a single blow. Then he escapes with [[shinobu|Shinobu]] and [[momonosuke|Momonosuke]], while Sasaki sends a squad after them and his armoured division turns to fight Franky. Hatcha stays down.',
@@ -1702,7 +1704,7 @@ export const wanoChronicles = {
       episode: 1000,
       chapter: 990,
       value: {
-        title: { it: 'Di nuovo libero', en: 'Free again' },
+        title: { it: 'Liberato dall’esplosione', en: 'Freed by the blast' },
         body: {
           it: 'Il colpo di [[charlotte-linlin|Big Mom]] distrugge l’albero a cui Sasaki è incatenato, e lui non è più prigioniero. I suoi uomini lo trovano lì. L’uomo che aveva preso per [[kyoshiro|Kyoshiro]], racconta loro, lo ha tradito: è uno dei Nove Foderi Rossi di [[kozuki-oden|Oden]].',
           en: '[[charlotte-linlin|Big Mom]]’s blast destroys the tree Sasaki is chained to, and he is no longer held. His men find him there. The man he took for [[kyoshiro|Kyoshiro]], he tells them, has betrayed him: he is one of [[kozuki-oden|Oden]]’s Nine Red Scabbards.',

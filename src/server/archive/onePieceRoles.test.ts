@@ -82,6 +82,20 @@ const ROLES: { changes: Change[]; id: string }[] = [
     ],
   },
   {
+    id: 'wyper',
+    changes: [
+      {
+        episode: 165,
+        chapter: 251,
+        from: role('Guerriero shandia', 'Shandia warrior'),
+        to: role(
+          'Capo dei guerrieri shandia',
+          'Leader of the Shandia warriors',
+        ),
+      },
+    ],
+  },
+  {
     id: 'morgan',
     changes: [
       {
@@ -183,7 +197,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         episode: 64,
         chapter: 107,
         onRecordChapter: true,
-        from: role('Sedicente re', 'Self-styled king'),
+        from: role('Cacciatore di balene', 'Whale hunter'),
         to: role('Agente di Baroque Works', 'Baroque Works agent'),
       },
     ],
@@ -553,6 +567,18 @@ const ROLES: { changes: Change[]; id: string }[] = [
     ],
   },
   {
+    id: 'jabra',
+    changes: [{ episode: 1117, chapter: 1083, from: CP9_AGENT, to: CP0_AGENT }],
+  },
+  {
+    id: 'kumadori',
+    changes: [{ episode: 1117, chapter: 1083, from: CP9_AGENT, to: CP0_AGENT }],
+  },
+  {
+    id: 'fukurou',
+    changes: [{ episode: 1117, chapter: 1083, from: CP9_AGENT, to: CP0_AGENT }],
+  },
+  {
     id: 't-bone',
     changes: [
       {
@@ -635,7 +661,10 @@ const ROLES: { changes: Change[]; id: string }[] = [
       {
         episode: 529,
         chapter: 608,
-        from: role('Sirena del Takoyaki 8', 'Mermaid of Takoyaki 8'),
+        from: role(
+          'Sirena del banco di takoyaki',
+          'Mermaid of the takoyaki stand',
+        ),
         to: role('Cameriera del Caffè delle Sirene', 'Mermaid Café waitress'),
       },
     ],
@@ -655,6 +684,20 @@ const ROLES: { changes: Change[]; id: string }[] = [
     ],
   },
   {
+    id: 'jack',
+    changes: [
+      {
+        episode: 912,
+        chapter: 921,
+        from: role('Braccio destro di Kaido', 'Kaido’s right-hand man'),
+        to: role(
+          'All-Star dei Pirati delle Cento Bestie',
+          'Beasts Pirates All-Star',
+        ),
+      },
+    ],
+  },
+  {
     id: 'emporio-ivankov',
     changes: [
       {
@@ -662,8 +705,8 @@ const ROLES: { changes: Change[]; id: string }[] = [
         chapter: 548,
         from: role('Sovrano del livello 5.5', 'Ruler of level 5.5'),
         to: role(
-          'Comandante dell’Armata Rivoluzionaria',
-          'Revolutionary Army commander',
+          'Uno dei capi dell’Armata Rivoluzionaria',
+          'One of the leaders of the Revolutionary Army',
         ),
       },
     ],
@@ -715,6 +758,18 @@ const ROLES: { changes: Change[]; id: string }[] = [
           'Vicecapitano dei Pirati del Sole',
           'Vice captain of the Sun Pirates',
         ),
+      },
+    ],
+  },
+  // #2340: a reindeer who assists Kureha at 83/134; he tends Nami at 84/140.
+  {
+    id: 'tony-tony-chopper',
+    changes: [
+      {
+        episode: 84,
+        chapter: 140,
+        from: role('Assistente della dottoressa', 'Doctor’s assistant'),
+        to: role('Medico', 'Doctor'),
       },
     ],
   },

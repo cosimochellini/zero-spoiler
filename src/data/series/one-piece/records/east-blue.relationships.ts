@@ -328,7 +328,7 @@ const retained = {
     },
     summary: {
       en: 'Usopp makes Nami’s Clima-Tact, which she uses against Miss Doublefinger.',
-      it: 'Usop costruisce il Clima-Tact di Nami, che lei usa contro Miss Doublefinger.',
+      it: 'Usop costruisce il Clima-Tact di Nami, che lei usa contro Miss Double Finger.',
     },
   },
   usoppKayaFriend: {
@@ -2892,7 +2892,7 @@ export const eastBlueRelationships = {
     },
     {
       episode: 441,
-      chapter: 540,
+      chapter: 539,
       value: [
         retained.monkeyDDragonMonkeyDLuffySon,
         retained.monkeyDDragonEmporioIvankovRevolutionaryComrade,

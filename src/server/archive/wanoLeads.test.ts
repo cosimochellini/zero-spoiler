@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { opCharacterPage } from '~/test/archive'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -105,6 +106,24 @@ const STORIES = [
     chapter: 1048,
   },
   {
+    owner: 'kozuki-sukiyaki',
+    en: 'A notice of disavowal',
+    episode: 960,
+    chapter: 960,
+  },
+  {
+    owner: 'kozuki-sukiyaki',
+    en: 'The shogun’s proxy',
+    episode: 965,
+    chapter: 965,
+  },
+  {
+    owner: 'kozuki-sukiyaki',
+    en: 'The tengu’s secret room',
+    episode: 1080,
+    chapter: 1053,
+  },
+  {
     owner: 'page-one',
     en: 'Hunting the soba seller',
     episode: 923,
@@ -162,7 +181,7 @@ const STORIES = [
   { owner: 'black-maria', en: 'The demon', episode: 1044, chapter: 1021 },
   { owner: 'sasaki', en: 'The six arrive', episode: 982, chapter: 980 },
   { owner: 'sasaki', en: 'Chained to a tree', episode: 989, chapter: 982 },
-  { owner: 'sasaki', en: 'Free again', episode: 1000, chapter: 990 },
+  { owner: 'sasaki', en: 'Freed by the blast', episode: 1000, chapter: 990 },
   {
     owner: 'sasaki',
     en: 'In the right-brain tower',
@@ -225,7 +244,15 @@ const CAPTURES: [owner: string, steps: Step[]][] = [
   [
     'sanji',
     [
-      ['alive', 20, 53],
+      ['alive', 20, 43],
+      ['captured', 347, 453],
+      ['alive', 353, 458],
+      ['captured', 580, 656],
+      ['alive', 582, 657],
+      ['captured', 640, 712],
+      ['alive', 641, 712],
+      ['captured', 842, 871],
+      ['alive', 843, 872],
       ['captured', 1011, 997],
       ['alive', 1021, 1005],
     ],
@@ -262,6 +289,37 @@ describe('the Wano captures', () => {
     expect(step?.gate).toStrictEqual({
       revealedAtEpisode: 937,
       revealedAtChapter: 940,
+    })
+  })
+})
+
+// Kin’emon says in episode 912 that Ashura is the bandit Shutenmaru; the manga
+// shows the bandit in chapter 921 but names him Ashura only in 924 (#2258).
+describe('Ashura Doji as Shutenmaru', () => {
+  it.each(['affiliation', 'epithet', 'status'] as const)(
+    'waits for 912/924 in his %s',
+    (field) => {
+      const step = archive
+        .datedOf(recordIn(archive, 'ashura-doji'), field)
+        .find(({ gate }) => gate.revealedAtEpisode > 910)
+
+      expect(step?.gate).toStrictEqual({
+        revealedAtEpisode: 912,
+        revealedAtChapter: 924,
+      })
+    },
+  )
+
+  it.each([
+    { mode: 'episode', episode: 911 },
+    { mode: 'chapter', chapter: 923 },
+  ] as const)('shows none of it at %o', (bookmark) => {
+    expect(
+      opCharacterPage('ashura-doji', bookmark, 'en')?.detail.facts,
+    ).toStrictEqual({
+      mode: 'facts',
+      origin: 'Wano Country',
+      status: 'unknown',
     })
   })
 })

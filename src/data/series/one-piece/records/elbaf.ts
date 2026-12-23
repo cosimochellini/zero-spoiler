@@ -204,7 +204,17 @@ export const elbaf: OnePieceSaga = {
       revealedAtEpisode: 1166,
       // Chapter rounded up to the one that names this knight’s fruit.
       revealedAtChapter: 1137,
-      name: { it: 'Manmayer Gunko', en: 'Manmayer Gunko' },
+      name: { it: 'Gunko', en: 'Gunko' },
+      // Her family, told one episode after her name.
+      shortNames: {
+        add: [
+          {
+            episode: 1167,
+            chapter: 1137,
+            name: { it: 'Manmayer', en: 'Manmayer' },
+          },
+        ],
+      },
       summary: {
         it: 'Una donna incappucciata sbarcata su Erbaf accanto a un altro intruso incappucciato, che ferisce le guardie con strisce di stoffa simili a bende ed è venuta come Cavaliere di Dio a reclutare Loki.',
         en: 'A hooded woman who lands on Elbaph beside another hooded intruder, cuts down the guards with bandage-like strips of cloth, and has come as a Knight of God to recruit Loki.',
@@ -280,8 +290,8 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1143,
       name: { it: 'Rimoshifu Killingham', en: 'Rimoshifu Killingham' },
       summary: {
-        it: 'Un Cavaliere di Dio evocato su Erbaf nella forma di una bestia, un kirin cornuto, metà cervo e metà cavallo, e di fretta perché è in ritardo.',
-        en: 'A Knight of God summoned to Elbaph in the shape of a beast, a horned kirin, half deer and half horse, and in a hurry because he is late.',
+        it: 'Un Cavaliere di Dio evocato su Erbaf con la testa di una bestia cornuta su un corpo da uomo, e di fretta perché è in ritardo.',
+        en: 'A Knight of God summoned to Elbaph with the head of a horned beast on a man’s body, and in a hurry because he is late.',
       },
       visual: { art: 'rimoshifu-killingham', tint: 'ice' },
     },
@@ -541,13 +551,20 @@ export const elbaf: OnePieceSaga = {
         { episode: 1166, factions: ['knights-of-god'], value: KNIGHTS },
       ],
       devilFruit: [{ episode: 1167, value: ['arrow-arrow-fruit'] }],
+      epithet: [
+        {
+          episode: 1167,
+          chapter: 1137,
+          value: { it: 'Manmayer Gunko', en: 'Manmayer Gunko' },
+        },
+      ],
     },
     'harald': {
       relationships: elbafRelationships.harald,
       role: { it: 'Re di Erbaf', en: 'King of Elbaph' },
       log: {
-        it: 'Era il re di Erbaf, e oggi di lui resta un grande ritratto che i giganti guardano ancora con rispetto. Nel dipinto ha il volto severo e due grandi cicatrici dove un tempo aveva le corna, strappate da lui stesso, e i giganti ne parlano abbassando la voce. Tutta Erbaf dice che a ucciderlo è stato suo figlio Loki.',
-        en: 'He was the King of Elbaph, and today what remains of him is a great portrait the giants still look at with respect. In the painting his face is stern, with two great scars where his horns once were, torn out by his own hand, and the giants lower their voices when they speak of him. All of Elbaph says it was his son Loki who killed him.',
+        it: 'Era il re di Erbaf, e oggi di lui resta un grande ritratto nel castello abbandonato. Nel dipinto ha il volto severo e due grandi cicatrici dove un tempo aveva le corna, strappate da lui stesso. Tutta Erbaf dice che a ucciderlo è stato suo figlio Loki.',
+        en: 'He was the King of Elbaph, and today what remains of him is a great portrait in the abandoned castle. In the painting his face is stern, with two great scars where his horns once were, torn out by his own hand. All of Elbaph says it was his son Loki who killed him.',
       },
       status: [{ episode: 1167, value: 'deceased' }],
       affiliation: [
@@ -585,8 +602,8 @@ export const elbaf: OnePieceSaga = {
         en: 'Figarland Shamrock’s sword',
       },
       log: {
-        it: 'Shamrock la porta al fianco come una spada qualunque, finché non decide di usarla. Allora la lama diventa un cane rosso a tre teste con le spade tra le fauci, e anche dopo che Shamrock è volato via le teste continuano a tornare indietro per colpire Loki. Shamrock lo lascia lì a finire il lavoro.',
-        en: 'Shamrock wears it at his hip like any other sword, until he decides to use it. Then the blade becomes a red three-headed dog with swords in its jaws, and even after Shamrock has flown off its heads keep circling back to strike Loki. Shamrock leaves it there to finish the job.',
+        it: 'Shamrock la porta al fianco come una spada qualunque, finché non decide di usarla. Allora la lama diventa un cane a tre teste con le spade tra le fauci, e anche dopo che Shamrock è volato via le teste tornano indietro e trafiggono Loki. Shamrock lo lascia lì a finire il lavoro.',
+        en: 'Shamrock wears it at his hip like any other sword, until he decides to use it. Then the blade becomes a three-headed dog with swords in its jaws, and even after Shamrock has flown off its heads circle back and stab Loki. Shamrock leaves it there to finish the job.',
       },
       status: [{ episode: 1168, value: 'alive' }],
       affiliation: [
@@ -648,8 +665,8 @@ export const elbaf: OnePieceSaga = {
       relationships: elbafRelationships['rimoshifu-killingham'],
       role: KNIGHT_ROLE,
       log: {
-        it: 'Il cerchio magico lo evoca su Erbaf quando meno se lo aspetta, e arriva non come un uomo ma come una bestia: un kirin cornuto, metà cervo e metà cavallo, già in ritardo. Porta a Shamrock l’ordine di tornare a Marijoa, dove dopo il Reverie tutto va a pezzi. Poi resta con gli altri per il gioco del comandante.',
-        en: 'The magic circle summons him to Elbaph when he least expects it, and he arrives not as a man but as a beast: a horned kirin, half deer and half horse, already late. He brings Shamrock the order to return to Mary Geoise, where everything has been falling apart since the Levely. Then he stays with the others for the commander’s game.',
+        it: 'Il cerchio magico lo evoca su Erbaf quando meno se lo aspetta, e arriva con la testa di una bestia cornuta su un corpo da uomo, già in ritardo. Porta a Shamrock l’ordine di tornare a Marijoa, dove dopo il Reverie tutto va a pezzi. Poi resta con gli altri per il gioco del comandante.',
+        en: 'The magic circle summons him to Elbaph when he least expects it, and he arrives with the head of a horned beast on a man’s body, already late. He brings Shamrock the order to return to Mary Geoise, where everything has been falling apart since the Levely. Then he stays with the others for the commander’s game.',
       },
       status: [{ episode: 1170, value: 'alive' }],
       affiliation: [
@@ -668,13 +685,14 @@ export const elbaf: OnePieceSaga = {
       relationships: elbafRelationships.ragnir,
       role: { it: 'Martello da guerra di Loki', en: 'Loki’s warhammer' },
       log: {
-        it: 'È il martello da guerra di Loki, un maglio enorme che sta accanto al principe incatenato fin dalla prima volta che Rufy lo trova. Appena le catene si aprono, Loki si rimette in piedi con il martello in mano. Hajrudin, arrivato troppo tardi, lo supplica di lasciarlo andare.',
-        en: 'It is Loki’s warhammer, an enormous maul that has stood beside the chained prince since the first time Luffy found him. As soon as the chains come off, Loki gets to his feet with it in hand. Hajrudin, arriving too late, begs him to let it go.',
+        it: 'È il martello da guerra di Loki, un maglio enorme che sta accanto al principe incatenato fin dalla prima volta che Rufy lo trova. Appena gli resta una sola manetta, Loki si rimette in piedi con il martello in mano. Hajrudin, arrivato troppo tardi, lo supplica di lasciarlo andare.',
+        en: 'It is Loki’s warhammer, an enormous maul that has stood beside the chained prince since the first time Luffy found him. As soon as only one cuff is left on him, Loki gets to his feet with it in hand. Hajrudin, arriving too late, begs him to let it go.',
       },
-      status: [{ episode: 1171, value: 'alive' }],
+      status: [{ episode: 1171, chapter: 1141, value: 'alive' }],
       affiliation: [
         {
           episode: 1171,
+          chapter: 1141,
           value: { it: 'Martello da guerra di Loki', en: 'Loki’s warhammer' },
         },
       ],
@@ -687,12 +705,16 @@ export const elbaf: OnePieceSaga = {
         en: 'Walrus School principal',
       },
       log: {
-        it: 'È il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Guerrieri Giganti e che ora bada ai bambini. Sonnecchia alla finestra mentre i bambini giocano, ma le voci che lo vogliono ex guerriero si rivelano vere. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
-        en: 'He is the principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now looks after the children. He dozes at his window while the children play, but the rumours that he was once a warrior prove true. When a giant serpent tears into the school he charges it with his hammer and has the horn sounded across the country.',
+        it: 'È il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Guerrieri Giganti e che ora bada ai bambini. I bambini hanno sentito dire che un tempo era un guerriero, ed è vero. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
+        en: 'He is the principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now looks after the children. The children have heard that he was once a warrior, and it is true. When a giant serpent tears into the school he charges it with his hammer and has the horn sounded across the country.',
       },
-      status: [{ episode: 1172, value: 'alive' }],
+      status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
       affiliation: [
-        { episode: 1172, value: WALRUS_SCHOOL('preside', 'principal') },
+        {
+          episode: 1172,
+          chapter: 1142,
+          value: WALRUS_SCHOOL('preside', 'principal'),
+        },
       ],
       origin: [
         { episode: 1172, chapter: 1142, place: 'elbaf-island', value: ELBAF },
@@ -708,10 +730,11 @@ export const elbaf: OnePieceSaga = {
         it: 'Alla Scuola Walrus insegna ginnastica. Dopo che un serpente gigante attacca la scuola lo trovano gravemente ferito, e quando gli chiedono cosa sia successo parla solo degli alunni. È lui ad avvertire Sauro di non toccare i bambini che camminano nel sonno verso la spiaggia.',
         en: 'At the Walrus School he teaches gym. After a giant serpent attacks the school he is found badly hurt, and when asked what happened he talks only about the pupils. It is he who warns Saul not to touch the children sleepwalking toward the beach.',
       },
-      status: [{ episode: 1172, value: 'alive' }],
+      status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
       affiliation: [
         {
           episode: 1172,
+          chapter: 1142,
           value: WALRUS_SCHOOL('insegnante di ginnastica', 'gym teacher'),
         },
       ],
@@ -728,10 +751,11 @@ export const elbaf: OnePieceSaga = {
         it: 'Insegna matematica alla Scuola Walrus, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere nel Mondo Sotterraneo, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
         en: 'He teaches maths at the Walrus School, alongside the other teachers the crew meets among the tree’s branches. He is the one who raises the alarm in the staff room: a giant serpent that should live in the Underworld is tearing the school apart. His colleagues ask who will protect the children while the chiefs are called.',
       },
-      status: [{ episode: 1172, value: 'alive' }],
+      status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
       affiliation: [
         {
           episode: 1172,
+          chapter: 1142,
           value: WALRUS_SCHOOL('insegnante di matematica', 'maths teacher'),
         },
       ],

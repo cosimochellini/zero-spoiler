@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
+import { OP_ARCHIVE, opReaderFor } from '~/test/archive'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
+
+import { chronicleOf } from './chronicle.server'
 
 const { archive } = loadedSeries('one-piece')
 
@@ -400,7 +403,7 @@ const STORIES = [
   },
   {
     owner: 'charlotte-mont-dor',
-    en: 'The Prisoner Library',
+    en: 'A call from Big Mom',
     episode: 812,
     chapter: 855,
   },
@@ -450,6 +453,7 @@ const STORIES = [
     episode: 819,
     chapter: 852,
   },
+  { owner: 'vinsmoke-reiju', en: 'Fake cuffs', episode: 820, chapter: 852 },
   {
     owner: 'vinsmoke-reiju',
     en: 'Through the infirmary window',
@@ -521,8 +525,8 @@ const STORIES = [
   { owner: 'jack', en: 'A storm over Kuri', episode: 912, chapter: 921 },
   { owner: 'jack', en: 'Kaido steps in', episode: 1003, chapter: 991 },
   { owner: 'jack', en: 'The duel in the castle', episode: 1051, chapter: 1026 },
-  { owner: 'raizo', en: 'Not what they pictured', episode: 768, chapter: 824 },
-  { owner: 'raizo', en: 'Ninja arts', episode: 769, chapter: 824 },
+  { owner: 'raizo', en: 'Not what they pictured', episode: 768, chapter: 817 },
+  { owner: 'raizo', en: 'Ninja arts', episode: 769, chapter: 818 },
   { owner: 'raizo', en: 'A voice from the cell', episode: 931, chapter: 935 },
   { owner: 'raizo', en: 'Key and sword', episode: 948, chapter: 948 },
   { owner: 'raizo', en: 'The scroll', episode: 1004, chapter: 992 },
@@ -540,7 +544,12 @@ const STORIES = [
   { owner: 'belo-betty', en: 'The East Army', episode: 1133, chapter: 1099 },
   { owner: 'morley', en: 'Out of the ground', episode: 880, chapter: 905 },
   { owner: 'morley', en: 'A giant in the wall', episode: 883, chapter: 905 },
-  { owner: 'morley', en: 'Against an admiral', episode: 1117, chapter: 1083 },
+  {
+    owner: 'morley',
+    en: 'The fight in Mary Geoise',
+    episode: 1117,
+    chapter: 1083,
+  },
   { owner: 'morley', en: 'Morley takes Kuma', episode: 1118, chapter: 1084 },
   { owner: 'karasu', en: 'The loudspeaker', episode: 880, chapter: 905 },
   { owner: 'karasu', en: 'Held back', episode: 888, chapter: 908 },
@@ -630,6 +639,36 @@ describe('the Whole Cake Island leads’ chronicles', () => {
   )
 })
 
+const CUFFS = /cuffs|manett/iu
+const FAKE = /\bfak|swap|switch|\bfint|\bfals|scambi/iu
+
+/** Whether one sentence, in English or Italian, tells the cuffs are fakes. */
+function tellsFakeCuffs(text: string): boolean {
+  return text
+    .split('.')
+    .some((sentence) => CUFFS.test(sentence) && FAKE.test(sentence))
+}
+
+// The anime tells the cuffs are fakes in episode 820; 819 gave it away (#2256).
+describe('Sanji’s fake cuffs', () => {
+  it('are told to him and by Reiju at 820/852, and by nobody before', () => {
+    const told = archive.stories
+      .filter(({ story: { body, title } }) =>
+        tellsFakeCuffs([title.en, body.en, title.it, body.it].join('. ')),
+      )
+      .map(({ character, gate }) => [
+        character.id,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+
+    expect(told).toStrictEqual([
+      ['sanji', 820, 852],
+      ['vinsmoke-reiju', 820, 852],
+    ])
+  })
+})
+
 // Every status step the group holds, each told by a story at its own pair
 // (#2136, #1554): held by an enemy, even inside a fight, is `captured`, and
 // freed is `alive` again.
@@ -643,11 +682,11 @@ const STATUSES: [owner: string, steps: Step[]][] = [
       ['captured', 1093, 1064],
     ],
   ],
-  ['charlotte-perospero', [['alive', 795, 837]]],
+  ['charlotte-perospero', [['alive', 795, 834]]],
   [
     'charlotte-cracker',
     [
-      ['alive', 796, 837],
+      ['alive', 796, 835],
       ['unknown', 1093, 1064],
     ],
   ],
@@ -660,7 +699,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
     ],
   ],
   ['charlotte-katakuri', [['alive', 825, 860]]],
-  ['charlotte-smoothie', [['alive', 812, 855]]],
+  ['charlotte-smoothie', [['alive', 812, 854]]],
   ['charlotte-oven', [['alive', 827, 864]]],
   ['charlotte-daifuku', [['alive', 826, 864]]],
   ['charlotte-mont-dor', [['alive', 811, 855]]],
@@ -686,15 +725,9 @@ const STATUSES: [owner: string, steps: Step[]][] = [
       ['alive', 996, 987],
     ],
   ],
-  ['wanda', [['alive', 754, 807]]],
-  ['jack', [['alive', 757, 810]]],
-  [
-    'raizo',
-    [
-      ['captured', 768, 824],
-      ['alive', 769, 824],
-    ],
-  ],
+  ['wanda', [['alive', 754, 806]]],
+  ['jack', [['alive', 757, 809]]],
+  ['raizo', [['alive', 768, 817]]],
   ['belo-betty', [['alive', 880, 905]]],
   ['morley', [['alive', 880, 905]]],
   ['karasu', [['alive', 880, 905]]],
@@ -736,6 +769,51 @@ describe('Cracker’s relationships', () => {
 
     expect(gates).toStrictEqual([
       { revealedAtEpisode: 1093, revealedAtChapter: 1064 },
+    ])
+  })
+})
+
+describe('Wanda’s relationships', () => {
+  // Wanda's page cites her support for Carrot as ruler to both (#2258).
+  it('backs Carrot as ruler at episode 1083 and chapter 1056', () => {
+    const entries = archive.datedOf(recordIn(archive, 'wanda'), 'relationships')
+    const gates: (typeof entries)[number]['gate'][] = []
+    for (const { gate, value } of entries) {
+      if (value.some(({ type }) => type.en === 'Ruler she supports')) {
+        gates.push(gate)
+      }
+    }
+
+    expect(gates[0]).toStrictEqual({
+      revealedAtEpisode: 1083,
+      revealedAtChapter: 1056,
+    })
+  })
+})
+
+// The sword hidden in the hat is the anime's at episode 818; the manga first
+// shows it at chapter 855 (#2347).
+describe('Napoleon’s stories', () => {
+  const napoleon = recordIn(OP_ARCHIVE, 'napoleon')
+  const titles = (bookmark: Parameters<typeof opReaderFor>[0]): string[] =>
+    chronicleOf(napoleon, opReaderFor(bookmark, 'en')).entries.map(
+      ({ title }) => title,
+    )
+
+  it('tells the sword at episode 818 and never to a chapter reader', () => {
+    expect(titles({ mode: 'episode', episode: 817 })).toStrictEqual([
+      'Yes, Mama',
+    ])
+    expect(titles({ mode: 'episode', episode: 818 })).toStrictEqual([
+      'The sword in the hat',
+      'Yes, Mama',
+    ])
+    expect(titles({ mode: 'chapter', chapter: 854 })).toStrictEqual([])
+    expect(titles({ mode: 'chapter', chapter: 855 })).toStrictEqual([
+      'Yes, Mama',
+    ])
+    expect(titles({ mode: 'chapter', chapter: 1100 })).toStrictEqual([
+      'Yes, Mama',
     ])
   })
 })

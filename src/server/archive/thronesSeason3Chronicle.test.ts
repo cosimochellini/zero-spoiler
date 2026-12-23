@@ -249,7 +249,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 40,
     chapter: 186,
-    title: 'A tokar on fire',
+    title: 'Harder than killing a slaver',
   },
   {
     id: 'rhaegal',
@@ -1547,7 +1547,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 23,
     chapter: 179,
-    title: 'Three arrows',
+    title: 'Orders to wait',
   },
   {
     id: 'edmure-tully',
@@ -1905,7 +1905,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 23,
     chapter: 161,
-    title: 'To Lord Beric',
+    title: 'South, not to Riverrun',
   },
   {
     id: 'arya-stark',
@@ -1947,7 +1947,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 28,
     chapter: 191,
-    title: 'Bound for the Twins',
+    title: 'To be ransomed at the Twins',
   },
   {
     id: 'arya-stark',
@@ -1996,7 +1996,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 28,
     chapter: 191,
-    title: 'A ransom at the Twins',
+    title: 'To be ransomed at the Twins',
   },
   {
     id: 'sandor-clegane',
@@ -2087,7 +2087,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 27,
     chapter: 196,
-    title: 'A king’s blood',
+    title: 'His father’s name',
   },
   {
     id: 'gendry',
@@ -2227,7 +2227,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 25,
     chapter: 183,
-    title: 'Brought back six times',
+    title: 'The red god’s plans for Beric',
   },
   {
     id: 'thoros-of-myr',
@@ -2655,7 +2655,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 29,
     chapter: 195,
-    title: 'The Lannisters send their regards',
+    title: 'Chainmail under the sleeve',
   },
   {
     id: 'roose-bolton',
@@ -3212,7 +3212,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 21,
     chapter: 151,
-    title: 'For the living',
+    title: 'No one kneels',
   },
   {
     id: 'mance-rayder',
@@ -3282,7 +3282,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 29,
     chapter: 185,
-    title: 'The old horse breeder',
+    title: 'A test for Jon',
   },
   { id: 'orell', medium: 'show', episode: 22, chapter: 151, title: 'The warg' },
   {
@@ -3346,7 +3346,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 21,
     chapter: 151,
-    title: 'The king’s wife',
+    title: 'In Mance’s tent',
   },
   {
     id: 'val',
@@ -3655,7 +3655,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 30,
     chapter: 192,
-    title: 'Through the Nightfort',
+    title: 'All his dragonglass',
   },
   {
     id: 'grenn',
@@ -3901,7 +3901,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 30,
     chapter: 192,
-    title: 'Three arrows for Jon',
+    title: 'Too angry at his betrayal',
   },
   {
     id: 'lord-of-bones',

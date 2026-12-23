@@ -13,7 +13,7 @@ const STORIES = [
   {
     owner: 'camie',
     en: 'Spat out by a sea rabbit',
-    episode: 385,
+    episode: 386,
     chapter: 493,
   },
   {
@@ -400,9 +400,14 @@ const STORIES = [
     owner: 'emporio-ivankov',
     en: 'Welcome to Newkama Land',
     episode: 438,
-    chapter: 540,
+    chapter: 537,
   },
-  { owner: 'emporio-ivankov', en: 'Dragon’s son', episode: 441, chapter: 540 },
+  {
+    owner: 'emporio-ivankov',
+    en: 'A friend inside Impel Down',
+    episode: 441,
+    chapter: 539,
+  },
   {
     owner: 'emporio-ivankov',
     en: 'Out of Impel Down',
@@ -458,9 +463,9 @@ const STORIES = [
   },
   {
     owner: 'jesus-burgess',
-    en: 'The whole crew against Whitebeard',
+    en: 'The crew against Whitebeard',
     episode: 485,
-    chapter: 577,
+    chapter: 576,
   },
   {
     owner: 'jesus-burgess',
@@ -536,13 +541,13 @@ const STORIES = [
     owner: 'catarina-devon',
     en: 'The most dangerous woman',
     episode: 484,
-    chapter: 577,
+    chapter: 576,
   },
   {
     owner: 'catarina-devon',
-    en: 'The whole crew against Whitebeard',
+    en: 'The crew against Whitebeard',
     episode: 485,
-    chapter: 577,
+    chapter: 576,
   },
   {
     owner: 'catarina-devon',
@@ -578,13 +583,13 @@ const STORIES = [
     owner: 'avalo-pizarro',
     en: 'The Corrupt King',
     episode: 484,
-    chapter: 577,
+    chapter: 576,
   },
   {
     owner: 'avalo-pizarro',
-    en: 'The whole crew against Whitebeard',
+    en: 'The crew against Whitebeard',
     episode: 485,
-    chapter: 577,
+    chapter: 576,
   },
   {
     owner: 'avalo-pizarro',
@@ -744,7 +749,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'camie',
     [
-      ['alive', 385, 493],
+      ['alive', 386, 493],
       ['captured', 393, 499],
       ['alive', 398, 504],
     ],
@@ -799,7 +804,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   [
     'emporio-ivankov',
     [
-      ['imprisoned', 438, 540],
+      ['imprisoned', 438, 537],
       ['alive', 451, 548],
     ],
   ],
@@ -825,16 +830,14 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   ],
   ['jesus-burgess', [['alive', 151, 234]]],
   ['laffitte', [['alive', 151, 234]]],
-  ['catarina-devon', [['alive', 484, 577]]],
-  ['avalo-pizarro', [['alive', 484, 577]]],
-  // Jozu’s, Atmos’s and Lacroix’s first steps name no chapter, so they open at
-  // the first chapter that reaches their episode (558), after the record.
-  ['jozu', [['alive', 463, 558]]],
+  ['catarina-devon', [['alive', 484, 576]]],
+  ['avalo-pizarro', [['alive', 484, 576]]],
+  ['jozu', [['alive', 463, 556]]],
   ['vista', [['alive', 462, 561]]],
-  ['atmos', [['alive', 465, 558]]],
+  ['atmos', [['alive', 465, 556]]],
   ['blenheim', [['alive', 482, 573]]],
   ['squard', [['alive', 462, 558]]],
-  ['lacroix', [['alive', 464, 558]]],
+  ['lacroix', [['alive', 464, 555]]],
   ['tsuru', [['alive', 461, 556]]],
   ['kong', [['alive', 511, 594]]],
 ]

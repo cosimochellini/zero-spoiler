@@ -2,7 +2,8 @@
 name: issue-implementer
 description:
   Implement a supplied Zero Spoiler GitHub issue in an isolated worktree and
-  open a draft PR. Use for issue implementation, not triage or review alone.
+  open a draft PR, or stop at the pushed branch when the change still needs its
+  verifier. Use for issue implementation, not triage or review alone.
 ---
 
 Paths below are relative to the repository root. Follow this workflow directly
@@ -23,7 +24,7 @@ in Codex or through Claude's `issue-implementer` subagent.
    `.claude/skills/line-drawings/SKILL.md`. These are ordinary Markdown
    instructions in either tool. For UI work, load `impeccable` and answer its
    interview, direction and approval steps from the issue, `PRODUCT.md`,
-   `DESIGN.md` and the owner decisions in the prompt; take a default for
+   `DESIGN.md` and the owner decisions in the issue; take a default for
    anything still open and list it under Decisions in the PR body, or as a
    Plan-first question when the orchestrator asked for a plan first. Follow
    only pointers relevant to this issue.
@@ -34,8 +35,8 @@ in Codex or through Claude's `issue-implementer` subagent.
    exports and tests. Hidden ids, names, prose and drawings stay server-side
    until their episode/chapter gates; preserve source/series isolation.
 5. Run `npm run check`; fix introduced failures and report baseline failures.
-   When the change adds or moves a gate or a dated step (any timeline entry:
-   status, role, affiliation, power, redrawing, chronicle `chapter:`), move its
+   When the change adds or moves a gate or a dated step (defined in
+   `filing-records`, section "Chronicles") or a chronicle `chapter:`, move its
    episode, then its chapter, one earlier, each in its own scratch edit, and
    watch a pin test go **red**; one mutation per pin table is enough on a
    records PR. One that stays green gets an independent pin, which counts once
@@ -50,8 +51,12 @@ in Codex or through Claude's `issue-implementer` subagent.
    never `vite dev`. Docs/tooling need no browser flow or parity run.
 6. Use the `pr` skill when available and fill
    `.github/pull_request_template.md`, including sources/rights and AI
-   attribution to the actual active model. Commit, push and open a **draft** PR
+   attribution to the actual active model. Commit and push. When the change adds
+   or changes a chronicle story, a record's gate, summary or log, or a dated step,
+   follow the pipeline in `filing-records`, section "Chronicles", from its Push
+   step: it says when to stop and what to return. Otherwise open a **draft** PR
    against `main` with `Closes #N` for the supplied issue. Leave it unmerged.
 
-Return the PR URL, branch, absolute worktree path, changes, check results and
+Return the PR URL (after an early stop, the hand-back list of that pipeline's
+Verify step instead), branch, absolute worktree path, changes, check results and
 blocked decisions. Explain skipped parity/browser checks.

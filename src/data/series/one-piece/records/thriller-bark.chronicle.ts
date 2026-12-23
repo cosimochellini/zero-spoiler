@@ -132,24 +132,34 @@ export const thrillerBarkChronicles = {
     },
     {
       episode: 820,
+      chapter: 853,
       value: {
-        title: {
-          it: 'Una ferita allo homie di fuoco',
-          en: 'A wound on the fire homie',
-        },
+        title: { it: 'Nelle mani di Big Mom', en: 'In Big Mom’s hands' },
         body: {
-          it: 'Nella Stanza del Tesoro, Brook affronta da solo [[charlotte-linlin|Big Mom]] per guadagnare il tempo necessario a intrufolarsi tra i Road Poneglyph e copiarne il testo. I suoi homie di fuoco e fulmine lo massacrano colpo su colpo, e lui non riesce a scalfire la pelle della sua padrona nemmeno quando la sorprende alle spalle. Ridotto quasi allo stremo, a terra, sferra un ultimo fendente e taglia lo homie di fiamme, che pure dovrebbe essere intoccabile. È un colpo isolato in una battaglia persa in partenza, ma basta a incrinare, per un istante, l’aura di invincibilità di un’Imperatrice.',
-          en: 'In the Room of Treasure, Brook stands alone against [[charlotte-linlin|Big Mom]], buying himself time to slip toward the Road Poneglyphs and copy their text. Her fire homie and lightning homie batter him relentlessly, and even a surprise strike from behind fails to dent her skin. Beaten down and lying on the ground, he manages one last stroke and cuts the flame creature, a homie that should be untouchable. It is a single, isolated win inside a fight he cannot hope to survive, but enough, for a moment, to crack an Emperor’s aura of invincibility.',
+          it: 'Brook è entrato nella Stanza del Tesoro per copiare i Poneglyph di [[charlotte-linlin|Big Mom]], e lei lo ha trovato lì. Lui si è rialzato più volte sotto i colpi dei suoi homie, il sole [[prometheus|Prometheus]] e la nuvola [[zeus|Zeus]], ma non può batterli, e Big Mom lo cattura. I soldati degli scacchi frugano tra i suoi vestiti e riferiscono che non ha rubato niente. Big Mom, di buon umore, si complimenta con lui per come ha affrontato i suoi soldati e lo coccola come un animaletto.',
+          en: 'Brook has got into the Room of Treasure to copy [[charlotte-linlin|Big Mom]]’s Poneglyphs, and she has found him there. He has got up again and again under the blows of her homies, the sun [[prometheus|Prometheus]] and the cloud [[zeus|Zeus]], but he cannot beat them, and Big Mom captures him. The chess soldiers go through his clothes and report that he has stolen nothing. Big Mom, in a good mood, praises him for the way he handled her soldiers and pets him like a little animal.',
         },
       },
     },
     {
-      episode: 827,
+      episode: 823,
+      chapter: 855,
+      value: {
+        title: { it: 'Il sosia di Brook', en: 'Brook’s double' },
+        body: {
+          it: 'Da uno specchio [[nami|Nami]], [[tony-tony-chopper|Chopper]], [[carrot|Carrot]], [[pedro|Pedro]] e [[jinbe|Jinbe]] vedono Brook tra le braccia di [[charlotte-linlin|Big Mom]], che dorme. Per sostituirlo preparano un sosia: uno scheletro della sala delle esecuzioni, con delle alghe al posto dei capelli. Chopper, Carrot e Pedro ci provano uno dopo l’altro, e ognuno deve tornare indietro di corsa. Poi Nami raggiunge Brook e lo sveglia. Lui vede il sosia e urla, Big Mom scaglia contro di loro [[prometheus|Prometheus]], il sole che lui era riuscito a ferire, e Jinbe riporta tutti e due nel Mirro-World appena in tempo.',
+          en: 'Through a mirror [[nami|Nami]], [[tony-tony-chopper|Chopper]], [[carrot|Carrot]], [[pedro|Pedro]] and [[jinbe|Jinbe]] see Brook in the arms of [[charlotte-linlin|Big Mom]], who is asleep. They make a double to take his place: a skeleton from the execution room, with seaweed for hair. Chopper, Carrot and Pedro try one after another, and each has to run back. Then Nami reaches Brook and wakes him. He sees the double and screams, Big Mom hurls [[prometheus|Prometheus]], the sun he managed to wound, at them, and Jinbe gets them both back into the Mirro-World just in time.',
+        },
+      },
+    },
+    {
+      episode: 824,
+      chapter: 855,
       value: {
         title: { it: 'Una copia nel cranio', en: 'A copy in his skull' },
         body: {
-          it: 'Nel castello di Whole Cake Island Brook affronta una forza che non può battere: [[charlotte-linlin|Big Mom]] lo sopraffà, lo perquisisce e, non trovando nulla, decide di tenerlo come animale da compagnia. Lui sopporta, e resta galante. Il vero scopo era un altro: entrare nella stanza del Road Poneglyph e copiarne il testo per [[monkey-d-luffy|Rufy]]. Quando la ciurma si ricompone, Brook tira fuori dal cranio i fogli che nessuno aveva trovato. Per una volta, il musicista ha battuto un’Imperatrice in casa sua.',
-          en: 'In Whole Cake Island’s castle Brook faces a force he cannot beat: [[charlotte-linlin|Big Mom]] overpowers him, searches him and, finding nothing, decides to keep him as her pet. He endures it, and stays gallant. His real purpose was different: enter the Road Poneglyph room and copy its text for [[monkey-d-luffy|Luffy]]. When the crew comes back together, Brook pulls out of his skull the rubbings nobody had found. For once, the musician has beaten an Emperor in her own house.',
+          it: 'Brook era entrato nella stanza del Road Poneglyph per copiarne il testo per [[monkey-d-luffy|Rufy]], e [[charlotte-linlin|Big Mom]] lo aveva perquisito senza trovare nulla. Di nuovo nel Mirro-World, Brook tira fuori dal cranio i fogli che nessuno aveva trovato. Per una volta, il musicista ha battuto un’Imperatrice in casa sua.',
+          en: 'Brook entered the Road Poneglyph room to copy its text for [[monkey-d-luffy|Luffy]], and [[charlotte-linlin|Big Mom]] searched him and found nothing. Back in the Mirro-World, Brook pulls out of his skull the rubbings nobody had found. For once, the musician has beaten an Emperor in her own house.',
         },
       },
     },
@@ -201,8 +211,8 @@ export const thrillerBarkChronicles = {
           en: 'The name that makes Thriller Bark tremble',
         },
         body: {
-          it: 'Nella foresta di Thriller Bark, un vecchio zombie senza più la propria ombra ferma la ciurma di [[monkey-d-luffy|Rufy]] e li implora di sconfiggere chi gliel’ha rubata prima che tocchi a loro: Moria, un membro della Flotta dei Sette che ruba le ombre ai vivi e le cuce sui cadaveri, condannando chi ne resta privo a bruciare al primo sole. Poco dopo la ciurma scopre che l’isola su cui camminano non è terra ma una nave enorme, con l’albero maestro come dimora del suo padrone. Quella notte Moria si sveglia da un sonno di quattro giorni. Più tardi, quella stessa notte, quando i suoi tre ufficiali si radunano davanti a lui con Rufy catturato, lo si vede finalmente per intero: un gigante pallido, con due corna e un sorriso pieno di denti aguzzi.',
-          en: 'In the Thriller Bark forest, an old zombie with no shadow of his own stops [[monkey-d-luffy|Luffy]]’s crew and begs them to defeat whoever took it before it’s their turn: Moria, a Warlord of the Sea who steals the shadows of the living and sews them onto corpses, leaving whoever is left without one to burn at first sunlight. Soon after, the crew discovers the island they are walking on is no island at all but an enormous ship, its mainmast the home of its master. That night Moria wakes from a four-day sleep. Later that night, when his three officers gather before him with Luffy captured, he is finally seen whole: a pale giant with two horns and a grin full of pointed teeth.',
+          it: 'Nella foresta di Thriller Bark, un vecchio senza più la propria ombra ferma la ciurma di [[monkey-d-luffy|Rufy]] e li implora di sconfiggere chi gliel’ha rubata prima che tocchi a loro: Moria, un membro della Flotta dei Sette che ruba le ombre ai vivi e le cuce sui cadaveri, condannando chi ne resta privo a bruciare al primo sole. Poco dopo la ciurma scopre che l’isola su cui camminano non è terra ma una nave enorme, con l’albero maestro come dimora del suo padrone. Quella notte Moria si sveglia da un sonno di quattro giorni. Più tardi, quella stessa notte, quando i suoi tre ufficiali si radunano davanti a lui con Rufy catturato, lo si vede finalmente per intero: un gigante pallido, con due corna e un sorriso pieno di denti aguzzi.',
+          en: 'In the Thriller Bark forest, an old man with no shadow of his own stops [[monkey-d-luffy|Luffy]]’s crew and begs them to defeat whoever took it before it’s their turn: Moria, a Warlord of the Sea who steals the shadows of the living and sews them onto corpses, leaving whoever is left without one to burn at first sunlight. Soon after, the crew discovers the island they are walking on is no island at all but an enormous ship, its mainmast the home of its master. That night Moria wakes from a four-day sleep. Later that night, when his three officers gather before him with Luffy captured, he is finally seen whole: a pale giant with two horns and a grin full of pointed teeth.',
         },
       },
     },
@@ -274,8 +284,8 @@ export const thrillerBarkChronicles = {
       value: {
         title: { it: 'Una voce alle spalle', en: 'A voice from behind' },
         body: {
-          it: 'Dopo essere scappati da [[cerberus-thriller-bark|Cerbero]] ed essersi nascosti su un albero, [[nami|Nami]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] sentono una voce alle loro spalle. Un uomo dall’aspetto di vampiro, appeso a testa in giù a un ramo, si presenta: si chiama Hildon. Li ha visti inseguiti, dice, e li ha seguiti di nascosto per proteggerli in caso di pericolo. Con il calare della notte la foresta diventerà pericolosa: forse farebbero meglio a salire sulla sua carrozza e a farsi portare alla villa di un famoso dottore. Quando Hildon ne pronuncia il nome, Chopper sobbalza.',
-          en: 'After running from [[cerberus-thriller-bark|Cerberus]] and hiding up a tree, [[nami|Nami]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] hear a voice behind them. A vampire-looking man is hanging upside down from a branch, and he introduces himself as Hildon. He saw them being chased, he says, and followed them in secret to protect them in case of trouble. With night falling, the forest will soon turn dangerous: perhaps they had better ride in his carriage to the mansion of a famous doctor. When Hildon says the doctor’s name, Chopper jumps in shock.',
+          it: 'Dopo essere scappati da [[cerberus-thriller-bark|Cerbero]] ed essersi nascosti su un albero, [[nami|Nami]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] sentono una voce alle loro spalle. Un uomo dall’aspetto di vampiro, appeso a testa in giù a un ramo, si presenta: si chiama Hildon. Offre loro un passaggio in carrozza fino alla villa di un famoso dottore. Quando Hildon ne pronuncia il nome, Chopper sobbalza.',
+          en: 'After running from [[cerberus-thriller-bark|Cerberus]] and hiding up a tree, [[nami|Nami]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] hear a voice behind them. A vampire-looking man is hanging upside down from a branch, and he introduces himself as Hildon. He offers them a carriage ride to the mansion of a famous doctor. When Hildon says the doctor’s name, Chopper jumps in shock.',
         },
       },
     },
@@ -325,10 +335,10 @@ export const thrillerBarkChronicles = {
     {
       episode: 339,
       value: {
-        title: { it: 'Il cane dell’inferno', en: 'The hound of hell' },
+        title: { it: 'Due cani e una volpe', en: 'Two dogs and a fox' },
         body: {
-          it: 'Andati a sbattere contro l’argine nella nebbia, [[nami|Nami]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] finiscono in un fossato profondissimo tra il mare e l’isola, il fondo coperto di teschi e ossa. Dal buio spunta un cane a tre teste, e Chopper grida che dev’essere Cerbero, il cane da guardia dell’inferno. La bestia li insegue lungo il fossato; Chopper si accorge che una delle tre teste è di volpe, non di cane, e questo la fa infuriare ancora di più. In cima a una grande scalinata, nella foresta, bastano una stella fumogena di Usop e un albero per seminarla: con tutte quelle teste, ha un pessimo fiuto.',
-          en: 'Crashing into the embankment in the fog, [[nami|Nami]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] tumble into a very deep ditch between the sea and the island, its floor covered in skulls and bones. Out of the dark comes a three-headed dog, and Chopper cries that it must be Cerberus, the guard dog of hell. The beast chases them along the ditch; Chopper notices that one of the three heads is a fox’s, not a dog’s, which only makes it angrier. At the top of a great staircase, in the forest, a smoke star from Usopp and a tree are enough to lose it: for all those heads, its nose is poor.',
+          it: 'Appena sbarcati, [[nami|Nami]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] si trovano davanti un cane a tre teste, e scappano. La bestia li insegue. Chopper si accorge che una delle tre teste è di volpe, non di cane, e questo la fa infuriare ancora di più. In cima a una scalinata comincia la foresta: i tre si nascondono su un albero, e lei li perde di vista e continua a cercarli.',
+          en: 'Barely ashore, [[nami|Nami]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] come face to face with a three-headed dog, and run. The beast chases them. Chopper notices that one of the three heads is a fox’s, not a dog’s, which only makes it angrier. At the top of a flight of stairs the forest begins: the three hide up a tree, and it loses sight of them and goes on looking.',
         },
       },
     },
@@ -484,8 +494,8 @@ export const thrillerBarkChronicles = {
       value: {
         title: { it: 'La mossa di un altro', en: 'Someone else’s move' },
         body: {
-          it: 'Circondati dai general zombie in armatura in una sala della villa, [[monkey-d-luffy|Rufy]], [[franky|Franky]] e [[nico-robin|Robin]] tengono testa finché un fendente volante che Rufy riconosce subito non arriva dritto su di lui. È una mossa di [[roronoa-zoro|Zoro]], e lo spadaccino che l’ha lanciata ripete persino la frase di Zoro: una ferita sulla schiena è la vergogna di uno spadaccino, anche se lui di cicatrici è coperto. Rufy gli chiede se è Zoro. Lui risponde di chiamarsi Jigoro, e dichiara Rufy suo nemico. In quell’attimo di confusione gli zombie afferrano Rufy e lo portano via chiuso in una bara.',
-          en: 'Surrounded by armoured General Zombies in a hall of the mansion, [[monkey-d-luffy|Luffy]], [[franky|Franky]] and [[nico-robin|Robin]] hold their own until a flying slash Luffy recognises at once comes straight at him. It is [[roronoa-zoro|Zoro]]’s move, and the swordsman who threw it even repeats Zoro’s line: a wound on the back is a swordsman’s shame, though he himself is covered in scars. Luffy asks if he is Zoro. He answers that his name is Jigoro, and declares Luffy his enemy. In that moment of confusion the zombies seize Luffy and carry him off shut inside a coffin.',
+          it: 'Circondati dai general zombie in armatura in una sala della villa, [[monkey-d-luffy|Rufy]], [[franky|Franky]] e [[nico-robin|Robin]] tengono testa finché un fendente volante che Rufy riconosce subito non arriva dritto su di lui. È una mossa di [[roronoa-zoro|Zoro]], e lo spadaccino che l’ha lanciata ripete persino la frase di Zoro: una ferita sulla schiena è la vergogna di uno spadaccino, anche se lui di cicatrici è coperto. Rufy gli chiede se è Zoro. Lui risponde di chiamarsi Jigoro. In quell’attimo di confusione gli zombie afferrano Rufy e lo portano via chiuso in una bara.',
+          en: 'Surrounded by armoured General Zombies in a hall of the mansion, [[monkey-d-luffy|Luffy]], [[franky|Franky]] and [[nico-robin|Robin]] hold their own until a flying slash Luffy recognises at once comes straight at him. It is [[roronoa-zoro|Zoro]]’s move, and the swordsman who threw it even repeats Zoro’s line: a wound on the back is a swordsman’s shame, though he himself is covered in scars. Luffy asks if he is Zoro. He answers that his name is Jigoro. In that moment of confusion the zombies seize Luffy and carry him off shut inside a coffin.',
         },
       },
     },
@@ -539,8 +549,8 @@ export const thrillerBarkChronicles = {
           en: 'A hundred shadows in one body',
         },
         body: {
-          it: 'Mentre corre verso la villa, [[monkey-d-luffy|Rufy]] viene sgambettato nella foresta da due sconosciuti che lo cercano da ore. Sono i fratelli Risky dei Pirati di Rolling, la ciurma di [[lola|Laura]], che gli chiede subito di sposarla e si sente dire di no. Come tutti gli altri membri dell’Associazione delle Vittime nascosti in quel bosco, vivono senza ombra da tre anni. Spiegano a Rufy che [[gecko-moria|Moria]] se ne sta dentro la pancia di [[oars|Ozu]], e gli mostrano cosa hanno scoperto: l’ombra di uno zombie purificato si può catturare e infilare in un corpo vivo, che per dieci minuti ne prende la forza. Con venti minuti di notte ancora davanti, gli infilano dentro tutte le ombre che hanno raccolto, e Rufy si rialza traboccante di potenza.',
-          en: 'Racing back to the mansion, [[monkey-d-luffy|Luffy]] is tripped in the forest by two strangers who have been searching for him. They are the Risky Brothers of the Rolling Pirates, the crew of [[lola|Lola]], who proposes to him on the spot and is turned down. Like everyone in the Victim Association hiding in these woods, they have lived three years without shadows. They tell Luffy that [[gecko-moria|Moria]] is sitting inside the belly of [[oars|Oars]], and show him what they have learned: the shadow of a purified zombie can be caught and pushed into a living body, which takes on its strength for ten minutes. With twenty minutes of night left, they push in every shadow they have collected, and Luffy stands up bursting with power.',
+          it: 'Mentre corre verso la villa, [[monkey-d-luffy|Rufy]] viene sgambettato nella foresta da due sconosciuti che lo stanno cercando. Sono i fratelli Risky dei Pirati di Rolling, la ciurma di [[lola|Laura]], che gli chiede subito di sposarla e si sente dire di no. Come tutti gli altri che si nascondono in quel bosco, vivono senza ombra. Spiegano a Rufy che [[gecko-moria|Moria]] se ne sta dentro la pancia di [[oars|Ozu]], e gli mostrano cosa hanno scoperto: l’ombra di uno zombie purificato si può catturare e infilare in un corpo vivo, che per dieci minuti ne prende la forza. Con venti minuti di notte ancora davanti, gli infilano dentro tutte le ombre che hanno raccolto, e Rufy si rialza traboccante di potenza.',
+          en: 'Racing back to the mansion, [[monkey-d-luffy|Luffy]] is tripped in the forest by two strangers who have been searching for him. They are the Risky Brothers of the Rolling Pirates, the crew of [[lola|Lola]], who proposes to him on the spot and is turned down. Like everyone else hiding in these woods, they live without shadows. They tell Luffy that [[gecko-moria|Moria]] is sitting inside the belly of [[oars|Oars]], and show him what they have learned: the shadow of a purified zombie can be caught and pushed into a living body, which takes on its strength for ten minutes. With twenty minutes of night left, they push in every shadow they have collected, and Luffy stands up bursting with power.',
         },
       },
     },

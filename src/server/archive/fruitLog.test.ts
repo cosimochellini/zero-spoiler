@@ -24,7 +24,7 @@ const { archive } = ONE_PIECE_LOADED
 const LOGGED = [
   { id: 'gum-gum-fruit', episode: 1, chapter: 1 },
   { id: 'flame-flame-fruit', episode: 95, chapter: 161 },
-  { id: 'press-press-fruit', episode: 634, chapter: 709 },
+  { id: 'press-press-fruit', episode: 634, chapter: 708 },
 ]
 
 /** The log a fruit's page sends a reader at this bookmark, if any. */
