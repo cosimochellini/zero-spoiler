@@ -1237,17 +1237,15 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // SWORD is dated at 1114, the caption "HIBARI, NAVY HQ COMMANDER
-    // (SWORD)": her 1090 caption gives the rank only, and the show first
-    // says the word SWORD at 1113. North Blue comes from her Vivre Card
-    // alone, so there is no origin line.
+    // SWORD is dated at 1114: her 1090 introduction gives the rank only. North
+    // Blue comes from her Vivre Card alone, so there is no origin line.
     'hibari': {
       relationships: eggheadRelationships.hibari,
       chronicle: eggheadChronicles.hibari,
       role: { it: 'Capitano di fregata della Marina', en: 'Marine commander' },
       log: {
-        it: 'Ha il grado di capitano di fregata al Quartier Generale della Marina e si trova alla base G-14 con Hermeppo: da quando Kobi è stato portato via, nessuno dei due si dà pace. Porta le cuffie sulle orecchie e uno zaino con un orsetto appeso, e parla con un forte accento di provincia. Insieme a Hermeppo supplica il contrammiraglio che chiamano “Principe” di andare con loro sull’isola dei pirati, perché Kobi è sempre stato buono con lei.',
-        en: 'She holds the rank of commander at Marine Headquarters and is at the G-14 naval branch with Helmeppo, and since Koby was taken neither of them has let the matter rest. She wears headphones over her ears and a backpack with a teddy bear hanging from it, and speaks with a strong regional accent. Together with Helmeppo she begs the rear admiral they call the Prince to come to the Pirate Island with them, because Koby has always been good to her.',
+        it: 'Ha il grado di capitano di fregata al Quartier Generale della Marina e si trova alla base G-14 con Hermeppo. Porta le cuffie sulle orecchie e uno zaino con un orsetto appeso, e parla con un forte accento di provincia. Insieme a Hermeppo supplica il contrammiraglio che chiamano “Principe” di aiutarli a salvare Kobi, prigioniero sull’isola dei pirati.',
+        en: 'She holds the rank of commander at Marine Headquarters and is at the G-14 naval branch with Helmeppo. She wears headphones over her ears and a backpack with a teddy bear hanging from it, and speaks with a strong regional accent. Together with Helmeppo she begs the rear admiral they call the Prince to help them rescue Koby, who is held on the Pirate Island.',
       },
       status: [{ episode: 1090, value: 'alive' }],
       affiliation: [
@@ -1270,18 +1268,17 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // No `devilFruit` line: the Glorp-Glorp Fruit is named on screen at
-    // 1114 (caption "GLORP-GLORP FRUIT, CLAY-MAN"), but the wiki gives its
-    // type as unknown, so no fruit record can be filed for it yet. SWORD is
-    // dated at 1114, his caption "PRINCE GRUS, NAVY HQ REAR ADMIRAL (SWORD)";
-    // West Blue comes from his Vivre Card alone, so there is no origin line.
+    // No `devilFruit` line: the Glorp-Glorp Fruit is named at 1114, but the
+    // wiki gives its type as unknown, so no fruit record can be filed for it
+    // yet. SWORD is dated at 1114; West Blue comes from his Vivre Card alone, so
+    // there is no origin line.
     'prince-grus': {
       relationships: eggheadRelationships['prince-grus'],
       chronicle: eggheadChronicles['prince-grus'],
       role: { it: 'Contrammiraglio della Marina', en: 'Marine rear admiral' },
       log: {
-        it: 'Contrammiraglio al Quartier Generale della Marina, i più giovani lo chiamano “Principe”. Porta una pelliccia sopra la camicia aperta e un berretto della Marina con una visiera che sporge molto oltre il viso. Quando Hermeppo e Hibari lo supplicano di attaccare l’isola dei pirati dove è prigioniero Kobi, rifiuta: l’isola è la tana di Barbanera, la chiamano “Alveare”, e senza Drake, che non si riesce a contattare, nessuno può muoversi. Dice loro di calmarsi.',
-        en: 'A rear admiral at Marine Headquarters whom his juniors call the Prince. He wears a fur coat over an open shirt and a Marine cap whose bill sticks far out in front of his face. When Helmeppo and Hibari beg him to attack the Pirate Island where Koby is held, he refuses: the island is Blackbeard’s home, known as the Beehive, and without Drake, who cannot be reached, nobody is in a position to act. He tells them to calm down.',
+        it: 'Contrammiraglio al Quartier Generale della Marina, i più giovani lo chiamano “Principe”. Porta una pelliccia sopra la camicia aperta e un berretto della Marina con una visiera che sporge molto oltre il viso. Quando Hermeppo e Hibari gli chiedono di aiutarli a salvare Kobi, prigioniero sull’isola dei pirati, rifiuta: l’isola è la tana di Barbanera, e senza Drake, che non si riesce a contattare, nessuno può muoversi.',
+        en: 'A rear admiral at Marine Headquarters whom his juniors call the Prince. He wears a fur coat over an open shirt and a Marine cap whose bill sticks far out in front of his face. When Helmeppo and Hibari ask him to help rescue Koby, who is held on the Pirate Island, he refuses: the island is Blackbeard’s home, and without Drake, who cannot be reached, nobody is in a position to act.',
       },
       status: [{ episode: 1090, value: 'alive' }],
       affiliation: [
@@ -1309,8 +1306,8 @@ export const egghead: OnePieceSaga = {
         en: 'Vice admiral, G-14 base commander',
       },
       log: {
-        it: 'Comanda la base G-14 della Marina con il grado di viceammiraglio, sull’isola dove Tashigi cura i bambini riportati da Punk Hazard. Ha i capelli neri corti, un collare borchiato e due cerchi alle orecchie. Le suppliche di Hermeppo per Kobi si sentono in tutta la base, e lei ne ha abbastanza: chiede a Tashigi di fare qualcosa con quel moccioso fastidioso. Tashigi risponde che non può farci niente, perché non si sa ancora che fine abbia fatto Kobi.',
-        en: 'She commands the G-14 naval branch with the rank of vice admiral, on the island where Tashigi is treating the children brought back from Punk Hazard. She has short black hair, a spiked choker and hoops at her ears. Helmeppo’s pleading about Koby carries across the base, and she has had enough of it: she asks Tashigi to do something about that annoying brat. Tashigi answers that there is nothing she can do, because Koby’s fate is still unknown.',
+        it: 'Comanda la base G-14 della Marina con il grado di viceammiraglio, dove Tashigi si prende cura dei bambini salvati a Punk Hazard. Ha i capelli neri corti, un collare borchiato e due cerchi alle orecchie. Hermeppo supplica perché qualcuno salvi Kobi, e lei chiede a Tashigi di fare qualcosa per farlo smettere.',
+        en: 'She commands the G-14 naval branch with the rank of vice admiral, where Tashigi is caring for the children rescued from Punk Hazard. She has short black hair, a spiked choker and hoops at her ears. Helmeppo is pleading for Koby to be rescued, and she asks Tashigi to do something to quiet him.',
       },
       status: [{ episode: 1090, value: 'alive' }],
       affiliation: [
@@ -1330,19 +1327,16 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // Filed at 1113, not 1090: she is on screen at G-14 in 1090 but not
-    // named there. The 1113 caption names her, her rank, SWORD, Tsuru and
-    // the Whip-Whip Fruit at once ("KUJAKU, NAVY HQ REAR ADMIRAL (SWORD) /
-    // GRANDDAUGHTER OF GREAT ADVISER TSURU / WHIP-WHIP FRUIT,
-    // DISCIPLINE-WOMAN"). North Blue comes from her Vivre Card alone, so
-    // there is no origin line.
+    // Filed at 1113, not 1090: the wiki shows her at G-14 in 1090, and 1113 is
+    // the first episode whose summary names her. North Blue comes from her Vivre
+    // Card alone, so there is no origin line.
     'kujaku': {
       relationships: eggheadRelationships.kujaku,
       chronicle: eggheadChronicles.kujaku,
       role: { it: 'Contrammiraglio dello SWORD', en: 'SWORD rear admiral' },
       log: {
-        it: 'È contrammiraglio al Quartier Generale della Marina, fa parte dello SWORD ed è la nipote di Tsuru. Sbarca a Hachinosu con un vestito rosa e un cappello a campana, il cappotto della Marina sulle spalle e una frusta in mano. Tutto ciò che frusta le obbedisce, edifici compresi, e lei li spinge per le strade sotto gli occhi dei pirati. Ai pirati che la fissano dice che sono carini, e promette di addestrarli.',
-        en: 'She is a rear admiral at Marine Headquarters, a member of SWORD and the granddaughter of Tsuru. She comes ashore on Hachinosu in a pink dress and a cloche hat, a Marine coat over her shoulders and a whip in her hand. Whatever she whips obeys her, buildings included, and she drives them through the streets while the pirates watch. She calls the pirates who stare at her cute, and promises to discipline them.',
+        it: 'È contrammiraglio al Quartier Generale della Marina, fa parte dello SWORD ed è la nipote di Tsuru. Sbarca a Hachinosu con un vestito rosa e un cappello a campana, il cappotto della Marina sulle spalle e una frusta in mano. Tutto ciò che frusta le obbedisce, edifici compresi.',
+        en: 'She is a rear admiral at Marine Headquarters, a member of SWORD and the granddaughter of Tsuru. She comes ashore on Hachinosu in a pink dress and a cloche hat, a Marine coat over her shoulders and a whip in her hand. Whatever she whips obeys her, buildings included.',
       },
       status: [{ episode: 1113, value: 'alive' }],
       affiliation: [

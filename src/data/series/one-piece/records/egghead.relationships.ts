@@ -84,8 +84,8 @@ const links = {
       it: 'Collega che vuole salvare',
     },
     summary: {
-      en: 'Hibari asks Grus to help rescue Koby, who has always been kind to her.',
-      it: 'Hibari chiede a Grus di aiutarla a salvare Kobi, che è sempre stato gentile con lei.',
+      en: 'Hibari asks Grus to help rescue Koby.',
+      it: 'Hibari chiede a Grus di aiutarla a salvare Kobi.',
     },
   },
   'hibariHelmeppo': {
@@ -183,8 +183,8 @@ const links = {
     character: 'bluegrass',
     type: { en: 'Partner in battle', it: 'Compagna di battaglia' },
     summary: {
-      en: 'Doll travels with Bluegrass on a Sea Beast Weapon to confront the escaping giants.',
-      it: 'Doll viaggia con Bluegrass su una bestia marina meccanica per affrontare i giganti in fuga.',
+      en: 'Doll joins Bluegrass on a Sea Beast Weapon to attack from the sea.',
+      it: 'Doll sale con Bluegrass su una bestia marina meccanica per attaccare dal mare.',
     },
   },
   'dollBonney': {

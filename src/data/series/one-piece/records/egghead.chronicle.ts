@@ -154,8 +154,8 @@ const THE_PRINCE_SAYS_NO: Timeline<Story> = [
     value: {
       title: { it: 'Il Principe dice di no', en: 'The Prince says no' },
       body: {
-        it: 'Alla base G-14 della Marina, [[helmeppo|Hermeppo]] e Hibari supplicano Grus, che chiamano “Principe”, di andare con loro a salvare [[koby|Kobi]]. Lui rifiuta. L’isola dei pirati è il territorio di [[marshall-d-teach|Barbanera]], ricorda loro: basta stuzzicarla un poco e ne escono pirati assassini come api, ed è per questo che la chiamano “Alveare”. Quando Hermeppo propone di prendere i serafini di Egghead, Grus gli chiede se sono impazziti. Non riescono a contattare nemmeno Drake, e non c’è niente che possano fare.',
-        en: 'At the G-14 naval branch, [[helmeppo|Helmeppo]] and Hibari beg Grus, whom they call the Prince, to come with them and rescue [[koby|Koby]]. He refuses. The Pirate Island is [[marshall-d-teach|Blackbeard]]’s home turf, he reminds them: poke it even a little and murderous pirates swarm out like bees, which is why it is known as the Beehive. When Helmeppo proposes taking the Seraphim from Egghead, Grus asks whether they are out of their minds. They cannot contact Drake either, and there is nothing they can do.',
+        it: 'Alla base G-14 della Marina, [[helmeppo|Hermeppo]] e Hibari supplicano Grus di aiutarli a salvare [[koby|Kobi]]. Lui rifiuta, perché l’isola dei pirati è il territorio di [[marshall-d-teach|Barbanera]]. Quando Hermeppo propone di prendere dei serafini a Egghead, che è lì vicino, Grus boccia anche questa idea. Non si riesce a contattare nemmeno Drake, e per ora nessuno è in condizione di muoversi.',
+        en: 'At the G-14 naval branch, [[helmeppo|Helmeppo]] and Hibari beg Grus to help them rescue [[koby|Koby]]. He refuses, since the Pirate Island is [[marshall-d-teach|Blackbeard]]’s home ground. When Helmeppo suggests getting some Seraphim from Egghead, which is close by, Grus turns that down as well. Drake cannot be reached either, and for now nobody is in a position to act.',
       },
     },
   },
@@ -262,8 +262,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Fiori dai fucili', en: 'Flowers from the guns' },
         body: {
-          it: 'A Hachinosu i pirati mettono [[koby|Kobi]] con le spalle al muro e fanno fuoco, e dalle bocche dei loro fucili sbocciano fiori. È stata Hibari, con i proiettili fiore che fanno sbocciare fiori dalla polvere da sparo, e ora dice a Kobi di scappare finché i pirati non possono usare le armi. Dopo che [[monkey-d-garp|Garp]] ha raso al suolo la città, gli spiega che non riescono a togliere i ceppi a Kobi. Non fa in tempo a finire di chiedere aiuto: resta congelata sul posto. È arrivato [[kuzan|Kuzan]], e vuole sapere che cosa credono di fare.',
-          en: 'On Hachinosu the pirates corner [[koby|Koby]] and open fire, and flowers bloom from the muzzles of their guns. Hibari has shot Flower Bullets, flowers that bloom out of gunpowder, and she tells Koby to get away while the pirates cannot use their weapons. After [[monkey-d-garp|Garp]] flattens the town, she tells him they cannot get Koby’s shackle off. Before she can finish asking for help, she is frozen solid: [[kuzan|Kuzan]] has arrived, and he wants to know what they think they are doing.',
+          it: 'A Hachinosu i pirati mettono [[koby|Kobi]] con le spalle al muro e fanno fuoco, ma dai loro fucili escono fiori invece di proiettili. Hibari ha sparato i proiettili fiore, che fanno sbocciare fiori dalla polvere da sparo, e le armi diventano inutili. Dopo che [[monkey-d-garp|Garp]] ha devastato la città, mentre lei e Kobi si allontanano insieme, Hibari resta congelata all’improvviso: è arrivato [[kuzan|Kuzan]].',
+          en: 'On Hachinosu the pirates corner [[koby|Koby]] and open fire, but flowers come out of their guns instead of bullets. Hibari has shot Flower Bullets, which turn gunpowder into blooms, and the guns are useless. After [[monkey-d-garp|Garp]] has devastated the town, Hibari and Koby are heading off together when she is suddenly frozen solid: [[kuzan|Kuzan]] has arrived.',
         },
       },
     },
@@ -273,8 +273,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il disgelo', en: 'Thawed out' },
         body: {
-          it: 'Sulla nave al largo, [[tashigi|Tashigi]] si prende cura di Hibari mentre i marine lasciano che i soldati congelati si sciolgano piano. [[kujaku|Kujaku]] riferisce a [[monkey-d-garp|Garp]] che i prigionieri, i soldati e i feriti hanno raggiunto tutti il mare. Quando Hibari si sveglia, la prima cosa che chiede è dove sia [[koby|Kobi]], e si scusa per essere stata d’intralcio. Kujaku le dice che tornerà presto e che è contenta di vederla stare bene. Poi [[avalo-pizarro|Pizarro]] fa muovere l’isola intera.',
-          en: 'On the ship off the coast, [[tashigi|Tashigi]] tends to Hibari while the Marines let the frozen soldiers thaw slowly. [[kujaku|Kujaku]] reports to [[monkey-d-garp|Garp]] that the prisoners, the soldiers and the wounded have all reached the sea. When Hibari wakes, her first question is where [[koby|Koby]] is, and she apologises for holding everyone back. Kujaku tells her he will be back soon and that she is glad Hibari is all right. Then [[avalo-pizarro|Pizarro]] makes the island itself move.',
+          it: 'Sulla nave di [[monkey-d-garp|Garp]], tornata al largo, Hibari è stata scongelata e [[tashigi|Tashigi]] veglia su di lei. Hibari chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio. [[kujaku|Kujaku]] la rassicura, dicendole che Kobi e gli altri torneranno e che è un sollievo vedere Hibari stare bene.',
+          en: 'Aboard [[monkey-d-garp|Garp]]’s ship, now back at sea, Hibari has been thawed out and [[tashigi|Tashigi]] is watching over her. Hibari asks about [[koby|Koby]] and apologises for being a nuisance. [[kujaku|Kujaku]] reassures her that Koby and the others will come back, and is relieved that Hibari is all right.',
         },
       },
     },
@@ -284,8 +284,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Di nuovo a bordo', en: 'Back on deck' },
         body: {
-          it: 'Una mano strappata all’isola si alza sopra la nave, grande abbastanza da schiacciarla. [[koby|Kobi]] le va incontro da solo, e Hibari gli grida che lassù è troppo pericoloso. Il suo pugno manda in pezzi la mano, e [[prince-grus|Grus]] raccoglie le rocce che cadono in una rete di argilla. Quando Kobi torna sul ponte con [[helmeppo|Hermeppo]], Hibari lo accoglie e gli dice che è felice di vederlo sano e salvo. Poi chiama [[monkey-d-garp|Garp]]: il salvataggio è concluso, e devono lasciare Hachinosu senza di lui.',
-          en: 'A hand torn from the island rises over the ship, big enough to crush it. [[koby|Koby]] goes up to meet it alone, and Hibari shouts that it is too dangerous up there. His punch shatters the hand, and [[prince-grus|Grus]] catches the falling rock in a web of clay. When Koby is back on deck with [[helmeppo|Helmeppo]], Hibari is there to meet him and tells him she is so glad he is safe. Then [[monkey-d-garp|Garp]] calls: the rescue is complete, and they are to leave Hachinosu without him.',
+          it: '[[koby|Kobi]] distrugge la mano gigante che minaccia la nave della Marina, e [[prince-grus|Grus]] protegge la nave dai detriti. Quando [[helmeppo|Hermeppo]] riporta Kobi a bordo, Hibari lo abbraccia mentre gli altri marine esultano. Poi [[monkey-d-garp|Garp]] chiama la nave e ordina ai marine di partire senza di lui, lasciandoli sconvolti.',
+          en: '[[koby|Koby]] destroys the giant hand that threatens the Marines’ ship, and [[prince-grus|Grus]] keeps the debris off it. When [[helmeppo|Helmeppo]] has brought Koby back aboard, Hibari hugs him while the other Marines cheer. Then [[monkey-d-garp|Garp]] calls the ship and orders them to get away without him, to their shock.',
         },
       },
     },
@@ -294,12 +294,12 @@ export const eggheadChronicles = {
     ...THE_PRINCE_SAYS_NO,
     {
       episode: 1114,
-      chapter: 1081,
+      chapter: 1080,
       value: {
-        title: { it: 'Pupazzi di fango', en: 'Mud puppets' },
+        title: { it: 'Soldati d’argilla', en: 'Soldiers of clay' },
         body: {
-          it: 'A Hachinosu soldati d’argilla marciano per la città, e i pirati che gli tagliano la testa non riescono a fermarli. Sono i pupazzi di fango di Grus, che ha mangiato il Frutto Gunyo Gunyo. Al lumacofono dice a [[tashigi|Tashigi]] che il compito è concluso e che [[koby|Kobi]] sta bene, e i suoi pupazzi tengono i pirati lontani dalla piazza. Dopo che [[monkey-d-garp|Garp]] ha raso al suolo la città con un colpo solo, Grus protesta perché Garp ha chiamato Kobi il futuro della Marina, e giura che gli metterà i bastoni tra le ruote. [[kujaku|Kujaku]] gli dice che certe cose si fanno di nascosto.',
-          en: 'On Hachinosu, soldiers made of clay march through the town, and the pirates who cut off their heads cannot stop them. They are the mud puppets of Grus, who has eaten the Glorp-Glorp Fruit. Over the Den Den Mushi he tells [[tashigi|Tashigi]] that the task is complete and that [[koby|Koby]] is safe, and his puppets keep the pirates away from the open square. After [[monkey-d-garp|Garp]] flattens the town with a single blow, Grus complains that Garp called Koby the future of the Navy and swears to drag him down. [[kujaku|Kujaku]] tells him to do that sort of thing in secret.',
+          it: 'A Hachinosu i pirati che danno la caccia a [[koby|Kobi]] si trovano davanti soldati fatti d’argilla, che i loro attacchi non riescono a ferire. Sono opera di Grus, che ha mangiato il Frutto Gunyo Gunyo. Poi [[kujaku|Kujaku]] sposta gli edifici per rinchiudere i pirati, e [[monkey-d-garp|Garp]] arriva su una nave della Marina in volo e devasta la città con un colpo solo.',
+          en: 'On Hachinosu, the pirates hunting [[koby|Koby]] run into soldiers made of clay, which their attacks cannot hurt. They are the work of Grus, who has eaten the Glorp-Glorp Fruit. [[kujaku|Kujaku]] then moves the buildings to pen the pirates in, and [[monkey-d-garp|Garp]] arrives on a flying Marine ship and devastates the town with a single blow.',
         },
       },
     },
@@ -307,10 +307,10 @@ export const eggheadChronicles = {
       episode: 1122,
       chapter: 1088,
       value: {
-        title: { it: 'Una rete di argilla', en: 'A web of clay' },
+        title: { it: 'Pioggia di detriti', en: 'Rubble from above' },
         body: {
-          it: '[[avalo-pizarro|Pizarro]] solleva sopra la nave una mano fatta con l’isola. [[monkey-d-garp|Garp]] dà gli ordini: [[koby|Kobi]] deve distruggere la mano, il contrammiraglio Grus deve proteggere la nave dai detriti e [[helmeppo|Hermeppo]] non deve lasciare che nessuno si metta in mezzo. Grus chiede a Kobi se ha una bomba, e lui non ne ha. Quando il pugno di Kobi manda in pezzi la mano, Grus stende una rete di argilla sopra la nave e ferma le rocce che cadono. Poi Garp chiama per dire di lasciare Hachinosu senza di lui.',
-          en: '[[avalo-pizarro|Pizarro]] raises a hand made of the island over the ship. [[monkey-d-garp|Garp]] gives the orders: [[koby|Koby]] is to destroy the hand, Rear Admiral Grus is to protect the ship from the debris, and [[helmeppo|Helmeppo]] is to keep anyone from getting in their way. Grus asks Koby whether he has a bomb on him, and he has none. When Koby’s punch shatters the hand, Grus throws a web of clay over the ship and catches the falling rock. Then Garp calls to tell them to leave Hachinosu without him.',
+          it: '[[avalo-pizarro|Pizarro]] solleva una mano gigante fatta con l’isola per schiacciare la nave della Marina, e [[monkey-d-garp|Garp]] dà a [[koby|Kobi]], Grus e [[helmeppo|Hermeppo]] un piano per fermarla. Il pugno di Kobi distrugge la mano, e Grus pensa ai detriti prima che colpiscano la nave. I marine festeggiano il salvataggio, ma Garp ordina loro di lasciare Hachinosu senza di lui.',
+          en: '[[avalo-pizarro|Pizarro]] raises a giant hand made of the island to crush the Marines’ ship, and [[monkey-d-garp|Garp]] gives [[koby|Koby]], Grus and [[helmeppo|Helmeppo]] a plan to stop it. Koby’s punch destroys the hand, and Grus deals with the falling rubble before it can reach the ship. The Marines celebrate the rescue, but Garp tells them to leave Hachinosu without him.',
         },
       },
     },
@@ -319,10 +319,10 @@ export const eggheadChronicles = {
     {
       episode: 1090,
       value: {
-        title: { it: 'Quel moccioso', en: 'That annoying brat' },
+        title: { it: 'Le suppliche di Hermeppo', en: 'Helmeppo’s pleading' },
         body: {
-          it: 'Alla base G-14 della Marina, [[tashigi|Tashigi]] sta dando la medicina ai bambini salvati a Punk Hazard quando Doll la chiama. Vuole che Tashigi faccia qualcosa con quel moccioso fastidioso di [[helmeppo|Hermeppo]]. Tashigi risponde che non può farci niente: non si sa che fine abbia fatto il suo migliore amico, e il capitano [[koby|Kobi]] è un collega più giovane a cui tiene anche lei. Lì vicino, Hermeppo e [[hibari|Hibari]] si inchinano davanti a [[prince-grus|Grus]] e lo supplicano di andare sull’isola dei pirati.',
-          en: 'At the G-14 naval branch, [[tashigi|Tashigi]] is handing out medicine to the children rescued from Punk Hazard when Doll calls her over. She wants Tashigi to do something about that annoying brat, [[helmeppo|Helmeppo]]. Tashigi answers that there is nothing she can do: the fate of his best friend is unknown, and Captain [[koby|Koby]] is a dear junior colleague to her too. Nearby, Helmeppo and [[hibari|Hibari]] are bowing before [[prince-grus|Grus]], begging him to go to the Pirate Island.',
+          it: 'Alla base G-14 della Marina, [[tashigi|Tashigi]] sta dando la medicina ai bambini salvati a Punk Hazard quando Doll la chiama per [[helmeppo|Hermeppo]], che continua a supplicare perché qualcuno salvi [[koby|Kobi]]: Doll vuole che ci pensi Tashigi. Intanto Hermeppo e [[hibari|Hibari]] chiedono a [[prince-grus|Grus]] di aiutarli a riportare indietro Kobi.',
+          en: 'At the G-14 naval branch, [[tashigi|Tashigi]] is giving the children rescued from Punk Hazard their medicine when Doll calls on her about [[helmeppo|Helmeppo]] and his pleas for [[koby|Koby]] to be rescued, which she wants Tashigi to deal with. Helmeppo and [[hibari|Hibari]] are asking [[prince-grus|Grus]] to help them bring Koby back.',
         },
       },
     },
@@ -332,8 +332,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Sono già qui', en: 'I am already here' },
         body: {
-          it: '[[monkey-d-garp|Garp]] chiama la base G-14, e Doll gli dice che così la mette in difficoltà: stanno per partire per Egghead, e lui non deve portarle via nemmeno un soldato. Per attaccare l’isola di un Imperatore ci vuole il permesso dei piani alti, gli ricorda, e lui chiede perché mai dovrebbe servirgli. Dopo decenni in Marina, dice lei, dovrebbe saperlo. Garp le dice di non preoccuparsi, perché è già lì. Poco dopo chiama fuori [[helmeppo|Hermeppo]] e gli dice di salire a bordo: vanno a Hachinosu a salvare [[koby|Kobi]].',
-          en: '[[monkey-d-garp|Garp]] calls the G-14 base, and Doll tells him to give her a break: they are about to leave for Egghead, and he is not to take any of her troops. Attacking an island held by an Emperor of the Sea needs permission from the brass, she reminds him, and he asks why he would need it. After decades in the Navy, she says, he ought to know. Garp tells her not to worry, because he is already there. Minutes later he calls [[helmeppo|Helmeppo]] out and tells him to get on board: they are going to Hachinosu to rescue [[koby|Koby]].',
+          it: '[[monkey-d-garp|Garp]] chiama la base G-14, e Doll gli risponde che non può cedergli nessuno dei suoi uomini, tanto più che lui vuole affrontare [[marshall-d-teach|Barbanera]]. Gli chiede se ha avuto il permesso dei piani alti: non l’ha avuto, e lei resta sgomenta. Poi Garp le annuncia di essere già alla base e dice a [[helmeppo|Hermeppo]] di salire a bordo, perché vanno a Hachinosu a salvare [[koby|Kobi]].',
+          en: '[[monkey-d-garp|Garp]] calls the G-14 base, and Doll tells him she cannot spare any of her men, least of all when he means to take on [[marshall-d-teach|Blackbeard]]. She asks whether the brass has cleared his mission. It has not, to her dismay. Then Garp announces that he is already at the base and calls [[helmeppo|Helmeppo]] to come aboard: they are going to Hachinosu to rescue [[koby|Koby]].',
         },
       },
     },
@@ -343,8 +343,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un gigante per capo', en: 'A giant for a boss' },
         body: {
-          it: 'I giganti sono sbarcati su Egghead, e i viceammiragli ricevono l’ordine di lasciare le loro posizioni e dare la caccia a [[jewelry-bonney|Bonney]]. [[bluegrass|Bluegrass]] attaccherà dal mare e dice a Doll di salire. La forza dei giganti cambia molto dall’uno all’altro, dice Bluegrass, e le chiede se ne ha mai affrontato uno. Più di vent’anni fa, risponde Doll, aveva un gigante come superiore. Bluegrass le chiede se parla di [[jaguar-d-saul|Sauro]]. Sì, è la risposta: era forte.',
-          en: 'The giants have landed on Egghead, and the vice admirals are ordered to leave their positions and go after [[jewelry-bonney|Bonney]]. [[bluegrass|Bluegrass]] will attack from the sea and tells Doll to hop on. The strength of giants varies a great deal, Bluegrass says, and asks whether Doll has ever fought one. More than twenty years ago, Doll answers, she had a giant for a boss. Bluegrass asks whether she means [[jaguar-d-saul|Saul]]. Yes, comes the answer: he was strong.',
+          it: 'I giganti sono intervenuti a difendere [[jewelry-bonney|Bonney]], e i viceammiragli le danno la caccia. [[bluegrass|Bluegrass]], che comanda le bestie marine meccaniche, dice a Doll di salire su una di loro per attaccare dal mare, e le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa aveva per superiore proprio un gigante: [[jaguar-d-saul|Sauro]].',
+          en: 'Giants have stepped in to protect [[jewelry-bonney|Bonney]], and the vice admirals go after her. [[bluegrass|Bluegrass]], who is controlling the Sea Beast Weapons, tells Doll to climb onto one so they can attack from the sea, and asks whether she has ever fought a giant. Doll answers that more than twenty years ago she had a giant for a commanding officer: [[jaguar-d-saul|Saul]].',
         },
       },
     },
@@ -354,8 +354,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Di nuovo bambina', en: 'A child again' },
         body: {
-          it: 'I giganti contrattaccano il blocco navale, e Doll guida i marine contro di loro: con una raffica di pugni, il Rock ’n’ Roll Blaster, mette al tappeto uno dei giganti. Poi [[jewelry-bonney|Bonney]] prende lei e [[bluegrass|Bluegrass]], e le due si ritrovano bambine. Doll grida tutta la sua rabbia contro Bonney, mentre Bonney avverte i marine che, se non riescono a prenderla, saranno loro a finire nei guai.',
-          en: 'The giants counterattack the blockade, and Doll leads the Marines against them: with a barrage of punches, Rock ’n’ Roll Blaster, she knocks one of the giants down. Then [[jewelry-bonney|Bonney]] catches her and [[bluegrass|Bluegrass]], and the two are left as small children. Doll shouts her anger at Bonney, while Bonney warns the Marines that they will be in trouble if they fail to catch her.',
+          it: 'Mentre i giganti cominciano ad aprirsi un varco tra le navi della Marina, i viceammiragli Doll e [[bluegrass|Bluegrass]] li affrontano. Con il Rock ’n’ Roll Blaster, Doll sconfigge uno dei giganti. Poi [[jewelry-bonney|Bonney]] batte entrambe le donne e le trasforma in due bambine.',
+          en: 'As the giants start to fight their way out through the Marine blockade, Vice Admirals Doll and [[bluegrass|Bluegrass]] move against them. Doll beats one of the giants with Rock ’n’ Roll Blaster. Then [[jewelry-bonney|Bonney]] defeats both vice admirals and turns them into small children.',
         },
       },
     },
@@ -364,10 +364,10 @@ export const eggheadChronicles = {
     {
       episode: 1113,
       value: {
-        title: { it: 'Da bravi', en: 'Be good' },
+        title: { it: 'Palazzi in movimento', en: 'Moving buildings' },
         body: {
-          it: 'Mentre [[koby|Kobi]] corre per Hachinosu, i pirati si accorgono che gli edifici si stanno muovendo. Una donna li frusta per farli avanzare, dicendo loro di fare i bravi e di rimettersi dritti. È Kujaku, contrammiraglio dello SWORD e nipote di [[tsuru|Tsuru]], che ha mangiato il Frutto Muchi Muchi. Quando un pirata la fissa, gli chiede se per un pirata un marine sia una cosa tanto rara da vedere. Poi gli dice che è carino, di avvicinarsi, e che lo addestrerà lei.',
-          en: 'While [[koby|Koby]] runs through Hachinosu, pirates notice that the buildings are moving. A woman is whipping them forward, telling them to be good and to straighten up. She is Kujaku, a SWORD rear admiral and the granddaughter of [[tsuru|Tsuru]], who has eaten the Whip-Whip Fruit. When one pirate stares at her, she asks whether a Marine is such a rare sight for a pirate. Then she calls him cute, tells him to come closer, and says she is going to discipline him.',
+          it: 'Mentre [[koby|Kobi]] scappa dai pirati che gli danno la caccia a Hachinosu, la Marina passa all’attacco. Compaiono soldati d’argilla, e poi alcuni edifici cominciano a muoversi. A spostarli è Kujaku, che fa parte dello SWORD: con la sua frusta riesce a muovere palazzi interi.',
+          en: 'While [[koby|Koby]] runs from the pirates hunting him on Hachinosu, the Marines attack. Soldiers of clay appear, and then some of the buildings start to move. The one moving them is Kujaku, a member of SWORD, who can shift whole buildings with her whip.',
         },
       },
     },
@@ -375,10 +375,10 @@ export const eggheadChronicles = {
       episode: 1114,
       chapter: 1081,
       value: {
-        title: { it: 'La piazza chiusa', en: 'The closed square' },
+        title: { it: 'Un cerchio di palazzi', en: 'A ring of buildings' },
         body: {
-          it: 'I pirati respinti dai soldati d’argilla si accorgono che la piazza ha cambiato forma: Kujaku ha spostato gli edifici tutto intorno, e non c’è più via d’uscita. Una nave da guerra della Marina vola sopra la città, e [[monkey-d-garp|Garp]] si lancia sui pirati intrappolati, radendo al suolo la città con un colpo solo. Dopo, Kujaku gli dice che è un bambino cattivo, perché ha esagerato. Quando [[prince-grus|Grus]] giura di mettere i bastoni tra le ruote a [[koby|Kobi]], lei lo chiama bamboccio viziato e gli dice che certe cose si fanno di nascosto. Poco dopo [[kuzan|Kuzan]] congela [[hibari|Hibari]].',
-          en: 'The pirates driven back by the clay soldiers realise that the open square has changed shape: Kujaku has moved the buildings around it, and there is no way out. A Marine warship flies over the town, and [[monkey-d-garp|Garp]] leaps from it onto the trapped pirates, flattening the town with one blow. Afterwards Kujaku calls Garp a bad boy for overdoing it. When [[prince-grus|Grus]] swears to drag [[koby|Koby]] down, she calls him a spoilt child and tells him that such things are done in secret. Minutes later [[kuzan|Kuzan]] freezes [[hibari|Hibari]].',
+          it: 'Kujaku sposta gli edifici di Hachinosu fino a chiudere i pirati in un cerchio, senza via d’uscita. Una nave della Marina arriva in volo sulla città, e [[monkey-d-garp|Garp]] devasta tutto con un colpo solo. Più tardi compare [[kuzan|Kuzan]], che congela [[hibari|Hibari]].',
+          en: 'Kujaku moves the buildings of Hachinosu into a ring around the pirates, leaving them nowhere to go. A Marine ship comes flying over the town, and [[monkey-d-garp|Garp]] devastates the place with a single blow. Later [[kuzan|Kuzan]] appears and freezes [[hibari|Hibari]] solid.',
         },
       },
     },
@@ -386,10 +386,10 @@ export const eggheadChronicles = {
       episode: 1121,
       chapter: 1087,
       value: {
-        title: { it: 'Tornerà presto', en: 'He will be back soon' },
+        title: { it: 'In attesa degli altri', en: 'Waiting for the others' },
         body: {
-          it: 'Al lumacofono, Kujaku riferisce a [[monkey-d-garp|Garp]] che i prigionieri, tutti i soldati e i feriti hanno lasciato l’isola. La nave è pronta a salpare, e Garp ordina la ritirata. Sul ponte [[hibari|Hibari]], ormai scongelata, si sveglia, chiede dove sia [[koby|Kobi]] e si scusa per essere stata d’intralcio. Kujaku le dice che Kobi tornerà presto e che è contenta di vederla stare bene. Un attimo dopo l’isola intera comincia a muoversi.',
-          en: 'Over the Den Den Mushi, Kujaku reports to [[monkey-d-garp|Garp]] that the prisoners, all the soldiers and the wounded have left the island. The ship is ready to sail, and Garp orders the retreat. On deck, [[hibari|Hibari]] wakes up once she has thawed, asks where [[koby|Koby]] is and apologises for holding everyone back. Kujaku tells her that Koby will be back soon, and that she is glad Hibari is all right. A moment later the island itself begins to move.',
+          it: 'Dalla nave di [[monkey-d-garp|Garp]], tornata al largo, Kujaku lo chiama per sapere come va. I civili che erano prigionieri e i marine feriti sono partiti tutti, gli riferisce, quindi lui può andarsene quando vuole. [[hibari|Hibari]], scongelata, chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio, e Kujaku la rassicura: Kobi e gli altri torneranno.',
+          en: 'From [[monkey-d-garp|Garp]]’s ship, now back at sea, Kujaku calls him for news. The captured civilians and the injured Marines have all set out, she reports, so he can leave whenever he likes. [[hibari|Hibari]], thawed out, asks about [[koby|Koby]] and apologises for being a nuisance, and Kujaku reassures her that Koby and the others will come back.',
         },
       },
     },
