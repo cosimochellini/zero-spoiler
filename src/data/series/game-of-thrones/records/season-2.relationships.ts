@@ -9724,10 +9724,10 @@ const north6 = {
   },
   brTheon51: {
     character: 'theon-greyjoy',
-    type: { en: 'Sansa’s companion', it: 'Compagno di Sansa' },
+    type: { en: 'Sansa’s rescuer', it: 'Salvatore di Sansa' },
     summary: {
-      en: 'The man who fled Winterfell with Sansa. He kills a hunter who has Podrick down.',
-      it: 'L’uomo fuggito da Grande Inverno con Sansa. Uccide un cacciatore che ha atterrato Podrick.',
+      en: 'Theon, who fled Winterfell with Sansa and killed a hunter who had Podrick down.',
+      it: 'Theon, fuggito da Grande Inverno con Sansa, che ha ucciso un cacciatore che aveva atterrato Podrick.',
     },
   },
   brPodrick51: {
@@ -9957,7 +9957,7 @@ const north6 = {
   },
   raLittleWalder323: {
     character: 'little-walder-frey',
-    type: { en: 'Squire', it: 'Scudiero' },
+    type: { en: 'Dead squire', it: 'Scudiero morto' },
     summary: {
       en: 'His squire, found dead in the snow.',
       it: 'Il suo scudiero, trovato morto nella neve.',
@@ -10006,7 +10006,7 @@ const north6 = {
   },
   bwTheon284: {
     character: 'theon-greyjoy',
-    type: { en: 'Prisoner', it: 'Prigioniero' },
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
     summary: {
       en: 'Reek, whom he and his cousin fetch from the cells.',
       it: 'Reek, che lui e suo cugino vanno a prendere nelle celle.',
@@ -10044,6 +10044,14 @@ const north6 = {
       it: 'Lord Manderly, i cui uomini Big Walder accusa della morte di suo cugino.',
     },
   },
+  bwRamsay323: {
+    character: 'ramsay-snow',
+    type: { en: 'Lord he serves', it: 'Signore che serve' },
+    summary: {
+      en: 'Lord Ramsay, whom he serves as a squire. His cousin Little Walder served with him until he was found dead.',
+      it: 'Lord Ramsay, che serve come scudiero. Suo cugino Little Walder lo serviva con lui finché non è stato trovato morto.',
+    },
+  },
   // Little Walder, the books.
   lwBigWalder272: {
     character: 'big-walder-frey',
@@ -10079,7 +10087,7 @@ const north6 = {
   },
   lwTheon284: {
     character: 'theon-greyjoy',
-    type: { en: 'Prisoner', it: 'Prigioniero' },
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
     summary: {
       en: 'Reek, the cowering prisoner he and Big Walder bring before Ramsay.',
       it: 'Reek, il prigioniero tremante che lui e Big Walder portano davanti a Ramsay.',
@@ -10096,10 +10104,10 @@ const north6 = {
   // Wyman, the books.
   wmRodrik272: {
     character: 'rodrik-cassel',
-    type: { en: 'Castellan', it: 'Castellano' },
+    type: { en: 'Former castellan', it: 'Ex castellano' },
     summary: {
-      en: 'Winterfell’s castellan, who could not stop the fighting between Manderly and Bolton men in the Hornwood. Rodrik was killed when the Dreadfort men turned on his army outside Winterfell.',
-      it: 'Il castellano di Grande Inverno, che non è riuscito a fermare gli scontri tra uomini dei Manderly e dei Bolton nelle terre degli Hornwood. Rodrik è stato ucciso quando gli uomini del Dreadfort si sono voltati contro il suo esercito fuori da Grande Inverno.',
+      en: 'Winterfell’s former castellan, who could not stop the fighting between Manderly and Bolton men in the Hornwood. Rodrik was killed when the Dreadfort men turned on his army outside Winterfell.',
+      it: 'L’ex castellano di Grande Inverno, che non è riuscito a fermare gli scontri tra uomini dei Manderly e dei Bolton nelle terre degli Hornwood. Rodrik è stato ucciso quando gli uomini del Dreadfort si sono voltati contro il suo esercito fuori da Grande Inverno.',
     },
   },
   wmDonella272: {
@@ -10191,6 +10199,46 @@ const north6 = {
     },
   },
   // Davos, the books.
+  dvStannis272: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'His king, who would have beheaded him for sending Edric away, until Davos read him the letter from the Night’s Watch.',
+      it: 'Il suo re, che voleva decapitarlo per aver fatto partire Edric, finché Davos non gli ha letto la lettera dei Guardiani della notte.',
+    },
+  },
+  dvEdric272: {
+    character: 'edric-storm',
+    type: { en: 'Boy he saved', it: 'Ragazzo che ha salvato' },
+    summary: {
+      en: 'The boy he smuggled off Dragonstone by night on one of Salladhor’s ships, before Melisandre could burn him.',
+      it: 'Il ragazzo che di notte ha fatto partire da Roccia del Drago su una delle navi di Salladhor, prima che Melisandre potesse bruciarlo.',
+    },
+  },
+  dvMelisandre272: {
+    character: 'melisandre',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The red priestess, who had not seen in her flames that Edric would be gone.',
+      it: 'La sacerdotessa rossa, che nelle sue fiamme non aveva visto che Edric sarebbe partito.',
+    },
+  },
+  dvSalladhor272: {
+    character: 'salladhor-saan',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'The pirate whose ship carried Edric away.',
+      it: 'Il pirata sulla cui nave Edric è stato portato via.',
+    },
+  },
+  dvJoffrey272: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Rival king', it: 'Re rivale' },
+    summary: {
+      en: 'The boy king. Davos brought Stannis word of Joffrey’s death.',
+      it: 'Il re ragazzo. Davos ha portato a Stannis la notizia della morte di Joffrey.',
+    },
+  },
   dvStannis281: {
     character: 'stannis-baratheon',
     type: { en: 'King', it: 'Re' },
@@ -10272,6 +10320,38 @@ const north6 = {
     },
   },
   // Asha, the books.
+  agBalon272: {
+    character: 'balon-greyjoy',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, the late king, who wanted her to follow him. After Balon’s death she claimed his throne at the kingsmoot.',
+      it: 'Il padre, il defunto re, che la voleva come erede. Dopo la morte di Balon lei ne ha reclamato il trono all’acclamazione di re.',
+    },
+  },
+  agEuron272: {
+    character: 'euron-greyjoy',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'Her uncle, whom the captains made king at the kingsmoot over her claim. Asha has fled the Iron Islands with those loyal to her.',
+      it: 'Lo zio, che all’acclamazione di re i capitani hanno preferito alla pretesa di lei. Asha è fuggita dalle Isole di Ferro con chi le è rimasto fedele.',
+    },
+  },
+  agVictarion272: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, a claimant at the kingsmoot with Aeron’s blessing, whom the captains passed over for Euron.',
+      it: 'Lo zio, pretendente all’acclamazione di re con la benedizione di Aeron, che i capitani hanno scartato per Euron.',
+    },
+  },
+  agAeron272: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, a priest, who led the kingsmoot.',
+      it: 'Lo zio, un sacerdote, che ha guidato l’acclamazione di re.',
+    },
+  },
   agRamsay298: {
     character: 'ramsay-snow',
     type: { en: 'Enemy', it: 'Nemico' },
@@ -10345,6 +10425,46 @@ const north6 = {
     },
   },
   // Stannis, the books.
+  stMelisandre272: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who asked again for Edric. She had not seen in her flames that the boy was gone.',
+      it: 'La sacerdotessa rossa, che ha chiesto di nuovo Edric. Nelle sue fiamme non aveva visto che il ragazzo era partito.',
+    },
+  },
+  stJon272: {
+    character: 'jon-snow',
+    type: { en: 'Eddard Stark’s son', it: 'Figlio di Eddard Stark' },
+    summary: {
+      en: 'Eddard Stark’s bastard, to whom Stannis offered legitimacy and Winterfell. Jon was chosen Lord Commander of the Night’s Watch instead.',
+      it: 'Il bastardo di Eddard Stark, a cui Stannis aveva offerto la legittimazione e Grande Inverno. Jon è stato invece scelto come Lord Comandante dei Guardiani della notte.',
+    },
+  },
+  stJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Flatterer', it: 'Adulatore' },
+    summary: {
+      en: 'A brother of the Watch, whose fawning Stannis sees through: he knew Janos in King’s Landing as a taker of bribes.',
+      it: 'Un confratello dei Guardiani della notte, le cui lusinghe non ingannano Stannis: ad Approdo del Re il re lo conosceva come uno che accettava tangenti.',
+    },
+  },
+  stSam272: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The steward who killed an Other with dragonglass. Stannis questioned Sam about it, and asked to be shown the Black Gate.',
+      it: 'L’attendente che ha ucciso un Estraneo con il vetro di drago. Stannis lo ha interrogato in proposito e ha chiesto di vedere la Porta Nera.',
+    },
+  },
+  stVal272: {
+    character: 'val',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'Dalla’s sister, held at Castle Black, whom Stannis meant to wed to Jon.',
+      it: 'La sorella di Dalla, tenuta a Castello Nero, che Stannis voleva dare in sposa a Jon.',
+    },
+  },
   stJon275: {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
@@ -12214,10 +12334,21 @@ export const season2Relationships = {
         riverlands5.ashBalon255,
       ],
     },
-    // Stage 6 (#1965), the books: The Wayward Bride (298), ordered by "Home"
-    // (52), which lists it, The King's Prize (314) and The Sacrifice (334).
-    // Her show side is the Iron Islands and Meereen groups' (#1970, #1968).
-    // See the `north6` block.
+    // Stage 6 (#1965), the books: the stage's opening (272), The Wayward Bride
+    // (298), ordered by "Home" (52), which lists it, The King's Prize (314)
+    // and The Sacrifice (334). Her show side is the Iron Islands and Meereen
+    // groups' (#1970, #1968). See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.agBalon272,
+        north6.agEuron272,
+        north6.agVictarion272,
+        north6.agAeron272,
+      ],
+    },
     {
       episode: 52,
       chapter: 298,
@@ -13024,7 +13155,7 @@ export const season2Relationships = {
       episode: 51,
       chapter: 323,
       source: 'chapter',
-      value: [north6.bwLittleWalder323, north6.bwWyman323, north6.bwRamsay284],
+      value: [north6.bwLittleWalder323, north6.bwWyman323, north6.bwRamsay323],
     },
   ],
   'little-walder-frey': [
@@ -13858,10 +13989,22 @@ export const season2Relationships = {
         wall5.staDavos49,
       ],
     },
-    // Stage 6 (#1965), the books: Jon I (275), Jon II (279), Jon III (282) and
-    // Jon IV (289) at the Wall, The King's Prize (314) and The Sacrifice
-    // (334), each ordered by the season-6 episode that lists its chapter. See
-    // the `north6` block.
+    // Stage 6 (#1965), the books: the stage's opening (272), Jon I (275), Jon
+    // II (279), Jon III (282) and Jon IV (289) at the Wall, The King's Prize
+    // (314) and The Sacrifice (334), each ordered by the season-6 episode that
+    // lists its chapter. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.stMelisandre272,
+        north6.stJon272,
+        north6.stJanos272,
+        north6.stSam272,
+        north6.stVal272,
+      ],
+    },
     {
       episode: 51,
       chapter: 275,
@@ -14464,9 +14607,22 @@ export const season2Relationships = {
         wall5.daMance41,
       ],
     },
-    // Stage 6 (#1965), the books: Davos I (281) to Davos IV (301), each
-    // ordered by the season-6 episode that lists it or by the stage's pace.
-    // His show side is the Wall group's (#1964). See the `north6` block.
+    // Stage 6 (#1965), the books: the stage's opening (272), Davos I (281) to
+    // Davos IV (301), each ordered by the season-6 episode that lists it or by
+    // the stage's pace. His show side is the Wall group's (#1964). See the
+    // `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.dvStannis272,
+        north6.dvEdric272,
+        north6.dvMelisandre272,
+        north6.dvSalladhor272,
+        north6.dvJoffrey272,
+      ],
+    },
     {
       episode: 52,
       chapter: 281,

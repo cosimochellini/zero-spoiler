@@ -352,6 +352,17 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'petyr-baelish',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'The Boltons destroyed his army',
+      it: 'I Bolton hanno distrutto il suo esercito',
+    },
+  },
+  {
+    owner: 'petyr-baelish',
     person: 'robin-arryn',
     unit: 'episode',
     at: 54,
@@ -872,6 +883,14 @@ const PINS: RelationshipPin[] = [
     owner: 'davos-seaworth',
     person: 'stannis-baratheon',
     unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: { en: 'who would have beheaded him', it: 'che voleva decapitarlo' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
     at: 281,
     order: 52,
     words: {
@@ -908,6 +927,14 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'asha-greyjoy',
+    person: 'balon-greyjoy',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: { en: 'Her father, the late king', it: 'Il padre, il defunto re' },
+  },
+  {
+    owner: 'asha-greyjoy',
     person: 'ramsay-snow',
     unit: 'chapter',
     at: 298,
@@ -934,6 +961,17 @@ const PINS: RelationshipPin[] = [
     words: {
       en: 'so aged that she does not know him',
       it: 'così invecchiato che lei non lo riconosce',
+    },
+  },
+  {
+    owner: 'stannis-baratheon',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'She had not seen in her flames that the boy was gone',
+      it: 'Nelle sue fiamme non aveva visto che il ragazzo era partito',
     },
   },
   {
@@ -1021,9 +1059,21 @@ const REFRESHED: Refreshed[] = [
     person: 'ramsay-snow',
     unit: 'chapter',
     from: 284,
-    to: 344,
+    to: 322,
     fresh: { en: 'serve as squires', it: 'servono come scudieri' },
     stale: { en: 'serve at the Dreadfort', it: 'servono a Forte Terrore' },
+  },
+  {
+    owner: 'big-walder-frey',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    from: 323,
+    to: 344,
+    fresh: {
+      en: 'served with him until he was found dead',
+      it: 'finché non è stato trovato morto',
+    },
+    stale: { en: 'he and his cousin serve', it: 'lui e suo cugino servono' },
   },
   {
     owner: 'little-walder-frey',
@@ -1441,6 +1491,174 @@ const OPENED: Opened[] = [
   },
 ]
 
+/**
+ * Stale words and types found in review round 3 (#2357). Each must be off
+ * the owner's card on the person at every count of the stage in that unit,
+ * from `from` when a row gives it. A `type` row matches the whole type; a
+ * `summary` row any part of the text.
+ */
+interface Stale {
+  field: 'summary' | 'type'
+  from?: number
+  owner: string
+  person: string
+  stale: Record<Locale, string>
+  unit: Unit
+}
+
+const STALE: Stale[] = [
+  {
+    owner: 'brienne-of-tarth',
+    person: 'theon-greyjoy',
+    unit: 'episode',
+    field: 'type',
+    stale: { en: 'Sansa’s companion', it: 'Compagno di Sansa' },
+  },
+  {
+    owner: 'big-walder-frey',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    field: 'summary',
+    from: 323,
+    stale: { en: 'he and his cousin serve', it: 'lui e suo cugino servono' },
+  },
+  {
+    owner: 'wyman-manderly',
+    person: 'rodrik-cassel',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Castellan', it: 'Castellano' },
+  },
+  {
+    owner: 'wyman-manderly',
+    person: 'rodrik-cassel',
+    unit: 'chapter',
+    field: 'summary',
+    stale: {
+      en: 'Winterfell’s castellan',
+      it: 'Il castellano di Grande Inverno',
+    },
+  },
+  {
+    owner: 'wolkan',
+    person: 'roose-bolton',
+    unit: 'episode',
+    field: 'type',
+    from: 52,
+    stale: { en: 'Lord', it: 'Signore' },
+  },
+  {
+    owner: 'robin-arryn',
+    person: 'sansa-stark',
+    unit: 'episode',
+    field: 'summary',
+    stale: { en: 'wed to Ramsay Bolton', it: 'sposata a Ramsay Bolton' },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    field: 'summary',
+    stale: {
+      en: 'The king who would behead him',
+      it: 'Il re che vorrebbe decapitarlo',
+    },
+  },
+  {
+    owner: 'stannis-baratheon',
+    person: 'melisandre',
+    unit: 'chapter',
+    field: 'summary',
+    stale: {
+      en: 'says Tommen will be named king',
+      it: 'annuncia che Tommen sarà proclamato re',
+    },
+  },
+  {
+    owner: 'petyr-baelish',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    field: 'type',
+    stale: { en: 'Claimant', it: 'Pretendente' },
+  },
+  {
+    owner: 'asha-greyjoy',
+    person: 'balon-greyjoy',
+    unit: 'chapter',
+    field: 'summary',
+    stale: { en: 'Her father, the king', it: 'Il padre, il re' },
+  },
+  {
+    owner: 'sansa-stark',
+    person: 'theon-greyjoy',
+    unit: 'episode',
+    field: 'type',
+    from: 52,
+    stale: { en: 'Companion in flight', it: 'Compagno di fuga' },
+  },
+  {
+    owner: 'wolkan',
+    person: 'ramsay-snow',
+    unit: 'episode',
+    field: 'type',
+    from: 59,
+    stale: { en: 'Lord Bolton', it: 'Lord Bolton' },
+  },
+  {
+    owner: 'harald-karstark',
+    person: 'ramsay-snow',
+    unit: 'episode',
+    field: 'type',
+    from: 59,
+    stale: { en: 'Liege', it: 'Signore' },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    field: 'type',
+    from: 323,
+    stale: { en: 'Master', it: 'Padrone' },
+  },
+  {
+    owner: 'ramsay-snow',
+    person: 'little-walder-frey',
+    unit: 'chapter',
+    field: 'type',
+    from: 323,
+    stale: { en: 'Squire', it: 'Scudiero' },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'little-walder-frey',
+    unit: 'chapter',
+    field: 'type',
+    from: 323,
+    stale: { en: 'Ramsay’s squire', it: 'Scudiero di Ramsay' },
+  },
+  {
+    owner: 'arnolf-karstark',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Host', it: 'Ospite' },
+  },
+  {
+    owner: 'big-walder-frey',
+    person: 'theon-greyjoy',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Prisoner', it: 'Prigioniero' },
+  },
+  {
+    owner: 'little-walder-frey',
+    person: 'theon-greyjoy',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Prisoner', it: 'Prigioniero' },
+  },
+]
+
 /** Card types retyped in review round 1, held over the same kind of range. */
 interface Retyped {
   from: number
@@ -1573,8 +1791,13 @@ const SHOW_ONLY = ['harald-karstark', 'lyanna-mormont', 'wolkan']
 
 const { archive } = loadedSeries('game-of-thrones')
 
-/** The first chapter of stage 6. */
-const FIRST_CHAPTER = 272
+/** The owners this file pins. */
+const OWNERS = [...new Set(PINS.map(({ owner }) => owner))]
+
+const UNITS: Unit[] = ['episode', 'chapter']
+
+/** The first count of stage 6 in each unit. */
+const FIRST: Record<Unit, number> = { episode: 51, chapter: 272 }
 
 /** The last count of stage 6 in each unit. */
 const EDGE: Record<Unit, number> = { episode: 60, chapter: 344 }
@@ -1628,6 +1851,43 @@ function lastOf({ owner, person, unit, at }: RelationshipPin): number {
   return (dropped?.count ?? EDGE[unit] + 1) - 1
 }
 
+/** One card in force on an owner's page, over the counts it holds. */
+interface InForce {
+  card: Relationship
+  counts: number[]
+}
+
+/**
+ * Every card an owner's page shows in a unit during the stage, each over the
+ * counts its snapshot is in force: from the snapshot (or the stage's first
+ * count) to one before the next snapshot told in that unit (or the edge). A
+ * card that leaves and comes back is followed in each snapshot that has it.
+ */
+function inForce(owner: string, unit: Unit): InForce[] {
+  const entity = archive.getCharacter(owner)
+  if (entity === undefined) {
+    throw new Error(`${owner} is not a character`)
+  }
+  const byCount = new Map<number, Relationship[]>()
+  for (const entry of archive.datedOf(entity, 'relationships')) {
+    const count = unit === 'episode' ? entry.episode : entry.chapter
+    if (count !== undefined && toldIn(entry, unit)) {
+      byCount.set(count, entry.value)
+    }
+  }
+  const steps = [...byCount].toSorted(([a], [b]) => a - b)
+
+  return steps.flatMap(([count, value], index) => {
+    const next = steps[index + 1]?.[0] ?? EDGE[unit] + 1
+    const counts = countsOf(
+      Math.max(count, FIRST[unit]),
+      Math.min(next - 1, EDGE[unit]),
+    )
+
+    return counts.length === 0 ? [] : value.map((card) => ({ card, counts }))
+  })
+}
+
 /** The counts from `from` to `to`, both included. */
 function countsOf(from: number, to: number): number[] {
   return Array.from({ length: to - from + 1 }, (_, index) => from + index)
@@ -1652,7 +1912,7 @@ describe.each(LOCALES)(
     checkPins(PINS, locale)
 
     it.each(PINS)(
-      'holds $owner’s step on $person from $unit $at to the next snapshot',
+      'holds $owner’s step on $person from $unit $at until a snapshot drops it',
       (pin) => {
         const counts = countsOf(pin.at, lastOf(pin))
         for (const count of counts) {
@@ -1682,10 +1942,44 @@ describe.each(LOCALES)(
       },
     )
 
+    it.each(OWNERS.flatMap((owner) => UNITS.map((unit) => ({ owner, unit }))))(
+      'keeps every card on $owner’s $unit page unchanged while it is in force',
+      ({ owner, unit }) => {
+        for (const { card, counts } of inForce(owner, unit)) {
+          for (const count of counts) {
+            const shown = cardAt([owner, card.character], [unit, count], locale)
+            const where = `${card.character} at ${unit} ${String(count)}`
+
+            expect(shown?.summary, where).toBe(card.summary[locale])
+            expect(shown?.type, where).toBe(card.type[locale])
+          }
+        }
+      },
+    )
+
+    it.each(STALE)(
+      'keeps the stale $field off $owner’s card on $person',
+      ({ owner, person, unit, field, from, stale }) => {
+        const counts = countsOf(from ?? FIRST[unit], EDGE[unit])
+
+        for (const count of counts) {
+          const shown = cardAt([owner, person], [unit, count], locale)
+          const where = `${unit} ${String(count)}`
+
+          const carried =
+            field === 'type' ?
+              shown?.type === stale[locale]
+            : (shown?.summary ?? '').includes(stale[locale])
+
+          expect(carried, where).toBe(false)
+        }
+      },
+    )
+
     it.each(OPENED)(
       'keeps $owner’s earlier card on $person out of the whole stage',
       ({ owner, person, stale }) => {
-        for (const count of countsOf(FIRST_CHAPTER, EDGE.chapter)) {
+        for (const count of countsOf(FIRST.chapter, EDGE.chapter)) {
           expect(
             cardAt([owner, person], ['chapter', count], locale)?.summary ?? '',
             `chapter ${String(count)}`,

@@ -32689,7 +32689,7 @@ const north6 = {
   },
   saTheon52: {
     character: 'theon-greyjoy',
-    type: { en: 'Companion in flight', it: 'Compagno di fuga' },
+    type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
       en: 'Theon, who saved her from Ramsay’s hunters. Sure that he has wronged her family past forgiving, he will not go on to Castle Black: he leaves her with Brienne and Podrick and rides for home.',
       it: 'Theon, che l’ha salvata dai cacciatori di Ramsay. Convinto di aver fatto alla sua famiglia un torto che non si perdona, non prosegue per Castello Nero: la lascia con Brienne e Podrick e parte per tornare a casa.',
@@ -33215,6 +33215,46 @@ const north6 = {
     },
   },
   // Petyr, the show.
+  pbStannis51: {
+    character: 'stannis-baratheon',
+    type: { en: 'Defeated claimant', it: 'Pretendente sconfitto' },
+    summary: {
+      en: 'The claimant Petyr, leaving Winterfell, expected to beat the Boltons. The Boltons destroyed his army.',
+      it: 'Il pretendente che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton. I Bolton hanno distrutto il suo esercito.',
+    },
+  },
+  pbOlenna51: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The Queen of Thorns, who meets him in his ransacked brothel. She reminds him of their part in Joffrey’s death and warns him against silencing her; he offers her what he gave Cersei, a handsome young man.',
+      it: 'La Regina di Spine, che lo incontra nel bordello saccheggiato di Petyr. Gli ricorda la parte che hanno avuto nella morte di Joffrey e lo avverte di non provare a farla tacere; lui le offre quello che ha dato a Cersei, un bel giovane.',
+    },
+  },
+  pbCersei51: {
+    character: 'cersei-lannister',
+    type: { en: 'King’s mother', it: 'Madre del re' },
+    summary: {
+      en: 'The king’s mother, who summoned him. Petyr tells her the Boltons mean to wed Sansa to Ramsay, without saying that the match is his own doing, offers the knights of the Vale against the winner in the North, and asks to be named Warden of the North.',
+      it: 'La madre del re, che lo ha convocato. Petyr le dice che i Bolton vogliono dare Sansa in sposa a Ramsay, senza dire di aver combinato lui il matrimonio, le offre i cavalieri della Valle contro il vincitore al Nord e chiede di essere nominato Protettore del Nord.',
+    },
+  },
+  pbLancel51: {
+    character: 'lancel-lannister',
+    type: { en: 'Sparrow', it: 'Passero' },
+    summary: {
+      en: 'A Lannister knight of the Faith Militant, who warns him the new King’s Landing will not stand for Petyr’s brothels.',
+      it: 'Un cavaliere Lannister del Credo Militante, che lo avverte che la nuova Approdo del Re non tollererà i bordelli di Petyr.',
+    },
+  },
+  pbSansa51: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he left at Winterfell. In King’s Landing he told Cersei the Boltons meant to wed Sansa to Ramsay.',
+      it: 'La ragazza Stark che ha lasciato a Grande Inverno. Ad Approdo del Re ha detto a Cersei che i Bolton volevano dare Sansa in sposa a Ramsay.',
+    },
+  },
   pbRobin54: {
     character: 'robin-arryn',
     type: { en: 'Stepson', it: 'Figliastro' },
@@ -33340,8 +33380,8 @@ const north6 = {
     character: 'sansa-stark',
     type: { en: 'Cousin', it: 'Cugina' },
     summary: {
-      en: 'His cousin, wed to Ramsay Bolton. With Petyr he agrees to send the knights of the Vale to her aid.',
-      it: 'Sua cugina, sposata a Ramsay Bolton. Con Petyr decide di mandare i cavalieri della Valle in suo aiuto.',
+      en: 'His cousin, whom the Boltons married to Ramsay. With Petyr he agrees to send the knights of the Vale to her aid.',
+      it: 'Sua cugina, che i Bolton hanno dato in sposa a Ramsay. Con Petyr decide di mandare i cavalieri della Valle in suo aiuto.',
     },
   },
   // Podrick, the show.
@@ -33580,7 +33620,7 @@ const north6 = {
   },
   thLittleWalder323: {
     character: 'little-walder-frey',
-    type: { en: 'Ramsay’s squire', it: 'Scudiero di Ramsay' },
+    type: { en: 'Ramsay’s dead squire', it: 'Scudiero morto di Ramsay' },
     summary: {
       en: 'Ramsay’s squire, found dead in the snow. Abel’s women say it was none of their doing.',
       it: 'Lo scudiero di Ramsay, trovato morto nella neve. Le donne di Abel dicono di non averci avuto parte.',
@@ -33588,7 +33628,7 @@ const north6 = {
   },
   thRamsay323: {
     character: 'ramsay-snow',
-    type: { en: 'Master', it: 'Padrone' },
+    type: { en: 'Former master', it: 'Ex padrone' },
     summary: {
       en: 'Lord Ramsay, who with Roose ends the fight in the hall: if the men want blood, let them turn on Stannis.',
       it: 'Lord Ramsay, che con Roose mette fine alla rissa nella sala: se gli uomini vogliono sangue, si rivolgano contro Stannis.',
@@ -46187,11 +46227,23 @@ export const season1Relationships = {
         winterfell5.petYohn249,
       ],
     },
-    // Stage 6 (#1965), the show: "Book of the Stranger" (54), "The Door" (55),
-    // "Battle of the Bastards" (59) and "The Winds of Winter" (60), ordered at
-    // 344. The 54 entry drops his King's Landing cards, Lancel's among them
-    // (#1963). The books leave him in the Vale through the end of Dance. See
-    // the `north6` block.
+    // Stage 6 (#1965), the show: "The Red Woman" (51), "Book of the Stranger"
+    // (54), "The Door" (55), "Battle of the Bastards" (59) and "The Winds of
+    // Winter" (60), ordered at 344. The 54 entry drops his King's Landing
+    // cards, Lancel's among them (#1963). The books leave him in the Vale
+    // through the end of Dance. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.pbStannis51,
+        north6.pbOlenna51,
+        north6.pbCersei51,
+        north6.pbLancel51,
+        north6.pbSansa51,
+      ],
+    },
     {
       episode: 54,
       chapter: 344,

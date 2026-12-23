@@ -237,14 +237,15 @@ stage.
 
 ## Relationships (#1965)
 
-27 owners get stage-6 snapshots: 46 show entries and 58 book entries, 326 new
+27 owners get stage-6 snapshots: 47 show entries and 61 book entries, 341 new
 cards. Wolkan's, Harald's, Lyanna's, Wylla's, Barbrey's and Arnolf's are in
 `season-6.relationships.ts`; a returning owner's stay in the module that filed
 it, in a `north6` block. The North row of `STAGE_6_GROUPS` lists them;
-`thronesSeason6NorthRelationships.test.ts` checks 104 steps, in both locales, at
-each pin and one before, at every count from the pin to the owner's next
-snapshot in that medium, and keeps each out of the other medium. Its helpers are
-in `src/test/thronesRelationships.ts`.
+`thronesSeason6NorthRelationships.test.ts` checks 108 steps, in both locales, at
+each pin and one before, at every count from the pin until a snapshot drops the
+card, and keeps each out of the other medium. It also checks every card in force
+on these pages, text and type, at every count its snapshot covers. Its helpers
+are in `src/test/thronesRelationships.ts`.
 
 Ordering: a show entry carries the Dance chapter its episode adapts (318 or 323
 for 51, 318 for 52, 284 for 53, 341 for Ramsay's letter in 54, 307 for the
@@ -258,11 +259,13 @@ of Winterfell), or the stage's pace (52 for Davos I, 53 for Davos II and Reek
 II, 55 for Reek III, 56 for The Turncloak), floored at the owner's episode gate
 (Barbrey's 318 sits at 55, Wyman's and Wylla's at 60).
 
-Openings: Ramsay, Jeyne, Wyman, Big Walder and Little Walder open the books'
-stage at 272, before their first Dance chapter. Their earlier cards were false
-from there on (Bran holding Winterfell, Theon as its prince, Rodrik still
-castellan, Arya at the needlework lessons), so the 272 entry restates what still
-holds, in the past tense, and adds nothing the reader has not read.
+Openings: Ramsay, Jeyne, Wyman, Big Walder, Little Walder, Davos, Stannis and
+Asha open the books' stage at 272, and Petyr the show's at 51, before their
+first step. Their earlier cards were false from there on (Bran holding
+Winterfell, Theon as its prince, Rodrik still castellan, Arya at the needlework
+lessons, Stannis about to behead Davos, Tommen still to be named, Balon still
+king, Stannis still a claimant), so the opening entry restates what still holds,
+in the past tense, and adds nothing the reader has not read.
 
 Left to other groups: Theon's show side from 54 and Asha's show side (#1968,
 #1970), Brienne's and Podrick's show side from 57 (#1970), Jon's (#1964), and

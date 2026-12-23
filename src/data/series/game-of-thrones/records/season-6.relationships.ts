@@ -217,7 +217,7 @@ const north = {
   },
   woRoose52: {
     character: 'roose-bolton',
-    type: { en: 'Lord', it: 'Lord' },
+    type: { en: 'Former liege', it: 'Ex signore' },
     summary: {
       en: 'Lord Bolton, to whom he brings word that Walda has a son. Ramsay stabs Roose before his eyes.',
       it: 'Lord Bolton, a cui porta la notizia che Walda ha avuto un figlio. Ramsay pugnala Roose sotto i suoi occhi.',
@@ -241,7 +241,7 @@ const north = {
   },
   woRamsay59: {
     character: 'ramsay-snow',
-    type: { en: 'Lord Bolton', it: 'Lord Bolton' },
+    type: { en: 'Former liege', it: 'Ex signore' },
     summary: {
       en: 'Roose’s son and killer, the lord he served. Jon Snow beats Ramsay at Winterfell, and Ramsay is fed to his own hounds.',
       it: 'Il figlio e assassino di Roose, il lord che ha servito. Jon Snow sconfigge Ramsay a Grande Inverno, e Ramsay viene dato in pasto ai suoi stessi cani.',
@@ -290,7 +290,7 @@ const north = {
   },
   haRamsay59: {
     character: 'ramsay-snow',
-    type: { en: 'Liege', it: 'Signore' },
+    type: { en: 'Former liege', it: 'Ex signore' },
     summary: {
       en: 'Lord Bolton, beside whom Harald rides to the parley with Jon. In the battle Ramsay’s archers loose on friend and foe alike.',
       it: 'Lord Bolton, al cui fianco Harald va alla trattativa con Jon. In battaglia gli arcieri di Ramsay tirano su amici e nemici.',
@@ -469,7 +469,7 @@ const north = {
   // Arnolf, the books.
   akRamsay284: {
     character: 'ramsay-snow',
-    type: { en: 'Host', it: 'Ospite' },
+    type: { en: 'Roose’s heir', it: 'Erede di Roose' },
     summary: {
       en: 'Lord Ramsay, who mocks Reek before his guests at the Dreadfort, Arnolf among them.',
       it: 'Lord Ramsay, che a Forte Terrore deride Reek davanti ai suoi ospiti, tra cui Arnolf.',
