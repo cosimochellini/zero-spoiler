@@ -3866,7 +3866,7 @@ export const CHRONICLE_SOURCES = {
   'bluegrass': {
     1128: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1128',
-      note: "Threshold entry. Bluegrass page: debut unnamed with the nine vice admirals (Qref chap=1089 page=8 ep=1123); she takes PX-III 046 by riding it, keeps it under Atlas's order and fires at Bonney, who is saved by Sanji (Qref chap=1094 page=7-9 ep=1128). Episode_1128: Bluegrass uses her Devil Fruit to control a Pacifista and fire at Bonney, Sanji rescues her and they return to the tank. Chapter_1094: Vice Admiral Bluegrass is formally introduced. The line or caption that names her in the anime is unconfirmed; the gate stays (owner, #2269). The episode summary does not say the fruit's name, so the story leaves it out; the chain of command is not in it either. The anime-only Pacifista hold-off is not told. Chapter (#169): 1094, the record's own, so no pin.",
+      note: "Threshold entry. Bluegrass page: debut unnamed with the nine vice admirals (Qref chap=1089 page=8 ep=1123); she takes PX-III 046 by riding it, keeps it under Atlas's order and fires at Bonney, who is saved by Sanji (Qref chap=1094 page=7-9 ep=1128). Episode_1128: Bluegrass uses her Devil Fruit to control a Pacifista and fire at Bonney, Sanji rescues her and they return to the tank. Chapter_1094: Vice Admiral Bluegrass is formally introduced. The line or caption that names her in the anime is unconfirmed; the gate stays (owner, #2269). The episode summary does not say the fruit's name, so the story leaves it out; the riding and the chain of command are not in it either and stay out of the story. The anime-only Pacifista hold-off is not told. Chapter (#169): 1094, the record's own, so no pin.",
     },
     1142: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
@@ -3980,7 +3980,7 @@ export const CHRONICLE_SOURCES = {
   'urban': {
     1142: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1142',
-      note: "Threshold entry. Urban page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); his hat becomes a cannon (Qref chap=1095 page=9 ep=1129); after Tosa reports going for Bonney, Urban notices contact with him is lost once Brogy defeats him (Qref chap=1108 page=6-7, 10 ep=1142). Chapter_1108 and Episode_1142 hold the order, the chase and the giants' blow; the episode summary does not name Urban (owner check). The caption that names him is unconfirmed; the gate stays (owner, #2269). Chapter (#169): 1108.",
+      note: "Threshold entry. Urban page: debut unnamed with the nine (Qref chap=1089 page=8 ep=1123); his hat becomes a cannon (Qref chap=1095 page=9 ep=1129); after Tosa reports going for Bonney, Urban notices contact with him is lost once Brogy defeats him (Qref chap=1108 page=6-7, 10 ep=1142); the episode has both giants stamp on Tosa, so the story does not say who strikes him. Chapter_1108 and Episode_1142 hold the order, the chase and the giants' blow; the episode summary does not name Urban (owner check). The caption that names him is unconfirmed; the gate stays (owner, #2269). Chapter (#169): 1108.",
     },
   },
   'joy-boy': {

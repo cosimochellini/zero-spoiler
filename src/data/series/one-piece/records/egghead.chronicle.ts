@@ -110,8 +110,8 @@ const SCIENCE_AND_DEFENCE: Timeline<Story> = [
     value: {
       title: { it: 'Scienza e Difesa', en: 'Science and Defence' },
       body: {
-        it: 'A Mary Geoise Garling si presenta agli Astri di Saggezza e annuncia di essere diventato uno di loro. I quattro restano sconvolti: nessuno li aveva avvertiti. Ora Garling è il Dio Guerriero della Scienza e della Difesa, e prende il posto che era di [[jaygarcia-saturn|Saturn]]. Saturn ha fallito su Egghead, e per questo [[im|Im]] lo uccide: il suo corpo avvizzisce finché non ne resta che uno scheletro.',
-        en: 'At Mary Geoise, Garling meets the Elders and announces that he has joined them. The four are shocked: they had not been told. Garling is now the Warrior God of Science and Defence, and he takes the place that was [[jaygarcia-saturn|Saturn]]’s. Saturn has failed on Egghead, and for that [[im|Im]] kills him: he withers away until only a skeleton is left.',
+        it: 'A Mary Geoise Garling si presenta agli Astri di Saggezza e annuncia di essere diventato uno di loro. I quattro restano sconvolti. Ora Garling è il Dio Guerriero della Scienza e della Difesa, e prende il posto che era di [[jaygarcia-saturn|Saturn]]. Saturn ha fallito su Egghead, e per questo [[im|Im]] lo uccide: il suo corpo avvizzisce finché non ne resta che uno scheletro.',
+        en: 'At Mary Geoise, Garling meets the Elders and announces that he has joined them. The four are shocked. Garling is now the Warrior God of Science and Defence, and he takes the place that was [[jaygarcia-saturn|Saturn]]’s. Saturn has failed on Egghead, and for that [[im|Im]] kills him: he withers away until only a skeleton is left.',
       },
     },
   },
@@ -448,12 +448,12 @@ export const eggheadChronicles = {
       episode: 1128,
       value: {
         title: {
-          it: 'Il Pacifista che cavalca',
-          en: 'The Pacifista she rides',
+          it: 'Il Pacifista che le obbedisce',
+          en: 'The Pacifista that obeys her',
         },
         body: {
-          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]] nascosta, e Bluegrass le dà addosso in groppa a un Pacifista. Le macchine hanno appena cominciato ad attaccare la Marina, ma questa obbedisce ancora a lei, che la comanda con il suo Frutto del Diavolo. Bluegrass ordina al Pacifista di sparare sulla ragazza. [[sanji|Sanji]] toglie Bonney dalla linea di tiro e la riporta al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
-          en: 'In the Fabiriophase, a vice admiral finds [[jewelry-bonney|Bonney]] hiding, and Bluegrass goes after her from the back of a Pacifista. The machines have just begun attacking the Marines, but this one still obeys her: she controls it with her Devil Fruit. She sets it to fire on the girl. [[sanji|Sanji]] pulls Bonney out of the way and takes her back to the tank where [[vegapunk|Vegapunk]] is waiting.',
+          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]] nascosta, e Bluegrass le dà addosso con un Pacifista. Le macchine hanno appena cominciato ad attaccare la Marina, ma questa obbedisce ancora a lei, che la comanda con il suo Frutto del Diavolo. Bluegrass ordina al Pacifista di sparare sulla ragazza. [[sanji|Sanji]] toglie Bonney dalla linea di tiro e la riporta al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
+          en: 'In the Fabiriophase, a vice admiral finds [[jewelry-bonney|Bonney]] hiding, and Bluegrass goes after her with a Pacifista. The machines have just begun attacking the Marines, but this one still obeys her: she controls it with her Devil Fruit. She sets it to fire on the girl. [[sanji|Sanji]] pulls Bonney out of the way and takes her back to the tank where [[vegapunk|Vegapunk]] is waiting.',
         },
       },
     },
@@ -723,8 +723,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'La linea di Tosa', en: 'Tosa’s line' },
         body: {
-          it: 'I Pacifista si sono rivoltati contro la flotta, e i viceammiragli vengono mandati a uccidere [[jewelry-bonney|Bonney]] per riprendersi le macchine. [[tosa|Tosa]] comunica che le sta dando la caccia. Poi Urban si accorge che il contatto con lui è saltato: Tosa si è imbattuto in [[brogy|Brogi]], che lo ha schiacciato a terra.',
-          en: 'The Pacifistas have turned on the fleet, and the vice admirals are sent to kill [[jewelry-bonney|Bonney]] and win the machines back. [[tosa|Tosa]] reports that he is going after her. Then Urban notices that contact with him has been lost: Tosa has run into [[brogy|Brogy]], who has slammed him into the ground.',
+          it: 'I Pacifista si sono rivoltati contro la flotta, e i viceammiragli vengono mandati a uccidere [[jewelry-bonney|Bonney]] per riprendersi le macchine. [[tosa|Tosa]] comunica che le sta dando la caccia. Poi Urban si accorge che il contatto con lui è saltato: Tosa si è imbattuto in [[dorry|Dori]] e [[brogy|Brogi]], ed è finito schiacciato a terra.',
+          en: 'The Pacifistas have turned on the fleet, and the vice admirals are sent to kill [[jewelry-bonney|Bonney]] and win the machines back. [[tosa|Tosa]] reports that he is going after her. Then Urban notices that contact with him has been lost: Tosa has run into [[dorry|Dorry]] and [[brogy|Brogy]], and has been smashed into the ground.',
         },
       },
     },
