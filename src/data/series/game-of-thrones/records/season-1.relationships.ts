@@ -33756,6 +33756,30 @@ const north6 = {
     },
   },
   // Jeyne, the books.
+  jpArya272: {
+    character: 'arya-stark',
+    type: { en: 'Friend’s sister', it: 'Sorella dell’amica' },
+    summary: {
+      en: 'Sansa’s younger sister, with whom they once shared needlework lessons at Winterfell.',
+      it: 'La sorella minore di Sansa, con cui un tempo condividevano le lezioni di ricamo a Grande Inverno.',
+    },
+  },
+  jpSansa272: {
+    character: 'sansa-stark',
+    type: { en: 'Best friend', it: 'Migliore amica' },
+    summary: {
+      en: 'Lord Eddard’s elder daughter. After the attack on the household they were locked in a room together, until Jeyne was taken away.',
+      it: 'La figlia maggiore di lord Eddard. Dopo l’attacco alla casa sono state rinchiuse insieme in una stanza, finché Jeyne non è stata portata via.',
+    },
+  },
+  jpVayon272: {
+    character: 'vayon-poole',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, Lord Eddard’s steward. He was killed when the Lannisters fell on the household.',
+      it: 'Suo padre, intendente di lord Eddard. È stato ucciso quando i Lannister si sono scagliati contro la casa.',
+    },
+  },
   jpRamsay292: {
     character: 'ramsay-snow',
     type: { en: 'Betrothed', it: 'Promesso sposo' },
@@ -39245,9 +39269,15 @@ export const season1Relationships = {
       source: 'chapter',
       value: [north.jeySansaApart, north.jeyVayonDead, north.jeyArya],
     },
-    // Stage 6 (#1965), the books: Reek II (292), The Prince of Winterfell
-    // (309), Theon I (323) and The Sacrifice (334), ordered as her role steps
-    // are. See the `north6` block.
+    // Stage 6 (#1965), the books: the stage's opening (272), Reek II (292),
+    // The Prince of Winterfell (309), Theon I (323) and The Sacrifice (334),
+    // ordered as her role steps are. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [north6.jpArya272, north6.jpSansa272, north6.jpVayon272],
+    },
     {
       episode: 53,
       chapter: 292,

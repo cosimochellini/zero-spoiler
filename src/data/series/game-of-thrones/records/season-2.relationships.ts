@@ -9803,6 +9803,38 @@ const north6 = {
     },
   },
   // Ramsay, the books.
+  raTheon272: {
+    character: 'theon-greyjoy',
+    type: { en: 'Betrayed ally', it: 'Alleato tradito' },
+    summary: {
+      en: 'The ironborn who took Winterfell and lost it to him. At Winterfell Ramsay lifted his helm, told Theon he was Ramsay Snow, and punched him to the ground.',
+      it: 'L’uomo di ferro che ha preso Grande Inverno e l’ha perso per mano sua. A Grande Inverno Ramsay si è tolto l’elmo, ha detto a Theon di essere Ramsay Snow e lo ha steso con un pugno.',
+    },
+  },
+  raRoose272: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, named Warden of the North. In King’s Landing the crown legitimises Ramsay, and a girl the court presents as Arya Stark is sent to the Dreadfort for Ramsay.',
+      it: 'Suo padre, nominato Protettore del Nord. Ad Approdo del Re la corona legittima Ramsay, e una ragazza che la corte presenta come Arya Stark viene mandata a Forte Terrore per Ramsay.',
+    },
+  },
+  raTommen272: {
+    character: 'tommen-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The boy king, who signs the papers that legitimise Ramsay.',
+      it: 'Il re bambino, che firma i documenti con cui Ramsay viene legittimato.',
+    },
+  },
+  raRodrik272: {
+    character: 'rodrik-cassel',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The northern knight who took the Dreadfort men for allies, until they turned on his army. Ramsay handed Theon his corpse.',
+      it: 'Il cavaliere del Nord che ha scambiato gli uomini del Dreadfort per alleati, finché non si sono voltati contro il suo esercito. Ramsay ha consegnato a Theon il suo cadavere.',
+    },
+  },
   raTheon284: {
     character: 'theon-greyjoy',
     type: { en: 'Reek', it: 'Reek' },
@@ -9940,6 +9972,38 @@ const north6 = {
     },
   },
   // Big Walder, the books.
+  bwLittleWalder272: {
+    character: 'little-walder-frey',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, once a fellow ward at Winterfell, where they jousted together at the quintains.',
+      it: 'Suo cugino, un tempo compagno di pupillato a Grande Inverno, dove si esercitavano insieme alla giostra contro i bersagli.',
+    },
+  },
+  bwBran272: {
+    character: 'bran-stark',
+    type: { en: 'Robb’s brother', it: 'Fratello di Robb' },
+    summary: {
+      en: 'The boy who held Winterfell for Robb while the Freys were wards there, until Theon Greyjoy took the castle.',
+      it: 'Il ragazzo che reggeva Grande Inverno per Robb quando i Frey vi erano pupilli, finché Theon Greyjoy non ha preso il castello.',
+    },
+  },
+  bwRickon272: {
+    character: 'rickon-stark',
+    type: { en: 'Former playmate', it: 'Ex compagno di giochi' },
+    summary: {
+      en: 'The youngest Stark, who took to the wards at Winterfell after Shaggydog bit Little Walder.',
+      it: 'Il più giovane degli Stark, che a Grande Inverno si era affezionato ai pupilli dopo che Cagnaccio aveva morso Little Walder.',
+    },
+  },
+  bwWalder272: {
+    character: 'walder-frey',
+    type: { en: 'Grandfather', it: 'Nonno' },
+    summary: {
+      en: 'Lord Walder Frey of the Twins, whose name he shares with a crowd of cousins.',
+      it: 'Lord Walder Frey dei Gemelli, di cui porta il nome insieme a una folla di cugini.',
+    },
+  },
   bwTheon284: {
     character: 'theon-greyjoy',
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -9981,6 +10045,38 @@ const north6 = {
     },
   },
   // Little Walder, the books.
+  lwBigWalder272: {
+    character: 'big-walder-frey',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, fifty-two days older and half a foot shorter, with whom he jousted at the quintains at Winterfell.',
+      it: 'Suo cugino, più vecchio di cinquantadue giorni e più basso di mezzo piede, con cui si esercitava alla giostra contro i bersagli a Grande Inverno.',
+    },
+  },
+  lwBran272: {
+    character: 'bran-stark',
+    type: { en: 'Robb’s brother', it: 'Fratello di Robb' },
+    summary: {
+      en: 'The boy who held Winterfell, until Theon Greyjoy took the castle. Bran once threatened to set Summer on him.',
+      it: 'Il ragazzo che reggeva Grande Inverno, finché Theon Greyjoy non ha preso il castello. Una volta Bran ha minacciato di sguinzagliargli contro Estate.',
+    },
+  },
+  lwHodor272: {
+    character: 'hodor',
+    type: { en: 'Servant he mocked', it: 'Servo che derideva' },
+    summary: {
+      en: 'Bran’s carrier, whom he mocked at Winterfell as an ugly horse.',
+      it: 'Chi portava Bran, che a Grande Inverno derideva come un brutto cavallo.',
+    },
+  },
+  lwShaggydog272: {
+    character: 'shaggydog',
+    type: { en: 'Wolf that bit him', it: 'Lupo che l’ha morso' },
+    summary: {
+      en: 'Rickon’s black direwolf, which bit him after he hit Rickon with a stick.',
+      it: 'Il metalupo nero di Rickon, che lo ha morso dopo che lui aveva colpito Rickon con un bastone.',
+    },
+  },
   lwTheon284: {
     character: 'theon-greyjoy',
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -9998,6 +10094,22 @@ const north6 = {
     },
   },
   // Wyman, the books.
+  wmRodrik272: {
+    character: 'rodrik-cassel',
+    type: { en: 'Castellan', it: 'Castellano' },
+    summary: {
+      en: 'Winterfell’s castellan, who could not stop the fighting between Manderly and Bolton men in the Hornwood. Rodrik was killed when the Dreadfort men turned on his army outside Winterfell.',
+      it: 'Il castellano di Grande Inverno, che non è riuscito a fermare gli scontri tra uomini dei Manderly e dei Bolton nelle terre degli Hornwood. Rodrik è stato ucciso quando gli uomini del Dreadfort si sono voltati contro il suo esercito fuori da Grande Inverno.',
+    },
+  },
+  wmDonella272: {
+    character: 'donella-hornwood',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His widowed cousin, whose castle he took to keep it safe. She was forced to wed Roose Bolton’s bastard, and then murdered.',
+      it: 'Sua cugina rimasta vedova, di cui ha preso il castello per proteggerlo. È stata costretta a sposare il bastardo di Roose Bolton, e poi uccisa.',
+    },
+  },
   wmDavos291: {
     character: 'davos-seaworth',
     type: { en: 'Envoy', it: 'Inviato' },
@@ -12796,8 +12908,20 @@ export const season2Relationships = {
         north6.raHarald59,
       ],
     },
-    // Stage 6 (#1965), the books: Reek I (284), Reek II (292), Reek III (304),
-    // The Prince of Winterfell (309) and Theon I (323).
+    // Stage 6 (#1965), the books: the stage's opening (272), Reek I (284),
+    // Reek II (292), Reek III (304), The Prince of Winterfell (309) and Theon
+    // I (323).
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.raTheon272,
+        north6.raRoose272,
+        north6.raTommen272,
+        north6.raRodrik272,
+      ],
+    },
     {
       episode: 53,
       chapter: 284,
@@ -12871,8 +12995,19 @@ export const season2Relationships = {
         winterfell.bigWalder,
       ],
     },
-    // Stage 6 (#1965), the books: Reek I (284), Reek III (304) and Theon I
-    // (323). See the `north6` block.
+    // Stage 6 (#1965), the books: the stage's opening (272), Reek I (284),
+    // Reek III (304) and Theon I (323). See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.bwLittleWalder272,
+        north6.bwBran272,
+        north6.bwRickon272,
+        north6.bwWalder272,
+      ],
+    },
     {
       episode: 53,
       chapter: 284,
@@ -12905,8 +13040,20 @@ export const season2Relationships = {
         winterfell.litLuwin,
       ],
     },
-    // Stage 6 (#1965), the books: Reek I (284). He is found dead in Theon I
-    // (323) and keeps the cards he died with. See the `north6` block.
+    // Stage 6 (#1965), the books: the stage's opening (272) and Reek I (284).
+    // He is found dead in Theon I (323) and keeps the cards he died with. See
+    // the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.lwBigWalder272,
+        north6.lwBran272,
+        north6.lwHodor272,
+        north6.lwShaggydog272,
+      ],
+    },
     {
       episode: 53,
       chapter: 284,
@@ -12942,8 +13089,13 @@ export const season2Relationships = {
       source: 'episode',
       value: [north6.wmJon60, north6.wmLyanna60, north6.wmRobb60],
     },
-    // Stage 6 (#1965), the books: Davos III (291), Davos IV (301) and Theon I
-    // (323). See the `north6` block.
+    // The books, from the stage's opening (272).
+    {
+      episode: 60,
+      chapter: 272,
+      source: 'chapter',
+      value: [north6.wmRodrik272, north6.wmDonella272],
+    },
     {
       episode: 60,
       chapter: 291,

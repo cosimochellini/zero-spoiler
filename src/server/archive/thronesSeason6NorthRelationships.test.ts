@@ -512,6 +512,17 @@ const PINS: RelationshipPin[] = [
     owner: 'ramsay-snow',
     person: 'theon-greyjoy',
     unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'took Winterfell and lost it to him',
+      it: 'ha preso Grande Inverno e l’ha perso',
+    },
+  },
+  {
+    owner: 'ramsay-snow',
+    person: 'theon-greyjoy',
+    unit: 'chapter',
     at: 284,
     order: 53,
     words: { en: 'promises him a bath', it: 'gli promette un bagno' },
@@ -601,6 +612,17 @@ const PINS: RelationshipPin[] = [
     words: {
       en: 'let them turn it on Stannis',
       it: 'lo rivolgano contro Stannis',
+    },
+  },
+  {
+    owner: 'jeyne-poole',
+    person: 'arya-stark',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'once shared needlework lessons',
+      it: 'un tempo condividevano le lezioni di ricamo',
     },
   },
   {
@@ -730,6 +752,17 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'big-walder-frey',
+    person: 'little-walder-frey',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'once a fellow ward at Winterfell',
+      it: 'un tempo compagno di pupillato a Grande Inverno',
+    },
+  },
+  {
+    owner: 'big-walder-frey',
     person: 'theon-greyjoy',
     unit: 'chapter',
     at: 284,
@@ -757,11 +790,33 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'little-walder-frey',
+    person: 'big-walder-frey',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'with whom he jousted at the quintains',
+      it: 'con cui si esercitava alla giostra',
+    },
+  },
+  {
+    owner: 'little-walder-frey',
     person: 'theon-greyjoy',
     unit: 'chapter',
     at: 284,
     order: 53,
     words: { en: 'the cowering prisoner', it: 'il prigioniero tremante' },
+  },
+  {
+    owner: 'wyman-manderly',
+    person: 'rodrik-cassel',
+    unit: 'chapter',
+    at: 272,
+    order: 60,
+    words: {
+      en: 'could not stop the fighting',
+      it: 'non è riuscito a fermare gli scontri',
+    },
   },
   {
     owner: 'wyman-manderly',
@@ -1270,6 +1325,84 @@ const REFRESHED: Refreshed[] = [
   },
 ]
 
+/**
+ * Earlier stages' cards that were false from the stage's first chapter (272)
+ * until the owner's first stage-6 step: each owner now opens the stage at
+ * 272, and the stale words must be gone at every chapter of the stage.
+ */
+interface Opened {
+  owner: string
+  person: string
+  stale: Record<Locale, string>
+}
+
+const OPENED: Opened[] = [
+  {
+    owner: 'big-walder-frey',
+    person: 'bran-stark',
+    stale: {
+      en: 'The boy who holds Winterfell for Robb',
+      it: 'Il ragazzo che regge Grande Inverno per Robb',
+    },
+  },
+  {
+    owner: 'big-walder-frey',
+    person: 'little-walder-frey',
+    stale: {
+      en: 'They joust at the quintains together',
+      it: 'Si esercitano insieme alla giostra',
+    },
+  },
+  {
+    owner: 'big-walder-frey',
+    person: 'rickon-stark',
+    stale: {
+      en: 'They play monsters and maidens together',
+      it: 'Giocano insieme ai mostri e alle fanciulle',
+    },
+  },
+  {
+    owner: 'little-walder-frey',
+    person: 'bran-stark',
+    stale: {
+      en: 'The boy who holds Winterfell.',
+      it: 'Il ragazzo che regge Grande Inverno.',
+    },
+  },
+  {
+    owner: 'little-walder-frey',
+    person: 'shaggydog',
+    stale: {
+      en: 'The wolves are now kept in the godswood',
+      it: 'Ora i lupi sono tenuti nel parco degli dèi',
+    },
+  },
+  {
+    owner: 'jeyne-poole',
+    person: 'arya-stark',
+    stale: {
+      en: 'who sits at the same needlework lesson',
+      it: 'che partecipa alla stessa lezione di ricamo',
+    },
+  },
+  {
+    owner: 'ramsay-snow',
+    person: 'theon-greyjoy',
+    stale: {
+      en: 'The prince of Winterfell.',
+      it: 'Il principe di Grande Inverno.',
+    },
+  },
+  {
+    owner: 'wyman-manderly',
+    person: 'rodrik-cassel',
+    stale: {
+      en: 'Rodrik lacks the strength to stop them',
+      it: 'Rodrik non ha la forza di fermarli',
+    },
+  },
+]
+
 /** Card types retyped in review round 1, held over the same kind of range. */
 interface Retyped {
   from: number
@@ -1402,6 +1535,9 @@ const SHOW_ONLY = ['harald-karstark', 'lyanna-mormont', 'wolkan']
 
 const { archive } = loadedSeries('game-of-thrones')
 
+/** The first chapter of stage 6. */
+const FIRST_CHAPTER = 272
+
 /** The last count of stage 6 in each unit. */
 const EDGE: Record<Unit, number> = { episode: 60, chapter: 344 }
 
@@ -1482,6 +1618,18 @@ describe.each(LOCALES)(
           expect(summary, `${unit} ${String(count)}`).not.toContain(
             stale[locale],
           )
+        }
+      },
+    )
+
+    it.each(OPENED)(
+      'keeps $owner’s earlier card on $person out of the whole stage',
+      ({ owner, person, stale }) => {
+        for (const count of countsOf(FIRST_CHAPTER, EDGE.chapter)) {
+          expect(
+            cardAt([owner, person], ['chapter', count], locale)?.summary ?? '',
+            `chapter ${String(count)}`,
+          ).not.toContain(stale[locale])
         }
       },
     )
