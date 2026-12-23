@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { toldIn } from '~/data/reveal'
+import type { Relationship } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { RelationshipView } from '~/lib/view/relationships'
 import { relationshipsPage } from '~/server/archive/pages.server'
@@ -1008,7 +1009,8 @@ interface Refreshed {
   from: number
   owner: string
   person: string
-  stale: Record<Locale, string>
+  /** The stale words, in the locales where they were ever filed. */
+  stale: Partial<Record<Locale, string>>
   to: number
   unit: Unit
 }
@@ -1246,7 +1248,7 @@ const REFRESHED: Refreshed[] = [
     from: 323,
     to: 344,
     fresh: { en: 'wounded by Hosteen Frey', it: 'colpito da Hosteen Frey' },
-    stale: { en: 'cut down by Hosteen Frey', it: 'ucciso da Hosteen Frey' },
+    stale: { en: 'cut down by Hosteen Frey' },
   },
   {
     owner: 'brienne-of-tarth',
@@ -1294,10 +1296,13 @@ const REFRESHED: Refreshed[] = [
     from: 54,
     to: 60,
     fresh: {
-      en: 'whose training Yohn oversees at Runestone',
-      it: 'di cui Yohn segue l’addestramento a Runestone',
+      en: 'There Yohn swore his loyalty to Robin',
+      it: 'Lì Yohn ha giurato fedeltà a Robin',
     },
-    stale: { en: 'he trains at Runestone', it: 'che addestra a Runestone' },
+    stale: {
+      en: 'whose training Yohn oversees',
+      it: 'di cui Yohn segue l’addestramento',
+    },
   },
   {
     owner: 'robett-glover',
@@ -1322,6 +1327,39 @@ const REFRESHED: Refreshed[] = [
       en: 'whom Stannis meant to wed to Jon',
       it: 'che Stannis voleva dare in sposa a Jon',
     },
+  },
+  {
+    owner: 'podrick-payne',
+    person: 'theon-greyjoy',
+    unit: 'episode',
+    from: 51,
+    to: 60,
+    fresh: {
+      en: 'killed a hunter who had Pod down',
+      it: 'ha ucciso un cacciatore che aveva atterrato Pod',
+    },
+    stale: { en: 'The man fleeing with Sansa', it: 'L’uomo in fuga con Sansa' },
+  },
+  {
+    owner: 'jeyne-poole',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    from: 334,
+    to: 344,
+    fresh: {
+      en: 'from whom she has fled with Theon',
+      it: 'da cui è fuggita con Theon',
+    },
+    stale: { en: 'will not run', it: 'non scapperà' },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'ramsay-snow',
+    unit: 'episode',
+    from: 52,
+    to: 60,
+    fresh: { en: 'His former master', it: 'Il suo ex padrone' },
+    stale: { en: 'His master,', it: 'Il suo padrone,' },
   },
 ]
 
@@ -1553,22 +1591,41 @@ function cardAt(
   ).find((relation) => relation.person.id === person)
 }
 
+/** One of an owner's snapshots told in a unit, at its count. */
+interface Step {
+  count: number
+  value: Relationship[]
+}
+
 /**
- * The last count a pinned step holds in its unit: one before the owner's
- * next snapshot told in that unit, or the stage's edge.
+ * The last count a pinned step's card holds in its unit. A later snapshot
+ * that restates the same card keeps it in force, so the range runs on
+ * through every snapshot that reuses it, up to one before the first that
+ * drops it, or to the stage's edge.
  */
-function lastOf({ owner, unit, at }: RelationshipPin): number {
+function lastOf({ owner, person, unit, at }: RelationshipPin): number {
   const entity = archive.getCharacter(owner)
   if (entity === undefined) {
     throw new Error(`${owner} is not a character`)
   }
-  const later = archive
+  const steps = archive
     .datedOf(entity, 'relationships')
     .filter((entry) => toldIn(entry, unit))
-    .map((entry) => (unit === 'episode' ? entry.episode : entry.chapter))
-    .filter((count): count is number => count !== undefined && count > at)
+    .flatMap((entry): Step[] => {
+      const count = unit === 'episode' ? entry.episode : entry.chapter
 
-  return Math.min(EDGE[unit] + 1, ...later) - 1
+      return count === undefined ? [] : [{ count, value: entry.value }]
+    })
+    .toSorted((a, b) => a.count - b.count)
+  const card = steps
+    .find((step) => step.count === at)
+    ?.value.find((relation) => relation.character === person)
+  const dropped = steps.find(
+    (step) =>
+      step.count > at && (card === undefined || !step.value.includes(card)),
+  )
+
+  return (dropped?.count ?? EDGE[unit] + 1) - 1
 }
 
 /** The counts from `from` to `to`, both included. */
@@ -1615,9 +1672,12 @@ describe.each(LOCALES)(
             cardAt([owner, person], [unit, count], locale)?.summary ?? ''
 
           expect(summary, `${unit} ${String(count)}`).toContain(fresh[locale])
-          expect(summary, `${unit} ${String(count)}`).not.toContain(
-            stale[locale],
-          )
+          const gone = stale[locale]
+
+          expect(
+            gone === undefined || !summary.includes(gone),
+            `${unit} ${String(count)}: ${gone ?? ''}`,
+          ).toBe(true)
         }
       },
     )

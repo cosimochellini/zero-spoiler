@@ -32892,8 +32892,8 @@ const north6 = {
     character: 'ramsay-snow',
     type: { en: 'Former master', it: 'Ex padrone' },
     summary: {
-      en: 'His master, whose hunters Brienne and Podrick have cut down. Theon leaves Sansa with them and rides for home.',
-      it: 'Il suo padrone, i cui cacciatori Brienne e Podrick hanno abbattuto. Theon lascia Sansa con loro e parte per tornare a casa.',
+      en: 'His former master, whose hunters Brienne and Podrick have cut down. Theon leaves Sansa with them and rides for home.',
+      it: 'Il suo ex padrone, i cui cacciatori Brienne e Podrick hanno abbattuto. Theon lascia Sansa con loro e parte per tornare a casa.',
     },
   },
   // Roose, the show.
@@ -33186,8 +33186,8 @@ const north6 = {
     character: 'robin-arryn',
     type: { en: 'Ward', it: 'Pupillo' },
     summary: {
-      en: 'The boy lord, as poor an archer as a swordsman, whose training Yohn oversees at Runestone. Yohn swears his loyalty to Robin.',
-      it: 'Il giovane lord, scarso con l’arco quanto con la spada, di cui Yohn segue l’addestramento a Runestone. Yohn giura fedeltà a Robin.',
+      en: 'The boy lord, as poor an archer as a swordsman, whom Yohn trained at Runestone. There Yohn swore his loyalty to Robin.',
+      it: 'Il giovane lord, scarso con l’arco quanto con la spada, che Yohn ha addestrato a Runestone. Lì Yohn ha giurato fedeltà a Robin.',
     },
   },
   yrSansa54: {
@@ -33365,8 +33365,8 @@ const north6 = {
     character: 'theon-greyjoy',
     type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
-      en: 'The man fleeing with Sansa, who kills a hunter that has Pod down.',
-      it: 'L’uomo in fuga con Sansa, che uccide un cacciatore che ha atterrato Pod.',
+      en: 'Theon, who fled Winterfell with Sansa and killed a hunter who had Pod down.',
+      it: 'Theon, fuggito da Grande Inverno con Sansa, che ha ucciso un cacciatore che aveva atterrato Pod.',
     },
   },
   poBrienne55: {
@@ -33858,6 +33858,14 @@ const north6 = {
     summary: {
       en: 'Theon’s sister, Stannis’s captive.',
       it: 'La sorella di Theon, prigioniera di Stannis.',
+    },
+  },
+  jpRamsay334: {
+    character: 'ramsay-snow',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, from whom she has fled with Theon.',
+      it: 'Suo marito, da cui è fuggita con Theon.',
     },
   },
   // Robett, the books.
@@ -39304,7 +39312,7 @@ export const season1Relationships = {
         north6.jpTheon334,
         north6.jpStannis334,
         north6.jpAsha334,
-        north6.jpRamsay323,
+        north6.jpRamsay334,
       ],
     },
   ],

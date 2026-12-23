@@ -237,7 +237,7 @@ stage.
 
 ## Relationships (#1965)
 
-27 owners get stage-6 snapshots: 46 show entries and 58 book entries, 325 new
+27 owners get stage-6 snapshots: 46 show entries and 58 book entries, 326 new
 cards. Wolkan's, Harald's, Lyanna's, Wylla's, Barbrey's and Arnolf's are in
 `season-6.relationships.ts`; a returning owner's stay in the module that filed
 it, in a `north6` block. The North row of `STAGE_6_GROUPS` lists them;
