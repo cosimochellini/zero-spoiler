@@ -32942,7 +32942,7 @@ const wall6 = {
   },
   jbMance282: {
     character: 'mance-rayder',
-    type: { en: 'Prisoner', it: 'Prigioniero' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The captive king, burned in a cage before the free folk. Mance begs for mercy and denies his name, and Jon has his archers end it with arrows.',
       it: 'Il re prigioniero, bruciato in una gabbia davanti al popolo libero. Mance implora pietà e rinnega il proprio nome, e Jon fa porre fine al supplizio dai suoi arcieri.',
@@ -33739,6 +33739,14 @@ const wall6 = {
     summary: {
       en: 'The Lord Commander who brought the free folk through the Wall. Othell is among the brothers who stab Jon, for the Watch, and leave him in the snow.',
       it: 'Il Lord Comandante che ha fatto passare i bruti oltre la Barriera. Othell è tra i confratelli che pugnalano Jon, per i Guardiani, e lo lasciano nella neve.',
+    },
+  },
+  jnDavos51: {
+    character: 'davos-seaworth',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Stannis’s former Hand, who came back to Castle Black on the king’s orders. Jon would not ask the wildlings to fight for Stannis.',
+      it: 'L’ex Primo Cavaliere di Stannis, tornato a Castello Nero per ordine del re. Jon non ha voluto chiedere ai bruti di combattere per Stannis.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -40146,6 +40154,19 @@ export const season1Relationships = {
         wall5.jnOlly50,
         wall5.jnSam50,
         wall5.jnDavos50,
+        wall5.jnMelisandre50,
+      ],
+    },
+    // Stage 6, the Wall (#1964): episode 51, with Stannis gone, Davos is his former Hand.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall5.jnAlliser50,
+        wall5.jnOlly50,
+        wall5.jnSam50,
+        wall6.jnDavos51,
         wall5.jnMelisandre50,
       ],
     },

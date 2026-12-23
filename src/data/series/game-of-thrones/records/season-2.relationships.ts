@@ -9940,7 +9940,7 @@ const wall6 = {
   },
   mlMance282: {
     character: 'mance-rayder',
-    type: { en: 'Prisoner', it: 'Prigioniero' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The wildling king, whom she burns in a cage before the free folk, with the great horn.',
       it: 'Il re dei bruti, che lei brucia in una gabbia davanti al popolo libero, insieme al grande corno.',
@@ -10135,8 +10135,8 @@ const wall6 = {
     character: 'patrek-of-kings-mountain',
     type: { en: 'Knight', it: 'Cavaliere' },
     summary: {
-      en: 'Her knight, whom she means to wed to Val. The giant kills Ser Patrek at Hardin’s Tower.',
-      it: 'Il suo cavaliere, che lei vuole dare in sposo a Val. Il gigante uccide ser Patrek alla Torre di Hardin.',
+      en: 'Her knight, whom she meant to wed to Val. The giant kills Ser Patrek at Hardin’s Tower.',
+      it: 'Il suo cavaliere, che lei voleva dare in sposo a Val. Il gigante uccide ser Patrek alla Torre di Hardin.',
     },
   },
   seJon341: {

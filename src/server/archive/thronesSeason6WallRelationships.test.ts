@@ -22,6 +22,17 @@ import {
 // one that moves with the pin.
 const PINS: RelationshipPin[] = [
   {
+    owner: 'jon-snow',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'Stannis’s former Hand',
+      it: 'L’ex Primo Cavaliere di Stannis',
+    },
+  },
+  {
     owner: 'tormund',
     person: 'mance-rayder',
     unit: 'chapter',
@@ -2163,6 +2174,52 @@ interface Refreshed {
 }
 
 const REFRESHED: Refreshed[] = [
+  {
+    owner: 'selyse-baratheon',
+    person: 'patrek-of-kings-mountain',
+    unit: 'chapter',
+    at: 341,
+    fresh: {
+      en: 'whom she meant to wed to Val',
+      it: 'che lei voleva dare in sposo a Val',
+    },
+    stale: { en: ['she means to wed'], it: ['lei vuole dare in sposo'] },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    at: 341,
+    fresh: { en: 'Letter writer · ', it: 'Autore della lettera · ' },
+    stale: { en: ['Captor · '], it: ['Carceriere · '] },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 51,
+    fresh: {
+      en: 'Knight · Stannis’s former Hand',
+      it: 'Cavaliere · L’ex Primo Cavaliere di Stannis',
+    },
+    stale: { en: ['Hand of the King · '], it: ['Primo Cavaliere del re · '] },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 282,
+    fresh: { en: 'Late king · ', it: 'Re defunto · ' },
+    stale: { en: [], it: [] },
+  },
+  {
+    owner: 'melisandre',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 282,
+    fresh: { en: 'Late king · ', it: 'Re defunto · ' },
+    stale: { en: [], it: [] },
+  },
   {
     owner: 'alliser-thorne',
     person: 'jon-snow',

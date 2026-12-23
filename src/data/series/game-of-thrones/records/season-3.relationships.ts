@@ -5320,7 +5320,7 @@ const wall6 = {
   },
   maRamsay341: {
     character: 'ramsay-snow',
-    type: { en: 'Captor', it: 'Carceriere' },
+    type: { en: 'Letter writer', it: 'Autore della lettera' },
     summary: {
       en: 'Ramsay Bolton, whose letter to Jon claims that he holds Mance in a cage and has flayed his spearwives.',
       it: 'Ramsay Bolton, la cui lettera a Jon sostiene di tenere Mance in gabbia e di aver scuoiato le sue mogli di lancia.',
