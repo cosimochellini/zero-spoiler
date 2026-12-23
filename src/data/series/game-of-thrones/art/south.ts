@@ -584,19 +584,19 @@ const SONGBIRD: Stroke[] = [
 
 /**
  * The perch's post carved with a disc of the three-headed dragon, the sigil
- * of House Targaryen, under the songbird: Varys's stage once he says whom he
+ * of House Targaryen, under the songbird, the rim in the accent: Varys's stage once he says whom he
  * serves, in each medium.
  */
 const TARGARYEN_PERCH: Stroke[] = [
-  ...LITTLE_BIRD,
-  ...PERCH_BAR,
-  { d: 'M78 112 V130 M82 112 V130 M78 148 V152 M82 148 V152' },
-  { d: circle(80, 139, 9) },
-  {
-    d: 'M74 145 Q71 138 75 133 l-3 -1 M80 146 V132 l-3 -1 M86 145 Q89 138 85 133 l3 -1',
-  },
-  { d: ellipse(80, 154, 24, 6) },
-  shadow(80, 163, 26),
+  ...moved(LITTLE_BIRD, 'translate(6 -7) scale(0.9)'),
+  { d: 'M30 92 H110 M30 87 V97 M110 87 V97' },
+  { d: 'M75 93 V105 M85 93 V105 M75 148 V156 M85 148 V156' },
+  { d: circle(80, 127, 22), role: 'accent' },
+  { d: 'M78 140 Q65 137 68 123 L63 120 L69 117 L74 121 Q69 130 77 133' },
+  { d: 'M80 134 Q84 123 76 116 L73 114 L81 110 Q90 115 86 130' },
+  { d: 'M86 134 Q95 129 90 121 L96 117 L98 125 L96 124 Q97 137 82 141' },
+  { d: ellipse(80, 159, 30, 5), role: 'soft' },
+  shadow(80, 169, 32),
 ]
 
 /**
@@ -901,8 +901,8 @@ const BARE_BENCH: Stroke[] = [
   { d: 'M22 102 L44 88 H138 L116 102 Z' },
   { d: 'M22 102 V110 H116 V102 M116 110 L138 96 V88' },
   BENCH_LEGS,
-  { d: 'M40 95 H124', role: 'soft' },
-  { d: `${circle(76, 95, 5)} M81 95 H88`, role: 'accent' },
+  { d: 'M40 95 H64 M93 95 H119 M38 111 V143 M109 111 V144', role: 'soft' },
+  { d: `${circle(76, 95, 8)} M84 95 H91`, role: 'accent' },
   BENCH_HATCH,
   shadow(80, 155, 52),
 ]
@@ -915,20 +915,27 @@ const BARE_BENCH: Stroke[] = [
  */
 const GOLDEN_HAND: Stroke[] = [
   {
-    d: 'M-9 -14 Q-11 -26 -10 -36 Q-11 -44 -8 -45 Q-5 -45 -5 -38 Q-5 -48 -2 -49 Q1 -49 1 -40 Q1 -51 4 -51 Q7 -51 7 -40 Q8 -48 10 -47 Q13 -46 12 -36 L12 -28 L18 -34 Q22 -35 21 -31 L13 -18 Q11 -15 10 -14',
+    d: 'M-13 -21 L-17 -53 Q-17 -61 -10 -58 L-8 -44 L-10 -66 Q-9 -74 -3 -70 L-1 -46 L-1 -75 Q4 -81 6 -74 L7 -46 L9 -67 Q16 -71 16 -62 L14 -38 L23 -49 Q32 -52 28 -43 L19 -27 L13 -21 Z',
     role: 'accent',
   },
-  { d: 'M-5 -38 V-30 M1 -40 V-30 M7 -40 V-30', role: 'soft' },
-  { d: `${ellipse(0, -13, 11, 3.5)} M-11 -13 V-1 M11 -13 V-1` },
-  { d: 'M-11 -1 Q0 4 11 -1 M-11 -7 Q0 -2 11 -7', role: 'soft' },
-  { d: 'M6 -8 l4 -2 M6 -2 l4 -2', role: 'ambient' },
+  {
+    d: 'M-8 -44 L-7 -37 M-1 -46 V-37 M7 -46 V-37 M14 -38 Q5 -33 5 -25',
+    role: 'soft',
+  },
+  {
+    d: 'M-11 -33 Q-3 -28 3 -32 M-6 -57 H-3 M1 -61 H5 M10 -54 H14',
+    role: 'soft',
+  },
+  { d: 'M-15 -21 Q0 -16 15 -21 L18 -2 Q0 5 -18 -2 Z' },
+  { d: 'M-15 -15 Q0 -10 15 -15 M-16 -8 Q0 -3 16 -8', role: 'soft' },
+  { d: 'M9 -9 l5 -3 M11 -4 l4 -2', role: 'ambient' },
 ]
 
 /** The golden hand stood on its cuff on the floor, right of the bench. */
-const HAND_STOOD = moved(GOLDEN_HAND, 'translate(136 150)')
+const HAND_STOOD = moved(GOLDEN_HAND, 'translate(130 150) scale(0.92)')
 
 /** A bench drawing moved left to make room for the hand. */
-const BENCH_LEFT = 'translate(-14 0)'
+const BENCH_LEFT = 'translate(-10 24) scale(0.84)'
 
 /** A small gold crown seen side on, three points over a plain band. */
 const LITTLE_CROWN =
@@ -953,16 +960,26 @@ const TOMMEN_CROWN: Stroke[] = [
  * the antlers flat behind it.
  */
 const LYING_STAG: Stroke[] = [
-  { d: 'M54 146 Q48 124 74 116 Q104 110 126 120 Q142 128 136 148' },
-  { d: 'M54 146 Q96 154 136 148' },
-  { d: 'M62 126 Q48 132 40 142 Q32 150 22 149 Q14 147 18 142 Q26 138 36 136' },
   {
-    d: 'M30 140 Q22 128 10 122 M24 131 Q16 131 10 126 M36 137 Q36 124 28 112 M33 126 Q39 122 42 116',
+    d: 'M35 126 Q57 118 69 96 C83 75 102 89 120 86 Q144 84 145 109 Q145 128 125 130',
+  },
+  { d: 'M17 139 L33 125 Q45 124 50 131 Q64 125 69 115 Q84 132 107 126' },
+  { d: 'M17 139 Q12 149 26 149 L45 144 L55 132' },
+  {
+    d: 'M33 124 Q26 88 9 66 M24 94 Q11 88 7 77 M19 84 L24 64 M39 121 Q36 85 60 57 M44 87 L65 74 M49 76 L48 55',
+  },
+  { d: 'M43 120 L62 105 Q60 121 46 126' },
+  {
+    d: 'M70 116 L57 140 L88 148 L95 142 L69 135 L79 124 M120 101 Q93 116 110 128 L92 132 L86 137 L119 137',
+  },
+  {
+    d: 'M137 91 Q148 86 149 78 Q152 94 143 99 M80 103 Q82 116 95 120',
     role: 'soft',
   },
-  { d: 'M84 149 Q92 142 104 146 M112 150 Q120 144 128 148', role: 'soft' },
-  { d: 'M136 130 Q144 128 144 120', role: 'soft' },
-  { d: 'M116 126 l6 -3 M120 134 l6 -3', role: 'ambient' },
+  {
+    d: 'M97 98 l12 -6 M102 104 l14 -7 M128 111 l9 -5 M126 119 l10 -5',
+    role: 'ambient',
+  },
   FLOOR,
 ]
 
@@ -1058,9 +1075,11 @@ export const southRedrawn: Redrawings = {
           d: THRONE_BLADES,
           transform: 'translate(80 78) scale(1 0.85) translate(-80 -98)',
         },
-        { d: 'M24 138 V78 H136 V138' },
-        { d: 'M14 140 H34 M126 140 H146 M14 140 V112 H24 M136 112 H146 V140' },
-        { d: 'M128 84 l6 -3 M128 96 l6 -3 M128 108 l6 -3', role: 'ambient' },
+        { d: 'M24 138 V78 H136 V138 M30 111 V84 H66 M94 84 H130 V111' },
+        {
+          d: 'M14 140 H34 V115 L24 106 L14 112 Z M126 140 H146 V112 L136 106 L126 115 Z M14 112 L25 120 L34 115 M126 115 L135 120 L146 112 M25 120 V140 M135 120 V140',
+        },
+        { d: 'M115 95 l9 -5 M119 102 l6 -3 M120 109 l6 -3', role: 'ambient' },
         ...moved(CROWN, 'translate(26 49) scale(0.68)'),
         shadow(80, 153, 40),
       ],
@@ -1142,9 +1161,9 @@ export const southRedrawn: Redrawings = {
               role: 'ambient',
             },
           ],
-          'translate(-16 0)',
+          'translate(-5 26) scale(0.78)',
         ),
-        ...moved(GOLDEN_HAND, 'translate(129 149) rotate(90) scale(0.6)'),
+        ...moved(GOLDEN_HAND, 'translate(108 137) rotate(84) scale(0.61)'),
         FLOOR,
       ],
     },
@@ -1190,7 +1209,8 @@ export const southRedrawn: Redrawings = {
         {
           d: LITTLE_CROWN,
           role: 'accent',
-          transform: 'translate(84 92) rotate(24 59 52)',
+          transform:
+            'translate(133 142) rotate(24) scale(1.25) translate(-59 -52)',
         },
       ],
     },
@@ -1699,18 +1719,23 @@ export const southRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        { d: ellipse(80, 112, 32, 8) },
-        { d: 'M48 112 V144 Q80 156 112 144 V112' },
+        { d: 'M33 95 Q15 96 20 109 C25 134 147 126 137 103 Q132 90 80 91' },
+        { d: 'M20 106 L18 143 Q79 168 141 142 L137 104' },
         {
-          d: `${ellipse(80, 112, 18, 4.5)} ${ellipse(80, 112, 8, 2)}`,
+          d: 'M34 118 Q38 137 30 147 M58 125 L57 140 L51 151 M105 123 L108 149 M123 119 L125 138',
           role: 'soft',
         },
-        { d: 'M56 122 V146 M100 124 V148', role: 'soft' },
-        { d: 'M102 124 l6 -3 M102 136 l6 -3', role: 'ambient' },
-        { d: 'M84 100 L120 40 M89 104 L125 44 M120 40 L125 44' },
-        { d: 'M88 104 L72 84 Q54 90 50 112 H84', role: 'accent' },
-        { d: 'M70 92 Q60 98 58 108', role: 'soft' },
-        shadow(80, 156, 40),
+        {
+          d: 'M89 98 C141 96 126 118 79 116 Q48 115 39 110 M87 104 Q111 103 102 109 L79 111',
+          role: 'soft',
+        },
+        { d: 'M111 132 l9 -5 M113 140 l8 -4 M114 147 l7 -4', role: 'ambient' },
+        { d: 'M69 68 Q105 40 127 17 L139 26 Q100 51 79 80' },
+        { d: 'M92 55 L126 28', role: 'soft' },
+        { d: 'M45 58 L59 42 L91 71 L78 85' },
+        { d: 'M45 58 Q32 75 32 102 Q51 111 83 105 L78 85 Z', role: 'accent' },
+        { d: 'M54 68 Q43 78 43 103 M69 86 L74 99', role: 'soft' },
+        shadow(80, 165, 61),
       ],
     },
     // The show alone: the helm fallen on its side, and his sword down in

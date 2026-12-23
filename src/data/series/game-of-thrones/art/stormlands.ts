@@ -21,17 +21,15 @@ import {
  * the one Jaime gives her.
  */
 export const REFORGED: Stroke[] = [
-  { d: circle(30, 0, 4) },
-  { d: 'M34 -3 H50 V3 H34 Z' },
-  { d: 'M38 -3 L41 3 M43 -3 L46 3', role: 'soft' },
-  { d: 'M50 -11 H55 V11 H50 Z' },
-  { d: 'M55 -5 H118 L130 0 L118 5 H55' },
-  { d: 'M57 0 H126', role: 'soft' },
-  { d: 'M60 -3 q4 2 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0', role: 'accent' },
-  {
-    d: 'M64 2 l3 3 M76 2 l3 3 M88 2 l3 3 M100 2 l3 3 M112 2 l3 3',
-    role: 'ambient',
-  },
+  { d: 'M17 0 L22 -6 L29 -4 V4 L22 6 Z' },
+  { d: circle(23, 0, 2), role: 'soft' },
+  { d: 'M29 -3 H49 V3 H29 Z' },
+  { d: 'M32 -3 l4 6 M38 -3 l4 6 M44 -3 l4 6', role: 'soft' },
+  { d: 'M47 -15 L53 -15 L57 -7 L62 0 L57 7 L53 15 H47 Q53 0 47 -15 Z' },
+  { d: 'M57 -7 L122 -6 L144 0 L122 6 L57 7' },
+  { d: 'M64 0 q5 -6 10 0 t10 0 t10 0 t10 0 t10 0 t10 0', role: 'accent' },
+  { d: 'M124 0 H138', role: 'soft' },
+  { d: 'M72 4 l4 2 M92 4 l4 2 M112 4 l4 2', role: 'ambient' },
 ]
 
 /**
@@ -147,10 +145,15 @@ const MELISANDRE_CHOKER: Stroke[] = [
  * ruby at its front in the accent. Her two show stages lay it down.
  */
 const CHOKER_LAID: Stroke[] = [
-  { d: ellipse(66, 136, 40, 10) },
-  { d: 'M30 136 A36 7 0 0 1 102 136', role: 'soft' },
-  { d: 'M60 146 L66 142 L72 146 L66 150 Z', role: 'accent' },
-  { d: 'M88 142 l5 -3 M96 139 l5 -3', role: 'ambient' },
+  {
+    d: 'M12 109 C12 80 109 80 109 109 L105 126 Q102 137 77 140 M46 140 Q17 137 16 126 L12 109',
+  },
+  { d: 'M12 109 Q15 123 45 124 M76 124 Q106 123 109 109' },
+  { d: 'M18 115 Q57 94 103 115', role: 'soft' },
+  { d: 'M17 116 L29 134 L36 123 L42 134 M104 116 L92 134 L85 123 L79 134' },
+  { d: ellipse(60, 132, 17, 14), role: 'accent' },
+  { d: polygon(60, 132, 9, 8), role: 'soft' },
+  { d: 'M96 133 l6 -8 M99 122 l5 -6', role: 'ambient' },
 ]
 
 /**
@@ -399,41 +402,58 @@ const BREASTPLATE: Stroke[] = [
 const BRIENNE_PLATE: Stroke[] = BREASTPLATE
 
 /**
+ * The stand Brienne's plate and then the gown hung on, empty: its round
+ * head, the shoulder yoke, the post and its feet, the post's far side
+ * hatched. The accent is the yoke, where her plate hung.
+ */
+const STAND_HEAD: Stroke[] = [
+  { d: ellipse(80, 28, 12, 6) },
+  { d: 'M68 28 Q70 40 74 43 H86 Q90 40 92 28' },
+]
+
+/** The yoke left bare in King's Landing in episode 31. */
+const EMPTY_STAND: Stroke[] = [
+  ...STAND_HEAD,
+  {
+    d: 'M74 43 Q56 48 32 51 Q18 53 16 75 L27 82 Q32 66 53 65 L80 71 L107 65 Q128 66 133 82 L144 75 Q142 53 128 51 Q104 48 86 43 Z',
+    role: 'accent',
+  },
+  { d: 'M26 70 Q32 55 65 56 L80 61 L95 56 Q128 55 134 70', role: 'soft' },
+  { d: 'M74 70 V125 H86 V70' },
+  { d: 'M79 76 V118', role: 'soft' },
+  { d: 'M70 125 H90 V134 H70 Z' },
+  {
+    d: 'M70 134 Q61 147 36 148 L30 156 Q63 158 76 147 L76 162 H84 V147 Q97 158 130 156 L124 148 Q99 147 90 134',
+  },
+  { d: 'M81 91 l5 -4 M81 102 l5 -4 M81 113 l5 -4', role: 'ambient' },
+  shadow(80, 170, 53),
+]
+
+/**
  * The gown Brienne is made to wear at Harrenhal, on the same stand as her
  * plate: broad at the shoulders, long sleeves, a full skirt to the floor,
  * the far side hatched. The accent is the fur along its neckline.
  */
 const HARRENHAL_GOWN: Stroke[] = [
-  { d: `${ellipse(80, 36, 8, 4)} M80 40 V48`, role: 'soft' },
+  ...STAND_HEAD,
   {
-    d: 'M54 54 Q80 46 106 54 L122 62 Q128 82 124 100 L116 98 Q116 84 110 72 Q106 86 100 100 Q120 124 128 150 Q80 162 32 150 Q40 124 60 100 Q54 86 50 72 Q44 84 44 98 L36 100 Q32 82 38 62 Z',
+    d: 'M74 43 L50 49 Q25 49 24 72 L16 115 L34 112 L49 74 L61 103 Q43 120 31 155 Q54 164 80 160 Q106 164 129 155 Q117 120 99 103 L111 74 L126 112 L144 115 L136 72 Q135 49 110 49 L86 43',
   },
-  { d: 'M54 54 q4 5 8 1 t8 2 t10 1 t10 -1 t8 -2 t8 -1', role: 'accent' },
-  { d: 'M60 100 Q80 108 100 100', role: 'soft' },
   {
-    d: 'M70 106 Q62 128 58 154 M80 108 V158 M90 106 Q98 128 102 154',
+    d: 'M50 49 Q52 63 64 58 Q68 70 80 63 Q92 70 96 58 Q108 63 110 49 M55 49 Q80 60 105 49',
+    role: 'accent',
+  },
+  {
+    d: 'M46 57 Q35 65 32 85 M114 57 Q125 65 128 85 M20 103 L38 100 M122 100 L140 103',
     role: 'soft',
   },
-  { d: 'M36 100 q4 3 8 -2 M116 98 q4 3 8 -2', role: 'soft' },
+  { d: 'M58 95 Q80 102 102 95 M61 103 Q80 110 99 103' },
   {
-    d: 'M108 122 l6 -3 M114 136 l6 -3 M118 64 l5 -3 M120 78 l5 -3',
-    role: 'ambient',
+    d: 'M61 69 L71 96 M99 69 L89 96 M66 109 Q52 136 50 158 M76 111 L70 153 M94 109 Q108 136 110 158 M84 111 L90 153',
+    role: 'soft',
   },
-  shadow(80, 160, 50),
-]
-
-/**
- * The stand Brienne's plate and then the gown hung on, empty: its round
- * head, the shoulder yoke, the post and its feet, the post's far side
- * hatched. The accent is the yoke, where her plate hung.
- */
-const EMPTY_STAND: Stroke[] = [
-  { d: `${ellipse(80, 36, 8, 4)} M80 40 V48`, role: 'soft' },
-  { d: 'M46 58 Q80 46 114 58 M46 58 V66 M114 58 V66', role: 'accent' },
-  { d: 'M77 50 V146 M83 50 V146' },
-  { d: 'M80 146 L62 152 M80 146 L98 152 M80 146 V154', role: 'soft' },
-  { d: 'M83 80 l4 -2 M83 100 l4 -2 M83 120 l4 -2', role: 'ambient' },
-  shadow(80, 158, 30),
+  { d: 'M111 128 l5 -3 M116 139 l6 -4 M119 150 l7 -4', role: 'ambient' },
+  shadow(80, 170, 55),
 ]
 
 /**
@@ -441,16 +461,23 @@ const EMPTY_STAND: Stroke[] = [
  * Guard across its folds, lying on the ground; the stripes are the accent.
  */
 const RAINBOW_CLOAK: Stroke[] = [
-  { d: 'M22 126 L100 112 L138 128 L60 144 Z' },
-  { d: 'M22 126 V134 L60 152 L138 136 V128', role: 'soft' },
-  { d: 'M60 144 V152', role: 'soft' },
-  { d: 'M60 144 Q74 132 100 112', role: 'soft' },
   {
-    d: 'M38 123 L76 141 M54 120 L92 138 M70 117 L108 135 M86 114 L122 131',
+    d: 'M24 89 Q30 74 52 68 L81 45 Q105 44 131 66 L146 109 Q148 126 124 136 L66 154 L19 131 Q8 119 24 89 Z',
+  },
+  { d: 'M24 89 Q38 109 69 117 Q104 110 146 109' },
+  { d: 'M69 117 Q56 129 66 154 M65 138 Q104 123 135 121 Q148 119 146 109' },
+  {
+    d: 'M75 127 Q100 117 124 116 M80 142 Q108 130 127 129 M20 115 Q27 128 53 131',
+    role: 'soft',
+  },
+  { d: 'M52 68 Q69 80 96 74 Q113 67 113 55' },
+  {
+    d: 'M34 79 Q49 97 82 114 M44 73 Q64 94 99 111 M72 78 Q90 95 114 110 M90 76 Q108 92 130 108 M105 69 Q121 85 143 101',
     role: 'accent',
   },
-  { d: 'M104 142 l5 -3 M118 139 l5 -3', role: 'ambient' },
-  shadow(80, 162, 60),
+  { d: 'M63 61 Q87 74 103 51 M25 101 Q37 115 56 119', role: 'soft' },
+  { d: 'M30 136 l9 -3 M41 140 l9 -3 M52 146 l7 -3', role: 'ambient' },
+  shadow(80, 164, 58),
 ]
 
 /**
@@ -492,13 +519,15 @@ const MARGAERY_GOWN: Stroke[] = GOWN
  * A queen's small crown of antlers with roses wound through them, at the
  * origin: the band in 3/4, its far rim lighter.
  */
-const ROSES = `${circle(-6, -6, 2.5)} ${circle(6, -6, 2.5)}`
+const ROSE =
+  'm-4 0 q-2 -3 1 -3 q1 -4 4 -1 q4 -1 3 3 q3 3 -1 4 q-2 3 -4 0 q-4 1 -3 -3 Z m2 0 q0 -3 3 -1 q1 3 -2 2'
+const ROSES = `M-7 -9 ${ROSE} M7 -9 ${ROSE}`
 const ROSES_SOFT: Stroke = { d: ROSES, role: 'soft' }
 const ROSE_CROWN: Stroke[] = [
-  { d: 'M-16 -2 Q0 4 16 -2 V4 Q0 10 -16 4 Z' },
+  { d: 'M-16 -2 Q0 4 16 -2 V4 Q0 10 -16 4 Z M-15 2 Q0 7 15 2' },
   { d: 'M-16 -2 Q0 -8 16 -2', role: 'soft' },
   {
-    d: 'M-12 -4 L-16 -16 L-12 -12 L-12 -20 M0 -6 L0 -22 L-4 -16 M0 -18 L4 -14 M12 -4 L16 -16 L12 -12 L12 -20',
+    d: 'M-12 -4 Q-20 -13 -18 -23 M-17 -15 L-12 -21 M-15 -9 L-23 -14 M-12 -4 L-10 -7 M12 -4 L10 -7 M0 -5 V-22 M0 -16 L-5 -20 M0 -19 L5 -23 M12 -4 Q20 -13 18 -23 M17 -15 L12 -21 M15 -9 L23 -14',
   },
   ROSES_SOFT,
 ]
@@ -700,20 +729,25 @@ const FLORENT_BANNER: Stroke[] = [
  * fold hatched.
  */
 const SEAWORTH_BANNER: Stroke[] = [
-  { d: `${circle(120, 16, 4)} M120 20 V150` },
+  { d: 'M128 19 V155 M135 19 V155' },
+  { d: circle(131.5, 14, 6) },
   {
-    d: 'M116 30 Q96 24 76 30 Q56 36 30 30 L42 68 L30 106 Q54 112 76 106 Q96 100 116 106',
+    d: 'M128 31 Q107 20 74 28 Q40 37 9 25 L23 71 L9 123 Q40 134 75 124 Q107 115 128 124 Z',
   },
-  { d: 'M50 36 Q46 70 50 108', role: 'soft' },
-  { d: 'M36 46 l5 -3 M40 64 l5 -3 M36 88 l5 -3', role: 'ambient' },
-  { d: 'M50 84 Q56 94 64 94 H96 Q104 94 108 84 Z' },
-  { d: 'M80 84 V38' },
-  { d: 'M64 44 H96 Q98 62 96 80 H64 Q62 62 64 44 Z', role: 'soft' },
+  { d: 'M35 32 Q45 76 33 126 M118 31 Q112 67 119 120', role: 'soft' },
+  { d: 'M43 94 Q76 103 111 90 Q104 108 93 111 L59 114 Z' },
+  { d: 'M56 104 Q80 109 100 101', role: 'soft' },
+  { d: 'M78 97 V89 M78 40 V32 M52 40 H105' },
+  { d: 'M54 40 Q43 63 53 89 Q80 83 102 89 Q93 66 103 40' },
   {
-    d: 'M80 46 Q80 54 72 58 Q64 64 68 72 Q74 80 86 78 Q96 74 92 64 Q88 56 80 54 M80 46 l-3 -4 M80 46 l3 -5 M76 79 l-2 4 M80 80 v4 M84 79 l2 4',
+    d: 'M77 46 C78 55 56 60 62 74 C68 87 96 81 90 66 Q88 60 77 54 L82 45 M72 60 Q61 77 76 81 M76 81 l-4 5 M80 81 l3 5',
     role: 'accent',
   },
-  shadow(120, 156, 18),
+  {
+    d: 'M22 45 l9 -4 M26 55 l7 -3 M22 105 l8 -4 M20 116 l8 -4',
+    role: 'ambient',
+  },
+  shadow(125, 161, 24),
 ]
 
 /**
@@ -784,18 +818,19 @@ export const stormlandsRedrawn: Redrawings = {
       chapter: 116,
       value: [
         {
-          d: 'M80 16 Q98 16 102 38 Q104 52 98 60 Q120 72 126 108 L130 150 M80 16 Q62 16 58 38 Q56 52 62 60 Q40 72 34 108 L30 150',
+          d: 'M18 149 L23 91 Q26 66 58 56 L52 40 Q51 13 80 10 Q109 13 108 40 L102 56 Q134 66 137 91 L142 149',
         },
+        { d: 'M31 141 L43 93 M129 141 L117 93' },
         {
-          d: 'M64 46 L84 22 M60 72 L96 34 M46 100 L102 52 M38 126 L72 98 M110 92 L120 84',
+          d: 'M62 39 L86 15 M65 54 L99 20 M51 83 L104 34 M61 86 L102 50 M83 83 L109 61 M102 88 L120 70 M118 89 L128 79 M31 88 L52 67 M24 122 L41 105 M127 125 L136 116',
           role: 'ambient',
         },
-        ...moved(CHOKER, 'translate(49.6 86) scale(0.38)'),
+        ...moved(CHOKER, 'translate(25.6 43) scale(0.68)'),
         {
-          d: 'M80 107 V98 M60 111 l-6 -5 M100 111 l6 -5 M59 126 h-8 M101 126 h8',
-          role: 'ambient',
+          d: 'M80 90 V79 M58 101 l-7 -7 M102 101 l7 -7 M59 124 l-12 5 M101 124 l12 5 M80 142 v-6',
+          role: 'soft',
         },
-        shadow(80, 152, 50),
+        shadow(80, 157, 59),
       ],
     },
     // The choker laid down by a standing mirror: she takes it off at Castle
@@ -807,8 +842,10 @@ export const stormlandsRedrawn: Redrawings = {
       source: 'episode',
       value: [
         ...CHOKER_LAID,
-        { d: `${ellipse(120, 92, 16, 22)} M120 114 V150 M108 150 H132` },
-        { d: 'M110 84 l8 -8 M112 96 l14 -14', role: 'soft' },
+        {
+          d: `${ellipse(116, 52, 31, 39)} ${ellipse(116, 52, 25, 33)} M117 91 V139 L105 149 H145 L126 139 V89`,
+        },
+        { d: 'M99 48 L118 29 M100 62 L130 32 M115 63 L134 44', role: 'soft' },
         { d: 'M18 150 H146', role: 'ambient' },
       ],
     },
@@ -821,7 +858,7 @@ export const stormlandsRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...CHOKER_LAID,
+        ...moved(CHOKER_LAID, 'translate(0 -38) scale(1.29)'),
         { d: 'M14 150 H146', role: 'ambient', dashed: true },
         {
           d: dots([
@@ -829,8 +866,8 @@ export const stormlandsRedrawn: Redrawings = {
             [52, 70],
             [92, 60],
             [128, 84],
-            [116, 116],
-            [40, 118],
+            [116, 65],
+            [40, 61],
             [140, 130],
           ]),
           role: 'ambient',
@@ -849,21 +886,19 @@ export const stormlandsRedrawn: Redrawings = {
       episode: 19,
       chapter: 132,
       value: [
+        { d: 'M10 151 L19 125 L49 110 M112 106 L139 117 L151 151' },
         {
-          d: 'M12 152 L20 140 L40 134 L62 137 L84 130 L112 134 L134 140 L148 152',
+          d: 'M18 125 L57 139 L78 124 L105 128 L139 117 M57 139 L52 151 M105 128 L112 151',
         },
-        { d: 'M84 130 L92 142 L88 152 M40 134 L44 144', role: 'soft' },
-        { d: 'M120 142 l5 -3 M130 147 l5 -3 M98 146 l4 -2.4', role: 'ambient' },
+        { d: 'M118 136 l11 -6 M121 144 l15 -8 M30 143 l7 -4', role: 'ambient' },
+        { d: 'M49 73 C75 47 127 49 126 90 Q125 117 94 120 Q65 121 49 101 Z' },
+        { d: 'M49 73 Q26 49 19 75 Q30 84 19 97 Q21 115 49 101' },
         {
-          d: 'M60 136 Q52 126 60 118 Q74 108 96 112 Q112 116 112 128 Q110 138 96 140 Q76 142 60 136 Z',
-        },
-        {
-          d: 'M60 120 Q52 117 46 121 Q51 127 46 133 Q52 137 60 134',
+          d: 'M29 70 L44 83 M26 99 L44 92 M57 77 Q88 66 104 73 M58 95 Q80 115 110 106',
           role: 'soft',
         },
-        { d: 'M72 116 Q78 126 74 138 M90 113 Q96 126 92 140', role: 'soft' },
         {
-          d: 'M61 118 Q56 127 61 136 Q48 140 42 147 Q38 153 28 156',
+          d: 'M47 70 Q38 87 47 105 L56 103 Q48 87 56 69 Z M47 102 C20 128 80 116 69 146 Q66 155 43 152',
           role: 'accent',
         },
         ...SEA,
@@ -989,8 +1024,11 @@ export const stormlandsRedrawn: Redrawings = {
       episode: 34,
       chapter: 216,
       value: [
-        ...moved(REFORGED, 'translate(0 128) rotate(-12 80 0)'),
-        shadow(80, 154, 54),
+        ...moved(
+          REFORGED,
+          'translate(80 89) rotate(-48) scale(1.28) translate(-80 0)',
+        ),
+        shadow(80, 166, 49),
       ],
     },
   ],
@@ -1004,7 +1042,7 @@ export const stormlandsRedrawn: Redrawings = {
       episode: 32,
       chapter: 204,
       source: 'episode',
-      value: [...GOWN, ...moved(ROSE_CROWN, 'translate(80 28)')],
+      value: [...GOWN, ...moved(ROSE_CROWN, 'translate(80 29)')],
     },
     // The crown fallen on its side on the floor, the gown gone: she dies in
     // the wildfire under the Great Sept in "The Winds of Winter" (episode
@@ -1017,7 +1055,7 @@ export const stormlandsRedrawn: Redrawings = {
       value: [
         ...moved(
           [...ROSE_CROWN.slice(0, 3), { d: ROSES, role: 'accent' }],
-          'translate(80 142) scale(2.2) rotate(-24)',
+          'translate(93 118) scale(2.8) rotate(-24)',
         ),
         GROUND,
       ],
