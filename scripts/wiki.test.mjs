@@ -105,6 +105,17 @@ describe('the wiki cache', () => {
     await expect(fetchPage('Arc', wiki)).resolves.toMatchObject({ text: whole })
   })
 
+  it('keeps a whole arc page that works out its own chapters', async () => {
+    const wiki = { cache: directory, en: 'https://x', it: '', slug: 'x' }
+    const fetch = answering(arcPage('<div data-source="chapter">1</div>'))
+
+    await fetchPage('Arc', wiki)
+    await fetchPage('Arc', wiki)
+
+    expect(fetch).toHaveBeenCalledOnce()
+    expect(existsSync(path.join(directory, 'Arc.json'))).toBe(true)
+  })
+
   it('gives an arc page that stays half-rendered, without caching it', async () => {
     const wiki = { cache: directory, en: 'https://x', it: '', slug: 'x' }
     const fetch = answering(arcPage('<aside></aside>'))
