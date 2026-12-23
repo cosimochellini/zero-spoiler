@@ -599,28 +599,28 @@ through its API. Manga pages and episode frames were not viewed.
 
 ## Nen types
 
-| Character | Shown using Nen                                       | Type                              |
-| --------- | ----------------------------------------------------- | --------------------------------- |
-| Ging      | 38 / 66 (his tape rewinds and erases itself)          | never told                        |
-| Squala    | 40 / 68 (his orders to the dogs)                      | Manipulator at ch. 68, manga only |
-| Worm      | 44 / 76 (drags Uvogin's arm underground)              | a guidebook only                  |
-| Rabid Dog | 44 / 76 (Shalnark praises the Nen in his bite)        | a guidebook only                  |
-| Porcupine | 44 / 76 (the same praise, for his hairs)              | a guidebook only                  |
-| Leech     | 44 / 76 (his leeches in Uvogin's wound)               | a guidebook only                  |
-| Leorio    | ch. 76, manga only (his Ten); the anime waits for 140 | Emitter at 141 / 326              |
-| Feitan    | ch. 77 (readies his Nen); ep. 50 (faces Nobunaga)     | a databook and the ep. 55 omake   |
-| Zepile    | 48 / 87 (the aura in his vase)                        | never told                        |
-| Phinks    | 49 / 90 (tails the boys; Zetsu in ch. 90)             | a databook and the ep. 51 omake   |
-| Nobunaga  | 50 / 92 (aura against Feitan; En in ep. 50)           | an exhibition only                |
-| Silva     | 52 / 99 (two orbs of aura)                            | an exhibition only                |
-| Giuliano  | 372 (sees the Nen beasts on their shoulders)          | never told                        |
-| Izunavi   | 372 (the same scene)                                  | the 13th omake only               |
-| Shedule   | 372 (uses Nen without knowing it)                     | not told                          |
-| Yuhirai   | 372 (the same; he cannot control it)                  | not told                          |
-| Keeney    | 381 (his En, at 377, comes before he is named)        | not told                          |
-| Tenftory  | 389 (sees the Nen beast after his training)           | not told                          |
-| Bille     | 394 (Water Divination)                                | Conjurer at 394                   |
-| Danjin    | 416 (Benjamin notices his aura)                       | not told                          |
+| Character | Shown using Nen                                       | Type                            |
+| --------- | ----------------------------------------------------- | ------------------------------- |
+| Ging      | 38 / 66 (his tape rewinds and erases itself)          | never told                      |
+| Squala    | ch. 68, manga only (his orders)                       | Manipulator at ch. 68           |
+| Worm      | 44 / 76 (drags Uvogin's arm underground)              | a guidebook only                |
+| Rabid Dog | 44 / 76 (Shalnark praises the Nen in his bite)        | a guidebook only                |
+| Porcupine | 44 / 76 (the same praise, for his hairs)              | a guidebook only                |
+| Leech     | 44 / 76 (his leeches in Uvogin's wound)               | a guidebook only                |
+| Leorio    | ch. 76, manga only (his Ten); the anime waits for 140 | Emitter at 141 / 326            |
+| Feitan    | ch. 77 (readies his Nen); ep. 97 (aura on his blade)  | a databook and the ep. 55 omake |
+| Zepile    | 48 / 87 (the aura in his vase)                        | never told                      |
+| Phinks    | ch. 90 (Zetsu); ep. 96 (Ripper Cyclotron)             | a databook and the ep. 51 omake |
+| Nobunaga  | 50 / 92 (aura against Feitan; En in ep. 50)           | an exhibition only              |
+| Silva     | 52 / 99 (two orbs of aura)                            | an exhibition only              |
+| Giuliano  | 372 (sees the Nen beasts on their shoulders)          | never told                      |
+| Izunavi   | 372 (the same scene)                                  | the 13th omake only             |
+| Shedule   | 372 (uses Nen without knowing it)                     | not told                        |
+| Yuhirai   | 372 (the same; he cannot control it)                  | not told                        |
+| Keeney    | 381 (his En, at 377, comes before he is named)        | not told                        |
+| Tenftory  | 389 (sees the Nen beast after his training)           | not told                        |
+| Bille     | 394 (Water Divination)                                | Conjurer at 394                 |
+| Danjin    | 416 (Benjamin notices his aura)                       | not told                        |
 
 The omake is the Huncyclopedia segment after each episode. It is not the story,
 so a type only it tells is not filed.

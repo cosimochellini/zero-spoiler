@@ -336,8 +336,9 @@ Halkenburg stay "not yet known"; it also gives Melody her Yorknew row (episode
 44 / chapter 77). #2173 covers chapters 384–420. Bill and Shikaku gain their
 types at 388, Luini at 393, Morena at 408 and Furykov at 413. #2154 checked
 every character with no row and files the seventeen left out, and moves Ging's
-(38 / 66) and Phinks's (49 / 90) back to Yorknew City. Only Squala (chapter 68)
-and Bille (chapter 394) are told a type, in the manga.
+to Yorknew City (38 / 66) and Phinks's to chapter 90, the anime's staying at
+episode 96. Only Squala (chapter 68) and Bille (chapter 394) are told a type, in
+the manga.
 
 Hunter x Hunter files the named personal Nen abilities shown in Heavens Arena
 and Yorknew City at their own gates (#924), those of Greed Island (#2094,
